@@ -52,7 +52,7 @@ Parts are the 24 Ashtapadis (अष्टपदी / Ashtapadi). Items, in readi
 
 Each item is its own section (page) in the reader. Topics: two per Ashtapadi (starting at its Salok and at its first pauri), named by the first line of its
 Salok and of its first pauri (the traditional way to cite Gurbani), in Devanagari letters for the Hindi interface
-and in its ISO 15919 transliteration for the English one. Each item's `t` is the ISO 15919 transliteration of its
+and in plain English letters for the English one (`tools/text/standard.py` → `plain`). Each item's `t` is the ISO 15919 transliteration of its
 Gurmukhi, made by the writing standard (`tools/text/standard.py`); the PDF's own phonetic transliteration is used only by
 `source/check.py`, as a witness of the conversion.
 

@@ -46,7 +46,7 @@ Rebuild: `python3 tools/works/japji-sahib/source/make.py && python3 tools/works/
 | `salok.close` | salok 1 | ਸਲੋਕੁ ॥ ਪਵਣੁ ਗੁਰੂ ਪਾਣੀ ਪਿਤਾ … ਕੇਤੀ ਛੁਟੀ ਨਾਲਿ ॥੧॥ |
 
 Topics: the Mool Mantar, then one per salok and pauri, named by its first line (the traditional way to cite Gurbani), in
-Devanagari letters for the Hindi interface and in its ISO 15919 transliteration for the English one.
+Devanagari letters for the Hindi interface and in plain English letters for the English one (`tools/text/standard.py` → `plain`).
 
 ## Introduction
 The readers' introduction (`intro` in `library/index.json`) states only what these support:

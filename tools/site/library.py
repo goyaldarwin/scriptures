@@ -149,10 +149,11 @@ def check_work(lib, leaf, LANGS):
         + [x for t in (w.get('types') or {}).values() for x in (t.get('name'), t.get('short'))]
     bad = sorted({l['en'] for l in labels if isinstance(l, dict) and isinstance(l.get('en'), str) and MARK.search(l['en'])})
     _need(not bad, f"{name}: English titles and labels are in plain spelling (Shri Ram, Sundarkand), not IAST: {bad[:5]}")
-    # headings too, unless the work quotes its opening words in transliteration as headings (work.json → "headings": "transliteration")
-    if w.get('headings') != 'transliteration':
-        bad = [t['en'] for t in w.get('topics', []) if MARK.search(t.get('en', ''))] + [v['en'] for v in (w.get('sections') or {}).values() if MARK.search(v.get('en', ''))]
-        _need(not bad, f"{name}: headings and section names in English are in plain spelling, not IAST: {bad[:3]}")
+    # headings, section names and the names of a work's other classifications too (the owner: simple English, not accented,
+    # in the whole app; a Gurbani heading quoting a line is in plain letters, tools/text/standard.py → plain)
+    bad = [t['en'] for t in w.get('topics', []) if MARK.search(t.get('en', ''))] + [v['en'] for v in (w.get('sections') or {}).values() if MARK.search(v.get('en', ''))] \
+        + [x['en'] for v in w.get('views', []) for g in v.get('groups', []) for x in [v.get('name') or {}, g] + g.get('list', []) if MARK.search(x.get('en', ''))]
+    _need(not bad, f"{name}: headings, section names and group names in English are in plain spelling, not IAST: {bad[:3]}")
     # an āratī is titled by its opening words (docs/PLAYBOOK.md §6), unless it is known by a name of its own ("named": true, e.g. Dhūpa Āratī)
     if '/aarti/' in path and not w.get('named'):
         fold = lambda s: re.sub(r'[\s\-–,।॥.;:!?\'"‘’“”()]', '', s)
