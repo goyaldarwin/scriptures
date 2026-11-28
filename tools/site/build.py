@@ -96,6 +96,48 @@ for _n in _works:
     _w = json.load(open(os.path.join(SITE, 'library', _n['path'], 'work.json'), encoding='utf-8'))
     if len(_w['items']) <= 1000: LINES[_n['work']] = [[x['id'], ' / '.join(x['v']), ' / '.join(x.get('t') or [])] for x in _w['items']]
 open(os.path.join(APPD, 'lines.json'), 'w', encoding='utf-8').write(json.dumps(LINES, ensure_ascii=False, separators=(',', ':')))
+# today's verse (the iPhone app's widget and its daily reminder, docs/APPS.md): per store app, app/verses-<app>.json, a year of
+# short verses whose Hindi and English meanings are both our own (source "scriptures", as for the store pictures, PLAYBOOK §9),
+# from the works on that app's shelves, in a fixed order (by a hash of work and verse id). Day d (local days since 2000-01-01)
+# shows verse d mod the list's length, the same on every phone; app.js todayVerse() and the widget count alike.
+import hashlib as _hl
+_APPS = {k: v for k, v in json.load(open(os.path.join(SITE, 'library', 'apps.json'))).items() if isinstance(v, dict) and v.get('shelves')}
+def _onshelf(path, shelves): return any(path == s or path.startswith(s + '/') for s in shelves)
+_trail = re.compile(r'\s*॥\s*[0-9०-९.]+\s*॥\s*$')
+_paths = {}
+def _pwalk(ns, at):
+    for n in ns:
+        p = at + [n['id']]
+        if 'work' in n: _paths[n['work']] = '/'.join(p)
+        else: _pwalk(n.get('children', []), p)
+_pwalk(json.load(open(os.path.join(SITE, 'library', 'index.json'))), [])
+for _a, _cfg in _APPS.items():
+    _pool = []
+    for _n in _works:
+        if not _onshelf(_paths[_n['work']], _cfg['shelves']): continue
+        _d = os.path.join(SITE, 'library', _n['path'])
+        _mf = {l: os.path.join(_d, 'meanings', l + '-scriptures.json') for l in ('hi', 'en')}
+        if not all(os.path.exists(f) for f in _mf.values()): continue
+        _w = json.load(open(os.path.join(_d, 'work.json'), encoding='utf-8'))
+        _m = {l: json.load(open(f, encoding='utf-8'))['m'] for l, f in _mf.items()}
+        for _x in _w.get('items', []):
+            _i = _x['id']; _hi, _en = _m['hi'].get(_i), _m['en'].get(_i)
+            if not (_hi and _en and len(_hi) == 1 and len(_en) == 1 and len(_x['v']) <= 2 and sum(map(len, _x['v'])) <= 90): continue
+            _hi, _en = _trail.sub('', _hi[0]), _trail.sub('', _en[0])
+            if len(_hi) <= 170 and len(_en) <= 150:
+                _pool.append({'w': _n['work'], 'id': _i, 'v': _x['v'], 'title': _n['title'], 'm': {'hi': _hi, 'en': _en}})
+    _pool.sort(key=lambda x: _hl.sha1((x['w'] + '/' + x['id']).encode()).hexdigest())
+    if len(_pool) < 30: sys.exit('APP PROBLEM: app "' + _a + '" has only ' + str(len(_pool)) + " verses for today's verse (verses-" + _a + '.json)')
+    open(os.path.join(APPD, 'verses-' + _a + '.json'), 'w', encoding='utf-8').write(json.dumps(_pool[:366], ensure_ascii=False, separators=(',', ':')))
+# ☰ › Downloads (the iPhone app): every library file a work reads, so the app can fetch them all and the service worker keeps
+# them (LIB cache) for reading offline. {"shared": [paths], "works": {work id: [bytes, [paths]]}}, paths as getJSON takes them
+_LIBD = os.path.join(SITE, 'library')
+_rel = lambda f: os.path.relpath(f, _LIBD)[:-5]
+_dl = {'shared': sorted(_rel(f) for f in glob.glob(_LIBD + '/glossary/*.json')) + ['index', 'apps'], 'works': {}}
+for _n in _works:
+    _fs = sorted(glob.glob(os.path.join(_LIBD, _n['path'], '**', '*.json'), recursive=True))
+    _dl['works'][_n['work']] = [sum(os.path.getsize(f) for f in _fs), [_rel(f) for f in _fs]]
+open(os.path.join(APPD, 'downloads.json'), 'w', encoding='utf-8').write(json.dumps(_dl, ensure_ascii=False, separators=(',', ':')))
 json.dump({'id': './', 'name': 'शास्त्र · Scriptures', 'short_name': 'Scriptures', 'description': 'Read and listen to the scriptures: Ramcharitmanas, Sundarkand, Shri Rudram and more, with Hindi and English meanings and word-by-word meanings.',
            'lang': 'hi', 'start_url': './', 'scope': './', 'display': 'standalone', 'orientation': 'portrait', 'background_color': '#F6F6F2', 'theme_color': '#2B3A8C', 'categories': ['books', 'education', 'lifestyle'],
            'icons': [{'src': 'app/icon-192.png', 'sizes': '192x192', 'type': 'image/png'}, {'src': 'app/icon-512.png', 'sizes': '512x512', 'type': 'image/png'},
@@ -122,16 +164,18 @@ self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(u.origin!==l
 """ % (ver, json.dumps(files)))
 open(os.path.join(SITE, '.nojekyll'), 'w').write('')
 shutil.copy(os.path.join(ROOT, 'tools', 'site', 'privacy.html'), os.path.join(SITE, 'privacy.html'))   # the privacy policy the app stores link to
-# /get: the one link ☰ › Share the app sends. An Android phone goes on to the store app's page (library/apps.json → "store";
-# ?app=<id> picks the app, else the first that has one), anything else to the website; a chat app shows the same card as the site's
+# /get: the one link ☰ › Share the app sends. An Android phone goes on to the store app's page (library/apps.json → "store"),
+# an iPhone or iPad to its App Store page ("appstore", once the app is there); ?app=<id> picks the app, else the first that has
+# one; anything else goes to the website. A chat app shows the same card as the site's
 _stores = {k: v['store'] for k, v in json.load(open(os.path.join(SITE, 'library', 'apps.json'))).items() if isinstance(v, dict) and v.get('store')}
+_istores = {k: v['appstore'] for k, v in json.load(open(os.path.join(SITE, 'library', 'apps.json'))).items() if isinstance(v, dict) and v.get('appstore')}
 os.makedirs(os.path.join(SITE, 'get'), exist_ok=True)
 open(os.path.join(SITE, 'get', 'index.html'), 'w').write('<!doctype html>\n<html lang="hi" translate="no"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
     '<meta name="google" content="notranslate"><title>शास्त्र · Scriptures</title>' + OG.replace('content="https://' + HOST + '/"', 'content="https://' + HOST + '/get"') +
-    '<script>const S=' + json.dumps(_stores) + ',a=new URLSearchParams(location.search).get("app"),s=S[a]||Object.values(S)[0];'
-    'location.replace(/Android/i.test(navigator.userAgent)&&s?s:"/");</script></head>'
+    '<script>const S=' + json.dumps(_stores) + ',I=' + json.dumps(_istores) + ',a=new URLSearchParams(location.search).get("app"),s=S[a]||Object.values(S)[0],i=I[a]||Object.values(I)[0],u=navigator.userAgent;'
+    'location.replace(/Android/i.test(u)&&s?s:/iPhone|iPad|iPod/i.test(u)&&i?i:"/");</script></head>'
     '<body style="font-family:serif;text-align:center;padding:40px 16px"><p><a href="/">शास्त्र · Scriptures</a></p>' +
-    ''.join('<p><a href="' + u + '">Android</a></p>' for u in list(_stores.values())[:1]) + '</body></html>\n')
+    ''.join('<p><a href="' + u + '">Android</a></p>' for u in list(_stores.values())[:1]) + ''.join('<p><a href="' + u + '">iPhone</a></p>' for u in list(_istores.values())[:1]) + '</body></html>\n')
 # the site's own address (GitHub Pages custom domain): apps/app.json host; DNS CNAME <host> → goyaldarwin.github.io (Cloudflare, DNS only)
 open(os.path.join(SITE, 'CNAME'), 'w').write(json.load(open(os.path.join(ROOT, 'apps', 'app.json')))['host'] + '\n')
 # Android: the apps that may open this site full screen (Digital Asset Links), from apps/app.json
