@@ -14,8 +14,8 @@ the next export (`docs/PLAYBOOK.md` §3, "A verse that belongs to a bigger work 
 - **Recordings:** Sehaj Path Kirtan (the default, as in the Granth); Bhai Pishora Singh Ji (Sahaj Paath); Kirtan (Shabad Guru and the others); each `audio/<source>/source.json` takes the Granth's timings (`"take"`), so a start set by ear on
   the Granth's recording reaches this work (`tools/audio/apply_owner_timing.py` makes the works that take it again).
 - **Word meanings:** the Granth's are not all written (`"words": "partial"`, as the Granth).
-- **Introduction:** none yet; About this work shows the shelf's line (`desc`). An introduction is written once its facts
-  are confirmed online (`docs/PLAYBOOK.md` §6, "About a work").
+- **Introduction:** `intro` in `library/index.json`, from the verses and the web sources below, each sentence checked by a
+  separate check against the verses and online (`docs/PLAYBOOK.md` §6, "About a work").
 
 The folder's format: `tools/works/README.md`.
 
@@ -25,3 +25,6 @@ The folder's format: `tools/works/README.md`.
 - **Numbering:** the Granth's: a verse keeps its id and its citation, the Ang it begins on and its place among the verses
   beginning there ("Salok 1426.8"). The part's line counts its verses by type, in the bani's own words (57 saloks).
 - **Topics:** the Granth's headings for these verses. **Reading plans:** none.
+
+## Introduction sources
+The verses themselves, and: <https://eos.learnpunjabi.org/SALOK%20MAHALLA%209%20.html>, <https://sikhri.org/tags/salok-mahala-9>, <https://www.sikhiwiki.org/index.php/Salok_Mahala_9>.

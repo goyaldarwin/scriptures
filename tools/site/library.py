@@ -513,4 +513,8 @@ def prepare(lib):
             if aid.startswith('_'): continue
             _need(a.get('shelves') and all(x in paths for x in a['shelves']), f"apps.json: {aid}: every shelf must be a path on the shelf ({a.get('shelves')})")
             _need(not a.get('store') or re.fullmatch(r'https://\S+', a['store']), f"apps.json: {aid}: store must be an https link ({a.get('store')})")
+        # the Hindu app carries every work of the Gurbani shelf, in its order (the owner; docs/PLAYBOOK.md §9)
+        hin = json.load(open(ap)).get('hinduism', {}).get('shelves', [])
+        gur = [x for x in sorted(paths) if x.startswith('sikhism/gurbani/') and os.path.exists(os.path.join(lib, x, 'work.json'))]
+        _need(sorted(x for x in hin if x.startswith('sikhism/')) == gur, f"apps.json: hinduism: carries every Gurbani work: missing {sorted(set(gur) - set(hin))}, not one {sorted(set(x for x in hin if x.startswith('sikhism/')) - set(gur))}")
     return works
