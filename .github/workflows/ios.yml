@@ -38,6 +38,19 @@ jobs:
           xcodebuild -project Scriptures.xcodeproj -scheme Scriptures -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' \
             -configuration Debug CODE_SIGNING_ALLOWED=NO build 2>&1 | tee ../build.log | grep -E '(error|warning: unre|BUILD )' || true
           grep -q 'BUILD SUCCEEDED' ../build.log || { grep -B2 -A6 'error:' ../build.log | head -60; exit 1; }
+      - name: Open it in a simulator (a picture of the first screen, to check the library loads in the app)
+        run: |
+          cd apps/ios/project
+          DEV=$(xcrun simctl list devices available -j | python3 -c "import json,sys; d=json.load(sys.stdin)['devices']; print(next(x['udid'] for k in sorted(d, reverse=True) if 'iOS' in k for x in d[k] if x['name'].startswith('iPhone')))")
+          xcodebuild -project Scriptures.xcodeproj -scheme Scriptures -sdk iphonesimulator -destination "id=$DEV" -derivedDataPath "$RUNNER_TEMP/dd" \
+            -configuration Debug CODE_SIGNING_ALLOWED=NO build > /dev/null
+          xcrun simctl boot "$DEV"; xcrun simctl bootstatus "$DEV" -b > /dev/null
+          xcrun simctl install "$DEV" "$RUNNER_TEMP/dd/Build/Products/Debug-iphonesimulator/Scriptures.app"
+          mkdir -p ../shots; xcrun simctl launch "$DEV" org.craadle.scriptures.${{ inputs.app || 'hinduism' }} || true
+          sleep 25; xcrun simctl io "$DEV" screenshot ../shots/1-library.png
+          xcrun simctl openurl "$DEV" "scriptures://today"; sleep 15; xcrun simctl io "$DEV" screenshot ../shots/2-today.png
+      - uses: actions/upload-artifact@v4
+        with: {name: ios-simulator-shots, path: apps/ios/shots/*.png}
       - name: Signed build to App Store Connect
         if: ${{ inputs.release }}
         env:
