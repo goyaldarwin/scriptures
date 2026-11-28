@@ -674,7 +674,8 @@ function verseHTML(i){
     const flagOn = ADMIN() && S.timing.flagsOn && !S.timing.on, flag = last && flagOn && hasAu(i) ? '<span class="vflag"><button class="vb' + (SRC.au && flagsNow()[id] ? ' on' : '') + '" data-a="tflag" aria-label="' + T('ऑडियोका समय जाँचें', 'Review audio timing') + '"><svg><use href="#i-flag"/></svg></button></span>' : '';
     const tail = last ? '<span class="vend"><button class="vb vbm' + (bm ? ' bm-on' : '') + '" data-a="bm" aria-label="bookmark"><svg><use href="#i-bm"/></svg></button></span>' + undo + flag : '';
     const lt = LT[y] || ['', ''];
-    return '<p' + (vv.v.length === 1 ? ' class="one"' : '') + '>' + top + lt[0] + w + lt[1] + tail + '</p>'; });
+    const pc = [vv.v.length === 1 ? 'one' : '', LT[y] ? 'lt' : ''].filter(Boolean).join(' ');
+    return '<p' + (pc ? ' class="' + pc + '"' : '') + '>' + top + lt[0] + w + lt[1] + tail + '</p>'; });
   let h = '<div class="verse' + (toCheck(i) ? ' tocheck' : '') + '" id="v' + i + '" data-i="' + i + '">';
   const trl = l => '<div>' + l.split(/(?<=,)\s+/).map(x => '<span class="half">' + esc(x).replace(/\s*॥\s*([^॥]*?)\s*॥((?:[^॥\s]+॥)*)/g, ' <span class="dd">॥$1॥$2</span>') + '</span>').join(' ') + '</div>';
   const num = x => esc(x).replace(/\s*(॥[^॥]*॥)\s*$/, '<span style="white-space:nowrap"> $1</span>');
@@ -1178,7 +1179,7 @@ function unfrom(id){ const f = S.timing.from[tkey()]; if (f){ delete f[id]; if (
 /* line starts and ends by ear (the owner: inside a long verse the page turned to a line before or after it was sung, and
    nothing could correct it). Only in a verse of more than 5 lines, in timing mode: ⏱ at a line's left, "this line starts
    now"; ⏹ at its right, "it ends now" (music or a refrain follows), which also starts the next line when you have not set
-   its start, as a verse's Ends now does. No times are shown: a button you set is filled saffron, blue once sent. Each mark
+   its start, as a verse's Ends now does. No times are shown: a button you set has a saffron circle behind its sign, blue once sent. Each mark
    is a singing of that line ([track, start, line, end]); a tap within 4 s of your mark of the same line is that singing
    again (the new tap wins), a later one another singing (a rahao sung again). ↶ takes back the last line mark of the verse.
    They go with Publish changes ("lines" in the Timing: issue; tools/audio/apply_owner_timing.py → owner_lines.json) and
@@ -1194,11 +1195,11 @@ function lineButtons(i){
   if (!linesOn(i)) return [];
   const id = IT[i].id, L = ownLines(id), sentL = (S.timing.lsent[tkey()] || {})[id], done = new Set(pubLines(id).map(o => JSON.stringify(o)).concat(sentL ? JSON.parse(sentL).map(o => JSON.stringify(o)) : []));
   const st = (ms) => !ms.length ? '' : ms.every(o => done.has(JSON.stringify(o))) ? ' sent' : ' mine';
-  const ic = { s: '<svg viewBox="0 0 24 24"><circle class="f" cx="12" cy="13" r="7"/><path class="h" d="M12 9.5v3.5l2.2 1.4M10 3.5h4"/></svg>', e: '<svg viewBox="0 0 24 24"><rect class="f" x="6" y="6" width="12" height="12" rx="2"/></svg>' };
+  const ic = { s: '⏱', e: '⏹' };   // the very signs of the verse's Starts now / Ends now (the owner: nothing new to learn)
   return IT[i].v.map((_, k) => {
     const ms = L.filter(o => o[2] === k), es = ms.filter(o => o[3] != null), n = DEV(k + 1);
-    return ['<button class="vb lt' + st(ms) + '" data-a="lstart" data-k="' + k + '" aria-label="' + T('पंक्ति ' + n + ' अभी शुरू', 'Line ' + n + ' starts now') + '">' + ic.s + '</button>',
-      '<button class="vb lt' + st(es) + '" data-a="lend" data-k="' + k + '" aria-label="' + T('पंक्ति ' + n + ' अभी समाप्त', 'Line ' + n + ' ends now') + '">' + ic.e + '</button>'];
+    return ['<button class="vb lt ls' + st(ms) + '" data-a="lstart" data-k="' + k + '" aria-label="' + T('पंक्ति ' + n + ' अभी शुरू', 'Line ' + n + ' starts now') + '">' + ic.s + '</button>',
+      '<button class="vb lt le' + st(es) + '" data-a="lend" data-k="' + k + '" aria-label="' + T('पंक्ति ' + n + ' अभी समाप्त', 'Line ' + n + ' ends now') + '">' + ic.e + '</button>'];
   });
 }
 function markLine(i, k, isEnd){
