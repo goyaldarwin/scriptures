@@ -96,11 +96,10 @@ def gur2dev(s):
 
 
 def pratik(line):
-    """A passage of Gurbani is cited by its first line: the Hindi name in Devanagari letters, the English its ISO 15919,
-    the Punjabi the line itself."""
+    """A passage of Gurbani is cited by its first line: the Hindi name in Devanagari letters, the English in plain letters
+    (the marks of ISO 15919 belong to the transliteration under the verse), the Punjabi the line itself."""
     first = re.sub(r'\s*॥.*$', '', line)
-    tr = standard.iso_line(standard.gurmukhi(first))
-    return {'hi': gur2dev(first), 'en': tr[:1].upper() + tr[1:], 'pa': first}
+    return {'hi': gur2dev(first), 'en': standard.plain(first), 'pa': first}   # English in plain letters (standard.plain; docs/PLAYBOOK.md §6)
 
 
 if __name__ == '__main__':
