@@ -2,7 +2,6 @@
  "why": "Verses the line-by-line checks flag, for the owner's ear: the recording may not sing the verse its title names (or only part of it), more than a quarter of its lines have no singing, or the recording sings on after the verse (tools/audio/mms_merge.py, lean 0.6 s).",
  "ids": [
   "p30",
-  "p36",
   "salok.close",
   "8.1",
   "13.2",
@@ -537,7 +536,6 @@
   ],
   "unsung": [
    "p30",
-   "p36",
    "salok.close",
    "8.1",
    "13.2",
