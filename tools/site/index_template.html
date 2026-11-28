@@ -302,6 +302,14 @@ input[type=checkbox],input[type=radio],input[type=range]{accent-color:var(--indi
 .small{font-size:13.5px}
 /* ---------- other pages ---------- */
 .page h2{font-size:22px;margin:22px 0 6px}
+/* More settings: a section that opens and closes (fold), its line saying how it is set; "iPhone app" marks what only the iPhone app has */
+.fold{border-bottom:1px solid var(--rule)}.foldh{display:flex;align-items:center;gap:10px;width:100%;min-height:60px;padding:6px 0;text-align:left;color:var(--ink)}.foldh .chev{flex:none;width:16px;height:16px;stroke:var(--muted);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .15s}.fold.open .chev{transform:rotate(90deg)}.foldh .fn{display:block;font-size:20px;font-weight:600}.foldh small{display:block;font-size:13px;color:var(--muted);margin-top:2px}.foldb{padding:0 0 12px}
+.iosb{margin-left:6px;padding:2px 8px;border-radius:999px;background:var(--saffron-soft);color:var(--saffron);font-size:12px;font-weight:600;vertical-align:3px}
+.remrow{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:54px;border-bottom:1px solid var(--rule)}.remrow input[type=time]{max-width:150px;font:inherit;color:var(--indigo);background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:6px 10px}
+.remdays{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 4px}.remdays button{width:44px;height:44px;border-radius:50%;border:1px solid var(--rule);background:var(--surface);color:var(--muted);font-weight:600}.remdays button[aria-pressed=true]{background:var(--indigo);border-color:var(--indigo);color:var(--surface)}
+.remopen{display:flex;border:1px solid var(--rule);border-radius:999px;overflow:hidden;margin:8px 0 0}.remopen button{flex:1;min-height:40px;font-weight:600;font-size:14px;color:var(--muted)}.remopen button[aria-pressed=true]{background:var(--indigo-soft);color:var(--indigo)}.remsub{font-size:16px;margin:12px 0 0}
+/* ☰ › Downloads (the iPhone app) */
+.dlnote{font-size:14px;color:var(--muted);text-align:center;margin:0 0 14px}#dlBody h2 .cnt{color:var(--muted);font-weight:400;font-size:17px}.dlrow{gap:10px;min-height:58px}.dlw{flex:1;min-width:0;padding:8px 0}.dlw small{display:block;font-size:13px;color:var(--muted);margin-top:2px}.dlok{width:22px;height:22px;stroke:var(--ok,#1F6B3A);fill:none;stroke-width:2}.dlbar{width:80px;height:6px;border-radius:3px;background:var(--rule);overflow:hidden}.dlbar span{display:block;height:6px;background:var(--indigo)}.dlget{padding:6px 14px;font-size:14px;border-radius:999px}
 .page .srcof{margin:-4px 0 8px;color:var(--muted);font-size:14px}   /* the work whose sources these are, under "Sources" */
 .field{margin:14px 0}
 .field label{display:block;font-size:14px;color:var(--muted);margin-bottom:6px}
@@ -446,7 +454,7 @@ body.gpf #rBody{padding-bottom:120px}body.gpf .toast{bottom:calc(84px + env(safe
  <symbol id="i-group" viewBox="0 0 24 24"><circle cx="12" cy="7.5" r="3"/><path d="M6.5 19.5c0-3.2 2.5-5.5 5.5-5.5s5.5 2.3 5.5 5.5"/><circle cx="5" cy="10" r="2.2"/><path d="M1.5 18.5c0-2.4 1.5-4.1 3.5-4.1"/><circle cx="19" cy="10" r="2.2"/><path d="M22.5 18.5c0-2.4-1.5-4.1-3.5-4.1"/></symbol>
  <symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5.5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="18.5" r="2.5"/><path d="M8.2 10.8l7.6-4.1M8.2 13.2l7.6 4.1"/></symbol>
  <symbol id="i-tour" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M9.6 9.5a2.5 2.5 0 1 1 3.4 2.3c-.6.3-1 .8-1 1.5v.6"/><circle cx="12" cy="16.8" r=".6"/></symbol>
- <symbol id="i-text" viewBox="0 0 24 24"><path d="M4 7V5h16v2M12 5v14M9 19h6"/></symbol>
+ <symbol id="i-text" viewBox="0 0 24 24"><path d="M4 7V5h16v2M12 5v14M9 19h6"/></symbol><symbol id="i-chev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol><symbol id="i-bin" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></symbol><symbol id="i-dl" viewBox="0 0 24 24"><path d="M12 4v11M7.5 10.5L12 15l4.5-4.5M5 19h14"/></symbol>
 </svg>
 
 <!-- LIBRARY -->
@@ -543,6 +551,13 @@ body.gpf #rBody{padding-bottom:120px}body.gpf .toast{bottom:calc(84px + env(safe
  <div class="bar"><div class="wrap"><button class="ib hback" data-back aria-label="वापस"><svg><use href="#i-back"/></svg></button><span class="grow"></span><div class="sz"><button class="szm" aria-label="छोटा अक्षर">A<sup>−</sup></button><button class="szp" aria-label="बड़ा अक्षर">A<sup>+</sup></button></div><div class="lyr uilang"><button data-u="hi">हिं</button><button data-u="en" class="lat">En</button></div><button class="ib hsearch" data-hsearch aria-label="खोजें"><svg><use href="#i-search"/></svg></button><button class="ib hmenu" data-hmenu aria-label="मेनू"><svg><use href="#i-menu"/></svg></button></div></div>
  <div class="wrap"><div class="hero ptitle"><h1 data-en="More settings">और सेटिंग</h1></div></div>
  <div class="wrap zoomable" id="setBody"></div>
+</section>
+
+<!-- DOWNLOADS (the iPhone app only: ☰ › Downloads) -->
+<section id="downloads" class="view page">
+ <div class="bar"><div class="wrap"><button class="ib hback" data-back aria-label="वापस"><svg><use href="#i-back"/></svg></button><span class="grow"></span><div class="sz"><button class="szm" aria-label="छोटा अक्षर">A<sup>−</sup></button><button class="szp" aria-label="बड़ा अक्षर">A<sup>+</sup></button></div><div class="lyr uilang"><button data-u="hi">हिं</button><button data-u="en" class="lat">En</button></div><button class="ib hsearch" data-hsearch aria-label="खोजें"><svg><use href="#i-search"/></svg></button><button class="ib hmenu" data-hmenu aria-label="मेनू"><svg><use href="#i-menu"/></svg></button></div></div>
+ <div class="wrap"><div class="hero ptitle"><h1 data-en="Downloads">डाउनलोड</h1></div></div>
+ <div class="wrap zoomable" id="dlBody"></div>
 </section>
 
 <!-- VIDHI -->

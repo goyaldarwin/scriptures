@@ -379,6 +379,14 @@ async def main():
               const left = (S.settings.hideShelves || []).length, lp = libPath; libPath = []; show('library'); const cards = document.querySelectorAll('#libList .lcard').length;
               delete S.settings.hideShelves; save(); libPath = lp; renderLibrary(); return [left, ids.length, cards]; })()""")
             check(f'{tag}: hiding shelves hides their cards, one always stays', hid[0] == hid[1] - 1 and hid[2] == 1, hid)
+            # the library's More settings folds (PLAYBOOK §9): Shelves open when the page opens, a tap closes it and leaves its line
+            # saying how it is set; what only the iPhone app has (Daily reading, ☰ › Downloads) is not on the website
+            fo = await ev("""(() => { show('settings'); const open = document.querySelectorAll('#setBody [id^=ssh-]').length === LIB.length && !!document.querySelector('#setBody .fold.open [data-fold=sh]');
+              document.querySelector('#setBody [data-fold=sh]').click(); const shut = !document.querySelector('#setBody [id^=ssh-]') && /\\d/.test(document.querySelector('#setBody .foldh small').textContent);
+              show('settings'); const again = document.querySelectorAll('#setBody [id^=ssh-]').length === LIB.length;
+              mainMenu(); const noDl = !document.querySelector('#sheetBody [data-m=dl]'); closeSheet();
+              return [open, shut, again, !document.querySelector('#setBody [data-fold=dr], #setBody #srem'), noDl]; })()""")
+            check(f'{tag}: More settings: Shelves open on arrival, folds shut with its summary; no Daily reading or Downloads on the website', all(fo), fo)
             # back goes home
             await ev("show('home')"); await pg.wait_for_timeout(300)
             check(f'{tag}: back to the work home', await ev("document.querySelector('#home').classList.contains('on')"))
@@ -1758,6 +1766,7 @@ async def main():
         await split_work(b, SHOTS)
         await group_paath(b, url, SHOTS)
         await work_switch(b, url)
+        await iphone_app(b, url)
         if NSHARD > 1 or SAMPLE is not None:   # shard 0's share of the works (or --sample's), as in the CI's order, after every check of the whole app (those change the reader's settings), as a reader who has seen the tour
             await pg.goto(url); await pg.wait_for_timeout(2500)
             await ev("(() => { S.settings.tour = 1; S.admin = 1; closeTour(); S.settings.layers.h = false; save(); })()"); await pg.reload(); await until("typeof LIB !== 'undefined' && !!LIB && LIB.length > 0 && !!document.querySelector('#libList [data-node]')", 20000)
@@ -1780,7 +1789,7 @@ async def group_paath(b, url, shots):
     said = [x for pair in re.findall(r"T\(\s*'((?:[^'\\]|\\.)*)'\s*,\s*'((?:[^'\\]|\\.)*)'", src) for x in pair]
     said += re.findall(r"toast(?:Light|Act)?\(\s*'((?:[^'\\]|\\.)*)'", src)
     priv = re.sub(r'<style>.*?</style>', '', open(os.path.join(here, 'privacy.html'), encoding='utf-8').read(), flags=re.S)
-    bad = [x for x in said if re.search(r'[Pp]hone|फ़ोन|फोन', x)] + (['privacy.html'] if re.search(r'[Pp]hone|फ़ोन|फोन', priv) else [])
+    bad = [x for x in said if re.search(r'(?<!i)[Pp]hone|फ़ोन|फोन', x)] + (['privacy.html'] if re.search(r'(?<!i)[Pp]hone|फ़ोन|फोन', priv) else [])   # iPhone is a name (the iPhone app), not a phone
     check('words: every text says device / डिवाइस, never phone / फ़ोन', len(said) > 500 and not bad, bad[:5])
     emo = [x for x in said if re.search('[\U0001F300-\U0001FAFF]', x)]
     check('words: no emoji in any text (docs/PLAYBOOK.md §6)', not emo, emo[:5])
@@ -2028,6 +2037,34 @@ async def work_switch(b, url):
       window.ytPost = () => {}; await openWork('bhaja-govindam'); await whenReady(); openReader('k', firstAu(0, IT.length - 1)); playFrom(firstAu(0, IT.length - 1)); })()""")
     await pg.wait_for_function("PL.on"); await pg.evaluate("openWork('shiv-aarti')"); await pg.wait_for_function("W && W.id === 'shiv-aarti' && !!SRC.au", timeout=15000); await pg.wait_for_timeout(700)
     check('opening another work while a recording plays stops it, with no script error', await pg.evaluate("!PL.on && !document.querySelector('#rBody .verse.now')") and not errs, '; '.join(errs[:2]))
+    await c.close()
+
+async def iphone_app(b, url):
+    """The iPhone app (apps/ios) shows this website with a bridge (window.webkit.messageHandlers.scriptures, NATIVE in app.js):
+    ☰ › Downloads (marked iPhone app) keeps a whole work; More settings › Daily reading, after Shelves, sends the reminder to
+    the app; ?today=1 opens today's verse (app/verses-<app>.json, day d mod its length, the widget's own count)."""
+    c = await b.new_context(viewport={'width': 390, 'height': 844}, is_mobile=True, has_touch=True); pg = await c.new_page(); errs = []
+    pg.on('pageerror', lambda e: None if YT_ERR(e) else errs.append(str(e)))
+    await pg.add_init_script("window.__SALUTE_MS = 0; window.__sent = []; window.webkit = {messageHandlers: {scriptures: {postMessage: m => window.__sent.push(JSON.parse(JSON.stringify(m)))}}};")
+    app = url + ('&' if '?' in url else '?') + 'app=hinduism'
+    await pg.goto(app); await pg.wait_for_function("typeof LIB !== 'undefined' && !!LIB && LIB.length > 0")
+    r = await pg.evaluate("""(async () => { S.settings.tour = 1; save(); closeTour(); mainMenu(); const dl = document.querySelector('#sheetBody [data-m=dl]'); const menu = [...document.querySelectorAll('#sheetBody .menu > button, #sheetBody .menu > .menusw')].map(b => b.dataset.m || (b.dataset.tour != null ? 'tour' : 'sw'));
+      closeSheet(); show('settings'); const order = [...document.querySelectorAll('#setBody .foldh')].map(b => b.dataset.fold).join(',');
+      document.querySelector('#setBody [data-fold=dr]').click(); const sw = document.getElementById('srem'); sw.checked = true; sw.onchange({target: sw});
+      const sent = window.__sent.filter(m => m.type === 'reminder').pop() || {};
+      return [!!dl && /iPhone/.test(dl.textContent), menu.indexOf('dl') === menu.indexOf('share') + 1, order, sent.on === true && sent.hour === 6 && sent.days.length === 7 && /resume=1/.test(sent.path)]; })()""")
+    check('iPhone app: ☰ › Downloads after Share the app; More settings: Shelves then Daily reading, which sends the reminder', r[0] and r[1] and r[2] == 'sh,dr' and r[3], r)
+    d = await pg.evaluate("""(async () => { await openWork('ramraksha'); show('downloads'); await new Promise(r => setTimeout(r, 300));
+      await downloadWork('ramraksha'); const m = await dlMap(); const c = await caches.open('lib-v1');
+      const kept = (await Promise.all(m.works.ramraksha[1].map(f => c.match('library/' + f + '.json')))).every(Boolean);
+      const shown = /Ram Raksha|रामरक्षा/.test(document.querySelector('#dlBody .lcard').textContent);
+      await removeDownload('ramraksha'); const gone = !(await c.match('library/' + m.works.ramraksha[1][0] + '.json')) && !DEVS.dl.ramraksha;
+      return [kept, shown, gone]; })()""")
+    check('iPhone app: Download keeps every file of a work for reading offline, lists it, and Remove takes it away', all(d), d)
+    await pg.goto(app + '&today=1'); await pg.wait_for_function("typeof CURVIEW !== 'undefined' && CURVIEW === 'reader' && !!W", timeout=20000)
+    t = await pg.evaluate("""(async () => { const v = await todayVerse(); return [!!v && W.id === v.w && !!document.querySelector('#rBody .verse'), !/today=1/.test(location.search)]; })()""")
+    check("iPhone app: ?today=1 opens today's verse in the reader, and leaves the address", all(t), t)
+    check('iPhone app: no script error', not errs, '; '.join(errs[:2]))
     await c.close()
 
 async def split_work(b, shots):

@@ -29,6 +29,8 @@ const TT = o => o ? (typeof o === 'string' ? o : T(o.hi, o.en || o.hi)) : '';
 
 /* ---------------- loading ---------------- */
 const BUNDLE = window.__BUNDLE || null;            // offline file / claude.ai link carry everything inside
+// the iPhone app's bridge (apps/ios; what it carries: nativeSend below); null on the website and on Android
+const NATIVE = (() => { try { return window.webkit.messageHandlers.scriptures || null; } catch (e) { return null; } })();
 async function getJSON(path){
   if (BUNDLE){ const v = BUNDLE.files[path]; if (v) return v; throw new Error('missing ' + path); }
   const r = await fetch('library/' + path + '.json', {cache: 'no-cache'}); if (!r.ok) throw new Error(path); return r.json();
@@ -178,13 +180,13 @@ function toastAct(msg, label, fn){ const t = $('#toast'); t.innerHTML = esc(msg)
 // a message in the white capsule of "Finished · ▶ Play on", without a button
 function toastLight(msg, ms){ const t = $('#toast'); t.textContent = msg; t.classList.add('on', 'act'); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('on', 'act'), ms || 4000); }
 function toast(msg){ $('#toast').classList.remove('act'); const t = $('#toast'); t.textContent = msg; t.classList.add('on'); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('on'), 2600); }
-function applyLang(){ const en = LANG() === 'en'; document.documentElement.lang = en ? 'en' : 'hi';
+function applyLang(){ const en = LANG() === 'en'; document.documentElement.lang = en ? 'en' : 'hi'; if (NATIVE && applyLang.ui !== S.settings.ui){ applyLang.ui = S.settings.ui; nativeSend({type: 'widget', lang: S.settings.ui === 'hi' ? 'hi' : 'en'}); }   // the iPhone widget follows हिं · En
   $$('[data-en]').forEach(el => { if (el.dataset.hi == null) el.dataset.hi = el.innerHTML; el.innerHTML = en ? el.dataset.en : el.dataset.hi; });
   $$('[data-en-ph]').forEach(el => { if (el.dataset.hiPh == null) el.dataset.hiPh = el.placeholder; el.placeholder = en ? el.dataset.enPh : el.dataset.hiPh; }); }
 function applyTheme(){ const r = document.documentElement; if (S.settings.theme === 'auto') r.removeAttribute('data-theme'); else r.setAttribute('data-theme', S.settings.theme); r.style.setProperty('--verse-size', S.settings.size + 'px'); r.style.setProperty('--mean-size', Math.round(S.settings.size * 0.78 * 10) / 10 + 'px'); r.style.setProperty('--ui-zoom', (1 + (S.settings.size - 21) * 0.025).toFixed(3));
   const m = document.querySelector('meta[name=theme-color]'); if (m) m.setAttribute('content', S.settings.theme === 'dark' ? '#14130F' : '#2B3A8C'); }   // the phone's own bar dark too at night   // A−/A+ also scale the library and work pages
 let FROMV = 'library';   // the page a page was opened from: More settings opened from the library searches the library
-function show(id, push = true, from){ { const was = LANG(); if (from) FROMV = from; else if (id !== CURVIEW && !['settings', 'bookmarks', 'vidhi', 'search'].includes(CURVIEW)) FROMV = CURVIEW; CURVIEW = id; if (LANG() !== was) applyLang(); }
+function show(id, push = true, from){ { const was = LANG(); if (from) FROMV = from; else if (id !== CURVIEW && !['settings', 'bookmarks', 'vidhi', 'search', 'downloads'].includes(CURVIEW)) FROMV = CURVIEW; CURVIEW = id; if (LANG() !== was) applyLang(); }
   if (push && history.state) history.replaceState(Object.assign({}, history.state, {y: scrollY}), '');   // the height of the page left, for Back (not the reader: it returns to its verse)
   $$('.view').forEach(v => v.classList.toggle('on', v.id === id)); if (push) history.pushState(snap(id), ''); else history.replaceState(snap(id), ''); if (id !== 'reader') window.scrollTo(0, 0); onView(id); }
 // Every page is an entry in the browser's history that carries where you are: the page, the open work and the library
@@ -209,7 +211,7 @@ async function restore(st){
 function back(){ history.back(); }
 // Back with a drawer open closes the drawer and stays on the page (its entry is put back)
 window.addEventListener('popstate', e => { if ($('#sheet').classList.contains('on')){ closeSheet(); history.pushState(snap(CURVIEW), ''); return; } const st = e.state; popping = popping.then(() => restore(st)); });
-function onView(id){ if (PL.on) pSub(); backPill();   /* “Back to …” belongs to the reader of the work open: drawn again (or hidden) on every screen */ if (id === 'library') renderLibrary(); if (id === 'home') renderHome(); if (id === 'bookmarks') renderBookmarks(); if (id === 'settings') renderSettings(); if (id === 'vidhi') renderVidhi(); wake(id === 'reader'); if (id === 'search') setTimeout(() => $('#q').focus(), 50); }
+function onView(id){ if (PL.on) pSub(); backPill();   /* “Back to …” belongs to the reader of the work open: drawn again (or hidden) on every screen */ if (id === 'library') renderLibrary(); if (id === 'home') renderHome(); if (id === 'bookmarks') renderBookmarks(); if (id === 'settings'){ SETSEC = 'sh'; renderSettings(); } if (id === 'downloads') renderDownloads(); if (id === 'vidhi') renderVidhi(); wake(id === 'reader'); if (id === 'search') setTimeout(() => $('#q').focus(), 50); }
 $$('[data-back]').forEach(b => b.onclick = back);
 $$('[data-go]').forEach(b => b.onclick = () => show(b.dataset.go));
 function openSheet(html){ $('#sheetBody').innerHTML = html; $$('#sheetBody [data-tour]').forEach(b => b.onclick = () => { closeSheet(); startTour(); }); $('#sheet').classList.add('on'); $('#scrim').classList.add('on'); $('#sheet').scrollTop = 0; }
@@ -223,6 +225,87 @@ function openSheet(html){ $('#sheetBody').innerHTML = html; $$('#sheetBody [data
 function closeSheet(){ $('#sheet').classList.remove('on'); $('#scrim').classList.remove('on'); $$('.w.sel, .mw.sel').forEach(w => w.classList.remove('sel')); }
 $('#scrim').onclick = () => closeSheet();
 function sw(id, label, sub, on, icon){ return '<label class="sw">' + (icon ? '<svg class="swic"><use href="#i-' + icon + '"/></svg>' : '') + '<span' + (icon ? ' style="flex:1"' : '') + '>' + label + (sub ? '<small>' + sub + '</small>' : '') + '</span><span class="tg"><input type="checkbox" id="' + id + '"' + (on ? ' checked' : '') + '><span></span></span></label>'; }
+
+/* The iPhone app (apps/ios, docs/APPS.md) shows this website in its own web view and adds what only an installed app can do.
+   Its bridge is window.webkit.messageHandlers.scriptures; NATIVE is null on the website and on Android, so everything below
+   marked "iPhone app" is shown only there. To the app: {type: 'reminder', …} (schedule or cancel the daily reminder),
+   {type: 'share', text} (the phone's share sheet), {type: 'widget', lang} (the widget's language). From the app:
+   window.__native({type: 'reminder-denied'}) when the phone does not allow notifications. */
+function nativeSend(msg){ if (NATIVE) try { NATIVE.postMessage(msg); } catch (e) {} }
+// what belongs to this phone only (never synced with the reader's other devices): the works downloaded, the daily reminder
+const DEVK = 'scriptures-device';
+const DEVS = (() => { try { return Object.assign({dl: {}, rem: null}, JSON.parse(localStorage.getItem(DEVK) || '{}')); } catch (e) { return {dl: {}, rem: null}; } })();
+function devSave(){ try { localStorage.setItem(DEVK, JSON.stringify(DEVS)); } catch (e) {} }
+const mb = b => b < 1e6 ? T('लगभग ' + DEV(Math.max(0.1, Math.round(b / 1e5) / 10)) + ' MB', 'about ' + Math.max(0.1, Math.round(b / 1e5) / 10) + ' MB') : T('लगभग ' + DEV(Math.round(b / 1e6)) + ' MB', 'about ' + Math.round(b / 1e6) + ' MB');
+// today's verse (app/verses-<app>.json, made by build.py): day d, local days since 2000-01-01, shows verse d mod the list's length;
+// the widget (apps/ios/Widget) counts the same way, so the widget, the reminder and the app agree
+const APPID = () => new URLSearchParams(location.search).get('app') || 'hinduism';
+const dayNo = (d = new Date()) => Math.floor((Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) - Date.UTC(2000, 0, 1)) / 864e5);
+async function todayVerse(){ try { const L = await (await fetch('app/verses-' + APPID() + '.json', {cache: 'no-cache'})).json(); return L.length ? L[dayNo() % L.length] : null; } catch (e) { return null; } }
+function findWork(id){ let f = null; (function walk(ns){ (ns || []).forEach(n => { if (n.work === id) f = n; else if (!f) walk(n.children); }); })(LIB); return f; }
+/* ☰ › Downloads (iPhone app): a work downloaded is every library file it reads (app/downloads.json), fetched once so the service
+   worker keeps them (its LIB cache); it then opens without the internet and takes corrections when the phone is next online.
+   Works opened recently are listed under it: what was opened is already readable offline, Download keeps the whole work. */
+let DLMAP = null, DLBUSY = {};
+async function dlMap(){ if (!DLMAP) try { DLMAP = await (await fetch('app/downloads.json', {cache: 'no-cache'})).json(); } catch (e) { DLMAP = null; } return DLMAP; }
+async function downloadWork(id){
+  const m = await dlMap(); if (!m || !m.works[id] || DLBUSY[id] != null) return;
+  const files = m.shared.concat(m.works[id][1]); let done = 0, bad = 0; DLBUSY[id] = 0; renderDownloads();
+  for (let k = 0; k < files.length; k += 6){
+    await Promise.all(files.slice(k, k + 6).map(f => fetch('library/' + f + '.json', {cache: 'no-cache'}).then(r => { if (!r.ok) bad++; return r.ok && caches.open('lib-v1').then(c => c.put('library/' + f + '.json', r)); }).catch(() => { bad++; })));
+    done = Math.min(files.length, k + 6); DLBUSY[id] = done / files.length; const bar = document.querySelector('[data-dlbar="' + id + '"]'); if (bar) bar.style.width = Math.round(DLBUSY[id] * 100) + '%';
+  }
+  delete DLBUSY[id];
+  if (bad){ toast(T('डाउनलोड पूरा नहीं हुआ। इंटरनेट जाँचकर फिर करें।', 'The download did not finish. Check the internet and try again.')); }
+  else { DEVS.dl[id] = {b: m.works[id][0], at: Date.now()}; devSave(); }
+  if (CURVIEW === 'downloads') renderDownloads();
+}
+async function removeDownload(id){
+  const m = await dlMap(); delete DEVS.dl[id]; devSave();
+  if (m && m.works[id]) try { const c = await caches.open('lib-v1'); await Promise.all(m.works[id][1].map(f => c.delete('library/' + f + '.json'))); } catch (e) {}
+  renderDownloads();
+}
+async function renderDownloads(){
+  const m = await dlMap(), body = $('#dlBody'); if (!body) return;
+  const title = id => { const n = findWork(id); return n ? TT(n.title) : id; };
+  const kept = Object.keys(DEVS.dl).filter(id => findWork(id)), busy = Object.keys(DLBUSY).filter(id => !kept.includes(id));
+  const total = kept.reduce((a, id) => a + (DEVS.dl[id].b || 0), 0);
+  const recent = Object.keys(S.w || {}).filter(id => findWork(id) && !kept.includes(id) && !busy.includes(id) && S.w[id].at).sort((a, b) => S.w[b].at - S.w[a].at).slice(0, 5);
+  const row = (id, meta, end) => '<div class="lrow dlrow"><span class="dlw"><span>' + esc(title(id)) + '</span><small>' + meta + '</small></span>' + end + '</div>';
+  const bin = id => '<button class="lbk" data-dlrm="' + esc(id) + '" aria-label="' + esc(T('हटाएँ: ', 'Remove: ') + title(id)) + '"><svg><use href="#i-bin"/></svg></button>';
+  let h = '<p class="dlnote">' + T('डाउनलोड की गई रचनाएँ बिना इंटरनेटके पढ़ी जाती हैं।', 'Downloaded works read without the internet.') + '</p>';
+  if (kept.length || busy.length){
+    h += '<h2>' + T('डाउनलोड की गईं', 'Downloaded') + ' <span class="cnt">' + DEV(kept.length) + (total ? ' · ' + mb(total) : '') + '</span></h2><div class="lcard">' +
+      kept.map(id => row(id, mb(DEVS.dl[id].b) + ' · ' + T('डाउनलोड हो गई', 'downloaded'), '<svg class="dlok" role="img" aria-label="' + T('डाउनलोड हो गई', 'Downloaded') + '"><use href="#i-ok"/></svg>' + bin(id))).join('') +
+      busy.map(id => row(id, (m && m.works[id] ? mb(m.works[id][0]) + ' · ' : '') + T('डाउनलोड हो रही है', 'downloading'), '<span class="dlbar"><span data-dlbar="' + esc(id) + '" style="width:' + Math.round(DLBUSY[id] * 100) + '%"></span></span>')).join('') + '</div>';
+  }
+  if (recent.length) h += '<h2>' + T('हालमें खोली गईं', 'Opened recently') + '</h2><div class="lcard">' +
+    recent.map(id => row(id, T('जो खोला वह बिना इंटरनेटके भी', 'What you opened reads offline') + (m && m.works[id] ? ' · ' + T('पूरी ', 'whole ') + mb(m.works[id][0]) : ''), '<button class="btn ghost dlget" data-dlget="' + esc(id) + '">' + T('डाउनलोड', 'Download') + '</button>')).join('') + '</div>';
+  if (!kept.length && !busy.length && !recent.length) h += '<p class="dlnote">' + T('कोई रचना खोलें; वह यहाँ दिखेगी।', 'Open a work and it shows here.') + '</p>';
+  h += '<p class="dlnote">' + T('सुननेके लिए इंटरनेट चाहिए: पाठ YouTube से चलते हैं।', 'Playing needs the internet: the recordings play from YouTube.') + '</p><div style="height:50px"></div>';
+  body.innerHTML = h;
+  $$('#dlBody [data-dlget]').forEach(b => b.onclick = () => downloadWork(b.dataset.dlget));
+  $$('#dlBody [data-dlrm]').forEach(b => b.onclick = () => askYes(T('यह रचना इस डिवाइससे हटेगी; इंटरनेटसे फिर खुलेगी।', 'This work will be removed from this device; it still opens with the internet.'), T('हाँ, हटाएँ', 'Yes, remove'), () => removeDownload(b.dataset.dlrm)));
+}
+/* Daily reading (iPhone app; ☰ › More settings, after Shelves): the phone itself reminds at the time and on the days chosen,
+   with or without the internet. Tapping it opens the work last read where it was left (?resume=1), or today's verse (?today=1). */
+const REM0 = {on: false, h: 6, m: 30, days: [1, 1, 1, 1, 1, 1, 1], opens: 'left'};
+const rem = () => Object.assign({}, REM0, DEVS.rem || {});
+function remSend(){
+  const r = rem(), n = S.work && findWork(S.work);
+  nativeSend({type: 'reminder', on: r.on, hour: r.h, minute: r.m, days: r.days, title: T('शास्त्र', 'Scriptures'),
+    body: r.opens === 'today' ? T('आजका पद आपकी प्रतीक्षामें है।', "Today's verse is waiting for you.") : n ? T('पाठका समय: ', 'Time for your reading: ') + TT(n.title) : T('पाठका समय।', 'Time for your reading.'),
+    path: '/?app=' + encodeURIComponent(APPID()) + (r.opens === 'today' ? '&today=1' : '&resume=1')});
+}
+window.__native = ev => {
+  if (ev && ev.type === 'reminder-denied'){ DEVS.rem = Object.assign(rem(), {on: false}); devSave(); if (CURVIEW === 'settings') renderSettings();
+    toast(T('सूचनाएँ बंद हैं: iPhone की Settings › Scriptures › Notifications में चालू करें।', 'Notifications are off: turn them on in the iPhone’s Settings › Scriptures › Notifications.')); }
+};
+// a section of More settings that opens and closes (one open at a time, Shelves open when the page opens): its name and a line
+// saying how it is set, so every setting is a tap away rather than a scroll (foldSec)
+let SETSEC = 'sh';
+const foldSec = (key, name, sum, inner, badge) => '<div class="fold' + (SETSEC === key ? ' open' : '') + '"><button class="foldh" data-fold="' + key + '" aria-expanded="' + (SETSEC === key) + '"><svg class="chev"><use href="#i-chev"/></svg><span class="grow"><span class="fn">' + name + (badge || '') + '</span><small>' + sum + '</small></span></button>' + (SETSEC === key ? '<div class="foldb">' + inner + '</div>' : '') + '</div>';
+const iosBadge = () => ' <span class="iosb">' + T('iPhone ऐप', 'iPhone app') + '</span>';
 
 /* ---------------- wake lock ---------------- */
 let wl = null;
@@ -922,6 +1005,7 @@ function mainMenu(){
     (S.timing.on && inWork ? '<div class="menusw"><label class="sw tsw"><svg class="swic" style="stroke:var(--saffron)"><use href="#i-clock"/></svg><span style="flex:1">' + T('ऑडियोका समय', 'Audio timing') + '</span><span class="tg"><input type="checkbox" id="mtm" checked><span></span></span></label></div>' + (SRC.au && Object.keys(myStarts()).filter(id => ID[id] != null).length ? '<button data-m="tclear" class="tsaf"><svg><use href="#i-undo"/></svg>' + T('मेरे बदलाव हटाएँ', 'Clear adjustments') + '</button>' : '') : '') +
     (gpOn() ? '<button data-m="group"><svg><use href="#i-group"/></svg>' + T('सामूहिक पाठ', 'Group paath') + (GP.role ? ' <span class="gpdot"></span>' : '') + '</button>' : '') +
     '<button data-m="share"><svg><use href="#i-share"/></svg>' + T('ऐप साझा करें', 'Share the app') + '</button>' +
+    (NATIVE ? '<button data-m="dl"><svg><use href="#i-dl"/></svg><span class="grow">' + T('डाउनलोड', 'Downloads') + '</span>' + iosBadge() + '</button>' : '') +
     '<button data-tour><svg><use href="#i-tour"/></svg>' + LB.tour() + '</button>' +
     '<button data-m="set"><svg><use href="#i-set"/></svg>' + LB.more() + '</button></div>');
   if ($('#mtm')) $('#mtm').onchange = async () => { S.timing.on = false; save(); applyTiming(); stopAudio(); closeSheet(); await loadSources(); if (CURVIEW === 'reader') refreshReader(); if (CURVIEW === 'settings') renderSettings(); toast(T('ऑडियोका समय: बंद', 'Audio timing: off')); };   // while on, ☰ turns it off
@@ -931,7 +1015,7 @@ $('#rMore').onclick = mainMenu;
 $('#sheetBody').addEventListener('click', ev => {
   const b = ev.target.closest('[data-m]'); if (!b) return;
   const m = b.dataset.m; closeSheet();
-  if (m === 'bm') show('bookmarks'); if (m === 'set') show('settings'); if (m === 'tclear') clearTimingAsk(); if (m === 'share') shareApp(); if (m === 'group') gpSheet();
+  if (m === 'bm') show('bookmarks'); if (m === 'set') show('settings'); if (m === 'tclear') clearTimingAsk(); if (m === 'share') shareApp(); if (m === 'group') gpSheet(); if (m === 'dl') show('downloads');
 });
 // ☰ › Share the app: one short line and one link, <site>/get, which sends an Android phone to the store app
 // (library/apps.json → "store") and anything else to the website; chat apps show the site's card under it (title, the
@@ -942,6 +1026,7 @@ async function shareApp(){
   try { first = Object.keys(await getJSON('apps')).find(k => !k.startsWith('_')) || ''; } catch (e) {}
   const link = location.origin + '/get' + (app && app !== first ? '?app=' + encodeURIComponent(app) : '');
   const text = T('शास्त्र — पढ़ें, अर्थ समझें और पाठ सुनें। निःशुल्क, बिना विज्ञापन।', 'Scriptures — read, understand and listen. Free, no ads.') + '\n' + link;   // the card under the link says what is inside
+  if (NATIVE){ nativeSend({type: 'share', text}); return; }   // the iPhone app: the phone's own share sheet
   try { if (navigator.share){ await navigator.share({title: T('शास्त्र', 'Scriptures'), text}); return; } } catch (e) { if (e && e.name === 'AbortError') return; }
   try { await navigator.clipboard.writeText(text); toast(T('लिंक कॉपी हो गया — अब कहीं भी चिपकाएँ', 'Copied — paste it anywhere')); } catch (e) { toast(link); }
 }
@@ -1915,6 +2000,7 @@ async function openWork(id, noShow){
       WREADY = Promise.all([loadSources('meanings'), loadGlossaries()]).then(() => { if (W !== w) return; if (BYPART()){ const l = WS().last; loadPart(l && IT[l.i] ? IT[l.i].p : 0); } })   // the part “Continue” opens
         .finally(() => { if (W === w) wReady = true; });
     }
+    if (S.work !== id && rem().on && rem().opens === 'left'){ S.work = id; remSend(); }   // the reminder names the work last read
     S.work = id; WS().at = Date.now(); save();   // when it was last used: the shelf lists recent works first
   } catch (e) { const off = navigator.onLine === false || await fetch('library/.ping?' + Date.now(), {cache: 'no-store'}).then(() => false, () => true);   // offline: not even a probe gets through
     toast(off ? T('इंटरनेट नहीं है — यह ग्रन्थ इस डिवाइसपर पहले खोला नहीं गया', 'No internet — this work has not been opened on this device yet') : T('यह ग्रन्थ नहीं खुल सका', 'Could not open this work')); await coverOff(); return; }
@@ -2317,16 +2403,36 @@ function renderSettings(){   // the "More settings" page: the rare things only �
   if ($('#sContact')) $('#sContact').onclick = contactSheet;
   $$('[data-src]').forEach(s => s.onchange = async () => { const c = S.src[W.id] = S.src[W.id] || {}; c[s.dataset.src] = s.value; save(); if (s.dataset.src === 'au') stopAudio(); await loadSources(); IDX = null; toast(T('स्रोत बदला', 'Source changed')); });
 }
-// the library's More settings: a switch per shelf (genre card), on = shown on the library page; at least one stays on.
-// A hidden shelf's works are still found by search and opened from bookmarks
+// the library's More settings: Shelves, a switch per shelf (genre card), on = shown on the library page, at least one stays on
+// (a hidden shelf's works are still found by search and opened from bookmarks); Daily reading (the iPhone app); Help.
+// Shelves and Daily reading fold (foldSec): one open at a time, Shelves open when the page opens
 function renderLibSettings(){
-  $('#setBody').innerHTML = '<h2>' + T('शेल्फ़', 'Shelves') + '</h2>' + LIB.map(c => sw('ssh-' + c.id, TT(c.title), '', !shelfHidden(c.id))).join('') +
-    '<h2>' + T('सहायता', 'Help') + '</h2><div class="acts"><a class="btn ghost" href="privacy.html" target="_blank" rel="noopener">' + T('गोपनीयता', 'Privacy') + '</a><button class="btn ghost" id="sContact">' + T('संपर्क करें', 'Contact us') + '</button></div>' +
+  const shown = LIB.filter(c => !shelfHidden(c.id)).length;
+  const shSum = shown === LIB.length ? T('सभी ' + DEV(LIB.length) + ' लाइब्रेरीमें दिखते हैं', 'All ' + LIB.length + ' shown on the library page') : T(DEV(LIB.length) + ' में से ' + DEV(shown) + ' दिखते हैं', shown + ' of ' + LIB.length + ' shown on the library page');
+  let h = foldSec('sh', T('शेल्फ़', 'Shelves'), shSum, LIB.map(c => sw('ssh-' + c.id, TT(c.title), '', !shelfHidden(c.id))).join(''));
+  if (NATIVE){
+    const r = rem(), D = [['र', 'S', 'रविवार', 'Sunday'], ['सो', 'M', 'सोमवार', 'Monday'], ['मं', 'T', 'मंगलवार', 'Tuesday'], ['बु', 'W', 'बुधवार', 'Wednesday'], ['गु', 'T', 'गुरुवार', 'Thursday'], ['शु', 'F', 'शुक्रवार', 'Friday'], ['श', 'S', 'शनिवार', 'Saturday']];
+    const hm = String(r.h).padStart(2, '0') + ':' + String(r.m).padStart(2, '0'), n = r.days.filter(Boolean).length;
+    const tm = new Date(2000, 0, 1, r.h, r.m).toLocaleTimeString(S.settings.ui === 'hi' ? 'hi-IN' : 'en-US', {hour: 'numeric', minute: '2-digit'});
+    const sum = !r.on ? T('बंद', 'Off') : T('चालू', 'On') + ' · ' + tm + ' · ' + (n === 7 ? T('हर दिन', 'every day') : T('सप्ताहमें ' + DEV(n) + ' दिन', n + ' days a week'));
+    h += foldSec('dr', T('दैनिक पाठ', 'Daily reading'), sum, sw('srem', T('हर दिन याद दिलाएँ', 'Remind me each day'), T('डिवाइस स्वयं याद दिलाता है, इंटरनेटके बिना भी', 'The device reminds you itself, with or without the internet'), r.on) +
+      (r.on ? '<div class="remrow"><label for="srt">' + T('समय', 'Time') + '</label><input type="time" id="srt" value="' + hm + '"></div>' +
+        '<p class="remsub">' + T('दिन', 'Days') + '</p><div class="remdays">' + D.map((d, i) => '<button data-rd="' + i + '" aria-pressed="' + !!r.days[i] + '" aria-label="' + T(d[2], d[3]) + '">' + T(d[0], d[1]) + '</button>').join('') + '</div>' +
+        '<p class="remsub">' + T('याद दिलानेपर खुले', 'The reminder opens') + '</p><div class="remopen">' + [['left', T('जहाँ छोड़ा था', 'Where I left off')], ['today', T('आजका पद', "Today's verse")]].map(([k, l]) => '<button data-ro="' + k + '" aria-pressed="' + (r.opens === k) + '">' + l + '</button>').join('') + '</div>' : ''), iosBadge());
+  }
+  h += '<h2>' + T('सहायता', 'Help') + '</h2><div class="acts"><a class="btn ghost" href="privacy.html" target="_blank" rel="noopener">' + T('गोपनीयता', 'Privacy') + '</a><button class="btn ghost" id="sContact">' + T('संपर्क करें', 'Contact us') + '</button></div>' +
     '<div style="height:50px"></div>';
-  LIB.forEach(c => { const el = document.getElementById('ssh-' + c.id); el.onchange = () => {
+  $('#setBody').innerHTML = h;
+  $$('#setBody [data-fold]').forEach(b => b.onclick = () => { SETSEC = SETSEC === b.dataset.fold ? null : b.dataset.fold; renderLibSettings(); });
+  LIB.forEach(c => { const el = document.getElementById('ssh-' + c.id); if (el) el.onchange = () => {
     const h = new Set(S.settings.hideShelves || []);
     if (el.checked) h.delete(c.id); else if (LIB.filter(x => !h.has(x.id)).length <= 1){ el.checked = true; toast(T('कम-से-कम एक शेल्फ़ दिखेगा', 'At least one shelf stays shown')); return; } else h.add(c.id);
-    S.settings.hideShelves = [...h]; if (!h.size) delete S.settings.hideShelves; save(); }; });
+    S.settings.hideShelves = [...h]; if (!h.size) delete S.settings.hideShelves; save(); renderLibSettings(); }; });
+  const setRem = ch => { DEVS.rem = Object.assign(rem(), ch); devSave(); remSend(); renderLibSettings(); };
+  if ($('#srem')) $('#srem').onchange = e => setRem({on: e.target.checked});
+  if ($('#srt')) $('#srt').onchange = e => { const [hh, mm] = (e.target.value || '').split(':').map(Number); if (hh >= 0 && mm >= 0) setRem({h: hh, m: mm}); };
+  $$('#setBody [data-rd]').forEach(b => b.onclick = () => { const d = rem().days.slice(), i = +b.dataset.rd; d[i] = d[i] ? 0 : 1; if (!d.some(Boolean)){ toast(T('कम-से-कम एक दिन चुनें', 'Choose at least one day')); return; } setRem({days: d}); });
+  $$('#setBody [data-ro]').forEach(b => b.onclick = () => setRem({opens: b.dataset.ro}));
   $('#sContact').onclick = contactSheet;
 }
 /* timing review: ☰ › More settings › Audio timing. While it is on, each verse shows its times and “Starts now” / “Ends now” (markBar), and the player bar the ± step;
@@ -2935,6 +3041,7 @@ function gpProbe(c){
 }
 async function gpShare(){
   const link = gpLink(), text = T('सामूहिक पाठसे जुड़ें: ', 'Join the group paath: ') + link;
+  if (NATIVE){ nativeSend({type: 'share', text}); return; }   // the iPhone app: the phone's own share sheet
   try { if (navigator.share){ await navigator.share({title: T('सामूहिक पाठ', 'Group paath'), text}); return; } } catch (e) { if (e && e.name === 'AbortError') return; }
   try { await navigator.clipboard.writeText(link); toast(T('लिंक कॉपी हो गया', 'Link copied')); } catch (e) { toast(link); }
 }
@@ -3028,9 +3135,15 @@ function qrSVG(text, label){ const M = qrMatrix(text), N = M.length; let d = '';
   // a link may name a work (?w=<work id>): the app's shortcuts and store pages open straight to it
   const asked = new URLSearchParams(location.search).get('w');
   const start = asked && leafs.includes(asked) ? asked : S.work && leafs.includes(S.work) ? S.work : (leafs.length === 1 ? leafs[0] : null);
+  // the iPhone app's daily reminder and widget: ?resume=1 opens the work last read where it was left, ?today=1 today's verse
+  const qs = new URLSearchParams(location.search), wantResume = qs.has('resume'), wantToday = qs.has('today');
+  if (wantResume || wantToday){ qs.delete('resume'); qs.delete('today'); history.replaceState(history.state, '', location.pathname + (qs.toString() ? '?' + qs : '') + location.hash); }
+  const tv = wantToday ? await todayVerse() : null;
   const nav = (performance.getEntriesByType && performance.getEntriesByType('navigation')[0]) || {};
   const was = !asked && (nav.type === 'reload' || nav.type === 'back_forward') && history.state && history.state.v ? history.state : null;
-  if (was){ await restore(was); if (!W) await hideSalute(); }   // a refresh: the same page, with the same way back
+  if (tv && leafs.includes(tv.w)){ await openWork(tv.w, true); history.replaceState(snap('library'), ''); if (ID[tv.id] != null) openReader('k', ID[tv.id], true); else show('home'); }
+  else if (wantResume && S.work && leafs.includes(S.work)){ await openWork(S.work, true); history.replaceState(snap('library'), ''); reopenReader(); }
+  else if (was){ await restore(was); if (!W) await hideSalute(); }   // a refresh: the same page, with the same way back
   // opened again (not a refresh or Back): always the library (readers asked for it; Resume on the work's page is a tap away);
   // a link to a work opens that work, and a library of one work opens it
   else if (start && (asked || leafs.length === 1)){ await openWork(start, true); history.replaceState(snap('library'), ''); show('home'); }
