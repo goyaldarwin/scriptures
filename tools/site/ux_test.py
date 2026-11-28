@@ -900,6 +900,11 @@ async def main():
         r = subprocess.run([sys.executable, os.path.join(ROOT, 'tools/audio/apply_owner_timing.py'), body], env=env, capture_output=True, text=True)
         got = [json.load(open(os.path.join(tmp, 'library', p, 'audio', 'sehaj-path-kirtan.json')))['at']['p5'][1] for p in (GP, JP)]
         own = json.load(open(os.path.join(tmp, 'tools/works/guru-granth-sahib/audio/sehaj-path-kirtan/owner.json'))).get(J0['tracks'][k]['yt'], {}).get('p5'); shutil.rmtree(tmp)
+        # a bani is found by its name in the Granth's search (docs/PLAYBOOK.md §6, Bani): offered above the results, it opens that bani's verses
+        bq = await ev("""(async () => { await openWork('guru-granth-sahib', true); const r = ['asa di vaar', 'anand', 'sukhmani', 'ਅਨੰਦ', 'japji'].map(q => nameHits(q, /[a-z]/i.test(q)).map(h => h.key));
+            const G = GROUP['bani.asa-di-vaar']; return r.concat([[IT[G.list[0]].id, IT[G.list[G.list.length - 1]].id]]); })()""")
+        check('Sri Guru Granth Sahib: a bani is found by its name (Asa Di Vaar, Anand, Sukhmani, ਅਨੰਦ, Japji) and holds its verses',
+              'bani.asa-di-vaar' in bq[0] and 'bani.anand-sahib' in bq[1] and 'bani.sukhmani-sahib' in bq[2] and 'bani.anand-sahib' in bq[3] and 'bani.japji-sahib' in bq[4] and bq[5] == ['462.1', '475.5'], bq)
         check('timing: a start sent from the Japji Sahib\'s Sehaj Path Kirtan is set on the Granth\'s recording and comes back to the Japji', r.returncode == 0 and got == [round(t0 + 0.5, 2)] * 2 and own == round(t0 + 0.5, 2), (r.stdout[-300:], got, own))
         # ---- flow and navigation ----
         # a saved place at a verse no longer in the text: the reader is not broken after a refresh; the place is dropped
@@ -1307,7 +1312,7 @@ async def main():
             [...document.querySelectorAll('#orgList [data-at]')][7].click(); await new Promise(r => setTimeout(r, 400));
             const ang = [R.org, !!document.getElementById('v' + ID['607.3'])]; WS().org = 'k'; S.settings.atOpen = {}; save();
             return {seg, rows, n: G.list.length, o1, o2, shown, chip, own: chip === GNAME('writer.guru-tegh-bahadur'), ang}; })()""")
-        check('Sri Guru Granth Sahib: Part · Writer · Ang; a writer opens a reading of only their verses, search from it narrowed to them; Ang 608 opens its part at the verse it begins in', vw['seg'] == ['k', 'writer', 'ang'] and vw['rows'] == 34 and vw['o1'] and vw['o2'] and vw['shown'] > 20 and vw['own'] and vw['ang'] == ['k', True], vw)
+        check('Sri Guru Granth Sahib: Part · Writer · Bani · Ang; a writer opens a reading of only their verses, search from it narrowed to them; Ang 608 opens its part at the verse it begins in', vw['seg'] == ['k', 'writer', 'bani', 'ang'] and vw['rows'] == 34 and vw['o1'] and vw['o2'] and vw['shown'] > 20 and vw['own'] and vw['ang'] == ['k', True], vw)
         # a writer's verses play as their own reading (the owner: the player went on with the verses the recording sings next,
         # which are not the writer's, and the light stopped): when the recording reaches a verse not the writer's, the player goes on
         # to the writer's next verse, in whatever recording holds it; at a recording's end too

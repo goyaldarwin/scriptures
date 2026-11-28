@@ -78,7 +78,10 @@ Rebuild: `python3 tools/works/guru-granth-sahib/source/make.py && python3 tools/
   in the Granth's order, read on their own) and by **Ang** (for each of the 1,430 Angs, the verse its first line is in and which line of it: an Ang opens at that line, and the reader's footer names the Ang of the line at the top of the screen).
   How a writer is settled: `reconciliation.md` §6.
 - **Topics:** every shabad, and every salok and swayya of the closing compositions, by its first line (as the Japji's);
-  a composition (a vaar, a bani of pauris or stanzas) once, at its start, by its heading line.
+  a composition (a vaar, a bani of pauris or stanzas) once, at its start, by the heading that names it (ਆਸਾ ਮਹਲਾ ੧ ॥, never
+  ੴ … or a label inside it such as ਸਲੋਕੁ ਮਃ ੧ ॥); the English in plain letters (`tools/text/standard.py` → `plain`).
+- **Banis** (the view `bani`, made by `make.py`): every work that takes a run of this text and the Japji and Sukhmani, each
+  with its verses, in the Granth's order; found by name in the Granth's search (`docs/PLAYBOOK.md` §6).
 
 ## Introduction
 `intro` in `library/index.json`, from Wikipedia's "Guru Granth Sahib" (above); it states only what that article and the

@@ -177,6 +177,26 @@ def iso_line(l, n=None):
 def iso(lines, n=None):
     return [iso_line(l, n if k == len(lines) - 1 else None) for k, l in enumerate(lines)]
 
+# Gurmukhi in plain English letters, for an English heading that quotes a line (the owner: headings in simple English, not
+# accented: the marks stay in the transliteration under the verse). From the ISO 15919 word, the marks dropped, ś ṣ as sh,
+# च छ as ch chh, every nasal as n, and the a no one sounds at a word's end left out (ਅਕਾਲ akal, ਨਾਮੁ namu as written).
+_PLAIN = str.maketrans({'ā': 'a', 'ī': 'i', 'ū': 'u', 'ï': 'i', 'ü': 'u', 'ŏ': 'o', 'ṭ': 't', 'ḍ': 'd', 'ṛ': 'r', 'ṇ': 'n',
+                        'ṅ': 'n', 'ñ': 'n', 'ṁ': 'n', 'ś': 'sh', 'ṣ': 'sh', 'ḥ': '', 'ġ': 'g', 'ẏ': 'y', '’': ''})
+_ABBR = {'ਮਃ': 'mahala'}   # the Granth's abbreviation, said in full
+
+def plain_word(g):
+    if g in _ABBR: return _ABBR[g]
+    t = iso_word(gurmukhi(g)).replace('ch', '\0').replace('c', 'ch').replace('\0', 'chh').translate(_PLAIN)
+    t = ''.join(ch for ch in unicodedata.normalize('NFD', t) if not unicodedata.combining(ch))
+    if len(t) > 2 and t.endswith('a') and re.search(r'[ਕ-ਹਖ਼-ਫ਼]਼?$', g): t = t[:-1]   # a bare consonant ends it
+    return t
+
+def plain(line):
+    """A Gurmukhi line → plain English letters, its first letter capital, without its ॥ marks and the numbers in them."""
+    ws = re.sub(r'[॥।][^ ]*', ' ', line).translate(str.maketrans('੦੧੨੩੪੫੬੭੮੯', '0123456789')).split()   # ਮਹਲਾ ੩: Mahala 3
+    t = ' '.join(x for x in (plain_word(w) for w in ws) if x)
+    return t[:1].upper() + t[1:]
+
 
 # ---- applying the standard to a work's files ----
 def double(s):
