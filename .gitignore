@@ -13,3 +13,4 @@ apps/android/project/
 apps/android/node_modules/
 apps/android/*.keystore
 tools/group/.wrangler/
+apps/ios/project/
