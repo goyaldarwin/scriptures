@@ -32,6 +32,13 @@ through the refrain because it has no end.
    one window, its whole track, with every verse it sings (`mms_windows.py --whole`). Each start is moved by the recording's lean against the owner's starts (0.64 s
    for the Mānas; a new recording uses 0.6 s until the owner has set 20 or so by ear). A start MMS scores below 0.5
    keeps step 1's start and goes on the to-check list (`check.json`).
+   **Each line's time is kept too** (the owner: MMS found them and they were thrown away): for a verse of two lines or more,
+   `mms_align.py` keeps each line's first and last letters and score from the same alignment (`"_lines"`), `mms_merge.py`
+   writes those scored 0.5 or more, less the lean, to `lines.json`, and `make_timings.py` publishes the ones inside the verse
+   as published (its start may be the owner's or a fix), its first line at the verse's start (`"once": true`: each line
+   sung once, in order). A tall verse's page then follows its lines by where they are sung, not by their length; a line
+   without a time is placed by length between the timed ones, and the verse's end closes the last. A recording gets them
+   when it is aligned again (`docs/START-HERE.md`, To build next).
    Mānas, on the owner's 637 starts: within 1 s 78% (Whisper alone 46%), more than 3 s off 5% (34%).
 3. **Ends: from MMS** (built: `mms_align.py` saves each verse's end, `mms_merge.py` passes it on, `make_timings.py` applies
    the rule). MMS knows where each line's last syllable ends. A verse's end is
@@ -55,6 +62,12 @@ through the refrain because it has no end.
 6. **The owner's ear** (built: timing mode, the `timing` workflow, `owner.json`). His starts and ends always win. Each
    start he sets becomes an anchor: the stretch up to his next set start is aligned again (to build), so the verses
    around it improve without being touched, and his first starts on a recording measure its lean.
+   **His lines win too** (built: in a verse of more than 5 lines, ⏱ and ⏹ on each line in timing mode; the `timing`
+   workflow writes them to `owner_lines.json`, `make_timings.py` publishes them in the audio file's `lines`). Each mark is a
+   singing of that line, with its end where he set one. On that recording MMS's singings of a line he set are not used, an
+   MMS singing of another line is used only before the next line he set (a late one would drag the lines after it), and
+   the lines between his are spread by length; in a recording not timed line by line the verse's start and end close the
+   spread. His starts are used as given, with no lean.
 
 ## Line by line: kirtan (every singing of every line)
 
@@ -83,13 +96,20 @@ length, forward only (`docs/PLAYBOOK.md` §7).
    (each line once, in order, a filler between: step 2 above).
 3. **Merge and checks** (`mms_merge.py`): kept are the search's singings it scores 0.35 or more, and the in-order
    alignment's first singing of a line the search left out where the lines around it place it (`line_align.merge`); a
-   singing's end is cut to the next singing's start. Starts move by the lean (0.6 s until the owner has set some by ear).
+   singing's end is cut to the next singing's start. **A singing that swallowed the lines before it is shared out**
+   (`line_align.split_swallowed`; the owner: the page jumped over a line, and every recording timed line by line is fixed
+   so, always): where lines have no singing yet, the next line's singing follows the line before them within 1.5 s and
+   lasts more than 1.6 times its own length at the song's pace, it is shared by length among those lines and its own (in
+   Japji 27 of Sehaj Path Kirtan, ਗਾਵਹਿ ਇੰਦ held 16 s, its singing and ਗਾਵਹਿ ਈਸਰੁ ਬਰਮਾ's). A heading is never given a share.
+   **A heading is a whole word** (`line_align.is_head`: ਮਹਲਾ, ਮਃ and ਘਰੁ only before their number), never part of one: the
+   search passes a heading over at no cost, so a sung line taken for one (ਸਵਾਰੇ read as ਵਾਰ, ਸੋ ਘਰੁ ਕੇਹਾ as ਘਰੁ) was
+   dropped freely. Starts move by the lean (0.6 s until the owner has set some by ear).
    `check.json` lists a verse when fewer than half its lines are found and the letters MMS hears are more like another
    verse of the work (`title`: the recording may not sing the verse its title names, or only part of it), when more than
    a quarter of its lines are not found (`unsung`), or when MMS hears letters well after the track's last singing
    (`beyond`: a video of several shabads; its track's `end` is set by hand, the evidence in `fixes.md`).
 4. **By ear:** a flagged line is heard in 5-s windows (`windows.py`), as in step 5 above. The owner's marks in the app are
-   per verse (its first singing); the lines are MMS's.
+   per verse (its first singing) and, in a verse of more than 5 lines, per line (step 6); the other lines are MMS's.
 
 The search's costs (`line_align.py` `P`) were tuned on the Shabad Guru pilot's emissions (`scriptures-data`,
 `experiments/kirtan/`), against the lines read from MMS's letters and the starts heard in 5-s windows (its `fixes.md`).

@@ -14,7 +14,6 @@
   "hi": "१,४३० अंग · शबद ओएस डेटाबेस",
   "en": "1,430 Angs · Shabad OS database"
  },
- "headings": "transliteration",
  "load": "parts",
  "include": [
   "views.json"

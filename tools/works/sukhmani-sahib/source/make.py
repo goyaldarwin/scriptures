@@ -41,8 +41,7 @@ def gur2dev(s):
 def pratik(x, skip):
     j = next(i for i, l in enumerate(x['v']) if not l.startswith(skip))
     first = re.sub(r'\s*॥.*$', '', x['v'][j])
-    tr = standard.iso_line(standard.gurmukhi(first))
-    return {'hi': gur2dev(first), 'en': tr[:1].upper() + tr[1:], 'pa': first}
+    return {'hi': gur2dev(first), 'en': standard.plain(first), 'pa': first}   # English in plain letters (standard.plain; docs/PLAYBOOK.md §6)
 
 
 topics = []

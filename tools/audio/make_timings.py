@@ -3,7 +3,7 @@
 Usage:  python3 tools/audio/make_timings.py tools/works/<work>/audio/<source-id>
 
 The source folder holds:
-  source.json      {"id", "work": "<library path>", "take"?: "<work id>" (then nothing else is needed), "type": "youtube", "title": {"hi", "en"}, "order"?, "draft"?: "<why it is not published yet>", "align"?: "anchors", "split"?: true, "fill"?: n, "anchor_min"?: 0.45, "estimate"?: true, "checked"?: true, "check_only"?: "<why>", "unsung"?: [item ids]}
+  source.json      {"id", "work": "<library path>", "take"?: "<work id>" (then nothing else is needed: its order, title and times are that work's), "type": "youtube", "title": {"hi", "en"}, "order"?, "draft"?: "<why it is not published yet>", "align"?: "anchors", "split"?: true, "fill"?: n, "anchor_min"?: 0.45, "estimate"?: true, "checked"?: true, "check_only"?: "<why>", "unsung"?: [item ids]}
                    "unsung": verses the recording does not sing: they get no time, whatever the transcript matched (the
                    highlight never sits on words not sung, docs/PLAYBOOK.md §8)
                    "check_only": the to-check list is check.json alone (a sample the owner hears to score the timings), not
@@ -20,10 +20,15 @@ The source folder holds:
                    (fixes.json and owner.json still win); an end is used only where the next verse starts more than 1.5 s
                    after it (a refrain, music, a pause), as end + 0.3 s. How they were made and how good they are: aligned.md
   owner.json       optional starts (and ends) the owner set by ear in the app, written by apply_owner_timing.py
+  owner_lines.json optional {video id: {item id: [[line, start, end or null], …]}}: the lines of a long verse the owner set
+                   by ear in the app (each a singing), written by apply_owner_timing.py; they replace MMS's singings of those
+                   lines on that video and are passed on in the audio file's "lines", marked as his
   check.json       optional {"why": "<how the list was found>", "ids": [item ids]}: verses whose start is in doubt, listed
                    for the owner to check by ear (☰ › More settings › Audio timing, Next ▸) until a start is set for them
   lines.json       optional {video id: {item id: [[line, start, end], …]}}: every singing of every line (a source timed
-                   line by line, source.json "lines": true; mms_merge.py), passed on as the audio file's "lines"; such a
+                   line by line, source.json "lines": true; mms_merge.py), passed on as the audio file's "lines"; in a source
+                   timed verse by verse, each line of its tall verses once, from MMS's verse alignment ("once": true in the
+                   audio file); a
                    source needs no transcript: a recording without one takes its verse starts from aligned.json, those going
                    forward in the text's order (as a transcript's matches), the others spread by length between them, and the
                    order rule (order.py, the app's) applied to every track
@@ -48,18 +53,23 @@ if meta.get('take'):
     A = json.load(open(os.path.join(REPO, 'library', frm, 'audio', meta['id'] + '.json')))
     at = {i: A['at'][i] for i in ids if i in A['at']}
     assert at, f"{meta['take']}'s recording {meta['id']} has none of this work's verses"
-    used = sorted({t[0] for t in at.values()})
-    tracks = [dict(A['tracks'][k], first=next(i for i in at if at[i][0] == k), last=[i for i in at if at[i][0] == k][-1]) for k in used]
+    # a source timed line by line (kirtan) passes on the lines of the verses taken, on the tracks they are sung on (a chhant's
+    # stanzas on several tracks: a track that holds only a later singing of a verse begun on another is kept for it)
+    lines = {i: A['lines'][i] for i in at if i in A.get('lines', {})}
+    used = sorted({t[0] for t in at.values()} | {s[0] for v in lines.values() for s in v})
+    on = lambda k: [i for i in at if at[i][0] == k] or [i for i in lines if any(s[0] == k for s in lines[i])]
+    tracks = [dict(A['tracks'][k], first=on(k)[0], last=on(k)[-1]) for k in used]
     # the verses taken are a stretch of the other work's recording: the track ends where that work's next verse on it starts
     # (the Hanumān Chālīsā inside the Sundarakāṇḍa's video), so playing on never runs into the rest of the video
     PO = {x['id']: n for n, x in enumerate(json.load(open(os.path.join(REPO, 'library', frm, 'work.json')))['items'])}
     for k, tr in zip(used, tracks):
-        mine = [i for i in at if at[i][0] == k]; lastp = max(PO[i] for i in mine)
+        mine = on(k); lastp = max(PO[i] for i in mine)
         nxt = sorted(v[1] for i, v in A['at'].items() if v[0] == k and PO.get(i, -1) > lastp)
-        tr['start'] = max(tr.get('start', 0), min(at[i][1] for i in mine))
+        tr['start'] = max(tr.get('start', 0), min(min([at[i][1]] if at[i][0] == k else [s[1] for s in lines[i] if s[0] == k]) for i in mine))
         if nxt and nxt[0] < tr.get('end', tr['dur']): tr['end'] = nxt[0]
-    doc = {k: v for k, v in A.items() if k not in ('tracks', 'at', 'check', 'guess', 'moved', 'raw', 'own')}
+    doc = {k: v for k, v in A.items() if k not in ('tracks', 'at', 'lines', 'check', 'guess', 'moved', 'raw', 'own')}
     doc.update(tracks=tracks, at={i: [used.index(t[0])] + t[1:] for i, t in at.items()})
+    if lines: doc['lines'] = {i: [[used.index(s[0])] + s[1:] for s in v] for i, v in lines.items()}
     for k in ('check', 'guess', 'own'):
         if [i for i in A.get(k, []) if i in at]: doc[k] = [i for i in A[k] if i in at]
     out = os.path.join(REPO, 'library', meta['work'], 'audio', meta['id'] + '.json')
@@ -254,17 +264,40 @@ for k, v in at.items():
     tr = tracks[v[0]]; lo, hi = tr.get('start', 0), tr.get('end', tr['dur'])
     assert lo <= v[1] < hi and (len(v) < 3 or v[2] <= hi + 0.5), f"{k}: timed at {v[1:]}, outside its track's stretch {lo}–{hi} of {tr['yt']}"
 doc.update(tracks=tracks, at=at)
-# lines.json: every singing of every line, [track, start, line, end] in time order per verse (the app lights the line)
-LP = os.path.join(SRC, 'lines.json')
+# lines.json: every singing of every line, [track, start, line, end] in time order per verse (the page follows the lines)
+# owner_lines.json: the lines the owner set by ear in the app, [track, start, line, end, 1]; on a track where he set a line
+# of a verse, MMS's singings of that line there are not used (his win, tools/audio/METHOD.md step 6), and a source not timed
+# line by line gets "lines" for the verses he set
+LP, OLP = os.path.join(SRC, 'lines.json'), os.path.join(SRC, 'owner_lines.json')
+TI = {tr['yt']: k for k, tr in enumerate(tracks)}
+LN = {}
+# a source timed verse by verse: a line is used only inside its verse as published (its start may be the owner's or a fix,
+# not MMS's), its first line at the verse's start; its verse's end, else the next start on the track, closes it
+nxt = {}
+if not meta.get('lines'):
+    for t in range(len(tracks)):
+        S = sorted((v[1], k) for k, v in at.items() if v[0] == t)
+        for (a0, k), (a1, _) in zip(S, S[1:] + [(float('inf'), None)]): nxt[k] = at[k][2] if len(at[k]) > 2 else a1
 if os.path.exists(LP):
-    TI = {tr['yt']: k for k, tr in enumerate(tracks)}
-    LN = {}
     for v, per in json.load(open(LP)).items():
         if v not in TI: continue
         for iid, occ in per.items():
-            if iid in at: LN.setdefault(iid, []).extend([TI[v], o[1], o[0], o[2]] for o in occ)
-    for iid in LN: LN[iid].sort(key=lambda o: (o[0], o[1]))
-    if LN: doc['lines'] = {x['id']: LN[x['id']] for x in IT if x['id'] in LN}
+            if iid not in at: continue
+            if meta.get('lines'): LN.setdefault(iid, []).extend([TI[v], o[1], o[0], o[2]] for o in occ); continue
+            if at[iid][0] != TI[v]: continue
+            s0 = at[iid][1]; occ = [[o[0], s0 if o[0] == 0 else o[1], o[2]] for o in occ]
+            occ = [o for o in occ if s0 <= o[1] < nxt[iid] and (o[0] == 0 or o[1] > s0)]
+            if len(occ) > 1: LN[iid] = [[TI[v], o[1], o[0], o[2]] for o in occ]
+if os.path.exists(OLP):
+    for v, per in json.load(open(OLP)).items():
+        assert v in TI, f'owner_lines.json: video {v} is not a track of this source'
+        for iid, occ in per.items():
+            assert iid in ID, f'owner_lines.json: unknown verse id {iid}'
+            mine = {o[0] for o in occ}
+            LN[iid] = [o for o in LN.get(iid, []) if not (o[0] == TI[v] and o[2] in mine)] + [[TI[v], o[1], o[0], o[2], 1] for o in occ]
+for iid in LN: LN[iid].sort(key=lambda o: (o[0], o[1]))
+if LN: doc['lines'] = {x['id']: LN[x['id']] for x in IT if x['id'] in LN}
+if LN and not meta.get('lines'): doc['once'] = True   # timed verse by verse: each line is sung once, in order, within its verse (the app's lineStarts)
 if meta.get('check_only'): doc['checkOnly'] = True   # the to-check list is a fixed sample: the app does not add verses it moves
 if check: doc['check'] = check
 guess = [x['id'] for x in IT if x['id'] in at and x['id'] not in heard and x['id'] not in own_ids]

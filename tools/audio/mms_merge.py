@@ -18,6 +18,10 @@
   those the session lists itself because the windows did not settle them (check.json → "also", the reason in fixes.md).
 Prints the counts, for the recording's aligned.md.
 
+A source timed verse by verse whose mms/<video id>.json has "_lines" (each line of a verse of two lines or more, from the
+same alignment as its verse) also gets lines.json: each line of a verse whose start is MMS's, once, its start less the
+lean, its first line at the verse's start; a line scored below 0.5 is left out (the page places it by length).
+
 A source timed line by line (mms/<video id>.json with "verses" and "lines", from line_align.py) also gets lines.json,
 {video id: {item id: [[line, start, end], …]}}: every singing of every line MMS scores 0.5 or more, its start less the
 lean, in time order; a verse's start in aligned.json is its first singing's. check.json then lists, for the owner's ear
@@ -27,8 +31,11 @@ lean, in time order; a verse's start in aligned.json is its first singing's. che
     unsung      more than a quarter of the verse's lines (not headings) have no singing;
     beyond      MMS hears letters well after the verse's last singing (a video of several shabads: its track's "end" in
                 recordings.json, with the evidence in fixes.md).
-The singings kept are line_align.merge's: the search for every singing (score 0.35 or more), and the in-order alignment's
-first singing of a line the search left out, where the lines around it place it.
+The singings kept are line_align.merge's: the search for every singing (score 0.35 or more); a line it found only lower
+(0.2 or more, not a heading) where the lines around it in the text place it, a verse's first line just before the next;
+and the in-order alignment's first singing of a line the search left out, where the lines around it place it.
+Then line_align.split_swallowed: a singing that swallowed the lines before it (they have none, it follows the line before
+them without a gap and is far too long for its own line at the song's pace) is shared by length among them and its line.
 """
 import collections, json, os, statistics, sys
 
@@ -62,9 +69,11 @@ def by_line(src, lean, W, dry=False):
             U, _ = LA.units(it)
             want = [u['k'] for u in U if u['rom'] and not u['head']]
             occ, ino = M['lines'].get(i, []), M.get('inorder', {}).get(i, [])
-            good, fill = LA.merge(occ, ino, {u['k']: len(u['rom']) for u in U})
-            n['lines'] += len(want); n['singings'] += len(good); n['dropped'] += len(occ) - len([o for o in good if o[4] == 'every'])
-            n['from in-order'] += len(fill)
+            good, fill = LA.merge(occ, ino, {u['k']: len(u['rom']) for u in U}, heads={u['k'] for u in U if u['head']})
+            good, split = LA.split_swallowed(good, {u['k']: len(u['rom']) for u in U}, {u['k'] for u in U if u['head']})
+            n['split'] += len(split)
+            n['lines'] += len(want); n['singings'] += len(good); n['dropped'] += len(occ) - len([o for o in good if o[4] in ('every', 'low')])
+            n['from in-order'] += len([o for o in fill if o[4] == 'inorder']); n['low'] += len([o for o in fill if o[4] == 'low'])
             got = {o[0] for o in good}
             n['started'] += len([k for k in want if k in got])
             if len([k for k in want if k not in got]) > len(want) / 4: flags['unsung'].add(i)
@@ -85,7 +94,7 @@ def by_line(src, lean, W, dry=False):
         json.dump({'why': f"Verses the line-by-line checks flag, for the owner's ear: the recording may not sing the verse its title names (or only part of it), more than a quarter of its lines have no singing, or the recording sings on after the verse (tools/audio/mms_merge.py, lean {lean} s).",
                    'ids': list(dict.fromkeys(i for i in order if i in allf)),
                    'flags': {k: list(dict.fromkeys(i for i in order if i in v - own)) for k, v in sorted(flags.items())}}, f, ensure_ascii=False, indent=1); f.write('\n')
-    print(f"{n['started']} of {n['lines']} lines have a start; {n['singings']} singings ({n['from in-order']} first singings from the in-order alignment; {n['dropped']} more MMS scored below 0.35, dropped); verses flagged: " + ', '.join(f'{k} {len(v - own)}' for k, v in sorted(flags.items())) + f'; to check {len(allf)}')
+    print(f"{n['started']} of {n['lines']} lines have a start; {n['singings']} singings ({n['from in-order']} first singings from the in-order alignment; {n['low']} lines kept below 0.35 where the text places them; {n['split']} lines shared out of a singing that swallowed them; {n['dropped']} more MMS scored below 0.35, dropped); verses flagged: " + ', '.join(f'{k} {len(v - own)}' for k, v in sorted(flags.items())) + f'; to check {len(allf)}')
 
 def main(src, lean, dry=False):
     W = json.load(open(os.path.join(src, 'mms', 'windows.json'), encoding='utf-8'))
@@ -98,7 +107,7 @@ def main(src, lean, dry=False):
     FIX = json.load(open(os.path.join(src, 'fixes.json'))) if os.path.exists(os.path.join(src, 'fixes.json')) else {}
     # neither a start the owner set by ear nor one set by hand from 5-s windows (fixes.json, its windows in fixes.md) is left to check
     own = {k for v in OWN.values() for k in v} | {k for v in FIX.values() if isinstance(v, dict) for k in v}
-    aligned, flags = {}, collections.defaultdict(set)
+    aligned, flags, LN = {}, collections.defaultdict(set), {}
     for yt, ids in order.items():
         p = os.path.join(src, 'mms', yt + '.json')
         if not os.path.exists(p): print(yt, 'not aligned yet'); continue
@@ -109,6 +118,10 @@ def main(src, lean, dry=False):
             st, en, sc = M[i]
             if sc < 0.5: flags['low score'].add(i); continue
             A[i] = [round(max(0.0, st - lean), 2), round(en, 2)]
+            ls = [[q, round(max(0.0, a - lean), 2), round(b, 2)] for q, a, b, s in M.get('_lines', {}).get(i, []) if s >= 0.5]
+            if ls:
+                if ls[0][0] == 0: ls[0][1] = A[i][0]   # its first line starts where the verse does
+                LN.setdefault(yt, {})[i] = ls
             if rough[i] is not None and abs(A[i][0] - rough[i]) > 2: flags['disagree'].add(i)
         # pace and order on the starts make_timings will use: MMS's, else the transcript's
         S = [(i, A[i][0] if i in A else rough[i]) for i in ids]
@@ -127,6 +140,9 @@ def main(src, lean, dry=False):
     if json.load(open(os.path.join(src, 'source.json'), encoding='utf-8')).get('checked'): allf = set()   # source.json "checked": the owner heard it through and published it; nothing is listed
     ids_order = [i for yt in order for i in order[yt]]
     json.dump({yt: A for yt, A in aligned.items()}, open(os.path.join(src, 'aligned.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
+    LP = os.path.join(src, 'lines.json')
+    if LN: json.dump(LN, open(LP, 'w'), ensure_ascii=False, separators=(',', ':'))
+    elif os.path.exists(LP): os.remove(LP)
     with open(os.path.join(src, 'check.json'), 'w', encoding='utf-8') as f:
         json.dump({'why': f"Verses the automatic checks of tools/audio/METHOD.md step 4 flag, for the owner's ear: MMS's score below 0.5 (the transcript's start is kept), MMS and the transcript more than 2 s apart, a length out of pace with the verses around it, or a start before the verse before (tools/audio/mms_merge.py, lean {lean} s).",
                    'ids': [i for i in ids_order if i in allf], **({'also': also} if also else {})}, f, ensure_ascii=False, indent=1); f.write('\n')

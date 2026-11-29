@@ -24,8 +24,9 @@ library's verses (README.md, "Structure"; every choice in reconciliation.md):
 - types: shabad, pauri, salok, rahao, pad (a stanza of the Bara Mahas, the Ruti, the Gatha, the Phunhe, the Chaubole),
   swayya (the Swayye);
 - topics: every shabad, and every salok and swayya of the closing compositions, by its first line; a composition (a
-  vaar, a bani of pauris or stanzas) once, at its start, by its heading; named in Devanagari, ISO 15919 and the Gurmukhi
-  line itself.
+  vaar, a bani of pauris or stanzas) once, at its start (a ੴ line, or a heading that names it), by the heading that
+  names it (ਆਸਾ ਮਹਲਾ ੧ ॥, never ੴ … or ਸਲੋਕੁ ਮਃ ੧ ॥), else its first line; a shabad inside it adds none; named in
+  Devanagari, plain English letters (standard.plain) and the Gurmukhi line itself.
 """
 import json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); WORK = os.path.dirname(HERE); WORKS = os.path.dirname(WORK)
@@ -182,6 +183,12 @@ def verses(U):
     return out
 
 
+def naming(line):
+    """A heading that names a composition (ਆਸਾ ਮਹਲਾ ੧ ॥, ਗਉੜੀ ਬਾਵਨ ਅਖਰੀ ਮਹਲਾ ੫ ॥), not one that only says whose salok or
+    pauri follows inside it (ਸਲੋਕੁ ਮਃ ੧ ॥, ਮਹਲਾ ੨ ॥, ਪਉੜੀ ॥)."""
+    ws = [w for w in re.sub(r'[॥੦-੯]', ' ', line).split() if w not in ('ਸਲੋਕੁ', 'ਸਲੋਕ', 'ਮਹਲਾ', 'ਮਃ', 'ਪਉੜੀ', 'ਪਵੜੀ', 'ਡਖਣੇ')]
+    return bool(ws)
+
 def main(argv):
     db = argv[argv.index('--db') + 1] if '--db' in argv else shabados.EXTRACT   # the committed extract, or the database
     U = shabados.units(db)
@@ -196,9 +203,10 @@ def main(argv):
         x['v'] = [l['v'] for l in x['lines']]
         alone = x['y'] == 'shabad' or (x['part'] + 1 in SALOK_PARTS | SWAYYE and x['y'] in ('salok', 'swayya'))
         pankti = next((l['v'] for l in x['lines'] if l['type'] == 4), x['v'][0])
+        names = next((l['v'] for l in x['lines'] if l['type'] == 2 and naming(l['v'])), None)
         if alone: topics.append({'id': x['id'], **pratik(pankti)}); comp_open = None
-        elif comp_open is None or comp_open != (x['part'], x.get('comp') or 'run'):
-            topics.append({'id': x['id'], **pratik(x['v'][0])}); comp_open = (x['part'], x.get('comp') or 'run')
+        elif comp_open != x['part'] or names or any(l['type'] == 1 for l in x['lines']):
+            topics.append({'id': x['id'], **pratik(names or x['v'][0])}); comp_open = x['part']
         items.append(x)
     write(items, topics)
     vw = views(U, items)
@@ -273,13 +281,32 @@ def writer_of(x, W):
     return w
 
 
+def banis(seq, taken):
+    """The banis read on their own (docs/PLAYBOOK.md §6, "Banis in the Granth"): every work that takes a run of the Granth's
+    verses ([take guru-granth-sahib a .. b]) and the two the Granth takes (the Japji, the Sukhmani), each its title and its
+    verses, in the Granth's order; named so, a bani is found by its name in the Granth's search ("asa di vaar", "anand")."""
+    out = []
+    for w in sorted(os.listdir(WORKS)):
+        tx = os.path.join(WORKS, w, 'text.txt')
+        if not os.path.isfile(tx): continue
+        if w in taken: ids = [v['id'] for v in taken[w]]
+        else:
+            runs = [m for l in open(tx, encoding='utf-8') for m in [textfile.TAKE.fullmatch(l.strip())] if m and m.group('w') == 'guru-granth-sahib']
+            if not runs: continue
+            ids = [i for m in runs for i in seq[seq.index(m.group('a')):seq.index(m.group('b') or m.group('a')) + 1]]
+        M = json.load(open(os.path.join(WORKS, w, 'work.json'), encoding='utf-8'))
+        pa = M['parts']['list'][0]['pa'] if len(M['parts']['list']) == 1 else PA_TITLE[w]
+        out.append({'id': w, 'hi': M['title']['hi'], 'en': M['title']['en'], 'pa': pa, 'items': ids})
+    return sorted(out, key=lambda b: seq.index(b['items'][0]))
+PA_TITLE = {'sukhmani-sahib': 'ਸੁਖਮਨੀ ਸਾਹਿਬ'}   # a bani of several parts: its name in Gurmukhi
+
 def views(U, items):
     """The Granth's other two classifications (work.json → views): its writers (the verses each wrote, in the Granth's
     order) and its Angs (for each of the 1,430 Angs, the verse its first line is in)."""
     W = {u['sid']: u['writer'] for u in U}
     JAP, SUKH = takes(U)
     taken = {w: [x for x in textfile.read(os.path.join(WORKS, w, 'text.txt'))] for w in ('japji-sahib', 'sukhmani-sahib')}
-    by = {}; ang = {}
+    by = {}; ang = {}; seq = []   # seq: every verse id in the Granth's order, the taken banis' too
     for x in items:
         if 'take' in x:
             ks = sorted(JAP if x['take'] == 'japji' else SUKH); wr = {U[k]['writer'] for k in ks}
@@ -291,8 +318,9 @@ def views(U, items):
             if x['take'] == 'japji': mine = [mine[0]] + mine[4:]
             assert len(dl) == len(mine)
             for l, (vid, n) in zip(dl, mine): ang.setdefault(l['ang'], (vid, n))
-            by.setdefault(wr, []).extend(v['id'] for v in vs)
+            by.setdefault(wr, []).extend(v['id'] for v in vs); seq.extend(v['id'] for v in vs)
             continue
+        seq.append(x['id'])
         for n, l in enumerate(x['lines']): ang.setdefault(l['ang'], (x['id'], n))
         by.setdefault(writer_of(x, W), []).append(x['id'])
     assert sorted(ang) == list(range(1, 1431)), 'an Ang without a line'
@@ -307,6 +335,7 @@ def views(U, items):
     assert set(by) - named == NO_WRITER, set(by) - named
     return {'views': [
         {'id': 'writer', 'name': {'hi': 'बाणीकार', 'en': 'Writer', 'pa': 'ਬਾਣੀਕਾਰ'}, 'groups': groups},
+        {'id': 'bani', 'name': {'hi': 'बाणी', 'en': 'Bani', 'pa': 'ਬਾਣੀ'}, 'groups': [{'hi': 'बाणियाँ', 'en': 'Banis', 'pa': 'ਬਾਣੀਆਂ', 'list': banis(seq, taken)}]},
         {'id': 'ang', 'name': {'hi': 'अंग', 'en': 'Ang', 'pa': 'ਅੰਗ'}, 'at': [ang[n][0] for n in range(1, 1431)],
          'line': [ang[n][1] for n in range(1, 1431)]}]}   # the line of that verse each Ang begins with (0: its first)
 

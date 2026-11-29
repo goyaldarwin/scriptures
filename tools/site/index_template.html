@@ -134,11 +134,16 @@ body.timing .verse.tocheck{box-shadow:inset 3px 0 0 var(--saffron)}.tcheck{margi
 .vb{width:19px;height:30px;display:inline-grid;place-items:center;color:var(--muted);opacity:.75}
 .vb svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linejoin:round}
 .vb.bm-on{color:var(--saffron);opacity:1}
+/* timing mode, a verse of more than 5 lines: ⏱ before each line, ⏹ after it (app.js lineButtons); filled saffron once you set it, blue once sent */
+/* pinned to the two sides of the line's first row, never in its text (the owner: they wrapped onto rows of their own at a large letter size) */
+.vtext p.lt{padding:0 32px}.vb.lt{position:absolute;top:calc(var(--verse-size) * .8 - 15px);width:30px;height:30px;border-radius:50%;font-size:17px;line-height:30px;padding:0;margin:0;opacity:1;color:var(--saffron)}.vb.lt.ls{left:0}.vb.lt.le{right:0}.vb.lt svg{width:20px;height:20px;stroke-width:1.8;stroke-linecap:round}
+.vb.lt.mine{background:var(--saffron-soft);box-shadow:0 0 0 2px var(--saffron)}.vb.lt.sent{background:var(--indigo-soft);box-shadow:0 0 0 2px var(--indigo)}   /* ⏱ / ⏹ as on Starts now / Ends now; set: a saffron ring, sent: a blue one */
 .vbm{width:26px;color:var(--indigo);opacity:.85}.vbm svg{width:20px;height:20px;stroke-width:2.2}   /* the bookmark sign larger and darker, easy to see */
 .vend .vb{width:26px;color:var(--indigo);opacity:.85}.vend .vb svg{width:20px;height:20px}   /* ⋮ as large and as blue as the bookmark sign; ▶ keeps its saffron: the main action */
 .bmsec{margin-top:18px}.bmsec summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:8px;padding:2px 0}.bmsec summary::-webkit-details-marker{display:none}.bmsec summary::before{content:'›';display:inline-block;color:var(--muted);font-size:22px;line-height:1;transform:rotate(90deg);transition:transform .15s}.bmsec:not([open]) summary::before{transform:none}.bmsec summary h2{font-size:19px;margin:0}
 .bmrow{display:flex;align-items:stretch;gap:6px}.bmrow .res{flex:1;min-width:0}.bmdel{flex:none;width:44px;display:grid;place-items:center;color:var(--muted);border-bottom:1px solid var(--rule)}.bmdel svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2}
 .bmread{margin:10px 0 8px}   /* Read the bookmarked verses: the whole list as a reading */
+.bmparts{border:1px solid var(--rule);border-radius:18px;background:var(--surface);overflow:hidden;margin:6px 0 4px}.bmpart+.bmpart{border-top:1px solid var(--rule)}.bmph{display:flex;align-items:center;gap:8px;padding:4px 10px 4px 12px}.bmpt{flex:1;min-width:0;min-height:48px;display:flex;align-items:center;gap:10px;text-align:left}.bmpt b{font-weight:600}.bmpt .cnt{color:var(--muted)}.bmpt .chev{display:inline-block;width:14px;color:var(--muted);font-size:20px;line-height:1;transition:transform .15s}.bmpt .chev.on{transform:rotate(90deg)}.bmpr{flex:none;height:36px;padding:0 14px;border-radius:999px;border:1.5px solid var(--indigo);color:var(--indigo);font-weight:600;font-size:14px}.bmpl{padding:0 12px 6px 30px}.bmpl .res:last-child,.bmpl .bmrow:last-child .res,.bmpl .bmrow:last-child .bmdel{border-bottom:0}.bmmore{display:block;width:100%;min-height:44px;text-align:left;color:var(--indigo);font-weight:600;font-size:14px;border-top:1px solid var(--rule)}   /* a long list grouped by part (Bookmarks & notes) */
 .vb.bm-on svg{fill:var(--saffron)}
 .menusw{margin-top:2px}.menu .tsaf{color:var(--saffron)}.menu .tsaf svg{stroke:var(--saffron)}.swic{width:20px;height:20px;stroke:var(--indigo);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none;margin-left:2px}
 .chips{display:flex;align-items:center;gap:6px;margin-top:6px}
@@ -214,7 +219,8 @@ body.playing #rBody{padding-bottom:150px}
 .vb.vplay .revd{position:absolute;top:calc(50% - 17px);right:-4px}
 .vflag{position:absolute;left:-28px;bottom:0;height:calc(var(--verse-size) * 1.6);display:none;align-items:center}body.playing .verse.now .vflag,body.playing .verse.near .vflag,.vflag:has(.on){display:flex}.vflag .vb{width:26px;color:var(--indigo);opacity:.85}.vflag .vb svg{width:19px;height:19px;stroke-width:1.8}.vflag .vb.on{opacity:1;--flag-fill:var(--indigo)}   /* ⚑ review audio timing: while playing on the verse being recited and its neighbours; blue, filled (and always shown) once marked */
 .menu button .revd{margin-left:auto;box-shadow:none}
-.vbm{position:absolute;right:-25px;top:0;height:calc(var(--verse-size) * 1.6)}
+.vb.vmore{position:absolute;right:-25px;top:0;height:calc(var(--verse-size) * 1.6);width:26px;color:var(--indigo);opacity:.85}.vb.vmore svg{width:20px;height:20px}   /* ⋮ top right, beside ▶ (the owner) */
+.vend .vb.bm-on{color:var(--saffron);opacity:1}   /* the bookmark at the verse's end: saffron once set, as before */
 .vtext p.one{padding:calc(var(--verse-size) * .8) 0}
 .rowp{position:relative}.lmark{position:absolute;left:-3px;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;z-index:2;background:transparent}   /* over a vishram’s number: tap to mark it complete or not */
 .pdone{display:flex;align-items:center;gap:10px;padding:4px 2px 8px;border:0}.pdbar{flex:1;height:6px;border-radius:3px;background:var(--rule);overflow:hidden}.pdbar span{display:block;height:100%;background:var(--ok);border-radius:3px}.pdn{font-size:13.5px;color:var(--muted);font-variant-numeric:tabular-nums}
@@ -298,6 +304,14 @@ input[type=checkbox],input[type=radio],input[type=range]{accent-color:var(--indi
 .small{font-size:13.5px}
 /* ---------- other pages ---------- */
 .page h2{font-size:22px;margin:22px 0 6px}
+/* More settings: a section that opens and closes (fold), its line saying how it is set; "iPhone app" marks what only the iPhone app has */
+.fold{border-bottom:1px solid var(--rule)}.foldh{display:flex;align-items:center;gap:10px;width:100%;min-height:60px;padding:6px 0;text-align:left;color:var(--ink)}.foldh .chev{flex:none;width:16px;height:16px;stroke:var(--muted);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .15s}.fold.open .chev{transform:rotate(90deg)}.foldh .fn{display:block;font-size:20px;font-weight:600}.foldh small{display:block;font-size:13px;color:var(--muted);margin-top:2px}.foldb{padding:0 0 12px}
+.iosb{margin-left:6px;padding:2px 8px;border-radius:999px;background:var(--saffron-soft);color:var(--saffron);font-size:12px;font-weight:600;vertical-align:3px}
+.remrow{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:54px;border-bottom:1px solid var(--rule)}.remrow input[type=time]{max-width:150px;font:inherit;color:var(--indigo);background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:6px 10px}
+.remdays{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 4px}.remdays button{width:44px;height:44px;border-radius:50%;border:1px solid var(--rule);background:var(--surface);color:var(--muted);font-weight:600}.remdays button[aria-pressed=true]{background:var(--indigo);border-color:var(--indigo);color:var(--surface)}
+.remopen{display:flex;border:1px solid var(--rule);border-radius:999px;overflow:hidden;margin:8px 0 0}.remopen button{flex:1;min-height:40px;font-weight:600;font-size:14px;color:var(--muted)}.remopen button[aria-pressed=true]{background:var(--indigo-soft);color:var(--indigo)}.remsub{font-size:16px;margin:12px 0 0}
+/* ☰ › Downloads (the iPhone app) */
+.dlnote{font-size:14px;color:var(--muted);text-align:center;margin:0 0 14px}#dlBody h2 .cnt{color:var(--muted);font-weight:400;font-size:17px}.dlrow{gap:10px;min-height:58px}.dlw{flex:1;min-width:0;padding:8px 0}.dlw small{display:block;font-size:13px;color:var(--muted);margin-top:2px}.dlok{width:22px;height:22px;stroke:var(--ok,#1F6B3A);fill:none;stroke-width:2}.dlbar{width:80px;height:6px;border-radius:3px;background:var(--rule);overflow:hidden}.dlbar span{display:block;height:6px;background:var(--indigo)}.dlget{padding:6px 14px;font-size:14px;border-radius:999px}
 .page .srcof{margin:-4px 0 8px;color:var(--muted);font-size:14px}   /* the work whose sources these are, under "Sources" */
 .field{margin:14px 0}
 .field label{display:block;font-size:14px;color:var(--muted);margin-bottom:6px}
@@ -380,6 +394,16 @@ input[type=checkbox],input[type=radio],input[type=range]{accent-color:var(--indi
 .secs .sr{font-size:13px;color:var(--saffron);font-weight:600}
 .secs .sn{font-size:16px}
 .secs button.on{background:var(--indigo-soft);border-radius:10px}
+/* the footer: the previous and next part (or day) beside where you are, their names on up to two lines */
+.navbar .nb{flex:none;width:104px;min-height:48px;display:flex;align-items:center;gap:2px;color:var(--indigo);font-size:13px;line-height:1.25;padding:4px 2px}
+.navbar .nb span{overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.navbar .nb.nxt{justify-content:flex-end;text-align:right}.navbar .nb.prv{text-align:left}
+.navbar .nb svg{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:2}
+.navbar .nb[hidden]{display:flex!important;visibility:hidden}   /* keeps its place (over [hidden]{display:none!important}): where you are stays in the middle with no previous part */
+/* the list of the reading's sections (a tap on the footer), with a box to find an Ang or a line in it */
+.goq{display:flex;align-items:center;gap:8px;height:46px;padding:0 12px;margin-bottom:8px;border:1.5px solid var(--indigo);border-radius:12px;background:var(--surface)}
+.goq svg{width:18px;height:18px;fill:none;stroke:var(--muted);stroke-width:1.8;flex:none}
+.goq input{flex:1;min-width:0;border:0;outline:0;background:none;color:var(--ink);font:inherit;font-size:16px}
 .endb{text-align:center;margin:30px 0 20px}
 .pwrap{gap:10px;align-items:stretch;padding-top:6px;padding-bottom:6px}
 /* while reciting, the player replaces the section bar; YouTube needs the video at least 200×200 */
@@ -412,6 +436,7 @@ body.gpf #rBody{padding-bottom:120px}body.gpf .toast{bottom:calc(84px + env(safe
  <symbol id="i-ok" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></symbol>
  <symbol id="i-undo" viewBox="0 0 24 24"><path d="M9 14L4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/></symbol>
  <symbol id="i-back" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+ <symbol id="i-fwd" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.4"/></symbol>
  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></symbol>
@@ -431,7 +456,7 @@ body.gpf #rBody{padding-bottom:120px}body.gpf .toast{bottom:calc(84px + env(safe
  <symbol id="i-group" viewBox="0 0 24 24"><circle cx="12" cy="7.5" r="3"/><path d="M6.5 19.5c0-3.2 2.5-5.5 5.5-5.5s5.5 2.3 5.5 5.5"/><circle cx="5" cy="10" r="2.2"/><path d="M1.5 18.5c0-2.4 1.5-4.1 3.5-4.1"/><circle cx="19" cy="10" r="2.2"/><path d="M22.5 18.5c0-2.4-1.5-4.1-3.5-4.1"/></symbol>
  <symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5.5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="18.5" r="2.5"/><path d="M8.2 10.8l7.6-4.1M8.2 13.2l7.6 4.1"/></symbol>
  <symbol id="i-tour" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M9.6 9.5a2.5 2.5 0 1 1 3.4 2.3c-.6.3-1 .8-1 1.5v.6"/><circle cx="12" cy="16.8" r=".6"/></symbol>
- <symbol id="i-text" viewBox="0 0 24 24"><path d="M4 7V5h16v2M12 5v14M9 19h6"/></symbol>
+ <symbol id="i-text" viewBox="0 0 24 24"><path d="M4 7V5h16v2M12 5v14M9 19h6"/></symbol><symbol id="i-chev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol><symbol id="i-bin" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></symbol><symbol id="i-dl" viewBox="0 0 24 24"><path d="M12 4v11M7.5 10.5L12 15l4.5-4.5M5 19h14"/></symbol>
 </svg>
 
 <!-- LIBRARY -->
@@ -481,7 +506,7 @@ body.gpf #rBody{padding-bottom:120px}body.gpf .toast{bottom:calc(84px + env(safe
  </div></div>
  <div class="wrap" id="rBody"></div>
  <div class="navbar"><div class="wrap">
-  <button class="mid" id="rMid"></button>
+  <button class="nb prv" id="rPrev" hidden></button><button class="mid" id="rMid"></button><button class="nb nxt" id="rNext" hidden></button>
  </div></div>
 </section>
 
@@ -528,6 +553,13 @@ body.gpf #rBody{padding-bottom:120px}body.gpf .toast{bottom:calc(84px + env(safe
  <div class="bar"><div class="wrap"><button class="ib hback" data-back aria-label="वापस"><svg><use href="#i-back"/></svg></button><span class="grow"></span><div class="sz"><button class="szm" aria-label="छोटा अक्षर">A<sup>−</sup></button><button class="szp" aria-label="बड़ा अक्षर">A<sup>+</sup></button></div><div class="lyr uilang"><button data-u="hi">हिं</button><button data-u="en" class="lat">En</button></div><button class="ib hsearch" data-hsearch aria-label="खोजें"><svg><use href="#i-search"/></svg></button><button class="ib hmenu" data-hmenu aria-label="मेनू"><svg><use href="#i-menu"/></svg></button></div></div>
  <div class="wrap"><div class="hero ptitle"><h1 data-en="More settings">और सेटिंग</h1></div></div>
  <div class="wrap zoomable" id="setBody"></div>
+</section>
+
+<!-- DOWNLOADS (the iPhone app only: ☰ › Downloads) -->
+<section id="downloads" class="view page">
+ <div class="bar"><div class="wrap"><button class="ib hback" data-back aria-label="वापस"><svg><use href="#i-back"/></svg></button><span class="grow"></span><div class="sz"><button class="szm" aria-label="छोटा अक्षर">A<sup>−</sup></button><button class="szp" aria-label="बड़ा अक्षर">A<sup>+</sup></button></div><div class="lyr uilang"><button data-u="hi">हिं</button><button data-u="en" class="lat">En</button></div><button class="ib hsearch" data-hsearch aria-label="खोजें"><svg><use href="#i-search"/></svg></button><button class="ib hmenu" data-hmenu aria-label="मेनू"><svg><use href="#i-menu"/></svg></button></div></div>
+ <div class="wrap"><div class="hero ptitle"><h1 data-en="Downloads">डाउनलोड</h1></div></div>
+ <div class="wrap zoomable" id="dlBody"></div>
 </section>
 
 <!-- VIDHI -->

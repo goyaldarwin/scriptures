@@ -210,7 +210,7 @@ async def main():
                     await ev("delete S.timing.fix[tkey()]; save(); buildAudio()")
                 # a helper's file: saved from the marks, opened by the owner as marks "from <helper>" that are not sent until checked
                 await ev("S.timing.fix[tkey()] = {}; S.timing.from = {}; save(); buildAudio()")
-                await ev(f"setTime({j}, 1, AUT[0].find(x => x[0] === {j})[1] + 0.7)")
+                await ev(f"(() => {{ const x = AUT[0].find(x => x[0] === {j}); setTime({j}, 1, x[1] + (x[2] != null ? Math.min(0.7, (x[2] - x[1]) / 2) : 0.7)); }})()")   # moved, but still before an end set by ear
                 doc = await ev("timingDoc('Asha')")
                 await ev("delete S.timing.fix[tkey()]; delete S.timing.sent[tkey()]; save(); buildAudio()")
                 await ev("importTiming(JSON.parse(JSON.stringify(Object.assign({}, " + json.dumps(doc) + ", {path: 'nowhere'}))))"); await pg.wait_for_timeout(300)
@@ -368,6 +368,25 @@ async def main():
             want_m = ['bm', 'dark-theme'] + (['group'] if await ev('gpOn()') else []) + ['share', 'tour', 'set']   # Group paath where a relay is set (apps/app.json → group)
             check(f'{tag}: ☰ holds Bookmarks, Dark theme, (Group paath,) Share the app, Take the tour and More settings — nothing else', items == want_m and not await ev("!!document.querySelector('#sheetBody [data-rate], #sheetBody [data-m=sec], #sheetBody #mtr')"), items)
             await ev("closeSheet()")
+            # More settings belongs to the page it is opened from: the work's (Transliteration, Sources), then the library's
+            # (Shelves, never the work last opened); hiding a shelf hides its card, and the last shelf cannot be hidden
+            await ev("show('settings')"); await pg.wait_for_timeout(300)
+            check(f'{tag}: More settings from the work is the work\'s', await ev("!!document.querySelector('#setBody #str') && !document.querySelector('#setBody [id^=ssh-]')"))
+            await ev("show('library')"); await pg.wait_for_timeout(300); await ev("show('settings')"); await pg.wait_for_timeout(300)
+            libset = await ev("[!!document.querySelector('#setBody #str'), !!document.querySelector('#setBody [data-src]'), document.querySelectorAll('#setBody [id^=ssh-]').length, LIB.length]")
+            check(f'{tag}: More settings from the library is the library\'s, after a work was opened', not libset[0] and not libset[1] and libset[2] == libset[3], libset)
+            hid = await ev("""(() => { const ids = LIB.map(c => c.id); ids.forEach(id => { const e = document.getElementById('ssh-' + id); if (e.checked){ e.checked = false; e.onchange(); } });
+              const left = (S.settings.hideShelves || []).length, lp = libPath; libPath = []; show('library'); const cards = document.querySelectorAll('#libList .lcard').length;
+              delete S.settings.hideShelves; save(); libPath = lp; renderLibrary(); return [left, ids.length, cards]; })()""")
+            check(f'{tag}: hiding shelves hides their cards, one always stays', hid[0] == hid[1] - 1 and hid[2] == 1, hid)
+            # the library's More settings folds (PLAYBOOK §9): Shelves open when the page opens, a tap closes it and leaves its line
+            # saying how it is set; what only the iPhone app has (Daily reading, ☰ › Downloads) is not on the website
+            fo = await ev("""(() => { show('settings'); const open = document.querySelectorAll('#setBody [id^=ssh-]').length === LIB.length && !!document.querySelector('#setBody .fold.open [data-fold=sh]');
+              document.querySelector('#setBody [data-fold=sh]').click(); const shut = !document.querySelector('#setBody [id^=ssh-]') && /\\d/.test(document.querySelector('#setBody .foldh small').textContent);
+              show('settings'); const again = document.querySelectorAll('#setBody [id^=ssh-]').length === LIB.length;
+              mainMenu(); const noDl = !document.querySelector('#sheetBody [data-m=dl]'); closeSheet();
+              return [open, shut, again, !document.querySelector('#setBody [data-fold=dr], #setBody #srem'), noDl]; })()""")
+            check(f'{tag}: More settings: Shelves open on arrival, folds shut with its summary; no Daily reading or Downloads on the website', all(fo), fo)
             # back goes home
             await ev("show('home')"); await pg.wait_for_timeout(300)
             check(f'{tag}: back to the work home', await ev("document.querySelector('#home').classList.contains('on')"))
@@ -623,7 +642,7 @@ async def main():
         joined = await ev("""(() => { const a = newProfile('A'), b = newProfile('B'); a.notes['x:1'] = [{t: 'one', ts: 1}]; b.notes['x:1'] = [{t: 'two', ts: 2}]; b.bm['x:2'] = 5;
             const keep = S; S = {profiles: [a, b], active: b.id, show: [a.id], settings: {}, v: 3}; oneReader(); const r = [S.profiles.length, S.profiles[0].notes['x:1'].length, !!S.profiles[0].bm['x:2'], S.show.length]; S = keep; return r; })()""")
         check('several readers are joined into one, keeping every note and bookmark', joined == [1, 2, True, 1], joined)
-        await ev("show('settings')"); await pg.wait_for_timeout(500)
+        await ev("show('home'); show('settings')"); await pg.wait_for_timeout(500)
         st = await ev("document.querySelector('#setBody').innerText")
         bmf = await ev("(async () => { show('bookmarks'); await new Promise(r => setTimeout(r, 300)); return [!!document.querySelector('#bmBody #exp'), !!document.querySelector('#bmBody #imp')]; })()")
         check('Bookmarks & notes: Save my file / Open a file live there', bmf == [True, True], bmf)
@@ -670,12 +689,11 @@ async def main():
         check('the reader footer names only the part, not the topic', foot == await ev("KNAME(R.n)"), foot)
         subs = await ev("""(async () => { const r = {}; for (const id of ['manas', 'sundarkand', 'ramraksha']){ await openWork(id, true); S.settings.ui = 'en'; applyLang(); show('home'); r[id] = document.querySelector('#hSub').textContent; } return r; })()""")
         check('under the title: the author and parent text, no publisher', subs == {'manas': 'Goswami Tulsidas', 'sundarkand': 'Goswami Tulsidas · Shri Ramcharitmanas', 'ramraksha': 'Budha Kaushik Rishi'}, subs)
-        pk = await ev("""(async () => { await openWork('manas', true); show('home'); openReader('k', 0); await new Promise(r => setTimeout(r, 500)); sectionSheet();
-            const a0 = R.a; document.querySelector('#sheetBody [data-pick="1"]').click(); await new Promise(r => setTimeout(r, 300));
-            const stillOpen = document.querySelector('#sheet').classList.contains('on'), same = R.a === a0, first = +document.querySelector('#sheetBody .secs [data-to]').dataset.to;
-            document.querySelector('#sheetBody .secs [data-to]').click(); await new Promise(r => setTimeout(r, 600));
-            return [stillOpen, same, first === PARTS[1].a, R.n === 1, document.querySelector('#sheet').classList.contains('on')]; })()""")
-        check('section picker: a kāṇḍa only shows its sections; a section opens it', pk == [True, True, True, True, False], pk)
+        pk = await ev("""(async () => { await openWork('manas', true); show('home'); openReader('k', 0); await new Promise(r => setTimeout(r, 500));
+            const prev = document.querySelector('#rPrev').hidden, next = document.querySelector('#rNext span').textContent;
+            document.querySelector('#rNext').click(); await new Promise(r => setTimeout(r, 500)); const n1 = R.n, back = document.querySelector('#rPrev span').textContent;
+            sectionSheet(); const first = +document.querySelector('#sheetBody .secs [data-to]').dataset.to; closeSheet(); return [prev, next === KNAME(1), n1 === 1, back === KNAME(0), first === PARTS[1].a]; })()""")
+        check('footer: the previous and next part beside where you are (none before the first); a tap opens it; the list shows what is open', pk == [True, True, True, True, True], pk)
         # The timing tests practise on the Śrī Rudram's recording as if nothing had been set by ear yet (every verse estimated,
         # none the owner's), so they do not depend on how far the owner has marked it: each first clears, in memory only, the
         # published marks, ends and checks, and rebuilds the times (inlined: the page reloads between tests).
@@ -862,6 +880,40 @@ async def main():
             r = subprocess.run([sys.executable, os.path.join(ROOT, 'tools/audio/apply_owner_timing.py'), body], env=env, capture_output=True, text=True); out.append((r.returncode, r.stdout.strip().split('\n')[-1]))
         after = json.load(open(os.path.join(tmp, 'library', wp, 'audio', 'pramod-medhi.json')))['at']; shutil.rmtree(tmp)
         check('timing: a second send that lets a moved verse go back to its own start is applied by the workflow', r0.returncode == 0 and out[0][0] == 0 and out[1][0] == 0 and after['aarti.pad3'] == raw['aarti.pad3'] and 60 < raw['aarti.pad3'][1] < 100, (r0.stderr[-200:], out, raw.get('aarti.pad3'), after.get('aarti.pad3')))
+        # the Japji Sahib offers the Granth's recordings of Ang 1–8 (docs/PLAYBOOK.md §8, "A bani taken from the Granth"), the
+        # Granth's default, Sehaj Path Kirtan, its default too; every time is the Granth's (the owner's starts by ear included), and
+        # a start sent from the Japji's page goes to the Granth's recording and comes back to the Japji
+        GP, JP = 'sikhism/gurbani/guru-granth-sahib', 'sikhism/gurbani/guru-nanak-dev/japji-sahib'
+        jw = json.load(open(os.path.join(ROOT, 'library', JP, 'work.json'))); jids = [x['id'] for x in jw['items']]
+        same = {}
+        for s in sorted(os.listdir(os.path.join(ROOT, 'tools/works/guru-granth-sahib/audio'))):
+            ga = os.path.join(ROOT, 'library', GP, 'audio', s + '.json')
+            if not os.path.isdir(os.path.join(ROOT, 'tools/works/guru-granth-sahib/audio', s)) or not os.path.exists(ga): continue
+            G_, J_ = json.load(open(ga)), json.load(open(os.path.join(ROOT, 'library', JP, 'audio', s + '.json'))) if os.path.exists(os.path.join(ROOT, 'library', JP, 'audio', s + '.json')) else None
+            if not any(i in G_['at'] for i in jids): continue
+            at = lambda A, i: (A['tracks'][A['at'][i][0]]['yt'], A['at'][i][1:]) if i in A['at'] else None
+            same[s] = bool(J_) and all(at(G_, i) == at(J_, i) for i in jids) and set(G_.get('own', [])) & set(jids) <= set(J_.get('own', []))
+        dflt = await ev("""(async () => { delete S.src['japji-sahib']; await openWork('japji-sahib', true); await loadSources(); return [(W.sources.au || []).map(s => s.id), SRC.au && SRC.au.meta.id]; })()""")
+        check('Japji Sahib: the Granth\'s recordings of Ang 1–8 with the Granth\'s times, Sehaj Path Kirtan its default', same and all(same.values()) and dflt[0][0] == 'sehaj-path-kirtan' and dflt[1] == 'sehaj-path-kirtan', (same, dflt))
+        tmp = tempfile.mkdtemp(); ga = os.path.join(ROOT, 'library', GP, 'audio', 'sehaj-path-kirtan.json')
+        for p in (GP, JP): os.makedirs(os.path.join(tmp, 'library', p, 'audio')); shutil.copy(os.path.join(ROOT, 'library', p, 'work.json'), os.path.join(tmp, 'library', p))
+        shutil.copy(ga, os.path.join(tmp, 'library', GP, 'audio'))
+        for w in ('guru-granth-sahib', 'japji-sahib'):
+            os.makedirs(os.path.join(tmp, 'tools/works', w, 'audio')); shutil.copy(os.path.join(ROOT, 'tools/works', w, 'work.json'), os.path.join(tmp, 'tools/works', w))
+            shutil.copytree(os.path.join(ROOT, 'tools/works', w, 'audio/sehaj-path-kirtan'), os.path.join(tmp, 'tools/works', w, 'audio/sehaj-path-kirtan'), ignore=shutil.ignore_patterns('mms'))   # the times alone, not MMS's merge (minutes)
+        env = dict(os.environ, SCRIPTURES_REPO=tmp)
+        subprocess.run([sys.executable, os.path.join(ROOT, 'tools/audio/make_timings.py'), os.path.join(tmp, 'tools/works/japji-sahib/audio/sehaj-path-kirtan')], env=env, capture_output=True)
+        J0 = json.load(open(os.path.join(tmp, 'library', JP, 'audio', 'sehaj-path-kirtan.json'))); k, t0 = J0['at']['p5'][0], J0['at']['p5'][1]
+        body = os.path.join(tmp, 'body.txt'); open(body, 'w').write('```json\n' + json.dumps({'path': JP, 'source': 'sehaj-path-kirtan', 'starts': {J0['tracks'][k]['yt']: {'p5': round(t0 + 0.5, 2)}}}) + '\n```\n')
+        r = subprocess.run([sys.executable, os.path.join(ROOT, 'tools/audio/apply_owner_timing.py'), body], env=env, capture_output=True, text=True)
+        got = [json.load(open(os.path.join(tmp, 'library', p, 'audio', 'sehaj-path-kirtan.json')))['at']['p5'][1] for p in (GP, JP)]
+        own = json.load(open(os.path.join(tmp, 'tools/works/guru-granth-sahib/audio/sehaj-path-kirtan/owner.json'))).get(J0['tracks'][k]['yt'], {}).get('p5'); shutil.rmtree(tmp)
+        # a bani is found by its name in the Granth's search (docs/PLAYBOOK.md §6, Bani): offered above the results, it opens that bani's verses
+        bq = await ev("""(async () => { await openWork('guru-granth-sahib', true); const r = ['asa di vaar', 'anand', 'sukhmani', 'ਅਨੰਦ', 'japji'].map(q => nameHits(q, /[a-z]/i.test(q)).map(h => h.key));
+            const G = GROUP['bani.asa-di-vaar']; return r.concat([[IT[G.list[0]].id, IT[G.list[G.list.length - 1]].id]]); })()""")
+        check('Sri Guru Granth Sahib: a bani is found by its name (Asa Di Vaar, Anand, Sukhmani, ਅਨੰਦ, Japji) and holds its verses',
+              'bani.asa-di-vaar' in bq[0] and 'bani.anand-sahib' in bq[1] and 'bani.sukhmani-sahib' in bq[2] and 'bani.anand-sahib' in bq[3] and 'bani.japji-sahib' in bq[4] and bq[5] == ['462.1', '475.5'], bq)
+        check('timing: a start sent from the Japji Sahib\'s Sehaj Path Kirtan is set on the Granth\'s recording and comes back to the Japji', r.returncode == 0 and got == [round(t0 + 0.5, 2)] * 2 and own == round(t0 + 0.5, 2), (r.stdout[-300:], got, own))
         # ---- flow and navigation ----
         # a saved place at a verse no longer in the text: the reader is not broken after a refresh; the place is dropped
         await ev("(async () => { await openWork('ramraksha', true); show('home'); openReader('k', 0); })()"); await pg.wait_for_timeout(600)
@@ -966,6 +1018,21 @@ async def main():
         br.append(await ev("CURVIEW")); await ev("(() => { const me = ME(); [40, 43, IT.length - 1].forEach(i => delete me.bm[KEY(IT[i].id)]); save(); })()")
         check('bookmarks: "Read the bookmarked verses" opens a reading of only them, in order, and ‹ returns to Bookmarks',
               br[0] == 'bm' and br[1][:2] == [40, 43] and set(br[1]) <= {40, 43, last} and br[2] and not br[3] and br[4] == 'Bookmarks' and br[5] == 'bookmarks', br)
+        # 25 bookmarks or more in a work with parts: one row per part, closed at first; a part opens to its own bookmarks (its
+        # name left out of each place), and its Read › reads only them; fewer stay one plain list
+        gb = await ev("""(async () => { await openWork('manas', true); const me = ME(), A = PARTS[0], B = PARTS[1], ids = [];
+            for (let k = 0; k < 20; k++) ids.push(A.a + k); for (let k = 0; k < 10; k++) ids.push(B.a + k); ids.forEach(i => me.bm[KEY(IT[i].id)] = 1); save();
+            show('bookmarks'); await new Promise(r => setTimeout(r, 300));
+            const r = [document.querySelectorAll('#bmBody .bmpart').length, document.querySelectorAll('#bmBody .bmpl').length];
+            document.querySelector('#bmBody [data-bmp="bm:1"]').click(); await new Promise(r => setTimeout(r, 300));
+            const rows = [...document.querySelectorAll('#bmBody .bmpl [data-del]')].map(b => +b.dataset.del), w = document.querySelector('#bmBody .bmpl .where').textContent;
+            r.push(rows.length, rows.every(i => IT[i].p === 1), !w.includes(KNAME(1)));
+            document.querySelector('#bmBody [data-bmr="1"]').click(); await new Promise(r => setTimeout(r, 600));
+            r.push(R.org, GROUP.bm.list.length, GROUP.bm.list.every(i => IT[i].p === 1));
+            ids.slice(6).forEach(i => delete me.bm[KEY(IT[i].id)]); save(); show('bookmarks'); await new Promise(r => setTimeout(r, 300));
+            r.push(document.querySelectorAll('#bmBody .bmpart').length, document.querySelectorAll('#bmBody [data-del]').length);
+            ids.forEach(i => delete me.bm[KEY(IT[i].id)]); save(); return r; })()""")
+        check('bookmarks: 25 or more are grouped by part, closed at first; a part lists its own and reads only them; fewer stay one list', gb == [2, 0, 10, True, True, 'bm', 10, True, 0, 6], gb)
         th = await ev("""(async () => { await openWork('manas', true); show('home'); openReader('k', 30); await new Promise(r => setTimeout(r, 400)); const t0 = S.settings.theme;
             document.querySelector('#rMore').click(); await new Promise(r => setTimeout(r, 300)); S.settings.theme = 'light'; applyTheme(); document.querySelector('#mth').checked = false; document.querySelector('#mth').click();
             const r = [S.settings.theme, document.documentElement.getAttribute('data-theme'), document.querySelector('#sheet').classList.contains('on'), document.querySelector('#mth').checked];
@@ -1023,6 +1090,29 @@ async def main():
             r.push(JSON.stringify([0.1, 0.5, 0.8].map(f => lineAt(v1, s + f * d))) === '[0,1,1]');   // the page follows the line times, forward only
             stopAudio(); ytOK = false; delete SRC.au.lines; buildAudio(); return r; })()""")
         check('playing a verse timed line by line: lit as a whole like any verse, no line marked; the page follows its line times forward only', ln == [True] * 4, ln)
+        # line starts by ear (docs/PLAYBOOK.md §8): in timing mode a verse of more than 5 lines has ⏱ / ⏹ on each line, a shorter
+        # one none; ⏱ tapped while it plays sets that line (the page follows it, the button filled), ⏹ ends it and starts the
+        # next line, ↶ takes the last back, and the send carries the verse's lines
+        await ev("""(async () => { await openWork('sukhmani-sahib', true); await loadSources(); show('home'); S.timing.on = true; delete S.timing.lines[tkey()]; delete S.timing.lundo[tkey()]; delete S.timing.lsent[tkey()]; save(); applyTiming(); buildAudio();
+            const i = IT.findIndex(x => x.v.length > 5 && SRC.au.at[x.id]); window.__lt = i; openReader('k', i); await new Promise(r => setTimeout(r, 800)); scrollToItem(i); await new Promise(r => setTimeout(r, 500));
+            const [t, s] = SRC.au.at[IT[i].id], a = AUT[t], m = a.findIndex(x => x[0] === i), e = a[m + 1][1];
+            stopAudio(); PL.on = true; ytOK = true; PL.t = t; PL.seekT = null; ytInfo.st = 2; ytInfo.at = performance.now(); ytInfo.t = s + 0.6 * (e - s) + 0.3; window.__lts = s + 0.6 * (e - s); })()""")
+        await pg.click('#v' + str(await ev('window.__lt')) + ' [data-a=lstart][data-k="3"]', timeout=3000)
+        lt1 = await ev("""(() => { const i = window.__lt, el = document.getElementById('v' + i), id = IT[i].id;
+            const short = [...document.querySelectorAll('#rBody .verse')].filter(e => IT[+e.dataset.i].v.length <= 5).every(e => !e.querySelector('[data-a=lstart],[data-a=lend]'));
+            return [el.querySelectorAll('[data-a=lstart]').length === IT[i].v.length && el.querySelectorAll('[data-a=lend]').length === IT[i].v.length, short,
+              Math.abs(lineStarts(i, PL.t)[3] - window.__lts) < 0.05, el.querySelector('[data-a=lstart][data-k="3"]').classList.contains('mine'), Object.keys(pendingLines()).includes(id)]; })()""")
+        await ev("ytInfo.t = window.__lts + 1.3")
+        await pg.click('#v' + str(await ev('window.__lt')) + ' [data-a=lend][data-k="3"]', timeout=3000)
+        lt2 = await ev("""(() => { const id = IT[window.__lt].id, L = myLines()[id]; return [JSON.stringify(L.map(o => [o[2], o[3] != null])), L[1] && L[1][1] === L[0][3]]; })()""")
+        await pg.click('#v' + str(await ev('window.__lt')) + ' [data-a=tundo]', timeout=3000)
+        lt3 = await ev("""(() => { const i = window.__lt, id = IT[i].id, r = [JSON.stringify(myLines()[id].map(o => [o[2], o[3]]))];
+            const wo = window.open; let u = ''; window.open = x => { u = x; }; sendStarts(); window.open = wo; const body = decodeURIComponent(u.split('&body=')[1] || '');
+            const doc = JSON.parse(body.slice(body.indexOf('{'), body.lastIndexOf('}') + 1)), yt = SRC.au.tracks[PL.t].yt;
+            r.push(JSON.stringify(doc.lines[yt][id].map(o => [o[0], o[2]])), !Object.keys(pendingLines()).length);
+            delete S.timing.lines[tkey()]; delete S.timing.lundo[tkey()]; delete S.timing.lsent[tkey()]; S.timing.on = false; save(); stopAudio(); ytOK = false; buildAudio(); return r; })()""")
+        check('line starts by ear: ⏱ / ⏹ on each line of a verse of more than 5 lines only; ⏱ sets the line, ⏹ ends it and starts the next, ↶ takes the last back, the send carries them',
+              lt1 == [True] * 5 and lt2 == ['[[3,true],[4,false]]', True] and lt3 == ['[[3,null]]', '[[3,null]]', True], (lt1, lt2, lt3))
         # offline reading: a work opened once is readable with no network at all; a work never opened says so
         srv2 = serve(); url2 = f'http://127.0.0.1:{srv2.server_address[1]}/'
         ctx2 = await b.new_context(viewport={'width': 390, 'height': 844}, is_mobile=True, has_touch=True); pg3 = await ctx2.new_page(); errs3 = []
@@ -1111,7 +1201,7 @@ async def main():
         check('labels: the template uses the app\'s vocabulary', not bad, bad)
         # ⋮ order: Play from here · Write a note · Copy verse and meaning · Correct …
         order = await ev("(async () => { await openWork('manas', true); show('home'); openReader('k', 0); await new Promise(r => setTimeout(r, 300)); itemMenu(0); await new Promise(r => setTimeout(r, 200)); const r = [...document.querySelectorAll('#sheetBody [data-x]')].map(b => b.dataset.x); closeSheet(); return r; })()")
-        check('⋮: Play from here · Write a note · Review audio timing · Copy verse and meaning, and no Improve (no editing in the app)', order[:4] == ['play', 'note', 'flag', 'copy'] and 'edit' not in order, order)
+        check('⋮: Play from here · Write a note · Copy verse and meaning, nothing about timing (the ⚑ does it), and no Improve (no editing in the app)', order[:3] == ['play', 'note', 'copy'] and 'flag' not in order and 'edit' not in order, order)
         # a tapped word's sheet: its language in brackets beside it; parts, Hindi, English, then root and grammar; no Edit or Add meaning
         ws = await ev("""(async () => { await openWork('valmiki-ramayana', true); await loadSources(); show('home'); openReader('k', ID['bala.1.1']); await new Promise(r => setTimeout(r, 1200));
             wordSheet('वाग्विदां', null, 'sa'); await new Promise(r => setTimeout(r, 300)); const b = $('#sheetBody');
@@ -1233,6 +1323,15 @@ async def main():
             return {fl: await run('ਸਨਕਪ'), flr: await run('snkp'), fls: await run('ਸ ਨ ਕ ਪ'), sihari: s && IT[ID[s]].v.join(' ').includes('ਹਰਿ ਹਰਿ ਨਾਮੁ ਧਿਆ'), ang: await run('ਅੰਗ ੧੪'), ang608: await run('608'),
               raag: await jump('ਆਸਾ'), kabir: await jump('kabir')}; })()""")
         check('Gurbani search: first letters (ਸਨਕਪ, snkp), a final sihari or aunkar left off, an Ang by its number, a raag or writer by name', gg['fl'] == gg['flr'] == gg['fls'] == 'mool' and gg['sihari'] and gg['ang'] == '14.1' and gg['ang608'] == '607.3' and 'part.7' in gg['raag'] and 'writer.bhagat-kabir' in gg['kabir'], gg)
+        # Gurbani typed in Roman with its vowels spelt any way (rho for ਰਹੁ, mere for ਮੇਰਿਆ) finds the line by its consonants; a
+        # result opens at the line found, not at the shabad's start (the owner: a long shabad is hard to search by eye)
+        gs = await ev("""(async () => { await openWork('guru-granth-sahib', true); show('home');
+            const run = async q => { openSearch('text'); document.querySelector('#q').value = q; runSearch(); await new Promise(r => setTimeout(r, 50)); const r = document.querySelector('#sRes .res'); return r ? [IT[+r.dataset.i].id, +r.dataset.ln] : null; };
+            const rho = await run('Ae Man mere tu sada rho'), mid = await run('ਹਰਿ ਨਾਲਿ ਰਹੁ ਤੂ ਮੰਨ ਮੇਰੇ');
+            document.querySelector('#sRes .res').click(); await new Promise(r => setTimeout(r, 400));
+            const p = lineEl(ID['917.2'], 1), top = p ? Math.round(p.getBoundingClientRect().top - $('#reader .bar').getBoundingClientRect().bottom) : null;
+            return {rho, mid, top}; })()""")
+        check('Gurbani search: Roman with its vowels spelt any way finds the line (rho for ਰਹੁ); a result opens at the line found', gs['rho'] == ['917.2', 0] and gs['mid'] == ['917.2', 1] and gs['top'] is not None and 0 <= gs['top'] <= 30, gs)
         vw = await ev("""(async () => { await openWork('guru-granth-sahib', true); show('home'); WS().org = 'writer'; renderHome();
             const seg = [...document.querySelectorAll('#orgSeg button')].map(b => b.dataset.org), rows = document.querySelectorAll('#orgList [data-group]').length;
             document.querySelector('[data-group="writer.guru-tegh-bahadur"]').click(); await new Promise(r => setTimeout(r, 400));
@@ -1244,7 +1343,27 @@ async def main():
             [...document.querySelectorAll('#orgList [data-at]')][7].click(); await new Promise(r => setTimeout(r, 400));
             const ang = [R.org, !!document.getElementById('v' + ID['607.3'])]; WS().org = 'k'; S.settings.atOpen = {}; save();
             return {seg, rows, n: G.list.length, o1, o2, shown, chip, own: chip === GNAME('writer.guru-tegh-bahadur'), ang}; })()""")
-        check('Sri Guru Granth Sahib: Part · Writer · Ang; a writer opens a reading of only their verses, search from it narrowed to them; Ang 608 opens its part at the verse it begins in', vw['seg'] == ['k', 'writer', 'ang'] and vw['rows'] == 34 and vw['o1'] and vw['o2'] and vw['shown'] > 20 and vw['own'] and vw['ang'] == ['k', True], vw)
+        check('Sri Guru Granth Sahib: Part · Writer · Bani · Ang; a writer opens a reading of only their verses, search from it narrowed to them; Ang 608 opens its part at the verse it begins in', vw['seg'] == ['k', 'writer', 'bani', 'ang'] and vw['rows'] == 34 and vw['o1'] and vw['o2'] and vw['shown'] > 20 and vw['own'] and vw['ang'] == ['k', True], vw)
+        # a writer's verses play as their own reading (the owner: the player went on with the verses the recording sings next,
+        # which are not the writer's, and the light stopped): when the recording reaches a verse not the writer's, the player goes on
+        # to the writer's next verse, in whatever recording holds it; at a recording's end too
+        gp = await ev("""(async () => { await openWork('guru-granth-sahib', true); show('home'); const G = GROUP['writer.guru-tegh-bahadur']; openReader(G.key, G.list[0]);
+            for (let n = 0; n < 40 && !SRC.au; n++) await new Promise(r => setTimeout(r, 100));
+            const nextOf = i => { const x = SRC.au.at[IT[i].id], L = AUT[x[0]], k = L.findIndex(y => y[0] === i); return k >= 0 && k + 1 < L.length ? L[k + 1] : null; };
+            const a0 = G.list.find(i => hasAu(i) && nextOf(i) && !G.set.has(nextOf(i)[0])); if (a0 == null) return {none: true};
+            playFrom(a0, null); ytOK = true; PL.seekT = null; const nx = nextOf(a0), want = nextAu(nx[0] + 1, IT.length - 1, G.key);
+            ytInfo.t = nx[1] + 0.5; ytInfo.at = performance.now(); tick(); const step = [PL.on, PL.cur === want, G.set.has(PL.cur)];
+            PL.seekT = null; const c = PL.cur, tr = SRC.au.tracks[PL.t], want2 = nextAu(tr.li + 1, IT.length - 1, G.key); onEnded(); const end = [PL.cur === want2, G.set.has(PL.cur), PL.cur > c];
+            stopAudio(); ytOK = false; return {step, end}; })()""")
+        check("Sri Guru Granth Sahib: a writer's verses play on as their own reading — past a verse not the writer's, and at a recording's end, the player goes to the writer's next verse", not gp.get('none') and gp['step'] == [True, True, True] and gp['end'] == [True, True, True], gp)
+        # the footer's list in the Granth: the raag's shabads, plainly; the box finds an Ang and a line in it, a line opening there
+        go = await ev("""(async () => { await openWork('guru-granth-sahib', true); show('home'); openReader('k', ID['917.2']); await new Promise(r => setTimeout(r, 500));
+            const names = [document.querySelector('#rPrev span').textContent, document.querySelector('#rNext span').textContent];
+            sectionSheet(); await new Promise(r => setTimeout(r, 200)); const rows = document.querySelectorAll('#sheetBody .secs [data-to]').length, grouped = !!document.querySelector('#sheetBody .gobani, #sheetBody .gopart');
+            const q = document.querySelector('#goQ'); q.value = '938'; q.oninput(); const ang = IT[+document.querySelector('#goList [data-to]').dataset.to].id;
+            q.value = 'ਸੁਣਿ ਮਾਛਿੰਦ੍ਰਾ'; q.oninput(); const b = document.querySelector('#goList [data-ln]'), line = b ? [IT[+b.dataset.to].id, +b.dataset.ln] : null; closeSheet();
+            return {names, rows, grouped, ang, line}; })()""")
+        check("footer in the Granth: the raags beside Ramkali; the list is the raag's shabads, ungrouped; the box finds an Ang and a line", go['names'] == [await ev("KNAME(20)"), await ev("KNAME(22)")] and go['rows'] > 100 and not go['grouped'] and 917 <= int(go['ang'].split('.')[0]) <= 938 and go['line'] == ['877.3', 1], go)
         # an Ang that begins inside a verse begun on the page before (Ang 110 at ਸੇਵਾ ਸੁਰਤਿ, the third line of 109.3): it opens at that
         # line, and the footer names the page of the line at the top of the screen (110 there, 109 above it)
         ap = await ev("""(async () => { await openWork('guru-granth-sahib', true); show('home'); WS().org = 'ang'; S.settings.atOpen = {}; renderHome();
@@ -1309,19 +1428,19 @@ async def main():
             const pa = await look(true, false), en = await look(false, true); S.settings.layers = JSON.parse(L0); save(); show('home');
             return {pa, en}; })()""")
         check('Gurbani headings: with ਪੰ the part, section and verse type are in Gurmukhi (ਗਾਥਾ · ਮਹਲਾ 5 ਗਾਥਾ · ॥ ਪਦ ॥); with En in English', ph['pa'] == ['ਗਾਥਾ', 'ਮਹਲਾ 5 ਗਾਥਾ', '॥ ਪਦ ॥'] and ph['en'][0] == 'Gatha' and ph['en'][-1] == '॥ Stanza ॥', ph)
-        # “Review audio timing” in the verse's ⋮ menu: only that verse joins the to-check list (seen in timing mode); one blue dot on ▶
-        # and in the menu shows it is marked; it leaves the list once its start is set
+        # a timing flag (set with ⚑; ⋮ has nothing about timing): only that verse joins the to-check list (seen in timing mode); the
+        # blue dot on ▶ shows it is marked; it leaves the list once its start is set
         fg = await ev("""(async () => { const k0 = JSON.stringify(S.timing.flags); await openWork('manas', true); await loadSources(); show('home');
             const i = IT.findIndex(x => x.id === 'bal.1.cau2'); openReader('k', i); await new Promise(r => setTimeout(r, 500));
             S.timing.on = true; const before = new Set(toCheckIds()); S.timing.on = false;
             itemMenu(i); await new Promise(r => setTimeout(r, 150)); const menu = [...document.querySelectorAll('#sheetBody [data-x]')].map(b => b.dataset.x);
-            document.querySelector('#sheetBody [data-x=flag]').click(); await new Promise(r => setTimeout(r, 200));
+            closeSheet(); toggleFlag(i); await new Promise(r => setTimeout(r, 200));
             S.timing.on = true; const added = toCheckIds().filter(j => !before.has(j)); S.timing.on = false;
-            itemMenu(i); await new Promise(r => setTimeout(r, 150)); const off = !!document.querySelector('#sheetBody [data-x=flag] .revd') && !!document.querySelector('#v' + i + ' .vplay .revd'); closeSheet();
+            const off = !!document.querySelector('#v' + i + ' .vplay .revd');
             flagDone(IT[i].id); S.timing.on = true; const gone = !toCheckIds().includes(i) || before.has(i); S.timing.on = false;
             S.timing.flags = JSON.parse(k0); syncFlags(); save();
-            return [menu.slice(0, 4).join() === 'play,note,flag,copy' && !menu.includes('edit'), added.length === 1 && added[0] === i, off, gone]; })()""")
-        check('timing flag in ⋮: “Review audio timing” (third in ⋮) puts only that verse on the check list; one blue dot on ▶ and in ⋮ shows it; it leaves once set', all(fg), fg)
+            return [menu.slice(0, 3).join() === 'play,note,copy' && !menu.includes('flag') && !menu.includes('edit'), added.length === 1 && added[0] === i, off, gone]; })()""")
+        check('timing flag: not in ⋮; a flag puts only that verse on the check list; the blue dot on ▶ shows it; it leaves once set', all(fg), fg)
         # "Review timing" (Audio timing settings): off, no flag; on, while playing, a blue ⚑ bottom left of the verse recited and
         # its neighbours, outside timing mode; a tap fills it, marks the verse (on the settings' to-check list too, and ▶ needs no dot); timing mode hides it
         vf = await ev("""(async () => { const k0 = JSON.stringify(S.timing.flags), f0 = S.timing.flagsOn; await openWork('manas', true); await loadSources(); show('home');
@@ -1332,12 +1451,12 @@ async def main():
             document.querySelector('#v' + (i + 1) + ' [data-a=tflag]').click(); await new Promise(r => setTimeout(r, 200)); stopAudio(); await new Promise(r => setTimeout(r, 100));
             const kept = d(i + 1) === 'flex' && d(i) === 'none'; document.querySelector('#v' + (i + 1) + ' [data-a=tflag]').click(); await new Promise(r => setTimeout(r, 100));
             document.querySelector('#v' + i + ' [data-a=tflag]').click(); await new Promise(r => setTimeout(r, 200));
-            const filled = !!document.querySelector('#v' + i + ' .vflag .on') && !document.querySelector('#v' + i + ' .vplay .revd') && FLAGGED.has(IT[i].id);
+            const filled = !!document.querySelector('#v' + i + ' .vflag .on') && !!document.querySelector('#v' + i + ' .vplay .revd') && FLAGGED.has(IT[i].id);
             const listed = checkList().includes('data-go-i="' + i + '"');
             S.timing.on = true; refreshReader(); await new Promise(r => setTimeout(r, 300)); const hidden = !document.querySelector('#v' + i + ' .vflag'); S.timing.on = false;
             S.timing.flags = JSON.parse(k0); S.timing.flagsOn = f0; syncFlags(); save(); refreshReader();
             return [none, idle, shown, kept, filled, listed, hidden]; })()""")
-        check('“Review timing”: while playing, a blue ⚑ on the verse recited and its neighbours; a tap fills it (shown after playing too) and lists the verse; hidden in timing mode', all(vf), vf)
+        check('“Review timing”: while playing, a blue ⚑ on the verse recited and its neighbours; a tap fills it (shown after playing too, with the blue dot on ▶) and lists the verse; hidden in timing mode', all(vf), vf)
         # every number is shown as 1 2 3, in Hindi too; a digit inside a word (ओ३म्) and what a textarea holds stay as written
         nm = await ev("""(async () => { const ui = S.settings.ui, ly = JSON.stringify(S.settings.layers); S.settings.ui = 'hi'; applyLang(); await openWork('manas', true); await loadSources(); S.settings.layers = {h: true, e: false, w: false}; syncLayers();
             show('home'); renderHome(); await new Promise(r => setTimeout(r, 300)); const home = document.querySelector('#home').innerText;
@@ -1428,6 +1547,15 @@ async def main():
             S.admin = 1; show('settings'); renderSettings(); const set1 = !!document.querySelector('#stm');
             S.admin = a0; S.timing.flagsOn = f0; save(); libPath = []; show('library'); return [set, flag, menu, set1]; })()""")
         check('timing tools: hidden on a phone that is not an admin’s, shown on one that is', ad == [False, False, False, True], ad)
+        # Audio timing on or off: the recording playing goes on (the owner); a verse's ⋮ is top right beside ▶, its bookmark bottom right
+        tg = await ev("""(async () => { const on0 = S.timing.on; await openWork('sundarkand', true); await loadSources(); S.timing.on = false; save(); show('home');
+            const i = ID['sundar.1.cau1'] || 5; openReader('k', i); await new Promise(r => setTimeout(r, 500));
+            const v = document.getElementById('v' + i), ps = v.querySelectorAll('.vtext p'), corners = !!ps[0].querySelector('.vmore[data-a=menu]') && !ps[0].querySelector('.vbm') && !!ps[ps.length - 1].querySelector('.vend .vbm[data-a=bm]') && !ps[ps.length - 1].querySelector('[data-a=menu]');
+            const so = stopAudio; let stops = 0; stopAudio = () => { stops++; so(); };
+            try { show('settings'); renderSettings(); const sw = document.querySelector('#stm'); sw.checked = true; sw.dispatchEvent(new Event('change')); await new Promise(r => setTimeout(r, 400));
+              sw.checked = false; sw.dispatchEvent(new Event('change')); await new Promise(r => setTimeout(r, 400)); } finally { stopAudio = so; }
+            S.timing.on = on0; save(); show('home'); return [corners, stops === 0, !!SRC.au]; })()""")
+        check('Audio timing on or off does not stop the recording; ⋮ top right of a verse, its bookmark bottom right', tg == [True, True, True], tg)
         pg4 = await ctx.new_page()
         await pg4.goto(url); await pg4.wait_for_timeout(2500); await pg4.evaluate("S.admin = 0; save()")
         await pg4.goto(url + '?admin=not-the-phrase'); await pg4.wait_for_timeout(2500)
@@ -1652,6 +1780,7 @@ async def main():
         await split_work(b, SHOTS)
         await group_paath(b, url, SHOTS)
         await work_switch(b, url)
+        await iphone_app(b, url)
         if NSHARD > 1 or SAMPLE is not None:   # shard 0's share of the works (or --sample's), as in the CI's order, after every check of the whole app (those change the reader's settings), as a reader who has seen the tour
             await pg.goto(url); await pg.wait_for_timeout(2500)
             await ev("(() => { S.settings.tour = 1; S.admin = 1; closeTour(); S.settings.layers.h = false; save(); })()"); await pg.reload(); await until("typeof LIB !== 'undefined' && !!LIB && LIB.length > 0 && !!document.querySelector('#libList [data-node]')", 20000)
@@ -1674,7 +1803,7 @@ async def group_paath(b, url, shots):
     said = [x for pair in re.findall(r"T\(\s*'((?:[^'\\]|\\.)*)'\s*,\s*'((?:[^'\\]|\\.)*)'", src) for x in pair]
     said += re.findall(r"toast(?:Light|Act)?\(\s*'((?:[^'\\]|\\.)*)'", src)
     priv = re.sub(r'<style>.*?</style>', '', open(os.path.join(here, 'privacy.html'), encoding='utf-8').read(), flags=re.S)
-    bad = [x for x in said if re.search(r'[Pp]hone|फ़ोन|फोन', x)] + (['privacy.html'] if re.search(r'[Pp]hone|फ़ोन|फोन', priv) else [])
+    bad = [x for x in said if re.search(r'(?<!i)[Pp]hone|फ़ोन|फोन', x)] + (['privacy.html'] if re.search(r'(?<!i)[Pp]hone|फ़ोन|फोन', priv) else [])   # iPhone is a name (the iPhone app), not a phone
     check('words: every text says device / डिवाइस, never phone / फ़ोन', len(said) > 500 and not bad, bad[:5])
     emo = [x for x in said if re.search('[\U0001F300-\U0001FAFF]', x)]
     check('words: no emoji in any text (docs/PLAYBOOK.md §6)', not emo, emo[:5])
@@ -1924,6 +2053,34 @@ async def work_switch(b, url):
     check('opening another work while a recording plays stops it, with no script error', await pg.evaluate("!PL.on && !document.querySelector('#rBody .verse.now')") and not errs, '; '.join(errs[:2]))
     await c.close()
 
+async def iphone_app(b, url):
+    """The iPhone app (apps/ios) shows this website with a bridge (window.webkit.messageHandlers.scriptures, NATIVE in app.js):
+    ☰ › Downloads (marked iPhone app) keeps a whole work; More settings › Daily reading, after Shelves, sends the reminder to
+    the app; ?today=1 opens today's verse (app/verses-<app>.json, day d mod its length, the widget's own count)."""
+    c = await b.new_context(viewport={'width': 390, 'height': 844}, is_mobile=True, has_touch=True); pg = await c.new_page(); errs = []
+    pg.on('pageerror', lambda e: None if YT_ERR(e) else errs.append(str(e)))
+    await pg.add_init_script("window.__SALUTE_MS = 0; window.__sent = []; window.webkit = {messageHandlers: {scriptures: {postMessage: m => window.__sent.push(JSON.parse(JSON.stringify(m)))}}};")
+    app = url + ('&' if '?' in url else '?') + 'app=hinduism'
+    await pg.goto(app); await pg.wait_for_function("typeof LIB !== 'undefined' && !!LIB && LIB.length > 0")
+    r = await pg.evaluate("""(async () => { S.settings.tour = 1; save(); closeTour(); mainMenu(); const dl = document.querySelector('#sheetBody [data-m=dl]'); const menu = [...document.querySelectorAll('#sheetBody .menu > button, #sheetBody .menu > .menusw')].map(b => b.dataset.m || (b.dataset.tour != null ? 'tour' : 'sw'));
+      closeSheet(); show('settings'); const order = [...document.querySelectorAll('#setBody .foldh')].map(b => b.dataset.fold).join(',');
+      document.querySelector('#setBody [data-fold=dr]').click(); const sw = document.getElementById('srem'); sw.checked = true; sw.onchange({target: sw});
+      const sent = window.__sent.filter(m => m.type === 'reminder').pop() || {};
+      return [!!dl && /iPhone/.test(dl.textContent), menu.indexOf('dl') === menu.indexOf('share') + 1, order, sent.on === true && sent.hour === 6 && sent.days.length === 7 && /resume=1/.test(sent.path)]; })()""")
+    check('iPhone app: ☰ › Downloads after Share the app; More settings: Shelves then Daily reading, which sends the reminder', r[0] and r[1] and r[2] == 'sh,dr' and r[3], r)
+    d = await pg.evaluate("""(async () => { await openWork('ramraksha'); show('downloads'); await new Promise(r => setTimeout(r, 300));
+      await downloadWork('ramraksha'); const m = await dlMap(); const c = await caches.open('lib-v1');
+      const kept = (await Promise.all(m.works.ramraksha[1].map(f => c.match('library/' + f + '.json')))).every(Boolean);
+      const shown = /Ram Raksha|रामरक्षा/.test(document.querySelector('#dlBody .lcard').textContent);
+      await removeDownload('ramraksha'); const gone = !(await c.match('library/' + m.works.ramraksha[1][0] + '.json')) && !DEVS.dl.ramraksha;
+      return [kept, shown, gone]; })()""")
+    check('iPhone app: Download keeps every file of a work for reading offline, lists it, and Remove takes it away', all(d), d)
+    await pg.goto(app + '&today=1'); await pg.wait_for_function("typeof CURVIEW !== 'undefined' && CURVIEW === 'reader' && !!W", timeout=20000)
+    t = await pg.evaluate("""(async () => { const v = await todayVerse(); return [!!v && W.id === v.w && !!document.querySelector('#rBody .verse'), !/today=1/.test(location.search)]; })()""")
+    check("iPhone app: ?today=1 opens today's verse in the reader, and leaves the address", all(t), t)
+    check('iPhone app: no script error', not errs, '; '.join(errs[:2]))
+    await c.close()
+
 async def split_work(b, shots):
     """A work loaded by part ("load": "parts", docs/LIBRARY.md §3): it opens without fetching any other part, shows the
     meanings and word meanings of a second part once the reader goes there (the footer's section picker, tapped), finds
@@ -1961,7 +2118,8 @@ async def split_work(b, shots):
     # to the second part the way a finger does: the footer, the second part, its first section
     slow['on'] = True; got.clear()
     await pg.click('#rMid'); await pg.wait_for_timeout(400)
-    await pg.click('#sheetBody .pick [data-pick="1"]'); await pg.wait_for_timeout(300)
+    await pg.keyboard.press('Escape'); await ev("closeSheet()"); await pg.click('#rNext'); await pg.wait_for_timeout(300)
+    await pg.click('#rMid'); await pg.wait_for_timeout(300)
     rows = await ev("[...document.querySelectorAll('#sheetBody .secs .sr')].map(x => x.textContent)")
     await shot('picker')
     await pg.click('#sheetBody .secs [data-to]'); await pg.wait_for_timeout(300)

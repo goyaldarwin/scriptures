@@ -51,8 +51,17 @@ def rom(s):
     while w and w[-1] in ('rahau', 'duja', 'duji'): w.pop()
     return ''.join(w)
 
+NUMBERED = ('ਮਹਲਾ', 'ਮਃ', 'ਘਰੁ')   # a heading only with its number (ਮਹਲਾ ੫, ਘਰੁ ੩): ਸੋ ਘਰੁ ਕੇਹਾ and ਦਰ ਘਰ ਮਹਲਾ ਸੇਜ are sung
+DIGITS = re.compile(r'^[੦-੯0-9]+$')
 def is_head(line):
-    return not END.search(line) and (any(k in line for k in HEAD) and len(line.split()) <= 11 or len([w for w in line.split() if w != '॥']) <= 2)
+    """A heading (ਸਿਰੀਰਾਗੁ ਮਹਲਾ ੧ ਘਰੁ ੩ ॥, ਸਲੋਕੁ ਮਃ ੧ ॥, ੴ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ॥, ਪਉੜੀ ॥), which the search may pass over at no
+    cost: a short line without a closing number that holds one of HEAD as a whole word (never inside a word: ਸਵਾਰੇ is not ਵਾਰ,
+    the owner's Japji 27, whose ਗਾਵਹਿ ਈਸਰੁ ਬਰਮਾ ਦੇਵੀ ਸੋਹਨਿ ਸਦਾ ਸਵਾਰੇ was passed over so), NUMBERED ones only before their
+    number; or a line of one or two words."""
+    if END.search(line): return False
+    w = [x.rstrip('॥') for x in line.split() if x != '॥']
+    hit = any((x in NUMBERED and j + 1 < len(w) and DIGITS.match(w[j + 1])) or (x not in NUMBERED and x in HEAD) or x.startswith('ੴ') for j, x in enumerate(w))
+    return (hit and len(line.split()) <= 11) or len(w) <= 2
 
 def units(item):
     """The verse's lines as sung units: [{"k", "rom", "head", "rahao", "group"}] and the groups: padas and rahao blocks,
@@ -263,13 +272,13 @@ def read_at(em, labels, sec, every=10.0):
         out[-1][1] += c
     return out
 
-def merge(every, inorder, lens, thr=0.35):
+def merge(every, inorder, lens, thr=0.35, heads=()):
     """The singings to keep: [line, start, end, score, how]. The search for every singing where it scores thr or more
     ("every"), and for a line it left out, the in-order alignment's singing ("inorder") where the kept singings of the
     lines before and after it in the text (the nearest each side) start before and after it: the in-order alignment is
     right where the song goes through the verse in order, and this keeps it only there. A singing's end is cut to the next
     singing's start and to 2.5 times the line's length at the song's pace (a line's last letter can be matched far off,
-    over music). lens: letters per line. Returns (kept, those from in-order)."""
+    over music). lens: letters per line; heads: the heading lines. Returns (kept, those added: "low" and "inorder")."""
     def trim(occ):
         occ = sorted(occ, key=lambda o: o[1])
         pace = sorted((o[2] - o[1]) / max(1, lens[o[0]]) for o in occ) or [0.25]
@@ -282,6 +291,26 @@ def merge(every, inorder, lens, thr=0.35):
     first = {}
     for o in good: first.setdefault(o[0], o[1])
     fill = []
+    # a line the search found only below thr, at the one place the text puts it (the owner: Japji 5 in Sehaj Path Kirtan,
+    # ਥਾਪਿਆ ਨ ਜਾਇ ਕੀਤਾ ਨ ਹੋਇ heard at 0.28 where it is sung, dropped, so ▶ and ⏭ began the pauri on its second line): kept
+    # when it scores LOW or more, overlaps no kept singing, and the kept lines nearest it in the text start before and after
+    # it; a verse's first line (none before) when the next line's first singing follows it within GAP s, its last line
+    # when it follows the line before's within GAP s of that singing's end; its end cut to the next kept singing's start
+    LOW, GAP = 0.2, 4.0
+    low = sorted([o[:4] + ['low'] for o in every if LOW <= o[3] < thr and o[0] not in first and o[0] not in heads], key=lambda o: o[1])   # a heading is passed over freely: not rescued
+    gend = {}
+    for o in good: gend.setdefault(o[0], o[2])
+    for o in trim(low) if low else []:
+        k = o[0]; nx = [g[1] for g in good + fill if g[1] > o[1]]
+        if nx: o[2] = round(min(o[2], min(nx)), 2)
+        if k in first or any(g[1] < o[2] and o[1] < g[2] for g in good + fill): continue
+        bj = [j for j in first if j < k]; aj = [j for j in first if j > k]
+        b = first[max(bj)] if bj else None; a = first[min(aj)] if aj else None
+        if b is not None and a is not None: ok = b < o[1] and o[1] < a
+        elif a is not None: ok = o[1] < a and a - o[2] <= GAP
+        elif b is not None: ok = b < o[1] and o[1] - gend[max(bj)] <= GAP
+        else: ok = False
+        if ok: fill.append(o); first[k] = o[1]; gend[k] = o[2]
     for o in inorder:
         k = o[0]
         if k in first: continue
@@ -289,6 +318,34 @@ def merge(every, inorder, lens, thr=0.35):
         if before and after and max(before) < o[1] < min(after) and not any(g[1] < o[2] and o[1] < g[2] for g in good):
             fill.append(o[:4] + ['inorder'])
     return sorted(good + fill, key=lambda o: o[1]), fill
+
+def split_swallowed(kept, lens, heads=()):
+    """A singing that swallowed the lines before it (the owner, Japji 27 in Sehaj Path Kirtan: ਗਾਵਹਿ ਈਸਰੁ ਬਰਮਾ was never
+    found, and the next line, ਗਾਵਹਿ ਇੰਦ, held 16 s, both lines' singing, so the page jumped over it): where lines of the text
+    have no singing yet, the singing of the next line found starts within 1.5 s of the end of the one before them, and it
+    lasts more than 1.6 times its own length at the song's pace, that singing is shared by length among the lines it
+    swallowed and its own line, in the text's order. A heading (ਮਹਲਾ …) is never given a share; a line sung before (a pada
+    before the rahao came back) is not missing. kept: merge's singings [line, start, end, score, how], in time order;
+    lens: letters per line. Returns (kept, the singings added, how "split")."""
+    occ = sorted(kept, key=lambda o: o[1])
+    pace = sorted((o[2] - o[1]) / max(1, lens[o[0]]) for o in occ) or [0.25]
+    m = pace[len(pace) // 2]
+    out, added = [], []
+    for n, b in enumerate(occ):
+        a = out[-1] if out else None
+        if a and b[0] > a[0] + 1:
+            sung = {o[0] for o in out}
+            miss = [k for k in range(a[0] + 1, b[0]) if k not in sung and k not in heads]
+            if miss and b[1] - a[2] < 1.5 and b[2] - b[1] > 1.6 * m * max(1, lens[b[0]]):
+                share = miss + [b[0]]; tot = sum(max(1, lens[k]) for k in share); t, d = b[1], b[2] - b[1]
+                for k in share:
+                    e = round(t + d * max(1, lens[k]) / tot, 2)
+                    o = [k, round(t, 2), e if k != b[0] else b[2], b[3], 'split' if k != b[0] else b[4]]
+                    if k != b[0]: added.append(o)
+                    out.append(o); t = e
+                continue
+        out.append(list(b))
+    return out, added
 
 class Titles:
     """Which verse of a work a recording sounds most like: the letters MMS hears against each verse's text, as letter

@@ -1,13 +1,16 @@
 """Exact verse starts and ends with Meta's MMS forced aligner (tools/audio/METHOD.md, steps 2–3), one recording at a time.
 
     ONLY=<video id> DATA_DIR=<clone of scriptures-data> python3 tools/audio/mms_align.py tools/works/<work>/audio/<source>
-        → <source>/mms/<video id>.json   {item id: [start, end, score]}   (seconds in the recording; score 0–1)
+        → <source>/mms/<video id>.json   {item id: [start, end, score], "_lines": {item id: [[line, start, end, score], …]}}
+          (seconds in the recording; score 0–1; "_lines": each line of a verse of two lines or more, from the same alignment)
 
 Runs in the `align` workflow (free in this public repository); needs ffmpeg and the CPU build of torch/torchaudio 2.8.
 Reads the windows of mms_windows.py. In each window MMS (torchaudio MMS_FA, weights from dl.fbaipublicfiles.com) is given the
 verses' plain-letter text with a wildcard (*) between every two verses and at both ends, so a refrain, a pause or an
 announcement that is not in the text falls into a wildcard. A verse's start is its first letter's, its end its last
-letter's; its score is the mean score of its letters. Emissions are made in 30-s pieces with 2 s of context each side
+letter's; its score is the mean score of its letters. Each of its lines is kept the same way (its first and last letters,
+the mean of its letters), so a tall verse's page follows its lines by where they are sung, not by their length (the owner:
+MMS found them and they were thrown away). Emissions are made in 30-s pieces with 2 s of context each side
 (the model's attention grows with the square of the length). The raw starts are kept here; their lean against the
 owner's by-ear starts is removed when they are merged (mms_merge.py). The audio is only read.
 
@@ -57,6 +60,11 @@ def main(src):
     audio = os.path.join(os.environ.get('DATA_DIR', '.'), rec['data'])
     wins = [w for w in json.load(open(os.path.join(src, 'mms', 'windows.json'), encoding='utf-8')) if w['yt'] == vid]
     out_p = os.path.join(src, 'mms', vid + '.json')
+    # the words of each line of each verse, to give each line its own start and end (the verse's "rom" is its lines' words in order)
+    from mms_windows import rom
+    meta = json.load(open(os.path.join(src, 'source.json')))
+    repo = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    NW = {x['id']: [len(rom([t]).split()) for t in (x.get('t') or [])] for x in json.load(open(os.path.join(repo, 'library', meta['work'], 'work.json'), encoding='utf-8'))['items']}
     res = json.load(open(out_p)) if os.path.exists(out_p) else {}     # a run cut short goes on where it stopped
     bundle = torchaudio.pipelines.MMS_FA
     model = bundle.get_model(with_star=True).eval()
@@ -81,10 +89,12 @@ def main(src):
             json.dump(res, open(out_p, 'w'), ensure_ascii=False, separators=(',', ':'))   # every piece: a job cut short keeps them
             print(vid, f'window {n + 1}/{len(wins)}', round(time.time() - t0, 1), 's', flush=True)
             continue
-        words, owner = ['*'], [None]
+        words, owner, lineof = ['*'], [None], [None]
         for k, l in enumerate(w['lines']):
-            for wd in l['rom'].split(): words.append(wd); owner.append(k)
-            words.append('*'); owner.append(None)
+            ws, nw = l['rom'].split(), NW.get(l['id'], [])
+            ln = [j for j, c in enumerate(nw) for _ in range(c)] if sum(nw) == len(ws) else [None] * len(ws)   # line of each word
+            for wd, j in zip(ws, ln): words.append(wd); owner.append(k); lineof.append(j)
+            words.append('*'); owner.append(None); lineof.append(None)
         try: spans = aligner(em[0], [[D[c] for c in wd] for wd in words])
         except Exception as e:   # audio shorter than the text (a window cut at the recording's end): left to the transcript
             print(vid, 'window', n, 'not aligned:', e, flush=True); continue
@@ -93,10 +103,14 @@ def main(src):
             sp = [spans[j] for j in range(len(words)) if owner[j] == k]
             if not sp: continue
             res[l['id']] = [round(w['a'] + sp[0][0].start * sec, 2), round(w['a'] + sp[-1][-1].end * sec, 2), round(float(np.mean([t.score for s in sp for t in s])), 3)]
+            lns = sorted({lineof[j] for j in range(len(words)) if owner[j] == k and lineof[j] is not None})
+            if len(lns) > 1:
+                res.setdefault('_lines', {})[l['id']] = [[q, round(w['a'] + sq[0][0].start * sec, 2), round(w['a'] + sq[-1][-1].end * sec, 2), round(float(np.mean([t.score for s in sq for t in s])), 3)]
+                                                         for q in lns for sq in [[spans[j] for j in range(len(words)) if owner[j] == k and lineof[j] == q]]]
         if n % 10 == 0 or n == len(wins) - 1:
             json.dump(res, open(out_p, 'w'), ensure_ascii=False, separators=(',', ':'))
             print(vid, f'window {n + 1}/{len(wins)}', round(time.time() - t0, 1), 's;', round((time.time() - t_all) / 60, 1), 'min in all', flush=True)
     json.dump(res, open(out_p, 'w'), ensure_ascii=False, separators=(',', ':'))
-    print(vid, len(res.get('verses', res)), 'verses aligned', flush=True)
+    print(vid, len([k for k in res.get('verses', res) if k != '_lines']), 'verses aligned', flush=True)
 
 if __name__ == '__main__': main(os.path.abspath(sys.argv[1]))
