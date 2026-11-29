@@ -9,7 +9,7 @@ the next export (`docs/PLAYBOOK.md` §3, "A verse that belongs to a bigger work 
   permissions"; CC BY-SA 4.0 for the typing, credited in the edition line); its first and last lines checked against
   the Granth's data (`reconciliation.md`).
 - **Meanings:** `meanings/pa/scriptures.json` and `meanings/en/scriptures.json` take the Granth's own (`pa-scriptures`,
-  `en-scriptures`). The Granth has none for Raag Ramkali yet: the export writes no meaning source until it has (`docs/PLAYBOOK.md` §6, "A bani taken from the Granth"), and the reader shows no meaning switch; they join at the export after the Granth's Raag Ramkali is written.
+  `en-scriptures`), Raag Ramkali's.
 - **Commentary:** `commentary/pa/faridkot.json` takes the Granth's Faridkot Teeka.
 - **Recordings:** Sehaj Path Kirtan (the default, as in the Granth); Bhai Pishora Singh Ji (Sahaj Paath); Kirtan (Shabad Guru and the others); each `audio/<source>/source.json` takes the Granth's timings (`"take"`), so a start set by ear on
   the Granth's recording reaches this work (`tools/audio/apply_owner_timing.py` makes the works that take it again).
