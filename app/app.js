@@ -1525,6 +1525,8 @@ function tick(anchor){
     stopAudio(); toastLight(msg || T('पूर्ण', 'Finished')); return;
   }
   setCur(show);
+  if (stepping() && $('#reader').classList.contains('on')){ const el = document.getElementById('v' + show), r = el && el.getBoundingClientRect();   // off the screen altogether (a tall verse turning its lines is not touched)
+    if (r && (r.bottom < $('#reader .bar').getBoundingClientRect().bottom || r.top > $('#player').getBoundingClientRect().top)) keepInView(el); }
   followLines(show, time, SRC.au.lineSet[IT[show].id] ? lineAt(show, time) : null);   // the same scrolling for every verse; a verse timed line by line (kirtan) says which line is sung
   partBar(show, time, ytInfo.d);
 }
@@ -1576,7 +1578,7 @@ function keepInView(el){
   while (h.previousElementSibling && h.previousElementSibling.matches('.part-h, .topic-h, .vtype')) h = h.previousElementSibling;
   const firstLine = el.querySelector('.vline, .vtext p') || el;
   if (h !== head && firstLine.getBoundingClientRect().bottom - h.getBoundingClientRect().top <= bot - top - 12) head = h;
-  window.scrollTo({top: Math.max(0, scrollY + head.getBoundingClientRect().top - (top + 6)), behavior: 'smooth'});
+  window.scrollTo({top: Math.max(0, scrollY + head.getBoundingClientRect().top - (top + 6)), behavior: stepping() ? 'instant' : 'smooth'});
 }
 // a verse taller than the space between the bar and the player: the page turns inside it while it is recited. The line being
 // recited is guessed from the time spent in the verse (its lines share the verse's time by their length); when that line —
@@ -1658,7 +1660,11 @@ $('#pClose').onclick = () => { if (GP.role === 'follow') gpLeave(); else stopAud
 // further press plays one more; past the end of a section being played, the same. Within it, playing goes on.
 function stepVerse(d){ PL.snip = null; const a = AUT[PL.t]; const k = a.findIndex(x => x[0] === PL.cur); const n = k + d; if (k >= 0 && n >= 0 && n < a.length){
     const to = a[n][0]; if (PL.one || (PL.end != null && to > PL.end)){ playFrom(to, to); return; }
-    seekGuard(a[n][1]); ytPost('seekTo', [a[n][1], true]); ytInfo.t = a[n][1]; ytInfo.at = performance.now(); PL.cur = -1; tick(); } }
+    PL.stepAt = performance.now(); seekGuard(a[n][1]); ytPost('seekTo', [a[n][1], true]); ytInfo.t = a[n][1]; ytInfo.at = performance.now(); PL.cur = -1; tick(); } }
+// ⏮ ⏭ pressed quickly: each press scrolled smoothly from where the last one's scroll had got to, and verses drawn above
+// meanwhile (renderAround) moved the page under a scroll still going, so it stopped somewhere else and nothing put it right
+// until the next verse. For 2 s after a press the page jumps (no smooth scroll), and each tick puts the lit verse back in view
+const stepping = () => PL.stepAt != null && performance.now() - PL.stepAt < 2000;
 /* timing review: set a verse's start by ear. The player reports its time a few times a second, so the moment of the tap is
    worked out from the last report; 0.3 s is taken off for the time it takes to hear the word and tap. */
 function nowAt(){ const t = playTime(), since = PL.seekT != null ? PL.seekAt : ytInfo.at; return Math.max(0, t + (playing() && since ? RATE() * (performance.now() - since) / 1000 : 0) - 0.3 * RATE()); }   // right after a seek, the player may still report its old time: the asked-for time is used (playTime)
