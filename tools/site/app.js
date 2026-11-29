@@ -2266,6 +2266,9 @@ function runSearch(){
   const qs = latin ? fL(q) : fD(q), qj = qs.join(''), k = Math.floor(qj.length / 6), need = qs.length >= 3 ? qs.length - Math.max(1, Math.floor(qs.length / 3)) : qs.length;   // most words: all of two, all but one of three to five, then two in three
   // verses whose letters hold what was typed (closest first), then meanings that do, then texts holding most of its words
   const qsk = latin ? skel(qs) : '', ksk = Math.floor(qsk.length / 5);   // five consonants or more: fewer match lines by chance
+  // letters typed as first letters (abmmsmp, no vowels) are not a word spelt loosely: no consonant match for them (it found
+  // dozens of lines by chance and pushed the line out)
+  const flq0 = !num && scopes.has('v') ? flQuery(q, latin) : '';
   const ew = latin ? nq.split(/\s+/).filter(Boolean) : [], meanK = MK().filter(k => k !== 'hi' && k !== 'en' && scopes.has(k)), hits = [];
   const mean = (x, words) => { const qm = qs.join(' '); if (!latin){ if (scopes.has('h') && (words ? wordsIn(qs, x.h.split(' ')) >= need : x.h.includes(qm))) return ['h', LB.h(), SRC.hi.m[IT[x.i].id][0], false];
       for (const m of meanK) if (x[m] && (words ? wordsIn(qs, x[m].split(' ')) >= need : x[m].includes(qm))) return [m, LBM(m), SRC[m].m[IT[x.i].id][0], false]; }
@@ -2278,7 +2281,7 @@ function runSearch(){
     // a near match that holds few of the words typed is chance; among matches as near, the one holding more words comes first
     if (scopes.has('v') && vt){ const d = near(qj, vt, k), sc = d <= k && qs.length > 1 ? wordsIn(qs, vw) : 1; if (d <= k && (d === 0 || qs.length < 2 || sc >= qs.length / 2)){ hits.push([d - sc / 100, i, LB.verses(), IT[i].v.join(' । '), false]); continue; } }
     // in Roman letters, a line whose consonants are what was typed (the vowels spelt any way): after the near matches
-    if (latin && qsk.length >= 5 && scopes.has('v') && x.sk){ const d = near(qsk, x.sk, ksk); if (d <= ksk){ hits.push([k + .6 + d, i, LB.verses(), IT[i].v.join(' । '), false]); continue; } }
+    if (latin && qsk.length >= 5 && !flq0 && scopes.has('v') && x.sk){ const d = near(qsk, x.sk, ksk); if (d <= ksk){ hits.push([k + .6 + d, i, LB.verses(), IT[i].v.join(' । '), false]); continue; } }
     const m = mean(x, false); if (m){ hits.push([k + 1, i, m[1], m[2], m[3]]); continue; }
     const sc = qs.length >= 2 && scopes.has('v') && vw.length ? wordsIn(qs, vw) : 0; if (sc && sc >= need - .25){ hits.push([k + 3 - sc / 100, i, LB.verses(), IT[i].v.join(' । '), false]); continue; }
     const w = qs.length >= 2 && mean(x, true); if (w) hits.push([k + 4, i, w[1], w[2], w[3]]);
@@ -2286,10 +2289,15 @@ function runSearch(){
   // first letters (one word of three or more letters, or letters with spaces between, without vowel signs): a line beginning
   // with them comes first in Gurbani, where they are the usual way to look a line up, and elsewhere after the verses holding
   // what was typed as it is; a line holding them further in, after the near matches
-  const flq = !num && scopes.has('v') ? flQuery(q, latin) : '';
-  if (flq){ const seen = new Set(hits.map(h => h[1])); for (let i = 0; i < IT.length; i++){ if (seen.has(i)) continue; const ls = latin ? IDX[i].fl : IDX[i].fd; let at = -1, k0 = -1;
+  // six letters or more may be one letter off (ਸਤਿਗੁਰੂ typed sg, a word missed): a line beginning so, after the exact ones; a verse
+  // already found another way is found here instead when this puts it higher
+  const flq = flq0, fk = flq.length >= 6 ? 1 : 0;
+  if (flq){ const seen = new Map(hits.map((h, n) => [h[1], n])); for (let i = 0; i < IT.length; i++){ const ls = latin ? IDX[i].fl : IDX[i].fd; let at = -1, k0 = -1;
     for (let n = 0; n < ls.length; n++){ const p = ls[n].indexOf(flq); if (p === 0){ at = n; k0 = 0; break; } if (p > 0 && at < 0) at = n; }
-    if (at >= 0) hits.push([k0 === 0 ? (FOLDPA && flq.length >= 4 ? -2 : k + .5) : k + 2, i, T('पहले अक्षर', 'First letters'), IT[i].v.slice(at, at + 2).join(' । '), false, at]); } }
+    if (at < 0 && fk) for (let n = 0; n < ls.length; n++){ const t = ls[n] + (ls[n + 1] || ''); if (t[0] === flq[0] && near(flq, t.slice(0, flq.length + fk), fk) <= fk){ at = n; k0 = 1; break; } }
+    if (at < 0) continue;
+    const r = k0 === 0 ? (FOLDPA && flq.length >= 4 ? -2 : k + .5) : k0 === 1 ? (FOLDPA ? -1 : k + .7) : k + 2, h = [r, i, T('पहले अक्षर', 'First letters'), IT[i].v.slice(at, at + 2).join(' । '), false, at];
+    if (!seen.has(i)) hits.push(h); else if (hits[seen.get(i)][0] > r) hits[seen.get(i)] = h; } }
   const kept = hits.filter(h => inSearch(h[1])); kept.sort((a, b) => a[0] - b[0] || a[1] - b[1]);
   const MKIND = {[LB.h()]: 'hi', [LB.e()]: 'en'}; MK().forEach(m => { if (m !== 'hi' && m !== 'en') MKIND[LBM(m)] = m; });
   const res = kept.slice(0, 300).map(h => h.slice(1)).map(r => r[1] === LB.verses() ? ((ln => [r[0], r[1], latin || !normD(r[2]).includes(normD(q)) ? IT[r[0]].v.slice(ln).join(' । ') : r[2], r[3], ln])(bestLine(r[0], q, latin)))
