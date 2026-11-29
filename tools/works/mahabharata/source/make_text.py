@@ -218,12 +218,12 @@ def main(out):
         'change it there, not here. Every correction and choice: reconciliation.md.'])
     M = {"about": "Gita Press, Mahābhārata with simple Hindi translation (codes 32–37), read from the e-books' Unicode text (source/epub.py); each paragraph sits under the last verse its mark names, a paragraph printed before its verse has ended (॥ ८½ ॥) joined to the next, every mark kept as printed; the book's notes under the meaning that carries their mark",
          "title": {"hi": "गीताप्रेस — हिंदी अर्थ", "en": "Gita Press — Hindi meaning"}, "order": 1, "copied": True,
-         "m": {k: mean[k] for k in ids if k in mean}, "notes": {k: notes[k] for k in ids if k in notes}}
+         "m": {k: mean[k] for k in ids if k in mean}, "footnotes": {k: notes[k] for k in ids if k in notes}}
     os.makedirs(os.path.join(out, 'meanings', 'hi'), exist_ok=True)
     jsonio.dump_meanings(os.path.join(out, 'meanings', 'hi', 'gitapress.json'), M)
     ty = Counter(x['y'] for x in items)
     head = [f'# What the checks found', '', f'{len(items):,} items: ' + ', '.join(f'{k} {v:,}' for k, v in ty.most_common()),
-            f'{len(M["m"]):,} meanings, {sum(len(v) for v in M["notes"].values()):,} notes, {len(topics):,} topics.', '',
+            f'{len(M["m"]):,} meanings, {sum(len(v) for v in M["footnotes"].values()):,} footnotes, {len(topics):,} topics.', '',
             'Counts: ' + ', '.join(f'{k} {v:,}' for k, v in sorted(stats.items())), '', '## Places to read', '']
     open(os.path.join(out, 'source', 'check.md'), 'w', encoding='utf-8').write('\n'.join(head + report) + '\n')
     print(len(items), 'items', dict(ty), len(M['m']), 'meanings', len(topics), 'topics'); print(dict(stats)); print(len(report), 'report lines')

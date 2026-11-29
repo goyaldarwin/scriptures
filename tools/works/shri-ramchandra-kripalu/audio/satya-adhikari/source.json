@@ -8,5 +8,9 @@
   "en": "Satya Adhikari"
  },
  "align": "anchors",
- "by_ear": "the owner reviewed its timings by ear and keeps them (his choice)"
+ "status": "published",
+ "alignment": "none",
+ "alignment_reason": {
+  "en": "the owner reviewed its timings by ear and keeps them (his choice)"
+ }
 }

@@ -158,7 +158,7 @@ async def main():
                           row[0] and bool(re.search(r'\d', row[1] or '')) and (end or '').startswith('▶ ') and went[:2] == [wk, 'reader'] and went[2] == [me, 'reader', pid], [row, end, went])
             if await ev("PLANS.length"): await ev("WS().org = 'k'; renderHome()"); await pg.wait_for_timeout(200)
             # timing review: drafts only with ☰ › More settings › Audio timing on; a start and an end confirmed take effect at once
-            drafts = await ev("(W.sources.au || []).filter(s => s.draft).map(s => s.id)")
+            drafts = await ev("(W.sources.au || []).filter(s => s.status === 'draft').map(s => s.id)")
             if drafts:
                 check(f'{tag}: a draft recording is not played to readers', (await ev("SRC.au ? SRC.au.meta.id : null")) not in drafts)
             await ev("S.timing.on = true; applyTiming()"); await ev("loadSources()"); await pg.wait_for_timeout(600)

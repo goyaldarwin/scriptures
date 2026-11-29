@@ -1,2 +1,11 @@
-{"id": "smvedroad", "work": "hinduism/veda/yajurveda/krishna-yajurveda/upanishad/katha-upanishad", "type": "youtube", "lang": "sa",
- "title": {"hi": "SMVedroad", "en": "SMVedroad"}}
+{
+ "id": "smvedroad",
+ "work": "hinduism/veda/yajurveda/krishna-yajurveda/upanishad/katha-upanishad",
+ "type": "youtube",
+ "lang": "sa",
+ "title": {
+  "hi": "SMVedroad",
+  "en": "SMVedroad"
+ },
+ "status": "published"
+}

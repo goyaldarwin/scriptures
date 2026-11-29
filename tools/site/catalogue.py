@@ -43,9 +43,9 @@ def audio(wid, path):
     for f in sorted(glob.glob(os.path.join(LIB, path, 'audio', '*.json'))):
         a = j(f); d = os.path.join(WORKS, wid, 'audio', a['id']); src = j(os.path.join(d, 'source.json')) if os.path.exists(os.path.join(d, 'source.json')) else {}
         ready = [f for f in glob.glob(os.path.join(d, 'alignment', '*.json')) if not f.endswith('windows.json')]
-        how = 'taken from ' + src['take'] if src.get('take') else 'confirmed by the owner, no alignment: ' + src['by_ear'] if src.get('by_ear') else 'MMS' if os.path.exists(os.path.join(d, 'alignment.json')) else 'transcript; MMS run, not yet used: alignment/score.md' if ready else 'transcript'
+        how = 'taken from ' + src['take'] if src.get('take') else 'confirmed by the owner, no alignment: ' + src.get('alignment_reason', {}).get('en', '') if src.get('alignment') == 'none' else 'MMS' if os.path.exists(os.path.join(d, 'alignment.json')) else 'transcript; MMS run, not yet used: alignment/score.md' if ready else 'transcript'
         own = len(a.get('confirmed') or [])
-        out.append(f"{a['id']} ({how}{f', {own} confirmed' if own else ''}{', draft' if a.get('draft') else ''}{', review' if src.get('review') else ''})")
+        out.append(f"{a['id']} ({how}{f', {own} confirmed' if own else ''}{', draft' if a.get('status') == 'draft' else ''}{', review' if src.get('status') == 'review' else ''})")
     return out
 
 def main():
@@ -132,22 +132,22 @@ def pending():
             if any('(transcript' in x for x in au): todo.append('a recording timed from the transcript alone'); note('recording not yet timed by MMS')
             chk = 0
             # the starts the app lists to check (the published recording's "check", tools/audio/make_timings.py): a recording
-            # published for review (source.json "review") lists every start not yet confirmed, beyond what to-hear.json flags
+            # published for review (source.json "status": "review") lists every start not yet confirmed, beyond what to-hear.json flags
             for d in glob.glob(os.path.join(WORKS, wid, 'audio', '*', 'source.json')):
                 s = j(d)
-                if s.get('lines'): continue   # timed line by line: its own entry below
+                if s.get('alignment') == 'repeat-search': continue   # timed line by line: its own entry below
                 p = os.path.join(LIB, leaf['path'], 'audio', s['id'] + '.json')
                 if os.path.exists(p): chk += len(j(p).get('to_hear', []))
             if chk: todo.append(f'{chk} starts to hear')
             for d in sorted(glob.glob(os.path.join(WORKS, wid, 'audio', '*', 'source.json'))):
                 s = j(d); sd = os.path.dirname(d)
-                if s.get('draft'): todo.append(f"recording {s['id']} a draft: {s['draft']}"); note('recording a draft')
-                if s.get('lines') and os.path.exists(os.path.join(sd, 'to-hear.json')):
+                if s.get('status') == 'draft': todo.append(f"recording {s['id']} a draft: {s.get('status_reason', {}).get('en', '')}"); note('recording a draft')
+                if s.get('alignment') == 'repeat-search' and os.path.exists(os.path.join(sd, 'to-hear.json')):
                     # a source timed line by line (tools/audio/METHOD.md, "Line by line"): what it sings, what its checks flag
                     A = j(os.path.join(LIB, leaf['path'], 'audio', s['id'] + '.json')); c = j(os.path.join(sd, 'to-hear.json'))
                     timed = {i for v in j(os.path.join(sd, 'alignment-lines.json')).values() for i in v}
                     why = ', '.join(f"{len(v)} {LINE_FLAG.get(k, k)}" for k, v in c.get('flags', {}).items() if v)
-                    todo.append(f"recording {s['id']} (line by line{', live for review' if s.get('review') else ''}): sings {len(A['at'])} of {n} verses, "
+                    todo.append(f"recording {s['id']} (line by line{', live for review' if s.get('status') == 'review' else ''}): sings {len(A['at'])} of {n} verses, "
                                 f"{len(timed)} with line times; {len(c.get('ids', []))} verses to hear" + (f' ({why})' if why else ''))
                     note('recording line by line, verses to hear')
                 for x in s.get('pending') or []: todo.append(f"recording {s['id']}: {x}")

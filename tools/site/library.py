@@ -295,7 +295,7 @@ def check_work(lib, leaf, LANGS):
                       f"{where}: p.{k} must give one piece (or \"\") per verse line ({NL.get(k, '?')} lines)")
             # footnotes: shown under the meaning they belong to; the app shows its Footnotes switch only for a work with some,
             # and its "Meaning per line" switch only for a work with a meaning given line by line ("lines")
-            e = {'id': sid, 'file': KIND + '/' + sid, 'title': s['title'], 'order': s.get('order', 100), **({'notes': True} if any(len(x) > 1 and x[1] for x in s['m'].values()) else {}), **({'lines': True} if s.get('p') and not CM else {})}
+            e = {'id': sid, 'file': KIND + '/' + sid, 'title': s['title'], 'order': s.get('order', 100), **({'footnotes': True} if any(len(x) > 1 and x[1] for x in s['m'].values()) else {}), **({'lines': True} if s.get('p') and not CM else {})}
             if CM: src['cm'].append({**e, 'lang': s['lang']})
             else: src[s['lang']].append(e)
     for f in sorted(glob.glob(os.path.join(lib, path, 'audio', '*.json'))):
@@ -312,7 +312,7 @@ def check_work(lib, leaf, LANGS):
         _need(not out, f"{where}: verses timed outside their recording's first..last (the player would loop on them): {out[:5]}")
         _need(all(k in s['at'] for k in s.get('to_hear', [])), f"{where}: to_hear lists verses without a time")
         _need(all(k in s['at'] for k in s.get('filled', [])), f"{where}: filled lists verses without a time")
-        src['au'].append({'id': sid, 'file': 'audio/' + sid, 'title': s['title'], 'order': s.get('order', 100), **({'draft': True} if s.get('draft') else {})})
+        src['au'].append({'id': sid, 'file': 'audio/' + sid, 'title': s['title'], 'order': s.get('order', 100), 'status': s.get('status', 'published')})
     for k in src:
         src[k].sort(key=lambda x: (x['order'], x['id']))
         for x in src[k]: del x['order']

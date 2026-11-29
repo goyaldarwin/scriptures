@@ -8,6 +8,9 @@
   "en": "Kirtan (Shabad Guru, Har Ki Oat, Gurmat Sangeet Darbar, Sehaj Path Kirtan)",
   "pa": "ਕੀਰਤਨ (ਸ਼ਬਦ ਗੁਰੂ, ਹਰਿ ਕੀ ਓਟ, ਗੁਰਮਤਿ ਸੰਗੀਤ ਦਰਬਾਰ, ਸਹਿਜ ਪਾਠ ਕੀਰਤਨ)"
  },
- "lines": true,
- "review": "line starts from MMS (every singing of every line); not yet set by ear"
+ "status": "review",
+ "status_reason": {
+  "en": "line starts from MMS (every singing of every line); not yet set by ear"
+ },
+ "alignment": "repeat-search"
 }

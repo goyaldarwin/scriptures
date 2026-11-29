@@ -51,7 +51,7 @@ def build():
         rahao_next = j + 1 < len(L) and 'rhwau' in L[j + 1]['g']
         line = (u, x['t'], x['e'], x['pg'])
         if 'mÚ' in g:                                   # the title
-            a = 1; new('a01.title', 'heading'); add(*line); cur = None
+            a = 1; new('a01.title', 'title'); add(*line); cur = None
         elif g == 'sloku ]':
             if items and items[-1]['id'] != 'a01.title': a += 1
             pending.append(line); new(f'a{a:02d}.salok', 'salok')

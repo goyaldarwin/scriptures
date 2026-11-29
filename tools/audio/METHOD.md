@@ -73,7 +73,7 @@ through the refrain because it has no end.
 
 In kirtan a verse (a whole shabad) is one recording of a few minutes, and its lines are sung again and again: the rahao
 (refrain) opens the song and returns after every pada, lines are sung twice, padas again, and a ragi adds an alaap, a
-manglacharan or a dhaarna, or lines of another shabad. A source like this (`source.json` `"lines": true`) is timed line by
+manglacharan or a dhaarna, or lines of another shabad. A source like this (`source.json` `"alignment": "repeat-search"`) is timed line by
 line: MMS finds every singing of every line (the audio file's `lines`, `docs/LIBRARY.md` §4). The app plays such a verse
 like any other, lit as a whole with no line marked, and the page follows its lines by these times instead of a guess by
 length, forward only (`docs/PLAYBOOK.md` §7).
@@ -124,7 +124,7 @@ to-hear list.
 it (20–30 are enough; the Kaṭha Upaniṣad has 75; `alignment_score.py`): within 1 s and more than 3 s off, against step 1 alone,
 the same table as `alignment.md`, with the figures recorded beside the recording (`alignment.md`). On the owner's word it may
 switch before he has set any start (the Gītā's, the Vālmīki Rāmāyaṇa's): it is then published for review (`source.json`
-"review"), so every start stays on his to-hear list until scored.
+"status": "review"), so every start stays on his to-hear list until scored.
 
 ## Where it runs
 

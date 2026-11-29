@@ -3,7 +3,7 @@
 
 @part 1
 @section a01.title
-[a01.title heading]
+[a01.title title]
 ਗਉੜੀ ਸੁਖਮਨੀ ਮਃ ੫ ॥
 @section a01.salok
 @topic आदि गुरए नमह | Adi gurae namah | ਆਦਿ ਗੁਰਏ ਨਮਹ

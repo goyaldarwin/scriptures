@@ -544,7 +544,7 @@ async function persOf(work){ try { const all = await persTx('readonly', st => st
 async function persJoin(){ if (!W) return; const w = W, list = await persOf(w.id); if (W !== w) return;
   w.sources = w.sources || {}; PERS.src = {};
   list.forEach(x => { const s = x.source, kind = s.cm ? 'cm' : s.lang; PERS.src[s.id] = x;
-    const meta = {id: s.id, lang: s.lang, title: s.title, personal: true, notes: !!(x.notes && Object.keys(x.notes).length) || Object.values(x.m || {}).some(v => Array.isArray(v) && v[1] && v[1].length)};
+    const meta = {id: s.id, lang: s.lang, title: s.title, personal: true, footnotes: !!(x.footnotes && Object.keys(x.footnotes).length) || Object.values(x.m || {}).some(v => Array.isArray(v) && v[1] && v[1].length)};
     const l = (w.sources[kind] = (w.sources[kind] || []).filter(o => o.id !== s.id)); l.unshift(meta); }); }
 function persValid(X){ return X && X.kind === 'scriptures-source' && typeof X.work === 'string' && X.source && /^[a-z]{2,3}-[a-z0-9-]+$/.test(X.source.id || '') && X.source.lang && X.source.title && X.m && typeof X.m === 'object'; }
 async function persAdd(X){
@@ -559,7 +559,7 @@ async function persRemove(id){ if (!W) return; try { await persTx('readwrite', s
   await loadSources('meanings'); IDX = null; syncLayers(); toast(T('इस डिवाइससे हटाया', 'Removed from this device')); }
 
 /* ---------------- sources: meanings, commentaries and audio ---------------- */
-function srcList(kind){ return ((W.sources || {})[kind] || []).filter(s => !s.draft || S.timing.on); }   // a draft recording is heard only while reviewing timings
+function srcList(kind){ return ((W.sources || {})[kind] || []).filter(s => s.status !== 'draft' || S.timing.on); }   // a draft recording is heard only while reviewing timings
 // a commentary ("cm") is off until the reader picks one (☰ › More settings › Sources › Commentary); the other kinds start on their first source
 function srcChoice(kind){ const list = srcList(kind); const sel = ((S.src[W.id] || {})[kind]); if (sel === 'off' || (kind === 'cm' && !sel)) return null; return (list.find(s => s.id === sel) || list[0] || null); }
 // only: 'au' the recording alone (all the work's page needs), 'meanings' the meaning sources alone; nothing: both. The
@@ -625,7 +625,7 @@ function mean(kind, i){
 const layerOn = l => !!S.settings.layers[l];
 // footnotes: on unless turned off (☰ › More settings › Footnotes, shown for a work that has any)
 const fnOn = () => S.settings.fn !== false;
-const hasNotes = () => !!W && Object.values(W.sources || {}).some(l => l.some(s => s.notes));
+const hasNotes = () => !!W && Object.values(W.sources || {}).some(l => l.some(s => s.footnotes));
 // a meaning given line by line ("p"; work.json → sources → lines): only then has "Meaning per line" anything to do
 const hasLines = () => !!W && Object.entries(W.sources || {}).some(([k, l]) => k !== 'cm' && l.some(s => s.lines));   // a commentary line by line is always shown so
 // the chosen commentary's text for a verse: [text, footnotes?], or null
@@ -749,7 +749,7 @@ const canPrev = () => { const p = prevPg(R.pf); return p >= 0 && PAGES[p].to >= 
 function endHTML(){
   if (canNext()) return '';
   let h = '<div class="endb">';
-  if (R.b === IT.length - 1 && !RG()) h += '<div class="colo">' + esc(TT(W.colophon) || '') + '</div>';
+  if (R.b === IT.length - 1 && !RG()) h += '<div class="colo">' + esc(TT(W.closing) || '') + '</div>';
   // the button to what comes next (the next part, or the next vishram of a plan), and under it how long that plays: the same in every work
   const next = (a, b, name) => { const d = durLabel(spanSecs(a, b)); h += '<button class="btn" data-next="' + a + '">' + esc(name) + ' ›</button>' + (d ? '<div class="ndur">▶ ' + d + '</div>' : ''); };
   if (RG()) h += '<div class="colo">' + esc(RNAME()) + '</div>';   // a writer's verses end here: no next part
@@ -2053,7 +2053,7 @@ function pageTitle(pg){ const V = W.vidhi || {}, t = pg === 'visarjan' ? V.visar
 // cited by sections counts its sections (the Manas's dohas, the Valmiki Ramayan's sargas); otherwise its verses by type
 // (47 shlokas; 2 dohas; 40 chaupais), the plural made the language's way (दोहा → दोहे); closing words, peace mantras,
 // headings and refrains are not counted, and a dhyana shloka is a shloka
-const NOCOUNT = new Set(['iti', 'shanti', 'heading', 'mool', 'tek', 'gadya']);
+const NOCOUNT = new Set(['iti', 'shanti', 'title', 'mool', 'tek', 'gadya']);
 function verseCount(a, b, k){
   const word = (nm, n) => S.settings.ui === 'hi' ? DEV(n) + ' ' + (n > 1 ? nm[0].replace(/ा$/, 'े') : nm[0]) : n + ' ' + (n === 1 ? nm[1].toLowerCase() : nm[1].toLowerCase().replace(/([^s])$/, '$1s'));
   const sec = W.cite && W.cite.sec;
@@ -2483,7 +2483,7 @@ function timingHTML(){
     '<div class="acts"><button class="btn ghost" id="sAdminOff">' + T('इस डिवाइसपर ये औज़ार बंद करें', 'Turn these tools off on this device') + '</button></div>';
   if (S.timing.on && SRC.au){
     const n = Object.keys(myStarts()).filter(id => ID[id] != null).length, p = Object.keys(pendingStarts()).length, pl = Object.keys(pendingLines()).length;
-    h += (SRC.au.meta.draft ? sw('stp', T('यह रिकॉर्डिंग पुष्टि हुई — सबके लिये चालू करें', 'This recording is confirmed: publish it for everyone'), (Object.keys(pendingStarts()).length > SEND_MAX ? T('भेजनेके अन्तिम भागके साथ जाएगा', 'Goes with the last part of the send') : T('भेजनेके साथ जाएगा', 'Goes with the next send')), !!(S.timing.publish || {})[tkey()]) : '') +
+    h += (SRC.au.meta.status === 'draft' ? sw('stp', T('यह रिकॉर्डिंग पुष्टि हुई — सबके लिये चालू करें', 'This recording is confirmed: publish it for everyone'), (Object.keys(pendingStarts()).length > SEND_MAX ? T('भेजनेके अन्तिम भागके साथ जाएगा', 'Goes with the last part of the send') : T('भेजनेके साथ जाएगा', 'Goes with the next send')), !!(S.timing.publish || {})[tkey()]) : '') +
       checkList() + helperList() +
       '<p class="small" style="margin:14px 0 8px">' + esc(TT(SRC.au.meta.title)) + ': ' + (n ? DEV(n) + T(' पदोंका समय आपने रखा', ' verses timed by you') : T('अभी आपने कोई समय नहीं रखा', 'none timed by you yet')) + (p ? ' · ' + DEV(p) + T(' प्रकाशित करने बाकी', ' to publish') : '') + (pl ? ' · ' + T('', 'lines of ') + DEV(pl) + T(' पदोंकी पंक्तियाँ प्रकाशित करनी बाकी', ' verses to publish') : '') + '</p>' +
       '<div class="acts"><button class="btn" id="tSend"' + (p || pl || (S.timing.publish || {})[tkey()] ? '' : ' disabled') + '>' + T('बदलाव प्रकाशित करें', 'Publish changes') + (p > SEND_MAX ? '<br><small>' + T('भाग १, कुल ', 'part 1 of ') + DEV(Math.ceil(p / SEND_MAX)) + T(' — फिर दोबारा दबाएँ', ' — then tap again') + '</small>' : '') + '</button><button class="btn ghost" id="tSave"' + (n ? '' : ' disabled') + '>' + T('सेव करें', 'Save') + '</button><button class="btn ghost" id="tOpen">' + T('खोलें', 'Open') + '</button>' + (n || Object.keys(myLines()).length ? '<button class="btn ghost" id="tClear">' + T('रीसेट', 'Reset') + '</button>' : '') + '</div>' +

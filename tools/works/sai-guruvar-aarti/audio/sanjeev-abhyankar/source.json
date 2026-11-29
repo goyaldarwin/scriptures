@@ -8,5 +8,8 @@
   "en": "Sanjeev Abhyankar"
  },
  "fill": 0,
- "draft": "it sings another wording of about seven lines that no written witness has"
+ "status": "draft",
+ "status_reason": {
+  "en": "it sings another wording of about seven lines that no written witness has"
+ }
 }

@@ -42,7 +42,7 @@ def by_line(src, S, REC, W, C, show):
 
 def main(src, show=False):
     S, REC = load(src, 'source.json'), load(src, 'recordings.json', [])
-    if S.get('lines'): return by_line(src, S, REC, load(src, 'alignment/windows.json', []), load(src, 'to-hear.json', {'ids': [], 'why': 'lean 0.6 s'}), show)
+    if S.get('alignment') == 'repeat-search': return by_line(src, S, REC, load(src, 'alignment/windows.json', []), load(src, 'to-hear.json', {'ids': [], 'why': 'lean 0.6 s'}), show)
     W, A, C = load(src, 'alignment/windows.json', []), load(src, 'alignment.json', {}), load(src, 'to-hear.json', {'ids': []})
     F, O = load(src, 'repair.json', {}), load(src, 'confirmed.json', {})
     work = json.load(open(os.path.join(os.path.dirname(os.path.dirname(src)), 'work.json'), encoding='utf-8'))

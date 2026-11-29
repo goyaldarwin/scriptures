@@ -5,8 +5,8 @@ The body carries one JSON block: {"path": "<library path of the work>", "source"
 "starts": {"<video id>": {"<item id>": seconds or [start, end]}}, "lines"?: {"<video id>": {"<item id>": [[line, start, end or null], …]}},
 "publish"?: true}.
 It merges the starts into tools/works/<work>/audio/<source>/confirmed.json (later sends win), the lines into confirmed-alignment-lines.json
-(a verse's list replaces the one before), removes "draft" from that
-source's source.json and marks it "checked" when "publish" is true, and re-makes the source's timings with make_timings.py (first, for a recording timed by MMS, its to-hear.json and the count in its alignment.md)
+(a verse's list replaces the one before), sets "status": "confirmed" on that
+source's source.json when "publish" is true, and re-makes the source's timings with make_timings.py (first, for a recording timed by MMS, its to-hear.json and the count in its alignment.md)
 (and those of works that take this recording: source.json "take"; times sent from a work that takes it go to it). It prints one
 line per change and exits non-zero with a reason when the body is not valid, so the workflow can say so on the issue.
 """
@@ -70,8 +70,8 @@ if lines:
 if not n and not nl and not doc.get('publish'): fail('nothing to apply: no starts and no lines')
 if doc.get('publish'):
     sp = os.path.join(src, 'source.json'); meta = json.load(open(sp))
-    meta['checked'] = True   # the owner has heard it through: what is left unmarked is right as it is (no to-hear list)
-    meta.pop('draft', None); meta.pop('review', None)
+    meta['status'] = 'confirmed'   # the owner has heard it through: what is left unmarked is right as it is (no to-hear list)
+    meta.pop('status_reason', None)
     open(sp, 'w').write(json.dumps(meta, ensure_ascii=False) + '\n'); print('published', sid)
 print('%d starts applied' % n + (', lines of %d verses' % nl if nl else ''))
 # re-make the timings, and make sure nothing changed except the verses in this issue: the rest of the published work is

@@ -14,7 +14,7 @@ Window: {"yt", "a", "b" (seconds), "keep": [ids], "lines": [{"id", "rom", "rough
 A song whose transcript placed too few of its verses to cut windows by (fast singing, chant): one window for each track,
 its whole stretch (recordings.json start/end), holding every verse from the recording's "from" to its "to" (else the work's
 first and last), less those --skip names (verses the recording does not sing), each with its rough start where it has one.
-A source timed line by line (source.json "lines": true, kirtan: tools/audio/alignment_mms_repeat_search.py) is always cut this way, needs no
+A source timed line by line (source.json "alignment": "repeat-search", kirtan: tools/audio/alignment_mms_repeat_search.py) is always cut this way, needs no
 transcript, and its windows also carry the verses' text ("items": [{"id", "v", "t"}]) for the line-by-line search. A
 track over LONG seconds is cut into overlapping pieces instead, each with the verses its stretch may sing and its "core",
 the stretch it answers for (alignment_mms.py).
@@ -36,7 +36,7 @@ def main(src, whole=False, skip=()):
     lib = os.path.join(REPO, 'library', meta['work'])
     work = json.load(open(os.path.join(lib, 'work.json'), encoding='utf-8'))
     au = json.load(open(os.path.join(lib, 'audio', meta['id'] + '.json'), encoding='utf-8'))
-    whole = whole or bool(meta.get('lines'))
+    whole = whole or meta.get('alignment') == 'repeat-search'
     IT = work['items']; ID = {x['id']: k for k, x in enumerate(IT)}
     L = lambda i: max(8, len(''.join(IT[i]['v'])))
     out = []
@@ -48,7 +48,7 @@ def main(src, whole=False, skip=()):
             got = {IT[i]['id']: au['at'][IT[i]['id']][1] for i in idx if IT[i]['id'] in au['at'] and au['at'][IT[i]['id']][0] == ti}
             out.append({'yt': tr['yt'], 'a': tr.get('start', 0.0), 'b': tr.get('end', tr['dur']), 'keep': [IT[i]['id'] for i in idx],
                         'lines': [{'id': IT[i]['id'], 'rom': rom(IT[i].get('t') or []), 'rough': got.get(IT[i]['id'])} for i in idx]})
-            if meta.get('lines'):
+            if meta.get('alignment') == 'repeat-search':
                 a0, b0 = out[-1]['a'], out[-1]['b']
                 if b0 - a0 > LONG:
                     # a track too long to search whole (beyond one machine's memory): overlapping pieces of PIECE seconds, each

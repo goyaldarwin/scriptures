@@ -203,7 +203,7 @@ def export(wid, lib):
                     t, pcs = versenum.text_and_pieces(v, BYID[i], lg, by_n=D['numbers'] == 'cite')
                 else:
                     t, pcs = (v, None) if isinstance(v, str) else (versenum.joined(v), [x.strip() for x in v])
-                m[i] = [t] + ([D['notes'][i]] if i in D.get('notes', {}) else [])
+                m[i] = [t] + ([D['footnotes'][i]] if i in D.get('footnotes', {}) else [])
                 if pcs: p[i] = pcs
             title = D.get('title') or (OUR_TITLE.get(lg) if src == 'scriptures' and not CM else None)
             if not title:   # a source with no entries of its own: the same source of the work its verses come from

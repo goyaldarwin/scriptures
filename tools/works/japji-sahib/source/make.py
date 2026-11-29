@@ -5,7 +5,7 @@ The PDF's legacy ASCII Gurmukhi is converted with the Sukhmani Sahib's converter
 PDF's wrapping of long padas is undone); the Mool Mantar, which has no ॥ inside, keeps the four lines the PDF prints.
 One choice differs from the PDF (reconciliation.md): the title is ॥ ਜਪੁ ॥, as Sri Guru Granth Sahib prints it.
 
-Items (ids are permanent):  mool  · jap (heading) · salok.open (n 1) · p1 … p38 (pauri n) · salok.close (n 1)
+Items (ids are permanent):  mool  · jap (title) · salok.open (n 1) · p1 … p38 (pauri n) · salok.close (n 1)
 It checks the structure and stops on any failure. Then: python3 tools/works/export.py japji-sahib.
 """
 import os, re, sys, unicodedata
@@ -47,7 +47,7 @@ def build():
     assert lines[4].strip() == 'jpu ]', lines[4]
     ps = padas(' '.join(lines[5:]))
     items = [{'id': 'mool', 'y': 'mool', 'n': '', 'v': mool},
-             {'id': 'jap', 'y': 'heading', 'n': '', 'v': ['॥ ਜਪੁ ॥']}]
+             {'id': 'jap', 'y': 'title', 'n': '', 'v': ['॥ ਜਪੁ ॥']}]
     cur = []; k = 0
     for p in ps:
         cur.append(uni(p))
