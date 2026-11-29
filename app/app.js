@@ -1761,7 +1761,12 @@ function jumpPill(){
   if (b.innerHTML !== h) b.innerHTML = h; b.style.bottom = (innerHeight - pl.top + 10) + 'px'; b.hidden = false;
 }
 setInterval(jumpPill, 300);
-function playRange(org, a, b){ const st = firstAu(a, b); if (st == null) return; openReader(org, st); playFrom(st, b); PL.whole = a === 0 && b === IT.length - 1; PL.endMsg = PL.whole ? '' : spanLabel(a, b) + T(' पूर्ण', ' finished'); }
+// a group's reading (a writer's verses, a bani) plays only its own verses, from its first that has a recording
+function playRange(org, a, b){ const g = GROUP[org], st = g ? nextAu(a, b, org) : firstAu(a, b); if (st == null) return; openReader(org, st); playFrom(st, b); PL.whole = !g && a === 0 && b === IT.length - 1; PL.endMsg = PL.whole ? '' : (g ? GNAME(org) : spanLabel(a, b)) + T(' पूर्ण', ' finished'); }
+// a group's listening time: its own verses only (a writer's verses lie between others' in the same recordings)
+function groupSecs(G){ if (!SRC.au) return null; let s = 0;
+  AUT.forEach((L, t) => L.forEach(([i, st, e], k) => { if (!G.set.has(i)) return; const en = e != null ? e : k + 1 < L.length ? L[k + 1][1] : trEnd(SRC.au.tracks[t]); if (en > st) s += en - st; }));
+  return s ? s / RATE() : null; }
 
 /* ---------------- library (any depth: genre › group … › work) ---------------- */
 // The library shows no tradition: index.json's top shelves (hinduism, sikhism) keep the paths, and the reader sees their
@@ -2065,7 +2070,9 @@ function renderHome(){
   $('#orgSeg').innerHTML = '<button data-org="k">' + esc(TT(W.parts.name)) + '</button>' + PLANS.map(p => '<button data-org="' + p.id + '">' + esc(TT(p.name)) + '</button>').join('') + VIEWS.map(v => '<button data-org="' + v.id + '">' + esc(TT(v.name)) + '</button>').join('');
   $$('#orgSeg button').forEach(b => { b.classList.toggle('on', b.dataset.org === org); b.onclick = () => { WS().org = b.dataset.org; save(); renderHome(); }; });
   // ▶ with its time under it, on every row that has a recording (parts, sections, reading days alike)
-  const play = (o, a, b) => firstAu(a, b) != null ? '<button class="lplay timed" data-po="' + o + '" data-pa="' + a + '" data-pb="' + b + '" aria-label="play"><svg><use href="#i-play"/></svg></button><span class="ldur">' + durLabel(spanSecs(a, b)) + '</span>' : '';
+  // a group's row (a writer, a bani) plays and times only its own verses
+  const play = (o, a, b) => { const G = GROUP[o]; if ((G ? nextAu(a, b, o) : firstAu(a, b)) == null) return '';
+    return '<button class="lplay timed" data-po="' + esc(o) + '" data-pa="' + a + '" data-pb="' + b + '" aria-label="play"><svg><use href="#i-play"/></svg></button><span class="ldur">' + durLabel(G ? groupSecs(G) : spanSecs(a, b)) + '</span>'; };
   let h = '';
   $('#orgSeg').hidden = !PLANS.length && !VIEWS.length;   // a work without reading plans or other views needs no switch
   if (org === 'k' && PARTS.length === 1){   // a single-part work (an āratī, a stotra): list its sections straight away
@@ -2076,11 +2083,12 @@ function renderHome(){
     h += '<li class="lhead">' + esc(TT(gr)) + '</li>';
     gr.list.forEach((m, n) => { const G = GROUP[org + '.' + m.id]; if (!G.list.length) return; const parts = new Set(G.list.map(i => IT[i].p)).size;
       const ds = [m.mahala ? T('महला ' + DEV(m.mahala), 'Mahala ' + m.mahala) : '', DEV(G.list.length) + T(' पद', G.list.length === 1 ? ' verse' : ' verses'), DEV(parts) + ' ' + T(TT(W.parts.name), parts === 1 ? TT(W.parts.name).toLowerCase() : TT(W.parts.name).toLowerCase() + 's')].filter(Boolean).join(' · ');
-      h += '<li class="rowp"><button class="it" data-group="' + G.key + '"><span class="no">' + DEV(n + 1) + '</span><span class="grow"><span class="ti">' + esc(GNAME(G.key)) + '</span><br><span class="ds">' + esc(ds) + '</span></span><span class="chev">›</span></button></li>'; }); });
+      h += '<li class="rowp">' + play(G.key, Math.min(...G.list), Math.max(...G.list)) + '<button class="it" data-group="' + G.key + '"><span class="no">' + DEV(n + 1) + '</span><span class="grow"><span class="ti">' + esc(GNAME(G.key)) + '</span><br><span class="ds">' + esc(ds) + '</span></span><span class="chev">›</span></button></li>'; }); });
   else if (VIEW[org] && VIEW[org].at){   // numbered pages (the Angs) by the hundred; a hundred opens to its numbers, a number opens its page
     const at = VIEW[org].at.map(id => ID[id]), nm = TT(VIEW[org].name), open = (S.settings.atOpen || {})[W.id];
     for (let a = 1; a <= at.length; a += 100){ const b = Math.min(at.length, a + 99), on = open === a, pa = IT[at[a - 1]].p, pb = IT[at[b - 1]].p;
-      h += '<li class="rowp"><button class="it" data-hund="' + a + '"><span class="no">' + DEV(Math.ceil(a / 100)) + '</span><span class="grow"><span class="ti">' + esc(nm + ' ' + DEV(a) + '–' + DEV(b)) + '</span><br><span class="ds">' + esc(KNAME(pa) + (pb !== pa ? ' – ' + KNAME(pb) : '')) + '</span></span><span class="chev">' + (on ? '⌄' : '›') + '</span></button></li>';
+      const ln = VIEW[org].line || [], ia = at[a - 1], ib = b < at.length ? at[b] - (ln[b] ? 0 : 1) : IT.length - 1;   // a hundred's verses: to the last that holds a line of its last Ang
+      h += '<li class="rowp">' + play('k', ia, ib) + '<button class="it" data-hund="' + a + '"><span class="no">' + DEV(Math.ceil(a / 100)) + '</span><span class="grow"><span class="ti">' + esc(nm + ' ' + DEV(a) + '–' + DEV(b)) + '</span><br><span class="ds">' + esc(KNAME(pa) + (pb !== pa ? ' – ' + KNAME(pb) : '')) + '</span></span><span class="chev">' + (on ? '⌄' : '›') + '</span></button></li>';
       if (on) h += '<li class="angs"><div class="pick days">' + Array.from({length: b - a + 1}, (_, x) => '<button data-at="' + at[a + x - 1] + '" data-ln="' + ((VIEW[org].line || [])[a + x - 1] || 0) + '" aria-label="' + esc(nm + ' ' + (a + x)) + '">' + DEV(a + x) + '</button>').join('') + '</div></li>'; } }
   else if (org === 'k') PARTS.forEach(p => { const tps = TOPICS.filter(t => IT[t.i].p === p.k).length;
     // its line: how many verses, in the work's own word (361 dohas, 47 shlokas), and in a story work (work.json → topicWord: the
