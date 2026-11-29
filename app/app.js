@@ -1321,6 +1321,12 @@ function trStart(tr){ const k = SRC.au ? SRC.au.tracks.indexOf(tr) : -1, a = SRC
   const s = a && a[0] === k ? a[1] : AUT[k] && AUT[k].length ? AUT[k][0][1] : a ? a[1] : 0;   // a verse whose start is on another track (sung there too): this track's first singing
   return tr.start == null && s <= INTRO_MAX ? 0 : s; }
 function trEnd(tr){ return tr.end != null ? tr.end : tr.dur; }   // where a track ends: its own end inside the video, else the video's
+// where a verse starts when played or stepped to: its set start, except when its first line has no line time (the line finder
+// missed it: Japji pauri 5's ਥਾਪਿਆ ਨ ਜਾਇ) and the verse before has a set end at most 15 s earlier: from that end, where the
+// light already moves on when playing through (tick), so ▶ and ⏭ do not skip the first line
+function vStart(i, t, def){ const a = AUT[t], m = a ? a.findIndex(x => x[0] === i) : -1; if (m < 0) return def;
+  const s = a[m][1], LN = SRC.au.lines && SRC.au.lines[IT[i].id], pe = m > 0 ? a[m - 1][2] : null;
+  return LN && LN.length && !LN.some(o => o[0] === t && o[2] === 0) && pe != null && pe < s && s - pe <= 15 ? pe : def; }
 function hasAu(i){ return !!(SRC.au && SRC.au.at[IT[i].id]); }
 function firstAu(a, b){ for (let i = a; i <= b; i++) if (hasAu(i)) return i; return null; }
 // the next verse to play from a on, up to b: in a group's reading (a writer's verses in the Granth, the bookmarked verses) only
@@ -1456,7 +1462,7 @@ function playFrom(i, end, tk){
   if (GP.role === 'follow'){ if (GP.on){ gpNoPlay(); return; } gpStop(); toast(T('सामूहिक पाठ छोड़ा', 'Left the group paath')); }   // in a group paath only the leader's device plays (two would echo); waiting for one not yet started, ▶ leaves it and plays here
   PL.snip = null;
   if (!hasAu(i)){ const j = GROUP[R.org] ? nextAu(i, IT.length - 1, R.org) : firstAu(i, Math.min(IT.length - 1, i + 80)); if (j == null) return; i = j; }
-  const t = tk != null ? tk : SRC.au.at[IT[i].id][0], st0 = SRC.au.at[IT[i].id][1], tr = SRC.au.tracks[t];
+  const t = tk != null ? tk : SRC.au.at[IT[i].id][0], st0 = vStart(i, t, SRC.au.at[IT[i].id][1]), tr = SRC.au.tracks[t];
   const st = tk != null ? trStart(tr) : (end != null && i === tr.fi) ? trStart(tr) : st0;   // tk: a further track of the same verse, from its start
   PL.on = true; PL.t = t; PL.org = R.org; PL.end = end; PL.one = end === i; PL.cur = -1; PL.whole = false; PL.endMsg = ''; AN.playT0 = Date.now();   // PL.one: a single verse
   $('#player').hidden = false; document.body.classList.add('playing'); wake(true);
@@ -1660,7 +1666,7 @@ $('#pClose').onclick = () => { if (GP.role === 'follow') gpLeave(); else stopAud
 // further press plays one more; past the end of a section being played, the same. Within it, playing goes on.
 function stepVerse(d){ PL.snip = null; const a = AUT[PL.t]; const k = a.findIndex(x => x[0] === PL.cur); const n = k + d; if (k >= 0 && n >= 0 && n < a.length){
     const to = a[n][0]; if (PL.one || (PL.end != null && to > PL.end)){ playFrom(to, to); return; }
-    PL.stepAt = performance.now(); seekGuard(a[n][1]); ytPost('seekTo', [a[n][1], true]); ytInfo.t = a[n][1]; ytInfo.at = performance.now(); PL.cur = -1; tick(); } }
+    const st = vStart(to, PL.t, a[n][1]); PL.stepAt = performance.now(); seekGuard(st); ytPost('seekTo', [st, true]); ytInfo.t = st; ytInfo.at = performance.now(); PL.cur = -1; tick(); } }
 // ⏮ ⏭ pressed quickly: each press scrolled smoothly from where the last one's scroll had got to, and verses drawn above
 // meanwhile (renderAround) moved the page under a scroll still going, so it stopped somewhere else and nothing put it right
 // until the next verse. For 2 s after a press the page jumps (no smooth scroll), and each tick puts the lit verse back in view
