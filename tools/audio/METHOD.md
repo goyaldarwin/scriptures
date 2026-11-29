@@ -32,6 +32,13 @@ through the refrain because it has no end.
    one window, its whole track, with every verse it sings (`mms_windows.py --whole`). Each start is moved by the recording's lean against the owner's starts (0.64 s
    for the Mānas; a new recording uses 0.6 s until the owner has set 20 or so by ear). A start MMS scores below 0.5
    keeps step 1's start and goes on the to-check list (`check.json`).
+   **Each line's time is kept too** (the owner: MMS found them and they were thrown away): for a verse of two lines or more,
+   `mms_align.py` keeps each line's first and last letters and score from the same alignment (`"_lines"`), `mms_merge.py`
+   writes those scored 0.5 or more, less the lean, to `lines.json`, and `make_timings.py` publishes the ones inside the verse
+   as published (its start may be the owner's or a fix), its first line at the verse's start (`"once": true`: each line
+   sung once, in order). A tall verse's page then follows its lines by where they are sung, not by their length; a line
+   without a time is placed by length between the timed ones, and the verse's end closes the last. A recording gets them
+   when it is aligned again (`docs/START-HERE.md`, To build next).
    Mānas, on the owner's 637 starts: within 1 s 78% (Whisper alone 46%), more than 3 s off 5% (34%).
 3. **Ends: from MMS** (built: `mms_align.py` saves each verse's end, `mms_merge.py` passes it on, `make_timings.py` applies
    the rule). MMS knows where each line's last syllable ends. A verse's end is
