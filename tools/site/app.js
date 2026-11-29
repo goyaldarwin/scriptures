@@ -919,10 +919,13 @@ function jumpTo(i){
 }
 function refreshReader(){
   if (!$('#reader').classList.contains('on')) return;
-  const i = topVisibleItem(), el = document.getElementById('v' + i), off = el ? el.getBoundingClientRect().top : 80;
+  // keep the line at the top where it is, not only its verse: meanings that arrive with a part (needPart) grow the lines above it
+  const bar = $('#reader .bar').getBoundingClientRect().bottom, top = [...document.querySelectorAll('#pages .verse .vtext p')].find(p => p.getBoundingClientRect().top >= bar - 2);
+  const tv = top && top.closest('.verse'), i = tv ? +tv.dataset.i : topVisibleItem(), k = tv ? [...tv.querySelectorAll('.vtext p')].indexOf(top) : -1;
+  const at = () => (k >= 0 && lineEl(i, k)) || document.getElementById('v' + i), off = document.getElementById('v' + i) ? at().getBoundingClientRect().top : 80;
   const pf = R.pf, pt = R.pt; let h = ''; for (let p = pf; p <= pt; p++) h += pageHTML(p);
   $('#pages').innerHTML = h; $('#endB').innerHTML = endHTML();
-  const el2 = document.getElementById('v' + i); if (el2) window.scrollBy(0, el2.getBoundingClientRect().top - off);
+  if (document.getElementById('v' + i)) window.scrollBy(0, at().getBoundingClientRect().top - off);
   if (PL.on && PL.cur >= 0){ const c = document.getElementById('v' + PL.cur); if (c) c.classList.add('now'); }
   markNear();
   updateHeader();
