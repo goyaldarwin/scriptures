@@ -11,7 +11,7 @@ Each check prints PASS/FAIL with what it saw; the run fails if any check fails o
 import asyncio, functools, http.server, json, os, random, re, shutil, socketserver, subprocess, sys, tempfile, threading
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, os.path.join(ROOT, 'tools', 'site')); import split_fixture   # a work loaded by part (the Kaṭha, exported again with "load": "parts")
-sys.path.insert(0, os.path.join(ROOT, 'tools', 'audio')); import order as ORDER   # the order rule, shared with make_timings.py
+sys.path.insert(0, os.path.join(ROOT, 'tools', 'audio')); import ordering_forward_only as ORDER   # the order rule, shared with make_timings.py
 from playwright.async_api import async_playwright
 
 SHOTS = sys.argv[sys.argv.index('--shots') + 1] if '--shots' in sys.argv else None
@@ -783,7 +783,7 @@ async def main():
         # generator give the same figures for the same marks; every write path keeps the order of the text ----
         T0 = "S.timing.on = true; applyTiming(); await openWork('shri-rudram', true); await loadSources(); show('home'); { const A = SRC.au; A.at0 = Object.fromEntries(Object.entries(A.at0).map(([k, v]) => [k, v.slice(0, 2)])); A.own = []; A.ownSet = new Set(); A.checkSet = new Set(Object.keys(A.at0)); A.guess = []; A.guessSet = new Set(); A.raw = {}; buildAudio(); } const keep = JSON.stringify(S.timing.fix[tkey()] || {}); PL.on = false; stopAudio();"
         T1 = "S.timing.fix[tkey()] = JSON.parse(keep); S.timing.on = false; save(); applyTiming(); await loadSources();"
-        # the same marks give the same times in the app (buildAudio) and in the library (tools/audio/order.py, used by make_timings.py)
+        # the same marks give the same times in the app (buildAudio) and in the library (tools/audio/ordering_forward_only.py, used by make_timings.py)
         random.seed(20261020); bad = []
         for leaf, trail in leaves(shelf):
             wid = leaf['work']
@@ -868,7 +868,7 @@ async def main():
             const moved = toCheck(y) && SRC.au.at[IT[y].id][1] > ys; PL.on = true; PL.t = 0; PL.end = null; ytOK = true; PL.seekT = null; PL.cur = x; ytInfo.t = SRC.au.at[IT[y].id][1] + 0.3; tick(); const lit = PL.cur;
             ytInfo.t = zs + 0.3; tick(); const lit2 = PL.cur; PL.on = false; ytOK = false; S.timing.fix[tkey()] = JSON.parse(keep); S.timing.on = false; save(); applyTiming(); await loadSources(); return [moved, lit === y, lit2 === z]; })()""")
         check('timing: the light moves to a start that was placed again, as with Audio timing off, and follows the next heard one', mv == [True, True, True], mv)
-        # the library's workflow (tools/audio/apply_owner_timing.py): a second send that gives a moved verse its own start back is applied
+        # the library's workflow (tools/audio/apply_confirmed_times.py): a second send that gives a moved verse its own start back is applied
         # (on a recording timed only from its transcript: the fixture tools/site/fixtures/shirdi-transcribed, placed in a temporary library)
         tmp = tempfile.mkdtemp(); wp = 'hinduism/aarti/shirdi-sai/dhoop-aarti'; sp = 'tools/works/shirdi-sai-dhoop-aarti/audio/pramod-medhi'
         os.makedirs(os.path.join(tmp, 'library', wp, 'audio')); shutil.copy(os.path.join(ROOT, 'library', wp, 'work.json'), os.path.join(tmp, 'library', wp)); shutil.copytree(os.path.join(ROOT, 'tools/site/fixtures/shirdi-transcribed'), os.path.join(tmp, sp))
@@ -877,7 +877,7 @@ async def main():
         raw = json.load(open(os.path.join(tmp, 'library', wp, 'audio', 'pramod-medhi.json')))['at']
         for end in (100, 60):   # the first send pushes the heard verses after pad1 to 100; the second lets pad3 (heard at 65.6) return to its own start
             body = os.path.join(tmp, 'body.txt'); open(body, 'w').write('```json\n' + json.dumps({'path': wp, 'source': 'pramod-medhi', 'starts': {'QKf_JPbN6Lw': {'aarti.pad1': [30.6, end]}}}) + '\n```\n')
-            r = subprocess.run([sys.executable, os.path.join(ROOT, 'tools/audio/apply_owner_timing.py'), body], env=env, capture_output=True, text=True); out.append((r.returncode, r.stdout.strip().split('\n')[-1]))
+            r = subprocess.run([sys.executable, os.path.join(ROOT, 'tools/audio/apply_confirmed_times.py'), body], env=env, capture_output=True, text=True); out.append((r.returncode, r.stdout.strip().split('\n')[-1]))
         after = json.load(open(os.path.join(tmp, 'library', wp, 'audio', 'pramod-medhi.json')))['at']; shutil.rmtree(tmp)
         check('timing: a second send that lets a moved verse go back to its own start is applied by the workflow', r0.returncode == 0 and out[0][0] == 0 and out[1][0] == 0 and after['aarti.pad3'] == raw['aarti.pad3'] and 60 < raw['aarti.pad3'][1] < 100, (r0.stderr[-200:], out, raw.get('aarti.pad3'), after.get('aarti.pad3')))
         # the Japji Sahib offers the Granth's recordings of Ang 1–8 (docs/PLAYBOOK.md §8, "A bani taken from the Granth"), the
@@ -900,14 +900,14 @@ async def main():
         shutil.copy(ga, os.path.join(tmp, 'library', GP, 'audio'))
         for w in ('guru-granth-sahib', 'japji-sahib'):
             os.makedirs(os.path.join(tmp, 'tools/works', w, 'audio')); shutil.copy(os.path.join(ROOT, 'tools/works', w, 'work.json'), os.path.join(tmp, 'tools/works', w))
-            shutil.copytree(os.path.join(ROOT, 'tools/works', w, 'audio/sehaj-path-kirtan'), os.path.join(tmp, 'tools/works', w, 'audio/sehaj-path-kirtan'), ignore=shutil.ignore_patterns('mms'))   # the times alone, not MMS's merge (minutes)
+            shutil.copytree(os.path.join(ROOT, 'tools/works', w, 'audio/sehaj-path-kirtan'), os.path.join(tmp, 'tools/works', w, 'audio/sehaj-path-kirtan'), ignore=shutil.ignore_patterns('alignment'))   # the times alone, not MMS's merge (minutes)
         env = dict(os.environ, SCRIPTURES_REPO=tmp)
         subprocess.run([sys.executable, os.path.join(ROOT, 'tools/audio/make_timings.py'), os.path.join(tmp, 'tools/works/japji-sahib/audio/sehaj-path-kirtan')], env=env, capture_output=True)
         J0 = json.load(open(os.path.join(tmp, 'library', JP, 'audio', 'sehaj-path-kirtan.json'))); k, t0 = J0['at']['p5'][0], J0['at']['p5'][1]
         body = os.path.join(tmp, 'body.txt'); open(body, 'w').write('```json\n' + json.dumps({'path': JP, 'source': 'sehaj-path-kirtan', 'starts': {J0['tracks'][k]['yt']: {'p5': round(t0 + 0.5, 2)}}}) + '\n```\n')
-        r = subprocess.run([sys.executable, os.path.join(ROOT, 'tools/audio/apply_owner_timing.py'), body], env=env, capture_output=True, text=True)
+        r = subprocess.run([sys.executable, os.path.join(ROOT, 'tools/audio/apply_confirmed_times.py'), body], env=env, capture_output=True, text=True)
         got = [json.load(open(os.path.join(tmp, 'library', p, 'audio', 'sehaj-path-kirtan.json')))['at']['p5'][1] for p in (GP, JP)]
-        own = json.load(open(os.path.join(tmp, 'tools/works/guru-granth-sahib/audio/sehaj-path-kirtan/owner.json'))).get(J0['tracks'][k]['yt'], {}).get('p5'); shutil.rmtree(tmp)
+        own = json.load(open(os.path.join(tmp, 'tools/works/guru-granth-sahib/audio/sehaj-path-kirtan/confirmed.json'))).get(J0['tracks'][k]['yt'], {}).get('p5'); shutil.rmtree(tmp)
         # a bani is found by its name in the Granth's search (docs/PLAYBOOK.md §6, Bani): offered above the results, it opens that bani's verses
         bq = await ev("""(async () => { await openWork('guru-granth-sahib', true); const r = ['asa di vaar', 'anand', 'sukhmani', 'ਅਨੰਦ', 'japji'].map(q => nameHits(q, /[a-z]/i.test(q)).map(h => h.key));
             const G = GROUP['bani.asa-di-vaar']; return r.concat([[IT[G.list[0]].id, IT[G.list[G.list.length - 1]].id]]); })()""")

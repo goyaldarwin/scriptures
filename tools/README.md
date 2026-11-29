@@ -22,13 +22,13 @@ tools/
     test.mjs                       its protocol test, against wrangler dev
     simulate.py                    real use with seven devices through the real relay, 14 scenarios (README)
   audio/                         audio sources (shared by every work; see audio/README.md)
-    transcribe.py                  recordings → transcripts (Whisper speech recognition)
-    transcribe_onnx.py             the same with a Whisper model from GitHub, when the usual model can't be downloaded
+    transcription_whisper.py                  recordings → transcripts (Whisper speech recognition)
+    transcription_whisper_onnx.py             the same with a Whisper model from GitHub, when the usual model can't be downloaded
     sync_transcripts.py            copies transcripts made in the cloud (private repo) into tools/works/…/transcripts/
-    align.py                       matches transcript lines to verses
+    placement_transcript_match.py                       matches transcript lines to verses
     make_timings.py                transcripts → library/<path>/audio/<id>.json
-    order.py                       the order rule for times set by ear (the same rule as the app's)
-    apply_owner_timing.py          a "Timing:" issue from the app → the source's owner.json (run by the timing workflow)
+    ordering_forward_only.py                       the order rule for times set by ear (the same rule as the app's)
+    apply_confirmed_times.py          a "Timing:" issue from the app → the source's confirmed.json (run by the timing workflow)
   meanings/                      our own meanings (style.md)
     prepare.py, apply_batches.py   batches of verses for writers and reviewers → a work's meanings/<lang>/scriptures.json
     gurbani_prepare.py             batches of Sri Guru Granth Sahib with the published translations line by line (scratch, private)

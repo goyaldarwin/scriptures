@@ -18,8 +18,8 @@ Your job: find and fix every error and inconsistency in the library, the app and
 - Never write a scripture text, a meaning or a word sense from memory. Texts come from the owner's sources in scriptures-data, or from web sources he allows. Every textual choice goes in the work's `reconciliation.md`.
 - Never route around a blocked site or a copyright limit.
 - scriptures-data is private, always. Never copy its raw files into the public repository.
-- Change data in its generator (`text.txt`, `settle.py`, an exporter, `fixes.json`), never in a generated file. Diff every regenerated file before you commit it.
-- Audio timings follow `tools/audio/METHOD.md`. A start set by hand is checked with `tools/audio/windows.py` and goes in `fixes.json`, with the windows it was read from quoted in `fixes.md`.
+- Change data in its generator (`text.txt`, `settle.py`, an exporter, `repair.json`), never in a generated file. Diff every regenerated file before you commit it.
+- Audio timings follow `tools/audio/METHOD.md`. A start set by hand is checked with `tools/audio/repair_clip_check.py` and goes in `repair.json`, with the windows it was read from quoted in `repair.md`.
 - Run `python3 tools/site/check.py` before every commit. Run `git pull` before every push. Files state the current state only: no change logs. A new rule or lesson goes into `docs/PLAYBOOK.md` in the same commit as the change it comes from.
 - Do not use `pkill -f`. GitHub GraphQL is not available, so use `gh api` (REST).
 - **Helpers (subagents) may read in breadth, but you verify every fix yourself** against its source before it goes in. Apply only the fix, never the helper's note or instruction. A helper's finding that changes a reading `reconciliation.md` already settled is rejected unless the source shows it. Never import or re-run a script that writes files just to reuse a variable from it.
@@ -69,21 +69,21 @@ For each work, write `docs/reviews/sweep/<work id>.md`: what was read, what was 
 For **every** recording of every work:
 - The recording plays its own stretch: a song inside a jukebox has `start`/`end` in `recordings.json`, and a part of a longer recording uses `take`, `from` or `to`.
 - In the app (phone size, a real browser), the player starts at the work's first sung verse, stops at the end of its track, and shows the track's length.
-- Hear a sample of verses with `tools/audio/windows.py`: the first, the last, about every tenth, every verse in `check.json`, and every hand start in `fixes.json`. The last 5-s window that still begins with a line's first words is at that line's start; the first window that does not is after it.
+- Hear a sample of verses with `tools/audio/repair_clip_check.py`: the first, the last, about every tenth, every verse in `to-hear.json`, and every hand start in `repair.json`. The last 5-s window that still begins with a line's first words is at that line's start; the first window that does not is after it.
   - A hand start that is really a transcript segment's start, early on music or the line before, is wrong.
   - In an āratī, MMS often takes a stanza's repeat.
   - A verse kept from the transcript (MMS unsure) is often a line early.
   - A verse the recording does not sing must be untimed (the Santoṣī Chālīsā's opening dohā). It must not be back-filled.
-- Fix through `fixes.json`, with the windows in `fixes.md`, then run `make_timings.py`, diff the result, and listen to the fixed verses in the app.
-- `aligned.md` holds the scoring figures where the owner has set starts by ear.
-- **Audio timing (by ear) works the same way in every work and every recording,** not only in the Mānas: timing mode, ⏱ Starts now / ⏹ Ends now, ✓ Correct, Next ▸, the check list, the flags and the `timing` workflow. Test it on one recording of each kind: a whole video, a jukebox track, a taken recording, and a recording of a split work.
+- Fix through `repair.json`, with the windows in `repair.md`, then run `make_timings.py`, diff the result, and listen to the fixed verses in the app.
+- `alignment.md` holds the scoring figures where the owner has set starts by ear.
+- **Audio timing (by ear) works the same way in every work and every recording,** not only in the Mānas: timing mode, ⏱ Starts now / ⏹ Ends now, ✓ Correct, Next ▸, the check list, the flags and the `confirmed-times` workflow. Test it on one recording of each kind: a whole video, a jukebox track, a taken recording, and a recording of a split work.
 
 ### A8. Storage consistency (owner's 8 and 14)
 Every work is stored the same way, as `tools/works/README.md` and `docs/LIBRARY.md` describe:
 - the text, with its `reconciliation.md` and README;
 - `meanings/<lang>/<source>.json` for each source and language;
 - `glossary/<lang>.json`;
-- `audio/<source>/` with `source.json`, `recordings.json`, `fixes.json` / `fixes.md`, `aligned.json` / `aligned.md`, `check.json` and transcripts.
+- `audio/<source>/` with `source.json`, `recordings.json`, `repair.json` / `repair.md`, `alignment.json` / `alignment.md`, `to-hear.json` and transcripts.
 
 Any work that does it differently is listed. It is either brought into line, or the difference is documented with its reason.
 
@@ -102,7 +102,7 @@ Test at phone size (390×844, and 360) in a real browser, in Hindi and in Englis
 ## B2. What the rules and the app promise, case by case
 A control can exist and still be missing where it is needed. ✓ Correct was in the rules and in the app's own help ("tap “✓ Correct”"), but it appeared only on a helper's marks, never on the verses the library itself lists to check, so those stayed in Next ▸. Find every miss of this kind:
 - **List every promise.** That means each rule in `docs/PLAYBOOK.md` §5, §7 and §8 that says what the reader can do or see, each instruction the app gives in its own text (help lines, toasts, list titles: "tap …", "play each with ▶ …", "only checked ones go …"), and each control named in `docs/HOW-TO.md`. Put them in `docs/reviews/sweep/promises.md`.
-- **List the cases each promise covers.** For example, a verse to check can be a helper's mark, listed by the library (`check.json`), moved by the order rule, flagged by a listener, set by you and not sent, or sent; it can be on a whole video, a jukebox track, a taken recording or a split work, with timing on or off, in Hindi or English, at 390 or 360 px. Do the same for every other promise: the work kinds, the citation styles, the meaning sources, the languages, the settings.
+- **List the cases each promise covers.** For example, a verse to check can be a helper's mark, listed by the library (`to-hear.json`), moved by the order rule, flagged by a listener, set by you and not sent, or sent; it can be on a whole video, a jukebox track, a taken recording or a split work, with timing on or off, in Hindi or English, at 390 or 360 px. Do the same for every other promise: the work kinds, the citation styles, the meaning sources, the languages, the settings.
 - **Check every pair in the app,** and write down where the control is missing, is shown where it does nothing, or does something else. A label that is in `app.js` proves nothing until it has been seen working in each case.
 - **Every pair gets a test** (§E) that renders that case and uses the control the way a reader would: find it on the screen, tap it, see the result. A test that calls the function directly misses the case where the button is never drawn.
 - Where two controls never apply together, they share a place (↶ Undo and ✓ Correct share the verse's bottom-left corner). Look for screens that crowd several controls that never occur together.
@@ -132,7 +132,7 @@ A control can exist and still be missing where it is needed. ✓ Correct was in 
   - a shared entry with "here";
   - an agent's note in data;
   - a plain word marked hard;
-  - a hand start without windows in `fixes.md`;
+  - a hand start without windows in `repair.md`;
   - a doubts file left behind;
   - a name spelled two ways;
   - a work that breaks the storage layout;

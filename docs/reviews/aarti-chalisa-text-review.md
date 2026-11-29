@@ -2,7 +2,7 @@
 
 Every āratī (98) and chālīsā (54) was read again for one kind of error: a word changed from the base (the Randhir Prakashan book, or Drik Panchang or another booklet where the book lacks the work) on too little evidence, as the Tulasī āratī's बटु पुत्री was once changed to बहु पुत्री on Drik Panchang alone. The rules: `docs/PLAYBOOK.md` §2 (witnesses; sites that copy one another are one witness; Gita Press, Bhāratkosh and sanskritdocuments.org first) and §3 (an āratī follows the version sung in its chosen recording; a corruption corrected on independent witnesses stays corrected where a recording sings it).
 
-**How each work was read.** Every row of its `reconciliation.md` that changes a word; then `text.txt` word by word against Drik Panchang's page and against the OCR of the base pages (a finding aid), every difference the file does not record read on the page image. **What the recording sings** at each difference: the transcript, the 5-s windows of `tools/audio/windows.py` (Whisper small, one window a second), and a scoring of the competing readings on the same stretch of audio (Whisper small, teacher-forced: the log-probability of each whole reading; the higher is the one heard; a margin under about 2 is no evidence). **Verdicts:** āratī: keep, revert to the base, or follow the recording; chālīsā: keep or revert (the recording is evidence, never alone).
+**How each work was read.** Every row of its `reconciliation.md` that changes a word; then `text.txt` word by word against Drik Panchang's page and against the OCR of the base pages (a finding aid), every difference the file does not record read on the page image. **What the recording sings** at each difference: the transcript, the 5-s windows of `tools/audio/repair_clip_check.py` (Whisper small, one window a second), and a scoring of the competing readings on the same stretch of audio (Whisper small, teacher-forced: the log-probability of each whole reading; the higher is the one heard; a margin under about 2 is no evidence). **Verdicts:** āratī: keep, revert to the base, or follow the recording; chālīsā: keep or revert (the recording is evidence, never alone).
 
 "Read without a recording" marks a work that had none when it was read; each work's recording, and what it sings against the text, is in its `reconciliation.md` → "The recording".
 
@@ -271,7 +271,7 @@ Each work: the base and witnesses read; every difference checked, with what the 
 ### Jai Jai Shri Shani Dev (`shanidev-aarti`; now titled from its sung refrain)
 - Base: the Randhir book, p. 58. Witness: Drik Panchang. Recording: Chand Kumar (JtJ4P0302FY).
 - सूर्य पुत्र प्रभुछाया → सूरज के पुत्र प्रभु छाया (refrain, line 2): as he sings it (the transcript at 42 s: “सुरज के पुत्र प्रभूच्वाया महतारी”), Drik Panchang's words. **Follow the recording (as now).**
-- **The other way:** the refrain's first line जय जय जय श्री शनि देव: he sings **two** जय (the transcript: “जेजे श्रिशनी देव” every time; scored −24.1 against −34.0 at 19–29 s, −22.7 against −32.6 at 53–63 s), as Drik Panchang writes it, and his own `fixes.md` quotes it so. **Follow the recording: जय जय श्री शनि देव** (the title follows the text's first words: Jai Jai Shri Shani Dev).
+- **The other way:** the refrain's first line जय जय जय श्री शनि देव: he sings **two** जय (the transcript: “जेजे श्रिशनी देव” every time; scored −24.1 against −34.0 at 19–29 s, −22.7 against −32.6 at 53–63 s), as Drik Panchang writes it, and his own `repair.md` quotes it so. **Follow the recording: जय जय श्री शनि देव** (the title follows the text's first words: Jai Jai Shri Shani Dev).
 - st. 2 राजित / Drik सहज: no difference in the scoring; the book stands.
 
 ### Maiya Sharda Tore Darbar (`sharda-aarti`)
@@ -309,7 +309,7 @@ Each work: the base and witnesses read; every difference checked, with what the 
 - बटु पुत्री (st. 2): the book's word, as now. She sings बटु (scored −34.8 against −43.0 for बहु at 2556–2568 s, −33.6 against −41.5 at 2574–2586 s). **The base stands (as now).**
 - सब लोगों → सब रोगों (st. 1): she sings रोगों (the transcript at 2493 s: “सब रोगो की उबर”; −21.8 against −25.7), and the line goes on रुज से रक्षा ("guarding from illness"). **Keep.**
 - श्याम वरुण → श्याम वर्ण (st. 5): she sings वर्ण (−37.0 against −43.6 at 2786–2801 s); वरुण gives the line no sense. **Keep.**
-- The other way: at every word where Drik Panchang differs and we keep the book (the refrain's सब जग की सुख दाता, विष्णु प्रिये, कुमारी, उनका तुमसे कैसा नाता), the singing favours the book's words (−34.2 against −51.0; −55.6 against −58.7; −37.0 against −48.6; −37.7 against −69.4). Nothing to change. (`fixes.md`'s gloss of the stanza 2 windows wrote बहु for the बटु it hears; set right.)
+- The other way: at every word where Drik Panchang differs and we keep the book (the refrain's सब जग की सुख दाता, विष्णु प्रिये, कुमारी, उनका तुमसे कैसा नाता), the singing favours the book's words (−34.2 against −51.0; −55.6 against −58.7; −37.0 against −48.6; −37.7 against −69.4). Nothing to change. (`repair.md`'s gloss of the stanza 2 windows wrote बहु for the बटु it hears; set right.)
 
 ### Vaishno Devi (`vaishno-devi-aarti`)
 - Base: Aarti Mala, i-353 (an indif.com printout, a copy of the same web text as Drik Panchang). Witness: Drik Panchang. Read without a recording.
@@ -547,7 +547,7 @@ The two places where neither the transcript, the 5-s windows nor the scoring set
 
 - **Āratīs, following their recordings** (each word as a written witness has it): the Hanumān āratī (in the Sundarakāṇḍa) drops जन from सुर नर मुनि आरती उतारें; the Pārvatī āratī sings भुजा (st. 4) and हम (st. 6); the Satyanārāyaṇa āratī sings सवाया (st. 7) and नर (st. 8); the Śani āratī's refrain opens जय जय श्री शनि देव (its title with it).
 - **Chālīsās reverted to the base**, where a sound reading had been changed only because the recording sings Drik Panchang's: the Durgā Chālīsā (cau. 25, 27, 39), the Gaṇeśa Chālīsā (cau. 38; closing dohā 2's अपना), the Śani Chālīsā (cau. 32, 35), the Viṣṇu Chālīsā (cau. 30); and the Lakṣmī Chālīsā's मन में (cau. 38), changed on one witness.
-- **Settled in the files:** the Ambe āratī's श्री अम्बेजी (heard); the Pārvatī and Satyanārāyaṇa āratīs' lines with no witness (heard, the base kept); the Tulasī āratī's `fixes.md` gloss.
+- **Settled in the files:** the Ambe āratī's श्री अम्बेजी (heard); the Pārvatī and Satyanārāyaṇa āratīs' lines with no witness (heard, the base kept); the Tulasī āratī's `repair.md` gloss.
 - Every other change from the base in the 152 works stands, on the grounds given above.
 
 ## Recordings added during this review

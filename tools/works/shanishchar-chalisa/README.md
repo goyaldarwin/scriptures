@@ -4,7 +4,7 @@ The chālīsā of Śanideva that opens "श्री शनिश्चर द�
 
 - **Text** (`text.txt`): ५१ चालीसा संग्रह आरतियों सहित (Randhir Prakashan, pp. 54–57), checked against Drik Panchang. Every choice: `reconciliation.md`.
 - **Meanings:** Ours (`meanings/hi/scriptures.json`, `meanings/en/scriptures.json`).
-- **Recordings:** `audio/shivhare-bhakti/`: Shivhare Bhakti (YouTube `x7hwDcrZpiU`, "शनि महाराज चालीसा :- श्री शनिश्चर देव जी | Shri Shanidev Maharaj Chalisa | Shanidev Bhakti Song 2023"). Starts from MMS (`aligned.md`); the verses the checks flag are on the to-check list. Not sung, so untimed: `chalisa.so1`.
+- **Recordings:** `audio/shivhare-bhakti/`: Shivhare Bhakti (YouTube `x7hwDcrZpiU`, "शनि महाराज चालीसा :- श्री शनिश्चर देव जी | Shri Shanidev Maharaj Chalisa | Shanidev Bhakti Song 2023"). Starts from MMS (`alignment.md`); the verses the checks flag are on the to-check list. Not sung, so untimed: `chalisa.so1`.
 
 Verse types: the Mānas's own (`do` dohā, `so` soraṭhā, `cau` chaupāī).
 

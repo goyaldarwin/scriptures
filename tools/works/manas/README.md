@@ -4,7 +4,7 @@ Gosvāmī Tulasīdāsa's Rāmāyaṇa in Awadhi (`awa`, with Sanskrit `sa` ślok
 
 - **Text** (`text.txt`): made by `source/make.py` from the two Gita Press editions (`source/README.md`: every stage from the PDFs to `source/app_data.json`); every choice: `reconciliation.md`. `book.json` (made by `source/make.py`, included by `work.json`): the reading plans, the vidhi with the kathā-visarjana (`source/visarjan.json`, its source and readings in `source/visarjan.md`), and `renamed` / `split` for the joint caupāīs.
 - **Meanings:** Gita Press's Hindi bhāvārtha and English translation (`meanings/hi/gitapress.json`, `meanings/en/gitapress.json`, made by `source/make.py`), shown second; ours (`meanings/hi/scriptures.json`, `meanings/en/scriptures.json`, every verse, one piece per verse line), shown first. `topics.json`: our topic headings, shown by the Sundarakāṇḍa (the Mānas shows Gita Press's).
-- **Recordings:** `audio/kamlesh-upadhyay/`: live; the starts the owner set by ear in `owner.json`.
+- **Recordings:** `audio/kamlesh-upadhyay/`: live; the starts the owner set by ear in `confirmed.json`.
 - **Taken by:** the Sundarakāṇḍa (`tools/works/sundarkand/`) and Śrī Rāmacandra Kṛpālu, so a correction here reaches them at the next export.
 
 Verse ids look like `bal.86.cau4`: kāṇḍa, dohā section, type, number. Verse types: `cau` (caupāī), `do` (dohā), `so` (sorathā), `cha` (chanda), `shloka`. The folder's format: `tools/works/README.md`.

@@ -5,7 +5,7 @@ without choosing a singer (`docs/PLAYBOOK.md` §8). The folder keeps its first c
 line (`tools/audio/METHOD.md`, "Line by line"). `recordings.json` is made by `make_recordings.py` from the channels' tables
 in `scriptures-data` (`sikhism/gurbani/guru-granth-sahib/printouts/<channel>/videos.csv`); each recording's `data` names
 its file there (`sikhism/gurbani/guru-granth-sahib/audio/<channel>/`). How the starts were made and what is listed to
-check: `aligned.md`; hand-set data and starts heard in 5-s windows: `fixes.md`.
+check: `alignment.md`; hand-set data and starts heard in 5-s windows: `repair.md`.
 
 | Channel | Recordings | What |
 |---|---|---|

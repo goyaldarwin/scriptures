@@ -1185,7 +1185,7 @@ function unfrom(id){ const f = S.timing.from[tkey()]; if (f){ delete f[id]; if (
    its start, as a verse's Ends now does. No times are shown: a button you set has a saffron circle behind its sign, blue once sent. Each mark
    is a singing of that line ([track, start, line, end]); a tap within 4 s of your mark of the same line is that singing
    again (the new tap wins), a later one another singing (a rahao sung again). ↶ takes back the last line mark of the verse.
-   They go with Publish changes ("lines" in the Timing: issue; tools/audio/apply_owner_timing.py → owner_lines.json) and
+   They go with Publish changes ("lines" in the Timing: issue; tools/audio/apply_confirmed_times.py → confirmed-lines.json) and
    win over MMS's (tools/audio/METHOD.md step 6). */
 const LINE_MIN = 6;   // more than 5 lines (the owner)
 function myLines(){ return (SRC.au && S.timing.lines[tkey()]) || {}; }
@@ -1256,7 +1256,7 @@ function buildAudio(){
   // a recording covers every verse timed on it, also one set by ear after its last matched verse (else, at the recording's
   // end, "go on with the next verse" would find that verse and play it again: a loop)
   A.tracks.forEach((t, k) => AUT[k].forEach(([i]) => { if (i < t.fi) t.fi = i; if (i > t.li) t.li = i; }));
-  // keep the times in the order of the text around the times set by ear (the same rule as tools/audio/order.py, used by
+  // keep the times in the order of the text around the times set by ear (the same rule as tools/audio/ordering_forward_only.py, used by
   // make_timings.py): a verse set by ear (on this phone, or by the owner and published) is kept as given; a verse not set
   // by ear cannot start before the one before it has started, or before its set end, or at or after the next set start —
   // such a verse is placed again, by its length, between the nearest good times on either side (at the next good start
@@ -1303,7 +1303,7 @@ function buildAudio(){
   // a verse timed line by line ("lines") that is sung on further tracks too (a chhant's stanzas, one video each): each such
   // track lights it from its first singing there, so the recording is played as the verse's
   // A.lm: the published lines with the lines set on this phone in place of the owner's published ones for that verse, and
-  // MMS's singings of a line he set on that track left out (as make_timings.py does with owner_lines.json)
+  // MMS's singings of a line he set on that track left out (as make_timings.py does with confirmed-lines.json)
   A.lineSet = {}; A.fwd = {}; A.lm = Object.assign({}, A.lines || {});
   const ML = myLines();
   for (const id in ML){ const mine = ML[id], keys = new Set(mine.map(o => o[0] + ':' + o[2]));
@@ -2473,7 +2473,7 @@ function renderLibSettings(){
 }
 /* timing review: ☰ › More settings › Audio timing. While it is on, each verse shows its times and “Starts now” / “Ends now” (markBar), and the player bar the ± step;
    recordings still being checked (drafts) can be played. Starts set by ear go to the library through a GitHub issue, which
-   the workflow .github/workflows/timing.yml applies (tools/audio/apply_owner_timing.py). */
+   the workflow .github/workflows/confirmed-times.yml applies (tools/audio/apply_confirmed_times.py). */
 function pendingStarts(){ if (!SRC.au) return {}; const fx = myStarts(), sent = S.timing.sent[tkey()] || {}, out = {}; for (const id in fx) if (ID[id] != null && !fromOf(id) && JSON.stringify(sent[id]) !== JSON.stringify(fx[id])) out[id] = fx[id]; return out; }
 function timingHTML(){
   if (!ADMIN()) return '';   // the timing tools are the admins' only

@@ -34,4 +34,4 @@ Our own, one per verse (`meanings/hi/scriptures.json`, `meanings/en/scriptures.j
 Ambey Bhakti (YouTube `ecr8xZKBBOo`, `audio/ambey-bhakti/`) sings this text.
 - Sung with a few words that no written witness has, so the text keeps its own there: `aarti.pad7`.
 - The text follows the words it sings from another written witness (docs/PLAYBOOK.md §3): `aarti.pad3`, `aarti.pad4`, `aarti.pad5`, Drik Panchang’s (the table above).
-- Every verse it sings is timed: MMS scored them too low, so the starts were read by hand on 5-s windows (`audio/ambey-bhakti/fixes.md`).
+- Every verse it sings is timed: MMS scored them too low, so the starts were read by hand on 5-s windows (`audio/ambey-bhakti/repair.md`).

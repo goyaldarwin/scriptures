@@ -71,7 +71,7 @@ rough Hindi letters, with gaps), only for what they recite and in what order.
   also ends with uttara 33.
 
 A fuller transcript (the timing sources' `transcripts/`: the stretches Whisper lost re-transcribed in 4–9 s pieces with
-`tools/audio/transcribe_onnx.py`) hears the first minutes of both: M. S. Subbulakshmi sings opening śloka 1 at 0:08,
+`tools/audio/transcription_whisper_onnx.py`) hears the first minutes of both: M. S. Subbulakshmi sings opening śloka 1 at 0:08,
 then goes straight to śloka 3 (व्यासं वसिष्ठनप्तारं, 0:21), 4, 5, 6 and ॐ नमो विष्णवे प्रभविष्णवे (about 0:58): śloka 2 is not
 recited, and the viniyoga is (3:38–4:37, the minute the first transcript left empty). Ishaan Pai sings ślokas 1 (0:10)
 to 6 and the mantra (about 1:07). Neither is heard reciting ॥ हरिः ॐ ॥ before the first śloka of names. The text

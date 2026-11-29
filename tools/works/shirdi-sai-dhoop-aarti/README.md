@@ -14,7 +14,7 @@ The work has one part (Dhūpa Āratī). Its pages are the sections (āratī, abh
 Item ids look like `aarti.pad3` or `mahimna.shloka9` (section, type, number). They are permanent.
 
 Audio (Pramod Medhi):
-- `audio/pramod-medhi-times/`: the Times Music upload (YouTube `b_JJzjc2Rgk`), the live source (`order: 1`). Its starts are the owner's, set by ear in the app's timing mode (`owner.json`, written by `tools/audio/apply_owner_timing.py`); `source.json` → `checked`.
+- `audio/pramod-medhi-times/`: the Times Music upload (YouTube `b_JJzjc2Rgk`), the live source (`order: 1`). Its starts are the owner's, set by ear in the app's timing mode (`confirmed.json`, written by `tools/audio/apply_confirmed_times.py`); `source.json` → `checked`.
 
 ## Structure
 - **Hierarchy:** one part (Dhoop Aarti) › ten sections, each a composition with its own name (`work.json` → `sections`: Aarti, Shirdi Majhe, Naman, Namasmaran, Namaskarashtak, Aisa Yei Ba, Mahimna, Dashak, Pushpanjali, Prarthana) › its verses.

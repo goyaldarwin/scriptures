@@ -22,7 +22,7 @@ for sj in sorted(glob.glob(os.path.join(REPO, 'tools', 'works', '*', 'audio', '*
         if os.path.exists(os.path.join(here, vid + '.jsonl.done')): continue
         shutil.copy(os.path.join(there, vid + '.jsonl'), os.path.join(here, vid + '.jsonl'))
         shutil.copy(done, os.path.join(here, vid + '.jsonl.done'))
-        stale = os.path.join(here, vid + '.align.json')
+        stale = os.path.join(src, 'placement', vid + '.json')
         if os.path.exists(stale): os.remove(stale)          # the alignment of a partial transcript is out of date
         copied.append(os.path.relpath(os.path.join(here, vid + '.jsonl'), REPO))
 print('\n'.join(copied) if copied else 'nothing new')

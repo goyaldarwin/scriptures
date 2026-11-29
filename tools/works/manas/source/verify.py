@@ -1,5 +1,5 @@
 import json,re,difflib,collections,sys
-from align import norm_loose,words_dev,key
+from placement_transcript_match import norm_loose,words_dev,key
 from tr2dev import tr2dev
 m=json.load(open('merged.json')); items=m['items']
 def hwords(it): return [w for l in it['v'] for w in words_dev(l)]

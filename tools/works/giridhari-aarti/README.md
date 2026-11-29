@@ -4,7 +4,7 @@ The āratī of Kṛṣṇa as Giridhārī, the lifter of the mountain, in Hindi 
 
 - **Text** (`text.txt`): Drik Panchang, Lord Giridhari Aarti; none of the printed booklets has it. Every choice: `reconciliation.md`.
 - **Meanings:** Ours (`meanings/hi/scriptures.json`, `meanings/en/scriptures.json`).
-- **Recordings:** `audio/renuka-rani-singh/`: Renuka Rani Singh (YouTube `zchHd_OI7KE`, "जय जय जय गिरिधारी प्रभु"). Starts from MMS (`aligned.md`); the verses the checks flag are on the to-check list.
+- **Recordings:** `audio/renuka-rani-singh/`: Renuka Rani Singh (YouTube `zchHd_OI7KE`, "जय जय जय गिरिधारी प्रभु"). Starts from MMS (`alignment.md`); the verses the checks flag are on the to-check list.
 
 Verse types: टेक (refrain, `tek`, shown once at the start although it is sung after every stanza) and पद (stanza, `pad`). The folder's format: `tools/works/README.md`.
 

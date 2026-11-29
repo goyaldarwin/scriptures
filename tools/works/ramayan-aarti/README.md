@@ -5,7 +5,7 @@ The āratī of the Śrī Rāmacaritamānasa in Awadhi (`awa`), in a refrain and 
 - **Text** (`text.txt`, made by `source/make.py`): the āratī printed at the end of the owner's Gita Press Mānas (`scriptures-data`: `hinduism/itihasa/ramayan/ramcharitmanas/books/gitapress/hindi.pdf`), taken line by line from the Mānas's own extraction of that page (`tools/works/manas/book.json` → `vidhi.aarti`), so the two never differ. Every choice: `reconciliation.md`.
 - **Meanings:** ours (`meanings/hi/scriptures.json`, `meanings/en/scriptures.json`); Gita Press prints no meaning of the āratī.
 - **Word meanings:** the Awadhi dictionary (`library/glossary/awa.json`), which already had every word from the Mānas's āratī page.
-- **Recording:** Pt. Kamlesh Upadhyay "Haripuri" (`audio/kamlesh-upadhyay`), the end of the 30th day of his Māsa-pārāyaṇa of the Mānas (YouTube `Yi9TFXQYL-4`, 55:12–57:37; the audio in `scriptures-data` at `hinduism/itihasa/ramayan/ramcharitmanas/audio/kamlesh-upadhyay/masa-30_Yi9TFXQYL-4.opus`). Its transcript is the āratī's stretch (3300 s on) of the Mānas's transcript of the same video; the starts: `fixes.md`, `aligned.md`.
+- **Recording:** Pt. Kamlesh Upadhyay "Haripuri" (`audio/kamlesh-upadhyay`), the end of the 30th day of his Māsa-pārāyaṇa of the Mānas (YouTube `Yi9TFXQYL-4`, 55:12–57:37; the audio in `scriptures-data` at `hinduism/itihasa/ramayan/ramcharitmanas/audio/kamlesh-upadhyay/masa-30_Yi9TFXQYL-4.opus`). Its transcript is the āratī's stretch (3300 s on) of the Mānas's transcript of the same video; the starts: `repair.md`, `alignment.md`.
 
 Verse types: टेक (refrain, `tek`, shown once at the start although it is sung after every stanza) and पद (stanza, `pad`). The folder's format: `tools/works/README.md`.
 

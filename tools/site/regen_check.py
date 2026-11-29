@@ -6,7 +6,7 @@
 First runs every work's text generator that reads only files in this repository (GENERATORS: the scripts in
 tools/works/<work>/source/ that write its text.txt, book.json or copied meanings) in a copy of tools/, and fails if any
 file it writes differs from the committed one: a text edited by hand would be undone by the next run of its generator; and
-runs tools/audio/mms_merge.py on each recording with MMS's raw results (mms/), which must give its aligned.json and check.json.
+runs tools/audio/alignment_merge.py on each recording with MMS's raw results (alignment/), which must give its alignment.json and to-hear.json.
 Then makes the works again in an empty folder that holds only what is edited by hand (index.json, removed.json,
 apps.json and glossary/): each work with tools/works/export.py (works that take nothing from each other side by side,
 one process each), then each recording's timings with tools/audio/make_timings.py (a recording that takes its timings
@@ -98,7 +98,7 @@ def generators(only):
     bad = []; todo = [(w, s) for w, s in GENERATORS if w in only]
     if not todo: return bad
     with tempfile.TemporaryDirectory() as tmp:
-        tools = os.path.join(tmp, 'tools'); shutil.copytree(os.path.join(REPO, 'tools'), tools, ignore=shutil.ignore_patterns('__pycache__', 'transcripts'))
+        tools = os.path.join(tmp, 'tools'); shutil.copytree(os.path.join(REPO, 'tools'), tools, ignore=shutil.ignore_patterns('__pycache__', 'transcripts', 'placement'))
         def one(job):
             wid, scripts = job; out = []
             src = os.path.join(tools, 'works', wid, 'source'); before = {k: os.path.getmtime(v) for k, v in files(os.path.join(tools, 'works', wid)).items()}
@@ -116,37 +116,37 @@ def generators(only):
     return bad
 
 def merges(only):
-    """Run mms_merge.py on a copy of each recording of these works that uses MMS's starts (aligned.json, from mms/), with the
-    lean its check.json names; return the recordings whose aligned.json or check.json differs from what it makes."""
+    """Run alignment_merge.py on a copy of each recording of these works that uses MMS's starts (alignment.json, from alignment/), with the
+    lean its to-hear.json names; return the recordings whose alignment.json or to-hear.json differs from what it makes."""
     bad = []
     for w in sorted(only):
-        for d in sorted(glob.glob(os.path.join(WORKS, w, 'audio', '*', 'mms', 'windows.json'))):
+        for d in sorted(glob.glob(os.path.join(WORKS, w, 'audio', '*', 'alignment', 'windows.json'))):
             src = os.path.dirname(os.path.dirname(d)); rel = os.path.relpath(src, WORKS)
-            if not os.path.exists(os.path.join(src, 'aligned.json')): continue   # a run not used yet (mms/score.md says why)
-            if not os.path.exists(os.path.join(src, 'aligned.md')): bad.append(f'{rel}: uses MMS but has no aligned.md, how its starts were made and how good they are (tools/audio/aligned_md.py writes it)')
-            if not os.path.exists(os.path.join(src, 'check.json')): bad.append(f'{rel}: uses MMS but has no check.json (run mms_merge.py)'); continue
-            m = re.search(r'lean ([\d.]+) s', json.load(open(os.path.join(src, 'check.json'), encoding='utf-8')).get('why', ''))
+            if not os.path.exists(os.path.join(src, 'alignment.json')): continue   # a run not used yet (alignment/score.md says why)
+            if not os.path.exists(os.path.join(src, 'alignment.md')): bad.append(f'{rel}: uses MMS but has no alignment.md, how its starts were made and how good they are (tools/audio/alignment_report.py writes it)')
+            if not os.path.exists(os.path.join(src, 'to-hear.json')): bad.append(f'{rel}: uses MMS but has no to-hear.json (run alignment_merge.py)'); continue
+            m = re.search(r'lean ([\d.]+) s', json.load(open(os.path.join(src, 'to-hear.json'), encoding='utf-8')).get('why', ''))
             with tempfile.TemporaryDirectory() as tmp:
-                cp = os.path.join(tmp, 's'); shutil.copytree(src, cp, ignore=shutil.ignore_patterns('transcripts'))
-                r = subprocess.run([sys.executable, os.path.join(REPO, 'tools', 'audio', 'mms_merge.py'), cp, '--lean', m.group(1) if m else '0.6'], capture_output=True, text=True)
-                if r.returncode: bad.append(f'{rel}: mms_merge.py failed: {(r.stdout + r.stderr)[-300:]}'); continue
-                bad += [f'{rel}/{f}: differs from what mms_merge.py makes (run it with --lean {m.group(1) if m else "0.6"})' for f in ('aligned.json', 'check.json') + (('lines.json',) if os.path.exists(os.path.join(cp, 'lines.json')) else ())
+                cp = os.path.join(tmp, 's'); shutil.copytree(src, cp, ignore=shutil.ignore_patterns('transcripts', 'placement'))
+                r = subprocess.run([sys.executable, os.path.join(REPO, 'tools', 'audio', 'alignment_merge.py'), cp, '--lean', m.group(1) if m else '0.6'], capture_output=True, text=True)
+                if r.returncode: bad.append(f'{rel}: alignment_merge.py failed: {(r.stdout + r.stderr)[-300:]}'); continue
+                bad += [f'{rel}/{f}: differs from what alignment_merge.py makes (run it with --lean {m.group(1) if m else "0.6"})' for f in ('alignment.json', 'to-hear.json') + (('alignment-lines.json',) if os.path.exists(os.path.join(cp, 'alignment-lines.json')) else ())
                         if not os.path.exists(os.path.join(src, f)) or not same(os.path.join(cp, f), os.path.join(src, f))]
     return bad
 
 def listed(only):
-    """Every verse a recording's check.json lists (and the owner has not set by ear) is on its to-check list in library/."""
+    """Every verse a recording's to-hear.json lists (and the owner has not set by ear) is on its to-check list in library/."""
     bad = []
     for w in sorted(only):
-        for c in sorted(glob.glob(os.path.join(WORKS, w, 'audio', '*', 'check.json'))):
+        for c in sorted(glob.glob(os.path.join(WORKS, w, 'audio', '*', 'to-hear.json'))):
             src = os.path.dirname(c); S = json.load(open(os.path.join(src, 'source.json'), encoding='utf-8'))
             if S.get('take'): continue
-            O = json.load(open(os.path.join(src, 'owner.json'), encoding='utf-8')) if os.path.exists(os.path.join(src, 'owner.json')) else {}
+            O = json.load(open(os.path.join(src, 'confirmed.json'), encoding='utf-8')) if os.path.exists(os.path.join(src, 'confirmed.json')) else {}
             own = {k for v in O.values() for k in v}
             A = json.load(open(os.path.join(REPO, 'library', S['work'], 'audio', S['id'] + '.json'), encoding='utf-8'))
             at = A.get('at') or {}
             miss = [i for i in json.load(open(c, encoding='utf-8'))['ids'] if i not in own and i in at and i not in (A.get('check') or [])]
-            if miss: bad.append(f'{os.path.relpath(src, WORKS)}: check.json lists {miss[:5]}, which the to-check list leaves out')
+            if miss: bad.append(f'{os.path.relpath(src, WORKS)}: to-hear.json lists {miss[:5]}, which the to-check list leaves out')
     return bad
 
 def groups(wids):
@@ -190,7 +190,7 @@ def main(argv):
     bad = listed(dirty)
     if bad: fail("FAIL: a start in doubt is not on the owner's to-check list (tools/audio/make_timings.py):", bad)
     bad = merges(dirty)
-    if bad: fail("FAIL: a recording's MMS starts or to-check list differ from what tools/audio/mms_merge.py makes from its raw results:", bad)
+    if bad: fail("FAIL: a recording's MMS starts or to-check list differ from what tools/audio/alignment_merge.py makes from its raw results:", bad)
     need = set().union(*(deps(w) for w in dirty))
     with tempfile.TemporaryDirectory() as tmp:
         out = os.path.join(tmp, 'library'); os.makedirs(out)

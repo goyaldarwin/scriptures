@@ -7,18 +7,18 @@ has no kirtan of).
 Reads sikhism/gurbani/guru-granth-sahib/printouts/shabad-guru/videos.csv there: every video downloaded ("status"
 downloaded; the "review" and "unmatched" rows are the owner's to decide) is a recording of the item its title matches
 ("verse_id"), and the items after it that the video sings with it:
-  - a salok: the vaar's stanza it opens, its saloks and the pauri after them (509.2 → 509.4, fixes.md);
+  - a salok: the vaar's stanza it opens, its saloks and the pauri after them (509.2 → 509.4, repair.md);
   - a pauri: the bani of pauris it opens, to the pauri whose closing number ends the composition (॥੪੦॥੧॥), else to the end
     of its topic in the work (the Bavan Akhri);
   - the Mool Mantar: the whole Japji (to its closing salok);
   - a shabad or pad: itself.
-A video that sings more after its verses is found by mms_merge.py ("beyond") and its track ended by hand ("end", with the
-evidence in fixes.md), kept here in END; a second video of the same song is left out (DROP, README.md). The order is the Granth's (a verse's videos by video id). "dur" is the original's
+A video that sings more after its verses is found by alignment_merge.py ("beyond") and its track ended by hand ("end", with the
+evidence in repair.md), kept here in END; a second video of the same song is left out (DROP, README.md). The order is the Granth's (a verse's videos by video id). "dur" is the original's
 length from its .meta.json.
 """
 import bisect, csv, json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); REPO = os.path.abspath(os.path.join(HERE, '..', '..', '..', '..', '..'))
-END = {'uEFQLir74Fo': 147.0}          # fixes.md
+END = {'uEFQLir74Fo': 147.0}          # repair.md
 # a verse sung in two videos alike (the same song): the one MMS fits best is kept, the other left out (README.md)
 DROP = {'u3MgY7-tOq0': '41.2', 'zkEKqNFvmhM': '353.3', 'IDDWa0LeJfw': '528.1'}
 CLOSE = re.compile(r'॥\s*[੦-੯]+\s*॥\s*[੦-੯]+\s*॥(\s*[੦-੯]+\s*॥)*\s*(ਸੁਧੁ\s*)?$')
