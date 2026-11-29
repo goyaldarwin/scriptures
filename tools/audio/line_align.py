@@ -272,13 +272,13 @@ def read_at(em, labels, sec, every=10.0):
         out[-1][1] += c
     return out
 
-def merge(every, inorder, lens, thr=0.35):
+def merge(every, inorder, lens, thr=0.35, heads=()):
     """The singings to keep: [line, start, end, score, how]. The search for every singing where it scores thr or more
     ("every"), and for a line it left out, the in-order alignment's singing ("inorder") where the kept singings of the
     lines before and after it in the text (the nearest each side) start before and after it: the in-order alignment is
     right where the song goes through the verse in order, and this keeps it only there. A singing's end is cut to the next
     singing's start and to 2.5 times the line's length at the song's pace (a line's last letter can be matched far off,
-    over music). lens: letters per line. Returns (kept, those from in-order)."""
+    over music). lens: letters per line; heads: the heading lines. Returns (kept, those added: "low" and "inorder")."""
     def trim(occ):
         occ = sorted(occ, key=lambda o: o[1])
         pace = sorted((o[2] - o[1]) / max(1, lens[o[0]]) for o in occ) or [0.25]
@@ -291,6 +291,26 @@ def merge(every, inorder, lens, thr=0.35):
     first = {}
     for o in good: first.setdefault(o[0], o[1])
     fill = []
+    # a line the search found only below thr, at the one place the text puts it (the owner: Japji 5 in Sehaj Path Kirtan,
+    # ਥਾਪਿਆ ਨ ਜਾਇ ਕੀਤਾ ਨ ਹੋਇ heard at 0.28 where it is sung, dropped, so ▶ and ⏭ began the pauri on its second line): kept
+    # when it scores LOW or more, overlaps no kept singing, and the kept lines nearest it in the text start before and after
+    # it; a verse's first line (none before) when the next line's first singing follows it within GAP s, its last line
+    # when it follows the line before's within GAP s of that singing's end; its end cut to the next kept singing's start
+    LOW, GAP = 0.2, 4.0
+    low = sorted([o[:4] + ['low'] for o in every if LOW <= o[3] < thr and o[0] not in first and o[0] not in heads], key=lambda o: o[1])   # a heading is passed over freely: not rescued
+    gend = {}
+    for o in good: gend.setdefault(o[0], o[2])
+    for o in trim(low) if low else []:
+        k = o[0]; nx = [g[1] for g in good + fill if g[1] > o[1]]
+        if nx: o[2] = round(min(o[2], min(nx)), 2)
+        if k in first or any(g[1] < o[2] and o[1] < g[2] for g in good + fill): continue
+        bj = [j for j in first if j < k]; aj = [j for j in first if j > k]
+        b = first[max(bj)] if bj else None; a = first[min(aj)] if aj else None
+        if b is not None and a is not None: ok = b < o[1] and o[1] < a
+        elif a is not None: ok = o[1] < a and a - o[2] <= GAP
+        elif b is not None: ok = b < o[1] and o[1] - gend[max(bj)] <= GAP
+        else: ok = False
+        if ok: fill.append(o); first[k] = o[1]; gend[k] = o[2]
     for o in inorder:
         k = o[0]
         if k in first: continue

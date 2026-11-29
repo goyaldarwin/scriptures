@@ -1212,7 +1212,7 @@ function markLine(i, k, isEnd){
   if (sec < vs - 0.05){ toast(T('यह पदकी शुरुआतसे पहले है — पहले पदकी शुरुआत ठीक करें', 'That is before the verse starts — move the verse’s start first')); return; }
   if (ve != null && sec > ve + 0.05){ toast(T('यह पदके बाद है — पहले पदका अंत या अगले पदकी शुरुआत ठीक करें', 'That is after the verse — move its end or the next verse’s start first')); return; }
   const prev = ownLines(id).map(o => o.slice()), L = prev.map(o => o.slice());
-  const kirtan = ((A.lines && A.lines[id]) || []).some(o => o[4] !== 1);   // timed line by line by MMS: lines are sung again and again
+  const kirtan = !A.once && ((A.lines && A.lines[id]) || []).some(o => o[4] !== 1);   // timed line by line by MMS: lines are sung again and again
   if (!isEnd){
     for (let j = L.length - 1; j >= 0; j--) if (L[j][0] === t && L[j][2] === k && Math.abs(L[j][1] - sec) < 4) L.splice(j, 1);   // the same singing again: the new tap wins
     // a recording not timed line by line sings each line once, in order: what you hear now wins over a line of yours out of order with it
@@ -1525,6 +1525,8 @@ function tick(anchor){
     stopAudio(); toastLight(msg || T('पूर्ण', 'Finished')); return;
   }
   setCur(show);
+  if (stepping() && $('#reader').classList.contains('on')){ const el = document.getElementById('v' + show), r = el && el.getBoundingClientRect();   // off the screen altogether (a tall verse turning its lines is not touched)
+    if (r && (r.bottom < $('#reader .bar').getBoundingClientRect().bottom || r.top > $('#player').getBoundingClientRect().top)) keepInView(el); }
   followLines(show, time, SRC.au.lineSet[IT[show].id] ? lineAt(show, time) : null);   // the same scrolling for every verse; a verse timed line by line (kirtan) says which line is sung
   partBar(show, time, ytInfo.d);
 }
@@ -1576,7 +1578,7 @@ function keepInView(el){
   while (h.previousElementSibling && h.previousElementSibling.matches('.part-h, .topic-h, .vtype')) h = h.previousElementSibling;
   const firstLine = el.querySelector('.vline, .vtext p') || el;
   if (h !== head && firstLine.getBoundingClientRect().bottom - h.getBoundingClientRect().top <= bot - top - 12) head = h;
-  window.scrollTo({top: Math.max(0, scrollY + head.getBoundingClientRect().top - (top + 6)), behavior: 'smooth'});
+  window.scrollTo({top: Math.max(0, scrollY + head.getBoundingClientRect().top - (top + 6)), behavior: stepping() ? 'instant' : 'smooth'});
 }
 // a verse taller than the space between the bar and the player: the page turns inside it while it is recited. The line being
 // recited is guessed from the time spent in the verse (its lines share the verse's time by their length); when that line —
@@ -1610,7 +1612,9 @@ function lineStarts(i, t){
   const L = (A.lm[IT[i].id] || []).filter(o => o[0] === t), n = IT[i].v.length, len = k => Math.max(4, IT[i].v[k].length), st = new Array(n).fill(null);
   // the owner's lines set by ear (marked 1) win: a line he set takes his singing; another line takes MMS's, but never one
   // after a later line he set (a late singing MMS took for it would drag the lines after it)
-  const own = L.filter(o => o[4] === 1), mms = L.some(o => o[4] !== 1), v = A.at[IT[i].id];
+  // mms: timed line by line by MMS (kirtan: a line may be sung many times); a source timed verse by verse ("once") sings each
+  // line once in order, so its verse's start and end close the lines as for lines set only by ear
+  const own = L.filter(o => o[4] === 1), mms = !A.once && L.some(o => o[4] !== 1), v = A.at[IT[i].id];
   let last = -Infinity;
   for (let k = 0; k < n; k++){
     let o = own.find(o => o[2] === k && o[1] > last);
@@ -1658,7 +1662,11 @@ $('#pClose').onclick = () => { if (GP.role === 'follow') gpLeave(); else stopAud
 // further press plays one more; past the end of a section being played, the same. Within it, playing goes on.
 function stepVerse(d){ PL.snip = null; const a = AUT[PL.t]; const k = a.findIndex(x => x[0] === PL.cur); const n = k + d; if (k >= 0 && n >= 0 && n < a.length){
     const to = a[n][0]; if (PL.one || (PL.end != null && to > PL.end)){ playFrom(to, to); return; }
-    seekGuard(a[n][1]); ytPost('seekTo', [a[n][1], true]); ytInfo.t = a[n][1]; ytInfo.at = performance.now(); PL.cur = -1; tick(); } }
+    PL.stepAt = performance.now(); seekGuard(a[n][1]); ytPost('seekTo', [a[n][1], true]); ytInfo.t = a[n][1]; ytInfo.at = performance.now(); PL.cur = -1; tick(); } }
+// ⏮ ⏭ pressed quickly: each press scrolled smoothly from where the last one's scroll had got to, and verses drawn above
+// meanwhile (renderAround) moved the page under a scroll still going, so it stopped somewhere else and nothing put it right
+// until the next verse. For 2 s after a press the page jumps (no smooth scroll), and each tick puts the lit verse back in view
+const stepping = () => PL.stepAt != null && performance.now() - PL.stepAt < 2000;
 /* timing review: set a verse's start by ear. The player reports its time a few times a second, so the moment of the tap is
    worked out from the last report; 0.3 s is taken off for the time it takes to hear the word and tap. */
 function nowAt(){ const t = playTime(), since = PL.seekT != null ? PL.seekAt : ytInfo.at; return Math.max(0, t + (playing() && since ? RATE() * (performance.now() - since) / 1000 : 0) - 0.3 * RATE()); }   // right after a seek, the player may still report its old time: the asked-for time is used (playTime)
@@ -1761,7 +1769,12 @@ function jumpPill(){
   if (b.innerHTML !== h) b.innerHTML = h; b.style.bottom = (innerHeight - pl.top + 10) + 'px'; b.hidden = false;
 }
 setInterval(jumpPill, 300);
-function playRange(org, a, b){ const st = firstAu(a, b); if (st == null) return; openReader(org, st); playFrom(st, b); PL.whole = a === 0 && b === IT.length - 1; PL.endMsg = PL.whole ? '' : spanLabel(a, b) + T(' पूर्ण', ' finished'); }
+// a group's reading (a writer's verses, a bani) plays only its own verses, from its first that has a recording
+function playRange(org, a, b){ const g = GROUP[org], st = g ? nextAu(a, b, org) : firstAu(a, b); if (st == null) return; openReader(org, st); playFrom(st, b); PL.whole = !g && a === 0 && b === IT.length - 1; PL.endMsg = PL.whole ? '' : (g ? GNAME(org) : spanLabel(a, b)) + T(' पूर्ण', ' finished'); }
+// a group's listening time: its own verses only (a writer's verses lie between others' in the same recordings)
+function groupSecs(G){ if (!SRC.au) return null; let s = 0;
+  AUT.forEach((L, t) => L.forEach(([i, st, e], k) => { if (!G.set.has(i)) return; const en = e != null ? e : k + 1 < L.length ? L[k + 1][1] : trEnd(SRC.au.tracks[t]); if (en > st) s += en - st; }));
+  return s ? s / RATE() : null; }
 
 /* ---------------- library (any depth: genre › group … › work) ---------------- */
 // The library shows no tradition: index.json's top shelves (hinduism, sikhism) keep the paths, and the reader sees their
@@ -2065,7 +2078,9 @@ function renderHome(){
   $('#orgSeg').innerHTML = '<button data-org="k">' + esc(TT(W.parts.name)) + '</button>' + PLANS.map(p => '<button data-org="' + p.id + '">' + esc(TT(p.name)) + '</button>').join('') + VIEWS.map(v => '<button data-org="' + v.id + '">' + esc(TT(v.name)) + '</button>').join('');
   $$('#orgSeg button').forEach(b => { b.classList.toggle('on', b.dataset.org === org); b.onclick = () => { WS().org = b.dataset.org; save(); renderHome(); }; });
   // ▶ with its time under it, on every row that has a recording (parts, sections, reading days alike)
-  const play = (o, a, b) => firstAu(a, b) != null ? '<button class="lplay timed" data-po="' + o + '" data-pa="' + a + '" data-pb="' + b + '" aria-label="play"><svg><use href="#i-play"/></svg></button><span class="ldur">' + durLabel(spanSecs(a, b)) + '</span>' : '';
+  // a group's row (a writer, a bani) plays and times only its own verses
+  const play = (o, a, b) => { const G = GROUP[o]; if ((G ? nextAu(a, b, o) : firstAu(a, b)) == null) return '';
+    return '<button class="lplay timed" data-po="' + esc(o) + '" data-pa="' + a + '" data-pb="' + b + '" aria-label="play"><svg><use href="#i-play"/></svg></button><span class="ldur">' + durLabel(G ? groupSecs(G) : spanSecs(a, b)) + '</span>'; };
   let h = '';
   $('#orgSeg').hidden = !PLANS.length && !VIEWS.length;   // a work without reading plans or other views needs no switch
   if (org === 'k' && PARTS.length === 1){   // a single-part work (an āratī, a stotra): list its sections straight away
@@ -2076,11 +2091,12 @@ function renderHome(){
     h += '<li class="lhead">' + esc(TT(gr)) + '</li>';
     gr.list.forEach((m, n) => { const G = GROUP[org + '.' + m.id]; if (!G.list.length) return; const parts = new Set(G.list.map(i => IT[i].p)).size;
       const ds = [m.mahala ? T('महला ' + DEV(m.mahala), 'Mahala ' + m.mahala) : '', DEV(G.list.length) + T(' पद', G.list.length === 1 ? ' verse' : ' verses'), DEV(parts) + ' ' + T(TT(W.parts.name), parts === 1 ? TT(W.parts.name).toLowerCase() : TT(W.parts.name).toLowerCase() + 's')].filter(Boolean).join(' · ');
-      h += '<li class="rowp"><button class="it" data-group="' + G.key + '"><span class="no">' + DEV(n + 1) + '</span><span class="grow"><span class="ti">' + esc(GNAME(G.key)) + '</span><br><span class="ds">' + esc(ds) + '</span></span><span class="chev">›</span></button></li>'; }); });
+      h += '<li class="rowp">' + play(G.key, Math.min(...G.list), Math.max(...G.list)) + '<button class="it" data-group="' + G.key + '"><span class="no">' + DEV(n + 1) + '</span><span class="grow"><span class="ti">' + esc(GNAME(G.key)) + '</span><br><span class="ds">' + esc(ds) + '</span></span><span class="chev">›</span></button></li>'; }); });
   else if (VIEW[org] && VIEW[org].at){   // numbered pages (the Angs) by the hundred; a hundred opens to its numbers, a number opens its page
     const at = VIEW[org].at.map(id => ID[id]), nm = TT(VIEW[org].name), open = (S.settings.atOpen || {})[W.id];
     for (let a = 1; a <= at.length; a += 100){ const b = Math.min(at.length, a + 99), on = open === a, pa = IT[at[a - 1]].p, pb = IT[at[b - 1]].p;
-      h += '<li class="rowp"><button class="it" data-hund="' + a + '"><span class="no">' + DEV(Math.ceil(a / 100)) + '</span><span class="grow"><span class="ti">' + esc(nm + ' ' + DEV(a) + '–' + DEV(b)) + '</span><br><span class="ds">' + esc(KNAME(pa) + (pb !== pa ? ' – ' + KNAME(pb) : '')) + '</span></span><span class="chev">' + (on ? '⌄' : '›') + '</span></button></li>';
+      const ln = VIEW[org].line || [], ia = at[a - 1], ib = b < at.length ? at[b] - (ln[b] ? 0 : 1) : IT.length - 1;   // a hundred's verses: to the last that holds a line of its last Ang
+      h += '<li class="rowp">' + play('k', ia, ib) + '<button class="it" data-hund="' + a + '"><span class="no">' + DEV(Math.ceil(a / 100)) + '</span><span class="grow"><span class="ti">' + esc(nm + ' ' + DEV(a) + '–' + DEV(b)) + '</span><br><span class="ds">' + esc(KNAME(pa) + (pb !== pa ? ' – ' + KNAME(pb) : '')) + '</span></span><span class="chev">' + (on ? '⌄' : '›') + '</span></button></li>';
       if (on) h += '<li class="angs"><div class="pick days">' + Array.from({length: b - a + 1}, (_, x) => '<button data-at="' + at[a + x - 1] + '" data-ln="' + ((VIEW[org].line || [])[a + x - 1] || 0) + '" aria-label="' + esc(nm + ' ' + (a + x)) + '">' + DEV(a + x) + '</button>').join('') + '</div></li>'; } }
   else if (org === 'k') PARTS.forEach(p => { const tps = TOPICS.filter(t => IT[t.i].p === p.k).length;
     // its line: how many verses, in the work's own word (361 dohas, 47 shlokas), and in a story work (work.json → topicWord: the
@@ -2258,6 +2274,9 @@ function runSearch(){
   const qs = latin ? fL(q) : fD(q), qj = qs.join(''), k = Math.floor(qj.length / 6), need = qs.length >= 3 ? qs.length - Math.max(1, Math.floor(qs.length / 3)) : qs.length;   // most words: all of two, all but one of three to five, then two in three
   // verses whose letters hold what was typed (closest first), then meanings that do, then texts holding most of its words
   const qsk = latin ? skel(qs) : '', ksk = Math.floor(qsk.length / 5);   // five consonants or more: fewer match lines by chance
+  // letters typed as first letters (abmmsmp, no vowels) are not a word spelt loosely: no consonant match for them (it found
+  // dozens of lines by chance and pushed the line out)
+  const flq0 = !num && scopes.has('v') ? flQuery(q, latin) : '';
   const ew = latin ? nq.split(/\s+/).filter(Boolean) : [], meanK = MK().filter(k => k !== 'hi' && k !== 'en' && scopes.has(k)), hits = [];
   const mean = (x, words) => { const qm = qs.join(' '); if (!latin){ if (scopes.has('h') && (words ? wordsIn(qs, x.h.split(' ')) >= need : x.h.includes(qm))) return ['h', LB.h(), SRC.hi.m[IT[x.i].id][0], false];
       for (const m of meanK) if (x[m] && (words ? wordsIn(qs, x[m].split(' ')) >= need : x[m].includes(qm))) return [m, LBM(m), SRC[m].m[IT[x.i].id][0], false]; }
@@ -2270,7 +2289,7 @@ function runSearch(){
     // a near match that holds few of the words typed is chance; among matches as near, the one holding more words comes first
     if (scopes.has('v') && vt){ const d = near(qj, vt, k), sc = d <= k && qs.length > 1 ? wordsIn(qs, vw) : 1; if (d <= k && (d === 0 || qs.length < 2 || sc >= qs.length / 2)){ hits.push([d - sc / 100, i, LB.verses(), IT[i].v.join(' । '), false]); continue; } }
     // in Roman letters, a line whose consonants are what was typed (the vowels spelt any way): after the near matches
-    if (latin && qsk.length >= 5 && scopes.has('v') && x.sk){ const d = near(qsk, x.sk, ksk); if (d <= ksk){ hits.push([k + .6 + d, i, LB.verses(), IT[i].v.join(' । '), false]); continue; } }
+    if (latin && qsk.length >= 5 && !flq0 && scopes.has('v') && x.sk){ const d = near(qsk, x.sk, ksk); if (d <= ksk){ hits.push([k + .6 + d, i, LB.verses(), IT[i].v.join(' । '), false]); continue; } }
     const m = mean(x, false); if (m){ hits.push([k + 1, i, m[1], m[2], m[3]]); continue; }
     const sc = qs.length >= 2 && scopes.has('v') && vw.length ? wordsIn(qs, vw) : 0; if (sc && sc >= need - .25){ hits.push([k + 3 - sc / 100, i, LB.verses(), IT[i].v.join(' । '), false]); continue; }
     const w = qs.length >= 2 && mean(x, true); if (w) hits.push([k + 4, i, w[1], w[2], w[3]]);
@@ -2278,10 +2297,15 @@ function runSearch(){
   // first letters (one word of three or more letters, or letters with spaces between, without vowel signs): a line beginning
   // with them comes first in Gurbani, where they are the usual way to look a line up, and elsewhere after the verses holding
   // what was typed as it is; a line holding them further in, after the near matches
-  const flq = !num && scopes.has('v') ? flQuery(q, latin) : '';
-  if (flq){ const seen = new Set(hits.map(h => h[1])); for (let i = 0; i < IT.length; i++){ if (seen.has(i)) continue; const ls = latin ? IDX[i].fl : IDX[i].fd; let at = -1, k0 = -1;
+  // six letters or more may be one letter off (ਸਤਿਗੁਰੂ typed sg, a word missed): a line beginning so, after the exact ones; a verse
+  // already found another way is found here instead when this puts it higher
+  const flq = flq0, fk = flq.length >= 6 ? 1 : 0;
+  if (flq){ const seen = new Map(hits.map((h, n) => [h[1], n])); for (let i = 0; i < IT.length; i++){ const ls = latin ? IDX[i].fl : IDX[i].fd; let at = -1, k0 = -1;
     for (let n = 0; n < ls.length; n++){ const p = ls[n].indexOf(flq); if (p === 0){ at = n; k0 = 0; break; } if (p > 0 && at < 0) at = n; }
-    if (at >= 0) hits.push([k0 === 0 ? (FOLDPA && flq.length >= 4 ? -2 : k + .5) : k + 2, i, T('पहले अक्षर', 'First letters'), IT[i].v.slice(at, at + 2).join(' । '), false, at]); } }
+    if (at < 0 && fk) for (let n = 0; n < ls.length; n++){ const t = ls[n] + (ls[n + 1] || ''); if (t[0] === flq[0] && near(flq, t.slice(0, flq.length + fk), fk) <= fk){ at = n; k0 = 1; break; } }
+    if (at < 0) continue;
+    const r = k0 === 0 ? (FOLDPA && flq.length >= 4 ? -2 : k + .5) : k0 === 1 ? (FOLDPA ? -1 : k + .7) : k + 2, h = [r, i, T('पहले अक्षर', 'First letters'), IT[i].v.slice(at, at + 2).join(' । '), false, at];
+    if (!seen.has(i)) hits.push(h); else if (hits[seen.get(i)][0] > r) hits[seen.get(i)] = h; } }
   const kept = hits.filter(h => inSearch(h[1])); kept.sort((a, b) => a[0] - b[0] || a[1] - b[1]);
   const MKIND = {[LB.h()]: 'hi', [LB.e()]: 'en'}; MK().forEach(m => { if (m !== 'hi' && m !== 'en') MKIND[LBM(m)] = m; });
   const res = kept.slice(0, 300).map(h => h.slice(1)).map(r => r[1] === LB.verses() ? ((ln => [r[0], r[1], latin || !normD(r[2]).includes(normD(q)) ? IT[r[0]].v.slice(ln).join(' । ') : r[2], r[3], ln])(bestLine(r[0], q, latin)))
