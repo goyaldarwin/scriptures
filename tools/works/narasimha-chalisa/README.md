@@ -4,7 +4,7 @@ The chālīsā of Bhagavān Nṛsiṁha that opens "मास वैशाख �
 
 - **Text** (`text.txt`): Drik Panchang (Shri Narasimha Chalisa); the chālīsā is not in the book. Every choice: `reconciliation.md`.
 - **Meanings:** Ours (`meanings/hi/scriptures.json`, `meanings/en/scriptures.json`).
-- **Recordings:** `audio/gyan-of-vedas/`: Gyan of Vedas (YouTube `1dfJrAgnjIU`, ""श्री नरसिंह चालीसा | Shri Narsingh Chalisa for Protection & Strength #Narasimha"), its track 0:10–7:38 of the video (before 0:10: music, then the title announced; after 7:38: music). Starts from MMS (`alignment.md`); the verses the checks flag are on the to-check list.
+- **Recordings:** `audio/gyan-of-vedas/`: Gyan of Vedas (YouTube `1dfJrAgnjIU`, ""श्री नरसिंह चालीसा | Shri Narsingh Chalisa for Protection & Strength #Narasimha"), its track 0:10–7:38 of the video (before 0:10: music, then the title announced; after 7:38: music). Starts from MMS (`alignment.md`); the verses the checks flag are on the to-hear list.
 
 Verse types: the Mānas's own (`do` dohā, `cau` chaupāī).
 

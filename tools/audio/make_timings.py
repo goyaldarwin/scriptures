@@ -3,10 +3,10 @@
 Usage:  python3 tools/audio/make_timings.py tools/works/<work>/audio/<source-id>
 
 The source folder holds:
-  source.json      {"id", "work": "<library path>", "take"?: "<work id>" (then nothing else is needed: its order, title and times are that work's), "type": "youtube", "title": {"hi", "en"}, "order"?, "draft"?: "<why it is not published yet>", "align"?: "anchors", "split"?: true, "fill"?: n, "anchor_min"?: 0.45, "estimate"?: true, "checked"?: true, "check_only"?: "<why>", "unsung"?: [item ids]}
+  source.json      {"id", "work": "<library path>", "take"?: "<work id>" (then nothing else is needed: its order, title and times are that work's), "type": "youtube", "title": {"hi", "en"}, "order"?, "draft"?: "<why it is not published yet>", "align"?: "anchors", "split"?: true, "fill"?: n, "anchor_min"?: 0.45, "estimate"?: true, "checked"?: true, "to_hear_only"?: "<why>", "unsung"?: [item ids]}
                    "unsung": verses the recording does not sing: they get no time, whatever the transcript matched (the
                    highlight never sits on words not sung, docs/PLAYBOOK.md §8)
-                   "check_only": the to-check list is to-hear.json alone (a sample the owner hears to score the timings), not
+                   "to_hear_only": the to-hear list is to-hear.json alone (a sample the owner hears to score the timings), not
                    also the estimated starts
   recordings.json  [{"yt": video id, "file": original file name, "dur": seconds, "order": n, "from"?/"to"?: item id, "lead"?: seconds,
                    "start"?/"end"?: seconds}]
@@ -16,15 +16,15 @@ The source folder holds:
   transcripts/     <video id>.jsonl from transcription_whisper.py (+ .done when finished)
   repair.json       optional hand-checked verse starts {video id: {item id: seconds}}, with the evidence in repair.md
   alignment.json     optional verse starts from a forced aligner run on the known text {video id: {item id: seconds or [start, end]}}, its lean
-                   against the owner's by-ear starts already removed; they replace the starts matched from the transcript
+                   against the owner's confirmed starts already removed; they replace the starts matched from the transcript
                    (repair.json and confirmed.json still win); an end is used only where the next verse starts more than 1.5 s
                    after it (a refrain, music, a pause), as end + 0.3 s. How they were made and how good they are: alignment.md
-  confirmed.json       optional starts (and ends) the owner set by ear in the app, written by apply_confirmed_times.py
-  confirmed-alignment-lines.json optional {video id: {item id: [[line, start, end or null], …]}}: the lines of a long verse the owner set
-                   by ear in the app (each a singing), written by apply_confirmed_times.py; they replace MMS's singings of those
+  confirmed.json       optional starts (and ends) the owner confirmed in the app, written by apply_confirmed_times.py
+  confirmed-alignment-lines.json optional {video id: {item id: [[line, start, end or null], …]}}: the lines of a long verse the owner
+                   confirmed in the app (each a singing), written by apply_confirmed_times.py; they replace MMS's singings of those
                    lines on that video and are passed on in the audio file's "lines", marked as his
   to-hear.json       optional {"why": "<how the list was found>", "ids": [item ids]}: verses whose start is in doubt, listed
-                   for the owner to check by ear (☰ › More settings › Audio timing, Next ▸) until a start is set for them
+                   for the owner to confirm (☰ › More settings › Audio timing, Next ▸) until a start is set for them
   alignment-lines.json       optional {video id: {item id: [[line, start, end], …]}}: every singing of every line (a source timed
                    line by line, source.json "lines": true; alignment_merge.py), passed on as the audio file's "lines"; in a source
                    timed verse by verse, each line of its tall verses once, from MMS's verse alignment ("once": true in the
@@ -67,10 +67,10 @@ if meta.get('take'):
         nxt = sorted(v[1] for i, v in A['at'].items() if v[0] == k and PO.get(i, -1) > lastp)
         tr['start'] = max(tr.get('start', 0), min(min([at[i][1]] if at[i][0] == k else [s[1] for s in lines[i] if s[0] == k]) for i in mine))
         if nxt and nxt[0] < tr.get('end', tr['dur']): tr['end'] = nxt[0]
-    doc = {k: v for k, v in A.items() if k not in ('tracks', 'at', 'lines', 'check', 'guess', 'moved', 'raw', 'own')}
+    doc = {k: v for k, v in A.items() if k not in ('tracks', 'at', 'lines', 'to_hear', 'filled', 'ordered', 'before_ordering', 'confirmed')}
     doc.update(tracks=tracks, at={i: [used.index(t[0])] + t[1:] for i, t in at.items()})
     if lines: doc['lines'] = {i: [[used.index(s[0])] + s[1:] for s in v] for i, v in lines.items()}
-    for k in ('check', 'guess', 'own'):
+    for k in ('to_hear', 'filled', 'confirmed'):
         if [i for i in A.get(k, []) if i in at]: doc[k] = [i for i in A[k] if i in at]
     out = os.path.join(REPO, 'library', meta['work'], 'audio', meta['id'] + '.json')
     os.makedirs(os.path.dirname(out), exist_ok=True)
@@ -97,10 +97,10 @@ for p in work.get('plans', []):
 starts = sorted(starts)
 L = lambda i: max(8, len(''.join(IT[i]['v'])))   # text length, used to spread time over unmatched verses
 
-# repair.json (optional): {video id: {item id: seconds}} — when the verse's first word is heard, checked by ear or in the transcript,
+# repair.json (optional): {video id: {item id: seconds}} — when the verse's first word is heard, confirmed by the owner or in the transcript,
 # for lines the speech recogniser missed. Write the evidence beside each fix in repair.md.
 FP = os.path.join(SRC, 'repair.json'); FIX = json.load(open(FP)) if os.path.exists(FP) else {}
-# confirmed.json (optional): {video id: {item id: seconds or [start, end]}} — starts (and ends) the owner set by ear in the app's timing mode (sent through
+# confirmed.json (optional): {video id: {item id: seconds or [start, end]}} — starts (and ends) the owner confirmed in the app's timing mode (sent through
 # a GitHub issue and written by tools/audio/apply_confirmed_times.py). They are used exactly as given and win over everything.
 ALP = os.path.join(SRC, 'alignment.json'); ALIGNED = json.load(open(ALP)) if os.path.exists(ALP) else {}
 OP = os.path.join(SRC, 'confirmed.json'); OWN = json.load(open(OP)) if os.path.exists(OP) else {}
@@ -116,7 +116,7 @@ for r in REC:
     v = r['yt']; p = os.path.join(TR, v + '.jsonl')
     if not os.path.exists(p + '.done') and (meta.get('estimate') or meta.get('lines')):
         # source.json "estimate": true and no transcript: spread the verses over the recording by their length, as a
-        # starting point for the owner to mark by ear (☰ › More settings › Audio timing); every start is listed to be checked
+        # starting point for the owner to confirm (☰ › More settings › Audio timing); every start is listed to be checked
         a0 = ID[r['from']] if r.get('from') else 0; a1 = ID[r['to']] if r.get('to') else len(IT) - 1
         t0, t1 = float(r.get('lead', r.get('start', 0))), r.get('end', r['dur'] * 0.98); tot = sum(L(x) for x in range(a0, a1 + 1)); acc = 0; ti = len(tracks)
         tracks.append({'yt': v, 'dur': r['dur'], **BOUNDS(r), 'first': IT[a0]['id'], 'last': IT[a1]['id']})
@@ -248,15 +248,15 @@ if own_ids or meta.get('lines'):   # a source timed line by line: its aligned st
 out = os.path.join(REPO, 'library', meta['work'], 'audio', meta['id'] + '.json')
 os.makedirs(os.path.dirname(out), exist_ok=True)
 doc = {k: meta[k] for k in ('id', 'type', 'title', 'order', 'draft') if k in meta}
-# "check": verses whose start is only estimated (placed by text length between heard ones), or, for a draft or a source
-# published for review (source.json "review": the owner checks it by ear while readers already hear it), every verse not
+# "to_hear": verses whose start is only estimated (placed by text length between heard ones), or, for a draft or a source
+# published for review (source.json "review": the owner confirms it while readers already hear it), every verse not
 # yet checked by hand; the app lists them for review in ☰ › More settings › Audio timing. Starts set by the owner never count.
 byhand = set(k for v in FIX.values() for k in v) | set(k for v in OWN.values() for k in v)
-check = [] if meta.get('checked') or meta.get('check_only') else [x['id'] for x in IT if x['id'] in at and x['id'] not in byhand and (meta.get('draft') or meta.get('review') or x['id'] not in heard)]   # "checked": published by the owner after hearing it through
+check = [] if meta.get('checked') or meta.get('to_hear_only') else [x['id'] for x in IT if x['id'] in at and x['id'] not in byhand and (meta.get('draft') or meta.get('review') or x['id'] not in heard)]   # "checked": published by the owner after hearing it through
 CP = os.path.join(SRC, 'to-hear.json'); DOUBT = set(json.load(open(CP))['ids']) if os.path.exists(CP) else set()   # to-hear.json: starts in doubt, even when heard
 assert DOUBT <= set(ID), f'to-hear.json: unknown verse ids {sorted(DOUBT - set(ID))[:5]}'
 # a start in doubt (to-hear.json) is listed even when set by hand (a session lists one its windows did not settle), but
-# never once the owner has set it by ear
+# never once the owner has confirmed it
 ownset = set(k for v in OWN.values() for k in v)
 check = [x['id'] for x in IT if x['id'] in at and ((x['id'] not in byhand and x['id'] in check) or (x['id'] in DOUBT and x['id'] not in ownset))]
 # every verse timed on a track lies inside its stretch (a start or end outside it would play another song of the jukebox)
@@ -265,7 +265,7 @@ for k, v in at.items():
     assert lo <= v[1] < hi and (len(v) < 3 or v[2] <= hi + 0.5), f"{k}: timed at {v[1:]}, outside its track's stretch {lo}–{hi} of {tr['yt']}"
 doc.update(tracks=tracks, at=at)
 # alignment-lines.json: every singing of every line, [track, start, line, end] in time order per verse (the page follows the lines)
-# confirmed-alignment-lines.json: the lines the owner set by ear in the app, [track, start, line, end, 1]; on a track where he set a line
+# confirmed-alignment-lines.json: the lines the owner confirmed in the app, [track, start, line, end, 1]; on a track where he set a line
 # of a verse, MMS's singings of that line there are not used (his win, tools/audio/METHOD.md step 6), and a source not timed
 # line by line gets "lines" for the verses he set
 LP, OLP = os.path.join(SRC, 'alignment-lines.json'), os.path.join(SRC, 'confirmed-alignment-lines.json')
@@ -298,11 +298,11 @@ if os.path.exists(OLP):
 for iid in LN: LN[iid].sort(key=lambda o: (o[0], o[1]))
 if LN: doc['lines'] = {x['id']: LN[x['id']] for x in IT if x['id'] in LN}
 if LN and not meta.get('lines'): doc['once'] = True   # timed verse by verse: each line is sung once, in order, within its verse (the app's lineStarts)
-if meta.get('check_only'): doc['checkOnly'] = True   # the to-check list is a fixed sample: the app does not add verses it moves
-if check: doc['check'] = check
+if meta.get('to_hear_only'): doc['to_hear_only'] = True   # the to-hear list is a fixed sample: the app does not add verses it moves
+if check: doc['to_hear'] = check
 guess = [x['id'] for x in IT if x['id'] in at and x['id'] not in heard and x['id'] not in own_ids]
-if guess: doc['guess'] = guess   # starts only guessed by text length (never heard): guessed again around the owner's times
-if own_ids: doc['own'] = [x['id'] for x in IT if x['id'] in own_ids]   # verses set by ear by the owner: the app keeps them as given and links their neighbours
-if moved: doc['moved'] = sorted(set(moved), key=lambda k: ID[k]); doc['raw'] = {k: raw[k] for k in doc['moved']}   # verses placed again around the owner's times (the app shows them as moved), with the start each had before
+if guess: doc['filled'] = guess   # starts only guessed by text length (never heard): guessed again around the owner's times
+if own_ids: doc['confirmed'] = [x['id'] for x in IT if x['id'] in own_ids]   # verses confirmed by the owner: the app keeps them as given and links their neighbours
+if moved: doc['ordered'] = sorted(set(moved), key=lambda k: ID[k]); doc['before_ordering'] = {k: raw[k] for k in doc['ordered']}   # verses placed again around the owner's times (the app shows them as moved), with the start each had before
 json.dump(doc, open(out, 'w'), ensure_ascii=False, separators=(',', ':'))
 print('verses with audio', len(at), 'of', len(IT), '→', os.path.relpath(out, REPO), '(draft)' if meta.get('draft') else '')

@@ -27,7 +27,7 @@ tools/
     sync_transcripts.py            copies transcripts made in the cloud (private repo) into tools/works/…/transcripts/
     placement_transcript_match.py                       matches transcript lines to verses
     make_timings.py                transcripts → library/<path>/audio/<id>.json
-    ordering_forward_only.py                       the order rule for times set by ear (the same rule as the app's)
+    ordering_forward_only.py                       the order rule for times confirmed (the same rule as the app's)
     apply_confirmed_times.py          a "Timing:" issue from the app → the source's confirmed.json (run by the timing workflow)
   meanings/                      our own meanings (style.md)
     prepare.py, apply_batches.py   batches of verses for writers and reviewers → a work's meanings/<lang>/scriptures.json

@@ -12,7 +12,7 @@ letter's; its score is the mean score of its letters. Each of its lines is kept 
 the mean of its letters), so a tall verse's page follows its lines by where they are sung, not by their length (the owner:
 MMS found them and they were thrown away). Emissions are made in 30-s pieces with 2 s of context each side
 (the model's attention grows with the square of the length). The raw starts are kept here; their lean against the
-owner's by-ear starts is removed when they are merged (alignment_merge.py). The audio is only read.
+owner's confirmed starts is removed when they are merged (alignment_merge.py). The audio is only read.
 
 A window that carries its verses' text ("items", a source timed line by line: alignment_windows.py) is searched line by line
 instead (tools/audio/alignment_mms_repeat_search.py): every singing of every line, and the plain in-order alignment beside it; the file is

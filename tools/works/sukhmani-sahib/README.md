@@ -30,8 +30,8 @@ The folder's format: `tools/works/README.md`.
   `tools/works/guru-granth-sahib/source/faridkot.py` (its choices: `tools/works/guru-granth-sahib/reconciliation.md` §5).
 - `reconciliation.md` — how the text is settled: conversion decisions, check results, the one English fix.
 - `audio/parminder-singh/` — the recording (YouTube `KJ8D_ObQNzQ`), its starts from the transcript and Meta's MMS aligner
-  (`alignment.md`), heard through and published by the owner (`source.json` → `checked`: nothing is listed to check); his
-  starts set by ear win (`confirmed.json`, written by `tools/audio/apply_confirmed_times.py`).
+  (`alignment.md`), heard through and published by the owner (`source.json` → `checked`: nothing is listed to hear); his
+  starts confirmed win (`confirmed.json`, written by `tools/audio/apply_confirmed_times.py`).
 
 Rebuild: `python3 tools/works/sukhmani-sahib/source/make.py && python3 tools/works/export.py sukhmani-sahib && python3 tools/site/build.py`.
 

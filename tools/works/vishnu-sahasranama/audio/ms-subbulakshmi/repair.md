@@ -2,7 +2,7 @@
 
 From the transcript (`transcripts/0tubv1OKDjg.jsonl`: the identify transcript, with the stretches it lost or heard
 garbled re-transcribed in 4–9 s pieces by `tools/audio/transcription_whisper_onnx.py`; where both have a stretch, the re-transcription
-is kept, as the first one's times inside its 30 s windows run several seconds off). Not yet heard by ear.
+is kept, as the first one's times inside its 30 s windows run several seconds off). Not yet confirmed.
 
 | Verse | Start | Evidence |
 |---|---|---|

@@ -4,7 +4,7 @@ The recording recites the whole Japji Sahib in the text's order (0–960 s), sun
 6-second-window transcript (`transcripts/wbuM4eyIBDM.jsonl`) hears the words only in patches. Most starts come from
 its anchor alignment. Pauris 8–11 repeat the same refrain (ਨਾਨਕ ਭਗਤਾ ਸਦਾ ਵਿਗਾਸੁ ॥ ਸੁਣਿਐ ਦੂਖ ਪਾਪ ਕਾ ਨਾਸੁ ॥), and the
 alignment put four of those pauris five seconds apart; Pauri 6 it took from Pauri 5's last lines. These starts are set
-from the transcript instead, and stay on the to-check list until the owner sets them by ear:
+from the transcript instead, and stay on the to-hear list until the owner confirms them:
 
 | Verse | Start | Evidence |
 |---|---|---|

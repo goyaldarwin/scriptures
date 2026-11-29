@@ -11,4 +11,4 @@ Hand-checked (word times; the cloud transcript as a second witness):
 - **prarthana.shloka 1147.0 s:** after the jaikāra; its third line ("विदितमविदितं वा सर्वमेतत्") is heard at 1154 s and "जय जय करुणाब्धे श्रीप्रभो साईनाथ" at 1158 s.
 - **prarthana.jay2 1163.0 s / jay3 1169.0 s:** after "…श्रीप्रभो साईनाथ" (1158–1162 s) comes the short jaikāra "श्री सच्चिदानंद सद्गुरु साईनाथ महाराज की जय" (1163–1168 s), then the full jayaghoṣa from "राजाधिराज योगिराज परब्रह्म…" (1169 s) to "…साईनाथ महाराज की जय" (about 1198 s). The singer leaves out its opening words "अनंतकोटी ब्रह्मांडनायक".
 
-Estimated, not heard clearly (placed between neighbours by text length): shirdi-majhe.abhang4, naman.shloka3–4, namasmaran.mantra, namaskarashtak.pad7, aisa-yei-ba.dhru and pad3, mahimna.shloka5, 9, 13–15, pushpanjali.mantra1. Check these by ear when possible.
+Estimated, not heard clearly (placed between neighbours by text length): shirdi-majhe.abhang4, naman.shloka3–4, namasmaran.mantra, namaskarashtak.pad7, aisa-yei-ba.dhru and pad3, mahimna.shloka5, 9, 13–15, pushpanjali.mantra1. Confirm these when possible.

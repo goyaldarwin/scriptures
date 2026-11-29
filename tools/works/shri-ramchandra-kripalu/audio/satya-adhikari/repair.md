@@ -9,6 +9,6 @@ Starts taken from the transcript (`transcripts/J5cllhBiAV0.jsonl`), segment star
 
 | Verse | Start | Evidence |
 |---|---|---|
-| kripalu.cha1 | 17.6 | The first sung segment ("शिना मुच्ट्ट…", 17.6–26.6 s) is followed by "…नव कंज लोचन कंज मुख" (the verse's second line) at 26.6; before 17.6 there is only the instrumental opening, which the recogniser heard as "अपने/अगर". To check by ear. |
+| kripalu.cha1 | 17.6 | The first sung segment ("शिना मुच्ट्ट…", 17.6–26.6 s) is followed by "…नव कंज लोचन कंज मुख" (the verse's second line) at 26.6; before 17.6 there is only the instrumental opening, which the recogniser heard as "अपने/अगर". To hear. |
 | kripalu.cha4 | 72.75 | "शिर भिनन्वर शिर … कुंडले" = सिर मुकुट कुंडल, at 72.75; the automatic alignment puts the verse at the line's second half, "चारु उदारु अंग विभूषणं" (78.75). |
 | bal.236.cha1 | 108.6 | "भवन चाही राचे हुँ" = मनु जाहिं राचेउ, the verse's first words, at 108.6. |

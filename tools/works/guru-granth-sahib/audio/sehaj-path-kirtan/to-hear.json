@@ -1,5 +1,5 @@
 {
- "why": "Verses the line-by-line checks flag, for the owner's ear: the recording may not sing the verse its title names (or only part of it), more than a quarter of its lines have no singing, or the recording sings on after the verse (tools/audio/alignment_merge.py, lean 0.6 s).",
+ "why": "Verses the line-by-line checks flag, for the owner's confirmation: the recording may not sing the verse its title names (or only part of it), more than a quarter of its lines have no singing, or the recording sings on after the verse (tools/audio/alignment_merge.py, lean 0.6 s).",
  "ids": [
   "p30",
   "salok.close",

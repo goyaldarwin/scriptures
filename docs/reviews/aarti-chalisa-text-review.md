@@ -21,7 +21,7 @@ Each work: the base and witnesses read; every difference checked, with what the 
 - Base: the Randhir book, i-176, i-177. Witnesses: Drik Panchang; Aarti Mala i-336. Recording: Anuradha Paudwal (sd31yGqZFlA, 900–1350 s).
 - रक्तपुष्प की माला → रक्तपुष्प गल माला (st. 2): she sings गल माला (scored at 1008–1020 s: −22.3 against −33.5); Drik Panchang's words, Aarti Mala गलमाला. **Follow the recording (as now).**
 - राजत सम ज्योति → सम राजत ज्योति (st. 4): she sings सम राजत (1075–1087 s: −28.0 against −39.6); Drik Panchang's order. **Follow the recording (as now).**
-- अम्बे की आरती → श्री अम्बेजी की आरती (st. 12): the 5-s windows from 1293 to 1296 s hear “श्रीयम भेची किया”, “वश्री आमबेची की आज़े ती”, “बेजी की आरती”: श्री अम्बेजी की आरती, as Drik Panchang. **Follow the recording (as now);** `reconciliation.md` no longer leaves जी to the owner's ear.
+- अम्बे की आरती → श्री अम्बेजी की आरती (st. 12): the 5-s windows from 1293 to 1296 s hear “श्रीयम भेची किया”, “वश्री आमबेची की आज़े ती”, “बेजी की आरती”: श्री अम्बेजी की आरती, as Drik Panchang. **Follow the recording (as now);** `reconciliation.md` no longer leaves जी to the owner's confirmation.
 - The other way: at every word where Drik Panchang differs and we keep the book (दोऊ, निशदिन, चौंसठ योगिनी गावत without मंगल, भैरू, गावे, पावे), the scoring favours the book's words or cannot tell them apart. Nothing to change.
 
 ### Barambar Pranam Maiya Barambar Pranam (`annapurna-aarti`)
@@ -285,7 +285,7 @@ Each work: the base and witnesses read; every difference checked, with what the 
 - Base: the Randhir book, pp. 219–220. Witness: Drik Panchang. Read without a recording. No word changed (the OCR's मृंग, नारायग are misreadings). **Nothing to change.**
 
 ### Om Jai Shiv Omkara (`shiv-aarti`)
-- Base: four written witnesses, each line as Anuradha Paudwal sings it (Yb2GMwJyGnE); the doubtful lines were settled by the owner's ear (st. 4 ब्रह्मादिक सनकादिक, st. 5 जगकर्ता जगहर्ता जग पालनकर्ता, st. 6 प्रणवाक्षर के मध्ये, st. 7, the closing refrain). The owner's ear wins. Nothing the scoring compared favours another reading. **Follow the recording (as now).**
+- Base: four written witnesses, each line as Anuradha Paudwal sings it (Yb2GMwJyGnE); the doubtful lines were settled by the owner's confirmation (st. 4 ब्रह्मादिक सनकादिक, st. 5 जगकर्ता जगहर्ता जग पालनकर्ता, st. 6 प्रणवाक्षर के मध्ये, st. 7, the closing refrain). The owner's confirmation wins. Nothing the scoring compared favours another reading. **Follow the recording (as now).**
 
 ### Siddhidatri (`siddhidatri-aarti`)
 - Base: Drik Panchang. Read without a recording. No word changed. **Nothing to change.**

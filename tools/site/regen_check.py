@@ -16,7 +16,7 @@ from another work after that work's), then compares both folders file by file. I
   - a file whose work, meaning source or recording is gone (an orphan) is caught, a part file of a work loaded by part too,
     and so is a folder in library/ that is no work's;
   - a work that takes verses or timings from another (the Sundarakāṇḍa, the Hanumān āratī) cannot drift from it;
-  - a recording's timings cannot lag behind its text (the starts not set by ear are spread by the length of each verse,
+  - a recording's timings cannot lag behind its text (the starts not confirmed are spread by the length of each verse,
     so a changed verse moves them).
 `sources` and `glossary` in work.json are written by build.py, not the exporters (and checked by it), so they are left
 out of the comparison.
@@ -135,7 +135,7 @@ def merges(only):
     return bad
 
 def listed(only):
-    """Every verse a recording's to-hear.json lists (and the owner has not set by ear) is on its to-check list in library/."""
+    """Every verse a recording's to-hear.json lists (and the owner has not confirmed) is on its to-hear list in library/."""
     bad = []
     for w in sorted(only):
         for c in sorted(glob.glob(os.path.join(WORKS, w, 'audio', '*', 'to-hear.json'))):
@@ -145,8 +145,8 @@ def listed(only):
             own = {k for v in O.values() for k in v}
             A = json.load(open(os.path.join(REPO, 'library', S['work'], 'audio', S['id'] + '.json'), encoding='utf-8'))
             at = A.get('at') or {}
-            miss = [i for i in json.load(open(c, encoding='utf-8'))['ids'] if i not in own and i in at and i not in (A.get('check') or [])]
-            if miss: bad.append(f'{os.path.relpath(src, WORKS)}: to-hear.json lists {miss[:5]}, which the to-check list leaves out')
+            miss = [i for i in json.load(open(c, encoding='utf-8'))['ids'] if i not in own and i in at and i not in (A.get('to_hear') or [])]
+            if miss: bad.append(f'{os.path.relpath(src, WORKS)}: to-hear.json lists {miss[:5]}, which the to-hear list leaves out')
     return bad
 
 def groups(wids):
@@ -188,9 +188,9 @@ def main(argv):
     bad = generators(dirty)
     if bad: fail("FAIL: a work's source file differs from what its generator makes (put the change in the generator, or run it):", bad)
     bad = listed(dirty)
-    if bad: fail("FAIL: a start in doubt is not on the owner's to-check list (tools/audio/make_timings.py):", bad)
+    if bad: fail("FAIL: a start in doubt is not on the owner's to-hear list (tools/audio/make_timings.py):", bad)
     bad = merges(dirty)
-    if bad: fail("FAIL: a recording's MMS starts or to-check list differ from what tools/audio/alignment_merge.py makes from its raw results:", bad)
+    if bad: fail("FAIL: a recording's MMS starts or to-hear list differ from what tools/audio/alignment_merge.py makes from its raw results:", bad)
     need = set().union(*(deps(w) for w in dirty))
     with tempfile.TemporaryDirectory() as tmp:
         out = os.path.join(tmp, 'library'); os.makedirs(out)

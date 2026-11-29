@@ -1,13 +1,13 @@
 # How verse times are made, checked and fixed
 
 The method for every recording. What each step uses, what is built and what is still to build is marked. The Mānas
-(Pt. Kamlesh Upadhyay) is the reference: its figures below are scored on the owner's starts and ends set by ear
+(Pt. Kamlesh Upadhyay) is the reference: its figures below are scored on the owner's confirmed starts and ends
 (`tools/works/manas/audio/kamlesh-upadhyay/confirmed.json`; figures and method: `alignment.md` beside it).
 
 ## Why: a verse's end is the next verse's start
 
 The app lights a verse until the next one starts, unless the verse has a set end. Machine timings set no ends, so a
-verse that overruns into the next is the next verse's start being late. On the owner's 450 Mānas ends set by ear, the
+verse that overruns into the next is the next verse's start being late. On the owner's 450 Mānas ends confirmed, the
 next verse started:
 
 | Next verse starts… | the owner's own start | Whisper's | MMS's |
@@ -30,8 +30,8 @@ through the refrain because it has no end.
    MMS is given the known text (romanised) with a wildcard between every two lines and at both ends, which absorbs
    refrains and music not in the text. A song whose transcript placed too few verses to cut windows by (fast singing, chant) is given
    one window, its whole track, with every verse it sings (`alignment_windows.py --whole`). Each start is moved by the recording's lean against the owner's starts (0.64 s
-   for the Mānas; a new recording uses 0.6 s until the owner has set 20 or so by ear). A start MMS scores below 0.5
-   keeps step 1's start and goes on the to-check list (`to-hear.json`).
+   for the Mānas; a new recording uses 0.6 s until the owner has confirmed 20 or so). A start MMS scores below 0.5
+   keeps step 1's start and goes on the to-hear list (`to-hear.json`).
    **Each line's time is kept too** (the owner: MMS found them and they were thrown away): for a verse of two lines or more,
    `alignment_mms.py` keeps each line's first and last letters and score from the same alignment (`"_lines"`), `alignment_merge.py`
    writes those scored 0.5 or more, less the lean, to `alignment-lines.json`, and `make_timings.py` publishes the ones inside the verse
@@ -55,11 +55,11 @@ through the refrain because it has no end.
 5. **Fix them** (to build), in order, each only if the one before fails:
    1. align again just the stretch between the nearest trusted starts on each side (the owner's, or MMS's unflagged);
    2. move the start to the nearest onset of singing within ±1.5 s;
-   3. spread it by its length between the trusted neighbours, and put it on the to-check list.
+   3. spread it by its length between the trusted neighbours, and put it on the to-hear list.
    Until these are built, a session checks a flagged start by hearing its stretch in 5-s windows a second apart
    (`repair_clip_check.py`: the last window that still begins with the line's first words is at the start), never by a transcript
-   segment's start (it may open on music or the line before), and sets it in `repair.json` with the windows in `repair.md`. A start so set leaves the to-check list; where MMS's start agrees with the windows (within a second) the hand start is not kept and MMS's stands; where the windows do not settle a start, the start stays, `repair.md` says so and `to-hear.json` → `also` keeps it on the list. A word held long (a sung जय) or a line sung twice makes several windows in a row begin with the line's first words: then the windows that hear the line before, or the line's later words, decide, and where they cannot the start is listed.
-6. **The owner's ear** (built: timing mode, the `confirmed-times` workflow, `confirmed.json`). His starts and ends always win. Each
+   segment's start (it may open on music or the line before), and sets it in `repair.json` with the windows in `repair.md`. A start so set leaves the to-hear list; where MMS's start agrees with the windows (within a second) the hand start is not kept and MMS's stands; where the windows do not settle a start, the start stays, `repair.md` says so and `to-hear.json` → `also` keeps it on the list. A word held long (a sung जय) or a line sung twice makes several windows in a row begin with the line's first words: then the windows that hear the line before, or the line's later words, decide, and where they cannot the start is listed.
+6. **The owner's confirmation** (built: timing mode, the `confirmed-times` workflow, `confirmed.json`). His starts and ends always win. Each
    start he sets becomes an anchor: the stretch up to his next set start is aligned again (to build), so the verses
    around it improve without being touched, and his first starts on a recording measure its lean.
    **His lines win too** (built: in a verse of more than 5 lines, ⏱ and ⏹ on each line in timing mode; the `timing`
@@ -103,7 +103,7 @@ length, forward only (`docs/PLAYBOOK.md` §7).
    Japji 27 of Sehaj Path Kirtan, ਗਾਵਹਿ ਇੰਦ held 16 s, its singing and ਗਾਵਹਿ ਈਸਰੁ ਬਰਮਾ's). A heading is never given a share.
    **A heading is a whole word** (`alignment_mms_repeat_search.is_head`: ਮਹਲਾ, ਮਃ and ਘਰੁ only before their number), never part of one: the
    search passes a heading over at no cost, so a sung line taken for one (ਸਵਾਰੇ read as ਵਾਰ, ਸੋ ਘਰੁ ਕੇਹਾ as ਘਰੁ) was
-   dropped freely. Starts move by the lean (0.6 s until the owner has set some by ear).
+   dropped freely. Starts move by the lean (0.6 s until the owner has confirmed some).
    `to-hear.json` lists a verse when fewer than half its lines are found and the letters MMS hears are more like another
    verse of the work (`title`: the recording may not sing the verse its title names, or only part of it), when more than
    a quarter of its lines are not found (`unsung`), or when MMS hears letters well after the track's last singing
@@ -116,15 +116,15 @@ The search's costs (`alignment_mms_repeat_search.py` `P`) were tuned on the Shab
 
 ## When a recording uses steps 2–5
 
-**A new recording** uses steps 2–5 at once and is published without waiting for the owner's ear (the owner: "Don't wait
+**A new recording** uses steps 2–5 at once and is published without waiting for the owner's confirmation (the owner: "Don't wait
 for me to review the recordings"); its lean is 0.6 s until he has set starts on it, and what the checks flag is on his
-to-check list.
+to-hear list.
 
-**A recording already timed from step 1 alone** switches once steps 2–5 score better on the owner's starts set by ear for
+**A recording already timed from step 1 alone** switches once steps 2–5 score better on the owner's confirmed starts for
 it (20–30 are enough; the Kaṭha Upaniṣad has 75; `alignment_score.py`): within 1 s and more than 3 s off, against step 1 alone,
 the same table as `alignment.md`, with the figures recorded beside the recording (`alignment.md`). On the owner's word it may
 switch before he has set any start (the Gītā's, the Vālmīki Rāmāyaṇa's): it is then published for review (`source.json`
-"review"), so every start stays on his to-check list until scored.
+"review"), so every start stays on his to-hear list until scored.
 
 ## Where it runs
 

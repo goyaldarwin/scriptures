@@ -13,7 +13,7 @@ The text is the version sung (`../../reconciliation.md`). Starts not listed here
 | chalisa.cau17 | 2846.4 | windows from 2843 to 2846 s begin "नाम शत्रु हन्र्दे प्रकाशा", the one from 2847 s "…द्रु हन्र्दे": the line starts at about 2846.4 s; those from 2840 and 2841 s hear no words (the transcript's start, 2839.3, was early); MMS 2846.35 agrees (score 0.123) |
 | chalisa.cau29 | 2938.4 | windows from 2930 to 2934 s hear the line before's end and no words (the hand start 2932.3 was a transcript segment's); those from 2936 to 2938 s begin "सत्य है सत्य व्रत स्वामी", the one from 2939 s does not: the line starts at about 2938.4 s; MMS 2938.59 agrees (score 0.196) |
 
-Chaupāīs 13–16 are not in the transcript (it has nothing between 2809.3 and 2839.3 s, where chaupāī 17 is heard); they are placed by length between chaupāīs 12 and 17 and listed to check. The video ends after chaupāī 40: chaupāīs 41–46 and the closing dohās are untimed.
+Chaupāīs 13–16 are not in the transcript (it has nothing between 2809.3 and 2839.3 s, where chaupāī 17 is heard); they are placed by length between chaupāīs 12 and 17 and listed to hear. The video ends after chaupāī 40: chaupāīs 41–46 and the closing dohās are untimed.
 
 ## Starts left to the forced aligner (MMS), checked
 These verses have no hand start: a transcript segment's start is not the line's, and 5-s windows a second apart (Whisper small, the ONNX export of `tools/audio/transcription_whisper_onnx.py`) show that MMS's start is the line's.

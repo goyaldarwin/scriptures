@@ -75,8 +75,8 @@ For **every** recording of every work:
   - A verse kept from the transcript (MMS unsure) is often a line early.
   - A verse the recording does not sing must be untimed (the Santoṣī Chālīsā's opening dohā). It must not be back-filled.
 - Fix through `repair.json`, with the windows in `repair.md`, then run `make_timings.py`, diff the result, and listen to the fixed verses in the app.
-- `alignment.md` holds the scoring figures where the owner has set starts by ear.
-- **Audio timing (by ear) works the same way in every work and every recording,** not only in the Mānas: timing mode, ⏱ Starts now / ⏹ Ends now, ✓ Correct, Next ▸, the check list, the flags and the `confirmed-times` workflow. Test it on one recording of each kind: a whole video, a jukebox track, a taken recording, and a recording of a split work.
+- `alignment.md` holds the scoring figures where the owner has confirmed starts.
+- **Audio timing works the same way in every work and every recording,** not only in the Mānas: timing mode, ⏱ Starts now / ⏹ Ends now, ✓ Confirm, Next ▸, the check list, the flags and the `confirmed-times` workflow. Test it on one recording of each kind: a whole video, a jukebox track, a taken recording, and a recording of a split work.
 
 ### A8. Storage consistency (owner's 8 and 14)
 Every work is stored the same way, as `tools/works/README.md` and `docs/LIBRARY.md` describe:
@@ -100,12 +100,12 @@ Test at phone size (390×844, and 360) in a real browser, in Hindi and in Englis
 - The jukebox and track behaviour, and the hard-word underlines, in several works.
 
 ## B2. What the rules and the app promise, case by case
-A control can exist and still be missing where it is needed. ✓ Correct was in the rules and in the app's own help ("tap “✓ Correct”"), but it appeared only on a helper's marks, never on the verses the library itself lists to check, so those stayed in Next ▸. Find every miss of this kind:
+A control can exist and still be missing where it is needed. ✓ Confirm was in the rules and in the app's own help ("tap “✓ Confirm”"), but it appeared only on a helper's marks, never on the verses the library itself lists to check, so those stayed in Next ▸. Find every miss of this kind:
 - **List every promise.** That means each rule in `docs/PLAYBOOK.md` §5, §7 and §8 that says what the reader can do or see, each instruction the app gives in its own text (help lines, toasts, list titles: "tap …", "play each with ▶ …", "only checked ones go …"), and each control named in `docs/HOW-TO.md`. Put them in `docs/reviews/sweep/promises.md`.
 - **List the cases each promise covers.** For example, a verse to check can be a helper's mark, listed by the library (`to-hear.json`), moved by the order rule, flagged by a listener, set by you and not sent, or sent; it can be on a whole video, a jukebox track, a taken recording or a split work, with timing on or off, in Hindi or English, at 390 or 360 px. Do the same for every other promise: the work kinds, the citation styles, the meaning sources, the languages, the settings.
 - **Check every pair in the app,** and write down where the control is missing, is shown where it does nothing, or does something else. A label that is in `app.js` proves nothing until it has been seen working in each case.
 - **Every pair gets a test** (§E) that renders that case and uses the control the way a reader would: find it on the screen, tap it, see the result. A test that calls the function directly misses the case where the button is never drawn.
-- Where two controls never apply together, they share a place (↶ Undo and ✓ Correct share the verse's bottom-left corner). Look for screens that crowd several controls that never occur together.
+- Where two controls never apply together, they share a place (↶ Undo and ✓ Confirm share the verse's bottom-left corner). Look for screens that crowd several controls that never occur together.
 
 ## C. Speed of build and test (owner's 18)
 - Time each step of `tools/site/check.py` (build, regen_check, history_check, smoke_test, ux_test shards) and of CI. Find the slow parts: regen_check re-exporting everything, browser tests opening 174 works, YouTube loads that the sandbox refuses, fixed `wait_for_timeout`s.

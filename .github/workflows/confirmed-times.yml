@@ -1,4 +1,4 @@
-# Audio starts (and ends) set by ear in the app arrive as GitHub issues titled "Timing: <work path> / <source>" (Settings › Audio
+# Audio starts (and ends) confirmed in the app arrive as GitHub issues titled "Timing: <work path> / <source>" (Settings › Audio
 # timing › Send to the library). Only the owner's issues are applied (the owner's two GitHub accounts, goyaldarwin and darwingoyal,
 # listed in `if:` below): the starts go into the source's confirmed.json, the
 # timings are re-made, the site is rebuilt and checked, and the result is pushed to main; the issue is then closed
@@ -61,7 +61,7 @@ jobs:
         run: |
           [ -f /tmp/skip ] && exit 0
           git config user.name "confirmed-times workflow"; git config user.email "actions@users.noreply.github.com"
-          git add -A && git commit -q -m "Audio starts set by ear (issue #$NUM)" || exit 0
+          git add -A && git commit -q -m "Audio starts confirmed (issue #$NUM)" || exit 0
           for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 10; done; exit 1
       - name: close the issue
         if: success() && steps.apply.outputs.skip != '1'

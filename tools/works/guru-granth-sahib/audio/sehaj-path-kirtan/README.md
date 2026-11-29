@@ -8,7 +8,7 @@ default recording (`docs/PLAYBOOK.md` §8: a complete series sung through is a c
 `scriptures-data` (`sikhism/gurbani/guru-granth-sahib/printouts/sehaj-path-kirtan/videos.csv`): each track sings whole
 parts of the Granth (`work.json` "parts"), Gauri cut at Ang 250 where its second track begins. The recordings are in
 `scriptures-data` at `sikhism/gurbani/guru-granth-sahib/audio/sehaj-path-kirtan/`. How the starts were made and what is
-listed to check: `alignment.md`.
+listed to hear: `alignment.md`.
 
 Tracks 34–40 are also in the Granth's Kirtan source (`../shabad-guru/`), where they sing what its other singers lack; their
 MMS results are the same here. The Raag Mala (1429.13) is in no track.

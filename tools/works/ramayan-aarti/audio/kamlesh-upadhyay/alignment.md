@@ -1,13 +1,10 @@
-# MMS on this recording: run, every start unsure
+# Verse starts from Meta's MMS forced aligner (`alignment.json`)
 
-`alignment/Yi9TFXQYL-4.json` holds MMS's starts for the five verses (the `alignment` workflow on `alignment/windows.json`, cut from the rough starts of `repair.md`). MMS scores every one below 0.5 (the āratī is sung over a harmonium, the refrain after every stanza), so by `tools/audio/METHOD.md` none replaces the transcript's start (`alignment.json` is empty; `to-hear.json` flags all five, `alignment_merge.py --lean 0.6`). The starts are those checked in the transcript (`repair.json`, evidence in `repair.md`), which the to-check list leaves out as it does every start in `repair.json`.
+**What:** for every verse of Pt. Kamlesh Upadhyay “Haripuri”'s recording of Aarti Shri Ramayanji Ki (YouTube `Yi9TFXQYL-4`), the start and end found by torchaudio's `MMS_FA` aligner run on the known text (its transliteration in plain letters), with a wildcard between every two lines and at both ends for anything not in the text (`tools/audio/METHOD.md`, steps 2–4), in the windows `alignment_windows.py` cut from the transcript's rough starts (`alignment/windows.json`); one run per recording in the public `alignment` workflow (`alignment_mms.py`, raw results in `alignment/<video id>.json`); `alignment_merge.py --lean 0.6` writes `alignment.json` and `to-hear.json`. Each start is MMS's minus 0.6 s, the default lean for a recording the owner has not confirmed (20 or so of his starts measure it). 0 of the 5 verses MMS was given take its start; 5 it scored below 0.5 and are left to the transcript: set by hand aarti.tek, aarti.pad1, aarti.pad2, aarti.pad3, aarti.pad4.
 
-| Verse | Transcript (`repair.json`) | MMS (score) | Apart |
-|---|---|---|---|
-| aarti.tek | 3312.0 | 3323.5 (0.28) | 11.5 s: the music starts at 3306 s and the transcript hears the refrain's first line from 3312 s; MMS took its repeat |
-| aarti.pad1 | 3333.6 | 3333.9 (0.27) | 0.3 s |
-| aarti.pad2 | 3360.2 | 3360.5 (0.31) | 0.3 s |
-| aarti.pad3 | 3387.2 | 3387.2 (0.38) | 0.0 s |
-| aarti.pad4 | 3413.2 | 3413.8 (0.42) | 0.6 s |
+**By hand:** 5 starts set by hand win over these (`repair.json`, each with the 5-s windows or words it was read from in `repair.md`): aarti.pad1, aarti.pad2, aarti.pad3, aarti.pad4, aarti.tek.
 
-The four stanzas agree within 0.6 s. The owner's starts set by ear, when he sets them, win and score both.
+**How good:** not scored yet: the owner has not confirmed starts on this recording. His first 20 or so will measure its lean and score MMS against the transcript (`tools/audio/alignment_score.py`).
+
+**To check** (`to-hear.json`, the checks of METHOD.md step 4, verses the owner has not set): 0.
+The owner's starts (`confirmed.json`) and hand fixes (`repair.json`) win over these.

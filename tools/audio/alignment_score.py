@@ -1,4 +1,4 @@
-"""Score MMS's starts and the transcript's on the owner's starts set by ear, before a recording switches to MMS
+"""Score MMS's starts and the transcript's on the owner's confirmed starts, before a recording switches to MMS
 (tools/audio/METHOD.md, "Before a new recording uses steps 2–5").
 
     python3 tools/audio/alignment_score.py tools/works/<work>/audio/<source>

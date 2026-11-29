@@ -157,7 +157,7 @@ async def main():
                     check(f'{tag}: the plan\'s {pgk} row has ▶ with its time, and the end of the last day opens it as the next button; ‹ returns to that day',
                           row[0] and bool(re.search(r'\d', row[1] or '')) and (end or '').startswith('▶ ') and went[:2] == [wk, 'reader'] and went[2] == [me, 'reader', pid], [row, end, went])
             if await ev("PLANS.length"): await ev("WS().org = 'k'; renderHome()"); await pg.wait_for_timeout(200)
-            # timing review: drafts only with ☰ › More settings › Audio timing on; a start and an end set by ear take effect at once
+            # timing review: drafts only with ☰ › More settings › Audio timing on; a start and an end confirmed take effect at once
             drafts = await ev("(W.sources.au || []).filter(s => s.draft).map(s => s.id)")
             if drafts:
                 check(f'{tag}: a draft recording is not played to readers', (await ev("SRC.au ? SRC.au.meta.id : null")) not in drafts)
@@ -166,7 +166,7 @@ async def main():
                 j = await ev("AUT[0][1] ? AUT[0][1][0] : AUT[0][0][0]")
                 await ev(f"setTime({j}, 1, AUT[0].find(x => x[0] === {j})[1] + 0.5); setTime({j}, 2, AUT[0].find(x => x[0] === {j})[1] + 3)")
                 ent = await ev(f"AUT[0].find(x => x[0] === {j})")
-                check(f'{tag}: a start and an end set by ear apply at once', ent[2] is not None and abs(ent[2] - ent[1] - 3) < 0.05, ent)
+                check(f'{tag}: a start and an end confirmed apply at once', ent[2] is not None and abs(ent[2] - ent[1] - 3) < 0.05, ent)
                 await ev(f"openReader('k', {j})"); await pg.wait_for_timeout(800)
                 check(f'{tag}: every verse shows its own timing buttons', await ev("document.querySelectorAll('#rBody .verse .tmark [data-a=tstart]').length") == await ev("document.querySelectorAll('#rBody .verse').length"))
                 await ev("show('home')"); await pg.wait_for_timeout(300)
@@ -176,7 +176,7 @@ async def main():
                     nx = await ev(f"AUT[0][{k2} + 1][0]"); nxs = await ev(f"AUT[0][{k2} + 1][1]")
                     await ev(f"setTime({j}, 1, AUT[0][{k2}][1]); setTime({j}, 2, {nxs} + 2)")
                     got = await ev(f"SRC.au.at[IT[{nx}].id][1]")
-                    check(f'{tag}: the next verse starts where an end set by ear says this one ends', abs(got - (nxs + 2)) < 0.11, [nxs, got])
+                    check(f'{tag}: the next verse starts where an end confirmed says this one ends', abs(got - (nxs + 2)) < 0.11, [nxs, got])
                 # after "Ends now", the next verse is lit at once (review mode), so its start can be marked; the bar moves
                 a0 = await ev("AUT[0][1] ? AUT[0][1] : AUT[0][0]")
                 if await ev("AUT[0].length > 3"):
@@ -191,7 +191,7 @@ async def main():
                         check(f'{tag}: outside review mode, before the end the verse itself is lit', await ev("PL.cur") == v1, [await ev("PL.cur"), v1])
                         await ev("S.timing.on = true; PL.on = false; ytOK = false")
                 # guessed starts after a verse you place later than guessed move with it (in order, after its end)
-                g = await ev("""(() => { const a = AUT[0]; for (let k = 0; k + 3 < a.length; k++){ const ids = [0,1,2,3].map(d => IT[a[k + d][0]].id); if (ids.every(x => SRC.au.guessSet.has(x))) return k; } return -1; })()""")
+                g = await ev("""(() => { const a = AUT[0]; for (let k = 0; k + 3 < a.length; k++){ const ids = [0,1,2,3].map(d => IT[a[k + d][0]].id); if (ids.every(x => SRC.au.filledSet.has(x))) return k; } return -1; })()""")
                 if g >= 0:
                     await ev("S.timing.fix[tkey()] = {}; save(); buildAudio()")
                     vi, s0, s2 = await ev(f"[AUT[0][{g}][0], AUT[0][{g}][1], AUT[0][{g} + 2][1]]")
@@ -210,7 +210,7 @@ async def main():
                     await ev("delete S.timing.fix[tkey()]; save(); buildAudio()")
                 # a helper's file: saved from the marks, opened by the owner as marks "from <helper>" that are not sent until checked
                 await ev("S.timing.fix[tkey()] = {}; S.timing.from = {}; save(); buildAudio()")
-                await ev(f"(() => {{ const x = AUT[0].find(x => x[0] === {j}); setTime({j}, 1, x[1] + (x[2] != null ? Math.min(0.7, (x[2] - x[1]) / 2) : 0.7)); }})()")   # moved, but still before an end set by ear
+                await ev(f"(() => {{ const x = AUT[0].find(x => x[0] === {j}); setTime({j}, 1, x[1] + (x[2] != null ? Math.min(0.7, (x[2] - x[1]) / 2) : 0.7)); }})()")   # moved, but still before an end confirmed
                 doc = await ev("timingDoc('Asha')")
                 await ev("delete S.timing.fix[tkey()]; delete S.timing.sent[tkey()]; save(); buildAudio()")
                 await ev("importTiming(JSON.parse(JSON.stringify(Object.assign({}, " + json.dumps(doc) + ", {path: 'nowhere'}))))"); await pg.wait_for_timeout(300)
@@ -401,7 +401,7 @@ async def main():
                   if (t && !['sec', 'none'].includes((W.cite || {}).mark)){ const last = CKEY(c).split('.').pop().replace(/[^0-9]/g, ''); if (CKEY(t) !== last) pr.push(IT[i].id + ': ॥' + t + '॥ but ' + c); } }
                 return [bad.slice(0, 3), miss.slice(0, 3), pr.slice(0, 3)]; })()""")
             check(f'{tag}: every verse number the player shows finds that verse; the number at a verse\'s end is its citation\'s', cit == [[], [], []], cit)
-            # a verse's place (bookmarks, notes, search results, the verse menu, the to-check list) ends with the player's label:
+            # a verse's place (bookmarks, notes, search results, the verse menu, the to-hear list) ends with the player's label:
             # one number, never one built from the section and the verse's own number beside it ("Doha 106 · Chaupai 3")
             pl = await ev("""(() => { const bad = [], step = Math.max(1, Math.floor(IT.length / 4000));
                 for (let i = 0; i < IT.length; i += step) if (!itemLabel(i).endsWith(playLabel(i))) bad.push(itemLabel(i) + ' ≠ ' + playLabel(i));
@@ -694,42 +694,42 @@ async def main():
             document.querySelector('#rNext').click(); await new Promise(r => setTimeout(r, 500)); const n1 = R.n, back = document.querySelector('#rPrev span').textContent;
             sectionSheet(); const first = +document.querySelector('#sheetBody .secs [data-to]').dataset.to; closeSheet(); return [prev, next === KNAME(1), n1 === 1, back === KNAME(0), first === PARTS[1].a]; })()""")
         check('footer: the previous and next part beside where you are (none before the first); a tap opens it; the list shows what is open', pk == [True, True, True, True, True], pk)
-        # The timing tests practise on the Śrī Rudram's recording as if nothing had been set by ear yet (every verse estimated,
+        # The timing tests practise on the Śrī Rudram's recording as if nothing had been confirmed yet (every verse estimated,
         # none the owner's), so they do not depend on how far the owner has marked it: each first clears, in memory only, the
         # published marks, ends and checks, and rebuilds the times (inlined: the page reloads between tests).
         # timing: "Ends now" on a verse whose estimated start lies after now takes the previous verse's set end as its start
-        te = await ev("""(async () => { S.timing.on = true; applyTiming(); await openWork('shri-rudram', true); await loadSources(); show('home'); { const A = SRC.au; A.at0 = Object.fromEntries(Object.entries(A.at0).map(([k, v]) => [k, v.slice(0, 2)])); A.own = []; A.ownSet = new Set(); A.checkSet = new Set(Object.keys(A.at0)); A.guess = []; A.guessSet = new Set(); A.raw = {}; buildAudio(); }
-            const a = AUT[0]; let j = a.findIndex((x, n) => n > 0 && toCheck(x[0]) && !toCheck(a[n - 1][0]) && x[1] - a[n - 1][1] > 3); if (j < 0) j = 5;
+        te = await ev("""(async () => { S.timing.on = true; applyTiming(); await openWork('shri-rudram', true); await loadSources(); show('home'); { const A = SRC.au; A.at0 = Object.fromEntries(Object.entries(A.at0).map(([k, v]) => [k, v.slice(0, 2)])); A.confirmed = []; A.confirmedSet = new Set(); A.toHearSet = new Set(Object.keys(A.at0)); A.filled = []; A.filledSet = new Set(); A.before_ordering = {}; buildAudio(); }
+            const a = AUT[0]; let j = a.findIndex((x, n) => n > 0 && toHear(x[0]) && !toHear(a[n - 1][0]) && x[1] - a[n - 1][1] > 3); if (j < 0) j = 5;
             const i = a[j][0], p = a[j - 1][0], ps = a[j - 1][1], keep = JSON.stringify(S.timing.fix[tkey()] || {});
             openReader('k', i); await new Promise(r => setTimeout(r, 500));
             setTime(p, 2, ps + 1); const end = ps + 2; setTime(i, 2, end);
             const got = SRC.au.at[IT[i].id]; S.timing.fix[tkey()] = JSON.parse(keep); S.timing.on = false; save(); applyTiming(); await loadSources();
             return [Math.round(got[1] * 10) / 10 === Math.round((ps + 1) * 10) / 10, Math.round(got[2] * 10) / 10 === Math.round(end * 10) / 10]; })()""")
         check('timing: Ends now on a late estimate starts it at the previous verse\'s end', te == [True, True], te)
-        # …but a start set by ear and already sent (published "own") is never moved by that rule: the end is refused instead
+        # …but a start confirmed and already sent (published "confirmed") is never moved by that rule: the end is refused instead
         so = await ev("""(async () => { S.timing.on = true; applyTiming(); await openWork('shirdi-sai-dhoop-aarti', true); await loadSources(); show('home');
-            const A = SRC.au, ids = [...A.ownSet]; let i = -1, p = -1;
+            const A = SRC.au, ids = [...A.confirmedSet]; let i = -1, p = -1;
             for (const id of ids){ const q = ID[id], a = AUT[A.at[id][0]], j = a.findIndex(x => x[0] === q); if (j > 0 && a[j - 1][2] != null && a[j][1] - a[j - 1][2] > 1){ i = q; p = a[j - 1][0]; break; } }
             if (i < 0){ const id = ids[5], q = ID[id], a = AUT[A.at[id][0]], j = a.findIndex(x => x[0] === q); i = q; p = a[j - 1][0]; const keep0 = JSON.stringify(S.timing.fix[tkey()] || {}); setTime(p, 2, A.at[IT[p].id][1] + 0.5); }
             openReader('k', i); await new Promise(r => setTimeout(r, 500));
             const s0 = A.at[IT[i].id][1], pe = A.at[IT[p].id][2], r = setTime(i, 2, Math.min(s0 - 0.2, (pe != null ? pe : s0 - 1) + 0.3)), s1 = A.at[IT[i].id][1];
             S.timing.fix[tkey()] = {}; S.timing.on = false; save(); applyTiming(); await loadSources(); return [r === false, s1 === s0]; })()""")
         check('timing: a sent start is never moved by a late "Ends now"', so == [True, True], so)
-        # a fixed sample to check (checkOnly): a verse the order rule moves around a set time is not added to the list
+        # a fixed sample to check (to_hear_only): a verse the order rule moves around a set time is not added to the list
         co = await ev("""(async () => { S.timing.on = true; applyTiming(); await openWork('shri-rudram', true); await loadSources(); show('home');
-            const A = SRC.au, a = AUT[0], j = a.findIndex((x, n) => n > 2 && !A.ownSet.has(IT[x[0]].id) && !A.ownSet.has(IT[a[n + 1][0]].id)), i = a[j][0], nx = a[j + 1][0], keep = JSON.stringify(S.timing.fix[tkey()] || {});
-            setTime(i, 1, a[j + 1][1] + 2); const mv = A.moved.has(IT[nx].id), was = toCheck(nx); A.checkOnly = true; const now = toCheck(nx);
-            delete A.checkOnly; S.timing.fix[tkey()] = JSON.parse(keep); S.timing.on = false; save(); applyTiming(); await loadSources(); return [mv, was, !now]; })()""")
-        check('timing: a fixed sample to check (checkOnly) does not grow when neighbours are moved', co == [True, True, True], co)
+            const A = SRC.au, a = AUT[0], j = a.findIndex((x, n) => n > 2 && !A.confirmedSet.has(IT[x[0]].id) && !A.confirmedSet.has(IT[a[n + 1][0]].id)), i = a[j][0], nx = a[j + 1][0], keep = JSON.stringify(S.timing.fix[tkey()] || {});
+            setTime(i, 1, a[j + 1][1] + 2); const mv = A.ordered.has(IT[nx].id), was = toHear(nx); A.to_hear_only = true; const now = toHear(nx);
+            delete A.to_hear_only; S.timing.fix[tkey()] = JSON.parse(keep); S.timing.on = false; save(); applyTiming(); await loadSources(); return [mv, was, !now]; })()""")
+        check('timing: a fixed sample to check (to_hear_only) does not grow when neighbours are moved', co == [True, True, True], co)
         # what you hear now wins: "Starts now" after a later verse's start set (and not sent) on this phone removes that start
         lw = await ev("""(async () => { S.timing.on = true; applyTiming(); await openWork('shri-rudram', true); await loadSources(); show('home');
-            const A = SRC.au, a = AUT[0].slice().sort((x, y) => x[0] - y[0]), j = a.findIndex((x, n) => n > 2 && n + 2 < a.length && ![0, 1, 2].some(d => A.ownSet.has(IT[a[n + d][0]].id)));
+            const A = SRC.au, a = AUT[0].slice().sort((x, y) => x[0] - y[0]), j = a.findIndex((x, n) => n > 2 && n + 2 < a.length && ![0, 1, 2].some(d => A.confirmedSet.has(IT[a[n + d][0]].id)));
             const i = a[j][0], nx = a[j + 1][0], keep = JSON.stringify(S.timing.fix[tkey()] || {});
             setTime(nx, 1, a[j][1] + 1); const r = setTime(i, 1, a[j][1] + 3), gone = !myStarts()[IT[nx].id], set = myStarts()[IT[i].id] && myStarts()[IT[i].id][1] === Math.round((a[j][1] + 3) * 10) / 10;
             S.timing.fix[tkey()] = JSON.parse(keep); S.timing.on = false; save(); applyTiming(); await loadSources(); return [r !== false, gone, !!set]; })()""")
         check('timing: Starts now after a later verse\'s unsent start removes that start (what you hear wins)', lw == [True, True, True], lw)
         # a timing mark never scrolls the page while the lit verse is on screen
-        ns = await ev("""(async () => { S.timing.on = true; applyTiming(); await openWork('shri-rudram', true); await loadSources(); show('home'); { const A = SRC.au; A.at0 = Object.fromEntries(Object.entries(A.at0).map(([k, v]) => [k, v.slice(0, 2)])); A.own = []; A.ownSet = new Set(); A.checkSet = new Set(Object.keys(A.at0)); A.guess = []; A.guessSet = new Set(); A.raw = {}; buildAudio(); }
+        ns = await ev("""(async () => { S.timing.on = true; applyTiming(); await openWork('shri-rudram', true); await loadSources(); show('home'); { const A = SRC.au; A.at0 = Object.fromEntries(Object.entries(A.at0).map(([k, v]) => [k, v.slice(0, 2)])); A.confirmed = []; A.confirmedSet = new Set(); A.toHearSet = new Set(Object.keys(A.at0)); A.filled = []; A.filledSet = new Set(); A.before_ordering = {}; buildAudio(); }
             const a = AUT[0], i = a[8][0]; openReader('k', i); await new Promise(r => setTimeout(r, 600));
             const keep = JSON.stringify(S.timing.fix[tkey()] || {}); PL.on = true; PL.t = 0; setCur(i); await new Promise(r => setTimeout(r, 900));
             const y0 = scrollY; ytInfo.t = a[8][1] + 1; setTime(i, 2, a[8][1] + 1); await new Promise(r => setTimeout(r, 900)); const y1 = scrollY;
@@ -742,7 +742,7 @@ async def main():
             const bar = $('#reader .bar').getBoundingClientRect().bottom, pl = $('#player').getBoundingClientRect().top, hd = document.getElementById('t' + i).getBoundingClientRect(), v = document.getElementById('v' + i).getBoundingClientRect();
             PL.on = false; stopAudio(); return [Math.round(hd.top - bar), Math.round(pl - v.top), i]; })()""")
         check('playing: a section’s blue title stays in view above its first verse', 0 <= sh[0] <= 30 and sh[1] > 0, sh)
-        nu = await ev("""(async () => { S.timing.on = true; applyTiming(); await openWork('shri-rudram', true); await loadSources(); show('home'); { const A = SRC.au; A.at0 = Object.fromEntries(Object.entries(A.at0).map(([k, v]) => [k, v.slice(0, 2)])); A.own = []; A.ownSet = new Set(); A.checkSet = new Set(Object.keys(A.at0)); A.guess = []; A.guessSet = new Set(); A.raw = {}; buildAudio(); }
+        nu = await ev("""(async () => { S.timing.on = true; applyTiming(); await openWork('shri-rudram', true); await loadSources(); show('home'); { const A = SRC.au; A.at0 = Object.fromEntries(Object.entries(A.at0).map(([k, v]) => [k, v.slice(0, 2)])); A.confirmed = []; A.confirmedSet = new Set(); A.toHearSet = new Set(Object.keys(A.at0)); A.filled = []; A.filledSet = new Set(); A.before_ordering = {}; buildAudio(); }
             const a = AUT[0], i = a[10][0], o = a[12][0]; openReader('k', i); await new Promise(r => setTimeout(r, 600));
             const keep = JSON.stringify(S.timing.fix[tkey()] || {}); setTime(i, 1, a[10][1]); const s0 = SRC.au.at[IT[i].id][1]; setTime(i, 2, s0 + 3); rerenderItem(i);
             const v = document.getElementById('v' + i), has = !!v.querySelector('.tgrp .tn'), two = v.querySelectorAll('.tgrp .tn').length, other = !!document.getElementById('v' + o)?.querySelector('.tgrp .tn'), dup = !!document.querySelector('#rBody [data-a=tplay]');
@@ -753,13 +753,13 @@ async def main():
             if (!snipSet) return 'no preview';
             return [has, two, other, dup, Math.round((s1 - s0) * 10) / 10, Math.round((e1 - s0) * 10) / 10]; })()""")
         check('timing: a marked verse has ±0.5 s for its start and end; others do not; no second ▶', nu == [True, 4, False, False, 0.5, 2.5], nu)
-        row = await ev("""(async () => { S.timing.on = true; applyTiming(); await openWork('shri-rudram', true); await loadSources(); show('home'); { const A = SRC.au; A.at0 = Object.fromEntries(Object.entries(A.at0).map(([k, v]) => [k, v.slice(0, 2)])); A.own = []; A.ownSet = new Set(); A.checkSet = new Set(Object.keys(A.at0)); A.guess = []; A.guessSet = new Set(); A.raw = {}; buildAudio(); }
+        row = await ev("""(async () => { S.timing.on = true; applyTiming(); await openWork('shri-rudram', true); await loadSources(); show('home'); { const A = SRC.au; A.at0 = Object.fromEntries(Object.entries(A.at0).map(([k, v]) => [k, v.slice(0, 2)])); A.confirmed = []; A.confirmedSet = new Set(); A.toHearSet = new Set(Object.keys(A.at0)); A.filled = []; A.filledSet = new Set(); A.before_ordering = {}; buildAudio(); }
             const a = AUT[0], i = a[10][0]; openReader('k', i); await new Promise(r => setTimeout(r, 600));
             const keep = JSON.stringify(S.timing.fix[tkey()] || {}); setTime(i, 1, a[10][1]); setTime(i, 2, SRC.au.at[IT[i].id][1] + 3); rerenderItem(i);
             const bs = [...document.getElementById('v' + i).querySelectorAll('.tmark .tgrp button')].map(b => Math.round(b.getBoundingClientRect().top));
             S.timing.fix[tkey()] = JSON.parse(keep); S.timing.on = false; save(); applyTiming(); await loadSources(); return bs; })()""")
         check('timing: − Starts now + and − Ends now + sit on one line at phone width', len(row) == 6 and max(row) - min(row) < 4, row)
-        link = await ev("""(async () => { S.timing.on = true; applyTiming(); await openWork('shri-rudram', true); await loadSources(); show('home'); { const A = SRC.au; A.at0 = Object.fromEntries(Object.entries(A.at0).map(([k, v]) => [k, v.slice(0, 2)])); A.own = []; A.ownSet = new Set(); A.checkSet = new Set(Object.keys(A.at0)); A.guess = []; A.guessSet = new Set(); A.raw = {}; buildAudio(); }
+        link = await ev("""(async () => { S.timing.on = true; applyTiming(); await openWork('shri-rudram', true); await loadSources(); show('home'); { const A = SRC.au; A.at0 = Object.fromEntries(Object.entries(A.at0).map(([k, v]) => [k, v.slice(0, 2)])); A.confirmed = []; A.confirmedSet = new Set(); A.toHearSet = new Set(Object.keys(A.at0)); A.filled = []; A.filledSet = new Set(); A.before_ordering = {}; buildAudio(); }
             const a = AUT[0], i = a[10][0], n = a[11][0]; openReader('k', i); await new Promise(r => setTimeout(r, 600));
             const keep = JSON.stringify(S.timing.fix[tkey()] || {}); setTime(i, 1, a[10][1]); const s0 = SRC.au.at[IT[i].id][1]; setTime(n, 1, s0 + 4); setTime(n, 2, s0 + 7); setTime(i, 2, s0 + 4);
             setTime(i, 2, s0 + 4.5); const ns = SRC.au.at[IT[n].id][1] - s0, ie = SRC.au.at[IT[i].id][2] - s0;
@@ -781,7 +781,7 @@ async def main():
         check('timing: a send of two parts names them on the button; "publish" goes with the last part only', sp == [2, [False, True], True, False, 0, False], sp)
         # ---- audio timing: the order rule in the app and in the
         # generator give the same figures for the same marks; every write path keeps the order of the text ----
-        T0 = "S.timing.on = true; applyTiming(); await openWork('shri-rudram', true); await loadSources(); show('home'); { const A = SRC.au; A.at0 = Object.fromEntries(Object.entries(A.at0).map(([k, v]) => [k, v.slice(0, 2)])); A.own = []; A.ownSet = new Set(); A.checkSet = new Set(Object.keys(A.at0)); A.guess = []; A.guessSet = new Set(); A.raw = {}; buildAudio(); } const keep = JSON.stringify(S.timing.fix[tkey()] || {}); PL.on = false; stopAudio();"
+        T0 = "S.timing.on = true; applyTiming(); await openWork('shri-rudram', true); await loadSources(); show('home'); { const A = SRC.au; A.at0 = Object.fromEntries(Object.entries(A.at0).map(([k, v]) => [k, v.slice(0, 2)])); A.confirmed = []; A.confirmedSet = new Set(); A.toHearSet = new Set(Object.keys(A.at0)); A.filled = []; A.filledSet = new Set(); A.before_ordering = {}; buildAudio(); } const keep = JSON.stringify(S.timing.fix[tkey()] || {}); PL.on = false; stopAudio();"
         T1 = "S.timing.fix[tkey()] = JSON.parse(keep); S.timing.on = false; save(); applyTiming(); await loadSources();"
         # the same marks give the same times in the app (buildAudio) and in the library (tools/audio/ordering_forward_only.py, used by make_timings.py)
         random.seed(20261020); bad = []
@@ -790,8 +790,8 @@ async def main():
             await ev(f"(async () => {{ S.timing.on = true; applyTiming(); await openWork({json.dumps(wid)}, true); await loadSources(); }})()")
             for sid in await ev("srcList('au').map(s => s.id)"):
                 await ev(f"(async () => {{ (S.src[W.id] = S.src[W.id] || {{}}).au = {json.dumps(sid)}; await loadSources(); }})()")
-                A = await ev("({at: SRC.au.at0, tracks: SRC.au.tracks, guess: SRC.au.guess || [], own: SRC.au.own || [], raw: SRC.au.raw || {}})")
-                items = await ev("IT.map(x => [x.id, x.v.join('').length])"); IDX = {x[0]: i for i, x in enumerate(items)}; guess = set(A['guess'])
+                A = await ev("({at: SRC.au.at0, tracks: SRC.au.tracks, filled: SRC.au.filled || [], confirmed: SRC.au.confirmed || [], before_ordering: SRC.au.before_ordering || {}})")
+                items = await ev("IT.map(x => [x.id, x.v.join('').length])"); IDX = {x[0]: i for i, x in enumerate(items)}; guess = set(A['filled'])
                 pub = await ev("(() => { delete S.timing.fix[tkey()]; buildAudio(); return SRC.au.at; })()")
                 if pub != A['at']: bad.append((wid, sid, 'published', [(k, A['at'][k], pub.get(k)) for k in A['at'] if A['at'][k] != pub.get(k)][:3]))
                 for trial in range(8):   # marks near and far from the published times, with and without ends, out of order too
@@ -800,14 +800,14 @@ async def main():
                         ids = [k for k, v in A['at'].items() if v[0] == ti and k in IDX]
                         for k in random.sample(ids, min(len(ids), random.choice([1, 3, 6]))):
                             st = max(0, round(A['at'][k][1] + random.uniform(-25, 25), 1)); fix[k] = [ti, st, round(st + random.uniform(0.5, 30), 1) if random.random() < 0.5 else None]
-                    got = await ev(f"(() => {{ S.timing.fix[tkey()] = {json.dumps(fix)}; buildAudio(); return {{at: SRC.au.at, moved: [...SRC.au.moved]}}; }})()")
-                    base = {k: ([v[0], A['raw'][k]] + v[2:]) if k in A['raw'] else v for k, v in A['at'].items()}; base.update(fix); exp = {}; moved = []; ownset = set(A['own']) | set(fix)
+                    got = await ev(f"(() => {{ S.timing.fix[tkey()] = {json.dumps(fix)}; buildAudio(); return {{at: SRC.au.at, ordered: [...SRC.au.ordered]}}; }})()")
+                    base = {k: ([v[0], A['before_ordering'][k]] + v[2:]) if k in A['before_ordering'] else v for k, v in A['at'].items()}; base.update(fix); exp = {}; moved = []; ownset = set(A['confirmed']) | set(fix)
                     for ti, tr in enumerate(A['tracks']):
                         rows, mv = ORDER.keep_order(sorted([[IDX[k], v[1], v[2] if len(v) > 2 and v[2] is not None else None] for k, v in base.items() if v[0] == ti and k in IDX]), lambda i: items[i][0] in ownset, lambda i: items[i][0] not in guess, lambda i: max(8, items[i][1]), tr.get('end', tr['dur']))
                         for i, st, en in rows: exp[items[i][0]] = [ti, st, en] if en is not None else [ti, st]
                         moved += [items[i][0] for i in mv]
                     diff = [(k, got['at'].get(k), exp.get(k)) for k in set(exp) | set(got['at']) if got['at'].get(k) != exp.get(k)]
-                    if diff or set(moved) != set(got['moved']): bad.append((wid, sid, trial, diff[:3], sorted(set(moved) ^ set(got['moved']))[:3]))
+                    if diff or set(moved) != set(got['ordered']): bad.append((wid, sid, trial, diff[:3], sorted(set(moved) ^ set(got['ordered']))[:3]))
                 await ev("delete S.timing.fix[tkey()]; delete S.src[W.id].au; buildAudio()")
         await ev("(async () => { S.timing.on = false; applyTiming(); await loadSources(); })()")
         check('timing: the app and the library place the same times for the same marks (every recording, 8 random sets each)', not bad, bad[:2])
@@ -823,7 +823,7 @@ async def main():
         # "Until next" on a verse that has no end does nothing (the estimated start does not become "yours")
         unx = await ev("""(async () => { """ + T0 + """ const i = AUT[0][10][0]; const r = [setTime(i, 2, null), !!myStarts()[IT[i].id]]; """ + T1 + """ return r; })()""")
         check('timing: Until next on a verse without an end changes nothing', unx == [False, False], unx)
-        # order between verses set by ear: a start at or past the next set start (unsent) removes that start, one at or before
+        # order between verses confirmed: a start at or past the next set start (unsent) removes that start, one at or before
         # the previous set start removes that one (what you hear now wins); between them it simply moves
         ordr = await ev("""(async () => { """ + T0 + """ const a = AUT[0], p = a[10][0], i = a[11][0], n = a[12][0], s0 = Math.round(a[10][1] * 10) / 10, has = q => !!myStarts()[IT[q].id];
             setTime(p, 1, s0); setTime(n, 1, s0 + 20); setTime(i, 1, s0 + 10); const r0 = [setTime(i, 1, s0 + 19), has(p), has(n)];
@@ -853,9 +853,9 @@ async def main():
         # the moment of a tap right after a seek is taken from the asked-for time, not the player's stale report
         tap = await ev("(() => { PL.seekT = null; ytInfo.t = 40; ytInfo.at = performance.now() - 2000; ytInfo.st = 1; seekGuard(300); ytInfo.t = 40; const t = nowAt(); ytInfo.st = -1; PL.seekT = null; return t; })()")
         check('timing: Starts now right after ▶ uses the asked-for time, not the stale one', 299.6 <= tap <= 300.0, tap)
-        # a time already in the library counts as set by ear: it shows − / +, and a neighbour's end pushed past it carries it along
+        # a time already in the library counts as confirmed: it shows − / +, and a neighbour's end pushed past it carries it along
         pubown = await ev("""(async () => { S.timing.on = true; applyTiming(); await openWork('shirdi-sai-dhoop-aarti', true); (S.src[W.id] = S.src[W.id] || {}).au = 'pramod-medhi-times'; await loadSources(); show('home');
-            const keep = JSON.stringify(S.timing.fix[tkey()] || {}); delete S.timing.fix[tkey()]; buildAudio(); const own = SRC.au.own || []; if (own.length < 3) return 'no own';
+            const keep = JSON.stringify(S.timing.fix[tkey()] || {}); delete S.timing.fix[tkey()]; buildAudio(); const own = SRC.au.confirmed || []; if (own.length < 3) return 'no own';
             const i = ID[own[1]], n = ID[own[2]]; openReader('k', i); await new Promise(r => setTimeout(r, 600));
             const bar = markBar(i), ns = SRC.au.at[own[2]][1]; setTime(i, 2, ns + 1);
             const r = [bar.includes('data-a="tn"'), /sent|भेजा/.test(bar), Math.round(SRC.au.at[own[2]][1] * 10) / 10 === Math.round((ns + 1) * 10) / 10, !!myStarts()[own[2]]];
@@ -863,9 +863,9 @@ async def main():
         check('timing: a time already in the library shows − / + and is carried along like one set here', pubown == [True, True, True, True], pubown)
         # the light follows a start placed again by the order rule, as with Audio timing off, and then the next heard one
         mv = await ev("""(async () => { S.timing.on = true; applyTiming(); await openWork('manas', true); await loadSources(); show('home');
-            const keep = JSON.stringify(S.timing.fix[tkey()] || {}); delete S.timing.fix[tkey()]; buildAudio(); const a = AUT[0]; let k = a.findIndex((x, q) => q > 5 && [0, 1, 2].every(d => !toCheck(a[q + d][0]) && !ownAt(IT[a[q + d][0]].id)) && a[q + 2][1] - a[q][1] > 8);   // three heard verses, none set by ear (the owner's sent times would be kept, not placed again) if (k < 0) return 'no run';
+            const keep = JSON.stringify(S.timing.fix[tkey()] || {}); delete S.timing.fix[tkey()]; buildAudio(); const a = AUT[0]; let k = a.findIndex((x, q) => q > 5 && [0, 1, 2].every(d => !toHear(a[q + d][0]) && !ownAt(IT[a[q + d][0]].id)) && a[q + 2][1] - a[q][1] > 8);   // three heard verses, none confirmed (the owner's sent times would be kept, not placed again) if (k < 0) return 'no run';
             const x = a[k][0], y = a[k + 1][0], z = a[k + 2][0], ys = a[k + 1][1], zs = a[k + 2][1]; setTime(x, 1, ys + 1);   // x starts after y's heard start: y is placed again
-            const moved = toCheck(y) && SRC.au.at[IT[y].id][1] > ys; PL.on = true; PL.t = 0; PL.end = null; ytOK = true; PL.seekT = null; PL.cur = x; ytInfo.t = SRC.au.at[IT[y].id][1] + 0.3; tick(); const lit = PL.cur;
+            const moved = toHear(y) && SRC.au.at[IT[y].id][1] > ys; PL.on = true; PL.t = 0; PL.end = null; ytOK = true; PL.seekT = null; PL.cur = x; ytInfo.t = SRC.au.at[IT[y].id][1] + 0.3; tick(); const lit = PL.cur;
             ytInfo.t = zs + 0.3; tick(); const lit2 = PL.cur; PL.on = false; ytOK = false; S.timing.fix[tkey()] = JSON.parse(keep); S.timing.on = false; save(); applyTiming(); await loadSources(); return [moved, lit === y, lit2 === z]; })()""")
         check('timing: the light moves to a start that was placed again, as with Audio timing off, and follows the next heard one', mv == [True, True, True], mv)
         # the library's workflow (tools/audio/apply_confirmed_times.py): a second send that gives a moved verse its own start back is applied
@@ -881,7 +881,7 @@ async def main():
         after = json.load(open(os.path.join(tmp, 'library', wp, 'audio', 'pramod-medhi.json')))['at']; shutil.rmtree(tmp)
         check('timing: a second send that lets a moved verse go back to its own start is applied by the workflow', r0.returncode == 0 and out[0][0] == 0 and out[1][0] == 0 and after['aarti.pad3'] == raw['aarti.pad3'] and 60 < raw['aarti.pad3'][1] < 100, (r0.stderr[-200:], out, raw.get('aarti.pad3'), after.get('aarti.pad3')))
         # the Japji Sahib offers the Granth's recordings of Ang 1–8 (docs/PLAYBOOK.md §8, "A bani taken from the Granth"), the
-        # Granth's default, Sehaj Path Kirtan, its default too; every time is the Granth's (the owner's starts by ear included), and
+        # Granth's default, Sehaj Path Kirtan, its default too; every time is the Granth's (the owner's confirmed starts included), and
         # a start sent from the Japji's page goes to the Granth's recording and comes back to the Japji
         GP, JP = 'sikhism/gurbani/guru-granth-sahib', 'sikhism/gurbani/guru-nanak-dev/japji-sahib'
         jw = json.load(open(os.path.join(ROOT, 'library', JP, 'work.json'))); jids = [x['id'] for x in jw['items']]
@@ -892,7 +892,7 @@ async def main():
             G_, J_ = json.load(open(ga)), json.load(open(os.path.join(ROOT, 'library', JP, 'audio', s + '.json'))) if os.path.exists(os.path.join(ROOT, 'library', JP, 'audio', s + '.json')) else None
             if not any(i in G_['at'] for i in jids): continue
             at = lambda A, i: (A['tracks'][A['at'][i][0]]['yt'], A['at'][i][1:]) if i in A['at'] else None
-            same[s] = bool(J_) and all(at(G_, i) == at(J_, i) for i in jids) and set(G_.get('own', [])) & set(jids) <= set(J_.get('own', []))
+            same[s] = bool(J_) and all(at(G_, i) == at(J_, i) for i in jids) and set(G_.get('confirmed', [])) & set(jids) <= set(J_.get('confirmed', []))
         dflt = await ev("""(async () => { delete S.src['japji-sahib']; await openWork('japji-sahib', true); await loadSources(); return [(W.sources.au || []).map(s => s.id), SRC.au && SRC.au.meta.id]; })()""")
         check('Japji Sahib: the Granth\'s recordings of Ang 1–8 with the Granth\'s times, Sehaj Path Kirtan its default', same and all(same.values()) and dflt[0][0] == 'sehaj-path-kirtan' and dflt[1] == 'sehaj-path-kirtan', (same, dflt))
         tmp = tempfile.mkdtemp(); ga = os.path.join(ROOT, 'library', GP, 'audio', 'sehaj-path-kirtan.json')
@@ -1090,7 +1090,7 @@ async def main():
             r.push(JSON.stringify([0.1, 0.5, 0.8].map(f => lineAt(v1, s + f * d))) === '[0,1,1]');   // the page follows the line times, forward only
             stopAudio(); ytOK = false; delete SRC.au.lines; buildAudio(); return r; })()""")
         check('playing a verse timed line by line: lit as a whole like any verse, no line marked; the page follows its line times forward only', ln == [True] * 4, ln)
-        # line starts by ear (docs/PLAYBOOK.md §8): in timing mode a verse of more than 5 lines has ⏱ / ⏹ on each line, a shorter
+        # confirmed line starts (docs/PLAYBOOK.md §8): in timing mode a verse of more than 5 lines has ⏱ / ⏹ on each line, a shorter
         # one none; ⏱ tapped while it plays sets that line (the page follows it, the button filled), ⏹ ends it and starts the
         # next line, ↶ takes the last back, and the send carries the verse's lines
         await ev("""(async () => { await openWork('sukhmani-sahib', true); await loadSources(); show('home'); S.timing.on = true; delete S.timing.lines[tkey()]; delete S.timing.lundo[tkey()]; delete S.timing.lsent[tkey()]; save(); applyTiming(); buildAudio();
@@ -1111,7 +1111,7 @@ async def main():
             const doc = JSON.parse(body.slice(body.indexOf('{'), body.lastIndexOf('}') + 1)), yt = SRC.au.tracks[PL.t].yt;
             r.push(JSON.stringify(doc.lines[yt][id].map(o => [o[0], o[2]])), !Object.keys(pendingLines()).length);
             delete S.timing.lines[tkey()]; delete S.timing.lundo[tkey()]; delete S.timing.lsent[tkey()]; S.timing.on = false; save(); stopAudio(); ytOK = false; buildAudio(); return r; })()""")
-        check('line starts by ear: ⏱ / ⏹ on each line of a verse of more than 5 lines only; ⏱ sets the line, ⏹ ends it and starts the next, ↶ takes the last back, the send carries them',
+        check('confirmed line starts: ⏱ / ⏹ on each line of a verse of more than 5 lines only; ⏱ sets the line, ⏹ ends it and starts the next, ↶ takes the last back, the send carries them',
               lt1 == [True] * 5 and lt2 == ['[[3,true],[4,false]]', True] and lt3 == ['[[3,null]]', '[[3,null]]', True], (lt1, lt2, lt3))
         # offline reading: a work opened once is readable with no network at all; a work never opened says so
         srv2 = serve(); url2 = f'http://127.0.0.1:{srv2.server_address[1]}/'
@@ -1150,29 +1150,29 @@ async def main():
             v().querySelector('[data-a=tnone]').click(); r.push(SRC.au.at[IT[i].id][2] == null, !v().querySelector('[data-a=tnone]'), !!v().querySelector('.vundo'), !!v().querySelector('.vplay'));
             itemMenu(i); await new Promise(r => setTimeout(r, 200)); r.push(!document.querySelector('#sheetBody .tbox')); closeSheet(); S.timing.step = 0.5; """ + T1 + """ syncStep(); r.push(document.querySelector('#pStep').hidden); return r; })()""")
         check('timing: the ±step chip in the player bar (saffron, timing mode only) cycles; Until next removes the end; ↶ is the fourth corner; ⋮ holds nothing about timing', tc == [True, '±0.5 s', True, 1, '±1 s', True, True, True, True, True, True], tc)
-        # Next ▸ (saffron, player bar, timing mode only): a finger's tap goes to the next verse still to check after the one
-        # playing and plays it, round to the first; the count drops when one is set by ear; hidden when none is left
-        await ev("(async () => { " + T0 + """ window.__keep = keep; const a = AUT[0], ids = [a[20][0], a[40][0], a[5][0]]; SRC.au.checkSet = new Set(ids.map(i => IT[i].id)); window.__nx = ids; window.__got = []; openReader('k', a[10][0]); await new Promise(r => setTimeout(r, 400)); PL.on = true; PL.cur = a[10][0]; $('#player').hidden = false; syncStep();
+        # Next ▸ (saffron, player bar, timing mode only): a finger's tap goes to the next verse still to hear after the one
+        # playing and plays it, round to the first; the count drops when one is confirmed; hidden when none is left
+        await ev("(async () => { " + T0 + """ window.__keep = keep; const a = AUT[0], ids = [a[20][0], a[40][0], a[5][0]]; SRC.au.toHearSet = new Set(ids.map(i => IT[i].id)); window.__nx = ids; window.__got = []; openReader('k', a[10][0]); await new Promise(r => setTimeout(r, 400)); PL.on = true; PL.cur = a[10][0]; $('#player').hidden = false; syncStep();
             // on a runner with YouTube, the real player moves the lit verse between taps: each tap starts from the verse the last
             // one reached (pinned as the tap begins, capture phase) and records where it went (right after the app's handler)
-            window.__at = a[10][0]; window.__h = [['#pCheck', () => { PL.cur = window.__at; }, true], ['#pCheck', () => { window.__got.push(PL.cur); window.__at = PL.cur; }, false],
+            window.__at = a[10][0]; window.__h = [['#pToHear', () => { PL.cur = window.__at; }, true], ['#pToHear', () => { window.__got.push(PL.cur); window.__at = PL.cur; }, false],
               ['#pNext', () => { PL.t = SRC.au.at[IT[window.__nx[2]].id][0]; PL.cur = window.__nx[2]; window.__t0 = SRC.au.at[IT[PL.cur].id][1]; }, true], ['#pNext', () => { window.__t1 = ytInfo.t; }, false]];
             window.__h.forEach(([s, f, c]) => $(s).addEventListener('click', f, c)); })()""")
-        nx = [await ev("[!$('#pCheck').hidden, $('#pCheck').textContent === T('अगला ▸ ', 'Next ▸ ') + DEV(3), getComputedStyle($('#pCheck')).backgroundColor === getComputedStyle($('#pStep')).color]")]
-        for _ in range(3): await pg.click('#pCheck'); await pg.wait_for_timeout(250)
+        nx = [await ev("[!$('#pToHear').hidden, $('#pToHear').textContent === T('अगला ▸ ', 'Next ▸ ') + DEV(3), getComputedStyle($('#pToHear')).backgroundColor === getComputedStyle($('#pStep')).color]")]
+        for _ in range(3): await pg.click('#pToHear'); await pg.wait_for_timeout(250)
         nx.append(await ev("window.__got.map(i => window.__nx.indexOf(i))"))
-        nx.append(await ev("(() => { const i = window.__nx[0]; setTime(i, 1, SRC.au.at[IT[i].id][1]); refreshMarks({}, i); return $('#pCheck').textContent === T('अगला ▸ ', 'Next ▸ ') + DEV(2); })()"))
-        # ✓ Correct under a verse the library lists to check keeps its start as it is, as one set by ear: it leaves the list
-        nx.append(await ev("(() => { const i = window.__nx[1], id = IT[i].id, t = SRC.au.at[id][1]; if (!document.getElementById('v' + i)) renderAround(i); rerenderItem(i); const b = document.querySelector('#v' + i + ' .vundo [data-a=tok]'); if (!b) return 'no ✓ Correct in the corner'; b.click(); return [myStarts()[id] && myStarts()[id][1] === Math.round(t * 10) / 10, $('#pCheck').textContent === T('अगला ▸ ', 'Next ▸ ') + DEV(1)]; })()"))
-        lay = await ev("(() => { const r = s => document.querySelector(s).getBoundingClientRect(), v = r('.ytw'), c = r('#pCheck'), t = r('#pStep'), x = r('#pClose'); return [c.left >= v.right, t.left >= v.right, x.bottom <= Math.min(c.top, t.top) + 1, Math.abs(c.top - t.top) < 2]; })()")
+        nx.append(await ev("(() => { const i = window.__nx[0]; setTime(i, 1, SRC.au.at[IT[i].id][1]); refreshMarks({}, i); return $('#pToHear').textContent === T('अगला ▸ ', 'Next ▸ ') + DEV(2); })()"))
+        # ✓ Confirm under a verse the library lists to check keeps its start as it is, as one confirmed: it leaves the list
+        nx.append(await ev("(() => { const i = window.__nx[1], id = IT[i].id, t = SRC.au.at[id][1]; if (!document.getElementById('v' + i)) renderAround(i); rerenderItem(i); const b = document.querySelector('#v' + i + ' .vundo [data-a=tok]'); if (!b) return 'no ✓ Confirm in the corner'; b.click(); return [myStarts()[id] && myStarts()[id][1] === Math.round(t * 10) / 10, $('#pToHear').textContent === T('अगला ▸ ', 'Next ▸ ') + DEV(1)]; })()"))
+        lay = await ev("(() => { const r = s => document.querySelector(s).getBoundingClientRect(), v = r('.ytw'), c = r('#pToHear'), t = r('#pStep'), x = r('#pClose'); return [c.left >= v.right, t.left >= v.right, x.bottom <= Math.min(c.top, t.top) + 1, Math.abs(c.top - t.top) < 2]; })()")
         check('timing: in the player bar ✕ sits on its own line above Next ▸ and ±step, which stay clear of the video', lay == [True, True, True, True], lay)
         RT = "(() => { const r = s => document.querySelector(s).getBoundingClientRect(), t = r('#pRate'), x = r('#pClose'), p = r('#pPlay'); return [t.right <= innerWidth, t.top < p.top ? 'top' : 'controls', Math.abs((t.top + t.bottom) / 2 - (x.top + x.bottom) / 2) < 4]; })()"
         rw = [await ev(RT)]; await pg.set_viewport_size({'width': 360, 'height': 844}); await pg.wait_for_timeout(300); rw.append(await ev(RT)); await pg.set_viewport_size({'width': 390, 'height': 844}); await pg.wait_for_timeout(300)
         check('player bar: 1× stays after ⏭ on a 390-px phone, and moves up beside ✕ on a 360-px one, never cut off', rw == [[True, 'controls', False], [True, 'top', True]], rw)
         await pg.click('#pNext'); await pg.wait_for_timeout(300); nx.append(await ev("window.__t1 > window.__t0"))   # ⏭ still goes on to the next verse
         nx.append(await ev("(() => { const ids = [...document.querySelectorAll('[id]')].map(e => e.id); return ids.length === new Set(ids).size; })()"))   # an id used twice took ⏭'s tap away once
-        nx.append(await ev("(async () => { window.__h.forEach(([s, f, c]) => $(s).removeEventListener('click', f, c)); stopAudio(); ytOK = false; $('#player').hidden = true; const keep = window.__keep; " + T1 + " syncStep(); return $('#pCheck').hidden; })()"))
-        check('timing: Next ▸ in the player bar (saffron) goes to the next verse to check and plays it, round to the first; the count drops when one is set or ✓ Correct; hidden when timing is off; no id is used twice; ⏭ still works', nx == [[True, True, True], [0, 1, 2], True, [True, True], True, True, True], nx)
+        nx.append(await ev("(async () => { window.__h.forEach(([s, f, c]) => $(s).removeEventListener('click', f, c)); stopAudio(); ytOK = false; $('#player').hidden = true; const keep = window.__keep; " + T1 + " syncStep(); return $('#pToHear').hidden; })()"))
+        check('timing: Next ▸ in the player bar (saffron) goes to the next verse to check and plays it, round to the first; the count drops when one is set or ✓ Confirm; hidden when timing is off; no id is used twice; ⏭ still works', nx == [[True, True, True], [0, 1, 2], True, [True, True], True, True, True], nx)
         # while Audio timing is on, ☰ shows its switch and Clear adjustments at the top level
         tm2 = await ev("""(async () => { """ + T0 + """ const i = AUT[0][10][0]; openReader('k', i); await new Promise(r => setTimeout(r, 400)); setTime(i, 1, AUT[0][10][1]);
             document.querySelector('#rMore').click(); await new Promise(r => setTimeout(r, 300)); const r = [!!document.querySelector('#mtm'), !!document.querySelector('#sheetBody [data-m=tclear]')];
@@ -1428,7 +1428,7 @@ async def main():
             const pa = await look(true, false), en = await look(false, true); S.settings.layers = JSON.parse(L0); save(); show('home');
             return {pa, en}; })()""")
         check('Gurbani headings: with ਪੰ the part, section and verse type are in Gurmukhi (ਗਾਥਾ · ਮਹਲਾ 5 ਗਾਥਾ · ॥ ਪਦ ॥); with En in English', ph['pa'] == ['ਗਾਥਾ', 'ਮਹਲਾ 5 ਗਾਥਾ', '॥ ਪਦ ॥'] and ph['en'][0] == 'Gatha' and ph['en'][-1] == '॥ Stanza ॥', ph)
-        # a timing flag (set with ⚑; ⋮ has nothing about timing): only that verse joins the to-check list (seen in timing mode); the
+        # a timing flag (set with ⚑; ⋮ has nothing about timing): only that verse joins the to-hear list (seen in timing mode); the
         # blue dot on ▶ shows it is marked; it leaves the list once its start is set
         fg = await ev("""(async () => { const k0 = JSON.stringify(S.timing.flags); await openWork('manas', true); await loadSources(); show('home');
             const i = IT.findIndex(x => x.id === 'bal.1.cau2'); openReader('k', i); await new Promise(r => setTimeout(r, 500));
@@ -1442,7 +1442,7 @@ async def main():
             return [menu.slice(0, 3).join() === 'play,note,copy' && !menu.includes('flag') && !menu.includes('edit'), added.length === 1 && added[0] === i, off, gone]; })()""")
         check('timing flag: not in ⋮; a flag puts only that verse on the check list; the blue dot on ▶ shows it; it leaves once set', all(fg), fg)
         # "Review timing" (Audio timing settings): off, no flag; on, while playing, a blue ⚑ bottom left of the verse recited and
-        # its neighbours, outside timing mode; a tap fills it, marks the verse (on the settings' to-check list too, and ▶ needs no dot); timing mode hides it
+        # its neighbours, outside timing mode; a tap fills it, marks the verse (on the settings' to-hear list too, and ▶ needs no dot); timing mode hides it
         vf = await ev("""(async () => { const k0 = JSON.stringify(S.timing.flags), f0 = S.timing.flagsOn; await openWork('manas', true); await loadSources(); show('home');
             const i = IT.findIndex(x => x.id === 'bal.1.cau2'); S.timing.flagsOn = false; openReader('k', i); await new Promise(r => setTimeout(r, 400)); const none = !document.querySelector('#v' + i + ' .vflag');
             S.timing.flagsOn = true; refreshReader(); await new Promise(r => setTimeout(r, 400)); const d = j => getComputedStyle(document.querySelector('#v' + j + ' .vflag')).display, idle = d(i) === 'none';
@@ -1474,8 +1474,8 @@ async def main():
             return [rows === PLAN[o].n, Math.abs(sum - tr) < 60, Math.abs(two * 2 - one) < 1, !!nx && nx.textContent.startsWith('▶')]; })()""")
         check('a plan day\'s ▶ shows how long it plays, at the speed set; so does the next day at a day\'s end', all(du), du)
         # the timing panel can draw while a recording's lists are still being made: it must not throw
-        tc = await ev("""(async () => { await openWork('manas', true); await loadSources(); const A = SRC.au, on = S.timing.on, c = A.checkSet; S.timing.on = true; A.checkSet = undefined;
-            let ok = true; try { timingHTML(); } catch (e) { ok = String(e); } A.checkSet = c; S.timing.on = on; return ok; })()""")
+        tc = await ev("""(async () => { await openWork('manas', true); await loadSources(); const A = SRC.au, on = S.timing.on, c = A.toHearSet; S.timing.on = true; A.toHearSet = undefined;
+            let ok = true; try { timingHTML(); } catch (e) { ok = String(e); } A.toHearSet = c; S.timing.on = on; return ok; })()""")
         check('the audio-timing panel draws before the recording\'s lists are ready', tc is True, tc)
         pf = await ev("(async () => { const P = PLANS[0]; const [a, b] = dayRange(P.id, 2); openReader(P.id, a + 3); await new Promise(r => setTimeout(r, 300)); itemMenu(a + 3); await new Promise(r => setTimeout(r, 200)); document.querySelector('#sheetBody [data-x=play]').click(); const r = [PL.end === b, PL.endMsg]; stopAudio(); return r; })()")
         check('Play from here ends with the open vishram, with its message', pf[0] and 'finished' in pf[1], pf)

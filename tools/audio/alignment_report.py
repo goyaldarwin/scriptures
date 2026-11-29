@@ -1,5 +1,5 @@
-"""Write a recording's alignment.md from its files: how its MMS starts were made, how many it takes, what is listed to check,
-and how good they are on the owner's starts set by ear (tools/audio/alignment_score.py, where he has set some).
+"""Write a recording's alignment.md from its files: how its MMS starts were made, how many it takes, what is listed to hear,
+and how good they are on the owner's confirmed starts (tools/audio/alignment_score.py, where he has set some).
 
     python3 tools/audio/alignment_report.py tools/works/<work>/audio/<source> [--print]
 
@@ -30,12 +30,12 @@ def by_line(src, S, REC, W, C, show):
            f'`alignment_merge.py` writes `alignment.json` (each verse\'s first singing), `alignment-lines.json` (the singings the search scores 0.35 or '
            'more, and the in-order alignment\'s first singings of lines it left out, where the lines around place them: '
            '`alignment_mms_repeat_search.merge`; a singing that swallowed the lines before it shared by length among them and its line: '
-           '`alignment_mms_repeat_search.split_swallowed`) and `to-hear.json`. Each start is MMS\'s less the lean, 0.6 s until the owner has set starts by ear here.', '',
+           '`alignment_mms_repeat_search.split_swallowed`) and `to-hear.json`. Each start is MMS\'s less the lean, 0.6 s until the owner has confirmed starts here.', '',
            f'**Figures:** {figs}.', '',
-           '**How good:** not scored yet: the owner has not set starts by ear on these recordings, and his marks are per verse; '
+           '**How good:** not scored yet: the owner has not confirmed starts on these recordings, and his marks are per verse; '
            'starts heard in 5-s windows (`tools/audio/repair_clip_check.py`) are the check until then (`repair.md`, where any are recorded).', '',
            f'**To check** (`to-hear.json`, verses the owner has not set): {len(C["ids"])}; the source is published for review '
-           '(`source.json` "review"), so every verse not set by ear is on his to-check list.']
+           '(`source.json` "review"), so every verse not confirmed is on his to-hear list.']
     text = '\n'.join(out) + '\n'
     if show: print(text)
     else: open(os.path.join(src, 'alignment.md'), 'w', encoding='utf-8').write(text)
@@ -73,12 +73,12 @@ def main(src, show=False):
            '`alignment_windows.py` cut from the transcript\'s rough starts (`alignment/windows.json`); one run per recording in the public '
            f'`alignment` workflow (`alignment_mms.py`, raw results in `alignment/<video id>.json`); `alignment_merge.py --lean {lean:g}` writes '
            f'`alignment.json` and `to-hear.json`. Each start is MMS\'s minus {lean:g} s'
-           + (', the default lean for a recording the owner has not timed by ear (20 or so of his starts measure it).' if abs(lean - 0.6) < 0.011 else '.')
+           + (', the default lean for a recording the owner has not confirmed (20 or so of his starts measure it).' if abs(lean - 0.6) < 0.011 else '.')
            + f' {n_al} of the {n_all} verses MMS was given take its start; '
            + (f'{len(low)} it scored below 0.5 and are left to the transcript' + ''.join(
                  f'{"; " if k else ": "}{t} {", ".join(x)}' for k, (t, x) in enumerate([(t, x) for t, x in (
-                 ('listed to check', [i for i in low if i in C['ids']]), ('set by hand', [i for i in low if i in fx and i not in C['ids']]),
-                 ('set by the owner by ear', [i for i in low if i in owned and i not in fx and i not in C['ids']]),
+                 ('listed to hear', [i for i in low if i in C['ids']]), ('set by hand', [i for i in low if i in fx and i not in C['ids']]),
+                 ('confirmed by the owner', [i for i in low if i in owned and i not in fx and i not in C['ids']]),
                  ('not sung', [i for i in low if i not in C['ids'] and i not in fx and i not in owned])) if x])) + '.' if low else 'none scored below 0.5.'),
            '']
     if fx: out += [f'**By hand:** {len(fx)} start{"s" if len(fx) > 1 else ""} set by hand win over these (`repair.json`, each with the 5-s '
@@ -86,13 +86,13 @@ def main(src, show=False):
     r = subprocess.run([sys.executable, os.path.join(HERE, 'alignment_score.py'), src], capture_output=True, text=True) if own else None
     scored = int(re.search(r'(\d+) owner starts scored', r.stdout).group(1)) if r and re.search(r'(\d+) owner starts scored', r.stdout) else 0
     if own and scored < 20:
-        out += [f'**How good:** not scored yet: of the owner\'s {own} starts set by ear here, {scored} are timed by both MMS and the '
+        out += [f'**How good:** not scored yet: of the owner\'s {own} starts confirmed here, {scored} are timed by both MMS and the '
                 'transcript, fewer than the 20 or so a score needs (`tools/audio/alignment_score.py`).', '']
     elif own:
         lines = r.stdout.strip().split('\n'); verdict = lines[-1].strip() if lines and lines[-1].strip() in ('switch', 'keep') else ''
-        out += [f'**How good:** scored on the owner\'s {own} starts set by ear (`confirmed.json`; `tools/audio/alignment_score.py`):', ''] + [l for l in lines if l.strip() not in ('switch', 'keep')] + \
+        out += [f'**How good:** scored on the owner\'s {own} starts confirmed (`confirmed.json`; `tools/audio/alignment_score.py`):', ''] + [l for l in lines if l.strip() not in ('switch', 'keep')] + \
                ([''] + ['MMS is better on both counts.' if verdict == 'switch' else 'MMS is not better on both counts here; his starts win over both wherever he has set them.'] if verdict else []) + ['']
-    else: out += ['**How good:** not scored yet: the owner has not set starts by ear on this recording. His first 20 or so will measure '
+    else: out += ['**How good:** not scored yet: the owner has not confirmed starts on this recording. His first 20 or so will measure '
                   'its lean and score MMS against the transcript (`tools/audio/alignment_score.py`).', '']
     out += [f'**To check** (`to-hear.json`, the checks of METHOD.md step 4, verses the owner has not set): {len(C["ids"])}.',
             'The owner\'s starts (`confirmed.json`) and hand fixes (`repair.json`) win over these.']

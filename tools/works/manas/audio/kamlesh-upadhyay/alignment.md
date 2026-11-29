@@ -3,11 +3,11 @@
 **What:** for every verse of Pt. Kamlesh Upadhyay's Mānas, the start found by torchaudio's `MMS_FA` aligner run on the known
 text (romanised), with a wildcard between every two lines for sung material that is not in the text. The run, its code and
 its raw results are in `scriptures-data`, `experiments/align/` (README there). Each start here is MMS's minus 0.64 s, its
-median lean against the owner's starts set by ear. Starts MMS scored below 0.5 (mean token score) are left out: on the
+median lean against the owner's confirmed starts. Starts MMS scored below 0.5 (mean token score) are left out: on the
 owner's starts every one of them was more than 3 s off. Those verses take the transcript's start and are listed in
 `to-hear.json`.
 
-**How good:** scored on the owner's 637 starts set by ear (`confirmed.json`), each start compared with his:
+**How good:** scored on the owner's 637 starts confirmed (`confirmed.json`), each start compared with his:
 
 | Starts | within 1 s | 1–3 s | more than 3 s | median miss | mean miss |
 |---|---|---|---|---|---|

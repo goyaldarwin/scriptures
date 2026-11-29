@@ -14,7 +14,7 @@ Bhagavān Śrī Satya Sāī Bābā, in Sanskrit (`sa`): a nāmāvalī of the Sat
   the reciter is not named), the whole video: the 108 names in this order, 0:02–6:43, no closing words (they stay untimed).
   The starts come from the transcript (`transcripts/`: Whisper small re-run over the whole recording in 4–9 s pieces with
   `tools/audio/transcription_whisper_onnx.py`, as the first transcript heard only six lines; `"align": "anchors"`), with name 1's
-  start checked by hand (`repair.md`), to be set by ear.
+  start checked by hand (`repair.md`), to be confirmed.
 
 Verse types: नाम (`nama`) and the closing words (`iti`). The folder's format: `tools/works/README.md`.
 

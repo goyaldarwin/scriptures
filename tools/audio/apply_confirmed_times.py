@@ -1,4 +1,4 @@
-"""Apply audio starts the owner set by ear in the app (☰ › More settings › Audio timing › Send to the library).
+"""Apply audio starts the owner confirmed in the app (☰ › More settings › Audio timing › Send to the library).
 
 Usage:  python3 tools/audio/apply_confirmed_times.py <file with the GitHub issue body>
 The body carries one JSON block: {"path": "<library path of the work>", "source": "<audio source id>",
@@ -43,7 +43,7 @@ for vid, items in starts.items():
         if not ok: fail('bad time for %s: %r (seconds, or [start, end])' % (iid, sec))
         own.setdefault(vid, {})[iid] = [round(float(x), 2) for x in sec] if isinstance(sec, list) else round(float(sec), 2); n += 1; print('time', vid, iid, sec)
 if own or os.path.exists(OP): json.dump(own, open(OP, 'w'), ensure_ascii=False, indent=1, sort_keys=True); open(OP, 'a').write('\n')   # a send of lines alone makes no confirmed.json
-# "lines": {video: {verse: [[line, start, end or null], …]}}: every line the owner set by ear in that verse on that video
+# "lines": {video: {verse: [[line, start, end or null], …]}}: every line the owner confirmed in that verse on that video
 # (a verse of more than 5 lines); a verse's list replaces what confirmed-alignment-lines.json had for it there, [] removes it
 lines = doc.get('lines') or {}
 nv = {x['id']: len(x['v']) for x in work['items']}
@@ -70,7 +70,7 @@ if lines:
 if not n and not nl and not doc.get('publish'): fail('nothing to apply: no starts and no lines')
 if doc.get('publish'):
     sp = os.path.join(src, 'source.json'); meta = json.load(open(sp))
-    meta['checked'] = True   # the owner has heard it through: what is left unmarked is right as it is (no "check" list)
+    meta['checked'] = True   # the owner has heard it through: what is left unmarked is right as it is (no to-hear list)
     meta.pop('draft', None); meta.pop('review', None)
     open(sp, 'w').write(json.dumps(meta, ensure_ascii=False) + '\n'); print('published', sid)
 print('%d starts applied' % n + (', lines of %d verses' % nl if nl else ''))
@@ -97,7 +97,7 @@ new = json.load(open(out)); after = new['at']
 sent = {iid for items in starts.values() for iid in items}
 # neighbours placed again around the owner's times (make_timings.py "moved"), now or before this send: a verse that an
 # earlier send had moved goes back to its own start when the new times leave room for it, and that is not a stray change
-refit = set(new.get('moved', [])) | set(old.get('moved', []))
+refit = set(new.get('ordered', [])) | set(old.get('ordered', []))
 moved = sorted(k for k in set(before) | set(after) if k not in sent and k not in refit and before.get(k) != after.get(k))
 if moved: fail('other verses would change too (%d, e.g. %s); nothing was applied' % (len(moved), moved[:5]))
 print('only the %d verses sent changed%s' % (len(sent), ', and %d neighbours placed around them' % len(refit) if refit else ''))

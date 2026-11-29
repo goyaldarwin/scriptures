@@ -10,7 +10,7 @@ The track: 29:50–35:09 (1790–2109 s; the previous track fades out at 1790 s,
 | chalisa.cau23 | 1968.6 | windows from 1965 to 1968 s hear the line before's end ("…भव तरनी") and then "चित लगाए", the one from 1969 s begins "तुमे जो…": the line starts at about 1968.6 s (the hand start 1967.8 was a transcript segment's); MMS 1969.06 agrees |
 | chalisa.cau33 | 2049.4 | windows from 2041 to 2044 s hear the line before's end and then no words, those from 2045 to 2049 s begin "जो सुमिरत जैसी मनभावा", the one from 2050 s "जैसी मनबावा": the line starts at about 2049.4 s (the transcript's start, 2043.0, was early); MMS 2049.07 agrees (score 0.481) |
 
-Chaupāīs 5–8 are not in the transcript (no segment from 1827.72 to 1857.72 s): placed by length between chaupāīs 4 and 9 and listed to check (the tune puts them at 1833.3, 1839.4, 1845.4, 1851.4 s).
+Chaupāīs 5–8 are not in the transcript (no segment from 1827.72 to 1857.72 s): placed by length between chaupāīs 4 and 9 and listed to hear (the tune puts them at 1833.3, 1839.4, 1845.4, 1851.4 s).
 
 Not sung: the opening dohā (windows from 1791 to 1797 s hear no words; those from 1799 s begin "जय संतोषी माँ जग जननी", chaupāī 1), so the recording starts at chaupāī 1 (`recordings.json` "from") and the dohā has no time; and the closing dohā (the track fades out right after chaupāī 40; it stays untimed).
 

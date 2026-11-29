@@ -1,7 +1,7 @@
 """A verse's number as it is cited: one rule per work, the one source of every number the app shows or finds.
 
 Every number a reader sees for a verse comes from here: the player ("Verse 106.3", "Mantra 2.1.1"), Resume, the
-footer's ranges, a verse's place (bookmarks, notes, search results, the verse menu, the to-check list), the number search ("2.1.1", "106.3", "दोहा ४५") and the number at the end of our
+footer's ranges, a verse's place (bookmarks, notes, search results, the verse menu, the to-hear list), the number search ("2.1.1", "106.3", "दोहा ४५") and the number at the end of our
 meanings where the verse prints none (the Śrī Rudram). The exporter (tools/works/export.py) writes it into every item as
 `c`; the app reads `c` and never builds a number of its own; tools/site/library.py checks it (`check`).
 

@@ -4,7 +4,7 @@ The āratī of Ekādaśī Mātā, the eleventh-day vow of Viṣṇu as a goddess
 
 - **Text** (`text.txt`): Drik Panchang, "Ekadashi Aarti", the only witness; the āratī is not in ५१ चालीसा संग्रह आरतियों सहित. Every choice: `reconciliation.md`.
 - **Meanings:** Ours (`meanings/hi/scriptures.json`, `meanings/en/scriptures.json`).
-- **Recordings:** `audio/spiritual-activity/`: Spiritual Activity (YouTube `b3xCDF85gek`, "जया एकादशी स्पेशल आरती | Om Jai Ekadashi Mata | ॐ जय एकादशी माता |  Ekadashi Aarti Hindi Lyrics🙏"), its track 0:00–10:02 of the video (after 10:02: music). Starts from MMS (`alignment.md`); the verses the checks flag are on the to-check list. The starts MMS could not place were read by hand on 5-s windows (`repair.md`).
+- **Recordings:** `audio/spiritual-activity/`: Spiritual Activity (YouTube `b3xCDF85gek`, "जया एकादशी स्पेशल आरती | Om Jai Ekadashi Mata | ॐ जय एकादशी माता |  Ekadashi Aarti Hindi Lyrics🙏"), its track 0:00–10:02 of the video (after 10:02: music). Starts from MMS (`alignment.md`); the verses the checks flag are on the to-hear list. The starts MMS could not place were read by hand on 5-s windows (`repair.md`).
 
 Its last stanza names its poet, Gurditta (जन गुरदिता).
 

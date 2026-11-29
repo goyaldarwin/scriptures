@@ -3,12 +3,12 @@ app and make_timings.py can be checked against each other (tools/site/ux_test.py
 
 keep_order(a, own, heard, lengths, dur) takes one recording's rows [item index, start, end-or-None] in text order and
 returns the re-placed rows (in text order) and the indices of the verses that were moved:
-- a verse set by ear (own) is used exactly as given;
-- a set end later than the next set start (the nearest verse after it that was set by ear) is cut back to it;
-- a verse not set by ear cannot start before the one before it has started, or before that verse's set end, or at or after
+- a verse confirmed (own) is used exactly as given;
+- a set end later than the next set start (the nearest verse after it that was confirmed) is cut back to it;
+- a verse not confirmed cannot start before the one before it has started, or before that verse's set end, or at or after
   the next set start: such a verse is placed again, by its text length, between the nearest good times on either side
   (when there is no room at all between them, at the next good start);
-- starts only guessed by text length (never heard) next to a verse set by ear are guessed again between that verse's time
+- starts only guessed by text length (never heard) next to a verse confirmed are guessed again between that verse's time
   (its end if set, else its start plus its length) and the next good start (or 98% of the recording), so they move with it.
 Times are rounded to 0.1 s the way the app does (half up), so both give the same figures.
 """

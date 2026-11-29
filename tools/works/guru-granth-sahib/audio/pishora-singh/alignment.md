@@ -1,20 +1,8 @@
 # Verse starts from Meta's MMS forced aligner (`alignment.json`)
 
-**What:** for every verse of Bhai Pishora Singh Ji's Sahaj Paath of the Sri Guru Granth Sahib (66 recordings of about an
-hour, `recordings.json`), the start and end found by torchaudio's `MMS_FA` aligner run on the known text (its
-transliteration in plain letters), with a wildcard between every two lines and at both ends for anything not in the text
-(`tools/audio/METHOD.md`, steps 2–4), in the windows `alignment_windows.py` cut from the transcript's rough starts
-(`alignment/windows.json`); one run per recording in the public `alignment` workflow (`alignment_mms.py`, raw results in
-`alignment/<video id>.json`); `alignment_merge.py --lean 0.55` writes `alignment.json` and `to-hear.json`. The rough starts come from
-matching each recording's transcript line by line (`"align": "anchors"`), between the verse in progress where its first Ang
-begins (`from`) and the last verse beginning on its last Ang (`to`). The lean, 0.55 s, is the Japji Sahib recording's (the
-same script, read aloud); it is not yet scored on the owner's starts set by ear for this recording. 5,926 of the 6,017 verses
-take MMS's start; those MMS scored below 0.5 keep the transcript's and are listed to check.
+**What:** for every verse of Bhai Pishora Singh Ji (Sahaj Paath)'s recording of Sri Guru Granth Sahib (YouTube `ZOTdwmJeLJk`, `89uPwA65FSk`, `ZZwET3CZa78`, `2gnglV4qFSY`, `7tX6OOS8TP0`, `0fDxevZrlhk`, `jwD7mWJLMuU`, `IWGR9gojWuE`, `CxRp9uJ4ckk`, `mPVgdPsYriE`, `ZuOh3FuyGro`, `O53PP7016yE`, `1XeTXV4tznI`, `mVsPhwlV-58`, `a5IM31onQfI`, `K8zLxE8YDwY`, `E3uXoXhAmUo`, `9X7w3lTw6-U`, `e3kjNcsqrOk`, `bzGzKFq7mJQ`, `n5MWLoTre1o`, `dfoJBhd03_A`, `PzLsBiZxkvA`, `J1OoPC-W9Bk`, `olrx9WCZy6g`, `QCpL2dnvK9o`, `sqzTYkSrBwI`, `rOa680BXvOo`, `wrdtmpW3TEo`, `hKmDgDLR0cs`, `4pz_RBEnd1Y`, `XyuABf4h3hE`, `dmDp35s6XzE`, `w35EE5QEL8A`, `LBiYDS2Fhhc`, `9LQ8L7Xw8a0`, `ARZ_tfbi_PI`, `f3pa82DLdFM`, `PsgCRTkp8bw`, `PDILAthw58M`, `VEcaKvdkgNw`, `iZ0bbzB78Vg`, `EKAF7PeZ3bs`, `gpO8dX61xvE`, `fqp_WwoFvC8`, `qege3sNA_M8`, `xXTdeYRyZUo`, `D7DapLNHC8o`, `772bEk-a4ng`, `OQkbAoG1s-s`, `dgCBqs7rTag`, `z5igRv9qYHE`, `UgcXMm35eNw`, `X8cQ4fX_wKc`, `vUEr1F27Wa0`, `QYkRweOuzO4`, `oAa5AfZE1ec`, `seiqI-LJ3Rg`, `op26zCujSK4`, `Wd6jTruKlNA`, `ebDzaXzYIi8`, `hhOvoYwkSUU`, `MNdD0bJ-ZZU`, `nXTtCABzNdQ`, `I6dQ8hX3YQ0`, `drffkZYVflk`), the start and end found by torchaudio's `MMS_FA` aligner run on the known text (its transliteration in plain letters), with a wildcard between every two lines and at both ends for anything not in the text (`tools/audio/METHOD.md`, steps 2–4), in the windows `alignment_windows.py` cut from the transcript's rough starts (`alignment/windows.json`); one run per recording in the public `alignment` workflow (`alignment_mms.py`, raw results in `alignment/<video id>.json`); `alignment_merge.py --lean 0.55` writes `alignment.json` and `to-hear.json`. Each start is MMS's minus 0.55 s. 5926 of the 6017 verses MMS was given take its start; 56 it scored below 0.5 and are left to the transcript: listed to hear 305.2, 342.1, 342.9, 342.10, 342.11, 342.12, 342.13, 342.14, 342.15, 343.1, 343.2, 343.3, 343.4, 343.5, 343.6, 343.7, 343.8, 343.9, 343.10, 343.11, 343.12, 343.13, 457.3, 497.3, 498.1, 498.2, 498.3, 498.4, 562.1, 562.2, 587.5, 588.1, 588.2, 588.3, 588.4, 588.5, 588.6, 589.1, 589.2, 589.3, 589.4, 589.5, 695.2, 938.6, 1023.1, 1066.1, 1101.6, 1155.2, 1156.1, 1173.2, 1202.1, 1236.1, 1283.5, 1289.5, 1309.1, 1355.5.
 
-**How good:** not yet scored: there are no starts set by ear for this recording (`confirmed.json`). Scoring needs 20 or more,
-spread over several volumes (`tools/audio/alignment_score.py`); until then the source stays a draft.
+**How good:** not scored yet: the owner has not confirmed starts on this recording. His first 20 or so will measure its lean and score MMS against the transcript (`tools/audio/alignment_score.py`).
 
-**To check** (`to-hear.json`, the checks of METHOD.md step 4, verses the owner has not set): 1,991 (MMS and the transcript
-more than 2 s apart 1,935, low score 56, out of pace 7). Most of the first are the transcript's rough starts, which are
-spread by length between the lines matched word for word, not MMS's. The opening two minutes of volumes 21 and 66 match no
-verse. The owner's starts (`confirmed.json`) and hand fixes (`repair.json`) still win over these.
+**To check** (`to-hear.json`, the checks of METHOD.md step 4, verses the owner has not set): 1991.
+The owner's starts (`confirmed.json`) and hand fixes (`repair.json`) win over these.

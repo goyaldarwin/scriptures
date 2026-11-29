@@ -20,4 +20,4 @@ Evidence: `transcripts/6rJExE8HGVg.jsonl` (4–9 s pieces) and, around each star
 | sh8 | 256.9 | 255.0–257.5 "वशीवार बदा" (the refrain ending), 257.0–259.5 "…तो गरम नाँए प्रदा", piece 256.85–261.25 "वोले तो गरम्म्रुबाये" = मूलतो ब्रह्मरूपाय |
 
 After śloka 8 the recording sings śloka 1 again (270–292) and ends with music; the light stays on śloka 8 there. The owner
-can mark "⏹ Ends now" on śloka 8 by ear (☰ › More settings › Audio timing).
+can mark "⏹ Ends now" on śloka 8 (☰ › More settings › Audio timing).
