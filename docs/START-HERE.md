@@ -93,6 +93,7 @@ library/ ─ tools/site/build.py (checks everything first) ─► index.html, ap
 - Nothing open. A new work's or kāṇḍa's doubts go to `docs/reviews/` and are settled before its pull request is merged.
 
 ## To build next
+- **Line times for every recording timed verse by verse** (the owner's choice: the code is in, the run waits): run the `align` workflow again on each such recording, its old `mms/<video id>.json` removed first on the run's branch (a result on file is reused, never searched again), one run at a time so CI and the owner's timing sends are never queued behind it; then `mms_merge.py` and `make_timings.py` for it and the works that take it (`tools/audio/METHOD.md`, step 2, "Each line's time is kept too"). The Granth's paath (Bhai Pishora Singh) first: its long shabads scroll most.
 - The timing method's fixes (`tools/audio/METHOD.md`, step 5: re-align between trusted neighbours, snap to the onset, spread and list); steps 2–4 run in the public `align` workflow.
 
 ## Open with the owner

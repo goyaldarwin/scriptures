@@ -1212,7 +1212,7 @@ function markLine(i, k, isEnd){
   if (sec < vs - 0.05){ toast(T('यह पदकी शुरुआतसे पहले है — पहले पदकी शुरुआत ठीक करें', 'That is before the verse starts — move the verse’s start first')); return; }
   if (ve != null && sec > ve + 0.05){ toast(T('यह पदके बाद है — पहले पदका अंत या अगले पदकी शुरुआत ठीक करें', 'That is after the verse — move its end or the next verse’s start first')); return; }
   const prev = ownLines(id).map(o => o.slice()), L = prev.map(o => o.slice());
-  const kirtan = ((A.lines && A.lines[id]) || []).some(o => o[4] !== 1);   // timed line by line by MMS: lines are sung again and again
+  const kirtan = !A.once && ((A.lines && A.lines[id]) || []).some(o => o[4] !== 1);   // timed line by line by MMS: lines are sung again and again
   if (!isEnd){
     for (let j = L.length - 1; j >= 0; j--) if (L[j][0] === t && L[j][2] === k && Math.abs(L[j][1] - sec) < 4) L.splice(j, 1);   // the same singing again: the new tap wins
     // a recording not timed line by line sings each line once, in order: what you hear now wins over a line of yours out of order with it
@@ -1610,7 +1610,9 @@ function lineStarts(i, t){
   const L = (A.lm[IT[i].id] || []).filter(o => o[0] === t), n = IT[i].v.length, len = k => Math.max(4, IT[i].v[k].length), st = new Array(n).fill(null);
   // the owner's lines set by ear (marked 1) win: a line he set takes his singing; another line takes MMS's, but never one
   // after a later line he set (a late singing MMS took for it would drag the lines after it)
-  const own = L.filter(o => o[4] === 1), mms = L.some(o => o[4] !== 1), v = A.at[IT[i].id];
+  // mms: timed line by line by MMS (kirtan: a line may be sung many times); a source timed verse by verse ("once") sings each
+  // line once in order, so its verse's start and end close the lines as for lines set only by ear
+  const own = L.filter(o => o[4] === 1), mms = !A.once && L.some(o => o[4] !== 1), v = A.at[IT[i].id];
   let last = -Infinity;
   for (let k = 0; k < n; k++){
     let o = own.find(o => o[2] === k && o[1] > last);
