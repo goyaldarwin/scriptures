@@ -1,0 +1,75 @@
+# Glossary: one word for one thing
+
+Every doc, script, setting, file name, comment and reply uses these words in these senses, and no second word for the same thing. A new thing gets one word, added here first.
+
+## A work and its structure
+
+| Word | Meaning |
+|---|---|
+| Work | a text the reader opens |
+| Partition | one way of cutting a work into parts. A work may have several: the Mānas has Kand, Mas Parayan and Navah Parayan; Sri Guru Granth Sahib has Part, Writer, Bani and Ang. A partition either covers every verse or only some, and either follows the book's order or regroups the verses |
+| Part | a unit of any partition: a Kand, a Vishram, a writer, an Ang. Every work has at least one; a partition with a single part is not shown |
+| Group | a set of parts inside one partition (the Writer partition's Gurus, Bhagats, Bhatts, Others); shown only when a partition has two or more |
+| Section | the book's own physical breakup of a part, which a verse's number counts from: a Doha in the Mānas, a Sarga in the Vālmīki Rāmāyaṇa, an Ang in the Granth. Not every work has sections |
+| Topic | a logical grouping of verses by subject, shown as a blue title where it begins. It may run across sections or begin inside one |
+| Verse | the unit of a work. It has a type (shabad, chaupai, shlok, or simply verse) and a permanent id |
+| Line | a verse is made of one or more lines. Every line of a verse is read |
+| Verse title | the name a single verse is known by (a shabad's first line) |
+| Type banner | the line that names a verse type where the type changes (॥ चौपाई ॥) |
+
+Nothing is called a heading.
+
+## Sources
+
+| Word | Meaning |
+|---|---|
+| Source | where something comes from, always said with its kind: text source, meaning source (Hindi, English, Punjabi), commentary source, audio source |
+| Base | the source a work's text follows |
+| Verification source | a source used to check the base |
+| Copy | the file of a source that is held in `scriptures-data` |
+| Use | what one source does in one work: what it provides, its role, and whether it is shown in the app |
+| Independent | two sources are independent when neither is made from the other and they are not made from one common copy. Two pages of one website are not independent; a website that does not say where its text comes from is not independent until shown otherwise |
+| Meaning | a rendering of a verse in a language the reader reads |
+| Commentary | an explanation of a verse by a guru or ācārya |
+| Footnote | a remark that comes with a meaning or a commentary |
+| Note | only the reader's own note, kept on their device |
+
+## Languages
+
+| Word | Meaning |
+|---|---|
+| Verse language | the language a verse was composed in. A verse is never translated |
+| Script | the letters a verse is shown in |
+| Meaning language | the language a meaning is written in |
+| Default meaning languages | the meaning languages a work shows first, in order (Punjabi then English for Gurbani, Hindi then English for the rest) |
+| Reader's languages | the ordered list of languages a reader knows |
+
+## Audio
+
+| Word | Meaning |
+|---|---|
+| Recording | one audio or video of an audio source |
+| Form | how a recording delivers the text: plain reading or singing |
+| Start | the moment a verse or a line begins in a recording |
+| End | the moment its words stop |
+| Lit | a verse is lit while its audio plays |
+| Stage | one job in making the times of a recording (below) |
+| Origin | what set a time: a stage, or the owner |
+| Confirmed | the owner has accepted a time in Audio timing mode |
+| To-hear list | the verses whose start the stages could not settle and the owner has not confirmed |
+
+### The stages, and the algorithms of each
+
+An algorithm is named `<stage>-algo-<method>`; a stage may gain more methods.
+
+| Stage | Its job | Algorithms |
+|---|---|---|
+| Transcription | turn the recording into words with times | `transcription-algo-whisper` |
+| Placement | match those words to the text, giving each verse a rough start | `placement-algo-transcript-match` |
+| Alignment | given the known text, find where each verse and line is sung | `alignment-algo-mms-in-order`, `alignment-algo-mms-repeat-search` |
+| Offset | remove the recording's steady lateness | `offset-algo-fixed`, `offset-algo-measured` |
+| Checking | find starts that look wrong | `checking-algo-score`, `checking-algo-disagreement`, `checking-algo-pace`, `checking-algo-order` |
+| Repair | settle what checking found | `repair-algo-clip-check` |
+| Fill | give a time to a verse no other stage found | `fill-algo-spread-by-length` |
+| Ordering | keep starts in order around confirmed times | `ordering-algo-forward-only` |
+| Lighting | decide which verse is lit, in the app | `lighting-algo-start-or-end` |

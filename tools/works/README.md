@@ -23,7 +23,7 @@ python3 tools/site/build.py
 | `commentary/<lang>/<source>.json` | one commentary, in the meaning format (below) | |
 | `glossary/<lang>.json` | the work's own sense of a word whose shared entry (`library/glossary/<lang>.json`) carries another text's sense; for a big work loaded by part, also every word the shared dictionary lacks (loaded by part) | |
 | `audio/<source>/` | one recording source (`tools/audio/README.md`) | |
-| `topics.json` | our own topic headings `{first verse id: {hi, en}}`, for works that take this work's verses and show ours (`"topics": "ours"`) | |
+| `topics.json` | our own topic titles `{first verse id: {hi, en}}`, for works that take this work's verses and show ours (`"topics": "ours"`) | |
 | `source/` | the scripts and data that make `text.txt` (or a copied meaning) from the owner's sources, and their checks | |
 | other `*.json` | data a `work.json` includes (`"include"`) | |
 
@@ -55,7 +55,7 @@ Words go in the shared dictionaries, `library/glossary/<lang>.json`, edited dire
 - `sections`: a label for each `@section` id, `{"bala.1": {"hi": "सर्ग १", "en": "Sarga 1"}}`, shown wherever the app names a section (footer, section picker, home, a verse's place). Every id must be a section of the text.
 - `prepended`, `removed`, `renamed`, `split`: keep readers' saved places when verses are added before the first, removed or split (`docs/LIBRARY.md`).
 - `include`: other files in the folder whose keys join the manifest (the Mānas's `book.json`: reading plans, vidhi).
-- `topics: "ours"`: a run taken from another work shows that work's `topics.json` headings instead of its own.
+- `topics: "ours"`: a run taken from another work shows that work's `topics.json` titles instead of its own.
 
 Every other key is copied into `library/<path>/work.json` as it is.
 
@@ -66,7 +66,7 @@ Every other key is copied into `library/<path>/work.json` as it is.
 @part aarti                         the part the following verses belong to (a key of parts.list)
 @section aarti                      the section (page) the following verses belong to
 @lang sa                            the language of the following verses (until the next @lang)
-@topic हिन्दी नाम | English name     a topic heading that starts at the next verse
+@topic हिन्दी नाम | English name     a topic that starts at the next verse
 [aarti.pad1 pad 1]                  a verse: id, type, number (the number is left out when it has none) …
 पहली पंक्ति ।                        … and its lines, one per line
 दूसरी पंक्ति ॥१॥

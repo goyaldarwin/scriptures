@@ -23,7 +23,7 @@ same alignment as its verse) also gets lines.json: each line of a verse whose st
 lean, its first line at the verse's start; a line scored below 0.5 is left out (the page places it by length).
 
 A source timed line by line (mms/<video id>.json with "verses" and "lines", from line_align.py) also gets lines.json,
-{video id: {item id: [[line, start, end], …]}}: every singing of every line MMS scores 0.5 or more, its start less the
+{video id: {item id: [[line, start, end], …]}}: every singing of every line kept (below), its start less the
 lean, in time order; a verse's start in aligned.json is its first singing's. check.json then lists, for the owner's ear
 ("ids"; each check's own list in "flags", for docs/PENDING.md):
     title       fewer than half the verse's lines have a singing, and what MMS hears (its letters) is more like another verse
