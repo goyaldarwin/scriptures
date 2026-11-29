@@ -125,8 +125,9 @@ body.timing .verse.tocheck{box-shadow:inset 3px 0 0 var(--saffron)}.tcheck{margi
 .vb svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linejoin:round}
 .vb.bm-on{color:var(--saffron);opacity:1}
 /* timing mode, a verse of more than 5 lines: ⏱ before each line, ⏹ after it (app.js lineButtons); filled saffron once you set it, blue once sent */
-.vb.lt{width:30px;height:30px;vertical-align:middle;color:var(--muted);opacity:.9;margin:0 2px}.vb.lt svg{width:20px;height:20px;stroke-width:1.8;stroke-linecap:round}
-.vb.lt.mine{color:var(--saffron);opacity:1}.vb.lt.sent{color:var(--indigo);opacity:1}.vb.lt.mine .f,.vb.lt.sent .f{fill:currentColor}.vb.lt.mine .h,.vb.lt.sent .h{stroke:var(--bg)}
+/* pinned to the two sides of the line's first row, never in its text (the owner: they wrapped onto rows of their own at a large letter size) */
+.vtext p.lt{padding:0 32px}.vb.lt{position:absolute;top:calc(var(--verse-size) * .8 - 15px);width:30px;height:30px;border-radius:50%;font-size:17px;line-height:30px;padding:0;margin:0;opacity:1;color:var(--saffron)}.vb.lt.ls{left:0}.vb.lt.le{right:0}.vb.lt svg{width:20px;height:20px;stroke-width:1.8;stroke-linecap:round}
+.vb.lt.mine{background:var(--saffron-soft);box-shadow:0 0 0 2px var(--saffron)}.vb.lt.sent{background:var(--indigo-soft);box-shadow:0 0 0 2px var(--indigo)}   /* ⏱ / ⏹ as on Starts now / Ends now; set: a saffron ring, sent: a blue one */
 .vbm{width:26px;color:var(--indigo);opacity:.85}.vbm svg{width:20px;height:20px;stroke-width:2.2}   /* the bookmark sign larger and darker, easy to see */
 .vend .vb{width:26px;color:var(--indigo);opacity:.85}.vend .vb svg{width:20px;height:20px}   /* ⋮ as large and as blue as the bookmark sign; ▶ keeps its saffron: the main action */
 .bmsec{margin-top:18px}.bmsec summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:8px;padding:2px 0}.bmsec summary::-webkit-details-marker{display:none}.bmsec summary::before{content:'›';display:inline-block;color:var(--muted);font-size:22px;line-height:1;transform:rotate(90deg);transition:transform .15s}.bmsec:not([open]) summary::before{transform:none}.bmsec summary h2{font-size:19px;margin:0}
@@ -293,6 +294,14 @@ input[type=checkbox],input[type=radio],input[type=range]{accent-color:var(--indi
 .small{font-size:13.5px}
 /* ---------- other pages ---------- */
 .page h2{font-size:22px;margin:22px 0 6px}
+/* More settings: a section that opens and closes (fold), its line saying how it is set; "iPhone app" marks what only the iPhone app has */
+.fold{border-bottom:1px solid var(--rule)}.foldh{display:flex;align-items:center;gap:10px;width:100%;min-height:60px;padding:6px 0;text-align:left;color:var(--ink)}.foldh .chev{flex:none;width:16px;height:16px;stroke:var(--muted);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .15s}.fold.open .chev{transform:rotate(90deg)}.foldh .fn{display:block;font-size:20px;font-weight:600}.foldh small{display:block;font-size:13px;color:var(--muted);margin-top:2px}.foldb{padding:0 0 12px}
+.iosb{margin-left:6px;padding:2px 8px;border-radius:999px;background:var(--saffron-soft);color:var(--saffron);font-size:12px;font-weight:600;vertical-align:3px}
+.remrow{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:54px;border-bottom:1px solid var(--rule)}.remrow input[type=time]{max-width:150px;font:inherit;color:var(--indigo);background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:6px 10px}
+.remdays{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 4px}.remdays button{width:44px;height:44px;border-radius:50%;border:1px solid var(--rule);background:var(--surface);color:var(--muted);font-weight:600}.remdays button[aria-pressed=true]{background:var(--indigo);border-color:var(--indigo);color:var(--surface)}
+.remopen{display:flex;border:1px solid var(--rule);border-radius:999px;overflow:hidden;margin:8px 0 0}.remopen button{flex:1;min-height:40px;font-weight:600;font-size:14px;color:var(--muted)}.remopen button[aria-pressed=true]{background:var(--indigo-soft);color:var(--indigo)}.remsub{font-size:16px;margin:12px 0 0}
+/* ☰ › Downloads (the iPhone app) */
+.dlnote{font-size:14px;color:var(--muted);text-align:center;margin:0 0 14px}#dlBody h2 .cnt{color:var(--muted);font-weight:400;font-size:17px}.dlrow{gap:10px;min-height:58px}.dlw{flex:1;min-width:0;padding:8px 0}.dlw small{display:block;font-size:13px;color:var(--muted);margin-top:2px}.dlok{width:22px;height:22px;stroke:var(--ok,#1F6B3A);fill:none;stroke-width:2}.dlbar{width:80px;height:6px;border-radius:3px;background:var(--rule);overflow:hidden}.dlbar span{display:block;height:6px;background:var(--indigo)}.dlget{padding:6px 14px;font-size:14px;border-radius:999px}
 .page .srcof{margin:-4px 0 8px;color:var(--muted);font-size:14px}   /* the work whose sources these are, under "Sources" */
 .field{margin:14px 0}
 .field label{display:block;font-size:14px;color:var(--muted);margin-bottom:6px}

@@ -5934,7 +5934,17 @@
        "hi": "ਕੀਰਤਨ ਸੋਹਿਲਾ · ५ शबद",
        "en": "ਕੀਰਤਨ ਸੋਹਿਲਾ · 5 Shabads"
       },
-      "salute": "ੴ"
+      "salute": "ੴ",
+      "intro": {
+       "hi": [
+        "कीर्तन सोहिला सिखोंकी रातकी प्रार्थना है, जो सोनेसे पहले पढ़ी जाती है। यह श्री गुरु ग्रन्थ साहिबके अंग १२–१३ पर, आरम्भकी प्रार्थनाओंके अन्तमें, 'सोहिला' शीर्षकके नीचे है। इसके नामका अर्थ प्रायः स्तुतिका गीत माना जाता है।",
+        "इसमें तीन गुरुओंके पाँच शबद हैं: पहले तीन गुरु नानक देव जीके, राग गउड़ी दीपकी, राग आसा और राग धनासरीमें; चौथा गुरु राम दास जीका और पाँचवाँ गुरु अर्जन देव जीका, दोनों राग गउड़ी पूरबीमें। गुरुद्वारोंमें रातको श्री गुरु ग्रन्थ साहिबके सुखासनके समय इसका पाठ होता है, और अन्तिम संस्कारके समय, चिता जलनेके बाद, भी; इसका पहला शबद उस बुलावेकी बात करता है जो हर घरमें आता है।"
+       ],
+       "en": [
+        "Kirtan Sohila is the Sikhs' night prayer, recited before sleep. It stands at Ang 12–13 of Sri Guru Granth Sahib, at the close of its opening prayers, under the heading Sohila. Its name is usually taken to mean a song of praise.",
+        "It has five shabads by three Gurus: the first three by Guru Nanak Dev Ji, in Raag Gauri Deepaki, Raag Asa and Raag Dhanasari; the fourth by Guru Ram Das Ji and the fifth by Guru Arjan Dev Ji, both in Raag Gauri Purbi. In gurdwaras it is recited at night as Sri Guru Granth Sahib is closed, and it is also recited at a cremation, after the pyre is lit; its first shabad speaks of the summons that comes to every house."
+       ]
+      }
      },
      {
       "id": "guru-nanak-dev",
@@ -6001,7 +6011,17 @@
          "hi": "ਆਸਾ ਦੀ ਵਾਰ · २४ पउड़ियाँ, सलोकोंके साथ",
          "en": "ਆਸਾ ਦੀ ਵਾਰ · 24 Pauris with Saloks"
         },
-        "salute": "ੴ"
+        "salute": "ੴ",
+        "intro": {
+         "hi": [
+          "आसा दी वार गुरु नानक देव जीकी राग आसामें वार है, श्री गुरु ग्रन्थ साहिबके अंग ४६२–४७५ पर; ग्रन्थकी सूचीमें इसका नाम 'आसा की वार' है। वार पउड़ियोंमें रचा गया गाथा-गीत है; इसमें गुरु नानक देव जीकी २४ पउड़ियाँ हैं, हर एकके साथ सलोक — अधिकतर उन्हींके, कुछ गुरु अंगद देव जीके, जिन्हें गुरु अर्जन देव जीने ग्रन्थ सम्पादित करते समय पउड़ियोंके साथ रखा। इसका शीर्षक बताता है कि इसे टुंडे अस राजेकी वारकी धुनमें गाया जाए।",
+          "यह कोई कथा नहीं कहती: यह कर्ता और उसकी सृष्टिकी स्तुति करती है, और बताती है कि गुरु मनुष्यको कैसे देवता बना देता है; खोखले कर्मकाण्ड, अहंकार और झूठसे सावधान करती है। गुरुद्वारोंमें रागी इसे प्रातःकाल गाते हैं, और यह परम्परा गुरु नानक देव जीके समयसे चली आती है।"
+         ],
+         "en": [
+          "Asa Di Vaar is Guru Nanak Dev Ji's vaar in Raag Asa, at Ang 462–475 of Sri Guru Granth Sahib; the Granth's index names it Asa ki Var. A vaar is a ballad of pauris; here 24 pauris of Guru Nanak Dev Ji each come with saloks, most of them his and some of Guru Angad Dev Ji, set with the pauris when Guru Arjan Dev Ji compiled the Granth. Its heading says it is to be sung to the tune of the ballad of Tunda As Raja.",
+          "It does not tell a story: it praises the Creator and his creation, and describes how the Guru makes a human being godly, warning against hollow rituals, ego and falsehood. It is sung by kirtan singers in gurdwaras in the early morning, a custom traced back to Guru Nanak Dev Ji's own time."
+         ]
+        }
        },
        {
         "id": "sidh-gosht",
@@ -6023,7 +6043,17 @@
          "hi": "ਸਿਧ ਗੋਸਟਿ · ७३ पउड़ियाँ",
          "en": "ਸਿਧ ਗੋਸਟਿ · 73 Pauris"
         },
-        "salute": "ੴ"
+        "salute": "ੴ",
+        "intro": {
+         "hi": [
+          "सिध गोसटि, 'सिद्धोंके साथ गोष्ठी', गुरु नानक देव जीकी राग रामकलीमें बाणी है, श्री गुरु ग्रन्थ साहिबके अंग ९३८–९४६ पर। इसकी ७३ पउड़ियोंमें सिद्धोंके साथ उनका संवाद है — वे नाथ योगी, जो संसार त्यागकर हठयोगसे मुक्ति और सिद्धियाँ खोजते थे; परम्परा इनमेंसे एक भेंट अचल बटालामें बताती है।",
+          "प्रश्न सिद्ध करते हैं और उत्तर गुरु नानक देव जी देते हैं: वे कौन हैं और किस मार्गपर चलते हैं, मन कहाँ रहता है, शून्य (सुंन) और शबद क्या हैं। वनोंमें एकान्त, तीर्थ और तपके स्थानपर वे गुरुका शबद, नामका स्मरण और संसारमें रहते हुए निर्लिप्त जीवन रखते हैं।"
+         ],
+         "en": [
+          "Sidh Gosht, \"the discourse with the Siddhas\", is a bani of Guru Nanak Dev Ji in Raag Ramkali, at Ang 938–946 of Sri Guru Granth Sahib. Its 73 pauris record his dialogue with the Siddhas, the Nath yogis who sought liberation and powers through hatha yoga and renouncing the world; tradition places one of these meetings at Achal Batala.",
+          "The Siddhas ask the questions and Guru Nanak Dev Ji answers: who he is and what path he follows, where the mind dwells, what the void (sunn) and the Word (Shabad) are. Against withdrawal into the wilds, pilgrimage and austerities he sets the Guru's Word, remembrance of the Name, and living detached within the world."
+         ]
+        }
        }
       ]
      },
@@ -6058,7 +6088,17 @@
          "hi": "ਅਨੰਦ ਸਾਹਿਬ · ४० पउड़ियाँ",
          "en": "ਅਨੰਦ ਸਾਹਿਬ · 40 Pauris"
         },
-        "salute": "ੴ"
+        "salute": "ੴ",
+        "intro": {
+         "hi": [
+          "अनंद साहिब, 'आनन्दका गीत', तीसरे गुरु, गुरु अमर दास जीकी राग रामकलीमें बाणी है, श्री गुरु ग्रन्थ साहिबके अंग ९१७–९२२ पर। इसमें ४० पउड़ियाँ हैं; लगभग हर पउड़ी 'कहै नानकु' (नानक कहते हैं) पर समाप्त होती है। यह उस आनन्दका गीत है जो सच्चे गुरुसे मिलकर मिलता है, और उस गुरु-शबदका जो उसे देता है।",
+          "यह नितनेमकी बाणियोंमें है — सिखोंकी दैनिक प्रार्थना — और उन पाँच बाणियोंमें भी, जिनका पाठ खालसाकी दीक्षाके लिए अमृत तैयार करते समय होता है। इसका छोटा रूप, पहली पाँच पउड़ियाँ और अन्तिम, रहरास साहिबके अन्तमें आता है और लगभग हर सिख संस्कारके अन्तमें, अरदाससे पहले, पढ़ा जाता है।"
+         ],
+         "en": [
+          "Anand Sahib, \"the song of bliss\", is a bani of Guru Amar Das Ji, the third Guru, in Raag Ramkali, at Ang 917–922 of Sri Guru Granth Sahib. It has 40 pauris; nearly every one closes with \"Kahai Nanak\" (says Nanak). It sings of anand, the bliss of meeting the True Guru, and of the Guru's Word that brings it.",
+          "It is one of the Nitnem banis, the daily prayers, and one of the five banis recited when Amrit is prepared for the Khalsa initiation. A shorter form, the first five pauris and the last, closes Rehras Sahib and is recited at the end of almost every Sikh ceremony, before the Ardas."
+         ]
+        }
        }
       ]
      },
@@ -6093,7 +6133,17 @@
          "hi": "ਲਾਵਾਂ · ४ लावां",
          "en": "ਲਾਵਾਂ · 4 Lavan"
         },
-        "salute": "ੴ"
+        "salute": "ੴ",
+        "intro": {
+         "hi": [
+          "लावां चौथे गुरु, गुरु राम दास जीका राग सूहीमें शबद है, श्री गुरु ग्रन्थ साहिबके अंग ७७३–७७४ पर। इसमें चार पद हैं — चार लावां या फेरे — और हर पद अपने फेरेका नाम लेता है: पहली, दूसरी, तीसरी और चौथी लाव।",
+          "यह सिख विवाह, अनंद कारजका केन्द्र है: हर लावका पहले पाठ होता है, फिर कीर्तन, और कीर्तनके साथ वर-वधू श्री गुरु ग्रन्थ साहिबकी परिक्रमा करते हैं। ये फेरे आत्माकी परमात्माकी ओर यात्राका वर्णन करते हैं — धर्म और नामका जीवन अपनानेसे लेकर प्रभुसे मिलनकी सहज शान्ति तक।"
+         ],
+         "en": [
+          "Lavan is a shabad of Guru Ram Das Ji, the fourth Guru, in Raag Suhi, at Ang 773–774 of Sri Guru Granth Sahib. It has four stanzas, the four laavan or rounds, each naming its round: the first, the second, the third and the fourth.",
+          "It is the heart of the Anand Karaj, the Sikh wedding: each laav is read and then sung, and as it is sung the couple walk around Sri Guru Granth Sahib. The rounds describe the soul's journey towards God, from taking up a life of dharma and the Name to the peace of union with the Lord."
+         ]
+        }
        }
       ]
      },
@@ -6128,7 +6178,17 @@
          "hi": "ਸ਼ਬਦ ਹਜ਼ਾਰੇ · राग माझका एक शबद",
          "en": "ਸ਼ਬਦ ਹਜ਼ਾਰੇ · a shabad in Raag Majh"
         },
-        "salute": "ੴ"
+        "salute": "ੴ",
+        "intro": {
+         "hi": [
+          "शबद हज़ारे गुरु अर्जन देव जीका राग माझमें शबद है, श्री गुरु ग्रन्थ साहिबके अंग ९६–९७ पर: चार पद, हर एकके बाद अपना रहाउ, गुरुके दर्शनकी वैसी ही तड़पके, जैसी चातक वर्षाके लिए तड़पता है।",
+          "परम्परा कहती है कि गुरु अर्जन देव जीको एक पारिवारिक विवाहके लिए लाहौर भेजा गया था, और वहाँसे उन्होंने ये पद पत्रोंके रूपमें अपने पिता, गुरु राम दास जीको लिखे; चौथा पद फिरसे मिलनेपर जोड़ा गया, और तब गुरु राम दास जीने उन्हें अपना उत्तराधिकारी बनाया। यह दसम ग्रन्थमें गुरु गोबिन्द सिंह जीकी 'शबद हज़ारे पातशाही १०' से अलग है।"
+         ],
+         "en": [
+          "Shabad Hazare is a shabad of Guru Arjan Dev Ji in Raag Majh, at Ang 96–97 of Sri Guru Granth Sahib: four stanzas, each followed by its own refrain (rahao), of longing for the sight of the Guru, as the chatrik bird longs for rain.",
+          "Tradition tells that Guru Arjan Dev Ji, sent to Lahore for a family wedding, wrote its stanzas as letters to his father, Guru Ram Das Ji, and that the fourth was added when they met again; Guru Ram Das Ji then named him his successor. It is not the same as Shabad Hazare Patshahi 10 of Guru Gobind Singh Ji, in the Dasam Granth."
+         ]
+        }
        },
        {
         "id": "barah-maha-majh",
@@ -6150,7 +6210,17 @@
          "hi": "ਬਾਰਹ ਮਾਹਾ ਮਾਝ · १४ पद",
          "en": "ਬਾਰਹ ਮਾਹਾ ਮਾਝ · 14 Stanzas"
         },
-        "salute": "ੴ"
+        "salute": "ੴ",
+        "intro": {
+         "hi": [
+          "बारह माहा माझ, 'बारह महीने', गुरु अर्जन देव जीकी राग माझमें बाणी है, श्री गुरु ग्रन्थ साहिबके अंग १३३–१३६ पर। इसमें १४ पद हैं: एक आरम्भका, भारतीय वर्षके हर महीनेका एक, चेतसे फागुन तक, और एक समापनका।",
+          "बारहमासेकी पुरानी शैलीमें हर महीना पतिसे बिछुड़ी स्त्रीकी विरह-वेदनाका दर्पण होता है; यहाँ वह स्त्री आत्मा है, जो अपने कर्मोंसे परमात्मासे बिछुड़ी है, और हर महीना नाम और साध-संगतके द्वारा उससे मिलनेका अवसर है। गुरुद्वारोंमें और घरोंमें हर महीनेके पहले दिन इसका पाठ होता है। राग तुखारीमें गुरु नानक देव जीका बारह माहा एक अलग बाणी है।"
+         ],
+         "en": [
+          "Barah Maha Majh, \"the twelve months\", is a bani of Guru Arjan Dev Ji in Raag Majh, at Ang 133–136 of Sri Guru Granth Sahib. It has 14 stanzas: an opening one, one for each month of the Indian year from Chet to Phagun, and a closing one.",
+          "In the old form of the twelve-month poem, each month mirrors the longing of a bride parted from her husband; here the bride is the soul, parted from God by her own deeds, and each month is a chance to meet him through the Name and the company of the holy. It is recited in gurdwaras and at home on the first day of each month. Guru Nanak Dev Ji's Barah Maha in Raag Tukhari is another bani."
+         ]
+        }
        },
        {
         "id": "bavan-akhri",
@@ -6172,7 +6242,17 @@
          "hi": "ਬਾਵਨ ਅਖਰੀ · ५५ पउड़ियाँ, सलोकोंके साथ",
          "en": "ਬਾਵਨ ਅਖਰੀ · 55 Pauris with Saloks"
         },
-        "salute": "ੴ"
+        "salute": "ੴ",
+        "intro": {
+         "hi": [
+          "बावन अखरी, 'बावन अक्षर', गुरु अर्जन देव जीकी राग गउड़ीमें बाणी है, श्री गुरु ग्रन्थ साहिबके अंग २५०–२६२ पर। यह वर्णमालाकी रचना है: इसकी ५५ पउड़ियोंमेंसे अधिकतर, हर एकसे पहले एक सलोक, वर्णमालाके किसी अक्षरसे आरम्भ होती हैं। इस शैलीका नाम देवनागरीके ५२ अक्षरोंसे पड़ा, यद्यपि यह बाणी न उनकी संख्या मानती है, न उनका क्रम।",
+          "इसका आरम्भ गुरुकी स्तुतिके सलोकसे होता है ('गुरदेव माता गुरदेव पिता': गुरु ही माता, गुरु ही पिता), और वही सलोक इसे समाप्त करता है, इस निर्देशके साथ कि इसे आरम्भ और अन्तमें पढ़ा जाए। राग गउड़ीमें भगत कबीर जीकी बावन अखरी एक अलग बाणी है।"
+         ],
+         "en": [
+          "Bavan Akhri, \"the fifty-two letters\", is a bani of Guru Arjan Dev Ji in Raag Gauri, at Ang 250–262 of Sri Guru Granth Sahib. It is an acrostic: most of its 55 pauris, each with a salok before it, open with a letter of the alphabet. The form is named after the 52 letters of the Devanagari alphabet, though this bani keeps to neither their number nor their order.",
+          "It opens with a salok in praise of the Guru (\"Gurdev mata, Gurdev pita\": the Guru is mother, the Guru is father), and the same salok closes it, with the note that it is to be read at the beginning and at the end. Bhagat Kabir Ji's Bavan Akhri, also in Raag Gauri, is another bani."
+         ]
+        }
        },
        {
         "id": "sukhmani-sahib",
@@ -6239,7 +6319,17 @@
          "hi": "ਸਲੋਕ ਮਹਲਾ ੯ · ५७ सलोक",
          "en": "ਸਲੋਕ ਮਹਲਾ ੯ · 57 Saloks"
         },
-        "salute": "ੴ"
+        "salute": "ੴ",
+        "intro": {
+         "hi": [
+          "सलोक महला ९ नौवें गुरु, गुरु तेग बहादुर जीके ५७ सलोक हैं, श्री गुरु ग्रन्थ साहिबके अंग १४२६–१४२९ पर, उसके अन्तके निकट, गुरु अर्जन देव जीकी मुंदावणीसे पहले। इन्हें गुरु गोबिन्द सिंह जीने ग्रन्थमें जोड़ा; आम मान्यता है कि इनकी रचना दिल्लीमें, गुरु तेग बहादुर जीकी शहादतसे पहले हुई।",
+          "हर सलोक दो पंक्तियोंका है। ये संसारकी सब वस्तुओं और सम्बन्धोंके नश्वर होनेकी, मनको बाँधनेवाले भय और मोहकी, और उसे मुक्त करनेवाले नाम-स्मरणकी बात करते हैं। श्री गुरु ग्रन्थ साहिबके सम्पूर्ण पाठके भोग, अर्थात् समापनपर, इनका पाठ होता है।"
+         ],
+         "en": [
+          "Salok Mahala 9 are the 57 saloks of Guru Tegh Bahadur Ji, the ninth Guru, at Ang 1426–1429 of Sri Guru Granth Sahib, near its close, before Guru Arjan Dev Ji's Mundavani. Guru Gobind Singh Ji added them to the Granth; it is commonly believed that they were composed in Delhi, before Guru Tegh Bahadur Ji's martyrdom.",
+          "Each salok is a couplet. They speak of the passing of all worldly things and relations, of the fear and attachment that bind the mind, and of the remembrance of the Name that frees it. They are read at the bhog, the conclusion of a complete reading of Sri Guru Granth Sahib."
+         ]
+        }
        }
       ]
      }
