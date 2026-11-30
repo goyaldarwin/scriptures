@@ -87,7 +87,7 @@ length, forward only (`docs/PLAYBOOK.md` §7).
    answers for the singings that start in its middle stretch.
 2. **MMS on the whole track** (`alignment_mms.py` → `alignment_mms_repeat_search.py`): from MMS's frame-by-frame letter probabilities, the best
    path through a grammar of how a shabad is sung: a pada line by line (a line again, back to an earlier line of the
-   pada, a line left out at a cost, a heading — ਮਹਲਾ, ਸਲੋਕੁ, ੴ … — at none); the rahao before the first pada and after
+   pada, a line left out at a cost, a title line like any other: every line of a verse is read); the rahao before the first pada and after
    each, as often as sung; the next pada, or a later one at a cost, and so opening on a later pada or ending before the
    last (a chhant's stanza sung on its own, one recording each); and between any two lines a filler for what the text
    does not hold, which costs a frame its best letter less a penalty (small where MMS hears no letter), so a line is
@@ -99,10 +99,7 @@ length, forward only (`docs/PLAYBOOK.md` §7).
    (`alignment_mms_repeat_search.split_swallowed`; the owner: the page jumped over a line, and every recording timed line by line is fixed
    so, always): where lines have no singing yet, the next line's singing follows the line before them within 1.5 s and
    lasts more than 1.6 times its own length at the song's pace, it is shared by length among those lines and its own (in
-   Japji 27 of Sehaj Path Kirtan, ਗਾਵਹਿ ਇੰਦ held 16 s, its singing and ਗਾਵਹਿ ਈਸਰੁ ਬਰਮਾ's). A heading is never given a share.
-   **A heading is a whole word** (`alignment_mms_repeat_search.is_head`: ਮਹਲਾ, ਮਃ and ਘਰੁ only before their number), never part of one: the
-   search passes a heading over at no cost, so a sung line taken for one (ਸਵਾਰੇ read as ਵਾਰ, ਸੋ ਘਰੁ ਕੇਹਾ as ਘਰੁ) was
-   dropped freely. Starts move by the lean (0.6 s until the owner has confirmed some).
+   Japji 27 of Sehaj Path Kirtan, ਗਾਵਹਿ ਇੰਦ held 16 s, its singing and ਗਾਵਹਿ ਈਸਰੁ ਬਰਮਾ's). **A title line is known from the work's data, never guessed from its words** (a verse's `tl`: the lines its source marks as naming the raag, the writer or the form; `tools/works/guru-granth-sahib/title-lines.json`): it is searched for and timed as any line, a verse starts at it where it is found, and it differs only in not being sung again with the rahao. A missing title line does not by itself list a verse to hear. Starts move by the lean (0.6 s until the owner has confirmed some).
    `to-hear.json` lists a verse when fewer than half its lines are found and the letters MMS hears are more like another
    verse of the work (`title`: the recording may not sing the verse its title names, or only part of it), when more than
    a quarter of its lines are not found (`unsung`), or when MMS hears letters well after the track's last singing

@@ -15,6 +15,7 @@ Every doc, script, setting, file name, comment and reply uses these words in the
 | Verse | the unit of a work. It has a type (shabad, chaupai, shlok, or simply verse) and a permanent id |
 | Line | a verse is made of one or more lines. Every line of a verse is read |
 | Verse title | the name a single verse is known by (a shabad's first line) |
+| Title line | a line of a verse that names its raag, writer or form (ਰਾਗੁ ਗਉੜੀ ਮਹਲਾ ੯ ॥). It is a line like any other, read and lit with its verse; the work's data says which lines they are (`tl`) |
 | Type banner | the line that names a verse type where the type changes (॥ चौपाई ॥) |
 
 Nothing is called a heading.

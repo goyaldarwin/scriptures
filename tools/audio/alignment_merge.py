@@ -28,11 +28,11 @@ lean, in time order; a verse's start in alignment.json is its first singing's. t
 ("ids"; each check's own list in "flags", for docs/PENDING.md):
     title       fewer than half the verse's lines have a singing, and what MMS hears (its letters) is more like another verse
                 of the work: the recording may not sing the verse its title names (or sings only part of it: a stanza);
-    unsung      more than a quarter of the verse's lines (not headings) have no singing;
+    unsung      more than a quarter of the verse's lines (not title lines) have no singing;
     beyond      MMS hears letters well after the verse's last singing (a video of several shabads: its track's "end" in
                 recordings.json, with the evidence in repair.md).
 The singings kept are alignment_mms_repeat_search.merge's: the search for every singing (score 0.35 or more); a line it found only lower
-(0.2 or more, not a heading) where the lines around it in the text place it, a verse's first line just before the next;
+(0.2 or more) where the lines around it in the text place it, a verse's first line just before the next;
 and the in-order alignment's first singing of a line the search left out, where the lines around it place it.
 Then alignment_mms_repeat_search.split_swallowed: a singing that swallowed the lines before it (they have none, it follows the line before
 them without a gap and is far too long for its own line at the song's pace) is shared by length among them and its line.
@@ -67,10 +67,10 @@ def by_line(src, lean, W, dry=False):
             seen.add((w['yt'], i))
             order.append(i)
             U, _ = LA.units(it)
-            want = [u['k'] for u in U if u['rom'] and not u['head']]
+            want = [u['k'] for u in U if u['rom'] and not u['title']]   # a title line without a time does not by itself list a verse: the aligner is what finds it
             occ, ino = M['lines'].get(i, []), M.get('inorder', {}).get(i, [])
-            good, fill = LA.merge(occ, ino, {u['k']: len(u['rom']) for u in U}, heads={u['k'] for u in U if u['head']})
-            good, split = LA.split_swallowed(good, {u['k']: len(u['rom']) for u in U}, {u['k'] for u in U if u['head']})
+            good, fill = LA.merge(occ, ino, {u['k']: len(u['rom']) for u in U})
+            good, split = LA.split_swallowed(good, {u['k']: len(u['rom']) for u in U})
             n['split'] += len(split)
             n['lines'] += len(want); n['singings'] += len(good); n['dropped'] += len(occ) - len([o for o in good if o[4] in ('every', 'low')])
             n['from in-order'] += len([o for o in fill if o[4] == 'inorder']); n['low'] += len([o for o in fill if o[4] == 'low'])

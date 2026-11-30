@@ -41,7 +41,7 @@ commentary.
   writer, line id, Ang, line and type (`python3 source/shabados.py --extract --db DB`).
 - `source/shabados.py` — reads the extract (or the database): its Granth lines (legacy ASCII Gurmukhi) → Unicode with the Sukhmani Sahib's
   converter (`tools/works/sukhmani-sahib/source/gurmukhi.py`) and the writing standard; the vishraam marks, the spacer and
-  the small numerals under some headings are left out (`reconciliation.md` §2).
+  the small numerals under some title lines are left out (`reconciliation.md` §2).
 - `source/make.py` — the database → `text.txt` (the verses, parts, sections, topics, the two taken banis) and `partitions.json`
   (the writers and the Angs).
 - `source/check.py` — the checks of `reconciliation.md`: the structure, the taken banis equal to the database, and the
@@ -62,7 +62,7 @@ Rebuild: `python3 tools/works/guru-granth-sahib/source/make.py && python3 tools/
 - **A verse** is one shabad, or one pauri or salok of a composition, its lines (pangtis) as the Granth prints them, each
   ending with ॥ (or its number mark). Headings (ਸਿਰੀਰਾਗੁ ਮਹਲਾ ੧ ॥, ੴ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ॥) are lines of the verse they head.
   Types: shabad, salok, pauri, rahao (the rahao of a bani cut into pauris: Patti, Oankar, Thiti, Sidh Gosht), pad (a stanza
-  of the Bara Mahas, the Ruti, the Gatha, the Phunhe, the Chaubole), swayya; and those of the Japji (mool, heading).
+  of the Bara Mahas, the Ruti, the Gatha, the Phunhe, the Chaubole), swayya; and those of the Japji (mool, title).
 - **Ids:** `<Ang>.<k>`: the Ang the verse begins on and its place among this text's own verses beginning there (`14.1`,
   `14.2`, the So Dar `8.1`); taken verses keep their ids (`mool`, `p1`, `a01.p1`). Permanent.
 - **Numbering:** a verse is cited by its Ang and its place on it (`cite`: `by` sec.n, `sec` Ang): "Shabad 14.2",
@@ -78,7 +78,7 @@ Rebuild: `python3 tools/works/guru-granth-sahib/source/make.py && python3 tools/
   in the Granth's order, read on their own) and by **Ang** (for each of the 1,430 Angs, the verse its first line is in and which line of it: an Ang opens at that line, and the reader's footer names the Ang of the line at the top of the screen).
   How a writer is settled: `reconciliation.md` §6.
 - **Topics:** every shabad, and every salok and swayya of the closing compositions, by its first line (as the Japji's);
-  a composition (a vaar, a bani of pauris or stanzas) once, at its start, by the heading that names it (ਆਸਾ ਮਹਲਾ ੧ ॥, never
+  a composition (a vaar, a bani of pauris or stanzas) once, at its start, by the title line that names it (ਆਸਾ ਮਹਲਾ ੧ ॥, never
   ੴ … or a label inside it such as ਸਲੋਕੁ ਮਃ ੧ ॥); the English in plain letters (`tools/text/standard.py` → `plain`).
 - **Banis** (the view `bani`, made by `make.py`): every work that takes a run of this text and the Japji and Sukhmani, each
   with its verses, in the Granth's order; found by name in the Granth's search (`docs/PLAYBOOK.md` §6).

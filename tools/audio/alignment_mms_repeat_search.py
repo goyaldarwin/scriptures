@@ -6,7 +6,7 @@ grammar of how a shabad is sung, and a Viterbi search over MMS's frame-by-frame 
 through it:
 
   - a pada (the lines up to a ॥n॥) is sung line by line; a line may be sung again, the pada may start again from any of
-    its earlier lines, and a line may be left out at a cost (a heading — ਮਹਲਾ, ਸਲੋਕੁ, ੴ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ … — at none);
+    its earlier lines, and a line may be left out at a cost, a title line (ਮਹਲਾ, ਸਲੋਕੁ, ੴ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ …) like any other: every line of a verse is read;
   - the rahao (the lines up to ॥੧॥ ਰਹਾਉ ॥) may open the song and follows each pada, and is sung as often as liked;
   - after a pada and its rahao comes the next pada, or a later one at a cost; so do opening on a later pada and ending
     before the last (a stanza sung on its own);
@@ -16,8 +16,7 @@ through it:
     heard about as well as anything else could be, and the frames between a line's letters cost a little more than the
     filler's quiet ones, so a line does not stretch over the music around it.
 
-`inorder=True` is the plain forced alignment of METHOD.md step 2 instead: every line once, in the text's order (headings
-optional), with a filler between lines; its starts are each line's first singing in the text's order.
+`inorder=True` is the plain forced alignment of METHOD.md step 2 instead: every line once, in the text's order, with a filler between lines; its starts are each line's first singing in the text's order.
 
 Results are line occurrences [line index, start s, end s, score], score the mean probability of the line's letters over
 their frames (as torchaudio's MMS_FA scores a word). `read()` gives the letters MMS hears (its most likely letter at each
@@ -28,7 +27,6 @@ try: import numpy as np            # the search needs it; the merge's helpers (u
 except ImportError: np = None      # checks run them where numpy is not installed
 
 END = re.compile(r'॥\s*[੦-੯0-9]+\s*॥')
-HEAD = ('ਮਹਲਾ', 'ਮਃ', 'ੴ', 'ਸਲੋਕੁ', 'ਸਲੋਕ', 'ਪਉੜੀ', 'ਪਵੜੀ', 'ਛੰਤੁ', 'ਛੰਤ', 'ਘਰੁ', 'ਬਾਣੀ', 'ਅਸਟਪਦੀ', 'ਡਖਣਾ', 'ਦੁਪਦੇ', 'ਤਿਪਦੇ', 'ਚਉਪਦੇ', 'ਪੰਚਪਦੇ', 'ਵਾਰ')
 NEG = -1e30
 # the search's costs, in log-probability: tuned on the Shabad Guru pilot's emissions (scriptures-data experiments/kirtan),
 # against the lines read from MMS's letters and starts heard in 5-s windows (that source's repair.md)
@@ -51,25 +49,13 @@ def rom(s):
     while w and w[-1] in ('rahau', 'duja', 'duji'): w.pop()
     return ''.join(w)
 
-NUMBERED = ('ਮਹਲਾ', 'ਮਃ', 'ਘਰੁ')   # a heading only with its number (ਮਹਲਾ ੫, ਘਰੁ ੩): ਸੋ ਘਰੁ ਕੇਹਾ and ਦਰ ਘਰ ਮਹਲਾ ਸੇਜ are sung
-DIGITS = re.compile(r'^[੦-੯0-9]+$')
-def is_head(line):
-    """A heading (ਸਿਰੀਰਾਗੁ ਮਹਲਾ ੧ ਘਰੁ ੩ ॥, ਸਲੋਕੁ ਮਃ ੧ ॥, ੴ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ॥, ਪਉੜੀ ॥), which the search may pass over at no
-    cost: a short line without a closing number that holds one of HEAD as a whole word (never inside a word: ਸਵਾਰੇ is not ਵਾਰ,
-    the owner's Japji 27, whose ਗਾਵਹਿ ਈਸਰੁ ਬਰਮਾ ਦੇਵੀ ਸੋਹਨਿ ਸਦਾ ਸਵਾਰੇ was passed over so), NUMBERED ones only before their
-    number; or a line of one or two words."""
-    if END.search(line): return False
-    w = [x.rstrip('॥') for x in line.split() if x != '॥']
-    hit = any((x in NUMBERED and j + 1 < len(w) and DIGITS.match(w[j + 1])) or (x not in NUMBERED and x in HEAD) or x.startswith('ੴ') for j, x in enumerate(w))
-    return (hit and len(line.split()) <= 11) or len(w) <= 2
-
 def units(item):
-    """The verse's lines as sung units: [{"k", "rom", "head", "rahao", "group"}] and the groups: padas and rahao blocks,
+    """The verse's lines as sung units: [{"k", "rom", "title", "rahao", "group"}] ("title": a line the work's source marks as naming the raag, writer or form: item "tl") and the groups: padas and rahao blocks,
     in the text's order ({"kind": "pada"|"rahao", "lines": [k, …]})."""
     v, t = item['v'], item.get('t') or item['v']
-    U, groups, cur = [], [], []
+    U, groups, cur, tl = [], [], [], set(item.get('tl') or ())
     for k, (g, tr) in enumerate(zip(v, t)):
-        u = {'k': k, 'rom': rom(tr), 'head': is_head(g), 'rahao': False}
+        u = {'k': k, 'rom': rom(tr), 'title': k in tl, 'rahao': False}
         U.append(u); cur.append(k)
         if END.search(g):
             kind = 'rahao' if 'ਰਹਾਉ' in g else 'pada'
@@ -107,7 +93,7 @@ class Graph:
             if rah:
                 for pi in range(-1, len(padas)):         # -1: the opening (sthai), before the first pada
                     rb = rah[0] if pi < 0 else rahao_after(pi)
-                    rks = [k for k in sung(rb['lines']) if not U[k]['head']]   # a heading before the rahao is not sung with it
+                    rks = [k for k in sung(rb['lines']) if not U[k]['title']]   # a title line before the rahao is not sung again with it
                     for k in rks: M[('r', pi, k)] = add(k, ('r', pi))
                     self.rcopies.append((pi, rks))
         n = len(inst); self.inst = inst
@@ -117,30 +103,22 @@ class Graph:
         if inorder:
             order = [k for g in groups for k in sung(g['lines'])]
             for i, k in enumerate(order):
-                for j in range(i + 1, len(order)):          # the next line, or past headings (not always sung) to the line after
-                    edge(('t', k), ('t', order[j]))
-                    if not U[order[j]]['head']: break
-                if all(U[x]['head'] for x in order[:i]): start[M[('t', k)]] = -p['enter']
+                if i + 1 < len(order): edge(('t', k), ('t', order[i + 1]))          # the next line: every line of a verse is read
+                if i == 0: start[M[('t', k)]] = -p['enter']
             final[:] = NEG
-            last = max(i for i, k in enumerate(order) if not U[k]['head'])
-            for k in order[last:]: final[M[('t', k)]] = 0.0
+            final[M[('t', order[-1])]] = 0.0
         else:
-            def firsts(ks):     # where a group may be entered: its first line, or a later one when the lines before are headings
-                out = []
-                for k in ks:
-                    out.append(k)
-                    if not U[k]['head']: break
-                return out
+            firsts = lambda ks: ks[:1]     # a group is entered at its first line
             for pi, g in enumerate(padas):
                 ks = sung(g['lines'])
                 for i, k in enumerate(ks):
-                    for j in range(i + 1):                                  # again: this line or an earlier one of the pada (not a heading)
-                        if not U[ks[j]]['head']: edge(('p', pi, k), ('p', pi, ks[j]))
+                    for j in range(i + 1):                                  # again: this line or an earlier one of the pada
+                        edge(('p', pi, k), ('p', pi, ks[j]))
                     cost = 0.0                                              # on: the next line, or a later one at a cost
                     for j in range(i + 1, len(ks)):
                         edge(('p', pi, k), ('p', pi, ks[j]), cost)
-                        cost += 0.0 if U[ks[j]]['head'] else p['skip']
-                    tail = sum(0.0 if U[x]['head'] else p['skip'] for x in ks[i + 1:])   # lines of the pada left unsung
+                        cost += p['skip']
+                    tail = p['skip'] * len(ks[i + 1:])   # lines of the pada left unsung
                     for (ri, rks) in self.rcopies:
                         if ri == pi and rks: edge(('p', pi, k), ('r', pi, rks[0]), tail)
                     for qi in range(pi + 1, len(padas)):                   # the next pada, or a later one at a cost
@@ -272,13 +250,13 @@ def read_at(em, labels, sec, every=10.0):
         out[-1][1] += c
     return out
 
-def merge(every, inorder, lens, thr=0.35, heads=()):
+def merge(every, inorder, lens, thr=0.35):
     """The singings to keep: [line, start, end, score, how]. The search for every singing where it scores thr or more
     ("every"), and for a line it left out, the in-order alignment's singing ("inorder") where the kept singings of the
     lines before and after it in the text (the nearest each side) start before and after it: the in-order alignment is
     right where the song goes through the verse in order, and this keeps it only there. A singing's end is cut to the next
     singing's start and to 2.5 times the line's length at the song's pace (a line's last letter can be matched far off,
-    over music). lens: letters per line; heads: the heading lines. Returns (kept, those added: "low" and "inorder")."""
+    over music). lens: letters per line. Returns (kept, those added: "low" and "inorder")."""
     def trim(occ):
         occ = sorted(occ, key=lambda o: o[1])
         pace = sorted((o[2] - o[1]) / max(1, lens[o[0]]) for o in occ) or [0.25]
@@ -297,7 +275,7 @@ def merge(every, inorder, lens, thr=0.35, heads=()):
     # it; a verse's first line (none before) when the next line's first singing follows it within GAP s, its last line
     # when it follows the line before's within GAP s of that singing's end; its end cut to the next kept singing's start
     LOW, GAP = 0.2, 4.0
-    low = sorted([o[:4] + ['low'] for o in every if LOW <= o[3] < thr and o[0] not in first and o[0] not in heads], key=lambda o: o[1])   # a heading is passed over freely: not rescued
+    low = sorted([o[:4] + ['low'] for o in every if LOW <= o[3] < thr and o[0] not in first], key=lambda o: o[1])
     gend = {}
     for o in good: gend.setdefault(o[0], o[2])
     for o in trim(low) if low else []:
@@ -319,12 +297,12 @@ def merge(every, inorder, lens, thr=0.35, heads=()):
             fill.append(o[:4] + ['inorder'])
     return sorted(good + fill, key=lambda o: o[1]), fill
 
-def split_swallowed(kept, lens, heads=()):
+def split_swallowed(kept, lens):
     """A singing that swallowed the lines before it (the owner, Japji 27 in Sehaj Path Kirtan: ਗਾਵਹਿ ਈਸਰੁ ਬਰਮਾ was never
     found, and the next line, ਗਾਵਹਿ ਇੰਦ, held 16 s, both lines' singing, so the page jumped over it): where lines of the text
     have no singing yet, the singing of the next line found starts within 1.5 s of the end of the one before them, and it
     lasts more than 1.6 times its own length at the song's pace, that singing is shared by length among the lines it
-    swallowed and its own line, in the text's order. A heading (ਮਹਲਾ …) is never given a share; a line sung before (a pada
+    swallowed and its own line, in the text's order. A line sung before (a pada
     before the rahao came back) is not missing. kept: merge's singings [line, start, end, score, how], in time order;
     lens: letters per line. Returns (kept, the singings added, how "split")."""
     occ = sorted(kept, key=lambda o: o[1])
@@ -335,7 +313,7 @@ def split_swallowed(kept, lens, heads=()):
         a = out[-1] if out else None
         if a and b[0] > a[0] + 1:
             sung = {o[0] for o in out}
-            miss = [k for k in range(a[0] + 1, b[0]) if k not in sung and k not in heads]
+            miss = [k for k in range(a[0] + 1, b[0]) if k not in sung]
             if miss and b[1] - a[2] < 1.5 and b[2] - b[1] > 1.6 * m * max(1, lens[b[0]]):
                 share = miss + [b[0]]; tot = sum(max(1, lens[k]) for k in share); t, d = b[1], b[2] - b[1]
                 for k in share:

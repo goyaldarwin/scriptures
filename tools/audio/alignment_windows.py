@@ -15,7 +15,7 @@ A song whose transcript placed too few of its verses to cut windows by (fast sin
 its whole stretch (recordings.json start/end), holding every verse from the recording's "from" to its "to" (else the work's
 first and last), less those --skip names (verses the recording does not sing), each with its rough start where it has one.
 A source timed line by line (source.json "alignment": "repeat-search", kirtan: tools/audio/alignment_mms_repeat_search.py) is always cut this way, needs no
-transcript, and its windows also carry the verses' text ("items": [{"id", "v", "t"}]) for the line-by-line search. A
+transcript, and its windows also carry the verses' text ("items": [{"id", "v", "t", "tl": its title lines}]) for the line-by-line search. A
 track over LONG seconds is cut into overlapping pieces instead, each with the verses its stretch may sing and its "core",
 the stretch it answers for (alignment_mms.py).
 """
@@ -64,10 +64,10 @@ def main(src, whole=False, skip=()):
                         out.append({'yt': tr['yt'], 'a': round(a1, 2), 'b': round(b1, 2), 'core': [round(t, 2), round(min(b0, t + PIECE), 2)],
                                     'keep': [IT[i]['id'] for i in mine if t <= pos[i] < t + PIECE] or [IT[mine[0]]['id']],
                                     'lines': [{'id': IT[i]['id'], 'rom': rom(IT[i].get('t') or []), 'rough': None} for i in mine],
-                                    'items': [{'id': IT[i]['id'], 'v': IT[i]['v'], 't': IT[i].get('t') or IT[i]['v']} for i in mine]})
+                                    'items': [{'id': IT[i]['id'], 'v': IT[i]['v'], 't': IT[i].get('t') or IT[i]['v'], **({'tl': IT[i]['tl']} if IT[i].get('tl') else {})} for i in mine]})
                         t += PIECE
                     continue
-                out[-1]['items'] = [{'id': IT[i]['id'], 'v': IT[i]['v'], 't': IT[i].get('t') or IT[i]['v']} for i in idx]
+                out[-1]['items'] = [{'id': IT[i]['id'], 'v': IT[i]['v'], 't': IT[i].get('t') or IT[i]['v'], **({'tl': IT[i]['tl']} if IT[i].get('tl') else {})} for i in idx]
             continue
         idx = list(range(ID[tr['first']], ID[tr['last']] + 1))
         rough = {i: au['at'][IT[i]['id']][1] for i in idx if IT[i]['id'] in au['at'] and au['at'][IT[i]['id']][0] == ti}

@@ -209,6 +209,11 @@ def main(argv):
             topics.append({'id': x['id'], **pratik(names or x['v'][0])}); comp_open = x['part']
         items.append(x)
     write(items, topics)
+    # the lines the database marks as naming the raag, the writer or the form (its line types 1 and 2), by verse: the export puts them on
+    # the verse ("tl") and the aligner reads them there, never guessing a title line from its words
+    tl = {x['id']: [k for k, l in enumerate(x['lines']) if l['type'] in (1, 2)] for x in items if 'take' not in x}
+    with open(os.path.join(WORK, 'title-lines.json'), 'w', encoding='utf-8') as f:
+        f.write(json.dumps({k: v for k, v in tl.items() if v}, ensure_ascii=False, separators=(',', ':')).replace('],"', '],\n"') + '\n')
     vw = views(U, items)
     # one writer's or one Ang's entry per line, so the file reads and diffs line by line
     with open(os.path.join(WORK, 'partitions.json'), 'w', encoding='utf-8') as f:

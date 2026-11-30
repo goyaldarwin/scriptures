@@ -157,6 +157,11 @@ def export(wid, lib):
     work = {k: v for k, v in M.items() if k not in BYID and k not in BUILD_ONLY}
     need(M['partitions'][0].get('kind') == 'book' and all(p.get('kind') in ('plan', 'grouping') for p in M['partitions'][1:]), f'{wid}/work.json: partitions are the book\'s own first, then plans and groupings')
     work['partitions'] = [{**M['partitions'][0], 'list': [{k: v for k, v in p.items() if k != 'key'} for p in M['partitions'][0]['list']]}] + M['partitions'][1:]
+    tlf = os.path.join(HERE, wid, 'title-lines.json')   # a verse's title lines (the lines that name its raag, writer or form), where the work's source marks them
+    if os.path.exists(tlf):
+        TL = json.load(open(tlf, encoding='utf-8')); need(set(TL) <= {it['id'] for it in items}, f'{wid}/title-lines.json names a verse the work does not have')
+        for it in items:
+            if it['id'] in TL: need(all(0 <= k < len(it['v']) for k in TL[it['id']]), f"{wid}/title-lines.json: {it['id']} has no such line"); it['tl'] = TL[it['id']]
     work['items'] = items; work['topics'] = topics
     old = os.path.join(lib.out, WP, 'work.json')   # keep the sources list that build.py registered
     if os.path.exists(old) and 'sources' in (o := json.load(open(old, encoding='utf-8'))): work['sources'] = o['sources']   # a work not on the shelf has none
