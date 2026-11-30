@@ -24,7 +24,8 @@ class LibraryError(Exception): pass
 def _named(w):
     """A work's blue titles: its topics and its verses' own titles, as {id, hi, en, pa?} in reading order."""
     at = {x['id']: n for n, x in enumerate(w['items'])}
-    return sorted(list(w.get('topics', [])) + [dict(x['vt'], id=x['id']) for x in w['items'] if x.get('vt')], key=lambda t: at.get(t['id'], -1))
+    tp = {t['id'] for t in w.get('topics', [])}   # where a topic begins at a titled verse, the topic's name is the blue title
+    return sorted(list(w.get('topics', [])) + [dict(x['vt'], id=x['id']) for x in w['items'] if x.get('vt') and x['id'] not in tp], key=lambda t: at.get(t['id'], -1))
 
 def _need(ok, msg):
     if not ok: raise LibraryError(msg)
@@ -214,7 +215,7 @@ def check_work(lib, leaf, LANGS):
         _need(re.fullmatch(r'[a-z0-9_]+', k) and _bi(t.get('name')) and (_bi(t['short']) if 'short' in t else True), f"{name}: type {k!r} needs name {{hi, en}} (and a bilingual short if given)")
     for t in _named(w): _need(t['id'] in ID and _bi({'hi': t['hi'], 'en': t['en']}), f"{name}: topic {t} is invalid")
     tp = [ids.index(t['id']) for t in _named(w) if t['id'] in ID]
-    _need(tp == sorted(set(tp)), f"{name}: topics must be in reading order, and a verse has one blue title at most (a topic or its own verse title)")
+    _need(tp == sorted(set(tp)), f"{name}: topics must be in reading order, one per verse at most")
     for p in (p for p in w['partitions'] if p['kind'] == 'plan'):
         _need(len(p['end']) == p['n'], f"{name}: plan {p['id']} has {len(p['end'])} ends for {p['n']} days")
         pos = [ids.index(e) if e in ID else -1 for e in p['end']]

@@ -1431,15 +1431,15 @@ async def main():
             document.getElementById('v' + ID['a19.salok']).scrollIntoView(); await new Promise(r => setTimeout(r, 300)); updateHeader();
             const t = $('#rMid .ml').textContent; show('home'); return [atPage(ID['a19.salok']), t]; })()""")
         check('Sri Guru Granth Sahib: a Sukhmani verse shows the Ang it is on in the footer (288), not Ang 0', fa[0] == 288 and '288' in fa[1].replace('२', '2').replace('८', '8'), fa)
-        # Gurbani's headings in Gurmukhi with ਪੰ (the owner): the part, the section and the verse type over the Gatha read in Punjabi;
+        # Gurbani's headings in Gurmukhi with ਪੰ (the owner): the part, the named bani and the verse type over the Salok Sahaskriti read in Punjabi;
         # with En, in English; the setting is put back
         ph = await ev("""(async () => { const L0 = JSON.stringify(S.settings.layers); await openWork('guru-granth-sahib', true); show('home');
-            const look = async (pa, en) => { S.settings.layers.pa = pa; S.settings.layers.e = en; openReader('k', ID['1360.4']); await new Promise(r => setTimeout(r, 500));
-              const v = document.getElementById('v' + ID['1360.4']); let h = v.previousElementSibling, got = [];
+            const look = async (pa, en) => { S.settings.layers.pa = pa; S.settings.layers.e = en; openReader('k', ID['1353.1']); await new Promise(r => setTimeout(r, 500));
+              const v = document.getElementById('v' + ID['1353.1']); let h = v.previousElementSibling, got = [];
               while (h && h.matches('.part-h, .topic-h, .vtype')){ got.unshift(h.textContent.trim()); h = h.previousElementSibling; } return got; };
             const pa = await look(true, false), en = await look(false, true); S.settings.layers = JSON.parse(L0); save(); show('home');
             return {pa, en}; })()""")
-        check('Gurbani headings: with ਪੰ the part, section and verse type are in Gurmukhi (ਗਾਥਾ · ਮਹਲਾ 5 ਗਾਥਾ · ॥ ਪਦ ॥); with En in English', ph['pa'] == ['ਗਾਥਾ', 'ਮਹਲਾ 5 ਗਾਥਾ', '॥ ਪਦ ॥'] and ph['en'][0] == 'Gatha' and ph['en'][-1] == '॥ Stanza ॥', ph)
+        check('Gurbani headings: with ਪੰ the part, the named bani and the verse type are in Gurmukhi (ਸਲੋਕ ਸਹਸਕ੍ਰਿਤੀ · ਸਲੋਕ ਸਹਸਕ੍ਰਿਤੀ (ਮਹਲਾ 1) · ॥ ਸਲੋਕ ॥); with En in English', ph['pa'] == ['ਸਲੋਕ ਸਹਸਕ੍ਰਿਤੀ', 'ਸਲੋਕ ਸਹਸਕ੍ਰਿਤੀ (ਮਹਲਾ 1)', '॥ ਸਲੋਕ ॥'] and ph['en'][:2] == ['Salok Sahaskriti', 'Salok Sahaskriti (Mahala 1)'] and len(ph['en']) == 3, ph)
         # a timing flag (set with ⚑; ⋮ has nothing about timing): only that verse joins the to-hear list (seen in timing mode); the
         # blue dot on ▶ shows it is marked; it leaves the list once its start is set
         fg = await ev("""(async () => { const k0 = JSON.stringify(S.timing.flags); await openWork('manas', true); await loadSources(); show('home');

@@ -77,11 +77,18 @@ Rebuild: `python3 tools/works/guru-granth-sahib/source/make.py && python3 tools/
   classified by **writer** (the Gurus, the Bhagats, the Bhatts, Satta and Balwand and Baba Sundar; each writer's verses
   in the Granth's order, read on their own) and by **Ang** (for each of the 1,430 Angs, the verse its first line is in and which line of it: an Ang opens at that line, and the reader's footer names the Ang of the line at the top of the screen).
   How a writer is settled: `reconciliation.md` §6.
-- **Topics:** every shabad, and every salok and swayya of the closing compositions, by its first line (as the Japji's);
-  a composition (a vaar, a bani of pauris or stanzas) once, at its start, by the title line that names it (ਆਸਾ ਮਹਲਾ ੧ ॥, never
-  ੴ … or a label inside it such as ਸਲੋਕੁ ਮਃ ੧ ॥); the English in plain letters (`tools/text/standard.py` → `plain`).
-- **Banis** (the view `bani`, made by `make.py`): every work that takes a run of this text and the Japji and Sukhmani, each
-  with its verses, in the Granth's order; found by name in the Granth's search (`docs/PLAYBOOK.md` §6).
+- **The named banis** (`banis.json`, the owner's list): the compositions the Granth names in a title line (ਅਨੰਦੁ, ਪਟੀ, ਵਾਰ,
+  ਥਿਤੀ, ਸਦੁ) or the Panth knows by a name of its own (Lavan, Asa Di Vaar, Shabad Hazare), a single shabad too; a form
+  (Ashtpadiyan, Chhant) is none. Each has its name (the common one), its author (`by`), and the runs of verses it is, by
+  their first and last ids; they stand in author groups, in the Granth's order within each. An entry's id is the id of
+  the work that offers the bani on its own, where there is one, and `make.py` refuses a list whose bani is not that
+  work's verses or whose banis share a verse. The list is both:
+  - **the topics:** a bani's name, with its author in brackets, is the blue title at the first verse of each of its runs
+    (`"topic": false` where the part's own name already says it: the Japji, So Dar, the closing parts);
+  - **the Bani partition** (`partitions.json`): the author groups, a bani under its author's name without the brackets.
+- **Verse titles:** every shabad, and every salok and swayya of the closing compositions, by its first line; a shabad
+  with its saloks that is no named bani, at its first verse, by that verse's first line; the English in plain letters
+  (`tools/text/standard.py` → `plain`).
 
 ## Introduction
 `intro` in `library/index.json`, from Wikipedia's "Guru Granth Sahib" (above); it states only what that article and the
