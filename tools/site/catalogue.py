@@ -152,16 +152,16 @@ def pending():
                     note('recording line by line, verses to hear')
                 for x in s.get('pending') or []: todo.append(f"recording {s['id']}: {x}")
                 if s.get('pending'): note('recording: for the owner to decide')
-        # reconciliation.md → "The recording": verses its recording sings as another written witness prints them; the text is to
-        # follow it (docs/PLAYBOOK.md §3), with its meanings and word meanings
+        # reconciliation.md → "The recording": verses its recording sings as another written witness prints them; the text
+        # changes only when a second written source, independent of that one, agrees (docs/PLAYBOOK.md §3, the witness rule)
         rc = os.path.join(WORKS, wid, 'reconciliation.md')
         if os.path.exists(rc):
             sec = open(rc, encoding='utf-8').read().split('## The recording', 1)
             m = re.search(r'Sung with words that another written witness prints[^:]*: ([^\n]*)', sec[1]) if len(sec) > 1 else None
-            if m and '/aarti/' in leaf['path']:   # an āratī follows its recording; a chālīsā keeps its base, the sung word recorded (PLAYBOOK §3)
+            if m:   # an āratī and a chālīsā alike
                 ids = re.findall(r'`([^`]+)`', m.group(1))
-                todo.append(f"the text to follow its recording in {len(ids)} verse{'s' if len(ids) > 1 else ''} ({', '.join(ids)}), with their meanings")
-                note('text to follow its recording')
+                todo.append(f"sung as one written witness prints it in {len(ids)} verse{'s' if len(ids) > 1 else ''} ({', '.join(ids)}): a second independent written source decides whether the text changes")
+                note('sung as one written witness prints it: a second written source to find')
         if not leaf.get('intro'): todo.append('no About introduction'); note('no About introduction')
         if n > 50 and not w.get('topics') and not any(x.get('vt') for x in w['items']): todo.append('no topics'); note('no topics')
         rows.append(f"| {leaf['title']['en']} (`{wid}`) | {n} | {'; '.join(todo) or '—'} |")

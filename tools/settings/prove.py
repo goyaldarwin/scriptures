@@ -36,6 +36,36 @@ WORK_PROOFS = [   # (the rule, a work's settings that break it)
     ('every setting is declared in the schema', dict(work('shiv-chalisa'), colour='red')),
     ('a work that replaces its shelf\'s value says why', dict(work('ganesh-aarti'), types={}))]
 
+# ---- one work, checked in a copy of its library folder with one thing broken ----
+import shutil, tempfile
+PATH = 'hinduism/aarti/ganesha/ganesh-aarti'; LEAF = {'id': 'ganesh-aarti', 'work': 'ganesh-aarti', 'path': PATH}
+LANGS = json.load(open(os.path.join(REPO, 'library', 'glossary', 'languages.json'), encoding='utf-8'))
+def check_broken(brk):
+    """The refusal library.check_work gives the Ganesh aarti with brk(work) applied (None: no refusal, or none when unbroken)."""
+    with tempfile.TemporaryDirectory() as tmp:
+        os.symlink(os.path.join(REPO, 'library', 'glossary'), os.path.join(tmp, 'glossary'))
+        shutil.copytree(os.path.join(REPO, 'library', PATH), os.path.join(tmp, PATH))
+        wp = os.path.join(tmp, PATH, 'work.json'); w = json.load(open(wp, encoding='utf-8')); brk(w)
+        json.dump(w, open(wp, 'w', encoding='utf-8'), ensure_ascii=False)
+        return refused(library.check_work, tmp, LEAF, LANGS)
+def line(w, f): w['items'][1]['v'][0] = f(w['items'][1]['v'][0])
+def danda(w): w['items'][0]['v'][1] = w['items'][0]['v'][1].replace('॥', '।।')
+def translit(w): w['items'][0]['t'][0] = 'jay ganesh'
+def comma(w): line(w, lambda s: s.replace(' ', ', ', 1))
+def title(w): w['title']['hi'] = 'गणेश जी की आरती'
+def accents(w): w['title']['en'] = 'Jaya Gaṇeśa'
+def language(w): w['lang'] = 'xx'
+def topic(w): w['topics'][0]['id'] = 'no.such.verse'
+import unicodedata
+WORK_FILE_PROOFS = [
+    ('॥ is one character, never two dandas', danda),
+    ('the transliteration is made from the verse, never typed', translit),
+    ("an aarti's verse has no comma", comma),
+    ('an aarti is titled by its opening words', title),
+    ('English titles are in plain spelling, without accents', accents),
+    ('every work has a language the library knows', language),
+    ('a topic starts at a verse the work has', topic)]
+
 def refused(f, *a):
     try: f(*a)
     except (SystemExit, library.LibraryError) as e: return str(e)
@@ -50,4 +80,9 @@ if __name__ == '__main__':
     for rule, m in WORK_PROOFS:
         r = refused(settings.work, m)
         print(('held    ' if r else 'NOT HELD') + ' | ' + rule + (' | ' + r[:110] if r else '')); bad += not r
-    print(f'{len(SHELF_PROOFS) + len(WORK_PROOFS) - bad} of {len(SHELF_PROOFS) + len(WORK_PROOFS)} rules proved held'); sys.exit(1 if bad else 0)
+    base = check_broken(lambda w: None); assert base is None, f'the unbroken work is refused: {base}'
+    for rule, brk in WORK_FILE_PROOFS:
+        r = check_broken(brk)
+        print(('held    ' if r else 'NOT HELD') + ' | ' + rule + (' | ' + r[:110] if r else '')); bad += not r
+    n = len(SHELF_PROOFS) + len(WORK_PROOFS) + len(WORK_FILE_PROOFS)
+    print(f'{n - bad} of {n} rules proved held'); sys.exit(1 if bad else 0)
