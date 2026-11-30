@@ -1,6 +1,6 @@
 """Windows for Meta's MMS forced aligner (tools/audio/METHOD.md, step 2), from a recording's rough starts (step 1).
 
-    python3 tools/audio/alignment_windows.py tools/works/<work>/audio/<source>     → <source>/mms/windows.json
+    python3 tools/audio/alignment_windows.py tools/works/<work>/audio/<source>     → <source>/alignment/windows.json
 
 Each recording's verses (its tracks' first … last in library/<work>/audio/<source>.json) are cut into windows of about
 WIN seconds of the rough starts (Whisper's, matched to the text). A window also holds the verse before and the verse after,

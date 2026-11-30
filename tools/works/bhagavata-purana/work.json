@@ -108,6 +108,34 @@
      "en": "Skandh 12"
     }
    ]
+  },
+  {
+   "id": "S",
+   "kind": "plan",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "सप्ताहपारायण",
+    "en": "7-day"
+   },
+   "long": {
+    "hi": "सप्ताहपारायण (७ दिन)",
+    "en": "Saptah Parayan (7 days)"
+   },
+   "unit": {
+    "hi": "दिन",
+    "en": "Day"
+   },
+   "n": 7,
+   "end": [
+    "3.22.iti",
+    "5.14.iti",
+    "7.15.iti",
+    "10.3.iti",
+    "10.54.iti",
+    "11.13.iti",
+    "12.13.iti"
+   ]
   }
  ],
  "types": {
@@ -164,32 +192,5 @@
   "en": "Prasang"
  },
  "load": "parts",
- "words": "partial",
- "plans": [
-  {
-   "id": "S",
-   "name": {
-    "hi": "सप्ताहपारायण",
-    "en": "7-day"
-   },
-   "long": {
-    "hi": "सप्ताहपारायण (७ दिन)",
-    "en": "Saptah Parayan (7 days)"
-   },
-   "unit": {
-    "hi": "दिन",
-    "en": "Day"
-   },
-   "n": 7,
-   "end": [
-    "3.22.iti",
-    "5.14.iti",
-    "7.15.iti",
-    "10.3.iti",
-    "10.54.iti",
-    "11.13.iti",
-    "12.13.iti"
-   ]
-  }
- ]
+ "words": "partial"
 }

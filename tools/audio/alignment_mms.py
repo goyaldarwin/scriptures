@@ -1,7 +1,7 @@
 """Exact verse starts and ends with Meta's MMS forced aligner (tools/audio/METHOD.md, steps 2–3), one recording at a time.
 
     ONLY=<video id> DATA_DIR=<clone of scriptures-data> python3 tools/audio/alignment_mms.py tools/works/<work>/audio/<source>
-        → <source>/mms/<video id>.json   {item id: [start, end, score], "_lines": {item id: [[line, start, end, score], …]}}
+        → <source>/alignment/<video id>.json   {item id: [start, end, score], "_lines": {item id: [[line, start, end, score], …]}}
           (seconds in the recording; score 0–1; "_lines": each line of a verse of two lines or more, from the same alignment)
 
 Runs in the `alignment` workflow (free in this public repository); needs ffmpeg and the CPU build of torch/torchaudio 2.8.

@@ -199,6 +199,8 @@ async def main():
                         check(f'{tag}: a start played for under a second is not confirmed', not await ev(f"!!ownAt(IT[{va}].id)"))
                         await ev(go(sb + 0.4, sb + 1.2, sb + 1.9, sa + 0.4))
                         check(f'{tag}: going back confirms nothing', not await ev(f"!!ownAt(IT[{vb}].id)"))
+                        await ev("S.timing.on = true; PL.on = true; PL.t = 0; PL.end = null; PL.snip = null; ytOK = true; PL.hear = null; PL.cur = -1; " + ' '.join(f'ytInfo.t = {x}; tick();' for x in (sa + 0.4, sa + 1.2, sa + 1.9)) + f" stopAudio(); PL.on = true; ytOK = true; ytInfo.t = {sb + 0.4}; tick(); PL.on = false; ytOK = false")
+                        check(f'{tag}: a start played, then a stop, then another verse played: nothing confirmed', not await ev(f"!!ownAt(IT[{va}].id)"))
                         await ev(go(sa + 0.4, sa + 1.2, sa + 1.9, sb + 0.4))
                         check(f'{tag}: a start played for a second, then the next verse: confirmed', await ev(f"!!ownAt(IT[{va}].id)"), await ev('PL.hear'))
                         check(f'{tag}: a verse confirmed from playing keeps its time, to the tenth of a second', abs(await ev(f"SRC.au.at[IT[{va}].id][1]") - sa) < 0.06, [sa, await ev(f"SRC.au.at[IT[{va}].id][1]")])

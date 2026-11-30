@@ -27,8 +27,8 @@ The method as a whole (rough placement, exact starts, ends, finding and fixing e
    - With `"estimate": true` and no transcript, the verses are spread over the recording by text length, as a starting point for confirming times.
 
 4. **Forced alignment (MMS)**, after the transcript has placed the verses (`METHOD.md`, steps 2–4):
-   - `alignment_windows.py <source>` cuts each recording into windows of about 90 s of the rough starts, overlapping by a verse → `<source>/mms/windows.json` (commit it to the branch the workflow runs on).
-   - The `alignment` workflow (`.github/workflows/alignment.yml`, one free machine per recording, like `transcribe`) runs `alignment_mms.py` → `<source>/mms/<video id>.json`, each verse's start, end and score.
+   - `alignment_windows.py <source>` cuts each recording into windows of about 90 s of the rough starts, overlapping by a verse → `<source>/alignment/windows.json` (commit it to the branch the workflow runs on).
+   - The `alignment` workflow (`.github/workflows/alignment.yml`, one free machine per recording, like `transcription`) runs `alignment_mms.py` → `<source>/alignment/<video id>.json`, each verse's start, end and score.
    - `alignment_merge.py <source> [--lean s]` → `alignment.json` (starts less the lean, ends) and `to-hear.json` (the verses step 4 flags); then `make_timings.py`. Score first: `alignment_score.py <source>` compares MMS's starts and the transcript's alone with the owner's confirmed starts and prints the lean and the table; switch only when MMS is better, and record the figures in the source's `alignment.md` (a run not yet used: `alignment/score.md`, why).
    - `alignment_report.py <source>` writes the recording's `alignment.md` from its files (how its starts were made, how many MMS gives, what is listed to hear, and the score on the owner's starts where he has set 20 or more); `regen_check.py` refuses a recording that uses MMS without one, or whose `alignment.json` and `to-hear.json` differ from what `alignment_merge.py` makes. A verse set by hand (`repair.json`) or by the owner leaves the to-hear list; one a session lists by hand stays (`to-hear.json` → `also`).
 

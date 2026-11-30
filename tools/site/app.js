@@ -1164,18 +1164,19 @@ function confirmVerse(i){ const id = IT[i].id, x = SRC.au.at[id];
   unfrom(id); flagDone(id); save(); if (document.getElementById('v' + i)) rerenderItem(i); syncCheck(); }
 // confirmation from playing (the owner: he plays a verse's start, and where the words and the text agree he moves on): in Audio timing
 // mode a verse whose start was played for a second before the playing moved forward to a later verse is confirmed, as ✓ Confirm does.
-// PL.hear is the verse being heard: {i, t0: the time it was entered at, within a second of its start, max: how far it has played}.
+// PL.hear is the verse being heard: {i, t0: the time it was entered at, within a second of its start, max: how far it has played,
+// w, au: the work and the recording it was heard in}; a stop, another work or another recording forgets it.
 // Going back, a jump inside the verse or less than a second confirms nothing, and nothing is inferred for a verse not played.
 // The time confirmed is the stage's, to the tenth of a second that every confirmed time is kept to.
 function playedOn(to){ const h = PL.hear; PL.hear = null;
-  if (!h || !S.timing.on || !SRC.au || h.max - h.t0 < 1) return;
+  if (!h || !S.timing.on || !SRC.au || h.w !== W || h.au !== SRC.au || h.max - h.t0 < 1) return;   // heard in this work, on this recording
   const a = AUT[PL.t] || [], ka = a.findIndex(x => x[0] === h.i), kb = a.findIndex(x => x[0] === to);
   if (ka >= 0 && kb >= 0 ? kb <= ka : to <= h.i) return;   // forward is later in this recording (a recording may sing the verses in its own order); in another recording, later in the text
   const id = IT[h.i].id; if (ownAt(id) && !fromOf(id) && !FLAGGED.has(id)) return;
   confirmVerse(h.i); }
 function hearing(i, time){ if (!S.timing.on || PL.snip != null){ PL.hear = null; return; }
   const h = PL.hear, k = AUT[PL.t].findIndex(x => x[0] === i), st = k < 0 ? null : AUT[PL.t][k][1];
-  if (!h || h.i !== i) PL.hear = st != null && time - st >= -0.3 && time - st <= 1 ? { i, t0: time, max: time } : null;
+  if (!h || h.i !== i) PL.hear = st != null && time - st >= -0.3 && time - st <= 1 ? { i, t0: time, max: time, w: W, au: SRC.au } : null;
   else if (time >= h.max && time - h.max <= 1.5) h.max = time; else if (time > h.max || time < h.t0 - 0.3) PL.hear = null; }
 function toHear(i){ const id = IT[i].id, A = SRC.au; return !!(S.timing.on && A && A.toHearSet && (((A.toHearSet.has(id) || (A.ordered && !A.to_hear_only && A.ordered.has(id))) && !myStarts()[id]) || FLAGGED.has(id))); }
 // a timing flag (the owner: a listener hears where the recording and the verse part), set with the verse's ⚑ ("Review audio
@@ -1206,7 +1207,7 @@ function unfrom(id){ const f = S.timing.from[tkey()]; if (f){ delete f[id]; if (
    its start, as a verse's Ends now does. No times are shown: a button you set has a saffron circle behind its sign, blue once sent. Each mark
    is a singing of that line ([track, start, line, end]); a tap within 4 s of your mark of the same line is that singing
    again (the new tap wins), a later one another singing (a rahao sung again). ↶ takes back the last line mark of the verse.
-   They go with Publish changes ("lines" in the Timing: issue; tools/audio/apply_confirmed_times.py → confirmed-lines.json) and
+   They go with Publish changes ("lines" in the Timing: issue; tools/audio/apply_confirmed_times.py → confirmed-alignment-lines.json) and
    win over MMS's (tools/audio/METHOD.md step 6). */
 const LINE_MIN = 6;   // more than 5 lines (the owner)
 function myLines(){ return (SRC.au && S.timing.lines[tkey()]) || {}; }
@@ -1324,7 +1325,7 @@ function buildAudio(){
   // a verse timed line by line ("lines") that is sung on further tracks too (a chhant's stanzas, one video each): each such
   // track lights it from its first singing there, so the recording is played as the verse's
   // A.lm: the published lines with the lines set on this phone in place of the owner's published ones for that verse, and
-  // MMS's singings of a line he set on that track left out (as make_timings.py does with confirmed-lines.json)
+  // MMS's singings of a line he set on that track left out (as make_timings.py does with confirmed-alignment-lines.json)
   A.lineSet = {}; A.fwd = {}; A.lm = Object.assign({}, A.lines || {});
   const ML = myLines();
   for (const id in ML){ const mine = ML[id], keys = new Set(mine.map(o => o[0] + ':' + o[2]));
@@ -1671,7 +1672,8 @@ function setCur(i){
   if (el){ el.classList.add('now'); if (!(S.timing.on && inView(el))) keepInView(el); }
   markNear();
 }
-function stopAudio(){ ytPost('pauseVideo'); PL.on = false; PL.snip = null; $('#player').hidden = GP.role !== 'follow'; $('#pJump').hidden = true; document.body.classList.remove('playing'); $$('#rBody .verse.now').forEach(v => v.classList.remove('now')); }
+function stopAudio(){ ytPost('pauseVideo'); PL.on = false; PL.snip = null; PL.hear = null;   // a stop forgets the verse being heard
+  $('#player').hidden = GP.role !== 'follow'; $('#pJump').hidden = true; document.body.classList.remove('playing'); $$('#rBody .verse.now').forEach(v => v.classList.remove('now')); }
 function playing(){ return ytInfo.st === 1 || ytInfo.st === 3; }
 function syncPlayer(){ $('#pPlay').innerHTML = '<svg><use href="#i-' + (playing() ? 'pause' : 'play') + '"/></svg>'; syncRate(); syncStep(); }
 $('#pPlay').onclick = () => { if (playing()) ytPost('pauseVideo'); else ytPost('playVideo'); setTimeout(syncPlayer, 400); };
@@ -1681,8 +1683,9 @@ $('#pClose').onclick = () => { if (GP.role === 'follow') gpLeave(); else stopAud
 function stepVerse(d){ PL.snip = null;
   // in a group's reading (a writer's verses, the bookmarked verses) ⏮ ⏭ go to the group's verse before or after, in whatever recording holds it
   const g = GROUP[PL.org]; if (g && PL.cur >= 0){ let to = null;
-    if (d > 0) to = nextAu(PL.cur + 1, PL.end == null ? IT.length - 1 : PL.end, PL.org); else for (let i = PL.cur - 1; i >= 0; i--) if (g.set.has(i) && hasAu(i)){ to = i; break; }
-    if (to != null){ const whole = PL.whole, msg = PL.endMsg; playedOn(to); PL.stepAt = performance.now(); playFrom(to, PL.end); PL.whole = whole; PL.endMsg = msg; }
+    const one = PL.one;   // after a single verse, the next or previous verse of the group plays alone too
+    if (d > 0) to = nextAu(PL.cur + 1, one || PL.end == null ? IT.length - 1 : PL.end, PL.org); else for (let i = PL.cur - 1; i >= 0; i--) if (g.set.has(i) && hasAu(i)){ to = i; break; }
+    if (to != null){ const whole = PL.whole, msg = PL.endMsg; playedOn(to); PL.stepAt = performance.now(); playFrom(to, one ? to : PL.end); PL.whole = whole; PL.endMsg = msg; }
     return; }
   const a = AUT[PL.t]; const k = a.findIndex(x => x[0] === PL.cur); const n = k + d; if (k >= 0 && n >= 0 && n < a.length){
     const to = a[n][0]; if (PL.one || (PL.end != null && to > PL.end)){ playFrom(to, to); return; }

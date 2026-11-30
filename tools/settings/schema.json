@@ -90,7 +90,7 @@
    "layers": [
     "work"
    ],
-   "why": "the ways the work is cut: the book's own, reading plans, groupings"
+   "why": "the ways the work is cut: the book's own, reading plans (each day's last verse), groupings"
   },
   "sections": {
    "kind": "block",
@@ -120,13 +120,6 @@
     "work"
    ],
    "why": "the name of the work's closing words"
-  },
-  "plans": {
-   "kind": "block",
-   "layers": [
-    "work"
-   ],
-   "why": "where each day of a reading plan ends"
   },
   "removed": {
    "kind": "block",

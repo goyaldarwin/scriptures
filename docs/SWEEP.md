@@ -41,7 +41,7 @@ For each work, write `docs/reviews/sweep/<work id>.md`: what was read, what was 
 - Names take their standard spelling, not a printout's slip. The owner's ruling: साई, not सायि. Look for the whole class: शिर्डी/षिर्डी, -माई/-मायि, जन्मे/जन्में, and every other name that is spelled two ways in the library.
 - **Accents and Vedic marks** (§7 of the owner's list): every Vedic text keeps its svaras as the source prints them, and the transliteration shows them as `docs/PLAYBOOK.md` §3 says. Check that the same mark is the same Unicode character everywhere: no look-alikes, NFC, ꣳ only in the Yajurveda, the avagraha used where the source has it, ॥ as one character, compact verse numbers. Any non-Vedic text with an accent mark is a finding.
 - The standard of `tools/text/standard.py` holds: Pāṇini's nasals in Sanskrit, ॐ, no commas in āratīs, ISO 15919 transliteration made from the verse.
-- In an āratī: the refrain is shown once, the text follows the recording's version, and a stanza the recording leaves out stays in the text untimed.
+- In an āratī: the refrain is shown once, the text takes the recording's order of verses and never a word but by the witness rule (`docs/PLAYBOOK.md` §3), and a stanza the recording leaves out stays in the text untimed.
 
 ### A3. Numbering and hierarchy (owner's 1, 2, 4, 5)
 - Every work is part › section › verse. Write down, for each work, what its levels are in its own tradition, and check that the data follows them. Examples: the Mānas groups by dohā and chaupāī (Doha 106 = the chaupāīs before dohā 106 and the dohā); the Kaṭha by adhyāya.vallī.mantra; Gurbani by Ang and place; a Chālīsā by dohā / chaupāī / closing dohā; a Nāmāvalī by name number. Put this table in `docs/LIBRARY.md`.

@@ -2,10 +2,10 @@
 # in parallel; free here, because this repository is public. Started by hand only (Actions tab, or:
 #   gh api repos/goyaldarwin/scriptures/actions/workflows/alignment.yml/dispatches -X POST -f ref=main
 #     -f inputs[source]=tools/works/<work>/audio/<source id> -f inputs[ids]=<id,id,…> -f inputs[ref]=<branch>).
-# First make <source>/mms/windows.json (tools/audio/alignment_windows.py) on the branch `ref`.
+# First make <source>/alignment/windows.json (tools/audio/alignment_windows.py) on the branch `ref`.
 # The recordings stay private, as in transcription.yml: each job fetches only its own speech-quality copy from
 # goyaldarwin/scriptures-data with the read-only token in DATA_TOKEN, onto its own throwaway machine; the audio is never
-# committed, uploaded or printed. Only the result is kept: <source>/mms/<video id>.json, committed to `ref` (also when a job
+# committed, uploaded or printed. Only the result is kept: <source>/alignment/<video id>.json, committed to `ref` (also when a job
 # runs out of time, so a second run goes on from there). The scripts come from the branch the workflow is run from (`-f ref=`,
 # main unless a pull request's scripts are being tried); the recordings from scriptures-data's `data_ref` (its default branch
 # unless given). At most 256 jobs per run; `per_job` recordings share one job (many short recordings: kirtan), so a run
@@ -120,6 +120,6 @@ jobs:
         run: |
           rm -rf data
           cd src && git config user.name "alignment workflow" && git config user.email "actions@users.noreply.github.com"
-          for v in ${{ matrix.id }}; do [ -f "${{ inputs.source }}/mms/$v.json" ] && git add "${{ inputs.source }}/mms/$v.json"; done
+          for v in ${{ matrix.id }}; do f="${{ inputs.source }}/alignment/$v.json"; [ -f "$f" ] || { echo "::error::no result for $v: $f is missing"; exit 1; }; git add "$f"; done
           git commit -q -m "MMS starts ${{ matrix.id }} (${{ inputs.source }})" || exit 0
           for i in $(seq 1 15); do git pull -q --rebase origin "${{ inputs.ref }}" && git push -q origin "HEAD:${{ inputs.ref }}" && exit 0; sleep $((RANDOM % 40 + 5)); done; exit 1

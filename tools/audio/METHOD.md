@@ -104,7 +104,7 @@ length, forward only (`docs/PLAYBOOK.md` §7).
    verse of the work (`title`: the recording may not sing the verse its title names, or only part of it), when more than
    a quarter of its lines are not found (`unsung`), or when MMS hears letters well after the track's last singing
    (`beyond`: a video of several shabads; its track's `end` is set by hand, the evidence in `repair.md`).
-4. **By ear:** a flagged line is heard in 5-s windows (`repair_clip_check.py`), as in step 5 above. The owner's marks in the app are
+4. **Repair by clip check:** a flagged line is heard in 5-s windows (`repair_clip_check.py`), as in step 5 above. The owner's marks in the app are
    per verse (its first singing) and, in a verse of more than 5 lines, per line (step 6); the other lines are MMS's.
 
 The search's costs (`alignment_mms_repeat_search.py` `P`) were tuned on the Shabad Guru pilot's emissions (`scriptures-data`,
@@ -124,7 +124,7 @@ switch before he has set any start (the Gītā's, the Vālmīki Rāmāyaṇa's):
 
 ## Where it runs
 
-In the public repo's Actions (free), the `alignment` workflow, like `transcribe`, and like it with at most 14 jobs at once, so the checks, the site's
+In the public repo's Actions (free), the `alignment` workflow, like `transcription`, and like it with at most 14 jobs at once, so the checks, the site's
 publishing and the owner's timing submissions are never queued behind it (`docs/PLAYBOOK.md`, "GitHub Actions minutes").
 Many short recordings (kirtan: a few minutes each) share a job (`per_job`, e.g. 25), so a machine's setup (about a minute)
 is paid once per job and a run of 256 jobs holds thousands of recordings. MMS takes about as long as the audio.

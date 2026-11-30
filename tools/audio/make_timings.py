@@ -247,6 +247,8 @@ if own_ids or meta.get('alignment') == 'repeat-search':   # a source timed line 
 # The owner publishes it from the app (apply_confirmed_times.py: "status": "confirmed").
 out = os.path.join(REPO, 'library', meta['work'], 'audio', meta['id'] + '.json')
 os.makedirs(os.path.dirname(out), exist_ok=True)
+STATUSES = ('draft', 'review', 'published', 'confirmed', 'hidden')   # docs/GLOSSARY.md, Status; a recording with none is published
+assert meta.get('status', 'published') in STATUSES, f"{SRC}/source.json: status {meta.get('status')!r} is not one of {STATUSES}"
 doc = {k: meta[k] for k in ('id', 'type', 'title', 'order', 'status') if k in meta}
 # "to_hear": verses whose start is only estimated (placed by text length between heard ones), or, for a draft or a source
 # published for review (source.json "status": "review": the owner confirms it while readers already hear it), every verse not
