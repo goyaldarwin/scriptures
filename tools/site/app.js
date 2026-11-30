@@ -1162,22 +1162,6 @@ function step(){ return S.timing.step || 0.5; }
 function confirmVerse(i){ const id = IT[i].id, x = SRC.au.at[id];
   if (!fromOf(id) && !ownAt(id) && x && setTime(i, 1, x[1]) === false) return false;
   unfrom(id); flagDone(id); save(); if (document.getElementById('v' + i)) rerenderItem(i); syncCheck(); }
-// confirmation from playing (the owner: he plays a verse's start, and where the words and the text agree he moves on): in Audio timing
-// mode a verse whose start was played for a second before the playing moved forward to a later verse is confirmed, as ✓ Confirm does.
-// PL.hear is the verse being heard: {i, t0: the time it was entered at, within a second of its start, max: how far it has played,
-// w, au: the work and the recording it was heard in}; a stop, another work or another recording forgets it.
-// Going back, a jump inside the verse or less than a second confirms nothing, and nothing is inferred for a verse not played.
-// The time confirmed is the stage's, to the tenth of a second that every confirmed time is kept to.
-function playedOn(to){ const h = PL.hear; PL.hear = null;
-  if (!h || !S.timing.on || !SRC.au || h.w !== W || h.au !== SRC.au || h.max - h.t0 < 1) return;   // heard in this work, on this recording
-  const a = AUT[PL.t] || [], ka = a.findIndex(x => x[0] === h.i), kb = a.findIndex(x => x[0] === to);
-  if (ka >= 0 && kb >= 0 ? kb <= ka : to <= h.i) return;   // forward is later in this recording (a recording may sing the verses in its own order); in another recording, later in the text
-  const id = IT[h.i].id; if (ownAt(id) && !fromOf(id) && !FLAGGED.has(id)) return;
-  confirmVerse(h.i); }
-function hearing(i, time){ if (!S.timing.on || PL.snip != null){ PL.hear = null; return; }
-  const h = PL.hear, k = AUT[PL.t].findIndex(x => x[0] === i), st = k < 0 ? null : AUT[PL.t][k][1];
-  if (!h || h.i !== i) PL.hear = st != null && time - st >= -0.3 && time - st <= 1 ? { i, t0: time, max: time, w: W, au: SRC.au } : null;
-  else if (time >= h.max && time - h.max <= 1.5) h.max = time; else if (time > h.max || time < h.t0 - 0.3) PL.hear = null; }
 function toHear(i){ const id = IT[i].id, A = SRC.au; return !!(S.timing.on && A && A.toHearSet && (((A.toHearSet.has(id) || (A.ordered && !A.to_hear_only && A.ordered.has(id))) && !myStarts()[id]) || FLAGGED.has(id))); }
 // a timing flag (the owner: a listener hears where the recording and the verse part), set with the verse's ⚑ ("Review audio
 // timing"; nothing in ⋮); once set, the blue dot (REVB) on the verse's ▶ shows it (timing belongs to playing): only a
@@ -1542,8 +1526,7 @@ function tick(anchor){
     if (nx != null){ playFrom(nx, PL.end); PL.whole = whole; PL.endMsg = msg; return; }
     stopAudio(); toastLight(msg || T('पूर्ण', 'Finished')); return;
   }
-  if (PL.hear && PL.hear.i !== show) playedOn(show);
-  setCur(show); hearing(show, time);
+  setCur(show);
   if (stepping() && $('#reader').classList.contains('on')){ const el = document.getElementById('v' + show), r = el && el.getBoundingClientRect();   // off the screen altogether (a tall verse turning its lines is not touched)
     if (r && (r.bottom < $('#reader .bar').getBoundingClientRect().bottom || r.top > $('#player').getBoundingClientRect().top)) keepInView(el); }
   followLines(show, time, SRC.au.lineSet[IT[show].id] ? lineAt(show, time) : null);   // the same scrolling for every verse; a verse timed line by line (kirtan) says which line is sung
@@ -1672,8 +1655,7 @@ function setCur(i){
   if (el){ el.classList.add('now'); if (!(S.timing.on && inView(el))) keepInView(el); }
   markNear();
 }
-function stopAudio(){ ytPost('pauseVideo'); PL.on = false; PL.snip = null; PL.hear = null;   // a stop forgets the verse being heard
-  $('#player').hidden = GP.role !== 'follow'; $('#pJump').hidden = true; document.body.classList.remove('playing'); $$('#rBody .verse.now').forEach(v => v.classList.remove('now')); }
+function stopAudio(){ ytPost('pauseVideo'); PL.on = false; PL.snip = null; $('#player').hidden = GP.role !== 'follow'; $('#pJump').hidden = true; document.body.classList.remove('playing'); $$('#rBody .verse.now').forEach(v => v.classList.remove('now')); }
 function playing(){ return ytInfo.st === 1 || ytInfo.st === 3; }
 function syncPlayer(){ $('#pPlay').innerHTML = '<svg><use href="#i-' + (playing() ? 'pause' : 'play') + '"/></svg>'; syncRate(); syncStep(); }
 $('#pPlay').onclick = () => { if (playing()) ytPost('pauseVideo'); else ytPost('playVideo'); setTimeout(syncPlayer, 400); };
@@ -1685,11 +1667,11 @@ function stepVerse(d){ PL.snip = null;
   const g = GROUP[PL.org]; if (g && PL.cur >= 0){ let to = null;
     const one = PL.one;   // after a single verse, the next or previous verse of the group plays alone too
     if (d > 0) to = nextAu(PL.cur + 1, one || PL.end == null ? IT.length - 1 : PL.end, PL.org); else for (let i = PL.cur - 1; i >= 0; i--) if (g.set.has(i) && hasAu(i)){ to = i; break; }
-    if (to != null){ const whole = PL.whole, msg = PL.endMsg; playedOn(to); PL.stepAt = performance.now(); playFrom(to, one ? to : PL.end); PL.whole = whole; PL.endMsg = msg; }
+    if (to != null){ const whole = PL.whole, msg = PL.endMsg; PL.stepAt = performance.now(); playFrom(to, one ? to : PL.end); PL.whole = whole; PL.endMsg = msg; }
     return; }
   const a = AUT[PL.t]; const k = a.findIndex(x => x[0] === PL.cur); const n = k + d; if (k >= 0 && n >= 0 && n < a.length){
     const to = a[n][0]; if (PL.one || (PL.end != null && to > PL.end)){ playFrom(to, to); return; }
-    playedOn(a[n][0]); PL.stepAt = performance.now(); seekGuard(a[n][1]); ytPost('seekTo', [a[n][1], true]); ytInfo.t = a[n][1]; ytInfo.at = performance.now(); PL.cur = -1; tick(); } }
+    PL.stepAt = performance.now(); seekGuard(a[n][1]); ytPost('seekTo', [a[n][1], true]); ytInfo.t = a[n][1]; ytInfo.at = performance.now(); PL.cur = -1; tick(); } }
 // ⏮ ⏭ pressed quickly: each press scrolled smoothly from where the last one's scroll had got to, and verses drawn above
 // meanwhile (renderAround) moved the page under a scroll still going, so it stopped somewhere else and nothing put it right
 // until the next verse. For 2 s after a press the page jumps (no smooth scroll), and each tick puts the lit verse back in view
