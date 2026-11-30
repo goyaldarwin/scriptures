@@ -102,6 +102,7 @@ def main():
         for i in b:
             x = items[i]; lg = x.get('l', W['lang'])
             if x['id'] in topics: L += [f'### ▸ Topic: {topics[x["id"]]["hi"]} — {topics[x["id"]]["en"]}', '']
+            if x.get('vt'): L += [f'### ▸ Verse title: {x["vt"]["hi"]} — {x["vt"]["en"]}', '']
             done = x['id'] in ours['hi'] and x['id'] in ours['en']
             L.append(f'#### `{x["id"]}` · {x["y"]} {x["n"]} · language {lg}' + (' · ALREADY WRITTEN (keep unless wrong)' if done else ''))
             L += ['', *[f'> {l}' for l in x['v']], '']

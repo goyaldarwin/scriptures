@@ -21,6 +21,11 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))));
 
 class LibraryError(Exception): pass
 
+def _named(w):
+    """A work's blue titles: its topics and its verses' own titles, as {id, hi, en, pa?} in reading order."""
+    at = {x['id']: n for n, x in enumerate(w['items'])}
+    return sorted(list(w.get('topics', [])) + [dict(x['vt'], id=x['id']) for x in w['items'] if x.get('vt')], key=lambda t: at.get(t['id'], -1))
+
 def _need(ok, msg):
     if not ok: raise LibraryError(msg)
 
@@ -116,7 +121,7 @@ def check_work(lib, leaf, LANGS):
     # a name's one spelling (tools/text/names.json): in the verses, headings, labels, the shelf entry and our meanings
     for N in NAMES['names']:
         if not any((path + '/').startswith(sh + '/') for sh in N['shelves']): continue
-        texts = [l for x in items for l in x['v']] + [str(t) for t in w.get('topics', [])] + [str(w.get(k)) for k in ('title', 'by', 'from')] + [str(leaf.get(k)) for k in ('title', 'by', 'desc', 'intro')]
+        texts = [l for x in items for l in x['v']] + [str(t) for t in _named(w)] + [str(w.get(k)) for k in ('title', 'by', 'from')] + [str(leaf.get(k)) for k in ('title', 'by', 'desc', 'intro')]
         texts += [str(v) for f in glob.glob(os.path.join(lib, path, 'meanings', 'hi-scriptures*.json')) for v in json.load(open(f, encoding='utf-8')).get('m', {}).values()]
         bad = sorted({v for t in texts for v in N['variants'] if v in t})
         _need(not bad, f"{name}: the name is {N['name']}, never {bad} (tools/text/names.json)")
@@ -151,7 +156,7 @@ def check_work(lib, leaf, LANGS):
     _need(not bad, f"{name}: English titles and labels are in plain spelling (Shri Ram, Sundarkand), not IAST: {bad[:5]}")
     # headings, section names and the names of a work's other classifications too (the owner: simple English, not accented,
     # in the whole app; a Gurbani heading quoting a line is in plain letters, tools/text/standard.py → plain)
-    bad = [t['en'] for t in w.get('topics', []) if MARK.search(t.get('en', ''))] + [v['en'] for v in (w.get('sections') or {}).values() if MARK.search(v.get('en', ''))] \
+    bad = [t['en'] for t in _named(w) if MARK.search(t.get('en', ''))] + [v['en'] for v in (w.get('sections') or {}).values() if MARK.search(v.get('en', ''))] \
         + [x['en'] for v in w['partitions'] if v['kind'] == 'grouping' for g in v.get('groups', []) for x in [v.get('name') or {}, g] + g.get('list', []) if MARK.search(x.get('en', ''))]
     _need(not bad, f"{name}: headings, section names and group names in English are in plain spelling, not IAST: {bad[:3]}")
     # an āratī is titled by its opening words (docs/PLAYBOOK.md §6), unless it is known by a name of its own ("named": true, e.g. Dhūpa Āratī)
@@ -198,7 +203,7 @@ def check_work(lib, leaf, LANGS):
     bad = sorted({ch for x in items for ch in ''.join(x.get('t') or []) if ch not in TR_CHARS and ch != '॥'})
     _need(not bad, f"{name}: transliterations use characters the transliteration's font lacks or that are not Latin: {' '.join(f'{c} U+{ord(c):04X}' for c in bad[:8])} (an Indic letter: fix tools/text/standard.py; a new mark: run tools/fonts/subset_gentium.py)")
     # a broken letter: two vowel signs on one Devanagari letter, or a nukta on a letter that takes none (a slip of the source)
-    bad = [x['id'] for x in items if any(BROKEN.search(l) for l in x.get('v', []))] + [t['id'] for t in w.get('topics', []) if BROKEN.search(t.get('hi', ''))]
+    bad = [x['id'] for x in items if any(BROKEN.search(l) for l in x.get('v', []))] + [t['id'] for t in _named(w) if BROKEN.search(t.get('hi', ''))]
     _need(not bad, f"{name}: verses or headings with a broken letter (two vowel signs on one letter, or a nukta that no letter takes): {bad[:5]}")
     for f in [wp] + glob.glob(os.path.join(lib, path, 'meanings', '**', '*.json'), recursive=True):
         _need('।।' not in open(f, encoding='utf-8').read(), f"{os.path.relpath(f, lib)}: two daṇḍas ।। where the standard writes ॥")
@@ -207,9 +212,9 @@ def check_work(lib, leaf, LANGS):
         _need(0 <= x['p'] < len(w['partitions'][0]['list']), f"{name}: item {x['id']} part {x['p']} out of range")
     for k, t in (w.get('types') or {}).items():
         _need(re.fullmatch(r'[a-z0-9_]+', k) and _bi(t.get('name')) and (_bi(t['short']) if 'short' in t else True), f"{name}: type {k!r} needs name {{hi, en}} (and a bilingual short if given)")
-    for t in w.get('topics', []): _need(t['id'] in ID and _bi({'hi': t['hi'], 'en': t['en']}), f"{name}: topic {t} is invalid")
-    tp = [ids.index(t['id']) for t in w.get('topics', []) if t['id'] in ID]
-    _need(tp == sorted(set(tp)), f"{name}: topics must be in reading order, one per verse at most")
+    for t in _named(w): _need(t['id'] in ID and _bi({'hi': t['hi'], 'en': t['en']}), f"{name}: topic {t} is invalid")
+    tp = [ids.index(t['id']) for t in _named(w) if t['id'] in ID]
+    _need(tp == sorted(set(tp)), f"{name}: topics must be in reading order, and a verse has one blue title at most (a topic or its own verse title)")
     for p in (p for p in w['partitions'] if p['kind'] == 'plan'):
         _need(len(p['end']) == p['n'], f"{name}: plan {p['id']} has {len(p['end'])} ends for {p['n']} days")
         pos = [ids.index(e) if e in ID else -1 for e in p['end']]

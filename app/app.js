@@ -448,7 +448,8 @@ function buildWork(){
   PAGES = []; itemPage = new Int32Array(IT.length); let cur = null;
   IT.forEach((it, i) => { if (!cur || cur.k !== it.p || cur.s !== it.s){ cur = {k: it.p, s: it.s, from: i, to: i}; PAGES.push(cur); } cur.to = i; itemPage[i] = PAGES.length - 1; });
   PARTS = BOOK().list.map((p, k) => { let a = -1, b = -1; IT.forEach((x, i) => { if (x.p === k){ if (a < 0) a = i; b = i; } }); return Object.assign({k, a, b}, p); });
-  TOPICS = (W.topics || []).map(t => Object.assign({}, t, {i: ID[t.id]})).filter(t => t.i != null).sort((x, y) => x.i - y.i);
+  // the blue titles in reading order: the work's topics, and each verse's own title (a shabad's first line)
+  TOPICS = (W.topics || []).map(t => Object.assign({}, t, {i: ID[t.id]})).filter(t => t.i != null).concat(IT.map((x, i) => x.vt && Object.assign({id: x.id, i}, x.vt)).filter(Boolean)).sort((x, y) => x.i - y.i);
   TOPICS.forEach((t, n) => { const nx = TOPICS[n + 1]; const pe = PARTS[IT[t.i].p].b; t.end = nx && nx.i - 1 <= pe ? nx.i - 1 : pe; });
   topicAt = new Map(TOPICS.map(t => [t.i, t]));
   PLANS = W.partitions.filter(p => p.kind === 'plan').map(p => Object.assign({}, p, {ends: p.end.map(id => ID[id])}));

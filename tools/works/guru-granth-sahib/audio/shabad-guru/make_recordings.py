@@ -24,7 +24,7 @@ DROP = {'u3MgY7-tOq0': '41.2', 'zkEKqNFvmhM': '353.3', 'IDDWa0LeJfw': '528.1'}
 CLOSE = re.compile(r'॥\s*[੦-੯]+\s*॥\s*[੦-੯]+\s*॥(\s*[੦-੯]+\s*॥)*\s*(ਸੁਧੁ\s*)?$')
 W = json.load(open(os.path.join(REPO, 'library/sikhism/gurbani/guru-granth-sahib/work.json')))
 IT = W['items']; IX = {x['id']: n for n, x in enumerate(IT)}
-TOP = sorted(IX[t['id']] for t in W['topics'] if t['id'] in IX)
+TOP = sorted({IX[t['id']] for t in W['topics'] if t['id'] in IX} | {n for n, x in enumerate(IT) if x.get('vt')})   # where a topic or a titled verse starts
 
 def span(v, typ):
     if v == 'mool': return 'salok.close'

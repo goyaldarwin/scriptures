@@ -23,8 +23,9 @@ library's verses (README.md, "Structure"; every choice in reconciliation.md):
 - sections: the Ang (the reader's footer and pages: "Ang 14"); a verse is cited by its Ang and its place (Shabad 14.2);
 - types: shabad, pauri, salok, rahao, pad (a stanza of the Bara Mahas, the Ruti, the Gatha, the Phunhe, the Chaubole),
   swayya (the Swayye);
-- topics: every shabad, and every salok and swayya of the closing compositions, by its first line; a composition (a
-  vaar, a bani of pauris or stanzas) once, at its start (a ੴ line, or a heading that names it), by the heading that
+- verse titles: every shabad, and every salok and swayya of the closing compositions, has its first line as its
+  verse title (text.txt `@title`);
+- topics: a composition (a vaar, a bani of pauris or stanzas) once, at its start (a ੴ line, or a heading that names it), by the heading that
   names it (ਆਸਾ ਮਹਲਾ ੧ ॥, never ੴ … or ਸਲੋਕੁ ਮਃ ੧ ॥), else its first line; a shabad inside it adds none; named in
   Devanagari, plain English letters (standard.plain) and the Gurmukhi line itself.
 """
@@ -204,7 +205,7 @@ def main(argv):
         alone = x['y'] == 'shabad' or (x['part'] + 1 in SALOK_PARTS | SWAYYE and x['y'] in ('salok', 'swayya'))
         pankti = next((l['v'] for l in x['lines'] if l['type'] in (3, 4)), x['v'][0])   # its first line, the rahao's lines too: the line a shabad is known by
         names = next((l['v'] for l in x['lines'] if l['type'] == 2 and naming(l['v'])), None)
-        if alone: topics.append({'id': x['id'], **pratik(pankti)}); comp_open = None
+        if alone: x['vt'] = pratik(pankti); comp_open = None   # its verse title, kept on the verse
         elif comp_open != x['part'] or names or any(l['type'] == 1 for l in x['lines']):
             topics.append({'id': x['id'], **pratik(names or x['v'][0])}); comp_open = x['part']
         items.append(x)
@@ -222,7 +223,7 @@ def main(argv):
     import collections
     for x in own:
         if x.get('merged'): print('one verse again:', x['id'], x['merged'])
-    print(f'{len(own)} verses of our own, {sum(len(x["v"]) for x in own)} lines; {len(topics)} topics;',
+    print(f'{len(own)} verses of our own, {sum(len(x["v"]) for x in own)} lines; {len(topics)} topics, {sum("vt" in x for x in own)} verse titles;',
           dict(collections.Counter(x['y'] for x in own)))
 
 
@@ -356,7 +357,8 @@ def write(items, topics):
         if x['part'] != part: part = x['part']; out += ['', f'@part {KEYS[part]}']
         if 'take' in x: out.append(RUN[x['take']]); sec = None; continue
         if x['s'] != sec: sec = x['s']; out.append(f'@section {sec}')
-        if x['id'] in T: t = T[x['id']]; out.append(f"@topic {t['hi']} | {t['en']}" + (f" | {t['pa']}" if t.get('pa') else ''))
+        for cmd, t in (('topic', T.get(x['id'])), ('title', x.get('vt'))):
+            if t: out.append(f"@{cmd} {t['hi']} | {t['en']}" + (f" | {t['pa']}" if t.get('pa') else ''))
         out.append(f"[{x['id']} {x['y']} {x['n']}]")
         out += x['v']
     open(os.path.join(WORK, 'text.txt'), 'w', encoding='utf-8').write('\n'.join(out) + '\n')

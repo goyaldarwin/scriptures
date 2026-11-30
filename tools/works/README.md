@@ -48,7 +48,7 @@ Words go in the shared dictionaries, `library/glossary/<lang>.json`, edited dire
 
 - `id` equals the folder's name; `path` is the work's place on the shelf (`library/<path>/`); `lang` the language of its verses (an ISO 639 code in `library/glossary/languages.json`).
 - `title`, `by`, `edition`, `from` (shown under the title), `closing` (the line shown after the last verse): bilingual labels.
-- `parts.list[].key`: the name `text.txt` uses for a part (`@part aarti`); it is not written to the library.
+- the book partition's `list[].key`: the name `text.txt` uses for a part (`@part aarti`); it is not written to the library.
 - `types`: the work's verse types; the Mānas's own (`cau`, `do`, `so`, `cha`, `shloka`) need no entry.
 - `cite`: how a verse is cited, part › section › verse (`docs/LIBRARY.md` §2, `tools/text/cite.py`): declare it when a verse's own number restarts in each section or part (the Mānas by dohā, the Kaṭha adhyāya.vallī.mantra, the Śrī Rudram anuvāka.mantra, the Sukhmani Sahib ashtapadi.pauri); `n` in `text.txt` is always the verse's own number, as printed. Without it a verse is cited by its own number, and the build refuses two verses of one type cited alike in one part: give the sections names (`sections`) or declare `cite`.
 - `load: "parts"`: a big work (the Vālmīki Rāmāyaṇa) is written for loading one part at a time: each meaning source as a header and `meanings/<lang>-<src>/<part index>.json`, and the work's own senses as `glossary/<part index>.json` (`docs/LIBRARY.md` §2, §3, §5). The phone fetches a part's meanings and word senses only when it opens that part. Use it when a work's meanings would make a phone fetch more than a few MB at once; the verses stay one `work.json`.
@@ -63,7 +63,7 @@ Every other key is copied into `library/<path>/work.json` as it is.
 
 ```
 # a comment
-@part aarti                         the part the following verses belong to (a key of parts.list)
+@part aarti                         the part the following verses belong to (a key of the book partition's list)
 @section aarti                      the section (page) the following verses belong to
 @lang sa                            the language of the following verses (until the next @lang)
 @topic हिन्दी नाम | English name     a topic that starts at the next verse
