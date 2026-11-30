@@ -1,7 +1,7 @@
 # Reconciliation: जय शनि देवा
 
 ## Witnesses
-- **Drik Panchang (base):** Shaniwar Ki Aarti, `hinduism/aarti/shani/jai-shani-deva-aarti/printouts/drikpanchang/weekdays-shaniwar-aarti.html`. The page prints two āratīs, each under the heading "॥ शनि देव की आरती ॥": this one (जय शनि देवा: the refrain and three stanzas), and after it another (चार भुजा तहि छाजै, with the refrain cue "जय शनिदेव जी", whose first group has only two lines). The second is another āratī and is not part of this work.
+- **Drik Panchang (base):** Shaniwar Ki Aarti, `hinduism/aarti/shani/jai-shani-deva-aarti/printouts/drikpanchang/weekdays-shaniwar-aarti.html`. The page prints two āratīs, each under the title "॥ शनि देव की आरती ॥": this one (जय शनि देवा: the refrain and three stanzas), and after it another (चार भुजा तहि छाजै, with the refrain cue "जय शनिदेव जी", whose first group has only two lines). The second is another āratī and is not part of this work.
 - **The book:** ५१ चालीसा संग्रह आरतियों सहित and Aarti Mala do not print this āratī; Drik Panchang is the only witness.
 - **For a doubtful reading only:** a web search for the line करू आरती भक्ति भाव से found only Bhakti Bharat (which copies Drik Panchang) and Drik Panchang itself; it settled nothing.
 

@@ -14,7 +14,7 @@ The base is the owner's Gita Press book (codes 26–27), read from its glyph ids
   - the same marks * † ‡ come round again and again, so a mark is matched only to the note in its place in the sequence;
   - several short notes on one line (10.5.5: * पौराणिक। † वंशका वर्णन करनेवाले। ‡ …; 11.7.8) are one note each;
   - a stray * that the e-book prints before the second point of a numbered note (10.17.25: * १. … * २. …) does not start a new note;
-  - a heading over a note (अग्नि-पान, 10.17.25) starts it, followed by —;
+  - a title over a note (अग्नि-पान, 10.17.25) starts it, followed by —;
   - a note that begins on the same line as variant readings (2.7.9) is taken from after them; volume 2 prints its variants without प्रा॰ पा॰ (१. ऽम्बुपूरिताः। २. …) and they are left out the same way;
   - a mark after a paragraph's verse number (11.12: ॥ २४ ॥ *) stays after it;
   - 10.87: one note to verse 14 introduces Śrīdhara Svāmī's 28 verses on the Veda-stuti, each verse with its Hindi under the verse it explains (14–41).

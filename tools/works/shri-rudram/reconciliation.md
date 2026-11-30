@@ -9,7 +9,7 @@ The private copies are in `scriptures-data` at `hinduism/veda/yajurveda/krishna-
 The printouts, not the live pages, are the source: the workspace cannot reach shlokam.org (the proxy refuses it), and the web-fetch tool only summarises a page and will not copy it.
 
 ## Method
-1. **Extract.** `source/extract.py` reads the PDF text layer (PyMuPDF), classifies each line by type size and font (Devanagari 21.8 pt, transliteration, italic English, headings), and writes each block's Devanagari and transliteration lines to `source/<part>_raw.json`. The page's English and glosses are not kept in this repository.
+1. **Extract.** `source/extract.py` reads the PDF text layer (PyMuPDF), classifies each line by type size and font (Devanagari 21.8 pt, transliteration, italic English, titles), and writes each block's Devanagari and transliteration lines to `source/<part>_raw.json`. The page's English and glosses are not kept in this repository.
 2. **Mend the text layer.** The Devanagari text layer has systematic breaks that are not on the page. `source/rudram_text.py` → `norm_deva` mends them:
    - **Repeated svaras.** The same svara is often written twice: शि॒॒व → शि॒व, सर्वा᳚᳚ → सर्वा᳚. The page images show one.
    - **Repeated vowel signs.** A vowel sign is often repeated, with or without its svara: व्या॒ा॒धिने → व्या॒धिने, श्लोोक → श्लोक, ज्ञाात्र → ज्ञात्र, पृथि॒व्यांां → पृथि॒व्यां.
@@ -67,7 +67,7 @@ Most restore a reph (र्) that the PDF text layer drops. The page image and t
   - **Chamakam 1.1:** the opening ṛk अग्ना॑विष्णो … is one item.
   - Mantras are numbered within the anuvāka (`n` = "anuvāka.mantra", e.g. 8.11).
 - **The parts the page has outside TS 4.5 / 4.7** are placed in their own sections:
-  - **Opening:** अथ श्रीरुद्रप्रश्नः (the heading, used as the topic), गुरुभ्यो नमः, गणानां त्वा, the TS heading, ओ-न्नमो भगवते रुद्राय. The page shows the last of these under its "1st Anuvaka" label, but it is an invocation, not part of TS 4.5.1.
+  - **Opening:** अथ श्रीरुद्रप्रश्नः (the title, used as the topic), गुरुभ्यो नमः, गणानां त्वा, the TS title, ओ-न्नमो भगवते रुद्राय. The page shows the last of these under its "1st Anuvaka" label, but it is an invocation, not part of TS 4.5.1.
   - **After anuvāka 1:** नमस्ते अस्तु भगवन्… (the printout's श्री शम्भवे नमः before it is left out, below).
   - **After anuvāka 11:** the closing mantras (त्र्यम्बकम् … ओ-न्नमो भगवते रुद्राय विष्णवे …) and सदाशिवोम् / शान्ति.
   - **Chamakam:** its śānti mantra.

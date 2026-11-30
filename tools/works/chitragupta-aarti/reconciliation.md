@@ -1,7 +1,7 @@
 # Reconciliation: ॐ जय चित्रगुप्त हरे
 
 ## Witnesses
-- **Drik Panchang (base):** "Lord Chitragupta Aarti", under the heading "श्री चित्रगुप्त जी की आरती" (`hinduism/aarti/chitragupta/chitragupta-aarti/printouts/drikpanchang/lord-chitragupta-aarti.html`): the refrain and ten stanzas, each in four printed lines, with the cue "ॐ जय चित्रगुप्त हरे...॥" after the refrain and after every stanza.
+- **Drik Panchang (base):** "Lord Chitragupta Aarti", under the title "श्री चित्रगुप्त जी की आरती" (`hinduism/aarti/chitragupta/chitragupta-aarti/printouts/drikpanchang/lord-chitragupta-aarti.html`): the refrain and ten stanzas, each in four printed lines, with the cue "ॐ जय चित्रगुप्त हरे...॥" after the refrain and after every stanza.
 - **The book:** the booklets in scriptures-data `hinduism/chalisa/books/aarti-chalisa-sangrah/` do not print this āratī, so Drik Panchang is the only written witness.
 - **For doubtful readings only (web search):** Astroyogi (hindi.astroyogi.com/spirituality/aarti/chitragupt-aarti.aspx), Sri Mandir (srimandir.com/articles/aarti/sri-chitragupt-ji-ki-aarti) and Kayastha Samaj (kayasthasamaj.in/home/shriChitragupt/5) were checked for स्वास्थ and for where the lines of stanzas 2 and 4 break. All three print स्वास्थ; all three end the first printed line of stanza 2 at राजै and Astroyogi ends those of stanzas 2 and 4 at साजै and सोहै (each printed line holding two half-lines), which puts the half after मूरति and after पत्रिका.
 

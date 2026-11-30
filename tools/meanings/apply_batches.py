@@ -14,7 +14,7 @@ a later step's fix wins. Footnotes (batch-NN.footnotes.json, {id: {"hi": [..], "
 "line" (0-based) replaces that one piece. Checks that each batch covers exactly its ids, both languages, no empty value and no
 verse number. Writes into the work's folder, in its reading order:
   meanings/hi/scriptures.json, meanings/en/scriptures.json   our meanings (other entries and the settings are kept)
-  topics.json                                                our topic headings {first verse id: {hi, en}}
+  topics.json                                                our topic titles {first verse id: {hi, en}}
 Appends the writers' doubts (with the checkers' comments and doubts) to --doubts, and gathers every word-meaning issue
 (writer's .words.jsonl and the checkers' "word" lines) into BATCH_DIR/words-to-settle.jsonl for the dictionary step.
 """
@@ -29,8 +29,8 @@ def jl(p): return [json.loads(l) for l in open(p, encoding='utf-8') if l.strip()
 DEVA = re.compile(r'[ऀ-ॿ]')
 
 def topic_fix(r):
-    """A topic line's fix as {hi?, en?}: {"hi", "en"} (or that as a JSON string), "hi | en", or one heading whose
-    language is "line" ("hi"/"en") or its script. "remove": true gives None (the heading goes)."""
+    """A topic line's fix as {hi?, en?}: {"hi", "en"} (or that as a JSON string), "hi | en", or one title whose
+    language is "line" ("hi"/"en") or its script. "remove": true gives None (the title goes)."""
     if r.get('remove'): return None
     fx = r['fix']
     if isinstance(fx, str) and fx.strip().startswith('{'): fx = json.loads(fx)
@@ -92,7 +92,7 @@ def main():
             elif r.get('lang') in LG: pass   # a comment with no fix
             elif r.get('lang') == 'topic' and r.get('fix'):
                 fx = topic_fix(r)
-                if fx is None:   # an empty fix with "remove": the heading goes
+                if fx is None:   # an empty fix with "remove": the title goes
                     top.pop(r['id'], None); fixed['topic'] += 1; continue
                 top[r['id']] = {**top.get(r['id'], {}), **fx}; fixed['topic'] += 1
             elif r.get('lang') == 'note' and isinstance(r.get('fix'), dict):   # a verse's footnotes, both languages, whole
@@ -134,13 +134,13 @@ def main():
         else: F[lg].pop('footnotes', None)
         jsonio.dump_meanings(mine(lg), F[lg])
     T = {i: T[i] for i in order if i in T}
-    if T or os.path.exists(tp): dump_map(tp, T)   # a work with no headings of ours gets no topics.json
+    if T or os.path.exists(tp): dump_map(tp, T)   # a work with no titles of ours gets no topics.json
     if a.doubts:
         with open(os.path.join(REPO, a.doubts), 'a', encoding='utf-8') as f:
             for d in doubts: f.write(json.dumps(d, ensure_ascii=False) + '\n')
     with open(os.path.join(a.dir, 'words-to-settle.jsonl'), 'w', encoding='utf-8') as f:
         for w in words: f.write(json.dumps(w, ensure_ascii=False) + '\n')
-    print(f"{len(D[LG[0]])} verses in our meaning ({', '.join(LG)}); fixes applied {fixed}; {len(T)} topic headings; "
+    print(f"{len(D[LG[0]])} verses in our meaning ({', '.join(LG)}); fixes applied {fixed}; {len(T)} topic titles; "
           f'{len(doubts)} doubts; {len(words)} word issues to settle')
 
 if __name__ == '__main__':

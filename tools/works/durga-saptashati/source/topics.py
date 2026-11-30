@@ -1,4 +1,4 @@
-"""The Saptashati's topic headings, ours (docs/PLAYBOOK.md §4, "Headings (topics)"): each the first verse of a passage,
+"""The Saptashati's topic titles, ours (docs/PLAYBOOK.md §4, "Topic titles"): each the first verse of a passage,
 plain Hindi and English (no IAST marks), names spelled as the adhyays' titles spell them. Written from the verses and our
 meanings; make_text.py writes them into text.txt."""
 T = [

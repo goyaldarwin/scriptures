@@ -16,7 +16,7 @@ Shelf: हिन्दू धर्म › वेद › यजुर्वे�
 The folder's format: `tools/works/README.md`.
 - `source/extract.py <namakam.pdf> <chamakam.pdf> [private folder]` → `source/namakam_raw.json`, `chamakam_raw.json`: each page block's Devanagari and transliteration lines.
 - `source/rudram_text.py`: mends the PDF text layer (`norm_deva`) and converts the page's transliteration back to Devanagari (`tr2deva`) as a second witness.
-- `source/settle.py` → `text.txt`: the settled text, one verse per mantra, with the corrections (`FIX`), the parts, sections and our topic headings; the export writes it by the library's standard and makes the transliteration (PLAYBOOK §3).
+- `source/settle.py` → `text.txt`: the settled text, one verse per mantra, with the corrections (`FIX`), the parts, sections and our topic titles; the export writes it by the library's standard and makes the transliteration (PLAYBOOK §3).
 - `meanings/en/scriptures.json`, `meanings/hi/scriptures.json`: our meanings, with footnotes (`notes`).
 - `glossary/sa.json`: the work's own senses of five words.
 - `audio/sri-sathya-sai/`: `source.json` and `recordings.json` for the two recordings of the Sri Sathya Sai Official channel (YouTube `GbQM33333xs` Namakam, `0Gap1jjn2EM` Chamakam), their transcripts, hand-checked starts (`repair.json`, evidence in `repair.md`) and the owner's confirmed starts and ends in the app (`confirmed.json`). `python3 tools/audio/make_timings.py tools/works/shri-rudram/audio/sri-sathya-sai` writes the timings. The owner has heard the whole recording through (`source.json` → `checked`): the verses left unmarked are right as they are.
@@ -34,7 +34,7 @@ Rebuild: `python3 tools/works/shri-rudram/source/settle.py && python3 tools/work
 - **Types** (`work.json` → `types`):
   - mantra (मं॰ / Man.);
   - maṅgala mantra, the opening and inserted invocations (मङ्ग॰ / Maṅg.);
-  - heading, the Taittirīya Saṃhitā heading (शी॰ / Hd.);
+  - title, the Taittirīya Saṃhitā title (शी॰ / Hd.);
   - closing mantra (उ॰ / Cl.);
   - śānti mantra (शा॰ / Śā.).
 - **Topics:** one per anuvāka, with a short theme (e.g. "Anuvak 8 — Namah Shivaya"), plus the opening, नमस्ते अस्तु भगवन्, the closing mantras and the Chamakam śānti.
@@ -43,4 +43,4 @@ Rebuild: `python3 tools/works/shri-rudram/source/settle.py && python3 tools/work
 ## Introduction
 The readers' introduction (`intro` in `library/index.json`, shown in ⓘ About this work) states only what these support:
 - The owner's printouts of shlokam.org, Rudram Namakam and Rudram Chamakam (scriptures-data …/shri-rudram/printouts/shlokam/): Taittiriya Samhita, eleven anuvakas each, "namah" and "cha me", recited together and central to Rudra Abhishekam.
-- The text itself and our anuvaka headings (the Panchakshari in anuvaka 8).
+- The text itself and our anuvaka titles (the Panchakshari in anuvaka 8).

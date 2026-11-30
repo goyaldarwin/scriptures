@@ -3,7 +3,7 @@
     python3 tools/works/durga-saptashati/source/gitapress.py <sanskrit-hindi.pdf>
 
 <sanskrit-hindi.pdf> is in scriptures-data at hinduism/stotra/vyasa/durga-saptashati/books/gitapress/. Its text layer
-is in the Chanakya font, read without OCR by tools/works/valmiki-ramayana/source/chanakya.py (docs/PLAYBOOK.md §11),
+is in the Chanakya font, read without OCR by tools/works/valmiki-ramayana/source/chanakya.py (docs/HOW-TO.md, "Read a text out of a file"),
 with the codes this book adds (ADD: the nukta, ! and ?, ट्ठ and ड्ड in the Hindi, the half ह of वह्नि and चिह्न), each
 confirmed by the words it occurs in. The mantras are its large lines (the Sanskrit is set in ChanakyaBold at 15–17.5 pt
 and the speakers' lines in ChanakyaItalic; the Hindi translation is smaller), footnote marks (smaller digits, *) left
@@ -47,7 +47,7 @@ def adhyayas(R):
         if t.endswith('ऽध्यायः') and len(t) < 22 and any(x.startswith('ChanakyaBold') for x in f):
             ch += 1; out[ch] = {}; buf = []; started = skip = False; continue
         if skip or not ch: continue
-        if not started and not SPEAKS.search(t): continue          # the heading, viniyoga and dhyāna before the first mantra
+        if not started and not SPEAKS.search(t): continue          # the title, viniyoga and dhyāna before the first mantra
         started = True
         nums = list(re.finditer(r'॥\s*([०-९]+)\s*॥', t))
         if not nums: buf.append(t); continue

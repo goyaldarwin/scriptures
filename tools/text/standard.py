@@ -177,7 +177,7 @@ def iso_line(l, n=None):
 def iso(lines, n=None):
     return [iso_line(l, n if k == len(lines) - 1 else None) for k, l in enumerate(lines)]
 
-# Gurmukhi in plain English letters, for an English heading that quotes a line (the owner: headings in simple English, not
+# Gurmukhi in plain English letters, for an English title that quotes a line (the owner: titles in simple English, not
 # accented: the marks stay in the transliteration under the verse). From the ISO 15919 word, the marks dropped, ś ṣ as sh,
 # च छ as ch chh, every nasal as n, and the a no one sounds at a word's end left out (ਅਕਾਲ akal, ਨਾਮੁ namu as written).
 _PLAIN = str.maketrans({'ā': 'a', 'ī': 'i', 'ū': 'u', 'ï': 'i', 'ü': 'u', 'ŏ': 'o', 'ṭ': 't', 'ḍ': 'd', 'ṛ': 'r', 'ṇ': 'n',
@@ -200,7 +200,7 @@ def plain(line):
 
 # ---- applying the standard to a work's files ----
 def double(s):
-    """Any text (a meaning, a heading): Unicode NFC, ।। → ॥, and a number inside the double daṇḍa without spaces."""
+    """Any text (a meaning, a title): Unicode NFC, ।। → ॥, and a number inside the double daṇḍa without spaces."""
     return re.sub(r'॥[ \t]*([०-९0-9੦-੯][^॥]*?)[ \t]*॥', r'॥\1॥', unicodedata.normalize('NFC', s).replace('।।', '॥'))
 
 def _texts(o):

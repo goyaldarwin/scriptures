@@ -12,5 +12,5 @@
 
 MMS is not better on both counts here; his starts win over both wherever he has set them.
 
-**To check** (`to-hear.json`, the checks of METHOD.md step 4, verses the owner has not set): 0.
+**To hear** (`to-hear.json`, the checks of METHOD.md step 4, verses the owner has not set): 0.
 The owner's starts (`confirmed.json`) and hand fixes (`repair.json`) win over these.

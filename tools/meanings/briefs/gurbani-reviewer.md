@@ -6,7 +6,7 @@ Someone else wrote the Punjabi and English meanings of a batch of the Granth. Yo
 **Before anything else:** `python3 tools/meanings/sanskrit_dict.py fetch && python3 tools/meanings/sanskrit_dict.py check` and `python3 tools/meanings/teeka.py fetch <scriptures-data checkout>`; if either fails, stop and report it.
 
 ## Read first
-1. `tools/meanings/briefs/gurbani-writer.md` — what the writer was asked to do, the materials and how to search them, the heading and refrain rules.
+1. `tools/meanings/briefs/gurbani-writer.md` — what the writer was asked to do, the materials and how to search them, the title and refrain rules.
 2. `tools/meanings/style.md` §1, §2, §5, §12, §13.
 3. `batch-NN.md`, `batch-NN.refs.md` and the writer's output: `batch-NN.pa.json`, `.en.json`, `.notes.json`, `.refrains.json`, `.doubts.jsonl`, `.words.jsonl`.
 
@@ -15,7 +15,7 @@ Someone else wrote the Punjabi and English meanings of a batch of the Granth. Yo
 - **Grammar:** aunkar and sihari endings, number, person, mood (a command stays a command), negations; the right subject and object. Look up any word you are not certain of: the Darpan and the Faridkot Teeka (`teeka.py look`), the Santhya and the Shabdarth OCR (`grep -n` in the checkout), Monier-Williams and Apte, Platts.
 - **The reading:** where the writer's reading differs from the commentaries, is the writer's the one the grammar and context bear out? Say so for each of the writer's doubts.
 - **Completeness, nothing added:** every word of the line accounted for; no commentary or moral; notes few, short, factual and the same in both languages.
-- **Lines:** one piece per line, each reading under its line; Punjabi and English cut at the same lines; headings, ੴ, ਰਹਾਉ and ਨਾਨਕ as the writer's brief and §12 set them; refrains the same each time and as the Granth's meanings already render them.
+- **Lines:** one piece per line, each reading under its line; Punjabi and English cut at the same lines; titles, ੴ, ਰਹਾਉ and ਨਾਨਕ as the writer's brief and §12 set them; refrains the same each time and as the Granth's meanings already render them.
 - **Punjabi and English agree** in sense; natural, correct modern Punjabi (§13) and English (§5, §12).
 
 ## Output (in the same folder; do not edit any other file, and do not edit the writer's files)

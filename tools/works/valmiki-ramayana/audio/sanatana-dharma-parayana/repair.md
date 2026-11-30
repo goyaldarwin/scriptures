@@ -4,7 +4,7 @@ Every start here was found by reading the recording's transcript (`transcripts/<
 
 ## Starts matched in the wrong place
 
-With `"align": "anchors"` a verse can be matched to a later line that sounds like it (a verse that opens like another, a repeated name), so that it starts far sooner or later than the reciter's pace allows. Every verse that a start made shorter than 0.3 or longer than 3.5 times the recording's usual time per letter was read in the transcript with its neighbours, and these starts set.
+With `"placement": "anchors"` a verse can be matched to a later line that sounds like it (a verse that opens like another, a repeated name), so that it starts far sooner or later than the reciter's pace allows. Every verse that a start made shorter than 0.3 or longer than 3.5 times the recording's usual time per letter was read in the transcript with its neighbours, and these starts set.
 
 | Recording | Verse | Start (s) | Heard in the transcript | Why |
 |---|---|---|---|---|

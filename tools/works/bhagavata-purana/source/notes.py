@@ -27,7 +27,7 @@ def blocks_of(a):
         if sym:
             cur=dict(kind='note',mark=sym,lines=[(head+' — ' if head else '')+rest]); blocks.append(cur); head=''; continue
         if x>180 and len(t)<30 and not re.search(r'[।॥]',t):
-            head=t; continue                                     # a heading over the next note
+            head=t; continue                                     # a title over the next note
         if cur is not None: cur['lines'].append(tm)
     notes=[]
     for b in blocks:

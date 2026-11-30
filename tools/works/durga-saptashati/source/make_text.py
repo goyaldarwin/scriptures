@@ -99,7 +99,7 @@ def main(src):
     mantras = [x for x in items if x['y'] == 'mantra' and x['n']]
     assert len(mantras) == 700, len(mantras)
     keys = [SEC[s['id']] for s in J['sections']]
-    from topics import T   # our topic headings (source/topics.py), each before its first verse
+    from topics import T   # our topic titles (source/topics.py), each before its first verse
     ids = {x['id'] for x in items}; assert all(t[0] in ids for t in T), [t[0] for t in T if t[0] not in ids]
     textfile.write(os.path.join(HERE, '..', 'text.txt'), items, [{'id': i, 'hi': hi, 'en': en} for i, hi, en in T], keys, 'sa',
                    ["Śrī Durgā Saptaśatī: made by source/make_text.py from the owner's copy of sanskritdocuments.org's text;",

@@ -6,12 +6,12 @@ Ashtapadi's number: ॥੮॥੧॥ … ॥੮॥੨੪॥). Before the first Sa
 first pauri the Rahaa-o couplet "ਸੁਖਮਨੀ ਸੁਖ ਅੰਮ੍ਰਿਤ ਪ੍ਰਭ ਨਾਮੁ ॥ …".
 
 Items (ids are permanent):
-  a01.title   heading   ਗਉੜੀ ਸੁਖਮਨੀ ਮਃ ੫ ॥                         (only in Ashtapadi 1)
+  a01.title   title   ਗਉੜੀ ਸੁਖਮਨੀ ਮਃ ੫ ॥                         (only in Ashtapadi 1)
   aNN.salok   salok     ਸਲੋਕੁ ॥ + the couplet (Ashtapadi 1: ਸਲੋਕੁ ॥, ੴ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ॥ and four lines)
   aNN.p1      pauri     ਅਸਟਪਦੀ ॥ + ten padas ॥੧॥
   a01.rahao   rahao     ਸੁਖਮਨੀ ਸੁਖ ਅੰਮ੍ਰਿਤ ਪ੍ਰਭ ਨਾਮੁ ॥ ਭਗਤ ਜਨਾ ਕੈ ਮਨਿ ਬਿਸ੍ਰਾਮ ॥ ਰਹਾਉ ॥   (only in Ashtapadi 1)
   aNN.p2 … aNN.p8
-The headings ਸਲੋਕੁ ॥ and ਅਸਟਪਦੀ ॥ are Gurbani text, so they stay, as the first line of the item they introduce.
+The titles ਸਲੋਕੁ ॥ and ਅਸਟਪਦੀ ॥ are Gurbani text, so they stay, as the first line of the item they introduce.
 One verse line = one pada: where the PDF prints two padas on one line, they are split at the ॥ (and the
 transliteration at its "."), so every pauri has ten lines.
 """
@@ -33,7 +33,7 @@ def split_padas(u, t):
 
 def build():
     L = json.load(open(os.path.join(HERE, 'lines.json'), encoding='utf-8'))
-    items, cur, a, pending = [], None, 0, []   # pending: heading lines waiting for the item they introduce
+    items, cur, a, pending = [], None, 0, []   # pending: title lines waiting for the item they introduce
 
     def new(id_, y, n=''):
         nonlocal cur
@@ -88,7 +88,7 @@ def check(items):
         assert [x['n'] for x in ps] == [str(i) for i in range(1, 9)], (p, [x['id'] for x in its])
         last = ps[-1]['v'][-1]
         assert last.endswith('॥੮॥' + ''.join(chr(0x0A66 + int(d)) for d in str(p + 1)) + '॥'), last
-        for x in ps:   # ten padas (pauri 1 also carries the heading ਅਸਟਪਦੀ ॥)
+        for x in ps:   # ten padas (pauri 1 also carries the title ਅਸਟਪਦੀ ॥)
             assert len(x['v']) == (11 if x['n'] == '1' else 10), (x['id'], len(x['v']))
     return True
 

@@ -11,7 +11,7 @@ The app shows a meaning **line by line**: each line of the verse, then its meani
 1. For every item, produce a list with **exactly as many pieces as the verse has lines** (`len(v)`), in line order: piece k is the meaning of line k.
 2. **Nothing lost, nothing added, no change of sense.** Every word of the whole meaning goes into exactly one piece, in order. You may make the smallest change needed where a sentence spans two lines so that each piece stands on its own (e.g. repeat the subject, turn a comma clause into a sentence, move a verb). Do not reword otherwise.
 3. **Where the sense of two lines cannot be cut** (one Sanskrit sentence with the verb only in the second line; a phrase running across), keep it together in the piece of the **later** line and give the earlier line `""` — but prefer cutting whenever the lines can carry their own sense (the owner wants the meaning under each line).
-4. **Heading lines** with no meaning of their own (Gurbani `ਸਲੋਕੁ ॥`, `ਅਸਟਪਦੀ ॥`, a `॥ ਰਹਾਉ ॥` marker alone on a line): piece `""`. Drop our meanings' opening words "Salok." / "Ashtapadi." and "सलोक।" / "अष्टपदी।" (the verse line itself shows the heading).
+4. **Title lines** with no meaning of their own (Gurbani `ਸਲੋਕੁ ॥`, `ਅਸਟਪਦੀ ॥`, a `॥ ਰਹਾਉ ॥` marker alone on a line): piece `""`. Drop our meanings' opening words "Salok." / "Ashtapadi." and "सलोक।" / "अष्टपदी।" (the verse line itself shows the title).
 5. A line that is only a number or an invocation keeps whatever the whole meaning says for it.
 6. Hindi and English must cut at the same lines (both have a piece, or both `""`, for each line).
 7. No verse numbers (the exporter adds them), no quotation marks.

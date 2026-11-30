@@ -1,7 +1,7 @@
 # Reconciliation: पितु मातु सहायक स्वामी सखा
 
 ## Witnesses
-- **The book (base):** ५१ चालीसा संग्रह आरतियों सहित (Randhir Prakashan, Haridwar, 2000), p. 53; scriptures-data `hinduism/chalisa/books/aarti-chalisa-sangrah/` (page image i-052), read on the page image, under the heading "आरती श्री ब्रह्मा जी की". It prints ten lines, each ending ।, with no refrain, no stanza breaks and no ॥.
+- **The book (base):** ५१ चालीसा संग्रह आरतियों सहित (Randhir Prakashan, Haridwar, 2000), p. 53; scriptures-data `hinduism/chalisa/books/aarti-chalisa-sangrah/` (page image i-052), read on the page image, under the title "आरती श्री ब्रह्मा जी की". It prints ten lines, each ending ।, with no refrain, no stanza breaks and no ॥.
 - **Drik Panchang** (`hinduism/aarti/brahma/brahma-aarti/printouts/drikpanchang/shri-brahma-aarti.html`): the same text, word for word, set out in five stanzas of two printed lines each.
 - **For a doubtful reading only:** Atul's Song A Day (atulsongaday.me, 'Pitu maatu sahaayak swaami sakha', 2013), a transcription of Mukesh's 1950 recording of this prayer, independent of the book's edition. Other web searches for the lines with निर्गुण, भुलि हैं and बुधवारे found no further independent text.
 

@@ -13,7 +13,7 @@ ours out too.
       holds the text of 1.5.3 again (with the anuvāka's closing words), so 1.5.2's own paragraph is missing; the copy is
       left out (check.py → LACKS). No śānti pāṭhas of vallīs 2 and 3. → witness/iitk.txt
   Sanskrit Wikisource: wikitext of the three vallīs, wikisource/{shikshavalli,brahmanandavalli,bhriguvalli}.wiki, with
-      Śaṅkara's bhāṣya after the mūla in vallīs 2 and 3. A section is a "== … अनुवाकः ==" heading, numbered by its
+      Śaṅkara's bhāṣya after the mūla in vallīs 2 and 3. A section is a "== … अनुवाकः ==" title, numbered by its
       ordinal; its text is its <poem> (or, where it has none, its plain lines), and of that the paragraphs ending
       in a number (॥ १ ॥) or holding a śānti (the bhāṣya's paragraphs end in ।।). The Śīkṣāvallī's opening śānti (a copy of anuvāka 1) is not compared; the
       Brahmānandavallī opens with the सह नाववतु (→ shanti.2), the Bhṛguvallī ends with it (→ end.3). → witness/wikisource.txt

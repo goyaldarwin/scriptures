@@ -5,7 +5,7 @@
 ## Method
 1. **Extract.** `source/extract.py` reads the page's HTML, never its rendered text (`tools/works/shlokam.py` → `page`): for each verse block (`div.verse-section`), the page's verse number, the Devanagari (`div.detail-sanskrit`) and the transliteration after it, split at `<br>`, zero-width spaces removed, empty lines dropped. The page's English is © shlokam.org and is not kept in this repository.
 2. **Second witness.** `source/settle.py` converts the page's own transliteration back to Devanagari (`shlokam.tr2deva`) and compares it with the Devanagari line by line (`shlokam.compare`), folding only the two scripts' conventions: ॐ / oṃ, and a nasal before a consonant written as its class letter or as ṃ (दीपांकुराम् / dīpāṅkurām). All 79 lines agree letter for letter.
-3. **Headings left out** (`HEADING`): फलश्रुतिः (the first line of block 16) and स्तोत्रम् (block 17) are the editor's headings, not recited. Our topics name these places.
+3. **Titles left out** (`PAGE_TITLES`): फलश्रुतिः (the first line of block 16) and स्तोत्रम् (block 17) are the editor's titles, not recited. Our topics name these places.
 4. **Corrections** (`FIX`). The transliteration is a copy of the page's own Devanagari, so it cannot expose a slip the two share: these rest on the grammar and on the page itself (its other verses, its Nīlā Sūkta page), each where the page is clearly wrong. The independent witnesses confirm them, but for the Gāyatrī's datives, undone (below).
 5. **The writing standard** (docs/PLAYBOOK.md §3) applies at export: ॥ and compact verse numbers, Pāṇini's spelling (ॐ; a class nasal inside a word: the page's वरांकुशौ, दीपांकुराम्), the ISO 15919 transliteration made from the verse.
 
@@ -30,7 +30,7 @@
 
 ## Structure (not on the page as such)
 - **Numbering.** Each verse keeps the number the page prints (1–37).
-- **Sections:** `sukta` (1–15, the fifteen ṛks the phalaśruti names: सूक्तं पञ्चदशर्चं), `phala` (16), `stotra` (17–37, under the page's heading स्तोत्रम्).
+- **Sections:** `sukta` (1–15, the fifteen ṛks the phalaśruti names: सूक्तं पञ्चदशर्चं), `phala` (16), `stotra` (17–37, under the page's title स्तोत्रम्).
 - **Types:** the ṛks 1–15 are mantras; 16 the phalaśruti; 34 the Gāyatrī; 37 the closing; the rest ślokas.
 
 ## Witnesses (`source/check.py`)

@@ -1,6 +1,6 @@
 """Nīlā Sūkta: source/neela-suktam_raw.json (the shlokam.org page's blocks) → ../text.txt (the settled text: the
 invocation the page opens with, the two mantras of the Taittirīya Saṃhitā (4.4.12) it gives, the Nīlā Gāyatrī and the
-closing śānti, with the sections and our topic headings).
+closing śānti, with the sections and our topic titles).
 
 The Devanagari, with its svaras, is the page's own. Its transliteration is a second witness: every line is compared
 with it (tools/works/shlokam.py); here the two agree on every line. The corrections below (`FIX`) are recorded in
@@ -12,7 +12,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.jo
 import shlokam, textfile
 
 WITNESS = set()
-HEADING = {}
+PAGE_TITLES = {}
 FIX = [   # missing spaces between words that make no sandhi, and one misspelt word
     ('2', 'पय॑स्वती॒रन्ति॒राशा॑नो', 'पय॑स्वती॒ रन्ति॒राशा॑ नो'),   # पयस्वतीः रन्तिः आशा नः
     ('2', 'ऽस्येशा॑ना॒सह॑सो॒या म॒नोता᳚', 'ऽस्येशा॑ना॒ सह॑सो॒ या म॒नोता᳚'),   # ईशाना सहसः या मनोता
@@ -28,7 +28,7 @@ def item(id_, s, y, n, v):
     return {'id': id_, 'p': 0, 's': s, 'y': y, 'n': n, 'v': v}
 
 if __name__ == '__main__':
-    L = shlokam.settled(os.path.join(HERE, 'neela-suktam_raw.json'), HEADING, WITNESS, FIX)
+    L = shlokam.settled(os.path.join(HERE, 'neela-suktam_raw.json'), PAGE_TITLES, WITNESS, FIX)
     assert list(L) == [str(k) for k in range(1, 6)]
     I = [item('mangala', 'sukta', 'mangala', '', L['1']),
          item('m01', 'sukta', 'mantra', '1', L['2']),

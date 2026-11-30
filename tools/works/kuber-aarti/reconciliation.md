@@ -1,7 +1,7 @@
 # Reconciliation: ॐ जै यक्ष कुबेर हरे
 
 ## Witnesses
-- **Drik Panchang (base):** "Shri Kubera Aarti", under the heading "आरती श्री कुबेर जी की" (`hinduism/aarti/kubera/kuber-aarti/printouts/drikpanchang/lord-kubera-aarti.html`): the refrain and seven stanzas, each in four printed lines (a line of the form "…, स्वामी …" holds two half-lines), with the cue "ॐ जै यक्ष कुबेर हरे...॥" after the refrain and after every stanza.
+- **Drik Panchang (base):** "Shri Kubera Aarti", under the title "आरती श्री कुबेर जी की" (`hinduism/aarti/kubera/kuber-aarti/printouts/drikpanchang/lord-kubera-aarti.html`): the refrain and seven stanzas, each in four printed lines (a line of the form "…, स्वामी …" holds two half-lines), with the cue "ॐ जै यक्ष कुबेर हरे...॥" after the refrain and after every stanza.
 - **The book:** ५१ चालीसा संग्रह आरतियों सहित (Randhir Prakashan) and the other booklets in scriptures-data `hinduism/chalisa/books/aarti-chalisa-sangrah/` do not print this āratī, so Drik Panchang is the only witness.
 
 The rule: keep the base; correct it only where it is clearly wrong. The library's writing standard (docs/PLAYBOOK.md §3): an āratī's verse has no comma (a printed line holding two half-lines divided by a comma is split, a half per line); the refrain (टेक) is shown once; stanzas numbered (॥१॥).

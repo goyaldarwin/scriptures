@@ -4,16 +4,17 @@
 
 The database keeps the Gurbani in the common legacy ASCII Gurmukhi encoding (GurbaniAkhar), with vishraam (pause)
 marks ; . , that the Granth does not print, a spacer Ø under a nasal before a bihari (ˆØI = ਂ + ੀ) and, in some
-headings, the small numerals the Granth prints under a word (ਪੰਚਪਦੇ₂, the count of the shabads that follow). Each
+titles, the small numerals the Granth prints under a word (ਪੰਚਪਦੇ₂, the count of the shabads that follow). Each
 line becomes Unicode with the Sukhmani Sahib's converter (tools/works/sukhmani-sahib/source/gurmukhi.py) and the
 writing standard (tools/text/standard.py); the vishraams, the spacer and the small numerals are left out
 (reconciliation.md §2).
 
 A unit is one of the database's shabads (source 1, the Granth), in the Granth's order:
     {'sid', 'section' (1–51), 'writer', 'lines': [{'id', 'ang', 'line', 'type', 'v'}]}
-type: 1 Manglacharan (ੴ …), 2 Sirlekh (a heading), 3 Rahao, 4 Pankti (a line of the shabad).
+type: 1 Manglacharan (ੴ …), 2 Sirlekh (a title line), 3 Rahao, 4 Pankti (a line of the shabad); a title line the
+database types as 3 or 4 is listed in unmarked-title-lines.json and is type 2 here.
 """
-import os, re, sqlite3, sys, unicodedata
+import json, os, re, sqlite3, sys, unicodedata
 HERE = os.path.dirname(os.path.abspath(__file__)); WORKS = os.path.dirname(os.path.dirname(HERE))
 sys.path.append(os.path.join(WORKS, 'sukhmani-sahib', 'source')); import gurmukhi
 sys.path.append(os.path.join(WORKS, '..', 'text')); import standard
@@ -39,6 +40,7 @@ def line(ascii_text):
 
 
 EXTRACT = os.path.join(HERE, 'shabados.tsv')   # the database's Granth lines, committed (extract())
+UNMARKED = os.path.join(HERE, 'unmarked-title-lines.json')   # title lines the database types as ordinary lines
 
 
 def units(path=EXTRACT):
@@ -53,6 +55,14 @@ def units(path=EXTRACT):
         if cur is None or cur['sid'] != sid:
             cur = {'sid': sid, 'section': sec, 'writer': wr, 'lines': []}; out.append(cur)
         cur['lines'].append({'id': lid, 'ang': ang, 'line': ln, 'type': ty, 'v': line(g), 'raw': g})
+    # title lines the database types as ordinary lines (unmarked-title-lines.json): each is a title line here
+    unmarked = dict(json.load(open(UNMARKED, encoding='utf-8'))['lines'])
+    for u in out:
+        for l in u['lines']:
+            if l['id'] in unmarked:
+                assert l['type'] in (3, 4) and l['v'] == unmarked.pop(l['id']), ('unmarked-title-lines.json', l['id'], l['type'], l['v'])
+                l['type'] = 2
+    assert not unmarked, ('unmarked-title-lines.json: no such line', sorted(unmarked))
     return out
 
 

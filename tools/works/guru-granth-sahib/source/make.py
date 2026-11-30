@@ -11,7 +11,7 @@ library's verses (README.md, "Structure"; every choice in reconciliation.md):
 - the Japji Sahib and the Sukhmani Sahib are taken from their works ([take …]); their lines equal the database's
   (check.py proves it on every run);
 - one verse is one shabad, or one pauri or salok of a composition: the database's units, except
-  · a unit of headings only (ਰਾਗੁ ਆਸਾ ਮਹਲਾ ੩ ਪਟੀ ॥) joins the verse after it;
+  · a unit of titles only (ਰਾਗੁ ਆਸਾ ਮਹਲਾ ੩ ਪਟੀ ॥) joins the verse after it;
   · a chhant the database cuts into its stanzas and their saloks (ਡਖਣੇ) is one verse again, as the Granth numbers it
     (॥੫॥੧॥੩॥ at its end): a run of one-stanza units whose numbers interleave, closed by the stanza that numbers the whole;
     a shabad of three or four stanzas cut the same way (Kuchaji) also;
@@ -83,6 +83,7 @@ def chain(s):
 
 def ends(u): return [i for i, l in enumerate(u['lines']) if chain(l['v'])]
 def headonly(u): return all(l['type'] in (1, 2) for l in u['lines'])
+def titled(u, form): return u['lines'][0]['type'] == 2 and bool(form.match(u['lines'][0]['v']))   # its first line is a title line that names the form
 def piece(u): return len(u['c']) == 1 and len(u['ends']) == 1 and not headonly(u)
 
 
@@ -93,6 +94,20 @@ def takes(U):
     b = next(k for k, u in enumerate(U) if k > a and u['lines'][-1]['v'].endswith('॥੮॥੨੪॥'))
     assert jap == list(range(jap[0], jap[-1] + 1)) and U[b + 1]['lines'][0]['v'] == 'ਥਿਤੀ ਗਉੜੀ ਮਹਲਾ ੫ ॥'
     return set(jap), set(range(a, b + 1))
+
+
+def taken_title_lines(U, JAP, SUKH):
+    """The works the Granth takes mark the same title lines as the database (their title-lines.json): the Sukhmani
+    Sahib line for line; the Japji Sahib, whose lines are divided otherwise, by the lines' words. The Mool Mantar is a
+    verse of its own there, so none of its lines is a title line."""
+    def of(wid):
+        its = textfile.read(os.path.join(WORKS, wid, 'text.txt'))
+        tl = json.load(open(os.path.join(WORKS, wid, 'title-lines.json'), encoding='utf-8'))
+        return [(v, k in tl.get(it['id'], [])) for it in its for k, v in enumerate(it['v'])]
+    db = [(l['v'], l['type'] in (1, 2)) for k, u in enumerate(U) if k in SUKH for l in u['lines']]
+    assert db == of('sukhmani-sahib'), 'sukhmani-sahib/title-lines.json and the database part on a title line'
+    db = [l['v'] for k, u in enumerate(U) if k in JAP for l in u['lines'] if l['type'] == 2]
+    assert db == [v for v, t in of('japji-sahib') if t], 'japji-sahib/title-lines.json and the database part on a title line'
 
 
 def cut(lines, y):
@@ -110,7 +125,7 @@ def cut(lines, y):
 
 def verses(U):
     """The database units → this text's verses [{'y', 'lines', 'part', 'db'}] (and the takes, as {'take': …})."""
-    JAP, SUKH = takes(U)
+    JAP, SUKH = takes(U); taken_title_lines(U, JAP, SUKH)
     for k, u in enumerate(U): u['k'] = k
     done = set()
     for u in U:
@@ -118,12 +133,12 @@ def verses(U):
             if l['id'] in FIX:
                 assert l['v'] == FIX[l['id']][0], (l['id'], l['v']); l['v'] = FIX[l['id']][1]; done.add(l['id'])
     assert done == set(FIX), set(FIX) - done
-    # 0. a shabad's heading that the database puts at the end of the unit before it goes to its own shabad
+    # 0. a shabad's title that the database puts at the end of the unit before it goes to its own shabad
     for a, b in zip(U, U[1:]):
         if a['lines'][-1]['type'] == 2 and b['lines'][0]['type'] in (3, 4) and len(a['lines']) > 1:
             b['lines'].insert(0, a['lines'].pop()); b.setdefault('moved', []).append(a['sid'])
     for u in U: u['c'] = chain(u['lines'][-1]['v']); u['ends'] = ends(u)
-    # 1. units of headings only join the next unit
+    # 1. units of titles only join the next unit
     V, carry = [], []
     for u in U:
         if headonly(u) and u['k'] not in JAP | SUKH: carry += u['lines']; continue
@@ -144,7 +159,7 @@ def verses(U):
             while j < len(V) and piece(V[j]) and V[j]['section'] == u['section'] and V[j]['k'] not in inside: j += 1
             run = V[k:j]; nxt = V[j] if j < len(V) else None
             nums = [x['c'][0] for x in run]
-            pauri = any(PAURI.match(x['lines'][0]['v']) for x in run)
+            pauri = any(titled(x, PAURI) for x in run)
             inc = nums[0] == 1 and all(b == a + 1 for a, b in zip(nums, nums[1:]))
             closer = nxt is not None and len(nxt['c']) >= 2 and nxt['section'] == u['section']
             if not pauri and closer and not inc and nxt['c'][0] in (max(nums), max(nums) + 1):
@@ -163,14 +178,14 @@ def verses(U):
         part = u['section'] - 1; L = u['lines']; sec = u['section']
         if u['sid'] in COMPS: comp = COMPS[u['sid']]
         nxt = merged[i + 1] if i + 1 < len(merged) else None; prv = merged[i - 1] if i else None
-        salok = len(u['c']) <= 1 and any(SALOK_HEAD.search(l['v']) and 'ਵਾਰ' not in l['v'] for l in L if l['type'] in (1, 2) or l is L[0])
+        salok = len(u['c']) <= 1 and any(SALOK_HEAD.search(l['v']) and 'ਵਾਰ' not in l['v'] for l in L if l['type'] in (1, 2))
         series = (len(u['c']) >= 1 and len(u['ends']) >= 2 and not any(l['type'] == 3 for l in L) and
                   ((prv and prv['c'][:1] == [chain(L[u['ends'][0]]['v'])[0] - 1]) or
                    (nxt and nxt['ends'] and chain(nxt['lines'][nxt['ends'][0]]['v'])[:1] == [u['c'][0] + 1])))
         if sec in SWAYYE: y = 'swayya'
         elif sec in SALOK_PARTS: y = 'salok'
         elif sec in STANZA_PARTS: y = 'pad'
-        elif PAURI.match(L[0]['v']): y = 'pauri'
+        elif titled(u, PAURI): y = 'pauri'
         elif salok: y = 'salok'
         elif comp: y = comp
         else: y = 'shabad'
@@ -185,7 +200,7 @@ def verses(U):
 
 
 def naming(line):
-    """A heading that names a composition (ਆਸਾ ਮਹਲਾ ੧ ॥, ਗਉੜੀ ਬਾਵਨ ਅਖਰੀ ਮਹਲਾ ੫ ॥), not one that only says whose salok or
+    """A title that names a composition (ਆਸਾ ਮਹਲਾ ੧ ॥, ਗਉੜੀ ਬਾਵਨ ਅਖਰੀ ਮਹਲਾ ੫ ॥), not one that only says whose salok or
     pauri follows inside it (ਸਲੋਕੁ ਮਃ ੧ ॥, ਮਹਲਾ ੨ ॥, ਪਉੜੀ ॥)."""
     ws = [w for w in re.sub(r'[॥੦-੯]', ' ', line).split() if w not in ('ਸਲੋਕੁ', 'ਸਲੋਕ', 'ਮਹਲਾ', 'ਮਃ', 'ਪਉੜੀ', 'ਪਵੜੀ', 'ਡਖਣੇ')]
     return bool(ws)
@@ -225,7 +240,7 @@ def main(argv):
     tl = {x['id']: [k for k, l in enumerate(x['lines']) if l['type'] in (1, 2)] for x in items if 'take' not in x}
     with open(os.path.join(WORK, 'title-lines.json'), 'w', encoding='utf-8') as f:
         f.write(json.dumps({k: v for k, v in tl.items() if v}, ensure_ascii=False, separators=(',', ':')).replace('],"', '],\n"') + '\n')
-    vw = views(U, items)
+    vw = groupings(U, items)
     # one writer's or one Ang's entry per line, so the file reads and diffs line by line
     with open(os.path.join(WORK, 'partitions.json'), 'w', encoding='utf-8') as f:
         f.write(json.dumps(vw, ensure_ascii=False, separators=(',', ':')).replace('{"id":', '\n{"id":') + '\n')
@@ -275,18 +290,18 @@ GROUPS = [({'hi': 'गुरु साहिबान', 'en': 'Gurus', 'pa': '�
     (33, 'bhatt-nalh', 'भट्ट नल्ह', 'Bhatt Nalh', 'ਭੱਟ ਨਲੵ', None),
     (34, 'bhatt-salh', 'भट्ट सल्ह', 'Bhatt Salh', 'ਭੱਟ ਸਲੵ', None)]),
   ({'hi': 'अन्य', 'en': 'Others', 'pa': 'ਹੋਰ'}, [
-    (35, 'satta-balwand', 'सत्ता और बलवंड', 'Satta and Balwand', 'ਸਤਾ ਤੇ ਬਲਵੰਡਿ', None),
-    (23, 'baba-sundar', 'बाबा सुंदर', 'Baba Sundar', 'ਬਾਬਾ ਸੁੰਦਰ', None)])]
+    (35, 'satta-balwand', 'राइ बलवंड और सता', 'Rai Balvand and Satta', 'ਰਾਇ ਬਲਵੰਡ ਤੇ ਸਤਾ', None),
+    (23, 'baba-sundar', 'बाबा सुंदर जी', 'Baba Sundar Ji', 'ਬਾਬਾ ਸੁੰਦਰ ਜੀ', None)])]
 # the Raagmala: the Granth names no writer for it (the database's "Poet Alam" is an attribution, not the text's), so it is
 # in no writer's list
 NO_WRITER = {42}
-# a verse whose own heading names a Mahala, where the database names a Bhagat: the heading is the Granth's word
-# (reconciliation.md §4); a vaar's heading names the vaar's writer, not its saloks', so it does not count
+# a verse whose own title names a Mahala, where the database names a Bhagat: the title is the Granth's word
+# (reconciliation.md §4); a vaar's title names the vaar's writer, not its saloks', so it does not count
 MAHALA = {'੧': 1, '੨': 2, '੩': 3, '੪': 4, '੫': 5, '੯': 6}
 
 
 def writer_of(x, W):
-    """A verse's writer: the database's for its unit, unless its own heading names a Mahala and the database a Bhagat."""
+    """A verse's writer: the database's for its unit, unless its own title names a Mahala and the database a Bhagat."""
     w = W[x['db']]
     for l in x['lines']:
         if l['type'] not in (1, 2): break
@@ -309,7 +324,15 @@ def banis(seq, taken):
     verses, the runs it names in the Granth's order. A bani's id is the id of the work that offers it on its own, where
     there is one: that work's verses are checked to be the bani's."""
     groups, seen = [], {}
+    # one name for one writer: an author group is named as the Writer list names that Guru, with his Mahala, and a bani's
+    # author who is no Guru is named as the Writer list names him
+    writers = [(dict(zip(('hi', 'en', 'pa'), w[2:5])), w[5]) for _, ws in GROUPS for w in ws]
+    dev, gur = str.maketrans('0123456789', '०१२३४५६७८९'), str.maketrans('0123456789', '੦੧੨੩੪੫੬੭੮੯')
+    with_mahala = [{'hi': f"{n['hi']} (महला {str(m).translate(dev)})", 'en': f"{n['en']} (Mahala {m})", 'pa': f"{n['pa']} (ਮਹਲਾ {str(m).translate(gur)})"} for n, m in writers if m]
     for g in BANIS:
+        assert not g.get('author') or bare(g) in with_mahala, f"banis.json: the group {g['en']!r} is not a Guru as the Writer list names him, with his Mahala"
+        for b in g['list']:
+            assert not b.get('by') or b['by']['en'].startswith('Mahala ') or b['by'] in [n for n, _ in writers], f"banis.json: {b['id']}: its author {b['by']['en']!r} is not named as the Writer list names him"
         lst = []
         for b in g['list']:
             ids = [i for a, z in b['runs'] for i in seq[seq.index(a):seq.index(z) + 1]]
@@ -327,9 +350,12 @@ def banis(seq, taken):
             if not runs: continue
             ids = [i for m in runs for i in seq[seq.index(m.group('a')):seq.index(m.group('b') or m.group('a')) + 1]]
         assert by.get(w) == ids, f'banis.json: the bani {w} is not the verses of the work {w}'
+        # one name for one bani: the work is titled as the list names the bani (with its author where the bare name is not its own: Salok Mahala 9)
+        b = next(b for g in BANIS for b in g['list'] if b['id'] == w); t = json.load(open(os.path.join(WORKS, w, 'work.json'), encoding='utf-8'))['title']
+        assert all(t[k] in (b[k], f"{b[k]} {b.get('by', {}).get(k)}") for k in ('hi', 'en')), f"banis.json: the bani {w} is named {b['en']!r} / {b['hi']!r}, its work {t['en']!r} / {t['hi']!r}"
     return groups
 
-def views(U, items):
+def groupings(U, items):
     """The Granth's other two classifications (work.json → partitions): its writers (the verses each wrote, in the Granth's
     order) and its Angs (for each of the 1,430 Angs, the verse its first line is in)."""
     W = {u['sid']: u['writer'] for u in U}

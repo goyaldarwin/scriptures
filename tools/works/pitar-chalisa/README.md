@@ -10,6 +10,6 @@ Verse types: the Mānas's own (`do` dohā, `cau` chaupāī).
 
 ## Structure
 - **Hierarchy:** one part (`chalisa`) › three sections: the opening dohās (`chalisa-do`), the chaupāīs (`chalisa-cau`), the closing dohās (`chalisa-ant`) › verses.
-- **Numbering:** the 40 chaupāīs are numbered 1–40 and cited by it ("Chaupai 12"); the five dohās have no number of their own and are cited by their section ("Opening · Doha", "Closing · Doha"). The second opening "dohā" is longer than a dohā (its lines end in जी); the book prints it under the दोहा heading, and it is typed so.
+- **Numbering:** the 40 chaupāīs are numbered 1–40 and cited by it ("Chaupai 12"); the five dohās have no number of their own and are cited by their section ("Opening · Doha", "Closing · Doha"). The second opening "dohā" is longer than a dohā (its lines end in जी); the book prints it under the दोहा title, and it is typed so.
 - **Ids:** as the Gaṇeśa Chālīsā's (`chalisa.do1`, `chalisa.cau1` …).
 - **Topics:** what the ancestors give, the shrine at Jhunjhunu, the ancestors of all, the prayer. **Reading plans:** none.

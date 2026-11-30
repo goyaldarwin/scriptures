@@ -26,6 +26,10 @@ A shelf is the first two parts of a work's path. It follows the one rule set tha
 rule set**, move its entry under `shelves` into another rule set's file, or into a new file of its own; nothing else
 names the set.
 
+What a rule set's checks need beside its shelves' settings and rules sits at the top of its file, declared in
+`schema.json` → `rule_set` (the Gurus' ids in `gurbani.json`, the names said without a salutation in
+`chalisa-aarti.json`); a check reads it with `settings.rule_set(shelf)`.
+
 ## A work
 
 - It leaves out what its shelf already says (`settings.py` refuses a value said again).
@@ -34,10 +38,19 @@ names the set.
 - `python3 tools/settings/settings.py <work>` prints its settings as they end up, each with the layer it came from;
   with no work, it checks them all. `tools/works/export.py` writes a work's settings to the library in the schema's order.
 
+## A recording
+
+A recording's `source.json` holds its settings. `schema.json` → `recording` declares each one: its kind, its values and
+why it exists. `settings.recording(source, where)` checks one; `python3 tools/settings/settings.py` checks them all,
+and `tools/audio/make_timings.py` reads a recording through it.
+
 ## What the checks refuse
 
-A setting or a rule `schema.json` does not declare; a value outside its list; a shelf in two rule sets or in none; a work
-that repeats or replaces its shelf's value without leave or without a reason; an audio number without a name.
+A setting or a rule `schema.json` does not declare; a value outside its list; a language that
+`library/glossary/languages.json` does not name (kind `language`); a shelf in two rule sets or in none; a work
+that repeats or replaces its shelf's value without leave or without a reason; an audio number without a name, or one
+typed in a script (`tools/site/tool_test.py`); a recording with a setting that is not declared, or with
+`"alignment": "none"` and no `alignment_reason`.
 
 ## Adding one
 
@@ -47,5 +60,8 @@ script is a setting that has no home yet.
 
 ## Proof
 
-`python3 tools/settings/prove.py` breaks each rule on purpose, in memory, and expects its check to refuse it. A written
+`python3 tools/settings/prove.py` breaks each rule on purpose, in memory, and expects its check to refuse it.
+`python3 tools/site/tool_test.py` does the same for the tools: it runs the alignment job's commit step on made-up
+results, and holds each generator to the one layout of a meaning file. `tools/site/check.py` and the `check` workflow
+run both. A written
 rule leaves `docs/PLAYBOOK.md` only when it has a proof there that passes.

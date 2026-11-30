@@ -80,7 +80,7 @@ def main(argv):
     L = json.load(open(os.path.join(HERE, 'lines.json'), encoding='utf-8'))
     exc = {}
     rp = os.path.join(HERE, '..', 'reconciliation.md')
-    if os.path.exists(rp):   # "- `legacy line` — reason" lines under the heading "Skeleton exceptions"
+    if os.path.exists(rp):   # "- `legacy line` — reason" lines under the title "Skeleton exceptions"
         sec = open(rp, encoding='utf-8').read().split('## Skeleton exceptions', 1)
         if len(sec) > 1:
             for m in re.finditer(r'^- `([^`]+)`', sec[1].split('\n## ', 1)[0], re.M): exc[m.group(1)] = True

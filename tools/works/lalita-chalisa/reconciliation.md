@@ -1,7 +1,7 @@
 # Reconciliation: श्री ललिता चालीसा
 
 ## Witnesses
-- **The book (base):** ५१ चालीसा संग्रह आरतियों सहित (Randhir Prakashan, Haridwar, first edition 2000), pp. 278–281; scriptures-data `hinduism/chalisa/books/aarti-chalisa-sangrah/` (page images i-277 … i-280), read on the page images. The book prints the chaupāīs under the title with no heading and no opening dohā.
+- **The book (base):** ५१ चालीसा संग्रह आरतियों सहित (Randhir Prakashan, Haridwar, first edition 2000), pp. 278–281; scriptures-data `hinduism/chalisa/books/aarti-chalisa-sangrah/` (page images i-277 … i-280), read on the page images. The book prints the chaupāīs under the title with no title and no opening dohā.
 - **Drik Panchang** (`hinduism/chalisa/lalita/lalita-chalisa/printouts/drikpanchang/lalita-mata-chalisa.html`): a typed copy of the same text, with its own slips (छिन्न्मस्ता, ललितेशक्ति, सिद्दि, नैमिश्वासिनी, अधनाशिनी, भण्डासुर कि).
 
 The rule: keep the book; correct it only where it is clearly wrong, and only on the witnesses. The library's writing standard (docs/PLAYBOOK.md §3): a chaupāī's two halves on one line, `।` between them and `॥` at its end; a dohā's two lines, each ending `।` and `॥`; the book's commas are not kept.

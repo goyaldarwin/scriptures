@@ -6,5 +6,5 @@
 
 **How good:** not scored yet: the owner has not confirmed starts on this recording. His first 20 or so will measure its lean and score MMS against the transcript (`tools/audio/alignment_score.py`).
 
-**To check** (`to-hear.json`, the checks of METHOD.md step 4, verses the owner has not set): 15.
+**To hear** (`to-hear.json`, the checks of METHOD.md step 4, verses the owner has not set): 15.
 The owner's starts (`confirmed.json`) and hand fixes (`repair.json`) win over these.

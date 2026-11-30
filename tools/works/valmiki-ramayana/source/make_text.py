@@ -1,7 +1,7 @@
 """Write ../text.txt: the settled verses (settle.py, from the owner's Gita Press Sanskrit–English book, read from its text
 layer) under their kāṇḍas and sargas, each sarga with its titles from the two Gita Press editions:
   - Hindi: topics_hi.json, the Hindi edition's (code 77) sarga titles as decoded by hindi/decode.py;
-  - English: the Sanskrit–English edition's heading of the sarga as parse.py reads it, the printed running heads and
+  - English: the Sanskrit–English edition's title of the sarga as parse.py reads it, the printed running heads and
     "Canto N" marks taken off, in plain Indian English (plain_en.plain).
 Needs the book read by the first steps (README, "How it is made"):
 
@@ -16,10 +16,10 @@ HEAD = ['# Śrīmad Vālmīki Rāmāyaṇa: 23,701 verses. Made by source/make_t
         '# text layer, no OCR); change it there, not here. Every correction and choice: reconciliation.md. Topics: the sarga',
         '# titles of the Gita Press Hindi (code 77) and English (codes 452–453) editions.']
 
-# The English heading of a sarga that parse.py does not find on its page: the book's heading, in plain spelling.
+# The English title of a sarga that parse.py does not find on its page: the book's title, in plain spelling.
 EN_TITLE = {'ayodhya.72': "Entering his father’s apartments and not finding him there, Bharat moves to his mother’s apartments and, having communicated to her the welfare of his maternal grandfather and others on being questioned by her, inquires of her the whereabouts of his father. Kaikeyi then breaks to him the news of his father’s death, attributing it to Shri Ram’s exile and holding herself responsible for the latter, and after comforting him calls upon him to get himself installed on the throne after finishing his father’s obsequies"}
 
-# What prints above a heading on the page and is not part of it: the running head, the kāṇḍa's name, "Canto N".
+# What prints above a title on the page and is not part of it: the running head, the kāṇḍa's name, "Canto N".
 NOISE = re.compile(r'^\s*(?:Śrīmad V(?:ālmīki-Rāmāyaṇa)?|lmīki-Rāmāyaṇa|\[Book \w+\]|\(\w+kāṇḍa\)|(?:Interpolated )?Canto\s*'
                    r'(?:[IVXLCDM]+?|\d+)?(?=Canto|\s|$))\s*')
 

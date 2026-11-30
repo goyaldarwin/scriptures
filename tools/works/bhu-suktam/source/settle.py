@@ -1,6 +1,6 @@
 """Bhū Sūkta: source/ts-1.5.3_raw.txt (Taittirīya Saṃhitā 1.5.3.1–2 from Sanskrit Wikisource, made by extract.py) →
 ../text.txt (the settled text: the sūkta's seven ṛks, one item each, its lines at the page's daṇḍas, and the closing
-śānti the recording sings, with our topic headings).
+śānti the recording sings, with our topic titles).
 
 The words and svaras are the page's own; the recording's ॐ before the first ṛk and its closing śānti are added
 (../reconciliation.md). The library's transliteration is made by the exporter (tools/text/standard.py).

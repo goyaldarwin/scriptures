@@ -1,7 +1,7 @@
 # Reconciliation: सुनो जी भैरव लाड़िले
 
 ## Witnesses
-- **The book (base):** ५१ चालीसा संग्रह आरतियों सहित (Randhir Prakashan, Haridwar, 2000), pp. 67–68; scriptures-data `hinduism/chalisa/books/aarti-chalisa-sangrah/` (page images i-066, i-067), read on the page images. The āratī starts under its heading "आरती श्री भैरव जी की" on p. 67; the chaupāīs and the दोहा above it close the Bhairava Chālīsā and are not part of the āratī. The book ends a unit with ॥ and the cue "सुनो जी भैरव''" after its 5th printed line and then after every 3rd line (each closing on करूँ / धरूँ).
+- **The book (base):** ५१ चालीसा संग्रह आरतियों सहित (Randhir Prakashan, Haridwar, 2000), pp. 67–68; scriptures-data `hinduism/chalisa/books/aarti-chalisa-sangrah/` (page images i-066, i-067), read on the page images. The āratī starts under its title "आरती श्री भैरव जी की" on p. 67; the chaupāīs and the दोहा above it close the Bhairava Chālīsā and are not part of the āratī. The book ends a unit with ॥ and the cue "सुनो जी भैरव''" after its 5th printed line and then after every 3rd line (each closing on करूँ / धरूँ).
 - **Drik Panchang** (`hinduism/aarti/bhairava/bhairav-aarti/printouts/drikpanchang/shri-bhairava-aarti.html`): the same words in the same order, but grouped in fours of half-lines with the cue "सुनो जी भैरव लाड़िले॥" after each, so that its groups cut across the sentences and the rhyme (one group ends नृत्य भी करते सदा, another माताजी खुश रहें).
 
 The rule: keep the book; correct it only where it is clearly wrong. The library's writing standard (docs/PLAYBOOK.md §3): an āratī's verse has no comma (the book's comma between the halves of a line becomes a line break, a half per line); the refrain (टेक) is shown once; stanzas numbered (॥१॥).

@@ -10,6 +10,7 @@ it, for checking only (never committed).
 """
 import json, os, re, sys, unicodedata, collections
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.normpath(os.path.join(HERE, '..', '..', '..', '..'))); import jsonio
 WORK = os.path.normpath(os.path.join(HERE, '..', '..'))
 BOOKS = ['shiv-1', 'kalyan-2018']
 ABOUT = ("Gita Press's Hindi: the Māhātmya to the Rudra Saṃhitā's Yuddha Khaṇḍa from the Śrī Śivamahāpurāṇa with Hindi "
@@ -71,7 +72,7 @@ def speaker_at(t):
     return None
 
 def headings(vid, t, first):
-    """An adhyāya's first paragraph: the previous closing line, the heading and the subtitle, which the column
+    """An adhyāya's first paragraph: the previous closing line, the title and the subtitle, which the column
     passes run into it, go, up to the speaker's words (‘सूतजी बोले—’); with no speaker there, it is listed."""
     if not first or vid.endswith('.0'): return t, False, ''
     if not HEADING.search(' '.join(t.split()[:40])): return t, False, ''
@@ -80,7 +81,7 @@ def headings(vid, t, first):
     return t, True, ''
 
 def kalyan_heads():
-    """{page: [heading words]}: each adhyāya's heading and subtitle in Kalyan as the whole-page pass reads them (after
+    """{page: [title words]}: each adhyāya's title and subtitle in Kalyan as the whole-page pass reads them (after
     the closing line, up to the speaker). Kalyan sets them inside a column band, so the column passes can run their
     halves into the paragraphs around."""
     import glob
@@ -99,7 +100,7 @@ def kalyan_heads():
 HEADWORD = r'(?:पहला|दूसरा|तीसरा|चौथा|छठा|\S+वाँ)'
 
 def unhead(t, heads):
-    """Take out of a paragraph the runs of a nearby heading's words (two or more in the heading's order), and a
+    """Take out of a paragraph the runs of a nearby title's words (two or more in the title's order), and a
     lone ‘अध्याय’ or ordinal beside them. Returns the paragraph and what was taken out."""
     from difflib import SequenceMatcher as SM
     same = lambda a, b: a == b or (len(a) > 3 and SM(None, a, b).ratio() >= .85)
@@ -213,8 +214,7 @@ def main(draft=False):
     out = {'about': ABOUT, 'title': {'hi': 'गीताप्रेस — हिंदी अर्थ', 'en': 'Gita Press — Hindi meaning'},
            'order': 2, 'copied': True, 'm': m}
     path = os.path.join(WORK, 'meanings', 'hi', 'gitapress.json')
-    os.makedirs(os.path.dirname(path), exist_ok=True)
-    json.dump(out, open(path, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+    jsonio.dump_meanings(path, out)   # the one layout of a meaning file (tools/jsonio.py)
     print(f'{len(split)} paragraphs split off at a mark inside another')
     print(f'{len(cuts)} first paragraphs cut to the speaker; {len(unheads)} paragraphs with heading words taken out')
     print(f'{len(heads)} first paragraphs with a heading and no speaker:', ' '.join(heads))

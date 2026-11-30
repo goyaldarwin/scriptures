@@ -17,5 +17,5 @@ Verse types: टेक (refrain, `tek`, shown once at the start although it is s
 ## Introduction
 The readers' introduction (`intro` in `library/index.json`, shown in ⓘ About this work) states only what these support:
 - The text itself (our text and meanings).
-- The Gita Press Mānas, which prints it at the end of the book under the heading श्रीरामायणजीकी आरती.
+- The Gita Press Mānas, which prints it at the end of the book under the title श्रीरामायणजीकी आरती.
 - The recording: the āratī sung at the end of the 30th day of Pt. Kamlesh Upadhyay's Māsa-pārāyaṇa.

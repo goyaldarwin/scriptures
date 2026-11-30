@@ -1,7 +1,7 @@
 # Reconciliation: मैया शारदा तोरे दरबार आरती नित गाऊँ
 
 ## Witnesses
-- **The book (base):** ५१ चालीसा संग्रह आरतियों सहित (Randhir Prakashan, Haridwar, 2000), pp. 270–271, under the heading "आरती श्री शारदा जी की"; scriptures-data `hinduism/chalisa/books/aarti-chalisa-sangrah/` (page images i-269, i-270), read on the page images. A dohā (भुवन विराजी शारदा), the refrain (मैया शारदा तोरे दरबार आरती नित गाऊँ, with नित गाऊँ मैया नित गाऊँ), then six stanzas, each printed as its line, the line again with दर्श तोरे पाऊँ, and the refrain cue (-३): श्रद्धा को दीया, मन की माला, बल को भोग, तप को हार, माँ के भजन, सुमर-सुमर; it ends with the refrain repeated.
+- **The book (base):** ५१ चालीसा संग्रह आरतियों सहित (Randhir Prakashan, Haridwar, 2000), pp. 270–271, under the title "आरती श्री शारदा जी की"; scriptures-data `hinduism/chalisa/books/aarti-chalisa-sangrah/` (page images i-269, i-270), read on the page images. A dohā (भुवन विराजी शारदा), the refrain (मैया शारदा तोरे दरबार आरती नित गाऊँ, with नित गाऊँ मैया नित गाऊँ), then six stanzas, each printed as its line, the line again with दर्श तोरे पाऊँ, and the refrain cue (-३): श्रद्धा को दीया, मन की माला, बल को भोग, तप को हार, माँ के भजन, सुमर-सुमर; it ends with the refrain repeated.
 - **Drik Panchang** (`hinduism/aarti/sharda/sharda-aarti/printouts/drikpanchang/sharda-mata-aarti.html`): the same text in the same order, a half-line per line, with x2 / x3 repeat marks and a closing return of the refrain.
 
 The rule: keep the book; correct it only where it is clearly wrong. The library's writing standard (docs/PLAYBOOK.md §3): an āratī's verse has no comma; the refrain (टेक) is shown once; stanzas numbered (॥१॥).

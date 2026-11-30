@@ -16,7 +16,7 @@ Shelf: हिन्दू धर्म › वेद › यजुर्वे�
 The folder's format: `tools/works/README.md`.
 - `meanings/hi/scriptures.json`, `meanings/en/scriptures.json`: our meanings, with footnotes (`notes`).
 - `source/extract.py <neela-suktam.html>` → `source/neela-suktam_raw.json`: the page's verse blocks (Devanagari and transliteration). Run it again only if the page changes.
-- `source/settle.py` → `text.txt`: the settled text, with the corrections (`FIX`), the sections and our topic headings; `tools/site/regen_check.py` runs it. The export writes it by the library's standard and makes the transliteration (PLAYBOOK §3).
+- `source/settle.py` → `text.txt`: the settled text, with the corrections (`FIX`), the sections and our topic titles; `tools/site/regen_check.py` runs it. The export writes it by the library's standard and makes the transliteration (PLAYBOOK §3).
 - `tools/works/shlokam.py`, shared by the six Sūktas: reads a shlokam.org page's HTML, converts its transliteration to Devanagari and compares the two (the Śrī Rudram's and the Taittirīya Upaniṣad's method, with one helper for the six alike pages).
 - `source/witnesses.py <dir>` → `source/witness/<site>.txt`: each independent witness's words, from its raw download (in scriptures-data at `printouts/<site>/`, with `.meta.json`), as runs of Devanagari headed by the verses they cover.
 - `source/check.py`: compares `text.txt` with every witness, word for word and, where a witness has svaras, svara for svara (`tools/works/sukta_witness.py`, shared by the six Sūktas: what is read alike); it fails on any difference `reconciliation.md` does not record.

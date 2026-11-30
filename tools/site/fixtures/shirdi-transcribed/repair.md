@@ -1,6 +1,6 @@
 # Dhūpa Āratī (Pramod Medhi, QKf_JPbN6Lw): how the verse starts are found
 
-The cloud transcript skips most of the singing, so the transcript used here is made locally: the recording cut into 6-second windows, each transcribed on its own with word times (Whisper small, Hindi mode, no temperature fallback). Starts come from anchor matching (`"align": "anchors"`), then the hand-checked starts below.
+The cloud transcript skips most of the singing, so the transcript used here is made locally: the recording cut into 6-second windows, each transcribed on its own with word times (Whisper small, Hindi mode, no temperature fallback). Starts come from anchor matching (`"placement": "anchors"`), then the hand-checked starts below.
 
 Hand-checked (word times; the cloud transcript as a second witness):
 - **aarti.dhru 10.4 s:** the opening jaikāra ("…साईनाथ महाराज की जय") ends about 10 s; "आरती साईबाबा" at 10.4 s.

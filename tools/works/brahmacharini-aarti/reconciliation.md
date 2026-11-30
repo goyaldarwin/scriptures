@@ -1,7 +1,7 @@
 # Reconciliation: जय अम्बे ब्रह्मचारिणी माता
 
 ## Witnesses
-- **Drik Panchang (base):** "Brahmacharini Mata Aarti", under the heading "आरती देवी ब्रह्मचारिणी जी की" (`hinduism/aarti/durga/brahmacharini-aarti/printouts/drikpanchang/devi-brahmacharini-aarti.html`): five groups of four lines in chaupāī couplets (each line ending । or ॥), no refrain and no refrain cue.
+- **Drik Panchang (base):** "Brahmacharini Mata Aarti", under the title "आरती देवी ब्रह्मचारिणी जी की" (`hinduism/aarti/durga/brahmacharini-aarti/printouts/drikpanchang/devi-brahmacharini-aarti.html`): five groups of four lines in chaupāī couplets (each line ending । or ॥), no refrain and no refrain cue.
 - **The book:** the booklets in scriptures-data `hinduism/chalisa/books/aarti-chalisa-sangrah/` do not print this āratī, so Drik Panchang is the only written witness.
 - **For a doubtful reading only (web search):** रद्रक्षा (stanza 4); Navbharat Live (navbharatlive.com/religion/navratri-day-2-maa-brahmacharini-aarti-mantra-rrs05) and Patrika (patrika.com/religion-news/maa-brahmacharini-mantra-shardiya-navratri-day-2-invoke-maa-with-mantras-and-aarti-every-wish-fulfilled-19965169) both print रुद्राक्ष.
 

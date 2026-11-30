@@ -197,7 +197,7 @@ def main(book, first, upto=None, pages=None):
                 if cur: cur.pop()                                           # the mark's closing ॥
                 for _ in range(4):                                          # … back to its opening ॥
                     if not cur or cur.pop()['t'].startswith('॥'): break
-                ended += 1; continue                                        # placed: the words after it (the next heading, the first
+                ended += 1; continue                                        # placed: the words after it (the next title, the first
                                                                             # words of the next adhyāya in the other column) stay
             ended += 1; cur = []; continue                                  # (इति … and इस प्रकार … पूर्ण हुआ ॥ N ॥)
         if not ended and lo == 1 and (peak >= 0.8 * top or (peak >= 0.3 * top and behind(w['page'], sec))): ended = 1   # a closing line misread: the marks restart anyway

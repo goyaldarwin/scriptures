@@ -40,14 +40,18 @@ WORK_PROOFS = [   # (the rule, a work's settings that break it)
 import shutil, tempfile
 PATH = 'hinduism/aarti/ganesha/ganesh-aarti'; LEAF = {'id': 'ganesh-aarti', 'work': 'ganesh-aarti', 'path': PATH}
 LANGS = json.load(open(os.path.join(REPO, 'library', 'glossary', 'languages.json'), encoding='utf-8'))
-def check_broken(brk):
-    """The refusal library.check_work gives the Ganesh aarti with brk(work) applied (None: no refusal, or none when unbroken)."""
+def leaf_of(wid):
+    """The shelf's entry of a work (library/index.json)."""
+    return next(dict(n) for t in SHELF for n in works(t) if n['work'] == wid)
+def check_broken(brk, leaf=LEAF):
+    """The refusal library.check_work gives a work (the Ganesh aarti unless another is named) with brk(work) applied
+    (None: no refusal, or none when unbroken)."""
     with tempfile.TemporaryDirectory() as tmp:
         os.symlink(os.path.join(REPO, 'library', 'glossary'), os.path.join(tmp, 'glossary'))
-        shutil.copytree(os.path.join(REPO, 'library', PATH), os.path.join(tmp, PATH))
-        wp = os.path.join(tmp, PATH, 'work.json'); w = json.load(open(wp, encoding='utf-8')); brk(w)
+        shutil.copytree(os.path.join(REPO, 'library', leaf['path']), os.path.join(tmp, leaf['path']))
+        wp = os.path.join(tmp, leaf['path'], 'work.json'); w = json.load(open(wp, encoding='utf-8')); brk(w)
         json.dump(w, open(wp, 'w', encoding='utf-8'), ensure_ascii=False)
-        return refused(library.check_work, tmp, LEAF, LANGS)
+        return refused(library.check_work, tmp, leaf, LANGS)
 def line(w, f): w['items'][1]['v'][0] = f(w['items'][1]['v'][0])
 def danda(w): w['items'][0]['v'][1] = w['items'][0]['v'][1].replace('॥', '।।')
 def translit(w): w['items'][0]['t'][0] = 'jay ganesh'
@@ -63,6 +67,26 @@ def empty(w): w['items'][1]['v'] = []
 def part(w): w['items'][1]['p'] = 5
 def verse_language(w): w['items'][1]['l'] = 'xx'
 def type_name(w): w['types']['pad'].pop('name')
+def topic_twice(w): w['topics'] = [w['topics'][0], dict(w['topics'][0])]
+# rules an aarti cannot break: each is proved on a work of the kind the rule is about
+def script(w): w['items'][2]['l'] = 'hi'                        # a Gurmukhi verse catalogued as Hindi
+def section(w): w['sections']['no-such-section'] = {'hi': 'सर्ग', 'en': 'Sarga'}
+def accents_shown(w): w['items'][1]['t'][0] = w['items'][1]['t'][0].replace('\u0320', '').replace('\u030d', '')   # the svaras left out of the transliteration
+OTHER_WORK_PROOFS = [   # (the rule, the work it is proved on, how it is broken)
+    ("a verse is written in its language's script", 'japji-sahib', script),
+    ('a section label names a section the work has', 'valmiki-ramayana', section),
+    ("a Vedic verse's accents are shown in its transliteration", 'purusha-suktam', accents_shown)]
+def recording(wid, sid): return json.load(open(os.path.join(REPO, 'tools', 'works', wid, 'audio', sid, 'source.json'), encoding='utf-8'))
+REC = recording('ganesh-aarti', 'anuradha-paudwal')
+def audio_number():
+    """An audio number common.json holds without schema.json declaring it (restored after)."""
+    settings.AUDIO['a_number_without_a_name'] = 1.5
+    try: return refused(settings.check_layers)
+    finally: del settings.AUDIO['a_number_without_a_name']
+RECORDING_PROOFS = [   # (the rule, a recording's settings that break it)
+    ("a recording's status is one of the glossary's five", dict(REC, status='publshed')),
+    ('every setting of a recording is declared in the schema', dict(REC, to_check_only='x')),
+    ('a recording without alignment says why', {k: v for k, v in dict(REC, alignment='none').items() if k != 'alignment_reason'})]
 import unicodedata
 WORK_FILE_PROOFS = [
     ('॥ is one character, never two dandas', danda),
@@ -72,7 +96,8 @@ WORK_FILE_PROOFS = [
     ('English titles are in plain spelling, without accents', accents),
     ('every work has a language the library knows', language),
     ('a topic starts at a verse the work has', topic),
-    ('topics are in reading order, one per verse at most', topic_order),
+    ('topics are in reading order', topic_order),
+    ('a verse has one topic at most', topic_twice),
     ("a topic's English name is in plain spelling", topic_accents),
     ('a verse id is used once in a work', twice),
     ('a verse has its lines', empty),
@@ -98,5 +123,14 @@ if __name__ == '__main__':
     for rule, brk in WORK_FILE_PROOFS:
         r = check_broken(brk)
         print(('held    ' if r else 'NOT HELD') + ' | ' + rule + (' | ' + r[:110] if r else '')); bad += not r
-    n = len(SHELF_PROOFS) + len(WORK_PROOFS) + len(WORK_FILE_PROOFS)
+    for rule, wid, brk in OTHER_WORK_PROOFS:
+        leaf = leaf_of(wid); base = check_broken(lambda w: None, leaf); assert base is None, f'the unbroken {wid} is refused: {base}'
+        r = check_broken(brk, leaf)
+        print(('held    ' if r else 'NOT HELD') + ' | ' + rule + f' ({wid})' + (' | ' + r[:110] if r else '')); bad += not r
+    for rule, m in RECORDING_PROOFS:
+        r = refused(settings.recording, m, 'source.json')
+        print(('held    ' if r else 'NOT HELD') + ' | ' + rule + (' | ' + r[:110] if r else '')); bad += not r
+    r = audio_number(); rule = 'a number of audio timing has its name in the schema'
+    print(('held    ' if r else 'NOT HELD') + ' | ' + rule + (' | ' + r[:110] if r else '')); bad += not r
+    n = len(SHELF_PROOFS) + len(WORK_PROOFS) + len(WORK_FILE_PROOFS) + len(OTHER_WORK_PROOFS) + len(RECORDING_PROOFS) + 1
     print(f'{n - bad} of {n} rules proved held'); sys.exit(1 if bad else 0)

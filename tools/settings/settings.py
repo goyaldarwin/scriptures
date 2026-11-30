@@ -17,6 +17,7 @@ def _load(*p): return json.load(open(os.path.join(HERE, *p), encoding='utf-8'))
 def need(ok, msg):
     if not ok: sys.exit('settings: ' + msg)
 
+LANGS = json.load(open(os.path.join(HERE, '..', '..', 'library', 'glossary', 'languages.json'), encoding='utf-8'))   # the languages the library knows: the one list
 SCHEMA = _load('schema.json'); _C = _load('common.json'); COMMON = _C['work']
 LIBRARY = _C['library']   # the library's own order
 AUDIO = _C['audio']   # the numbers of audio timing, by name (tools/audio/METHOD.md)
@@ -26,7 +27,21 @@ ORDER = list(SCHEMA['work'])   # the order of a work's settings wherever they ar
 def _valid(key, v, where):
     d = SCHEMA['work'].get(key); need(d, f'{where}: {key!r} is not a setting (tools/settings/schema.json)')
     if d['kind'] == 'list': need(v in d['values'], f'{where}: {key} is {v!r}, not one of {d["values"]}')
+    if d['kind'] == 'language': need(v in LANGS, f'{where}: {key} is {v!r}, not a language of library/glossary/languages.json')
     if d['kind'] == 'text': need(isinstance(v, dict) and all(isinstance(x, str) for x in v.values()), f'{where}: {key} is a text in each language {{"hi": …, "en": …}}')
+
+def recording(m, where):
+    """A recording's settings (its source.json, m) checked against schema.json: every setting is declared there, and a
+    setting that is a choice holds one of its values. Returns m."""
+    for k, v in m.items():
+        d = SCHEMA['recording'].get(k); need(d, f'{where}: {k!r} is not a setting of a recording (tools/settings/schema.json)')
+        if d['kind'] == 'list': need(v in d['values'], f'{where}: {k} is {v!r}, not one of {d["values"]}')
+        if d['kind'] == 'language': need(v in LANGS, f'{where}: {k} is {v!r}, not a language of library/glossary/languages.json')
+        if d['kind'] == 'text': need(isinstance(v, dict) and all(isinstance(x, str) for x in v.values()), f'{where}: {k} is a text in each language {{"en": …}}')
+        if d['kind'] == 'number': need(isinstance(v, (int, float)) and not isinstance(v, bool), f'{where}: {k} is a number')
+        if d['kind'] == 'flag': need(v is True, f'{where}: {k} is true, or left out')
+    need(('alignment_reason' in m) == (m.get('alignment') == 'none'), f'{where}: a recording with "alignment": "none" says why in "alignment_reason", and no other does')
+    return m
 
 def check_layers():
     need(set(AUDIO) == set(SCHEMA['audio']) and all(isinstance(v, (int, float)) for v in AUDIO.values()), 'common.json: audio holds a number for each audio setting of schema.json, and no other')
@@ -40,6 +55,8 @@ def check_layers():
                 d = SCHEMA['rules'].get(k); need(d, f'shelves/{name}.json: {k!r} is not a rule (schema.json)'); need(v in d['values'] if d['kind'] == 'list' else v is True, f'shelves/{name}.json: the rule {k} is {v!r}')
             for k, v in {**rs['settings'], **own['settings']}.items(): _valid(k, v, f'shelves/{name}.json'); need('shelf' in SCHEMA['work'][k]['layers'], f'shelves/{name}.json: {k} is not a shelf setting')
         need(set(rs['replaceable']) <= set(SCHEMA['work']), f'shelves/{name}.json: replaceable names an unknown setting')
+        extra = set(rs) - {'name', 'settings', 'replaceable', 'shelves'}
+        need(extra <= set(SCHEMA['rule_set']), f"shelves/{name}.json: {sorted(extra - set(SCHEMA['rule_set']))} is not declared (schema.json → rule_set)")
     return seen
 
 SHELF_SET = check_layers()
@@ -47,6 +64,10 @@ SHELF_SET = check_layers()
 def rules(shelf):
     """The rules a shelf's works follow ({rule: value}; schema.json says why), {} for a shelf no rule set lists."""
     return SETS[SHELF_SET[shelf]]['shelves'][shelf]['rules'] if shelf in SHELF_SET else {}
+
+def rule_set(shelf):
+    """The rule set a shelf follows (its whole file), {} for a shelf no rule set lists."""
+    return SETS[SHELF_SET[shelf]] if shelf in SHELF_SET else {}
 
 def shelf_of(path): return '/'.join(path.split('/')[:2])
 
@@ -77,4 +98,7 @@ if __name__ == '__main__':
         if sys.argv[1:]:
             for k, v in s.items():
                 t = json.dumps(v, ensure_ascii=False); print(f'  {k:11} {t if len(t) < 60 else t[:57] + "…":60} {o[k]}')
-    if not sys.argv[1:]: print(f'settings: {len(ids)} works, {len(SETS)} rule sets, every setting declared and in its layer')
+    if not sys.argv[1:]:
+        recs = sorted(glob.glob(os.path.join(WORKS, '*', 'audio', '*', 'source.json')))
+        for f in recs: recording(json.load(open(f, encoding='utf-8')), os.path.relpath(f, os.path.join(HERE, '..', '..')))
+        print(f'settings: {len(ids)} works, {len(SETS)} rule sets and {len(recs)} recordings, every setting declared and in its layer')

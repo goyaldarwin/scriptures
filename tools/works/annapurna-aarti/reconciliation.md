@@ -1,7 +1,7 @@
 # Reconciliation: बारम्बार प्रणाम मैया बारम्बार प्रणाम
 
 ## Witnesses
-- **The book (base):** ५१ चालीसा संग्रह आरतियों सहित (Randhir Prakashan, Haridwar, 2000), p. 245, under the heading "आरती श्री अन्नपूर्णा देवी जी की"; scriptures-data `hinduism/chalisa/books/aarti-chalisa-sangrah/` (page image i-244), read on the page image. The refrain (बारम्बार प्रणाम), then ten printed lines, two to a stanza (the first ending ।, the second ॥): जो नहीं ध्यावै, प्रलय युगान्तर, चूमहि चरण, देवी देव, श्रीं ह्रीं.
+- **The book (base):** ५१ चालीसा संग्रह आरतियों सहित (Randhir Prakashan, Haridwar, 2000), p. 245, under the title "आरती श्री अन्नपूर्णा देवी जी की"; scriptures-data `hinduism/chalisa/books/aarti-chalisa-sangrah/` (page image i-244), read on the page image. The refrain (बारम्बार प्रणाम), then ten printed lines, two to a stanza (the first ending ।, the second ॥): जो नहीं ध्यावै, प्रलय युगान्तर, चूमहि चरण, देवी देव, श्रीं ह्रीं.
 - **Drik Panchang** (`hinduism/aarti/annapurna/annapurna-aarti/printouts/drikpanchang/annapurna-mata-aarti.html`): the same text in the same order and grouping, each printed line broken at its half.
 - **Aarti Mala** (scriptures-data `hinduism/chalisa/books/aarti-chalisa-sangrah/`, page image i-337, a printout of indif.com): the same text, with readings of its own (जो ध्यावे तुम्ही, तिहारो, लेत, लखहि सलाम, तव जामा, कमला, सयोवर); its तिहारो लेत and कमला are taken where the recording sings them (the table), the rest not used.
 
@@ -14,7 +14,7 @@ The rule: keep the book; correct it only where it is clearly wrong. The library'
 | stanza 5, line 1 | श्रीं, ह्रीं, श्रद्धा, श्रीं ऐं विद्या | श्रीं ह्रीं श्रद्धा श्रीं ऐं विद्या | The standard. |
 | the refrain | one printed line ending । | one line ending ॥ | The standard (the refrain's last line ends ॥). |
 | stanza numbers | none | ॥१॥ … ॥५॥ | The standard. |
-| stanza 1, line 1 | ध्यावै | ध्यावे | The recording (Golden Sphere Music) sings ध्यावे, as Drik Panchang and Aarti Mala print it; an āratī follows its recording (PLAYBOOK §3). |
+| stanza 1, line 1 | ध्यावै | ध्यावे | The recording (Golden Sphere Music) sings ध्यावे, as Drik Panchang and Aarti Mala print it; the word stands on the recording and that written witness (PLAYBOOK §3, the witness rule). |
 | stanza 1, line 2 | नाम तिहारे लेते | नाम तिहारो लेत | Sung तिहारो लेत, as Aarti Mala prints it. |
 | stanza 5, line 1 | श्रीं क्लीं कमल काम | श्रीं क्लीं कमला काम | Sung कमला, as Aarti Mala prints it: Kamalā (Lakṣmī), whose seed-syllable is श्रीं. |
 
@@ -28,4 +28,4 @@ Our own, one per verse (`meanings/hi/scriptures.json`, `meanings/en/scriptures.j
 
 ## The recording
 Golden Sphere Music (YouTube `fSh5k2m8-P0`, `audio/golden-sphere-music/`) sings this text in its order.
-- The text follows the words it sings from another written witness (docs/PLAYBOOK.md §3): `aarti.pad1` (ध्यावे; तिहारो लेत), `aarti.pad5` (कमला), Drik Panchang’s and Aarti Mala’s.
+- The text has the words the recording sings where another written witness prints them; they stand on the recording and that witness (docs/PLAYBOOK.md §3, the witness rule): `aarti.pad1` (ध्यावे; तिहारो लेत), `aarti.pad5` (कमला), Drik Panchang’s and Aarti Mala’s.

@@ -1,7 +1,7 @@
 # Reconciliation: जय माँ चन्द्रघण्टा सुख धाम
 
 ## Witnesses
-- **Drik Panchang (base):** "Chandraghanta Mata Aarti", under the heading "आरती देवी चन्द्रघण्टा जी की" (`hinduism/aarti/durga/chandraghanta-aarti/printouts/drikpanchang/devi-chandraghanta-aarti.html`): four groups of four lines and a last group of two, in chaupāī couplets (each line ending । or ॥), no refrain and no refrain cue.
+- **Drik Panchang (base):** "Chandraghanta Mata Aarti", under the title "आरती देवी चन्द्रघण्टा जी की" (`hinduism/aarti/durga/chandraghanta-aarti/printouts/drikpanchang/devi-chandraghanta-aarti.html`): four groups of four lines and a last group of two, in chaupāī couplets (each line ending । or ॥), no refrain and no refrain cue.
 - **The book:** the booklets in scriptures-data `hinduism/chalisa/books/aarti-chalisa-sangrah/` do not print this āratī, so Drik Panchang is the only written witness.
 - **For a doubtful reading only (web search):** चन्द्र समाज (stanza 1); Patrika (patrika.com/religion-and-spirituality/maa-chandraghanta-aarti-katha-navratri-day-3-pooja-vidhi-benefits-20439793) prints समान; India TV (indiatvnews.com/lifestyle/books-culture-navratri-2020-day-3-here-s-the-vidhi-mantra-and-aarti-for-maa-chandraghanta-658020) prints समाज as Drik Panchang does. Both print मालक (stanza 2).
 

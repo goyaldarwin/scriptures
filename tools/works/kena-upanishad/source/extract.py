@@ -8,7 +8,7 @@ word-by-word English (© the author; not extracted). This script keeps, per mant
 symbols decoded (`t`), the śānti mantra's (the Sāmaveda's आप्यायन्तु, page "B. PEACE INVOCATION"), and the closing
 words of each khaṇḍa and of the Upaniṣad (`iti`); settle.py makes the Devanagari from them.
 
-The book prints mantra 1.3 in two halves, "|| 1.3.1 ||" and "|| 1.3.2 ||" (its headings "Verse 1.3a", "1.3b"); they
+The book prints mantra 1.3 in two halves, "|| 1.3.1 ||" and "|| 1.3.2 ||" (its titles "Verse 1.3a", "1.3b"); they
 are kept as the two halves of 1.3 (`t` is their lines in order).
 
 Usage: python3 extract.py <the PDF>     (needs PyMuPDF)
@@ -45,7 +45,7 @@ def main(pdf):
             iti.setdefault(str(khanda), []).append(decode(m.group(1)))
             if 'khaṇḍaḥ' in iti[str(khanda)][-1] and khanda < 4: khanda += 1
             buf = []; continue
-        if LEGACY.search(s) or re.search('[A-Z]', s): buf = []; continue   # Devanagari; English (headings, word-by-word, prose)
+        if LEGACY.search(s) or re.search('[A-Z]', s): buf = []; continue   # Devanagari; English (titles, word-by-word, prose)
         m = NUM.search(s)
         if m and not NUM.sub('', s).strip() and not buf: continue   # the number under a Devanagari block
         if NUM.sub('', s).strip(): buf.append(decode(s))

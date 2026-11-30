@@ -1,8 +1,8 @@
 """Chāndogya Upaniṣad: source/chandogya_raw.json (the shlokam.org page's blocks) → ../text.txt (the settled text, one
-verse per mantra, with the parts, the sections and our topic headings).
+verse per mantra, with the parts, the sections and our topic titles).
 
 The Devanagari is the page's own. Each block is split into mantras at the page's ॥ a.k.m ॥ marks (four blocks hold
-two or three mantras); the page's adhyāya headings (॥ प्रथमोऽध्यायः ॥) and its closing lines (॥ इति प्रथमः खण्डः ॥,
+two or three mantras); the page's adhyāya titles (॥ प्रथमोऽध्यायः ॥) and its closing lines (॥ इति प्रथमः खण्डः ॥,
 ॥ इति प्रथमोऽध्यायः ॥) are left out, and a mantra ends with its own number (॥१॥). The page's transliteration is read
 back into Devanagari and compared with the Devanagari, block by block, as a second witness of it; the corrections
 below are each recorded in ../reconciliation.md. The transliteration of the text is made by the exporter.
@@ -238,7 +238,7 @@ def settle():
         ks = sorted(k for a2, k in run if a2 == a); assert ks == list(range(1, len(ks) + 1)), (a, ks)
     return items, run
 
-# ---- our topic headings: one at each teaching ----
+# ---- our topic titles: one at each teaching ----
 TOPICS = [
     ('shanti.1', 'शान्तिपाठ', 'Shanti Paath'),
     ('1.1.1', 'उद्गीथ — ॐ अक्षरकी उपासना', 'The Udgitha: meditation on the syllable Om'),

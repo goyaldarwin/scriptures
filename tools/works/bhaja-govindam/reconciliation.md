@@ -40,7 +40,7 @@ space; बिभ्यति (6), a plural form used of the wife, as the traditi
 ## Divisions
 The topics follow the printout's introduction: verse 1, the refrain; 2–13, the Dvādaśa-mañjarikā; 14–27, the
 Caturdaśa-mañjarikā, which it ascribes verse by verse to fourteen disciples; 28–31, the closing verses (the printout
-ascribes 28 to Sumati, as it does 27, and gives no ascription for 29–31, so the heading names no author).
+ascribes 28 to Sumati, as it does 27, and gives no ascription for 29–31, so the title names no author).
 
 ## Meanings
 Our own Hindi and English, line by line, from the Sanskrit, in the Advaita reading (tools/meanings/style.md). The copied

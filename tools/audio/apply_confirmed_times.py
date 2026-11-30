@@ -11,6 +11,7 @@ source's source.json when "publish" is true, and re-makes the source's timings w
 line per change and exits non-zero with a reason when the body is not valid, so the workflow can say so on the issue.
 """
 import glob, json, os, re, subprocess, sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'settings')); from settings import AUDIO   # the numbers, by name (tools/settings/common.json)
 
 HERE = os.path.dirname(os.path.abspath(__file__)); REPO = os.environ.get('SCRIPTURES_REPO') or os.path.dirname(os.path.dirname(HERE))   # SCRIPTURES_REPO: a copy to work in (tests)
 def fail(msg): print('ERROR: ' + msg); sys.exit(1)
@@ -78,12 +79,12 @@ print('%d starts applied' % n + (', lines of %d verses' % nl if nl else ''))
 # never touched by a manual correction
 meta = json.load(open(os.path.join(src, 'source.json'))); out = os.path.join(REPO, 'library', path, 'audio', meta['id'] + '.json')
 old = json.load(open(out)) if os.path.exists(out) else {}; before = old.get('at', {})
-# a recording timed by MMS lists to check only verses the owner has not set: re-make its to-hear.json (and alignment.json) with
-# its own lean (tools/site/regen_check.py fails if it is stale), and set the count in its alignment.md's "To check" line
+# a recording timed by MMS lists to hear only verses the owner has not set: re-make its to-hear.json (and alignment.json) with
+# its own lean (tools/site/regen_check.py fails if it is stale), and set the count in its alignment.md's "To hear" line
 if os.path.exists(os.path.join(src, 'alignment.json')) and os.path.exists(os.path.join(src, 'alignment', 'windows.json')):
     cj = os.path.join(src, 'to-hear.json'); why = json.load(open(cj, encoding='utf-8')).get('why', '') if os.path.exists(cj) else ''
     lm = re.search(r'lean ([\d.]+) s', why)
-    subprocess.run([sys.executable, os.path.join(HERE, 'alignment_merge.py'), src, '--lean', lm.group(1) if lm else '0.6'], check=True)
+    subprocess.run([sys.executable, os.path.join(HERE, 'alignment_merge.py'), src, '--lean', lm.group(1) if lm else f"{AUDIO['lean_s']:g}"], check=True)
     AM = os.path.join(src, 'alignment.md')
     if os.path.exists(AM):
         md = open(AM, encoding='utf-8').read(); left = len(json.load(open(cj, encoding='utf-8'))['ids'])

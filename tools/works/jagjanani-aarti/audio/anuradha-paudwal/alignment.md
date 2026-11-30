@@ -6,5 +6,5 @@
 
 **How good:** not scored yet: of the owner's 1 starts confirmed here, 1 are timed by both MMS and the transcript, fewer than the 20 or so a score needs (`tools/audio/alignment_score.py`).
 
-**To check** (`to-hear.json`, the checks of METHOD.md step 4, verses the owner has not set): 0.
+**To hear** (`to-hear.json`, the checks of METHOD.md step 4, verses the owner has not set): 0.
 The owner's starts (`confirmed.json`) and hand fixes (`repair.json`) win over these.

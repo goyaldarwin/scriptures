@@ -2,16 +2,17 @@
 
     python3 tools/audio/alignment_merge.py tools/works/<work>/audio/<source> [--lean SECONDS]
 
-- Each start is moved earlier by the recording's lean against the owner's confirmed starts (--lean; METHOD.md: 0.6 s until the
-  owner has confirmed 20 or so on this recording, then the median of MMS's start minus his).
-- A verse MMS scores below 0.5 keeps the transcript's start (it is left out of alignment.json).
+- Each start is moved earlier by the recording's lean against the owner's confirmed starts (--lean; `lean_s` of
+  tools/settings/common.json until the owner has confirmed 20 or so on this recording, then the median of MMS's start minus his).
+  The numbers below are named there too: `verse_score_min`, `disagreement_s`, `pace_factor`, `line_score_min`.
+- A verse MMS scores below `verse_score_min` keeps the transcript's start (it is left out of alignment.json).
 - A verse's end is kept (alignment.json value [start, end]) when MMS heard it end; make_timings.py uses it only where the next
   verse starts more than 1.5 s later (a refrain, music, a pause), so the light leaves the verse when the reciting does.
 - to-hear.json lists, for the owner's confirmation, every verse the checks of step 4 flag (none for a source the owner has heard through
-  and published, source.json "status": "confirmed": true):
-    low score   MMS scored it below 0.5;
-    disagree    MMS and the transcript's start (windows.json "rough") differ by more than 2 s;
-    pace        its length (to the next start) for its letters is under half or over double the median of the 20 verses
+  and published, source.json "status": "confirmed"):
+    low score   MMS scored it below `verse_score_min`;
+    disagree    MMS and the transcript's start (windows.json "rough") differ by more than `disagreement_s`;
+    pace        its length (to the next start) for its letters is under 1/`pace_factor` or over `pace_factor` times the median of the 20 verses
                 around it (an overrun shows as one verse too long and the next too short);
     order       it starts before the verse before it.
   A verse the owner has confirmed (confirmed.json), or a session by hand from 5-s windows (repair.json), is not listed, but for
@@ -20,7 +21,7 @@ Prints the counts, for the recording's alignment.md.
 
 A source timed verse by verse whose alignment/<video id>.json has "_lines" (each line of a verse of two lines or more, from the
 same alignment as its verse) also gets alignment-lines.json: each line of a verse whose start is MMS's, once, its start less the
-lean, its first line at the verse's start; a line scored below 0.5 is left out (the page places it by length).
+lean, its first line at the verse's start; a line scored below `verse_score_min` is left out (the page places it by length).
 
 A source timed line by line (alignment/<video id>.json with "verses" and "lines", from alignment_mms_repeat_search.py) also gets alignment-lines.json,
 {video id: {item id: [[line, start, end], …]}}: every singing of every line kept (below), its start less the
@@ -31,13 +32,14 @@ lean, in time order; a verse's start in alignment.json is its first singing's. t
     unsung      more than a quarter of the verse's lines (not title lines) have no singing;
     beyond      MMS hears letters well after the verse's last singing (a video of several shabads: its track's "end" in
                 recordings.json, with the evidence in repair.md).
-The singings kept are alignment_mms_repeat_search.merge's: the search for every singing (score 0.35 or more); a line it found only lower
+The singings kept are alignment_mms_repeat_search.merge's: the search for every singing (scored `line_score_min` or more); a line it found only lower
 (0.2 or more) where the lines around it in the text place it, a verse's first line just before the next;
 and the in-order alignment's first singing of a line the search left out, where the lines around it place it.
 Then alignment_mms_repeat_search.split_swallowed: a singing that swallowed the lines before it (they have none, it follows the line before
 them without a gap and is far too long for its own line at the song's pace) is shared by length among them and its line.
 """
 import collections, json, os, statistics, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from alignment_results import result_path
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'settings')); from settings import AUDIO   # the numbers, by name (tools/settings/common.json)
 
 def by_line(src, lean, W, dry=False):
@@ -52,7 +54,7 @@ def by_line(src, lean, W, dry=False):
     aligned, lines, flags = {}, {}, collections.defaultdict(set)
     n = collections.Counter(); order = []; seen = set()
     for w in W:
-        p = os.path.join(src, 'alignment', w['yt'] + '.json')
+        p = result_path(src, w['yt'])
         if not os.path.exists(p): print(w['yt'], 'not aligned yet'); continue
         M = json.load(open(p))
         # the recording goes on after its verses (a video of several shabads): letters heard well after the last singing
@@ -95,7 +97,7 @@ def by_line(src, lean, W, dry=False):
         json.dump({'why': f"Verses the line-by-line checks flag, for the owner's confirmation: the recording may not sing the verse its title names (or only part of it), more than a quarter of its lines have no singing, or the recording sings on after the verse (tools/audio/alignment_merge.py, lean {lean} s).",
                    'ids': list(dict.fromkeys(i for i in order if i in allf)),
                    'flags': {k: list(dict.fromkeys(i for i in order if i in v - own)) for k, v in sorted(flags.items())}}, f, ensure_ascii=False, indent=1); f.write('\n')
-    print(f"{n['started']} of {n['lines']} lines have a start; {n['singings']} singings ({n['from in-order']} first singings from the in-order alignment; {n['low']} lines kept below 0.35 where the text places them; {n['split']} lines shared out of a singing that swallowed them; {n['dropped']} more MMS scored below 0.35, dropped); verses flagged: " + ', '.join(f'{k} {len(v - own)}' for k, v in sorted(flags.items())) + f'; to check {len(allf)}')
+    print(f"{n['started']} of {n['lines']} lines have a start; {n['singings']} singings ({n['from in-order']} first singings from the in-order alignment; {n['low']} lines kept below {AUDIO['line_score_min']:g} where the text places them; {n['split']} lines shared out of a singing that swallowed them; {n['dropped']} more MMS scored below 0.35, dropped); verses flagged: " + ', '.join(f'{k} {len(v - own)}' for k, v in sorted(flags.items())) + f'; to check {len(allf)}')
 
 def main(src, lean, dry=False):
     W = json.load(open(os.path.join(src, 'alignment', 'windows.json'), encoding='utf-8'))
@@ -110,7 +112,7 @@ def main(src, lean, dry=False):
     own = {k for v in OWN.values() for k in v} | {k for v in FIX.values() if isinstance(v, dict) for k in v}
     aligned, flags, LN = {}, collections.defaultdict(set), {}
     for yt, ids in order.items():
-        p = os.path.join(src, 'alignment', yt + '.json')
+        p = result_path(src, yt)
         if not os.path.exists(p): print(yt, 'not aligned yet'); continue
         M = json.load(open(p))
         A = aligned[yt] = {}
@@ -145,7 +147,7 @@ def main(src, lean, dry=False):
     if LN: json.dump(LN, open(LP, 'w'), ensure_ascii=False, separators=(',', ':'))
     elif os.path.exists(LP): os.remove(LP)
     with open(os.path.join(src, 'to-hear.json'), 'w', encoding='utf-8') as f:
-        json.dump({'why': f"Verses the automatic checks of tools/audio/METHOD.md step 4 flag, for the owner's confirmation: MMS's score below 0.5 (the transcript's start is kept), MMS and the transcript more than 2 s apart, a length out of pace with the verses around it, or a start before the verse before (tools/audio/alignment_merge.py, lean {lean} s).",
+        json.dump({'why': f"Verses the automatic checks of tools/audio/METHOD.md step 4 flag, for the owner's confirmation: MMS's score below {AUDIO['verse_score_min']:g} (the transcript's start is kept), MMS and the transcript more than {AUDIO['disagreement_s']:g} s apart, a length out of pace with the verses around it, or a start before the verse before (tools/audio/alignment_merge.py, lean {lean} s).",
                    'ids': [i for i in ids_order if i in allf], **({'also': also} if also else {})}, f, ensure_ascii=False, indent=1); f.write('\n')
     n = sum(len(A) for A in aligned.values())
     print(f'{n} starts from MMS (lean {lean} s) of {len(rough)} verses; flagged: ' + ', '.join(f'{k} {len(v - own)}' for k, v in sorted(flags.items())) + f'; to check {len(allf)}')

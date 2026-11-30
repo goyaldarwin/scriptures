@@ -1,6 +1,6 @@
 # श्री श्याम चालीसा (Shri Shyam Chalisa)
 
-The chālīsā of Khāṭū Śyāma (Barbarīka, worshipped as Kṛṣṇa at Khatu) that opens "श्री गुरु चरण ध्यान धर", in Awadhi (`awa`). The book's heading is श्री श्याम (खाटू) चालीसा; its running head, and Drik Panchang, श्री श्याम चालीसा.
+The chālīsā of Khāṭū Śyāma (Barbarīka, worshipped as Kṛṣṇa at Khatu) that opens "श्री गुरु चरण ध्यान धर", in Awadhi (`awa`). The book's title is श्री श्याम (खाटू) चालीसा; its running head, and Drik Panchang, श्री श्याम चालीसा.
 
 - **Text** (`text.txt`): ५१ चालीसा संग्रह आरतियों सहित (Randhir Prakashan, pp. 152–155), checked against Drik Panchang. Every choice: `reconciliation.md`.
 - **Meanings:** Ours (`meanings/hi/scriptures.json`, `meanings/en/scriptures.json`).

@@ -6,4 +6,4 @@
 
 **How good:** not scored yet: the owner has not confirmed starts on these recordings, and his marks are per verse; starts heard in 5-s windows (`tools/audio/repair_clip_check.py`) are the check until then (`repair.md`, where any are recorded).
 
-**To check** (`to-hear.json`, verses the owner has not set): 2787; the source is published for review (`source.json` "review"), so every verse not confirmed is on his to-hear list.
+**To hear** (`to-hear.json`, verses the owner has not set): 2787; the source is published for review (`source.json` "review"), so every verse not confirmed is on his to-hear list.

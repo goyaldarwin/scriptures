@@ -8,7 +8,7 @@
   "en": "Soul Sadhana"
  },
  "window": 6,
- "align": "anchors",
+ "placement": "anchors",
  "fill": 0,
  "status": "published"
 }

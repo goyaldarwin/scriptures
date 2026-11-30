@@ -1,5 +1,5 @@
 """Bṛhadāraṇyaka Upaniṣad: source/pdf_raw.json (the printout's mantras) → ../text.txt (the settled text, one verse per
-mantra, with the parts, the sections and our topic headings).
+mantra, with the parts, the sections and our topic titles).
 
 The Devanagari is the printout's own (sanskritdocuments.org, bribasic.html), read by extract.py, with the corrections
 below, each checked against the page image and the witness (source/witness/, check.py); every one is in
@@ -15,13 +15,13 @@ DIGITS = '०१२३४५६७८९'
 def deva(n): return ''.join(DIGITS[int(c)] for c in str(n))
 def num(s): return int(''.join(str(DIGITS.index(c)) for c in s))
 
-# ---- the printout's structure: the heading lines that open an adhyāya and a brāhmaṇa ----
+# ---- the printout's structure: the title lines that open an adhyāya and a brāhmaṇa ----
 ADHYAYA = re.compile(r'^अथ \S+ध्यायः\s*[।॥]$')
 BRAHMANA = re.compile(r'^(अथ )*(?!इति|इत्य)\S+ (ब्राह्मणम्|ब्रह्मणम्)\s*[।॥]$')        # 4.3 prints ब्रह्मणम्, 5.11 has no अथ, 5.8 has अथ twice
 
 # ---- what the printout carries that is not the text (reconciliation.md, "Left out") ----
 # a mantra's printed rows after its closing number: the encoder's notes (a pada split or another reading of the
-# words just before), and one stray line (1.4.10) that repeats the last words with the next heading's
+# words just before), and one stray line (1.4.10) that repeats the last words with the next title's
 NOTES_AFTER_END = {'1.4.10', '1.5.14', '2.1.18', '4.3.17', '4.3.18', '4.3.19', '4.3.35', '4.3.36', '4.4.4', '4.5.11'}
 
 # ---- the printout's slips, corrected (mantra, wrong, right); each must occur exactly once in the mantra ----
@@ -184,7 +184,7 @@ def mantras():
         if blk['kind'] != 'mantra': continue
         n = num(blk['printed']) if blk['printed'] else int(blk['ref'].split('.')[-1])
         ref = '%d.%d.%d' % (a, b, n)
-        # the page's own reference, "[II.ii.9]", once names the wrong adhyāya (3.2.9): the headings decide
+        # the page's own reference, "[II.ii.9]", once names the wrong adhyāya (3.2.9): the titles decide
         if blk['ref'] != ref: assert (ref, blk['ref']) == ('3.2.9', '2.2.9'), (ref, blk['ref'])
         text = ' '.join(r['t'] for r in blk['rows'])
         if ref in NOTES_AFTER_END:

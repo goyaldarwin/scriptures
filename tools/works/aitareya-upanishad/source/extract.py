@@ -28,7 +28,7 @@ CHAPTER = {1: ('1', '1'), 2: ('1', '2'), 3: ('1', '3'), 4: ('2', '1'), 5: ('3', 
 ANNOUNCE = "|| yath¡ sth¡na¯ garbhi³ya¦ ||"               # the teacher's closing call after 2.1.6 (not a mantra)
 
 def lines(pdf):
-    """(page, kind, text) in reading order: kind 'V' for a verse heading, 'L' for a line in the BRH Latin font."""
+    """(page, kind, text) in reading order: kind 'V' for a verse title, 'L' for a line in the BRH Latin font."""
     for pn, page in enumerate(fitz.open(pdf)):
         rows = {}
         for b in page.get_text('dict')['blocks']:

@@ -62,7 +62,7 @@ NUM = re.compile(r'॥?[੦-੯]+॥?')
 # half ਹ (ੑ), the kanna with bindi (left as a gap), the hora with an aunkar (ਗੋੁਪਾਲ: a private glyph for the hora), the
 # pairin ਵ and ਹ, the yakash (written ਯ੍ਯ੍)
 FOLD = [('ੑ', ''), ('ਾਂ', ' '), ('\uf02b', 'ੋ'), ('ੋੁ', 'ੋ'), ('੍ਵ', ''), ('੍ਹ', ''), ('ਯ੍ਯ੍', 'ੵ'), ('ò', ''), ('\u200d', ''), ('\u200c', '')]
-FOLD += [(chr(c), '') for c in range(0xF040, 0xF060)]   # the small numerals some headings carry (ਪੰਚਪਦੇ₆), set as private glyphs
+FOLD += [(chr(c), '') for c in range(0xF040, 0xF060)]   # the small numerals some titles carry (ਪੰਚਪਦੇ₆), set as private glyphs
 def words(s):
     s = unicodedata.normalize('NFC', s)
     for a, b in FOLD: s = s.replace(a, b)
@@ -155,7 +155,7 @@ def align(A, B, n=6):
             sm = difflib.SequenceMatcher(None, sa, sb, autojunk=False)
             for op, x1, x2, y1, y2 in sm.get_opcodes():
                 if op == 'equal': covered += x2 - x1; continue
-                if op == 'insert': continue                         # the witness has more: its commentary, or a heading
+                if op == 'insert': continue                         # the witness has more: its commentary, or a title
                 if op == 'delete' and (x2 - x1) > 3: continue      # the witness leaves out a stretch: not compared
                 diffs.append((' '.join(sa[x1:x2]), ' '.join(sb[y1:y2]), A[ia + x1][1], B[ib + y1][1] if y1 < len(sb) else B[ib + y1 - 1][1]))
         step = min(n, len(a) - i)
@@ -164,8 +164,8 @@ def align(A, B, n=6):
 
 
 def kind(d, witness=''):
-    """A difference's kind: 'division' (the same letters, divided into words otherwise), 'heading' (the witness does not
-    print a heading or ੴ line), 'unaligned' (the witness's words there are its commentary: nothing alike), 'word'."""
+    """A difference's kind: 'division' (the same letters, divided into words otherwise), 'title' (the witness does not
+    print a title or ੴ line), 'unaligned' (the witness's words there are its commentary: nothing alike), 'word'."""
     a, b = d[0], d[1]
     if a.replace(' ', '') == b.replace(' ', ''): return 'division'
     if not b: return 'heading' if 'ੴ' in a or re.search('ਮਹਲਾ|ਰਾਗੁ|ਸਲੋਕ|ਪਉੜੀ', a) else 'omitted'

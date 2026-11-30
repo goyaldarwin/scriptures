@@ -1,7 +1,7 @@
 # Reconciliation: आरती श्री वृषभानुसुता की
 
 ## Witnesses
-- **The book (base):** ५१ चालीसा संग्रह आरतियों सहित (Randhir Prakashan, Haridwar, 2000), p. 225, under the heading "आरती श्री राधा जी की"; scriptures-data `hinduism/chalisa/books/aarti-chalisa-sangrah/` (page image i-224), read on the page image. Nine printed lines: the refrain, then eight lines without stanza breaks.
+- **The book (base):** ५१ चालीसा संग्रह आरतियों सहित (Randhir Prakashan, Haridwar, 2000), p. 225, under the title "आरती श्री राधा जी की"; scriptures-data `hinduism/chalisa/books/aarti-chalisa-sangrah/` (page image i-224), read on the page image. Nine printed lines: the refrain, then eight lines without stanza breaks.
 - **Drik Panchang** (`hinduism/aarti/radha/vrishbhanu-suta-aarti/printouts/drikpanchang/shri-radha-aarti.html`): word for word the same text, grouped in four stanzas (the refrain's line and त्रिविध, पावन; मुनि मन, अविरलप्रेम; संतत, आकर्षिणी; कृष्णात्मिका, जगज्जननि), with the refrain's first line after each.
 
 The rule: keep the book; correct it only where it is clearly wrong. The library's writing standard (docs/PLAYBOOK.md §3): an āratī's verse has no comma (the book's comma between the halves of a line becomes a line break, a half per line); the refrain (टेक) is shown once; stanzas numbered (॥१॥).

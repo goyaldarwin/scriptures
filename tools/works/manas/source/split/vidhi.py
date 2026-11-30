@@ -1,6 +1,6 @@
 # Re-organise the Pārāyaṇa-vidhi into meaningful blocks (text from the Gita Press books, unchanged
 # except obvious typos). Block types:
-#   ['h', heading]  ['p', paragraph]  ['note', small note]
+#   ['h', title]  ['p', paragraph]  ['note', small note]
 #   ['card', {'t': title, 'v': [verse lines], 'm': [mantra lines], 'e': translation}]
 #   ['list', [items]]   ['nyasa', [{'v': verse line, 'm': mantra, 'a': action, 'e': meaning}]]
 

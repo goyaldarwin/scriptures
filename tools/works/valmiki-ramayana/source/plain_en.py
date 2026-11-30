@@ -1,4 +1,4 @@
-"""The English of the sarga headings (Gita Press's, IAST) in plain, common Indian English (docs/PLAYBOOK.md §6): Śrī Rāma →
+"""The English of the sarga titles (Gita Press's, IAST) in plain, common Indian English (docs/PLAYBOOK.md §6): Śrī Rāma →
 Shri Ram, Lakṣmaṇa → Lakshman, Brāhmaṇas → Brahmins. A name the Mānas already spells (tools/works/manas/source/plain_en.json)
 is spelt the same; OVR and UNM hold the rest by hand; any other marked word is transliterated plainly, a name's final short a
 dropped (Ravan) except after two consonants (Vashishtha). Used by make_text.py.

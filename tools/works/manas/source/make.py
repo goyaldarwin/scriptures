@@ -1,6 +1,6 @@
 """Śrī Rāmacaritamānasa: the Gita Press book data (app_data.json, made by make_appdata.py; README.md) → the work's files.
 
-Writes   ../text.txt                   every verse, with its kāṇḍa, dohā section, language and Gita Press's topic headings
+Writes   ../text.txt                   every verse, with its kāṇḍa, dohā section, language and Gita Press's topic titles
                                        (their English in plain spelling: plain_en.json, also for book.json)
          ../book.json                  the 30-day and 9-day plans, the pārāyaṇa vidhi (with visarjan.json), and
                                        `renamed` / `split` for the joint caupāīs (below); work.json includes it

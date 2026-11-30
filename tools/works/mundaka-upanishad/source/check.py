@@ -72,7 +72,7 @@ EXPECTED = {   # witness file: {item id: [(witness, ours)]}: the witness's own r
   '3.1.8': [('कर्मण वा', 'कर्मणा वा')],
   '3.1.10': [('ह्यर्चयेत् भूतिकामः', 'ह्यर्चयेद्भूतिकामः')],
  },
- 'vedicheritage.txt': {   # the sanskritdocuments.org text again (the same headings and colophon), with slips of its own
+ 'vedicheritage.txt': {   # the sanskritdocuments.org text again (the same titles and colophon), with slips of its own
   'shanti.1': [('श्रुणुयाम देवाः', 'शृणुयाम देवा')],
   '1.1.9': [('च जायाते', 'च जायते')],
   '1.2.9': [('वर्तमानाः वयं', 'वर्तमाना वयं')],

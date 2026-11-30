@@ -1,7 +1,7 @@
 # Reconciliation: बजरंग बाण
 
 ## Witnesses
-- **The book (base):** ५१ चालीसा संग्रह आरतियों सहित (Randhir Prakashan, Haridwar, first edition 2000), pp. 28–31; scriptures-data `hinduism/chalisa/books/aarti-chalisa-sangrah/` (page images i-027 … i-030), read on the page images. The work begins under its heading बजरंग बाण on p. 28; the dohā above it on that page (लाल देह लाली लसे) closes the Saṅkaṭamocana Hanumānāṣṭaka and is not part of this work.
+- **The book (base):** ५१ चालीसा संग्रह आरतियों सहित (Randhir Prakashan, Haridwar, first edition 2000), pp. 28–31; scriptures-data `hinduism/chalisa/books/aarti-chalisa-sangrah/` (page images i-027 … i-030), read on the page images. The work begins under its title बजरंग बाण on p. 28; the dohā above it on that page (लाल देह लाली लसे) closes the Saṅkaṭamocana Hanumānāṣṭaka and is not part of this work.
 - **Drik Panchang** (`hinduism/chalisa/hanuman/bajrang-baan/printouts/drikpanchang/shri-bajarang-baan.html`): a typed copy of the same text, the same 35 chaupāīs in the same order, with its own readings (ॐ for the book's ओं, and an ॐ before the हनु हनु chaupāī where the book has श्री).
 
 The rule: keep the book; correct it only where it is clearly wrong, and only on the witnesses. The library's writing standard (docs/PLAYBOOK.md §3): a chaupāī's two halves on one line, `।` between them and `॥` at its end; a dohā's two lines, each ending `।` and `॥`; the book's commas are not kept.

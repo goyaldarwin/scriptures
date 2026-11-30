@@ -7,8 +7,8 @@ Every doc, script, setting, file name, comment and reply uses these words in the
 | Word | Meaning |
 |---|---|
 | Work | a text the reader opens |
-| Partition | one way of cutting a work into parts. A work may have several: the Mānas has Kand, Mas Parayan and Navah Parayan; Sri Guru Granth Sahib has Part, Writer, Bani and Ang. A partition either covers every verse or only some, and either follows the book's order or regroups the verses. Its kind says how its parts are made: `book` (the book's own, which every verse belongs to), `plan` (a reading plan that cuts the book's order at chosen verses) or `grouping` (parts gathered by something the verses share, or by the page they begin on) |
-| Part | a unit of any partition: a Kand, a Vishram, a writer, an Ang. Every work has at least one; a partition with a single part is not shown |
+| Partition | one way of cutting a work into parts. A work may have several: the Mānas has Kand, Mas Parayan and Navah Parayan; Sri Guru Granth Sahib has its own parts (the Jap, the raags, the closing compositions), Writer, Bani and Ang. A book partition whose parts the tradition gives no one name is named Part. A partition either covers every verse or only some, and either follows the book's order or regroups the verses. Its kind says how its parts are made: `book` (the book's own, which every verse belongs to), `plan` (a reading plan that cuts the book's order at chosen verses) or `grouping` (parts gathered by something the verses share; or the work's sections listed for opening, as the Ang partition lists the Granth's Angs) |
+| Part | a unit of a partition: a Kand, a Vishram, a writer, a bani. An Ang is a section, also where the Ang partition lists it. Every work has at least one; a partition with a single part is not shown |
 | Group | a set of parts inside one partition (the Writer partition's Gurus, Bhagats, Bhatts, Others); shown only when a partition has two or more |
 | Section | the book's own physical breakup of a part, which a verse's number counts from: a Doha in the Mānas, a Sarga in the Vālmīki Rāmāyaṇa, an Ang in the Granth. Not every work has sections |
 | Topic | a logical grouping of verses by subject, shown as a blue title where it begins. It may run across sections or begin inside one |
@@ -19,10 +19,10 @@ Every doc, script, setting, file name, comment and reply uses these words in the
 | Layer | where a setting lives: common, shelf or work; the nearest wins |
 | Rule set | the settings and rules the shelves of one kind share (`tools/settings/shelves/`) |
 | Verse title | the name a single verse is known by (a shabad's first line), kept on the verse (`vt`) and shown as a blue title, as a topic's is |
-| Title line | a line of a verse that names its raag, writer or form (ਰਾਗੁ ਗਉੜੀ ਮਹਲਾ ੯ ॥). It is a line like any other, read and lit with its verse; the work's data says which lines they are (`tl`) |
+| Title line | a line of a verse that names its raag, writer or form (ਰਾਗੁ ਗਉੜੀ ਮਹਲਾ ੯ ॥), or the invocation above them (ੴ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ॥). It is a line like any other, read and lit with its verse; the work's data says which lines they are (`tl`) |
 | Type banner | the line that names a verse type where the type changes (॥ चौपाई ॥) |
 
-Nothing is called a heading.
+Nothing is called a title.
 
 ## Sources
 

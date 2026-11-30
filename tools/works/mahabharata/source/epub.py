@@ -230,7 +230,7 @@ def parse(path):
                 P['adh'].append(A); state = 'in'; pending_spk = []; inparen = False; continue
             if r == 'upaparva':
                 flush_verse('upaparva'); upa = t_plain.strip('()'); state = 'parva'; continue
-            if r == 'title' and state == 'parva' and A is not None:   # a closing piece with a heading and no adhyāya number
+            if r == 'title' and state == 'parva' and A is not None:   # a closing piece with a title and no adhyāya number
                 flush_verse('extra')
                 A = {'word': None, 'title': t_plain, 'upaparva': upa, 'blocks': [], 'iti': None, 'iti_hi': None, 'daknote': None, 'n': None, 'extra': 'vidhi'}
                 P['adh'].append(A); state = 'in'; pending_spk = []; inparen = False; continue

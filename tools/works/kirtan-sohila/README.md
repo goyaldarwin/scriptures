@@ -24,7 +24,7 @@ The folder's format: `tools/works/README.md`.
   Granth names them) › verses: 5 shabads, as the Granth divides them (`tools/works/guru-granth-sahib/reconciliation.md` §4).
 - **Numbering:** the Granth's: a verse keeps its id and its citation, the Ang it begins on and its place among the verses
   beginning there ("Shabad 12.3"). The part's line counts its verses by type, in the bani's own words (5 shabads).
-- **Topics:** the Granth's headings for these verses. **Reading plans:** none.
+- **Topics:** the Granth's titles for these verses. **Reading plans:** none.
 
 ## Introduction sources
 The verses themselves, and: <https://en.wikipedia.org/wiki/Kirtan_Sohila>, <https://www.sikhiwiki.org/index.php/Kirtan_Sohila>, the Encyclopaedia of Sikhism (<https://eos.learnpunjabi.org/>, on Sohila), SikhRI (<https://sikhri.org/>, on its recitation as the Granth is closed).

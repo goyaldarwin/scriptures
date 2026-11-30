@@ -1,7 +1,7 @@
 # Reconciliation: सुन मेरी देवी पर्वतवासिनि
 
 ## Witnesses
-- **The book (base):** ५१ चालीसा संग्रह आरतियों सहित (Randhir Prakashan, Haridwar, 2000), p. 182, under the heading "आरती श्री विन्ध्येश्वरी देवी जी की"; scriptures-data `hinduism/chalisa/books/aarti-chalisa-sangrah/` (page image i-181), read on the page image. The refrain line (marked ॥ टेक ॥), then the line पान सुपारी (ending ॥), then three couplets (सुवा चोली, ऊँचे ऊँचे पर्वत, धूप दीप), each a line ending । and an indented line ending ॥. The four lines above the heading close the Vindhyācala Chālīsā; they are not part of the āratī.
+- **The book (base):** ५१ चालीसा संग्रह आरतियों सहित (Randhir Prakashan, Haridwar, 2000), p. 182, under the title "आरती श्री विन्ध्येश्वरी देवी जी की"; scriptures-data `hinduism/chalisa/books/aarti-chalisa-sangrah/` (page image i-181), read on the page image. The refrain line (marked ॥ टेक ॥), then the line पान सुपारी (ending ॥), then three couplets (सुवा चोली, ऊँचे ऊँचे पर्वत, धूप दीप), each a line ending । and an indented line ending ॥. The four lines above the title close the Vindhyācala Chālīsā; they are not part of the āratī.
 - **Drik Panchang** (`hinduism/aarti/vindhyeshwari/vindhyeshwari-aarti/printouts/drikpanchang/vindhyeshwari-mata-aarti.html`): the same lines in the same order, grouped as four stanzas (the refrain line and पान सुपारी as one), with a refrain cue "जय विन्ध्येश्वरी माता" after each, which the book does not print.
 - **Aarti Mala** (page image i-334, an indif.com printout): the same version, one line per printed line, the first marked टेक and each other line followed by the cue "सुन०"; its own spellings (पर्वतवासिनी, कोई तेरा पार, नंगे पग मां अकबर आया, तेरे गुण गाया).
 

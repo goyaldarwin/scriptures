@@ -17,7 +17,7 @@ The method as a whole (rough placement, exact starts, ends, finding and fixing e
    - A trigram vote finds where the recording starts.
    - Dynamic programming pairs transcript lines with half-lines, allowing one line to cover two or three half-lines.
    - It skips what reciters add: refrains, repeated dohās, kīrtana and tunes.
-   - For recordings heard only in patches (chant, kīrtan), `source.json` → `"align": "anchors"` keeps only confident matches (`anchor_min`).
+   - For recordings heard only in patches (chant, kīrtan), `source.json` → `"placement": "anchors"` keeps only confident matches (`anchor_min`).
 3. **`make_timings.py`**: takes each verse's first matched time, drops matches that go backwards, and fills short gaps (≤ 8 verses, or `source.json` → `fill`) by text length.
    - The first verses of a day are back-filled to the day's start.
    - Each recording's alignment is cached as `placement/<video id>.json`. Delete the cache to realign.

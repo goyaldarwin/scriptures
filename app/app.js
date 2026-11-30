@@ -145,7 +145,7 @@ async function cloudInit(){
 // Inside a work's text (the reader) the words around the verses follow the meanings chosen there:
 // English meaning on → English; only the Hindi meaning → Hindi; neither → the app's language.
 let CURVIEW = 'library';
-// Gurbani's headings in Gurmukhi (the owner): in the reader of a work in Gurmukhi, with ਪੰ chosen and not En, a part's, a
+// Gurbani's titles in Gurmukhi (the owner): in the reader of a work in Gurmukhi, with ਪੰ chosen and not En, a part's, a
 // section's and a verse type's name is its Punjabi one (work.json "pa"), where it has one
 const PAH = () => !!(W && W.lang === 'pa' && CURVIEW === 'reader' && S.settings.layers.pa && !S.settings.layers.e);
 const TP = o => o && typeof o === 'object' && o.pa && PAH() ? o.pa : TT(o);
@@ -419,7 +419,7 @@ function glossEdit(w, lang){
 let PGL = null;
 function pageLines(){
   if (PGL) return PGL; PGL = new Map();
-  const v = VIEWS.find(x => x.at && x.line); if (!v) return PGL;
+  const v = GROUPINGS.find(x => x.at && x.line); if (!v) return PGL;
   v.at.forEach((id, n) => { const i = ID[id]; if (i != null && v.line[n] > 0){ if (!PGL.has(i)) PGL.set(i, []); PGL.get(i).push([v.line[n], n + 1]); } });
   return PGL;
 }
@@ -441,7 +441,7 @@ function pageAtTop(i){
   for (const [k, pg] of L){ const p = lineEl(i, k); if (p && p.getBoundingClientRect().top <= top) n = pg; }
   return n;
 }
-let PAGES = [], itemPage = null, PARTS = [], TOPICS = [], topicAt = new Map(), PLANS = [], PLAN = {}, pauseAfter = {}, VIEWS = [], VIEW = {}, GROUP = {};
+let PAGES = [], itemPage = null, PARTS = [], TOPICS = [], topicAt = new Map(), PLANS = [], PLAN = {}, pauseAfter = {}, GROUPINGS = [], GROUPING = {}, GROUP = {};
 function buildWork(){
   applyTypes();
   IT = W.items; ID = {}; IT.forEach((x, i) => ID[x.id] = i);
@@ -457,17 +457,17 @@ function buildWork(){
   PLANS = W.partitions.filter(p => p.kind === 'plan').map(p => Object.assign({}, p, {ends: p.end.map(id => ID[id])}));
   PLAN = {}; PLANS.forEach(p => PLAN[p.id] = p);
   pauseAfter = {}; PLANS.forEach(p => p.ends.forEach((e, n) => (pauseAfter[e] = pauseAfter[e] || []).push([p.id, n + 1])));
-  // a work's other classifications beside its parts (work.json → views; docs/LIBRARY.md §2): named groups of verses, each read
+  // a work's other classifications beside its parts (work.json → partitions of kind grouping; docs/LIBRARY.md §2): named groups of verses, each read
   // on its own (the Granth's writers: the reader "writer.bhagat-kabir" shows only Bhagat Kabir Ji's verses, in the Granth's
   // order), and numbered pages that open where they begin (its Angs, read in their part)
-  VIEWS = W.partitions.filter(p => p.kind === 'grouping'); VIEW = {}; GROUP = {}; PGL = null;
-  VIEWS.forEach(v => { VIEW[v.id] = v; (v.groups || []).forEach(g => g.list.forEach(m => {
+  GROUPINGS = W.partitions.filter(p => p.kind === 'grouping'); GROUPING = {}; GROUP = {}; PGL = null;
+  GROUPINGS.forEach(v => { GROUPING[v.id] = v; (v.groups || []).forEach(g => g.list.forEach(m => {
     const key = v.id + '.' + m.id, list = m.items.map(id => ID[id]).filter(i => i != null), pgs = [...new Set(list.map(i => itemPage[i]))];
     GROUP[key] = {key, m, list, set: new Set(list), ix: new Map(list.map((i, n) => [i, n])), pgs, pos: new Map(pgs.map((p, n) => [p, n]))}; })); });
   bmGroup();
 }
 // the bookmarked verses as a reading of their own (GROUP.bm, read like a writer's verses): every verse as the reader shows it,
-// with its meanings, words and ▶, in the work's order, each part and section heading the verses in it. Made again each
+// with its meanings, words and ▶, in the work's order, each part and section title the verses in it. Made again each
 // time it is opened from Bookmarks & notes, so a bookmark set or removed meanwhile is in it (or not)
 // part: one part's bookmarks only (Bookmarks & notes › a part's Read ›); none: every bookmark
 function bmGroup(part){
@@ -490,7 +490,7 @@ function dayOf(plan, i){ const P = PLAN[plan]; for (let n = 1; n <= P.n; n++){ i
 const BOOK = () => W.partitions[0];   // the book's own partition (kind "book"); the reading plans and groupings follow it
 const KNAME = k => TP(BOOK().list[k]);
 const TNAME = t => t.pa && PAH() ? t.pa : T(t.hi, t.en || t.hi);
-// a plan's day by the plan's own word for it (work.json → plans[].unit: the Mānas's विश्राम / Vishram, a Saptāha's दिन / Day):
+// a plan's day by the plan's own word for it (a plan partition's unit: the Mānas's विश्राम / Vishram, a Saptāha's दिन / Day):
 // "Vishram 3", "तीसरा विश्राम", "Day 3", "तीसरा दिन"; o is the plan (the one open in the reader when not given)
 const UNIT = o => (PLAN[o || R.org] || {}).unit || {hi: 'विश्राम', en: 'Vishram'};
 const VN = (n, o) => { const u = UNIT(o); return T((ORDH[n] || DEV(n)) + ' ' + u.hi, u.en + ' ' + n); };
@@ -680,7 +680,7 @@ function verseHTML(i){
     const lt = LT[y] || ['', ''];
     const pc = [vv.v.length === 1 ? 'one' : '', LT[y] ? 'lt' : ''].filter(Boolean).join(' ');
     return '<p' + (pc ? ' class="' + pc + '"' : '') + '>' + top + lt[0] + w + lt[1] + tail + '</p>'; });
-  let h = '<div class="verse' + (toHear(i) ? ' tocheck' : '') + '" id="v' + i + '" data-i="' + i + '">';
+  let h = '<div class="verse' + (toHear(i) ? ' tohear' : '') + '" id="v' + i + '" data-i="' + i + '">';
   const trl = l => '<div>' + l.split(/(?<=,)\s+/).map(x => '<span class="half">' + esc(x).replace(/\s*॥\s*([^॥]*?)\s*॥((?:[^॥\s]+॥)*)/g, ' <span class="dd">॥$1॥$2</span>') + '</span>').join(' ') + '</div>';
   const num = x => esc(x).replace(/\s*(॥[^॥]*॥)\s*$/, '<span style="white-space:nowrap"> $1</span>');
   // one meaning layer: Hindi and Punjabi keep the verse number on its line; English only when line by line
@@ -721,7 +721,7 @@ function pauseHTML(i){
   const list = pauseAfter[i]; if (!list) return '';
   return list.filter(([o]) => R.org === 'k' || R.org === o).map(([o, n]) => { const done = DONE(ME(), o)[n]; return '<div class="pause" data-pause="' + o + n + '"><b>' + PNAME(o) + ' · ' + VN(n, o) + '</b><div class="sub">' + T('यहाँ विश्राम करें', 'A place to pause the reading') + '</div><button class="btn small' + (done ? ' ghost' : '') + '" data-a="done" data-o="' + o + '" data-n="' + n + '" data-i="' + i + '">' + (done ? T('✓ पूर्ण — बदलें', '✓ Completed — undo') : T(UNIT(o).hi + ' पूर्ण करें', 'Mark ' + UNIT(o).en.toLowerCase() + ' complete')) + '</button></div>'; }).join('');
 }
-// the verse type as a heading above the verse, “॥ चौपाई ॥”, shown only where the type changes:
+// the verse type as a title above the verse, “॥ चौपाई ॥”, shown only where the type changes:
 // before the first chaupāī of a run, then before the dohā that follows, and so on — and at the start of what is read
 function typeHead(i, pv){
   const y = IT[i].y, nm = TYPEN[y]; if (!nm) return '';
@@ -783,7 +783,7 @@ MO.observe($('#rBody'), {childList: true});
 function scrollToItem(i, smooth){
   const t = topicAt.get(i); let el = (t && document.getElementById('t' + i)) || document.getElementById('v' + i);
   if (!el) return;
-  // the headings just above it (the part, the topic, ॥ चौपाई ॥) come with it, just below the top bar
+  // the titles just above it (the part, the topic, ॥ चौपाई ॥) come with it, just below the top bar
   while (el.previousElementSibling && el.previousElementSibling.matches('.part-h, .topic-h, .vtype')) el = el.previousElementSibling;
   const y = el.getBoundingClientRect().top + scrollY - $('#reader .bar').getBoundingClientRect().bottom - 6; window.scrollTo({top: Math.max(0, y), behavior: smooth ? 'smooth' : 'auto'});
 }
@@ -962,7 +962,7 @@ function sectionSheet(){
   const ti = topVisibleItem(), cur = curSection(ti), g = RG(), [A, B] = g ? [PARTS[IT[ti].p].a, PARTS[IT[ti].p].b] : [R.a, R.b];
   const rows = partRows(A, B, R.org === 'k' || g ? KNAME(g ? IT[ti].p : R.n) : VN(R.n), g), on = r => cur && r.t === cur || r.t && r.t.sec && ti >= r.i && ti <= r.end;
   const row = (r, ln) => '<button data-to="' + r.i + '"' + (ln ? ' data-ln="' + ln + '"' : '') + ' class="' + (on(r) ? 'on' : '') + '"><span class="sr">' + esc(r.label || spanLabel(r.i, r.end)) + '</span><span class="sn">' + esc(r.name) + '</span></button>';
-  openSheet('<label class="goq"><svg aria-hidden="true"><use href="#i-search"/></svg><input id="goQ" type="search" enterkeyhint="search" autocomplete="off" placeholder="' + esc(W.cite && W.cite.sec || VIEWS.some(v => v.at) ? T('अंग, संख्या या कोई पंक्ति', 'Ang, number or a line') : T('संख्या या कोई पंक्ति', 'A number or a line')) + '" aria-label="' + esc(T('इसमें खोजें', 'Find in this part')) + '"></label><div class="secs" id="goList">' + rows.map(r => row(r)).join('') + '</div>');
+  openSheet('<label class="goq"><svg aria-hidden="true"><use href="#i-search"/></svg><input id="goQ" type="search" enterkeyhint="search" autocomplete="off" placeholder="' + esc(W.cite && W.cite.sec || GROUPINGS.some(v => v.at) ? T('अंग, संख्या या कोई पंक्ति', 'Ang, number or a line') : T('संख्या या कोई पंक्ति', 'A number or a line')) + '" aria-label="' + esc(T('इसमें खोजें', 'Find in this part')) + '"></label><div class="secs" id="goList">' + rows.map(r => row(r)).join('') + '</div>');
   const wire = () => $$('#goList [data-to]').forEach(b => b.onclick = () => { closeSheet(); const ln = +(b.dataset.ln || 0); if (ln) openReader(R.org, +b.dataset.to, true, ln); else jumpTo(+b.dataset.to); });
   // what the box finds, in what is open only: the sections whose label or name holds it (an Ang or a number is in the label),
   // then its lines that hold it, each opening at its line
@@ -1142,13 +1142,13 @@ function markBar(i){
 }
 // how far each − / + moves a time: the saffron ±… s chip in the player bar, beside ✕, shown while timing is on
 const STEPS = [0.1, 0.25, 0.5, 1];
-function syncStep(){ const b = $('#pStep'); b.hidden = !S.timing.on; b.textContent = '±' + step() + ' s'; syncCheck(); }
+function syncStep(){ const b = $('#pStep'); b.hidden = !S.timing.on; b.textContent = '±' + step() + ' s'; syncToHear(); }
 // Next ▸ (saffron, beside the step while Audio timing is on): the next verse still to hear after the one playing (or in view),
 // round to the first; one tap goes there and plays it. It shows how many are left and hides when none is.
-function toCheckIds(){ const A = SRC.au; if (!S.timing.on || !A || !A.toHearSet) return []; return IT.map((x, i) => i).filter(toHear); }
-function syncCheck(){ const b = $('#pToHear'), n = toCheckIds().length; b.hidden = !n; b.textContent = T('अगला ▸ ', 'Next ▸ ') + DEV(n); }
+function toHearIds(){ const A = SRC.au; if (!S.timing.on || !A || !A.toHearSet) return []; return IT.map((x, i) => i).filter(toHear); }
+function syncToHear(){ const b = $('#pToHear'), n = toHearIds().length; b.hidden = !n; b.textContent = T('अगला ▸ ', 'Next ▸ ') + DEV(n); }
 $('#pToHear').onclick = () => {
-  const ids = toCheckIds(); if (!ids.length){ syncCheck(); return; }
+  const ids = toHearIds(); if (!ids.length){ syncToHear(); return; }
   const cur = PL.on && PL.cur >= 0 ? PL.cur : topVisibleItem(), i = ids.find(k => k > cur) ?? ids[0];
   jumpTo(i); const el = document.getElementById('v' + i); if (el){ el.classList.remove('flash'); void el.offsetWidth; el.classList.add('flash'); }
   playFrom(i);
@@ -1161,7 +1161,7 @@ function step(){ return S.timing.step || 0.5; }
 // a verse's time confirmed as it stands: a helper's time becomes the owner's, a stage's start is kept as a start confirmed
 function confirmVerse(i){ const id = IT[i].id, x = SRC.au.at[id];
   if (!fromOf(id) && !ownAt(id) && x && setTime(i, 1, x[1]) === false) return false;
-  unfrom(id); flagDone(id); save(); if (document.getElementById('v' + i)) rerenderItem(i); syncCheck(); }
+  unfrom(id); flagDone(id); save(); if (document.getElementById('v' + i)) rerenderItem(i); syncToHear(); }
 function toHear(i){ const id = IT[i].id, A = SRC.au; return !!(S.timing.on && A && A.toHearSet && (((A.toHearSet.has(id) || (A.ordered && !A.to_hear_only && A.ordered.has(id))) && !myStarts()[id]) || FLAGGED.has(id))); }
 // a timing flag (the owner: a listener hears where the recording and the verse part), set with the verse's ⚑ ("Review audio
 // timing"; nothing in ⋮); once set, the blue dot (REVB) on the verse's ▶ shows it (timing belongs to playing): only a
@@ -1174,7 +1174,7 @@ function syncFlags(){ FLAGGED = new Set(Object.keys(flagsNow())); }
 function toggleFlag(i){
   const k = tkey(), F = S.timing.flags[k] = S.timing.flags[k] || {}, id = IT[i].id, had = !!F[id];
   if (had) delete F[id]; else F[id] = Date.now();
-  if (!Object.keys(F).length) delete S.timing.flags[k]; save(); syncFlags(); rerenderItem(i); if (S.timing.on) syncCheck();
+  if (!Object.keys(F).length) delete S.timing.flags[k]; save(); syncFlags(); rerenderItem(i); if (S.timing.on) syncToHear();
   toast(had ? T('ऑडियोका समय जाँचना — हटाया', 'Review audio timing — removed') : T('यह पद सुननेकी सूचीमें है', 'This verse is on the to-hear list'));
 }
 // the verses next to the one being recited carry ⚑ too
@@ -1570,9 +1570,9 @@ setInterval(tick, 300);
 /* place the verse being recited in the space between the top bar and the player:
    centred if it fits, otherwise with its first line just below the top bar (never hidden under it) */
 // The verse being recited is kept at the top, just below the bar, and the text moves up under it, so the next verses are
-// always in view — even when the recording runs a little ahead of the timings. The headings right above it (the section's
+// always in view — even when the recording runs a little ahead of the timings. The titles right above it (the section's
 // blue title, the part's, ॥ चौपाई ॥) stay with it while its first verse is recited, so there is time to read them — unless
-// they would push the verse's start under the player; then only the verse-type heading stays.
+// they would push the verse's start under the player; then only the verse-type title stays.
 function keepInView(el){
   const top = $('#reader .bar').getBoundingClientRect().bottom, bot = $('#player').hidden ? innerHeight : $('#player').getBoundingClientRect().top;
   const prev = el.previousElementSibling;
@@ -1747,7 +1747,7 @@ function setTime(i, k, sec){
   toast((k === 1 ? T('शुरुआत: ', 'Starts at ') : T('अंत: ', 'Ends at ')) + (sec == null ? '—' : fmtT(sec)) + (dropped.length ? T(' · हटाई गई: ', ' · removed your earlier start for ') + dropped.map(playLabel).join(', ') : ''));
 }
 // after a time was written or removed: every verse on screen whose time, label or buttons changed is drawn again
-function refreshMarks(was, i){ Object.keys(was).forEach(q => { q = +q; if (q === i || was[q] !== JSON.stringify(SRC.au.at[IT[q].id]) + toHear(q) + !!myStarts()[IT[q].id]) rerenderItem(q); }); syncCheck(); }
+function refreshMarks(was, i){ Object.keys(was).forEach(q => { q = +q; if (q === i || was[q] !== JSON.stringify(SRC.au.at[IT[q].id]) + toHear(q) + !!myStarts()[IT[q].id]) rerenderItem(q); }); syncToHear(); }
 // (a verse index the work doesn't have is skipped: the reader may still hold a longer work's verses)
 function marksNow(){ const was = {}; $$('#rBody .verse').forEach(el => { const q = +el.dataset.i; if (!IT[q]) return; was[q] = JSON.stringify(SRC.au.at[IT[q].id]) + toHear(q) + !!myStarts()[IT[q].id]; }); return was; }
 function clearStart(i){ const fx = S.timing.fix[tkey()] || {}, was = marksNow(); delete fx[IT[i].id]; unfrom(IT[i].id); if (!Object.keys(fx).length) delete S.timing.fix[tkey()]; save(); buildAudio(); refreshMarks(was, i); if (PL.on){ PL.cur = -1; tick(i); } }
@@ -1833,8 +1833,8 @@ function renderLibrary(){
     return '<li class="lcli"><div class="lcard"><button class="lch" data-node="' + esc(c.id) + '"><span class="lhi">' + esc(c.title.hi) + '</span>' +
       (S.settings.ui === 'hi' ? '' : '<span class="len">' + esc(c.title.en) + '</span>') + '<span class="all">' + T('सभी ', 'All ') + DEV(ws.length) + ' ›</span></button>' +
       ws.slice(0, 3).map(w => wrow(w)).join('') + '</div></li>'; };
-  // a shelf's page: every shelf of works is a heading (its name and how many) over a card of its works; a shelf that holds
-  // shelves is a saffron heading over them; a shelf whose shelves all hold shelves gives way to them, each its own heading
+  // a shelf's page: every shelf of works is a title (its name and how many) over a card of its works; a shelf that holds
+  // shelves is a saffron title over them; a shelf whose shelves all hold shelves gives way to them, each its own title
   // (Vedas: Rigveda, Krishna Yajurveda, Shukla Yajurveda, Samaveda, Atharvaveda), so every card holds works; a work that stands
   // beside shelves (Sri Guru Granth Sahib beside the Gurus) is a card of one under its author
   const group = (c, key, head) => { const ws = c.work ? [c] : worksIn(c);
@@ -1844,7 +1844,7 @@ function renderLibrary(){
   const section = (c, key) => (c.children || []).length && c.children.every(holdsShelves) ? c.children.map(g => section(g, key + '/' + g.id)).join('') :
     '<li class="lhead">' + esc(TT(c.title)) + '</li>' + c.children.map(g => g.work ? group(g, key + '/' + g.id, g.by || g.title) : group(g, key + '/' + g.id, g.title)).join('');
   const mixed = kids.some(c => !c.work) && kids.some(c => c.work);
-  // a shelf of many shelves that each hold only works (Aarti, Chalisa: one per deity) is an index (the owner: no heading over it,
+  // a shelf of many shelves that each hold only works (Aarti, Chalisa: one per deity) is an index (the owner: no title over it,
   // the deities being the only classification there): the three works opened most recently on it, then every deity in a tidy
   // grid, named with its salutation (docs/PLAYBOOK.md §6) and sorted by the name itself (Shri Ram under R, Durga Mata under D)
   const isIndex = libPath.length && kids.length > 12 && kids.every(c => c.children && !c.children.some(g => g.children));
@@ -2046,7 +2046,7 @@ async function openWork(id, noShow){
 }
 
 /* ---------------- work home ---------------- */
-function homeOrg(){ const o = WS().org; return o && (PLAN[o] || VIEW[o]) ? o : 'k'; }   // the parts, a plan, or another view (the Granth's writers, its Angs)
+function homeOrg(){ const o = WS().org; return o && (PLAN[o] || GROUPING[o]) ? o : 'k'; }   // the parts, a plan, or another view (the Granth's writers, its Angs)
 // the work's title must fit the screen on one word per line even with the phone's text zoom: shrink it until it does
 function fitTitle() {
   const h = $('#hTitle'); h.style.fontSize = ''; h.style.overflowWrap = 'normal';
@@ -2061,7 +2061,7 @@ function pageTitle(pg){ const V = W.vidhi || {}, t = pg === 'visarjan' ? V.visar
 // how many verses a stretch of a work holds, in the work's own word (the owner: one rule on every row of every work): a work
 // cited by sections counts its sections (the Manas's dohas, the Valmiki Ramayan's sargas); otherwise its verses by type
 // (47 shlokas; 2 dohas; 40 chaupais), the plural made the language's way (दोहा → दोहे); closing words, peace mantras,
-// headings and refrains are not counted, and a dhyana shloka is a shloka
+// titles and refrains are not counted, and a dhyana shloka is a shloka
 const NOCOUNT = new Set(['iti', 'shanti', 'title', 'mool', 'tek', 'gadya']);
 function verseCount(a, b, k){
   const word = (nm, n) => S.settings.ui === 'hi' ? DEV(n) + ' ' + (n > 1 ? nm[0].replace(/ा$/, 'े') : nm[0]) : n + ' ' + (n === 1 ? nm[1].toLowerCase() : nm[1].toLowerCase().replace(/([^s])$/, '$1s'));
@@ -2084,29 +2084,29 @@ function renderHome(){
   $('#contCard').innerHTML = A ? '<button class="btn ghost cont" id="cGo"><span>' + T('आगे पढ़ें', 'Resume') + ' ›</span><small>' + esc(shortAt(A.i)) + '</small></button>' : '';
   if ($('#cGo')) $('#cGo').onclick = () => { AN.going = true; openReader(A.org, A.i, true); };
   const org = homeOrg();
-  $('#orgSeg').innerHTML = '<button data-org="k">' + esc(TT(BOOK().name)) + '</button>' + PLANS.map(p => '<button data-org="' + p.id + '">' + esc(TT(p.name)) + '</button>').join('') + VIEWS.map(v => '<button data-org="' + v.id + '">' + esc(TT(v.name)) + '</button>').join('');
+  $('#orgSeg').innerHTML = '<button data-org="k">' + esc(TT(BOOK().name)) + '</button>' + PLANS.map(p => '<button data-org="' + p.id + '">' + esc(TT(p.name)) + '</button>').join('') + GROUPINGS.map(v => '<button data-org="' + v.id + '">' + esc(TT(v.name)) + '</button>').join('');
   $$('#orgSeg button').forEach(b => { b.classList.toggle('on', b.dataset.org === org); b.onclick = () => { WS().org = b.dataset.org; save(); renderHome(); }; });
   // ▶ with its time under it, on every row that has a recording (parts, sections, reading days alike)
   // a group's row (a writer, a bani) plays and times only its own verses
   const play = (o, a, b) => { const G = GROUP[o]; if ((G ? nextAu(a, b, o) : firstAu(a, b)) == null) return '';
     return '<button class="lplay timed" data-po="' + esc(o) + '" data-pa="' + a + '" data-pb="' + b + '" aria-label="play"><svg><use href="#i-play"/></svg></button><span class="ldur">' + durLabel(G ? groupSecs(G) : spanSecs(a, b)) + '</span>'; };
   let h = '';
-  $('#orgSeg').hidden = !PLANS.length && !VIEWS.length;   // a work without reading plans or other views needs no switch
+  $('#orgSeg').hidden = !PLANS.length && !GROUPINGS.length;   // a work without reading plans or other views needs no switch
   if (org === 'k' && PARTS.length === 1){   // a single-part work (an āratī, a stotra): list its sections straight away
     const P = PARTS[0], ts = TOPICS.length || !W.sections ? TOPICS.slice() : PAGES.filter(p => SECN(p.s)).map(p => ({i: p.from, end: p.to})); if (!ts.length || ts[0].i > P.a) ts.unshift({i: P.a, end: ts.length ? ts[0].i - 1 : P.b});
     ts.forEach((t, n) => { const name = t.hi || t.en ? TNAME(t) : KNAME(P.k); h += '<li class="rowp">' + play('k', t.i, t.end) + '<button class="it" data-open="' + t.i + '"><span class="no">' + DEV(n + 1) + '</span><span class="grow"><span class="ti">' + esc(name) + '</span><br><span class="ds">' + esc(verseCount(t.i, t.end)) + '</span></span><span class="chev">›</span></button></li>'; });
   }
-  else if (VIEW[org] && VIEW[org].groups) VIEW[org].groups.forEach(gr => {   // the writers, under their headings (Gurus, Bhagats …)
+  else if (GROUPING[org] && GROUPING[org].groups) GROUPING[org].groups.forEach(gr => {   // the writers, under their titles (Gurus, Bhagats …)
     h += '<li class="lhead">' + esc(TT(gr)) + '</li>';
     gr.list.forEach((m, n) => { const G = GROUP[org + '.' + m.id]; if (!G.list.length) return; const parts = new Set(G.list.map(i => IT[i].p)).size;
       const ds = [m.mahala ? T('महला ' + DEV(m.mahala), 'Mahala ' + m.mahala) : '', DEV(G.list.length) + T(' पद', G.list.length === 1 ? ' verse' : ' verses'), DEV(parts) + ' ' + T(TT(BOOK().name), parts === 1 ? TT(BOOK().name).toLowerCase() : TT(BOOK().name).toLowerCase() + 's')].filter(Boolean).join(' · ');
       h += '<li class="rowp">' + play(G.key, Math.min(...G.list), Math.max(...G.list)) + '<button class="it" data-group="' + G.key + '"><span class="no">' + DEV(n + 1) + '</span><span class="grow"><span class="ti">' + esc(GNAME(G.key)) + '</span><br><span class="ds">' + esc(ds) + '</span></span><span class="chev">›</span></button></li>'; }); });
-  else if (VIEW[org] && VIEW[org].at){   // numbered pages (the Angs) by the hundred; a hundred opens to its numbers, a number opens its page
-    const at = VIEW[org].at.map(id => ID[id]), nm = TT(VIEW[org].name), open = (S.settings.atOpen || {})[W.id];
+  else if (GROUPING[org] && GROUPING[org].at){   // numbered pages (the Angs) by the hundred; a hundred opens to its numbers, a number opens its page
+    const at = GROUPING[org].at.map(id => ID[id]), nm = TT(GROUPING[org].name), open = (S.settings.atOpen || {})[W.id];
     for (let a = 1; a <= at.length; a += 100){ const b = Math.min(at.length, a + 99), on = open === a, pa = IT[at[a - 1]].p, pb = IT[at[b - 1]].p;
-      const ln = VIEW[org].line || [], ia = at[a - 1], ib = b < at.length ? at[b] - (ln[b] ? 0 : 1) : IT.length - 1;   // a hundred's verses: to the last that holds a line of its last Ang
+      const ln = GROUPING[org].line || [], ia = at[a - 1], ib = b < at.length ? at[b] - (ln[b] ? 0 : 1) : IT.length - 1;   // a hundred's verses: to the last that holds a line of its last Ang
       h += '<li class="rowp">' + play('k', ia, ib) + '<button class="it" data-hund="' + a + '"><span class="no">' + DEV(Math.ceil(a / 100)) + '</span><span class="grow"><span class="ti">' + esc(nm + ' ' + DEV(a) + '–' + DEV(b)) + '</span><br><span class="ds">' + esc(KNAME(pa) + (pb !== pa ? ' – ' + KNAME(pb) : '')) + '</span></span><span class="chev">' + (on ? '⌄' : '›') + '</span></button></li>';
-      if (on) h += '<li class="angs"><div class="pick days">' + Array.from({length: b - a + 1}, (_, x) => '<button data-at="' + at[a + x - 1] + '" data-ln="' + ((VIEW[org].line || [])[a + x - 1] || 0) + '" aria-label="' + esc(nm + ' ' + (a + x)) + '">' + DEV(a + x) + '</button>').join('') + '</div></li>'; } }
+      if (on) h += '<li class="angs"><div class="pick days">' + Array.from({length: b - a + 1}, (_, x) => '<button data-at="' + at[a + x - 1] + '" data-ln="' + ((GROUPING[org].line || [])[a + x - 1] || 0) + '" aria-label="' + esc(nm + ' ' + (a + x)) + '">' + DEV(a + x) + '</button>').join('') + '</div></li>'; } }
   else if (org === 'k') PARTS.forEach(p => { const tps = TOPICS.filter(t => IT[t.i].p === p.k).length;
     // its line: how many verses, in the work's own word (361 dohas, 47 shlokas), and in a story work (work.json → topicWord: the
     // Puranas, the Manas, the Sundarkand, the Valmiki Ramayan, the Mahabharat) its prasangs; a part
@@ -2264,7 +2264,7 @@ function numHits(Q, hits){
   let got = bare ? find(Q.ty).filter(i => inSec.includes(i)) : find(Q.ty);
   // a lettered number typed bare is that citation whatever the verse's type (the Mānas's śloka 122ग beside dohās 122क, 122ख)
   if (bare && Q.c !== Q.base){ const ex = all.filter(i => K[i] === Q.c); if (ex.length) got = ex; }
-  const atV = VIEWS.find(v => v.at && W.cite && W.cite.sec && TT(v.name) === TT(W.cite.sec));
+  const atV = GROUPINGS.find(v => v.at && W.cite && W.cite.sec && TT(v.name) === TT(W.cite.sec));
   if (bare && atV && !Q.base.includes('.') && Q.c === Q.base && +Q.base >= 1 && +Q.base <= atV.at.length){
     const first = ID[atV.at[+Q.base - 1]]; got = [first].concat(IT.map((x, i) => i).filter(i => i !== first && SNUM(IT[i].s) === Q.base)); }
   // a work counted by sections with no verse cited alone (the Valmiki: Sarga 15): a bare number opens that section in each part
@@ -2346,7 +2346,7 @@ function nameHits(q, latin){
   const named = o => [o.en, o.hi, o.pa].filter(Boolean).some(s => has(/[a-zA-Z]/.test(s) ? fL(s) : fD(s)));
   const out = [];
   if (PARTS.length > 1) PARTS.forEach(p => { if (named(BOOK().list[p.k])) out.push({key: 'part.' + p.k, kind: TT(BOOK().name), name: KNAME(p.k)}); });
-  VIEWS.forEach(v => (v.groups || []).forEach(g => g.list.forEach(m => { if (named(m)) out.push({key: v.id + '.' + m.id, kind: TT(v.name), name: GNAME(v.id + '.' + m.id)}); })));
+  GROUPINGS.forEach(v => (v.groups || []).forEach(g => g.list.forEach(m => { if (named(m)) out.push({key: v.id + '.' + m.id, kind: TT(v.name), name: GNAME(v.id + '.' + m.id)}); })));
   return out.slice(0, 6);
 }
 
@@ -2357,12 +2357,12 @@ function renderBookmarks(){
   const bms = [], notes = [], pre = W.id + ':';
   for (const p of SHOWN()){ for (const k in p.bm) if (k.startsWith(pre) && ID[k.slice(pre.length)] != null) bms.push([ID[k.slice(pre.length)], p]); for (const k in p.notes) if (k.startsWith(pre) && ID[k.slice(pre.length)] != null) p.notes[k].forEach(n => notes.push([ID[k.slice(pre.length)], p, n])); }
   bms.sort((a, b) => a[0] - b[0]); notes.sort((a, b) => a[0] - b[0]);
-  // each list folds under its heading: open by default, and a fold is remembered
+  // each list folds under its title: open by default, and a fold is remembered
   const fold = S.settings.bmFold || {}, sec = (key, title, body) => '<details class="bmsec" data-fold="' + key + '"' + (fold[key] ? '' : ' open') + '><summary><h2>' + title + '</h2></summary>' + body + '</details>';
   let h = '';
   // a long list (BMGROUP or more) of a work with parts is grouped by part (the owner: 882 bookmarks were too many to walk
   // through): one row per part, its name and count, closed at first, one open at a time, showing BMSTEP at a time; a
-  // place there leaves out the part's name, its heading. Bookmarks have Read › on each part (that part's bookmarked verses)
+  // place there leaves out the part's name, its title. Bookmarks have Read › on each part (that part's bookmarked verses)
   // besides Read all; a shorter list stays one plain list
   const grouped = list => list.length >= BMGROUP && PARTS.length > 1;
   const where = (i, inPart) => esc(inPart ? joinPlace([SECN(PAGES[itemPage[i]].s), playLabel(i)]) : itemLabel(i));
@@ -2493,22 +2493,22 @@ function timingHTML(){
   if (S.timing.on && SRC.au){
     const n = Object.keys(myStarts()).filter(id => ID[id] != null).length, p = Object.keys(pendingStarts()).length, pl = Object.keys(pendingLines()).length;
     h += (SRC.au.meta.status === 'draft' ? sw('stp', T('यह रिकॉर्डिंग पुष्टि हुई — सबके लिये चालू करें', 'This recording is confirmed: publish it for everyone'), (Object.keys(pendingStarts()).length > SEND_MAX ? T('भेजनेके अन्तिम भागके साथ जाएगा', 'Goes with the last part of the send') : T('भेजनेके साथ जाएगा', 'Goes with the next send')), !!(S.timing.publish || {})[tkey()]) : '') +
-      checkList() + helperList() +
+      toHearList() + helperList() +
       '<p class="small" style="margin:14px 0 8px">' + esc(TT(SRC.au.meta.title)) + ': ' + (n ? DEV(n) + T(' पदोंका समय आपने रखा', ' verses timed by you') : T('अभी आपने कोई समय नहीं रखा', 'none timed by you yet')) + (p ? ' · ' + DEV(p) + T(' प्रकाशित करने बाकी', ' to publish') : '') + (pl ? ' · ' + T('', 'lines of ') + DEV(pl) + T(' पदोंकी पंक्तियाँ प्रकाशित करनी बाकी', ' verses to publish') : '') + '</p>' +
       '<div class="acts"><button class="btn" id="tSend"' + (p || pl || (S.timing.publish || {})[tkey()] ? '' : ' disabled') + '>' + T('बदलाव प्रकाशित करें', 'Publish changes') + (p > SEND_MAX ? '<br><small>' + T('भाग १, कुल ', 'part 1 of ') + DEV(Math.ceil(p / SEND_MAX)) + T(' — फिर दोबारा दबाएँ', ' — then tap again') + '</small>' : '') + '</button><button class="btn ghost" id="tSave"' + (n ? '' : ' disabled') + '>' + T('सेव करें', 'Save') + '</button><button class="btn ghost" id="tOpen">' + T('खोलें', 'Open') + '</button>' + (n || Object.keys(myLines()).length ? '<button class="btn ghost" id="tClear">' + T('रीसेट', 'Reset') + '</button>' : '') + '</div>' +
       '<p class="small muted">' + T('सहायता कर रहे हैं? “सेव करें” दबाकर फ़ाइल साइटके मालिकको भेजें; वे पुष्टि करके लाइब्रेरीमें जोड़ेंगे। सीधे प्रकाशित केवल मालिक कर सकते हैं।', 'Helping? Tap “Save” and send the file to the site’s owner, who confirms it and adds it to the library. Only the owner can publish directly.') + '</p>';
   }
   return h;
 }
-function checkList(){
+function toHearList(){
   const ids = [...new Set([...[...((SRC.au && SRC.au.toHearSet) || [])].filter(id => !myStarts()[id]), ...FLAGGED])].filter(id => ID[id] != null).sort((a, b) => ID[a] - ID[b]); if (!ids.length) return '<p class="small muted">' + T('सुननेको कोई पद नहीं बचा।', 'Nothing left to hear.') + '</p>';
-  return '<details class="tcheck"><summary>' + T('सुनने हैं: ', 'To hear: ') + DEV(ids.length) + T(' पद', ' verses') + '</summary><div class="tlist">' + ids.slice(0, 400).map(id => '<button data-go-i="' + ID[id] + '">' + esc(itemLabel(ID[id])) + ' <span class="muted">' + fmtT(SRC.au.at[id][1]) + '</span></button>').join('') + '</div></details>';
+  return '<details class="thear"><summary>' + T('सुनने हैं: ', 'To hear: ') + DEV(ids.length) + T(' पद', ' verses') + '</summary><div class="tlist">' + ids.slice(0, 400).map(id => '<button data-go-i="' + ID[id] + '">' + esc(itemLabel(ID[id])) + ' <span class="muted">' + fmtT(SRC.au.at[id][1]) + '</span></button>').join('') + '</div></details>';
 }
 // marks loaded from helpers' files that you have not checked yet
 function helperList(){
   const f = S.timing.from[tkey()] || {}, ids = Object.keys(f).filter(id => ID[id] != null).sort((a, b) => ID[a] - ID[b]); if (!ids.length) return '';
   const names = [...new Set(ids.map(id => f[id]))].map(esc).join(', ');
-  return '<details class="tcheck" open><summary>' + names + T(' के ', ': ') + DEV(ids.length) + T(' पद सुनने बाकी — हर पदके नीचे ▶ से सुनकर “✓ पुष्टि” दबाएँ; पुष्टि किये हुए ही लाइब्रेरीमें जाएँगे', ' verses still to hear — play each with ▶ under it and tap “✓ Confirm”; only confirmed ones go to the library') + '</summary><div class="tlist">' + ids.slice(0, 400).map(id => '<button data-go-i="' + ID[id] + '">' + esc(itemLabel(ID[id])) + ' <span class="muted">' + fmtT(SRC.au.at[id][1]) + '</span></button>').join('') + '</div><div class="acts"><button class="btn ghost small" id="tOkAll">' + T('सबकी पुष्टि', 'Confirm all') + '</button><button class="btn ghost small" id="tDropAll">' + T('ये सब हटाएँ', 'Remove these') + '</button></div></details>';
+  return '<details class="thear" open><summary>' + names + T(' के ', ': ') + DEV(ids.length) + T(' पद सुनने बाकी — हर पदके नीचे ▶ से सुनकर “✓ पुष्टि” दबाएँ; पुष्टि किये हुए ही लाइब्रेरीमें जाएँगे', ' verses still to hear — play each with ▶ under it and tap “✓ Confirm”; only confirmed ones go to the library') + '</summary><div class="tlist">' + ids.slice(0, 400).map(id => '<button data-go-i="' + ID[id] + '">' + esc(itemLabel(ID[id])) + ' <span class="muted">' + fmtT(SRC.au.at[id][1]) + '</span></button>').join('') + '</div><div class="acts"><button class="btn ghost small" id="tOkAll">' + T('सबकी पुष्टि', 'Confirm all') + '</button><button class="btn ghost small" id="tDropAll">' + T('ये सब हटाएँ', 'Remove these') + '</button></div></details>';
 }
 function clearTimingAsk(){ askYes(T('“' + esc(TT(W.title)) + '” की “' + esc(TT(SRC.au.meta.title)) + '” रिकॉर्डिंगमें इस डिवाइसपर आपके सेट किये सारे समय हट जाएँगे। जो लाइब्रेरीमें भेज चुके हैं, वे वहाँ रहेंगे। दूसरे पाठ, दूसरी रिकॉर्डिंग और आपकी पढ़ाईकी प्रगति वैसी ही रहेगी।', 'All the timings you set on this device for the recording “' + esc(TT(SRC.au.meta.title)) + '” of “' + esc(TT(W.title)) + '” will be removed. Those already sent to the library stay there. Other works, other recordings and your reading progress are not touched.'), T('हाँ, हटाएँ', 'Yes, remove'), () => { delete S.timing.fix[tkey()]; delete S.timing.sent[tkey()]; delete S.timing.from[tkey()]; delete S.timing.lines[tkey()]; delete S.timing.lsent[tkey()]; delete S.timing.lundo[tkey()]; save(); buildAudio(); renderSettings(); }); }
 function bindTiming(){

@@ -1,6 +1,6 @@
 # Lavan (Guru Ram Das Ji)
 
-Shelf: सिख धर्म › गुरबाणी › गुरु राम दास जी › लावां (`library/sikhism/gurbani/guru-ram-das/lavan/`, work id `lavan`, language `pa`, Gurmukhi script). Sri Guru Granth Sahib,
+Shelf: सिख धर्म › गुरबाणी › गुरु रामदास जी › लावां (`library/sikhism/gurbani/guru-ram-das/lavan/`, work id `lavan`, language `pa`, Gurmukhi script). Sri Guru Granth Sahib,
 Raag Suhi, Ang 773–774: 1 shabad, taken from the Granth's work unchanged (`text.txt` → `[take guru-granth-sahib 773.2 .. 773.2]`), so
 its text, meanings, commentary and recordings' timings are the Granth's, and a correction there reaches this work at
 the next export (`docs/PLAYBOOK.md` §3, "A verse that belongs to a bigger work is taken from it by id").
@@ -24,7 +24,7 @@ The folder's format: `tools/works/README.md`.
   Granth names them) › the verse: 1 shabad, as the Granth divides them (`tools/works/guru-granth-sahib/reconciliation.md` §4).
 - **Numbering:** the Granth's: a verse keeps its id and its citation, the Ang it begins on and its place among the verses
   beginning there ("Shabad 773.2"). The part's line counts its verses by type, in the bani's own words (1 shabad).
-- **Topics:** the Granth's headings for these verses. **Reading plans:** none.
+- **Topics:** the Granth's titles for these verses. **Reading plans:** none.
 
 ## Introduction sources
 The verses themselves, and: <https://en.wikipedia.org/wiki/Laavaan>, <https://www.sikhiwiki.org/index.php/Lavan>.
