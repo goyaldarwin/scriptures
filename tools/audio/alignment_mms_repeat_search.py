@@ -250,7 +250,7 @@ def read_at(em, labels, sec, every=10.0):
         out[-1][1] += c
     return out
 
-def merge(every, inorder, lens, thr=0.35):
+def merge(every, inorder, lens, thr):
     """The singings to keep: [line, start, end, score, how]. The search for every singing where it scores thr or more
     ("every"), and for a line it left out, the in-order alignment's singing ("inorder") where the kept singings of the
     lines before and after it in the text (the nearest each side) start before and after it: the in-order alignment is

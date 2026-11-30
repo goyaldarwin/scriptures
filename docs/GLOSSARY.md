@@ -14,6 +14,10 @@ Every doc, script, setting, file name, comment and reply uses these words in the
 | Topic | a logical grouping of verses by subject, shown as a blue title where it begins. It may run across sections or begin inside one |
 | Verse | the unit of a work. It has a type (shabad, chaupai, shlok, or simply verse) and a permanent id |
 | Line | a verse is made of one or more lines. Every line of a verse is read |
+| Setting | a named value a script or a check reads, declared once in `tools/settings/schema.json` |
+| Rule | what a check holds for every work of a shelf |
+| Layer | where a setting lives: common, shelf or work; the nearest wins |
+| Rule set | the settings and rules the shelves of one kind share (`tools/settings/shelves/`) |
 | Verse title | the name a single verse is known by (a shabad's first line), kept on the verse (`vt`) and shown as a blue title, as a topic's is |
 | Title line | a line of a verse that names its raag, writer or form (ਰਾਗੁ ਗਉੜੀ ਮਹਲਾ ੯ ॥). It is a line like any other, read and lit with its verse; the work's data says which lines they are (`tl`) |
 | Type banner | the line that names a verse type where the type changes (॥ चौपाई ॥) |

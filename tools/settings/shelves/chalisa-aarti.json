@@ -1,0 +1,51 @@
+{
+ "name": "Chalisa and Aarti",
+ "settings": {},
+ "replaceable": [
+  "types"
+ ],
+ "shelves": {
+  "hinduism/chalisa": {
+   "settings": {
+    "lang": "awa"
+   },
+   "rules": {
+    "deity_named_with_salutation": true,
+    "subject_named_with_salutation": true,
+    "title_form": "shri-name-chalisa"
+   }
+  },
+  "hinduism/aarti": {
+   "settings": {
+    "types": {
+     "tek": {
+      "name": {
+       "hi": "टेक",
+       "en": "Refrain (tek)"
+      },
+      "short": {
+       "hi": "टेक",
+       "en": "Ref."
+      }
+     },
+     "pad": {
+      "name": {
+       "hi": "पद",
+       "en": "Stanza"
+      },
+      "short": {
+       "hi": "पद",
+       "en": "St."
+      }
+     }
+    }
+   },
+   "rules": {
+    "verse_has_no_comma": true,
+    "titled_by_opening_words": true,
+    "deity_named_with_salutation": true,
+    "subject_named_with_salutation": true
+   }
+  }
+ }
+}

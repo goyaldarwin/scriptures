@@ -18,6 +18,7 @@ and the checks below run on the parts joined (a verse's words on its own part's 
 import glob, json, os, re, sys, unicodedata
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'text')); import standard, cite
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); import jsonio
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'settings')); import settings   # a shelf's rules: tools/settings/shelves/
 
 class LibraryError(Exception): pass
 
@@ -144,7 +145,8 @@ def check_work(lib, leaf, LANGS):
     _need(not bad, f"{name}: our English meaning writes ṃ for the anusvāra, never ṁ: {bad[:5]}")
     bad = [i for i, t in en if re.search(r'\bOṃ\b', t)]   # the syllable is the English word Om; a lowercase IAST mantra keeps oṃ
     _need(not bad, f"{name}: our English meaning writes the syllable Om, never Oṃ: {bad[:5]}")
-    if '/aarti/' in '/' + path + '/':
+    RULES = settings.rules(settings.shelf_of(path))
+    if RULES.get('verse_has_no_comma'):
         bad = [x['id'] for x in items if any(',' in l for l in x['v'])]
         _need(not bad, f"{name}: an āratī's verse has no comma (a pause is a space): {bad[:5]}")
     _need('title' not in leaf or leaf['title'] == w.get('title'), f"{name}: the shelf title {leaf.get('title')} ≠ work.json title {w.get('title')}")
@@ -161,7 +163,7 @@ def check_work(lib, leaf, LANGS):
         + [x['en'] for v in w['partitions'] if v['kind'] == 'grouping' for g in v.get('groups', []) for x in [v.get('name') or {}, g] + g.get('list', []) if MARK.search(x.get('en', ''))]
     _need(not bad, f"{name}: headings, section names and group names in English are in plain spelling, not IAST: {bad[:3]}")
     # an āratī is titled by its opening words (docs/PLAYBOOK.md §6), unless it is known by a name of its own ("named": true, e.g. Dhūpa Āratī)
-    if '/aarti/' in path and not w.get('named'):
+    if RULES.get('titled_by_opening_words') and not w.get('named'):
         fold = lambda s: re.sub(r'[\s\-–,।॥.;:!?\'"‘’“”()]', '', s)
         _need(fold(''.join(items[0]['v'])).startswith(fold(w['title']['hi'])),
               f"{name}: an āratī's title is its opening words: {w['title']['hi']!r} is not how {items[0]['v'][0]!r} begins (a name of its own: \"named\": true in work.json)")
@@ -366,10 +368,9 @@ def check_folders():
 # - a Stotra on its author's shelf (its `by` is the shelf's title);
 # - a Chalisa titled "Shri <name> Chalisa", in separate words in both languages;
 # - prasangs (topicWord) only in a story work: the Itihasa and the Puranas.
-GENRES = ['veda', 'itihasa', 'purana', 'stotra', 'namavali', 'chalisa', 'aarti']
+GENRES = settings.LIBRARY['genres']
 SAL_EN = re.compile(r'^(Shri |Bhagwan |Baba |Guru )|( Mata| Devi| Dev| Devta| Baba| Ji| Sarkar)( \(.+\))?$|^Rani Sati \(Dadi Ji\)$')
 SAL_HI = re.compile(r'^(श्री |भगवान |बाबा |गुरु )|( माता| देवी|देव| देवता| बाबा|बाबा|जी| सरकार)( \(.+\))?$|^राणी सती \(दादीजी\)$')
-STORY = {'itihasa', 'purana'}
 # The Gurbani shelf (docs/PLAYBOOK.md §6, "The Gurbani shelf"): Sri Guru Granth Sahib and the banis of several Gurus first,
 # each a card of one under its writers, then a shelf per Guru, in the Gurus' order, named "Guru <name> Ji" / "गुरु <नाम> जी";
 # a bani on a Guru's shelf is by that Guru, the banis in the Granth's order; every bani of the Granth names the Angs it spans,
@@ -411,9 +412,10 @@ def check_classes(shelf):
     for t in shelf:
         if t['id'] != 'sikhism': continue
         for w in leaves(t):
-            _need(w.get('salute') == 'ੴ', f"shelf: {w['work']}: every Gurbani work opens with ੴ (salute; docs/PLAYBOOK.md §6, the greeting), not {w.get('salute')!r}")
+            ow = settings.rules(settings.shelf_of(w['path'])).get('opens_with')
+            if ow: _need(w.get('salute') == ow, f"shelf: {w['work']}: every Gurbani work opens with {ow} (salute; docs/PLAYBOOK.md §6, the greeting), not {w.get('salute')!r}")
         for g in t['children']:
-            if g['id'] == 'gurbani': check_gurbani(g)
+            if settings.rules('sikhism/' + g['id']).get('gurus_shelf_order'): check_gurbani(g)
     hindu = next((t for t in shelf if t['id'] == 'hinduism'), None)
     if not hindu: return
     ids = [g['id'] for g in hindu['children']]
@@ -423,27 +425,28 @@ def check_classes(shelf):
         if n.get('work'): yield n
         for c in n.get('children', []): yield from works_of(c)
     def wj(leaf): return json.load(open(os.path.join(WORKS, leaf['work'], 'work.json'), encoding='utf-8'))
-    for gid in ('aarti', 'chalisa', 'namavali'):
-        for d in G.get(gid, {}).get('children', []):
+    for gid in ids:
+        R = settings.rules('hinduism/' + gid)
+        for d in (G[gid].get('children', []) if R.get('deity_named_with_salutation') else []):
             if d.get('work'): continue
             t = d['title']
             _need(SAL_EN.search(t['en']) and SAL_HI.search(t['hi']), f"shelf: {gid}/{d['id']}: a deity is named with its salutation (Shri Ganesh, Durga Mata, Shani Dev, Bhairav Baba …; docs/PLAYBOOK.md §6), not {t['en']!r} / {t['hi']!r}")
             for w in works_of(d):
                 b = (wj(w).get('by') or {}).get('en', '')
-                if gid != 'namavali' and b and not any(b.startswith(x) for x in ('Goswami', 'Maharshi', 'Adi ', 'Sant ', 'Swami ')) and not b.startswith('Shri Rama') and b != 'Shri Sitaram':
+                if R.get('subject_named_with_salutation') and b and not any(b.startswith(x) for x in ('Goswami', 'Maharshi', 'Adi ', 'Sant ', 'Swami ')) and not b.startswith('Shri Rama') and b != 'Shri Sitaram':
                     _need(SAL_EN.search(b), f"tools/works/{w['work']}/work.json: by {b!r}: an aarti's or chalisa's subject is the deity named with its salutation, as its shelf ({t['en']!r})")
                 m = re.match(r'^The aarti of (.+)$', (w.get('desc') or {}).get('en', ''))
                 if m: _need(SAL_EN.search(m.group(1)) or m.group(1).startswith('the ') or m.group(1) in ('Shri Ramayanji', 'Shri Sitaram'), f"shelf: {w['work']}: “The aarti of …” names the deity with its salutation, not {m.group(1)!r}")
-                if gid == 'chalisa' and w['title']['en'].endswith('Chalisa'):
+                if R.get('title_form') == 'shri-name-chalisa' and w['title']['en'].endswith('Chalisa'):
                     _need(w['title']['en'].startswith(('Shri ', 'Mangalmay ')) and ' (' not in w['title']['en'] and re.search(r' चालीसा$', w['title']['hi']) and not re.search(r'श्री\S', w['title']['hi']),
                           f"shelf: {w['work']}: a Chalisa is titled “Shri <name> Chalisa” in separate words in both languages (श्री हनुमान चालीसा), not {w['title']['en']!r} / {w['title']['hi']!r}")
-    for a in G.get('stotra', {}).get('children', []):
+    for a in [a for gid in ids if settings.rules('hinduism/' + gid).get('grouped_by_author') for a in G[gid].get('children', [])]:
         for w in works_of(a):
             b = (wj(w).get('by') or {}).get('en', '')
             _need(b == a['title']['en'], f"shelf: stotra/{a['id']}: the Stotras are grouped by author; {w['work']} is by {b!r}, not {a['title']['en']!r}")
     for g in hindu['children']:
         for w in works_of(g):
-            if wj(w).get('topicWord'): _need(g['id'] in STORY, f"tools/works/{w['work']}/work.json: topicWord (prasangs) is for a story work only, on Itihasa or Puranas, not {g['id']}")
+            if wj(w).get('topicWord'): _need(settings.rules('hinduism/' + g['id']).get('topic_word'), f"tools/works/{w['work']}/work.json: topicWord (prasangs) is for a story work only, on Itihasa or Puranas, not {g['id']}")
 
 def prepare(lib):
     bad = standard.selftest()

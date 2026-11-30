@@ -33,5 +33,8 @@
    ]
   }
  ],
- "types": {}
+ "types": {},
+ "reasons": {
+  "types": "its verses are of the common types only"
+ }
 }

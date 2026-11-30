@@ -1,0 +1,292 @@
+{
+ "work": {
+  "id": {
+   "kind": "fact",
+   "layers": [
+    "work"
+   ],
+   "why": "the work's permanent id, the name of its folder"
+  },
+  "path": {
+   "kind": "fact",
+   "layers": [
+    "work"
+   ],
+   "why": "where the work stands in the library; its first two parts name its shelf"
+  },
+  "lang": {
+   "kind": "list",
+   "values": [
+    "sa",
+    "awa",
+    "hi",
+    "pa",
+    "bra",
+    "mr"
+   ],
+   "layers": [
+    "shelf",
+    "work"
+   ],
+   "why": "the verse language, never translated; a shelf whose works are all in one language says it once"
+  },
+  "title": {
+   "kind": "text",
+   "layers": [
+    "work"
+   ],
+   "why": "the work's name"
+  },
+  "by": {
+   "kind": "text",
+   "layers": [
+    "work"
+   ],
+   "why": "its author, or for an aarti or a chalisa the deity it is of"
+  },
+  "from": {
+   "kind": "text",
+   "layers": [
+    "work"
+   ],
+   "why": "the larger work it is part of"
+  },
+  "edition": {
+   "kind": "text",
+   "layers": [
+    "work"
+   ],
+   "why": "the edition its text follows"
+  },
+  "load": {
+   "kind": "list",
+   "values": [
+    "parts"
+   ],
+   "layers": [
+    "work"
+   ],
+   "why": "a large work loads its meanings part by part"
+  },
+  "words": {
+   "kind": "list",
+   "values": [
+    "partial"
+   ],
+   "layers": [
+    "work"
+   ],
+   "why": "word meanings cover part of the work so far"
+  },
+  "cite": {
+   "kind": "block",
+   "layers": [
+    "work"
+   ],
+   "why": "how the work numbers a verse, the one rule for every number shown"
+  },
+  "partitions": {
+   "kind": "block",
+   "layers": [
+    "work"
+   ],
+   "why": "the ways the work is cut: the book's own, reading plans, groupings"
+  },
+  "sections": {
+   "kind": "block",
+   "layers": [
+    "work"
+   ],
+   "why": "the names of the book's sections"
+  },
+  "types": {
+   "kind": "block",
+   "layers": [
+    "shelf",
+    "work"
+   ],
+   "why": "the verse types the work has beyond the common ones; a shelf whose works share them says them once"
+  },
+  "topicWord": {
+   "kind": "text",
+   "layers": [
+    "work"
+   ],
+   "why": "what a story work calls its topics"
+  },
+  "closing": {
+   "kind": "text",
+   "layers": [
+    "work"
+   ],
+   "why": "the name of the work's closing words"
+  },
+  "plans": {
+   "kind": "block",
+   "layers": [
+    "work"
+   ],
+   "why": "where each day of a reading plan ends"
+  },
+  "removed": {
+   "kind": "block",
+   "layers": [
+    "work"
+   ],
+   "why": "verse ids taken out of the text on purpose"
+  },
+  "named": {
+   "kind": "fact",
+   "layers": [
+    "work"
+   ],
+   "why": "an aarti known by a name of its own, not by its opening words"
+  },
+  "prepended": {
+   "kind": "fact",
+   "layers": [
+    "work"
+   ],
+   "why": "how many verses were put before the first"
+  },
+  "topics": {
+   "kind": "list",
+   "values": [
+    "ours"
+   ],
+   "layers": [
+    "work"
+   ],
+   "why": "a taking work shows our topic names"
+  },
+  "include": {
+   "kind": "block",
+   "layers": [
+    "work"
+   ],
+   "why": "other files of the work joined to this one"
+  },
+  "renamed": {
+   "kind": "block",
+   "layers": [
+    "work"
+   ],
+   "why": "verse ids that changed, old to new, so a reader's bookmarks follow"
+  },
+  "split": {
+   "kind": "block",
+   "layers": [
+    "work"
+   ],
+   "why": "where the work's source divides verses that the text keeps apart"
+  },
+  "vidhi": {
+   "kind": "block",
+   "layers": [
+    "work"
+   ],
+   "why": "the work's own pages on how it is recited"
+  },
+  "vg": {
+   "kind": "block",
+   "layers": [
+    "work"
+   ],
+   "why": "word meanings for the words of those pages"
+  },
+  "reasons": {
+   "kind": "block",
+   "layers": [
+    "work"
+   ],
+   "why": "why this work replaces a value its shelf sets, setting by setting"
+  }
+ },
+ "audio": {
+  "lean_s": {
+   "kind": "number",
+   "layers": [
+    "common"
+   ],
+   "why": "the seconds taken off every aligned start: the aligner hears a verse a little late; 0.6 s until the owner's confirmed times measure the recording's own"
+  },
+  "line_score_min": {
+   "kind": "number",
+   "layers": [
+    "common"
+   ],
+   "why": "a line's singing found by the search is kept at this score or more"
+  },
+  "verse_score_min": {
+   "kind": "number",
+   "layers": [
+    "common"
+   ],
+   "why": "below this score a verse's start is listed to hear, and a line is placed by length instead"
+  },
+  "disagreement_s": {
+   "kind": "number",
+   "layers": [
+    "common"
+   ],
+   "why": "alignment and placement further apart than this list the start to hear"
+  },
+  "pace_factor": {
+   "kind": "number",
+   "layers": [
+    "common"
+   ],
+   "why": "a verse sung this many times faster or slower than its neighbours is listed to hear"
+  }
+ },
+ "rules": {
+  "verse_has_no_comma": {
+   "kind": "fact",
+   "why": "an aarti's verse has no comma: a pause is a space"
+  },
+  "titled_by_opening_words": {
+   "kind": "fact",
+   "why": "an aarti is titled by its opening words, unless it is known by a name of its own (the work's `named`)"
+  },
+  "deity_named_with_salutation": {
+   "kind": "fact",
+   "why": "a deity's shelf is named with its salutation (Shri Ganesh, Durga Mata, Shani Dev)"
+  },
+  "subject_named_with_salutation": {
+   "kind": "fact",
+   "why": "an aarti's or a chalisa's subject is the deity named with its salutation, as its shelf"
+  },
+  "title_form": {
+   "kind": "list",
+   "values": [
+    "shri-name-chalisa"
+   ],
+   "why": "a chalisa is titled Shri <name> Chalisa, in separate words in both languages"
+  },
+  "grouped_by_author": {
+   "kind": "fact",
+   "why": "the stotras stand on their author's shelf"
+  },
+  "topic_word": {
+   "kind": "fact",
+   "why": "only a story work calls its topics by a word of its own (Prasang)"
+  },
+  "opens_with": {
+   "kind": "list",
+   "values": [
+    "ੴ"
+   ],
+   "why": "every Gurbani work opens with ੴ"
+  },
+  "gurus_shelf_order": {
+   "kind": "fact",
+   "why": "the Granth and the banis of several Gurus first, then a shelf per Guru in the Gurus' order, a bani naming the Angs it spans"
+  }
+ },
+ "library": {
+  "genres": {
+   "kind": "block",
+   "why": "the genres of the Hindu shelf go in the tradition's order; a new genre is the owner's decision"
+  }
+ }
+}

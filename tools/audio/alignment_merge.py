@@ -38,6 +38,7 @@ Then alignment_mms_repeat_search.split_swallowed: a singing that swallowed the l
 them without a gap and is far too long for its own line at the song's pace) is shared by length among them and its line.
 """
 import collections, json, os, statistics, sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'settings')); from settings import AUDIO   # the numbers, by name (tools/settings/common.json)
 
 def by_line(src, lean, W, dry=False):
     import alignment_mms_repeat_search as LA
@@ -55,7 +56,7 @@ def by_line(src, lean, W, dry=False):
         if not os.path.exists(p): print(w['yt'], 'not aligned yet'); continue
         M = json.load(open(p))
         # the recording goes on after its verses (a video of several shabads): letters heard well after the last singing
-        ends = [o[2] for i in w['keep'] for o in M['lines'].get(i, []) if o[3] >= 0.35]
+        ends = [o[2] for i in w['keep'] for o in M['lines'].get(i, []) if o[3] >= AUDIO['line_score_min']]
         if ends and not w.get('core'):   # (a piece of a long track: its song goes on after the piece)
             last = max(ends); after = sum(len(c) for t, c in M.get('read_at', []) if t > last + 30)
             if after > 150:
@@ -69,7 +70,7 @@ def by_line(src, lean, W, dry=False):
             U, _ = LA.units(it)
             want = [u['k'] for u in U if u['rom'] and not u['title']]   # a title line without a time does not by itself list a verse: the aligner is what finds it
             occ, ino = M['lines'].get(i, []), M.get('inorder', {}).get(i, [])
-            good, fill = LA.merge(occ, ino, {u['k']: len(u['rom']) for u in U})
+            good, fill = LA.merge(occ, ino, {u['k']: len(u['rom']) for u in U}, AUDIO['line_score_min'])
             good, split = LA.split_swallowed(good, {u['k']: len(u['rom']) for u in U})
             n['split'] += len(split)
             n['lines'] += len(want); n['singings'] += len(good); n['dropped'] += len(occ) - len([o for o in good if o[4] in ('every', 'low')])
@@ -116,13 +117,13 @@ def main(src, lean, dry=False):
         for i in ids:
             if i not in M: continue
             st, en, sc = M[i]
-            if sc < 0.5: flags['low score'].add(i); continue
+            if sc < AUDIO['verse_score_min']: flags['low score'].add(i); continue
             A[i] = [round(max(0.0, st - lean), 2), round(en, 2)]
-            ls = [[q, round(max(0.0, a - lean), 2), round(b, 2)] for q, a, b, s in M.get('_lines', {}).get(i, []) if s >= 0.5]
+            ls = [[q, round(max(0.0, a - lean), 2), round(b, 2)] for q, a, b, s in M.get('_lines', {}).get(i, []) if s >= AUDIO['verse_score_min']]
             if ls:
                 if ls[0][0] == 0: ls[0][1] = A[i][0]   # its first line starts where the verse does
                 LN.setdefault(yt, {})[i] = ls
-            if rough[i] is not None and abs(A[i][0] - rough[i]) > 2: flags['disagree'].add(i)
+            if rough[i] is not None and abs(A[i][0] - rough[i]) > AUDIO['disagreement_s']: flags['disagree'].add(i)
         # pace and order on the starts make_timings will use: MMS's, else the transcript's
         S = [(i, A[i][0] if i in A else rough[i]) for i in ids]
         S = [x for x in S if x[1] is not None]
@@ -132,7 +133,7 @@ def main(src, lean, dry=False):
         for k, (i, x) in enumerate(r):
             near = [y for _, y in r[max(0, k - 10):k + 11] if y > 0]
             m = statistics.median(near) if near else 0
-            if m and (x < m / 2 or x > 2 * m): flags['pace'].add(i)
+            if m and (x < m / AUDIO['pace_factor'] or x > AUDIO['pace_factor'] * m): flags['pace'].add(i)
     # a session may list a verse its windows did not settle (to-hear.json → "also", the reason in repair.md): kept, and listed
     prev = json.load(open(os.path.join(src, 'to-hear.json'), encoding='utf-8')) if os.path.exists(os.path.join(src, 'to-hear.json')) else {}
     also = [i for i in prev.get('also', []) if i not in {k for v in OWN.values() for k in v}]
@@ -150,6 +151,6 @@ def main(src, lean, dry=False):
     print(f'{n} starts from MMS (lean {lean} s) of {len(rough)} verses; flagged: ' + ', '.join(f'{k} {len(v - own)}' for k, v in sorted(flags.items())) + f'; to check {len(allf)}')
 
 if __name__ == '__main__':
-    a = sys.argv[1:]; lean = 0.6
+    a = sys.argv[1:]; lean = AUDIO['lean_s']
     if '--lean' in a: k = a.index('--lean'); lean = float(a[k + 1]); a = a[:k] + a[k + 2:]
     main(os.path.abspath([x for x in a if x != '--dry'][0]), lean, '--dry' in a)

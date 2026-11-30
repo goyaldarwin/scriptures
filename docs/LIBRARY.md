@@ -59,7 +59,7 @@ The work node itself:
 | Field | Meaning |
 |---|---|
 | `id` | same as `work` in the shelf |
-| `lang` | the language most of its verses are in (a code from `glossary/languages.json`, e.g. `awa`) |
+| `lang` | the language most of its verses are in (a code from `glossary/languages.json`, e.g. `awa`). In `tools/works/<work>/work.json` a setting its shelf already says is left out (`lang` on the Chalisa, Veda, Stotra, Namavali and Gurbani shelves, `types` on the Aarti shelf: `tools/settings/README.md`); the library's `work.json` has every setting, in the schema's order |
 | `title`, `by`, `edition`, `closing` | bilingual labels. `edition` names the edition or source (found by the library search; not shown under the title) |
 | `named` | optional, `true`: an āratī known by a name of its own (the Dhūpa Āratī); without it an āratī's Hindi title must be how its first verse begins (`docs/PLAYBOOK.md` §6) |
 | `from` | optional, bilingual: the parent text or context, shown under the title after the author (`by · from`), e.g. the Sundarakāṇḍa's “Śrī Rāmacaritamānasa”, the Sukhmani Sahib's “Sri Guru Granth Sahib, Ang 262–296”. Never a publisher. |

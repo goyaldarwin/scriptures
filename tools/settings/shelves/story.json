@@ -1,0 +1,19 @@
+{
+ "name": "Story",
+ "settings": {},
+ "replaceable": [],
+ "shelves": {
+  "hinduism/itihasa": {
+   "settings": {},
+   "rules": {
+    "topic_word": true
+   }
+  },
+  "hinduism/purana": {
+   "settings": {},
+   "rules": {
+    "topic_word": true
+   }
+  }
+ }
+}

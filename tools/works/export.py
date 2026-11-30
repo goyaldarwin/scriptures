@@ -45,10 +45,11 @@ def manifest(wid):
         m['partitions'] = m['partitions'] + extra.pop('partitions', [])   # a work's other partitions (reading plans, groupings) follow the book's own
         need(not set(extra) & set(m), f'{wid}/{f}: its keys {sorted(set(extra) & set(m))} are in work.json too')
         m.update(extra)
-    return m
+    return settings.work(m)[0]   # with what its shelf and the common layer set (tools/settings/)
 
 # ---- text.txt ----
 from textfile import HEAD, TAKE   # the format of text.txt
+sys.path.insert(0, os.path.join(HERE, '..', 'settings')); import settings
 
 def takes(wid):
     """The works whose verses this work's text takes."""

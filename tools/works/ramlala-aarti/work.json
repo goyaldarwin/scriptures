@@ -29,28 +29,6 @@
    ]
   }
  ],
- "types": {
-  "tek": {
-   "name": {
-    "hi": "टेक",
-    "en": "Refrain (tek)"
-   },
-   "short": {
-    "hi": "टेक",
-    "en": "Ref."
-   }
-  },
-  "pad": {
-   "name": {
-    "hi": "पद",
-    "en": "Stanza"
-   },
-   "short": {
-    "hi": "पद",
-    "en": "St."
-   }
-  }
- },
  "removed": [
   "ramlala.tek",
   "ramlala.cau1",
