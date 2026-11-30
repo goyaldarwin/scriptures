@@ -18,7 +18,7 @@ recites the names one after another in the base's order (1 at 0 s, 2 at 11 s, 39
 ends after the names with no prayer (at 6:43); nothing before name 1. So the text keeps the base's order and adds no opening
 or closing; the closing words (इति …), which the recording does not recite, stay untimed. In name 1 it sings
 “bhagavān śrī satya sāī bābāya”, as the organisation's list (and the base page's own English line) has it; the text keeps
-the base's सत्यसाईबाबाय (below), so the highlight of name 1 will differ from the singing by those words. A second transcript of the whole recording (`tools/audio/transcribe_onnx.py`, 4–9 s pieces;
+the base's सत्यसाईबाबाय (below), so the highlight of name 1 will differ from the singing by those words. A second transcript of the whole recording (`tools/audio/transcription_whisper_onnx.py`, 4–9 s pieces;
 the timing source's `transcripts/`) hears the names to the end: name 108 at 6:38, the recording ending at 6:43 (the
 first transcript stops at 5:22). It confirms the base's order throughout. Where it hears another form, the text is kept
 until the owner hears it: name 89 sounds as “anna vastra dāya” (the organisation's form, not दायिने), and name 108 as

@@ -1,7 +1,6 @@
 {
  "id": "kali-chalisa",
  "path": "hinduism/chalisa/kali/kali-chalisa",
- "lang": "awa",
  "title": {
   "hi": "श्री काली चालीसा",
   "en": "Shri Kali Chalisa"
@@ -10,19 +9,25 @@
   "hi": "काली माता",
   "en": "Kali Mata"
  },
- "parts": {
-  "name": {
-   "hi": "चालीसा",
-   "en": "Chalisa"
-  },
-  "list": [
-   {
-    "key": "chalisa",
-    "hi": "श्री काली चालीसा",
-    "en": "Shri Kali Chalisa"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "चालीसा",
+    "en": "Chalisa"
+   },
+   "list": [
+    {
+     "key": "chalisa",
+     "hi": "श्री काली चालीसा",
+     "en": "Shri Kali Chalisa"
+    }
+   ]
+  }
+ ],
  "sections": {
   "chalisa-do": {
    "hi": "आरम्भ",

@@ -10,39 +10,23 @@
   "hi": "श्री राम",
   "en": "Shri Ram"
  },
- "parts": {
-  "name": {
-   "hi": "आरती",
-   "en": "Aarti"
-  },
-  "list": [
-   {
-    "key": "aarti",
-    "hi": "जय जानकीनाथा",
-    "en": "Jai Janakinatha"
-   }
-  ]
- },
- "types": {
-  "tek": {
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
    "name": {
-    "hi": "टेक",
-    "en": "Refrain (tek)"
+    "hi": "आरती",
+    "en": "Aarti"
    },
-   "short": {
-    "hi": "टेक",
-    "en": "Ref."
-   }
-  },
-  "pad": {
-   "name": {
-    "hi": "पद",
-    "en": "Stanza"
-   },
-   "short": {
-    "hi": "पद",
-    "en": "St."
-   }
+   "list": [
+    {
+     "key": "aarti",
+     "hi": "जय जानकीनाथा",
+     "en": "Jai Janakinatha"
+    }
+   ]
   }
- }
+ ]
 }

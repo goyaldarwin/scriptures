@@ -1,7 +1,6 @@
 {
  "id": "bhaja-govindam",
  "path": "hinduism/stotra/shankaracharya/bhaja-govindam",
- "lang": "sa",
  "title": {
   "hi": "भज गोविन्दम्",
   "en": "Bhaja Govindam"
@@ -14,19 +13,25 @@
   "hi": "sanskritdocuments.org",
   "en": "sanskritdocuments.org"
  },
- "parts": {
-  "name": {
-   "hi": "पाठ",
-   "en": "Paath"
-  },
-  "list": [
-   {
-    "key": "bhaja-govindam",
-    "hi": "भज गोविन्दम्",
-    "en": "Bhaja Govindam"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "पाठ",
+    "en": "Paath"
+   },
+   "list": [
+    {
+     "key": "bhaja-govindam",
+     "hi": "भज गोविन्दम्",
+     "en": "Bhaja Govindam"
+    }
+   ]
+  }
+ ],
  "types": {
   "shloka": {
    "name": {

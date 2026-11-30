@@ -17,7 +17,7 @@ The recording sings verses 1–31 in the printout's order (the owner: the verses
 13अ or 32–33.
 - **1–31** are the text.
 - **13अ** (द्वादशमञ्जरिकाभिरशेषः…, the close of the twelve verses) is kept, as the printout numbers it, without a time
-  (`audio/chinmaya-mission-boston/fixes.md`).
+  (`audio/chinmaya-mission-boston/repair.md`).
 - **32, 33** are left out: the printout itself puts them outside the standard text, and the recording does not sing them.
 
 ## Readings

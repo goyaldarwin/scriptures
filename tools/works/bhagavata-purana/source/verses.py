@@ -89,7 +89,7 @@ for sk in book:
         if not cn or num(cn.group(1))!=a['n']: probs.append((sk['n'],a['n'],'colophon',a['col'][-1:] ))
 json.dump(book,open('book.json','w'),ensure_ascii=False)
 fixes=[f for f in fixes if f]
-json.dump(fixes,open('fixes.json','w'),ensure_ascii=False,indent=0)
+json.dump(fixes,open('repair.json','w'),ensure_ascii=False,indent=0)
 print('fixes',len(fixes))
 for f in fixes: print(f)
 print('verses',total,'problems',len(probs))

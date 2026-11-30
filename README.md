@@ -4,22 +4,7 @@ A personal, ad-free library for studying scriptures. Each work has the same read
 
 **Website:** https://scriptures.craadle.org/
 
-| Shelf | Work | Edition |
-|---|---|---|
-| Itihāsa › Rāmāyaṇa | Śrī Rāmacaritamānasa: 7 kāṇḍas, 30-day and 9-day pārāyaṇa | Gita Press, Gorakhpur |
-| Itihāsa › Rāmāyaṇa | Sundarakāṇḍa, with the Hanumān Chālīsā and the āratī | Gita Press (generated from the Mānas) |
-| Stotras › Maharṣi Vedavyāsa | Śrī Durgā Saptaśatī (Devī Māhātmya): 13 adhyāyas, 700 mantras, with the Argalā, Kīlaka and Kavaca, the Aparādha-kṣamāpaṇa stotra and the Devī Sūkta | sanskritdocuments.org (the owner's copy), checked against Gita Press
-| Stotras › Budha Kauśika Ṛṣi | Śrī Rāma Rakṣā Stotram (Budha Kauśika): viniyoga, dhyāna, 38 ślokas | Vande Guru Paramparaam (video) |
-| Chālīsā › 46 deities | 55 chālīsās: Śrī Gaṇeśa, Hanumān (with the Bajaraṅga Bāṇa), Rāma, Kṛṣṇa, Śiva, Durgā and her forms, the Navagrahas, the saints and folk deities … | ५१ चालीसा संग्रह आरतियों सहित (Randhir Prakashan, 2000), and Drik Panchang for those it lacks |
-| Āratī › 52 deities | 99 āratīs, among them Śrī Rāmacandra Kṛpālu, Om Jaya Jagadīśa Hare, Om Jaya Śiva Oṅkārā, Om Jaya Gaṅge Mātā, Jaya Gaṇeśa Devā, the nine Durgās | the same book, Drik Panchang, and the owner's printouts and screenshots |
-| Nāmāvalī › Śrī Viṣṇu | Śrī Viṣṇu Sahasranāma Stotram (Mahābhārata, Anuśāsana-parva): opening prayers, pūrva-pīṭhikā, nyāsa, dhyāna, 108 ślokas, uttara-pīṭhikā | vishnusahasranamam.in (the owner's PDF), checked against the critical edition |
-| Nāmāvalī › Sathya Sai Bābā | Śrī Sathya Sai Aṣṭottara Śatanāmāvalī: the 108 names | Bhakti Bharat (the owner's PDF), checked against the Sathya Sai Organisation's list |
-| Āratī › Sāī Bābā | Dhūpa Āratī (evening āratī): Marathi, Sanskrit, Hindi | Shirdi tradition |
-| Veda › Kṛṣṇa Yajurveda › Saṃhitā | Śrī Rudram: Namakam and Chamakam, 11 + 11 anuvākas, with svaras | shlokam.org (printout) |
-| Veda › Kṛṣṇa Yajurveda › Upaniṣads | Kaṭha Upaniṣad: 2 adhyāyas, 6 vallīs, 119 mantras | Swami Gurubhaktananda (Sandeepany) |
-| Veda › Śukla Yajurveda › Upaniṣads | Īśāvāsya Upaniṣad: śānti pāṭha, 18 mantras | shlokam.org (printout) |
-| Veda › Atharvaveda › Upaniṣads | Māṇḍūkya Upaniṣad: śānti pāṭha, 12 mantras | sanskritdocuments.org (printout) |
-| Sikhism › Gurbāṇī › Guru Arjan Dev Ji | Sukhmani Sahib: 24 Ashtapadis, Gurmukhi | Sri Guru Granth Sahib, Ang 262–296 |
+The shelves: Vedas (Samhitas, Aranyakas and Upanishads under their Veda), Itihasa (Ramayan, Mahabharat), Puranas, Stotras, Namavali, Chalisa, Aarti and Gurbani. Every work, with its structure, verse types, meanings and recordings, is listed in `docs/WORKS.md`, which the build writes from the library.
 
 ## What's where
 
@@ -39,6 +24,7 @@ library/                             the scriptures, as data (docs/LIBRARY.md)
 apps/                                the Android app (docs/APPS.md)
 docs/
   START-HERE.md                      resume the project in a new session; the state of each work
+  GLOSSARY.md                        one word for one thing
   PLAYBOOK.md                        the owner's preferences and rules
   HOW-TO.md                          add a work, a meaning source or a reciter; fix text; change the app
   LIBRARY.md                         the data format and its rules
@@ -46,7 +32,7 @@ docs/
   APPS.md                            the store apps
   design/                            designs of features, built and not yet built
   store/                             store listings
-  reviews/                           open questions for the owner
+  reviews/                           readings a session still has to settle, and the audits
 tools/                               everything that makes the data and the website (tools/README.md)
   site/  audio/  meanings/  store/  fonts/  works/<work id>/
 dist/                                single-file builds (not committed)                       [generated]
@@ -80,11 +66,11 @@ Meanings marked "Scriptures" (`hi-scriptures`, `en-scriptures`, `pa-scriptures`)
 
 **The Nāmāvalī shelf.** The Viṣṇu Sahasranāma from the owner's printout of vishnusahasranamam.in, checked against the Mahābhārata critical edition and sanskritdocuments.org; the Sathya Sai 108 names from the owner's Bhakti Bharat printout, checked against the Sathya Sai Organisation's *108 Mirrors*; every choice in `reconciliation.md`. Meanings and word meanings our own. Audio: M. S. Subbulakshmi (Sahasranāma), and the owner's download of the 108 names.
 
-**The Chālīsā and Āratī shelves** (Chālīsā Saṅgraha, Āratī Saṅgraha). Traditional texts. The base is the owner's book ५१ चालीसा संग्रह आरतियों सहित (Randhir Prakashan, Haridwar, 2000), read on its page images; where the book lacks a text, the owner's saved Drik Panchang page (Drik Panchang's collection is typed largely from the same book). Every reading is in each work's `reconciliation.md`; web sources were used only to settle a single doubtful reading. An āratī follows the version sung in its chosen recording, when it has one. The meanings and word meanings are our own; open questions are in `docs/reviews/<work>-doubts.jsonl`.
+**The Chālīsā and Āratī shelves** (Chālīsā Saṅgraha, Āratī Saṅgraha). Traditional texts. The base is the owner's book ५१ चालीसा संग्रह आरतियों सहित (Randhir Prakashan, Haridwar, 2000), read on its page images; where the book lacks a text, the owner's saved Drik Panchang page (Drik Panchang's collection is typed largely from the same book). Every reading is in each work's `reconciliation.md`; web sources were used only to settle a single doubtful reading. An āratī follows the version sung in its chosen recording, when it has one. The meanings and word meanings are our own.
 
 **Shirdi Dhūpa Āratī.** The verse text (Mādhava Aḍakara, Dāsagaṇu, Saint Nāmadeva, Mohinīrāja, Upāsanī Mahārāja, B. V. Deva, Vedic and traditional prayers) was settled by comparing two web printouts supplied by the owner (missionkuldevi.in and shirdisaibabakripa.org); see `tools/works/shirdi-sai-dhoop-aarti/reconciliation.md`. Our own Hindi and English meanings are the default and cover all 64 verses. The second English source is copied from the shirdisaibabakripa.org printout ("Shirdi Sai Baba Evening (Dhoop) Arati", by Manisha Rautela Bisht; the site states a Creative Commons Attribution-Noncommercial-No Derivative Works 2.5 licence) for every verse it translates, with only typos fixed. It is included for personal study, and permission has not been requested. The Śrī Guru-prasāda-yācanā-daśaka (B. V. Deva) is included at the owner's request. Audio: Pramod Medhi.
 
-**Śrī Rudram** (Namakam and Chamakam, Taittirīya Saṃhitā 4.5 and 4.7). The Vedic text is in the public domain. Its Devanagari, with svaras, follows the owner's printouts of shlokam.org's pages "Rudram Namakam" and "Rudram Chamakam" (shlokam.org/shloka/rudram-namakam.htm, rudram-chamakam.htm). The text-layer repairs and two typo fixes are in `tools/works/shri-rudram/reconciliation.md`. The meanings are our own; shlokam.org's English is not included. The transliteration is made from the Devanagari. Audio: the Sri Sathya Sai Official channel's YouTube recordings (`GbQM33333xs` Namakam, `0Gap1jjn2EM` Chamakam), checked by ear by the owner.
+**Śrī Rudram** (Namakam and Chamakam, Taittirīya Saṃhitā 4.5 and 4.7). The Vedic text is in the public domain. Its Devanagari, with svaras, follows the owner's printouts of shlokam.org's pages "Rudram Namakam" and "Rudram Chamakam" (shlokam.org/shloka/rudram-namakam.htm, rudram-chamakam.htm). The text-layer repairs and two typo fixes are in `tools/works/shri-rudram/reconciliation.md`. The meanings are our own; shlokam.org's English is not included. The transliteration is made from the Devanagari. Audio: the Sri Sathya Sai Official channel's YouTube recordings (`GbQM33333xs` Namakam, `0Gap1jjn2EM` Chamakam), confirmed by the owner.
 
 **Kaṭha Upaniṣad.** The text is in the public domain. It is taken from the IAST of the owner's book, Swami Gurubhaktananda, *Katha Upanishad — A Leap into the Beyond* (The Sandeepany Experience), and checked against shlokam.org; every choice is in `tools/works/katha-upanishad/reconciliation.md`. The meanings are our own; the book's prose is not included. Audio: SMVedroad (`NQhdLn7FHwA`).
 

@@ -6,7 +6,7 @@
    (extended to the sarga's first and last line).
 """
 import json, sys, numpy as np
-sys.path.insert(0, sys.argv[1]); import align
+sys.path.insert(0, sys.argv[1]); import placement_transcript_match as align
 from rapidfuzz import fuzz, process
 
 B = {k['kanda']: k for k in json.load(open(sys.argv[2]))}

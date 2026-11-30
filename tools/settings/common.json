@@ -1,0 +1,21 @@
+{
+ "work": {},
+ "audio": {
+  "lean_s": 0.6,
+  "line_score_min": 0.35,
+  "verse_score_min": 0.5,
+  "disagreement_s": 2,
+  "pace_factor": 2
+ },
+ "library": {
+  "genres": [
+   "veda",
+   "itihasa",
+   "purana",
+   "stotra",
+   "namavali",
+   "chalisa",
+   "aarti"
+  ]
+ }
+}

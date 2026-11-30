@@ -9,6 +9,9 @@
  },
  "window": 6,
  "align": "anchors",
- "draft": "A test fixture (tools/site/ux_test.py), not a source of the library: a recording timed only from its transcript, with no times set by ear. YouTube does not let this upload (QKf_JPbN6Lw) play inside other sites.",
- "order": 2
+ "order": 2,
+ "status": "draft",
+ "status_reason": {
+  "en": "A test fixture (tools/site/ux_test.py), not a source of the library: a recording timed only from its transcript, with no times set by ear. YouTube does not let this upload (QKf_JPbN6Lw) play inside other sites."
+ }
 }

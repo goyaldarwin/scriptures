@@ -1,7 +1,6 @@
 {
  "id": "narmada-chalisa",
  "path": "hinduism/chalisa/narmada/narmada-chalisa",
- "lang": "awa",
  "title": {
   "hi": "श्री नर्मदा चालीसा",
   "en": "Shri Narmada Chalisa"
@@ -10,19 +9,25 @@
   "hi": "नर्मदा माता",
   "en": "Narmada Mata"
  },
- "parts": {
-  "name": {
-   "hi": "चालीसा",
-   "en": "Chalisa"
-  },
-  "list": [
-   {
-    "key": "chalisa",
-    "hi": "श्री नर्मदा चालीसा",
-    "en": "Shri Narmada Chalisa"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "चालीसा",
+    "en": "Chalisa"
+   },
+   "list": [
+    {
+     "key": "chalisa",
+     "hi": "श्री नर्मदा चालीसा",
+     "en": "Shri Narmada Chalisa"
+    }
+   ]
+  }
+ ],
  "sections": {
   "chalisa-do": {
    "hi": "आरम्भ",

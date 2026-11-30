@@ -10,39 +10,23 @@
   "hi": "श्री राधा (राधारानी)",
   "en": "Shri Radha (Radha Rani)"
  },
- "parts": {
-  "name": {
-   "hi": "आरती",
-   "en": "Aarti"
-  },
-  "list": [
-   {
-    "key": "aarti",
-    "hi": "आरती श्री वृषभानुसुता की",
-    "en": "Aarti Shri Vrishbhanu Suta Ki"
-   }
-  ]
- },
- "types": {
-  "tek": {
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
    "name": {
-    "hi": "टेक",
-    "en": "Refrain (tek)"
+    "hi": "आरती",
+    "en": "Aarti"
    },
-   "short": {
-    "hi": "टेक",
-    "en": "Ref."
-   }
-  },
-  "pad": {
-   "name": {
-    "hi": "पद",
-    "en": "Stanza"
-   },
-   "short": {
-    "hi": "पद",
-    "en": "St."
-   }
+   "list": [
+    {
+     "key": "aarti",
+     "hi": "आरती श्री वृषभानुसुता की",
+     "en": "Aarti Shri Vrishbhanu Suta Ki"
+    }
+   ]
   }
- }
+ ]
 }

@@ -10,41 +10,25 @@
   "hi": "श्री राम",
   "en": "Shri Ram"
  },
- "parts": {
-  "name": {
-   "hi": "आरती",
-   "en": "Aarti"
-  },
-  "list": [
-   {
-    "key": "aarti",
-    "hi": "आरती कीजे श्री रामलला की",
-    "en": "Aarti Kije Shri Ramlala Ki"
-   }
-  ]
- },
- "types": {
-  "tek": {
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
    "name": {
-    "hi": "टेक",
-    "en": "Refrain (tek)"
+    "hi": "आरती",
+    "en": "Aarti"
    },
-   "short": {
-    "hi": "टेक",
-    "en": "Ref."
-   }
-  },
-  "pad": {
-   "name": {
-    "hi": "पद",
-    "en": "Stanza"
-   },
-   "short": {
-    "hi": "पद",
-    "en": "St."
-   }
+   "list": [
+    {
+     "key": "aarti",
+     "hi": "आरती कीजे श्री रामलला की",
+     "en": "Aarti Kije Shri Ramlala Ki"
+    }
+   ]
   }
- },
+ ],
  "removed": [
   "ramlala.tek",
   "ramlala.cau1",

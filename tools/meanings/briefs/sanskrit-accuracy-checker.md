@@ -6,7 +6,7 @@ A batch has been written, reviewed and copy-audited. A piece reworded by a later
 **Before anything else:** `python3 tools/meanings/sanskrit_dict.py fetch && python3 tools/meanings/sanskrit_dict.py check`; if it fails, stop and report it. Read `tools/meanings/style.md` and `tools/meanings/briefs/sanskrit-writer.md` (the works table and the rules).
 
 ## The final text
-`batch-NN.hi.json` / `.en.json` / `.notes.json`, with the fixes of `batch-NN.review.jsonl` and then `batch-NN.audit.jsonl` applied on top (a line with lang hi/en, `line` and a non-empty `fix` replaces that piece; a "note" line replaces the verse's footnotes; the audit's wins). The verses, the verses before them and our word meanings are in `batch-NN.md`.
+`batch-NN.hi.json` / `.en.json` / `.footnotes.json`, with the fixes of `batch-NN.review.jsonl` and then `batch-NN.audit.jsonl` applied on top (a line with lang hi/en, `line` and a non-empty `fix` replaces that piece; a "note" line replaces the verse's footnotes; the audit's wins). The verses, the verses before them and our word meanings are in `batch-NN.md`.
 
 ## What to check
 1. **Every piece the review or the copy audit changed**, against its verse and its context: subject, object, speaker, addressee, tense, number, every clause, nothing added or lost. Fix any that drifted, in our own wording.

@@ -10,7 +10,7 @@
 ਅਕਾਲ ਮੂਰਤਿ ਅਜੂਨੀ ਸੈਭੰ
 ਗੁਰ ਪ੍ਰਸਾਦਿ ॥
 @section jap
-[jap heading]
+[jap title]
 ॥ ਜਪੁ ॥
 @section salok.open
 @topic आदि सचु जुगादि सचु | Adi sachu jugadi sachu | ਆਦਿ ਸਚੁ ਜੁਗਾਦਿ ਸਚੁ

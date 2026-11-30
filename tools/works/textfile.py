@@ -1,10 +1,11 @@
 """The verse text of a work, tools/works/<work>/text.txt: one format for every work (tools/works/README.md).
 
     # a comment
-    @part <key>                    the part the following verses belong to (a key of work.json → parts.list)
+    @part <key>                    the part the following verses belong to (a key of the book partition's list in work.json)
     @section <id>                  the section (page) the following verses belong to
     @lang <code>                   the language of the following verses (from the start: the work's language)
     @topic <hindi> | <english> [| <punjabi>]   a topic heading that starts at the next verse (Punjabi: Gurbani's, in Gurmukhi)
+    @title <hindi> | <english> [| <punjabi>]   the verse title of the next verse alone (a shabad's first line)
     [<id> <type> <number>]         a verse (the number is left out when the verse has none) …
     <line>                         … and its lines, one per line
     [take <work> <id>]             a verse of another work, unchanged; it joins this text's part and section

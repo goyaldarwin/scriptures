@@ -3,7 +3,7 @@
 (b) the word: the GP word (normalised) occurs nowhere else in GP nor in IITK, while the witness form does.
 """
 import json, sys, re, collections
-sys.path.insert(0, sys.argv[1]); import align, metre
+sys.path.insert(0, sys.argv[1]); import placement_transcript_match as align, metre
 B = {k['kanda']: k for k in json.load(open(sys.argv[2]))}
 both = json.load(open(sys.argv[3]))
 I = json.load(open(sys.argv[4]))

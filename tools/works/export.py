@@ -42,12 +42,14 @@ def manifest(wid):
     need(m.get('id') == wid, f'{wid}/work.json: id {m.get("id")!r} must equal the folder name')
     for f in m.get('include', []):
         extra = json.load(open(os.path.join(HERE, wid, f), encoding='utf-8'))
+        m['partitions'] = m['partitions'] + extra.pop('partitions', [])   # a work's other partitions (reading plans, groupings) follow the book's own
         need(not set(extra) & set(m), f'{wid}/{f}: its keys {sorted(set(extra) & set(m))} are in work.json too')
         m.update(extra)
-    return m
+    return settings.work(m)[0]   # with what its shelf and the common layer set (tools/settings/)
 
 # ---- text.txt ----
 from textfile import HEAD, TAKE   # the format of text.txt
+sys.path.insert(0, os.path.join(HERE, '..', 'settings')); import settings
 
 def takes(wid):
     """The works whose verses this work's text takes."""
@@ -66,8 +68,8 @@ def order(wids):
 
 def read_text(wid, M, lib):
     """text.txt → (items, topics, taken {item id: source work})"""
-    keys = [p.get('key') for p in M['parts']['list']]
-    part, sec, lang, topic = 0, None, M['lang'], None
+    keys = [p.get('key') for p in M['partitions'][0]['list']]
+    part, sec, lang, topic, title = 0, None, M['lang'], None, None
     items, topics, taken = [], [], {}
     def add_topic(iid):
         nonlocal topic
@@ -77,16 +79,19 @@ def read_text(wid, M, lib):
         if not line or line.startswith('#'): continue
         if line.startswith('@'):
             cmd, _, arg = line[1:].partition(' '); arg = arg.strip()
-            if cmd == 'part': need(arg in keys, f'{where}: unknown part {arg!r} (work.json → parts.list[].key)'); part = keys.index(arg)
+            if cmd == 'part': need(arg in keys, f'{where}: unknown part {arg!r} (work.json → partitions[0].list[].key)'); part = keys.index(arg)
             elif cmd == 'section': sec = arg
             elif cmd == 'lang': lang = arg
-            elif cmd == 'topic':
-                f = [x.strip() for x in arg.split('|')]; need(len(f) in (2, 3), f'{where}: @topic hi | en [| pa]')
-                topic = {'hi': f[0], 'en': f[1], **({'pa': f[2]} if len(f) == 3 else {})}
+            elif cmd in ('topic', 'title'):   # a topic starts at the next verse; a verse title names the next verse alone
+                f = [x.strip() for x in arg.split('|')]; need(len(f) in (2, 3) and all(f), f'{where}: @{cmd} hi | en [| pa]')
+                name = {'hi': f[0], 'en': f[1], **({'pa': f[2]} if len(f) == 3 else {})}
+                if cmd == 'topic': topic = name
+                else: title = name
             else: need(False, f'{where}: unknown line {line!r}')
             continue
         m = TAKE.fullmatch(line)
         if m:
+            need(title is None, f'{where}: a @title before a take; a taken verse brings its own')
             S = lib.work(m.group('w')); sid = [x['id'] for x in S['items']]
             need(m.group('a') in sid and (not m.group('b') or m.group('b') in sid), f'{where}: {m.group("w")} has no verse {m.group("a")} / {m.group("b")}')
             a = sid.index(m.group('a')); b = sid.index(m.group('b')) if m.group('b') else a
@@ -102,8 +107,9 @@ def read_text(wid, M, lib):
                 names = lib.headings(m.group('w'), M.get('topics'))
                 inside = [t for t in S['topics'] if sid.index(t['id']) in range(a, b + 1)]
                 if not inside or inside[0]['id'] != run[0]['id']:   # the run starts inside a topic: it opens with that topic's name
-                    cover = [t for t in S['topics'] if sid.index(t['id']) <= a]
-                    if cover and not (topics and topics[-1]['id'] == run[0]['id']): inside.insert(0, dict(cover[-1], id=run[0]['id']))
+                    cover = [t for t in S['topics'] if sid.index(t['id']) <= a]   # a topic runs until the next topic or titled verse
+                    if cover and not any(x.get('vt') for x in S['items'][sid.index(cover[-1]['id']):a + 1]) \
+                            and not (topics and topics[-1]['id'] == run[0]['id']): inside.insert(0, dict(cover[-1], id=run[0]['id']))
                 if own_first: inside = [t for t in inside if t['id'] != run[0]['id']]   # this text's own topic names the run's start
                 for t in inside:
                     nm = names.get(t['id'], t) if names is not None else t
@@ -115,6 +121,7 @@ def read_text(wid, M, lib):
             need(sec, f'{where}: a verse before the first @section')
             it = {'id': m.group('id'), 'p': part, 's': sec, 'y': m.group('y'), 'n': m.group('n') or '', 'v': []}
             if lang != M['lang']: it['l'] = lang
+            if title: it['vt'] = title; title = None
             items.append(it); add_topic(it['id']); continue
         need(items and items[-1]['id'] not in taken, f'{where}: a line outside a verse: {line[:40]!r}')
         items[-1]['v'].append(line)
@@ -144,7 +151,7 @@ class Lib:
 def export(wid, lib):
     M = manifest(wid); WP = M['path']
     need(M.get('load') in (None, 'parts'), f'{wid}/work.json: load must be "parts" (meanings and own senses one file per part) or absent')
-    BYPART = M.get('load') == 'parts'; NP = len(M['parts']['list'])
+    BYPART = M.get('load') == 'parts'; NP = len(M['partitions'][0]['list'])
     need(not isinstance(M.get('sections'), dict) or all(isinstance(v, dict) and isinstance(v.get('hi'), str) and isinstance(v.get('en'), str) and isinstance(v.get('pa', ''), str) for v in M['sections'].values()),
          f'{wid}/work.json: sections maps a section id to its label {{hi, en, pa?}}')
     items, topics, taken = read_text(wid, M, lib)
@@ -154,7 +161,13 @@ def export(wid, lib):
     if 'sections' in M:
         bad = sorted(set(M['sections']) - {x['s'] for x in items}); need(not bad, f'{wid}/work.json: sections names sections the text does not have: {bad[:5]}')
     work = {k: v for k, v in M.items() if k not in BYID and k not in BUILD_ONLY}
-    work['parts'] = {**M['parts'], 'list': [{k: v for k, v in p.items() if k != 'key'} for p in M['parts']['list']]}
+    need(M['partitions'][0].get('kind') == 'book' and all(p.get('kind') in ('plan', 'grouping') for p in M['partitions'][1:]), f'{wid}/work.json: partitions are the book\'s own first, then plans and groupings')
+    work['partitions'] = [{**M['partitions'][0], 'list': [{k: v for k, v in p.items() if k != 'key'} for p in M['partitions'][0]['list']]}] + M['partitions'][1:]
+    tlf = os.path.join(HERE, wid, 'title-lines.json')   # a verse's title lines (the lines that name its raag, writer or form), where the work's source marks them
+    if os.path.exists(tlf):
+        TL = json.load(open(tlf, encoding='utf-8')); need(set(TL) <= {it['id'] for it in items}, f'{wid}/title-lines.json names a verse the work does not have')
+        for it in items:
+            if it['id'] in TL: need(all(0 <= k < len(it['v']) for k in TL[it['id']]), f"{wid}/title-lines.json: {it['id']} has no such line"); it['tl'] = TL[it['id']]
     work['items'] = items; work['topics'] = topics
     old = os.path.join(lib.out, WP, 'work.json')   # keep the sources list that build.py registered
     if os.path.exists(old) and 'sources' in (o := json.load(open(old, encoding='utf-8'))): work['sources'] = o['sources']   # a work not on the shelf has none
@@ -203,7 +216,7 @@ def export(wid, lib):
                     t, pcs = versenum.text_and_pieces(v, BYID[i], lg, by_n=D['numbers'] == 'cite')
                 else:
                     t, pcs = (v, None) if isinstance(v, str) else (versenum.joined(v), [x.strip() for x in v])
-                m[i] = [t] + ([D['notes'][i]] if i in D.get('notes', {}) else [])
+                m[i] = [t] + ([D['footnotes'][i]] if i in D.get('footnotes', {}) else [])
                 if pcs: p[i] = pcs
             title = D.get('title') or (OUR_TITLE.get(lg) if src == 'scriptures' and not CM else None)
             if not title:   # a source with no entries of its own: the same source of the work its verses come from

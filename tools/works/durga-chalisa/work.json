@@ -1,7 +1,6 @@
 {
  "id": "durga-chalisa",
  "path": "hinduism/chalisa/durga/durga-chalisa",
- "lang": "awa",
  "title": {
   "hi": "श्री दुर्गा चालीसा",
   "en": "Shri Durga Chalisa"
@@ -10,19 +9,25 @@
   "hi": "दुर्गा माता",
   "en": "Durga Mata"
  },
- "parts": {
-  "name": {
-   "hi": "चालीसा",
-   "en": "Chalisa"
-  },
-  "list": [
-   {
-    "key": "chalisa",
-    "hi": "श्री दुर्गा चालीसा",
-    "en": "Shri Durga Chalisa"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "चालीसा",
+    "en": "Chalisa"
+   },
+   "list": [
+    {
+     "key": "chalisa",
+     "hi": "श्री दुर्गा चालीसा",
+     "en": "Shri Durga Chalisa"
+    }
+   ]
+  }
+ ],
  "sections": {
   "chalisa-cau": {
    "hi": "चालीसा",

@@ -1,7 +1,6 @@
 {
  "id": "annapurna-chalisa",
  "path": "hinduism/chalisa/annapurna/annapurna-chalisa",
- "lang": "awa",
  "title": {
   "hi": "श्री अन्नपूर्णा चालीसा",
   "en": "Shri Annapurna Chalisa"
@@ -10,19 +9,25 @@
   "hi": "अन्नपूर्णा माता",
   "en": "Annapurna Mata"
  },
- "parts": {
-  "name": {
-   "hi": "चालीसा",
-   "en": "Chalisa"
-  },
-  "list": [
-   {
-    "key": "chalisa",
-    "hi": "श्री अन्नपूर्णा चालीसा",
-    "en": "Shri Annapurna Chalisa"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "चालीसा",
+    "en": "Chalisa"
+   },
+   "list": [
+    {
+     "key": "chalisa",
+     "hi": "श्री अन्नपूर्णा चालीसा",
+     "en": "Shri Annapurna Chalisa"
+    }
+   ]
+  }
+ ],
  "sections": {
   "chalisa-do": {
    "hi": "आरम्भ",

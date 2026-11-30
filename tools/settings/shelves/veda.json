@@ -1,0 +1,13 @@
+{
+ "name": "Veda",
+ "settings": {
+  "lang": "sa"
+ },
+ "replaceable": [],
+ "shelves": {
+  "hinduism/veda": {
+   "settings": {},
+   "rules": {}
+  }
+ }
+}

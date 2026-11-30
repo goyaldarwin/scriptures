@@ -27,4 +27,4 @@ Our own, one per verse (`meanings/hi/scriptures.json`, `meanings/en/scriptures.j
 VedicQB (YouTube `zAGrcGMkh90`, `audio/vedicqb/`) sings this text.
 - Not sung, so untimed: `chalisa.cau46`.
 - Sung with a few words that no written witness has, so the text keeps its own there: `chalisa.cau18`.
-- Every verse it sings is timed: the starts MMS could not place were read by hand on 5-s windows (`audio/vedicqb/fixes.md`). Cau 46 (the verse with the poet's name) is not sung.
+- Every verse it sings is timed: the starts MMS could not place were read by hand on 5-s windows (`audio/vedicqb/repair.md`). Cau 46 (the verse with the poet's name) is not sung.

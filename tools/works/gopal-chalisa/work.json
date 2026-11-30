@@ -1,7 +1,6 @@
 {
  "id": "gopal-chalisa",
  "path": "hinduism/chalisa/krishna/gopal-chalisa",
- "lang": "awa",
  "title": {
   "hi": "श्री गोपाल चालीसा",
   "en": "Shri Gopal Chalisa"
@@ -10,19 +9,25 @@
   "hi": "श्री कृष्ण",
   "en": "Shri Krishna"
  },
- "parts": {
-  "name": {
-   "hi": "चालीसा",
-   "en": "Chalisa"
-  },
-  "list": [
-   {
-    "key": "chalisa",
-    "hi": "श्री गोपाल चालीसा",
-    "en": "Shri Gopal Chalisa"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "चालीसा",
+    "en": "Chalisa"
+   },
+   "list": [
+    {
+     "key": "chalisa",
+     "hi": "श्री गोपाल चालीसा",
+     "en": "Shri Gopal Chalisa"
+    }
+   ]
+  }
+ ],
  "sections": {
   "chalisa-do": {
    "hi": "आरम्भ",

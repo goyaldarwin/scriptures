@@ -64,7 +64,7 @@ function defaults(){ const p = newProfile('Me'); return {v: 2, settings: {ui: 'e
 let S;
 try { S = JSON.parse(localStorage.getItem(LS)); } catch (e) { canStore = false; }
 if (!S || !S.profiles) S = defaults();
-// timing review (☰ › More settings › Audio timing): on/off, and the starts set by ear, by "<work>:<audio source>" → {item id: [track, seconds]};
+// timing review (☰ › More settings › Audio timing): on/off, and the starts confirmed, by "<work>:<audio source>" → {item id: [track, seconds]};
 // "from": marks loaded from a helper's file and not yet checked by you, "<work>:<source>" → {item id: helper's name} (they are
 // heard and shown like yours, but go to the library only after you tap ✓ under the verse); "flags": timing flags a reader set
 // while listening, by "<work>:<audio source>". Filled in for every state: this phone's, a file's (older ones have none) and the cloud's.
@@ -430,7 +430,7 @@ function scrollToLine(i, k){ const p = lineEl(i, k); if (!p) return; window.scro
 // the page (Ang) a verse begins on, from the work's page index (views → "at": each page's first verse), for a verse whose
 // section is not its page: the Japji's and the Sukhmani's verses inside the Granth keep their own sections (a19.salok)
 function atPage(i){
-  const v = (W.views || []).find(x => Array.isArray(x.at)); if (!v) return 0;
+  const v = W.partitions.find(x => Array.isArray(x.at)); if (!v) return 0;
   let lo = 0, hi = v.at.length - 1, r = 0; while (lo <= hi){ const m = (lo + hi) >> 1; if ((ID[v.at[m]] ?? Infinity) <= i){ r = m + 1; lo = m + 1; } else hi = m - 1; }
   return r;
 }
@@ -447,17 +447,20 @@ function buildWork(){
   IT = W.items; ID = {}; IT.forEach((x, i) => ID[x.id] = i);
   PAGES = []; itemPage = new Int32Array(IT.length); let cur = null;
   IT.forEach((it, i) => { if (!cur || cur.k !== it.p || cur.s !== it.s){ cur = {k: it.p, s: it.s, from: i, to: i}; PAGES.push(cur); } cur.to = i; itemPage[i] = PAGES.length - 1; });
-  PARTS = W.parts.list.map((p, k) => { let a = -1, b = -1; IT.forEach((x, i) => { if (x.p === k){ if (a < 0) a = i; b = i; } }); return Object.assign({k, a, b}, p); });
-  TOPICS = (W.topics || []).map(t => Object.assign({}, t, {i: ID[t.id]})).filter(t => t.i != null).sort((x, y) => x.i - y.i);
+  PARTS = BOOK().list.map((p, k) => { let a = -1, b = -1; IT.forEach((x, i) => { if (x.p === k){ if (a < 0) a = i; b = i; } }); return Object.assign({k, a, b}, p); });
+  // the blue titles in reading order: the work's topics, and each verse's own title (a shabad's first line); where a topic
+  // begins at a titled verse, the topic's name is the blue title
+  TOPICS = (W.topics || []).map(t => Object.assign({}, t, {i: ID[t.id]})).filter(t => t.i != null); const topicIds = new Set(TOPICS.map(t => t.id));
+  TOPICS = TOPICS.concat(IT.map((x, i) => x.vt && !topicIds.has(x.id) && Object.assign({id: x.id, i}, x.vt)).filter(Boolean)).sort((x, y) => x.i - y.i);
   TOPICS.forEach((t, n) => { const nx = TOPICS[n + 1]; const pe = PARTS[IT[t.i].p].b; t.end = nx && nx.i - 1 <= pe ? nx.i - 1 : pe; });
   topicAt = new Map(TOPICS.map(t => [t.i, t]));
-  PLANS = (W.plans || []).map(p => Object.assign({}, p, {ends: p.end.map(id => ID[id])}));
+  PLANS = W.partitions.filter(p => p.kind === 'plan').map(p => Object.assign({}, p, {ends: p.end.map(id => ID[id])}));
   PLAN = {}; PLANS.forEach(p => PLAN[p.id] = p);
   pauseAfter = {}; PLANS.forEach(p => p.ends.forEach((e, n) => (pauseAfter[e] = pauseAfter[e] || []).push([p.id, n + 1])));
   // a work's other classifications beside its parts (work.json → views; docs/LIBRARY.md §2): named groups of verses, each read
   // on its own (the Granth's writers: the reader "writer.bhagat-kabir" shows only Bhagat Kabir Ji's verses, in the Granth's
   // order), and numbered pages that open where they begin (its Angs, read in their part)
-  VIEWS = W.views || []; VIEW = {}; GROUP = {}; PGL = null;
+  VIEWS = W.partitions.filter(p => p.kind === 'grouping'); VIEW = {}; GROUP = {}; PGL = null;
   VIEWS.forEach(v => { VIEW[v.id] = v; (v.groups || []).forEach(g => g.list.forEach(m => {
     const key = v.id + '.' + m.id, list = m.items.map(id => ID[id]).filter(i => i != null), pgs = [...new Set(list.map(i => itemPage[i]))];
     GROUP[key] = {key, m, list, set: new Set(list), ix: new Map(list.map((i, n) => [i, n])), pgs, pos: new Map(pgs.map((p, n) => [p, n]))}; })); });
@@ -484,7 +487,8 @@ function gFirst(g, a, b){ let lo = 0, hi = g.list.length; while (lo < hi){ const
 function topicOf(i){ let lo = 0, hi = TOPICS.length - 1, r = null; while (lo <= hi){ const m = (lo + hi) >> 1; if (TOPICS[m].i <= i){ r = TOPICS[m]; lo = m + 1; } else hi = m - 1; } return r && IT[r.i].p === IT[i].p ? r : null; }
 function dayRange(plan, n){ const P = PLAN[plan]; return [n === 1 ? 0 : P.ends[n - 2] + 1, P.ends[n - 1]]; }
 function dayOf(plan, i){ const P = PLAN[plan]; for (let n = 1; n <= P.n; n++){ if (i <= P.ends[n - 1]) return n; } return P.n; }
-const KNAME = k => TP(W.parts.list[k]);
+const BOOK = () => W.partitions[0];   // the book's own partition (kind "book"); the reading plans and groupings follow it
+const KNAME = k => TP(BOOK().list[k]);
 const TNAME = t => t.pa && PAH() ? t.pa : T(t.hi, t.en || t.hi);
 // a plan's day by the plan's own word for it (work.json → plans[].unit: the Mānas's विश्राम / Vishram, a Saptāha's दिन / Day):
 // "Vishram 3", "तीसरा विश्राम", "Day 3", "तीसरा दिन"; o is the plan (the one open in the reader when not given)
@@ -514,7 +518,7 @@ function secLabel(p){ if (SECN(p.s)) return SECN(p.s); if (isNum(p.s)) return SE
   return k === p.from ? vLabel(a) : vLabel(a) + ' – ' + vLabel(IT[k]); }
 // names joined with " · ", a name said once where a part and its one section share it (the Gītā Dhyānam, the Argalā Stotram)
 const joinPlace = xs => xs.filter((x, k) => x && x !== xs[k - 1]).join(' · ');
-// a verse's place (bookmarks, notes, search results, the verse menu, the to-check list): its part, a named section, and the
+// a verse's place (bookmarks, notes, search results, the verse menu, the to-hear list): its part, a named section, and the
 // player's label, the citation (“Bal Kand · Verse 106.3”, “Dhoop Aarti · Namaskarashtak · Stanza 1”), as Resume says it, so a
 // verse is called by one number everywhere; a section named as its verse (the Japji's Pauri 12) is said once
 function itemLabel(i){ return joinPlace([KNAME(IT[i].p), SECN(PAGES[itemPage[i]].s), playLabel(i)]); }
@@ -544,7 +548,7 @@ async function persOf(work){ try { const all = await persTx('readonly', st => st
 async function persJoin(){ if (!W) return; const w = W, list = await persOf(w.id); if (W !== w) return;
   w.sources = w.sources || {}; PERS.src = {};
   list.forEach(x => { const s = x.source, kind = s.cm ? 'cm' : s.lang; PERS.src[s.id] = x;
-    const meta = {id: s.id, lang: s.lang, title: s.title, personal: true, notes: !!(x.notes && Object.keys(x.notes).length) || Object.values(x.m || {}).some(v => Array.isArray(v) && v[1] && v[1].length)};
+    const meta = {id: s.id, lang: s.lang, title: s.title, personal: true, footnotes: !!(x.footnotes && Object.keys(x.footnotes).length) || Object.values(x.m || {}).some(v => Array.isArray(v) && v[1] && v[1].length)};
     const l = (w.sources[kind] = (w.sources[kind] || []).filter(o => o.id !== s.id)); l.unshift(meta); }); }
 function persValid(X){ return X && X.kind === 'scriptures-source' && typeof X.work === 'string' && X.source && /^[a-z]{2,3}-[a-z0-9-]+$/.test(X.source.id || '') && X.source.lang && X.source.title && X.m && typeof X.m === 'object'; }
 async function persAdd(X){
@@ -559,7 +563,7 @@ async function persRemove(id){ if (!W) return; try { await persTx('readwrite', s
   await loadSources('meanings'); IDX = null; syncLayers(); toast(T('इस डिवाइससे हटाया', 'Removed from this device')); }
 
 /* ---------------- sources: meanings, commentaries and audio ---------------- */
-function srcList(kind){ return ((W.sources || {})[kind] || []).filter(s => !s.draft || S.timing.on); }   // a draft recording is heard only while reviewing timings
+function srcList(kind){ return ((W.sources || {})[kind] || []).filter(s => s.status !== 'draft' || S.timing.on); }   // a draft recording is heard only while reviewing timings
 // a commentary ("cm") is off until the reader picks one (☰ › More settings › Sources › Commentary); the other kinds start on their first source
 function srcChoice(kind){ const list = srcList(kind); const sel = ((S.src[W.id] || {})[kind]); if (sel === 'off' || (kind === 'cm' && !sel)) return null; return (list.find(s => s.id === sel) || list[0] || null); }
 // only: 'au' the recording alone (all the work's page needs), 'meanings' the meaning sources alone; nothing: both. The
@@ -625,7 +629,7 @@ function mean(kind, i){
 const layerOn = l => !!S.settings.layers[l];
 // footnotes: on unless turned off (☰ › More settings › Footnotes, shown for a work that has any)
 const fnOn = () => S.settings.fn !== false;
-const hasNotes = () => !!W && Object.values(W.sources || {}).some(l => l.some(s => s.notes));
+const hasNotes = () => !!W && Object.values(W.sources || {}).some(l => l.some(s => s.footnotes));
 // a meaning given line by line ("p"; work.json → sources → lines): only then has "Meaning per line" anything to do
 const hasLines = () => !!W && Object.entries(W.sources || {}).some(([k, l]) => k !== 'cm' && l.some(s => s.lines));   // a commentary line by line is always shown so
 // the chosen commentary's text for a verse: [text, footnotes?], or null
@@ -664,10 +668,10 @@ function verseHTML(i){
     // A verse flagged for its timing has the blue dot on ▶ (the owner: the flag and the dot, nothing in ⋮)
     const top = y === 0 ? (hasAu(i) ? '<button class="vb vplay" data-a="play" aria-label="play"><svg><use href="#i-play"/></svg>' + (SRC.au && flagsNow()[id] ? REVB : '') + '</button>' : '') + '<button class="vb vmore" data-a="menu" aria-label="more"><svg><use href="#i-more"/></svg></button>' : '';
     // the bottom-left corner in timing mode (the owner: Undo and Correct never make sense together, so they share it):
-    // ✓ Correct on a verse still to check (a helper's mark, one the library lists, one flagged), ↶ Undo on a start you set
+    // ✓ Confirm on a verse still to hear (a helper's mark, one the library lists, one flagged), ↶ Undo on a start you set
     const by = S.timing.on && SRC.au ? fromOf(id) : undefined, mine = S.timing.on && SRC.au && (myStarts()[id] || lineUndoable(id));
-    const okB = '<span class="vundo"><button class="vb" data-a="tok" aria-label="' + T('सही है', 'Correct') + '" title="' + T('सही है', 'Correct') + '"><svg><use href="#i-ok"/></svg></button></span>';
-    const undo = !last || !S.timing.on || !SRC.au ? '' : by ? okB : mine ? '<span class="vundo"><button class="vb" data-a="tundo" aria-label="' + T('पहले जैसा', 'Undo') + '" title="' + T('पहले जैसा', 'Undo') + '"><svg><use href="#i-undo"/></svg></button></span>' : toCheck(i) && SRC.au.at[id] ? okB : '';
+    const okB = '<span class="vundo"><button class="vb" data-a="tok" aria-label="' + T('पुष्टि', 'Confirm') + '" title="' + T('पुष्टि', 'Confirm') + '"><svg><use href="#i-ok"/></svg></button></span>';
+    const undo = !last || !S.timing.on || !SRC.au ? '' : by ? okB : mine ? '<span class="vundo"><button class="vb" data-a="tundo" aria-label="' + T('पहले जैसा', 'Undo') + '" title="' + T('पहले जैसा', 'Undo') + '"><svg><use href="#i-undo"/></svg></button></span>' : toHear(i) && SRC.au.at[id] ? okB : '';
     // ⚑ (bottom left) for the reader who turned on "Review timing" (☰ › More settings › Audio timing), outside timing
     // mode (where ↶ has that corner): shown while playing on the verse being recited and the verses just before and after it
     // (the light may already have moved on), and always once marked (filled blue, the blue dot on ▶ too)
@@ -676,7 +680,7 @@ function verseHTML(i){
     const lt = LT[y] || ['', ''];
     const pc = [vv.v.length === 1 ? 'one' : '', LT[y] ? 'lt' : ''].filter(Boolean).join(' ');
     return '<p' + (pc ? ' class="' + pc + '"' : '') + '>' + top + lt[0] + w + lt[1] + tail + '</p>'; });
-  let h = '<div class="verse' + (toCheck(i) ? ' tocheck' : '') + '" id="v' + i + '" data-i="' + i + '">';
+  let h = '<div class="verse' + (toHear(i) ? ' tocheck' : '') + '" id="v' + i + '" data-i="' + i + '">';
   const trl = l => '<div>' + l.split(/(?<=,)\s+/).map(x => '<span class="half">' + esc(x).replace(/\s*॥\s*([^॥]*?)\s*॥((?:[^॥\s]+॥)*)/g, ' <span class="dd">॥$1॥$2</span>') + '</span>').join(' ') + '</div>';
   const num = x => esc(x).replace(/\s*(॥[^॥]*॥)\s*$/, '<span style="white-space:nowrap"> $1</span>');
   // one meaning layer: Hindi and Punjabi keep the verse number on its line; English only when line by line
@@ -749,7 +753,7 @@ const canPrev = () => { const p = prevPg(R.pf); return p >= 0 && PAGES[p].to >= 
 function endHTML(){
   if (canNext()) return '';
   let h = '<div class="endb">';
-  if (R.b === IT.length - 1 && !RG()) h += '<div class="colo">' + esc(TT(W.colophon) || '') + '</div>';
+  if (R.b === IT.length - 1 && !RG()) h += '<div class="colo">' + esc(TT(W.closing) || '') + '</div>';
   // the button to what comes next (the next part, or the next vishram of a plan), and under it how long that plays: the same in every work
   const next = (a, b, name) => { const d = durLabel(spanSecs(a, b)); h += '<button class="btn" data-next="' + a + '">' + esc(name) + ' ›</button>' + (d ? '<div class="ndur">▶ ' + d + '</div>' : ''); };
   if (RG()) h += '<div class="colo">' + esc(RNAME()) + '</div>';   // a writer's verses end here: no next part
@@ -1064,11 +1068,9 @@ function readerTap(ev){
     else if (act === 'tn'){ const x = SRC.au.at[IT[i].id], k = +a.dataset.k; if (setTime(i, k, Math.max(0, x[k] + a.dataset.d * step())) === false) return; if (k === 1){ flagDone(IT[i].id); save(); } rerenderItem(i); if (!livePlay()) snippet(i, k); }
     else if (act === 'tflag') toggleFlag(i);
     else if (act === 'tok'){
-      // ✓ Correct: a helper's time becomes yours; a start the library lists to check (or a flagged one) is kept as it is,
-      // as a start set by ear, so it leaves the to-check list and goes with your next send
-      const id = IT[i].id, x = SRC.au.at[id];
-      if (!fromOf(id) && !ownAt(id) && x && setTime(i, 1, x[1]) === false) return;
-      unfrom(id); flagDone(id); save(); rerenderItem(i); syncCheck(); toast(T('जाँच लिया — अब यह आपका है', 'Checked — it is now yours'));
+      // ✓ Confirm: a helper's time becomes yours; a start the library lists to check (or a flagged one) is kept as it is,
+      // as a start confirmed, so it leaves the to-hear list and goes with your next send
+      if (confirmVerse(i) !== false) toast(T('पुष्टि हुई — अब यह आपका है', 'Confirmed — it is now yours'));
     }
     else if (act === 'tundo'){ if (!undoLine(i)) clearStart(i); toast(T('पहले जैसा', 'Restored')); }
     else if (act === 'lstart' || act === 'lend'){
@@ -1128,24 +1130,24 @@ function tkey(){ return W.id + ':' + SRC.au.meta.id; }
 // timing review: under every verse, the verse's own buttons. You mark the verse you are looking at, never a guess:
 // "Starts now" when you hear its first word, "Ends now" when it is over (a refrain or music follows), ▶ to hear it.
 function markBar(i){
-  const x = SRC.au.at[IT[i].id], mine = myStarts()[IT[i].id], own = ownAt(IT[i].id), est = toCheck(i), by = fromOf(IT[i].id);
+  const x = SRC.au.at[IT[i].id], mine = myStarts()[IT[i].id], own = ownAt(IT[i].id), est = toHear(i), by = fromOf(IT[i].id);
   const when = x ? T('शुरू ', 'Start ') + fmtT(x[1]) + (x[2] != null ? T(' · अंत ', ' · end ') + fmtT(x[2]) : '') : T('ऑडियोमें समय नहीं', 'No time in the recording');
   // − / + sit on either side of "Starts now" / "Ends now", in the same line: for a start you set, and for an end that is set
   const grp = (k, act, label, on) => '<span class="tgrp">' + (on ? '<button class="tn" data-a="tn" data-k="' + k + '" data-d="-1" aria-label="−">−</button>' : '') + '<button data-a="' + act + '">' + label + '</button>' + (on ? '<button class="tn" data-a="tn" data-k="' + k + '" data-d="1" aria-label="+">+</button>' : '') + '</span>';
-  // a time set by ear — on this phone ("yours") or by the owner and already in the library ("sent") — has − / + for fine-tuning
+  // a time confirmed — on this phone ("yours") or by the owner and already in the library ("sent") — has − / + for fine-tuning
   // under the times: "Until next" when an end is set; ↶ Undo is the verse's bottom-left corner; the step is in the player bar; the ⋮ menu holds nothing about timing
   const chips = own && x && x[2] != null ? '<button class="tchip" data-a="tnone">' + T('अगले पद तक', 'Until next') + '</button>' : '';
   return '<div class="tmark">' + grp(1, 'tstart', '⏱ ' + T('अभी शुरू', 'Starts now'), !!(own && x)) + grp(2, 'tend', '⏹ ' + T('अभी समाप्त', 'Ends now'), !!(own && x && x[2] != null)) + 
-    '<span class="tinfo">' + when + (by ? ' · <b class="test">' + T('', 'from ') + esc(by) + T(' का — जाँचें', ' — to check') + '</b>' : mine ? ' · <b>' + T('आपका', 'yours') + '</b>' : own ? ' · <b>' + T('भेजा हुआ', 'sent') + '</b>' : est && SRC.au.checkSet.has(IT[i].id) ? ' · <b class="test">' + T('अनुमान', 'estimated') + '</b>' : est ? ' · <b class="test">' + T('आपके समयके अनुसार खिसकाया', 'moved to fit your times') + '</b>' : '') + '</span>' + (chips ? '<span class="tchips">' + chips + '</span>' : '') + '</div>';
+    '<span class="tinfo">' + when + (by ? ' · <b class="test">' + T('', 'from ') + esc(by) + T(' का — सुनें', ' — to hear') + '</b>' : mine ? ' · <b>' + T('आपका', 'yours') + '</b>' : own ? ' · <b>' + T('भेजा हुआ', 'sent') + '</b>' : est && SRC.au.toHearSet.has(IT[i].id) ? ' · <b class="test">' + T('अनुमान', 'estimated') + '</b>' : est ? ' · <b class="test">' + T('आपके समयके अनुसार खिसकाया', 'moved to fit your times') + '</b>' : '') + '</span>' + (chips ? '<span class="tchips">' + chips + '</span>' : '') + '</div>';
 }
 // how far each − / + moves a time: the saffron ±… s chip in the player bar, beside ✕, shown while timing is on
 const STEPS = [0.1, 0.25, 0.5, 1];
 function syncStep(){ const b = $('#pStep'); b.hidden = !S.timing.on; b.textContent = '±' + step() + ' s'; syncCheck(); }
-// Next ▸ (saffron, beside the step while Audio timing is on): the next verse still to check after the one playing (or in view),
+// Next ▸ (saffron, beside the step while Audio timing is on): the next verse still to hear after the one playing (or in view),
 // round to the first; one tap goes there and plays it. It shows how many are left and hides when none is.
-function toCheckIds(){ const A = SRC.au; if (!S.timing.on || !A || !A.checkSet) return []; return IT.map((x, i) => i).filter(toCheck); }
-function syncCheck(){ const b = $('#pCheck'), n = toCheckIds().length; b.hidden = !n; b.textContent = T('अगला ▸ ', 'Next ▸ ') + DEV(n); }
-$('#pCheck').onclick = () => {
+function toCheckIds(){ const A = SRC.au; if (!S.timing.on || !A || !A.toHearSet) return []; return IT.map((x, i) => i).filter(toHear); }
+function syncCheck(){ const b = $('#pToHear'), n = toCheckIds().length; b.hidden = !n; b.textContent = T('अगला ▸ ', 'Next ▸ ') + DEV(n); }
+$('#pToHear').onclick = () => {
   const ids = toCheckIds(); if (!ids.length){ syncCheck(); return; }
   const cur = PL.on && PL.cur >= 0 ? PL.cur : topVisibleItem(), i = ids.find(k => k > cur) ?? ids[0];
   jumpTo(i); const el = document.getElementById('v' + i); if (el){ el.classList.remove('flash'); void el.offsetWidth; el.classList.add('flash'); }
@@ -1153,13 +1155,17 @@ $('#pCheck').onclick = () => {
 };
 $('#pStep').onclick = () => { S.timing.step = STEPS[(STEPS.indexOf(step()) + 1) % STEPS.length]; save(); syncStep(); toast('− / + = ' + step() + ' s'); };
 function step(){ return S.timing.step || 0.5; }
-// a start that is only a guess — listed to be checked by the library, or placed again by text length to fit the set times — and not set by ear on this phone
+// a start that is only a guess — listed to be checked by the library, or placed again by text length to fit the set times — and not confirmed on this phone
 // a verse to check: listed by the library, or placed again around set times (moved) — except for a source whose list is a
-// fixed sample ("checkOnly": the owner scores the timings on it, and setting a verse's neighbours must not add to it) — or flagged
-function toCheck(i){ const id = IT[i].id, A = SRC.au; return !!(S.timing.on && A && A.checkSet && (((A.checkSet.has(id) || (A.moved && !A.checkOnly && A.moved.has(id))) && !myStarts()[id]) || FLAGGED.has(id))); }
+// fixed sample ("to_hear_only": the owner scores the timings on it, and setting a verse's neighbours must not add to it) — or flagged
+// a verse's time confirmed as it stands: a helper's time becomes the owner's, a stage's start is kept as a start confirmed
+function confirmVerse(i){ const id = IT[i].id, x = SRC.au.at[id];
+  if (!fromOf(id) && !ownAt(id) && x && setTime(i, 1, x[1]) === false) return false;
+  unfrom(id); flagDone(id); save(); if (document.getElementById('v' + i)) rerenderItem(i); syncCheck(); }
+function toHear(i){ const id = IT[i].id, A = SRC.au; return !!(S.timing.on && A && A.toHearSet && (((A.toHearSet.has(id) || (A.ordered && !A.to_hear_only && A.ordered.has(id))) && !myStarts()[id]) || FLAGGED.has(id))); }
 // a timing flag (the owner: a listener hears where the recording and the verse part), set with the verse's ⚑ ("Review audio
 // timing"; nothing in ⋮); once set, the blue dot (REVB) on the verse's ▶ shows it (timing belongs to playing): only a
-// verse flagged joins the to-check list (also one whose start was set), and leaves it once its start is set (or ✓ Correct).
+// verse flagged joins the to-hear list (also one whose start was set), and leaves it once its start is set (or ✓ Confirm).
 // {flagged id: when}
 let FLAGGED = new Set();
 const REVB = '<span class="revd"></span>';
@@ -1169,23 +1175,23 @@ function toggleFlag(i){
   const k = tkey(), F = S.timing.flags[k] = S.timing.flags[k] || {}, id = IT[i].id, had = !!F[id];
   if (had) delete F[id]; else F[id] = Date.now();
   if (!Object.keys(F).length) delete S.timing.flags[k]; save(); syncFlags(); rerenderItem(i); if (S.timing.on) syncCheck();
-  toast(had ? T('ऑडियोका समय जाँचना — हटाया', 'Review audio timing — removed') : T('यह पद ऑडियोका समय जाँचनेकी सूचीमें', 'This verse is on the audio timing check list'));
+  toast(had ? T('ऑडियोका समय जाँचना — हटाया', 'Review audio timing — removed') : T('यह पद सुननेकी सूचीमें है', 'This verse is on the to-hear list'));
 }
 // the verses next to the one being recited carry ⚑ too
 function markNear(){ $$('#rBody .verse.near').forEach(v => v.classList.remove('near')); if (!PL.on || PL.cur < 0) return; [PL.cur - 1, PL.cur + 1].forEach(j => { const el = document.getElementById('v' + j); if (el) el.classList.add('near'); }); }
 function flagDone(id){ const k = tkey(), F = S.timing.flags[k]; if (!F || !F[id]) return; delete F[id]; if (!Object.keys(F).length) delete S.timing.flags[k]; syncFlags(); }   // its start was set (or checked)
 function myStarts(){ return (SRC.au && S.timing.fix[tkey()]) || {}; }
-// a verse set by ear: on this phone (myStarts), or by the owner and published (the audio JSON's "own" list) — kept exactly as given
-function ownAt(id){ const A = SRC.au; return myStarts()[id] || (A && A.ownSet && A.ownSet.has(id) ? A.at0[id] : undefined); }
+// a verse confirmed: on this phone (myStarts), or by the owner and published (the audio JSON's "confirmed" list) — kept exactly as given
+function ownAt(id){ const A = SRC.au; return myStarts()[id] || (A && A.confirmedSet && A.confirmedSet.has(id) ? A.at0[id] : undefined); }
 function fromOf(id){ return SRC.au ? (S.timing.from[tkey()] || {})[id] : undefined; }
 function unfrom(id){ const f = S.timing.from[tkey()]; if (f){ delete f[id]; if (!Object.keys(f).length) delete S.timing.from[tkey()]; } }
-/* line starts and ends by ear (the owner: inside a long verse the page turned to a line before or after it was sung, and
+/* confirmed line starts and ends (the owner: inside a long verse the page turned to a line before or after it was sung, and
    nothing could correct it). Only in a verse of more than 5 lines, in timing mode: ⏱ at a line's left, "this line starts
    now"; ⏹ at its right, "it ends now" (music or a refrain follows), which also starts the next line when you have not set
    its start, as a verse's Ends now does. No times are shown: a button you set has a saffron circle behind its sign, blue once sent. Each mark
    is a singing of that line ([track, start, line, end]); a tap within 4 s of your mark of the same line is that singing
    again (the new tap wins), a later one another singing (a rahao sung again). ↶ takes back the last line mark of the verse.
-   They go with Publish changes ("lines" in the Timing: issue; tools/audio/apply_owner_timing.py → owner_lines.json) and
+   They go with Publish changes ("lines" in the Timing: issue; tools/audio/apply_confirmed_times.py → confirmed-alignment-lines.json) and
    win over MMS's (tools/audio/METHOD.md step 6). */
 const LINE_MIN = 6;   // more than 5 lines (the owner)
 function myLines(){ return (SRC.au && S.timing.lines[tkey()]) || {}; }
@@ -1245,23 +1251,23 @@ function undoLine(i){
 function pendingLines(){ if (!SRC.au) return {}; const out = {}, sent = S.timing.lsent[tkey()] || {}, L = myLines(); for (const id in L){ if (ID[id] == null) continue; const cur = JSON.stringify(L[id]); if (cur !== (sent[id] != null ? sent[id] : JSON.stringify(pubLines(id)))) out[id] = L[id]; } return out; }
 function buildAudio(){
   AUT = []; syncFlags(); const A = SRC.au; if (!A) return;
-  if (!A.at0){   // the published times; A.at = those plus the starts set by ear on this phone, after the order rule below
-    A.at0 = A.at; A.checkSet = new Set(A.check || []); A.guessSet = new Set(A.guess || []); A.ownSet = new Set(A.own || []); A.raw = A.raw || {};
+  if (!A.at0){   // the published times; A.at = those plus the starts confirmed on this phone, after the order rule below
+    A.at0 = A.at; A.toHearSet = new Set(A.to_hear || []); A.filledSet = new Set(A.filled || []); A.confirmedSet = new Set(A.confirmed || []); A.before_ordering = A.before_ordering || {};
   }
   A.at = Object.assign({}, A.at0, myStarts());
   A.tracks.forEach(t => { t.fi = ID[t.first]; t.li = ID[t.last]; }); AUT = A.tracks.map(() => []);
   // the rule starts from the start each verse had before any re-placing ("raw", kept by make_timings.py for the verses it
   // moved), so the app and the library, given the same set times, arrive at exactly the same figures
-  for (const id in A.at){ const i = ID[id]; if (i == null) continue; const [t, s, e] = A.at[id]; AUT[t].push([i, A.raw[id] != null && !myStarts()[id] ? A.raw[id] : s, e == null ? null : e]); }
-  // a recording covers every verse timed on it, also one set by ear after its last matched verse (else, at the recording's
+  for (const id in A.at){ const i = ID[id]; if (i == null) continue; const [t, s, e] = A.at[id]; AUT[t].push([i, A.before_ordering[id] != null && !myStarts()[id] ? A.before_ordering[id] : s, e == null ? null : e]); }
+  // a recording covers every verse timed on it, also one confirmed after its last matched verse (else, at the recording's
   // end, "go on with the next verse" would find that verse and play it again: a loop)
   A.tracks.forEach((t, k) => AUT[k].forEach(([i]) => { if (i < t.fi) t.fi = i; if (i > t.li) t.li = i; }));
-  // keep the times in the order of the text around the times set by ear (the same rule as tools/audio/order.py, used by
-  // make_timings.py): a verse set by ear (on this phone, or by the owner and published) is kept as given; a verse not set
-  // by ear cannot start before the one before it has started, or before its set end, or at or after the next set start —
+  // keep the times in the order of the text around the times confirmed (the same rule as tools/audio/ordering_forward_only.py, used by
+  // make_timings.py): a verse confirmed (on this phone, or by the owner and published) is kept as given; a verse not
+  // confirmed cannot start before the one before it has started, or before its set end, or at or after the next set start —
   // such a verse is placed again, by its length, between the nearest good times on either side (at the next good start
   // when there is no room). A set end later than the next set start is cut back to it.
-  A.moved = new Set();
+  A.ordered = new Set();
   AUT.forEach((a, ti) => {
     a.sort((x, y) => x[0] - y[0]);
     const own = k => !!ownAt(IT[a[k][0]].id), len = k => Math.max(8, IT[a[k][0]].v.join('').length);
@@ -1279,12 +1285,12 @@ function buildAudio(){
       let L = p >= 0 ? Math.max(a[p][1] + 0.5, a[p][2] != null ? a[p][2] : 0) : 0; const U = n < a.length ? a[n][1] : L + 4 * (e - k + 2);
       if (U < L) L = U;
       let tot = 0; for (let j = k; j <= e; j++) tot += len(j); let acc = 0;
-      for (let j = k; j <= e; j++){ a[j] = [a[j][0], Math.round((L + (U - L) * acc / (tot + (n < a.length ? 0 : len(e)))) * 10) / 10, a[j][2]]; acc += len(j); A.moved.add(IT[a[j][0]].id); }
+      for (let j = k; j <= e; j++){ a[j] = [a[j][0], Math.round((L + (U - L) * acc / (tot + (n < a.length ? 0 : len(e)))) * 10) / 10, a[j][2]]; acc += len(j); A.ordered.add(IT[a[j][0]].id); }
       k = e;
     }
-    // starts only guessed by text length (never heard) next to a time set by ear are guessed again between that time and
+    // starts only guessed by text length (never heard) next to a time confirmed are guessed again between that time and
     // the next good one (or the recording's end), so they move with it; a heard start is never re-guessed
-    const gs = k => A.guessSet.has(IT[a[k][0]].id) && !own(k);
+    const gs = k => A.filledSet.has(IT[a[k][0]].id) && !own(k);
     for (let k = 0; k < a.length; k++){
       if (!gs(k)) continue;
       let e = k; while (e + 1 < a.length && gs(e + 1)) e++;
@@ -1293,7 +1299,7 @@ function buildAudio(){
         const pre = p >= 0 && a[p][2] == null ? len(p) : 0, L0 = p >= 0 ? (a[p][2] != null ? a[p][2] : a[p][1]) : a[k][1];
         const U = n < a.length ? a[n][1] : A.tracks[ti].end != null ? A.tracks[ti].end : A.tracks[ti].dur * 0.98;
         let tot = pre; for (let j = k; j <= e; j++) tot += len(j); let acc = pre;
-        if (U - L0 > 0.3 * (e - k + 1 + (pre ? 1 : 0))) for (let j = k; j <= e; j++){ const st = Math.round((L0 + (U - L0) * acc / tot) * 10) / 10; acc += len(j); if (st !== a[j][1]){ a[j] = [a[j][0], st, a[j][2]]; A.moved.add(IT[a[j][0]].id); } }
+        if (U - L0 > 0.3 * (e - k + 1 + (pre ? 1 : 0))) for (let j = k; j <= e; j++){ const st = Math.round((L0 + (U - L0) * acc / tot) * 10) / 10; acc += len(j); if (st !== a[j][1]){ a[j] = [a[j][0], st, a[j][2]]; A.ordered.add(IT[a[j][0]].id); } }
       }
       k = e;
     }
@@ -1303,7 +1309,7 @@ function buildAudio(){
   // a verse timed line by line ("lines") that is sung on further tracks too (a chhant's stanzas, one video each): each such
   // track lights it from its first singing there, so the recording is played as the verse's
   // A.lm: the published lines with the lines set on this phone in place of the owner's published ones for that verse, and
-  // MMS's singings of a line he set on that track left out (as make_timings.py does with owner_lines.json)
+  // MMS's singings of a line he set on that track left out (as make_timings.py does with confirmed-alignment-lines.json)
   A.lineSet = {}; A.fwd = {}; A.lm = Object.assign({}, A.lines || {});
   const ML = myLines();
   for (const id in ML){ const mine = ML[id], keys = new Set(mine.map(o => o[0] + ':' + o[2]));
@@ -1507,15 +1513,11 @@ function tick(anchor){
     else if (nx == null) toastLight(msg); else toastAct(msg, T('▶ आगे सुनें', '▶ Play on'), () => { if (!$('#reader').classList.contains('on')) openReader(R.org, nx); playFrom(nx); });
     return;
   }
-  // where playing stops (one verse, or the last verse of a reading) a verse's end stops it (above); while playing on, an end
-  // hands the light to the next verse (below)
+  // the lighting rule (lighting-algo-start-to-start, docs/GLOSSARY.md): a verse is lit from its own start until the next verse's
+  // start, in every work; a verse's end only stops the playing (above: one verse, or the last verse of a reading)
   let show = i; const a = AUT[PL.t], at = id => a.findIndex(x => x[0] === id);
   // the light behaves the same with Audio timing on or off (the owner: a different light confuses); while timing, the page
   // stays still so the verse before can be marked (setCur)
-  // a verse whose set end has passed hands the light to the next verse at once, in both modes — even when
-  // that verse starts a little later; the same in ☰ › More settings › Audio timing on or off
-  const m = at(show), e2 = endOf(show);
-  if (e2 != null && time >= e2 && m >= 0 && m + 1 < a.length) show = a[m + 1][0];
   // a group's reading (a writer's verses, the bookmarked verses): when the recording reaches a verse not in it, go on to the
   // group's next verse, in whatever recording holds it, or stop where the group ends
   const g = GROUP[PL.org];
@@ -1610,10 +1612,10 @@ function lineStarts(i, t){
   const A = SRC.au, key = IT[i].id + ':' + t; A.fwd = A.fwd || {};
   if (A.fwd[key]) return A.fwd[key];
   const L = (A.lm[IT[i].id] || []).filter(o => o[0] === t), n = IT[i].v.length, len = k => Math.max(4, IT[i].v[k].length), st = new Array(n).fill(null);
-  // the owner's lines set by ear (marked 1) win: a line he set takes his singing; another line takes MMS's, but never one
+  // the owner's lines confirmed (marked 1) win: a line he set takes his singing; another line takes MMS's, but never one
   // after a later line he set (a late singing MMS took for it would drag the lines after it)
   // mms: timed line by line by MMS (kirtan: a line may be sung many times); a source timed verse by verse ("once") sings each
-  // line once in order, so its verse's start and end close the lines as for lines set only by ear
+  // line once in order, so its verse's start and end close the lines as for lines only confirmed
   const own = L.filter(o => o[4] === 1), mms = !A.once && L.some(o => o[4] !== 1), v = A.at[IT[i].id];
   let last = -Infinity;
   for (let k = 0; k < n; k++){
@@ -1660,14 +1662,21 @@ $('#pPlay').onclick = () => { if (playing()) ytPost('pauseVideo'); else ytPost('
 $('#pClose').onclick = () => { if (GP.role === 'follow') gpLeave(); else stopAudio(); };
 // ⏮ ⏭: one verse back or on. After a single verse was played (▶ beside it), that verse alone is played and stops, as each
 // further press plays one more; past the end of a section being played, the same. Within it, playing goes on.
-function stepVerse(d){ PL.snip = null; const a = AUT[PL.t]; const k = a.findIndex(x => x[0] === PL.cur); const n = k + d; if (k >= 0 && n >= 0 && n < a.length){
+function stepVerse(d){ PL.snip = null;
+  // in a group's reading (a writer's verses, the bookmarked verses) ⏮ ⏭ go to the group's verse before or after, in whatever recording holds it
+  const g = GROUP[PL.org]; if (g && PL.cur >= 0){ let to = null;
+    const one = PL.one;   // after a single verse, the next or previous verse of the group plays alone too
+    if (d > 0) to = nextAu(PL.cur + 1, one || PL.end == null ? IT.length - 1 : PL.end, PL.org); else for (let i = PL.cur - 1; i >= 0; i--) if (g.set.has(i) && hasAu(i)){ to = i; break; }
+    if (to != null){ const whole = PL.whole, msg = PL.endMsg; PL.stepAt = performance.now(); playFrom(to, one ? to : PL.end); PL.whole = whole; PL.endMsg = msg; }
+    return; }
+  const a = AUT[PL.t]; const k = a.findIndex(x => x[0] === PL.cur); const n = k + d; if (k >= 0 && n >= 0 && n < a.length){
     const to = a[n][0]; if (PL.one || (PL.end != null && to > PL.end)){ playFrom(to, to); return; }
     PL.stepAt = performance.now(); seekGuard(a[n][1]); ytPost('seekTo', [a[n][1], true]); ytInfo.t = a[n][1]; ytInfo.at = performance.now(); PL.cur = -1; tick(); } }
 // ⏮ ⏭ pressed quickly: each press scrolled smoothly from where the last one's scroll had got to, and verses drawn above
 // meanwhile (renderAround) moved the page under a scroll still going, so it stopped somewhere else and nothing put it right
 // until the next verse. For 2 s after a press the page jumps (no smooth scroll), and each tick puts the lit verse back in view
 const stepping = () => PL.stepAt != null && performance.now() - PL.stepAt < 2000;
-/* timing review: set a verse's start by ear. The player reports its time a few times a second, so the moment of the tap is
+/* timing review: confirm a verse's start. The player reports its time a few times a second, so the moment of the tap is
    worked out from the last report; 0.3 s is taken off for the time it takes to hear the word and tap. */
 function nowAt(){ const t = playTime(), since = PL.seekT != null ? PL.seekAt : ytInfo.at; return Math.max(0, t + (playing() && since ? RATE() * (performance.now() - since) / 1000 : 0) - 0.3 * RATE()); }   // right after a seek, the player may still report its old time: the asked-for time is used (playTime)
 // k = 1: the verse's start; k = 2: its end (null = it runs until the next verse starts). Returns false when refused (with the reason shown).
@@ -1676,7 +1685,7 @@ function setTime(i, k, sec){
   if (PL.on && SRC.au.at[id] && cur[0] !== PL.t && sec != null){ toast(T('यह पद दूसरी रिकॉर्डिंगमें है — उसी रिकॉर्डिंगको चलाकर लगाएँ', 'This verse is in another recording — play that recording to mark it')); return false; }
   if (k === 2 && sec == null && cur[2] == null) return false;   // "Until next" on a verse that has no end: nothing to remove
   const v = [cur[0], cur[1], cur[2] == null ? null : cur[2]]; v[k] = sec == null ? null : Math.round(sec * 10) / 10;
-  // the verses set by ear nearest to this one, before and after, in the order of the text (estimates in between are placed
+  // the verses confirmed nearest to this one, before and after, in the order of the text (estimates in between are placed
   // again by the order rule, so they never block a move)
   const a = AUT[v[0]] || [], j = a.findIndex(x => x[0] === i);
   const rows = a.slice().sort((x, y) => x[0] - y[0]), jj = rows.findIndex(x => x[0] === i);
@@ -1688,7 +1697,7 @@ function setTime(i, k, sec){
   if (k === 1 && sec != null){
     const A = SRC.au, mine = myStarts();
     for (const r of rows){
-      const rid = IT[r[0]].id; if (rid === id || !mine[rid] || (A.ownSet && A.ownSet.has(rid)) || mine[rid][0] !== v[0]) continue;
+      const rid = IT[r[0]].id; if (rid === id || !mine[rid] || (A.confirmedSet && A.confirmedSet.has(rid)) || mine[rid][0] !== v[0]) continue;
       if ((r[0] > i && mine[rid][1] <= v[1] + 0.1) || (r[0] < i && mine[rid][1] >= v[1] - 0.1)){ delete fx[rid]; unfrom(rid); dropped.push(r[0]); }
     }
   }
@@ -1700,12 +1709,12 @@ function setTime(i, k, sec){
   if (k === 2 && v[2] != null && v[2] <= v[1]){
     // "Ends now" on a verse whose start is only an estimate that lies after now: the estimate was late. The light came to
     // this verse when the verse before it ended, so that end is its start; otherwise ask for the start.
-    const pe = j > 0 ? endOf(a[j - 1][0]) : null, mine = !!ownAt(id);   // a start set by ear (here or sent) is never moved by this rule
+    const pe = j > 0 ? endOf(a[j - 1][0]) : null, mine = !!ownAt(id);   // a start confirmed (here or sent) is never moved by this rule
     if (!mine && pe != null && pe < v[2]) v[1] = pe;
     else { toast(mine ? T('अंत शुरुआतके बाद होना चाहिये', 'The end must come after the start') : T('पहले “अभी शुरू” से इसकी शुरुआत लगाएँ', 'Mark its start first (Starts now)')); return false; }
   }
   if (k === 1 && v[2] != null && v[2] <= v[1]) v[2] = null;
-  // Order is kept between the verses set by ear: a start cannot go before the previous set start, or at or past the
+  // Order is kept between the verses confirmed: a start cannot go before the previous set start, or at or past the
   // next set start — say which verse is in the way, so it can be moved first
   if (k === 1 && p && v[1] <= p[1] + 0.1){ toast(T('पिछला पद इसके बाद शुरू होता है (', 'The verse before starts later than that (') + fmtT(p[1]) + T(') — पहले उसकी शुरुआत आगे-पीछे करें', ') — move its start first')); return false; }
   if (k === 1 && n && v[1] >= n[1] - 0.1){ toast(T('अगला पद इससे पहले शुरू होता है (', 'The next verse starts before that (') + fmtT(n[1]) + T(') — पहले उसकी शुरुआत आगे करें', ') — move its start first')); return false; }
@@ -1721,7 +1730,7 @@ function setTime(i, k, sec){
   }
   if (k === 1 && p && p[2] != null && v[1] < p[2] - 0.001) link.push([pid, [p[0], p[1], v[1]]]);
   // "Ends now" also starts the next verse: an end on this verse gives the verse after it, when its start
-  // is not set by ear, that end as its start — it is yours from then on, and while the two are equal the start follows the
+  // is not confirmed, that end as its start — it is yours from then on, and while the two are equal the start follows the
   // end (− / + on the end move both), so no second tap is needed at the very moment the next verse begins.
   const nx = jj >= 0 ? rows[jj + 1] : null, nxid = nx ? IT[nx[0]].id : null;
   if (k === 2 && v[2] != null && nx){
@@ -1738,9 +1747,9 @@ function setTime(i, k, sec){
   toast((k === 1 ? T('शुरुआत: ', 'Starts at ') : T('अंत: ', 'Ends at ')) + (sec == null ? '—' : fmtT(sec)) + (dropped.length ? T(' · हटाई गई: ', ' · removed your earlier start for ') + dropped.map(playLabel).join(', ') : ''));
 }
 // after a time was written or removed: every verse on screen whose time, label or buttons changed is drawn again
-function refreshMarks(was, i){ Object.keys(was).forEach(q => { q = +q; if (q === i || was[q] !== JSON.stringify(SRC.au.at[IT[q].id]) + toCheck(q) + !!myStarts()[IT[q].id]) rerenderItem(q); }); syncCheck(); }
+function refreshMarks(was, i){ Object.keys(was).forEach(q => { q = +q; if (q === i || was[q] !== JSON.stringify(SRC.au.at[IT[q].id]) + toHear(q) + !!myStarts()[IT[q].id]) rerenderItem(q); }); syncCheck(); }
 // (a verse index the work doesn't have is skipped: the reader may still hold a longer work's verses)
-function marksNow(){ const was = {}; $$('#rBody .verse').forEach(el => { const q = +el.dataset.i; if (!IT[q]) return; was[q] = JSON.stringify(SRC.au.at[IT[q].id]) + toCheck(q) + !!myStarts()[IT[q].id]; }); return was; }
+function marksNow(){ const was = {}; $$('#rBody .verse').forEach(el => { const q = +el.dataset.i; if (!IT[q]) return; was[q] = JSON.stringify(SRC.au.at[IT[q].id]) + toHear(q) + !!myStarts()[IT[q].id]; }); return was; }
 function clearStart(i){ const fx = S.timing.fix[tkey()] || {}, was = marksNow(); delete fx[IT[i].id]; unfrom(IT[i].id); if (!Object.keys(fx).length) delete S.timing.fix[tkey()]; save(); buildAudio(); refreshMarks(was, i); if (PL.on){ PL.cur = -1; tick(i); } }
 function fmtT(sec){ const m = Math.floor(sec / 60), s = sec - m * 60; return m + ':' + (s < 10 ? '0' : '') + s.toFixed(1); }
 // Audio timing turned on or off: the recording playing goes on playing (the owner: it stopped, and had to be started again).
@@ -2053,7 +2062,7 @@ function pageTitle(pg){ const V = W.vidhi || {}, t = pg === 'visarjan' ? V.visar
 // cited by sections counts its sections (the Manas's dohas, the Valmiki Ramayan's sargas); otherwise its verses by type
 // (47 shlokas; 2 dohas; 40 chaupais), the plural made the language's way (दोहा → दोहे); closing words, peace mantras,
 // headings and refrains are not counted, and a dhyana shloka is a shloka
-const NOCOUNT = new Set(['iti', 'shanti', 'heading', 'mool', 'tek', 'gadya']);
+const NOCOUNT = new Set(['iti', 'shanti', 'title', 'mool', 'tek', 'gadya']);
 function verseCount(a, b, k){
   const word = (nm, n) => S.settings.ui === 'hi' ? DEV(n) + ' ' + (n > 1 ? nm[0].replace(/ा$/, 'े') : nm[0]) : n + ' ' + (n === 1 ? nm[1].toLowerCase() : nm[1].toLowerCase().replace(/([^s])$/, '$1s'));
   const sec = W.cite && W.cite.sec;
@@ -2075,7 +2084,7 @@ function renderHome(){
   $('#contCard').innerHTML = A ? '<button class="btn ghost cont" id="cGo"><span>' + T('आगे पढ़ें', 'Resume') + ' ›</span><small>' + esc(shortAt(A.i)) + '</small></button>' : '';
   if ($('#cGo')) $('#cGo').onclick = () => { AN.going = true; openReader(A.org, A.i, true); };
   const org = homeOrg();
-  $('#orgSeg').innerHTML = '<button data-org="k">' + esc(TT(W.parts.name)) + '</button>' + PLANS.map(p => '<button data-org="' + p.id + '">' + esc(TT(p.name)) + '</button>').join('') + VIEWS.map(v => '<button data-org="' + v.id + '">' + esc(TT(v.name)) + '</button>').join('');
+  $('#orgSeg').innerHTML = '<button data-org="k">' + esc(TT(BOOK().name)) + '</button>' + PLANS.map(p => '<button data-org="' + p.id + '">' + esc(TT(p.name)) + '</button>').join('') + VIEWS.map(v => '<button data-org="' + v.id + '">' + esc(TT(v.name)) + '</button>').join('');
   $$('#orgSeg button').forEach(b => { b.classList.toggle('on', b.dataset.org === org); b.onclick = () => { WS().org = b.dataset.org; save(); renderHome(); }; });
   // ▶ with its time under it, on every row that has a recording (parts, sections, reading days alike)
   // a group's row (a writer, a bani) plays and times only its own verses
@@ -2090,7 +2099,7 @@ function renderHome(){
   else if (VIEW[org] && VIEW[org].groups) VIEW[org].groups.forEach(gr => {   // the writers, under their headings (Gurus, Bhagats …)
     h += '<li class="lhead">' + esc(TT(gr)) + '</li>';
     gr.list.forEach((m, n) => { const G = GROUP[org + '.' + m.id]; if (!G.list.length) return; const parts = new Set(G.list.map(i => IT[i].p)).size;
-      const ds = [m.mahala ? T('महला ' + DEV(m.mahala), 'Mahala ' + m.mahala) : '', DEV(G.list.length) + T(' पद', G.list.length === 1 ? ' verse' : ' verses'), DEV(parts) + ' ' + T(TT(W.parts.name), parts === 1 ? TT(W.parts.name).toLowerCase() : TT(W.parts.name).toLowerCase() + 's')].filter(Boolean).join(' · ');
+      const ds = [m.mahala ? T('महला ' + DEV(m.mahala), 'Mahala ' + m.mahala) : '', DEV(G.list.length) + T(' पद', G.list.length === 1 ? ' verse' : ' verses'), DEV(parts) + ' ' + T(TT(BOOK().name), parts === 1 ? TT(BOOK().name).toLowerCase() : TT(BOOK().name).toLowerCase() + 's')].filter(Boolean).join(' · ');
       h += '<li class="rowp">' + play(G.key, Math.min(...G.list), Math.max(...G.list)) + '<button class="it" data-group="' + G.key + '"><span class="no">' + DEV(n + 1) + '</span><span class="grow"><span class="ti">' + esc(GNAME(G.key)) + '</span><br><span class="ds">' + esc(ds) + '</span></span><span class="chev">›</span></button></li>'; }); });
   else if (VIEW[org] && VIEW[org].at){   // numbered pages (the Angs) by the hundred; a hundred opens to its numbers, a number opens its page
     const at = VIEW[org].at.map(id => ID[id]), nm = TT(VIEW[org].name), open = (S.settings.atOpen || {})[W.id];
@@ -2336,7 +2345,7 @@ function nameHits(q, latin){
   const has = ws => qs.every((x, n) => ws.includes(x) || (n === qs.length - 1 && x.length >= 3 && ws.some(w => w.startsWith(x))));
   const named = o => [o.en, o.hi, o.pa].filter(Boolean).some(s => has(/[a-zA-Z]/.test(s) ? fL(s) : fD(s)));
   const out = [];
-  if (PARTS.length > 1) PARTS.forEach(p => { if (named(W.parts.list[p.k])) out.push({key: 'part.' + p.k, kind: TT(W.parts.name), name: KNAME(p.k)}); });
+  if (PARTS.length > 1) PARTS.forEach(p => { if (named(BOOK().list[p.k])) out.push({key: 'part.' + p.k, kind: TT(BOOK().name), name: KNAME(p.k)}); });
   VIEWS.forEach(v => (v.groups || []).forEach(g => g.list.forEach(m => { if (named(m)) out.push({key: v.id + '.' + m.id, kind: TT(v.name), name: GNAME(v.id + '.' + m.id)}); })));
   return out.slice(0, 6);
 }
@@ -2422,7 +2431,7 @@ const shelfHidden = id => (S.settings.hideShelves || []).includes(id);
 function renderSettings(){   // the "More settings" page: the rare things only — transliteration, sources, audio timing, privacy
   if (!W || FROMV === 'library') return renderLibSettings();
   const cur = S.src[W ? W.id : ''] || {};
-  const pick = (kind, label, off) => { const list = W ? srcList(kind) : []; if (!list.length) return ''; const sel = cur[kind] || (kind === 'cm' ? 'off' : list[0].id); return '<div class="field"><label>' + label + '</label><select data-src="' + kind + '">' + list.map(s => '<option value="' + s.id + '"' + (sel === s.id ? ' selected' : '') + '>' + esc(TT(s.title)) + (s.draft ? T(' (जाँच बाकी)', ' (to be checked)') : '') + '</option>').join('') + (off ? '<option value="off"' + (sel === 'off' ? ' selected' : '') + '>' + T('बंद', 'Off') + '</option>' : '') + '</select></div>'; };
+  const pick = (kind, label, off) => { const list = W ? srcList(kind) : []; if (!list.length) return ''; const sel = cur[kind] || (kind === 'cm' ? 'off' : list[0].id); return '<div class="field"><label>' + label + '</label><select data-src="' + kind + '">' + list.map(s => '<option value="' + s.id + '"' + (sel === s.id ? ' selected' : '') + '>' + esc(TT(s.title)) + (s.draft ? T(' (सुनना बाकी)', ' (to be heard)') : '') + '</option>').join('') + (off ? '<option value="off"' + (sel === 'off' ? ' selected' : '') + '>' + T('बंद', 'Off') + '</option>' : '') + '</select></div>'; };
   let h = '<h2>' + T('पढ़ना', 'Reading') + '</h2>' + sw('str', LB.tr(), LB.trSub(), S.settings.tr) + (hasLines() ? sw('slines', LB.lines(), LB.linesSub(), S.settings.lines) : '') + (hasNotes() ? sw('sfn', LB.fn(), LB.fnSub(), fnOn()) : '') +
     (W ? '<h2>' + LB.src() + '</h2><p class="srcof">' + esc(TT(W.title)) + '</p>' + MK().map(k => pick(k, LBM(k))).join('') + pairPick() + pick('cm', LB.cm(), true) + pick('au', LB.au(), true) +
       Object.values(W.sources || {}).flat().filter(o => o.personal).map(o => '<div class="acts"><button class="btn ghost" data-prm="' + esc(o.id) + '">' + T('इस डिवाइससे हटाएँ: ', 'Remove from this device: ') + esc(TT(o.title)) + '</button></div>').join('') : '') +
@@ -2472,34 +2481,34 @@ function renderLibSettings(){
   $('#sContact').onclick = contactSheet;
 }
 /* timing review: ☰ › More settings › Audio timing. While it is on, each verse shows its times and “Starts now” / “Ends now” (markBar), and the player bar the ± step;
-   recordings still being checked (drafts) can be played. Starts set by ear go to the library through a GitHub issue, which
-   the workflow .github/workflows/timing.yml applies (tools/audio/apply_owner_timing.py). */
+   recordings still being checked (drafts) can be played. Starts confirmed go to the library through a GitHub issue, which
+   the workflow .github/workflows/confirmed-times.yml applies (tools/audio/apply_confirmed_times.py). */
 function pendingStarts(){ if (!SRC.au) return {}; const fx = myStarts(), sent = S.timing.sent[tkey()] || {}, out = {}; for (const id in fx) if (ID[id] != null && !fromOf(id) && JSON.stringify(sent[id]) !== JSON.stringify(fx[id])) out[id] = fx[id]; return out; }
 function timingHTML(){
   if (!ADMIN()) return '';   // the timing tools are the admins' only
   if (!W) return '';
   let h = '<h2>' + T('ऑडियोका समय', 'Audio timing') + '</h2>' + sw('stm', T('ऑडियोका समय', 'Audio timing'), T('ऑडियो और पदका मेल ठीक करें', 'Fix audio and verse mismatches'), S.timing.on) +
-    sw('stf', T('समय जाँचें', 'Review timing'), T('झंडा दबानेसे पद जाँच-सूचीमें जुड़ता है', 'Tapping the flag adds a verse to the checklist'), !!S.timing.flagsOn) +
+    sw('stf', T('समय जाँचें', 'Review timing'), T('झंडा दबानेसे पद सुननेकी सूचीमें जुड़ता है', 'Tapping the flag adds a verse to the to-hear list'), !!S.timing.flagsOn) +
     '<div class="acts"><button class="btn ghost" id="sAdminOff">' + T('इस डिवाइसपर ये औज़ार बंद करें', 'Turn these tools off on this device') + '</button></div>';
   if (S.timing.on && SRC.au){
     const n = Object.keys(myStarts()).filter(id => ID[id] != null).length, p = Object.keys(pendingStarts()).length, pl = Object.keys(pendingLines()).length;
-    h += (SRC.au.meta.draft ? sw('stp', T('यह रिकॉर्डिंग जाँच ली — सबके लिये चालू करें', 'This recording is checked: publish it for everyone'), (Object.keys(pendingStarts()).length > SEND_MAX ? T('भेजनेके अन्तिम भागके साथ जाएगा', 'Goes with the last part of the send') : T('भेजनेके साथ जाएगा', 'Goes with the next send')), !!(S.timing.publish || {})[tkey()]) : '') +
+    h += (SRC.au.meta.status === 'draft' ? sw('stp', T('यह रिकॉर्डिंग पुष्टि हुई — सबके लिये चालू करें', 'This recording is confirmed: publish it for everyone'), (Object.keys(pendingStarts()).length > SEND_MAX ? T('भेजनेके अन्तिम भागके साथ जाएगा', 'Goes with the last part of the send') : T('भेजनेके साथ जाएगा', 'Goes with the next send')), !!(S.timing.publish || {})[tkey()]) : '') +
       checkList() + helperList() +
       '<p class="small" style="margin:14px 0 8px">' + esc(TT(SRC.au.meta.title)) + ': ' + (n ? DEV(n) + T(' पदोंका समय आपने रखा', ' verses timed by you') : T('अभी आपने कोई समय नहीं रखा', 'none timed by you yet')) + (p ? ' · ' + DEV(p) + T(' प्रकाशित करने बाकी', ' to publish') : '') + (pl ? ' · ' + T('', 'lines of ') + DEV(pl) + T(' पदोंकी पंक्तियाँ प्रकाशित करनी बाकी', ' verses to publish') : '') + '</p>' +
       '<div class="acts"><button class="btn" id="tSend"' + (p || pl || (S.timing.publish || {})[tkey()] ? '' : ' disabled') + '>' + T('बदलाव प्रकाशित करें', 'Publish changes') + (p > SEND_MAX ? '<br><small>' + T('भाग १, कुल ', 'part 1 of ') + DEV(Math.ceil(p / SEND_MAX)) + T(' — फिर दोबारा दबाएँ', ' — then tap again') + '</small>' : '') + '</button><button class="btn ghost" id="tSave"' + (n ? '' : ' disabled') + '>' + T('सेव करें', 'Save') + '</button><button class="btn ghost" id="tOpen">' + T('खोलें', 'Open') + '</button>' + (n || Object.keys(myLines()).length ? '<button class="btn ghost" id="tClear">' + T('रीसेट', 'Reset') + '</button>' : '') + '</div>' +
-      '<p class="small muted">' + T('सहायता कर रहे हैं? “सेव करें” दबाकर फ़ाइल साइटके मालिकको भेजें; वे जाँचकर लाइब्रेरीमें जोड़ेंगे। सीधे प्रकाशित केवल मालिक कर सकते हैं।', 'Helping? Tap “Save” and send the file to the site’s owner, who checks it and adds it to the library. Only the owner can publish directly.') + '</p>';
+      '<p class="small muted">' + T('सहायता कर रहे हैं? “सेव करें” दबाकर फ़ाइल साइटके मालिकको भेजें; वे पुष्टि करके लाइब्रेरीमें जोड़ेंगे। सीधे प्रकाशित केवल मालिक कर सकते हैं।', 'Helping? Tap “Save” and send the file to the site’s owner, who confirms it and adds it to the library. Only the owner can publish directly.') + '</p>';
   }
   return h;
 }
 function checkList(){
-  const ids = [...new Set([...[...((SRC.au && SRC.au.checkSet) || [])].filter(id => !myStarts()[id]), ...FLAGGED])].filter(id => ID[id] != null).sort((a, b) => ID[a] - ID[b]); if (!ids.length) return '<p class="small muted">' + T('जाँचने लायक कोई पद नहीं बचा।', 'Nothing left to check.') + '</p>';
-  return '<details class="tcheck"><summary>' + T('जाँचने हैं: ', 'To check: ') + DEV(ids.length) + T(' पद', ' verses') + '</summary><div class="tlist">' + ids.slice(0, 400).map(id => '<button data-go-i="' + ID[id] + '">' + esc(itemLabel(ID[id])) + ' <span class="muted">' + fmtT(SRC.au.at[id][1]) + '</span></button>').join('') + '</div></details>';
+  const ids = [...new Set([...[...((SRC.au && SRC.au.toHearSet) || [])].filter(id => !myStarts()[id]), ...FLAGGED])].filter(id => ID[id] != null).sort((a, b) => ID[a] - ID[b]); if (!ids.length) return '<p class="small muted">' + T('सुननेको कोई पद नहीं बचा।', 'Nothing left to hear.') + '</p>';
+  return '<details class="tcheck"><summary>' + T('सुनने हैं: ', 'To hear: ') + DEV(ids.length) + T(' पद', ' verses') + '</summary><div class="tlist">' + ids.slice(0, 400).map(id => '<button data-go-i="' + ID[id] + '">' + esc(itemLabel(ID[id])) + ' <span class="muted">' + fmtT(SRC.au.at[id][1]) + '</span></button>').join('') + '</div></details>';
 }
 // marks loaded from helpers' files that you have not checked yet
 function helperList(){
   const f = S.timing.from[tkey()] || {}, ids = Object.keys(f).filter(id => ID[id] != null).sort((a, b) => ID[a] - ID[b]); if (!ids.length) return '';
   const names = [...new Set(ids.map(id => f[id]))].map(esc).join(', ');
-  return '<details class="tcheck" open><summary>' + names + T(' के ', ': ') + DEV(ids.length) + T(' पद जाँचने बाकी — हर पदके नीचे ▶ से सुनकर “✓ सही है” दबाएँ; जाँचे हुए ही लाइब्रेरीमें जाएँगे', ' verses still to check — play each with ▶ under it and tap “✓ Correct”; only checked ones go to the library') + '</summary><div class="tlist">' + ids.slice(0, 400).map(id => '<button data-go-i="' + ID[id] + '">' + esc(itemLabel(ID[id])) + ' <span class="muted">' + fmtT(SRC.au.at[id][1]) + '</span></button>').join('') + '</div><div class="acts"><button class="btn ghost small" id="tOkAll">' + T('सब सही हैं', 'All are correct') + '</button><button class="btn ghost small" id="tDropAll">' + T('ये सब हटाएँ', 'Remove these') + '</button></div></details>';
+  return '<details class="tcheck" open><summary>' + names + T(' के ', ': ') + DEV(ids.length) + T(' पद सुनने बाकी — हर पदके नीचे ▶ से सुनकर “✓ पुष्टि” दबाएँ; पुष्टि किये हुए ही लाइब्रेरीमें जाएँगे', ' verses still to hear — play each with ▶ under it and tap “✓ Confirm”; only confirmed ones go to the library') + '</summary><div class="tlist">' + ids.slice(0, 400).map(id => '<button data-go-i="' + ID[id] + '">' + esc(itemLabel(ID[id])) + ' <span class="muted">' + fmtT(SRC.au.at[id][1]) + '</span></button>').join('') + '</div><div class="acts"><button class="btn ghost small" id="tOkAll">' + T('सबकी पुष्टि', 'Confirm all') + '</button><button class="btn ghost small" id="tDropAll">' + T('ये सब हटाएँ', 'Remove these') + '</button></div></details>';
 }
 function clearTimingAsk(){ askYes(T('“' + esc(TT(W.title)) + '” की “' + esc(TT(SRC.au.meta.title)) + '” रिकॉर्डिंगमें इस डिवाइसपर आपके सेट किये सारे समय हट जाएँगे। जो लाइब्रेरीमें भेज चुके हैं, वे वहाँ रहेंगे। दूसरे पाठ, दूसरी रिकॉर्डिंग और आपकी पढ़ाईकी प्रगति वैसी ही रहेगी।', 'All the timings you set on this device for the recording “' + esc(TT(SRC.au.meta.title)) + '” of “' + esc(TT(W.title)) + '” will be removed. Those already sent to the library stay there. Other works, other recordings and your reading progress are not touched.'), T('हाँ, हटाएँ', 'Yes, remove'), () => { delete S.timing.fix[tkey()]; delete S.timing.sent[tkey()]; delete S.timing.from[tkey()]; delete S.timing.lines[tkey()]; delete S.timing.lsent[tkey()]; delete S.timing.lundo[tkey()]; save(); buildAudio(); renderSettings(); }); }
 function bindTiming(){
@@ -2513,8 +2522,8 @@ function bindTiming(){
   if ($('#tSend')) $('#tSend').onclick = sendStarts;
   if ($('#tSave')) $('#tSave').onclick = saveTimingFile;
   if ($('#tOpen')) $('#tOpen').onclick = () => $('#fileIn').click();
-  if ($('#tOkAll')) $('#tOkAll').onclick = () => askYes(T('सहायकके सारे समय बिना सुने आपके माने जाएँगे और अगली बार लाइब्रेरीमें भेजे जाएँगे।', 'All the helper’s times will count as yours without hearing them, and go with your next send.'), T('हाँ, सब सही हैं', 'Yes, all correct'), () => { delete S.timing.from[tkey()]; save(); renderSettings(); });
-  if ($('#tDropAll')) $('#tDropAll').onclick = () => askYes(T('सहायकके जो समय आपने अभी नहीं जाँचे, वे हट जाएँगे।', 'The helper’s times you have not checked will be removed.'), T('हाँ, हटाएँ', 'Yes, remove'), () => { const f = S.timing.from[tkey()] || {}, fx = myStarts(); Object.keys(f).forEach(id => delete fx[id]); delete S.timing.from[tkey()]; if (!Object.keys(fx).length) delete S.timing.fix[tkey()]; save(); buildAudio(); renderSettings(); });
+  if ($('#tOkAll')) $('#tOkAll').onclick = () => askYes(T('सहायकके सारे समय बिना सुने आपके माने जाएँगे और अगली बार लाइब्रेरीमें भेजे जाएँगे।', 'All the helper’s times will count as yours without hearing them, and go with your next send.'), T('हाँ, सबकी पुष्टि', 'Yes, confirm all'), () => { delete S.timing.from[tkey()]; save(); renderSettings(); });
+  if ($('#tDropAll')) $('#tDropAll').onclick = () => askYes(T('सहायकके जो समय आपने अभी पुष्टि नहीं किये, वे हट जाएँगे।', 'The helper’s times you have not confirmed will be removed.'), T('हाँ, हटाएँ', 'Yes, remove'), () => { const f = S.timing.from[tkey()] || {}, fx = myStarts(); Object.keys(f).forEach(id => delete fx[id]); delete S.timing.from[tkey()]; if (!Object.keys(fx).length) delete S.timing.fix[tkey()]; save(); buildAudio(); renderSettings(); });
 }
 // a helper saves their marks to a file and sends it to the owner (on a phone, the share sheet: WhatsApp, e-mail…)
 function timingDoc(by){
@@ -2552,9 +2561,9 @@ async function importTiming(X){
   const who = esc(String(X.by || T('सहायक', 'a helper')).slice(0, 40));
   openSheet('<h2>' + T('सहायककी फ़ाइल', 'A helper’s file') + '</h2><p><b>' + who + '</b> · ' + esc(TT(SRC.au.meta.title)) + (X.made ? ' · ' + esc(String(X.made).slice(0, 10)) : '') + '</p><p class="small">' +
     DEV(ids.length) + T(' पद: ', ' verses: ') + DEV(nw.length) + T(' नये', ' new') + ' · ' + DEV(diff.length) + T(' आपके समयसे अलग', ' different from yours') + ' · ' + DEV(ids.length - nw.length - diff.length) + T(' आपके जैसे', ' the same as yours') + (bad ? ' · ' + DEV(bad) + T(' गलत, छोड़ दिये', ' not valid, skipped') : '') + '</p>' +
-    '<p class="small muted">' + T('ये पदोंके नीचे “', 'They show under each verse as “from ') + who + T(' का — जाँचें” दिखेंगे। ▶ से सुनकर “✓ सही है” दबाएँ, या ⏱ से ठीक करें। जाँचे हुए ही लाइब्रेरीमें जाएँगे।', ' — to check”. Play each with ▶ and tap “✓ Correct”, or fix it with ⏱. Only checked ones go to the library.') + '</p>' +
+    '<p class="small muted">' + T('ये पदोंके नीचे “', 'They show under each verse as “from ') + who + T(' का — सुनें” दिखेंगे। ▶ से सुनकर “✓ पुष्टि” दबाएँ, या ⏱ से ठीक करें। पुष्टि किये हुए ही लाइब्रेरीमें जाएँगे।', ' — to hear”. Play each with ▶ and tap “✓ Confirm”, or fix it with ⏱. Only confirmed ones go to the library.') + '</p>' +
     '<div class="menu">' + (nw.length + diff.length ? '<button id="tiAll">' + T('ले आएँ', 'Load them') + (diff.length ? '<br><small class="muted">' + T('जहाँ अलग हैं वहाँ आपके समयकी जगह', 'replacing yours where they differ') + '</small>' : '') + '</button>' : '') + (diff.length && nw.length ? '<button id="tiNew">' + T('केवल नये', 'Only the new ones') + '<br><small class="muted">' + T('आपके समय वैसे ही रहेंगे', 'yours stay as they are') + '</small></button>' : '') + '<button id="tiNo">' + T('रहने दें', 'Cancel') + '</button></div>');
-  const load = list => { const fx = S.timing.fix[tkey()] = S.timing.fix[tkey()] || {}, fr = S.timing.from[tkey()] = S.timing.from[tkey()] || {}; list.forEach(id => { fx[id] = got[id]; fr[id] = String(X.by || T('सहायक', 'helper')).slice(0, 40); }); save(); buildAudio(); closeSheet(); toast(DEV(list.length) + T(' पद जाँचनेके लिये आये', ' verses loaded to check')); renderSettings(); };
+  const load = list => { const fx = S.timing.fix[tkey()] = S.timing.fix[tkey()] || {}, fr = S.timing.from[tkey()] = S.timing.from[tkey()] || {}; list.forEach(id => { fx[id] = got[id]; fr[id] = String(X.by || T('सहायक', 'helper')).slice(0, 40); }); save(); buildAudio(); closeSheet(); toast(DEV(list.length) + T(' पद सुननेके लिये आये', ' verses loaded to hear')); renderSettings(); };
   if ($('#tiAll')) $('#tiAll').onclick = () => load(nw.concat(diff));
   if ($('#tiNew')) $('#tiNew').onclick = () => load(nw);
   $('#tiNo').onclick = () => closeSheet();
@@ -2571,7 +2580,7 @@ function sendStarts(){
     tr.forEach(t => { const yt = SRC.au.tracks[t].yt; (lines[yt] = lines[yt] || {})[id] = pl[id].filter(o => o[0] === t).map(o => [o[2], o[1], o[3]]); }); });
   if (lids.length) doc.lines = lines;
   const title = 'Timing: ' + W.path + ' / ' + SRC.au.meta.id;
-  const body = T('ऐपसे भेजे गये ऑडियो-समय (कानसे जाँचे हुए)। इसे वैसे ही सबमिट करें; वर्कफ़्लो इन्हें लाइब्रेरीमें जोड़ देगा।', 'Audio starts set by ear in the app. Submit as it is; a workflow adds them to the library.') + '\n\n```json\n' + JSON.stringify(doc) + '\n```\n';
+  const body = T('ऐपसे भेजे गये ऑडियो-समय (पुष्टि किये हुए)। इसे वैसे ही सबमिट करें; वर्कफ़्लो इन्हें लाइब्रेरीमें जोड़ देगा।', 'Audio times confirmed in the app. Submit as it is; a workflow adds them to the library.') + '\n\n```json\n' + JSON.stringify(doc) + '\n```\n';
   const url = 'https://github.com/goyaldarwin/scriptures/issues/new?title=' + encodeURIComponent(title) + '&body=' + encodeURIComponent(body);
   window.open(url, '_blank', 'noopener');
   const sent = S.timing.sent[tkey()] = S.timing.sent[tkey()] || {}; part.forEach(id => sent[id] = pend[id]); if (pub) delete S.timing.publish[tkey()];
@@ -2840,8 +2849,7 @@ function gpTick(){
   if (b.p && performance.now() - GP.lastAt > 16000) gpAway();   // nothing from a playing leader for 16 s (it sends every 5 s)
   const time = b.t + (b.p ? b.r * (performance.now() - b.at) / 1000 : 0);
   if (GP.hear) gpHearSync(time); else { ytInfo.t = time; ytInfo.at = performance.now(); ytInfo.st = b.p ? 1 : 2; }
-  const a = AUT[PL.t], i = curAt(time), m = a.findIndex(x => x[0] === i), e = endOf(i); let show = i;
-  if (e != null && time >= e && m >= 0 && m + 1 < a.length) show = a[m + 1][0];
+  const i = curAt(time), show = i;
   setCur(show); followLines(show, time, SRC.au.lineSet[IT[show].id] ? lineAt(show, time) : null);
   partBar(show, time, null);   // the leader's bar, over the part being heard
 }

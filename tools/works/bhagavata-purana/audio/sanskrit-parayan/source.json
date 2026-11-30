@@ -9,5 +9,6 @@
  },
  "window": 6,
  "align": "anchors",
- "check_only": "the to-check list is the verses the checks of tools/audio/METHOD.md step 4 flag (check.json, mms_merge.py), not the verses the order rule moves"
+ "to_hear_only": "the to-hear list is the verses the checking stage of tools/audio/METHOD.md flags (to-hear.json, alignment_merge.py), not the verses the order rule moves",
+ "status": "published"
 }

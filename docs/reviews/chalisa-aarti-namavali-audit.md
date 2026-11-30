@@ -1,6 +1,6 @@
 # Audit of the Chālīsā, Āratī and Nāmāvalī shelves
 
-Every work and recording that the pull request adding these shelves brought in was read again, work by work, for six kinds of error: A spelling and names, B the text against its sources, C the audio, D meanings against the verse, E word meanings (the verse's words and the underlined words of our meanings), F shelves and titles. Each work below lists what was read and found (the reviewer's checklist), then every finding: **fixed** (checked against the source before it was applied), **fixed by hand** (the reviewer's fix was not right as given; the right one was made), **covered** (fixed where the shared dictionary entry was rewritten as a general one), or **not taken** (with the reason). Every fix is in the data; the readings decided are in each work's `reconciliation.md`, the audio starts in each recording's `fixes.md`.
+Every work and recording that the pull request adding these shelves brought in was read again, work by work, for six kinds of error: A spelling and names, B the text against its sources, C the audio, D meanings against the verse, E word meanings (the verse's words and the underlined words of our meanings), F shelves and titles. Each work below lists what was read and found (the reviewer's checklist), then every finding: **fixed** (checked against the source before it was applied), **fixed by hand** (the reviewer's fix was not right as given; the right one was made), **covered** (fixed where the shared dictionary entry was rewritten as a general one), or **not taken** (with the reason). Every fix is in the data; the readings decided are in each work's `reconciliation.md`, the audio starts in each recording's `repair.md`.
 
 The owner's two reports and their classes: the Sathya Sai name is साई everywhere (text, titles, meanings, word entries, shelf, README, reconciliation); every song inside a jukebox has its own start and end, so the player starts at its first verse, stops at its end and shows its own length.
 
@@ -1618,7 +1618,7 @@ The owner's two reports and their classes: the Sathya Sai name is साई ever
 - Findings: none.
 
 ## Shri Ram Chalisa (`ram-chalisa`)
-- Witnesses read: book page images i-011, i-012, i-013, i-014 (pp. 12–15); Drik Panchang `printouts/drikpanchang/shree-rama-chalisa.html` (via drik.py); README, reconciliation.md, work.json, text.txt, work glossary, audio fixes.md (for the one sung reading).
+- Witnesses read: book page images i-011, i-012, i-013, i-014 (pp. 12–15); Drik Panchang `printouts/drikpanchang/shree-rama-chalisa.html` (via drik.py); README, reconciliation.md, work.json, text.txt, work glossary, audio repair.md (for the one sung reading).
 - Verses compared: 48 of 48 (46 chaupāīs, 2 closing dohās), each line against the book image and Drik; book order kept as recorded (Drik orders two blocks differently).
 - Meanings read: 48 hi / 48 en.
 - Words read: 478 verse-word entries, 60 underlined meaning-word entries.

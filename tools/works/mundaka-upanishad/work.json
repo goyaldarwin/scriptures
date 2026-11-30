@@ -1,7 +1,6 @@
 {
  "id": "mundaka-upanishad",
  "path": "hinduism/veda/atharvaveda/upanishad/mundaka-upanishad",
- "lang": "sa",
  "title": {
   "hi": "मुण्डकोपनिषद्",
   "en": "Mundaka Upanishad"
@@ -14,29 +13,35 @@
   "hi": "shlokam.org",
   "en": "shlokam.org"
  },
- "parts": {
-  "name": {
-   "hi": "मुण्डक",
-   "en": "Mundaka"
-  },
-  "list": [
-   {
-    "key": "1",
-    "hi": "प्रथम मुण्डक",
-    "en": "Mundaka 1"
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "मुण्डक",
+    "en": "Mundaka"
    },
-   {
-    "key": "2",
-    "hi": "द्वितीय मुण्डक",
-    "en": "Mundaka 2"
-   },
-   {
-    "key": "3",
-    "hi": "तृतीय मुण्डक",
-    "en": "Mundaka 3"
-   }
-  ]
- },
+   "list": [
+    {
+     "key": "1",
+     "hi": "प्रथम मुण्डक",
+     "en": "Mundaka 1"
+    },
+    {
+     "key": "2",
+     "hi": "द्वितीय मुण्डक",
+     "en": "Mundaka 2"
+    },
+    {
+     "key": "3",
+     "hi": "तृतीय मुण्डक",
+     "en": "Mundaka 3"
+    }
+   ]
+  }
+ ],
  "cite": {
   "by": [
    "part",

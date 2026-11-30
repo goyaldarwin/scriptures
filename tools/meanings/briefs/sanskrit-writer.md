@@ -47,7 +47,7 @@ You are writing the Hindi and English meanings ("bhāvārtha") for a batch of ve
 
 ## Output (in the batch folder; NN = your batch number)
 - `batch-NN.hi.json` and `batch-NN.en.json`: `{"<id>": ["<piece for line 1>", …], …}` — exactly the ids of `batch-NN.ids`, in that order, each once; **one piece per verse line**, each reading on its own under its line. Where one sentence cannot be cut (the verb only in the later line), keep it in the later line's piece and give the earlier line `""`, but cut whenever the lines carry their own sense; Hindi and English cut at the same lines. UTF-8, `ensure_ascii=False`.
-- `batch-NN.notes.json` (may be `{}`): `{"<id>": {"hi": ["…"], "en": ["…"]}}`.
+- `batch-NN.footnotes.json` (may be `{}`): `{"<id>": {"hi": ["…"], "en": ["…"]}}`.
 - `batch-NN.doubts.jsonl` (may be empty): `{"id", "issue", "our reading", "alternatives"}` — only genuine doubts of reading (the session settles them).
 - `batch-NN.words.jsonl` (may be empty): `{"id", "word", "current", "suggested": {"hi", "en"}, "reason"}` — a word meaning in our dictionary that is wrong or lacks the sense this line needs.
 - Final reply (short, plain): verses written, how many drafts you changed in substance (not style), overlap result, number of footnotes, doubts and word issues.

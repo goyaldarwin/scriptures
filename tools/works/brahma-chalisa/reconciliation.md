@@ -29,4 +29,4 @@ Our own, one per verse (`meanings/hi/scriptures.json`, `meanings/en/scriptures.j
 ## The recording
 Saroj Amarnath Yadav (YouTube `7lfOLotn17A`, `audio/saroj-amarnath-yadav/`) sings this text.
 - Sung with words that another written witness prints, against the base kept here: `chalisa.cau25`.
-- Every verse it sings is timed: the starts MMS could not place were read by hand on 5-s windows (`audio/saroj-amarnath-yadav/fixes.md`).
+- Every verse it sings is timed: the starts MMS could not place were read by hand on 5-s windows (`audio/saroj-amarnath-yadav/repair.md`).

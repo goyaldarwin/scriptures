@@ -49,13 +49,13 @@ def source(entries):
         m[vid] = pieces if len(pieces) > 1 else pieces[0]
         ns = [n for _, t in lines if t for n in notes_of(json.loads(t[1] or '{}').get('reference'))]
         if ns: notes[vid] = ns
-    return {'about': ABOUT, 'title': TITLE, 'order': 1, 'copied': True, 'm': m, 'notes': notes}
+    return {'about': ABOUT, 'title': TITLE, 'order': 1, 'copied': True, 'm': m, 'footnotes': notes}
 
 
 def write(work, obj):
     d = os.path.join(WORKS, work, 'commentary', 'pa'); os.makedirs(d, exist_ok=True)
     jsonio.dump_meanings(os.path.join(d, 'faridkot.json'), obj)
-    print(f'{work}: {len(obj["m"])} verses, {len(obj["notes"])} with footnotes')
+    print(f'{work}: {len(obj["m"])} verses, {len(obj["footnotes"])} with footnotes')
 
 
 def main(argv):

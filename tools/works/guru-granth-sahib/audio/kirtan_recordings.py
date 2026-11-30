@@ -5,7 +5,7 @@ adds these (others) to Shabad Guru's in its recordings.json. The channels, each 
   - Har Ki Oat, Gurmat Sangeet Darbar: one item per video. Each video downloaded in the channel's table
     (sikhism/gurbani/guru-granth-sahib/printouts/<source>/videos.csv in scriptures-data, "status" downloaded) sings the item
     its title matches ("verse_id") and only that item: a shabad, or a single salok or pauri sung as a shabad (a pauri of the
-    Sukhmani, a salok of a vaar), so "from" and "to" are that item. A video that sings more is found by mms_merge.py
+    Sukhmani, a salok of a vaar), so "from" and "to" are that item. A video that sings more is found by alignment_merge.py
     ("beyond"), one that sings another item by its "title" flag.
   - Sehaj Path Kirtan: seven long tracks, each a whole bani or run of banis of Ang 1353-1429 sung through (SPK below: the
     first and last item of each, at the headings of the banis the video title names). The Raag Mala (1429.13) is in none.

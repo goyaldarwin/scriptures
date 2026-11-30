@@ -1,7 +1,7 @@
 # Reconciliation: जय गणेश जय गणेश जय गणेश देवा
 
 ## Source
-The text is the version Anuradha Paudwal sings in the recording chosen from the owner's downloads ("Ganesh Aarti", YouTube `oWo6hMlex5M`; its first 1:40 is a spoken introduction on how an āratī is done, which is not text). The other three recordings of this āratī in the owner's downloads sing the same version. The words are written as Drik Panchang writes them; the owner checks them by ear.
+The text is the version Anuradha Paudwal sings in the recording chosen from the owner's downloads ("Ganesh Aarti", YouTube `oWo6hMlex5M`; its first 1:40 is a spoken introduction on how an āratī is done, which is not text). The other three recordings of this āratī in the owner's downloads sing the same version. The words are written as Drik Panchang writes them; the owner confirms them.
 
 Witnesses (private copies in `scriptures-data`):
 - **D**, Drik Panchang (`hinduism/aarti/ganesha/ganesh-aarti/printouts/drikpanchang/`): the version she sings, with variants in brackets (माथे पर सिन्दूर सोहे; हार चढ़े; the दीनन की लाज stanza).

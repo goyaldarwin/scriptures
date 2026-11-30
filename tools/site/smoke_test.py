@@ -53,8 +53,12 @@ async def main():
             await pg.evaluate("history.back()"); await pg.wait_for_function("!document.querySelector('#reader').classList.contains('on')", timeout=10000)
         # a work loaded by part, in this release and in the previous one
         tmp = tempfile.mkdtemp(); lib, path = split_fixture.make(tmp); srv2 = split_fixture.serve(lib, path); url2 = f'http://127.0.0.1:{srv2.server_address[1]}/'
+        # PREVIOUS: whether this release must still open with the previous release's app.js (a phone that holds it saved). Off for a
+        # release the owner declares breaking (the data's fields renamed outright: such a phone shows the work again once it refreshes)
+        PREVIOUS = False
         old = subprocess.run(['git', 'show', 'origin/main:tools/site/app.js'], cwd=ROOT, capture_output=True, text=True)
         for label, js in (('this release', None), ('the previous release', old.stdout if old.returncode == 0 else None)):
+            if label != 'this release' and not PREVIOUS: print('split work, previous release: a breaking release (PREVIOUS off); skipped'); continue
             if label != 'this release' and js is None: print('split work, previous release: origin/main is not here; skipped'); continue
             cx = await b.new_context(viewport={'width': 390, 'height': 844}); sp = await cx.new_page(); e2 = []
             sp.on('pageerror', lambda e: e2.append(str(e))); await sp.add_init_script('window.__SALUTE_MS = 0')

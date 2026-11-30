@@ -1,7 +1,6 @@
 {
  "id": "mahalakshmi-chalisa",
  "path": "hinduism/chalisa/lakshmi/mahalakshmi-chalisa",
- "lang": "awa",
  "title": {
   "hi": "श्री महालक्ष्मी चालीसा",
   "en": "Shri Mahalakshmi Chalisa"
@@ -10,19 +9,25 @@
   "hi": "लक्ष्मी माता",
   "en": "Lakshmi Mata"
  },
- "parts": {
-  "name": {
-   "hi": "चालीसा",
-   "en": "Chalisa"
-  },
-  "list": [
-   {
-    "key": "chalisa",
-    "hi": "श्री महालक्ष्मी चालीसा",
-    "en": "Shri Mahalakshmi Chalisa"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "चालीसा",
+    "en": "Chalisa"
+   },
+   "list": [
+    {
+     "key": "chalisa",
+     "hi": "श्री महालक्ष्मी चालीसा",
+     "en": "Shri Mahalakshmi Chalisa"
+    }
+   ]
+  }
+ ],
  "sections": {
   "chalisa-do": {
    "hi": "आरम्भ",

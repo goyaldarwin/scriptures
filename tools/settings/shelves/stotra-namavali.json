@@ -1,0 +1,21 @@
+{
+ "name": "Stotra with Namavali",
+ "settings": {
+  "lang": "sa"
+ },
+ "replaceable": [],
+ "shelves": {
+  "hinduism/stotra": {
+   "settings": {},
+   "rules": {
+    "grouped_by_author": true
+   }
+  },
+  "hinduism/namavali": {
+   "settings": {},
+   "rules": {
+    "deity_named_with_salutation": true
+   }
+  }
+ }
+}

@@ -1,7 +1,6 @@
 {
  "id": "rani-sati-chalisa",
  "path": "hinduism/chalisa/rani-sati/rani-sati-chalisa",
- "lang": "awa",
  "title": {
   "hi": "श्री राणी सती चालीसा",
   "en": "Shri Rani Sati Chalisa"
@@ -10,19 +9,25 @@
   "hi": "राणी सती (दादीजी)",
   "en": "Rani Sati (Dadi Ji)"
  },
- "parts": {
-  "name": {
-   "hi": "चालीसा",
-   "en": "Chalisa"
-  },
-  "list": [
-   {
-    "key": "chalisa",
-    "hi": "श्री राणी सती चालीसा",
-    "en": "Shri Rani Sati Chalisa"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "चालीसा",
+    "en": "Chalisa"
+   },
+   "list": [
+    {
+     "key": "chalisa",
+     "hi": "श्री राणी सती चालीसा",
+     "en": "Shri Rani Sati Chalisa"
+    }
+   ]
+  }
+ ],
  "sections": {
   "chalisa-do": {
    "hi": "आरम्भ",

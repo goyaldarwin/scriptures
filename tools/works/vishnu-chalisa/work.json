@@ -1,7 +1,6 @@
 {
  "id": "vishnu-chalisa",
  "path": "hinduism/chalisa/vishnu/vishnu-chalisa",
- "lang": "awa",
  "title": {
   "hi": "श्री विष्णु चालीसा",
   "en": "Shri Vishnu Chalisa"
@@ -10,19 +9,25 @@
   "hi": "श्री विष्णु",
   "en": "Shri Vishnu"
  },
- "parts": {
-  "name": {
-   "hi": "चालीसा",
-   "en": "Chalisa"
-  },
-  "list": [
-   {
-    "key": "chalisa",
-    "hi": "श्री विष्णु चालीसा",
-    "en": "Shri Vishnu Chalisa"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "चालीसा",
+    "en": "Chalisa"
+   },
+   "list": [
+    {
+     "key": "chalisa",
+     "hi": "श्री विष्णु चालीसा",
+     "en": "Shri Vishnu Chalisa"
+    }
+   ]
+  }
+ ],
  "sections": {
   "chalisa-do": {
    "hi": "आरम्भ",

@@ -12,7 +12,7 @@ PDFs (not in the repository): `HINDI_PDF=…/hindi.pdf ENGLISH_PDF=…/english.p
 | Hindi: cross-check with OCR | `ocr.sh` (tesseract), `cmp_ocr.py`, `verify_ocr.py`, `crops.py` | `ocr1/`, `verify_ocr.json` |
 | English PDF → verses | `en_extract2.py`, `en_units.py` | `en_rows.json`, `en_units.json` |
 | Transliteration ↔ Devanagari | `tr2dev.py`, `verify.py` | `verify_tr.json` |
-| Align Hindi and English | `align.py`, `build2.py` | `align_*.json`, `merged.json` |
+| Align Hindi and English | `placement_transcript_match.py`, `build2.py` | `align_*.json`, `merged.json` |
 | Topics (section headings) | `topics_prep.py` (reads the books' contents pages, `hi_toc.json` and `en_toc.json`; no script here makes them), `topics_final.py` (with `make_appdata_helpers.py`) | `topics_*.json`, `topic_starts_*.json`, `topics_final.json` |
 | Word meanings | — | `gloss_final.json` (14,807 words) |
 | English split per verse | `split/prep.py` → `split/chunk*.txt`, `split/groups.json` (made when a split is redone, not kept); the split points, judged by reading, in `split/out_*.json` (method in `split/SPEC.md`); `split/apply_lib.py`, `split/en_fix2.py`, `split/tr_fix.py` | applied inside `make_appdata.py` |

@@ -14,53 +14,59 @@
   "hi": "गीताप्रेस, गोरखपुर",
   "en": "Gita Press, Gorakhpur"
  },
- "colophon": {
+ "closing": {
   "hi": "॥ इति श्रीरामचरितमानस समाप्त ॥ सियावर रामचन्द्रकी जय",
   "en": "॥ इति श्रीरामचरितमानस समाप्त ॥ Glory to Shri Ram"
  },
- "parts": {
-  "name": {
-   "hi": "काण्ड",
-   "en": "Kand"
-  },
-  "list": [
-   {
-    "key": "bal",
-    "hi": "बालकाण्ड",
-    "en": "Bal Kand"
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "काण्ड",
+    "en": "Kand"
    },
-   {
-    "key": "ayodhya",
-    "hi": "अयोध्याकाण्ड",
-    "en": "Ayodhya Kand"
-   },
-   {
-    "key": "aranya",
-    "hi": "अरण्यकाण्ड",
-    "en": "Aranya Kand"
-   },
-   {
-    "key": "kishkindha",
-    "hi": "किष्किन्धाकाण्ड",
-    "en": "Kishkindha Kand"
-   },
-   {
-    "key": "sundar",
-    "hi": "सुन्दरकाण्ड",
-    "en": "Sundar Kand"
-   },
-   {
-    "key": "lanka",
-    "hi": "लङ्काकाण्ड",
-    "en": "Lanka Kand"
-   },
-   {
-    "key": "uttar",
-    "hi": "उत्तरकाण्ड",
-    "en": "Uttar Kand"
-   }
-  ]
- },
+   "list": [
+    {
+     "key": "bal",
+     "hi": "बालकाण्ड",
+     "en": "Bal Kand"
+    },
+    {
+     "key": "ayodhya",
+     "hi": "अयोध्याकाण्ड",
+     "en": "Ayodhya Kand"
+    },
+    {
+     "key": "aranya",
+     "hi": "अरण्यकाण्ड",
+     "en": "Aranya Kand"
+    },
+    {
+     "key": "kishkindha",
+     "hi": "किष्किन्धाकाण्ड",
+     "en": "Kishkindha Kand"
+    },
+    {
+     "key": "sundar",
+     "hi": "सुन्दरकाण्ड",
+     "en": "Sundar Kand"
+    },
+    {
+     "key": "lanka",
+     "hi": "लङ्काकाण्ड",
+     "en": "Lanka Kand"
+    },
+    {
+     "key": "uttar",
+     "hi": "उत्तरकाण्ड",
+     "en": "Uttar Kand"
+    }
+   ]
+  }
+ ],
  "cite": {
   "by": [
    "sec",

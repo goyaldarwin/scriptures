@@ -1,7 +1,6 @@
 {
  "id": "ram-chalisa",
  "path": "hinduism/chalisa/rama/ram-chalisa",
- "lang": "awa",
  "title": {
   "hi": "श्री राम चालीसा",
   "en": "Shri Ram Chalisa"
@@ -10,19 +9,25 @@
   "hi": "श्रीराम",
   "en": "Shri Ram"
  },
- "parts": {
-  "name": {
-   "hi": "चालीसा",
-   "en": "Chalisa"
-  },
-  "list": [
-   {
-    "key": "chalisa",
-    "hi": "श्री राम चालीसा",
-    "en": "Shri Ram Chalisa"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "चालीसा",
+    "en": "Chalisa"
+   },
+   "list": [
+    {
+     "key": "chalisa",
+     "hi": "श्री राम चालीसा",
+     "en": "Shri Ram Chalisa"
+    }
+   ]
+  }
+ ],
  "sections": {
   "chalisa-cau": {
    "hi": "चालीसा",

@@ -1,7 +1,6 @@
 {
  "id": "santoshi-chalisa",
  "path": "hinduism/chalisa/santoshi/santoshi-chalisa",
- "lang": "awa",
  "title": {
   "hi": "श्री संतोषी चालीसा",
   "en": "Shri Santoshi Chalisa"
@@ -10,19 +9,25 @@
   "hi": "संतोषी माता",
   "en": "Santoshi Mata"
  },
- "parts": {
-  "name": {
-   "hi": "चालीसा",
-   "en": "Chalisa"
-  },
-  "list": [
-   {
-    "key": "chalisa",
-    "hi": "श्री संतोषी चालीसा",
-    "en": "Shri Santoshi Chalisa"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "चालीसा",
+    "en": "Chalisa"
+   },
+   "list": [
+    {
+     "key": "chalisa",
+     "hi": "श्री संतोषी चालीसा",
+     "en": "Shri Santoshi Chalisa"
+    }
+   ]
+  }
+ ],
  "sections": {
   "chalisa-do": {
    "hi": "आरम्भ",

@@ -1,7 +1,6 @@
 {
  "id": "parvati-chalisa",
  "path": "hinduism/chalisa/parvati/parvati-chalisa",
- "lang": "awa",
  "title": {
   "hi": "श्री पार्वती चालीसा",
   "en": "Shri Parvati Chalisa"
@@ -10,19 +9,25 @@
   "hi": "पार्वती माता",
   "en": "Parvati Mata"
  },
- "parts": {
-  "name": {
-   "hi": "चालीसा",
-   "en": "Chalisa"
-  },
-  "list": [
-   {
-    "key": "chalisa",
-    "hi": "श्री पार्वती चालीसा",
-    "en": "Shri Parvati Chalisa"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "चालीसा",
+    "en": "Chalisa"
+   },
+   "list": [
+    {
+     "key": "chalisa",
+     "hi": "श्री पार्वती चालीसा",
+     "en": "Shri Parvati Chalisa"
+    }
+   ]
+  }
+ ],
  "sections": {
   "chalisa-do": {
    "hi": "आरम्भ",

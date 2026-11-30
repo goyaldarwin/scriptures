@@ -1,7 +1,6 @@
 {
  "id": "parashurama-chalisa",
  "path": "hinduism/chalisa/parashurama/parashurama-chalisa",
- "lang": "awa",
  "title": {
   "hi": "श्री परशुराम चालीसा",
   "en": "Shri Parshuram Chalisa"
@@ -10,19 +9,25 @@
   "hi": "श्री परशुराम",
   "en": "Shri Parshuram"
  },
- "parts": {
-  "name": {
-   "hi": "चालीसा",
-   "en": "Chalisa"
-  },
-  "list": [
-   {
-    "key": "chalisa",
-    "hi": "श्री परशुराम चालीसा",
-    "en": "Shri Parshuram Chalisa"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "चालीसा",
+    "en": "Chalisa"
+   },
+   "list": [
+    {
+     "key": "chalisa",
+     "hi": "श्री परशुराम चालीसा",
+     "en": "Shri Parshuram Chalisa"
+    }
+   ]
+  }
+ ],
  "sections": {
   "chalisa-do": {
    "hi": "आरम्भ",

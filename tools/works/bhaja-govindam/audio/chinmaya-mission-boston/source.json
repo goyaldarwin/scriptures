@@ -9,5 +9,9 @@
  },
  "window": 6,
  "fill": 0,
- "by_ear": "the owner times it by ear (his choice)"
+ "status": "published",
+ "alignment": "none",
+ "alignment_reason": {
+  "en": "the owner times it by ear (his choice)"
+ }
 }

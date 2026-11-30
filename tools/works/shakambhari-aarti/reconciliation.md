@@ -29,4 +29,4 @@ Our own, one per verse (`meanings/hi/scriptures.json`, `meanings/en/scriptures.j
 Vrat Katha (YouTube `DZ-7mUlZwMs`, `audio/vrat-katha/`) sings this text.
 - Sung with a few words that no written witness has, so the text keeps its own there: `aarti.tek`, `aarti.pad3`.
 - The text follows the words it sings from another written witness (docs/PLAYBOOK.md §3): `aarti.pad4` (बस बैकुण्ठ, Aarti Mala’s).
-- Every verse it sings is timed: the starts MMS scored too low were read by hand on 5-s windows (`audio/vrat-katha/fixes.md`).
+- Every verse it sings is timed: the starts MMS scored too low were read by hand on 5-s windows (`audio/vrat-katha/repair.md`).

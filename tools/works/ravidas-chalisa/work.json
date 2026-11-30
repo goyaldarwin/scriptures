@@ -1,7 +1,6 @@
 {
  "id": "ravidas-chalisa",
  "path": "hinduism/chalisa/ravidas/ravidas-chalisa",
- "lang": "awa",
  "title": {
   "hi": "श्री रविदास चालीसा",
   "en": "Shri Ravidas Chalisa"
@@ -10,19 +9,25 @@
   "hi": "गुरु रविदास",
   "en": "Guru Ravidas"
  },
- "parts": {
-  "name": {
-   "hi": "चालीसा",
-   "en": "Chalisa"
-  },
-  "list": [
-   {
-    "key": "chalisa",
-    "hi": "श्री रविदास चालीसा",
-    "en": "Shri Ravidas Chalisa"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "चालीसा",
+    "en": "Chalisa"
+   },
+   "list": [
+    {
+     "key": "chalisa",
+     "hi": "श्री रविदास चालीसा",
+     "en": "Shri Ravidas Chalisa"
+    }
+   ]
+  }
+ ],
  "sections": {
   "chalisa-do": {
    "hi": "आरम्भ",

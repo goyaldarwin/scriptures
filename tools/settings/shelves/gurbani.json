@@ -1,0 +1,16 @@
+{
+ "name": "Gurbani",
+ "settings": {
+  "lang": "pa"
+ },
+ "replaceable": [],
+ "shelves": {
+  "sikhism/gurbani": {
+   "settings": {},
+   "rules": {
+    "opens_with": "ੴ",
+    "gurus_shelf_order": true
+   }
+  }
+ }
+}

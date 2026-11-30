@@ -1,7 +1,6 @@
 {
  "id": "bagalamukhi-chalisa",
  "path": "hinduism/chalisa/bagalamukhi/bagalamukhi-chalisa",
- "lang": "awa",
  "title": {
   "hi": "श्री बगलामुखी चालीसा",
   "en": "Shri Baglamukhi Chalisa"
@@ -10,19 +9,25 @@
   "hi": "बगलामुखी माता",
   "en": "Baglamukhi Mata"
  },
- "parts": {
-  "name": {
-   "hi": "चालीसा",
-   "en": "Chalisa"
-  },
-  "list": [
-   {
-    "key": "chalisa",
-    "hi": "श्री बगलामुखी चालीसा",
-    "en": "Shri Baglamukhi Chalisa"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "चालीसा",
+    "en": "Chalisa"
+   },
+   "list": [
+    {
+     "key": "chalisa",
+     "hi": "श्री बगलामुखी चालीसा",
+     "en": "Shri Baglamukhi Chalisa"
+    }
+   ]
+  }
+ ],
  "sections": {
   "chalisa-do": {
    "hi": "आरम्भ",

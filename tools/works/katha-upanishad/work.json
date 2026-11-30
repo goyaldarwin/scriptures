@@ -1,7 +1,6 @@
 {
  "id": "katha-upanishad",
  "path": "hinduism/veda/yajurveda/krishna-yajurveda/upanishad/katha-upanishad",
- "lang": "sa",
  "title": {
   "hi": "कठोपनिषद्",
   "en": "Katha Upanishad"
@@ -14,24 +13,30 @@
   "hi": "स्वामी गुरुभक्तानन्द (सन्दीपनी) की पुस्तक; shlokam.org, sanskritdocuments.org",
   "en": "Swami Gurubhaktananda (Sandeepany); shlokam.org, sanskritdocuments.org"
  },
- "parts": {
-  "name": {
-   "hi": "अध्याय",
-   "en": "Adhyay"
-  },
-  "list": [
-   {
-    "key": "1",
-    "hi": "प्रथम अध्याय",
-    "en": "Adhyay 1"
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "अध्याय",
+    "en": "Adhyay"
    },
-   {
-    "key": "2",
-    "hi": "द्वितीय अध्याय",
-    "en": "Adhyay 2"
-   }
-  ]
- },
+   "list": [
+    {
+     "key": "1",
+     "hi": "प्रथम अध्याय",
+     "en": "Adhyay 1"
+    },
+    {
+     "key": "2",
+     "hi": "द्वितीय अध्याय",
+     "en": "Adhyay 2"
+    }
+   ]
+  }
+ ],
  "cite": {
   "by": [
    "part",

@@ -1,7 +1,6 @@
 {
  "id": "bilvashtakam",
  "path": "hinduism/stotra/shankaracharya/bilvashtakam",
- "lang": "sa",
  "title": {
   "hi": "बिल्वाष्टकम्",
   "en": "Bilvashtakam"
@@ -14,19 +13,25 @@
   "hi": "साउंड्स ऑफ़ ईशा; sanskritdocuments.org",
   "en": "Sounds of Isha; sanskritdocuments.org"
  },
- "parts": {
-  "name": {
-   "hi": "पाठ",
-   "en": "Paath"
-  },
-  "list": [
-   {
-    "key": "bilvashtakam",
-    "hi": "बिल्वाष्टकम्",
-    "en": "Bilvashtakam"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "पाठ",
+    "en": "Paath"
+   },
+   "list": [
+    {
+     "key": "bilvashtakam",
+     "hi": "बिल्वाष्टकम्",
+     "en": "Bilvashtakam"
+    }
+   ]
+  }
+ ],
  "types": {
   "shloka": {
    "name": {

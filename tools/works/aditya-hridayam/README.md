@@ -28,7 +28,7 @@ southern recension). Recited as a stotra: the viniyoga, three nyāsas, the 31 ś
     Uninterrupted" (YouTube `qLXRj4HIdJA`): the title अथ श्रीआदित्यहृदयस्तोत्रम्, the 31 ślokas, then इति
     आदित्यहृदयस्तोत्रम्; the title and the closing line are not in the printout and stay untimed.
   Neither recites the viniyoga or the nyāsas, which stay untimed (`recordings.json` → `from` `sh1`). Transcripts by
-  `tools/audio/transcribe_onnx.py` (Whisper small, Hindi decoding), starts by MMS (`aligned.md`).
+  `tools/audio/transcription_whisper_onnx.py` (Whisper small, Hindi decoding), starts by MMS (`alignment.md`).
 
 ## Files
 The folder's format: `tools/works/README.md`.

@@ -14,18 +14,27 @@
   "hi": "विनय-पत्रिका",
   "en": "Vinay Patrika"
  },
- "parts": {
-  "name": {
-   "hi": "आरती",
-   "en": "Aarti"
-  },
-  "list": [
-   {
-    "key": "aarti",
-    "hi": "श्रीरामचन्द्र कृपालु",
-    "en": "Shri Ramchandra Kripalu"
-   }
-  ]
- },
- "types": {}
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "आरती",
+    "en": "Aarti"
+   },
+   "list": [
+    {
+     "key": "aarti",
+     "hi": "श्रीरामचन्द्र कृपालु",
+     "en": "Shri Ramchandra Kripalu"
+    }
+   ]
+  }
+ ],
+ "types": {},
+ "reasons": {
+  "types": "its verses are of the common types only"
+ }
 }

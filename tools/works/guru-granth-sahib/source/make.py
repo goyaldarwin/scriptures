@@ -23,10 +23,11 @@ library's verses (README.md, "Structure"; every choice in reconciliation.md):
 - sections: the Ang (the reader's footer and pages: "Ang 14"); a verse is cited by its Ang and its place (Shabad 14.2);
 - types: shabad, pauri, salok, rahao, pad (a stanza of the Bara Mahas, the Ruti, the Gatha, the Phunhe, the Chaubole),
   swayya (the Swayye);
-- topics: every shabad, and every salok and swayya of the closing compositions, by its first line; a composition (a
-  vaar, a bani of pauris or stanzas) once, at its start (a ੴ line, or a heading that names it), by the heading that
-  names it (ਆਸਾ ਮਹਲਾ ੧ ॥, never ੴ … or ਸਲੋਕੁ ਮਃ ੧ ॥), else its first line; a shabad inside it adds none; named in
-  Devanagari, plain English letters (standard.plain) and the Gurmukhi line itself.
+- verse titles: every shabad, and every salok and swayya of the closing compositions, has its first line as its
+  verse title (text.txt `@title`);
+- topics: the named banis (banis.json), each by its common name with its author in brackets at the first verse of each
+  of its runs; a shabad with its saloks that is no named bani has a verse title at its first verse, that verse's first
+  line; verse titles are in Devanagari, plain English letters (standard.plain) and the Gurmukhi line itself.
 """
 import json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); WORK = os.path.dirname(HERE); WORKS = os.path.dirname(WORK)
@@ -195,29 +196,44 @@ def main(argv):
     V = verses(U)
     # stanzas of compositions: a run of pauri/salok/pad verses (not shabads) in a raag; they are typed in verses()
     seen, items, topics = {}, [], []
-    comp_open = None
+    comp_open = None; after_bani = False
+    # a named bani's blue title stands at the first verse of each of its runs, unless the part's own name already says it
+    STARTS = {a: b for g in BANIS for b in g['list'] if b.get('topic', True) for a, z in b['runs']}
     for x in V:
-        if 'take' in x: items.append(x); comp_open = None; continue
+        if 'take' in x: continue
         ang = x['lines'][0]['ang']; seen[ang] = seen.get(ang, 0) + 1
         x['id'] = f'{ang}.{seen[ang]}'; x['n'] = str(seen[ang]); x['s'] = str(ang); x['p'] = x['part']
         x['v'] = [l['v'] for l in x['lines']]
+    own = [x['id'] for x in V if 'take' not in x]
+    INSIDE = {i for g in BANIS for b in g['list'] for a, z in b['runs'] if a in own for i in own[own.index(a):own.index(z) + 1]}   # the verses of a named bani
+    for x in V:
+        if 'take' in x: items.append(x); comp_open = None; after_bani = False; continue
         alone = x['y'] == 'shabad' or (x['part'] + 1 in SALOK_PARTS | SWAYYE and x['y'] in ('salok', 'swayya'))
-        pankti = next((l['v'] for l in x['lines'] if l['type'] == 4), x['v'][0])
+        pankti = next((l['v'] for l in x['lines'] if l['type'] in (3, 4)), x['v'][0])   # its first line, the rahao's lines too: the line a shabad is known by
         names = next((l['v'] for l in x['lines'] if l['type'] == 2 and naming(l['v'])), None)
-        if alone: topics.append({'id': x['id'], **pratik(pankti)}); comp_open = None
-        elif comp_open != x['part'] or names or any(l['type'] == 1 for l in x['lines']):
-            topics.append({'id': x['id'], **pratik(names or x['v'][0])}); comp_open = x['part']
+        if alone: x['vt'] = pratik(pankti)   # its verse title, kept on the verse
+        if x['id'] in STARTS: b = STARTS[x['id']]; topics.append({'id': x['id'], **full(b)})   # a named bani begins
+        if alone: comp_open = None
+        elif x['id'] in INSIDE: comp_open = x['part']
+        elif comp_open != x['part'] or after_bani or names or any(l['type'] == 1 for l in x['lines']):
+            x['vt'] = pratik(pankti); comp_open = x['part']   # a shabad with its saloks, not a named bani: titled by its first line
+        after_bani = x['id'] in INSIDE
         items.append(x)
     write(items, topics)
+    # the lines the database marks as naming the raag, the writer or the form (its line types 1 and 2), by verse: the export puts them on
+    # the verse ("tl") and the aligner reads them there, never guessing a title line from its words
+    tl = {x['id']: [k for k, l in enumerate(x['lines']) if l['type'] in (1, 2)] for x in items if 'take' not in x}
+    with open(os.path.join(WORK, 'title-lines.json'), 'w', encoding='utf-8') as f:
+        f.write(json.dumps({k: v for k, v in tl.items() if v}, ensure_ascii=False, separators=(',', ':')).replace('],"', '],\n"') + '\n')
     vw = views(U, items)
     # one writer's or one Ang's entry per line, so the file reads and diffs line by line
-    with open(os.path.join(WORK, 'views.json'), 'w', encoding='utf-8') as f:
+    with open(os.path.join(WORK, 'partitions.json'), 'w', encoding='utf-8') as f:
         f.write(json.dumps(vw, ensure_ascii=False, separators=(',', ':')).replace('{"id":', '\n{"id":') + '\n')
     own =[x for x in items if 'take' not in x]
     import collections
     for x in own:
         if x.get('merged'): print('one verse again:', x['id'], x['merged'])
-    print(f'{len(own)} verses of our own, {sum(len(x["v"]) for x in own)} lines; {len(topics)} topics;',
+    print(f'{len(own)} verses of our own, {sum(len(x["v"]) for x in own)} lines; {len(topics)} topics, {sum("vt" in x for x in own)} verse titles;',
           dict(collections.Counter(x['y'] for x in own)))
 
 
@@ -281,12 +297,28 @@ def writer_of(x, W):
     return w
 
 
+BANIS = json.load(open(os.path.join(WORK, 'banis.json'), encoding='utf-8'))['groups']   # the named banis, by author (README.md)
+
+def bare(b): return {k: b[k] for k in ('hi', 'en', 'pa')}
+def full(b):
+    """A bani's name with its author in brackets (Patti (Mahala 3)), as it stands wherever no author group names him."""
+    return {k: b[k] + (f" ({b['by'][k]})" if b.get('by') else '') for k in ('hi', 'en', 'pa')}
+
 def banis(seq, taken):
-    """The banis read on their own (docs/PLAYBOOK.md §6, "Banis in the Granth"): every work that takes a run of the Granth's
-    verses ([take guru-granth-sahib a .. b]) and the two the Granth takes (the Japji, the Sukhmani), each its title and its
-    verses, in the Granth's order; named so, a bani is found by its name in the Granth's search ("asa di vaar", "anand")."""
-    out = []
-    for w in sorted(os.listdir(WORKS)):
+    """The named banis (banis.json; docs/PLAYBOOK.md §6, "Banis in the Granth"), in their author groups: each its name and its
+    verses, the runs it names in the Granth's order. A bani's id is the id of the work that offers it on its own, where
+    there is one: that work's verses are checked to be the bani's."""
+    groups, seen = [], {}
+    for g in BANIS:
+        lst = []
+        for b in g['list']:
+            ids = [i for a, z in b['runs'] for i in seq[seq.index(a):seq.index(z) + 1]]
+            assert ids and not set(ids) & set(seen), f"banis.json: {b['id']} shares verses with {[seen[i] for i in ids if i in seen][:1]}"
+            seen.update((i, b['id']) for i in ids)
+            lst.append({'id': b['id'], **(bare(b) if g.get('author') else full(b)), 'items': ids})   # under its author's name the bani's own name is enough
+        groups.append({'hi': g['hi'], 'en': g['en'], 'pa': g['pa'], 'list': lst})
+    by = {b['id']: b['items'] for g in groups for b in g['list']}
+    for w in sorted(os.listdir(WORKS)):   # a work made of the Granth's verses is one of the named banis, verse for verse
         tx = os.path.join(WORKS, w, 'text.txt')
         if not os.path.isfile(tx): continue
         if w in taken: ids = [v['id'] for v in taken[w]]
@@ -294,14 +326,11 @@ def banis(seq, taken):
             runs = [m for l in open(tx, encoding='utf-8') for m in [textfile.TAKE.fullmatch(l.strip())] if m and m.group('w') == 'guru-granth-sahib']
             if not runs: continue
             ids = [i for m in runs for i in seq[seq.index(m.group('a')):seq.index(m.group('b') or m.group('a')) + 1]]
-        M = json.load(open(os.path.join(WORKS, w, 'work.json'), encoding='utf-8'))
-        pa = M['parts']['list'][0]['pa'] if len(M['parts']['list']) == 1 else PA_TITLE[w]
-        out.append({'id': w, 'hi': M['title']['hi'], 'en': M['title']['en'], 'pa': pa, 'items': ids})
-    return sorted(out, key=lambda b: seq.index(b['items'][0]))
-PA_TITLE = {'sukhmani-sahib': 'ਸੁਖਮਨੀ ਸਾਹਿਬ'}   # a bani of several parts: its name in Gurmukhi
+        assert by.get(w) == ids, f'banis.json: the bani {w} is not the verses of the work {w}'
+    return groups
 
 def views(U, items):
-    """The Granth's other two classifications (work.json → views): its writers (the verses each wrote, in the Granth's
+    """The Granth's other two classifications (work.json → partitions): its writers (the verses each wrote, in the Granth's
     order) and its Angs (for each of the 1,430 Angs, the verse its first line is in)."""
     W = {u['sid']: u['writer'] for u in U}
     JAP, SUKH = takes(U)
@@ -333,10 +362,10 @@ def views(U, items):
             w['items'] = by[wid]; lst.append(w)
         groups.append(dict(head, list=lst))
     assert set(by) - named == NO_WRITER, set(by) - named
-    return {'views': [
-        {'id': 'writer', 'name': {'hi': 'बाणीकार', 'en': 'Writer', 'pa': 'ਬਾਣੀਕਾਰ'}, 'groups': groups},
-        {'id': 'bani', 'name': {'hi': 'बाणी', 'en': 'Bani', 'pa': 'ਬਾਣੀ'}, 'groups': [{'hi': 'बाणियाँ', 'en': 'Banis', 'pa': 'ਬਾਣੀਆਂ', 'list': banis(seq, taken)}]},
-        {'id': 'ang', 'name': {'hi': 'अंग', 'en': 'Ang', 'pa': 'ਅੰਗ'}, 'at': [ang[n][0] for n in range(1, 1431)],
+    return {'partitions': [
+        {'id': 'writer', 'kind': 'grouping', 'covers': 'some', 'order': 'regrouped', 'name': {'hi': 'बाणीकार', 'en': 'Writer', 'pa': 'ਬਾਣੀਕਾਰ'}, 'groups': groups},
+        {'id': 'bani', 'kind': 'grouping', 'covers': 'some', 'order': 'regrouped', 'name': {'hi': 'बाणी', 'en': 'Bani', 'pa': 'ਬਾਣੀ'}, 'groups': banis(seq, taken)},
+        {'id': 'ang', 'kind': 'grouping', 'covers': 'all', 'order': 'book', 'name': {'hi': 'अंग', 'en': 'Ang', 'pa': 'ਅੰਗ'}, 'at': [ang[n][0] for n in range(1, 1431)],
          'line': [ang[n][1] for n in range(1, 1431)]}]}   # the line of that verse each Ang begins with (0: its first)
 
 
@@ -351,7 +380,8 @@ def write(items, topics):
         if x['part'] != part: part = x['part']; out += ['', f'@part {KEYS[part]}']
         if 'take' in x: out.append(RUN[x['take']]); sec = None; continue
         if x['s'] != sec: sec = x['s']; out.append(f'@section {sec}')
-        if x['id'] in T: t = T[x['id']]; out.append(f"@topic {t['hi']} | {t['en']}" + (f" | {t['pa']}" if t.get('pa') else ''))
+        for cmd, t in (('topic', T.get(x['id'])), ('title', x.get('vt'))):
+            if t: out.append(f"@{cmd} {t['hi']} | {t['en']}" + (f" | {t['pa']}" if t.get('pa') else ''))
         out.append(f"[{x['id']} {x['y']} {x['n']}]")
         out += x['v']
     open(os.path.join(WORK, 'text.txt'), 'w', encoding='utf-8').write('\n'.join(out) + '\n')

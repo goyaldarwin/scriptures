@@ -9,7 +9,7 @@ printout's layout (नन्दिके श्वरे, कु ठरायु
 
 **Third witness:** the recording itself, Sounds of Isha (YouTube `6rJExE8HGVg`), through its transcript
 (`audio/sounds-of-isha/transcripts/`). It sings ślokas 1, 3–7, the Kāśī śloka and 8 (and 1 again at the end), in the
-text's order; it does not sing śloka 2 or the phalaśruti (`audio/sounds-of-isha/fixes.md`).
+text's order; it does not sing śloka 2 or the phalaśruti (`audio/sounds-of-isha/repair.md`).
 
 The library's writing standard (docs/PLAYBOOK.md §3) applies when the text is exported: ॥ and compact verse numbers (`॥१॥`), Pāṇini's spelling
 (a word-final m before a vowel is written म् in the library, though `text.txt` keeps ं: त्रिजन्मपापसंहारम् एकबिल्वं, सोमयज्ञ महापुण्यम् एक…, कोटिकन्या महादानम् एक…,

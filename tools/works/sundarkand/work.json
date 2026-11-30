@@ -18,43 +18,49 @@
   "hi": "श्रीरामचरितमानस",
   "en": "Shri Ramcharitmanas"
  },
- "colophon": {
+ "closing": {
   "hi": "॥ सियावर रामचन्द्रकी जय ॥ पवनसुत हनुमानकी जय ॥",
   "en": "॥ Glory to Shri Ram ॥ Glory to Hanuman, son of the Wind ॥"
  },
- "parts": {
-  "name": {
-   "hi": "भाग",
-   "en": "Part"
-  },
-  "list": [
-   {
-    "key": "mangal",
-    "hi": "प्रारम्भिक वन्दना",
-    "en": "Opening prayers"
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "भाग",
+    "en": "Part"
    },
-   {
-    "key": "kishkindha",
-    "hi": "किष्किन्धाकाण्ड (अन्तिम अंश)",
-    "en": "Kishkindha Kand (closing verses)"
-   },
-   {
-    "key": "sundar",
-    "hi": "सुन्दरकाण्ड",
-    "en": "Sundarkand"
-   },
-   {
-    "key": "chalisa",
-    "hi": "श्री हनुमान चालीसा",
-    "en": "Shri Hanuman Chalisa"
-   },
-   {
-    "key": "aarti",
-    "hi": "आरती",
-    "en": "Aarti"
-   }
-  ]
- },
+   "list": [
+    {
+     "key": "mangal",
+     "hi": "प्रारम्भिक वन्दना",
+     "en": "Opening prayers"
+    },
+    {
+     "key": "kishkindha",
+     "hi": "किष्किन्धाकाण्ड (अन्तिम अंश)",
+     "en": "Kishkindha Kand (closing verses)"
+    },
+    {
+     "key": "sundar",
+     "hi": "सुन्दरकाण्ड",
+     "en": "Sundarkand"
+    },
+    {
+     "key": "chalisa",
+     "hi": "श्री हनुमान चालीसा",
+     "en": "Shri Hanuman Chalisa"
+    },
+    {
+     "key": "aarti",
+     "hi": "आरती",
+     "en": "Aarti"
+    }
+   ]
+  }
+ ],
  "cite": {
   "by": [
    "sec",

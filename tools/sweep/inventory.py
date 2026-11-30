@@ -80,9 +80,9 @@ for w in folders:
             F('A7', w, f'audio/{aid}: {missing} of {len(recs)} recordings\' "data" files are not in scriptures-data')
         jb = sum(1 for r in recs if 'start' in r or 'end' in r)
         files = sorted(os.listdir(ad))
-        flags = [f for f in ('fixes.json', 'fixes.md', 'aligned.json', 'aligned.md', 'check.json', 'owner.json') if f in files]
-        if 'fixes.json' in files and 'fixes.md' not in files:
-            F('A7', w, f'audio/{aid}: fixes.json without fixes.md')
+        flags = [f for f in ('repair.json', 'repair.md', 'alignment.json', 'alignment.md', 'to-hear.json', 'confirmed.json') if f in files]
+        if 'repair.json' in files and 'repair.md' not in files:
+            F('A7', w, f'audio/{aid}: repair.json without repair.md')
         auds.append(f'{aid} ({len(recs)} rec{", take " + take if take else ""}{", " + str(jb) + " stretch" if jb else ""}; {" ".join(flags) or "—"}{"; draft" if src.get("draft") else ""}{"; review" if src.get("review") else ""})')
     # scriptures-data folder
     dpath = os.path.join(DATA, path or '')

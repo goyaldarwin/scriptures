@@ -1,7 +1,6 @@
 {
  "id": "batuk-bhairav-chalisa",
  "path": "hinduism/chalisa/bhairava/batuk-bhairav-chalisa",
- "lang": "awa",
  "title": {
   "hi": "श्री बटुक भैरव चालीसा",
   "en": "Shri Batuk Bhairav Chalisa"
@@ -10,19 +9,25 @@
   "hi": "भैरव बाबा",
   "en": "Bhairav Baba"
  },
- "parts": {
-  "name": {
-   "hi": "चालीसा",
-   "en": "Chalisa"
-  },
-  "list": [
-   {
-    "key": "chalisa",
-    "hi": "श्री बटुक भैरव चालीसा",
-    "en": "Shri Batuk Bhairav Chalisa"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "चालीसा",
+    "en": "Chalisa"
+   },
+   "list": [
+    {
+     "key": "chalisa",
+     "hi": "श्री बटुक भैरव चालीसा",
+     "en": "Shri Batuk Bhairav Chalisa"
+    }
+   ]
+  }
+ ],
  "sections": {
   "chalisa-do": {
    "hi": "आरम्भ",

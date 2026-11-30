@@ -1,7 +1,6 @@
 {
  "id": "sidh-gosht",
  "path": "sikhism/gurbani/guru-nanak-dev/sidh-gosht",
- "lang": "pa",
  "title": {
   "hi": "सिध गोसटि",
   "en": "Sidh Gosht"
@@ -26,21 +25,27 @@
   ],
   "mark": "none"
  },
- "parts": {
-  "name": {
-   "hi": "पाठ",
-   "en": "Paath",
-   "pa": "ਪਾਠ"
-  },
-  "list": [
-   {
-    "key": "paath",
-    "hi": "सिध गोसटि",
-    "en": "Sidh Gosht",
-    "pa": "ਸਿਧ ਗੋਸਟਿ"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "पाठ",
+    "en": "Paath",
+    "pa": "ਪਾਠ"
+   },
+   "list": [
+    {
+     "key": "paath",
+     "hi": "सिध गोसटि",
+     "en": "Sidh Gosht",
+     "pa": "ਸਿਧ ਗੋਸਟਿ"
+    }
+   ]
+  }
+ ],
  "sections": {
   "938": {
    "hi": "अंग ९३८",

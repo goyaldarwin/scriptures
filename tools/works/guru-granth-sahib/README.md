@@ -41,8 +41,8 @@ commentary.
   writer, line id, Ang, line and type (`python3 source/shabados.py --extract --db DB`).
 - `source/shabados.py` — reads the extract (or the database): its Granth lines (legacy ASCII Gurmukhi) → Unicode with the Sukhmani Sahib's
   converter (`tools/works/sukhmani-sahib/source/gurmukhi.py`) and the writing standard; the vishraam marks, the spacer and
-  the small numerals under some headings are left out (`reconciliation.md` §2).
-- `source/make.py` — the database → `text.txt` (the verses, parts, sections, topics, the two taken banis) and `views.json`
+  the small numerals under some title lines are left out (`reconciliation.md` §2).
+- `source/make.py` — the database → `text.txt` (the verses with their verse titles, parts, sections, topics, the two taken banis) and `partitions.json`
   (the writers and the Angs).
 - `source/check.py` — the checks of `reconciliation.md`: the structure, the taken banis equal to the database, and the
   text word by word against the Darpan and the Faridkot Teeka.
@@ -62,7 +62,7 @@ Rebuild: `python3 tools/works/guru-granth-sahib/source/make.py && python3 tools/
 - **A verse** is one shabad, or one pauri or salok of a composition, its lines (pangtis) as the Granth prints them, each
   ending with ॥ (or its number mark). Headings (ਸਿਰੀਰਾਗੁ ਮਹਲਾ ੧ ॥, ੴ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ॥) are lines of the verse they head.
   Types: shabad, salok, pauri, rahao (the rahao of a bani cut into pauris: Patti, Oankar, Thiti, Sidh Gosht), pad (a stanza
-  of the Bara Mahas, the Ruti, the Gatha, the Phunhe, the Chaubole), swayya; and those of the Japji (mool, heading).
+  of the Bara Mahas, the Ruti, the Gatha, the Phunhe, the Chaubole), swayya; and those of the Japji (mool, title).
 - **Ids:** `<Ang>.<k>`: the Ang the verse begins on and its place among this text's own verses beginning there (`14.1`,
   `14.2`, the So Dar `8.1`); taken verses keep their ids (`mool`, `p1`, `a01.p1`). Permanent.
 - **Numbering:** a verse is cited by its Ang and its place on it (`cite`: `by` sec.n, `sec` Ang): "Shabad 14.2",
@@ -71,17 +71,24 @@ Rebuild: `python3 tools/works/guru-granth-sahib/source/make.py && python3 tools/
   (`cite.mark` "none"). The Japji and the Sukhmani keep their own citations (Pauri 5, Pauri 1.8).
 - **Names in Gurmukhi** (shown with the Punjabi meaning chosen, `docs/PLAYBOOK.md` §7): each part's `pa` is the Shabad OS
   database's section name, the Granth's own spelling (ਰਾਗੁ ਗਉੜੀ, ਸਲੋਕੁ ਭਗਤ ਕਬੀਰ ਜੀਉ ਕੇ; the Gatha, Phunhe and Chaubole without
-  ਮਹਲਾ ੫, as their Hindi and English names); each topic's is its first line itself (`make.py`); the verse types and the Ang
+  ਮਹਲਾ ੫, as their Hindi and English names); a verse title's and a topic's is the Granth's line itself (`make.py`); the verse types and the Ang
   are ਸ਼ਬਦ, ਸਲੋਕ, ਪਉੜੀ, ਰਹਾਉ, ਪਦ, ਸਵਈਆ, ਅੰਗ.
-- **Views** (`views.json`, made by `make.py`, joined to the manifest by `include`): beside its parts the Granth is
+- **Its other partitions** (`partitions.json`, made by `make.py`, joined to the manifest by `include`): beside its parts the Granth is
   classified by **writer** (the Gurus, the Bhagats, the Bhatts, Satta and Balwand and Baba Sundar; each writer's verses
   in the Granth's order, read on their own) and by **Ang** (for each of the 1,430 Angs, the verse its first line is in and which line of it: an Ang opens at that line, and the reader's footer names the Ang of the line at the top of the screen).
   How a writer is settled: `reconciliation.md` §6.
-- **Topics:** every shabad, and every salok and swayya of the closing compositions, by its first line (as the Japji's);
-  a composition (a vaar, a bani of pauris or stanzas) once, at its start, by the heading that names it (ਆਸਾ ਮਹਲਾ ੧ ॥, never
-  ੴ … or a label inside it such as ਸਲੋਕੁ ਮਃ ੧ ॥); the English in plain letters (`tools/text/standard.py` → `plain`).
-- **Banis** (the view `bani`, made by `make.py`): every work that takes a run of this text and the Japji and Sukhmani, each
-  with its verses, in the Granth's order; found by name in the Granth's search (`docs/PLAYBOOK.md` §6).
+- **The named banis** (`banis.json`, the owner's list): the compositions the Granth names in a title line (ਅਨੰਦੁ, ਪਟੀ, ਵਾਰ,
+  ਥਿਤੀ, ਸਦੁ) or the Panth knows by a name of its own (Lavan, Asa Di Vaar, Shabad Hazare), a single shabad too; a form
+  (Ashtpadiyan, Chhant) is none. Each has its name (the common one), its author (`by`), and the runs of verses it is, by
+  their first and last ids; they stand in author groups, in the Granth's order within each. An entry's id is the id of
+  the work that offers the bani on its own, where there is one, and `make.py` refuses a list whose bani is not that
+  work's verses or whose banis share a verse. The list is both:
+  - **the topics:** a bani's name, with its author in brackets, is the blue title at the first verse of each of its runs
+    (`"topic": false` where the part's own name already says it: the Japji, So Dar, the closing parts);
+  - **the Bani partition** (`partitions.json`): the author groups, a bani under its author's name without the brackets.
+- **Verse titles:** every shabad, and every salok and swayya of the closing compositions, by its first line; a shabad
+  with its saloks that is no named bani, at its first verse, by that verse's first line; the English in plain letters
+  (`tools/text/standard.py` → `plain`).
 
 ## Introduction
 `intro` in `library/index.json`, from Wikipedia's "Guru Granth Sahib" (above); it states only what that article and the

@@ -4,7 +4,7 @@ The āratī of Lakṣmī (Mahālakṣmī), in Hindi (`hi`), in the widely sung v
 
 - **Text** (`text.txt`): the version Anuradha Paudwal sings, from Drik Panchang and Aarti Mala, with the words it shares with ५१ चालीसा संग्रह आरतियों सहित (Randhir Prakashan, pp. 190–191) as the book spells them. Every choice: `reconciliation.md`.
 - **Meanings:** Ours (`meanings/hi/scriptures.json`, `meanings/en/scriptures.json`).
-- **Recordings:** `audio/anuradha-paudwal/`: Anuradha Paudwal, the "Om Jai Jagdish Hare Aarti Sangrah" jukebox (YouTube `sd31yGqZFlA`), the track from about 33:18 to 38:48 (2328 s); the stanzas from 34:26 (2066 s), every verse sung, in the text's order. The starts come from the transcript, to be set by ear; the transcript has no line of the opening refrain, whose start is a guess to check.
+- **Recordings:** `audio/anuradha-paudwal/`: Anuradha Paudwal, the "Om Jai Jagdish Hare Aarti Sangrah" jukebox (YouTube `sd31yGqZFlA`), the track from about 33:18 to 38:48 (2328 s); the stanzas from 34:26 (2066 s), every verse sung, in the text's order. The starts come from the transcript, to be confirmed; the transcript has no line of the opening refrain, whose start is a guess to check.
 
 Verse types: टेक (refrain, `tek`, shown once at the start although it is sung after every stanza) and पद (stanza, `pad`). The folder's format: `tools/works/README.md`.
 

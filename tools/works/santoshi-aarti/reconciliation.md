@@ -21,12 +21,12 @@ The rule: keep the book, except where the recording sings another witness's word
 | stanza numbers | none | ॥१॥ … ॥११॥ | The standard. |
 | stanza 3, line 2 | धूप, दीप, नैवेद्य, मधुमेवा भोग धरे न्यारे | धूप दीप मधुमेवा भोग धरे न्यारे | As she sings it: Drik Panchang's wording, without नैवेद्य; धरे as the book writes it (Drik धरें). |
 | stanza 5, line 2 | भक्ति मण्डली छाई | भक्त मण्डली छाई | As she sings it: Drik Panchang and Aarti Mala. |
-| stanza 8 | (none) | दुखी दरिद्री रोग संकट मुक्त किये । बहु धन धान्य भरे घर सुख सौभाग्य दिये | She sings it: Drik Panchang's (दुखी दरिद्री, रोग, संकट मुक्त किये, बहु धन-धान्य भरे घर, सुख सौभाग्य दिये), without its commas and hyphen, as Aarti Mala writes the second line (in its stanza 8). The transcripts hear रोगी, which no witness writes: for the owner's ear. |
+| stanza 8 | (none) | दुखी दरिद्री रोग संकट मुक्त किये । बहु धन धान्य भरे घर सुख सौभाग्य दिये | She sings it: Drik Panchang's (दुखी दरिद्री, रोग, संकट मुक्त किये, बहु धन-धान्य भरे घर, सुख सौभाग्य दिये), without its commas and hyphen, as Aarti Mala writes the second line (in its stanza 8). The transcripts hear रोगी, which no witness writes: for the owner's confirmation. |
 | stanza 9 | (none) | ध्यान धरो जाने तेरो मनवांछित फल पायो । पूजा कथा श्रवण कर घर आनन्द आयो | She sings it: the first line as Aarti Mala writes it (both transcripts hear …जल तेडा, तेरो; Drik Panchang ध्यान धर्यो जिस जन ने), the second as Drik Panchang writes it (Aarti Mala आन्नद). |
 | stanza 10 | (none) | शरण गहे की लज्जा रखियो जगदम्बे । संकट तू ही निवारे दयामयी अम्बे | She sings it: रखियो as Aarti Mala writes it (the transcripts hear रख्यो; Drik राखियो), the second line as Drik Panchang writes it (Aarti Mala adds माँ before अम्बे, which she does not sing). |
 | stanza 11 (closing) | (none) | संतोषी माँ की आरती जो कोई जन गावे । ऋद्धि सिद्धि सुख सम्पत्ति जी भरके पावे | She sings it: संतोषी माँ की as Aarti Mala writes it (Drik सन्तोषी माता की), जन as Drik Panchang (Aarti Mala नर), ऋद्धि सिद्धि सुख सम्पत्ति as Drik Panchang without its commas and hyphens, भरके as Aarti Mala (Drik भरकर). |
 
-Not changed: stanza 6, line 2 (विनय करें हम बालक चरनन सिर नाई), where both transcripts hear सेवक for बालक, which no witness writes: for the owner's ear.
+Not changed: stanza 6, line 2 (विनय करें हम बालक चरनन सिर नाई), where both transcripts hear सेवक for बालक, which no witness writes: for the owner's confirmation.
 
 Kept as the book has them: संतोषी (Drik सन्तोषी), तन श्रृंगार लीन्हों (Drik कीन्हों), हँसत (Drik हंसत), चँवर ढुरे (Drik चंवर ढुरें), धरे (Drik धरें), परम प्रिय (Drik परमप्रिय), तामें (Drik तामे), चरनन (faint on the page, read with Drik Panchang), बसै.
 

@@ -4,7 +4,7 @@ The āratī of Śrī Rādhā, the daughter of Vṛṣabhānu, in Hindi (`hi`).
 
 - **Text** (`text.txt`): ५१ चालीसा संग्रह आरतियों सहित (Randhir Prakashan, p. 225, "आरती श्री राधा जी की"), checked against Drik Panchang. Every choice: `reconciliation.md`.
 - **Meanings:** Ours (`meanings/hi/scriptures.json`, `meanings/en/scriptures.json`).
-- **Recordings:** `audio/ambey-bhakti/`: Ambey Bhakti (YouTube `EvXXThG-J6k`, "राधा अष्टमी स्पेशल - आरती श्री वृषभानु सुता की | Aarti Shri Vrishbhanu Suta Ki | Radha Rani ji Aarti"), its track 0:00–4:26 of the video (after 4:26: music). Starts from MMS (`aligned.md`); the verses the checks flag are on the to-check list.
+- **Recordings:** `audio/ambey-bhakti/`: Ambey Bhakti (YouTube `EvXXThG-J6k`, "राधा अष्टमी स्पेशल - आरती श्री वृषभानु सुता की | Aarti Shri Vrishbhanu Suta Ki | Radha Rani ji Aarti"), its track 0:00–4:26 of the video (after 4:26: music). Starts from MMS (`alignment.md`); the verses the checks flag are on the to-hear list.
 
 Verse types: टेक (refrain, `tek`, shown once at the start although it is sung after every stanza) and पद (stanza, `pad`). The folder's format: `tools/works/README.md`.
 

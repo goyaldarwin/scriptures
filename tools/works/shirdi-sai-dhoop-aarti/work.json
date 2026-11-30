@@ -19,19 +19,25 @@
   "hi": "शिर्डीकी सायंकालीन आरती",
   "en": "The evening aarti of Shirdi"
  },
- "parts": {
-  "name": {
-   "hi": "आरती",
-   "en": "Aarti"
-  },
-  "list": [
-   {
-    "key": "aarti",
-    "hi": "धूप आरती",
-    "en": "Dhoop Aarti"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "आरती",
+    "en": "Aarti"
+   },
+   "list": [
+    {
+     "key": "aarti",
+     "hi": "धूप आरती",
+     "en": "Dhoop Aarti"
+    }
+   ]
+  }
+ ],
  "sections": {
   "aarti": {
    "hi": "आरती",
@@ -135,5 +141,8 @@
     "en": "Jaya"
    }
   }
+ },
+ "reasons": {
+  "types": "its verses are abhangs and stanzas under a dhruvapada, not stanzas under a refrain"
  }
 }

@@ -9,5 +9,8 @@
  },
  "window": 6,
  "fill": 0,
- "review": "starts from the transcript and MMS; not yet set by ear"
+ "status": "review",
+ "status_reason": {
+  "en": "starts from the transcript and MMS; not yet set by ear"
+ }
 }

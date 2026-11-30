@@ -1,7 +1,6 @@
 {
  "id": "brahma-chalisa",
  "path": "hinduism/chalisa/brahma/brahma-chalisa",
- "lang": "awa",
  "title": {
   "hi": "श्री ब्रह्मा चालीसा",
   "en": "Shri Brahma Chalisa"
@@ -10,19 +9,25 @@
   "hi": "ब्रह्माजी",
   "en": "Brahma Ji"
  },
- "parts": {
-  "name": {
-   "hi": "चालीसा",
-   "en": "Chalisa"
-  },
-  "list": [
-   {
-    "key": "chalisa",
-    "hi": "श्री ब्रह्मा चालीसा",
-    "en": "Shri Brahma Chalisa"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "चालीसा",
+    "en": "Chalisa"
+   },
+   "list": [
+    {
+     "key": "chalisa",
+     "hi": "श्री ब्रह्मा चालीसा",
+     "en": "Shri Brahma Chalisa"
+    }
+   ]
+  }
+ ],
  "sections": {
   "chalisa-do": {
    "hi": "आरम्भ",

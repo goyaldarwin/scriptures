@@ -1,7 +1,6 @@
 {
  "id": "isha-upanishad",
  "path": "hinduism/veda/yajurveda/shukla-yajurveda/upanishad/isha-upanishad",
- "lang": "sa",
  "title": {
   "hi": "ईशावास्योपनिषद्",
   "en": "Ishavasya Upanishad"
@@ -14,19 +13,25 @@
   "hi": "shlokam.org",
   "en": "shlokam.org"
  },
- "parts": {
-  "name": {
-   "hi": "उपनिषद्",
-   "en": "Upanishad"
-  },
-  "list": [
-   {
-    "key": "isha",
-    "hi": "ईशावास्योपनिषद्",
-    "en": "Ishavasya Upanishad"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "उपनिषद्",
+    "en": "Upanishad"
+   },
+   "list": [
+    {
+     "key": "isha",
+     "hi": "ईशावास्योपनिषद्",
+     "en": "Ishavasya Upanishad"
+    }
+   ]
+  }
+ ],
  "types": {
   "shanti": {
    "name": {

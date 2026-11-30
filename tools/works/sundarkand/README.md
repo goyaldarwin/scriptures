@@ -26,7 +26,7 @@ Readers' bookmarks, notes and progress are stored per work id, so those made in 
 
 ## Audio
 
-`audio/ashwin-pathak/`: Pt. Ashwin Kumar Pathak's recording (YouTube `QjSpUgnEPLU`), transcribed (`transcripts/`) and timed by `tools/audio/make_timings.py` → `library/hinduism/itihasa/ramayan/sundarkand/audio/ashwin-pathak.json` (all 408 verses; 8 placed by estimate, listed under `check`). `fixes.json` holds the hand-checked starts, with the evidence in `fixes.md`. The Chālīsā and āratī as sung are still to be compared with `text.txt` (the open points in `reconciliation.md`).
+`audio/ashwin-pathak/`: Pt. Ashwin Kumar Pathak's recording (YouTube `QjSpUgnEPLU`), transcribed (`transcripts/`) and timed by `tools/audio/make_timings.py` → `library/hinduism/itihasa/ramayan/sundarkand/audio/ashwin-pathak.json` (all 408 verses; 8 placed by estimate, listed under `check`). `repair.json` holds the hand-checked starts, with the evidence in `repair.md`. The Chālīsā and āratī as sung are still to be compared with `text.txt` (the open points in `reconciliation.md`).
 
 ## Structure
 - **Hierarchy:** five parts (Opening prayers, Kishkindha Kand (closing verses), Sundarkand, Shri Hanuman Chalisa, Aarti) › sections › verses. The two Mānas parts keep the Mānas's dohā sections (`kishkindha.30`, `sundar.1` …).

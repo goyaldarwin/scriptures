@@ -1,13 +1,13 @@
 # How verse times are made, checked and fixed
 
 The method for every recording. What each step uses, what is built and what is still to build is marked. The Mānas
-(Pt. Kamlesh Upadhyay) is the reference: its figures below are scored on the owner's starts and ends set by ear
-(`tools/works/manas/audio/kamlesh-upadhyay/owner.json`; figures and method: `aligned.md` beside it).
+(Pt. Kamlesh Upadhyay) is the reference: its figures below are scored on the owner's confirmed starts and ends
+(`tools/works/manas/audio/kamlesh-upadhyay/confirmed.json`; figures and method: `alignment.md` beside it).
 
 ## Why: a verse's end is the next verse's start
 
 The app lights a verse until the next one starts, unless the verse has a set end. Machine timings set no ends, so a
-verse that overruns into the next is the next verse's start being late. On the owner's 450 Mānas ends set by ear, the
+verse that overruns into the next is the next verse's start being late. On the owner's 450 Mānas ends confirmed, the
 next verse started:
 
 | Next verse starts… | the owner's own start | Whisper's | MMS's |
@@ -21,30 +21,29 @@ through the refrain because it has no end.
 
 ## The steps
 
-1. **Rough placement: Whisper** (built: the `transcribe` workflow, `make_timings.py`). The transcript matched to the
+1. **Rough placement: Whisper** (built: the `transcription` workflow, `make_timings.py`). The transcript matched to the
    text gives each verse a rough start. It also shows a recording that skips, repeats or reorders verses (a forced
    aligner assumes the text is all there, in order), and it cuts the recording into windows for step 2.
-2. **Exact starts: Meta's MMS forced aligner** (built: `mms_windows.py` cuts the windows from step 1, the `align` workflow
-   runs `mms_align.py` on each recording in this repository's free Actions, `mms_merge.py` writes `aligned.json`, read by
+2. **Exact starts: Meta's MMS forced aligner** (built: `alignment_windows.py` cuts the windows from step 1, the `alignment` workflow
+   runs `alignment_mms.py` on each recording in this repository's free Actions, `alignment_merge.py` writes `alignment.json`, read by
    `make_timings.py`; the Mānas's first run is in `scriptures-data`, `experiments/align/`). In windows of a minute or two from step 1, overlapping by a verse,
    MMS is given the known text (romanised) with a wildcard between every two lines and at both ends, which absorbs
    refrains and music not in the text. A song whose transcript placed too few verses to cut windows by (fast singing, chant) is given
-   one window, its whole track, with every verse it sings (`mms_windows.py --whole`). Each start is moved by the recording's lean against the owner's starts (0.64 s
-   for the Mānas; a new recording uses 0.6 s until the owner has set 20 or so by ear). A start MMS scores below 0.5
-   keeps step 1's start and goes on the to-check list (`check.json`).
+   one window, its whole track, with every verse it sings (`alignment_windows.py --whole`). Each start is moved by the recording's lean against the owner's starts (0.64 s
+   for the Mānas; a new recording uses 0.6 s until the owner has confirmed 20 or so). A start MMS scores below 0.5
+   keeps step 1's start and goes on the to-hear list (`to-hear.json`).
    **Each line's time is kept too** (the owner: MMS found them and they were thrown away): for a verse of two lines or more,
-   `mms_align.py` keeps each line's first and last letters and score from the same alignment (`"_lines"`), `mms_merge.py`
-   writes those scored 0.5 or more, less the lean, to `lines.json`, and `make_timings.py` publishes the ones inside the verse
+   `alignment_mms.py` keeps each line's first and last letters and score from the same alignment (`"_lines"`), `alignment_merge.py`
+   writes those scored 0.5 or more, less the lean, to `alignment-lines.json`, and `make_timings.py` publishes the ones inside the verse
    as published (its start may be the owner's or a fix), its first line at the verse's start (`"once": true`: each line
    sung once, in order). A tall verse's page then follows its lines by where they are sung, not by their length; a line
    without a time is placed by length between the timed ones, and the verse's end closes the last. A recording gets them
    when it is aligned again (`docs/START-HERE.md`, To build next).
    Mānas, on the owner's 637 starts: within 1 s 78% (Whisper alone 46%), more than 3 s off 5% (34%).
-3. **Ends: from MMS** (built: `mms_align.py` saves each verse's end, `mms_merge.py` passes it on, `make_timings.py` applies
+3. **Ends: from MMS** (built: `alignment_mms.py` saves each verse's end, `alignment_merge.py` passes it on, `make_timings.py` applies
    the rule). MMS knows where each line's last syllable ends. A verse's end is
-   its last line's end + 0.3 s, kept only where the next start is more than 1.5 s later (a refrain or music), so the
-   light moves on to the next verse when this one's singing ends, not when the next one begins.
-4. **Find the errors** (built in `mms_merge.py`, into `check.json`, except listener flags, which the app adds), with no ear needed. A verse is flagged when:
+   its last line's end + 0.3 s, kept only where the next start is more than 1.5 s later (a refrain or music), so a verse played alone stops when its words end. The light does not move at an end: a verse is lit until the next verse's start (`docs/PLAYBOOK.md` §8).
+4. **Find the errors** (built in `alignment_merge.py`, into `to-hear.json`, except listener flags, which the app adds), with no ear needed. A verse is flagged when:
    - MMS and Whisper disagree by more than 2 s;
    - MMS scores any of its lines below 0.5;
    - its length is out of pace: its time against its length in mātrās (syllables for prose and Sanskrit), compared with
@@ -55,15 +54,15 @@ through the refrain because it has no end.
 5. **Fix them** (to build), in order, each only if the one before fails:
    1. align again just the stretch between the nearest trusted starts on each side (the owner's, or MMS's unflagged);
    2. move the start to the nearest onset of singing within ±1.5 s;
-   3. spread it by its length between the trusted neighbours, and put it on the to-check list.
+   3. spread it by its length between the trusted neighbours, and put it on the to-hear list.
    Until these are built, a session checks a flagged start by hearing its stretch in 5-s windows a second apart
-   (`windows.py`: the last window that still begins with the line's first words is at the start), never by a transcript
-   segment's start (it may open on music or the line before), and sets it in `fixes.json` with the windows in `fixes.md`. A start so set leaves the to-check list; where MMS's start agrees with the windows (within a second) the hand start is not kept and MMS's stands; where the windows do not settle a start, the start stays, `fixes.md` says so and `check.json` → `also` keeps it on the list. A word held long (a sung जय) or a line sung twice makes several windows in a row begin with the line's first words: then the windows that hear the line before, or the line's later words, decide, and where they cannot the start is listed.
-6. **The owner's ear** (built: timing mode, the `timing` workflow, `owner.json`). His starts and ends always win. Each
+   (`repair_clip_check.py`: the last window that still begins with the line's first words is at the start), never by a transcript
+   segment's start (it may open on music or the line before), and sets it in `repair.json` with the windows in `repair.md`. A start so set leaves the to-hear list; where MMS's start agrees with the windows (within a second) the hand start is not kept and MMS's stands; where the windows do not settle a start, the start stays, `repair.md` says so and `to-hear.json` → `also` keeps it on the list. A word held long (a sung जय) or a line sung twice makes several windows in a row begin with the line's first words: then the windows that hear the line before, or the line's later words, decide, and where they cannot the start is listed.
+6. **The owner's confirmation** (built: timing mode, the `confirmed-times` workflow, `confirmed.json`). His starts and ends always win. Each
    start he sets becomes an anchor: the stretch up to his next set start is aligned again (to build), so the verses
    around it improve without being touched, and his first starts on a recording measure its lean.
    **His lines win too** (built: in a verse of more than 5 lines, ⏱ and ⏹ on each line in timing mode; the `timing`
-   workflow writes them to `owner_lines.json`, `make_timings.py` publishes them in the audio file's `lines`). Each mark is a
+   workflow writes them to `confirmed-alignment-lines.json`, `make_timings.py` publishes them in the audio file's `lines`). Each mark is a
    singing of that line, with its end where he set one. On that recording MMS's singings of a line he set are not used, an
    MMS singing of another line is used only before the next line he set (a late one would drag the lines after it), and
    the lines between his are spread by length; in a recording not timed line by line the verse's start and end close the
@@ -73,69 +72,66 @@ through the refrain because it has no end.
 
 In kirtan a verse (a whole shabad) is one recording of a few minutes, and its lines are sung again and again: the rahao
 (refrain) opens the song and returns after every pada, lines are sung twice, padas again, and a ragi adds an alaap, a
-manglacharan or a dhaarna, or lines of another shabad. A source like this (`source.json` `"lines": true`) is timed line by
+manglacharan or a dhaarna, or lines of another shabad. A source like this (`source.json` `"alignment": "repeat-search"`) is timed line by
 line: MMS finds every singing of every line (the audio file's `lines`, `docs/LIBRARY.md` §4). The app plays such a verse
 like any other, lit as a whole with no line marked, and the page follows its lines by these times instead of a guess by
 length, forward only (`docs/PLAYBOOK.md` §7).
 
 1. **No transcript:** Whisper places little in singing, and each recording names the verses it sings (`recordings.json`
    `from`/`to`: a shabad; a salok with the rest of its vaar stanza; a bani of pauris), so the step 1 windows are not
-   needed: each track is one window, its whole length, carrying its verses' text (`mms_windows.py`, which a "lines"
+   needed: each track is one window, its whole length, carrying its verses' text (`alignment_windows.py`, which a "lines"
    source always cuts so). A track over 40 minutes (a whole bani: the Oankar, the Sidh Gosht) is beyond one machine's memory
    searched whole, so it is cut into overlapping pieces of 8 minutes, each with the verses its stretch may sing (where they
    fall if the bani is sung evenly by length, give or take 5 minutes or 6% of the track, whichever is more: singing
    drifts from that estimate by up to about 5% of the track, 5.5 minutes in Sehaj Path Kirtan's 106-minute Savaiye); a piece may open and end anywhere in the song, and
    answers for the singings that start in its middle stretch.
-2. **MMS on the whole track** (`mms_align.py` → `line_align.py`): from MMS's frame-by-frame letter probabilities, the best
+2. **MMS on the whole track** (`alignment_mms.py` → `alignment_mms_repeat_search.py`): from MMS's frame-by-frame letter probabilities, the best
    path through a grammar of how a shabad is sung: a pada line by line (a line again, back to an earlier line of the
-   pada, a line left out at a cost, a heading — ਮਹਲਾ, ਸਲੋਕੁ, ੴ … — at none); the rahao before the first pada and after
+   pada, a line left out at a cost, a title line like any other: every line of a verse is read); the rahao before the first pada and after
    each, as often as sung; the next pada, or a later one at a cost, and so opening on a later pada or ending before the
    last (a chhant's stanza sung on its own, one recording each); and between any two lines a filler for what the text
    does not hold, which costs a frame its best letter less a penalty (small where MMS hears no letter), so a line is
    placed only where its own letters are heard about as well as anything else. Beside it the plain in-order alignment
    (each line once, in order, a filler between: step 2 above).
-3. **Merge and checks** (`mms_merge.py`): kept are the search's singings it scores 0.35 or more, and the in-order
-   alignment's first singing of a line the search left out where the lines around it place it (`line_align.merge`); a
+3. **Merge and checks** (`alignment_merge.py`): kept are the search's singings it scores 0.35 or more, and the in-order
+   alignment's first singing of a line the search left out where the lines around it place it (`alignment_mms_repeat_search.merge`); a
    singing's end is cut to the next singing's start. **A singing that swallowed the lines before it is shared out**
-   (`line_align.split_swallowed`; the owner: the page jumped over a line, and every recording timed line by line is fixed
+   (`alignment_mms_repeat_search.split_swallowed`; the owner: the page jumped over a line, and every recording timed line by line is fixed
    so, always): where lines have no singing yet, the next line's singing follows the line before them within 1.5 s and
    lasts more than 1.6 times its own length at the song's pace, it is shared by length among those lines and its own (in
-   Japji 27 of Sehaj Path Kirtan, ਗਾਵਹਿ ਇੰਦ held 16 s, its singing and ਗਾਵਹਿ ਈਸਰੁ ਬਰਮਾ's). A heading is never given a share.
-   **A heading is a whole word** (`line_align.is_head`: ਮਹਲਾ, ਮਃ and ਘਰੁ only before their number), never part of one: the
-   search passes a heading over at no cost, so a sung line taken for one (ਸਵਾਰੇ read as ਵਾਰ, ਸੋ ਘਰੁ ਕੇਹਾ as ਘਰੁ) was
-   dropped freely. Starts move by the lean (0.6 s until the owner has set some by ear).
-   `check.json` lists a verse when fewer than half its lines are found and the letters MMS hears are more like another
+   Japji 27 of Sehaj Path Kirtan, ਗਾਵਹਿ ਇੰਦ held 16 s, its singing and ਗਾਵਹਿ ਈਸਰੁ ਬਰਮਾ's). **A title line is known from the work's data, never guessed from its words** (a verse's `tl`: the lines its source marks as naming the raag, the writer or the form; `tools/works/guru-granth-sahib/title-lines.json`): it is searched for and timed as any line, a verse starts at it where it is found, and it differs only in not being sung again with the rahao. A missing title line does not by itself list a verse to hear. Starts move by the lean (0.6 s until the owner has confirmed some).
+   `to-hear.json` lists a verse when fewer than half its lines are found and the letters MMS hears are more like another
    verse of the work (`title`: the recording may not sing the verse its title names, or only part of it), when more than
    a quarter of its lines are not found (`unsung`), or when MMS hears letters well after the track's last singing
-   (`beyond`: a video of several shabads; its track's `end` is set by hand, the evidence in `fixes.md`).
-4. **By ear:** a flagged line is heard in 5-s windows (`windows.py`), as in step 5 above. The owner's marks in the app are
+   (`beyond`: a video of several shabads; its track's `end` is set by hand, the evidence in `repair.md`).
+4. **Repair by clip check:** a flagged line is heard in 5-s windows (`repair_clip_check.py`), as in step 5 above. The owner's marks in the app are
    per verse (its first singing) and, in a verse of more than 5 lines, per line (step 6); the other lines are MMS's.
 
-The search's costs (`line_align.py` `P`) were tuned on the Shabad Guru pilot's emissions (`scriptures-data`,
-`experiments/kirtan/`), against the lines read from MMS's letters and the starts heard in 5-s windows (its `fixes.md`).
+The search's costs (`alignment_mms_repeat_search.py` `P`) were tuned on the Shabad Guru pilot's emissions (`scriptures-data`,
+`experiments/kirtan/`), against the lines read from MMS's letters and the starts heard in 5-s windows (its `repair.md`).
 
 ## When a recording uses steps 2–5
 
-**A new recording** uses steps 2–5 at once and is published without waiting for the owner's ear (the owner: "Don't wait
+**A new recording** uses steps 2–5 at once and is published without waiting for the owner's confirmation (the owner: "Don't wait
 for me to review the recordings"); its lean is 0.6 s until he has set starts on it, and what the checks flag is on his
-to-check list.
+to-hear list.
 
-**A recording already timed from step 1 alone** switches once steps 2–5 score better on the owner's starts set by ear for
-it (20–30 are enough; the Kaṭha Upaniṣad has 75; `mms_score.py`): within 1 s and more than 3 s off, against step 1 alone,
-the same table as `aligned.md`, with the figures recorded beside the recording (`aligned.md`). On the owner's word it may
+**A recording already timed from step 1 alone** switches once steps 2–5 score better on the owner's confirmed starts for
+it (20–30 are enough; the Kaṭha Upaniṣad has 75; `alignment_score.py`): within 1 s and more than 3 s off, against step 1 alone,
+the same table as `alignment.md`, with the figures recorded beside the recording (`alignment.md`). On the owner's word it may
 switch before he has set any start (the Gītā's, the Vālmīki Rāmāyaṇa's): it is then published for review (`source.json`
-"review"), so every start stays on his to-check list until scored.
+"status": "review"), so every start stays on his to-hear list until scored.
 
 ## Where it runs
 
-In the public repo's Actions (free), the `align` workflow, like `transcribe`, and like it with at most 14 jobs at once, so the checks, the site's
+In the public repo's Actions (free), the `alignment` workflow, like `transcription`, and like it with at most 14 jobs at once, so the checks, the site's
 publishing and the owner's timing submissions are never queued behind it (`docs/PLAYBOOK.md`, "GitHub Actions minutes").
 Many short recordings (kirtan: a few minutes each) share a job (`per_job`, e.g. 25), so a machine's setup (about a minute)
 is paid once per job and a run of 256 jobs holds thousands of recordings. MMS takes about as long as the audio.
 The whole Mānas with MMS is about 2,350 runner minutes.
 MMS's weights (`model.pt`, about 1.2 GB) come from Meta's `dl.fbaipublicfiles.com`; when that download fails (its certificate
-expired once), the `align` workflow takes the same file from its copy on Hugging Face (`seanghay/khmer-forced-aligner`) and
-accepts it only with the SHA-256 pinned in `align.yml`: the file whose alignments of two recordings already aligned with
+expired once), the `alignment` workflow takes the same file from its copy on Hugging Face (`seanghay/khmer-forced-aligner`) and
+accepts it only with the SHA-256 pinned in `alignment.yml`: the file whose alignments of two recordings already aligned with
 Meta's download (the Kuber and Chandraghanta āratīs) came out identical, start, end and score of every verse.
 
 ## Still to apply it to

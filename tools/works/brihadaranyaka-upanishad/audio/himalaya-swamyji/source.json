@@ -1,2 +1,11 @@
-{"id": "himalaya-swamyji", "work": "hinduism/veda/yajurveda/shukla-yajurveda/upanishad/brihadaranyaka-upanishad", "type": "youtube", "lang": "sa",
- "title": {"hi": "हिमालय स्वामीजी", "en": "Himalaya Swamyji"}}
+{
+ "id": "himalaya-swamyji",
+ "work": "hinduism/veda/yajurveda/shukla-yajurveda/upanishad/brihadaranyaka-upanishad",
+ "type": "youtube",
+ "lang": "sa",
+ "title": {
+  "hi": "हिमालय स्वामीजी",
+  "en": "Himalaya Swamyji"
+ },
+ "status": "published"
+}

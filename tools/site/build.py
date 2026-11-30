@@ -53,9 +53,9 @@ import subprocess
 r = subprocess.run(['node', '--check', os.path.join(HERE, 'app.js')], capture_output=True, text=True)
 if r.returncode: sys.exit('APP PROBLEM: tools/site/app.js does not parse\n' + r.stderr)
 # one word for one thing (docs/PLAYBOOK.md §7): the app's English labels (the second half of each T('…', '…'), and the
-# template's data-en) never say "translation" (a meaning), "listen" or "hear" (play), "text" (a verse) or "colophon"
+# template's data-en) never say "translation" (a meaning), "listen" or "hear" (play; "to hear" names the to-hear list), "text" (a verse) or "colophon"
 _labels = re.findall(r"T\(\s*'(?:[^'\\]|\\.)*'\s*,\s*'((?:[^'\\]|\\.)*)'", app) + re.findall(r'data-en="([^"]*)"', tpl)
-_bad = sorted({l for l in _labels if re.search(r'\btranslat|\bcolophon', l, re.I) or (len(l.split()) <= 4 and re.search(r'\b(listen|hear|text)\b', l, re.I))})
+_bad = sorted({l for l in _labels if re.search(r'\btranslat|\bcolophon', l, re.I) or (len(l.split()) <= 4 and re.search(r'\b(listen|hear|text)\b', re.sub(r'\bto hear\b', '', l, flags=re.I), re.I))})
 if _bad: sys.exit('APP PROBLEM: labels outside the vocabulary of docs/PLAYBOOK.md §7 (meaning, play, verse, closing words): ' + '; '.join(_bad[:5]))
 # ---------- website ----------
 if os.path.isdir(os.path.join(SITE, 'app')): shutil.rmtree(os.path.join(SITE, 'app'))

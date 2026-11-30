@@ -1,7 +1,6 @@
 {
  "id": "shanishchar-chalisa",
  "path": "hinduism/chalisa/shani/shanishchar-chalisa",
- "lang": "awa",
  "title": {
   "hi": "श्री शनिश्चर चालीसा",
   "en": "Shri Shanishchar Chalisa"
@@ -10,19 +9,25 @@
   "hi": "शनिदेव",
   "en": "Shani Dev"
  },
- "parts": {
-  "name": {
-   "hi": "चालीसा",
-   "en": "Chalisa"
-  },
-  "list": [
-   {
-    "key": "chalisa",
-    "hi": "श्री शनिश्चर चालीसा",
-    "en": "Shri Shanishchar Chalisa"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "चालीसा",
+    "en": "Chalisa"
+   },
+   "list": [
+    {
+     "key": "chalisa",
+     "hi": "श्री शनिश्चर चालीसा",
+     "en": "Shri Shanishchar Chalisa"
+    }
+   ]
+  }
+ ],
  "sections": {
   "chalisa-do": {
    "hi": "आरम्भ",

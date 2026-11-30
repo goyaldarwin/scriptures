@@ -1,7 +1,6 @@
 {
  "id": "pretraj-chalisa",
  "path": "hinduism/chalisa/pretraj/pretraj-chalisa",
- "lang": "awa",
  "title": {
   "hi": "श्री प्रेतराज चालीसा",
   "en": "Shri Pretraj Chalisa"
@@ -10,19 +9,25 @@
   "hi": "प्रेतराज सरकार",
   "en": "Pretraj Sarkar"
  },
- "parts": {
-  "name": {
-   "hi": "चालीसा",
-   "en": "Chalisa"
-  },
-  "list": [
-   {
-    "key": "chalisa",
-    "hi": "श्री प्रेतराज चालीसा",
-    "en": "Shri Pretraj Chalisa"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "चालीसा",
+    "en": "Chalisa"
+   },
+   "list": [
+    {
+     "key": "chalisa",
+     "hi": "श्री प्रेतराज चालीसा",
+     "en": "Shri Pretraj Chalisa"
+    }
+   ]
+  }
+ ],
  "sections": {
   "chalisa-do": {
    "hi": "आरम्भ",

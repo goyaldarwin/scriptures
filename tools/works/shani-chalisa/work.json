@@ -1,7 +1,6 @@
 {
  "id": "shani-chalisa",
  "path": "hinduism/chalisa/shani/shani-chalisa",
- "lang": "awa",
  "title": {
   "hi": "श्री शनि चालीसा",
   "en": "Shri Shani Chalisa"
@@ -10,19 +9,25 @@
   "hi": "शनिदेव",
   "en": "Shani Dev"
  },
- "parts": {
-  "name": {
-   "hi": "चालीसा",
-   "en": "Chalisa"
-  },
-  "list": [
-   {
-    "key": "chalisa",
-    "hi": "श्री शनि चालीसा",
-    "en": "Shri Shani Chalisa"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "चालीसा",
+    "en": "Chalisa"
+   },
+   "list": [
+    {
+     "key": "chalisa",
+     "hi": "श्री शनि चालीसा",
+     "en": "Shri Shani Chalisa"
+    }
+   ]
+  }
+ ],
  "sections": {
   "chalisa-do": {
    "hi": "आरम्भ",

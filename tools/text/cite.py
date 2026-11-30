@@ -1,7 +1,7 @@
 """A verse's number as it is cited: one rule per work, the one source of every number the app shows or finds.
 
 Every number a reader sees for a verse comes from here: the player ("Verse 106.3", "Mantra 2.1.1"), Resume, the
-footer's ranges, a verse's place (bookmarks, notes, search results, the verse menu, the to-check list), the number search ("2.1.1", "106.3", "दोहा ४५") and the number at the end of our
+footer's ranges, a verse's place (bookmarks, notes, search results, the verse menu, the to-hear list), the number search ("2.1.1", "106.3", "दोहा ४५") and the number at the end of our
 meanings where the verse prints none (the Śrī Rudram). The exporter (tools/works/export.py) writes it into every item as
 `c`; the app reads `c` and never builds a number of its own; tools/site/library.py checks it (`check`).
 
@@ -71,7 +71,7 @@ def of(item, R, part_key, named=()):
 
 def compute(items, M):
     """Write `c` into every item, by the work's rule."""
-    R = rule(M); keys = [p.get('key') for p in M['parts']['list']]
+    R = rule(M); keys = [p.get('key') for p in M['partitions'][0]['list']]
     named = set(M.get('sections') or {})
     for it in items: it['c'] = of(it, R, keys[it['p']] if it['p'] < len(keys) else '', named)
 
@@ -104,8 +104,8 @@ def check(w):
     return out
 
 # ---- cases the build checks (tools/site/library.py), each a mistake this module must never make ----
-_MANAS = {'cite': {'by': ['sec', 'n'], 'types': {'do': ['n'], 'so': ['n']}}, 'parts': {'list': [{'key': 'bal'}]}}
-_KATHA = {'cite': {'by': ['part', 'sec', 'n']}, 'parts': {'list': [{'key': '1'}, {'key': '2'}]}}
+_MANAS = {'cite': {'by': ['sec', 'n'], 'types': {'do': ['n'], 'so': ['n']}}, 'partitions': [{'list': [{'key': 'bal'}]}]}
+_KATHA = {'cite': {'by': ['part', 'sec', 'n']}, 'partitions': [{'list': [{'key': '1'}, {'key': '2'}]}]}
 CASES = [
     (_MANAS, {'p': 0, 's': '106', 'y': 'cau', 'n': '3'}, '106.3'),       # a chaupai under its doha
     (_MANAS, {'p': 0, 's': '106', 'y': 'do', 'n': '106'}, '106'),        # the doha by its own number
@@ -116,22 +116,22 @@ CASES = [
     (_MANAS, {'p': 0, 's': '122', 'y': 'shloka', 'n': '१२२ग'}, '122ग'),  # a śloka of a dohā's lettered group: its own number
     (_KATHA, {'p': 1, 's': 'v2.1', 'y': 'mantra', 'n': '1'}, '2.1.1'),   # adhyāya.vallī.mantra, from the part key and the section
     (_KATHA, {'p': 0, 's': 'shanti', 'y': 'shanti', 'n': ''}, ''),       # no number: no citation
-    ({'cite': {'by': ['sec', 'n']}, 'parts': {'list': [{}]}}, {'p': 0, 's': 'sundara.15', 'y': 'shloka', 'n': '30'}, '15.30'),   # a sarga in a dotted id
-    ({'cite': {'by': ['sec', 'n']}, 'sections': {'aranya.p1': {}}, 'parts': {'list': [{}]}}, {'p': 0, 's': 'aranya.p1', 'y': 'shloka', 'n': '3'}, '3'),   # a named section: no number of its own
-    ({'cite': {'by': ['part', 'n']}, 'parts': {'list': [{'key': '1'}, {'key': '2'}]}}, {'p': 1, 's': 'a02.p8', 'y': 'pauri', 'n': '8'}, '2.8'),   # the Sukhmani: ashtapadi.pauri
-    ({'parts': {'list': [{}]}}, {'p': 0, 's': 'sh13a', 'y': 'shloka', 'n': '13अ'}, '13अ'),   # the default: the verse's own number
+    ({'cite': {'by': ['sec', 'n']}, 'partitions': [{'list': [{}]}]}, {'p': 0, 's': 'sundara.15', 'y': 'shloka', 'n': '30'}, '15.30'),   # a sarga in a dotted id
+    ({'cite': {'by': ['sec', 'n']}, 'sections': {'aranya.p1': {}}, 'partitions': [{'list': [{}]}]}, {'p': 0, 's': 'aranya.p1', 'y': 'shloka', 'n': '3'}, '3'),   # a named section: no number of its own
+    ({'cite': {'by': ['part', 'n']}, 'partitions': [{'list': [{'key': '1'}, {'key': '2'}]}]}, {'p': 1, 's': 'a02.p8', 'y': 'pauri', 'n': '8'}, '2.8'),   # the Sukhmani: ashtapadi.pauri
+    ({'partitions': [{'list': [{}]}]}, {'p': 0, 's': 'sh13a', 'y': 'shloka', 'n': '13अ'}, '13अ'),   # the default: the verse's own number
 ]
 
 def selftest():
     bad = []
     for M, it, want in CASES:
-        got = of(dict(it), rule(M), M['parts']['list'][it['p']].get('key'), set(M.get('sections') or {}))
+        got = of(dict(it), rule(M), M['partitions'][0]['list'][it['p']].get('key'), set(M.get('sections') or {}))
         if got != want: bad.append((f'{it}', want, got))
-    w = {'parts': {'list': [{}]}, 'items': [{'id': 'a', 'p': 0, 's': 'x', 'y': 'pad', 'n': '1', 'c': '1', 'v': ['… ॥२॥']},
+    w = {'partitions': [{'list': [{}]}], 'items': [{'id': 'a', 'p': 0, 's': 'x', 'y': 'pad', 'n': '1', 'c': '1', 'v': ['… ॥२॥']},
                                             {'id': 'b', 'p': 0, 's': 'y', 'y': 'pad', 'n': '1', 'c': '1', 'v': ['…']}]}
     w['items'].append({'id': 'c', 'p': 0, 's': 'z', 'y': 'do', 'n': '101क', 'c': '101क', 'v': ['… ॥१०१ क॥']})   # a lettered number without brackets
     if len(check(w)) != 3: bad.append(('check: a printed number that is not n, a number cited twice, a mark written otherwise', 3, check(w)))
-    g = {'cite': {'by': ['sec', 'n'], 'mark': 'none'}, 'parts': {'list': [{}]},   # the Granth: ॥੪॥੧॥ counts stanzas, not the place
+    g = {'cite': {'by': ['sec', 'n'], 'mark': 'none'}, 'partitions': [{'list': [{}]}],   # the Granth: ॥੪॥੧॥ counts stanzas, not the place
          'items': [{'id': '14.1', 'p': 0, 's': '14', 'y': 'shabad', 'n': '1', 'c': '14.1', 'v': ['… ॥੪॥੧॥']},
                    {'id': '14.2', 'p': 0, 's': '14', 'y': 'shabad', 'n': '2', 'c': '14.2', 'v': ['… ॥੪॥੨॥']}]}
     if check(g): bad.append(('check: mark "none" compares no printed number', [], check(g)))

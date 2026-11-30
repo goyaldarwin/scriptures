@@ -1,7 +1,6 @@
 {
  "id": "ramraksha",
  "path": "hinduism/stotra/budha-kaushik/ramraksha",
- "lang": "sa",
  "title": {
   "hi": "श्रीरामरक्षास्तोत्रम्",
   "en": "Shri Ram Raksha Stotram"
@@ -14,19 +13,25 @@
   "hi": "वन्दे गुरु परम्पराम्",
   "en": "Vande Guru Paramparaam"
  },
- "parts": {
-  "name": {
-   "hi": "पाठ",
-   "en": "Paath"
-  },
-  "list": [
-   {
-    "key": "ramraksha",
-    "hi": "श्रीरामरक्षास्तोत्रम्",
-    "en": "Shri Ram Raksha Stotram"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "पाठ",
+    "en": "Paath"
+   },
+   "list": [
+    {
+     "key": "ramraksha",
+     "hi": "श्रीरामरक्षास्तोत्रम्",
+     "en": "Shri Ram Raksha Stotram"
+    }
+   ]
+  }
+ ],
  "types": {
   "mantra": {
    "name": {

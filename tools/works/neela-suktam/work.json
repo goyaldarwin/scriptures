@@ -1,7 +1,6 @@
 {
  "id": "neela-suktam",
  "path": "hinduism/veda/yajurveda/krishna-yajurveda/samhita/neela-suktam",
- "lang": "sa",
  "title": {
   "hi": "नीलासूक्तम्",
   "en": "Neela Suktam"
@@ -14,19 +13,25 @@
   "hi": "श्लोकम् (shlokam.org)",
   "en": "Shlokam (shlokam.org)"
  },
- "parts": {
-  "name": {
-   "hi": "सूक्त",
-   "en": "Sukta"
-  },
-  "list": [
-   {
-    "key": "sukta",
-    "hi": "नीलासूक्तम्",
-    "en": "Neela Suktam"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "सूक्त",
+    "en": "Sukta"
+   },
+   "list": [
+    {
+     "key": "sukta",
+     "hi": "नीलासूक्तम्",
+     "en": "Neela Suktam"
+    }
+   ]
+  }
+ ],
  "types": {
   "mangala": {
    "name": {

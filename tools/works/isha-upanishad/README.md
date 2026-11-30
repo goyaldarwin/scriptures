@@ -6,7 +6,7 @@ Shelf: हिन्दू धर्म › वेद › यजुर्वे�
 - **Text:** the owner's printout of <https://shlokam.org/text/isha-upanishad.htm> is the source of truth. The private copy is in scriptures-data at `hinduism/veda/yajurveda/shukla-yajurveda/upanishad/isha-upanishad/printouts/shlokam/isha-upanishad.pdf`. It is checked against the standard Kāṇva text, with sanskritdocuments.org as the second witness. Every correction, and why, is in `reconciliation.md`. The printout has no svara marks, so neither does the text.
 - **Meanings:** written for this library (`hi-scriptures`, `en-scriptures`), one to three sentences per mantra. They follow Śaṅkara's reading, are informed by the printout, and are not copied from it. Brief context and other readings are in the footnotes.
 - **Word meanings:** written for this library, informed by the printout's word-by-word lists.
-- **Audio:** SMVedroad, “Ishavashya Upanishad Chant … With Lyrics” (YouTube `mzczDkOtk0k`), in `audio/smvedroad/` (`source.json`, `recordings.json`). The private copy is in scriptures-data at `hinduism/veda/yajurveda/shukla-yajurveda/upanishad/isha-upanishad/audio/smvedroad/`. Live: `make_timings.py` times all 19 items from the transcript (`transcripts/`); two starts are hand-checked (`fixes.json`, evidence in `fixes.md`).
+- **Audio:** SMVedroad, “Ishavashya Upanishad Chant … With Lyrics” (YouTube `mzczDkOtk0k`), in `audio/smvedroad/` (`source.json`, `recordings.json`). The private copy is in scriptures-data at `hinduism/veda/yajurveda/shukla-yajurveda/upanishad/isha-upanishad/audio/smvedroad/`. Live: `make_timings.py` times all 19 items from the transcript (`transcripts/`); two starts are hand-checked (`repair.json`, evidence in `repair.md`).
 
 ## Files
 The folder's format: `tools/works/README.md`.

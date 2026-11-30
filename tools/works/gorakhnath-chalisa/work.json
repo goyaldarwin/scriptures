@@ -1,7 +1,6 @@
 {
  "id": "gorakhnath-chalisa",
  "path": "hinduism/chalisa/gorakhnath/gorakhnath-chalisa",
- "lang": "awa",
  "title": {
   "hi": "श्री गोरख चालीसा",
   "en": "Shri Gorakh Chalisa"
@@ -10,19 +9,25 @@
   "hi": "गुरु गोरखनाथ",
   "en": "Guru Gorakhnath"
  },
- "parts": {
-  "name": {
-   "hi": "चालीसा",
-   "en": "Chalisa"
-  },
-  "list": [
-   {
-    "key": "chalisa",
-    "hi": "श्री गोरख चालीसा",
-    "en": "Shri Gorakh Chalisa"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "चालीसा",
+    "en": "Chalisa"
+   },
+   "list": [
+    {
+     "key": "chalisa",
+     "hi": "श्री गोरख चालीसा",
+     "en": "Shri Gorakh Chalisa"
+    }
+   ]
+  }
+ ],
  "sections": {
   "chalisa-do": {
    "hi": "आरम्भ",

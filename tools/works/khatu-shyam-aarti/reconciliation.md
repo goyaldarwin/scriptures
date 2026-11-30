@@ -22,4 +22,4 @@ The item ids keep the stanzas they name across the two versions (`aarti.pad2` is
 Our own, one per verse (`meanings/hi/scriptures.json`, `meanings/en/scriptures.json`), written again for this version.
 
 ## The recording
-Spiritual Activity (YouTube `JZmGQyKfonA`, `audio/spiritual-activity/`) sings this text in its order, the closing stanza (`aarti.pad7`) and then the refrain once more. Its starts were read by hand on 5-s windows (`audio/spiritual-activity/fixes.md`).
+Spiritual Activity (YouTube `JZmGQyKfonA`, `audio/spiritual-activity/`) sings this text in its order, the closing stanza (`aarti.pad7`) and then the refrain once more. Its starts were read by hand on 5-s windows (`audio/spiritual-activity/repair.md`).

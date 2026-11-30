@@ -1,7 +1,6 @@
 {
  "id": "hanuman-chalisa",
  "path": "hinduism/chalisa/hanuman/hanuman-chalisa",
- "lang": "awa",
  "title": {
   "hi": "श्री हनुमान चालीसा",
   "en": "Shri Hanuman Chalisa"
@@ -10,17 +9,23 @@
   "hi": "गोस्वामी तुलसीदास",
   "en": "Goswami Tulsidas"
  },
- "parts": {
-  "name": {
-   "hi": "चालीसा",
-   "en": "Chalisa"
-  },
-  "list": [
-   {
-    "key": "chalisa",
-    "hi": "श्री हनुमान चालीसा",
-    "en": "Shri Hanuman Chalisa"
-   }
-  ]
- }
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "चालीसा",
+    "en": "Chalisa"
+   },
+   "list": [
+    {
+     "key": "chalisa",
+     "hi": "श्री हनुमान चालीसा",
+     "en": "Shri Hanuman Chalisa"
+    }
+   ]
+  }
+ ]
 }

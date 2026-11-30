@@ -1,7 +1,6 @@
 {
  "id": "shri-suktam",
  "path": "hinduism/veda/rigveda/samhita/shri-suktam",
- "lang": "sa",
  "title": {
   "hi": "श्रीसूक्तम्",
   "en": "Shri Suktam"
@@ -14,19 +13,25 @@
   "hi": "श्लोकम् (shlokam.org)",
   "en": "Shlokam (shlokam.org)"
  },
- "parts": {
-  "name": {
-   "hi": "सूक्त",
-   "en": "Sukta"
-  },
-  "list": [
-   {
-    "key": "sukta",
-    "hi": "श्रीसूक्तम्",
-    "en": "Shri Suktam"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "सूक्त",
+    "en": "Sukta"
+   },
+   "list": [
+    {
+     "key": "sukta",
+     "hi": "श्रीसूक्तम्",
+     "en": "Shri Suktam"
+    }
+   ]
+  }
+ ],
  "types": {
   "mantra": {
    "name": {

@@ -74,9 +74,9 @@ textfile.write(os.path.join(WORK, 'text.txt'), items, topics, PART_KEYS, 'awa', 
 
 plans = {k: {'n': len(v), 'end': [LAST.get(ids[v[str(n)]], ids[v[str(n)]]) for n in range(1, len(v) + 1)]} for k, v in d['P'].items()}   # a day ends after the whole group
 book = {
-    'plans': [
-        {'id': 'M', 'name': {'hi': 'मासपारायण', 'en': '30-day'}, 'long': {'hi': 'मासपारायण (३० दिन)', 'en': 'Māsa-pārāyaṇa (30 days)'}, 'unit': {'hi': 'विश्राम', 'en': 'Vishram'}, 'before': ['vidhi'], 'after': ['aarti', 'visarjan'], **plans['M']},
-        {'id': 'N', 'name': {'hi': 'नवाह्नपारायण', 'en': '9-day'}, 'long': {'hi': 'नवाह्नपारायण (९ दिन)', 'en': 'Navāhna-pārāyaṇa (9 days)'}, 'unit': {'hi': 'विश्राम', 'en': 'Vishram'}, 'before': ['vidhi'], 'after': ['aarti', 'visarjan'], **plans['N']},
+    'partitions': [
+        {'id': 'M', 'kind': 'plan', 'covers': 'all', 'order': 'book', 'name': {'hi': 'मासपारायण', 'en': '30-day'}, 'long': {'hi': 'मासपारायण (३० दिन)', 'en': 'Māsa-pārāyaṇa (30 days)'}, 'unit': {'hi': 'विश्राम', 'en': 'Vishram'}, 'before': ['vidhi'], 'after': ['aarti', 'visarjan'], **plans['M']},
+        {'id': 'N', 'kind': 'plan', 'covers': 'all', 'order': 'book', 'name': {'hi': 'नवाह्नपारायण', 'en': '9-day'}, 'long': {'hi': 'नवाह्नपारायण (९ दिन)', 'en': 'Navāhna-pārāyaṇa (9 days)'}, 'unit': {'hi': 'विश्राम', 'en': 'Vishram'}, 'before': ['vidhi'], 'after': ['aarti', 'visarjan'], **plans['N']},
     ],
     'renamed': FIRST,
     # a reader's place saved as a bare item position (no id) counts the joint caupāīs as one: [position, items added there]
@@ -129,5 +129,5 @@ for x in IT:
 for lg, m, notes, title in (('hi', hi, hin, {'hi': 'गीताप्रेस — हिंदी भावार्थ (हनुमानप्रसाद पोद्दार)', 'en': 'Gita Press — Hindi meaning (Hanuman Prasad Poddar)'}),
                             ('en', en, enn, {'hi': 'गीताप्रेस — अंग्रेज़ी अर्थ', 'en': 'Gita Press — English meaning'})):
     m, notes = spread(m, notes, lg)
-    jsonio.dump_meanings(os.path.join(WORK, 'meanings', lg, 'gitapress.json'), {'title': title, 'order': 2, 'copied': True, 'm': m, 'notes': notes})
+    jsonio.dump_meanings(os.path.join(WORK, 'meanings', lg, 'gitapress.json'), {'title': title, 'order': 2, 'copied': True, 'm': m, 'footnotes': notes})
 print(f'{len(items)} verses ({len(JOINT)} joint caupāīs split into {sum(len(v) for v in JOINT.values())}); meanings hi {len(hi)}, en {len(en)}')

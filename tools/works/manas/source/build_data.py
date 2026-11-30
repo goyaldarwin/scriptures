@@ -1,5 +1,5 @@
 import json,re,unicodedata,collections
-from align import norm_loose, words_dev
+from placement_transcript_match import norm_loose, words_dev
 hu=json.load(open('hi_units_raw.json')); eu=json.load(open('en_units.json'))
 KANDS=['bal','ayodhya','aranya','kishkindha','sundar','lanka','uttar']
 DIG=str.maketrans('०१२३४५६७८९','0123456789')

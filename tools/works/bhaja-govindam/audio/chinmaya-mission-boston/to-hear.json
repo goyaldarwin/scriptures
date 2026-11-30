@@ -1,0 +1,9 @@
+{
+ "why": "Starts the 5-s windows (tools/audio/repair_clip_check.py) do not settle within a second (repair.md), for the owner's confirmation.",
+ "ids": [
+  "sh2",
+  "sh19",
+  "sh26",
+  "sh30"
+ ]
+}

@@ -1,7 +1,6 @@
 {
  "id": "ganesha-chalisa",
  "path": "hinduism/chalisa/ganesha/ganesha-chalisa",
- "lang": "awa",
  "title": {
   "hi": "श्री गणेश चालीसा",
   "en": "Shri Ganesh Chalisa"
@@ -10,19 +9,25 @@
   "hi": "श्री गणेश",
   "en": "Shri Ganesh"
  },
- "parts": {
-  "name": {
-   "hi": "चालीसा",
-   "en": "Chalisa"
-  },
-  "list": [
-   {
-    "key": "chalisa",
-    "hi": "श्री गणेश चालीसा",
-    "en": "Shri Ganesh Chalisa"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "चालीसा",
+    "en": "Chalisa"
+   },
+   "list": [
+    {
+     "key": "chalisa",
+     "hi": "श्री गणेश चालीसा",
+     "en": "Shri Ganesh Chalisa"
+    }
+   ]
+  }
+ ],
  "sections": {
   "chalisa-do": {
    "hi": "आरम्भ",

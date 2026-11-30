@@ -1,7 +1,6 @@
 {
  "id": "mandukya-upanishad",
  "path": "hinduism/veda/atharvaveda/upanishad/mandukya-upanishad",
- "lang": "sa",
  "title": {
   "hi": "माण्डूक्योपनिषद्",
   "en": "Mandukya Upanishad"
@@ -14,19 +13,25 @@
   "hi": "sanskritdocuments.org",
   "en": "sanskritdocuments.org"
  },
- "parts": {
-  "name": {
-   "hi": "उपनिषद्",
-   "en": "Upanishad"
-  },
-  "list": [
-   {
-    "key": "mandukya",
-    "hi": "माण्डूक्योपनिषद्",
-    "en": "Mandukya Upanishad"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "उपनिषद्",
+    "en": "Upanishad"
+   },
+   "list": [
+    {
+     "key": "mandukya",
+     "hi": "माण्डूक्योपनिषद्",
+     "en": "Mandukya Upanishad"
+    }
+   ]
+  }
+ ],
  "types": {
   "shanti": {
    "name": {
