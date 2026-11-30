@@ -10,19 +10,25 @@
   "hi": "श्री गीता",
   "en": "Shri Gita"
  },
- "parts": {
-  "name": {
-   "hi": "चालीसा",
-   "en": "Chalisa"
-  },
-  "list": [
-   {
-    "key": "chalisa",
-    "hi": "श्री गीता चालीसा",
-    "en": "Shri Gita Chalisa"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "चालीसा",
+    "en": "Chalisa"
+   },
+   "list": [
+    {
+     "key": "chalisa",
+     "hi": "श्री गीता चालीसा",
+     "en": "Shri Gita Chalisa"
+    }
+   ]
+  }
+ ],
  "sections": {
   "chalisa-cau": {
    "hi": "चालीसा",

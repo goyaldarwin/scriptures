@@ -10,19 +10,25 @@
   "hi": "राणी सती (दादीजी)",
   "en": "Rani Sati (Dadi Ji)"
  },
- "parts": {
-  "name": {
-   "hi": "आरती",
-   "en": "Aarti"
-  },
-  "list": [
-   {
-    "key": "aarti",
-    "hi": "जय श्री राणी सती मैया",
-    "en": "Jai Shri Rani Sati Maiya"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "आरती",
+    "en": "Aarti"
+   },
+   "list": [
+    {
+     "key": "aarti",
+     "hi": "जय श्री राणी सती मैया",
+     "en": "Jai Shri Rani Sati Maiya"
+    }
+   ]
+  }
+ ],
  "types": {
   "tek": {
    "name": {

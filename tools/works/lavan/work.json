@@ -26,21 +26,27 @@
   ],
   "mark": "none"
  },
- "parts": {
-  "name": {
-   "hi": "पाठ",
-   "en": "Paath",
-   "pa": "ਪਾਠ"
-  },
-  "list": [
-   {
-    "key": "paath",
-    "hi": "लावां",
-    "en": "Lavan",
-    "pa": "ਲਾਵਾਂ"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "पाठ",
+    "en": "Paath",
+    "pa": "ਪਾਠ"
+   },
+   "list": [
+    {
+     "key": "paath",
+     "hi": "लावां",
+     "en": "Lavan",
+     "pa": "ਲਾਵਾਂ"
+    }
+   ]
+  }
+ ],
  "sections": {
   "773": {
    "hi": "अंग ७७३",

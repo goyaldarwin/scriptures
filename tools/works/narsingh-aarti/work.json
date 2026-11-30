@@ -10,19 +10,25 @@
   "hi": "श्री नरसिंह",
   "en": "Shri Narasimha"
  },
- "parts": {
-  "name": {
-   "hi": "आरती",
-   "en": "Aarti"
-  },
-  "list": [
-   {
-    "key": "aarti",
-    "hi": "ॐ जय नरसिंह हरे",
-    "en": "Om Jai Narsingh Hare"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "आरती",
+    "en": "Aarti"
+   },
+   "list": [
+    {
+     "key": "aarti",
+     "hi": "ॐ जय नरसिंह हरे",
+     "en": "Om Jai Narsingh Hare"
+    }
+   ]
+  }
+ ],
  "types": {
   "tek": {
    "name": {

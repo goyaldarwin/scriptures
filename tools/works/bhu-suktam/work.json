@@ -14,19 +14,25 @@
   "hi": "विकिस्रोत (sa.wikisource.org)",
   "en": "Sanskrit Wikisource (sa.wikisource.org)"
  },
- "parts": {
-  "name": {
-   "hi": "सूक्त",
-   "en": "Sukta"
-  },
-  "list": [
-   {
-    "key": "sukta",
-    "hi": "भूसूक्तम्",
-    "en": "Bhu Suktam"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "सूक्त",
+    "en": "Sukta"
+   },
+   "list": [
+    {
+     "key": "sukta",
+     "hi": "भूसूक्तम्",
+     "en": "Bhu Suktam"
+    }
+   ]
+  }
+ ],
  "types": {
   "mantra": {
    "name": {

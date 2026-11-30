@@ -10,19 +10,25 @@
   "hi": "पितर देवता",
   "en": "Pitar Devta"
  },
- "parts": {
-  "name": {
-   "hi": "आरती",
-   "en": "Aarti"
-  },
-  "list": [
-   {
-    "key": "aarti",
-    "hi": "जय जय पितरजी महाराज",
-    "en": "Jai Jai Pitarji Maharaj"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "आरती",
+    "en": "Aarti"
+   },
+   "list": [
+    {
+     "key": "aarti",
+     "hi": "जय जय पितरजी महाराज",
+     "en": "Jai Jai Pitarji Maharaj"
+    }
+   ]
+  }
+ ],
  "types": {
   "tek": {
    "name": {

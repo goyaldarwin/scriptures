@@ -10,19 +10,25 @@
   "hi": "अन्नपूर्णा माता",
   "en": "Annapurna Mata"
  },
- "parts": {
-  "name": {
-   "hi": "आरती",
-   "en": "Aarti"
-  },
-  "list": [
-   {
-    "key": "aarti",
-    "hi": "बारम्बार प्रणाम",
-    "en": "Barambar Pranam"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "आरती",
+    "en": "Aarti"
+   },
+   "list": [
+    {
+     "key": "aarti",
+     "hi": "बारम्बार प्रणाम",
+     "en": "Barambar Pranam"
+    }
+   ]
+  }
+ ],
  "types": {
   "tek": {
    "name": {

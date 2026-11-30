@@ -10,19 +10,25 @@
   "hi": "शाकम्भरी माता",
   "en": "Shakambhari Mata"
  },
- "parts": {
-  "name": {
-   "hi": "चालीसा",
-   "en": "Chalisa"
-  },
-  "list": [
-   {
-    "key": "chalisa",
-    "hi": "श्री शाकम्भरी चालीसा",
-    "en": "Shri Shakambhari Chalisa"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "चालीसा",
+    "en": "Chalisa"
+   },
+   "list": [
+    {
+     "key": "chalisa",
+     "hi": "श्री शाकम्भरी चालीसा",
+     "en": "Shri Shakambhari Chalisa"
+    }
+   ]
+  }
+ ],
  "sections": {
   "chalisa-do": {
    "hi": "आरम्भ",

@@ -26,21 +26,27 @@
   ],
   "mark": "none"
  },
- "parts": {
-  "name": {
-   "hi": "पाठ",
-   "en": "Paath",
-   "pa": "ਪਾਠ"
-  },
-  "list": [
-   {
-    "key": "paath",
-    "hi": "अनंद साहिब",
-    "en": "Anand Sahib",
-    "pa": "ਅਨੰਦ ਸਾਹਿਬ"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "पाठ",
+    "en": "Paath",
+    "pa": "ਪਾਠ"
+   },
+   "list": [
+    {
+     "key": "paath",
+     "hi": "अनंद साहिब",
+     "en": "Anand Sahib",
+     "pa": "ਅਨੰਦ ਸਾਹਿਬ"
+    }
+   ]
+  }
+ ],
  "sections": {
   "917": {
    "hi": "अंग ९१७",

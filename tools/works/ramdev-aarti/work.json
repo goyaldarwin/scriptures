@@ -10,19 +10,25 @@
   "hi": "बाबा रामदेव",
   "en": "Baba Ramdev"
  },
- "parts": {
-  "name": {
-   "hi": "आरती",
-   "en": "Aarti"
-  },
-  "list": [
-   {
-    "key": "aarti",
-    "hi": "ॐ जय श्री रामादे",
-    "en": "Om Jai Shri Ramade"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "आरती",
+    "en": "Aarti"
+   },
+   "list": [
+    {
+     "key": "aarti",
+     "hi": "ॐ जय श्री रामादे",
+     "en": "Om Jai Shri Ramade"
+    }
+   ]
+  }
+ ],
  "types": {
   "tek": {
    "name": {

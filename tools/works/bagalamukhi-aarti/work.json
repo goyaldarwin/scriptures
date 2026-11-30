@@ -10,19 +10,25 @@
   "hi": "बगलामुखी माता",
   "en": "Baglamukhi Mata"
  },
- "parts": {
-  "name": {
-   "hi": "आरती",
-   "en": "Aarti"
-  },
-  "list": [
-   {
-    "key": "aarti",
-    "hi": "जय जय श्री बगलामुखी माता",
-    "en": "Jai Jai Shri Baglamukhi Mata"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "आरती",
+    "en": "Aarti"
+   },
+   "list": [
+    {
+     "key": "aarti",
+     "hi": "जय जय श्री बगलामुखी माता",
+     "en": "Jai Jai Shri Baglamukhi Mata"
+    }
+   ]
+  }
+ ],
  "types": {
   "tek": {
    "name": {

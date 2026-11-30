@@ -92,7 +92,7 @@ A.init(IT)
 
 # where each reading day starts (any plan): the start of a recording may be back-filled up to it
 starts = {0}
-for p in work.get('plans', []):
+for p in (p for p in work['partitions'] if p['kind'] == 'plan'):
     for e in p['end']: starts.add(ID[e] + 1)
 starts = sorted(starts)
 L = lambda i: max(8, len(''.join(IT[i]['v'])))   # text length, used to spread time over unmatched verses

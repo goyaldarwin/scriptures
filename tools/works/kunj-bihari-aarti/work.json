@@ -10,19 +10,25 @@
   "hi": "श्री कृष्ण",
   "en": "Shri Krishna"
  },
- "parts": {
-  "name": {
-   "hi": "आरती",
-   "en": "Aarti"
-  },
-  "list": [
-   {
-    "key": "aarti",
-    "hi": "आरती कुंजबिहारी की",
-    "en": "Aarti Kunj Bihari Ki"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "आरती",
+    "en": "Aarti"
+   },
+   "list": [
+    {
+     "key": "aarti",
+     "hi": "आरती कुंजबिहारी की",
+     "en": "Aarti Kunj Bihari Ki"
+    }
+   ]
+  }
+ ],
  "types": {
   "tek": {
    "name": {

@@ -10,19 +10,25 @@
   "hi": "कुबेरदेव",
   "en": "Kuber Dev"
  },
- "parts": {
-  "name": {
-   "hi": "चालीसा",
-   "en": "Chalisa"
-  },
-  "list": [
-   {
-    "key": "chalisa",
-    "hi": "श्री कुबेर चालीसा",
-    "en": "Shri Kuber Chalisa"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "चालीसा",
+    "en": "Chalisa"
+   },
+   "list": [
+    {
+     "key": "chalisa",
+     "hi": "श्री कुबेर चालीसा",
+     "en": "Shri Kuber Chalisa"
+    }
+   ]
+  }
+ ],
  "sections": {
   "chalisa-do": {
    "hi": "आरम्भ",

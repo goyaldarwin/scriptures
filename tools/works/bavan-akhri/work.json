@@ -26,21 +26,27 @@
   ],
   "mark": "none"
  },
- "parts": {
-  "name": {
-   "hi": "पाठ",
-   "en": "Paath",
-   "pa": "ਪਾਠ"
-  },
-  "list": [
-   {
-    "key": "paath",
-    "hi": "बावन अखरी",
-    "en": "Bavan Akhri",
-    "pa": "ਬਾਵਨ ਅਖਰੀ"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "पाठ",
+    "en": "Paath",
+    "pa": "ਪਾਠ"
+   },
+   "list": [
+    {
+     "key": "paath",
+     "hi": "बावन अखरी",
+     "en": "Bavan Akhri",
+     "pa": "ਬਾਵਨ ਅਖਰੀ"
+    }
+   ]
+  }
+ ],
  "sections": {
   "250": {
    "hi": "अंग २५०",

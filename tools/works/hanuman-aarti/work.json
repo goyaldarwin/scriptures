@@ -10,19 +10,25 @@
   "hi": "श्रीहनुमानजी",
   "en": "Shri Hanuman"
  },
- "parts": {
-  "name": {
-   "hi": "आरती",
-   "en": "Aarti"
-  },
-  "list": [
-   {
-    "key": "aarti",
-    "hi": "आरती कीजै हनुमान लला की",
-    "en": "Aarti Kijai Hanuman Lala Ki"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "आरती",
+    "en": "Aarti"
+   },
+   "list": [
+    {
+     "key": "aarti",
+     "hi": "आरती कीजै हनुमान लला की",
+     "en": "Aarti Kijai Hanuman Lala Ki"
+    }
+   ]
+  }
+ ],
  "types": {
   "tek": {
    "name": {

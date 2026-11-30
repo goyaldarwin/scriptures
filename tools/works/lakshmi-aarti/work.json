@@ -10,19 +10,25 @@
   "hi": "लक्ष्मी माता",
   "en": "Lakshmi Mata"
  },
- "parts": {
-  "name": {
-   "hi": "आरती",
-   "en": "Aarti"
-  },
-  "list": [
-   {
-    "key": "aarti",
-    "hi": "ॐ जय लक्ष्मी माता",
-    "en": "Om Jai Lakshmi Mata"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "आरती",
+    "en": "Aarti"
+   },
+   "list": [
+    {
+     "key": "aarti",
+     "hi": "ॐ जय लक्ष्मी माता",
+     "en": "Om Jai Lakshmi Mata"
+    }
+   ]
+  }
+ ],
  "types": {
   "tek": {
    "name": {

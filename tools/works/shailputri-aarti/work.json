@@ -10,19 +10,25 @@
   "hi": "दुर्गा माता",
   "en": "Durga Mata"
  },
- "parts": {
-  "name": {
-   "hi": "आरती",
-   "en": "Aarti"
-  },
-  "list": [
-   {
-    "key": "aarti",
-    "hi": "शैलपुत्री माँ बैल असवार",
-    "en": "Shailputri Maa Bail Asvar"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "आरती",
+    "en": "Aarti"
+   },
+   "list": [
+    {
+     "key": "aarti",
+     "hi": "शैलपुत्री माँ बैल असवार",
+     "en": "Shailputri Maa Bail Asvar"
+    }
+   ]
+  }
+ ],
  "types": {
   "tek": {
    "name": {

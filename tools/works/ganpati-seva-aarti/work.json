@@ -10,19 +10,25 @@
   "hi": "श्री गणेश",
   "en": "Shri Ganesh"
  },
- "parts": {
-  "name": {
-   "hi": "आरती",
-   "en": "Aarti"
-  },
-  "list": [
-   {
-    "key": "aarti",
-    "hi": "गणपति की सेवा मंगल मेवा",
-    "en": "Ganpati Ki Seva Mangal Meva"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "आरती",
+    "en": "Aarti"
+   },
+   "list": [
+    {
+     "key": "aarti",
+     "hi": "गणपति की सेवा मंगल मेवा",
+     "en": "Ganpati Ki Seva Mangal Meva"
+    }
+   ]
+  }
+ ],
  "types": {
   "tek": {
    "name": {

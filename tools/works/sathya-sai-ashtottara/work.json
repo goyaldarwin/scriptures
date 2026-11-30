@@ -10,19 +10,25 @@
   "hi": "सत्य साईबाबा",
   "en": "Sathya Sai Baba"
  },
- "parts": {
-  "name": {
-   "hi": "पाठ",
-   "en": "Paath"
-  },
-  "list": [
-   {
-    "key": "namavali",
-    "hi": "श्री सत्यसाई अष्टोत्तर शतनामावलि",
-    "en": "Shri Sathya Sai Ashtottara Shatanamavali"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "पाठ",
+    "en": "Paath"
+   },
+   "list": [
+    {
+     "key": "namavali",
+     "hi": "श्री सत्यसाई अष्टोत्तर शतनामावलि",
+     "en": "Shri Sathya Sai Ashtottara Shatanamavali"
+    }
+   ]
+  }
+ ],
  "sections": {
   "nama": {
    "hi": "नामावलि",

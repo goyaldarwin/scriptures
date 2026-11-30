@@ -211,7 +211,7 @@ def main(argv):
     write(items, topics)
     vw = views(U, items)
     # one writer's or one Ang's entry per line, so the file reads and diffs line by line
-    with open(os.path.join(WORK, 'views.json'), 'w', encoding='utf-8') as f:
+    with open(os.path.join(WORK, 'partitions.json'), 'w', encoding='utf-8') as f:
         f.write(json.dumps(vw, ensure_ascii=False, separators=(',', ':')).replace('{"id":', '\n{"id":') + '\n')
     own =[x for x in items if 'take' not in x]
     import collections
@@ -295,13 +295,13 @@ def banis(seq, taken):
             if not runs: continue
             ids = [i for m in runs for i in seq[seq.index(m.group('a')):seq.index(m.group('b') or m.group('a')) + 1]]
         M = json.load(open(os.path.join(WORKS, w, 'work.json'), encoding='utf-8'))
-        pa = M['parts']['list'][0]['pa'] if len(M['parts']['list']) == 1 else PA_TITLE[w]
+        pa = M['partitions'][0]['list'][0]['pa'] if len(M['partitions'][0]['list']) == 1 else PA_TITLE[w]
         out.append({'id': w, 'hi': M['title']['hi'], 'en': M['title']['en'], 'pa': pa, 'items': ids})
     return sorted(out, key=lambda b: seq.index(b['items'][0]))
 PA_TITLE = {'sukhmani-sahib': 'ਸੁਖਮਨੀ ਸਾਹਿਬ'}   # a bani of several parts: its name in Gurmukhi
 
 def views(U, items):
-    """The Granth's other two classifications (work.json → views): its writers (the verses each wrote, in the Granth's
+    """The Granth's other two classifications (work.json → partitions): its writers (the verses each wrote, in the Granth's
     order) and its Angs (for each of the 1,430 Angs, the verse its first line is in)."""
     W = {u['sid']: u['writer'] for u in U}
     JAP, SUKH = takes(U)
@@ -333,10 +333,10 @@ def views(U, items):
             w['items'] = by[wid]; lst.append(w)
         groups.append(dict(head, list=lst))
     assert set(by) - named == NO_WRITER, set(by) - named
-    return {'views': [
-        {'id': 'writer', 'name': {'hi': 'बाणीकार', 'en': 'Writer', 'pa': 'ਬਾਣੀਕਾਰ'}, 'groups': groups},
-        {'id': 'bani', 'name': {'hi': 'बाणी', 'en': 'Bani', 'pa': 'ਬਾਣੀ'}, 'groups': [{'hi': 'बाणियाँ', 'en': 'Banis', 'pa': 'ਬਾਣੀਆਂ', 'list': banis(seq, taken)}]},
-        {'id': 'ang', 'name': {'hi': 'अंग', 'en': 'Ang', 'pa': 'ਅੰਗ'}, 'at': [ang[n][0] for n in range(1, 1431)],
+    return {'partitions': [
+        {'id': 'writer', 'kind': 'grouping', 'covers': 'some', 'order': 'regrouped', 'name': {'hi': 'बाणीकार', 'en': 'Writer', 'pa': 'ਬਾਣੀਕਾਰ'}, 'groups': groups},
+        {'id': 'bani', 'kind': 'grouping', 'covers': 'some', 'order': 'regrouped', 'name': {'hi': 'बाणी', 'en': 'Bani', 'pa': 'ਬਾਣੀ'}, 'groups': [{'hi': 'बाणियाँ', 'en': 'Banis', 'pa': 'ਬਾਣੀਆਂ', 'list': banis(seq, taken)}]},
+        {'id': 'ang', 'kind': 'grouping', 'covers': 'all', 'order': 'book', 'name': {'hi': 'अंग', 'en': 'Ang', 'pa': 'ਅੰਗ'}, 'at': [ang[n][0] for n in range(1, 1431)],
          'line': [ang[n][1] for n in range(1, 1431)]}]}   # the line of that verse each Ang begins with (0: its first)
 
 

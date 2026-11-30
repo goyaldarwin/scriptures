@@ -42,6 +42,7 @@ def manifest(wid):
     need(m.get('id') == wid, f'{wid}/work.json: id {m.get("id")!r} must equal the folder name')
     for f in m.get('include', []):
         extra = json.load(open(os.path.join(HERE, wid, f), encoding='utf-8'))
+        m['partitions'] = m['partitions'] + extra.pop('partitions', [])   # a work's other partitions (reading plans, groupings) follow the book's own
         need(not set(extra) & set(m), f'{wid}/{f}: its keys {sorted(set(extra) & set(m))} are in work.json too')
         m.update(extra)
     return m
@@ -66,7 +67,7 @@ def order(wids):
 
 def read_text(wid, M, lib):
     """text.txt → (items, topics, taken {item id: source work})"""
-    keys = [p.get('key') for p in M['parts']['list']]
+    keys = [p.get('key') for p in M['partitions'][0]['list']]
     part, sec, lang, topic = 0, None, M['lang'], None
     items, topics, taken = [], [], {}
     def add_topic(iid):
@@ -144,7 +145,7 @@ class Lib:
 def export(wid, lib):
     M = manifest(wid); WP = M['path']
     need(M.get('load') in (None, 'parts'), f'{wid}/work.json: load must be "parts" (meanings and own senses one file per part) or absent')
-    BYPART = M.get('load') == 'parts'; NP = len(M['parts']['list'])
+    BYPART = M.get('load') == 'parts'; NP = len(M['partitions'][0]['list'])
     need(not isinstance(M.get('sections'), dict) or all(isinstance(v, dict) and isinstance(v.get('hi'), str) and isinstance(v.get('en'), str) and isinstance(v.get('pa', ''), str) for v in M['sections'].values()),
          f'{wid}/work.json: sections maps a section id to its label {{hi, en, pa?}}')
     items, topics, taken = read_text(wid, M, lib)
@@ -154,7 +155,8 @@ def export(wid, lib):
     if 'sections' in M:
         bad = sorted(set(M['sections']) - {x['s'] for x in items}); need(not bad, f'{wid}/work.json: sections names sections the text does not have: {bad[:5]}')
     work = {k: v for k, v in M.items() if k not in BYID and k not in BUILD_ONLY}
-    work['parts'] = {**M['parts'], 'list': [{k: v for k, v in p.items() if k != 'key'} for p in M['parts']['list']]}
+    need(M['partitions'][0].get('kind') == 'book' and all(p.get('kind') in ('plan', 'grouping') for p in M['partitions'][1:]), f'{wid}/work.json: partitions are the book\'s own first, then plans and groupings')
+    work['partitions'] = [{**M['partitions'][0], 'list': [{k: v for k, v in p.items() if k != 'key'} for p in M['partitions'][0]['list']]}] + M['partitions'][1:]
     work['items'] = items; work['topics'] = topics
     old = os.path.join(lib.out, WP, 'work.json')   # keep the sources list that build.py registered
     if os.path.exists(old) and 'sources' in (o := json.load(open(old, encoding='utf-8'))): work['sources'] = o['sources']   # a work not on the shelf has none

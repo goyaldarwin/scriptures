@@ -10,19 +10,25 @@
   "hi": "दुर्गा माता",
   "en": "Durga Mata"
  },
- "parts": {
-  "name": {
-   "hi": "आरती",
-   "en": "Aarti"
-  },
-  "list": [
-   {
-    "key": "aarti",
-    "hi": "जगजननी जय जय",
-    "en": "Jagjanani Jai Jai"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "आरती",
+    "en": "Aarti"
+   },
+   "list": [
+    {
+     "key": "aarti",
+     "hi": "जगजननी जय जय",
+     "en": "Jagjanani Jai Jai"
+    }
+   ]
+  }
+ ],
  "types": {
   "tek": {
    "name": {

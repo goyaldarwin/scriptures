@@ -14,24 +14,30 @@
   "hi": "श्लोकम् (shlokam.org)",
   "en": "Shlokam (shlokam.org)"
  },
- "parts": {
-  "name": {
-   "hi": "भाग",
-   "en": "Part"
-  },
-  "list": [
-   {
-    "key": "namakam",
-    "hi": "नमकम्",
-    "en": "Namakam"
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "भाग",
+    "en": "Part"
    },
-   {
-    "key": "chamakam",
-    "hi": "चमकम्",
-    "en": "Chamakam"
-   }
-  ]
- },
+   "list": [
+    {
+     "key": "namakam",
+     "hi": "नमकम्",
+     "en": "Namakam"
+    },
+    {
+     "key": "chamakam",
+     "hi": "चमकम्",
+     "en": "Chamakam"
+    }
+   ]
+  }
+ ],
  "cite": {
   "by": [
    "sec",

@@ -10,19 +10,25 @@
   "hi": "श्री राधा (राधारानी)",
   "en": "Shri Radha (Radha Rani)"
  },
- "parts": {
-  "name": {
-   "hi": "आरती",
-   "en": "Aarti"
-  },
-  "list": [
-   {
-    "key": "aarti",
-    "hi": "आरति श्रीवृषभानुलली की",
-    "en": "Aarti Shri Vrishbhanu Lali Ki"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "आरती",
+    "en": "Aarti"
+   },
+   "list": [
+    {
+     "key": "aarti",
+     "hi": "आरति श्रीवृषभानुलली की",
+     "en": "Aarti Shri Vrishbhanu Lali Ki"
+    }
+   ]
+  }
+ ],
  "types": {
   "tek": {
    "name": {

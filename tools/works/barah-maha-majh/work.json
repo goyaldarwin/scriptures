@@ -26,21 +26,27 @@
   ],
   "mark": "none"
  },
- "parts": {
-  "name": {
-   "hi": "पाठ",
-   "en": "Paath",
-   "pa": "ਪਾਠ"
-  },
-  "list": [
-   {
-    "key": "paath",
-    "hi": "बारह माहा माझ",
-    "en": "Barah Maha Majh",
-    "pa": "ਬਾਰਹ ਮਾਹਾ ਮਾਝ"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "पाठ",
+    "en": "Paath",
+    "pa": "ਪਾਠ"
+   },
+   "list": [
+    {
+     "key": "paath",
+     "hi": "बारह माहा माझ",
+     "en": "Barah Maha Majh",
+     "pa": "ਬਾਰਹ ਮਾਹਾ ਮਾਝ"
+    }
+   ]
+  }
+ ],
  "sections": {
   "133": {
    "hi": "अंग १३३",

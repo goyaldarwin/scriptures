@@ -10,19 +10,25 @@
   "hi": "सरस्वती माता",
   "en": "Saraswati Mata"
  },
- "parts": {
-  "name": {
-   "hi": "आरती",
-   "en": "Aarti"
-  },
-  "list": [
-   {
-    "key": "aarti",
-    "hi": "जय सरस्वती माता",
-    "en": "Jai Saraswati Mata"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "आरती",
+    "en": "Aarti"
+   },
+   "list": [
+    {
+     "key": "aarti",
+     "hi": "जय सरस्वती माता",
+     "en": "Jai Saraswati Mata"
+    }
+   ]
+  }
+ ],
  "types": {
   "tek": {
    "name": {

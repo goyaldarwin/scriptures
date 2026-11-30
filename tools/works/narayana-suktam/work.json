@@ -14,19 +14,25 @@
   "hi": "श्लोकम् (shlokam.org)",
   "en": "Shlokam (shlokam.org)"
  },
- "parts": {
-  "name": {
-   "hi": "सूक्त",
-   "en": "Sukta"
-  },
-  "list": [
-   {
-    "key": "sukta",
-    "hi": "नारायणसूक्तम्",
-    "en": "Narayana Suktam"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "सूक्त",
+    "en": "Sukta"
+   },
+   "list": [
+    {
+     "key": "sukta",
+     "hi": "नारायणसूक्तम्",
+     "en": "Narayana Suktam"
+    }
+   ]
+  }
+ ],
  "types": {
   "shanti": {
    "name": {

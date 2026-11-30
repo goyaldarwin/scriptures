@@ -10,19 +10,25 @@
   "hi": "श्री विष्णु (सत्यनारायण)",
   "en": "Shri Vishnu (Satyanarayan)"
  },
- "parts": {
-  "name": {
-   "hi": "आरती",
-   "en": "Aarti"
-  },
-  "list": [
-   {
-    "key": "aarti",
-    "hi": "जय लक्ष्मी रमणा",
-    "en": "Jai Lakshmi Ramana"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "आरती",
+    "en": "Aarti"
+   },
+   "list": [
+    {
+     "key": "aarti",
+     "hi": "जय लक्ष्मी रमणा",
+     "en": "Jai Lakshmi Ramana"
+    }
+   ]
+  }
+ ],
  "types": {
   "tek": {
    "name": {

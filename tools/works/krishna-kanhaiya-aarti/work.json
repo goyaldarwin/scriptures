@@ -10,19 +10,25 @@
   "hi": "श्री कृष्ण",
   "en": "Shri Krishna"
  },
- "parts": {
-  "name": {
-   "hi": "आरती",
-   "en": "Aarti"
-  },
-  "list": [
-   {
-    "key": "aarti",
-    "hi": "आरती श्रीकृष्ण कन्हैया की",
-    "en": "Aarti Shri Krishna Kanhaiya Ki"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "आरती",
+    "en": "Aarti"
+   },
+   "list": [
+    {
+     "key": "aarti",
+     "hi": "आरती श्रीकृष्ण कन्हैया की",
+     "en": "Aarti Shri Krishna Kanhaiya Ki"
+    }
+   ]
+  }
+ ],
  "types": {
   "tek": {
    "name": {

@@ -10,19 +10,25 @@
   "hi": "श्री खाटू श्याम",
   "en": "Shri Khatu Shyam"
  },
- "parts": {
-  "name": {
-   "hi": "आरती",
-   "en": "Aarti"
-  },
-  "list": [
-   {
-    "key": "aarti",
-    "hi": "ॐ जय श्रीश्याम हरे",
-    "en": "Om Jai Shri Shyam Hare"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "आरती",
+    "en": "Aarti"
+   },
+   "list": [
+    {
+     "key": "aarti",
+     "hi": "ॐ जय श्रीश्याम हरे",
+     "en": "Om Jai Shri Shyam Hare"
+    }
+   ]
+  }
+ ],
  "types": {
   "tek": {
    "name": {

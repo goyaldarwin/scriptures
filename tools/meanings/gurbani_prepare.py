@@ -42,9 +42,9 @@ def main():
     sys.path.insert(0, HERE); import sanskrit_dict
     if sanskrit_dict.missing(): sys.exit('run python3 tools/meanings/sanskrit_dict.py fetch first (style.md §10)')
     W = json.load(open(os.path.join(REPO, 'library', 'sikhism', 'gurbani', 'guru-granth-sahib', 'work.json'), encoding='utf-8'))
-    items = W['items']; ids = [x['id'] for x in items]; parts = W['parts']['list']
+    items = W['items']; ids = [x['id'] for x in items]; parts = W['partitions'][0]['list']
     writer = {}
-    for v in W['views']:
+    for v in W['partitions']:
         if v['id'] != 'writer': continue
         for g in v['groups']:
             for w in g['list']:

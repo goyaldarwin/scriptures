@@ -10,19 +10,25 @@
   "hi": "बृहस्पतिदेव",
   "en": "Brihaspati Dev"
  },
- "parts": {
-  "name": {
-   "hi": "आरती",
-   "en": "Aarti"
-  },
-  "list": [
-   {
-    "key": "aarti",
-    "hi": "ॐ जय बृहस्पति देवा",
-    "en": "Om Jai Brihaspati Deva"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "आरती",
+    "en": "Aarti"
+   },
+   "list": [
+    {
+     "key": "aarti",
+     "hi": "ॐ जय बृहस्पति देवा",
+     "en": "Om Jai Brihaspati Deva"
+    }
+   ]
+  }
+ ],
  "types": {
   "tek": {
    "name": {

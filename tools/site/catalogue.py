@@ -65,7 +65,7 @@ def main():
         lines = 'one line each' if ours and not any(len(it['v']) > 1 for it in w['items']) else 'yes' if ours and all(s.get('lines') for s in ours) else 'some' if any(s.get('lines') for s in ours) else 'no' if ours else '—'
         au = audio(wid, leaf['path'])
         nsec = len({it['s'] for it in w['items']})
-        struct = f"{len(w['parts']['list'])} {w['parts']['name']['en'].lower()} › {nsec} sections › {len(w['items'])} verses"
+        struct = f"{len(w['partitions'][0]['list'])} {w['partitions'][0]['name']['en'].lower()} › {nsec} sections › {len(w['items'])} verses"
         rows.setdefault((tradition['id'], tradition['title']['en']), {}).setdefault((genre['id'], genre['title']['en']), []).append(
             f"| {leaf['title']['en']} (`{wid}`) | `{leaf['path']}` | {', '.join(L(c) for c in vl)} | {struct} | {', '.join(f'{types.get(t, t)} (`{t}`)' for t in used)} | {cited(w)} | {mean or '—'} | {lines} | {'partial' if w.get('words') == 'partial' else 'every word'} | {'; '.join(au) or 'none'} |")
         if ours and lines not in ('yes', 'one line each'): gaps['lines'].append(wid)

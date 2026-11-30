@@ -10,19 +10,25 @@
   "hi": "ब्रह्माजी",
   "en": "Brahma Ji"
  },
- "parts": {
-  "name": {
-   "hi": "आरती",
-   "en": "Aarti"
-  },
-  "list": [
-   {
-    "key": "aarti",
-    "hi": "पितु मातु सहायक स्वामी सखा",
-    "en": "Pitu Matu Sahayak Swami Sakha"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "आरती",
+    "en": "Aarti"
+   },
+   "list": [
+    {
+     "key": "aarti",
+     "hi": "पितु मातु सहायक स्वामी सखा",
+     "en": "Pitu Matu Sahayak Swami Sakha"
+    }
+   ]
+  }
+ ],
  "types": {
   "tek": {
    "name": {

@@ -10,19 +10,25 @@
   "hi": "दुर्गा माता",
   "en": "Durga Mata"
  },
- "parts": {
-  "name": {
-   "hi": "आरती",
-   "en": "Aarti"
-  },
-  "list": [
-   {
-    "key": "aarti",
-    "hi": "जय सिद्धिदात्री माँ तू सिद्धि की दाता",
-    "en": "Jai Siddhidatri Maa Tu Siddhi Ki Data"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "आरती",
+    "en": "Aarti"
+   },
+   "list": [
+    {
+     "key": "aarti",
+     "hi": "जय सिद्धिदात्री माँ तू सिद्धि की दाता",
+     "en": "Jai Siddhidatri Maa Tu Siddhi Ki Data"
+    }
+   ]
+  }
+ ],
  "types": {
   "tek": {
    "name": {

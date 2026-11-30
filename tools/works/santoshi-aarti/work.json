@@ -10,19 +10,25 @@
   "hi": "संतोषी माता",
   "en": "Santoshi Mata"
  },
- "parts": {
-  "name": {
-   "hi": "आरती",
-   "en": "Aarti"
-  },
-  "list": [
-   {
-    "key": "aarti",
-    "hi": "जय संतोषी माता",
-    "en": "Jai Santoshi Mata"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "आरती",
+    "en": "Aarti"
+   },
+   "list": [
+    {
+     "key": "aarti",
+     "hi": "जय संतोषी माता",
+     "en": "Jai Santoshi Mata"
+    }
+   ]
+  }
+ ],
  "types": {
   "tek": {
    "name": {

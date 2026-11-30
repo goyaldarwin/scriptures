@@ -10,19 +10,25 @@
   "hi": "गुरु गोरखनाथ",
   "en": "Guru Gorakhnath"
  },
- "parts": {
-  "name": {
-   "hi": "आरती",
-   "en": "Aarti"
-  },
-  "list": [
-   {
-    "key": "aarti",
-    "hi": "जय गोरख देवा",
-    "en": "Jai Gorakh Deva"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "आरती",
+    "en": "Aarti"
+   },
+   "list": [
+    {
+     "key": "aarti",
+     "hi": "जय गोरख देवा",
+     "en": "Jai Gorakh Deva"
+    }
+   ]
+  }
+ ],
  "types": {
   "tek": {
    "name": {

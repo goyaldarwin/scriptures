@@ -430,7 +430,7 @@ function scrollToLine(i, k){ const p = lineEl(i, k); if (!p) return; window.scro
 // the page (Ang) a verse begins on, from the work's page index (views → "at": each page's first verse), for a verse whose
 // section is not its page: the Japji's and the Sukhmani's verses inside the Granth keep their own sections (a19.salok)
 function atPage(i){
-  const v = (W.views || []).find(x => Array.isArray(x.at)); if (!v) return 0;
+  const v = W.partitions.find(x => Array.isArray(x.at)); if (!v) return 0;
   let lo = 0, hi = v.at.length - 1, r = 0; while (lo <= hi){ const m = (lo + hi) >> 1; if ((ID[v.at[m]] ?? Infinity) <= i){ r = m + 1; lo = m + 1; } else hi = m - 1; }
   return r;
 }
@@ -447,17 +447,17 @@ function buildWork(){
   IT = W.items; ID = {}; IT.forEach((x, i) => ID[x.id] = i);
   PAGES = []; itemPage = new Int32Array(IT.length); let cur = null;
   IT.forEach((it, i) => { if (!cur || cur.k !== it.p || cur.s !== it.s){ cur = {k: it.p, s: it.s, from: i, to: i}; PAGES.push(cur); } cur.to = i; itemPage[i] = PAGES.length - 1; });
-  PARTS = W.parts.list.map((p, k) => { let a = -1, b = -1; IT.forEach((x, i) => { if (x.p === k){ if (a < 0) a = i; b = i; } }); return Object.assign({k, a, b}, p); });
+  PARTS = BOOK().list.map((p, k) => { let a = -1, b = -1; IT.forEach((x, i) => { if (x.p === k){ if (a < 0) a = i; b = i; } }); return Object.assign({k, a, b}, p); });
   TOPICS = (W.topics || []).map(t => Object.assign({}, t, {i: ID[t.id]})).filter(t => t.i != null).sort((x, y) => x.i - y.i);
   TOPICS.forEach((t, n) => { const nx = TOPICS[n + 1]; const pe = PARTS[IT[t.i].p].b; t.end = nx && nx.i - 1 <= pe ? nx.i - 1 : pe; });
   topicAt = new Map(TOPICS.map(t => [t.i, t]));
-  PLANS = (W.plans || []).map(p => Object.assign({}, p, {ends: p.end.map(id => ID[id])}));
+  PLANS = W.partitions.filter(p => p.kind === 'plan').map(p => Object.assign({}, p, {ends: p.end.map(id => ID[id])}));
   PLAN = {}; PLANS.forEach(p => PLAN[p.id] = p);
   pauseAfter = {}; PLANS.forEach(p => p.ends.forEach((e, n) => (pauseAfter[e] = pauseAfter[e] || []).push([p.id, n + 1])));
   // a work's other classifications beside its parts (work.json → views; docs/LIBRARY.md §2): named groups of verses, each read
   // on its own (the Granth's writers: the reader "writer.bhagat-kabir" shows only Bhagat Kabir Ji's verses, in the Granth's
   // order), and numbered pages that open where they begin (its Angs, read in their part)
-  VIEWS = W.views || []; VIEW = {}; GROUP = {}; PGL = null;
+  VIEWS = W.partitions.filter(p => p.kind === 'grouping'); VIEW = {}; GROUP = {}; PGL = null;
   VIEWS.forEach(v => { VIEW[v.id] = v; (v.groups || []).forEach(g => g.list.forEach(m => {
     const key = v.id + '.' + m.id, list = m.items.map(id => ID[id]).filter(i => i != null), pgs = [...new Set(list.map(i => itemPage[i]))];
     GROUP[key] = {key, m, list, set: new Set(list), ix: new Map(list.map((i, n) => [i, n])), pgs, pos: new Map(pgs.map((p, n) => [p, n]))}; })); });
@@ -484,7 +484,8 @@ function gFirst(g, a, b){ let lo = 0, hi = g.list.length; while (lo < hi){ const
 function topicOf(i){ let lo = 0, hi = TOPICS.length - 1, r = null; while (lo <= hi){ const m = (lo + hi) >> 1; if (TOPICS[m].i <= i){ r = TOPICS[m]; lo = m + 1; } else hi = m - 1; } return r && IT[r.i].p === IT[i].p ? r : null; }
 function dayRange(plan, n){ const P = PLAN[plan]; return [n === 1 ? 0 : P.ends[n - 2] + 1, P.ends[n - 1]]; }
 function dayOf(plan, i){ const P = PLAN[plan]; for (let n = 1; n <= P.n; n++){ if (i <= P.ends[n - 1]) return n; } return P.n; }
-const KNAME = k => TP(W.parts.list[k]);
+const BOOK = () => W.partitions[0];   // the book's own partition (kind "book"); the reading plans and groupings follow it
+const KNAME = k => TP(BOOK().list[k]);
 const TNAME = t => t.pa && PAH() ? t.pa : T(t.hi, t.en || t.hi);
 // a plan's day by the plan's own word for it (work.json → plans[].unit: the Mānas's विश्राम / Vishram, a Saptāha's दिन / Day):
 // "Vishram 3", "तीसरा विश्राम", "Day 3", "तीसरा दिन"; o is the plan (the one open in the reader when not given)
@@ -2075,7 +2076,7 @@ function renderHome(){
   $('#contCard').innerHTML = A ? '<button class="btn ghost cont" id="cGo"><span>' + T('आगे पढ़ें', 'Resume') + ' ›</span><small>' + esc(shortAt(A.i)) + '</small></button>' : '';
   if ($('#cGo')) $('#cGo').onclick = () => { AN.going = true; openReader(A.org, A.i, true); };
   const org = homeOrg();
-  $('#orgSeg').innerHTML = '<button data-org="k">' + esc(TT(W.parts.name)) + '</button>' + PLANS.map(p => '<button data-org="' + p.id + '">' + esc(TT(p.name)) + '</button>').join('') + VIEWS.map(v => '<button data-org="' + v.id + '">' + esc(TT(v.name)) + '</button>').join('');
+  $('#orgSeg').innerHTML = '<button data-org="k">' + esc(TT(BOOK().name)) + '</button>' + PLANS.map(p => '<button data-org="' + p.id + '">' + esc(TT(p.name)) + '</button>').join('') + VIEWS.map(v => '<button data-org="' + v.id + '">' + esc(TT(v.name)) + '</button>').join('');
   $$('#orgSeg button').forEach(b => { b.classList.toggle('on', b.dataset.org === org); b.onclick = () => { WS().org = b.dataset.org; save(); renderHome(); }; });
   // ▶ with its time under it, on every row that has a recording (parts, sections, reading days alike)
   // a group's row (a writer, a bani) plays and times only its own verses
@@ -2090,7 +2091,7 @@ function renderHome(){
   else if (VIEW[org] && VIEW[org].groups) VIEW[org].groups.forEach(gr => {   // the writers, under their headings (Gurus, Bhagats …)
     h += '<li class="lhead">' + esc(TT(gr)) + '</li>';
     gr.list.forEach((m, n) => { const G = GROUP[org + '.' + m.id]; if (!G.list.length) return; const parts = new Set(G.list.map(i => IT[i].p)).size;
-      const ds = [m.mahala ? T('महला ' + DEV(m.mahala), 'Mahala ' + m.mahala) : '', DEV(G.list.length) + T(' पद', G.list.length === 1 ? ' verse' : ' verses'), DEV(parts) + ' ' + T(TT(W.parts.name), parts === 1 ? TT(W.parts.name).toLowerCase() : TT(W.parts.name).toLowerCase() + 's')].filter(Boolean).join(' · ');
+      const ds = [m.mahala ? T('महला ' + DEV(m.mahala), 'Mahala ' + m.mahala) : '', DEV(G.list.length) + T(' पद', G.list.length === 1 ? ' verse' : ' verses'), DEV(parts) + ' ' + T(TT(BOOK().name), parts === 1 ? TT(BOOK().name).toLowerCase() : TT(BOOK().name).toLowerCase() + 's')].filter(Boolean).join(' · ');
       h += '<li class="rowp">' + play(G.key, Math.min(...G.list), Math.max(...G.list)) + '<button class="it" data-group="' + G.key + '"><span class="no">' + DEV(n + 1) + '</span><span class="grow"><span class="ti">' + esc(GNAME(G.key)) + '</span><br><span class="ds">' + esc(ds) + '</span></span><span class="chev">›</span></button></li>'; }); });
   else if (VIEW[org] && VIEW[org].at){   // numbered pages (the Angs) by the hundred; a hundred opens to its numbers, a number opens its page
     const at = VIEW[org].at.map(id => ID[id]), nm = TT(VIEW[org].name), open = (S.settings.atOpen || {})[W.id];
@@ -2336,7 +2337,7 @@ function nameHits(q, latin){
   const has = ws => qs.every((x, n) => ws.includes(x) || (n === qs.length - 1 && x.length >= 3 && ws.some(w => w.startsWith(x))));
   const named = o => [o.en, o.hi, o.pa].filter(Boolean).some(s => has(/[a-zA-Z]/.test(s) ? fL(s) : fD(s)));
   const out = [];
-  if (PARTS.length > 1) PARTS.forEach(p => { if (named(W.parts.list[p.k])) out.push({key: 'part.' + p.k, kind: TT(W.parts.name), name: KNAME(p.k)}); });
+  if (PARTS.length > 1) PARTS.forEach(p => { if (named(BOOK().list[p.k])) out.push({key: 'part.' + p.k, kind: TT(BOOK().name), name: KNAME(p.k)}); });
   VIEWS.forEach(v => (v.groups || []).forEach(g => g.list.forEach(m => { if (named(m)) out.push({key: v.id + '.' + m.id, kind: TT(v.name), name: GNAME(v.id + '.' + m.id)}); })));
   return out.slice(0, 6);
 }

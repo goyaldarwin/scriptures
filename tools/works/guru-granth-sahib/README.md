@@ -42,7 +42,7 @@ commentary.
 - `source/shabados.py` — reads the extract (or the database): its Granth lines (legacy ASCII Gurmukhi) → Unicode with the Sukhmani Sahib's
   converter (`tools/works/sukhmani-sahib/source/gurmukhi.py`) and the writing standard; the vishraam marks, the spacer and
   the small numerals under some headings are left out (`reconciliation.md` §2).
-- `source/make.py` — the database → `text.txt` (the verses, parts, sections, topics, the two taken banis) and `views.json`
+- `source/make.py` — the database → `text.txt` (the verses, parts, sections, topics, the two taken banis) and `partitions.json`
   (the writers and the Angs).
 - `source/check.py` — the checks of `reconciliation.md`: the structure, the taken banis equal to the database, and the
   text word by word against the Darpan and the Faridkot Teeka.
@@ -73,7 +73,7 @@ Rebuild: `python3 tools/works/guru-granth-sahib/source/make.py && python3 tools/
   database's section name, the Granth's own spelling (ਰਾਗੁ ਗਉੜੀ, ਸਲੋਕੁ ਭਗਤ ਕਬੀਰ ਜੀਉ ਕੇ; the Gatha, Phunhe and Chaubole without
   ਮਹਲਾ ੫, as their Hindi and English names); each topic's is its first line itself (`make.py`); the verse types and the Ang
   are ਸ਼ਬਦ, ਸਲੋਕ, ਪਉੜੀ, ਰਹਾਉ, ਪਦ, ਸਵਈਆ, ਅੰਗ.
-- **Views** (`views.json`, made by `make.py`, joined to the manifest by `include`): beside its parts the Granth is
+- **Its other partitions** (`partitions.json`, made by `make.py`, joined to the manifest by `include`): beside its parts the Granth is
   classified by **writer** (the Gurus, the Bhagats, the Bhatts, Satta and Balwand and Baba Sundar; each writer's verses
   in the Granth's order, read on their own) and by **Ang** (for each of the 1,430 Angs, the verse its first line is in and which line of it: an Ang opens at that line, and the reader's footer names the Ang of the line at the top of the screen).
   How a writer is settled: `reconciliation.md` §6.

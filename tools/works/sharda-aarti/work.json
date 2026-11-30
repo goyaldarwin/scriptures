@@ -11,19 +11,25 @@
   "hi": "शारदा माता",
   "en": "Sharda Mata"
  },
- "parts": {
-  "name": {
-   "hi": "आरती",
-   "en": "Aarti"
-  },
-  "list": [
-   {
-    "key": "aarti",
-    "hi": "मैया शारदा तोरे दरबार",
-    "en": "Maiya Sharda Tore Darbar"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "आरती",
+    "en": "Aarti"
+   },
+   "list": [
+    {
+     "key": "aarti",
+     "hi": "मैया शारदा तोरे दरबार",
+     "en": "Maiya Sharda Tore Darbar"
+    }
+   ]
+  }
+ ],
  "types": {
   "tek": {
    "name": {

@@ -74,9 +74,9 @@ textfile.write(os.path.join(WORK, 'text.txt'), items, topics, PART_KEYS, 'awa', 
 
 plans = {k: {'n': len(v), 'end': [LAST.get(ids[v[str(n)]], ids[v[str(n)]]) for n in range(1, len(v) + 1)]} for k, v in d['P'].items()}   # a day ends after the whole group
 book = {
-    'plans': [
-        {'id': 'M', 'name': {'hi': 'मासपारायण', 'en': '30-day'}, 'long': {'hi': 'मासपारायण (३० दिन)', 'en': 'Māsa-pārāyaṇa (30 days)'}, 'unit': {'hi': 'विश्राम', 'en': 'Vishram'}, 'before': ['vidhi'], 'after': ['aarti', 'visarjan'], **plans['M']},
-        {'id': 'N', 'name': {'hi': 'नवाह्नपारायण', 'en': '9-day'}, 'long': {'hi': 'नवाह्नपारायण (९ दिन)', 'en': 'Navāhna-pārāyaṇa (9 days)'}, 'unit': {'hi': 'विश्राम', 'en': 'Vishram'}, 'before': ['vidhi'], 'after': ['aarti', 'visarjan'], **plans['N']},
+    'partitions': [
+        {'id': 'M', 'kind': 'plan', 'covers': 'all', 'order': 'book', 'name': {'hi': 'मासपारायण', 'en': '30-day'}, 'long': {'hi': 'मासपारायण (३० दिन)', 'en': 'Māsa-pārāyaṇa (30 days)'}, 'unit': {'hi': 'विश्राम', 'en': 'Vishram'}, 'before': ['vidhi'], 'after': ['aarti', 'visarjan'], **plans['M']},
+        {'id': 'N', 'kind': 'plan', 'covers': 'all', 'order': 'book', 'name': {'hi': 'नवाह्नपारायण', 'en': '9-day'}, 'long': {'hi': 'नवाह्नपारायण (९ दिन)', 'en': 'Navāhna-pārāyaṇa (9 days)'}, 'unit': {'hi': 'विश्राम', 'en': 'Vishram'}, 'before': ['vidhi'], 'after': ['aarti', 'visarjan'], **plans['N']},
     ],
     'renamed': FIRST,
     # a reader's place saved as a bare item position (no id) counts the joint caupāīs as one: [position, items added there]

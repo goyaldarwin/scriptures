@@ -10,19 +10,25 @@
   "hi": "श्री शिव",
   "en": "Shri Shiv"
  },
- "parts": {
-  "name": {
-   "hi": "आरती",
-   "en": "Aarti"
-  },
-  "list": [
-   {
-    "key": "aarti",
-    "hi": "हर हर हर महादेव",
-    "en": "Har Har Har Mahadev"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "आरती",
+    "en": "Aarti"
+   },
+   "list": [
+    {
+     "key": "aarti",
+     "hi": "हर हर हर महादेव",
+     "en": "Har Har Har Mahadev"
+    }
+   ]
+  }
+ ],
  "types": {
   "tek": {
    "name": {

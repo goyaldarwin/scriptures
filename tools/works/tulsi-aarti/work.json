@@ -10,19 +10,25 @@
   "hi": "तुलसी माता",
   "en": "Tulsi Mata"
  },
- "parts": {
-  "name": {
-   "hi": "आरती",
-   "en": "Aarti"
-  },
-  "list": [
-   {
-    "key": "aarti",
-    "hi": "जय जय तुलसी माता",
-    "en": "Jai Jai Tulsi Mata"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "आरती",
+    "en": "Aarti"
+   },
+   "list": [
+    {
+     "key": "aarti",
+     "hi": "जय जय तुलसी माता",
+     "en": "Jai Jai Tulsi Mata"
+    }
+   ]
+  }
+ ],
  "types": {
   "tek": {
    "name": {

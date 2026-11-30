@@ -10,19 +10,25 @@
   "hi": "अहोई माता",
   "en": "Ahoi Mata"
  },
- "parts": {
-  "name": {
-   "hi": "आरती",
-   "en": "Aarti"
-  },
-  "list": [
-   {
-    "key": "aarti",
-    "hi": "जय अहोई माता",
-    "en": "Jai Ahoi Mata"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "आरती",
+    "en": "Aarti"
+   },
+   "list": [
+    {
+     "key": "aarti",
+     "hi": "जय अहोई माता",
+     "en": "Jai Ahoi Mata"
+    }
+   ]
+  }
+ ],
  "types": {
   "tek": {
    "name": {

@@ -10,19 +10,25 @@
   "hi": "विन्ध्येश्वरी माता",
   "en": "Vindhyeshwari Mata"
  },
- "parts": {
-  "name": {
-   "hi": "आरती",
-   "en": "Aarti"
-  },
-  "list": [
-   {
-    "key": "aarti",
-    "hi": "सुन मेरी देवी पर्वतवासिनि",
-    "en": "Sun Meri Devi Parvatvasini"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "आरती",
+    "en": "Aarti"
+   },
+   "list": [
+    {
+     "key": "aarti",
+     "hi": "सुन मेरी देवी पर्वतवासिनि",
+     "en": "Sun Meri Devi Parvatvasini"
+    }
+   ]
+  }
+ ],
  "types": {
   "tek": {
    "name": {

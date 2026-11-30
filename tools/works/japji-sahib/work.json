@@ -18,21 +18,27 @@
   "hi": "श्री गुरु ग्रन्थ साहिब, अंग १–८",
   "en": "Sri Guru Granth Sahib, Ang 1–8"
  },
- "parts": {
-  "name": {
-   "hi": "पाठ",
-   "en": "Paath",
-   "pa": "ਪਾਠ"
-  },
-  "list": [
-   {
-    "key": "japji",
-    "hi": "जपुजी साहिब",
-    "en": "Japji Sahib",
-    "pa": "ਜਪੁਜੀ ਸਾਹਿਬ"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "पाठ",
+    "en": "Paath",
+    "pa": "ਪਾਠ"
+   },
+   "list": [
+    {
+     "key": "japji",
+     "hi": "जपुजी साहिब",
+     "en": "Japji Sahib",
+     "pa": "ਜਪੁਜੀ ਸਾਹਿਬ"
+    }
+   ]
+  }
+ ],
  "sections": {
   "mool": {
    "hi": "मूल मंत्र",

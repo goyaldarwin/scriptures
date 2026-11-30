@@ -10,19 +10,25 @@
   "hi": "ललिता माता",
   "en": "Lalita Mata"
  },
- "parts": {
-  "name": {
-   "hi": "चालीसा",
-   "en": "Chalisa"
-  },
-  "list": [
-   {
-    "key": "chalisa",
-    "hi": "श्री ललिता चालीसा",
-    "en": "Shri Lalita Chalisa"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "चालीसा",
+    "en": "Chalisa"
+   },
+   "list": [
+    {
+     "key": "chalisa",
+     "hi": "श्री ललिता चालीसा",
+     "en": "Shri Lalita Chalisa"
+    }
+   ]
+  }
+ ],
  "sections": {
   "chalisa-cau": {
    "hi": "चालीसा",

@@ -10,19 +10,25 @@
   "hi": "श्री कृष्ण (बाँकेबिहारी)",
   "en": "Shri Krishna (Banke Bihari)"
  },
- "parts": {
-  "name": {
-   "hi": "आरती",
-   "en": "Aarti"
-  },
-  "list": [
-   {
-    "key": "aarti",
-    "hi": "श्री बाँकेबिहारी तेरी आरती गाऊँ",
-    "en": "Shri Banke Bihari Teri Aarti Gaun"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "आरती",
+    "en": "Aarti"
+   },
+   "list": [
+    {
+     "key": "aarti",
+     "hi": "श्री बाँकेबिहारी तेरी आरती गाऊँ",
+     "en": "Shri Banke Bihari Teri Aarti Gaun"
+    }
+   ]
+  }
+ ],
  "types": {
   "tek": {
    "name": {

@@ -10,19 +10,25 @@
   "hi": "कुबेरदेव",
   "en": "Kuber Dev"
  },
- "parts": {
-  "name": {
-   "hi": "आरती",
-   "en": "Aarti"
-  },
-  "list": [
-   {
-    "key": "aarti",
-    "hi": "ॐ जै यक्ष कुबेर हरे",
-    "en": "Om Jai Yaksha Kuber Hare"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "आरती",
+    "en": "Aarti"
+   },
+   "list": [
+    {
+     "key": "aarti",
+     "hi": "ॐ जै यक्ष कुबेर हरे",
+     "en": "Om Jai Yaksha Kuber Hare"
+    }
+   ]
+  }
+ ],
  "types": {
   "tek": {
    "name": {

@@ -10,19 +10,25 @@
   "hi": "श्री विष्णु",
   "en": "Shri Vishnu"
  },
- "parts": {
-  "name": {
-   "hi": "आरती",
-   "en": "Aarti"
-  },
-  "list": [
-   {
-    "key": "aarti",
-    "hi": "जय जय श्री बदरीनाथ",
-    "en": "Jai Jai Shri Badrinath"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "आरती",
+    "en": "Aarti"
+   },
+   "list": [
+    {
+     "key": "aarti",
+     "hi": "जय जय श्री बदरीनाथ",
+     "en": "Jai Jai Shri Badrinath"
+    }
+   ]
+  }
+ ],
  "types": {
   "tek": {
    "name": {

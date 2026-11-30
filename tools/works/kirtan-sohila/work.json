@@ -26,21 +26,27 @@
   ],
   "mark": "none"
  },
- "parts": {
-  "name": {
-   "hi": "पाठ",
-   "en": "Paath",
-   "pa": "ਪਾਠ"
-  },
-  "list": [
-   {
-    "key": "paath",
-    "hi": "कीर्तन सोहिला",
-    "en": "Kirtan Sohila",
-    "pa": "ਕੀਰਤਨ ਸੋਹਿਲਾ"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "पाठ",
+    "en": "Paath",
+    "pa": "ਪਾਠ"
+   },
+   "list": [
+    {
+     "key": "paath",
+     "hi": "कीर्तन सोहिला",
+     "en": "Kirtan Sohila",
+     "pa": "ਕੀਰਤਨ ਸੋਹਿਲਾ"
+    }
+   ]
+  }
+ ],
  "sections": {
   "12": {
    "hi": "अंग १२",

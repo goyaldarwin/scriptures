@@ -80,7 +80,7 @@ def main():
     items = W['items']; ids = [x['id'] for x in items]
     i0, i1 = ids.index(a.first), ids.index(a.last)
     topics = {t['id']: t for t in W.get('topics', [])}
-    parts = W['parts']['list']
+    parts = W['partitions'][0]['list']
     # batches end where the section changes
     batches, cur = [], []
     for i in range(i0, i1 + 1):

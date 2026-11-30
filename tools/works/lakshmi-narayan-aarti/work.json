@@ -10,19 +10,25 @@
   "hi": "श्री विष्णु (लक्ष्मीनारायण)",
   "en": "Shri Vishnu (Lakshmi Narayan)"
  },
- "parts": {
-  "name": {
-   "hi": "आरती",
-   "en": "Aarti"
-  },
-  "list": [
-   {
-    "key": "aarti",
-    "hi": "जय लक्ष्मी-विष्णो",
-    "en": "Jai Lakshmi-Vishno"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "आरती",
+    "en": "Aarti"
+   },
+   "list": [
+    {
+     "key": "aarti",
+     "hi": "जय लक्ष्मी-विष्णो",
+     "en": "Jai Lakshmi-Vishno"
+    }
+   ]
+  }
+ ],
  "types": {
   "tek": {
    "name": {

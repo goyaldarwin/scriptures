@@ -18,49 +18,55 @@
   "hi": "समापन (पुष्पिका)",
   "en": "Closing words (iti)"
  },
- "parts": {
-  "name": {
-   "hi": "काण्ड",
-   "en": "Kand"
-  },
-  "list": [
-   {
-    "key": "bala",
-    "hi": "बालकाण्ड",
-    "en": "Bal Kand"
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "काण्ड",
+    "en": "Kand"
    },
-   {
-    "key": "ayodhya",
-    "hi": "अयोध्याकाण्ड",
-    "en": "Ayodhya Kand"
-   },
-   {
-    "key": "aranya",
-    "hi": "अरण्यकाण्ड",
-    "en": "Aranya Kand"
-   },
-   {
-    "key": "kishkindha",
-    "hi": "किष्किन्धाकाण्ड",
-    "en": "Kishkindha Kand"
-   },
-   {
-    "key": "sundara",
-    "hi": "सुन्दरकाण्ड",
-    "en": "Sundar Kand"
-   },
-   {
-    "key": "yuddha",
-    "hi": "युद्धकाण्ड",
-    "en": "Yuddh Kand"
-   },
-   {
-    "key": "uttara",
-    "hi": "उत्तरकाण्ड",
-    "en": "Uttar Kand"
-   }
-  ]
- },
+   "list": [
+    {
+     "key": "bala",
+     "hi": "बालकाण्ड",
+     "en": "Bal Kand"
+    },
+    {
+     "key": "ayodhya",
+     "hi": "अयोध्याकाण्ड",
+     "en": "Ayodhya Kand"
+    },
+    {
+     "key": "aranya",
+     "hi": "अरण्यकाण्ड",
+     "en": "Aranya Kand"
+    },
+    {
+     "key": "kishkindha",
+     "hi": "किष्किन्धाकाण्ड",
+     "en": "Kishkindha Kand"
+    },
+    {
+     "key": "sundara",
+     "hi": "सुन्दरकाण्ड",
+     "en": "Sundar Kand"
+    },
+    {
+     "key": "yuddha",
+     "hi": "युद्धकाण्ड",
+     "en": "Yuddh Kand"
+    },
+    {
+     "key": "uttara",
+     "hi": "उत्तरकाण्ड",
+     "en": "Uttar Kand"
+    }
+   ]
+  }
+ ],
  "cite": {
   "by": [
    "sec",

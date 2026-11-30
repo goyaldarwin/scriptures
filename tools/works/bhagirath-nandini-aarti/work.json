@@ -10,19 +10,25 @@
   "hi": "गंगा माता",
   "en": "Ganga Mata"
  },
- "parts": {
-  "name": {
-   "hi": "आरती",
-   "en": "Aarti"
-  },
-  "list": [
-   {
-    "key": "aarti",
-    "hi": "जय जय भगीरथनन्दिनि",
-    "en": "Jai Jai Bhagirath Nandini"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "आरती",
+    "en": "Aarti"
+   },
+   "list": [
+    {
+     "key": "aarti",
+     "hi": "जय जय भगीरथनन्दिनि",
+     "en": "Jai Jai Bhagirath Nandini"
+    }
+   ]
+  }
+ ],
  "types": {
   "tek": {
    "name": {

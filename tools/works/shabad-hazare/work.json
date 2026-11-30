@@ -26,21 +26,27 @@
   ],
   "mark": "none"
  },
- "parts": {
-  "name": {
-   "hi": "पाठ",
-   "en": "Paath",
-   "pa": "ਪਾਠ"
-  },
-  "list": [
-   {
-    "key": "paath",
-    "hi": "शबद हज़ारे",
-    "en": "Shabad Hazare",
-    "pa": "ਸ਼ਬਦ ਹਜ਼ਾਰੇ"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "पाठ",
+    "en": "Paath",
+    "pa": "ਪਾਠ"
+   },
+   "list": [
+    {
+     "key": "paath",
+     "hi": "शबद हज़ारे",
+     "en": "Shabad Hazare",
+     "pa": "ਸ਼ਬਦ ਹਜ਼ਾਰੇ"
+    }
+   ]
+  }
+ ],
  "sections": {
   "96": {
    "hi": "अंग ९६",

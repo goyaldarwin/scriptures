@@ -10,19 +10,25 @@
   "hi": "जाहरवीर गोगाजी",
   "en": "Jaharveer Goga Ji"
  },
- "parts": {
-  "name": {
-   "hi": "आरती",
-   "en": "Aarti"
-  },
-  "list": [
-   {
-    "key": "aarti",
-    "hi": "जय जय जाहरवीर हरे",
-    "en": "Jai Jai Jaharveer Hare"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "आरती",
+    "en": "Aarti"
+   },
+   "list": [
+    {
+     "key": "aarti",
+     "hi": "जय जय जाहरवीर हरे",
+     "en": "Jai Jai Jaharveer Hare"
+    }
+   ]
+  }
+ ],
  "types": {
   "tek": {
    "name": {

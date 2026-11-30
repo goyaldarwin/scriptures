@@ -10,19 +10,25 @@
   "hi": "श्री विष्णु (पुरुषोत्तम)",
   "en": "Shri Vishnu (Purushottam)"
  },
- "parts": {
-  "name": {
-   "hi": "आरती",
-   "en": "Aarti"
-  },
-  "list": [
-   {
-    "key": "aarti",
-    "hi": "जय पुरुषोत्तम देवा",
-    "en": "Jai Purushottam Deva"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "आरती",
+    "en": "Aarti"
+   },
+   "list": [
+    {
+     "key": "aarti",
+     "hi": "जय पुरुषोत्तम देवा",
+     "en": "Jai Purushottam Deva"
+    }
+   ]
+  }
+ ],
  "types": {
   "tek": {
    "name": {

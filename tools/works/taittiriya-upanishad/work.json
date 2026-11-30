@@ -14,29 +14,35 @@
   "hi": "श्लोकम् (shlokam.org)",
   "en": "Shlokam (shlokam.org)"
  },
- "parts": {
-  "name": {
-   "hi": "वल्ली",
-   "en": "Valli"
-  },
-  "list": [
-   {
-    "key": "1",
-    "hi": "शीक्षावल्ली",
-    "en": "Shiksha Valli"
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "वल्ली",
+    "en": "Valli"
    },
-   {
-    "key": "2",
-    "hi": "ब्रह्मानन्दवल्ली",
-    "en": "Brahmananda Valli"
-   },
-   {
-    "key": "3",
-    "hi": "भृगुवल्ली",
-    "en": "Bhrigu Valli"
-   }
-  ]
- },
+   "list": [
+    {
+     "key": "1",
+     "hi": "शीक्षावल्ली",
+     "en": "Shiksha Valli"
+    },
+    {
+     "key": "2",
+     "hi": "ब्रह्मानन्दवल्ली",
+     "en": "Brahmananda Valli"
+    },
+    {
+     "key": "3",
+     "hi": "भृगुवल्ली",
+     "en": "Bhrigu Valli"
+    }
+   ]
+  }
+ ],
  "cite": {
   "by": [
    "part",

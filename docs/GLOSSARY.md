@@ -7,7 +7,7 @@ Every doc, script, setting, file name, comment and reply uses these words in the
 | Word | Meaning |
 |---|---|
 | Work | a text the reader opens |
-| Partition | one way of cutting a work into parts. A work may have several: the Mānas has Kand, Mas Parayan and Navah Parayan; Sri Guru Granth Sahib has Part, Writer, Bani and Ang. A partition either covers every verse or only some, and either follows the book's order or regroups the verses |
+| Partition | one way of cutting a work into parts. A work may have several: the Mānas has Kand, Mas Parayan and Navah Parayan; Sri Guru Granth Sahib has Part, Writer, Bani and Ang. A partition either covers every verse or only some, and either follows the book's order or regroups the verses. Its kind says how its parts are made: `book` (the book's own, which every verse belongs to), `plan` (a reading plan that cuts the book's order at chosen verses) or `grouping` (parts gathered by something the verses share, or by the page they begin on) |
 | Part | a unit of any partition: a Kand, a Vishram, a writer, an Ang. Every work has at least one; a partition with a single part is not shown |
 | Group | a set of parts inside one partition (the Writer partition's Gurus, Bhagats, Bhatts, Others); shown only when a partition has two or more |
 | Section | the book's own physical breakup of a part, which a verse's number counts from: a Doha in the Mānas, a Sarga in the Vālmīki Rāmāyaṇa, an Ang in the Granth. Not every work has sections |
@@ -55,7 +55,8 @@ Nothing is called a heading.
 | Lit | a verse is lit while its audio plays |
 | Stage | one job in making the times of a recording (below) |
 | Origin | what set a time: a stage, or the owner |
-| Confirmed | the owner has accepted a time in Audio timing mode |
+| Confirmed | the owner has accepted a time in Audio timing mode. A recording whose status is `confirmed` has been heard through by him |
+| Status | where a recording stands: `draft` (played only in Audio timing mode), `review` (published, every unconfirmed start on the to-hear list), `published`, `confirmed` |
 | To-hear list | the verses whose start the stages could not settle and the owner has not confirmed |
 
 ### The stages, and the algorithms of each

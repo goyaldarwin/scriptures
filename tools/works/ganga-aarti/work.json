@@ -10,19 +10,25 @@
   "hi": "गंगा माता",
   "en": "Ganga Mata"
  },
- "parts": {
-  "name": {
-   "hi": "आरती",
-   "en": "Aarti"
-  },
-  "list": [
-   {
-    "key": "aarti",
-    "hi": "ॐ जय गंगे माता",
-    "en": "Om Jai Gange Mata"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "आरती",
+    "en": "Aarti"
+   },
+   "list": [
+    {
+     "key": "aarti",
+     "hi": "ॐ जय गंगे माता",
+     "en": "Om Jai Gange Mata"
+    }
+   ]
+  }
+ ],
  "types": {
   "tek": {
    "name": {

@@ -18,19 +18,25 @@
   "hi": "sanskritdocuments.org",
   "en": "sanskritdocuments.org"
  },
- "parts": {
-  "name": {
-   "hi": "पाठ",
-   "en": "Paath"
-  },
-  "list": [
-   {
-    "key": "aditya-hridayam",
-    "hi": "आदित्यहृदयम्",
-    "en": "Aditya Hridayam"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "पाठ",
+    "en": "Paath"
+   },
+   "list": [
+    {
+     "key": "aditya-hridayam",
+     "hi": "आदित्यहृदयम्",
+     "en": "Aditya Hridayam"
+    }
+   ]
+  }
+ ],
  "types": {
   "viniyoga": {
    "name": {

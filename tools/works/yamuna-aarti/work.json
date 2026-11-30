@@ -10,19 +10,25 @@
   "hi": "यमुना माता",
   "en": "Yamuna Mata"
  },
- "parts": {
-  "name": {
-   "hi": "आरती",
-   "en": "Aarti"
-  },
-  "list": [
-   {
-    "key": "aarti",
-    "hi": "ॐ जय यमुना माता",
-    "en": "Om Jai Yamuna Mata"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "आरती",
+    "en": "Aarti"
+   },
+   "list": [
+    {
+     "key": "aarti",
+     "hi": "ॐ जय यमुना माता",
+     "en": "Om Jai Yamuna Mata"
+    }
+   ]
+  }
+ ],
  "types": {
   "tek": {
    "name": {

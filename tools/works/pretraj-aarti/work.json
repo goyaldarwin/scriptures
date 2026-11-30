@@ -10,19 +10,25 @@
   "hi": "प्रेतराज सरकार",
   "en": "Pretraj Sarkar"
  },
- "parts": {
-  "name": {
-   "hi": "आरती",
-   "en": "Aarti"
-  },
-  "list": [
-   {
-    "key": "aarti",
-    "hi": "आरती प्रेतराज की कीजै",
-    "en": "Aarti Pretraj Ki Kijai"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "आरती",
+    "en": "Aarti"
+   },
+   "list": [
+    {
+     "key": "aarti",
+     "hi": "आरती प्रेतराज की कीजै",
+     "en": "Aarti Pretraj Ki Kijai"
+    }
+   ]
+  }
+ ],
  "types": {
   "tek": {
    "name": {

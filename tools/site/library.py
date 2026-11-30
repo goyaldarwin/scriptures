@@ -85,7 +85,7 @@ def check_words(lib, name, w, LANGS, G, clean, seen=None):
     if w.get('words') == 'partial': return   # the owner's choice for a work whose word meanings are not all written yet (docs/LIBRARY.md §2)
     wg = os.path.join(lib, name, 'glossary.json'); WG = json.load(open(wg, encoding='utf-8')) if os.path.exists(wg) else {}
     # a work loaded by part: a verse's words are looked up in its own part's senses, as the app has only those
-    PG = [json.load(open(f, encoding='utf-8')) if os.path.exists(f) else {} for f in (os.path.join(lib, name, 'glossary', f'{k}.json') for k in range(len(w['parts']['list'])))] if w.get('load') == 'parts' else None
+    PG = [json.load(open(f, encoding='utf-8')) if os.path.exists(f) else {} for f in (os.path.join(lib, name, 'glossary', f'{k}.json') for k in range(len(w['partitions'][0]['list'])))] if w.get('load') == 'parts' else None
     miss = {}
     for x in w['items']:
         lg = x.get('l', w['lang']); chain = [lg] + LANGS[lg].get('fallback', [])
@@ -145,14 +145,14 @@ def check_work(lib, leaf, LANGS):
     # English titles and labels are in plain, common Indian English (Shri Ram, Sundarkand, Hanuman Chalisa); the marks of IAST
     # belong in the transliteration and the meanings (docs/PLAYBOOK.md)
     MARK = re.compile('[À-ÖØ-öø-ɏḀ-ỿ]')
-    labels = [w.get(k) for k in ('title', 'by', 'from', 'edition')] + [leaf.get(k) for k in ('title', 'desc', 'by', 'edition')] + [w['parts'].get('name')] + w['parts']['list'] \
+    labels = [w.get(k) for k in ('title', 'by', 'from', 'edition')] + [leaf.get(k) for k in ('title', 'desc', 'by', 'edition')] + [w['partitions'][0].get('name')] + w['partitions'][0]['list'] \
         + [x for t in (w.get('types') or {}).values() for x in (t.get('name'), t.get('short'))]
     bad = sorted({l['en'] for l in labels if isinstance(l, dict) and isinstance(l.get('en'), str) and MARK.search(l['en'])})
     _need(not bad, f"{name}: English titles and labels are in plain spelling (Shri Ram, Sundarkand), not IAST: {bad[:5]}")
     # headings, section names and the names of a work's other classifications too (the owner: simple English, not accented,
     # in the whole app; a Gurbani heading quoting a line is in plain letters, tools/text/standard.py → plain)
     bad = [t['en'] for t in w.get('topics', []) if MARK.search(t.get('en', ''))] + [v['en'] for v in (w.get('sections') or {}).values() if MARK.search(v.get('en', ''))] \
-        + [x['en'] for v in w.get('views', []) for g in v.get('groups', []) for x in [v.get('name') or {}, g] + g.get('list', []) if MARK.search(x.get('en', ''))]
+        + [x['en'] for v in w['partitions'] if v['kind'] == 'grouping' for g in v.get('groups', []) for x in [v.get('name') or {}, g] + g.get('list', []) if MARK.search(x.get('en', ''))]
     _need(not bad, f"{name}: headings, section names and group names in English are in plain spelling, not IAST: {bad[:3]}")
     # an āratī is titled by its opening words (docs/PLAYBOOK.md §6), unless it is known by a name of its own ("named": true, e.g. Dhūpa Āratī)
     if '/aarti/' in path and not w.get('named'):
@@ -170,7 +170,7 @@ def check_work(lib, leaf, LANGS):
     _need(not bad, f"{name}: a bracket or quotation mark that does not close in its verse (a slip of the source: correct it in the generator): {bad[:5]}")
     # "load": "parts": the meanings and the work's own senses come one file per part (the app fetches a part when it opens it)
     _need(w.get('load') in (None, 'parts'), f"{name}: load must be \"parts\" or absent")
-    bypart = w.get('load') == 'parts'; NP = len(w['parts']['list'])
+    bypart = w.get('load') == 'parts'; NP = len(w['partitions'][0]['list'])
     wg, gd = os.path.join(lib, path, 'glossary.json'), os.path.join(lib, path, 'glossary')
     gfiles = sorted(glob.glob(os.path.join(gd, '*.json')))
     if bypart:
@@ -204,13 +204,13 @@ def check_work(lib, leaf, LANGS):
         _need('।।' not in open(f, encoding='utf-8').read(), f"{os.path.relpath(f, lib)}: two daṇḍas ।। where the standard writes ॥")
     for x in items:
         _need(isinstance(x.get('v'), list) and x['v'], f"{name}: item {x['id']} has no verse lines")
-        _need(0 <= x['p'] < len(w['parts']['list']), f"{name}: item {x['id']} part {x['p']} out of range")
+        _need(0 <= x['p'] < len(w['partitions'][0]['list']), f"{name}: item {x['id']} part {x['p']} out of range")
     for k, t in (w.get('types') or {}).items():
         _need(re.fullmatch(r'[a-z0-9_]+', k) and _bi(t.get('name')) and (_bi(t['short']) if 'short' in t else True), f"{name}: type {k!r} needs name {{hi, en}} (and a bilingual short if given)")
     for t in w.get('topics', []): _need(t['id'] in ID and _bi({'hi': t['hi'], 'en': t['en']}), f"{name}: topic {t} is invalid")
     tp = [ids.index(t['id']) for t in w.get('topics', []) if t['id'] in ID]
     _need(tp == sorted(set(tp)), f"{name}: topics must be in reading order, one per verse at most")
-    for p in w.get('plans', []):
+    for p in (p for p in w['partitions'] if p['kind'] == 'plan'):
         _need(len(p['end']) == p['n'], f"{name}: plan {p['id']} has {len(p['end'])} ends for {p['n']} days")
         pos = [ids.index(e) if e in ID else -1 for e in p['end']]
         _need(min(pos) >= 0 and pos == sorted(pos), f"{name}: plan {p['id']} ends are missing or out of order")
@@ -232,8 +232,8 @@ def check_work(lib, leaf, LANGS):
     # views: other classifications of the work beside its parts (docs/LIBRARY.md §2): named groups of verses (the Granth's
     # writers), each group's verses in reading order and no verse in two groups; or one verse per numbered page (its Angs)
     IX = {x: n for n, x in enumerate(ids)}; vids = set()
-    for v in w.get('views', []):
-        _need(re.fullmatch(r'[a-z]+', v.get('id', '')) and v['id'] != 'k' and v['id'] not in {p['id'] for p in w.get('plans', [])} and v['id'] not in vids and _bi(v.get('name')), f"{name}: view {v.get('id')!r} needs a new lowercase id and name {{hi, en}}")
+    for v in (v for v in w['partitions'] if v['kind'] == 'grouping'):
+        _need(re.fullmatch(r'[a-z]+', v.get('id', '')) and v['id'] != 'k' and v['id'] not in {p['id'] for p in w['partitions'] if p['kind'] == 'plan'} and v['id'] not in vids and _bi(v.get('name')), f"{name}: view {v.get('id')!r} needs a new lowercase id and name {{hi, en}}")
         vids.add(v['id'])
         _need(('groups' in v) != ('at' in v), f"{name}: view {v['id']} has either groups or at")
         if 'groups' in v:
@@ -376,7 +376,7 @@ def check_gurbani(g):
     shelves = [c['id'] for c in kids[len(works):]]
     _need(set(shelves) <= set(GURUS) and shelves == [x for x in GURUS if x in shelves], f"shelf: gurbani: one shelf per Guru, in the Gurus' order {GURUS}: {shelves}")
     G = json.load(open(os.path.join(lib, works[0]['path'], 'work.json'), encoding='utf-8')); ID = {x['id']: i for i, x in enumerate(G['items'])}
-    V = next(v for v in G['views'] if v['id'] == 'ang'); AT = [ID[i] for i in V['at']]
+    V = next(v for v in G['partitions'] if v['id'] == 'ang'); AT = [ID[i] for i in V['at']]
     dev = lambda n: str(n).translate(str.maketrans('0123456789', '०१२३४५६७८९'))
     def angs(w):   # the Angs of a bani's first and last lines, from the Granth's Ang view
         it = json.load(open(os.path.join(lib, w['path'], 'work.json'), encoding='utf-8'))['items']

@@ -10,19 +10,25 @@
   "hi": "श्री शिव",
   "en": "Shri Shiv"
  },
- "parts": {
-  "name": {
-   "hi": "आरती",
-   "en": "Aarti"
-  },
-  "list": [
-   {
-    "key": "aarti",
-    "hi": "ॐ जय शिव ओंकारा",
-    "en": "Om Jai Shiv Omkara"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "आरती",
+    "en": "Aarti"
+   },
+   "list": [
+    {
+     "key": "aarti",
+     "hi": "ॐ जय शिव ओंकारा",
+     "en": "Om Jai Shiv Omkara"
+    }
+   ]
+  }
+ ],
  "types": {
   "tek": {
    "name": {

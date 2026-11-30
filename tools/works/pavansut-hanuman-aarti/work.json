@@ -10,19 +10,25 @@
   "hi": "श्रीहनुमान",
   "en": "Shri Hanuman"
  },
- "parts": {
-  "name": {
-   "hi": "आरती",
-   "en": "Aarti"
-  },
-  "list": [
-   {
-    "key": "aarti",
-    "hi": "जयति मंगलागार",
-    "en": "Jayati Mangalagar"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "आरती",
+    "en": "Aarti"
+   },
+   "list": [
+    {
+     "key": "aarti",
+     "hi": "जयति मंगलागार",
+     "en": "Jayati Mangalagar"
+    }
+   ]
+  }
+ ],
  "types": {
   "tek": {
    "name": {

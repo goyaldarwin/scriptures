@@ -14,19 +14,25 @@
   "hi": "गीताप्रेस, गोरखपुर (श्रीरामचरितमानस)",
   "en": "Gita Press, Gorakhpur (Shri Ramcharitmanas)"
  },
- "parts": {
-  "name": {
-   "hi": "आरती",
-   "en": "Aarti"
-  },
-  "list": [
-   {
-    "key": "aarti",
-    "hi": "आरति श्रीरामायनजी की",
-    "en": "Aarti Shri Ramayanji Ki"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "आरती",
+    "en": "Aarti"
+   },
+   "list": [
+    {
+     "key": "aarti",
+     "hi": "आरति श्रीरामायनजी की",
+     "en": "Aarti Shri Ramayanji Ki"
+    }
+   ]
+  }
+ ],
  "types": {
   "tek": {
    "name": {

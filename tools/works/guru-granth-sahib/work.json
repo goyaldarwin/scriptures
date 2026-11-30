@@ -16,7 +16,7 @@
  },
  "load": "parts",
  "include": [
-  "views.json"
+  "partitions.json"
  ],
  "words": "partial",
  "cite": {
@@ -31,321 +31,327 @@
   },
   "mark": "none"
  },
- "parts": {
-  "name": {
-   "hi": "भाग",
-   "en": "Part",
-   "pa": "ਭਾਗ"
-  },
-  "list": [
-   {
-    "key": "jap",
-    "hi": "जपु",
-    "en": "Jap",
-    "pa": "ਜਪੁ"
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "भाग",
+    "en": "Part",
+    "pa": "ਭਾਗ"
    },
-   {
-    "key": "so-dar",
-    "hi": "सो दरु",
-    "en": "So Dar",
-    "pa": "ਸੋ ਦਰੁ"
-   },
-   {
-    "key": "so-purakh",
-    "hi": "सो पुरखु",
-    "en": "So Purakh",
-    "pa": "ਸੋ ਪੁਰਖੁ"
-   },
-   {
-    "key": "sohila",
-    "hi": "सोहिला",
-    "en": "Sohila",
-    "pa": "ਸੋਹਿਲਾ"
-   },
-   {
-    "key": "sri-raag",
-    "hi": "सिरीरागु",
-    "en": "Sri Raag",
-    "pa": "ਸਿਰੀ ਰਾਗੁ"
-   },
-   {
-    "key": "majh",
-    "hi": "राग माझ",
-    "en": "Raag Majh",
-    "pa": "ਰਾਗੁ ਮਾਝ"
-   },
-   {
-    "key": "gauri",
-    "hi": "राग गउड़ी",
-    "en": "Raag Gauri",
-    "pa": "ਰਾਗੁ ਗਉੜੀ"
-   },
-   {
-    "key": "asa",
-    "hi": "राग आसा",
-    "en": "Raag Asa",
-    "pa": "ਰਾਗੁ ਆਸਾ"
-   },
-   {
-    "key": "gujri",
-    "hi": "राग गूजरी",
-    "en": "Raag Gujri",
-    "pa": "ਰਾਗੁ ਗੂਜਰੀ"
-   },
-   {
-    "key": "devgandhari",
-    "hi": "राग देवगंधारी",
-    "en": "Raag Devgandhari",
-    "pa": "ਰਾਗੁ ਦੇਵਗੰਧਾਰੀ"
-   },
-   {
-    "key": "bihagra",
-    "hi": "राग बिहागड़ा",
-    "en": "Raag Bihagra",
-    "pa": "ਰਾਗੁ ਬਿਹਾਗੜਾ"
-   },
-   {
-    "key": "vadhans",
-    "hi": "राग वडहंस",
-    "en": "Raag Vadhans",
-    "pa": "ਰਾਗੁ ਵਡਹੰਸੁ"
-   },
-   {
-    "key": "sorath",
-    "hi": "राग सोरठि",
-    "en": "Raag Sorath",
-    "pa": "ਰਾਗੁ ਸੋਰਠਿ"
-   },
-   {
-    "key": "dhanasari",
-    "hi": "राग धनासरी",
-    "en": "Raag Dhanasari",
-    "pa": "ਰਾਗੁ ਧਨਾਸਰੀ"
-   },
-   {
-    "key": "jaitsri",
-    "hi": "राग जैतसरी",
-    "en": "Raag Jaitsri",
-    "pa": "ਰਾਗੁ ਜੈਤਸਰੀ"
-   },
-   {
-    "key": "todi",
-    "hi": "राग टोडी",
-    "en": "Raag Todi",
-    "pa": "ਰਾਗੁ ਟੋਡੀ"
-   },
-   {
-    "key": "bairari",
-    "hi": "राग बैराड़ी",
-    "en": "Raag Bairari",
-    "pa": "ਰਾਗੁ ਬੈਰਾੜੀ"
-   },
-   {
-    "key": "tilang",
-    "hi": "राग तिलंग",
-    "en": "Raag Tilang",
-    "pa": "ਰਾਗੁ ਤਿਲੰਗ"
-   },
-   {
-    "key": "suhi",
-    "hi": "राग सूही",
-    "en": "Raag Suhi",
-    "pa": "ਰਾਗੁ ਸੂਹੀ"
-   },
-   {
-    "key": "bilaval",
-    "hi": "राग बिलावलु",
-    "en": "Raag Bilaval",
-    "pa": "ਰਾਗੁ ਬਿਲਾਵਲੁ"
-   },
-   {
-    "key": "gond",
-    "hi": "राग गोंड",
-    "en": "Raag Gond",
-    "pa": "ਰਾਗੁ ਗੋਂਡ"
-   },
-   {
-    "key": "ramkali",
-    "hi": "राग रामकली",
-    "en": "Raag Ramkali",
-    "pa": "ਰਾਗੁ ਰਾਮਕਲੀ"
-   },
-   {
-    "key": "nat-narain",
-    "hi": "राग नट नाराइन",
-    "en": "Raag Nat Narain",
-    "pa": "ਰਾਗੁ ਨਟ ਨਾਰਾਇਨ"
-   },
-   {
-    "key": "mali-gaura",
-    "hi": "राग माली गउड़ा",
-    "en": "Raag Mali Gaura",
-    "pa": "ਰਾਗੁ ਮਾਲੀ ਗਉੜਾ"
-   },
-   {
-    "key": "maru",
-    "hi": "राग मारू",
-    "en": "Raag Maru",
-    "pa": "ਰਾਗੁ ਮਾਰੂ"
-   },
-   {
-    "key": "tukhari",
-    "hi": "राग तुखारी",
-    "en": "Raag Tukhari",
-    "pa": "ਰਾਗੁ ਤੁਖਾਰੀ"
-   },
-   {
-    "key": "kedara",
-    "hi": "राग केदारा",
-    "en": "Raag Kedara",
-    "pa": "ਰਾਗੁ ਕੇਦਾਰਾ"
-   },
-   {
-    "key": "bhairao",
-    "hi": "राग भैरउ",
-    "en": "Raag Bhairao",
-    "pa": "ਰਾਗੁ ਭੈਰਉ"
-   },
-   {
-    "key": "basant",
-    "hi": "राग बसंतु",
-    "en": "Raag Basant",
-    "pa": "ਰਾਗੁ ਬਸੰਤੁ"
-   },
-   {
-    "key": "sarang",
-    "hi": "राग सारंग",
-    "en": "Raag Sarang",
-    "pa": "ਰਾਗੁ ਸਾਰੰਗ"
-   },
-   {
-    "key": "malar",
-    "hi": "राग मलार",
-    "en": "Raag Malar",
-    "pa": "ਰਾਗੁ ਮਲਾਰ"
-   },
-   {
-    "key": "kanra",
-    "hi": "राग कानड़ा",
-    "en": "Raag Kanra",
-    "pa": "ਰਾਗੁ ਕਾਨੜਾ"
-   },
-   {
-    "key": "kalyan",
-    "hi": "राग कलिआन",
-    "en": "Raag Kalyan",
-    "pa": "ਰਾਗੁ ਕਲਿਆਨ"
-   },
-   {
-    "key": "prabhati",
-    "hi": "राग प्रभाती",
-    "en": "Raag Prabhati",
-    "pa": "ਰਾਗੁ ਪ੍ਰਭਾਤੀ"
-   },
-   {
-    "key": "jaijavanti",
-    "hi": "राग जैजावंती",
-    "en": "Raag Jaijavanti",
-    "pa": "ਰਾਗੁ ਜੈਜਾਵੰਤੀ"
-   },
-   {
-    "key": "salok-sahaskriti",
-    "hi": "सलोक सहसक्रिती",
-    "en": "Salok Sahaskriti",
-    "pa": "ਸਲੋਕ ਸਹਸਕ੍ਰਿਤੀ"
-   },
-   {
-    "key": "gatha",
-    "hi": "गाथा",
-    "en": "Gatha",
-    "pa": "ਗਾਥਾ"
-   },
-   {
-    "key": "phunhe",
-    "hi": "फुनहे",
-    "en": "Phunhe",
-    "pa": "ਫੁਨਹੇ"
-   },
-   {
-    "key": "chaubole",
-    "hi": "चउबोले",
-    "en": "Chaubole",
-    "pa": "ਚਉਬੋਲੇ"
-   },
-   {
-    "key": "salok-kabir",
-    "hi": "सलोक भगत कबीर जीउ के",
-    "en": "Salok Kabir Ji",
-    "pa": "ਸਲੋਕੁ ਭਗਤ ਕਬੀਰ ਜੀਉ ਕੇ"
-   },
-   {
-    "key": "salok-farid",
-    "hi": "सलोक सेख फरीद के",
-    "en": "Salok Farid Ji",
-    "pa": "ਸਲੋਕੁ ਸੇਖ ਫਰੀਦ ਕੇ"
-   },
-   {
-    "key": "swayye-mukhbak",
-    "hi": "सवईए स्री मुखबाक महला ५",
-    "en": "Swayye Sri Mukhbak Mahala 5",
-    "pa": "ਸਵਈਏ ਸ੍ਰੀ ਮੁਖਬਾਕ ਮਹਲਾ ੫"
-   },
-   {
-    "key": "swayye-m1",
-    "hi": "सवईए महले पहिले के",
-    "en": "Swayye Mahala 1",
-    "pa": "ਸਵਈਏ ਮਹਲੇ ਪਹਿਲੇ ਕੇ"
-   },
-   {
-    "key": "swayye-m2",
-    "hi": "सवईए महले दूजे के",
-    "en": "Swayye Mahala 2",
-    "pa": "ਸਵਈਏ ਮਹਲੇ ਦੂਜੇ ਕੇ"
-   },
-   {
-    "key": "swayye-m3",
-    "hi": "सवईए महले तीजे के",
-    "en": "Swayye Mahala 3",
-    "pa": "ਸਵਈਏ ਮਹਲੇ ਤੀਜੇ ਕੇ"
-   },
-   {
-    "key": "swayye-m4",
-    "hi": "सवईए महले चउथे के",
-    "en": "Swayye Mahala 4",
-    "pa": "ਸਵਈਏ ਮਹਲੇ ਚਉਥੇ ਕੇ"
-   },
-   {
-    "key": "swayye-m5",
-    "hi": "सवईए महले पंजवे के",
-    "en": "Swayye Mahala 5",
-    "pa": "ਸਵਈਏ ਮਹਲੇ ਪੰਜਵੇ ਕੇ"
-   },
-   {
-    "key": "salok-vadhik",
-    "hi": "सलोक वारां ते वधीक",
-    "en": "Salok Varan te Vadhik",
-    "pa": "ਸਲੋਕੁ ਵਾਰਾ ਤੇ ਵਧੀਕ"
-   },
-   {
-    "key": "salok-m9",
-    "hi": "सलोक महला ९",
-    "en": "Salok Mahala 9",
-    "pa": "ਸਲੋਕੁ ਮਹਲਾ ੯"
-   },
-   {
-    "key": "mundavani",
-    "hi": "मुंदावणी महला ५",
-    "en": "Mundavani Mahala 5",
-    "pa": "ਮੁੰਦਾਵਣੀ ਮਹਲਾ ੫"
-   },
-   {
-    "key": "raagmala",
-    "hi": "रागमाला",
-    "en": "Raagmala",
-    "pa": "ਰਾਗਮਾਲਾ"
-   }
-  ]
- },
+   "list": [
+    {
+     "key": "jap",
+     "hi": "जपु",
+     "en": "Jap",
+     "pa": "ਜਪੁ"
+    },
+    {
+     "key": "so-dar",
+     "hi": "सो दरु",
+     "en": "So Dar",
+     "pa": "ਸੋ ਦਰੁ"
+    },
+    {
+     "key": "so-purakh",
+     "hi": "सो पुरखु",
+     "en": "So Purakh",
+     "pa": "ਸੋ ਪੁਰਖੁ"
+    },
+    {
+     "key": "sohila",
+     "hi": "सोहिला",
+     "en": "Sohila",
+     "pa": "ਸੋਹਿਲਾ"
+    },
+    {
+     "key": "sri-raag",
+     "hi": "सिरीरागु",
+     "en": "Sri Raag",
+     "pa": "ਸਿਰੀ ਰਾਗੁ"
+    },
+    {
+     "key": "majh",
+     "hi": "राग माझ",
+     "en": "Raag Majh",
+     "pa": "ਰਾਗੁ ਮਾਝ"
+    },
+    {
+     "key": "gauri",
+     "hi": "राग गउड़ी",
+     "en": "Raag Gauri",
+     "pa": "ਰਾਗੁ ਗਉੜੀ"
+    },
+    {
+     "key": "asa",
+     "hi": "राग आसा",
+     "en": "Raag Asa",
+     "pa": "ਰਾਗੁ ਆਸਾ"
+    },
+    {
+     "key": "gujri",
+     "hi": "राग गूजरी",
+     "en": "Raag Gujri",
+     "pa": "ਰਾਗੁ ਗੂਜਰੀ"
+    },
+    {
+     "key": "devgandhari",
+     "hi": "राग देवगंधारी",
+     "en": "Raag Devgandhari",
+     "pa": "ਰਾਗੁ ਦੇਵਗੰਧਾਰੀ"
+    },
+    {
+     "key": "bihagra",
+     "hi": "राग बिहागड़ा",
+     "en": "Raag Bihagra",
+     "pa": "ਰਾਗੁ ਬਿਹਾਗੜਾ"
+    },
+    {
+     "key": "vadhans",
+     "hi": "राग वडहंस",
+     "en": "Raag Vadhans",
+     "pa": "ਰਾਗੁ ਵਡਹੰਸੁ"
+    },
+    {
+     "key": "sorath",
+     "hi": "राग सोरठि",
+     "en": "Raag Sorath",
+     "pa": "ਰਾਗੁ ਸੋਰਠਿ"
+    },
+    {
+     "key": "dhanasari",
+     "hi": "राग धनासरी",
+     "en": "Raag Dhanasari",
+     "pa": "ਰਾਗੁ ਧਨਾਸਰੀ"
+    },
+    {
+     "key": "jaitsri",
+     "hi": "राग जैतसरी",
+     "en": "Raag Jaitsri",
+     "pa": "ਰਾਗੁ ਜੈਤਸਰੀ"
+    },
+    {
+     "key": "todi",
+     "hi": "राग टोडी",
+     "en": "Raag Todi",
+     "pa": "ਰਾਗੁ ਟੋਡੀ"
+    },
+    {
+     "key": "bairari",
+     "hi": "राग बैराड़ी",
+     "en": "Raag Bairari",
+     "pa": "ਰਾਗੁ ਬੈਰਾੜੀ"
+    },
+    {
+     "key": "tilang",
+     "hi": "राग तिलंग",
+     "en": "Raag Tilang",
+     "pa": "ਰਾਗੁ ਤਿਲੰਗ"
+    },
+    {
+     "key": "suhi",
+     "hi": "राग सूही",
+     "en": "Raag Suhi",
+     "pa": "ਰਾਗੁ ਸੂਹੀ"
+    },
+    {
+     "key": "bilaval",
+     "hi": "राग बिलावलु",
+     "en": "Raag Bilaval",
+     "pa": "ਰਾਗੁ ਬਿਲਾਵਲੁ"
+    },
+    {
+     "key": "gond",
+     "hi": "राग गोंड",
+     "en": "Raag Gond",
+     "pa": "ਰਾਗੁ ਗੋਂਡ"
+    },
+    {
+     "key": "ramkali",
+     "hi": "राग रामकली",
+     "en": "Raag Ramkali",
+     "pa": "ਰਾਗੁ ਰਾਮਕਲੀ"
+    },
+    {
+     "key": "nat-narain",
+     "hi": "राग नट नाराइन",
+     "en": "Raag Nat Narain",
+     "pa": "ਰਾਗੁ ਨਟ ਨਾਰਾਇਨ"
+    },
+    {
+     "key": "mali-gaura",
+     "hi": "राग माली गउड़ा",
+     "en": "Raag Mali Gaura",
+     "pa": "ਰਾਗੁ ਮਾਲੀ ਗਉੜਾ"
+    },
+    {
+     "key": "maru",
+     "hi": "राग मारू",
+     "en": "Raag Maru",
+     "pa": "ਰਾਗੁ ਮਾਰੂ"
+    },
+    {
+     "key": "tukhari",
+     "hi": "राग तुखारी",
+     "en": "Raag Tukhari",
+     "pa": "ਰਾਗੁ ਤੁਖਾਰੀ"
+    },
+    {
+     "key": "kedara",
+     "hi": "राग केदारा",
+     "en": "Raag Kedara",
+     "pa": "ਰਾਗੁ ਕੇਦਾਰਾ"
+    },
+    {
+     "key": "bhairao",
+     "hi": "राग भैरउ",
+     "en": "Raag Bhairao",
+     "pa": "ਰਾਗੁ ਭੈਰਉ"
+    },
+    {
+     "key": "basant",
+     "hi": "राग बसंतु",
+     "en": "Raag Basant",
+     "pa": "ਰਾਗੁ ਬਸੰਤੁ"
+    },
+    {
+     "key": "sarang",
+     "hi": "राग सारंग",
+     "en": "Raag Sarang",
+     "pa": "ਰਾਗੁ ਸਾਰੰਗ"
+    },
+    {
+     "key": "malar",
+     "hi": "राग मलार",
+     "en": "Raag Malar",
+     "pa": "ਰਾਗੁ ਮਲਾਰ"
+    },
+    {
+     "key": "kanra",
+     "hi": "राग कानड़ा",
+     "en": "Raag Kanra",
+     "pa": "ਰਾਗੁ ਕਾਨੜਾ"
+    },
+    {
+     "key": "kalyan",
+     "hi": "राग कलिआन",
+     "en": "Raag Kalyan",
+     "pa": "ਰਾਗੁ ਕਲਿਆਨ"
+    },
+    {
+     "key": "prabhati",
+     "hi": "राग प्रभाती",
+     "en": "Raag Prabhati",
+     "pa": "ਰਾਗੁ ਪ੍ਰਭਾਤੀ"
+    },
+    {
+     "key": "jaijavanti",
+     "hi": "राग जैजावंती",
+     "en": "Raag Jaijavanti",
+     "pa": "ਰਾਗੁ ਜੈਜਾਵੰਤੀ"
+    },
+    {
+     "key": "salok-sahaskriti",
+     "hi": "सलोक सहसक्रिती",
+     "en": "Salok Sahaskriti",
+     "pa": "ਸਲੋਕ ਸਹਸਕ੍ਰਿਤੀ"
+    },
+    {
+     "key": "gatha",
+     "hi": "गाथा",
+     "en": "Gatha",
+     "pa": "ਗਾਥਾ"
+    },
+    {
+     "key": "phunhe",
+     "hi": "फुनहे",
+     "en": "Phunhe",
+     "pa": "ਫੁਨਹੇ"
+    },
+    {
+     "key": "chaubole",
+     "hi": "चउबोले",
+     "en": "Chaubole",
+     "pa": "ਚਉਬੋਲੇ"
+    },
+    {
+     "key": "salok-kabir",
+     "hi": "सलोक भगत कबीर जीउ के",
+     "en": "Salok Kabir Ji",
+     "pa": "ਸਲੋਕੁ ਭਗਤ ਕਬੀਰ ਜੀਉ ਕੇ"
+    },
+    {
+     "key": "salok-farid",
+     "hi": "सलोक सेख फरीद के",
+     "en": "Salok Farid Ji",
+     "pa": "ਸਲੋਕੁ ਸੇਖ ਫਰੀਦ ਕੇ"
+    },
+    {
+     "key": "swayye-mukhbak",
+     "hi": "सवईए स्री मुखबाक महला ५",
+     "en": "Swayye Sri Mukhbak Mahala 5",
+     "pa": "ਸਵਈਏ ਸ੍ਰੀ ਮੁਖਬਾਕ ਮਹਲਾ ੫"
+    },
+    {
+     "key": "swayye-m1",
+     "hi": "सवईए महले पहिले के",
+     "en": "Swayye Mahala 1",
+     "pa": "ਸਵਈਏ ਮਹਲੇ ਪਹਿਲੇ ਕੇ"
+    },
+    {
+     "key": "swayye-m2",
+     "hi": "सवईए महले दूजे के",
+     "en": "Swayye Mahala 2",
+     "pa": "ਸਵਈਏ ਮਹਲੇ ਦੂਜੇ ਕੇ"
+    },
+    {
+     "key": "swayye-m3",
+     "hi": "सवईए महले तीजे के",
+     "en": "Swayye Mahala 3",
+     "pa": "ਸਵਈਏ ਮਹਲੇ ਤੀਜੇ ਕੇ"
+    },
+    {
+     "key": "swayye-m4",
+     "hi": "सवईए महले चउथे के",
+     "en": "Swayye Mahala 4",
+     "pa": "ਸਵਈਏ ਮਹਲੇ ਚਉਥੇ ਕੇ"
+    },
+    {
+     "key": "swayye-m5",
+     "hi": "सवईए महले पंजवे के",
+     "en": "Swayye Mahala 5",
+     "pa": "ਸਵਈਏ ਮਹਲੇ ਪੰਜਵੇ ਕੇ"
+    },
+    {
+     "key": "salok-vadhik",
+     "hi": "सलोक वारां ते वधीक",
+     "en": "Salok Varan te Vadhik",
+     "pa": "ਸਲੋਕੁ ਵਾਰਾ ਤੇ ਵਧੀਕ"
+    },
+    {
+     "key": "salok-m9",
+     "hi": "सलोक महला ९",
+     "en": "Salok Mahala 9",
+     "pa": "ਸਲੋਕੁ ਮਹਲਾ ੯"
+    },
+    {
+     "key": "mundavani",
+     "hi": "मुंदावणी महला ५",
+     "en": "Mundavani Mahala 5",
+     "pa": "ਮੁੰਦਾਵਣੀ ਮਹਲਾ ੫"
+    },
+    {
+     "key": "raagmala",
+     "hi": "रागमाला",
+     "en": "Raagmala",
+     "pa": "ਰਾਗਮਾਲਾ"
+    }
+   ]
+  }
+ ],
  "sections": {
   "mool": {
    "hi": "मूल मंत्र",

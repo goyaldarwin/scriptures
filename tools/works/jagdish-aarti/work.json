@@ -10,19 +10,25 @@
   "hi": "श्री विष्णु (जगदीश)",
   "en": "Shri Vishnu (Jagdish)"
  },
- "parts": {
-  "name": {
-   "hi": "आरती",
-   "en": "Aarti"
-  },
-  "list": [
-   {
-    "key": "aarti",
-    "hi": "ॐ जय जगदीश हरे",
-    "en": "Om Jai Jagdish Hare"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "आरती",
+    "en": "Aarti"
+   },
+   "list": [
+    {
+     "key": "aarti",
+     "hi": "ॐ जय जगदीश हरे",
+     "en": "Om Jai Jagdish Hare"
+    }
+   ]
+  }
+ ],
  "types": {
   "tek": {
    "name": {

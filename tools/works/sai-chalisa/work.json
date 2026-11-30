@@ -10,19 +10,25 @@
   "hi": "साईबाबा",
   "en": "Sai Baba"
  },
- "parts": {
-  "name": {
-   "hi": "चालीसा",
-   "en": "Chalisa"
-  },
-  "list": [
-   {
-    "key": "chalisa",
-    "hi": "श्री साई चालीसा",
-    "en": "Shri Sai Chalisa"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "चालीसा",
+    "en": "Chalisa"
+   },
+   "list": [
+    {
+     "key": "chalisa",
+     "hi": "श्री साई चालीसा",
+     "en": "Shri Sai Chalisa"
+    }
+   ]
+  }
+ ],
  "sections": {
   "chalisa-cau": {
    "hi": "चालीसा",

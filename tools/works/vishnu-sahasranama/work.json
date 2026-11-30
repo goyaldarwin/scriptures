@@ -14,19 +14,25 @@
   "hi": "vishnusahasranamam.in",
   "en": "vishnusahasranamam.in"
  },
- "parts": {
-  "name": {
-   "hi": "पाठ",
-   "en": "Paath"
-  },
-  "list": [
-   {
-    "key": "vishnu-sahasranama",
-    "hi": "श्रीविष्णुसहस्रनामस्तोत्रम्",
-    "en": "Shri Vishnu Sahasranamam"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "पाठ",
+    "en": "Paath"
+   },
+   "list": [
+    {
+     "key": "vishnu-sahasranama",
+     "hi": "श्रीविष्णुसहस्रनामस्तोत्रम्",
+     "en": "Shri Vishnu Sahasranamam"
+    }
+   ]
+  }
+ ],
  "sections": {
   "mangala": {
    "hi": "मङ्गलाचरण",

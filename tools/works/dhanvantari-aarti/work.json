@@ -10,19 +10,25 @@
   "hi": "श्री धन्वन्तरि",
   "en": "Shri Dhanvantari"
  },
- "parts": {
-  "name": {
-   "hi": "आरती",
-   "en": "Aarti"
-  },
-  "list": [
-   {
-    "key": "aarti",
-    "hi": "जय धन्वन्तरि देवा",
-    "en": "Jai Dhanvantari Deva"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "आरती",
+    "en": "Aarti"
+   },
+   "list": [
+    {
+     "key": "aarti",
+     "hi": "जय धन्वन्तरि देवा",
+     "en": "Jai Dhanvantari Deva"
+    }
+   ]
+  }
+ ],
  "types": {
   "tek": {
    "name": {

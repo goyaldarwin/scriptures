@@ -10,19 +10,25 @@
   "hi": "दुर्गा माता",
   "en": "Durga Mata"
  },
- "parts": {
-  "name": {
-   "hi": "आरती",
-   "en": "Aarti"
-  },
-  "list": [
-   {
-    "key": "aarti",
-    "hi": "जय महागौरी जगत की माया",
-    "en": "Jai Mahagauri Jagat Ki Maya"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "आरती",
+    "en": "Aarti"
+   },
+   "list": [
+    {
+     "key": "aarti",
+     "hi": "जय महागौरी जगत की माया",
+     "en": "Jai Mahagauri Jagat Ki Maya"
+    }
+   ]
+  }
+ ],
  "types": {
   "tek": {
    "name": {

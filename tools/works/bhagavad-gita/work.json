@@ -22,128 +22,134 @@
   "hi": "समापन (पुष्पिका)",
   "en": "Closing words (iti)"
  },
- "parts": {
-  "name": {
-   "hi": "अध्याय",
-   "en": "Adhyay"
-  },
-  "list": [
-   {
-    "key": "dhyana",
-    "no": "ॐ",
-    "hi": "गीताध्यानम्",
-    "en": "Gita Dhyanam"
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "अध्याय",
+    "en": "Adhyay"
    },
-   {
-    "key": "1",
-    "no": "1",
-    "hi": "अर्जुनविषादयोग",
-    "en": "Arjun Vishad Yog"
-   },
-   {
-    "key": "2",
-    "no": "2",
-    "hi": "साङ्ख्ययोग",
-    "en": "Sankhya Yog"
-   },
-   {
-    "key": "3",
-    "no": "3",
-    "hi": "कर्मयोग",
-    "en": "Karma Yog"
-   },
-   {
-    "key": "4",
-    "no": "4",
-    "hi": "ज्ञानकर्मसंन्यासयोग",
-    "en": "Gyan Karma Sanyas Yog"
-   },
-   {
-    "key": "5",
-    "no": "5",
-    "hi": "संन्यासयोग",
-    "en": "Sanyas Yog"
-   },
-   {
-    "key": "6",
-    "no": "6",
-    "hi": "आत्मसंयमयोग",
-    "en": "Atma Sanyam Yog"
-   },
-   {
-    "key": "7",
-    "no": "7",
-    "hi": "ज्ञानविज्ञानयोग",
-    "en": "Gyan Vigyan Yog"
-   },
-   {
-    "key": "8",
-    "no": "8",
-    "hi": "अक्षरब्रह्मयोग",
-    "en": "Akshar Brahma Yog"
-   },
-   {
-    "key": "9",
-    "no": "9",
-    "hi": "राजविद्याराजगुह्ययोग",
-    "en": "Raj Vidya Raj Guhya Yog"
-   },
-   {
-    "key": "10",
-    "no": "10",
-    "hi": "विभूतियोग",
-    "en": "Vibhuti Yog"
-   },
-   {
-    "key": "11",
-    "no": "11",
-    "hi": "विश्वरूपदर्शनयोग",
-    "en": "Vishwaroop Darshan Yog"
-   },
-   {
-    "key": "12",
-    "no": "12",
-    "hi": "भक्तियोग",
-    "en": "Bhakti Yog"
-   },
-   {
-    "key": "13",
-    "no": "13",
-    "hi": "क्षेत्रक्षेत्रज्ञविभागयोग",
-    "en": "Kshetra Kshetragya Vibhag Yog"
-   },
-   {
-    "key": "14",
-    "no": "14",
-    "hi": "गुणत्रयविभागयोग",
-    "en": "Gunatraya Vibhag Yog"
-   },
-   {
-    "key": "15",
-    "no": "15",
-    "hi": "पुरुषोत्तमयोग",
-    "en": "Purushottam Yog"
-   },
-   {
-    "key": "16",
-    "no": "16",
-    "hi": "दैवासुरसम्पद्विभागयोग",
-    "en": "Daivasur Sampad Vibhag Yog"
-   },
-   {
-    "key": "17",
-    "no": "17",
-    "hi": "श्रद्धात्रयविभागयोग",
-    "en": "Shraddhatraya Vibhag Yog"
-   },
-   {
-    "key": "18",
-    "no": "18",
-    "hi": "मोक्षसंन्यासयोग",
-    "en": "Moksha Sanyas Yog"
-   }
-  ]
- },
+   "list": [
+    {
+     "key": "dhyana",
+     "no": "ॐ",
+     "hi": "गीताध्यानम्",
+     "en": "Gita Dhyanam"
+    },
+    {
+     "key": "1",
+     "no": "1",
+     "hi": "अर्जुनविषादयोग",
+     "en": "Arjun Vishad Yog"
+    },
+    {
+     "key": "2",
+     "no": "2",
+     "hi": "साङ्ख्ययोग",
+     "en": "Sankhya Yog"
+    },
+    {
+     "key": "3",
+     "no": "3",
+     "hi": "कर्मयोग",
+     "en": "Karma Yog"
+    },
+    {
+     "key": "4",
+     "no": "4",
+     "hi": "ज्ञानकर्मसंन्यासयोग",
+     "en": "Gyan Karma Sanyas Yog"
+    },
+    {
+     "key": "5",
+     "no": "5",
+     "hi": "संन्यासयोग",
+     "en": "Sanyas Yog"
+    },
+    {
+     "key": "6",
+     "no": "6",
+     "hi": "आत्मसंयमयोग",
+     "en": "Atma Sanyam Yog"
+    },
+    {
+     "key": "7",
+     "no": "7",
+     "hi": "ज्ञानविज्ञानयोग",
+     "en": "Gyan Vigyan Yog"
+    },
+    {
+     "key": "8",
+     "no": "8",
+     "hi": "अक्षरब्रह्मयोग",
+     "en": "Akshar Brahma Yog"
+    },
+    {
+     "key": "9",
+     "no": "9",
+     "hi": "राजविद्याराजगुह्ययोग",
+     "en": "Raj Vidya Raj Guhya Yog"
+    },
+    {
+     "key": "10",
+     "no": "10",
+     "hi": "विभूतियोग",
+     "en": "Vibhuti Yog"
+    },
+    {
+     "key": "11",
+     "no": "11",
+     "hi": "विश्वरूपदर्शनयोग",
+     "en": "Vishwaroop Darshan Yog"
+    },
+    {
+     "key": "12",
+     "no": "12",
+     "hi": "भक्तियोग",
+     "en": "Bhakti Yog"
+    },
+    {
+     "key": "13",
+     "no": "13",
+     "hi": "क्षेत्रक्षेत्रज्ञविभागयोग",
+     "en": "Kshetra Kshetragya Vibhag Yog"
+    },
+    {
+     "key": "14",
+     "no": "14",
+     "hi": "गुणत्रयविभागयोग",
+     "en": "Gunatraya Vibhag Yog"
+    },
+    {
+     "key": "15",
+     "no": "15",
+     "hi": "पुरुषोत्तमयोग",
+     "en": "Purushottam Yog"
+    },
+    {
+     "key": "16",
+     "no": "16",
+     "hi": "दैवासुरसम्पद्विभागयोग",
+     "en": "Daivasur Sampad Vibhag Yog"
+    },
+    {
+     "key": "17",
+     "no": "17",
+     "hi": "श्रद्धात्रयविभागयोग",
+     "en": "Shraddhatraya Vibhag Yog"
+    },
+    {
+     "key": "18",
+     "no": "18",
+     "hi": "मोक्षसंन्यासयोग",
+     "en": "Moksha Sanyas Yog"
+    }
+   ]
+  }
+ ],
  "sections": {
   "dhyana": {
    "hi": "गीताध्यानम्",

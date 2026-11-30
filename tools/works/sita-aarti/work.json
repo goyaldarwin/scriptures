@@ -10,19 +10,25 @@
   "hi": "सीता माता",
   "en": "Sita Mata"
  },
- "parts": {
-  "name": {
-   "hi": "आरती",
-   "en": "Aarti"
-  },
-  "list": [
-   {
-    "key": "aarti",
-    "hi": "आरती श्री जनक दुलारी की",
-    "en": "Aarti Shri Janak Dulari Ki"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "आरती",
+    "en": "Aarti"
+   },
+   "list": [
+    {
+     "key": "aarti",
+     "hi": "आरती श्री जनक दुलारी की",
+     "en": "Aarti Shri Janak Dulari Ki"
+    }
+   ]
+  }
+ ],
  "types": {
   "tek": {
    "name": {

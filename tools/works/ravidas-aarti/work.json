@@ -10,19 +10,25 @@
   "hi": "गुरु रविदास",
   "en": "Guru Ravidas"
  },
- "parts": {
-  "name": {
-   "hi": "आरती",
-   "en": "Aarti"
-  },
-  "list": [
-   {
-    "key": "aarti",
-    "hi": "नामु तेरो आरती मजनु मुरारे",
-    "en": "Namu Tero Aarti Majanu Murare"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "आरती",
+    "en": "Aarti"
+   },
+   "list": [
+    {
+     "key": "aarti",
+     "hi": "नामु तेरो आरती मजनु मुरारे",
+     "en": "Namu Tero Aarti Majanu Murare"
+    }
+   ]
+  }
+ ],
  "types": {
   "tek": {
    "name": {

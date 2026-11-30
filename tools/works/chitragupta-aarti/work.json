@@ -10,19 +10,25 @@
   "hi": "चित्रगुप्तजी",
   "en": "Chitragupta Ji"
  },
- "parts": {
-  "name": {
-   "hi": "आरती",
-   "en": "Aarti"
-  },
-  "list": [
-   {
-    "key": "aarti",
-    "hi": "ॐ जय चित्रगुप्त हरे",
-    "en": "Om Jai Chitragupt Hare"
-   }
-  ]
- },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "आरती",
+    "en": "Aarti"
+   },
+   "list": [
+    {
+     "key": "aarti",
+     "hi": "ॐ जय चित्रगुप्त हरे",
+     "en": "Om Jai Chitragupt Hare"
+    }
+   ]
+  }
+ ],
  "types": {
   "tek": {
    "name": {
