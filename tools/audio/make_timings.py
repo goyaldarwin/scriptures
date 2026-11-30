@@ -212,7 +212,7 @@ for r in REC:
 
 if ONLY: sys.exit(0)
 # the forced aligner's ends (alignment.json [start, end]): kept where the next verse on the recording starts more than 1.5 s later,
-# so the light leaves a verse when its reciting ends (tools/audio/METHOD.md, step 3)
+# so one verse played alone stops when its reciting ends (tools/audio/METHOD.md, "Ends")
 for ti, tr in enumerate(tracks):
     E = {k: t[1] for k, t in ALIGNED.get(tr['yt'], {}).items() if isinstance(t, list) and len(t) > 1}
     if not E: continue

@@ -1508,15 +1508,11 @@ function tick(anchor){
     else if (nx == null) toastLight(msg); else toastAct(msg, T('▶ आगे सुनें', '▶ Play on'), () => { if (!$('#reader').classList.contains('on')) openReader(R.org, nx); playFrom(nx); });
     return;
   }
-  // where playing stops (one verse, or the last verse of a reading) a verse's end stops it (above); while playing on, an end
-  // hands the light to the next verse (below)
+  // the lighting rule (lighting-algo-start-to-start, docs/GLOSSARY.md): a verse is lit from its own start until the next verse's
+  // start, in every work; a verse's end only stops the playing (above: one verse, or the last verse of a reading)
   let show = i; const a = AUT[PL.t], at = id => a.findIndex(x => x[0] === id);
   // the light behaves the same with Audio timing on or off (the owner: a different light confuses); while timing, the page
   // stays still so the verse before can be marked (setCur)
-  // a verse whose set end has passed hands the light to the next verse at once, in both modes — even when
-  // that verse starts a little later; the same in ☰ › More settings › Audio timing on or off
-  const m = at(show), e2 = endOf(show);
-  if (e2 != null && time >= e2 && m >= 0 && m + 1 < a.length) show = a[m + 1][0];
   // a group's reading (a writer's verses, the bookmarked verses): when the recording reaches a verse not in it, go on to the
   // group's next verse, in whatever recording holds it, or stop where the group ends
   const g = GROUP[PL.org];
@@ -1661,7 +1657,13 @@ $('#pPlay').onclick = () => { if (playing()) ytPost('pauseVideo'); else ytPost('
 $('#pClose').onclick = () => { if (GP.role === 'follow') gpLeave(); else stopAudio(); };
 // ⏮ ⏭: one verse back or on. After a single verse was played (▶ beside it), that verse alone is played and stops, as each
 // further press plays one more; past the end of a section being played, the same. Within it, playing goes on.
-function stepVerse(d){ PL.snip = null; const a = AUT[PL.t]; const k = a.findIndex(x => x[0] === PL.cur); const n = k + d; if (k >= 0 && n >= 0 && n < a.length){
+function stepVerse(d){ PL.snip = null;
+  // in a group's reading (a writer's verses, the bookmarked verses) ⏮ ⏭ go to the group's verse before or after, in whatever recording holds it
+  const g = GROUP[PL.org]; if (g && PL.cur >= 0){ let to = null;
+    if (d > 0) to = nextAu(PL.cur + 1, PL.end == null ? IT.length - 1 : PL.end, PL.org); else for (let i = PL.cur - 1; i >= 0; i--) if (g.set.has(i) && hasAu(i)){ to = i; break; }
+    if (to != null){ const whole = PL.whole, msg = PL.endMsg; PL.stepAt = performance.now(); playFrom(to, PL.end); PL.whole = whole; PL.endMsg = msg; }
+    return; }
+  const a = AUT[PL.t]; const k = a.findIndex(x => x[0] === PL.cur); const n = k + d; if (k >= 0 && n >= 0 && n < a.length){
     const to = a[n][0]; if (PL.one || (PL.end != null && to > PL.end)){ playFrom(to, to); return; }
     PL.stepAt = performance.now(); seekGuard(a[n][1]); ytPost('seekTo', [a[n][1], true]); ytInfo.t = a[n][1]; ytInfo.at = performance.now(); PL.cur = -1; tick(); } }
 // ⏮ ⏭ pressed quickly: each press scrolled smoothly from where the last one's scroll had got to, and verses drawn above
@@ -2841,8 +2843,7 @@ function gpTick(){
   if (b.p && performance.now() - GP.lastAt > 16000) gpAway();   // nothing from a playing leader for 16 s (it sends every 5 s)
   const time = b.t + (b.p ? b.r * (performance.now() - b.at) / 1000 : 0);
   if (GP.hear) gpHearSync(time); else { ytInfo.t = time; ytInfo.at = performance.now(); ytInfo.st = b.p ? 1 : 2; }
-  const a = AUT[PL.t], i = curAt(time), m = a.findIndex(x => x[0] === i), e = endOf(i); let show = i;
-  if (e != null && time >= e && m >= 0 && m + 1 < a.length) show = a[m + 1][0];
+  const i = curAt(time), show = i;
   setCur(show); followLines(show, time, SRC.au.lineSet[IT[show].id] ? lineAt(show, time) : null);
   partBar(show, time, null);   // the leader's bar, over the part being heard
 }

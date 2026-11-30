@@ -52,11 +52,11 @@ Nothing is called a heading.
 | Form | how a recording delivers the text: plain reading or singing |
 | Start | the moment a verse or a line begins in a recording |
 | End | the moment its words stop |
-| Lit | a verse is lit while its audio plays |
+| Lit | a verse is lit while its audio plays: from its own start until the next verse's start |
 | Stage | one job in making the times of a recording (below) |
 | Origin | what set a time: a stage, or the owner |
 | Confirmed | the owner has accepted a time in Audio timing mode. A recording whose status is `confirmed` has been heard through by him |
-| Status | where a recording stands: `draft` (played only in Audio timing mode), `review` (published, every unconfirmed start on the to-hear list), `published`, `confirmed` |
+| Status | where a recording stands: `draft` (played only in Audio timing mode), `review` (published, every unconfirmed start on the to-hear list), `published`, `confirmed`, or `hidden` (kept, not offered to the reader) |
 | To-hear list | the verses whose start the stages could not settle and the owner has not confirmed |
 
 ### The stages, and the algorithms of each
@@ -73,4 +73,4 @@ An algorithm is named `<stage>-algo-<method>`; a stage may gain more methods.
 | Repair | settle what checking found | `repair-algo-clip-check` |
 | Fill | give a time to a verse no other stage found | `fill-algo-spread-by-length` |
 | Ordering | keep starts in order around confirmed times | `ordering-algo-forward-only` |
-| Lighting | decide which verse is lit, in the app | `lighting-algo-start-or-end` |
+| Lighting | decide which verse is lit, in the app | `lighting-algo-start-to-start` |

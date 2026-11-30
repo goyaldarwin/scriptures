@@ -42,8 +42,7 @@ through the refrain because it has no end.
    Mānas, on the owner's 637 starts: within 1 s 78% (Whisper alone 46%), more than 3 s off 5% (34%).
 3. **Ends: from MMS** (built: `alignment_mms.py` saves each verse's end, `alignment_merge.py` passes it on, `make_timings.py` applies
    the rule). MMS knows where each line's last syllable ends. A verse's end is
-   its last line's end + 0.3 s, kept only where the next start is more than 1.5 s later (a refrain or music), so the
-   light moves on to the next verse when this one's singing ends, not when the next one begins.
+   its last line's end + 0.3 s, kept only where the next start is more than 1.5 s later (a refrain or music), so a verse played alone stops when its words end. The light does not move at an end: a verse is lit until the next verse's start (`docs/PLAYBOOK.md` §8).
 4. **Find the errors** (built in `alignment_merge.py`, into `to-hear.json`, except listener flags, which the app adds), with no ear needed. A verse is flagged when:
    - MMS and Whisper disagree by more than 2 s;
    - MMS scores any of its lines below 0.5;

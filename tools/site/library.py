@@ -312,6 +312,7 @@ def check_work(lib, leaf, LANGS):
         _need(not out, f"{where}: verses timed outside their recording's first..last (the player would loop on them): {out[:5]}")
         _need(all(k in s['at'] for k in s.get('to_hear', [])), f"{where}: to_hear lists verses without a time")
         _need(all(k in s['at'] for k in s.get('filled', [])), f"{where}: filled lists verses without a time")
+        if s.get('status') == 'hidden': continue   # kept in the library, not offered to the reader (source.json "status": "hidden")
         src['au'].append({'id': sid, 'file': 'audio/' + sid, 'title': s['title'], 'order': s.get('order', 100), 'status': s.get('status', 'published')})
     for k in src:
         src[k].sort(key=lambda x: (x['order'], x['id']))
