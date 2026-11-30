@@ -44,3 +44,8 @@ that repeats or replaces its shelf's value without leave or without a reason; an
 A new setting or rule: its entry in `schema.json` (kind, layers, the reason in the owner's words), its value in the layer
 it belongs to, and the script or check that reads it through `settings.py`. A number or a shelf's name written inside a
 script is a setting that has no home yet.
+
+## Proof
+
+`python3 tools/settings/prove.py` breaks each rule on purpose, in memory, and expects its check to refuse it. A written
+rule leaves `docs/PLAYBOOK.md` only when it has a proof there that passes.
