@@ -202,7 +202,7 @@ def main(argv):
         x['id'] = f'{ang}.{seen[ang]}'; x['n'] = str(seen[ang]); x['s'] = str(ang); x['p'] = x['part']
         x['v'] = [l['v'] for l in x['lines']]
         alone = x['y'] == 'shabad' or (x['part'] + 1 in SALOK_PARTS | SWAYYE and x['y'] in ('salok', 'swayya'))
-        pankti = next((l['v'] for l in x['lines'] if l['type'] == 4), x['v'][0])
+        pankti = next((l['v'] for l in x['lines'] if l['type'] in (3, 4)), x['v'][0])   # its first line, the rahao's lines too: the line a shabad is known by
         names = next((l['v'] for l in x['lines'] if l['type'] == 2 and naming(l['v'])), None)
         if alone: topics.append({'id': x['id'], **pratik(pankti)}); comp_open = None
         elif comp_open != x['part'] or names or any(l['type'] == 1 for l in x['lines']):
