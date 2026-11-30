@@ -216,7 +216,7 @@ def check_work(lib, leaf, LANGS):
     for k, t in (w.get('types') or {}).items():
         _need(re.fullmatch(r'[a-z0-9_]+', k) and _bi(t.get('name')) and (_bi(t['short']) if 'short' in t else True), f"{name}: type {k!r} needs name {{hi, en}} (and a bilingual short if given)")
     for t in _named(w): _need(t['id'] in ID and _bi({'hi': t['hi'], 'en': t['en']}), f"{name}: topic {t} is invalid")
-    tp = [ids.index(t['id']) for t in _named(w) if t['id'] in ID]
+    tp = [ids.index(t['id']) for t in w.get('topics', []) if t['id'] in ID]   # the topics as the work lists them
     _need(tp == sorted(set(tp)), f"{name}: topics must be in reading order, one per verse at most")
     for p in (p for p in w['partitions'] if p['kind'] == 'plan'):
         _need(len(p['end']) == p['n'], f"{name}: plan {p['id']} has {len(p['end'])} ends for {p['n']} days")

@@ -56,6 +56,13 @@ def title(w): w['title']['hi'] = 'गणेश जी की आरती'
 def accents(w): w['title']['en'] = 'Jaya Gaṇeśa'
 def language(w): w['lang'] = 'xx'
 def topic(w): w['topics'][0]['id'] = 'no.such.verse'
+def topic_order(w): w['topics'] = [dict(w['topics'][0], id=w['items'][3]['id']), dict(w['topics'][0], id=w['items'][1]['id'])]
+def topic_accents(w): w['topics'][0]['en'] = 'Jaya Gaṇeśa'
+def twice(w): w['items'][2]['id'] = w['items'][1]['id']
+def empty(w): w['items'][1]['v'] = []
+def part(w): w['items'][1]['p'] = 5
+def verse_language(w): w['items'][1]['l'] = 'xx'
+def type_name(w): w['types']['pad'].pop('name')
 import unicodedata
 WORK_FILE_PROOFS = [
     ('॥ is one character, never two dandas', danda),
@@ -64,7 +71,14 @@ WORK_FILE_PROOFS = [
     ('an aarti is titled by its opening words', title),
     ('English titles are in plain spelling, without accents', accents),
     ('every work has a language the library knows', language),
-    ('a topic starts at a verse the work has', topic)]
+    ('a topic starts at a verse the work has', topic),
+    ('topics are in reading order, one per verse at most', topic_order),
+    ("a topic's English name is in plain spelling", topic_accents),
+    ('a verse id is used once in a work', twice),
+    ('a verse has its lines', empty),
+    ('a verse belongs to a part the work has', part),
+    ('every verse has a language the library knows', verse_language),
+    ('a verse type has its name in both languages', type_name)]
 
 def refused(f, *a):
     try: f(*a)
