@@ -190,6 +190,18 @@ async def main():
                         await ev(f"ytInfo.t = {s1} + 0.2; PL.cur = -1; tick()")
                         check(f'{tag}: outside review mode, before the end the verse itself is lit', await ev("PL.cur") == v1, [await ev("PL.cur"), v1])
                         await ev("S.timing.on = true; PL.on = false; ytOK = false")
+                # confirmation from playing: a start played for a second before the playing moves on to a later verse is confirmed; a shorter listen is not
+                if await ev("AUT[0].length > 6"):
+                    va, sa = await ev("[AUT[0][4][0], AUT[0][4][1]]"); vb, sb = await ev("[AUT[0][5][0], AUT[0][5][1]]")
+                    if sb - sa > 3 and not await ev(f"!!ownAt(IT[{va}].id) || !!ownAt(IT[{vb}].id)"):   # neither is the owner's already
+                        go = lambda *ts: "S.timing.on = true; PL.on = true; PL.t = 0; PL.end = null; PL.snip = null; ytOK = true; PL.hear = null; PL.cur = -1; " + ' '.join(f'ytInfo.t = {t}; tick();' for t in ts) + " PL.on = false; ytOK = false"
+                        await ev(go(sa + 0.4, sa + 0.9, sb + 0.4))
+                        check(f'{tag}: a start played for under a second is not confirmed', not await ev(f"!!ownAt(IT[{va}].id)"))
+                        await ev(go(sb + 0.4, sb + 1.2, sb + 1.9, sa + 0.4))
+                        check(f'{tag}: going back confirms nothing', not await ev(f"!!ownAt(IT[{vb}].id)"))
+                        await ev(go(sa + 0.4, sa + 1.2, sa + 1.9, sb + 0.4))
+                        check(f'{tag}: a start played for a second, then the next verse: confirmed', await ev(f"!!ownAt(IT[{va}].id)"), await ev('PL.hear'))
+                        check(f'{tag}: a verse confirmed from playing keeps its time, to the tenth of a second', abs(await ev(f"SRC.au.at[IT[{va}].id][1]") - sa) < 0.06, [sa, await ev(f"SRC.au.at[IT[{va}].id][1]")])
                 # guessed starts after a verse you place later than guessed move with it (in order, after its end)
                 g = await ev("""(() => { const a = AUT[0]; for (let k = 0; k + 3 < a.length; k++){ const ids = [0,1,2,3].map(d => IT[a[k + d][0]].id); if (ids.every(x => SRC.au.filledSet.has(x))) return k; } return -1; })()""")
                 if g >= 0:

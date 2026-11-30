@@ -55,7 +55,7 @@ Nothing is called a heading.
 | Lit | a verse is lit while its audio plays: from its own start until the next verse's start |
 | Stage | one job in making the times of a recording (below) |
 | Origin | what set a time: a stage, or the owner |
-| Confirmed | the owner has accepted a time in Audio timing mode. A recording whose status is `confirmed` has been heard through by him |
+| Confirmed | the owner has accepted a time in Audio timing mode: he set it, tapped ✓ Confirm, or played the verse's start for a second and moved on to a later verse. All three count alike. A recording whose status is `confirmed` has been heard through by him |
 | Status | where a recording stands: `draft` (played only in Audio timing mode), `review` (published, every unconfirmed start on the to-hear list), `published`, `confirmed`, or `hidden` (kept, not offered to the reader) |
 | To-hear list | the verses whose start the stages could not settle and the owner has not confirmed |
 
