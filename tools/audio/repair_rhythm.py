@@ -68,9 +68,9 @@ def propose(ids, at, L, Y, hidden):
         out[k] = (lo + (hi - lo) * sum(share[:k - a]) / sum(share), lo, hi, need[k - a], at[ids[k + 1]] if b == k + 1 else None, need[k - a] * L[k])
     return out
 
-def recording(vid, IT, order, aligned, own, unsure, A, sure=(), decoy=None):
+def recording(vid, IT, order, aligned, own, unsure, A, hide=(), decoy=None):
     """The windows of one recording: its unsure verses, and the owner's confirmed ones as the proof; and, for the
-    self-proof, the sure verses named in `sure` (each hidden in its turn, its aligned start the time to find again) with,
+    self-proof, the sure verses named in `hide` (each hidden in its turn, its aligned start the time to find again) with,
     for each, a decoy: the opening `decoy(i)` gives (another verse's), asked for in the same window."""
     from alignment_windows import rom
     at = {i: start(v) for i, v in aligned.items() if i in IT}
@@ -108,7 +108,7 @@ def recording(vid, IT, order, aligned, own, unsure, A, sure=(), decoy=None):
         if i not in pos or i not in aligned: continue
         k = pos[i]; p = propose(ids, at, L, Y, hid | {k}).get(k)
         if p: window(k, p, True)
-    for i in sure:                                            # the self-proof: each sure start hidden in its turn, to be found again
+    for i in hide:                                            # the self-proof: each sure start hidden in its turn, to be found again
         if i not in pos or i in own or i in unsure or i not in aligned: continue
         k = pos[i]; p = propose(ids, at, L, Y, hid | {k}).get(k)
         if p: window(k, p, False, self=round(start(aligned[i]), 2))
