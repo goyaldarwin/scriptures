@@ -88,6 +88,26 @@ def named_numbers():
                 if v in named and '# not ' + named[v] not in tok.line: typed.append(f'{os.path.relpath(f, REPO)}:{tok.start[0]} {tok.string} ({named[v]})')
     check('a named number of audio timing is typed in no script', not typed, str(typed[:6]))
 
+def writers_names():
+    """A writer of the Granth has one spelling (docs/PLAYBOOK.md §6): our own meanings of the Gurbani works do not
+    write a Writer's name with its nukta dropped, or with "Das" joined where the name parts it or parted where the
+    name joins it. (A verse's own word ਰਾਮਦਾਸ, the Lord's servant, is not the writer's name: English "Ramdas".)"""
+    P = json.load(open(os.path.join(REPO, 'library', 'sikhism', 'gurbani', 'guru-granth-sahib', 'work.json'), encoding='utf-8'))['partitions']
+    names = [(l, re.sub(r'^(Guru|गुरु|ਗੁਰੂ) | (Ji|जी|ਜੀ)$', '', x[l])) for p in P if p['id'] == 'writer' for g in p['groups'] for x in g['list'] if x['id'].startswith('guru-') for l in ('hi', 'pa', 'en')]
+    wrong = {}
+    for l, n in names:
+        for das in ('Das', 'दास', 'ਦਾਸ'):
+            if n.endswith(' ' + das): wrong.setdefault(l, set()).add(n[:-len(das) - 1] + das.lower() if l == 'en' else n[:-len(das) - 1] + das)
+            elif n.endswith(das) and l != 'en': wrong.setdefault(l, set()).add(n[:-len(das)] + ' ' + das)
+        bare = n.replace('\u093c', '').replace('\u0a3c', '')
+        if bare != n: wrong.setdefault(l, set()).add(bare)
+    said = []
+    for f in glob.glob(os.path.join(REPO, 'tools', 'works', '*', 'meanings', '*', 'scriptures.json')):
+        l = f.split(os.sep)[-2]; text = open(f, encoding='utf-8').read()
+        if '"path": "sikhism/' not in open(os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(f))), 'work.json'), encoding='utf-8').read(): continue
+        said += [f'{os.path.relpath(f, REPO)}: {w}' for w in sorted(wrong.get(l, ())) if (('Guru ' + w) if l == 'en' else w) in text]
+    check('our Gurbani meanings spell each writer of the Granth as its Writer list does', bool(wrong) and not said, str(said[:6]))
+
 def one_word():
     """docs/GLOSSARY.md: nothing is called a heading. The shared code, the docs and the settings say topic, verse title,
     title line or title; a work's own source scripts may still name a field of the book they read."""
@@ -100,5 +120,5 @@ def one_word():
     check('nothing in the shared code, the docs or a work\'s settings is called a heading', not said, str(said[:8]))
 
 if __name__ == '__main__':
-    alignment_job(); alignment_job_layout(); sparse_scripts(); meaning_files(); named_numbers(); one_word()
+    alignment_job(); alignment_job_layout(); sparse_scripts(); meaning_files(); named_numbers(); one_word(); writers_names()
     print(f'{"all tool tests passed" if not BAD else str(len(BAD)) + " tool tests FAILED"}'); sys.exit(1 if BAD else 0)
