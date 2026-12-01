@@ -8,7 +8,7 @@
   "en": "Pramod Medhi (Sai Aashirwad, does not play here)"
  },
  "window": 6,
- "align": "anchors",
+ "placement": "anchors",
  "order": 2,
  "status": "draft",
  "status_reason": {

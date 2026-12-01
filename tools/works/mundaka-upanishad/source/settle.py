@@ -77,7 +77,7 @@ ADDED = [
      'v': ['तदेतत्सत्यमृषिरङ्गिराः', 'पुरोवाच नैतदचीर्णव्रतोऽधीते ।', 'नमः परमऋषिभ्यो नमः परमऋषिभ्यः ॥११॥']},
     {'id': '3.2.iti', 'p': 2, 's': 'k3.2', 'y': 'iti', 'n': '', 'v': ['॥ इति मुण्डकोपनिषदि तृतीयमुण्डके द्वितीयः खण्डः ॥']},
 ]
-TITLE = 'मुण्डकोपनिषत्'          # the page's heading above the śānti, not part of it
+TITLE = 'मुण्डकोपनिषत्'          # the page's title above the śānti, not part of it
 ITI = re.compile(r'^॥ इति मुण्डकोपनिषदि \S+मुण्डके \S+ खण्डः ॥$')
 
 def house(l):

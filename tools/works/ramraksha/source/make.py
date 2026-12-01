@@ -17,7 +17,7 @@ rows = [l.rstrip('\n').split('\t') for l in open(os.path.join(HERE, 'video_text.
 DIG = '०१२३४५६७८९'
 def deva(s): return re.sub(r'\s+', ' ', s).strip()   # the transliteration is made from it (tools/text/standard.py)
 
-# frame 001 the invocation · 002–008 viniyoga · 009 the heading "ध्यानम्" (a topic, not a verse)
+# frame 001 the invocation · 002–008 viniyoga · 009 the title "ध्यानम्" (a topic, not a verse)
 # 010–013 the dhyāna verse · 014–108 ślokas 1–38 (a śloka ends with its number) · 109–110 colophon
 items, en = [], {}
 def add(id, y, n, rs):

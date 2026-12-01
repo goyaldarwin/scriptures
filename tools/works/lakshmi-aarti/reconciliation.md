@@ -1,7 +1,7 @@
 # Reconciliation: ॐ जय लक्ष्मी माता
 
 ## Witnesses
-- **The book:** ५१ चालीसा संग्रह आरतियों सहित (Randhir Prakashan, Haridwar, 2000), pp. 190–191, under the heading "आरती श्री लक्ष्मी (महालक्ष्मी) जी की"; scriptures-data `hinduism/chalisa/books/aarti-chalisa-sangrah/` (page images i-189 for the heading and the refrain, i-190 for the seven stanzas), read on the page images. Eight couplets, each a line ending । and an indented line ending ॥ and the cue "जय…". Its own wording of the āratī (below). The Mahālakṣmī Chālīsā's last lines and closing dohā above the heading on p. 190 are not part of the āratī.
+- **The book:** ५१ चालीसा संग्रह आरतियों सहित (Randhir Prakashan, Haridwar, 2000), pp. 190–191, under the title "आरती श्री लक्ष्मी (महालक्ष्मी) जी की"; scriptures-data `hinduism/chalisa/books/aarti-chalisa-sangrah/` (page images i-189 for the title and the refrain, i-190 for the seven stanzas), read on the page images. Eight couplets, each a line ending । and an indented line ending ॥ and the cue "जय…". Its own wording of the āratī (below). The Mahālakṣmī Chālīsā's last lines and closing dohā above the title on p. 190 are not part of the āratī.
 - **Drik Panchang** (`hinduism/aarti/lakshmi/lakshmi-aarti/printouts/drikpanchang/lakshmi-mata-aarti.html`): the widely sung "ॐ जय लक्ष्मी माता": the same refrain and seven stanzas in the same order and on the same rhyme as the book, with other wording in most lines.
 - **Aarti Mala** (page image i-347, an indif.com printout, read on the image): Drik Panchang's version, with the sung repeats (ओ मैया …) printed and some words of its own (तुम को निस दिन सेवत, हर विष्णु विधाता, जिस घर तुम रहती तहँ, भव निधि की दाता, जो कोई जन गाता).
 
@@ -32,5 +32,5 @@ Kept as the book has them, where a witness of the sung version spells the same w
 Our own, one per verse (`meanings/hi/scriptures.json`, `meanings/en/scriptures.json`).
 
 ## Readings settled
-- **aarti.pad5** (the book's खान पान को वैभव तुम बिन गुण दाता, with no verb): no longer in the text, which now follows the recording (Drik Panchang and Aarti Mala: खान पान का वैभव सब तुम से आता, above); our meaning already gives those words.
-- **aarti.pad6** (the book's शुभ गुण सुन्दर मुक्ति … रत्न चतुर्दश ताको): no longer in the text, which now follows the recording (शुभ गुण मन्दिर सुन्दर क्षीरोदधि जाता … रत्न चतुर्दश तुम बिन, above); our meaning gives those words, with nothing supplied.
+- **aarti.pad5** (the book's खान पान को वैभव तुम बिन गुण दाता, with no verb): not in the text, which has the recording's words (Drik Panchang and Aarti Mala: खान पान का वैभव सब तुम से आता, above); our meaning already gives those words.
+- **aarti.pad6** (the book's शुभ गुण सुन्दर मुक्ति … रत्न चतुर्दश ताको): not in the text, which has the recording's words (शुभ गुण मन्दिर सुन्दर क्षीरोदधि जाता … रत्न चतुर्दश तुम बिन, above); our meaning gives those words, with nothing supplied.

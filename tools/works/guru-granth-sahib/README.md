@@ -60,7 +60,7 @@ Rebuild: `python3 tools/works/guru-granth-sahib/source/make.py && python3 tools/
   te Vadhik, Salok Mahala 9, Mundavani Mahala 5, Raagmala) › section (the Ang a verse begins on, "Ang 14") › verse.
   The taken Japji and Sukhmani keep their own sections, named in `work.json` → `sections`.
 - **A verse** is one shabad, or one pauri or salok of a composition, its lines (pangtis) as the Granth prints them, each
-  ending with ॥ (or its number mark). Headings (ਸਿਰੀਰਾਗੁ ਮਹਲਾ ੧ ॥, ੴ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ॥) are lines of the verse they head.
+  ending with ॥ (or its number mark). Titles (ਸਿਰੀਰਾਗੁ ਮਹਲਾ ੧ ॥, ੴ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ॥) are lines of the verse they head.
   Types: shabad, salok, pauri, rahao (the rahao of a bani cut into pauris: Patti, Oankar, Thiti, Sidh Gosht), pad (a stanza
   of the Bara Mahas, the Ruti, the Gatha, the Phunhe, the Chaubole), swayya; and those of the Japji (mool, title).
 - **Ids:** `<Ang>.<k>`: the Ang the verse begins on and its place among this text's own verses beginning there (`14.1`,
@@ -74,7 +74,7 @@ Rebuild: `python3 tools/works/guru-granth-sahib/source/make.py && python3 tools/
   ਮਹਲਾ ੫, as their Hindi and English names); a verse title's and a topic's is the Granth's line itself (`make.py`); the verse types and the Ang
   are ਸ਼ਬਦ, ਸਲੋਕ, ਪਉੜੀ, ਰਹਾਉ, ਪਦ, ਸਵਈਆ, ਅੰਗ.
 - **Its other partitions** (`partitions.json`, made by `make.py`, joined to the manifest by `include`): beside its parts the Granth is
-  classified by **writer** (the Gurus, the Bhagats, the Bhatts, Satta and Balwand and Baba Sundar; each writer's verses
+  classified by **writer** (the Gurus, the Bhagats, the Bhatts, Rai Balvand and Satta, and Baba Sundar Ji; each writer's verses
   in the Granth's order, read on their own) and by **Ang** (for each of the 1,430 Angs, the verse its first line is in and which line of it: an Ang opens at that line, and the reader's footer names the Ang of the line at the top of the screen).
   How a writer is settled: `reconciliation.md` §6.
 - **The named banis** (`banis.json`, the owner's list): the compositions the Granth names in a title line (ਅਨੰਦੁ, ਪਟੀ, ਵਾਰ,

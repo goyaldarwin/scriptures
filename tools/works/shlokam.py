@@ -114,9 +114,9 @@ def compare(blocks, allowed):
             if key(v) != key(tr2deva(t)): differ.add((b['verse'], i))
     assert differ == set(allowed), sorted(differ ^ set(allowed))
 
-def settled(raw, heading, witness, fix):
+def settled(raw, page_titles, witness, fix):
     """The page's blocks (raw: source/<name>_raw.json) → {page verse: [lines]}: the Devanagari checked against the
-    transliteration (`witness`: the lines allowed to differ), the page's own headings dropped (`heading`: {verse:
+    transliteration (`witness`: the lines allowed to differ), the page's own titles dropped (`page_titles`: {verse:
     first line}, an editor's title, not recited; our topics replace them), the corrections made (`fix`: [(verse,
     wrong, right)], each found exactly once in that verse), and the daṇḍas written as the library writes them."""
     import json
@@ -125,9 +125,9 @@ def settled(raw, heading, witness, fix):
     L = {}
     for b in B:
         v = list(b['v'])
-        if b['verse'] in heading: assert v[0] == heading[b['verse']], (b['verse'], v[0]); v = v[1:]
+        if b['verse'] in page_titles: assert v[0] == page_titles[b['verse']], (b['verse'], v[0]); v = v[1:]
         L[b['verse']] = '\n'.join(v)
-    assert set(heading) <= set(L)
+    assert set(page_titles) <= set(L)
     for verse, a, b in fix:
         assert L[verse].count(a) == 1, (verse, a, L[verse])
         L[verse] = L[verse].replace(a, b)

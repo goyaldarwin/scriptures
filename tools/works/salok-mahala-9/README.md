@@ -1,6 +1,6 @@
 # Salok Mahala 9 (Guru Tegh Bahadur Ji)
 
-Shelf: सिख धर्म › गुरबाणी › गुरु तेग बहादुर जी › सलोक महला ९ (`library/sikhism/gurbani/guru-tegh-bahadur/salok-mahala-9/`, work id `salok-mahala-9`, language `pa`, Gurmukhi script). Sri Guru Granth Sahib,
+Shelf: सिख धर्म › गुरबाणी › गुरु तेग़ बहादुर जी › सलोक महला ९ (`library/sikhism/gurbani/guru-tegh-bahadur/salok-mahala-9/`, work id `salok-mahala-9`, language `pa`, Gurmukhi script). Sri Guru Granth Sahib,
 Salok Mahala 9, Ang 1426–1429: 57 saloks, taken from the Granth's work unchanged (`text.txt` → `[take guru-granth-sahib 1426.8 .. 1429.10]`), so
 its text, meanings, commentary and recordings' timings are the Granth's, and a correction there reaches this work at
 the next export (`docs/PLAYBOOK.md` §3, "A verse that belongs to a bigger work is taken from it by id").
@@ -24,7 +24,7 @@ The folder's format: `tools/works/README.md`.
   Granth names them) › verses: 57 saloks, as the Granth divides them (`tools/works/guru-granth-sahib/reconciliation.md` §4).
 - **Numbering:** the Granth's: a verse keeps its id and its citation, the Ang it begins on and its place among the verses
   beginning there ("Salok 1426.8"). The part's line counts its verses by type, in the bani's own words (57 saloks).
-- **Topics:** the Granth's headings for these verses. **Reading plans:** none.
+- **Topics:** the Granth's titles for these verses. **Reading plans:** none.
 
 ## Introduction sources
 The verses themselves, and: <https://eos.learnpunjabi.org/SALOK%20MAHALLA%209%20.html>, <https://sikhri.org/tags/salok-mahala-9>, <https://www.sikhiwiki.org/index.php/Salok_Mahala_9>.

@@ -4,7 +4,7 @@
     @part <key>                    the part the following verses belong to (a key of the book partition's list in work.json)
     @section <id>                  the section (page) the following verses belong to
     @lang <code>                   the language of the following verses (from the start: the work's language)
-    @topic <hindi> | <english> [| <punjabi>]   a topic heading that starts at the next verse (Punjabi: Gurbani's, in Gurmukhi)
+    @topic <hindi> | <english> [| <punjabi>]   a topic title that starts at the next verse (Punjabi: Gurbani's, in Gurmukhi)
     @title <hindi> | <english> [| <punjabi>]   the verse title of the next verse alone (a shabad's first line)
     [<id> <type> <number>]         a verse (the number is left out when the verse has none) …
     <line>                         … and its lines, one per line

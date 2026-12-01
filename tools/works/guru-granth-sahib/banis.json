@@ -40,7 +40,7 @@
 {"id":"kanre-ki-vaar","hi":"कानड़े की वार","en":"Kanre Ki Vaar","pa":"ਕਾਨੜੇ ਕੀ ਵਾਰ","by":{"hi":"महला ४","en":"Mahala 4","pa":"ਮਹਲਾ ੪"},"runs":[["1312.2","1318.8"]]}],"author":true},
 {"id":"mahala-5","hi":"गुरु अर्जन देव जी (महला ५)","en":"Guru Arjan Dev Ji (Mahala 5)","pa":"ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ (ਮਹਲਾ ੫)","list":[
 {"id":"shabad-hazare","hi":"शबद हज़ारे","en":"Shabad Hazare","pa":"ਸ਼ਬਦ ਹਜ਼ਾਰੇ","by":{"hi":"महला ५","en":"Mahala 5","pa":"ਮਹਲਾ ੫"},"runs":[["96.2","96.2"]]},
-{"id":"barah-maha-majh","hi":"बारह माहा माझ","en":"Barah Maha Majh","pa":"ਬਾਰਹ ਮਾਹਾ ਮਾਝ","by":{"hi":"महला ५","en":"Mahala 5","pa":"ਮਹਲਾ ੫"},"runs":[["133.1","136.2"]]},
+{"id":"barah-maha-majh","hi":"बारह माहा मांझ","en":"Barah Maha Majh","pa":"ਬਾਰਹ ਮਾਹਾ ਮਾਂਝ","by":{"hi":"महला ५","en":"Mahala 5","pa":"ਮਹਲਾ ੫"},"runs":[["133.1","136.2"]]},
 {"id":"din-rain","hi":"दिन रैणि","en":"Din Rain","pa":"ਦਿਨ ਰੈਣਿ","by":{"hi":"महला ५","en":"Mahala 5","pa":"ਮਹਲਾ ੫"},"runs":[["136.3","136.3"]]},
 {"id":"bavan-akhri","hi":"बावन अखरी","en":"Bavan Akhri","pa":"ਬਾਵਨ ਅਖਰੀ","by":{"hi":"महला ५","en":"Mahala 5","pa":"ਮਹਲਾ ੫"},"runs":[["250.1","262.1"]]},
 {"id":"sukhmani-sahib","hi":"सुखमनी साहिब","en":"Sukhmani Sahib","pa":"ਸੁਖਮਨੀ ਸਾਹਿਬ","by":{"hi":"महला ५","en":"Mahala 5","pa":"ਮਹਲਾ ੫"},"runs":[["a01.title","a24.p8"]],"topic":false},
@@ -60,7 +60,7 @@
 {"id":"gatha","hi":"गाथा","en":"Gatha","pa":"ਗਾਥਾ","by":{"hi":"महला ५","en":"Mahala 5","pa":"ਮਹਲਾ ੫"},"runs":[["1360.4","1361.10"]],"topic":false},
 {"id":"phunhe","hi":"फुनहे","en":"Phunhe","pa":"ਫੁਨਹੇ","by":{"hi":"महला ५","en":"Mahala 5","pa":"ਮਹਲਾ ੫"},"runs":[["1361.11","1363.8"]],"topic":false},
 {"id":"chaubole","hi":"चउबोले","en":"Chaubole","pa":"ਚਉਬੋਲੇ","by":{"hi":"महला ५","en":"Mahala 5","pa":"ਮਹਲਾ ੫"},"runs":[["1363.9","1364.9"]],"topic":false},
-{"id":"swayye-sri-mukhbak","hi":"सवईए स्री मुखबाक","en":"Swayye Sri Mukhbak","pa":"ਸਵਈਏ ਸ੍ਰੀ ਮੁਖਬਾਕ","by":{"hi":"महला ५","en":"Mahala 5","pa":"ਮਹਲਾ ੫"},"runs":[["1385.1","1389.2"]],"topic":false},
+{"id":"swayye-sri-mukhbak","hi":"सवये स्री मुखबाक्य","en":"Swayye Sri Mukhbak","pa":"ਸਵਯੇ ਸ੍ਰੀ ਮੁਖਬਾਕੵ","by":{"hi":"महला ५","en":"Mahala 5","pa":"ਮਹਲਾ ੫"},"runs":[["1385.1","1389.2"]],"topic":false},
 {"id":"mundavani","hi":"मुंदावणी","en":"Mundavani","pa":"ਮੁੰਦਾਵਣੀ","by":{"hi":"महला ५","en":"Mahala 5","pa":"ਮਹਲਾ ੫"},"runs":[["1429.11","1429.12"]],"topic":false}],"author":true},
 {"id":"mahala-9","hi":"गुरु तेग़ बहादुर जी (महला ९)","en":"Guru Tegh Bahadur Ji (Mahala 9)","pa":"ਗੁਰੂ ਤੇਗ਼ ਬਹਾਦਰ ਜੀ (ਮਹਲਾ ੯)","list":[
 {"id":"salok-mahala-9","hi":"सलोक","en":"Salok","pa":"ਸਲੋਕ","by":{"hi":"महला ९","en":"Mahala 9","pa":"ਮਹਲਾ ੯"},"runs":[["1426.8","1429.10"]],"topic":false}],"author":true},
@@ -69,7 +69,7 @@
 {"id":"thiti-kabir","hi":"थिती","en":"Thiti","pa":"ਥਿਤੀ","by":{"hi":"भगत कबीर जी","en":"Bhagat Kabir Ji","pa":"ਭਗਤ ਕਬੀਰ ਜੀ"},"runs":[["343.2","344.6"]]},
 {"id":"var-sat-kabir","hi":"वार सत","en":"Var Sat","pa":"ਵਾਰ ਸਤ","by":{"hi":"भगत कबीर जी","en":"Bhagat Kabir Ji","pa":"ਭਗਤ ਕਬੀਰ ਜੀ"},"runs":[["344.7","344.7"]]},
 {"id":"sadd","hi":"सदु","en":"Sadd","pa":"ਸਦੁ","by":{"hi":"बाबा सुंदर जी","en":"Baba Sundar Ji","pa":"ਬਾਬਾ ਸੁੰਦਰ ਜੀ"},"runs":[["923.1","923.1"]]},
-{"id":"ramkali-ki-vaar-balvand-satta","hi":"रामकली की वार","en":"Ramkali Ki Vaar","pa":"ਰਾਮਕਲੀ ਕੀ ਵਾਰ","by":{"hi":"राइ बलवंड ते सत्ता","en":"Rai Balvand and Satta","pa":"ਰਾਇ ਬਲਵੰਡ ਤੇ ਸੱਤਾ"},"runs":[["966.7","968.3"]]},
+{"id":"ramkali-ki-vaar-balvand-satta","hi":"रामकली की वार","en":"Ramkali Ki Vaar","pa":"ਰਾਮਕਲੀ ਕੀ ਵਾਰ","by":{"hi":"राइ बलवंड और सता","en":"Rai Balvand and Satta","pa":"ਰਾਇ ਬਲਵੰਡ ਤੇ ਸਤਾ"},"runs":[["966.7","968.3"]]},
 {"id":"salok-kabir","hi":"सलोक","en":"Salok","pa":"ਸਲੋਕ","by":{"hi":"भगत कबीर जी","en":"Bhagat Kabir Ji","pa":"ਭਗਤ ਕਬੀਰ ਜੀ"},"runs":[["1364.10","1377.12"]],"topic":false},
 {"id":"salok-farid","hi":"सलोक","en":"Salok","pa":"ਸਲੋਕ","by":{"hi":"शेख़ फ़रीद जी","en":"Sheikh Farid Ji","pa":"ਸ਼ੇਖ ਫਰੀਦ ਜੀ"},"runs":[["1377.13","1384.19"]],"topic":false},
 {"id":"bhattan-de-savaiye","hi":"भट्टां दे सवईए","en":"Bhattan De Savaiye","pa":"ਭੱਟਾਂ ਦੇ ਸਵਈਏ","runs":[["1389.3","1409.6"]],"topic":false}]},

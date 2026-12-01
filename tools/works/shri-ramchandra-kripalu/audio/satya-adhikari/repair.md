@@ -2,7 +2,7 @@
 
 The recording sings the stuti श्रीरामचन्द्र कृपालु (chhandas 1–5) and the Mānas's Bāla 236 chhand and sorathā, then the
 jaikāras "बोलो सियावर रामचन्द्र भगवान की जय · दशरथ नन्दन श्री राम की जय" (from 171 s). It does not sing the other two
-āratīs. So `recordings.json` sets `from` kripalu.cha1 and `to` bal.236.so236, with `"align": "anchors"` in `source.json`
+āratīs. So `recordings.json` sets `from` kripalu.cha1 and `to` bal.236.so236, with `"placement": "anchors"` in `source.json`
 (the only alignment that takes a last verse): without it, the jaikāra is matched to the Rāmalalā refrain.
 
 Starts taken from the transcript (`transcripts/J5cllhBiAV0.jsonl`), segment start → verse:

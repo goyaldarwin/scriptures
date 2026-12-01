@@ -8,7 +8,7 @@ adds these (others) to Shabad Guru's in its recordings.json. The channels, each 
     Sukhmani, a salok of a vaar), so "from" and "to" are that item. A video that sings more is found by alignment_merge.py
     ("beyond"), one that sings another item by its "title" flag.
   - Sehaj Path Kirtan: seven long tracks, each a whole bani or run of banis of Ang 1353-1429 sung through (SPK below: the
-    first and last item of each, at the headings of the banis the video title names). The Raag Mala (1429.13) is in none.
+    first and last item of each, at the titles of the banis the video title names). The Raag Mala (1429.13) is in none.
 "dur" is the original's length from its .meta.json.
 """
 import csv, json, os, sys
@@ -16,7 +16,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); REPO = os.path.abspath(os.pat
 W = json.load(open(os.path.join(REPO, 'library/sikhism/gurbani/guru-granth-sahib/work.json'), encoding='utf-8'))
 IT = W['items']; IX = {x['id']: n for n, x in enumerate(IT)}
 D = 'sikhism/gurbani/guru-granth-sahib'
-# Sehaj Path Kirtan's tracks: video id → (first item, last item); each track starts at the heading of the bani its title names
+# Sehaj Path Kirtan's tracks: video id → (first item, last item); each track starts at the title of the bani its title names
 SPK = {
     'n7URwrfz4Rk': ('1353.1', '1364.9'),    # Track 34: Salok Sahaskriti M1 and M5, Gatha, Phunhe, Chaubole (Ang 1353-1364)
     'a5b1rLmEhCA': ('1364.10', '1377.12'),  # Track 35: Salok Bhagat Kabir (1364-1377)

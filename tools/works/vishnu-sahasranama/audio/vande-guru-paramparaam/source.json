@@ -8,7 +8,7 @@
   "en": "Vande Guru Paramparaam"
  },
  "order": 2,
- "align": "anchors",
+ "placement": "anchors",
  "fill": 0,
  "status": "published"
 }

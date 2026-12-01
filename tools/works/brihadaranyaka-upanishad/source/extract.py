@@ -10,7 +10,7 @@ ToUnicode map. A plain text extraction reads both the span's letters and its gly
 signs and syllables (मधुु, सूर्यश्चश्चक्षुु). This reads the content stream itself: inside an /ActualText span the span's
 letters, once; outside it, each glyph's ToUnicode letters. Lines are the text matrix's rows (Tm); spaces are the
 space glyph. Every page line is kept with its font (the page's running heads and footers are dropped), and the
-lines are grouped into the śānti, the headings and the mantras ("मन्त्र N [I.ii.N]").
+lines are grouped into the śānti, the titles and the mantras ("मन्त्र N [I.ii.N]").
 """
 import json, os, re, sys, unicodedata
 import pymupdf
@@ -94,8 +94,8 @@ def rows(doc):
 
 
 def blocks(R):
-    """Rows → [{kind: head | shanti | mantra, ref?, printed?, rows}] in reading order. A mantra runs from its heading
-    ("मन्त्र N [I.ii.N]") to the next heading or structural line (अथ … ब्राह्मणम्, इति … ब्राह्मणम्, the adhyāya lines)."""
+    """Rows → [{kind: head | shanti | mantra, ref?, printed?, rows}] in reading order. A mantra runs from its title
+    ("मन्त्र N [I.ii.N]") to the next title or structural line (अथ … ब्राह्मणम्, इति … ब्राह्मणम्, the adhyāya lines)."""
     out, cur = [], None
     START = R.index(next(r for r in R if r['t'].startswith('ॐ पूर्णमदः')))
     out.append({'kind': 'contents', 'rows': [r['t'] for r in R[:START]]})
@@ -106,7 +106,7 @@ def blocks(R):
         ref = REF.search(t)
         if m or (ref and 'ब्राह्मणम्' in t):
             a, b, n = ROMAN[ref.group(1)], ROMAN[ref.group(2).upper()], int(ref.group(3))
-            if not m:      # "अथ द्वादशं ब्राह्मणम् । [V.xii.1]": a heading that carries its only mantra's reference
+            if not m:      # "अथ द्वादशं ब्राह्मणम् । [V.xii.1]": a title that carries its only mantra's reference
                 out.append({'kind': 'head', 'rows': [REF.sub('', t).strip()]})
             cur = {'kind': 'mantra', 'ref': '%d.%d.%d' % (a, b, n), 'printed': m.group(1) if m else '', 'pg': r['pg'], 'y': r['y'],
                    'rows': []}

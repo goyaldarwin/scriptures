@@ -17,7 +17,7 @@ The rule: keep the base; correct it only where it is clearly wrong. The library'
 | stanzas 4, 5, 6 | नही (घबराता, आता, पाता) | नहीं | A dropped anusvāra; Drik Panchang has नहीं. |
 | after every stanza | जय· | not written | The refrain cue; the refrain is shown once. |
 | stanza numbers | none | ॥१॥ … ॥७॥ | The standard. |
-| stanza 3, line 1 | तू ही है पाताल बसन्ती तू ही है सुख दाता | तू ही पाताल बसन्ती तू ही है शुभदाता | The recording (Ambey Bhakti) sings Drik Panchang’s words (तुही पाताल बसन्ती … शुभ दाता); an āratī follows its recording (PLAYBOOK §3). The base’s spelling बसन्ती is kept. |
+| stanza 3, line 1 | तू ही है पाताल बसन्ती तू ही है सुख दाता | तू ही पाताल बसन्ती तू ही है शुभदाता | The recording (Ambey Bhakti) sings Drik Panchang’s words (तुही पाताल बसन्ती … शुभ दाता); the word stands on the recording and that written witness (PLAYBOOK §3, the witness rule). The base’s spelling बसन्ती is kept. |
 | stanza 4, line 1 | थारो वास वही में | थारो वासा वाहि में | Sung वासा, as Drik Panchang prints it with वाहि; the base’s घबराता (Drik धड़काता) is kept in line 2, where the recording is not clear. |
 | stanza 5, line 1 | पुत्र न कोई पाता | न कोई पुत्र पाता | Sung in Drik Panchang’s order (ना कोई पुत्र पाता). |
 
@@ -33,5 +33,5 @@ Our own, one per verse (`meanings/hi/scriptures.json`, `meanings/en/scriptures.j
 ## The recording
 Ambey Bhakti (YouTube `ecr8xZKBBOo`, `audio/ambey-bhakti/`) sings this text.
 - Sung with a few words that no written witness has, so the text keeps its own there: `aarti.pad7`.
-- The text follows the words it sings from another written witness (docs/PLAYBOOK.md §3): `aarti.pad3`, `aarti.pad4`, `aarti.pad5`, Drik Panchang’s (the table above).
+- The text has the words the recording sings where another written witness prints them; they stand on the recording and that witness (docs/PLAYBOOK.md §3, the witness rule): `aarti.pad3`, `aarti.pad4`, `aarti.pad5`, Drik Panchang’s (the table above).
 - Every verse it sings is timed: MMS scored them too low, so the starts were read by hand on 5-s windows (`audio/ambey-bhakti/repair.md`).

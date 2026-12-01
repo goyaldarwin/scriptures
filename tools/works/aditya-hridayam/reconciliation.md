@@ -49,7 +49,7 @@ alternatives विश्वरेता and हरये, which the recording a
 (5, which the writing standard gives as प्रशमनम् आयुर्…, docs/PLAYBOOK.md §3); सहस्रांशो आदित्याय (17, a vocative before a
 vowel, unjoined in both witnesses); तदाऽगस्त्यो (27).
 
-Left out: the printout's headings and markers, which are not recited as verses (स्तोत्रपाठ, अथ … न्यासः, इति … न्यासः,
+Left out: the printout's titles and markers, which are not recited as verses (स्तोत्रपाठ, अथ … न्यासः, इति … न्यासः,
 ॥ अथ आदित्यहृदयम्॥, ॥ फलश्रुतिः ॥): they are the work's topics instead. The printout's text layer also runs some words
 together (सुप्तेषुजागर्ति, कृच्छ्रेषुकान्तारेषुभयेषुच, युद्धेषुविजयिष्यसि, लोकेषुसर्व); its printed page has the spaces.
 

@@ -9,8 +9,8 @@
   Vedic Heritage Portal: the page's HTML, <work path>/printouts/vedicheritage/mundakopanishad.html, the lines of
       <div id="videotext">. → witness/vedicheritage.txt
 
-The last two print the śānti, a heading before each khaṇḍa (॥ प्रथममुण्डके प्रथमः खण्डः ॥), the khaṇḍas' closing
-words, and after 3.2 the Upaniṣad's colophon and the śānti again: the headings, the invocations (श्रीः, ॐ ब्रह्मणे नमः)
+The last two print the śānti, a title before each khaṇḍa (॥ प्रथममुण्डके प्रथमः खण्डः ॥), the khaṇḍas' closing
+words, and after 3.2 the Upaniṣad's colophon and the śānti again: the titles, the invocations (श्रीः, ॐ ब्रह्मणे नमः)
 and everything after the last khaṇḍa's closing words are left out (reconciliation.md). Every witness numbers the
 mantras muṇḍaka.khaṇḍa.mantra, as the text does.
 Usage: python3 witnesses.py <the folder printouts/ of the work in a scriptures-data clone>

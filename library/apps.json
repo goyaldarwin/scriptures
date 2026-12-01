@@ -1,6 +1,7 @@
 {
  "_note": "Store apps and the shelves each shows (?app=<id>): one app per tradition; the Hindu app also carries Sri Guru Granth Sahib and every bani of the Gurbani shelf (docs/PLAYBOOK.md §9). \"store\": the app's public store page, shared by ☰ › Share the app.",
  "hinduism": {
+  "every_work_of": ["sikhism/gurbani"],
   "shelves": [
    "hinduism",
    "sikhism/gurbani/guru-granth-sahib",

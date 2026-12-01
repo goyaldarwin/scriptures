@@ -1,7 +1,7 @@
 # Reconciliation: जय धन्वन्तरि देवा
 
 ## Witnesses
-- **Drik Panchang (base):** "Lord Dhanvantari Aarti", under the heading "आरती श्री धन्वन्तरि जी की" (`hinduism/aarti/dhanvantari/dhanvantari-aarti/printouts/drikpanchang/lord-dhanvantari-aarti.html`): the refrain and six stanzas, each in four printed lines, with the cue "जय धन्वन्तरि देवा...॥" after the refrain and after every stanza.
+- **Drik Panchang (base):** "Lord Dhanvantari Aarti", under the title "आरती श्री धन्वन्तरि जी की" (`hinduism/aarti/dhanvantari/dhanvantari-aarti/printouts/drikpanchang/lord-dhanvantari-aarti.html`): the refrain and six stanzas, each in four printed lines, with the cue "जय धन्वन्तरि देवा...॥" after the refrain and after every stanza.
 - **The book:** the booklets in scriptures-data `hinduism/chalisa/books/aarti-chalisa-sangrah/` do not print this āratī, so Drik Panchang is the only written witness.
 - **For a doubtful reading only (web search):** the half-line शोभा भारी (stanza 3) is shorter than its fellows; Patrika (patrika.com/festivals/dhanteras-dhanvantari-ji-ki-aarti-5267379/) and Hindu Blog (hindu-blog.com/2019/10/dhanvantari-stuti-prayer-for-dhanteras.html) print it the same, with no word before शोभा, so it stays.
 

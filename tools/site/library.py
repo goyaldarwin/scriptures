@@ -21,6 +21,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))));
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'settings')); import settings   # a shelf's rules: tools/settings/shelves/
 
 class LibraryError(Exception): pass
+def _recording(m, where): settings.recording(m, where)   # refuses with SystemExit, as settings.work does
 
 def _named(w):
     """A work's blue titles: its topics and its verses' own titles, as {id, hi, en, pa?} in reading order."""
@@ -120,7 +121,7 @@ def check_work(lib, leaf, LANGS):
     _need(w.get('id') == leaf['work'], f"{name}: work.json id {w.get('id')!r} ≠ shelf work {leaf['work']!r}")
     items = w['items']; ids = [x['id'] for x in items]; ID = set(ids)
     # an āratī's verse has no comma (its printed sources' commas are not kept: a pause within a line is a space, the owner)
-    # a name's one spelling (tools/text/names.json): in the verses, headings, labels, the shelf entry and our meanings
+    # a name's one spelling (tools/text/names.json): in the verses, titles, labels, the shelf entry and our meanings
     for N in NAMES['names']:
         if not any((path + '/').startswith(sh + '/') for sh in N['shelves']): continue
         texts = [l for x in items for l in x['v']] + [str(t) for t in _named(w)] + [str(w.get(k)) for k in ('title', 'by', 'from')] + [str(leaf.get(k)) for k in ('title', 'by', 'desc', 'intro')]
@@ -157,11 +158,11 @@ def check_work(lib, leaf, LANGS):
         + [x for t in (w.get('types') or {}).values() for x in (t.get('name'), t.get('short'))]
     bad = sorted({l['en'] for l in labels if isinstance(l, dict) and isinstance(l.get('en'), str) and MARK.search(l['en'])})
     _need(not bad, f"{name}: English titles and labels are in plain spelling (Shri Ram, Sundarkand), not IAST: {bad[:5]}")
-    # headings, section names and the names of a work's other classifications too (the owner: simple English, not accented,
-    # in the whole app; a Gurbani heading quoting a line is in plain letters, tools/text/standard.py → plain)
+    # titles, section names and the names of a work's other classifications too (the owner: simple English, not accented,
+    # in the whole app; a Gurbani title quoting a line is in plain letters, tools/text/standard.py → plain)
     bad = [t['en'] for t in _named(w) if MARK.search(t.get('en', ''))] + [v['en'] for v in (w.get('sections') or {}).values() if MARK.search(v.get('en', ''))] \
         + [x['en'] for v in w['partitions'] if v['kind'] == 'grouping' for g in v.get('groups', []) for x in [v.get('name') or {}, g] + g.get('list', []) if MARK.search(x.get('en', ''))]
-    _need(not bad, f"{name}: headings, section names and group names in English are in plain spelling, not IAST: {bad[:3]}")
+    _need(not bad, f"{name}: topics, verse titles, section names and group names in English are in plain spelling, not IAST: {bad[:3]}")
     # an āratī is titled by its opening words (docs/PLAYBOOK.md §6), unless it is known by a name of its own ("named": true, e.g. Dhūpa Āratī)
     if RULES.get('titled_by_opening_words') and not w.get('named'):
         fold = lambda s: re.sub(r'[\s\-–,।॥.;:!?\'"‘’“”()]', '', s)
@@ -207,7 +208,7 @@ def check_work(lib, leaf, LANGS):
     _need(not bad, f"{name}: transliterations use characters the transliteration's font lacks or that are not Latin: {' '.join(f'{c} U+{ord(c):04X}' for c in bad[:8])} (an Indic letter: fix tools/text/standard.py; a new mark: run tools/fonts/subset_gentium.py)")
     # a broken letter: two vowel signs on one Devanagari letter, or a nukta on a letter that takes none (a slip of the source)
     bad = [x['id'] for x in items if any(BROKEN.search(l) for l in x.get('v', []))] + [t['id'] for t in _named(w) if BROKEN.search(t.get('hi', ''))]
-    _need(not bad, f"{name}: verses or headings with a broken letter (two vowel signs on one letter, or a nukta that no letter takes): {bad[:5]}")
+    _need(not bad, f"{name}: verses, topics or verse titles with a broken letter (two vowel signs on one letter, or a nukta that no letter takes): {bad[:5]}")
     for f in [wp] + glob.glob(os.path.join(lib, path, 'meanings', '**', '*.json'), recursive=True):
         _need('।।' not in open(f, encoding='utf-8').read(), f"{os.path.relpath(f, lib)}: two daṇḍas ।। where the standard writes ॥")
     for x in items:
@@ -237,29 +238,29 @@ def check_work(lib, leaf, LANGS):
         for k in ('before', 'after'):
             _need(all(x in pages for x in p.get(k, [])), f"{name}: plan {p['id']} {k} {p.get(k)} names a page the work lacks (has {sorted(pages)})")
             _need(all(x == 'visarjan' or _bi(((w.get('vidhi') or {}).get('titles') or {}).get(x)) for x in p.get(k, [])), f"{name}: plan {p['id']} {k}: every page needs its title in vidhi.titles {{hi, en}}")
-    # views: other classifications of the work beside its parts (docs/LIBRARY.md §2): named groups of verses (the Granth's
+    # groupings: other classifications of the work beside its parts (docs/LIBRARY.md §2): named groups of verses (the Granth's
     # writers), each group's verses in reading order and no verse in two groups; or one verse per numbered page (its Angs)
     IX = {x: n for n, x in enumerate(ids)}; vids = set()
     for v in (v for v in w['partitions'] if v['kind'] == 'grouping'):
         _need(re.fullmatch(r'[a-z]+', v.get('id', '')) and v['id'] != 'k' and v['id'] not in {p['id'] for p in w['partitions'] if p['kind'] == 'plan'} and v['id'] not in vids and _bi(v.get('name')), f"{name}: view {v.get('id')!r} needs a new lowercase id and name {{hi, en}}")
         vids.add(v['id'])
-        _need(('groups' in v) != ('at' in v), f"{name}: view {v['id']} has either groups or at")
+        _need(('groups' in v) != ('at' in v), f"{name}: partition {v["id"]} has either groups or at")
         if 'groups' in v:
             seen = set()
             for g in v['groups']:
-                _need(_bi(g) and g.get('list'), f"{name}: view {v['id']}: a group needs hi, en and a list")
+                _need(_bi(g) and g.get('list'), f"{name}: partition {v["id"]}: a group needs hi, en and a list")
                 for m in g['list']:
-                    _need(re.fullmatch(r'[a-z0-9-]+', m.get('id', '')) and _bi(m) and m.get('items'), f"{name}: view {v['id']}: {m.get('id')!r} needs an id, hi, en and items")
+                    _need(re.fullmatch(r'[a-z0-9-]+', m.get('id', '')) and _bi(m) and m.get('items'), f"{name}: partition {v["id"]}: {m.get('id')!r} needs an id, hi, en and items")
                     pos = [IX.get(x, -1) for x in m['items']]
-                    _need(min(pos) >= 0 and pos == sorted(set(pos)), f"{name}: view {v['id']}: {m['id']}'s verses are missing or out of order")
-                    _need(not seen & set(m['items']), f"{name}: view {v['id']}: {sorted(seen & set(m['items']))[:3]} in two groups"); seen |= set(m['items'])
+                    _need(min(pos) >= 0 and pos == sorted(set(pos)), f"{name}: partition {v["id"]}: {m['id']}'s verses are missing or out of order")
+                    _need(not seen & set(m['items']), f"{name}: partition {v["id"]}: {sorted(seen & set(m['items']))[:3]} in two groups"); seen |= set(m['items'])
         else:
             pos = [IX.get(x, -1) for x in v['at']]
-            _need(min(pos) >= 0 and pos == sorted(pos), f"{name}: view {v['id']}: its pages' verses are missing or out of order")
+            _need(min(pos) >= 0 and pos == sorted(pos), f"{name}: partition {v["id"]}: its pages' verses are missing or out of order")
             if 'line' in v:   # the line each page begins with, within its verse: in the verse, and later on a page that shares it
                 VL = {x['id']: len(x['v']) for x in w['items']}
-                _need(len(v['line']) == len(v['at']) and all(isinstance(k, int) and 0 <= k < VL[x] for x, k in zip(v['at'], v['line'])), f"{name}: view {v['id']}: a page's line is not a line of its verse")
-                _need(all(not (a == b and k2 <= k1) for a, b, k1, k2 in zip(v['at'], v['at'][1:], v['line'], v['line'][1:])), f"{name}: view {v['id']}: two pages begin at the same line or out of order")
+                _need(len(v['line']) == len(v['at']) and all(isinstance(k, int) and 0 <= k < VL[x] for x, k in zip(v['at'], v['line'])), f"{name}: partition {v["id"]}: a page's line is not a line of its verse")
+                _need(all(not (a == b and k2 <= k1) for a, b, k1, k2 in zip(v['at'], v['at'][1:], v['line'], v['line'][1:])), f"{name}: partition {v["id"]}: two pages begin at the same line or out of order")
     # sources
     # meaning languages: those with a "meaning" block in glossary/languages.json (hi, en, pa);
     # hi, en and au are always listed, another only when the work has one
@@ -359,6 +360,8 @@ def check_folders():
             md = os.path.join(os.path.dirname(fx), 'repair.md'); ev = open(md, encoding='utf-8').read() if os.path.exists(md) else ''
             bad = sorted({i for v in json.load(open(fx, encoding='utf-8')).values() if isinstance(v, dict) for i in v if not re.search(r'(?<![\w.])' + re.escape(i) + r'(?![\w])', ev)})
             _need(not bad, f"{os.path.relpath(fx, WORKS)}: hand starts without their evidence in repair.md (name each verse by its id beside the windows it was read from): {bad[:6]}")
+        # a recording's settings are the ones tools/settings/schema.json declares, each choice one of its values (a status of the glossary's five)
+        for fs in sorted(glob.glob(os.path.join(f, 'audio', '*', 'source.json'))): _recording(json.load(open(fs, encoding='utf-8')), os.path.relpath(fs, os.path.dirname(WORKS)))
         out[d] = m['path']
     return out
 
@@ -374,10 +377,8 @@ SAL_HI = re.compile(r'^(श्री |भगवान |बाबा |गुर�
 # The Gurbani shelf (docs/PLAYBOOK.md §6, "The Gurbani shelf"): Sri Guru Granth Sahib and the banis of several Gurus first,
 # each a card of one under its writers, then a shelf per Guru, in the Gurus' order, named "Guru <name> Ji" / "गुरु <नाम> जी";
 # a bani on a Guru's shelf is by that Guru, the banis in the Granth's order; every bani of the Granth names the Angs it spans,
-# as the Granth's Ang view gives them for its first and last lines ("Sri Guru Granth Sahib, Ang 917–922").
-GURUS = ['guru-nanak-dev', 'guru-angad-dev', 'guru-amar-das', 'guru-ram-das', 'guru-arjan-dev', 'guru-har-gobind', 'guru-har-rai',
-         'guru-har-krishan', 'guru-tegh-bahadur', 'guru-gobind-singh']
-def check_gurbani(g):
+# as the Granth's Ang partition gives them for its first and last lines ("Sri Guru Granth Sahib, Ang 917–922").
+def check_gurbani(g, GURUS):   # GURUS: the Gurus' ids in their order (the shelf's rule set, tools/settings/shelves/)
     lib = os.path.join(os.path.dirname(os.path.dirname(WORKS)), 'library')
     kids = g['children']; works = [c for c in kids if c.get('work')]
     _need(kids[:len(works)] == works and works and works[0]['work'] == 'guru-granth-sahib', f"shelf: gurbani: Sri Guru Granth Sahib first, then the banis of several Gurus, then the Gurus' shelves: {[c['id'] for c in kids]}")
@@ -385,8 +386,9 @@ def check_gurbani(g):
     _need(set(shelves) <= set(GURUS) and shelves == [x for x in GURUS if x in shelves], f"shelf: gurbani: one shelf per Guru, in the Gurus' order {GURUS}: {shelves}")
     G = json.load(open(os.path.join(lib, works[0]['path'], 'work.json'), encoding='utf-8')); ID = {x['id']: i for i, x in enumerate(G['items'])}
     V = next(v for v in G['partitions'] if v['id'] == 'ang'); AT = [ID[i] for i in V['at']]
+    WRITER = {m['id']: m for v in G['partitions'] if v['id'] == 'writer' for grp in v['groups'] for m in grp['list']}
     dev = lambda n: str(n).translate(str.maketrans('0123456789', '०१२३४५६७८९'))
-    def angs(w):   # the Angs of a bani's first and last lines, from the Granth's Ang view
+    def angs(w):   # the Angs of a bani's first and last lines, from the Granth's Ang partition
         it = json.load(open(os.path.join(lib, w['path'], 'work.json'), encoding='utf-8'))['items']
         _need(all(x['id'] in ID for x in it), f"tools/works/{w['work']}: a bani of the Gurbani shelf is Sri Guru Granth Sahib's, taken from it by id: {[x['id'] for x in it if x['id'] not in ID][:3]}")
         a, b = ID[it[0]['id']], ID[it[-1]['id']]
@@ -402,6 +404,8 @@ def check_gurbani(g):
     for w in works[1:]: bani(w)
     for c in kids[len(works):]:
         _need(re.fullmatch(r'Guru \S.* Ji', c['title']['en']) and re.fullmatch(r'गुरु \S.* जी', c['title']['hi']), f"shelf: gurbani/{c['id']}: a Guru is named “Guru <name> Ji” / “गुरु <नाम> जी”, not {c['title']['en']!r} / {c['title']['hi']!r}")
+        # one name for one Guru: his shelf is named as the Granth's Writer list names him
+        named = WRITER.get(c['id']); _need(named and {k: c['title'][k] for k in ('hi', 'en')} == {k: named[k] for k in ('hi', 'en')}, f"shelf: gurbani/{c['id']}: the shelf is named as the Granth's Writer list names this Guru ({named and named['en']!r} / {named and named['hi']!r}), not {c['title']['en']!r} / {c['title']['hi']!r}")
         first = [bani(w, c['title']) for w in c['children']]
         _need(first == sorted(first), f"shelf: gurbani/{c['id']}: a Guru's banis go in the Granth's order: {[w['work'] for w in c['children']]}")
 
@@ -409,44 +413,47 @@ def check_classes(shelf):
     def leaves(n):
         if n.get('work'): yield n
         for c in n.get('children', []): yield from leaves(c)
-    for t in shelf:
-        if t['id'] != 'sikhism': continue
+    for t in shelf:   # each tradition by the rules its shelves follow (tools/settings/shelves/): none is named here
         for w in leaves(t):
             ow = settings.rules(settings.shelf_of(w['path'])).get('opens_with')
-            if ow: _need(w.get('salute') == ow, f"shelf: {w['work']}: every Gurbani work opens with {ow} (salute; docs/PLAYBOOK.md §6, the greeting), not {w.get('salute')!r}")
+            if ow: _need(w.get('salute') == ow, f"shelf: {w['work']}: every work of this shelf opens with {ow} (salute; docs/PLAYBOOK.md §6, the greeting), not {w.get('salute')!r}")
         for g in t['children']:
-            if settings.rules('sikhism/' + g['id']).get('gurus_shelf_order'): check_gurbani(g)
-    hindu = next((t for t in shelf if t['id'] == 'hinduism'), None)
-    if not hindu: return
-    ids = [g['id'] for g in hindu['children']]
+            sh = t['id'] + '/' + g['id']
+            if settings.rules(sh).get('gurus_shelf_order'): check_gurbani(g, settings.rule_set(sh)['gurus'])
+        if t['id'] in GENRES: check_genres(t, GENRES[t['id']])
+
+def check_genres(trad, GENRES):
+    """A tradition whose genres have an order (tools/settings/common.json → library.genres): the order, and each genre by its shelf's rules."""
+    TR = trad['id']
+    ids = [g['id'] for g in trad['children']]
     _need(ids == [g for g in GENRES if g in ids] and set(ids) <= set(GENRES), f"shelf: the genres go in the tradition's order {GENRES} (docs/PLAYBOOK.md §6); a new genre is the owner's decision, added there and here: {ids}")
-    G = {g['id']: g for g in hindu['children']}
+    G = {g['id']: g for g in trad['children']}
     def works_of(n):
         if n.get('work'): yield n
         for c in n.get('children', []): yield from works_of(c)
     def wj(leaf): return json.load(open(os.path.join(WORKS, leaf['work'], 'work.json'), encoding='utf-8'))
     for gid in ids:
-        R = settings.rules('hinduism/' + gid)
+        R = settings.rules(TR + '/' + gid); EX = settings.rule_set(TR + '/' + gid).get('named_without_salutation', {})
         for d in (G[gid].get('children', []) if R.get('deity_named_with_salutation') else []):
             if d.get('work'): continue
             t = d['title']
             _need(SAL_EN.search(t['en']) and SAL_HI.search(t['hi']), f"shelf: {gid}/{d['id']}: a deity is named with its salutation (Shri Ganesh, Durga Mata, Shani Dev, Bhairav Baba …; docs/PLAYBOOK.md §6), not {t['en']!r} / {t['hi']!r}")
             for w in works_of(d):
                 b = (wj(w).get('by') or {}).get('en', '')
-                if R.get('subject_named_with_salutation') and b and not any(b.startswith(x) for x in ('Goswami', 'Maharshi', 'Adi ', 'Sant ', 'Swami ')) and not b.startswith('Shri Rama') and b != 'Shri Sitaram':
+                if R.get('subject_named_with_salutation') and b and not b.startswith(tuple(EX.get('by_prefixes', []))) and b not in EX.get('by_names', []):
                     _need(SAL_EN.search(b), f"tools/works/{w['work']}/work.json: by {b!r}: an aarti's or chalisa's subject is the deity named with its salutation, as its shelf ({t['en']!r})")
                 m = re.match(r'^The aarti of (.+)$', (w.get('desc') or {}).get('en', ''))
-                if m: _need(SAL_EN.search(m.group(1)) or m.group(1).startswith('the ') or m.group(1) in ('Shri Ramayanji', 'Shri Sitaram'), f"shelf: {w['work']}: “The aarti of …” names the deity with its salutation, not {m.group(1)!r}")
+                if m: _need(SAL_EN.search(m.group(1)) or m.group(1).startswith(tuple(EX.get('aarti_of_prefixes', []))) or m.group(1) in EX.get('aarti_of_names', []), f"shelf: {w['work']}: “The aarti of …” names the deity with its salutation, not {m.group(1)!r}")
                 if R.get('title_form') == 'shri-name-chalisa' and w['title']['en'].endswith('Chalisa'):
                     _need(w['title']['en'].startswith(('Shri ', 'Mangalmay ')) and ' (' not in w['title']['en'] and re.search(r' चालीसा$', w['title']['hi']) and not re.search(r'श्री\S', w['title']['hi']),
                           f"shelf: {w['work']}: a Chalisa is titled “Shri <name> Chalisa” in separate words in both languages (श्री हनुमान चालीसा), not {w['title']['en']!r} / {w['title']['hi']!r}")
-    for a in [a for gid in ids if settings.rules('hinduism/' + gid).get('grouped_by_author') for a in G[gid].get('children', [])]:
+    for a in [a for gid in ids if settings.rules(TR + '/' + gid).get('grouped_by_author') for a in G[gid].get('children', [])]:
         for w in works_of(a):
             b = (wj(w).get('by') or {}).get('en', '')
             _need(b == a['title']['en'], f"shelf: stotra/{a['id']}: the Stotras are grouped by author; {w['work']} is by {b!r}, not {a['title']['en']!r}")
-    for g in hindu['children']:
+    for g in trad['children']:
         for w in works_of(g):
-            if wj(w).get('topicWord'): _need(settings.rules('hinduism/' + g['id']).get('topic_word'), f"tools/works/{w['work']}/work.json: topicWord (prasangs) is for a story work only, on Itihasa or Puranas, not {g['id']}")
+            if wj(w).get('topicWord'): _need(settings.rules(TR + '/' + g['id']).get('topic_word'), f"tools/works/{w['work']}/work.json: topicWord (prasangs) is for a story work only, on Itihasa or Puranas, not {g['id']}")
 
 def prepare(lib):
     bad = standard.selftest()
@@ -523,8 +530,9 @@ def prepare(lib):
             if aid.startswith('_'): continue
             _need(a.get('shelves') and all(x in paths for x in a['shelves']), f"apps.json: {aid}: every shelf must be a path on the shelf ({a.get('shelves')})")
             _need(not a.get('store') or re.fullmatch(r'https://\S+', a['store']), f"apps.json: {aid}: store must be an https link ({a.get('store')})")
-        # the Hindu app carries every work of the Gurbani shelf, in its order (the owner; docs/PLAYBOOK.md §9)
-        hin = json.load(open(ap)).get('hinduism', {}).get('shelves', [])
-        gur = [x for x in sorted(paths) if x.startswith('sikhism/gurbani/') and os.path.exists(os.path.join(lib, x, 'work.json'))]
-        _need(sorted(x for x in hin if x.startswith('sikhism/')) == gur, f"apps.json: hinduism: carries every Gurbani work: missing {sorted(set(gur) - set(hin))}, not one {sorted(set(x for x in hin if x.startswith('sikhism/')) - set(gur))}")
+            # an app that carries every work of a shelf that is not its own tradition's (apps.json → every_work_of; the owner,
+            # docs/PLAYBOOK.md §9: the Hindu app and the Gurbani shelf) lists each of them, and no other work of that tradition
+            for sh in a.get('every_work_of', []):
+                want = [x for x in sorted(paths) if x.startswith(sh + '/') and os.path.exists(os.path.join(lib, x, 'work.json'))]; got = sorted(x for x in a['shelves'] if x.startswith(sh.split('/')[0] + '/'))
+                _need(got == want, f"apps.json: {aid}: carries every work of {sh}: missing {sorted(set(want) - set(got))}, not one {sorted(set(got) - set(want))}")
     return works

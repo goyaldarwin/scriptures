@@ -5,7 +5,7 @@
 - **Drik Panchang** (`hinduism/chalisa/navagraha/navagraha-chalisa/printouts/drikpanchang/navagraha-chalisa.html`): a typed copy of the same text, with its own slips (दीजैबुद्धि, निरन्तन, बलवान against the rhyme ठिकाना).
 - **Chalisa Mala** (the indif.com printout in the same scriptures-data folder, images i-401 … i-403): another typed copy of the web text, used only as a check.
 
-The rule: keep the book; correct it only where it is clearly wrong, and only on the witnesses. The library's writing standard (docs/PLAYBOOK.md §3): a chaupāī's two halves on one line, `।` between them and `॥` at its end; a dohā's two lines, each ending `।` and `॥`; the book's commas are not kept. The book's headings over each planet's four chaupāīs (श्री सूर्य स्तुति … नवग्रह शांति फल) are not verses; they give the topics.
+The rule: keep the book; correct it only where it is clearly wrong, and only on the witnesses. The library's writing standard (docs/PLAYBOOK.md §3): a chaupāī's two halves on one line, `।` between them and `॥` at its end; a dohā's two lines, each ending `।` and `॥`; the book's commas are not kept. The book's titles over each planet's four chaupāīs (श्री सूर्य स्तुति … नवग्रह शांति फल) are not verses; they give the topics.
 
 | Place | Book | Ours | Why |
 |---|---|---|---|

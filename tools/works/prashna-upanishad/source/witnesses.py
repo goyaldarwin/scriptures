@@ -8,7 +8,7 @@ Raw files are in scriptures-data at <work path>/printouts/<site>/:
       इति तृतीयः प्रश्नः) and its 5.1.8–5.1.11 a second copy of 4.8–4.11 (the last ends इति चतुर्थः प्रश्नः), which makes
       its 72 (16, 13, 12, 12, 11, 8) of the others' 67; and its 1.1.5 and 1.1.7 hold 1.6 and 1.8 again, so it lacks 1.5
       and 1.7 (check.py → ABSENT). The copies are left out (REPEATS); the first copy of each verse is compared. Its closing words are left out; the śānti it prints after 6.8 goes after "# end". → witness/iitk.txt
-  Sanskrit Wikisource, प्रश्न उपनिषद् (action=raw): the <pre> blocks; its "== n ==" headings do not fall at the praśnas'
+  Sanskrit Wikisource, प्रश्न उपनिषद् (action=raw): the <pre> blocks; its "== n ==" titles do not fall at the praśnas'
       boundaries, so a praśna ends at its closing words (इति प्रश्नोपनिषदि … प्रश्नः). → witness/wikisource.txt
   Vedic Heritage Portal, prashnopanishad.html: the page's #videotext, divided like Wikisource. → witness/vedicheritage.txt
   GRETIL, sa_praznopaniSad-comm.xml (IAST, with Śaṅkara's bhāṣya): the mūla of each "START PrUp p.m" block, converted

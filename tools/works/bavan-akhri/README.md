@@ -24,7 +24,7 @@ The folder's format: `tools/works/README.md`.
   Granth names them) › verses: 57 saloks, 55 pauris, as the Granth divides them (`tools/works/guru-granth-sahib/reconciliation.md` §4).
 - **Numbering:** the Granth's: a verse keeps its id and its citation, the Ang it begins on and its place among the verses
   beginning there ("Salok 250.1"). The part's line counts its verses by type, in the bani's own words (57 saloks, 55 pauris).
-- **Topics:** the Granth's headings for these verses. **Reading plans:** none.
+- **Topics:** the Granth's titles for these verses. **Reading plans:** none.
 
 ## Introduction sources
 The verses themselves, and: <https://www.sikhiwiki.org/index.php/Bavan_Akhari>, <https://www.thesikhencyclopedia.com/bavan-akhari>.

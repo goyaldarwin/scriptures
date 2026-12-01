@@ -47,5 +47,26 @@
     "subject_named_with_salutation": true
    }
   }
+ },
+ "named_without_salutation": {
+  "why": "a work's subject (its by) that is an author, or Shri Rama under one of his names, is named as he is, without the deity's salutation; an aarti \"of the …\" or of one of these names likewise",
+  "by_prefixes": [
+   "Goswami",
+   "Maharshi",
+   "Adi ",
+   "Sant ",
+   "Swami ",
+   "Shri Rama"
+  ],
+  "by_names": [
+   "Shri Sitaram"
+  ],
+  "aarti_of_prefixes": [
+   "the "
+  ],
+  "aarti_of_names": [
+   "Shri Ramayanji",
+   "Shri Sitaram"
+  ]
  }
 }

@@ -1,4 +1,4 @@
-"""The Gita's topic headings, ours (docs/PLAYBOOK.md §4, "Headings (topics)"): each the first verse of a passage, in plain
+"""The Gita's topic titles, ours (docs/PLAYBOOK.md §4, "Topic titles"): each the first verse of a passage, in plain
 Hindi and English (no IAST marks). Written from the verses and our meanings; make_text.py writes them into text.txt."""
 T = [
  ('1.1',  'धृतराष्ट्रका प्रश्न', "Dhritarashtra's question"),

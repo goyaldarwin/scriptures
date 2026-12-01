@@ -97,7 +97,7 @@ async def main():
                 row = await pg.query_selector(f'#libList [data-open-work="{wid}"]')   # the work's own row, where this page lists it
                 if row:
                     await row.click(); await until(f"document.querySelector('#home').classList.contains('on') && W && W.id === {json.dumps(wid)} && !!document.querySelector('#orgList [data-open]')"); opened = True; break
-                btn = None   # the deepest shelf (or the work) this page shows a button for: a heading may stand for several levels
+                btn = None   # the deepest shelf (or the work) this page shows a button for: a title may stand for several levels
                 for j in range(len(path), k, -1):
                     key = '/'.join(path[k:j]); btn = await pg.query_selector(f'#libList [data-node="{key}"]')
                     if btn: break
@@ -115,7 +115,7 @@ async def main():
             check(f'{tag}: home shows the title', title.strip() != '', title)
             single = await ev("PARTS.length === 1")
             seg_hidden = await ev("document.querySelector('#orgSeg').hidden")
-            check(f'{tag}: plan switch only when there are plans or other views', seg_hidden == (await ev("PLANS.length === 0 && VIEWS.length === 0")))
+            check(f'{tag}: plan switch only when there are plans or other views', seg_hidden == (await ev("PLANS.length === 0 && GROUPINGS.length === 0")))
             nrows = await ev("document.querySelectorAll('#orgList [data-open]').length")
             want = await ev("PARTS.length === 1 ? null : PARTS.length")
             check(f'{tag}: home lists {"its sections" if single else "its parts"}', nrows > 0 and (want is None or nrows == want), nrows)
@@ -263,10 +263,10 @@ async def main():
                   p.querySelectorAll('.w').forEach(w => { const c = w.getBoundingClientRect();
                     if (a.width && c.width && a.left < c.right - 1 && a.right > c.left + 1 && a.top < c.bottom - 1 && a.bottom > c.top + 1) bad++; }); }); }); return bad; })()""")
             check(f'{tag}: verse icons never touch the words', overlap == 0, overlap)
-            # the verse type is a heading shown only where the type changes (never twice in a row for the same type)
+            # the verse type is a title shown only where the type changes (never twice in a row for the same type)
             dup = await ev("""(() => { const els = [...document.querySelectorAll('#reader .pg > .vtype, #reader .pg > .verse')]; let bad = 0, last = null, prevHead = false;
               els.forEach(e => { if (e.classList.contains('vtype')){ if (prevHead) bad++; prevHead = true; } else { const i = +e.dataset.i, y = IT[i].y; if (!prevHead && last != null && y !== last && TYPEN[y]) bad++;
-                if (prevHead && last != null && y === last && i !== R.a && IT[i - 1] && IT[i - 1].p === IT[i].p && !RG()) bad++;   // a run of one type is headed once (forty chaupais: one heading)
+                if (prevHead && last != null && y === last && i !== R.a && IT[i - 1] && IT[i - 1].p === IT[i].p && !RG()) bad++;   // a run of one type is headed once (forty chaupais: one title)
                 last = y; prevHead = false; } }); return bad; })()""")
             check(f'{tag}: the verse type heads each run of one type, once', dup == 0, dup)
             wide = await ev("document.documentElement.scrollWidth - document.documentElement.clientWidth")
@@ -558,16 +558,16 @@ async def main():
             check(f'app {aid}: only its shelves', ok, got)
         await pg.goto(url); await pg.wait_for_timeout(2000)
 
-        # ---- library: one card per genre, no headings and no tradition; Gurbani among them ----
+        # ---- library: one card per genre, no titles and no tradition; Gurbani among them ----
         await ev("libPath=[]; show('library')"); await pg.wait_for_timeout(300); await shot('library')
         heads = await ev("Array.from(document.querySelectorAll('#libList .lhead')).map(x => x.textContent)")
         genres = [g for t in shelf for g in t['children'] if 'shelf' not in g]
         rows = await ev("[...document.querySelectorAll('#libList .lch[data-node]')].map(b => b.dataset.node)")
-        check('library: one card per genre, in the tradition\'s order (Vedas, Itihasa, Puranas, Stotras, Namavali, Chalisa, Aarti, Gurbani), no headings, no tradition', not heads and rows == [g['id'] for g in genres] and rows[:2] == ['veda', 'itihasa'], [heads, rows])
+        check('library: one card per genre, in the tradition\'s order (Vedas, Itihasa, Puranas, Stotras, Namavali, Chalisa, Aarti, Gurbani), no titles, no tradition', not heads and rows == [g['id'] for g in genres] and rows[:2] == ['veda', 'itihasa'], [heads, rows])
         sukh = await ev("(async () => { libPath = ['gurbani']; renderLibrary(); const n = document.querySelectorAll('#libList [data-node=\"guru-arjan-dev\"]').length; libPath = []; renderLibrary(); return [n, !!document.querySelector('#libList .lch[data-node=\"gurbani\"]')]; })()")
         check('library: Gurbani is a shelf of its own, the Sukhmani Sahib’s Guru on it', sukh == [1, True], sukh)
-        # a shelf page: a shelf whose shelves all hold shelves gives way to them, each its own heading (the owner: Krishna and
-        # Shukla Yajurveda as two headings, like Rigveda, not one Yajurveda heading over two rows), so every row holds works
+        # a shelf page: a shelf whose shelves all hold shelves gives way to them, each its own title (the owner: Krishna and
+        # Shukla Yajurveda as two titles, like Rigveda, not one Yajurveda title over two rows), so every row holds works
         flat = await ev("""(() => { const out = []; (function w(ns, at){ ns.forEach(n => { if (n.work) return;
             if (at.length === 0) { libPath = [n.id]; renderLibrary();
               const bad = [...document.querySelectorAll('#libList .lgh[data-node]')].map(b => b.dataset.node).filter(k => { let m = n; k.split('/').forEach(id => m = (m.children || []).find(x => x.id === id) || m); return !m.work && (m.children || []).some(g => !g.work); });
@@ -575,7 +575,7 @@ async def main():
             w(n.children || [], at.concat(n.id)); }); })(LIB, []); libPath = []; renderLibrary();
           libPath = ['veda']; renderLibrary(); const h = [...document.querySelectorAll('#libList .lhead')].map(x => x.textContent); libPath = []; renderLibrary();
           return [out, h]; })()""")
-        check('library: on a genre’s page every card holds works (Yajurveda shows Krishna and Shukla as headings)', not flat[0] and 'Yajurveda' not in flat[1] and 'Krishna Yajurveda' in flat[1] and 'Shukla Yajurveda' in flat[1], flat)
+        check('library: on a genre’s page every card holds works (Yajurveda shows Krishna and Shukla as titles)', not flat[0] and 'Yajurveda' not in flat[1] and 'Krishna Yajurveda' in flat[1] and 'Shukla Yajurveda' in flat[1], flat)
         # each shelf names its works; tapping one opens it straight away
         chip = await ev("(() => { const b = document.querySelector('#libList [data-open-work]'); return b ? b.dataset.openWork : null; })()")
         check('library: a shelf lists its works by name', bool(chip), chip)
@@ -1142,12 +1142,12 @@ async def main():
             document.querySelector('#rMore').click(); await new Promise(r => setTimeout(r, 200)); r.push(!document.querySelector('#sheetBody [data-rate]'), !!document.querySelector('#sheetBody [data-m=timer]'), !!document.querySelector('#timerPill'));   // the speed is only in the bar
             closeSheet(); setRate(1); stopAudio(); return r; })()""")
         check('player: a speed button in the bar opens the speed sheet without changing the speed; speed is nowhere else; no reading timer', sp == ['1×', True, '1×', 1, 4, True, False, False], sp)
-        # Bookmarks & notes: each list folds under its heading, and a fold is remembered
+        # Bookmarks & notes: each list folds under its title, and a fold is remembered
         fd = await ev("""(async () => { await openWork('manas', true); show('home'); const me = ME(); me.bm[KEY(IT[3].id)] = 1; save(); show('bookmarks'); await new Promise(r => setTimeout(r, 300));
             const d = document.querySelector('#bmBody .bmsec[data-fold=bm]'), r = [d.open, d.querySelectorAll('.res').length]; d.querySelector('summary').click(); await new Promise(r => setTimeout(r, 200)); r.push(d.open, !!(S.settings.bmFold || {}).bm);
             show('home'); show('bookmarks'); await new Promise(r => setTimeout(r, 300)); r.push(document.querySelector('#bmBody .bmsec[data-fold=bm]').open, document.querySelector('#bmBody .bmsec[data-fold=notes]').open);
             document.querySelector('#bmBody .bmsec[data-fold=bm] summary').click(); await new Promise(r => setTimeout(r, 200)); delete me.bm[KEY(IT[3].id)]; delete S.settings.bmFold; save(); return r; })()""")
-        check('bookmarks & notes: the lists fold under their headings and a fold is remembered', fd == [True, 1, False, True, False, True], fd)
+        check('bookmarks & notes: the lists fold under their titles and a fold is remembered', fd == [True, 1, False, True, False, True], fd)
         # the timing controls sit under the verse and in the player bar: ↶ is the verse's fourth corner, the saffron
         # ±step chip beside ✕ cycles (timing mode only), Until next removes the end, ⋮ holds nothing about timing
         tc = await ev("""(async () => { """ + T0 + """ const a = AUT[0], i = a[10][0], s0 = Math.round(a[10][1] * 10) / 10; openReader('k', i); await new Promise(r => setTimeout(r, 500));
@@ -1185,13 +1185,13 @@ async def main():
             document.querySelector('#mtm').click(); await new Promise(r => setTimeout(r, 700)); r.push(S.timing.on, !document.querySelector('#sheet').classList.contains('on'), !document.getElementById('v' + i).querySelector('.tmark'));
             document.querySelector('#rMore').click(); await new Promise(r => setTimeout(r, 300)); r.push(!document.querySelector('#mtm')); closeSheet(); S.timing.on = true; applyTiming(); await loadSources(); """ + T1 + """ return r; })()""")
         check('☰ while timing is on: the switch turns it off at once and Clear adjustments is there; off, neither shows', tm2 == [True, True, False, True, True, True], tm2)
-        # headings follow the text size; the ⋮ menu's ▶ is blue
+        # titles follow the text size; the ⋮ menu's ▶ is blue
         hs = await ev("""(async () => { await openWork('manas', true); show('home'); S.settings.tr = true; S.settings.size = 21; applyTheme(); openReader('k', 0); await new Promise(r => setTimeout(r, 400));
             const px = q => parseFloat(getComputedStyle(document.querySelector('#rBody ' + q)).fontSize); const a = ['.part-h b', '.topic-h b', '.vtype', '.tr'].map(px);
             S.settings.size = 34; applyTheme(); await new Promise(r => setTimeout(r, 100)); const b = ['.part-h b', '.topic-h b', '.vtype', '.tr'].map(px);
             itemMenu(0); await new Promise(r => setTimeout(r, 200)); const play = getComputedStyle(document.querySelector('#sheetBody [data-x=play] svg')).color, copy = getComputedStyle(document.querySelector('#sheetBody [data-x=copy] svg')).stroke; closeSheet();
             S.settings.size = 21; S.settings.tr = false; applyTheme(); save(); return [a.every((v, k) => b[k] > v * 1.4), play === copy, a.map(Math.round)]; })()""")
-        check('reader: the part and topic headings and the transliteration grow with the text size; the ⋮ menu’s ▶ is blue like its other icons', hs[0] and hs[1], hs)
+        check('reader: the part and topic titles and the transliteration grow with the text size; the ⋮ menu’s ▶ is blue like its other icons', hs[0] and hs[1], hs)
         # a genre's card: its first three works, the one used most recently first, each one row in the language chosen with the
         # book that opens About, and "All N ›" by its name
         sh2 = await ev("""(async () => { const keep = JSON.stringify(Object.fromEntries(Object.entries(S.w).map(([k, v]) => [k, v.at]))); Object.values(S.w).forEach(v => delete v.at);
@@ -1362,6 +1362,21 @@ async def main():
             PL.seekT = null; const c = PL.cur, tr = SRC.au.tracks[PL.t], want2 = nextAu(tr.li + 1, IT.length - 1, G.key); onEnded(); const end = [PL.cur === want2, G.set.has(PL.cur), PL.cur > c];
             stopAudio(); ytOK = false; return {step, end}; })()""")
         check("Sri Guru Granth Sahib: a writer's verses play on as their own reading — past a verse not the writer's, and at a recording's end, the player goes to the writer's next verse", not gp.get('none') and gp['step'] == [True, True, True] and gp['end'] == [True, True, True], gp)
+        # ⏮ ⏭ in a writer's reading go to the writer's verse before or after, in whatever recording holds it, past the verses
+        # between that are not the writer's; after a single verse (▶ beside it), each press plays one verse alone
+        gs = await ev("""(async () => { await openWork('guru-granth-sahib', true); show('home'); const G = GROUP['writer.guru-nanak-dev']; openReader(G.key, G.list[0]);
+            for (let n = 0; n < 40 && !SRC.au; n++) await new Promise(r => setTimeout(r, 100));
+            const au = G.list.filter(hasAu), tr = i => SRC.au.at[IT[i].id][0];
+            const n = au.findIndex((i, k) => k > 0 && k + 2 < au.length && tr(i) !== tr(au[k + 1]) && au[k + 1] - i > 1); if (n < 0) return {none: true};
+            const [x, y, z] = [au[n], au[n + 1], au[n + 2]], at = () => [PL.cur, PL.t, !!PL.one];
+            playFrom(x, null); const next = (stepVerse(1), at()), next2 = (stepVerse(1), at()), prev = (stepVerse(-1), at()), prev2 = (stepVerse(-1), at());
+            playFrom(y, y); const one = (stepVerse(1), at()); playFrom(y, y); const oneBack = (stepVerse(-1), at());
+            playFrom(au[au.length - 1], null); stepVerse(1); const last = PL.cur === au[au.length - 1];
+            stopAudio(); ytOK = false;
+            return {next: next[0] === y && next[1] === tr(y), next2: next2[0] === z, prev: prev[0] === y, prev2: prev2[0] === x && prev2[1] === tr(x),
+                    one: one[0] === z && one[2], oneBack: oneBack[0] === x && oneBack[2], last}; })()""")
+        check("Sri Guru Granth Sahib, a writer's reading: ⏭ ⏮ go to the writer's next and previous verse, into another recording and back; after a single verse each plays one verse; at the last verse ⏭ stays",
+              not gs.get('none') and all(gs.values()), gs)
         # the footer's list in the Granth: the raag's shabads, plainly; the box finds an Ang and a line in it, a line opening there
         go = await ev("""(async () => { await openWork('guru-granth-sahib', true); show('home'); openReader('k', ID['917.2']); await new Promise(r => setTimeout(r, 500));
             const names = [document.querySelector('#rPrev span').textContent, document.querySelector('#rNext span').textContent];
@@ -1425,7 +1440,7 @@ async def main():
             document.getElementById('v' + ID['a19.salok']).scrollIntoView(); await new Promise(r => setTimeout(r, 300)); updateHeader();
             const t = $('#rMid .ml').textContent; show('home'); return [atPage(ID['a19.salok']), t]; })()""")
         check('Sri Guru Granth Sahib: a Sukhmani verse shows the Ang it is on in the footer (288), not Ang 0', fa[0] == 288 and '288' in fa[1].replace('२', '2').replace('८', '8'), fa)
-        # Gurbani's headings in Gurmukhi with ਪੰ (the owner): the part, the named bani and the verse type over the Salok Sahaskriti read in Punjabi;
+        # Gurbani's titles in Gurmukhi with ਪੰ (the owner): the part, the named bani and the verse type over the Salok Sahaskriti read in Punjabi;
         # with En, in English; the setting is put back
         ph = await ev("""(async () => { const L0 = JSON.stringify(S.settings.layers); await openWork('guru-granth-sahib', true); show('home');
             const look = async (pa, en) => { S.settings.layers.pa = pa; S.settings.layers.e = en; openReader('k', ID['1353.1']); await new Promise(r => setTimeout(r, 500));
@@ -1433,23 +1448,25 @@ async def main():
               while (h && h.matches('.part-h, .topic-h, .vtype')){ got.unshift(h.textContent.trim()); h = h.previousElementSibling; } return got; };
             const pa = await look(true, false), en = await look(false, true); S.settings.layers = JSON.parse(L0); save(); show('home');
             return {pa, en}; })()""")
-        check('Gurbani headings: with ਪੰ the part, the named bani and the verse type are in Gurmukhi (ਸਲੋਕ ਸਹਸਕ੍ਰਿਤੀ · ਸਲੋਕ ਸਹਸਕ੍ਰਿਤੀ (ਮਹਲਾ 1) · ॥ ਸਲੋਕ ॥); with En in English', ph['pa'] == ['ਸਲੋਕ ਸਹਸਕ੍ਰਿਤੀ', 'ਸਲੋਕ ਸਹਸਕ੍ਰਿਤੀ (ਮਹਲਾ 1)', '॥ ਸਲੋਕ ॥'] and ph['en'][:2] == ['Salok Sahaskriti', 'Salok Sahaskriti (Mahala 1)'] and len(ph['en']) == 3, ph)
+        check('Gurbani titles: with ਪੰ the part, the named bani and the verse type are in Gurmukhi (ਸਲੋਕ ਸਹਸਕ੍ਰਿਤੀ · ਸਲੋਕ ਸਹਸਕ੍ਰਿਤੀ (ਮਹਲਾ 1) · ॥ ਸਲੋਕ ॥); with En in English', ph['pa'] == ['ਸਲੋਕ ਸਹਸਕ੍ਰਿਤੀ', 'ਸਲੋਕ ਸਹਸਕ੍ਰਿਤੀ (ਮਹਲਾ 1)', '॥ ਸਲੋਕ ॥'] and ph['en'][:2] == ['Salok Sahaskriti', 'Salok Sahaskriti (Mahala 1)'] and len(ph['en']) == 3, ph)
         # a timing flag (set with ⚑; ⋮ has nothing about timing): only that verse joins the to-hear list (seen in timing mode); the
         # blue dot on ▶ shows it is marked; it leaves the list once its start is set
         fg = await ev("""(async () => { const k0 = JSON.stringify(S.timing.flags); await openWork('manas', true); await loadSources(); show('home');
             const i = IT.findIndex(x => x.id === 'bal.1.cau2'); openReader('k', i); await new Promise(r => setTimeout(r, 500));
-            S.timing.on = true; const before = new Set(toCheckIds()); S.timing.on = false;
+            S.timing.on = true; const before = new Set(toHearIds()); S.timing.on = false;
             itemMenu(i); await new Promise(r => setTimeout(r, 150)); const menu = [...document.querySelectorAll('#sheetBody [data-x]')].map(b => b.dataset.x);
             closeSheet(); toggleFlag(i); await new Promise(r => setTimeout(r, 200));
-            S.timing.on = true; const added = toCheckIds().filter(j => !before.has(j)); S.timing.on = false;
+            S.timing.on = true; const added = toHearIds().filter(j => !before.has(j)); S.timing.on = false;
             const off = !!document.querySelector('#v' + i + ' .vplay .revd');
-            flagDone(IT[i].id); S.timing.on = true; const gone = !toCheckIds().includes(i) || before.has(i); S.timing.on = false;
+            flagDone(IT[i].id); S.timing.on = true; const gone = !toHearIds().includes(i) || before.has(i); S.timing.on = false;
             S.timing.flags = JSON.parse(k0); syncFlags(); save();
             return [menu.slice(0, 3).join() === 'play,note,copy' && !menu.includes('flag') && !menu.includes('edit'), added.length === 1 && added[0] === i, off, gone]; })()""")
         check('timing flag: not in ⋮; a flag puts only that verse on the check list; the blue dot on ▶ shows it; it leaves once set', all(fg), fg)
         # "Review timing" (Audio timing settings): off, no flag; on, while playing, a blue ⚑ bottom left of the verse recited and
         # its neighbours, outside timing mode; a tap fills it, marks the verse (on the settings' to-hear list too, and ▶ needs no dot); timing mode hides it
-        vf = await ev("""(async () => { const k0 = JSON.stringify(S.timing.flags), f0 = S.timing.flagsOn; await openWork('manas', true); await loadSources(); show('home');
+        # no player is left to report a time while this test waits: a real player loaded by an earlier check would set the app playing
+        # again in the middle of it and move the light off the verse under test
+        vf = await ev("""(async () => { document.querySelector('#ytBox').innerHTML = ''; ytVid = ''; ytOK = false; const k0 = JSON.stringify(S.timing.flags), f0 = S.timing.flagsOn; await openWork('manas', true); await loadSources(); show('home');
             const i = IT.findIndex(x => x.id === 'bal.1.cau2'); S.timing.flagsOn = false; openReader('k', i); await new Promise(r => setTimeout(r, 400)); const none = !document.querySelector('#v' + i + ' .vflag');
             S.timing.flagsOn = true; refreshReader(); await new Promise(r => setTimeout(r, 400)); const d = j => getComputedStyle(document.querySelector('#v' + j + ' .vflag')).display, idle = d(i) === 'none';
             stopAudio(); ytOK = false; PL.on = true; PL.t = AUT.findIndex(a => a.some(x => x[0] === i)); PL.cur = -1; $('#player').hidden = false; document.body.classList.add('playing'); setCur(i); await new Promise(r => setTimeout(r, 400));
@@ -1458,7 +1475,7 @@ async def main():
             const kept = d(i + 1) === 'flex' && d(i) === 'none'; document.querySelector('#v' + (i + 1) + ' [data-a=tflag]').click(); await new Promise(r => setTimeout(r, 100));
             document.querySelector('#v' + i + ' [data-a=tflag]').click(); await new Promise(r => setTimeout(r, 200));
             const filled = !!document.querySelector('#v' + i + ' .vflag .on') && !!document.querySelector('#v' + i + ' .vplay .revd') && FLAGGED.has(IT[i].id);
-            const listed = checkList().includes('data-go-i="' + i + '"');
+            const listed = toHearList().includes('data-go-i="' + i + '"');
             S.timing.on = true; refreshReader(); await new Promise(r => setTimeout(r, 300)); const hidden = !document.querySelector('#v' + i + ' .vflag'); S.timing.on = false;
             S.timing.flags = JSON.parse(k0); S.timing.flagsOn = f0; syncFlags(); save(); refreshReader();
             return [none, idle, shown, kept, filled, listed, hidden]; })()""")
@@ -1497,10 +1514,10 @@ async def main():
         await pg.go_back(); await pg.wait_for_timeout(800)
         cont = await ev("[CURVIEW, WS().last.org === window.__at[0], WS().last.id]")
         check('a search result opens in the plan being read; Back returns to that day and verse, and so does Continue', in_plan and back_to[0] == 'reader' and back_to[1] and back_to[2] == 4 and back_to[3] and cont[0] == 'home' and cont[1], [in_plan, back_to, cont])
-        # the headings above the first verse of a part (the part, the topic, ॥ चौपाई ॥) are below the top bar, not under it
+        # the titles above the first verse of a part (the part, the topic, ॥ चौपाई ॥) are below the top bar, not under it
         hd = await ev("""(async () => { await openWork('manas', true); openReader('k', PARTS[1].a); await new Promise(r => setTimeout(r, 600)); const bar = $('#reader .bar').getBoundingClientRect().bottom;
             return [...document.querySelectorAll('#rBody .part-h, #rBody .topic-h, #rBody .vtype')].filter(e => e.getBoundingClientRect().bottom > 0).slice(0, 3).map(e => Math.round(e.getBoundingClientRect().top - bar)); })()""")
-        check('opening a part: its headings are in view below the top bar', bool(hd) and all(y >= 0 for y in hd), hd)
+        check('opening a part: its titles are in view below the top bar', bool(hd) and all(y >= 0 for y in hd), hd)
         # Back with a word's drawer open closes the drawer and stays in the reader
         await (await pg.query_selector('#rBody .verse .w')).click(); await pg.wait_for_timeout(400)
         opened = await ev("$('#sheet').classList.contains('on')")
@@ -1524,7 +1541,7 @@ async def main():
         ls2 = await ev("[...document.querySelectorAll('#sRes .snip')].map(x => x.textContent)")
         check('library search: “सुंदरकांड” and “Sunderkand” find the Sundarkand', any(t in x for x in ls for t in ('सुन्दरकाण्ड', 'Sundarkand')) and any(t in x for x in ls2 for t in ('सुन्दरकाण्ड', 'Sundarkand')), [ls[:3], ls2[:3]])
         # a shelf of many deity shelves is an index: every deity a tile with its count, named with its salutation and sorted by the
-        # name itself, no heading over it; a tap opens its shelf, a card of its works
+        # name itself, no title over it; a tap opens its shelf, a card of its works
         sv = await ev("""(async () => { libPath = ['aarti']; S.settings.ui = 'en'; applyLang(); show('library'); await new Promise(r => setTimeout(r, 300));
             const chip = document.querySelector('#libList .lindex [data-node="rama"]'), n = document.querySelectorAll('#libList .lindex [data-node]').length, label = chip ? chip.textContent : '';
             const nm = id => (document.querySelector('#libList .lindex [data-node="' + id + '"] span') || {}).textContent, heads = [...document.querySelectorAll('#libList .lhead')].filter(h => h.textContent !== TT({hi: 'हालमें खोले', en: 'Recently opened'})).length;   // only the recently opened have one
@@ -1532,7 +1549,7 @@ async def main():
             const said = [nm('ganesha'), nm('durga'), nm('bhairava'), nm('shani')];
             chip.click(); await new Promise(r => setTimeout(r, 300)); const works = document.querySelectorAll('#libList [data-open-work]').length, path = libPath.join('/');
             libPath = []; show('library'); return [n, /\\d/.test(label), said, path, works, sorted, heads]; })()""")
-        check('Aarti is an index of deities with their counts, each with its salutation (Shri Ganesh, Durga Mata, Bhairav Baba, Shani Dev), A to Z by name, no heading; a tap opens that deity’s works', sv[0] > 12 and sv[1] and sv[2] == ['Shri Ganesh', 'Durga Mata', 'Bhairav Baba', 'Shani Dev'] and sv[3] == 'aarti/rama' and sv[4] >= 2 and sv[5] and sv[6] == 0, sv)
+        check('Aarti is an index of deities with their counts, each with its salutation (Shri Ganesh, Durga Mata, Bhairav Baba, Shani Dev), A to Z by name, no title; a tap opens that deity’s works', sv[0] > 12 and sv[1] and sv[2] == ['Shri Ganesh', 'Durga Mata', 'Bhairav Baba', 'Shani Dev'] and sv[3] == 'aarti/rama' and sv[4] >= 2 and sv[5] and sv[6] == 0, sv)
         # searched from a shelf, the library looks on that shelf only, and finds a work by a line of a verse; a chip widens it
         ls3 = await ev("""(async () => { libPath = ['aarti']; show('library'); openSearch('lib'); const chips = [...document.querySelectorAll('#sIn .chip')].map(c => c.textContent);
             $('#q').value = 'jai ambe gauri'; await libSearch('jai ambe gauri'); const lines = [...document.querySelectorAll('#sRes .res .snip')].filter(x => /ambe gauri|अम्बे गौरी|अंबे गौरी/i.test(x.textContent)).length;   // its āratī by name (then not again by its line)

@@ -1,5 +1,5 @@
 """Śrī Rudram: source/<part>_raw.json (the printout's blocks) → ../text.txt (the settled text, one verse per mantra,
-with the parts, the sections and our topic headings).
+with the parts, the sections and our topic titles).
 
 The Devanagari is the page's own, with the PDF text layer's breaks mended (rudram_text.norm_deva) and the
 corrections below, each checked against the page image and the page's own transliteration

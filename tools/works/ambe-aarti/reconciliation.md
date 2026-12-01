@@ -1,7 +1,7 @@
 # Reconciliation: जय अम्बे गौरी
 
 ## Witnesses
-- **The book (base):** ५१ चालीसा संग्रह आरतियों सहित (Randhir Prakashan, Haridwar, 2000), pp. 177–178; scriptures-data `hinduism/chalisa/books/aarti-chalisa-sangrah/` (page images i-176, i-177), read on the page images, under the heading "आरती श्री दुर्गा जी की". The refrain and twelve stanzas, each in two printed lines (the halves of a line divided by a comma in the refrain's first line and in stanzas 6, 7 and 9, by nothing elsewhere), with the cue "जय." after every stanza but the first.
+- **The book (base):** ५१ चालीसा संग्रह आरतियों सहित (Randhir Prakashan, Haridwar, 2000), pp. 177–178; scriptures-data `hinduism/chalisa/books/aarti-chalisa-sangrah/` (page images i-176, i-177), read on the page images, under the title "आरती श्री दुर्गा जी की". The refrain and twelve stanzas, each in two printed lines (the halves of a line divided by a comma in the refrain's first line and in stanzas 6, 7 and 9, by nothing elsewhere), with the cue "जय." after every stanza but the first.
 - **Drik Panchang** (`hinduism/aarti/durga/ambe-aarti/printouts/drikpanchang/ambe-mata-aarti.html`, "Ambe Ji Ki Aarti"): the same twelve stanzas in the same order, each in four printed lines, with the cue "जय अम्बे गौरी" after each.
 - **Aarti Mala** (page image i-336, "श्री अम्बे जी की आरती", a printout carrying the indif.com watermark): the same āratī without the stanza तुम ही जग की माता, with some other wordings (मृदमद, गलमाला, कमलारानी, ज्योती, जो कोई नित गावे).
 

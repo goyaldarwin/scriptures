@@ -12,7 +12,7 @@ The base is the owner's copy of sanskritdocuments.org's text, which follows Gita
 - **Pādas.** Where the copy puts two pādas of a long metre on one line with a comma between them (6.12.44–45, 6.23.34–36, 7.2.31.2), the comma starts a new line: one line per pāda.
 - **Daṇḍas.** A verse's first half-śloka (16 syllables) that lacks its । gets it (16 places), as the book ends every half-śloka with ।; the last line ends with the verse's number, ॥N॥, by the library's standard; an opening maṅgala-śloka and a prose passage end with ॥.
 - **Closing words.** Each adhyāya's इति … अध्यायः is its last item, numbered as the book prints it, by the adhyāya: ॥५॥ (the copy: ॥ ०.५॥). At 2.3.27 the copy takes them for a verse; they are the closing words here too.
-- **Left out, not being the book's text:** the headers the copy prints over every adhyāya (॥ श्रीगणेशाय नमः ॥ ॥ श्रीगौरीशङ्कराभ्यां नमः ॥ …); its end-of-khaṇḍa lines (॥ इति श्रीशिवमहापुराणे … खण्डः समाप्तः, after 2.1.20, 2.2.43, 2.3.55, 2.4.20, 2.5.59) and end-of-saṃhitā lines; the headings अथ षष्ठी कैलाससंहिता प्रारभ्यते (6.1), अथ नन्दीश्वरावतारमाह (3.6.1) and अथ भैरवावतारमाह (3.8.1), where the book begins with the speaker (Kalyan scan pp. 72, 77); a proofreaders' credit (after 2.4.20); its variant readings (the two in its variant lists, and "(स भक्त्या)" in 6.8.35), by `docs/PLAYBOOK.md` §2: fix, don't annotate.
+- **Left out, not being the book's text:** the headers the copy prints over every adhyāya (॥ श्रीगणेशाय नमः ॥ ॥ श्रीगौरीशङ्कराभ्यां नमः ॥ …); its end-of-khaṇḍa lines (॥ इति श्रीशिवमहापुराणे … खण्डः समाप्तः, after 2.1.20, 2.2.43, 2.3.55, 2.4.20, 2.5.59) and end-of-saṃhitā lines; the titles अथ षष्ठी कैलाससंहिता प्रारभ्यते (6.1), अथ नन्दीश्वरावतारमाह (3.6.1) and अथ भैरवावतारमाह (3.8.1), where the book begins with the speaker (Kalyan scan pp. 72, 77); a proofreaders' credit (after 2.4.20); its variant readings (the two in its variant lists, and "(स भक्त्या)" in 6.8.35), by `docs/PLAYBOOK.md` §2: fix, don't annotate.
 - **Characters.** Zero-width joiners (श‍ृ, a web font's workaround for शृ, 721 verses) are removed; the text is NFC.
 
 ## Verses
@@ -51,7 +51,7 @@ Read from the owner's scans of Gita Press code 2223 (the Māhātmya to 2.5.59) a
 
 | Place | Choice |
 |---|---|
-| 1.1.0, 2.1.1.1, 2.4.1.1, 2.5.49.0, 3.1.0 | The opening's Hindi stands under the title page and headings, which the OCR ran into it: the paragraph is read on the page (code 2223 pp. 45, 1025; Kalyan p. 63), or starts at its first words. Kalyan prints the maṅgala-śloka in Sanskrit above the Hindi; only the Hindi is kept, as for every other opening. |
+| 1.1.0, 2.1.1.1, 2.4.1.1, 2.5.49.0, 3.1.0 | The opening's Hindi stands under the title page and titles, which the OCR ran into it: the paragraph is read on the page (code 2223 pp. 45, 1025; Kalyan p. 63), or starts at its first words. Kalyan prints the maṅgala-śloka in Sanskrit above the Hindi; only the Hindi is kept, as for every other opening. |
 | Code 2223 p. 322; Kalyan p. 291 | ह्रद (a lake: नाभि ह्रदके समान; ह्रदमें स्नान): the conjunct is this type's ह्र, the same glyph as in the Sanskrit निम्ननाभिह्रदां beside it. |
 | 2.5.59 (pp. 1065–1068) | दुन्दुभिनिर्ह्लाद: the conjunct is the ह्ल of प्रह्लाद on the same page. |
 | 6.22.13 | ह्रां ह्रीं ह्रूं ह्रैं ह्रौं ह्रः: each of the six bold bījas has the stroke of ह्र inside its bowl (Kalyan p. 430, read at 400 dpi). |

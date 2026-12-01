@@ -1,6 +1,6 @@
 """The Gita Press Sanskrit–English Rāmāyaṇa as kāṇḍas → sargas → verses (Sanskrit lines) and English paragraphs.
 
-Reading order on a page: full-width bands (sarga ends and headings, footnotes) divide it into regions;
+Reading order on a page: full-width bands (sarga ends and titles, footnotes) divide it into regions;
 in each region the left column, then the right.
 """
 import json, re, sys, collections

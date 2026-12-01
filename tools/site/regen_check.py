@@ -33,6 +33,7 @@ from concurrent.futures import ThreadPoolExecutor
 HERE = os.path.dirname(os.path.abspath(__file__)); REPO = os.path.dirname(os.path.dirname(HERE))
 WORKS = os.path.join(REPO, 'tools', 'works')
 sys.path.insert(0, WORKS); import export as EXPORT
+sys.path.insert(0, os.path.join(REPO, 'tools', 'settings')); from settings import AUDIO   # the numbers, by name
 
 # the scripts that make a work's text.txt (and its other source files) from data in its source/ folder, in the order they run
 GENERATORS = [('manas', ['make_appdata.py', 'make.py']), ('ramayan-aarti', ['make.py']), ('ramraksha', ['make.py']), ('sukhmani-sahib', ['make.py']),
@@ -128,9 +129,9 @@ def merges(only):
             m = re.search(r'lean ([\d.]+) s', json.load(open(os.path.join(src, 'to-hear.json'), encoding='utf-8')).get('why', ''))
             with tempfile.TemporaryDirectory() as tmp:
                 cp = os.path.join(tmp, 's'); shutil.copytree(src, cp, ignore=shutil.ignore_patterns('transcripts', 'placement'))
-                r = subprocess.run([sys.executable, os.path.join(REPO, 'tools', 'audio', 'alignment_merge.py'), cp, '--lean', m.group(1) if m else '0.6'], capture_output=True, text=True)
+                r = subprocess.run([sys.executable, os.path.join(REPO, 'tools', 'audio', 'alignment_merge.py'), cp, '--lean', m.group(1) if m else f"{AUDIO['lean_s']:g}"], capture_output=True, text=True)
                 if r.returncode: bad.append(f'{rel}: alignment_merge.py failed: {(r.stdout + r.stderr)[-300:]}'); continue
-                bad += [f'{rel}/{f}: differs from what alignment_merge.py makes (run it with --lean {m.group(1) if m else "0.6"})' for f in ('alignment.json', 'to-hear.json') + (('alignment-lines.json',) if os.path.exists(os.path.join(cp, 'alignment-lines.json')) else ())
+                bad += [f'{rel}/{f}: differs from what alignment_merge.py makes (run it with --lean {m.group(1) if m else AUDIO['lean_s']})' for f in ('alignment.json', 'to-hear.json') + (('alignment-lines.json',) if os.path.exists(os.path.join(cp, 'alignment-lines.json')) else ())
                         if not os.path.exists(os.path.join(src, f)) or not same(os.path.join(cp, f), os.path.join(src, f))]
     return bad
 

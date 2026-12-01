@@ -8,7 +8,7 @@
   "en": "Sanskrit Parayan"
  },
  "window": 6,
- "align": "anchors",
+ "placement": "anchors",
  "to_hear_only": "the to-hear list is the verses the checking stage of tools/audio/METHOD.md flags (to-hear.json, alignment_merge.py), not the verses the order rule moves",
  "status": "published"
 }

@@ -11,7 +11,7 @@ hinduism/veda/yajurveda/krishna-yajurveda/aranyaka/narayana-suktam/printouts/wik
       of https://sa.wikisource.org/wiki/महानारायणोपनिषत्: the sūkta is its anuvāka 13 and the first verse of 23, the śānti
       opens the page, the Gāyatrī is among its Gāyatrīs. The page holds the text twice (a run, then the same text line
       by line with {\\म्+} for ꣳ); the run is used.
-Kept: the mantra text only; the site's verse numbers and anuvāka headings are dropped.
+Kept: the mantra text only; the site's verse numbers and anuvāka titles are dropped.
 """
 import os, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(HERE, '..', '..'))

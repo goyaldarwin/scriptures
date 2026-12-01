@@ -40,7 +40,7 @@ Rebuild: `python3 tools/works/japji-sahib/source/make.py && python3 tools/works/
 | id | type | text |
 |---|---|---|
 | `mool` | mool (Mool Mantar) | ੴ ਸਤਿ ਨਾਮੁ ਕਰਤਾ ਪੁਰਖੁ … ਗੁਰ ਪ੍ਰਸਾਦਿ ॥ (four lines, as the PDF prints them) |
-| `jap` | heading | ॥ ਜਪੁ ॥ |
+| `jap` | title | ॥ ਜਪੁ ॥ |
 | `salok.open` | salok 1 | ਆਦਿ ਸਚੁ ਜੁਗਾਦਿ ਸਚੁ ॥ ਹੈ ਭੀ ਸਚੁ ਨਾਨਕ ਹੋਸੀ ਭੀ ਸਚੁ ॥੧॥ |
 | `p1` … `p38` | pauri 1–38 | the 38 pauris |
 | `salok.close` | salok 1 | ਸਲੋਕੁ ॥ ਪਵਣੁ ਗੁਰੂ ਪਾਣੀ ਪਿਤਾ … ਕੇਤੀ ਛੁਟੀ ਨਾਲਿ ॥੧॥ |

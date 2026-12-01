@@ -4,7 +4,7 @@ work takes (a taken verse's commentary comes from its own work).
 
     python3 tools/works/guru-granth-sahib/source/faridkot.py [--db <database.sqlite>]
 
-Copied as given, line by line: a verse's commentary is one piece per verse line (a heading line, or a line the Teeka
+Copied as given, line by line: a verse's commentary is one piece per verse line (a title line, or a line the Teeka
 leaves without a word, has an empty piece); a line's piece keeps the Teeka's own paragraphs (☬ in the database, a line
 break here). Its footnotes (the database's "reference", marked _¹_ … for the ⁽¹⁾ in the text) are the verse's notes.
 The only changes are the typing breaks the database carries from its legacy font (reconciliation.md §5): a private-use

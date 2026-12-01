@@ -1,7 +1,7 @@
 # Reconciliation: जय पार्वती माता
 
 ## Witnesses
-- **The book (base):** ५१ चालीसा संग्रह आरतियों सहित (Randhir Prakashan, Haridwar, 2000), p. 250, under the heading "आरती श्री पार्वती जी की"; scriptures-data `hinduism/chalisa/books/aarti-chalisa-sangrah/` (page image i-249), read on the page image. Eight printed lines, one stanza each (the first the refrain), each line's halves joined by a comma.
+- **The book (base):** ५१ चालीसा संग्रह आरतियों सहित (Randhir Prakashan, Haridwar, 2000), p. 250, under the title "आरती श्री पार्वती जी की"; scriptures-data `hinduism/chalisa/books/aarti-chalisa-sangrah/` (page image i-249), read on the page image. Eight printed lines, one stanza each (the first the refrain), each line's halves joined by a comma.
 - **Drik Panchang** (`hinduism/aarti/parvati/parvati-aarti/printouts/drikpanchang/parvati-mata-aarti.html`): the same refrain and seven stanzas in the same order, each in four lines, with the cue "जय पार्वती माता" after each; a typed copy with its own spellings.
 - **Aarti Mala** (page image i-348, an indif.com printout): the same version, one stanza per line, the first marked टेक; it has देव वधू and सारा मदमाता.
 

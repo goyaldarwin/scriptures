@@ -7,7 +7,7 @@
 | Where | Choice |
 |---|---|
 | frames shown twice | A line screenshotted more than once is typed once. |
-| frame 009, ध्यानम् | A heading on screen, not a verse: it is the topic before the dhyāna verse. |
+| frame 009, ध्यानम् | A title on screen, not a verse: it is the topic before the dhyāna verse. |
 | ślokas | A śloka ends at the line that carries its number (॥१॥ … ॥३८॥); `source/make.py` checks that the numbers run 1–38 in order. |
 | spacing | Runs of spaces are made one; the letters are the video's. |
 

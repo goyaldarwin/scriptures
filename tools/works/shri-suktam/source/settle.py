@@ -1,10 +1,10 @@
 """Śrī Sūkta: source/sri-suktam_raw.json (the shlokam.org page's blocks) → ../text.txt (the settled text: the fifteen
 ṛks of the sūkta (Ṛgveda khila 2.6), its phalaśruti, the verses in praise of Lakṣmī the page adds after them, and its
-closing, numbered 1–37 as the page prints them, with the sections and our topic headings).
+closing, numbered 1–37 as the page prints them, with the sections and our topic titles).
 
 The Devanagari is the page's own; the page has no svaras. Its transliteration is a second witness: every line is
-compared with it (tools/works/shlokam.py); here the two agree on every line. Then the page's headings are left out
-(`HEADING`) and the corrections below made (`FIX`), each recorded in ../reconciliation.md. The library's transliteration
+compared with it (tools/works/shlokam.py); here the two agree on every line. Then the page's titles are left out
+(`PAGE_TITLES`) and the corrections below made (`FIX`), each recorded in ../reconciliation.md. The library's transliteration
 is made by the exporter (tools/text/standard.py).
 Run: python3 settle.py   (then python3 tools/works/export.py shri-suktam)
 """
@@ -13,8 +13,8 @@ HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.jo
 import shlokam, textfile
 
 WITNESS = set()
-# an editor's heading on the page, not recited: our topics name these places
-HEADING = {'16': 'फलश्रुतिः', '17': 'स्तोत्रम्'}
+# an editor's title on the page, not recited: our topics name these places
+PAGE_TITLES = {'16': 'फलश्रुतिः', '17': 'स्तोत्रम्'}
 FIX = [
     ('17', 'पद्म ऊरु पद्माक्षी', 'पद्म ऊरु पद्माक्षि'),     # the vocative, as पद्मदलायताक्षि (24)
     ('17', 'भजस्व पद्माक्षी', 'भजस्व पद्माक्षि'),
@@ -32,7 +32,7 @@ def item(id_, s, y, n, v):
     return {'id': id_, 'p': 0, 's': s, 'y': y, 'n': n, 'v': v}
 
 if __name__ == '__main__':
-    L = shlokam.settled(os.path.join(HERE, 'sri-suktam_raw.json'), HEADING, WITNESS, FIX)
+    L = shlokam.settled(os.path.join(HERE, 'sri-suktam_raw.json'), PAGE_TITLES, WITNESS, FIX)
     assert list(L) == [str(k) for k in range(1, 38)]
     I = []
     for k in range(1, 38):

@@ -12,6 +12,17 @@ the Sukhmani Sahib's converter (`tools/works/sukhmani-sahib/source/gurmukhi.py`;
 space inside a number mark). Every line converts; the characters used are the 35 letters, the vowel signs, tippi, bindi,
 visarga, the pairin ਰ ਹ ਵ, ੑ (udaat, the half ਹ), ੵ (yakash), ੴ and the Gurmukhi digits.
 
+**Title lines.** The database types each line: 1 Manglacharan, 2 Sirlekh, 3 Rahao, 4 Pankti. A title line names the
+raag, the writer or the form of what follows (ਆਸਾ ਮਹਲਾ ੧ ॥, ਸਲੋਕੁ ਮਃ ੩ ॥, ਪਉੜੀ ॥). The database types 219 title lines
+as ordinary lines (ਸਿਰੀਰਾਗੁ ਮਹਲੁ ੧ ॥; the titles of the Bhagats' bani in most raags, ਰਾਗੁ ਗਉੜੀ ਭਗਤਾਂ ਕੀ ਬਾਣੀ ॥;
+ਦੇਵਗੰਧਾਰੀ ੫ ॥ twelve times; ਪਉੜੀ ੫ ॥; ਸਵਈਏ ਮਹਲੇ ਪਹਿਲੇ ਕੇ ੧ ॥; ਝੋਲਨਾ ॥, ਸੋਰਠੇ ॥). They are listed by the
+database's line id in `source/unmarked-title-lines.json`, and `shabados.units` reads each as a title line, refusing a
+listed line whose text or type is not as listed. The list was made by reading every line the database does not type as
+a title and that is made only of the words its title lines use, or has one or two words, or is mostly such words; each
+of the 219 stands first in its unit or straight after a title line. No script decides from a line's words whether it is
+a title line: the verse titles, the title lines the aligner leaves out and a verse's type all read the type.
+Not listed: a closing count on a line of its own (ਸਤ ਚਉਪਦੇ ਮਹਲੇ ਚਉਥੇ ਕੇ ॥, Ang 96), which names nothing that follows.
+
 ## 2. What is left out of the database's lines
 
 - **The vishraams** `;` `.` `,` (76,737 pause marks added for reading aloud; the Granth does not print them), as in the
@@ -19,11 +30,11 @@ visarga, the pairin ਰ ਹ ਵ, ੑ (udaat, the half ਹ), ੵ (yakash), ੴ an
 - **The spacer `Ø`** (111 places): a blank glyph the legacy fonts put under a bindi or tippi before a bihari (ˆØI); the
   letter is written with its bihari and nasal in Unicode order (ਪਾਈਂ). A tippi with a bihari (ਥਿਤੀੰ) is written bihari
   first, as every vowel sign comes before its nasal sign in this library.
-- **The small numerals under some headings** (36 headings: ਗਉੜੀ₂ ਮਹਲਾ ੫ ॥, ਆਸਾ ਮਹਲਾ ੫ ਪੰਚਪਦੇ₃ ॥, ਗਉੜੀ ਕਬੀਰ ਜੀ ਤਿਪਦੇ₁₅ ॥):
-  the Granth prints them small under a word of the heading, as the count of the shabads of that kind that follow (the
+- **The small numerals under some titles** (36 titles: ਗਉੜੀ₂ ਮਹਲਾ ੫ ॥, ਆਸਾ ਮਹਲਾ ੫ ਪੰਚਪਦੇ₃ ॥, ਗਉੜੀ ਕਬੀਰ ਜੀ ਤਿਪਦੇ₁₅ ॥):
+  the Granth prints them small under a word of the title, as the count of the shabads of that kind that follow (the
   Darpan's own note at Ang 356: "ਲਫ਼ਜ਼ 'ਪੰਚਪਦੇ' ਦਾ ਹੇਠਲਾ ਅੰਕ … ਦੱਸਦਾ ਹੈ ਕਿ ਇਹ ਸ਼ਬਦ ਗਿਣਤੀ ਵਿਚ …"). They are not read
-  as part of the heading, Unicode has no small Gurmukhi numerals, and written full-size in the line they would read as
-  part of it (ਗਉੜੀ ੨ ਮਹਲਾ ੫); so the heading is written without them. The Faridkot Teeka prints these headings without
+  as part of the title, Unicode has no small Gurmukhi numerals, and written full-size in the line they would read as
+  part of it (ਗਉੜੀ ੨ ਮਹਲਾ ੫); so the title is written without them. The Faridkot Teeka prints these titles without
   them; the Darpan sets them as small glyphs in some.
 
 ## 3. The text against its witnesses (`source/check.py`, every difference in `source/differences.tsv`)
@@ -59,8 +70,8 @@ Decisions (PLAYBOOK §2: the base edition stays unless its reading is clearly an
 The database's 5,549 units are its display units, not always the Granth's shabads. A verse here is one shabad, or one
 pauri or salok of a composition (README.md, "Structure"); the choices:
 
-- A heading the database puts at the end of the unit before its shabad (Sarang, Ang 1230; Bilaval, Ang 829) goes to its
-  shabad; a unit of headings only (ਰਾਗੁ ਆਸਾ ਮਹਲਾ ੩ ਪਟੀ ॥) joins the verse after it.
+- A title the database puts at the end of the unit before its shabad (Sarang, Ang 1230; Bilaval, Ang 829) goes to its
+  shabad; a unit of titles only (ਰਾਗੁ ਆਸਾ ਮਹਲਾ ੩ ਪਟੀ ॥) joins the verse after it.
 - Four chhants the database cuts into their stanzas and saloks (ਡਖਣੇ) are one verse each again, as the Granth numbers
   them: Sri Raag `80.1`, Vadhans `577.1`, Jaitsri `704.1`, Ramkali `926.1`.
 - Banis the database keeps whole although the Granth numbers each pauri or salok are cut at every number: Kabir's
@@ -85,19 +96,19 @@ a private-use code for a hora (U+F02B, 16 places → ੋ) and for a bindi (U+F02
 zero-width non-joiner dropped, the addak typed as ~ before its letter (~ → ੱ, 7) and one word left in the legacy
 encoding (qMU → ਤੂੰ). Its paragraph mark ☬ is a line break; its footnotes (_¹_ …) are the verse's notes.
 
-## 6. Writers and Angs (`source/make.py` → `views.json`)
+## 6. Writers and Angs (`source/make.py` → `partitions.json`)
 
 - **A verse's writer** is the database's writer of its unit (every verse's units have one writer; the taken Japji and
-  Sukhmani Sahib, the database's Guru Nanak Dev Ji and Guru Arjan Dev Ji). Where a verse's own heading names a Mahala and
-  the database names a Bhagat, the heading is the Granth's word and wins: `326.1` (ਗਉੜੀ ਕਬੀਰ ਜੀ ਕੀ ਨਾਲਿ ਰਲਾਇ ਲਿਖਿਆ ਮਹਲਾ ੫,
+  Sukhmani Sahib, the database's Guru Nanak Dev Ji and Guru Arjan Dev Ji). Where a verse's own title names a Mahala and
+  the database names a Bhagat, the title is the Granth's word and wins: `326.1` (ਗਉੜੀ ਕਬੀਰ ਜੀ ਕੀ ਨਾਲਿ ਰਲਾਇ ਲਿਖਿਆ ਮਹਲਾ ੫,
   the database's Bhagat Kabir Ji), `1136.3` (ਭੈਰਉ ਮਹਲਾ ੫, Bhagat Kabir Ji) and `1253.3` (ਸਾਰੰਗ ਮਹਲਾ ੫ ਸੂਰਦਾਸ, Bhagat
-  Surdas Ji) are Guru Arjan Dev Ji's. A vaar's heading names the vaar's writer, not its saloks', so it does not count
+  Surdas Ji) are Guru Arjan Dev Ji's. A vaar's title names the vaar's writer, not its saloks', so it does not count
   (the Vaars of Sri Raag, Bihagra, Vadhans, Maru, Sarang and Malar open with another Guru's salok).
 - **The Raagmala** (`1429.13`) is in no writer's list: the Granth names no writer for it; the database's "Poet Alam" is
   an attribution, not the text's.
 - **Names:** the database's, in Gurmukhi as it types them; in English its plain spelling (Guru Amar Das Ji and Guru Ram
   Das Ji in two words, Bhagat Bhikhan, Bhatt Jalap, Bhatt Kirat); in Hindi the same names in Devanagari. Four groups:
-  the Gurus (by Mahala; Guru Tegh Bahadur Ji is Mahala 9), the Bhagats, the Bhatts, and Satta and Balwand with Baba
-  Sundar.
+  the Gurus (by Mahala; Guru Tegh Bahadur Ji is Mahala 9), the Bhagats, the Bhatts, and Rai Balvand and Satta with Baba
+  Sundar Ji.
 - **An Ang** opens at the verse its first line is in, from the database's Ang of every line (the taken banis' lines
   matched one by one with the database's, as `check.py` proves them equal).

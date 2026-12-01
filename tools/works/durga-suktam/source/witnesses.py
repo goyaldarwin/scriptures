@@ -8,9 +8,9 @@ hinduism/veda/yajurveda/krishna-yajurveda/aranyaka/durga-suktam/printouts/wikiso
       mantras 1–6 are in its 6.1.11 (it has no mantra 7, गोभिर्जुष्टम्), the Gāyatrī in its 6.1.6. Its private-use
       characters are read as tools/works/sukta_witness.py → PUA says.
   महानारायणोपनिषत्.wiki.txt   Sanskrit Wikisource, the Mahānārāyaṇa Upaniṣad (Āndhra recension, unaccented), raw wikitext
-      of https://sa.wikisource.org/wiki/महानारायणोपनिषत्: mantras 1–7 are its anuvāka 2 (its heading "दुर्गा सूक्तम्" after
+      of https://sa.wikisource.org/wiki/महानारायणोपनिषत्: mantras 1–7 are its anuvāka 2 (its title "दुर्गा सूक्तम्" after
       mantra 1 is dropped), the Gāyatrī among its Gāyatrīs. The page holds the text twice; the first run is used.
-Kept: the mantra text only; the site's verse numbers, labels and headings are dropped.
+Kept: the mantra text only; the site's verse numbers, labels and titles are dropped.
 """
 import os, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(HERE, '..', '..'))

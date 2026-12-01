@@ -16,7 +16,7 @@ Shelf: हिन्दू धर्म › वेद › यजुर्वे�
 The folder's format: `tools/works/README.md`.
 - `meanings/hi/scriptures.json`, `meanings/en/scriptures.json`: our meanings, with footnotes (`notes`).
 - `source/extract.py <dir>` → `source/ts-1.5.3_raw.txt`: the passage from the page's raw wikitext (its private-use font characters read as `tools/works/sukta_witness.py` → `PUA` says). Run it again only if the page changes.
-- `source/settle.py` → `text.txt`: one item per ṛk, its lines at the page's daṇḍas, the recording's ॐ and closing śānti, our topic headings; `tools/site/regen_check.py` runs it. The export writes it by the library's standard (ꣳ, a Yajurveda text) and makes the transliteration (PLAYBOOK §3).
+- `source/settle.py` → `text.txt`: one item per ṛk, its lines at the page's daṇḍas, the recording's ॐ and closing śānti, our topic titles; `tools/site/regen_check.py` runs it. The export writes it by the library's standard (ꣳ, a Yajurveda text) and makes the transliteration (PLAYBOOK §3).
 - `source/witnesses.py <dir>` → `source/witness/wikisource-ts.txt`, and `source/check.py`: proves the text keeps the page's words and svaras (`tools/works/sukta_witness.py`, shared by the six Sūktas).
 - `audio/soul-sadhana/`: `source.json`, `recordings.json`, `transcripts/`.
 

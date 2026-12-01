@@ -43,7 +43,7 @@ Gosht, 938.2–946.6, 75 min, 63%); in each, the first singings of the verses co
 
 ## Sehaj Path Kirtan's tracks
 
-Each track starts at the heading of the banis its title names (`../kirtan_recordings.py`, `SPK`); the four over 40 minutes
+Each track starts at the title of the banis its title names (`../kirtan_recordings.py`, `SPK`); the four over 40 minutes
 (34, 35, 37, 38) are aligned in overlapping 8-minute pieces. The Raag Mala (1429.13) is in none.
 
 | Track | Video | Items | Banis |

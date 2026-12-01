@@ -33,7 +33,7 @@ Re-run: `python3 extract_trace.py && python3 survey_shapes.py && python3 build_g
 | Uttara | 111 (111) | 2 | 3216 | 19 | 169 |
 | **total** | **645** (645) | **3** | **21228** | **223** | **1413** |
 
-Every sarga count matches Gita Press (Bāla 77, Ayodhyā 119, Araṇya 75 + 1 prakṣipta after sarga 56, Kiṣkindhā 67, Sundara 68, Yuddha 128, Uttara 111 + 2 prakṣipta after sarga 59). The sarga order also matches the PDF bookmarks one-to-one (the n-th heading has the n-th bookmark, on the same page). Footnote count counts a note once per paragraph it is attached to.
+Every sarga count matches Gita Press (Bāla 77, Ayodhyā 119, Araṇya 75 + 1 prakṣipta after sarga 56, Kiṣkindhā 67, Sundara 68, Yuddha 128, Uttara 111 + 2 prakṣipta after sarga 59). The sarga order also matches the PDF bookmarks one-to-one (the n-th title has the n-th bookmark, on the same page). Footnote count counts a note once per paragraph it is attached to.
 
 ## Method
 
@@ -44,7 +44,7 @@ Every sarga count matches Gita Press (Bāla 77, Ayodhyā 119, Araṇya 75 + 1 pr
 5. **Logical order rebuilt** (decode.py): a pre-base ि is written after the consonant cluster that follows it (half forms + base); a reph drawn after its syllable is written as र् at the syllable start; combined glyphs split accordingly; dotted circles and the dummy mark dropped; NFC.
 6. **Round trip of the whole book.** Every Devanagari run (text between two Times characters, cut at line breaks: 664,983 runs) was decoded and then shaped again with the reference font: the glyph-id sequence equals the PDF's in all runs but 8. Those 8 are the last word of Uttara sarga titles (pp2199, 2209, 2215, 2221, 2228, 2231, 2237, 2239; p2203 is a ninth, split by the font style): the e-book closed its bold before the final ा, so the page prints ा on a dotted circle ("देन◌ा"); it decodes to the plain word (देना).
 7. **Times New Roman** text (spaces, ‘ ’ — , ; : ! ? ( ) [ ] / * ½, a few Latin words) is taken from its ToUnicode: its 103 glyph ids map one-to-one to code points.
-8. **Bold** Devanagari is drawn fill+stroke and reported with fill alpha 0; that is used only to recognise headings and titles. **Links** (blue text) tie footnote numbers and markers.
+8. **Bold** Devanagari is drawn fill+stroke and reported with fill alpha 0; that is used only to recognise titles and titles. **Links** (blue text) tie footnote numbers and markers.
 9. **Lines and paragraphs.** A line ends where the pen jumps back left or moves >12pt vertically. A space at a line end is not drawn, so lines are joined with a space — except after a hyphen, after an em dash, or before an em dash (mid-line the text never has a space there: "—x" 3,700 times vs "— x" 306; "x—" 3,863 vs "x —" 3). Paragraphs are cut only at verse marks, not at indentation (the e-book often starts an indented line in mid-sentence where the printed book turned a page).
 
 ## Checks run
@@ -107,8 +107,8 @@ All corrections are logged in `anomalies.json` (fixes_*) and, for C, in the para
 - **Footnote markers** stay in the paragraph text as printed: superscript * or digits glued to the word (e.g. "श्लोकरूप*", "स्थान१"); in three places in Uttara 36 (p2209) the markers are full-size digits ("युग्मोंसे१ … मूर्ति२ … दशाओंसे३"). One marker is a Latin "2" (p108 "मूर्च्छनाके2").
 - **Half-verse marks** are kept as printed: "॥ २५ १/२ ॥" (superscript 1, subscript 2 → "१/२"), "॥ ७१/२ ॥" (no space, Kiṣkindhā 51–52), and "॥ ५६½ ॥" with the Times ½ (79 marks in Uttara 35–49). `half` is true for all of them.
 - **Marks printed without a number** ("॥" alone): mark kept as "॥", `mark_inferred: true`, `from` = previous verse + 1, `to` = next printed verse − 1 (at least `from`; one verse each when several follow each other). One last paragraph has no mark at all (`mark: ""`, Yuddha 125, p2045).
-- **Sarga notes:** a note whose marker is on the heading, title or colophon is in the sarga's `notes` (Ayodhyā 101, Araṇya prakṣipta, Yuddha 105 title, Uttara prakṣipta 1). Prakṣipta sargas carry `"prakshipta": true` and stand in their place.
-- **Colophons** are kept as printed, joined to one line; the Gita Press heading/colophon misprints listed below are not corrected.
+- **Sarga notes:** a note whose marker is on the title, title or colophon is in the sarga's `notes` (Ayodhyā 101, Araṇya prakṣipta, Yuddha 105 title, Uttara prakṣipta 1). Prakṣipta sargas carry `"prakshipta": true` and stand in their place.
+- **Colophons** are kept as printed, joined to one line; the Gita Press title/colophon misprints listed below are not corrected.
 
 ## Anomalies in the book (all kept as printed unless said otherwise)
 
@@ -766,14 +766,14 @@ Most gaps are one verse missing between two printed marks (e.g. "५ ६ ८"): 
 - p2249 Uttara 49: …ह मेरा दिया हुआ अर्घ्य ग्रहण करो और ⟂ निश्चिन्त एवं निर्भय हो जाओ। अ…
 - p2263 Uttara 55: …वे राजर्षिको लक्ष्य करके बोलने लगे— ⟂ ‘भूपाल निमे! तुमने मेरी अवहेलन…
 
-### Headings, titles, colophons
+### Titles, titles, colophons
 
 - Colophon numbers: p2294 Uttara 65 has the colophon "छाछठवाँ सर्ग … ॥ ६६॥" and p2298 Uttara 66 has "पैंसठवाँ सर्ग … ॥ ६५॥" (swapped); p2381 Uttara 101: "एक सौ एकवाँ सर्ग पूरा हुआ॥ १०२ ॥".
 - p1065: colophon misspelt: "इस प्रकार श्रीवाल्मीकिनिर्मित आर्षरामयाण आदिकाव्यके किष्किन्…" (kept)
 - p1892: colophon misspelt: "इस प्रकार श्रीवाल्मीकिर्निमित आर्षरामायण आदिकाव्यके युद्धकाण…" (kept)
-- p182 and p190 (Bāla 24, 27): the colophon is set in the 21.25pt heading size (recognised by its text).
+- p182 and p190 (Bāla 24, 27): the colophon is set in the 21.25pt title size (recognised by its text).
 - p2277 Uttara prakṣipta 2: the title is not bold (delimited with the bookmark text).
-- The Araṇya prakṣipta heading is "प्रक्षिप्त सर्ग" (15pt bold, p946); Uttara ones "प्रक्षिप्त सर्ग १", "प्रक्षिप्त सर्ग २" (pp2274, 2277). Their colophons read "…प्रक्षिप्त सर्ग पूरा हुआ॥" (Araṇya, no number) and "॥ १॥", "॥ २॥".
+- The Araṇya prakṣipta title is "प्रक्षिप्त सर्ग" (15pt bold, p946); Uttara ones "प्रक्षिप्त सर्ग १", "प्रक्षिप्त सर्ग २" (pp2274, 2277). Their colophons read "…प्रक्षिप्त सर्ग पूरा हुआ॥" (Araṇya, no number) and "॥ १॥", "॥ २॥".
 
 **Titles that differ from the PDF bookmarks** (page text kept; in every case the bookmark is the one with the slip):
 
@@ -812,7 +812,7 @@ After rules A–E and C the machine screen finds no further non-word patterns. S
 
 ## Front matter (frontmatter.json)
 
-- pp2–3 are images (no text). नम्र निवेदन pp4–14 (71 blocks, 13 of them notes); विषय-सूची pp15–52 (contents; only its page range is recorded — its entries are the sarga titles and the PDF bookmarks); पाठविधि pp53–66 (blocks); माहात्म्य chapters 1–5 pp67–92, each with heading, title, blocks, verse paragraphs and colophon. The same decoding and corrections apply. Front-matter blocks are separated by indentation, which is good enough for reading but was not proof-read paragraph by paragraph.
+- pp2–3 are images (no text). नम्र निवेदन pp4–14 (71 blocks, 13 of them notes); विषय-सूची pp15–52 (contents; only its page range is recorded — its entries are the sarga titles and the PDF bookmarks); पाठविधि pp53–66 (blocks); माहात्म्य chapters 1–5 pp67–92, each with title, title, blocks, verse paragraphs and colophon. The same decoding and corrections apply. Front-matter blocks are separated by indentation, which is good enough for reading but was not proof-read paragraph by paragraph.
 - Māhātmya numbering as printed has gaps and a repeat (ch.1 jumps 30→34 and ends “४२-४३”; ch.4 has “१५” then “१५ १/२”, “४४ १/२” twice and “४५-४५”); bare ॥ marks there are kept as separate paragraphs with `from: null`.
 
 ## Unresolved / for the owner

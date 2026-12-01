@@ -22,7 +22,7 @@ The base is the owner's Gita Press e-books (codes 32–37). Every change below i
 ## What is left out
 - The pictures and their captions; the Gītā verse printed under a picture (Udyoga 7); the tables of verse counts after the Vana and Virāṭa parvas and at the end; the Bhārata-sāvitrī printed on the last page of each volume (it is in the text at Svargārohaṇa 5.60–64); the "श्रवण-महिमा" printed after the Droṇaparva, which repeats its last adhyāya's last three verses.
 - The Sanskrit closing words of Udyoga 95, which the book does not print (its Hindi closing words are there): the adhyāya has no `iti` item.
-- The book's bracketed headings inside a few long dākṣiṇātya passages (95) are not shown yet (they need English).
+- The book's bracketed titles inside a few long dākṣiṇātya passages (95) are not shown yet (they need English).
 
 ## Hindi and notes
 - Copied as printed; each paragraph under the last verse its mark names (27 marks name a verse its paragraph does not follow, a misprint of the mark: the paragraph stays under the verse it follows, its mark as printed); a paragraph printed before its verse ends joins the next one (the Vālmīki Rāmāyaṇa's rule). A paragraph after the last verse of an adhyāya with its verse still running on (4) goes under the verses before it.

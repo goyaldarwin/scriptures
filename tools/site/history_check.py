@@ -4,7 +4,9 @@ request, or the previous main) and fails when
 
   - a work on the shelf (library/index.json) is gone, unless library/removed.json lists it under `works`;
   - a verse id of a work is gone, unless the work's work.json maps it in `renamed` (old id → new id) or lists it in
-    `removed` (a verse taken out on purpose; its id is never used again).
+    `removed` (a verse taken out on purpose; its id is never used again);
+  - a partition of a work (a reading plan, a grouping) is gone, unless library/removed.json lists it under `partitions`
+    ({work id: [partition ids]}).
 
     python3 tools/site/history_check.py <git ref or commit>      (default: origin/main)
 """
@@ -27,6 +29,7 @@ def main():
     new_idx = json.load(open(os.path.join(REPO, 'library', 'index.json'), encoding='utf-8'))
     old_w = {n['work']: n.get('path') for n in works(old_idx)}; new_w = {n['work']: n.get('path') for n in works(new_idx)}
     rp = os.path.join(REPO, 'library', 'removed.json'); retired = set(json.load(open(rp, encoding='utf-8')).get('works', {})) if os.path.exists(rp) else set()
+    dropped = json.load(open(rp, encoding='utf-8')).get('partitions', {}) if os.path.exists(rp) else {}
     bad = [f'work {w} is gone from the shelf (list it in library/removed.json → works if that is meant)' for w in old_w if w not in new_w and w not in retired]
     n = 0
     for wid, path in old_w.items():
@@ -37,8 +40,11 @@ def main():
         keep = {x['id'] for x in b['items']} | set(b.get('renamed') or {}) | set(b.get('removed') or [])
         lost = [x['id'] for x in a['items'] if x['id'] not in keep]; n += len(a['items'])
         if lost: bad.append(f"{wid}: {len(lost)} verse ids are gone, e.g. {lost[:5]} (map them in work.json → renamed, or list them in removed)")
+        # a reader's chosen reading plan, and a writer's or a bani's reading he has open, are kept by the partition's id
+        gone = sorted(q['id'] for q in a.get('partitions', []) if q['id'] not in {x['id'] for x in b.get('partitions', [])} and q['id'] not in (dropped.get(wid) or []))
+        if gone: bad.append(f"{wid}: the partitions {gone} are gone (a reading plan or a grouping readers have chosen; list them in library/removed.json → partitions if that is meant)")
     if bad:
         print('FAIL: ids that readers\' bookmarks, notes, places and audio times point at would be lost:'); [print('  ' + b) for b in bad]; sys.exit(1)
-    print(f'history check: every work and all {n} verse ids of {ref} are still here (or renamed / removed on purpose)')
+    print(f'history check: every work, every partition and all {n} verse ids of {ref} are still here (or renamed / removed on purpose)')
 
 if __name__ == '__main__': main()

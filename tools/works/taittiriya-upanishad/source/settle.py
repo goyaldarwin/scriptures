@@ -1,10 +1,10 @@
 """Taittirīya Upaniṣad: source/taittiriya_raw.json (the shlokam.org page's blocks) → ../text.txt (the settled text: one
 item per paragraph of an anuvāka, as the page and the tradition number them, with the vallīs' śānti pāṭhas and closing
-words, the parts, the sections and our topic headings).
+words, the parts, the sections and our topic titles).
 
 The Devanagari is the page's own. Its transliteration is a second witness: every line is compared with it (`WITNESS`
 names the lines where the two write the sāman's pluta differently, the only differences). Then the corrections below
-(`FIX`), each recorded in ../reconciliation.md, and the page's own headings (an editor's titles, not the Upaniṣad's
+(`FIX`), each recorded in ../reconciliation.md, and the page's own titles (an editor's titles, not the Upaniṣad's
 words) are left out. The transliteration of the library is made by the exporter (tools/text/standard.py).
 Run: python3 settle.py   (then python3 tools/works/export.py taittiriya-upanishad)
 """
@@ -12,8 +12,8 @@ import json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE); sys.path.insert(0, os.path.join(HERE, '..', '..')); import textfile
 from taittiriya_text import tr2deva, key
 
-# ---- the page's first line is an editor's heading in these blocks (not recited); our topics replace them ----
-HEADING = {'1.1.1': 'प्रथमा शीक्षावल्ली', '1.2.1': 'शिक्षाशास्त्रार्थसङ्ग्रहः', '1.3.1': 'संहितोपासनम्',
+# ---- the page's first line is an editor's title in these blocks (not recited); our topics replace them ----
+PAGE_TITLES = {'1.1.1': 'प्रथमा शीक्षावल्ली', '1.2.1': 'शिक्षाशास्त्रार्थसङ्ग्रहः', '1.3.1': 'संहितोपासनम्',
            '1.4.1': 'मेधादिसिद्ध्यर्था आवहन्तीहोममन्त्राः', '1.5.1': 'व्याहृत्युपासनम्',
            '1.6.1': 'मनोमयत्वादिगुणकब्रह्मोपासनया स्वाराज्यसिद्धिः', '1.7.1': 'पृथिव्याद्युपाधिकपञ्चब्रह्मोपासनम्',
            '1.8.1': 'प्रणवोपासनम्', '1.9.1': 'स्वाध्यायप्रशंसा', '1.10.1': 'ब्रह्मज्ञ्यानप्रकाशकमन्त्रः', '1.11.1': 'शिष्यानुशासनम्',
@@ -78,7 +78,7 @@ def blocks():
     L = {}
     for b in B:
         v = list(b['v'])
-        if b['ref'] in HEADING: assert v[0] == HEADING[b['ref']], (b['ref'], v[0]); v = v[1:]
+        if b['ref'] in PAGE_TITLES: assert v[0] == PAGE_TITLES[b['ref']], (b['ref'], v[0]); v = v[1:]
         L[b['ref']] = '\n'.join(v)
     for ref, a, b_ in FIX:
         assert L[ref].count(a) == 1, (ref, a)
@@ -97,7 +97,7 @@ def house(text):
     return [x for x in out if x]
 
 ORD = ['प्रथम', 'द्वितीय', 'तृतीय', 'चतुर्थ', 'पञ्चम', 'षष्ठ', 'सप्तम', 'अष्टम', 'नवम', 'दशम', 'एकादश', 'द्वादश']
-# one topic per anuvāka, in our words (the page's headings are not copied)
+# one topic per anuvāka, in our words (the page's titles are not copied)
 THEME = {
     1: [('शान्तिपाठ: देवताओंसे कल्याणकी प्रार्थना', 'Shanti paath: a prayer to the gods for welfare'),
         ('उच्चारणकी शिक्षा', 'The science of pronunciation'),
@@ -167,7 +167,7 @@ def build():
                     topics.append({'id': r, 'hi': '%s अनुवाक — %s' % (ORD[a - 1], h), 'en': 'Anuvak %d — %s' % (a, e)})
                 if tail:
                     # the सह नाववतु the page prints again after vallīs 2 and 3 is not an item: the recording does not
-                    # sing it there (PLAYBOOK §11; reconciliation.md, "Structure")
+                    # sing it there (PLAYBOOK §3; reconciliation.md, "Structure")
                     I.append(item('iti.%d' % v, p, 'iti.%d' % v, 'iti', '', tail[:1]))
     assert [x['id'] for x in I].count('2.0.2') == 0 and len({x['id'] for x in I}) == len(I)
     return I, topics

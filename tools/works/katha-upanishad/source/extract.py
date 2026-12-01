@@ -26,13 +26,13 @@ def main(pdf):
     txt = subprocess.run(['pdftotext', '-layout', pdf, '-'], check=True, capture_output=True).stdout.decode('utf-8')
     L = txt.split('\n')
     # Each mantra's transliteration ends with its number, "|| 1.3.4||". The lines before it, back to the last
-    # Devanagari (legacy) line or English line, are its transliteration. (Headings group some mantras: "1.3.3 & 4:".)
+    # Devanagari (legacy) line or English line, are its transliteration. (Titles group some mantras: "1.3.3 & 4:".)
     out, buf = {}, []
     body = next(i for i, l in enumerate(L) if HEAD.match(l) and 'Sacrifice' in l and i > 300)   # past the contents
     for l in L[body:]:
         s = l.strip()
         if not s or s.isdigit(): continue                 # blank, or a page number
-        if LEGACY.search(s) or re.search('[A-Z]', s): buf = []; continue   # Devanagari; English (headings, word-by-word, prose)
+        if LEGACY.search(s) or re.search('[A-Z]', s): buf = []; continue   # Devanagari; English (titles, word-by-word, prose)
         m = re.search(r'\|\|\s*(\d\.\d\.\d+)\s*\|\|\s*$', s)
         buf.append(decode(s))
         if m:

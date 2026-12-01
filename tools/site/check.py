@@ -1,10 +1,11 @@
 """Every check before a commit, in one command, side by side: the build first, then the regeneration check, the history
-check, the smoke test and the UX test (in shards) at once. Each check is the same script the CI runs; this only runs
+check, the proofs (tools/settings/prove.py), the tests of the tools (tool_test.py), the smoke test and the UX test (in
+shards) at once. Each check is the same script the CI runs; this only runs
 them together and gates on their exit codes.
 
-    python3 tools/site/check.py              everything (a few minutes; the UX test alone, unsharded, takes longest)
-    python3 tools/site/check.py --fast       the build, regen_check and history_check only (data changes: about 30 s,
-                                             a few once regen_check has passed here and only some works changed);
+    python3 tools/site/check.py              everything (about 30 minutes on a 2-core machine)
+    python3 tools/site/check.py --fast       the build, regen_check, history_check, the proofs and the tool tests only (data
+                                             changes: a few minutes once regen_check has passed here and only some works changed);
                                              the browser tests still run in CI on the pull request
     python3 tools/site/check.py --works a,b  the build, regen_check, history_check, the smoke test, and the UX test's
                                              per-work checks for these works only (a change to their data, not the app)
@@ -41,7 +42,8 @@ def main(argv):
         name, rc, dt, log = run('build', ['tools/site/build.py'])
         print(f'{"ok  " if rc == 0 else "FAIL"} build  {dt:5.0f} s', flush=True)
         if rc: print(open(log).read()[-3000:]); sys.exit('CHECKS FAILED: build')
-        jobs = [('regen_check', ['tools/site/regen_check.py']), ('history_check', ['tools/site/history_check.py'])]
+        jobs = [('regen_check', ['tools/site/regen_check.py']), ('history_check', ['tools/site/history_check.py']),
+                ('prove', ['tools/settings/prove.py']), ('tool_test', ['tools/site/tool_test.py'])]
     if not fast:
         jobs.append(('smoke_test', ['tools/site/smoke_test.py']))
         if quick: jobs.append(('ux_test', ['tools/site/ux_test.py', '--sample', QUICK]))

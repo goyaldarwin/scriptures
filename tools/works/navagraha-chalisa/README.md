@@ -14,4 +14,4 @@ Verse types: the Mānas's own (`do` dohā, `cau` chaupāī).
 - **Hierarchy:** one part (`chalisa`) › three sections: the opening dohās (`chalisa-do`), the chaupāīs (`chalisa-cau`), the closing dohās (`chalisa-ant`) › verses.
 - **Numbering:** the 40 chaupāīs are numbered 1–40 and cited by it ("Chaupai 12"); the four dohās have no number of their own and are cited by their section ("Opening · Doha", "Closing · Doha").
 - **Ids:** as the Gaṇeśa Chālīsā's (`chalisa.do1`, `chalisa.cau1` …).
-- **Topics:** the book's own headings, two planets to a topic: the Sun and the Moon, Mars and Mercury, Jupiter and Venus, Saturn, Rāhu and Ketu, and the fruit of the prayer. **Reading plans:** none.
+- **Topics:** the book's own titles, two planets to a topic: the Sun and the Moon, Mars and Mercury, Jupiter and Venus, Saturn, Rāhu and Ketu, and the fruit of the prayer. **Reading plans:** none.

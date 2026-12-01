@@ -3,7 +3,7 @@
 **Base:** the owner's PDF of vishnusahasranamam.in, *विष्णु सहस्रनाम (सहस्त्रनाम) संपूर्ण पाठ* (pages 3–23, the stotra),
 read in full. Its text layer splits conjuncts and words with spaces the printed page does not have (कृ ष्ण, के शव, सं सार,
 यस्मिं श्च, स्वयं भूः, दुः ख, stotra 90 वं शवर्धनः); every such line was read against the printed page (rendered from the PDF) and written as
-printed. Only the stotra's own text is taken; the page's headings (पूर्वन्यासः, अथ न्यासः, अथ करन्यासः, अथ षडङ्गन्यासः,
+printed. Only the stotra's own text is taken; the page's titles (पूर्वन्यासः, अथ न्यासः, अथ करन्यासः, अथ षडङ्गन्यासः,
 अथ ध्यानम्, स्तोत्रम्, उत्तरन्यासः, उपसंहारश्लोकाः, पर्यायोपसंहारश्लोकाः) are the work's sections and topics instead.
 
 **Second witness:** the owner's roman transliteration of the stotra (no diacritics; `vsn-en`, private). It has the same
@@ -13,7 +13,7 @@ verses and order, without the second opening śloka, the nyāsas, the saṅkalpa
 **Trusted sources used to settle a doubt:**
 - sanskritdocuments.org, *Shrivishnu Sahasranama Stotram* (`doc_vishhnu/vsahasranew.pdf`, read through the fetch tool;
   its text layer is a legacy font, so only readings it shows clearly are counted). The base is a copy of this edition
-  (the same headings पूर्वन्यासः and उत्तरन्यासः, the same refrains after 107 and 108), so where the two agree they count once.
+  (the same titles पूर्वन्यासः and उत्तरन्यासः, the same refrains after 107 and 108), so where the two agree they count once.
 - The Mahābhārata's critical text, Anuśāsana-parva 13.135 (as enjoylearningsanskrit.com prints it, verses 56 and 101).
 - Monier-Williams for word forms.
 The Gita Press Mahābhārata (Anuśāsana 149) could not be reached from this session.
@@ -50,7 +50,7 @@ viniyoga after …महामन्त्रस्य and …दिग्बन
 अपांनिधिः (written as one word, as the base does), सन्तो (99), समात्माऽसम्मितः (12), भगहाऽऽनन्दी (60).
 
 **Left out:** the lines closing each nyāsa (इति ऋष्यादिन्यासः ॥, इति करन्यासः ॥, इति षडङ्गन्यासः ॥), which the base prints as
-headings' closes, as the Āditya Hṛdayam leaves them out.
+titles' closes, as the Āditya Hṛdayam leaves them out.
 
 
 Stotra 41, second line (करणं कारणं कर्ता विकर्ता गहनो गुहः): hidden on the base's printed page (PDF page 11) by the site's header bar; taken from the PDF's text layer, and the second witness has the same line ("Karanam karanam karta vikarta gahano guhah").

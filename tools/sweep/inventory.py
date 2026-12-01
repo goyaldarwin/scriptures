@@ -4,6 +4,7 @@ import json, os, sys, glob, re
 
 REPO, DATA, OUT, FIND = sys.argv[1:5]
 W = os.path.join(REPO, 'tools/works')
+sys.path.insert(0, os.path.join(REPO, 'tools', 'settings')); import settings   # a work's settings as they end up, with what its shelf says
 
 def walk(nodes, trail=()):
     for n in nodes:
@@ -46,7 +47,7 @@ for w in folders:
         for it in items:
             l = it.get('l', L.get('lang'))
             langs[l] = langs.get(l, 0) + 1
-        nparts = len(L.get('parts', {}).get('list', []))
+        nparts = len(L['partitions'][0]['list'])
     else:
         F('A8', w, f'no library/{path}/work.json'); nparts = None
     # meanings
@@ -83,13 +84,13 @@ for w in folders:
         flags = [f for f in ('repair.json', 'repair.md', 'alignment.json', 'alignment.md', 'to-hear.json', 'confirmed.json') if f in files]
         if 'repair.json' in files and 'repair.md' not in files:
             F('A7', w, f'audio/{aid}: repair.json without repair.md')
-        auds.append(f'{aid} ({len(recs)} rec{", take " + take if take else ""}{", " + str(jb) + " stretch" if jb else ""}; {" ".join(flags) or "—"}{"; draft" if src.get("draft") else ""}{"; review" if src.get("review") else ""})')
+        auds.append(f'{aid} ({len(recs)} rec{", take " + take if take else ""}{", " + str(jb) + " stretch" if jb else ""}; {" ".join(flags) or "—"}{"; " + src["status"] if src.get("status", "published") != "published" else ""})')
     # scriptures-data folder
     dpath = os.path.join(DATA, path or '')
     dk = sorted(os.listdir(dpath)) if os.path.isdir(dpath) else []
     if not dk:
         F('A1', w, f'no folder in scriptures-data at {path}')
-    rows.append((path, w, man.get('lang'), nparts, nitems, langs, ms, cms, gl, auds, dk))
+    rows.append((path, w, settings.work(man)[0].get('lang'), nparts, nitems, langs, ms, cms, gl, auds, dk))
 
 rows.sort()
 with open(OUT, 'w') as f:

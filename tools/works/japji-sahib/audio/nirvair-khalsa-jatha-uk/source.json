@@ -8,7 +8,7 @@
   "en": "Nirvair Khalsa Jatha UK"
  },
  "window": 6,
- "align": "anchors",
+ "placement": "anchors",
  "status": "review",
  "status_reason": {
   "en": "published as it is; every start not yet set by ear is listed to check in timing mode: sung with a harmonium between lines, so the starts from the 6-second-window transcript are only partly confirmed by the words heard (fixes.md)"

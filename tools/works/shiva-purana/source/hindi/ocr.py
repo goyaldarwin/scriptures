@@ -1,12 +1,12 @@
 """OCR of the Hindi in the owner's scans of the Śiva Purāṇa: the raw passes only (they are checked later, every flag read by
 eye on the page image: hindi/README.md). The scans have no text layer; the owner's choice for them is OCR, with every
-word the checks flag read by eye (docs/PLAYBOOK.md §11 stays the rule for every other book).
+word the checks flag read by eye (docs/PLAYBOOK.md §2, "No OCR", stays the rule for every other book).
 
     python3 ocr.py <scan.pdf> <layout> <first page> <last page> <out folder>
 
 layout: "sh"  — Gita Press code 2223: Sanskrit in the left column, its Hindi in the right (the Hindi column is read);
         "hh"  — Kalyan 2018: Hindi in both columns, read band by band (a line across the gutter, such as an adhyāya's
-                closing line and the next heading, ends a band), each band left column then right.
+                closing line and the next title, ends a band), each band left column then right.
 For each page it writes <out>/p<NNNN>.json: the gutter found, and for each Hindi column the two passes — Tesseract's
 `hin` model and its `Devanagari` script model, which make different mistakes — and, for the whole page, a `hin` pass
 in reading order (the adhyāya titles and closing lines run across both columns). In the Devanagari pass a dash whose
@@ -35,7 +35,7 @@ def gutter(im):
 
 def bands(im, g, top, bottom):
     """For a page with Hindi in both columns: the bands between the lines that run across the gutter (an adhyāya's
-    closing line and the next one's heading), so each band is read left column, then right — the book's order."""
+    closing line and the next one's title), so each band is read left column, then right — the book's order."""
     a = np.array(im) < 128; h = a.shape[0]
     pts = []                                                              # the printed rule between the columns, strip by
     for s0 in range(int(h * .1), int(h * .95) - 150, 150):                # strip: a scan can lean, so the rule's place

@@ -5,11 +5,12 @@
 
 Needs the recording's alignment/<video id>.json (the alignment workflow) and its confirmed.json. Compares, verse by verse, the owner's
 start with (a) the transcript matched to the text alone (make_timings.py run in a copy without confirmed.json, repair.json and
-alignment.json) and (b) MMS's start (score 0.5 or more) minus the recording's lean, the median of MMS's start minus the
-owner's (0.6 s, METHOD.md's default, when he has set fewer than 20). Prints the lean and the table for alignment.md, and
+alignment.json) and (b) MMS's start (scored `verse_score_min` or more) minus the recording's lean, the median of MMS's start minus the
+owner's (`lean_s`, the default of tools/settings/common.json, when he has set fewer than 20). Prints the lean and the table for alignment.md, and
 "switch" when MMS is better on both counts (more within 1 s, no more over 3 s off), else "keep".
 """
 import glob, json, os, shutil, statistics, subprocess, sys, tempfile
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'settings')); from settings import AUDIO   # the numbers, by name (tools/settings/common.json)
 HERE = os.path.dirname(os.path.abspath(__file__)); REPO = os.path.dirname(os.path.dirname(HERE))
 
 def owner_starts(src):
@@ -39,10 +40,10 @@ def table(name, diffs):
 def main(src):
     own = owner_starts(src); tr = transcript_alone(src)
     mms = {os.path.basename(f)[:-5]: json.load(open(f)) for f in glob.glob(os.path.join(src, 'alignment', '*.json')) if not f.endswith('windows.json')}
-    pairs = [(yt, i, s) for yt, d in own.items() for i, s in d.items() if i in (mms.get(yt) or {}) and mms[yt][i][2] >= 0.5 and i in (tr.get(yt) or {})]
+    pairs = [(yt, i, s) for yt, d in own.items() for i, s in d.items() if i in (mms.get(yt) or {}) and mms[yt][i][2] >= AUDIO['verse_score_min'] and i in (tr.get(yt) or {})]
     if not pairs: sys.exit('no verse has an owner start, an MMS start and a transcript start: nothing to score')
     raw = [mms[yt][i][0] - s for yt, i, s in pairs]
-    lean = round(statistics.median(raw), 2) if len(pairs) >= 20 else 0.6
+    lean = round(statistics.median(raw), 2) if len(pairs) >= 20 else AUDIO['lean_s']
     a1, a3, ra = table('Whisper transcript matched to the text (`make_timings.py` alone)', [tr[yt][i] - s for yt, i, s in pairs])
     b1, b3, rb = table(f'MMS, lean {lean} s removed', [mms[yt][i][0] - lean - s for yt, i, s in pairs])
     print(f'{len(pairs)} owner starts scored; lean {lean} s (median of MMS minus the owner: {statistics.median(raw):.2f} s)')

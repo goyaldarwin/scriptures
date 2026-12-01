@@ -24,4 +24,4 @@ Rebuild: `python3 tools/works/kena-upanishad/source/settle.py && python3 tools/w
 - **Types:** `shanti` (शा॰ / Shan.), `mantra` (मं॰ / Man.) and `iti` (समापन (पुष्पिका) / Closing words (iti)).
 - **Topics:** one per khaṇḍa with its theme, plus the śānti pāṭha.
 - **Reading plans:** none; the Upaniṣad is read in one sitting.
-- **The closing śānti:** the book prints the śānti only before the text and ends with इति केनोपनिषत् and ॐ तत् सत्; the work ends with 4.iti (PLAYBOOK §11: a śānti mantra repeated at the end is not an item).
+- **The closing śānti:** the book prints the śānti only before the text and ends with इति केनोपनिषत् and ॐ तत् सत्; the work ends with 4.iti (PLAYBOOK §3: a śānti mantra repeated at the end is not an item).

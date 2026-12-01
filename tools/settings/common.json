@@ -8,14 +8,16 @@
   "pace_factor": 2
  },
  "library": {
-  "genres": [
-   "veda",
-   "itihasa",
-   "purana",
-   "stotra",
-   "namavali",
-   "chalisa",
-   "aarti"
-  ]
+  "genres": {
+   "hinduism": [
+    "veda",
+    "itihasa",
+    "purana",
+    "stotra",
+    "namavali",
+    "chalisa",
+    "aarti"
+   ]
+  }
  }
 }

@@ -12,5 +12,17 @@
     "gurus_shelf_order": true
    }
   }
- }
+ },
+ "gurus": [
+  "guru-nanak-dev",
+  "guru-angad-dev",
+  "guru-amar-das",
+  "guru-ram-das",
+  "guru-arjan-dev",
+  "guru-har-gobind",
+  "guru-har-rai",
+  "guru-har-krishan",
+  "guru-tegh-bahadur",
+  "guru-gobind-singh"
+ ]
 }

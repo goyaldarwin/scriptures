@@ -8,6 +8,7 @@ repair.json, confirmed.json, recordings.json); nothing is typed by hand, so the 
 measured: each start in alignment.json is MMS's minus it.
 """
 import json, os, re, statistics, subprocess, sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'settings')); from settings import AUDIO   # the numbers, by name (tools/settings/common.json)
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 def load(src, f, default=None):
@@ -27,14 +28,14 @@ def by_line(src, S, REC, W, C, show):
            'lines and padas sung again, a stanza on its own) with a filler for what the text does not hold (alaap, music, a '
            'dhaarna, lines of another shabad), and the plain in-order alignment beside it (`tools/audio/METHOD.md`, "Line by '
            'line"); one run per recording in the public `alignment` workflow (`alignment_mms.py`, raw results in `alignment/<video id>.json`); '
-           f'`alignment_merge.py` writes `alignment.json` (each verse\'s first singing), `alignment-lines.json` (the singings the search scores 0.35 or '
+           f'`alignment_merge.py` writes `alignment.json` (each verse\'s first singing), `alignment-lines.json` (the singings the search scores {AUDIO["line_score_min"]:g} or '
            'more, and the in-order alignment\'s first singings of lines it left out, where the lines around place them: '
            '`alignment_mms_repeat_search.merge`; a singing that swallowed the lines before it shared by length among them and its line: '
-           '`alignment_mms_repeat_search.split_swallowed`) and `to-hear.json`. Each start is MMS\'s less the lean, 0.6 s until the owner has confirmed starts here.', '',
+           f'`alignment_mms_repeat_search.split_swallowed`) and `to-hear.json`. Each start is MMS\'s less the lean, {AUDIO["lean_s"]:g} s until the owner has confirmed starts here.', '',
            f'**Figures:** {figs}.', '',
            '**How good:** not scored yet: the owner has not confirmed starts on these recordings, and his marks are per verse; '
            'starts heard in 5-s windows (`tools/audio/repair_clip_check.py`) are the check until then (`repair.md`, where any are recorded).', '',
-           f'**To check** (`to-hear.json`, verses the owner has not set): {len(C["ids"])}; the source is published for review '
+           f'**To hear** (`to-hear.json`, verses the owner has not set): {len(C["ids"])}; the source is published for review '
            '(`source.json` "review"), so every verse not confirmed is on his to-hear list.']
     text = '\n'.join(out) + '\n'
     if show: print(text)
@@ -42,7 +43,7 @@ def by_line(src, S, REC, W, C, show):
 
 def main(src, show=False):
     S, REC = load(src, 'source.json'), load(src, 'recordings.json', [])
-    if S.get('alignment') == 'repeat-search': return by_line(src, S, REC, load(src, 'alignment/windows.json', []), load(src, 'to-hear.json', {'ids': [], 'why': 'lean 0.6 s'}), show)
+    if S.get('alignment') == 'repeat-search': return by_line(src, S, REC, load(src, 'alignment/windows.json', []), load(src, 'to-hear.json', {'ids': [], 'why': f'lean {AUDIO["lean_s"]:g} s'}), show)
     W, A, C = load(src, 'alignment/windows.json', []), load(src, 'alignment.json', {}), load(src, 'to-hear.json', {'ids': []})
     F, O = load(src, 'repair.json', {}), load(src, 'confirmed.json', {})
     work = json.load(open(os.path.join(os.path.dirname(os.path.dirname(src)), 'work.json'), encoding='utf-8'))
@@ -58,7 +59,7 @@ def main(src, show=False):
         for i in ids:
             if i not in M: continue
             st, en, sc = M[i]
-            if sc < 0.5: low.append(i)
+            if sc < AUDIO['verse_score_min']: low.append(i)
             elif i in A.get(yt, {}): leans.append(round(st - A[yt][i][0], 2))
     lean = statistics.median(leans) if leans else float(re.search(r'lean ([\d.]+) s', C.get('why', '')).group(1))
     assert all(abs(x - lean) < 0.011 or x < lean for x in leans), f'alignment.json is not MMS less one lean: {sorted(set(leans))[:8]}'
@@ -73,13 +74,13 @@ def main(src, show=False):
            '`alignment_windows.py` cut from the transcript\'s rough starts (`alignment/windows.json`); one run per recording in the public '
            f'`alignment` workflow (`alignment_mms.py`, raw results in `alignment/<video id>.json`); `alignment_merge.py --lean {lean:g}` writes '
            f'`alignment.json` and `to-hear.json`. Each start is MMS\'s minus {lean:g} s'
-           + (', the default lean for a recording the owner has not confirmed (20 or so of his starts measure it).' if abs(lean - 0.6) < 0.011 else '.')
+           + (', the default lean for a recording the owner has not confirmed (20 or so of his starts measure it).' if abs(lean - AUDIO['lean_s']) < 0.011 else '.')
            + f' {n_al} of the {n_all} verses MMS was given take its start; '
-           + (f'{len(low)} it scored below 0.5 and are left to the transcript' + ''.join(
+           + (f'{len(low)} it scored below {AUDIO["verse_score_min"]:g} and are left to the transcript' + ''.join(
                  f'{"; " if k else ": "}{t} {", ".join(x)}' for k, (t, x) in enumerate([(t, x) for t, x in (
                  ('listed to hear', [i for i in low if i in C['ids']]), ('set by hand', [i for i in low if i in fx and i not in C['ids']]),
                  ('confirmed by the owner', [i for i in low if i in owned and i not in fx and i not in C['ids']]),
-                 ('not sung', [i for i in low if i not in C['ids'] and i not in fx and i not in owned])) if x])) + '.' if low else 'none scored below 0.5.'),
+                 ('not sung', [i for i in low if i not in C['ids'] and i not in fx and i not in owned])) if x])) + '.' if low else f'none scored below {AUDIO["verse_score_min"]:g}.'),
            '']
     if fx: out += [f'**By hand:** {len(fx)} start{"s" if len(fx) > 1 else ""} set by hand win over these (`repair.json`, each with the 5-s '
                    f'windows or words it was read from in `repair.md`): {", ".join(fx)}.', '']
@@ -94,7 +95,7 @@ def main(src, show=False):
                ([''] + ['MMS is better on both counts.' if verdict == 'switch' else 'MMS is not better on both counts here; his starts win over both wherever he has set them.'] if verdict else []) + ['']
     else: out += ['**How good:** not scored yet: the owner has not confirmed starts on this recording. His first 20 or so will measure '
                   'its lean and score MMS against the transcript (`tools/audio/alignment_score.py`).', '']
-    out += [f'**To check** (`to-hear.json`, the checks of METHOD.md step 4, verses the owner has not set): {len(C["ids"])}.',
+    out += [f'**To hear** (`to-hear.json`, the checks of METHOD.md step 4, verses the owner has not set): {len(C["ids"])}.',
             'The owner\'s starts (`confirmed.json`) and hand fixes (`repair.json`) win over these.']
     text = '\n'.join(out) + '\n'
     if show: print(text)

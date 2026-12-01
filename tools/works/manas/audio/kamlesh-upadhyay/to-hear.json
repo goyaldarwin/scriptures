@@ -1,5 +1,5 @@
 {
- "why": "Verses where Meta's MMS forced aligner is unsure of the start (mean token score below 0.5; on the owner's by-ear starts, every such start was more than 3 s off): their start comes from the transcript instead, and they are listed for the owner to check by ear.",
+ "why": "Verses where Meta's MMS forced aligner is unsure of the start (mean token score below 0.5; on the starts the owner set, every such start was more than 3 s off): their start comes from the transcript instead, and they are listed for the owner to hear.",
  "ids": [
   "bal.283.do283",
   "ayodhya.43.do43",

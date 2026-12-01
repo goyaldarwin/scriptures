@@ -15,20 +15,12 @@
    "why": "where the work stands in the library; its first two parts name its shelf"
   },
   "lang": {
-   "kind": "list",
-   "values": [
-    "sa",
-    "awa",
-    "hi",
-    "pa",
-    "bra",
-    "mr"
-   ],
+   "kind": "language",
    "layers": [
     "shelf",
     "work"
    ],
-   "why": "the verse language, never translated; a shelf whose works are all in one language says it once"
+   "why": "the verse language, never translated; a shelf whose works are all in one language says it once; one of the languages of library/glossary/languages.json"
   },
   "title": {
    "kind": "text",
@@ -280,6 +272,115 @@
   "genres": {
    "kind": "block",
    "why": "the genres of the Hindu shelf go in the tradition's order; a new genre is the owner's decision"
+  }
+ },
+ "rule_set": {
+  "gurus": {
+   "kind": "list of ids",
+   "why": "the ten Gurus, in their order: the Gurbani checks tell a Guru's bani from a Bhagat's by it"
+  },
+  "named_without_salutation": {
+   "kind": "fact",
+   "why": "the names a chalisa or an aarti is called by without a salutation, as the tradition says them"
+  }
+ },
+ "recording": {
+  "id": {
+   "kind": "fact",
+   "why": "the recording's id, the name of its folder"
+  },
+  "work": {
+   "kind": "fact",
+   "why": "the library path of the work it is a recording of"
+  },
+  "take": {
+   "kind": "fact",
+   "why": "the work whose recording this one takes its order, title and times from; then nothing else is said"
+  },
+  "type": {
+   "kind": "list",
+   "values": [
+    "youtube"
+   ],
+   "why": "where the recording is played from"
+  },
+  "lang": {
+   "kind": "language",
+   "why": "the language sung or recited, for transcription; one of the languages of library/glossary/languages.json"
+  },
+  "title": {
+   "kind": "text",
+   "why": "the recording's name in the app"
+  },
+  "order": {
+   "kind": "number",
+   "why": "its place among the work's recordings; 100 when left out"
+  },
+  "status": {
+   "kind": "list",
+   "values": [
+    "draft",
+    "review",
+    "published",
+    "confirmed",
+    "hidden"
+   ],
+   "why": "docs/GLOSSARY.md, Status; a recording with none is published"
+  },
+  "status_reason": {
+   "kind": "text",
+   "why": "why the recording has this status"
+  },
+  "placement": {
+   "kind": "list",
+   "values": [
+    "anchors"
+   ],
+   "why": "placement keeps only confident matches, for a recording heard only in patches"
+  },
+  "anchor_min": {
+   "kind": "number",
+   "why": "how alike a confident match must be; 0.45 when left out"
+  },
+  "alignment": {
+   "kind": "list",
+   "values": [
+    "repeat-search",
+    "none"
+   ],
+   "why": "repeat-search: singing with repeated lines, aligned line by line on the whole track; none: the owner confirms it himself and wants no aligner on it"
+  },
+  "alignment_reason": {
+   "kind": "text",
+   "why": "why the recording has no alignment"
+  },
+  "window": {
+   "kind": "number",
+   "why": "the seconds of each stretch transcribed on its own"
+  },
+  "fill": {
+   "kind": "number",
+   "why": "the most verses in a row that fill may spread by length; more are left without a time"
+  },
+  "estimate": {
+   "kind": "flag",
+   "why": "no transcript: the verses are spread over the recording by length, as a start for confirming"
+  },
+  "split": {
+   "kind": "flag",
+   "why": "the recording is cut into one track per part"
+  },
+  "to_hear_only": {
+   "kind": "fact",
+   "why": "why the to-hear list is to-hear.json alone, without the starts fill made"
+  },
+  "unsung": {
+   "kind": "fact",
+   "why": "ids of verses the recording does not sing; they get no time"
+  },
+  "pending": {
+   "kind": "fact",
+   "why": "what the recording leaves for the owner to decide"
   }
  }
 }

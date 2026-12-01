@@ -63,7 +63,7 @@ None: every line agrees (the check fails on any line not listed here).
 ## 4. Structure (`source/structure.py`)
 
 Checked by the code: 24 Ashtapadis; each has one Salok and eight pauris numbered ॥੧॥ … ॥੮॥, the last ending
-॥੮॥n॥ with its Ashtapadi's number; every pauri has ten padas (plus the heading ਅਸਟਪਦੀ ॥ in pauri 1). The title
+॥੮॥n॥ with its Ashtapadi's number; every pauri has ten padas (plus the title ਅਸਟਪਦੀ ॥ in pauri 1). The title
 ਗਉੜੀ ਸੁਖਮਨੀ ਮਃ ੫ ॥ and the Rahaa-o couplet (after pauri 1 of Ashtapadi 1) are their own items. 218 items.
 Where the PDF prints two padas on one line (9 places, e.g. ਜਿਉ ਮਹਾ ਉਦਿਆਨ ਮਹਿ ਮਾਰਗੁ ਪਾਵੈ ॥ ਤਿਉ ਸਾਧੂ ਸੰਗਿ ਮਿਲਿ
 ਜੋਤਿ ਪ੍ਰਗਟਾਵੈ ॥), the verse and its transliteration are split into one line per pada.

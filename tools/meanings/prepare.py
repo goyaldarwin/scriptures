@@ -5,7 +5,7 @@
 
 Splits the verses FIRST_ID..LAST_ID (reading order, inclusive) into batches that end on a section (dohā) boundary,
 about --size verses each (with --within, a batch may end inside a section, never leaving fewer than 10 of its verses
-for the next), and writes OUT_DIR/batch-NN.md for each: the topic headings, the verses just before the batch
+for the next), and writes OUT_DIR/batch-NN.md for each: the topic titles, the verses just before the batch
 (for context), then every verse of the batch with its transliteration and the meaning of each of its words from our
 dictionaries (language of the verse, then its fallbacks, then the suffix rules, as the app looks words up). Verses that
 already have both our meanings are marked so the writer keeps them unless they are wrong. Also writes

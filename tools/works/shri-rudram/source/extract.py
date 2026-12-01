@@ -2,7 +2,7 @@
 
 Usage: python3 extract.py <namakam.pdf> <chamakam.pdf> [private folder for the page's English]
 The PDFs are private (scriptures-data: hinduism/veda/yajurveda/krishna-yajurveda/samhita/shri-rudram/printouts/shlokam/).
-For every text block on the page this keeps, in reading order: the heading above it ("1st Anuvaka", "Shanti Mantra"),
+For every text block on the page this keeps, in reading order: the title above it ("1st Anuvaka", "Shanti Mantra"),
 its Devanagari lines (size 21.8 type) and its transliteration lines. The Devanagari text layer has known breaks
 (repeated svaras and vowel signs, a dropped reph); these are settled in settle.py against the transliteration and
 the page images, see ../reconciliation.md.

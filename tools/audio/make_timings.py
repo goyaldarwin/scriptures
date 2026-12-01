@@ -3,7 +3,8 @@
 Usage:  python3 tools/audio/make_timings.py tools/works/<work>/audio/<source-id>
 
 The source folder holds:
-  source.json      {"id", "work": "<library path>", "take"?: "<work id>" (then nothing else is needed: its order, title and times are that work's), "type": "youtube", "title": {"hi", "en"}, "order"?, "status": "draft" | "review" | "published" | "confirmed", "status_reason"?: {"en": "<why>"}, "alignment"?: "repeat-search" | "none", "align"?: "anchors", "split"?: true, "fill"?: n, "anchor_min"?: 0.45, "estimate"?: true, "to_hear_only"?: "<why>", "unsung"?: [item ids]}
+  source.json      {"id", "work": "<library path>", "take"?: "<work id>" (then nothing else is needed: its order, title and times are that work's), "type": "youtube", "title": {"hi", "en"}, "order"?, "status"?, "status_reason"?: {"en": "<why>"}, "alignment"?, "alignment_reason"?, "placement"?: "anchors", "split"?: true, "fill"?: n, "anchor_min"?: 0.45, "estimate"?: true, "to_hear_only"?: "<why>", "unsung"?: [item ids]}
+                   (tools/settings/schema.json → recording declares each setting, its values and why; settings.recording checks them)
                    "unsung": verses the recording does not sing: they get no time, whatever the transcript matched (the
                    highlight never sits on words not sung, docs/PLAYBOOK.md §8)
                    "to_hear_only": the to-hear list is to-hear.json alone (a sample the owner hears to score the timings), not
@@ -32,8 +33,8 @@ The source folder holds:
                    source needs no transcript: a recording without one takes its verse starts from alignment.json, those going
                    forward in the text's order (as a transcript's matches), the others spread by length between them, and the
                    order rule (ordering_forward_only.py, the app's) applied to every track
-Only finished transcripts are used. The alignment is cached per recording in placement/<video id>.json:
-one row per transcript segment, [start, end, [[item id, characters of that half-line], …]]. Delete it to realign.
+Only finished transcripts are used. The placement is kept per recording in placement/<video id>.json:
+one row per transcript segment, [start, end, [[item id, characters of that half-line], …]]. Delete it to place the recording again.
 A segment that covers several half-lines is shared among them by length, so a verse that begins in the
 middle of a long breath gets the time it begins, not the time the breath begins.
 """
@@ -44,7 +45,8 @@ import placement_transcript_match as A
 import ordering_forward_only as O
 
 SRC = os.path.abspath(sys.argv[1]); TR = os.path.join(SRC, 'transcripts')
-meta = json.load(open(os.path.join(SRC, 'source.json')))
+sys.path.insert(0, os.path.join(HERE, '..', 'settings')); import settings
+meta = settings.recording(json.load(open(os.path.join(SRC, 'source.json'))), os.path.join(SRC, 'source.json'))   # its settings are the declared ones (tools/settings/schema.json)
 if meta.get('take'):
     # source.json "take": "<work id>": the same recording as that work's source of this id, for the verses this work takes
     # from it (text.txt [take …]); its timings are copied, so a correction there reaches this work when this is run again
@@ -151,8 +153,8 @@ for r in REC:
         # recordings.json may say where a recording starts ("from": item id); otherwise it is located by matching words,
         # which can fail on texts whose lines repeat a lot (the Rudram's "namo … namaḥ")
         r0 = next(k for k, ref in enumerate(A.REF) if ref[0] == ID[r['from']]) if r.get('from') else A.locate(S)
-        if meta.get('align') == 'anchors':
-            # source.json "align": "anchors" — for recordings heard only in patches (see align.anchors). A match on a
+        if meta.get('placement') == 'anchors':
+            # source.json "placement": "anchors" — for recordings heard only in patches (placement_transcript_match.anchors). A match on a
             # verse's later line still gives its start: back by the letters before that line at the reciter's pace.
             r1 = max(k for k, ref in enumerate(A.REF) if ref[0] == ID[r['to']]) + 1 if r.get('to') else None   # "to": its last item
             R, pairs, rate = A.anchors(S, r0, thr=meta.get('anchor_min', 0.45), r1=r1)   # "anchor_min": how alike a match must be
@@ -247,8 +249,6 @@ if own_ids or meta.get('alignment') == 'repeat-search':   # a source timed line 
 # The owner publishes it from the app (apply_confirmed_times.py: "status": "confirmed").
 out = os.path.join(REPO, 'library', meta['work'], 'audio', meta['id'] + '.json')
 os.makedirs(os.path.dirname(out), exist_ok=True)
-STATUSES = ('draft', 'review', 'published', 'confirmed', 'hidden')   # docs/GLOSSARY.md, Status; a recording with none is published
-assert meta.get('status', 'published') in STATUSES, f"{SRC}/source.json: status {meta.get('status')!r} is not one of {STATUSES}"
 doc = {k: meta[k] for k in ('id', 'type', 'title', 'order', 'status') if k in meta}
 # "to_hear": verses whose start is only estimated (placed by text length between heard ones), or, for a draft or a source
 # published for review (source.json "status": "review": the owner confirms it while readers already hear it), every verse not

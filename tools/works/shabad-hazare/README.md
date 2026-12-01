@@ -24,7 +24,7 @@ The folder's format: `tools/works/README.md`.
   Granth names them) › the verse: 1 shabad, as the Granth divides them (`tools/works/guru-granth-sahib/reconciliation.md` §4).
 - **Numbering:** the Granth's: a verse keeps its id and its citation, the Ang it begins on and its place among the verses
   beginning there ("Shabad 96.2"). The part's line counts its verses by type, in the bani's own words (1 shabad).
-- **Topics:** the Granth's headings for these verses. **Reading plans:** none.
+- **Topics:** the Granth's titles for these verses. **Reading plans:** none.
 
 ## Introduction sources
 The verses themselves, and: <https://www.sikhiwiki.org/index.php/Shabad_Hazaray>, <https://www.sikhiwiki.org/index.php/Sakhi_relating_to_Shabad_Hazaray>, <https://sikhri.org/articles/my-mind-pines-for-gurus-vision>.

@@ -10,7 +10,7 @@ What Pt. Ashwin Kumar Pathak's recording sings before the text: ॐ श्री
 
 ## Parts 1 and 2 are taken from the Mānas, never copied by hand
 
-`text.txt` takes them by id: `[take manas kishkindha.29.do29 .. kishkindha.30.so30ख]` and `[take manas sundar.0.shloka1 .. sundar.60.do60]`. The export takes every one of those verses with everything it has: the same ids (`sundar.12.cau3`), sections (dohā numbers, so pages are labelled "Dohā 12" as in the Mānas), types, numbers, lines, transliteration and language (`sa` for the three opening ślokas), and the topics inside the runs, named by our own headings (`work.json` → `"topics": "ours"`, from `tools/works/manas/topics.json`). The meaning files of the same sources with no entries of their own (`meanings/<lang>/gitapress.json`, and our `scriptures.json` for the taken verses) give those verses the Mānas's meanings, under the same source ids and titles. The Mānas has no closing colophon item for the kāṇḍa, so there is none here either.
+`text.txt` takes them by id: `[take manas kishkindha.29.do29 .. kishkindha.30.so30ख]` and `[take manas sundar.0.shloka1 .. sundar.60.do60]`. The export takes every one of those verses with everything it has: the same ids (`sundar.12.cau3`), sections (dohā numbers, so pages are labelled "Dohā 12" as in the Mānas), types, numbers, lines, transliteration and language (`sa` for the three opening ślokas), and the topics inside the runs, named by our own titles (`work.json` → `"topics": "ours"`, from `tools/works/manas/topics.json`). The meaning files of the same sources with no entries of their own (`meanings/<lang>/gitapress.json`, and our `scriptures.json` for the taken verses) give those verses the Mānas's meanings, under the same source ids and titles. The Mānas has no closing colophon item for the kāṇḍa, so there is none here either.
 
 **So a correction to the Mānas reaches the Sundarakāṇḍa on the next export.** Fix the Mānas as usual (`docs/HOW-TO.md` → "Fix a word or meaning in the Rāmacaritamānasa"), then run `python3 tools/works/export.py` (each work after the works it takes from; the Hanumān āratī takes its āratī from this work), make the timings again (`tools/audio/make_timings.py`, this work's recording and then the Hanumān āratī's, which takes it) and build. Never edit `library/hinduism/itihasa/ramayan/sundarkand/` by hand. The Mānas itself is not touched: this work only reads it.
 
@@ -35,5 +35,5 @@ Readers' bookmarks, notes and progress are stored per work id, so those made in 
 
 ## Introduction
 The readers' introduction (`intro` in `library/index.json`, shown in ⓘ About this work) states only what these support:
-- The text itself (the Gita Press Mānas) and our topic headings for its story.
+- The text itself (the Gita Press Mānas) and our topic titles for its story.
 - tools/works/sundarkand/README.md: how the work is put together (opening prayers, the Kishkindha lead-in, Chalisa and aarti), as recited in Pt. Ashwin Kumar Pathak's recording.

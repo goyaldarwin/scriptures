@@ -36,7 +36,7 @@ the phalaśruti unnumbered: eight numbered ślokas, an aṣṭaka. The printout 
 phalaśruti 10). The text follows the owner's text. The owner's text is the base text, and an aṣṭaka is eight numbered ślokas with the Kāśī śloka and the phalaśruti added, so the owner's numbering stands; item ids do not depend on it.
 
 ## Title and closing words
-The owner's heading is बिल्वाष्टक; the title is बिल्वाष्टकम्, as the closing words (॥ इति बिल्वाष्टकम् ॥) and the
+The owner's title is बिल्वाष्टक; the title is बिल्वाष्टकम्, as the closing words (॥ इति बिल्वाष्टकम् ॥) and the
 printout have it. The printout ends with ॥ ॐ तत्सत् ॥ instead of closing words; the text keeps the owner's.
 
 ## Meanings

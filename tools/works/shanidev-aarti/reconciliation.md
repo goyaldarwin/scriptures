@@ -1,7 +1,7 @@
 # Reconciliation: जय जय श्री शनि देव
 
 ## Witnesses
-- **The book (base):** ५१ चालीसा संग्रह आरतियों सहित (Randhir Prakashan, Haridwar, 2000), p. 58; scriptures-data `hinduism/chalisa/books/aarti-chalisa-sangrah/` (page image i-057), read on the page image, under the heading "आरती श्री शनि देव जी की". Each stanza is two printed lines, the first ending in a comma. (Page image i-058, also listed in the kit, is the second Śani Chālīsā, not part of the āratī.)
+- **The book (base):** ५१ चालीसा संग्रह आरतियों सहित (Randhir Prakashan, Haridwar, 2000), p. 58; scriptures-data `hinduism/chalisa/books/aarti-chalisa-sangrah/` (page image i-057), read on the page image, under the title "आरती श्री शनि देव जी की". Each stanza is two printed lines, the first ending in a comma. (Page image i-058, also listed in the kit, is the second Śani Chālīsā, not part of the āratī.)
 - **Drik Panchang** (`hinduism/aarti/shani/shanidev-aarti/printouts/drikpanchang/shri-shanidev-aarti.html`): the same āratī in the same order, each printed line broken into two, with other wordings in several lines (below).
 
 The recording: Chand Kumar, "Shani Aarti" (YouTube `JtJ4P0302FY`), the owner's choice. It sings this āratī (not जय शनि देवा, `jai-shani-deva-aarti`): the refrain, stanzas 1–3, and the refrain over and over to the end; **it does not sing stanza 4** (देव दनुज ऋषि मुनी…), which stays in the text, untimed (docs/PLAYBOOK.md §3). Where it sings another written wording, the text takes it (the refrain's two lines); its other lines are the book's: नीलाम्बर, शीश राजित, मोदक मिष्ठान पान चढ़त हैं सुपारी, महिषी अति प्यारी.

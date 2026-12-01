@@ -104,7 +104,7 @@ def read_text(wid, M, lib):
                 items.append(it); taken[it['id']] = m.group('w')
             own_first = topic is not None; add_topic(run[0]['id'])
             if m.group('b'):   # a run brings the source work's topics, named by this work's choice (work.json → topics)
-                names = lib.headings(m.group('w'), M.get('topics'))
+                names = lib.topic_titles(m.group('w'), M.get('topics'))
                 inside = [t for t in S['topics'] if sid.index(t['id']) in range(a, b + 1)]
                 if not inside or inside[0]['id'] != run[0]['id']:   # the run starts inside a topic: it opens with that topic's name
                     cover = [t for t in S['topics'] if sid.index(t['id']) <= a]   # a topic runs until the next topic or titled verse
@@ -113,7 +113,7 @@ def read_text(wid, M, lib):
                 if own_first: inside = [t for t in inside if t['id'] != run[0]['id']]   # this text's own topic names the run's start
                 for t in inside:
                     nm = names.get(t['id'], t) if names is not None else t
-                    need(names is None or t['id'] in names or t is inside[0], f'{where}: no heading for topic {t["id"]} in {m.group("w")}/topics.json')
+                    need(names is None or t['id'] in names or t is inside[0], f'{where}: no title for topic {t["id"]} in {m.group("w")}/topics.json')
                     topics.append({'id': t['id'], 'hi': nm['hi'], 'en': nm['en'], **({'pa': nm['pa']} if nm.get('pa') else {})})
             continue
         m = HEAD.fullmatch(line)
@@ -142,8 +142,8 @@ class Lib:
     def meanings(self, wid, kind='meanings'):
         d = os.path.join(self.out, self.path(wid), kind)
         return {os.path.basename(f)[:-5]: jsonio.read_meanings(f) for f in glob.glob(os.path.join(d, '*.json'))}   # a source loaded by part, whole
-    def headings(self, wid, choice):
-        """A work's topic headings by first verse id when a taking work shows "ours" (the work's topics.json), else None."""
+    def topic_titles(self, wid, choice):
+        """A work's topic titles by first verse id when a taking work shows "ours" (the work's topics.json), else None."""
         if choice != 'ours': return None
         return json.load(open(os.path.join(HERE, wid, 'topics.json'), encoding='utf-8'))
     def dump(self, rel, obj): return jsonio.dump_library(self.out, rel, obj)

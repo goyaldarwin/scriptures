@@ -1,7 +1,7 @@
 # Reconciliation: जय जय पितरजी महाराज
 
 ## Witnesses
-- **The book (base):** ५१ चालीसा संग्रह आरतियों सहित (Randhir Prakashan, Haridwar, 2000), p. 166, "आरती श्री पितर जी की"; scriptures-data `hinduism/chalisa/books/aarti-chalisa-sangrah/` (page image i-165), read on the page image. Ten printed lines in pairs: the first pair ends ॥ with no cue (the refrain), the four after it each end ॥ with the cue "जय". (The dohā printed above the heading, जीवन सफल जो चाहिए…, closes the Pitar Chālīsā on the page before; it is not part of the āratī.)
+- **The book (base):** ५१ चालीसा संग्रह आरतियों सहित (Randhir Prakashan, Haridwar, 2000), p. 166, "आरती श्री पितर जी की"; scriptures-data `hinduism/chalisa/books/aarti-chalisa-sangrah/` (page image i-165), read on the page image. Ten printed lines in pairs: the first pair ends ॥ with no cue (the refrain), the four after it each end ॥ with the cue "जय". (The dohā printed above the title, जीवन सफल जो चाहिए…, closes the Pitar Chālīsā on the page before; it is not part of the āratī.)
 - **Drik Panchang** (`hinduism/aarti/pitar/pitar-aarti/printouts/drikpanchang/shri-pitar-aarti.html`): the same text word for word, with the refrain and the first stanza printed as one group and the cue जय जय पितरजी महाराज after each group.
 
 The rule: keep the book; correct it only where it is clearly wrong. The library's writing standard (docs/PLAYBOOK.md §3): an āratī's verse has no comma (the book's comma between the halves of a line becomes a line break, a half per line); the refrain (टेक) is shown once; stanzas numbered (॥१॥).
