@@ -57,6 +57,7 @@ def propose(ids, at, L, Y, hidden):
         if any(p is None for p in need) or not all(L[j] for j in range(a, b)): continue
         share = [p * L[j] for p, j in zip(need, range(a, b))]
         lo, hi = at[ids[a]], at[ids[b]]
+        if hi <= lo: continue   # the recording does not sing these in the text's order: no proposal
         out[k] = (lo + (hi - lo) * sum(share[:k - a]) / sum(share), lo, hi, need[k - a])
     return out
 
