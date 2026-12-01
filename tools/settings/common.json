@@ -11,7 +11,7 @@
   "repair_proof_s": 1,
   "repair_proof_share": 0.9,
   "repair_proof_min": 15,
-  "repair_decoy_share": 0.1,
+  "repair_decoy_share": 0.02,
   "repair_run_min": 0.6,
   "repair_run_max": 1.8
  },

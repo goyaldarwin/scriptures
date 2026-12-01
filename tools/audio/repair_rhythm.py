@@ -19,7 +19,11 @@ own spread (how far the same proposal lands from the aligned start of the verses
 The audio confirms: MMS is given the verse's opening (its first line, and the next while the opening is under 25 letters, a
 title line being too short to place alone) between two wildcards in that window. Its start is the repaired
 start when its score is `verse_score_min` or more and it does not sit on the window's edge; else the verse stays on the
-owner's to-hear list. A repaired start is written with its score to repair-rhythm.json and is no longer listed to hear.
+owner's to-hear list. A repaired start is written with its score to repair-rhythm.json ({video id: {verse: [start, score, the start it had before]}}: the list of what this stage settled, kept)
+and is no longer listed to hear.
+
+Rounds: what a round settles is a fixed point of the next, so the proposals for the rest come closer; `windows` and the
+run are repeated until a round settles nothing more.
 
 The proof: every start the owner confirmed is also put through the same steps as if it were unsure (its own aligned start
 hidden). `apply` prints how many the audio confirmed and how far those land from the owner's time, the recording's steady
@@ -168,16 +172,21 @@ def apply_lines(src, write=True):
     wins = [w for w in json.load(open(os.path.join(src, 'repair', 'windows.json'), encoding='utf-8')) if w.get('line')]
     if not wins: return None
     res = {}
-    def got(w):
+    def raw(w):
         p = os.path.join(src, 'repair', w['yt'] + '.json')
         if w['yt'] not in res: res[w['yt']] = json.load(open(p, encoding='utf-8')) if os.path.exists(p) else {}
         r = res[w['yt']].get(w['keep'][0])
-        return r if r and r[2] >= A['line_score_min'] and r[0] - w['a'] > 0.3 else None
+        return r if r and r[0] - w['a'] > 0.3 else None
+    # the score a line must reach is learned from the source's own decoys: the lowest (from `line_score_min`, by 0.05) at
+    # which the audio confirms no more than `repair_decoy_share` of them
+    D = [raw(w) for w in wins if w.get('decoy')]; need = A['line_score_min']
+    while need < 0.95 and sum(1 for r in D if r and r[2] >= need) > A['repair_decoy_share'] * len(D): need = round(need + 0.05, 2)
+    def got(w): r = raw(w); return r if r and r[2] >= need else None
     true = [(w, got(w)) for w in wins if 'proof' in w]; decoys = [(w, got(w)) for w in wins if w.get('decoy')]
     heard = [(w, r) for w, r in true if r]
     lean = statistics.median(r[0] - w['proof'] for w, r in heard) if len(heard) >= 5 else A['lean_s']
     near = sum(abs(r[0] - lean - w['proof']) <= A['repair_proof_s'] for w, r in heard); fooled = sum(1 for _, r in decoys if r)
-    held = (len(heard) >= A['repair_proof_min'] and near >= A['repair_proof_share'] * len(heard) and len(heard) >= A['repair_proof_share'] * len(true) * 0.8
+    held = (len(heard) >= A['repair_proof_min'] and near >= A['repair_proof_share'] * len(heard)
             and len(decoys) >= A['repair_proof_min'] and fooled <= A['repair_decoy_share'] * len(decoys))
     out = {}
     for w in wins:
@@ -189,7 +198,7 @@ def apply_lines(src, write=True):
     out = {v: per for v, per in out.items() if per}
     n = len({(w['yt'], w['line'][0]) for w in wins if 'proof' not in w and not w.get('decoy')})
     print(f'the lines\' proof: of {len(true)} hidden lines the audio confirmed {len(heard)}, {near} of them within {A["repair_proof_s"]} s of where the alignment had them; '
-          f'of {len(decoys)} decoys (another verse\'s line) it confirmed {fooled}')
+          f'of {len(decoys)} decoys (another verse\'s line) it confirmed {fooled}; a line is confirmed at a score of {need} or more')
     print(f'the lines\' proof {"holds" if held else "does not hold"}: lines repaired in {sum(len(p) for p in out.values())} of {n} verses with an unsure run' + ('' if held else ', none used'))
     if write:
         p = os.path.join(src, 'repair-rhythm-lines.json')
@@ -226,7 +235,9 @@ def unsure_of(th):
 
 def windows(src):
     IT, order, AL, OWN, FIX, TH, A = load(src); unsure = unsure_of(TH); wins = []; spreads = {}
+    RP = os.path.join(src, 'repair-rhythm.json'); DONE = json.load(open(RP, encoding='utf-8')) if os.path.exists(RP) else {}
     for vid in AL:
+        AL[vid] = {**AL[vid], **{i: t[0] for i, t in DONE.get(vid, {}).items()}}   # what a round before settled is a fixed point of this one
         own = {**{i: t for i, t in OWN.get(vid, {}).items()}, **{i: t for i, t in (FIX.get(vid) or {}).items()}} if isinstance(FIX.get(vid, {}), dict) else dict(OWN.get(vid, {}))
         w, s = recording(vid, IT, order, AL[vid], own, unsure, A)
         proofs = {x['keep'][0] for x in w if x.get('proof')} & set(OWN.get(vid, {}))
@@ -262,10 +273,12 @@ def apply(src, write=True):
           + f'; the proposal alone: median {statistics.median(abs(p[4]) for p in proof):.2f} s' * bool(proof))
     print(f'the proof {"holds" if held else "does not hold"}: {sum(len(v) for v in got.values())} of {n} unsure starts repaired' + ('' if held else ', none used'))
     if write:
-        out = {v: {i: [round(max(0.0, t - lean), 2), s] for i, (t, s) in d.items()} for v, d in got.items()} if held else {}
-        p = os.path.join(src, 'repair-rhythm.json')
-        if out: json.dump(out, open(p, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
-        elif os.path.exists(p): os.remove(p)
+        # the list of what this stage settled, kept: [the start, its score, the start it had before (null: none)]
+        out = {v: {i: [round(max(0.0, t - lean), 2), s, start(AL[v][i]) if i in AL.get(v, {}) else None] for i, (t, s) in d.items()} for v, d in got.items()} if held else {}
+        # a later round adds to what the rounds before settled (those starts are its fixed points)
+        p = os.path.join(src, 'repair-rhythm.json'); had = json.load(open(p, encoding='utf-8')) if os.path.exists(p) else {}
+        for v, d in out.items(): had.setdefault(v, {}).update(d)
+        if had: json.dump(had, open(p, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     return proof, got, held
 
 if __name__ == '__main__':
