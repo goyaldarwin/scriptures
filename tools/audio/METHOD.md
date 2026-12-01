@@ -141,9 +141,10 @@ verses around an unsure start say about where it should be, and the aligner look
 1. **What is learned** belongs to the recording and to the place in it: the seconds a letter takes in each type of
    verse, from the 12 nearest verses of that type (a reciter changes pace and style part-way, and two reciters of one
    text differ).
-2. **Which starts are unsure:** a verse the checks flag for two reasons or more, and a verse a session listed itself
-   (`to-hear.json` → `also`). Pace alone never calls a start wrong. The owner's confirmed starts and a session's
-   hand-checked ones are never unsure; they and the other aligned starts are the fixed points.
+2. **Which starts are unsure:** every verse on the to-hear list (the checks' signs, and a session's own `also`),
+   with or without an aligned start. One sign is enough to look again, because looking again moves nothing by itself:
+   the audio must confirm, and the recording's proof must hold. The owner's confirmed starts and a session's
+   hand-checked ones are never unsure; they, the other aligned starts and what an earlier round settled are the fixed points.
 3. **Rhythm proposes:** between the fixed points before and after, the time is shared out by each verse's letters at
    its type's pace. The window is the proposal less and plus the recording's own spread (how far the same proposal lands
    from the aligned start of the sure verses, nine times in ten; 3 s at least, 15 s at most).
@@ -151,7 +152,7 @@ verses around an unsure start say about where it should be, and the aligner look
    workflow, stage `repair`). Its start is the repaired start when it scores `verse_score_min` or more and is not on the
    window's edge. A start is never moved on rhythm alone.
 5. **What repair cannot settle stays on the owner's to-hear list**, and a repaired start leaves it. A repaired start is
-   kept apart, with its score, in `repair-rhythm.json`; a start's origin is the file that holds it (`confirmed.json`
+   kept apart in `repair-rhythm.json`, with its score and the start it had before (the list of what this stage settled); a start's origin is the file that holds it (`confirmed.json`
    the owner, `repair.json` a session's clip check, `repair-rhythm.json` this stage, `alignment.json` the aligner; none of
    them: fill).
 6. **The proof, in each recording:** every start the owner confirmed is put through the same steps as if it were unsure,
@@ -167,6 +168,21 @@ verses around an unsure start say about where it should be, and the aligner look
 | Bhagavata Purana, Sanskrit parayan | 126 | 126 | 119 | holds |
 | Katha Upanishad | 73 | 69 | 62 | does not hold (62 of 69 is under nine in ten) |
 | Manas, Kamlesh Upadhyay | 614 | 601 | 475 | does not hold |
+
+7. **Rounds:** what a round settles is a fixed point of the next, so the proposals for the rest come closer; the windows
+   and the run are repeated until a round settles nothing more.
+
+**Lines** (a recording timed line by line). Where the singing of a verse jumps over lines no singing has, a line took
+the time of two: the singing after the jump may be one of the lines it jumped (Shabad 536.2 in Sehaj Path Kirtan: the
+line ਕਰਿ ਪਰਪੰਚੁ… had no time and the next line was lit for two). The time between the lines around the jump is shared
+out by letters among the jumped lines and the one after, and each is looked for in its own window, where that time is
+0.6 to 1.8 times what those lines take at the recording's pace (less, and the recording does not sing them). The proof
+has two parts: pairs of lines the alignment found one after the other are hidden and found again; and decoys, another
+verse's line of about the same length asked for in the same window, which the audio must not confirm. The score a line
+must reach is the lowest at which no more than 2 in 100 decoys are confirmed, learned in each source. In Sehaj Path
+Kirtan: at 0.5 the audio confirmed 1 of 147 decoys and 253 of 300 hidden lines, 251 of them within 1 s of where the
+alignment had them; 2,456 lines in 1,274 verses were repaired (`repair-rhythm-lines.json`). A repaired line takes its
+place among the alignment's singings; the singing that was it under another line's name gives way.
 
 In the Manas the starts that miss are where the verse type changes (a dohā after caupāīs): music plays between them, the
 owner's start is before it and the aligner's after it (`tools/audio/measure_starts.py`: of the aligned starts, 4% are more

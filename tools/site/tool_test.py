@@ -138,6 +138,7 @@ def repair_by_rhythm():
             wins = [{'yt': 'v', 'a': 10.0, 'b': 30.0, 'proposal': 15.0, 'lines': [{'id': k, 'rom': 'x'}], 'keep': [k], **({'proof': True} if k in own else {})} for k in results]
             json.dump(wins, open(os.path.join(src, 'repair', 'windows.json'), 'w')); json.dump(results, open(os.path.join(src, 'repair', 'v.json'), 'w'))
             json.dump({'v': own}, open(os.path.join(src, 'confirmed.json'), 'w'))
+            if os.path.exists(os.path.join(src, 'repair-rhythm.json')): os.remove(os.path.join(src, 'repair-rhythm.json'))   # each try alone: a round adds to the rounds before
             with contextlib.redirect_stdout(io.StringIO()): R.apply(src)
             p = os.path.join(src, 'repair-rhythm.json'); return json.load(open(p))['v'] if os.path.exists(p) else {}
         good = {f'o{k}': [15.5, 20.0, 0.8] for k in range(20)}; own = {k: 15.0 for k in good}
@@ -145,6 +146,19 @@ def repair_by_rhythm():
         check('repair: a start the audio confirms is repaired, less the recording\'s lean; a low score or the window\'s edge repairs nothing', set(got) == {'u1'} and got['u1'][0] == 15.5, str(got))
         bad = {k: [15.5 + 3 * (n % 2), 20.0, 0.8] for n, k in enumerate(good)}
         check('repair: a recording whose proof does not hold uses none of its repairs', run({**bad, 'u1': [16.0, 20.0, 0.9]}, own) == {})
+    A = {'repair_run_min': 0.6, 'repair_run_max': 1.8}
+    # the owner's case: lines 0-3 sung, then a singing called line 6 where line 5 is sung, then line 7; lines 4 and 5 have no time
+    rows = [[0, 0, 4], [1, 4, 8], [2, 8, 14], [3, 14, 24], [6, 31, 38], [7, 47, 54]]; Ln = [10, 12, 20, 40, 30, 30, 30, 30]
+    runs = R.line_runs(rows, Ln, 54, 0.25, A)
+    check('repair: a singing that jumps over lines no singing has opens a run of those lines and the one after', runs == [(24, 47, [4, 5, 6])], str(runs))
+    sh = R.share(24, 47, [4, 5, 6], Ln)
+    check('repair: the run\'s time is shared out by letters', [round(sh[k][0], 2) for k in (4, 5, 6)] == [24, 31.67, 39.33], str(sh))
+    check('repair: no run where the time is too short for the lines (the recording does not sing them)', R.line_runs([[3, 14, 24], [6, 25, 32], [7, 33, 40]], Ln, 40, 0.25, A) == [])
+    with tempfile.TemporaryDirectory() as tmp:
+        json.dump({'v': {'x': [[5, 31.0, 38.0, 0.8], [6, 39.2, 46.0, 0.7]]}}, open(os.path.join(tmp, 'repair-rhythm-lines.json'), 'w'))
+        LN = R.with_repaired_lines(tmp, {'v': {'x': [list(r) for r in rows]}})
+        check('repair: a repaired line takes its place, and the singing that was it under another line\'s name gives way',
+              LN['v']['x'] == [[0, 0, 4], [1, 4, 8], [2, 8, 14], [3, 14, 24], [5, 31.0, 38.0], [6, 39.2, 46.0], [7, 47, 54]], str(LN['v']['x']))
 
 def no_merge_marks():
     """A merge left unfinished leaves its marks in a file; none is committed."""
