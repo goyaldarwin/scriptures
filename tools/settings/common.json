@@ -15,7 +15,8 @@
   "repair_run_min": 0.6,
   "repair_run_max": 1.8,
   "repair_fit_score_min": 0.3,
-  "repair_fit_share": 0.15
+  "repair_fit_share": 0.15,
+  "repair_self_max": 150
  },
  "library": {
   "genres": {
