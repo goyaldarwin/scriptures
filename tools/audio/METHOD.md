@@ -134,6 +134,46 @@ expired once), the `alignment` workflow takes the same file from its copy on Hug
 accepts it only with the SHA-256 pinned in `alignment.yml`: the file whose alignments of two recordings already aligned with
 Meta's download (the Kuber and Chandraghanta āratīs) came out identical, start, end and score of every verse.
 
+## Repair by rhythm
+A reciter keeps a steady pace: nearby verses of one type, in one recording, take about the same time for a letter. So the
+verses around an unsure start say about where it should be, and the aligner looks again only there
+(`tools/audio/repair_rhythm.py`; the numbers are named in `tools/settings/common.json` → `audio`, `repair_…`).
+1. **What is learned** belongs to the recording and to the place in it: the seconds a letter takes in each type of
+   verse, from the 12 nearest verses of that type (a reciter changes pace and style part-way, and two reciters of one
+   text differ).
+2. **Which starts are unsure:** a verse the checks flag for two reasons or more, and a verse a session listed itself
+   (`to-hear.json` → `also`). Pace alone never calls a start wrong. The owner's confirmed starts and a session's
+   hand-checked ones are never unsure; they and the other aligned starts are the fixed points.
+3. **Rhythm proposes:** between the fixed points before and after, the time is shared out by each verse's letters at
+   its type's pace. The window is the proposal less and plus the recording's own spread (how far the same proposal lands
+   from the aligned start of the sure verses, nine times in ten; 3 s at least, 15 s at most).
+4. **The audio confirms:** MMS is given the verse's opening between two wildcards in that window (the `alignment`
+   workflow, stage `repair`). Its start is the repaired start when it scores `verse_score_min` or more and is not on the
+   window's edge. A start is never moved on rhythm alone.
+5. **What repair cannot settle stays on the owner's to-hear list**, and a repaired start leaves it. A repaired start is
+   kept apart, with its score, in `repair-rhythm.json`; a start's origin is the file that holds it (`confirmed.json`
+   the owner, `repair.json` a session's clip check, `repair-rhythm.json` this stage, `alignment.json` the aligner; none of
+   them: fill).
+6. **The proof, in each recording:** every start the owner confirmed is put through the same steps as if it were unsure,
+   its own aligned start hidden. A recording's repaired starts are used only where the audio confirmed at least 15 of his
+   starts and nine in ten of those are within 1 s of his time (the recording's steady offset taken off).
+
+| Recording | The owner's starts tried | The audio confirmed | Of those, within 1 s of his time | The proof |
+|---|---|---|---|---|
+| Sehaj Path Kirtan | 20 | 19 | 18 | holds |
+| Sukhmani Sahib, Parminder Singh | 144 | 125 | 120 | holds |
+| Sundarkand, Ashwin Pathak | 41 | 36 | 33 | holds |
+| Durga Saptashati, Braja Beats | 86 | 84 | 77 | holds |
+| Bhagavata Purana, Sanskrit parayan | 126 | 126 | 119 | holds |
+| Katha Upanishad | 73 | 69 | 62 | does not hold (62 of 69 is under nine in ten) |
+| Manas, Kamlesh Upadhyay | 614 | 601 | 475 | does not hold |
+
+In the Manas the starts that miss are where the verse type changes (a dohā after caupāīs): music plays between them, the
+owner's start is before it and the aligner's after it (`tools/audio/measure_starts.py`: of the aligned starts, 4% are more
+than 1 s from the owner's time where the verse before is of the same type, 43% where the type changes). A pace rule alone
+finds one wrong start in ten and nine in ten of its flags are right, which is why two signs are asked before a start is
+called unsure and why the audio must confirm.
+
 ## Still to apply it to
 
 The recordings `docs/WORKS.md` lists as timed from the transcript alone (its last section, made by the build).

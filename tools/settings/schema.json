@@ -222,6 +222,41 @@
     "common"
    ],
    "why": "a verse sung this many times faster or slower than its neighbours is listed to hear"
+  },
+  "repair_window_min_s": {
+   "kind": "number",
+   "layers": [
+    "common"
+   ],
+   "why": "the repair stage looks at least this many seconds each side of where the pace proposes a start"
+  },
+  "repair_window_max_s": {
+   "kind": "number",
+   "layers": [
+    "common"
+   ],
+   "why": "and at most this many: a wider window is a new alignment, not a repair"
+  },
+  "repair_proof_s": {
+   "kind": "number",
+   "layers": [
+    "common"
+   ],
+   "why": "a repaired start counts as right in the proof when it is within this many seconds of the owner's time"
+  },
+  "repair_proof_share": {
+   "kind": "number",
+   "layers": [
+    "common"
+   ],
+   "why": "the share of the owner's starts the repair must get right in a recording before its repaired starts are used there"
+  },
+  "repair_proof_min": {
+   "kind": "number",
+   "layers": [
+    "common"
+   ],
+   "why": "the fewest of the owner's starts, confirmed by the audio, a recording's proof may rest on"
   }
  },
  "rules": {

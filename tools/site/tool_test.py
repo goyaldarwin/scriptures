@@ -9,7 +9,7 @@
   footnotes one verse per line.
 - A number of audio timing that tools/settings/common.json names is typed in no script.
 """
-import ast, glob, io, json, os, re, subprocess, sys, tempfile, tokenize
+import ast, contextlib, glob, io, json, os, re, shutil, subprocess, sys, tempfile, tokenize
 HERE = os.path.dirname(os.path.abspath(__file__)); REPO = os.path.dirname(os.path.dirname(HERE))
 sys.path.insert(0, os.path.join(REPO, 'tools')); import jsonio
 sys.path.insert(0, os.path.join(REPO, 'tools', 'audio')); import alignment_results
@@ -88,6 +88,69 @@ def named_numbers():
                 if v in named and '# not ' + named[v] not in tok.line: typed.append(f'{os.path.relpath(f, REPO)}:{tok.start[0]} {tok.string} ({named[v]})')
     check('a named number of audio timing is typed in no script', not typed, str(typed[:6]))
 
+def writers_names():
+    """A writer of the Granth has one spelling (docs/PLAYBOOK.md §6): our own meanings of the Gurbani works do not
+    write a Writer's name with its nukta dropped, or with "Das" joined where the name parts it or parted where the
+    name joins it. (A verse's own word ਰਾਮਦਾਸ, the Lord's servant, is not the writer's name: English "Ramdas".)"""
+    P = json.load(open(os.path.join(REPO, 'library', 'sikhism', 'gurbani', 'guru-granth-sahib', 'work.json'), encoding='utf-8'))['partitions']
+    names = [(l, re.sub(r'^(Guru|गुरु|ਗੁਰੂ) | (Ji|जी|ਜੀ)$', '', x[l])) for p in P if p['id'] == 'writer' for g in p['groups'] for x in g['list'] if x['id'].startswith('guru-') for l in ('hi', 'pa', 'en')]
+    wrong = {}
+    for l, n in names:
+        for das in ('Das', 'दास', 'ਦਾਸ'):
+            if n.endswith(' ' + das): wrong.setdefault(l, set()).add(n[:-len(das) - 1] + das.lower() if l == 'en' else n[:-len(das) - 1] + das)
+            elif n.endswith(das) and l != 'en': wrong.setdefault(l, set()).add(n[:-len(das)] + ' ' + das)
+        bare = n.replace('\u093c', '').replace('\u0a3c', '')
+        if bare != n: wrong.setdefault(l, set()).add(bare)
+    said = []
+    for f in glob.glob(os.path.join(REPO, 'tools', 'works', '*', 'meanings', '*', 'scriptures.json')):
+        l = f.split(os.sep)[-2]; text = open(f, encoding='utf-8').read()
+        if '"path": "sikhism/' not in open(os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(f))), 'work.json'), encoding='utf-8').read(): continue
+        said += [f'{os.path.relpath(f, REPO)}: {w}' for w in sorted(wrong.get(l, ())) if (('Guru ' + w) if l == 'en' else w) in text]
+    check('our Gurbani meanings spell each writer of the Granth as its Writer list does', bool(wrong) and not said, str(said[:6]))
+
+def repair_by_rhythm():
+    """The repair stage (tools/audio/METHOD.md, "Repair by rhythm"): the proposal shares the time between the fixed points
+    by letters at each type's pace; a stage's windows and results have their own folder; a result that scores low, or
+    sits on the window's edge, repairs nothing; and a recording whose proof does not hold uses none of its repairs."""
+    sys.path.insert(0, os.path.join(REPO, 'tools', 'audio')); import repair_rhythm as R
+    # ten verses, two types: a letter takes 0.5 s in type a and 1 s in type b; verse 5's start is hidden
+    Y = ['a', 'a', 'b', 'a', 'a', 'b', 'a', 'a', 'b', 'a', 'a', 'b', 'a', 'a', 'b', 'a']; L = [10, 12, 8, 10, 14, 8, 10, 12, 8, 10, 12, 8, 10, 12, 8, 10]
+    ids = [str(k) for k in range(len(Y))]; t = 0.0; at = {}
+    for i, y, n in zip(ids, Y, L): at[i] = t; t += n * (0.5 if y == 'a' else 1.0)
+    truth = at['5']; at['5'] = truth + 9
+    p = R.propose(ids, at, L, Y, {5})
+    check('repair: the pace of the verses around proposes the hidden start', 5 in p and abs(p[5][0] - truth) < 0.01, str(p.get(5)))
+    at2 = dict(at); at2['6'] = at['4'] - 1
+    check('repair: no proposal between fixed points that are out of order', 5 not in R.propose(ids, at2, L, Y, {5}))
+    old = os.environ.get('STAGE')
+    try:
+        os.environ['STAGE'] = 'repair'
+        check('repair: the stage\'s windows and results are in its own folder', alignment_results.windows_path('s').replace(os.sep, '/') == 's/repair/windows.json' and alignment_results.result_path('s', 'v').replace(os.sep, '/') == 's/repair/v.json')
+        os.environ.pop('STAGE'); check('repair: a run is the alignment\'s unless it says repair', alignment_results.result_path('s', 'v').replace(os.sep, '/') == 's/alignment/v.json')
+    finally:
+        if old is None: os.environ.pop('STAGE', None)
+        else: os.environ['STAGE'] = old
+    with tempfile.TemporaryDirectory() as tmp:
+        real = os.path.join(REPO, 'tools', 'works', 'ganesh-aarti', 'audio'); src = os.path.join(tmp, 's'); os.makedirs(os.path.join(src, 'repair'))
+        one = sorted(d for d in os.listdir(real) if os.path.exists(os.path.join(real, d, 'source.json')))[0]
+        shutil.copy(os.path.join(real, one, 'source.json'), src)
+        def run(results, own):
+            wins = [{'yt': 'v', 'a': 10.0, 'b': 30.0, 'proposal': 15.0, 'lines': [{'id': k, 'rom': 'x'}], 'keep': [k], **({'proof': True} if k in own else {})} for k in results]
+            json.dump(wins, open(os.path.join(src, 'repair', 'windows.json'), 'w')); json.dump(results, open(os.path.join(src, 'repair', 'v.json'), 'w'))
+            json.dump({'v': own}, open(os.path.join(src, 'confirmed.json'), 'w'))
+            with contextlib.redirect_stdout(io.StringIO()): R.apply(src)
+            p = os.path.join(src, 'repair-rhythm.json'); return json.load(open(p))['v'] if os.path.exists(p) else {}
+        good = {f'o{k}': [15.5, 20.0, 0.8] for k in range(20)}; own = {k: 15.0 for k in good}
+        got = run({**good, 'u1': [16.0, 20.0, 0.9], 'u2': [16.0, 20.0, 0.2], 'u3': [10.1, 20.0, 0.9]}, own)
+        check('repair: a start the audio confirms is repaired, less the recording\'s lean; a low score or the window\'s edge repairs nothing', set(got) == {'u1'} and got['u1'][0] == 15.5, str(got))
+        bad = {k: [15.5 + 3 * (n % 2), 20.0, 0.8] for n, k in enumerate(good)}
+        check('repair: a recording whose proof does not hold uses none of its repairs', run({**bad, 'u1': [16.0, 20.0, 0.9]}, own) == {})
+
+def no_merge_marks():
+    """A merge left unfinished leaves its marks in a file; none is committed."""
+    r = subprocess.run(['git', 'grep', '-l', '-E', '^(<<<<<<<|>>>>>>>) ', '--', 'tools', 'docs', '.github', 'CLAUDE.md'], cwd=REPO, capture_output=True, text=True).stdout.split()
+    check('no file holds the marks of an unfinished merge', not r, str(r[:5]))
+
 def one_word():
     """docs/GLOSSARY.md: nothing is called a heading. The shared code, the docs and the settings say topic, verse title,
     title line or title; a work's own source scripts may still name a field of the book they read."""
@@ -100,5 +163,5 @@ def one_word():
     check('nothing in the shared code, the docs or a work\'s settings is called a heading', not said, str(said[:8]))
 
 if __name__ == '__main__':
-    alignment_job(); alignment_job_layout(); sparse_scripts(); meaning_files(); named_numbers(); one_word()
+    alignment_job(); alignment_job_layout(); sparse_scripts(); meaning_files(); named_numbers(); one_word(); writers_names(); repair_by_rhythm(); no_merge_marks()
     print(f'{"all tool tests passed" if not BAD else str(len(BAD)) + " tool tests FAILED"}'); sys.exit(1 if BAD else 0)

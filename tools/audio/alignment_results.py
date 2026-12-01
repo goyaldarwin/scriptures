@@ -14,10 +14,23 @@ beside the source folder: the aligner reads the work's lines there.
 """
 import json, os, sys
 
+STAGES = ('alignment', 'repair')
+
+def stage():
+    """The stage a run works for (the environment's STAGE; alignment unless said): the alignment of a recording's
+    windows, or the repair stage's second look in its small windows (repair_rhythm.py)."""
+    s = os.environ.get('STAGE') or 'alignment'
+    if s not in STAGES: sys.exit(f'STAGE is {s!r}: one of {", ".join(STAGES)}')
+    return s
+
+def windows_path(source):
+    """The windows a run aligns: <source>/<stage>/windows.json."""
+    return os.path.join(source, stage(), 'windows.json')
+
 def result_path(source, vid):
     """Where a recording's raw result is kept: the one place that says so (alignment_mms.py writes it there,
-    alignment_merge.py reads it there, the workflow commits it from there)."""
-    return os.path.join(source, 'alignment', vid + '.json')
+    alignment_merge.py and repair_rhythm.py read it there, the workflow commits it from there): <source>/<stage>/<video id>.json."""
+    return os.path.join(source, stage(), vid + '.json')
 
 def work_folder(source):
     """The source's work in the library, from the repository's root: library/<the work of source.json>."""

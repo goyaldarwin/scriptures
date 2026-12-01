@@ -50,7 +50,7 @@ def by_line(src, lean, W, dry=False):
     TXT = {x['id']: ''.join(LA.rom(t) for t in (x.get('t') or [])) for x in IT}
     TI = LA.Titles(TXT)
     OWN = json.load(open(os.path.join(src, 'confirmed.json'))) if os.path.exists(os.path.join(src, 'confirmed.json')) else {}
-    own = {k for v in OWN.values() for k in v}
+    own = {k for v in OWN.values() for k in v} | repaired(src)
     aligned, lines, flags = {}, {}, collections.defaultdict(set)
     n = collections.Counter(); order = []; seen = set()
     for w in W:
@@ -102,6 +102,11 @@ def by_line(src, lean, W, dry=False):
                    'flags': {k: list(dict.fromkeys(i for i in order if i in v - own)) for k, v in sorted(flags.items())}, **({'also': also} if also else {})}, f, ensure_ascii=False, indent=1); f.write('\n')
     print(f"{n['started']} of {n['lines']} lines have a start; {n['singings']} singings ({n['from in-order']} first singings from the in-order alignment; {n['low']} lines kept below {AUDIO['line_score_min']:g} where the text places them; {n['split']} lines shared out of a singing that swallowed them; {n['dropped']} more MMS scored below 0.35, dropped); verses flagged: " + ', '.join(f'{k} {len(v - own)}' for k, v in sorted(flags.items())) + f'; to check {len(allf)}')
 
+def repaired(src):
+    """The verses whose start the repair stage settled (repair-rhythm.json): no longer listed to hear."""
+    p = os.path.join(src, 'repair-rhythm.json')
+    return {k for v in json.load(open(p, encoding='utf-8')).values() for k in v} if os.path.exists(p) else set()
+
 def main(src, lean, dry=False):
     W = json.load(open(os.path.join(src, 'alignment', 'windows.json'), encoding='utf-8'))
     if any(w.get('items') for w in W): return by_line(src, lean, W, dry)   # --dry: print the figures, write nothing (alignment_report.py)
@@ -112,7 +117,7 @@ def main(src, lean, dry=False):
     OWN = json.load(open(os.path.join(src, 'confirmed.json'))) if os.path.exists(os.path.join(src, 'confirmed.json')) else {}
     FIX = json.load(open(os.path.join(src, 'repair.json'))) if os.path.exists(os.path.join(src, 'repair.json')) else {}
     # neither a start the owner confirmed nor one set by hand from 5-s windows (repair.json, its windows in repair.md) is left to check
-    own = {k for v in OWN.values() for k in v} | {k for v in FIX.values() if isinstance(v, dict) for k in v}
+    own = {k for v in OWN.values() for k in v} | {k for v in FIX.values() if isinstance(v, dict) for k in v} | repaired(src)
     aligned, flags, LN = {}, collections.defaultdict(set), {}
     for yt, ids in order.items():
         p = result_path(src, yt)

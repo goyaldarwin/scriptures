@@ -102,6 +102,9 @@ L = lambda i: max(8, len(''.join(IT[i]['v'])))   # text length, used to spread t
 # repair.json (optional): {video id: {item id: seconds}} — when the verse's first word is heard, confirmed by the owner or in the transcript,
 # for lines the speech recogniser missed. Write the evidence beside each fix in repair.md.
 FP = os.path.join(SRC, 'repair.json'); FIX = json.load(open(FP)) if os.path.exists(FP) else {}
+# repair-rhythm.json (optional): {video id: {item id: [start, score]}} — the repair stage's starts (repair_rhythm.py): proposed by the pace of
+# the verses around, confirmed by the aligner in that small window, used only in a recording whose proof on the owner's times holds
+RP = os.path.join(SRC, 'repair-rhythm.json'); RHYTHM = json.load(open(RP)) if os.path.exists(RP) else {}
 # confirmed.json (optional): {video id: {item id: seconds or [start, end]}} — starts (and ends) the owner confirmed in the app's timing mode (sent through
 # a GitHub issue and written by tools/audio/apply_confirmed_times.py). They are used exactly as given and win over everything.
 ALP = os.path.join(SRC, 'alignment.json'); ALIGNED = json.load(open(ALP)) if os.path.exists(ALP) else {}
@@ -142,6 +145,7 @@ for r in REC:
                 tot = sum(L(y) for y in range(max(a_, mine[0]), min(b_, mine[-1] + 1))) or 1
                 acc = sum(L(y) for y in range(max(a_, mine[0]), x))
                 at[IT[x]['id']] = [ti, round(ta + (tb - ta) * acc / tot, 1)]
+        for iid, t in RHYTHM.get(v, {}).items(): at[iid] = [ti, t[0]]; heard.add(iid)   # the repair stage's starts
         for iid, t in FIX.get(v, {}).items(): at[iid] = [ti, round(max(0, t - 0.4), 2)]; heard.add(iid)
         print(v, 'aligned' if meta.get('alignment') == 'repeat-search' and v in ALIGNED else 'estimated by length:', a1 - a0 + 1, 'verses'); continue
     if not os.path.exists(p + '.done'): continue
@@ -184,6 +188,7 @@ for r in REC:
     items = {i: round(max(float(r.get('start', 0)), t - 0.4), 2) for i, t in first.items()}   # a segment may begin just before the track
     for iid in meta.get('unsung', []): items.pop(ID[iid], None)   # a verse the recording does not sing gets no time (source.json "unsung")
     for iid, t in ALIGNED.get(v, {}).items(): items[ID[iid]] = t[0] if isinstance(t, list) else t   # the forced aligner's starts (alignment.json) replace the transcript's
+    for iid, t in RHYTHM.get(v, {}).items(): items[ID[iid]] = t[0]   # the repair stage's starts replace the aligner's first ones
     for iid, t in FIX.get(v, {}).items(): items[ID[iid]] = round(max(0, t - 0.4), 2)   # hand-checked starts win (repair.json), with the same small lead
     items = sorted(items.items())
     clean, last = [], -1                       # drop matches that go backwards in time

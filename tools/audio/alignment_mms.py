@@ -22,7 +22,7 @@ order), "inorder": {…} (each line once, in the text's order), "read": the lett
 """
 import json, os, subprocess, sys, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from alignment_results import result_path, work_file
+from alignment_results import result_path, windows_path, work_file
 import numpy as np
 SR = 16000
 
@@ -60,7 +60,7 @@ def main(src):
     vid = os.environ['ONLY']
     rec = [r for r in json.load(open(os.path.join(src, 'recordings.json'))) if r['yt'] == vid][0]
     audio = os.path.join(os.environ.get('DATA_DIR', '.'), rec['data'])
-    wins = [w for w in json.load(open(os.path.join(src, 'alignment', 'windows.json'), encoding='utf-8')) if w['yt'] == vid]
+    wins = [w for w in json.load(open(windows_path(src), encoding='utf-8')) if w['yt'] == vid]
     out_p = result_path(src, vid)
     # the words of each line of each verse, to give each line its own start and end (the verse's "rom" is its lines' words in order)
     from alignment_windows import rom
