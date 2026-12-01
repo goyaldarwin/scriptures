@@ -3,6 +3,8 @@
 #   gh api repos/goyaldarwin/scriptures/actions/workflows/alignment.yml/dispatches -X POST -f ref=main
 #     -f inputs[source]=tools/works/<work>/audio/<source id> -f inputs[ids]=<id,id,…> -f inputs[ref]=<branch>).
 # First make <source>/alignment/windows.json (tools/audio/alignment_windows.py) on the branch `ref`.
+# With `stage` "repair" the same aligner looks again in the repair stage's small windows: <source>/repair/windows.json
+# (tools/audio/repair_rhythm.py windows), its results in <source>/repair/<video id>.json.
 # The recordings stay private, as in transcription.yml: each job fetches only its own speech-quality copy from
 # goyaldarwin/scriptures-data with the read-only token in DATA_TOKEN, onto its own throwaway machine; the audio is never
 # committed, uploaded or printed. Only the result is kept: <source>/alignment/<video id>.json, committed to `ref` (also when a job
@@ -26,11 +28,18 @@ on:
       data_ref:
         description: "branch of scriptures-data that holds the recordings (empty: its default branch)"
         default: ""
+      stage:
+        description: "alignment (the recording's windows) or repair (the repair stage's small windows)"
+        type: choice
+        options: [alignment, repair]
+        default: alignment
       per_job:
         description: "recordings aligned one after another in each job"
         default: "1"
 permissions:
   contents: write
+env:
+  STAGE: ${{ inputs.stage }}
 jobs:
   plan:
     runs-on: ubuntu-latest

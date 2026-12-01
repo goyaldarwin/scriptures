@@ -5,7 +5,12 @@
   "line_score_min": 0.35,
   "verse_score_min": 0.5,
   "disagreement_s": 2,
-  "pace_factor": 2
+  "pace_factor": 2,
+  "repair_window_min_s": 3,
+  "repair_window_max_s": 15,
+  "repair_proof_s": 1,
+  "repair_proof_share": 0.9,
+  "repair_proof_min": 15
  },
  "library": {
   "genres": {
