@@ -89,14 +89,17 @@ def by_line(src, lean, W, dry=False):
                 last = max(o[2] for o in good)
                 aligned.setdefault(w['yt'], {})[i] = [round(max(0.0, good[0][1] - lean), 2), round(last, 2)]
                 lines.setdefault(w['yt'], {})[i] = [[o[0], round(max(0.0, o[1] - lean), 2), o[2]] for o in good]
-    allf = {i for s in flags.values() for i in s} - own
-    if meta.get('status') == 'confirmed': allf = set()   # source.json "status": "confirmed": the owner heard it through and published it
+    # a session may list a verse of its own (to-hear.json → "also", the reason in repair.md): kept, and listed, until the owner confirms it
+    tp = os.path.join(src, 'to-hear.json'); prev = json.load(open(tp, encoding='utf-8')) if os.path.exists(tp) else {}
+    also = [i for i in prev.get('also', []) if i not in own]
+    allf = ({i for s in flags.values() for i in s} - own) | set(also)
+    if meta.get('status') == 'confirmed': allf = set(); also = []   # source.json "status": "confirmed": the owner heard it through and published it
     if not dry: json.dump(aligned, open(os.path.join(src, 'alignment.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
     if not dry: json.dump(lines, open(os.path.join(src, 'alignment-lines.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
     with open(os.path.join(src, 'to-hear.json') if not dry else os.devnull, 'w', encoding='utf-8') as f:
         json.dump({'why': f"Verses the line-by-line checks flag, for the owner's confirmation: the recording may not sing the verse its title names (or only part of it), more than a quarter of its lines have no singing, or the recording sings on after the verse (tools/audio/alignment_merge.py, lean {lean} s).",
                    'ids': list(dict.fromkeys(i for i in order if i in allf)),
-                   'flags': {k: list(dict.fromkeys(i for i in order if i in v - own)) for k, v in sorted(flags.items())}}, f, ensure_ascii=False, indent=1); f.write('\n')
+                   'flags': {k: list(dict.fromkeys(i for i in order if i in v - own)) for k, v in sorted(flags.items())}, **({'also': also} if also else {})}, f, ensure_ascii=False, indent=1); f.write('\n')
     print(f"{n['started']} of {n['lines']} lines have a start; {n['singings']} singings ({n['from in-order']} first singings from the in-order alignment; {n['low']} lines kept below {AUDIO['line_score_min']:g} where the text places them; {n['split']} lines shared out of a singing that swallowed them; {n['dropped']} more MMS scored below 0.35, dropped); verses flagged: " + ', '.join(f'{k} {len(v - own)}' for k, v in sorted(flags.items())) + f'; to check {len(allf)}')
 
 def main(src, lean, dry=False):

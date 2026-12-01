@@ -64,6 +64,8 @@ jobs:
           ref: ${{ inputs.ref }}
           path: src
           sparse-checkout: ${{ inputs.source }}
+      - name: the work's lines, beside the source folder (the aligner reads them from the same branch as the windows)
+        run: git -C src sparse-checkout add "$(python3 pub/tools/audio/alignment_results.py --work-folder "src/${{ inputs.source }}")"
       - name: the recordings' paths in scriptures-data
         id: rec
         env:
