@@ -170,6 +170,14 @@ def repair_by_rhythm():
         fitd = {k: [16.0, 20.0, 0.35 if n < 3 else 0.2] for n, k in enumerate(refused)}; FD = {k: {'decoy': True, 'next': 35.4, 'takes': 20.0} for k in refused}
         got = runself({**hidden, **fitd, 'u4': [16.0, 20.0, 0.4]}, {**SELF, **FD, 'u4': {'next': 35.4, 'takes': 20.0}})
         check('repair: the fit is not used in a source whose decoys pass it', got == {}, str(got))
+    # the self-proof's windows, on a real recording: each sure start hidden gets a window, with a decoy of other words
+    src = os.path.join(REPO, 'tools', 'works', 'katha-upanishad', 'audio', 'smvedroad')
+    IT, order, AL, OWN, FIX, TH, AU = R.load(src); unsure = R.unsure_of(TH); S = R.sure_of(src, AL, OWN, unsure, AU)
+    v = sorted(S)[0]; w, _ = R.recording(v, IT, order, AL[v], dict(OWN.get(v, {})), unsure, AU, S[v], R.decoys(IT, order))
+    selfw = [x for x in w if 'self' in x]; dec = {x['keep'][0][:-len('#decoy')]: x for x in w if x.get('decoy')}
+    check('repair: the self-proof hides sure starts (aligned, not to hear, not the owner\'s) and asks a decoy in each one\'s window',
+          len(selfw) >= 15 and all(x['keep'][0] in S[v] and x['keep'][0] not in OWN.get(v, {}) and x['keep'][0] not in unsure for x in selfw)
+          and all(x['keep'][0] in dec and dec[x['keep'][0]]['a'] == x['a'] and dec[x['keep'][0]]['lines'][0]['rom'] != x['lines'][0]['rom'] for x in selfw), f'{len(selfw)} hidden, {len(dec)} decoys')
     A = {'repair_run_min': 0.6, 'repair_run_max': 1.8}
     # the owner's case: lines 0-3 sung, then a singing called line 6 where line 5 is sung, then line 7; lines 4 and 5 have no time
     rows = [[0, 0, 4], [1, 4, 8], [2, 8, 14], [3, 14, 24], [6, 31, 38], [7, 47, 54]]; Ln = [10, 12, 20, 40, 30, 30, 30, 30]
