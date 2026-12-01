@@ -286,7 +286,8 @@ if not meta.get('alignment') == 'repeat-search':
         S = sorted((v[1], k) for k, v in at.items() if v[0] == t)
         for (a0, k), (a1, _) in zip(S, S[1:] + [(float('inf'), None)]): nxt[k] = at[k][2] if len(at[k]) > 2 else a1
 if os.path.exists(LP):
-    for v, per in json.load(open(LP)).items():
+    import repair_rhythm   # the repair stage's lines (repair-rhythm-lines.json) take their place among the alignment's
+    for v, per in repair_rhythm.with_repaired_lines(SRC, json.load(open(LP))).items():
         if v not in TI: continue
         for iid, occ in per.items():
             if iid not in at: continue
