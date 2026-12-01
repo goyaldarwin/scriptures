@@ -134,8 +134,8 @@ def repair_by_rhythm():
         real = os.path.join(REPO, 'tools', 'works', 'ganesh-aarti', 'audio'); src = os.path.join(tmp, 's'); os.makedirs(os.path.join(src, 'repair'))
         one = sorted(d for d in os.listdir(real) if os.path.exists(os.path.join(real, d, 'source.json')))[0]
         shutil.copy(os.path.join(real, one, 'source.json'), src)
-        def run(results, own):
-            wins = [{'yt': 'v', 'a': 10.0, 'b': 30.0, 'proposal': 15.0, 'lines': [{'id': k, 'rom': 'x'}], 'keep': [k], **({'proof': True} if k in own else {})} for k in results]
+        def run(results, own, more={}):
+            wins = [{'yt': 'v', 'a': 10.0, 'b': 30.0, 'proposal': 15.0, 'lines': [{'id': k, 'rom': 'x'}], 'keep': [k], **more.get(k, {}), **({'proof': True} if k in own else {})} for k in results]
             json.dump(wins, open(os.path.join(src, 'repair', 'windows.json'), 'w')); json.dump(results, open(os.path.join(src, 'repair', 'v.json'), 'w'))
             json.dump({'v': own}, open(os.path.join(src, 'confirmed.json'), 'w'))
             if os.path.exists(os.path.join(src, 'repair-rhythm.json')): os.remove(os.path.join(src, 'repair-rhythm.json'))   # each try alone: a round adds to the rounds before
@@ -144,6 +144,9 @@ def repair_by_rhythm():
         good = {f'o{k}': [15.5, 20.0, 0.8] for k in range(20)}; own = {k: 15.0 for k in good}
         got = run({**good, 'u1': [16.0, 20.0, 0.9], 'u2': [16.0, 20.0, 0.2], 'u3': [10.1, 20.0, 0.9]}, own)
         check('repair: a start the audio confirms is repaired, less the recording\'s lean; a low score or the window\'s edge repairs nothing', set(got) == {'u1'} and got['u1'][0] == 15.5, str(got))
+        low = {'u4': [16.0, 20.0, 0.4], 'u5': [16.0, 20.0, 0.4], 'u6': [16.0, 20.0, 0.25]}; FIT = {'u4': {'next': 35.4, 'takes': 20.0}, 'u5': {'next': 45.0, 'takes': 20.0}, 'u6': {'next': 35.4, 'takes': 20.0}}
+        got = run({**good, **low}, own, FIT)
+        check('repair: a lower score settles a start only where the verse then runs up to the start of the verse after', set(got) == {'u4'}, str(sorted(got)))
         bad = {k: [15.5 + 3 * (n % 2), 20.0, 0.8] for n, k in enumerate(good)}
         check('repair: a recording whose proof does not hold uses none of its repairs', run({**bad, 'u1': [16.0, 20.0, 0.9]}, own) == {})
     A = {'repair_run_min': 0.6, 'repair_run_max': 1.8}
