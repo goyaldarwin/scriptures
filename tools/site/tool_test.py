@@ -150,6 +150,7 @@ def repair_by_rhythm():
         bad = {k: [15.5 + 3 * (n % 2), 20.0, 0.8] for n, k in enumerate(good)}
         check('repair: a recording whose proof does not hold uses none of its repairs', run({**bad, 'u1': [16.0, 20.0, 0.9]}, own) == {})
         # the self-proof, where the owner has confirmed too few starts: sure starts hidden and found again, decoys refused
+        R.SELF_PROOF_USED = True   # as when the owner allows it
         def runself(results, more):
             wins = [{'yt': 'v', 'a': 10.0, 'b': 30.0, 'proposal': 15.0, 'lines': [{'id': k, 'rom': 'x'}], 'keep': [k], **more.get(k, {})} for k in results]
             json.dump(wins, open(os.path.join(src, 'repair', 'windows.json'), 'w')); json.dump(results, open(os.path.join(src, 'repair', 'v.json'), 'w'))
@@ -170,6 +171,8 @@ def repair_by_rhythm():
         fitd = {k: [16.0, 20.0, 0.35 if n < 3 else 0.2] for n, k in enumerate(refused)}; FD = {k: {'decoy': True, 'next': 35.4, 'takes': 20.0} for k in refused}
         got = runself({**hidden, **fitd, 'u4': [16.0, 20.0, 0.4]}, {**SELF, **FD, 'u4': {'next': 35.4, 'takes': 20.0}})
         check('repair: the fit is not used in a source whose decoys pass it', got == {}, str(got))
+        R.SELF_PROOF_USED = False
+        check('repair: the self-proof is not used until the owner allows it (SELF_PROOF_USED)', runself({**hidden, **refused, 'u1': [16.0, 20.0, 0.9]}, {**SELF, **DEC}) == {})
     # the self-proof's windows, on a real recording: each sure start hidden gets a window, with a decoy of other words
     src = os.path.join(REPO, 'tools', 'works', 'katha-upanishad', 'audio', 'smvedroad')
     IT, order, AL, OWN, FIX, TH, AU = R.load(src); unsure = R.unsure_of(TH); S = R.sure_of(src, AL, OWN, unsure, AU)
