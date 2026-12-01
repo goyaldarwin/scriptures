@@ -134,6 +134,18 @@ expired once), the `alignment` workflow takes the same file from its copy on Hug
 accepts it only with the SHA-256 pinned in `alignment.yml`: the file whose alignments of two recordings already aligned with
 Meta's download (the Kuber and Chandraghanta āratīs) came out identical, start, end and score of every verse.
 
+## Proving a rule on the owner's times
+A rule that flags or moves a start is used only when the owner's confirmed times show that it finds wrong starts and
+leaves the right ones alone. `python3 tools/audio/measure_starts.py` measures it on every recording that has both
+`alignment.json` and `confirmed.json` (1,611 verses in 23 recordings; a start is wrong when it is more than 1 s from
+the owner's time):
+- **Where the wrong starts are.** Where the verse before is of the same type, 4% of the aligned starts are wrong
+  (49 of 1,288). Where the type changes (a dohā after caupāīs, a salok before a pauri), 43% are (139 of 323): the
+  reciter pauses or the music plays between them, and the aligned start falls after the gap where the owner's is before it.
+- **Pace does not find them.** A verse's length for its letters, compared with the 20 verses nearest it, finds 7% of
+  the wrong starts at factor 2 and 13% at factor 1.5, and nine in ten of the starts it flags are right. Comparing only
+  with verses of its own type finds no more.
+
 ## Still to apply it to
 
 The recordings `docs/WORKS.md` lists as timed from the transcript alone (its last section, made by the build).

@@ -23,13 +23,15 @@ def deity(s): next(x for x in genre(s, 'aarti')['children'] if not x.get('work')
 def chalisa(s): next(w for w in works(genre(s, 'chalisa')) if w['title']['en'].endswith('Chalisa'))['title'] = {'hi': 'शिवचालीसा', 'en': 'Shiv Chalisa'}
 def stotra(s): genre(s, 'stotra')['children'][0]['title']['en'] = 'Someone Else'
 def gurbani(s): next(works(tradition(s, 'sikhism')))['salute'] = 'ॐ'
+def writer(s): next(x for x in tradition(s, 'sikhism')['children'][0]['children'] if x['id'] == 'guru-amar-das')['title']['hi'] = 'गुरु अमर दास जी'
 
 SHELF_PROOFS = [   # (the rule, how it is broken)
     ("the genres follow the tradition's order", genres),
     ('a deity is named with its salutation', deity),
     ('a chalisa is titled Shri <name> Chalisa, in separate words', chalisa),
     ("the stotras stand on their author's shelf", stotra),
-    ('every Gurbani work opens with ੴ', gurbani)]
+    ('every Gurbani work opens with ੴ', gurbani),
+    ("a writer of the Granth has one name, the Writer list's", writer)]
 WORK_PROOFS = [   # (the rule, a work's settings that break it)
     ('a work leaves out what its shelf says', dict(work('shiv-chalisa'), lang='awa')),
     ("a work replaces a shelf's value only where the rule set allows it", dict(work('shiv-chalisa'), lang='hi')),
@@ -72,7 +74,27 @@ def topic_twice(w): w['topics'] = [w['topics'][0], dict(w['topics'][0])]
 def script(w): w['items'][2]['l'] = 'hi'                        # a Gurmukhi verse catalogued as Hindi
 def section(w): w['sections']['no-such-section'] = {'hi': 'सर्ग', 'en': 'Sarga'}
 def accents_shown(w): w['items'][1]['t'][0] = w['items'][1]['t'][0].replace('\u0320', '').replace('\u030d', '')   # the svaras left out of the transliteration
+def bracket(w): line(w, lambda s: '(' + s)
+def standard(w): line(w, lambda s: s.replace('ा', 'ाा', 1) if 'ा' in s else s + 'िी')   # two vowel signs on one letter
+def work_id(w): w['id'] = 'another-work'
+def load(w): w['load'] = 'chapters'
+def plan(w): return next(p for p in w['partitions'] if p['kind'] == 'plan')
+def plan_order(w): plan(w)['end'] = plan(w)['end'][::-1]
+def plan_days(w): plan(w)['end'] = plan(w)['end'][:-1]
+def plan_name(w): plan(w).pop('long')
+def section_label(w): w['sections'][next(iter(w['sections']))] = 'Sarga'
+def number(w):
+    import re
+    for x in w['items']:
+        for k, l in enumerate(x['v']):
+            m = re.search(r'॥\s*([०-९]+)\s*॥', l)
+            if m: x['v'][k] = l.replace(m.group(1), '९९९'); return
 OTHER_WORK_PROOFS = [   # (the rule, the work it is proved on, how it is broken)
+    ("a reading plan's days end in reading order", 'durga-saptashati', plan_order),
+    ('a reading plan has an end for each of its days', 'durga-saptashati', plan_days),
+    ('a reading plan has its name, its long name and its unit in both languages', 'durga-saptashati', plan_name),
+    ('a section has its label in both languages', 'valmiki-ramayana', section_label),
+    ("a verse prints the number its place in the work gives it", 'bhagavad-gita', number),
     ("a verse is written in its language's script", 'japji-sahib', script),
     ('a section label names a section the work has', 'valmiki-ramayana', section),
     ("a Vedic verse's accents are shown in its transliteration", 'purusha-suktam', accents_shown)]
@@ -103,7 +125,11 @@ WORK_FILE_PROOFS = [
     ('a verse has its lines', empty),
     ('a verse belongs to a part the work has', part),
     ('every verse has a language the library knows', verse_language),
-    ('a verse type has its name in both languages', type_name)]
+    ('a verse type has its name in both languages', type_name),
+    ('a bracket or a quotation mark closes in its verse', bracket),
+    ('a verse is written by the text standard, no letter broken', standard),
+    ("a work's id is the one its shelf gives it", work_id),
+    ('a work is loaded whole or by its parts, nothing else', load)]
 
 def refused(f, *a):
     try: f(*a)
