@@ -292,6 +292,13 @@
     "common"
    ],
    "why": "the rhythm is that witness when the verse, from the start found, runs at its type's pace up to the start of the verse after, within this share of the time it takes"
+  },
+  "repair_self_max": {
+   "kind": "number",
+   "layers": [
+    "common"
+   ],
+   "why": "a source's self-proof (where the owner has confirmed too few starts) hides at most this many starts the alignment was sure of, and asks as many decoys: enough to measure, few enough that the run stays short"
   }
  },
  "rules": {

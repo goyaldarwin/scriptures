@@ -35,6 +35,8 @@ import collections, json, os, statistics, sys, unicodedata
 HERE = os.path.dirname(os.path.abspath(__file__)); REPO = os.path.dirname(os.path.dirname(HERE))
 sys.path.insert(0, HERE); sys.path.insert(0, os.path.join(REPO, 'tools', 'settings'))
 
+SELF_PROOF_USED = True    # a source the owner has confirmed too few starts in uses its repairs where its self-proof holds (the owner's decision,
+                          # knowing it cannot see a fault the aligner makes everywhere: the Manas passes it, 146 of 146, and fails his times, 475 of 601)
 OPENING_LETTERS = 25   # a verse's opening given to the aligner: its first line, and the next while this many letters are not reached (three lines at most)
 
 def letters(v): return sum(1 for c in ' '.join(v) if unicodedata.category(c)[0] in 'LM')
@@ -68,8 +70,10 @@ def propose(ids, at, L, Y, hidden):
         out[k] = (lo + (hi - lo) * sum(share[:k - a]) / sum(share), lo, hi, need[k - a], at[ids[k + 1]] if b == k + 1 else None, need[k - a] * L[k])
     return out
 
-def recording(vid, IT, order, aligned, own, unsure, A):
-    """The windows of one recording: its unsure verses, and the owner's confirmed ones as the proof."""
+def recording(vid, IT, order, aligned, own, unsure, A, hide=(), decoy=None):
+    """The windows of one recording: its unsure verses, and the owner's confirmed ones as the proof; and, for the
+    self-proof, the sure verses named in `hide` (each hidden in its turn, its aligned start the time to find again) with,
+    for each, a decoy: the opening `decoy(i)` gives (another verse's), asked for in the same window."""
     from alignment_windows import rom
     at = {i: start(v) for i, v in aligned.items() if i in IT}
     if not at: return [], None
@@ -89,19 +93,27 @@ def recording(vid, IT, order, aligned, own, unsure, A):
     if len(miss) < 10: return [], None
     miss.sort(); spread = min(A['repair_window_max_s'], max(A['repair_window_min_s'], miss[int(len(miss) * 0.9)]))
     wins = []
-    def window(k, p, proof):
+    def window(k, p, proof, **more):
         i = ids[k]; n = 1
         while n < min(3, len(IT[i]['v'])) and letters(IT[i]['v'][:n]) < OPENING_LETTERS: n += 1
         first = rom(IT[i]['t'][:n]) if IT[i].get('t') else ''
         if not first.strip(): return
         line = min(60.0, max(4.0, 1.5 * p[3] * letters(IT[i]['v'][:n])))
-        wins.append({'yt': vid, 'a': round(max(0.0, p[1], p[0] - spread), 2), 'b': round(min(p[2] + line, p[0] + spread + line), 2), 'proposal': round(p[0], 2),
-                     'lines': [{'id': i, 'rom': first}], 'keep': [i], **({'next': round(p[4], 2), 'takes': round(p[5], 2)} if p[4] is not None else {}), **({'proof': True} if proof else {})})
+        w = {'yt': vid, 'a': round(max(0.0, p[1], p[0] - spread), 2), 'b': round(min(p[2] + line, p[0] + spread + line), 2), 'proposal': round(p[0], 2),
+             'lines': [{'id': i, 'rom': first}], 'keep': [i], **({'next': round(p[4], 2), 'takes': round(p[5], 2)} if p[4] is not None else {}), **({'proof': True} if proof else {}), **more}
+        wins.append(w)
+        if 'self' in more and decoy:
+            d = decoy(i, first)
+            if d: wins.append({**{x: y for x, y in w.items() if x != 'self'}, 'lines': [{'id': i + '#decoy', 'rom': d}], 'keep': [i + '#decoy'], 'decoy': True})
     for k, p in propose(ids, at, L, Y, hid).items(): window(k, p, False)
     for i in own:                                             # the proof: each confirmed start hidden in its turn, proposed from the aligned starts around it
         if i not in pos or i not in aligned: continue
         k = pos[i]; p = propose(ids, at, L, Y, hid | {k}).get(k)
         if p: window(k, p, True)
+    for i in hide:                                            # the self-proof: each sure start hidden in its turn, to be found again
+        if i not in pos or i in own or i in unsure or i not in aligned: continue
+        k = pos[i]; p = propose(ids, at, L, Y, hid | {k}).get(k)
+        if p: window(k, p, False, self=round(start(aligned[i]), 2))
     return wins, spread
 
 # --- the lines of a recording timed line by line (alignment-lines.json: every singing of every line, in time order) ---
@@ -235,24 +247,64 @@ def unsure_of(th):
     moves nothing by itself: the audio must confirm, and the recording's proof must hold."""
     return set(th.get('ids', [])) | set(th.get('also', []))
 
-def windows(src):
+def sure_of(src, AL, OWN, unsure, A):
+    """{video id: the verses the alignment was sure of}: aligned, not on the to-hear list, not the owner's, and (where the
+    aligner's own result is kept, <source>/alignment/<video id>.json) scored `verse_score_min` or more; at most
+    `repair_self_max` in all, spread evenly over the source."""
+    every = []
+    for vid, per in AL.items():
+        p = os.path.join(src, 'alignment', vid + '.json'); raw = json.load(open(p, encoding='utf-8')) if os.path.exists(p) else None
+        for i in per:
+            if i in unsure or i in OWN.get(vid, {}): continue
+            r = raw.get(i) if isinstance(raw, dict) else None
+            if raw is not None and not (isinstance(r, list) and len(r) > 2 and r[2] >= A['verse_score_min']): continue
+            every.append((vid, i))
+    step = max(1, -(-len(every) // A['repair_self_max'])); out = {}
+    for vid, i in every[::step]: out.setdefault(vid, set()).add(i)
+    return out
+
+def decoys(IT, order):
+    """decoy(i, opening): another verse's opening, the nearest after the 7th verse on whose length is about the opening's
+    and whose words are not the same (a refrain repeated is not a decoy): the audio must refuse it."""
+    from alignment_windows import rom
+    import difflib
+    ids = sorted(IT, key=order.get)
+    def decoy(i, first):
+        k = order[i]
+        for j in range(7, min(len(ids), 400)):
+            x = IT[ids[(k + j) % len(ids)]]
+            if not x.get('t'): continue
+            n = 1
+            while n < min(3, len(x['t'])) and len(rom(x['t'][:n])) < len(first): n += 1
+            d = rom(x['t'][:n]).strip()
+            if d and abs(len(d) - len(first)) <= 0.5 * len(first) + 4 and difflib.SequenceMatcher(None, d, first).ratio() < 0.5: return d
+        return None
+    return decoy
+
+def windows(src, self_only=False):
+    """The windows of a source. Where the owner has confirmed fewer than `repair_proof_min` starts, the self-proof's too;
+    self_only: the self-proof's windows alone (to check it on a source whose proof the owner's times make)."""
     IT, order, AL, OWN, FIX, TH, A = load(src); unsure = unsure_of(TH); wins = []; spreads = {}
+    selfp = self_only or sum(len(v) for v in OWN.values()) < A['repair_proof_min']
+    SURE = sure_of(src, AL, OWN, unsure, A) if selfp else {}; decoy = decoys(IT, order) if selfp else None
     RP = os.path.join(src, 'repair-rhythm.json'); DONE = json.load(open(RP, encoding='utf-8')) if os.path.exists(RP) else {}
     for vid in AL:
         AL[vid] = {**AL[vid], **{i: t[0] for i, t in DONE.get(vid, {}).items()}}   # what a round before settled is a fixed point of this one
         own = {**{i: t for i, t in OWN.get(vid, {}).items()}, **{i: t for i, t in (FIX.get(vid) or {}).items()}} if isinstance(FIX.get(vid, {}), dict) else dict(OWN.get(vid, {}))
-        w, s = recording(vid, IT, order, AL[vid], own, unsure, A)
+        w, s = recording(vid, IT, order, AL[vid], own, unsure, A, SURE.get(vid, ()), decoy)
         proofs = {x['keep'][0] for x in w if x.get('proof')} & set(OWN.get(vid, {}))
         w = [x for x in w if not x.get('proof') or x['keep'][0] in proofs]
+        if self_only: w = [x for x in w if 'self' in x or x.get('decoy')]
         wins += w
         if s is not None: spreads[vid] = round(s, 2)
-    lw = lines_windows(src, IT, AL, A); wins += lw
+    lw = [] if self_only else lines_windows(src, IT, AL, A); wins += lw
     os.makedirs(os.path.join(src, 'repair'), exist_ok=True)
     with open(os.path.join(src, 'repair', 'windows.json'), 'w', encoding='utf-8') as f:
         f.write('[\n' + ',\n'.join(json.dumps(w, ensure_ascii=False, separators=(',', ':')) for w in wins) + '\n]\n')
-    vw = [w for w in wins if not w.get('line')]; n = sum(1 for w in vw if not w.get('proof'))
+    vw = [w for w in wins if not w.get('line')]; n = sum(1 for w in vw if not w.get('proof') and 'self' not in w and not w.get('decoy'))
+    if selfp: print(f'the self-proof: {sum(1 for w in vw if "self" in w)} starts the alignment was sure of hidden, and {sum(1 for w in vw if w.get("decoy"))} decoys')
     if lw: print(f'lines: {sum(1 for w in lw if "proof" not in w and not w.get("decoy"))} in unsure runs, {sum(1 for w in lw if "proof" in w)} hidden as the proof and {sum(1 for w in lw if w.get("decoy"))} decoys')
-    print(f'{n} unsure starts and {len(vw) - n} of the owner\'s as the proof, in {len({w["yt"] for w in wins})} recordings; {round(sum(w["b"] - w["a"] for w in wins) / 60)} minutes of audio; the window is the proposal ± {min(spreads.values(), default=0)}–{max(spreads.values(), default=0)} s')
+    print(f'{n} unsure starts and {sum(1 for w in vw if w.get("proof"))} of the owner\'s as the proof, in {len({w["yt"] for w in wins})} recordings; {round(sum(w["b"] - w["a"] for w in wins) / 60)} minutes of audio; the window is the proposal ± {min(spreads.values(), default=0)}–{max(spreads.values(), default=0)} s')
     return wins
 
 def fits(r, w, A):
@@ -262,24 +314,62 @@ def fits(r, w, A):
     return (w.get('next') is not None and r[2] >= A['repair_fit_score_min']
             and abs(r[0] - A['lean_s'] + w['takes'] - w['next']) <= A['repair_fit_share'] * w['takes'])
 
+def confirm(r, w, need, fit, A):
+    """The audio confirms a second look: off the window's edge, and scored `need` or more, or (where the fit is allowed)
+    `repair_fit_score_min` or more with the verse then running at its pace up to the start of the verse after."""
+    return bool(r) and r[0] - w['a'] > 0.3 and (r[2] >= need or (fit and fits(r, w, A)))
+
+def self_proof(wins, result, A):
+    """The self-proof of a source the owner has confirmed too few starts in. The confirming score is learned from the
+    decoys: the lowest (from `verse_score_min`, by 0.05) at which the audio confirms no more than `repair_decoy_share` of
+    them; the fit is allowed only where the decoys do not then pass it more often. It holds where the audio, at that
+    score, finds `repair_proof_min` or more of the hidden sure starts again, nine in ten of them within `repair_proof_s`
+    of the aligned start (the steady difference taken off), and refuses all but `repair_decoy_share` of
+    `repair_proof_min` or more decoys. (need, fit, lean, held, the counts)"""
+    D = [(w, result(w)) for w in wins if w.get('decoy')]; T = [(w, result(w)) for w in wins if 'self' in w]
+    share = A['repair_decoy_share'] * len(D); need = A['verse_score_min']
+    while need < 0.95 and sum(confirm(r, w, need, False, A) for w, r in D) > share: need = round(need + 0.05, 2)
+    fit = sum(confirm(r, w, need, True, A) for w, r in D) <= share
+    fooled = sum(confirm(r, w, need, fit, A) for w, r in D)
+    heard = [(w, r) for w, r in T if confirm(r, w, need, fit, A)]
+    lean = statistics.median(r[0] - w['self'] for w, r in heard) if len(heard) >= 5 else A['lean_s']
+    near = sum(abs(r[0] - w['self'] - lean) <= A['repair_proof_s'] for w, r in heard)
+    held = (len(heard) >= A['repair_proof_min'] and near >= A['repair_proof_share'] * len(heard)
+            and len(D) >= A['repair_proof_min'] and fooled <= share)
+    return need, fit, lean, held, {'hidden': len(T), 'heard': len(heard), 'near': near, 'decoys': len(D), 'fooled': fooled}
+
 def apply(src, write=True):
     IT, order, AL, OWN, FIX, TH, A = load(src)
     wins = [w for w in json.load(open(os.path.join(src, 'repair', 'windows.json'), encoding='utf-8')) if not w.get('line')]
+    res = {}
+    def result(w):
+        p = os.path.join(src, 'repair', w['yt'] + '.json')
+        if w['yt'] not in res: res[w['yt']] = json.load(open(p, encoding='utf-8')) if os.path.exists(p) else {}
+        return res[w['yt']].get(w['keep'][0])
+    owners = sum(len(v) for v in OWN.values()) >= A['repair_proof_min']
+    need, fit, held, lean, said = A['verse_score_min'], True, False, A['lean_s'], None
+    if any('self' in w for w in wins):
+        need, fit, lean, held, c = self_proof(wins, result, A)
+        said = (f'the self-proof: of {c["hidden"]} starts the alignment was sure of, hidden, the audio found {c["heard"]} again, {c["near"]} of them within {A["repair_proof_s"]} s; '
+                f'of {c["decoys"]} decoys (another verse\'s opening) it confirmed {c["fooled"]}; a start is confirmed at a score of {need} or more' + ('' if fit else ', and the fit is not used here'))
+        print(said); print(f'the self-proof {"holds" if held else "does not hold"}' + (' (the owner\'s times make this source\'s proof)' if owners else '' if SELF_PROOF_USED else ' (not used: SELF_PROOF_USED is off)'))
+        held = held and (owners or SELF_PROOF_USED)
     got, proof = {}, []
     for w in wins:
-        p = os.path.join(src, 'repair', w['yt'] + '.json'); i = w['keep'][0]
-        r = (json.load(open(p, encoding='utf-8')) if os.path.exists(p) else {}).get(i)
-        ok = bool(r) and r[0] - w['a'] > 0.3 and (r[2] >= A['verse_score_min'] or fits(r, w, A))
+        if 'self' in w or w.get('decoy'): continue
+        i = w['keep'][0]; r = result(w)
+        ok = confirm(r, w, need if not owners else A['verse_score_min'], fit or owners, A)
         if w.get('proof'): proof.append((w['yt'], i, ok, r and r[0] - start(OWN[w['yt']][i]), w['proposal'] - start(OWN[w['yt']][i])))
         elif ok: got.setdefault(w['yt'], {})[i] = [r[0], r[2]]
-    heard = [p for p in proof if p[2]]
-    lean = statistics.median(p[3] for p in heard) if len(heard) >= 5 else A['lean_s']
-    near = [abs(p[3] - lean) for p in heard]
-    held = len(heard) >= A['repair_proof_min'] and sum(d <= A['repair_proof_s'] for d in near) >= A['repair_proof_share'] * len(near)
-    n = sum(1 for w in wins if not w.get('proof'))
-    print(f'the proof: of {len(proof)} starts the owner confirmed, the audio confirmed {len(heard)}; of those {sum(d <= A["repair_proof_s"] for d in near)} are within {A["repair_proof_s"]} s of his time'
-          + (f' (median {statistics.median(near):.2f} s, nine in ten within {sorted(near)[int(len(near) * 0.9)]:.2f} s; lean {lean:+.2f} s)' if near else '')
-          + f'; the proposal alone: median {statistics.median(abs(p[4]) for p in proof):.2f} s' * bool(proof))
+    if owners or proof:   # the owner's times make the proof where he has confirmed enough starts; else they are only printed
+        heard = [p for p in proof if p[2]]
+        olean = statistics.median(p[3] for p in heard) if len(heard) >= 5 else A['lean_s']
+        near = [abs(p[3] - olean) for p in heard]
+        if owners: lean, held = olean, len(heard) >= A['repair_proof_min'] and sum(d <= A['repair_proof_s'] for d in near) >= A['repair_proof_share'] * len(near)
+        print(f'the proof: of {len(proof)} starts the owner confirmed, the audio confirmed {len(heard)}; of those {sum(d <= A["repair_proof_s"] for d in near)} are within {A["repair_proof_s"]} s of his time'
+              + (f' (median {statistics.median(near):.2f} s, nine in ten within {sorted(near)[int(len(near) * 0.9)]:.2f} s; lean {olean:+.2f} s)' if near else '')
+              + (f'; the proposal alone: median {statistics.median(abs(p[4]) for p in proof):.2f} s' if proof else ''))
+    n = sum(1 for w in wins if not w.get('proof') and 'self' not in w and not w.get('decoy'))
     print(f'the proof {"holds" if held else "does not hold"}: {sum(len(v) for v in got.values())} of {n} unsure starts repaired' + ('' if held else ', none used'))
     if write:
         # the list of what this stage settled, kept: [the start, its score, the start it had before (null: none)]
@@ -291,7 +381,8 @@ def apply(src, write=True):
     return proof, got, held
 
 if __name__ == '__main__':
-    if len(sys.argv) != 3 or sys.argv[1] not in ('windows', 'apply'): sys.exit(__doc__)
-    src = os.path.abspath(sys.argv[2])
-    if sys.argv[1] == 'windows': windows(src)
-    else: apply(src); apply_lines(src)
+    a = [x for x in sys.argv[1:] if not x.startswith('--')]
+    if len(a) != 2 or a[0] not in ('windows', 'apply'): sys.exit(__doc__)
+    src = os.path.abspath(a[1])
+    if a[0] == 'windows': windows(src, '--self' in sys.argv)
+    else: apply(src, '--dry' not in sys.argv); apply_lines(src, '--dry' not in sys.argv)

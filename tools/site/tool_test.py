@@ -149,6 +149,39 @@ def repair_by_rhythm():
         check('repair: a lower score settles a start only where the verse then runs up to the start of the verse after', set(got) == {'u4'}, str(sorted(got)))
         bad = {k: [15.5 + 3 * (n % 2), 20.0, 0.8] for n, k in enumerate(good)}
         check('repair: a recording whose proof does not hold uses none of its repairs', run({**bad, 'u1': [16.0, 20.0, 0.9]}, own) == {})
+        # the self-proof, where the owner has confirmed too few starts: sure starts hidden and found again, decoys refused
+        used = R.SELF_PROOF_USED; R.SELF_PROOF_USED = True
+        def runself(results, more):
+            wins = [{'yt': 'v', 'a': 10.0, 'b': 30.0, 'proposal': 15.0, 'lines': [{'id': k, 'rom': 'x'}], 'keep': [k], **more.get(k, {})} for k in results]
+            json.dump(wins, open(os.path.join(src, 'repair', 'windows.json'), 'w')); json.dump(results, open(os.path.join(src, 'repair', 'v.json'), 'w'))
+            json.dump({}, open(os.path.join(src, 'confirmed.json'), 'w'))
+            if os.path.exists(os.path.join(src, 'repair-rhythm.json')): os.remove(os.path.join(src, 'repair-rhythm.json'))
+            with contextlib.redirect_stdout(io.StringIO()): R.apply(src)
+            p = os.path.join(src, 'repair-rhythm.json'); return json.load(open(p))['v'] if os.path.exists(p) else {}
+        hidden = {f's{k}': [15.5, 20.0, 0.8] for k in range(20)}; SELF = {k: {'self': 15.0} for k in hidden}
+        refused = {f's{k}#decoy': [12.0, 20.0, 0.2] for k in range(20)}; DEC = {k: {'decoy': True} for k in refused}
+        got = runself({**hidden, **refused, 'u1': [16.0, 20.0, 0.9]}, {**SELF, **DEC})
+        check('repair: with too few of the owner\'s starts, the self-proof gates the source: hidden sure starts found again, decoys refused', set(got) == {'u1'} and got['u1'][0] == 15.5, str(got))
+        fooled = {k: [16.0, 20.0, 0.58 if n < 3 else 0.2] for n, k in enumerate(refused)}
+        got = runself({**hidden, **fooled, 'u1': [16.0, 20.0, 0.55], 'u2': [16.0, 20.0, 0.7]}, {**SELF, **DEC})
+        check('repair: the confirming score is learned from the decoys (three of twenty confirmed at 0.58: the score must be 0.6)', set(got) == {'u2'}, str(sorted(got)))
+        check('repair: a source whose decoys are not refused uses none of its repairs', runself({**hidden, **{k: [16.0, 20.0, 0.99] for k in refused}, 'u1': [16.0, 20.0, 0.99]}, {**SELF, **DEC}) == {})
+        lost = {k: [15.5 + 3 * (n % 2), 20.0, 0.8] for n, k in enumerate(hidden)}
+        check('repair: a source whose hidden sure starts are not found again where they were uses none of its repairs', runself({**lost, **refused, 'u1': [16.0, 20.0, 0.9]}, {**SELF, **DEC}) == {})
+        fitd = {k: [16.0, 20.0, 0.35 if n < 3 else 0.2] for n, k in enumerate(refused)}; FD = {k: {'decoy': True, 'next': 35.4, 'takes': 20.0} for k in refused}
+        got = runself({**hidden, **fitd, 'u4': [16.0, 20.0, 0.4]}, {**SELF, **FD, 'u4': {'next': 35.4, 'takes': 20.0}})
+        check('repair: the fit is not used in a source whose decoys pass it', got == {}, str(got))
+        R.SELF_PROOF_USED = False
+        check('repair: the self-proof is not used where it is switched off (SELF_PROOF_USED)', runself({**hidden, **refused, 'u1': [16.0, 20.0, 0.9]}, {**SELF, **DEC}) == {})
+        R.SELF_PROOF_USED = used
+    # the self-proof's windows, on a real recording: each sure start hidden gets a window, with a decoy of other words
+    src = os.path.join(REPO, 'tools', 'works', 'katha-upanishad', 'audio', 'smvedroad')
+    IT, order, AL, OWN, FIX, TH, AU = R.load(src); unsure = R.unsure_of(TH); S = R.sure_of(src, AL, OWN, unsure, AU)
+    v = sorted(S)[0]; w, _ = R.recording(v, IT, order, AL[v], dict(OWN.get(v, {})), unsure, AU, S[v], R.decoys(IT, order))
+    selfw = [x for x in w if 'self' in x]; dec = {x['keep'][0][:-len('#decoy')]: x for x in w if x.get('decoy')}
+    check('repair: the self-proof hides sure starts (aligned, not to hear, not the owner\'s) and asks a decoy in each one\'s window',
+          len(selfw) >= 15 and all(x['keep'][0] in S[v] and x['keep'][0] not in OWN.get(v, {}) and x['keep'][0] not in unsure for x in selfw)
+          and all(x['keep'][0] in dec and dec[x['keep'][0]]['a'] == x['a'] and dec[x['keep'][0]]['lines'][0]['rom'] != x['lines'][0]['rom'] for x in selfw), f'{len(selfw)} hidden, {len(dec)} decoys')
     A = {'repair_run_min': 0.6, 'repair_run_max': 1.8}
     # the owner's case: lines 0-3 sung, then a singing called line 6 where line 5 is sung, then line 7; lines 4 and 5 have no time
     rows = [[0, 0, 4], [1, 4, 8], [2, 8, 14], [3, 14, 24], [6, 31, 38], [7, 47, 54]]; Ln = [10, 12, 20, 40, 30, 30, 30, 30]
