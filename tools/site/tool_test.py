@@ -31,6 +31,22 @@ def alignment_job():
             check(f'alignment job, {label}: every result there is is named for saving, and the job fails only when one is missing',
                   found == have and r.returncode == want_rc, f'named {found}, exit code {r.returncode}')
 
+def alignment_job_layout():
+    """A job has the scripts in one checkout (pub: tools/audio only) and the source folder in another (src), with the
+    work's folder of the library added beside it. Everything the aligner opens must be found from the source folder."""
+    with tempfile.TemporaryDirectory() as tmp:
+        src = os.path.join(tmp, 'src', 'tools', 'works', 'w', 'audio', 's'); os.makedirs(src)
+        json.dump({'work': 'tradition/shelf/w'}, open(os.path.join(src, 'source.json'), 'w'))
+        r = subprocess.run([sys.executable, os.path.join(REPO, 'tools', 'audio', 'alignment_results.py'), '--work-folder', src], capture_output=True, text=True)
+        check('alignment job: the work folder to check out beside the source is named', r.stdout.strip() == 'library/tradition/shelf/w', r.stdout + r.stderr)
+        want = os.path.join(tmp, 'src', 'library', 'tradition', 'shelf', 'w', 'work.json')
+        check('alignment job: the work is read in the source\'s checkout, not the scripts\'', os.path.realpath(alignment_results.work_file(src)) == os.path.realpath(want), alignment_results.work_file(src))
+    wf = open(os.path.join(REPO, '.github', 'workflows', 'alignment.yml'), encoding='utf-8').read()
+    check('alignment job: the workflow checks the work folder out', 'alignment_results.py --work-folder' in wf and 'sparse-checkout add' in wf)
+    reads = [n for n in ('alignment_mms', 'alignment_mms_repeat_search') if re.search(r"__file__[^\n]*\n?[^\n]*'library'|'library'[^\n]*__file__", open(os.path.join(REPO, 'tools', 'audio', n + '.py'), encoding='utf-8').read())]
+    src_text = open(os.path.join(REPO, 'tools', 'audio', 'alignment_mms.py'), encoding='utf-8').read()
+    check('alignment job: the aligner finds the library from the source folder', not reads and "'library'" not in src_text and 'work_file(src)' in src_text, str(reads))
+
 def sparse_scripts():
     """The scripts a workflow runs as pub/tools/audio/<name>.py, where only tools/audio is checked out."""
     used = set()
@@ -84,5 +100,5 @@ def one_word():
     check('nothing in the shared code, the docs or a work\'s settings is called a heading', not said, str(said[:8]))
 
 if __name__ == '__main__':
-    alignment_job(); sparse_scripts(); meaning_files(); named_numbers(); one_word()
+    alignment_job(); alignment_job_layout(); sparse_scripts(); meaning_files(); named_numbers(); one_word()
     print(f'{"all tool tests passed" if not BAD else str(len(BAD)) + " tool tests FAILED"}'); sys.exit(1 if BAD else 0)
