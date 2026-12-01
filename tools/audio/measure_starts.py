@@ -1,5 +1,5 @@
 """How far the aligned starts stand from the owner's confirmed times, and whether a rule would find the wrong ones
-(tools/audio/METHOD.md, "Proving a rule on the owner's times"; docs/ROADMAP.md, "Repair by rhythm").
+(tools/audio/METHOD.md, "Repair by rhythm").
 
     python3 tools/audio/measure_starts.py [seconds, default 1]
 

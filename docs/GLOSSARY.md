@@ -75,7 +75,7 @@ An algorithm is named `<stage>-algo-<method>`; a stage may gain more methods.
 | Alignment | given the known text, find where each verse and line is sung | `alignment-algo-mms-in-order`, `alignment-algo-mms-repeat-search` |
 | Offset | remove the recording's steady lateness | `offset-algo-fixed`, `offset-algo-measured` |
 | Checking | find starts that look wrong | `checking-algo-score`, `checking-algo-disagreement`, `checking-algo-pace`, `checking-algo-order` |
-| Repair | settle what checking found | `repair-algo-clip-check` |
+| Repair | settle what checking found | `repair-algo-rhythm` (the pace of the verses around proposes, the aligner confirms in that window), `repair-algo-clip-check` (a session hears it in 5-s windows) |
 | Fill | give a time to a verse no other stage found | `fill-algo-spread-by-length` |
 | Ordering | keep starts in order around confirmed times | `ordering-algo-forward-only` |
 | Lighting | decide which verse is lit, in the app | `lighting-algo-start-to-start` |

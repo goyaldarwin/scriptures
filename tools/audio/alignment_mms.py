@@ -22,11 +22,7 @@ order), "inorder": {…} (each line once, in the text's order), "read": the lett
 """
 import json, os, subprocess, sys, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-<<<<<<< HEAD
 from alignment_results import result_path, windows_path, work_file
-=======
-from alignment_results import result_path, work_file
->>>>>>> refs/remotes/origin/next-round
 import numpy as np
 SR = 16000
 
