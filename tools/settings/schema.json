@@ -257,6 +257,27 @@
     "common"
    ],
    "why": "the fewest of the owner's starts, confirmed by the audio, a recording's proof may rest on"
+  },
+  "repair_decoy_share": {
+   "kind": "number",
+   "layers": [
+    "common"
+   ],
+   "why": "the most decoys (another verse's line asked for in a line's window) the audio may confirm before a source's repaired lines are not used: the second look must tell one line from another"
+  },
+  "repair_run_min": {
+   "kind": "number",
+   "layers": [
+    "common"
+   ],
+   "why": "lines the singing jumped over are looked for only where the time between the lines around is at least this share of what they take at the recording's pace: less, and the recording does not sing them"
+  },
+  "repair_run_max": {
+   "kind": "number",
+   "layers": [
+    "common"
+   ],
+   "why": "and at most this many times it: more, and something else is sung there"
   }
  },
  "rules": {
