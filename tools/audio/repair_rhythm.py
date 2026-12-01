@@ -368,7 +368,7 @@ def apply(src, write=True):
         if owners: lean, held = olean, len(heard) >= A['repair_proof_min'] and sum(d <= A['repair_proof_s'] for d in near) >= A['repair_proof_share'] * len(near)
         print(f'the proof: of {len(proof)} starts the owner confirmed, the audio confirmed {len(heard)}; of those {sum(d <= A["repair_proof_s"] for d in near)} are within {A["repair_proof_s"]} s of his time'
               + (f' (median {statistics.median(near):.2f} s, nine in ten within {sorted(near)[int(len(near) * 0.9)]:.2f} s; lean {olean:+.2f} s)' if near else '')
-              + f'; the proposal alone: median {statistics.median(abs(p[4]) for p in proof):.2f} s' * bool(proof))
+              + (f'; the proposal alone: median {statistics.median(abs(p[4]) for p in proof):.2f} s' if proof else ''))
     n = sum(1 for w in wins if not w.get('proof') and 'self' not in w and not w.get('decoy'))
     print(f'the proof {"holds" if held else "does not hold"}: {sum(len(v) for v in got.values())} of {n} unsure starts repaired' + ('' if held else ', none used'))
     if write:

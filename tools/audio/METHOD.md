@@ -174,6 +174,16 @@ verses around an unsure start say about where it should be, and the aligner look
 | Katha Upanishad | 73 | 69 | 62 | does not hold (62 of 69 is under nine in ten) |
 | Manas, Kamlesh Upadhyay | 614 | 601 | 475 | does not hold |
 
+   **The self-proof**, for a source the owner has confirmed fewer than 15 starts in: starts the alignment was sure of
+   (aligned, not on the to-hear list, scored `verse_score_min` or more; at most `repair_self_max`, spread over the
+   source) are hidden and found again, and in each one's window a decoy (another verse's opening of about its length,
+   not a refrain of it) is asked for, which the audio must refuse. The confirming score is learned from the decoys: the
+   lowest, from `verse_score_min`, at which no more than 2 in 100 are confirmed; the fit is allowed only where the decoys
+   do not then pass it more often. It holds where the audio finds 15 or more hidden starts again, nine in ten within 1 s
+   of the aligned start, and refuses all but 2 in 100 of 15 or more decoys. **It is not used** (`SELF_PROOF_USED` in
+   `repair_rhythm.py`): it cannot see a fault the aligner makes everywhere. In the Manas the second look lands within
+   1 s of the aligner's start 600 times in 601 and of the owner's time 475 times in 601; finding a start again agrees
+   with the aligner wherever the aligner is wrong. The owner decides whether it is used.
 7. **Rounds:** what a round settles is a fixed point of the next, so the proposals for the rest come closer; the windows
    and the run are repeated until a round settles nothing more.
 
