@@ -151,6 +151,11 @@ verses around an unsure start say about where it should be, and the aligner look
 4. **The audio confirms:** MMS is given the verse's opening between two wildcards in that window (the `alignment`
    workflow, stage `repair`). Its start is the repaired start when it scores `verse_score_min` or more and is not on the
    window's edge. A start is never moved on rhythm alone.
+   Where the rhythm is a second witness, a lower score settles the start (the owner: once we know the verse lies between
+   two points, a lower score may help): the score is `repair_fit_score_min` (0.3) or more, the verse after is a fixed
+   point, and from the start found the verse runs at its type's pace up to that verse's start, within 15% of the time it
+   takes. On the owner's times a second look scoring 0.3 to 0.5 is right 16 times in 17 where the verse so fits, and 4
+   in 6 where it does not, so without the fit the lower score is not used.
 5. **What repair cannot settle stays on the owner's to-hear list**, and a repaired start leaves it. A repaired start is
    kept apart in `repair-rhythm.json`, with its score and the start it had before (the list of what this stage settled); a start's origin is the file that holds it (`confirmed.json`
    the owner, `repair.json` a session's clip check, `repair-rhythm.json` this stage, `alignment.json` the aligner; none of

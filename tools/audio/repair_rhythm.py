@@ -18,7 +18,8 @@ own spread (how far the same proposal lands from the aligned start of the verses
 
 The audio confirms: MMS is given the verse's opening (its first line, and the next while the opening is under 25 letters, a
 title line being too short to place alone) between two wildcards in that window. Its start is the repaired
-start when its score is `verse_score_min` or more and it does not sit on the window's edge; else the verse stays on the
+start when it does not sit on the window's edge and its score is `verse_score_min` or more, or `repair_fit_score_min` or more
+where the verse then runs, at its type's pace, up to the start of the verse after (`fits`); else the verse stays on the
 owner's to-hear list. A repaired start is written with its score to repair-rhythm.json ({video id: {verse: [start, score, the start it had before]}}: the list of what this stage settled, kept)
 and is no longer listed to hear.
 
@@ -63,7 +64,8 @@ def propose(ids, at, L, Y, hidden):
         share = [p * L[j] for p, j in zip(need, range(a, b))]
         lo, hi = at[ids[a]], at[ids[b]]
         if hi <= lo: continue   # the recording does not sing these in the text's order: no proposal
-        out[k] = (lo + (hi - lo) * sum(share[:k - a]) / sum(share), lo, hi, need[k - a])
+        # … and, where the verse after is a fixed point, its start and the time this verse takes at its type's pace (the fit)
+        out[k] = (lo + (hi - lo) * sum(share[:k - a]) / sum(share), lo, hi, need[k - a], at[ids[k + 1]] if b == k + 1 else None, need[k - a] * L[k])
     return out
 
 def recording(vid, IT, order, aligned, own, unsure, A):
@@ -94,7 +96,7 @@ def recording(vid, IT, order, aligned, own, unsure, A):
         if not first.strip(): return
         line = min(60.0, max(4.0, 1.5 * p[3] * letters(IT[i]['v'][:n])))
         wins.append({'yt': vid, 'a': round(max(0.0, p[1], p[0] - spread), 2), 'b': round(min(p[2] + line, p[0] + spread + line), 2), 'proposal': round(p[0], 2),
-                     'lines': [{'id': i, 'rom': first}], 'keep': [i], **({'proof': True} if proof else {})})
+                     'lines': [{'id': i, 'rom': first}], 'keep': [i], **({'next': round(p[4], 2), 'takes': round(p[5], 2)} if p[4] is not None else {}), **({'proof': True} if proof else {})})
     for k, p in propose(ids, at, L, Y, hid).items(): window(k, p, False)
     for i in own:                                             # the proof: each confirmed start hidden in its turn, proposed from the aligned starts around it
         if i not in pos or i not in aligned: continue
@@ -253,6 +255,13 @@ def windows(src):
     print(f'{n} unsure starts and {len(vw) - n} of the owner\'s as the proof, in {len({w["yt"] for w in wins})} recordings; {round(sum(w["b"] - w["a"] for w in wins) / 60)} minutes of audio; the window is the proposal ± {min(spreads.values(), default=0)}–{max(spreads.values(), default=0)} s')
     return wins
 
+def fits(r, w, A):
+    """A second look that scores under `verse_score_min` still settles the start where the rhythm is its second witness: the
+    verse is known to lie between two fixed points, and from the start found it runs, at its type's pace, up to the start
+    of the verse after (within `repair_fit_share` of the time it takes). The score must still be `repair_fit_score_min`."""
+    return (w.get('next') is not None and r[2] >= A['repair_fit_score_min']
+            and abs(r[0] - A['lean_s'] + w['takes'] - w['next']) <= A['repair_fit_share'] * w['takes'])
+
 def apply(src, write=True):
     IT, order, AL, OWN, FIX, TH, A = load(src)
     wins = [w for w in json.load(open(os.path.join(src, 'repair', 'windows.json'), encoding='utf-8')) if not w.get('line')]
@@ -260,7 +269,7 @@ def apply(src, write=True):
     for w in wins:
         p = os.path.join(src, 'repair', w['yt'] + '.json'); i = w['keep'][0]
         r = (json.load(open(p, encoding='utf-8')) if os.path.exists(p) else {}).get(i)
-        ok = bool(r) and r[2] >= A['verse_score_min'] and r[0] - w['a'] > 0.3
+        ok = bool(r) and r[0] - w['a'] > 0.3 and (r[2] >= A['verse_score_min'] or fits(r, w, A))
         if w.get('proof'): proof.append((w['yt'], i, ok, r and r[0] - start(OWN[w['yt']][i]), w['proposal'] - start(OWN[w['yt']][i])))
         elif ok: got.setdefault(w['yt'], {})[i] = [r[0], r[2]]
     heard = [p for p in proof if p[2]]

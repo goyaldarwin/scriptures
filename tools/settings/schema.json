@@ -278,6 +278,20 @@
     "common"
    ],
    "why": "and at most this many times it: more, and something else is sung there"
+  },
+  "repair_fit_score_min": {
+   "kind": "number",
+   "layers": [
+    "common"
+   ],
+   "why": "the score a second look must still reach where the rhythm is its second witness (the owner: once we know the verse lies between two points, a lower score may help; measured on his times, such starts are right 16 times in 17)"
+  },
+  "repair_fit_share": {
+   "kind": "number",
+   "layers": [
+    "common"
+   ],
+   "why": "the rhythm is that witness when the verse, from the start found, runs at its type's pace up to the start of the verse after, within this share of the time it takes"
   }
  },
  "rules": {
