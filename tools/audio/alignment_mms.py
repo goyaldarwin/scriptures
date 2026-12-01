@@ -22,7 +22,7 @@ order), "inorder": {…} (each line once, in the text's order), "read": the lett
 """
 import json, os, subprocess, sys, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from alignment_results import result_path
+from alignment_results import result_path, work_file
 import numpy as np
 SR = 16000
 
@@ -65,8 +65,7 @@ def main(src):
     # the words of each line of each verse, to give each line its own start and end (the verse's "rom" is its lines' words in order)
     from alignment_windows import rom
     meta = json.load(open(os.path.join(src, 'source.json')))
-    repo = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-    NW = {x['id']: [len(rom([t]).split()) for t in (x.get('t') or [])] for x in json.load(open(os.path.join(repo, 'library', meta['work'], 'work.json'), encoding='utf-8'))['items']}
+    NW = {x['id']: [len(rom([t]).split()) for t in (x.get('t') or [])] for x in json.load(open(work_file(src), encoding='utf-8'))['items']}
     res = json.load(open(out_p)) if os.path.exists(out_p) else {}     # a run cut short goes on where it stopped
     bundle = torchaudio.pipelines.MMS_FA
     model = bundle.get_model(with_star=True).eval()
