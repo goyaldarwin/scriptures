@@ -180,10 +180,14 @@ verses around an unsure start say about where it should be, and the aligner look
    not a refrain of it) is asked for, which the audio must refuse. The confirming score is learned from the decoys: the
    lowest, from `verse_score_min`, at which no more than 2 in 100 are confirmed; the fit is allowed only where the decoys
    do not then pass it more often. It holds where the audio finds 15 or more hidden starts again, nine in ten within 1 s
-   of the aligned start, and refuses all but 2 in 100 of 15 or more decoys. **It is not used** (`SELF_PROOF_USED` in
-   `repair_rhythm.py`): it cannot see a fault the aligner makes everywhere. In the Manas the second look lands within
-   1 s of the aligner's start 600 times in 601 and of the owner's time 475 times in 601; finding a start again agrees
-   with the aligner wherever the aligner is wrong. The owner decides whether it is used.
+   of the aligned start, and refuses all but 2 in 100 of 15 or more decoys. It cannot see a fault the aligner makes everywhere: finding a start again agrees with the
+   aligner wherever the aligner is wrong. Measured on the recordings with the owner's times, it holds in the Manas (146
+   of 146 found again, 0 of 149 decoys confirmed) and the Katha Upanishad (37 of 37, 0 of 38), whose proofs on his times
+   do not (475 of 601, 62 of 69), and in the Bhagavata Purana, Sundarkand and Sukhmani Sahib, whose proofs do. It is used
+   (`SELF_PROOF_USED` in `repair_rhythm.py`, the owner's decision): his backlog is guesses today, and a start the audio
+   confirmed is better. In every one of those recordings the decoys passed the fit (14% to 39% of them: at scores 0.3
+   to 0.5 the audio does not tell one verse's words from another's), so where the self-proof is the gate the fit is
+   not used.
 7. **Rounds:** what a round settles is a fixed point of the next, so the proposals for the rest come closer; the windows
    and the run are repeated until a round settles nothing more.
 

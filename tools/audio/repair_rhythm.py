@@ -35,8 +35,8 @@ import collections, json, os, statistics, sys, unicodedata
 HERE = os.path.dirname(os.path.abspath(__file__)); REPO = os.path.dirname(os.path.dirname(HERE))
 sys.path.insert(0, HERE); sys.path.insert(0, os.path.join(REPO, 'tools', 'settings'))
 
-SELF_PROOF_USED = False   # whether a source the owner has confirmed too few starts in uses its repairs where its self-proof holds: not until the owner decides,
-                          # because the self-proof cannot see a fault the aligner makes everywhere (the Manas: the second look agrees with the aligner 600 times in 601, with the owner 475)
+SELF_PROOF_USED = True    # a source the owner has confirmed too few starts in uses its repairs where its self-proof holds (the owner's decision,
+                          # knowing it cannot see a fault the aligner makes everywhere: the Manas passes it, 146 of 146, and fails his times, 475 of 601)
 OPENING_LETTERS = 25   # a verse's opening given to the aligner: its first line, and the next while this many letters are not reached (three lines at most)
 
 def letters(v): return sum(1 for c in ' '.join(v) if unicodedata.category(c)[0] in 'LM')
@@ -352,7 +352,7 @@ def apply(src, write=True):
         need, fit, lean, held, c = self_proof(wins, result, A)
         said = (f'the self-proof: of {c["hidden"]} starts the alignment was sure of, hidden, the audio found {c["heard"]} again, {c["near"]} of them within {A["repair_proof_s"]} s; '
                 f'of {c["decoys"]} decoys (another verse\'s opening) it confirmed {c["fooled"]}; a start is confirmed at a score of {need} or more' + ('' if fit else ', and the fit is not used here'))
-        print(said); print(f'the self-proof {"holds" if held else "does not hold"}' + (' (the owner\'s times make this source\'s proof)' if owners else '' if SELF_PROOF_USED else ' (not used: SELF_PROOF_USED is off until the owner decides)'))
+        print(said); print(f'the self-proof {"holds" if held else "does not hold"}' + (' (the owner\'s times make this source\'s proof)' if owners else '' if SELF_PROOF_USED else ' (not used: SELF_PROOF_USED is off)'))
         held = held and (owners or SELF_PROOF_USED)
     got, proof = {}, []
     for w in wins:
