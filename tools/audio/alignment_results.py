@@ -14,11 +14,12 @@ beside the source folder: the aligner reads the work's lines there.
 """
 import json, os, sys
 
-STAGES = ('alignment', 'repair')
+STAGES = ('alignment', 'repair', 'voice')
 
 def stage():
     """The stage a run works for (the environment's STAGE; alignment unless said): the alignment of a recording's
-    windows, or the repair stage's second look in its small windows (repair_rhythm.py)."""
+    windows, the repair stage's second look in its small windows (repair_rhythm.py), or where the voice stops and starts
+    over the whole recording (voice_mms.py)."""
     s = os.environ.get('STAGE') or 'alignment'
     if s not in STAGES: sys.exit(f'STAGE is {s!r}: one of {", ".join(STAGES)}')
     return s

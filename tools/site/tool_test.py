@@ -207,6 +207,16 @@ def repair_by_rhythm():
         check('repair: a repaired line takes its place, and the singing that was it under another line\'s name gives way',
               LN['v']['x'] == [[0, 0, 4], [1, 4, 8], [2, 8, 14], [3, 14, 24], [5, 31.0, 38.0], [6, 39.2, 46.0], [7, 47, 54]], str(LN['v']['x']))
 
+def voice_gaps():
+    """Where the voice stops and starts (tools/audio/voice_mms.py): a gap runs from the last letter before it to the first
+    after it, only where no letter comes for the gap's least length; gaps of pieces read one after another are joined."""
+    sys.path.insert(0, os.path.join(REPO, 'tools', 'audio')); import numpy as np, voice_mms as V
+    L = np.zeros(500, bool)
+    for t in list(range(10, 100, 4)) + list(range(150, 300, 5)) + list(range(320, 480, 4)): L[t] = True
+    g = V.gaps(L, 0.02, 100.0)
+    check('voice: a gap is from the last letter before to the first after; a short break and a start shorter than a gap are not gaps', g == [[101.98, 103.0], [109.54, 110.0]], str(g))
+    check('voice: gaps across the edge of two pieces are one', V.join([[1, 2], [2.01, 3], [5, 6]]) == [[1, 3], [5, 6]])
+
 def no_merge_marks():
     """A merge left unfinished leaves its marks in a file; none is committed."""
     r = subprocess.run(['git', 'grep', '-l', '-E', '^(<<<<<<<|>>>>>>>) ', '--', 'tools', 'docs', '.github', 'CLAUDE.md'], cwd=REPO, capture_output=True, text=True).stdout.split()
@@ -224,5 +234,5 @@ def one_word():
     check('nothing in the shared code, the docs or a work\'s settings is called a heading', not said, str(said[:8]))
 
 if __name__ == '__main__':
-    alignment_job(); alignment_job_layout(); sparse_scripts(); meaning_files(); named_numbers(); one_word(); writers_names(); repair_by_rhythm(); no_merge_marks()
+    alignment_job(); alignment_job_layout(); sparse_scripts(); meaning_files(); named_numbers(); one_word(); writers_names(); repair_by_rhythm(); voice_gaps(); no_merge_marks()
     print(f'{"all tool tests passed" if not BAD else str(len(BAD)) + " tool tests FAILED"}'); sys.exit(1 if BAD else 0)
