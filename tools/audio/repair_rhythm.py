@@ -377,56 +377,68 @@ def apply(src, write=True):
         `verse_score_min` or more (Bhagavata Purana m.6.103: the aligner's 0.87, right, gave way to a second look's 0.45)."""
         a = aligner(w)
         if r[2] < A['verse_score_min'] and a and a[2] >= A['verse_score_min'] and abs(r[0] - a[0]) > A['repair_proof_s']: return False
-        return not repeats(w['keep'][0], IT, order, ids) and not after_music(w['yt'], r[0])
+        return not repeats(w['keep'][0], IT, order, ids)
     voice = {}
-    def after_music(vid, t):
-        """Whether a start (raw seconds) follows a pause of `repair_voice_gap_s` or more (<source>/voice/<video id>.json,
-        voice_mms.py): a gap of that length ending from 1.5 s before it to 0.3 s after it. There the owner's start lies
-        inside the music, often seconds before the voice returns, where neither look puts it (the Manas: right 112 times
-        in 202 after such a pause, 299 in 317 elsewhere), so repair leaves it to him. Unknown where the voice is not read."""
+    def kind(vid, t):
+        """'pause' where a start (raw seconds) follows a pause of `repair_voice_gap_s` or more (<source>/voice/<video id>.json,
+        voice_mms.py: a gap of that length ending from 1.5 s before it to 0.3 s after it), else 'run'. The two are proved
+        apart: after a pause (music between verses) the owner's habit is the recording's own (the Manas: his start inside
+        the music, seconds before the voice returns; the Durga Saptashati: where the voice returns), and the self-proof
+        cannot see it. Where the voice is not read, every start is 'run'."""
         if vid not in voice:
             p = os.path.join(src, 'voice', vid + '.json')
             voice[vid] = [g for g in json.load(open(p, encoding='utf-8'))['gaps'] if g[1] - g[0] >= A['repair_voice_gap_s']] if os.path.exists(p) else []
-        return any(t - VOICE_BEFORE <= g[1] <= t + VOICE_AFTER for g in voice[vid])
-    need, fit, held, lean, said = A['verse_score_min'], True, False, A['lean_s'], None
+        return 'pause' if any(t - VOICE_BEFORE <= g[1] <= t + VOICE_AFTER for g in voice[vid]) else 'run'
+    need, fit, held, lean, said = A['verse_score_min'], True, {'run': False, 'pause': False}, A['lean_s'], None
     if any('self' in w for w in wins):
-        need, fit, lean, held, c = self_proof(wins, result, A, kept)
+        need, fit, lean, held, c = self_proof(wins, result, A, lambda w, r: kept(w, r) and kind(w['yt'], r[0]) == 'run')
         said = (f'the self-proof: of {c["hidden"]} starts the alignment was sure of, hidden, the audio found {c["heard"]} again, {c["near"]} of them within {A["repair_proof_s"]} s; '
                 f'of {c["decoys"]} decoys (another verse\'s opening) it confirmed {c["fooled"]}; a start is confirmed at a score of {need} or more' + ('' if fit else ', and the fit is not used here'))
         print(said); print(f'the self-proof {"holds" if held else "does not hold"}' + (' (the owner\'s times make this source\'s proof)' if owners else '' if SELF_PROOF_USED else ' (not used: SELF_PROOF_USED is off)'))
-        held = held and (owners or SELF_PROOF_USED)
+        held = {'run': held and (owners or SELF_PROOF_USED), 'pause': False}   # the self-proof cannot prove the starts after a pause
     got, proof = {}, []
     for w in wins:
         if 'self' in w or w.get('decoy'): continue
         i = w['keep'][0]; r = result(w)
         ok = confirm(r, w, need if not owners else A['verse_score_min'], fit or owners, A) and kept(w, r)
         if w.get('proof'): proof.append((w['yt'], i, ok, r and r[0] - start(OWN[w['yt']][i]), w['proposal'] - start(OWN[w['yt']][i])))
-        elif ok: got.setdefault(w['yt'], {})[i] = [r[0], r[2]]
+        elif ok: got.setdefault(w['yt'], {})[i] = [r[0], r[2], kind(w['yt'], r[0])]
     if owners or proof:   # the owner's times make the proof where he has confirmed enough starts; else they are only printed
         heard = [p for p in proof if p[2]]
         olean = statistics.median(p[3] for p in heard) if len(heard) >= 5 else A['lean_s']
         near = [abs(p[3] - olean) for p in heard]
-        if owners: lean, held = olean, len(heard) >= A['repair_proof_min'] and sum(d <= A['repair_proof_s'] for d in near) >= A['repair_proof_share'] * len(near)
+        def holds(ps):
+            ns = [abs(p[3] - olean) for p in ps if p[2]]
+            return len(ns) >= A['repair_proof_min'] and sum(d <= A['repair_proof_s'] for d in ns) >= A['repair_proof_share'] * len(ns), ns
+        if owners:
+            lean = olean
+            for k in ('run', 'pause'):
+                kp = [p for p in proof if p[2] and kind(p[0], p[3] + start(OWN[p[0]][p[1]])) == k]; held[k], ns = holds(kp)
+                print(f'  the proof for the starts {"after a pause of " + str(A["repair_voice_gap_s"]) + " s or more" if k == "pause" else "in a run of the voice"}: '
+                      f'{sum(d <= A["repair_proof_s"] for d in ns)} of {len(ns)} within {A["repair_proof_s"]} s: {"holds" if held[k] else "does not hold"}')
         print(f'the proof: of {len(proof)} starts the owner confirmed, the audio confirmed {len(heard)}; of those {sum(d <= A["repair_proof_s"] for d in near)} are within {A["repair_proof_s"]} s of his time'
               + (f' (median {statistics.median(near):.2f} s, nine in ten within {sorted(near)[int(len(near) * 0.9)]:.2f} s; lean {olean:+.2f} s)' if near else '')
               + (f'; the proposal alone: median {statistics.median(abs(p[4]) for p in proof):.2f} s' if proof else ''))
     n = sum(1 for w in wins if not w.get('proof') and 'self' not in w and not w.get('decoy'))
-    print(f'the proof {"holds" if held else "does not hold"}: {sum(len(v) for v in got.values())} of {n} unsure starts repaired' + ('' if held else ', none used'))
+    used = {v: {i: t for i, t in d.items() if held[t[2]]} for v, d in got.items()}; used = {v: d for v, d in used.items() if d}
+    print(f'the proof {"holds" if any(held.values()) else "does not hold"}: {sum(len(v) for v in used.values())} of {n} unsure starts repaired'
+          + (f' ({sum(1 for d in got.values() for t in d.values() if not held[t[2]])} more confirmed by the audio, after a pause, are left to the owner)' if not held['pause'] and held['run'] else '')
+          + ('' if any(held.values()) else ', none used'))
     if write:
         # the list of what this stage settled, kept: [the start, its score, the start it had before (null: none)]
-        out = {v: {i: [round(max(0.0, t - lean), 2), s, start(AL[v][i]) if i in AL.get(v, {}) else None] for i, (t, s) in d.items()} for v, d in got.items()} if held else {}
+        out = {v: {i: [round(max(0.0, t[0] - lean), 2), t[1], start(AL[v][i]) if i in AL.get(v, {}) else None] for i, t in d.items()} for v, d in used.items()}
         # a later round adds to what the rounds before settled (those starts are its fixed points)
         p = os.path.join(src, 'repair-rhythm.json'); had = json.load(open(p, encoding='utf-8')) if os.path.exists(p) else {}
         for v, d in out.items(): had.setdefault(v, {}).update(d)
         # the rules hold for what every round settled: a start they refuse leaves the list of settled starts (its start
         # before comes back, and it is listed to hear again)
         gone = [(v, i) for v, d in had.items() for i, t in d.items()
-                if not kept({'yt': v, 'keep': [i]}, [t[0] + lean, None, t[1]])]
+                if not kept({'yt': v, 'keep': [i]}, [t[0] + lean, None, t[1]]) or not held[kind(v, t[0] + lean)]]
         for v, i in gone: del had[v][i]
         had = {v: d for v, d in had.items() if d}
         if gone: print(f'the rules take back {len(gone)} starts settled before: ' + ', '.join(i for _, i in gone[:12]) + (' …' if len(gone) > 12 else ''))
         if had or os.path.exists(p): json.dump(had, open(p, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
-    return proof, got, held
+    return proof, used, held
 
 if __name__ == '__main__':
     a = [x for x in sys.argv[1:] if not x.startswith('--')]
