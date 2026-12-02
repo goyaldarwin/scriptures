@@ -147,6 +147,9 @@ def repair_by_rhythm():
         low = {'u4': [16.0, 20.0, 0.4], 'u5': [16.0, 20.0, 0.4], 'u6': [16.0, 20.0, 0.25]}; FIT = {'u4': {'next': 35.4, 'takes': 20.0}, 'u5': {'next': 45.0, 'takes': 20.0}, 'u6': {'next': 35.4, 'takes': 20.0}}
         got = run({**good, **low}, own, FIT)
         check('repair: a lower score settles a start only where the verse then runs up to the start of the verse after', set(got) == {'u4'}, str(sorted(got)))
+        os.makedirs(os.path.join(src, 'alignment'), exist_ok=True); json.dump({'u4': [12.0, 20.0, 0.9]}, open(os.path.join(src, 'alignment', 'v.json'), 'w'))
+        got = run({**good, **low}, own, FIT); os.remove(os.path.join(src, 'alignment', 'v.json'))
+        check('repair: the fit never moves a start the aligner itself scored 0.5 or more (Bhagavata Purana m.6.103)', got == {}, str(sorted(got)))
         bad = {k: [15.5 + 3 * (n % 2), 20.0, 0.8] for n, k in enumerate(good)}
         check('repair: a recording whose proof does not hold uses none of its repairs', run({**bad, 'u1': [16.0, 20.0, 0.9]}, own) == {})
         # the self-proof, where the owner has confirmed too few starts: sure starts hidden and found again, decoys refused
@@ -182,6 +185,14 @@ def repair_by_rhythm():
     check('repair: the self-proof hides sure starts (aligned, not to hear, not the owner\'s) and asks a decoy in each one\'s window',
           len(selfw) >= 15 and all(x['keep'][0] in S[v] and x['keep'][0] not in OWN.get(v, {}) and x['keep'][0] not in unsure for x in selfw)
           and all(x['keep'][0] in dec and dec[x['keep'][0]]['a'] == x['a'] and dec[x['keep'][0]]['lines'][0]['rom'] != x['lines'][0]['rom'] for x in selfw), f'{len(selfw)} hidden, {len(dec)} decoys')
+    import alignment_merge
+    with tempfile.TemporaryDirectory() as tmp:
+        json.dump({'v': {'a': [10.0, 0.9, 9.0], 'b': [20.0, 0.4, 19.0]}}, open(os.path.join(tmp, 'repair-rhythm.json'), 'w'))
+        check('repair: a start the fit settled keeps its time and stays on the owner\'s list', alignment_merge.repaired(tmp) == {'a'}, str(alignment_merge.repaired(tmp)))
+    # a refrain: the opening the aligner is given is sung word for word in a verse near it (Durga Saptashati 5.21,
+    # नमस्तस्यै, which 5.20 and 5.22 also sing), so repair settles nothing there; a verse of its own words is settled
+    ds = os.path.join(REPO, 'tools', 'works', 'durga-saptashati', 'audio', 'braja-beats'); IT2, order2 = R.load(ds)[:2]; ids2 = sorted(IT2, key=order2.get)
+    check('repair: a verse whose opening repeats in the verses around it (a refrain) is not settled', R.repeats('5.21', IT2, order2, ids2) and not R.repeats('1.2', IT2, order2, ids2))
     A = {'repair_run_min': 0.6, 'repair_run_max': 1.8}
     # the owner's case: lines 0-3 sung, then a singing called line 6 where line 5 is sung, then line 7; lines 4 and 5 have no time
     rows = [[0, 0, 4], [1, 4, 8], [2, 8, 14], [3, 14, 24], [6, 31, 38], [7, 47, 54]]; Ln = [10, 12, 20, 40, 30, 30, 30, 30]

@@ -103,9 +103,11 @@ def by_line(src, lean, W, dry=False):
     print(f"{n['started']} of {n['lines']} lines have a start; {n['singings']} singings ({n['from in-order']} first singings from the in-order alignment; {n['low']} lines kept below {AUDIO['line_score_min']:g} where the text places them; {n['split']} lines shared out of a singing that swallowed them; {n['dropped']} more MMS scored below 0.35, dropped); verses flagged: " + ', '.join(f'{k} {len(v - own)}' for k, v in sorted(flags.items())) + f'; to check {len(allf)}')
 
 def repaired(src):
-    """The verses whose start the repair stage settled (repair-rhythm.json): no longer listed to hear."""
+    """The verses whose start the repair stage settled (repair-rhythm.json): no longer listed to hear. A start the fit
+    settled (scored under `verse_score_min`) keeps its repaired time and stays listed (the owner: at those scores the audio
+    does not tell one verse's words from another's, so his ear decides)."""
     p = os.path.join(src, 'repair-rhythm.json')
-    return {k for v in json.load(open(p, encoding='utf-8')).values() for k in v} if os.path.exists(p) else set()
+    return {k for v in json.load(open(p, encoding='utf-8')).values() for k, t in v.items() if t[1] >= AUDIO['verse_score_min']} if os.path.exists(p) else set()
 
 def main(src, lean, dry=False):
     W = json.load(open(os.path.join(src, 'alignment', 'windows.json'), encoding='utf-8'))

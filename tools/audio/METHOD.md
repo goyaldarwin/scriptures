@@ -155,7 +155,15 @@ verses around an unsure start say about where it should be, and the aligner look
    two points, a lower score may help): the score is `repair_fit_score_min` (0.3) or more, the verse after is a fixed
    point, and from the start found the verse runs at its type's pace up to that verse's start, within 15% of the time it
    takes. On the owner's times a second look scoring 0.3 to 0.5 is right 16 times in 17 where the verse so fits, and 4
-   in 6 where it does not, so without the fit the lower score is not used.
+   in 6 where it does not, so without the fit the lower score is not used. A start the fit settles takes its repaired
+   time and **stays on the owner's to-hear list** (the owner: at 0.3 to 0.5 the audio does not tell one verse's words from
+   another's, 14% to 39% of decoys pass the fit, so his ear decides); and the fit never moves a start the aligner itself
+   scored `verse_score_min` or more by more than 1 s (Bhagavata Purana m.6.103: the aligner's start, 0.87, was right; a
+   window placed 9 s late gave a second look of 0.45 that the fit took).
+   **A refrain is not settled:** where the opening the aligner is given is sung word for word in a verse within three of
+   it (`repeats`; Durga Saptashati 5.21, नमस्तस्यै, which 5.20 and 5.22 also sing), the aligner cannot tell which singing
+   is this verse's, and the verse stays on the owner's list (5.21 had been put on 5.20's नमस्तस्यै, and the starts after
+   it slid).
 5. **What repair cannot settle stays on the owner's to-hear list**, and a repaired start leaves it. A repaired start is
    kept apart in `repair-rhythm.json`, with its score and the start it had before (the list of what this stage settled); a start's origin is the file that holds it (`confirmed.json`
    the owner, `repair.json` a session's clip check, `repair-rhythm.json` this stage, `alignment.json` the aligner; none of
