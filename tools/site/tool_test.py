@@ -174,6 +174,11 @@ def repair_by_rhythm():
         fitd = {k: [16.0, 20.0, 0.35 if n < 3 else 0.2] for n, k in enumerate(refused)}; FD = {k: {'decoy': True, 'next': 35.4, 'takes': 20.0} for k in refused}
         got = runself({**hidden, **fitd, 'u4': [16.0, 20.0, 0.4]}, {**SELF, **FD, 'u4': {'next': 35.4, 'takes': 20.0}})
         check('repair: the fit is not used in a source whose decoys pass it', got == {}, str(got))
+        os.makedirs(os.path.join(src, 'voice'), exist_ok=True)
+        json.dump({'gaps': [[12.0, 15.9, -3.0]]}, open(os.path.join(src, 'voice', 'v.json'), 'w'))   # music, then u1's voice at 16.0
+        got = runself({**hidden, **refused, 'u1': [16.0, 20.0, 0.9]}, {**SELF, **DEC})
+        check('repair: in a recording the owner has not confirmed, a start after a pause of 2 s or more is left to him', got == {}, str(got))
+        os.remove(os.path.join(src, 'voice', 'v.json'))
         R.SELF_PROOF_USED = False
         check('repair: the self-proof is not used where it is switched off (SELF_PROOF_USED)', runself({**hidden, **refused, 'u1': [16.0, 20.0, 0.9]}, {**SELF, **DEC}) == {})
         R.SELF_PROOF_USED = used
