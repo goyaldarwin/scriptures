@@ -174,6 +174,11 @@ def repair_by_rhythm():
         fitd = {k: [16.0, 20.0, 0.35 if n < 3 else 0.2] for n, k in enumerate(refused)}; FD = {k: {'decoy': True, 'next': 35.4, 'takes': 20.0} for k in refused}
         got = runself({**hidden, **fitd, 'u4': [16.0, 20.0, 0.4]}, {**SELF, **FD, 'u4': {'next': 35.4, 'takes': 20.0}})
         check('repair: the fit is not used in a source whose decoys pass it', got == {}, str(got))
+        os.makedirs(os.path.join(src, 'voice'), exist_ok=True)
+        json.dump({'gaps': [[12.0, 15.9, -3.0]]}, open(os.path.join(src, 'voice', 'v.json'), 'w'))   # music, then u1's voice at 16.0
+        got = runself({**hidden, **refused, 'u1': [16.0, 20.0, 0.9]}, {**SELF, **DEC})
+        check('repair: in a recording the owner has not confirmed, a start after a pause of 2 s or more is left to him', got == {}, str(got))
+        os.remove(os.path.join(src, 'voice', 'v.json'))
         R.SELF_PROOF_USED = False
         check('repair: the self-proof is not used where it is switched off (SELF_PROOF_USED)', runself({**hidden, **refused, 'u1': [16.0, 20.0, 0.9]}, {**SELF, **DEC}) == {})
         R.SELF_PROOF_USED = used
@@ -207,6 +212,20 @@ def repair_by_rhythm():
         check('repair: a repaired line takes its place, and the singing that was it under another line\'s name gives way',
               LN['v']['x'] == [[0, 0, 4], [1, 4, 8], [2, 8, 14], [3, 14, 24], [5, 31.0, 38.0], [6, 39.2, 46.0], [7, 47, 54]], str(LN['v']['x']))
 
+def voice_gaps():
+    """Where the voice stops and starts (tools/audio/voice_mms.py): a gap runs from the last letter before it to the first
+    after it, only where no letter comes for the gap's least length; gaps of pieces read one after another are joined."""
+    sys.path.insert(0, os.path.join(REPO, 'tools', 'audio')); import numpy as np, voice_mms as V
+    L = np.zeros(500, bool)
+    for t in list(range(10, 100, 4)) + list(range(150, 300, 5)) + list(range(320, 480, 4)): L[t] = True
+    g = V.gaps(L, 0.02, 100.0)
+    check('voice: a gap is from the last letter before to the first after; a short break and a start shorter than a gap are not gaps', g == [[101.98, 103.0], [109.54, 110.0]], str(g))
+    check('voice: gaps across the edge of two pieces are one', V.join([[1, 2], [2.01, 3], [5, 6]]) == [[1, 3], [5, 6]])
+    SR = V.SR; rng = np.random.default_rng(1)
+    x = np.concatenate([rng.normal(0, 0.3, SR * 2), rng.normal(0, 0.001, SR), rng.normal(0, 0.3, SR * 2), rng.normal(0, 0.2, SR), rng.normal(0, 0.3, SR)]).astype(np.float32)
+    L = V.loudness(x, [[2.0, 3.0], [5.0, 6.0]], 0.0)
+    check('voice: a silent gap is far under the voice, music between verses near it', L[0][2] < -30 and -6 < L[1][2] < 0, str(L))
+
 def no_merge_marks():
     """A merge left unfinished leaves its marks in a file; none is committed."""
     r = subprocess.run(['git', 'grep', '-l', '-E', '^(<<<<<<<|>>>>>>>) ', '--', 'tools', 'docs', '.github', 'CLAUDE.md'], cwd=REPO, capture_output=True, text=True).stdout.split()
@@ -224,5 +243,5 @@ def one_word():
     check('nothing in the shared code, the docs or a work\'s settings is called a heading', not said, str(said[:8]))
 
 if __name__ == '__main__':
-    alignment_job(); alignment_job_layout(); sparse_scripts(); meaning_files(); named_numbers(); one_word(); writers_names(); repair_by_rhythm(); no_merge_marks()
+    alignment_job(); alignment_job_layout(); sparse_scripts(); meaning_files(); named_numbers(); one_word(); writers_names(); repair_by_rhythm(); voice_gaps(); no_merge_marks()
     print(f'{"all tool tests passed" if not BAD else str(len(BAD)) + " tool tests FAILED"}'); sys.exit(1 if BAD else 0)

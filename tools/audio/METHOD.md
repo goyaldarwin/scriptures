@@ -196,6 +196,12 @@ verses around an unsure start say about where it should be, and the aligner look
    confirmed is better. In every one of those recordings the decoys passed the fit (14% to 39% of them: at scores 0.3
    to 0.5 the audio does not tell one verse's words from another's), so where the self-proof is the gate the fit is
    not used.
+   **The proof in two parts** (where the voice is read, "The voice" below): the starts that follow a pause of
+   `repair_voice_gap_s` (2 s) or more, and the rest, each with its own proof, each used only where its own holds. After a
+   pause (music between verses) where the owner puts a start is the recording's own habit; the self-proof cannot see it,
+   so in a recording he has not confirmed those starts are left to him. Where fewer than 15 of his confirmed starts are
+   in a run of the voice, that part is proved with all of them (Sehaj Path Kirtan: 11 of 12 in a run, 18 of 19 in all);
+   the starts after a pause always need their own.
 7. **Rounds:** what a round settles is a fixed point of the next, so the proposals for the rest come closer; the windows
    and the run are repeated until a round settles nothing more.
 
@@ -216,6 +222,28 @@ owner's start is before it and the aligner's after it (`tools/audio/measure_star
 than 1 s from the owner's time where the verse before is of the same type, 43% where the type changes). A pace rule alone
 finds one wrong start in ten and nine in ten of its flags are right, which is why two signs are asked before a start is
 called unsure and why the audio must confirm.
+
+## The voice
+
+Where the voice stops and starts (`tools/audio/voice_mms.py`, the `alignment` workflow with stage `voice`): MMS reads each
+whole recording; every 20 ms it says how likely each letter is and how likely nothing is. Over speech or singing a letter
+comes every few frames; over silence and over music without a voice nothing holds. A gap is a stretch of 0.3 s or more
+with no letter, kept from the last letter before it to the first after it, with its loudness against the voice (music
+near it, silence far under it): `<source>/voice/<video id>.json`. `tools/audio/measure_voice.py` sets the owner's starts
+against it.
+
+What it shows on the owner's times:
+- In a run of the voice (no pause before the verse) a verse's start is where its letters begin, and the second look finds
+  it: the Manas 360 of 390 within 1 s, the Sundarkand 34 of 34, Sukhmani Sahib 96 of 98.
+- After a pause of 2 s or more it depends on the recording. In the Manas the owner's start lies inside the music,
+  often 1 to 5 s before the voice returns, and the second look, which finds the voice, is right 115 times in 211; in
+  the Durga Saptashati his start is where the voice returns, 64 of 68. The pause's loudness does not tell them apart
+  (both are music, near the voice). So the two are proved apart (Repair by rhythm, step 6), and a recording he has not
+  confirmed leaves its starts after a pause to him.
+- In continuous singing (the Hanumān Chālīsā inside the Sundarkand) there is no pause between verses: the voice does not
+  say where one ends, and repair relies on the words.
+- Sundarkand doha 55's first chaupai: the voice returns at 1:18:04 after 6 s of music, the owner's spot; it follows a
+  pause, so it is his to set.
 
 ## Still to apply it to
 

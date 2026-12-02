@@ -299,6 +299,13 @@
     "common"
    ],
    "why": "a source's self-proof (where the owner has confirmed too few starts) hides at most this many starts the alignment was sure of, and asks as many decoys: enough to measure, few enough that the run stays short"
+  },
+  "repair_voice_gap_s": {
+   "kind": "number",
+   "layers": [
+    "common"
+   ],
+   "why": "a start that follows a pause of this many seconds or more (music, a long breath; voice_mms.py) is not settled by repair: there the owner's start lies inside the music, where neither look puts it (on his times: the Manas right 112 in 202 after such a pause, 299 in 317 elsewhere; 1, 1.5, 2 and 3 s all give 93-94% elsewhere)"
   }
  },
  "rules": {
