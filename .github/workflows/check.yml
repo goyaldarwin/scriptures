@@ -19,9 +19,9 @@ jobs:
           python-version: "3.12"
           cache: pip
           cache-dependency-path: .github/workflows/check.yml
-      - name: the browser test driver (the build itself needs nothing beyond Python)
+      - name: the browser test driver, and numpy for the tool tests of the voice (the build itself needs nothing beyond Python)
         timeout-minutes: 5
-        run: pip install -q playwright==1.64.1 && "$CHROMIUM" --version
+        run: pip install -q playwright==1.64.1 numpy && "$CHROMIUM" --version
       - name: no doubts left for the owner (a doubts file is settled and removed before its branch merges, docs/PLAYBOOK.md §2)
         run: |
           left=$(find docs/reviews -name '*-doubts.jsonl' -size +0)
