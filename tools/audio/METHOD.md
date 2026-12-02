@@ -199,7 +199,9 @@ verses around an unsure start say about where it should be, and the aligner look
    **The proof in two parts** (where the voice is read, "The voice" below): the starts that follow a pause of
    `repair_voice_gap_s` (2 s) or more, and the rest, each with its own proof, each used only where its own holds. After a
    pause (music between verses) where the owner puts a start is the recording's own habit; the self-proof cannot see it,
-   so in a recording he has not confirmed those starts are left to him.
+   so in a recording he has not confirmed those starts are left to him. Where fewer than 15 of his confirmed starts are
+   in a run of the voice, that part is proved with all of them (Sehaj Path Kirtan: 11 of 12 in a run, 18 of 19 in all);
+   the starts after a pause always need their own.
 7. **Rounds:** what a round settles is a fixed point of the next, so the proposals for the rest come closer; the windows
    and the run are repeated until a round settles nothing more.
 

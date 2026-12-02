@@ -411,9 +411,12 @@ def apply(src, write=True):
             ns = [abs(p[3] - olean) for p in ps if p[2]]
             return len(ns) >= A['repair_proof_min'] and sum(d <= A['repair_proof_s'] for d in ns) >= A['repair_proof_share'] * len(ns), ns
         if owners:
-            lean = olean
+            lean = olean; whole, _ = holds(proof)
             for k in ('run', 'pause'):
                 kp = [p for p in proof if p[2] and kind(p[0], p[3] + start(OWN[p[0]][p[1]])) == k]; held[k], ns = holds(kp)
+                # the starts in a run of the voice, too few of the owner's to prove apart, are proved with all of his
+                # (Sehaj Path Kirtan: 12 of them, 11 right; all 19, 18 right); after a pause they must prove themselves
+                if k == 'run' and len(ns) < A['repair_proof_min'] and whole: held[k] = True
                 print(f'  the proof for the starts {"after a pause of " + str(A["repair_voice_gap_s"]) + " s or more" if k == "pause" else "in a run of the voice"}: '
                       f'{sum(d <= A["repair_proof_s"] for d in ns)} of {len(ns)} within {A["repair_proof_s"]} s: {"holds" if held[k] else "does not hold"}')
         print(f'the proof: of {len(proof)} starts the owner confirmed, the audio confirmed {len(heard)}; of those {sum(d <= A["repair_proof_s"] for d in near)} are within {A["repair_proof_s"]} s of his time'
