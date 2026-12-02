@@ -74,6 +74,7 @@ def main(src):
     audio = os.path.join(os.environ.get('DATA_DIR', '.'), rec['data'])
     out_p = result_path(src, vid); os.makedirs(os.path.dirname(out_p), exist_ok=True)
     res = json.load(open(out_p)) if os.path.exists(out_p) else {'gaps': [], 'done': 0.0}   # a run cut short goes on where it stopped
+    if any(len(g) < 3 for g in res['gaps']): res = {'gaps': [], 'done': 0.0}   # made before gaps had their loudness: made again
     bundle = torchaudio.pipelines.MMS_FA
     model = bundle.get_model(with_star=False).eval()
     torch.set_num_threads(int(os.environ.get('THREADS', '4')))
