@@ -216,6 +216,10 @@ def voice_gaps():
     g = V.gaps(L, 0.02, 100.0)
     check('voice: a gap is from the last letter before to the first after; a short break and a start shorter than a gap are not gaps', g == [[101.98, 103.0], [109.54, 110.0]], str(g))
     check('voice: gaps across the edge of two pieces are one', V.join([[1, 2], [2.01, 3], [5, 6]]) == [[1, 3], [5, 6]])
+    SR = V.SR; rng = np.random.default_rng(1)
+    x = np.concatenate([rng.normal(0, 0.3, SR * 2), rng.normal(0, 0.001, SR), rng.normal(0, 0.3, SR * 2), rng.normal(0, 0.2, SR), rng.normal(0, 0.3, SR)]).astype(np.float32)
+    L = V.loudness(x, [[2.0, 3.0], [5.0, 6.0]], 0.0)
+    check('voice: a silent gap is far under the voice, music between verses near it', L[0][2] < -30 and -6 < L[1][2] < 0, str(L))
 
 def no_merge_marks():
     """A merge left unfinished leaves its marks in a file; none is committed."""

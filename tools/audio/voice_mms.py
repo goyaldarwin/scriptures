@@ -2,13 +2,14 @@
 speech sound (a pause, a breath, music between verses), one recording at a time.
 
     ONLY=<video id> DATA_DIR=<clone of scriptures-data> STAGE=voice python3 tools/audio/voice_mms.py tools/works/<work>/audio/<source>
-        → <source>/voice/<video id>.json   {"gaps": [[start, end], …], "frame": seconds, "min_gap": seconds, "done": seconds}
+        → <source>/voice/<video id>.json   {"gaps": [[start, end, loudness], …], "frame": seconds, "min_gap": seconds, "done": seconds}
 
 Runs in the `alignment` workflow with stage "voice". MMS (torchaudio MMS_FA, the aligner's own model) gives, every 20 ms,
 how likely each letter is and how likely nothing is (the blank). Over speech or singing a letter comes through every few
 frames; over silence and over music without a voice the blank holds. A frame is voiced where some letter is likelier than
 the blank within `REACH` of it; a gap is a run of unvoiced frames of `MIN_GAP` or more, kept from the last letter before
-it to the first letter after it. The whole recording is read in 10-minute pieces (each made into emissions in 30-s pieces
+it to the first letter after it, with its loudness: its mean power against the median power of the voiced rest of its
+10-minute piece, in decibels (music between verses is near the voice, about 0; silence or a breath far under it). The whole recording is read in 10-minute pieces (each made into emissions in 30-s pieces
 with 2 s of context each side, as the aligner does); a run cut short goes on from where it stopped. The audio is only read.
 """
 import json, os, subprocess, sys, time
@@ -42,12 +43,25 @@ def gaps(letter, sec, start=0.0, min_gap=MIN_GAP, reach=REACH):
     return out
 
 def join(gs):
-    """Gaps of consecutive pieces, a gap across a piece's edge made one."""
+    """Gaps of consecutive pieces, a gap across a piece's edge made one (its loudness the mean of the two, by length)."""
     out = []
     for g in sorted(gs):
-        if out and g[0] <= out[-1][1] + 0.02: out[-1][1] = max(out[-1][1], g[1])
+        if out and g[0] <= out[-1][1] + 0.02:
+            o = out[-1]; la, lb = o[1] - o[0], g[1] - g[0]
+            if len(o) > 2 and len(g) > 2 and la + lb > 0: o[2] = round((o[2] * la + g[2] * lb) / (la + lb), 1)
+            o[1] = max(o[1], g[1])
         else: out.append(list(g))
     return out
+
+def loudness(x, gs, start):
+    """Each gap [start, end] of a piece (samples x from `start` seconds) with its mean power against the median power of
+    the piece outside its gaps, in decibels."""
+    def db(y): return 10 * np.log10(float(np.mean(y * y)) + 1e-10)
+    outside = np.ones(len(x), bool)
+    for a, b in gs: outside[int((a - start) * SR):int((b - start) * SR)] = False
+    frames = [x[k:k + SR // 10] for k in range(0, len(x) - SR // 10, SR // 10) if outside[k:k + SR // 10].all()]
+    ref = float(np.median([db(f) for f in frames])) if frames else db(x)
+    return [[a, b, round(db(x[int((a - start) * SR):max(int((a - start) * SR) + 1, int((b - start) * SR))]) - ref, 1)] for a, b in gs]
 
 def duration(path):
     r = subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', path], capture_output=True, text=True)
@@ -76,7 +90,7 @@ def main(src):
                 ems.append(e[:, int(round((s - lo) * fr)):int(round((min(s + step, x.shape[1]) - lo) * fr))])
         em = torch.cat(ems, 1)[0]
         sec = (x.shape[1] / SR) / em.shape[0]
-        g = gaps(letters_at(torch.log_softmax(em, -1).numpy()), sec, a)
+        g = loudness(x[0].numpy(), gaps(letters_at(torch.log_softmax(em, -1).numpy()), sec, a), a)
         res['gaps'] = join(res['gaps'] + g); res['done'] = round(b, 2); res['frame'] = round(sec, 4); res['min_gap'] = MIN_GAP
         json.dump(res, open(out_p, 'w'), separators=(',', ':'))
         print(vid, f'{b / 60:.1f} of {end / 60:.1f} min;', round((time.time() - t_all) / 60, 1), 'min in all', flush=True)
