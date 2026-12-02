@@ -319,6 +319,22 @@ def confirm(r, w, need, fit, A):
     `repair_fit_score_min` or more with the verse then running at its pace up to the start of the verse after."""
     return bool(r) and r[0] - w['a'] > 0.3 and (r[2] >= need or (fit and fits(r, w, A)))
 
+def repeats(i, IT, order, ids, n=3):
+    """Whether the opening the aligner is given for verse i (its first line, and the next while under 25 letters) is sung
+    word for word within a verse less than n away (a refrain: नमस्तस्यै …): the aligner cannot tell which singing of
+    those words is this verse's, so its start is not settled by repair."""
+    def words(v): return [w for w in ' '.join(v).replace('।', ' ').replace('॥', ' ').split() if not any(c.isdigit() for c in w)]
+    if i not in IT: return False
+    v = IT[i]['v']; m = 1
+    while m < min(3, len(v)) and letters(v[:m]) < OPENING_LETTERS: m += 1
+    head = words(v[:m])
+    if not head: return False
+    k = order[i]
+    for j in range(max(0, k - n), min(len(ids), k + n + 1)):
+        other = words(IT[ids[j]]['v']) if j != k else []
+        if any(other[x:x + len(head)] == head for x in range(len(other) - len(head) + 1)): return True
+    return False
+
 def self_proof(wins, result, A):
     """The self-proof of a source the owner has confirmed too few starts in. The confirming score is learned from the
     decoys: the lowest (from `verse_score_min`, by 0.05) at which the audio confirms no more than `repair_decoy_share` of
@@ -347,6 +363,20 @@ def apply(src, write=True):
         if w['yt'] not in res: res[w['yt']] = json.load(open(p, encoding='utf-8')) if os.path.exists(p) else {}
         return res[w['yt']].get(w['keep'][0])
     owners = sum(len(v) for v in OWN.values()) >= A['repair_proof_min']
+    ids = sorted(IT, key=order.get); raw = {}
+    def aligner(w):
+        """The aligner's own result for the window's verse, [start, end, score] (<source>/alignment/<video id>.json)."""
+        if w['yt'] not in raw:
+            p = os.path.join(src, 'alignment', w['yt'] + '.json'); raw[w['yt']] = json.load(open(p, encoding='utf-8')) if os.path.exists(p) else {}
+        a = raw[w['yt']].get(w['keep'][0]) if isinstance(raw[w['yt']], dict) else None
+        return a if isinstance(a, list) and len(a) > 2 else None
+    def kept(w, r):
+        """A second look the audio confirmed settles nothing where the verse's opening repeats in the verses around it (a
+        refrain), and the fit (a score under `verse_score_min`) never moves a start the aligner itself scored
+        `verse_score_min` or more (Bhagavata Purana m.6.103: the aligner's 0.87, right, gave way to a second look's 0.45)."""
+        a = aligner(w)
+        if r[2] < A['verse_score_min'] and a and a[2] >= A['verse_score_min'] and abs(r[0] - a[0]) > A['repair_proof_s']: return False
+        return not repeats(w['keep'][0], IT, order, ids)
     need, fit, held, lean, said = A['verse_score_min'], True, False, A['lean_s'], None
     if any('self' in w for w in wins):
         need, fit, lean, held, c = self_proof(wins, result, A)
@@ -358,7 +388,7 @@ def apply(src, write=True):
     for w in wins:
         if 'self' in w or w.get('decoy'): continue
         i = w['keep'][0]; r = result(w)
-        ok = confirm(r, w, need if not owners else A['verse_score_min'], fit or owners, A)
+        ok = confirm(r, w, need if not owners else A['verse_score_min'], fit or owners, A) and kept(w, r)
         if w.get('proof'): proof.append((w['yt'], i, ok, r and r[0] - start(OWN[w['yt']][i]), w['proposal'] - start(OWN[w['yt']][i])))
         elif ok: got.setdefault(w['yt'], {})[i] = [r[0], r[2]]
     if owners or proof:   # the owner's times make the proof where he has confirmed enough starts; else they are only printed
@@ -377,7 +407,14 @@ def apply(src, write=True):
         # a later round adds to what the rounds before settled (those starts are its fixed points)
         p = os.path.join(src, 'repair-rhythm.json'); had = json.load(open(p, encoding='utf-8')) if os.path.exists(p) else {}
         for v, d in out.items(): had.setdefault(v, {}).update(d)
-        if had: json.dump(had, open(p, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+        # the rules hold for what every round settled: a start they refuse leaves the list of settled starts (its start
+        # before comes back, and it is listed to hear again)
+        gone = [(v, i) for v, d in had.items() for i, t in d.items()
+                if not kept({'yt': v, 'keep': [i]}, [t[0] + lean, None, t[1]])]
+        for v, i in gone: del had[v][i]
+        had = {v: d for v, d in had.items() if d}
+        if gone: print(f'the rules take back {len(gone)} starts settled before: ' + ', '.join(i for _, i in gone[:12]) + (' …' if len(gone) > 12 else ''))
+        if had or os.path.exists(p): json.dump(had, open(p, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     return proof, got, held
 
 if __name__ == '__main__':
