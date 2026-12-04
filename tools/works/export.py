@@ -20,7 +20,7 @@ meanings missing a verse (unless the source is `partial`) or sharing a run of 10
 import glob, json, os, re, shutil, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); REPO = os.path.dirname(os.path.dirname(HERE))
 sys.path.insert(0, os.path.join(REPO, 'tools')); import jsonio
-sys.path.insert(0, HERE)
+sys.path.insert(0, HERE); import links
 sys.path.insert(0, os.path.join(REPO, 'tools', 'meanings')); import versenum, overlap, hard_words
 sys.path.insert(0, os.path.join(REPO, 'tools', 'text')); import standard, cite
 
@@ -134,7 +134,7 @@ def read_text(wid, M, lib):
 
 # ---- the library being written ----
 class Lib:
-    def __init__(self, out): self.out, self.cache = out, {}
+    def __init__(self, out, register=True): self.out, self.cache, self.register = out, {}, register   # register: may add new verses to a work's links.json
     def path(self, wid): return manifest(wid)['path']
     def work(self, wid):
         p = os.path.join(self.out, self.path(wid), 'work.json'); need(os.path.exists(p), f'{wid} is not exported yet')
@@ -172,6 +172,14 @@ def export(wid, lib):
     old = os.path.join(lib.out, WP, 'work.json')   # keep the sources list that build.py registered
     if os.path.exists(old) and 'sources' in (o := json.load(open(old, encoding='utf-8'))): work['sources'] = o['sources']   # a work not on the shelf has none
     lib.dump(WP + '/work.json', work)
+    # ---- link numbers (tools/works/links.py): a shared link names a verse, section or part by its permanent number ----
+    R, changed = links.update(links.load(wid), items, M)
+    if changed:
+        need(lib.register, f'{wid}/links.json does not register every verse, section and part: run python3 tools/works/links.py {wid} (export.py into library/ does it)')
+        links.save(wid, R)
+    shutil.rmtree(os.path.join(lib.out, WP, 'links'), ignore_errors=True)
+    done = json.load(open(os.path.join(lib.out, WP, 'work.json'), encoding='utf-8'))['items']   # the verses as written, after the standard
+    for rel, obj in links.library_files(R, done, M).items(): lib.dump(f'{WP}/{rel}', obj)
 
     # ---- meanings (meanings/<lang>/<src>.json) and commentaries (commentary/<lang>/<src>.json): one format, two kinds ----
     nsrc = {}
@@ -290,7 +298,7 @@ def main(argv):
     wids = argv or folders()
     unknown = [w for w in wids if w not in folders()]
     if unknown: sys.exit(f'no work folder {unknown} in tools/works')
-    lib = Lib(out)
+    lib = Lib(out, register=os.path.abspath(out) == os.path.abspath(os.path.join(REPO, 'library')))   # into another folder (regen_check): read the register, never write it
     try:
         for w in order(wids): export(w, lib)
     except WorkError as e: sys.exit(f'EXPORT STOPPED: {e}')

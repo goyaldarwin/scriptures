@@ -6,7 +6,10 @@ request, or the previous main) and fails when
   - a verse id of a work is gone, unless the work's work.json maps it in `renamed` (old id → new id) or lists it in
     `removed` (a verse taken out on purpose; its id is never used again);
   - a partition of a work (a reading plan, a grouping) is gone, unless library/removed.json lists it under `partitions`
-    ({work id: [partition ids]}).
+    ({work id: [partition ids]});
+  - a shared link's number has gone or names something else: each work's register of link numbers,
+    tools/works/<work>/links.json (tools/works/links.py), only grows; an entry keeps its place, a verse's following it
+    only through work.json → renamed.
 
     python3 tools/site/history_check.py <git ref or commit>      (default: origin/main)
 """
@@ -43,6 +46,23 @@ def main():
         # a reader's chosen reading plan, and a writer's or a bani's reading he has open, are kept by the partition's id
         gone = sorted(q['id'] for q in a.get('partitions', []) if q['id'] not in {x['id'] for x in b.get('partitions', [])} and q['id'] not in (dropped.get(wid) or []))
         if gone: bad.append(f"{wid}: the partitions {gone} are gone (a reading plan or a grouping readers have chosen; list them in library/removed.json → partitions if that is meant)")
+    # the link numbers of shared links (tools/works/links.py): a published number keeps naming the same verse, section, part
+    for wid in sorted(new_w):
+        a = git_json(ref, f'tools/works/{wid}/links.json')
+        if a is None: continue
+        lp = os.path.join(REPO, 'tools', 'works', wid, 'links.json'); b = json.load(open(lp, encoding='utf-8')) if os.path.exists(lp) else {}
+        w = json.load(open(os.path.join(REPO, 'library', new_w[wid], 'work.json'), encoding='utf-8')); ren = w.get('renamed') or {}
+        def same(x, y):
+            for _ in range(20):
+                if x == y: return True
+                if x not in ren: return False
+                x = ren[x]
+            return False
+        for k in ('v', 's', 'p'):
+            A, B = a.get(k) or [], b.get(k) or []
+            if len(B) < len(A): bad.append(f'{wid}: links.json → {k} lost entries ({len(A)} → {len(B)}): a shared link would open the wrong place'); continue
+            off = [n + 1 for n, (x, y) in enumerate(zip(A, B)) if not (x == y or (k == 'v' and same(x, y)))]
+            if off: bad.append(f'{wid}: links.json → {k} numbers {off[:5]} now name another {"verse" if k == "v" else "section" if k == "s" else "part"} (a number is never moved or given again; a renamed verse needs work.json → renamed)')
     if bad:
         print('FAIL: ids that readers\' bookmarks, notes, places and audio times point at would be lost:'); [print('  ' + b) for b in bad]; sys.exit(1)
     print(f'history check: every work, every partition and all {n} verse ids of {ref} are still here (or renamed / removed on purpose)')

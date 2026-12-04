@@ -245,7 +245,19 @@ body.playing #rBody{padding-bottom:150px}
 .lch{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:10px;row-gap:2px;width:100%;padding:12px 0 8px;text-align:left}
 .lch .lhi{font-family:var(--dev);font-size:21px;font-weight:600;color:var(--indigo)}
 .lch .len{font-size:16px;font-weight:600;color:var(--ink)}
-.lch .all{margin-left:auto;font-size:14px;color:var(--indigo)}
+.lchw{display:flex;align-items:center}
+.lchw .lch{width:auto}
+.lall{margin-left:auto;font-size:14px;color:var(--indigo);padding:12px 0 8px 8px;white-space:nowrap}
+.lhide{width:44px;height:44px;display:grid;place-items:center;color:var(--muted);flex-shrink:0}
+.lhide svg{width:19px;height:19px}
+.hidchip{display:inline-flex;align-items:center;gap:6px;height:36px;padding:0 12px;border:1px solid var(--rule);border-radius:999px;background:var(--indigo-soft);color:var(--indigo);font-weight:600}
+.appbar{position:fixed;left:0;right:0;top:0;z-index:60;display:flex;align-items:center;gap:10px;padding:8px 12px;padding-top:calc(8px + env(safe-area-inset-top));background:var(--surface);color:var(--ink);border-bottom:1px solid var(--rule);font-size:14px;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.appbar span{flex:1}
+.appbar .vb{background:none;border:0;font-size:16px;color:inherit;padding:4px 6px}
+.hidchip svg{width:20px;height:20px}
+.hidrow{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--rule)}
+.hidrow .lhi{font-family:var(--dev);font-size:19px;font-weight:600;color:var(--indigo)}
+.hidrow .btn{margin-left:auto}
 .lrow{display:flex;align-items:center;border-top:1px solid var(--rule)}
 .lch + .lrow{border-top:1px solid var(--rule)}
 .lcard > .lrow:first-child{border-top:0}
@@ -443,6 +455,7 @@ body.gpf #rBody{padding-bottom:120px}body.gpf .toast{bottom:calc(84px + env(safe
  <symbol id="i-more" viewBox="0 0 24 24"><circle cx="12" cy="5" r="2.1" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="2.1" fill="currentColor" stroke="none"/><circle cx="12" cy="19" r="2.1" fill="currentColor" stroke="none"/></symbol>
  <symbol id="i-bm" viewBox="0 0 24 24"><path d="M7 4h10v16l-5-3.5L7 20z"/></symbol>
  <symbol id="i-note" viewBox="0 0 24 24"><path d="M5 4h14v12l-4 4H5z"/><path d="M15 20v-4h4"/><path d="M8.5 9h7M8.5 12.5h5"/></symbol>
+ <symbol id="i-eyeoff" viewBox="0 0 24 24"><path d="M3 3l18 18"/><path d="M10.6 5.6A9.8 9.8 0 0 1 12 5.5c6 0 9.5 6.5 9.5 6.5a16 16 0 0 1-2.9 3.6M6.6 6.7C4 8.4 2.5 12 2.5 12S6 18.5 12 18.5c1.6 0 3-.4 4.3-1.1"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/></symbol>
  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></symbol>
  <symbol id="i-set" viewBox="0 0 24 24"><path d="M10.8 4.5 L11.0 1.9 L13.0 1.9 L13.2 4.5 L13.5 4.5 L16.2 5.7 L16.4 5.8 L18.5 4.1 L19.9 5.5 L18.2 7.6 L18.3 7.8 L19.5 10.5 L19.5 10.8 L22.1 11.0 L22.1 13.0 L19.5 13.2 L19.5 13.5 L18.3 16.2 L18.2 16.4 L19.9 18.5 L18.5 19.9 L16.4 18.2 L16.2 18.3 L13.5 19.5 L13.2 19.5 L13.0 22.1 L11.0 22.1 L10.8 19.5 L10.5 19.5 L7.8 18.3 L7.6 18.2 L5.5 19.9 L4.1 18.5 L5.8 16.4 L5.7 16.2 L4.5 13.5 L4.5 13.2 L1.9 13.0 L1.9 11.0 L4.5 10.8 L4.5 10.5 L5.7 7.8 L5.8 7.6 L4.1 5.5 L5.5 4.1 L7.6 5.8 L7.8 5.7 L10.5 4.5 Z"/><circle cx="12" cy="12" r="3"/></symbol>
  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></symbol>

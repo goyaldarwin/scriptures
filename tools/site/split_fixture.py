@@ -20,7 +20,7 @@ def make(tmp):
     src = os.path.join(ROOT, 'tools', 'works', WORK)
     works = os.path.join(tmp, 'tools', 'works'); os.makedirs(works)
     for name in ('jsonio.py', 'meanings', 'text', 'settings'): os.symlink(os.path.join(ROOT, 'tools', name), os.path.join(tmp, 'tools', name))
-    for name in ('export.py', 'textfile.py'): shutil.copy(os.path.join(ROOT, 'tools', 'works', name), works)
+    for name in ('export.py', 'textfile.py', 'links.py'): shutil.copy(os.path.join(ROOT, 'tools', 'works', name), works)
     shutil.copytree(src, os.path.join(works, WORK), ignore=shutil.ignore_patterns('source', 'audio'))
     mp = os.path.join(works, WORK, 'work.json'); M = json.load(open(mp, encoding='utf-8'))
     M['load'] = 'parts'; M['sections'] = SECTIONS

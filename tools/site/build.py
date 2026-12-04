@@ -48,6 +48,11 @@ GROUP = json.load(open(os.path.join(ROOT, 'apps', 'app.json'))).get('group', '')
 if GROUP and not re.fullmatch(r'wss://[A-Za-z0-9.-]+', GROUP): sys.exit('APP PROBLEM: apps/app.json → "group" must be wss://<host> (tools/group/README.md)')
 if app.count("'%GROUP_URL%'") != 1: sys.exit('APP PROBLEM: tools/site/app.js must hold the placeholder \'%GROUP_URL%\' once')
 app = app.replace("'%GROUP_URL%'", json.dumps(GROUP))
+# the shared links' preview service (apps/app.json → "share", tools/share/README.md): https://<host>; empty: links are the site's own ?w=&l=
+SHARE = json.load(open(os.path.join(ROOT, 'apps', 'app.json'))).get('share', '')
+if SHARE and not re.fullmatch(r'https://[A-Za-z0-9.-]+', SHARE): sys.exit('APP PROBLEM: apps/app.json → "share" must be https://<host> (tools/share/README.md)')
+if app.count("'%SHARE_URL%'") != 1: sys.exit('APP PROBLEM: tools/site/app.js must hold the placeholder \'%SHARE_URL%\' once')
+app = app.replace("'%SHARE_URL%'", json.dumps(SHARE))
 # the app must at least parse: a syntax error would leave every reader with a blank page
 import subprocess
 r = subprocess.run(['node', '--check', os.path.join(HERE, 'app.js')], capture_output=True, text=True)
