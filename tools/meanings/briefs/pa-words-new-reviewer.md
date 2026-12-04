@@ -20,6 +20,9 @@ if either fails, stop and report it.
 - **Languages:** plain English (Sikh terms in plain Roman), today's standard Punjabi (§13); `en` and `pa` list the same
   senses in the same order; the same word rendered alike across the batch and as `library/glossary/pa.json` already
   renders its other forms (`grep '"ਸਤਿਗੁਰ' library/glossary/pa.json`).
+- **Examples:** every example phrase is in one line of `text.txt` word for word ("…" only between two parts of the
+  same line), in the form "(ਗੁਰਮੁਖੀ: English)" / "(ਗੁਰਮੁਖੀ — ਪੰਜਾਬੀ)", with no other Gurmukhi in `en` (the writer's
+  brief, "An example phrase"); `pa_words_new_apply.py` refuses any other, so a made-up phrase is a change.
 - **Not copied:** no gloss longer than a word or short phrase taken from the Darpan or the Faridkot Teeka.
 - **The writer's `mk` marks:** settle what the lines, the grammar and the materials settle (then drop the mark);
   keep `mk` only where nothing does.
