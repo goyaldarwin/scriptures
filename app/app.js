@@ -1123,7 +1123,7 @@ function editSheet(i){
    A link names a verse, a section or a part by its link number (tools/works/links.py), never by its id: ids are ours to
    change, a link sent on a phone lives for ever. ?w=<work>&l=v<n> | s<n> | p<n>; through the preview service
    (apps/app.json → "share") <share>/<work>/v<n>, which shows the verse in the chat's preview and then opens the same. */
-const SHARE_URL = window.__SHARE_URL || "".replace(/^%.*%$/, '');
+const SHARE_URL = window.__SHARE_URL || "https://s.craadle.org".replace(/^%.*%$/, '');
 let LINKS = null;   // the open work's links/index.json
 async function linkIndex(){ if (!LINKS || LINKS.w !== W.id){ const x = await getJSON(W.path + '/links/index'); x.w = W.id; x.c = {}; LINKS = x; } return LINKS; }
 async function linkChunk(L, k){ if (!L.c[k]) L.c[k] = await getJSON(W.path + '/links/' + k).catch(() => ({})); return L.c[k]; }
