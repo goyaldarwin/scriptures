@@ -375,24 +375,24 @@ async def main():
             check(f'{tag}: ☰ holds Bookmarks, Dark theme, (Group paath,) Share the app, Take the tour and More settings — nothing else', items == want_m and not await ev("!!document.querySelector('#sheetBody [data-rate], #sheetBody [data-m=sec], #sheetBody #mtr')"), items)
             await ev("closeSheet()")
             # More settings belongs to the page it is opened from: the work's (Transliteration, Sources), then the library's
-            # (Shelves, never the work last opened); hiding a shelf hides its card, and the last shelf cannot be hidden
+            # (never the work last opened, and no shelves: they are the Shelves sheet's, from the library's header)
             await ev("show('settings')"); await pg.wait_for_timeout(300)
             check(f'{tag}: More settings from the work is the work\'s', await ev("!!document.querySelector('#setBody #str') && !document.querySelector('#setBody [id^=ssh-]')"))
             await ev("show('library')"); await pg.wait_for_timeout(300); await ev("show('settings')"); await pg.wait_for_timeout(300)
-            libset = await ev("[!!document.querySelector('#setBody #str'), !!document.querySelector('#setBody [data-src]'), document.querySelectorAll('#setBody [id^=ssh-]').length, LIB.length]")
-            check(f'{tag}: More settings from the library is the library\'s, after a work was opened', not libset[0] and not libset[1] and libset[2] == libset[3], libset)
-            hid = await ev("""(() => { const ids = LIB.map(c => c.id); ids.forEach(id => { const e = document.getElementById('ssh-' + id); if (e.checked){ e.checked = false; e.onchange(); } });
-              const left = (S.settings.hideShelves || []).length, lp = libPath; libPath = []; show('library'); const cards = document.querySelectorAll('#libList .lcard').length;
-              delete S.settings.hideShelves; save(); libPath = lp; renderLibrary(); return [left, ids.length, cards]; })()""")
-            check(f'{tag}: hiding shelves hides their cards, one always stays', hid[0] == hid[1] - 1 and hid[2] == 1, hid)
-            # the library's More settings folds (PLAYBOOK §9): Shelves open when the page opens, a tap closes it and leaves its line
-            # saying how it is set; what only the iPhone app has (Daily reading, ☰ › Downloads) is not on the website
-            fo = await ev("""(() => { show('settings'); const open = document.querySelectorAll('#setBody [id^=ssh-]').length === LIB.length && !!document.querySelector('#setBody .fold.open [data-fold=sh]');
-              document.querySelector('#setBody [data-fold=sh]').click(); const shut = !document.querySelector('#setBody [id^=ssh-]') && /\\d/.test(document.querySelector('#setBody .foldh small').textContent);
-              show('settings'); const again = document.querySelectorAll('#setBody [id^=ssh-]').length === LIB.length;
-              mainMenu(); const noDl = !document.querySelector('#sheetBody [data-m=dl]'); closeSheet();
-              return [open, shut, again, !document.querySelector('#setBody [data-fold=dr], #setBody #srem'), noDl]; })()""")
-            check(f'{tag}: More settings: Shelves open on arrival, folds shut with its summary; no Daily reading or Downloads on the website', all(fo), fo)
+            libset = await ev("[!!document.querySelector('#setBody #str'), !!document.querySelector('#setBody [data-src]'), document.querySelectorAll('#setBody [id^=ssh-]').length, !document.querySelector('#setBody [data-fold=dr], #setBody #srem')]")
+            check(f'{tag}: More settings from the library is the library\'s, after a work was opened: no shelves, no Daily reading on the website', not libset[0] and not libset[1] and libset[2] == 0 and libset[3], libset)
+            # the Shelves sheet (docs/PLAYBOOK.md §6): the library's header button, a switch per shelf; turning one off hides its card
+            # at once, the last cannot be turned off, Show all while any is off; no eye on the cards
+            hid = await ev("""(() => { const lp = libPath; libPath = []; show('library'); const btn = !!document.querySelector('#libCrumbs #shelvesBtn'), eyes = document.querySelectorAll('#libList [data-hide], #libList .lhide').length;
+              document.querySelector('#shelvesBtn').click(); const rows = document.querySelectorAll('#sheetBody [id^=ssh-]').length, all0 = !!document.querySelector('#sheetBody #shAll');
+              const ids = LIB.map(c => c.id); ids.forEach(id => { const e = document.getElementById('ssh-' + id); if (e && e.checked){ e.checked = false; e.onchange(); } });
+              const left = (S.settings.hideShelves || []).length, cards = document.querySelectorAll('#libList .lcard').length, all1 = !!document.querySelector('#sheetBody #shAll');
+              document.querySelector('#sheetBody #shAll').click(); const back = !S.settings.hideShelves && document.querySelectorAll('#libList .lcard').length === ids.length;
+              closeSheet(); libPath = lp; renderLibrary(); return [btn, eyes, rows, ids.length, all0, left, cards, all1, back]; })()""")
+            check(f'{tag}: the Shelves sheet: a switch per shelf, hiding hides the card, one always stays, Show all brings them back; no eye on the cards',
+                  hid[0] and hid[1] == 0 and hid[2] == hid[3] and not hid[4] and hid[5] == hid[3] - 1 and hid[6] == 1 and hid[7] and hid[8], hid)
+            mn = await ev("(() => { mainMenu(); const noDl = !document.querySelector('#sheetBody [data-m=dl]'); closeSheet(); return noDl; })()")
+            check(f'{tag}: no Downloads on the website', mn)
             # back goes home
             await ev("show('home')"); await pg.wait_for_timeout(300)
             check(f'{tag}: back to the work home', await ev("document.querySelector('#home').classList.contains('on')"))
@@ -1208,7 +1208,13 @@ async def main():
         # ⋮ order: Play from here · Write a note · Copy verse and meaning · Correct …
         order = await ev("(async () => { await openWork('manas', true); show('home'); openReader('k', 0); await new Promise(r => setTimeout(r, 300)); itemMenu(0); await new Promise(r => setTimeout(r, 200)); const r = [...document.querySelectorAll('#sheetBody [data-x]')].map(b => b.dataset.x); closeSheet(); return r; })()")
         check('⋮: Play from here · Write a note · Copy verse and meaning, nothing about timing (the ⚑ does it), and no Improve (no editing in the app)', order[:3] == ['play', 'note', 'copy'] and 'flag' not in order and 'edit' not in order, order)
-        check('⋮: then Share verse and Share <part> (and Share <section> where the section holds more than one verse)', order[3] == 'sv' and 'sp' in order, order)
+        check('⋮: then Share verse, and no other share (a part is shared from its row)', order[3:] == ['sv'], order)
+        # a long press on a part's row (docs/PLAYBOOK.md §6): its name, ▶ Play and Share <part>; a plain tap still opens the part
+        ps = await ev("""(async () => { await openWork('manas', true); show('home'); await new Promise(r => setTimeout(r, 300)); const b = document.querySelector('#orgList [data-part]');
+          b.dispatchEvent(new MouseEvent('contextmenu', {bubbles: true, cancelable: true})); await new Promise(r => setTimeout(r, 200));
+          const xs = [...document.querySelectorAll('#sheetBody [data-x]')].map(x => x.dataset.x), h = document.querySelector('#sheetBody h2').textContent, u = await linkOf('p', +b.dataset.open);
+          closeSheet(); return [xs, h === KNAME(+b.dataset.part), /l=p[0-9]+/.test(u)]; })()""")
+        check('a long press on a part: ▶ Play and Share <part>, its name on top, and the part\'s link number', ps[0] == ['pplay', 'pshare'] and ps[1] and ps[2], ps)
         # a shared link (docs/PLAYBOOK.md §6): the link number, not the id; opening it lights the verse; a part's link offers ▶ Play
         sl = await ev("""(async () => { await openWork('manas', true); const i = IT.findIndex((x, k) => k > 40 && IT[k - 1].p === x.p); const u = await linkOf('v', i), up = await linkOf('p', i);
           const n = /l=v([0-9]+)/.exec(u)[1], L = await linkIndex(), C = await linkChunk(L, Math.floor((n - 1) / L.chunk));
@@ -2097,10 +2103,10 @@ async def iphone_app(b, url):
     await pg.goto(app); await pg.wait_for_function("typeof LIB !== 'undefined' && !!LIB && LIB.length > 0")
     r = await pg.evaluate("""(async () => { S.settings.tour = 1; save(); closeTour(); mainMenu(); const dl = document.querySelector('#sheetBody [data-m=dl]'); const menu = [...document.querySelectorAll('#sheetBody .menu > button, #sheetBody .menu > .menusw')].map(b => b.dataset.m || (b.dataset.tour != null ? 'tour' : 'sw'));
       closeSheet(); show('settings'); const order = [...document.querySelectorAll('#setBody .foldh')].map(b => b.dataset.fold).join(',');
-      document.querySelector('#setBody [data-fold=dr]').click(); const sw = document.getElementById('srem'); sw.checked = true; sw.onchange({target: sw});
+      if (!document.getElementById('srem')) document.querySelector('#setBody [data-fold=dr]').click(); const sw = document.getElementById('srem'); sw.checked = true; sw.onchange({target: sw});
       const sent = window.__sent.filter(m => m.type === 'reminder').pop() || {};
       return [!!dl && /iPhone/.test(dl.textContent), menu.indexOf('dl') === menu.indexOf('share') + 1, order, sent.on === true && sent.hour === 6 && sent.days.length === 7 && /resume=1/.test(sent.path)]; })()""")
-    check('iPhone app: ☰ › Downloads after Share the app; More settings: Shelves then Daily reading, which sends the reminder', r[0] and r[1] and r[2] == 'sh,dr' and r[3], r)
+    check('iPhone app: ☰ › Downloads after Share the app; More settings: Daily reading (open on arrival), which sends the reminder', r[0] and r[1] and r[2] == 'dr' and r[3], r)
     d = await pg.evaluate("""(async () => { await openWork('ramraksha'); show('downloads'); await new Promise(r => setTimeout(r, 300));
       await downloadWork('ramraksha'); const m = await dlMap(); const c = await caches.open('lib-v1');
       const kept = (await Promise.all(m.works.ramraksha[1].map(f => c.match('library/' + f + '.json')))).every(Boolean);

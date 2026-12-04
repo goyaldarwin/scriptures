@@ -1,6 +1,6 @@
 # The shared links' preview service
 
-A reader shares a verse, a section or a part from the verse's ⋮ menu (`docs/PLAYBOOK.md` §6, "A shared link"). The link
+A reader shares a verse from its ⋮ menu, or a part by a long press on its row (`docs/PLAYBOOK.md` §6, "A shared link"). The link
 names it by its **link number**, never by its verse id: ids are ours to change, and a link sent on a phone lives for ever
 (`tools/works/links.py`; `docs/LIBRARY.md` §6).
 
