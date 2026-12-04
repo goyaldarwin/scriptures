@@ -1213,7 +1213,7 @@ async def main():
             wordSheet('वाग्विदां', null, 'sa'); await new Promise(r => setTimeout(r, 300)); const b = $('#sheetBody');
             const r = [b.querySelector('h2 .wlang') && b.querySelector('h2 .wlang').textContent, $$('#sheetBody .kv dt').map(d => d.textContent), !b.querySelector('#gEdit'), !b.querySelector('p.small.muted:not(:has(b))')];
             closeSheet(); return r; })()""")
-        check("a word's sheet: (Sanskrit) beside the word; Parts, Hindi, English, Root, Grammar; no Edit meaning", ws[0] in ('(Sanskrit)', '(संस्कृत)') and ws[1] in (['Parts', 'Hindi', 'English', 'Root', 'Grammar'], ['शब्द-खण्ड', 'हिंदी', 'English', 'मूल', 'व्याकरण']) and ws[2] and ws[3], ws)
+        check("a word's sheet: (Sanskrit) beside the word; Parts, Hindi, English, Root, no Grammar; no Edit meaning", ws[0] in ('(Sanskrit)', '(संस्कृत)') and ws[1] in (['Parts', 'Hindi', 'English', 'Root'], ['शब्द-खण्ड', 'हिंदी', 'English', 'मूल']) and ws[2] and ws[3], ws)
         # line by line: a source with a piece per verse line shows each piece under its line; a source
         # without pieces, and a verse with no pieces at all, show the meaning whole after the verse
         lbl = await ev("""(async () => { await openWork('sukhmani-sahib', true); S.settings.layers = {h: true, e: true, w: false}; S.settings.pair = 'hi,en'; S.settings.recite = false; S.settings.lines = true; await loadSources();

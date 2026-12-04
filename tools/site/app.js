@@ -390,7 +390,9 @@ function wbHTML(lines, lang){
 // readers' edits into the library is cumbersome); a reader's earlier edits still show and can still be removed
 const EDITS = false;
 // The word's sheet: the word with its language beside it, then what a reader looks for first (its parts, then its meaning in
-// Punjabi, Hindi, English), and last, for the advanced reader, its root and grammar
+// Punjabi, Hindi, English), and last, for the advanced reader, its root. The grammar (g) stays in the data and the checks,
+// but the sheet does not show it (the owner)
+const GRAMMAR = false;
 function wordSheet(raw, alt, lang){
   const w = cleanWord(raw); if (!w) return; const g = (alt && alt[w]) || lookup(raw, lang);
   const ln = g && !g.none && g.lang && LANGS[g.lang] ? ' <span class="wlang">(' + esc(TT(LANGS[g.lang].name)) + ')</span>' : '';
@@ -400,7 +402,7 @@ function wordSheet(raw, alt, lang){
     const row = (k, v, c) => '<dt>' + k + '</dt><dd' + (c ? ' class="' + c + '"' : '') + '>' + v + '</dd>';
     h += '<dl class="kv">' + (g.p && g.p.length ? row(T('शब्द-खण्ड', 'Parts'), g.p.map(x => '<b>' + esc(x[0]) + '</b> (' + esc(x[1]) + ')').join(' + ')) : '')
       + (g.pa ? row(T('पंजाबी', 'Punjabi'), esc(g.pa), 'gur') : '') + (g.hi ? row(T('हिंदी', 'Hindi'), esc(g.hi)) : '') + (g.en ? row('English', esc(g.en), 'lat') : '')
-      + (g.r && g.r !== w ? row(T('मूल', 'Root'), esc(g.r)) : '') + (g.g ? row(T('व्याकरण', 'Grammar'), esc(g.g)) : '') + '</dl>';
+      + (g.r && g.r !== w ? row(T('मूल', 'Root'), esc(g.r)) : '') + (GRAMMAR && g.g ? row(T('व्याकरण', 'Grammar'), esc(g.g)) : '') + '</dl>';
   }
   else h += '<p class="small muted">' + T('इस शब्दका अर्थ अभी नहीं जोड़ा गया है।', 'This word\'s meaning is not added yet.') + '</p>';
   if (EDITS) h += '<div class="acts"><button class="btn small ghost" id="gEdit">' + (g && !g.none ? T('अर्थ बदलें / जोड़ें', 'Edit meaning') : T('अर्थ जोड़ें', 'Add meaning')) + '</button></div>';
