@@ -483,7 +483,9 @@ def prepare(lib):
             bad = [s for s in _texts(v) if CONTEXT.search(s)] if not THIS.search(k) else []
             _need(not bad, f"glossary/{code}.json: {k!r} speaks of one context ({(bad or [''])[0][:80]!r}): name the work, or move the sense to that work's glossary/")
             # the Gurbani dictionary: every entry has its Punjabi sense, the same senses as hi and en in the same order (docs/HOW-TO.md)
-            if code == 'pa': _need(isinstance(v.get('pa'), str) and v['pa'] and len(v['pa'].split(' / ')) == len(str(v.get('hi', '')).split(' / ')) == len(str(v.get('en', '')).split(' / ')), f"glossary/pa.json: {k!r} needs pa with as many senses as hi and en (\" / \" between)")
+            # the Gurbani dictionary: pa and en always, the same senses in the same order; hi too once written (the owner:
+            # the Granth's words Punjabi and English first, Hindi, grammar and root in a later pass, docs/PLAYBOOK.md §5)
+            if code == 'pa': _need(isinstance(v.get('pa'), str) and v['pa'] and isinstance(v.get('en'), str) and v['en'] and len({len(str(v[f]).split(' / ')) for f in ('pa', 'en', 'hi') if f in v}) == 1, f"glossary/pa.json: {k!r} needs pa and en (and hi, where it has one) with the same number of senses (\" / \" between)")
     G = {os.path.basename(f)[:-5]: json.load(open(f, encoding='utf-8')) for f in glob.glob(os.path.join(lib, 'glossary', '*.json')) if not f.endswith('languages.json')}
     clean = word_rule()
     shelf = json.load(open(os.path.join(lib, 'index.json')))

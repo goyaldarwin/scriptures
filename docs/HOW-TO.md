@@ -75,6 +75,14 @@ Punjabi and English (`pa-scriptures`, `en-scriptures`; no Hindi), line by line w
 4. **Consistency pass** over the part (`gurbani-consistency.md`), its fixes applied the same way; then the word issues into `library/glossary/pa.json` (as for the Japji's), and the copy check of the whole files: `overlap.py` of `meanings/pa/scriptures.json` and `en/scriptures.json` against each `copied-*.json` of their language, 0 runs of 10+.
 5. Settle every doubt (`docs/PLAYBOOK.md` §2) and empty the doubts file; `python3 tools/works/export.py guru-granth-sahib`, every check of `CLAUDE.md`, then the pull request. The batch folder (it quotes copyrighted translations) goes to `scriptures-data`, `sikhism/gurbani/guru-granth-sahib/meaning-records/scriptures/<part>/`, never here.
 
+## Write the Gurbani word meanings (the Granth's words without an entry)
+Punjabi and English first (`docs/PLAYBOOK.md` §5): a tapped word of the Granth opens its senses in both; Hindi, grammar and root follow in a later pass.
+0. **Materials:** `python3 tools/meanings/sanskrit_dict.py fetch && python3 tools/meanings/sanskrit_dict.py check`, `python3 tools/meanings/teeka.py fetch <scriptures-data checkout>`, `python3 tools/meanings/platts.py fetch <checkout>`.
+1. **Batches:** `python3 tools/meanings/pa_words_new.py <scratch folder>` (outside the repository): every word of the Granth's verses the build's look-up does not find, 125 a batch, in the order the Granth first uses them, each with up to five of its lines, our meaning of each line and the commentaries' glosses; words only in parts without our meanings come last, to be written once those meanings are in.
+2. **For every batch, each step by its own agent:** writer (`tools/meanings/briefs/pa-words-new-writer.md`) → `batch-NNN.json`; reviewer (`pa-words-new-reviewer.md`) → `batch-NNN.review.jsonl`. The reviewer's line wins.
+3. **Apply:** `python3 tools/meanings/pa_words_new_apply.py <scratch folder> [batch numbers]`: it refuses a batch without its review or an entry whose senses do not line up, adds only new words, and lists in `mk.jsonl` the words still to check in the Mahan Kosh (on srigranth.org; the browser needs the owner to allow the site), which the session settles before the pull request merges.
+4. `python3 tools/site/check.py --fast`, one pull request per run of batches (`ggs-words-<first>-<last>`). When every word of the Granth has an entry, its `work.json` drops `"words": "partial"` and the build checks every word.
+
 ## Add the Punjabi sense to the Gurbani word meanings (`library/glossary/pa.json`)
 Every entry has `pa` beside `hi` and `en`, the same senses in the same order (" / " between). For new words:
 1. `python3 tools/meanings/teeka.py fetch`, then `python3 tools/meanings/pa_words_prepare.py DIR`: batches of 125 words, each with its entry, up to three lines where it occurs and the Darpan/Faridkot word glosses.
