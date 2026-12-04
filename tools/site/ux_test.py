@@ -1213,12 +1213,12 @@ async def main():
         ps = await ev("""(async () => { await openWork('manas', true); show('home'); await new Promise(r => setTimeout(r, 300)); const b = document.querySelector('#orgList [data-part]');
           b.dispatchEvent(new MouseEvent('contextmenu', {bubbles: true, cancelable: true})); await new Promise(r => setTimeout(r, 200));
           const xs = [...document.querySelectorAll('#sheetBody [data-x]')].map(x => x.dataset.x), h = document.querySelector('#sheetBody h2').textContent, u = await linkOf('p', +b.dataset.open);
-          closeSheet(); return [xs, h === KNAME(+b.dataset.part), /l=p[0-9]+/.test(u)]; })()""")
+          closeSheet(); return [xs, h === KNAME(+b.dataset.part), /(l=|\/)p[0-9]+$/.test(u)]; })()""")
         check('a long press on a part: ▶ Play and Share <part>, its name on top, and the part\'s link number', ps[0] == ['pplay', 'pshare'] and ps[1] and ps[2], ps)
         # a shared link (docs/PLAYBOOK.md §6): the link number, not the id; opening it lights the verse; a part's link offers ▶ Play
-        sl = await ev("""(async () => { await openWork('manas', true); const i = IT.findIndex((x, k) => k > 40 && IT[k - 1].p === x.p); const u = await linkOf('v', i), up = await linkOf('p', i);
+        sl = await ev("""(async () => { await openWork('manas', true); const i = IT.findIndex((x, k) => k > 40 && IT[k - 1].p === x.p); const u = await linkOf('v', i, true), up = await linkOf('p', i), us = await linkOf('v', i);
           const n = /l=v([0-9]+)/.exec(u)[1], L = await linkIndex(), C = await linkChunk(L, Math.floor((n - 1) / L.chunk));
-          return [u, !u.includes(encodeURIComponent(IT[i].id)) && C[n][0] === IT[i].id, /l=p[0-9]+/.test(up), IT[i].id]; })()""")
+          return [u, !u.includes(encodeURIComponent(IT[i].id)) && C[n][0] === IT[i].id && !us.includes(IT[i].id) && us.endsWith('v' + n), /(l=|\/)p[0-9]+$/.test(up), IT[i].id]; })()""")
         check('a shared link names the verse by its link number (never its id), and the register maps it back', sl[1] and sl[2], sl)
         lp = await b.new_page(); await lp.add_init_script('window.__SALUTE_MS = 0'); await lp.goto(sl[0]); await lp.wait_for_function("typeof CURVIEW !== 'undefined' && CURVIEW === 'reader' && !!W", timeout=20000); await lp.wait_for_timeout(800)
         lo = await lp.evaluate("[W.id, IT[R.at ? ID[R.at.id] : -1] && R.at.id, !!document.querySelector('#rBody .verse.flash'), !/[?&]l=/.test(location.search)]")

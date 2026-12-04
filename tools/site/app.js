@@ -236,6 +236,11 @@ function nativeSend(msg){ if (NATIVE) try { NATIVE.postMessage(msg); } catch (e)
 const DEVK = 'scriptures-device';
 const DEVS = (() => { try { return Object.assign({dl: {}, rem: null}, JSON.parse(localStorage.getItem(DEVK) || '{}')); } catch (e) { return {dl: {}, rem: null}; } })();
 function devSave(){ try { localStorage.setItem(DEVK, JSON.stringify(DEVS)); } catch (e) {} }
+// inside the store app, whatever address it opened (a shared link has no ?app=): its start address carries ?app=, Android's app
+// opens the site with an android-app:// referrer, and an installed app runs standalone. Kept on the phone once seen (the
+// Android app and Chrome share the site's storage: a phone with the app needs no "Get the app" in Chrome either)
+const IN_APP = (() => { let a = false; try { a = new URLSearchParams(location.search).has('app') || /^android-app:\/\//.test(document.referrer) || matchMedia('(display-mode: standalone)').matches || matchMedia('(display-mode: fullscreen)').matches; } catch (e) {}
+  if (a && !DEVS.app){ DEVS.app = 1; devSave(); } return a || !!DEVS.app || !!NATIVE; })();
 const mb = b => b < 1e6 ? T('लगभग ' + DEV(Math.max(0.1, Math.round(b / 1e5) / 10)) + ' MB', 'about ' + Math.max(0.1, Math.round(b / 1e5) / 10) + ' MB') : T('लगभग ' + DEV(Math.round(b / 1e6)) + ' MB', 'about ' + Math.round(b / 1e6) + ' MB');
 // today's verse (app/verses-<app>.json, made by build.py): day d, local days since 2000-01-01, shows verse d mod the list's length;
 // the widget (apps/ios/Widget) counts the same way, so the widget, the reminder and the app agree
@@ -1135,19 +1140,20 @@ async function verseNumber(id, i){
   return null;
 }
 const secName = i => SECN(PAGES[itemPage[i]].s) || itemLabel(i);
-async function linkOf(kind, i){
+async function linkOf(kind, i, local){   // local: the site's own ?w=&l= link, never the preview service's
   const L = await linkIndex(); let n = null;
   if (kind === 'v') n = await verseNumber(IT[i].id, i);
   else if (kind === 's'){ for (const m in L.s) if (L.s[m][0] === IT[i].p && L.s[m][1] === String(IT[i].s)){ n = +m; break; } }
   else for (const m in L.p) if (L.p[m][0] === IT[i].p){ n = +m; break; }
   if (n == null) return null;
-  return SHARE_URL ? SHARE_URL + '/' + W.id + '/' + kind + n : location.origin + location.pathname + '?w=' + encodeURIComponent(W.id) + '&l=' + kind + n;
+  return SHARE_URL && !local ? SHARE_URL + '/' + W.id + '/' + kind + n : location.origin + location.pathname + '?w=' + encodeURIComponent(W.id) + '&l=' + kind + n;
 }
 async function shareLink(kind, i){
   let url; try { url = await linkOf(kind, i); } catch (e) {}
   if (!url){ toast(T('यह लिंक नहीं बन सका', 'Could not make this link')); return; }
   const what = kind === 'v' ? itemLabel(i) : kind === 's' ? KNAME(IT[i].p) + ' · ' + secName(i) : KNAME(IT[i].p);
-  const text = (kind === 'p' ? '' : verseOf(i).v[0] + '\n') + TT(W.title) + ' · ' + what;
+  const tl = new Set(IT[i].tl || []), first = verseOf(i).v.find((l, k) => !tl.has(k)) || verseOf(i).v[0];   // the verse's own first line, not a title line over it (ੴ, the raag)
+  const text = (kind === 'p' ? '' : first + '\n') + TT(W.title) + ' · ' + what;
   if (navigator.share) navigator.share({title: TT(W.title), text, url}).catch(() => {});
   else (navigator.clipboard ? navigator.clipboard.writeText(text + '\n' + url) : Promise.reject()).then(() => toast(T('लिंक कॉपी हो गया', 'Link copied'))).catch(() => toast(T('कॉपी नहीं हो सका', 'Could not copy')));
 }
@@ -1174,7 +1180,7 @@ async function openLink(l){
 }
 // "Get the app": a phone with Android that came by a link, on the website (not in the app); ✕ hides it for good
 async function appBar(){
-  if (S.settings.noAppBar || new URLSearchParams(location.search).has('app') || !/Android/i.test(navigator.userAgent) || BUNDLE) return;
+  if (S.settings.noAppBar || IN_APP || !/Android/i.test(navigator.userAgent) || BUNDLE) return;
   let store = ''; try { const A = await getJSON('apps'), wp = (W && W.path) || ''; for (const k in A){ const a = A[k]; if (a && a.store && (a.shelves || []).some(x => wp === x || wp.startsWith(x + '/'))){ store = a.store; break; } } } catch (e) {}
   if (!store) return;
   const b = document.createElement('div'); b.id = 'appBar'; b.className = 'appbar';
@@ -3266,7 +3272,8 @@ function qrSVG(text, label){ const M = qrMatrix(text), N = M.length; let d = '';
   const qs = new URLSearchParams(location.search), wantResume = qs.has('resume'), wantToday = qs.has('today');
   if (wantResume || wantToday){ qs.delete('resume'); qs.delete('today'); history.replaceState(history.state, '', location.pathname + (qs.toString() ? '?' + qs : '') + location.hash); }
   const tv = wantToday ? await todayVerse() : null;
-  const lnk = qs.get('l'); if (lnk){ qs.delete('l'); qs.delete('utm_source'); history.replaceState(history.state, '', location.pathname + (qs.toString() ? '?' + qs : '') + location.hash); }   // a shared link opens once: a refresh keeps the page it led to
+  // a link to a work or a verse (?w=, &l=) opens once: it leaves the address, so a refresh keeps the page the reader is on
+  const lnk = qs.get('l'); if (asked || lnk){ ['w', 'l', 'utm_source'].forEach(k => qs.delete(k)); history.replaceState(history.state, '', location.pathname + (qs.toString() ? '?' + qs : '') + location.hash); }
   const nav = (performance.getEntriesByType && performance.getEntriesByType('navigation')[0]) || {};
   const was = !asked && (nav.type === 'reload' || nav.type === 'back_forward') && history.state && history.state.v ? history.state : null;
   if (tv && leafs.includes(tv.w)){ await openWork(tv.w, true); history.replaceState(snap('library'), ''); if (ID[tv.id] != null) openReader('k', ID[tv.id], true); else show('home'); }
