@@ -140,7 +140,7 @@ _LIBD = os.path.join(SITE, 'library')
 _rel = lambda f: os.path.relpath(f, _LIBD)[:-5]
 _dl = {'shared': sorted(_rel(f) for f in glob.glob(_LIBD + '/glossary/*.json')) + ['index', 'apps'], 'works': {}}
 for _n in _works:
-    _fs = sorted(glob.glob(os.path.join(_LIBD, _n['path'], '**', '*.json'), recursive=True))
+    _fs = sorted(f for f in glob.glob(os.path.join(_LIBD, _n['path'], '**', '*.json'), recursive=True) if '/links/' not in f)   # a shared link's numbers are read online only
     _dl['works'][_n['work']] = [sum(os.path.getsize(f) for f in _fs), [_rel(f) for f in _fs]]
 open(os.path.join(APPD, 'downloads.json'), 'w', encoding='utf-8').write(json.dumps(_dl, ensure_ascii=False, separators=(',', ':')))
 json.dump({'id': './', 'name': 'शास्त्र · Scriptures', 'short_name': 'Scriptures', 'description': 'Read and listen to the scriptures: Ramcharitmanas, Sundarkand, Shri Rudram and more, with Hindi and English meanings and word-by-word meanings.',
@@ -188,14 +188,15 @@ _apps = json.load(open(os.path.join(ROOT, 'apps', 'app.json')))['apps']
 os.makedirs(os.path.join(SITE, '.well-known'), exist_ok=True)
 json.dump([{'relation': ['delegate_permission/common.handle_all_urls'], 'target': {'namespace': 'android_app', 'package_name': a['packageId'], 'sha256_cert_fingerprints': a['sha256']}}
            for a in _apps.values() if a.get('sha256')], open(os.path.join(SITE, '.well-known', 'assetlinks.json'), 'w'), indent=1)
-# ---------- single-file bundle ---------- (every library file, the part files of a work loaded by part included: the app's getJSON reads them by path)
+# ---------- single-file bundle ---------- (every library file, the part files of a work loaded by part included: the app's getJSON reads them by path;
+# not the link numbers, links/, which only a shared link opened online reads)
 LIBD = os.path.join(SITE, 'library')
 bundle = {'files': {}, 'lines': LINES}
 # a work exported but not on the shelf yet is left out: the app cannot open it
 _off = [os.path.dirname(os.path.relpath(f, LIBD)) + '/' for f in glob.glob(LIBD + '/**/work.json', recursive=True)
         if os.path.dirname(os.path.relpath(f, LIBD)) not in {n['path'] for n in _works}]
 for f in glob.glob(LIBD + '/**/*.json', recursive=True):
-    if not any(os.path.relpath(f, LIBD).startswith(o) for o in _off): bundle['files'][os.path.relpath(f, LIBD)[:-5]] = json.load(open(f))
+    if '/links/' not in f and not any(os.path.relpath(f, LIBD).startswith(o) for o in _off): bundle['files'][os.path.relpath(f, LIBD)[:-5]] = json.load(open(f))
 css64 = ''.join(face(fam, 'data:font/woff2;base64,' + base64.b64encode(open(path, 'rb').read()).decode(), w, st, ur) for fam, path, w, st, ur in FONTS)
 js = 'window.__BUNDLE=' + json.dumps(bundle, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/') + ';'
 one = tpl.replace('/*FONTS*/', css64).replace('/*BUNDLE*/\n', '<script>' + js + '</script>\n').replace('/*APP*/', app)
