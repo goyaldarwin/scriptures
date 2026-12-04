@@ -40,6 +40,11 @@ Braj-derived word in Monier-Williams and Apte (`sanskrit_dict.py look <Devanagar
   case; British spelling). **Punjabi:** today's standard Punjabi as §13 (ਵਿੱਚ, ਸ਼, ਨੂੰ; not the teeka idiom; no Hindi word
   where Punjabi has its own).
 - **The same number of senses in `en` and `pa`, in the same order** (`library.py` holds it).
+- **An example phrase** (where a sense needs one) in the dictionary's form, after the sense: `en` "(ਨਾਮਿ ਰਤਾ: imbued with the
+  Name; ਧਨ ਸਿਉ ਰਤਾ: absorbed in wealth)", `pa` "(ਨਾਮਿ ਰਤਾ — ਨਾਮ ਵਿੱਚ ਰੰਗਿਆ ਹੋਇਆ)". The phrase is in one line of the
+  Granth word for word (copy it from `text.txt`; "…" may stand between two parts of the same line) and agrees with our
+  meaning of that line. No Gurmukhi anywhere else in `en` (not "(with ਨ)", not "(calling: ਏ ਮਨ, O mind)"; write
+  "(with a negative)", "(calling) (ਏ ਮਨ: O mind)"). `pa_words_new_apply.py` refuses any other.
 - **Settle every doubt yourself** from the lines, the grammar and the materials (`docs/PLAYBOOK.md` §2); never write
   "uncertain", "probably" or "(?)". Where nothing settles a rare word, give the sense our meaning of its line takes and
   add `"mk": true` (the session checks it in the Mahan Kosh).
