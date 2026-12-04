@@ -1097,11 +1097,12 @@ function noteSheet(i, k){
 }
 function itemMenu(i){
   const id = IT[i].id, edited = verseOf(i).edited || MK().some(k => { const m = mean(k, i); return m && m.edited; });
-  openSheet('<p class="small muted">' + esc(itemLabel(i)) + '</p><div class="menu">' + (hasAu(i) ? '<button data-x="play"><svg><use href="#i-play"/></svg>' + T('यहाँसे सुनें', 'Play from here') + '</button>' : '') + '<button data-x="note"><svg><use href="#i-note"/></svg>' + T('टिप्पणी लिखें', 'Write a note') + '</button>' + '<button data-x="copy"><svg><use href="#i-copy"/></svg>' + T('पद और अर्थ कॉपी करें', 'Copy verse and meaning') + '</button>' + (EDITS ? '<button data-x="edit"><svg><use href="#i-edit"/></svg>' + T('पद या अर्थ सुधारें', 'Improve verse or meaning') + '</button>' : '') + (edited ? '<button data-x="revert"><svg><use href="#i-edit"/></svg>' + T('मेरा सुधार हटाएँ (पद लौटाएँ)', 'Remove my correction (restore the verse)') + '</button>' : '') + '</div>');
+  openSheet('<p class="small muted">' + esc(itemLabel(i)) + '</p><div class="menu">' + (hasAu(i) ? '<button data-x="play"><svg><use href="#i-play"/></svg>' + T('यहाँसे सुनें', 'Play from here') + '</button>' : '') + '<button data-x="note"><svg><use href="#i-note"/></svg>' + T('टिप्पणी लिखें', 'Write a note') + '</button>' + '<button data-x="copy"><svg><use href="#i-copy"/></svg>' + T('पद और अर्थ कॉपी करें', 'Copy verse and meaning') + '</button>' + '<button data-x="sv"><svg><use href="#i-share"/></svg>' + T('पद साझा करें', 'Share verse') + '</button>' + (secSize(i) > 1 ? '<button data-x="ss"><svg><use href="#i-share"/></svg>' + esc(T('साझा करें: ', 'Share ') + secName(i)) + '</button>' : '') + '<button data-x="sp"><svg><use href="#i-share"/></svg>' + esc(T('साझा करें: ', 'Share ') + KNAME(IT[i].p)) + '</button>' + (EDITS ? '<button data-x="edit"><svg><use href="#i-edit"/></svg>' + T('पद या अर्थ सुधारें', 'Improve verse or meaning') + '</button>' : '') + (edited ? '<button data-x="revert"><svg><use href="#i-edit"/></svg>' + T('मेरा सुधार हटाएँ (पद लौटाएँ)', 'Remove my correction (restore the verse)') + '</button>' : '') + '</div>');
   $$('#sheetBody [data-x]').forEach(b => b.onclick = () => {
     const x = b.dataset.x; closeSheet();
     if (x === 'play'){ playFrom(i, R.b); PL.whole = false; PL.endMsg = RNAME() + T(' पूर्ण', ' finished'); }   // to the end of what is open: the kāṇḍa, or the vishram
     if (x === 'copy'){ const ks = shownKinds().length ? shownKinds() : capKinds(); const txt = verseOf(i).v.join('\n') + ks.map(k => mean(k, i)).filter(Boolean).map(m => '\n\n' + m.x).join(''); (navigator.clipboard ? navigator.clipboard.writeText(txt) : Promise.reject()).then(() => toast(T('कॉपी हो गया', 'Copied'))).catch(() => toast(T('कॉपी नहीं हो सका', 'Could not copy'))); }
+    if (x === 'sv' || x === 'ss' || x === 'sp') shareLink(x[1], i);
     if (x === 'note') noteSheet(i, null);
     if (x === 'edit') editSheet(i);
     if (x === 'revert'){ S.profiles.forEach(p => { delete p.fix[KEY(id)]; MK().forEach(k => { if (SRC[k]) delete p.fix[KEY(SRC[k].id + ':' + id)]; }); }); save(); rerenderItem(i); toast(T('पद लौटाया', 'Verse restored')); }
@@ -1116,6 +1117,63 @@ function editSheet(i){
     EK.map(k => [k, '#em-' + k]).forEach(([k, sel]) => { if (!$(sel) || !SRC[k]) return; const x = $(sel).value.trim(), orig = (SRC[k].m[id] || [])[0], key = KEY(SRC[k].id + ':' + id); if (x !== orig) me.fix[key] = {m: x}; else delete me.fix[key]; });
     save(); closeSheet(); rerenderItem(i); toast(T('सुधार सेव हुआ', 'Correction saved'));
   };
+}
+
+/* ---------------- shared links (docs/PLAYBOOK.md §6, "A shared link"; docs/LIBRARY.md §6) ----------------
+   A link names a verse, a section or a part by its link number (tools/works/links.py), never by its id: ids are ours to
+   change, a link sent on a phone lives for ever. ?w=<work>&l=v<n> | s<n> | p<n>; through the preview service
+   (apps/app.json → "share") <share>/<work>/v<n>, which shows the verse in the chat's preview and then opens the same. */
+const SHARE_URL = window.__SHARE_URL || "".replace(/^%.*%$/, '');
+let LINKS = null;   // the open work's links/index.json
+async function linkIndex(){ if (!LINKS || LINKS.w !== W.id){ const x = await getJSON(W.path + '/links/index'); x.w = W.id; x.c = {}; LINKS = x; } return LINKS; }
+async function linkChunk(L, k){ if (!L.c[k]) L.c[k] = await getJSON(W.path + '/links/' + k).catch(() => ({})); return L.c[k]; }
+// a verse's link number: its chunk is near its place in the work (the register began in reading order), else any other
+async function verseNumber(id, i){
+  const L = await linkIndex(), n = Math.ceil(L.v / L.chunk), g = Math.min(n - 1, Math.floor(i / L.chunk));
+  const order = [g].concat([...Array(n).keys()].filter(k => k !== g).sort((a, b) => Math.abs(a - g) - Math.abs(b - g)));
+  for (const k of order){ const C = await linkChunk(L, k); for (const m in C) if (C[m][0] === id) return +m; }
+  return null;
+}
+const secSize = i => { const p = IT[i].p, s = IT[i].s; let n = 0; for (const x of IT) if (x.p === p && x.s === s && ++n > 1) break; return n; };
+const secName = i => SECN(PAGES[itemPage[i]].s) || itemLabel(i);
+async function linkOf(kind, i){
+  const L = await linkIndex(); let n = null;
+  if (kind === 'v') n = await verseNumber(IT[i].id, i);
+  else if (kind === 's'){ for (const m in L.s) if (L.s[m][0] === IT[i].p && L.s[m][1] === String(IT[i].s)){ n = +m; break; } }
+  else for (const m in L.p) if (L.p[m][0] === IT[i].p){ n = +m; break; }
+  if (n == null) return null;
+  return SHARE_URL ? SHARE_URL + '/' + W.id + '/' + kind + n : location.origin + location.pathname + '?w=' + encodeURIComponent(W.id) + '&l=' + kind + n;
+}
+async function shareLink(kind, i){
+  let url; try { url = await linkOf(kind, i); } catch (e) {}
+  if (!url){ toast(T('यह लिंक नहीं बन सका', 'Could not make this link')); return; }
+  const what = kind === 'v' ? itemLabel(i) : kind === 's' ? KNAME(IT[i].p) + ' · ' + secName(i) : KNAME(IT[i].p);
+  const text = (kind === 'p' ? '' : verseOf(i).v[0] + '\n') + TT(W.title) + ' · ' + what;
+  if (navigator.share) navigator.share({title: TT(W.title), text, url}).catch(() => {});
+  else (navigator.clipboard ? navigator.clipboard.writeText(text + '\n' + url) : Promise.reject()).then(() => toast(T('लिंक कॉपी हो गया', 'Link copied'))).catch(() => toast(T('कॉपी नहीं हो सका', 'Could not copy')));
+}
+// opening a link: the verse lit, the section at its first verse, the part at its start with "▶ Play <part>"
+async function openLink(l){
+  const m = /^([vsp])([0-9]+)$/.exec(l || ''); if (!m) return false;
+  let L; try { L = await linkIndex(); } catch (e) { return false; }
+  const n = +m[2]; let i = null;
+  if (m[1] === 'v'){ const C = await linkChunk(L, Math.floor((n - 1) / L.chunk)); if (C[n] && ID[C[n][0]] != null) i = ID[C[n][0]]; }
+  else if (m[1] === 's'){ const e = L.s[n]; if (e) i = IT.findIndex(x => x.p === e[0] && String(x.s) === e[1]); }
+  else { const e = L.p[n]; if (e) i = IT.findIndex(x => x.p === e[0]); }
+  if (i == null || i < 0) return false;   // a verse no longer in the work: the work's own page
+  openReader('k', i, m[1] === 'v');
+  if (m[1] === 'p' && hasAu(i)){ const p = IT[i].p; let b = i; while (b + 1 < IT.length && IT[b + 1].p === p) b++; setTimeout(() => toastAct(KNAME(p), '▶ ' + T('सुनें', 'Play'), () => playRange('k', i, b)), 600); }
+  return true;
+}
+// "Get the app": a phone with Android that came by a link, on the website (not in the app); ✕ hides it for good
+async function appBar(){
+  if (S.settings.noAppBar || new URLSearchParams(location.search).has('app') || !/Android/i.test(navigator.userAgent) || BUNDLE) return;
+  let store = ''; try { const A = await getJSON('apps'), wp = (W && W.path) || ''; for (const k in A){ const a = A[k]; if (a && a.store && (a.shelves || []).some(x => wp === x || wp.startsWith(x + '/'))){ store = a.store; break; } } } catch (e) {}
+  if (!store) return;
+  const b = document.createElement('div'); b.id = 'appBar'; b.className = 'appbar';
+  b.innerHTML = '<span>' + T('ऐप में पढ़ें और सुनें', 'Read and play in the app') + '</span><a class="btn small" href="' + esc(store + (store.includes('?') ? '&' : '?') + 'referrer=utm_source%3Dshare') + '" target="_blank" rel="noopener">' + T('ऐप लें', 'Get the app') + '</a><button class="vb" aria-label="close">✕</button>';
+  b.querySelector('button').onclick = () => { S.settings.noAppBar = 1; save(); b.remove(); };
+  document.body.appendChild(b);
 }
 
 /* ---------------- audio from YouTube: hands-free recitation ---------------- */
@@ -1808,7 +1866,10 @@ function renderLibrary(){
   // the way back up, in the header: Library › Vedas › Yajurveda › … (the shelf you are on is the last, not a link)
   let crumbs = '<button data-lp="-1">' + LB.lib() + '</button>'; let n = {children: LIB};
   libPath.forEach((id, k) => { n = n.children.find(x => x.id === id); crumbs += '<span class="sep">›</span>' + (k === libPath.length - 1 ? '<span class="cur">' + esc(TT(n.title)) + '</span>' : '<button data-lp="' + k + '">' + esc(TT(n.title)) + '</button>'); });
-  const cr = $('#libCrumbs'); cr.innerHTML = libPath.length ? crumbs : '';
+  // on the library itself, where there is no way back, the header's left says how many shelves are hidden: a tap lists them to show
+  const nHid = LIB.filter(c => shelfHidden(c.id)).length;
+  const cr = $('#libCrumbs'); cr.innerHTML = libPath.length ? crumbs : nHid ? '<button class="hidchip" id="hidChip" aria-label="' + esc(T(DEV(nHid) + ' शेल्फ़ छिपे हैं: दिखाएँ', nHid + (nHid === 1 ? ' shelf' : ' shelves') + ' hidden: show')) + '"><svg><use href="#i-eyeoff"/></svg>' + DEV(nHid) + '</button>' : '';
+  if ($('#hidChip')) $('#hidChip').onclick = hiddenSheet;
   // too long for the header: shorten to Library › … › parent › this shelf, then Library › … › this shelf, then … › this shelf;
   // “…” lists every level
   if (libPath.length > 1 && cr.scrollWidth > cr.clientWidth + 1){
@@ -1831,9 +1892,13 @@ function renderLibrary(){
     '<button class="lbk" data-about="' + esc(w.work) + '" aria-label="' + T('इस रचनाके बारेमें', 'About this work') + '"><svg><use href="#i-book"/></svg></button></div>';
   // the library: one card per genre (the owner: the medium look), its name in Hindi (and in English when the app is in English),
   // "All N ›", and its first three works, the ones used most recently on this phone first; the name or "All N" opens the shelf
+  // beside its name, a quiet eye-slash hides the card (the owner: hide a shelf right where it is); not on the last card shown
+  const shownN = LIB.filter(c => !shelfHidden(c.id)).length;
   const shelfCard = c => { const ws = recent(worksIn(c));
-    return '<li class="lcli"><div class="lcard"><button class="lch" data-node="' + esc(c.id) + '"><span class="lhi">' + esc(c.title.hi) + '</span>' +
-      (S.settings.ui === 'hi' ? '' : '<span class="len">' + esc(c.title.en) + '</span>') + '<span class="all">' + T('सभी ', 'All ') + DEV(ws.length) + ' ›</span></button>' +
+    return '<li class="lcli"><div class="lcard"><div class="lchw"><button class="lch" data-node="' + esc(c.id) + '"><span class="lhi">' + esc(c.title.hi) + '</span>' +
+      (S.settings.ui === 'hi' ? '' : '<span class="len">' + esc(c.title.en) + '</span>') + '</button>' +
+      (shownN > 1 ? '<button class="lhide" data-hide="' + esc(c.id) + '" aria-label="' + esc(T(c.title.hi + ' छिपाएँ', 'Hide ' + c.title.en)) + '"><svg><use href="#i-eyeoff"/></svg></button>' : '') +
+      '<button class="lall" data-node="' + esc(c.id) + '">' + T('सभी ', 'All ') + DEV(ws.length) + ' ›</button></div>' +
       ws.slice(0, 3).map(w => wrow(w)).join('') + '</div></li>'; };
   // a shelf's page: every shelf of works is a title (its name and how many) over a card of its works; a shelf that holds
   // shelves is a saffron title over them; a shelf whose shelves all hold shelves gives way to them, each its own title
@@ -1866,6 +1931,7 @@ function renderLibrary(){
     if (c.work) openWork(c.work); else { libPath.push(...ids); history.pushState(snap('library'), ''); renderLibrary(); window.scrollTo(0, 0); }
   });
   $$('#libList [data-about]').forEach(b => b.onclick = () => aboutWork(b.dataset.about));
+  $$('#libList [data-hide]').forEach(b => b.onclick = () => setShelf(b.dataset.hide, false));
   $$('#libList [data-open-work]').forEach(b => { b.onclick = () => { if (b.dataset.held){ delete b.dataset.held; return; } openWork(b.dataset.openWork); }; holdFor(b, () => aboutWork(b.dataset.openWork)); });
   $$('#libCrumbs [data-lp]').forEach(b => b.onclick = () => { libPath = libPath.slice(0, +b.dataset.lp + 1); history.pushState(snap('library'), ''); renderLibrary(); window.scrollTo(0, 0); });
 }
@@ -2430,6 +2496,25 @@ function sendMail(kind){
 // More settings opened from the library is the library's (the owner): its shelves to show or hide, and Help; opened from a
 // work it is that work's: Reading, Sources, Audio timing, Help. The work last opened (W) is never the library's
 const shelfHidden = id => (S.settings.hideShelves || []).includes(id);
+// one setting (hideShelves), three places that change it: the eye-slash on a card, the hidden shelves' sheet, More settings ›
+// Shelves; at least one shelf always stays shown
+function setShelf(id, show){
+  const h = new Set(S.settings.hideShelves || []), c = LIB.find(x => x.id === id); if (!c) return false;
+  if (show) h.delete(id); else { if (LIB.filter(x => !h.has(x.id) && x.id !== id).length < 1){ toast(T('कम-से-कम एक शेल्फ़ दिखेगा', 'At least one shelf stays shown')); return false; } h.add(id); }
+  S.settings.hideShelves = [...h]; if (!h.size) delete S.settings.hideShelves; save();
+  if (CURVIEW === 'library') renderLibrary();
+  if (!show) toast(T(c.title.hi + ' छिपाया', c.title.en + ' hidden'));
+  return true;
+}
+// the hidden shelves, from the header's count: each with Show, and Show all; their works are still found by search
+function hiddenSheet(){
+  const hid = LIB.filter(c => shelfHidden(c.id)); if (!hid.length) return;
+  openSheet('<h2>' + T('छिपे शेल्फ़', 'Hidden shelves') + '</h2><p class="small muted">' + T('इनकी रचनाएँ खोजमें मिलती रहेंगी।', 'Their works are still found by search.') + '</p><div class="hidlist">' +
+    hid.map(c => '<div class="hidrow"><span class="lhi">' + esc(c.title.hi) + '</span>' + (S.settings.ui === 'hi' ? '' : '<span class="len">' + esc(c.title.en) + '</span>') + '<button class="btn ghost small" data-show="' + esc(c.id) + '">' + T('दिखाएँ', 'Show') + '</button></div>').join('') +
+    '</div>' + (hid.length > 1 ? '<div class="acts"><button class="btn" id="showAll">' + T('सभी दिखाएँ', 'Show all') + '</button></div>' : ''));
+  $$('#sheetBody [data-show]').forEach(b => b.onclick = () => { setShelf(b.dataset.show, true); if (LIB.some(c => shelfHidden(c.id))) hiddenSheet(); else closeSheet(); });
+  if ($('#showAll')) $('#showAll').onclick = () => { delete S.settings.hideShelves; save(); closeSheet(); renderLibrary(); };
+}
 function renderSettings(){   // the "More settings" page: the rare things only — transliteration, sources, audio timing, privacy
   if (!W || FROMV === 'library') return renderLibSettings();
   const cur = S.src[W ? W.id : ''] || {};
@@ -3185,6 +3270,7 @@ function qrSVG(text, label){ const M = qrMatrix(text), N = M.length; let d = '';
   const qs = new URLSearchParams(location.search), wantResume = qs.has('resume'), wantToday = qs.has('today');
   if (wantResume || wantToday){ qs.delete('resume'); qs.delete('today'); history.replaceState(history.state, '', location.pathname + (qs.toString() ? '?' + qs : '') + location.hash); }
   const tv = wantToday ? await todayVerse() : null;
+  const lnk = qs.get('l'); if (lnk){ qs.delete('l'); qs.delete('utm_source'); history.replaceState(history.state, '', location.pathname + (qs.toString() ? '?' + qs : '') + location.hash); }   // a shared link opens once: a refresh keeps the page it led to
   const nav = (performance.getEntriesByType && performance.getEntriesByType('navigation')[0]) || {};
   const was = !asked && (nav.type === 'reload' || nav.type === 'back_forward') && history.state && history.state.v ? history.state : null;
   if (tv && leafs.includes(tv.w)){ await openWork(tv.w, true); history.replaceState(snap('library'), ''); if (ID[tv.id] != null) openReader('k', ID[tv.id], true); else show('home'); }
@@ -3192,6 +3278,7 @@ function qrSVG(text, label){ const M = qrMatrix(text), N = M.length; let d = '';
   else if (was){ await restore(was); if (!W) await hideSalute(); }   // a refresh: the same page, with the same way back
   // opened again (not a refresh or Back): always the library (readers asked for it; Resume on the work's page is a tap away);
   // a link to a work opens that work, and a library of one work opens it
+  else if (start && asked && lnk){ await openWork(start, true); history.replaceState(snap('library'), ''); show('home'); await whenReady(); if (!(await openLink(lnk))) show('home'); appBar(); }
   else if (start && (asked || leafs.length === 1)){ await openWork(start, true); history.replaceState(snap('library'), ''); show('home'); }
   else { history.replaceState(snap('library'), ''); renderLibrary(); await hideSalute(); }
   cloudInit(); adminFromLink(); const joining = gpBoot();

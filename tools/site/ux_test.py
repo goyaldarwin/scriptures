@@ -1198,7 +1198,7 @@ async def main():
             await openWork('isha-upanishad', true); libPath = []; show('library'); await new Promise(r => setTimeout(r, 200));
             const card = id => document.querySelector('#libList .lch[data-node="' + id + '"]').closest('.lcard');
             const v = card('veda'), rows = [...v.querySelectorAll('[data-open-work]')].map(b => b.dataset.openWork), books = v.querySelectorAll('.lbk[data-about]').length;
-            const a = card('aarti'), all = a.querySelector('.lch .all').textContent, one = [...a.querySelectorAll('.lw1')].every(b => b.textContent === TT(workNode(b.dataset.openWork).title));
+            const a = card('aarti'), all = a.querySelector('.lall').textContent, one = [...a.querySelectorAll('.lw1')].every(b => b.textContent === TT(workNode(b.dataset.openWork).title));
             JSON.parse(keep); Object.entries(JSON.parse(keep)).forEach(([k, v]) => { if (S.w[k]) { if (v) S.w[k].at = v; else delete S.w[k].at; } }); save(); return [rows[0], rows.length, books, a.querySelectorAll('[data-open-work]').length, all, one]; })()""")
         check('library: a genre’s card shows three works, the one used most recently first, each with the book for About, and “All N ›”', sh2[0] == 'isha-upanishad' and sh2[1] == 3 and sh2[2] == 3 and sh2[3] == 3 and '99' in sh2[4] and sh2[5], sh2)
         # one word for one thing: no "text" for a verse, no "listen/hear" for play, no "translation", no "Adjust audio timing"
@@ -1208,6 +1208,16 @@ async def main():
         # ⋮ order: Play from here · Write a note · Copy verse and meaning · Correct …
         order = await ev("(async () => { await openWork('manas', true); show('home'); openReader('k', 0); await new Promise(r => setTimeout(r, 300)); itemMenu(0); await new Promise(r => setTimeout(r, 200)); const r = [...document.querySelectorAll('#sheetBody [data-x]')].map(b => b.dataset.x); closeSheet(); return r; })()")
         check('⋮: Play from here · Write a note · Copy verse and meaning, nothing about timing (the ⚑ does it), and no Improve (no editing in the app)', order[:3] == ['play', 'note', 'copy'] and 'flag' not in order and 'edit' not in order, order)
+        check('⋮: then Share verse and Share <part> (and Share <section> where the section holds more than one verse)', order[3] == 'sv' and 'sp' in order, order)
+        # a shared link (docs/PLAYBOOK.md §6): the link number, not the id; opening it lights the verse; a part's link offers ▶ Play
+        sl = await ev("""(async () => { await openWork('manas', true); const i = IT.findIndex((x, k) => k > 40 && IT[k - 1].p === x.p); const u = await linkOf('v', i), up = await linkOf('p', i);
+          const n = /l=v([0-9]+)/.exec(u)[1], L = await linkIndex(), C = await linkChunk(L, Math.floor((n - 1) / L.chunk));
+          return [u, !u.includes(encodeURIComponent(IT[i].id)) && C[n][0] === IT[i].id, /l=p[0-9]+/.test(up), IT[i].id]; })()""")
+        check('a shared link names the verse by its link number (never its id), and the register maps it back', sl[1] and sl[2], sl)
+        lp = await b.new_page(); await lp.add_init_script('window.__SALUTE_MS = 0'); await lp.goto(sl[0]); await lp.wait_for_function("typeof CURVIEW !== 'undefined' && CURVIEW === 'reader' && !!W", timeout=20000); await lp.wait_for_timeout(800)
+        lo = await lp.evaluate("[W.id, IT[R.at ? ID[R.at.id] : -1] && R.at.id, !!document.querySelector('#rBody .verse.flash'), !/[?&]l=/.test(location.search)]")
+        check('opening a shared verse link: the work, the verse lit in the reader, and the link leaves the address', lo[0] == 'manas' and lo[1] == sl[3] and lo[2] and lo[3], lo)
+        await lp.close()
         # a tapped word's sheet: its language in brackets beside it; parts, Hindi, English, then root and grammar; no Edit or Add meaning
         ws = await ev("""(async () => { await openWork('valmiki-ramayana', true); await loadSources(); show('home'); openReader('k', ID['bala.1.1']); await new Promise(r => setTimeout(r, 1200));
             wordSheet('वाग्विदां', null, 'sa'); await new Promise(r => setTimeout(r, 300)); const b = $('#sheetBody');

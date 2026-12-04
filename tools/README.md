@@ -18,6 +18,7 @@ tools/
     smoke_test.py, ux_test.py      every work in a browser; navigation and reading at phone size
     fixtures/                      data only the tests use (its README)
   group/                         the group paath relay, a Cloudflare Worker (group/README.md): one phone plays, the others follow
+  share/                         the shared links' preview service, a Cloudflare Worker (share/README.md): the verse in the chat's card, then the library
     worker.js, wrangler.toml       the relay and its settings (deployed by the group workflow, not by build.py)
     test.mjs                       its protocol test, against wrangler dev
     simulate.py                    real use with seven devices through the real relay, 14 scenarios (README)
@@ -47,7 +48,8 @@ tools/
   text/names.json                a name's one spelling and its variants, on the shelves where it holds (checked by site/library.py)
   sweep/inventory.py             the sweep's inventory (docs/SWEEP.md, step 0.4): every work, its sources here and in scriptures-data
   works/                         one folder per work, named by its id; the format: works/README.md
-    export.py                      every work folder → library/<path>/ (work.json, meanings/, glossary.json)
+    export.py                      every work folder → library/<path>/ (work.json, meanings/, glossary.json, links/)
+    links.py                       each work's register of link numbers (<work>/links.json), the permanent numbers shared links use
     textfile.py                    the format of text.txt; source scripts write it with textfile.write
     <work>/                        work.json, text.txt, README.md, reconciliation.md, meanings/<lang>/<source>.json,
                                    glossary/<lang>.json (the work's own senses), audio/<source>/, source/ (scripts that

@@ -196,6 +196,15 @@ The word sheet shows which language's meaning it is showing, in brackets beside 
 
 **Maintenance:** the files in `glossary/` are the master copies, so correct a word there directly. A work's exporter files each new word by the language of the verses it occurs in, and only adds words that aren't there yet. A word that occurs in two languages is added to both, so check that each sense fits its language.
 
+## 6. Link numbers: `library/<path>/links/`
+A shared link (`?w=<work>&l=v<n>`, `s<n>` or `p<n>`; through the preview service `<share>/<work>/v<n>`, `tools/share/`)
+names a verse, a section or a part by its **link number**, never its id. The numbers are kept in
+`tools/works/<work>/links.json`, `{"v": [verse ids], "s": ["<part key>/<section id>"], "p": [part keys]}`: a number is
+its entry's place in its list, from 1. The lists only grow (`export.py` appends what is new; `history_check.py` refuses
+a number that has gone or names another verse); a renamed verse's entry follows `renamed`. The exporter writes:
+- `links/index.json`: `{"chunk": 1000, "v": <how many verse numbers>, "s": {n: [part index, section id, part's English name, the section's label, its first verse id]}, "p": {n: [part index, part's English name]}}`;
+- `links/<k>.json`: verse numbers `k·1000+1` to `(k+1)·1000`, `{n: [verse id, "Part · Label", first line]}` (a removed verse's number is left out: its link opens the work).
+
 ## Rules that keep it consistent
 - Ids: lowercase letters, digits and hyphens. A work's `work` id and an item's `id` are permanent, because readers' bookmarks, notes and progress point at them.
 - A source's file name is its `id`. `tools/site/build.py` refuses to build if they differ, if an item id is unknown, if a word of a verse has no meaning in its language or a fallback, if a timing is outside its recording, if a line-by-line meaning does not match the verse's lines, or if a plan's days are out of order.

@@ -1,0 +1,8 @@
+# The shared links' preview service (tools/share/README.md). Deploy: npx wrangler deploy (from this folder), or the share workflow.
+name = "scriptures-share"
+main = "worker.js"
+compatibility_date = "2025-10-01"
+
+# the library it reads and sends readers on to
+[vars]
+SITE = "https://scriptures.craadle.org"

@@ -9,6 +9,8 @@
  "host": "scriptures.craadle.org",
  "group": "wss://group.craadle.org",
  "_group": "the group paath relay (tools/group/README.md): wss://<the Worker's address>; empty, the app does not offer Group paath",
+ "share": "",
+ "_share": "the shared links' preview service (tools/share/README.md): https://<the Worker's address>, e.g. https://s.craadle.org; empty, a shared link is the site's own ?w=<work>&l=<number>",
  "themeColor": "#2B3A8C",
  "backgroundColor": "#F6F6F2",
  "apps": {
