@@ -9,7 +9,7 @@ docs/HOW-TO.md) into a work's meaning files.
 For every batch-NN.ids in BATCH_DIR: takes the writer's batch-NN.hi.json / .en.json / .topics.json, then applies, in
 this order, the fixes of batch-NN.review.jsonl (the reviewer), batch-NN.audit.jsonl (the copy audit) and
 batch-NN.dict.jsonl (the accuracy and dictionary check): lines with lang "hi", "en" or "topic" and a non-empty "fix";
-a later step's fix wins. Footnotes (batch-NN.footnotes.json, {id: {"hi": [..], "en": [..]}}, and checkers' lines with lang
+a later step's fix wins. Footnotes (batch-NN.notes.json, as the writer's brief names it, {id: {"hi": [..], "en": [..]}}, and checkers' lines with lang
 "note" whose fix is that object) replace the verse's footnotes in both languages. Each step named in --steps must have its file (empty when it found nothing). A meaning is a string or, line by line, a list with one piece per verse line; a fix with
 "line" (0-based) replaces that one piece. Checks that each batch covers exactly its ids, both languages, no empty value and no
 verse number. Writes into the work's folder, in its reading order:
@@ -75,7 +75,8 @@ def main():
         b = idf[:-4]; ids = [l.strip() for l in open(idf) if l.strip()]
         M = {lg: json.load(open(f'{b}.{lg}.json', encoding='utf-8')) for lg in LG}
         top = json.load(open(f'{b}.topics.json', encoding='utf-8')) if os.path.exists(f'{b}.topics.json') else {}
-        notes = json.load(open(f'{b}.footnotes.json', encoding='utf-8')) if os.path.exists(f'{b}.footnotes.json') else {}   # {id: {hi: [..], en: [..]}}
+        nf = next((f for f in (f'{b}.notes.json', f'{b}.footnotes.json') if os.path.exists(f)), None)
+        notes = json.load(open(nf, encoding='utf-8')) if nf else {}   # {id: {pa|hi: [..], en: [..]}}
         for s in steps:
             assert os.path.exists(f'{b}.{s}.jsonl'), f'{b}: no {s} step yet ({b}.{s}.jsonl)'
         rev = [r for s in ('review', 'audit', 'dict') for r in jl(f'{b}.{s}.jsonl')]
