@@ -177,6 +177,10 @@ def export(wid, lib):
     if changed:
         need(lib.register, f'{wid}/links.json does not register every verse, section and part: run python3 tools/works/links.py {wid} (export.py into library/ does it)')
         links.save(wid, R)
+    G = links.load_global()   # its library-wide numbers too (s.craadle.org/5170)
+    if links.update_global(G, wid, R):
+        need(lib.register, f'tools/works/links-global.json does not number every verse and part of {wid}: run python3 tools/works/links.py (export.py into library/ does it)')
+        links.save_global(G)
     shutil.rmtree(os.path.join(lib.out, WP, 'links'), ignore_errors=True)
     done = json.load(open(os.path.join(lib.out, WP, 'work.json'), encoding='utf-8'))['items']   # the verses as written, after the standard
     for rel, obj in links.library_files(R, done, M).items(): lib.dump(f'{WP}/{rel}', obj)

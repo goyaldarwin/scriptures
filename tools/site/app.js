@@ -1146,16 +1146,21 @@ async function linkOf(kind, i, local){   // local: the site's own ?w=&l= link, n
   else if (kind === 's'){ for (const m in L.s) if (L.s[m][0] === IT[i].p && L.s[m][1] === String(IT[i].s)){ n = +m; break; } }
   else for (const m in L.p) if (L.p[m][0] === IT[i].p){ n = +m; break; }
   if (n == null) return null;
+  if (SHARE_URL && !local && kind !== 's'){   // the library-wide number (library/links.json): s.craadle.org/5170, /p49
+    try { const G = await getJSON('links'); let off = 0;
+      for (const [w, lo, hi] of G[kind]){ if (w === W.id && n >= lo && n <= hi) return SHARE_URL + '/' + (kind === 'p' ? 'p' : '') + (off + n - lo + 1); off += hi - lo + 1; } } catch (e) {}
+  }
   return SHARE_URL && !local ? SHARE_URL + '/' + W.id + '/' + kind + n : location.origin + location.pathname + '?w=' + encodeURIComponent(W.id) + '&l=' + kind + n;
 }
 async function shareLink(kind, i){
   let url; try { url = await linkOf(kind, i); } catch (e) {}
   if (!url){ toast(T('यह लिंक नहीं बन सका', 'Could not make this link')); return; }
-  const what = kind === 'v' ? itemLabel(i) : kind === 's' ? KNAME(IT[i].p) + ' · ' + secName(i) : KNAME(IT[i].p);
-  const tl = new Set(IT[i].tl || []), first = verseOf(i).v.find((l, k) => !tl.has(k)) || verseOf(i).v[0];   // the verse's own first line, not a title line over it (ੴ, the raag)
-  const text = (kind === 'p' ? '' : first + '\n') + TT(W.title) + ' · ' + what;
-  if (navigator.share) navigator.share({title: TT(W.title), text, url}).catch(() => {});
-  else (navigator.clipboard ? navigator.clipboard.writeText(text + '\n' + url) : Promise.reject()).then(() => toast(T('लिंक कॉपी हो गया', 'Link copied'))).catch(() => toast(T('कॉपी नहीं हो सका', 'Could not copy')));
+  // the message (the owner): a verse's first four lines, a part's name and work; the link on a line of its own. The chat's
+  // card says where it is from and carries the meaning, so the message does not repeat it
+  const tl = new Set(IT[i].tl || []), lines = verseOf(i).v.filter((l, k) => !tl.has(k)).slice(0, 4);
+  const text = (kind === 'v' ? lines.join('\n') : KNAME(IT[i].p) + ' · ' + TT(W.title)) + '\n' + url;
+  if (navigator.share) navigator.share({text}).catch(() => {});   // the link inside the text: a url apart would be joined to it on one line
+  else (navigator.clipboard ? navigator.clipboard.writeText(text) : Promise.reject()).then(() => toast(T('लिंक कॉपी हो गया', 'Link copied'))).catch(() => toast(T('कॉपी नहीं हो सका', 'Could not copy')));
 }
 // a long press on a part's row (the owner): its name, how much and how long, then ▶ Play and Share <part>
 function partSheet(k, a, b, li){

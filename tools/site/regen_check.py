@@ -39,7 +39,7 @@ sys.path.insert(0, os.path.join(REPO, 'tools', 'settings')); from settings impor
 GENERATORS = [('manas', ['make_appdata.py', 'make.py']), ('ramayan-aarti', ['make.py']), ('ramraksha', ['make.py']), ('sukhmani-sahib', ['make.py']),
               ('katha-upanishad', ['settle.py']), ('shri-rudram', ['settle.py']), ('purusha-suktam', ['settle.py']), ('narayana-suktam', ['settle.py']), ('shri-suktam', ['settle.py']), ('bhu-suktam', ['settle.py']), ('neela-suktam', ['settle.py']), ('durga-suktam', ['settle.py']), ('taittiriya-upanishad', ['settle.py']), ('prashna-upanishad', ['settle.py']), ('chandogya-upanishad', ['settle.py']), ('aitareya-upanishad', ['settle.py']), ('kena-upanishad', ['settle.py']), ('mundaka-upanishad', ['settle.py']), ('brihadaranyaka-upanishad', ['settle.py']),
               ('guru-granth-sahib', ['make.py'])]
-BY_HAND = ['index.json', 'removed.json', 'apps.json', 'glossary']   # library/ files no generator makes
+BY_HAND = ['index.json', 'removed.json', 'apps.json', 'glossary', 'links.json']   # library/ files no generator makes (links.json: build.py's copy of tools/works/links-global.json)
 GENERATED_KEYS = ('sources', 'glossary')   # work.json keys build.py writes
 # files under tools/ that no export, generator or timing reads: a change to them never changes library/
 NOT_INPUT = ('tools/site/app.js', 'tools/site/index_template.html', 'tools/site/privacy.html', 'tools/site/ux_test.py',

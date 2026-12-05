@@ -1,4 +1,5 @@
-// The shared links' preview service (tools/share/README.md): https://<this Worker>/<work>/<v|s|p><number>.
+// The shared links' preview service (tools/share/README.md): https://<this Worker>/<number> or /p<number> (the library-wide
+// numbers, library/links.json), or /<work>/<v|s|p><number> (a work's own).
 // A chat app that fetches the link for its preview gets a small page whose card shows the verse itself (or the section,
 // or the part); a person who taps it is sent on to the library, ?w=<work>&l=<v|s|p><number>, where the app opens it.
 // It reads only the library's public files (SITE/library/…), and keeps them in Cloudflare's cache for an hour.
@@ -40,9 +41,14 @@ function page(env, {title, desc, to}){
 
 export default {
   async fetch(req, env, ctx){
-    const u = new URL(req.url), m = /^\/([a-z0-9-]+)\/([vsp])([0-9]{1,7})\/?$/.exec(u.pathname);
-    if (!m) return Response.redirect(env.SITE + '/', 302);
-    const [, wid, kind, num] = m, n = +num;
+    const u = new URL(req.url);
+    let m = /^\/([a-z0-9-]+)\/([vsp])([0-9]{1,7})\/?$/.exec(u.pathname), wid, kind, n;
+    if (m){ wid = m[1]; kind = m[2]; n = +m[3]; }
+    else if ((m = /^\/(p?)([0-9]{1,7})\/?$/.exec(u.pathname))){   // a library-wide number: its place across the works' runs
+      kind = m[1] ? 'p' : 'v'; let g = +m[2];
+      try { for (const [w, lo, hi] of (await lib(env, ctx, 'links'))[kind]){ if (g <= hi - lo + 1){ wid = w; n = lo + g - 1; break; } g -= hi - lo + 1; } } catch (e) {}
+    }
+    if (!wid) return Response.redirect(env.SITE + '/', 302);
     const to = env.SITE + '/?w=' + encodeURIComponent(wid) + '&l=' + kind + n + '&utm_source=share';
     let title = 'Scriptures', desc = '';
     try {
@@ -52,10 +58,10 @@ export default {
       const L = await lib(env, ctx, w.path + '/links/index');
       if (L && kind === 'v'){
         const C = await lib(env, ctx, w.path + '/links/' + Math.floor((n - 1) / L.chunk)), e = C && C[n];
-        if (e){ title = name + ' · ' + e[1]; desc = e[2]; }
+        if (e){ title = name + ' · ' + e[1]; desc = e[3] || e[2]; }   // the meaning: the message itself carries the verse
       }
       else if (L && kind === 's' && L.s[n]){ const e = L.s[n]; title = name + ' · ' + e[2] + ' · ' + e[3]; }
-      else if (L && kind === 'p' && L.p[n]){ title = name + ' · ' + L.p[n][1]; desc = 'Read and play ' + L.p[n][1]; }
+      else if (L && kind === 'p' && L.p[n]){ title = name + ' · ' + L.p[n][1]; desc = '▶ Play ' + L.p[n][1]; }
       if (!desc) desc = (w.desc && (w.desc.en || w.desc.hi)) || name;
     } catch (e) {}
     return new Response(page(env, {title, desc, to}), {headers: {'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'public, max-age=300'}});

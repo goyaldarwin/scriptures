@@ -14,7 +14,7 @@ Every doc, script, setting, file name, comment and reply uses these words in the
 | Topic | a logical grouping of verses by subject, shown as a blue title where it begins. It may run across sections or begin inside one |
 | Verse | the unit of a work. It has a type (shabad, chaupai, shlok, or simply verse) and a permanent id |
 | Line | a verse is made of one or more lines. Every line of a verse is read |
-| Link number | the permanent number a shared link names a verse, a section or a part by (`v37`, `s4`, `p2`), its place in the work's register `tools/works/<work>/links.json`; never its id, which may change |
+| Link number | the permanent number a shared link names a verse or a part by: library-wide (`s.craadle.org/5170`, `/p49`, `tools/works/links-global.json`) over each work's own (`v37`, `s4`, `p2`, `tools/works/<work>/links.json`); never its id, which may change |
 | Setting | a named value a script or a check reads, declared once in `tools/settings/schema.json` |
 | Rule | what a check holds for every work of a shelf |
 | Layer | where a setting lives: common, shelf or work; the nearest wins |
