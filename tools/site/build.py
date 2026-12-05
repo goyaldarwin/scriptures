@@ -43,6 +43,8 @@ sys.path.insert(0, os.path.dirname(HERE)); import jsonio
 for f in glob.glob(os.path.join(ROOT, 'library', 'glossary', '*.json')):
     if os.path.basename(f) != 'languages.json': jsonio.dump_glossary(f, json.load(open(f)))
 jsonio.dump_shelf(os.path.join(ROOT, 'library', 'index.json'), json.load(open(os.path.join(ROOT, 'library', 'index.json'))))
+# the library-wide link numbers (tools/works/links.py): the runs of each work's numbers, one small file for the app and the preview service
+with open(os.path.join(ROOT, 'library', 'links.json'), 'w', encoding='utf-8') as _f: json.dump(json.load(open(os.path.join(ROOT, 'tools', 'works', 'links-global.json'), encoding='utf-8')), _f, ensure_ascii=False, separators=(',', ':'))
 # the group paath relay's address (apps/app.json → "group", tools/group/README.md), written into the app; empty: not offered
 GROUP = json.load(open(os.path.join(ROOT, 'apps', 'app.json'))).get('group', '')
 if GROUP and not re.fullmatch(r'wss://[A-Za-z0-9.-]+', GROUP): sys.exit('APP PROBLEM: apps/app.json → "group" must be wss://<host> (tools/group/README.md)')

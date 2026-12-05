@@ -1218,7 +1218,7 @@ async def main():
         # a shared link (docs/PLAYBOOK.md §6): the link number, not the id; opening it lights the verse; a part's link offers ▶ Play
         sl = await ev("""(async () => { await openWork('manas', true); const i = IT.findIndex((x, k) => k > 40 && IT[k - 1].p === x.p); const u = await linkOf('v', i, true), up = await linkOf('p', i), us = await linkOf('v', i);
           const n = /l=v([0-9]+)/.exec(u)[1], L = await linkIndex(), C = await linkChunk(L, Math.floor((n - 1) / L.chunk));
-          return [u, !u.includes(encodeURIComponent(IT[i].id)) && C[n][0] === IT[i].id && !us.includes(IT[i].id) && us.endsWith('v' + n), /(l=|\/)p[0-9]+$/.test(up), IT[i].id]; })()""")
+          return [u, !u.includes(encodeURIComponent(IT[i].id)) && C[n][0] === IT[i].id && !us.includes(IT[i].id) && (/\/[0-9]+$/.test(us) || us.endsWith('v' + n)), /(l=|\/)p[0-9]+$/.test(up), IT[i].id]; })()""")
         check('a shared link names the verse by its link number (never its id), and the register maps it back', sl[1] and sl[2], sl)
         lp = await b.new_page(); await lp.add_init_script('window.__SALUTE_MS = 0'); await lp.goto(sl[0]); await lp.wait_for_function("typeof CURVIEW !== 'undefined' && CURVIEW === 'reader' && !!W", timeout=20000); await lp.wait_for_timeout(800)
         lo = await lp.evaluate("[W.id, IT[R.at ? ID[R.at.id] : -1] && R.at.id, !!document.querySelector('#rBody .verse.flash'), !/[?&]l=/.test(location.search)]")

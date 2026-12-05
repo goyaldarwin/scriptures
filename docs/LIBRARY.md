@@ -203,7 +203,12 @@ names a verse, a section or a part by its **link number**, never its id. The num
 its entry's place in its list, from 1. The lists only grow (`export.py` appends what is new; `history_check.py` refuses
 a number that has gone or names another verse); a renamed verse's entry follows `renamed`. The exporter writes:
 - `links/index.json`: `{"chunk": 1000, "v": <how many verse numbers>, "s": {n: [part index, section id, part's English name, the section's label, its first verse id]}, "p": {n: [part index, part's English name]}}`;
-- `links/<k>.json`: verse numbers `k·1000+1` to `(k+1)·1000`, `{n: [verse id, "Part · Label", first line]}` (a removed verse's number is left out: its link opens the work).
+- `links/<k>.json`: verse numbers `k·1000+1` to `(k+1)·1000`, `{n: [verse id, "Part · Label", first line, English meaning]}` (a removed verse's number is left out: its link opens the work).
+
+A shared link uses the **library-wide number** (`<share>/5170`, `<share>/p49`): `tools/works/links-global.json` keeps runs of
+each work's numbers in the order first registered, `{"v": [[work, first, last], …], "p": [[work, first, last], …]}`, and
+a library-wide number is a place across those runs. Runs are only added, and only the last grows (`history_check.py`).
+`build.py` copies it to `library/links.json`, which the app and the preview service read.
 
 ## Rules that keep it consistent
 - Ids: lowercase letters, digits and hyphens. A work's `work` id and an item's `id` are permanent, because readers' bookmarks, notes and progress point at them.

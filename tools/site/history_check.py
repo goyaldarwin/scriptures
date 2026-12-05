@@ -63,6 +63,14 @@ def main():
             if len(B) < len(A): bad.append(f'{wid}: links.json → {k} lost entries ({len(A)} → {len(B)}): a shared link would open the wrong place'); continue
             off = [n + 1 for n, (x, y) in enumerate(zip(A, B)) if not (x == y or (k == 'v' and same(x, y)))]
             if off: bad.append(f'{wid}: links.json → {k} numbers {off[:5]} now name another {"verse" if k == "v" else "section" if k == "s" else "part"} (a number is never moved or given again; a renamed verse needs work.json → renamed)')
+    # the library-wide numbers (tools/works/links-global.json): every published run keeps its place, only the last may grow
+    a = git_json(ref, 'tools/works/links-global.json')
+    if a is not None:
+        b = json.load(open(os.path.join(REPO, 'tools', 'works', 'links-global.json'), encoding='utf-8'))
+        for k in ('v', 'p'):
+            A, B = a.get(k) or [], b.get(k) or []
+            ok = len(B) >= len(A) and all(x == y for x, y in zip(A[:-1], B)) and (not A or (B[len(A) - 1][:2] == A[-1][:2] and B[len(A) - 1][2] >= A[-1][2]))
+            if not ok: bad.append(f'links-global.json → {k}: a published library-wide number would name another verse or part (runs are only added, and only the last one grows)')
     if bad:
         print('FAIL: ids that readers\' bookmarks, notes, places and audio times point at would be lost:'); [print('  ' + b) for b in bad]; sys.exit(1)
     print(f'history check: every work, every partition and all {n} verse ids of {ref} are still here (or renamed / removed on purpose)')
