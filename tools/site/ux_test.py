@@ -242,9 +242,10 @@ async def main():
                         check(f'{tag}: Continue plays on from the next verse to the end', await ev("PL.on && PL.end == null") and await ev("PL.cur") == v2, [await ev("PL.cur"), v2])
                     # Repeat (🔁 in the player): a verse played alone starts again at its end, and ✕ turns Repeat off
                     await ev(f"S.timing.on = false; PL.on = true; PL.t = 0; PL.end = {v1}; PL.from = {v1}; PL.loop = true; PL.whole = false; PL.endMsg = ''; ytOK = true; ytInfo.t = AUT[0][2][1] + 0.5; tick()")
-                    again = await ev(f"PL.on && PL.end === {v1} && PL.from === {v1} && PL.cur === {v1} && !document.querySelector('#toast .tact')")
+                    again = await ev(f"[PL.on, PL.end === {v1}, PL.from === {v1}, PL.cur === {v1}, PL.loop]")
                     await ev("document.querySelector('#pClose').click()")
-                    check(f'{tag}: with Repeat on, a verse that ends plays again; ✕ turns Repeat off', again and await ev("!PL.on && !PL.loop && !document.querySelector('#pLoop').classList.contains('on')"))
+                    off = await ev("!PL.on && !PL.loop && !document.querySelector('#pLoop').classList.contains('on')")
+                    check(f'{tag}: with Repeat on, a verse that ends plays again; ✕ turns Repeat off', again == [True, True, True, True, True] and off, [again, off])
                     await ev("stopAudio(); ytOK = false; S.timing.on = true; show('home')"); await pg.wait_for_timeout(300)
             await ev("S.timing.on = false; applyTiming()"); await ev("loadSources()"); await pg.wait_for_timeout(400)
             # continue and play sit on one line
@@ -385,20 +386,20 @@ async def main():
             # More settings belongs to the page it is opened from: the work's (Transliteration, Sources), then the library's
             # (never the work last opened, and no shelves: they are the Shelves sheet's, from the library's header)
             await ev("show('settings')"); await pg.wait_for_timeout(300)
-            check(f'{tag}: More settings from the work is the work\'s', await ev("!!document.querySelector('#setBody #str') && !document.querySelector('#setBody [id^=ssh-]')"))
+            check(f'{tag}: More settings from the work is the work\'s', await ev("document.querySelector('#setBody').dataset.page === 'work' && !document.querySelector('#setBody [id^=ssh-]')"))
             await ev("show('library')"); await pg.wait_for_timeout(300); await ev("show('settings')"); await pg.wait_for_timeout(300)
-            libset = await ev("[!!document.querySelector('#setBody #str'), !!document.querySelector('#setBody [data-src]'), document.querySelectorAll('#setBody [id^=ssh-]').length, !document.querySelector('#setBody [data-fold=dr], #setBody #srem')]")
+            libset = await ev("[document.querySelector('#setBody').dataset.page !== 'library', !!document.querySelector('#setBody [data-src]'), document.querySelectorAll('#setBody [id^=ssh-]').length, !document.querySelector('#setBody [data-fold=dr], #setBody #srem')]")
             check(f'{tag}: More settings from the library is the library\'s, after a work was opened: no shelves, no Daily reading on the website', not libset[0] and not libset[1] and libset[2] == 0 and libset[3], libset)
             # the Shelves sheet (docs/PLAYBOOK.md §6): the library's header button, a switch per shelf; turning one off hides its card
             # at once, the last cannot be turned off, Show all while any is off; no eye on the cards
             hid = await ev("""(() => { const lp = libPath; libPath = []; show('library'); const btn = !!document.querySelector('#libCrumbs #shelvesBtn'), eyes = document.querySelectorAll('#libList [data-hide], #libList .lhide').length;
               document.querySelector('#shelvesBtn').click(); const rows = document.querySelectorAll('#sheetBody [id^=ssh-]').length, all0 = !!document.querySelector('#sheetBody #shAll');
-              const nm = [...document.querySelectorAll('#sheetBody .sw .shn')].map(e => [e.textContent, getComputedStyle(e).fontSize]), one = LIB.every((c, k) => nm[k] && nm[k][0] === TT(c.title) && nm[k][1] === '21px');
+              const nm = [...document.querySelectorAll('#sheetBody .sw .shn')].map(e => [e.textContent, getComputedStyle(e).fontSize]), one = LIB.every((c, k) => nm[k] && nm[k][0] === TT(c.title) && nm[k][1] === getComputedStyle(document.querySelector('#sheetBody .sw')).fontSize);
               const ids = LIB.map(c => c.id); ids.forEach(id => { const e = document.getElementById('ssh-' + id); if (e && e.checked){ e.checked = false; e.onchange(); } });
               const left = (S.settings.hideShelves || []).length, cards = document.querySelectorAll('#libList .lcard').length, all1 = !!document.querySelector('#sheetBody #shAll');
               document.querySelector('#sheetBody #shAll').click(); const back = !S.settings.hideShelves && document.querySelectorAll('#libList .lcard').length === ids.length;
               closeSheet(); libPath = lp; renderLibrary(); return [btn, eyes, rows, ids.length, all0, left, cards, all1, back, one]; })()""")
-            check(f'{tag}: the Shelves sheet: a switch per shelf, each named in the language chosen as large as on the library page, hiding hides the card, one always stays, Show all brings them back; no eye on the cards',
+            check(f'{tag}: the Shelves sheet: a switch per shelf, each named in the language chosen at the size of the other settings, hiding hides the card, one always stays, Show all brings them back; no eye on the cards',
                   hid[0] and hid[1] == 0 and hid[2] == hid[3] and not hid[4] and hid[5] == hid[3] - 1 and hid[6] == 1 and hid[7] and hid[8] and hid[9], hid)
             mn = await ev("(() => { mainMenu(); const noDl = !document.querySelector('#sheetBody [data-m=dl]'); closeSheet(); return noDl; })()")
             check(f'{tag}: no Downloads on the website', mn)
@@ -950,12 +951,16 @@ async def main():
         await pg.go_back(); await pg.wait_for_timeout(900)
         bs = await ev("[CURVIEW, SCOPE, document.querySelector('#q').value, document.querySelector('#scope').hidden, document.querySelectorAll('#sRes [data-hit]').length > 0]")
         check('Back from a work found by a library search returns to that search, its query and results kept', bs == ['search', 'lib', 'rudram', True, True], bs)
-        # transliteration is a switch on the More settings page (rarely used), seen in the reader afterwards
-        await ev("(async () => { await openWork('ramraksha', true); show('home'); S.settings.tr = false; save(); show('settings'); })()"); await pg.wait_for_timeout(400)
-        await ev("document.querySelector('#str').click()"); await pg.wait_for_timeout(200); await ev("openReader('k', 0)"); await pg.wait_for_timeout(500)
+        # transliteration is a switch on the More settings page, seen in the reader afterwards; a source is offered only where
+        # there is a choice
+        hide = await ev("(async () => { await openWork('ramraksha', true); show('home'); S.settings.tr = false; save(); show('settings'); await new Promise(r => setTimeout(r, 200)); return [!!document.querySelector('#setBody #str'), [...document.querySelectorAll('#setBody select[data-src]')].every(x => x.options.length > 1)]; })()")
+        check('More settings: the Transliteration switch; every source offered has a choice', hide == [True, True], hide)
+        await ev("document.querySelector('#str').click()"); await pg.wait_for_timeout(200)
+        on1 = await ev("S.settings.tr === true")
+        await ev("openReader('k', 0)"); await pg.wait_for_timeout(500)
         cap = await ev("[S.settings.tr, document.querySelectorAll('#reader .tr').length > 0, document.querySelectorAll('#rLayers button').length]")
         await ev("S.settings.tr = false; save(); refreshReader()")
-        check('More settings › Transliteration turns the Roman text on under the verses; the capsule keeps its four buttons', cap == [True, True, 4], cap)
+        check('More settings › Transliteration turns the Roman text on under the verses; the capsule keeps its four buttons', on1 and cap == [True, True, 4], cap)
         pin = await ev("""(async () => { S.timing.on = false; applyTiming(); await openWork('manas', true); show('home'); openReader('k', 30); await new Promise(r => setTimeout(r, 700));
             stopAudio(); ytOK = false; PL.seekT = null; PL.on = true; PL.cur = -1; let err = ''; try { setCur(34); } catch (e) { err = String(e); } await new Promise(r => setTimeout(r, 1200));   // a quiet player: the tick must not move the light meanwhile (it did on CI)
             const bar = document.querySelector('#reader .bar').getBoundingClientRect().bottom, v = document.getElementById('v34'); if (!v){ PL.on = false; return ['no v34', err, CURVIEW, R.a, R.b, document.querySelectorAll('#rBody .verse').length, PL.cur, !!SRC.au, W && W.id]; } const pv = v.previousElementSibling;
@@ -1181,9 +1186,9 @@ async def main():
         nx.append(await ev("(() => { const i = window.__nx[1], id = IT[i].id, t = SRC.au.at[id][1]; if (!document.getElementById('v' + i)) renderAround(i); rerenderItem(i); const b = document.querySelector('#v' + i + ' .vundo [data-a=tok]'); if (!b) return 'no ✓ Confirm in the corner'; b.click(); return [myStarts()[id] && myStarts()[id][1] === Math.round(t * 10) / 10, $('#pToHear').textContent === T('अगला ▸ ', 'Next ▸ ') + DEV(1)]; })()"))
         lay = await ev("(() => { const r = s => document.querySelector(s).getBoundingClientRect(), v = r('.ytw'), c = r('#pToHear'), t = r('#pStep'), x = r('#pClose'); return [c.left >= v.right, t.left >= v.right, x.bottom <= Math.min(c.top, t.top) + 1, Math.abs(c.top - t.top) < 2]; })()")
         check('timing: in the player bar ✕ sits on its own line above Next ▸ and ±step, which stay clear of the video', lay == [True, True, True, True], lay)
-        RT = "(() => { const r = s => document.querySelector(s).getBoundingClientRect(), t = r('#pRate'), x = r('#pClose'), p = r('#pPlay'); return [t.right <= innerWidth, t.top < p.top ? 'top' : 'controls', Math.abs((t.top + t.bottom) / 2 - (x.top + x.bottom) / 2) < 4]; })()"
+        RT = "(() => { const r = s => document.querySelector(s).getBoundingClientRect(), t = r('#pRate'), l = r('#pLoop'), x = r('#pClose'), p = r('#pPlay'); return [t.right <= x.left + 1 && l.left >= 0, Math.abs(l.top - t.top) < 3 && l.right <= t.left + 1 && t.left - l.right < 12, Math.abs(l.height - t.height) < 4, Math.abs((t.top + t.bottom) / 2 - (x.top + x.bottom) / 2) < 4 && t.bottom <= p.top]; })()"
         rw = [await ev(RT)]; await pg.set_viewport_size({'width': 360, 'height': 844}); await pg.wait_for_timeout(300); rw.append(await ev(RT)); await pg.set_viewport_size({'width': 390, 'height': 844}); await pg.wait_for_timeout(300)
-        check('player bar: 1× stays after ⏭ on a 390-px phone, and moves up beside ✕ on a 360-px one, never cut off', rw == [[True, 'controls', False], [True, 'top', True]], rw)
+        check('player bar: 🔁 and 1×, two chips of one height, beside ✕ on every phone (390 and 360 px), never cut off', all(x == [True, True, True, True] for x in rw), rw)
         await pg.click('#pNext'); await pg.wait_for_timeout(300); nx.append(await ev("window.__t1 > window.__t0"))   # ⏭ still goes on to the next verse
         nx.append(await ev("(() => { const ids = [...document.querySelectorAll('[id]')].map(e => e.id); return ids.length === new Set(ids).size; })()"))   # an id used twice took ⏭'s tap away once
         nx.append(await ev("(async () => { window.__h.forEach(([s, f, c]) => $(s).removeEventListener('click', f, c)); stopAudio(); ytOK = false; $('#player').hidden = true; const keep = window.__keep; " + T1 + " syncStep(); return $('#pToHear').hidden; })()"))
@@ -1297,13 +1302,13 @@ async def main():
             S.settings.ui = 'hi'; syncLayers(); const c2 = cap();
             S.settings.pair = 'hi,en'; syncLayers(); const c3 = cap(); delete S.settings.pair; S.settings.ui = 'en'; syncLayers();
             show('settings'); await new Promise(r => setTimeout(r, 200));
-            const srcs = [!!document.querySelector('#setBody [data-src="pa"]'), [...document.querySelectorAll('#sPair option')].map(o => o.textContent).join('|')];
+            const srcs = [!!document.querySelector('#setBody [data-src="pa"]') === (srcList('pa').length > 1), [...document.querySelectorAll('#sPair option')].map(o => o.textContent).join('|')];
             openSearch('text'); document.querySelector('#q').value = 'ਪਰਖ ਅਰਥ'; runSearch(); const found = document.querySelectorAll('#sRes .res').length > 0 && !document.querySelector('#scope [data-s="pa"]').hidden;
             toggleRecite(); const off = !S.settings.layers.pa; toggleRecite(); const back = !!S.settings.layers.pa;
             delete W.sources.pa; SRC.pa = null; IDX = null; S.settings = JSON.parse(S0); syncLayers(); save(); show('home');
             return {c1, c2, c3, lay, srcs, found, off, back}; })()""")
         check('a third meaning language: ਪੰ · En in an English app, ਪੰ · हिं in a Hindi one, हिं · En when chosen; four places', pa['c1'].split('·')[:2] == ['ਪੰ', 'En'] and pa['c2'].split('·')[:2] == ['ਪੰ', 'हिं'] and pa['c3'].split('·')[:2] == ['हिं', 'En'] and len(pa['c1'].split('·')) == 4, pa)
-        check('a third meaning language: its pieces under their lines, listed in Sources with "Meanings in the bar", searchable, off in recitation mode',
+        check('a third meaning language: its pieces under their lines, in Sources with "Meanings in the bar" (its own menu only when it has two), searchable, off in recitation mode',
               all(pa['lay']) and pa['srcs'][0] and pa['srcs'][1].split('|') == ['ਪੰ · En', 'ਪੰ · हिं', 'हिं · En'] and pa['found'] and pa['off'] and pa['back'], pa)
         # footnotes and commentary: the book's footnotes show under their meaning, and ☰ › More settings › Footnotes (shown only for
         # a work with footnotes) hides them; a commentary is off until chosen in Sources (its picker shown only for a work that has
@@ -1575,18 +1580,16 @@ async def main():
             chip.click(); await new Promise(r => setTimeout(r, 300)); const works = document.querySelectorAll('#libList [data-open-work]').length, path = libPath.join('/');
             libPath = []; show('library'); return [n, /\\d/.test(label), said, path, works, sorted, heads]; })()""")
         check('Aarti is an index of deities with their counts, each with its salutation (Shri Ganesh, Durga Mata, Bhairav Baba, Shani Dev), A to Z by name, no title; a tap opens that deity’s works', sv[0] > 12 and sv[1] and sv[2] == ['Shri Ganesh', 'Durga Mata', 'Bhairav Baba', 'Shani Dev'] and sv[3] == 'aarti/rama' and sv[4] >= 2 and sv[5] and sv[6] == 0, sv)
-        # searched from a shelf, the library looks on that shelf only, and finds a work by a line of a verse; a chip widens it
+        # searched from a shelf, the library looks on that shelf only and finds works, never lines of verses; a chip widens it
         ls3 = await ev("""(async () => { libPath = ['aarti']; show('library'); openSearch('lib'); const chips = [...document.querySelectorAll('#sIn .chip')].map(c => c.textContent);
-            $('#q').value = 'jai ambe gauri'; await libSearch('jai ambe gauri'); const lines = [...document.querySelectorAll('#sRes .res .snip')].filter(x => /ambe gauri|अम्बे गौरी|अंबे गौरी/i.test(x.textContent)).length;   // its āratī by name (then not again by its line)
-            const wr = [...document.querySelectorAll('#sRes .res .where')].map(x => x.textContent);
-            $('#q').value = 'Lakshmi'; await libSearch('Lakshmi'); const lk = [...document.querySelectorAll('#sRes .res')].map(b => [b.querySelector('.where').textContent, b.querySelector('.snip').textContent]);
-            $('#q').value = 'hanuman'; await libSearch('hanuman'); const onShelf = [...document.querySelectorAll('#sRes [data-hit]')].every(b => !/Chalisa|चालीसा/.test(b.textContent));
-            document.querySelector('#sIn [data-in="all"]').click(); await new Promise(r => setTimeout(r, 400)); await libSearch('hanuman'); const wide = [...document.querySelectorAll('#sRes [data-hit]')].some(b => /Chalisa|चालीसा/.test(b.textContent));
-            history.back(); await new Promise(r => setTimeout(r, 300)); libPath = []; show('library'); return [chips, lines, wr.slice(0, 3), onShelf, wide, lk]; })()""")
-        check('library search from Aarti: only āratīs, a line finds its āratī (once), “Whole library” widens it', len(ls3[0]) == 2 and ls3[1] >= 1 and ls3[3] and ls3[4], ls3)
-        lk = ls3[5]; lkw = [r[1] for r in lk if not any(ch in r[1] for ch in '।॥')]
-        check('library search ranks and places: “Lakshmi” in Aarti finds Lakshmi Mata first (her place on its row), each work once, a line found shown as its one line with the word, no near spelling (लक्ष्मण) when the word itself is found',
-              bool(lk) and lk[0] == ['Aarti', 'Lakshmi Mata'] and len(lkw) == len(set(lkw)) and all('लक्ष्मण' not in r[1] and ' / ' not in r[1] for r in lk) and all(r[0] for r in lk), lk)
+            $('#q').value = 'jai ambe gauri'; libSearch('jai ambe gauri'); const lines = document.querySelectorAll('#sRes [data-line]').length;
+            $('#q').value = 'Lakshmi'; libSearch('Lakshmi'); const lk = [...document.querySelectorAll('#sRes .res')].map(b => [b.querySelector('.where').textContent, b.querySelector('.snip').textContent]);
+            $('#q').value = 'hanuman'; libSearch('hanuman'); const onShelf = [...document.querySelectorAll('#sRes [data-hit]')].every(b => !/Chalisa|चालीसा/.test(b.textContent));
+            document.querySelector('#sIn [data-in="all"]').click(); await new Promise(r => setTimeout(r, 400)); libSearch('hanuman'); const wide = [...document.querySelectorAll('#sRes [data-hit]')].some(b => /Chalisa|चालीसा/.test(b.textContent));
+            history.back(); await new Promise(r => setTimeout(r, 300)); libPath = []; show('library'); return [chips, lines, onShelf, wide, lk]; })()""")
+        check('library search from Aarti: only āratīs, works only (no lines of verses), “Whole library” widens it', len(ls3[0]) == 2 and ls3[1] == 0 and ls3[2] and ls3[3], ls3)
+        lk = ls3[4]
+        check('library search ranks and places: “Lakshmi” in Aarti finds Lakshmi Mata first (her place on its row), each work once', bool(lk) and lk[0] == ['Aarti', 'Lakshmi Mata'] and len(lk) == len(set(map(tuple, lk))) and all(r[0] for r in lk), lk)
         # the timing tools are the admins' only: on another phone no Audio timing, no ⚑, no Review audio timing in ⋮
         ad = await ev("""(async () => { const a0 = S.admin, f0 = S.timing.flagsOn; S.admin = 0; S.timing.flagsOn = true; await openWork('sundarkand', true); await loadSources(); show('home');
             show('settings'); renderSettings(); const set = !!document.querySelector('#stm') || !!document.querySelector('#stf');
@@ -1971,12 +1974,21 @@ async def group_paath(b, url, shots):
     await (await L.query_selector('#rMore')).click(); await L.wait_for_timeout(200)
     item = await L.query_selector('#sheetBody [data-m="group"]'); check('group paath: ☰ offers it where a relay is set', bool(item))
     await item.click(); await L.wait_for_timeout(200)
-    check('group paath: the first step is one line and two buttons, Start and Join', bool(await L.query_selector('#gpGoStart')) and bool(await L.query_selector('#gpGoJoin')) and 'One device plays' in await L.inner_text('#gpBody'))
+    check('group paath: it opens on Join (the code box and Join), with Lead a group paath from this device under it', bool(await L.query_selector('#gpIn')) and bool(await L.query_selector('#gpJoin')) and bool(await L.query_selector('#gpGoStart')) and 'Join the paath someone is leading' in await L.inner_text('#gpBody') and 'Lead a group paath from this device' in await L.inner_text('#gpGoStart'))
     await shot(L, 'start')
     # Start: at once, a new code, in a room (followers get no audio unless the leader's toggle allows it)
     await (await L.query_selector('#gpGoStart')).click(); await L.wait_for_function("GP.live", timeout=8000)
     first = await L.evaluate('GP.code')
     check('group paath: Start starts at once with a new code, in a room, shown with its QR code', len(first) == 6 and first.isdigit() and await L.evaluate("GP.m") == 'room' and await L.is_visible('#gpBody svg.qr'), first)
+    # a Start tapped by mistake undoes (the owner): ‹ Back while no one has joined ends it quietly and goes back to Join;
+    # ☰ says while this device leads
+    await (await L.query_selector('#gpLeadBack')).click(); await L.wait_for_timeout(200)
+    check('group paath: ‹ Back while no one has joined ends leading and goes back to Join', await L.evaluate("GP.role === null") and bool(await L.query_selector('#gpBody #gpIn')))
+    await (await L.query_selector('#gpGoStart')).click(); await L.wait_for_function("GP.live", timeout=8000)
+    check('group paath: leading again keeps the same code', await L.evaluate("GP.code") == first)
+    chip = await L.evaluate("(() => { closeSheet(); document.querySelector('#rMore').click(); const c = document.querySelector('#sheetBody [data-m=group] .gplive'); const t = c ? c.textContent : ''; closeSheet(); return t; })()")
+    check('group paath: ☰ says “Leading · <code>” while this device leads', chip == 'Leading · ' + first[:3] + ' ' + first[3:], chip)
+    await lead_menu()
     check('group paath: with no one joined, the button says End group paath, and a new code has a pencil', 'End group paath' in await L.inner_text('#gpEnd') and bool(await L.query_selector('#gpOwnCode')))
     # the leader edits the code in place
     await (await L.query_selector('#gpOwnCode')).click(); await L.fill('#gpOwn', '10810899')
@@ -2093,7 +2105,11 @@ async def group_paath(b, url, shots):
     await F.evaluate(f"localStorage.setItem(GPK, JSON.stringify({{role: 'follow', code: '{code}', key: '', m: 'apart', at: Date.now() - 31 * 60000, prev: {{}}}}))")
     await F.reload(); await F.wait_for_function("typeof LIB !== 'undefined' && !!LIB"); await F.wait_for_timeout(500)
     check('group paath: a device away from its sitting for 30 minutes opens as the normal app', await F.evaluate("GP.role === null && !document.body.classList.contains('gpf')"))
-    await F.evaluate("closeTour(true); gpSheet()"); await F.wait_for_timeout(200); await F.click('#gpGoJoin'); await F.wait_for_timeout(200)
+    # a sitting this device led that no one joined is not brought back when it opens (the owner: no QR code nobody asked for)
+    await F.evaluate("localStorage.setItem(GPK, JSON.stringify({role: 'lead', code: '123456', key: 'k'.repeat(32), m: 'room', at: Date.now(), prev: {}, joined: false}))")
+    await F.reload(); await F.wait_for_function("typeof LIB !== 'undefined' && !!LIB"); await F.wait_for_timeout(500)
+    check('group paath: a sitting no one joined is not brought back when the app opens', await F.evaluate("GP.role === null"))
+    await F.evaluate("closeTour(true); gpSheet()"); await F.wait_for_timeout(200)
     check('group paath: Join shows the box (the last code already in it) and Join under it', await F.evaluate("document.querySelector('#gpIn').value") == code[:3] + ' ' + code[3:] and bool(await F.query_selector('#gpJoin')))
     await F.fill('#gpIn', '12'); await F.dispatch_event('#gpIn', 'input')
     check('group paath: Join waits for all 6 digits', await F.evaluate("document.querySelector('#gpJoin').disabled"))

@@ -1032,7 +1032,7 @@ function mainMenu(){
   openSheet('<div class="menu">' + (inWork ? '<button data-m="bm"><svg><use href="#i-bm"/></svg>' + LB.bm() + '</button>' : '') +
     '<div class="menusw">' + sw('mth', T('गहरा रंग (रात)', 'Dark theme'), '', th === 'dark', 'theme') + '</div>' +
     (S.timing.on && inWork ? '<div class="menusw"><label class="sw tsw"><svg class="swic" style="stroke:var(--saffron)"><use href="#i-clock"/></svg><span style="flex:1">' + T('ऑडियोका समय', 'Audio timing') + '</span><span class="tg"><input type="checkbox" id="mtm" checked><span></span></span></label></div>' + (SRC.au && Object.keys(myStarts()).filter(id => ID[id] != null).length ? '<button data-m="tclear" class="tsaf"><svg><use href="#i-undo"/></svg>' + T('मेरे बदलाव हटाएँ', 'Clear adjustments') + '</button>' : '') : '') +
-    (gpOn() ? '<button data-m="group"><svg><use href="#i-group"/></svg>' + T('सामूहिक पाठ', 'Group paath') + (GP.role ? ' <span class="gpdot"></span>' : '') + '</button>' : '') +
+    (gpOn() ? '<button data-m="group"><svg><use href="#i-group"/></svg>' + T('सामूहिक पाठ', 'Group paath') + (GP.role === 'lead' ? ' <span class="gplive">' + T('चला रहे हैं · ', 'Leading · ') + gpFmt(GP.code) + '</span>' : GP.role ? ' <span class="gpdot"></span>' : '') + '</button>' : '') +
     '<button data-m="share"><svg><use href="#i-share"/></svg>' + T('ऐप साझा करें', 'Share the app') + '</button>' +
     (NATIVE ? '<button data-m="dl"><svg><use href="#i-dl"/></svg><span class="grow">' + T('डाउनलोड', 'Downloads') + '</span>' + iosBadge() + '</button>' : '') +
     '<button data-tour><svg><use href="#i-tour"/></svg>' + LB.tour() + '</button>' +
@@ -2005,65 +2005,30 @@ function holdFor(el, fn){
    the shorter works by a line remembered (“jai ambe gauri”). Opened from a shelf (Aarti) it looks only on that shelf; two
    chips, the shelf and “Whole library”, say which, and one tap widens it (LSIN: the shelf's path; LALL: the whole library). */
 const normQ = x => (x || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[़]/g, '').normalize('NFC');
-let LSIN = null, LALL = false, LINES = null;
-// app/lines.json (made by build.py): every work of up to 1,000 verses, {work: [[verse id, verse, transliteration]]}; folded once
-function linesNow(){
-  if (!LINES) LINES = (async () => { try { const raw = BUNDLE ? BUNDLE.lines : await (await fetch('app/lines.json', {cache: 'no-cache'})).json(); const out = {};
-    for (const w in raw || {}) out[w] = raw[w].map(([id, v, t]) => [id, v, fD(v).join(''), fL(t || '').join(''), t || '']); return out; } catch (e) { LINES = null; return {}; } })();
-  return LINES;
-}
+let LSIN = null, LALL = false;
 function libScopeNode(){ let n = {children: LIB}; if (LSIN && !LALL) for (const id of LSIN) n = (n.children || []).find(x => x.id === id) || n; return n; }
-// a Roman line's words, each folded to its sound key as a typed word is (lakṣmī and Lakshmi both fold alike)
-const foldWords = t => normL(t).split(/[^a-z]+/).filter(Boolean).map(x => fL(x).join(''));
-// the typed word as a whole word of the text (Durga in "durga mata", not inside "durgama"); Devanagari words end at a space or ।॥
-const wordIn = (text, w) => { if (!w) return false; let p = text.indexOf(w); const edge = c => !c || /[\s।॥,;:!?'"()\/\-–—.]/.test(c);
-  while (p >= 0){ if (edge(text[p - 1]) && edge(text[p + w.length])) return true; p = text.indexOf(w, p + 1); } return false; };
-async function libSearch(q){
+function libSearch(q){
   // as in verse search, both sides are folded to a sound key (fD, fL); a longer word may also differ by a letter or two
   // (none under 5 letters, one up to 7, then one in four): सुंदरकांड finds सुन्दरकाण्ड, Sunderkand finds Sundarakāṇḍa
   const nq = normQ(q.trim()), latin = /[a-zA-Z]/.test(q), fq = (latin ? fL(q) : fD(q)).join(''), k = fq.length < 5 ? 0 : fq.length < 8 ? 1 : Math.floor(fq.length / 4), out = [];
   const root = libScopeNode(), base = LSIN && !LALL ? LSIN.map((id, j) => { let n = {children: LIB}; LSIN.slice(0, j + 1).forEach(x => n = n.children.find(c => c.id === x)); return n; }) : [];
-  const works = {};
   (function walk(nodes, trail){ (nodes || []).forEach(n => {
     const raw = [n.id, n.path, n.work, ...['title', 'by', 'edition', 'desc'].map(k => n[k] ? (n[k].hi || '') + ' ' + (n[k].en || '') : '')].join(' ');
     if (normQ(raw).includes(nq) || (fq.length >= 2 && near(fq, (latin ? fL(raw) : fD(raw)).join(''), k) <= k)) out.push({n, trail});
-    if (n.work) works[n.work] = {n, trail};
     if (n.children) walk(n.children, trail.concat([n]));
   }); })(root.children, base);
   // the best match first (the owner: Lakshmi finds Lakshmi Mata before an aarti of Vishnu's that names her): a shelf whose own
   // name matches, then the works on it, then works with the word in their title, then what matched elsewhere (its author, its
-  // line); in each, the shelf's order
+  // description); in each, the shelf's order
   const inName = n => { const t = n.title ? (n.title.hi || '') + ' ' + (n.title.en || '') : ''; return normQ(t).includes(nq) || (fq.length >= 2 && near(fq, (latin ? fL(t) : fD(t)).join(''), k) <= k); };
   const named = out.filter(r => !r.n.work && inName(r.n)).map(r => r.n);
   const rank = r => !r.n.work && inName(r.n) ? 0 : r.n.work && r.trail.some(x => named.includes(x)) ? 1 : inName(r.n) ? 2 : 3;
   out.forEach((r, j) => r.o = j); out.sort((x, y) => rank(x) - rank(y) || x.o - y.o);
-  const listed = new Set(out.filter(r => r.n.work).map(r => r.n.work));
-  // a verse line of a work in scope: the folded line holds what was typed, or nearly (one letter in six may differ)
-  const hits = [];
-  if (fq.length >= 4){
-    const L = await linesNow(), kl = Math.floor(fq.length / 6);
-    if (q !== $('#q').value) return;   // typed on meanwhile
-    for (const w in works){ if (listed.has(w)) continue;   // a work already found by its name is not listed again for its lines
-      for (const [id, v, fv, ft, t] of L[w] || []){ const key = latin ? ft : fv; if (!key) continue;
-      const d = key.includes(fq) ? 0 : kl ? near(fq, key, kl) : 1; if (d > kl) continue;
-      // the word as written (vowels and all: Durga, not durgam or Vidur) before a near one
-      const exact = latin ? foldWords(t).includes(fq) : wordIn(normD(v), normD(q.trim()));
-      hits.push({w, id, v, t, d: exact ? 0 : d + 1}); } }
-    // near lines (a letter off: Lakshman for Lakshmi) only when nothing else is found: they are for a misspelling
-    if (out.length || hits.some(h => h.d === 0)) for (let j = hits.length - 1; j >= 0; j--) if (hits[j].d) hits.splice(j, 1);
-    hits.sort((x, y) => x.d - y.d); hits.length = Math.min(hits.length, 60);
-  }
-  // a verse found by a line: that line alone (the owner: not the whole verse run together), the word marked where it is written
-  const lineOf = h => { const vs = String(h.v).split(' / '), ts = String(h.t || '').split(' / ');
-    const nw = normD(q.trim()), has = (x, j) => latin ? foldWords(ts[j] || '').includes(fq) : wordIn(normD(x), nw);
-    let at = vs.findIndex(has); if (at < 0) at = vs.findIndex((x, j) => (latin ? fL(ts[j] || '') : fD(x)).join('').includes(fq)); if (at < 0) at = 0;
-    return snip(vs[at], q.trim(), false); };
+  // the library's search finds works and shelves only, never the verses inside them (the owner: a verse is found in its work)
   const where = r => esc(r.trail.slice(base.length ? 1 : 0).map(x => TT(x.title)).join(' › ') || (root.title ? TT(root.title) : LB.lib()));   // every row says where it is (inside Aarti: Aarti)
-  $('#sRes').innerHTML = out.length || hits.length ? out.map((r, j) => '<button class="res" data-hit="' + j + '"><div class="where">' + where(r) + '</div><div class="snip" style="font-weight:700">' + esc(TT(r.n.title)) + '</div></button>').join('') +
-      hits.map((h, j) => '<button class="res" data-line="' + j + '"><div class="where">' + esc(TT(works[h.w].n.title)) + '</div><div class="snip">' + lineOf(h) + '</div></button>').join('')
+  $('#sRes').innerHTML = out.length ? out.map((r, j) => '<button class="res" data-hit="' + j + '"><div class="where">' + where(r) + '</div><div class="snip" style="font-weight:700">' + esc(TT(r.n.title)) + '</div></button>').join('')
     : '<div class="empty">' + T('कुछ नहीं मिला', 'Nothing found') + '</div>';
   $$('#sRes [data-hit]').forEach(b => b.onclick = () => { const r = out[+b.dataset.hit]; if (r.n.work) openWork(r.n.work); else { libPath = r.trail.map(x => x.id).concat([r.n.id]); show('library'); } });
-  $$('#sRes [data-line]').forEach(b => b.onclick = async () => { const h = hits[+b.dataset.line]; await openWork(h.w); if (W && W.id === h.w && ID[h.id] != null){ show('home', false); openReader('k', ID[h.id], true); } });
 }
 // one search page for the whole app: opened from the library it finds works and shelves; from a work, its verses
 let SCOPE = 'text';
@@ -2092,7 +2057,7 @@ function openSearch(scope, stay, fromReader){   // stay: only reset the page (th
   setScope(scope); const lib = scope === 'lib';
   if (!stay){ SIN = fromReader && !lib ? readerRange() : null; SALL = false; LSIN = lib && libPath.length ? libPath.slice() : null; LALL = false; } renderSIn();
   $('#q').value = '';
-  $('#sRes').innerHTML = '<div class="empty">' + (lib ? T('ग्रन्थका नाम, रचयिता, विषय या पदकी कोई पंक्ति लिखें।', 'Type the name of a work, an author or a shelf, or a line of a verse.') : T('चौपाई, दोहे या अर्थका कोई भी शब्द लिखें।', 'Type any word from a verse, its Hindi meaning or its English meaning.')) + '</div>';
+  $('#sRes').innerHTML = '<div class="empty">' + (lib ? T('ग्रन्थका नाम, रचयिता या शेल्फ़ लिखें।', 'Type the name of a work, an author or a shelf.') : T('चौपाई, दोहे या अर्थका कोई भी शब्द लिखें।', 'Type any word from a verse, its Hindi meaning or its English meaning.')) + '</div>';
   if (!stay) show('search');
 }
 $('#libSearchBtn').onclick = () => openSearch('lib');
@@ -2583,15 +2548,20 @@ function shelvesSheet(){
 function renderSettings(){   // the "More settings" page: the rare things only — transliteration, sources, audio timing, privacy
   if (!W || FROMV === 'library') return renderLibSettings();
   const cur = S.src[W ? W.id : ''] || {};
-  const pick = (kind, label, off) => { const list = W ? srcList(kind) : []; if (!list.length) return ''; const sel = cur[kind] || (kind === 'cm' ? 'off' : list[0].id); return '<div class="field"><label>' + label + '</label><select data-src="' + kind + '">' + list.map(s => '<option value="' + s.id + '"' + (sel === s.id ? ' selected' : '') + '>' + esc(TT(s.title)) + (s.draft ? T(' (सुनना बाकी)', ' (to be heard)') : '') + '</option>').join('') + (off ? '<option value="off"' + (sel === 'off' ? ' selected' : '') + '>' + T('बंद', 'Off') + '</option>' : '') + '</select></div>'; };
-  let h = '<h2>' + T('पढ़ना', 'Reading') + '</h2>' + sw('str', LB.tr(), LB.trSub(), S.settings.tr) + (hasSvara() ? sw('ssv', LB.sv(), LB.svSub(), svOn()) : '') + (hasLines() ? sw('slines', LB.lines(), LB.linesSub(), S.settings.lines) : '') + (hasNotes() ? sw('sfn', LB.fn(), LB.fnSub(), fnOn()) : '') +
-    (W ? '<h2>' + LB.src() + '</h2><p class="srcof">' + esc(TT(W.title)) + '</p>' + MK().map(k => pick(k, LBM(k))).join('') + pairPick() + pick('cm', LB.cm(), true) + pick('au', LB.au(), true) +
-      Object.values(W.sources || {}).flat().filter(o => o.personal).map(o => '<div class="acts"><button class="btn ghost" data-prm="' + esc(o.id) + '">' + T('इस डिवाइससे हटाएँ: ', 'Remove from this device: ') + esc(TT(o.title)) + '</button></div>').join('') : '') +
+  // a source is offered only where there is a choice (the owner: a menu with one answer only clutters): two sources or
+  // more, or one with Off (a commentary, a recording)
+  const pick = (kind, label, off) => { const list = W ? srcList(kind) : []; if (list.length + (off ? 1 : 0) < 2) return ''; const sel = cur[kind] || (kind === 'cm' ? 'off' : list[0].id); return '<div class="field"><label>' + label + '</label><select data-src="' + kind + '">' + list.map(s => '<option value="' + s.id + '"' + (sel === s.id ? ' selected' : '') + '>' + esc(TT(s.title)) + (s.draft ? T(' (सुनना बाकी)', ' (to be heard)') : '') + '</option>').join('') + (off ? '<option value="off"' + (sel === 'off' ? ' selected' : '') + '>' + T('बंद', 'Off') + '</option>' : '') + '</select></div>'; };
+  // Reading: Transliteration (the owner: kept, people may find it useful) and the switches this work has
+  const rd = sw('str', LB.tr(), LB.trSub(), S.settings.tr) + (hasSvara() ? sw('ssv', LB.sv(), LB.svSub(), svOn()) : '') + (hasLines() ? sw('slines', LB.lines(), LB.linesSub(), S.settings.lines) : '') + (hasNotes() ? sw('sfn', LB.fn(), LB.fnSub(), fnOn()) : '');
+  const sr = W ? MK().map(k => pick(k, LBM(k))).join('') + pairPick() + pick('cm', LB.cm(), true) + pick('au', LB.au(), true) +
+      Object.values(W.sources || {}).flat().filter(o => o.personal).map(o => '<div class="acts"><button class="btn ghost" data-prm="' + esc(o.id) + '">' + T('इस डिवाइससे हटाएँ: ', 'Remove from this device: ') + esc(TT(o.title)) + '</button></div>').join('') : '';
+  let h = '<h2>' + T('पढ़ना', 'Reading') + '</h2>' + rd +
+    (sr ? '<h2>' + LB.src() + '</h2><p class="srcof">' + esc(TT(W.title)) + '</p>' + sr : '') +
     timingHTML() +
     '<h2>' + T('सहायता', 'Help') + '</h2><div class="acts"><a class="btn ghost" href="privacy.html" target="_blank" rel="noopener">' + T('गोपनीयता', 'Privacy') + '</a><button class="btn ghost" id="sContact">' + T('संपर्क करें', 'Contact us') + '</button></div>' +
     '<div style="height:50px"></div>';
-  $('#setBody').innerHTML = h;
-  $('#str').onchange = e => { S.settings.tr = e.target.checked; save(); };   // seen in the reader on the next open
+  $('#setBody').innerHTML = h; $('#setBody').dataset.page = 'work';
+  if ($('#str')) $('#str').onchange = e => { S.settings.tr = e.target.checked; save(); };   // seen in the reader on the next open
   if ($('#ssv')) $('#ssv').onchange = e => { S.settings.svara = e.target.checked; save(); };
   if ($('#slines')) $('#slines').onchange = e => { S.settings.lines = e.target.checked; save(); };
   if ($('#sfn')) $('#sfn').onchange = e => { S.settings.fn = e.target.checked; save(); };
@@ -2617,7 +2587,7 @@ function renderLibSettings(){
   }
   h += '<h2>' + T('सहायता', 'Help') + '</h2><div class="acts"><a class="btn ghost" href="privacy.html" target="_blank" rel="noopener">' + T('गोपनीयता', 'Privacy') + '</a><button class="btn ghost" id="sContact">' + T('संपर्क करें', 'Contact us') + '</button></div>' +
     '<div style="height:50px"></div>';
-  $('#setBody').innerHTML = h;
+  $('#setBody').innerHTML = h; $('#setBody').dataset.page = 'library';
   $$('#setBody [data-fold]').forEach(b => b.onclick = () => { SETSEC = SETSEC === b.dataset.fold ? null : b.dataset.fold; renderLibSettings(); });
   const setRem = ch => { DEVS.rem = Object.assign(rem(), ch); devSave(); remSend(); renderLibSettings(); };
   if ($('#srem')) $('#srem').onchange = e => setRem({on: e.target.checked});
@@ -2892,7 +2862,7 @@ function pruneLib(nodes, shelves){
 // The relay's address is apps/app.json → "group" (written in by build.py); without one, Group paath is not offered.
 const GP_BACK = 30 * 60 * 1000;   // a refresh or a short absence keeps the device in its sitting; after this it is the normal app again
 function gpOn(){ return !!GROUP_URL; }
-function gpSave(){ try { if (GP.role) localStorage.setItem(GPK, JSON.stringify({role: GP.role, code: GP.code, key: GP.key, m: GP.m, at: Date.now(), prev: GP.prevAu})); else localStorage.removeItem(GPK); } catch (e) {} }
+function gpSave(){ try { if (GP.role) localStorage.setItem(GPK, JSON.stringify({role: GP.role, code: GP.code, key: GP.key, m: GP.m, at: Date.now(), prev: GP.prevAu, joined: !!GP.joined})); else localStorage.removeItem(GPK); } catch (e) {} }
 function gpGet(k){ try { return JSON.parse(localStorage.getItem(k) || 'null'); } catch (e) { return null; } }
 function gpPut(k, v){ try { if (v) localStorage.setItem(k, JSON.stringify(v)); else localStorage.removeItem(k); } catch (e) {} }
 function gpMine(){ const o = gpGet(GPM); return o && /^\d{6}$/.test(o.code) && o.key ? o : null; }   // the leader's own code, kept for its next sitting
@@ -2910,7 +2880,7 @@ function gpConnect(){
     if (GP.ws !== ws) return;
     if (e.data === 'pong'){ GP.pongDue = 0; const r = (performance.now() - GP.pingAt) / 2000; if (r > 0 && r < 1){ GP.rtts = GP.rtts.concat(r).slice(-5); GP.lat = Math.min(...GP.rtts); } return; }   // how late a state arrives: half the quickest of the last 5 round trips (one slow ping never sets it)
     let d; try { d = JSON.parse(e.data); } catch (x) { return; }
-    if (d.type === 'count'){ GP.n = d.n; if (GP.role === 'lead' && d.n){ const o = gpMine(); if (o && o.code === GP.code && !o.used) gpPut(GPM, Object.assign({}, o, {used: 1})); } gpUI(); pSub(); }   // a code someone has joined is never changed again
+    if (d.type === 'count'){ GP.n = d.n; if (GP.role === 'lead' && d.n){ GP.joined = true; gpSave(); const o = gpMine(); if (o && o.code === GP.code && !o.used) gpPut(GPM, Object.assign({}, o, {used: 1})); } gpUI(); pSub(); }   // a code someone has joined is never changed again
     else if (d.type === 'mode' && GP.role === 'follow'){ GP.none = false; GP.on = true; gpPut(GPJ, {code: GP.code}); gpMode(d.m); }   // a code that answers is remembered ("Join … again")
     else if (d.type === 'state' && GP.role === 'follow') gpApply(d.s, performance.now() - Math.min(60000, Math.max(0, +d.age || 0)));   // age: a state kept by the relay for a device that joins later
     else if (d.type === 'wait' && GP.role === 'follow'){ GP.on = false; if (d.none){ if (gpLast() === GP.code) gpPut(GPJ, null); gpStop(T('इस कोडसे कोई सामूहिक पाठ नहीं। अंक जाँचें।', 'No group paath with this code. Check the number.')); return; } gpPut(GPJ, {code: GP.code}); gpBar(); gpUI(); }   // a code no leader holds: not joined (the owner: nothing stuck)
@@ -3076,9 +3046,9 @@ function gpSub(bare){   // the player's small line in a group paath (bare: witho
 }
 // start leading (m: "room" or "apart", with the leader's own code) or join (a follower; hear is asked when the mode is known)
 function gpStart(role, code, m){
-  const own = gpMine(); if (role === 'follow' && own && own.code === code){ toast(T('यह आपका अपना कोड है। इसे चलानेके लिए वापस जाकर “सामूहिक पाठ शुरू करें” चुनें।', 'This is your own code. To use it, go back and choose Start a group paath.')); return; }   // a leader never follows itself
+  const own = gpMine(); if (role === 'follow' && own && own.code === code){ toast(T('यह आपका अपना कोड है। इसे चलानेके लिए नीचे “इस डिवाइससे सामूहिक पाठ चलाएँ” चुनें।', 'This is your own code. To use it, choose Lead a group paath from this device below.')); return; }   // a leader never follows itself
   if (GP.role) gpStop();
-  GP.role = role; GP.code = code; GP.on = false; GP.n = 0; GP.sent = null; GP.s = null; GP.base = null; GP.opened = false; GP.last = null; GP.away = false; GP.none = false; GP.wait = 1000; GP.pongDue = 0; GP.asked = false;
+  GP.role = role; GP.code = code; GP.on = false; GP.n = 0; GP.sent = null; GP.s = null; GP.base = null; GP.opened = false; GP.last = null; GP.away = false; GP.none = false; GP.wait = 1000; GP.pongDue = 0; GP.asked = false; GP.joined = false;
   if (role === 'lead'){ const o = gpMine(); GP.key = o && o.code === code ? o.key : gpKey(); GP.m = m === 'apart' ? 'apart' : 'room'; gpPut(GPM, {code, key: GP.key, m: GP.m}); }   // the code keeps its answer for the next sitting
   else { GP.key = ''; GP.m = 'room'; GP.hear = null; }
   gpSave(); gpConnect();
@@ -3150,7 +3120,10 @@ function gpUI(){
   const box = $('#gpBody'); if (!box) return;
   const h = '<h2 class="gph">' + T('सामूहिक पाठ', 'Group paath') + '</h2>';
   if (GP.role === 'lead'){
-    box.innerHTML = h + '<p class="gpi">' + T('बाकी लोग नीचे दिए QR कोड या कोडसे जुड़ें।', 'Others join with the QR code or code below.') + '</p>' +
+    // ‹ Back while no one has joined this sitting (the owner: a Start tapped by mistake must undo, never trap): it ends the
+    // sitting quietly, nobody to tell, and goes back to Join; once anyone has joined, End says what it does
+    const undo = !GP.joined && !GP.n;
+    box.innerHTML = (undo ? '<div class="gptop"><button class="lnk gpback" id="gpLeadBack">‹ ' + T('वापस', 'Back') + '</button>' + h + '</div>' : h) + '<p class="gpi">' + T('बाकी लोग नीचे दिए QR कोड या कोडसे जुड़ें।', 'Others join with the QR code or code below.') + '</p>' +
       '<div class="gpqr">' + qrSVG(gpLink(), T('जुड़नेका QR कोड', 'QR code to join')) + '</div>' +
       (GP.edit && gpNew()
         ? '<div class="gpcoderow"><button class="gpshare gpl" id="gpEditNo" aria-label="' + T('रहने दें', 'Cancel') + '"><svg><use href="#i-x"/></svg></button><input class="gpcode gpcodein" id="gpOwn" inputmode="numeric" autocomplete="off" maxlength="7" value="' + gpFmt(GP.code) + '" aria-label="' + T('अपना 6 अंकोंका कोड', 'Your own 6-digit code') + '" aria-describedby="gpErr"><button class="gpshare" id="gpUse" aria-label="' + T('यह कोड लें', 'Use this code') + '"><svg><use href="#i-ok"/></svg></button></div><p class="gperr" id="gpErr" role="alert">' + esc(GP.err || '') + '</p>'
@@ -3160,6 +3133,7 @@ function gpUI(){
       '<p class="small muted gpkeep">' + T('कोड ' + gpFmt(GP.code) + ' अगले सामूहिक पाठके लिए तबतक सक्रिय रहेगा, जबतक आप इसे ', 'Code ' + gpFmt(GP.code) + ' stays active for next group paath till you ') + '<button class="lnk gpdel" id="gpEndCode">' + T('हटाएँ', 'Delete code') + '</button>' + T(' नहीं।', '') + '</p>' +
       '<div class="gpsw">' + sw('gpMode', T('साथ चलनेवाले डिवाइस भी ऑडियो चला सकें', 'Followers can also play audio'), T('दूसरी जगहसे जुड़नेवालोंके लिए', 'For those joining from another place'), GP.m === 'apart') + '</div>';
     if ($('#gpShare')) $('#gpShare').onclick = gpShare;
+    if ($('#gpLeadBack')) $('#gpLeadBack').onclick = () => { gpStop(); GP.err = ''; gpUI(); };
     if ($('#gpOwnCode')) $('#gpOwnCode').onclick = () => { GP.edit = true; gpUI(); const i = $('#gpOwn'); i.focus(); i.select(); };
     if ($('#gpEditNo')) $('#gpEditNo').onclick = () => { GP.edit = false; GP.err = ''; gpUI(); };
     if ($('#gpUse')){ const use = () => gpOwnCode(($('#gpOwn').value || '').replace(/\D/g, '')); $('#gpUse').onclick = use; $('#gpOwn').onkeydown = e => { if (e.key === 'Enter') use(); }; gpDigits($('#gpOwn'), $('#gpUse')); }
@@ -3179,25 +3153,19 @@ function gpUI(){
     $('#gpLeave').onclick = () => { closeSheet(); gpLeave(); };
     return;
   }
-  // not in one: three small steps, each with one question (the owner: minimal, nothing to read before acting): Start or
-  // Join; then, to start, "Is anyone joining from another place?" (No: a room, only this device plays; Yes: those elsewhere
-  // may play it too), either answer starting it; to join, the code (the last one joined already in its box). A group paath
-  // starts anywhere, the library too: followers wait until the leader plays.
-  const mine = gpMine(), last = gpLast(), back = '<button class="lnk gpback" id="gpBack">‹ ' + T('वापस', 'Back') + '</button>';
-  if (GP.step === 'join'){
-    box.innerHTML = '<div class="gptop">' + back + h + '</div><div class="gpstep">' +   // the title stays where it was: Back sits beside it
-      '<div class="gpjoinv"><input id="gpIn" inputmode="numeric" autocomplete="off" maxlength="7" value="' + (last ? gpFmt(last) : '') + '" placeholder="' + T('6 अंकोंका कोड डालें', 'Enter the 6-digit code') + '" aria-label="' + T('6 अंकोंका कोड', '6-digit code') + '" aria-describedby="gpErr">' +
-      '<p class="gperr" id="gpErr" role="alert">' + esc(GP.err || '') + '</p><button class="btn" id="gpJoin">' + T('जुड़ें', 'Join') + '</button></div></div>';   // the box centred, Join under it (as Start and Join on the first step)
-    $('#gpBack').onclick = () => { GP.step = ''; gpUI(); };
-    const join = () => gpTryJoin(($('#gpIn').value || '').replace(/\D/g, ''));
-    $('#gpJoin').onclick = join; $('#gpIn').onkeydown = e => { if (e.key === 'Enter') join(); };
-    gpDigits($('#gpIn'), $('#gpJoin'));
-    return;
-  }
-  box.innerHTML = '<div class="gptop">' + h + '</div><div class="gpstep"><p class="gpi">' + T('एक डिवाइस चलाता है, बाकी साथ चलते हैं।', 'One device plays; the others follow.') + '</p>' +
-    '<div class="rates gpwhere"><button class="btn" id="gpGoStart">' + T('सामूहिक पाठ शुरू करें', 'Start a group paath') + '</button><button class="btn ghost" id="gpGoJoin">' + T('सामूहिक पाठसे जुड़ें', 'Join a group paath') + '</button></div></div>';
-  $('#gpGoStart').onclick = () => { GP.chosen = false; GP.edit = false; if (mine) gpStart('lead', mine.code, mine.m || 'room'); else gpStart('lead', gpCode(), 'room'); };   // at once: a kept code with its setting, a new one in a room (the safer default; the leader's toggle opens it)
-  $('#gpGoJoin').onclick = () => { GP.step = 'join'; GP.err = ''; gpUI(); const i = $('#gpIn'); if (!i.value) i.focus(); };
+  // not in one (the owner: Join is the default, most people join and one leads): the code box (the last code joined
+  // already in it) and Join; under it, small, "Lead a group paath from this device", which starts leading at once (a kept
+  // code with its setting, a new one in a room, the safer default; the leader's toggle opens it), with ‹ Back until
+  // someone joins. A group paath starts anywhere, the library too: followers wait until the leader plays.
+  const mine = gpMine(), last = gpLast();
+  box.innerHTML = '<div class="gptop">' + h + '</div><div class="gpstep"><p class="gpi">' + T('कोई और जो सामूहिक पाठ चला रहा है, उससे जुड़ें।', 'Join the paath someone is leading.') + '</p>' +
+    '<div class="gpjoinv"><input id="gpIn" inputmode="numeric" autocomplete="off" maxlength="7" value="' + (last ? gpFmt(last) : '') + '" placeholder="' + T('6 अंकोंका कोड डालें', 'Enter the 6-digit code') + '" aria-label="' + T('लीडरका 6 अंकोंका कोड', 'The leader\'s 6-digit code') + '" aria-describedby="gpErr">' +
+    '<p class="gperr" id="gpErr" role="alert">' + esc(GP.err || '') + '</p><button class="btn" id="gpJoin">' + T('जुड़ें', 'Join') + '</button></div>' +
+    '<div class="gpor"><span></span>' + T('या', 'or') + '<span></span></div><button class="lnk gplead" id="gpGoStart">' + T('इस डिवाइससे सामूहिक पाठ चलाएँ', 'Lead a group paath from this device') + '</button></div>';
+  const join = () => gpTryJoin(($('#gpIn').value || '').replace(/\D/g, ''));
+  $('#gpJoin').onclick = join; $('#gpIn').onkeydown = e => { if (e.key === 'Enter') join(); };
+  gpDigits($('#gpIn'), $('#gpJoin'));
+  $('#gpGoStart').onclick = () => { GP.edit = false; GP.err = ''; if (mine) gpStart('lead', mine.code, mine.m || 'room'); else gpStart('lead', gpCode(), 'room'); };
 }
 // Join from the sheet: the code is checked while the sheet is open (the owner: a code that cannot be joined is said in red
 // under its box, which keeps it for correcting; the sheet closes only for a group paath that is there). again: the
@@ -3210,7 +3178,7 @@ function gpDigits(inp, btn){
 function gpJoinErr(msg){ GP.err = msg; const e = $('#gpErr'), i = $('#gpIn') || $('#gpOwn'); if (e) e.textContent = msg; if (i) i.classList.toggle('bad', !!msg); }   // kept in GP.err: a redraw (a reconnection) keeps it
 async function gpTryJoin(c){
   if (c.length !== 6){ gpJoinErr(T('6 अंकोंका कोड डालें।', 'Enter the 6-digit code.')); return; }
-  const own = gpMine(); if (own && own.code === c){ gpJoinErr(T('यह आपका अपना कोड है। इसे चलानेके लिए वापस जाकर “सामूहिक पाठ शुरू करें” चुनें।', 'This is your own code. To use it, go back and choose Start a group paath.')); return; }
+  const own = gpMine(); if (own && own.code === c){ gpJoinErr(T('यह आपका अपना कोड है। इसे चलानेके लिए नीचे “इस डिवाइससे सामूहिक पाठ चलाएँ” चुनें।', 'This is your own code. To use it, choose Lead a group paath from this device below.')); return; }
   const b = $('#gpJoin'); if (b) b.disabled = true; gpJoinErr(''); const st = $('#gpErr'); if (st) st.textContent = T('जाँच रहे हैं…', 'Checking…');
   const r = await gpProbe(c); if (b) b.disabled = false;
   if (!$('#gpBody')) return;   // the sheet was closed meanwhile
@@ -3244,8 +3212,10 @@ function gpBoot(){
   if (q.has('join')){ q.delete('join'); history.replaceState(history.state, '', location.pathname + (q.toString() ? '?' + q : '') + location.hash); }
   if (j.length === 6){ gpStart('follow', j); return GP.role === 'follow'; }
   const o = gpGet(GPK);
-  if (o && o.role && /^\d{6}$/.test(o.code) && Date.now() - o.at < GP_BACK){
-    GP.role = o.role; GP.code = o.code; GP.key = o.key || ''; GP.m = o.m === 'apart' ? 'apart' : 'room'; GP.hear = o.role === 'follow' ? null : false; GP.asked = false; GP.prevAu = o.prev || {};
+  // a sitting the leader started and no one joined is not brought back (the owner: opening the app later must not land on
+  // a QR code nobody asked for); one with followers is, a refresh must not drop them
+  if (o && o.role && /^\d{6}$/.test(o.code) && Date.now() - o.at < GP_BACK && (o.role === 'follow' || o.joined)){
+    GP.role = o.role; GP.joined = !!o.joined; GP.code = o.code; GP.key = o.key || ''; GP.m = o.m === 'apart' ? 'apart' : 'room'; GP.hear = o.role === 'follow' ? null : false; GP.asked = false; GP.prevAu = o.prev || {};
     gpConnect(); if (o.role === 'follow') gpBar(); pSub(); return o.role === 'follow';
   }
   if (o){ gpGiveBack(o.prev || {}); try { localStorage.removeItem(GPK); } catch (e) {} }   // a sitting this device was away from: its own recordings back

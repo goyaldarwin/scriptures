@@ -7,7 +7,7 @@
 <meta name="theme-color" content="#2B3A8C">
 <title>शास्त्र · Scriptures</title>
 <meta property="og:type" content="website"><meta property="og:site_name" content="शास्त्र · Scriptures"><meta property="og:title" content="शास्त्र · Scriptures"><meta property="og:description" content="श्रीरामचरितमानस, सुन्दरकाण्ड, हनुमान चालीसा, उपनिषद्, आरती — मूल पाठ, अर्थ, शब्दार्थ और ऑडियो। निःशुल्क। · Shri Ramcharitmanas, Sundarkand, Hanuman Chalisa, Upanishads, aartis: the text, Hindi and English meanings, the meaning of every word, recitation audio. Free, no ads."><meta property="og:image" content="https://scriptures.craadle.org/app/share-card.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:url" content="https://scriptures.craadle.org/"><meta name="description" content="श्रीरामचरितमानस, सुन्दरकाण्ड, हनुमान चालीसा, उपनिषद्, आरती — मूल पाठ, अर्थ, शब्दार्थ और ऑडियो। निःशुल्क। · Shri Ramcharitmanas, Sundarkand, Hanuman Chalisa, Upanishads, aartis: the text, Hindi and English meanings, the meaning of every word, recitation audio. Free, no ads.">
-<link rel="manifest" href="manifest.json"><link rel="icon" href="app/icon.svg"><link rel="apple-touch-icon" href="app/apple-touch-icon.png"><link rel="stylesheet" href="app/fonts.css?v=6ce0da9346"><link rel="stylesheet" href="app/style.css?v=1c03d24dcc">
+<link rel="manifest" href="manifest.json"><link rel="icon" href="app/icon.svg"><link rel="apple-touch-icon" href="app/apple-touch-icon.png"><link rel="stylesheet" href="app/fonts.css?v=6ce0da9346"><link rel="stylesheet" href="app/style.css?v=de33fb0a93">
 
 </head>
 <body>
@@ -101,15 +101,13 @@
 <div id="player" class="player" hidden><div id="pLine" class="pline" lang="pa" hidden></div><div class="pbar"><span id="pProg"></span></div><div class="wrap pwrap">
   <div class="ytw"><div id="ytBox"></div></div>
   <div class="pside">
-   <div class="ptop"><button class="ib" id="pClose" aria-label="stop"><svg><use href="#i-x"/></svg></button></div>
+   <div class="ptop"><span class="pchips"><button class="ploop" id="pLoop" aria-label="repeat" aria-pressed="false"><svg><use href="#i-loop"/></svg></button><button class="prate" id="pRate" aria-label="speed">1×</button></span><button class="ib" id="pClose" aria-label="stop"><svg><use href="#i-x"/></svg></button></div>
    <div class="ptime"><button class="ptohear" id="pToHear" hidden aria-label="next to hear"></button><button class="pstep" id="pStep" hidden aria-label="step">±0.5 s</button></div>
    <button class="pinfo" id="pInfo"><b id="pVerse"></b><small id="pTrack" class="lat"></small></button>
    <div class="pctl">
     <button class="ib" id="pPrev" aria-label="previous verse"><svg><use href="#i-prev"/></svg></button>
     <button class="ib pmain" id="pPlay" aria-label="play/pause"><svg><use href="#i-pause"/></svg></button>
     <button class="ib" id="pNext" aria-label="next verse"><svg><use href="#i-next"/></svg></button>
-    <button class="ib ploop" id="pLoop" aria-label="repeat" aria-pressed="false"><svg><use href="#i-loop"/></svg></button>
-    <button class="prate" id="pRate" aria-label="speed">1×</button>
    </div>
   </div>
 </div></div>
@@ -168,6 +166,6 @@
 <div class="toast" id="toast"></div>
 <input type="file" id="fileIn" accept="application/json,.json" style="display:none">
 
-<script src="app/app.js?v=ea90b130d0"></script>
+<script src="app/app.js?v=8a146abcee"></script>
 </body>
 </html>

@@ -96,13 +96,6 @@ def _walk(ns):
         if 'work' in n: _works.append(n)
         else: _walk(n.get('children', []))
 _walk(json.load(open(os.path.join(SITE, 'library', 'index.json'))))
-# the library's search finds a work by a line of a verse too (app.js libSearch): every work on the shelf of up to 1,000 verses,
-# {work id: [[verse id, verse, transliteration]]}, the lines joined with " / "; read when the library is first searched
-LINES = {}
-for _n in _works:
-    _w = json.load(open(os.path.join(SITE, 'library', _n['path'], 'work.json'), encoding='utf-8'))
-    if len(_w['items']) <= 1000: LINES[_n['work']] = [[x['id'], ' / '.join(x['v']), ' / '.join(x.get('t') or [])] for x in _w['items']]
-open(os.path.join(APPD, 'lines.json'), 'w', encoding='utf-8').write(json.dumps(LINES, ensure_ascii=False, separators=(',', ':')))
 # today's verse (the iPhone app's widget and its daily reminder, docs/APPS.md): per store app, app/verses-<app>.json, a year of
 # short verses whose Hindi and English meanings are both our own (source "scriptures", as for the store pictures, PLAYBOOK §9),
 # from the works on that app's shelves, in a fixed order (by a hash of work and verse id). Day d (local days since 2000-01-01)
@@ -193,7 +186,7 @@ json.dump([{'relation': ['delegate_permission/common.handle_all_urls'], 'target'
 # ---------- single-file bundle ---------- (every library file, the part files of a work loaded by part included: the app's getJSON reads them by path;
 # not the link numbers, links/, which only a shared link opened online reads)
 LIBD = os.path.join(SITE, 'library')
-bundle = {'files': {}, 'lines': LINES}
+bundle = {'files': {}}
 # a work exported but not on the shelf yet is left out: the app cannot open it
 _off = [os.path.dirname(os.path.relpath(f, LIBD)) + '/' for f in glob.glob(LIBD + '/**/work.json', recursive=True)
         if os.path.dirname(os.path.relpath(f, LIBD)) not in {n['path'] for n in _works}]
