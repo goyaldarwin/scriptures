@@ -1760,6 +1760,14 @@ async def main():
             window.dispatchEvent(new MessageEvent('message', {origin: 'https://www.youtube.com', source: window, data: JSON.stringify({event: 'infoDelivery', info: {currentTime: 4838, playerState: 1}})}));
             const r = [ytInfo.t, ytOK]; ytOK = was; return r; })()""")
         check('a message from a player no longer on the page moves nothing', old == [12, False], old)
+        # ⏮ ⏭ pressed quickly in a tall verse timed line by line (the owner, Gurbani): for 2 s the lines do not move the page
+        stl = await ev("""(async () => { await openWork('japji-sahib', true); show('home'); const i = IT.findIndex(x => x.v.length >= 8 && hasAu(IT.indexOf(x))); openReader('k', i); await new Promise(r => setTimeout(r, 300));
+            document.documentElement.style.fontSize = '250%'; PL.t = SRC.au.at[IT[i].id][0]; PL.line = null; let n = 0; const sc = window.scrollTo; window.scrollTo = (...a) => { n++; return sc.apply(window, a); };
+            const a = AUT[PL.t], m = a.findIndex(x => x[0] === i), s0 = a[m][1], s1 = m + 1 < a.length ? a[m + 1][1] : s0 + 60;
+            PL.stepAt = performance.now(); followLines(i, s0 + 0.8 * (s1 - s0), IT[i].v.length - 1); const during = n;
+            PL.stepAt = null; followLines(i, s0 + 0.8 * (s1 - s0), IT[i].v.length - 1); const after = n;
+            window.scrollTo = sc; document.documentElement.style.fontSize = ''; return [i, during, after]; })()""")
+        check('for 2 s after ⏮ ⏭ the lines of a tall verse do not move the page; after that they do', stl[0] >= 0 and stl[1] == 0 and stl[2] >= 1, stl)
         # a player at rest a little before the asked-for start (a frame to start from, still buffering) is held at that start,
         # so the verse before is not lit and the page does not turn to it (the owner, Next ▸ in the Vālmīki Rāmāyaṇa); far before,
         # or after 15 s, its own time is taken
