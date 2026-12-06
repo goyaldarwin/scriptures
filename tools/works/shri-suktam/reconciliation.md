@@ -52,6 +52,29 @@ Every word has an entry in the shared dictionary (`library/glossary/sa.json`), c
 - **Words the page prints apart inside a compound** (पद्म ऊरु, पुत्रपौत्र धनं, गम्भीरा वर्तनाभिः, स्तनभर नमिता, क्षीरसमुद्र राजतनयां, …): the first word's entry gives its own sense as the compound's first member; the last word's gives the whole compound's sense in brackets.
 - **पुरुषान्** / **पूरुषान्** (2, 15) and the Gāyatrī's nominatives (34, 37) are glossed as printed.
 
+## Svaras (source/settle.py → SVARA_FIX, SVARA_DIFF)
+The svaras come from sanskritdocuments.org, *shrI sUkta (Rigveda)* (`s-sukta-accent`, encoded by Avinash Sathaye and others, from the Ṛgveda khilas and *Mantrapushpam*), the owner's printout of the page; the private copy is in scriptures-data at `hinduism/veda/rigveda/samhita/shri-suktam/printouts/sanskritdocuments/s-sukta-accent.pdf`, its text in `source/svara_raw.txt` (`tools/works/svara_overlay.py extract`, pdftotext in reading order). The fifteen ṛks, the phalaśruti and the verses after them are marked, in the same style as the Rudram's.
+
+Every letter stays as settled above: `svara_overlay.py` writes each of the printout's marks after the same letter of ours wherever the two spell alike (a class nasal and ꣳ read as ं; a mark before an anusvāra written after it, as the printout writes it). Where they spell otherwise no mark is taken; these are the stretches, with the printout's letters around them (`SVARA_DIFF`: a new one, or one no longer found, stops `settle.py`):
+
+- m09: ours ईश्वरींग्; the printout श्वरी॑ꣳसर्व॑भू
+- m15: ours पूरुषानहम्; the printout ्देयं॒पुरु॑षान॒ह
+- m16: ours सूक्तं; the printout न्व॑हम्श्रियः॑प॒
+- m17: ours ऊरु; the printout प॑द्मऊ॒रू॒प॒द्माक
+- m17: ours पद्माक्षि; the printout ्माक्षी॑पद्म॒सम
+- m18: ours अश्वदायि; the printout श्व॑दा॒यीगो॑दा॒यी॒
+- m18: ours गोदायि; the printout ीगो॑दा॒यी॒ध॒नदा॑यी
+- m18: ours धनदायि; the printout ी॒ध॒नदा॑यीम॒हाध॑ने
+- m30: ours त्रिनेत्रां; the printout ांत्रि॒णे॒त्रां॒
+- m30: ours भजेऽहमाद्यां; the printout रां॒भ॒जेहमाद्य
+- m30: ours त्वाम्; the printout ्वरींताम्स॒र्
+- m31: ours नारायणि नमोऽस्तु ते ॥; the printout केदे॒वि॒ना॒राय॑ण
+- m34: ours धीमहि; the printout ीच॑धीमहीतन्नो॑ल
+
+Marks the printout gives where its spelling differs, placed by hand on our letters (`SVARA_FIX`):
+
+- m31: दे॒वि॒ नारायणि नमोऽस्तु ते ॥ / नारायणि नमोऽस्तु ते ॥ ना॒ → दे॒वि॒ ना॒राय॑णि न॒मोऽस्तु॑ ते ॥ / ना॒राय॑णि न॒मोऽस्तु॑ ते ॥ ना॒
+
 ## Meanings
 `meanings/hi/scriptures.json` and `meanings/en/scriptures.json` rest on the mantra's words, their grammar and Monier-Williams and Apte; no reading is put to any commentator. Where the words allow more than one reading:
 
