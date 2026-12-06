@@ -788,11 +788,22 @@ const IO = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) 
 const MO = new MutationObserver(() => { const t = $('#topS'), b = $('#botS'); if (t && !t.dataset.o){ t.dataset.o = 1; IO.observe(t); } if (b && !b.dataset.o){ b.dataset.o = 1; IO.observe(b); } });
 MO.observe($('#rBody'), {childList: true});
 function scrollToItem(i, smooth){
-  const t = topicAt.get(i); let el = (t && document.getElementById('t' + i)) || document.getElementById('v' + i);
+  const t = topicAt.get(i); const el = document.getElementById('v' + i) || (t && document.getElementById('t' + i));
   if (!el) return;
-  // the titles just above it (the part, the topic, ॥ चौपाई ॥) come with it, just below the top bar
-  while (el.previousElementSibling && el.previousElementSibling.matches('.part-h, .topic-h, .vtype')) el = el.previousElementSibling;
-  const y = el.getBoundingClientRect().top + scrollY - $('#reader .bar').getBoundingClientRect().bottom - 6; window.scrollTo({top: Math.max(0, y), behavior: smooth ? 'smooth' : 'auto'});
+  const y = titledTop(el) + scrollY - $('#reader .bar').getBoundingClientRect().bottom - 6; window.scrollTo({top: Math.max(0, y), behavior: smooth ? 'smooth' : 'auto'});
+}
+// Where the page should begin so a verse shows with the titles just above it (the part, the topic, ॥ चौपाई ॥): all of
+// them where they fit with the verse's words; else the verse's words whole, under as much of the titles as fits (the owner:
+// a long topic left only its title on the screen, the verse below it); a verse taller than the screen, from its start.
+// A screen position (getBoundingClientRect).
+function titledTop(v){
+  const top = $('#reader .bar').getBoundingClientRect().bottom, bot = $('#player').hidden ? innerHeight : $('#player').getBoundingClientRect().top, room = bot - top - 12;
+  let h = v; while (h.previousElementSibling && h.previousElementSibling.matches('.part-h, .topic-h, .vtype')) h = h.previousElementSibling;
+  if (!v.classList.contains('verse')) return h.getBoundingClientRect().top;
+  const words = v.querySelector('.vtext') || v, wb = words.getBoundingClientRect().bottom, vt = v.getBoundingClientRect().top, ht = h.getBoundingClientRect().top;
+  if (wb - ht <= room) return ht;
+  if (wb - vt <= room) return wb - room;
+  return vt;
 }
 function topVisibleItem(){
   for (const y of [96, 140, 200, 280]){ const el = document.elementFromPoint(innerWidth / 2, y); const v = el && el.closest && el.closest('.verse'); if (v) return +v.dataset.i; const nxt = el && el.closest && (el.closest('.topic-h, .part-h, .pause')); if (nxt){ let s = nxt.nextElementSibling; while (s && !s.classList.contains('verse')) s = s.nextElementSibling; if (s) return +s.dataset.i; } }
@@ -1560,7 +1571,11 @@ function playTime(){
   const t = ytInfo.t;
   if (PL.seekT == null) return t;
   const stale = PL.seekFrom != null && Math.abs(t - PL.seekFrom) < 0.3 && Math.abs(PL.seekFrom - PL.seekT) >= 1;   // still the time from before the seek
-  if ((!stale && t >= PL.seekT - 0.05 && t <= PL.seekT + 3) || performance.now() - PL.seekAt > 4000){ PL.seekT = null; return t; }
+  // a player that comes to rest a little before the asked-for start (the frame it can start from, or still buffering on a
+  // slow network) is not yet at the verse: the one before was lit, the page turned to it and stayed there (the owner, Next ▸
+  // in the Vālmīki Rāmāyaṇa); it is held at the asked-for start until it gets there, for up to 15 s
+  const short = !stale && t < PL.seekT - 0.05 && PL.seekT - t <= 2, waited = performance.now() - PL.seekAt;
+  if ((!stale && t >= PL.seekT - 0.05 && t <= PL.seekT + 3) || (waited > 4000 && !(short && waited < 15000))){ PL.seekT = null; return t; }
   return PL.seekT;
 }
 function onEnded(){
@@ -1656,13 +1671,8 @@ setInterval(tick, 300);
 // blue title, the part's, ॥ चौपाई ॥) stay with it while its first verse is recited, so there is time to read them — unless
 // they would push the verse's start under the player; then only the verse-type title stays.
 function keepInView(el){
-  const top = $('#reader .bar').getBoundingClientRect().bottom, bot = $('#player').hidden ? innerHeight : $('#player').getBoundingClientRect().top;
-  const prev = el.previousElementSibling;
-  let head = prev && prev.classList && prev.classList.contains('vtype') ? prev : el, h = head;
-  while (h.previousElementSibling && h.previousElementSibling.matches('.part-h, .topic-h, .vtype')) h = h.previousElementSibling;
-  const firstLine = el.querySelector('.vline, .vtext p') || el;
-  if (h !== head && firstLine.getBoundingClientRect().bottom - h.getBoundingClientRect().top <= bot - top - 12) head = h;
-  window.scrollTo({top: Math.max(0, scrollY + head.getBoundingClientRect().top - (top + 6)), behavior: stepping() ? 'instant' : 'smooth'});
+  const top = $('#reader .bar').getBoundingClientRect().bottom;
+  window.scrollTo({top: Math.max(0, scrollY + titledTop(el) - (top + 6)), behavior: stepping() ? 'instant' : 'smooth'});
 }
 // a verse taller than the space between the bar and the player: the page turns inside it while it is recited. The line being
 // recited is guessed from the time spent in the verse (its lines share the verse's time by their length); when that line —
