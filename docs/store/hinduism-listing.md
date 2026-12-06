@@ -26,14 +26,14 @@ More scriptures are added to the library over time, without updating the app.
 
 READ WITH MEANING
 • Hindi and English meaning under every verse — show either, both, or neither
-• Tap any word to see its meaning, root and grammar
+• Tap any word to see its meaning and root
 • Roman script for many texts, for those who do not read Devanagari
 • Adjustable text size, and a recitation mode that shows the verses alone
 
 LISTEN, HANDS-FREE
 • Recitation audio for most of the texts: play a whole scripture, a kanda, or a single verse
 • The verse being recited is highlighted and the page auto-scrolls to the next verse with the recitation
-• Continue from any verse with "Listen from here"
+• Continue from any verse with "Play from here"
 
 DAILY PATH
 • 30-day (Masa Parayan) and 9-day (Navahn Parayan) Ramcharitmanas path, with the parayan vidhi, aarti and katha visarjan
@@ -66,7 +66,7 @@ No account, no sign-in, no ads and no tracking. Your notes and progress stay on 
 
 अर्थके साथ पढ़ें
 • हर पदके नीचे हिंदी और अंग्रेज़ी अर्थ — जो चाहें वही दिखाएँ
-• किसी भी शब्दको छूकर उसका अर्थ, मूल शब्द और व्याकरण देखें
+• किसी भी शब्दको छूकर उसका अर्थ और मूल शब्द देखें
 • देवनागरी न पढ़नेवालोंके लिये कई ग्रन्थोंमें रोमन लिपि
 • अक्षरोंका आकार अपने अनुसार, और केवल मूल पाठ दिखानेवाला पाठ मोड
 
@@ -77,10 +77,10 @@ No account, no sign-in, no ads and no tracking. Your notes and progress stay on 
 
 नियमित पाठ
 • श्रीरामचरितमानसका ३० दिनका (मास) और ९ दिनका (नवाह्न) पारायण — पारायण-विधि, आरती और कथा-विसर्जनके साथ
-• आप कहाँ तक पढ़े, प्रगति, बुकमार्क और टिप्पणियाँ आपके फ़ोनमें ही रहती हैं
+• आप कहाँ तक पढ़े, प्रगति, बुकमार्क और टिप्पणियाँ आपके डिवाइसमें ही रहती हैं
 
 गोपनीयता
-न खाता, न साइन-इन, न विज्ञापन, न ट्रैकिंग। आपकी टिप्पणियाँ और प्रगति आपके फ़ोनमें ही रहती हैं।
+न खाता, न साइन-इन, न विज्ञापन, न ट्रैकिंग। आपकी टिप्पणियाँ और प्रगति आपके डिवाइसमें ही रहती हैं।
 
 ## Release notes (first release)
 English: First release: Sunderkand, Shri Ramcharitmanas and more, with Hindi and English meanings and recitation audio.
