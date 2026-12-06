@@ -4,7 +4,15 @@
 
 **By hand:** 1 start set by hand win over these (`repair.json`, each with the 5-s windows or words it was read from in `repair.md`): 18.iti.
 
-**How good:** not scored yet: of the owner's 1 starts confirmed here, 1 are timed by both MMS and the transcript, fewer than the 20 or so a score needs (`tools/audio/alignment_score.py`).
+**How good:** scored on the owner's 31 starts confirmed (`confirmed.json`; `tools/audio/alignment_score.py`):
 
-**To hear** (`to-hear.json`, the checks of METHOD.md step 4, verses the owner has not set): 123.
+31 owner starts scored; lean 0.6 s (median of MMS minus the owner: 0.60 s)
+| Starts | within 1 s | 1–3 s | more than 3 s | median miss | mean miss |
+|---|---|---|---|---|---|
+| Whisper transcript matched to the text (`make_timings.py` alone) | 17 (55%) | 8 | 6 | 0.80 s | 1.57 s |
+| MMS, lean 0.6 s removed | 30 (97%) | 0 | 1 | 0.02 s | 0.17 s |
+
+MMS is better on both counts.
+
+**To hear** (`to-hear.json`, the checks of METHOD.md step 4, verses the owner has not set): 1.
 The owner's starts (`confirmed.json`) and hand fixes (`repair.json`) win over these.

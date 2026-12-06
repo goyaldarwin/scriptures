@@ -136,7 +136,8 @@ def merges(only):
     return bad
 
 def listed(only):
-    """Every verse a recording's to-hear.json lists (and the owner has not confirmed) is on its to-hear list in library/."""
+    """Every verse a recording's to-hear.json lists (and the owner has not confirmed) is on its to-hear list in library/,
+    or, where the owner is asked at most 30 a work (asked.json, tools/audio/hear_list.py), every asked verse still in doubt is."""
     bad = []
     for w in sorted(only):
         for c in sorted(glob.glob(os.path.join(WORKS, w, 'audio', '*', 'to-hear.json'))):
@@ -146,7 +147,8 @@ def listed(only):
             own = {k for v in O.values() for k in v}
             A = json.load(open(os.path.join(REPO, 'library', S['work'], 'audio', S['id'] + '.json'), encoding='utf-8'))
             at = A.get('at') or {}
-            miss = [i for i in json.load(open(c, encoding='utf-8'))['ids'] if i not in own and i in at and i not in (A.get('to_hear') or [])]
+            ap = os.path.join(src, 'asked.json'); asked = set(json.load(open(ap, encoding='utf-8'))['ids']) if os.path.exists(ap) else None
+            miss = [i for i in json.load(open(c, encoding='utf-8'))['ids'] if i not in own and i in at and i not in (A.get('to_hear') or []) and (asked is None or i in asked)]
             if miss: bad.append(f'{os.path.relpath(src, WORKS)}: to-hear.json lists {miss[:5]}, which the to-hear list leaves out')
     return bad
 

@@ -1745,6 +1745,24 @@ async def main():
             stepVerse(1); one.push(PL.end === i + 2);
             playFrom(i, i + 6); PL.cur = -1; setCur(i); stepVerse(1); const range = [PL.on, PL.end === i + 6, !PL.one]; stopAudio(); return one.concat(range); })()""")
         check('after a single verse, ⏭ plays the next verse alone (and again); within a section it keeps playing to the end', all(stp), stp)
+        # a recording's last verse (the owner: the Vālmīki Rāmāyaṇa, a recording a sarga): ⏭ goes on to the next recording's first verse, ⏮ back
+        acr = await ev("""(async () => { await openWork('chandogya-upanishad', true); show('home'); await new Promise(r => setTimeout(r, 200));
+            const yf = ytFrame(); if (yf) yf.src = 'about:blank'; ytOK = false; const L = AUT[0][AUT[0].length - 1][0], F = AUT[1][0][0]; openReader('k', L);
+            playFrom(L, L); stepVerse(1); const one = [PL.cur === F, PL.one];
+            playFrom(F, null); stepVerse(-1); const back = PL.cur === L; stopAudio(); return [L, F].concat(one, [back]); })()""")
+        check('⏭ at a recording\'s last verse plays the next recording\'s first (alone after a single verse); ⏮ at a first verse goes back', acr[2] and acr[3] and acr[4], acr)
+        # a message from a player no longer on the page (the last recording's, replaced) moves nothing (the owner, Bhāgavata: the page
+        # scrolled to the end of the part, and ▶ stayed ▶ while the new recording played)
+        old = await ev("""(async () => { ytInfo.t = 12; const was = ytOK; ytOK = false;
+            window.dispatchEvent(new MessageEvent('message', {origin: 'https://www.youtube.com', source: window, data: JSON.stringify({event: 'infoDelivery', info: {currentTime: 4838, playerState: 1}})}));
+            const r = [ytInfo.t, ytOK]; ytOK = was; return r; })()""")
+        check('a message from a player no longer on the page moves nothing', old == [12, False], old)
+        # the first verse of a recording (the owner, Katha Upanishad 1.1.1 at 0:40): ▶ beside it plays it from its own start; a
+        # reading from it (a part's ▶ in the list, Play from here) begins at the recording's start, its opening music heard
+        fst = await ev("""(async () => { await openWork('katha-upanishad', true); show('home'); openReader('k', 0); await new Promise(r => setTimeout(r, 200));
+            const yf = ytFrame(); if (yf) yf.src = 'about:blank'; ytOK = false; const tr = SRC.au.tracks[SRC.au.at[IT[0].id][0]], own = SRC.au.at[IT[0].id][1];
+            playFrom(0, 0); const one = PL.seekT; playFrom(0, PARTS[0].b); const range = PL.seekT; stopAudio(); return [one, range, own, trStart(tr)]; })()""")
+        check('the first verse played alone starts at its own start; a reading from it starts at the recording\'s start', fst[0] == fst[2] and fst[1] == fst[3] and fst[2] > fst[3], fst)
         # "Back to …" never outlives its reader: leaving the reader hides it, and another work never shows the last one's place
         xw = await ev("""(async () => { AN.manual = true; await openWork('katha-upanishad', true); const ws = WS(); delete ws.anchor; openReader('k', PARTS[1].a); await new Promise(r => setTimeout(r, 200)); anchorTick(true);
             openReader('k', 0); await new Promise(r => setTimeout(r, 200)); backPill(); const up = !$('#rAnchor').hidden;
