@@ -2133,11 +2133,11 @@ async def iphone_app(b, url):
     app = url + ('&' if '?' in url else '?') + 'app=hinduism'
     await pg.goto(app); await pg.wait_for_function("typeof LIB !== 'undefined' && !!LIB && LIB.length > 0")
     r = await pg.evaluate("""(async () => { S.settings.tour = 1; save(); closeTour(); mainMenu(); const dl = document.querySelector('#sheetBody [data-m=dl]'); const menu = [...document.querySelectorAll('#sheetBody .menu > button, #sheetBody .menu > .menusw')].map(b => b.dataset.m || (b.dataset.tour != null ? 'tour' : 'sw'));
-      closeSheet(); show('settings'); const order = [...document.querySelectorAll('#setBody .foldh')].map(b => b.dataset.fold).join(',');
-      if (!document.getElementById('srem')) document.querySelector('#setBody [data-fold=dr]').click(); const sw = document.getElementById('srem'); sw.checked = true; sw.onchange({target: sw});
+      closeSheet(); show('settings'); const order = [...document.querySelectorAll('#setBody .foldh')].map(b => b.dataset.fold).join(','), openOnArrival = !!document.getElementById('srem');
+      const sw = document.getElementById('srem'); sw.checked = true; sw.onchange({target: sw});
       const sent = window.__sent.filter(m => m.type === 'reminder').pop() || {};
-      return [!!dl && /iPhone/.test(dl.textContent), menu.indexOf('dl') === menu.indexOf('share') + 1, order, sent.on === true && sent.hour === 6 && sent.days.length === 7 && /resume=1/.test(sent.path)]; })()""")
-    check('iPhone app: ☰ › Downloads after Share the app; More settings: Daily reading (open on arrival), which sends the reminder', r[0] and r[1] and r[2] == 'dr' and r[3], r)
+      return [!!dl && /iPhone/.test(dl.textContent), menu.indexOf('dl') === menu.indexOf('share') + 1, order, sent.on === true && sent.hour === 6 && sent.days.length === 7 && /resume=1/.test(sent.path), openOnArrival]; })()""")
+    check('iPhone app: ☰ › Downloads after Share the app; More settings: Daily reading (open on arrival), which sends the reminder', r[0] and r[1] and r[2] == 'dr' and r[3] and r[4], r)
     d = await pg.evaluate("""(async () => { await openWork('ramraksha'); show('downloads'); await new Promise(r => setTimeout(r, 300));
       await downloadWork('ramraksha'); const m = await dlMap(); const c = await caches.open('lib-v1');
       const kept = (await Promise.all(m.works.ramraksha[1].map(f => c.match('library/' + f + '.json')))).every(Boolean);
