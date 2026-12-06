@@ -43,7 +43,7 @@ Columns: the work and its permanent id · its shelf path (tradition first, the s
 
 | Work | Path | Languages | Levels | Verse types | Cited as | Meanings | Line by line | Word meanings | Recordings |
 |---|---|---|---|---|---|---|---|---|---|
-| Shrimad Bhagavat Mahapuran (`bhagavata-purana`) | `hinduism/purana/mahapurana/bhagavata` | Sanskrit | 13 skandh › 341 sections › 14945 verses | Shloka (`mshloka`), Closing words (iti) (`iti`), Shloka (`shloka`), Prose (`gadya`) | part.adhyay.verse; mshloka by adhyay.verse (`1.1.1`) | hi: hi-gitapress; en: en-tagare | — | partial | sanskrit-parayan (MMS, 132 confirmed) |
+| Shrimad Bhagavat Mahapuran (`bhagavata-purana`) | `hinduism/purana/mahapurana/bhagavata` | Sanskrit | 13 skandh › 341 sections › 14945 verses | Shloka (`mshloka`), Closing words (iti) (`iti`), Shloka (`shloka`), Prose (`gadya`) | part.adhyay.verse; mshloka by adhyay.verse (`1.1.1`) | hi: hi-gitapress; en: en-tagare | — | partial | sanskrit-parayan (MMS, 163 confirmed) |
 | Shri Shiv Mahapuran (`shiva-purana`) | `hinduism/purana/mahapurana/shiva` | Sanskrit | 13 samhita › 464 sections › 25140 verses | Shloka (`mshloka`), Closing words (iti) (`iti`), Shloka (`shloka`), Prose (`gadya`) | part.adhyay.verse; mshloka by adhyay.verse (`1.1.1`) | hi: hi-gitapress; en: en-scriptures | no | partial | none |
 
 ### Stotras (`hinduism/stotra`)
