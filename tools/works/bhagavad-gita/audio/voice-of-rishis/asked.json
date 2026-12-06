@@ -1,35 +1,6 @@
 {
- "why": "30 of 726 starts in doubt, for the owner to hear (at most 30 a work, 30 of them in this recording): 15 after a pause of 2 s or more (he has confirmed 1 there), 15 in a run of the voice (he has confirmed 0); each part spread over the recording. His answers prove each part on his times (tools/audio/hear_list.py)",
+ "why": "1 of its 1 starts in doubt (of 696 listed): both parts of the proof are made on the owner's times here, so only starts in doubt are asked; the rest of the 30 go to the work's other recordings (tools/audio/hear_list.py)",
  "ids": [
-  "1.4",
-  "1.22",
-  "2.10",
-  "2.42",
-  "2.53",
-  "3.25",
-  "3.32",
-  "4.20",
-  "5.7",
-  "5.8",
-  "6.24",
-  "6.31",
-  "7.16",
-  "8.3",
-  "8.17",
-  "9.6",
-  "9.20",
-  "10.20",
-  "11.15",
-  "11.28",
-  "12.2",
-  "13.8",
-  "13.25",
-  "14.17",
-  "15.12",
-  "16.23",
-  "17.1",
-  "18.18",
-  "18.31",
-  "18.59"
+  "13.1"
  ]
 }
