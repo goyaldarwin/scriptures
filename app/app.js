@@ -15,7 +15,9 @@ const DEV = n => String(n);
 const LATD = /(^|[^\u0900-\u0963\u0966-\u097F\u0A00-\u0A7F])([०-९੦-੯]+)/g;   // a run of digits after a letter stays whole (Chandogya 2.24.12: आ३३ had shown आ३3)
 const LAT = s => s.replace(LATD, (m, a, d) => a + d.replace(/[०-९੦-੯]/g, c => { const k = c.charCodeAt(0); return String(k >= 0x0A66 ? k - 0x0A66 : k - 0x0966); }));
 function latNode(root){
-  if (root.nodeType === 3){ if (!root.parentNode || root.parentNode.closest('textarea,script,style')) return; const v = LAT(root.data); if (v !== root.data) root.data = v; return; }
+  if (root.nodeType === 3){ if (!root.parentNode || root.parentNode.closest('textarea,script,style')) return;
+    // a work whose digits are marks to be sung (work.json "marks": the Chāndogya's हु ३ म्, आ ३२१११): in its verses only the verse number turns
+    const v = root.parentNode.closest('.vtext') && W && W.marks ? root.data.replace(/॥[^॥]*॥/g, LAT) : LAT(root.data); if (v !== root.data) root.data = v; return; }
   if (root.nodeType !== 1 || root.closest('textarea,script,style')) return;
   const tw = document.createTreeWalker(root, NodeFilter.SHOW_TEXT), ns = []; while (tw.nextNode()) if (/[०-९੦-੯]/.test(tw.currentNode.data)) ns.push(tw.currentNode);
   ns.forEach(latNode);

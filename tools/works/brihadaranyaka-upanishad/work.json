@@ -9,7 +9,8 @@
   "hi": "शुक्ल यजुर्वेद, काण्व पाठ",
   "en": "Shukla Yajurveda, Kanva recension"
  },
- "edition": {
+ "marks": true,
+  "edition": {
   "hi": "sanskritdocuments.org",
   "en": "sanskritdocuments.org"
  },

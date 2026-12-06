@@ -50,6 +50,13 @@
    ],
    "why": "the edition its text follows"
   },
+  "marks": {
+   "kind": "flag",
+   "layers": [
+    "work"
+   ],
+   "why": "the text's digits are marks to be sung (the pluta and sāman marks of ओ३म्, हु ३ म्, आ ३२१११), shown as printed, not as numbers in 1 2 3; only the verse number is"
+  },
   "load": {
    "kind": "list",
    "values": [
