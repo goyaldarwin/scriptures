@@ -1695,6 +1695,9 @@ function keepInView(el){
 function followLines(i, time, sung){   // sung: the line being sung, known from the line times (kirtan); else guessed by length
   // the same with Audio timing on (the owner): inside a tall verse the verse before is already off screen, so nothing to mark is lost
   if (!$('#reader').classList.contains('on')) return; const el = document.getElementById('v' + i); if (!el) return;
+  // for 2 s after ⏮ ⏭ the page stays at the verse stepped to, from its first line (the owner, Gurbani: ⏭ pressed quickly in
+  // tall shabads timed line by line, a smooth scroll to a line sung started at each press and fought the next press's jump)
+  if (stepping()) return;
   const top = $('#reader .bar').getBoundingClientRect().bottom, bot = $('#player').getBoundingClientRect().top;
   if (el.offsetHeight <= bot - top - 12) return;
   const a = AUT[PL.t], m = a.findIndex(x => x[0] === i); if (m < 0) return;
