@@ -14,6 +14,9 @@ import difflib, glob, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(HERE, '..', '..')); import textfile
 sys.path.insert(0, os.path.join(HERE, '..', '..', '..', 'text')); import standard
 ITEMS = textfile.read(os.path.join(HERE, '..', 'text.txt'))
+# the letters are compared, not the svaras (they come from the accented printout: settle.py, svara_overlay.py)
+import svara_overlay
+for x in ITEMS: x['v'] = [svara_overlay.MARK.sub('', l) for l in x['v']]
 BY = {x['id']: x for x in ITEMS}
 
 def letters(s):

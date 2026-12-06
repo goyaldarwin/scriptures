@@ -28,6 +28,30 @@ FIX = [
     ('30', 'त्रिणेत्रां', 'त्रिनेत्रां'),                     # त्रिनेत्र, as all three: no ण in it
 ]
 
+import svara_overlay
+# The svaras, from the accented printout (scriptures-data: printouts/sanskritdocuments/; source/svara_raw.txt, made by
+# tools/works/svara_overlay.py extract): ../reconciliation.md, "Svaras". SVARA_FIX: marks the printout gives that the
+# overlay cannot place; SVARA_DIFF: every stretch where our text and the printout spell otherwise (no mark taken there).
+SVARA_FIX = [
+    # the refrain the text sings three times, the printout once: its marks on all three
+    ('m31', 'दे॒वि॒ नारायणि नमोऽस्तु ते ॥\nनारायणि नमोऽस्तु ते ॥ ना॒', 'दे॒वि॒ ना॒राय॑णि न॒मोऽस्तु॑ ते ॥\nना॒राय॑णि न॒मोऽस्तु॑ ते ॥ ना॒'),
+]
+SVARA_DIFF = [
+    ('m09', 'ईश्वरींग्'),   # printout: श्वरी॑ꣳसर्व॑भू
+    ('m15', 'पूरुषानहम्'),   # printout: ्देयं॒पुरु॑षान॒ह
+    ('m16', 'सूक्तं'),   # printout: न्व॑हम्श्रियः॑प॒
+    ('m17', 'ऊरु'),   # printout: प॑द्मऊ॒रू॒प॒द्माक
+    ('m17', 'पद्माक्षि'),   # printout: ्माक्षी॑पद्म॒सम
+    ('m18', 'अश्वदायि'),   # printout: श्व॑दा॒यीगो॑दा॒यी॒
+    ('m18', 'गोदायि'),   # printout: ीगो॑दा॒यी॒ध॒नदा॑यी
+    ('m18', 'धनदायि'),   # printout: ी॒ध॒नदा॑यीम॒हाध॑ने
+    ('m30', 'त्रिनेत्रां'),   # printout: ांत्रि॒णे॒त्रां॒
+    ('m30', 'भजेऽहमाद्यां'),   # printout: रां॒भ॒जेहमाद्य
+    ('m30', 'त्वाम्'),   # printout: ्वरींताम्स॒र्
+    ('m31', 'नारायणि नमोऽस्तु ते ॥'),   # printout: केदे॒वि॒ना॒राय॑ण
+    ('m34', 'धीमहि'),   # printout: ीच॑धीमहीतन्नो॑ल
+]
+
 def item(id_, s, y, n, v):
     return {'id': id_, 'p': 0, 's': s, 'y': y, 'n': n, 'v': v}
 
@@ -44,6 +68,7 @@ if __name__ == '__main__':
               {'id': 'm16', 'hi': 'फलश्रुति', 'en': 'Phalashruti'},
               {'id': 'm17', 'hi': 'लक्ष्मीकी स्तुति', 'en': 'Verses in praise of Lakshmi'},
               {'id': 'm37', 'hi': 'समापन', 'en': 'Closing'}]
+    I = svara_overlay.settle(I, os.path.join(HERE, 'svara_raw.txt'), SVARA_FIX, SVARA_DIFF)
     textfile.write(os.path.join(HERE, '..', 'text.txt'), I, topics, ['sukta'], 'sa', [
         'Śrī Sūkta (Ṛgveda khila 2.6) with its phalaśruti and the verses the page adds, shlokam.org. Made by',
         'source/settle.py from the page (scriptures-data); do not edit here. Every correction and choice: reconciliation.md.'])

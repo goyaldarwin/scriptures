@@ -60,6 +60,71 @@ Each is a slip in the book's IAST (a non-word, a broken form, or a form its own 
 - **ॐ** is written with the sign ॐ, the book's *om̐* (1.1.1, 2.1.1, 3.1.1 and the śānti, as sanskritdocuments.org).
 - **The library's writing standard** (docs/PLAYBOOK.md §3) is applied by the exporter: a nasal before a stop as its class letter (किञ्चन, सन्तमिन्द्र, गन्धान्), ॐ, and the ISO 15919 transliteration `t` made from the verse. A Ṛgveda text: the anusvāra stays ं (no ꣳ).
 
+## Svaras (source/settle.py → SVARA_FIX, SVARA_DIFF)
+The svaras come from sanskritdocuments.org, *Aitareyopanishad Sasvara* (`aitareyopaniShatsasvarA`, encoded by Premraj Ware); the private copy is in scriptures-data at `hinduism/veda/rigveda/upanishad/aitareya-upanishad/printouts/sanskritdocuments/aitareyopaniShatsasvarA.pdf`, its text in `source/svara_raw.txt` (`tools/works/svara_overlay.py extract`, pdftotext in reading order). Its marking is sparse: the śānti mantra is fully marked, the prose only here and there (a mark every twelfth letter or so, against one in seven in the Taittirīya), and the printout says it is not independently proofread. The marks are given as it has them; where it has none, the text has none.
+
+Every letter stays as settled above: `svara_overlay.py` writes each of the printout's marks after the same letter of ours wherever the two spell alike (a class nasal and ꣳ read as ं; a mark before an anusvāra written after it, as the printout writes it). Where they spell otherwise no mark is taken; these are the stretches, with the printout's letters around them (`SVARA_DIFF`: a new one, or one no longer found, stops `settle.py`):
+
+- shanti.1: ours प्रतिष्ठितं; the printout ि॑ष्ठितमा॒विरा॒वी
+- shanti.1: ours प्रहासीः ।; the printout ्रहा॑सीर॒नेना॒धी
+- shanti.1: ours संदधामि ।; the printout सन्द॑धाम्यृ॒तंव॑दिष
+- shanti.1: ours तद्वक्तारमवतु; the printout तार॑मव॒त्वव॑तु॒माम
+- shanti.1: ours माम् अवतु; the printout व॑तु॒मामव॑तुव॒क्
+- shanti.1: ours वक्तारम्; the printout क्तार॒मव॑तुव॒क्
+- 1.1.1: ours ॐ; the printout ान्तिः॑अथऋग्वेदीयैतरेयोपनिषत
+- 1.1.2: ours इमाँल्लोकानसृजत; the printout तिसइ॒मांल्लोका
+- 1.1.4: ours मुखाद्वाग्वाचोऽग्निः; the printout ो᳚ऽग्निर्नासिके
+- 1.1.4: ours प्राणाद्वायुः ।; the printout द्वा॒युरक्षिणी
+- 1.1.4: ours श्रोत्राद्दिशः; the printout ्रोत्रद्दिश॒स
+- 1.2.1: ours एनमब्रुवन् । आयतनं; the printout रुवन्नायतनंनः
+- 1.2.4: ours प्राविशद्; the printout राविशदादित्यश
+- 1.2.4: ours प्राविशन्; the printout विशन्नोषधिवनस
+- 1.3.2: ours सोऽपोऽभ्यतपत्ताभ्योऽभितप्ताभ्यो; the printout िसोऽपोभ्य॑तपत
+- 1.3.2: ours या; the printout र॑जाय॒तयोवैसामू
+- 1.3.3: ours तदेनत्सृष्टं; the printout तत्तदेतदभिसृ
+- 1.3.3: ours पराङ्त्यजिघांसत्; the printout ्टंपराङत्यजिघ
+- 1.3.3: ours तद्वाचाऽजिघृक्षत्; the printout द्वा॒चाजिघृक्
+- 1.3.7: ours यद्धैनत्त्वचाऽग्रहैष्यत्; the printout ्धैनत्व॒चाऽग्
+- 1.3.8: ours यद्धैनन्मनसाऽग्रहैष्यद्ध्यात्वा; the printout ष्यद्धया॒त्वा
+- 1.3.10: ours सैषोऽन्नस्य; the printout ावयत्सएषोऽन्न
+- 1.3.11: ours विसृष्टम्; the printout सृष्टमथको᳚ऽहम
+- 1.3.12: ours विदार्यै-; the printout ानंविदर्यैतय
+- 1.3.12: ours द्वास्तद्; the printout वास्तदेतन्नान
+- 1.3.12: ours आवसथाः; the printout यआवसथास्त्रयः॑स
+- 1.3.12: ours अयमावसथः; the printout यमावसथोऽयमावसथ
+- 1.3.13: ours ततममपश्यत् ।; the printout ममपश्यदिदमद॑र्श
+- 1.3.13: ours इदमदर्शमिती३; the printout मद॑र्शमहोतस्माद
+- 1.3.14: ours इत्याचक्षते; the printout िन्द्रमि॑त्याच॒क
+- 2.1.1: ours ॐ; the printout िदेवाःइतितृतीयःखण्डःइत्यैतरे
+- 2.1.1: ours यदेतद्रेतः; the printout तद्रेतस्तदेतत्
+- 2.1.1: ours तदेतत्सर्वेभ्योऽङ्गेभ्यः; the printout ्गेभ्यस्तेजःसम
+- 2.1.1: ours संभूतम् ।; the printout म्भूतमात्मन्य
+- 2.1.1: ours आत्मन्येवाऽऽत्मानं; the printout न्येवात्मानं
+- 2.1.1: ours तद्यदा; the printout तितद्य॒यास्त्र
+- 2.1.2: ours साऽस्यैतमात्मानमत्र; the printout स्तिसास्यैतम
+- 2.1.3: ours गर्भं; the printout रीगर्भ᳚बिभ॒र्त
+- 2.1.3: ours जन्मनोऽग्रेऽधिभावयति; the printout िभावयत्यात्मानम
+- 2.1.5: ours आयसीररक्षन्नधः; the printout ्ष॒न्नध॑श्ये॒नो
+- 2.1.6: ours उत्क्रम्य; the printout ूर्ध्वसूत्क्रम
+- 2.1.6: ours अमुष्मिन्; the printout क्रम्यामुष्मि
+- 3.1.1: ours ॐ; the printout सम॒भवत्इतिचतुर्थःखण्डःइत्यैत
+- 3.1.1: ours शृणोति; the printout येनवा॑शब्दंशऋणोतिये
+- 3.1.2: ours यदेतद्धृदयं; the printout यदेतद्हृदयंमन
+- 3.1.3: ours ज्योतींषीति ।; the printout तींषीत्येतानीमा
+- 3.1.3: ours अण्डजानि; the printout तराणिचाण्डजान
+- 3.1.3: ours जारुजानि; the printout निचजरायुजानिच
+- 3.1.3: ours अश्वा; the printout ्जानिचाश्वागा
+- 3.1.4: ours प्राज्ञेनाऽऽत्मनाऽस्माल्लोकादुत्क्रम्य; the printout ज्ञेनात्मनाऽ
+- 3.1.4: ours अमुष्मिन्स्वर्गे; the printout क्रम्यामुष्मि
+- 3.1.4: ours कामानाप्त्वा; the printout ानाप्तवाऽमृत
+- 3.1.4: ours अमृतः; the printout ाप्तवाऽमृतःसम
+
+Marks the printout gives where its spelling differs, placed by hand on our letters (`SVARA_FIX`):
+
+- shanti.1: आविरा॒वीर्म॑ → आ॒विरा॒वीर्म॑
+- shanti.1: अनेना॒धीते॑ → अ॒नेना॒धीते॑
+- shanti.1: ऋतं व॑दिष्यामि → ऋ॒तं व॑दिष्यामि
+
 ## Meanings
 Our own Hindi and English, written from the Sanskrit, its word meanings, Monier-Williams and Apte and Śaṅkara's reading, through the four steps of `docs/HOW-TO.md` ("Write our own meanings for a Sanskrit work"). The book's English is read only by the copy audit, and our meanings share no run of ten words with it (`tools/meanings/overlap.py`). The readings settled:
 - **1.3.13 किमिहान्यं वावदिषदिति**: the Self, looking over the beings, asks what else is here, other than itself, to speak of; the verse's own next words, that it saw this very Puruṣa as Brahman, answer it.
