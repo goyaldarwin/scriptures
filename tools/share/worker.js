@@ -1,5 +1,5 @@
 // The shared links' preview service (tools/share/README.md): https://<this Worker>/<number> or /p<number> (the library-wide
-// numbers, library/links.json), or /<work>/<v|s|p><number> (a work's own).
+// numbers, library/links.json), /w<number> (a work, its place in links.json "w"), or /<work>/<v|s|p><number> (a work's own).
 // A chat app that fetches the link for its preview gets a small page whose card shows the verse itself (or the section,
 // or the part); a person who taps it is sent on to the library, ?w=<work>&l=<v|s|p><number>, where the app opens it.
 // It reads only the library's public files (SITE/library/…), and keeps them in Cloudflare's cache for an hour.
@@ -44,19 +44,23 @@ export default {
     const u = new URL(req.url);
     let m = /^\/([a-z0-9-]+)\/([vsp])([0-9]{1,7})\/?$/.exec(u.pathname), wid, kind, n;
     if (m){ wid = m[1]; kind = m[2]; n = +m[3]; }
+    else if ((m = /^\/w([0-9]{1,5})\/?$/.exec(u.pathname))){   // a work (Share <work> in About this work): its place in links.json "w"
+      try { wid = (await lib(env, ctx, 'links')).w[+m[1] - 1]; kind = 'w'; } catch (e) {}
+    }
     else if ((m = /^\/(p?)([0-9]{1,7})\/?$/.exec(u.pathname))){   // a library-wide number: its place across the works' runs
       kind = m[1] ? 'p' : 'v'; let g = +m[2];
       try { for (const [w, lo, hi] of (await lib(env, ctx, 'links'))[kind]){ if (g <= hi - lo + 1){ wid = w; n = lo + g - 1; break; } g -= hi - lo + 1; } } catch (e) {}
     }
     if (!wid) return Response.redirect(env.SITE + '/', 302);
-    const to = env.SITE + '/?w=' + encodeURIComponent(wid) + '&l=' + kind + n + '&utm_source=share';
+    const to = env.SITE + '/?w=' + encodeURIComponent(wid) + (kind === 'w' ? '' : '&l=' + kind + n) + '&utm_source=share';
     let title = 'Scriptures', desc = '';
     try {
       const idx = await lib(env, ctx, 'index'), w = findWork(idx, wid);
       if (!w) return Response.redirect(env.SITE + '/', 302);
       const name = (w.title && (w.title.en || w.title.hi)) || wid; title = name;
       const L = await lib(env, ctx, w.path + '/links/index');
-      if (L && kind === 'v'){
+      if (kind === 'w'){ const it = w.intro && (w.intro.en || w.intro.hi); desc = (Array.isArray(it) ? it[0] : it) || ''; }   // the work: its introduction's first lines
+      else if (L && kind === 'v'){
         const C = await lib(env, ctx, w.path + '/links/' + Math.floor((n - 1) / L.chunk)), e = C && C[n];
         if (e){ title = name + ' · ' + e[1]; desc = e[3] || e[2]; }   // the meaning: the message itself carries the verse
       }

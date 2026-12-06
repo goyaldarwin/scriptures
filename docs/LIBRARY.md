@@ -206,8 +206,9 @@ a number that has gone or names another verse); a renamed verse's entry follows 
 - `links/<k>.json`: verse numbers `k·1000+1` to `(k+1)·1000`, `{n: [verse id, "Part · Label", first line, English meaning]}` (a removed verse's number is left out: its link opens the work).
 
 A shared link uses the **library-wide number** (`<share>/5170`, `<share>/p49`): `tools/works/links-global.json` keeps runs of
-each work's numbers in the order first registered, `{"v": [[work, first, last], …], "p": [[work, first, last], …]}`, and
-a library-wide number is a place across those runs. Runs are only added, and only the last grows (`history_check.py`).
+each work's numbers in the order first registered, `{"v": [[work, first, last], …], "p": [[work, first, last], …], "w":
+[work, …]}`, and a library-wide number is a place across those runs; a work's own link (`<share>/w12`, Share <work>) is its
+place in "w". Runs and works are only added, and only the last run grows (`history_check.py`).
 `build.py` copies it to `library/links.json`, which the app and the preview service read.
 
 ## Rules that keep it consistent
