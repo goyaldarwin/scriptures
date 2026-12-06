@@ -9,7 +9,8 @@
   "hi": "सामवेद, कौथुम शाखा",
   "en": "Samaveda, Kauthuma shakha"
  },
- "edition": {
+ "marks": true,
+  "edition": {
   "hi": "shlokam.org",
   "en": "shlokam.org"
  },

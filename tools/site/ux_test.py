@@ -1518,6 +1518,10 @@ async def main():
             await new Promise(r => setTimeout(r, 50)); const r = [!/[०-९]/.test(home), !/[०-९]/.test(rd), rd.includes('॥1॥'), ta.value === 'ओ३म् ॥१॥', d.textContent === 'ओ३म् ॥1॥ 108 12 आ३३'];
             ta.remove(); d.remove(); S.settings.ui = ui; S.settings.layers = JSON.parse(ly); syncLayers(); applyLang(); return r; })()""")
         check('numbers are shown as 1 2 3 in Hindi too; ओ३म् and आ३३ (a run after a letter, whole) and a textarea keep their digits', all(nm), nm)
+        # a work whose digits are marks to be sung (work.json "marks"): in its verses only the verse number turns (Chāndogya 2.24.4: हु ३ म्)
+        mk = await ev("""(async () => { await openWork('chandogya-upanishad', true); show('home'); const i = IT.findIndex(x => x.id === '2.24.4'); openReader('k', i); await new Promise(r => setTimeout(r, 400));
+            const t = document.querySelector('#v' + i + ' .vtext').textContent; return [W.marks === true, t.includes('हु ३ म्'), t.includes('३२१११'), /॥\\s*4\\s*॥/.test(t)]; })()""")
+        check('Chāndogya: the sāman marks stay as printed (हु ३ म्), the verse number shows as 4', mk == [True, True, True, True], mk)
         # each plan day's ▶ says how long it plays; the days add up to the recordings; the speed shortens it; the next-day button says it too
         du = await ev("""(async () => { await openWork('manas', true); await loadSources(); const o = PLANS[0].id; WS().org = o; show('home'); renderHome(); await new Promise(r => setTimeout(r, 300));
             const rows = document.querySelectorAll('#orgList .lplay.timed[data-pa] + .ldur').length;   /* the days (a page's ▶, the āratī's, is not a day) */ let sum = 0; for (let n = 1; n <= PLAN[o].n; n++){ const [a, b] = dayRange(o, n); sum += spanSecs(a, b); }
