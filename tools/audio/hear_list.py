@@ -15,12 +15,13 @@ publishes only the ones asked here (still in doubt, not yet confirmed); the rest
   part after a pause can be proved on his times (where he puts a start after music is the recording's own habit);
 - in a run of the voice: up to 15 less his confirmed starts there, so that part is proved on his times, not the self-proof;
 - then, to 30, the rest: after a pause first (the riskier), spread over the recording.
-Each part is spread evenly over the work. The list is chosen once and shrinks as he confirms; a session chooses the next
+Each part is spread evenly over the work. Where both parts already hold 15 of his starts, only the starts still in doubt
+are asked (a recording "review" lists every start he has not confirmed; those need no ear once both parts are proved). The list is chosen once and shrinks as he confirms; a session chooses the next
 when it is done (a list made again after every send would grow back: the owner, "suddenly the number I have to look at
 increases"). A recording with 30 or fewer in doubt gets no asked.json: all of them are listed.
 """
 import glob, json, os, sys
-HERE = os.path.dirname(os.path.abspath(__file__)); REPO = os.path.dirname(os.path.dirname(HERE))
+HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE); REPO = os.path.dirname(os.path.dirname(HERE))
 sys.path.insert(0, os.path.join(REPO, 'tools', 'settings')); import settings
 A = settings.AUDIO
 CAP, PART = 30, 15
@@ -80,6 +81,31 @@ def listed_count(src):
     p = os.path.join(REPO, 'library', meta.get('work', ''), 'audio', meta.get('id', '') + '.json')
     return len(json.load(open(p, encoding='utf-8')).get('to_hear') or []) if not meta.get('take') and os.path.exists(p) else 0
 
+def proved(src):
+    """Where at least PART of his confirmed starts are in each part (after a pause, in a run of the voice), so both parts
+    are proved on his times: the starts still in doubt (to-hear.json, less his), in the work's order; else None. There only
+    the starts in doubt are asked, not the rest of what a recording "review" lists."""
+    th = os.path.join(src, 'to-hear.json'); cp = os.path.join(src, 'confirmed.json')
+    own = {}
+    if os.path.exists(cp):
+        for v in json.load(open(cp, encoding='utf-8')).values():
+            if isinstance(v, dict): own.update(v)
+    doubt = [i for i in (json.load(open(th, encoding='utf-8'))['ids'] if os.path.exists(th) else []) if i not in own]
+    if len(own) < 2 * PART: return None
+    import repair_rhythm as R
+    IT, order, AL, OWN, FIX, TH, AA = R.load(src)
+    gaps = {}
+    def pause(vid, t):
+        if vid not in gaps:
+            p = os.path.join(src, 'voice', vid + '.json')
+            gaps[vid] = [g for g in json.load(open(p))['gaps'] if g[1] - g[0] >= A['repair_voice_gap_s']] if os.path.exists(p) else []
+        return any(t - BEFORE <= g[1] <= t + AFTER for g in gaps[vid])
+    import re
+    m = re.search(r'lean ([\d.]+) s', json.load(open(th))['why']) if os.path.exists(th) else None
+    lean = float(m.group(1)) if m else A['lean_s']
+    kinds = [pause(vid, (t[0] if isinstance(t, list) else t) + lean) for vid, per in OWN.items() if isinstance(per, dict) for t in per.values()]
+    return sorted(doubt, key=order.get) if sum(kinds) >= PART and len(kinds) - sum(kinds) >= PART else None
+
 def work(path):
     """Every recording of a work, the 30 shared in their order."""
     srcs = []
@@ -93,6 +119,12 @@ def work(path):
         if os.path.exists(ap): os.remove(ap)
         n = listed_count(src)
         if n == 0: continue
+        doubt = proved(src)
+        if doubt is not None:   # both parts proved on his times: only the starts in doubt are asked
+            ids = doubt[:left]
+            json.dump({'why': f'{len(ids)} of its {len(doubt)} starts in doubt (of {n} listed): both parts of the proof are made on the owner\'s times here, so only starts in doubt are asked; the rest of the {CAP} go to the work\'s other recordings (tools/audio/hear_list.py)', 'ids': ids},
+                      open(ap, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+            out.append((src, f'{len(ids)} in doubt (proved)')); left -= len(ids); continue
         if left <= 0:
             json.dump({'why': f'none of its {n} starts in doubt: the {CAP} the owner hears in this work are asked in its recordings before it (tools/audio/hear_list.py)', 'ids': []},
                       open(ap, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
