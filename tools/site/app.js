@@ -1209,7 +1209,7 @@ async function appBar(){
 
 /* ---------------- audio from YouTube: hands-free recitation ---------------- */
 let AUT = [], ytVid = '', ytOK = false, ytInfo = {t: 0, st: -1, d: 0}, ytWait = null;
-let PL = {on: false, t: -1, end: null, cur: -1};
+let PL = {on: false, t: -1, end: null, cur: -1, loop: false, from: null};   // loop: Repeat (🔁 in the player); from: the first verse of what was asked
 // group paath (its section is before boot): the relay's address (apps/app.json → "group", written in by build.py) and this device's part in one
 const GROUP_URL = window.__GROUP_URL || '%GROUP_URL%'.replace(/^%.*%$/, '');
 const GPK = 'scriptures.group.v1';        // this device's sitting (role, code, key, mode, sound), so a refresh stays in it
@@ -1484,6 +1484,8 @@ function openRate(){
   $$('#sheetBody [data-rate]').forEach(x => x.onclick = () => { setRate(+x.dataset.rate); closeSheet(); });
 }
 $('#pRate').onclick = openRate;
+// 🔁 Repeat: a tap turns it on (filled saffron, "Repeat" under the verse) or off; the stretch playing starts again at its end
+$('#pLoop').onclick = () => { PL.loop = !PL.loop; syncLoop(); pSub(); toastLight(PL.loop ? (PL.one ? T('यह पद दोहराया जाएगा', 'This verse will repeat') : T('यह अंश दोहराया जाएगा', 'This part will repeat')) : T('दोहराव बंद', 'Repeat off')); };
 /* outside the website (e.g. a claude.ai artifact) YouTube cannot be embedded: open YouTube's own player page, which can stop at the end of what was asked */
 function ytWatchURL(){
   const A = SRC.au, st = Math.floor(ytInfo.t || 0); let end = '';
@@ -1529,8 +1531,8 @@ function playLabel(i){ const it = IT[i], c = CIT(it), wd = W.cite && W.cite.word
 // where a verse is, around its label: the part (in a work of several) and a named section ("Uttar Kand · Closing", "Namaskarashtak")
 function placeOf(i){ const p = PAGES[itemPage[i]]; return joinPlace([PARTS.length > 1 ? KNAME(IT[i].p) : '', SECN(p.s)]); }
 // the player's small line: outside the reader it says the label can be tapped (“Go to verse ›”); in the reader, nothing
-function pSub(){ const out = CURVIEW !== 'reader', g = GP.role ? gpSub() : '', sp = RATE() !== 1 && GP.role !== 'follow' ? T('गति ', 'Speed ') + RATE() + '×' : '';   // a speed other than 1× is named (the owner: seen, so never a mystery)
-  $('#pTrack').textContent = g || [sp, out ? T('पदपर जाएँ ›', 'Go to verse ›') : ''].filter(Boolean).join(' · '); $('#pInfo').classList.toggle('go', out);
+function pSub(){ const out = CURVIEW !== 'reader', g = GP.role ? gpSub() : '', sp = RATE() !== 1 && GP.role !== 'follow' ? T('गति ', 'Speed ') + RATE() + '×' : '', lp = PL.loop && GP.role !== 'follow' ? T('दोहराव', 'Repeat') : '';   // a speed other than 1× is named (the owner: seen, so never a mystery)
+  $('#pTrack').textContent = g || [lp, sp, out ? T('पदपर जाएँ ›', 'Go to verse ›') : ''].filter(Boolean).join(' · '); $('#pInfo').classList.toggle('go', out);
   $('#pInfo').setAttribute('aria-label', T('चल रहे पदपर जाएँ', 'Go to the verse playing')); }
 function playingName(){ return (R.org === 'k' ? KNAME(R.n) : GROUP[R.org] ? GNAME(R.org) : TT(PLAN[R.org].name) + ' · ' + VN(R.n)) + ' · ' + TT(SRC.au.meta.title); }   // the speed has its own button in the bar
 // Fine-tuning preview: after − / + on a start, the first 2 s of the verse play from the new start; on an
@@ -1561,6 +1563,9 @@ function playFrom(i, end, tk){
   if (!hasAu(i)){ const j = GROUP[R.org] ? nextAu(i, IT.length - 1, R.org) : firstAu(i, Math.min(IT.length - 1, i + 80)); if (j == null) return; i = j; }
   const t = tk != null ? tk : SRC.au.at[IT[i].id][0], st0 = SRC.au.at[IT[i].id][1], tr = SRC.au.tracks[t];
   const st = tk != null ? trStart(tr) : (end != null && end !== i && i === tr.fi) ? trStart(tr) : st0;   // tk: a further track of the same verse, from its start; a reading from a track's first verse, from the track's start (its opening music); a verse played alone (▶ beside it), from its own start
+  // what Repeat starts again from: the verse asked for, kept while the same stretch plays on (its next verse or recording,
+  // a step forward within it), set anew by a new start or a step back before it
+  if (!(PL.on && end === PL.end && PL.from != null && i >= PL.from)) PL.from = i;
   PL.on = true; PL.t = t; PL.org = R.org; PL.end = end; PL.one = end === i; PL.cur = -1; PL.whole = false; PL.endMsg = ''; AN.playT0 = Date.now();   // PL.one: a single verse
   $('#player').hidden = false; document.body.classList.add('playing'); wake(true);
   seekGuard(st);
@@ -1590,9 +1595,14 @@ function onEnded(){
   // a verse sung on several tracks (a chhant's stanzas, one video each): its next track first
   const LN = PL.cur >= 0 && SRC.au.lines && SRC.au.lines[IT[PL.cur].id], more = LN && LN.map(o => o[0]).filter(t => t > PL.t).sort((a, b) => a - b)[0];
   if (more != null && !PL.one){ const whole = PL.whole, msg = PL.endMsg, cur = PL.cur; playFrom(cur, PL.end, more); PL.whole = whole; PL.endMsg = msg; return; }
+  if (nx == null && PL.loop){ loopAgain(); return; }
   if (nx != null){ if (!g && nx > tr.li + 1) toastLight(T('आगेके अंशकी रिकॉर्डिंग नहीं है — अगली रिकॉर्डिंगसे जारी', 'No recording for the next part — continuing with the next one')); const whole = PL.whole, msg = PL.endMsg; playFrom(nx, PL.end); PL.whole = whole; PL.endMsg = msg; return; }   // the reading goes on in the next recording: what was asked for (the whole work, a part, a day) is kept
   stopAudio();
 }
+// Repeat (the owner): what was asked plays again from its start — the verse played alone, the part played from its row or
+// its page, or from a verse to the end of what is open; the speed and the recording stay as they are
+function loopAgain(){ const whole = PL.whole, msg = PL.endMsg; PL.stepAt = performance.now(); playFrom(PL.from, PL.end); PL.whole = whole; PL.endMsg = msg; }
+function syncLoop(){ const b = $('#pLoop'); b.classList.toggle('on', PL.loop); b.setAttribute('aria-pressed', PL.loop ? 'true' : 'false'); }
 function endOf(i){ const x = SRC.au && SRC.au.at[IT[i].id]; return x && x[2] != null ? x[2] : null; }   // a verse's end, when one is set (otherwise it runs until the next verse starts)
 function curAt(time){ const a = AUT[PL.t]; let lo = 0, hi = a.length - 1, r = a[0][0]; while (lo <= hi){ const m = (lo + hi) >> 1; if (a[m][1] <= time){ r = a[m][0]; lo = m + 1; } else hi = m - 1; } return r; }
 // every 300 ms while playing: light the verse being recited, stop at the end of what was asked, move the progress bar
@@ -1605,7 +1615,8 @@ function tick(anchor){
   const trOver = tr0.end != null && time >= tr0.end && PL.snip == null;
   if (trOver && nextAu(tr0.li + 1, PL.end == null ? IT.length - 1 : PL.end, PL.org) != null){ onEnded(); return; }
   if (trOver || (PL.end != null && (i > PL.end || (i === PL.end && e != null && time >= e)))){
-    // the verse or stretch asked for has ended: stop, and offer to go on from the next verse
+    // the verse or stretch asked for has ended: with Repeat on, it starts again; otherwise stop, and offer to go on from the next verse
+    if (PL.loop){ loopAgain(); return; }
     const last = PL.end != null ? PL.end : tr0.li, whole = PL.whole, msg = whole ? T('पाठ पूर्ण', 'Recitation complete') : PL.endMsg || T('पूर्ण', 'Finished');
     stopAudio(); const nx = whole ? null : GROUP[PL.org] ? nextAu(last + 1, IT.length - 1, PL.org) : firstAu(last + 1, Math.min(IT.length - 1, last + 80));
     if (TOUR && TOUR.waiting) return;   // the tour's verse has been heard: the tour finishes (no "Play on")
@@ -1755,7 +1766,7 @@ function stopAudio(){ ytPost('pauseVideo'); PL.on = false; PL.snip = null; $('#p
 function playing(){ return ytInfo.st === 1 || ytInfo.st === 3; }
 function syncPlayer(){ $('#pPlay').innerHTML = '<svg><use href="#i-' + (playing() ? 'pause' : 'play') + '"/></svg>'; syncRate(); syncStep(); }
 $('#pPlay').onclick = () => { if (playing()) ytPost('pauseVideo'); else ytPost('playVideo'); setTimeout(syncPlayer, 400); };
-$('#pClose').onclick = () => { if (GP.role === 'follow') gpLeave(); else stopAudio(); };
+$('#pClose').onclick = () => { if (GP.role === 'follow') gpLeave(); else { stopAudio(); PL.loop = false; syncLoop(); } };   // ✕ ends Repeat too: the next ▶ plays once
 // ⏮ ⏭: one verse back or on. After a single verse was played (▶ beside it), that verse alone is played and stops, as each
 // further press plays one more; past the end of a section being played, the same. Within it, playing goes on.
 function stepVerse(d){ PL.snip = null;
@@ -2561,7 +2572,7 @@ function setShelf(id, show){
 function shelvesSheet(){
   const off = LIB.some(c => shelfHidden(c.id));
   openSheet('<h2>' + T('शेल्फ़', 'Shelves') + '</h2><p class="small muted">' + T('लाइब्रेरीमें कौन-से शेल्फ़ दिखें, चुनें।', 'Choose the shelves the library shows.') + '</p>' +
-    LIB.map(c => sw('ssh-' + c.id, '<span class="shi">' + esc(c.title.hi) + '</span>' + (S.settings.ui === 'hi' ? '' : ' <span class="sen">' + esc(c.title.en) + '</span>'), '', !shelfHidden(c.id))).join('') +
+    LIB.map(c => sw('ssh-' + c.id, '<span class="shn' + (S.settings.ui === 'hi' ? ' dev' : '') + '">' + esc(S.settings.ui === 'hi' ? c.title.hi : c.title.en) + '</span>', '', !shelfHidden(c.id))).join('') +   // the name in the language chosen, as large and as blue as on the library page (the owner)
     (off ? '<div class="acts"><button class="btn ghost" id="shAll">' + T('सभी दिखाएँ', 'Show all') + '</button></div>' : ''));
   LIB.forEach(c => { const el = document.getElementById('ssh-' + c.id); if (el) el.onchange = () => { if (!setShelf(c.id, el.checked)) el.checked = true; shelvesSheet(); }; });
   if ($('#shAll')) $('#shAll').onclick = () => { delete S.settings.hideShelves; save(); if (CURVIEW === 'library') renderLibrary(); shelvesSheet(); };

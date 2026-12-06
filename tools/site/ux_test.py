@@ -240,6 +240,11 @@ async def main():
                     if shown:
                         await ev("document.querySelector('#toast .tact').click()"); await pg.wait_for_timeout(300)
                         check(f'{tag}: Continue plays on from the next verse to the end', await ev("PL.on && PL.end == null") and await ev("PL.cur") == v2, [await ev("PL.cur"), v2])
+                    # Repeat (🔁 in the player): a verse played alone starts again at its end, and ✕ turns Repeat off
+                    await ev(f"S.timing.on = false; PL.on = true; PL.t = 0; PL.end = {v1}; PL.from = {v1}; PL.loop = true; PL.whole = false; PL.endMsg = ''; ytOK = true; ytInfo.t = AUT[0][2][1] + 0.5; tick()")
+                    again = await ev(f"PL.on && PL.end === {v1} && PL.from === {v1} && PL.cur === {v1} && !document.querySelector('#toast .tact')")
+                    await ev("document.querySelector('#pClose').click()")
+                    check(f'{tag}: with Repeat on, a verse that ends plays again; ✕ turns Repeat off', again and await ev("!PL.on && !PL.loop && !document.querySelector('#pLoop').classList.contains('on')"))
                     await ev("stopAudio(); ytOK = false; S.timing.on = true; show('home')"); await pg.wait_for_timeout(300)
             await ev("S.timing.on = false; applyTiming()"); await ev("loadSources()"); await pg.wait_for_timeout(400)
             # continue and play sit on one line
@@ -388,12 +393,13 @@ async def main():
             # at once, the last cannot be turned off, Show all while any is off; no eye on the cards
             hid = await ev("""(() => { const lp = libPath; libPath = []; show('library'); const btn = !!document.querySelector('#libCrumbs #shelvesBtn'), eyes = document.querySelectorAll('#libList [data-hide], #libList .lhide').length;
               document.querySelector('#shelvesBtn').click(); const rows = document.querySelectorAll('#sheetBody [id^=ssh-]').length, all0 = !!document.querySelector('#sheetBody #shAll');
+              const nm = [...document.querySelectorAll('#sheetBody .sw .shn')].map(e => [e.textContent, getComputedStyle(e).fontSize]), one = LIB.every((c, k) => nm[k] && nm[k][0] === TT(c.title) && nm[k][1] === '21px');
               const ids = LIB.map(c => c.id); ids.forEach(id => { const e = document.getElementById('ssh-' + id); if (e && e.checked){ e.checked = false; e.onchange(); } });
               const left = (S.settings.hideShelves || []).length, cards = document.querySelectorAll('#libList .lcard').length, all1 = !!document.querySelector('#sheetBody #shAll');
               document.querySelector('#sheetBody #shAll').click(); const back = !S.settings.hideShelves && document.querySelectorAll('#libList .lcard').length === ids.length;
-              closeSheet(); libPath = lp; renderLibrary(); return [btn, eyes, rows, ids.length, all0, left, cards, all1, back]; })()""")
-            check(f'{tag}: the Shelves sheet: a switch per shelf, hiding hides the card, one always stays, Show all brings them back; no eye on the cards',
-                  hid[0] and hid[1] == 0 and hid[2] == hid[3] and not hid[4] and hid[5] == hid[3] - 1 and hid[6] == 1 and hid[7] and hid[8], hid)
+              closeSheet(); libPath = lp; renderLibrary(); return [btn, eyes, rows, ids.length, all0, left, cards, all1, back, one]; })()""")
+            check(f'{tag}: the Shelves sheet: a switch per shelf, each named in the language chosen as large as on the library page, hiding hides the card, one always stays, Show all brings them back; no eye on the cards',
+                  hid[0] and hid[1] == 0 and hid[2] == hid[3] and not hid[4] and hid[5] == hid[3] - 1 and hid[6] == 1 and hid[7] and hid[8] and hid[9], hid)
             mn = await ev("(() => { mainMenu(); const noDl = !document.querySelector('#sheetBody [data-m=dl]'); closeSheet(); return noDl; })()")
             check(f'{tag}: no Downloads on the website', mn)
             # back goes home
