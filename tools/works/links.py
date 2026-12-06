@@ -14,8 +14,9 @@ them: regen_check.py); history_check.py refuses a published number that has gone
 
 A shared link is shorter still: every verse and part of the library also has one library-wide number, s.craadle.org/5170
 or /p49. The register of those, tools/works/links-global.json, keeps runs of a work's numbers in the order they were
-first registered, {"v": [[work, first, last], …], "p": [[work, first, last], …]}; the library-wide number of a work's
-number n is its place across the runs. It only grows too (a run's last number may rise while it is the last run; a new
+first registered, {"v": [[work, first, last], …], "p": [[work, first, last], …], "w": [work, …]}; the library-wide number
+of a work's number n is its place across the runs, and a work's own number its place in "w" (s.craadle.org/w12: Share
+<work> in About this work). It only grows too (a run's last number may rise while it is the last run; a new
 run is added after it), and build.py copies it to library/links.json, the one small file the app and the preview
 service read to turn one number into the other.
 
@@ -62,7 +63,7 @@ GPATH = os.path.join(HERE, 'links-global.json')
 
 def load_global():
     G = json.load(open(GPATH, encoding='utf-8')) if os.path.exists(GPATH) else {}
-    return {k: [list(r) for r in G.get(k) or []] for k in ('v', 'p')}
+    out = {k: [list(r) for r in G.get(k) or []] for k in ('v', 'p')}; out['w'] = list(G.get('w') or []); return out
 
 def update_global(G, wid, R):
     """G with every verse and part number of the work given a library-wide number. Returns changed."""
@@ -73,11 +74,12 @@ def update_global(G, wid, R):
             if G[k] and G[k][-1][0] == wid and G[k][-1][2] == have: G[k][-1][2] = n
             else: G[k].append([wid, have + 1, n])
             changed = True
+    if wid not in G['w']: G['w'].append(wid); changed = True   # the work itself (Share <work>): its number never changes
     return changed
 
 def save_global(G):
     with open(GPATH, 'w', encoding='utf-8') as f:
-        f.write('{\n' + ',\n'.join(f'"{k}": [\n' + ',\n'.join(json.dumps(r, ensure_ascii=False) for r in G[k]) + '\n]' for k in ('v', 'p')) + '\n}\n')
+        f.write('{\n' + ',\n'.join(f'"{k}": [\n' + ',\n'.join(json.dumps(r, ensure_ascii=False) for r in G[k]) + '\n]' for k in ('v', 'p')) + ',\n"w": [\n' + ',\n'.join(json.dumps(w) for w in G['w']) + '\n]\n}\n')
 
 def save(wid, R):
     with open(path(wid), 'w', encoding='utf-8') as f:

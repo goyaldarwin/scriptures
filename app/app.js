@@ -1177,6 +1177,16 @@ async function shareLink(kind, i){
   if (navigator.share) navigator.share({text}).catch(() => {});   // the link inside the text: a url apart would be joined to it on one line
   else (navigator.clipboard ? navigator.clipboard.writeText(text) : Promise.reject()).then(() => toast(T('लिंक कॉपी हो गया', 'Link copied'))).catch(() => toast(T('कॉपी नहीं हो सका', 'Could not copy')));
 }
+// Share <work> (the owner: as a verse and a part are shared), at the end of About this work: the work's name, then its link
+// on a line of its own, s.craadle.org/w12 (its place in library/links.json "w", which never changes), else the site's ?w=
+async function shareWork(id){
+  let url = null; try { const G = await getJSON('links'), n = (G.w || []).indexOf(id); if (SHARE_URL && n >= 0) url = SHARE_URL + '/w' + (n + 1); } catch (e) {}
+  if (!url) url = location.origin + location.pathname + '?w=' + encodeURIComponent(id);
+  const nd = workNode(id), text = TT(nd.title || (W && W.id === id ? W.title : {hi: id, en: id})) + '\n' + url;
+  if (NATIVE){ nativeSend({type: 'share', text}); return; }   // the iPhone app: the device's own share sheet
+  if (navigator.share) navigator.share({text}).catch(() => {});
+  else (navigator.clipboard ? navigator.clipboard.writeText(text) : Promise.reject()).then(() => toast(T('लिंक कॉपी हो गया', 'Link copied'))).catch(() => toast(T('कॉपी नहीं हो सका', 'Could not copy')));
+}
 // a long press on a part's row (the owner): its name, how much and how long, then ▶ Play and Share <part>
 function partSheet(k, a, b, li){
   const ds = li && li.querySelector('.ds') ? li.querySelector('.ds').textContent : '', dur = li && li.querySelector('.ldur') ? li.querySelector('.ldur').textContent : '';
@@ -2255,8 +2265,10 @@ function aboutWork(id){
   }
   openSheet('<div class="about"><h2>' + esc(TT(nd.title || (W && W.title))) + '</h2>' + (by.some(Boolean) ? '<p class="muted small">' + esc(by.filter(Boolean).join(' · ')) + '</p>' : '')
     + intro.map(p => '<p>' + esc(p) + '</p>').join('') + facts
-    + (here ? '' : '<div class="acts"><button class="btn" id="abOpen">' + T('पढ़ें', 'Open') + ' ›</button></div>') + '</div>');
+    + '<div class="acts">' + (here ? '' : '<button class="btn" id="abOpen">' + T('पढ़ें', 'Open') + ' ›</button>') +
+      '<button class="btn" id="abShare">' + esc(T('साझा करें: ', 'Share ') + TT(nd.title || (W && W.title))) + '</button></div></div>');   // Share <work>, filled as Open (the owner), worded as Share <part>
   if ($('#abOpen')) $('#abOpen').onclick = () => { closeSheet(); openWork(id); };
+  $('#abShare').onclick = () => shareWork(id);
 }
 $('#hAbout').onclick = () => aboutWork();
 $('#hLib').onclick = () => { libPath = []; show('library'); };   // “‹ Library” goes to the library itself, not the shelf last visited
