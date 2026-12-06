@@ -132,6 +132,40 @@ THEME = {
         ('अतिथि-सत्कार, उपासना और मुक्तका साम-गान', 'Hospitality, meditations, and the song of the free')],
 }
 
+import svara_overlay
+# The svaras, from the accented printout (scriptures-data: printouts/sanskritdocuments/; source/svara_raw.txt, made by
+# tools/works/svara_overlay.py extract): ../reconciliation.md, "Svaras". SVARA_FIX: marks the printout gives that the
+# overlay cannot place; SVARA_DIFF: every stretch where our text and the printout spell otherwise (no mark taken there).
+SVARA_FIX = [
+    ('1.7.1', 'पाङ्क्तꣳ स्पृणो॒तीति॑', 'पाङ्क्तꣳ॑ स्पृणो॒तीति॑'),   # the printout: पाङ्क्तग्॑
+    ('2.3.1', 'भू॒तानामायुः॑', 'भू॒ताना॒मायुः॑'),               # the printout: भू॒तानाम्॒आयुः॑
+    ('3.10.6', 'द॒हꣳश्लोककृत्', 'द॒हꣳश्लोक॒कृत्'),             # the printout: … द॒हꣳश्लोक॒ (it stops there)
+]
+SVARA_DIFF = [
+    ('1.5.1', 'लोका'),   # printout: ्वे॑लो॒कमही॑यन्
+    ('1.5.3', 'प्राणा'),   # printout: े᳚प्रा॒णमही॑यन्
+    ('1.6.1', 'एषोऽन्तर्हृदय'),   # printout: षो᳚ऽन्त॑हृदयआक
+    ('1.6.2', 'योग्योपास्स्व'),   # printout: योपा᳚स्वइतिषष
+    ('1.7.1', 'चर्ममाꣳसꣳ'),   # printout: ्म॑मा॒ꣳसस्नावा
+    ('1.7.1', 'पाङ्क्तꣳ'),   # printout: ाङ्क्तग्॑स्पृणो॒
+    ('1.8.1', 'ओꣳशोमिति'),   # printout: ायन्तिॐꣳशोमित
+    ('1.10.1', 'सुमेधा'),   # printout: ्सुमेधअ॑मृतो॒क
+    ('1.11.1', 'वेदमनूच्याचार्योऽन्तेवासिनमनुशास्ति'),   # printout: चार्योन्तेवा
+    ('1.11.4', 'इत्येकादशोऽनुवाकः'),   # printout: येकादशऽनुवाक
+    ('2.1.1', 'वायोरग्निः'),   # printout: युःवाय्॒ओर॒ग्निः
+    ('2.1.1', 'ओषधीभ्योऽन्नम्'),   # printout: धी॒भ्योन्नम्᳚अ
+    ('2.3.1', 'भूतानामायुः'),   # printout: ू॒तानाम्॒आयुः॑तस्
+    ('2.7.1', 'तदात्मानꣳ'),   # printout: ात्मानस्वय॑मक
+    ('2.8.2', 'पितॄणां'),   # printout: एकःपितृणांचिर
+    ('2.9.1', 'आत्मानꣳ'),   # printout: आत्मा॑नस्पृ॒णु
+    ('3.2.1', 'भूतानि'),   # printout: ि॒मानि॒भुता॑नि॒जा
+    ('3.6.1', 'आनन्दाद्ध्येव'),   # printout: आ॒नन्दा॒ध्ये॑वख
+    ('3.10.1', 'एतद्वा'),   # printout: ध्यतेएदद्वाअन
+    ('3.10.1', 'अन्नꣳ'),   # printout: माअ॑न्न॑रा॒ध्यत
+    ('3.10.5', 'इमाँल्लोकान्कामान्नी'),   # printout: ँल्लोकन्कामा
+    ('3.10.6', 'अहꣳश्लोककृदहꣳश्लोककृदहꣳश्लोककृत्'),   # printout: ꣳश्लोकअ॒हमस्म
+]
+
 def item(id_, p, s, y, n, v):
     return {'id': id_, 'p': p, 's': s, 'y': y, 'n': n, 'v': v}
 
@@ -174,6 +208,7 @@ def build():
 
 if __name__ == '__main__':
     I, topics = build()
+    I = svara_overlay.settle(I, os.path.join(HERE, 'svara_raw.txt'), SVARA_FIX, SVARA_DIFF)
     textfile.write(os.path.join(HERE, '..', 'text.txt'), I, topics, ['1', '2', '3'], 'sa', [
         'Taittirīya Upaniṣad: the three vallīs (Śīkṣā, Brahmānanda, Bhṛgu), shlokam.org. Made by source/settle.py from the',
         'page (scriptures-data); do not edit here. Every correction and choice: reconciliation.md.'])

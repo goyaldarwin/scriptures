@@ -72,6 +72,40 @@ Five web witnesses are compared with every paragraph by `source/check.py` (raw d
 - **The anuvāka's closing words** (इति प्रथमोऽनुवाकः ॥) stand on their own line at the end of its last paragraph; the page sometimes runs them on after the number.
 - **The vallīs' closing words** (॥ इति शीक्षावल्ली समाप्ता ॥ …) are items of type `iti`, and the सह नाववतु the page prints again after those of vallīs 2 and 3 is left out: the recording does not sing it there (its transcript goes from इति आनन्दवल्ली समाप्ता to अथ भृगुवल्ली and vallī 3's opening सह नाववतु, and ends समाप्ता च तैत्तिरीयोपनिषत्, हरिः ॐ), and a śānti printed again at the end is not an item (PLAYBOOK §3; the Kaṭha, Kena and Muṇḍaka). Of the witnesses, upanishads.org.in and the Vedic Heritage Portal print it after both vallīs, Wikisource and GRETIL after vallī 3 only, IIT Kanpur after neither; the vallīs' opening सह नाववतु (`shanti.2`, `shanti.3`) stay, as the recording sings them.
 
+## Svaras (source/settle.py → SVARA_FIX, SVARA_DIFF)
+The svaras come from sanskritdocuments.org, *taittirIya upanishad (with Vedic accents)* (`taitaccent`, encoded by Kartik and Avinash Sathaye, from *Mantrapushpam*); the private copy is in scriptures-data at `hinduism/veda/yajurveda/krishna-yajurveda/upanishad/taittiriya-upanishad/printouts/sanskritdocuments/taitaccent.pdf`, its text in `source/svara_raw.txt` (`tools/works/svara_overlay.py extract`, pdftotext in reading order). All three vallīs are marked, in the Taittirīya style of the Rudram (anudātta ॒ below, svarita ॑ above, dīrgha svarita ᳚; udātta unmarked).
+
+Every letter stays as settled above: `svara_overlay.py` writes each of the printout's marks after the same letter of ours wherever the two spell alike (a class nasal and ꣳ read as ं; a mark before an anusvāra written after it, as the printout writes it). Where they spell otherwise no mark is taken; these are the stretches, with the printout's letters around them (`SVARA_DIFF`: a new one, or one no longer found, stops `settle.py`):
+
+- 1.5.1: ours लोका; the printout ्वे॑लो॒कमही॑यन्
+- 1.5.3: ours प्राणा; the printout े᳚प्रा॒णमही॑यन्
+- 1.6.1: ours एषोऽन्तर्हृदय; the printout षो᳚ऽन्त॑हृदयआक
+- 1.6.2: ours योग्योपास्स्व; the printout योपा᳚स्वइतिषष
+- 1.7.1: ours चर्ममाꣳसꣳ; the printout ्म॑मा॒ꣳसस्नावा
+- 1.7.1: ours पाङ्क्तꣳ; the printout ाङ्क्तग्॑स्पृणो॒
+- 1.8.1: ours ओꣳशोमिति; the printout ायन्तिॐꣳशोमित
+- 1.10.1: ours सुमेधा; the printout ्सुमेधअ॑मृतो॒क
+- 1.11.1: ours वेदमनूच्याचार्योऽन्तेवासिनमनुशास्ति; the printout चार्योन्तेवा
+- 1.11.4: ours इत्येकादशोऽनुवाकः; the printout येकादशऽनुवाक
+- 2.1.1: ours वायोरग्निः; the printout युःवाय्॒ओर॒ग्निः
+- 2.1.1: ours ओषधीभ्योऽन्नम्; the printout धी॒भ्योन्नम्᳚अ
+- 2.3.1: ours भूतानामायुः; the printout ू॒तानाम्॒आयुः॑तस्
+- 2.7.1: ours तदात्मानꣳ; the printout ात्मानस्वय॑मक
+- 2.8.2: ours पितॄणां; the printout एकःपितृणांचिर
+- 2.9.1: ours आत्मानꣳ; the printout आत्मा॑नस्पृ॒णु
+- 3.2.1: ours भूतानि; the printout ि॒मानि॒भुता॑नि॒जा
+- 3.6.1: ours आनन्दाद्ध्येव; the printout आ॒नन्दा॒ध्ये॑वख
+- 3.10.1: ours एतद्वा; the printout ध्यतेएदद्वाअन
+- 3.10.1: ours अन्नꣳ; the printout माअ॑न्न॑रा॒ध्यत
+- 3.10.5: ours इमाँल्लोकान्कामान्नी; the printout ँल्लोकन्कामा
+- 3.10.6: ours अहꣳश्लोककृदहꣳश्लोककृदहꣳश्लोककृत्; the printout ꣳश्लोकअ॒हमस्म
+
+Marks the printout gives where its spelling differs, placed by hand on our letters (`SVARA_FIX`):
+
+- 1.7.1: पाङ्क्तꣳ स्पृणो॒तीति॑ → पाङ्क्तꣳ॑ स्पृणो॒तीति॑
+- 2.3.1: भू॒तानामायुः॑ → भू॒ताना॒मायुः॑
+- 3.10.6: द॒हꣳश्लोककृत् → द॒हꣳश्लोक॒कृत्
+
 ## Meanings
 `meanings/hi/scriptures.json` and `meanings/en/scriptures.json` follow Śaṅkara's reading; every reading attributed to him, in the meanings and the footnotes, is checked against his Sanskrit bhāṣya (IIT Kanpur, and GRETIL). Where the words allow more than one reading:
 
