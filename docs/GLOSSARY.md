@@ -63,7 +63,7 @@ Nothing is called a title.
 | Origin | what set a time: a stage, or the owner |
 | Confirmed | the owner has accepted a time in Audio timing mode: he set it or tapped ✓ Confirm. Both count alike, and nothing else confirms a time. A recording whose status is `confirmed` has been heard through by him |
 | Status | where a recording stands: `draft` (played only in Audio timing mode), `review` (published, every unconfirmed start on the to-hear list), `published`, `confirmed`, or `hidden` (kept, not offered to the reader) |
-| To-hear list | the verses whose start the stages could not settle and the owner has not confirmed |
+| To-hear list | the starts the owner is asked to hear, at most 30 a work (`asked.json`, `tools/audio/hear_list.py`), chosen from those in doubt: the starts the stages could not settle and he has not confirmed (`to-hear.json`) |
 
 ### The stages, and the algorithms of each
 
