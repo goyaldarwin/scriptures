@@ -174,9 +174,12 @@ async def main():
                 k2 = await ev(f"AUT[0].findIndex(x => x[0] === {j})")
                 if await ev(f"AUT[0].length > {k2} + 2"):
                     nx = await ev(f"AUT[0][{k2} + 1][0]"); nxs = await ev(f"AUT[0][{k2} + 1][1]")
+                    await ev(f"S.timing.flags[tkey()] = Object.assign(S.timing.flags[tkey()] || {{}}, {{[IT[{nx}].id]: 1}}); syncFlags()")
                     await ev(f"setTime({j}, 1, AUT[0][{k2}][1]); setTime({j}, 2, {nxs} + 2)")
                     got = await ev(f"SRC.au.at[IT[{nx}].id][1]")
                     check(f'{tag}: the next verse starts where an end confirmed says this one ends', abs(got - (nxs + 2)) < 0.11, [nxs, got])
+                    nxm = await ev(f"[!!flagsNow()[IT[{nx}].id], markBar({nx}).includes(playLabel({j}))]")
+                    check(f'{tag}: the verse an end gave its start loses its ⚑ and says whose end it came from', nxm == [False, True], nxm)
                 # the lighting rule: a verse is lit from its start until the next verse's start; an end between the two does not move the light; the bar moves
                 a0 = await ev("AUT[0][1] ? AUT[0][1] : AUT[0][0]")
                 if await ev("AUT[0].length > 3"):
