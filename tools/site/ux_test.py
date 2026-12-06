@@ -242,7 +242,7 @@ async def main():
                         check(f'{tag}: Continue plays on from the next verse to the end', await ev("PL.on && PL.end == null") and await ev("PL.cur") == v2, [await ev("PL.cur"), v2])
                     # Repeat (🔁 in the player): a verse played alone starts again at its end, and ✕ turns Repeat off
                     await ev(f"S.timing.on = false; PL.on = true; PL.t = 0; PL.end = {v1}; PL.from = {v1}; PL.loop = true; PL.whole = false; PL.endMsg = ''; ytOK = true; ytInfo.t = AUT[0][2][1] + 0.5; tick()")
-                    again = await ev(f"PL.on && PL.end === {v1} && PL.from === {v1} && PL.cur === {v1} && !document.querySelector('#toast .tact')")
+                    again = await ev(f"PL.on && PL.end === {v1} && PL.from === {v1} && PL.cur === {v1} && !document.querySelector('#toast.on .tact')")   # the Continue capsule just tapped is hidden, its button still in the page
                     await ev("document.querySelector('#pClose').click()")
                     check(f'{tag}: with Repeat on, a verse that ends plays again; ✕ turns Repeat off', again and await ev("!PL.on && !PL.loop && !document.querySelector('#pLoop').classList.contains('on')"))
                     await ev("stopAudio(); ytOK = false; S.timing.on = true; show('home')"); await pg.wait_for_timeout(300)
