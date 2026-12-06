@@ -1541,7 +1541,7 @@ function playFrom(i, end, tk){
   PL.snip = null;
   if (!hasAu(i)){ const j = GROUP[R.org] ? nextAu(i, IT.length - 1, R.org) : firstAu(i, Math.min(IT.length - 1, i + 80)); if (j == null) return; i = j; }
   const t = tk != null ? tk : SRC.au.at[IT[i].id][0], st0 = SRC.au.at[IT[i].id][1], tr = SRC.au.tracks[t];
-  const st = tk != null ? trStart(tr) : (end != null && end !== i && i === tr.fi) ? trStart(tr) : st0;   // tk: a further track of the same verse, from its start; a reading from a track's first verse, from the track's start (its opening music); a verse played alone (▶ beside it), from its own start
+  const st = tk != null ? trStart(tr) : (end != null && i === tr.fi) ? trStart(tr) : st0;   // tk: a further track of the same verse, from its start
   PL.on = true; PL.t = t; PL.org = R.org; PL.end = end; PL.one = end === i; PL.cur = -1; PL.whole = false; PL.endMsg = ''; AN.playT0 = Date.now();   // PL.one: a single verse
   $('#player').hidden = false; document.body.classList.add('playing'); wake(true);
   seekGuard(st);
