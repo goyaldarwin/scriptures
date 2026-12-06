@@ -1757,6 +1757,19 @@ async def main():
             window.dispatchEvent(new MessageEvent('message', {origin: 'https://www.youtube.com', source: window, data: JSON.stringify({event: 'infoDelivery', info: {currentTime: 4838, playerState: 1}})}));
             const r = [ytInfo.t, ytOK]; ytOK = was; return r; })()""")
         check('a message from a player no longer on the page moves nothing', old == [12, False], old)
+        # a player at rest a little before the asked-for start (a frame to start from, still buffering) is held at that start,
+        # so the verse before is not lit and the page does not turn to it (the owner, Next ▸ in the Vālmīki Rāmāyaṇa); far before,
+        # or after 15 s, its own time is taken
+        hold = await ev("""(async () => { const r = [];
+            for (const [t, ago] of [[99.6, 5000], [97, 5000], [99.6, 16000], [100.4, 500]]){ PL.seekT = 100; PL.seekFrom = 20; PL.seekAt = performance.now() - ago; ytInfo.t = t; r.push(playTime()); }
+            PL.seekT = null; return r; })()""")
+        check('a player at rest just before the asked-for start is held there; far before, or after 15 s, its own time', hold == [100, 97, 99.6, 100.4], hold)
+        # a long topic above a verse: the verse's words stay whole on the screen, under as much of the titles as fits (the owner)
+        ttl = await ev("""(async () => { await openWork('valmiki-ramayana', true); show('home'); const i = ID['bala.6.1']; openReader('k', i); await new Promise(r => setTimeout(r, 300));
+            document.documentElement.style.fontSize = '200%'; jumpTo(i); await new Promise(r => setTimeout(r, 400));
+            const v = document.getElementById('v' + i), w = v.querySelector('.vtext').getBoundingClientRect(), bar = $('#reader .bar').getBoundingClientRect().bottom;
+            const r = [Math.round(w.top - bar), Math.round(innerHeight - w.bottom)]; document.documentElement.style.fontSize = ''; return r; })()""")
+        check('a verse under a long topic shows its words whole', ttl[0] >= 0 and ttl[1] >= 0, ttl)
         # the first verse of a recording (the owner, Katha Upanishad 1.1.1 at 0:40): ▶ beside it plays it from its own start; a
         # reading from it (a part's ▶ in the list, Play from here) begins at the recording's start, its opening music heard
         fst = await ev("""(async () => { await openWork('katha-upanishad', true); show('home'); openReader('k', 0); await new Promise(r => setTimeout(r, 200));
