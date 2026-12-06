@@ -1487,6 +1487,10 @@ function ytBlocked(why){
 }
 window.addEventListener('message', e => {
   if (!/youtube(-nocookie)?\.com$/.test((e.origin || '').replace(/^https?:\/\/(www\.)?/, ''))) return;
+  // only the player now on the page: a message the last recording's player sent just before it was replaced (another
+  // recording loaded) carried that recording's time (80 min into the Bhāgavata's 11th skandha), which lit and scrolled to the
+  // new recording's last verse, and marked the new player answered, so it was never asked to report: ▶ stayed ▶ while it played
+  const f = ytFrame(); if (!f || e.source !== f.contentWindow) return;
   let d; try { d = typeof e.data === 'string' ? JSON.parse(e.data) : e.data; } catch (x) { return; }
   if (!d) return;
   if (d.event === 'onError'){ const c = +d.info; clearTimeout(ytWait); if (PL.on) ytBlocked(c === 101 || c === 150 || c === 153 ? 'refused' : c === 100 ? 'gone' : ''); return; }

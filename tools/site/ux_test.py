@@ -1751,6 +1751,12 @@ async def main():
             playFrom(L, L); stepVerse(1); const one = [PL.cur === F, PL.one];
             playFrom(F, null); stepVerse(-1); const back = PL.cur === L; stopAudio(); return [L, F].concat(one, [back]); })()""")
         check('⏭ at a recording\'s last verse plays the next recording\'s first (alone after a single verse); ⏮ at a first verse goes back', acr[2] and acr[3] and acr[4], acr)
+        # a message from a player no longer on the page (the last recording's, replaced) moves nothing (the owner, Bhāgavata: the page
+        # scrolled to the end of the part, and ▶ stayed ▶ while the new recording played)
+        old = await ev("""(async () => { ytInfo.t = 12; const was = ytOK; ytOK = false;
+            window.dispatchEvent(new MessageEvent('message', {origin: 'https://www.youtube.com', source: window, data: JSON.stringify({event: 'infoDelivery', info: {currentTime: 4838, playerState: 1}})}));
+            const r = [ytInfo.t, ytOK]; ytOK = was; return r; })()""")
+        check('a message from a player no longer on the page moves nothing', old == [12, False], old)
         # the first verse of a recording (the owner, Katha Upanishad 1.1.1 at 0:40): ▶ beside it plays it from its own start; a
         # reading from it (a part's ▶ in the list, Play from here) begins at the recording's start, its opening music heard
         fst = await ev("""(async () => { await openWork('katha-upanishad', true); show('home'); openReader('k', 0); await new Promise(r => setTimeout(r, 200));
