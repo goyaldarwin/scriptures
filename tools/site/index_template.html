@@ -377,7 +377,7 @@ input[type=checkbox],input[type=radio],input[type=range]{accent-color:var(--indi
 .bar .hback.off{visibility:hidden}
 .bar .wrap{gap:4px}
 @media (max-width:400px){.bar .sz button{padding:0 8px}.bar .lyr button{padding:0 6px}.bar .ib{width:36px}.bar .libbtn{font-size:14px;padding:6px 2px}}
-.crumbrow{flex:1;min-width:0;display:flex;gap:2px;align-items:center;overflow-x:auto;white-space:nowrap;font-size:14.5px;scrollbar-width:none}.crumbrow::-webkit-scrollbar{display:none}.crumbrow .ib{padding:0;color:var(--indigo)}.sw .shi{font-family:var(--dev);font-weight:600;color:var(--indigo)}.sw .sen{margin-left:6px}.crumbrow button{color:var(--indigo);padding:2px 2px}.crumbrow .sep{color:var(--muted)}.crumbrow .cur{color:var(--ink,inherit);font-weight:700}
+.crumbrow{flex:1;min-width:0;display:flex;gap:2px;align-items:center;overflow-x:auto;white-space:nowrap;font-size:14.5px;scrollbar-width:none}.crumbrow::-webkit-scrollbar{display:none}.crumbrow .ib{padding:0;color:var(--indigo)}.sw .shn{font-size:21px;font-weight:600;color:var(--indigo)}.sw .shn.dev{font-family:var(--dev)}.crumbrow button{color:var(--indigo);padding:2px 2px}.crumbrow .sep{color:var(--muted)}.crumbrow .cur{color:var(--ink,inherit);font-weight:700}
 .zoomable{zoom:var(--ui-zoom,1)}
 .bar .ib svg{stroke:var(--indigo)}
 .toprow .ib svg{stroke:var(--indigo)}
@@ -417,7 +417,8 @@ body.playing #reader .navbar{display:none}
 .pside{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:space-between;position:relative;container-type:inline-size}
 @container (max-width:155px){.pctl .prate{position:absolute;top:2px;right:38px;margin:0}}
 @container (max-width:180px){.pctl .prate.on{position:absolute;top:2px;right:38px;margin:0}}   /* a speed other than 1× ("1.25×", wider than "1×") moves up beside ✕ on any phone where it would not fit after ⏭ */   /* a narrow phone (under 390 px): ⏮ ▶ ⏭ 1× do not fit beside the 200-px video, so 1× moves up beside ✕ (the owner); wider phones keep it after ⏭ */
-.prate.on{background:var(--saffron);border-color:var(--saffron);color:#fff}   /* a speed other than 1× is filled (the owner: an elder sees at once that the speed is changed) */
+.prate.on{background:var(--saffron);border-color:var(--saffron);color:#fff}.pctl .ploop.on{background:var(--saffron);border-radius:50%}.pctl .ploop.on svg{stroke:#fff}   /* Repeat on: filled saffron, as a changed speed */
+@container (max-width:220px){.pctl .ploop{position:absolute;top:0;left:-4px;width:32px}}   /* a phone too narrow for ⏮ ▶ ⏭ 🔁 1× on one line: 🔁 moves up, at the left of the top line (✕ and a changed speed at its right) */   /* a speed other than 1× is filled (the owner: an elder sees at once that the speed is changed) */
 .rates{display:flex;flex-direction:column;gap:10px}.rates > .btn{justify-content:center;font-size:18px;padding:14px 16px}.rates .acts{display:flex;gap:8px;flex-wrap:nowrap}.rates .acts .btn{flex:1;justify-content:center;padding:10px 6px;font-size:14px;flex-direction:column;gap:0}   /* the speed sheet: Normal first and largest */
 .pctl{display:flex;align-items:center;gap:2px;flex-wrap:nowrap}.pctl .ib{width:36px}.pctl .pmain{width:44px;flex:none}
 .ptop{display:flex;justify-content:flex-end;align-items:center;min-width:0;margin:-4px -6px 0 0}   /* ✕ alone on the top line */
@@ -436,6 +437,7 @@ body.gpf #rBody{padding-bottom:120px}body.gpf .toast{bottom:calc(84px + env(safe
  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="3"/></symbol>
  <symbol id="i-prev" viewBox="0 0 24 24"><path d="M7 5v14M18 6l-8 6 8 6z" fill="currentColor"/></symbol>
  <symbol id="i-next" viewBox="0 0 24 24"><path d="M17 5v14M6 6l8 6-8 6z" fill="currentColor"/></symbol>
+ <symbol id="i-loop" viewBox="0 0 24 24"><path d="M17 3l3 3-3 3"/><path d="M4 12v-1a5 5 0 0 1 5-5h11"/><path d="M7 21l-3-3 3-3"/><path d="M20 12v1a5 5 0 0 1-5 5H4"/></symbol>
  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
  <symbol id="i-flag" viewBox="0 0 24 24"><path d="M4 22V15"/><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z" style="fill:var(--flag-fill,none)"/></symbol>
  <symbol id="i-ok" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></symbol>
@@ -527,6 +529,7 @@ body.gpf #rBody{padding-bottom:120px}body.gpf .toast{bottom:calc(84px + env(safe
     <button class="ib" id="pPrev" aria-label="previous verse"><svg><use href="#i-prev"/></svg></button>
     <button class="ib pmain" id="pPlay" aria-label="play/pause"><svg><use href="#i-pause"/></svg></button>
     <button class="ib" id="pNext" aria-label="next verse"><svg><use href="#i-next"/></svg></button>
+    <button class="ib ploop" id="pLoop" aria-label="repeat" aria-pressed="false"><svg><use href="#i-loop"/></svg></button>
     <button class="prate" id="pRate" aria-label="speed">1×</button>
    </div>
   </div>
