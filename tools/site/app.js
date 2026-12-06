@@ -1749,7 +1749,15 @@ function stepVerse(d){ PL.snip = null;
     return; }
   const a = AUT[PL.t]; const k = a.findIndex(x => x[0] === PL.cur); const n = k + d; if (k >= 0 && n >= 0 && n < a.length){
     const to = a[n][0]; if (PL.one || (PL.end != null && to > PL.end)){ playFrom(to, to); return; }
-    PL.stepAt = performance.now(); seekGuard(a[n][1]); ytPost('seekTo', [a[n][1], true]); ytInfo.t = a[n][1]; ytInfo.at = performance.now(); PL.cur = -1; tick(); } }
+    PL.stepAt = performance.now(); seekGuard(a[n][1]); ytPost('seekTo', [a[n][1], true]); ytInfo.t = a[n][1]; ytInfo.at = performance.now(); PL.cur = -1; tick(); return; }
+  // a recording's first or last verse (the owner: ⏭ on the last śloka of a sarga of the Vālmīki Rāmāyaṇa did nothing, each
+  // sarga its own recording): ⏮ ⏭ go on to the verse before or after in the recording that holds it
+  if (k < 0) return;
+  let to = null;
+  if (d > 0){ const lim = PL.one || PL.end == null ? IT.length - 1 : PL.end; for (let i = PL.cur + 1; i <= lim; i++) if (hasAu(i)){ to = i; break; } }
+  else for (let i = PL.cur - 1; i >= 0; i--) if (hasAu(i)){ to = i; break; }
+  if (to == null) return;
+  const whole = PL.whole, msg = PL.endMsg; PL.stepAt = performance.now(); playFrom(to, PL.one ? to : PL.end); PL.whole = whole; PL.endMsg = msg; }
 // ⏮ ⏭ pressed quickly: each press scrolled smoothly from where the last one's scroll had got to, and verses drawn above
 // meanwhile (renderAround) moved the page under a scroll still going, so it stopped somewhere else and nothing put it right
 // until the next verse. For 2 s after a press the page jumps (no smooth scroll), and each tick puts the lit verse back in view
