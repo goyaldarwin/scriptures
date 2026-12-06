@@ -1487,7 +1487,7 @@ function openRate(){
 }
 $('#pRate').onclick = openRate;
 // 🔁 Repeat: a tap turns it on (filled saffron, "Repeat" under the verse) or off; the stretch playing starts again at its end
-$('#pLoop').onclick = () => { PL.loop = !PL.loop; syncLoop(); pSub(); toastLight(PL.loop ? (PL.one ? T('यह पद दोहराया जाएगा', 'This verse will repeat') : T('यह अंश दोहराया जाएगा', 'This part will repeat')) : T('दोहराव बंद', 'Repeat off')); };
+$('#pLoop').onclick = () => { PL.loop = !PL.loop; syncLoop(); pSub(); toastLight(PL.loop ? (PL.one ? T('यह पद दोहराया जाएगा', 'This verse will repeat') : T('अंत होनेपर यह शुरूसे फिर चलेगा', 'It will play again from its start when it ends')) : T('दोहराव बंद', 'Repeat off')); };
 /* outside the website (e.g. a claude.ai artifact) YouTube cannot be embedded: open YouTube's own player page, which can stop at the end of what was asked */
 function ytWatchURL(){
   const A = SRC.au, st = Math.floor(ytInfo.t || 0); let end = '';
@@ -1638,6 +1638,7 @@ function tick(anchor){
   if (g && !g.set.has(show) && PL.snip == null && PL.seekT == null && show > PL.cur){   // forward only: a report a hair before the verse's start is not a step
     const last = PL.end == null ? IT.length - 1 : PL.end, nx = nextAu(show + 1, last, PL.org), whole = PL.whole, msg = PL.endMsg;
     if (nx != null){ playFrom(nx, PL.end); PL.whole = whole; PL.endMsg = msg; return; }
+    if (PL.loop){ loopAgain(); return; }   // a group's reading (a writer's verses, the bookmarked verses) repeats as any other
     stopAudio(); toastLight(msg || T('पूर्ण', 'Finished')); return;
   }
   setCur(show);
@@ -2003,8 +2004,8 @@ function holdFor(el, fn){
   ['pointerup', 'pointercancel', 'pointerleave'].forEach(k => el.addEventListener(k, stop));
   el.addEventListener('contextmenu', e => { e.preventDefault(); if (t){ stop(); go(); } else if (!el.dataset.held){ el.dataset.held = 1; fn(); } });
 }
-/* library search: finds works and shelves by title, author, edition, description or id, in either script, and the verses of
-   the shorter works by a line remembered (“jai ambe gauri”). Opened from a shelf (Aarti) it looks only on that shelf; two
+/* library search: finds works and shelves by title, author, edition, description or id, in either script, never the verses
+   inside them (a work's own search does). Opened from a shelf (Aarti) it looks only on that shelf; two
    chips, the shelf and “Whole library”, say which, and one tap widens it (LSIN: the shelf's path; LALL: the whole library). */
 const normQ = x => (x || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[़]/g, '').normalize('NFC');
 let LSIN = null, LALL = false;
@@ -2542,7 +2543,7 @@ function setShelf(id, show){
 function shelvesSheet(){
   const off = LIB.some(c => shelfHidden(c.id));
   openSheet('<h2>' + T('शेल्फ़', 'Shelves') + '</h2><p class="small muted">' + T('लाइब्रेरीमें कौन-से शेल्फ़ दिखें, चुनें।', 'Choose the shelves the library shows.') + '</p>' +
-    LIB.map(c => sw('ssh-' + c.id, '<span class="shn' + (S.settings.ui === 'hi' ? ' dev' : '') + '">' + esc(S.settings.ui === 'hi' ? c.title.hi : c.title.en) + '</span>', '', !shelfHidden(c.id))).join('') +   // the name in the language chosen, as large and as blue as on the library page (the owner)
+    LIB.map(c => sw('ssh-' + c.id, '<span class="shn' + (S.settings.ui === 'hi' ? ' dev' : '') + '">' + esc(S.settings.ui === 'hi' ? c.title.hi : c.title.en) + '</span>', '', !shelfHidden(c.id))).join('') +   // the name in the language chosen, blue, at the size of the other settings (the owner)
     (off ? '<div class="acts"><button class="btn ghost" id="shAll">' + T('सभी दिखाएँ', 'Show all') + '</button></div>' : ''));
   LIB.forEach(c => { const el = document.getElementById('ssh-' + c.id); if (el) el.onchange = () => { if (!setShelf(c.id, el.checked)) el.checked = true; shelvesSheet(); }; });
   if ($('#shAll')) $('#shAll').onclick = () => { delete S.settings.hideShelves; save(); if (CURVIEW === 'library') renderLibrary(); shelvesSheet(); };
@@ -3048,7 +3049,7 @@ function gpSub(bare){   // the player's small line in a group paath (bare: witho
 }
 // start leading (m: "room" or "apart", with the leader's own code) or join (a follower; hear is asked when the mode is known)
 function gpStart(role, code, m){
-  const own = gpMine(); if (role === 'follow' && own && own.code === code){ toast(T('यह आपका अपना कोड है। इसे चलानेके लिए नीचे “इस डिवाइससे सामूहिक पाठ चलाएँ” चुनें।', 'This is your own code. To use it, choose Lead a group paath from this device below.')); return; }   // a leader never follows itself
+  const own = gpMine(); if (role === 'follow' && own && own.code === code){ toast(T('यह आपका अपना कोड है। इसे चलानेके लिए ☰ › सामूहिक पाठमें “इस डिवाइससे सामूहिक पाठ चलाएँ” चुनें।', 'This is your own code. To use it, choose Lead a group paath from this device in ☰ › Group paath.')); return; }   // a leader never follows itself
   if (GP.role) gpStop();
   GP.role = role; GP.code = code; GP.on = false; GP.n = 0; GP.sent = null; GP.s = null; GP.base = null; GP.opened = false; GP.last = null; GP.away = false; GP.none = false; GP.wait = 1000; GP.pongDue = 0; GP.asked = false; GP.joined = false;
   if (role === 'lead'){ const o = gpMine(); GP.key = o && o.code === code ? o.key : gpKey(); GP.m = m === 'apart' ? 'apart' : 'room'; gpPut(GPM, {code, key: GP.key, m: GP.m}); }   // the code keeps its answer for the next sitting
@@ -3116,7 +3117,7 @@ function gpGiveBack(prev){
 // ☰ › Group paath: start one (the leader, inside a work with a recording: its own code, and where everyone is), join one by
 // its code (or the last one again), or the one this device is in
 function gpSheet(){
-  openSheet('<div id="gpBody"></div>'); GP.edit = false; GP.step = ''; GP.err = ''; gpUI();
+  openSheet('<div id="gpBody"></div>'); GP.edit = false; GP.err = ''; gpUI();
 }
 function gpUI(){
   const box = $('#gpBody'); if (!box) return;
@@ -3167,7 +3168,7 @@ function gpUI(){
   const join = () => gpTryJoin(($('#gpIn').value || '').replace(/\D/g, ''));
   $('#gpJoin').onclick = join; $('#gpIn').onkeydown = e => { if (e.key === 'Enter') join(); };
   gpDigits($('#gpIn'), $('#gpJoin'));
-  $('#gpGoStart').onclick = () => { GP.edit = false; GP.err = ''; if (mine) gpStart('lead', mine.code, mine.m || 'room'); else gpStart('lead', gpCode(), 'room'); };
+  $('#gpGoStart').onclick = () => { GP.chosen = false; GP.edit = false; GP.err = ''; if (mine) gpStart('lead', mine.code, mine.m || 'room'); else gpStart('lead', gpCode(), 'room'); };
 }
 // Join from the sheet: the code is checked while the sheet is open (the owner: a code that cannot be joined is said in red
 // under its box, which keeps it for correcting; the sheet closes only for a group paath that is there). again: the
