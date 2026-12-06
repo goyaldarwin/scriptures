@@ -34,7 +34,9 @@ function page(env, {title, desc, to}){
     + '<meta property="og:title" content="' + esc(title) + '"><meta property="og:description" content="' + esc(desc) + '">'
     + '<meta property="og:image" content="' + esc(img) + '"><meta property="og:url" content="' + esc(to) + '">'
     + '<meta name="twitter:card" content="summary"><meta name="description" content="' + esc(desc) + '">'
-    + '<meta http-equiv="refresh" content="0;url=' + esc(to) + '"><link rel="canonical" href="' + esc(to) + '">'
+    // one way on to the library, not two: the script, and the refresh only where scripts do not run (two navigations at once
+    // could open the Android app twice from one tap)
+    + '<noscript><meta http-equiv="refresh" content="0;url=' + esc(to) + '"></noscript><link rel="canonical" href="' + esc(to) + '">'
     + '</head><body style="font-family:system-ui,sans-serif;padding:24px"><p>' + esc(desc) + '</p><p><a href="' + esc(to) + '">'
     + esc(title) + '</a></p><script>location.replace(' + JSON.stringify(to) + ')</script></body></html>';
 }
