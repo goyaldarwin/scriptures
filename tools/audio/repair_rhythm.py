@@ -282,11 +282,13 @@ def decoys(IT, order):
         return None
     return decoy
 
-def windows(src, self_only=False):
-    """The windows of a source. Where the owner has confirmed fewer than `repair_proof_min` starts, the self-proof's too;
+def windows(src, self_only=False, few=False):
+    """The windows of a source. Where fewer than `repair_proof_min` of the owner's starts can be put through the steps (each
+    needs an aligned start of its own to hide, and aligned starts around it to propose from), the self-proof's too: his
+    confirmed starts are often the ones the alignment had missed (Valmiki Ramayana: 7 of his 33 could be tried);
     self_only: the self-proof's windows alone (to check it on a source whose proof the owner's times make)."""
     IT, order, AL, OWN, FIX, TH, A = load(src); unsure = unsure_of(TH); wins = []; spreads = {}
-    selfp = self_only or sum(len(v) for v in OWN.values()) < A['repair_proof_min']
+    selfp = self_only or few or sum(len(v) for v in OWN.values()) < A['repair_proof_min']
     SURE = sure_of(src, AL, OWN, unsure, A) if selfp else {}; decoy = decoys(IT, order) if selfp else None
     RP = os.path.join(src, 'repair-rhythm.json'); DONE = json.load(open(RP, encoding='utf-8')) if os.path.exists(RP) else {}
     for vid in AL:
@@ -298,6 +300,7 @@ def windows(src, self_only=False):
         if self_only: w = [x for x in w if 'self' in x or x.get('decoy')]
         wins += w
         if s is not None: spreads[vid] = round(s, 2)
+    if not selfp and sum(1 for w in wins if w.get('proof')) < A['repair_proof_min']: return windows(src, few=True)
     lw = [] if self_only else lines_windows(src, IT, AL, A); wins += lw
     os.makedirs(os.path.join(src, 'repair'), exist_ok=True)
     with open(os.path.join(src, 'repair', 'windows.json'), 'w', encoding='utf-8') as f:
@@ -363,7 +366,7 @@ def apply(src, write=True):
         p = os.path.join(src, 'repair', w['yt'] + '.json')
         if w['yt'] not in res: res[w['yt']] = json.load(open(p, encoding='utf-8')) if os.path.exists(p) else {}
         return res[w['yt']].get(w['keep'][0])
-    owners = sum(len(v) for v in OWN.values()) >= A['repair_proof_min']
+    owners = sum(1 for w in wins if w.get('proof')) >= A['repair_proof_min']   # his starts that could be tried, not all he confirmed (windows)
     ids = sorted(IT, key=order.get); raw = {}
     def aligner(w):
         """The aligner's own result for the window's verse, [start, end, score] (<source>/alignment/<video id>.json)."""
