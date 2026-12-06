@@ -226,6 +226,13 @@ def voice_gaps():
     L = V.loudness(x, [[2.0, 3.0], [5.0, 6.0]], 0.0)
     check('voice: a silent gap is far under the voice, music between verses near it', L[0][2] < -30 and -6 < L[1][2] < 0, str(L))
 
+def hear_list():
+    """The owner's checklist (tools/audio/hear_list.py): each part spread evenly over the recording, never more than asked."""
+    sys.path.insert(0, os.path.join(REPO, 'tools', 'audio')); import hear_list as H
+    xs = list(range(100))
+    check('to hear: a part is spread evenly over the recording', H.spread(xs, 4) == [12, 37, 62, 87] and H.spread(xs[:3], 5) == [0, 1, 2] and H.spread(xs, 0) == [])
+    check('to hear: at most 30 a work', H.CAP == 30 and H.PART == 15)
+
 def no_merge_marks():
     """A merge left unfinished leaves its marks in a file; none is committed."""
     r = subprocess.run(['git', 'grep', '-l', '-E', '^(<<<<<<<|>>>>>>>) ', '--', 'tools', 'docs', '.github', 'CLAUDE.md'], cwd=REPO, capture_output=True, text=True).stdout.split()
@@ -243,5 +250,5 @@ def one_word():
     check('nothing in the shared code, the docs or a work\'s settings is called a heading', not said, str(said[:8]))
 
 if __name__ == '__main__':
-    alignment_job(); alignment_job_layout(); sparse_scripts(); meaning_files(); named_numbers(); one_word(); writers_names(); repair_by_rhythm(); voice_gaps(); no_merge_marks()
+    alignment_job(); alignment_job_layout(); sparse_scripts(); meaning_files(); named_numbers(); one_word(); writers_names(); repair_by_rhythm(); voice_gaps(); hear_list(); no_merge_marks()
     print(f'{"all tool tests passed" if not BAD else str(len(BAD)) + " tool tests FAILED"}'); sys.exit(1 if BAD else 0)

@@ -26,6 +26,8 @@ The source folder holds:
                    lines on that video and are passed on in the audio file's "lines", marked as his
   to-hear.json       optional {"why": "<how the list was found>", "ids": [item ids]}: verses whose start is in doubt, listed
                    for the owner to confirm (☰ › More settings › Audio timing, Next ▸) until a start is set for them
+  asked.json         optional {"why", "ids"}: of those, the at most 30 the owner is asked to hear (hear_list.py); where it is,
+                   only these are listed, and the list is fixed
   alignment-lines.json       optional {video id: {item id: [[line, start, end], …]}}: every singing of every line (a source timed
                    line by line, source.json "alignment": "repeat-search"; alignment_merge.py), passed on as the audio file's "lines"; in a source
                    timed verse by verse, each line of its tall verses once, from MMS's verse alignment ("once": true in the
@@ -266,6 +268,10 @@ assert DOUBT <= set(ID), f'to-hear.json: unknown verse ids {sorted(DOUBT - set(I
 # never once the owner has confirmed it
 ownset = set(k for v in OWN.values() for k in v)
 check = [x['id'] for x in IT if x['id'] in at and ((x['id'] not in byhand and x['id'] in check) or (x['id'] in DOUBT and x['id'] not in ownset))]
+# asked.json (hear_list.py): the owner hears at most 30 a work; where it is, only the starts it asks are listed (the rest stay
+# in doubt for the stages, in to-hear.json), and the list is fixed: it shrinks as he confirms and never grows back by itself
+AP = os.path.join(SRC, 'asked.json'); ASKED = set(json.load(open(AP))['ids']) if os.path.exists(AP) else None
+if ASKED is not None: check = [i for i in check if i in ASKED]
 # every verse timed on a track lies inside its stretch (a start or end outside it would play another song of the jukebox)
 for k, v in at.items():
     tr = tracks[v[0]]; lo, hi = tr.get('start', 0), tr.get('end', tr['dur'])
@@ -306,7 +312,7 @@ if os.path.exists(OLP):
 for iid in LN: LN[iid].sort(key=lambda o: (o[0], o[1]))
 if LN: doc['lines'] = {x['id']: LN[x['id']] for x in IT if x['id'] in LN}
 if LN and not meta.get('alignment') == 'repeat-search': doc['once'] = True   # timed verse by verse: each line is sung once, in order, within its verse (the app's lineStarts)
-if meta.get('to_hear_only'): doc['to_hear_only'] = True   # the to-hear list is a fixed sample: the app does not add verses it moves
+if meta.get('to_hear_only') or ASKED is not None: doc['to_hear_only'] = True   # the to-hear list is a fixed sample (or the starts asked): the app does not add verses it moves
 if check: doc['to_hear'] = check
 guess = [x['id'] for x in IT if x['id'] in at and x['id'] not in heard and x['id'] not in own_ids]
 if guess: doc['filled'] = guess   # starts only guessed by text length (never heard): guessed again around the owner's times
