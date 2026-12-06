@@ -12,7 +12,7 @@ const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&': '&amp
 // shown so: each Devanagari or Gurmukhi number on the page is written in Latin digits as it appears (a digit inside a word,
 // the pluta ३ of ओ३म्, stays); a textarea keeps what it holds, so a correction or a note is saved as written
 const DEV = n => String(n);
-const LATD = /(^|[^\u0900-\u0963\u0971-\u097F\u0A00-\u0A65\u0A70-\u0A7F])([०-९੦-੯]+)/g;
+const LATD = /(^|[^\u0900-\u0963\u0966-\u097F\u0A00-\u0A7F])([०-९੦-੯]+)/g;   // a run of digits after a letter stays whole (Chandogya 2.24.12: आ३३ had shown आ३3)
 const LAT = s => s.replace(LATD, (m, a, d) => a + d.replace(/[०-९੦-੯]/g, c => { const k = c.charCodeAt(0); return String(k >= 0x0A66 ? k - 0x0A66 : k - 0x0966); }));
 function latNode(root){
   if (root.nodeType === 3){ if (!root.parentNode || root.parentNode.closest('textarea,script,style')) return; const v = LAT(root.data); if (v !== root.data) root.data = v; return; }
