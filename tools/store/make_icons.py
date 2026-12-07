@@ -45,7 +45,7 @@ async def main():
           img{{width:300px;height:300px;flex:none}}h1{{font:700 76px/1.15 D,L,serif;color:{INDIGO};margin:0 0 22px}}h1 span{{font-family:L,serif;font-weight:600}}
           p{{margin:0 0 14px;font-size:31px;line-height:1.35}}.hi{{font-family:D,serif}}.free{{color:#C9741C;font-weight:600;margin-top:22px}}</style>
           <img src="data:image/png;base64,{icon}"><div><h1>शास्त्र · <span>Scriptures</span></h1>
-          <p class="hi" style="font-size:27px;white-space:nowrap">श्रीरामचरितमानस · सुन्दरकाण्ड · हनुमान चालीसा · उपनिषद् · आरती</p>
+          <p class="hi" style="font-size:40px;white-space:nowrap">रामचरितमानस · वेद · पुराण · उपनिषद् · गुरबाणी</p>
           <p>Text, Hindi and English meanings, the meaning of every word, recitation audio</p>
           <p class="free"><span class="hi">निःशुल्क, बिना विज्ञापन</span> · Free, no ads</p></div>""")
         await pg.evaluate("document.fonts.ready"); await pg.wait_for_timeout(500)
