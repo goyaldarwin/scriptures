@@ -1324,8 +1324,12 @@ function markLine(i, k, isEnd){
     if (!o){ const sl = lineStarts(i, t), s0 = sl ? sl[k] : (k === 0 ? vs : null);   // its start as the page has it becomes yours
       if (s0 == null || s0 >= sec){ toast(T('पहले ⏱ से इस पंक्तिकी शुरुआत लगाएँ', 'Mark this line’s start first (⏱)')); return; }
       o = [t, Math.round(s0 * 10) / 10, k, null]; L.push(o); }
-    o[3] = sec;
-    if (k + 1 < IT[i].v.length && !L.some(x => x[0] === t && x[2] === k + 1 && x[1] >= o[1])) L.push([t, sec, k + 1, null]);   // ⏹ also starts the next line
+    const was = o[3]; o[3] = sec;
+    // ⏹ also starts the next line; ⏹ tapped again moves the start it gave the next line with the end (the owner, Shabad 13.1:
+    // the end was corrected, but the next line kept starting at the first ⏹, so the line went on being left at its old end)
+    const nx = was != null && L.find(x => x !== o && x[0] === t && x[2] === k + 1 && Math.abs(x[1] - was) < 0.05);
+    if (nx){ if (nx[3] == null || nx[3] > sec) nx[1] = sec; }
+    else if (k + 1 < IT[i].v.length && !L.some(x => x[0] === t && x[2] === k + 1 && x[1] >= o[1])) L.push([t, sec, k + 1, null]);
   }
   L.sort((x, y) => x[0] - y[0] || x[1] - y[1]);
   const LS = S.timing.lines[tkey()] = S.timing.lines[tkey()] || {}; LS[id] = L;
