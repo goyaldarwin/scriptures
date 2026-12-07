@@ -1131,6 +1131,12 @@ async def main():
         await ev("ytInfo.t = window.__lts + 1.3")
         await pg.click('#v' + str(await ev('window.__lt')) + ' [data-a=lend][data-k="3"]', timeout=3000)
         lt2 = await ev("""(() => { const id = IT[window.__lt].id, L = myLines()[id]; return [JSON.stringify(L.map(o => [o[2], o[3] != null])), L[1] && L[1][1] === L[0][3]]; })()""")
+        # ⏹ tapped again, later: the end moves, and the next line's start (given by the first ⏹) moves with it (the owner, Shabad 13.1)
+        await ev("window.__e1 = myLines()[IT[window.__lt].id][0][3]; ytInfo.t = window.__lts + 2.6; ytInfo.at = performance.now()")
+        await pg.click('#v' + str(await ev('window.__lt')) + ' [data-a=lend][data-k="3"]', timeout=3000)
+        lt2b = await ev("""(() => { const i = window.__lt, L = myLines()[IT[i].id]; return [L.length, L[0][3] === L[1][1], L[0][3] > window.__e1 + 0.5, Math.abs(lineStarts(i, PL.t)[4] - L[1][1]) < 0.05]; })()""")
+        check('⏹ tapped again moves the line\'s end and the next line\'s start with it', lt2b == [2, True, True, True], lt2b)
+        await pg.click('#v' + str(await ev('window.__lt')) + ' [data-a=tundo]', timeout=3000)
         await pg.click('#v' + str(await ev('window.__lt')) + ' [data-a=tundo]', timeout=3000)
         lt3 = await ev("""(() => { const i = window.__lt, id = IT[i].id, r = [JSON.stringify(myLines()[id].map(o => [o[2], o[3]]))];
             const wo = window.open; let u = ''; window.open = x => { u = x; }; sendStarts(); window.open = wo; const body = decodeURIComponent(u.split('&body=')[1] || '');
