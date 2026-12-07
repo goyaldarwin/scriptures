@@ -83,7 +83,10 @@ HOST = json.load(open(os.path.join(ROOT, 'apps', 'app.json')))['host']
 SHARE_DESC = 'श्रीरामचरितमानस, सुन्दरकाण्ड, हनुमान चालीसा, उपनिषद्, आरती — मूल पाठ, अर्थ, शब्दार्थ और ऑडियो। निःशुल्क। · Shri Ramcharitmanas, Sundarkand, Hanuman Chalisa, Upanishads, aartis: the text, Hindi and English meanings, the meaning of every word, recitation audio. Free, no ads.'
 OG = ('<meta property="og:type" content="website"><meta property="og:site_name" content="शास्त्र · Scriptures"><meta property="og:title" content="शास्त्र · Scriptures">'
       '<meta property="og:description" content="' + SHARE_DESC + '"><meta property="og:image" content="https://' + HOST + '/app/share-card.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">'
-      '<meta property="og:url" content="https://' + HOST + '/"><meta name="description" content="' + SHARE_DESC + '">\n')
+      '<meta property="og:url" content="https://' + HOST + '/"><meta name="description" content="' + SHARE_DESC + '">'
+      # the one address of the library for search engines: /, /index.html, ?w=<work> and the /get link (which only sends a
+      # visitor on) are the same page; without it Google reported "Duplicate without user-selected canonical"
+      '<link rel="canonical" href="https://' + HOST + '/">\n')
 head = OG + '<link rel="manifest" href="manifest.json"><link rel="icon" href="app/icon.svg"><link rel="apple-touch-icon" href="app/apple-touch-icon.png"><link rel="stylesheet" href="' + VF + '"><link rel="stylesheet" href="' + VCSS + '">\n'
 html = tpl.replace(m.group(0), head).replace('/*BUNDLE*/\n', '').replace('<script>\n/*APP*/\n</script>', '<script src="' + VJS + '"></script>')
 open(os.path.join(SITE, 'index.html'), 'w').write(html)

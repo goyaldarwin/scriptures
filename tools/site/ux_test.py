@@ -259,6 +259,10 @@ async def main():
             check(f'{tag}: reader opens with verses', nv > 0, nv)
             hdr = await ev("document.querySelector('#rMid').innerText")
             check(f'{tag}: the bottom bar names where you are', len(hdr.strip()) > 2, hdr.replace('\n', ' / '))
+            # the bottom bar fits the screen and where you are stays in its middle, with or without a part before or after, however
+            # long the names (the owner: Aparadh Kshamapan Stotram pushed "Devi Suktam" off the screen)
+            fb = await ev("(() => { const w = document.querySelector('#reader .navbar .wrap'), m = document.querySelector('#rMid').getBoundingClientRect(), n = document.querySelector('#rNext').getBoundingClientRect(); return [w.scrollWidth <= w.clientWidth + 1, n.right <= innerWidth + 1, Math.abs((m.left + m.right) / 2 - innerWidth / 2) < 3]; })()")
+            check(f'{tag}: the bottom bar fits the screen, where you are in its middle', fb == [True, True, True], fb)
             # text size: A+ and A− change it and keep the reader at the same verse
             at = await ev("topVisibleItem()"); sz = await ev("S.settings.size")
             await (await pg.query_selector('#rBigger')).click(); await pg.wait_for_timeout(500)
@@ -1125,6 +1129,12 @@ async def main():
         await ev("ytInfo.t = window.__lts + 1.3")
         await pg.click('#v' + str(await ev('window.__lt')) + ' [data-a=lend][data-k="3"]', timeout=3000)
         lt2 = await ev("""(() => { const id = IT[window.__lt].id, L = myLines()[id]; return [JSON.stringify(L.map(o => [o[2], o[3] != null])), L[1] && L[1][1] === L[0][3]]; })()""")
+        # ⏹ tapped again, later: the end moves, and the next line's start (given by the first ⏹) moves with it (the owner, Shabad 13.1)
+        await ev("window.__e1 = myLines()[IT[window.__lt].id][0][3]; ytInfo.t = window.__lts + 2.6; ytInfo.at = performance.now()")
+        await pg.click('#v' + str(await ev('window.__lt')) + ' [data-a=lend][data-k="3"]', timeout=3000)
+        lt2b = await ev("""(() => { const i = window.__lt, L = myLines()[IT[i].id]; return [L.length, L[0][3] === L[1][1], L[0][3] > window.__e1 + 0.5, Math.abs(lineStarts(i, PL.t)[4] - L[1][1]) < 0.05]; })()""")
+        check('⏹ tapped again moves the line\'s end and the next line\'s start with it', lt2b == [2, True, True, True], lt2b)
+        await pg.click('#v' + str(await ev('window.__lt')) + ' [data-a=tundo]', timeout=3000)
         await pg.click('#v' + str(await ev('window.__lt')) + ' [data-a=tundo]', timeout=3000)
         lt3 = await ev("""(() => { const i = window.__lt, id = IT[i].id, r = [JSON.stringify(myLines()[id].map(o => [o[2], o[3]]))];
             const wo = window.open; let u = ''; window.open = x => { u = x; }; sendStarts(); window.open = wo; const body = decodeURIComponent(u.split('&body=')[1] || '');
@@ -1645,6 +1655,11 @@ async def main():
         # ⓘ About this work: under the title, with the work's language and length
         ab = await ev("(async () => { await openWork('ramraksha', true); show('home'); $('#hAbout').click(); await new Promise(r => setTimeout(r, 300)); const t = $('#sheetBody').innerText; closeSheet(); return t; })()")
         check('About this work shows the language and length', ('Sanskrit' in ab or 'संस्कृत' in ab) and ('verses' in ab or 'पद' in ab), ab[:120])
+        # About this work ends with Share <work>, filled as Open; its link names the work by its place in links.json "w"
+        sw_ = await ev("""(async () => { await openWork('ramraksha', true); show('home'); $('#hAbout').click(); await new Promise(r => setTimeout(r, 300));
+            const b = $('#abShare'), cls = b ? b.className : '', txt = b ? b.textContent : ''; let sent = null; const ns = navigator.share; navigator.share = o => { sent = o.text; return Promise.resolve(); };
+            if (b) b.click(); await new Promise(r => setTimeout(r, 400)); navigator.share = ns; closeSheet(); const G = await getJSON('links'); return [cls, txt, sent, (G.w || []).indexOf('ramraksha') + 1]; })()""")
+        check('About this work ends with Share <work>, filled as Open, sharing its name and its link (s.craadle.org/w<n> or ?w=)', sw_[0] == 'btn' and sw_[1].endswith(await ev("TT(W.title)")) and sw_[2] is not None and (sw_[2].endswith('/w' + str(sw_[3])) or sw_[2].endswith('?w=ramraksha')) and sw_[3] > 0, sw_)
         # the work's page: two lines of its introduction, then About this work; a plan shows its progress as a bar; a vishram's number marks it done and back
         wp = await ev("""(async () => { await openWork('manas', true); WS().org = 'M'; show('home'); await new Promise(r => setTimeout(r, 300));
             const d = DONE(ME(), 'M'), had = Object.assign({}, d); for (const k in d) delete d[k]; d[1] = 1; save(); renderHome();

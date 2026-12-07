@@ -71,6 +71,8 @@ def main():
             A, B = a.get(k) or [], b.get(k) or []
             ok = len(B) >= len(A) and all(x == y for x, y in zip(A[:-1], B)) and (not A or (B[len(A) - 1][:2] == A[-1][:2] and B[len(A) - 1][2] >= A[-1][2]))
             if not ok: bad.append(f'links-global.json → {k}: a published library-wide number would name another verse or part (runs are only added, and only the last one grows)')
+        A, B = a.get('w') or [], b.get('w') or []
+        if B[:len(A)] != A: bad.append('links-global.json → w: a published work number would name another work (works are only added)')
     if bad:
         print('FAIL: ids that readers\' bookmarks, notes, places and audio times point at would be lost:'); [print('  ' + b) for b in bad]; sys.exit(1)
     print(f'history check: every work, every partition and all {n} verse ids of {ref} are still here (or renamed / removed on purpose)')
