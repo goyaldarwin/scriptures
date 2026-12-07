@@ -999,15 +999,17 @@ async def main():
         # <site>/get: a chat app's card (title, description, icon); an Android phone goes on to the Play Store, anything else to the site
         card = await ev("Promise.all([fetch('get/').then(r => r.text()), fetch('app/share-card.png').then(r => r.ok)]).then(([h, img]) => img && ['og:title', 'og:description', 'og:image'].every(k => h.includes('property=\"' + k + '\"')) && h.includes('share-card.png'))")
         dest = {}
-        for ua, tag in (('Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 Chrome/130 Mobile Safari/537.36', 'android'), ('Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Mobile/15E148', 'iphone')):
+        AND = 'Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 Chrome/130 Mobile Safari/537.36'
+        for ua, tag in ((AND, 'android'), ('Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Mobile/15E148', 'iphone'), (AND, 'in-app')):
             cx = await b.new_context(user_agent=ua); gp = await cx.new_page(); seen = []
+            if tag == 'in-app': await gp.add_init_script("window.matchMedia = q => ({matches: /standalone/.test(q), addEventListener(){}, removeEventListener(){}})")   # opened inside the Android app
             async def to_store(r): seen.append(r.request.url); await r.abort()   # the store itself is never opened
             await gp.route('https://play.google.com/**', to_store)
             try: await gp.goto(url + 'get/', wait_until='domcontentloaded'); await gp.wait_for_timeout(800)
             except Exception: pass
             dest[tag] = 'play' if seen and 'org.craadle.scriptures.hinduism' in seen[0] else 'site' if gp.url == url else gp.url
             await cx.close()
-        check('<site>/get: a link card for chat apps (picture app/share-card.png); Android goes to the Play Store, an iPhone to the website', [card, dest.get('android'), dest.get('iphone')] == [True, 'play', 'site'], [card, dest])
+        check('<site>/get: a link card for chat apps (picture app/share-card.png); Android goes to the Play Store, an iPhone to the website, and inside the app to the library, never the store', [card, dest.get('android'), dest.get('iphone'), dest.get('in-app')] == [True, 'play', 'site', 'site'], [card, dest])
         ft = await ev("""(async () => { await openWork('manas', true); show('home'); openReader('k', 30); await new Promise(r => setTimeout(r, 500));
             document.querySelector('#rMid').click(); await new Promise(r => setTimeout(r, 300)); const ok = document.querySelector('#sheet').classList.contains('on') && !!document.querySelector('#sheetBody .secs [data-to]'); closeSheet(); return ok; })()""")
         check('reader: tapping the footer opens the section picker', ft)
