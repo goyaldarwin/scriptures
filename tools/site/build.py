@@ -80,7 +80,7 @@ hv = lambda name: hashlib.sha1(open(os.path.join(APPD, name), 'rb').read()).hexd
 VJS, VCSS, VF = 'app/app.js?v=' + hv('app.js'), 'app/style.css?v=' + hv('style.css'), 'app/fonts.css?v=' + hv('fonts.css')
 # the card a chat app (WhatsApp …) shows under a shared link to the site: title, description and icon (Open Graph)
 HOST = json.load(open(os.path.join(ROOT, 'apps', 'app.json')))['host']
-SHARE_DESC = 'श्रीरामचरितमानस, सुन्दरकाण्ड, हनुमान चालीसा, उपनिषद्, आरती — मूल पाठ, अर्थ, शब्दार्थ और ऑडियो। निःशुल्क। · Shri Ramcharitmanas, Sundarkand, Hanuman Chalisa, Upanishads, aartis: the text, Hindi and English meanings, the meaning of every word, recitation audio. Free, no ads.'
+SHARE_DESC = 'Shri Ramcharitmanas, Vedas, Puranas, Upanishads, Gurbani'   # the line under a shared link's card: the shelves, English only (the owner; the picture carries the Hindi)
 OG = ('<meta property="og:type" content="website"><meta property="og:site_name" content="शास्त्र · Scriptures"><meta property="og:title" content="शास्त्र · Scriptures">'
       '<meta property="og:description" content="' + SHARE_DESC + '"><meta property="og:image" content="https://' + HOST + '/app/share-card.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">'
       '<meta property="og:url" content="https://' + HOST + '/"><meta name="description" content="' + SHARE_DESC + '">'
@@ -176,7 +176,10 @@ os.makedirs(os.path.join(SITE, 'get'), exist_ok=True)
 open(os.path.join(SITE, 'get', 'index.html'), 'w').write('<!doctype html>\n<html lang="hi" translate="no"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
     '<meta name="google" content="notranslate"><title>शास्त्र · Scriptures</title>' + OG.replace('content="https://' + HOST + '/"', 'content="https://' + HOST + '/get"') +
     '<script>const S=' + json.dumps(_stores) + ',I=' + json.dumps(_istores) + ',a=new URLSearchParams(location.search).get("app"),s=S[a]||Object.values(S)[0],i=I[a]||Object.values(I)[0],u=navigator.userAgent;'
-    'location.replace(/Android/i.test(u)&&s?s:/iPhone|iPad|iPod/i.test(u)&&i?i:"/");</script></head>'
+    # opened inside the app (it holds the library's links, /get too): the library itself, never the store (the owner: a friend
+    # who tapped /get after installing saw the app open, go to the Play Store and back, flickering, until it settled)
+    'let p=false;try{p=/^android-app:\\/\\//.test(document.referrer)||matchMedia("(display-mode: standalone)").matches||matchMedia("(display-mode: fullscreen)").matches}catch(e){}'
+    'location.replace(p?"/":/Android/i.test(u)&&s?s:/iPhone|iPad|iPod/i.test(u)&&i?i:"/");</script></head>'
     '<body style="font-family:serif;text-align:center;padding:40px 16px"><p><a href="/">शास्त्र · Scriptures</a></p>' +
     ''.join('<p><a href="' + u + '">Android</a></p>' for u in list(_stores.values())[:1]) + ''.join('<p><a href="' + u + '">iPhone</a></p>' for u in list(_istores.values())[:1]) + '</body></html>\n')
 # the site's own address (GitHub Pages custom domain): apps/app.json host; DNS CNAME <host> → goyaldarwin.github.io (Cloudflare, DNS only)
