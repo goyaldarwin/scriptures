@@ -2270,7 +2270,7 @@ function aboutWork(id){
   openSheet('<div class="about"><h2>' + esc(TT(nd.title || (W && W.title))) + '</h2>' + (by.some(Boolean) ? '<p class="muted small">' + esc(by.filter(Boolean).join(' · ')) + '</p>' : '')
     + intro.map(p => '<p>' + esc(p) + '</p>').join('') + facts
     + '<div class="acts">' + (here ? '' : '<button class="btn" id="abOpen">' + T('पढ़ें', 'Open') + ' ›</button>') +
-      '<button class="btn" id="abShare">' + esc(T('साझा करें: ', 'Share ') + TT(nd.title || (W && W.title))) + '</button></div></div>');   // Share <work>, filled as Open (the owner), worded as Share <part>
+      '<button class="btn" id="abShare">' + esc(T('साझा करें: ', 'Share ') + TT(nd.title || (W && W.title))) + '<svg><use href="#i-share"/></svg></button></div></div>');   // Share <work>, filled as Open (the owner), worded as Share <part>; its share icon after the words, as Open has › (the owner)
   if ($('#abOpen')) $('#abOpen').onclick = () => { closeSheet(); openWork(id); };
   $('#abShare').onclick = () => shareWork(id);
 }

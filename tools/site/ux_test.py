@@ -997,7 +997,7 @@ async def main():
         await ev("delete navigator.share")
         check('☰ › Share the app shares a description and one link, <site>/get', sh == [True, 1, True], sh)
         # <site>/get: a chat app's card (title, description, icon); an Android phone goes on to the Play Store, anything else to the site
-        card = await ev("Promise.all([fetch('get/').then(r => r.text()), fetch('app/share-card.png').then(r => r.ok)]).then(([h, img]) => img && ['og:title', 'og:description', 'og:image'].every(k => h.includes('property=\"' + k + '\"')) && h.includes('share-card.png') && h.includes('property="og:description" content="Shri Ramcharitmanas, Vedas, Puranas, Upanishads, Gurbani"'))")
+        card = await ev("Promise.all([fetch('get/').then(r => r.text()), fetch('app/share-card.png').then(r => r.ok)]).then(([h, img]) => img && ['og:title', 'og:description', 'og:image'].every(k => h.includes('property=\"' + k + '\"')) && h.includes('share-card.png') && h.includes('property=\"og:description\" content=\"Shri Ramcharitmanas, Vedas, Puranas, Upanishads, Gurbani\"'))")
         dest = {}
         AND = 'Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 Chrome/130 Mobile Safari/537.36'
         for ua, tag in ((AND, 'android'), ('Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Mobile/15E148', 'iphone'), (AND, 'in-app')):
@@ -1659,9 +1659,9 @@ async def main():
         check('About this work shows the language and length', ('Sanskrit' in ab or 'संस्कृत' in ab) and ('verses' in ab or 'पद' in ab), ab[:120])
         # About this work ends with Share <work>, filled as Open; its link names the work by its place in links.json "w"
         sw_ = await ev("""(async () => { await openWork('ramraksha', true); show('home'); $('#hAbout').click(); await new Promise(r => setTimeout(r, 300));
-            const b = $('#abShare'), cls = b ? b.className : '', txt = b ? b.textContent : ''; let sent = null; const ns = navigator.share; navigator.share = o => { sent = o.text; return Promise.resolve(); };
-            if (b) b.click(); await new Promise(r => setTimeout(r, 400)); navigator.share = ns; closeSheet(); const G = await getJSON('links'); return [cls, txt, sent, (G.w || []).indexOf('ramraksha') + 1]; })()""")
-        check('About this work ends with Share <work>, filled as Open, sharing its name and its link (s.craadle.org/w<n> or ?w=)', sw_[0] == 'btn' and sw_[1].endswith(await ev("TT(W.title)")) and sw_[2] is not None and (sw_[2].endswith('/w' + str(sw_[3])) or sw_[2].endswith('?w=ramraksha')) and sw_[3] > 0, sw_)
+            const b = $('#abShare'), cls = b ? b.className : '', txt = b ? b.textContent : '', ic = !!(b && b.lastElementChild && b.lastElementChild.matches('svg') && b.lastElementChild.querySelector('use[href="#i-share"]') && b.lastElementChild.getBoundingClientRect().width > 0); let sent = null; const ns = navigator.share; navigator.share = o => { sent = o.text; return Promise.resolve(); };
+            if (b) b.click(); await new Promise(r => setTimeout(r, 400)); navigator.share = ns; closeSheet(); const G = await getJSON('links'); return [cls, txt, sent, (G.w || []).indexOf('ramraksha') + 1, ic]; })()""")
+        check('About this work ends with Share <work>, filled as Open, the share icon after its words as Open has ›, sharing its name and its link (s.craadle.org/w<n> or ?w=)', sw_[0] == 'btn' and sw_[1].endswith(await ev("TT(W.title)")) and sw_[2] is not None and (sw_[2].endswith('/w' + str(sw_[3])) or sw_[2].endswith('?w=ramraksha')) and sw_[3] > 0 and sw_[4], sw_)
         # the work's page: two lines of its introduction, then About this work; a plan shows its progress as a bar; a vishram's number marks it done and back
         wp = await ev("""(async () => { await openWork('manas', true); WS().org = 'M'; show('home'); await new Promise(r => setTimeout(r, 300));
             const d = DONE(ME(), 'M'), had = Object.assign({}, d); for (const k in d) delete d[k]; d[1] = 1; save(); renderHome();
