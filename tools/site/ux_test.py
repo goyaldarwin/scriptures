@@ -259,6 +259,10 @@ async def main():
             check(f'{tag}: reader opens with verses', nv > 0, nv)
             hdr = await ev("document.querySelector('#rMid').innerText")
             check(f'{tag}: the bottom bar names where you are', len(hdr.strip()) > 2, hdr.replace('\n', ' / '))
+            # the bottom bar fits the screen and where you are stays in its middle, with or without a part before or after, however
+            # long the names (the owner: Aparadh Kshamapan Stotram pushed "Devi Suktam" off the screen)
+            fb = await ev("(() => { const w = document.querySelector('#reader .navbar .wrap'), m = document.querySelector('#rMid').getBoundingClientRect(), n = document.querySelector('#rNext').getBoundingClientRect(); return [w.scrollWidth <= w.clientWidth + 1, n.right <= innerWidth + 1, Math.abs((m.left + m.right) / 2 - innerWidth / 2) < 3]; })()")
+            check(f'{tag}: the bottom bar fits the screen, where you are in its middle', fb == [True, True, True], fb)
             # text size: A+ and A− change it and keep the reader at the same verse
             at = await ev("topVisibleItem()"); sz = await ev("S.settings.size")
             await (await pg.query_selector('#rBigger')).click(); await pg.wait_for_timeout(500)
@@ -1651,6 +1655,11 @@ async def main():
         # ⓘ About this work: under the title, with the work's language and length
         ab = await ev("(async () => { await openWork('ramraksha', true); show('home'); $('#hAbout').click(); await new Promise(r => setTimeout(r, 300)); const t = $('#sheetBody').innerText; closeSheet(); return t; })()")
         check('About this work shows the language and length', ('Sanskrit' in ab or 'संस्कृत' in ab) and ('verses' in ab or 'पद' in ab), ab[:120])
+        # About this work ends with Share <work>, filled as Open; its link names the work by its place in links.json "w"
+        sw_ = await ev("""(async () => { await openWork('ramraksha', true); show('home'); $('#hAbout').click(); await new Promise(r => setTimeout(r, 300));
+            const b = $('#abShare'), cls = b ? b.className : '', txt = b ? b.textContent : ''; let sent = null; const ns = navigator.share; navigator.share = o => { sent = o.text; return Promise.resolve(); };
+            if (b) b.click(); await new Promise(r => setTimeout(r, 400)); navigator.share = ns; closeSheet(); const G = await getJSON('links'); return [cls, txt, sent, (G.w || []).indexOf('ramraksha') + 1]; })()""")
+        check('About this work ends with Share <work>, filled as Open, sharing its name and its link (s.craadle.org/w<n> or ?w=)', sw_[0] == 'btn' and sw_[1].endswith(await ev("TT(W.title)")) and sw_[2] is not None and (sw_[2].endswith('/w' + str(sw_[3])) or sw_[2].endswith('?w=ramraksha')) and sw_[3] > 0, sw_)
         # the work's page: two lines of its introduction, then About this work; a plan shows its progress as a bar; a vishram's number marks it done and back
         wp = await ev("""(async () => { await openWork('manas', true); WS().org = 'M'; show('home'); await new Promise(r => setTimeout(r, 300));
             const d = DONE(ME(), 'M'), had = Object.assign({}, d); for (const k in d) delete d[k]; d[1] = 1; save(); renderHome();
