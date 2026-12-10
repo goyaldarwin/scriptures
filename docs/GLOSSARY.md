@@ -58,6 +58,7 @@ Nothing is called a title.
 | Form | how a recording delivers the text: plain reading or singing |
 | Start | the moment a verse or a line begins in a recording |
 | End | the moment its words stop |
+| Queue | the parts and sections a reader added (a row's ⋮ › Add to queue) to play, in order, after what is playing ends; any ▶ tapped empties it |
 | Lit | a verse is lit while its audio plays: from its own start until the next verse's start |
 | Stage | one job in making the times of a recording (below) |
 | Origin | what set a time: a stage, or the owner |

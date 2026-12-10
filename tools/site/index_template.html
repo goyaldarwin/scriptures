@@ -268,6 +268,7 @@ body.playing #rBody{padding-bottom:150px}
 .rowp .lplay.timed ~ .it .grow{padding-right:66px}   /* room for the time under ▶ */
 .endb .ndur{font-size:13px;color:var(--muted);margin-top:6px;font-variant-numeric:tabular-nums}
 .lplay svg{width:16px;height:16px;fill:var(--indigo);stroke:none}
+.lmore{position:absolute;right:-6px;top:50%;transform:translateY(-50%);width:34px;height:48px;display:grid;place-items:center;color:var(--indigo);z-index:2}.lmore svg{width:20px;height:20px}.rowp .lmore ~ .it .grow{padding-right:28px}.rowp .lplay ~ .lmore ~ .it .grow{padding-right:66px}   /* ⋮ where › was: the row's menu (Share, Play, Add to queue) */
 .navbar{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--surface);border-top:1px solid var(--rule);padding-bottom:env(safe-area-inset-bottom)}
 .navbar .wrap{display:flex;align-items:center;gap:8px;min-height:60px}
 .navbar .mid{flex:1;min-width:0;text-align:center;font-weight:700;font-size:15px;padding:8px;border-radius:12px;overflow-wrap:anywhere}   /* min-width:0: a long name wraps or ends in … rather than pushing the next part off the screen */
@@ -462,6 +463,7 @@ body.gpf #rBody{padding-bottom:120px}body.gpf .toast{bottom:calc(84px + env(safe
  <symbol id="i-recite" viewBox="0 0 24 24"><path d="M12 6.5C10 5 7 4.5 3.5 5v13c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5z"/><path d="M12 6.5v13"/></symbol>
  <symbol id="i-theme" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17A8.5 8.5 0 0 0 12 3.5z" fill="currentColor" stroke="none"/></symbol>
  <symbol id="i-group" viewBox="0 0 24 24"><circle cx="12" cy="7.5" r="3"/><path d="M6.5 19.5c0-3.2 2.5-5.5 5.5-5.5s5.5 2.3 5.5 5.5"/><circle cx="5" cy="10" r="2.2"/><path d="M1.5 18.5c0-2.4 1.5-4.1 3.5-4.1"/><circle cx="19" cy="10" r="2.2"/><path d="M22.5 18.5c0-2.4-1.5-4.1-3.5-4.1"/></symbol>
+ <symbol id="i-queue" viewBox="0 0 24 24"><path d="M4 6h12M4 12h12M4 18h7M17 15v6M14 18h6"/></symbol>
  <symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5.5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="18.5" r="2.5"/><path d="M8.2 10.8l7.6-4.1M8.2 13.2l7.6 4.1"/></symbol>
  <symbol id="i-tour" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M9.6 9.5a2.5 2.5 0 1 1 3.4 2.3c-.6.3-1 .8-1 1.5v.6"/><circle cx="12" cy="16.8" r=".6"/></symbol>
  <symbol id="i-text" viewBox="0 0 24 24"><path d="M4 7V5h16v2M12 5v14M9 19h6"/></symbol><symbol id="i-chev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol><symbol id="i-bin" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></symbol><symbol id="i-dl" viewBox="0 0 24 24"><path d="M12 4v11M7.5 10.5L12 15l4.5-4.5M5 19h14"/></symbol>

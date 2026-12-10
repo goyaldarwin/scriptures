@@ -62,7 +62,7 @@ const LS = 'manas.personal.v1';
 let canStore = true;
 function newProfile(name){ return {id: 'p' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), name, notes: {}, bm: {}, done: {}, gloss: {}, fix: {}}; }
 // a new reader starts in English: English interface and English meaning; हिं adds the Hindi meaning
-function defaults(){ const p = newProfile('Me'); return {v: 2, settings: {ui: 'en', layers: {h: false, e: true, w: false}, tr: false, size: 21, theme: 'light', lightDefault: 1}, src: {}, w: {}, work: null, profiles: [p], active: p.id, show: [p.id]}; }
+function defaults(){ const p = newProfile('Me'); return {v: 2, settings: {ui: 'en', layers: {h: false, e: true, w: false, pa: true}, tr: false, size: 21, theme: 'light', lightDefault: 1}, src: {}, w: {}, work: null, profiles: [p], active: p.id, show: [p.id]}; }
 let S;
 try { S = JSON.parse(localStorage.getItem(LS)); } catch (e) { canStore = false; }
 if (!S || !S.profiles) S = defaults();
@@ -96,6 +96,7 @@ function migrate(){
     S.profiles.forEach(p => { const n = {}; for (const k in p.gloss || {}) n[k.includes(':') ? k : 'awa:' + k] = p.gloss[k]; p.gloss = n; });
     S.v = 3;
   }
+  if (S.settings && S.settings.layers && S.settings.layers.pa === undefined) S.settings.layers.pa = true;   // the Punjabi meaning is on until the reader turns it off (the owner: Gurbani opens with ਪੰ chosen)
   if (S.settings) delete S.settings.rate;   // the playing speed is never kept: every opening starts at 1× (the owner, for elders)
   oneReader(); fillTiming();
 }
@@ -575,7 +576,8 @@ async function persRemove(id){ if (!W) return; try { await persTx('readwrite', s
 /* ---------------- sources: meanings, commentaries and audio ---------------- */
 function srcList(kind){ return ((W.sources || {})[kind] || []).filter(s => s.status !== 'draft' || S.timing.on); }   // a draft recording is heard only while reviewing timings
 // a commentary ("cm") is off until the reader picks one (☰ › More settings › Sources › Commentary); the other kinds start on their first source
-function srcChoice(kind){ const list = srcList(kind); const sel = ((S.src[W.id] || {})[kind]); if (sel === 'off' || (kind === 'cm' && !sel)) return null; return (list.find(s => s.id === sel) || list[0] || null); }
+// a single recording is never Off: its menu is not offered, so Off could not be undone
+function srcChoice(kind){ const list = srcList(kind); const sel = ((S.src[W.id] || {})[kind]); if ((sel === 'off' && !(kind === 'au' && list.length < 2)) || (kind === 'cm' && !sel)) return null; return (list.find(s => s.id === sel) || list[0] || null); }
 // only: 'au' the recording alone (all the work's page needs), 'meanings' the meaning sources alone; nothing: both. The
 // sources are fetched together, not one after another; ALT keeps each kind's sources in their listed order.
 let PREAU = null;   // the recording fetched alongside the work (openWork), taken by loadSources if it is still the one chosen
@@ -1081,7 +1083,7 @@ function readerTap(ev){
   const a = ev.target.closest('[data-a]');
   if (a){
     const act = a.dataset.a;
-    if (act === 'play') playFrom(i, i);   // ▶ beside a verse plays that verse; “Listen from here” keeps going
+    if (act === 'play'){ qClear(); playFrom(i, i); }   // ▶ beside a verse plays that verse; “Listen from here” keeps going
     else if (act === 'tstart' || act === 'tend'){
       if (!PL.on || !ytOK){ toast(T('पहले ऑडियो चलाएँ — फिर जिस पदको सुन रहे हैं उसीके बटन दबाएँ', 'Start the audio first, then tap the buttons of the verse you are hearing')); return; }
       setTime(i, act === 'tstart' ? 1 : 2, nowAt()); if (act === 'tstart'){ flagDone(IT[i].id); save(); } rerenderItem(i);
@@ -1119,7 +1121,7 @@ function itemMenu(i){
   openSheet('<p class="small muted">' + esc(itemLabel(i)) + '</p><div class="menu">' + (hasAu(i) ? '<button data-x="play"><svg><use href="#i-play"/></svg>' + T('यहाँसे सुनें', 'Play from here') + '</button>' : '') + '<button data-x="note"><svg><use href="#i-note"/></svg>' + T('टिप्पणी लिखें', 'Write a note') + '</button>' + '<button data-x="copy"><svg><use href="#i-copy"/></svg>' + T('पद और अर्थ कॉपी करें', 'Copy verse and meaning') + '</button>' + '<button data-x="sv"><svg><use href="#i-share"/></svg>' + T('पद साझा करें', 'Share verse') + '</button>' + (EDITS ? '<button data-x="edit"><svg><use href="#i-edit"/></svg>' + T('पद या अर्थ सुधारें', 'Improve verse or meaning') + '</button>' : '') + (edited ? '<button data-x="revert"><svg><use href="#i-edit"/></svg>' + T('मेरा सुधार हटाएँ (पद लौटाएँ)', 'Remove my correction (restore the verse)') + '</button>' : '') + '</div>');
   $$('#sheetBody [data-x]').forEach(b => b.onclick = () => {
     const x = b.dataset.x; closeSheet();
-    if (x === 'play'){ playFrom(i, R.b); PL.whole = false; PL.endMsg = RNAME() + T(' पूर्ण', ' finished'); }   // to the end of what is open: the kāṇḍa, or the vishram
+    if (x === 'play'){ qClear(); playFrom(i, R.b); PL.whole = false; PL.endMsg = RNAME() + T(' पूर्ण', ' finished'); }   // to the end of what is open: the kāṇḍa, or the vishram
     if (x === 'copy'){ const ks = shownKinds().length ? shownKinds() : capKinds(); const txt = verseOf(i).v.map(sv).join('\n') + ks.map(k => mean(k, i)).filter(Boolean).map(m => '\n\n' + m.x).join(''); (navigator.clipboard ? navigator.clipboard.writeText(txt) : Promise.reject()).then(() => toast(T('कॉपी हो गया', 'Copied'))).catch(() => toast(T('कॉपी नहीं हो सका', 'Could not copy'))); }
     if (x === 'sv') shareLink('v', i);
     if (x === 'note') noteSheet(i, null);
@@ -1166,13 +1168,14 @@ async function linkOf(kind, i, local){   // local: the site's own ?w=&l= link, n
   }
   return SHARE_URL && !local ? SHARE_URL + '/' + W.id + '/' + kind + n : location.origin + location.pathname + '?w=' + encodeURIComponent(W.id) + '&l=' + kind + n;
 }
-async function shareLink(kind, i){
+async function shareLink(kind, i, name){
   let url; try { url = await linkOf(kind, i); } catch (e) {}
+  if (!url && kind === 's') try { url = await linkOf('v', i); } catch (e) {}   // a section without a link of its own: its first verse's
   if (!url){ toast(T('यह लिंक नहीं बन सका', 'Could not make this link')); return; }
   // the message (the owner): a verse's first four lines, a part's name and work; the link on a line of its own. The chat's
   // card says where it is from and carries the meaning, so the message does not repeat it
   const tl = new Set(IT[i].tl || []), lines = verseOf(i).v.filter((l, k) => !tl.has(k)).slice(0, 4).map(sv);
-  const text = (kind === 'v' ? lines.join('\n') : KNAME(IT[i].p) + ' · ' + TT(W.title)) + '\n' + url;
+  const text = (name ? name + ' · ' + TT(W.title) : kind === 'v' ? lines.join('\n') : KNAME(IT[i].p) + ' · ' + TT(W.title)) + '\n' + url;   // a part, a section or a topic: its name and work
   if (NATIVE){ nativeSend({type: 'share', text}); return; }   // the iPhone app: the device's own share sheet
   if (navigator.share) navigator.share({text}).catch(() => {});   // the link inside the text: a url apart would be joined to it on one line
   else (navigator.clipboard ? navigator.clipboard.writeText(text) : Promise.reject()).then(() => toast(T('लिंक कॉपी हो गया', 'Link copied'))).catch(() => toast(T('कॉपी नहीं हो सका', 'Could not copy')));
@@ -1187,14 +1190,35 @@ async function shareWork(id){
   if (navigator.share) navigator.share({text}).catch(() => {});
   else (navigator.clipboard ? navigator.clipboard.writeText(text) : Promise.reject()).then(() => toast(T('लिंक कॉपी हो गया', 'Link copied'))).catch(() => toast(T('कॉपी नहीं हो सका', 'Could not copy')));
 }
-// a long press on a part's row (the owner): its name, how much and how long, then ▶ Play and Share <part>
-function partSheet(k, a, b, li){
-  const ds = li && li.querySelector('.ds') ? li.querySelector('.ds').textContent : '', dur = li && li.querySelector('.ldur') ? li.querySelector('.ldur').textContent : '';
-  openSheet('<h2>' + esc(KNAME(k)) + '</h2>' + (ds || dur ? '<p class="small muted">' + esc([ds, dur].filter(Boolean).join(' · ')) + '</p>' : '') + '<div class="menu">' +
-    (firstAu(a, b) != null ? '<button data-x="pplay"><svg><use href="#i-play"/></svg>' + T('सुनें', 'Play') + '</button>' : '') +
-    '<button data-x="pshare"><svg><use href="#i-share"/></svg>' + esc(T('साझा करें: ', 'Share ') + KNAME(k)) + '</button></div>');
-  $$('#sheetBody [data-x]').forEach(x => x.onclick = () => { closeSheet(); if (x.dataset.x === 'pplay') playRange('k', a, b); else shareLink('p', a); });
+// a part's or a section's row: its ⋮ (or a long press on the row) opens a sheet with its name, how much and how long, then
+// Share <name>, ▶ Play and Add to queue (the owner, in that order); Play and Add to queue only where it has a recording.
+// share: [kind, verse] of its link — a part 'p', a section 's', or a stretch that is neither (a topic) by its first verse 'v'
+function rowSheet(name, a, b, share, li){
+  const ds = li && li.querySelector('.ds') ? li.querySelector('.ds').textContent : '', dur = li && li.querySelector('.ldur') ? li.querySelector('.ldur').textContent : '', au = firstAu(a, b) != null;
+  openSheet('<h2>' + esc(name) + '</h2>' + (ds || dur ? '<p class="small muted">' + esc([ds, dur].filter(Boolean).join(' · ')) + '</p>' : '') + '<div class="menu">' +
+    '<button data-x="rshare"><svg><use href="#i-share"/></svg>' + esc(T('साझा करें: ', 'Share ') + name) + '</button>' +
+    (au ? '<button data-x="rplay"><svg><use href="#i-play"/></svg>' + T('सुनें', 'Play') + '</button><button data-x="rqueue"><svg><use href="#i-queue"/></svg>' + T('कतारमें जोड़ें', 'Add to queue') + '</button>' : '') + '</div>');
+  $$('#sheetBody [data-x]').forEach(x => x.onclick = () => { closeSheet(); const d = x.dataset.x;
+    if (d === 'rplay') playRange('k', a, b); else if (d === 'rqueue') queueAdd(a, b, name); else shareLink(share[0], share[1], name); });
 }
+// the queue (the owner: queue up parts before a walk, and keep the phone in the pocket): what is queued plays, in order, after
+// what is playing ends (Repeat first: with Repeat on, the queue waits); any ▶ the reader taps — Play all, a row's ▶, a verse's ▶,
+// Play from here, Play here — plays at once and empties it, and so does stopping (✕, another work); a step (⏮ ⏭) keeps it.
+// Only the open work's parts and sections: another work would be loaded mid-play. Nothing playing: it plays now.
+// what a row's menu is about: a part (its link 'p'), else a section that starts there ('s'), else a topic, by its first verse
+function rowMenu(a, el){
+  const li = el.closest('li');
+  if (el.dataset.part != null){ const k = +el.dataset.part; rowSheet(KNAME(k), a, +el.dataset.pb, ['p', a], li); return; }
+  const b = +el.dataset.sb, name = el.dataset.name, pg = PAGES[itemPage[a]];
+  rowSheet(name, a, b, pg && pg.from === a && hasSec(pg) ? ['s', a] : ['v', a], li);
+}
+function qClear(){ PL.q = []; }
+function queueAdd(a, b, name){
+  if (!PL.on || GP.role === 'follow'){ playRange('k', a, b); return; }
+  PL.q.push({a, b, name}); pSub();
+  toastLight(T(name + ' कतारमें जुड़ा · आगे ' + DEV(PL.q.length), name + ' added to queue · ' + PL.q.length + ' up next'));
+}
+function qNext(){ while (PL.q.length){ const x = PL.q.shift(); if (playRange('k', x.a, x.b, true)) return true; } return false; }
 // opening a link: the verse lit, the section at its first verse, the part at its start with "▶ Play <part>"
 async function openLink(l){
   const m = /^([vsp])([0-9]+)$/.exec(l || ''); if (!m) return false;
@@ -1221,7 +1245,7 @@ async function appBar(){
 
 /* ---------------- audio from YouTube: hands-free recitation ---------------- */
 let AUT = [], ytVid = '', ytOK = false, ytInfo = {t: 0, st: -1, d: 0}, ytWait = null;
-let PL = {on: false, t: -1, end: null, cur: -1, loop: false, from: null};   // loop: Repeat (🔁 in the player); from: the first verse of what was asked
+let PL = {on: false, t: -1, end: null, cur: -1, loop: false, from: null, q: []};   // loop: Repeat (🔁 in the player); from: the first verse of what was asked; q: the queue, [{a, b, name}]
 // group paath (its section is before boot): the relay's address (apps/app.json → "group", written in by build.py) and this device's part in one
 const GROUP_URL = window.__GROUP_URL || '%GROUP_URL%'.replace(/^%.*%$/, '');
 const GPK = 'scriptures.group.v1';        // this device's sitting (role, code, key, mode, sound), so a refresh stays in it
@@ -1256,7 +1280,7 @@ $('#pToHear').onclick = () => {
   const ids = toHearIds(); if (!ids.length){ syncToHear(); return; }
   const cur = PL.on && PL.cur >= 0 ? PL.cur : topVisibleItem(), i = ids.find(k => k > cur) ?? ids[0];
   jumpTo(i); const el = document.getElementById('v' + i); if (el){ el.classList.remove('flash'); void el.offsetWidth; el.classList.add('flash'); }
-  playFrom(i);
+  qClear(); playFrom(i);
 };
 $('#pStep').onclick = () => { S.timing.step = STEPS[(STEPS.indexOf(step()) + 1) % STEPS.length]; save(); syncStep(); toast('− / + = ' + step() + ' s'); };
 function step(){ return S.timing.step || 0.5; }
@@ -1547,8 +1571,8 @@ function playLabel(i){ const it = IT[i], c = CIT(it), wd = W.cite && W.cite.word
 // where a verse is, around its label: the part (in a work of several) and a named section ("Uttar Kand · Closing", "Namaskarashtak")
 function placeOf(i){ const p = PAGES[itemPage[i]]; return joinPlace([PARTS.length > 1 ? KNAME(IT[i].p) : '', SECN(p.s)]); }
 // the player's small line: outside the reader it says the label can be tapped (“Go to verse ›”); in the reader, nothing
-function pSub(){ const out = CURVIEW !== 'reader', g = GP.role ? gpSub() : '', sp = RATE() !== 1 && GP.role !== 'follow' ? T('गति ', 'Speed ') + RATE() + '×' : '', lp = PL.loop && GP.role !== 'follow' ? T('दोहराव', 'Repeat') : '';   // a speed other than 1× is named (the owner: seen, so never a mystery)
-  $('#pTrack').textContent = g || [lp, sp, out ? T('पदपर जाएँ ›', 'Go to verse ›') : ''].filter(Boolean).join(' · '); $('#pInfo').classList.toggle('go', out);
+function pSub(){ const out = CURVIEW !== 'reader', g = GP.role ? gpSub() : '', sp = RATE() !== 1 && GP.role !== 'follow' ? T('गति ', 'Speed ') + RATE() + '×' : '', lp = PL.loop && GP.role !== 'follow' ? T('दोहराव', 'Repeat') : '', nq = PL.q.length && GP.role !== 'follow' ? T('आगे: ', 'Next: ') + PL.q[0].name + (PL.q.length > 1 ? ' +' + DEV(PL.q.length - 1) : '') : '';   // a speed other than 1× is named (the owner: seen, so never a mystery)
+  $('#pTrack').textContent = g || [lp, sp, nq, out ? T('पदपर जाएँ ›', 'Go to verse ›') : ''].filter(Boolean).join(' · '); $('#pInfo').classList.toggle('go', out);
   $('#pInfo').setAttribute('aria-label', T('चल रहे पदपर जाएँ', 'Go to the verse playing')); }
 function playingName(){ return (R.org === 'k' ? KNAME(R.n) : GROUP[R.org] ? GNAME(R.org) : TT(PLAN[R.org].name) + ' · ' + VN(R.n)) + ' · ' + TT(SRC.au.meta.title); }   // the speed has its own button in the bar
 // Fine-tuning preview: after − / + on a start, the first 2 s of the verse play from the new start; on an
@@ -1613,6 +1637,7 @@ function onEnded(){
   if (more != null && !PL.one){ const whole = PL.whole, msg = PL.endMsg, cur = PL.cur; playFrom(cur, PL.end, more); PL.whole = whole; PL.endMsg = msg; return; }
   if (nx == null && PL.loop){ loopAgain(); return; }
   if (nx != null){ if (!g && nx > tr.li + 1) toastLight(T('आगेके अंशकी रिकॉर्डिंग नहीं है — अगली रिकॉर्डिंगसे जारी', 'No recording for the next part — continuing with the next one')); const whole = PL.whole, msg = PL.endMsg; playFrom(nx, PL.end); PL.whole = whole; PL.endMsg = msg; return; }   // the reading goes on in the next recording: what was asked for (the whole work, a part, a day) is kept
+  if (qNext()) return;
   stopAudio();
 }
 // Repeat (the owner): what was asked plays again from its start — the verse played alone, the part played from its row or
@@ -1633,12 +1658,13 @@ function tick(anchor){
   if (trOver || (PL.end != null && (i > PL.end || (i === PL.end && e != null && time >= e)))){
     // the verse or stretch asked for has ended: with Repeat on, it starts again; otherwise stop, and offer to go on from the next verse
     if (PL.loop){ loopAgain(); return; }
+    if (qNext()) return;   // the queue: what was queued plays next, Repeat first
     const last = PL.end != null ? PL.end : tr0.li, whole = PL.whole, msg = whole ? T('पाठ पूर्ण', 'Recitation complete') : PL.endMsg || T('पूर्ण', 'Finished');
     stopAudio(); const nx = whole ? null : GROUP[PL.org] ? nextAu(last + 1, IT.length - 1, PL.org) : firstAu(last + 1, Math.min(IT.length - 1, last + 80));
     if (TOUR && TOUR.waiting) return;   // the tour's verse has been heard: the tour finishes (no "Play on")
     const P = PLAN[R.org], af = P && R.n === P.n && last === P.ends[P.n - 1] && (P.after || [])[0];
     if (nx == null && af && PAGEWORK(af)) toastAct(msg, '▶ ' + pageTitle(af), () => openPage(af, true));
-    else if (nx == null) toastLight(msg); else toastAct(msg, T('▶ आगे सुनें', '▶ Play on'), () => { if (!$('#reader').classList.contains('on')) openReader(R.org, nx); playFrom(nx); });
+    else if (nx == null) toastLight(msg); else toastAct(msg, T('▶ आगे सुनें', '▶ Play on'), () => { if (!$('#reader').classList.contains('on')) openReader(R.org, nx); qClear(); playFrom(nx); });
     return;
   }
   // the lighting rule (lighting-algo-start-to-start, docs/GLOSSARY.md): a verse is lit from its own start until the next verse's
@@ -1653,6 +1679,7 @@ function tick(anchor){
     const last = PL.end == null ? IT.length - 1 : PL.end, nx = nextAu(show + 1, last, PL.org), whole = PL.whole, msg = PL.endMsg;
     if (nx != null){ playFrom(nx, PL.end); PL.whole = whole; PL.endMsg = msg; return; }
     if (PL.loop){ loopAgain(); return; }   // a group's reading (a writer's verses, the bookmarked verses) repeats as any other
+    if (qNext()) return;
     stopAudio(); toastLight(msg || T('पूर्ण', 'Finished')); return;
   }
   setCur(show);
@@ -1782,7 +1809,7 @@ function setCur(i){
   if (el){ el.classList.add('now'); if (!(S.timing.on && inView(el))) keepInView(el); }
   markNear();
 }
-function stopAudio(){ ytPost('pauseVideo'); PL.on = false; PL.snip = null; $('#player').hidden = GP.role !== 'follow'; $('#pJump').hidden = true; document.body.classList.remove('playing'); $$('#rBody .verse.now').forEach(v => v.classList.remove('now')); }
+function stopAudio(){ ytPost('pauseVideo'); PL.on = false; PL.q = []; PL.snip = null; $('#player').hidden = GP.role !== 'follow'; $('#pJump').hidden = true; document.body.classList.remove('playing'); $$('#rBody .verse.now').forEach(v => v.classList.remove('now')); }
 function playing(){ return ytInfo.st === 1 || ytInfo.st === 3; }
 function syncPlayer(){ $('#pPlay').innerHTML = '<svg><use href="#i-' + (playing() ? 'pause' : 'play') + '"/></svg>'; syncRate(); syncStep(); }
 $('#pPlay').onclick = () => { if (playing()) ytPost('pauseVideo'); else ytPost('playVideo'); setTimeout(syncPlayer, 400); };
@@ -1916,7 +1943,7 @@ function jumpPill(){
 }
 setInterval(jumpPill, 300);
 // a group's reading (a writer's verses, a bani) plays only its own verses, from its first that has a recording
-function playRange(org, a, b){ const g = GROUP[org], st = g ? nextAu(a, b, org) : firstAu(a, b); if (st == null) return; openReader(org, st); playFrom(st, b); PL.whole = !g && a === 0 && b === IT.length - 1; PL.endMsg = PL.whole ? '' : (g ? GNAME(org) : spanLabel(a, b)) + T(' पूर्ण', ' finished'); }
+function playRange(org, a, b, queued){ const g = GROUP[org], st = g ? nextAu(a, b, org) : firstAu(a, b); if (st == null) return false; if (!queued) qClear(); openReader(org, st); playFrom(st, b); PL.whole = !g && a === 0 && b === IT.length - 1; PL.endMsg = PL.whole ? '' : (g ? GNAME(org) : spanLabel(a, b)) + T(' पूर्ण', ' finished'); return true; }
 // a group's listening time: its own verses only (a writer's verses lie between others' in the same recordings)
 function groupSecs(G){ if (!SRC.au) return null; let s = 0;
   AUT.forEach((L, t) => L.forEach(([i, st, e], k) => { if (!G.set.has(i)) return; const en = e != null ? e : k + 1 < L.length ? L[k + 1][1] : trEnd(SRC.au.tracks[t]); if (en > st) s += en - st; }));
@@ -2208,7 +2235,7 @@ function renderHome(){
   $('#orgSeg').hidden = !PLANS.length && !GROUPINGS.length;   // a work without reading plans or other views needs no switch
   if (org === 'k' && PARTS.length === 1){   // a single-part work (an āratī, a stotra): list its sections straight away
     const P = PARTS[0], ts = TOPICS.length || !W.sections ? TOPICS.slice() : PAGES.filter(p => SECN(p.s)).map(p => ({i: p.from, end: p.to})); if (!ts.length || ts[0].i > P.a) ts.unshift({i: P.a, end: ts.length ? ts[0].i - 1 : P.b});
-    ts.forEach((t, n) => { const name = t.hi || t.en ? TNAME(t) : KNAME(P.k); h += '<li class="rowp">' + play('k', t.i, t.end) + '<button class="it" data-open="' + t.i + '"><span class="no">' + DEV(n + 1) + '</span><span class="grow"><span class="ti">' + esc(name) + '</span><br><span class="ds">' + esc(verseCount(t.i, t.end)) + '</span></span><span class="chev">›</span></button></li>'; });
+    ts.forEach((t, n) => { const name = t.hi || t.en ? TNAME(t) : KNAME(P.k); h += '<li class="rowp">' + play('k', t.i, t.end) + '<button class="lmore" data-ma="' + t.i + '" data-mb="' + t.end + '" aria-label="' + T('और', 'more') + '"><svg><use href="#i-more"/></svg></button>' + '<button class="it" data-open="' + t.i + '" data-sb="' + t.end + '" data-name="' + esc(name) + '"><span class="no">' + DEV(n + 1) + '</span><span class="grow"><span class="ti">' + esc(name) + '</span><br><span class="ds">' + esc(verseCount(t.i, t.end)) + '</span></span></button></li>'; });
   }
   else if (GROUPING[org] && GROUPING[org].groups) GROUPING[org].groups.forEach(gr => {   // the writers, under their titles (Gurus, Bhagats …)
     h += '<li class="lhead">' + esc(TT(gr)) + '</li>';
@@ -2228,7 +2255,7 @@ function renderHome(){
     const tw = W.topicWord, nsec = W.cite && W.cite.sec ? PAGES.filter(g => g.k === p.k && +String(g.s).split('.').pop() > 0).length : 0;
     const line = [verseCount(p.a, p.b, p.k), tw && tps > 1 && tps < nsec ? DEV(tps) + ' ' + (S.settings.ui === 'hi' ? tw.hi : (tw.en + 's').toLowerCase()) : ''].filter(Boolean).join(' · ');   // prasangs that gather dohas; where each sarga or adhyay is its own, the count says it once
     const no = p.no != null && !/^[0-9०-९]+$/.test(String(p.no)) ? '<span class="no pg"><svg><use href="#i-lamp"/></svg></span>' : '<span class="no">' + DEV(p.no != null ? p.no : p.k + 1) + '</span>';
-    h += '<li class="rowp">' + play('k', p.a, p.b) + '<button class="it" data-open="' + p.a + '" data-part="' + p.k + '" data-pb="' + p.b + '">' + no + '<span class="grow"><span class="ti">' + esc(KNAME(p.k)) + '</span><br><span class="ds">' + esc(line) + '</span></span><span class="chev">›</span></button></li>'; });
+    h += '<li class="rowp">' + play('k', p.a, p.b) + '<button class="lmore" data-ma="' + p.a + '" data-mb="' + p.b + '" aria-label="' + T('और', 'more') + '"><svg><use href="#i-more"/></svg></button>' + '<button class="it" data-open="' + p.a + '" data-part="' + p.k + '" data-pb="' + p.b + '">' + no + '<span class="grow"><span class="ti">' + esc(KNAME(p.k)) + '</span><br><span class="ds">' + esc(line) + '</span></span></button></li>'; });
   else { const P = PLAN[org]; const dn = Object.keys(DONE(ME(), org)).length; h += '<li class="pdone" aria-label="' + DEV(dn) + ' / ' + DEV(P.n) + T(' ' + UNIT(org).hi + ' पूर्ण', ' ' + UNIT(org).en.toLowerCase() + 's completed') + '"><span class="pdbar"><span style="width:' + Math.round(100 * dn / P.n) + '%"></span></span><span class="pdn">' + DEV(dn) + ' / ' + DEV(P.n) + '</span></li>';   // how much of the plan is done; a vishram's number marks it done
     // pages read before the first day and after the reading (pūrvāṅga / uttarāṅga), when the plan names them
     const page = (pg, when) => { const t = pageTitle(pg); if (pg === 'visarjan') when = T('पारायणके अन्तिम दिन', 'On the last day of the parayan'); return '<li class="rowp">' + pagePlay(pg) + '<button class="it" data-page="' + pg + '"><span class="no pg"><svg><use href="#i-lamp"/></svg></span><span class="grow"><span class="ti">' + t + '</span><br><span class="ds">' + when + '</span></span><span class="chev">›</span></button></li>'; };
@@ -2237,7 +2264,7 @@ function renderHome(){
     (P.after || []).forEach(pg => h += page(pg, T('पाठके बाद', 'After the reading'))); }
   $('#orgList').innerHTML = h;
   $$('#orgList [data-open]').forEach(b => { b.onclick = () => { if (b.dataset.held){ delete b.dataset.held; return; } openReader(org, +b.dataset.open); };
-    if (b.dataset.part != null) holdFor(b, () => partSheet(+b.dataset.part, +b.dataset.open, +b.dataset.pb, b.closest('li'))); });
+    const m = b.closest('li').querySelector('.lmore'); if (m){ const sheet = () => rowMenu(+b.dataset.open, b); holdFor(b, sheet); m.onclick = ev => { ev.stopPropagation(); sheet(); }; } });
   $$('#orgList [data-group]').forEach(b => b.onclick = () => { const G = GROUP[b.dataset.group]; openReader(G.key, G.list[0]); });
   $$('#orgList [data-hund]').forEach(b => b.onclick = () => { const a = +b.dataset.hund, o = S.settings.atOpen = S.settings.atOpen || {}; if (o[W.id] === a) delete o[W.id]; else o[W.id] = a; save(); renderHome();
     const at = $('#orgList .angs'); if (at) at.scrollIntoView({block: 'nearest'}); });
@@ -2512,8 +2539,9 @@ function renderBookmarks(){
 }
 
 /* ---------------- settings ---------------- */
-// "Meanings in the bar": which two meaning switches the header capsule shows, for a work with more than two meaning languages
-function pairPick(){ if (!W || workKinds().filter(k => k !== 'hi' && k !== 'en').length === 0) return ''; const cur = capKinds().join(','), nm = k => (LANGS[k].meaning || {}).short || k;
+// "Meanings in the bar": which two meaning switches the header capsule shows, only where there is a pair to choose (as a
+// source, the owner): Sri Guru Granth Sahib has Punjabi and English only, one pair, so nothing to choose
+function pairPick(){ if (!W || pairOptions().length < 2) return ''; const cur = capKinds().join(','), nm = k => (LANGS[k].meaning || {}).short || k;
   return '<div class="field"><label>' + T('बारमें अर्थ', 'Meanings in the bar') + '</label><select id="sPair">' + pairOptions().map(p => '<option value="' + p.join(',') + '"' + (p.join(',') === cur ? ' selected' : '') + '>' + p.map(nm).join(' · ') + '</option>').join('') + '</select></div>'; }
 /* Contact us (☰ › More settings › Help): a problem or a suggestion goes as an email the reader sends from their own mail
    app, written for them with where they are (the work, the verse, the app's version, the phone), so nothing is sent by the app
@@ -2568,8 +2596,9 @@ function renderSettings(){   // the "More settings" page: the rare things only �
   if (!W || FROMV === 'library') return renderLibSettings();
   const cur = S.src[W ? W.id : ''] || {};
   // a source is offered only where there is a choice (the owner: a menu with one answer only clutters): two sources or
-  // more, or one with Off (a commentary, a recording)
-  const pick = (kind, label, off) => { const list = W ? srcList(kind) : []; if (list.length + (off ? 1 : 0) < 2) return ''; const sel = cur[kind] || (kind === 'cm' ? 'off' : list[0].id); return '<div class="field"><label>' + label + '</label><select data-src="' + kind + '">' + list.map(s => '<option value="' + s.id + '"' + (sel === s.id ? ' selected' : '') + '>' + esc(TT(s.title)) + (s.draft ? T(' (सुनना बाकी)', ' (to be heard)') : '') + '</option>').join('') + (off ? '<option value="off"' + (sel === 'off' ? ' selected' : '') + '>' + T('बंद', 'Off') + '</option>' : '') + '</select></div>'; };
+  // more, or a single commentary with Off (Off is its default, so turning it on is the choice); a single recording is not
+  // offered (the owner: Off alone is no choice for audio), two or more come with Off
+  const pick = (kind, label, off) => { const list = W ? srcList(kind) : []; if (list.length + (off && kind !== 'au' ? 1 : 0) < 2) return ''; const sel = cur[kind] || (kind === 'cm' ? 'off' : list[0].id); return '<div class="field"><label>' + label + '</label><select data-src="' + kind + '">' + list.map(s => '<option value="' + s.id + '"' + (sel === s.id ? ' selected' : '') + '>' + esc(TT(s.title)) + (s.draft ? T(' (सुनना बाकी)', ' (to be heard)') : '') + '</option>').join('') + (off ? '<option value="off"' + (sel === 'off' ? ' selected' : '') + '>' + T('बंद', 'Off') + '</option>' : '') + '</select></div>'; };
   // Reading: Transliteration (the owner: kept, people may find it useful) and the switches this work has
   const rd = sw('str', LB.tr(), LB.trSub(), S.settings.tr) + (hasSvara() ? sw('ssv', LB.sv(), LB.svSub(), svOn()) : '') + (hasLines() ? sw('slines', LB.lines(), LB.linesSub(), S.settings.lines) : '') + (hasNotes() ? sw('sfn', LB.fn(), LB.fnSub(), fnOn()) : '');
   const sr = W ? MK().map(k => pick(k, LBM(k))).join('') + pairPick() + pick('cm', LB.cm(), true) + pick('au', LB.au(), true) +
