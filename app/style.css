@@ -258,6 +258,7 @@ body.playing #rBody{padding-bottom:150px}
 .rowp .lplay.timed ~ .it .grow{padding-right:66px}   /* room for the time under ▶ */
 .endb .ndur{font-size:13px;color:var(--muted);margin-top:6px;font-variant-numeric:tabular-nums}
 .lplay svg{width:16px;height:16px;fill:var(--indigo);stroke:none}
+.lmore{position:absolute;right:-6px;top:50%;transform:translateY(-50%);width:34px;height:48px;display:grid;place-items:center;color:var(--indigo);z-index:2}.lmore svg{width:20px;height:20px}.rowp .lmore ~ .it .grow{padding-right:28px}.rowp .lplay ~ .lmore ~ .it .grow{padding-right:66px}   /* ⋮ where › was: the row's menu (Share, Play, Add to queue) */
 .navbar{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--surface);border-top:1px solid var(--rule);padding-bottom:env(safe-area-inset-bottom)}
 .navbar .wrap{display:flex;align-items:center;gap:8px;min-height:60px}
 .navbar .mid{flex:1;min-width:0;text-align:center;font-weight:700;font-size:15px;padding:8px;border-radius:12px;overflow-wrap:anywhere}   /* min-width:0: a long name wraps or ends in … rather than pushing the next part off the screen */

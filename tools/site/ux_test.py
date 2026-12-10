@@ -1235,12 +1235,23 @@ async def main():
         order = await ev("(async () => { await openWork('manas', true); show('home'); openReader('k', 0); await new Promise(r => setTimeout(r, 300)); itemMenu(0); await new Promise(r => setTimeout(r, 200)); const r = [...document.querySelectorAll('#sheetBody [data-x]')].map(b => b.dataset.x); closeSheet(); return r; })()")
         check('⋮: Play from here · Write a note · Copy verse and meaning, nothing about timing (the ⚑ does it), and no Improve (no editing in the app)', order[:3] == ['play', 'note', 'copy'] and 'flag' not in order and 'edit' not in order, order)
         check('⋮: then Share verse, and no other share (a part is shared from its row)', order[3:] == ['sv'], order)
-        # a long press on a part's row (docs/PLAYBOOK.md §6): its name, ▶ Play and Share <part>; a plain tap still opens the part
-        ps = await ev("""(async () => { await openWork('manas', true); show('home'); await new Promise(r => setTimeout(r, 300)); const b = document.querySelector('#orgList [data-part]');
-          b.dispatchEvent(new MouseEvent('contextmenu', {bubbles: true, cancelable: true})); await new Promise(r => setTimeout(r, 200));
-          const xs = [...document.querySelectorAll('#sheetBody [data-x]')].map(x => x.dataset.x), h = document.querySelector('#sheetBody h2').textContent, u = await linkOf('p', +b.dataset.open);
-          closeSheet(); return [xs, h === KNAME(+b.dataset.part), /(l=|\/)p[0-9]+$/.test(u)]; })()""")
-        check('a long press on a part: ▶ Play and Share <part>, its name on top, and the part\'s link number', ps[0] == ['pplay', 'pshare'] and ps[1] and ps[2], ps)
+        # a part's row (docs/PLAYBOOK.md §6): ⋮ where › was, and a long press, open its name, Share <part>, ▶ Play and Add to queue;
+        # a plain tap still opens the part
+        ps = await ev("""(async () => { await openWork('manas', true); show('home'); await new Promise(r => setTimeout(r, 300)); const b = document.querySelector('#orgList [data-part]'), li = b.closest('li');
+          const xsOf = () => [...document.querySelectorAll('#sheetBody [data-x]')].map(x => x.dataset.x);
+          b.dispatchEvent(new MouseEvent('contextmenu', {bubbles: true, cancelable: true})); await new Promise(r => setTimeout(r, 200)); const held = xsOf(); closeSheet();
+          li.querySelector('.lmore').click(); await new Promise(r => setTimeout(r, 200));
+          const xs = xsOf(), h = document.querySelector('#sheetBody h2').textContent, u = await linkOf('p', +b.dataset.open);
+          closeSheet(); return [xs, h === KNAME(+b.dataset.part), /(l=|\/)p[0-9]+$/.test(u), JSON.stringify(held) === JSON.stringify(xs), !li.querySelector('.chev'), [...document.querySelectorAll('#orgList [data-part]')].every(x => x.closest('li').querySelector('.lmore'))]; })()""")
+        check('a part\'s ⋮ (and a long press): Share <part>, ▶ Play, Add to queue, its name on top, the part\'s link number; ⋮ on every part, no ›', ps[0] == ['rshare', 'rplay', 'rqueue'] and all(ps[1:]), ps)
+        # the queue (docs/PLAYBOOK.md §6): added while playing it waits, named in the player's line; any ▶ tapped, or ✕, empties it
+        qu = await ev("""(async () => { await openWork('manas', true); const P = PARTS.filter(p => firstAu(p.a, p.b) != null); if (P.length < 3) return ['few parts', P.length];
+          const r = []; PL.on = true; PL.q = []; queueAdd(P[1].a, P[1].b, KNAME(P[1].k)); queueAdd(P[2].a, P[2].b, KNAME(P[2].k));
+          r.push(PL.q.length === 2, $('#pTrack').textContent.includes(KNAME(P[1].k)) && $('#pTrack').textContent.includes('+'));
+          playRange('k', P[0].a, P[0].b); r.push(PL.q.length === 0);
+          queueAdd(P[1].a, P[1].b, KNAME(P[1].k)); r.push(PL.q.length === 1); stopAudio(); r.push(PL.q.length === 0);
+          PL.on = true; queueAdd(P[1].a, P[1].b, KNAME(P[1].k)); r.push(qNext() && PL.q.length === 0 && PL.from >= P[1].a && PL.from <= P[1].b); stopAudio(); return r; })()""")
+        check('the queue: what is added waits and is named in the player; a ▶ tapped or ✕ empties it; it plays next when what plays ends', qu == [True] * 6, qu)
         # a shared link (docs/PLAYBOOK.md §6): the link number, not the id; opening it lights the verse; a part's link offers ▶ Play
         sl = await ev("""(async () => { await openWork('manas', true); const i = IT.findIndex((x, k) => k > 40 && IT[k - 1].p === x.p); const u = await linkOf('v', i, true), up = await linkOf('p', i), us = await linkOf('v', i);
           const n = /l=v([0-9]+)/.exec(u)[1], L = await linkIndex(), C = await linkChunk(L, Math.floor((n - 1) / L.chunk));
