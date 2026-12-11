@@ -76,7 +76,7 @@ Punjabi and English (`pa-scriptures`, `en-scriptures`; no Hindi), line by line w
 5. Settle every doubt (`docs/PLAYBOOK.md` §2) and empty the doubts file; `python3 tools/works/export.py guru-granth-sahib`, every check of `CLAUDE.md`, then the pull request. The batch folder (it quotes copyrighted translations) goes to `scriptures-data`, `sikhism/gurbani/guru-granth-sahib/meaning-records/scriptures/<part>/`, never here.
 
 ## Write the Gurbani word meanings (the Granth's words without an entry)
-Punjabi and English first (`docs/PLAYBOOK.md` §5): a tapped word of the Granth opens its senses in both; Hindi, grammar and root follow in a later pass.
+Punjabi and English only (`docs/PLAYBOOK.md` §5; the owner: no Hindi and no grammar for the Granth): a tapped word of the Granth opens its senses in both.
 0. **Materials:** `python3 tools/meanings/sanskrit_dict.py fetch && python3 tools/meanings/sanskrit_dict.py check`, `python3 tools/meanings/teeka.py fetch <scriptures-data checkout>`, `python3 tools/meanings/platts.py fetch <checkout>`.
 1. **Batches:** `python3 tools/meanings/pa_words_new.py <scratch folder>` (outside the repository): every word of the Granth's verses the build's look-up does not find, 125 a batch, in the order the Granth first uses them, each with up to five of its lines, our meaning of each line and the commentaries' glosses; words only in parts without our meanings come last, to be written once those meanings are in.
 2. **For every batch, each step by its own agent:** writer (`tools/meanings/briefs/pa-words-new-writer.md`) → `batch-NNN.json`; reviewer (`pa-words-new-reviewer.md`) → `batch-NNN.review.jsonl`. The reviewer's line wins.

@@ -2,8 +2,8 @@
 # Brief: write the word meanings of a batch of Gurbani words (`library/glossary/pa.json`)
 
 You write the word meaning of each word of one batch: the words of Sri Guru Granth Sahib that have no entry yet, so a
-reader who taps one sees nothing. The owner's order for these: **Punjabi and English first** (`pa`, `en`); the Hindi,
-grammar and root come in a later pass, so write no `hi`, `g` or `r`. A word meaning is for learning: the owner, "we
+reader who taps one sees nothing. The owner's order for these: **Punjabi and English only** (`pa`, `en`): no Hindi and
+no grammar for the Granth, so write no `hi`, `g` or `r`. A word meaning is for learning: the owner, "we
 cannot afford mistakes". Accuracy first.
 
 **Before anything else:** `python3 tools/meanings/sanskrit_dict.py check` and `python3 tools/meanings/teeka.py look ਨਾਮੁ`

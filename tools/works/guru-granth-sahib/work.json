@@ -17,7 +17,6 @@
  "include": [
   "partitions.json"
  ],
- "words": "partial",
  "cite": {
   "by": [
    "sec",
