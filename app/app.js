@@ -1191,13 +1191,13 @@ async function shareWork(id){
   else (navigator.clipboard ? navigator.clipboard.writeText(text) : Promise.reject()).then(() => toast(T('लिंक कॉपी हो गया', 'Link copied'))).catch(() => toast(T('कॉपी नहीं हो सका', 'Could not copy')));
 }
 // a part's or a section's row: its ⋮ (or a long press on the row) opens a sheet with its name, how much and how long, then
-// Share <name>, ▶ Play and Add to queue (the owner, in that order); Play and Add to queue only where it has a recording.
+// ▶ Play, Add to queue and Share <name> (the owner, in that order); Play and Add to queue only where it has a recording.
 // share: [kind, verse] of its link — a part 'p', a section 's', or a stretch that is neither (a topic) by its first verse 'v'
 function rowSheet(name, a, b, share, li){
   const ds = li && li.querySelector('.ds') ? li.querySelector('.ds').textContent : '', dur = li && li.querySelector('.ldur') ? li.querySelector('.ldur').textContent : '', au = firstAu(a, b) != null;
   openSheet('<h2>' + esc(name) + '</h2>' + (ds || dur ? '<p class="small muted">' + esc([ds, dur].filter(Boolean).join(' · ')) + '</p>' : '') + '<div class="menu">' +
-    '<button data-x="rshare"><svg><use href="#i-share"/></svg>' + esc(T('साझा करें: ', 'Share ') + name) + '</button>' +
-    (au ? '<button data-x="rplay"><svg><use href="#i-play"/></svg>' + T('सुनें', 'Play') + '</button><button data-x="rqueue"><svg><use href="#i-queue"/></svg>' + T('कतारमें जोड़ें', 'Add to queue') + '</button>' : '') + '</div>');
+    (au ? '<button data-x="rplay"><svg><use href="#i-play"/></svg>' + T('सुनें', 'Play') + '</button><button data-x="rqueue"><svg><use href="#i-queue"/></svg>' + T('कतारमें जोड़ें', 'Add to queue') + '</button>' : '') +
+    '<button data-x="rshare"><svg><use href="#i-share"/></svg>' + esc(T('साझा करें: ', 'Share ') + name) + '</button></div>');
   $$('#sheetBody [data-x]').forEach(x => x.onclick = () => { closeSheet(); const d = x.dataset.x;
     if (d === 'rplay') playRange('k', a, b); else if (d === 'rqueue') queueAdd(a, b, name); else shareLink(share[0], share[1], name); });
 }
@@ -2235,7 +2235,7 @@ function renderHome(){
   $('#orgSeg').hidden = !PLANS.length && !GROUPINGS.length;   // a work without reading plans or other views needs no switch
   if (org === 'k' && PARTS.length === 1){   // a single-part work (an āratī, a stotra): list its sections straight away
     const P = PARTS[0], ts = TOPICS.length || !W.sections ? TOPICS.slice() : PAGES.filter(p => SECN(p.s)).map(p => ({i: p.from, end: p.to})); if (!ts.length || ts[0].i > P.a) ts.unshift({i: P.a, end: ts.length ? ts[0].i - 1 : P.b});
-    ts.forEach((t, n) => { const name = t.hi || t.en ? TNAME(t) : KNAME(P.k); h += '<li class="rowp">' + play('k', t.i, t.end) + '<button class="lmore" data-ma="' + t.i + '" data-mb="' + t.end + '" aria-label="' + T('और', 'more') + '"><svg><use href="#i-more"/></svg></button>' + '<button class="it" data-open="' + t.i + '" data-sb="' + t.end + '" data-name="' + esc(name) + '"><span class="no">' + DEV(n + 1) + '</span><span class="grow"><span class="ti">' + esc(name) + '</span><br><span class="ds">' + esc(verseCount(t.i, t.end)) + '</span></span></button></li>'; });
+    ts.forEach((t, n) => { const name = t.hi || t.en ? TNAME(t) : KNAME(P.k); h += '<li class="rowp rm">' + play('k', t.i, t.end) + '<button class="lmore" data-ma="' + t.i + '" data-mb="' + t.end + '" aria-label="' + T('और', 'more') + '"><svg><use href="#i-more"/></svg></button>' + '<button class="it" data-open="' + t.i + '" data-sb="' + t.end + '" data-name="' + esc(name) + '"><span class="no">' + DEV(n + 1) + '</span><span class="grow"><span class="ti">' + esc(name) + '</span><br><span class="ds">' + esc(verseCount(t.i, t.end)) + '</span></span></button></li>'; });
   }
   else if (GROUPING[org] && GROUPING[org].groups) GROUPING[org].groups.forEach(gr => {   // the writers, under their titles (Gurus, Bhagats …)
     h += '<li class="lhead">' + esc(TT(gr)) + '</li>';
@@ -2255,7 +2255,7 @@ function renderHome(){
     const tw = W.topicWord, nsec = W.cite && W.cite.sec ? PAGES.filter(g => g.k === p.k && +String(g.s).split('.').pop() > 0).length : 0;
     const line = [verseCount(p.a, p.b, p.k), tw && tps > 1 && tps < nsec ? DEV(tps) + ' ' + (S.settings.ui === 'hi' ? tw.hi : (tw.en + 's').toLowerCase()) : ''].filter(Boolean).join(' · ');   // prasangs that gather dohas; where each sarga or adhyay is its own, the count says it once
     const no = p.no != null && !/^[0-9०-९]+$/.test(String(p.no)) ? '<span class="no pg"><svg><use href="#i-lamp"/></svg></span>' : '<span class="no">' + DEV(p.no != null ? p.no : p.k + 1) + '</span>';
-    h += '<li class="rowp">' + play('k', p.a, p.b) + '<button class="lmore" data-ma="' + p.a + '" data-mb="' + p.b + '" aria-label="' + T('और', 'more') + '"><svg><use href="#i-more"/></svg></button>' + '<button class="it" data-open="' + p.a + '" data-part="' + p.k + '" data-pb="' + p.b + '">' + no + '<span class="grow"><span class="ti">' + esc(KNAME(p.k)) + '</span><br><span class="ds">' + esc(line) + '</span></span></button></li>'; });
+    h += '<li class="rowp rm">' + play('k', p.a, p.b) + '<button class="lmore" data-ma="' + p.a + '" data-mb="' + p.b + '" aria-label="' + T('और', 'more') + '"><svg><use href="#i-more"/></svg></button>' + '<button class="it" data-open="' + p.a + '" data-part="' + p.k + '" data-pb="' + p.b + '">' + no + '<span class="grow"><span class="ti">' + esc(KNAME(p.k)) + '</span><br><span class="ds">' + esc(line) + '</span></span></button></li>'; });
   else { const P = PLAN[org]; const dn = Object.keys(DONE(ME(), org)).length; h += '<li class="pdone" aria-label="' + DEV(dn) + ' / ' + DEV(P.n) + T(' ' + UNIT(org).hi + ' पूर्ण', ' ' + UNIT(org).en.toLowerCase() + 's completed') + '"><span class="pdbar"><span style="width:' + Math.round(100 * dn / P.n) + '%"></span></span><span class="pdn">' + DEV(dn) + ' / ' + DEV(P.n) + '</span></li>';   // how much of the plan is done; a vishram's number marks it done
     // pages read before the first day and after the reading (pūrvāṅga / uttarāṅga), when the plan names them
     const page = (pg, when) => { const t = pageTitle(pg); if (pg === 'visarjan') when = T('पारायणके अन्तिम दिन', 'On the last day of the parayan'); return '<li class="rowp">' + pagePlay(pg) + '<button class="it" data-page="' + pg + '"><span class="no pg"><svg><use href="#i-lamp"/></svg></span><span class="grow"><span class="ti">' + t + '</span><br><span class="ds">' + when + '</span></span><span class="chev">›</span></button></li>'; };
