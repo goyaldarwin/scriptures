@@ -2062,12 +2062,16 @@ function libSearch(q){
     if (n.children) walk(n.children, trail.concat([n]));
   }); })(root.children, base);
   // the best match first (the owner: Lakshmi finds Lakshmi Mata before an aarti of Vishnu's that names her): a shelf whose own
-  // name matches, then the works on it, then works with the word in their title, then what matched elsewhere (its author, its
-  // description); in each, the shelf's order
-  const inName = n => { const t = n.title ? (n.title.hi || '') + ' ' + (n.title.en || '') : ''; return normQ(t).includes(nq) || (fq.length >= 2 && near(fq, (latin ? fL(t) : fD(t)).join(''), k) <= k); };
-  const named = out.filter(r => !r.n.work && inName(r.n)).map(r => r.n);
-  const rank = r => !r.n.work && inName(r.n) ? 0 : r.n.work && r.trail.some(x => named.includes(x)) ? 1 : inName(r.n) ? 2 : 3;
-  out.forEach((r, j) => r.o = j); out.sort((x, y) => rank(x) - rank(y) || x.o - y.o);
+  // name holds what is typed, then works whose title holds it, then works holding every word, then the rest of a matched
+  // shelf, then near spellings, then what matched elsewhere (its author, its description); in each, the shelf's order
+  // what is typed as it stands comes before a spelling a letter or two away (the owner: “Sai chalisa” finds Shri Sai Chalisa
+  // first, not every chālīsā one letter from it); then every word typed, then the nearest spelling, the closest first
+  const ttl = n => n.title ? (n.title.hi || '') + ' ' + (n.title.en || '') : '', words = nq.split(/\s+/).filter(Boolean);
+  const dist = n => fq.length >= 2 ? near(fq, (latin ? fL(ttl(n)) : fD(ttl(n))).join(''), k) : k + 1;
+  const fit = n => { const t = normQ(ttl(n)); return t.includes(nq) ? 0 : words.length > 1 && words.every(w => t.includes(w)) ? 1 : dist(n) <= k ? 2 : 3; };
+  const named = out.filter(r => !r.n.work && fit(r.n) < 2).map(r => r.n);
+  const rank = r => { const f = fit(r.n), on = r.n.work && r.trail.some(x => named.includes(x)); return !r.n.work && f < 2 ? 0 : f === 0 ? (on ? 1 : 2) : f === 1 ? (on ? 3 : 4) : on ? 5 : f === 2 ? 6 : 7; };   // in each, the works on a matched shelf first
+  out.forEach((r, j) => { r.o = j; r.r = rank(r); r.d = r.r === 6 ? dist(r.n) : 0; }); out.sort((x, y) => x.r - y.r || x.d - y.d || x.o - y.o);
   // the library's search finds works and shelves only, never the verses inside them (the owner: a verse is found in its work)
   const where = r => esc(r.trail.slice(base.length ? 1 : 0).map(x => TT(x.title)).join(' › ') || (root.title ? TT(root.title) : LB.lib()));   // every row says where it is (inside Aarti: Aarti)
   $('#sRes').innerHTML = out.length ? out.map((r, j) => '<button class="res" data-hit="' + j + '"><div class="where">' + where(r) + '</div><div class="snip" style="font-weight:700">' + esc(TT(r.n.title)) + '</div></button>').join('')
