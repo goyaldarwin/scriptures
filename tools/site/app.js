@@ -2054,16 +2054,21 @@ function libScopeNode(){ let n = {children: LIB}; if (LSIN && !LALL) for (const 
 function libSearch(q){
   // as in verse search, both sides are folded to a sound key (fD, fL); a longer word may also differ by a letter or two
   // (none under 5 letters, one up to 7, then one in four): सुंदरकांड finds सुन्दरकाण्ड, Sunderkand finds Sundarakāṇḍa
-  const nq = normQ(q.trim()), latin = /[a-zA-Z]/.test(q), fq = (latin ? fL(q) : fD(q)).join(''), k = fq.length < 5 ? 0 : fq.length < 8 ? 1 : Math.floor(fq.length / 4), out = [];
-  const root = libScopeNode(), base = LSIN && !LALL ? LSIN.map((id, j) => { let n = {children: LIB}; LSIN.slice(0, j + 1).forEach(x => n = n.children.find(c => c.id === x)); return n; }) : [];
+  const nq = normQ(q.trim()), latin = /[a-zA-Z]/.test(q), fq = (latin ? fL(q) : fD(q)).join(''), k = fq.length < 5 ? 0 : fq.length < 8 ? 1 : Math.floor(fq.length / 4);
+  let out = [];
+  const qw = nq.split(/\s+/).filter(Boolean), root = libScopeNode(), base = LSIN && !LALL ? LSIN.map((id, j) => { let n = {children: LIB}; LSIN.slice(0, j + 1).forEach(x => n = n.children.find(c => c.id === x)); return n; }) : [];
   (function walk(nodes, trail){ (nodes || []).forEach(n => {
     const raw = [n.id, n.path, n.work, ...['title', 'by', 'edition', 'desc'].map(k => n[k] ? (n[k].hi || '') + ' ' + (n[k].en || '') : '')].join(' ');
-    if (normQ(raw).includes(nq) || (fq.length >= 2 && near(fq, (latin ? fL(raw) : fD(raw)).join(''), k) <= k)) out.push({n, trail});
+    const nr = normQ(raw), typed = nr.includes(nq) || (qw.length > 1 && qw.every(w => nr.includes(w)));   // as typed, or every word typed, in any order
+    if (typed || (fq.length >= 2 && near(fq, (latin ? fL(raw) : fD(raw)).join(''), k) <= k)) out.push({n, trail, typed});
     if (n.children) walk(n.children, trail.concat([n]));
   }); })(root.children, base);
   // the best match first (the owner: Lakshmi finds Lakshmi Mata before an aarti of Vishnu's that names her): a shelf whose own
   // name holds what is typed, then works whose title holds it, then works holding every word, then the rest of a matched
   // shelf, then near spellings, then what matched elsewhere (its author, its description); in each, the shelf's order
+  // a near spelling is there to forgive a slip: when what was typed is found, near spellings are not listed (the owner: “Sai
+  // aarti” listed every aarti a letter or two from it and not Aarti Shri Sai Guruvar Ki, whose words come in another order)
+  if (out.some(r => r.typed)) out = out.filter(r => r.typed);
   // what is typed as it stands comes before a spelling a letter or two away (the owner: “Sai chalisa” finds Shri Sai Chalisa
   // first, not every chālīsā one letter from it); then every word typed, then the nearest spelling, the closest first
   const ttl = n => n.title ? (n.title.hi || '') + ' ' + (n.title.en || '') : '', words = nq.split(/\s+/).filter(Boolean);
