@@ -2324,15 +2324,18 @@ const normL = s => (s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCas
 // before a consonant, a word's final a. Both: a word's final u (Tulsīdās's तनु धनु धामु, काजु for तन धन धाम, काज). Then a verse is found by the words typed, with spaces ignored and about one letter in six
 // allowed to differ, anywhere in it; or, failing that, by most of the words typed, in any order.
 // In Gurbani (a work in Punjabi) a word's last sihari or aunkar is grammar, not sound (ਹਰਿ ਨਾਮੁ, said and typed ਹਰ ਨਾਮ),
-// so both are folded away there, as the aunkar is everywhere
+// so both are folded away there, as the aunkar is everywhere; and in Roman letters e and o are typed for its i and u
+// (waheguru for ਵਾਹਿਗੁਰੂ, raho for ਰਹੁ), so they are one there. Everywhere: ੴ is found as ik onkar, ek onkar, ikoankar
+// (ਇਕ ਓਅੰਕਾਰ), and जय as जै (jai, jay, jaya), as it is sung
 let FOLDPA = false;
 const GUR = s => s.replace(/[਀-੿]/g, c => c === 'ੰ' ? 'ं' : c === 'ੱ' ? '' : c === 'ੵ' ? '्य' : String.fromCharCode(c.charCodeAt(0) - 0x100));
-const fD = s => GUR((s || '').normalize('NFC')).normalize('NFD').replace(/[ङञणनम]्(?=[क-ह])/g, '').replace(/[॑-॔᳐-᳿꣠-ꣿँं़‌‍ऽ्]/g, '')
+const fD = s => GUR((s || '').normalize('NFC')).replace(/इक\s*ओअं?कार(?![ािीुूेैोौ])/g, 'ॴ').normalize('NFD').replace(/[ङञणनम]्(?=[क-ह])/g, '').replace(/[॑-॔᳐-᳿꣠-ꣿँं़‌‍ऽ्]/g, '')
   .replace(/[ीूईऊवशषणृऋैौऐऔॉळ]/g, c => ({'ी': 'ि', 'ू': 'ु', 'ई': 'इ', 'ऊ': 'उ', 'व': 'ब', 'श': 'स', 'ष': 'स', 'ण': 'न', 'ृ': 'रि', 'ऋ': 'रि', 'ै': 'इ', 'ौ': 'उ', 'ऐ': 'अइ', 'औ': 'अउ', 'ॉ': 'ो', 'ळ': 'ल'})[c])
-  .replace(/[^ऀ-ॿ]+/g, ' ').replace(/[।॥०-९]/g, ' ').trim().split(/\s+/).filter(Boolean).map(w => w.length > 2 ? w.replace(FOLDPA ? /[ुि]$/ : /ु$/, '') : w);
-const fL = s => normL((s || '').normalize('NFD').replace(/m[̇̐]/g, 'n')).replace(/[^a-z]+/g, ' ')
+  .replace(/[^ऀ-ॿ]+/g, ' ').replace(/[।॥०-९]/g, ' ').trim().split(/\s+/).filter(Boolean).map(w => w.length > 2 ? w.replace(FOLDPA ? /[ुि]$/ : /ु$/, '') : w).map(w => w === 'जइ' ? 'जय' : w);
+const fL = s => normL((s || '').normalize('NFD').replace(/m[̇̐]/g, 'n')).replace(/[^a-z]+/g, ' ').replace(/\b[ie]kk?\s?[ou]a?[nm]?\s?kaa?r\b/g, 'ikoankar')
+  .replace(/[eo]/g, c => FOLDPA ? (c === 'e' ? 'i' : 'u') : c)
   .replace(/(aa|ee|ii|oo|uu)/g, m => ({aa: 'a', ee: 'i', ii: 'i', oo: 'u', uu: 'u'})[m]).replace(/([bcdgjkptsr])h/g, '$1').replace(/[vw]/g, 'b').replace(/f/g, 'p').replace(/z/g, 'j').replace(/q/g, 'k')
-  .replace(/ri/g, 'r').replace(/[nm](?=[bcdgjklpqrstxyz])/g, '').trim().split(/\s+/).filter(Boolean).map(w => w.length > 2 ? w.replace(FOLDPA ? /[aui]$/ : /[au]$/, '') : w);
+  .replace(/ri/g, 'r').replace(/[nm](?=[bcdgjklpqrstxyz])/g, '').trim().split(/\s+/).filter(Boolean).map(w => w.length > 2 ? w.replace(FOLDPA ? /[aui]$/ : /[au]$/, '') : w).map(w => w === 'jai' ? 'jay' : w);
 // Gurbani typed in Roman letters is spelt every which way in its vowels (rho, rahu, raho for ਰਹੁ; mere, meria for ਮੇਰਿਆ):
 // its consonants alone, doubles made single, are what a reader types the same (mnmrtsdrh for ਏ ਮਨ ਮੇਰਿਆ ਤੂ ਸਦਾ ਰਹੁ)
 const skel = ws => ws.map(w => w.replace(/[aeiou]/g, '')).join('').replace(/(.)\1+/g, '$1');
@@ -2353,6 +2356,18 @@ const ed1 = (a, b) => { if (Math.abs(a.length - b.length) > 1) return false; let
 // how many of the words typed a text's words hold: whole (1), as the start of a word (0.9), one letter apart (0.8) or inside
 // a joined word (0.7: दीन दयाल in दीनदयाल)
 const wordsIn = (qs, ws) => qs.reduce((n, q) => n + (ws.includes(q) ? 1 : q.length >= 3 && ws.some(w => w.startsWith(q)) ? .9 : q.length >= 4 && ws.some(w => ed1(q, w)) ? .8 : q.length >= 3 && ws.some(w => w.includes(q)) ? .7 : 0), 0);
+// the words typed whole or begun, every one, in any order (a work's text, folded)
+const allIn = (qs, ws) => qs.every(q => ws.includes(q) || (q.length >= 3 && ws.some(w => w.startsWith(q))));
+// what was typed, as it stands, at the start of a word: 2 ending a word too (whole words), 1 inside the last (begun), 0 not
+// (a match across two words, hanu in kahan te, is chance)
+// (nw: over no more words than were typed, for a spelling with its short vowels left out, where short words run together)
+function aligned(vw, vt, qj, nw){ const st = new Set(), en = new Set(); let n = 0; vw.forEach(w => { st.add(n); n += w.length; en.add(n); });
+  let best = 0; for (let p = vt.indexOf(qj); p >= 0; p = vt.indexOf(qj, p + 1)) if (st.has(p)){
+    if (nw){ let c = 0; for (let j = p; j < p + qj.length; j++) if (st.has(j)) c++; if (c > nw) continue; }
+    if (en.has(p + qj.length)) return 2; best = 1; } return best; }
+// English meanings: the words that carry it (not the, is, of) and a plural as its singular (ghosts finds ghost)
+const ESTOP = new Set('a an the is are was were be been am of to in on at by for from with and or but not as it its this that these those he she they his her their them him who whom which what so do does did'.split(' '));
+const estem = w => w.replace(/'s$/, '').replace(/ies$/, 'y').replace(/([^s])s$/, '$1');
 const idxKey = () => W.id + MK().map(k => (SRC[k] || {}).id).join('|');
 // First-letter search, as Gurbani is often looked up: the first letter of each word of a line, typed together (ਸਨਕਪ, or snkp,
 // for ਸਤਿ ਨਾਮੁ ਕਰਤਾ ਪੁਰਖੁ). A word's first letter is folded as search folds letters (ब/व, स/श/ष, न/ण), and the vowel
@@ -2381,7 +2396,7 @@ function bestLines(i, q, latin){ return IT[i].v.slice(bestLine(i, q, latin)).joi
 // the line of a meaning given line by line that holds what was typed (else 0: the verse's first line)
 function meanLine(i, kind, q){ const m = kind && mean(kind, i), nq = /[a-zA-Z]/.test(q) ? normL(q) : normD(q); if (!m || !Array.isArray(m.p)) return 0;
   const n = m.p.findIndex(x => (/[a-zA-Z]/.test(q) ? normL(x || '') : normD(x || '')).includes(nq)); return n > 0 ? n : 0; }
-function snip(text, q, latin){ const src = text; const low = latin ? normL(src) : normD(src); const nq = latin ? normL(q) : normD(q); let p = low.indexOf(nq); if (p < 0) return esc(src.slice(0, 160)) + (src.length > 160 ? '…' : ''); let a = Math.max(0, p - 60), b = Math.min(src.length, p + nq.length + 80); if (a > 0){ const sp = src.indexOf(' ', a); if (sp > -1 && sp < p) a = sp + 1; } const s = src.slice(a, b); const pp = (latin ? normL(s) : normD(s)).indexOf(nq); let out; if (pp >= 0 && (latin ? normL(s) : normD(s)).length === s.length) out = esc(s.slice(0, pp)) + '<mark>' + esc(s.slice(pp, pp + nq.length)) + '</mark>' + esc(s.slice(pp + nq.length)); else out = esc(s); return (a > 0 ? '…' : '') + out + (b < src.length ? '…' : ''); }
+function snip(text, q, latin){ const src = text; const low = latin ? normL(src) : normD(src); const nq = latin ? normL(q) : normD(q); let p = low.indexOf(nq); if (p < 0) return esc(src.slice(0, 160)) + (src.length > 160 ? '…' : ''); let a = p < 100 ? 0 : Math.max(0, p - 60), b = Math.min(src.length, Math.max(160, p + nq.length + 80)); if (a > 0){ const sp = src.indexOf(' ', a); if (sp > -1 && sp < p) a = sp + 1; } const s = src.slice(a, b); const pp = (latin ? normL(s) : normD(s)).indexOf(nq); let out; if (pp >= 0 && (latin ? normL(s) : normD(s)).length === s.length) out = esc(s.slice(0, pp)) + '<mark>' + esc(s.slice(pp, pp + nq.length)) + '</mark>' + esc(s.slice(pp + nq.length)); else out = esc(s); return (a > 0 ? '…' : '') + out + (b < src.length ? '…' : ''); }
 // A number typed into a work's search finds by number. In a work counted by dohas (the Manas, its kands), the doha is the main
 // counter and the chaupais count again under each: "45" (or "दोहा ४५") finds Doha 45 in each part, "45.3" (or "45 3") Chaupai 3
 // under Doha 45. In a work without dohas (a stotra, an Upanishad), a number finds the verse of that number.
@@ -2429,58 +2444,85 @@ function runSearch(){
   if (SCOPE === 'lib'){ const q = $('#q').value; if (q.trim()) libSearch(q); else openSearch('lib', true); return; }
   if (!wReady){ WREADY.then(runSearch); return; }   // searching a work needs its meanings
   const q = $('#q').value.trim(), box = $('#sRes'), num = numQuery(q);
-  if (q.length < 2 && !num){ box.innerHTML = '<div class="empty">' + T('कम-से-कम दो अक्षर लिखें।', 'Type at least two letters.') + '</div>'; return; }
+  if (q.length < 2 && !num && !/ੴ/.test(q)){ box.innerHTML = '<div class="empty">' + T('कम-से-कम दो अक्षर लिखें।', 'Type at least two letters.') + '</div>'; return; }
   if (!IDX || IDX.w !== idxKey()) buildIdx();
   if (BYPART() && PARTS.some(P => !partReady(P.k))) searchParts(); const loading = SLOADING;   // the meanings of the parts not in yet
   const latin = /[a-zA-Z]/.test(q), nq = latin ? normL(q) : normD(q);
   const qs = latin ? fL(q) : fD(q), qj = qs.join(''), k = Math.floor(qj.length / 6), need = qs.length >= 3 ? qs.length - Math.max(1, Math.floor(qs.length / 3)) : qs.length;   // most words: all of two, all but one of three to five, then two in three
-  // verses whose letters hold what was typed (closest first), then meanings that do, then texts holding most of its words
   const qsk = latin ? skel(qs) : '', ksk = Math.floor(qsk.length / 5);   // five consonants or more: fewer match lines by chance
   // letters typed as first letters (abmmsmp, no vowels) are not a word spelt loosely: no consonant match for them (it found
   // dozens of lines by chance and pushed the line out)
   const flq0 = !num && scopes.has('v') ? flQuery(q, latin) : '';
-  const ew = latin ? nq.split(/\s+/).filter(Boolean) : [], meanK = MK().filter(k => k !== 'hi' && k !== 'en' && scopes.has(k)), hits = [];
-  const mean = (x, words) => { const qm = qs.join(' '); if (!latin){ if (scopes.has('h') && (words ? wordsIn(qs, x.h.split(' ')) >= need : x.h.includes(qm))) return ['h', LB.h(), SRC.hi.m[IT[x.i].id][0], false];
-      for (const m of meanK) if (x[m] && (words ? wordsIn(qs, x[m].split(' ')) >= need : x[m].includes(qm))) return [m, LBM(m), SRC[m].m[IT[x.i].id][0], false]; }
-    else if (scopes.has('e') && x.e && (words ? ew.every(w => x.e.includes(w)) : x.e.includes(nq))) return ['e', LB.e(), SRC.en.m[IT[x.i].id][0], true];
+  // English: the words that carry the meaning, as singulars; all of them, or most where three or more were typed
+  const ewAll = latin ? nq.split(/[^a-z']+/).filter(Boolean) : [], ew0 = ewAll.filter(w => !ESTOP.has(w)), ew = (ew0.length ? ew0 : ewAll).map(estem), eNeed = ew.length >= 3 ? ew.length - Math.max(1, Math.floor(ew.length / 3)) : ew.length;
+  const eHas = (t, n) => ew.filter(w => t.includes(w)).length >= n;
+  const meanK = MK().filter(k => k !== 'hi' && k !== 'en' && scopes.has(k)), hits = [];
+  // a meaning holding what was typed: as it stands (how 0), every word (1), or most of them (2)
+  const mean = (x, how) => { const qm = qs.join(' '); if (!latin){ const ok = t => how === 0 ? t.includes(qm) : how === 1 ? allIn(qs, t.split(' ')) : wordsIn(qs, t.split(' ')) >= need;
+      if (scopes.has('h') && x.h && ok(x.h)) return ['h', LB.h(), SRC.hi.m[IT[x.i].id][0], false];
+      for (const m of meanK) if (x[m] && ok(x[m])) return [m, LBM(m), SRC[m].m[IT[x.i].id][0], false]; }
+    else if (scopes.has('e') && x.e && (how === 0 ? x.e.includes(nq) : how === 1 ? eHas(x.e, ew.length) : ew.length >= 3 && eHas(x.e, eNeed))) return ['e', LB.e(), SRC.en.m[IT[x.i].id][0], true];
     return null; };
   FOLDPA = W.lang === 'pa';
-  if (num){ numHits(num, hits); }   // a number: the doha of that number (or a chaupai under it), not the digits in the text
+  // What was typed comes first, in this order: the verse holding it as it stands, whole words before a word begun (0–0.2);
+  // a meaning holding it (1); in Roman letters a line holding its consonants (1.5); a verse holding every word, in any order
+  // (2); a meaning holding every word (2.5). A spelling a letter or two away, a match across two words or most of the words
+  // are near spellings (4 and on):
+  // they follow, folded into one row (h.t false), and show plainly only when nothing holds what was typed. The owner:
+  // “waheguru” found 148 verses, chance ones first
+  const add = (r, i, lab, text, lat, t) => { const h = [r, i, lab, text, lat]; h.t = t; hits.push(h); };
+  if (num){ numHits(num, hits); hits.forEach(h => h.t = true); }   // a number: the doha of that number (or a chaupai under it), not the digits in the text
   else if (qj) for (let i = 0; i < IT.length; i++){
-    const x = IDX[i]; x.i = i; const vt = latin ? x.t : x.v, vw = latin ? x.tw : x.vw;
-    // a near match that holds few of the words typed is chance; among matches as near, the one holding more words comes first
-    if (scopes.has('v') && vt){ const d = near(qj, vt, k), sc = d <= k && qs.length > 1 ? wordsIn(qs, vw) : 1; if (d <= k && (d === 0 || qs.length < 2 || sc >= qs.length / 2)){ hits.push([d - sc / 100, i, LB.verses(), IT[i].v.join(' । '), false]); continue; } }
-    // in Roman letters, a line whose consonants are what was typed (the vowels spelt any way): after the near matches
-    if (latin && qsk.length >= 5 && !flq0 && scopes.has('v') && x.sk){ const d = near(qsk, x.sk, ksk); if (d <= ksk){ hits.push([k + .6 + d, i, LB.verses(), IT[i].v.join(' । '), false]); continue; } }
-    const m = mean(x, false); if (m){ hits.push([k + 1, i, m[1], m[2], m[3]]); continue; }
-    const sc = qs.length >= 2 && scopes.has('v') && vw.length ? wordsIn(qs, vw) : 0; if (sc && sc >= need - .25){ hits.push([k + 3 - sc / 100, i, LB.verses(), IT[i].v.join(' । '), false]); continue; }
-    const w = qs.length >= 2 && mean(x, true); if (w) hits.push([k + 4, i, w[1], w[2], w[3]]);
+    const x = IDX[i]; x.i = i; const vt = latin ? x.t : x.v, vw = latin ? x.tw : x.vw, V = scopes.has('v') && vt;
+    const d = V ? near(qj, vt, k) : k + 1, al = d === 0 ? aligned(vw, vt, qj) : 0, sc = V && qs.length > 1 ? wordsIn(qs, vw) : 1;
+    // the short vowels spellings drop or add are what was typed too, with them left out of both: in Roman letters the a a
+    // compound keeps between its words (pavanatanaya for pavan tanay); in Devanagari and Gurmukhi a short i or u inside a word
+    // (ਵਾਹਗੁਰੂ and ਵਾਹਿਗੁਰੂ, ਸਤਗੁਰ and ਸਤਿਗੁਰ, सुमिर and सुमिरि), and in Gurbani's Roman letters its i and u as well
+    const SV = latin ? (FOLDPA ? /[aiu]/g : /a/g) : /[िु]/g, aw = !al && d > 0 && d <= k ? vw.map(w => w.replace(SV, '')) : null, al2 = aw ? aligned(aw, aw.join(''), qs.map(w => w.replace(SV, '')).join(''), qs.length) === 2 : false;   // whole words only: ਵਾਹੁ ਵਾਹੁ ਗੁਰਮੁਖ is not ਵਾਹਿਗੁਰੂ
+    if (al || al2){ add((al === 2 ? 0 : al ? .2 : .3) - sc / 1000, i, LB.verses(), IT[i].v.join(' । '), false, true); continue; }
+    let m = mean(x, 0); if (m){ add(m[0] === 'e' && !new RegExp('\\b' + nq.replace(/[^a-z0-9 ]/g, '') + '\\b').test(x.e) ? 1.1 : 1, i, m[1], m[2], m[3], true); continue; }
+    // in Roman letters, a line whose consonants are what was typed, the vowels spelt any way (the owner: “Ae Man mere tu sada
+    // rho”): what was typed, after a meaning holding it, before words scattered over the verse
+    if (latin && qsk.length >= 5 && !flq0 && V && x.sk){ const d2 = near(qsk, x.sk, ksk); if (d2 <= ksk){ add(1.5 + d2 / 10, i, LB.verses(), IT[i].v.join(' । '), false, true); continue; } }
+    if (V && qs.length > 1 && allIn(qs, vw)){ add(2 - sc / 1000, i, LB.verses(), IT[i].v.join(' । '), false, true); continue; }
+    if (qs.length > 1 || (latin && ew.length > 1)){ m = mean(x, 1); if (m){ add(2.5, i, m[1], m[2], m[3], true); continue; } }
+    // near spellings: a near match that holds few of the words typed is chance; the closer and the more words, the higher
+    if (V && d <= k && (qs.length < 2 || sc >= qs.length / 2)){ add(4 + d - sc / 100, i, LB.verses(), IT[i].v.join(' । '), false, false); continue; }
+    const sw = qs.length >= 2 && scopes.has('v') && vw.length ? wordsIn(qs, vw) : 0; if (sw && sw >= need - .25){ add(4 + k + 3 - sw / 100, i, LB.verses(), IT[i].v.join(' । '), false, false); continue; }
+    m = (qs.length >= 2 || ew.length >= 3) && mean(x, 2); if (m) add(4 + k + 4, i, m[1], m[2], m[3], false);
   }
   // first letters (one word of three or more letters, or letters with spaces between, without vowel signs): a line beginning
   // with them comes first in Gurbani, where they are the usual way to look a line up, and elsewhere after the verses holding
-  // what was typed as it is; a line holding them further in, after the near matches
+  // what was typed as it is; a line holding them further in, after the meanings that hold it
   // six letters or more may be one letter off (ਸਤਿਗੁਰੂ typed sg, a word missed): a line beginning so, after the exact ones; a verse
-  // already found another way is found here instead when this puts it higher
+  // already found another way is found here instead when this puts it higher. First letters are typed on purpose: never near
   const flq = flq0, fk = flq.length >= 6 ? 1 : 0;
   if (flq){ const seen = new Map(hits.map((h, n) => [h[1], n])); for (let i = 0; i < IT.length; i++){ const ls = latin ? IDX[i].fl : IDX[i].fd; let at = -1, k0 = -1;
     for (let n = 0; n < ls.length; n++){ const p = ls[n].indexOf(flq); if (p === 0){ at = n; k0 = 0; break; } if (p > 0 && at < 0) at = n; }
     if (at < 0 && fk) for (let n = 0; n < ls.length; n++){ const t = ls[n] + (ls[n + 1] || ''); if (t[0] === flq[0] && near(flq, t.slice(0, flq.length + fk), fk) <= fk){ at = n; k0 = 1; break; } }
     if (at < 0) continue;
-    const r = k0 === 0 ? (FOLDPA && flq.length >= 4 ? -2 : k + .5) : k0 === 1 ? (FOLDPA ? -1 : k + .7) : k + 2, h = [r, i, T('पहले अक्षर', 'First letters'), IT[i].v.slice(at, at + 2).join(' । '), false, at];
+    const r = k0 === 0 ? (FOLDPA && flq.length >= 4 ? -2 : .5) : k0 === 1 ? (FOLDPA ? -1 : .7) : 1.5, h = [r, i, T('पहले अक्षर', 'First letters'), IT[i].v.slice(at, at + 2).join(' । '), false, at]; h.t = true;
     if (!seen.has(i)) hits.push(h); else if (hits[seen.get(i)][0] > r) hits[seen.get(i)] = h; } }
   const kept = hits.filter(h => inSearch(h[1])); kept.sort((a, b) => a[0] - b[0] || a[1] - b[1]);
   const MKIND = {[LB.h()]: 'hi', [LB.e()]: 'en'}; MK().forEach(m => { if (m !== 'hi' && m !== 'en') MKIND[LBM(m)] = m; });
-  const res = kept.slice(0, 300).map(h => h.slice(1)).map(r => r[1] === LB.verses() ? ((ln => [r[0], r[1], latin || !normD(r[2]).includes(normD(q)) ? sv(IT[r[0]].v.slice(ln).join(' । ')) : sv(r[2]), r[3], ln])(bestLine(r[0], q, latin)))
-    : r[4] != null ? r : [r[0], r[1], r[2], r[3], meanLine(r[0], MKIND[r[1]], q)]);
+  // every verse shown from the line found, in whatever script it was typed (the owner: a long shabad is hard to search by eye)
+  const row = r => r[1] === LB.verses() ? ((ln => [r[0], r[1], sv(IT[r[0]].v.slice(ln).join(' । ')), r[3], ln])(bestLine(r[0], q, latin)))
+    : r[4] != null ? r : [r[0], r[1], r[2], r[3], meanLine(r[0], MKIND[r[1]], q)];
+  const typed = kept.filter(h => h.t), nearH = typed.length ? kept.filter(h => !h.t) : [];
+  const res = (typed.length ? typed : kept).slice(0, 300).map(h => row(h.slice(1))), resN = nearH.slice(0, 300).map(h => row(h.slice(1)));
   if (scopes.has('n')) for (const p of SHOWN()) for (const k in p.notes){ if (!k.startsWith(W.id + ':')) continue; const i = ID[k.slice(W.id.length + 1)]; if (i == null || !inSearch(i)) continue; p.notes[k].forEach(n => { if ((latin ? normL(n.t) : normD(n.t)).includes(nq)) res.push([i, T('टिप्पणी', 'Note'), n.t, latin, 0]); }); }
   const note = loading ? '<p class="small muted sload">' + T('सभी भागोंके अर्थ खोजे जा रहे हैं…', 'Searching the meanings of every part…') + '</p>' : '';
   // the parts and the groups (the Granth's raags and writers) named by what was typed open from the top of the results
   const jumps = num || SIN && !SALL ? [] : nameHits(q, latin), jl = jumps.map(j => '<button class="jmp" data-jump="' + j.key + '"><div class="where">' + esc(j.kind) + '</div><div class="snip"><b>' + esc(j.name) + '</b> ›</div></button>').join('');
-  const list = jl + (res.length ? '<p class="small muted">' + DEV(res.length) + (res.length >= 300 ? '+' : '') + T(' परिणाम', ' results') + '</p>' + res.map(r => '<button class="res" data-i="' + r[0] + '" data-ln="' + (r[4] || 0) + '"><div class="where">' + esc(itemLabel(r[0])) + (r[1] === LB.verses() ? '' : ' · ' + esc(r[1])) + '</div><div class="snip' + (r[3] ? ' lat' : '') + '">' + snip(r[2], q, r[3]) + '</div></button>').join('') : jl ? '' : '<div class="empty">' + T('कुछ नहीं मिला। दूसरा रूप लिखकर देखें।', 'Nothing found. Try another spelling.') + '</div>');
+  const rowH = r => '<button class="res" data-i="' + r[0] + '" data-ln="' + (r[4] || 0) + '"><div class="where">' + esc(itemLabel(r[0])) + (r[1] === LB.verses() ? '' : ' · ' + esc(r[1])) + '</div><div class="snip' + (r[3] ? ' lat' : '') + '">' + snip(r[2], q, r[3]) + '</div></button>';
+  // the near spellings, when what was typed is found too: one row at the end that opens them in place
+  const nearRow = resN.length ? '<button class="nearmore" id="nearMore">' + DEV(resN.length) + (resN.length >= 300 ? '+' : '') + T(' और, थोड़े अलग वर्तनी में', ' more, spelt a little differently') + ' ›</button><div id="nearList" hidden></div>' : '';
+  const list = jl + (res.length ? '<p class="small muted">' + DEV(res.length) + (res.length >= 300 ? '+' : '') + T(' परिणाम', ' results') + '</p>' + res.map(rowH).join('') + nearRow : jl ? '' : '<div class="empty">' + T('कुछ नहीं मिला। दूसरा रूप लिखकर देखें।', 'Nothing found. Try another spelling.') + '</div>');
   // a part's meanings arriving while the same results show: only the note changes, so a result being tapped stays in place
   if (box._list === list && box._first && box.contains(box._first)){ const n = box.querySelector('.sload'); if (loading && !n) box.insertAdjacentHTML('afterbegin', note); else if (!loading && n) n.remove(); return; }
   box.innerHTML = note + list; box._list = list; box._first = box.querySelector('.res, .empty');
-  $$('#sRes .res[data-i]').forEach(b => b.onclick = () => openReader(readOrg(), +b.dataset.i, true, +b.dataset.ln));   // at the line found (the owner)
+  const wireRes = () => $$('#sRes .res[data-i]').forEach(b => b.onclick = () => openReader(readOrg(), +b.dataset.i, true, +b.dataset.ln));   // at the line found (the owner)
+  wireRes(); const nm = $('#nearMore'); if (nm) nm.onclick = () => { const l = $('#nearList'); l.innerHTML = resN.map(rowH).join(''); l.hidden = false; nm.remove(); wireRes(); };
   $$('#sRes [data-jump]').forEach(b => b.onclick = () => { const k = b.dataset.jump; if (GROUP[k]) openReader(k, GROUP[k].list[0]); else openReader('k', PARTS[+k.slice(5)].a); });
 }
 // what was typed as first letters, or '' (one word of three or more letters, or single letters with spaces between, with no

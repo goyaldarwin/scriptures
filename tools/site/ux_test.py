@@ -1391,6 +1391,16 @@ async def main():
             const p = lineEl(ID['917.2'], 1), top = p ? Math.round(p.getBoundingClientRect().top - $('#reader .bar').getBoundingClientRect().bottom) : null;
             return {rho, mid, top}; })()""")
         check('Gurbani search: Roman with its vowels spelt any way finds the line (rho for ਰਹੁ); a result opens at the line found', gs['rho'] == ['917.2', 0] and gs['mid'] == ['917.2', 1] and gs['top'] is not None and 0 <= gs['top'] <= 30, gs)
+        # what was typed comes first; near spellings fold into one row at the end (the owner: “waheguru” found 148 verses, chance
+        # ones first); ੴ by ik onkar; जय as जै; a compound's inner a; English by the words that carry it; previews from the line found
+        ws = await ev("""(async () => { const run = async (w, q) => { await openWork(w, true); show('home'); await loadSources(); openSearch('text'); $('#q').value = q; runSearch(); await new Promise(r => setTimeout(r, 80));
+              const rs = [...document.querySelectorAll('#sRes .res')]; return {top: rs[0] ? IT[+rs[0].dataset.i].id : null, snip: rs[0] ? rs[0].querySelector('.snip').textContent : '', n: rs.length, ids: rs.map(b => IT[+b.dataset.i].id), more: !!$('#nearMore')}; };
+            const o = {wahe: await run('guru-granth-sahib', 'waheguru'), ik: await run('guru-granth-sahib', 'ik onkar'), ek: await run('guru-granth-sahib', 'ੴ'), mm: await run('guru-granth-sahib', 'ਮਨ ਮੇਰੇ'),
+              jai: await run('hanuman-chalisa', 'jai hanuman'), hanu: await run('hanuman-chalisa', 'hanu'), ghosts: await run('hanuman-chalisa', 'ghosts'), pavan: await run('sundarkand', 'pavan tanay'), soul: await run('bhagavad-gita', 'soul is eternal')};
+            await run('hanuman-chalisa', 'hanu'); const before = $$('#sRes .res').length; if ($('#nearMore')) $('#nearMore').click(); o.opened = $$('#sRes .res').length > before && !$('#nearMore'); return o; })()""")
+        check('work search: what was typed first, near spellings folded into one row that opens below (waheguru finds the Swayye, ਵਾਹਗੁਰੂ and ਵਾਹਿਗੁਰੂ alike; hanu not kahan te)', ws['wahe']['top'] == '1402.4' and 4 <= ws['wahe']['n'] <= 12 and ws['hanu']['more'] and ws['opened'] and all('जहाँ' not in s for s in [ws['hanu']['snip']]), {k: ws[k] for k in ('wahe', 'hanu', 'opened')})
+        check('work search: ੴ, ik onkar find the Mool Mantar first; जय हनुमान first for “jai hanuman”; pavan tanay finds पवनतनय; English by its words and plurals', ws['ik']['top'] == ws['ek']['top'] == 'mool' and 'जय हनुमान ज्ञान' in ws['jai']['snip'] and sum('पवनतनय' in s for s in [ws['pavan']['snip']]) + (ws['pavan']['n'] >= 3) >= 1 and ws['ghosts']['n'] >= 1 and ws['soul']['n'] >= 1, ws)
+        check('work search: a verse is shown from the line found, whatever the script (ਮਨ ਮੇਰੇ starts its preview at that line)', ws['mm']['snip'].startswith('ਮਨ ਮੇਰੇ') or ws['mm']['snip'].startswith('ਸੁਣਿ ਮਨ'), ws['mm'])
         vw = await ev("""(async () => { await openWork('guru-granth-sahib', true); show('home'); WS().org = 'writer'; renderHome();
             const seg = [...document.querySelectorAll('#orgSeg button')].map(b => b.dataset.org), rows = document.querySelectorAll('#orgList [data-group]').length;
             document.querySelector('[data-group="writer.guru-tegh-bahadur"]').click(); await new Promise(r => setTimeout(r, 400));
