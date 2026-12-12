@@ -119,7 +119,7 @@ def pending():
             lines = [s for k in S if k not in ('au', 'cm') for s in S[k] if s['id'].endswith('-scriptures')]
             multi = any(len(it['v']) > 1 for it in w['items'])   # a work whose every verse is one line (a namavali of single names) has its meaning under its line already
             if multi and lines and not all(s.get('lines') for s in lines): todo.append('meaning not line by line'); note('meaning not line by line')
-        if 'hi' not in ours and not S.get('hi'): todo.append('no Hindi meaning'); note('no Hindi meaning')
+        if 'hi' not in ours and not S.get('hi') and w.get('lang') != 'pa': todo.append('no Hindi meaning'); note('no Hindi meaning')   # Gurbani needs no Hindi (the owner: no Hindi and no grammar for the Granth)
         if 'en' not in ours and not S.get('en'): todo.append('no English meaning'); note('no English meaning')
         if w.get('words') == 'partial': todo.append('word meanings partial'); note('word meanings partial')
         g = os.path.join(LIB, leaf['path'], 'glossary.json')
