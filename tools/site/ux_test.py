@@ -1611,11 +1611,14 @@ async def main():
         ls3 = await ev("""(async () => { libPath = ['aarti']; show('library'); openSearch('lib'); const chips = [...document.querySelectorAll('#sIn .chip')].map(c => c.textContent);
             $('#q').value = 'jai ambe gauri'; libSearch('jai ambe gauri'); const lines = document.querySelectorAll('#sRes [data-line]').length;
             $('#q').value = 'Lakshmi'; libSearch('Lakshmi'); const lk = [...document.querySelectorAll('#sRes .res')].map(b => [b.querySelector('.where').textContent, b.querySelector('.snip').textContent]);
+            document.querySelector('#sIn [data-in="all"]').click(); await new Promise(r => setTimeout(r, 300)); const top = q => { $('#q').value = q; libSearch(q); const b = document.querySelector('#sRes .res .snip'); return b ? b.textContent : ''; };
+            const sai = [top('Sai chalisa'), top('Shri Sai chalisa'), top('shiv chalisa')]; document.querySelector('#sIn [data-in="part"]').click(); await new Promise(r => setTimeout(r, 300));
             $('#q').value = 'hanuman'; libSearch('hanuman'); const onShelf = [...document.querySelectorAll('#sRes [data-hit]')].every(b => !/Chalisa|चालीसा/.test(b.textContent));
             document.querySelector('#sIn [data-in="all"]').click(); await new Promise(r => setTimeout(r, 400)); libSearch('hanuman'); const wide = [...document.querySelectorAll('#sRes [data-hit]')].some(b => /Chalisa|चालीसा/.test(b.textContent));
-            history.back(); await new Promise(r => setTimeout(r, 300)); libPath = []; show('library'); return [chips, lines, onShelf, wide, lk]; })()""")
+            history.back(); await new Promise(r => setTimeout(r, 300)); libPath = []; show('library'); return [chips, lines, onShelf, wide, lk, sai]; })()""")
         check('library search from Aarti: only āratīs, works only (no lines of verses), “Whole library” widens it', len(ls3[0]) == 2 and ls3[1] == 0 and ls3[2] and ls3[3], ls3)
         lk = ls3[4]
+        check('library search puts what is typed first: “Sai chalisa” and “Shri Sai chalisa” find Shri Sai Chalisa on top, “shiv chalisa” Shri Shiv Chalisa', ls3[5] == ['Shri Sai Chalisa', 'Shri Sai Chalisa', 'Shri Shiv Chalisa'], ls3[5])
         check('library search ranks and places: “Lakshmi” in Aarti finds Lakshmi Mata first (her place on its row), each work once', bool(lk) and lk[0] == ['Aarti', 'Lakshmi Mata'] and len(lk) == len(set(map(tuple, lk))) and all(r[0] for r in lk), lk)
         # the timing tools are the admins' only: on another phone no Audio timing, no ⚑, no Review audio timing in ⋮
         ad = await ev("""(async () => { const a0 = S.admin, f0 = S.timing.flagsOn; S.admin = 0; S.timing.flagsOn = true; await openWork('sundarkand', true); await loadSources(); show('home');
