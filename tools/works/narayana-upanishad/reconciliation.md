@@ -37,4 +37,11 @@ Sri Sathya Sai Official's chant (`audio/sri-sathya-sai/`) sings the śānti, the
 Every word has an entry in the shared dictionary (`library/glossary/sa.json`), checked in Monier-Williams and Apte.
 
 ## Meanings
-`meanings/hi/scriptures.json` and `meanings/en/scriptures.json` rest on the words, their grammar and Monier-Williams and Apte; no reading is put to any commentator.
+`meanings/hi/scriptures.json` and `meanings/en/scriptures.json` rest on the words, their grammar and Monier-Williams and Apte; no reading is put to any commentator. Where the words allow more than one reading:
+
+| Khanda | Settled reading | Why |
+|---|---|---|
+| k3 | अनपब्रुवः: "free from reproach" | अपब्रुव, "speaking ill, reproach" (Monier-Williams), with अन्-; it qualifies the one who reaches his full span of life |
+| k3 | प्राजापत्यम्: "lordship over offspring" | "relating to Prajāpati", in a list of worldly gains beside wealth and cattle; the shared entry gives both senses |
+| k4 | ब्रह्मण्यः: "friend of the Veda and the brāhmaṇas" | ब्रह्मण्य, "devoted to sacred knowledge or to brāhmaṇas" (Monier-Williams; Apte), said of Devakī's son and Madhusūdana |
+| k4 | तानेकधा समभरत्: "He brought them together as one", the subject the Puruṣa of the first line | the sentence's verb has no other subject; the three sounds (तान्) are its object |

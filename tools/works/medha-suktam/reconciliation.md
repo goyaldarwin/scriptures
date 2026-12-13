@@ -14,6 +14,9 @@
 - **Sections:** `open` (block 1), `sukta` (blocks 2–5), `end` (blocks 6–7).
 - **The opening mantra is this text's own, not taken from the Taittirīya Upaniṣad** (`taittiriya-upanishad` 1.4.1, the same mantra): the sūkta is the reciters' text of its own source, with its own ॐ, spelling (छन्दो॒भ्यो-ऽध्य॒मृता᳚थ्सम्ब॒भूव॑, शरी॑र-म्मे॒) and line division, where the Upaniṣad follows the Vedic Heritage Portal's (…मृता᳚त्सम्ब॒भूव॑, शरी॑रं मे॒) and ends the mantra with its number (॥१॥); as the Nārāyaṇa Sūkta's सह नाववतु is its own and not the Kaṭha's. The two works' meanings of the mantra say the same thing.
 
+## The recording
+Sri Sathya Sai Official's chant (`audio/sri-sathya-sai/`) sings the opening mantra and goes on to the four mantras without the śānti after it; `shanti.1` stays in the text, as the page has it, and is marked unsung (`source.json` → `"unsung"`, with `"fill": 0`), so no start is set for it.
+
 ## Witnesses (`source/check.py`)
 - **sanskritdocuments.org's मेधासूक्तम्** (doc_veda/medhasukta.html, "Encoded with Accents by Rajagopal Iyer"; the page text as served, SHA-256 in its `.meta.json`): the accented text. It agrees with ours letter for letter and svara for svara. It has one more line, a second Gāyatrī (ॐ म॒हा॒दे॒व्यै च॑ वि॒द्महे॑ ब्रह्मप॒त्नी च॑ धीमहि । तन्नो॑ वाणी प्रचो॒दया᳚त्), before the Haṃsa Gāyatrī; the page does not have it and the recording does not sing it (its transcript goes from मयि सूर्यो भ्राजो दधातु to the Haṃsa Gāyatrī), so it is not in the text.
 - **Sanskrit Wikisource, the Taittirīya Āraṇyaka with svaras** (one page, no edition named): the opening mantra (its 5.4.1, TA 7.4), the sūkta (its 6.39.1–6.42.1, in the recension it prints) and मयि मेधाम् (its 7.42.3).
@@ -31,4 +34,13 @@
 Every word has an entry in the shared dictionary (`library/glossary/sa.json`), checked in Monier-Williams and Apte. No commentary is at hand, so where a reading is open the dictionaries and the grammar decide, and no sense is put to any commentator. A word the recitation joins with a hyphen (the Taittirīya way) is one key, its words in `p`.
 
 ## Meanings
-`meanings/hi/scriptures.json` and `meanings/en/scriptures.json` rest on the mantra's words, their grammar and Monier-Williams and Apte; no reading is put to any commentator.
+`meanings/hi/scriptures.json` and `meanings/en/scriptures.json` rest on the mantra's words, their grammar and Monier-Williams and Apte; no reading is put to any commentator. Where the words allow more than one reading:
+
+| Mantra | Settled reading | Why |
+|---|---|---|
+| m01 | the meaning of Taittirīya Upaniṣad 1.4.1 in this library (`taittiriya-upanishad`), line for line: स्पृणोतु "strengthen", विचर्षणम् "able" | the same mantra has one meaning in every work; the opening mantra is that anuvāka, and its pieces (ॐ। / Om.) follow it |
+| m02 | ब्रह्मा: a brāhmaṇa who knows the Veda, not the god Brahmā | beside ऋषि and आगतश्री, the masculine ब्रह्मन् of one who knows the Veda (Monier-Williams); the footnote says so |
+| m02 | सा नो जुषस्व द्रविणो न मेधे: "O Medhā, such as you are, cherish us as wealth is cherished" | न after द्रविणः is the Vedic particle of comparison, "like", not a negative |
+| m03 | मेधा: "medhā, the power of understanding and retaining knowledge", glossed at its first use | the word runs through the sūkta; the gloss is given once |
+| m04 | आ … जगम्या: "may come", the optative of गम् with आ (आमां … जगम्या); जगती: "moving" | the line opens with आ मां, "to me"; the reading "to be approached" is left out; the shared entry gives the optative only |
+| gayatri | हंस (first word): a vocative, "O Haṃsa" | it stands before हंसाय विद्महे as the call to the one addressed; the footnote gives Haṃsa and Paramahaṃsa as names of the Self |

@@ -26,4 +26,11 @@ Sri Sathya Sai Official's chant (`audio/sri-sathya-sai/`) sings the four ṛks a
 Every word has an entry in the shared dictionary (`library/glossary/sa.json`), checked in Monier-Williams and Apte.
 
 ## Meanings
-`meanings/hi/scriptures.json` and `meanings/en/scriptures.json` rest on the ṛk's words, their grammar and Monier-Williams and Apte; no reading is put to any commentator.
+`meanings/hi/scriptures.json` and `meanings/en/scriptures.json` rest on the ṛk's words, their grammar and Monier-Williams and Apte; no reading is put to any commentator. Where the words allow more than one reading:
+
+| Ṛk | Settled reading | Why |
+|---|---|---|
+| m01 | संसमिद्युवसे … विश्वान्यर्य आ: "you, the lord, unite all things fully together" | सम्-√यु, "unite, join" (Monier-Williams; also "take into oneself"); अर्यः "lord" (Monier-Williams: master); सं सम् इत् emphatic; विश्वानि all things. The other senses (Agni taking the offerings into himself; अर्य "kind") are not well known enough for a footnote |
+| m03 | अभि मन्त्रये वः: "to you all I address one mantra" | Monier-Williams, abhi-√mantr, cites this verse: to address a mantra (acc.) to someone (dat.) |
+| m03 | समानेन वो हविषा जुहोमि: "with one oblation I make offering for you" | वः dative, as in the line before; "your one oblation" (genitive) says the same |
+| all | समान "एक" / "one", सम्- "मिलकर" / "together", the same word throughout | one word for one word of the hymn |

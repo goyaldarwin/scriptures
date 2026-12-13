@@ -23,4 +23,14 @@ Sri Sathya Sai Official's chant (`audio/sri-sathya-sai/`) sings the seven ṛks 
 Every word has an entry in the shared dictionary (`library/glossary/sa.json`), checked in Monier-Williams and Apte.
 
 ## Meanings
-`meanings/hi/scriptures.json` and `meanings/en/scriptures.json` rest on the ṛk's words, their grammar and Monier-Williams and Apte; no reading is put to any commentator.
+`meanings/hi/scriptures.json` and `meanings/en/scriptures.json` rest on the ṛk's words, their grammar and Monier-Williams and Apte; no reading is put to any commentator. Where the words allow more than one reading:
+
+| Ṛk | Settled reading | Why |
+|---|---|---|
+| all | the hymn's questions stay questions; the last line's doubt (यदि वा न वेद) stays a doubt | the hymn answers none of them |
+| m01 | किमावरीवः: "what covered it?" | ā-√vṛ, the intensive; the reading "what stirred?" (√vṛt) is not well known enough for a footnote |
+| m03 | आभु: "all-pervading" | "void" (Monier-Williams for this line) would say the same as तुच्छ्येन, "by the void", beside it |
+| m05 | रश्मिः: "cord", the subject of the two questions | Monier-Williams "measuring cord"; it answers बन्धु, the bond, of ṛk 4 |
+| m05 | रेतोधाः: "those who laid seed" | -धा, "placing, impregnating" (Monier-Williams), not "bearing" |
+| m07 | दधे: "whether it was established or whether not", no agent named | naming one would answer what the hymn leaves open |
+| m07 | सो अङ्ग वेद: "he surely knows" | अङ्ग stresses the verb; not "he alone" |
