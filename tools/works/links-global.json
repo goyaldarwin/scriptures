@@ -196,7 +196,12 @@
 ["vrishbhanu-suta-aarti", 1, 5],
 ["yamuna-aarti", 1, 6],
 ["yashoda-lala-aarti", 1, 4],
-["yugal-kishor-aarti", 1, 9]
+["yugal-kishor-aarti", 1, 9],
+["medha-suktam", 1, 8],
+["narayana-upanishad", 1, 6],
+["nasadiya-suktam", 1, 8],
+["samana-suktam", 1, 5],
+["sannyasa-suktam", 1, 5]
 ],
 "p": [
 ["aditya-hridayam", 1, 1],
@@ -395,7 +400,12 @@
 ["vrishbhanu-suta-aarti", 1, 1],
 ["yamuna-aarti", 1, 1],
 ["yashoda-lala-aarti", 1, 1],
-["yugal-kishor-aarti", 1, 1]
+["yugal-kishor-aarti", 1, 1],
+["medha-suktam", 1, 1],
+["narayana-upanishad", 1, 1],
+["nasadiya-suktam", 1, 1],
+["samana-suktam", 1, 1],
+["sannyasa-suktam", 1, 1]
 ],
 "w": [
 "aditya-hridayam",
@@ -594,6 +604,11 @@
 "vrishbhanu-suta-aarti",
 "yamuna-aarti",
 "yashoda-lala-aarti",
-"yugal-kishor-aarti"
+"yugal-kishor-aarti",
+"medha-suktam",
+"narayana-upanishad",
+"nasadiya-suktam",
+"samana-suktam",
+"sannyasa-suktam"
 ]
 }
