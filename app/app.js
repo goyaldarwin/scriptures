@@ -2395,7 +2395,7 @@ const LATF = {'क': 'k', 'ख': 'k', 'ग': 'g', 'घ': 'g', 'ङ': 'n', 'च':
   'त': 't', 'थ': 't', 'द': 'd', 'ध': 'd', 'प': 'p', 'फ': 'p', 'ब': 'b', 'भ': 'b', 'म': 'm', 'य': 'y', 'र': 'r', 'ल': 'l', 'स': 's', 'ह': 'h', 'अ': 'a', 'इ': 'i', 'उ': 'u', 'ॴ': ''};
 const flLat = fd => [...fd].map(c => LATF[c] != null ? LATF[c] : c).join('');
 // one search scope per meaning language (h, e, and the code of any other: pa); Latin script is searched as Latin
-function buildIdx(){ FOLDPA = W.lang === 'pa'; IDX = IT.map((it, i) => { const h = SRC.hi && SRC.hi.m[it.id], e = SRC.en && SRC.en.m[it.id], vw = fD(it.v.join(' ')), tw = fL((it.t || []).join(' ')), r = {vw, v: vw.join(''), tw, t: tw.join(''), sk: skel(tw), skl: (it.t || []).map(l => skel(fL(l))), h: fD(h ? h[0] : '').join(' '), e: normL(e ? e[0] : ''), fd: it.v.map(flLine)}; r.fl = r.fd.map(flLat);
+function buildIdx(){ FOLDPA = W.lang === 'pa'; IDX = IT.map((it, i) => { const h = SRC.hi && SRC.hi.m[it.id], e = SRC.en && SRC.en.m[it.id], vw = fD(it.v.join(' ')), tw = fL((it.t || []).join(' ')), r = {vw, v: vw.join(''), tw, t: tw.join(''), ts: tw.map(w => w.replace(FOLDPA ? /[aiu]/g : /a/g, '')), sk: skel(tw), skl: (it.t || []).map(l => skel(fL(l))), h: fD(h ? h[0] : '').join(' '), e: normL(e ? e[0] : ''), fd: it.v.map(flLine)}; r.fl = r.fd.map(flLat);
   MK().forEach(k => { if (k !== 'hi' && k !== 'en'){ const x = SRC[k] && SRC[k].m[it.id]; r[k] = fD(x ? x[0] : '').join(' '); } }); return r; }); IDX.w = idxKey(); }
 const scopes = new Set(['v', 'h', 'e', 'n', 'pa']);
 $$('#scope .chip').forEach(c => c.onclick = () => { const s = c.dataset.s; if (scopes.has(s)) scopes.delete(s); else scopes.add(s); c.classList.toggle('on'); runSearch(); });
@@ -2520,9 +2520,14 @@ function runSearch(){
     const d = V ? near(qj, vt, k) : k + 1, al = d === 0 ? aligned(vw, vt, qj) : 0, sc = V && qs.length > 1 ? wordsIn(qs, vw) : 1;
     // the short vowels spellings drop or add are what was typed too, with them left out of both: in Roman letters the a a
     // compound keeps between its words (pavanatanaya for pavan tanay); in Devanagari and Gurmukhi a short i or u inside a word
-    // (ਵਾਹਗੁਰੂ and ਵਾਹਿਗੁਰੂ, ਸਤਗੁਰ and ਸਤਿਗੁਰ, सुमिर and सुमिरि), and in Gurbani's Roman letters its i and u as well
-    const SV = latin ? (FOLDPA ? /[aiu]/g : /a/g) : /[िु]/g, aw = !al && d > 0 && d <= k ? vw.map(w => w.replace(SV, '')) : null, al2 = aw ? aligned(aw, aw.join(''), qs.map(w => w.replace(SV, '')).join(''), qs.length) === 2 : false;   // whole words only: ਵਾਹੁ ਵਾਹੁ ਗੁਰਮੁਖ is not ਵਾਹਿਗੁਰੂ
-    if (al || al2){ add((al === 2 ? 0 : al ? .2 : .3) - sc / 1000, i, LB.verses(), IT[i].v.join(' । '), false, true); continue; }
+    // (ਵਾਹਗੁਰੂ and ਵਾਹਿਗੁਰੂ, ਸਤਗੁਰ and ਸਤਿਗੁਰ, सुमिर and सुमिरि), and in Gurbani's Roman letters its i and u as well. In Roman
+    // letters this is so however far the spelling typed is (the owner: “kr kirpa” is ਕਰਿ ਕਿਰਪਾ, and came after ਕੂੜੇ … ਕਾਰ)
+    const SV = latin ? (FOLDPA ? /[aiu]/g : /a/g) : /[िु]/g, aw = !al && d > 0 && d <= k ? (latin ? x.ts : vw.map(w => w.replace(SV, ''))) : null, al2 = aw ? aligned(aw, aw.join(''), qs.map(w => w.replace(SV, '')).join(''), qs.length) === 2 : false;   // whole words only: ਵਾਹੁ ਵਾਹੁ ਗੁਰਮੁਖ is not ਵਾਹਿਗੁਰੂ
+    // typed in Roman letters, word for word: each word typed the verse's word, or written without its vowels (kr for kari),
+    // or a letter from it with them left out (kirpa for kirapa); not two words whose consonants only happen to agree
+    const wq = latin && !al && !al2 && V && qs.length <= 8 ? qs.map(q => [q, q.replace(SV, '')]) : null;
+    const al3 = wq ? x.tw.some((_, j) => wq.every(([q, q0], m) => { const w = x.tw[j + m], w0 = x.ts[j + m]; return w != null && (w === q || (w0 === q0 && (q === q0 || ed1(q, w)))); })) : false;
+    if (al || al2 || al3){ add((al === 2 ? 0 : al ? .2 : .3) - sc / 1000, i, LB.verses(), IT[i].v.join(' । '), false, true); continue; }
     let m = mean(x, 0); if (m){ add(m[0] === 'e' && !new RegExp('\\b' + nq.replace(/[^a-z0-9 ]/g, '') + '\\b').test(x.e) ? 1.1 : 1, i, m[1], m[2], m[3], true); continue; }
     // in Roman letters, a line whose consonants are what was typed, the vowels spelt any way (the owner: “Ae Man mere tu sada
     // rho”): what was typed, after a meaning holding it, before words scattered over the verse
