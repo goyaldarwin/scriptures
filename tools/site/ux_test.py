@@ -163,6 +163,14 @@ async def main():
                 check(f'{tag}: a draft recording is not played to readers', (await ev("SRC.au ? SRC.au.meta.id : null")) not in drafts)
             await ev("S.timing.on = true; applyTiming()"); await ev("loadSources()"); await pg.wait_for_timeout(600)
             if await ev("!!SRC.au && !!(AUT[0] || []).length"):   # a draft not yet timed (still being transcribed) has no verse to set
+                # a verse after the recording's last timed one, with no time of its own (a closing śānti the transcript missed): its
+                # first start can be set, and the recording's first verse, set by you, is not taken for the one after it (the owner)
+                un = await ev("(() => { const a = AUT[0], m = Math.max(...a.map(x => x[0])); for (let q = m + 1; q < IT.length; q++) if (!SRC.au.at[IT[q].id]) return [q, a.find(x => x[0] === m)[1], SRC.au.tracks[0].dur]; return null; })()")
+                if un and un[2] - un[1] > 4:
+                    q, ls, du = un
+                    got = await ev(f"(() => {{ PL.on = true; PL.t = 0; ytOK = true; const f = AUT[0][0]; setTime(f[0], 1, f[1] + 0.2); const r = setTime({q}, 1, {(ls + du) / 2}); PL.on = false; ytOK = false; return [r !== false, !!SRC.au.at[IT[{q}].id]]; }})()")
+                    check(f'{tag}: a verse after the last timed one, with no time yet, takes its first start', got == [True, True], got)
+                    await ev(f"delete S.timing.fix[tkey()][IT[{q}].id]; delete S.timing.fix[tkey()][IT[AUT[0][0][0]].id]; save(); loadSources()"); await pg.wait_for_timeout(600)
                 j = await ev("AUT[0][1] ? AUT[0][1][0] : AUT[0][0][0]")
                 await ev(f"setTime({j}, 1, AUT[0].find(x => x[0] === {j})[1] + 0.5); setTime({j}, 2, AUT[0].find(x => x[0] === {j})[1] + 3)")
                 ent = await ev(f"AUT[0].find(x => x[0] === {j})")
