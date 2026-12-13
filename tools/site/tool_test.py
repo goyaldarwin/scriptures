@@ -8,6 +8,7 @@
 - A meaning file comes back the same, byte for byte, when a tool writes it again (tools/jsonio.py dump_meanings), its
   footnotes one verse per line.
 - A number of audio timing that tools/settings/common.json names is typed in no script.
+- A verse a recording does not sing (source.json "unsung") has no start in its published timings.
 """
 import ast, contextlib, glob, io, json, os, re, shutil, subprocess, sys, tempfile, tokenize
 HERE = os.path.dirname(os.path.abspath(__file__)); REPO = os.path.dirname(os.path.dirname(HERE))
@@ -233,6 +234,19 @@ def hear_list():
     check('to hear: a part is spread evenly over the recording', H.spread(xs, 4) == [12, 37, 62, 87] and H.spread(xs[:3], 5) == [0, 1, 2] and H.spread(xs, 0) == [])
     check('to hear: at most 30 a work', H.CAP == 30 and H.PART == 15)
 
+def unsung_untimed():
+    """A verse a recording does not sing (source.json "unsung") gets no start, whatever the transcript or the aligner
+    found (docs/PLAYBOOK.md §8): the forced aligner's starts once put an unsung verse back (tools/audio/make_timings.py)."""
+    bad = []
+    for sj in glob.glob(os.path.join(REPO, 'tools', 'works', '*', 'audio', '*', 'source.json')):
+        s = json.load(open(sj, encoding='utf-8'))
+        if not s.get('unsung'): continue
+        lib = os.path.join(REPO, 'library', s['work'], 'audio', s['id'] + '.json')
+        if not os.path.exists(lib): continue
+        at = json.load(open(lib, encoding='utf-8')).get('at', {})
+        bad += [f"{s['work'].split('/')[-1]}/{s['id']}: {i}" for i in s['unsung'] if i in at]
+    check('a verse the recording does not sing has no start', not bad, str(bad[:8]))
+
 def no_merge_marks():
     """A merge left unfinished leaves its marks in a file; none is committed."""
     r = subprocess.run(['git', 'grep', '-l', '-E', '^(<<<<<<<|>>>>>>>) ', '--', 'tools', 'docs', '.github', 'CLAUDE.md'], cwd=REPO, capture_output=True, text=True).stdout.split()
@@ -250,5 +264,5 @@ def one_word():
     check('nothing in the shared code, the docs or a work\'s settings is called a heading', not said, str(said[:8]))
 
 if __name__ == '__main__':
-    alignment_job(); alignment_job_layout(); sparse_scripts(); meaning_files(); named_numbers(); one_word(); writers_names(); repair_by_rhythm(); voice_gaps(); hear_list(); no_merge_marks()
+    alignment_job(); alignment_job_layout(); sparse_scripts(); meaning_files(); named_numbers(); one_word(); writers_names(); repair_by_rhythm(); voice_gaps(); hear_list(); unsung_untimed(); no_merge_marks()
     print(f'{"all tool tests passed" if not BAD else str(len(BAD)) + " tool tests FAILED"}'); sys.exit(1 if BAD else 0)
