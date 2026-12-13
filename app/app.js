@@ -1866,8 +1866,11 @@ function setTime(i, k, sec){
     }
   }
   let pid = null, nid = null;
-  for (let q = jj - 1; q >= 0; q--) if (ownAt(IT[rows[q][0]].id)){ pid = IT[rows[q][0]].id; break; }
-  for (let q = jj + 1; q < rows.length; q++) if (ownAt(IT[rows[q][0]].id)){ nid = IT[rows[q][0]].id; break; }
+  // a verse the recording has no time for yet (jj < 0: its first start set now) finds its neighbours by its place in the text
+  if (jj >= 0){
+    for (let q = jj - 1; q >= 0; q--) if (ownAt(IT[rows[q][0]].id)){ pid = IT[rows[q][0]].id; break; }
+    for (let q = jj + 1; q < rows.length; q++) if (ownAt(IT[rows[q][0]].id)){ nid = IT[rows[q][0]].id; break; }
+  }
   if (jj < 0) for (const r of rows){ const oid = IT[r[0]].id; if (ownAt(oid)){ if (r[0] < i) pid = oid; else if (nid == null) nid = oid; } }
   const p = pid && ownAt(pid), n = nid && ownAt(nid);
   if (k === 2 && v[2] != null && v[2] <= v[1]){
