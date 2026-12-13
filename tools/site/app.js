@@ -692,7 +692,9 @@ function verseHTML(i){
     const lt = LT[y] || ['', ''];
     const pc = [vv.v.length === 1 ? 'one' : '', LT[y] ? 'lt' : ''].filter(Boolean).join(' ');
     return '<p' + (pc ? ' class="' + pc + '"' : '') + '>' + top + lt[0] + w + lt[1] + tail + '</p>'; });
-  let h = '<div class="verse' + (toHear(i) ? ' tohear' : '') + '" id="v' + i + '" data-i="' + i + '">';
+  // lit as it is drawn when it is the verse being recited: playing may start before the reader is open (▶ on the work's page)
+  // or the page may be drawn again around it, and the light must not wait for the next verse
+  let h = '<div class="verse' + (toHear(i) ? ' tohear' : '') + (PL.on && PL.cur === i ? ' now' : '') + '" id="v' + i + '" data-i="' + i + '">';
   const trl = l => '<div>' + svT(l).split(/(?<=,)\s+/).map(x => '<span class="half">' + esc(x).replace(/\s*॥\s*([^॥]*?)\s*॥((?:[^॥\s]+॥)*)/g, ' <span class="dd">॥$1॥$2</span>') + '</span>').join(' ') + '</div>';
   const num = x => esc(x).replace(/\s*(॥[^॥]*॥)\s*$/, '<span style="white-space:nowrap"> $1</span>');
   // one meaning layer: Hindi and Punjabi keep the verse number on its line; English only when line by line

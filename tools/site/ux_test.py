@@ -192,6 +192,10 @@ async def main():
                         check(f'{tag}: outside review mode too, a verse whose end has passed stays lit until the next verse starts', await ev("PL.cur") == v1, [await ev("PL.cur"), v1])
                         await ev(f"ytInfo.t = {s1} + 0.2; PL.cur = -1; tick()")
                         check(f'{tag}: outside review mode, before the end the verse itself is lit', await ev("PL.cur") == v1, [await ev("PL.cur"), v1])
+                        # playing begun from the work's page (the reader not yet open): the reader opened on the verse lights it at once (the owner)
+                        await ev(f"openReader('k', {v1})"); await pg.wait_for_timeout(300)
+                        check(f'{tag}: the reader opened while a verse plays lights that verse at once', await ev(f"document.getElementById('v{v1}').classList.contains('now')"), await ev(f"document.getElementById('v{v1}').className"))
+                        await ev("show('home')"); await pg.wait_for_timeout(200)
                         await ev("S.timing.on = true; PL.on = false; ytOK = false")
                 # only the owner's own act confirms a start (✓ Confirm, or setting a time): playing a start and moving on to the next verse confirms nothing
                 if await ev("AUT[0].length > 6"):
