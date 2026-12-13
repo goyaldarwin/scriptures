@@ -2401,7 +2401,35 @@ function bestLines(i, q, latin){ return IT[i].v.slice(bestLine(i, q, latin)).joi
 // the line of a meaning given line by line that holds what was typed (else 0: the verse's first line)
 function meanLine(i, kind, q){ const m = kind && mean(kind, i), nq = /[a-zA-Z]/.test(q) ? normL(q) : normD(q); if (!m || !Array.isArray(m.p)) return 0;
   const n = m.p.findIndex(x => (/[a-zA-Z]/.test(q) ? normL(x || '') : normD(x || '')).includes(nq)); return n > 0 ? n : 0; }
-function snip(text, q, latin){ const src = text; const low = latin ? normL(src) : normD(src); const nq = latin ? normL(q) : normD(q); let p = low.indexOf(nq); if (p < 0) return esc(src.slice(0, 160)) + (src.length > 160 ? '…' : ''); let a = p < 100 ? 0 : Math.max(0, p - 60), b = Math.min(src.length, Math.max(160, p + nq.length + 80)); if (a > 0){ const sp = src.indexOf(' ', a); if (sp > -1 && sp < p) a = sp + 1; } const s = src.slice(a, b); const pp = (latin ? normL(s) : normD(s)).indexOf(nq); let out; if (pp >= 0 && (latin ? normL(s) : normD(s)).length === s.length) out = esc(s.slice(0, pp)) + '<mark>' + esc(s.slice(pp, pp + nq.length)) + '</mark>' + esc(s.slice(pp + nq.length)); else out = esc(s); return (a > 0 ? '…' : '') + out + (b < src.length ? '…' : ''); }
+// a result's preview, from the line found, with every word that answers what was typed in saffron (the owner: to find at a
+// glance the words typed): a word typed whole or begun, a letter off, its short vowels spelt otherwise, or words typed apart
+// that the text joins (pavan tanay, पवनतनय); typed in Roman letters, the verse's word whose Roman is so (by the verse's own
+// Roman, word for word, line by line); in English meanings, the words that carry the meaning (ghosts, ghost); and with first
+// letters, the words they begin
+const isWord = t => fD(t).some(w => !/^[०-९]+$/.test(w));   // a verse number (॥੧॥) is not a word of its Roman
+const WTOK = /([^\s।॥|,.;:!?"“”‘’()\-–—]+)/;
+// (stricter than finding: a word begun only as the last word typed, a letter off only in five letters or more, so that a
+// preview lights the words typed and not their neighbours: man mere lights ਮਨ ਮੇਰੇ, not ਮਨਮੁਖ or ਮਰਿ)
+function wordHit(key, qs){ if (!key) return false; const SV = /[िुaiu]/g, k0 = key.replace(SV, ''), qj = qs.join(''), last = qs[qs.length - 1];
+  return qs.some(q => key === q || (q === last && q.length >= 3 && key.startsWith(q)) || (q.length >= 5 && ed1(q, key)) || ((q.replace(SV, '').length >= 3 || (q.length >= 2 && q === q.replace(SV, ''))) && key.length >= 3 && k0 === q.replace(SV, ''))   /* rho for ਰਹੁ */)
+    || (qs.length > 1 && key.length >= qj.length - 1 && (key.startsWith(qj) || k0.startsWith(qj.replace(SV, ''))))
+    || (key.length >= 3 && qs.some(q => q.length > key.length && q.startsWith(key))); }
+function snip(text, q, latin, cx){ cx = cx || {}; const src = text; const low = latin ? normL(src) : normD(src); const nq = latin ? normL(q) : normD(q); let p = low.indexOf(nq), a = 0, b = Math.min(src.length, 160);
+  if (p >= 0){ a = p < 100 ? 0 : Math.max(0, p - 60); b = Math.min(src.length, Math.max(160, p + nq.length + 80)); if (a > 0){ const sp = src.indexOf(' ', a); if (sp > -1 && sp < p) a = sp + 1; } }
+  const qLat = /[a-zA-Z]/.test(q), toks = src.split(WTOK);   // odd places are words
+  // what each word is compared by: its folded self, or (a verse, typed in Roman) the Roman of the verse's word at that place
+  let keys;
+  if (latin){ const ew = normL(q).split(/[^a-z']+/).filter(w => w && !ESTOP.has(w)).map(estem); keys = toks.map((t, n) => n % 2 && ew.some(w => { const k = estem(normL(t)); return k === w || (w.length >= 3 && k.startsWith(w)); })); }
+  else if (cx.fl){ keys = toks.map(() => false); const ws = []; toks.forEach((t, n) => { if (n % 2){ const f = fD(t).filter(w => w !== 'ॴ'); if (f.length) ws.push([n, cx.lat ? flLat(firstD(f[0])) : firstD(f[0])]); } });
+    const fs = ws.map(w => w[1]).join(''), at = fs.indexOf(cx.fl); if (at >= 0) for (let j = at; j < at + cx.fl.length && j < ws.length; j++) keys[ws[j][0]] = true; }
+  else if (qLat && cx.i != null){ const it = IT[cx.i], rom = []; it.v.slice(cx.ln || 0).forEach((l, n) => { const vw = l.split(WTOK).filter((t, j) => j % 2 && isWord(t)), tw = fL((it.t || [])[(cx.ln || 0) + n] || '');   // its Roman, folded word by word (ik oankar one word, as ੴ)
+      vw.forEach((t, j) => rom.push(vw.length === tw.length ? tw[j] : null)); });
+    const qs = fL(q); let w = 0; keys = toks.map((t, n) => n % 2 && isWord(t) ? wordHit(rom[w++], qs) : false); }
+  else { const qs = fD(q); keys = toks.map((t, n) => n % 2 && wordHit(fD(t)[0], qs)); }
+  // the words in view, each marked or not; the cut falls between words
+  let out = '', pos = 0; toks.forEach((t, n) => { const e = pos + t.length, from = Math.max(a, pos), to = Math.min(b, e); pos = e; if (to <= from) return;
+    const part = esc(t.slice(from - (e - t.length), to - (e - t.length))); out += keys[n] ? '<mark>' + part + '</mark>' : part; });
+  return (a > 0 ? '…' : '') + out + (b < src.length ? '…' : ''); }
 // A number typed into a work's search finds by number. In a work counted by dohas (the Manas, its kands), the doha is the main
 // counter and the chaupais count again under each: "45" (or "दोहा ४५") finds Doha 45 in each part, "45.3" (or "45 3") Chaupai 3
 // under Doha 45. In a work without dohas (a stotra, an Upanishad), a number finds the verse of that number.
@@ -2519,7 +2547,7 @@ function runSearch(){
   const note = loading ? '<p class="small muted sload">' + T('सभी भागोंके अर्थ खोजे जा रहे हैं…', 'Searching the meanings of every part…') + '</p>' : '';
   // the parts and the groups (the Granth's raags and writers) named by what was typed open from the top of the results
   const jumps = num || SIN && !SALL ? [] : nameHits(q, latin), jl = jumps.map(j => '<button class="jmp" data-jump="' + j.key + '"><div class="where">' + esc(j.kind) + '</div><div class="snip"><b>' + esc(j.name) + '</b> ›</div></button>').join('');
-  const rowH = r => '<button class="res" data-i="' + r[0] + '" data-ln="' + (r[4] || 0) + '"><div class="where">' + esc(itemLabel(r[0])) + (r[1] === LB.verses() ? '' : ' · ' + esc(r[1])) + '</div><div class="snip' + (r[3] ? ' lat' : '') + '">' + snip(r[2], q, r[3]) + '</div></button>';
+  const rowH = r => '<button class="res" data-i="' + r[0] + '" data-ln="' + (r[4] || 0) + '"><div class="where">' + esc(itemLabel(r[0])) + (r[1] === LB.verses() ? '' : ' · ' + esc(r[1])) + '</div><div class="snip' + (r[3] ? ' lat' : '') + '">' + snip(r[2], q, r[3], {i: r[0], ln: r[4] || 0, fl: r[1] === T('पहले अक्षर', 'First letters') ? flq0 : '', lat: latin}) + '</div></button>';
   // the near spellings, when what was typed is found too: one row at the end that opens them in place
   const nearRow = resN.length ? '<button class="nearmore" id="nearMore">' + DEV(resN.length) + (resN.length >= 300 ? '+' : '') + T(' और, थोड़े अलग वर्तनी में', ' more, spelt a little differently') + ' ›</button><div id="nearList" hidden></div>' : '';
   const list = jl + (res.length ? '<p class="small muted">' + DEV(res.length) + (res.length >= 300 ? '+' : '') + T(' परिणाम', ' results') + '</p>' + res.map(rowH).join('') + nearRow : jl ? '' : '<div class="empty">' + T('कुछ नहीं मिला। दूसरा रूप लिखकर देखें।', 'Nothing found. Try another spelling.') + '</div>');
