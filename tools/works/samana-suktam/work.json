@@ -1,0 +1,57 @@
+{
+ "id": "samana-suktam",
+ "path": "hinduism/veda/rigveda/samhita/samana-suktam",
+ "title": {
+  "hi": "समानसूक्तम्",
+  "en": "Samana Suktam"
+ },
+ "by": {
+  "hi": "ऋग्वेद, मण्डल १०, सूक्त १९१",
+  "en": "Rigveda, mandala 10, sukta 191"
+ },
+ "edition": {
+  "hi": "sanskritdocuments.org",
+  "en": "sanskritdocuments.org"
+ },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "सूक्त",
+    "en": "Sukta"
+   },
+   "list": [
+    {
+     "key": "sukta",
+     "hi": "समानसूक्तम्",
+     "en": "Samana Suktam"
+    }
+   ]
+  }
+ ],
+ "types": {
+  "mantra": {
+   "name": {
+    "hi": "मन्त्र",
+    "en": "Mantra"
+   },
+   "short": {
+    "hi": "मं॰",
+    "en": "Man."
+   }
+  },
+  "shanti": {
+   "name": {
+    "hi": "शान्तिमन्त्र",
+    "en": "Shanti Mantra"
+   },
+   "short": {
+    "hi": "शा॰",
+    "en": "Shan."
+   }
+  }
+ }
+}

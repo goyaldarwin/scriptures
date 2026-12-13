@@ -62,6 +62,50 @@
             "A phalashruti follows: let one who is pure and self-restrained offer ghee into the fire every day and, desiring Shri, recite the fifteen-verse hymn constantly. Then come verses in praise of Lakshmi, Vishnu's consort, among them the Lakshmi Gayatri; thirty-seven verses in all. It is among the Pancha Suktas of both the Vaishnava and the Shaiva traditions."
            ]
           }
+         },
+         {
+          "id": "nasadiya-suktam",
+          "work": "nasadiya-suktam",
+          "path": "hinduism/veda/rigveda/samhita/nasadiya-suktam",
+          "title": {
+           "hi": "नासदीयसूक्तम्",
+           "en": "Nasadiya Suktam"
+          },
+          "by": {
+           "hi": "ऋग्वेद, मण्डल १०, सूक्त १२९",
+           "en": "Rigveda, mandala 10, sukta 129"
+          },
+          "edition": {
+           "hi": "sanskritdocuments.org",
+           "en": "sanskritdocuments.org"
+          },
+          "desc": {
+           "hi": "सृष्टिसे पहले क्या था · ७ मन्त्र",
+           "en": "What was before creation · 7 mantras"
+          },
+          "salute": "॥ ॐ श्री परमात्मने नमः ॥"
+         },
+         {
+          "id": "samana-suktam",
+          "work": "samana-suktam",
+          "path": "hinduism/veda/rigveda/samhita/samana-suktam",
+          "title": {
+           "hi": "समानसूक्तम्",
+           "en": "Samana Suktam"
+          },
+          "by": {
+           "hi": "ऋग्वेद, मण्डल १०, सूक्त १९१",
+           "en": "Rigveda, mandala 10, sukta 191"
+          },
+          "edition": {
+           "hi": "sanskritdocuments.org",
+           "en": "sanskritdocuments.org"
+          },
+          "desc": {
+           "hi": "एकता और सद्भाव · ४ मन्त्र",
+           "en": "Unity and harmony · 4 mantras"
+          },
+          "salute": "॥ ॐ श्री परमात्मने नमः ॥"
          }
         ]
        },
@@ -329,6 +373,50 @@
               "After the mantras comes the Durga Gayatri, which calls the goddess Katyayani, Kanyakumari and Durga. Its recitation is commended for overcoming the difficulties of life, and it is one of the Shaiva Pancha Suktas, recited with the Rudram in temples at the abhishek."
              ]
             }
+           },
+           {
+            "id": "medha-suktam",
+            "work": "medha-suktam",
+            "path": "hinduism/veda/yajurveda/krishna-yajurveda/aranyaka/medha-suktam",
+            "title": {
+             "hi": "मेधासूक्तम्",
+             "en": "Medha Suktam"
+            },
+            "by": {
+             "hi": "कृष्ण यजुर्वेद, तैत्तिरीय आरण्यक, प्रपाठक १० (महानारायण)",
+             "en": "Krishna Yajurveda, Taittiriya Aranyaka, prapathaka 10 (Mahanarayana)"
+            },
+            "edition": {
+             "hi": "श्लोकम् (shlokam.org)",
+             "en": "Shlokam (shlokam.org)"
+            },
+            "desc": {
+             "hi": "मेधा, बुद्धि और स्मृतिके लिये प्रार्थना · ५ मन्त्र · हंस गायत्री",
+             "en": "A prayer for medha, intelligence and memory · 5 mantras · Hamsa Gayatri"
+            },
+            "salute": "॥ ॐ श्री परमात्मने नमः ॥"
+           },
+           {
+            "id": "sannyasa-suktam",
+            "work": "sannyasa-suktam",
+            "path": "hinduism/veda/yajurveda/krishna-yajurveda/aranyaka/sannyasa-suktam",
+            "title": {
+             "hi": "संन्याससूक्तम्",
+             "en": "Sannyasa Suktam"
+            },
+            "by": {
+             "hi": "कृष्ण यजुर्वेद, तैत्तिरीय आरण्यक, प्रपाठक १० (महानारायण)",
+             "en": "Krishna Yajurveda, Taittiriya Aranyaka, prapathaka 10 (Mahanarayana)"
+            },
+            "edition": {
+             "hi": "श्लोकम् (shlokam.org)",
+             "en": "Shlokam (shlokam.org)"
+            },
+            "desc": {
+             "hi": "त्याग, ज्ञान और मोक्ष · ४ मन्त्र",
+             "en": "Renunciation, knowledge and liberation · 4 mantras"
+            },
+            "salute": "॥ ॐ श्री परमात्मने नमः ॥"
            }
           ]
          },
@@ -402,6 +490,28 @@
               "The second, the Brahmananda Valli, says at its start \"satyam jnanam anantam brahma\", Brahman is truth, knowledge and the infinite, and tells of the five selves, one within another, in a person: made of food, of breath, of mind, of understanding, and innermost, of bliss; and of the bliss of Brahman, from which words turn back with the mind, not reaching it. In the third, the Bhrigu Valli, Bhrigu asks his father Varuna about Brahman, and Varuna says: that from which all beings are born, by which they live and into which they return, seek to know that; that is Brahman. Through austerity Bhrigu comes to know food, breath, mind and understanding as Brahman in turn, and at last that bliss is Brahman. Adi Shankaracharya wrote a commentary on it."
              ]
             }
+           },
+           {
+            "id": "narayana-upanishad",
+            "work": "narayana-upanishad",
+            "path": "hinduism/veda/yajurveda/krishna-yajurveda/upanishad/narayana-upanishad",
+            "title": {
+             "hi": "नारायणोपनिषद्",
+             "en": "Narayana Upanishad"
+            },
+            "by": {
+             "hi": "कृष्ण यजुर्वेद",
+             "en": "Krishna Yajurveda"
+            },
+            "edition": {
+             "hi": "वैदिक विज्ञानम् (vignanam.org); sanskritdocuments.org",
+             "en": "Vaidika Vignanam (vignanam.org); sanskritdocuments.org"
+            },
+            "desc": {
+             "hi": "नारायण ही सब कुछ · ४ खण्ड · फलश्रुति",
+             "en": "Narayana is all · 4 khandas · Phalashruti"
+            },
+            "salute": "॥ ॐ श्री परमात्मने नमः ॥"
            }
           ]
          }

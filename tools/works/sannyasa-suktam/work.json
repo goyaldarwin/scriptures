@@ -1,0 +1,57 @@
+{
+ "id": "sannyasa-suktam",
+ "path": "hinduism/veda/yajurveda/krishna-yajurveda/aranyaka/sannyasa-suktam",
+ "title": {
+  "hi": "संन्याससूक्तम्",
+  "en": "Sannyasa Suktam"
+ },
+ "by": {
+  "hi": "कृष्ण यजुर्वेद, तैत्तिरीय आरण्यक, प्रपाठक १० (महानारायण)",
+  "en": "Krishna Yajurveda, Taittiriya Aranyaka, prapathaka 10 (Mahanarayana)"
+ },
+ "edition": {
+  "hi": "श्लोकम् (shlokam.org)",
+  "en": "Shlokam (shlokam.org)"
+ },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "सूक्त",
+    "en": "Sukta"
+   },
+   "list": [
+    {
+     "key": "sukta",
+     "hi": "संन्याससूक्तम्",
+     "en": "Sannyasa Suktam"
+    }
+   ]
+  }
+ ],
+ "types": {
+  "mantra": {
+   "name": {
+    "hi": "मन्त्र",
+    "en": "Mantra"
+   },
+   "short": {
+    "hi": "मं॰",
+    "en": "Man."
+   }
+  },
+  "shanti": {
+   "name": {
+    "hi": "शान्तिमन्त्र",
+    "en": "Shanti Mantra"
+   },
+   "short": {
+    "hi": "शा॰",
+    "en": "Shan."
+   }
+  }
+ }
+}

@@ -1,0 +1,30 @@
+# Saṃnyāsa Sūkta (Mahānārāyaṇa, Taittirīya Āraṇyaka 10.10.3), shlokam.org. Made by source/settle.py from the page
+# (scriptures-data); do not edit here. Every correction and choice: reconciliation.md.
+
+@part sukta
+@section sukta
+@topic त्यागसे अमृतत्व | Immortality through renunciation
+[m01 mantra 1]
+न कर्मणा न प्रजया धनेन
+त्यागेनैके अमृतत्वमानशुः ।
+परेण नाकं निहितं गुहायां
+विभ्राजते तद्यतयो विशन्ति ॥
+[m02 mantra 2]
+वेदान्तविज्ञानसुनिश्चितार्थाः
+संन्यासयोगाद्यतयः शुद्धसत्त्वाः ।
+ते ब्रह्मलोके तु परान्तकाले
+परामृतात् परिमुच्यन्ति सर्वे ॥
+@topic हृदय-कमलमें उपासना और प्रणव | Meditation in the lotus of the heart, and Om
+[m03 mantra 3]
+दह्रं विपापं परवेश्मभूतं
+यत्पुण्डरीकं पुरमध्यसꣳस्थम् ।
+तत्रापि दह्रं गगनं विशोकम्
+तस्मिन् यदन्तस्तदुपासितव्यम् ॥
+[m04 mantra 4]
+यो वेदादौ स्वरः प्रोक्तो
+वेदान्ते च प्रतिष्ठितः ।
+तस्य प्रकृतिलीनस्य
+यः परः स महेश्वरः ॥
+@section end
+@topic शान्ति | Shanti
+[take medha-suktam shanti.end]
