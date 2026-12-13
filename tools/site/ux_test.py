@@ -1710,6 +1710,11 @@ async def main():
             const w = [...IT[1].v.join(' ').split(/\\s+/)].find(x => { const g = lookup(x, W.lang); return g && !g.none && g.hi; }); if (!w){ r.push(null); continue; } wordSheet(w, null, W.lang); await new Promise(r => setTimeout(r, 200));
             r.push([...document.querySelectorAll('#sheetBody dl.kv dt')].map(d => d.textContent).some(t => t === 'Hindi' || t === 'हिंदी')); closeSheet(); } return r; })()""")
         check('a word\'s meaning shows only the languages the work has meanings in: no Hindi in Kirtan Sohila, Hindi in Japji Sahib', wl == [False, True], wl)
+        # Hindi looks as large as English (the owner): the Devanagari of NSDev is drawn 20% larger; the verses use NSDevV, unscaled
+        hs2 = await ev("""(async () => { await openWork('sannyasa-suktam', true); openReader('k', 0); await new Promise(r => setTimeout(r, 500));
+            const f = [...document.fonts].filter(x => x.family.replace(/['"]/g, '') === 'NSDev' && x.unicodeRange.includes('U+900')).map(x => x.sizeAdjust);
+            return [f.length > 0 && f.every(a => a === '120%'), getComputedStyle(document.querySelector('#rBody .vtext')).fontFamily.replace(/['"]/g, '').split(',')[0].trim()]; })()""")
+        check('Hindi drawn 20% larger (NSDev Devanagari size-adjust 120%); the verse keeps its size (Vedic or NSDevV first)', hs2[0] and hs2[1] in ('Vedic', 'NSDevV'), hs2)
         # About this work (option F, the owner): the name, its line and the icons in a header that stays while the text scrolls;
         # the share icon in the soft circle shares its name and link; from the library the name and › open the work; on its page, no ›
         sw_ = await ev("""(async () => { await openWork('ramraksha', true); show('home'); $('#hAbout').click(); await new Promise(r => setTimeout(r, 300));
