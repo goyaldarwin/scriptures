@@ -1,0 +1,67 @@
+{
+ "id": "medha-suktam",
+ "path": "hinduism/veda/yajurveda/krishna-yajurveda/aranyaka/medha-suktam",
+ "title": {
+  "hi": "मेधासूक्तम्",
+  "en": "Medha Suktam"
+ },
+ "by": {
+  "hi": "कृष्ण यजुर्वेद, तैत्तिरीय आरण्यक, प्रपाठक १० (महानारायण)",
+  "en": "Krishna Yajurveda, Taittiriya Aranyaka, prapathaka 10 (Mahanarayana)"
+ },
+ "edition": {
+  "hi": "श्लोकम् (shlokam.org)",
+  "en": "Shlokam (shlokam.org)"
+ },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "सूक्त",
+    "en": "Sukta"
+   },
+   "list": [
+    {
+     "key": "sukta",
+     "hi": "मेधासूक्तम्",
+     "en": "Medha Suktam"
+    }
+   ]
+  }
+ ],
+ "types": {
+  "mantra": {
+   "name": {
+    "hi": "मन्त्र",
+    "en": "Mantra"
+   },
+   "short": {
+    "hi": "मं॰",
+    "en": "Man."
+   }
+  },
+  "shanti": {
+   "name": {
+    "hi": "शान्तिमन्त्र",
+    "en": "Shanti Mantra"
+   },
+   "short": {
+    "hi": "शा॰",
+    "en": "Shan."
+   }
+  },
+  "gayatri": {
+   "name": {
+    "hi": "गायत्री मन्त्र",
+    "en": "Gayatri mantra"
+   },
+   "short": {
+    "hi": "गा॰",
+    "en": "Gay."
+   }
+  }
+ }
+}

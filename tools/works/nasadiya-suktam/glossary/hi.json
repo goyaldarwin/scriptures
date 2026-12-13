@@ -1,0 +1,14 @@
+{
+ "एकम्": {
+  "hi": "एक; ‘तद् एकम्’ — ‘वह एक’, सृष्टिसे पहले अकेला रहनेवाला तत्त्व",
+  "en": "one; ‘tad ekam’, ‘That One’, the sole reality before creation",
+  "g": "संख्या (संस्कृत)",
+  "hard": true
+ },
+ "तद्": {
+  "hi": "वह; ‘तद् एकम्’ — ‘वह एक’, सृष्टिसे पहले अकेला रहनेवाला तत्त्व",
+  "en": "that; ‘tad ekam’, ‘That One’, the sole reality before creation",
+  "g": "सर्वनाम (संस्कृत)",
+  "hard": true
+ }
+}

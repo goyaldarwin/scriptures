@@ -189,7 +189,8 @@ for r in REC:
             for i, nl in zip(SPLIT[old], lines): first[i] = h[2 * c]; c += nl
     items = {i: round(max(float(r.get('start', 0)), t - 0.4), 2) for i, t in first.items()}   # a segment may begin just before the track
     for iid in meta.get('unsung', []): items.pop(ID[iid], None)   # a verse the recording does not sing gets no time (source.json "unsung")
-    for iid, t in ALIGNED.get(v, {}).items(): items[ID[iid]] = t[0] if isinstance(t, list) else t   # the forced aligner's starts (alignment.json) replace the transcript's
+    for iid, t in ALIGNED.get(v, {}).items():   # the forced aligner's starts (alignment.json) replace the transcript's, never for a verse not sung
+        if iid not in meta.get('unsung', []): items[ID[iid]] = t[0] if isinstance(t, list) else t
     for iid, t in RHYTHM.get(v, {}).items(): items[ID[iid]] = t[0]   # the repair stage's starts replace the aligner's first ones
     for iid, t in FIX.get(v, {}).items(): items[ID[iid]] = round(max(0, t - 0.4), 2)   # hand-checked starts win (repair.json), with the same small lead
     items = sorted(items.items())

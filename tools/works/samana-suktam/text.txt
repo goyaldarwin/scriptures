@@ -1,0 +1,24 @@
+# Samāna Sūkta (Ṛgveda 10.191), sanskritdocuments.org. Made by source/settle.py from the page (scriptures-data);
+# do not edit here. Every correction and choice: reconciliation.md.
+
+@part sukta
+@section sukta
+@topic अग्निका आवाहन | Calling Agni
+[m01 mantra 1]
+संस॒मिद्यु॑वसे वृष॒न्नग्ने॒ विश्वा᳚न्य॒र्य आ ।
+इ॒ळस्प॒दे समि॑ध्यसे॒ स नो॒ वसू॒न्या भ॑र ॥१॥
+@topic एक साथ चलो, एक मन हो | Walk together, be of one mind
+[m02 mantra 2]
+सं ग॑च्छध्वं॒ सं व॑दध्वं॒ सं वो॒ मनां᳚सि जानताम् ।
+दे॒वा भा॒गं यथा॒ पूर्वे᳚ संजाना॒ना उ॒पास॑ते ॥२॥
+[m03 mantra 3]
+स॒मा॒नो मन्त्रः॒ समि॑तिः समा॒नी
+स॑मा॒नं मनः॑ स॒ह चि॒त्तमे᳚षाम् ।
+स॒मा॒नं मन्त्र॑म॒भि म᳚न्त्रये वः
+समा॒नेन॑ वो ह॒विषा᳚ जुहोमि ॥३॥
+[m04 mantra 4]
+स॒मा॒नी व॒ आकू᳚तिः समा॒ना हृद॑यानि वः ।
+स॒मा॒नम॑स्तु वो॒ मनो॒ यथा᳚ वः॒ सुस॒हास॑ति ॥४॥
+@section end
+@topic शान्ति | Shanti
+[take medha-suktam shanti.end]

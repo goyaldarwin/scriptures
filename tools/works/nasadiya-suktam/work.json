@@ -1,0 +1,57 @@
+{
+ "id": "nasadiya-suktam",
+ "path": "hinduism/veda/rigveda/samhita/nasadiya-suktam",
+ "title": {
+  "hi": "नासदीयसूक्तम्",
+  "en": "Nasadiya Suktam"
+ },
+ "by": {
+  "hi": "ऋग्वेद, मण्डल १०, सूक्त १२९",
+  "en": "Rigveda, mandala 10, sukta 129"
+ },
+ "edition": {
+  "hi": "sanskritdocuments.org",
+  "en": "sanskritdocuments.org"
+ },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "सूक्त",
+    "en": "Sukta"
+   },
+   "list": [
+    {
+     "key": "sukta",
+     "hi": "नासदीयसूक्तम्",
+     "en": "Nasadiya Suktam"
+    }
+   ]
+  }
+ ],
+ "types": {
+  "mantra": {
+   "name": {
+    "hi": "मन्त्र",
+    "en": "Mantra"
+   },
+   "short": {
+    "hi": "मं॰",
+    "en": "Man."
+   }
+  },
+  "shanti": {
+   "name": {
+    "hi": "शान्तिमन्त्र",
+    "en": "Shanti Mantra"
+   },
+   "short": {
+    "hi": "शा॰",
+    "en": "Shan."
+   }
+  }
+ }
+}

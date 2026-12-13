@@ -1,0 +1,67 @@
+{
+ "id": "narayana-upanishad",
+ "path": "hinduism/veda/yajurveda/krishna-yajurveda/upanishad/narayana-upanishad",
+ "title": {
+  "hi": "नारायणोपनिषद्",
+  "en": "Narayana Upanishad"
+ },
+ "by": {
+  "hi": "कृष्ण यजुर्वेद",
+  "en": "Krishna Yajurveda"
+ },
+ "edition": {
+  "hi": "वैदिक विज्ञानम् (vignanam.org); sanskritdocuments.org",
+  "en": "Vaidika Vignanam (vignanam.org); sanskritdocuments.org"
+ },
+ "partitions": [
+  {
+   "id": "k",
+   "kind": "book",
+   "covers": "all",
+   "order": "book",
+   "name": {
+    "hi": "उपनिषद्",
+    "en": "Upanishad"
+   },
+   "list": [
+    {
+     "key": "upanishad",
+     "hi": "नारायणोपनिषद्",
+     "en": "Narayana Upanishad"
+    }
+   ]
+  }
+ ],
+ "types": {
+  "shanti": {
+   "name": {
+    "hi": "शान्तिमन्त्र",
+    "en": "Shanti Mantra"
+   },
+   "short": {
+    "hi": "शा॰",
+    "en": "Shan."
+   }
+  },
+  "khanda": {
+   "name": {
+    "hi": "खण्ड",
+    "en": "Khanda"
+   },
+   "short": {
+    "hi": "खं॰",
+    "en": "Kh."
+   }
+  },
+  "phalashruti": {
+   "name": {
+    "hi": "फलश्रुति",
+    "en": "Phalashruti"
+   },
+   "short": {
+    "hi": "फल॰",
+    "en": "Phala."
+   }
+  }
+ }
+}

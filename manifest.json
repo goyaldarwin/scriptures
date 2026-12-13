@@ -51,31 +51,31 @@
    ]
   },
   {
+   "name": "Nasadiya Suktam",
+   "short_name": "Nasadiya Suk",
+   "url": "./?w=nasadiya-suktam",
+   "icons": [
+    {
+     "src": "app/icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "Samana Suktam",
+   "short_name": "Samana Sukta",
+   "url": "./?w=samana-suktam",
+   "icons": [
+    {
+     "src": "app/icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
    "name": "Aitareya Upanishad",
    "short_name": "Aitareya Upa",
    "url": "./?w=aitareya-upanishad",
-   "icons": [
-    {
-     "src": "app/icon-192.png",
-     "sizes": "192x192"
-    }
-   ]
-  },
-  {
-   "name": "Shri Rudram",
-   "short_name": "Shri Rudram",
-   "url": "./?w=shri-rudram",
-   "icons": [
-    {
-     "src": "app/icon-192.png",
-     "sizes": "192x192"
-    }
-   ]
-  },
-  {
-   "name": "Bhu Suktam",
-   "short_name": "Bhu Suktam",
-   "url": "./?w=bhu-suktam",
    "icons": [
     {
      "src": "app/icon-192.png",
