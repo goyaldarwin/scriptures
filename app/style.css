@@ -104,6 +104,7 @@ html,body{overflow-x:clip}
 .btn[disabled]{opacity:.45;pointer-events:none}
 .tgrp{display:inline-flex;align-items:stretch}.tgrp button+button{margin-left:-1px}.tgrp .tn{min-width:30px;padding:6px 0;font-size:16px;line-height:1}.tgrp .tn:first-child{border-radius:10px 0 0 10px}.tgrp .tn:first-child+button{border-radius:0}.tgrp .tn:first-child+button:last-child{border-radius:0 10px 10px 0}.tgrp button:not(.tn)+.tn{border-radius:0 10px 10px 0}
 .tmark{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px;margin:8px 0 2px}.tmark button{border:1px solid var(--saffron);color:var(--saffron);border-radius:10px;padding:6px 10px;font-size:13.5px;font-weight:700;background:var(--bg)}.tmark button:active{background:color-mix(in srgb,var(--saffron) 18%,transparent)}.tinfo{width:100%;text-align:center;font-size:12.5px;color:var(--muted);font-variant-numeric:tabular-nums}.tinfo .test{color:var(--saffron)}
+.tmark .tic{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:2.2;stroke-linecap:round;vertical-align:-3px;margin-right:4px}   /* the clock and the stop square of Starts now / Ends now */
 .tchips{width:100%;display:flex;justify-content:center;gap:6px;margin-top:-2px}.tmark .tchip{padding:1px 9px;font-size:12px;border-radius:12px;line-height:1.5}   /* Until next as a chip under the times */
 .vundo{position:absolute;left:-28px;bottom:0;height:calc(var(--verse-size) * 1.6);display:flex;align-items:center}.vundo .vb{width:26px;color:var(--saffron);opacity:1}.vundo .vb svg{width:20px;height:20px;stroke-width:2.2;stroke-linecap:round}   /* ↶ Undo: the fourth corner, bottom left, under ▶ */
 body.timing .verse.tohear{box-shadow:inset 3px 0 0 var(--saffron)}.thear{margin:10px 0}.thear summary{cursor:pointer;font-size:15px}.tlist{display:flex;flex-direction:column;max-height:50vh;overflow:auto;margin-top:6px}.tlist button{text-align:left;padding:9px 4px;border-bottom:1px solid var(--rule);font-size:15px}
@@ -125,14 +126,14 @@ body.timing .verse.tohear{box-shadow:inset 3px 0 0 var(--saffron)}.thear{margin:
 .vb{width:19px;height:30px;display:inline-grid;place-items:center;color:var(--muted);opacity:.75}
 .vb svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linejoin:round}
 .vb.bm-on{color:var(--saffron);opacity:1}
-/* timing mode, a verse of more than 5 lines: ⏱ before each line, ⏹ after it (app.js lineButtons); filled saffron once you set it, blue once sent */
+/* timing mode, a verse of more than 5 lines: the clock before each line, the stop square after it (app.js lineButtons); filled saffron once you set it, blue once sent */
 /* pinned to the two sides of the line's first row, never in its text (the owner: they wrapped onto rows of their own at a large letter size) */
 .vtext p.lt{padding:0 32px}.vb.lt{position:absolute;top:calc(var(--verse-size) * .8 - 15px);width:30px;height:30px;border-radius:50%;font-size:17px;line-height:30px;padding:0;margin:0;opacity:1;color:var(--saffron)}.vb.lt.ls{left:0}.vb.lt.le{right:0}.vb.lt svg{width:20px;height:20px;stroke-width:1.8;stroke-linecap:round}
-.vb.lt.mine{background:var(--saffron-soft);box-shadow:0 0 0 2px var(--saffron)}.vb.lt.sent{background:var(--indigo-soft);box-shadow:0 0 0 2px var(--indigo)}   /* ⏱ / ⏹ as on Starts now / Ends now; set: a saffron ring, sent: a blue one */
+.vb.lt.mine{background:var(--saffron-soft);box-shadow:0 0 0 2px var(--saffron)}.vb.lt.sent{background:var(--indigo-soft);box-shadow:0 0 0 2px var(--indigo)}   /* the clock / stop square as on Starts now / Ends now; set: a saffron ring, sent: a blue one */
 .vbm{width:26px;color:var(--indigo);opacity:.85}.vbm svg{width:20px;height:20px;stroke-width:2.2}   /* the bookmark sign larger and darker, easy to see */
 .vend .vb{width:26px;color:var(--indigo);opacity:.85}.vend .vb svg{width:20px;height:20px}   /* ⋮ as large and as blue as the bookmark sign; ▶ keeps its saffron: the main action */
 .bmsec{margin-top:18px}.bmsec summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:8px;padding:2px 0}.bmsec summary::-webkit-details-marker{display:none}.bmsec summary::before{content:'›';display:inline-block;color:var(--muted);font-size:22px;line-height:1;transform:rotate(90deg);transition:transform .15s}.bmsec:not([open]) summary::before{transform:none}.bmsec summary h2{font-size:19px;margin:0}
-.bmrow{display:flex;align-items:stretch;gap:6px}.bmrow .res{flex:1;min-width:0}.bmdel{flex:none;width:44px;display:grid;place-items:center;color:var(--muted);border-bottom:1px solid var(--rule)}.bmdel svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2}
+.bmrow{display:flex;align-items:stretch;gap:6px}.bmrow .res{flex:1;min-width:0}.bmdel{flex:none;width:44px;display:grid;place-items:center;color:var(--muted);border-bottom:1px solid var(--rule)}.bmdel svg{width:19px;height:19px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .bmread{margin:10px 0 8px}   /* Read the bookmarked verses: the whole list as a reading */
 .bmparts{border:1px solid var(--rule);border-radius:18px;background:var(--surface);overflow:hidden;margin:6px 0 4px}.bmpart+.bmpart{border-top:1px solid var(--rule)}.bmph{display:flex;align-items:center;gap:8px;padding:4px 10px 4px 12px}.bmpt{flex:1;min-width:0;min-height:48px;display:flex;align-items:center;gap:10px;text-align:left}.bmpt b{font-weight:600}.bmpt .cnt{color:var(--muted)}.bmpt .chev{display:inline-block;width:14px;color:var(--muted);font-size:20px;line-height:1;transition:transform .15s}.bmpt .chev.on{transform:rotate(90deg)}.bmpr{flex:none;height:36px;padding:0 14px;border-radius:999px;border:1.5px solid var(--indigo);color:var(--indigo);font-weight:600;font-size:14px}.bmpl{padding:0 12px 6px 30px}.bmpl .res:last-child,.bmpl .bmrow:last-child .res,.bmpl .bmrow:last-child .bmdel{border-bottom:0}.bmmore{display:block;width:100%;min-height:44px;text-align:left;color:var(--indigo);font-weight:600;font-size:14px;border-top:1px solid var(--rule)}   /* a long list grouped by part (Bookmarks & notes) */
 .vb.bm-on svg{fill:var(--saffron)}
@@ -174,8 +175,7 @@ body.timing .verse.tohear{box-shadow:inset 3px 0 0 var(--saffron)}.thear{margin:
 .note .who{font-size:12px;opacity:.8;display:flex;gap:8px;align-items:center}
 .note .who button{margin-left:auto;font-size:12px;text-decoration:underline}
 .pause{margin:22px 0;padding:14px;border:1.5px dashed var(--saffron);border-radius:16px;text-align:center;background:var(--saffron-soft)}
-.pause b{display:block;font-size:17px;color:var(--saffron)}
-.pause .sub{font-size:13px;color:var(--muted);margin:2px 0 10px}
+.pause b{display:block;font-size:17px;color:var(--saffron);margin-bottom:10px}
 .colo{margin:26px 0;text-align:center;color:var(--muted);font-size:14.5px}
 .player{position:fixed;left:0;right:0;bottom:0;padding-bottom:env(safe-area-inset-bottom);z-index:21;background:var(--surface);border-top:1px solid var(--rule);box-shadow:0 -4px 14px rgba(0,0,0,.06)}
 .player .wrap{display:flex;align-items:center;gap:2px;min-height:56px}

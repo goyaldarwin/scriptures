@@ -47,6 +47,6 @@ The owner's priorities, in order: **accuracy**, then unambiguity, clarity, consi
 4. **Settle uncertain readings with the owner's printed copy.** Where a text came from the web (Chālīsā, āratīs), compare it with a Gita Press print when the owner provides one. Record the outcome in the work's `reconciliation.md`.
 5. **Check audio against what is sung.** After timing, read each verse's transcript segment against its text, and flag verses where the reciter's wording differs. This catches both text errors and timing errors.
 6. **Finish confirming the times.** The starts each recording lists to check (`docs/PENDING.md`); the owner checks them under ☰ › More settings › Audio timing (`docs/HOW-TO.md` → "Confirm a recording's times"). Helpers can mark too and send the owner a file. The Mānas recording has one dohā (`aranya.46.do46ख`) without a time.
-7. **Player buttons for timing** (offered to the owner): "⏹ End" and "⏱ Next starts" beside play/pause, so marking needs no scrolling.
+7. **Player buttons for timing** (offered to the owner): "End" and "Next starts" beside play/pause, so marking needs no scrolling.
 8. **The apps** (`docs/APPS.md`): the content-rights decision; Android is on Play. The iPhone app is built: the company's Apple enrollment, then TestFlight and review.
 9. **What a shared link shows** (the owner will revisit it): the card image and the text of a shared verse or part, including whether a Gurbani link gets its own ੴ card image.

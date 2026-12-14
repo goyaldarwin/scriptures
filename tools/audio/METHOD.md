@@ -61,7 +61,7 @@ through the refrain because it has no end.
 6. **The owner's confirmation** (built: timing mode, the `confirmed-times` workflow, `confirmed.json`). His starts and ends always win. Each
    start he sets becomes an anchor: the stretch up to his next set start is aligned again (to build), so the verses
    around it improve without being touched, and his first starts on a recording measure its lean.
-   **His lines win too** (built: in a verse of more than 5 lines, ⏱ and ⏹ on each line in timing mode; the `timing`
+   **His lines win too** (built: in a verse of more than 5 lines, a clock and a stop square on each line in timing mode; the `timing`
    workflow writes them to `confirmed-alignment-lines.json`, `make_timings.py` publishes them in the audio file's `lines`). Each mark is a
    singing of that line, with its end where he set one. On that recording MMS's singings of a line he set are not used, an
    MMS singing of another line is used only before the next line he set (a late one would drag the lines after it), and
