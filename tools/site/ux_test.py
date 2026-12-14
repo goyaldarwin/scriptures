@@ -636,7 +636,7 @@ async def main():
         await ev("delete S.src.manas; save(); libPath=[]; show('library')"); await pg.wait_for_timeout(3000)   # the other source's files are in before the library's checks
         hgt = await ev("document.querySelector('#library .bar').getBoundingClientRect().height")
         check('library: the header is one row, even inside a shelf', hgt < 70, hgt)
-        # the library's way back is the breadcrumb row in its header; inside a work, “‹ Library” goes to the library
+        # the library's way back is the breadcrumb row in its header; inside a work, ‹ is Back
         await ev("libPath=[LIB[0].id]; show('library')"); await pg.wait_for_timeout(300)
         crumbs = await ev("document.querySelector('#library .bar #libCrumbs').innerText")
         check('library: breadcrumbs sit in the header', 'Library' in crumbs or 'पुस्तकालय' in crumbs, crumbs)
@@ -711,10 +711,16 @@ async def main():
         await pg.go_back(); await pg.wait_for_timeout(800)
         back2 = await ev("[CURVIEW, libPath.join('/')]")
         check('Back again goes up one shelf', back2 == ['library', '/'.join(trail[:-1])], back2)
+        # ‹ on a work is Back (the owner): to the shelf it was opened from; on the page the app was opened on, to the library
         await ev("(async () => { await openWork('shirdi-sai-dhoop-aarti'); })()"); await pg.wait_for_timeout(1500)
-        await ev("document.querySelector('#hLib').click()"); await pg.wait_for_timeout(600)
+        await ev("document.querySelector('#hLib').click()"); await pg.wait_for_timeout(800)
+        lib = await ev("[CURVIEW, libPath.join('/')]")
+        check('‹ on a work goes back to the shelf it was opened from', lib == ['library', '/'.join(trail[:-1])], [trail[:-1], lib])
+        await ev("(async () => { await openWork('shirdi-sai-dhoop-aarti'); history.replaceState(Object.assign({}, history.state, {d: 0}), ''); })()"); await pg.wait_for_timeout(1500)
+        await ev("document.querySelector('#hLib').click()"); await pg.wait_for_timeout(800)
         lib = await ev("[CURVIEW, libPath.length]")
-        check('“‹ Library” on a work opens the library itself', lib == ['library', 0], lib)
+        check('‹ on a work the app was opened on goes to the library', lib == ['library', 0], lib)
+        check('‹ on a work is the plain ‹ of every page', await ev("document.querySelector('#hLib').textContent.trim() === '' && document.querySelector('#hLib').className === document.querySelector('#rBack').className"))
         gap = await ev("(async () => { await openWork('manas', true); show('bookmarks'); await new Promise(r => setTimeout(r, 300)); const b = [...document.querySelectorAll('#bmBody .acts .btn')].slice(0, 2).map(x => x.getBoundingClientRect()); return b.length == 2 ? Math.round(b[1].left - b[0].right) : -1; })()")
         check('the file buttons stand apart', gap >= 8, gap)
         foot = await ev("(async () => { await openWork('sundarkand', true); show('home'); openReader('k', ID['kishkindha.29.do29']); await new Promise(r => setTimeout(r, 600)); return document.querySelector('#rMid small').textContent; })()")
@@ -1217,12 +1223,10 @@ async def main():
         nx.append(await ev("(() => { const ids = [...document.querySelectorAll('[id]')].map(e => e.id); return ids.length === new Set(ids).size; })()"))   # an id used twice took ⏭'s tap away once
         nx.append(await ev("(async () => { window.__h.forEach(([s, f, c]) => $(s).removeEventListener('click', f, c)); stopAudio(); ytOK = false; $('#player').hidden = true; const keep = window.__keep; " + T1 + " syncStep(); return $('#pToHear').hidden; })()"))
         check('timing: Next ▸ in the player bar (saffron) goes to the next verse to check and plays it, round to the first; the count drops when one is set or ✓ Confirm; hidden when timing is off; no id is used twice; ⏭ still works', nx == [[True, True, True], [0, 1, 2], True, [True, True], True, True, True], nx)
-        # while Audio timing is on, ☰ shows its switch and Clear adjustments at the top level
-        tm2 = await ev("""(async () => { """ + T0 + """ const i = AUT[0][10][0]; openReader('k', i); await new Promise(r => setTimeout(r, 400)); setTime(i, 1, AUT[0][10][1]);
-            document.querySelector('#rMore').click(); await new Promise(r => setTimeout(r, 300)); const r = [!!document.querySelector('#mtm'), !!document.querySelector('#sheetBody [data-m=tclear]')];
-            document.querySelector('#mtm').click(); await new Promise(r => setTimeout(r, 700)); r.push(S.timing.on, !document.querySelector('#sheet').classList.contains('on'), !document.getElementById('v' + i).querySelector('.tmark'));
-            document.querySelector('#rMore').click(); await new Promise(r => setTimeout(r, 300)); r.push(!document.querySelector('#mtm')); closeSheet(); S.timing.on = true; applyTiming(); await loadSources(); """ + T1 + """ return r; })()""")
-        check('☰ while timing is on: the switch turns it off at once and Clear adjustments is there; off, neither shows', tm2 == [True, True, False, True, True, True], tm2)
+        # Audio timing and Clear adjustments are in More settings only, never in ☰, timing on or off (the owner)
+        tm2 = await ev("""(async () => { """ + T0 + """ openReader('k', AUT[0][10][0]); await new Promise(r => setTimeout(r, 400));
+            document.querySelector('#rMore').click(); await new Promise(r => setTimeout(r, 300)); const r = [!!document.querySelector('#sheetBody #mtm'), !!document.querySelector('#sheetBody [data-m=tclear]')]; closeSheet(); """ + T1 + """ return r; })()""")
+        check('☰ while timing is on: no Audio timing switch and no Clear adjustments (they are in More settings)', tm2 == [False, False], tm2)
         # titles follow the text size; the ⋮ menu's ▶ is blue
         hs = await ev("""(async () => { await openWork('manas', true); show('home'); S.settings.tr = true; S.settings.size = 21; applyTheme(); openReader('k', 0); await new Promise(r => setTimeout(r, 400));
             const px = q => parseFloat(getComputedStyle(document.querySelector('#rBody ' + q)).fontSize); const a = ['.part-h b', '.topic-h b', '.vtype', '.tr'].map(px);
@@ -1247,7 +1251,7 @@ async def main():
         order = await ev("(async () => { await openWork('manas', true); show('home'); openReader('k', 0); await new Promise(r => setTimeout(r, 300)); itemMenu(0); await new Promise(r => setTimeout(r, 200)); const r = [...document.querySelectorAll('#sheetBody [data-x]')].map(b => b.dataset.x); closeSheet(); return r; })()")
         check('⋮: Play from here · Write a note · Copy verse and meaning, nothing about timing (the ⚑ does it), and no Improve (no editing in the app)', order[:3] == ['play', 'note', 'copy'] and 'flag' not in order and 'edit' not in order, order)
         check('⋮: then Share verse, and no other share (a part is shared from its row)', order[3:] == ['sv'], order)
-        # a part's row (docs/PLAYBOOK.md §6): ⋮ where › was, and a long press, open its name, Share <part>, ▶ Play and Add to queue;
+        # a part's row (docs/PLAYBOOK.md §6): ⋮ where › was, and a long press, open its name, Share, ▶ Play and Add to queue;
         # a plain tap still opens the part
         ps = await ev("""(async () => { await openWork('manas', true); show('home'); await new Promise(r => setTimeout(r, 300)); const b = document.querySelector('#orgList [data-part]'), li = b.closest('li');
           const xsOf = () => [...document.querySelectorAll('#sheetBody [data-x]')].map(x => x.dataset.x);
@@ -1255,7 +1259,13 @@ async def main():
           li.querySelector('.lmore').click(); await new Promise(r => setTimeout(r, 200));
           const xs = xsOf(), h = document.querySelector('#sheetBody h2').textContent, u = await linkOf('p', +b.dataset.open);
           closeSheet(); return [xs, h === KNAME(+b.dataset.part), /(l=|\/)p[0-9]+$/.test(u), JSON.stringify(held) === JSON.stringify(xs), !li.querySelector('.chev'), [...document.querySelectorAll('#orgList [data-part]')].every(x => x.closest('li').querySelector('.lmore')), [...document.querySelectorAll('#orgList li.rm')].every(l => { const p = l.querySelector('.lplay'), m = l.querySelector('.lmore svg'), d = l.querySelector('.ldur'); if (!p) return true; const a = p.getBoundingClientRect(), b = m.getBoundingClientRect(), c = d.getBoundingClientRect(); const r = l.getBoundingClientRect(); return Math.abs((a.top + a.bottom) / 2 - (b.top + b.bottom) / 2) < 1.5 && Math.abs((a.top + a.bottom) / 2 - (r.top + r.bottom) / 2) < 1.5 && c.right <= b.left - 4 && c.top >= a.bottom - 1 && c.bottom <= r.bottom + 1; })]; })()""")
-        check('a part\'s ⋮ (and a long press): ▶ Play, Add to queue, Share <part>, its name on top, the part\'s link number; ⋮ on every part, no ›; ▶ and ⋮ at the row\'s middle, the time under ▶, inside the row and clear of ⋮', ps[0] == ['rplay', 'rqueue', 'rshare'] and all(ps[1:]), ps)
+        check('a part\'s ⋮ (and a long press): ▶ Play, Add to queue, Share, its name on top, the part\'s link number; ⋮ on every part, no ›; ▶ and ⋮ at the row\'s middle, the time under ▶, inside the row and clear of ⋮', ps[0] == ['rplay', 'rqueue', 'rshare'] and all(ps[1:]), ps)
+        # a tap near a part row's ▶ plays (the owner: a thumb beside it opened the part): above and below it, on its time and just left of it
+        # all reach ▶, the circle the same size; ⋮ and the title keep their own taps
+        hz = await ev("""(async () => { await openWork('nasadiya-suktam', true); show('home'); await new Promise(r => setTimeout(r, 400)); const li = document.querySelector('#orgList li.rm'), p = li.querySelector('.lplay').getBoundingClientRect(), m = li.querySelector('.lmore').getBoundingClientRect(), L = li.getBoundingClientRect(), cx = (p.left + p.right) / 2, cy = (p.top + p.bottom) / 2;
+            const at = (x, y) => { const e = document.elementFromPoint(x, y); return e ? (e.closest('.lplay') ? 'play' : e.closest('.lmore') ? 'more' : 'row') : null; };
+            return [at(cx, L.top + 3), at(cx, L.bottom - 3), at(cx, p.bottom + 12), at(p.left - 8, cy), at((m.left + m.right) / 2, cy), at(L.left + 120, cy), Math.round(p.width)]; })()""")
+        check('a tap near a part row\'s ▶ (above, below, on its time, just left) plays; ⋮ and the title keep theirs; ▶ stays 36 px', hz == ['play', 'play', 'play', 'play', 'more', 'row', 36], hz)
         # the queue (docs/PLAYBOOK.md §6): added while playing it waits, named in the player's line; any ▶ tapped, or ✕, empties it
         qu = await ev("""(async () => { await openWork('manas', true); const P = PARTS.filter(p => firstAu(p.a, p.b) != null); if (P.length < 3) return ['few parts', P.length];
           const r = []; PL.on = true; PL.q = []; queueAdd(P[1].a, P[1].b, KNAME(P[1].k)); queueAdd(P[2].a, P[2].b, KNAME(P[2].k));
@@ -1540,13 +1550,12 @@ async def main():
             S.timing.flags = JSON.parse(k0); syncFlags(); save();
             return [menu.slice(0, 3).join() === 'play,note,copy' && !menu.includes('flag') && !menu.includes('edit'), added.length === 1 && added[0] === i, off, gone]; })()""")
         check('timing flag: not in ⋮; a flag puts only that verse on the check list; the blue dot on ▶ shows it; it leaves once set', all(fg), fg)
-        # "Review timing" (Audio timing settings): off, no flag; on, while playing, a blue ⚑ bottom left of the verse recited and
+        # the ⚑ on an admin's device, with no switch for it (the owner): while playing, a blue ⚑ bottom left of the verse recited and
         # its neighbours, outside timing mode; a tap fills it, marks the verse (on the settings' to-hear list too, and ▶ needs no dot); timing mode hides it
         # no player is left to report a time while this test waits: a real player loaded by an earlier check would set the app playing
         # again in the middle of it and move the light off the verse under test
         vf = await ev("""(async () => { document.querySelector('#ytBox').innerHTML = ''; ytVid = ''; ytOK = false; const k0 = JSON.stringify(S.timing.flags), f0 = S.timing.flagsOn; await openWork('manas', true); await loadSources(); show('home');
-            const i = IT.findIndex(x => x.id === 'bal.1.cau2'); S.timing.flagsOn = false; openReader('k', i); await new Promise(r => setTimeout(r, 400)); const none = !document.querySelector('#v' + i + ' .vflag');
-            S.timing.flagsOn = true; refreshReader(); await new Promise(r => setTimeout(r, 400)); const d = j => getComputedStyle(document.querySelector('#v' + j + ' .vflag')).display, idle = d(i) === 'none';
+            const i = IT.findIndex(x => x.id === 'bal.1.cau2'); show('settings'); renderSettings(); const none = !document.querySelector('#stf'); show('home'); openReader('k', i); await new Promise(r => setTimeout(r, 400)); const d = j => getComputedStyle(document.querySelector('#v' + j + ' .vflag')).display, idle = d(i) === 'none';
             stopAudio(); ytOK = false; PL.on = true; PL.t = AUT.findIndex(a => a.some(x => x[0] === i)); PL.cur = -1; $('#player').hidden = false; document.body.classList.add('playing'); setCur(i); await new Promise(r => setTimeout(r, 400));
             const shown = [d(i - 1), d(i), d(i + 1), d(i + 2)].join() === 'flex,flex,flex,none' && !document.querySelector('#v' + i + ' .vflag .on');
             document.querySelector('#v' + (i + 1) + ' [data-a=tflag]').click(); await new Promise(r => setTimeout(r, 200)); stopAudio(); await new Promise(r => setTimeout(r, 100));
@@ -1557,7 +1566,7 @@ async def main():
             S.timing.on = true; refreshReader(); await new Promise(r => setTimeout(r, 300)); const hidden = !document.querySelector('#v' + i + ' .vflag'); S.timing.on = false;
             S.timing.flags = JSON.parse(k0); S.timing.flagsOn = f0; syncFlags(); save(); refreshReader();
             return [none, idle, shown, kept, filled, listed, hidden]; })()""")
-        check('“Review timing”: while playing, a blue ⚑ on the verse recited and its neighbours; a tap fills it (shown after playing too, with the blue dot on ▶) and lists the verse; hidden in timing mode', all(vf), vf)
+        check('the ⚑ on an admin’s device, no Review timing switch: while playing, a blue ⚑ on the verse recited and its neighbours; a tap fills it (shown after playing too, with the blue dot on ▶) and lists the verse; hidden in timing mode', all(vf), vf)
         # every number is shown as 1 2 3, in Hindi too; a digit inside a word (ओ३म्) and what a textarea holds stay as written
         nm = await ev("""(async () => { const ui = S.settings.ui, ly = JSON.stringify(S.settings.layers); S.settings.ui = 'hi'; applyLang(); await openWork('manas', true); await loadSources(); S.settings.layers = {h: true, e: false, w: false}; syncLayers();
             show('home'); renderHome(); await new Promise(r => setTimeout(r, 300)); const home = document.querySelector('#home').innerText;
@@ -1647,8 +1656,8 @@ async def main():
         check('library search puts what is typed first: “Sai chalisa” and “Shri Sai chalisa” find Shri Sai Chalisa on top, “shiv chalisa” Shri Shiv Chalisa', ls3[5] == ['Shri Sai Chalisa', 'Shri Sai Chalisa', 'Shri Shiv Chalisa'], ls3[5])
         check('library search ranks and places: “Lakshmi” in Aarti finds Lakshmi Mata first (her place on its row), each work once', bool(lk) and lk[0] == ['Aarti', 'Lakshmi Mata'] and len(lk) == len(set(map(tuple, lk))) and all(r[0] for r in lk), lk)
         # the timing tools are the admins' only: on another phone no Audio timing, no ⚑, no Review audio timing in ⋮
-        ad = await ev("""(async () => { const a0 = S.admin, f0 = S.timing.flagsOn; S.admin = 0; S.timing.flagsOn = true; await openWork('sundarkand', true); await loadSources(); show('home');
-            show('settings'); renderSettings(); const set = !!document.querySelector('#stm') || !!document.querySelector('#stf');
+        ad = await ev("""(async () => { const a0 = S.admin, f0 = S.timing.flagsOn; S.admin = 0; await openWork('sundarkand', true); await loadSources(); show('home');
+            show('settings'); renderSettings(); const set = !!document.querySelector('#stm');
             openReader('k', ID['sundar.1.cau1'] || 5); await new Promise(r => setTimeout(r, 400)); const flag = !!document.querySelector('#rBody .vflag');
             itemMenu(ID['sundar.1.cau1'] || 5); await new Promise(r => setTimeout(r, 200)); const menu = !!document.querySelector('#sheetBody [data-x="flag"]'); closeSheet();
             S.admin = 1; show('settings'); renderSettings(); const set1 = !!document.querySelector('#stm');
@@ -1697,11 +1706,26 @@ async def main():
         # ⓘ About this work: under the title, with the work's language and length
         ab = await ev("(async () => { await openWork('ramraksha', true); show('home'); $('#hAbout').click(); await new Promise(r => setTimeout(r, 300)); const t = $('#sheetBody').innerText; closeSheet(); return t; })()")
         check('About this work shows the language and length', ('Sanskrit' in ab or 'संस्कृत' in ab) and ('verses' in ab or 'पद' in ab), ab[:120])
-        # About this work ends with Share <work>, filled as Open; its link names the work by its place in links.json "w"
+        # a word's meaning only in the languages the work has meanings in (the owner): Kirtan Sohila (Punjabi and English) shows no Hindi row; Japji Sahib (with Hindi) does
+        wl = await ev("""(async () => { const r = []; for (const id of ['kirtan-sohila', 'japji-sahib']){ await openWork(id, true); openReader('k', 1); await new Promise(r => setTimeout(r, 500));
+            const w = [...IT[1].v.join(' ').split(/\\s+/)].find(x => { const g = lookup(x, W.lang); return g && !g.none && g.hi; }); if (!w){ r.push(null); continue; } wordSheet(w, null, W.lang); await new Promise(r => setTimeout(r, 200));
+            r.push([...document.querySelectorAll('#sheetBody dl.kv dt')].map(d => d.textContent).some(t => t === 'Hindi' || t === 'हिंदी')); closeSheet(); } return r; })()""")
+        check('a word\'s meaning shows only the languages the work has meanings in: no Hindi in Kirtan Sohila, Hindi in Japji Sahib', wl == [False, True], wl)
+        # Hindi looks as large as English (the owner): the Devanagari of NSDev is drawn 20% larger; the verses use NSDevV, unscaled
+        hs2 = await ev("""(async () => { await openWork('sannyasa-suktam', true); openReader('k', 0); await new Promise(r => setTimeout(r, 500));
+            const f = [...document.fonts].filter(x => x.family.replace(/['"]/g, '') === 'NSDev' && x.unicodeRange.includes('U+900')).map(x => x.sizeAdjust);
+            return [f.length > 0 && f.every(a => a === '120%'), getComputedStyle(document.querySelector('#rBody .vtext')).fontFamily.replace(/['"]/g, '').split(',')[0].trim()]; })()""")
+        check('Hindi drawn 20% larger (NSDev Devanagari size-adjust 120%); the verse keeps its size (Vedic or NSDevV first)', hs2[0] and hs2[1] in ('Vedic', 'NSDevV'), hs2)
+        # About this work (option F, the owner): the name, its line and the icons in a header that stays while the text scrolls;
+        # the share icon in the soft circle shares its name and link; from the library the name and › open the work; on its page, no ›
         sw_ = await ev("""(async () => { await openWork('ramraksha', true); show('home'); $('#hAbout').click(); await new Promise(r => setTimeout(r, 300));
-            const b = $('#abShare'), cls = b ? b.className : '', txt = b ? b.textContent : '', ic = !!(b && b.lastElementChild && b.lastElementChild.matches('svg') && b.lastElementChild.querySelector('use[href="#i-share"]') && b.lastElementChild.getBoundingClientRect().width > 0); let sent = null; const ns = navigator.share; navigator.share = o => { sent = o.text; return Promise.resolve(); };
-            if (b) b.click(); await new Promise(r => setTimeout(r, 400)); navigator.share = ns; closeSheet(); const G = await getJSON('links'); return [cls, txt, sent, (G.w || []).indexOf('ramraksha') + 1, ic]; })()""")
-        check('About this work ends with Share <work>, filled as Open, the share icon after its words as Open has ›, sharing its name and its link (s.craadle.org/w<n> or ?w=)', sw_[0] == 'btn' and sw_[1].endswith(await ev("TT(W.title)")) and sw_[2] is not None and (sw_[2].endswith('/w' + str(sw_[3])) or sw_[2].endswith('?w=ramraksha')) and sw_[3] > 0 and sw_[4], sw_)
+            const b = $('#abShare'), h = document.querySelector('#sheetBody .shead'), ic = !!(b && b.querySelector('use[href="#i-share"]')), circ = b ? getComputedStyle(b).borderRadius : '', here = [!!$('#abOpen'), !!$('#abName')], st = h ? getComputedStyle(h).position : '';
+            let sent = null; const ns = navigator.share; navigator.share = o => { sent = o.text; return Promise.resolve(); };
+            if (b) b.click(); await new Promise(r => setTimeout(r, 400)); navigator.share = ns; closeSheet();
+            show('library'); aboutWork('ramraksha'); await new Promise(r => setTimeout(r, 300)); const lib = [!!$('#abOpen') && !!$('#abOpen').querySelector('use[href="#i-fwd"]'), !!$('#abName')];
+            $('#abName').click(); await new Promise(r => setTimeout(r, 1200)); const went = [CURVIEW, W && W.id]; const G = await getJSON('links'); return [ic, circ, here, st, sent, (G.w || []).indexOf('ramraksha') + 1, lib, went]; })()""")
+        check('About this work: a sticky header with the name, its line and the share icon in a circle, sharing the name and link; from the library the name and › open the work; on its page no ›',
+              sw_[0] and sw_[1] == '50%' and sw_[2] == [False, False] and sw_[3] == 'sticky' and sw_[4] is not None and (sw_[4].endswith('/w' + str(sw_[5])) or sw_[4].endswith('?w=ramraksha')) and sw_[5] > 0 and sw_[6] == [True, True] and sw_[7] == ['home', 'ramraksha'], sw_)
         # the work's page: two lines of its introduction, then About this work; a plan shows its progress as a bar; a vishram's number marks it done and back
         wp = await ev("""(async () => { await openWork('manas', true); WS().org = 'M'; show('home'); await new Promise(r => setTimeout(r, 300));
             const d = DONE(ME(), 'M'), had = Object.assign({}, d); for (const k in d) delete d[k]; d[1] = 1; save(); renderHome();
