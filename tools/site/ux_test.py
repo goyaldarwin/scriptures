@@ -1643,7 +1643,7 @@ async def main():
             let ok = true; try { timingHTML(); } catch (e) { ok = String(e); } A.toHearSet = c; S.timing.on = on; return ok; })()""")
         check('the audio-timing panel draws before the recording\'s lists are ready', tc is True, tc)
         pf = await ev("(async () => { const P = PLANS[0]; const [a, b] = dayRange(P.id, 2); openReader(P.id, a + 3); await new Promise(r => setTimeout(r, 300)); itemMenu(a + 3); await new Promise(r => setTimeout(r, 200)); document.querySelector('#sheetBody [data-x=play]').click(); const r = [PL.end === b, PL.endMsg]; stopAudio(); return r; })()")
-        check('Play from here ends with the open vishram, with its message', pf[0] and 'finished' in pf[1], pf)
+        check('Play from here ends with the open vishram, with its message', pf[0] and 'complete' in pf[1], pf)
         # ---- fixes found by an audit: each is driven the way a reader does it ----
         keep = await ev("JSON.stringify(S)")
         # a search result opened during a plan opens on that plan's day; Back returns to the day and verse that were open, and Continue too
@@ -2277,7 +2277,7 @@ async def group_paath(b, url, shots):
     await F.fill('#gpIn', '12'); await F.dispatch_event('#gpIn', 'input')
     check('group paath: Join waits for all 6 digits', await F.evaluate("document.querySelector('#gpJoin').disabled"))
     await F.fill('#gpIn', '000001'); await F.dispatch_event('#gpIn', 'input'); await F.click('#gpJoin')
-    await F.wait_for_function("(document.querySelector('#gpErr') || {}).textContent && document.querySelector('#gpErr').textContent.includes('Check')", timeout=8000)
+    await F.wait_for_function("(document.querySelector('#gpErr') || {}).textContent && document.querySelector('#gpErr').textContent.includes('check the number')", timeout=8000)
     check('group paath: a code nobody holds is said in red under the box; the sheet stays open, nothing joined', await F.evaluate("GP.role === null && document.querySelector('#sheet').classList.contains('on') && document.querySelector('#gpIn').classList.contains('bad')"))
     await F.evaluate("closeSheet()")
     # Delete code: asked first; then the code is gone from the leader's device and the relay
@@ -2296,7 +2296,7 @@ async def group_paath(b, url, shots):
     held.pop('777777', None); await L.evaluate("gpStop('', 'code'); closeSheet()")
     # a code nobody holds: not joined at all (nothing stuck), and it says to check the number
     await F.evaluate("gpStart('follow', '000001')"); await F.wait_for_function("GP.role === null", timeout=5000)
-    check('group paath: a code nobody holds is not joined, and says to check the number', 'Check the number' in await F.inner_text('#toast') and await F.evaluate("document.querySelector('#player').hidden && !document.body.classList.contains('gpf')"), await F.inner_text('#toast'))
+    check('group paath: a code nobody holds is not joined, and says to check the number', 'check the number' in await F.inner_text('#toast') and await F.evaluate("document.querySelector('#player').hidden && !document.body.classList.contains('gpf')"), await F.inner_text('#toast'))
     # a leader never follows its own code (on its own device)
     await L.evaluate("gpPut(GPM, {code: '108108', key: 'k'.repeat(32)}); gpStart('follow', '108108')"); await L.wait_for_timeout(300)
     check('group paath: a device cannot join its own code', await L.evaluate("GP.role") is None and 'own code' in await L.inner_text('#toast'), await L.inner_text('#toast'))
