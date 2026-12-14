@@ -8,6 +8,15 @@
 const $ = s => document.querySelector(s);
 const $$ = s => Array.from(document.querySelectorAll(s));
 const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
+// Every fixed text of the app (labels, buttons, toasts, hints, placeholders, screen-reader labels, the tour, the share text)
+// lives in tools/site/strings.json, one key each; the build writes them here (docs/PLAYBOOK.md §7). ST(key, vars): the text
+// in the interface language, English where a language lacks it; {n}, {name} … take vars (a {hi, en} value is chosen by
+// language). STN(key, n): key_one when n is 1, else key. SP(key): [hi, en], for the tables a work's own data adds to.
+const STR = '%STRINGS%';
+function ST(key, vars){ const s = STR[key]; if (!s) return key; let t = s[LANG()]; if (t == null) t = s.en;
+  return vars ? t.replace(/\{(\w+)\}/g, (m, k) => vars[k] == null ? m : typeof vars[k] === 'object' ? TT(vars[k]) : String(vars[k])) : t; }
+function STN(key, n, vars){ return ST(n === 1 && STR[key + '_one'] ? key + '_one' : key, Object.assign({n}, vars)); }
+const SP = key => [STR[key].hi, STR[key].en];
 // every number is shown as 1 2 3, in Hindi too (the owner: few read १ २ ३ today); the texts keep their own digits and are
 // shown so: each Devanagari or Gurmukhi number on the page is written in Latin digits as it appears (a digit inside a word,
 // the pluta ३ of ओ३म्, stays); a textarea keeps what it holds, so a correction or a note is saved as written
@@ -25,7 +34,7 @@ function latNode(root){
 new MutationObserver(ms => ms.forEach(m => m.type === 'characterData' ? latNode(m.target) : m.addedNodes.forEach(latNode))).observe(document.documentElement, {childList: true, subtree: true, characterData: true});
 latNode(document.body);
 const ORDH = ['', 'पहला', 'दूसरा', 'तीसरा', 'चौथा', 'पाँचवाँ', 'छठा', 'सातवाँ', 'आठवाँ', 'नवाँ', 'दसवाँ', 'ग्यारहवाँ', 'बारहवाँ', 'तेरहवाँ', 'चौदहवाँ', 'पंद्रहवाँ', 'सोलहवाँ', 'सत्रहवाँ', 'अठारहवाँ', 'उन्नीसवाँ', 'बीसवाँ', 'इक्कीसवाँ', 'बाईसवाँ', 'तेईसवाँ', 'चौबीसवाँ', 'पचीसवाँ', 'छब्बीसवाँ', 'सत्ताईसवाँ', 'अट्ठाईसवाँ', 'उनतीसवाँ', 'तीसवाँ'];
-const TYPEN = {do: ['दोहा', 'Doha'], so: ['सोरठा', 'Soratha'], cha: ['छंद', 'Chhand'], shloka: ['श्लोक', 'Shloka'], cau: ['चौपाई', 'Chaupai']};
+const TYPEN = {do: SP('common_verse_type_doha'), so: SP('common_verse_type_soratha'), cha: SP('common_verse_type_chhand'), shloka: SP('common_verse_type_shloka'), cau: SP('common_verse_type_chaupai')};
 const TYPE = new Proxy({}, {get: (o, k) => TYPEN[k] ? (PAH() && TYPEN[k][2] ? TYPEN[k][2] : T(TYPEN[k][0], TYPEN[k][1])) : ''});
 const TT = o => o ? (typeof o === 'string' ? o : T(o.hi, o.en || o.hi)) : '';
 
@@ -55,7 +64,7 @@ function pairOptions(){ const ks = workKinds(), extra = ks.filter(k => k !== 'hi
 function capKinds(){ const ks = workKinds(); if (W && ks.length < 2) return ks; if (ks.filter(k => k !== 'hi' && k !== 'en').length === 0) return ['hi', 'en'];
   const opts = pairOptions(), sel = (S.settings.pair || '').split(','), ok = opts.find(p => p.join(',') === sel.join(','));
   return ok || opts.find(p => p[1] === (S.settings.ui === 'hi' ? 'hi' : 'en')) || opts[0]; }
-const LBM = kind => kind === 'hi' ? LB.h() : kind === 'en' ? LB.e() : TT((LANGS[kind] && LANGS[kind].meaning || {}).name || {hi: kind, en: kind}) + T(' अर्थ', ' meaning');
+const LBM = kind => kind === 'hi' ? ST('common_hindi_meaning') : kind === 'en' ? ST('common_english_meaning') : TT((LANGS[kind] && LANGS[kind].meaning || {}).name || {hi: kind, en: kind}) + ST('common_meaning_suffix');
 
 /* ---------------- personal store ---------------- */
 const LS = 'manas.personal.v1';
@@ -87,7 +96,7 @@ async function adminFromLink(){
   const q = new URLSearchParams(location.search), pass = q.get('admin'); if (pass == null) return;
   q.delete('admin'); history.replaceState(history.state, '', location.pathname + (q.toString() ? '?' + q : '') + location.hash);   // the phrase never stays in the address bar
   try { const h = [...new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(pass)))].map(b => b.toString(16).padStart(2, '0')).join('');
-    if (h === ADMIN_SHA){ S.admin = 1; save(); toast(T('इस डिवाइसपर ऑडियोका समय चालू', 'Audio timing is on for this device')); } } catch (e) {}
+    if (h === ADMIN_SHA){ S.admin = 1; save(); toast(ST('settings_audio_timing_on')); } } catch (e) {}
 }
 function migrate(){
   if ((S.v || 1) < 2) migrate2();
@@ -153,23 +162,13 @@ let CURVIEW = 'library';
 const PAH = () => !!(W && W.lang === 'pa' && CURVIEW === 'reader' && S.settings.layers.pa && !S.settings.layers.e);
 const TP = o => o && typeof o === 'object' && o.pa && PAH() ? o.pa : TT(o);
 const LANG = () => CURVIEW === 'reader' ? (S.settings.layers.e ? 'en' : S.settings.layers.h ? 'hi' : (S.settings.ui === 'hi' ? 'hi' : 'en')) : (S.settings.ui === 'hi' ? 'hi' : 'en');
-function T(hi, en){ return LANG() === 'en' ? en : hi; }
+function T(hi, en){ return LANG() === 'en' ? en : hi; }   // only for text made from data (a title's hi/en); fixed words come from ST (strings.json)
 const ME = () => S.profiles.find(p => p.id === S.active) || S.profiles[0];
 const SHOWN = () => S.profiles.filter(p => S.show.includes(p.id));
 const WS = () => (S.w[W.id] = S.w[W.id] || {pos: {}, last: null, org: 'k'});
 const KEY = id => W.id + ':' + id;
 const DONE = (p, plan) => ((p.done[W.id] = p.done[W.id] || {})[plan] = p.done[W.id][plan] || {});
 
-/* ---------------- shared labels ---------------- */
-const LB = {
-  h: () => T('हिंदी अर्थ', 'Hindi meaning'), e: () => T('अंग्रेज़ी अर्थ', 'English meaning'), au: () => T('रिकॉर्डिंग', 'Recording'),
-  tr: () => T('लिप्यन्तरण', 'Transliteration'), trSub: () => T('पदके नीचे, रोमन अक्षरोंमें', 'Under the verse, in Roman letters'),
-  sv: () => T('स्वर-चिह्न', 'Accent marks'), svSub: () => T('वैदिक स्वर: उदात्त, अनुदात्त, स्वरित', 'Vedic svaras: udātta, anudātta, svarita'),
-  lines: () => T('हर पंक्तिका अर्थ', 'Meaning per line'), size: () => T('अक्षरका आकार', 'Letter size'), more: () => T('और सेटिंग', 'More settings'), tour: () => T('परिचय लें', 'Take the tour'),
-  bm: () => T('बुकमार्क और टिप्पणियाँ', 'Bookmarks & notes'), verses: () => T('पद', 'Verses'),
-  lib: () => T('पुस्तकालय', 'Library'), src: () => T('स्रोत', 'Sources'), vidhi: () => T('पारायण-विधि', 'Parayan vidhi'),
-  cm: () => T('टीका', 'Commentary'), fn: () => T('पाद-टिप्पणियाँ', 'Footnotes'), fnSub: () => T('अर्थ और टीकाके नीचे पुस्तककी टिप्पणियाँ', 'The book\'s notes, under the meaning or commentary')
-};
 
 /* ---------------- ui helpers ---------------- */
 let toastT;
@@ -182,10 +181,11 @@ function toastAct(msg, label, fn){ const t = $('#toast'); t.innerHTML = esc(msg)
 function toastLight(msg, ms){ const t = $('#toast'); t.textContent = msg; t.classList.add('on', 'act'); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('on', 'act'), ms || 4000); }
 function toast(msg){ $('#toast').classList.remove('act'); const t = $('#toast'); t.textContent = msg; t.classList.add('on'); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('on'), 2600); }
 function applyLang(){ const en = LANG() === 'en'; document.documentElement.lang = en ? 'en' : 'hi'; if (NATIVE && applyLang.ui !== S.settings.ui){ applyLang.ui = S.settings.ui; nativeSend({type: 'widget', lang: S.settings.ui === 'hi' ? 'hi' : 'en'}); }   // the iPhone widget follows हिं · En
-  $$('[data-en]').forEach(el => { if (el.dataset.hi == null) el.dataset.hi = el.innerHTML; el.innerHTML = en ? el.dataset.en : el.dataset.hi; });
-  $$('[data-en-ph]').forEach(el => { if (el.dataset.hiPh == null) el.dataset.hiPh = el.placeholder; el.placeholder = en ? el.dataset.enPh : el.dataset.hiPh; });
-  // a screen reader's label follows the interface language too (one interface language at a time), and a tooltip with it
-  $$('[data-en-aria]').forEach(el => { if (el.dataset.hiAria == null) el.dataset.hiAria = el.getAttribute('aria-label'); const v = en ? el.dataset.enAria : el.dataset.hiAria; el.setAttribute('aria-label', v); if (el.hasAttribute('title')) el.title = v; }); }
+  // the template's fixed words come from strings.json too: data-s (text), data-s-ph (placeholder), data-s-aria (a screen
+  // reader's label, and a tooltip with it; one interface language at a time)
+  $$('[data-s]').forEach(el => { el.textContent = ST(el.dataset.s); });
+  $$('[data-s-ph]').forEach(el => { el.placeholder = ST(el.dataset.sPh); });
+  $$('[data-s-aria]').forEach(el => { const v = ST(el.dataset.sAria); el.setAttribute('aria-label', v); if (el.hasAttribute('title')) el.title = v; }); }
 function applyTheme(){ const r = document.documentElement; if (S.settings.theme === 'auto') r.removeAttribute('data-theme'); else r.setAttribute('data-theme', S.settings.theme); r.style.setProperty('--verse-size', S.settings.size + 'px'); r.style.setProperty('--mean-size', Math.round(S.settings.size * 0.78 * 10) / 10 + 'px'); r.style.setProperty('--ui-zoom', (1 + (S.settings.size - 21) * 0.025).toFixed(3));
   const m = document.querySelector('meta[name=theme-color]'); if (m) m.setAttribute('content', S.settings.theme === 'dark' ? '#14130F' : '#2B3A8C'); }   // the phone's own bar dark too at night   // A−/A+ also scale the library and work pages
 let FROMV = 'library';   // the page a page was opened from: More settings opened from the library searches the library
@@ -247,7 +247,7 @@ function devSave(){ try { localStorage.setItem(DEVK, JSON.stringify(DEVS)); } ca
 // Android app and Chrome share the site's storage: a phone with the app needs no "Get the app" in Chrome either)
 const IN_APP = (() => { let a = false; try { a = new URLSearchParams(location.search).has('app') || /^android-app:\/\//.test(document.referrer) || matchMedia('(display-mode: standalone)').matches || matchMedia('(display-mode: fullscreen)').matches; } catch (e) {}
   if (a && !DEVS.app){ DEVS.app = 1; devSave(); } return a || !!DEVS.app || !!NATIVE; })();
-const mb = b => b < 1e6 ? T('लगभग ' + DEV(Math.max(0.1, Math.round(b / 1e5) / 10)) + ' MB', 'about ' + Math.max(0.1, Math.round(b / 1e5) / 10) + ' MB') : T('लगभग ' + DEV(Math.round(b / 1e6)) + ' MB', 'about ' + Math.round(b / 1e6) + ' MB');
+const mb = b => ST('downloads_size', {n: b < 1e6 ? Math.max(0.1, Math.round(b / 1e5) / 10) : Math.round(b / 1e6)});
 // today's verse (app/verses-<app>.json, made by build.py): day d, local days since 2000-01-01, shows verse d mod the list's length;
 // the widget (apps/ios/Widget) counts the same way, so the widget, the reminder and the app agree
 const APPID = () => new URLSearchParams(location.search).get('app') || 'hinduism';
@@ -267,7 +267,7 @@ async function downloadWork(id){
     done = Math.min(files.length, k + 6); DLBUSY[id] = done / files.length; const bar = document.querySelector('[data-dlbar="' + id + '"]'); if (bar) bar.style.width = Math.round(DLBUSY[id] * 100) + '%';
   }
   delete DLBUSY[id];
-  if (bad){ toast(T('डाउनलोड पूरा नहीं हुआ। इंटरनेट जाँचकर फिर कोशिश करें।', 'The download did not finish. Check the internet and try again.')); }
+  if (bad){ toast(ST('downloads_failed')); }
   else { DEVS.dl[id] = {b: m.works[id][0], at: Date.now()}; devSave(); }
   if (CURVIEW === 'downloads') renderDownloads();
 }
@@ -283,20 +283,20 @@ async function renderDownloads(){
   const total = kept.reduce((a, id) => a + (DEVS.dl[id].b || 0), 0);
   const recent = Object.keys(S.w || {}).filter(id => findWork(id) && !kept.includes(id) && !busy.includes(id) && S.w[id].at).sort((a, b) => S.w[b].at - S.w[a].at).slice(0, 5);
   const row = (id, meta, end) => '<div class="lrow dlrow"><span class="dlw"><span>' + esc(title(id)) + '</span><small>' + meta + '</small></span>' + end + '</div>';
-  const bin = id => '<button class="lbk" data-dlrm="' + esc(id) + '" aria-label="' + esc(T('हटाएँ: ', 'Remove: ') + title(id)) + '"><svg><use href="#i-bin"/></svg></button>';
-  let h = '<p class="dlnote">' + T('डाउनलोड किये ग्रन्थ बिना इंटरनेटके पढ़े जाते हैं।', 'Downloaded works read without the internet.') + '</p>';
+  const bin = id => '<button class="lbk" data-dlrm="' + esc(id) + '" aria-label="' + esc(ST('downloads_remove') + title(id)) + '"><svg><use href="#i-bin"/></svg></button>';
+  let h = '<p class="dlnote">' + ST('downloads_offline_note') + '</p>';
   if (kept.length || busy.length){
-    h += '<h2>' + T('डाउनलोड की गईं', 'Downloaded') + ' <span class="cnt">' + DEV(kept.length) + (total ? ' · ' + mb(total) : '') + '</span></h2><div class="lcard">' +
-      kept.map(id => row(id, mb(DEVS.dl[id].b), '<svg class="dlok" role="img" aria-label="' + T('डाउनलोड हो गई', 'Downloaded') + '"><use href="#i-ok"/></svg>' + bin(id))).join('') +
-      busy.map(id => row(id, (m && m.works[id] ? mb(m.works[id][0]) + ' · ' : '') + T('डाउनलोड हो रही है', 'downloading'), '<span class="dlbar"><span data-dlbar="' + esc(id) + '" style="width:' + Math.round(DLBUSY[id] * 100) + '%"></span></span>')).join('') + '</div>';
+    h += '<h2>' + ST('downloads_kept_title') + ' <span class="cnt">' + DEV(kept.length) + (total ? ' · ' + mb(total) : '') + '</span></h2><div class="lcard">' +
+      kept.map(id => row(id, mb(DEVS.dl[id].b), '<svg class="dlok" role="img" aria-label="' + ST('downloads_kept_mark') + '"><use href="#i-ok"/></svg>' + bin(id))).join('') +
+      busy.map(id => row(id, (m && m.works[id] ? mb(m.works[id][0]) + ' · ' : '') + ST('downloads_busy'), '<span class="dlbar"><span data-dlbar="' + esc(id) + '" style="width:' + Math.round(DLBUSY[id] * 100) + '%"></span></span>')).join('') + '</div>';
   }
-  if (recent.length) h += '<h2>' + T('हालमें खोले', 'Recently opened') + '</h2><div class="lcard">' +
-    recent.map(id => row(id, m && m.works[id] ? mb(m.works[id][0]) : '', '<button class="btn ghost dlget" data-dlget="' + esc(id) + '">' + T('डाउनलोड', 'Download') + '</button>')).join('') + '</div>';
-  if (!kept.length && !busy.length && !recent.length) h += '<p class="dlnote">' + T('कोई ग्रन्थ खोलें; वह यहाँ दिखेगा।', 'Open a work and it shows here.') + '</p>';
-  h += '<p class="dlnote">' + T('सुननेके लिए इंटरनेट चाहिए।', 'Playing needs the internet.') + '</p><div style="height:50px"></div>';
+  if (recent.length) h += '<h2>' + ST('common_recently_opened') + '</h2><div class="lcard">' +
+    recent.map(id => row(id, m && m.works[id] ? mb(m.works[id][0]) : '', '<button class="btn ghost dlget" data-dlget="' + esc(id) + '">' + ST('downloads_get') + '</button>')).join('') + '</div>';
+  if (!kept.length && !busy.length && !recent.length) h += '<p class="dlnote">' + ST('downloads_empty') + '</p>';
+  h += '<p class="dlnote">' + ST('common_playing_need_internet') + '</p><div style="height:50px"></div>';
   body.innerHTML = h;
   $$('#dlBody [data-dlget]').forEach(b => b.onclick = () => downloadWork(b.dataset.dlget));
-  $$('#dlBody [data-dlrm]').forEach(b => b.onclick = () => askYes(T('यह ग्रन्थ इस डिवाइससे हटेगा; इंटरनेटसे फिर खुलेगा।', 'This work will be removed from this device; it still opens with the internet.'), T('हाँ, हटाएँ', 'Yes, remove'), () => removeDownload(b.dataset.dlrm)));
+  $$('#dlBody [data-dlrm]').forEach(b => b.onclick = () => askYes(ST('downloads_remove_question'), ST('common_yes_remove'), () => removeDownload(b.dataset.dlrm)));
 }
 /* Daily reading (iPhone app; the library's ☰ › More settings, open when the page opens): the phone itself reminds at the time and on the days chosen,
    with or without the internet. Tapping it opens the work last read where it was left (?resume=1), or today's verse (?today=1). */
@@ -304,19 +304,19 @@ const REM0 = {on: false, h: 6, m: 30, days: [1, 1, 1, 1, 1, 1, 1], opens: 'left'
 const rem = () => Object.assign({}, REM0, DEVS.rem || {});
 function remSend(){
   const r = rem(), n = S.work && findWork(S.work);
-  nativeSend({type: 'reminder', on: r.on, hour: r.h, minute: r.m, days: r.days, title: T('शास्त्र', 'Scriptures'),
-    body: r.opens === 'today' ? T('आजका पद आपकी प्रतीक्षामें है।', "Today's verse is waiting for you.") : n ? T('पाठका समय: ', 'Time for your reading: ') + TT(n.title) : T('पाठका समय।', 'Time for your reading.'),
+  nativeSend({type: 'reminder', on: r.on, hour: r.h, minute: r.m, days: r.days, title: ST('common_app_name'),
+    body: r.opens === 'today' ? ST('settings_reminder_today_verse_message') : n ? ST('settings_reminder_reading_message_work') + TT(n.title) : ST('settings_reminder_reading_message'),
     path: '/?app=' + encodeURIComponent(APPID()) + (r.opens === 'today' ? '&today=1' : '&resume=1')});
 }
 window.__native = ev => {
   if (ev && ev.type === 'reminder-denied'){ DEVS.rem = Object.assign(rem(), {on: false}); devSave(); if (CURVIEW === 'settings') renderSettings();
-    toast(T('सूचनाएँ बंद हैं: iPhone की Settings › Scriptures › Notifications में चालू करें।', 'Notifications are off: turn them on in the iPhone’s Settings › Scriptures › Notifications.')); }
+    toast(ST('settings_reminder_notification_off')); }
 };
 // a section of More settings that opens and closes (one open at a time, Shelves open when the page opens): its name and a line
 // saying how it is set, so every setting is a tap away rather than a scroll (foldSec)
 let SETSEC = 'dr';
 const foldSec = (key, name, sum, inner, badge) => '<div class="fold' + (SETSEC === key ? ' open' : '') + '"><button class="foldh" data-fold="' + key + '" aria-expanded="' + (SETSEC === key) + '"><svg class="chev"><use href="#i-chev"/></svg><span class="grow"><span class="fn">' + name + (badge || '') + '</span><small>' + sum + '</small></span></button>' + (SETSEC === key ? '<div class="foldb">' + inner + '</div>' : '') + '</div>';
-const iosBadge = () => ' <span class="iosb">' + T('iPhone ऐप', 'iPhone app') + '</span>';
+const iosBadge = () => ' <span class="iosb">' + ST('common_iphone_app') + '</span>';
 
 /* ---------------- wake lock ---------------- */
 let wl = null;
@@ -409,22 +409,22 @@ function wordSheet(raw, alt, lang){
   const ln = g && !g.none && g.lang && LANGS[g.lang] ? ' <span class="wlang">(' + esc(TT(LANGS[g.lang].name)) + ')</span>' : '';
   let h = '<div class="shead"><h2>' + esc(w) + ln + '</h2></div>';   // the word and its language stay on top, the details scroll (the owner)
   if (g && !g.none){
-    if (g.possible) h += '<p class="small muted">' + T('मूल शब्द: ', 'Root: ') + '<b>' + esc(g.possible) + '</b></p>';
+    if (g.possible) h += '<p class="small muted">' + ST('word_possible_root') + '<b>' + esc(g.possible) + '</b></p>';
     const row = (k, v, c) => '<dt>' + k + '</dt><dd' + (c ? ' class="' + c + '"' : '') + '>' + v + '</dd>';
     // a word's meaning only in the languages the work has meanings in (the owner: no Hindi in the Granth, whose meanings are Punjabi and English)
     const mk = l => !W || !W.sources || ((W.sources[l] || []).length > 0);
-    h += '<dl class="kv">' + (g.p && g.p.length ? row(T('शब्द-खण्ड', 'Word parts'), g.p.map(x => '<b>' + esc(x[0]) + '</b> (' + esc(x[1]) + ')').join(' + ')) : '')
-      + (g.pa && mk('pa') ? row(T('पंजाबी', 'Punjabi'), esc(g.pa), 'gur') : '') + (g.hi && mk('hi') ? row(T('हिंदी', 'Hindi'), esc(g.hi)) : '') + (g.en ? row('English', esc(g.en), 'lat') : '')
-      + (g.r && g.r !== w ? row(T('मूल', 'Root'), esc(g.r)) : '') + (GRAMMAR && g.g ? row(T('व्याकरण', 'Grammar'), esc(g.g)) : '') + '</dl>';
+    h += '<dl class="kv">' + (g.p && g.p.length ? row(ST('word_part'), g.p.map(x => '<b>' + esc(x[0]) + '</b> (' + esc(x[1]) + ')').join(' + ')) : '')
+      + (g.pa && mk('pa') ? row(ST('word_punjabi'), esc(g.pa), 'gur') : '') + (g.hi && mk('hi') ? row(ST('word_hindi'), esc(g.hi)) : '') + (g.en ? row(ST('word_english'), esc(g.en), 'lat') : '')
+      + (g.r && g.r !== w ? row(ST('word_root'), esc(g.r)) : '') + (GRAMMAR && g.g ? row(ST('word_grammar'), esc(g.g)) : '') + '</dl>';
   }
-  else h += '<p class="small muted">' + T('इसका अर्थ अभी नहीं है।', 'No meaning yet.') + '</p>';
-  if (EDITS) h += '<div class="acts"><button class="btn small ghost" id="gEdit">' + (g && !g.none ? T('अर्थ बदलें / जोड़ें', 'Edit meaning') : T('अर्थ जोड़ें', 'Add meaning')) + '</button></div>';
+  else h += '<p class="small muted">' + ST('word_no_meaning') + '</p>';
+  if (EDITS) h += '<div class="acts"><button class="btn small ghost" id="gEdit">' + (g && !g.none ? ST('word_edit_meaning') : ST('word_add_meaning')) + '</button></div>';
   openSheet(h); if ($('#gEdit')) $('#gEdit').onclick = () => glossEdit(w, lang || W.lang);
 }
 function glossEdit(w, lang){
   const me = ME(), key = lang + ':' + w, cur = me.gloss[key] || {}, base = dictEntry(lang, w) || {};
-  openSheet('<h2>' + T('शब्दार्थ: ', 'Meaning: ') + esc(w) + '</h2><div class="field"><label>' + LB.h() + '</label><input id="gh" value="' + esc(cur.hi || base.hi || '') + '"></div><div class="field"><label>' + LB.e() + '</label><input id="ge" class="lat" value="' + esc(cur.en || base.en || '') + '"></div><p class="small muted">' + T('यह आपकी फ़ाइलमें “' + esc(me.name) + '” के नामसे सेव होगा।', 'Saved in your file as “' + esc(me.name) + '”.') + '</p><div class="acts"><button class="btn" id="gSave">' + T('सेव करें', 'Save') + '</button>' + (me.gloss[key] ? '<button class="btn ghost" id="gDel">' + T('मेरा अर्थ हटाएँ', 'Remove my meaning') + '</button>' : '') + '</div>');
-  $('#gSave').onclick = () => { me.gloss[key] = {hi: $('#gh').value.trim(), en: $('#ge').value.trim()}; save(); closeSheet(); toast(T('शब्दार्थ सेव हुआ', 'Meaning saved')); refreshReader(); };
+  openSheet('<h2>' + ST('word_edit_title') + esc(w) + '</h2><div class="field"><label>' + ST('common_hindi_meaning') + '</label><input id="gh" value="' + esc(cur.hi || base.hi || '') + '"></div><div class="field"><label>' + ST('common_english_meaning') + '</label><input id="ge" class="lat" value="' + esc(cur.en || base.en || '') + '"></div><p class="small muted">' + ST('word_saved_as', {name: esc(me.name)}) + '</p><div class="acts"><button class="btn" id="gSave">' + ST('common_save') + '</button>' + (me.gloss[key] ? '<button class="btn ghost" id="gDel">' + ST('word_remove_my_meaning') + '</button>' : '') + '</div>');
+  $('#gSave').onclick = () => { me.gloss[key] = {hi: $('#gh').value.trim(), en: $('#ge').value.trim()}; save(); closeSheet(); toast(ST('word_meaning_saved')); refreshReader(); };
   if ($('#gDel')) $('#gDel').onclick = () => { delete me.gloss[key]; save(); closeSheet(); refreshReader(); };
 }
 
@@ -567,15 +567,15 @@ async function persJoin(){ if (!W) return; const w = W, list = await persOf(w.id
     const l = (w.sources[kind] = (w.sources[kind] || []).filter(o => o.id !== s.id)); l.unshift(meta); }); }
 function persValid(X){ return X && X.kind === 'scriptures-source' && typeof X.work === 'string' && X.source && /^[a-z]{2,3}-[a-z0-9-]+$/.test(X.source.id || '') && X.source.lang && X.source.title && X.m && typeof X.m === 'object'; }
 async function persAdd(X){
-  if (!persValid(X)){ toast(T('यह स्रोत-फ़ाइल ठीक नहीं है', 'This source file is not valid')); return; }
-  try { await persTx('readwrite', st => st.put(X, X.work + '/' + X.source.id)); } catch (e) { toast(T('इस डिवाइसमें सहेजा नहीं जा सका', 'Could not keep it on this device')); return; }
-  toast(TT(X.source.title) + T(' — केवल इस डिवाइसमें जुड़ा', ' — added on this device only'));
+  if (!persValid(X)){ toast(ST('settings_source_file_invalid')); return; }
+  try { await persTx('readwrite', st => st.put(X, X.work + '/' + X.source.id)); } catch (e) { toast(ST('settings_source_keep_failed')); return; }
+  toast(TT(X.source.title) + ST('settings_source_added_suffix'));
   if (!X.source.cm){ S.settings.layers[LK(X.source.lang)] = true; S.settings.recite = false; save(); }   // its meaning shows at once
   if (W && W.id === X.work){ await persJoin(); await loadSources('meanings'); IDX = null; syncLayers(); if (CURVIEW === 'reader') refreshReader(); }
 }
 async function persRemove(id){ if (!W) return; try { await persTx('readwrite', st => st.delete(W.id + '/' + id)); } catch (e) {}
   for (const k in W.sources) W.sources[k] = W.sources[k].filter(o => !(o.personal && o.id === id)); delete PERS.src[id];
-  await loadSources('meanings'); IDX = null; syncLayers(); toast(T('इस डिवाइससे हटाया', 'Removed from this device')); }
+  await loadSources('meanings'); IDX = null; syncLayers(); toast(ST('settings_source_removed')); }
 
 /* ---------------- sources: meanings, commentaries and audio ---------------- */
 function srcList(kind){ return ((W.sources || {})[kind] || []).filter(s => s.status !== 'draft' || S.timing.on); }   // a draft recording is heard only while reviewing timings
@@ -657,7 +657,7 @@ const shownKinds = () => capKinds().filter(k => layerOn(LK(k)));   // the meanin
 
 /* ---------------- reader: continuous scroll over a kāṇḍa or a day's pāṭh ---------------- */
 let R = {org: 'k', a: 0, b: 0, n: 0, pf: -1, pt: -1};
-const VSHORT = {cau: ['चौ॰', 'Chau.'], do: ['दो॰', 'Do.'], so: ['सो॰', 'So.'], cha: ['छं॰', 'Cha.'], shloka: ['श्लो॰', 'Shl.']};
+const VSHORT = {cau: SP('reader_verse_type_chaupai_short'), do: SP('reader_verse_type_doha_short'), so: SP('reader_verse_type_soratha_short'), cha: SP('reader_verse_type_chhand_short'), shloka: SP('reader_verse_type_shloka_short')};
 // A work may name its own verse types (work.json → "types": {type: {name, short}}); they add to or replace the built-in ones while it is open.
 const TYPES0 = [[TYPEN, Object.assign({}, TYPEN)], [VSHORT, Object.assign({}, VSHORT)]];
 function applyTypes(){
@@ -682,17 +682,17 @@ function verseHTML(i){
     // verse's start, where Play from here is chosen), bookmark (bottom right, the owner: at the verse's end, where a verse
     // liked is kept once it has been read or heard). A one-line verse is given a second line's height so the corners stay apart.
     // A verse flagged for its timing has the blue dot on ▶ (the owner: the flag and the dot, nothing in ⋮)
-    const top = y === 0 ? (hasAu(i) ? '<button class="vb vplay" data-a="play" aria-label="' + T('सुनें', 'Play') + '"><svg><use href="#i-play"/></svg>' + (SRC.au && flagsNow()[id] ? REVB : '') + '</button>' : '') + '<button class="vb vmore" data-a="menu" aria-label="' + T('पदका मेनू', 'Verse menu') + '"><svg><use href="#i-more"/></svg></button>' : '';
+    const top = y === 0 ? (hasAu(i) ? '<button class="vb vplay" data-a="play" aria-label="' + ST('common_play') + '"><svg><use href="#i-play"/></svg>' + (SRC.au && flagsNow()[id] ? REVB : '') + '</button>' : '') + '<button class="vb vmore" data-a="menu" aria-label="' + ST('reader_verse_menu_open') + '"><svg><use href="#i-more"/></svg></button>' : '';
     // the bottom-left corner in timing mode (the owner: Undo and Correct never make sense together, so they share it):
     // ✓ Confirm on a verse still to hear (a helper's mark, one the library lists, one flagged), ↶ Undo on a start you set
     const by = S.timing.on && SRC.au ? fromOf(id) : undefined, mine = S.timing.on && SRC.au && (myStarts()[id] || lineUndoable(id));
-    const okB = '<span class="vundo"><button class="vb" data-a="tok" aria-label="' + T('पुष्टि', 'Confirm') + '" title="' + T('पुष्टि', 'Confirm') + '"><svg><use href="#i-ok"/></svg></button></span>';
-    const undo = !last || !S.timing.on || !SRC.au ? '' : by ? okB : mine ? '<span class="vundo"><button class="vb" data-a="tundo" aria-label="' + T('पहले जैसा', 'Undo') + '" title="' + T('पहले जैसा', 'Undo') + '"><svg><use href="#i-undo"/></svg></button></span>' : toHear(i) && SRC.au.at[id] ? okB : '';
+    const okB = '<span class="vundo"><button class="vb" data-a="tok" aria-label="' + ST('timing_confirm') + '" title="' + ST('timing_confirm') + '"><svg><use href="#i-ok"/></svg></button></span>';
+    const undo = !last || !S.timing.on || !SRC.au ? '' : by ? okB : mine ? '<span class="vundo"><button class="vb" data-a="tundo" aria-label="' + ST('timing_undo') + '" title="' + ST('timing_undo') + '"><svg><use href="#i-undo"/></svg></button></span>' : toHear(i) && SRC.au.at[id] ? okB : '';
     // ⚑ (bottom left) on an admin’s device (no switch: the owner), outside timing
     // mode (where ↶ has that corner): shown while playing on the verse being recited and the verses just before and after it
     // (the light may already have moved on), and always once marked (filled blue, the blue dot on ▶ too)
-    const flagOn = ADMIN() && !S.timing.on, flag = last && flagOn && hasAu(i) ? '<span class="vflag"><button class="vb' + (SRC.au && flagsNow()[id] ? ' on' : '') + '" data-a="tflag" aria-label="' + T('ऑडियोका समय जाँचें', 'Review audio timing') + '"><svg><use href="#i-flag"/></svg></button></span>' : '';
-    const tail = last ? '<span class="vend"><button class="vb vbm' + (bm ? ' bm-on' : '') + '" data-a="bm" aria-label="' + T('बुकमार्क', 'Bookmark') + '"><svg><use href="#i-bm"/></svg></button></span>' + undo + flag : '';
+    const flagOn = ADMIN() && !S.timing.on, flag = last && flagOn && hasAu(i) ? '<span class="vflag"><button class="vb' + (SRC.au && flagsNow()[id] ? ' on' : '') + '" data-a="tflag" aria-label="' + ST('timing_review_flag') + '"><svg><use href="#i-flag"/></svg></button></span>' : '';
+    const tail = last ? '<span class="vend"><button class="vb vbm' + (bm ? ' bm-on' : '') + '" data-a="bm" aria-label="' + ST('reader_verse_bookmark') + '"><svg><use href="#i-bm"/></svg></button></span>' + undo + flag : '';
     const lt = LT[y] || ['', ''];
     const pc = [vv.v.length === 1 ? 'one' : '', LT[y] ? 'lt' : ''].filter(Boolean).join(' ');
     return '<p' + (pc ? ' class="' + pc + '"' : '') + '>' + top + lt[0] + w + lt[1] + tail + '</p>'; });
@@ -702,7 +702,7 @@ function verseHTML(i){
   const trl = l => '<div>' + svT(l).split(/(?<=,)\s+/).map(x => '<span class="half">' + esc(x).replace(/\s*॥\s*([^॥]*?)\s*॥((?:[^॥\s]+॥)*)/g, ' <span class="dd">॥$1॥$2</span>') + '</span>').join(' ') + '</div>';
   const num = x => esc(x).replace(/\s*(॥[^॥]*॥)\s*$/, '<span style="white-space:nowrap"> $1</span>');
   // one meaning layer: Hindi and Punjabi keep the verse number on its line; English only when line by line
-  const lay = (kind, m, x, fn) => '<div class="layer ' + LCLS(kind) + '">' + hardWords(kind !== 'en' || m.p ? num(x) : esc(x), kind).replace(/\n/g, '<br>') + (m.edited ? '<span class="tag">' + (kind === 'en' ? 'edited' : T('संशोधित', 'edited')) + '</span>' : '') + (fn && m.f && fnOn() ? '<div class="fn">' + m.f.map(esc).join('<br>') + '</div>' : '') + '</div>';
+  const lay = (kind, m, x, fn) => '<div class="layer ' + LCLS(kind) + '">' + hardWords(kind !== 'en' || m.p ? num(x) : esc(x), kind).replace(/\n/g, '<br>') + (m.edited ? '<span class="tag">' + ST('reader_verse_edited') + '</span>' : '') + (fn && m.f && fnOn() ? '<div class="fn">' + m.f.map(esc).join('<br>') + '</div>' : '') + '</div>';
   const ks = shownKinds(), MS = {}; ks.forEach(k => { const m = mean(k, i); if (m) MS[k] = m; });
   const on = ks.filter(k => MS[k]);
   // line by line (☰ › More settings › "Meaning per line", off by default): a source that gives one piece per verse line
@@ -732,12 +732,12 @@ function verseHTML(i){
   h += whole(true);
   // the commentary, when one is chosen: after the meanings, under its name, in its own language's letters
   const cm = cmOf(i); if (cm) h += '<div class="layer cm' + (SRC.cm.meta.lang === 'en' ? ' lat' : '') + '" lang="' + esc(SRC.cm.meta.lang) + '"><span class="lbl">' + esc(TT(SRC.cm.meta.title)) + '</span>' + cmBody(i, cm) + (cm[1] && fnOn() ? '<div class="fn">' + cm[1].map(esc).join('<br>') + '</div>' : '') + '</div>';
-  for (const p of SHOWN()) (p.notes[KEY(id)] || []).forEach((n, k) => { h += '<div class="note"><div class="who">' + new Date(n.ts).toLocaleDateString(LANG() === 'en' ? 'en-IN' : 'hi-IN') + (p.id === me.id ? '<button data-a="enote" data-k="' + k + '">' + T('बदलें', 'Edit') + '</button>' : '') + '</div>' + esc(n.t).replace(/\n/g, '<br>') + '</div>'; });
+  for (const p of SHOWN()) (p.notes[KEY(id)] || []).forEach((n, k) => { h += '<div class="note"><div class="who">' + new Date(n.ts).toLocaleDateString(LANG() === 'en' ? 'en-IN' : 'hi-IN') + (p.id === me.id ? '<button data-a="enote" data-k="' + k + '">' + ST('reader_verse_note_edit') + '</button>' : '') + '</div>' + esc(n.t).replace(/\n/g, '<br>') + '</div>'; });
   return h + '</div>';
 }
 function pauseHTML(i){
   const list = pauseAfter[i]; if (!list) return '';
-  return list.filter(([o]) => R.org === 'k' || R.org === o).map(([o, n]) => { const done = DONE(ME(), o)[n]; return '<div class="pause" data-pause="' + o + n + '"><b>' + PNAME(o) + ' · ' + VN(n, o) + '</b><button class="btn small' + (done ? ' ghost' : '') + '" data-a="done" data-o="' + o + '" data-n="' + n + '" data-i="' + i + '">' + (done ? T('✓ पूर्ण', '✓ Complete') : T(UNIT(o).hi + ' पूर्ण करें', 'Mark ' + UNIT(o).en.toLowerCase() + ' complete')) + '</button></div>'; }).join('');
+  return list.filter(([o]) => R.org === 'k' || R.org === o).map(([o, n]) => { const done = DONE(ME(), o)[n]; return '<div class="pause" data-pause="' + o + n + '"><b>' + PNAME(o) + ' · ' + VN(n, o) + '</b><button class="btn small' + (done ? ' ghost' : '') + '" data-a="done" data-o="' + o + '" data-n="' + n + '" data-i="' + i + '">' + (done ? ST('reader_vishram_complete') : ST('reader_vishram_mark_complete', {unit: {hi: UNIT(o).hi, en: UNIT(o).en.toLowerCase()}})) + '</button></div>'; }).join('');
 }
 // the verse type as a title above the verse, “॥ चौपाई ॥”, shown only where the type changes:
 // before the first chaupāī of a run, then before the dohā that follows, and so on — and at the start of what is read
@@ -885,7 +885,7 @@ function backPill(){
     show = !(r && r.bottom > 70 && r.top < innerHeight - 90);
   }
   if (show){ const where = a.org === 'k' ? placeOf(a.i) : [VN(rangeFor(a.org, a.i)[2], a.org), SECN(PAGES[itemPage[a.i]].s)].filter(Boolean).join(' · ');
-    const h = '<b><span class="arr">' + (a.i >= topVisibleItem() ? '↓' : '↑') + '</span>' + T('', 'Back to ') + esc(playLabel(a.i)) + T(' पर लौटें', '') + '</b>' + (where ? '<small>' + esc(where) + '</small>' : '');   // as “Go to …”: an arrow pointing the way, the place, the part or day
+    const h = '<b><span class="arr">' + (a.i >= topVisibleItem() ? '↓' : '↑') + '</span>' + ST('reader_back_to', {name: esc(playLabel(a.i))}) + '</b>' + (where ? '<small>' + esc(where) + '</small>' : '');   // as “Go to …”: an arrow pointing the way, the place, the part or day
     if (b.innerHTML !== h) b.innerHTML = h;
     // above the reader's bottom bar (the sections) and the player, never over them
     const nb = $('#reader .navbar'), pl = $('#player'), tops = [innerHeight];
@@ -934,7 +934,7 @@ function fixLast(){
 }
 function openReader(org, i, flash, line){
   if (!wReady){ whenReady().then(() => openReader(org, i, flash, line)); return; }   // the meanings are still on their way (openWork)
-  if (!S.hinted && !TOUR){ S.hinted = 1; save(); setTimeout(() => toast(T('किसी शब्दको दबाकर अर्थ देखें', 'Tap any word for its meaning')), 900); }
+  if (!S.hinted && !TOUR){ S.hinted = 1; save(); setTimeout(() => toast(ST('reader_word_hint')), 900); }
   if (!isOrg(org)) org = 'k';
   const g0 = GROUP[org]; if (g0 && !g0.set.has(i)){ const f = gFirst(g0, i, IT.length - 1); i = f >= 0 ? f : g0.list[g0.list.length - 1]; }
   R.org = org; [R.a, R.b, R.n] = rangeFor(org, i);
@@ -991,7 +991,7 @@ function sectionSheet(){
   const ti = topVisibleItem(), cur = curSection(ti), g = RG(), [A, B] = g ? [PARTS[IT[ti].p].a, PARTS[IT[ti].p].b] : [R.a, R.b];
   const rows = partRows(A, B, R.org === 'k' || g ? KNAME(g ? IT[ti].p : R.n) : VN(R.n), g), on = r => cur && r.t === cur || r.t && r.t.sec && ti >= r.i && ti <= r.end;
   const row = (r, ln) => '<button data-to="' + r.i + '"' + (ln ? ' data-ln="' + ln + '"' : '') + ' class="' + (on(r) ? 'on' : '') + '"><span class="sr">' + esc(r.label || spanLabel(r.i, r.end)) + '</span><span class="sn">' + esc(r.name) + '</span></button>';
-  openSheet('<label class="goq"><svg aria-hidden="true"><use href="#i-search"/></svg><input id="goQ" type="search" enterkeyhint="search" autocomplete="off" placeholder="' + esc(W.cite && W.cite.sec || GROUPINGS.some(v => v.at) ? T('अंग, संख्या या कोई पंक्ति', 'Ang, number or a line') : T('संख्या या कोई पंक्ति', 'A number or a line')) + '" aria-label="' + esc(T('इसमें खोजें', 'Find in this part')) + '"></label><div class="secs" id="goList">' + rows.map(r => row(r)).join('') + '</div>');
+  openSheet('<label class="goq"><svg aria-hidden="true"><use href="#i-search"/></svg><input id="goQ" type="search" enterkeyhint="search" autocomplete="off" placeholder="' + esc(W.cite && W.cite.sec || GROUPINGS.some(v => v.at) ? ST('reader_section_ang_hint') : ST('reader_section_hint')) + '" aria-label="' + esc(ST('reader_section_find')) + '"></label><div class="secs" id="goList">' + rows.map(r => row(r)).join('') + '</div>');
   const wire = () => $$('#goList [data-to]').forEach(b => b.onclick = () => { closeSheet(); const ln = +(b.dataset.ln || 0); if (ln) openReader(R.org, +b.dataset.to, true, ln); else jumpTo(+b.dataset.to); });
   // what the box finds, in what is open only: the sections whose label or name holds it (an Ang or a number is in the label),
   // then its lines that hold it, each opening at its line
@@ -1000,7 +1000,7 @@ function sectionSheet(){
     const hit = rows.filter(r => f(r.label || spanLabel(r.i, r.end)).includes(nq) || f(r.name).includes(nq)), out = hit.map(r => row(r));
     if (nq.length >= 2) for (let i = A; i <= B && out.length < 60; i++){ if (g && !g.set.has(i)) continue; const t = IT[i].t || [];
       IT[i].v.forEach((l, n) => { if (out.length < 60 && (f(l).includes(nq) || latin && f(t[n]).includes(nq))) out.push(row({i, name: l, label: itemLabel(i)}, n)); }); }
-    $('#goList').innerHTML = out.join('') || '<div class="empty">' + T('कुछ नहीं मिला।', 'Nothing found.') + '</div>'; wire(); };
+    $('#goList').innerHTML = out.join('') || '<div class="empty">' + ST('reader_section_nothing_found') + '</div>'; wire(); };
   wire(); const o = $('#goList .on'); if (o) setTimeout(() => o.scrollIntoView({block: 'center'}), 60);
 }
 $('#rMid').onclick = () => sectionSheet();
@@ -1030,7 +1030,7 @@ function toggleRecite(){
   if (on){ S.settings.preRecite = Object.assign({}, S.settings.layers); for (const k in S.settings.layers) S.settings.layers[k] = false; }
   else if (S.settings.preRecite){ Object.assign(S.settings.layers, S.settings.preRecite); delete S.settings.preRecite; }
   save(); applyRecite(); applyLang(); if (CURVIEW === 'reader') refreshReader();
-  toast(on ? T('पाठ मोड: केवल पद', 'Recitation mode: verses only') : T('अर्थ फिर दिखेंगे', 'Meanings shown again'));
+  toast(on ? ST('reader_recitation_on') : ST('reader_recitation_off'));
 }
 // One ☰ sheet on every page: Bookmarks & notes (inside a work), the dark theme, the tour, and "More" — a
 // page with the rare things (transliteration, sources, audio timing, privacy). Nothing here repeats the header:
@@ -1038,13 +1038,13 @@ function toggleRecite(){
 // footer; the playing speed is in the player.
 function mainMenu(){
   const inWork = !!W && CURVIEW !== 'library', th = S.settings.theme;
-  openSheet('<div class="menu">' + (inWork ? '<button data-m="bm"><svg><use href="#i-bm"/></svg>' + LB.bm() + '</button>' : '') +
-    '<div class="menusw">' + sw('mth', T('गहरा रंग', 'Dark theme'), '', th === 'dark', 'theme') + '</div>' +
-    (gpOn() ? '<button data-m="group"><svg><use href="#i-group"/></svg>' + T('सामूहिक पाठ', 'Group paath') + (GP.role === 'lead' ? ' <span class="gplive">' + T('चला रहे हैं · ', 'Leading · ') + gpFmt(GP.code) + '</span>' : GP.role ? ' <span class="gpdot"></span>' : '') + '</button>' : '') +
-    '<button data-m="share"><svg><use href="#i-share"/></svg>' + T('ऐप साझा करें', 'Share the app') + '</button>' +
-    (NATIVE ? '<button data-m="dl"><svg><use href="#i-dl"/></svg><span class="grow">' + T('डाउनलोड', 'Downloads') + '</span>' + iosBadge() + '</button>' : '') +
-    '<button data-tour><svg><use href="#i-tour"/></svg>' + LB.tour() + '</button>' +
-    '<button data-m="set"><svg><use href="#i-set"/></svg>' + LB.more() + '</button></div>');
+  openSheet('<div class="menu">' + (inWork ? '<button data-m="bm"><svg><use href="#i-bm"/></svg>' + ST('bookmarks_title') + '</button>' : '') +
+    '<div class="menusw">' + sw('mth', ST('menu_dark_theme'), '', th === 'dark', 'theme') + '</div>' +
+    (gpOn() ? '<button data-m="group"><svg><use href="#i-group"/></svg>' + ST('group_path_title') + (GP.role === 'lead' ? ' <span class="gplive">' + ST('menu_group_path_leading') + gpFmt(GP.code) + '</span>' : GP.role ? ' <span class="gpdot"></span>' : '') + '</button>' : '') +
+    '<button data-m="share"><svg><use href="#i-share"/></svg>' + ST('menu_share_app') + '</button>' +
+    (NATIVE ? '<button data-m="dl"><svg><use href="#i-dl"/></svg><span class="grow">' + ST('downloads_title') + '</span>' + iosBadge() + '</button>' : '') +
+    '<button data-tour><svg><use href="#i-tour"/></svg>' + ST('menu_tour') + '</button>' +
+    '<button data-m="set"><svg><use href="#i-set"/></svg>' + ST('settings_title') + '</button></div>');
   $('#mth').onchange = e => { S.settings.theme = e.target.checked ? 'dark' : 'light'; applyTheme(); save(); };   // light or dark, nothing else
 }
 $('#rMore').onclick = mainMenu;
@@ -1061,15 +1061,15 @@ async function shareApp(){
   const app = new URLSearchParams(location.search).get('app'); let first = '';
   try { first = Object.keys(await getJSON('apps')).find(k => !k.startsWith('_')) || ''; } catch (e) {}
   const link = location.origin + '/get' + (app && app !== first ? '?app=' + encodeURIComponent(app) : '');
-  const text = T('शास्त्र — पढ़ें, अर्थ समझें और पाठ सुनें। निःशुल्क, बिना विज्ञापन।', 'Scriptures — read, understand and listen. Free, no ads.') + '\n' + link;   // the card under the link says what is inside
+  const text = ST('menu_share_app_text') + '\n' + link;   // the card under the link says what is inside
   if (NATIVE){ nativeSend({type: 'share', text}); return; }   // the iPhone app: the phone's own share sheet
-  try { if (navigator.share){ await navigator.share({title: T('शास्त्र', 'Scriptures'), text}); return; } } catch (e) { if (e && e.name === 'AbortError') return; }
-  try { await navigator.clipboard.writeText(text); toast(T('कॉपी हुआ', 'Copied')); } catch (e) { toast(link); }
+  try { if (navigator.share){ await navigator.share({title: ST('common_app_name'), text}); return; } } catch (e) { if (e && e.name === 'AbortError') return; }
+  try { await navigator.clipboard.writeText(text); toast(ST('common_copied')); } catch (e) { toast(link); }
 }
 function setSize(d){
   const i = topVisibleItem(); S.settings.size = Math.max(16, Math.min(34, S.settings.size + d)); applyTheme(); save();
   if ($('#reader').classList.contains('on') && i != null) scrollToItem(i);
-  toast(LB.size() + ' ' + DEV(S.settings.size));
+  toast(ST('header_letter_size') + ' ' + DEV(S.settings.size));
 }
 $$('.szm').forEach(b => b.onclick = () => setSize(-2)); $$('.szp').forEach(b => b.onclick = () => setSize(2));
 $('#rBody').addEventListener('click', ev => {
@@ -1088,7 +1088,7 @@ function readerTap(ev){
     const act = a.dataset.a;
     if (act === 'play'){ qClear(); playFrom(i, i); }   // ▶ beside a verse plays that verse; “Listen from here” keeps going
     else if (act === 'tstart' || act === 'tend'){
-      if (!PL.on || !ytOK){ toast(T('पहले सुनें — फिर चल रहे पदका बटन दबाएँ', 'Play first — then tap the verse playing')); return; }
+      if (!PL.on || !ytOK){ toast(ST('timing_play_first_verse')); return; }
       setTime(i, act === 'tstart' ? 1 : 2, nowAt()); if (act === 'tstart'){ flagDone(IT[i].id); save(); } rerenderItem(i);
     }
     else if (act === 'tn'){ const x = SRC.au.at[IT[i].id], k = +a.dataset.k; if (setTime(i, k, Math.max(0, x[k] + a.dataset.d * step())) === false) return; if (k === 1){ flagDone(IT[i].id); save(); } rerenderItem(i); if (!livePlay()) snippet(i, k); }
@@ -1096,50 +1096,50 @@ function readerTap(ev){
     else if (act === 'tok'){
       // ✓ Confirm: a helper's time becomes yours; a start the library lists to check (or a flagged one) is kept as it is,
       // as a start confirmed, so it leaves the to-hear list and goes with your next Publish
-      if (confirmVerse(i) !== false) toast(T('पुष्टि हुई', 'Confirmed'));
+      if (confirmVerse(i) !== false) toast(ST('timing_confirmed'));
     }
-    else if (act === 'tundo'){ if (!undoLine(i)) clearStart(i); toast(T('पहले जैसा किया', 'Undone')); }
+    else if (act === 'tundo'){ if (!undoLine(i)) clearStart(i); toast(ST('timing_undone')); }
     else if (act === 'lstart' || act === 'lend'){
-      if (!PL.on || !ytOK){ toast(T('पहले सुनें — फिर चल रही पंक्तिका बटन दबाएँ', 'Play first — then tap the line playing')); return; }
+      if (!PL.on || !ytOK){ toast(ST('timing_play_first_line')); return; }
       markLine(i, +a.dataset.k, act === 'lend');
     }
     else if (act === 'tnone'){ setTime(i, 2, null); rerenderItem(i); }
-    else if (act === 'bm'){ const me = ME(), k = KEY(IT[i].id); const had = !!me.bm[k]; if (had) delete me.bm[k]; else { me.bm[k] = Date.now(); if (TOUR) TOUR.bmAdded = true; } save(); rerenderItem(i); toast(!had ? T('बुकमार्क जोड़ा', 'Bookmarked') : T('बुकमार्क हटाया', 'Bookmark removed')); }
+    else if (act === 'bm'){ const me = ME(), k = KEY(IT[i].id); const had = !!me.bm[k]; if (had) delete me.bm[k]; else { me.bm[k] = Date.now(); if (TOUR) TOUR.bmAdded = true; } save(); rerenderItem(i); toast(!had ? ST('reader_verse_bookmark_added') : ST('common_bookmark_removed')); }
     else if (act === 'enote') noteSheet(i, +a.dataset.k);
     else if (act === 'menu') itemMenu(i);
-    else if (act === 'done'){ const o = a.dataset.o, n = +a.dataset.n, d = DONE(ME(), o); if (d[n]) delete d[n]; else d[n] = Date.now(); save(); const box = a.closest('.pause'); const tmp = document.createElement('div'); tmp.innerHTML = pauseHTML(+a.dataset.i); const nb = Array.from(tmp.children).find(x => x.dataset.pause === o + n); if (box && nb) box.replaceWith(nb); if (d[n]) toast(VN(n, o) + T(' पूर्ण', ' complete')); }
+    else if (act === 'done'){ const o = a.dataset.o, n = +a.dataset.n, d = DONE(ME(), o); if (d[n]) delete d[n]; else d[n] = Date.now(); save(); const box = a.closest('.pause'); const tmp = document.createElement('div'); tmp.innerHTML = pauseHTML(+a.dataset.i); const nb = Array.from(tmp.children).find(x => x.dataset.pause === o + n); if (box && nb) box.replaceWith(nb); if (d[n]) toast(VN(n, o) + ST('common_complete_suffix')); }
     return;
   }
   const w = ev.target.closest('.w'); if (w){ w.classList.add('sel'); const vb = w.closest('.verse'); wordSheet(w.dataset.w || w.textContent, null, vb ? langOf(+vb.dataset.i) : W.lang); }
 }
 function noteSheet(i, k){
   const me = ME(), key = KEY(IT[i].id), arr = me.notes[key] || [], cur = k != null ? arr[k] : null;
-  openSheet('<h2>' + (cur ? T('टिप्पणी बदलें', 'Edit note') : T('टिप्पणी लिखें', 'Write a note')) + '</h2><p class="small muted">' + esc(itemLabel(i)) + '</p><textarea id="nt" placeholder="' + T('आपके विचार, या इस पदकी कथा…', 'Your thoughts, or the story behind this verse…') + '">' + esc(cur ? cur.t : '') + '</textarea><div class="acts"><button class="btn" id="nSave">' + T('सेव करें', 'Save') + '</button>' + (cur ? '<button class="btn ghost" id="nDel">' + T('हटाएँ', 'Delete') + '</button>' : '') + '</div>');
+  openSheet('<h2>' + (cur ? ST('reader_note_edit_title') : ST('common_write_note')) + '</h2><p class="small muted">' + esc(itemLabel(i)) + '</p><textarea id="nt" placeholder="' + ST('reader_note_placeholder') + '">' + esc(cur ? cur.t : '') + '</textarea><div class="acts"><button class="btn" id="nSave">' + ST('common_save') + '</button>' + (cur ? '<button class="btn ghost" id="nDel">' + ST('reader_note_delete') + '</button>' : '') + '</div>');
   setTimeout(() => $('#nt').focus(), 250);
-  $('#nSave').onclick = () => { const t = $('#nt').value.trim(); if (!t){ closeSheet(); return; } if (cur){ cur.t = t; cur.ts = Date.now(); } else { (me.notes[key] = arr).push({t, ts: Date.now()}); } save(); closeSheet(); rerenderItem(i); toast(T('टिप्पणी सेव हुई', 'Note saved')); };
+  $('#nSave').onclick = () => { const t = $('#nt').value.trim(); if (!t){ closeSheet(); return; } if (cur){ cur.t = t; cur.ts = Date.now(); } else { (me.notes[key] = arr).push({t, ts: Date.now()}); } save(); closeSheet(); rerenderItem(i); toast(ST('reader_note_saved')); };
   if ($('#nDel')) $('#nDel').onclick = () => { arr.splice(k, 1); if (!arr.length) delete me.notes[key]; save(); closeSheet(); rerenderItem(i); };
 }
 function itemMenu(i){
   const id = IT[i].id, edited = verseOf(i).edited || MK().some(k => { const m = mean(k, i); return m && m.edited; });
-  openSheet('<p class="small muted">' + esc(itemLabel(i)) + '</p><div class="menu">' + (hasAu(i) ? '<button data-x="play"><svg><use href="#i-play"/></svg>' + T('यहाँसे सुनें', 'Play from here') + '</button>' : '') + '<button data-x="note"><svg><use href="#i-note"/></svg>' + T('टिप्पणी लिखें', 'Write a note') + '</button>' + '<button data-x="copy"><svg><use href="#i-copy"/></svg>' + T('पद और अर्थ कॉपी करें', 'Copy verse and meaning') + '</button>' + '<button data-x="sv"><svg><use href="#i-share"/></svg>' + T('पद साझा करें', 'Share verse') + '</button>' + (EDITS ? '<button data-x="edit"><svg><use href="#i-edit"/></svg>' + T('पद या अर्थ सुधारें', 'Improve verse or meaning') + '</button>' : '') + (edited ? '<button data-x="revert"><svg><use href="#i-undo"/></svg>' + T('मेरा सुधार हटाएँ', 'Remove my correction') + '</button>' : '') + '</div>');
+  openSheet('<p class="small muted">' + esc(itemLabel(i)) + '</p><div class="menu">' + (hasAu(i) ? '<button data-x="play"><svg><use href="#i-play"/></svg>' + ST('reader_verse_menu_play') + '</button>' : '') + '<button data-x="note"><svg><use href="#i-note"/></svg>' + ST('common_write_note') + '</button>' + '<button data-x="copy"><svg><use href="#i-copy"/></svg>' + ST('reader_verse_menu_copy') + '</button>' + '<button data-x="sv"><svg><use href="#i-share"/></svg>' + ST('reader_verse_menu_share') + '</button>' + (EDITS ? '<button data-x="edit"><svg><use href="#i-edit"/></svg>' + ST('reader_verse_menu_improve') + '</button>' : '') + (edited ? '<button data-x="revert"><svg><use href="#i-undo"/></svg>' + ST('reader_verse_menu_remove_correction') + '</button>' : '') + '</div>');
   $$('#sheetBody [data-x]').forEach(b => b.onclick = () => {
     const x = b.dataset.x; closeSheet();
-    if (x === 'play'){ qClear(); playFrom(i, R.b); PL.whole = false; PL.endMsg = RNAME() + T(' पूर्ण', ' finished'); }   // to the end of what is open: the kāṇḍa, or the vishram
-    if (x === 'copy'){ const ks = shownKinds().length ? shownKinds() : capKinds(); const txt = verseOf(i).v.map(sv).join('\n') + ks.map(k => mean(k, i)).filter(Boolean).map(m => '\n\n' + m.x).join(''); (navigator.clipboard ? navigator.clipboard.writeText(txt) : Promise.reject()).then(() => toast(T('कॉपी हुआ', 'Copied'))).catch(() => toast(T('कॉपी नहीं हो सका', 'Could not copy'))); }
+    if (x === 'play'){ qClear(); playFrom(i, R.b); PL.whole = false; PL.endMsg = RNAME() + ST('player_finished_suffix'); }   // to the end of what is open: the kāṇḍa, or the vishram
+    if (x === 'copy'){ const ks = shownKinds().length ? shownKinds() : capKinds(); const txt = verseOf(i).v.map(sv).join('\n') + ks.map(k => mean(k, i)).filter(Boolean).map(m => '\n\n' + m.x).join(''); (navigator.clipboard ? navigator.clipboard.writeText(txt) : Promise.reject()).then(() => toast(ST('common_copied'))).catch(() => toast(ST('common_copy_failed'))); }
     if (x === 'sv') shareLink('v', i);
     if (x === 'note') noteSheet(i, null);
     if (x === 'edit') editSheet(i);
-    if (x === 'revert'){ S.profiles.forEach(p => { delete p.fix[KEY(id)]; MK().forEach(k => { if (SRC[k]) delete p.fix[KEY(SRC[k].id + ':' + id)]; }); }); save(); rerenderItem(i); toast(T('पद लौटाया', 'Verse restored')); }
+    if (x === 'revert'){ S.profiles.forEach(p => { delete p.fix[KEY(id)]; MK().forEach(k => { if (SRC[k]) delete p.fix[KEY(SRC[k].id + ':' + id)]; }); }); save(); rerenderItem(i); toast(ST('reader_verse_menu_restored')); }
   });
 }
 function editSheet(i){
   const id = IT[i].id, vv = verseOf(i), EK = MK().filter(k => SRC[k] && mean(k, i));
-  openSheet('<h2>' + T('सुधार करें', 'Correct') + '</h2><p class="small muted">' + T('आपका सुधार आपकी फ़ाइलमें रहता है और कभी भी हटाया जा सकता है।', 'Your correction is kept in your file and can be removed any time.') + '</p><div class="field"><label>' + esc(itemLabel(i)) + '</label><textarea id="ev" style="font-weight:700">' + esc(vv.v.join('\n')) + '</textarea></div>' + EK.map(k => '<div class="field"><label>' + LBM(k) + ' · ' + esc(TT(SRC[k].meta.title)) + '</label><textarea id="em-' + k + '"' + (k === 'en' ? ' class="lat"' : '') + '>' + esc(mean(k, i).x) + '</textarea></div>').join('') + '<div class="acts"><button class="btn" id="eSave">' + T('सेव करें', 'Save') + '</button></div>');
+  openSheet('<h2>' + ST('reader_correction_title') + '</h2><p class="small muted">' + ST('reader_correction_note') + '</p><div class="field"><label>' + esc(itemLabel(i)) + '</label><textarea id="ev" style="font-weight:700">' + esc(vv.v.join('\n')) + '</textarea></div>' + EK.map(k => '<div class="field"><label>' + LBM(k) + ' · ' + esc(TT(SRC[k].meta.title)) + '</label><textarea id="em-' + k + '"' + (k === 'en' ? ' class="lat"' : '') + '>' + esc(mean(k, i).x) + '</textarea></div>').join('') + '<div class="acts"><button class="btn" id="eSave">' + ST('common_save') + '</button></div>');
   $('#eSave').onclick = () => {
     const me = ME(); const v = $('#ev').value.split('\n').map(s => s.trim()).filter(Boolean);
     if (v.join('\n') !== IT[i].v.join('\n')) me.fix[KEY(id)] = {v}; else delete me.fix[KEY(id)];
     EK.map(k => [k, '#em-' + k]).forEach(([k, sel]) => { if (!$(sel) || !SRC[k]) return; const x = $(sel).value.trim(), orig = (SRC[k].m[id] || [])[0], key = KEY(SRC[k].id + ':' + id); if (x !== orig) me.fix[key] = {m: x}; else delete me.fix[key]; });
-    save(); closeSheet(); rerenderItem(i); toast(T('सुधार सेव हुआ', 'Correction saved'));
+    save(); closeSheet(); rerenderItem(i); toast(ST('reader_correction_saved'));
   };
 }
 
@@ -1174,14 +1174,14 @@ async function linkOf(kind, i, local){   // local: the site's own ?w=&l= link, n
 async function shareLink(kind, i, name){
   let url; try { url = await linkOf(kind, i); } catch (e) {}
   if (!url && kind === 's') try { url = await linkOf('v', i); } catch (e) {}   // a section without a link of its own: its first verse's
-  if (!url){ toast(T('यह लिंक नहीं बन सका', 'Could not make this link')); return; }
+  if (!url){ toast(ST('common_link_failed')); return; }
   // the message (the owner): a verse's first four lines, a part's name and work; the link on a line of its own. The chat's
   // card says where it is from and carries the meaning, so the message does not repeat it
   const tl = new Set(IT[i].tl || []), lines = verseOf(i).v.filter((l, k) => !tl.has(k)).slice(0, 4).map(sv);
   const text = (name ? name + ' · ' + TT(W.title) : kind === 'v' ? lines.join('\n') : KNAME(IT[i].p) + ' · ' + TT(W.title)) + '\n' + url;   // a part, a section or a topic: its name and work
   if (NATIVE){ nativeSend({type: 'share', text}); return; }   // the iPhone app: the device's own share sheet
   if (navigator.share) navigator.share({text}).catch(() => {});   // the link inside the text: a url apart would be joined to it on one line
-  else (navigator.clipboard ? navigator.clipboard.writeText(text) : Promise.reject()).then(() => toast(T('लिंक कॉपी हुआ', 'Link copied'))).catch(() => toast(T('कॉपी नहीं हो सका', 'Could not copy')));
+  else (navigator.clipboard ? navigator.clipboard.writeText(text) : Promise.reject()).then(() => toast(ST('common_link_copied'))).catch(() => toast(ST('common_copy_failed')));
 }
 // Share <work> (the owner: as a verse and a part are shared), at the end of About this work: the work's name, then its link
 // on a line of its own, s.craadle.org/w12 (its place in library/links.json "w", which never changes), else the site's ?w=
@@ -1191,7 +1191,7 @@ async function shareWork(id){
   const nd = workNode(id), text = TT(nd.title || (W && W.id === id ? W.title : {hi: id, en: id})) + '\n' + url;
   if (NATIVE){ nativeSend({type: 'share', text}); return; }   // the iPhone app: the device's own share sheet
   if (navigator.share) navigator.share({text}).catch(() => {});
-  else (navigator.clipboard ? navigator.clipboard.writeText(text) : Promise.reject()).then(() => toast(T('लिंक कॉपी हुआ', 'Link copied'))).catch(() => toast(T('कॉपी नहीं हो सका', 'Could not copy')));
+  else (navigator.clipboard ? navigator.clipboard.writeText(text) : Promise.reject()).then(() => toast(ST('common_link_copied'))).catch(() => toast(ST('common_copy_failed')));
 }
 // a part's or a section's row: its ⋮ (or a long press on the row) opens a sheet with its name, how much and how long, then
 // ▶ Play, Add to queue and Share <name> (the owner, in that order); Play and Add to queue only where it has a recording.
@@ -1199,8 +1199,8 @@ async function shareWork(id){
 function rowSheet(name, a, b, share, li){
   const ds = li && li.querySelector('.ds') ? li.querySelector('.ds').textContent : '', dur = li && li.querySelector('.ldur') ? li.querySelector('.ldur').textContent : '', au = firstAu(a, b) != null;
   openSheet('<h2>' + esc(name) + '</h2>' + (ds || dur ? '<p class="small muted">' + esc([ds, dur].filter(Boolean).join(' · ')) + '</p>' : '') + '<div class="menu">' +
-    (au ? '<button data-x="rplay"><svg><use href="#i-play"/></svg>' + T('सुनें', 'Play') + '</button><button data-x="rqueue"><svg><use href="#i-queue"/></svg>' + T('कतारमें जोड़ें', 'Add to queue') + '</button>' : '') +
-    '<button data-x="rshare"><svg><use href="#i-share"/></svg>' + T('साझा करें', 'Share') + '</button></div>');
+    (au ? '<button data-x="rplay"><svg><use href="#i-play"/></svg>' + ST('common_play') + '</button><button data-x="rqueue"><svg><use href="#i-queue"/></svg>' + ST('work_part_menu_queue') + '</button>' : '') +
+    '<button data-x="rshare"><svg><use href="#i-share"/></svg>' + ST('common_share') + '</button></div>');
   $$('#sheetBody [data-x]').forEach(x => x.onclick = () => { closeSheet(); const d = x.dataset.x;
     if (d === 'rplay') playRange('k', a, b); else if (d === 'rqueue') queueAdd(a, b, name); else shareLink(share[0], share[1], name); });
 }
@@ -1219,7 +1219,7 @@ function qClear(){ PL.q = []; }
 function queueAdd(a, b, name){
   if (!PL.on || GP.role === 'follow'){ playRange('k', a, b); return; }
   PL.q.push({a, b, name}); pSub();
-  toastLight(T(name + ' कतारमें जुड़ा · आगे ' + DEV(PL.q.length), name + ' added to queue · ' + PL.q.length + ' up next'));
+  toastLight(ST('player_queue_added', {name, n: PL.q.length}));
 }
 function qNext(){ while (PL.q.length){ const x = PL.q.shift(); if (playRange('k', x.a, x.b, true)) return true; } return false; }
 // opening a link: the verse lit, the section at its first verse, the part at its start with "▶ Play <part>"
@@ -1232,7 +1232,7 @@ async function openLink(l){
   else { const e = L.p[n]; if (e) i = IT.findIndex(x => x.p === e[0]); }
   if (i == null || i < 0) return false;   // a verse no longer in the work: the work's own page
   openReader('k', i, m[1] === 'v');
-  if (m[1] === 'p' && hasAu(i)){ const p = IT[i].p; let b = i; while (b + 1 < IT.length && IT[b + 1].p === p) b++; setTimeout(() => toastAct(KNAME(p), '▶ ' + T('सुनें', 'Play'), () => playRange('k', i, b)), 600); }
+  if (m[1] === 'p' && hasAu(i)){ const p = IT[i].p; let b = i; while (b + 1 < IT.length && IT[b + 1].p === p) b++; setTimeout(() => toastAct(KNAME(p), '▶ ' + ST('common_play'), () => playRange('k', i, b)), 600); }
   return true;
 }
 // "Get the app": a phone with Android that came by a link, on the website (not in the app); ✕ hides it for good
@@ -1241,7 +1241,7 @@ async function appBar(){
   let store = ''; try { const A = await getJSON('apps'), wp = (W && W.path) || ''; for (const k in A){ const a = A[k]; if (a && a.store && (a.shelves || []).some(x => wp === x || wp.startsWith(x + '/'))){ store = a.store; break; } } } catch (e) {}
   if (!store) return;
   const b = document.createElement('div'); b.id = 'appBar'; b.className = 'appbar';
-  b.innerHTML = '<span>' + T('ऐप में पढ़ें और सुनें', 'Read and play in the app') + '</span><a class="btn small" href="' + esc(store + (store.includes('?') ? '&' : '?') + 'referrer=utm_source%3Dshare') + '" target="_blank" rel="noopener">' + T('ऐप लें', 'Get the app') + '</a><button class="vb" aria-label="' + T('बंद करें', 'Close') + '">✕</button>';
+  b.innerHTML = '<span>' + ST('link_app_bar') + '</span><a class="btn small" href="' + esc(store + (store.includes('?') ? '&' : '?') + 'referrer=utm_source%3Dshare') + '" target="_blank" rel="noopener">' + ST('link_app_bar_get') + '</a><button class="vb" aria-label="' + ST('link_app_bar_close') + '">✕</button>';
   b.querySelector('button').onclick = () => { S.settings.noAppBar = 1; save(); b.remove(); };
   document.body.appendChild(b);
 }
@@ -1265,14 +1265,14 @@ function markBar(i){
   const x = SRC.au.at[IT[i].id], mine = myStarts()[IT[i].id], own = ownAt(IT[i].id), est = toHear(i), by = fromOf(IT[i].id);
   // a start set by the verse before's Ends now says so (the owner: ↶ came on a verse he had not touched, with no ✓)
   const pm = i > 0 && myStarts()[IT[i - 1].id], fromEnd = mine && x && pm && pm[0] === x[0] && pm[2] != null && Math.abs(pm[2] - x[1]) < 0.001;
-  const when = x ? T('शुरू ', 'Start ') + fmtT(x[1]) + (x[2] != null ? T(' · अंत ', ' · end ') + fmtT(x[2]) : '') : T('ऑडियोमें समय नहीं', 'No time in the recording');
+  const when = x ? ST('timing_start_at') + fmtT(x[1]) + (x[2] != null ? ST('timing_end_at') + fmtT(x[2]) : '') : ST('timing_no_time');
   // − / + sit on either side of "Starts now" / "Ends now", in the same line: for a start you set, and for an end that is set
   const grp = (k, act, label, on) => '<span class="tgrp">' + (on ? '<button class="tn" data-a="tn" data-k="' + k + '" data-d="-1" aria-label="−">−</button>' : '') + '<button data-a="' + act + '">' + label + '</button>' + (on ? '<button class="tn" data-a="tn" data-k="' + k + '" data-d="1" aria-label="+">+</button>' : '') + '</span>';
   // a time confirmed — on this phone ("yours") or by the owner and already in the library ("sent") — has − / + for fine-tuning
   // under the times: "Until next" when an end is set; ↶ Undo is the verse's bottom-left corner; the step is in the player bar; the ⋮ menu holds nothing about timing
-  const chips = own && x && x[2] != null ? '<button class="tchip" data-a="tnone">' + T('अगले पद तक', 'Until next') + '</button>' : '';
-  return '<div class="tmark">' + grp(1, 'tstart', ICS + T('अभी शुरू', 'Starts now'), !!(own && x)) + grp(2, 'tend', ICE + T('अभी समाप्त', 'Ends now'), !!(own && x && x[2] != null)) + 
-    '<span class="tinfo">' + when + (by ? ' · <b class="test">' + T('', 'from ') + esc(by) + T(' का — सुनें', ' — to hear') + '</b>' : mine ? ' · <b>' + T('आपका', 'yours') + (fromEnd ? T(' — ' + playLabel(i - 1) + 'के अंतसे', ', from the end of ' + playLabel(i - 1)) : '') + '</b>' : own ? ' · <b>' + T('भेजा हुआ', 'sent') + '</b>' : est && SRC.au.toHearSet.has(IT[i].id) ? ' · <b class="test">' + T('अनुमान', 'estimated') + '</b>' : est ? ' · <b class="test">' + T('आपके समयके अनुसार खिसकाया', 'moved to fit your times') + '</b>' : '') + '</span>' + (chips ? '<span class="tchips">' + chips + '</span>' : '') + '</div>';
+  const chips = own && x && x[2] != null ? '<button class="tchip" data-a="tnone">' + ST('timing_until_next') + '</button>' : '';
+  return '<div class="tmark">' + grp(1, 'tstart', ICS + ST('timing_start_now'), !!(own && x)) + grp(2, 'tend', ICE + ST('timing_end_now'), !!(own && x && x[2] != null)) + 
+    '<span class="tinfo">' + when + (by ? ' · <b class="test">' + ST('timing_from_helper', {name: esc(by)}) + '</b>' : mine ? ' · <b>' + ST('timing_yours') + (fromEnd ? ST('timing_from_end', {name: playLabel(i - 1)}) : '') + '</b>' : own ? ' · <b>' + ST('timing_sent') + '</b>' : est && SRC.au.toHearSet.has(IT[i].id) ? ' · <b class="test">' + ST('timing_estimated') + '</b>' : est ? ' · <b class="test">' + ST('timing_moved') + '</b>' : '') + '</span>' + (chips ? '<span class="tchips">' + chips + '</span>' : '') + '</div>';
 }
 // how far each − / + moves a time: the saffron ±… s chip in the player bar, beside ✕, shown while timing is on
 const STEPS = [0.1, 0.25, 0.5, 1];
@@ -1280,7 +1280,7 @@ function syncStep(){ const b = $('#pStep'); b.hidden = !S.timing.on; b.textConte
 // Next ▸ (saffron, beside the step while Audio timing is on): the next verse still to hear after the one playing (or in view),
 // round to the first; one tap goes there and plays it. It shows how many are left and hides when none is.
 function toHearIds(){ const A = SRC.au; if (!S.timing.on || !A || !A.toHearSet) return []; return IT.map((x, i) => i).filter(toHear); }
-function syncToHear(){ const b = $('#pToHear'), n = toHearIds().length; b.hidden = !n; b.textContent = T('अगला ▸ ', 'Next ▸ ') + DEV(n); }
+function syncToHear(){ const b = $('#pToHear'), n = toHearIds().length; b.hidden = !n; b.textContent = ST('timing_next_to_hear_count') + DEV(n); }
 $('#pToHear').onclick = () => {
   const ids = toHearIds(); if (!ids.length){ syncToHear(); return; }
   const cur = PL.on && PL.cur >= 0 ? PL.cur : topVisibleItem(), i = ids.find(k => k > cur) ?? ids[0];
@@ -1309,7 +1309,7 @@ function toggleFlag(i){
   const k = tkey(), F = S.timing.flags[k] = S.timing.flags[k] || {}, id = IT[i].id, had = !!F[id];
   if (had) delete F[id]; else F[id] = Date.now();
   if (!Object.keys(F).length) delete S.timing.flags[k]; save(); syncFlags(); rerenderItem(i); if (S.timing.on) syncToHear();
-  toast(had ? T('सुनने हैं से हटाया', 'Removed from the to-hear list') : T('सुनने हैं में जोड़ा', 'Added to the to-hear list'));   // one name for the list, the pair matching
+  toast(had ? ST('timing_to_hear_removed') : ST('timing_to_hear_added'));   // one name for the list, the pair matching
 }
 // the verses next to the one being recited carry ⚑ too
 function markNear(){ $$('#rBody .verse.near').forEach(v => v.classList.remove('near')); if (!PL.on || PL.cur < 0) return; [PL.cur - 1, PL.cur + 1].forEach(j => { const el = document.getElementById('v' + j); if (el) el.classList.add('near'); }); }
@@ -1341,16 +1341,16 @@ function lineButtons(i){
   const ic = {s: ICS, e: ICE};   // the very signs of the verse's Starts now / Ends now (the owner: nothing new to learn)
   return IT[i].v.map((_, k) => {
     const ms = L.filter(o => o[2] === k), es = ms.filter(o => o[3] != null), n = DEV(k + 1);
-    return ['<button class="vb lt ls' + st(ms) + '" data-a="lstart" data-k="' + k + '" aria-label="' + T('पंक्ति ' + n + ' अभी शुरू', 'Line ' + n + ' starts now') + '">' + ic.s + '</button>',
-      '<button class="vb lt le' + st(es) + '" data-a="lend" data-k="' + k + '" aria-label="' + T('पंक्ति ' + n + ' अभी समाप्त', 'Line ' + n + ' ends now') + '">' + ic.e + '</button>'];
+    return ['<button class="vb lt ls' + st(ms) + '" data-a="lstart" data-k="' + k + '" aria-label="' + ST('timing_line_start_now', {n}) + '">' + ic.s + '</button>',
+      '<button class="vb lt le' + st(es) + '" data-a="lend" data-k="' + k + '" aria-label="' + ST('timing_line_end_now', {n}) + '">' + ic.e + '</button>'];
   });
 }
 function markLine(i, k, isEnd){
   const A = SRC.au, id = IT[i].id, t = PL.t, a = AUT[t] || [], m = a.findIndex(x => x[0] === i);
-  if (m < 0){ toast(T('यह पद दूसरी रिकॉर्डिंगमें है — उसी रिकॉर्डिंगको चलाकर लगाएँ', 'This verse is in another recording — play that recording to mark it')); return; }
+  if (m < 0){ toast(ST('timing_other_recording')); return; }
   const sec = Math.round(nowAt() * 10) / 10, vs = a[m][1], ve = endOf(i) ?? (m + 1 < a.length ? a[m + 1][1] : null);
-  if (sec < vs - 0.05){ toast(T('यह पदकी शुरुआतसे पहले है — पहले पदकी शुरुआत ठीक करें', 'That is before the verse starts — move the verse’s start first')); return; }
-  if (ve != null && sec > ve + 0.05){ toast(T('यह पदके बाद है — पहले पदका अंत या अगले पदकी शुरुआत ठीक करें', 'That is after the verse — move its end or the next verse’s start first')); return; }
+  if (sec < vs - 0.05){ toast(ST('timing_line_before_verse')); return; }
+  if (ve != null && sec > ve + 0.05){ toast(ST('timing_line_after_verse')); return; }
   const prev = ownLines(id).map(o => o.slice()), L = prev.map(o => o.slice());
   const kirtan = !A.once && ((A.lines && A.lines[id]) || []).some(o => o[4] !== 1);   // timed line by line by MMS: lines are sung again and again
   if (!isEnd){
@@ -1361,7 +1361,7 @@ function markLine(i, k, isEnd){
   } else {
     let o = L.filter(x => x[0] === t && x[2] === k && x[1] < sec).sort((x, y) => y[1] - x[1])[0];
     if (!o){ const sl = lineStarts(i, t), s0 = sl ? sl[k] : (k === 0 ? vs : null);   // its start as the page has it becomes yours
-      if (s0 == null || s0 >= sec){ toast(T('पहले इस पंक्तिकी शुरुआत लगाएँ', 'Mark this line’s start first')); return; }
+      if (s0 == null || s0 >= sec){ toast(ST('timing_line_start_first')); return; }
       o = [t, Math.round(s0 * 10) / 10, k, null]; L.push(o); }
     const was = o[3]; o[3] = sec;
     // the stop square also starts the next line; tapped again it moves the start it gave the next line with the end (the owner, Shabad 13.1:
@@ -1374,7 +1374,7 @@ function markLine(i, k, isEnd){
   const LS = S.timing.lines[tkey()] = S.timing.lines[tkey()] || {}; LS[id] = L;
   const U = S.timing.lundo[tkey()] = S.timing.lundo[tkey()] || []; U.push([id, prev]); if (U.length > 200) U.shift();
   save(); buildAudio(); rerenderItem(i);
-  toast(T('पंक्ति ', 'Line ') + DEV(k + 1) + (isEnd ? T(' अभी समाप्त', ' ends now') : T(' अभी शुरू', ' starts now')));
+  toast(ST(isEnd ? 'timing_line_end_now' : 'timing_line_start_now', {n: k + 1}));
 }
 // ↶ on a long verse: its last line mark is taken back (then, with none left, its start as before)
 function undoLine(i){
@@ -1516,21 +1516,21 @@ function spanSecs(a, b){
 }
 // 48 m · 4 h 58 m (४ घं ५८ मि), to the nearest minute: a listening time, so it is shown with ▶, never as the time to read
 function durLabel(sec){ if (!sec) return ''; const m = Math.max(1, Math.round(sec / 60)), h = Math.floor(m / 60), r = m % 60;
-  return h ? DEV(h) + T(' घं', ' h') + (r ? ' ' + DEV(r) + T(' मि', ' m') : '') : DEV(m) + T(' मि', ' m'); }
+  return h ? DEV(h) + ST('common_hour_short') + (r ? ' ' + DEV(r) + ST('common_minute_short') : '') : DEV(m) + ST('common_minute_short'); }
 function applyRate(){ if (ytOK) ytPost('setPlaybackRate', [RATE()]); if (PL.on) pSub(); syncRate(); }
 function syncRate(){ const b = $('#pRate'); b.textContent = RATE() + '×'; b.classList.toggle('on', RATE() !== 1); }
 function setRate(r){ RATE_NOW = RATES.includes(r) ? r : 1; applyRate(); }   // a group paath's leader sends it with its next state (gpLead)
 // the speed button opens the speed sheet: Normal first and largest, then slower and faster; a tap chooses and closes it
-const RATEN = {0.75: ['धीमी', 'Slower'], 1: ['सामान्य', 'Normal'], 1.25: ['तेज़', 'Faster'], 1.5: ['सबसे तेज़', 'Fastest']};
+const RATEN = {0.75: 'player_speed_slower', 1: 'player_speed_normal', 1.25: 'player_speed_faster', 1.5: 'player_speed_fastest'};
 function openRate(){
-  const b = r => '<button class="btn' + (r === RATE() ? '' : ' ghost') + '" data-rate="' + r + '">' + (r === 1 ? '1× · ' + T(RATEN[1][0], RATEN[1][1]) : '<b>' + r + '×</b><small>' + T(RATEN[r][0], RATEN[r][1]) + '</small>') + '</button>';
-  openSheet('<h2>' + T('चलानेकी गति', 'Playing speed') + '</h2><div class="rates">' + b(1) + '<div class="acts">' + RATES.filter(r => r !== 1).map(b).join('') + '</div></div>' +
-    '<p class="small muted">' + T('ऐप खोलनेपर फिर 1×।', 'Back to 1× when the app opens.') + '</p>');
+  const b = r => '<button class="btn' + (r === RATE() ? '' : ' ghost') + '" data-rate="' + r + '">' + (r === 1 ? '1× · ' + ST(RATEN[1]) : '<b>' + r + '×</b><small>' + ST(RATEN[r]) + '</small>') + '</button>';
+  openSheet('<h2>' + ST('player_speed_title') + '</h2><div class="rates">' + b(1) + '<div class="acts">' + RATES.filter(r => r !== 1).map(b).join('') + '</div></div>' +
+    '<p class="small muted">' + ST('player_speed_note') + '</p>');
   $$('#sheetBody [data-rate]').forEach(x => x.onclick = () => { setRate(+x.dataset.rate); closeSheet(); });
 }
 $('#pRate').onclick = openRate;
 // 🔁 Repeat: a tap turns it on (filled saffron, "Repeat" under the verse) or off; the stretch playing starts again at its end
-$('#pLoop').onclick = () => { PL.loop = !PL.loop; syncLoop(); pSub(); toastLight(PL.loop ? T('दोहराव चालू', 'Repeat on') : T('दोहराव बंद', 'Repeat off')); };
+$('#pLoop').onclick = () => { PL.loop = !PL.loop; syncLoop(); pSub(); toastLight(PL.loop ? ST('player_repeat_on') : ST('player_repeat_off')); };
 /* outside the website (e.g. a claude.ai artifact) YouTube cannot be embedded: open YouTube's own player page, which can stop at the end of what was asked */
 function ytWatchURL(){
   const A = SRC.au, st = Math.floor(ytInfo.t || 0); let end = '';
@@ -1541,11 +1541,11 @@ function ytWatchURL(){
 // why: 'refused' (YouTube error 101 / 150 / 153: the recording may not be played outside YouTube), 'gone' (100: removed or
 // private), otherwise slow to start. Offline: it needs the internet.
 function ytBlocked(why){
-  if (navigator.onLine === false){ ytNote('<p>' + T('सुननेके लिए इंटरनेट चाहिए।', 'Playing needs the internet.') + '</p>'); return; }   // offline: not a blocked page
-  const msg = why === 'refused' ? T('यह रिकॉर्डिंग YouTube के बाहर नहीं चलती।', 'This recording plays only on YouTube.')
-    : why === 'gone' ? T('यह रिकॉर्डिंग YouTube पर अब नहीं मिलती।', 'This recording is no longer on YouTube.')
-    : T('YouTube शुरू होनेमें समय ले रहा है…', 'YouTube is taking a while to start…');
-  ytNote('<p>' + msg + '</p>' + (why === 'gone' ? '' : '<a class="btn" target="_blank" rel="noopener" href="' + ytWatchURL() + '">' + T('YouTube पर इसी पदसे सुनें ↗', 'Play on YouTube from this verse ↗') + '</a>'));
+  if (navigator.onLine === false){ ytNote('<p>' + ST('common_playing_need_internet') + '</p>'); return; }   // offline: not a blocked page
+  const msg = why === 'refused' ? ST('player_youtube_refused')
+    : why === 'gone' ? ST('player_youtube_gone')
+    : ST('player_youtube_slow');
+  ytNote('<p>' + msg + '</p>' + (why === 'gone' ? '' : '<a class="btn" target="_blank" rel="noopener" href="' + ytWatchURL() + '">' + ST('player_youtube_open') + '</a>'));
 }
 window.addEventListener('message', e => {
   if (!/youtube(-nocookie)?\.com$/.test((e.origin || '').replace(/^https?:\/\/(www\.)?/, ''))) return;
@@ -1576,9 +1576,9 @@ function playLabel(i){ const it = IT[i], c = CIT(it), wd = W.cite && W.cite.word
 // where a verse is, around its label: the part (in a work of several) and a named section ("Uttar Kand · Closing", "Namaskarashtak")
 function placeOf(i){ const p = PAGES[itemPage[i]]; return joinPlace([PARTS.length > 1 ? KNAME(IT[i].p) : '', SECN(p.s)]); }
 // the player's small line: outside the reader it says the label can be tapped (“Go to verse ›”); in the reader, nothing
-function pSub(){ const out = CURVIEW !== 'reader', g = GP.role ? gpSub() : '', sp = RATE() !== 1 && GP.role !== 'follow' ? T('गति ', 'Speed ') + RATE() + '×' : '', lp = PL.loop && GP.role !== 'follow' ? T('दोहराव', 'Repeat') : '', nq = PL.q.length && GP.role !== 'follow' ? T('आगे: ', 'Next: ') + PL.q[0].name + (PL.q.length > 1 ? ' +' + DEV(PL.q.length - 1) : '') : '';   // a speed other than 1× is named (the owner: seen, so never a mystery)
-  $('#pTrack').textContent = g || [lp, sp, nq, out ? T('पदपर जाएँ ›', 'Go to verse ›') : ''].filter(Boolean).join(' · '); $('#pInfo').classList.toggle('go', out);
-  $('#pInfo').setAttribute('aria-label', T('चल रहे पदपर जाएँ', 'Go to the verse playing')); }
+function pSub(){ const out = CURVIEW !== 'reader', g = GP.role ? gpSub() : '', sp = RATE() !== 1 && GP.role !== 'follow' ? ST('player_speed_line') + RATE() + '×' : '', lp = PL.loop && GP.role !== 'follow' ? ST('player_repeat') : '', nq = PL.q.length && GP.role !== 'follow' ? ST('player_queue_next') + PL.q[0].name + (PL.q.length > 1 ? ' +' + DEV(PL.q.length - 1) : '') : '';   // a speed other than 1× is named (the owner: seen, so never a mystery)
+  $('#pTrack').textContent = g || [lp, sp, nq, out ? ST('common_go_to_verse') : ''].filter(Boolean).join(' · '); $('#pInfo').classList.toggle('go', out);
+  $('#pInfo').setAttribute('aria-label', ST('player_go_to_verse')); }
 function playingName(){ return (R.org === 'k' ? KNAME(R.n) : GROUP[R.org] ? GNAME(R.org) : TT(PLAN[R.org].name) + ' · ' + VN(R.n)) + ' · ' + TT(SRC.au.meta.title); }   // the speed has its own button in the bar
 // Fine-tuning preview: after − / + on a start, the first 2 s of the verse play from the new start; on an
 // end, the last 2 s up to the new end. Then the player pauses, so the next tap can follow at once.
@@ -1603,7 +1603,7 @@ function snippet(i, k){
 }
 function playFrom(i, end, tk){
   if (!SRC.au) return;
-  if (GP.role === 'follow'){ if (GP.on){ gpNoPlay(); return; } gpStop(); toast(T('सामूहिक पाठ छोड़ा', 'Left the group paath')); }   // in a group paath only the leader's device plays (two would echo); waiting for one not yet started, ▶ leaves it and plays here
+  if (GP.role === 'follow'){ if (GP.on){ gpNoPlay(); return; } gpStop(); toast(ST('group_path_following_left')); }   // in a group paath only the leader's device plays (two would echo); waiting for one not yet started, ▶ leaves it and plays here
   PL.snip = null;
   if (!hasAu(i)){ const j = GROUP[R.org] ? nextAu(i, IT.length - 1, R.org) : firstAu(i, Math.min(IT.length - 1, i + 80)); if (j == null) return; i = j; }
   const t = tk != null ? tk : SRC.au.at[IT[i].id][0], st0 = SRC.au.at[IT[i].id][1], tr = SRC.au.tracks[t];
@@ -1641,7 +1641,7 @@ function onEnded(){
   const LN = PL.cur >= 0 && SRC.au.lines && SRC.au.lines[IT[PL.cur].id], more = LN && LN.map(o => o[0]).filter(t => t > PL.t).sort((a, b) => a - b)[0];
   if (more != null && !PL.one){ const whole = PL.whole, msg = PL.endMsg, cur = PL.cur; playFrom(cur, PL.end, more); PL.whole = whole; PL.endMsg = msg; return; }
   if (nx == null && PL.loop){ loopAgain(); return; }
-  if (nx != null){ if (!g && nx > tr.li + 1) toastLight(T('अगले भागकी रिकॉर्डिंग नहीं — उसके बादका चल रहा है', 'Next part has no recording — playing the one after')); const whole = PL.whole, msg = PL.endMsg; playFrom(nx, PL.end); PL.whole = whole; PL.endMsg = msg; return; }   // the reading goes on in the next recording: what was asked for (the whole work, a part, a day) is kept
+  if (nx != null){ if (!g && nx > tr.li + 1) toastLight(ST('player_part_skipped')); const whole = PL.whole, msg = PL.endMsg; playFrom(nx, PL.end); PL.whole = whole; PL.endMsg = msg; return; }   // the reading goes on in the next recording: what was asked for (the whole work, a part, a day) is kept
   if (qNext()) return;
   stopAudio();
 }
@@ -1664,12 +1664,12 @@ function tick(anchor){
     // the verse or stretch asked for has ended: with Repeat on, it starts again; otherwise stop, and offer to go on from the next verse
     if (PL.loop){ loopAgain(); return; }
     if (qNext()) return;   // the queue: what was queued plays next, Repeat first
-    const last = PL.end != null ? PL.end : tr0.li, whole = PL.whole, msg = whole ? T('पाठ पूर्ण', 'Recitation complete') : PL.endMsg || T('पूर्ण', 'Finished');
+    const last = PL.end != null ? PL.end : tr0.li, whole = PL.whole, msg = whole ? ST('player_recitation_complete') : PL.endMsg || ST('player_finished');
     stopAudio(); const nx = whole ? null : GROUP[PL.org] ? nextAu(last + 1, IT.length - 1, PL.org) : firstAu(last + 1, Math.min(IT.length - 1, last + 80));
     if (TOUR && TOUR.waiting) return;   // the tour's verse has been heard: the tour finishes (no "Play on")
     const P = PLAN[R.org], af = P && R.n === P.n && last === P.ends[P.n - 1] && (P.after || [])[0];
     if (nx == null && af && PAGEWORK(af)) toastAct(msg, '▶ ' + pageTitle(af), () => openPage(af, true));
-    else if (nx == null) toastLight(msg); else toastAct(msg, T('▶ आगे सुनें', '▶ Play on'), () => { if (!$('#reader').classList.contains('on')) openReader(R.org, nx); qClear(); playFrom(nx); });
+    else if (nx == null) toastLight(msg); else toastAct(msg, ST('player_play_on'), () => { if (!$('#reader').classList.contains('on')) openReader(R.org, nx); qClear(); playFrom(nx); });
     return;
   }
   // the lighting rule (lighting-algo-start-to-start, docs/GLOSSARY.md): a verse is lit from its own start until the next verse's
@@ -1685,7 +1685,7 @@ function tick(anchor){
     if (nx != null){ playFrom(nx, PL.end); PL.whole = whole; PL.endMsg = msg; return; }
     if (PL.loop){ loopAgain(); return; }   // a group's reading (a writer's verses, the bookmarked verses) repeats as any other
     if (qNext()) return;
-    stopAudio(); toastLight(msg || T('पूर्ण', 'Finished')); return;
+    stopAudio(); toastLight(msg || ST('player_finished')); return;
   }
   setCur(show);
   if (stepping() && $('#reader').classList.contains('on')){ const el = document.getElementById('v' + show), r = el && el.getBoundingClientRect();   // off the screen altogether (a tall verse turning its lines is not touched)
@@ -1849,7 +1849,7 @@ function nowAt(){ const t = playTime(), since = PL.seekT != null ? PL.seekAt : y
 // k = 1: the verse's start; k = 2: its end (null = it runs until the next verse starts). Returns false when refused (with the reason shown).
 function setTime(i, k, sec){
   const id = IT[i].id, fx = S.timing.fix[tkey()] = S.timing.fix[tkey()] || {}, cur = SRC.au.at[id] || [PL.on ? PL.t : 0, 0, null];
-  if (PL.on && SRC.au.at[id] && cur[0] !== PL.t && sec != null){ toast(T('यह पद दूसरी रिकॉर्डिंगमें है — उसी रिकॉर्डिंगको चलाकर लगाएँ', 'This verse is in another recording — play that recording to mark it')); return false; }
+  if (PL.on && SRC.au.at[id] && cur[0] !== PL.t && sec != null){ toast(ST('timing_other_recording')); return false; }
   if (k === 2 && sec == null && cur[2] == null) return false;   // "Until next" on a verse that has no end: nothing to remove
   const v = [cur[0], cur[1], cur[2] == null ? null : cur[2]]; v[k] = sec == null ? null : Math.round(sec * 10) / 10;
   // the verses confirmed nearest to this one, before and after, in the order of the text (estimates in between are placed
@@ -1881,13 +1881,13 @@ function setTime(i, k, sec){
     // this verse when the verse before it ended, so that end is its start; otherwise ask for the start.
     const pe = j > 0 ? endOf(a[j - 1][0]) : null, mine = !!ownAt(id);   // a start confirmed (here or sent) is never moved by this rule
     if (!mine && pe != null && pe < v[2]) v[1] = pe;
-    else { toast(mine ? T('अंत शुरुआतके बाद होना चाहिये', 'The end must come after the start') : T('पहले “अभी शुरू” से इसकी शुरुआत लगाएँ', 'Mark its start first (Starts now)')); return false; }
+    else { toast(mine ? ST('timing_end_after_start') : ST('timing_start_first')); return false; }
   }
   if (k === 1 && v[2] != null && v[2] <= v[1]) v[2] = null;
   // Order is kept between the verses confirmed: a start cannot go before the previous set start, or at or past the
   // next set start — say which verse is in the way, so it can be moved first
-  if (k === 1 && p && v[1] <= p[1] + 0.1){ toast(T('पिछला पद इसके बाद शुरू होता है (', 'The verse before starts later than that (') + fmtT(p[1]) + T(') — पहले उसकी शुरुआत आगे-पीछे करें', ') — move its start first')); return false; }
-  if (k === 1 && n && v[1] >= n[1] - 0.1){ toast(T('अगला पद इससे पहले शुरू होता है (', 'The next verse starts before that (') + fmtT(n[1]) + T(') — पहले उसकी शुरुआत आगे करें', ') — move its start first')); return false; }
+  if (k === 1 && p && v[1] <= p[1] + 0.1){ toast(ST('timing_previous_start_later', {time: fmtT(p[1])})); return false; }
+  if (k === 1 && n && v[1] >= n[1] - 0.1){ toast(ST('timing_next_start_earlier', {time: fmtT(n[1])})); return false; }
   // Neighbours move together: an end moved past the next set start carries that start with it; a start
   // moved before the previous verse's set end pulls that end back. Nothing is silently cut; refused only when a neighbour
   // would be squeezed to nothing (its start reaching its end, or the set start after it).
@@ -1895,7 +1895,7 @@ function setTime(i, k, sec){
   if (k === 2 && v[2] != null && n && v[2] > n[1] + 0.001){
     let nn = null; for (let q = rows.findIndex(x => IT[x[0]].id === nid) + 1; q < rows.length; q++) if (ownAt(IT[rows[q][0]].id)){ nn = ownAt(IT[rows[q][0]].id); break; }
     const room = n[2] != null ? n[2] : nn ? nn[1] : Infinity;
-    if (room <= v[2] + 0.1){ toast(n[2] != null ? T('अगला पद इतनी जल्दी समाप्त होता है — पहले उसका अंत आगे करें', 'The next verse ends too soon for that — move its end first') : T('उसके बादका पद इससे पहले शुरू होता है — पहले उसकी शुरुआत आगे करें', 'The verse after next starts before that — move its start first')); return false; }
+    if (room <= v[2] + 0.1){ toast(n[2] != null ? ST('timing_next_end_soon') : ST('timing_after_next_start')); return false; }
     link.push([nid, [n[0], v[2], n[2] == null ? null : n[2]]]);
   }
   if (k === 1 && p && p[2] != null && v[1] < p[2] - 0.001) link.push([pid, [p[0], p[1], v[1]]]);
@@ -1905,7 +1905,7 @@ function setTime(i, k, sec){
   const nx = jj >= 0 ? rows[jj + 1] : null, nxid = nx ? IT[nx[0]].id : null;
   if (k === 2 && v[2] != null && nx){
     if (!ownAt(nxid)){
-      if (n && v[2] >= n[1] - 0.1){ toast(T('आगेका पद इससे पहले शुरू होता है (', 'A verse after this starts before that (') + fmtT(n[1]) + T(') — पहले उसकी शुरुआत आगे करें', ') — move its start first')); return false; }
+      if (n && v[2] >= n[1] - 0.1){ toast(ST('timing_later_start_earlier', {time: fmtT(n[1])})); return false; }
       link.push([nxid, [v[0], v[2], null]]);
     }
     else if (nid === nxid && cur[2] != null && Math.abs(n[1] - cur[2]) < 0.001 && !link.some(([lid]) => lid === nid)) link.push([nid, [n[0], v[2], n[2] == null ? null : n[2]]]);   // glued to the old end: moves back with it
@@ -1916,7 +1916,7 @@ function setTime(i, k, sec){
   fx[id] = v; unfrom(id); link.forEach(([lid, lv]) => { fx[lid] = lv; unfrom(lid); flagDone(lid); }); save(); buildAudio();
   refreshMarks(was, i);
   if (PL.on){ PL.cur = -1; tick(i); }   // the light moves at once, from this verse (after an end: to the next verse); the page stays where you are
-  toast((k === 1 ? T('शुरुआत: ', 'Starts at ') : T('अंत: ', 'Ends at ')) + (sec == null ? '—' : fmtT(sec)) + (dropped.length ? T(' · आपकी पहली शुरुआत हटाई: ', ' · removed your earlier start for ') + dropped.map(playLabel).join(', ') : ''));
+  toast((k === 1 ? ST('timing_start_toast') : ST('timing_end_toast')) + (sec == null ? '—' : fmtT(sec)) + (dropped.length ? ST('timing_earlier_start_removed') + dropped.map(playLabel).join(', ') : ''));
 }
 // after a time was written or removed: every verse on screen whose time, label or buttons changed is drawn again
 function refreshMarks(was, i){ Object.keys(was).forEach(q => { q = +q; if (q === i || was[q] !== JSON.stringify(SRC.au.at[IT[q].id]) + toHear(q) + !!myStarts()[IT[q].id]) rerenderItem(q); }); syncToHear(); }
@@ -1946,12 +1946,12 @@ function jumpPill(){
   const seen = r && r.bottom > top + 24 && r.top < pl.top - 24;   // some of the verse is on the screen
   if (seen){ b.hidden = true; return; }
   const i = PL.cur, where = R.org === 'k' ? placeOf(i) : GROUP[R.org] ? [GNAME(R.org), placeOf(i)].join(' · ') : [VN(R.n), SECN(PAGES[itemPage[i]].s)].filter(Boolean).join(' · ');
-  const h = '<b><span class="arr">' + (i >= topVisibleItem() ? '↓' : '↑') + '</span>' + T('', 'Go to ') + esc(playLabel(i)) + T(' पर जाएँ', '') + '</b>' + (where ? '<small>' + esc(where) + '</small>' : '');   // "Go to <verse>", a big arrow pointing the way
+  const h = '<b><span class="arr">' + (i >= topVisibleItem() ? '↓' : '↑') + '</span>' + ST('reader_go_to', {name: esc(playLabel(i))}) + '</b>' + (where ? '<small>' + esc(where) + '</small>' : '');   // "Go to <verse>", a big arrow pointing the way
   if (b.innerHTML !== h) b.innerHTML = h; b.style.bottom = (innerHeight - pl.top + 10) + 'px'; b.hidden = false;
 }
 setInterval(jumpPill, 300);
 // a group's reading (a writer's verses, a bani) plays only its own verses, from its first that has a recording
-function playRange(org, a, b, queued){ const g = GROUP[org], st = g ? nextAu(a, b, org) : firstAu(a, b); if (st == null) return false; if (!queued) qClear(); openReader(org, st); playFrom(st, b); PL.whole = !g && a === 0 && b === IT.length - 1; PL.endMsg = PL.whole ? '' : (g ? GNAME(org) : spanLabel(a, b)) + T(' पूर्ण', ' finished'); return true; }
+function playRange(org, a, b, queued){ const g = GROUP[org], st = g ? nextAu(a, b, org) : firstAu(a, b); if (st == null) return false; if (!queued) qClear(); openReader(org, st); playFrom(st, b); PL.whole = !g && a === 0 && b === IT.length - 1; PL.endMsg = PL.whole ? '' : (g ? GNAME(org) : spanLabel(a, b)) + ST('player_finished_suffix'); return true; }
 // a group's listening time: its own verses only (a writer's verses lie between others' in the same recordings)
 function groupSecs(G){ if (!SRC.au) return null; let s = 0;
   AUT.forEach((L, t) => L.forEach(([i, st, e], k) => { if (!G.set.has(i)) return; const en = e != null ? e : k + 1 < L.length ? L[k + 1][1] : trEnd(SRC.au.tracks[t]); if (en > st) s += en - st; }));
@@ -1976,37 +1976,37 @@ function libNode(){ let n = {children: LIB}; for (const id of libPath){ const c 
 function renderLibrary(){
   const node = libNode(), kids = node.children || [];
   // the way back up, in the header: Library › Vedas › Yajurveda › … (the shelf you are on is the last, not a link)
-  let crumbs = '<button data-lp="-1">' + LB.lib() + '</button>'; let n = {children: LIB};
+  let crumbs = '<button data-lp="-1">' + ST('library_title') + '</button>'; let n = {children: LIB};
   libPath.forEach((id, k) => { n = n.children.find(x => x.id === id); crumbs += '<span class="sep">›</span>' + (k === libPath.length - 1 ? '<span class="cur">' + esc(TT(n.title)) + '</span>' : '<button data-lp="' + k + '">' + esc(TT(n.title)) + '</button>'); });
   // on the library itself, where there is no way back, the header's left is the Shelves button: a switch per shelf (docs/PLAYBOOK.md §6)
-  const cr = $('#libCrumbs'); cr.innerHTML = libPath.length ? crumbs : '<button class="ib" id="shelvesBtn" aria-label="' + esc(T('शेल्फ़ दिखाएँ या छिपाएँ', 'Show or hide shelves')) + '"><svg><use href="#i-shelves"/></svg></button>';
+  const cr = $('#libCrumbs'); cr.innerHTML = libPath.length ? crumbs : '<button class="ib" id="shelvesBtn" aria-label="' + esc(ST('library_shelf_button')) + '"><svg><use href="#i-shelves"/></svg></button>';
   if ($('#shelvesBtn')) $('#shelvesBtn').onclick = shelvesSheet;
   // too long for the header: shorten to Library › … › parent › this shelf, then Library › … › this shelf, then … › this shelf;
   // “…” lists every level
   if (libPath.length > 1 && cr.scrollWidth > cr.clientWidth + 1){
     const names = []; let m = {children: LIB}; libPath.forEach(id => { m = m.children.find(x => x.id === id); names.push(TT(m.title)); });
-    const L = libPath.length, lib = '<button data-lp="-1">' + LB.lib() + '</button><span class="sep">›</span>', more = '<button class="crMore">…</button><span class="sep">›</span>', cur = '<span class="cur">' + esc(names[L - 1]) + '</span>';
+    const L = libPath.length, lib = '<button data-lp="-1">' + ST('library_title') + '</button><span class="sep">›</span>', more = '<button class="crMore">…</button><span class="sep">›</span>', cur = '<span class="cur">' + esc(names[L - 1]) + '</span>';
     const par = L > 1 ? '<button data-lp="' + (L - 2) + '">' + esc(names[L - 2]) + '</button><span class="sep">›</span>' : '';
     for (const v of [lib + (L > 2 ? more : '') + par + cur, lib + more + cur, more + cur]){ cr.innerHTML = v; if (cr.scrollWidth <= cr.clientWidth + 1) break; }
-    $$('#libCrumbs .crMore').forEach(b => b.onclick = () => { openSheet('<div class="menu"><button data-lpj="-1">' + LB.lib() + '</button>' + names.slice(0, -1).map((nm, j) => '<button data-lpj="' + j + '">' + '&nbsp;'.repeat((j + 1) * 3) + esc(nm) + '</button>').join('') + '</div>'); $$('#sheetBody [data-lpj]').forEach(x => x.onclick = () => { closeSheet(); libPath = libPath.slice(0, +x.dataset.lpj + 1); pushNav(snap('library'), ''); renderLibrary(); window.scrollTo(0, 0); }); });
+    $$('#libCrumbs .crMore').forEach(b => b.onclick = () => { openSheet('<div class="menu"><button data-lpj="-1">' + ST('library_title') + '</button>' + names.slice(0, -1).map((nm, j) => '<button data-lpj="' + j + '">' + '&nbsp;'.repeat((j + 1) * 3) + esc(nm) + '</button>').join('') + '</div>'); $$('#sheetBody [data-lpj]').forEach(x => x.onclick = () => { closeSheet(); libPath = libPath.slice(0, +x.dataset.lpj + 1); pushNav(snap('library'), ''); renderLibrary(); window.scrollTo(0, 0); }); });
   }
   cr.scrollLeft = 1e5;   // if it still does not fit, the end (the shelf you are on) shows
-  $('#libTitle').textContent = libPath.length ? TT(node.title) : LB.lib();
+  $('#libTitle').textContent = libPath.length ? TT(node.title) : ST('library_title');
   const worksIn = c => { const r = []; (function w(n){ (n.children || []).forEach(x => x.work ? r.push(x) : w(x)); })(c); return r; };
   const at = w => (S.w[w.work] || {}).at || 0;
   const recent = list => list.map((w, k) => [w, k]).sort((x, y) => at(y[0]) - at(x[0]) || x[1] - y[1]).map(x => x[0]);
-  const works = c => DEV(c) + T(' ग्रन्थ', c === 1 ? ' work' : ' works');   // one way to say how many, everywhere
+  const works = c => STN('common_work_count', c);   // one way to say how many, everywhere
   // a work is one row: its title in the language chosen (the owner: never the other language under it), the row opening it, and
   // at its end a small open book that opens About this work (the owner: a sign for "read about this", not ⓘ, which reads as an
   // alert); a long press on the row opens About too
   const wrow = (w, big) => '<div class="lrow' + (big ? ' big' : '') + '"><button class="lw1" data-open-work="' + esc(w.work) + '">' + esc(TT(w.title)) + '</button>' +
-    '<button class="lbk" data-about="' + esc(w.work) + '" aria-label="' + T('इस ग्रन्थके बारेमें', 'About this work') + '"><svg><use href="#i-book"/></svg></button></div>';
+    '<button class="lbk" data-about="' + esc(w.work) + '" aria-label="' + ST('library_work_row_about') + '"><svg><use href="#i-book"/></svg></button></div>';
   // the library: one card per genre (the owner: the medium look), its name in Hindi (and in English when the app is in English),
   // "All N ›", and its first three works, the ones used most recently on this phone first; the name or "All N" opens the shelf
   const shelfCard = c => { const ws = recent(worksIn(c));
     return '<li class="lcli"><div class="lcard"><div class="lchw"><button class="lch" data-node="' + esc(c.id) + '"><span class="lhi">' + esc(c.title.hi) + '</span>' +
       (S.settings.ui === 'hi' ? '' : '<span class="len">' + esc(c.title.en) + '</span>') + '</button>' +
-      '<button class="lall" data-node="' + esc(c.id) + '">' + T('सभी ', 'All ') + DEV(ws.length) + ' ›</button></div>' +
+      '<button class="lall" data-node="' + esc(c.id) + '">' + ST('library_all') + DEV(ws.length) + ' ›</button></div>' +
       ws.slice(0, 3).map(w => wrow(w)).join('') + '</div></li>'; };
   // a shelf's page: every shelf of works is a title (its name and how many) over a card of its works; a shelf that holds
   // shelves is a saffron title over them; a shelf whose shelves all hold shelves gives way to them, each its own title
@@ -2026,7 +2026,7 @@ function renderLibrary(){
   const sortName = t => t.replace(/^(Shri |Bhagwan |Baba |Guru )/, '').replace(/^(श्री |भगवान |बाबा |गुरु )/, '');
   const index = node => {
     const used = recent(worksIn(node)).filter(w => at(w)).slice(0, 3);
-    return (used.length ? '<li class="lhead">' + T('हालमें खोले', 'Recently opened') + '</li><li class="lcli"><div class="lcard">' + used.map(w => wrow(w, true)).join('') + '</div></li>' : '') +
+    return (used.length ? '<li class="lhead">' + ST('common_recently_opened') + '</li><li class="lcli"><div class="lcard">' + used.map(w => wrow(w, true)).join('') + '</div></li>' : '') +
       '<li class="lcli"><div class="lindex">' + kids.map(c => [c, sortName(TT(c.title))]).sort((x, y) => x[1].localeCompare(y[1], S.settings.ui === 'hi' ? 'hi' : 'en')).map(([c]) =>
         '<button data-node="' + esc(c.id) + '"><span>' + esc(TT(c.title)) + '</span><span class="cnt">' + DEV(worksIn(c).length) + '</span></button>').join('') + '</div></li>';
   };
@@ -2086,9 +2086,9 @@ function libSearch(q){
   const rank = r => { const f = fit(r.n), on = r.n.work && r.trail.some(x => named.includes(x)); return !r.n.work && f < 2 ? 0 : f === 0 ? (on ? 1 : 2) : f === 1 ? (on ? 3 : 4) : on ? 5 : f === 2 ? 6 : 7; };   // in each, the works on a matched shelf first
   out.forEach((r, j) => { r.o = j; r.r = rank(r); r.d = r.r === 6 ? dist(r.n) : 0; }); out.sort((x, y) => x.r - y.r || x.d - y.d || x.o - y.o);
   // the library's search finds works and shelves only, never the verses inside them (the owner: a verse is found in its work)
-  const where = r => esc(r.trail.slice(base.length ? 1 : 0).map(x => TT(x.title)).join(' › ') || (root.title ? TT(root.title) : LB.lib()));   // every row says where it is (inside Aarti: Aarti)
+  const where = r => esc(r.trail.slice(base.length ? 1 : 0).map(x => TT(x.title)).join(' › ') || (root.title ? TT(root.title) : ST('library_title')));   // every row says where it is (inside Aarti: Aarti)
   $('#sRes').innerHTML = out.length ? out.map((r, j) => '<button class="res" data-hit="' + j + '"><div class="where">' + where(r) + '</div><div class="snip" style="font-weight:700">' + esc(TT(r.n.title)) + '</div></button>').join('')
-    : '<div class="empty">' + T('कुछ नहीं मिला', 'Nothing found') + '</div>';
+    : '<div class="empty">' + ST('search_library_nothing_found') + '</div>';
   $$('#sRes [data-hit]').forEach(b => b.onclick = () => { const r = out[+b.dataset.hit]; if (r.n.work) openWork(r.n.work); else { libPath = r.trail.map(x => x.id).concat([r.n.id]); show('library'); } });
 }
 // one search page for the whole app: opened from the library it finds works and shelves; from a work, its verses
@@ -2105,20 +2105,20 @@ function readerRange(){
 function renderSIn(){ const el = $('#sIn');
   if (SCOPE === 'lib'){ el.hidden = !LSIN; if (el.hidden) return;   // from a shelf: that shelf, or the whole library
     let n = {children: LIB}; LSIN.forEach(id => n = (n.children || []).find(x => x.id === id) || n);
-    el.innerHTML = '<button class="chip' + (LALL ? '' : ' on') + '" data-in="part">' + esc(TT(n.title)) + '</button><button class="chip' + (LALL ? ' on' : '') + '" data-in="all">' + T('पूरा पुस्तकालय', 'Whole library') + '</button>';
+    el.innerHTML = '<button class="chip' + (LALL ? '' : ' on') + '" data-in="part">' + esc(TT(n.title)) + '</button><button class="chip' + (LALL ? ' on' : '') + '" data-in="all">' + ST('search_library_whole') + '</button>';
     $$('#sIn .chip').forEach(c => c.onclick = () => { LALL = c.dataset.in === 'all'; renderSIn(); const q = $('#q').value; if (q.trim()) libSearch(q); }); return; }
   el.hidden = !SIN; if (el.hidden) return;
-  el.innerHTML = '<button class="chip' + (SALL ? '' : ' on') + '" data-in="part">' + esc(SIN.name) + '</button><button class="chip' + (SALL ? ' on' : '') + '" data-in="all">' + T('पूरा ग्रन्थ', 'Whole work') + '</button>';
+  el.innerHTML = '<button class="chip' + (SALL ? '' : ' on') + '" data-in="part">' + esc(SIN.name) + '</button><button class="chip' + (SALL ? ' on' : '') + '" data-in="all">' + ST('search_work_whole') + '</button>';
   $$('#sIn .chip').forEach(c => c.onclick = () => { SALL = c.dataset.in === 'all'; renderSIn(); if ($('#q').value.trim()) runSearch(); }); }
 const inSearch = i => !SIN || SALL || (SIN.set ? SIN.set.has(i) : i >= SIN.a && i <= SIN.b);
 function setScope(scope){ SCOPE = scope; const lib = scope === 'lib'; $('#scope').hidden = lib;
-  $$('#scope .chip').forEach(c => { if (!['v', 'h', 'e', 'n'].includes(c.dataset.s)) c.hidden = !workKinds().includes(c.dataset.s); });   // a third meaning language's chip, on works that have it
-  $('#q').placeholder = lib ? T('ग्रन्थ, रचयिता या शेल्फ़ खोजें', 'Search works, authors or shelves') : T('पद या अर्थ खोजें', 'Search a verse or a meaning'); }
+  $$('#scope .chip').forEach(c => { if (!['v', 'h', 'e', 'n'].includes(c.dataset.scope)) c.hidden = !workKinds().includes(c.dataset.scope); });   // a third meaning language's chip, on works that have it
+  $('#q').placeholder = lib ? ST('search_library_placeholder') : ST('search_work_placeholder'); }
 function openSearch(scope, stay, fromReader){   // stay: only reset the page (the box was cleared), without another history entry
   setScope(scope); const lib = scope === 'lib';
   if (!stay){ SIN = fromReader && !lib ? readerRange() : null; SALL = false; LSIN = lib && libPath.length ? libPath.slice() : null; LALL = false; } renderSIn();
   $('#q').value = '';
-  $('#sRes').innerHTML = '<div class="empty">' + (lib ? T('ग्रन्थका नाम, रचयिता या शेल्फ़ लिखें।', 'Type the name of a work, an author or a shelf.') : T('कोई शब्द या पंक्ति लिखें।', 'Type a word or a line.')) + '</div>';
+  $('#sRes').innerHTML = '<div class="empty">' + (lib ? ST('search_library_hint') : ST('search_work_hint')) + '</div>';
   if (!stay) show('search');
 }
 $('#libSearchBtn').onclick = () => openSearch('lib');
@@ -2145,7 +2145,7 @@ function pageSecs(wk){
     (A.tracks || []).forEach((tr, t) => { const L = at.filter(x => x[0] === t).sort((x, y) => x[1] - y[1]); if (L.length){ const z = L[L.length - 1]; sec += (z[2] != null ? z[2] : trEnd(tr)) - L[0][1]; } });
     return sec > 0 ? sec : null; } catch (e) { return null; } })();
   return PAGESECS[wk]; }
-const pagePlay = pg => PAGEWORK(pg) ? '<button class="lplay timed" data-ppg="' + pg + '" aria-label="' + T('सुनें', 'Play') + '"><svg><use href="#i-play"/></svg></button><span class="ldur" data-pdur="' + pg + '"></span>' : '';
+const pagePlay = pg => PAGEWORK(pg) ? '<button class="lplay timed" data-ppg="' + pg + '" aria-label="' + ST('common_play') + '"><svg><use href="#i-play"/></svg></button><span class="ldur" data-pdur="' + pg + '"></span>' : '';
 function fillPageDurs(){ $$('[data-pdur]').forEach(el => { const wk = PAGEWORK(el.dataset.pdur); if (wk) pageSecs(wk).then(s => { el.textContent = s ? (el.classList.contains('ndur') ? '▶ ' : '') + durLabel(s / RATE()) : ''; }); }); }
 function workPath(id){ let r = null; (function walk(n){ (n || []).forEach(c => { if (c.work === id) r = c.path; else walk(c.children); }); })(LIB); return r || id; }
 // the salutation on the opening screen: the work's own (library/index.json "salute": जय श्रीराम for the
@@ -2186,7 +2186,7 @@ async function openWork(id, noShow){
     if (S.work !== id && rem().on && rem().opens === 'left'){ S.work = id; remSend(); }   // the reminder names the work last read
     S.work = id; WS().at = Date.now(); save();   // when it was last used: the shelf lists recent works first
   } catch (e) { const off = navigator.onLine === false || await fetch('library/.ping?' + Date.now(), {cache: 'no-store'}).then(() => false, () => true);   // offline: not even a probe gets through
-    toast(off ? T('इंटरनेट नहीं है — यह ग्रन्थ इस डिवाइसपर पहले खोला नहीं गया', 'No internet — this work has not been opened on this device yet') : T('यह ग्रन्थ नहीं खुल सका', 'Could not open this work')); await coverOff(); return; }
+    toast(off ? ST('offline_work_not_kept') : ST('library_work_open_failed')); await coverOff(); return; }
   // from the library: the page shows now and the rest loads behind it. A quiet open (start, refresh, Back) keeps the cover until
   // the whole work is here, so the screen underneath (the library) never shows in between
   if (noShow){ await WREADY; await coverOff(); return; }
@@ -2215,7 +2215,7 @@ const hasSvara = () => !!W && IT.some(x => x.v.some(l => /[\u0951\u0952\u1CDA]/.
 function sv(l){ return svOn() ? l : l.replace(ACC, ''); }
 function svT(l){ return svOn() ? l : l.replace(ACCT, ''); }
 // a plan's page before or after the reading, titled by the work (work.json → vidhi.titles; the visarjana by its own title)
-function pageTitle(pg){ const V = W.vidhi || {}, t = pg === 'visarjan' ? V.visarjan && V.visarjan.title : (V.titles || {})[pg]; return t ? TT(t) : pg === 'vidhi' ? LB.vidhi() : pg; }
+function pageTitle(pg){ const V = W.vidhi || {}, t = pg === 'visarjan' ? V.visarjan && V.visarjan.title : (V.titles || {})[pg]; return t ? TT(t) : pg === 'vidhi' ? ST('parayan_vidhi_title') : pg; }
 // how many verses a stretch of a work holds, in the work's own word (the owner: one rule on every row of every work): a work
 // cited by sections counts its sections (the Manas's dohas, the Valmiki Ramayan's sargas); otherwise its verses by type
 // (47 shlokas; 2 dohas; 40 chaupais), the plural made the language's way (दोहा → दोहे); closing words, peace mantras,
@@ -2227,7 +2227,7 @@ function verseCount(a, b, k){
   if (sec && k != null){ const n = PAGES.filter(g => g.k === k && +String(g.s).split('.').pop() > 0).length; if (n) return word([sec.hi, sec.en], n); }
   const c = new Map();
   for (let i = a; i <= b; i++){ const y = IT[i].y === 'dhyana' ? 'shloka' : IT[i].y; if (!y || NOCOUNT.has(y)) continue; c.set(y, (c.get(y) || 0) + 1); }
-  return [...c].map(([y, n]) => { const nm = TYPEN[y] || [T('पद', 'Verse'), 'Verse']; return /\(/.test(nm[1]) ? word([T('पद', 'Verse'), 'Verse'], n) : word(nm, n); }).join(' · ');
+  return [...c].map(([y, n]) => { const nm = TYPEN[y] || [ST('work_part_row_verse'), 'Verse']; return /\(/.test(nm[1]) ? word([ST('work_part_row_verse'), 'Verse'], n) : word(nm, n); }).join(' · ');
 }
 function renderHome(){
   if (!W) return;
@@ -2239,7 +2239,7 @@ function renderHome(){
   fixLast(); const L = WS().last, A = anchorOf() || (L && IT[L.i] ? {org: L.org, i: L.i} : null);
   // Resume: where you were reading (the reading anchor), named inside it in the player's short form, as large as Play all
   const shortAt = i => [placeOf(i), playLabel(i)].filter(Boolean).join(' · ');
-  $('#contCard').innerHTML = A ? '<button class="btn ghost cont" id="cGo"><span>' + T('आगे पढ़ें', 'Resume') + ' ›</span><small>' + esc(shortAt(A.i)) + '</small></button>' : '';
+  $('#contCard').innerHTML = A ? '<button class="btn ghost cont" id="cGo"><span>' + ST('work_page_resume') + ' ›</span><small>' + esc(shortAt(A.i)) + '</small></button>' : '';
   if ($('#cGo')) $('#cGo').onclick = () => { AN.going = true; openReader(A.org, A.i, true); };
   const org = homeOrg();
   $('#orgSeg').innerHTML = '<button data-org="k">' + esc(TT(BOOK().name)) + '</button>' + PLANS.map(p => '<button data-org="' + p.id + '">' + esc(TT(p.name)) + '</button>').join('') + GROUPINGS.map(v => '<button data-org="' + v.id + '">' + esc(TT(v.name)) + '</button>').join('');
@@ -2247,17 +2247,17 @@ function renderHome(){
   // ▶ with its time under it, on every row that has a recording (parts, sections, reading days alike)
   // a group's row (a writer, a bani) plays and times only its own verses
   const play = (o, a, b) => { const G = GROUP[o]; if ((G ? nextAu(a, b, o) : firstAu(a, b)) == null) return '';
-    return '<button class="lplay timed" data-po="' + esc(o) + '" data-pa="' + a + '" data-pb="' + b + '" aria-label="' + T('सुनें', 'Play') + '"><svg><use href="#i-play"/></svg></button><span class="ldur">' + durLabel(G ? groupSecs(G) : spanSecs(a, b)) + '</span>'; };
+    return '<button class="lplay timed" data-po="' + esc(o) + '" data-pa="' + a + '" data-pb="' + b + '" aria-label="' + ST('common_play') + '"><svg><use href="#i-play"/></svg></button><span class="ldur">' + durLabel(G ? groupSecs(G) : spanSecs(a, b)) + '</span>'; };
   let h = '';
   $('#orgSeg').hidden = !PLANS.length && !GROUPINGS.length;   // a work without reading plans or other views needs no switch
   if (org === 'k' && PARTS.length === 1){   // a single-part work (an āratī, a stotra): list its sections straight away
     const P = PARTS[0], ts = TOPICS.length || !W.sections ? TOPICS.slice() : PAGES.filter(p => SECN(p.s)).map(p => ({i: p.from, end: p.to})); if (!ts.length || ts[0].i > P.a) ts.unshift({i: P.a, end: ts.length ? ts[0].i - 1 : P.b});
-    ts.forEach((t, n) => { const name = t.hi || t.en ? TNAME(t) : KNAME(P.k); h += '<li class="rowp rm">' + play('k', t.i, t.end) + '<button class="lmore" data-ma="' + t.i + '" data-mb="' + t.end + '" aria-label="' + T('और', 'more') + '"><svg><use href="#i-more"/></svg></button>' + '<button class="it" data-open="' + t.i + '" data-sb="' + t.end + '" data-name="' + esc(name) + '"><span class="no">' + DEV(n + 1) + '</span><span class="grow"><span class="ti">' + esc(name) + '</span><br><span class="ds">' + esc(verseCount(t.i, t.end)) + '</span></span></button></li>'; });
+    ts.forEach((t, n) => { const name = t.hi || t.en ? TNAME(t) : KNAME(P.k); h += '<li class="rowp rm">' + play('k', t.i, t.end) + '<button class="lmore" data-ma="' + t.i + '" data-mb="' + t.end + '" aria-label="' + ST('work_part_row_more') + '"><svg><use href="#i-more"/></svg></button>' + '<button class="it" data-open="' + t.i + '" data-sb="' + t.end + '" data-name="' + esc(name) + '"><span class="no">' + DEV(n + 1) + '</span><span class="grow"><span class="ti">' + esc(name) + '</span><br><span class="ds">' + esc(verseCount(t.i, t.end)) + '</span></span></button></li>'; });
   }
   else if (GROUPING[org] && GROUPING[org].groups) GROUPING[org].groups.forEach(gr => {   // the writers, under their titles (Gurus, Bhagats …)
     h += '<li class="lhead">' + esc(TT(gr)) + '</li>';
     gr.list.forEach((m, n) => { const G = GROUP[org + '.' + m.id]; if (!G.list.length) return; const parts = new Set(G.list.map(i => IT[i].p)).size;
-      const ds = [m.mahala ? T('महला ' + DEV(m.mahala), 'Mahala ' + m.mahala) : '', DEV(G.list.length) + T(' पद', G.list.length === 1 ? ' verse' : ' verses'), DEV(parts) + ' ' + T(TT(BOOK().name), parts === 1 ? TT(BOOK().name).toLowerCase() : TT(BOOK().name).toLowerCase() + 's')].filter(Boolean).join(' · ');
+      const ds = [m.mahala ? ST('work_part_row_mahala', {n: m.mahala}) : '', STN('work_part_row_verse_count', G.list.length), DEV(parts) + ' ' + T(TT(BOOK().name), parts === 1 ? TT(BOOK().name).toLowerCase() : TT(BOOK().name).toLowerCase() + 's')].filter(Boolean).join(' · ');
       h += '<li class="rowp">' + play(G.key, Math.min(...G.list), Math.max(...G.list)) + '<button class="it" data-group="' + G.key + '"><span class="no">' + DEV(n + 1) + '</span><span class="grow"><span class="ti">' + esc(GNAME(G.key)) + '</span><br><span class="ds">' + esc(ds) + '</span></span><span class="chev">›</span></button></li>'; }); });
   else if (GROUPING[org] && GROUPING[org].at){   // numbered pages (the Angs) by the hundred; a hundred opens to its numbers, a number opens its page
     const at = GROUPING[org].at.map(id => ID[id]), nm = TT(GROUPING[org].name), open = (S.settings.atOpen || {})[W.id];
@@ -2272,13 +2272,13 @@ function renderHome(){
     const tw = W.topicWord, nsec = W.cite && W.cite.sec ? PAGES.filter(g => g.k === p.k && +String(g.s).split('.').pop() > 0).length : 0;
     const line = [verseCount(p.a, p.b, p.k), tw && tps > 1 && tps < nsec ? DEV(tps) + ' ' + (S.settings.ui === 'hi' ? tw.hi : (tw.en + 's').toLowerCase()) : ''].filter(Boolean).join(' · ');   // prasangs that gather dohas; where each sarga or adhyay is its own, the count says it once
     const no = p.no != null && !/^[0-9०-९]+$/.test(String(p.no)) ? '<span class="no pg"><svg><use href="#i-lamp"/></svg></span>' : '<span class="no">' + DEV(p.no != null ? p.no : p.k + 1) + '</span>';
-    h += '<li class="rowp rm">' + play('k', p.a, p.b) + '<button class="lmore" data-ma="' + p.a + '" data-mb="' + p.b + '" aria-label="' + T('और', 'more') + '"><svg><use href="#i-more"/></svg></button>' + '<button class="it" data-open="' + p.a + '" data-part="' + p.k + '" data-pb="' + p.b + '">' + no + '<span class="grow"><span class="ti">' + esc(KNAME(p.k)) + '</span><br><span class="ds">' + esc(line) + '</span></span></button></li>'; });
-  else { const P = PLAN[org]; const dn = Object.keys(DONE(ME(), org)).length; h += '<li class="pdone" aria-label="' + DEV(dn) + ' / ' + DEV(P.n) + T(' ' + UNIT(org).hi + ' पूर्ण', ' ' + UNIT(org).en.toLowerCase() + 's completed') + '"><span class="pdbar"><span style="width:' + Math.round(100 * dn / P.n) + '%"></span></span><span class="pdn">' + DEV(dn) + ' / ' + DEV(P.n) + '</span></li>';   // how much of the plan is done; a vishram's number marks it done
+    h += '<li class="rowp rm">' + play('k', p.a, p.b) + '<button class="lmore" data-ma="' + p.a + '" data-mb="' + p.b + '" aria-label="' + ST('work_part_row_more') + '"><svg><use href="#i-more"/></svg></button>' + '<button class="it" data-open="' + p.a + '" data-part="' + p.k + '" data-pb="' + p.b + '">' + no + '<span class="grow"><span class="ti">' + esc(KNAME(p.k)) + '</span><br><span class="ds">' + esc(line) + '</span></span></button></li>'; });
+  else { const P = PLAN[org]; const dn = Object.keys(DONE(ME(), org)).length; h += '<li class="pdone" aria-label="' + ST('work_page_plan_done', {n: dn, total: P.n, unit: {hi: UNIT(org).hi, en: UNIT(org).en.toLowerCase()}}) + '"><span class="pdbar"><span style="width:' + Math.round(100 * dn / P.n) + '%"></span></span><span class="pdn">' + DEV(dn) + ' / ' + DEV(P.n) + '</span></li>';   // how much of the plan is done; a vishram's number marks it done
     // pages read before the first day and after the reading (pūrvāṅga / uttarāṅga), when the plan names them
-    const page = (pg, when) => { const t = pageTitle(pg); if (pg === 'visarjan') when = T('पारायणके अन्तिम दिन', 'On the last day of the parayan'); return '<li class="rowp">' + pagePlay(pg) + '<button class="it" data-page="' + pg + '"><span class="no pg"><svg><use href="#i-lamp"/></svg></span><span class="grow"><span class="ti">' + t + '</span><br><span class="ds">' + when + '</span></span><span class="chev">›</span></button></li>'; };
-    (P.before || []).forEach(pg => h += page(pg, T('पाठसे पहले', 'Before the reading')));
-    for (let n = 1; n <= P.n; n++){ const [a, b] = dayRange(org, n), d = DONE(ME(), org)[n], t = firstAu(a, b) != null ? durLabel(spanSecs(a, b)) : ''; h += '<li class="rowp"><button class="lmark" data-mark="' + n + '" aria-label="' + VN(n, org) + (d ? T(': पूर्ण — अपूर्ण करें', ': complete — mark not complete') : T(': पूर्ण करें', ': mark complete')) + '"></button>' + play(org, a, b) + '<button class="it" data-open="' + a + '"><span class="no' + (d ? ' done' : '') + '">' + (d ? '✓' : DEV(n)) + '</span><span class="grow"><span class="ti">' + VN(n, org) + '</span><br><span class="ds">' + rangeDesc(a, b) + '</span></span><span class="chev">›</span></button></li>'; }
-    (P.after || []).forEach(pg => h += page(pg, T('पाठके बाद', 'After the reading'))); }
+    const page = (pg, when) => { const t = pageTitle(pg); if (pg === 'visarjan') when = ST('work_part_row_last_day'); return '<li class="rowp">' + pagePlay(pg) + '<button class="it" data-page="' + pg + '"><span class="no pg"><svg><use href="#i-lamp"/></svg></span><span class="grow"><span class="ti">' + t + '</span><br><span class="ds">' + when + '</span></span><span class="chev">›</span></button></li>'; };
+    (P.before || []).forEach(pg => h += page(pg, ST('work_part_row_before')));
+    for (let n = 1; n <= P.n; n++){ const [a, b] = dayRange(org, n), d = DONE(ME(), org)[n], t = firstAu(a, b) != null ? durLabel(spanSecs(a, b)) : ''; h += '<li class="rowp"><button class="lmark" data-mark="' + n + '" aria-label="' + VN(n, org) + (d ? ST('work_part_row_unmark') : ST('work_part_row_mark')) + '"></button>' + play(org, a, b) + '<button class="it" data-open="' + a + '"><span class="no' + (d ? ' done' : '') + '">' + (d ? '✓' : DEV(n)) + '</span><span class="grow"><span class="ti">' + VN(n, org) + '</span><br><span class="ds">' + rangeDesc(a, b) + '</span></span><span class="chev">›</span></button></li>'; }
+    (P.after || []).forEach(pg => h += page(pg, ST('work_part_row_after'))); }
   $('#orgList').innerHTML = h;
   $$('#orgList [data-open]').forEach(b => { b.onclick = () => { if (b.dataset.held){ delete b.dataset.held; return; } openReader(org, +b.dataset.open); };
     const m = b.closest('li').querySelector('.lmore'); if (m){ const sheet = () => rowMenu(+b.dataset.open, b); holdFor(b, sheet); m.onclick = ev => { ev.stopPropagation(); sheet(); }; } });
@@ -2293,7 +2293,7 @@ function renderHome(){
   $$('#orgList [data-pa]').forEach(b => b.onclick = ev => { ev.stopPropagation(); playRange(b.dataset.po, +b.dataset.pa, +b.dataset.pb); });
   // a vishram's number: tap to mark it complete, tap again to mark it not complete (as “Mark vishram complete” at its end does)
   $$('#orgList [data-mark]').forEach(b => b.onclick = ev => { ev.stopPropagation(); const n = +b.dataset.mark, d = DONE(ME(), org); if (d[n]) delete d[n]; else d[n] = Date.now(); save(); renderHome();
-    toast(VN(n, org) + (d[n] ? T(' पूर्ण', ' complete') : T(' अपूर्ण किया', ' marked not complete'))); });
+    toast(VN(n, org) + (d[n] ? ST('common_complete_suffix') : ST('work_part_row_unmarked_suffix'))); });
 }
 /* ⓘ About this work, under the title on the work's page: what the work is, so a reader
    can decide to read it. The shelf entry's introduction (library/index.json "intro": {hi: [paragraphs], en: [paragraphs]},
@@ -2307,18 +2307,18 @@ function aboutWork(id){
   const by = here ? [TT(W.by), TT(W.from)] : [TT(nd.by)];
   let facts = '';
   const row = (k, v) => v ? '<dt>' + k + '</dt><dd>' + esc(v) + '</dd>' : '';
-  if (!here && nd.edition) facts = '<dl>' + row(T('संस्करण', 'Edition'), TT(nd.edition)) + '</dl>';   // from the library: what the shelf entry holds
+  if (!here && nd.edition) facts = '<dl>' + row(ST('about_edition'), TT(nd.edition)) + '</dl>';   // from the library: what the shelf entry holds
   if (here){
-    const n = BYPART() ? 0 : IT.length, len = n ? DEV(n) + T(' पद', ' verses') : '';
+    const n = BYPART() ? 0 : IT.length, len = n ? DEV(n) + ST('common_verse_suffix') : '';
     const au = SRC.au && firstAu(0, IT.length - 1) != null ? durLabel(spanSecs(0, IT.length - 1)) + ' · ' + TT(SRC.au.meta.title) : '';
-    facts = '<dl>' + row(T('भाषा', 'Language'), LANGS[W.lang] ? TT(LANGS[W.lang].name) : '') + row(T('विस्तार', 'Length'), len) + row(T('रिकॉर्डिंग', 'Recording'), au) + row(T('संस्करण', 'Edition'), TT(W.edition)) + '</dl>';
+    facts = '<dl>' + row(ST('about_language'), LANGS[W.lang] ? TT(LANGS[W.lang].name) : '') + row(ST('about_length'), len) + row(ST('common_recording'), au) + row(ST('about_edition'), TT(W.edition)) + '</dl>';
   }
   // the name, its line and the actions stay on top while only the text scrolls (the owner, option F): the name and › open the
   // work (from the library), the share icon shares it; both icons in the soft circle of a part row's ▶; its line never wraps
   const name = esc(TT(nd.title || (W && W.title))), line = by.filter(Boolean).join(' · ');
   openSheet('<div class="about"><div class="shead abhead"><div class="abrow">' + (here ? '<h2>' + name + '</h2>' : '<h2><button class="abname" id="abName">' + name + '</button></h2>') +
-      '<button class="abic" id="abShare" aria-label="' + T('साझा करें', 'Share') + '"><svg><use href="#i-share"/></svg></button>' +
-      (here ? '' : '<button class="abic" id="abOpen" aria-label="' + T('पढ़ें', 'Open') + '"><svg><use href="#i-fwd"/></svg></button>') + '</div>' +
+      '<button class="abic" id="abShare" aria-label="' + ST('common_share') + '"><svg><use href="#i-share"/></svg></button>' +
+      (here ? '' : '<button class="abic" id="abOpen" aria-label="' + ST('about_open') + '"><svg><use href="#i-fwd"/></svg></button>') + '</div>' +
       (line ? '<p class="muted small abline">' + esc(line) + '</p>' : '') + '</div>'
     + intro.map(p => '<p>' + esc(p) + '</p>').join('') + facts + '</div>');
   const open = () => { closeSheet(); openWork(id); };
@@ -2398,7 +2398,7 @@ const flLat = fd => [...fd].map(c => LATF[c] != null ? LATF[c] : c).join('');
 function buildIdx(){ FOLDPA = W.lang === 'pa'; IDX = IT.map((it, i) => { const h = SRC.hi && SRC.hi.m[it.id], e = SRC.en && SRC.en.m[it.id], vw = fD(it.v.join(' ')), tw = fL((it.t || []).join(' ')), r = {vw, v: vw.join(''), tw, t: tw.join(''), ts: tw.map(w => w.replace(FOLDPA ? /[aiu]/g : /a/g, '')), sk: skel(tw), skl: (it.t || []).map(l => skel(fL(l))), h: fD(h ? h[0] : '').join(' '), e: normL(e ? e[0] : ''), fd: it.v.map(flLine)}; r.fl = r.fd.map(flLat);
   MK().forEach(k => { if (k !== 'hi' && k !== 'en'){ const x = SRC[k] && SRC[k].m[it.id]; r[k] = fD(x ? x[0] : '').join(' '); } }); return r; }); IDX.w = idxKey(); }
 const scopes = new Set(['v', 'h', 'e', 'n', 'pa']);
-$$('#scope .chip').forEach(c => c.onclick = () => { const s = c.dataset.s; if (scopes.has(s)) scopes.delete(s); else scopes.add(s); c.classList.toggle('on'); runSearch(); });
+$$('#scope .chip').forEach(c => c.onclick = () => { const s = c.dataset.scope; if (scopes.has(s)) scopes.delete(s); else scopes.add(s); c.classList.toggle('on'); runSearch(); });
 let sT; $('#q').addEventListener('input', () => { clearTimeout(sT); sT = setTimeout(runSearch, 250); });
 // a verse found by its sound (ਹਰ ਹਰ ਨਾਮ for ਹਰਿ ਹਰਿ ਨਾਮੁ): its lines from the one holding most of the words typed
 // the line it is found at (a result opens there: the owner, a long shabad is hard to search by eye): the line typed as it
@@ -2462,7 +2462,7 @@ function numQuery(q){
   return {c: m[2] + m[3], base: m[2], ty, word: !!word};
 }
 function numHits(Q, hits){
-  const v = i => (IT[i].v || []).map(l => l.trim()).join(' '), add = i => hits.push([hits.length, i, LB.verses(), v(i), false]);
+  const v = i => (IT[i].v || []).map(l => l.trim()).join(' '), add = i => hits.push([hits.length, i, ST('search_work_verse'), v(i), false]);
   const all = IT.map((it, i) => i).filter(i => vNum(CIT(IT[i]))), K = {}; all.forEach(i => { K[i] = CKEY(CIT(IT[i])); });
   const find = ty => { const ok = i => !ty || ty.includes(IT[i].y);
     // the number itself, and where only digits were typed its lettered forms too (3 → 3क, 3ख); 13a → 13अ
@@ -2487,7 +2487,7 @@ function runSearch(){
   if (SCOPE === 'lib'){ const q = $('#q').value; if (q.trim()) libSearch(q); else openSearch('lib', true); return; }
   if (!wReady){ WREADY.then(runSearch); return; }   // searching a work needs its meanings
   const q = $('#q').value.trim(), box = $('#sRes'), num = numQuery(q);
-  if (q.length < 2 && !num && !/ੴ/.test(q)){ box.innerHTML = '<div class="empty">' + T('कम-से-कम दो अक्षर लिखें।', 'Type at least two letters.') + '</div>'; return; }
+  if (q.length < 2 && !num && !/ੴ/.test(q)){ box.innerHTML = '<div class="empty">' + ST('search_work_too_short') + '</div>'; return; }
   if (!IDX || IDX.w !== idxKey()) buildIdx();
   if (BYPART() && PARTS.some(P => !partReady(P.k))) searchParts(); const loading = SLOADING;   // the meanings of the parts not in yet
   const latin = /[a-zA-Z]/.test(q), nq = latin ? normL(q) : normD(q);
@@ -2502,9 +2502,9 @@ function runSearch(){
   const meanK = MK().filter(k => k !== 'hi' && k !== 'en' && scopes.has(k)), hits = [];
   // a meaning holding what was typed: as it stands (how 0), every word (1), or most of them (2)
   const mean = (x, how) => { const qm = qs.join(' '); if (!latin){ const ok = t => how === 0 ? t.includes(qm) : how === 1 ? allIn(qs, t.split(' ')) : wordsIn(qs, t.split(' ')) >= need;
-      if (scopes.has('h') && x.h && ok(x.h)) return ['h', LB.h(), SRC.hi.m[IT[x.i].id][0], false];
+      if (scopes.has('h') && x.h && ok(x.h)) return ['h', ST('common_hindi_meaning'), SRC.hi.m[IT[x.i].id][0], false];
       for (const m of meanK) if (x[m] && ok(x[m])) return [m, LBM(m), SRC[m].m[IT[x.i].id][0], false]; }
-    else if (scopes.has('e') && x.e && (how === 0 ? x.e.includes(nq) : how === 1 ? eHas(x.e, ew.length) : ew.length >= 3 && eHas(x.e, eNeed))) return ['e', LB.e(), SRC.en.m[IT[x.i].id][0], true];
+    else if (scopes.has('e') && x.e && (how === 0 ? x.e.includes(nq) : how === 1 ? eHas(x.e, ew.length) : ew.length >= 3 && eHas(x.e, eNeed))) return ['e', ST('common_english_meaning'), SRC.en.m[IT[x.i].id][0], true];
     return null; };
   FOLDPA = W.lang === 'pa';
   // What was typed comes first, in this order: the verse holding it as it stands, whole words before a word begun (0–0.2);
@@ -2527,16 +2527,16 @@ function runSearch(){
     // or a letter from it with them left out (kirpa for kirapa); not two words whose consonants only happen to agree
     const wq = latin && !al && !al2 && V && qs.length <= 8 ? qs.map(q => [q, q.replace(SV, '')]) : null;
     const al3 = wq ? x.tw.some((_, j) => wq.every(([q, q0], m) => { const w = x.tw[j + m], w0 = x.ts[j + m]; return w != null && (w === q || (w0 === q0 && (q === q0 || ed1(q, w)))); })) : false;
-    if (al || al2 || al3){ add((al === 2 ? 0 : al ? .2 : .3) - sc / 1000, i, LB.verses(), IT[i].v.join(' । '), false, true); continue; }
+    if (al || al2 || al3){ add((al === 2 ? 0 : al ? .2 : .3) - sc / 1000, i, ST('search_work_verse'), IT[i].v.join(' । '), false, true); continue; }
     let m = mean(x, 0); if (m){ add(m[0] === 'e' && !new RegExp('\\b' + nq.replace(/[^a-z0-9 ]/g, '') + '\\b').test(x.e) ? 1.1 : 1, i, m[1], m[2], m[3], true); continue; }
     // in Roman letters, a line whose consonants are what was typed, the vowels spelt any way (the owner: “Ae Man mere tu sada
     // rho”): what was typed, after a meaning holding it, before words scattered over the verse
-    if (latin && qsk.length >= 5 && !flq0 && V && x.sk){ const d2 = near(qsk, x.sk, ksk); if (d2 <= ksk){ add(1.5 + d2 / 10, i, LB.verses(), IT[i].v.join(' । '), false, true); continue; } }
-    if (V && qs.length > 1 && allIn(qs, vw)){ add(2 - sc / 1000, i, LB.verses(), IT[i].v.join(' । '), false, true); continue; }
+    if (latin && qsk.length >= 5 && !flq0 && V && x.sk){ const d2 = near(qsk, x.sk, ksk); if (d2 <= ksk){ add(1.5 + d2 / 10, i, ST('search_work_verse'), IT[i].v.join(' । '), false, true); continue; } }
+    if (V && qs.length > 1 && allIn(qs, vw)){ add(2 - sc / 1000, i, ST('search_work_verse'), IT[i].v.join(' । '), false, true); continue; }
     if (qs.length > 1 || (latin && ew.length > 1)){ m = mean(x, 1); if (m){ add(2.5, i, m[1], m[2], m[3], true); continue; } }
     // near spellings: a near match that holds few of the words typed is chance; the closer and the more words, the higher
-    if (V && d <= k && (qs.length < 2 || sc >= qs.length / 2)){ add(4 + d - sc / 100, i, LB.verses(), IT[i].v.join(' । '), false, false); continue; }
-    const sw = qs.length >= 2 && scopes.has('v') && vw.length ? wordsIn(qs, vw) : 0; if (sw && sw >= need - .25){ add(4 + k + 3 - sw / 100, i, LB.verses(), IT[i].v.join(' । '), false, false); continue; }
+    if (V && d <= k && (qs.length < 2 || sc >= qs.length / 2)){ add(4 + d - sc / 100, i, ST('search_work_verse'), IT[i].v.join(' । '), false, false); continue; }
+    const sw = qs.length >= 2 && scopes.has('v') && vw.length ? wordsIn(qs, vw) : 0; if (sw && sw >= need - .25){ add(4 + k + 3 - sw / 100, i, ST('search_work_verse'), IT[i].v.join(' । '), false, false); continue; }
     m = (qs.length >= 2 || ew.length >= 3) && mean(x, 2); if (m) add(4 + k + 4, i, m[1], m[2], m[3], false);
   }
   // first letters (one word of three or more letters, or letters with spaces between, without vowel signs): a line beginning
@@ -2549,23 +2549,23 @@ function runSearch(){
     for (let n = 0; n < ls.length; n++){ const p = ls[n].indexOf(flq); if (p === 0){ at = n; k0 = 0; break; } if (p > 0 && at < 0) at = n; }
     if (at < 0 && fk) for (let n = 0; n < ls.length; n++){ const t = ls[n] + (ls[n + 1] || ''); if (t[0] === flq[0] && near(flq, t.slice(0, flq.length + fk), fk) <= fk){ at = n; k0 = 1; break; } }
     if (at < 0) continue;
-    const r = k0 === 0 ? (FOLDPA && flq.length >= 4 ? -2 : .5) : k0 === 1 ? (FOLDPA ? -1 : .7) : 1.5, h = [r, i, T('पहले अक्षर', 'First letters'), IT[i].v.slice(at, at + 2).join(' । '), false, at]; h.t = true;
+    const r = k0 === 0 ? (FOLDPA && flq.length >= 4 ? -2 : .5) : k0 === 1 ? (FOLDPA ? -1 : .7) : 1.5, h = [r, i, ST('search_work_first_letter'), IT[i].v.slice(at, at + 2).join(' । '), false, at]; h.t = true;
     if (!seen.has(i)) hits.push(h); else if (hits[seen.get(i)][0] > r) hits[seen.get(i)] = h; } }
   const kept = hits.filter(h => inSearch(h[1])); kept.sort((a, b) => a[0] - b[0] || a[1] - b[1]);
-  const MKIND = {[LB.h()]: 'hi', [LB.e()]: 'en'}; MK().forEach(m => { if (m !== 'hi' && m !== 'en') MKIND[LBM(m)] = m; });
+  const MKIND = {[ST('common_hindi_meaning')]: 'hi', [ST('common_english_meaning')]: 'en'}; MK().forEach(m => { if (m !== 'hi' && m !== 'en') MKIND[LBM(m)] = m; });
   // every verse shown from the line found, in whatever script it was typed (the owner: a long shabad is hard to search by eye)
-  const row = r => r[1] === LB.verses() ? ((ln => [r[0], r[1], sv(IT[r[0]].v.slice(ln).join(' । ')), r[3], ln])(bestLine(r[0], q, latin)))
+  const row = r => r[1] === ST('search_work_verse') ? ((ln => [r[0], r[1], sv(IT[r[0]].v.slice(ln).join(' । ')), r[3], ln])(bestLine(r[0], q, latin)))
     : r[4] != null ? r : [r[0], r[1], r[2], r[3], meanLine(r[0], MKIND[r[1]], q)];
   const typed = kept.filter(h => h.t), nearH = typed.length ? kept.filter(h => !h.t) : [];
   const res = (typed.length ? typed : kept).slice(0, 300).map(h => row(h.slice(1))), resN = nearH.slice(0, 300).map(h => row(h.slice(1)));
-  if (scopes.has('n')) for (const p of SHOWN()) for (const k in p.notes){ if (!k.startsWith(W.id + ':')) continue; const i = ID[k.slice(W.id.length + 1)]; if (i == null || !inSearch(i)) continue; p.notes[k].forEach(n => { if ((latin ? normL(n.t) : normD(n.t)).includes(nq)) res.push([i, T('टिप्पणी', 'Note'), n.t, latin, 0]); }); }
-  const note = loading ? '<p class="small muted sload">' + T('सभी भागोंके अर्थ खोजे जा रहे हैं…', 'Searching the meanings of every part…') + '</p>' : '';
+  if (scopes.has('n')) for (const p of SHOWN()) for (const k in p.notes){ if (!k.startsWith(W.id + ':')) continue; const i = ID[k.slice(W.id.length + 1)]; if (i == null || !inSearch(i)) continue; p.notes[k].forEach(n => { if ((latin ? normL(n.t) : normD(n.t)).includes(nq)) res.push([i, ST('search_work_note'), n.t, latin, 0]); }); }
+  const note = loading ? '<p class="small muted sload">' + ST('search_work_loading') + '</p>' : '';
   // the parts and the groups (the Granth's raags and writers) named by what was typed open from the top of the results
   const jumps = num || SIN && !SALL ? [] : nameHits(q, latin), jl = jumps.map(j => '<button class="jmp" data-jump="' + j.key + '"><div class="where">' + esc(j.kind) + '</div><div class="snip"><b>' + esc(j.name) + '</b> ›</div></button>').join('');
-  const rowH = r => '<button class="res" data-i="' + r[0] + '" data-ln="' + (r[4] || 0) + '"><div class="where">' + esc(itemLabel(r[0])) + (r[1] === LB.verses() ? '' : ' · ' + esc(r[1])) + '</div><div class="snip' + (r[3] ? ' lat' : '') + '">' + snip(r[2], q, r[3], {i: r[0], ln: r[4] || 0, fl: r[1] === T('पहले अक्षर', 'First letters') ? flq0 : '', lat: latin}) + '</div></button>';
+  const rowH = r => '<button class="res" data-i="' + r[0] + '" data-ln="' + (r[4] || 0) + '"><div class="where">' + esc(itemLabel(r[0])) + (r[1] === ST('search_work_verse') ? '' : ' · ' + esc(r[1])) + '</div><div class="snip' + (r[3] ? ' lat' : '') + '">' + snip(r[2], q, r[3], {i: r[0], ln: r[4] || 0, fl: r[1] === ST('search_work_first_letter') ? flq0 : '', lat: latin}) + '</div></button>';
   // the near spellings, when what was typed is found too: one row at the end that opens them in place
-  const nearRow = resN.length ? '<button class="nearmore" id="nearMore">' + DEV(resN.length) + (resN.length >= 300 ? '+' : '') + T(' और, थोड़े अलग वर्तनी में', ' more, spelt a little differently') + ' ›</button><div id="nearList" hidden></div>' : '';
-  const list = jl + (res.length ? '<p class="small muted">' + DEV(res.length) + (res.length >= 300 ? '+' : '') + T(' परिणाम', ' results') + '</p>' + res.map(rowH).join('') + nearRow : jl ? '' : '<div class="empty">' + T('कुछ नहीं मिला। दूसरा रूप लिखकर देखें।', 'Nothing found. Try another spelling.') + '</div>');
+  const nearRow = resN.length ? '<button class="nearmore" id="nearMore">' + DEV(resN.length) + (resN.length >= 300 ? '+' : '') + ST('search_work_near_suffix') + ' ›</button><div id="nearList" hidden></div>' : '';
+  const list = jl + (res.length ? '<p class="small muted">' + DEV(res.length) + (res.length >= 300 ? '+' : '') + ST('search_work_result_suffix') + '</p>' + res.map(rowH).join('') + nearRow : jl ? '' : '<div class="empty">' + ST('search_work_nothing_found') + '</div>');
   // a part's meanings arriving while the same results show: only the note changes, so a result being tapped stays in place
   if (box._list === list && box._first && box.contains(box._first)){ const n = box.querySelector('.sload'); if (loading && !n) box.insertAdjacentHTML('afterbegin', note); else if (!loading && n) n.remove(); return; }
   box.innerHTML = note + list; box._list = list; box._first = box.querySelector('.res, .empty');
@@ -2609,21 +2609,21 @@ function renderBookmarks(){
   // besides Read all; a shorter list stays one plain list
   const grouped = list => list.length >= BMGROUP && PARTS.length > 1;
   const where = (i, inPart) => esc(inPart ? joinPlace([SECN(PAGES[itemPage[i]].s), playLabel(i)]) : itemLabel(i));
-  const bmRow = (b, inPart) => '<div class="bmrow"><button class="res" data-i="' + b[0] + '"><div class="where">' + where(b[0], inPart) + '</div><div class="snip" style="font-weight:700">' + esc(sv(IT[b[0]].v[0])) + '</div></button><button class="bmdel" data-del="' + b[0] + '" aria-label="' + T('बुकमार्क हटाएँ', 'Remove bookmark') + '"><svg><use href="#i-bin"/></svg></button></div>';
+  const bmRow = (b, inPart) => '<div class="bmrow"><button class="res" data-i="' + b[0] + '"><div class="where">' + where(b[0], inPart) + '</div><div class="snip" style="font-weight:700">' + esc(sv(IT[b[0]].v[0])) + '</div></button><button class="bmdel" data-del="' + b[0] + '" aria-label="' + ST('bookmarks_remove') + '"><svg><use href="#i-bin"/></svg></button></div>';
   const noteRow = (n, inPart) => '<button class="res" data-i="' + n[0] + '"><div class="where">' + where(n[0], inPart) + '</div><div class="snip">' + esc(n[2].t.slice(0, 200)) + '</div></button>';
   const parts = (key, list, row, read) => { const by = new Map(); list.forEach(x => { const p = IT[x[0]].p; if (!by.has(p)) by.set(p, []); by.get(p).push(x); });
     return '<div class="bmparts">' + [...by].map(([p, xs]) => { const open = BMOPEN[key] === p, n = Math.min(xs.length, BMSHOW[key] || BMSTEP), left = xs.length - n;
       return '<div class="bmpart"><div class="bmph"><button class="bmpt" data-bmp="' + key + ':' + p + '" aria-expanded="' + open + '"><span class="chev' + (open ? ' on' : '') + '">›</span><b>' + esc(KNAME(p)) + '</b><span class="cnt">' + DEV(xs.length) + '</span></button>' +
-        (read ? '<button class="bmpr" data-bmr="' + p + '">' + T('पढ़ें', 'Read') + ' ›</button>' : '') + '</div>' +
-        (open ? '<div class="bmpl">' + xs.slice(0, n).map(x => row(x, true)).join('') + (left ? '<button class="bmmore" data-bmm="' + key + '">' + T('अगले ' + DEV(Math.min(BMSTEP, left)) + ' दिखाएँ', 'Show the next ' + Math.min(BMSTEP, left)) + ' ›</button>' : '') + '</div>' : '') + '</div>'; }).join('') + '</div>'; };
+        (read ? '<button class="bmpr" data-bmr="' + p + '">' + ST('bookmarks_read_part') + ' ›</button>' : '') + '</div>' +
+        (open ? '<div class="bmpl">' + xs.slice(0, n).map(x => row(x, true)).join('') + (left ? '<button class="bmmore" data-bmm="' + key + '">' + ST('bookmarks_show_next', {n: Math.min(BMSTEP, left)}) + ' ›</button>' : '') + '</div>' : '') + '</div>'; }).join('') + '</div>'; };
   // each bookmark has its own bin to remove it (the bin means remove everywhere; ✕ closes, stops or cancels); read them all as the reader shows a verse (meanings, words, ▶), only the bookmarked ones
-  const bmh = !bms.length ? '<p class="muted">' + T('किसी भी पदके पास बुकमार्क चिह्न दबाएँ।', 'Tap the bookmark sign beside any verse.') + '</p>' :
-    '<button class="btn bmread" id="bmRead">' + (grouped(bms) ? T('सभी ' + DEV(bms.length) + ' बुकमार्क किये पद पढ़ें', 'Read all ' + bms.length + ' bookmarked verses') : T('बुकमार्क किये पद पढ़ें', 'Read the bookmarked verses')) + ' ›</button>' +
+  const bmh = !bms.length ? '<p class="muted">' + ST('bookmarks_empty') + '</p>' :
+    '<button class="btn bmread" id="bmRead">' + (grouped(bms) ? ST('bookmarks_read_all', {n: bms.length}) : ST('bookmarks_read')) + ' ›</button>' +
     (grouped(bms) ? parts('bm', bms, bmRow, true) : bms.map(b => bmRow(b)).join(''));
-  h += sec('bm', T('बुकमार्क ', 'Bookmarks ') + DEV(bms.length), bmh);
-  h += sec('notes', T('टिप्पणियाँ ', 'Notes ') + DEV(notes.length), notes.length ? (grouped(notes) ? parts('notes', notes, noteRow, false) : notes.map(n => noteRow(n)).join('')) : '<p class="muted">' + T('किसी पदके ⋮ मेनूसे अपनी टिप्पणी लिखें।', 'Use the ⋮ menu of any verse to write a note.') + '</p>');
-  h += '<h2 style="font-size:19px;margin:26px 0 4px">' + T('मेरी फ़ाइल', 'My file') + '</h2><p class="small muted">' + T('आपके बुकमार्क, टिप्पणियाँ और प्रगति इसी डिवाइसमें रहते हैं। बैकअप या दूसरे डिवाइसके लिए सेव करें।', 'Your bookmarks, notes and progress stay on this device. Save them as a backup or for another device.') + (canStore ? '' : ' <b>' + T('यह डिवाइस डेटा नहीं रख पा रहा — हर पाठके बाद “सेव करें” दबाएँ।', 'This device is not keeping app data — tap Save after each reading.') + '</b>') + '</p>' +
-    '<div class="acts"><button class="btn" id="exp">' + T('सेव करें', 'Save') + '</button><button class="btn ghost" id="imp">' + T('खोलें', 'Open') + '</button></div>';   // the title above says My file
+  h += sec('bm', ST('bookmarks_bookmark_title') + DEV(bms.length), bmh);
+  h += sec('notes', ST('bookmarks_note_title') + DEV(notes.length), notes.length ? (grouped(notes) ? parts('notes', notes, noteRow, false) : notes.map(n => noteRow(n)).join('')) : '<p class="muted">' + ST('bookmarks_note_empty') + '</p>');
+  h += '<h2 style="font-size:19px;margin:26px 0 4px">' + ST('settings_my_file_title') + '</h2><p class="small muted">' + ST('settings_my_file_note') + (canStore ? '' : ' <b>' + ST('settings_my_file_not_kept') + '</b>') + '</p>' +
+    '<div class="acts"><button class="btn" id="exp">' + ST('common_save') + '</button><button class="btn ghost" id="imp">' + ST('common_open_file') + '</button></div>';   // the title above says My file
   $('#bmBody').innerHTML = h + '<div style="height:40px"></div>';
   $('#exp').onclick = exportFile; $('#imp').onclick = () => $('#fileIn').click();
   $$('#bmBody .bmsec').forEach(d => d.ontoggle = () => { S.settings.bmFold = S.settings.bmFold || {}; if (d.open) delete S.settings.bmFold[d.dataset.fold]; else S.settings.bmFold[d.dataset.fold] = 1; save(); });
@@ -2634,14 +2634,14 @@ function renderBookmarks(){
   $$('#bmBody [data-bmp]').forEach(b => b.onclick = () => { const [key, p] = b.dataset.bmp.split(':'), y = b.getBoundingClientRect().top; BMOPEN[key] = BMOPEN[key] === +p ? -1 : +p; BMSHOW[key] = BMSTEP; renderBookmarks();
     const nb = document.querySelector('#bmBody [data-bmp="' + b.dataset.bmp + '"]'); if (nb) window.scrollBy(0, nb.getBoundingClientRect().top - y); });
   $$('#bmBody [data-bmm]').forEach(b => b.onclick = () => { const key = b.dataset.bmm, y = scrollY; BMSHOW[key] = (BMSHOW[key] || BMSTEP) + BMSTEP; renderBookmarks(); window.scrollTo(0, y); });
-  $$('#bmBody [data-del]').forEach(b => b.onclick = () => { const k = KEY(IT[+b.dataset.del].id); for (const p of S.profiles) delete p.bm[k]; save(); const y = scrollY; renderBookmarks(); window.scrollTo(0, y); toast(T('बुकमार्क हटाया', 'Bookmark removed')); });
+  $$('#bmBody [data-del]').forEach(b => b.onclick = () => { const k = KEY(IT[+b.dataset.del].id); for (const p of S.profiles) delete p.bm[k]; save(); const y = scrollY; renderBookmarks(); window.scrollTo(0, y); toast(ST('common_bookmark_removed')); });
 }
 
 /* ---------------- settings ---------------- */
 // "Meanings in the bar": which two meaning switches the header capsule shows, only where there is a pair to choose (as a
 // source, the owner): Sri Guru Granth Sahib has Punjabi and English only, one pair, so nothing to choose
 function pairPick(){ if (!W || pairOptions().length < 2) return ''; const cur = capKinds().join(','), nm = k => (LANGS[k].meaning || {}).short || k;
-  return '<div class="field"><label>' + T('बारमें अर्थ', 'Meanings in the bar') + '</label><select id="sPair">' + pairOptions().map(p => '<option value="' + p.join(',') + '"' + (p.join(',') === cur ? ' selected' : '') + '>' + p.map(nm).join(' · ') + '</option>').join('') + '</select></div>'; }
+  return '<div class="field"><label>' + ST('settings_reading_pair') + '</label><select id="sPair">' + pairOptions().map(p => '<option value="' + p.join(',') + '"' + (p.join(',') === cur ? ' selected' : '') + '>' + p.map(nm).join(' · ') + '</option>').join('') + '</select></div>'; }
 /* Contact us (☰ › More settings › Help): a problem or a suggestion goes as an email the reader sends from their own mail
    app, written for them with where they are (the work, the verse, the app's version, the phone), so nothing is sent by the app
    and there is no form for a robot to fill. Against spam: the address is put together only when tapped (never in the page for
@@ -2649,24 +2649,24 @@ function pairPick(){ if (!W || pairOptions().length < 2) return ''; const cur = 
    with "[Scriptures]" and the kind, for the inbox's filters. */
 const MAILTO = () => ['support', 'craadle.org'].join('@');
 function contactSheet(){
-  const kinds = [['bug', T('समस्या बताएँ', 'Report a problem'), T('कुछ ठीक नहीं चल रहा', 'Something is not working')],
-    ['idea', T('सुझाव दें', 'Share a suggestion'), T('ऐपको और अच्छा बनानेका विचार', 'An idea to make the app better')],
-    ['mail', T('हमें लिखें', 'Write to us'), T('कोई और बात', 'Anything else')]];
-  openSheet('<h2>' + T('संपर्क करें', 'Contact us') + '</h2><div class="menu">' + kinds.map(([k, t, d]) => '<button data-mail="' + k + '"><span style="display:flex;flex-direction:column;align-items:flex-start;text-align:left"><b>' + t + '</b><small style="color:var(--muted)">' + d + '</small></span></button>').join('') + '</div>' +
-    '<p style="color:var(--muted);font-size:14px;margin:12px 4px 0">' + T('आपके अपने मेल ऐपसे जाता है। हमारा पता: ', 'Sent from your own mail app. Our address: ') + '<span id="mailAddr"></span></p>');
+  const kinds = [['bug', ST('contact_problem'), ST('contact_problem_hint')],
+    ['idea', ST('contact_suggestion'), ST('contact_suggestion_hint')],
+    ['mail', ST('contact_message'), ST('contact_message_hint')]];
+  openSheet('<h2>' + ST('contact_title') + '</h2><div class="menu">' + kinds.map(([k, t, d]) => '<button data-mail="' + k + '"><span style="display:flex;flex-direction:column;align-items:flex-start;text-align:left"><b>' + t + '</b><small style="color:var(--muted)">' + d + '</small></span></button>').join('') + '</div>' +
+    '<p style="color:var(--muted);font-size:14px;margin:12px 4px 0">' + ST('contact_address') + '<span id="mailAddr"></span></p>');
   $('#mailAddr').textContent = MAILTO();
   $$('#sheetBody [data-mail]').forEach(b => b.onclick = () => sendMail(b.dataset.mail));
 }
 function sendMail(kind){
   let last = {}; try { last = JSON.parse(localStorage.getItem('mailAt') || '{}'); } catch (e) {}
-  if (Date.now() - (last[kind] || 0) < 60000){ toast(T('ईमेल खुल चुका है — मेल ऐप देखें', 'Already opened — check your mail app')); return; }
+  if (Date.now() - (last[kind] || 0) < 60000){ toast(ST('contact_already_open')); return; }
   last[kind] = Date.now(); try { localStorage.setItem('mailAt', JSON.stringify(last)); } catch (e) {}
   const en = LANG() === 'en', l = W && WS().last, i = l && IT[l.i] ? l.i : null;
   const ver = ((document.querySelector('script[src*="app.js"]') || {}).src || '').split('v=')[1] || '';
   const where = [W ? TT(W.title) + (i != null ? ' · ' + itemLabel(i) + ' (' + IT[i].id + ')' : '') : '', 'App ' + ver, navigator.userAgent, innerWidth + '×' + innerHeight].filter(Boolean).join('\n');
-  const subj = {bug: en ? 'Problem' : 'समस्या', idea: en ? 'Suggestion' : 'सुझाव', mail: en ? 'Message' : 'संदेश'}[kind];
-  const ask = {bug: en ? 'What happened, and what did you expect?' : 'क्या हुआ, और क्या होना चाहिये था?', idea: en ? 'Your suggestion:' : 'आपका सुझाव:', mail: ''}[kind];
-  const body = (ask ? ask + '\n\n\n' : '') + (kind === 'mail' ? '' : '— ' + (en ? 'Where (please keep)' : 'कहाँ (कृपया रहने दें)') + ' —\n' + where);
+  const subj = ST({bug: 'contact_mail_problem', idea: 'contact_mail_suggestion', mail: 'contact_mail_message'}[kind]);
+  const ask = {bug: ST('contact_mail_problem_ask'), idea: ST('contact_mail_suggestion_ask'), mail: ''}[kind];
+  const body = (ask ? ask + '\n\n\n' : '') + (kind === 'mail' ? '' : '— ' + ST('contact_mail_where') + ' —\n' + where);
   closeSheet(); location.href = 'mailto:' + MAILTO() + '?subject=' + encodeURIComponent('[Scriptures] ' + subj) + '&body=' + encodeURIComponent(body);
 }
 // More settings opened from the library is the library's (the owner): Daily reading and Help; opened from a
@@ -2676,7 +2676,7 @@ const shelfHidden = id => (S.settings.hideShelves || []).includes(id);
 // shelf always stays shown; a hidden shelf's works are still found by search and opened from bookmarks
 function setShelf(id, show){
   const h = new Set(S.settings.hideShelves || []), c = LIB.find(x => x.id === id); if (!c) return false;
-  if (show) h.delete(id); else { if (LIB.filter(x => !h.has(x.id) && x.id !== id).length < 1){ toast(T('कम-से-कम एक शेल्फ़ दिखेगा', 'At least one shelf stays shown')); return false; } h.add(id); }
+  if (show) h.delete(id); else { if (LIB.filter(x => !h.has(x.id) && x.id !== id).length < 1){ toast(ST('library_shelf_choice_last')); return false; } h.add(id); }
   S.settings.hideShelves = [...h]; if (!h.size) delete S.settings.hideShelves; save();
   if (CURVIEW === 'library') renderLibrary();
   return true;
@@ -2685,9 +2685,9 @@ function setShelf(id, show){
 // while any is off. The library behind it changes as a switch is turned
 function shelvesSheet(){
   const off = LIB.some(c => shelfHidden(c.id));
-  openSheet('<h2>' + T('शेल्फ़', 'Shelves') + '</h2><p class="small muted">' + T('पुस्तकालयमें कौन-से शेल्फ़ दिखें, चुनें।', 'Choose the shelves the library shows.') + '</p>' +
+  openSheet('<h2>' + ST('library_shelf_choice_title') + '</h2><p class="small muted">' + ST('library_shelf_choice_hint') + '</p>' +
     LIB.map(c => sw('ssh-' + c.id, '<span class="shn' + (S.settings.ui === 'hi' ? ' dev' : '') + '">' + esc(S.settings.ui === 'hi' ? c.title.hi : c.title.en) + '</span>', '', !shelfHidden(c.id))).join('') +   // the name in the language chosen, blue, at the size of the other settings (the owner)
-    (off ? '<div class="acts"><button class="btn ghost" id="shAll">' + T('सभी दिखाएँ', 'Show all') + '</button></div>' : ''));
+    (off ? '<div class="acts"><button class="btn ghost" id="shAll">' + ST('library_shelf_choice_show_all') + '</button></div>' : ''));
   LIB.forEach(c => { const el = document.getElementById('ssh-' + c.id); if (el) el.onchange = () => { if (!setShelf(c.id, el.checked)) el.checked = true; shelvesSheet(); }; });
   if ($('#shAll')) $('#shAll').onclick = () => { delete S.settings.hideShelves; save(); if (CURVIEW === 'library') renderLibrary(); shelvesSheet(); };
 }
@@ -2697,15 +2697,15 @@ function renderSettings(){   // the "More settings" page: the rare things only �
   // a source is offered only where there is a choice (the owner: a menu with one answer only clutters): two sources or
   // more, or a single commentary with Off (Off is its default, so turning it on is the choice); a single recording is not
   // offered (the owner: Off alone is no choice for audio), two or more come with Off
-  const pick = (kind, label, off) => { const list = W ? srcList(kind) : []; if (list.length + (off && kind !== 'au' ? 1 : 0) < 2) return ''; const sel = cur[kind] || (kind === 'cm' ? 'off' : list[0].id); return '<div class="field"><label>' + label + '</label><select data-src="' + kind + '">' + list.map(s => '<option value="' + s.id + '"' + (sel === s.id ? ' selected' : '') + '>' + esc(TT(s.title)) + (s.draft ? T(' (सुनना बाकी)', ' (to be heard)') : '') + '</option>').join('') + (off ? '<option value="off"' + (sel === 'off' ? ' selected' : '') + '>' + T('बंद', 'Off') + '</option>' : '') + '</select></div>'; };
+  const pick = (kind, label, off) => { const list = W ? srcList(kind) : []; if (list.length + (off && kind !== 'au' ? 1 : 0) < 2) return ''; const sel = cur[kind] || (kind === 'cm' ? 'off' : list[0].id); return '<div class="field"><label>' + label + '</label><select data-src="' + kind + '">' + list.map(s => '<option value="' + s.id + '"' + (sel === s.id ? ' selected' : '') + '>' + esc(TT(s.title)) + (s.draft ? ST('settings_source_draft_suffix') : '') + '</option>').join('') + (off ? '<option value="off"' + (sel === 'off' ? ' selected' : '') + '>' + ST('common_off') + '</option>' : '') + '</select></div>'; };
   // Reading: Transliteration (the owner: kept, people may find it useful) and the switches this work has
-  const rd = sw('str', LB.tr(), LB.trSub(), S.settings.tr) + (hasSvara() ? sw('ssv', LB.sv(), LB.svSub(), svOn()) : '') + (hasLines() ? sw('slines', LB.lines(), '', S.settings.lines) : '') + (hasNotes() ? sw('sfn', LB.fn(), LB.fnSub(), fnOn()) : '');
-  const sr = W ? MK().map(k => pick(k, LBM(k))).join('') + pairPick() + pick('cm', LB.cm(), true) + pick('au', LB.au(), true) +
-      Object.values(W.sources || {}).flat().filter(o => o.personal).map(o => '<div class="acts"><button class="btn ghost" data-prm="' + esc(o.id) + '">' + T('इस डिवाइससे हटाएँ: ', 'Remove from this device: ') + esc(TT(o.title)) + '</button></div>').join('') : '';
-  let h = '<h2>' + T('पढ़ना', 'Reading') + '</h2>' + rd +
-    (sr ? '<h2>' + LB.src() + '</h2><p class="srcof">' + esc(TT(W.title)) + '</p>' + sr : '') +
+  const rd = sw('str', ST('settings_reading_transliteration'), ST('settings_reading_transliteration_hint'), S.settings.tr) + (hasSvara() ? sw('ssv', ST('settings_reading_accent_mark'), ST('settings_reading_accent_mark_hint'), svOn()) : '') + (hasLines() ? sw('slines', ST('settings_reading_meaning_per_line'), ST('settings_reading_meaning_per_line_note'), S.settings.lines) : '') + (hasNotes() ? sw('sfn', ST('settings_reading_footnote'), ST('settings_reading_footnote_hint'), fnOn()) : '');
+  const sr = W ? MK().map(k => pick(k, LBM(k))).join('') + pairPick() + pick('cm', ST('settings_source_commentary'), true) + pick('au', ST('common_recording'), true) +
+      Object.values(W.sources || {}).flat().filter(o => o.personal).map(o => '<div class="acts"><button class="btn ghost" data-prm="' + esc(o.id) + '">' + ST('settings_source_remove') + esc(TT(o.title)) + '</button></div>').join('') : '';
+  let h = '<h2>' + ST('settings_reading_title') + '</h2>' + rd +
+    (sr ? '<h2>' + ST('settings_source_title') + '</h2><p class="srcof">' + esc(TT(W.title)) + '</p>' + sr : '') +
     timingHTML() +
-    '<h2>' + T('सहायता', 'Help') + '</h2><div class="acts"><a class="btn ghost" href="privacy.html" target="_blank" rel="noopener">' + T('गोपनीयता', 'Privacy') + '</a><button class="btn ghost" id="sContact">' + T('संपर्क करें', 'Contact us') + '</button></div>' +
+    '<h2>' + ST('settings_help') + '</h2><div class="acts"><a class="btn ghost" href="privacy.html" target="_blank" rel="noopener">' + ST('settings_privacy') + '</a><button class="btn ghost" id="sContact">' + ST('contact_title') + '</button></div>' +
     '<div style="height:50px"></div>';
   $('#setBody').innerHTML = h; $('#setBody').dataset.page = 'work';
   if ($('#str')) $('#str').onchange = e => { S.settings.tr = e.target.checked; save(); };   // seen in the reader on the next open
@@ -2713,33 +2713,33 @@ function renderSettings(){   // the "More settings" page: the rare things only �
   if ($('#slines')) $('#slines').onchange = e => { S.settings.lines = e.target.checked; save(); };
   if ($('#sfn')) $('#sfn').onchange = e => { S.settings.fn = e.target.checked; save(); };
   bindTiming();
-  if ($('#sPair')) $('#sPair').onchange = e => { S.settings.pair = e.target.value; save(); syncLayers(); toast(T('बार बदला', 'Bar changed')); };
-  $$('[data-prm]').forEach(b => b.onclick = () => askYes(T('यह स्रोत इस डिवाइससे हटेगा।', 'This source will be removed from this device.'), T('हाँ, हटाएँ', 'Yes, remove'), async () => { await persRemove(b.dataset.prm); renderSettings(); }));
+  if ($('#sPair')) $('#sPair').onchange = e => { S.settings.pair = e.target.value; save(); syncLayers(); toast(ST('settings_reading_pair_changed')); };
+  $$('[data-prm]').forEach(b => b.onclick = () => askYes(ST('settings_source_remove_question'), ST('common_yes_remove'), async () => { await persRemove(b.dataset.prm); renderSettings(); }));
   if ($('#sContact')) $('#sContact').onclick = contactSheet;
-  $$('[data-src]').forEach(s => s.onchange = async () => { const c = S.src[W.id] = S.src[W.id] || {}; c[s.dataset.src] = s.value; save(); if (s.dataset.src === 'au') stopAudio(); await loadSources(); IDX = null; toast(T('स्रोत बदला', 'Source changed')); });
+  $$('[data-src]').forEach(s => s.onchange = async () => { const c = S.src[W.id] = S.src[W.id] || {}; c[s.dataset.src] = s.value; save(); if (s.dataset.src === 'au') stopAudio(); await loadSources(); IDX = null; toast(ST('settings_source_changed')); });
 }
 // the library's More settings: Daily reading (the iPhone app, a fold, open when the page opens) and Help; the shelves to show
 // are the Shelves sheet's, from the library's header
 function renderLibSettings(){
   let h = '';
   if (NATIVE){
-    const r = rem(), D = [['र', 'S', 'रविवार', 'Sunday'], ['सो', 'M', 'सोमवार', 'Monday'], ['मं', 'T', 'मंगलवार', 'Tuesday'], ['बु', 'W', 'बुधवार', 'Wednesday'], ['गु', 'T', 'गुरुवार', 'Thursday'], ['शु', 'F', 'शुक्रवार', 'Friday'], ['श', 'S', 'शनिवार', 'Saturday']];
+    const r = rem(), D = [['settings_reminder_sunday_short', 'settings_reminder_sunday'], ['settings_reminder_monday_short', 'settings_reminder_monday'], ['settings_reminder_tuesday_short', 'settings_reminder_tuesday'], ['settings_reminder_wednesday_short', 'settings_reminder_wednesday'], ['settings_reminder_thursday_short', 'settings_reminder_thursday'], ['settings_reminder_friday_short', 'settings_reminder_friday'], ['settings_reminder_saturday_short', 'settings_reminder_saturday']];
     const hm = String(r.h).padStart(2, '0') + ':' + String(r.m).padStart(2, '0'), n = r.days.filter(Boolean).length;
     const tm = new Date(2000, 0, 1, r.h, r.m).toLocaleTimeString(S.settings.ui === 'hi' ? 'hi-IN' : 'en-US', {hour: 'numeric', minute: '2-digit'});
-    const sum = !r.on ? T('बंद', 'Off') : T('चालू', 'On') + ' · ' + tm + ' · ' + (n === 7 ? T('हर दिन', 'every day') : T('सप्ताहमें ' + DEV(n) + ' दिन', n + ' days a week'));
-    h += foldSec('dr', T('दैनिक पाठ', 'Daily reading'), sum, sw('srem', T('याद दिलाएँ', 'Remind me'), T('इंटरनेटके बिना भी', 'Even without the internet'), r.on) +
-      (r.on ? '<div class="remrow"><label for="srt">' + T('समय', 'Time') + '</label><input type="time" id="srt" value="' + hm + '"></div>' +
-        '<p class="remsub">' + T('दिन', 'Days') + '</p><div class="remdays">' + D.map((d, i) => '<button data-rd="' + i + '" aria-pressed="' + !!r.days[i] + '" aria-label="' + T(d[2], d[3]) + '">' + T(d[0], d[1]) + '</button>').join('') + '</div>' +
-        '<p class="remsub">' + T('याद दिलानेपर खुले', 'The reminder opens') + '</p><div class="remopen">' + [['left', T('जहाँ छोड़ा था', 'Where I left off')], ['today', T('आजका पद', "Today's verse")]].map(([k, l]) => '<button data-ro="' + k + '" aria-pressed="' + (r.opens === k) + '">' + l + '</button>').join('') + '</div>' : ''), iosBadge());
+    const sum = !r.on ? ST('common_off') : ST('settings_reminder_on') + ' · ' + tm + ' · ' + (n === 7 ? ST('settings_reminder_every_day') : ST('settings_reminder_day_per_week', {n}));
+    h += foldSec('dr', ST('settings_reminder_title'), sum, sw('srem', ST('settings_reminder_switch'), ST('settings_reminder_switch_hint'), r.on) +
+      (r.on ? '<div class="remrow"><label for="srt">' + ST('settings_reminder_time') + '</label><input type="time" id="srt" value="' + hm + '"></div>' +
+        '<p class="remsub">' + ST('settings_reminder_day') + '</p><div class="remdays">' + D.map((d, i) => '<button data-rd="' + i + '" aria-pressed="' + !!r.days[i] + '" aria-label="' + ST(d[1]) + '">' + ST(d[0]) + '</button>').join('') + '</div>' +
+        '<p class="remsub">' + ST('settings_reminder_open') + '</p><div class="remopen">' + [['left', ST('settings_reminder_open_left')], ['today', ST('settings_reminder_open_today')]].map(([k, l]) => '<button data-ro="' + k + '" aria-pressed="' + (r.opens === k) + '">' + l + '</button>').join('') + '</div>' : ''), iosBadge());
   }
-  h += '<h2>' + T('सहायता', 'Help') + '</h2><div class="acts"><a class="btn ghost" href="privacy.html" target="_blank" rel="noopener">' + T('गोपनीयता', 'Privacy') + '</a><button class="btn ghost" id="sContact">' + T('संपर्क करें', 'Contact us') + '</button></div>' +
+  h += '<h2>' + ST('settings_help') + '</h2><div class="acts"><a class="btn ghost" href="privacy.html" target="_blank" rel="noopener">' + ST('settings_privacy') + '</a><button class="btn ghost" id="sContact">' + ST('contact_title') + '</button></div>' +
     '<div style="height:50px"></div>';
   $('#setBody').innerHTML = h; $('#setBody').dataset.page = 'library';
   $$('#setBody [data-fold]').forEach(b => b.onclick = () => { SETSEC = SETSEC === b.dataset.fold ? null : b.dataset.fold; renderLibSettings(); });
   const setRem = ch => { DEVS.rem = Object.assign(rem(), ch); devSave(); remSend(); renderLibSettings(); };
   if ($('#srem')) $('#srem').onchange = e => setRem({on: e.target.checked});
   if ($('#srt')) $('#srt').onchange = e => { const [hh, mm] = (e.target.value || '').split(':').map(Number); if (hh >= 0 && mm >= 0) setRem({h: hh, m: mm}); };
-  $$('#setBody [data-rd]').forEach(b => b.onclick = () => { const d = rem().days.slice(), i = +b.dataset.rd; d[i] = d[i] ? 0 : 1; if (!d.some(Boolean)){ toast(T('कम-से-कम एक दिन चुनें', 'Choose at least one day')); return; } setRem({days: d}); });
+  $$('#setBody [data-rd]').forEach(b => b.onclick = () => { const d = rem().days.slice(), i = +b.dataset.rd; d[i] = d[i] ? 0 : 1; if (!d.some(Boolean)){ toast(ST('settings_reminder_day_needed')); return; } setRem({days: d}); });
   $$('#setBody [data-ro]').forEach(b => b.onclick = () => setRem({opens: b.dataset.ro}));
   $('#sContact').onclick = contactSheet;
 }
@@ -2750,29 +2750,29 @@ function pendingStarts(){ if (!SRC.au) return {}; const fx = myStarts(), sent = 
 function timingHTML(){
   if (!ADMIN()) return '';   // the timing tools are the admins' only
   if (!W) return '';
-  let h = '<h2>' + T('ऑडियोका समय', 'Audio timing') + '</h2>' + sw('stm', T('पदोंका समय लगाएँ', 'Set verse times'), '', S.timing.on) +
-    '<div class="acts"><button class="btn ghost" id="sAdminOff">' + T('इस डिवाइसपर छिपाएँ', 'Hide on this device') + '</button></div>';
+  let h = '<h2>' + ST('settings_audio_timing_title') + '</h2>' + sw('stm', ST('settings_audio_timing_set'), '', S.timing.on) +
+    '<div class="acts"><button class="btn ghost" id="sAdminOff">' + ST('settings_audio_timing_hide') + '</button></div>';
   if (S.timing.on && SRC.au){
     const n = Object.keys(myStarts()).filter(id => ID[id] != null).length, p = Object.keys(pendingStarts()).length, pl = Object.keys(pendingLines()).length;
-    h += (SRC.au.meta.status === 'draft' ? sw('stp', T('यह रिकॉर्डिंग प्रकाशित करें', 'Publish this recording'), (Object.keys(pendingStarts()).length > SEND_MAX ? T('प्रकाशित करनेके अन्तिम भागके साथ', 'With the last part of your Publish') : T('अगली बार प्रकाशित करनेपर', 'With your next Publish')), !!(S.timing.publish || {})[tkey()]) : '') +
+    h += (SRC.au.meta.status === 'draft' ? sw('stp', ST('settings_audio_timing_publish_recording'), (Object.keys(pendingStarts()).length > SEND_MAX ? ST('settings_audio_timing_publish_last_part') : ST('settings_audio_timing_publish_next')), !!(S.timing.publish || {})[tkey()]) : '') +
       toHearList() + helperList() +
-      '<p class="small" style="margin:14px 0 8px">' + esc(TT(SRC.au.meta.title)) + ': ' + (n ? DEV(n) + T(' पदोंका समय आपने रखा', ' verses timed by you') : T('अभी आपने कोई समय नहीं रखा', 'none timed by you yet')) + (p ? ' · ' + DEV(p) + T(' प्रकाशित करने बाकी', ' to publish') : '') + (pl ? ' · ' + T('', 'lines of ') + DEV(pl) + T(' पदोंकी पंक्तियाँ प्रकाशित करनी बाकी', ' verses to publish') : '') + '</p>' +
-      '<div class="acts"><button class="btn" id="tSend"' + (p || pl || (S.timing.publish || {})[tkey()] ? '' : ' disabled') + '>' + T('प्रकाशित करें', 'Publish') + (p > SEND_MAX ? '<br><small>' + T('भाग १, कुल ', 'part 1 of ') + DEV(Math.ceil(p / SEND_MAX)) + T(' — फिर दोबारा दबाएँ', ' — then tap again') + '</small>' : '') + '</button><button class="btn ghost" id="tSave"' + (n ? '' : ' disabled') + '>' + T('सेव करें', 'Save') + '</button><button class="btn ghost" id="tOpen">' + T('खोलें', 'Open') + '</button>' + (n || Object.keys(myLines()).length ? '<button class="btn ghost" id="tClear">' + T('रीसेट', 'Reset') + '</button>' : '') + '</div>' +
-      '<p class="small muted">' + T('सहायता कर रहे हैं? सेव करके फ़ाइल मालिकको भेजें।', 'Helping? Save, and send the file to the owner.') + '</p>';
+      '<p class="small" style="margin:14px 0 8px">' + esc(TT(SRC.au.meta.title)) + ': ' + (n ? DEV(n) + ST('settings_audio_timing_mine_suffix') : ST('settings_audio_timing_mine_none')) + (p ? ' · ' + DEV(p) + ST('settings_audio_timing_pending_suffix') : '') + (pl ? ' · ' + ST('settings_audio_timing_line_pending', {n: pl}) : '') + '</p>' +
+      '<div class="acts"><button class="btn" id="tSend"' + (p || pl || (S.timing.publish || {})[tkey()] ? '' : ' disabled') + '>' + ST('settings_audio_timing_publish') + (p > SEND_MAX ? '<br><small>' + ST('settings_audio_timing_first_part') + DEV(Math.ceil(p / SEND_MAX)) + ST('settings_audio_timing_tap_again') + '</small>' : '') + '</button><button class="btn ghost" id="tSave"' + (n ? '' : ' disabled') + '>' + ST('common_save') + '</button><button class="btn ghost" id="tOpen">' + ST('common_open_file') + '</button>' + (n || Object.keys(myLines()).length ? '<button class="btn ghost" id="tClear">' + ST('settings_audio_timing_reset') + '</button>' : '') + '</div>' +
+      '<p class="small muted">' + ST('settings_audio_timing_helper_note') + '</p>';
   }
   return h;
 }
 function toHearList(){
-  const ids = [...new Set([...[...((SRC.au && SRC.au.toHearSet) || [])].filter(id => !myStarts()[id]), ...FLAGGED])].filter(id => ID[id] != null).sort((a, b) => ID[a] - ID[b]); if (!ids.length) return '<p class="small muted">' + T('सुननेको कोई पद नहीं बचा।', 'Nothing left to hear.') + '</p>';
-  return '<details class="thear"><summary>' + T('सुनने हैं: ', 'To hear: ') + DEV(ids.length) + T(' पद', ' verses') + '</summary><div class="tlist">' + ids.slice(0, 400).map(id => '<button data-go-i="' + ID[id] + '">' + esc(itemLabel(ID[id])) + ' <span class="muted">' + fmtT(SRC.au.at[id][1]) + '</span></button>').join('') + '</div></details>';
+  const ids = [...new Set([...[...((SRC.au && SRC.au.toHearSet) || [])].filter(id => !myStarts()[id]), ...FLAGGED])].filter(id => ID[id] != null).sort((a, b) => ID[a] - ID[b]); if (!ids.length) return '<p class="small muted">' + ST('settings_audio_timing_to_hear_none') + '</p>';
+  return '<details class="thear"><summary>' + ST('settings_audio_timing_to_hear') + DEV(ids.length) + ST('common_verse_suffix') + '</summary><div class="tlist">' + ids.slice(0, 400).map(id => '<button data-go-i="' + ID[id] + '">' + esc(itemLabel(ID[id])) + ' <span class="muted">' + fmtT(SRC.au.at[id][1]) + '</span></button>').join('') + '</div></details>';
 }
 // marks loaded from helpers' files that you have not checked yet
 function helperList(){
   const f = S.timing.from[tkey()] || {}, ids = Object.keys(f).filter(id => ID[id] != null).sort((a, b) => ID[a] - ID[b]); if (!ids.length) return '';
   const names = [...new Set(ids.map(id => f[id]))].map(esc).join(', ');
-  return '<details class="thear" open><summary>' + names + T(' के ', ': ') + DEV(ids.length) + T(' पद सुनने हैं', ' verses to hear') + '</summary><div class="tlist">' + ids.slice(0, 400).map(id => '<button data-go-i="' + ID[id] + '">' + esc(itemLabel(ID[id])) + ' <span class="muted">' + fmtT(SRC.au.at[id][1]) + '</span></button>').join('') + '</div><div class="acts"><button class="btn ghost small" id="tOkAll">' + T('सबकी पुष्टि', 'Confirm all') + '</button><button class="btn ghost small" id="tDropAll">' + T('ये सब हटाएँ', 'Remove these') + '</button></div></details>';
+  return '<details class="thear" open><summary>' + names + ST('settings_audio_timing_helper_of') + DEV(ids.length) + ST('settings_audio_timing_helper_to_hear_suffix') + '</summary><div class="tlist">' + ids.slice(0, 400).map(id => '<button data-go-i="' + ID[id] + '">' + esc(itemLabel(ID[id])) + ' <span class="muted">' + fmtT(SRC.au.at[id][1]) + '</span></button>').join('') + '</div><div class="acts"><button class="btn ghost small" id="tOkAll">' + ST('settings_audio_timing_confirm_all') + '</button><button class="btn ghost small" id="tDropAll">' + ST('settings_audio_timing_remove_all') + '</button></div></details>';
 }
-function clearTimingAsk(){ askYes(T('“' + esc(TT(SRC.au.meta.title)) + '” में इस डिवाइसपर रखे आपके समय हटाएँ? प्रकाशित समय रहेंगे।', 'Remove the times you set on this device for “' + esc(TT(SRC.au.meta.title)) + '”? Published times stay.'), T('हाँ, हटाएँ', 'Yes, remove'), () => { delete S.timing.fix[tkey()]; delete S.timing.sent[tkey()]; delete S.timing.from[tkey()]; delete S.timing.lines[tkey()]; delete S.timing.lsent[tkey()]; delete S.timing.lundo[tkey()]; save(); buildAudio(); renderSettings(); }); }
+function clearTimingAsk(){ askYes(ST('settings_audio_timing_reset_question', {name: esc(TT(SRC.au.meta.title))}), ST('common_yes_remove'), () => { delete S.timing.fix[tkey()]; delete S.timing.sent[tkey()]; delete S.timing.from[tkey()]; delete S.timing.lines[tkey()]; delete S.timing.lsent[tkey()]; delete S.timing.lundo[tkey()]; save(); buildAudio(); renderSettings(); }); }
 function bindTiming(){
   $$('[data-go-i]').forEach(b => b.onclick = () => openReader('k', +b.dataset.goI, true));
   if (!$('#stm')) return;
@@ -2783,8 +2783,8 @@ function bindTiming(){
   if ($('#tSend')) $('#tSend').onclick = sendStarts;
   if ($('#tSave')) $('#tSave').onclick = saveTimingFile;
   if ($('#tOpen')) $('#tOpen').onclick = () => $('#fileIn').click();
-  if ($('#tOkAll')) $('#tOkAll').onclick = () => askYes(T('सहायकके सारे समय बिना सुने पुष्टि करें?', 'Confirm all the helper’s times without hearing them?'), T('हाँ, सबकी पुष्टि', 'Yes, confirm all'), () => { delete S.timing.from[tkey()]; save(); renderSettings(); });
-  if ($('#tDropAll')) $('#tDropAll').onclick = () => askYes(T('सहायकके जो समय आपने अभी पुष्टि नहीं किये, वे हट जाएँगे।', 'The helper’s times you have not confirmed will be removed.'), T('हाँ, हटाएँ', 'Yes, remove'), () => { const f = S.timing.from[tkey()] || {}, fx = myStarts(); Object.keys(f).forEach(id => delete fx[id]); delete S.timing.from[tkey()]; if (!Object.keys(fx).length) delete S.timing.fix[tkey()]; save(); buildAudio(); renderSettings(); });
+  if ($('#tOkAll')) $('#tOkAll').onclick = () => askYes(ST('settings_audio_timing_confirm_all_question'), ST('settings_audio_timing_confirm_all_yes'), () => { delete S.timing.from[tkey()]; save(); renderSettings(); });
+  if ($('#tDropAll')) $('#tDropAll').onclick = () => askYes(ST('settings_audio_timing_remove_all_question'), ST('common_yes_remove'), () => { const f = S.timing.from[tkey()] || {}, fx = myStarts(); Object.keys(f).forEach(id => delete fx[id]); delete S.timing.from[tkey()]; if (!Object.keys(fx).length) delete S.timing.fix[tkey()]; save(); buildAudio(); renderSettings(); });
 }
 // a helper saves their marks to a file and sends it to the owner (on a phone, the share sheet: WhatsApp, e-mail…)
 function timingDoc(by){
@@ -2794,20 +2794,20 @@ function timingDoc(by){
 }
 function saveTimingFile(){
   if (!Object.keys(myStarts()).length) return;
-  askText(T('आपका नाम', 'Your name'), S.timing.name || (ME() || {}).name || '', async name => {
+  askText(ST('settings_audio_timing_your_name'), S.timing.name || (ME() || {}).name || '', async name => {
     S.timing.name = name; save();
     const text = JSON.stringify(timingDoc(name), null, 1), fname = 'timing-' + W.id + '-' + SRC.au.meta.id + '-' + todayStr() + '.json';
     try { const file = new File([text], fname, {type: 'application/json'}); if (navigator.canShare && navigator.canShare({files: [file]})){ await navigator.share({files: [file], title: fname}); return; } } catch (e) { if (e && e.name === 'AbortError') return; }
     const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([text], {type: 'application/json'})); a.download = fname; document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1500);
-    toast(T('फ़ाइल डाउनलोडमें सेव हुई — इसे मालिकको भेजें', 'File saved to Downloads — send it to the owner'));
+    toast(ST('settings_audio_timing_file_saved'));
   });
 }
 // the owner opens a helper's file: checked against this work and recording, then loaded as marks "from <helper>" to check
 async function importTiming(X){
-  if (!W || W.path !== X.path){ toast(T('यह फ़ाइल “', 'This file is for “') + (X.work || X.path) + T('” की है — पहले वह ग्रन्थ खोलें', '” — open that work first')); return; }
+  if (!W || W.path !== X.path){ toast(ST('timing_helper_file_other_work', {name: X.work || X.path})); return; }
   if (!S.timing.on){ S.timing.on = true; save(); applyTiming(); }
   if (!SRC.au || SRC.au.meta.id !== X.source){
-    if (!srcList('au').some(s => s.id === X.source)){ toast(T('इस फ़ाइलकी रिकॉर्डिंग इस ग्रन्थमें नहीं है', 'This file’s recording is not in this work')); return; }
+    if (!srcList('au').some(s => s.id === X.source)){ toast(ST('timing_helper_file_other_recording')); return; }
     (S.src[W.id] = S.src[W.id] || {}).au = X.source; save(); stopAudio(); await loadSources();
   }
   buildAudio();
@@ -2819,12 +2819,12 @@ async function importTiming(X){
     if (ok) got[id] = [t, Math.round(s * 10) / 10, e == null ? null : Math.round(e * 10) / 10]; else bad++;
   }
   const mine = myStarts(), ids = Object.keys(got), nw = ids.filter(id => !mine[id]), diff = ids.filter(id => mine[id] && JSON.stringify(mine[id]) !== JSON.stringify(got[id]));
-  const who = esc(String(X.by || T('सहायक', 'a helper')).slice(0, 40));
-  openSheet('<h2>' + T('सहायककी फ़ाइल', 'A helper’s file') + '</h2><p><b>' + who + '</b> · ' + esc(TT(SRC.au.meta.title)) + (X.made ? ' · ' + esc(String(X.made).slice(0, 10)) : '') + '</p><p class="small">' +
-    DEV(ids.length) + T(' पद: ', ' verses: ') + DEV(nw.length) + T(' नये', ' new') + ' · ' + DEV(diff.length) + T(' आपके समयसे अलग', ' different from yours') + ' · ' + DEV(ids.length - nw.length - diff.length) + T(' आपके जैसे', ' the same as yours') + (bad ? ' · ' + DEV(bad) + T(' गलत, छोड़ दिये', ' not valid, skipped') : '') + '</p>' +
-    '<p class="small muted">' + T('ये पदोंके नीचे “', 'They show under each verse as “from ') + who + T(' का — सुनें” दिखेंगे। ▶ से सुनकर “✓ पुष्टि” दबाएँ, या “अभी शुरू” से ठीक करें। पुष्टि किये हुए ही पुस्तकालयमें जाएँगे।', ' — to hear”. Play each with ▶ and tap “✓ Confirm”, or fix it with “Starts now”. Only confirmed ones go to the library.') + '</p>' +
-    '<div class="menu">' + (nw.length + diff.length ? '<button id="tiAll">' + T('ले आएँ', 'Load them') + (diff.length ? '<br><small class="muted">' + T('जहाँ अलग हैं वहाँ आपके समयकी जगह', 'replacing yours where they differ') + '</small>' : '') + '</button>' : '') + (diff.length && nw.length ? '<button id="tiNew">' + T('केवल नये', 'Only the new ones') + '<br><small class="muted">' + T('आपके समय वैसे ही रहेंगे', 'yours stay as they are') + '</small></button>' : '') + '<button id="tiNo">' + T('रहने दें', 'Cancel') + '</button></div>');
-  const load = list => { const fx = S.timing.fix[tkey()] = S.timing.fix[tkey()] || {}, fr = S.timing.from[tkey()] = S.timing.from[tkey()] || {}; list.forEach(id => { fx[id] = got[id]; fr[id] = String(X.by || T('सहायक', 'helper')).slice(0, 40); }); save(); buildAudio(); closeSheet(); toast(DEV(list.length) + T(' पद सुननेके लिये आये', ' verses loaded to hear')); renderSettings(); };
+  const who = esc(String(X.by || ST('timing_helper_file_unnamed')).slice(0, 40));
+  openSheet('<h2>' + ST('timing_helper_file_title') + '</h2><p><b>' + who + '</b> · ' + esc(TT(SRC.au.meta.title)) + (X.made ? ' · ' + esc(String(X.made).slice(0, 10)) : '') + '</p><p class="small">' +
+    DEV(ids.length) + ST('timing_helper_file_verse_suffix') + DEV(nw.length) + ST('timing_helper_file_new_suffix') + ' · ' + DEV(diff.length) + ST('timing_helper_file_different_suffix') + ' · ' + DEV(ids.length - nw.length - diff.length) + ST('timing_helper_file_same_suffix') + (bad ? ' · ' + DEV(bad) + ST('timing_helper_file_invalid_suffix') : '') + '</p>' +
+    '<p class="small muted">' + ST('timing_helper_file_how', {name: who}) + '</p>' +
+    '<div class="menu">' + (nw.length + diff.length ? '<button id="tiAll">' + ST('timing_helper_file_load') + (diff.length ? '<br><small class="muted">' + ST('timing_helper_file_load_hint') + '</small>' : '') + '</button>' : '') + (diff.length && nw.length ? '<button id="tiNew">' + ST('timing_helper_file_load_new') + '<br><small class="muted">' + ST('timing_helper_file_load_new_hint') + '</small></button>' : '') + '<button id="tiNo">' + ST('common_cancel') + '</button></div>');
+  const load = list => { const fx = S.timing.fix[tkey()] = S.timing.fix[tkey()] || {}, fr = S.timing.from[tkey()] = S.timing.from[tkey()] || {}; list.forEach(id => { fx[id] = got[id]; fr[id] = String(X.by || ST('timing_helper_file_default_name')).slice(0, 40); }); save(); buildAudio(); closeSheet(); toast(DEV(list.length) + ST('timing_helper_file_loaded_suffix')); renderSettings(); };
   if ($('#tiAll')) $('#tiAll').onclick = () => load(nw.concat(diff));
   if ($('#tiNew')) $('#tiNew').onclick = () => load(nw);
   $('#tiNo').onclick = () => closeSheet();
@@ -2841,35 +2841,35 @@ function sendStarts(){
     tr.forEach(t => { const yt = SRC.au.tracks[t].yt; (lines[yt] = lines[yt] || {})[id] = pl[id].filter(o => o[0] === t).map(o => [o[2], o[1], o[3]]); }); });
   if (lids.length) doc.lines = lines;
   const title = 'Timing: ' + W.path + ' / ' + SRC.au.meta.id;
-  const body = T('ऐपसे भेजे गये ऑडियो-समय (पुष्टि किये हुए)। इसे वैसे ही सबमिट करें; वर्कफ़्लो इन्हें पुस्तकालयमें जोड़ देगा।', 'Audio times confirmed in the app. Submit as it is; a workflow adds them to the library.') + '\n\n```json\n' + JSON.stringify(doc) + '\n```\n';
+  const body = ST('settings_audio_timing_issue_body') + '\n\n```json\n' + JSON.stringify(doc) + '\n```\n';
   const url = 'https://github.com/goyaldarwin/scriptures/issues/new?title=' + encodeURIComponent(title) + '&body=' + encodeURIComponent(body);
   window.open(url, '_blank', 'noopener');
   const sent = S.timing.sent[tkey()] = S.timing.sent[tkey()] || {}; part.forEach(id => sent[id] = pend[id]); if (pub) delete S.timing.publish[tkey()];
   if (lids.length){ const ls = S.timing.lsent[tkey()] = S.timing.lsent[tkey()] || {}; lids.forEach(id => { ls[id] = JSON.stringify(pl[id]); }); } save();
   const lleft = Object.keys(pl).length - lids.length;
-  toast(last && !lleft ? T('GitHub पर “Submit” दबाएँ', 'Tap “Submit” on GitHub') : T('GitHub पर “Submit” दबाएँ, फिर बाकी ', 'Tap “Submit” on GitHub, then tap Publish again: ') + DEV(ids.length - part.length + lleft) + T(' पदोंके लिये फिर प्रकाशित करें', ' verses left'));
+  toast(last && !lleft ? ST('settings_audio_timing_submit') : ST('settings_audio_timing_submit_more', {n: ids.length - part.length + lleft}));
   setTimeout(renderSettings, 400);
 }
 function todayStr(){ const d = new Date(); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
 async function exportFile(){
   const fname = 'scriptures-my-file-' + todayStr() + '.json', text = JSON.stringify(Object.assign({kind: 'manas-personal', exported: new Date().toISOString()}, S, {timing: Object.assign({}, S.timing, {on: false}), admin: undefined}), null, 1);   // an admin's phone stays one phone
-  try { if (window.claude && window.claude.use){ const dl = await window.claude.use('downloads'); if (dl){ try { const r = await dl.save({filename: fname, data: text}); if (r && r.status === 'saved') toast(T('फ़ाइल सेव हुई', 'File saved')); } catch (e) {} return; } } } catch (e) {}
-  const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([text], {type: 'application/json'})); a.download = fname; document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1500); toast(T('फ़ाइल डाउनलोडमें सेव हुई', 'File saved to Downloads'));
+  try { if (window.claude && window.claude.use){ const dl = await window.claude.use('downloads'); if (dl){ try { const r = await dl.save({filename: fname, data: text}); if (r && r.status === 'saved') toast(ST('settings_my_file_saved')); } catch (e) {} return; } } } catch (e) {}
+  const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([text], {type: 'application/json'})); a.download = fname; document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1500); toast(ST('settings_my_file_saved_download'));
 }
 $('#fileIn').onchange = async e => {
   const f = e.target.files[0]; e.target.value = ''; if (!f) return;
-  let X; try { X = JSON.parse(await f.text()); } catch (err) { toast(T('यह फ़ाइल नहीं खुल सकी', 'Could not open this file')); return; }
+  let X; try { X = JSON.parse(await f.text()); } catch (err) { toast(ST('settings_my_file_open_failed')); return; }
   if (X && X.kind === 'scriptures-timing'){ importTiming(X); return; }
   if (X && X.kind === 'scriptures-source'){ persAdd(X); return; }
-  if (!X || !X.profiles){ toast(T('यह इस ऐपकी फ़ाइल नहीं है', 'This is not a file from this app')); return; }
+  if (!X || !X.profiles){ toast(ST('settings_my_file_foreign')); return; }
   const tmp = S; S = X; migrate(); X = S; S = tmp;
   const nn = Object.values(X.profiles[0].notes).reduce((a, b) => a + b.length, 0);
-  openSheet('<h2>' + T('फ़ाइल खोलें', 'Open a file') + '</h2><p>' + T('इस फ़ाइलमें: ', 'This file has: ') + '<b>' + DEV(Object.values(X.profiles[0].bm).length) + T(' बुकमार्क · ', ' bookmarks · ') + DEV(nn) + (nn === 1 ? T(' टिप्पणी', ' note') : T(' टिप्पणियाँ', ' notes')) + '</b></p><div class="menu"><button id="imAdd">' + T('इन्हें इस डिवाइसमें जोड़ें', 'Add them to this device') + '<br><small class="muted">' + T('यहाँकी आपकी चीज़ें भी रहेंगी', 'Your existing data stays') + '</small></button><button id="imRep">' + T('इस डिवाइसका सब कुछ इस फ़ाइलसे बदलें', 'Replace everything on this device') + '<br><small class="muted">' + T('सेटिंग्स और प्रगति भी फ़ाइल जैसी हो जाएँगी', 'Settings and progress also come from the file') + '</small></button></div>');
-  $('#imAdd').onclick = () => { X.profiles.forEach(p => mergeInto(ME(), p)); save(); closeSheet(); toast(T('फ़ाइल जोड़ी गई', 'File added')); onView(CURVIEW); };
-  $('#imRep').onclick = () => askYes(T('इस डिवाइसका वर्तमान डेटा फ़ाइलके डेटासे बदल जाएगा।', 'Data on this device will be replaced by the file.'), T('हाँ, बदलें', 'Yes, replace'), () => { const on = !!S.timing.on, adm = S.admin; S = Object.assign(defaults(), X); migrate(); delete S.kind; delete S.exported; S.timing.on = on; S.admin = adm; save(); closeSheet(); applyState(); toast(T('फ़ाइल खोली गई', 'File opened')); });
+  openSheet('<h2>' + ST('settings_my_file_open_title') + '</h2><p>' + ST('settings_my_file_content') + '<b>' + DEV(Object.values(X.profiles[0].bm).length) + ST('settings_my_file_bookmark_suffix') + DEV(nn) + (nn === 1 ? ST('settings_my_file_note_suffix_one') : ST('settings_my_file_note_suffix')) + '</b></p><div class="menu"><button id="imAdd">' + ST('settings_my_file_add') + '<br><small class="muted">' + ST('settings_my_file_add_hint') + '</small></button><button id="imRep">' + ST('settings_my_file_replace') + '<br><small class="muted">' + ST('settings_my_file_replace_hint') + '</small></button></div>');
+  $('#imAdd').onclick = () => { X.profiles.forEach(p => mergeInto(ME(), p)); save(); closeSheet(); toast(ST('settings_my_file_added')); onView(CURVIEW); };
+  $('#imRep').onclick = () => askYes(ST('settings_my_file_replace_question'), ST('settings_my_file_replace_yes'), () => { const on = !!S.timing.on, adm = S.admin; S = Object.assign(defaults(), X); migrate(); delete S.kind; delete S.exported; S.timing.on = on; S.admin = adm; save(); closeSheet(); applyState(); toast(ST('settings_my_file_opened')); });
 };
-function askText(title, val, cb){ openSheet('<h2>' + esc(title) + '</h2><input id="askT" value="' + esc(val) + '"><div class="acts"><button class="btn" id="askOk">' + T('ठीक है', 'OK') + '</button><button class="btn ghost" id="askNo">' + T('रहने दें', 'Cancel') + '</button></div>'); setTimeout(() => $('#askT').focus(), 250); $('#askOk').onclick = () => { const v = $('#askT').value.trim(); closeSheet(); if (v) cb(v); }; $('#askNo').onclick = () => closeSheet(); }
-function askYes(msg, yes, cb){ openSheet('<p style="font-size:17px">' + msg + '</p><div class="acts"><button class="btn" id="askOk">' + esc(yes) + '</button><button class="btn ghost" id="askNo">' + T('रहने दें', 'Cancel') + '</button></div>'); $('#askOk').onclick = () => { closeSheet(); cb(); }; $('#askNo').onclick = () => closeSheet(); }
+function askText(title, val, cb){ openSheet('<h2>' + esc(title) + '</h2><input id="askT" value="' + esc(val) + '"><div class="acts"><button class="btn" id="askOk">' + ST('common_ok') + '</button><button class="btn ghost" id="askNo">' + ST('common_cancel') + '</button></div>'); setTimeout(() => $('#askT').focus(), 250); $('#askOk').onclick = () => { const v = $('#askT').value.trim(); closeSheet(); if (v) cb(v); }; $('#askNo').onclick = () => closeSheet(); }
+function askYes(msg, yes, cb){ openSheet('<p style="font-size:17px">' + msg + '</p><div class="acts"><button class="btn" id="askOk">' + esc(yes) + '</button><button class="btn ghost" id="askNo">' + ST('common_cancel') + '</button></div>'); $('#askOk').onclick = () => { closeSheet(); cb(); }; $('#askNo').onclick = () => closeSheet(); }
 
 /* ---------------- vidhi & āratī ---------------- */
 let vidTab = 'v';
@@ -2908,20 +2908,20 @@ function firstVisible(sel){ const all = $$(sel); return all.find(inView) || all[
 // the tour's first step finds the Sundarakāṇḍa part by its Hindi name, which does not change with the English spelling
 function tourSteps(){
   return [
-    {t: () => { const rows = $$('#orgList [data-open]'), k = PARTS.findIndex(p => (p.hi || '') === 'सुन्दरकाण्ड'); return (W && W.id === 'sundarkand' && k >= 0 && rows[k]) || rows[0]; }, allow: '#orgList .it', p: T('पढ़ना शुरू करनेके लिये यहाँ दबाएँ।', 'Tap here to start reading.'), done: () => CURVIEW === 'reader' && !!$('#rBody .verse')},
-    {t: () => firstVisible('#rBody .verse .vtext .w'), allow: '#rBody .vtext .w', p: T('किसी भी शब्दको दबाएँ — उसका अर्थ दिखेगा।', 'Tap any word to see its meaning.'), done: () => $('#sheet').classList.contains('on')},
-    {t: () => $('#sheet'), allow: '#sheet', p: T('इस पट्टीको नीचे खींचकर बंद करें।', 'Drag the drawer down to close it.'), done: () => !$('#sheet').classList.contains('on'), top: true},
-    {t: () => $('#reader .szp'), allow: '#reader .szp', p: T('A+ दबाकर अक्षर बड़े करें।', 'Tap A+ to make the letters larger.'), enter: () => { TOUR.base = S.settings.size; }, done: () => S.settings.size > TOUR.base || (TOUR.tap && TOUR.base >= 34)},   // already at the largest: the tap is enough
+    {t: () => { const rows = $$('#orgList [data-open]'), k = PARTS.findIndex(p => (p.hi || '') === 'सुन्दरकाण्ड'); return (W && W.id === 'sundarkand' && k >= 0 && rows[k]) || rows[0]; }, allow: '#orgList .it', p: ST('tour_step_open'), done: () => CURVIEW === 'reader' && !!$('#rBody .verse')},
+    {t: () => firstVisible('#rBody .verse .vtext .w'), allow: '#rBody .vtext .w', p: ST('tour_step_word'), done: () => $('#sheet').classList.contains('on')},
+    {t: () => $('#sheet'), allow: '#sheet', p: ST('tour_step_drawer'), done: () => !$('#sheet').classList.contains('on'), top: true},
+    {t: () => $('#reader .szp'), allow: '#reader .szp', p: ST('tour_step_larger'), enter: () => { TOUR.base = S.settings.size; }, done: () => S.settings.size > TOUR.base || (TOUR.tap && TOUR.base >= 34)},   // already at the largest: the tap is enough
     // A− is a step of its own: after A+, people reach for it
-    {t: () => $('#reader .szm'), allow: '#reader .szm', p: T('A− दबाकर अक्षर छोटे करें।', 'Tap A− to make the letters smaller.'), enter: () => { TOUR.base = S.settings.size; }, done: () => S.settings.size < TOUR.base || (TOUR.tap && TOUR.base <= 16)},   // already at the smallest: the tap is enough
-    {t: () => { const [a, b] = capKinds().map(LK); return $('#rLayers [data-l="' + (layerOn(a) ? b : a) + '"]'); }, allow: '#rLayers [data-l="h"], #rLayers [data-l="e"], #rLayers [data-l="pa"], #rLayers [data-l="w"]', p: () => S.settings.layers.h ? T('“En” दबाकर हर पदके नीचे अंग्रेज़ी अर्थ दिखाएँ या छिपाएँ। “शब्द” से शब्दार्थ।', 'Tap “En” to show or hide the English meaning under every verse. “शब्द” shows word meanings.') : T('“हिं” दबाकर हर पदके नीचे हिंदी अर्थ दिखाएँ। “En” अंग्रेज़ी, “शब्द” शब्दार्थ।', 'Tap “हिं” to show the Hindi meaning under every verse. “En” is English, “शब्द” word meanings.'),
+    {t: () => $('#reader .szm'), allow: '#reader .szm', p: ST('tour_step_smaller'), enter: () => { TOUR.base = S.settings.size; }, done: () => S.settings.size < TOUR.base || (TOUR.tap && TOUR.base <= 16)},   // already at the smallest: the tap is enough
+    {t: () => { const [a, b] = capKinds().map(LK); return $('#rLayers [data-l="' + (layerOn(a) ? b : a) + '"]'); }, allow: '#rLayers [data-l="h"], #rLayers [data-l="e"], #rLayers [data-l="pa"], #rLayers [data-l="w"]', p: () => S.settings.layers.h ? ST('tour_step_layer_english') : ST('tour_step_layer_hindi'),
      enter: () => { TOUR.base = JSON.stringify(S.settings.layers); }, done: () => JSON.stringify(S.settings.layers) !== TOUR.base},
-    {t: () => $('#rLayers [data-l="r"]'), allow: '#rLayers [data-l="r"]', p: T('पुस्तक दबाकर पाठ मोड चालू करें — केवल पद। फिर दबानेपर अर्थ लौट आते हैं।', 'Tap the book for recitation mode — the verses alone. Tap it again to bring the meanings back.'), done: () => !!S.settings.recite},
-    {t: () => firstVisible('#rBody .vbm'), allow: '#rBody .vbm', p: T('बुकमार्क चिह्न दबाकर यह पद सेव करें — ☰ › बुकमार्क और टिप्पणियाँमें मिलेगा।', 'Tap the bookmark sign to save this verse — find it in ☰ › Bookmarks & notes.'),
+    {t: () => $('#rLayers [data-l="r"]'), allow: '#rLayers [data-l="r"]', p: ST('tour_step_recitation'), done: () => !!S.settings.recite},
+    {t: () => firstVisible('#rBody .vbm'), allow: '#rBody .vbm', p: ST('tour_step_bookmark'),
      enter: () => { TOUR.bmAdded = false; }, done: () => !!TOUR.bmAdded},   // any bookmark made in this step — even one taken off and put back
     // search looks where the reader is (this part first, a chip widens it); the next step brings the reader back
-    {t: () => $('#rSearch'), allow: '#rSearch', p: T('खोज दबाएँ: इस भागमें कोई भी शब्द या पंक्ति ढूँढ़ें — ऊपरकी चिपसे पूरा ग्रन्थ।', 'Tap search to find any word or line in this part — a chip at the top widens it to the whole work.'), done: () => CURVIEW === 'search'},
-    {enter: () => { if (CURVIEW === 'search') history.back(); }, t: () => CURVIEW === 'reader' ? firstVisible('#rBody .vplay') : null, allow: '#rBody .vplay', p: T('▶ दबाकर केवल यह पद सुनें — जो गाया जा रहा है वह चमकेगा।', 'Tap ▶ to play just this verse — it lights up as it is sung.'), done: () => PL.on},
+    {t: () => $('#rSearch'), allow: '#rSearch', p: ST('tour_step_search'), done: () => CURVIEW === 'search'},
+    {enter: () => { if (CURVIEW === 'search') history.back(); }, t: () => CURVIEW === 'reader' ? firstVisible('#rBody .vplay') : null, allow: '#rBody .vplay', p: ST('tour_step_play'), done: () => PL.on},
   ];
 }
 // while the tour runs, only what the current step asks for can be tapped (a ▶ on the work's page would start the audio
@@ -2934,9 +2934,9 @@ document.addEventListener('click', e => {
 }, true);
 function startTour(){
   closeTour(true); TOUR = {k: -1};
-  $('#tourArt').innerHTML = '<div class="ta-om">ॐ</div>'; $('#tourT').textContent = T('स्वागत है', 'Welcome');
-  $('#tourP').textContent = T('आइए, एक छोटा परिचय लें।', 'Let’s take a short tour.');
-  $('#tourDots').innerHTML = ''; $('#tourSkip').textContent = T('छोड़ें', 'Skip'); $('#tourNext').textContent = T('शुरू करें', 'Start');
+  $('#tourArt').innerHTML = '<div class="ta-om">ॐ</div>'; $('#tourT').textContent = ST('tour_welcome');
+  $('#tourP').textContent = ST('tour_welcome_text');
+  $('#tourDots').innerHTML = ''; $('#tourSkip').textContent = ST('tour_skip'); $('#tourNext').textContent = ST('tour_start');
   $('#tourSkip').onclick = () => closeTour(); $('#tourNext').onclick = async () => { $('#tour').hidden = true; await openWork(tourWork()); WS().org = 'k'; renderHome(); tourStep(0); };
   $('#tour').hidden = false;
 }
@@ -2964,7 +2964,7 @@ function tourEnd(){ if (!TOUR) return; TOUR.k = -1; TOUR.waiting = true; TOUR.un
 function tourFinish(){
   if (S.settings.recite) toggleRecite();   // the meanings come back after the tour
   closeTour(); libPath = []; show('library');
-  toastLight(T('परिचय पूरा हुआ — आशा है ऐप आपको अच्छा लगेगा!', 'Tour complete — we hope you enjoy the app!'));
+  toastLight(ST('tour_complete'));
 }
 function closeTour(keep){ if (!keep) S.hinted = 1;  $('#tour').hidden = true; $('#coach').hidden = true; $('#tourSkip').hidden = false; TOUR = null; if (!keep){ S.settings.tour = 1; save(); } }
 // keep the light on the step's spot as the page moves; move on when the step has been done (a step that cannot be shown is skipped)
@@ -3029,7 +3029,7 @@ function gpConnect(){
     if (d.type === 'count'){ GP.n = d.n; if (GP.role === 'lead' && d.n){ GP.joined = true; gpSave(); const o = gpMine(); if (o && o.code === GP.code && !o.used) gpPut(GPM, Object.assign({}, o, {used: 1})); } gpUI(); pSub(); }   // a code someone has joined is never changed again
     else if (d.type === 'mode' && GP.role === 'follow'){ GP.none = false; GP.on = true; gpPut(GPJ, {code: GP.code}); gpMode(d.m); }   // a code that answers is remembered ("Join … again")
     else if (d.type === 'state' && GP.role === 'follow') gpApply(d.s, performance.now() - Math.min(60000, Math.max(0, +d.age || 0)));   // age: a state kept by the relay for a device that joins later
-    else if (d.type === 'wait' && GP.role === 'follow'){ GP.on = false; if (d.none){ if (gpLast() === GP.code) gpPut(GPJ, null); gpStop(T('इस कोडसे कोई सामूहिक पाठ नहीं। अंक जाँचें।', 'No group paath with this code. Check the number.')); return; } gpPut(GPJ, {code: GP.code}); gpBar(); gpUI(); }   // a code no leader holds: not joined (the owner: nothing stuck)
+    else if (d.type === 'wait' && GP.role === 'follow'){ GP.on = false; if (d.none){ if (gpLast() === GP.code) gpPut(GPJ, null); gpStop(ST('group_path_join_no_code')); return; } gpPut(GPJ, {code: GP.code}); gpBar(); gpUI(); }   // a code no leader holds: not joined (the owner: nothing stuck)
     else if (d.type === 'taken' && GP.role === 'lead') gpTaken();
     else if (d.type === 'away' && GP.role === 'follow') gpAway();   // the leader's device has gone (closed, locked, offline)
     else if (d.type === 'end') gpEnded(d.why);
@@ -3147,9 +3147,9 @@ function gpMode(m){
 }
 function gpAsk(){
   $('#toast').classList.remove('on', 'act');   // "Joining…" must not cover the answers
-  openSheet('<h2 class="gph">' + T('इस डिवाइसपर भी ऑडियो चलाएँ?', 'Play audio on this device too?') + '</h2><p class="gpi">' + T('यदि आप लीडरके साथ एक ही कमरेमें हैं, तो “बिना ऑडियो साथ चलें” चुनें।', 'If you are in the same room as the leader, choose Follow without audio.') + '</p><div class="rates gpask">' +
-    '<button class="btn" data-hear="0">' + T('बिना ऑडियो साथ चलें', 'Follow without audio') + '</button>' +   // the default, first (the owner): no echo in a room
-    '<button class="btn ghost" data-hear="1">' + T('ऑडियोके साथ चलें', 'Follow with audio') + '</button></div>');
+  openSheet('<h2 class="gph">' + ST('group_path_join_audio_question') + '</h2><p class="gpi">' + ST('group_path_join_audio_hint') + '</p><div class="rates gpask">' +
+    '<button class="btn" data-hear="0">' + ST('group_path_following_without_audio') + '</button>' +   // the default, first (the owner): no echo in a room
+    '<button class="btn ghost" data-hear="1">' + ST('group_path_following_with_audio') + '</button></div>');
   $$('#sheetBody [data-hear]').forEach(x => x.onclick = () => { closeSheet(); gpHear(x.dataset.hear === '1'); });
 }
 function gpHear(on){
@@ -3161,44 +3161,44 @@ function gpHear(on){
 function gpQuiet(){ ytPost('pauseVideo'); $('#ytBox').innerHTML = ''; ytVid = ''; ytOK = !!GP.base; if (GP.base) ytInfo.st = GP.base.p ? 1 : 2; }
 // a follower tapped ▶: in a room, only the leader's device plays; elsewhere, it may play the sound here instead
 function gpNoPlay(){
-  if (GP.m === 'apart' && !GP.hear){ toastAct(T('ऑडियो लीडरके डिवाइसपर चल रहा है', 'Audio is playing on the leader\'s device'), T('ऑडियोके साथ चलें', 'Follow with audio'), () => gpHear(true)); return; }
-  toast(T('इस सामूहिक पाठमें ऑडियो केवल लीडरके डिवाइसपर चलता है', 'In this group paath, only the leader\'s device plays audio'));
+  if (GP.m === 'apart' && !GP.hear){ toastAct(ST('group_path_following_audio_leader'), ST('group_path_following_with_audio'), () => gpHear(true)); return; }
+  toast(ST('group_path_following_audio_leader_only'));
 }
 // a following device's bar: what is recited, and that it follows (no controls: the leader plays, pauses and moves on); a device
 // that plays the sound shows its video too
 function gpBar(){
   if (GP.role !== 'follow') return;
   $('#player').hidden = false; $('#player').classList.add('follow'); $('#player').classList.toggle('hear', !!GP.hear); document.body.classList.add('playing', 'gpf');
-  if (!PL.on) $('#pVerse').textContent = T('सामूहिक पाठ', 'Group paath');
+  if (!PL.on) $('#pVerse').textContent = ST('group_path_title');
   pSub(); gpStLine($('#gpBody .gpst'));   // the open sheet's status line follows too
 }
-function gpCount(){ return GP.n ? DEV(GP.n) + T(' डिवाइस साथ हैं', GP.n === 1 ? ' device following' : ' devices following') : T('अभी कोई नहीं जुड़ा', 'No one has joined yet'); }   // the leader's bar and sheet, in the same words
+function gpCount(){ return GP.n ? STN('group_path_lead_device_count', GP.n) : ST('group_path_lead_nobody'); }   // the leader's bar and sheet, in the same words
 // a follower may go to the verse being recited (from the library, a work's page or the Group paath sheet)
 function gpGo(){ return GP.role === 'follow' && GP.live && !GP.none && !GP.away && PL.on && PL.cur >= 0 && CURVIEW !== 'reader'; }
 // the Group paath sheet's status line: as the player's, with "Go to verse ›" a button that closes the sheet and opens the verse
 function gpStLine(st){
   if (!st) return; st.textContent = gpSub(true); if (!gpGo()) return;
-  const b = document.createElement('button'); b.type = 'button'; b.className = 'gpgo'; b.textContent = T('पदपर जाएँ ›', 'Go to verse ›');
+  const b = document.createElement('button'); b.type = 'button'; b.className = 'gpgo'; b.textContent = ST('common_go_to_verse');
   b.onclick = () => { closeSheet(); toPlaying(); }; st.append(' · ', b);
 }
 function gpSub(bare){   // the player's small line in a group paath (bare: without "Go to verse ›", which the sheet makes a button)
-  if (GP.role === 'lead') return T('सामूहिक पाठ · ', 'Group paath · ') + (GP.live ? gpCount() : T('जुड़ रहा है…', 'connecting…'));
+  if (GP.role === 'lead') return ST('player_group_path') + (GP.live ? gpCount() : ST('player_group_path_connecting'));
   if (GP.role !== 'follow') return '';
-  if (!GP.live) return T('जुड़ रहा है…', 'Connecting…');
-  if (GP.none) return T('इस कोडसे कोई सामूहिक पाठ नहीं — अंक जाँचें', 'No group paath with this code — check the number');
-  if (GP.away) return T('लीडरके डिवाइसके फिर जुड़नेकी प्रतीक्षा', 'Waiting for the leader\'s device to reconnect');
-  if (!PL.on) return T('लीडरके शुरू करनेकी प्रतीक्षा', 'Waiting for the leader to start');
-  return (GP.base && GP.base.p ? T('साथ चल रहे हैं', 'Following') + (GP.hear ? T(' · यहाँ चल रहा है', ' · Playing here') : '') : T('रुका हुआ', 'Paused')) + (!bare && CURVIEW !== 'reader' ? T(' · पदपर जाएँ ›', ' · Go to verse ›') : '');
+  if (!GP.live) return ST('common_connecting');
+  if (GP.none) return ST('group_path_following_no_code');
+  if (GP.away) return ST('group_path_following_leader_away');
+  if (!PL.on) return ST('group_path_following_waiting');
+  return (GP.base && GP.base.p ? ST('group_path_following_on') + (GP.hear ? ST('group_path_following_playing_here') : '') : ST('group_path_following_paused')) + (!bare && CURVIEW !== 'reader' ? ST('player_group_path_go_to_verse') : '');
 }
 // start leading (m: "room" or "apart", with the leader's own code) or join (a follower; hear is asked when the mode is known)
 function gpStart(role, code, m){
-  const own = gpMine(); if (role === 'follow' && own && own.code === code){ toast(T('यह आपका अपना कोड है। इसे चलानेके लिए ☰ › सामूहिक पाठमें “इस डिवाइससे सामूहिक पाठ चलाएँ” चुनें।', 'This is your own code. To use it, choose Lead a group paath from this device in ☰ › Group paath.')); return; }   // a leader never follows itself
+  const own = gpMine(); if (role === 'follow' && own && own.code === code){ toast(ST('group_path_join_own_code_link')); return; }   // a leader never follows itself
   if (GP.role) gpStop();
   GP.role = role; GP.code = code; GP.on = false; GP.n = 0; GP.sent = null; GP.s = null; GP.base = null; GP.opened = false; GP.last = null; GP.away = false; GP.none = false; GP.wait = 1000; GP.pongDue = 0; GP.asked = false; GP.joined = false;
   if (role === 'lead'){ const o = gpMine(); GP.key = o && o.code === code ? o.key : gpKey(); GP.m = m === 'apart' ? 'apart' : 'room'; gpPut(GPM, {code, key: GP.key, m: GP.m}); }   // the code keeps its answer for the next sitting
   else { GP.key = ''; GP.m = 'room'; GP.hear = null; }
   gpSave(); gpConnect();
-  if (role === 'follow'){ if (PL.on) stopAudio(); gpBar(); toast(T('सामूहिक पाठसे जुड़ रहे हैं', 'Joining the group paath')); }
+  if (role === 'follow'){ if (PL.on) stopAudio(); gpBar(); toast(ST('group_path_join_joining')); }
   gpUI(); pSub();
 }
 // leave (a follower) or end (the leader: 4100 ends today's sitting, the code staying the leader's; 4101 ends the code too).
@@ -3213,14 +3213,14 @@ function gpStop(msg, how, again){
     gpGiveBack();
   }
   gpUI(); pSub();
-  if (msg && again) toastAct(msg, T('फिर जुड़ें', 'Join again'), () => gpStart('follow', again)); else if (msg) toastLight(msg, 6000);
+  if (msg && again) toastAct(msg, ST('group_path_following_join_again'), () => gpStart('follow', again)); else if (msg) toastLight(msg, 6000);
 }
 // a code nobody has joined yet, today or before: the leader may still change it (the owner: a code people know never changes)
 function gpNew(){ const o = gpMine(); return GP.role === 'lead' && GP.n === 0 && !(o && o.code === GP.code && o.used); }
 // the leader takes a code of its own choosing (only before anyone has joined): the code it had is let go, the new one is
 // tried; one another leader holds says so in red, and the code before comes back
 function gpOwnCode(c){
-  if (c.length !== 6){ gpJoinErr(T('6 अंकोंका कोड डालें।', 'Enter the 6-digit code.')); return; }
+  if (c.length !== 6){ gpJoinErr(ST('group_path_code_needed')); return; }
   if (c === GP.code){ GP.edit = false; gpUI(); return; }
   GP.prevCode = {code: GP.code, key: GP.key, m: GP.m}; const m = GP.m;
   gpStop('', 'code'); GP.chosen = true; GP.edit = false; GP.err = ''; gpStart('lead', c, m);
@@ -3233,22 +3233,22 @@ function gpSetMode(m){
   gpSave(); gpConnect(); gpUI();
 }
 // a follower's ✕: it leaves, with a way back (the owner: an undo, not a question)
-function gpLeave(){ const c = GP.code; gpStop(); toastAct(T('सामूहिक पाठ छोड़ा', 'Left the group paath'), T('फिर जुड़ें', 'Join again'), () => gpStart('follow', c)); }
+function gpLeave(){ const c = GP.code; gpStop(); toastAct(ST('group_path_following_left'), ST('group_path_following_join_again'), () => gpStart('follow', c)); }
 // the relay ended the sitting: the leader ended it for today or ended the code, or nothing played for an hour
 function gpEnded(why){
   const c = GP.code, role = GP.role; GP.ws = null;
-  if (role === 'lead'){ gpStop(T('एक घंटे कुछ न चलनेसे सामूहिक पाठ समाप्त हुआ', 'Group paath ended after an hour with nothing playing'), 'end'); return; }
-  if (why === 'idle') gpStop(T('एक घंटे कुछ न चलनेसे सामूहिक पाठ समाप्त हुआ', 'Group paath ended after an hour with nothing playing'), '', c);
-  else if (why === 'code') gpStop(T('लीडरने यह सामूहिक पाठ समाप्त कर दिया', 'The leader has ended this group paath'));
-  else gpStop(T('आजका सामूहिक पाठ समाप्त हुआ। अगली बार भी यही कोड चलेगा।', 'Today\'s group paath has ended. The same code works next time.'));
+  if (role === 'lead'){ gpStop(ST('group_path_idle_end'), 'end'); return; }
+  if (why === 'idle') gpStop(ST('group_path_idle_end'), '', c);
+  else if (why === 'code') gpStop(ST('group_path_following_code_deleted'));
+  else gpStop(ST('group_path_following_ended'));
 }
 // the code is held by another leader: one this leader just chose ("choose another"), or its own kept code, let go after 15 days
 // unused and taken since (a new one, said so)
 function gpTaken(){
   const chosen = GP.chosen; GP.chosen = false; const m = GP.m;
   try { GP.ws && GP.ws.close(); } catch (e) {} GP.ws = null; GP.role = null; gpSave(); gpPut(GPM, null);
-  if (chosen){ const p = GP.prevCode; GP.prevCode = null; if (p) gpPut(GPM, p); gpStart('lead', p ? p.code : gpCode(), m); GP.edit = true; openSheet('<div id="gpBody"></div>'); gpUI(); gpJoinErr(T('यह कोड उपयोगमें है। दूसरा कोड चुनें।', 'This code is in use. Choose another.')); return; }
-  gpStart('lead', gpCode(), m); toast(T('आपका पिछला कोड समाप्त हो गया था। नया कोड: ', 'Your previous code had expired. New code: ') + gpFmt(GP.code));
+  if (chosen){ const p = GP.prevCode; GP.prevCode = null; if (p) gpPut(GPM, p); gpStart('lead', p ? p.code : gpCode(), m); GP.edit = true; openSheet('<div id="gpBody"></div>'); gpUI(); gpJoinErr(ST('group_path_lead_code_taken')); return; }
+  gpStart('lead', gpCode(), m); toast(ST('group_path_lead_code_expired') + gpFmt(GP.code));
 }
 // the recordings a following device was given for each work go back to its own choices (on leaving, or on a later start when
 // the sitting has lapsed)
@@ -3264,35 +3264,35 @@ function gpSheet(){
 }
 function gpUI(){
   const box = $('#gpBody'); if (!box) return;
-  const h = '<h2 class="gph">' + T('सामूहिक पाठ', 'Group paath') + '</h2>';
+  const h = '<h2 class="gph">' + ST('group_path_title') + '</h2>';
   if (GP.role === 'lead'){
     // ‹ Back while no one has joined this sitting (the owner: a Start tapped by mistake must undo, never trap): it ends the
     // sitting quietly, nobody to tell, and goes back to Join; once anyone has joined, End says what it does
     const undo = !GP.joined && !GP.n;
-    box.innerHTML = (undo ? '<div class="gptop"><button class="lnk gpback" id="gpLeadBack">‹ ' + T('वापस', 'Back') + '</button>' + h + '</div>' : h) + '<p class="gpi">' + T('बाकी लोग नीचे दिए QR कोड या कोडसे जुड़ें।', 'Others join with the QR code or code below.') + '</p>' +
-      '<div class="gpqr">' + qrSVG(gpLink(), T('जुड़नेका QR कोड', 'QR code to join')) + '</div>' +
+    box.innerHTML = (undo ? '<div class="gptop"><button class="lnk gpback" id="gpLeadBack">‹ ' + ST('common_back') + '</button>' + h + '</div>' : h) + '<p class="gpi">' + ST('group_path_lead_hint') + '</p>' +
+      '<div class="gpqr">' + qrSVG(gpLink(), ST('group_path_lead_qr')) + '</div>' +
       (GP.edit && gpNew()
-        ? '<div class="gpcoderow"><button class="gpshare gpl" id="gpEditNo" aria-label="' + T('रहने दें', 'Cancel') + '"><svg><use href="#i-x"/></svg></button><input class="gpcode gpcodein" id="gpOwn" inputmode="numeric" autocomplete="off" maxlength="7" value="' + gpFmt(GP.code) + '" aria-label="' + T('अपना 6 अंकोंका कोड', 'Your own 6-digit code') + '" aria-describedby="gpErr"><button class="gpshare" id="gpUse" aria-label="' + T('यह कोड लें', 'Use this code') + '"><svg><use href="#i-ok"/></svg></button></div><p class="gperr" id="gpErr" role="alert">' + esc(GP.err || '') + '</p>'
-        : '<div class="gpcoderow">' + (gpNew() ? '<button class="gpshare gpl" id="gpOwnCode" aria-label="' + T('अपना कोड चुनें', 'Choose your own code') + '"><svg><use href="#i-edit"/></svg></button>' : '<span></span>') + '<span class="gpcode">' + gpFmt(GP.code) + '</span><button class="gpshare" id="gpShare" aria-label="' + T('लिंक भेजें', 'Share the link') + '"><svg><use href="#i-share"/></svg></button></div>') +
-      '<p class="gpst">' + (GP.live ? gpCount() : T('जुड़ रहा है…', 'Connecting…')) + '</p>' +
-      '<div class="gpjoinv"><button class="btn ghost" id="gpEnd">' + (GP.n ? T('साथ चलनेवालोंको अलग करें', 'Disconnect followers') : T('सामूहिक पाठ समाप्त करें', 'End group paath')) + '</button></div>' +   // says what it does: with followers, it disconnects them   // ends today's group paath: followers go home, the code stays (the owner)
-      '<p class="small muted gpkeep">' + T('कोड ' + gpFmt(GP.code) + ' अगले सामूहिक पाठके लिए रहेगा · ', 'Code ' + gpFmt(GP.code) + ' is kept for the next group paath · ') + '<button class="lnk gpdel" id="gpEndCode">' + T('कोड हटाएँ', 'Delete code') + '</button></p>' +
-      '<div class="gpsw">' + sw('gpMode', T('साथ चलनेवाले डिवाइस भी ऑडियो चला सकें', 'Followers can also play audio'), '', GP.m === 'apart') + '</div>';
+        ? '<div class="gpcoderow"><button class="gpshare gpl" id="gpEditNo" aria-label="' + ST('common_cancel') + '"><svg><use href="#i-x"/></svg></button><input class="gpcode gpcodein" id="gpOwn" inputmode="numeric" autocomplete="off" maxlength="7" value="' + gpFmt(GP.code) + '" aria-label="' + ST('group_path_lead_own_code') + '" aria-describedby="gpErr"><button class="gpshare" id="gpUse" aria-label="' + ST('group_path_lead_use_code') + '"><svg><use href="#i-ok"/></svg></button></div><p class="gperr" id="gpErr" role="alert">' + esc(GP.err || '') + '</p>'
+        : '<div class="gpcoderow">' + (gpNew() ? '<button class="gpshare gpl" id="gpOwnCode" aria-label="' + ST('group_path_lead_choose_code') + '"><svg><use href="#i-edit"/></svg></button>' : '<span></span>') + '<span class="gpcode">' + gpFmt(GP.code) + '</span><button class="gpshare" id="gpShare" aria-label="' + ST('group_path_lead_share') + '"><svg><use href="#i-share"/></svg></button></div>') +
+      '<p class="gpst">' + (GP.live ? gpCount() : ST('common_connecting')) + '</p>' +
+      '<div class="gpjoinv"><button class="btn ghost" id="gpEnd">' + (GP.n ? ST('group_path_lead_disconnect') : ST('group_path_lead_end')) + '</button></div>' +   // says what it does: with followers, it disconnects them   // ends today's group paath: followers go home, the code stays (the owner)
+      '<p class="small muted gpkeep">' + ST('group_path_lead_code_kept', {code: gpFmt(GP.code)}) + '<button class="lnk gpdel" id="gpEndCode">' + ST('group_path_lead_delete_code') + '</button></p>' +
+      '<div class="gpsw">' + sw('gpMode', ST('group_path_lead_follower_audio'), '', GP.m === 'apart') + '</div>';
     if ($('#gpShare')) $('#gpShare').onclick = gpShare;
     if ($('#gpLeadBack')) $('#gpLeadBack').onclick = () => { gpStop(); GP.err = ''; gpUI(); };
     if ($('#gpOwnCode')) $('#gpOwnCode').onclick = () => { GP.edit = true; gpUI(); const i = $('#gpOwn'); i.focus(); i.select(); };
     if ($('#gpEditNo')) $('#gpEditNo').onclick = () => { GP.edit = false; GP.err = ''; gpUI(); };
     if ($('#gpUse')){ const use = () => gpOwnCode(($('#gpOwn').value || '').replace(/\D/g, '')); $('#gpUse').onclick = use; $('#gpOwn').onkeydown = e => { if (e.key === 'Enter') use(); }; gpDigits($('#gpOwn'), $('#gpUse')); }
     $('#gpMode').onchange = e => gpSetMode(e.target.checked ? 'apart' : 'room');
-    $('#gpEnd').onclick = () => { const had = GP.n; closeSheet(); gpStop(); toast(had ? T('साथ चलनेवाले अलग किए गए', 'Followers disconnected') : T('सामूहिक पाठ समाप्त हुआ', 'Group paath ended')); };
-    $('#gpEndCode').onclick = () => askYes(T('कोड ' + gpFmt(GP.code) + ' हटाएँ? इसका लिंक और QR कोड काम करना बंद कर देंगे।', 'Delete code ' + gpFmt(GP.code) + '? Its link and QR code will stop working.'), T('कोड हटाएँ', 'Delete code'), () => { gpStop('', 'code'); toast(T('कोड हटाया गया', 'Code deleted')); });
+    $('#gpEnd').onclick = () => { const had = GP.n; closeSheet(); gpStop(); toast(had ? ST('group_path_lead_disconnected') : ST('group_path_lead_ended')); };
+    $('#gpEndCode').onclick = () => askYes(ST('group_path_lead_delete_code_question', {code: gpFmt(GP.code)}), ST('group_path_lead_delete_code'), () => { gpStop('', 'code'); toast(ST('group_path_lead_code_deleted')); });
     return;
   }
   if (GP.role === 'follow'){
     box.innerHTML = h + '<div class="gpcode">' + gpFmt(GP.code) + '</div><p class="gpst"></p>' +
-      '<p class="gpi">' + (GP.hear ? T('ऑडियो इस डिवाइसपर भी चलता है।', 'Audio plays on this device too.') : T('ऑडियो केवल लीडरके डिवाइसपर चलता है।', 'Audio plays only on the leader\'s device.')) + '</p>' +
-      '<div class="acts gpacts">' + (GP.m === 'apart' ? '<button class="btn" id="gpSound">' + (GP.hear ? T('बिना ऑडियो साथ चलें', 'Follow without audio') : T('ऑडियोके साथ चलें', 'Follow with audio')) + '</button>' : '') +
-      '<button class="btn ghost" id="gpLeave">' + T('पाठ छोड़ें', 'Leave') + '</button></div>';
+      '<p class="gpi">' + (GP.hear ? ST('group_path_following_audio_here') : ST('group_path_following_audio_leader_note')) + '</p>' +
+      '<div class="acts gpacts">' + (GP.m === 'apart' ? '<button class="btn" id="gpSound">' + (GP.hear ? ST('group_path_following_without_audio') : ST('group_path_following_with_audio')) + '</button>' : '') +
+      '<button class="btn ghost" id="gpLeave">' + ST('group_path_following_leave') + '</button></div>';
     gpStLine($('#gpBody .gpst'));
     if ($('#gpSound')) $('#gpSound').onclick = () => gpHear(!GP.hear);
     $('#gpLeave').onclick = () => { closeSheet(); gpLeave(); };
@@ -3303,10 +3303,10 @@ function gpUI(){
   // code with its setting, a new one in a room, the safer default; the leader's toggle opens it), with ‹ Back until
   // someone joins. A group paath starts anywhere, the library too: followers wait until the leader plays.
   const mine = gpMine(), last = gpLast();
-  box.innerHTML = '<div class="gptop">' + h + '</div><div class="gpstep"><p class="gpi">' + T('कोई और जो सामूहिक पाठ चला रहा है, उससे जुड़ें।', 'Join the paath someone is leading.') + '</p>' +
-    '<div class="gpjoinv"><input id="gpIn" inputmode="numeric" autocomplete="off" maxlength="7" value="' + (last ? gpFmt(last) : '') + '" placeholder="' + T('6 अंकोंका कोड डालें', 'Enter the 6-digit code') + '" aria-label="' + T('लीडरका 6 अंकोंका कोड', 'The leader\'s 6-digit code') + '" aria-describedby="gpErr">' +
-    '<p class="gperr" id="gpErr" role="alert">' + esc(GP.err || '') + '</p><button class="btn" id="gpJoin">' + T('जुड़ें', 'Join') + '</button></div>' +
-    '<div class="gpor"><span></span>' + T('या', 'or') + '<span></span></div><button class="lnk gplead" id="gpGoStart">' + T('इस डिवाइससे सामूहिक पाठ चलाएँ', 'Lead a group paath from this device') + '</button></div>';
+  box.innerHTML = '<div class="gptop">' + h + '</div><div class="gpstep"><p class="gpi">' + ST('group_path_join_hint') + '</p>' +
+    '<div class="gpjoinv"><input id="gpIn" inputmode="numeric" autocomplete="off" maxlength="7" value="' + (last ? gpFmt(last) : '') + '" placeholder="' + ST('group_path_join_placeholder') + '" aria-label="' + ST('group_path_join_code_label') + '" aria-describedby="gpErr">' +
+    '<p class="gperr" id="gpErr" role="alert">' + esc(GP.err || '') + '</p><button class="btn" id="gpJoin">' + ST('group_path_join_button') + '</button></div>' +
+    '<div class="gpor"><span></span>' + ST('group_path_join_or') + '<span></span></div><button class="lnk gplead" id="gpGoStart">' + ST('group_path_join_lead') + '</button></div>';
   const join = () => gpTryJoin(($('#gpIn').value || '').replace(/\D/g, ''));
   $('#gpJoin').onclick = join; $('#gpIn').onkeydown = e => { if (e.key === 'Enter') join(); };
   gpDigits($('#gpIn'), $('#gpJoin'));
@@ -3322,14 +3322,14 @@ function gpDigits(inp, btn){
 }
 function gpJoinErr(msg){ GP.err = msg; const e = $('#gpErr'), i = $('#gpIn') || $('#gpOwn'); if (e) e.textContent = msg; if (i) i.classList.toggle('bad', !!msg); }   // kept in GP.err: a redraw (a reconnection) keeps it
 async function gpTryJoin(c){
-  if (c.length !== 6){ gpJoinErr(T('6 अंकोंका कोड डालें।', 'Enter the 6-digit code.')); return; }
-  const own = gpMine(); if (own && own.code === c){ gpJoinErr(T('यह आपका अपना कोड है। इसे चलानेके लिए नीचे “इस डिवाइससे सामूहिक पाठ चलाएँ” चुनें।', 'This is your own code. To use it, choose Lead a group paath from this device below.')); return; }
-  const b = $('#gpJoin'); if (b) b.disabled = true; gpJoinErr(''); const st = $('#gpErr'); if (st) st.textContent = T('जाँच रहे हैं…', 'Checking…');
+  if (c.length !== 6){ gpJoinErr(ST('group_path_code_needed')); return; }
+  const own = gpMine(); if (own && own.code === c){ gpJoinErr(ST('group_path_join_own_code')); return; }
+  const b = $('#gpJoin'); if (b) b.disabled = true; gpJoinErr(''); const st = $('#gpErr'); if (st) st.textContent = ST('group_path_join_checking');
   const r = await gpProbe(c); if (b) b.disabled = false;
   if (!$('#gpBody')) return;   // the sheet was closed meanwhile
   if (r === 'ok'){ closeSheet(); gpStart('follow', c); return; }
-  if (r === 'none'){ if (gpLast() === c) gpPut(GPJ, null); gpJoinErr(T('इस कोडसे कोई सामूहिक पाठ नहीं। अंक जाँचें।', 'No group paath with this code. Check the number.')); if ($('#gpIn')) $('#gpIn').focus(); return; }
-  gpJoinErr(T('जुड़ नहीं सके। इंटरनेट जाँचकर फिर कोशिश करें।', 'Could not connect. Check the internet and try again.'));
+  if (r === 'none'){ if (gpLast() === c) gpPut(GPJ, null); gpJoinErr(ST('group_path_join_no_code')); if ($('#gpIn')) $('#gpIn').focus(); return; }
+  gpJoinErr(ST('group_path_join_failed'));
 }
 // ask the relay whether a group paath holds this code: 'ok' (one is there, started or waiting for its leader), 'none' (no
 // leader holds it), or 'error' (the relay could not be reached in 8 s)
@@ -3343,10 +3343,10 @@ function gpProbe(c){
   });
 }
 async function gpShare(){
-  const link = gpLink(), text = T('सामूहिक पाठसे जुड़ें: ', 'Join the group paath: ') + link;
+  const link = gpLink(), text = ST('group_path_lead_share_text') + link;
   if (NATIVE){ nativeSend({type: 'share', text}); return; }   // the iPhone app: the phone's own share sheet
-  try { if (navigator.share){ await navigator.share({title: T('सामूहिक पाठ', 'Group paath'), text}); return; } } catch (e) { if (e && e.name === 'AbortError') return; }
-  try { await navigator.clipboard.writeText(link); toast(T('लिंक कॉपी हुआ', 'Link copied')); } catch (e) { toast(link); }
+  try { if (navigator.share){ await navigator.share({title: ST('group_path_title'), text}); return; } } catch (e) { if (e && e.name === 'AbortError') return; }
+  try { await navigator.clipboard.writeText(link); toast(ST('common_link_copied')); } catch (e) { toast(link); }
 }
 // a link with ?join=<code> joins at once (the code leaves the address bar); a refresh or a short absence (30 minutes) keeps the
 // device in the sitting it was in; after longer it is the normal app again, with "Join again" under ☰ (the owner: nothing
@@ -3429,7 +3429,7 @@ function qrSVG(text, label){ const M = qrMatrix(text), N = M.length; let d = '';
   if (!S.settings.lightDefault){ if (S.settings.theme === 'auto') S.settings.theme = 'light'; S.settings.lightDefault = 1; save(); }
   applyTheme(); applyLang(); applyRecite(); syncLayers(); applyTiming();
   showSalute('');   // starting or refreshing: no greeting (it belongs to opening a work from the library)
-  try { LIB = await getJSON('index'); } catch (e) { $('#loading').textContent = T('डेटा नहीं खुल सका। इंटरनेट जाँचकर फिर कोशिश करें।', 'Could not load the data. Check the internet and try again.'); return; }
+  try { LIB = await getJSON('index'); } catch (e) { $('#loading').textContent = ST('offline_load_failed'); return; }
   // one app per tradition: ?app=<id> shows only the shelves library/apps.json lists for that app
   // (the Hindu app also carries the Sukhmani Sahib). The address keeps it while you move around; changing the list
   // needs no app update. Without ?app the website shows the whole library.

@@ -18,14 +18,14 @@ if not os.path.isdir(nd): nd = lt = F + '/'
 DEVR = 'U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+25CC,U+A830-A839,U+A8E0-A8FF'
 GURR = 'U+0A00-0A7F,U+200C-200D,U+25CC'   # Gurmukhi (Gurbani)
 LX = 'U+0100-024F,U+1E00-1EFF,U+0300-036F'
-FONTS = [('NSDev', nd + 'noto-serif-devanagari-devanagari-400-normal.woff2', 400, 'normal', DEVR), ('NSDev', nd + 'noto-serif-devanagari-devanagari-700-normal.woff2', 700, 'normal', DEVR),
+FONTS = [('NSDev', nd + 'noto-serif-devanagari-devanagari-400-normal.woff2', 400, 'normal', DEVR), ('NSDev', nd + 'noto-serif-devanagari-devanagari-600-normal.woff2', 600, 'normal', DEVR), ('NSDev', nd + 'noto-serif-devanagari-devanagari-700-normal.woff2', 700, 'normal', DEVR),
          ('NSDev', lt + 'literata-latin-400-normal.woff2', 400, 'normal', 'U+0000-00FF,U+2000-206F'), ('NSDev', lt + 'literata-latin-600-normal.woff2', 700, 'normal', 'U+0000-00FF,U+2000-206F'),
          ('Literata', lt + 'literata-latin-400-normal.woff2', 400, 'normal', None), ('Literata', lt + 'literata-latin-ext-400-normal.woff2', 400, 'normal', LX),
          ('Literata', lt + 'literata-latin-400-italic.woff2', 400, 'italic', None), ('Literata', lt + 'literata-latin-ext-400-italic.woff2', 400, 'italic', LX),
          ('TrLat', F + '/gentium-tr-italic.woff2', 400, 'italic', None), ('TrLat', F + '/gentium-tr-regular.woff2', 400, 'normal', None),
          ('Literata', lt + 'literata-latin-600-normal.woff2', 600, 'normal', None), ('Literata', lt + 'literata-latin-ext-600-normal.woff2', 600, 'normal', LX),
-         ('NSDev', F + '/noto-serif-gurmukhi-gurmukhi-400-normal.woff2', 400, 'normal', GURR), ('NSDev', F + '/noto-serif-gurmukhi-gurmukhi-700-normal.woff2', 700, 'normal', GURR),
-         ('Literata', F + '/noto-serif-gurmukhi-gurmukhi-400-normal.woff2', 400, 'normal', GURR), ('Literata', F + '/noto-serif-gurmukhi-gurmukhi-700-normal.woff2', 600, 'normal', GURR),
+         ('NSDev', F + '/noto-serif-gurmukhi-gurmukhi-400-normal.woff2', 400, 'normal', GURR), ('NSDev', F + '/noto-serif-gurmukhi-gurmukhi-600-normal.woff2', 600, 'normal', GURR), ('NSDev', F + '/noto-serif-gurmukhi-gurmukhi-700-normal.woff2', 700, 'normal', GURR),
+         ('Literata', F + '/noto-serif-gurmukhi-gurmukhi-400-normal.woff2', 400, 'normal', GURR), ('Literata', F + '/noto-serif-gurmukhi-gurmukhi-600-normal.woff2', 600, 'normal', GURR),
          # Vedic text (svara marks): Tiro Devanagari Sanskrit draws the svarita ॑ as a clear stroke; Noto's looks like an anusvāra at bold
          ('Vedic', F + '/tiro-devanagari-sanskrit-devanagari-400-normal.woff2', 400, 'normal', None)]
 # Hindi (Devanagari in NSDev, the meanings and the labels) is drawn 20% larger than its size, so it looks as large as the English
@@ -62,13 +62,70 @@ SHARE = json.load(open(os.path.join(ROOT, 'apps', 'app.json'))).get('share', '')
 if SHARE and not re.fullmatch(r'https://[A-Za-z0-9.-]+', SHARE): sys.exit('APP PROBLEM: apps/app.json → "share" must be https://<host> (tools/share/README.md)')
 if app.count("'%SHARE_URL%'") != 1: sys.exit('APP PROBLEM: tools/site/app.js must hold the placeholder \'%SHARE_URL%\' once')
 app = app.replace("'%SHARE_URL%'", json.dumps(SHARE))
+# ---------- the app's fixed texts (docs/PLAYBOOK.md §7): tools/site/strings.json ----------
+# "places": the app's places, approved by the owner (id, Hindi, English, what it is, parent); "strings": every fixed text
+# the reader sees or hears, one key each, {"hi", "en", "used": [place ids]}; "allow_same_en": keys whose English is alike
+# but whose Hindi differs, each with its reason. Checked here; the app gets them as one constant, STR.
+STRINGS = json.load(open(os.path.join(HERE, 'strings.json'), encoding='utf-8'))
+PLACES, STRS = STRINGS['places'], STRINGS['strings']
+def _strings_problems():
+    bad = []
+    for p, v in PLACES.items():
+        if not re.fullmatch(r'[a-z]+(_[a-z]+)*', p): bad.append(f'place "{p}": its id is not lower-case words joined by _')
+        if not (v.get('hi') and v.get('en') and v.get('is')): bad.append(f'place "{p}": it needs hi, en and is')
+        if v.get('parent') and v['parent'] not in PLACES: bad.append(f'place "{p}": its parent "{v["parent"]}" is not a place')
+    for k, v in STRS.items():
+        if not re.fullmatch(r'[a-z]+(_[a-z0-9]+)*', k): bad.append(f'"{k}": a key is lower-case whole words joined by _')
+        for l in ('hi', 'en'):
+            if not isinstance(v.get(l), str) or not v[l]: bad.append(f'"{k}": it has no {l}')
+        used = v.get('used') or []
+        if not used: bad.append(f'"{k}": "used" names no place')
+        for u in used:
+            if u not in PLACES: bad.append(f'"{k}": used in "{u}", which is not a place (a new place is added to "places" first, with the owner\'s approval)')
+        if not any(k.startswith(u + '_') for u in used + ['common']): bad.append(f'"{k}": its key begins with none of its places ({", ".join(used)}) nor common_')
+        if isinstance(v.get('hi'), str) and isinstance(v.get('en'), str) and sorted(re.findall(r'\{(\w+)\}', v['hi'])) != sorted(re.findall(r'\{(\w+)\}', v['en'])):
+            bad.append(f'"{k}": its Hindi and English have different {{slots}}')
+    allowed = [set(a['keys']) for a in STRINGS.get('allow_same_en', []) if a.get('why')]
+    by_en, by_both = {}, {}
+    for k, v in STRS.items():
+        by_en.setdefault(v.get('en'), []).append(k); by_both.setdefault((v.get('hi'), v.get('en')), []).append(k)
+    for (hi, en), ks in by_both.items():
+        if len(ks) > 1: bad.append(f'{", ".join(ks)}: one text under two keys ("{en}"): keep one, as common_… if it is used in several places')
+    for en, ks in by_en.items():
+        his = {STRS[k]['hi'] for k in ks}
+        if len(his) > 1 and not any(set(ks) <= a for a in allowed): bad.append(f'{", ".join(ks)}: the same English "{en}" with different Hindi; make them one, or list them in "allow_same_en" with the reason')
+    # every key the app names is in the file, and every key in the file is named by the app (ST/STN/SP('key'), a key as a
+    # string in a table of keys, data-s / data-s-ph / data-s-aria in the template)
+    named = set(re.findall(r"\b(?:ST|STN|SP)\(\s*'([^']+)'", app)) | set(re.findall(r'data-s(?:-ph|-aria)?="([^"]+)"', tpl))
+    lits = set(re.findall(r"'([a-z][a-z0-9_]*)'", app))
+    stn = set(re.findall(r"\bSTN\(\s*'([^']+)'", app))
+    for k in sorted(named - set(STRS)): bad.append(f'"{k}": the app names this key, but strings.json does not have it')
+    for k in sorted(STRS):
+        if k not in named and k not in lits and not (k.endswith('_one') and k[:-4] in stn): bad.append(f'"{k}": strings.json has this key, but the app never names it')
+    # no fixed words outside strings.json: no T('…', '…') of two literals in app.js, no data-en in the template
+    if re.search(r"(?<![\w$.])T\(\s*(['\"])(?:(?!\1)[^\\]|\\.)*\1\s*,\s*(['\"])(?:(?!\2)[^\\]|\\.)*\2\s*\)", app): bad.append('app.js holds T(\'…\', \'…\') with fixed words: put them in strings.json and use ST(\'<key>\')')
+    if re.search(r'data-en(-aria|-ph)?=', tpl): bad.append('index_template.html holds data-en: use data-s="<key>" (data-s-ph, data-s-aria)')
+    return bad
+_bad = _strings_problems()
+if _bad: sys.exit('STRINGS PROBLEM (tools/site/strings.json, docs/PLAYBOOK.md §7):\n  ' + '\n  '.join(_bad[:40]) + (f'\n  … and {len(_bad) - 40} more' if len(_bad) > 40 else ''))
+if app.count("'%STRINGS%'") != 1: sys.exit('APP PROBLEM: tools/site/app.js must hold the placeholder \'%STRINGS%\' once')
+app = app.replace("'%STRINGS%'", json.dumps({k: {'hi': v['hi'], 'en': v['en']} for k, v in sorted(STRS.items())}, ensure_ascii=False, separators=(',', ':')))
+# docs/GLOSSARY.md › The app's places: made from strings.json › places, between its markers; never edited by hand
+_GL = os.path.join(ROOT, 'docs', 'GLOSSARY.md'); _gl = open(_GL, encoding='utf-8').read()
+_A, _Z = '<!-- places: made by tools/site/build.py from tools/site/strings.json; do not edit -->', '<!-- /places -->'
+# a place's display name: its parent's and its own, "Reader › Verse menu" (never written by hand)
+PLACE_NAME = lambda p, l: (PLACE_NAME(PLACES[p]['parent'], l) + ' › ' if PLACES[p].get('parent') else '') + PLACES[p][l]
+_rows = '\n'.join(f'| `{p}` | {PLACE_NAME(p, "en")} | {PLACE_NAME(p, "hi")} | {v["is"]} |' for p, v in PLACES.items())
+_sec = _A + '\n| Place | English | Hindi | What it is |\n|---|---|---|---|\n' + _rows + '\n' + _Z
+if _A not in _gl or _Z not in _gl: sys.exit('APP PROBLEM: docs/GLOSSARY.md lacks the markers of "The app\'s places"')
+_new = _gl[:_gl.index(_A)] + _sec + _gl[_gl.index(_Z) + len(_Z):]
+if _new != _gl: open(_GL, 'w', encoding='utf-8').write(_new)
 # the app must at least parse: a syntax error would leave every reader with a blank page
 import subprocess
 r = subprocess.run(['node', '--check', os.path.join(HERE, 'app.js')], capture_output=True, text=True)
 if r.returncode: sys.exit('APP PROBLEM: tools/site/app.js does not parse\n' + r.stderr)
-# one word for one thing (docs/PLAYBOOK.md §7): the app's English labels (the second half of each T('…', '…'), and the
-# template's data-en) never say "translation" (a meaning), "listen" or "hear" (play; "to hear" names the to-hear list), "text" (a verse) or "colophon"
-_labels = re.findall(r"T\(\s*'(?:[^'\\]|\\.)*'\s*,\s*'((?:[^'\\]|\\.)*)'", app) + re.findall(r'data-en="([^"]*)"', tpl)
+# one word for one thing (docs/PLAYBOOK.md §7): the app's English labels (strings.json) never say "translation" (a meaning), "listen" or "hear" (play; "to hear" names the to-hear list), "text" (a verse) or "colophon"
+_labels = [v['en'] for v in STRS.values()]
 _bad = sorted({l for l in _labels if re.search(r'\btranslat|\bcolophon', l, re.I) or (len(l.split()) <= 4 and re.search(r'\b(listen|hear|text)\b', re.sub(r'\bto hear\b', '', l, flags=re.I), re.I))})
 if _bad: sys.exit('APP PROBLEM: labels outside the vocabulary of docs/PLAYBOOK.md §7 (meaning, play, verse, closing words): ' + '; '.join(_bad[:5]))
 # ---------- website ----------

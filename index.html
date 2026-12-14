@@ -7,7 +7,7 @@
 <meta name="theme-color" content="#2B3A8C">
 <title>शास्त्र · Scriptures</title>
 <meta property="og:type" content="website"><meta property="og:site_name" content="शास्त्र · Scriptures"><meta property="og:title" content="शास्त्र · Scriptures"><meta property="og:description" content="Shri Ramcharitmanas, Vedas, Puranas, Upanishads, Gurbani"><meta property="og:image" content="https://scriptures.craadle.org/app/share-card.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:url" content="https://scriptures.craadle.org/"><meta name="description" content="Shri Ramcharitmanas, Vedas, Puranas, Upanishads, Gurbani"><link rel="canonical" href="https://scriptures.craadle.org/">
-<link rel="manifest" href="manifest.json"><link rel="icon" href="app/icon.svg"><link rel="apple-touch-icon" href="app/apple-touch-icon.png"><link rel="stylesheet" href="app/fonts.css?v=7f364d92c8"><link rel="stylesheet" href="app/style.css?v=7cc11369fc">
+<link rel="manifest" href="manifest.json"><link rel="icon" href="app/icon.svg"><link rel="apple-touch-icon" href="app/apple-touch-icon.png"><link rel="stylesheet" href="app/fonts.css?v=71138a3eb0"><link rel="stylesheet" href="app/style.css?v=007e91e345">
 
 </head>
 <body>
@@ -47,13 +47,13 @@
 <section id="library" class="view on">
  <div class="bar"><div class="wrap">
   <nav class="crumbrow" id="libCrumbs"></nav>
-  <div class="sz"><button class="szm" aria-label="छोटा अक्षर" data-en-aria="Smaller letters">A<sup>−</sup></button><button class="szp" aria-label="बड़ा अक्षर" data-en-aria="Larger letters">A<sup>+</sup></button></div>
-  <div class="lyr uilang"><button data-u="hi">हिं</button><button data-u="en" class="lat">En</button></div>
-  <button class="ib hsearch" id="libSearchBtn" aria-label="खोजें" data-en-aria="Search"><svg><use href="#i-search"/></svg></button>
-  <button class="ib hmenu" id="libMenu" aria-label="मेनू" data-en-aria="Menu"><svg><use href="#i-menu"/></svg></button>
+  <div class="sz"><button class="szm" data-s-aria="header_letter_smaller">A<sup>−</sup></button><button class="szp" data-s-aria="header_letter_larger">A<sup>+</sup></button></div>
+  <div class="lyr uilang"><button data-u="hi" data-s="header_language_hindi"></button><button data-u="en" class="lat" data-s="header_language_english"></button></div>
+  <button class="ib hsearch" id="libSearchBtn" data-s-aria="header_search"><svg><use href="#i-search"/></svg></button>
+  <button class="ib hmenu" id="libMenu" data-s-aria="header_menu"><svg><use href="#i-menu"/></svg></button>
  </div></div>
  <div class="wrap zoomable">
-  <div class="hero"><h1 id="libTitle" data-en="Library">पुस्तकालय</h1><p id="libSub" class="libsub"></p></div>
+  <div class="hero"><h1 id="libTitle" data-s="library_title"></h1><p id="libSub" class="libsub"></p></div>
   <ul class="list" id="libList"></ul>
   <div style="height:40px"></div>
  </div>
@@ -62,15 +62,15 @@
 <!-- HOME (one work) -->
 <section id="home" class="view">
  <div class="bar"><div class="wrap">
-  <button class="ib hback" id="hLib" aria-label="वापस" data-en-aria="Back"><svg><use href="#i-back"/></svg></button>
+  <button class="ib hback" id="hLib" data-s-aria="common_back"><svg><use href="#i-back"/></svg></button>
   <span class="grow"></span>
-  <div class="sz"><button class="szm" aria-label="छोटा अक्षर" data-en-aria="Smaller letters">A<sup>−</sup></button><button class="szp" aria-label="बड़ा अक्षर" data-en-aria="Larger letters">A<sup>+</sup></button></div>
-  <div class="lyr uilang"><button data-u="hi">हिं</button><button data-u="en" class="lat">En</button></div>
-  <button class="ib hsearch" id="hSearch" aria-label="खोजें" data-en-aria="Search"><svg><use href="#i-search"/></svg></button>
-  <button class="ib hmenu" id="hMenu" aria-label="मेनू" data-en-aria="Menu"><svg><use href="#i-menu"/></svg></button>
+  <div class="sz"><button class="szm" data-s-aria="header_letter_smaller">A<sup>−</sup></button><button class="szp" data-s-aria="header_letter_larger">A<sup>+</sup></button></div>
+  <div class="lyr uilang"><button data-u="hi" data-s="header_language_hindi"></button><button data-u="en" class="lat" data-s="header_language_english"></button></div>
+  <button class="ib hsearch" id="hSearch" data-s-aria="header_search"><svg><use href="#i-search"/></svg></button>
+  <button class="ib hmenu" id="hMenu" data-s-aria="header_menu"><svg><use href="#i-menu"/></svg></button>
  </div></div>
  <div class="wrap zoomable">
-  <div class="hero"><h1 id="hTitle"></h1><p class="hsubrow"><span id="hSub"></span></p><p class="hintro" id="hIntro"></p><button class="habout" id="hAbout"><span data-en="About this work ›">इस ग्रन्थके बारेमें ›</span></button><div class="heroacts"><span id="contCard"></span><button class="btn playall" id="hPlayAll" hidden><span><svg><use href="#i-play"/></svg><span data-en="Play all">सम्पूर्ण पाठ सुनें</span></span><small id="hPlayT"></small></button></div><p class="contat" id="contAt" hidden></p></div>
+  <div class="hero"><h1 id="hTitle"></h1><p class="hsubrow"><span id="hSub"></span></p><p class="hintro" id="hIntro"></p><button class="habout" id="hAbout"><span data-s="work_page_about"></span></button><div class="heroacts"><span id="contCard"></span><button class="btn playall" id="hPlayAll" hidden><span><svg><use href="#i-play"/></svg><span data-s="work_page_play_all"></span></span><small id="hPlayT"></small></button></div><p class="contat" id="contAt" hidden></p></div>
   <div class="seg" id="orgSeg"></div>
   <ul class="list" id="orgList"></ul>
   <div style="height:40px"></div>
@@ -80,12 +80,12 @@
 <!-- READER -->
 <section id="reader" class="view">
  <div class="bar"><div class="wrap">
-  <button class="ib hback" id="rBack" aria-label="वापस" data-en-aria="Back"><svg><use href="#i-back"/></svg></button>
+  <button class="ib hback" id="rBack" data-s-aria="common_back"><svg><use href="#i-back"/></svg></button>
   <span class="grow"></span>
-  <div class="sz"><button class="szm" id="rSmaller" aria-label="छोटा अक्षर" data-en-aria="Smaller letters">A<sup>−</sup></button><button class="szp" id="rBigger" aria-label="बड़ा अक्षर" data-en-aria="Larger letters">A<sup>+</sup></button></div>
-  <div class="lyr layers" id="rLayers"><button data-l="h">हिं</button><button data-l="e" class="lat">En</button><button data-l="w">शब्द</button><button data-l="r" class="lrec" aria-label="पाठ मोड" data-en-aria="Recitation mode" title="पाठ मोड"><svg><use href="#i-recite"/></svg></button></div>
-  <button class="ib hsearch" id="rSearch" aria-label="खोजें" data-en-aria="Search"><svg><use href="#i-search"/></svg></button>
-  <button class="ib hmenu" id="rMore" aria-label="मेनू" data-en-aria="Menu"><svg><use href="#i-menu"/></svg></button>
+  <div class="sz"><button class="szm" id="rSmaller" data-s-aria="header_letter_smaller">A<sup>−</sup></button><button class="szp" id="rBigger" data-s-aria="header_letter_larger">A<sup>+</sup></button></div>
+  <div class="lyr layers" id="rLayers"><button data-l="h">हिं</button><button data-l="e" class="lat">En</button><button data-l="w" data-s="header_word"></button><button data-l="r" class="lrec" data-s-aria="reader_recitation_mode" title=""><svg><use href="#i-recite"/></svg></button></div>
+  <button class="ib hsearch" id="rSearch" data-s-aria="header_search"><svg><use href="#i-search"/></svg></button>
+  <button class="ib hmenu" id="rMore" data-s-aria="header_menu"><svg><use href="#i-menu"/></svg></button>
  </div></div>
  <div class="wrap" id="rBody"></div>
  <div class="navbar"><div class="wrap">
@@ -97,71 +97,71 @@
 <div id="player" class="player" hidden><div id="pLine" class="pline" lang="pa" hidden></div><div class="pbar"><span id="pProg"></span></div><div class="wrap pwrap">
   <div class="ytw"><div id="ytBox"></div></div>
   <div class="pside">
-   <div class="ptop"><span class="pchips"><button class="ploop" id="pLoop" aria-label="दोहराव" data-en-aria="Repeat" aria-pressed="false"><svg><use href="#i-loop"/></svg></button><button class="prate" id="pRate" aria-label="गति" data-en-aria="Speed">1×</button></span><button class="ib" id="pClose" aria-label="बंद करें" data-en-aria="Stop"><svg><use href="#i-x"/></svg></button></div>
-   <div class="ptime"><button class="ptohear" id="pToHear" hidden aria-label="अगला जो सुनना है" data-en-aria="Next to hear"></button><button class="pstep" id="pStep" hidden aria-label="समयका क़दम" data-en-aria="Step">±0.5 s</button></div>
+   <div class="ptop"><span class="pchips"><button class="ploop" id="pLoop" data-s-aria="player_repeat" aria-pressed="false"><svg><use href="#i-loop"/></svg></button><button class="prate" id="pRate" data-s-aria="player_speed_button">1×</button></span><button class="ib" id="pClose" data-s-aria="player_stop"><svg><use href="#i-x"/></svg></button></div>
+   <div class="ptime"><button class="ptohear" id="pToHear" hidden data-s-aria="timing_next_to_hear"></button><button class="pstep" id="pStep" hidden data-s-aria="timing_step">±0.5 s</button></div>
    <button class="pinfo" id="pInfo"><b id="pVerse"></b><small id="pTrack" class="lat"></small></button>
    <div class="pctl">
-    <button class="ib" id="pPrev" aria-label="पिछला पद" data-en-aria="Previous verse"><svg><use href="#i-prev"/></svg></button>
-    <button class="ib pmain" id="pPlay" aria-label="सुनें या रोकें" data-en-aria="Play or pause"><svg><use href="#i-pause"/></svg></button>
-    <button class="ib" id="pNext" aria-label="अगला पद" data-en-aria="Next verse"><svg><use href="#i-next"/></svg></button>
+    <button class="ib" id="pPrev" data-s-aria="player_previous_verse"><svg><use href="#i-prev"/></svg></button>
+    <button class="ib pmain" id="pPlay" data-s-aria="player_play_pause"><svg><use href="#i-pause"/></svg></button>
+    <button class="ib" id="pNext" data-s-aria="player_next_verse"><svg><use href="#i-next"/></svg></button>
    </div>
   </div>
 </div></div>
 <!-- SEARCH -->
 <section id="search" class="view">
  <div class="bar"><div class="wrap">
-  <button class="ib" data-back aria-label="वापस" data-en-aria="Back"><svg><use href="#i-back"/></svg></button>
+  <button class="ib" data-back data-s-aria="common_back"><svg><use href="#i-back"/></svg></button>
   <input id="q" type="search" autocomplete="off" style="flex:1">
-  <button class="ib hmenu" data-hmenu aria-label="मेनू" data-en-aria="Menu"><svg><use href="#i-menu"/></svg></button>
+  <button class="ib hmenu" data-hmenu data-s-aria="header_menu"><svg><use href="#i-menu"/></svg></button>
  </div></div>
  <div class="wrap">
   <div class="scope" id="sIn" hidden></div>
   <div class="scope" id="scope">
-   <button class="chip on" data-s="v" data-en="Verses">पद</button><button class="chip on" data-s="h" data-en="Hindi meaning">हिंदी अर्थ</button><button class="chip on" data-s="e" data-en="English meaning">अंग्रेज़ी अर्थ</button><button class="chip on" data-s="pa" data-en="Punjabi meaning" hidden>पंजाबी अर्थ</button><button class="chip on" data-s="n" data-en="My notes">मेरी टिप्पणियाँ</button>
+   <button class="chip on" data-scope="v" data-s="search_work_verse"></button><button class="chip on" data-scope="h" data-s="common_hindi_meaning"></button><button class="chip on" data-scope="e" data-s="common_english_meaning"></button><button class="chip on" data-scope="pa" data-s="search_work_punjabi_meaning" hidden></button><button class="chip on" data-scope="n" data-s="search_work_my_note"></button>
   </div>
-  <div id="sRes" class="zoomable"><div class="empty" data-en="Type a word or a line.">कोई शब्द या पंक्ति लिखें।</div></div>
+  <div id="sRes" class="zoomable"><div class="empty" data-s="search_work_hint"></div></div>
  </div>
 </section>
 
 <!-- BOOKMARKS -->
 <section id="bookmarks" class="view">
- <div class="bar"><div class="wrap"><button class="ib hback" data-back aria-label="वापस" data-en-aria="Back"><svg><use href="#i-back"/></svg></button><span class="grow"></span><div class="sz"><button class="szm" aria-label="छोटा अक्षर" data-en-aria="Smaller letters">A<sup>−</sup></button><button class="szp" aria-label="बड़ा अक्षर" data-en-aria="Larger letters">A<sup>+</sup></button></div><div class="lyr uilang"><button data-u="hi">हिं</button><button data-u="en" class="lat">En</button></div><button class="ib hsearch" data-hsearch aria-label="खोजें" data-en-aria="Search"><svg><use href="#i-search"/></svg></button><button class="ib hmenu" data-hmenu aria-label="मेनू" data-en-aria="Menu"><svg><use href="#i-menu"/></svg></button></div></div>
- <div class="wrap"><div class="hero ptitle"><h1 data-en="Bookmarks &amp; notes">बुकमार्क और टिप्पणियाँ</h1></div></div>
+ <div class="bar"><div class="wrap"><button class="ib hback" data-back data-s-aria="common_back"><svg><use href="#i-back"/></svg></button><span class="grow"></span><div class="sz"><button class="szm" data-s-aria="header_letter_smaller">A<sup>−</sup></button><button class="szp" data-s-aria="header_letter_larger">A<sup>+</sup></button></div><div class="lyr uilang"><button data-u="hi" data-s="header_language_hindi"></button><button data-u="en" class="lat" data-s="header_language_english"></button></div><button class="ib hsearch" data-hsearch data-s-aria="header_search"><svg><use href="#i-search"/></svg></button><button class="ib hmenu" data-hmenu data-s-aria="header_menu"><svg><use href="#i-menu"/></svg></button></div></div>
+ <div class="wrap"><div class="hero ptitle"><h1 data-s="bookmarks_title"></h1></div></div>
  <div class="wrap zoomable" id="bmBody"></div>
 </section>
 
 <!-- SETTINGS -->
 <section id="settings" class="view page">
- <div class="bar"><div class="wrap"><button class="ib hback" data-back aria-label="वापस" data-en-aria="Back"><svg><use href="#i-back"/></svg></button><span class="grow"></span><div class="sz"><button class="szm" aria-label="छोटा अक्षर" data-en-aria="Smaller letters">A<sup>−</sup></button><button class="szp" aria-label="बड़ा अक्षर" data-en-aria="Larger letters">A<sup>+</sup></button></div><div class="lyr uilang"><button data-u="hi">हिं</button><button data-u="en" class="lat">En</button></div><button class="ib hsearch" data-hsearch aria-label="खोजें" data-en-aria="Search"><svg><use href="#i-search"/></svg></button><button class="ib hmenu" data-hmenu aria-label="मेनू" data-en-aria="Menu"><svg><use href="#i-menu"/></svg></button></div></div>
- <div class="wrap"><div class="hero ptitle"><h1 data-en="More settings">और सेटिंग</h1></div></div>
+ <div class="bar"><div class="wrap"><button class="ib hback" data-back data-s-aria="common_back"><svg><use href="#i-back"/></svg></button><span class="grow"></span><div class="sz"><button class="szm" data-s-aria="header_letter_smaller">A<sup>−</sup></button><button class="szp" data-s-aria="header_letter_larger">A<sup>+</sup></button></div><div class="lyr uilang"><button data-u="hi" data-s="header_language_hindi"></button><button data-u="en" class="lat" data-s="header_language_english"></button></div><button class="ib hsearch" data-hsearch data-s-aria="header_search"><svg><use href="#i-search"/></svg></button><button class="ib hmenu" data-hmenu data-s-aria="header_menu"><svg><use href="#i-menu"/></svg></button></div></div>
+ <div class="wrap"><div class="hero ptitle"><h1 data-s="settings_title"></h1></div></div>
  <div class="wrap zoomable" id="setBody"></div>
 </section>
 
 <!-- DOWNLOADS (the iPhone app only: ☰ › Downloads) -->
 <section id="downloads" class="view page">
- <div class="bar"><div class="wrap"><button class="ib hback" data-back aria-label="वापस" data-en-aria="Back"><svg><use href="#i-back"/></svg></button><span class="grow"></span><div class="sz"><button class="szm" aria-label="छोटा अक्षर" data-en-aria="Smaller letters">A<sup>−</sup></button><button class="szp" aria-label="बड़ा अक्षर" data-en-aria="Larger letters">A<sup>+</sup></button></div><div class="lyr uilang"><button data-u="hi">हिं</button><button data-u="en" class="lat">En</button></div><button class="ib hsearch" data-hsearch aria-label="खोजें" data-en-aria="Search"><svg><use href="#i-search"/></svg></button><button class="ib hmenu" data-hmenu aria-label="मेनू" data-en-aria="Menu"><svg><use href="#i-menu"/></svg></button></div></div>
- <div class="wrap"><div class="hero ptitle"><h1 data-en="Downloads">डाउनलोड</h1></div></div>
+ <div class="bar"><div class="wrap"><button class="ib hback" data-back data-s-aria="common_back"><svg><use href="#i-back"/></svg></button><span class="grow"></span><div class="sz"><button class="szm" data-s-aria="header_letter_smaller">A<sup>−</sup></button><button class="szp" data-s-aria="header_letter_larger">A<sup>+</sup></button></div><div class="lyr uilang"><button data-u="hi" data-s="header_language_hindi"></button><button data-u="en" class="lat" data-s="header_language_english"></button></div><button class="ib hsearch" data-hsearch data-s-aria="header_search"><svg><use href="#i-search"/></svg></button><button class="ib hmenu" data-hmenu data-s-aria="header_menu"><svg><use href="#i-menu"/></svg></button></div></div>
+ <div class="wrap"><div class="hero ptitle"><h1 data-s="downloads_title"></h1></div></div>
  <div class="wrap zoomable" id="dlBody"></div>
 </section>
 
 <!-- VIDHI -->
 <section id="vidhi" class="view vidhi">
- <div class="bar"><div class="wrap"><button class="ib hback" data-back aria-label="वापस" data-en-aria="Back"><svg><use href="#i-back"/></svg></button><span class="grow"></span><div class="sz"><button class="szm" aria-label="छोटा अक्षर" data-en-aria="Smaller letters">A<sup>−</sup></button><button class="szp" aria-label="बड़ा अक्षर" data-en-aria="Larger letters">A<sup>+</sup></button></div><div class="lyr" id="vidLang"><button data-l="h">हिं</button><button data-l="e" class="lat">En</button></div><button class="ib hsearch" data-hsearch aria-label="खोजें" data-en-aria="Search"><svg><use href="#i-search"/></svg></button><button class="ib hmenu" data-hmenu aria-label="मेनू" data-en-aria="Menu"><svg><use href="#i-menu"/></svg></button></div></div>
- <div class="wrap"><div class="hero ptitle"><h1 data-en="Parayan vidhi">पारायण-विधि</h1></div></div>
+ <div class="bar"><div class="wrap"><button class="ib hback" data-back data-s-aria="common_back"><svg><use href="#i-back"/></svg></button><span class="grow"></span><div class="sz"><button class="szm" data-s-aria="header_letter_smaller">A<sup>−</sup></button><button class="szp" data-s-aria="header_letter_larger">A<sup>+</sup></button></div><div class="lyr" id="vidLang"><button data-l="h" data-s="header_language_hindi"></button><button data-l="e" class="lat" data-s="header_language_english"></button></div><button class="ib hsearch" data-hsearch data-s-aria="header_search"><svg><use href="#i-search"/></svg></button><button class="ib hmenu" data-hmenu data-s-aria="header_menu"><svg><use href="#i-menu"/></svg></button></div></div>
+ <div class="wrap"><div class="hero ptitle"><h1 data-s="parayan_vidhi_title"></h1></div></div>
  <div class="wrap">
-  <div class="seg" id="vidSeg"><button data-v="v" class="on" data-en="Vidhi">विधि</button><button data-v="aarti" data-en="Aarti">आरती</button><button data-v="visarjan" data-en="Visarjan" hidden>विसर्जन</button></div>
+  <div class="seg" id="vidSeg"><button data-v="v" class="on" data-s="parayan_vidhi_vidhi"></button><button data-v="aarti" data-s="parayan_vidhi_aarti"></button><button data-v="visarjan" data-s="parayan_vidhi_visarjan" hidden></button></div>
   <div id="vidBody" class="zoomable" style="padding-bottom:40px"></div>
  </div>
 </section>
 
 <div class="loading" id="loading"></div>
 <div class="scrim" id="scrim"></div>
-<div class="coach" id="coach" hidden><div class="cspot" id="cspot"></div><div class="cbub" id="cbub"><p id="cbText"></p><div class="cbrow"><button id="cbBack" hidden><span data-en="‹ Back">‹ वापस</span></button><span id="cbStep" class="muted"></span><button id="cbSkip"><span data-en="Skip">छोड़ें</span></button></div></div></div>
+<div class="coach" id="coach" hidden><div class="cspot" id="cspot"></div><div class="cbub" id="cbub"><p id="cbText"></p><div class="cbrow"><button id="cbBack" hidden><span data-s="tour_back"></span></button><span id="cbStep" class="muted"></span><button id="cbSkip"><span data-s="tour_skip"></span></button></div></div></div>
 <div class="tour" id="tour" hidden role="dialog" aria-modal="true"><div class="tcard"><div class="tart" id="tourArt"></div><h2 id="tourT"></h2><p id="tourP"></p><div class="tdots" id="tourDots"></div><div class="tbtns"><button class="btn ghost" id="tourSkip"></button><button class="btn" id="tourNext"></button></div></div></div>
 <div class="sheet" id="sheet"><div class="grab"></div><div class="wrap zoomable" id="sheetBody"></div></div>
 <div class="toast" id="toast"></div>
 <input type="file" id="fileIn" accept="application/json,.json" style="display:none">
 
-<script src="app/app.js?v=7cbfb77e30"></script>
+<script src="app/app.js?v=bf3a595cac"></script>
 </body>
 </html>

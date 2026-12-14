@@ -166,5 +166,13 @@ The rule is `docs/PLAYBOOK.md` §2 ("No OCR"). What has worked for each kind of 
 ## Change the app
 Edit `tools/site/app.js` (behaviour) or `tools/site/index_template.html` (layout and styles), then build and test. Read `docs/PLAYBOOK.md` §7 (the app) first.
 
+## Add or change a text in the app
+Every fixed word the reader sees or hears is in `tools/site/strings.json` › `strings` (`docs/PLAYBOOK.md` §7).
+1. Change a text: edit its `hi` and `en` there; nothing else changes. Find it by searching the file for the words.
+2. Add a text: find the place it belongs to in `places` (`docs/GLOSSARY.md` › The app's places). Name the key `<place>_<words>`, whole English words, singular, joined by `_` (`reader_verse_menu_share`); if the same text with the same meaning is used in several places, `common_<words>`. Add `{"hi": "…", "en": "…", "used": ["<place>", …]}` with every place it shows in; a number or a name is a slot in both (`"{n} पद"`, `"{n} verses"`), and an English singular a second key ending `_one`.
+3. Use it: `ST('<key>')` in `tools/site/app.js` (`ST('<key>', {n: 3})` with slots, `STN('<key>', n)` for one or many); in `tools/site/index_template.html`, `data-s="<key>"` (the element's text), `data-s-ph` (a placeholder) or `data-s-aria` (a screen reader's label). Never write the words into either file.
+4. A screen, sheet or bar that no place names: stop and ask the owner; a new place is added to `places` (id, `hi`, `en`, `is`, `parent`) only with his approval.
+5. `python3 tools/site/build.py`: it fails, saying why, on a text without Hindi or English, a key the app does not use or does not have, a key outside its places, a text under two keys, or one English with two Hindi (which goes in `allow_same_en` with the reason, only when the two are truly different things). It writes the places table into `docs/GLOSSARY.md`.
+
 ## Try a change on claude.ai before publishing
 Publish `dist/Scriptures-artifact.html` as an artifact. YouTube is blocked inside claude.ai artifacts, so test audio on the website.
