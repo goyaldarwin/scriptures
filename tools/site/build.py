@@ -91,9 +91,18 @@ def _strings_problems():
         by_en.setdefault(v.get('en'), []).append(k); by_both.setdefault((v.get('hi'), v.get('en')), []).append(k)
     for (hi, en), ks in by_both.items():
         if len(ks) > 1: bad.append(f'{", ".join(ks)}: one text under two keys ("{en}"): keep one, as common_… if it is used in several places')
+    # one thing is said one way (the owner): alike English, letter case and a closing . or … aside, is one key; and one
+    # Hindi does not stand for two different English (बंद करें for both Close and Stop); Hindi's one form for a singular and its
+    # plural (पद: verse, verses) is one meaning
+    norm = lambda t: re.sub(r'[\s.।…]+$', '', (t or '').strip()).lower()
+    by_en, by_hi = {}, {}
+    for k, v in STRS.items():
+        by_en.setdefault(norm(v.get('en')), []).append(k); by_hi.setdefault(norm(v.get('hi')), []).append(k)
     for en, ks in by_en.items():
-        his = {STRS[k]['hi'] for k in ks}
-        if len(his) > 1 and not any(set(ks) <= a for a in allowed): bad.append(f'{", ".join(ks)}: the same English "{en}" with different Hindi; make them one, or list them in "allow_same_en" with the reason')
+        if len(ks) > 1 and not any(set(ks) <= a for a in allowed): bad.append(f'{", ".join(ks)}: the same English "{en}" in two forms or with different Hindi; make them one key, or list them in "allow_same_en" with the reason')
+    for hi, ks in by_hi.items():
+        ks = [k for k in ks if not (k.endswith('_one') and k[:-4] in ks)]   # a count's singular (key_one) is its key's meaning
+        if len({re.sub(r's$', '', norm(STRS[k]['en'])) for k in ks}) > 1 and not any(set(ks) <= a for a in allowed): bad.append(f'{", ".join(ks)}: the same Hindi "{hi}" for different English; give each meaning its own word, or list them in "allow_same_en" with the reason')
     # every key the app names is in the file, and every key in the file is named by the app (ST/STN/SP('key'), a key as a
     # string in a table of keys, data-s / data-s-ph / data-s-aria in the template)
     named = set(re.findall(r"\b(?:ST|STN|SP)\(\s*'([^']+)'", app)) | set(re.findall(r'data-s(?:-ph|-aria)?="([^"]+)"', tpl))

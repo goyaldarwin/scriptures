@@ -1000,7 +1000,7 @@ function sectionSheet(){
     const hit = rows.filter(r => f(r.label || spanLabel(r.i, r.end)).includes(nq) || f(r.name).includes(nq)), out = hit.map(r => row(r));
     if (nq.length >= 2) for (let i = A; i <= B && out.length < 60; i++){ if (g && !g.set.has(i)) continue; const t = IT[i].t || [];
       IT[i].v.forEach((l, n) => { if (out.length < 60 && (f(l).includes(nq) || latin && f(t[n]).includes(nq))) out.push(row({i, name: l, label: itemLabel(i)}, n)); }); }
-    $('#goList').innerHTML = out.join('') || '<div class="empty">' + ST('reader_section_nothing_found') + '</div>'; wire(); };
+    $('#goList').innerHTML = out.join('') || '<div class="empty">' + ST('common_nothing_found') + '</div>'; wire(); };
   wire(); const o = $('#goList .on'); if (o) setTimeout(() => o.scrollIntoView({block: 'center'}), 60);
 }
 $('#rMid').onclick = () => sectionSheet();
@@ -1124,7 +1124,7 @@ function itemMenu(i){
   openSheet('<p class="small muted">' + esc(itemLabel(i)) + '</p><div class="menu">' + (hasAu(i) ? '<button data-x="play"><svg><use href="#i-play"/></svg>' + ST('reader_verse_menu_play') + '</button>' : '') + '<button data-x="note"><svg><use href="#i-note"/></svg>' + ST('common_write_note') + '</button>' + '<button data-x="copy"><svg><use href="#i-copy"/></svg>' + ST('reader_verse_menu_copy') + '</button>' + '<button data-x="sv"><svg><use href="#i-share"/></svg>' + ST('reader_verse_menu_share') + '</button>' + (EDITS ? '<button data-x="edit"><svg><use href="#i-edit"/></svg>' + ST('reader_verse_menu_improve') + '</button>' : '') + (edited ? '<button data-x="revert"><svg><use href="#i-undo"/></svg>' + ST('reader_verse_menu_remove_correction') + '</button>' : '') + '</div>');
   $$('#sheetBody [data-x]').forEach(b => b.onclick = () => {
     const x = b.dataset.x; closeSheet();
-    if (x === 'play'){ qClear(); playFrom(i, R.b); PL.whole = false; PL.endMsg = RNAME() + ST('player_finished_suffix'); }   // to the end of what is open: the kāṇḍa, or the vishram
+    if (x === 'play'){ qClear(); playFrom(i, R.b); PL.whole = false; PL.endMsg = RNAME() + ST('common_complete_suffix'); }   // to the end of what is open: the kāṇḍa, or the vishram
     if (x === 'copy'){ const ks = shownKinds().length ? shownKinds() : capKinds(); const txt = verseOf(i).v.map(sv).join('\n') + ks.map(k => mean(k, i)).filter(Boolean).map(m => '\n\n' + m.x).join(''); (navigator.clipboard ? navigator.clipboard.writeText(txt) : Promise.reject()).then(() => toast(ST('common_copied'))).catch(() => toast(ST('common_copy_failed'))); }
     if (x === 'sv') shareLink('v', i);
     if (x === 'note') noteSheet(i, null);
@@ -1576,7 +1576,7 @@ function playLabel(i){ const it = IT[i], c = CIT(it), wd = W.cite && W.cite.word
 // where a verse is, around its label: the part (in a work of several) and a named section ("Uttar Kand · Closing", "Namaskarashtak")
 function placeOf(i){ const p = PAGES[itemPage[i]]; return joinPlace([PARTS.length > 1 ? KNAME(IT[i].p) : '', SECN(p.s)]); }
 // the player's small line: outside the reader it says the label can be tapped (“Go to verse ›”); in the reader, nothing
-function pSub(){ const out = CURVIEW !== 'reader', g = GP.role ? gpSub() : '', sp = RATE() !== 1 && GP.role !== 'follow' ? ST('player_speed_line') + RATE() + '×' : '', lp = PL.loop && GP.role !== 'follow' ? ST('player_repeat') : '', nq = PL.q.length && GP.role !== 'follow' ? ST('player_queue_next') + PL.q[0].name + (PL.q.length > 1 ? ' +' + DEV(PL.q.length - 1) : '') : '';   // a speed other than 1× is named (the owner: seen, so never a mystery)
+function pSub(){ const out = CURVIEW !== 'reader', g = GP.role ? gpSub() : '', sp = RATE() !== 1 && GP.role !== 'follow' ? ST('player_speed_button') + ' ' + RATE() + '×' : '', lp = PL.loop && GP.role !== 'follow' ? ST('player_repeat') : '', nq = PL.q.length && GP.role !== 'follow' ? ST('player_queue_next') + PL.q[0].name + (PL.q.length > 1 ? ' +' + DEV(PL.q.length - 1) : '') : '';   // a speed other than 1× is named (the owner: seen, so never a mystery)
   $('#pTrack').textContent = g || [lp, sp, nq, out ? ST('common_go_to_verse') : ''].filter(Boolean).join(' · '); $('#pInfo').classList.toggle('go', out);
   $('#pInfo').setAttribute('aria-label', ST('player_go_to_verse')); }
 function playingName(){ return (R.org === 'k' ? KNAME(R.n) : GROUP[R.org] ? GNAME(R.org) : TT(PLAN[R.org].name) + ' · ' + VN(R.n)) + ' · ' + TT(SRC.au.meta.title); }   // the speed has its own button in the bar
@@ -1951,7 +1951,7 @@ function jumpPill(){
 }
 setInterval(jumpPill, 300);
 // a group's reading (a writer's verses, a bani) plays only its own verses, from its first that has a recording
-function playRange(org, a, b, queued){ const g = GROUP[org], st = g ? nextAu(a, b, org) : firstAu(a, b); if (st == null) return false; if (!queued) qClear(); openReader(org, st); playFrom(st, b); PL.whole = !g && a === 0 && b === IT.length - 1; PL.endMsg = PL.whole ? '' : (g ? GNAME(org) : spanLabel(a, b)) + ST('player_finished_suffix'); return true; }
+function playRange(org, a, b, queued){ const g = GROUP[org], st = g ? nextAu(a, b, org) : firstAu(a, b); if (st == null) return false; if (!queued) qClear(); openReader(org, st); playFrom(st, b); PL.whole = !g && a === 0 && b === IT.length - 1; PL.endMsg = PL.whole ? '' : (g ? GNAME(org) : spanLabel(a, b)) + ST('common_complete_suffix'); return true; }
 // a group's listening time: its own verses only (a writer's verses lie between others' in the same recordings)
 function groupSecs(G){ if (!SRC.au) return null; let s = 0;
   AUT.forEach((L, t) => L.forEach(([i, st, e], k) => { if (!G.set.has(i)) return; const en = e != null ? e : k + 1 < L.length ? L[k + 1][1] : trEnd(SRC.au.tracks[t]); if (en > st) s += en - st; }));
@@ -2088,7 +2088,7 @@ function libSearch(q){
   // the library's search finds works and shelves only, never the verses inside them (the owner: a verse is found in its work)
   const where = r => esc(r.trail.slice(base.length ? 1 : 0).map(x => TT(x.title)).join(' › ') || (root.title ? TT(root.title) : ST('library_title')));   // every row says where it is (inside Aarti: Aarti)
   $('#sRes').innerHTML = out.length ? out.map((r, j) => '<button class="res" data-hit="' + j + '"><div class="where">' + where(r) + '</div><div class="snip" style="font-weight:700">' + esc(TT(r.n.title)) + '</div></button>').join('')
-    : '<div class="empty">' + ST('search_library_nothing_found') + '</div>';
+    : '<div class="empty">' + ST('common_nothing_found') + '</div>';
   $$('#sRes [data-hit]').forEach(b => b.onclick = () => { const r = out[+b.dataset.hit]; if (r.n.work) openWork(r.n.work); else { libPath = r.trail.map(x => x.id).concat([r.n.id]); show('library'); } });
 }
 // one search page for the whole app: opened from the library it finds works and shelves; from a work, its verses
@@ -2318,7 +2318,7 @@ function aboutWork(id){
   const name = esc(TT(nd.title || (W && W.title))), line = by.filter(Boolean).join(' · ');
   openSheet('<div class="about"><div class="shead abhead"><div class="abrow">' + (here ? '<h2>' + name + '</h2>' : '<h2><button class="abname" id="abName">' + name + '</button></h2>') +
       '<button class="abic" id="abShare" aria-label="' + ST('common_share') + '"><svg><use href="#i-share"/></svg></button>' +
-      (here ? '' : '<button class="abic" id="abOpen" aria-label="' + ST('about_open') + '"><svg><use href="#i-fwd"/></svg></button>') + '</div>' +
+      (here ? '' : '<button class="abic" id="abOpen" aria-label="' + ST('common_open') + '"><svg><use href="#i-fwd"/></svg></button>') + '</div>' +
       (line ? '<p class="muted small abline">' + esc(line) + '</p>' : '') + '</div>'
     + intro.map(p => '<p>' + esc(p) + '</p>').join('') + facts + '</div>');
   const open = () => { closeSheet(); openWork(id); };
@@ -2623,7 +2623,7 @@ function renderBookmarks(){
   h += sec('bm', ST('bookmarks_bookmark_title') + DEV(bms.length), bmh);
   h += sec('notes', ST('bookmarks_note_title') + DEV(notes.length), notes.length ? (grouped(notes) ? parts('notes', notes, noteRow, false) : notes.map(n => noteRow(n)).join('')) : '<p class="muted">' + ST('bookmarks_note_empty') + '</p>');
   h += '<h2 style="font-size:19px;margin:26px 0 4px">' + ST('settings_my_file_title') + '</h2><p class="small muted">' + ST('settings_my_file_note') + (canStore ? '' : ' <b>' + ST('settings_my_file_not_kept') + '</b>') + '</p>' +
-    '<div class="acts"><button class="btn" id="exp">' + ST('common_save') + '</button><button class="btn ghost" id="imp">' + ST('common_open_file') + '</button></div>';   // the title above says My file
+    '<div class="acts"><button class="btn" id="exp">' + ST('common_save') + '</button><button class="btn ghost" id="imp">' + ST('common_open') + '</button></div>';   // the title above says My file
   $('#bmBody').innerHTML = h + '<div style="height:40px"></div>';
   $('#exp').onclick = exportFile; $('#imp').onclick = () => $('#fileIn').click();
   $$('#bmBody .bmsec').forEach(d => d.ontoggle = () => { S.settings.bmFold = S.settings.bmFold || {}; if (d.open) delete S.settings.bmFold[d.dataset.fold]; else S.settings.bmFold[d.dataset.fold] = 1; save(); });
@@ -2757,7 +2757,7 @@ function timingHTML(){
     h += (SRC.au.meta.status === 'draft' ? sw('stp', ST('settings_audio_timing_publish_recording'), (Object.keys(pendingStarts()).length > SEND_MAX ? ST('settings_audio_timing_publish_last_part') : ST('settings_audio_timing_publish_next')), !!(S.timing.publish || {})[tkey()]) : '') +
       toHearList() + helperList() +
       '<p class="small" style="margin:14px 0 8px">' + esc(TT(SRC.au.meta.title)) + ': ' + (n ? DEV(n) + ST('settings_audio_timing_mine_suffix') : ST('settings_audio_timing_mine_none')) + (p ? ' · ' + DEV(p) + ST('settings_audio_timing_pending_suffix') : '') + (pl ? ' · ' + ST('settings_audio_timing_line_pending', {n: pl}) : '') + '</p>' +
-      '<div class="acts"><button class="btn" id="tSend"' + (p || pl || (S.timing.publish || {})[tkey()] ? '' : ' disabled') + '>' + ST('settings_audio_timing_publish') + (p > SEND_MAX ? '<br><small>' + ST('settings_audio_timing_first_part') + DEV(Math.ceil(p / SEND_MAX)) + ST('settings_audio_timing_tap_again') + '</small>' : '') + '</button><button class="btn ghost" id="tSave"' + (n ? '' : ' disabled') + '>' + ST('common_save') + '</button><button class="btn ghost" id="tOpen">' + ST('common_open_file') + '</button>' + (n || Object.keys(myLines()).length ? '<button class="btn ghost" id="tClear">' + ST('settings_audio_timing_reset') + '</button>' : '') + '</div>' +
+      '<div class="acts"><button class="btn" id="tSend"' + (p || pl || (S.timing.publish || {})[tkey()] ? '' : ' disabled') + '>' + ST('settings_audio_timing_publish') + (p > SEND_MAX ? '<br><small>' + ST('settings_audio_timing_first_part') + DEV(Math.ceil(p / SEND_MAX)) + ST('settings_audio_timing_tap_again') + '</small>' : '') + '</button><button class="btn ghost" id="tSave"' + (n ? '' : ' disabled') + '>' + ST('common_save') + '</button><button class="btn ghost" id="tOpen">' + ST('common_open') + '</button>' + (n || Object.keys(myLines()).length ? '<button class="btn ghost" id="tClear">' + ST('settings_audio_timing_reset') + '</button>' : '') + '</div>' +
       '<p class="small muted">' + ST('settings_audio_timing_helper_note') + '</p>';
   }
   return h;
@@ -2824,7 +2824,7 @@ async function importTiming(X){
     DEV(ids.length) + ST('timing_helper_file_verse_suffix') + DEV(nw.length) + ST('timing_helper_file_new_suffix') + ' · ' + DEV(diff.length) + ST('timing_helper_file_different_suffix') + ' · ' + DEV(ids.length - nw.length - diff.length) + ST('timing_helper_file_same_suffix') + (bad ? ' · ' + DEV(bad) + ST('timing_helper_file_invalid_suffix') : '') + '</p>' +
     '<p class="small muted">' + ST('timing_helper_file_how', {name: who}) + '</p>' +
     '<div class="menu">' + (nw.length + diff.length ? '<button id="tiAll">' + ST('timing_helper_file_load') + (diff.length ? '<br><small class="muted">' + ST('timing_helper_file_load_hint') + '</small>' : '') + '</button>' : '') + (diff.length && nw.length ? '<button id="tiNew">' + ST('timing_helper_file_load_new') + '<br><small class="muted">' + ST('timing_helper_file_load_new_hint') + '</small></button>' : '') + '<button id="tiNo">' + ST('common_cancel') + '</button></div>');
-  const load = list => { const fx = S.timing.fix[tkey()] = S.timing.fix[tkey()] || {}, fr = S.timing.from[tkey()] = S.timing.from[tkey()] || {}; list.forEach(id => { fx[id] = got[id]; fr[id] = String(X.by || ST('timing_helper_file_default_name')).slice(0, 40); }); save(); buildAudio(); closeSheet(); toast(DEV(list.length) + ST('timing_helper_file_loaded_suffix')); renderSettings(); };
+  const load = list => { const fx = S.timing.fix[tkey()] = S.timing.fix[tkey()] || {}, fr = S.timing.from[tkey()] = S.timing.from[tkey()] || {}; list.forEach(id => { fx[id] = got[id]; fr[id] = String(X.by || ST('timing_helper_file_unnamed')).slice(0, 40); }); save(); buildAudio(); closeSheet(); toast(DEV(list.length) + ST('timing_helper_file_loaded_suffix')); renderSettings(); };
   if ($('#tiAll')) $('#tiAll').onclick = () => load(nw.concat(diff));
   if ($('#tiNew')) $('#tiNew').onclick = () => load(nw);
   $('#tiNo').onclick = () => closeSheet();
@@ -3029,7 +3029,7 @@ function gpConnect(){
     if (d.type === 'count'){ GP.n = d.n; if (GP.role === 'lead' && d.n){ GP.joined = true; gpSave(); const o = gpMine(); if (o && o.code === GP.code && !o.used) gpPut(GPM, Object.assign({}, o, {used: 1})); } gpUI(); pSub(); }   // a code someone has joined is never changed again
     else if (d.type === 'mode' && GP.role === 'follow'){ GP.none = false; GP.on = true; gpPut(GPJ, {code: GP.code}); gpMode(d.m); }   // a code that answers is remembered ("Join … again")
     else if (d.type === 'state' && GP.role === 'follow') gpApply(d.s, performance.now() - Math.min(60000, Math.max(0, +d.age || 0)));   // age: a state kept by the relay for a device that joins later
-    else if (d.type === 'wait' && GP.role === 'follow'){ GP.on = false; if (d.none){ if (gpLast() === GP.code) gpPut(GPJ, null); gpStop(ST('group_path_join_no_code')); return; } gpPut(GPJ, {code: GP.code}); gpBar(); gpUI(); }   // a code no leader holds: not joined (the owner: nothing stuck)
+    else if (d.type === 'wait' && GP.role === 'follow'){ GP.on = false; if (d.none){ if (gpLast() === GP.code) gpPut(GPJ, null); gpStop(ST('common_no_group_path_code')); return; } gpPut(GPJ, {code: GP.code}); gpBar(); gpUI(); }   // a code no leader holds: not joined (the owner: nothing stuck)
     else if (d.type === 'taken' && GP.role === 'lead') gpTaken();
     else if (d.type === 'away' && GP.role === 'follow') gpAway();   // the leader's device has gone (closed, locked, offline)
     else if (d.type === 'end') gpEnded(d.why);
@@ -3182,10 +3182,10 @@ function gpStLine(st){
   b.onclick = () => { closeSheet(); toPlaying(); }; st.append(' · ', b);
 }
 function gpSub(bare){   // the player's small line in a group paath (bare: without "Go to verse ›", which the sheet makes a button)
-  if (GP.role === 'lead') return ST('player_group_path') + (GP.live ? gpCount() : ST('player_group_path_connecting'));
+  if (GP.role === 'lead') return ST('player_group_path') + (GP.live ? gpCount() : ST('common_connecting'));
   if (GP.role !== 'follow') return '';
   if (!GP.live) return ST('common_connecting');
-  if (GP.none) return ST('group_path_following_no_code');
+  if (GP.none) return ST('common_no_group_path_code');
   if (GP.away) return ST('group_path_following_leader_away');
   if (!PL.on) return ST('group_path_following_waiting');
   return (GP.base && GP.base.p ? ST('group_path_following_on') + (GP.hear ? ST('group_path_following_playing_here') : '') : ST('group_path_following_paused')) + (!bare && CURVIEW !== 'reader' ? ST('player_group_path_go_to_verse') : '');
@@ -3304,7 +3304,7 @@ function gpUI(){
   // someone joins. A group paath starts anywhere, the library too: followers wait until the leader plays.
   const mine = gpMine(), last = gpLast();
   box.innerHTML = '<div class="gptop">' + h + '</div><div class="gpstep"><p class="gpi">' + ST('group_path_join_hint') + '</p>' +
-    '<div class="gpjoinv"><input id="gpIn" inputmode="numeric" autocomplete="off" maxlength="7" value="' + (last ? gpFmt(last) : '') + '" placeholder="' + ST('group_path_join_placeholder') + '" aria-label="' + ST('group_path_join_code_label') + '" aria-describedby="gpErr">' +
+    '<div class="gpjoinv"><input id="gpIn" inputmode="numeric" autocomplete="off" maxlength="7" value="' + (last ? gpFmt(last) : '') + '" placeholder="' + ST('group_path_code_needed') + '" aria-label="' + ST('group_path_join_code_label') + '" aria-describedby="gpErr">' +
     '<p class="gperr" id="gpErr" role="alert">' + esc(GP.err || '') + '</p><button class="btn" id="gpJoin">' + ST('group_path_join_button') + '</button></div>' +
     '<div class="gpor"><span></span>' + ST('group_path_join_or') + '<span></span></div><button class="lnk gplead" id="gpGoStart">' + ST('group_path_join_lead') + '</button></div>';
   const join = () => gpTryJoin(($('#gpIn').value || '').replace(/\D/g, ''));
@@ -3328,7 +3328,7 @@ async function gpTryJoin(c){
   const r = await gpProbe(c); if (b) b.disabled = false;
   if (!$('#gpBody')) return;   // the sheet was closed meanwhile
   if (r === 'ok'){ closeSheet(); gpStart('follow', c); return; }
-  if (r === 'none'){ if (gpLast() === c) gpPut(GPJ, null); gpJoinErr(ST('group_path_join_no_code')); if ($('#gpIn')) $('#gpIn').focus(); return; }
+  if (r === 'none'){ if (gpLast() === c) gpPut(GPJ, null); gpJoinErr(ST('common_no_group_path_code')); if ($('#gpIn')) $('#gpIn').focus(); return; }
   gpJoinErr(ST('group_path_join_failed'));
 }
 // ask the relay whether a group paath holds this code: 'ok' (one is there, started or waiting for its leader), 'none' (no

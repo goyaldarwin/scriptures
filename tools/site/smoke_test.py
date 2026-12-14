@@ -53,7 +53,7 @@ async def main():
             await pg.evaluate("history.back()"); await pg.wait_for_function("!document.querySelector('#reader').classList.contains('on')", timeout=10000)
         # a work loaded by part, in this release and in the previous one
         tmp = tempfile.mkdtemp(); lib, path = split_fixture.make(tmp); srv2 = split_fixture.serve(lib, path); url2 = f'http://127.0.0.1:{srv2.server_address[1]}/'
-        old = subprocess.run(['git', 'show', 'origin/main:tools/site/app.js'], cwd=ROOT, capture_output=True, text=True)
+        old = subprocess.run(['git', 'show', 'origin/main:app/app.js'], cwd=ROOT, capture_output=True, text=True)   # the built app, as phones have it (it carries its strings, STR)
         # a phone with the previous release cached has its page too (index.html is in the service worker's core): the previous
         # app.js runs with the previous page, never with this one's elements
         oldp = subprocess.run(['git', 'show', 'origin/main:index.html'], cwd=ROOT, capture_output=True, text=True)
