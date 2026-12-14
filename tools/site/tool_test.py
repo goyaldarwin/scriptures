@@ -9,6 +9,8 @@
   footnotes one verse per line.
 - A number of audio timing that tools/settings/common.json names is typed in no script.
 - A verse a recording does not sing (source.json "unsung") has no start in its published timings.
+- The app's fixed words are only in tools/site/strings.json: app.js has no T('…', '…') of two literals, the template no
+  data-en, and every key either names is in the file.
 """
 import ast, contextlib, glob, io, json, os, re, shutil, subprocess, sys, tempfile, tokenize
 HERE = os.path.dirname(os.path.abspath(__file__)); REPO = os.path.dirname(os.path.dirname(HERE))
@@ -263,6 +265,19 @@ def one_word():
             and re.search(r'heading', open(f, encoding='utf-8').read(), re.I)]
     check('nothing in the shared code, the docs or a work\'s settings is called a heading', not said, str(said[:8]))
 
+def fixed_texts():
+    """docs/PLAYBOOK.md §7: every fixed text lives in tools/site/strings.json; app.js asks for it by key (ST, STN, SP) and
+    the template by data-s, data-s-ph, data-s-aria. T() is left only for text made from data."""
+    app = open(os.path.join(HERE, 'app.js'), encoding='utf-8').read(); tpl = open(os.path.join(HERE, 'index_template.html'), encoding='utf-8').read()
+    lit = r"(['\"])(?:(?!\1)[^\\]|\\.)*\1"
+    two = [m.group(0)[:80] for m in re.finditer(r"(?<![\w$.])T\(\s*" + lit + r"\s*,\s*" + lit.replace('1', '2') + r"\s*\)", app)]
+    check('app.js has no T(\'…\', \'…\') with fixed words (they are in strings.json)', not two, str(two[:3]))
+    check('the template has no data-en (its words come from strings.json by data-s)', not re.search(r'data-en(-aria|-ph)?=', tpl))
+    strs = json.load(open(os.path.join(HERE, 'strings.json'), encoding='utf-8'))['strings']
+    named = set(re.findall(r"\b(?:ST|STN|SP)\(\s*'([^']+)'", app)) | set(re.findall(r'data-s(?:-ph|-aria)?="([^"]+)"', tpl))
+    check('every key app.js and the template name is in strings.json', named <= set(strs), str(sorted(named - set(strs))[:5]))
+    check('every string has Hindi and English', all(v.get('hi') and v.get('en') for v in strs.values()), str([k for k, v in strs.items() if not (v.get('hi') and v.get('en'))][:5]))
+
 if __name__ == '__main__':
-    alignment_job(); alignment_job_layout(); sparse_scripts(); meaning_files(); named_numbers(); one_word(); writers_names(); repair_by_rhythm(); voice_gaps(); hear_list(); unsung_untimed(); no_merge_marks()
+    alignment_job(); alignment_job_layout(); sparse_scripts(); meaning_files(); named_numbers(); one_word(); writers_names(); repair_by_rhythm(); voice_gaps(); hear_list(); unsung_untimed(); no_merge_marks(); fixed_texts()
     print(f'{"all tool tests passed" if not BAD else str(len(BAD)) + " tool tests FAILED"}'); sys.exit(1 if BAD else 0)

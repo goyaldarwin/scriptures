@@ -1208,12 +1208,12 @@ async def main():
             window.__at = a[10][0]; window.__h = [['#pToHear', () => { PL.cur = window.__at; }, true], ['#pToHear', () => { window.__got.push(PL.cur); window.__at = PL.cur; }, false],
               ['#pNext', () => { PL.t = SRC.au.at[IT[window.__nx[2]].id][0]; PL.cur = window.__nx[2]; window.__t0 = SRC.au.at[IT[PL.cur].id][1]; }, true], ['#pNext', () => { window.__t1 = ytInfo.t; }, false]];
             window.__h.forEach(([s, f, c]) => $(s).addEventListener('click', f, c)); })()""")
-        nx = [await ev("[!$('#pToHear').hidden, $('#pToHear').textContent === T('अगला ▸ ', 'Next ▸ ') + DEV(3), getComputedStyle($('#pToHear')).backgroundColor === getComputedStyle($('#pStep')).color]")]
+        nx = [await ev("[!$('#pToHear').hidden, $('#pToHear').textContent === ST('timing_next_to_hear_count') + DEV(3), getComputedStyle($('#pToHear')).backgroundColor === getComputedStyle($('#pStep')).color]")]
         for _ in range(3): await pg.click('#pToHear'); await pg.wait_for_timeout(250)
         nx.append(await ev("window.__got.map(i => window.__nx.indexOf(i))"))
-        nx.append(await ev("(() => { const i = window.__nx[0]; setTime(i, 1, SRC.au.at[IT[i].id][1]); refreshMarks({}, i); return $('#pToHear').textContent === T('अगला ▸ ', 'Next ▸ ') + DEV(2); })()"))
+        nx.append(await ev("(() => { const i = window.__nx[0]; setTime(i, 1, SRC.au.at[IT[i].id][1]); refreshMarks({}, i); return $('#pToHear').textContent === ST('timing_next_to_hear_count') + DEV(2); })()"))
         # ✓ Confirm under a verse the library lists to check keeps its start as it is, as one confirmed: it leaves the list
-        nx.append(await ev("(() => { const i = window.__nx[1], id = IT[i].id, t = SRC.au.at[id][1]; if (!document.getElementById('v' + i)) renderAround(i); rerenderItem(i); const b = document.querySelector('#v' + i + ' .vundo [data-a=tok]'); if (!b) return 'no ✓ Confirm in the corner'; b.click(); return [myStarts()[id] && myStarts()[id][1] === Math.round(t * 10) / 10, $('#pToHear').textContent === T('अगला ▸ ', 'Next ▸ ') + DEV(1)]; })()"))
+        nx.append(await ev("(() => { const i = window.__nx[1], id = IT[i].id, t = SRC.au.at[id][1]; if (!document.getElementById('v' + i)) renderAround(i); rerenderItem(i); const b = document.querySelector('#v' + i + ' .vundo [data-a=tok]'); if (!b) return 'no ✓ Confirm in the corner'; b.click(); return [myStarts()[id] && myStarts()[id][1] === Math.round(t * 10) / 10, $('#pToHear').textContent === ST('timing_next_to_hear_count') + DEV(1)]; })()"))
         lay = await ev("(() => { const r = s => document.querySelector(s).getBoundingClientRect(), v = r('.ytw'), c = r('#pToHear'), t = r('#pStep'), x = r('#pClose'); return [c.left >= v.right, t.left >= v.right, x.bottom <= Math.min(c.top, t.top) + 1, Math.abs(c.top - t.top) < 2]; })()")
         check('timing: in the player bar ✕ sits on its own line above Next ▸ and ±step, which stay clear of the video', lay == [True, True, True, True], lay)
         RT = "(() => { const r = s => document.querySelector(s).getBoundingClientRect(), t = r('#pRate'), l = r('#pLoop'), x = r('#pClose'), p = r('#pPlay'); return [t.right <= x.left + 1 && l.left >= 0, Math.abs(l.top - t.top) < 3 && l.right <= t.left + 1 && t.left - l.right < 12, Math.abs(l.height - t.height) < 4, Math.abs((t.top + t.bottom) / 2 - (x.top + x.bottom) / 2) < 4 && t.bottom <= p.top]; })()"
@@ -1244,9 +1244,60 @@ async def main():
             JSON.parse(keep); Object.entries(JSON.parse(keep)).forEach(([k, v]) => { if (S.w[k]) { if (v) S.w[k].at = v; else delete S.w[k].at; } }); save(); return [rows[0], rows.length, books, a.querySelectorAll('[data-open-work]').length, all, one]; })()""")
         check('library: a genre’s card shows three works, the one used most recently first, each with the book for About, and “All N ›”', sh2[0] == 'isha-upanishad' and sh2[1] == 3 and sh2[2] == 3 and sh2[3] == 3 and '99' in sh2[4] and sh2[5], sh2)
         # one word for one thing: no "text" for a verse, no "listen/hear" for play, no "translation", no "Adjust audio timing"
-        words = await ev("""(() => { const src = [...document.querySelectorAll('[data-en]')].map(e => e.dataset.en).join(' | '); return src; })()""")
+        words = await ev("""Object.values(STR).map(v => v.en).join(' | ')""")
         bad = [w for w in ('Listen', 'translation', 'Adjust audio timing', 'the text') if w in words]
-        check('labels: the template uses the app\'s vocabulary', not bad, bad)
+        check('labels: the app\'s texts (strings.json) use the app\'s vocabulary', not bad, bad)
+        # docs/PLAYBOOK.md §7: every fixed text comes from strings.json (STR). In English no Devanagari or Gurmukhi is left in
+        # the app's own words (data and the language capsule left out) on the header, ☰, More settings, About, the reader's
+        # header, a word's sheet, the verse menu and the player; in Hindi each template text is its STR Hindi
+        eng = await ev("""(async () => {
+  const wait = ms => new Promise(r => setTimeout(r, ms)), DEVA = /[ऀ-ॿ਀-੿]/;
+  // the words of the app's own on a screen: text and labels, leaving out data (a work's verses, words and names) and the
+  // language capsule (हिं · En · शब्द name the languages in their own script)
+  const SKIP = '.lyr, .vtext, .w, .wlang, .gur, [lang]:not(html), .snip, .vtype, .verse, dd, .ti, .ds, .lw1, option, h1, .hero';
+  const fixed = root => { const out = []; if (!root) return out;
+    const tw = document.createTreeWalker(root, NodeFilter.SHOW_TEXT); while (tw.nextNode()){ const n = tw.currentNode; if (n.data.trim() && !n.parentElement.closest(SKIP)) out.push(n.data.trim()); }
+    root.querySelectorAll('[aria-label],[placeholder],[title]').forEach(e => { if (e.closest(SKIP)) return; ['aria-label', 'placeholder', 'title'].forEach(a => { const v = e.getAttribute(a); if (v) out.push(v); }); });
+    return out; };
+  const seen = {}, put = (k, root) => { seen[k] = fixed(typeof root === 'string' ? document.querySelector(root) : root).filter(t => DEVA.test(t)); };
+  window.__st0 = JSON.stringify({ui: S.settings.ui, layers: S.settings.layers});
+  S.settings.ui = 'en'; S.settings.layers.e = true; S.settings.layers.h = false; save(); applyLang();
+  show('library'); renderLibrary(); await wait(200); put('header', '#library .bar');
+  mainMenu(); await wait(300); put('menu', '#sheetBody'); closeSheet(); await wait(300);
+  show('settings'); await wait(300); put('library settings', '#settings');
+  await openWork('sundarkand', true); show('home'); await wait(300); put('work page header', '#home .bar');
+  aboutWork('sundarkand'); await wait(300); put('about', '#sheetBody'); closeSheet(); await wait(300);
+  show('settings'); await wait(300); put('settings', '#settings');
+  openReader('k', 3); await wait(500); put('reader header', '#reader .bar');
+  document.querySelector('#rBody .vtext .w').click(); await wait(400); put('word sheet', '#sheetBody .kv dt') ; seen['word sheet'] = [...document.querySelectorAll('#sheetBody dt, #sheetBody h2 + p, #sheetBody .acts')].map(e => e.textContent).filter(t => DEVA.test(t)); closeSheet(); await wait(300);
+  itemMenu(3); await wait(300); put('verse menu', '#sheetBody .menu'); closeSheet(); await wait(300);
+  $('#player').hidden = false; pSub(); put('player', '#player'); $('#player').hidden = !PL.on;
+  return seen;
+})()""")
+        left = {k: v for k, v in eng.items() if v}
+        check('strings: in English no Hindi is left in the header, ☰, More settings, About, the reader, a word\'s sheet, the verse menu or the player', not left and len(eng) >= 9, left)
+        hi = await ev("""(() => { S.settings.ui = 'hi'; S.settings.layers.e = false; S.settings.layers.h = true; save(); show('library'); applyLang();
+          const bad = [...document.querySelectorAll('[data-s]')].filter(e => e.textContent !== STR[e.dataset.s].hi).map(e => e.dataset.s)
+            .concat([...document.querySelectorAll('[data-s-aria]')].filter(e => e.getAttribute('aria-label') !== STR[e.dataset.sAria].hi).map(e => e.dataset.sAria));
+          const st = JSON.parse(window.__st0); S.settings.ui = st.ui; S.settings.layers = st.layers; save(); applyLang();
+          return [bad, document.querySelectorAll('[data-s], [data-s-aria]').length]; })()""")
+        check('strings: in Hindi every text and screen-reader label of the template is its Hindi from strings.json', not hi[0] and hi[1] > 50, hi)
+        # every weight the app uses exists in each script's font (the owner: Hindi looked bold): a 600 Devanagari title
+        # resolves to a 600 face of NSDev, never falling back to its 700
+        w6 = await ev("""(async () => { await document.fonts.load('600 20px NSDev', 'पुस्तकालय'); await document.fonts.load('600 20px NSDev', 'ਗੁਰ');
+          const f = [...document.fonts].filter(x => x.family.replace(/["']/g, '') === 'NSDev' && x.weight === '600' && x.status === 'loaded');
+          return [f.some(x => /U\\+0*900-/i.test(x.unicodeRange)), f.some(x => /U\\+0*A00-/i.test(x.unicodeRange))]; })()""")
+        check('fonts: a 600-weight Devanagari or Gurmukhi title uses a 600 face of its script, as heavy as English', w6 == [True, True], w6)
+        # More settings: a line only between switches, never under the last switch of a group (the owner)
+        rule = await ev("""(async () => { await openWork('sundarkand', true); show('home'); show('settings'); await new Promise(r => setTimeout(r, 300));
+          const sws = [...document.querySelectorAll('#setBody .sw')], line = e => getComputedStyle(e).borderBottomStyle !== 'none' && parseFloat(getComputedStyle(e).borderBottomWidth) > 0;
+          const last = sws.filter(e => !(e.nextElementSibling && e.nextElementSibling.matches('.sw'))), mid = sws.filter(e => !last.includes(e));
+          return [last.length, last.filter(line).length, mid.length, mid.filter(e => !line(e)).length]; })()""")
+        check('More settings: a line between two switches, none under the last switch of a group', rule[0] >= 1 and rule[1] == 0 and rule[2] >= 1 and rule[3] == 0, rule)
+        # every switch in Reading says what it does on a line under it, never its own name again (the owner)
+        sub = await ev("""(() => { const r = [...document.querySelectorAll('#setBody .sw')].filter(e => ['str', 'ssv', 'slines', 'sfn'].includes((e.querySelector('input') || {}).id));
+          return r.map(e => { const s = e.querySelector('small'), name = e.querySelector('span').firstChild.textContent; return [e.querySelector('input').id, !!s && !!s.textContent && !s.textContent.includes(name)]; }); })()""")
+        check('More settings › Reading: every switch has a line under it that is not its own name', sub and all(x[1] for x in sub) and any(x[0] == 'slines' for x in sub), sub)
         # ⋮ order: Play from here · Write a note · Copy verse and meaning · Correct …
         order = await ev("(async () => { await openWork('manas', true); show('home'); openReader('k', 0); await new Promise(r => setTimeout(r, 300)); itemMenu(0); await new Promise(r => setTimeout(r, 200)); const r = [...document.querySelectorAll('#sheetBody [data-x]')].map(b => b.dataset.x); closeSheet(); return r; })()")
         check('⋮: Play from here · Write a note · Copy verse and meaning, nothing about timing (the ⚑ does it), and no Improve (no editing in the app)', order[:3] == ['play', 'note', 'copy'] and 'flag' not in order and 'edit' not in order, order)
@@ -1348,7 +1399,7 @@ async def main():
             S.settings.pair = 'hi,en'; syncLayers(); const c3 = cap(); delete S.settings.pair; S.settings.ui = 'en'; syncLayers();
             show('settings'); await new Promise(r => setTimeout(r, 200));
             const srcs = [!!document.querySelector('#setBody [data-src="pa"]') === (srcList('pa').length > 1), [...document.querySelectorAll('#sPair option')].map(o => o.textContent).join('|')];
-            openSearch('text'); document.querySelector('#q').value = 'ਪਰਖ ਅਰਥ'; runSearch(); const found = document.querySelectorAll('#sRes .res').length > 0 && !document.querySelector('#scope [data-s="pa"]').hidden;
+            openSearch('text'); document.querySelector('#q').value = 'ਪਰਖ ਅਰਥ'; runSearch(); const found = document.querySelectorAll('#sRes .res').length > 0 && !document.querySelector('#scope [data-scope="pa"]').hidden;
             toggleRecite(); const off = !S.settings.layers.pa; toggleRecite(); const back = !!S.settings.layers.pa;
             delete W.sources.pa; SRC.pa = null; IDX = null; S.settings = JSON.parse(S0); syncLayers(); save(); show('home');
             return {c1, c2, c3, lay, srcs, found, off, back}; })()""")
@@ -1728,6 +1779,8 @@ async def main():
         check('aria labels follow the interface language: in English none in Devanagari (headers, player, reader, verse buttons); in Hindi the header\'s are Hindi', al[0] == [] and al[1] > 20 and al[2] == [] and al[3] >= 4, al)
         # one icon for one meaning (the owner): the bin removes (a bookmark, a download), ✕ (i-x) only closes, stops or cancels
         src = open(os.path.join(ROOT, 'tools', 'site', 'app.js'), encoding='utf-8').read() + open(os.path.join(ROOT, 'tools', 'site', 'index_template.html'), encoding='utf-8').read()
+        STRS = json.load(open(os.path.join(ROOT, 'tools', 'site', 'strings.json'), encoding='utf-8'))['strings']   # a key read as its words (strings.json)
+        src = re.sub(r"\b(?:ST|STN)\('([a-z0-9_]+)'|data-s(?:-aria|-ph)?=\"([a-z0-9_]+)\"", lambda m: (lambda v: v['hi'] + ' ' + v['en'])(STRS[m.group(1) or m.group(2)]), src)
         near = lambda ic: [src[src.rfind('<button', 0, m.start()):m.start()] for m in re.finditer(re.escape('#' + ic + '"'), src)]
         xs, bins = near('i-x'), near('i-bin')
         check('one icon per meaning: no ✕ removes anything, every bin removes (bookmarks and downloads alike)', xs and not any(re.search(r'Remove|Delete|हटा', x) for x in xs) and len(bins) >= 2 and all(re.search(r'Remove|हटा', b) for b in bins) and 'data-del' in ''.join(bins), [x[-90:] for x in xs + bins])
@@ -1847,7 +1900,7 @@ async def main():
               const pj = $('#pJump'), was = pj.hidden; pj.hidden = false; const p = st(pj); pj.hidden = was; return [JSON.stringify(w) === JSON.stringify(p), w[0] !== d[0] && d[2] === 'none']; })()""")
         check('capsules: the white capsule and the Go to / Back to pills look alike; the dark one does not', look == [True, True], look)
         # a long message in the white capsule wraps inside the screen (nothing wider than the screen)
-        fit = await ev("""(() => { toastLight(T('अगले भागकी रिकॉर्डिंग नहीं — उसके बादका चल रहा है', 'Next part has no recording — playing the one after')); const t = $('#toast'), r = t.getBoundingClientRect(), ok = r.left >= 0 && r.right <= innerWidth && t.scrollWidth <= t.clientWidth + 1; t.classList.remove('on', 'act'); return ok; })()""")
+        fit = await ev("""(() => { toastLight(ST('player_part_skipped')); const t = $('#toast'), r = t.getBoundingClientRect(), ok = r.left >= 0 && r.right <= innerWidth && t.scrollWidth <= t.clientWidth + 1; t.classList.remove('on', 'act'); return ok; })()""")
         check('capsules: a long message in the white capsule stays inside the screen', fit)
         # A−/A+ scale the sheets and search results too, with nothing spilling sideways at the largest size
         zs = await ev("""(async () => { const was = S.settings.size, out = []; for (const sz of [21, 34]){ S.settings.size = sz; applyTheme(); await openWork('manas', true); openReader('M', dayRange('M', 27)[0]); await new Promise(r => setTimeout(r, 300)); $('#rMid').click(); await new Promise(r => setTimeout(r, 400));
@@ -2010,7 +2063,7 @@ async def group_paath(b, url, shots):
     # one word for one thing (docs/PLAYBOOK.md §6): a reader may be on a laptop, a tablet or a phone, so every text says device
     here = os.path.dirname(os.path.abspath(__file__)); root = os.path.dirname(os.path.dirname(here))
     src = open(os.path.join(here, 'app.js'), encoding='utf-8').read()
-    said = [x for pair in re.findall(r"T\(\s*'((?:[^'\\]|\\.)*)'\s*,\s*'((?:[^'\\]|\\.)*)'", src) for x in pair]
+    said = [v[l] for v in json.load(open(os.path.join(here, 'strings.json'), encoding='utf-8'))['strings'].values() for l in ('hi', 'en')]   # every fixed text (strings.json)
     said += re.findall(r"toast(?:Light|Act)?\(\s*'((?:[^'\\]|\\.)*)'", src)
     priv = re.sub(r'<style>.*?</style>', '', open(os.path.join(here, 'privacy.html'), encoding='utf-8').read(), flags=re.S)
     bad = [x for x in said if re.search(r'(?<!i)[Pp]hone|फ़ोन|फोन', x)] + (['privacy.html'] if re.search(r'(?<!i)[Pp]hone|फ़ोन|फोन', priv) else [])   # iPhone is a name (the iPhone app), not a phone

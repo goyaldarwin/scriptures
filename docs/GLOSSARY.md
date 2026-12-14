@@ -81,3 +81,59 @@ An algorithm is named `<stage>-algo-<method>`; a stage may gain more methods.
 | Fill | give a time to a verse no other stage found | `fill-algo-spread-by-length` |
 | Ordering | keep starts in order around confirmed times | `ordering-algo-forward-only` |
 | Lighting | decide which verse is lit, in the app | `lighting-algo-start-to-start` |
+
+## The app's places
+
+A place is one screen, sheet, bar or part of one that the reader meets in the app. Its id names it in the keys of `tools/site/strings.json` (`<place>_<words>`) and in its `used` lists; a new place is added there first, with the owner's approval (`docs/PLAYBOOK.md` §7). This table is made by the build from that file.
+
+<!-- places: made by tools/site/build.py from tools/site/strings.json; do not edit -->
+| Place | English | Hindi | What it is |
+|---|---|---|---|
+| `common` | Anywhere | हर जगह | Text the same wherever it appears: Share, Copied, Back, Play, Cancel. |
+| `header` | Header | शीर्ष पट्टी | The bar at the top of every page: ‹ Back, A− A+, the language capsule, search and ☰. |
+| `library` | Library | पुस्तकालय | The first page: every shelf and its works, with Recently opened. |
+| `library_work_row` | Library › Work row | पुस्तकालय › ग्रन्थकी पंक्ति | One work's row on the library or a shelf, with its open book for About. |
+| `library_shelf_choice` | Library › Shelf choice | पुस्तकालय › शेल्फ़ चुनना | The sheet that chooses which shelves the library shows. |
+| `shelf_page` | Shelf | शेल्फ़ | A shelf's own page: its title, its count and its works. |
+| `work_page` | Work page | ग्रन्थका पृष्ठ | A work's page: its name, line, introduction, Resume, Play all and the rows of its parts. |
+| `work_part_row` | Work page › Part row | ग्रन्थका पृष्ठ › भागकी पंक्ति | One part's row on a work page: number, name, count, ▶, time and ⋮. |
+| `work_part_menu` | Work page › Part menu | ग्रन्थका पृष्ठ › भागका मेनू | The sheet a part row's ⋮ opens: Play, Add to queue, Share. |
+| `work_partition` | Work page › Partition | ग्रन्थका पृष्ठ › विभाजन | The tabs above the part rows that switch between a work's partitions. |
+| `about` | About this work | ग्रन्थके बारेमें | The sheet with a work's name, line, introduction and facts, opened from its work page or its library row. |
+| `reader` | Reader | पाठ | The page that shows a work's verses with their meanings, one part at a time. |
+| `reader_verse` | Reader › Verse | पाठ › पद | One verse as the reader shows it: its lines, meanings, ▶, ⋮ and bookmark. |
+| `reader_verse_menu` | Reader › Verse menu | पाठ › पदका मेनू | The menu a verse's ⋮ opens: play, repeat, bookmark, note, copy, share, improve. |
+| `reader_note` | Reader › Note | पाठ › टिप्पणी | The sheet where a reader writes their own note on a verse. |
+| `reader_correction` | Reader › Correction | पाठ › सुधार | The sheet where a reader corrects a verse or a meaning from their printed book. |
+| `reader_section` | Reader › Section | पाठ › प्रसंग | The sheet that jumps to a section or a topic of the part being read. |
+| `reader_footer` | Reader › Footer | पाठ › नीचेकी पट्टी | The bar at the bottom of the reader: previous part, where you are, next part. |
+| `reader_vishram` | Reader › Vishram | पाठ › विश्राम | The box at the end of a Vishram or day: its name and ✓ Complete. |
+| `reader_recitation` | Reader › Recitation mode | पाठ › पाठ मोड | The reader with the meanings hidden, verses only. |
+| `word` | Word meaning | शब्दका अर्थ | The sheet a tapped word opens: the word, its language, its parts and meanings. |
+| `player` | Player | प्लेयर | The bar at the bottom that plays a recording: the video, ◀ ▶ ▶|, repeat, speed, ✕. |
+| `player_speed` | Player › Speed | प्लेयर › गति | The sheet that sets the playing speed. |
+| `player_queue` | Player › Queue | प्लेयर › कतार | What plays after the part now playing, as the player line names it. |
+| `search` | Search | खोज | The search page: its box, its chips and its results. |
+| `search_library` | Search › Library search | खोज › पुस्तकालयमें खोज | Search over works, authors and shelves, opened from the library. |
+| `search_work` | Search › Work search | खोज › ग्रन्थमें खोज | Search over a work's verses and meanings, opened from its work page or reader. |
+| `bookmarks` | Bookmarks & notes | बुकमार्क और टिप्पणियाँ | The page that lists the bookmarked verses and the notes (☰ › Bookmarks & notes). |
+| `menu` | Menu | मेनू | The sheet ☰ opens: Bookmarks & notes, Dark theme, Group paath, Share the app, Take the tour, More settings. |
+| `settings` | More settings | और सेटिंग | The page of the rarer settings (☰ › More settings). |
+| `settings_reading` | More settings › Reading | और सेटिंग › पढ़ना | The switches for how verses show: Transliteration, Accent marks, Meaning per line, Footnotes. |
+| `settings_source` | More settings › Source | और सेटिंग › स्रोत | The choice of meaning, commentary and recording sources. |
+| `settings_my_file` | More settings › My file | और सेटिंग › मेरी फ़ाइल | Save and Open of the reader's own data file. |
+| `settings_reminder` | More settings › Reminder | और सेटिंग › याद दिलाना | The daily reminder and its days. |
+| `settings_audio_timing` | More settings › Audio timing | और सेटिंग › ऑडियोका समय | The admins' tools for setting and publishing verse times. |
+| `downloads` | Downloads | डाउनलोड | The page of works kept on the device for reading offline (☰ › Downloads). |
+| `contact` | Contact us | संपर्क करें | The sheet for writing to the owner: something not working, or an idea. |
+| `parayan_vidhi` | Parayan vidhi | पारायण-विधि | The page with the Parayan vidhi, Aarti and Visarjan. |
+| `group_path` | Group paath | सामूहिक पाठ | The sheet that leads or joins a group paath. |
+| `group_path_lead` | Group paath › Lead | सामूहिक पाठ › चलाना | Leading a group paath from this device: the code, QR and who has joined. |
+| `group_path_join` | Group paath › Join | सामूहिक पाठ › जुड़ना | Joining a group paath with the leader's code. |
+| `group_path_following` | Group paath › Following | सामूहिक पाठ › साथ चलना | The bar a following device shows while in a group paath. |
+| `tour` | Tour | परिचय | The welcome card and the steps that point out the app's parts. |
+| `timing` | Verse times | पदोंका समय | The controls under a verse while Set verse times is on: Starts now, Ends now, ✓ Confirm. |
+| `timing_helper_file` | Verse times › Helper's file | पदोंका समय › सहायककी फ़ाइल | Opening a helper's file of times and taking or hearing them. |
+| `link` | Link | लिंक | Opening a shared link to a work, a part or a verse. |
+| `offline` | Offline | बिना इंटरनेट | What the app says when the internet is not there. |
+<!-- /places -->
