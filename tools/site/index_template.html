@@ -114,6 +114,7 @@ html,body{overflow-x:clip}
 .btn[disabled]{opacity:.45;pointer-events:none}
 .tgrp{display:inline-flex;align-items:stretch}.tgrp button+button{margin-left:-1px}.tgrp .tn{min-width:30px;padding:6px 0;font-size:16px;line-height:1}.tgrp .tn:first-child{border-radius:10px 0 0 10px}.tgrp .tn:first-child+button{border-radius:0}.tgrp .tn:first-child+button:last-child{border-radius:0 10px 10px 0}.tgrp button:not(.tn)+.tn{border-radius:0 10px 10px 0}
 .tmark{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px;margin:8px 0 2px}.tmark button{border:1px solid var(--saffron);color:var(--saffron);border-radius:10px;padding:6px 10px;font-size:13.5px;font-weight:700;background:var(--bg)}.tmark button:active{background:color-mix(in srgb,var(--saffron) 18%,transparent)}.tinfo{width:100%;text-align:center;font-size:12.5px;color:var(--muted);font-variant-numeric:tabular-nums}.tinfo .test{color:var(--saffron)}
+.tmark .tic{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:2.2;stroke-linecap:round;vertical-align:-3px;margin-right:4px}   /* the clock and the stop square of Starts now / Ends now */
 .tchips{width:100%;display:flex;justify-content:center;gap:6px;margin-top:-2px}.tmark .tchip{padding:1px 9px;font-size:12px;border-radius:12px;line-height:1.5}   /* Until next as a chip under the times */
 .vundo{position:absolute;left:-28px;bottom:0;height:calc(var(--verse-size) * 1.6);display:flex;align-items:center}.vundo .vb{width:26px;color:var(--saffron);opacity:1}.vundo .vb svg{width:20px;height:20px;stroke-width:2.2;stroke-linecap:round}   /* ↶ Undo: the fourth corner, bottom left, under ▶ */
 body.timing .verse.tohear{box-shadow:inset 3px 0 0 var(--saffron)}.thear{margin:10px 0}.thear summary{cursor:pointer;font-size:15px}.tlist{display:flex;flex-direction:column;max-height:50vh;overflow:auto;margin-top:6px}.tlist button{text-align:left;padding:9px 4px;border-bottom:1px solid var(--rule);font-size:15px}
@@ -135,14 +136,14 @@ body.timing .verse.tohear{box-shadow:inset 3px 0 0 var(--saffron)}.thear{margin:
 .vb{width:19px;height:30px;display:inline-grid;place-items:center;color:var(--muted);opacity:.75}
 .vb svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linejoin:round}
 .vb.bm-on{color:var(--saffron);opacity:1}
-/* timing mode, a verse of more than 5 lines: ⏱ before each line, ⏹ after it (app.js lineButtons); filled saffron once you set it, blue once sent */
+/* timing mode, a verse of more than 5 lines: the clock before each line, the stop square after it (app.js lineButtons); filled saffron once you set it, blue once sent */
 /* pinned to the two sides of the line's first row, never in its text (the owner: they wrapped onto rows of their own at a large letter size) */
 .vtext p.lt{padding:0 32px}.vb.lt{position:absolute;top:calc(var(--verse-size) * .8 - 15px);width:30px;height:30px;border-radius:50%;font-size:17px;line-height:30px;padding:0;margin:0;opacity:1;color:var(--saffron)}.vb.lt.ls{left:0}.vb.lt.le{right:0}.vb.lt svg{width:20px;height:20px;stroke-width:1.8;stroke-linecap:round}
-.vb.lt.mine{background:var(--saffron-soft);box-shadow:0 0 0 2px var(--saffron)}.vb.lt.sent{background:var(--indigo-soft);box-shadow:0 0 0 2px var(--indigo)}   /* ⏱ / ⏹ as on Starts now / Ends now; set: a saffron ring, sent: a blue one */
+.vb.lt.mine{background:var(--saffron-soft);box-shadow:0 0 0 2px var(--saffron)}.vb.lt.sent{background:var(--indigo-soft);box-shadow:0 0 0 2px var(--indigo)}   /* the clock / stop square as on Starts now / Ends now; set: a saffron ring, sent: a blue one */
 .vbm{width:26px;color:var(--indigo);opacity:.85}.vbm svg{width:20px;height:20px;stroke-width:2.2}   /* the bookmark sign larger and darker, easy to see */
 .vend .vb{width:26px;color:var(--indigo);opacity:.85}.vend .vb svg{width:20px;height:20px}   /* ⋮ as large and as blue as the bookmark sign; ▶ keeps its saffron: the main action */
 .bmsec{margin-top:18px}.bmsec summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:8px;padding:2px 0}.bmsec summary::-webkit-details-marker{display:none}.bmsec summary::before{content:'›';display:inline-block;color:var(--muted);font-size:22px;line-height:1;transform:rotate(90deg);transition:transform .15s}.bmsec:not([open]) summary::before{transform:none}.bmsec summary h2{font-size:19px;margin:0}
-.bmrow{display:flex;align-items:stretch;gap:6px}.bmrow .res{flex:1;min-width:0}.bmdel{flex:none;width:44px;display:grid;place-items:center;color:var(--muted);border-bottom:1px solid var(--rule)}.bmdel svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2}
+.bmrow{display:flex;align-items:stretch;gap:6px}.bmrow .res{flex:1;min-width:0}.bmdel{flex:none;width:44px;display:grid;place-items:center;color:var(--muted);border-bottom:1px solid var(--rule)}.bmdel svg{width:19px;height:19px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .bmread{margin:10px 0 8px}   /* Read the bookmarked verses: the whole list as a reading */
 .bmparts{border:1px solid var(--rule);border-radius:18px;background:var(--surface);overflow:hidden;margin:6px 0 4px}.bmpart+.bmpart{border-top:1px solid var(--rule)}.bmph{display:flex;align-items:center;gap:8px;padding:4px 10px 4px 12px}.bmpt{flex:1;min-width:0;min-height:48px;display:flex;align-items:center;gap:10px;text-align:left}.bmpt b{font-weight:600}.bmpt .cnt{color:var(--muted)}.bmpt .chev{display:inline-block;width:14px;color:var(--muted);font-size:20px;line-height:1;transition:transform .15s}.bmpt .chev.on{transform:rotate(90deg)}.bmpr{flex:none;height:36px;padding:0 14px;border-radius:999px;border:1.5px solid var(--indigo);color:var(--indigo);font-weight:600;font-size:14px}.bmpl{padding:0 12px 6px 30px}.bmpl .res:last-child,.bmpl .bmrow:last-child .res,.bmpl .bmrow:last-child .bmdel{border-bottom:0}.bmmore{display:block;width:100%;min-height:44px;text-align:left;color:var(--indigo);font-weight:600;font-size:14px;border-top:1px solid var(--rule)}   /* a long list grouped by part (Bookmarks & notes) */
 .vb.bm-on svg{fill:var(--saffron)}
@@ -184,8 +185,7 @@ body.timing .verse.tohear{box-shadow:inset 3px 0 0 var(--saffron)}.thear{margin:
 .note .who{font-size:12px;opacity:.8;display:flex;gap:8px;align-items:center}
 .note .who button{margin-left:auto;font-size:12px;text-decoration:underline}
 .pause{margin:22px 0;padding:14px;border:1.5px dashed var(--saffron);border-radius:16px;text-align:center;background:var(--saffron-soft)}
-.pause b{display:block;font-size:17px;color:var(--saffron)}
-.pause .sub{font-size:13px;color:var(--muted);margin:2px 0 10px}
+.pause b{display:block;font-size:17px;color:var(--saffron);margin-bottom:10px}
 .colo{margin:26px 0;text-align:center;color:var(--muted);font-size:14.5px}
 .player{position:fixed;left:0;right:0;bottom:0;padding-bottom:env(safe-area-inset-bottom);z-index:21;background:var(--surface);border-top:1px solid var(--rule);box-shadow:0 -4px 14px rgba(0,0,0,.06)}
 .player .wrap{display:flex;align-items:center;gap:2px;min-height:56px}
@@ -455,38 +455,34 @@ body.gpf #rBody{padding-bottom:120px}body.gpf .toast{bottom:calc(84px + env(safe
  <symbol id="i-undo" viewBox="0 0 24 24"><path d="M9 14L4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/></symbol>
  <symbol id="i-back" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
  <symbol id="i-fwd" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
- <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.4"/></symbol>
  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></symbol>
  <symbol id="i-more" viewBox="0 0 24 24"><circle cx="12" cy="5" r="2.1" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="2.1" fill="currentColor" stroke="none"/><circle cx="12" cy="19" r="2.1" fill="currentColor" stroke="none"/></symbol>
  <symbol id="i-bm" viewBox="0 0 24 24"><path d="M7 4h10v16l-5-3.5L7 20z"/></symbol>
  <symbol id="i-note" viewBox="0 0 24 24"><path d="M5 4h14v12l-4 4H5z"/><path d="M15 20v-4h4"/><path d="M8.5 9h7M8.5 12.5h5"/></symbol>
  <symbol id="i-shelves" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="2"/><path d="M3.5 12h17M7.5 6.5v5.5M10.5 7.5v4.5M15.5 6.5l1.6 5.3M8.5 15v5.5M11.5 16v4.5"/></symbol>
- <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></symbol>
  <symbol id="i-set" viewBox="0 0 24 24"><path d="M10.8 4.5 L11.0 1.9 L13.0 1.9 L13.2 4.5 L13.5 4.5 L16.2 5.7 L16.4 5.8 L18.5 4.1 L19.9 5.5 L18.2 7.6 L18.3 7.8 L19.5 10.5 L19.5 10.8 L22.1 11.0 L22.1 13.0 L19.5 13.2 L19.5 13.5 L18.3 16.2 L18.2 16.4 L19.9 18.5 L18.5 19.9 L16.4 18.2 L16.2 18.3 L13.5 19.5 L13.2 19.5 L13.0 22.1 L11.0 22.1 L10.8 19.5 L10.5 19.5 L7.8 18.3 L7.6 18.2 L5.5 19.9 L4.1 18.5 L5.8 16.4 L5.7 16.2 L4.5 13.5 L4.5 13.2 L1.9 13.0 L1.9 11.0 L4.5 10.8 L4.5 10.5 L5.7 7.8 L5.8 7.6 L4.1 5.5 L5.5 4.1 L7.6 5.8 L7.8 5.7 L10.5 4.5 Z"/><circle cx="12" cy="12" r="3"/></symbol>
- <symbol id="i-cal" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></symbol>
  <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6.5C10.2 5.2 7.6 4.6 4 4.8v12.6c3.6-.2 6.2.4 8 1.7"/><path d="M12 6.5c1.8-1.3 4.4-1.9 8-1.7v12.6c-3.6-.2-6.2.4-8 1.7"/><path d="M12 6.5v12.6"/></symbol><symbol id="i-lamp" viewBox="0 0 24 24"><path d="M12 3c2 3 3 4.5 3 6.5a3 3 0 0 1-6 0C9 7.5 10 6 12 3z"/><path d="M5 15h14l-2 5H7z"/></symbol>
  <symbol id="i-edit" viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/></symbol>
  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></symbol>
- <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
- <symbol id="i-jump" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+ <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol><symbol id="i-stop" viewBox="0 0 24 24"><rect x="6.5" y="6.5" width="11" height="11" rx="1.5"/></symbol>
  <symbol id="i-recite" viewBox="0 0 24 24"><path d="M12 6.5C10 5 7 4.5 3.5 5v13c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5z"/><path d="M12 6.5v13"/></symbol>
  <symbol id="i-theme" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17A8.5 8.5 0 0 0 12 3.5z" fill="currentColor" stroke="none"/></symbol>
  <symbol id="i-group" viewBox="0 0 24 24"><circle cx="12" cy="7.5" r="3"/><path d="M6.5 19.5c0-3.2 2.5-5.5 5.5-5.5s5.5 2.3 5.5 5.5"/><circle cx="5" cy="10" r="2.2"/><path d="M1.5 18.5c0-2.4 1.5-4.1 3.5-4.1"/><circle cx="19" cy="10" r="2.2"/><path d="M22.5 18.5c0-2.4-1.5-4.1-3.5-4.1"/></symbol>
  <symbol id="i-queue" viewBox="0 0 24 24"><path d="M4 6h12M4 12h12M4 18h7M17 15v6M14 18h6"/></symbol>
  <symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5.5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="18.5" r="2.5"/><path d="M8.2 10.8l7.6-4.1M8.2 13.2l7.6 4.1"/></symbol>
  <symbol id="i-tour" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M9.6 9.5a2.5 2.5 0 1 1 3.4 2.3c-.6.3-1 .8-1 1.5v.6"/><circle cx="12" cy="16.8" r=".6"/></symbol>
- <symbol id="i-text" viewBox="0 0 24 24"><path d="M4 7V5h16v2M12 5v14M9 19h6"/></symbol><symbol id="i-chev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol><symbol id="i-bin" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></symbol><symbol id="i-dl" viewBox="0 0 24 24"><path d="M12 4v11M7.5 10.5L12 15l4.5-4.5M5 19h14"/></symbol>
+ <symbol id="i-chev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol><symbol id="i-bin" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></symbol><symbol id="i-dl" viewBox="0 0 24 24"><path d="M12 4v11M7.5 10.5L12 15l4.5-4.5M5 19h14"/></symbol>
 </svg>
 
 <!-- LIBRARY -->
 <section id="library" class="view on">
  <div class="bar"><div class="wrap">
   <nav class="crumbrow" id="libCrumbs"></nav>
-  <div class="sz"><button class="szm" aria-label="छोटा अक्षर">A<sup>−</sup></button><button class="szp" aria-label="बड़ा अक्षर">A<sup>+</sup></button></div>
+  <div class="sz"><button class="szm" aria-label="छोटा अक्षर" data-en-aria="Smaller letters">A<sup>−</sup></button><button class="szp" aria-label="बड़ा अक्षर" data-en-aria="Larger letters">A<sup>+</sup></button></div>
   <div class="lyr uilang"><button data-u="hi">हिं</button><button data-u="en" class="lat">En</button></div>
-  <button class="ib hsearch" id="libSearchBtn" aria-label="खोजें"><svg><use href="#i-search"/></svg></button>
-  <button class="ib hmenu" id="libMenu" aria-label="मेनू"><svg><use href="#i-menu"/></svg></button>
+  <button class="ib hsearch" id="libSearchBtn" aria-label="खोजें" data-en-aria="Search"><svg><use href="#i-search"/></svg></button>
+  <button class="ib hmenu" id="libMenu" aria-label="मेनू" data-en-aria="Menu"><svg><use href="#i-menu"/></svg></button>
  </div></div>
  <div class="wrap zoomable">
   <div class="hero"><h1 id="libTitle" data-en="Library">पुस्तकालय</h1><p id="libSub" class="libsub"></p></div>
@@ -498,15 +494,15 @@ body.gpf #rBody{padding-bottom:120px}body.gpf .toast{bottom:calc(84px + env(safe
 <!-- HOME (one work) -->
 <section id="home" class="view">
  <div class="bar"><div class="wrap">
-  <button class="ib hback" id="hLib" aria-label="वापस"><svg><use href="#i-back"/></svg></button>
+  <button class="ib hback" id="hLib" aria-label="वापस" data-en-aria="Back"><svg><use href="#i-back"/></svg></button>
   <span class="grow"></span>
-  <div class="sz"><button class="szm" aria-label="छोटा अक्षर">A<sup>−</sup></button><button class="szp" aria-label="बड़ा अक्षर">A<sup>+</sup></button></div>
+  <div class="sz"><button class="szm" aria-label="छोटा अक्षर" data-en-aria="Smaller letters">A<sup>−</sup></button><button class="szp" aria-label="बड़ा अक्षर" data-en-aria="Larger letters">A<sup>+</sup></button></div>
   <div class="lyr uilang"><button data-u="hi">हिं</button><button data-u="en" class="lat">En</button></div>
-  <button class="ib hsearch" id="hSearch" aria-label="खोजें"><svg><use href="#i-search"/></svg></button>
-  <button class="ib hmenu" id="hMenu" aria-label="मेनू"><svg><use href="#i-menu"/></svg></button>
+  <button class="ib hsearch" id="hSearch" aria-label="खोजें" data-en-aria="Search"><svg><use href="#i-search"/></svg></button>
+  <button class="ib hmenu" id="hMenu" aria-label="मेनू" data-en-aria="Menu"><svg><use href="#i-menu"/></svg></button>
  </div></div>
  <div class="wrap zoomable">
-  <div class="hero"><h1 id="hTitle"></h1><p class="hsubrow"><span id="hSub"></span></p><p class="hintro" id="hIntro"></p><button class="habout" id="hAbout"><span data-en="About this work ›">इस रचनाके बारेमें ›</span></button><div class="heroacts"><span id="contCard"></span><button class="btn playall" id="hPlayAll" hidden><span><svg><use href="#i-play"/></svg><span data-en="Play all">सम्पूर्ण पाठ सुनें</span></span><small id="hPlayT"></small></button></div><p class="contat" id="contAt" hidden></p></div>
+  <div class="hero"><h1 id="hTitle"></h1><p class="hsubrow"><span id="hSub"></span></p><p class="hintro" id="hIntro"></p><button class="habout" id="hAbout"><span data-en="About this work ›">इस ग्रन्थके बारेमें ›</span></button><div class="heroacts"><span id="contCard"></span><button class="btn playall" id="hPlayAll" hidden><span><svg><use href="#i-play"/></svg><span data-en="Play all">सम्पूर्ण पाठ सुनें</span></span><small id="hPlayT"></small></button></div><p class="contat" id="contAt" hidden></p></div>
   <div class="seg" id="orgSeg"></div>
   <ul class="list" id="orgList"></ul>
   <div style="height:40px"></div>
@@ -516,13 +512,12 @@ body.gpf #rBody{padding-bottom:120px}body.gpf .toast{bottom:calc(84px + env(safe
 <!-- READER -->
 <section id="reader" class="view">
  <div class="bar"><div class="wrap">
-  <button class="ib hback" id="rBack" aria-label="वापस"><svg><use href="#i-back"/></svg></button>
+  <button class="ib hback" id="rBack" aria-label="वापस" data-en-aria="Back"><svg><use href="#i-back"/></svg></button>
   <span class="grow"></span>
-  <button class="pill" id="rRecite" hidden style="padding:6px 10px;font-size:13px"><span data-en="Recitation mode">पाठ मोड</span> ✕</button>
-  <div class="sz"><button class="szm" id="rSmaller" aria-label="छोटा अक्षर">A<sup>−</sup></button><button class="szp" id="rBigger" aria-label="बड़ा अक्षर">A<sup>+</sup></button></div>
-  <div class="lyr layers" id="rLayers"><button data-l="h">हिं</button><button data-l="e" class="lat">En</button><button data-l="w">शब्द</button><button data-l="r" class="lrec" aria-label="पाठ मोड · Recitation mode" title="Recitation mode"><svg><use href="#i-recite"/></svg></button></div>
-  <button class="ib hsearch" id="rSearch" aria-label="खोजें"><svg><use href="#i-search"/></svg></button>
-  <button class="ib hmenu" id="rMore" aria-label="मेनू"><svg><use href="#i-menu"/></svg></button>
+  <div class="sz"><button class="szm" id="rSmaller" aria-label="छोटा अक्षर" data-en-aria="Smaller letters">A<sup>−</sup></button><button class="szp" id="rBigger" aria-label="बड़ा अक्षर" data-en-aria="Larger letters">A<sup>+</sup></button></div>
+  <div class="lyr layers" id="rLayers"><button data-l="h">हिं</button><button data-l="e" class="lat">En</button><button data-l="w">शब्द</button><button data-l="r" class="lrec" aria-label="पाठ मोड" data-en-aria="Recitation mode" title="पाठ मोड"><svg><use href="#i-recite"/></svg></button></div>
+  <button class="ib hsearch" id="rSearch" aria-label="खोजें" data-en-aria="Search"><svg><use href="#i-search"/></svg></button>
+  <button class="ib hmenu" id="rMore" aria-label="मेनू" data-en-aria="Menu"><svg><use href="#i-menu"/></svg></button>
  </div></div>
  <div class="wrap" id="rBody"></div>
  <div class="navbar"><div class="wrap">
@@ -534,66 +529,66 @@ body.gpf #rBody{padding-bottom:120px}body.gpf .toast{bottom:calc(84px + env(safe
 <div id="player" class="player" hidden><div id="pLine" class="pline" lang="pa" hidden></div><div class="pbar"><span id="pProg"></span></div><div class="wrap pwrap">
   <div class="ytw"><div id="ytBox"></div></div>
   <div class="pside">
-   <div class="ptop"><span class="pchips"><button class="ploop" id="pLoop" aria-label="repeat" aria-pressed="false"><svg><use href="#i-loop"/></svg></button><button class="prate" id="pRate" aria-label="speed">1×</button></span><button class="ib" id="pClose" aria-label="stop"><svg><use href="#i-x"/></svg></button></div>
-   <div class="ptime"><button class="ptohear" id="pToHear" hidden aria-label="next to hear"></button><button class="pstep" id="pStep" hidden aria-label="step">±0.5 s</button></div>
+   <div class="ptop"><span class="pchips"><button class="ploop" id="pLoop" aria-label="दोहराव" data-en-aria="Repeat" aria-pressed="false"><svg><use href="#i-loop"/></svg></button><button class="prate" id="pRate" aria-label="गति" data-en-aria="Speed">1×</button></span><button class="ib" id="pClose" aria-label="बंद करें" data-en-aria="Stop"><svg><use href="#i-x"/></svg></button></div>
+   <div class="ptime"><button class="ptohear" id="pToHear" hidden aria-label="अगला जो सुनना है" data-en-aria="Next to hear"></button><button class="pstep" id="pStep" hidden aria-label="समयका क़दम" data-en-aria="Step">±0.5 s</button></div>
    <button class="pinfo" id="pInfo"><b id="pVerse"></b><small id="pTrack" class="lat"></small></button>
    <div class="pctl">
-    <button class="ib" id="pPrev" aria-label="previous verse"><svg><use href="#i-prev"/></svg></button>
-    <button class="ib pmain" id="pPlay" aria-label="play/pause"><svg><use href="#i-pause"/></svg></button>
-    <button class="ib" id="pNext" aria-label="next verse"><svg><use href="#i-next"/></svg></button>
+    <button class="ib" id="pPrev" aria-label="पिछला पद" data-en-aria="Previous verse"><svg><use href="#i-prev"/></svg></button>
+    <button class="ib pmain" id="pPlay" aria-label="सुनें या रोकें" data-en-aria="Play or pause"><svg><use href="#i-pause"/></svg></button>
+    <button class="ib" id="pNext" aria-label="अगला पद" data-en-aria="Next verse"><svg><use href="#i-next"/></svg></button>
    </div>
   </div>
 </div></div>
 <!-- SEARCH -->
 <section id="search" class="view">
  <div class="bar"><div class="wrap">
-  <button class="ib" data-back aria-label="वापस"><svg><use href="#i-back"/></svg></button>
-  <input id="q" type="search" placeholder="शब्द, अर्थ या English में खोजें" data-en-ph="Search a word, meaning or English" autocomplete="off" style="flex:1">
-  <button class="ib hmenu" data-hmenu aria-label="मेनू"><svg><use href="#i-menu"/></svg></button>
+  <button class="ib" data-back aria-label="वापस" data-en-aria="Back"><svg><use href="#i-back"/></svg></button>
+  <input id="q" type="search" autocomplete="off" style="flex:1">
+  <button class="ib hmenu" data-hmenu aria-label="मेनू" data-en-aria="Menu"><svg><use href="#i-menu"/></svg></button>
  </div></div>
  <div class="wrap">
   <div class="scope" id="sIn" hidden></div>
   <div class="scope" id="scope">
-   <button class="chip on" data-s="v" data-en="Verses">मूल पाठ</button><button class="chip on" data-s="h" data-en="Hindi meaning">हिंदी अर्थ</button><button class="chip on" data-s="e" data-en="English meaning">अंग्रेज़ी अर्थ</button><button class="chip on" data-s="pa" data-en="Punjabi meaning" hidden>पंजाबी अर्थ</button><button class="chip on" data-s="n" data-en="My notes">मेरी टिप्पणियाँ</button>
+   <button class="chip on" data-s="v" data-en="Verses">पद</button><button class="chip on" data-s="h" data-en="Hindi meaning">हिंदी अर्थ</button><button class="chip on" data-s="e" data-en="English meaning">अंग्रेज़ी अर्थ</button><button class="chip on" data-s="pa" data-en="Punjabi meaning" hidden>पंजाबी अर्थ</button><button class="chip on" data-s="n" data-en="My notes">मेरी टिप्पणियाँ</button>
   </div>
-  <div id="sRes" class="zoomable"><div class="empty" data-en="Type any word from a verse, its Hindi meaning or its English meaning.">चौपाई, दोहे या अर्थका कोई भी शब्द लिखें।</div></div>
+  <div id="sRes" class="zoomable"><div class="empty" data-en="Type a word or a line.">कोई शब्द या पंक्ति लिखें।</div></div>
  </div>
 </section>
 
 <!-- BOOKMARKS -->
 <section id="bookmarks" class="view">
- <div class="bar"><div class="wrap"><button class="ib hback" data-back aria-label="वापस"><svg><use href="#i-back"/></svg></button><span class="grow"></span><div class="sz"><button class="szm" aria-label="छोटा अक्षर">A<sup>−</sup></button><button class="szp" aria-label="बड़ा अक्षर">A<sup>+</sup></button></div><div class="lyr uilang"><button data-u="hi">हिं</button><button data-u="en" class="lat">En</button></div><button class="ib hsearch" data-hsearch aria-label="खोजें"><svg><use href="#i-search"/></svg></button><button class="ib hmenu" data-hmenu aria-label="मेनू"><svg><use href="#i-menu"/></svg></button></div></div>
+ <div class="bar"><div class="wrap"><button class="ib hback" data-back aria-label="वापस" data-en-aria="Back"><svg><use href="#i-back"/></svg></button><span class="grow"></span><div class="sz"><button class="szm" aria-label="छोटा अक्षर" data-en-aria="Smaller letters">A<sup>−</sup></button><button class="szp" aria-label="बड़ा अक्षर" data-en-aria="Larger letters">A<sup>+</sup></button></div><div class="lyr uilang"><button data-u="hi">हिं</button><button data-u="en" class="lat">En</button></div><button class="ib hsearch" data-hsearch aria-label="खोजें" data-en-aria="Search"><svg><use href="#i-search"/></svg></button><button class="ib hmenu" data-hmenu aria-label="मेनू" data-en-aria="Menu"><svg><use href="#i-menu"/></svg></button></div></div>
  <div class="wrap"><div class="hero ptitle"><h1 data-en="Bookmarks &amp; notes">बुकमार्क और टिप्पणियाँ</h1></div></div>
  <div class="wrap zoomable" id="bmBody"></div>
 </section>
 
 <!-- SETTINGS -->
 <section id="settings" class="view page">
- <div class="bar"><div class="wrap"><button class="ib hback" data-back aria-label="वापस"><svg><use href="#i-back"/></svg></button><span class="grow"></span><div class="sz"><button class="szm" aria-label="छोटा अक्षर">A<sup>−</sup></button><button class="szp" aria-label="बड़ा अक्षर">A<sup>+</sup></button></div><div class="lyr uilang"><button data-u="hi">हिं</button><button data-u="en" class="lat">En</button></div><button class="ib hsearch" data-hsearch aria-label="खोजें"><svg><use href="#i-search"/></svg></button><button class="ib hmenu" data-hmenu aria-label="मेनू"><svg><use href="#i-menu"/></svg></button></div></div>
+ <div class="bar"><div class="wrap"><button class="ib hback" data-back aria-label="वापस" data-en-aria="Back"><svg><use href="#i-back"/></svg></button><span class="grow"></span><div class="sz"><button class="szm" aria-label="छोटा अक्षर" data-en-aria="Smaller letters">A<sup>−</sup></button><button class="szp" aria-label="बड़ा अक्षर" data-en-aria="Larger letters">A<sup>+</sup></button></div><div class="lyr uilang"><button data-u="hi">हिं</button><button data-u="en" class="lat">En</button></div><button class="ib hsearch" data-hsearch aria-label="खोजें" data-en-aria="Search"><svg><use href="#i-search"/></svg></button><button class="ib hmenu" data-hmenu aria-label="मेनू" data-en-aria="Menu"><svg><use href="#i-menu"/></svg></button></div></div>
  <div class="wrap"><div class="hero ptitle"><h1 data-en="More settings">और सेटिंग</h1></div></div>
  <div class="wrap zoomable" id="setBody"></div>
 </section>
 
 <!-- DOWNLOADS (the iPhone app only: ☰ › Downloads) -->
 <section id="downloads" class="view page">
- <div class="bar"><div class="wrap"><button class="ib hback" data-back aria-label="वापस"><svg><use href="#i-back"/></svg></button><span class="grow"></span><div class="sz"><button class="szm" aria-label="छोटा अक्षर">A<sup>−</sup></button><button class="szp" aria-label="बड़ा अक्षर">A<sup>+</sup></button></div><div class="lyr uilang"><button data-u="hi">हिं</button><button data-u="en" class="lat">En</button></div><button class="ib hsearch" data-hsearch aria-label="खोजें"><svg><use href="#i-search"/></svg></button><button class="ib hmenu" data-hmenu aria-label="मेनू"><svg><use href="#i-menu"/></svg></button></div></div>
+ <div class="bar"><div class="wrap"><button class="ib hback" data-back aria-label="वापस" data-en-aria="Back"><svg><use href="#i-back"/></svg></button><span class="grow"></span><div class="sz"><button class="szm" aria-label="छोटा अक्षर" data-en-aria="Smaller letters">A<sup>−</sup></button><button class="szp" aria-label="बड़ा अक्षर" data-en-aria="Larger letters">A<sup>+</sup></button></div><div class="lyr uilang"><button data-u="hi">हिं</button><button data-u="en" class="lat">En</button></div><button class="ib hsearch" data-hsearch aria-label="खोजें" data-en-aria="Search"><svg><use href="#i-search"/></svg></button><button class="ib hmenu" data-hmenu aria-label="मेनू" data-en-aria="Menu"><svg><use href="#i-menu"/></svg></button></div></div>
  <div class="wrap"><div class="hero ptitle"><h1 data-en="Downloads">डाउनलोड</h1></div></div>
  <div class="wrap zoomable" id="dlBody"></div>
 </section>
 
 <!-- VIDHI -->
 <section id="vidhi" class="view vidhi">
- <div class="bar"><div class="wrap"><button class="ib hback" data-back aria-label="वापस"><svg><use href="#i-back"/></svg></button><span class="grow"></span><div class="sz"><button class="szm" aria-label="छोटा अक्षर">A<sup>−</sup></button><button class="szp" aria-label="बड़ा अक्षर">A<sup>+</sup></button></div><div class="lyr" id="vidLang"><button data-l="h">हिं</button><button data-l="e" class="lat">En</button></div><button class="ib hsearch" data-hsearch aria-label="खोजें"><svg><use href="#i-search"/></svg></button><button class="ib hmenu" data-hmenu aria-label="मेनू"><svg><use href="#i-menu"/></svg></button></div></div>
+ <div class="bar"><div class="wrap"><button class="ib hback" data-back aria-label="वापस" data-en-aria="Back"><svg><use href="#i-back"/></svg></button><span class="grow"></span><div class="sz"><button class="szm" aria-label="छोटा अक्षर" data-en-aria="Smaller letters">A<sup>−</sup></button><button class="szp" aria-label="बड़ा अक्षर" data-en-aria="Larger letters">A<sup>+</sup></button></div><div class="lyr" id="vidLang"><button data-l="h">हिं</button><button data-l="e" class="lat">En</button></div><button class="ib hsearch" data-hsearch aria-label="खोजें" data-en-aria="Search"><svg><use href="#i-search"/></svg></button><button class="ib hmenu" data-hmenu aria-label="मेनू" data-en-aria="Menu"><svg><use href="#i-menu"/></svg></button></div></div>
  <div class="wrap"><div class="hero ptitle"><h1 data-en="Parayan vidhi">पारायण-विधि</h1></div></div>
  <div class="wrap">
-  <div class="seg" id="vidSeg"><button data-v="v" class="on" data-en="Parayan vidhi">पारायण-विधि</button><button data-v="aarti" data-en="Aarti">आरती</button><button data-v="visarjan" data-en="Visarjana" hidden>विसर्जन</button></div>
+  <div class="seg" id="vidSeg"><button data-v="v" class="on" data-en="Vidhi">विधि</button><button data-v="aarti" data-en="Aarti">आरती</button><button data-v="visarjan" data-en="Visarjan" hidden>विसर्जन</button></div>
   <div id="vidBody" class="zoomable" style="padding-bottom:40px"></div>
  </div>
 </section>
 
 <div class="loading" id="loading"></div>
 <div class="scrim" id="scrim"></div>
-<div class="coach" id="coach" hidden><div class="cspot" id="cspot"></div><div class="cbub" id="cbub"><p id="cbText"></p><div class="cbrow"><button id="cbBack" hidden><span data-en="‹ Back">‹ पीछे</span></button><span id="cbStep" class="muted"></span><button id="cbSkip"><span data-en="Skip tour">परिचय छोड़ें</span></button></div></div></div>
+<div class="coach" id="coach" hidden><div class="cspot" id="cspot"></div><div class="cbub" id="cbub"><p id="cbText"></p><div class="cbrow"><button id="cbBack" hidden><span data-en="‹ Back">‹ वापस</span></button><span id="cbStep" class="muted"></span><button id="cbSkip"><span data-en="Skip">छोड़ें</span></button></div></div></div>
 <div class="tour" id="tour" hidden role="dialog" aria-modal="true"><div class="tcard"><div class="tart" id="tourArt"></div><h2 id="tourT"></h2><p id="tourP"></p><div class="tdots" id="tourDots"></div><div class="tbtns"><button class="btn ghost" id="tourSkip"></button><button class="btn" id="tourNext"></button></div></div></div>
 <div class="sheet" id="sheet"><div class="grab"></div><div class="wrap zoomable" id="sheetBody"></div></div>
 <div class="toast" id="toast"></div>

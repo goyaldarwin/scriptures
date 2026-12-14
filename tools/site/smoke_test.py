@@ -1,7 +1,7 @@
 """Smoke test before every push: the site starts, every work opens, the reader shows verses, no script errors, and the
 app looks words up by the same rule as tools/text/standard.py. A work loaded by part (tools/site/split_fixture.py) opens
-in this release, with its meanings in its second part, and in the previous release (origin/main's app.js, as a phone
-with it cached runs it) without a script error.
+in this release, with its meanings in its second part, and in the previous release (origin/main's app.js and page, as a
+phone with them cached runs them) without a script error.
 
 Usage:  python3 tools/site/smoke_test.py            (serves the repository root on a free port)
 Needs:  pip install playwright (Chromium; set CHROMIUM=/path/to/chrome if it is not found)
@@ -54,6 +54,9 @@ async def main():
         # a work loaded by part, in this release and in the previous one
         tmp = tempfile.mkdtemp(); lib, path = split_fixture.make(tmp); srv2 = split_fixture.serve(lib, path); url2 = f'http://127.0.0.1:{srv2.server_address[1]}/'
         old = subprocess.run(['git', 'show', 'origin/main:tools/site/app.js'], cwd=ROOT, capture_output=True, text=True)
+        # a phone with the previous release cached has its page too (index.html is in the service worker's core): the previous
+        # app.js runs with the previous page, never with this one's elements
+        oldp = subprocess.run(['git', 'show', 'origin/main:index.html'], cwd=ROOT, capture_output=True, text=True)
         for label, js in (('this release', None), ('the previous release', old.stdout if old.returncode == 0 else None)):
             # a release the owner declares breaking names the one app.js it breaks with (tools/site/breaking.json: its SHA-256 and why);
             # only that app is let off, so the next release is held to this one again without anyone switching anything back
@@ -64,10 +67,11 @@ async def main():
             cx = await b.new_context(viewport={'width': 390, 'height': 844}); sp = await cx.new_page(); e2 = []
             sp.on('pageerror', lambda e: e2.append(str(e))); await sp.add_init_script('window.__SALUTE_MS = 0')
             if js is not None:
-                def serve_js(body):   # Playwright passes the request too when the handler takes two arguments
-                    async def h(route): await route.fulfill(status=200, content_type='application/javascript', body=body)
+                def serve_as(body, ctype):   # Playwright passes the request too when the handler takes two arguments
+                    async def h(route): await route.fulfill(status=200, content_type=ctype, body=body)
                     return h
-                await sp.route('**/app/app.js*', serve_js(js))
+                await sp.route('**/app/app.js*', serve_as(js, 'application/javascript'))
+                if oldp.returncode == 0: await sp.route(lambda u: u.split('?')[0] in (url2, url2 + 'index.html'), serve_as(oldp.stdout, 'text/html'))
             await sp.goto(url2); await sp.wait_for_timeout(2000)
             await sp.evaluate("(() => { S.settings.tour = 1; typeof closeTour === 'function' && closeTour(); S.settings.layers.h = true; S.settings.layers.e = true; save(); })()")
             await sp.evaluate(f"openWork({json.dumps(split_fixture.WORK)})"); await sp.wait_for_timeout(1500)

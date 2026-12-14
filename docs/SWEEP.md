@@ -76,7 +76,7 @@ For **every** recording of every work:
   - A verse the recording does not sing must be untimed (the Santoṣī Chālīsā's opening dohā). It must not be back-filled.
 - Fix through `repair.json`, with the windows in `repair.md`, then run `make_timings.py`, diff the result, and listen to the fixed verses in the app.
 - `alignment.md` holds the scoring figures where the owner has confirmed starts.
-- **Audio timing works the same way in every work and every recording,** not only in the Mānas: timing mode, ⏱ Starts now / ⏹ Ends now, ✓ Confirm, Next ▸, the check list, the flags and the `confirmed-times` workflow. Test it on one recording of each kind: a whole video, a jukebox track, a taken recording, and a recording of a split work.
+- **Audio timing works the same way in every work and every recording,** not only in the Mānas: timing mode, Starts now / Ends now, ✓ Confirm, Next ▸, the check list, the flags and the `confirmed-times` workflow. Test it on one recording of each kind: a whole video, a jukebox track, a taken recording, and a recording of a split work.
 
 ### A8. Storage consistency (owner's 8 and 14)
 Every work is stored the same way, as `tools/works/README.md` and `docs/LIBRARY.md` describe:

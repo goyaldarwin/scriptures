@@ -677,7 +677,7 @@ async def main():
         await ev("show('home'); show('settings')"); await pg.wait_for_timeout(500)
         st = await ev("document.querySelector('#setBody').innerText")
         bmf = await ev("(async () => { show('bookmarks'); await new Promise(r => setTimeout(r, 300)); return [!!document.querySelector('#bmBody #exp'), !!document.querySelector('#bmBody #imp')]; })()")
-        check('Bookmarks & notes: Save my file / Open a file live there', bmf == [True, True], bmf)
+        check('Bookmarks & notes: My file’s Save / Open live there', bmf == [True, True], bmf)
         await ev("show('settings')"); await pg.wait_for_timeout(300); st = await ev("document.querySelector('#setBody').innerText")
         check('More settings: only transliteration, sources, audio timing and privacy — no my file, meanings, text size, language, speed or screen switch', ('Sources' in st or 'स्रोत' in st) and ('Audio timing' in st or 'ऑडियोका समय' in st) and not ('My file' in st or 'मेरी फ़ाइल' in st) and not await ev("!!document.querySelector('#setBody #exp')") and ('Transliteration' in st or 'लिप्यन्तरण' in st) and not await ev("!!document.querySelector('#setBody #sh, #setBody #ssz, #setBody #sui, #setBody #sth, #setBody [data-rate], #setBody #swk')") and 'Speed' not in st, st[:80])
         await ev("show('library')"); await pg.wait_for_timeout(500)
@@ -1288,7 +1288,7 @@ async def main():
             wordSheet('वाग्विदां', null, 'sa'); await new Promise(r => setTimeout(r, 300)); const b = $('#sheetBody');
             const r = [b.querySelector('h2 .wlang') && b.querySelector('h2 .wlang').textContent, $$('#sheetBody .kv dt').map(d => d.textContent), !b.querySelector('#gEdit'), !b.querySelector('p.small.muted:not(:has(b))')];
             closeSheet(); return r; })()""")
-        check("a word's sheet: (Sanskrit) beside the word; Parts, Hindi, English, Root, no Grammar; no Edit meaning", ws[0] in ('(Sanskrit)', '(संस्कृत)') and ws[1] in (['Parts', 'Hindi', 'English', 'Root'], ['शब्द-खण्ड', 'हिंदी', 'English', 'मूल']) and ws[2] and ws[3], ws)
+        check("a word's sheet: (Sanskrit) beside the word; Word parts, Hindi, English, Root, no Grammar; no Edit meaning", ws[0] in ('(Sanskrit)', '(संस्कृत)') and ws[1] in (['Word parts', 'Hindi', 'English', 'Root'], ['शब्द-खण्ड', 'हिंदी', 'English', 'मूल']) and ws[2] and ws[3], ws)
         # line by line: a source with a piece per verse line shows each piece under its line; a source
         # without pieces, and a verse with no pieces at all, show the meaning whole after the verse
         lbl = await ev("""(async () => { await openWork('sukhmani-sahib', true); S.settings.layers = {h: true, e: true, w: false}; S.settings.pair = 'hi,en'; S.settings.recite = false; S.settings.lines = true; await loadSources();
@@ -1385,7 +1385,7 @@ async def main():
         check('footnotes: sized with A−/A+, below their meaning at every size (13.5px at the default)', all(fz) and all(f < m for f, m in fz) and fz[0][0] < fz[1][0] < fz[2][0] and abs(fz[1][0] - 13.5) < .2, fz)
         # a Roman-letter search shows the verse itself; Play from here ends with the open section
         rs = await ev("(async () => { await openWork('manas', true); show('home'); openSearch('text'); document.querySelector('#q').value = 'asur chal chonip'; runSearch(); await new Promise(r => setTimeout(r, 300)); const r = document.querySelector('#sRes .res'); return r ? [r.querySelector('.where').textContent, r.querySelector('.snip').textContent.slice(0, 12)] : 'none'; })()")
-        check('search: a verse found by Roman letters is shown as the verse, its place alone above it (no “· Verses”)', rs != 'none' and 'Verses' not in rs[0] and 'मूल पाठ' not in rs[0] and 'रहे' in rs[1], rs)
+        check('search: a verse found by Roman letters is shown as the verse, its place alone above it (no “· Verses”)', rs != 'none' and 'Verses' not in rs[0] and ' · पद' not in rs[0] and 'रहे' in rs[1], rs)
         # search forgives spelling: Tulsīdās's forms, sound-alike letters, a missing word, spaces, Roman letters, Hindi letters for Gurmukhi
         fz = await ev("""(async () => { const top = async (w, q) => { await openWork(w, true); show('home'); await loadSources(); openSearch('text'); document.querySelector('#q').value = q; runSearch(); const r = document.querySelector('#sRes .res'); return r ? IT[+r.dataset.i].id : null; };
             const out = {};
@@ -1716,6 +1716,31 @@ async def main():
             const f = [...document.fonts].filter(x => x.family.replace(/['"]/g, '') === 'NSDev' && x.unicodeRange.includes('U+900')).map(x => x.sizeAdjust);
             return [f.length > 0 && f.every(a => a === '120%'), getComputedStyle(document.querySelector('#rBody .vtext')).fontFamily.replace(/['"]/g, '').split(',')[0].trim()]; })()""")
         check('Hindi drawn 20% larger (NSDev Devanagari size-adjust 120%); the verse keeps its size (Vedic or NSDevV first)', hs2[0] and hs2[1] in ('Vedic', 'NSDevV'), hs2)
+        # a screen reader's labels follow the interface language (the owner: one interface language at a time): none in
+        # Devanagari with the interface in English (the headers, the player, the reader and its verse buttons), the header's in Hindi in Hindi
+        al = await ev("""(async () => { const ui = S.settings.ui, L = Object.assign({}, S.settings.layers), dev = s => /[ऀ-ॿ]/.test(s || '');
+            const labels = sel => [...document.querySelectorAll(sel + ' [aria-label]')].map(e => e.getAttribute('aria-label'));
+            S.settings.ui = 'en'; await openWork('sundarkand', true); show('library'); applyLang(); const en = labels('#library .bar').concat(labels('#player'));
+            show('home'); const enH = labels('#home .bar').concat(labels('#orgList'));
+            S.settings.layers.e = true; S.settings.layers.h = false; openReader('k', 5); await new Promise(r => setTimeout(r, 500)); applyLang(); const enR = labels('#reader .bar').concat(labels('#rBody .verse'));
+            S.settings.ui = 'hi'; Object.assign(S.settings.layers, L); show('library'); applyLang(); const hi = labels('#library .bar');
+            S.settings.ui = ui; applyLang(); const all = en.concat(enH, enR); return [all.filter(dev), all.length, hi.filter(x => !dev(x)), hi.length]; })()""")
+        check('aria labels follow the interface language: in English none in Devanagari (headers, player, reader, verse buttons); in Hindi the header\'s are Hindi', al[0] == [] and al[1] > 20 and al[2] == [] and al[3] >= 4, al)
+        # one icon for one meaning (the owner): the bin removes (a bookmark, a download), ✕ (i-x) only closes, stops or cancels
+        src = open(os.path.join(ROOT, 'tools', 'site', 'app.js'), encoding='utf-8').read() + open(os.path.join(ROOT, 'tools', 'site', 'index_template.html'), encoding='utf-8').read()
+        near = lambda ic: [src[src.rfind('<button', 0, m.start()):m.start()] for m in re.finditer(re.escape('#' + ic + '"'), src)]
+        xs, bins = near('i-x'), near('i-bin')
+        check('one icon per meaning: no ✕ removes anything, every bin removes (bookmarks and downloads alike)', xs and not any(re.search(r'Remove|Delete|हटा', x) for x in xs) and len(bins) >= 2 and all(re.search(r'Remove|हटा', b) for b in bins) and 'data-del' in ''.join(bins), [x[-90:] for x in xs + bins])
+        # one word for one thing in Hindi too (docs/PLAYBOOK.md §7): ग्रन्थ, पद, दबाएँ, पुस्तकालय; and no emoji for the timing signs
+        bad = sorted({w for w in ('रचना', 'पद्य', 'छुएँ', 'छूकर', 'लाइब्रेरी', 'मूल पाठ', '⏱', '⏹') if w in src})
+        check('one word for one thing: the app says ग्रन्थ, पद, दबाएँ and पुस्तकालय (never रचना, पद्य, छुएँ, लाइब्रेरी), and its timing signs are icons, not emoji', not bad, bad)
+        # the search's words say what it finds (the owner): the library's finds works, authors and shelves, never a line; a work's
+        # hint names no verse type of one work (chaupai, doha)
+        sh = await ev("""(async () => { const ui = S.settings.ui; S.settings.ui = 'en'; show('library'); openSearch('lib', true); const a = [$('#q').placeholder, $('#sRes').innerText.trim()];
+            await openWork('sundarkand', true); show('home'); openSearch('text', true); const b = $('#sRes').innerText.trim(); S.settings.ui = 'hi'; openSearch('text', true); const c = $('#sRes').innerText.trim();
+            S.settings.ui = ui; applyLang(); return [a, b, c]; })()""")
+        check('search: the library\'s box says works, authors or shelves (no line); a work\'s hint is "Type a word or a line." / "कोई शब्द या पंक्ति लिखें।"',
+              sh[0][0] == 'Search works, authors or shelves' and 'line' not in sh[0][1] and sh[1] == 'Type a word or a line.' and sh[2] == 'कोई शब्द या पंक्ति लिखें।', sh)
         # About this work (option F, the owner): the name, its line and the icons in a header that stays while the text scrolls;
         # the share icon in the soft circle shares its name and link; from the library the name and › open the work; on its page, no ›
         sw_ = await ev("""(async () => { await openWork('ramraksha', true); show('home'); $('#hAbout').click(); await new Promise(r => setTimeout(r, 300));
@@ -1822,7 +1847,7 @@ async def main():
               const pj = $('#pJump'), was = pj.hidden; pj.hidden = false; const p = st(pj); pj.hidden = was; return [JSON.stringify(w) === JSON.stringify(p), w[0] !== d[0] && d[2] === 'none']; })()""")
         check('capsules: the white capsule and the Go to / Back to pills look alike; the dark one does not', look == [True, True], look)
         # a long message in the white capsule wraps inside the screen (nothing wider than the screen)
-        fit = await ev("""(() => { toastLight(T('आगेके अंशकी रिकॉर्डिंग नहीं है — अगली रिकॉर्डिंगसे जारी', 'No recording for the next part — continuing with the next one')); const t = $('#toast'), r = t.getBoundingClientRect(), ok = r.left >= 0 && r.right <= innerWidth && t.scrollWidth <= t.clientWidth + 1; t.classList.remove('on', 'act'); return ok; })()""")
+        fit = await ev("""(() => { toastLight(T('अगले भागकी रिकॉर्डिंग नहीं — उसके बादका चल रहा है', 'Next part has no recording — playing the one after')); const t = $('#toast'), r = t.getBoundingClientRect(), ok = r.left >= 0 && r.right <= innerWidth && t.scrollWidth <= t.clientWidth + 1; t.classList.remove('on', 'act'); return ok; })()""")
         check('capsules: a long message in the white capsule stays inside the screen', fit)
         # A−/A+ scale the sheets and search results too, with nothing spilling sideways at the largest size
         zs = await ev("""(async () => { const was = S.settings.size, out = []; for (const sz of [21, 34]){ S.settings.size = sz; applyTheme(); await openWork('manas', true); openReader('M', dayRange('M', 27)[0]); await new Promise(r => setTimeout(r, 300)); $('#rMid').click(); await new Promise(r => setTimeout(r, 400));
