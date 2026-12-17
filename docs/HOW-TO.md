@@ -75,6 +75,16 @@ Punjabi and English (`pa-scriptures`, `en-scriptures`; no Hindi), line by line w
 4. **Consistency pass** over the part (`gurbani-consistency.md`), its fixes applied the same way; then the word issues into `library/glossary/pa.json` (as for the Japji's), and the copy check of the whole files: `overlap.py` of `meanings/pa/scriptures.json` and `en/scriptures.json` against each `copied-*.json` of their language, 0 runs of 10+.
 5. Settle every doubt (`docs/PLAYBOOK.md` §2) and empty the doubts file; `python3 tools/works/export.py guru-granth-sahib`, every check of `CLAUDE.md`, then the pull request. The batch folder (it quotes copyrighted translations) goes to `scriptures-data`, `sikhism/gurbani/guru-granth-sahib/meaning-records/scriptures/<part>/`, never here.
 
+## Write the footnotes of the Granth
+
+The footnotes are written and corrected in `tools/works/guru-granth-sahib/footnotes/`, each with the facts it states and the source of each fact (`tools/meanings/footnotes.py` says what each file is); the footnotes of the meanings are made from there.
+
+1. `python3 tools/meanings/footnotes.py status` lists the batches to do; `work NN /home/claude/fnwork/NN.txt` writes one out.
+2. One agent writes a batch (`tools/meanings/briefs/footnote-writer.md`); another, which did not write it, opens every source and checks it (`footnote-checker.md`). Up to ten batches side by side: each agent writes its own `NN.json` only.
+3. The session adds a batch's `new_shared` notes to `shared.json` (one key for one thing), runs `apply NN ...`, then `python3 tools/works/export.py guru-granth-sahib asa-di-vaar`, and commits after each round.
+
+**To correct a footnote:** `python3 tools/meanings/footnotes.py find <word>` shows where it is written; change it there (a shared one once, for every shabad that uses it), with its fact and source, then `apply` the batch (`apply all` for a shared one) and export.
+
 ## Write the Gurbani word meanings (the Granth's words without an entry)
 Punjabi and English only (`docs/PLAYBOOK.md` §5; the owner: no Hindi and no grammar for the Granth): a tapped word of the Granth opens its senses in both.
 0. **Materials:** `python3 tools/meanings/sanskrit_dict.py fetch && python3 tools/meanings/sanskrit_dict.py check`, `python3 tools/meanings/teeka.py fetch <scriptures-data checkout>`, `python3 tools/meanings/platts.py fetch <checkout>`.
