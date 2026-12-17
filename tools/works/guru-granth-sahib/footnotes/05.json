@@ -2,8 +2,8 @@
  "notes": {
   "91.1": [
    {
-    "pa": "ਕਾਰੀ: ਰੋਟੀ ਬਣਾਉਣ ਤੋਂ ਪਹਿਲਾਂ ਚੌਂਕੇ ਨੂੰ ਸੁੱਚਾ ਰੱਖਣ ਲਈ ਉਸ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਲਕੀਰਾਂ ਖਿੱਚੀਆਂ ਜਾਂਦੀਆਂ ਸਨ। ਉਸ ਸਮੇਂ ਦੀ ਰੀਤ ਅਨੁਸਾਰ ਇਹਨਾਂ ਚਾਰ ਜਾਤਾਂ ਦੀਆਂ ਔਰਤਾਂ ਦੀ ਛੋਹ ਨਾਲ ਚੌਂਕਾ ਭਿੱਟਿਆ ਮੰਨਿਆ ਜਾਂਦਾ ਸੀ।",
-    "en": "The lines: before cooking, lines were drawn round the cooking square (chauka) to keep it ritually pure. By the custom of the time, the touch of women of these four castes was held to defile it.",
+    "pa": "ਕਾਰੀ: ਚੌਂਕੇ (ਰੋਟੀ ਪਕਾਉਣ ਦੀ ਥਾਂ) ਨੂੰ ਸੁੱਚਾ ਰੱਖਣ ਲਈ ਉਸ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਲਕੀਰਾਂ ਖਿੱਚੀਆਂ ਜਾਂਦੀਆਂ ਸਨ। ਉਸ ਸਮੇਂ ਦੇ ਲੋਕ ਇਹਨਾਂ ਚਾਰ ਜਾਤਾਂ ਨੂੰ ਨੀਵੀਆਂ ਸਮਝਦੇ ਸਨ, ਅਤੇ ਮੰਨਦੇ ਸਨ ਕਿ ਇਹਨਾਂ ਦੀ ਔਰਤ ਦੇ ਅੰਦਰ ਆਉਣ ਨਾਲ ਚੌਂਕਾ ਭਿੱਟਿਆ ਜਾਂਦਾ ਹੈ।",
+    "en": "The lines: lines were drawn round the cooking square (chauka) to keep it ritually pure. People of that time thought it defiled if a woman of these four castes, which they held to be low, came into it.",
     "from": [
      0
     ],
@@ -12,13 +12,14 @@
       "fact": "the lines are those drawn to keep the cooking square pure",
       "type": "commentary",
       "source": "Darpan, Ang 91",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "the four women stand for castes whose touch was held to defile the square",
+      "fact": "the four are women of castes then held low, whose coming in from outside was thought to defile the square",
       "type": "commentary",
-      "source": "Santhya, pothi 2, Ang 91",
-      "check": null
+      "source": "Santhya, pothi 2, Ang 91 (note on the salok)",
+      "check": "corrected",
+      "was": "\"touch\"; the source speaks of them coming into the square, and of castes held low"
      }
     ]
    }
@@ -35,13 +36,14 @@
       "fact": "swan = the pure-minded, heron = hypocrisy, crow = foul conduct within",
       "type": "commentary",
       "source": "Darpan, Ang 91",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "the white heron at the tiraths swallows living creatures",
-      "type": "scripture",
-      "source": "Guru Granth Sahib, Ang 729 (bagaa bage kapare)",
-      "check": null
+      "fact": "herons are white like swans, but sit waiting to catch fish",
+      "type": "commentary",
+      "source": "Darpan, Ang 960 (the heron among swans) and Ang 729 (bagaa bage kapare)",
+      "check": "corrected",
+      "was": "the source named (Ang 729) has the heron swallowing living creatures; the fish are in the Darpan at Ang 960"
      }
     ]
    }
@@ -56,8 +58,8 @@
   ],
   "91.6": [
    {
-    "pa": "ਢਾਡੀ: ਉਹ ਗਵੱਈਆ ਜੋ ਕਿਸੇ ਵੱਡੇ ਬੰਦੇ ਦੇ ਦਰ ਤੇ ਜਾ ਕੇ ਉਸ ਦੀ ਵਡਿਆਈ (ਵਾਰ) ਗਾਉਂਦਾ ਹੈ। ਰਾਜੇ ਅਜਿਹੇ ਬੰਦੇ ਨੂੰ ਇੱਜ਼ਤ ਵਜੋਂ ਸਿਰੋਪਾਓ ਪਹਿਨਾਉਂਦੇ ਸਨ।",
-    "en": "Dhadhi: a singer who goes to a patron's door and sings his praise (a vaar). A king would honour such a person by giving him a robe to wear.",
+    "pa": "ਢਾਡੀ: ਉਹ ਗਵੱਈਆ ਜੋ ਕਿਸੇ ਵੱਡੇ ਬੰਦੇ ਦੇ ਦਰ ਤੇ ਜਾ ਕੇ ਉਸ ਦੀ ਵਡਿਆਈ (ਵਾਰ) ਗਾਉਂਦਾ ਹੈ। ਰਾਜੇ ਜਿਸ ਨੂੰ ਇੱਜ਼ਤ ਦੇਣੀ ਚਾਹੁੰਦੇ ਸਨ, ਉਸ ਨੂੰ ਦਰਬਾਰ ਵਿੱਚ ਸਿਰੋਪਾਓ ਪਹਿਨਾਉਂਦੇ ਸਨ।",
+    "en": "Dhadhi: a singer who goes to a patron's door and sings his praise (a vaar). Kings gave a robe in open court to a person they wished to honour.",
     "from": [
      0
     ],
@@ -66,13 +68,13 @@
       "fact": "a dhadhi sang praise, blessings and tales of heroes at people's doors",
       "type": "commentary",
       "source": "Santhya, pothi 2, Ang 91 (word note on dhadhi)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "painaiaa: the robe of honour given and worn at a royal court",
       "type": "commentary",
       "source": "Santhya, pothi 2, Ang 91 (word note on painaiaa)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -95,13 +97,13 @@
       "fact": "the heading names the ghar of Guru Nanak's hymn ek suaan dui suaani naal, Ghar 4",
       "type": "commentary",
       "source": "Darpan, Ang 92 (note on the heading)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "that hymn stands in Sri Raag and opens with these words",
       "type": "scripture",
       "source": "Guru Granth Sahib, Ang 24",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -118,13 +120,13 @@
       "fact": "Vitthal is a form of Vishnu / Krishna worshipped at Pandharpur, Maharashtra",
       "type": "history",
       "source": "https://en.wikipedia.org/wiki/Vithoba ; https://vitthalrukminimandir.org/shrivitthal.php",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Trilochan's Bithal is the Narayan who pervades forest and grass",
       "type": "commentary",
-      "source": "Darpan, Ang 92 (note on Bithul)",
-      "check": null
+      "source": "Darpan, Ang 92 (note after the shabad, on Bithal)",
+      "check": "confirmed"
      }
     ]
    },
@@ -134,26 +136,8 @@
   ],
   "92.2": [
    {
-    "pa": "ਗਣ ਅਤੇ ਗੰਧਰਬ: ਪੁਰਾਣਾਂ ਵਿੱਚ ਗਣ ਸ਼ਿਵ ਜੀ ਦੇ ਸੇਵਕ ਹਨ, ਅਤੇ ਗੰਧਰਬ ਦੇਵਤਿਆਂ ਦੇ ਰਾਗੀ।",
-    "en": "Ganas and gandharvas: in the Puranas, Shiva's attendants and the singers of the gods.",
-    "facts": [
-     {
-      "fact": "ganas are Shiva's own attendants, gandharvas the singers of the gods",
-      "type": "commentary",
-      "source": "Darpan, Ang 92",
-      "check": null
-     },
-     {
-      "fact": "gandharvas are the heavenly musicians",
-      "type": "scripture",
-      "source": "bhagavata-purana 3.20.38, 3.24.7",
-      "check": null
-     }
-    ]
-   },
-   {
-    "pa": "ਉਸ ਸਮੇਂ ਕਈ ਜੋਗੀ ਸੁਰਤ ਟਿਕਾਉਣ ਲਈ ਸ਼ਰਾਬ ਪੀਂਦੇ ਸਨ। ਕਬੀਰ ਜੀ ਸ਼ਰਾਬ ਕੱਢਣ ਵਾਲੀ ਭੱਠੀ ਦੀ ਮਿਸਾਲ ਦੇ ਕੇ ਹੋਰ ਹੀ ਨਸ਼ੇ ਦੀ ਗੱਲ ਕਰਦੇ ਹਨ: ਉਹਨਾਂ ਦਾ ਮਨ ਭੱਠੀ ਹੈ, ਸਾਫ਼ ਹਿਰਦਾ ਸੋਨੇ ਦਾ ਮੱਟ ਜਿਸ ਵਿੱਚ ਨਾਮ ਦਾ ਰਸ ਚੋਂਦਾ ਹੈ, ਅਤੇ ਹਰ ਸਾਹ ਪਿਆਲਾ।",
-    "en": "Some yogis of that time drank liquor to fix their minds. Kabir tells of another drink, in the picture of a still: his mind is the furnace, a pure heart the golden vat into which the Name drips, and each breath the cup.",
+    "pa": "ਉਸ ਸਮੇਂ ਕਈ ਜੋਗੀ ਸੁਰਤ ਟਿਕਾਉਣ ਲਈ ਸ਼ਰਾਬ ਪੀਂਦੇ ਸਨ। ਕਬੀਰ ਜੀ ਸ਼ਰਾਬ ਕੱਢਣ ਵਾਲੀ ਭੱਠੀ ਦੀ ਮਿਸਾਲ ਦੇ ਕੇ ਹੋਰ ਹੀ ਨਸ਼ੇ ਦੀ ਗੱਲ ਕਰਦੇ ਹਨ, ਜੋ ਹਰ ਸਾਹ ਨਾਲ ਨਾਮ ਜਪਣ ਤੋਂ ਚੜ੍ਹਦਾ ਹੈ।",
+    "en": "Some yogis of that time drank liquor to fix their minds. Kabir uses the picture of the still in which liquor is made to speak of another intoxication, the one that comes from repeating the Name with every breath.",
     "from": [
      0
     ],
@@ -162,13 +146,14 @@
       "fact": "yogis drank liquor to join their attention; Kabir speaks of the rapture of remembering God with every breath",
       "type": "commentary",
       "source": "Darpan, Ang 92 (closing note)",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "the image is a still: furnace, two pipes, vat, cup; gagan is read as the mind / Tenth Gate, the golden vat as a pure heart",
+      "fact": "bhaathee is the furnace in which liquor is distilled; the two pipes and the vat belong to it",
       "type": "commentary",
       "source": "Darpan, Ang 92",
-      "check": null
+      "check": "corrected",
+      "was": "the list of what each part stands for repeated the meaning, and called the furnace his mind where our meaning has the Tenth Gate"
      }
     ]
    }
@@ -185,36 +170,18 @@
       "fact": "the heading means the ghar of Guru Nanak's Pahare in Sri Raag, Ghar 1",
       "type": "commentary",
       "source": "Darpan, Ang 93 (note on the heading)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the Pahare tell life through the watches of the night",
       "type": "scripture",
       "source": "Guru Granth Sahib, Ang 74-76",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
    {
     "key": "womb-prayer"
-   },
-   {
-    "pa": "ਸੱਤਵਾਂ ਪਤਾਲ: ਪੁਰਾਣਾਂ ਅਨੁਸਾਰ ਧਰਤੀ ਦੇ ਹੇਠਾਂ ਇੱਕ ਦੂਜੇ ਤੋਂ ਥੱਲੇ ਸੱਤ ਪਤਾਲ ਹਨ; ਸੱਤਵਾਂ ਸਭ ਤੋਂ ਡੂੰਘਾ ਹੈ।",
-    "en": "The seventh underworld: in the Puranas seven worlds (patal) lie under the earth, one below another, and the seventh is the deepest.",
-    "facts": [
-     {
-      "fact": "seven underworlds, Patala the lowest",
-      "type": "scripture",
-      "source": "bhagavata-purana 5.24.7, 5.24.31",
-      "check": null
-     },
-     {
-      "fact": "the line means a voice faint as if it came from the seventh patal",
-      "type": "commentary",
-      "source": "Darpan, Ang 93",
-      "check": null
-     }
-    ]
    }
   ],
   "94.1": [
@@ -229,7 +196,7 @@
       "fact": "a chaupada is a hymn of four stanzas",
       "type": "commentary",
       "source": "Santhya, pothi 2, Ang 96 (three letters and a fourth stanza together made the chaupada)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -255,20 +222,20 @@
   ],
   "96.2": [
    {
-    "pa": "ਪਰੰਪਰਾ ਅਨੁਸਾਰ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੂੰ, ਗੁਰੂ ਬਣਨ ਤੋਂ ਪਹਿਲਾਂ, ਇੱਕ ਵਿਆਹ ਲਈ ਲਾਹੌਰ ਭੇਜਿਆ ਗਿਆ ਅਤੇ ਕਿਹਾ ਗਿਆ ਕਿ ਸੱਦੇ ਤੋਂ ਬਿਨਾਂ ਨਾ ਮੁੜਨਾ। ਕਿਹਾ ਜਾਂਦਾ ਹੈ ਕਿ ਪਹਿਲੇ ਤਿੰਨ ਬੰਦ ਉਹਨਾਂ ਦੀਆਂ ਆਪਣੇ ਪਿਤਾ ਗੁਰੂ ਰਾਮਦਾਸ ਜੀ ਨੂੰ ਲਿਖੀਆਂ ਚਿੱਠੀਆਂ ਹਨ, ਅਤੇ ਚੌਥਾ ਮਿਲਣ ਦੀ ਖ਼ੁਸ਼ੀ ਦਾ ਹੈ। ਦਰਪਣ ਇਸ ਕਹਾਣੀ ਨੂੰ ਨਹੀਂ ਮੰਨਦਾ।",
-    "en": "By tradition Guru Arjan Dev Ji, before he was Guru, was sent to Lahore for a wedding and told to wait there until called. The first three stanzas are said to be his letters to his father, Guru Ram Das Ji, and the fourth his joy at meeting him. The Darpan does not accept this story.",
+    "pa": "ਪਰੰਪਰਾ ਅਨੁਸਾਰ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੂੰ, ਗੁਰੂ ਬਣਨ ਤੋਂ ਪਹਿਲਾਂ, ਇੱਕ ਵਿਆਹ ਲਈ ਲਾਹੌਰ ਭੇਜਿਆ ਗਿਆ ਅਤੇ ਕਿਹਾ ਗਿਆ ਕਿ ਸੱਦੇ ਤੋਂ ਬਿਨਾਂ ਨਾ ਮੁੜਨਾ। ਕਿਹਾ ਜਾਂਦਾ ਹੈ ਕਿ ਪਹਿਲੇ ਤਿੰਨ ਬੰਦ ਉਹਨਾਂ ਦੀਆਂ ਆਪਣੇ ਪਿਤਾ ਗੁਰੂ ਰਾਮਦਾਸ ਜੀ ਨੂੰ ਲਿਖੀਆਂ ਚਿੱਠੀਆਂ ਹਨ, ਅਤੇ ਚੌਥਾ ਮਿਲਣ ਦੀ ਖ਼ੁਸ਼ੀ ਦਾ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ਇਹ ਕਹਾਣੀ ਬਣਾਈ ਹੋਈ ਲੱਗਦੀ ਹੈ।",
+    "en": "By tradition Guru Arjan Dev Ji, before he became Guru, was sent to Lahore for a wedding and told to stay there until called. The first three stanzas are said to be his letters to his father, Guru Ram Das Ji, and the fourth his joy at meeting him. The Darpan thinks the story was made up.",
     "facts": [
      {
       "fact": "the story: sent to Lahore for a wedding, three letters, a fourth stanza on meeting",
       "type": "tradition",
       "source": "Santhya, pothi 2, Ang 96 (introduction to the shabad); https://www.sikhiwiki.org/index.php/Shabad_Hazaarae",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "the Darpan holds the story of the letters to be made up",
+      "fact": "the Darpan: the story of the letters appears made up, since the fourth stanza says the Guru brought him to meet the Sant (God), not that God brought him to the Guru",
       "type": "commentary",
-      "source": "Darpan, Ang 96 (note)",
-      "check": null
+      "source": "Darpan, Ang 96 (note after the word meanings)",
+      "check": "confirmed"
      }
     ]
    },
@@ -276,19 +243,16 @@
     "key": "chatrik"
    },
    {
-    "key": "sarangpani"
+    "key": "saringpani"
    },
    {
     "key": "murari"
-   },
-   {
-    "key": "ghari"
    }
   ],
   "97.3": [
    {
     "pa": "ਸਭਰਾਈ (ਭਰਾਵਾਂ ਵਾਲੀ): ਪੰਜਾਬ ਵਿੱਚ ਔਰਤ ਦਾ ਭਰਾਵਾਂ ਵਾਲੀ ਹੋਣਾ ਇੱਜ਼ਤ ਦੀ ਗੱਲ ਮੰਨੀ ਜਾਂਦੀ ਸੀ। ਸਹੁਰੇ ਘਰ ਉਸ ਨੂੰ ਪਤੀ ਦਾ ਮਾਣ ਹੁੰਦਾ ਸੀ, ਅਤੇ ਪੇਕੇ ਘਰ ਭਰਾਵਾਂ ਦਾ।",
-    "en": "Blessed with brothers: in Punjab it was held an honour for a woman to have brothers. She had her husband's support in her in-laws' house and her brothers' in her parents' house.",
+    "en": "Blessed with brothers: in Punjab it was held an honour for a woman to have brothers. Her husband was her pride in her in-laws' house, and her brothers in her parents' house.",
     "from": [
      0
     ],
@@ -297,19 +261,20 @@
       "fact": "sabhraaee = with brothers",
       "type": "commentary",
       "source": "Darpan, Ang 97",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "having brothers is counted an honour for a woman in Punjab",
       "type": "commentary",
       "source": "Shabdarth (SGPC 2009), vol. 2, note on sabhraaee, Ang 426",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "a husband's support in the in-laws' house, brothers' in the parents'",
+      "fact": "a woman's pride is her husband in the in-laws' house, her brothers in the parents'",
       "type": "commentary",
       "source": "Shabdarth (SGPC 1936-41), note on sabhraaee, Ang 722",
-      "check": null
+      "check": "corrected",
+      "was": "\"support\"; the Shabdarth says maan, pride"
      }
     ]
    }
@@ -329,37 +294,39 @@
       "fact": "nivli turns the belly and bowels to clean them",
       "type": "commentary",
       "source": "Darpan, Ang 98; Santhya, pothi 2, Ang 98",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "eighty-four asanas are taught, nauli among the cleansing acts",
+      "fact": "eighty-four asanas are taught, nauli among the six cleansing acts",
       "type": "scripture",
-      "source": "Hatha Yoga Pradipika 1.33, 2.33 (https://terebess.hu/english/HathaYogaPradipika1.pdf)",
-      "check": null
+      "source": "Hatha Yoga Pradipika 1.35, 2.22, 2.33 (https://terebess.hu/english/HathaYogaPradipika1.pdf)",
+      "check": "corrected",
+      "was": "1.33 (the peacock posture) for 1.35"
      }
     ]
    }
   ],
   "98.2": [
    {
-    "key": "madhusudan"
-   },
-   {
-    "key": "murari"
-   },
-   {
-    "key": "damodar",
+    "pa": "ਮਧੁਸੂਦਨ, ਕ੍ਰਿਸ਼ਨ, ਮੁਰਾਰੀ, ਦਮੋਦਰ ਅਤੇ ਕੇਸ਼ਵ: ਪੁਰਾਣਾਂ ਵਿੱਚ ਇਹ ਵਿਸ਼ਨੂੰ ਅਤੇ ਕ੍ਰਿਸ਼ਨ ਜੀ ਦੇ ਨਾਂ ਹਨ। ਗੁਰਬਾਣੀ ਵਿੱਚ ਇਹ ਸਾਰੇ ਇੱਕੋ ਪ੍ਰਭੂ ਦੇ ਨਾਂ ਹਨ।",
+    "en": "Madhusudan, Krishna, Murari, Damodar and Keshav: in the Puranas these are names of Vishnu and of Krishna. In Gurbani they are all names of the one God.",
     "from": [
      0
+    ],
+    "facts": [
+     {
+      "fact": "madhusudana, murari and keshava are names of Vishnu or Krishna, damodara of Krishna",
+      "type": "language",
+      "source": "Monier-Williams, madhu-sUdana, murAri, keSava, dAmodara",
+      "check": "confirmed"
+     },
+     {
+      "fact": "here Damodar (Krishna) is God",
+      "type": "commentary",
+      "source": "Darpan, Ang 98",
+      "check": "confirmed"
+     }
     ]
-   },
-   {
-    "key": "keshav"
-   }
-  ],
-  "99.2": [
-   {
-    "key": "ghari"
    }
   ],
   "100.1": [
@@ -370,57 +337,6 @@
   "100.3": [
    {
     "key": "chatrik"
-   }
-  ],
-  "102.3": [
-   {
-    "pa": "ਮੇਰੁ: ਮਾਲਾ ਦੇ ਸਿਰੇ ਵਾਲਾ ਵੱਡਾ ਮਣਕਾ, ਜਿੱਥੇ ਧਾਗੇ ਨੂੰ ਗੰਢ ਦਿੱਤੀ ਹੁੰਦੀ ਹੈ। ਇਹ ਬਾਕੀ ਮਣਕਿਆਂ ਤੋਂ ਉੱਪਰ ਹੁੰਦਾ ਹੈ।",
-    "en": "Meru: the big bead at the head of a mala, where the thread is knotted. It sits above the other beads.",
-    "from": [
-     0
-    ],
-    "facts": [
-     {
-      "fact": "gandhi = the knot, meru = the bead at the head, above the others",
-      "type": "commentary",
-      "source": "Darpan, Ang 102",
-      "check": null
-     }
-    ]
-   }
-  ],
-  "103.3": [
-   {
-    "pa": "ਇਹ ਮਿਸਾਲ ਕੁਸ਼ਤੀ ਦੀ ਹੈ। ਅਖਾੜਾ: ਉਹ ਪਿੜ ਜਿੱਥੇ ਪਹਿਲਵਾਨ ਘੁਲਦੇ ਹਨ। ਬਿਖਾੜਾ: ਔਖੀ ਕੁਸ਼ਤੀ, ਜੋ ਆਖ਼ਰੀ ਤੁਕ ਵਿੱਚ ਜਿੱਤੀ ਗਈ ਹੈ।",
-    "en": "The picture is of a wrestling match. The akhara is the ring where wrestlers fight; the last line speaks of a hard bout in it (bikhara), won.",
-    "from": [
-     0
-    ],
-    "facts": [
-     {
-      "fact": "akhara = the ring where wrestlers wrestle; bikhara = bikham akhara, a hard bout",
-      "type": "commentary",
-      "source": "Darpan, Ang 103",
-      "check": null
-     }
-    ]
-   }
-  ],
-  "104.1": [
-   {
-    "pa": "ਗੋੁਪਾਲਾ ਵਿੱਚ ਅੱਖਰ ਗ ਨਾਲ ਦੋ ਲਗਾਂ (ੋ ਅਤੇ ੁ) ਹਨ। ਅਸਲ ਲਫ਼ਜ਼ ਗੋਪਾਲਾ ਹੈ, ਪਰ ਤੁਕ ਦੀ ਚਾਲ ਲਈ ਇੱਥੇ ਗੁਪਾਲਾ ਪੜ੍ਹਿਆ ਜਾਂਦਾ ਹੈ।",
-    "en": "In ਗੋੁਪਾਲਾ the letter ਗ has two vowel signs (ੋ and ੁ). The word is Gopala, but here it is read Gupala, to fit the rhythm of the line.",
-    "from": [
-     0
-    ],
-    "facts": [
-     {
-      "fact": "the word is Gopal, to be read Gupal here",
-      "type": "language",
-      "source": "Darpan, Ang 104",
-      "check": null
-     }
-    ]
    }
   ],
   "106.3": [
@@ -435,14 +351,9 @@
       "fact": "hathi = the palmful of powder mothers give children",
       "type": "commentary",
       "source": "Darpan, Ang 106",
-      "check": null
+      "check": "confirmed"
      }
     ]
-   }
-  ],
-  "107.3": [
-   {
-    "key": "ghari"
    }
   ],
   "108.1": [
@@ -456,7 +367,12 @@
     "key": "parjat"
    },
    {
-    "key": "sarangpani"
+    "key": "saringpani"
+   }
+  ],
+  "108.2": [
+   {
+    "key": "palla"
    }
   ],
   "108.3": [
@@ -467,32 +383,17 @@
     ]
    }
   ],
-  "109.2": [
-   {
-    "pa": "ਹਉ ਵਾਰੀ ਜੀਉ ਵਾਰੀ: ਮੈਂ ਸਦਕੇ ਜਾਂਦਾ ਹਾਂ, ਪਿਆਰ ਵਿੱਚ ਆਪਣਾ ਆਪ ਵਾਰਦਾ ਹਾਂ। ਇੱਥੇ 'ਜੀਉ' ਪਿਆਰ ਦਾ ਲਫ਼ਜ਼ ਹੈ, 'ਜੀ' ਵਾਂਗ; ਇਸ ਦਾ ਮਤਲਬ ਜਿੰਦ ਨਹੀਂ।",
-    "en": "\"I am a sacrifice\" (hau vaari jeeo vaari): I give myself up for them out of love. Here jeeo is a loving word like \"ji\", not the word for soul.",
-    "from": [
-     0
-    ],
-    "facts": [
-     {
-      "fact": "vaari = offered up in sacrifice",
-      "type": "commentary",
-      "source": "Darpan, Ang 109",
-      "check": null
-     },
-     {
-      "fact": "jeeo jeeo = ji ji, words of respect",
-      "type": "commentary",
-      "source": "Darpan, Ang 50 (gloss on jeeo jeeo)",
-      "check": null
-     }
-    ]
-   }
-  ],
   "109.3": [
    {
     "key": "tenth-gate"
+   }
+  ],
+  "110.1": [
+   {
+    "key": "peke-sahure"
+   },
+   {
+    "key": "eighty-four-lakh"
    }
   ],
   "111.1": [
@@ -503,6 +404,9 @@
   "111.2": [
    {
     "key": "majith"
+   },
+   {
+    "key": "eighty-four-lakh"
    }
   ],
   "112.1": [
@@ -514,13 +418,20 @@
       "fact": "anjan = black, Maya; niranjan = free of Maya's effect",
       "type": "commentary",
       "source": "Darpan, Ang 112",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "niranjan = nir + anjan, without kohl / blackness",
+      "fact": "niranjan = nir + anjan, on whom no blackness (Maya) can act",
       "type": "language",
-      "source": "Darpan, Ang 2 (Japji, pauri 5, note on niranjan)",
-      "check": null
+      "source": "Darpan, Ang 10 (So Purakh, word note on niranjan) and Ang 108",
+      "check": "corrected",
+      "was": "the place: Ang 2"
+     },
+     {
+      "fact": "anjan is the black pigment or kohl put on the eyes",
+      "type": "language",
+      "source": "Monier-Williams, aYjana",
+      "check": "confirmed"
      }
     ]
    }
@@ -532,19 +443,44 @@
     "from": 0,
     "why": "a grammar point only; the meaning already reads the line as plural: those who have known God are untouched in the midst of all"
    }
+  ],
+  "102.3": [
+   {
+    "from": 0,
+    "why": "the meaning already says it: the thread and beads of the mala, the knot, and the meru, the head bead set above them all"
+   }
+  ],
+  "103.3": [
+   {
+    "from": 0,
+    "why": "the meaning already says it: your arena, the drums of rejoicing, the hard bout won in the arena"
+   }
+  ],
+  "104.1": [
+   {
+    "from": 0,
+    "why": "how a word is read aloud, not context: the meaning is plain without it (and some 150 lines of the Granth have such a double vowel sign)"
+   }
+  ],
+  "109.2": [
+   {
+    "from": 0,
+    "why": "the meaning already says \"I am a sacrifice\"; the rest is grammar (jeeo, the -ania endings)"
+   }
   ]
  },
  "meaning_fixes": [],
  "new_shared": {
   "sudh": {
-   "en": "Sudh (\"correct\"): written at the end of a vaar, it shows that this copy was compared with the original and corrected.",
-   "pa": "ਸੁਧੁ (ਮਤਲਬ 'ਠੀਕ'): ਵਾਰ ਦੇ ਅੰਤ ਤੇ ਲਿਖਿਆ ਇਹ ਲਫ਼ਜ਼ ਦੱਸਦਾ ਹੈ ਕਿ ਇਹ ਲਿਖਤ ਅਸਲ ਨਾਲ ਮਿਲਾ ਕੇ ਠੀਕ ਕੀਤੀ ਗਈ ਹੈ।",
+   "en": "Sudh (\"correct\"): written at the end of many vaars, it shows that the text was compared with the original and is correct.",
+   "pa": "ਸੁਧੁ (ਮਤਲਬ 'ਠੀਕ'): ਕਈ ਵਾਰਾਂ ਦੇ ਅੰਤ ਤੇ ਲਿਖਿਆ ਇਹ ਲਫ਼ਜ਼ ਦੱਸਦਾ ਹੈ ਕਿ ਲਿਖਤ ਅਸਲ ਨਾਲ ਮਿਲਾ ਕੇ ਵੇਖੀ ਗਈ ਹੈ ਅਤੇ ਠੀਕ ਹੈ।",
    "facts": [
     {
-     "fact": "sudhu at the end of vaars means compared with the original and found right",
+     "fact": "sudhu at the end of many vaars means compared with the original and correct",
      "type": "commentary",
      "source": "Shabdarth (SGPC 1936-41), Ang 91, footnote",
-     "check": null
+     "check": "corrected",
+     "was": "\"a vaar\"; the Shabdarth says many vaars, not every one"
     }
    ]
   },
@@ -556,31 +492,13 @@
      "fact": "destroyer of the demon Madhu, a name of Vishnu",
      "type": "language",
      "source": "Monier-Williams, madhu-sUdana",
-     "check": null
+     "check": "confirmed"
     },
     {
      "fact": "Vishnu killed the demons Madhu and Kaitabha",
      "type": "scripture",
      "source": "bhagavata-purana 7.9.37",
-     "check": null
-    }
-   ]
-  },
-  "murari": {
-   "en": "Murari (the enemy of the demon Mur): in the Puranas a name of Krishna, who killed Mur; in Gurbani a name of God.",
-   "pa": "ਮੁਰਾਰੀ (ਮੁਰ ਦੈਂਤ ਦਾ ਵੈਰੀ): ਪੁਰਾਣਾਂ ਵਿੱਚ ਕ੍ਰਿਸ਼ਨ ਜੀ ਦਾ ਨਾਂ, ਜਿਨ੍ਹਾਂ ਨੇ ਮੁਰ ਨੂੰ ਮਾਰਿਆ; ਗੁਰਬਾਣੀ ਵਿੱਚ ਪ੍ਰਭੂ ਦਾ ਨਾਂ।",
-   "facts": [
-    {
-     "fact": "murAri = enemy of Mura, a name of Krishna or Vishnu",
-     "type": "language",
-     "source": "Monier-Williams, murAri",
-     "check": null
-    },
-    {
-     "fact": "Krishna kills the demon Mura",
-     "type": "scripture",
-     "source": "bhagavata-purana 10.59.3-10.59.11",
-     "check": null
+     "check": "confirmed"
     }
    ]
   },
@@ -592,25 +510,13 @@
      "fact": "dAmodara = having a rope round the waist, a name of Krishna",
      "type": "language",
      "source": "Monier-Williams, dAmodara",
-     "check": null
+     "check": "confirmed"
     },
     {
      "fact": "Yashoda ties the child Krishna with a rope for his mischief",
      "type": "scripture",
      "source": "bhagavata-purana 10.9.14-10.9.18",
-     "check": null
-    }
-   ]
-  },
-  "keshav": {
-   "en": "Keshav (one with long, beautiful hair): in the Puranas a name of Vishnu and of Krishna; in Gurbani a name of God.",
-   "pa": "ਕੇਸ਼ਵ (ਲੰਮੇ, ਸੋਹਣੇ ਵਾਲਾਂ ਵਾਲਾ): ਪੁਰਾਣਾਂ ਵਿੱਚ ਵਿਸ਼ਨੂੰ ਅਤੇ ਕ੍ਰਿਸ਼ਨ ਜੀ ਦਾ ਨਾਂ; ਗੁਰਬਾਣੀ ਵਿੱਚ ਪ੍ਰਭੂ ਦਾ ਨਾਂ।",
-   "facts": [
-    {
-     "fact": "having long or much or handsome hair; a name of Vishnu or Krishna",
-     "type": "language",
-     "source": "Monier-Williams, keSava",
-     "check": null
+     "check": "confirmed"
     }
    ]
   },
@@ -622,31 +528,13 @@
      "fact": "the Man-Lion appears, neither man nor beast, and kills Hiranyakashipu, proving Prahlad's word",
      "type": "scripture",
      "source": "bhagavata-purana 7.8.18-7.8.30",
-     "check": null
-    }
-   ]
-  },
-  "sarangpani": {
-   "en": "Saringpani (the one with the bow Sarang in his hand): in the Puranas a name of Vishnu; in Gurbani a name of God.",
-   "pa": "ਸਾਰਿੰਗਪਾਣੀ (ਜਿਸ ਦੇ ਹੱਥ ਵਿੱਚ ਸਾਰਿੰਗ ਨਾਂ ਦਾ ਧਨੁਖ ਹੈ): ਪੁਰਾਣਾਂ ਵਿੱਚ ਵਿਸ਼ਨੂੰ ਦਾ ਨਾਂ; ਗੁਰਬਾਣੀ ਵਿੱਚ ਪ੍ਰਭੂ ਦਾ ਨਾਂ।",
-   "facts": [
-    {
-     "fact": "sarang = bow, paani = hand; here God",
-     "type": "commentary",
-     "source": "Darpan, Ang 96",
-     "check": null
+     "check": "confirmed"
     },
     {
-     "fact": "holding the bow Sarnga in the hand, a name of Vishnu",
+     "fact": "narahari = man-lion, a name of Vishnu",
      "type": "language",
-     "source": "Monier-Williams, SArNga-pARi",
-     "check": null
-    },
-    {
-     "fact": "Vishnu is the wielder of the Sharnga bow",
-     "type": "scripture",
-     "source": "bhagavata-purana 8.12.45",
-     "check": null
+     "source": "Monier-Williams, nara-hari",
+     "check": "confirmed"
     }
    ]
   },
@@ -658,7 +546,13 @@
      "fact": "the four: dharam, arth, kaam, mokh",
      "type": "commentary",
      "source": "Darpan, Ang 108",
-     "check": null
+     "check": "confirmed"
+    },
+    {
+     "fact": "the four are the aims of human life",
+     "type": "language",
+     "source": "Monier-Williams, puruzArTa",
+     "check": "confirmed"
     }
    ]
   },
@@ -670,85 +564,26 @@
      "fact": "the six Shastras named",
      "type": "commentary",
      "source": "Darpan, Ang 98",
-     "check": null
-    }
-   ]
-  },
-  "majith": {
-   "en": "Madder (majith): a plant whose root gives a fast red dye, one that does not wash out; in Gurbani it stands for love that lasts.",
-   "pa": "ਮਜੀਠ: ਇੱਕ ਬੂਟਾ, ਜਿਸ ਦੀ ਜੜ੍ਹ ਤੋਂ ਪੱਕਾ ਲਾਲ ਰੰਗ ਬਣਦਾ ਹੈ ਜੋ ਧੋਣ ਨਾਲ ਨਹੀਂ ਲਹਿੰਦਾ; ਗੁਰਬਾਣੀ ਵਿੱਚ ਇਹ ਪੱਕੇ ਪਿਆਰ ਦੀ ਨਿਸ਼ਾਨੀ ਹੈ।",
-   "facts": [
+     "check": "confirmed"
+    },
     {
-     "fact": "majith's colour is the fast colour",
+     "fact": "the six Shastras are six systems, each with its own author and teaching",
      "type": "commentary",
-     "source": "Darpan, Ang 111",
-     "check": null
-    },
-    {
-     "fact": "the root of Rubia cordifolia (majith, Indian madder) gives a red dye with good fastness",
-     "type": "history",
-     "source": "https://en.wikipedia.org/wiki/Rubia_cordifolia ; https://jksus.org/?p=5370",
-     "check": null
-    }
-   ]
-  },
-  "womb-prayer": {
-   "en": "It was believed that the child in the womb remembers God and prays to him in its distress, and forgets him as soon as it is born.",
-   "pa": "ਮੰਨਿਆ ਜਾਂਦਾ ਸੀ ਕਿ ਮਾਂ ਦੇ ਪੇਟ ਵਿੱਚ ਬੱਚਾ ਦੁੱਖ ਵਿੱਚ ਪ੍ਰਭੂ ਨੂੰ ਯਾਦ ਕਰਦਾ ਅਤੇ ਅਰਦਾਸ ਕਰਦਾ ਹੈ, ਪਰ ਜੰਮਦਿਆਂ ਹੀ ਉਸ ਨੂੰ ਭੁੱਲ ਜਾਂਦਾ ਹੈ।",
-   "facts": [
-    {
-     "fact": "the child in the womb praises the Lord in distress and loses its memory at birth",
-     "type": "scripture",
-     "source": "bhagavata-purana 3.31.9-3.31.24",
-     "check": null
-    },
-    {
-     "fact": "the same idea in Guru Nanak's Pahare",
-     "type": "scripture",
-     "source": "Guru Granth Sahib, Ang 74",
-     "check": null
+     "source": "Darpan, Ang 12 (Chhia Ghar)",
+     "check": "confirmed"
     }
    ]
   },
   "inverted-lotus": {
-   "en": "The inverted lotus: the heart turned away from God, like a lotus hanging upside down and shut. When it turns back to him, it opens like a flower.",
-   "pa": "ਉਲਟਾ ਕਮਲ: ਪ੍ਰਭੂ ਵੱਲੋਂ ਮੁੜਿਆ ਹੋਇਆ ਮਨ, ਪੁੱਠੇ ਲਟਕਦੇ ਬੰਦ ਕੌਲ ਫੁੱਲ ਵਾਂਗ। ਜਦੋਂ ਉਹ ਪ੍ਰਭੂ ਵੱਲ ਮੁੜਦਾ ਹੈ, ਤਾਂ ਫੁੱਲ ਵਾਂਗ ਖਿੜ ਪੈਂਦਾ ਹੈ।",
+   "en": "The inverted lotus: the heart turned away from God, like a lotus hanging upside down and closed. When God in his grace turns it back to himself, it opens.",
+   "pa": "ਉਲਟਾ ਕਮਲ: ਪ੍ਰਭੂ ਵੱਲੋਂ ਮੁੜਿਆ ਹੋਇਆ ਮਨ, ਪੁੱਠੇ ਲਟਕਦੇ ਬੰਦ ਕੌਲ ਫੁੱਲ ਵਾਂਗ। ਜਦੋਂ ਪ੍ਰਭੂ ਮਿਹਰ ਕਰ ਕੇ ਉਸ ਨੂੰ ਆਪਣੇ ਵੱਲ ਮੋੜਦਾ ਹੈ, ਤਾਂ ਉਹ ਖਿੜ ਪੈਂਦਾ ਹੈ।",
    "facts": [
     {
-     "fact": "oondh kaval = the heart-lotus turned away from God's feet, which he makes bloom",
+     "fact": "oondh kaval = the heart-lotus turned away from God's feet, which God by his own grace makes bloom",
      "type": "commentary",
      "source": "Darpan, Ang 108",
-     "check": null
-    }
-   ]
-  },
-  "ghari": {
-   "en": "Old measures of time: a ghari is 24 minutes and a muhurat is two gharis. A pal is a sixtieth of a ghari, and a chasa, less than a second, is a thirtieth of a pal.",
-   "pa": "ਸਮੇਂ ਦੇ ਪੁਰਾਣੇ ਮਾਪ: ਘੜੀ 24 ਮਿੰਟ ਦੀ ਅਤੇ ਮਹੂਰਤ ਦੋ ਘੜੀਆਂ ਦਾ ਹੁੰਦਾ ਹੈ। ਪਲ ਘੜੀ ਦਾ ਸੱਠਵਾਂ ਹਿੱਸਾ ਹੈ, ਅਤੇ ਚਸਾ ਪਲ ਦਾ ਤੀਹਵਾਂ ਹਿੱਸਾ, ਇੱਕ ਸਕਿੰਟ ਤੋਂ ਵੀ ਘੱਟ।",
-   "facts": [
-    {
-     "fact": "ghati = 24 minutes; muhurta = 48 minutes",
-     "type": "language",
-     "source": "Monier-Williams, GawI, muhUrta",
-     "check": null
-    },
-    {
-     "fact": "a muhurat is two gharis, a chasa a thirtieth of a pal",
-     "type": "commentary",
-     "source": "Darpan, Ang 99",
-     "check": null
-    },
-    {
-     "fact": "a chasa is less than a second",
-     "type": "commentary",
-     "source": "Santhya, pothi 2, Ang 96",
-     "check": null
-    },
-    {
-     "fact": "a pal is a sixtieth of a ghari",
-     "type": "language",
-     "source": "Monier-Williams, pala",
-     "check": null
+     "check": "corrected",
+     "was": "the footnote had the heart turning back and opening of itself"
     }
    ]
   },
@@ -760,16 +595,16 @@
      "fact": "chhatih amrit bhojan = fine food of many kinds",
      "type": "commentary",
      "source": "Darpan, Ang 100",
-     "check": null
+     "check": "confirmed"
     },
     {
      "fact": "thirty-six dishes cooked by mixing the tastes",
      "type": "tradition",
      "source": "Bhai Gurdas, Vaar 17, pauri 8 (https://www.searchgurbani.com/bhai-gurdas-vaaran/vaar/17/pauri/8/line/1)",
-     "check": null
+     "check": "confirmed"
     }
    ]
   }
  },
- "checked": false
+ "checked": true
 }

@@ -246,34 +246,7 @@
   ],
   "41.3": [
    {
-    "pa": "ਰੱਸੀ ਟੁੱਕਦਾ ਚੂਹਾ ਮਹਾਭਾਰਤ ਦੀ ਇੱਕ ਕਥਾ ਚੇਤੇ ਕਰਾਉਂਦਾ ਹੈ: ਇੱਕ ਬੰਦਾ ਖੂਹ ਵਿੱਚ ਵੇਲਾਂ ਨਾਲ ਲਟਕਿਆ ਹੈ। ਕਾਲੇ ਤੇ ਚਿੱਟੇ ਚੂਹੇ ਉਸ ਦਾ ਰੁੱਖ ਟੁੱਕ ਰਹੇ ਹਨ, ਪਰ ਉਹ ਸ਼ਹਿਦ ਚੱਟਣ ਵਿੱਚ ਮਸਤ ਹੈ। ਚੂਹੇ ਦਿਨ ਅਤੇ ਰਾਤ ਹਨ, ਜੋ ਉਮਰ ਘਟਾਉਂਦੇ ਹਨ।",
-    "en": "The mouse at the rope recalls a story of the Mahabharata: a man hangs in a well, caught in creepers. Black and white mice gnaw the tree that holds him, yet he is lost in licking honey. The mice are day and night, eating away his life.",
-    "facts": [
-     {
-      "fact": "the man hanging in the well, the black and white mice gnawing the tree, the honey he keeps drinking",
-      "type": "scripture",
-      "source": "mahabharata (gitapress) 11.5.23",
-      "check": "confirmed"
-     },
-     {
-      "fact": "the mice are days and nights",
-      "type": "scripture",
-      "source": "mahabharata (gitapress) 11.6.13",
-      "check": "confirmed"
-     },
-     {
-      "fact": "here the mouse is time, or day and night, gnawing the rope of life",
-      "type": "commentary",
-      "source": "Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 6808-6812",
-      "check": "confirmed"
-     },
-     {
-      "fact": "the line has been taken as a reference to this story (by Narotam Tara Singh, whom the Santhya quotes; it tells a folk form with a rope too)",
-      "type": "commentary",
-      "source": "Santhya, books/santhya/ocr/pothi-1.txt lines 26840-26867 (Ang 41-42)",
-      "check": "confirmed"
-     }
-    ]
+    "key": "well-parable"
    },
    {
     "key": "unstruck-sound"

@@ -6,15 +6,12 @@
    },
    {
     "key": "tenth-gate"
-   },
-   {
-    "key": "murari"
    }
   ],
   "154.3": [
    {
-    "pa": "ਤਿੰਨ ਅਵਸਥਾਵਾਂ: ਵੇਦਾਂਤ ਵਿੱਚ ਜਾਗਣਾ, ਸੁਪਨਾ ਅਤੇ ਗੂੜ੍ਹੀ ਨੀਂਦ। ਚੌਥੀ ਅਵਸਥਾ (ਤੁਰੀਆ) ਇਹਨਾਂ ਤਿੰਨਾਂ ਤੋਂ ਉੱਪਰ ਹੈ, ਜਿੱਥੇ ਜਿੰਦ ਪ੍ਰਭੂ ਨਾਲ ਇੱਕ ਹੋ ਜਾਂਦੀ ਹੈ।",
-    "en": "The three states: in the Vedanta, waking, dreaming and deep sleep. The fourth state (turiya) is above these three: there the soul is one with God.",
+    "pa": "ਤਿੰਨ ਅਵਸਥਾਵਾਂ: ਵੇਦਾਂਤ (ਹਿੰਦੂ ਫ਼ਲਸਫ਼ੇ) ਵਿੱਚ ਜਾਗਣਾ, ਸੁਪਨਾ ਅਤੇ ਗੂੜ੍ਹੀ ਨੀਂਦ। ਚੌਥੀ ਅਵਸਥਾ (ਤੁਰੀਆ) ਇਹਨਾਂ ਤਿੰਨਾਂ ਤੋਂ ਉੱਪਰ ਹੈ, ਜਿੱਥੇ ਜਿੰਦ ਪ੍ਰਭੂ ਨਾਲ ਇੱਕ ਹੋ ਜਾਂਦੀ ਹੈ।",
+    "en": "The three states: in the Vedanta (Hindu philosophy), waking, dreaming and deep sleep. The fourth state (turiya) is above these three: there the soul is one with God.",
     "from": [
      0
     ],
@@ -23,42 +20,27 @@
       "fact": "the three states are waking, dream and deep sleep, and Brahman is the fourth beyond them",
       "type": "scripture",
       "source": "bhagavata-purana 11.28.20, 11.3.35",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "turiya: the state in which the soul and God become one",
       "type": "commentary",
-      "source": "Darpan, Ang 154",
-      "check": null
+      "source": "Darpan, Ang 154; Santhya, Ang 154 (pothi 3)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "turiya, the fourth state, in which the soul is one with Brahman, is a term of the Vedanta",
+      "type": "language",
+      "source": "Apte and Monier-Williams, turīya",
+      "check": "confirmed"
      }
     ]
    },
    {
-    "key": "four-gifts"
+    "key": "four-padarath"
    }
   ],
   "154.4": [
-   {
-    "pa": "ਇਸ ਸ਼ਬਦ ਵਿੱਚ ਕਦੇ ਸਰੀਰ (ਕਾਇਆ) ਨਾਲ ਗੱਲ ਕੀਤੀ ਗਈ ਹੈ ਅਤੇ ਕਦੇ ਜਿੰਦ (ਜੀਅੜੇ) ਨਾਲ; ਦੂਜੇ ਰਹਾਉ ਵਿੱਚ ਸਰੀਰ ਆਪ ਬੋਲਦਾ ਹੈ।",
-    "en": "This shabad speaks now to the body (kaaia), now to the soul (jeearre); in the second Rahao the body itself speaks.",
-    "from": [
-     0
-    ],
-    "facts": [
-     {
-      "fact": "the shabad addresses now the body, now the soul",
-      "type": "commentary",
-      "source": "Darpan, Ang 154 (note before the word meanings)",
-      "check": null
-     },
-     {
-      "fact": "in the second Rahao the speaker is feminine, 'ਹਉ ਖਰੀ ਦੁਹੇਲੀ ਹੋਈ': the body",
-      "type": "language",
-      "source": "the Gurmukhi of 154.4; ਕਾਇਆ is feminine",
-      "check": null
-     }
-    ]
-   },
    {
     "pa": "ਸੋਨੇ ਦੀ ਲੰਕਾ: ਰਾਮਾਇਣ ਵਿੱਚ ਰਾਜੇ ਰਾਵਣ ਦੀ ਨਗਰੀ, ਜਿਸ ਦੇ ਦਰਵਾਜ਼ੇ ਤੇ ਕੋਟ ਸੋਨੇ ਦੇ ਸਨ। ਰਾਵਣ ਮਾਰਿਆ ਗਿਆ ਅਤੇ ਸੋਨਾ ਉਸ ਦੇ ਨਾਲ ਨਾ ਗਿਆ।",
     "en": "Lanka of gold: in the Ramayana the city of King Ravan, with gates and walls of gold. Ravan was killed, and the gold did not go with him.",
@@ -70,19 +52,19 @@
       "fact": "Lanka, Ravan's city, had golden gates and walls",
       "type": "scripture",
       "source": "valmiki-ramayana sundara.3.12, uttara.3.29",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Ravan was killed by Ram",
       "type": "scripture",
       "source": "valmiki-ramayana yuddha.108",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the line means the golden city did not go with Ravan",
       "type": "commentary",
       "source": "Santhya, Ang 155 (pothi 3)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -99,13 +81,13 @@
       "fact": "Raval is one of the twelve orders (panths) of yogis",
       "type": "commentary",
       "source": "Darpan, Ang 1332 (note on ਬਾਰਹ ਮਹਿ ਰਾਵਲ)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the shabad is spoken to a yogi and names earrings, patched coat, staff, and roots for food",
       "type": "commentary",
       "source": "Darpan, Ang 155-156",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -117,13 +99,13 @@
       "fact": "the yogis shaved their heads on the bank of the Ganga and took a guru there; for us the Guru is the Ganga",
       "type": "commentary",
       "source": "Darpan, Ang 156",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "many people had their heads shaved at the Ganga and other tiraths",
       "type": "commentary",
       "source": "Faridkot Teeka, Ang 155",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -138,13 +120,13 @@
       "fact": "the final ta of each line is a filler of the recitation",
       "type": "commentary",
       "source": "Faridkot Teeka, Ang 155 (end of the second stanza)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "khinthata is khintha, pavasita is pavasi",
       "type": "commentary",
       "source": "Darpan, Ang 155 (word notes)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -154,29 +136,6 @@
     "key": "well-parable"
    }
   ],
-  "156.2": [
-   {
-    "key": "eighty-four-lakh"
-   },
-   {
-    "pa": "ਡੁੱਬਦੇ ਪੱਥਰ: ਪਾਪਾਂ ਦੇ ਭਾਰ ਨਾਲ ਡੁੱਬਦੇ ਜੀਵ। ਫ਼ਰੀਦਕੋਟ ਵਾਲਾ ਟੀਕਾ ਇੱਥੇ ਲੰਕਾ ਜਾਣ ਲਈ ਬਣੇ ਰਾਮ ਜੀ ਦੇ ਪੁਲ ਵੱਲ ਵੀ ਇਸ਼ਾਰਾ ਦੱਸਦਾ ਹੈ, ਜਿਸ ਦੇ ਪੱਥਰ ਕਥਾ ਅਨੁਸਾਰ ਨਾਮ ਨਾਲ ਤਰ ਪਏ ਸਨ।",
-    "en": "Sinking stones: beings going down under the weight of their sins. The Faridkot Teeka also sees here the bridge Ram built to Lanka, whose stones, in the story, floated by the power of the Name.",
-    "facts": [
-     {
-      "fact": "the sinking stones are beings; or the stones God floated by his Name when the bridge was built",
-      "type": "commentary",
-      "source": "Faridkot Teeka, Ang 156",
-      "check": null
-     },
-     {
-      "fact": "Ram's army built a bridge across the sea to Lanka with rocks",
-      "type": "scripture",
-      "source": "valmiki-ramayana yuddha.22.63-22.76",
-      "check": null
-     }
-    ]
-   }
-  ],
   "156.3": [
    {
     "key": "cowrie"
@@ -184,38 +143,38 @@
   ],
   "157.2": [
    {
-    "pa": "ਸੋਹਿਲਾ: ਖ਼ੁਸ਼ੀ ਦਾ ਗੀਤ। ਕੁੜੀ ਦੇ ਵਿਆਹ ਵੇਲੇ ਰਾਤ ਨੂੰ ਔਰਤਾਂ ਰਲ ਕੇ ਜਿਹੜੇ ਗੀਤ ਗਾਉਂਦੀਆਂ ਸਨ, ਉਹਨਾਂ ਨੂੰ ਸੋਹਿਲੇ ਕਹਿੰਦੇ ਸਨ।",
-    "en": "Sohila: a song of joy. The songs that women sang together at night before a girl's wedding were called sohila.",
+    "pa": "ਸੋਹਿਲਾ: ਖ਼ੁਸ਼ੀ ਦਾ ਗੀਤ। ਵਿਆਹ ਤੋਂ ਪਹਿਲਾਂ ਰਾਤ ਨੂੰ ਔਰਤਾਂ ਰਲ ਕੇ ਜੋ ਗੀਤ ਗਾਉਂਦੀਆਂ ਹਨ, ਉਹਨਾਂ ਨੂੰ ਸੋਹਿਲੜੇ ਕਹਿੰਦੇ ਹਨ।",
+    "en": "Sohila: a song of joy. The songs that women sing together at night before a wedding are called sohilare.",
     "facts": [
      {
-      "fact": "sohila: the songs women sing together at night at a girl's wedding",
+      "fact": "the songs women sing together at night in the days of a girl's wedding are called sohilare",
       "type": "commentary",
-      "source": "Darpan, Ang 12 (note on ਸੋਹਿਲਾ)",
-      "check": null
+      "source": "Darpan, Ang 12 and Ang 157 (notes on ਸੋਹਿਲਾ and after the word meanings)",
+      "check": "confirmed"
      }
     ]
    },
    {
-    "pa": "ਇੱਥੇ ਵਿਆਹ ਦੀਆਂ ਰੀਤਾਂ ਦੀ ਗੱਲ ਹੈ: ਵਿਆਹ ਦਾ ਦਿਨ (ਸਾਹਾ) ਲਿਖਿਆ ਜਾਂਦਾ ਹੈ, ਸੁਨੇਹਾ (ਪਾਹੁਚਾ) ਘਰ ਆਉਂਦਾ ਹੈ, ਅਤੇ ਚਾਚੀਆਂ-ਤਾਈਆਂ ਤੇ ਸਹੇਲੀਆਂ ਕੁੜੀ ਦੇ ਸਿਰ ਵਿੱਚ ਤੇਲ ਪਾ ਕੇ ਅਸੀਸਾਂ ਦਿੰਦੀਆਂ ਹਨ। ਇੱਥੇ ਇਹ ਵਿਆਹ ਮੌਤ ਹੈ, ਜਦੋਂ ਜਿੰਦ ਆਪਣੇ ਪਤੀ-ਪ੍ਰਭੂ ਕੋਲ ਜਾਂਦੀ ਹੈ।",
-    "en": "These lines use the wedding customs: the day (saaha) is set in writing, the message (paahucha) comes to the house, and the bride's aunts and friends put oil in her hair and bless her. Here the wedding is death, when the soul-bride goes to her Husband Lord.",
+    "pa": "ਇਹ ਵਿਆਹ ਦੀਆਂ ਰਸਮਾਂ ਹਨ: ਵਿਆਹ ਦਾ ਦਿਨ (ਸਾਹਾ) ਲਿਖ ਕੇ ਮਿੱਥਿਆ ਜਾਂਦਾ ਹੈ, ਸੱਦਾ (ਪਾਹੁਚਾ) ਭੇਜਿਆ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਸਹੇਲੀਆਂ ਕੁੜੀ ਦੇ ਸਿਰ ਵਿੱਚ ਤੇਲ ਪਾ ਕੇ ਅਸੀਸਾਂ ਦਿੰਦੀਆਂ ਹਨ। ਇੱਥੇ ਵਿਆਹ ਮੌਤ ਹੈ, ਜਦੋਂ ਜੀਵ ਆਪਣੇ ਪਤੀ-ਪ੍ਰਭੂ ਕੋਲ ਜਾਂਦਾ ਹੈ।",
+    "en": "These are wedding customs: the day (saaha) is fixed in writing, the invitation (paahucha) is sent out, and the bride's friends pour oil on her hair and give her their blessings. Here the wedding is death, when the soul goes to God, her Husband.",
     "facts": [
      {
-      "fact": "before the wedding the aunts and friends put oil in the bride's hair and sing blessings",
+      "fact": "friends and aunts put oil in the bride's hair some days before the wedding and give her blessings",
       "type": "commentary",
-      "source": "Darpan, Ang 12 (note on ਪਾਵਹੁ ਤੇਲੁ)",
-      "check": null
+      "source": "Darpan, Ang 12 and Ang 157 (notes on ਪਾਵਹੁ ਤੇਲੁ)",
+      "check": "confirmed"
      },
      {
-      "fact": "paahucha: the message brought to the bride's house once the wedding day is fixed",
+      "fact": "saaha is the fixed wedding day; paahucha is the invitation, the wedding letter",
       "type": "commentary",
-      "source": "Darpan, Ang 12 (note on ਪਾਹੁਚਾ)",
-      "check": null
+      "source": "Darpan, Ang 12 and Ang 157 (notes on ਸਾਹਾ and ਪਾਹੁਚਾ)",
+      "check": "confirmed"
      },
      {
-      "fact": "the wedding day here is the day of death",
+      "fact": "the wedding stands for death, when the soul leaves this world for God, its Husband",
       "type": "commentary",
-      "source": "Faridkot Teeka, Ang 157",
-      "check": null
+      "source": "Darpan, Ang 12 (note after the word meanings)",
+      "check": "confirmed"
      }
     ]
    }
@@ -235,8 +194,8 @@
     "key": "kalyug"
    },
    {
-    "pa": "ਚੰਡਾਲ: ਉਹ ਜਾਤ ਜਿਸ ਨੂੰ ਉਸ ਸਮੇਂ ਸਭ ਤੋਂ ਨੀਵੀਂ ਗਿਣਿਆ ਜਾਂਦਾ ਸੀ। ਦਰਪਣ ਅਨੁਸਾਰ ਇੱਥੇ ਚੰਡਾਲ ਮੰਦੇ ਕੰਮ ਕਰਨ ਵਾਲਾ ਬੰਦਾ ਹੈ ਅਤੇ ਉਸ ਦਾ ਘਰ ਉਸ ਦਾ ਦਿਲ; ਜਿੱਥੇ ਮੰਦੇ ਕੰਮ ਹਨ, ਕਲਜੁਗ ਉੱਥੇ ਜੰਮਦਾ ਹੈ।",
-    "en": "Chandal: a caste then counted the lowest of all. By the Darpan, the chandal here is anyone who does evil, and his house is his heart: where there is evil-doing, there Kalyug is born.",
+    "pa": "ਚੰਡਾਲ: ਉਹ ਜਾਤ ਜਿਸ ਨੂੰ ਜਾਤ-ਪਾਤ ਮੰਨਣ ਵਾਲੇ ਸਭ ਤੋਂ ਨੀਵੀਂ ਆਖਦੇ ਸਨ। ਦਰਪਣ ਅਨੁਸਾਰ ਇੱਥੇ ਚੰਡਾਲ ਮੰਦੇ ਕੰਮ ਕਰਨ ਵਾਲਾ ਬੰਦਾ ਹੈ ਅਤੇ ਉਸ ਦਾ ਘਰ ਉਸ ਦਾ ਦਿਲ; ਜਿੱਥੇ ਮੰਦੇ ਕੰਮ ਹਨ, ਕਲਜੁਗ ਉੱਥੇ ਜੰਮਦਾ ਹੈ।",
+    "en": "Chandal: a caste that people who kept caste called the lowest of all. By the Darpan, the chandal here is anyone who does evil, and his house is his heart: where there is evil-doing, there Kalyug is born.",
     "from": [
      0
     ],
@@ -245,13 +204,13 @@
       "fact": "chandal: the caste held the lowest",
       "type": "language",
       "source": "Monier-Williams, caṇḍāla; Platts, ćanḍāl",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "chandal here is the evildoer, and his house his heart",
       "type": "commentary",
       "source": "Darpan, Ang 160 (word notes)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -261,7 +220,7 @@
     "key": "four-ages"
    },
    {
-    "key": "anhad"
+    "key": "unstruck-sound"
    }
   ],
   "162.2": [
@@ -276,7 +235,7 @@
       "fact": "the water in the earth and in the clouds is one water; so every being is of the one God",
       "type": "commentary",
       "source": "Darpan, Ang 162",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -307,49 +266,10 @@
   ],
   "164.2": [
    {
-    "pa": "ਇਸ ਸ਼ਬਦ ਵਿੱਚ ਪ੍ਰੀਤਿ ਦਾ ਮਤਲਬ ਉਹ ਖ਼ੁਸ਼ੀ ਹੈ ਜੋ ਪਿਆਰ ਕਰਨ ਵਾਲੇ ਨੂੰ ਆਪਣੇ ਪਿਆਰੇ ਤੋਂ ਮਿਲਦੀ ਹੈ; ਸੰਸਕ੍ਰਿਤ ਵਿੱਚ 'ਪ੍ਰੀਤਿ' ਖ਼ੁਸ਼ੀ ਵੀ ਹੈ ਅਤੇ ਪਿਆਰ ਵੀ।",
-    "en": "Preet in this shabad is the delight love takes in what it loves; the Sanskrit word priti means both joy and love.",
-    "from": [
-     0
-    ],
-    "facts": [
-     {
-      "fact": "preet here means delight, joy",
-      "type": "commentary",
-      "source": "Darpan, Ang 164 (word notes on both shabads)",
-      "check": null
-     },
-     {
-      "fact": "Sanskrit priti: pleasure, joy; also affection, love",
-      "type": "language",
-      "source": "Monier-Williams, prīti",
-      "check": null
-     }
-    ]
-   },
-   {
     "key": "chatrik"
    }
   ],
   "164.3": [
-   {
-    "pa": "ਇਸ ਸ਼ਬਦ ਵਿੱਚ ਪ੍ਰੀਤਿ ਦਾ ਮਤਲਬ ਉਹ ਖ਼ੁਸ਼ੀ ਹੈ ਜੋ ਪਿਆਰ ਕਰਨ ਵਾਲੇ ਨੂੰ ਆਪਣੇ ਪਿਆਰੇ ਤੋਂ ਮਿਲਦੀ ਹੈ; ਸੰਸਕ੍ਰਿਤ ਵਿੱਚ 'ਪ੍ਰੀਤਿ' ਖ਼ੁਸ਼ੀ ਵੀ ਹੈ ਅਤੇ ਪਿਆਰ ਵੀ।",
-    "en": "Preet in this shabad is the delight love takes in what it loves; the Sanskrit word priti means both joy and love.",
-    "facts": [
-     {
-      "fact": "preet here means delight, joy",
-      "type": "commentary",
-      "source": "Darpan, Ang 164 (word notes on both shabads)",
-      "check": null
-     },
-     {
-      "fact": "Sanskrit priti: pleasure, joy; also affection, love",
-      "type": "language",
-      "source": "Monier-Williams, prīti",
-      "check": null
-     }
-    ]
-   },
    {
     "key": "chakvi"
    }
@@ -366,13 +286,13 @@
       "fact": "Krishna and his brother Balram lived with the teacher Sandipani and served him with devotion",
       "type": "scripture",
       "source": "bhagavata-purana 10.45.31-10.45.34",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Balbhadra (Balarama) was Krishna's elder brother",
       "type": "scripture",
       "source": "bhagavata-purana 10.2.8-10.2.13",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -380,11 +300,6 @@
   "165.2": [
    {
     "key": "chatrik"
-   }
-  ],
-  "165.3": [
-   {
-    "key": "jagati"
    }
   ],
   "165.4": [
@@ -398,94 +313,58 @@
      {
       "fact": "the twenty-one kuls are seven of the father's family, seven of the mother's and seven of the in-laws",
       "type": "commentary",
-      "source": "Santhya, Ang 165 (pothi 3, word note ਇਕੀਹ ਕੁਲੀ); Shabdarth, Ang 165 (note)",
-      "check": null
+      "source": "Santhya, Ang 165 (pothi 3, word note ਇਕੀਹ ਕੁਲੀ); Shabdarth (SGPC 2009, vol. 1), Ang 165 (note), which adds that these are all the kin around him",
+      "check": "confirmed"
      }
     ]
    },
    {
-    "key": "bought-slave"
-   },
-   {
-    "pa": "ਘਾਸੀ: ਘਾਹ ਵੱਢ ਕੇ ਵੇਚਣ ਵਾਲਾ, ਇੱਕ ਗ਼ਰੀਬ ਬੰਦਾ। ਮਾਲਕ ਆਪਣੇ ਗ਼ੁਲਾਮ ਨੂੰ ਤਖ਼ਤ ਉੱਤੇ ਬਿਠਾਵੇ ਜਾਂ ਘਾਹ ਵੱਢਣ ਲਾਵੇ, ਉਹ ਗ਼ੁਲਾਮ ਹੀ ਰਹਿੰਦਾ ਹੈ।",
-    "en": "Grass-cutter (ghasi): a poor man who cut grass and sold it. Whether the master puts his slave on a throne or sets him to cutting grass, he is still the slave.",
+    "pa": "ਘਾਸੀ: ਘਾਹ ਵੱਢ ਕੇ ਵੇਚਣ ਵਾਲਾ। ਪ੍ਰਭੂ ਆਪਣੇ ਗ਼ੁਲਾਮ ਨੂੰ ਤਖ਼ਤ ਉੱਤੇ ਬਿਠਾਵੇ ਜਾਂ ਘਾਹ ਵੱਢਣ ਲਾਵੇ, ਉਹ ਪ੍ਰਭੂ ਦਾ ਗ਼ੁਲਾਮ ਹੀ ਰਹਿੰਦਾ ਹੈ ਅਤੇ ਉਸੇ ਦਾ ਨਾਮ ਜਪਦਾ ਹੈ।",
+    "en": "Grass-cutter (ghasi): a man who cut grass and sold it. Whether the Lord seats his slave on a throne or sets him to cutting grass, he is still the Lord's slave and repeats his Name.",
     "facts": [
      {
-      "fact": "ghasi: a cutter of grass, a seller of grass",
+      "fact": "ghasi: a grass-cutter, a seller of grass",
       "type": "language",
       "source": "Platts, ghasiyārā; Darpan, Ang 166 (word note ਘਾਸੀ)",
-      "check": null
+      "check": "corrected",
+      "was": "called him 'a poor man', which no source says"
      },
      {
-      "fact": "on a throne or cutting grass, the slave is the Lord's slave still",
+      "fact": "on a throne or cutting grass, he is the Lord's slave still and says the Lord's Name",
       "type": "commentary",
-      "source": "Santhya, Ang 166 (pothi 3); Shabdarth, Ang 166",
-      "check": null
+      "source": "Santhya, Ang 166 (pothi 3, word note ਕਢਾਈ); Shabdarth, Ang 166 (note)",
+      "check": "corrected",
+      "was": "left out that the slave still says the Name, which is what the line says of the grass-cutter"
      }
     ]
-   }
-  ],
-  "166.2": [
-   {
-    "key": "begar"
-   }
-  ],
-  "167.1": [
-   {
-    "pa": "ਇੱਥੇ ਮਤੁ ਦਾ ਅਰਥ ਹੈ 'ਸ਼ਾਇਦ', 'ਇਸ ਆਸ ਨਾਲ ਕਿ'; ਇਹ ਮਤਿ (ਅਕਲ) ਨਹੀਂ।",
-    "en": "Mat here means perhaps, in the hope that; it is not mat(i), the mind's understanding.",
-    "from": [
-     0
-    ],
-    "facts": [
-     {
-      "fact": "ਮਤੁ here means perhaps",
-      "type": "commentary",
-      "source": "Darpan, Ang 167 (word notes)",
-      "check": null
-     }
-    ]
-   }
-  ],
-  "167.2": [
-   {
-    "key": "bought-slave"
    }
   ],
   "168.1": [
    {
-    "pa": "ਇਹ ਪੰਛੀ ਕੂੰਜ ਹੈ। ਕੂੰਜਾਂ ਆਪਣੇ ਨਿੱਕੇ ਬੱਚੇ ਪਿੱਛੇ ਛੱਡ ਕੇ ਸੈਂਕੜੇ ਕੋਹ ਦੂਰ ਉੱਡ ਜਾਂਦੀਆਂ ਹਨ, ਅਤੇ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਉਹ ਹਰ ਵੇਲੇ ਬੱਚਿਆਂ ਨੂੰ ਯਾਦ ਕਰਦੀਆਂ ਰਹਿੰਦੀਆਂ ਹਨ।",
-    "en": "The bird is the koonj (crane). It flies hundreds of kos away, leaving its little ones behind, and is believed to keep them in mind all the while.",
+    "pa": "ਇਹ ਪੰਛੀ ਕੂੰਜ ਹੈ, ਜੋ ਸੈਂਕੜੇ ਕੋਹ ਦੂਰ ਉੱਡ ਜਾਂਦੀ ਹੈ। ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਕੂੰਜ ਬੱਚੇ ਪਿੱਛੇ ਛੱਡ ਆਉਂਦੀ ਹੈ ਪਰ ਉਹਨਾਂ ਨੂੰ ਹਰ ਵੇਲੇ ਯਾਦ ਰੱਖਦੀ ਹੈ।",
+    "en": "This bird is the crane (koonj), which flies hundreds of kos away. It is believed that she leaves her young behind but keeps them always in mind.",
     "facts": [
      {
       "fact": "the white-winged bird of this line is the koonj",
       "type": "commentary",
       "source": "Darpan, Ang 168; Faridkot Teeka, Ang 168; Santhya, Ang 168",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the koonj flies hundreds of kos, leaves its young behind and remembers them",
       "type": "commentary",
       "source": "guru-granth-sahib 10.2, with the Darpan, Ang 10",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "168.3": [
    {
-    "key": "bought-slave"
-   },
-   {
     "key": "vichola",
     "from": [
      0
     ]
-   }
-  ],
-  "169.2": [
-   {
-    "key": "saakat"
    }
   ],
   "169.3": [
@@ -502,28 +381,13 @@
       "fact": "sandalwood gives its scent when it is rubbed on a stone",
       "type": "commentary",
       "source": "Darpan, Ang 170",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "to rub the Lord's praise is to utter it again and again",
       "type": "commentary",
       "source": "Faridkot Teeka, Ang 170",
-      "check": null
-     }
-    ]
-   },
-   {
-    "key": "saakat"
-   },
-   {
-    "pa": "ਮਾਸਾ: ਸੁਨਿਆਰੇ ਦਾ ਨਿੱਕਾ ਤੋਲ, ਅੱਠ ਰੱਤੀਆਂ, ਲਗਭਗ ਇੱਕ ਗ੍ਰਾਮ।",
-    "en": "Masa: a goldsmith's small weight, eight rattis, about one gram.",
-    "facts": [
-     {
-      "fact": "masha: a jeweller's or goldsmith's weight of eight rattis, in common use about 17 grains troy (1.1 grams)",
-      "type": "language",
-      "source": "Platts, māshā; Monier-Williams, māṣa",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -537,26 +401,18 @@
       "fact": "slaves used to be marked on the forehead with the owner's name by a hot iron",
       "type": "commentary",
       "source": "Santhya, Ang 171 (pothi 3, word note ਦਾਗ)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the mark here is the mark of slavery to the Guru",
       "type": "commentary",
       "source": "Darpan, Ang 171",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
-  "171.1": [
-   {
-    "key": "saakat"
-   }
-  ],
   "171.2": [
-   {
-    "key": "vichola"
-   },
    {
     "pa": "ਗਰੁੜ: ਸੱਪ ਦਾ ਜ਼ਹਿਰ ਲਾਹੁਣ ਵਾਲੀ ਦਵਾਈ, ਜੋ ਘਸਾ ਕੇ ਮੂੰਹ ਵਿੱਚ ਪਾਈ ਜਾਂਦੀ ਸੀ। ਇਸ ਦਾ ਨਾਂ ਗਰੁੜ ਪੰਛੀ ਤੋਂ ਹੈ, ਜੋ ਪੁਰਾਣਾਂ ਵਿੱਚ ਸੱਪਾਂ ਦਾ ਵੈਰੀ ਹੈ।",
     "en": "Garur: a medicine against snake poison, rubbed down and put in the mouth. It is named after Garuda, the bird who in the Puranas is the enemy of snakes.",
@@ -567,20 +423,20 @@
      {
       "fact": "garur: a medicine that removes snake poison, rubbed and taken in the mouth",
       "type": "commentary",
-      "source": "Darpan, Ang 171 (word notes)",
-      "check": null
+      "source": "Darpan, Ang 171 (word notes); Santhya, Ang 171 (pothi 3: a remedy, not the charm, because it is rubbed)",
+      "check": "confirmed"
      },
      {
       "fact": "gāruḍa, from Garuda: an antidote or charm against snake poison",
       "type": "language",
       "source": "Monier-Williams and Apte, gāruḍa",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Garuda is the enemy of the serpents",
       "type": "scripture",
-      "source": "bhagavata-purana 10.17.1-10.17.8",
-      "check": null
+      "source": "bhagavata-purana 10.17.3-10.17.12",
+      "check": "confirmed"
      }
     ]
    }
@@ -592,7 +448,7 @@
   ],
   "172.2": [
    {
-    "key": "anhad"
+    "key": "unstruck-sound"
    }
   ],
   "172.3": [
@@ -607,21 +463,21 @@
       "fact": "Sawan: the fourth Hindu month, July-August, the month of rains",
       "type": "language",
       "source": "Platts, sāwan",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "peacocks rejoice when the rain clouds come",
       "type": "scripture",
       "source": "bhagavata-purana 10.20.20",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "173.1": [
    {
-    "pa": "ਕਾਮਣ: ਟੂਣੇ, ਜਿਨ੍ਹਾਂ ਨਾਲ ਮੰਨਿਆ ਜਾਂਦਾ ਸੀ ਕਿ ਔਰਤ ਆਪਣੇ ਪਤੀ ਨੂੰ ਵੱਸ ਵਿੱਚ ਕਰ ਲੈਂਦੀ ਹੈ। ਵਿਆਹ ਵਿੱਚ ਜੰਞ ਆਉਣ ਤੇ ਕੁੜੀਆਂ ਜੋ ਗੀਤ ਗਾਉਂਦੀਆਂ ਸਨ, ਉਹਨਾਂ ਨੂੰ ਵੀ ਕਾਮਣ ਕਹਿੰਦੇ ਹਨ।",
-    "en": "Kaaman: the charms by which, it was believed, a woman could win her husband over. The songs girls sang when the groom's party arrived at a wedding are called kaaman too.",
+    "pa": "ਕਾਮਣ: ਟੂਣੇ, ਜਿਨ੍ਹਾਂ ਨਾਲ ਮੰਨਿਆ ਜਾਂਦਾ ਸੀ ਕਿ ਔਰਤ ਆਪਣੇ ਪਤੀ ਨੂੰ ਵੱਸ ਵਿੱਚ ਕਰ ਲੈਂਦੀ ਹੈ।",
+    "en": "Kaaman: the charms by which, it was believed, a woman could win her husband over.",
     "from": [
      0
     ],
@@ -630,13 +486,13 @@
       "fact": "kaaman here means charms, spells",
       "type": "commentary",
       "source": "Darpan, Ang 173 (word notes)",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "girls sing kaaman songs when the groom's party arrives, in the belief that the groom will then follow the bride's word",
+      "fact": "they were believed to bring the husband under the wife's sway",
       "type": "commentary",
       "source": "Darpan, Ang 557 (note on ਕਾਮਣ)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -650,16 +506,35 @@
    }
   ]
  },
- "dropped": {},
+ "dropped": {
+  "154.4": [
+   {
+    "from": 0,
+    "why": "the meaning already names who is spoken to and who speaks, line by line: (O body,), (O soul,), (The body says:)"
+   }
+  ],
+  "164.2": [
+   {
+    "from": 0,
+    "why": "both meanings already give preet as delight (ਖ਼ੁਸ਼ੀ) in every line"
+   }
+  ],
+  "167.1": [
+   {
+    "from": 0,
+    "why": "the meaning already gives matu its sense: in the hope that"
+   }
+  ]
+ },
  "meaning_fixes": [
   {
    "id": "165.4",
    "lang": "en",
    "line": 8,
    "now": "the Lord's servant is guardian and support to twenty-one generations; he sets the whole world free.",
-   "new": "the Lord's servant is guardian and support to twenty-one lines of his family; he sets the whole world free.",
-   "why": "kul is a family line, not a generation: the Santhya and the Shabdarth (Ang 165) count seven of the father's side, seven of the mother's and seven of the in-laws; the Punjabi meaning already has ਇੱਕੀ ਕੁਲਾਂ",
-   "check": null
+   "new": "the Lord's servant is guardian and support to twenty-one family lines; he sets the whole world free.",
+   "why": "kul is a family line, not a generation: the Santhya and the Shabdarth (Ang 165) count seven of the father's side, seven of the mother's and seven of the in-laws; the Darpan keeps ਇੱਕੀ ਕੁਲਾਂ, as does our Punjabi meaning. 'Family lines', not 'lines of his family', since seven are the in-laws'",
+   "check": "confirmed"
   },
   {
    "id": "166.1",
@@ -667,287 +542,10 @@
    "line": 9,
    "now": "The shopkeeper sits in his shop and plies his trade, hoarding poison;",
    "new": "The shopkeeper sits in his shop and plies his trade, hoarding the poison (of Maya);",
-   "why": "read alone, the line says the shopkeeper deals in poison; ਬਿਖੁ here is Maya, wealth that is poison (Shabdarth, Ang 166: ਵਿਹੁ ਰੂਪ ਮਾਇਆ)",
-   "check": null
+   "why": "read alone, the line says the shopkeeper deals in poison; ਬਿਖੁ here is Maya, wealth that is poison (Darpan, Ang 166: ਮਾਇਆ-ਜ਼ਹਰ; Shabdarth, Ang 166: ਵਿਹੁ ਰੂਪ ਮਾਇਆ; the Faridkot Teeka: wealth), and our Punjabi meaning already says (ਮਾਇਆ ਦਾ) ਜ਼ਹਿਰ",
+   "check": "confirmed"
   }
  ],
- "new_shared": {
-  "inverted-lotus": {
-   "pa": "ਉਲਟਾ ਕਮਲ: ਜੋਗ ਮੱਤ ਵਿੱਚ ਦਿਲ ਨੂੰ ਇੱਕ ਕਮਲ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਜੋ ਮੂਧਾ ਲਟਕਦਾ ਹੈ। ਗੁਰਬਾਣੀ ਵਿੱਚ ਇਹ ਪ੍ਰਭੂ ਵੱਲੋਂ ਮੂੰਹ ਮੋੜੀ ਬੈਠਾ ਮਨ ਹੈ; ਪ੍ਰਭੂ ਵੱਲ ਮੁੜੇ ਤਾਂ ਕਮਲ ਸਿੱਧਾ ਹੋ ਕੇ ਖਿੜ ਪੈਂਦਾ ਹੈ।",
-   "en": "The inverted lotus: in yoga the heart is pictured as a lotus hanging upside down. In Gurbani it is the mind turned away from God; when it turns to him, the lotus stands upright and opens.",
-   "facts": [
-    {
-     "fact": "in the yogis' way the heart is a lotus lying upside down, which is turned upright",
-     "type": "commentary",
-     "source": "Faridkot Teeka, Ang 153",
-     "check": null
-    },
-    {
-     "fact": "the lotus is the heart, turned back from the love of Maya",
-     "type": "commentary",
-     "source": "Darpan, Ang 153",
-     "check": null
-    },
-    {
-     "fact": "the lotus of the heart, lying upside down, has come upright",
-     "type": "commentary",
-     "source": "Santhya, Ang 153 (pothi 3)",
-     "check": null
-    }
-   ]
-  },
-  "murari": {
-   "pa": "ਮੁਰਾਰੀ (ਮੁਰ ਦੈਂਤ ਦਾ ਵੈਰੀ): ਹਿੰਦੂ ਪਰੰਪਰਾ ਵਿੱਚ ਕ੍ਰਿਸ਼ਨ ਜੀ ਦਾ ਨਾਂ, ਜਿਨ੍ਹਾਂ ਨੇ ਪੁਰਾਣਾਂ ਦੀ ਕਥਾ ਵਿੱਚ ਮੁਰ ਨੂੰ ਮਾਰਿਆ। ਗੁਰਬਾਣੀ ਵਿੱਚ ਇਹ ਇੱਕ ਪ੍ਰਭੂ ਦਾ ਨਾਂ ਹੈ।",
-   "en": "Murari (the foe of the demon Mur): in Hindu tradition a name of Krishna, who in the Puranas' story killed Mur. In Gurbani it is a name of the one God.",
-   "facts": [
-    {
-     "fact": "Murari: enemy of Mura, a name of Krishna or Vishnu",
-     "type": "language",
-     "source": "Monier-Williams, murāri",
-     "check": null
-    },
-    {
-     "fact": "Krishna killed the demon Mura",
-     "type": "scripture",
-     "source": "bhagavata-purana 10.59.6-10.59.11",
-     "check": null
-    },
-    {
-     "fact": "in Gurbani Murari is God",
-     "type": "commentary",
-     "source": "Darpan, Ang 153 (word note ਮੁਰਾਰਿ)",
-     "check": null
-    }
-   ]
-  },
-  "four-gifts": {
-   "pa": "ਚਾਰ ਪਦਾਰਥ: ਧਰਮ, ਅਰਥ (ਧਨ), ਕਾਮ (ਇੱਛਾਵਾਂ ਦਾ ਪੂਰਾ ਹੋਣਾ) ਅਤੇ ਮੋਖ (ਮੁਕਤੀ); ਹਿੰਦੂ ਪਰੰਪਰਾ ਵਿੱਚ ਜ਼ਿੰਦਗੀ ਦੇ ਚਾਰ ਮਕਸਦ।",
-   "en": "The four great gifts (padaarath): dharam (righteousness), arth (wealth), kaam (desires fulfilled) and mokh (liberation); in Hindu tradition the four aims of life.",
-   "facts": [
-    {
-     "fact": "the four padaraths are dharam, arth, kaam and mokh",
-     "type": "commentary",
-     "source": "Darpan, Ang 154",
-     "check": null
-    },
-    {
-     "fact": "they are the four aims of human life",
-     "type": "language",
-     "source": "Monier-Williams, puruṣārtha",
-     "check": null
-    }
-   ]
-  },
-  "well-parable": {
-   "pa": "ਇੱਥੇ ਇੱਕ ਪੁਰਾਣੀ ਕਥਾ ਵੱਲ ਇਸ਼ਾਰਾ ਹੈ: ਇੱਕ ਬੰਦਾ ਖੂਹ ਵਿੱਚ ਰੱਸੀ ਨਾਲ ਲਟਕਿਆ ਹੋਇਆ ਸੀ ਅਤੇ ਉੱਪਰੋਂ ਚੋਂਦਾ ਸ਼ਹਿਦ ਚੱਟਦਾ ਇਹ ਭੁੱਲ ਗਿਆ ਕਿ ਇੱਕ ਚੂਹਾ ਰੱਸੀ ਟੁੱਕ ਰਿਹਾ ਹੈ। ਰੱਸੀ ਉਮਰ ਹੈ, ਚੂਹਾ ਸਮਾਂ, ਅਤੇ ਸ਼ਹਿਦ ਦੁਨੀਆ ਦੇ ਸੁਆਦ।",
-   "en": "The line recalls an old parable: a man hung by a rope in a well and, licking the honey that dripped from above, forgot that a mouse was gnawing through the rope. The rope is life, the mouse time, and the honey the world's pleasures.",
-   "facts": [
-    {
-     "fact": "the parable of the man in the well, the rope, the mouse and the honey, and its meaning",
-     "type": "commentary",
-     "source": "Santhya, on Ang 30 (pothi 1) and on Ang 390 (pothi 5)",
-     "check": null
-    },
-    {
-     "fact": "an older telling: a man hanging in a well by a tree that mice, the days and nights, gnaw, while he drinks the honey",
-     "type": "scripture",
-     "source": "mahabharata 11.5-11.6",
-     "check": null
-    },
-    {
-     "fact": "in this shabad the mouse is time and the rope life",
-     "type": "commentary",
-     "source": "Darpan, Ang 156 (word notes)",
-     "check": null
-    }
-   ]
-  },
-  "eighty-four-lakh": {
-   "pa": "ਚੌਰਾਸੀ ਲੱਖ ਜੂਨਾਂ: ਪਰੰਪਰਾ ਅਨੁਸਾਰ ਜੀਵਾਂ ਦੀਆਂ 84 ਲੱਖ ਕਿਸਮਾਂ (ਰੁੱਖ, ਕੀੜੇ, ਪੰਛੀ, ਪਸ਼ੂ, ਮਨੁੱਖ), ਜਿਨ੍ਹਾਂ ਵਿੱਚ ਜਿੰਦ ਮੁੜ ਮੁੜ ਜੰਮਦੀ ਫਿਰਦੀ ਹੈ।",
-   "en": "The eighty-four lakh (8.4 million) forms of life: by tradition, all the kinds of living things (trees, insects, birds, beasts, human beings) in which a soul is born again and again.",
-   "facts": [
-    {
-     "fact": "beings wander through the eighty-four lakh forms of life",
-     "type": "commentary",
-     "source": "Darpan, Ang 162; Darpan, Ang 50",
-     "check": null
-    },
-    {
-     "fact": "trees, beasts, snakes and birds are among the births passed through",
-     "type": "scripture",
-     "source": "guru-granth-sahib 156.2",
-     "check": null
-    }
-   ]
-  },
-  "cowrie": {
-   "pa": "ਕੌਡੀ: ਸਮੁੰਦਰੀ ਸਿੱਪੀ, ਜੋ ਉਸ ਸਮੇਂ ਸਭ ਤੋਂ ਛੋਟੇ ਸਿੱਕੇ ਵਜੋਂ ਚੱਲਦੀ ਸੀ; ਭਾਵ ਜਿਸ ਦਾ ਮੁੱਲ ਨਾ ਹੋਣ ਬਰਾਬਰ ਹੋਵੇ।",
-   "en": "The cowrie (kaudi): a small sea shell that was used as the smallest coin in those days; so, something worth next to nothing.",
-   "facts": [
-    {
-     "fact": "the cowrie, a small sea shell, was used as money in India in medieval times",
-     "type": "history",
-     "source": "https://en.banglapedia.org/index.php/Cowrie ; Platts, kauṛī ('a small shell used as a coin')",
-     "check": null
-    },
-    {
-     "fact": "cowries were the small change below the silver coin",
-     "type": "history",
-     "source": "J. S. Deyell, 'Cowries and coins', https://econpapers.repec.org/RePEc:sae:indeco:v:47:y:2010:i:1:p:63-106",
-     "check": null
-    }
-   ]
-  },
-  "anhad": {
-   "pa": "ਅਨਹਦ: ਉਹ ਧੁਨ ਜੋ ਬਿਨਾਂ ਕਿਸੇ ਸਾਜ਼ ਨੂੰ ਵਜਾਏ ਲਗਾਤਾਰ ਵੱਜਦੀ ਹੈ। ਜੋਗੀ ਇਸ ਨੂੰ ਆਪਣੇ ਅੰਦਰ ਸੁਣਨ ਦਾ ਜਤਨ ਕਰਦੇ ਸਨ; ਗੁਰਬਾਣੀ ਵਿੱਚ ਇਹ ਪ੍ਰਭੂ ਦੀ ਸਿਫ਼ਤ ਦਾ ਸ਼ਬਦ ਹੈ ਜੋ ਮਨ ਵਿੱਚ ਗੂੰਜਦਾ ਹੈ।",
-   "en": "Anhad (unstruck): a sound that plays without a break though no instrument is struck. Yogis sought to hear it within; in Gurbani it is the Shabad of God's praise sounding in the mind.",
-   "facts": [
-    {
-     "fact": "anāhata: a sound not produced by striking; in yoga it belongs to the lotus of the heart",
-     "type": "language",
-     "source": "Monier-Williams and Apte, anāhata",
-     "check": null
-    },
-    {
-     "fact": "it is the sound yogis speak of and seek: the Guru tells the yogi which music makes the Anhad sound",
-     "type": "scripture",
-     "source": "guru-granth-sahib, Ang 908 (ਐਸੀ ਕਿੰਗੁਰੀ ਵਜਾਇ ਜੋਗੀ ॥ ਜਿਤੁ ਕਿੰਗੁਰੀ ਅਨਹਦੁ ਵਾਜੈ)",
-     "check": null
-    },
-    {
-     "fact": "anhad: played without being struck, without a break",
-     "type": "commentary",
-     "source": "Darpan, Ang 21, Ang 161 and Ang 172 (word notes)",
-     "check": null
-    },
-    {
-     "fact": "in Gurbani it is the Shabad of God's praise sounding within",
-     "type": "commentary",
-     "source": "Darpan, Ang 172",
-     "check": null
-    }
-   ]
-  },
-  "four-varnas": {
-   "pa": "ਬ੍ਰਾਹਮਣ, ਖੱਤਰੀ, ਵੈਸ਼ ਅਤੇ ਸ਼ੂਦਰ: ਹਿੰਦੂ ਸਮਾਜ ਦੇ ਚਾਰ ਵਰਣ। ਸ਼ਾਸਤਰਾਂ ਵਿੱਚ ਬ੍ਰਾਹਮਣ ਦਾ ਕੰਮ ਪੜ੍ਹਨਾ-ਪੜ੍ਹਾਉਣਾ, ਖੱਤਰੀ ਦਾ ਲੜਨਾ ਤੇ ਰਾਖੀ ਕਰਨੀ, ਵੈਸ਼ ਦਾ ਵਪਾਰ ਤੇ ਖੇਤੀ, ਅਤੇ ਸ਼ੂਦਰ ਦਾ ਬਾਕੀ ਤਿੰਨਾਂ ਦੀ ਸੇਵਾ ਦੱਸਿਆ ਗਿਆ ਹੈ।",
-   "en": "Brahmin, Khatri (Kshatriya), Vaish and Shudra: the four varnas of Hindu society. The Shastras gave the Brahmin study and teaching, the Khatri fighting and protecting, the Vaish trade and farming, and the Shudra the service of the other three.",
-   "facts": [
-    {
-     "fact": "study and teaching are the Brahmin's work, protecting the subjects the Kshatriya's; farming and trade the Vaishya's; service of the other three the Shudra's",
-     "type": "scripture",
-     "source": "bhagavata-purana 7.11.14-7.11.15; mahabharata 12.60.14, 12.60.28",
-     "check": null
-    },
-    {
-     "fact": "valour and not fleeing in battle are the Kshatriya's duty",
-     "type": "scripture",
-     "source": "mahabharata 6.42.43-6.42.44",
-     "check": null
-    }
-   ]
-  },
-  "jagati": {
-   "pa": "ਜਾਗਾਤੀ (ਮਸੂਲੀਆ): ਸਰਕਾਰ ਦਾ ਬੰਦਾ ਜੋ ਰਾਹਾਂ ਅਤੇ ਪੱਤਣਾਂ ਉੱਤੇ ਵਪਾਰੀਆਂ ਦੇ ਮਾਲ ਦਾ ਟੈਕਸ ਲੈਂਦਾ ਸੀ। ਗੁਰਬਾਣੀ ਵਿੱਚ ਜਮ ਨੂੰ ਜਾਗਾਤੀ ਕਿਹਾ ਗਿਆ ਹੈ, ਕਿਉਂਕਿ ਉਹ ਹਰ ਬੰਦੇ ਤੋਂ ਲੇਖਾ ਲੈਂਦਾ ਹੈ।",
-   "en": "The toll-collector (jagati): the officer who took tax on traders' goods on the roads and at river crossings. Gurbani calls Jam a toll-collector because he takes an account from everyone.",
-   "facts": [
-    {
-     "fact": "jagati: the collector of toll (masul)",
-     "type": "commentary",
-     "source": "Darpan, Ang 165 (word notes)",
-     "check": null
-    },
-    {
-     "fact": "he sits at the river crossing (ghat)",
-     "type": "scripture",
-     "source": "guru-granth-sahib, Ang 393 (ਲਾਲਚ ਜਾਗਾਤੀ ਘਾਟ), with the Darpan there",
-     "check": null
-    },
-    {
-     "fact": "Jam the toll-collector levies his tax and takes the account of every moment",
-     "type": "scripture",
-     "source": "guru-granth-sahib, Ang 127 (ਜਮੁ ਜਾਗਾਤੀ ਦੂਜੈ ਭਾਇ ਕਰੁ ਲਾਏ), with the Darpan there",
-     "check": null
-    }
-   ]
-  },
-  "bought-slave": {
-   "pa": "ਉਸ ਸਮੇਂ ਗ਼ੁਲਾਮ ਮੰਡੀ ਵਿੱਚ ਮੁੱਲ ਵਿਕਦੇ ਸਨ। ਖ਼ਰੀਦਿਆ ਹੋਇਆ ਗ਼ੁਲਾਮ ਪੂਰੀ ਤਰ੍ਹਾਂ ਮਾਲਕ ਦਾ ਹੁੰਦਾ ਸੀ; ਉਸ ਦੀ ਆਪਣੀ ਕੋਈ ਮਰਜ਼ੀ ਨਹੀਂ ਸੀ ਚੱਲਦੀ।",
-   "en": "In those days slaves were bought and sold in the market. A bought slave belonged wholly to his master and had no will of his own.",
-   "facts": [
-    {
-     "fact": "slaves were bought and sold in markets in medieval north India",
-     "type": "history",
-     "source": "https://zenodo.org/records/3960723 (S. C. Levi, 'Hindus beyond the Hindu Kush', 2002); https://en.wikipedia.org/wiki/Slavery_in_India",
-     "check": null
-    },
-    {
-     "fact": "the slave of these lines is one bought in the market, whose cleverness counts for nothing before his master",
-     "type": "commentary",
-     "source": "Darpan, Ang 166; Shabdarth, Ang 166",
-     "check": null
-    }
-   ]
-  },
-  "begar": {
-   "pa": "ਵਗਾਰ: ਪੁਰਾਣੇ ਸਮੇਂ ਹਾਕਮ ਲੋਕਾਂ ਨੂੰ ਜ਼ੋਰੀਂ ਫੜ ਕੇ ਮੁਫ਼ਤ ਕੰਮ ਕਰਾਉਂਦੇ ਸਨ, ਜਿਵੇਂ ਸਿਰ ਉੱਤੇ ਭਾਰ ਚੁਕਾਉਣਾ। ਵਗਾਰੀ ਦੀ ਮਿਹਨਤ ਦਾ ਫਲ ਉਸ ਦੇ ਆਪਣੇ ਘਰ ਨਹੀਂ ਸੀ ਆਉਂਦਾ।",
-   "en": "Begar (forced labour): rulers used to seize people and make them work for nothing, such as carrying loads on their heads. Nothing of that labour came home to the labourer.",
-   "facts": [
-    {
-     "fact": "begar: pressing people into labour without pay",
-     "type": "language",
-     "source": "Platts, be-gār",
-     "check": null
-    },
-    {
-     "fact": "in the Mughals' time villagers were made to carry the loads of rulers and officials as begar",
-     "type": "history",
-     "source": "https://kashmirlife.net/begar-in-kashmir-history-issue-32-vol-10-191243/ ; https://en.wikipedia.org/wiki/Veth_(India)",
-     "check": null
-    },
-    {
-     "fact": "the begari carries another's load on his head",
-     "type": "commentary",
-     "source": "Darpan, Ang 166",
-     "check": null
-    }
-   ]
-  },
-  "vichola": {
-   "pa": "ਵਿਚੋਲਾ ਵਿਆਹ ਦਾ ਰਿਸ਼ਤਾ ਕਰਾਉਂਦਾ ਹੈ ਅਤੇ ਕੁੜੀ ਨੂੰ ਮੁੰਡੇ ਨਾਲ ਮਿਲਾਉਂਦਾ ਹੈ। ਇੱਥੇ ਗੁਰੂ ਵਿਚੋਲਾ ਹੈ, ਜੋ ਜਿੰਦ ਨੂੰ ਪਤੀ-ਪ੍ਰਭੂ ਨਾਲ ਮਿਲਾਉਂਦਾ ਹੈ।",
-   "en": "The go-between (vichola) arranges a marriage and brings the bride and the bridegroom together. Here he is the Guru, who unites the soul-bride with the Husband Lord.",
-   "facts": [
-    {
-     "fact": "the vicholi or basitha of these lines is the one who stands between and unites: the Guru",
-     "type": "commentary",
-     "source": "Darpan, Ang 168, 171 and 173 (word notes ਵੇਚੋਲੀ, ਬਸੀਠਾ, ਵੇਚੋਲੇ)",
-     "check": null
-    },
-    {
-     "fact": "a vichola is the go-between of a marriage",
-     "type": "language",
-     "source": "everyday Punjabi; Santhya, Ang 168 (pothi 3)",
-     "check": null
-    }
-   ]
-  },
-  "saakat": {
-   "pa": "ਸਾਕਤ: ਅਸਲ ਵਿੱਚ ਦੇਵੀ ਸ਼ਕਤੀ ਨੂੰ ਪੂਜਣ ਵਾਲਾ। ਗੁਰਬਾਣੀ ਵਿੱਚ ਇਹ ਉਹ ਬੰਦਾ ਹੈ ਜੋ ਪ੍ਰਭੂ ਤੋਂ ਟੁੱਟਿਆ ਹੋਇਆ ਹੈ ਅਤੇ ਮਾਇਆ ਵਿੱਚ ਹੀ ਡੁੱਬਿਆ ਰਹਿੰਦਾ ਹੈ।",
-   "en": "Saakat: in its first sense, a worshipper of the goddess Shakti. In Gurbani it is a person cut off from God and sunk in Maya.",
-   "facts": [
-    {
-     "fact": "shakta: a worshipper of Shakti",
-     "type": "language",
-     "source": "Monier-Williams and Apte, śākta",
-     "check": null
-    },
-    {
-     "fact": "in Gurbani saakat is one broken away from God and wrapped up in Maya",
-     "type": "commentary",
-     "source": "Darpan, Ang 169 and 170 (word notes)",
-     "check": null
-    }
-   ]
-  }
- },
- "checked": false
+ "new_shared": {},
+ "checked": true
 }
