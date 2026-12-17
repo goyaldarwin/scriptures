@@ -21,6 +21,7 @@ You are writing new Hindi and English meanings ("bhāvārtha") for a batch of ve
 
 ## Rules you must not break
 - Accuracy: every clause of the verse is in the meaning; nothing invented; no commentary or moral drawn; no added explanation in brackets (a short round-bracket gloss only where a word would otherwise be unclear, rarely).
+- **Context footnotes** (`batch-NN.footnotes.json`, `{"<id>": {"hi": [..], "en": [..]}}`; may be `{}`): where the verse names a story, person, belief or place it does not explain (`docs/PLAYBOOK.md` §4, "A context footnote"), never a second reading.
 - **No verse numbers** in your text (no ।।१।।, no (1)) — the exporter adds them.
 - Speech: "X ने कहा —" / "X said:" when the verse names the speaker opening a speech; otherwise the speech just continues. No quotation marks. Keep each speaker's tone (Rāvaṇa does not say श्रीरामजी).
 - Hindi: joined postpositions (श्रीरामजीको), honorific plural for the Lord, Sītā, Lakṣmaṇa, Hanumān, elders; the Lord says तुम to Hanumān and others. Standard Hindi spelling of names (विभीषण, लक्ष्मण, जाम्बवान्), हनुमान्‌जी with ZWNJ (U+200C) exactly as in the samples.
