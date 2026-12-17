@@ -1400,8 +1400,8 @@
   ]
  },
  "vaar": {
-  "pa": "ਵਾਰ: ਪੰਜਾਬ ਵਿੱਚ ਢਾਢੀ ਸੂਰਮਿਆਂ ਦੀਆਂ ਲੜਾਈਆਂ ਵਾਰਾਂ ਵਿੱਚ ਗਾਉਂਦੇ ਸਨ। ਗੁਰੂ ਸਾਹਿਬਾਨ ਨੇ ਇਸੇ ਰੂਪ ਵਿੱਚ ਪ੍ਰਭੂ ਦੀ ਸਿਫ਼ਤ ਗਾਈ। ਵਾਰ ਦੇ ਬੰਦ ਨੂੰ ਪਉੜੀ ਆਖਦੇ ਹਨ; ਪਉੜੀਆਂ ਤੋਂ ਪਹਿਲਾਂ ਆਏ ਸਲੋਕ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੇ ਗ੍ਰੰਥ ਤਿਆਰ ਕਰਨ ਵੇਲੇ ਜੋੜੇ।",
-  "en": "A vaar was a ballad of heroes and battles, sung in Punjab by bards (dhadis). The Gurus used the same form to sing God's praise. Its stanzas are called pauris; the saloks before them were set there by Guru Arjan Dev Ji when he compiled the Granth.",
+  "pa": "ਵਾਰ: ਪੰਜਾਬ ਵਿੱਚ ਢਾਡੀ ਸੂਰਮਿਆਂ ਦੀਆਂ ਲੜਾਈਆਂ ਵਾਰਾਂ ਵਿੱਚ ਗਾਉਂਦੇ ਸਨ। ਗੁਰੂ ਸਾਹਿਬਾਨ ਨੇ ਇਸੇ ਰੂਪ ਵਿੱਚ ਪ੍ਰਭੂ ਦੀ ਸਿਫ਼ਤ ਗਾਈ। ਵਾਰ ਦੇ ਬੰਦ ਨੂੰ ਪਉੜੀ ਆਖਦੇ ਹਨ; ਪਉੜੀਆਂ ਤੋਂ ਪਹਿਲਾਂ ਆਏ ਸਲੋਕ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੇ ਗ੍ਰੰਥ ਤਿਆਰ ਕਰਨ ਵੇਲੇ ਜੋੜੇ।",
+  "en": "A vaar was a ballad of heroes and battles, sung in Punjab by bards (dhadhis). The Gurus used the same form to sing God's praise. Its stanzas are called pauris; the saloks before them were set there by Guru Arjan Dev Ji when he compiled the Granth.",
   "facts": [
    {
     "fact": "a vaar is a heroic ballad of Punjab; dhadis sang them",
@@ -2074,6 +2074,56 @@
     "type": "commentary",
     "source": "Darpan, Ang 212; Faridkot Teeka, Ang 212",
     "check": "confirmed"
+   }
+  ]
+ },
+ "eighteen-loads": {
+  "pa": "ਅਠਾਰਾਂ ਭਾਰ: ਧਰਤੀ ਦੇ ਸਾਰੇ ਰੁੱਖ-ਬੂਟੇ। ਪੁਰਾਣਾ ਖ਼ਿਆਲ ਸੀ ਕਿ ਹਰ ਕਿਸਮ ਦੇ ਬੂਟੇ ਦਾ ਇੱਕ-ਇੱਕ ਪੱਤਾ ਲੈ ਕੇ ਤੋਲੀਏ ਤਾਂ ਅਠਾਰਾਂ ਭਾਰ ਬਣਦੇ ਹਨ। ਭਾਰ ਇੱਕ ਪੁਰਾਣਾ ਤੋਲ ਸੀ।",
+  "en": "The eighteen loads (bhaar): all plant life. An old belief holds that one leaf from every kind of plant, weighed together, would come to eighteen bhaar; a bhaar was an old measure of weight.",
+  "facts": [
+   {
+    "fact": "one leaf of each plant weighed together makes eighteen bhaar; so, all plant life",
+    "type": "commentary",
+    "source": "Darpan, Ang 142 (ਭਾਰ ਅਠਾਰਹ) and Ang 554 (ਅਠਾਰਹ ਭਾਰ)",
+    "check": "confirmed"
+   }
+  ]
+ },
+ "seven-continents": {
+  "pa": "ਸੱਤ ਦੀਪ: ਪੁਰਾਣਾਂ ਅਨੁਸਾਰ ਧਰਤੀ ਸੱਤ ਵੱਡੇ ਟਾਪੂਆਂ ਦੀ ਬਣੀ ਹੈ, ਅਤੇ ਹਰ ਟਾਪੂ ਦੇ ਦੁਆਲੇ ਇੱਕ ਸਮੁੰਦਰ ਹੈ। ਸੱਤ ਦੀਪ ਦਾ ਮਤਲਬ ਹੈ ਸਾਰੀ ਧਰਤੀ, ਅੱਜ ਦੇ ਸੱਤ ਮਹਾਂਦੀਪ ਨਹੀਂ।",
+  "en": "The seven continents (deep): in the Puranas the earth is made of seven great islands, each ringed by an ocean. They mean the whole earth, not the seven continents of today's maps.",
+  "facts": [
+   {
+    "fact": "the earth is divided into seven island-continents, each encircled by an ocean",
+    "type": "scripture",
+    "source": "bhagavata-purana 5.1.33, 5.1.40, 5.20.2",
+    "check": "confirmed"
+   },
+   {
+    "fact": "from old times the earth was divided into seven parts, each called a deep; India lies in the middle one, Jambu",
+    "type": "commentary",
+    "source": "Darpan, Ang 144 (ਦੀਪ)",
+    "check": "confirmed"
+   }
+  ]
+ },
+ "dhadhi": {
+  "pa": "ਢਾਡੀ: ਉਹ ਗਾਉਣ ਵਾਲਾ ਜੋ ਕਿਸੇ ਸਰਦਾਰ ਜਾਂ ਰਾਜੇ ਦੇ ਆਸਰੇ ਰਹਿ ਕੇ ਉਸ ਦੀ ਬਹਾਦਰੀ ਦੀਆਂ ਵਾਰਾਂ ਗਾਉਂਦਾ ਸੀ। ਗੁਰਬਾਣੀ ਵਿੱਚ ਗੁਰੂ ਸਾਹਿਬ ਆਪਣੇ ਆਪ ਨੂੰ ਪ੍ਰਭੂ ਦਾ ਢਾਡੀ ਆਖਦੇ ਹਨ।",
+  "en": "Minstrel (dhadhi): a singer kept by a chief or king, who sang of his brave deeds in ballads (vaars). In Gurbani the Gurus call themselves God's dhadhi.",
+  "facts": [
+   {
+    "fact": "dhadhis were patronised by chiefs and princes and sang the brave deeds of the families they served in vaars",
+    "type": "history",
+    "source": "https://eos.learnpunjabi.org/DHADI.html; https://www.thesikhencyclopedia.com/dhadi",
+    "check": "corrected",
+    "was": "'at his door' was not in the sources"
+   },
+   {
+    "fact": "the Gurus call themselves God's dhadhi",
+    "type": "scripture",
+    "source": "guru-granth-sahib 91 (ਹਉ ਢਾਢੀ ਹਰਿ ਪ੍ਰਭ ਖਸਮ ਕਾ, Guru Ram Das Ji), 150 (ਹਉ ਢਾਢੀ ਵੇਕਾਰੁ, Guru Nanak Dev Ji), 1097 (ਹਉ ਢਾਢੀ ਦਰਿ ਗੁਣ ਗਾਵਦਾ, Guru Arjan Dev Ji)",
+    "check": "corrected",
+    "was": "named only Guru Nanak Dev Ji; the note is for other verses too"
    }
   ]
  }
