@@ -66,6 +66,9 @@
   "245.2": [
    {
     "key": "dying-while-living"
+   },
+   {
+    "key": "paras"
    }
   ],
   "246.1": [
@@ -130,7 +133,7 @@
      {
       "fact": "the words of the hymn are a prayer to God, though the Guru may well have sung it on that occasion",
       "type": "commentary",
-      "source": "Santhya, pothi 4, pp. 1585-1586, after the hymn",
+      "source": "Santhya, pothi 4, pp. 1585-1587, after the hymn",
       "check": "confirmed"
      }
     ]
@@ -368,7 +371,7 @@
      {
       "fact": "akshara is 'imperishable', and also a letter",
       "type": "language",
-      "source": "Monier-Williams, akṣara",
+      "source": "Monier-Williams, akṣara (imperishable; a syllable); Apte, akṣara (imperishable; a letter of the alphabet)",
       "check": "confirmed"
      },
      {

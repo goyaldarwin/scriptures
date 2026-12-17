@@ -882,65 +882,86 @@
   "319.11": [
    {
     "from": 0,
-    "why": "a point of grammar; the meaning already says it is Nanak, the Guru, who gives the Name"
+    "why": "a point of grammar; the meaning already says it is Nanak, the Guru, who gives the Name",
+    "en": "Nanaku, with the aunkar, is the subject here: it is Nanak, the Guru, who gives the Name; it is not an address (O Nanak).",
+    "pa": "ਨਾਨਕੁ (ਔਂਕੜ ਸਮੇਤ) ਇੱਥੇ ਕਰਤਾ ਹੈ: ਨਾਮ ਦੇਣ ਵਾਲਾ ਨਾਨਕ, ਗੁਰੂ, ਹੈ; ਇਹ ਸੰਬੋਧਨ (ਹੇ ਨਾਨਕ) ਨਹੀਂ।"
    }
   ],
   "321.1": [
    {
     "from": 0,
-    "why": "the meaning already says evil deeds"
+    "why": "the meaning already says evil deeds",
+    "en": "Bhaleria here means bad, evil, not good.",
+    "pa": "ਭਲੇਰਿਆ ਦਾ ਅਰਥ ਇੱਥੇ ਭੈੜੇ, ਮੰਦੇ ਹੈ, ਭਲੇ ਨਹੀਂ।"
    }
   ],
   "330.4": [
    {
     "from": 0,
-    "why": "the heading's own meaning already says Gauri and Sorath too"
+    "why": "the heading's own meaning already says Gauri and Sorath too",
+    "en": "This hymn is to be sung both in Raag Gauri and in Raag Sorath.",
+    "pa": "ਇਹ ਸ਼ਬਦ ਰਾਗ ਗਉੜੀ ਵਿੱਚ ਵੀ ਗਾਉਣਾ ਹੈ ਅਤੇ ਰਾਗ ਸੋਰਠਿ ਵਿੱਚ ਵੀ।"
    }
   ],
   "332.2": [
    {
     "from": 1,
-    "why": "the meaning already says the Lord who has no lineage (Akul)"
+    "why": "the meaning already says the Lord who has no lineage (Akul)",
+    "en": "Akul: without kul (lineage); the Lord, who has no forebears.",
+    "pa": "ਅਕੁਲ: ਜਿਸ ਦੀ ਕੋਈ ਕੁਲ (ਵੰਸ਼) ਨਹੀਂ; ਉਹ ਪ੍ਰਭੂ ਜਿਸ ਦੇ ਕੋਈ ਪਿੱਤਰ ਨਹੀਂ।"
    }
   ],
   "336.2": [
    {
     "from": 0,
-    "why": "the meaning already says the body is a house of straw and passing life a fire"
+    "why": "the meaning already says the body is a house of straw and passing life a fire",
+    "en": "Tin ko mandar: tin is straw or grass; the body is a house of straw, set alight by the fire of passing life.",
+    "pa": "ਤਿਨ ਕੋ ਮੰਦਰੁ: ਤਿਨ (ਤ੍ਰਿਣ) ਘਾਹ-ਕੱਖ ਹੈ; ਸਰੀਰ ਕੱਖਾਂ ਦਾ ਘਰ ਹੈ, ਜਿਸ ਨੂੰ ਬੀਤਦੀ ਉਮਰ ਦੀ ਅੱਗ ਲੱਗੀ ਹੋਈ ਹੈ।"
    }
   ],
   "322.5": [
    {
     "from": 0,
-    "why": "a general term (a verse of two lines); the salok itself shows it"
+    "why": "a general term (a verse of two lines); the salok itself shows it",
+    "en": "Doha: a couplet, a metre of two lines.",
+    "pa": "ਦੋਹਾ: ਦੋ ਤੁਕਾਂ ਦਾ ਇੱਕ ਛੰਦ।"
    }
   ],
   "326.4": [
    {
     "from": 0,
-    "why": "a point of form (three stanzas of four lines), which the hymn itself shows"
+    "why": "a point of form (three stanzas of four lines), which the hymn itself shows",
+    "en": "Tipade Chartuke: hymns of three stanzas, each of four lines.",
+    "pa": "ਤਿਪਦੇ ਚਾਰਤੁਕੇ: ਤਿੰਨ ਬੰਦਾਂ ਵਾਲੇ ਸ਼ਬਦ, ਹਰ ਬੰਦ ਚਾਰ ਤੁਕਾਂ ਦਾ।"
    }
   ],
   "329.5": [
    {
     "from": 0,
-    "why": "the meaning already says: like an actor in his play"
+    "why": "the meaning already says: like an actor in his play",
+    "en": "Nat: the player who takes on every part of his show himself.",
+    "pa": "ਨਟ: ਖੇਡ ਵਿਖਾਉਣ ਵਾਲਾ, ਜੋ ਕਈ ਸਾਂਗ ਆਪ ਹੀ ਧਾਰਦਾ ਹੈ।"
    }
   ],
   "330.1": [
    {
     "from": 0,
-    "why": "a count of hymns; the heading's own meaning gives it"
+    "why": "a count of hymns; the heading's own meaning gives it",
+    "en": "Pade: hymns; thirty-five is the count of Kabir's hymns in Gauri Guareri up to here.",
+    "pa": "ਪਦੇ: ਸ਼ਬਦ; ਪੈਂਤੀ ਗਉੜੀ ਗੁਆਰੇਰੀ ਵਿੱਚ ਕਬੀਰ ਜੀ ਦੇ ਹੁਣ ਤਕ ਦੇ ਸ਼ਬਦਾਂ ਦੀ ਗਿਣਤੀ ਹੈ।"
    }
   ],
   "319.9": [
    {
     "from": 0,
-    "why": "the meaning already says it: the pods, parted from the plant, burst into a thousand tufts"
+    "why": "the meaning already says it: the pods, parted from the plant, burst into a thousand tufts",
+    "en": "The pods of the ak split open when they dry, and scatter in a thousand silky tufts.",
+    "pa": "ਅੱਕ ਦੀਆਂ ਕੱਕੜੀਆਂ ਸੁੱਕ ਕੇ ਪਾਟ ਜਾਂਦੀਆਂ ਹਨ, ਅਤੇ ਉਹਨਾਂ ਵਿੱਚੋਂ ਰੂੰ ਵਰਗੇ ਹਜ਼ਾਰਾਂ ਤੂੰਬੇ ਉੱਡ ਕੇ ਖਿੰਡ ਜਾਂਦੇ ਹਨ।"
    }
   ]
  },
  "meaning_fixes": [],
  "new_shared": {},
- "checked": true
+ "checked": true,
+ "applied": true
 }
