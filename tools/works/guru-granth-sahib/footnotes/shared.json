@@ -4,34 +4,34 @@
   "en": "Prahlad: the son of the demon king Harnakhash. His father tormented him, but he would not give up God's Name. In the Puranas' story God came as Narasimha, half man and half lion, killed Harnakhash and saved him.",
   "facts": [
    {
-    "fact": "Prahlad was the son of Harnakhash (Hiranyakashipu), who tormented him for his devotion",
+    "fact": "Prahlad was the son of Harnakhash (Hiranyakashipu), who tormented him, and he held to his devotion",
     "type": "scripture",
-    "source": "bhagavata-purana 7.5",
-    "check": null
+    "source": "bhagavata-purana 7.5.33-7.5.44",
+    "check": "confirmed"
    },
    {
     "fact": "God as Narasimha killed Hiranyakashipu",
     "type": "scripture",
-    "source": "bhagavata-purana 7.8",
-    "check": null
+    "source": "bhagavata-purana 7.8.20-7.8.30",
+    "check": "confirmed"
    }
   ]
  },
  "dhru": {
-  "pa": "ਧ੍ਰੂ: ਇੱਕ ਬਾਲਕ ਰਾਜਕੁਮਾਰ। ਮਤਰੇਈ ਮਾਂ ਨੇ ਉਸ ਨੂੰ ਪਿਉ ਦੀ ਗੋਦੀ ਵਿੱਚ ਬੈਠਣ ਨਹੀਂ ਦਿੱਤਾ, ਤਾਂ ਉਹ ਜੰਗਲ ਵਿੱਚ ਜਾ ਕੇ ਪ੍ਰਭੂ ਦੀ ਭਗਤੀ ਕਰਨ ਲੱਗਾ। ਪੁਰਾਣਾਂ ਦੀ ਕਥਾ ਵਿੱਚ ਉਸ ਨੂੰ ਧਰੂ ਤਾਰੇ ਦੀ ਅਟੱਲ ਥਾਂ ਮਿਲੀ।",
+  "pa": "ਧ੍ਰੂ: ਇੱਕ ਛੋਟਾ ਰਾਜਕੁਮਾਰ। ਮਤਰੇਈ ਮਾਂ ਨੇ ਉਸ ਨੂੰ ਪਿਉ ਦੀ ਗੋਦੀ ਵਿੱਚ ਬੈਠਣ ਨਹੀਂ ਦਿੱਤਾ, ਤਾਂ ਉਹ ਜੰਗਲ ਵਿੱਚ ਜਾ ਕੇ ਪ੍ਰਭੂ ਦੀ ਭਗਤੀ ਕਰਨ ਲੱਗਾ। ਪੁਰਾਣਾਂ ਦੀ ਕਥਾ ਵਿੱਚ ਉਸ ਨੂੰ ਧਰੂ ਤਾਰੇ ਦੀ ਥਾਂ ਮਿਲੀ, ਜੋ ਕਦੇ ਨਹੀਂ ਹਿੱਲਦੀ।",
   "en": "Dhru: a boy prince. His stepmother would not let him sit on his father's lap, so he went to the forest and gave himself to devotion. In the Puranas' story he was given the unmoving place of the Pole Star.",
   "facts": [
    {
     "fact": "Dhru's stepmother kept him from his father's lap and he went to the forest",
     "type": "scripture",
-    "source": "bhagavata-purana 4.8",
-    "check": null
+    "source": "bhagavata-purana 4.8.9-4.8.10, 4.8.63",
+    "check": "confirmed"
    },
    {
-    "fact": "he was given the unmoving place of the Pole Star",
+    "fact": "he was given the unmoving place round which the stars turn",
     "type": "scripture",
-    "source": "bhagavata-purana 4.9, 4.12",
-    "check": null
+    "source": "bhagavata-purana 4.9.20-4.9.21, 4.12.25",
+    "check": "confirmed"
    }
   ]
  },
@@ -42,8 +42,8 @@
    {
     "fact": "Ajamal (Ajamila), a fallen Brahmin, called his son Narayan at death and was freed from Yama's messengers",
     "type": "scripture",
-    "source": "bhagavata-purana 6.1-6.2",
-    "check": null
+    "source": "bhagavata-purana 6.1.21-6.1.30, 6.2.20-6.2.21",
+    "check": "confirmed"
    }
   ]
  },
@@ -54,20 +54,27 @@
    {
     "fact": "a courtesan was saved through teaching a parrot to say Ram",
     "type": "tradition",
-    "source": "told in the Darpan and the Faridkot Teeka at the shabads that name her",
-    "check": null
+    "source": "Darpan, Ang 830, 1008 and 1192",
+    "check": "confirmed"
    }
   ]
  },
  "gaj": {
-  "pa": "ਗਜ: ਇੱਕ ਹਾਥੀ, ਜਿਸ ਨੂੰ ਪਾਣੀ ਵਿੱਚ ਤੰਦੂਏ ਨੇ ਫੜ ਲਿਆ ਸੀ। ਪੁਰਾਣਾਂ ਦੀ ਕਥਾ ਵਿੱਚ, ਜਦੋਂ ਉਸ ਦਾ ਆਪਣਾ ਜ਼ੋਰ ਮੁੱਕ ਗਿਆ, ਉਸ ਨੇ ਪ੍ਰਭੂ ਨੂੰ ਪੁਕਾਰਿਆ ਅਤੇ ਛੁੱਟ ਗਿਆ।",
+  "pa": "ਗਜ: ਇੱਕ ਹਾਥੀ, ਜਿਸ ਨੂੰ ਪਾਣੀ ਵਿੱਚ ਮਗਰਮੱਛ (ਤੰਦੂਏ) ਨੇ ਫੜ ਲਿਆ ਸੀ। ਪੁਰਾਣਾਂ ਦੀ ਕਥਾ ਵਿੱਚ, ਜਦੋਂ ਉਸ ਦਾ ਆਪਣਾ ਜ਼ੋਰ ਮੁੱਕ ਗਿਆ, ਉਸ ਨੇ ਪ੍ਰਭੂ ਨੂੰ ਪੁਕਾਰਿਆ ਅਤੇ ਛੁੱਟ ਗਿਆ।",
   "en": "Gaj: an elephant seized in the water by a crocodile. In the Puranas' story, when his own strength was gone he called on God and was set free.",
   "facts": [
    {
     "fact": "the elephant Gajendra, seized by a crocodile, called on the Lord and was freed",
     "type": "scripture",
-    "source": "bhagavata-purana 8.2-8.4",
-    "check": null
+    "source": "bhagavata-purana 8.2.27-8.2.30, 8.3.33",
+    "check": "corrected",
+    "was": "the Punjabi said only ਤੰਦੂਆ, the English a crocodile; the Purana has a crocodile"
+   },
+   {
+    "fact": "the Punjabi commentaries call the creature a tandua",
+    "type": "commentary",
+    "source": "Darpan, Ang 830",
+    "check": "confirmed"
    }
   ]
  },
@@ -78,8 +85,8 @@
    {
     "fact": "Duhsasan tried to strip Draupadi in the court and her cloth did not run out",
     "type": "scripture",
-    "source": "mahabharata 2.67-2.68",
-    "check": null
+    "source": "mahabharata 2.68.40-2.68.48",
+    "check": "confirmed"
    }
   ]
  },
@@ -90,14 +97,14 @@
    {
     "fact": "Vidura was born of a maidservant",
     "type": "scripture",
-    "source": "mahabharata 1",
-    "check": null
+    "source": "mahabharata 1.105.24-1.105.30; guru-granth-sahib 345.1",
+    "check": "confirmed"
    },
    {
     "fact": "Krishna refused Duryodhana's hospitality and stayed with Vidura",
     "type": "scripture",
-    "source": "mahabharata 5.91",
-    "check": null
+    "source": "mahabharata 5.91.15-5.91.41",
+    "check": "confirmed"
    }
   ]
  },
@@ -108,8 +115,14 @@
    {
     "fact": "Krishna's poor Brahmin friend came to him and his poverty was ended",
     "type": "scripture",
-    "source": "bhagavata-purana 10.80-10.81",
-    "check": null
+    "source": "bhagavata-purana 10.81.2-10.81.33; guru-granth-sahib 995.1",
+    "check": "confirmed"
+   },
+   {
+    "fact": "the two were friends from boyhood, pupils of one teacher (Bhagavata Purana 10.80, which our copy lacks)",
+    "type": "tradition",
+    "source": "https://thesikhencyclopedia.com/sudama ; https://en.wikipedia.org/wiki/Sudama",
+    "check": "confirmed"
    }
   ]
  },
@@ -118,40 +131,47 @@
   "en": "Kubija: King Kans's hunchbacked maid, whom in the Puranas' story Krishna made straight and beautiful.",
   "facts": [
    {
-    "fact": "Krishna straightened Kans's hunchbacked maid",
+    "fact": "Krishna straightened Kans's hunchbacked maid and she became beautiful",
     "type": "scripture",
-    "source": "bhagavata-purana 10.42",
-    "check": null
+    "source": "bhagavata-purana 10.42.1-10.42.8",
+    "check": "confirmed"
    }
   ]
  },
  "balmik": {
-  "pa": "ਬਾਲਮੀਕ: ਪਰੰਪਰਾ ਅਨੁਸਾਰ ਪਹਿਲਾਂ ਰਾਹ-ਮਾਰ ਡਾਕੂ ਸੀ; ਪ੍ਰਭੂ ਦਾ ਨਾਮ ਜਪ ਕੇ ਵੱਡਾ ਰਿਸ਼ੀ ਬਣਿਆ। ਰਾਮਾਇਣ ਉਸ ਦੀ ਲਿਖੀ ਮੰਨੀ ਜਾਂਦੀ ਹੈ।",
+  "pa": "ਬਾਲਮੀਕ: ਕਹਿੰਦੇ ਹਨ ਕਿ ਪਹਿਲਾਂ ਉਹ ਰਾਹ ਵਿੱਚ ਲੋਕਾਂ ਨੂੰ ਲੁੱਟਣ ਵਾਲਾ ਡਾਕੂ ਸੀ; ਪ੍ਰਭੂ ਦਾ ਨਾਮ ਜਪ ਕੇ ਵੱਡਾ ਰਿਸ਼ੀ ਬਣਿਆ। ਰਾਮਾਇਣ ਉਸ ਦੀ ਲਿਖੀ ਮੰਨੀ ਜਾਂਦੀ ਹੈ।",
   "en": "Balmik (Valmiki): by tradition a highway robber who became a great sage by repeating God's Name. He is held to be the author of the Ramayana.",
   "facts": [
    {
-    "fact": "Valmiki was a robber before he became a sage",
+    "fact": "Valmiki was a highway robber before he became a sage by repeating God's Name",
     "type": "tradition",
-    "source": "told in the Darpan or the Teeka where he is named",
-    "check": null
+    "source": "Darpan, Ang 995; Faridkot Teeka on the same shabad; guru-granth-sahib 995.2",
+    "check": "confirmed"
    },
    {
     "fact": "Valmiki is the author of the Ramayana",
     "type": "scripture",
-    "source": "valmiki-ramayana bala.2-4",
-    "check": null
+    "source": "valmiki-ramayana bala.4.1",
+    "check": "confirmed"
    }
   ]
  },
  "narad": {
-  "pa": "ਨਾਰਦ: ਪੁਰਾਣਾਂ ਦਾ ਰਿਸ਼ੀ, ਵਿਸ਼ਨੂੰ ਦਾ ਭਗਤ, ਜੋ ਦੇਵਤਿਆਂ ਦੇ ਸੁਨੇਹੇ ਲੈ ਕੇ ਫਿਰਦਾ ਹੈ।",
-  "en": "Narad: a sage of the Puranas, a devotee of Vishnu, who carries the gods' messages.",
+  "pa": "ਨਾਰਦ: ਪੁਰਾਣਾਂ ਦਾ ਰਿਸ਼ੀ, ਵਿਸ਼ਨੂੰ ਦਾ ਭਗਤ, ਜੋ ਦੇਵਤਿਆਂ ਅਤੇ ਬੰਦਿਆਂ ਵਿਚਕਾਰ ਸੁਨੇਹੇ ਲੈ ਕੇ ਫਿਰਦਾ ਹੈ।",
+  "en": "Narad: a sage of the Puranas, a devotee of Vishnu, who carries messages between the gods and people.",
   "facts": [
    {
-    "fact": "Narada is a sage and devotee of Vishnu",
+    "fact": "Narada is a sage and devotee of Vishnu, who wanders the three worlds",
     "type": "scripture",
-    "source": "bhagavata-purana 1.5-1.6",
-    "check": null
+    "source": "bhagavata-purana 1.6.32-1.6.33",
+    "check": "confirmed"
+   },
+   {
+    "fact": "he is a go-between of the gods and people",
+    "type": "tradition",
+    "source": "monier-williams, nārada; Darpan, Ang 297",
+    "check": "corrected",
+    "was": "the note said only that he carries the gods' messages"
    }
   ]
  },
@@ -162,8 +182,8 @@
    {
     "fact": "Shuka, son of Vyasa, told the Bhagavata to Parikshit",
     "type": "scripture",
-    "source": "bhagavata-purana 1.19, 2.1",
-    "check": null
+    "source": "bhagavata-purana 1.19.25-1.19.29, 2.1.8",
+    "check": "confirmed"
    }
   ]
  },
@@ -172,10 +192,16 @@
   "en": "Vyas: the sage who, by Hindu tradition, put the Vedas in order and wrote the Puranas.",
   "facts": [
    {
-    "fact": "Vyasa arranged the Vedas and composed the Puranas",
+    "fact": "Vyasa divided the Veda into four",
     "type": "scripture",
-    "source": "bhagavata-purana 1.4",
-    "check": null
+    "source": "bhagavata-purana 1.4.19-1.4.20",
+    "check": "confirmed"
+   },
+   {
+    "fact": "Vyasa composed the Puranas",
+    "type": "scripture",
+    "source": "shiva-purana 2.5.16.15, 5.44.119; mahabharata 18.5.47",
+    "check": "confirmed"
    }
   ]
  },
@@ -186,14 +212,14 @@
    {
     "fact": "the four sons of Brahma, sages",
     "type": "scripture",
-    "source": "bhagavata-purana 3.12",
-    "check": null
+    "source": "bhagavata-purana 3.12.4",
+    "check": "confirmed"
    },
    {
-    "fact": "they always remain children",
+    "fact": "they always look like children of five or six",
     "type": "scripture",
-    "source": "bhagavata-purana 3.15, 7.1",
-    "check": null
+    "source": "bhagavata-purana 3.15.30, 7.1.35-7.1.36",
+    "check": "confirmed"
    }
   ]
  },
@@ -204,8 +230,8 @@
    {
     "fact": "ten-headed king of Lanka who carried off Sita and was killed by Rama",
     "type": "scripture",
-    "source": "valmiki-ramayana aranya.49, yuddha.108",
-    "check": null
+    "source": "valmiki-ramayana aranya.49, yuddha.108.16-yuddha.108.20",
+    "check": "confirmed"
    }
   ]
  },
@@ -214,10 +240,16 @@
   "en": "Kans: the cruel king of Mathura and Krishna's uncle, whom Krishna killed.",
   "facts": [
    {
-    "fact": "Kans, king of Mathura and Krishna's uncle, was killed by Krishna",
+    "fact": "Kans was Krishna's mother's brother",
     "type": "scripture",
-    "source": "bhagavata-purana 10.1, 10.44",
-    "check": null
+    "source": "bhagavata-purana 10.1.10",
+    "check": "confirmed"
+   },
+   {
+    "fact": "he seized his father and the kingdom, and Krishna killed him",
+    "type": "scripture",
+    "source": "bhagavata-purana 10.1.69, 10.44.34-10.44.37",
+    "check": "confirmed"
    }
   ]
  },
@@ -226,10 +258,16 @@
   "en": "Duryodhan: in the Mahabharata the eldest of the Kauravas, killed in the war with the Pandavas.",
   "facts": [
    {
-    "fact": "eldest of the Kauravas, killed in the war",
+    "fact": "eldest of the Kauravas",
     "type": "scripture",
-    "source": "mahabharata 1, 9",
-    "check": null
+    "source": "mahabharata 1.114.25",
+    "check": "confirmed"
+   },
+   {
+    "fact": "struck down in the war with the Pandavas, he died of it",
+    "type": "scripture",
+    "source": "mahabharata 9.1.31, 10.9.57",
+    "check": "confirmed"
    }
   ]
  },
@@ -238,40 +276,46 @@
   "en": "Ahalya: the wife of the sage Gautam. Indra, in disguise, sinned with her, and the sage cursed them both. Ram freed her from the curse.",
   "facts": [
    {
-    "fact": "Indra in disguise sinned with Ahalya, Gautama cursed both, Rama freed her",
+    "fact": "Indra came to Ahalya disguised as Gautama; Gautama cursed both",
     "type": "scripture",
-    "source": "valmiki-ramayana bala.48-49",
-    "check": null
+    "source": "valmiki-ramayana bala.48.17-bala.48.33, bala.49.6",
+    "check": "confirmed"
+   },
+   {
+    "fact": "Rama freed her from the curse",
+    "type": "scripture",
+    "source": "valmiki-ramayana bala.49.11-bala.49.17",
+    "check": "confirmed"
    }
   ]
  },
  "ambrik": {
-  "pa": "ਅੰਬਰੀਕ: ਪੁਰਾਣਾਂ ਵਿੱਚ ਇੱਕ ਰਾਜਾ ਜੋ ਵੱਡਾ ਭਗਤ ਸੀ; ਪ੍ਰਭੂ ਨੇ ਉਸ ਨੂੰ ਰਿਸ਼ੀ ਦੁਰਵਾਸਾ ਦੇ ਕ੍ਰੋਧ ਤੋਂ ਬਚਾਇਆ।",
+  "pa": "ਅੰਬਰੀਕ: ਪੁਰਾਣਾਂ ਵਿੱਚ ਇੱਕ ਰਾਜਾ ਜੋ ਵੱਡਾ ਭਗਤ ਸੀ; ਪ੍ਰਭੂ ਨੇ ਉਸ ਨੂੰ ਰਿਸ਼ੀ ਦੁਰਵਾਸਾ ਦੇ ਗੁੱਸੇ ਤੋਂ ਬਚਾਇਆ।",
   "en": "Ambrik (Ambarisha): in the Puranas a king who was a great devotee; God protected him from the anger of the sage Durvasa.",
   "facts": [
    {
-    "fact": "Ambarisha, a devotee king, was protected from Durvasa",
+    "fact": "Ambarisha, a devotee king, was protected from the angry Durvasa",
     "type": "scripture",
-    "source": "bhagavata-purana 9.4-9.5",
-    "check": null
+    "source": "bhagavata-purana 9.4.13, 9.4.45-9.4.50",
+    "check": "confirmed"
    }
   ]
  },
  "janak": {
-  "pa": "ਜਨਕ: ਮਿਥਿਲਾ ਦਾ ਰਾਜਾ ਅਤੇ ਸੀਤਾ ਜੀ ਦਾ ਪਿਤਾ, ਜੋ ਰਾਜ ਕਰਦਿਆਂ ਵੀ ਮਾਇਆ ਤੋਂ ਨਿਰਲੇਪ ਰਹਿਣ ਵਾਲਾ ਗਿਆਨੀ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ।",
+  "pa": "ਜਨਕ: ਮਿਥਿਲਾ ਦਾ ਰਾਜਾ ਅਤੇ ਸੀਤਾ ਜੀ ਦਾ ਪਿਤਾ। ਉਸ ਨੂੰ ਅਜਿਹਾ ਗਿਆਨੀ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਜੋ ਰਾਜ ਕਰਦਿਆਂ ਵੀ ਮਾਇਆ ਦੇ ਮੋਹ ਵਿੱਚ ਨਹੀਂ ਫਸਿਆ।",
   "en": "Janak: the king of Mithila and Sita's father, remembered as a wise man who stayed unattached even while he ruled.",
   "facts": [
    {
     "fact": "king of Mithila and father of Sita",
     "type": "scripture",
-    "source": "valmiki-ramayana bala.66",
-    "check": null
+    "source": "valmiki-ramayana bala.66.14",
+    "check": "confirmed"
    },
    {
-    "fact": "unattached while ruling",
+    "fact": "unattached while ruling: nothing of his burns even if Mithila burns",
     "type": "scripture",
-    "source": "mahabharata 12.178",
-    "check": null
+    "source": "mahabharata 12.178.1-12.178.2",
+    "check": "confirmed"
    }
   ]
  },
@@ -280,10 +324,10 @@
   "en": "Kali (Kaliya): a poisonous serpent living in the Yamuna, whom in the Puranas' story Krishna subdued.",
   "facts": [
    {
-    "fact": "Krishna subdued Kaliya in the Yamuna",
+    "fact": "Krishna subdued the poisonous serpent Kaliya in the Yamuna",
     "type": "scripture",
-    "source": "bhagavata-purana 10.16",
-    "check": null
+    "source": "bhagavata-purana 10.16.1-10.16.6, 10.16.32",
+    "check": "confirmed"
    }
   ]
  },
@@ -292,10 +336,16 @@
   "en": "Bal (Bali): a generous but proud king. In the Puranas' story Vishnu came as a dwarf (Vaman), asked him for three steps of land and took his whole kingdom.",
   "facts": [
    {
-    "fact": "Vishnu as Vamana asked Bali for three steps and took his kingdom",
+    "fact": "Vishnu as the dwarf Vamana asked Bali for three steps and took his kingdom",
     "type": "scripture",
-    "source": "bhagavata-purana 8.18-8.22",
-    "check": null
+    "source": "bhagavata-purana 8.18.12, 8.19.16, 8.21.9, 8.21.29",
+    "check": "confirmed"
+   },
+   {
+    "fact": "Bali was a generous giver, and proud",
+    "type": "scripture",
+    "source": "bhagavata-purana 8.19.19, 8.22.5",
+    "check": "confirmed"
    }
   ]
  },
@@ -304,10 +354,16 @@
   "en": "Chitr and Gupt: by tradition the two clerks at Dharam Raj's court, who write down everyone's good and bad deeds.",
   "facts": [
    {
-    "fact": "Chitr and Gupt write down deeds for Dharam Raj",
+    "fact": "Chitr and Gupt are the two clerks who write down deeds for Dharam Raj",
     "type": "tradition",
-    "source": "the Darpan and the Mahan Kosh sense where they are named",
-    "check": null
+    "source": "Darpan, Ang 79",
+    "check": "confirmed"
+   },
+   {
+    "fact": "in the Hindu texts he is one, Chitragupta, who records good and bad deeds",
+    "type": "scripture",
+    "source": "shiva-purana 3.8.51",
+    "check": "confirmed"
    }
   ]
  },
@@ -316,10 +372,10 @@
   "en": "Dharam Raj: by tradition the judge who, after death, judges each person's deeds.",
   "facts": [
    {
-    "fact": "Dharam Raj judges the dead by their deeds",
+    "fact": "Dharam Raj (Yama) judges the dead by their deeds",
     "type": "tradition",
-    "source": "the Darpan where he is named; garuda-tradition of Yama as Dharmaraja",
-    "check": null
+    "source": "bhagavata-purana 6.3.1-6.3.7; shiva-purana 5.7.1-5.7.6; Darpan, Ang 951",
+    "check": "confirmed"
    }
   ]
  },
@@ -330,8 +386,8 @@
    {
     "fact": "the three gods create, preserve and destroy",
     "type": "scripture",
-    "source": "shiva-purana 2.1; bhagavata-purana 1.2.23",
-    "check": null
+    "source": "shiva-purana 2.1.4.34; bhagavata-purana 1.2.23",
+    "check": "confirmed"
    }
   ]
  },
@@ -342,8 +398,8 @@
    {
     "fact": "the gods are counted as thirty-three crore",
     "type": "tradition",
-    "source": "the Darpan where the number is named",
-    "check": null
+    "source": "Darpan, Ang 42 and 422-423",
+    "check": "confirmed"
    }
   ]
  },
@@ -354,8 +410,8 @@
    {
     "fact": "king of the gods who sends rain",
     "type": "scripture",
-    "source": "bhagavata-purana 10.24-10.25",
-    "check": null
+    "source": "bhagavata-purana 10.24.8-10.24.9, 10.25.2",
+    "check": "confirmed"
    }
   ]
  },
@@ -364,10 +420,10 @@
   "en": "Sheshnag: the thousand-headed serpent of the Puranas, held to speak God's names with all his tongues.",
   "facts": [
    {
-    "fact": "thousand-headed serpent who sings the Lord's praise",
+    "fact": "thousand-headed serpent who sings the Lord's praise with all his mouths",
     "type": "scripture",
-    "source": "bhagavata-purana 2.7.41, 5.25",
-    "check": null
+    "source": "bhagavata-purana 2.7.41, 5.25.2; Darpan, Ang 297",
+    "check": "confirmed"
    }
   ]
  },
@@ -376,16 +432,16 @@
   "en": "The churning of the ocean: in the Puranas' story the gods and the demons churned the ocean for nectar, and fourteen jewels came out of it, nectar and poison among them.",
   "facts": [
    {
-    "fact": "gods and demons churned the ocean; nectar and poison came out",
+    "fact": "gods and demons churned the ocean; poison came out, and nectar",
     "type": "scripture",
-    "source": "bhagavata-purana 8.5-8.9",
-    "check": null
+    "source": "bhagavata-purana 8.6.23, 8.7.18, 8.8.31-8.8.34",
+    "check": "confirmed"
    },
    {
     "fact": "the jewels are counted as fourteen",
     "type": "tradition",
-    "source": "the Darpan where the jewels are named",
-    "check": null
+    "source": "Darpan, Ang 142 and 350",
+    "check": "confirmed"
    }
   ]
  },
@@ -394,10 +450,16 @@
   "en": "Kamdhen: in the Puranas the cow of heaven, held to give whatever is asked of her.",
   "facts": [
    {
-    "fact": "wish-granting cow",
+    "fact": "the wish-granting cow, from the churned ocean",
     "type": "scripture",
-    "source": "bhagavata-purana 8.8",
-    "check": null
+    "source": "bhagavata-purana 8.8.1",
+    "check": "confirmed"
+   },
+   {
+    "fact": "she lives in heaven",
+    "type": "tradition",
+    "source": "Darpan, Ang 198 and 265",
+    "check": "confirmed"
    }
   ]
  },
@@ -406,10 +468,16 @@
   "en": "The Parjat: in the Puranas a tree of Indra's heaven, held to grant every wish.",
   "facts": [
    {
-    "fact": "wish-granting tree of heaven",
+    "fact": "a tree of heaven that grants what is asked",
     "type": "scripture",
-    "source": "bhagavata-purana 8.8, 10.59",
-    "check": null
+    "source": "bhagavata-purana 8.8.6, 10.59.39",
+    "check": "confirmed"
+   },
+   {
+    "fact": "it stands in Indra's garden",
+    "type": "tradition",
+    "source": "Darpan, Ang 717",
+    "check": "confirmed"
    }
   ]
  },
@@ -420,8 +488,8 @@
    {
     "fact": "golden mountain at the centre of the earth",
     "type": "scripture",
-    "source": "bhagavata-purana 5.16",
-    "check": null
+    "source": "bhagavata-purana 5.16.7",
+    "check": "confirmed"
    }
   ]
  },
@@ -432,32 +500,38 @@
    {
     "fact": "its touch turns iron to gold",
     "type": "tradition",
-    "source": "the Darpan where it is named",
-    "check": null
+    "source": "Darpan, Ang 421 and 552",
+    "check": "confirmed"
    }
   ]
  },
  "chatrik": {
-  "pa": "ਚਾਤ੍ਰਿਕ (ਪਪੀਹਾ): ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਇਹ ਪੰਛੀ ਸਿਰਫ਼ ਸ੍ਵਾਂਤੀ ਨਛੱਤਰ ਵਿੱਚ ਪਏ ਮੀਂਹ ਦੀ ਬੂੰਦ ਪੀਂਦਾ ਹੈ, ਅਤੇ ਉਸ ਲਈ ਕੂਕਦਾ ਰਹਿੰਦਾ ਹੈ।",
+  "pa": "ਚਾਤ੍ਰਿਕ (ਪਪੀਹਾ): ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਇਹ ਪੰਛੀ ਮੀਂਹ ਦੀ ਸਿਰਫ਼ ਉਹੀ ਬੂੰਦ ਪੀਂਦਾ ਹੈ ਜੋ ਸ੍ਵਾਂਤੀ ਤਾਰੇ ਦੇ ਸਮੇਂ ਪਵੇ, ਅਤੇ ਉਸ ਲਈ ਕੂਕਦਾ ਰਹਿੰਦਾ ਹੈ।",
   "en": "The chatrik (rain-bird, the pied cuckoo): believed to drink only the raindrop that falls under the Swati star, and to keep crying out for it.",
   "facts": [
    {
     "fact": "the bird is believed to drink only the Swati raindrop",
     "type": "tradition",
-    "source": "the Darpan where it is named",
-    "check": null
+    "source": "Darpan, Ang 95",
+    "check": "confirmed"
+   },
+   {
+    "fact": "it pleads for that drop",
+    "type": "tradition",
+    "source": "Darpan, Ang 96-97",
+    "check": "confirmed"
    }
   ]
  },
  "chakvi": {
-  "pa": "ਚਕਵੀ: ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਇਹ ਪੰਛੀ ਰਾਤ ਨੂੰ ਆਪਣੇ ਸਾਥੀ ਤੋਂ ਵਿਛੜ ਜਾਂਦੀ ਹੈ ਅਤੇ ਸੂਰਜ ਚੜ੍ਹਨ ਦੀ ਉਡੀਕ ਕਰਦੀ ਰਹਿੰਦੀ ਹੈ।",
+  "pa": "ਚਕਵੀ: ਇੱਕ ਪੰਛੀ। ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਉਹ ਰਾਤ ਨੂੰ ਆਪਣੇ ਸਾਥੀ (ਚਕਵੇ) ਤੋਂ ਵਿੱਛੜ ਜਾਂਦੀ ਹੈ ਅਤੇ ਸੂਰਜ ਚੜ੍ਹਨ ਦੀ ਉਡੀਕ ਕਰਦੀ ਰਹਿੰਦੀ ਹੈ।",
   "en": "The chakvi (ruddy shelduck): believed to be parted from her mate at night, and to wait for the sunrise.",
   "facts": [
    {
-    "fact": "the bird is believed to be parted from its mate at night",
+    "fact": "the bird is believed to be parted from its mate at night, till the sunrise",
     "type": "tradition",
-    "source": "the Darpan where it is named",
-    "check": null
+    "source": "Darpan, Ang 1371; monier-williams, cakravāka",
+    "check": "confirmed"
    }
   ]
  },
@@ -466,34 +540,42 @@
   "en": "The swan: believed to eat pearls and to separate milk from the water mixed in it; so it stands for a good person who can tell right from wrong.",
   "facts": [
    {
-    "fact": "the swan is believed to eat pearls and part milk from water",
+    "fact": "the swan is believed to eat pearls",
     "type": "tradition",
-    "source": "the Darpan where it is named",
-    "check": null
+    "source": "Darpan, Ang 352",
+    "check": "confirmed"
+   },
+   {
+    "fact": "it is believed to part milk from water, and so stands for one who tells good from bad",
+    "type": "tradition",
+    "source": "Darpan, Ang 1045-1046 and 1264",
+    "check": "confirmed"
    }
   ]
  },
  "musk-deer": {
-  "pa": "ਕਸਤੂਰੀ ਵਾਲਾ ਹਿਰਨ: ਕਸਤੂਰੀ ਦੀ ਖ਼ੁਸ਼ਬੂ ਉਸ ਦੀ ਆਪਣੀ ਧੁੰਨੀ ਵਿੱਚੋਂ ਆਉਂਦੀ ਹੈ, ਪਰ ਉਹ ਉਸ ਨੂੰ ਝਾੜੀਆਂ ਵਿੱਚ ਲੱਭਦਾ ਫਿਰਦਾ ਹੈ।",
-  "en": "The musk deer: the scent of musk comes from its own navel, but it goes searching for it in the bushes.",
+  "pa": "ਕਸਤੂਰੀ ਵਾਲਾ ਹਿਰਨ: ਕਹਿੰਦੇ ਹਨ ਕਿ ਕਸਤੂਰੀ ਉਸ ਦੀ ਆਪਣੀ ਧੁੰਨੀ ਵਿੱਚ ਹੁੰਦੀ ਹੈ, ਪਰ ਉਹ ਉਸ ਦੀ ਖ਼ੁਸ਼ਬੂ ਨੂੰ ਝਾੜੀਆਂ ਵਿੱਚ ਲੱਭਦਾ ਫਿਰਦਾ ਹੈ।",
+  "en": "The musk deer: it is said that the musk is in its own navel, but it goes searching for the scent in the bushes.",
   "facts": [
    {
-    "fact": "the deer seeks outside the musk that is in itself",
+    "fact": "the deer seeks outside the musk that is in its own navel",
     "type": "tradition",
-    "source": "the Darpan where it is named",
-    "check": null
+    "source": "Darpan, Ang 309 and 1336",
+    "check": "corrected",
+    "was": "given as plain fact; it is a traditional saying"
    }
   ]
  },
  "harichandauri": {
-  "pa": "ਹਰਿਚੰਦ ਦੀ ਨਗਰੀ: ਅਸਮਾਨ ਵਿੱਚ ਦਿਸਦਾ ਖ਼ਿਆਲੀ ਸ਼ਹਿਰ, ਅੱਖਾਂ ਦਾ ਧੋਖਾ, ਜੋ ਨੇੜੇ ਜਾਣ ਤੇ ਗੁੰਮ ਹੋ ਜਾਂਦਾ ਹੈ।",
-  "en": "The city of Harichand (Harichandauri): an imaginary city seen in the sky, a trick of the eyes that vanishes as one comes near.",
+  "pa": "ਹਰਿਚੰਦ ਦੀ ਨਗਰੀ: ਅਸਮਾਨ ਵਿੱਚ ਦਿਸਦਾ ਖ਼ਿਆਲੀ ਸ਼ਹਿਰ, ਜੋ ਅਸਲ ਵਿੱਚ ਹੁੰਦਾ ਨਹੀਂ; ਅੱਖਾਂ ਦਾ ਧੋਖਾ।",
+  "en": "The city of Harichand (Harichandauri): an imaginary city seen in the sky, which is not really there; a trick of the eyes.",
   "facts": [
    {
-    "fact": "a city seen in the sky, a mirage",
+    "fact": "a city seen in the sky that is not real, a mirage",
     "type": "commentary",
-    "source": "the Darpan where it is named",
-    "check": null
+    "source": "Darpan, Ang 461; Faridkot Teeka on ਹਰਿਚੰਦਉਰੀ (Ang 402, 461); monier-williams, hariścandra-pura",
+    "check": "corrected",
+    "was": "the note also said it vanishes as one comes near, which no source says"
    }
   ]
  },
@@ -502,10 +584,16 @@
   "en": "Chaupar: a board game played by throwing dice. The game is won when the pieces go all the way round and reach home.",
   "facts": [
    {
-    "fact": "a dice board game won when the pieces reach home",
+    "fact": "pieces are moved over the squares by throwing dice",
+    "type": "commentary",
+    "source": "Darpan, Ang 433",
+    "check": "confirmed"
+   },
+   {
+    "fact": "the game is won when the pieces go round and reach home",
     "type": "history",
-    "source": "the Darpan where it is named",
-    "check": null
+    "source": "Darpan, Ang 359; https://indianculture.gov.in/timeless-trends/games/title=Chaupar/nid=3000311 ; https://en.wikipedia.org/wiki/Chaupar",
+    "check": "confirmed"
    }
   ]
  },
@@ -516,8 +604,8 @@
    {
     "fact": "the Kateb are the Torah, Psalms, Gospel and Quran",
     "type": "commentary",
-    "source": "the Darpan where they are named",
-    "check": null
+    "source": "Darpan, Ang 5 (Japji, pauri 22)",
+    "check": "confirmed"
    }
   ]
  },
@@ -526,10 +614,10 @@
   "en": "Qazi: a Muslim judge, who gave his rulings by Islamic law.",
   "facts": [
    {
-    "fact": "a judge under Islamic law",
-    "type": "history",
-    "source": "general history; the Darpan where he is named",
-    "check": null
+    "fact": "a judge who ruled by Islamic law",
+    "type": "commentary",
+    "source": "Darpan, Ang 902-903 and 951",
+    "check": "confirmed"
    }
   ]
  },
@@ -538,10 +626,10 @@
   "en": "Sutak: the Hindu custom of holding a house impure for some days after a birth or a death in it.",
   "facts": [
    {
-    "fact": "impurity of a house after birth or death",
+    "fact": "impurity of a house for some days after a birth (thirteen in the Darpan), and after a death",
     "type": "commentary",
-    "source": "the Darpan on Ang 472",
-    "check": null
+    "source": "Darpan, Ang 331",
+    "check": "confirmed"
    }
   ]
  },
@@ -550,10 +638,16 @@
   "en": "Janeu: the sacred thread that a Brahmin puts, in a ceremony, round the neck of boys of the castes held to be high.",
   "facts": [
    {
-    "fact": "sacred thread given to boys of the upper castes in a ceremony",
+    "fact": "a Brahmin puts it on a boy in a ceremony in the house",
     "type": "commentary",
-    "source": "the Darpan on Ang 471",
-    "check": null
+    "source": "Darpan, Ang 471",
+    "check": "confirmed"
+   },
+   {
+    "fact": "it is given to boys of the three upper castes",
+    "type": "language",
+    "source": "monier-williams, upanayana and yajñopavīta",
+    "check": "confirmed"
    }
   ]
  },
@@ -562,10 +656,10 @@
   "en": "Pind: balls of rice or barley flour that, in Hindu custom, are offered in the name of the family's dead.",
   "facts": [
    {
-    "fact": "balls of rice or barley flour offered for the dead",
+    "fact": "balls of barley or rice flour offered for the dead",
     "type": "commentary",
-    "source": "the Darpan on Ang 358",
-    "check": null
+    "source": "Darpan, Ang 358",
+    "check": "confirmed"
    }
   ]
  },
@@ -574,10 +668,10 @@
   "en": "Shradh: the Hindu custom of feeding Brahmins in the name of the family's dead.",
   "facts": [
    {
-    "fact": "feeding Brahmins in the name of the dead",
+    "fact": "feeding Brahmins in the name of the dead elders",
     "type": "commentary",
-    "source": "the Darpan where it is named",
-    "check": null
+    "source": "Darpan, Ang 332",
+    "check": "confirmed"
    }
   ]
  },
@@ -586,16 +680,22 @@
   "en": "Sati: a woman who burned herself on her husband's pyre. It was a custom of the time; the Gurus did not accept it.",
   "facts": [
    {
-    "fact": "a widow burning on her husband's pyre, a custom of the time",
+    "fact": "a widow burning on her husband's pyre",
+    "type": "commentary",
+    "source": "Darpan, Ang 185",
+    "check": "confirmed"
+   },
+   {
+    "fact": "it was a custom of the time",
     "type": "history",
-    "source": "general history",
-    "check": null
+    "source": "https://eos.learnpunjabi.org/WOMEN%20IN%20SIKHISM.html ; https://en.wikipedia.org/wiki/Sati_(practice)",
+    "check": "confirmed"
    },
    {
     "fact": "the Gurus did not accept it",
     "type": "scripture",
-    "source": "guru-granth-sahib 787",
-    "check": null
+    "source": "guru-granth-sahib 787.3, 787.5",
+    "check": "confirmed"
    }
   ]
  },
@@ -604,10 +704,16 @@
   "en": "It was believed at that time that whoever died in Kashi (Banaras) was liberated, and whoever died in Maghar was born again as a donkey.",
   "facts": [
    {
-    "fact": "the belief about dying in Kashi and in Maghar",
+    "fact": "whoever dies in Kashi was believed to be liberated",
     "type": "commentary",
-    "source": "the Darpan on Ang 969 and 484",
-    "check": null
+    "source": "Darpan, Ang 692",
+    "check": "confirmed"
+   },
+   {
+    "fact": "whoever dies in Maghar was believed to be born a donkey",
+    "type": "commentary",
+    "source": "Darpan, Ang 326 and 969",
+    "check": "confirmed"
    }
   ]
  },
@@ -616,10 +722,16 @@
   "en": "The four ages: Satjug, Treta, Duapar and Kalyug. The Puranas divide the world's time into them; now it is Kalyug, held to be the worst.",
   "facts": [
    {
-    "fact": "four ages, the present one Kali, the worst",
+    "fact": "the four ages turn in order: Krita (Satya), Treta, Dvapara, Kali",
     "type": "scripture",
-    "source": "bhagavata-purana 12.2-12.3",
-    "check": null
+    "source": "bhagavata-purana 12.2.39",
+    "check": "confirmed"
+   },
+   {
+    "fact": "the present one is Kali, when least of dharma is left",
+    "type": "scripture",
+    "source": "bhagavata-purana 12.2.29-12.2.31, 12.3.18-12.3.25",
+    "check": "confirmed"
    }
   ]
  },
@@ -628,22 +740,29 @@
   "en": "Kalyug: the last of the Puranas' four ages, the present one, held to be the worst.",
   "facts": [
    {
-    "fact": "the last and worst age, the present one",
+    "fact": "the last of the four ages and the present one",
     "type": "scripture",
-    "source": "bhagavata-purana 12.2-12.3",
-    "check": null
+    "source": "bhagavata-purana 12.2.29-12.2.39",
+    "check": "confirmed"
+   },
+   {
+    "fact": "the worst: least of dharma is left in it",
+    "type": "scripture",
+    "source": "bhagavata-purana 12.3.24-12.3.30",
+    "check": "confirmed"
    }
   ]
  },
  "sixty-eight-tiraths": {
-  "pa": "ਅਠਸਠ ਤੀਰਥ: ਹਿੰਦੂ ਪਰੰਪਰਾ ਵਿੱਚ ਸਭ ਤੋਂ ਪਵਿੱਤਰ ਮੰਨੇ ਜਾਂਦੇ ਅਠਾਹਠ (68) ਤੀਰਥ।",
-  "en": "The sixty-eight tiraths: the sixty-eight places of pilgrimage held most holy in Hindu tradition.",
+  "pa": "ਅਠਸਠ ਤੀਰਥ: ਹਿੰਦੂ ਪਰੰਪਰਾ ਦੇ ਅਠਾਹਠ (68) ਪਵਿੱਤਰ ਤੀਰਥ।",
+  "en": "The sixty-eight tiraths: the sixty-eight holy places of pilgrimage of Hindu tradition.",
   "facts": [
    {
     "fact": "sixty-eight holy places",
     "type": "tradition",
-    "source": "the Darpan where the number is named",
-    "check": null
+    "source": "Darpan, Ang 3 (Japji, pauri 10) and Ang 147",
+    "check": "corrected",
+    "was": "the note called them the most holy of all, which no source says"
    }
   ]
  },
@@ -653,21 +772,27 @@
   "facts": [
    {
     "fact": "nine treasures of Kubera",
-    "type": "tradition",
-    "source": "monier-williams, nidhi",
-    "check": null
+    "type": "scripture",
+    "source": "shiva-purana 2.3.15.48; monier-williams, nidhi",
+    "check": "confirmed"
+   },
+   {
+    "fact": "by them is meant all the world's wealth",
+    "type": "commentary",
+    "source": "Darpan, Ang 10 and 80",
+    "check": "confirmed"
    }
   ]
  },
  "eighteen-siddhis": {
-  "pa": "ਅਠਾਰਾਂ ਸਿਧੀਆਂ: ਉਹ ਕਰਾਮਾਤੀ ਤਾਕਤਾਂ ਜੋ ਜੋਗੀ ਹਾਸਲ ਕਰਨੀਆਂ ਚਾਹੁੰਦੇ ਸਨ।",
+  "pa": "ਅਠਾਰਾਂ ਸਿੱਧੀਆਂ: ਉਹ ਕਰਾਮਾਤੀ ਤਾਕਤਾਂ ਜੋ ਜੋਗੀ ਹਾਸਲ ਕਰਨੀਆਂ ਚਾਹੁੰਦੇ ਸਨ।",
   "en": "The eighteen siddhis: the miraculous powers that yogis sought to gain.",
   "facts": [
    {
-    "fact": "eighteen powers",
+    "fact": "eighteen powers that come to a yogi",
     "type": "scripture",
-    "source": "bhagavata-purana 11.15",
-    "check": null
+    "source": "bhagavata-purana 11.15.1-11.15.8; Darpan, Ang 10",
+    "check": "confirmed"
    }
   ]
  },
@@ -676,10 +801,16 @@
   "en": "The Tenth Gate: the body's nine gates (eyes, ears, nostrils, mouth and the rest) open outward; the tenth is the inner door where the mind is joined to God.",
   "facts": [
    {
-    "fact": "nine bodily openings and an inner tenth",
+    "fact": "nine bodily openings",
     "type": "commentary",
-    "source": "the Darpan where it is named",
-    "check": null
+    "source": "Darpan, Ang 110 and 152",
+    "check": "confirmed"
+   },
+   {
+    "fact": "an inner tenth, through which the mind is joined to God",
+    "type": "commentary",
+    "source": "Darpan, Ang 92 and 124",
+    "check": "confirmed"
    }
   ]
  },
@@ -688,34 +819,47 @@
   "en": "The six darshans: six orders of holy men: yogis, jangams, sannyasis, bairagis, Jains (sarevras) and Buddhists.",
   "facts": [
    {
-    "fact": "the six orders of ascetics",
+    "fact": "the six orders: jogi, sannyasi, jangam, sarevra, bairagi, bodhi",
     "type": "commentary",
-    "source": "the Darpan where they are named",
-    "check": null
+    "source": "Darpan, Ang 67-68",
+    "check": "confirmed"
    }
   ]
  },
  "gorakh": {
-  "pa": "ਗੋਰਖਨਾਥ: ਨਾਥ ਜੋਗੀਆਂ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਗੁਰੂ।",
-  "en": "Gorakh (Gorakhnath): the greatest teacher of the Nath yogis.",
+  "pa": "ਗੋਰਖਨਾਥ: ਨਾਥ ਜੋਗੀਆਂ ਦਾ ਵੱਡਾ ਗੁਰੂ, ਜਿਸ ਨੂੰ ਉਹਨਾਂ ਦੇ ਪੰਥ ਦਾ ਮੋਢੀ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ।",
+  "en": "Gorakh (Gorakhnath): the great teacher of the Nath yogis, held to be the founder of their order.",
   "facts": [
    {
-    "fact": "teacher of the Nath yogis",
-    "type": "history",
-    "source": "general history of the Naths",
-    "check": null
+    "fact": "guru of the yogis",
+    "type": "commentary",
+    "source": "Darpan, Ang 163-164",
+    "check": "confirmed"
+   },
+   {
+    "fact": "by tradition the founder of the Nath order",
+    "type": "tradition",
+    "source": "https://en.wikipedia.org/wiki/Gorakhnath ; https://core.ac.uk/download/19597199.pdf",
+    "check": "corrected",
+    "was": "the note called him the greatest teacher of the Naths"
    }
   ]
  },
  "bhagat-namdev": {
-  "pa": "ਨਾਮਦੇਵ ਜੀ: ਮਹਾਰਾਸ਼ਟਰ ਦੇ ਭਗਤ, ਜਾਤ ਦੇ ਛੀਂਬੇ; ਉਹਨਾਂ ਦੀ ਬਾਣੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਵਿੱਚ ਹੈ।",
+  "pa": "ਨਾਮਦੇਵ ਜੀ: ਮਹਾਰਾਸ਼ਟਰ ਦੇ ਭਗਤ, ਜਾਤ ਦੇ ਛੀਂਬੇ (ਕੱਪੜਾ ਛਾਪਣ ਵਾਲੇ); ਉਹਨਾਂ ਦੀ ਬਾਣੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਵਿੱਚ ਹੈ।",
   "en": "Namdev: a Bhagat of Maharashtra, a cloth printer by caste; his hymns are in Guru Granth Sahib.",
   "facts": [
    {
-    "fact": "from Maharashtra, a calico printer",
+    "fact": "a calico printer by caste; his hymns are in the Granth",
+    "type": "scripture",
+    "source": "guru-granth-sahib 486.1, 1164.3",
+    "check": "confirmed"
+   },
+   {
+    "fact": "from Maharashtra",
     "type": "history",
-    "source": "Encyclopaedia of Sikhism; guru-granth-sahib 485-486",
-    "check": null
+    "source": "https://link.springer.com/referenceworkentry/10.1007/978-94-024-0846-1_500 ; https://en.wikipedia.org/wiki/Namdev",
+    "check": "confirmed"
    }
   ]
  },
@@ -724,10 +868,10 @@
   "en": "Kabir: a Bhagat of Banaras, a weaver by caste; his hymns are in Guru Granth Sahib.",
   "facts": [
    {
-    "fact": "weaver of Banaras",
+    "fact": "a weaver of Kashi (Banaras) by caste; his hymns are in the Granth",
     "type": "scripture",
-    "source": "guru-granth-sahib 482, 484",
-    "check": null
+    "source": "guru-granth-sahib 328.5, 482.3, 970.1",
+    "check": "confirmed"
    }
   ]
  },
@@ -736,10 +880,10 @@
   "en": "Ravidas: a Bhagat of Banaras who worked leather; his hymns are in Guru Granth Sahib.",
   "facts": [
    {
-    "fact": "leather-worker of Banaras",
+    "fact": "of the leather-working caste, at Banaras; his hymns are in the Granth",
     "type": "scripture",
-    "source": "guru-granth-sahib 1293, 486",
-    "check": null
+    "source": "guru-granth-sahib 659.2, 1293.1",
+    "check": "confirmed"
    }
   ]
  },
@@ -748,22 +892,35 @@
   "en": "Trilochan: a Bhagat of Namdev's time; his hymns are in Guru Granth Sahib.",
   "facts": [
    {
-    "fact": "contemporary of Namdev",
+    "fact": "he and Namdev speak to each other in Kabir's saloks",
     "type": "scripture",
-    "source": "guru-granth-sahib 1375 (Kabir's saloks 212-213)",
-    "check": null
+    "source": "guru-granth-sahib 1375.17, 1375.18 (saloks 212-213)",
+    "check": "confirmed"
+   },
+   {
+    "fact": "his hymns are in the Granth",
+    "type": "scripture",
+    "source": "guru-granth-sahib 92.1, 525.4, 526.1, 695.1",
+    "check": "confirmed"
    }
   ]
  },
  "bhagat-jaidev": {
-  "pa": "ਜੈਦੇਵ ਜੀ: 'ਗੀਤ ਗੋਵਿੰਦ' ਲਿਖਣ ਵਾਲੇ ਕਵੀ ਅਤੇ ਭਗਤ; ਉਹਨਾਂ ਦੇ ਦੋ ਸ਼ਬਦ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਵਿੱਚ ਹਨ।",
+  "pa": "ਜੈਦੇਵ ਜੀ: ਕਵੀ ਅਤੇ ਭਗਤ, ਜਿਨ੍ਹਾਂ ਨੂੰ 'ਗੀਤ ਗੋਵਿੰਦ' ਦਾ ਲਿਖਾਰੀ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ; ਉਹਨਾਂ ਦੇ ਦੋ ਸ਼ਬਦ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਵਿੱਚ ਹਨ।",
   "en": "Jaidev: the poet and Bhagat held to have written the Gita Govind; two of his hymns are in Guru Granth Sahib.",
   "facts": [
    {
-    "fact": "poet of the Gita Govind; two hymns in the Granth",
-    "type": "history",
-    "source": "Encyclopaedia of Sikhism; guru-granth-sahib 526, 1106",
-    "check": null
+    "fact": "held to be the poet of the Gita Govind",
+    "type": "tradition",
+    "source": "https://thesikhencyclopedia.com/jaidev-jayadeva ; https://en.wikipedia.org/wiki/Jayadeva",
+    "check": "corrected",
+    "was": "the Punjabi gave it as certain, the English as held"
+   },
+   {
+    "fact": "two hymns in the Granth",
+    "type": "scripture",
+    "source": "guru-granth-sahib 526.2, 1106.1",
+    "check": "confirmed"
    }
   ]
  },
@@ -774,14 +931,14 @@
    {
     "fact": "a barber",
     "type": "scripture",
-    "source": "guru-granth-sahib 487",
-    "check": null
+    "source": "guru-granth-sahib 487.3",
+    "check": "confirmed"
    },
    {
     "fact": "one hymn",
     "type": "scripture",
-    "source": "guru-granth-sahib 695",
-    "check": null
+    "source": "guru-granth-sahib 695.2; https://en.wikipedia.org/wiki/Bhagat_Sain",
+    "check": "confirmed"
    }
   ]
  },
@@ -792,8 +949,20 @@
    {
     "fact": "a Jatt",
     "type": "scripture",
-    "source": "guru-granth-sahib 487-488",
-    "check": null
+    "source": "guru-granth-sahib 487.3, 995.2",
+    "check": "confirmed"
+   },
+   {
+    "fact": "a farmer",
+    "type": "history",
+    "source": "https://thesikhencyclopedia.com/dhanna-bhagat ; https://en.wikipedia.org/wiki/Bhagat_Dhanna",
+    "check": "confirmed"
+   },
+   {
+    "fact": "his hymns are in the Granth",
+    "type": "scripture",
+    "source": "guru-granth-sahib 695.4",
+    "check": "confirmed"
    }
   ]
  },
@@ -802,10 +971,16 @@
   "en": "Sheikh Farid: a Sufi saint of Punjab, who lived some two hundred and fifty years before Guru Nanak Dev Ji; his hymns are in Guru Granth Sahib.",
   "facts": [
    {
-    "fact": "Sufi of Punjab, 12th-13th century",
+    "fact": "a Sufi of Punjab who died in 1266, some two centuries before Guru Nanak Dev Ji was born (1469), and was born in 1173 or 1188",
     "type": "history",
-    "source": "Encyclopaedia of Sikhism",
-    "check": null
+    "source": "https://en.wikipedia.org/wiki/Baba_Farid ; https://tribuneindia.com/news/farid-an-enduring-legacy-489245",
+    "check": "confirmed"
+   },
+   {
+    "fact": "his hymns are in the Granth",
+    "type": "scripture",
+    "source": "guru-granth-sahib 488.2, 1377.13",
+    "check": "confirmed"
    }
   ]
  }
