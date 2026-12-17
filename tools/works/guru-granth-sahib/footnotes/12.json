@@ -395,29 +395,38 @@
   "246.1": [
    {
     "from": 1,
-    "why": "only counts the Chhants of the Raag; the meaning of the shabad does not need it"
+    "why": "only counts the Chhants of the Raag; the meaning of the shabad does not need it",
+    "en": "The closing figure 7 is the total of these Chhants in Raag Gauri: two by the First Guru and five by the Third.",
+    "pa": "ਅੰਤਲਾ ਅੰਕ ੭ ਰਾਗ ਗਉੜੀ ਦੇ ਇਹਨਾਂ ਛੰਤਾਂ ਦਾ ਜੋੜ ਹੈ: ਪਹਿਲੇ ਗੁਰੂ ਦੇ ਦੋ ਅਤੇ ਤੀਜੇ ਗੁਰੂ ਦੇ ਪੰਜ।"
    }
   ],
   "251.3": [
    {
     "from": 0,
-    "why": "on how a word is spelt: the meaning gives giaan and giaani, and the tapped word explains ਙਿਆਨੁ"
+    "why": "on how a word is spelt: the meaning gives giaan and giaani, and the tapped word explains ਙਿਆਨੁ",
+    "en": "Nganga: for the acrostic, giaan (spiritual wisdom) and giaani (the wise) are spelt here with the letter ਙ.",
+    "pa": "ਙਿਆਨੁ, ਙਿਆਨੀ: ਬਾਵਨ ਅੱਖਰੀ ਦੇ ਅੱਖਰ ਙ ਲਈ ਗਿਆਨ, ਗਿਆਨੀ ਨੂੰ ਙ ਨਾਲ ਲਿਖਿਆ ਗਿਆ ਹੈ।"
    }
   ],
   "254.4": [
    {
     "from": 0,
-    "why": "the meaning already says it: 'act of atonement'"
+    "why": "the meaning already says it: 'act of atonement'",
+    "en": "Punahcharan: a rite of expiation, performed to wipe out the effect of a sin.",
+    "pa": "ਪੁਨਹਚਰਨ: ਕਿਸੇ ਪਾਪ ਦਾ ਅਸਰ ਮਿਟਾਉਣ ਲਈ ਕੀਤਾ ਜਾਂਦਾ ਪ੍ਰਾਸਚਿਤ ਕਰਮ।"
    }
   ],
   "254.7": [
    {
     "from": 0,
-    "why": "only how the word is read aloud; the meaning does not need it"
+    "why": "only how the word is read aloud; the meaning does not need it",
+    "en": "In ਗੋੁਬਿੰਦ the letter ਗ carries two vowel signs (ੋ and ੁ); it is read gubind, to keep the metre of the line.",
+    "pa": "ਗੋੁਬਿੰਦ ਦੇ ਗ ਨਾਲ ਦੋ ਲਗਾਂ (ੋ ਅਤੇ ੁ) ਹਨ; ਇੱਥੇ ਤੁਕ ਦੀ ਚਾਲ ਲਈ ਇਸ ਨੂੰ ਗੁਬਿੰਦ ਪੜ੍ਹਿਆ ਜਾਂਦਾ ਹੈ।"
    }
   ]
  },
  "meaning_fixes": [],
  "new_shared": {},
- "checked": true
+ "checked": true,
+ "applied": true
 }
