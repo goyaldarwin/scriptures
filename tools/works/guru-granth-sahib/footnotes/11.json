@@ -258,8 +258,8 @@
   ],
   "227.2": [
    {
-    "pa": "ਪਰਮ ਹੰਸ (ਸਭ ਤੋਂ ਉੱਚਾ ਹੰਸ): ਸਭ ਤੋਂ ਉੱਚੇ ਦਰਜੇ ਦੇ ਸਾਧੂ ਨੂੰ ਪਰਮ ਹੰਸ ਕਿਹਾ ਜਾਂਦਾ ਸੀ। ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਹੰਸ ਮੋਤੀ ਖਾਂਦਾ ਹੈ; ਇਸੇ ਲਈ ਇੱਥੇ ਖ਼ੁਰਾਕ ਦੀ ਗੱਲ ਹੈ।",
-    "en": "Param Hans (the highest swan): a name given to a holy man of the highest rank. The swan is believed to eat pearls; that is why the line before speaks of food.",
+    "pa": "ਪਰਮ ਹੰਸ (ਸਭ ਤੋਂ ਉੱਚਾ ਹੰਸ): ਸਭ ਤੋਂ ਉੱਚੇ ਦਰਜੇ ਦੇ ਸਾਧੂ ਨੂੰ ਪਰਮ ਹੰਸ ਕਿਹਾ ਜਾਂਦਾ ਸੀ। ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਹੰਸ ਮੋਤੀ ਖਾਂਦਾ ਹੈ; ਇਸ ਹੰਸ ਦੀ ਖ਼ੁਰਾਕ ਪ੍ਰਭੂ ਦਾ ਨਾਮ ਹੈ।",
+    "en": "Param Hans (the highest swan): a name given to a holy man of the highest rank. The swan is believed to eat pearls; the food of this swan is God's Name.",
     "from": [
      0
     ],
@@ -576,11 +576,24 @@
   "231.1": [
    {
     "from": 0,
-    "why": "it only glosses two words that the meaning already gives (succeeded; delighted)"
+    "why": "it only glosses two words that the meaning already gives (succeeded; delighted)",
+    "en": "Seedhe (sijhe): succeeded, their life brought to fulfilment; reedhe: delighted, won over.",
+    "pa": "ਸੀਧੇ (ਸਿੱਝੇ): ਸਿਰੇ ਲੱਗ ਗਏ, ਜੀਵਨ ਸਫਲ ਹੋ ਗਿਆ; ਰੀਧੇ: ਰੀਝ ਗਏ, ਪ੍ਰਸੰਨ ਹੋ ਗਏ।"
    }
   ]
  },
- "meaning_fixes": [],
+ "meaning_fixes": [
+  {
+   "id": "229.3",
+   "lang": "en",
+   "line": 19,
+   "now": "like a crane he sits every day in meditation;",
+   "new": "like a heron he sits every day in meditation;",
+   "why": "ਬਗ is the heron (ਬਗਲਾ), as the other meanings and the shared note say; the crane is ਕੂੰਜ",
+   "check": "confirmed"
+  }
+ ],
  "new_shared": {},
- "checked": true
+ "checked": true,
+ "applied": true
 }
