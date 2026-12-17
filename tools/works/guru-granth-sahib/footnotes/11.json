@@ -1,0 +1,686 @@
+{
+ "notes": {
+  "219.5": [
+   {
+    "key": "gaj",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "220.4": [
+   {
+    "key": "dying-while-living"
+   }
+  ],
+  "222.1": [
+   {
+    "key": "three-gunas"
+   },
+   {
+    "key": "kachi-pakki"
+   },
+   {
+    "key": "murari"
+   }
+  ],
+  "223.1": [
+   {
+    "pa": "ਦੋ ਰਾਹ: ਟੀਕਿਆਂ ਅਨੁਸਾਰ ਇੱਕ ਗੁਰੂ ਦੀ ਮੱਤ ਉੱਤੇ ਤੁਰਨ ਦਾ ਰਾਹ ਹੈ ਅਤੇ ਦੂਜਾ ਆਪਣੇ ਮਨ ਦੇ ਪਿੱਛੇ ਲੱਗਣ ਦਾ।",
+    "en": "The two paths: by the commentaries, one is to walk by the Guru's teaching, the other to follow one's own mind.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "The two paths are those of the Gurmukh and of the self-willed, whose Master is one",
+      "type": "commentary",
+      "source": "Darpan, Ang 223 (ਰਾਹ ਦੋਵੈ); Faridkot Teeka on the same line, Ang 223",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "223.2": [
+   {
+    "pa": "ਸੂਰਜ ਅਤੇ ਚੰਦ: ਦਰਪਣ ਅਨੁਸਾਰ ਸੂਰਜ ਦਾ ਭਾਵ ਗਰਮੀ ਹੈ ਅਤੇ ਚੰਦ ਦਾ ਠੰਢ; ਯਾਨੀ ਕੋਈ ਰੁੱਖਾ ਬੋਲੇ ਜਾਂ ਪਿਆਰ ਨਾਲ, ਉਸ ਲਈ ਇੱਕੋ ਜਿਹਾ ਹੈ।",
+    "en": "Sun and moon: by the Darpan, the sun means heat and the moon cold; that is, whether people treat him harshly or kindly, it is the same to him.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "The sun and moon stand for heat and cold, harsh and kind treatment",
+      "type": "commentary",
+      "source": "Darpan, Ang 223 (ਰਵਿ ਸਸਿ ਏਕੋ ਗ੍ਰਿਹ ਉਦਿਆਨੈ)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "224.2": [
+   {
+    "pa": "ਬ੍ਰਹਮਾ: ਪੁਰਾਣਾਂ ਵਿੱਚ ਦੁਨੀਆ ਬਣਾਉਣ ਵਾਲਾ ਦੇਵਤਾ, ਜਿਸ ਦੇ ਕੋਲ ਵੇਦ ਸਨ। ਕਥਾ ਹੈ ਕਿ ਜਦੋਂ ਉਹ ਸੌਂ ਰਿਹਾ ਸੀ, ਇੱਕ ਦੈਂਤ ਵੇਦ ਚੁੱਕ ਕੇ ਲੈ ਗਿਆ। ਪ੍ਰਭੂ ਨੇ ਦੈਂਤ ਨੂੰ ਮਾਰ ਕੇ ਵੇਦ ਉਸ ਨੂੰ ਮੋੜੇ।",
+    "en": "Brahma: in the Puranas the god who makes the world and has the Vedas. In the story a demon carried the Vedas off while he slept; God killed the demon and gave them back to him.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "The demon Hayagriva carried off the Vedas while Brahma was overcome with sleep, and the Lord killed him and restored them",
+      "type": "scripture",
+      "source": "bhagavata-purana 8.24.8, 8.24.57",
+      "check": null
+     },
+     {
+      "fact": "The line speaks of the Vedas being stolen from Brahma, who then turned to God",
+      "type": "commentary",
+      "source": "Darpan, Ang 224",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "bal",
+    "from": [
+     1
+    ]
+   },
+   {
+    "pa": "ਬਲਿ ਦੇ ਗੁਰੂ ਸ਼ੁੱਕਰ ਨੇ ਉਸ ਨੂੰ ਸਮਝਾਇਆ ਸੀ ਕਿ ਇਹ ਬੌਣਾ ਵਿਸ਼ਨੂੰ ਹੈ, ਇਸ ਨੂੰ ਜ਼ਮੀਨ ਨਾ ਦੇਈਂ। ਬਲਿ ਨੇ ਉਸ ਦੀ ਨਹੀਂ ਮੰਨੀ, ਅਤੇ ਰਾਜ ਗਵਾ ਕੇ ਪਾਤਾਲ ਵਿੱਚ ਜਾ ਪਿਆ।",
+    "en": "Bali's guru, Shukra, had warned him that the dwarf was Vishnu and that he must not give him the land. Bali did not listen, lost his kingdom and went down to the netherworld.",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "Shukra told Bali the dwarf was Vishnu and forbade the gift; Bali disobeyed, was cursed to lose his splendour, and gave the earth to Vishnu",
+      "type": "scripture",
+      "source": "bhagavata-purana 8.19.29-33, 8.20.14-15, 10.72.25",
+      "check": null
+     },
+     {
+      "fact": "He was sent down to the netherworld",
+      "type": "commentary",
+      "source": "Darpan, Ang 224 (ਪਇਆਰੀ)",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "harichand",
+    "from": [
+     1
+    ]
+   },
+   {
+    "key": "prahlad"
+   },
+   {
+    "key": "ravan"
+   },
+   {
+    "pa": "ਸਹਸਬਾਹੁ ਹਜ਼ਾਰ ਬਾਹਾਂ ਵਾਲਾ ਹੰਕਾਰੀ ਰਾਜਾ ਸੀ, ਜਿਸ ਨੂੰ ਪਰਸਰਾਮ ਨੇ ਮਾਰਿਆ। ਬਾਕੀ ਪੁਰਾਣਾਂ ਦੇ ਦੈਂਤ ਹਨ: ਮਧੁ, ਕੈਟਭ ਅਤੇ ਕਾਲਨੇਮ ਨੂੰ ਵਿਸ਼ਨੂੰ ਨੇ ਮਾਰਿਆ; ਮਹਿਖਾਸੁਰ ਅਤੇ ਰਕਤਬੀਜ ਨੂੰ ਦੁਰਗਾ ਦੇਵੀ ਨੇ।",
+    "en": "Sahasbahu was a proud king with a thousand arms, killed by Parashuram. The others are demons of the Puranas: Vishnu killed Madhu, Kaitabh and Kalnem; the goddess Durga killed Mahikhasur and Raktabij.",
+    "from": [
+     2
+    ],
+    "facts": [
+     {
+      "fact": "Arjuna (Kartavirya), proud of his thousand arms, had them and his head cut off by Parashuram",
+      "type": "scripture",
+      "source": "bhagavata-purana 9.15.19-20, 9.15.35",
+      "check": null
+     },
+     {
+      "fact": "Vishnu killed Madhu and Kaitabh",
+      "type": "scripture",
+      "source": "bhagavata-purana 7.9.37, 10.40.17",
+      "check": null
+     },
+     {
+      "fact": "Vishnu killed Kalanemi",
+      "type": "scripture",
+      "source": "bhagavata-purana 8.10.56",
+      "check": null
+     },
+     {
+      "fact": "The Goddess killed Mahisha and Raktabija",
+      "type": "scripture",
+      "source": "shiva-purana 5.46, 5.47.65",
+      "check": null
+     },
+     {
+      "fact": "ਸਹਸਬਾਹੁ, ਮਧੁ ਕੀਟ, ਮਹਿਖਾਸਾ, ਰਕਤਬੀਜੁ, ਕਾਲੁਨੇਮੁ are these persons",
+      "type": "commentary",
+      "source": "Darpan, Ang 224",
+      "check": null
+     }
+    ]
+   },
+   {
+    "pa": "ਜਰਾਸੰਧ ਅਤੇ ਕਾਲਯਵਨ: ਦੋ ਰਾਜੇ, ਜੋ ਫ਼ੌਜਾਂ ਲੈ ਕੇ ਕ੍ਰਿਸ਼ਨ ਦੇ ਸ਼ਹਿਰ ਮਥੁਰਾ ਉੱਤੇ ਚੜ੍ਹ ਆਏ ਸਨ। ਦੋਵੇਂ ਕ੍ਰਿਸ਼ਨ ਦੀ ਜੁਗਤ ਨਾਲ ਮਾਰੇ ਗਏ; ਜਰਾਸੰਧ ਨੂੰ ਭੀਮ ਨੇ ਚੀਰ ਦਿੱਤਾ ਸੀ।",
+    "en": "Jarasandh and Kalyavan: two kings who marched with their armies on Mathura, Krishna's city. Both died by Krishna's planning; it was Bhim who tore Jarasandh in two.",
+    "from": [
+     2
+    ],
+    "facts": [
+     {
+      "fact": "Both laid siege to Krishna's city and he had them killed through others",
+      "type": "scripture",
+      "source": "bhagavata-purana 3.3.10, 10.50.44-47",
+      "check": null
+     },
+     {
+      "fact": "Bhima tore Jarasandha in two",
+      "type": "scripture",
+      "source": "bhagavata-purana 10.72.45, 10.73.31",
+      "check": null
+     },
+     {
+      "fact": "Kalayavana was burnt to ashes by the man whom Krishna led him to wake",
+      "type": "scripture",
+      "source": "bhagavata-purana 10.51.12, 10.51.42",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "duryodhan",
+    "from": [
+     3
+    ]
+   },
+   {
+    "key": "janmejay",
+    "from": [
+     3
+    ]
+   },
+   {
+    "key": "kans",
+    "from": [
+     3
+    ]
+   },
+   {
+    "pa": "ਕੇਸੀ ਅਤੇ ਚਾਂਡੂਰ: ਕੰਸ ਦੇ ਬੰਦੇ, ਜਿਨ੍ਹਾਂ ਨੂੰ ਉਸ ਨੇ ਕ੍ਰਿਸ਼ਨ ਨੂੰ ਮਾਰਨ ਲਈ ਲਾਇਆ ਸੀ। ਕੇਸੀ ਦੈਂਤ ਸੀ ਅਤੇ ਚਾਂਡੂਰ ਪਹਿਲਵਾਨ; ਕ੍ਰਿਸ਼ਨ ਨੇ ਦੋਹਾਂ ਨੂੰ ਮਾਰ ਦਿੱਤਾ।",
+    "en": "Keshi and Chandur: Kans's men, whom he set to kill Krishna. Keshi was a demon and Chandur a wrestler; Krishna killed them both.",
+    "from": [
+     3
+    ],
+    "facts": [
+     {
+      "fact": "Kamsa ordered Chanura and Mushtika, his wrestlers, to kill Krishna; Krishna killed Chanura",
+      "type": "scripture",
+      "source": "bhagavata-purana 10.36.21-23, 10.44.23, 10.44.28",
+      "check": null
+     },
+     {
+      "fact": "Keshi, an asura of Kamsa's, was killed by Krishna",
+      "type": "scripture",
+      "source": "bhagavata-purana 10.2.2, 10.37.1-8",
+      "check": null
+     },
+     {
+      "fact": "ਕੇਸੁ is the demon Keshi, ਚਾਂਡੂਰੁ the wrestler",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 225; Darpan, Ang 225",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "225.1": [
+   {
+    "key": "murari"
+   }
+  ],
+  "225.2": [
+   {
+    "key": "inverted-lotus"
+   },
+   {
+    "key": "five-creatures",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "chatrik"
+   }
+  ],
+  "227.1": [
+   {
+    "key": "brahma-lotus",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "227.2": [
+   {
+    "pa": "ਪਰਮ ਹੰਸ (ਸਭ ਤੋਂ ਉੱਚਾ ਹੰਸ): ਸਭ ਤੋਂ ਉੱਚੇ ਦਰਜੇ ਦੇ ਸਾਧੂ ਨੂੰ ਪਰਮ ਹੰਸ ਕਿਹਾ ਜਾਂਦਾ ਸੀ। ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਹੰਸ ਮੋਤੀ ਖਾਂਦਾ ਹੈ; ਇਸ ਹੰਸ ਦੀ ਖ਼ੁਰਾਕ ਪ੍ਰਭੂ ਦਾ ਨਾਮ ਹੈ।",
+    "en": "Param Hans (the highest swan): a name given to a holy man of the highest rank. The swan is believed to eat pearls; the food of this swan is God's Name.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Paramahamsa: an ascetic of the highest order",
+      "type": "language",
+      "source": "Monier-Williams, परमहंस",
+      "check": null
+     },
+     {
+      "fact": "One who makes the Name his food becomes the param hans",
+      "type": "commentary",
+      "source": "Darpan, Ang 227 (ਭੋਜਨੁ ਨਾਮੁ ਨਿਰੰਜਨ ਸਾਰੁ)",
+      "check": null
+     },
+     {
+      "fact": "The swan is believed to eat pearls",
+      "type": "tradition",
+      "source": "Darpan, Ang 352",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "228.1": [
+   {
+    "key": "unstruck-sound"
+   }
+  ],
+  "229.1": [
+   {
+    "key": "kalyug"
+   }
+  ],
+  "229.2": [
+   {
+    "key": "sutak",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "four-ages"
+   }
+  ],
+  "229.3": [
+   {
+    "pa": "ਬਗਲਾ ਪਾਣੀ ਵਿੱਚ ਅਡੋਲ ਖੜ੍ਹਾ ਇਉਂ ਲੱਗਦਾ ਹੈ ਜਿਵੇਂ ਸਮਾਧੀ ਲਾਈ ਹੋਵੇ, ਪਰ ਉਹ ਮੱਛੀ ਫੜਨ ਦੀ ਤਾਕ ਵਿੱਚ ਹੁੰਦਾ ਹੈ। ਇਸ ਲਈ ਉਹ ਪਖੰਡੀ ਦੀ ਨਿਸ਼ਾਨੀ ਹੈ।",
+    "en": "The crane stands so still in the water that it seems to be in meditation, but it is waiting to catch a fish. So it stands for a hypocrite.",
+    "facts": [
+     {
+      "fact": "The bagla stands as if in meditation but only catches fish",
+      "type": "commentary",
+      "source": "Darpan, Ang 751 (ਬਗੁਲੇ); Darpan, Ang 230 (ਬਗ—ਬਗਲਾ)",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "four-ages"
+   },
+   {
+    "pa": "ਸਮੁੰਦਰ ਦੀ ਧੀ: ਲੱਛਮੀ, ਧਨ ਦੀ ਦੇਵੀ। ਪੁਰਾਣਾਂ ਦੀ ਕਥਾ ਵਿੱਚ ਜਦੋਂ ਦੇਵਤਿਆਂ ਅਤੇ ਦੈਂਤਾਂ ਨੇ ਸਮੁੰਦਰ ਰਿੜਕਿਆ, ਤਾਂ ਉਹ ਵਿੱਚੋਂ ਨਿਕਲੀ ਸੀ।",
+    "en": "The daughter of the ocean: Lakshmi, the goddess of wealth. In the Puranas' story she came out of the ocean when the gods and the demons churned it.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Lakshmi appeared from the ocean at its churning",
+      "type": "scripture",
+      "source": "bhagavata-purana 8.8.8",
+      "check": null
+     },
+     {
+      "fact": "ਸਾਇਰ ਕੀ ਪੁਤ੍ਰੀ is Lakshmi, Maya",
+      "type": "commentary",
+      "source": "Darpan, Ang 230; Darpan, Ang 437 (ਸਾਇਰ ਕੀ ਪੁਤ੍ਰੀ)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "230.1": [
+   {
+    "pa": "ਇਸ ਜੁਗ ਦਾ ਧਰਮ: ਪੁਰਾਣਾਂ ਅਨੁਸਾਰ ਹਰ ਜੁਗ ਵਿੱਚ ਪ੍ਰਭੂ ਨੂੰ ਪਾਉਣ ਦਾ ਆਪਣਾ ਤਰੀਕਾ ਸੀ: ਸਤਜੁਗ ਵਿੱਚ ਧਿਆਨ, ਤ੍ਰੇਤੇ ਵਿੱਚ ਜੱਗ, ਦੁਆਪਰ ਵਿੱਚ ਪੂਜਾ। ਹੁਣ ਦੇ ਜੁਗ, ਕਲਜੁਗ, ਵਿੱਚ ਪ੍ਰਭੂ ਦਾ ਨਾਮ ਜਪਣਾ ਹੈ।",
+    "en": "The dharam of this age: by the Puranas, each of the world's ages had its own way to reach God: meditation in Satjug, sacrifices in Treta, worship in Duapar. In the present age, Kalyug, it is the repeating of God's Name.",
+    "facts": [
+     {
+      "fact": "Meditation in Krita, sacrifices in Treta, worship in Dvapara, chanting the name of Hari in Kali",
+      "type": "scripture",
+      "source": "bhagavata-purana 12.3.52",
+      "check": null
+     },
+     {
+      "fact": "The dharam of this age is the Name",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 230 (ਇਸੁ ਜੁਗ ਕਾ ਧਰਮੁ); the Darpan takes ਜੁਗ as this human life",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "230.2": [
+   {
+    "key": "brahma"
+   },
+   {
+    "key": "three-gunas"
+   },
+   {
+    "key": "fourth-state"
+   }
+  ],
+  "231.1": [
+   {
+    "key": "three-gunas"
+   },
+   {
+    "key": "unstruck-sound"
+   }
+  ],
+  "231.2": [
+   {
+    "key": "three-gunas"
+   }
+  ],
+  "232.1": [
+   {
+    "key": "three-gunas"
+   }
+  ],
+  "233.1": [
+   {
+    "key": "dying-while-living"
+   },
+   {
+    "key": "thagauri"
+   }
+  ],
+  "234.1": [
+   {
+    "key": "karhala",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "robe-of-honour"
+   }
+  ],
+  "234.2": [
+   {
+    "key": "karhala"
+   }
+  ],
+  "236.1": [
+   {
+    "key": "unstruck-sound"
+   },
+   {
+    "key": "inverted-lotus"
+   }
+  ],
+  "236.2": [
+   {
+    "key": "unstruck-sound"
+   }
+  ],
+  "237.1": [
+   {
+    "pa": "ਇੰਦਰ, ਬ੍ਰਹਮਾ ਅਤੇ ਸ਼ਿਵ ਦੀ ਪੁਰੀ: ਹਿੰਦੂ ਮੱਤ ਵਿੱਚ ਇਹਨਾਂ ਦੇਵਤਿਆਂ ਦੇ ਆਪਣੇ ਆਪਣੇ ਲੋਕ (ਸੁਰਗ) ਮੰਨੇ ਜਾਂਦੇ ਹਨ, ਜਿੱਥੇ ਚੰਗੇ ਕਰਮਾਂ ਵਾਲੇ ਮਰਨ ਤੋਂ ਬਾਅਦ ਜਾਂਦੇ ਹਨ।",
+    "en": "The cities of Indra, Brahma and Shiv: in Hindu belief each of these gods has a heaven of his own, where those who did good deeds go after death.",
+    "facts": [
+     {
+      "fact": "Those who worship with good deeds go to Indra's heaven for a time; worshippers of Brahma stay in his world till his end; the world of Shiva is reached by his devotees",
+      "type": "scripture",
+      "source": "bhagavata-purana 11.10.23, 11.10.26, 3.32.8; shiva-purana m.1.15; bhagavad-gita 8.16",
+      "check": null
+     },
+     {
+      "fact": "ਇੰਦ੍ਰ ਪੁਰੀ is the city where Indra is held to rule; ਬ੍ਰਹਮਪੁਰੀ is Brahma's",
+      "type": "commentary",
+      "source": "Darpan, Ang 237",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "three-gunas"
+   },
+   {
+    "pa": "ਹੋਤੀ ਇੱਥੇ ਹਵਨ ਕਰਨ ਵਾਲਾ ਪੁਜਾਰੀ ਹੈ। ਧੋਤੀ ਇੱਥੇ ਪਹਿਨਣ ਵਾਲੀ ਧੋਤੀ ਨਹੀਂ, ਜੋਗੀਆਂ ਦੀ ਇੱਕ ਕਿਰਿਆ ਹੈ: ਕੱਪੜੇ ਦੀ ਲੰਮੀ ਲੀਰ ਨਿਗਲ ਕੇ ਬਾਹਰ ਖਿੱਚਣੀ, ਤਾਂ ਜੋ ਪੇਟ ਸਾਫ਼ ਹੋ ਜਾਵੇ।",
+    "en": "Hoti here is the priest who makes the fire offering. Dhoti here is not the garment but a practice of the yogis: they swallow a long strip of cloth and pull it out again, to clean the stomach.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "ਹੋਤੀ is the one who makes the fire offering; ਧੋਤੀ the yogic cleansing of the stomach with a strip of cloth",
+      "type": "commentary",
+      "source": "Darpan, Ang 237",
+      "check": null
+     },
+     {
+      "fact": "Hotri: the priest of the fire offering",
+      "type": "language",
+      "source": "Monier-Williams, होतृ",
+      "check": null
+     },
+     {
+      "fact": "Vastra dhauti: a strip of thin cloth is swallowed and drawn out to clean the stomach",
+      "type": "tradition",
+      "source": "https://en.wikipedia.org/wiki/Dhauti",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "unstruck-sound"
+   }
+  ],
+  "237.2": [
+   {
+    "pa": "ਦੁਬਿਧਾ: ਮਨ ਦਾ ਦੋ ਪਾਸੇ ਵੰਡਿਆ ਹੋਣਾ, ਮੇਰ-ਤੇਰ, ਪ੍ਰਭੂ ਨੂੰ ਛੱਡ ਕੇ ਕਿਸੇ ਹੋਰ ਦਾ ਪਿਆਰ। ਹਰ ਤੁਕ ਦਾ ‘ਇਸ’ ਇਹੋ ਦੁਬਿਧਾ ਹੈ।",
+    "en": "Duality (dubidha): a mind pulled two ways, caught in mine and yours, loving something other than God. The \"this\" of every line is this duality.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "ਦੁਬਿਧਾ is mine and yours; ਇਸੁ in the lines is this dubidha",
+      "type": "commentary",
+      "source": "Darpan, Ang 237-238 (ਜੋ ਇਸੁ ਮਾਰੇ ਸੋਈ ਸੂਰਾ)",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "raj-jog"
+   }
+  ],
+  "239.1": [
+   {
+    "pa": "ਸੱਪ ਦੀ ਉਮਰ: ਦਰਪਣ ਅਨੁਸਾਰ ਸੱਪ ਦੀ ਉਮਰ ਤਾਂ ਲੰਮੀ ਹੁੰਦੀ ਹੈ, ਪਰ ਉਹ ਸਾਰੀ ਉਮਰ ਦੂਜਿਆਂ ਨੂੰ ਡੰਗਦਾ ਹੀ ਰਹਿੰਦਾ ਹੈ।",
+    "en": "The life of a snake: by the Darpan, a snake lives long, but it spends its whole life biting others.",
+    "facts": [
+     {
+      "fact": "The snake's life is long but it goes on biting others; so live the Saakats",
+      "type": "commentary",
+      "source": "Darpan, Ang 239",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "saakat"
+   }
+  ],
+  "239.2": [
+   {
+    "key": "raj-jog"
+   }
+  ],
+  "239.3": [
+   {
+    "pa": "ਗੁਰੂ ਦੇ ਚਰਨ ਧੋ ਕੇ ਪਾਣੀ ਪੀਣਾ: ਉਸ ਸਮੇਂ ਦੀ ਨਿਮਰਤਾ ਅਤੇ ਸ਼ਰਧਾ ਦੀ ਰੀਤ। ਰਵਾਇਤ ਅਨੁਸਾਰ 1699 ਵਿੱਚ ਖੰਡੇ ਦੀ ਪਾਹੁਲ ਸ਼ੁਰੂ ਹੋਣ ਤੋਂ ਪਹਿਲਾਂ ਸਿੱਖ ਇਸੇ ਚਰਨ-ਅੰਮ੍ਰਿਤ ਨਾਲ ਬਣਦੇ ਸਨ। ਦਰਪਣ ਅਨੁਸਾਰ ਇੱਥੇ ਇਹ ਪਾਣੀ ਪ੍ਰਭੂ ਦਾ ਨਾਮ ਹੈ।",
+    "en": "To wash the Guru's feet and drink the water was a custom of humility and reverence. By tradition, people became Sikhs with this charan-amrit until the Khalsa's amrit (khande di pahul) began in 1699. By the Darpan, the water here is God's Name.",
+    "facts": [
+     {
+      "fact": "Before 1699 initiation was by charanamrit, water poured over the Guru's toe; khande di pahul replaced it",
+      "type": "history",
+      "source": "https://eos.learnpunjabi.org/PAHUL.html; https://en.wikipedia.org/wiki/Amrit_Sanskar",
+      "check": null
+     },
+     {
+      "fact": "The water drunk in this line is the water of the Name",
+      "type": "commentary",
+      "source": "Darpan, Ang 239",
+      "check": null
+     }
+    ]
+   },
+   {
+    "pa": "ਅਕਲ ਇੱਥੇ ਸਮਝ ਵਾਲੀ ਅਕਲ ਨਹੀਂ। ਇਹ ਅ-ਕਲ ਹੈ: ਜਿਸ ਦੇ ਟੋਟੇ ਨਹੀਂ ਹੋ ਸਕਦੇ, ਜੋ ਚੰਦ ਵਾਂਗ ਘਟਦਾ-ਵਧਦਾ ਨਹੀਂ; ਭਾਵ ਪ੍ਰਭੂ।",
+    "en": "The Indivisible: the word here is akal, 'without parts', the One who does not wane and grow like the moon; that is, God. It is not the common Punjabi word akal, good sense.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "ਅਕਲ: without parts, not waning and waxing like the moon",
+      "type": "commentary",
+      "source": "Darpan, Ang 239-240 (ਅਕਲ—ਕਲ-ਰਹਿਤ)",
+      "check": null
+     }
+    ]
+   }
+  ]
+ },
+ "dropped": {
+  "231.1": [
+   {
+    "from": 0,
+    "why": "it only glosses two words that the meaning already gives (succeeded; delighted)"
+   }
+  ]
+ },
+ "meaning_fixes": [],
+ "new_shared": {
+  "harichand": {
+   "pa": "ਹਰੀਚੰਦ (ਹਰਿਸ਼ਚੰਦਰ): ਸੱਚ ਅਤੇ ਦਾਨ ਲਈ ਮਸ਼ਹੂਰ ਰਾਜਾ। ਪੁਰਾਣਾਂ ਦੀ ਕਥਾ ਵਿੱਚ ਉਸ ਨੇ ਸਾਰਾ ਰਾਜ ਰਿਸ਼ੀ ਵਿਸ਼ਵਾਮਿੱਤਰ ਨੂੰ ਦੇ ਦਿੱਤਾ, ਅਤੇ ਬਾਕੀ ਦੀ ਦੱਛਣਾ ਦੇਣ ਲਈ ਆਪਣੀ ਪਤਨੀ, ਪੁੱਤਰ ਅਤੇ ਆਪਣੇ ਆਪ ਨੂੰ ਵੀ ਵੇਚ ਦਿੱਤਾ।",
+   "en": "Harichand (Harishchandra): a king famed for truth and giving. In the Puranas' story he gave his whole kingdom to the sage Vishvamitra, and to pay the rest of the sage's fee he sold his wife, his son and himself.",
+   "facts": [
+    {
+     "fact": "He gave his whole kingdom to Vishvamitra to keep his word, then sold his wife, son and himself to clear the debt",
+     "type": "scripture",
+     "source": "Markandeya Purana 8, https://www.wisdomlib.org/hinduism/book/the-markandeya-purana/d/doc117035.html; Puranic Encyclopaedia, https://www.wisdomlib.org/hinduism/compilation/puranic-encyclopaedia/d/doc241617.html",
+     "check": null
+    },
+    {
+     "fact": "ਹਰੀਚੰਦੁ is this king",
+     "type": "commentary",
+     "source": "Darpan, Ang 224",
+     "check": null
+    }
+   ]
+  },
+  "janmejay": {
+   "pa": "ਜਨਮੇਜਾ: ਰਾਜਾ ਪਰੀਖਿਤ ਦਾ ਪੁੱਤਰ। ਰਵਾਇਤ ਅਨੁਸਾਰ ਉਸ ਨੇ ਗੁਰੂ ਬਿਆਸ ਦੇ ਵਰਜਣ ਤੇ ਵੀ ਉਸ ਦੀ ਨਹੀਂ ਮੰਨੀ, ਗੁੱਸੇ ਵਿੱਚ ਅਠਾਰਾਂ ਬ੍ਰਾਹਮਣ ਮਰਵਾ ਦਿੱਤੇ, ਅਤੇ ਉਸ ਨੂੰ ਕੋਹੜ ਹੋ ਗਿਆ।",
+   "en": "Janmejay: the son of King Parikhit. By tradition he did not heed the warning of his guru, Vyas; in anger he had eighteen Brahmins killed, and was struck with leprosy.",
+   "facts": [
+    {
+     "fact": "Janmejay, Parikhit's son, had eighteen Brahmins killed at his sacrifice and got leprosy; Vyas was his guru",
+     "type": "commentary",
+     "source": "Darpan, Ang 225 (ਜਨਮੇਜੈ)",
+     "check": null
+    },
+    {
+     "fact": "Vyas warned him beforehand and he did not listen",
+     "type": "commentary",
+     "source": "Darpan, Ang 1344",
+     "check": null
+    },
+    {
+     "fact": "Janamejaya, Parikshit's son, bore the guilt of killing a Brahmin",
+     "type": "scripture",
+     "source": "mahabharata 12.150.3",
+     "check": null
+    }
+   ]
+  },
+  "five-creatures": {
+   "pa": "ਇਹ ਜੀਵ ਇੱਕ-ਇੱਕ ਚਸਕੇ ਪਿੱਛੇ ਮਰਦੇ ਹਨ: ਭੌਰਾ ਸੁਗੰਧ ਪਿੱਛੇ, ਕੰਵਲ ਦੇ ਫੁੱਲ ਵਿੱਚ ਫਸ ਕੇ; ਪਤੰਗਾ ਦੀਵੇ ਦੀ ਚਮਕ ਪਿੱਛੇ; ਹਾਥੀ ਹਥਣੀ ਦੇ ਲਾਲਚ ਵਿੱਚ; ਮੱਛੀ ਕੁੰਡੀ ਦੇ ਸੁਆਦ ਪਿੱਛੇ; ਅਤੇ ਹਿਰਨ ਸ਼ਿਕਾਰੀ ਦੇ ਸੰਗੀਤ ਪਿੱਛੇ।",
+   "en": "Each of these creatures dies of one craving: the bumble-bee of scent, trapped in the lotus flower; the moth of the lamp's brightness; the elephant of lust for a cow elephant; the fish of the taste of the bait; the deer of the hunter's music.",
+   "facts": [
+    {
+     "fact": "Deer, fish, bee, moth and elephant each die of one sense: hearing, taste, smell, sight, lust",
+     "type": "commentary",
+     "source": "Darpan, Ang 486 (ਮ੍ਰਿਗ ਮੀਨ ਭ੍ਰਿੰਗ ਪਤੰਗ ਕੁੰਚਰ)",
+     "check": null
+    },
+    {
+     "fact": "The bee is caught in the petals of the lotus",
+     "type": "commentary",
+     "source": "Darpan, Ang 454, Ang 462",
+     "check": null
+    },
+    {
+     "fact": "The moth in the fire, the elephant caught through a she-elephant, the deer snared by the hunter's music, the fish by the bait",
+     "type": "scripture",
+     "source": "bhagavata-purana 11.8.7-8, 11.8.13, 11.8.17, 11.8.19",
+     "check": null
+    }
+   ]
+  },
+  "brahma-lotus": {
+   "pa": "ਪੁਰਾਣਾਂ ਦੀ ਕਥਾ ਵਿੱਚ ਬ੍ਰਹਮਾ ਉਸ ਕੰਵਲ ਵਿੱਚੋਂ ਜੰਮਿਆ ਜੋ ਵਿਸ਼ਨੂੰ ਦੀ ਧੁੰਨੀ ਵਿੱਚੋਂ ਉੱਗਿਆ ਸੀ। ਕੰਵਲ ਦੀ ਜੜ੍ਹ ਲੱਭਣ ਲਈ ਉਹ ਡੰਡੀ ਦੇ ਅੰਦਰੋਂ ਹੇਠਾਂ ਉੱਤਰਦਾ ਗਿਆ, ਪਰ ਜੜ੍ਹ ਨਾ ਲੱਭੀ।",
+   "en": "In the Puranas' story Brahma was born from a lotus that grew out of Vishnu's navel. To find the lotus's root he went down and down inside its stalk, but could not find it.",
+   "facts": [
+    {
+     "fact": "Brahma was born in the lotus that sprang from Vishnu's navel",
+     "type": "scripture",
+     "source": "bhagavata-purana 3.8.13-15",
+     "check": null
+    },
+    {
+     "fact": "He went down through the hollow stalk looking for its support and did not reach it",
+     "type": "scripture",
+     "source": "bhagavata-purana 3.8.19-20",
+     "check": null
+    },
+    {
+     "fact": "ਬ੍ਰਹਮ ਕਮਲੁ is this lotus",
+     "type": "commentary",
+     "source": "Darpan, Ang 227",
+     "check": null
+    }
+   ]
+  },
+  "karhala": {
+   "pa": "ਕਰਹਲਾ: ਊਠ, ਜਾਂ ਊਠ ਦਾ ਬੱਚਾ। ਬੇਮੁਹਾਰਾ ਊਠ (ਜਿਸ ਦੇ ਨੱਕ ਵਿੱਚ ਨਕੇਲ ਨਹੀਂ) ਜਿੱਧਰ ਜੀਅ ਕਰੇ ਤੁਰ ਪੈਂਦਾ ਹੈ; ਮਨ ਵੀ ਇਉਂ ਹੀ ਭਟਕਦਾ ਹੈ। ਇਸੇ ਤੋਂ ਇਹਨਾਂ ਦੋ ਸ਼ਬਦਾਂ ਦਾ ਨਾਂ ਕਰਹਲੇ ਹੈ।",
+   "en": "Karhala: a camel, or a young camel. A camel with no nose-rope goes wherever it likes, and so the mind wanders. From this word these two hymns are named Karhale.",
+   "facts": [
+    {
+     "fact": "Karabha: a camel, a young camel",
+     "type": "language",
+     "source": "Monier-Williams, करभ",
+     "check": null
+    },
+    {
+     "fact": "ਕਰਹਲਾ is the mind that roams like a camel without a nose-rope",
+     "type": "commentary",
+     "source": "Darpan, Ang 234; Faridkot Teeka, Ang 234",
+     "check": null
+    }
+   ]
+  }
+ },
+ "checked": false
+}

@@ -1,0 +1,470 @@
+{
+ "notes": {
+  "403.1": [
+   {
+    "pa": "ਘੜੀ ੨੪ ਕੁ ਮਿੰਟਾਂ ਦੀ ਹੁੰਦੀ ਹੈ ਅਤੇ ਮੁਹਤ ਦੋ ਘੜੀਆਂ ਦਾ। ਤੁੰਮਾ ਵੇਖਣ ਨੂੰ ਸੋਹਣਾ ਫਲ ਹੈ, ਪਰ ਅੱਕ ਅਤੇ ਨਿੰਮ ਵਾਂਗ ਬਹੁਤ ਕੌੜਾ ਹੁੰਦਾ ਹੈ।",
+    "en": "A ghari is about 24 minutes, and a muhurat is two gharis. The bitter gourd (tumma) is a fruit lovely to look at, but as bitter as swallow-wort (akk) and neem.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "a muhurat is two gharis; a ghari is about 24 minutes",
+      "type": "language",
+      "source": "Monier-Williams, muhūrta (48 minutes) and ghaṭī (24 minutes)",
+      "check": null
+     },
+     {
+      "fact": "the tumma is as bitter as akk and neem",
+      "type": "commentary",
+      "source": "Darpan, Ang 403, word note on \"ਆਕ ਨੀਮ ਕੋ ਤੂੰਮਰੁ\"",
+      "check": null
+     },
+     {
+      "fact": "the tumma looks lovely to the eye",
+      "type": "scripture",
+      "source": "Guru Granth Sahib, Ang 708 (\"ਤੁੰਮਾ ਦਿਸਮੁ ਸੋਹਣਾ\"), with the Darpan there",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "404.2": [
+   {
+    "key": "four-varnas",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "six-darshans"
+   }
+  ],
+  "404.3": [
+   {
+    "key": "six-shastras"
+   }
+  ],
+  "406.1": [
+   {
+    "key": "dharam-raj"
+   },
+   {
+    "key": "four-ages",
+    "from": [
+     1
+    ]
+   },
+   {
+    "pa": "ਫ਼ਰੀਦਕੋਟ ਵਾਲਾ ਟੀਕਾ ਇੱਥੇ ਇੱਕ ਪੁਰਾਣੀ ਗੱਲ ਦੱਸਦਾ ਹੈ, ਜੋ ਲੋਕ ਮੰਨਦੇ ਸਨ: ਪਹਿਲੇ ਜੁਗਾਂ ਵਿੱਚ ਇੱਕ ਬੰਦੇ ਦੇ ਪਾਪ ਦੀ ਸਜ਼ਾ ਉਸ ਦੇ ਸਾਰੇ ਟੱਬਰ, ਸ਼ਹਿਰ ਜਾਂ ਦੇਸ ਨੂੰ ਵੀ ਮਿਲਦੀ ਸੀ। ਕਲਜੁਗ ਵਿੱਚ ਹਰ ਕੋਈ ਸਿਰਫ਼ ਆਪਣੇ ਕੀਤੇ ਦਾ ਫਲ ਪਾਉਂਦਾ ਹੈ।",
+    "en": "The Faridkot Teeka gives an old belief here: in the earlier ages one person's sin brought punishment on his whole family, town or land as well. In Kalyug each one bears only the fruit of his own deeds.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "in Satjug, Treta and Duapar one person's deed brought suffering on land, town and family; in Kalyug no one is seized for another",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 406, on \"ਅਹਿ ਕਰੁ ਕਰੇ ਸੁ ਅਹਿ ਕਰੁ ਪਾਏ\"",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "407.6": [
+   {
+    "key": "nalini",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "408.1": [
+   {
+    "key": "simriti-shastra"
+   }
+  ],
+  "408.2": [
+   {
+    "key": "partal",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "408.3": [
+   {
+    "key": "five-sounds",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "409.2": [
+   {
+    "pa": "ਇਹਨਾਂ ਆਸਾਵਰੀ ਸ਼ਬਦਾਂ ਦੀਆਂ ਤੁਕਾਂ ਦੇ ਅਖ਼ੀਰ ਵਿੱਚ ਆਉਂਦਾ ਹਾਂ ਗੀਤ ਦੀ ਚਾਲ ਪੂਰੀ ਕਰਨ ਲਈ ਹੈ, ਜਿਵੇਂ ਲੋਕ-ਗੀਤਾਂ ਵਿੱਚ ਹੁੰਗਾਰਾ ਹੁੰਦਾ ਹੈ। ਇਸ ਲਈ ਅਰਥਾਂ ਵਿੱਚ ਇਹ ਵੱਖਰਾ ਨਹੀਂ ਦਿੱਤਾ ਗਿਆ।",
+    "en": "The haan at the end of the lines in these Asavari shabads fills out the tune, like the answering \"yes\" in folk songs. So the meaning does not give it separately.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "haan comes in songs as a mere word of response, and stands at the end of the lines of these seven shabads to fit the movement of the song (the Santhya also reads it as a verb in places)",
+      "type": "commentary",
+      "source": "Santhya, pothi 6, note on \"ਕਰਿ ਹਾਂ\", Ang 409",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "raj-jog"
+   }
+  ],
+  "410.1": [
+   {
+    "key": "dying-while-living"
+   }
+  ],
+  "410.3": [
+   {
+    "key": "banwari",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "411.2": [
+   {
+    "key": "paras",
+    "from": [
+     1
+    ]
+   },
+   {
+    "pa": "ਇੱਥੇ ਜੋਗੀਆਂ ਦੀਆਂ ਗੱਲਾਂ ਨੂੰ ਮਨ ਦੇ ਅਰਥ ਦਿੱਤੇ ਗਏ ਹਨ। ਜੋਗੀ ਪਹਾੜ ਤੋਂ ਉਤਰ ਕੇ ਤੀਰਥ ਦੇ ਸਰੋਵਰ ਵਿੱਚ ਨ੍ਹਾਉਂਦੇ, ਸਰੀਰ ਉੱਤੇ ਸੁਆਹ (ਬਿਭੂਤ) ਮਲਦੇ ਅਤੇ ਸਿੰਙੀ (ਨਾਦ) ਵਜਾਉਂਦੇ ਹਨ। ਦਰਸਨੁ ਇੱਥੇ ਸਾਧੂ ਦਾ ਭੇਖ ਹੈ।",
+    "en": "Here the yogis' ways are given a meaning within the mind. Yogis come down from their hill to bathe in a holy pool, smear ash (bibhut) on their bodies and blow a small horn (nad). Darsan here is a holy man's garb.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "yogis come down from a hill (tilla) to bathe in the pool of a tirath; the Guru speaks of coming down from the hard pass of pride",
+      "type": "commentary",
+      "source": "Darpan, Ang 411, on \"ਉਤਰਿ ਅਵਘਟਿ ਸਰਵਰਿ ਨ੍ਹਾਵੈ\"",
+      "check": null
+     },
+     {
+      "fact": "bibhut is the ash rubbed on the body; nad is the horn (singi); darsan is the garb of one of the six orders",
+      "type": "commentary",
+      "source": "Darpan, Ang 411, word notes on \"ਬਿਭੂਤ\", \"ਨਾਦੁ\", \"ਦਰਸਨੁ\"",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "bharthari"
+   }
+  ],
+  "413.1": [
+   {
+    "pa": "ਪੰਜੇ: ਮਰਨ ਵਾਲੇ ਦੇ ਸਭ ਤੋਂ ਨੇੜੇ ਦੇ ਰਿਸ਼ਤੇਦਾਰ: ਮਾਂ, ਪਿਉ, ਭਰਾ, ਘਰਵਾਲੀ ਅਤੇ ਪੁੱਤਰ।",
+    "en": "The five: the closest relatives of the one who has died: mother, father, brother, wife and son.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the five are mother, father, brother, wife and son",
+      "type": "commentary",
+      "source": "Darpan, Ang 413, word note on \"ਪੰਚੇ\"; Faridkot Teeka, Ang 413, on the first line",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "sutak",
+    "from": [
+     1
+    ]
+   },
+   {
+    "key": "three-gunas"
+   },
+   {
+    "pa": "ਜੇ ਜੰਮਣ ਅਤੇ ਮਰਨ ਨਾਲ ਸੂਤਕ ਲੱਗਦਾ ਹੈ, ਤਾਂ ਉਹ ਅੱਗ, ਪਾਣੀ ਅਤੇ ਧਰਤੀ, ਹਰ ਥਾਂ ਹੈ, ਕਿਉਂਕਿ ਜੀਵ ਹਰ ਥਾਂ ਜੰਮਦੇ ਅਤੇ ਮਰਦੇ ਹਨ। ਫਿਰ ਉਸ ਤੋਂ ਕੋਈ ਵੀ ਨਹੀਂ ਬਚ ਸਕਦਾ।",
+    "en": "If birth and death bring Sutak, then it is everywhere, in fire, water and earth, for creatures are born and die everywhere. Then no one could escape it.",
+    "facts": [
+     {
+      "fact": "by the Darpan, Sutak would be in every place because creatures are born and die in every place, so the scruple has no end",
+      "type": "commentary",
+      "source": "Darpan, Ang 413, on \"ਸੂਤਕੁ ਅਗਨਿ ਭਖੈ ਜਗੁ ਖਾਇ\"",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "414.1": [
+   {
+    "key": "neesan"
+   }
+  ],
+  "415.1": [
+   {
+    "key": "unstruck-sound"
+   }
+  ],
+  "417.1": [
+   {
+    "key": "babur",
+    "from": [
+     0
+    ]
+   },
+   {
+    "pa": "ਟੀਕਾਕਾਰ ਇਸ ਸ਼ਬਦ ਅਤੇ ਅਗਲੇ ਨੂੰ ਸੈਦਪੁਰ ਦੀ ਤਬਾਹੀ ਬਾਰੇ ਮੰਨਦੇ ਹਨ। ਪਰ ਅੱਜ ਦੇ ਇੱਕ ਵਿਦਵਾਨ ਅਨੁਸਾਰ ਇਹ ੧੫੨੬ ਦੀ ਪਾਣੀਪਤ ਦੀ ਲੜਾਈ ਤੋਂ ਬਾਅਦ ਦੇ ਹਨ।",
+    "en": "The commentaries take this shabad and the next to be about the ruin of Saidpur. But one scholar of our time places them after the battle of Panipat in 1526.",
+    "facts": [
+     {
+      "fact": "the commentaries place this hymn and the next at Saidpur (Eminabad)",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 417, introduction to the hymn (which gives 1578 Bikrami, that is 1521); Darpan, Ang 417; Santhya, pothi 6, on Ang 418",
+      "check": null
+     },
+     {
+      "fact": "a modern scholar dates Asa Ashtapadis 11 and 12 after Panipat (1526)",
+      "type": "history",
+      "source": "https://www.mdpi.com/2077-1444/11/7/328/htm",
+      "check": null
+     }
+    ]
+   },
+   {
+    "pa": "ਪਾਣੀ ਵਾਰਨਾ: ਪੰਜਾਬ ਦੇ ਵਿਆਹਾਂ ਦਾ ਸ਼ਗਨ। ਨਵੀਂ ਵਿਆਹੀ ਵਹੁਟੀ ਸਹੁਰੇ ਘਰ ਪਹੁੰਚਦੀ ਹੈ ਤਾਂ ਸੱਸ ਪਾਣੀ ਦਾ ਭਾਂਡਾ ਉਸ ਦੇ ਸਿਰ ਦੁਆਲੇ ਘੁਮਾਉਂਦੀ ਹੈ।",
+    "en": "Waving water (paani vaarna): a good-luck custom of Punjabi weddings. When the new bride reaches her husband's home, her mother-in-law circles a vessel of water round her head.",
+    "facts": [
+     {
+      "fact": "waving water is held a good omen, done when the bride comes to the in-laws' house",
+      "type": "commentary",
+      "source": "Darpan, Ang 417, on \"ਉਪਰਹੁ ਪਾਣੀ ਵਾਰੀਐ\"; Shabdarth (1936-41), Ang 417, note 8",
+      "check": null
+     },
+     {
+      "fact": "the mother-in-law does it, circling a vessel of water round the bride or the couple",
+      "type": "tradition",
+      "source": "https://pataaree.com/blogs/articles/paani-varna ; https://www.indiatvnews.com/buzz/mouthful/know-all-about-indian-punjabi-wedding-80.html",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "chauka",
+    "from": [
+     1
+    ]
+   }
+  ],
+  "417.2": [
+   {
+    "key": "babur",
+    "from": [
+     0
+    ]
+   },
+   {
+    "pa": "ਮੀਰ ਬਾਬਰ ਹੈ; ਉਦੋਂ ਹਿੰਦੁਸਤਾਨ ਉੱਤੇ ਪਠਾਣਾਂ ਦਾ ਰਾਜ ਸੀ। ਦਰਪਣ ਅਨੁਸਾਰ ਪਠਾਣ ਹਾਕਮਾਂ ਨੇ ਪੀਰਾਂ ਨੂੰ ਟੂਣੇ ਕਰਨ ਬਿਠਾਇਆ ਸੀ। ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਪੀਰ ਕਹਿੰਦੇ ਸਨ ਕਿ ਜੋ ਮੁਗ਼ਲ ਬੁਰੀ ਨਜ਼ਰ ਨਾਲ ਵੇਖੇਗਾ, ਉਹ ਅੰਨ੍ਹਾ ਹੋ ਜਾਵੇਗਾ।",
+    "en": "The Mir is Babur; the Pathans ruled Hindustan then. By the Darpan, the Pathan rulers set the pirs to work charms. By the Faridkot Teeka, the pirs said that any Mughal who raised his eyes against the Pathans would go blind.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the Mir is Babur; the Pathan rulers kept many pirs at work with charms; no Mughal went blind",
+      "type": "commentary",
+      "source": "Darpan, Ang 418, on \"ਕੋਟੀ ਹੂ ਪੀਰ ਵਰਜਿ ਰਹਾਏ\"",
+      "check": null
+     },
+     {
+      "fact": "the pirs had promised that whoever looked at the Pathans with ill intent would go blind",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 418, on the same lines",
+      "check": null
+     },
+     {
+      "fact": "the Pathans (the Lodis) were the rulers until Babur beat Ibrahim Lodi at Panipat in 1526",
+      "type": "history",
+      "source": "https://www.mdpi.com/2077-1444/11/7/328/htm",
+      "check": null
+     }
+    ]
+   },
+   {
+    "pa": "ਚਿੱਠੀ ਪਾਟਣੀ: ਭਾਵ ਮੌਤ ਆ ਜਾਣੀ। ਮੌਤ ਦੀ ਖ਼ਬਰ ਵਾਲੀ ਚਿੱਠੀ ਦਾ ਇੱਕ ਪਾਸਾ ਥੋੜ੍ਹਾ ਜਿਹਾ ਪਾੜ ਦਿੱਤਾ ਜਾਂਦਾ ਸੀ। ਭੱਟੀ ਅਤੇ ਠਾਕੁਰ ਰਾਜਪੂਤ ਬਰਾਦਰੀਆਂ ਹਨ।",
+    "en": "A torn letter means that death has come: a letter with news of a death was torn a little at one edge. The Bhattis and the Thakurs are Rajput clans.",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "a letter sent about a death is torn a little on one side",
+      "type": "commentary",
+      "source": "Darpan, Ang 418, word note on \"ਚੀਰੀ\"",
+      "check": null
+     },
+     {
+      "fact": "Bhattis (the Darpan: Bhatts) and Thakurs are Rajput brotherhoods",
+      "type": "commentary",
+      "source": "Darpan, Ang 418, word note on \"ਭਟਿਆਣੀ ਠਕੁਰਾਣੀ\"; Santhya, pothi 6, on Ang 418",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "418.1": [
+   {
+    "key": "goil",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "418.2": [
+   {
+    "key": "siddhas"
+   }
+  ],
+  "419.2": [
+   {
+    "key": "robe-of-honour"
+   }
+  ],
+  "421.1": [
+   {
+    "key": "paras"
+   }
+  ],
+  "421.2": [
+   {
+    "pa": "ਇੱਥੇ ਤਸਵੀਰ ਸਿੱਕਿਆਂ ਦੀ ਹੈ: ਖਰਾ ਸਿੱਕਾ ਖ਼ਜ਼ਾਨੇ ਵਿੱਚ ਪਾ ਲਿਆ ਜਾਂਦਾ ਹੈ। ਖੋਟਾ ਸਿੱਕਾ ਮੋੜ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ ਅਤੇ ਮੈਲ ਸਾੜਨ ਲਈ ਅੱਗ ਵਿੱਚ ਤਪਾਇਆ ਜਾਂਦਾ ਹੈ।",
+    "en": "The picture here is of coins: a genuine coin is taken into the treasury. A counterfeit one is turned away, and heated in the fire to burn out its impurity.",
+    "facts": [
+     {
+      "fact": "the good are like genuine coins received into the Lord's treasury; counterfeit coins are refused and heated in fire to burn away the dross",
+      "type": "commentary",
+      "source": "Darpan, Ang 421, on \"ਹੁਕਮਿ ਰਜਾਈ ਜੋ ਚਲੈ ਸੋ ਪਵੈ ਖਜਾਨੈ\" and the pada after it",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "422.1": [
+   {
+    "key": "chaupar",
+    "from": [
+     0
+    ]
+   }
+  ]
+ },
+ "dropped": {
+  "418.2": [
+   {
+    "from": 0,
+    "why": "a word list: the meaning already gives each of these words (mine, yours, the one Name) and \"the Naam, giving and purity\""
+   }
+  ]
+ },
+ "meaning_fixes": [],
+ "new_shared": {
+  "partal": {
+   "pa": "ਪੜਤਾਲ: ਗਾਉਣ ਦਾ ਉਹ ਢੰਗ ਜਿਸ ਵਿੱਚ ਸ਼ਬਦ ਗਾਉਂਦਿਆਂ ਤਾਲ ਮੁੜ ਮੁੜ ਬਦਲਦਾ ਹੈ।",
+   "en": "Partal: a way of singing in which the beat (taal) changes again and again in the course of the shabad.",
+   "facts": [
+    {
+     "fact": "partal is singing in which the beat keeps changing",
+     "type": "commentary",
+     "source": "Darpan, Ang 408, note on \"ਪੜਤਾਲ\"; Santhya, pothi 6, note on \"ਪੜਤਾਲ\", Ang 408 (the beat changes from line to line)",
+     "check": null
+    }
+   ]
+  },
+  "five-sounds": {
+   "pa": "ਪੰਜ ਸ਼ਬਦ (ਪੰਚ ਨਾਦ): ਪੰਜ ਕਿਸਮਾਂ ਦੇ ਸਾਜ਼ਾਂ ਦੀ ਆਵਾਜ਼: ਤਾਰ ਵਾਲੇ, ਚੰਮ ਵਾਲੇ, ਧਾਤ ਦੇ, ਘੜੇ ਵਰਗੇ ਅਤੇ ਫੂਕ ਨਾਲ ਵੱਜਣ ਵਾਲੇ। ਸਾਰੇ ਇਕੱਠੇ ਵੱਜਣ, ਤਾਂ ਭਾਵ ਹੈ ਮਨ ਦੀ ਪੂਰੀ ਖ਼ੁਸ਼ੀ।",
+   "en": "The five sounds (panch shabad, panch naad): the sounds of five kinds of instrument: strings, skin drums, metal, pots and wind. All of them playing together stand for full joy within.",
+   "facts": [
+    {
+     "fact": "the five kinds of instrument are string, skin, metal, pot and wind",
+     "type": "commentary",
+     "source": "Darpan, Ang 408, word note on \"ਪੰਚ ਨਾਦ ਤੂਰ\"; Santhya, pothi 6, same line, Ang 408",
+     "check": null
+    },
+    {
+     "fact": "it is as if all five kinds began to play within the one who sings God's praise",
+     "type": "commentary",
+     "source": "Darpan, Ang 408, meaning of the Rahao",
+     "check": null
+    }
+   ]
+  },
+  "banwari": {
+   "pa": "ਬਨਵਾਰੀ (ਜੰਗਲੀ ਫੁੱਲਾਂ ਦੀ ਮਾਲਾ ਵਾਲਾ): ਹਿੰਦੂ ਪਰੰਪਰਾ ਵਿੱਚ ਕ੍ਰਿਸ਼ਨ ਜੀ ਦਾ ਨਾਂ। ਗੁਰਬਾਣੀ ਵਿੱਚ ਇਹ ਪ੍ਰਭੂ ਦਾ ਨਾਂ ਹੈ।",
+   "en": "Banwari (he who wears a garland of forest flowers): in Hindu tradition a name of Krishna; in Gurbani a name of God.",
+   "facts": [
+    {
+     "fact": "Banwari, wearer of the forest garland, is a name of Krishna",
+     "type": "language",
+     "source": "Platts, banwārī and ban-mālī; Monier-Williams, vana-mālin",
+     "check": null
+    },
+    {
+     "fact": "here it is God who is addressed",
+     "type": "commentary",
+     "source": "Darpan, Ang 410",
+     "check": null
+    }
+   ]
+  },
+  "bharthari": {
+   "pa": "ਭਰਥਰੀ: ਪਰੰਪਰਾ ਅਨੁਸਾਰ ਉਜੈਨ ਦਾ ਰਾਜਾ, ਜੋ ਰਾਜ ਛੱਡ ਕੇ ਗੋਰਖਨਾਥ ਦਾ ਚੇਲਾ ਜੋਗੀ ਬਣ ਗਿਆ। ਉਹ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਤੋਂ ਬਹੁਤ ਪਹਿਲਾਂ ਹੋਇਆ ਸੀ। ਦਰਪਣ ਅਨੁਸਾਰ ਗੁਰੂ ਜੀ ਇੱਥੇ ਉਸੇ ਨਾਂ ਦੇ ਇੱਕ ਹੋਰ ਜੋਗੀ ਨਾਲ ਗੱਲ ਕਰ ਰਹੇ ਹਨ।",
+   "en": "Bharthari: by tradition a king of Ujjain who gave up his throne and became a yogi, a disciple of Gorakhnath. He lived long before Guru Nanak Dev Ji. By the Darpan, the Guru is speaking here to another yogi, who bore the same name.",
+   "facts": [
+    {
+     "fact": "Bharthari was a king of Ujjain who gave up the throne and became a disciple of Gorakhnath (another telling names another teacher)",
+     "type": "tradition",
+     "source": "https://nathas.org/en/dictionary/bhartrihari/ ; https://en.wikipedia.org/wiki/Bharthari_(king)",
+     "check": null
+    },
+    {
+     "fact": "the famous Bharthari lived well before Guru Nanak Dev Ji; the yogi addressed had taken his name",
+     "type": "commentary",
+     "source": "Darpan, Ang 411, word note on \"ਭਰਥਰਿ\", and the note on \"ਭਰਥਰਿ ਜੋਗੀ\" at Asa shabad 37 (Ang 360); Santhya, pothi 6, introduction to the hymn at Ang 411",
+     "check": null
+    }
+   ]
+  },
+  "babur": {
+   "pa": "ਬਾਬਰ ਕਾਬਲ ਦਾ ਬਾਦਸ਼ਾਹ ਸੀ। ਲਗਭਗ ੧੫੨੧ ਵਿੱਚ ਉਸ ਦੀ ਫ਼ੌਜ ਨੇ ਸੈਦਪੁਰ (ਹੁਣ ਐਮਨਾਬਾਦ, ਪਾਕਿਸਤਾਨ) ਲੁੱਟਿਆ, ਮਰਦ ਮਾਰ ਦਿੱਤੇ ਅਤੇ ਔਰਤਾਂ ਤੇ ਬੱਚੇ ਕੈਦ ਕਰ ਲਏ। ੧੫੨੬ ਵਿੱਚ ਉਸ ਨੇ ਦਿੱਲੀ ਜਿੱਤ ਲਈ। ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਨੇ ਇਹ ਸਮਾਂ ਆਪ ਵੇਖਿਆ।",
+   "en": "Babur was the king of Kabul. About 1521 his army sacked Saidpur (now Eminabad, in Pakistan), killed the men and took the women and children captive. In 1526 he won Delhi. Guru Nanak Dev Ji himself lived through these years.",
+   "facts": [
+    {
+     "fact": "Babur ruled Kabul from 1504 and became master of Delhi after Panipat in April 1526",
+     "type": "history",
+     "source": "https://www.sikhiwiki.org/index.php/Babar%27s_Invasion ; https://www.mdpi.com/2077-1444/11/7/328/htm (Panipat)",
+     "check": null
+    },
+    {
+     "fact": "Saidpur (Eminabad) was sacked in 1520 or 1521",
+     "type": "history",
+     "source": "https://www.historyofwar.org/articles/siege_sayyidpur.html (1520); https://www.mdpi.com/2077-1444/11/7/328/htm (1520-1521); Faridkot Teeka, Ang 417 (1578 Bikrami)",
+     "check": null
+    },
+    {
+     "fact": "the men of the town were killed and the women and children made captive",
+     "type": "history",
+     "source": "https://www.historyofwar.org/articles/siege_sayyidpur.html",
+     "check": null
+    }
+   ]
+  }
+ },
+ "checked": false
+}

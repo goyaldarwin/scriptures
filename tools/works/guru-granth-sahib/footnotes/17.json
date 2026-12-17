@@ -1,0 +1,586 @@
+{
+ "notes": {
+  "380.3": [
+   {
+    "key": "slanderer"
+   }
+  ],
+  "381.2": [
+   {
+    "pa": "ਦੇਵੀ-ਦੇਵਤਿਆਂ ਦੇ ਭਗਤ ਮੂਰਤੀ ਅੱਗੇ ਸਾਜ਼ਾਂ ਨਾਲ ਨੱਚਦੇ ਸਨ। ਰਬਾਬ ਤਾਰਾਂ ਵਾਲਾ ਸਾਜ਼ ਹੈ, ਪਖਾਵਜ ਇੱਕ ਤਰ੍ਹਾਂ ਦਾ ਢੋਲ, ਤੇ ਤਾਲ ਛੈਣੇ ਹਨ।",
+    "en": "Devotees of the gods used to dance before them in worship, to instruments. The rebab is a stringed instrument, the pakhavaj a kind of drum, and the taal a pair of cymbals.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "devotees of gods and goddesses dance before them while worshipping",
+      "type": "commentary",
+      "source": "Darpan, Ang 381 (meaning of the Rahao)",
+      "check": null
+     },
+     {
+      "fact": "the rebab is an instrument that sounds like the plucked sitar; the pakhavaj keeps the beat; taal is cymbals",
+      "type": "commentary",
+      "source": "Santhya, pothi 5, Ang 381, shabad 43 (word notes on ਰਬਾਬੁ, ਪਖਾਵਜ, ਤਾਲ); Darpan, Ang 381 (ਪਖਾਵਜ, ਤਾਲ)",
+      "check": null
+     },
+     {
+      "fact": "pakhavaj: a kind of drum; taal: a pair of cymbals",
+      "type": "language",
+      "source": "Platts, पखावज, ताल",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "unstruck-sound"
+   }
+  ],
+  "381.3": [
+   {
+    "pa": "ਇਹ ਸ਼ਬਦ ਬੁਝਾਰਤ ਵਾਂਗ ਹੈ: ਬਿੱਲੀ ਚੂਹੇ ਤੋਂ ਡਰਦੀ ਹੈ, ਸ਼ੇਰ ਬੱਕਰੀ ਦੇ ਵੱਸ ਵਿੱਚ ਹੈ। ਟੀਕਿਆਂ ਅਨੁਸਾਰ ਇਹ ਉਸ ਮਨ ਦੀ ਬਦਲੀ ਹੋਈ ਹਾਲਤ ਹੈ ਜਿਸ ਨੂੰ ਗੁਰੂ ਨੇ ਨਾਮ ਦਾ ਅੰਮ੍ਰਿਤ ਪਿਲਾਇਆ।",
+    "en": "This shabad speaks in riddles: the cat fears the mouse, the lion is in the goat's power. By the commentaries, these show how a mind is changed once the Guru has given it the Amrit of the Naam to drink.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the images are not to be taken literally; each is the changed state of one whom the Guru gave the Amrit of the Naam",
+      "type": "commentary",
+      "source": "Darpan, Ang 381; Santhya, pothi 5, Ang 381, shabad 44 (its explanation); Faridkot Teeka, Ang 381 (the introduction to the shabad)",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "chandal"
+   }
+  ],
+  "382.3": [
+   {
+    "key": "kalyug"
+   }
+  ],
+  "383.4": [
+   {
+    "key": "three-gunas"
+   }
+  ],
+  "384.1": [
+   {
+    "key": "rahao-dooja"
+   }
+  ],
+  "385.2": [
+   {
+    "pa": "ਇੱਥੇ ਬਾਗ਼ ਇਹ ਦੁਨੀਆ ਹੈ, ਰੁੱਖ-ਬੂਟੇ ਸਾਰੇ ਜੀਵ ਹਨ, ਅਤੇ ਮਾਲੀ ਕਰਤਾਰ ਹੈ। ਜ਼ਹਿਰ ਦੇ ਕੁੰਡ ਮਾਇਆ ਦਾ ਮੋਹ ਹਨ।",
+    "en": "Here the garden is the world, its trees and plants are all living beings, and the Gardener is the Creator. The pools of poison are attachment to Maya.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the garden is the world, the trees and plants living beings, the gardener the Creator, the springs of poison attachment to Maya",
+      "type": "commentary",
+      "source": "Darpan, Ang 385 (on ਏਕੁ ਬਗੀਚਾ)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "385.5": [
+   {
+    "key": "neesan"
+   }
+  ],
+  "386.3": [
+   {
+    "pa": "ਤੰਤਰ ਅਤੇ ਮੰਤਰ: ਟੂਣੇ ਅਤੇ ਜਾਦੂ ਦੇ ਬੋਲ, ਜਿਨ੍ਹਾਂ ਨਾਲ ਲੋਕ ਦੂਜਿਆਂ ਦਾ ਬੁਰਾ ਕਰਨਾ ਜਾਂ ਆਪਣਾ ਕੰਮ ਕੱਢਣਾ ਚਾਹੁੰਦੇ ਸਨ।",
+    "en": "Tantra and mantra: charms and spells by which people sought to harm others or to get what they wanted.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "ਤੰਤੁ is a charm (toona) and ਮੰਤੁ a mantra; people used them to wish others ill",
+      "type": "commentary",
+      "source": "Darpan, Ang 386 (on ਤੰਤੁ ਮੰਤੁ, and the meaning of stanza 4)",
+      "check": null
+     },
+     {
+      "fact": "tantra: a charm or spell, and a magical or mystical formulary, held to give superhuman power",
+      "type": "language",
+      "source": "Monier-Williams, तन्त्र; Platts, तन्त्र",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "386.5": [
+   {
+    "key": "three-gunas"
+   }
+  ],
+  "387.4": [
+   {
+    "key": "nirgun-sargun"
+   }
+  ],
+  "389.2": [
+   {
+    "key": "three-gunas"
+   }
+  ],
+  "390.1": [
+   {
+    "key": "eighteen-siddhis"
+   }
+  ],
+  "390.3": [
+   {
+    "key": "well-parable",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "saringpani"
+   }
+  ],
+  "390.4": [
+   {
+    "pa": "ਦੁਤੁਕੇ: ਉਹ ਸ਼ਬਦ ਜਿਨ੍ਹਾਂ ਦੇ ਹਰ ਬੰਦ ਵਿੱਚ ਦੋ-ਦੋ ਤੁਕਾਂ ਹਨ (ਹਰ ਤੁਕ ਦੇ ਦੋ ਹਿੱਸੇ)। ਅੰਕ ੯ ਦੱਸਦਾ ਹੈ ਕਿ ਇੱਥੋਂ ਇਹੋ ਜਿਹੇ ਨੌਂ ਸ਼ਬਦ ਸ਼ੁਰੂ ਹੁੰਦੇ ਹਨ।",
+    "en": "Dutuke: hymns whose every stanza has two tuks (each in two halves). The figure 9 says that nine such hymns begin here.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "from this shabad (82) to shabad 90 there are nine whose every stanza has two tuks",
+      "type": "commentary",
+      "source": "Darpan, Ang 390 (the note after the shabad)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "390.5": [
+   {
+    "pa": "ਇਸ ਸ਼ਬਦ ਵਿੱਚ 'ਅਸੀਂ' ਜੀਵ ਹਾਂ, ਜੋ ਪ੍ਰਭੂ ਦੀ ਹੀ ਅੰਸ਼ (ਹਿੱਸਾ) ਹਨ। ਇਸੇ ਲਈ ਜੋ ਗੱਲ ਉਸ ਬਾਰੇ ਸੱਚ ਹੈ, ਉਹ ਸਾਡੇ ਬਾਰੇ ਵੀ ਸੱਚ ਹੈ।",
+    "en": "In this shabad 'we' are the souls, who are a part of God himself. That is why what is true of him is true of us too.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "ਹਮ is we, the souls, a part of him; the soul has no being apart from God",
+      "type": "commentary",
+      "source": "Darpan, Ang 391 (word note on ਹਮ, and the meaning of stanza 1)",
+      "check": null
+     },
+     {
+      "fact": "the shabad shows that the soul and God are not separate",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 390-391 (the introduction to the shabad)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "392.1": [
+   {
+    "key": "three-gunas"
+   },
+   {
+    "pa": "ਅਗਰਕ: ਮਾਲਕ ਦੇ ਅੱਗੇ-ਅੱਗੇ ਤੁਰਨ ਵਾਲੇ ਵੱਡੇ ਨੌਕਰ। ਟੀਕਿਆਂ ਅਨੁਸਾਰ ਮਾਇਆ ਦੇ ਇਹ ਨੌਕਰ ਕਾਮ, ਕ੍ਰੋਧ ਵਰਗੇ ਵਿਕਾਰ ਹਨ।",
+    "en": "Chief attendants (agarak): the head servants who walk ahead of their master. By the commentaries, these servants of Maya are lust, anger and the other vices.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "ਅਗਰਕ are those who walk ahead, headmen, courtiers",
+      "type": "commentary",
+      "source": "Darpan, Ang 392 (word note on ਅਗਰਕ)",
+      "check": null
+     },
+     {
+      "fact": "they stand for the vices, lust and the rest",
+      "type": "commentary",
+      "source": "Santhya, pothi 5, Ang 392, shabad 87 (word note on ਅਗਰਕ); Darpan, Ang 392 (ਕਾਮਾਦਿਕ ਮੁਸਾਹਬ, meaning of stanza 4); Faridkot Teeka, Ang 392 (the introduction: ਮਾਇਆ ਔ ਕਾਮਾਦਿਕੋਂ)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "392.2": [
+   {
+    "pa": "ਕਉਲਾ (ਕਮਲਾ): ਧਨ ਦੀ ਦੇਵੀ ਲਕਸ਼ਮੀ ਦਾ ਨਾਂ; ਇੱਥੇ ਮਤਲਬ ਮਾਇਆ ਹੈ।",
+    "en": "Kaula (Kamala): a name of Lakshmi, the goddess of wealth; here it means Maya.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Kamala is a name of Lakshmi, and also means wealth",
+      "type": "language",
+      "source": "Monier-Williams, कमला; Apte, कमला",
+      "check": null
+     },
+     {
+      "fact": "ਕਉਲਾ here is Maya",
+      "type": "commentary",
+      "source": "Darpan, Ang 392 (word note on ਕਉਲਾ)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "393.1": [
+   {
+    "key": "salagram",
+    "from": [
+     0
+    ]
+   },
+   {
+    "pa": "ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਅੰਮ੍ਰਿਤਸਰ ਦੇ ਸਰੋਵਰ ਕੋਲ ਸਾਲਗਰਾਮ ਪੂਜਦੇ ਇੱਕ ਬ੍ਰਾਹਮਣ ਨੇ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੂੰ ਪੁੱਛਿਆ ਕਿ ਤੁਸੀਂ ਇਸ ਨੂੰ ਮੱਥਾ ਕਿਉਂ ਨਹੀਂ ਟੇਕਿਆ। ਇਹ ਸ਼ਬਦ ਉਸ ਦਾ ਜਵਾਬ ਹੈ। ਘੰਟਾ, ਚੌਰ, ਧੂਪ ਅਤੇ ਮੂਰਤੀ ਦਾ ਡੱਬਾ (ਸੰਪਟ) ਉਸੇ ਪੂਜਾ ਦੀਆਂ ਚੀਜ਼ਾਂ ਹਨ।",
+    "en": "By the Faridkot Teeka, a Brahmin worshipping a Salagram beside the sarovar at Amritsar asked Guru Arjan Dev Ji why he had not bowed to it, and this shabad is the answer. The bell, the fly-whisk, the incense and the casket that holds the image are the things of that worship.",
+    "facts": [
+     {
+      "fact": "a Brahmin was worshipping a Salagram by Baba Buddha's ber tree at Amritsar; he asked the Guru, who was walking round the sarovar, why he did not honour it, and the shabad was the answer",
+      "type": "tradition",
+      "source": "Faridkot Teeka, Ang 393 (the introduction to the shabad)",
+      "check": null
+     },
+     {
+      "fact": "the shabad is spoken to a pandit, or to some Vaishnav who held that an image should be worshipped",
+      "type": "commentary",
+      "source": "Darpan, Ang 393; Santhya, pothi 5, Ang 393, shabad 90 (its explanation)",
+      "check": null
+     },
+     {
+      "fact": "a thakur's temple has a bell and the rest of the things of worship; the sampat is the box in which the thakurs are kept",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 393 (before ਘੰਟਾ ਜਾ ਕਾ ਸੁਨੀਐ); Darpan, Ang 393 (word note on ਸੰਪਟੁ)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "393.2": [
+   {
+    "pa": "ਇੱਥੇ ਰਾਹ ਜ਼ਿੰਦਗੀ ਦਾ ਸਫ਼ਰ ਹੈ। ਪਾਣੀ ਭਰਨ ਵਾਲੀ ਵਿਕਾਰਾਂ ਵਿੱਚ ਫਸੀ ਜਿੰਦ ਹੈ, ਲਾਲਚੀ ਮਸੂਲੀਏ ਜਮਦੂਤ ਹਨ, ਅਤੇ ਕਾਫ਼ਲੇ ਉਹ ਲੋਕ ਹਨ ਜੋ ਆਪਣੇ ਮਾੜੇ ਕੰਮਾਂ ਕਰ ਕੇ ਦੁਖੀ ਹਨ।",
+    "en": "Here the road is the journey of life. The water-carrier is a soul caught in vices, the greedy toll-collectors are Jam's messengers, and the caravans are people suffering for their bad deeds.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the water-carrier is the soul-bride caught in the vices, the toll-collectors Jam's, who call to account for bad deeds, the caravans souls suffering for what they did, the road the journey of life",
+      "type": "commentary",
+      "source": "Darpan, Ang 393 (on ਜਿਹ ਪੈਡੈ ਲੂਟੀ ਪਨਿਹਾਰੀ)",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "chitr-gupt",
+    "from": [
+     1
+    ]
+   },
+   {
+    "key": "unstruck-sound"
+   }
+  ],
+  "393.3": [
+   {
+    "key": "saringpani"
+   }
+  ],
+  "394.3": [
+   {
+    "pa": "ਸੌਂਕਣ: ਪਤੀ ਦੀ ਦੂਜੀ ਪਤਨੀ। ਇੱਥੇ ਸੌਂਕਣ ਮਾਇਆ ਹੈ, ਜੋ ਦਿਲ ਦਾ ਘਰ ਮੱਲ ਕੇ ਜਿੰਦ ਨੂੰ ਪਤੀ-ਪ੍ਰਭੂ ਨਾਲ ਮਿਲਣ ਨਹੀਂ ਦਿੰਦੀ।",
+    "en": "The co-wife (saukan): a husband's other wife. Here she is Maya, who takes over the house of the heart and keeps the soul from meeting God, her Husband.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "saukan: one's husband's other wife",
+      "type": "language",
+      "source": "Platts, सौत; Santhya, pothi 5, Ang 394 (word note on ਸਉਕਨਿ)",
+      "check": null
+     },
+     {
+      "fact": "the co-wife here is Maya, who sits in the heart and bars the meeting with the Husband",
+      "type": "commentary",
+      "source": "Darpan, Ang 394 (word note on ਸਉਕਨਿ, and the meaning of stanza 1)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "394.4": [
+   {
+    "pa": "ਇਸ ਸ਼ਬਦ ਦੀ ਔਰਤ ਮਾਇਆ ਹੈ।",
+    "en": "The woman of this shabad is Maya.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the woman is Maya",
+      "type": "commentary",
+      "source": "Darpan, Ang 394 (ਮਾਇਆ-ਇਸਤ੍ਰੀ, meanings of stanzas 1 and 2)",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "thagauri"
+   },
+   {
+    "key": "brahma-vishnu-shiva",
+    "from": [
+     1
+    ]
+   }
+  ],
+  "396.1": [
+   {
+    "pa": "ਪਰੰਪਰਾ ਅਨੁਸਾਰ ਇਹ ਸ਼ਬਦ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੇ ਆਪਣੇ ਪੁੱਤਰ ਹਰਿਗੋਬਿੰਦ ਜੀ (ਬਾਅਦ ਵਿੱਚ ਛੇਵੇਂ ਗੁਰੂ) ਦੇ ਜਨਮ ਤੇ ਉਚਾਰਿਆ। ਜਨਮ ੧੫੯੫ ਵਿੱਚ ਅੰਮ੍ਰਿਤਸਰ ਕੋਲ ਵਡਾਲੀ ਪਿੰਡ ਵਿੱਚ ਹੋਇਆ ਸੀ। ਦਰਪਣ ਅਨੁਸਾਰ ਪੁੱਤਰ ਜੰਮਣ ਦੀ ਖ਼ੁਸ਼ੀ ਇੱਥੇ ਗੁਰੂ ਦੀ ਸ਼ਰਨ ਤੋਂ ਮਿਲਦੇ ਸੁਖ ਦੀ ਮਿਸਾਲ ਹੈ।",
+    "en": "By tradition Guru Arjan Dev Ji spoke this shabad at the birth of his son Hargobind, later the Sixth Guru, in 1595 at Wadali, a village near Amritsar. By the Darpan, the joy of a son's birth is here a picture of the peace found in the Guru's refuge.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the shabad was spoken at Wadali when Guru Hargobind was born and the Sikhs came with congratulations",
+      "type": "tradition",
+      "source": "Faridkot Teeka, Ang 396 (the introduction to the shabad); Santhya, pothi 5, Ang 396, shabad 101 (its explanation)",
+      "check": null
+     },
+     {
+      "fact": "Guru Hargobind, the only son of Guru Arjan Dev Ji, was born on 19 June 1595 at Wadali near Amritsar",
+      "type": "history",
+      "source": "https://eos.learnpunjabi.org/HARGOBIND%20GURU%20(1595-1644).html ; https://sgpc.net/?p=310",
+      "check": null
+     },
+     {
+      "fact": "the joy of a son's birth is used as an illustration of the peace received from the Guru's refuge",
+      "type": "commentary",
+      "source": "Darpan, Ang 396 (the note after the word meanings)",
+      "check": null
+     }
+    ]
+   },
+   {
+    "pa": "ਸੰਥਿਆ ਅਨੁਸਾਰ ਸਖੀਆਂ ਗੁਰੂ ਅਮਰਦਾਸ ਜੀ ਦੀ ਬਾਣੀ ਅਨੰਦੁ ਗਾਉਂਦੀਆਂ ਹਨ, ਜੋ ਸਿੱਖ ਖ਼ੁਸ਼ੀ ਦੇ ਮੌਕਿਆਂ ਤੇ, ਖ਼ਾਸ ਕਰ ਕੇ ਬੱਚੇ ਦੇ ਜਨਮ ਤੇ, ਗਾਉਂਦੇ ਸਨ।",
+    "en": "By the Santhya, what the companions sing is the Bani Anand of Guru Amar Das Ji, which Sikhs sang at times of joy, above all at the birth of a child.",
+    "facts": [
+     {
+      "fact": "ਗੁਰਬਾਣੀ ਸਖੀ ਅਨੰਦੁ ਗਾਵੈ is of the Anand of Guru Amar Das Ji, which had come to be sung among Sikhs on happy occasions, especially a child's birth",
+      "type": "commentary",
+      "source": "Santhya, pothi 5, Ang 396, shabad 101 (its explanation of stanza 2)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "397.1": [
+   {
+    "key": "palla"
+   },
+   {
+    "key": "kateb",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "398.4": [
+   {
+    "key": "womb-fire"
+   }
+  ],
+  "400.2": [
+   {
+    "key": "majith",
+    "from": [
+     0
+    ]
+   },
+   {
+    "pa": "ਪਾਨ ਦਾ ਬੀੜਾ: ਮਸਾਲੇ ਪਾ ਕੇ ਲਪੇਟਿਆ ਪਾਨ ਦਾ ਪੱਤਾ। ਵਿਆਹੀ ਔਰਤ ਸੁਰਮੇ, ਫੁੱਲਾਂ ਤੇ ਗਹਿਣਿਆਂ ਨਾਲ ਪਤੀ ਲਈ ਸ਼ਿੰਗਾਰ ਕਰਦੀ ਤਾਂ ਪਾਨ ਵੀ ਚੱਬਦੀ ਸੀ।",
+    "en": "Betel (paan): a leaf folded round spices and chewed. When a wife adorned herself for her husband with kohl, flowers and ornaments, she chewed paan too.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "ਤੰਬੋਲਾ is a folded paan; it is named here among the adornments for the Husband",
+      "type": "commentary",
+      "source": "Darpan, Ang 400 (word note on ਤੰਬੋਲਾ, and the meaning of stanza 2)",
+      "check": null
+     },
+     {
+      "fact": "paan is counted with kohl, flowers, bangles and ornaments in a wife's adornment for her husband",
+      "type": "scripture",
+      "source": "Guru Granth Sahib, Ang 788 (ਕਾਜਲ ਫੂਲ ਤੰਬੋਲ ਰਸੁ ਲੇ ਧਨ ਕੀਆ ਸੀਗਾਰੁ) and Ang 737 (ਅੰਮ੍ਰਿਤ ਨਾਮੁ ਤੰਬੋਲੁ ਮੁਖਿ ਖਾਇਆ)",
+      "check": null
+     },
+     {
+      "fact": "betel: an aromatic leaf chewed with areca-nut, catechu and spices",
+      "type": "language",
+      "source": "Monier-Williams, ताम्बूल",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "400.4": [
+   {
+    "pa": "ਗ੍ਰਹਿ: ਜੋਤਸ਼ ਦੇ ਨੌਂ ਗ੍ਰਹਿ, ਜਿਨ੍ਹਾਂ ਨੂੰ ਬੰਦੇ ਦੇ ਦੁੱਖ-ਸੁਖ ਦਾ ਕਾਰਨ ਮੰਨਿਆ ਜਾਂਦਾ ਸੀ। ਸਗੁਨ ਤੇ ਅਪਸਗੁਨ: ਚੰਗੀ ਜਾਂ ਮਾੜੀ ਗੱਲ ਹੋਣ ਦੀਆਂ ਨਿਸ਼ਾਨੀਆਂ, ਜਿਨ੍ਹਾਂ ਨੂੰ ਵੇਖ ਕੇ ਲੋਕ ਕੰਮ ਕਰਦੇ ਸਨ।",
+    "en": "The planets: the nine planets of astrology, which were held to bring people sorrow and happiness. Omens: signs that something good or bad would happen, which people looked for before they did a thing.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "ਗਰਹ are the nine planets, whose troubles the Guru has removed",
+      "type": "commentary",
+      "source": "Darpan, Ang 400 (word note on ਗਰਹ, and the meaning of stanza 1)",
+      "check": null
+     },
+     {
+      "fact": "astrologers judge people's sorrow and happiness from Rahu, Ketu and the other planets; sagun and apsagun are signs of a good or bad happening to come",
+      "type": "commentary",
+      "source": "Santhya, pothi 5, Ang 400, shabad 120 (word notes on ਗਰਹ and ਸਗੁਨ ਅਪਸਗੁਨ)",
+      "check": null
+     },
+     {
+      "fact": "people looked for good omens before an undertaking",
+      "type": "commentary",
+      "source": "Santhya, pothi 1, Ang 48 (on ਸਉਣ)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "401.1": [
+   {
+    "key": "sanak",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "401.3": [
+   {
+    "key": "harichandauri",
+    "from": [
+     0
+    ]
+   },
+   {
+    "pa": "ਗਿਣਤੀ ਵਿੱਚ: ਦਰਪਣ ਅਨੁਸਾਰ ਹਰ ਬੰਦੇ ਨੂੰ ਗਿਣੇ ਹੋਏ ਸਾਹ ਮਿਲੇ ਹਨ। ਉਹ ਮੁੱਕ ਜਾਣ ਤਾਂ ਜ਼ਿੰਦਗੀ ਮੁੱਕ ਜਾਂਦੀ ਹੈ।",
+    "en": "By count: by the Darpan, each person has been given a fixed number of breaths, and when they run out life is over.",
+    "facts": [
+     {
+      "fact": "ਲੇਖੈ means within the counted, allotted breaths, which run out in the end",
+      "type": "commentary",
+      "source": "Darpan, Ang 401-402 (word note on ਲੇਖੈ, and the meanings of stanzas 2 and 4)",
+      "check": null
+     }
+    ]
+   }
+  ]
+ },
+ "dropped": {
+  "390.4": [
+   {
+    "from": 1,
+    "why": "the meaning says it: (O body,) and (the soul) stand in the lines"
+   }
+  ],
+  "399.2": [
+   {
+    "from": 0,
+    "why": "the meaning says it: the last two lines have 'debauched' and 'addicted'; the rest is the derivation of a word the reader can tap"
+   }
+  ]
+ },
+ "meaning_fixes": [],
+ "new_shared": {
+  "slanderer": {
+   "pa": "ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਨਿੰਦਾ ਕਰਨ ਵਾਲਾ ਦੂਜਿਆਂ ਦੇ ਪਾਪਾਂ ਦੀ ਮੈਲ ਆਪਣੇ ਉੱਤੇ ਲੈ ਲੈਂਦਾ ਹੈ: ਜਿਨ੍ਹਾਂ ਨੂੰ ਉਹ ਨਿੰਦਦਾ ਹੈ ਉਹ ਸਾਫ਼ ਹੋ ਜਾਂਦੇ ਹਨ, ਅਤੇ ਆਪ ਉਹ ਮੈਲਾ ਹੋ ਜਾਂਦਾ ਹੈ।",
+   "en": "It is held that a slanderer takes on himself the filth of other people's sins: those he slanders are made clean, and he himself is made dirty.",
+   "facts": [
+    {
+     "fact": "the slanderer washes off the filth of others' sins of many births, and gathers that filth in his own mind",
+     "type": "commentary",
+     "source": "Darpan, Ang 380 (the meaning of ਜਨਮ ਜਨਮ ਕੀ ਮਲੁ ਧੋਵੈ ਪਰਾਈ); Faridkot Teeka, Ang 380 (he washes off others' sins and himself gets hell)",
+     "check": null
+    },
+    {
+     "fact": "the slanderer takes the load of others' sins",
+     "type": "commentary",
+     "source": "Santhya, pothi 2, Ang 118 (on ਬਿਨੁ ਮਜੂਰੀ ਭਾਰੁ ਪਹੁਚਾਵਣਿਆ)",
+     "check": null
+    }
+   ]
+  },
+  "salagram": {
+   "pa": "ਸਾਲਗਰਾਮ: ਨੇਪਾਲ ਦੀ ਗੰਡਕੀ ਨਦੀ ਦਾ ਗੋਲ ਕਾਲਾ ਪੱਥਰ। ਹਿੰਦੂ ਇਸ ਨੂੰ ਵਿਸ਼ਨੂੰ ਦਾ ਰੂਪ ਮੰਨ ਕੇ ਪੂਜਦੇ ਹਨ: ਇਸ ਨੂੰ ਨੁਹਾਉਂਦੇ ਅਤੇ ਭੋਗ ਲਵਾਉਂਦੇ ਹਨ।",
+   "en": "Salagram: a round black stone from the Gandaki river in Nepal. Hindus worship it as a form of Vishnu: they bathe it and offer it food.",
+   "facts": [
+    {
+     "fact": "a small round stone from the Gandaki in Nepal, held to be an image of Vishnu",
+     "type": "commentary",
+     "source": "Darpan, Ang 393 (word note on ਸਾਲਗਿਰਾਮ); Santhya, pothi 5, Ang 393 (word note)",
+     "check": null
+    },
+    {
+     "fact": "a black stone with a fossil ammonite, sacred to the Vaishnavas, found in the Gandaki",
+     "type": "language",
+     "source": "Monier-Williams, शालग्राम",
+     "check": null
+    },
+    {
+     "fact": "it is black and rounded, comes from the Kali Gandaki valley in Nepal, and is venerated by Hindus as Vishnu",
+     "type": "history",
+     "source": "https://theconversation.com/shaligrams-the-sacred-fossils-that-have-been-worshipped-by-hindus-and-buddhists-for-over-2-000-years-are-becoming-rarer-because-of-climate-change-209311 ; https://en.wikipedia.org/wiki/Shaligram",
+     "check": null
+    },
+    {
+     "fact": "the thakur (the worshipped image) is bathed and offered food",
+     "type": "scripture",
+     "source": "Guru Granth Sahib, Ang 485 (Namdev: ਠਾਕੁਰ ਕਉ ਇਸਨਾਨੁ ਕਰਉ ... ਠਾਕੁਰ ਕਉ ਨੈਵੇਦੁ ਕਰਉ), and Ang 393 (ਉਦਕ ਇਸਨਾਨੀ, ਭੋਗੁ ਲਗਾਇ)",
+     "check": null
+    }
+   ]
+  },
+  "womb-fire": {
+   "pa": "ਗਰਭ ਦੀ ਅੱਗ: ਮੰਨਿਆ ਜਾਂਦਾ ਸੀ ਕਿ ਮਾਂ ਦੇ ਪੇਟ ਵਿੱਚ ਅੱਗ ਵਰਗੀ ਤਪਸ਼ ਹੁੰਦੀ ਹੈ, ਅਤੇ ਉਸ ਵਿੱਚ ਬੱਚੇ ਨੂੰ ਪ੍ਰਭੂ ਬਚਾਈ ਰੱਖਦਾ ਹੈ।",
+   "en": "The fire of the womb: it was believed that there is a heat like fire in the mother's womb, and that God keeps the child safe in it.",
+   "facts": [
+    {
+     "fact": "God keeps the child safe in the fire of the womb",
+     "type": "commentary",
+     "source": "Darpan, Ang 398 (the meaning of ਰਾਖਨਹਾਰੁ ਅਪਾਰੁ ਰਾਖੈ ਅਗਨਿ ਮਾਹਿ); Faridkot Teeka, Ang 398-399 (ਗਰਭ ਅਗਨੀ)",
+     "check": null
+    },
+    {
+     "fact": "the fire of the belly (jathar agni) in which the child lives and is saved",
+     "type": "scripture",
+     "source": "Guru Granth Sahib, Ang 337 (ਤਉ ਜਠਰ ਅਗਨਿ ਮਹਿ ਰਹਤਾ) and Ang 1084 (ਗਰਭ ਅਗਨਿ ਮਹਿ ਜਿਨਹਿ ਉਬਾਰਿਆ); Darpan, Ang 337 (word note on ਜਠਰ ਅਗਨਿ)",
+     "check": null
+    }
+   ]
+  }
+ },
+ "checked": false
+}
