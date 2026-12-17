@@ -7,8 +7,8 @@
   ],
   "381.2": [
    {
-    "pa": "ਦੇਵੀ-ਦੇਵਤਿਆਂ ਦੇ ਭਗਤ ਮੂਰਤੀ ਅੱਗੇ ਸਾਜ਼ਾਂ ਨਾਲ ਨੱਚਦੇ ਸਨ। ਰਬਾਬ ਤਾਰਾਂ ਵਾਲਾ ਸਾਜ਼ ਹੈ, ਪਖਾਵਜ ਇੱਕ ਤਰ੍ਹਾਂ ਦਾ ਢੋਲ, ਤੇ ਤਾਲ ਛੈਣੇ ਹਨ।",
-    "en": "Devotees of the gods used to dance before them in worship, to instruments. The rebab is a stringed instrument, the pakhavaj a kind of drum, and the taal a pair of cymbals.",
+    "pa": "ਦੇਵੀ-ਦੇਵਤਿਆਂ ਦੇ ਭਗਤ ਪੂਜਾ ਵੇਲੇ ਉਹਨਾਂ ਅੱਗੇ ਸਾਜ਼ਾਂ ਨਾਲ ਨੱਚਦੇ ਸਨ। ਰਬਾਬ ਤਾਰਾਂ ਵਾਲਾ ਸਾਜ਼ ਹੈ, ਅਤੇ ਪਖਾਵਜ ਇੱਕ ਤਰ੍ਹਾਂ ਦਾ ਢੋਲ।",
+    "en": "Devotees of the gods danced before them in worship, to the music of instruments. The rebab is a stringed instrument, the pakhavaj a kind of drum.",
     "from": [
      0
     ],
@@ -17,19 +17,21 @@
       "fact": "devotees of gods and goddesses dance before them while worshipping",
       "type": "commentary",
       "source": "Darpan, Ang 381 (meaning of the Rahao)",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "the rebab is an instrument that sounds like the plucked sitar; the pakhavaj keeps the beat; taal is cymbals",
+      "fact": "the rebab is an instrument that sounds like the plucked sitar; the pakhavaj is the pair of drums that keeps the beat",
       "type": "commentary",
-      "source": "Santhya, pothi 5, Ang 381, shabad 43 (word notes on ਰਬਾਬੁ, ਪਖਾਵਜ, ਤਾਲ); Darpan, Ang 381 (ਪਖਾਵਜ, ਤਾਲ)",
-      "check": null
+      "source": "Santhya, pothi 5, Ang 381, shabad 43 (word notes on ਰਬਾਬੁ, ਪਖਾਵਜ); Darpan, Ang 381 (ਪਖਾਵਜ)",
+      "check": "corrected",
+      "was": "the cymbals are named in the meaning itself; left out of the footnote"
      },
      {
-      "fact": "pakhavaj: a kind of drum; taal: a pair of cymbals",
+      "fact": "pakhavaj: a kind of drum",
       "type": "language",
-      "source": "Platts, पखावज, ताल",
-      "check": null
+      "source": "Platts, पखावज",
+      "check": "corrected",
+      "was": "the cymbals are left out of the footnote"
      }
     ]
    },
@@ -49,7 +51,7 @@
       "fact": "the images are not to be taken literally; each is the changed state of one whom the Guru gave the Amrit of the Naam",
       "type": "commentary",
       "source": "Darpan, Ang 381; Santhya, pothi 5, Ang 381, shabad 44 (its explanation); Faridkot Teeka, Ang 381 (the introduction to the shabad)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -74,17 +76,24 @@
   ],
   "385.2": [
    {
-    "pa": "ਇੱਥੇ ਬਾਗ਼ ਇਹ ਦੁਨੀਆ ਹੈ, ਰੁੱਖ-ਬੂਟੇ ਸਾਰੇ ਜੀਵ ਹਨ, ਅਤੇ ਮਾਲੀ ਕਰਤਾਰ ਹੈ। ਜ਼ਹਿਰ ਦੇ ਕੁੰਡ ਮਾਇਆ ਦਾ ਮੋਹ ਹਨ।",
-    "en": "Here the garden is the world, its trees and plants are all living beings, and the Gardener is the Creator. The pools of poison are attachment to Maya.",
+    "pa": "ਇੱਥੇ ਬਾਗ਼ ਇਹ ਦੁਨੀਆ ਹੈ, ਰੁੱਖ-ਬੂਟੇ ਜੀਵ ਹਨ, ਅਤੇ ਮਾਲੀ ਕਰਤਾਰ ਹੈ। ਜ਼ਹਿਰ ਦੇ ਕੁੰਡ ਦਰਪਣ ਅਨੁਸਾਰ ਮਾਇਆ ਦਾ ਮੋਹ ਹਨ, ਅਤੇ ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਮਾੜੀ ਸੰਗਤ।",
+    "en": "Here the garden is the world, its trees and plants are living beings, and the Gardener is the Creator. The pools of poison are attachment to Maya by the Darpan, bad company by the Faridkot Teeka.",
     "from": [
      0
     ],
     "facts": [
      {
-      "fact": "the garden is the world, the trees and plants living beings, the gardener the Creator, the springs of poison attachment to Maya",
+      "fact": "the garden is the world, the trees and plants living beings, the gardener the Creator",
       "type": "commentary",
-      "source": "Darpan, Ang 385 (on ਏਕੁ ਬਗੀਚਾ)",
-      "check": null
+      "source": "Darpan, Ang 385, and Faridkot Teeka, Ang 385 (both on ਏਕੁ ਬਗੀਚਾ and ਏਕੈ ਮਾਲੀ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the pools of poison are attachment to Maya by the Darpan, people of bad company by the Faridkot Teeka",
+      "type": "commentary",
+      "source": "Darpan, Ang 385, and Faridkot Teeka, Ang 385 (on ਬਿਖੂਆ ਕੇ ਕੁੰਟਾ)",
+      "check": "corrected",
+      "was": "the Darpan's reading alone, not named as its own"
      }
     ]
    }
@@ -92,29 +101,6 @@
   "385.5": [
    {
     "key": "neesan"
-   }
-  ],
-  "386.3": [
-   {
-    "pa": "ਤੰਤਰ ਅਤੇ ਮੰਤਰ: ਟੂਣੇ ਅਤੇ ਜਾਦੂ ਦੇ ਬੋਲ, ਜਿਨ੍ਹਾਂ ਨਾਲ ਲੋਕ ਦੂਜਿਆਂ ਦਾ ਬੁਰਾ ਕਰਨਾ ਜਾਂ ਆਪਣਾ ਕੰਮ ਕੱਢਣਾ ਚਾਹੁੰਦੇ ਸਨ।",
-    "en": "Tantra and mantra: charms and spells by which people sought to harm others or to get what they wanted.",
-    "from": [
-     0
-    ],
-    "facts": [
-     {
-      "fact": "ਤੰਤੁ is a charm (toona) and ਮੰਤੁ a mantra; people used them to wish others ill",
-      "type": "commentary",
-      "source": "Darpan, Ang 386 (on ਤੰਤੁ ਮੰਤੁ, and the meaning of stanza 4)",
-      "check": null
-     },
-     {
-      "fact": "tantra: a charm or spell, and a magical or mystical formulary, held to give superhuman power",
-      "type": "language",
-      "source": "Monier-Williams, तन्त्र; Platts, तन्त्र",
-      "check": null
-     }
-    ]
    }
   ],
   "386.5": [
@@ -143,9 +129,6 @@
     "from": [
      0
     ]
-   },
-   {
-    "key": "saringpani"
    }
   ],
   "390.4": [
@@ -160,15 +143,15 @@
       "fact": "from this shabad (82) to shabad 90 there are nine whose every stanza has two tuks",
       "type": "commentary",
       "source": "Darpan, Ang 390 (the note after the shabad)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "390.5": [
    {
-    "pa": "ਇਸ ਸ਼ਬਦ ਵਿੱਚ 'ਅਸੀਂ' ਜੀਵ ਹਾਂ, ਜੋ ਪ੍ਰਭੂ ਦੀ ਹੀ ਅੰਸ਼ (ਹਿੱਸਾ) ਹਨ। ਇਸੇ ਲਈ ਜੋ ਗੱਲ ਉਸ ਬਾਰੇ ਸੱਚ ਹੈ, ਉਹ ਸਾਡੇ ਬਾਰੇ ਵੀ ਸੱਚ ਹੈ।",
-    "en": "In this shabad 'we' are the souls, who are a part of God himself. That is why what is true of him is true of us too.",
+    "pa": "ਟੀਕਿਆਂ ਅਨੁਸਾਰ ਇਸ ਸ਼ਬਦ ਵਿੱਚ 'ਅਸੀਂ' ਜੀਵ ਹਾਂ, ਜੋ ਪ੍ਰਭੂ ਤੋਂ ਵੱਖਰੇ ਨਹੀਂ। ਇਸੇ ਲਈ ਜੋ ਗੱਲ ਉਸ ਬਾਰੇ ਸੱਚ ਹੈ, ਉਹ ਸਾਡੇ ਬਾਰੇ ਵੀ ਸੱਚ ਹੈ।",
+    "en": "By the commentaries, the 'we' of this shabad are the souls, which are not separate from God. That is why what is true of him is true of us too.",
     "from": [
      0
     ],
@@ -177,13 +160,14 @@
       "fact": "ਹਮ is we, the souls, a part of him; the soul has no being apart from God",
       "type": "commentary",
       "source": "Darpan, Ang 391 (word note on ਹਮ, and the meaning of stanza 1)",
-      "check": null
+      "check": "corrected",
+      "was": "the footnote gave the commentaries' reading without naming it as theirs"
      },
      {
       "fact": "the shabad shows that the soul and God are not separate",
       "type": "commentary",
       "source": "Faridkot Teeka, Ang 390-391 (the introduction to the shabad)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -193,8 +177,8 @@
     "key": "three-gunas"
    },
    {
-    "pa": "ਅਗਰਕ: ਮਾਲਕ ਦੇ ਅੱਗੇ-ਅੱਗੇ ਤੁਰਨ ਵਾਲੇ ਵੱਡੇ ਨੌਕਰ। ਟੀਕਿਆਂ ਅਨੁਸਾਰ ਮਾਇਆ ਦੇ ਇਹ ਨੌਕਰ ਕਾਮ, ਕ੍ਰੋਧ ਵਰਗੇ ਵਿਕਾਰ ਹਨ।",
-    "en": "Chief attendants (agarak): the head servants who walk ahead of their master. By the commentaries, these servants of Maya are lust, anger and the other vices.",
+    "pa": "ਟੀਕਿਆਂ ਅਨੁਸਾਰ ਮਾਇਆ ਦੇ ਇਹ ਮੁਸਾਹਿਬ (ਅੱਗੇ-ਅੱਗੇ ਤੁਰਨ ਵਾਲੇ ਨੌਕਰ) ਕਾਮ, ਕ੍ਰੋਧ ਵਰਗੇ ਵਿਕਾਰ ਹਨ।",
+    "en": "By the commentaries, these attendants of Maya are lust, anger and the other vices.",
     "from": [
      0
     ],
@@ -203,21 +187,22 @@
       "fact": "ਅਗਰਕ are those who walk ahead, headmen, courtiers",
       "type": "commentary",
       "source": "Darpan, Ang 392 (word note on ਅਗਰਕ)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "they stand for the vices, lust and the rest",
       "type": "commentary",
-      "source": "Santhya, pothi 5, Ang 392, shabad 87 (word note on ਅਗਰਕ); Darpan, Ang 392 (ਕਾਮਾਦਿਕ ਮੁਸਾਹਬ, meaning of stanza 4); Faridkot Teeka, Ang 392 (the introduction: ਮਾਇਆ ਔ ਕਾਮਾਦਿਕੋਂ)",
-      "check": null
+      "source": "Santhya, pothi 5, Ang 392, shabad 87 (word note on ਅਗਰਕ); Darpan, Ang 392 (meaning of stanza 3); Faridkot Teeka, Ang 392 (on ਅਗਰਕ ਉਸ ਕੇ)",
+      "check": "corrected",
+      "was": "the Faridkot Teeka says it at the line itself, not only in its introduction"
      }
     ]
    }
   ],
   "392.2": [
    {
-    "pa": "ਕਉਲਾ (ਕਮਲਾ): ਧਨ ਦੀ ਦੇਵੀ ਲਕਸ਼ਮੀ ਦਾ ਨਾਂ; ਇੱਥੇ ਮਤਲਬ ਮਾਇਆ ਹੈ।",
-    "en": "Kaula (Kamala): a name of Lakshmi, the goddess of wealth; here it means Maya.",
+    "pa": "ਕਉਲਾ (ਕਮਲਾ): ਧਨ ਦੀ ਦੇਵੀ ਲਕਸ਼ਮੀ ਦਾ ਨਾਂ।",
+    "en": "Kaula (Kamala): a name of Lakshmi, the goddess of wealth.",
     "from": [
      0
     ],
@@ -226,13 +211,7 @@
       "fact": "Kamala is a name of Lakshmi, and also means wealth",
       "type": "language",
       "source": "Monier-Williams, कमला; Apte, कमला",
-      "check": null
-     },
-     {
-      "fact": "ਕਉਲਾ here is Maya",
-      "type": "commentary",
-      "source": "Darpan, Ang 392 (word note on ਕਉਲਾ)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -245,43 +224,45 @@
     ]
    },
    {
-    "pa": "ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਅੰਮ੍ਰਿਤਸਰ ਦੇ ਸਰੋਵਰ ਕੋਲ ਸਾਲਗਰਾਮ ਪੂਜਦੇ ਇੱਕ ਬ੍ਰਾਹਮਣ ਨੇ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੂੰ ਪੁੱਛਿਆ ਕਿ ਤੁਸੀਂ ਇਸ ਨੂੰ ਮੱਥਾ ਕਿਉਂ ਨਹੀਂ ਟੇਕਿਆ। ਇਹ ਸ਼ਬਦ ਉਸ ਦਾ ਜਵਾਬ ਹੈ। ਘੰਟਾ, ਚੌਰ, ਧੂਪ ਅਤੇ ਮੂਰਤੀ ਦਾ ਡੱਬਾ (ਸੰਪਟ) ਉਸੇ ਪੂਜਾ ਦੀਆਂ ਚੀਜ਼ਾਂ ਹਨ।",
-    "en": "By the Faridkot Teeka, a Brahmin worshipping a Salagram beside the sarovar at Amritsar asked Guru Arjan Dev Ji why he had not bowed to it, and this shabad is the answer. The bell, the fly-whisk, the incense and the casket that holds the image are the things of that worship.",
+    "pa": "ਟੀਕਿਆਂ ਅਨੁਸਾਰ ਗੁਰੂ ਜੀ ਇਹ ਗੱਲ ਸਾਲਗਰਾਮ ਪੂਜਣ ਵਾਲੇ ਨੂੰ ਕਹਿ ਰਹੇ ਹਨ। ਘੰਟਾ, ਚੌਰ, ਧੂਪ ਅਤੇ ਮੂਰਤੀ ਰੱਖਣ ਵਾਲਾ ਡੱਬਾ ਉਸੇ ਪੂਜਾ ਦੀਆਂ ਚੀਜ਼ਾਂ ਹਨ।",
+    "en": "By the commentaries, the Guru says this to a worshipper of the Salagram. The bell, the fly-whisk, the incense and the casket in which the image is kept are the things of that worship.",
     "facts": [
      {
-      "fact": "a Brahmin was worshipping a Salagram by Baba Buddha's ber tree at Amritsar; he asked the Guru, who was walking round the sarovar, why he did not honour it, and the shabad was the answer",
-      "type": "tradition",
-      "source": "Faridkot Teeka, Ang 393 (the introduction to the shabad)",
-      "check": null
-     },
-     {
-      "fact": "the shabad is spoken to a pandit, or to some Vaishnav who held that an image should be worshipped",
+      "fact": "the shabad is spoken to one who worships the Salagram or holds that it should be worshipped: a pandit (Darpan), some Vaishnav (Santhya), a Brahmin (Faridkot Teeka)",
       "type": "commentary",
-      "source": "Darpan, Ang 393; Santhya, pothi 5, Ang 393, shabad 90 (its explanation)",
-      "check": null
+      "source": "Darpan, Ang 393; Santhya, pothi 5, Ang 393, shabad 90 (its explanation); Faridkot Teeka, Ang 393 (the introduction to the shabad)",
+      "check": "corrected",
+      "was": "the meeting beside the sarovar at Amritsar, told by the Faridkot Teeka alone and not needed for the lines"
      },
      {
       "fact": "a thakur's temple has a bell and the rest of the things of worship; the sampat is the box in which the thakurs are kept",
       "type": "commentary",
-      "source": "Faridkot Teeka, Ang 393 (before ਘੰਟਾ ਜਾ ਕਾ ਸੁਨੀਐ); Darpan, Ang 393 (word note on ਸੰਪਟੁ)",
-      "check": null
+      "source": "Faridkot Teeka, Ang 393 (before ਘੰਟਾ ਜਾ ਕਾ ਸੁਨੀਐ); Darpan, Ang 393 (word note on ਸੰਪਟੁ, and the meanings of stanzas 2 and 3)",
+      "check": "confirmed"
      }
     ]
    }
   ],
   "393.2": [
    {
-    "pa": "ਇੱਥੇ ਰਾਹ ਜ਼ਿੰਦਗੀ ਦਾ ਸਫ਼ਰ ਹੈ। ਪਾਣੀ ਭਰਨ ਵਾਲੀ ਵਿਕਾਰਾਂ ਵਿੱਚ ਫਸੀ ਜਿੰਦ ਹੈ, ਲਾਲਚੀ ਮਸੂਲੀਏ ਜਮਦੂਤ ਹਨ, ਅਤੇ ਕਾਫ਼ਲੇ ਉਹ ਲੋਕ ਹਨ ਜੋ ਆਪਣੇ ਮਾੜੇ ਕੰਮਾਂ ਕਰ ਕੇ ਦੁਖੀ ਹਨ।",
-    "en": "Here the road is the journey of life. The water-carrier is a soul caught in vices, the greedy toll-collectors are Jam's messengers, and the caravans are people suffering for their bad deeds.",
+    "pa": "ਲਾਲਚੀ ਮਸੂਲੀਏ ਜਮਦੂਤ ਹਨ। ਦਰਪਣ ਅਨੁਸਾਰ ਰਾਹ ਜ਼ਿੰਦਗੀ ਦਾ ਸਫ਼ਰ ਹੈ, ਅਤੇ ਪਾਣੀ ਭਰਨ ਵਾਲੀ ਵਿਕਾਰਾਂ ਵਿੱਚ ਫਸੀ ਜਿੰਦ। ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਤੇ ਸੰਥਿਆ ਅਨੁਸਾਰ ਇਹ ਮਰਨ ਤੋਂ ਬਾਅਦ ਜਮ ਦਾ ਰਾਹ ਹੈ, ਜਿੱਥੇ ਬੰਦੇ ਦੇ ਚੰਗੇ ਕੰਮਾਂ ਦਾ ਫਲ ਲੁੱਟਿਆ ਜਾਂਦਾ ਹੈ ਅਤੇ ਕਾਫ਼ਲੇ ਨਰਕ ਦੀ ਅੱਗ ਵਿੱਚ ਸੜਦੇ ਹਨ।",
+    "en": "The greedy toll-collectors are Jam's messengers. By the Darpan, the road is the journey of life, and the water-carrier a soul caught in vices. By the Faridkot Teeka and the Santhya, it is Jam's road after death, where a person is robbed of the merit of his good deeds, and the caravans burn in hell.",
     "from": [
      0
     ],
     "facts": [
      {
-      "fact": "the water-carrier is the soul-bride caught in the vices, the toll-collectors Jam's, who call to account for bad deeds, the caravans souls suffering for what they did, the road the journey of life",
+      "fact": "the road is the journey of life, the water-carrier the soul-bride caught in the vices, the toll-collectors Jam's",
       "type": "commentary",
-      "source": "Darpan, Ang 393 (on ਜਿਹ ਪੈਡੈ ਲੂਟੀ ਪਨਿਹਾਰੀ)",
-      "check": null
+      "source": "Darpan, Ang 393 (word notes, and the meanings of stanzas 1 and 2)",
+      "check": "corrected",
+      "was": "the Darpan's reading alone, not named as its own"
+     },
+     {
+      "fact": "it is Jam's road after death: there the good deeds done for reward are taken from a person, and the crowds are heated in the fire of hell",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 393 (on ਜਿਹ ਪੈਡੈ ਲੂਟੀ ਪਨਿਹਾਰੀ and ਜਹ ਆਵਟੇ); Santhya, pothi 5, Ang 393, shabad 91 (its explanation, which also takes the toll-collectors for Jam's)",
+      "check": "confirmed"
      }
     ]
    },
@@ -302,8 +283,8 @@
   ],
   "394.3": [
    {
-    "pa": "ਸੌਂਕਣ: ਪਤੀ ਦੀ ਦੂਜੀ ਪਤਨੀ। ਇੱਥੇ ਸੌਂਕਣ ਮਾਇਆ ਹੈ, ਜੋ ਦਿਲ ਦਾ ਘਰ ਮੱਲ ਕੇ ਜਿੰਦ ਨੂੰ ਪਤੀ-ਪ੍ਰਭੂ ਨਾਲ ਮਿਲਣ ਨਹੀਂ ਦਿੰਦੀ।",
-    "en": "The co-wife (saukan): a husband's other wife. Here she is Maya, who takes over the house of the heart and keeps the soul from meeting God, her Husband.",
+    "pa": "ਸੌਂਕਣ: ਪਤੀ ਦੀ ਦੂਜੀ ਪਤਨੀ। ਟੀਕਿਆਂ ਅਨੁਸਾਰ ਇੱਥੇ ਸੌਂਕਣ ਮਾਇਆ ਹੈ, ਜਾਂ ਮਾਇਆ ਵਾਲੀ ਮਾੜੀ ਮੱਤ, ਜੋ ਜਿੰਦ ਨੂੰ ਪਤੀ-ਪ੍ਰਭੂ ਨਾਲ ਮਿਲਣ ਨਹੀਂ ਦਿੰਦੀ।",
+    "en": "The co-wife (saukan): a husband's other wife. By the commentaries she is Maya, or the wrong thinking that Maya brings, which keeps the soul from meeting God, her Husband.",
     "from": [
      0
     ],
@@ -312,13 +293,14 @@
       "fact": "saukan: one's husband's other wife",
       "type": "language",
       "source": "Platts, सौत; Santhya, pothi 5, Ang 394 (word note on ਸਉਕਨਿ)",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "the co-wife here is Maya, who sits in the heart and bars the meeting with the Husband",
+      "fact": "the co-wife is Maya, who bars the meeting with the Husband (Darpan); bad understanding (Faridkot Teeka); the mind's Maya-bound clever ways (Santhya)",
       "type": "commentary",
-      "source": "Darpan, Ang 394 (word note on ਸਉਕਨਿ, and the meaning of stanza 1)",
-      "check": null
+      "source": "Darpan, Ang 394 (word note on ਸਉਕਨਿ, and the meaning of stanza 1); Faridkot Teeka, Ang 394 (on ਸਉਕਨਿ ਘਰ ਕੀ); Santhya, pothi 5, Ang 394, shabad 95 (its introduction)",
+      "check": "corrected",
+      "was": "the Darpan's reading alone, not named as its own"
      }
     ]
    }
@@ -335,7 +317,7 @@
       "fact": "the woman is Maya",
       "type": "commentary",
       "source": "Darpan, Ang 394 (ਮਾਇਆ-ਇਸਤ੍ਰੀ, meanings of stanzas 1 and 2)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -351,8 +333,8 @@
   ],
   "396.1": [
    {
-    "pa": "ਪਰੰਪਰਾ ਅਨੁਸਾਰ ਇਹ ਸ਼ਬਦ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੇ ਆਪਣੇ ਪੁੱਤਰ ਹਰਿਗੋਬਿੰਦ ਜੀ (ਬਾਅਦ ਵਿੱਚ ਛੇਵੇਂ ਗੁਰੂ) ਦੇ ਜਨਮ ਤੇ ਉਚਾਰਿਆ। ਜਨਮ ੧੫੯੫ ਵਿੱਚ ਅੰਮ੍ਰਿਤਸਰ ਕੋਲ ਵਡਾਲੀ ਪਿੰਡ ਵਿੱਚ ਹੋਇਆ ਸੀ। ਦਰਪਣ ਅਨੁਸਾਰ ਪੁੱਤਰ ਜੰਮਣ ਦੀ ਖ਼ੁਸ਼ੀ ਇੱਥੇ ਗੁਰੂ ਦੀ ਸ਼ਰਨ ਤੋਂ ਮਿਲਦੇ ਸੁਖ ਦੀ ਮਿਸਾਲ ਹੈ।",
-    "en": "By tradition Guru Arjan Dev Ji spoke this shabad at the birth of his son Hargobind, later the Sixth Guru, in 1595 at Wadali, a village near Amritsar. By the Darpan, the joy of a son's birth is here a picture of the peace found in the Guru's refuge.",
+    "pa": "ਪਰੰਪਰਾ ਅਨੁਸਾਰ ਇਹ ਸ਼ਬਦ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੇ ਆਪਣੇ ਪੁੱਤਰ ਹਰਿਗੋਬਿੰਦ ਜੀ (ਬਾਅਦ ਵਿੱਚ ਛੇਵੇਂ ਗੁਰੂ) ਦੇ ਜਨਮ ਤੇ ਉਚਾਰਿਆ, ਜੋ ੧੫੯੫ ਵਿੱਚ ਅੰਮ੍ਰਿਤਸਰ ਕੋਲ ਵਡਾਲੀ ਵਿੱਚ ਹੋਇਆ। ਦਰਪਣ ਅਨੁਸਾਰ ਪੁੱਤਰ ਜੰਮਣ ਦੀ ਖ਼ੁਸ਼ੀ ਇੱਥੇ ਗੁਰੂ ਦੀ ਸ਼ਰਨ ਤੋਂ ਮਿਲਦੇ ਸੁਖ ਦੀ ਮਿਸਾਲ ਹੈ।",
+    "en": "By tradition Guru Arjan Dev Ji spoke this shabad at the birth of his son Hargobind, later the Sixth Guru, in 1595 at Wadali, near Amritsar. By the Darpan, the joy of a son's birth is here a picture of the peace found in the Guru's refuge.",
     "from": [
      0
     ],
@@ -361,31 +343,19 @@
       "fact": "the shabad was spoken at Wadali when Guru Hargobind was born and the Sikhs came with congratulations",
       "type": "tradition",
       "source": "Faridkot Teeka, Ang 396 (the introduction to the shabad); Santhya, pothi 5, Ang 396, shabad 101 (its explanation)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Guru Hargobind, the only son of Guru Arjan Dev Ji, was born on 19 June 1595 at Wadali near Amritsar",
       "type": "history",
       "source": "https://eos.learnpunjabi.org/HARGOBIND%20GURU%20(1595-1644).html ; https://sgpc.net/?p=310",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the joy of a son's birth is used as an illustration of the peace received from the Guru's refuge",
       "type": "commentary",
       "source": "Darpan, Ang 396 (the note after the word meanings)",
-      "check": null
-     }
-    ]
-   },
-   {
-    "pa": "ਸੰਥਿਆ ਅਨੁਸਾਰ ਸਖੀਆਂ ਗੁਰੂ ਅਮਰਦਾਸ ਜੀ ਦੀ ਬਾਣੀ ਅਨੰਦੁ ਗਾਉਂਦੀਆਂ ਹਨ, ਜੋ ਸਿੱਖ ਖ਼ੁਸ਼ੀ ਦੇ ਮੌਕਿਆਂ ਤੇ, ਖ਼ਾਸ ਕਰ ਕੇ ਬੱਚੇ ਦੇ ਜਨਮ ਤੇ, ਗਾਉਂਦੇ ਸਨ।",
-    "en": "By the Santhya, what the companions sing is the Bani Anand of Guru Amar Das Ji, which Sikhs sang at times of joy, above all at the birth of a child.",
-    "facts": [
-     {
-      "fact": "ਗੁਰਬਾਣੀ ਸਖੀ ਅਨੰਦੁ ਗਾਵੈ is of the Anand of Guru Amar Das Ji, which had come to be sung among Sikhs on happy occasions, especially a child's birth",
-      "type": "commentary",
-      "source": "Santhya, pothi 5, Ang 396, shabad 101 (its explanation of stanza 2)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -414,8 +384,8 @@
     ]
    },
    {
-    "pa": "ਪਾਨ ਦਾ ਬੀੜਾ: ਮਸਾਲੇ ਪਾ ਕੇ ਲਪੇਟਿਆ ਪਾਨ ਦਾ ਪੱਤਾ। ਵਿਆਹੀ ਔਰਤ ਸੁਰਮੇ, ਫੁੱਲਾਂ ਤੇ ਗਹਿਣਿਆਂ ਨਾਲ ਪਤੀ ਲਈ ਸ਼ਿੰਗਾਰ ਕਰਦੀ ਤਾਂ ਪਾਨ ਵੀ ਚੱਬਦੀ ਸੀ।",
-    "en": "Betel (paan): a leaf folded round spices and chewed. When a wife adorned herself for her husband with kohl, flowers and ornaments, she chewed paan too.",
+    "pa": "ਪਾਨ ਦਾ ਬੀੜਾ: ਮਸਾਲੇ ਪਾ ਕੇ ਲਪੇਟਿਆ ਪਾਨ ਦਾ ਪੱਤਾ। ਵਿਆਹੀ ਔਰਤ ਪਤੀ ਲਈ ਸੁਰਮੇ, ਫੁੱਲਾਂ ਤੇ ਗਹਿਣਿਆਂ ਨਾਲ ਸ਼ਿੰਗਾਰ ਕਰਦੀ ਤਾਂ ਪਾਨ ਵੀ ਚੱਬਦੀ ਸੀ।",
+    "en": "Betel (paan): a leaf chewed with spices. A wife who adorned herself for her husband with kohl, flowers and ornaments chewed paan too.",
     "from": [
      0
     ],
@@ -424,27 +394,27 @@
       "fact": "ਤੰਬੋਲਾ is a folded paan; it is named here among the adornments for the Husband",
       "type": "commentary",
       "source": "Darpan, Ang 400 (word note on ਤੰਬੋਲਾ, and the meaning of stanza 2)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "paan is counted with kohl, flowers, bangles and ornaments in a wife's adornment for her husband",
       "type": "scripture",
       "source": "Guru Granth Sahib, Ang 788 (ਕਾਜਲ ਫੂਲ ਤੰਬੋਲ ਰਸੁ ਲੇ ਧਨ ਕੀਆ ਸੀਗਾਰੁ) and Ang 737 (ਅੰਮ੍ਰਿਤ ਨਾਮੁ ਤੰਬੋਲੁ ਮੁਖਿ ਖਾਇਆ)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "betel: an aromatic leaf chewed with areca-nut, catechu and spices",
       "type": "language",
       "source": "Monier-Williams, ताम्बूल",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "400.4": [
    {
-    "pa": "ਗ੍ਰਹਿ: ਜੋਤਸ਼ ਦੇ ਨੌਂ ਗ੍ਰਹਿ, ਜਿਨ੍ਹਾਂ ਨੂੰ ਬੰਦੇ ਦੇ ਦੁੱਖ-ਸੁਖ ਦਾ ਕਾਰਨ ਮੰਨਿਆ ਜਾਂਦਾ ਸੀ। ਸਗੁਨ ਤੇ ਅਪਸਗੁਨ: ਚੰਗੀ ਜਾਂ ਮਾੜੀ ਗੱਲ ਹੋਣ ਦੀਆਂ ਨਿਸ਼ਾਨੀਆਂ, ਜਿਨ੍ਹਾਂ ਨੂੰ ਵੇਖ ਕੇ ਲੋਕ ਕੰਮ ਕਰਦੇ ਸਨ।",
-    "en": "The planets: the nine planets of astrology, which were held to bring people sorrow and happiness. Omens: signs that something good or bad would happen, which people looked for before they did a thing.",
+    "pa": "ਗ੍ਰਹਿ: ਜੋਤਸ਼ ਦੇ ਨੌਂ ਗ੍ਰਹਿ, ਜਿਨ੍ਹਾਂ ਨੂੰ ਬੰਦੇ ਦੇ ਦੁੱਖ-ਸੁਖ ਦਾ ਕਾਰਨ ਮੰਨਿਆ ਜਾਂਦਾ ਸੀ। ਸ਼ਗਨ: ਚੰਗੀ ਜਾਂ ਮਾੜੀ ਗੱਲ ਹੋਣ ਦੀਆਂ ਨਿਸ਼ਾਨੀਆਂ, ਜੋ ਲੋਕ ਕੰਮ ਸ਼ੁਰੂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਵੇਖਦੇ ਸਨ।",
+    "en": "The nine planets of astrology were held to bring people sorrow and happiness. Omens: signs of something good or bad to come, which people looked for before they began a thing.",
     "from": [
      0
     ],
@@ -453,19 +423,19 @@
       "fact": "ਗਰਹ are the nine planets, whose troubles the Guru has removed",
       "type": "commentary",
       "source": "Darpan, Ang 400 (word note on ਗਰਹ, and the meaning of stanza 1)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "astrologers judge people's sorrow and happiness from Rahu, Ketu and the other planets; sagun and apsagun are signs of a good or bad happening to come",
       "type": "commentary",
       "source": "Santhya, pothi 5, Ang 400, shabad 120 (word notes on ਗਰਹ and ਸਗੁਨ ਅਪਸਗੁਨ)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "people looked for good omens before an undertaking",
       "type": "commentary",
       "source": "Santhya, pothi 1, Ang 48 (on ਸਉਣ)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -486,16 +456,28 @@
     ]
    },
    {
-    "pa": "ਗਿਣਤੀ ਵਿੱਚ: ਦਰਪਣ ਅਨੁਸਾਰ ਹਰ ਬੰਦੇ ਨੂੰ ਗਿਣੇ ਹੋਏ ਸਾਹ ਮਿਲੇ ਹਨ। ਉਹ ਮੁੱਕ ਜਾਣ ਤਾਂ ਜ਼ਿੰਦਗੀ ਮੁੱਕ ਜਾਂਦੀ ਹੈ।",
-    "en": "By count: by the Darpan, each person has been given a fixed number of breaths, and when they run out life is over.",
+    "pa": "ਗਿਣਤੀ ਵਿੱਚ (ਲੇਖੈ): ਦਰਪਣ ਅਨੁਸਾਰ ਹਰ ਬੰਦੇ ਨੂੰ ਗਿਣੇ ਹੋਏ ਸਾਹ ਮਿਲੇ ਹਨ, ਜੋ ਅਖ਼ੀਰ ਮੁੱਕ ਜਾਂਦੇ ਹਨ। ਸੰਥਿਆ ਅਨੁਸਾਰ ਇਹ ਸਾਡੇ ਕੰਮਾਂ ਦਾ ਲੇਖਾ ਹੈ, ਜਿਸ ਤੋਂ ਅੱਗੇ ਦੁੱਖ ਜਾਂ ਸੁਖ ਮਿਲਦਾ ਹੈ।",
+    "en": "By count (lekhai): the Darpan reads this as the fixed number of breaths each person is given, which runs out in the end; the Santhya, as the account of what we do, which later brings us sorrow or joy.",
     "facts": [
      {
       "fact": "ਲੇਖੈ means within the counted, allotted breaths, which run out in the end",
       "type": "commentary",
       "source": "Darpan, Ang 401-402 (word note on ਲੇਖੈ, and the meanings of stanzas 2 and 4)",
-      "check": null
+      "check": "corrected",
+      "was": "the Darpan's reading was given without the Santhya's, which differs"
+     },
+     {
+      "fact": "walking, sitting and breathing are in the account: what a being does is not wiped away, and later becomes the cause of sorrow or joy",
+      "type": "commentary",
+      "source": "Santhya, pothi 5, Ang 402, shabad 123 (the meaning of stanza 4, and its explanation)",
+      "check": "confirmed"
      }
     ]
+   }
+  ],
+  "396.3": [
+   {
+    "key": "kafi"
    }
   ]
  },
@@ -511,9 +493,15 @@
     "from": 0,
     "why": "the meaning says it: the last two lines have 'debauched' and 'addicted'; the rest is the derivation of a word the reader can tap"
    }
+  ],
+  "386.3": [
+   {
+    "from": 0,
+    "why": "the meaning says it: the Guru has given the Lord's Name as the charm and the mantra; the words are everyday ones"
+   }
   ]
  },
  "meaning_fixes": [],
  "new_shared": {},
- "checked": false
+ "checked": true
 }

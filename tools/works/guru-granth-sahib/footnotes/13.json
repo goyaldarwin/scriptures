@@ -5,20 +5,15 @@
     "key": "paras"
    },
    {
-    "pa": "ਬਾਵਨ ਅੱਖਰੀ (ਬਵੰਜਾ ਅੱਖਰ): ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦੀ ਉਹ ਬਾਣੀ (ਅੰਗ ੨੫੦-੨੬੨) ਜਿਸ ਦੀਆਂ ਪਉੜੀਆਂ ਇੱਕ-ਇੱਕ ਅੱਖਰ ਲੈ ਕੇ ਚੱਲਦੀਆਂ ਹਨ। ਇਹੀ ਸਲੋਕ ਉਸ ਦੇ ਸ਼ੁਰੂ ਵਿੱਚ ਵੀ ਹੈ।",
-    "en": "Bavan Akhri (\"fifty-two letters\"): the bani of Guru Arjan Dev Ji on Ang 250-262, whose pauris take up the letters of the alphabet one by one. This same salok also stands at its beginning.",
+    "pa": "ਬਾਵਨ ਅੱਖਰੀ (ਬਵੰਜਾ ਅੱਖਰ): ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦੀ ਉਹ ਬਾਣੀ ਜੋ ਅੰਗ ੨੫੦ ਤੋਂ ਸ਼ੁਰੂ ਹੋ ਕੇ ਇੱਥੇ ਪੂਰੀ ਹੁੰਦੀ ਹੈ। ਇਸ ਦੀਆਂ ਪਉੜੀਆਂ ਅੱਖਰਾਂ ਦੇ ਹਿਸਾਬ ਨਾਲ ਚੱਲਦੀਆਂ ਹਨ।",
+    "en": "Bavan Akhri (\"fifty-two letters\"): the bani of Guru Arjan Dev Ji that begins on Ang 250 and ends here. Its pauris go through the letters of the alphabet.",
     "facts": [
      {
-      "fact": "the bani is headed Gauri Bavan Akhri, Mahala 5, and runs from Ang 250 to 262, its pauris taking up letters in turn",
+      "fact": "the bani is headed Gauri Bavan Akhri, Mahala 5, and runs from Ang 250 to 262, its pauris going through the letters",
       "type": "scripture",
       "source": "guru-granth-sahib 250.1-262.1",
-      "check": null
-     },
-     {
-      "fact": "the same salok opens it",
-      "type": "scripture",
-      "source": "guru-granth-sahib 250.1",
-      "check": null
+      "check": "corrected",
+      "was": "\"one by one\": a letter can have more than one pauri, and the first and last pauris open with no letter in turn. The sentence that the salok also opens the bani was taken out: the last line of the meaning says it"
      }
     ]
    }
@@ -32,9 +27,6 @@
    }
   ],
   "297.1": [
-   {
-    "key": "three-gunas"
-   },
    {
     "key": "fourth-state"
    }
@@ -73,23 +65,6 @@
     "key": "ekadasi",
     "from": [
      0
-    ]
-   }
-  ],
-  "299.4": [
-   {
-    "pa": "ਪੰਚ ਭੂ ਆਤਮਾ: ਮਨ। ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਮਨ ਪੰਜ ਤੱਤਾਂ (ਮਿੱਟੀ, ਪਾਣੀ, ਅੱਗ, ਹਵਾ, ਆਕਾਸ਼) ਦੇ ਬਰੀਕ ਹਿੱਸੇ ਤੋਂ ਬਣਿਆ ਹੈ।",
-    "en": "Panch bhoo atma: the mind. It is held to be made from the fine part of the five elements: earth, water, fire, air and ether.",
-    "from": [
-     0
-    ],
-    "facts": [
-     {
-      "fact": "panch bhoo atma is the mind, made from the finer (sato) part of the five elements",
-      "type": "commentary",
-      "source": "Darpan, Ang 299 (word note on ਪੰਚ ਭੂ ਆਤਮਾ); Santhya, books/santhya/ocr/pothi-7.txt line 1509",
-      "check": null
-     }
     ]
    }
   ],
@@ -137,41 +112,10 @@
     "key": "robe-of-honour"
    }
   ],
-  "303.1": [
-   {
-    "key": "paras"
-   }
-  ],
-  "305.3": [
-   {
-    "pa": "ਟੀਕਿਆਂ ਅਨੁਸਾਰ ਇਹ ਗੋਇੰਦਵਾਲ ਦੇ ਇੱਕ ਤਪੇ ਬਾਰੇ ਹੈ। ਉਸ ਨੇ ਪਹਿਲਾਂ ਗੁਰੂ ਅਮਰਦਾਸ ਜੀ ਦਾ ਸੱਦਾ ਠੁਕਰਾ ਦਿੱਤਾ, ਪਰ ਪੈਸੇ ਵੰਡੇ ਜਾਣ ਬਾਰੇ ਸੁਣ ਕੇ ਉਸ ਦਾ ਮਨ ਲਲਚਾ ਗਿਆ। ਉਸ ਦੀ ਗੱਲ ਅੰਗ ੩੧੫ ਤੇ ਵੀ ਆਉਂਦੀ ਹੈ।",
-    "en": "By the commentaries this is about an ascetic (tapa) of Goindwal. He first turned down Guru Amar Das Ji's invitation, but was tempted when he heard that money was being given out. He comes up again on Ang 315.",
-    "facts": [
-     {
-      "fact": "the lines speak of the tapa who was jealous of Guru Amar Das Ji",
-      "type": "commentary",
-      "source": "Shabdarth, books/shabdarth/ocr/sgpc-1936-41.txt lines 34552-34560; Shabdarth, books/shabdarth/ocr/sgpc-2009-vol1.txt line 39096",
-      "check": null
-     },
-     {
-      "fact": "he did not accept the invitation to the feast for the baoli, and was tempted when the gift of money was shown",
-      "type": "commentary",
-      "source": "Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 39784-39797",
-      "check": null
-     },
-     {
-      "fact": "Ang 315 tells of him again",
-      "type": "scripture",
-      "source": "guru-granth-sahib 315.10",
-      "check": null
-     }
-    ]
-   }
-  ],
   "305.4": [
    {
-    "pa": "ਅੰਮ੍ਰਿਤ ਸਰ (ਅੰਮ੍ਰਿਤ ਦਾ ਸਰੋਵਰ): ਦਰਪਣ ਅਨੁਸਾਰ ਇੱਥੇ ਇਹ ਪ੍ਰਭੂ ਦਾ ਨਾਮ ਹੈ। ਸਿੱਖ ਪਹਿਲਾਂ ਪਾਣੀ ਨਾਲ ਨਹਾਉਂਦਾ ਹੈ, ਫਿਰ ਨਾਮ ਦੇ ਸਰੋਵਰ ਵਿੱਚ ਚੁੱਭੀ ਲਾਉਂਦਾ ਹੈ।",
-    "en": "Amrit sar (the pool of Amrit): by the Darpan, here it is God's Name. The Sikh first bathes in water, and then takes a dip in the pool of the Name.",
+    "pa": "ਅੰਮ੍ਰਿਤ ਸਰ (ਅੰਮ੍ਰਿਤ ਦਾ ਸਰੋਵਰ): ਦਰਪਣ ਅਨੁਸਾਰ ਇੱਥੇ ਇਹ ਪ੍ਰਭੂ ਦਾ ਨਾਮ ਹੈ; ਸ਼ਬਦਾਰਥ ਅਨੁਸਾਰ ਇਹ ਸਤਸੰਗ ਹੈ। ਸਿੱਖ ਪਹਿਲਾਂ ਪਾਣੀ ਨਾਲ ਨਹਾਉਂਦਾ ਹੈ, ਫਿਰ ਇਸ ਸਰੋਵਰ ਵਿੱਚ ਚੁੱਭੀ ਲਾਉਂਦਾ ਹੈ।",
+    "en": "Amrit sar (the pool of Amrit): by the Darpan, here it is God's Name; by the Shabdarth, it is the Sat Sangat. The Sikh first bathes in water, and then takes a dip in this pool.",
     "from": [
      0
     ],
@@ -180,48 +124,51 @@
       "fact": "amrit sar here is the pool of the Amrit of the Name, in which he dips after bathing",
       "type": "commentary",
       "source": "Darpan, Ang 305 (word note on ਅੰਮ੍ਰਿਤਸਰਿ, and the meaning)",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "it is the satsang, which is a pool of Amrit",
+      "type": "commentary",
+      "source": "Shabdarth, books/shabdarth/ocr/sgpc-2009-vol1.txt, Ang 305, note 28 (and sgpc-1936-41.txt lines 34567-34568); the Santhya takes the same sense, books/santhya/ocr/pothi-4.txt lines 19580-19590, and the Faridkot Teeka gives it as one reading, ~/.cache/scriptures-dict/faridkot.txt lines 39816-39820",
+      "check": "corrected",
+      "was": "only the Darpan's reading was given; the Shabdarth, the Santhya and the Faridkot Teeka read it as the satsang"
      }
     ]
    }
   ],
   "306.2": [
    {
-    "pa": "ਇਹ ਸਲੋਕ ਇੱਕ ਘਟਨਾ ਬਾਰੇ ਹੈ। ਰਵਾਇਤ ਅਨੁਸਾਰ ਗੋਇੰਦਵਾਲ ਦੇ ਇੱਕ ਮਰਵਾਹੇ ਖੱਤਰੀ ਨੇ ਆਪਣੇ ਨੌਕਰ ਨੂੰ ਨਾਲ ਲੈ ਕੇ ਬਾਦਸ਼ਾਹ ਅਕਬਰ ਕੋਲ ਗੁਰੂ ਅਮਰਦਾਸ ਜੀ ਦੀ ਝੂਠੀ ਸ਼ਿਕਾਇਤ ਕੀਤੀ। ਦੋਵੇਂ ਬੇਇੱਜ਼ਤ ਹੋ ਕੇ ਮੁੜੇ।",
-    "en": "This salok is about an incident. By tradition, a Khatri of the Marwaha family of Goindwal, with his servant, took a false complaint against Guru Amar Das Ji to the emperor Akbar. Both came back disgraced.",
+    "pa": "ਇਹ ਸਲੋਕ ਇੱਕ ਘਟਨਾ ਬਾਰੇ ਹੈ। ਰਵਾਇਤ ਅਨੁਸਾਰ ਗੋਇੰਦਵਾਲ ਦੇ ਮਰਵਾਹਾ ਪਰਿਵਾਰ ਦਾ ਇੱਕ ਬੰਦਾ ਆਪਣੇ ਨੌਕਰ ਨਾਲ ਬਾਦਸ਼ਾਹ ਅਕਬਰ ਕੋਲ ਗੁਰੂ ਅਮਰਦਾਸ ਜੀ ਦੀ ਝੂਠੀ ਸ਼ਿਕਾਇਤ ਲੈ ਕੇ ਗਿਆ, ਅਤੇ ਦੋਵੇਂ ਬੇਇੱਜ਼ਤ ਹੋ ਕੇ ਮੁੜੇ। ਟੀਕਿਆਂ ਅਨੁਸਾਰ ਮੈਲਾ ਕਾਲਾ ਜੁੱਲਾ ਉਸ ਵੇਲੇ ਬਾਦਸ਼ਾਹ ਕੋਲ ਜਾਣ ਵਾਲੇ ਫ਼ਰਿਆਦੀ ਦੀ ਨਿਸ਼ਾਨੀ ਸੀ।",
+    "en": "This salok is about an incident. By tradition, a man of the Marwaha family of Goindwal went with his servant to the emperor Akbar with a false complaint against Guru Amar Das Ji, and both came back disgraced. By the commentaries, a dirty black wrap was then the sign of a man who brought a complaint before the emperor.",
     "from": [
      0
     ],
     "facts": [
      {
-      "fact": "a Marwaha Khatri took a man with him to Akbar with a complaint against Guru Amar Das Ji, and came back disgraced",
+      "fact": "a Marwaha took a man with him to Akbar with a complaint against Guru Amar Das Ji, and came back disgraced",
       "type": "tradition",
-      "source": "Shabdarth, books/shabdarth/ocr/sgpc-1936-41.txt lines 34645-34651; Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 39865-39905; Santhya, books/santhya/ocr/pothi-4.txt lines 19700-19728; https://www.discoversikhism.com/sikh_gurus/complaints_against_the_guru_amar_das.html",
-      "check": null
+      "source": "Shabdarth, books/shabdarth/ocr/sgpc-1936-41.txt lines 34645-34651; Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 39865-39905; Santhya, books/santhya/ocr/pothi-4.txt lines 19700-19728; https://www.discoversikhism.com/sikh_gurus/complaints_against_the_guru_amar_das.html (a Marwaha and his servant before the Emperor)",
+      "check": "corrected",
+      "was": "\"a Khatri\": his caste is not needed, so it was taken out"
      },
      {
       "fact": "the Marwahas were the family of Gonda, for whom Goindwal was settled",
       "type": "tradition",
       "source": "Santhya, books/santhya/ocr/pothi-4.txt lines 19700-19706; https://en.wikipedia.org/wiki/Goindwal",
-      "check": null
-     }
-    ]
-   },
-   {
-    "pa": "ਜੁੱਲਾ: ਟੀਕਿਆਂ ਅਨੁਸਾਰ ਉਸ ਵੇਲੇ ਬਾਦਸ਼ਾਹ ਕੋਲ ਸ਼ਿਕਾਇਤ ਲੈ ਕੇ ਜਾਣ ਵਾਲਾ ਮੈਲਾ ਕਾਲਾ ਜੁੱਲਾ ਪਾ ਕੇ ਜਾਂਦਾ ਸੀ, ਤਾਂ ਜੋ ਉਸ ਦੀ ਗੱਲ ਸੁਣੀ ਜਾਵੇ।",
-    "en": "The blanket: by the commentaries, in those days a man who brought a complaint to the emperor came before him in a dirty black wrap, so that he would be heard.",
-    "facts": [
+      "check": "confirmed"
+     },
      {
-      "fact": "in the Mughals' time a complainant before the emperor wore a black wrap, often dirty and full of lice",
+      "fact": "a man who took a complaint to the emperor wore a black wrap, often dirty and full of lice, by which the emperor knew why he had come",
       "type": "commentary",
-      "source": "Shabdarth, books/shabdarth/ocr/sgpc-1936-41.txt lines 34652-34662",
-      "check": null
+      "source": "Shabdarth, books/shabdarth/ocr/sgpc-1936-41.txt lines 34652-34659",
+      "check": "corrected",
+      "was": "a second footnote said he wore it \"so that he would be heard\", which is the Faridkot Teeka's reason alone; now one sentence in this footnote, with what both tell"
      },
      {
       "fact": "in Akbar's time one whose plea was not being heard came before him in very dirty, blackened clothes, and was heard at once",
       "type": "commentary",
-      "source": "Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 39865-39868",
-      "check": null
+      "source": "Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 39866-39870",
+      "check": "confirmed"
      }
     ]
    }
@@ -233,36 +180,26 @@
   ],
   "309.1": [
    {
-    "pa": "ਟਿੱਕਾ (ਤਿਲਕ): ਮੱਥੇ ਤੇ ਲਾਇਆ ਨਿਸ਼ਾਨ। ਇੱਥੇ ਗੱਲ ਉਸ ਦੀ ਹੈ ਜਿਸ ਨੂੰ ਗੁਰੂ ਆਪਣੇ ਜਿਉਂਦਿਆਂ ਆਪ ਟਿੱਕਾ ਲਾ ਕੇ ਗੁਰਗੱਦੀ ਸੌਂਪਦਾ ਹੈ। ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਇਹ ਗੁਰੂ ਅਮਰਦਾਸ ਜੀ ਹਨ, ਜਿਨ੍ਹਾਂ ਨੂੰ ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਨੇ ਟਿੱਕਾ ਲਾਇਆ।",
-    "en": "The tilak: a mark put on the forehead. Here it is for the one whom the Guru, in his own lifetime, himself marks and makes the next Guru. By the Faridkot Teeka this is Guru Amar Das Ji, to whom Guru Angad Dev Ji gave the tilak.",
+    "pa": "ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਤੇ ਸੰਥਿਆ ਅਨੁਸਾਰ ਇਹ ਗੁਰੂ ਅਮਰਦਾਸ ਜੀ ਹਨ, ਜਿਨ੍ਹਾਂ ਨੂੰ ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਨੇ ਆਪ ਟਿੱਕਾ ਲਾ ਕੇ ਗੁਰਗੱਦੀ ਸੌਂਪੀ। ਦਰਪਣ ਕਿਸੇ ਦਾ ਨਾਂ ਨਹੀਂ ਲੈਂਦਾ।",
+    "en": "By the Faridkot Teeka and the Santhya this is Guru Amar Das Ji, whom Guru Angad Dev Ji himself marked with the tilak and made Guru. The Darpan names no one.",
     "from": [
      0
     ],
     "facts": [
      {
-      "fact": "the Guru, while still living, with his own hand gives the tilak",
-      "type": "commentary",
-      "source": "Darpan, Ang 309",
-      "check": null
-     },
-     {
       "fact": "it is Guru Angad Dev Ji giving the tilak to Guru Amar Das Ji",
       "type": "commentary",
-      "source": "Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 40180-40199",
-      "check": null
+      "source": "Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 40180-40199; Santhya, books/santhya/ocr/pothi-4.txt lines 20425-20438",
+      "check": "corrected",
+      "was": "given as the Faridkot Teeka's reading alone; the Santhya says the same. The explanation of the tilak was taken out: the meaning says \"anointed with the tilak (as Guru)\""
      },
      {
-      "fact": "to be given the tilak in this way is to be installed as Guru (Guru Ram Das Ji is 'installed' with the same word)",
-      "type": "scripture",
-      "source": "guru-granth-sahib 307.3 (ਗੁਰੁ ਚਉਥੀ ਪੀੜੀ ਟਿਕਿਆ), with the Darpan, Ang 307",
-      "check": null
+      "fact": "the Darpan speaks of anyone whom the Guru in his own lifetime gives the tilak, and names no one",
+      "type": "commentary",
+      "source": "Darpan, Ang 309",
+      "check": "confirmed"
      }
     ]
-   }
-  ],
-  "309.2": [
-   {
-    "key": "musk-deer"
    }
   ],
   "310.1": [
@@ -283,33 +220,23 @@
     "key": "heron"
    }
   ],
-  "313.6": [
-   {
-    "key": "vichola"
-   }
-  ],
   "315.3": [
    {
-    "pa": "ਫਾਹੇ: ਦਰਪਣ ਅਨੁਸਾਰ ਇਹ ਕਮੰਦਾਂ ਹਨ, ਜਿਨ੍ਹਾਂ ਰੱਸਿਆਂ ਨੂੰ ਉੱਪਰ ਸੁੱਟ ਕੇ ਚੋਰ ਰਾਤ ਨੂੰ ਲੋਕਾਂ ਦੇ ਕੋਠਿਆਂ ਤੇ ਚੜ੍ਹਦੇ ਸਨ। ਸੰਨ੍ਹ: ਚੋਰੀ ਕਰਨ ਲਈ ਘਰ ਦੀ ਕੰਧ ਵਿੱਚ ਕੀਤੀ ਮੋਰੀ।",
-    "en": "The nooses: by the Darpan these are the looped ropes that thieves threw up at night to climb onto people's houses. They also broke in (sannh) by making a hole in the wall of a house.",
+    "pa": "ਫਾਹੇ: ਦਰਪਣ ਅਨੁਸਾਰ ਇਹ ਕਮੰਦਾਂ ਹਨ, ਭਾਵ ਉਹ ਰੱਸੇ ਜਿਨ੍ਹਾਂ ਨੂੰ ਕੋਠਿਆਂ ਤੇ ਸੁੱਟ ਕੇ ਚੋਰ ਉੱਪਰ ਚੜ੍ਹਦੇ ਸਨ।",
+    "en": "The nooses: by the Darpan these are kamands, the ropes that thieves threw up onto the roofs of houses to climb in.",
     "facts": [
      {
-      "fact": "phahe here are kamand, scaling ropes, taken at night to rob houses",
+      "fact": "phahe here are kamand, taken at night to rob houses",
       "type": "commentary",
       "source": "Darpan, Ang 315 (word note ਫਾਹੇ—ਕਮੰਦ)",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "the ropes were thrown up on the roofs to climb and rob the upper rooms; the same men broke in below by sannh",
+      "fact": "the kamands were thrown up on the roofs to climb and rob the upper rooms",
       "type": "commentary",
       "source": "Santhya, books/santhya/ocr/pothi-4.txt lines 22399-22402, 22418-22420",
-      "check": null
-     },
-     {
-      "fact": "sannh is a hole made in a house wall by a burglar",
-      "type": "language",
-      "source": "Platts, seṅdh (a hole made in a wall by thieves or burglars)",
-      "check": null
+      "check": "corrected",
+      "was": "the sentence on sannh was taken out: the meaning says \"they break in\""
      }
     ]
    },
@@ -323,37 +250,38 @@
      {
       "fact": "Azrail is the angel of death",
       "type": "commentary",
-      "source": "Darpan, Ang 724 and Ang 315 (ਅਜ਼ਰਾਈਲ, ਮੌਤ ਦਾ ਫ਼ਰਿਸ਼ਤਾ)",
-      "check": null
+      "source": "Darpan, Ang 724 (word note on ਅਜਰਾਈਲ) and Ang 315 (the meaning); https://en.wikipedia.org/wiki/Azrael (the angel of death in Islam)",
+      "check": "confirmed"
      },
      {
       "fact": "he is the one who takes out the life",
       "type": "commentary",
-      "source": "Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 40864-40866",
-      "check": null
+      "source": "Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 40864-40866; https://en.wikipedia.org/wiki/Azrael",
+      "check": "confirmed"
      }
     ]
    }
   ],
   "315.10": [
    {
-    "pa": "ਇਹ ਸਲੋਕ ਇੱਕ ਘਟਨਾ ਬਾਰੇ ਹੈ। ਰਵਾਇਤ ਅਨੁਸਾਰ ਗੋਇੰਦਵਾਲ ਦੀ ਬਾਉਲੀ ਬਣਨ ਤੇ ਗੁਰੂ ਅਮਰਦਾਸ ਜੀ ਨੇ ਸਾਧੂਆਂ ਨੂੰ ਭੋਜਨ ਲਈ ਸੱਦਿਆ। ਇਹ ਤਪਾ ਨਾ ਆਇਆ, ਪਰ ਜਦੋਂ ਪਤਾ ਲੱਗਾ ਕਿ ਉੱਥੇ ਪੈਸੇ ਵੀ ਮਿਲਣੇ ਹਨ, ਤਾਂ ਆਪਣਾ ਪੁੱਤਰ ਭੇਜ ਦਿੱਤਾ।",
-    "en": "This salok is about an incident. By tradition, when the stepwell (baoli) at Goindwal was finished, Guru Amar Das Ji invited holy men to a feast. This ascetic (tapa) would not come, but when he heard that money would be given too, he sent in his son.",
+    "pa": "ਇਹ ਸਲੋਕ ਇੱਕ ਘਟਨਾ ਬਾਰੇ ਹੈ। ਰਵਾਇਤ ਅਨੁਸਾਰ ਗੋਇੰਦਵਾਲ ਦੀ ਬਾਉਲੀ ਬਣਨ ਤੇ ਗੁਰੂ ਅਮਰਦਾਸ ਜੀ ਨੇ ਸਾਧੂਆਂ ਨੂੰ ਭੋਜਨ ਲਈ ਸੱਦਿਆ। ਇਹ ਤਪਾ ਨਾ ਆਇਆ, ਪਰ ਜਦੋਂ ਪਤਾ ਲੱਗਾ ਕਿ ਉੱਥੇ ਪੈਸੇ ਵੀ ਮਿਲਣੇ ਹਨ, ਤਾਂ ਆਪਣੇ ਪੁੱਤਰ ਨੂੰ ਉੱਥੇ ਬਿਠਾ ਦਿੱਤਾ।",
+    "en": "This salok is about an incident. By tradition, when the stepwell (baoli) at Goindwal was finished, Guru Amar Das Ji invited holy men to a feast. This ascetic (tapa) would not come, but when he heard that money would be given too, he had his son sit there.",
     "from": [
      0
     ],
     "facts": [
      {
-      "fact": "when the baoli was finished the Guru gave a feast and invited the tapa, who refused, and on hearing of the money sent his son",
+      "fact": "when the baoli was finished the Guru gave a feast and invited the tapa, who refused, and on hearing of the money got his son in",
       "type": "tradition",
       "source": "Shabdarth, books/shabdarth/ocr/sgpc-2009-vol1.txt lines 40116-40119; Santhya, books/santhya/ocr/pothi-4.txt lines 22811-22832",
-      "check": null
+      "check": "corrected",
+      "was": "\"sent in his son\": the verse says he seated him there (ਵਿਚਿ ਬਹਾਲਿਆ), and the Santhya tells it so"
      },
      {
       "fact": "the tapa let his son down over the wall of the feast for the sake of a gold coin",
       "type": "tradition",
       "source": "Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 40925-40927",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -366,11 +294,41 @@
   "302.3": [
    {
     "from": 0,
-    "why": "a grammar note; the meaning itself already says 'the soul-bride' and speaks of her as she"
+    "why": "a grammar note; the meaning itself already says 'the soul-bride' and speaks of her as she",
+    "en": "Jaani, bhaani, ajaani, vakhaani and samaani are feminine: this pauri speaks of the soul-bride.",
+    "pa": "ਜਾਣੀ, ਭਾਣੀ, ਅਜਾਣੀ, ਵਖਾਣੀ ਅਤੇ ਸਮਾਣੀ ਇਸਤਰੀ-ਲਿੰਗ ਹਨ: ਇਸ ਪਉੜੀ ਵਿੱਚ ਗੱਲ ਜੀਵ-ਇਸਤਰੀ ਦੀ ਹੈ।"
+   }
+  ],
+  "299.4": [
+   {
+    "from": 0,
+    "why": "the meaning itself already says 'the mind, born of the five elements' (ਪੰਜ ਤੱਤਾਂ ਤੋਂ ਉਪਜਿਆ ਮਨ); the rest is a general term",
+    "en": "Panch bhoo atma: the mind, held to be formed from the subtle part of the five elements (earth, water, fire, air and ether).",
+    "pa": "ਪੰਚ ਭੂ ਆਤਮਾ: ਮਨ, ਜੋ ਪੰਜ ਤੱਤਾਂ (ਧਰਤੀ, ਪਾਣੀ, ਅੱਗ, ਹਵਾ, ਆਕਾਸ਼) ਦੇ ਸੂਖਮ ਅੰਸ਼ ਤੋਂ ਬਣਿਆ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ।"
    }
   ]
  },
- "meaning_fixes": [],
+ "meaning_fixes": [
+  {
+   "id": "312.3",
+   "lang": "en",
+   "line": 2,
+   "now": "When the Guru says: Rise, my brothers, they squeeze in (among the Sikhs) and sit down like cranes.",
+   "new": "When the Guru says: Rise, my brothers, they squeeze in (among the Sikhs) and sit down like herons.",
+   "why": "ਬਗੁਲਾਰੇ is the heron (bagla), the bird that stands for a hypocrite (Darpan, Ang 312 and 315); the meanings say \"heron\" in most places (91.2, 438.1, 960.2, 1384.11), and so does the shared footnote. Proposed by the checker",
+   "check": "confirmed"
+  },
+  {
+   "id": "315.10",
+   "lang": "en",
+   "line": 5,
+   "now": "O brother, this is no ascetic but a crane (a hypocrite): so the holy people have judged, sitting together.",
+   "new": "O brother, this is no ascetic but a heron (a hypocrite): so the holy people have judged, sitting together.",
+   "why": "ਬਗੁਲਾ is the heron (bagla), the bird that stands for a hypocrite (Darpan, Ang 312 and 315); the meanings say \"heron\" in most places (91.2, 438.1, 960.2, 1384.11), and so does the shared footnote. Proposed by the checker",
+   "check": "confirmed"
+  }
+ ],
  "new_shared": {},
- "checked": false
+ "checked": true,
+ "applied": true
 }

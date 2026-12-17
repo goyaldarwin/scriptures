@@ -20,7 +20,7 @@ The rule is `docs/PLAYBOOK.md` §4, "A context footnote": read it first. Your ba
 ## How a footnote reads
 - One to three short sentences, about 15 to 45 words: who or what it is, and the part of the story that makes this line plain. No moral, no sermon, no repeating the line.
 - **English:** plain words. **Punjabi:** what a person in Punjab says at home, not a commentary's language: ਮੀਂਹ not ਵਰਖਾ, ਚੌਲ not ਚਾਵਲ, ਮਰੇ ਹੋਏ not ਮੋਏ, ਬੰਦਾ not ਪ੍ਰਾਣੀ, ਔਰਤ not ਇਸਤਰੀ, ਜੱਜ not ਨਿਆਂਕਾਰ, ਅਸ਼ੁੱਧ not ਅਪਵਿੱਤਰਤਾ, ਤੋਂ ਬਾਅਦ not ਉਪਰੰਤ. Short sentences. A hard word stands only if it is the verse's own, and is explained right there: ਚੌਲਾਂ ਦੇ ਪੇੜੇ (ਪਿੰਡ). The two languages say the same. Read shared.json for the voice.
-- A name is spelt as the meaning of that verse spells it. The Gurus: "Guru Nanak Dev Ji" / "ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ". Gurmukhi numerals or 1526, as the present footnotes do in each language. Punjabi ends with ।
+- A name is spelt as the meaning of that verse spells it. One bird, one word: ਬਗੁਲਾ, ਬਗੁ is the heron, ਕੂੰਜ the crane. The Gurus: "Guru Nanak Dev Ji" / "ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ". Gurmukhi numerals or 1526, as the present footnotes do in each language. Punjabi ends with ।
 - A Hindu story is told as a story the Guru refers to ("in the Puranas' story", "ਪੁਰਾਣਾਂ ਦੀ ਕਥਾ ਵਿੱਚ"), never as Sikh doctrine. What only tradition tells is called tradition. A commentary's own reading is named ("by the Darpan"). Muslims, Hindus, castes and women are spoken of with respect.
 - Your wording is your own: no run of 8 words from a commentary or a translation.
 

@@ -114,9 +114,8 @@ def apply(ns):
         for l, M in (('en', E), ('pa', P)):
             for k in B[f'{int(n):02d}']: M['footnotes'].pop(k, None)
             M['footnotes'].update(made(d, sh, l))
-            if not d.get('applied'):
-                for x in d.get('meaning_fixes', []):
-                    if x['lang'] == l and x.get('check') == 'confirmed': M['m'][x['id']][x['line']] = x['new']
+            for x in d.get('meaning_fixes', []):
+                if x['lang'] == l and x.get('check') == 'confirmed' and M['m'][x['id']][x['line']] == x['now']: M['m'][x['id']][x['line']] = x['new']
         d['applied'] = True; save(bpath(n), d)
     for l, M in (('en', E), ('pa', P)): jsonio.dump_meanings(mpath(l), M)
     print('applied', len(ns), 'batches')

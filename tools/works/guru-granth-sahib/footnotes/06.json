@@ -388,7 +388,53 @@
    }
   ]
  },
- "meaning_fixes": [],
+ "meaning_fixes": [
+  {
+   "id": "128.2",
+   "lang": "en",
+   "line": 18,
+   "now": "The manmukh is ever a filthy crane, smeared with the filth of Haumai;",
+   "new": "The manmukh is ever a filthy heron, smeared with the filth of Haumai;",
+   "why": "ਬਗ, ਬਗੁਲਾ is the heron (ਬਗਲਾ), as the other meanings and the shared note say; the crane is ਕੂੰਜ",
+   "check": "confirmed"
+  },
+  {
+   "id": "685.3",
+   "lang": "en",
+   "line": 6,
+   "now": "What does the poor crane gain by bathing in a puddle?",
+   "new": "What does the poor heron gain by bathing in a puddle?",
+   "why": "ਬਗ, ਬਗੁਲਾ is the heron (ਬਗਲਾ), as the other meanings and the shared note say; the crane is ਕੂੰਜ",
+   "check": "confirmed"
+  },
+  {
+   "id": "686.2",
+   "lang": "en",
+   "line": 16,
+   "now": "What one works at by the mind's stubbornness is not counted in the least; like a crane he sits in meditation, but, O brother, he holds on to Maya.",
+   "new": "What one works at by the mind's stubbornness is not counted in the least; like a heron he sits in meditation, but, O brother, he holds on to Maya.",
+   "why": "ਬਗ, ਬਗੁਲਾ is the heron (ਬਗਲਾ), as the other meanings and the shared note say; the crane is ਕੂੰਜ",
+   "check": "confirmed"
+  },
+  {
+   "id": "956.7",
+   "lang": "en",
+   "line": 3,
+   "now": "The crane and the crow do not stay in the lake, however clever they may be;",
+   "new": "The heron and the crow do not stay in the lake, however clever they may be;",
+   "why": "ਬਗ, ਬਗੁਲਾ is the heron (ਬਗਲਾ), as the other meanings and the shared note say; the crane is ਕੂੰਜ",
+   "check": "confirmed"
+  },
+  {
+   "id": "792.4",
+   "lang": "en",
+   "line": 4,
+   "now": "The bumblebees (the black hair) have gone, and cranes (the white hair) have come and settled.",
+   "new": "The bumblebees (the black hair) have gone, and herons (the white hair) have come and settled.",
+   "why": "ਬਗ, ਬਗੁਲਾ is the heron (ਬਗਲਾ), as the other meanings and the shared note say; the crane is ਕੂੰਜ",
+   "check": "confirmed"
+  }
+ ],
  "new_shared": {},
  "checked": true,
  "applied": true
