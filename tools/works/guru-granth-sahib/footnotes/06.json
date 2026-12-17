@@ -1,0 +1,575 @@
+{
+ "notes": {
+  "113.1": [
+   {
+    "key": "three-qualities",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "chaupar",
+    "from": [
+     1
+    ]
+   },
+   {
+    "key": "kachi-pakki"
+   }
+  ],
+  "114.2": [
+   {
+    "pa": "ਪੁਰਾਣੇ ਸ਼ੀਸ਼ੇ ਕੱਚ ਦੇ ਨਹੀਂ, ਲਿਸ਼ਕਾਈ ਹੋਈ ਧਾਤ ਦੇ ਹੁੰਦੇ ਸਨ। ਉਹਨਾਂ ਨੂੰ ਜੰਗਾਲ ਲੱਗ ਜਾਂਦਾ ਸੀ, ਅਤੇ ਜੰਗਾਲ ਲਾਹੇ ਬਿਨਾਂ ਮੂੰਹ ਨਹੀਂ ਸੀ ਦਿਸਦਾ।",
+    "en": "Older mirrors were not of glass but of polished metal, so they could rust, and the rust had to be rubbed off before a face showed in them.",
+    "facts": [
+     {
+      "fact": "morcha is rust, the rust that eats into iron",
+      "type": "commentary",
+      "source": "Darpan, Ang 115; Santhya, pothi 2, Ang 115 (ਮੋਰਚਾ, from the Persian)",
+      "check": null
+     },
+     {
+      "fact": "mirrors were long made of polished metal, and these stayed common in many places until the 19th century",
+      "type": "history",
+      "source": "https://en.wikipedia.org/wiki/Bronze_mirror ; https://www.sahapedia.org/index.php/metal-mirror-marvel-aranmula",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "anhad"
+   }
+  ],
+  "116.1": [
+   {
+    "key": "four-sources"
+   }
+  ],
+  "116.2": [
+   {
+    "key": "three-qualities"
+   }
+  ],
+  "117.1": [
+   {
+    "pa": "ਬੇਤਾਲੇ: ਇਹ ਸ਼ਬਦ ਸੰਗੀਤ ਦਾ ਹੈ: ਤਾਲ ਤੋਂ ਖੁੰਝਿਆ ਹੋਇਆ, ਜਿਵੇਂ ਗਾਉਣ ਜਾਂ ਨੱਚਣ ਵਾਲਾ ਤਾਲ ਤੋਂ ਉੱਖੜ ਜਾਵੇ।",
+    "en": "Out of step (betaale): the word is from music: it is said of a singer or dancer who has lost the beat (taal).",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "betaale: fallen out of the beat, and so out of the right step of life",
+      "type": "commentary",
+      "source": "Darpan, Ang 117 (gloss of ਬੇਤਾਲੇ); the Faridkot Teeka gives it as its second reading",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "117.2": [
+   {
+    "pa": "ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਨਿੰਦਕ ਜਿਸ ਦੀ ਨਿੰਦਾ ਕਰਦਾ ਹੈ, ਉਸ ਦੇ ਪਾਪ ਆਪਣੇ ਸਿਰ ਲੈ ਲੈਂਦਾ ਹੈ: ਭਾਰ ਦੂਜੇ ਦਾ ਢੋਂਦਾ ਹੈ ਅਤੇ ਮਜ਼ਦੂਰੀ ਕੁਝ ਨਹੀਂ ਮਿਲਦੀ।",
+    "en": "The slanderer is held to take on the sins of those he slanders: so he carries another's load, and is paid nothing for it.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the slanderer washes off the filth (sins) of others",
+      "type": "scripture",
+      "source": "Guru Granth Sahib, Ang 380 (Asa M5: ਜਨਮ ਜਨਮ ਕੀ ਮਲੁ ਧੋਵੈ ਪਰਾਈ), with the Darpan's gloss of ਮਲੁ, ਪਰਾਈ",
+      "check": null
+     },
+     {
+      "fact": "he is like a porter carrying others' loads without hire",
+      "type": "commentary",
+      "source": "Darpan, Ang 118",
+      "check": null
+     }
+    ]
+   },
+   {
+    "pa": "ਇੱਥੇ ਇੱਕ ਸ਼ਬਦ ਦੇ ਦੋ ਅਰਥ ਹਨ: ਵਾਸਨਾ ਫੁੱਲ ਦੀ ਖ਼ੁਸ਼ਬੂ ਵੀ ਹੈ ਅਤੇ ਬੰਦੇ ਦੇ ਅੰਦਰ ਦੀ ਚੰਗੀ-ਮਾੜੀ ਰੁਚੀ ਵੀ।",
+    "en": "The line plays on one word: vaasna is both a flower's scent and the leaning, good or bad, that lies within a person.",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "vaasna is the scent God the gardener puts in the flower that is a being",
+      "type": "commentary",
+      "source": "Darpan, Ang 118",
+      "check": null
+     },
+     {
+      "fact": "vasana in Sanskrit is also the leaning left in the mind",
+      "type": "language",
+      "source": "Monier-Williams, vāsanā and vāsana",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "121.1": [
+   {
+    "pa": "ਨਾਦ: ਉਹ ਆਵਾਜ਼ ਜੋ ਜੋਗੀ ਆਪਣੀ ਸਿੰਙੀ (ਸਿੰਗ ਦਾ ਵਾਜਾ) ਵਜਾ ਕੇ ਕੱਢਦੇ ਹਨ। ਇੱਥੇ ਸੱਚੇ ਪ੍ਰਭੂ ਦੀ ਸਿਫ਼ਤ ਕਰਨੀ ਹੀ ਉਹ ਨਾਦ ਹੈ।",
+    "en": "Naad: the sound yogis raise by blowing their small horn (singi). Here praising the True One is itself that sound.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "as the yogi sounds his naad, so this person sounds the naad of praise",
+      "type": "commentary",
+      "source": "Darpan, Ang 121",
+      "check": null
+     },
+     {
+      "fact": "the yogis' naad is the sound of the singi",
+      "type": "commentary",
+      "source": "Darpan, Ang 208 and Ang 360 (the yogi plays the singi)",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "anhad"
+   },
+   {
+    "key": "chauka"
+   }
+  ],
+  "121.2": [
+   {
+    "key": "swan"
+   },
+   {
+    "pa": "ਇਹ ਸ਼ਬਦ ਰਾਸ ਵੱਲ ਇਸ਼ਾਰਾ ਕਰਦਾ ਹੈ: ਰਾਸਧਾਰੀਏ ਪਿੜ ਬੰਨ੍ਹ ਕੇ, ਸਾਜ਼ਾਂ ਅਤੇ ਤਾਲ ਨਾਲ ਨੱਚ ਕੇ ਕ੍ਰਿਸ਼ਨ ਜੀ ਦੀ ਕਹਾਣੀ ਵਿਖਾਉਂਦੇ ਸਨ। ਉਹ ਇਸ ਨੂੰ ਭਗਤੀ ਆਖਦੇ ਸਨ, ਪਰ ਇਸ ਨਾਲ ਪੈਸੇ ਕਮਾਉਂਦੇ ਸਨ।",
+    "en": "This shabad has the raas in view: troupes marked out a ring (pirr) and acted out Krishna's life with dance, beat and instruments. They called it devotion, but earned money by it.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the dance, beat and instruments are those of the raas, danced in a ring to earn money",
+      "type": "commentary",
+      "source": "Darpan, Ang 121-122",
+      "check": null
+     },
+     {
+      "fact": "those who played Krishna's life in the raas were called bhagats, and it had become a way of earning",
+      "type": "commentary",
+      "source": "Santhya, pothi 2, Ang 121 (the note that opens Majh M3, Ashtapadi 21)",
+      "check": null
+     },
+     {
+      "fact": "raas troupes act out Krishna's life with dance and song",
+      "type": "history",
+      "source": "https://www.ngv.vic.gov.au/essay/udaipur-paintings-of-the-raslila/ ; https://disco.teak.fi/asia/raslila-a-devotional-dance-opera/",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "four-ages"
+   }
+  ],
+  "122.2": [
+   {
+    "key": "crow-empty-house"
+   }
+  ],
+  "124.1": [
+   {
+    "key": "tenth-gate"
+   },
+   {
+    "key": "anhad"
+   }
+  ],
+  "124.2": [
+   {
+    "key": "four-ages"
+   }
+  ],
+  "127.1": [
+   {
+    "key": "three-qualities"
+   }
+  ],
+  "128.1": [
+   {
+    "key": "three-qualities"
+   }
+  ],
+  "128.2": [
+   {
+    "key": "nirgun-sargun"
+   },
+   {
+    "key": "nihkarmi",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "three-qualities"
+   },
+   {
+    "key": "swan",
+    "from": [
+     1
+    ]
+   },
+   {
+    "key": "crane"
+   }
+  ],
+  "129.1": [
+   {
+    "key": "three-qualities"
+   }
+  ],
+  "130.1": [
+   {
+    "key": "kalyug"
+   },
+   {
+    "key": "thirty-three-crore"
+   },
+   {
+    "key": "four-sources"
+   },
+   {
+    "pa": "ਪਹਿਲਾਂ ਦਿੱਤਾ ਰਿਜ਼ਕ, ਦਰਪਣ ਅਨੁਸਾਰ, ਮਾਂ ਦੀ ਛਾਤੀ ਦਾ ਦੁੱਧ ਹੈ, ਜੋ ਬੱਚੇ ਦੇ ਜੰਮਣ ਤੋਂ ਪਹਿਲਾਂ ਹੀ ਤਿਆਰ ਹੁੰਦਾ ਹੈ।",
+    "en": "The food provided first is, by the Darpan, the milk in the mother's breast, made ready before the child is born.",
+    "facts": [
+     {
+      "fact": "before making the being God provides its food, the milk in the mother's breast",
+      "type": "commentary",
+      "source": "Darpan, Ang 130 (ਪਹਿਲੋ ਦੇ ਤੈਂ ਰਿਜਕੁ ਸਮਾਹਾ)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "131.1": [
+   {
+    "key": "nihkarmi"
+   }
+  ],
+  "132.1": [
+   {
+    "key": "palla"
+   }
+  ],
+  "132.2": [
+   {
+    "pa": "ਮੂਰਾ: ਜਦੋਂ ਵੱਛਾ ਜਾਂ ਕੱਟਾ ਮਰ ਜਾਂਦਾ, ਉਸ ਦੀ ਖੱਲ ਵਿੱਚ ਤੂੜੀ ਭਰ ਕੇ ਗਾਂ ਜਾਂ ਮੱਝ ਦੇ ਅੱਗੇ ਖੜ੍ਹੀ ਕਰ ਦਿੰਦੇ ਸਨ, ਤਾਂ ਜੋ ਉਹ ਦੁੱਧ ਦੇਈ ਜਾਵੇ। ਵੇਖਣ ਨੂੰ ਜਿਊਂਦਾ, ਪਰ ਅਸਲ ਵਿੱਚ ਮਰਿਆ ਹੋਇਆ।",
+    "en": "Stuffed calf (moora): when a calf died, its skin was filled with straw and stood before the cow or buffalo so that she would still give milk. It looks alive but is dead.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "a moora is a dead calf's skin stuffed with straw, alive only to look at",
+      "type": "commentary",
+      "source": "Darpan, Ang 133 (gloss of ਮੂਰਾ)",
+      "check": null
+     },
+     {
+      "fact": "it is shown to the buffalo or cow so that she can be milked",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 133; Santhya, pothi 2, Ang 133",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "133.1": [
+   {
+    "pa": "ਬਾਰਹ ਮਾਹਾ (ਬਾਰਾਂ ਮਹੀਨੇ): ਸਾਲ ਦਾ ਗੀਤ, ਜਿਸ ਵਿੱਚ ਹਰ ਮਹੀਨੇ ਦੀ ਰੁੱਤ ਰਾਹੀਂ ਜੀਵ-ਵਹੁਟੀ ਦੀ ਆਪਣੇ ਪਤੀ-ਪ੍ਰਭੂ ਲਈ ਤਾਂਘ ਦੱਸੀ ਹੈ। ਇਹ ਪਹਿਲਾ ਹਿੱਸਾ ਬੇਨਤੀ ਹੈ; ਅੱਗੇ ਮਹੀਨੇ ਚੇਤ ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦੇ ਹਨ।",
+    "en": "Barah Maha (the twelve months): a song of the year, in which each month's season speaks of the soul-bride's longing for her Husband Lord. This first part is the prayer; the months begin next, with Chet.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the first pauri is a prayer, and the months follow from Chet",
+      "type": "scripture",
+      "source": "Guru Granth Sahib, Ang 133",
+      "check": null
+     },
+     {
+      "fact": "each month's season is used for the soul-bride parted from or joined to her Husband",
+      "type": "commentary",
+      "source": "Darpan, Ang 133-136",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "133.2": [
+   {
+    "pa": "ਚੇਤ: ਅੱਧ ਮਾਰਚ ਤੋਂ ਅੱਧ ਅਪ੍ਰੈਲ ਤੱਕ ਦਾ ਮਹੀਨਾ, ਜਦੋਂ ਬਸੰਤ ਦੀ ਰੁੱਤ ਹੁੰਦੀ ਹੈ ਅਤੇ ਫੁੱਲ ਖਿੜਦੇ ਹਨ।",
+    "en": "Chet: the month from mid-March to mid-April, when spring comes and the flowers open.",
+    "facts": [
+     {
+      "fact": "Chet runs from mid-March to mid-April",
+      "type": "history",
+      "source": "https://en.wikipedia.org/wiki/Punjabi_calendar ; https://ling-app.com/blog/punjabi-calendar/",
+      "check": null
+     },
+     {
+      "fact": "in Chet spring comes and flowers are in bloom everywhere",
+      "type": "commentary",
+      "source": "Darpan, Ang 133 (Chet)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "133.3": [
+   {
+    "pa": "ਵੈਸਾਖ: ਅੱਧ ਅਪ੍ਰੈਲ ਤੋਂ ਅੱਧ ਮਈ ਤੱਕ ਦਾ ਮਹੀਨਾ। ਇਸ ਦਾ ਪਹਿਲਾ ਦਿਨ ਵਿਸਾਖੀ ਹੈ, ਵਾਢੀ ਦੀ ਖ਼ੁਸ਼ੀ ਦਾ ਮੇਲਾ; ਇਸ ਲਈ ਜਿਸ ਦਾ ਪਤੀ ਦੂਰ ਹੋਵੇ, ਉਸ ਨੂੰ ਵਿਛੋੜਾ ਹੋਰ ਵੀ ਦੁੱਖ ਦਿੰਦਾ ਹੈ।",
+    "en": "Vaisakh: the month from mid-April to mid-May. Its first day, Vaisakhi, is a happy harvest festival, so the wife whose husband is away feels the parting more.",
+    "facts": [
+     {
+      "fact": "Vaisakh runs from mid-April to mid-May, and its first day, Vaisakhi, is a harvest festival",
+      "type": "history",
+      "source": "https://en.wikipedia.org/wiki/Punjabi_calendar ; https://thenews.com.pk/print/1178485-rains-delay-wheat-harvesting-in-punjab",
+      "check": null
+     },
+     {
+      "fact": "Vaisakhi is a day of longing for every wife and husband, so the parted wife cannot bear it",
+      "type": "commentary",
+      "source": "Darpan, Ang 133 (Vaisakh)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "134.1": [
+   {
+    "pa": "ਜੇਠ: ਅੱਧ ਮਈ ਤੋਂ ਅੱਧ ਜੂਨ ਤੱਕ ਦਾ ਮਹੀਨਾ, ਜਦੋਂ ਬਹੁਤ ਗਰਮੀ ਹੁੰਦੀ ਹੈ। ਜੇਠ ਦਾ ਅਰਥ 'ਸਭ ਤੋਂ ਵੱਡਾ' ਵੀ ਹੈ; ਸੰਥਿਆ ਅਨੁਸਾਰ ਗੁਰੂ ਜੀ ਦਾ ਇਸ਼ਾਰਾ ਇਸ ਵੱਲ ਵੀ ਹੈ: ਉਹ ਵੱਡਾ, ਜਿਸ ਅੱਗੇ ਸਭ ਨਿਊਂਦੇ ਹਨ।",
+    "en": "Jeth: the month from mid-May to mid-June, when the heat is fierce. The name also means the eldest, the greatest; by the Santhya the Guru plays on this: the One before whom all bow.",
+    "facts": [
+     {
+      "fact": "Jeth runs from mid-May to mid-June",
+      "type": "history",
+      "source": "https://en.wikipedia.org/wiki/Punjabi_calendar ; https://ling-app.com/blog/punjabi-calendar/",
+      "check": null
+     },
+     {
+      "fact": "this is the height of Punjab's summer heat",
+      "type": "history",
+      "source": "https://www.tribuneindia.com/news/punjab/heatwave-hijacked-freak-weather-conditions-in-punjab-impact-agriculture ; https://www.globalsecurity.org/military/world/india/punjab-climate.htm",
+      "check": null
+     },
+     {
+      "fact": "jeth also means the greatest, and the line 'before whom all bow' points to a play on it",
+      "type": "commentary",
+      "source": "Santhya, pothi 2, Ang 134 (the note on ਜਿਸੁ ਅਗੈ ਸਭਿ ਨਿਵੰਨਿ)",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "palla"
+   }
+  ]
+ },
+ "dropped": {
+  "126.2": [
+   {
+    "from": 0,
+    "why": "it only defends the grammar of the reading; the meaning itself already says 'this (soul) reflects on the cave (of the body)'"
+   }
+  ]
+ },
+ "meaning_fixes": [],
+ "new_shared": {
+  "three-qualities": {
+   "en": "The three qualities of Maya: rajas (desire and restless doing), tamas (darkness and sloth) and sattva (calm and goodness). The whole world lives under them; the state above them is called the fourth state (turiya).",
+   "pa": "ਮਾਇਆ ਦੇ ਤਿੰਨ ਗੁਣ: ਰਜੋ (ਲਾਲਸਾ ਅਤੇ ਦੌੜ-ਭੱਜ), ਤਮੋ (ਹਨੇਰਾ ਅਤੇ ਆਲਸ) ਅਤੇ ਸਤੋ (ਸ਼ਾਂਤੀ ਅਤੇ ਨੇਕੀ)। ਸਾਰੀ ਦੁਨੀਆ ਇਹਨਾਂ ਦੇ ਅਸਰ ਹੇਠ ਹੈ; ਇਹਨਾਂ ਤੋਂ ਉੱਪਰ ਦੀ ਅਵਸਥਾ ਨੂੰ ਚੌਥਾ ਪਦ (ਤੁਰੀਆ) ਆਖਦੇ ਹਨ।",
+   "facts": [
+    {
+     "fact": "rajas, tamas and sattva are all Maya, and the fourth state is beyond them",
+     "type": "scripture",
+     "source": "Guru Granth Sahib, Ang 1123 (Kabir Ji, Kedara: ਰਜ ਗੁਣ ਤਮ ਗੁਣ ਸਤ ਗੁਣ ਕਹੀਐ … ਚਉਥੇ ਪਦ ਕਉ)",
+     "check": null
+    },
+    {
+     "fact": "what each quality does: sattva calm and self-control, rajas desire, tamas dullness, sleep and delusion",
+     "type": "scripture",
+     "source": "bhagavata-purana 11.25.2, 11.25.9, 11.25.13-11.25.16",
+     "check": null
+    },
+    {
+     "fact": "the state beyond the three is called turiya",
+     "type": "commentary",
+     "source": "Darpan, Ang 154 (gloss of ਤੁਰੀਆਵਸਥਾ) and the salok ਤੀਨਿ ਬਿਆਪਹਿ ਜਗਤ ਕਉ ਤੁਰੀਆ ਪਾਵੈ ਕੋਇ, Ang 297",
+     "check": null
+    }
+   ]
+  },
+  "kachi-pakki": {
+   "en": "Raw and ripe pieces: in chaupar a piece that has gone all the way round the board and come to the door of home is called ripe (pakki); one still on its way is raw (kachi).",
+   "pa": "ਕੱਚੀ-ਪੱਕੀ ਨਰਦ: ਚੌਪੜ ਵਿੱਚ ਜਿਹੜੀ ਗੋਟੀ (ਨਰਦ) ਸਾਰਾ ਚੱਕਰ ਲਾ ਕੇ ਆਪਣੇ ਘਰ ਦੇ ਬੂਹੇ ਤੇ ਪਹੁੰਚ ਜਾਵੇ, ਉਹ ਪੱਕੀ; ਜਿਹੜੀ ਅਜੇ ਰਾਹ ਵਿੱਚ ਹੋਵੇ, ਉਹ ਕੱਚੀ।",
+   "facts": [
+    {
+     "fact": "a piece that has come to the last stretch before the middle square is 'ripe' (puktah); it still needs an exact throw to arrive",
+     "type": "history",
+     "source": "Ain-i-Akbari, tr. Blochmann, 'The game of Chaupar', quoted at https://ludii.games/data.php?gameId=179; the same account at https://www.ancient-history-sites.com/?p=146038",
+     "check": null
+    },
+    {
+     "fact": "the raw and ripe pieces of this line are those of chaupar",
+     "type": "commentary",
+     "source": "Darpan, Ang 113 and Ang 474",
+     "check": null
+    }
+   ]
+  },
+  "four-sources": {
+   "en": "The four sources of life: birth from an egg, from the womb, from sweat and from the earth. By the old count every creature is born in one of these four ways.",
+   "pa": "ਚਾਰ ਖਾਣੀਆਂ: ਅੰਡੇ ਤੋਂ, ਕੁੱਖ ਤੋਂ, ਪਸੀਨੇ ਤੋਂ ਅਤੇ ਧਰਤੀ ਵਿੱਚੋਂ ਜੰਮਣਾ। ਪੁਰਾਣੇ ਖ਼ਿਆਲ ਅਨੁਸਾਰ ਹਰ ਜੀਵ ਇਹਨਾਂ ਚਾਰਾਂ ਵਿੱਚੋਂ ਕਿਸੇ ਇੱਕ ਤਰ੍ਹਾਂ ਜੰਮਦਾ ਹੈ।",
+   "facts": [
+    {
+     "fact": "khaani are the four sources, andaj, jeraj, setaj and utbhuj: egg, womb, sweat and earth",
+     "type": "commentary",
+     "source": "Darpan, Ang 116 (gloss of ਖਾਣੀ) and Ang 276 (the four explained)",
+     "check": null
+    },
+    {
+     "fact": "the four kinds of birth",
+     "type": "scripture",
+     "source": "bhagavata-purana 2.10.40, 11.3.39; Guru Granth Sahib, Ang 604 (ਆਪੇ ਅੰਡਜ ਜੇਰਜ ਸੇਤਜ ਉਤਭੁਜ)",
+     "check": null
+    }
+   ]
+  },
+  "anhad": {
+   "en": "Unstruck (anhad): sound that rings on its own, without anything being struck or played. In Gurbani it is the music of God's praise that goes on within without a break.",
+   "pa": "ਅਨਹਦ: ਉਹ ਆਵਾਜ਼ ਜੋ ਬਿਨਾਂ ਕੁਝ ਵਜਾਏ ਆਪਣੇ ਆਪ ਵੱਜਦੀ ਰਹੇ। ਗੁਰਬਾਣੀ ਵਿੱਚ ਇਹ ਪ੍ਰਭੂ ਦੀ ਸਿਫ਼ਤ ਦਾ ਉਹ ਸੰਗੀਤ ਹੈ ਜੋ ਮਨ ਦੇ ਅੰਦਰ ਲਗਾਤਾਰ ਚੱਲਦਾ ਹੈ।",
+   "facts": [
+    {
+     "fact": "anhad (anahat) is what sounds without a stroke, unbroken",
+     "type": "commentary",
+     "source": "Darpan, gloss of ਅਨਹਦ at Ang 124 (ਅਨਾਹਤ, ਬਿਨਾ ਵਜਾਏ) and at Ang 21 (ਬਿਨਾ ਚੋਟ ਲਾਇਆਂ ਵਜਣ ਵਾਲਾ)",
+     "check": null
+    },
+    {
+     "fact": "it is the steady sounding of God's praise within",
+     "type": "commentary",
+     "source": "Darpan, Ang 921 (ਅਨਹਤ ਬਾਣੀ) and Ang 121",
+     "check": null
+    }
+   ]
+  },
+  "chauka": {
+   "en": "The cooking square (chauka): the place marked off for cooking, smeared clean and held pure. People who kept the rules of purity let no one they thought impure step into it.",
+   "pa": "ਚੌਂਕਾ: ਰੋਟੀ ਪਕਾਉਣ ਲਈ ਪੋਚਾ ਫੇਰ ਕੇ, ਲਕੀਰ ਮਾਰ ਕੇ ਵੱਖਰੀ ਕੀਤੀ ਥਾਂ, ਜਿਸ ਨੂੰ ਸੁੱਚਾ ਮੰਨਿਆ ਜਾਂਦਾ ਸੀ। ਸੁੱਚ ਰੱਖਣ ਵਾਲੇ ਲੋਕ ਕਿਸੇ 'ਅਸ਼ੁੱਧ' ਬੰਦੇ ਨੂੰ ਉਸ ਵਿੱਚ ਨਹੀਂ ਸਨ ਆਉਣ ਦਿੰਦੇ।",
+   "facts": [
+    {
+     "fact": "the chauka is the place marked off for cooking bread",
+     "type": "commentary",
+     "source": "Darpan, Ang 1168-1169 (gloss of ਚਉਕਾ)",
+     "check": null
+    },
+    {
+     "fact": "it is smeared for the sake of purity",
+     "type": "commentary",
+     "source": "Faridkot Teeka, Ang 121 (ਮੈਲਾ ਚਉਕਾ ਮੈਲੈ ਥਾਇ)",
+     "check": null
+    },
+    {
+     "fact": "lines are drawn round it and others are kept out",
+     "type": "scripture",
+     "source": "Guru Granth Sahib, Ang 472 (Asa di Vaar: ਚਉਕੇ ਉਪਰਿ ਕਿਸੈ ਨ ਜਾਣਾ ॥ ਦੇ ਕੈ ਚਉਕਾ ਕਢੀ ਕਾਰ)",
+     "check": null
+    }
+   ]
+  },
+  "crow-empty-house": {
+   "en": "A crow in a deserted house: the crow goes there for scraps of food, but no one lives there, so it finds nothing and leaves empty.",
+   "pa": "ਸੁੰਞੇ ਘਰ ਦਾ ਕਾਂ: ਕਾਂ ਰੋਟੀ ਦੇ ਟੁਕੜੇ ਲੱਭਦਾ ਹੈ, ਪਰ ਖ਼ਾਲੀ ਘਰ ਵਿੱਚ ਕੋਈ ਵੱਸਦਾ ਹੀ ਨਹੀਂ, ਇਸ ਲਈ ਉਹ ਭੁੱਖਾ ਹੀ ਮੁੜ ਜਾਂਦਾ ਹੈ।",
+   "facts": [
+    {
+     "fact": "the crow finds nothing to eat in the deserted house and goes away with nothing",
+     "type": "commentary",
+     "source": "Darpan, Ang 122; the same image at Ang 30 and Ang 58",
+     "check": null
+    }
+   ]
+  },
+  "palla": {
+   "en": "To take hold of someone's hem (larh, palla) is to come under their protection. At a Punjabi wedding the bride is given the end of the groom's scarf to hold, and so joined to him.",
+   "pa": "ਲੜ ਲੱਗਣਾ (ਪੱਲਾ ਫੜਨਾ): ਕਿਸੇ ਦੇ ਆਸਰੇ ਵਿੱਚ ਆ ਜਾਣਾ। ਪੰਜਾਬੀ ਵਿਆਹ ਵਿੱਚ ਲਾੜੇ ਦਾ ਪੱਲਾ ਲਾੜੀ ਦੇ ਹੱਥ ਫੜਾਇਆ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਉਹ ਉਸ ਨਾਲ ਜੁੜ ਜਾਂਦੀ ਹੈ।",
+   "facts": [
+    {
+     "fact": "to be at God's hem is to be safe in his keeping; larh and daavan are the palla, the hem",
+     "type": "commentary",
+     "source": "Darpan, Ang 134 (ਸਜਣ ਦਾਵਣਿ) and Ang 135 (gloss of ਲੜਿ)",
+     "check": null
+    },
+    {
+     "fact": "at the wedding the end of the groom's scarf is put in the bride's hand, and the line ਪਲੈ ਤੈਡੈ ਲਾਗੀ (Ang 963) is sung",
+     "type": "history",
+     "source": "https://thesikhencyclopedia.com/anand-karaj ; https://punjabisahit.com/?p=1743",
+     "check": null
+    }
+   ]
+  },
+  "crane": {
+   "en": "The crane: white like the swan, it stands still in the water as if in meditation, but is only waiting for a fish. So it stands for a hypocrite.",
+   "pa": "ਬਗਲਾ: ਹੰਸ ਵਾਂਗ ਚਿੱਟਾ ਹੁੰਦਾ ਹੈ ਅਤੇ ਪਾਣੀ ਵਿੱਚ ਇਉਂ ਖੜ੍ਹਦਾ ਹੈ ਜਿਵੇਂ ਸਮਾਧੀ ਲਾਈ ਹੋਵੇ, ਪਰ ਤੱਕ ਮੱਛੀ ਵਿੱਚ ਹੁੰਦੀ ਹੈ। ਇਸ ਲਈ ਉਹ ਪਖੰਡੀ ਬੰਦੇ ਦੀ ਨਿਸ਼ਾਨੀ ਹੈ।",
+   "facts": [
+    {
+     "fact": "the crane here means a hypocrite",
+     "type": "commentary",
+     "source": "Darpan, Ang 128 (ਬਗੁ: ਬਗਲੇ ਵਾਂਗ ਪਖੰਡੀ)",
+     "check": null
+    },
+    {
+     "fact": "it stands in the water as if in trance",
+     "type": "scripture",
+     "source": "Guru Granth Sahib, Ang 485 (Namdev Ji: ਉਦਕ ਮਾਹਿ ਜੈਸੇ ਬਗੁ ਧਿਆਨੁ ਮਾਡੈ), with the Darpan there",
+     "check": null
+    }
+   ]
+  },
+  "nihkarmi": {
+   "en": "Nihkarmi: free of the bond of deeds. Not one who does nothing, but one who acts without Haumai and without wanting a reward, so that the deeds do not bind.",
+   "pa": "ਨਿਹਕਰਮੀ: ਕਰਮਾਂ ਦੇ ਬੰਧਨ ਤੋਂ ਆਜ਼ਾਦ। ਉਹ ਨਹੀਂ ਜੋ ਕੋਈ ਕੰਮ ਹੀ ਨਾ ਕਰੇ, ਸਗੋਂ ਉਹ ਜੋ ਹਉਮੈ ਅਤੇ ਫਲ ਦੀ ਇੱਛਾ ਤੋਂ ਬਿਨਾਂ ਕੰਮ ਕਰੇ; ਇਸ ਲਈ ਉਸ ਦੇ ਕੰਮ ਉਸ ਨੂੰ ਬੰਨ੍ਹਦੇ ਨਹੀਂ।",
+   "facts": [
+    {
+     "fact": "nihkarmi is one untouched by desire, who acts without wanting the fruit",
+     "type": "commentary",
+     "source": "Darpan, Ang 128 (gloss of ਨਿਹਕਰਮੀ) and Ang 274 (gloss of ਨਿਹਕਰਮ)",
+     "check": null
+    },
+    {
+     "fact": "one who acts in Haumai is not nihkarmi",
+     "type": "scripture",
+     "source": "Guru Granth Sahib, Ang 128 (ਹਉਮੈ ਕਰੈ ਨਿਹਕਰਮੀ ਨ ਹੋਵੈ)",
+     "check": null
+    }
+   ]
+  },
+  "nirgun-sargun": {
+   "en": "Nirgun: God as he is in himself, without form and beyond Maya's three qualities. Sargun: the same God seen in the world he has made.",
+   "pa": "ਨਿਰਗੁਣ: ਪ੍ਰਭੂ ਆਪਣੇ ਆਪ ਵਿੱਚ, ਜਿਸ ਦਾ ਕੋਈ ਰੂਪ ਨਹੀਂ ਅਤੇ ਜੋ ਮਾਇਆ ਦੇ ਤਿੰਨਾਂ ਗੁਣਾਂ ਤੋਂ ਪਰੇ ਹੈ। ਸਰਗੁਣ: ਉਹੀ ਪ੍ਰਭੂ ਆਪਣੀ ਬਣਾਈ ਦੁਨੀਆ ਵਿੱਚ ਦਿਸਦਾ ਹੋਇਆ।",
+   "facts": [
+    {
+     "fact": "nirgun is without Maya's three qualities, sargun with them",
+     "type": "commentary",
+     "source": "Darpan, Ang 103 (gloss of ਨਿਰਗੁਣੁ, ਸਰਗੁਣ) and Ang 128",
+     "check": null
+    }
+   ]
+  }
+ },
+ "checked": false
+}
