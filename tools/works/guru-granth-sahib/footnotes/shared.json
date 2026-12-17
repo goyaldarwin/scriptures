@@ -1228,5 +1228,229 @@
     "was": "the source was 'everyday Punjabi', which cannot be opened"
    }
   ]
+ },
+ "sudh": {
+  "en": "Sudh (\"correct\"): written at the end of many vaars, it shows that the text was compared with the original and is correct.",
+  "pa": "ਸੁਧੁ (ਮਤਲਬ 'ਠੀਕ'): ਕਈ ਵਾਰਾਂ ਦੇ ਅੰਤ ਤੇ ਲਿਖਿਆ ਇਹ ਲਫ਼ਜ਼ ਦੱਸਦਾ ਹੈ ਕਿ ਲਿਖਤ ਅਸਲ ਨਾਲ ਮਿਲਾ ਕੇ ਵੇਖੀ ਗਈ ਹੈ ਅਤੇ ਠੀਕ ਹੈ।",
+  "facts": [
+   {
+    "fact": "sudhu at the end of many vaars means compared with the original and correct",
+    "type": "commentary",
+    "source": "Shabdarth (SGPC 1936-41), Ang 91, footnote",
+    "check": "corrected",
+    "was": "\"a vaar\"; the Shabdarth says many vaars, not every one"
+   }
+  ]
+ },
+ "madhusudan": {
+  "en": "Madhusudan (the slayer of the demon Madhu): in the Puranas a name of Vishnu; in Gurbani a name of God.",
+  "pa": "ਮਧੁਸੂਦਨ (ਮਧੁ ਦੈਂਤ ਨੂੰ ਮਾਰਨ ਵਾਲਾ): ਪੁਰਾਣਾਂ ਵਿੱਚ ਵਿਸ਼ਨੂੰ ਦਾ ਨਾਂ; ਗੁਰਬਾਣੀ ਵਿੱਚ ਪ੍ਰਭੂ ਦਾ ਨਾਂ।",
+  "facts": [
+   {
+    "fact": "destroyer of the demon Madhu, a name of Vishnu",
+    "type": "language",
+    "source": "Monier-Williams, madhu-sUdana",
+    "check": "confirmed"
+   },
+   {
+    "fact": "Vishnu killed the demons Madhu and Kaitabha",
+    "type": "scripture",
+    "source": "bhagavata-purana 7.9.37",
+    "check": "confirmed"
+   }
+  ]
+ },
+ "damodar": {
+  "en": "Damodar (one with a rope round his waist): in the Puranas a name of Krishna, whose mother tied him with a rope when he was a naughty child; in Gurbani a name of God.",
+  "pa": "ਦਮੋਦਰ (ਜਿਸ ਦੇ ਲੱਕ ਦੁਆਲੇ ਰੱਸੀ ਹੋਵੇ): ਪੁਰਾਣਾਂ ਵਿੱਚ ਕ੍ਰਿਸ਼ਨ ਜੀ ਦਾ ਨਾਂ, ਜਿਨ੍ਹਾਂ ਨੂੰ ਬਚਪਨ ਵਿੱਚ ਸ਼ਰਾਰਤ ਕਰਨ ਤੇ ਮਾਂ ਨੇ ਰੱਸੀ ਨਾਲ ਬੰਨ੍ਹਿਆ ਸੀ; ਗੁਰਬਾਣੀ ਵਿੱਚ ਪ੍ਰਭੂ ਦਾ ਨਾਂ।",
+  "facts": [
+   {
+    "fact": "dAmodara = having a rope round the waist, a name of Krishna",
+    "type": "language",
+    "source": "Monier-Williams, dAmodara",
+    "check": "confirmed"
+   },
+   {
+    "fact": "Yashoda ties the child Krishna with a rope for his mischief",
+    "type": "scripture",
+    "source": "bhagavata-purana 10.9.14-10.9.18",
+    "check": "confirmed"
+   }
+  ]
+ },
+ "narhari": {
+  "en": "Narhari (nar, man; hari, lion): in the Puranas a name of Narasimha, the half man, half lion form in which God saved Prahlad; in Gurbani a name of God.",
+  "pa": "ਨਰਹਰਿ (ਨਰ, ਮਨੁੱਖ; ਹਰਿ, ਸ਼ੇਰ): ਪੁਰਾਣਾਂ ਵਿੱਚ ਨਰਸਿੰਘ ਦਾ ਨਾਂ, ਉਹ ਅੱਧਾ ਮਨੁੱਖ, ਅੱਧਾ ਸ਼ੇਰ ਰੂਪ ਜਿਸ ਵਿੱਚ ਪ੍ਰਭੂ ਨੇ ਪ੍ਰਹਿਲਾਦ ਨੂੰ ਬਚਾਇਆ; ਗੁਰਬਾਣੀ ਵਿੱਚ ਪ੍ਰਭੂ ਦਾ ਨਾਂ।",
+  "facts": [
+   {
+    "fact": "the Man-Lion appears, neither man nor beast, and kills Hiranyakashipu, proving Prahlad's word",
+    "type": "scripture",
+    "source": "bhagavata-purana 7.8.18-7.8.30",
+    "check": "confirmed"
+   },
+   {
+    "fact": "narahari = man-lion, a name of Vishnu",
+    "type": "language",
+    "source": "Monier-Williams, nara-hari",
+    "check": "confirmed"
+   }
+  ]
+ },
+ "four-padarath": {
+  "en": "The four padaarath: the four things held in Hindu tradition to be the aims of life: dharam (right living), arth (wealth), kaam (the fulfilment of desires) and mokh (liberation).",
+  "pa": "ਚਾਰ ਪਦਾਰਥ: ਹਿੰਦੂ ਪਰੰਪਰਾ ਵਿੱਚ ਜ਼ਿੰਦਗੀ ਦੇ ਚਾਰ ਮਕਸਦ: ਧਰਮ, ਅਰਥ (ਧਨ), ਕਾਮ (ਇੱਛਾਵਾਂ ਪੂਰੀਆਂ ਹੋਣਾ) ਅਤੇ ਮੋਖ (ਮੁਕਤੀ)।",
+  "facts": [
+   {
+    "fact": "the four: dharam, arth, kaam, mokh",
+    "type": "commentary",
+    "source": "Darpan, Ang 108",
+    "check": "confirmed"
+   },
+   {
+    "fact": "the four are the aims of human life",
+    "type": "language",
+    "source": "Monier-Williams, puruzArTa",
+    "check": "confirmed"
+   }
+  ]
+ },
+ "six-shastras": {
+  "en": "The six Shastras: the books of the six schools of Hindu philosophy: Sankhya, Nyaya, Vaisheshika, Mimamsa, Yoga and Vedanta.",
+  "pa": "ਛੇ ਸ਼ਾਸਤਰ: ਹਿੰਦੂ ਫ਼ਲਸਫ਼ੇ ਦੇ ਛੇ ਮੱਤਾਂ ਦੀਆਂ ਕਿਤਾਬਾਂ: ਸਾਂਖ, ਨਿਆਇ, ਵੈਸ਼ੇਸ਼ਿਕ, ਮੀਮਾਂਸਾ, ਜੋਗ ਅਤੇ ਵੇਦਾਂਤ।",
+  "facts": [
+   {
+    "fact": "the six Shastras named",
+    "type": "commentary",
+    "source": "Darpan, Ang 98",
+    "check": "confirmed"
+   },
+   {
+    "fact": "the six Shastras are six systems, each with its own author and teaching",
+    "type": "commentary",
+    "source": "Darpan, Ang 12 (Chhia Ghar)",
+    "check": "confirmed"
+   }
+  ]
+ },
+ "inverted-lotus": {
+  "en": "The inverted lotus: the heart turned away from God, like a lotus hanging upside down and closed. When God in his grace turns it back to himself, it opens.",
+  "pa": "ਉਲਟਾ ਕਮਲ: ਪ੍ਰਭੂ ਵੱਲੋਂ ਮੁੜਿਆ ਹੋਇਆ ਮਨ, ਪੁੱਠੇ ਲਟਕਦੇ ਬੰਦ ਕੌਲ ਫੁੱਲ ਵਾਂਗ। ਜਦੋਂ ਪ੍ਰਭੂ ਮਿਹਰ ਕਰ ਕੇ ਉਸ ਨੂੰ ਆਪਣੇ ਵੱਲ ਮੋੜਦਾ ਹੈ, ਤਾਂ ਉਹ ਖਿੜ ਪੈਂਦਾ ਹੈ।",
+  "facts": [
+   {
+    "fact": "oondh kaval = the heart-lotus turned away from God's feet, which God by his own grace makes bloom",
+    "type": "commentary",
+    "source": "Darpan, Ang 108",
+    "check": "corrected",
+    "was": "the footnote had the heart turning back and opening of itself"
+   }
+  ]
+ },
+ "thirty-six-foods": {
+  "en": "Thirty-six kinds of food: an old way of saying every sort of tasty dish.",
+  "pa": "ਛੱਤੀ ਕਿਸਮ ਦੇ ਭੋਜਨ: ਹਰ ਤਰ੍ਹਾਂ ਦੇ ਸੁਆਦੀ ਖਾਣੇ ਕਹਿਣ ਦਾ ਪੁਰਾਣਾ ਢੰਗ।",
+  "facts": [
+   {
+    "fact": "chhatih amrit bhojan = fine food of many kinds",
+    "type": "commentary",
+    "source": "Darpan, Ang 100",
+    "check": "confirmed"
+   },
+   {
+    "fact": "thirty-six dishes cooked by mixing the tastes",
+    "type": "tradition",
+    "source": "Bhai Gurdas, Vaar 17, pauri 8 (https://www.searchgurbani.com/bhai-gurdas-vaaran/vaar/17/pauri/8/line/1)",
+    "check": "confirmed"
+   }
+  ]
+ },
+ "womb-prayer": {
+  "pa": "ਮੰਨਿਆ ਜਾਂਦਾ ਸੀ ਕਿ ਬੱਚਾ ਮਾਂ ਦੇ ਪੇਟ ਵਿੱਚ ਪੁੱਠਾ ਲਟਕਿਆ ਪ੍ਰਭੂ ਨੂੰ ਯਾਦ ਕਰਦਾ ਅਤੇ ਅਰਦਾਸਾਂ ਕਰਦਾ ਹੈ, ਪਰ ਜੰਮਦਿਆਂ ਹੀ ਦੁਨੀਆ ਵਿੱਚ ਪੈ ਕੇ ਉਸ ਨੂੰ ਭੁੱਲ ਜਾਂਦਾ ਹੈ। ਪੁਰਾਣਾਂ ਵਿੱਚ ਵੀ ਇਹ ਗੱਲ ਆਉਂਦੀ ਹੈ।",
+  "en": "It was believed that the child, hanging upside down in the womb, remembers God and prays to him, but forgets him once it is born into the world. The Puranas tell of this too.",
+  "facts": [
+   {
+    "fact": "in the womb the soul hangs upside down and prays to the Lord",
+    "type": "commentary",
+    "source": "Darpan, Ang 74",
+    "check": "confirmed"
+   },
+   {
+    "fact": "the child in the womb praises the Lord in distress, and loses its memory as it is born",
+    "type": "scripture",
+    "source": "bhagavata-purana 3.31.11-3.31.23",
+    "check": "confirmed"
+   }
+  ]
+ },
+ "pahare": {
+  "pa": "ਪਹਰੇ: ਇੱਥੇ ਰਾਤ ਦੇ ਚਾਰ ਪਹਿਰ ਮਨੁੱਖ ਦੀ ਉਮਰ ਦੇ ਚਾਰ ਹਿੱਸੇ ਹਨ। ਵਣਜਾਰਾ ਪਿੰਡ-ਪਿੰਡ ਸੌਦਾ ਵੇਚਦਾ ਸੀ ਅਤੇ ਜਿੱਥੇ ਰਾਤ ਪੈਂਦੀ, ਉੱਥੇ ਹੀ ਠਹਿਰ ਜਾਂਦਾ ਸੀ। ਮਨੁੱਖ ਵੀ ਦੁਨੀਆ ਵਿੱਚ ਇੱਕ ਰਾਤ ਲਈ ਨਾਮ ਦਾ ਵਪਾਰ ਕਰਨ ਆਇਆ ਹੈ।",
+  "en": "Pahare (the watches): here the four watches of the night are the four parts of a life. A vanjara (travelling trader) sold his goods from village to village and stopped wherever night fell; so each of us has come into the world for one night, to trade in the Name.",
+  "facts": [
+   {
+    "fact": "a vanjara travels from village to village and spends the four watches of the night where night falls; the soul is such a trader, and life the night",
+    "type": "commentary",
+    "source": "Darpan, Ang 74 (the note on ਪਹਰੇ)",
+    "check": "confirmed"
+   },
+   {
+    "fact": "the four watches are the four stages of life",
+    "type": "commentary",
+    "source": "Faridkot Teeka, the introduction to the Pahare; https://www.sikhiwiki.org/index.php/Pehray",
+    "check": "confirmed"
+   }
+  ]
+ },
+ "vaar": {
+  "pa": "ਵਾਰ: ਪੰਜਾਬ ਵਿੱਚ ਢਾਢੀ ਸੂਰਮਿਆਂ ਦੀਆਂ ਲੜਾਈਆਂ ਵਾਰਾਂ ਵਿੱਚ ਗਾਉਂਦੇ ਸਨ। ਗੁਰੂ ਸਾਹਿਬਾਨ ਨੇ ਇਸੇ ਰੂਪ ਵਿੱਚ ਪ੍ਰਭੂ ਦੀ ਸਿਫ਼ਤ ਗਾਈ। ਵਾਰ ਦੇ ਬੰਦ ਨੂੰ ਪਉੜੀ ਆਖਦੇ ਹਨ; ਪਉੜੀਆਂ ਤੋਂ ਪਹਿਲਾਂ ਆਏ ਸਲੋਕ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੇ ਗ੍ਰੰਥ ਤਿਆਰ ਕਰਨ ਵੇਲੇ ਜੋੜੇ।",
+  "en": "A vaar was a ballad of heroes and battles, sung in Punjab by bards (dhadis). The Gurus used the same form to sing God's praise. Its stanzas are called pauris; the saloks before them were set there by Guru Arjan Dev Ji when he compiled the Granth.",
+  "facts": [
+   {
+    "fact": "a vaar is a heroic ballad of Punjab; dhadis sang them",
+    "type": "history",
+    "source": "https://eos.learnpunjabi.org/VAR.html (Encyclopaedia of Sikhism); https://www.sikhiwiki.org/index.php/Vaar; https://en.wikipedia.org/wiki/Dhadi_(music)",
+    "check": "confirmed"
+   },
+   {
+    "fact": "Guru Arjan Dev Ji added the saloks to the pauris when he compiled the Granth",
+    "type": "history",
+    "source": "https://eos.learnpunjabi.org/VAR.html (Encyclopaedia of Sikhism); Darpan, the introduction to Sri Raag ki Vaar, before Ang 83",
+    "check": "confirmed"
+   }
+  ]
+ },
+ "kasumbha": {
+  "pa": "ਕਸੁੰਭਾ: ਇੱਕ ਫੁੱਲ, ਜਿਸ ਦਾ ਲਾਲ ਰੰਗ ਬਹੁਤ ਸ਼ੋਖ਼ ਪਰ ਕੱਚਾ ਹੁੰਦਾ ਹੈ ਅਤੇ ਛੇਤੀ ਫਿੱਕਾ ਪੈ ਜਾਂਦਾ ਹੈ। ਗੁਰਬਾਣੀ ਵਿੱਚ ਇਹ ਮਾਇਆ ਦੇ ਥੋੜ੍ਹੇ ਦਿਨਾਂ ਦੇ ਸੁਖ ਦੀ ਨਿਸ਼ਾਨੀ ਹੈ; ਪ੍ਰਭੂ ਦਾ ਪਿਆਰ ਮਜੀਠ ਵਰਗਾ ਪੱਕਾ ਰੰਗ ਹੈ।",
+  "en": "The safflower (kasumbha): a flower whose red dye is very bright but does not hold, and soon fades. In Gurbani it stands for the short-lived pleasure of Maya; the love of God is like the fast red of madder (majith).",
+  "facts": [
+   {
+    "fact": "the safflower's colour is bright but is gone or faded in a few days, and stands for Maya",
+    "type": "commentary",
+    "source": "Darpan, Ang 85, and on ਕਸੁੰਭ elsewhere (darpan.txt lines 5268, 24907, 26489, 52783)",
+    "check": "confirmed"
+   },
+   {
+    "fact": "madder gives the fast colour that the Name is likened to",
+    "type": "commentary",
+    "source": "Darpan on ਮਜੀਠੈ ਰੰਗੁ (darpan.txt lines 14422, 14451)",
+    "check": "confirmed"
+   }
+  ]
+ },
+ "bhagauti": {
+  "pa": "ਭਗਉਤੀ: ਭਗਵਾਨ ਵਿਸ਼ਨੂੰ ਜਾਂ ਉਸ ਦੇ ਅਵਤਾਰ ਕ੍ਰਿਸ਼ਨ ਜੀ ਦਾ ਭਗਤ ਅਖਵਾਉਣ ਵਾਲਾ, ਜੋ ਨੱਚ ਕੇ, ਵਰਤ ਰੱਖ ਕੇ ਅਤੇ ਤੁਲਸੀ ਦੀ ਮਾਲਾ ਪਾ ਕੇ ਆਪਣੀ ਭਗਤੀ ਵਿਖਾਉਂਦਾ ਸੀ।",
+  "en": "Bhagauti: one who called himself a devotee of Bhagavan (Vishnu, or Krishna, held to be his avatar) and showed his devotion by dancing, fasting and wearing a rosary of tulsi.",
+  "facts": [
+   {
+    "fact": "a Bhagauti is a devotee of Krishna, Vishnu's avatar, who shows his devotion by dancing",
+    "type": "commentary",
+    "source": "Darpan, Ang 88; Faridkot Teeka, Ang 71 (dancing)",
+    "check": "confirmed"
+   },
+   {
+    "fact": "he is a Vaishnav who keeps fasts and wears the tulsi rosary",
+    "type": "commentary",
+    "source": "Darpan and Santhya, Ang 71 (on ਭਗਉਤੀ)",
+    "check": "confirmed"
+   }
+  ]
  }
 }

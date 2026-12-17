@@ -8,14 +8,15 @@
      {
       "fact": "Kanh (ਕਾਨੁ) is Krishna; the gopis are cowherd women",
       "type": "commentary",
-      "source": "Darpan on ਗੋਪੀ ਕਾਨੁ (Sorath M4, Ang 606, and Maru M1, Ang 1035); Faridkot Teeka, Ang 174",
-      "check": null
+      "source": "Darpan, Ang 174, shabad 68 (ਕਾਨ੍ਹੁ—ਕ੍ਰਿਸ਼ਨ । ਗੋਪੀ—ਗਵਾਲਣ)",
+      "check": "corrected",
+      "was": "the Faridkot Teeka was cited for \"cowherd women\", but it reads the gopi here as Radhika"
      },
      {
       "fact": "Krishna suddenly disappeared and the gopis searched for him from forest to forest",
       "type": "scripture",
       "source": "bhagavata-purana 10.30.1-10.30.4",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -31,7 +32,7 @@
   "176.2": [
    {
     "pa": "ਬ੍ਰਿਖ ਇੱਥੇ ਬਲਦ ਹੈ, ਰੁੱਖ ਨਹੀਂ: ਸੰਸਕ੍ਰਿਤ ਦੇ 'ਵ੍ਰਿਸ਼' ਤੋਂ, ਜਿਸ ਦਾ ਅਰਥ ਬਲਦ ਹੈ। ਘੋੜੇ ਵਾਂਗ ਬਲਦ ਨੂੰ ਵੀ ਜੋਇਆ ਜਾਂਦਾ ਹੈ।",
-    "en": "Brikh here is the ox (Sanskrit vrisha), not a tree; like the horse, it is yoked.",
+    "en": "Brikh here is the ox (from Sanskrit vrisha, a bull), not a tree; like the horse, it is yoked.",
     "from": [
      0
     ],
@@ -39,14 +40,14 @@
      {
       "fact": "Brikh in this line is the ox",
       "type": "commentary",
-      "source": "Santhya, pothi 3, Ang 176, word notes (ਬ੍ਰਿਖ- ਬੈਲ, ਬਲਦ)",
-      "check": null
+      "source": "Darpan, Ang 176, shabad 72 (ਬ੍ਰਿਖ—ਬਲਦ); Santhya, pothi 3, Ang 176, word notes (ਬ੍ਰਿਖ- ਬੈਲ, ਬਲਦ). The Faridkot Teeka gives \"tree\" first and \"ox\" second",
+      "check": "confirmed"
      },
      {
       "fact": "Sanskrit vrisha means a bull",
       "type": "language",
       "source": "Monier-Williams and Apte, वृष (vfza)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -74,8 +75,8 @@
   ],
   "180.3": [
    {
-    "pa": "ਸ਼ਾਹ ਇੱਥੇ ਸ਼ਾਹੂਕਾਰ ਹੈ, ਜੋ ਵਪਾਰੀਆਂ ਨੂੰ ਭਰੋਸੇ (ਵਿਸਾਹੁ) ਉੱਤੇ ਉਧਾਰ ਮਾਲ ਜਾਂ ਪੈਸਾ ਦਿੰਦਾ ਹੈ। ਪ੍ਰਭੂ ਸ਼ਾਹ ਹੈ, ਬੰਦਾ ਨਾਮ ਦਾ ਵਪਾਰੀ ਹੈ, ਅਤੇ ਗੁਰੂ ਉਸ ਦੀ ਜ਼ਮਾਨਤ ਦਿੰਦਾ ਹੈ।",
-    "en": "The Shah here is the banker who gives traders goods or money on trust (visah): God is the Banker, the soul a trader in the Name, and the Guru stands surety for him.",
+    "pa": "ਸ਼ਾਹ ਇੱਥੇ ਸ਼ਾਹੂਕਾਰ ਹੈ, ਜੋ ਵਪਾਰੀਆਂ ਨੂੰ ਭਰੋਸੇ (ਵਿਸਾਹੁ) ਉੱਤੇ ਵਪਾਰ ਲਈ ਪੈਸਾ ਉਧਾਰ ਦਿੰਦਾ ਹੈ। ਪ੍ਰਭੂ ਸ਼ਾਹ ਹੈ, ਬੰਦਾ ਨਾਮ ਦਾ ਵਪਾਰੀ ਹੈ, ਅਤੇ ਗੁਰੂ ਉਸ ਦੀ ਜ਼ਮਾਨਤ ਦਿੰਦਾ ਹੈ।",
+    "en": "The Shah here is the banker who lends traders their money on trust (visah): God is the Banker, the person a trader in the Name, and the Guru stands surety for him.",
     "from": [
      0
     ],
@@ -84,13 +85,20 @@
       "fact": "Shah is God as the banker, the trader deals in the Name, and visah is trust",
       "type": "commentary",
       "source": "Darpan, Ang 181, shabad 85",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The Guru's visah (last line) is the Guru's surety",
       "type": "commentary",
       "source": "Darpan, Ang 181, shabad 85 (ਵੇਸਾਹਿ—ਇਤਬਾਰ ਨਾਲ, ਹਾਮੀ ਨਾਲ)",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "A sah or sahukar is a banker; bankers of Mughal India lent money to traders",
+      "type": "history",
+      "source": "Platts, sāhū (a merchant; a banker =sāh); https://lotusarise.com/indian-mercantile-classes-banking-insurance-and-credit-systems-in-mughal-india/",
+      "check": "corrected",
+      "was": "the footnote said \"goods or money on trust\" with no fact or source; no source was found for goods"
      }
     ]
    }
@@ -112,13 +120,13 @@
       "fact": "The stones are stone-hearted people",
       "type": "commentary",
       "source": "Darpan, Ang 182-183, shabad 90",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The stones are people heavy with sins",
       "type": "commentary",
       "source": "Faridkot Teeka, Ang 182, on ਜਿਸੁ ਸਿਮਰਤ ਡੂਬਤ ਪਾਹਨ ਤਰੇ",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -146,20 +154,20 @@
       "fact": "In the last line the real sati is the wife faithful to her husband",
       "type": "commentary",
       "source": "Darpan, Ang 185, shabad 99",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Sanskrit sati means a good, virtuous or faithful wife",
       "type": "language",
       "source": "Monier-Williams and Apte, सती (satI)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "185.4": [
    {
-    "pa": "ਪਿਉ ਦਾਦੇ ਦਾ ਖ਼ਜ਼ਾਨਾ: ਟੀਕਾਕਾਰਾਂ ਅਨੁਸਾਰ ਪਹਿਲੇ ਗੁਰੂ ਸਾਹਿਬਾਨ ਦੀ ਬਾਣੀ, ਜੋ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੂੰ ਵਿਰਸੇ ਵਿੱਚ ਮਿਲੀ। ਗੁਰੂ ਰਾਮਦਾਸ ਜੀ ਉਹਨਾਂ ਦੇ ਪਿਤਾ ਸਨ ਅਤੇ ਗੁਰੂ ਅਮਰਦਾਸ ਜੀ ਨਾਨਾ।",
+    "pa": "ਪਿਉ ਦਾਦੇ ਦਾ ਖ਼ਜ਼ਾਨਾ: ਟੀਕਿਆਂ ਅਨੁਸਾਰ ਪਹਿਲੇ ਗੁਰੂ ਸਾਹਿਬਾਨ ਦੀ ਬਾਣੀ, ਜੋ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੂੰ ਵਿਰਸੇ ਵਿੱਚ ਮਿਲੀ। ਗੁਰੂ ਰਾਮਦਾਸ ਜੀ ਉਹਨਾਂ ਦੇ ਪਿਤਾ ਸਨ ਅਤੇ ਗੁਰੂ ਅਮਰਦਾਸ ਜੀ ਨਾਨਾ।",
     "en": "The treasure of father and grandfather: the commentators take it to be the Bani of the earlier Gurus, which came down to Guru Arjan Dev Ji as his inheritance. Guru Ram Das Ji was his father, and Guru Amar Das Ji his mother's father.",
     "from": [
      0
@@ -168,20 +176,20 @@
      {
       "fact": "The treasure is the Bani of the earlier Gurus, received by Guru Arjan Dev Ji",
       "type": "commentary",
-      "source": "Darpan, essay quoting this shabad (ਇਹ ਸ਼ਬਦ ਉਸੇ ਬਖ਼ਸ਼ਸ਼ ਦੇ ਜ਼ਿਕਰ ਵਿਚ); Faridkot Teeka, Ang 186",
-      "check": null
+      "source": "Darpan, Ang 186, shabad 100 (ਅਰਥ, stanza 1, and the note under it); Faridkot Teeka, Ang 186",
+      "check": "confirmed"
      },
      {
       "fact": "The father is Guru Ram Das Ji and the grandfather Guru Amar Das Ji",
       "type": "commentary",
       "source": "Faridkot Teeka, Ang 186",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Guru Arjan Dev Ji was the son of Guru Ram Das Ji and Bibi Bhani, the daughter of Guru Amar Das Ji",
       "type": "history",
       "source": "https://www.sikhiwiki.org/index.php/Bibi_Bhani_ji ; https://en.wikipedia.org/wiki/Guru_Arjan",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -208,39 +216,47 @@
       "fact": "It is spoken to one wailing over a relative",
       "type": "commentary",
       "source": "Darpan, Ang 188, shabad 112; Santhya, pothi 3 (ਹੇ (ਰੋਣ ਵਾਲੇ) ਮੂਰਖ)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "A banker was weeping over his father's death, and the Guru spoke this to him",
       "type": "commentary",
       "source": "Faridkot Teeka, Ang 188, note before the shabad",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "190.3": [
    {
-    "pa": "ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਇਹ ਸ਼ਬਦ ਉਦੋਂ ਦਾ ਹੈ ਜਦੋਂ ਬਾਲਕ (ਗੁਰੂ) ਹਰਿਗੋਬਿੰਦ ਜੀ ਦੀ ਜਾਨ ਬਚੀ। ਪਰੰਪਰਾ ਹੈ ਕਿ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦੇ ਵੱਡੇ ਭਰਾ ਪ੍ਰਿਥੀ ਚੰਦ ਨੇ ਇੱਕ ਦਾਈ ਭੇਜੀ ਸੀ, ਜੋ ਥਣਾਂ ਤੇ ਜ਼ਹਿਰ ਲਾ ਕੇ ਆਈ ਸੀ।",
-    "en": "By the Faridkot Teeka this shabad is about the saving of the child Hargobind, later the Sixth Guru. By tradition Prithi Chand, the elder brother of Guru Arjan Dev Ji, sent a nurse with poison on her breasts to kill him.",
+    "pa": "ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਗੁਰੂ ਜੀ ਨੇ ਇਹ ਸ਼ਬਦ ਉਦੋਂ ਉਚਾਰਿਆ ਜਦੋਂ ਬਾਲਕ ਹਰਿਗੋਬਿੰਦ ਜੀ (ਬਾਅਦ ਵਿੱਚ ਛੇਵੇਂ ਗੁਰੂ) ਦੀ ਜਾਨ ਬਚੀ। ਪਰੰਪਰਾ ਹੈ ਕਿ ਉਹਨਾਂ ਦੇ ਤਾਏ ਪ੍ਰਿਥੀ ਚੰਦ ਨੇ ਉਹਨਾਂ ਨੂੰ ਮਾਰਨ ਲਈ ਇੱਕ ਦਾਈ ਭੇਜੀ ਸੀ, ਜੋ ਛਾਤੀ ਤੇ ਜ਼ਹਿਰ ਲਾ ਕੇ ਆਈ। ਦਰਪਣ ਅਨੁਸਾਰ ਇਹ ਸ਼ਬਦ ਹਰ ਉਸ ਬੰਦੇ ਬਾਰੇ ਹੈ ਜਿਸ ਦੀ ਗੁਰੂ ਰਾਖੀ ਕਰਦਾ ਹੈ।",
+    "en": "By the Faridkot Teeka the Guru spoke this shabad when the child Hargobind, later the Sixth Guru, was saved from death. By tradition his uncle Prithi Chand had sent a nurse to kill him with poison on her breasts. The Darpan takes the shabad to be about anyone whom the Guru protects.",
     "facts": [
      {
       "fact": "The shabad was spoken on the saving of Guru Hargobind from the nurse sent by Prithi Chand with poison on her breasts",
       "type": "commentary",
-      "source": "Faridkot Teeka, Ang 190, note before the shabad (ਭਾਈ ਪ੍ਰਿਥੀਏ ਕੀ ਭੇਜੀ ਹੋਈ ਦਾਈ)",
-      "check": null
+      "source": "Faridkot Teeka, Ang 190, note before the shabad (ਭਾਈ ਪ੍ਰਿਥੀਏ ਕੀ ਭੇਜੀ ਹੋਈ ਦਾਈ); Santhya, pothi 3, shabad 123, says only that some gyanis think it may be so",
+      "check": "corrected",
+      "was": "the footnote did not say that other commentaries do not tie the shabad to this event"
      },
      {
-      "fact": "Sikh tradition tells of a nurse sent to poison the child Hargobind",
+      "fact": "The Darpan reads the shabad of anyone who lives by the Guru, saved from lust and the other foes, with no event named",
+      "type": "commentary",
+      "source": "Darpan, Ang 190, shabad 123",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Sikh tradition tells of a nurse, sent by Prithi Chand, who came to poison the child Hargobind at the breast; some tellings name his wife Karmo as the sender. None of these pages ties it to this shabad",
       "type": "tradition",
-      "source": "https://sikhnet.com/node/100241 ; https://www.sikhiwiki.org/index.php/Guru_arjun_Dev%27s_preaching_Tours",
-      "check": null
+      "source": "https://sikhnet.com/node/65395 ; https://www.sikhiwiki.org/index.php/Guru_arjun_Dev%27s_preaching_Tours ; https://sikhnet.com/node/100241",
+      "check": "corrected",
+      "was": "the cited pages tell the story but name no shabad, and one (sikhnet 100241) calls her the nurse of Karmo, Prithi Chand's wife; pages that name Prithi Chand added"
      },
      {
-      "fact": "Prithi Chand was the eldest brother of Guru Arjan Dev Ji, and Hargobind became the Sixth Guru",
+      "fact": "Prithi Chand was the eldest brother of Guru Arjan Dev Ji, so the uncle of Hargobind, who became the Sixth Guru",
       "type": "history",
-      "source": "https://sikhnet.com/node/65395 ; https://www.sikhiwiki.org/index.php/Arjan_Dev",
-      "check": null
+      "source": "https://sikhnet.com/node/65395 ; https://en.wikipedia.org/wiki/Guru_Arjan",
+      "check": "confirmed"
      }
     ]
    }
@@ -257,13 +273,13 @@
       "fact": "Gur murat here is the Guru's Shabad, not a picture to fix the mind on",
       "type": "commentary",
       "source": "Darpan, Ang 192, shabad 130",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Bhai Gurdas: ਗੁਰ ਮੂਰਤਿ ਗੁਰ ਸਬਦੁ ਹੈ",
       "type": "scripture",
-      "source": "Bhai Gurdas, Vaar 24, pauri 25: https://www.searchgurbani.com/bhai-gurdas-vaaran/vaar/24/pauri/25/line/1",
-      "check": null
+      "source": "Bhai Gurdas, Vaar 24, pauri 25, line 6: https://www.searchgurbani.com/bhai-gurdas-vaaran/vaar/24/pauri/25/line/1 ; quoted in the Darpan, Ang 192",
+      "check": "confirmed"
      }
     ]
    }
@@ -304,7 +320,7 @@
    "now": "the one (Name) alone is (their) trade; in the one (Name) alone they deal;",
    "new": "The one (Name) alone is (their) trade; in the one (Name) alone they deal;",
    "why": "The line before ends with a full stop, so this one begins a sentence and needs its capital.",
-   "check": null
+   "check": "confirmed"
   },
   {
    "id": "183.3",
@@ -313,7 +329,7 @@
    "now": "(his) attention rests on the One alone, and in (his) mind is love for the One alone;",
    "new": "(His) attention rests on the One alone, and in (his) mind is love for the One alone;",
    "why": "The line before ends with a full stop, so this one begins a sentence and needs its capital.",
-   "check": null
+   "check": "confirmed"
   }
  ],
  "new_shared": {
@@ -322,58 +338,71 @@
    "en": "Rahao Dooja: a second Rahao. The Rahao is the line of a shabad that is sung again and again as its refrain. A few shabads have two; often the first asks a question and the second answers it.",
    "facts": [
     {
-     "fact": "The first Rahao asks a question and the second answers it",
+     "fact": "Often the first Rahao asks a question and the second answers it",
      "type": "commentary",
-     "source": "Darpan, Ang 179, shabad 81, note on ਰਹਾਉ ਦੂਜਾ",
-     "check": null
+     "source": "Darpan, Ang 179, shabad 81, note on ਰਹਾਉ ਦੂਜਾ; Shabdarth (1936-41), Asa M5, shabad 52 (Ang 384), note on the second Rahao; also plain in guru-granth-sahib 175.3",
+     "check": "confirmed"
+    },
+    {
+     "fact": "Only a few shabads are marked with a second Rahao",
+     "type": "scripture",
+     "source": "guru-granth-sahib: ਰਹਾਉ ਦੂਜਾ stands 25 times in the text",
+     "check": "confirmed"
     },
     {
      "fact": "The Rahao is sung as the refrain",
      "type": "tradition",
-     "source": "https://www.sikhiwiki.org/index.php/Rahao ; https://www.revisiondojo.com/ib/ib-world-religions/ib-world-religions-731-the-guru-granth-sahib-revelation-and-composition/notes",
-     "check": null
+     "source": "https://sikhri.org/articles/stanza-structure-in-a-sabad ; https://www.sikhiwiki.org/index.php/Gurmat_Sangeet ; https://www.sikhiwiki.org/index.php/Rahao",
+     "check": "corrected",
+     "was": "one cited page (revisiondojo) does not mention the Rahao at all"
     }
    ]
   },
   "saringpani": {
-   "pa": "ਸਾਰਿੰਗਪਾਣੀ: ਜਿਸ ਦੇ ਹੱਥ ਵਿੱਚ ਸਾਰਿੰਗ ਧਨੁਖ ਹੈ। ਪੁਰਾਣਾਂ ਵਿੱਚ ਇਹ ਵਿਸ਼ਨੂੰ ਦਾ ਨਾਂ ਹੈ, ਸਾਰਿੰਗ ਉਸ ਦਾ ਧਨੁਖ ਹੈ; ਗੁਰਬਾਣੀ ਵਿੱਚ ਇਹ ਇੱਕ ਪ੍ਰਭੂ ਦਾ ਨਾਂ ਹੈ।",
-   "en": "Saringpani: the one who holds the bow Sarang in his hand. In the Puranas it is a name of Vishnu, whose bow is the Sarang; in Gurbani it is a name for the one God.",
+   "pa": "ਸਾਰਿੰਗਪਾਣੀ: ਜਿਸ ਦੇ ਹੱਥ ਵਿੱਚ ਸਾਰਿੰਗ ਨਾਂ ਦਾ ਧਨੁਖ (ਕਮਾਨ) ਹੈ। ਪੁਰਾਣਾਂ ਵਿੱਚ ਇਹ ਵਿਸ਼ਨੂੰ ਦਾ ਨਾਂ ਹੈ, ਸਾਰਿੰਗ ਉਸ ਦਾ ਧਨੁਖ ਹੈ; ਗੁਰਬਾਣੀ ਵਿੱਚ ਇਹ ਇੱਕ ਪ੍ਰਭੂ ਦਾ ਨਾਂ ਹੈ।",
+   "en": "Saringpani: the one who holds the bow Saring in his hand. In the Puranas it is a name of Vishnu, whose bow is the Saring; in Gurbani it is a name for the one God.",
    "facts": [
     {
-     "fact": "Saringpani is he who has the bow Sarang in his hand; in Gurbani, God",
+     "fact": "Saringpani is he who has the bow Saring in his hand; in Gurbani, God",
      "type": "commentary",
      "source": "Darpan, Ang 182, shabad 89 (ਸਾਰਿੰਗ—ਧਨੁਖ । ਪਾਣਿ—ਹੱਥ)",
-     "check": null
+     "check": "confirmed"
     },
     {
      "fact": "Sharngapani is a name of Vishnu, and Sharnga is his bow",
      "type": "language",
      "source": "Monier-Williams, शार्ङ्गपाणि (SArNgapARi) and शार्ङ्ग (SArNga)",
-     "check": null
+     "check": "confirmed"
     },
     {
      "fact": "Vishnu is the wielder of the Sharnga bow",
      "type": "scripture",
      "source": "bhagavata-purana 4.10.30, 8.12.45",
-     "check": null
+     "check": "confirmed"
     }
    ]
   },
   "neesan": {
-   "pa": "ਨੀਸਾਨੁ: ਮੋਹਰ ਵਾਲਾ ਪਰਵਾਨਾ, ਜਿਸ ਨੂੰ ਵਿਖਾ ਕੇ ਰਾਹੀ ਨੂੰ ਅੱਗੇ ਲੰਘਣ ਦਿੱਤਾ ਜਾਂਦਾ ਸੀ (ਰਾਹਦਾਰੀ)। ਇੱਥੇ ਨਾਮ ਉਹ ਪਰਵਾਨਾ ਹੈ, ਜਿਸ ਨਾਲ ਪ੍ਰਭੂ ਦੇ ਦਰ ਤੇ ਬੰਦਾ ਕਬੂਲ ਹੁੰਦਾ ਹੈ।",
-   "en": "Neesan: a stamped pass that a traveller showed in order to be let through. Here the Naam is the pass with which a person is accepted at the Lord's door.",
+   "pa": "ਨੀਸਾਨੁ: ਮੋਹਰ ਵਾਲਾ ਪਰਵਾਨਾ (ਪਾਸ), ਜਿਸ ਨੂੰ ਵਿਖਾ ਕੇ ਰਾਹੀ ਨੂੰ ਅੱਗੇ ਲੰਘਣ ਦਿੱਤਾ ਜਾਂਦਾ ਸੀ। ਗੁਰਬਾਣੀ ਵਿੱਚ ਨਾਮ ਇਹੋ ਜਿਹਾ ਪਰਵਾਨਾ ਹੈ, ਜਿਸ ਨਾਲ ਬੰਦਾ ਪ੍ਰਭੂ ਦੇ ਦਰ ਤੇ ਕਬੂਲ ਹੁੰਦਾ ਹੈ।",
+   "en": "Neesan: a stamped pass that a traveller showed in order to be let through. In Gurbani the Naam is such a pass: with it a person is accepted at the Lord's door.",
    "facts": [
     {
      "fact": "Neesan is a pass, a permit for the road",
      "type": "commentary",
      "source": "Darpan, Ang 193, shabad 138 (ਨੀਸਾਨੁ—ਪਰਵਾਨਾ, ਰਾਹਦਾਰੀ)",
-     "check": null
+     "check": "confirmed"
+    },
+    {
+     "fact": "The Naam is the pass with which one is accepted at God's door",
+     "type": "commentary",
+     "source": "Darpan, Ang 193, shabad 138 (ਨਾਮ ਦੀ ਰਾਹਦਾਰੀ), and Ang 107 and 109 (ਰਾਹਦਾਰੀ); Faridkot Teeka, Ang 193 (ਨੀਸਾਨੁ: ਪਰਵਾਨਾ)",
+     "check": "confirmed"
     },
     {
      "fact": "nishan is a seal or stamp",
      "type": "language",
      "source": "Platts, nishān (seal, stamp)",
-     "check": null
+     "check": "confirmed"
     }
    ]
   },
@@ -382,19 +411,19 @@
    "en": "Cowrie: a small seashell that was used in those days as the smallest of small change; so it stands for a thing worth almost nothing.",
    "facts": [
     {
-     "fact": "The cowrie shell was used as money in India, for the smallest dealings, into the nineteenth century",
+     "fact": "The cowrie shell was used as money in India, for small local dealings, into the nineteenth century",
      "type": "history",
      "source": "https://en.banglapedia.org/index.php/Cowrie ; https://www.businesstoday.in/amp/latest/trends/photo/present-and-history-of-indian-currency-544826-2026-07-24",
-     "check": null
+     "check": "confirmed"
     },
     {
      "fact": "kauri is a small shell used as a coin, and kauri-bhar means very little",
      "type": "language",
      "source": "Platts, kauṛī",
-     "check": null
+     "check": "confirmed"
     }
    ]
   }
  },
- "checked": false
+ "checked": true
 }
