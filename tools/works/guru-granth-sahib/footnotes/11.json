@@ -310,16 +310,7 @@
   ],
   "229.3": [
    {
-    "pa": "ਬਗਲਾ ਪਾਣੀ ਵਿੱਚ ਅਡੋਲ ਖੜ੍ਹਾ ਇਉਂ ਲੱਗਦਾ ਹੈ ਜਿਵੇਂ ਸਮਾਧੀ ਲਾਈ ਹੋਵੇ, ਪਰ ਉਹ ਮੱਛੀ ਫੜਨ ਦੀ ਤਾਕ ਵਿੱਚ ਹੁੰਦਾ ਹੈ। ਇਸ ਲਈ ਉਹ ਪਖੰਡੀ ਦੀ ਨਿਸ਼ਾਨੀ ਹੈ।",
-    "en": "The crane stands so still in the water that it seems to be in meditation, but it is waiting to catch a fish. So it stands for a hypocrite.",
-    "facts": [
-     {
-      "fact": "The bagla stands as if in meditation but only catches fish",
-      "type": "commentary",
-      "source": "Darpan, Ang 751 (ਬਗੁਲੇ); Darpan, Ang 230 (ਬਗ—ਬਗਲਾ)",
-      "check": null
-     }
-    ]
+    "key": "heron"
    },
    {
     "key": "four-ages"
@@ -572,115 +563,6 @@
   ]
  },
  "meaning_fixes": [],
- "new_shared": {
-  "harichand": {
-   "pa": "ਹਰੀਚੰਦ (ਹਰਿਸ਼ਚੰਦਰ): ਸੱਚ ਅਤੇ ਦਾਨ ਲਈ ਮਸ਼ਹੂਰ ਰਾਜਾ। ਪੁਰਾਣਾਂ ਦੀ ਕਥਾ ਵਿੱਚ ਉਸ ਨੇ ਸਾਰਾ ਰਾਜ ਰਿਸ਼ੀ ਵਿਸ਼ਵਾਮਿੱਤਰ ਨੂੰ ਦੇ ਦਿੱਤਾ, ਅਤੇ ਬਾਕੀ ਦੀ ਦੱਛਣਾ ਦੇਣ ਲਈ ਆਪਣੀ ਪਤਨੀ, ਪੁੱਤਰ ਅਤੇ ਆਪਣੇ ਆਪ ਨੂੰ ਵੀ ਵੇਚ ਦਿੱਤਾ।",
-   "en": "Harichand (Harishchandra): a king famed for truth and giving. In the Puranas' story he gave his whole kingdom to the sage Vishvamitra, and to pay the rest of the sage's fee he sold his wife, his son and himself.",
-   "facts": [
-    {
-     "fact": "He gave his whole kingdom to Vishvamitra to keep his word, then sold his wife, son and himself to clear the debt",
-     "type": "scripture",
-     "source": "Markandeya Purana 8, https://www.wisdomlib.org/hinduism/book/the-markandeya-purana/d/doc117035.html; Puranic Encyclopaedia, https://www.wisdomlib.org/hinduism/compilation/puranic-encyclopaedia/d/doc241617.html",
-     "check": null
-    },
-    {
-     "fact": "ਹਰੀਚੰਦੁ is this king",
-     "type": "commentary",
-     "source": "Darpan, Ang 224",
-     "check": null
-    }
-   ]
-  },
-  "janmejay": {
-   "pa": "ਜਨਮੇਜਾ: ਰਾਜਾ ਪਰੀਖਿਤ ਦਾ ਪੁੱਤਰ। ਰਵਾਇਤ ਅਨੁਸਾਰ ਉਸ ਨੇ ਗੁਰੂ ਬਿਆਸ ਦੇ ਵਰਜਣ ਤੇ ਵੀ ਉਸ ਦੀ ਨਹੀਂ ਮੰਨੀ, ਗੁੱਸੇ ਵਿੱਚ ਅਠਾਰਾਂ ਬ੍ਰਾਹਮਣ ਮਰਵਾ ਦਿੱਤੇ, ਅਤੇ ਉਸ ਨੂੰ ਕੋਹੜ ਹੋ ਗਿਆ।",
-   "en": "Janmejay: the son of King Parikhit. By tradition he did not heed the warning of his guru, Vyas; in anger he had eighteen Brahmins killed, and was struck with leprosy.",
-   "facts": [
-    {
-     "fact": "Janmejay, Parikhit's son, had eighteen Brahmins killed at his sacrifice and got leprosy; Vyas was his guru",
-     "type": "commentary",
-     "source": "Darpan, Ang 225 (ਜਨਮੇਜੈ)",
-     "check": null
-    },
-    {
-     "fact": "Vyas warned him beforehand and he did not listen",
-     "type": "commentary",
-     "source": "Darpan, Ang 1344",
-     "check": null
-    },
-    {
-     "fact": "Janamejaya, Parikshit's son, bore the guilt of killing a Brahmin",
-     "type": "scripture",
-     "source": "mahabharata 12.150.3",
-     "check": null
-    }
-   ]
-  },
-  "five-creatures": {
-   "pa": "ਇਹ ਜੀਵ ਇੱਕ-ਇੱਕ ਚਸਕੇ ਪਿੱਛੇ ਮਰਦੇ ਹਨ: ਭੌਰਾ ਸੁਗੰਧ ਪਿੱਛੇ, ਕੰਵਲ ਦੇ ਫੁੱਲ ਵਿੱਚ ਫਸ ਕੇ; ਪਤੰਗਾ ਦੀਵੇ ਦੀ ਚਮਕ ਪਿੱਛੇ; ਹਾਥੀ ਹਥਣੀ ਦੇ ਲਾਲਚ ਵਿੱਚ; ਮੱਛੀ ਕੁੰਡੀ ਦੇ ਸੁਆਦ ਪਿੱਛੇ; ਅਤੇ ਹਿਰਨ ਸ਼ਿਕਾਰੀ ਦੇ ਸੰਗੀਤ ਪਿੱਛੇ।",
-   "en": "Each of these creatures dies of one craving: the bumble-bee of scent, trapped in the lotus flower; the moth of the lamp's brightness; the elephant of lust for a cow elephant; the fish of the taste of the bait; the deer of the hunter's music.",
-   "facts": [
-    {
-     "fact": "Deer, fish, bee, moth and elephant each die of one sense: hearing, taste, smell, sight, lust",
-     "type": "commentary",
-     "source": "Darpan, Ang 486 (ਮ੍ਰਿਗ ਮੀਨ ਭ੍ਰਿੰਗ ਪਤੰਗ ਕੁੰਚਰ)",
-     "check": null
-    },
-    {
-     "fact": "The bee is caught in the petals of the lotus",
-     "type": "commentary",
-     "source": "Darpan, Ang 454, Ang 462",
-     "check": null
-    },
-    {
-     "fact": "The moth in the fire, the elephant caught through a she-elephant, the deer snared by the hunter's music, the fish by the bait",
-     "type": "scripture",
-     "source": "bhagavata-purana 11.8.7-8, 11.8.13, 11.8.17, 11.8.19",
-     "check": null
-    }
-   ]
-  },
-  "brahma-lotus": {
-   "pa": "ਪੁਰਾਣਾਂ ਦੀ ਕਥਾ ਵਿੱਚ ਬ੍ਰਹਮਾ ਉਸ ਕੰਵਲ ਵਿੱਚੋਂ ਜੰਮਿਆ ਜੋ ਵਿਸ਼ਨੂੰ ਦੀ ਧੁੰਨੀ ਵਿੱਚੋਂ ਉੱਗਿਆ ਸੀ। ਕੰਵਲ ਦੀ ਜੜ੍ਹ ਲੱਭਣ ਲਈ ਉਹ ਡੰਡੀ ਦੇ ਅੰਦਰੋਂ ਹੇਠਾਂ ਉੱਤਰਦਾ ਗਿਆ, ਪਰ ਜੜ੍ਹ ਨਾ ਲੱਭੀ।",
-   "en": "In the Puranas' story Brahma was born from a lotus that grew out of Vishnu's navel. To find the lotus's root he went down and down inside its stalk, but could not find it.",
-   "facts": [
-    {
-     "fact": "Brahma was born in the lotus that sprang from Vishnu's navel",
-     "type": "scripture",
-     "source": "bhagavata-purana 3.8.13-15",
-     "check": null
-    },
-    {
-     "fact": "He went down through the hollow stalk looking for its support and did not reach it",
-     "type": "scripture",
-     "source": "bhagavata-purana 3.8.19-20",
-     "check": null
-    },
-    {
-     "fact": "ਬ੍ਰਹਮ ਕਮਲੁ is this lotus",
-     "type": "commentary",
-     "source": "Darpan, Ang 227",
-     "check": null
-    }
-   ]
-  },
-  "karhala": {
-   "pa": "ਕਰਹਲਾ: ਊਠ, ਜਾਂ ਊਠ ਦਾ ਬੱਚਾ। ਬੇਮੁਹਾਰਾ ਊਠ (ਜਿਸ ਦੇ ਨੱਕ ਵਿੱਚ ਨਕੇਲ ਨਹੀਂ) ਜਿੱਧਰ ਜੀਅ ਕਰੇ ਤੁਰ ਪੈਂਦਾ ਹੈ; ਮਨ ਵੀ ਇਉਂ ਹੀ ਭਟਕਦਾ ਹੈ। ਇਸੇ ਤੋਂ ਇਹਨਾਂ ਦੋ ਸ਼ਬਦਾਂ ਦਾ ਨਾਂ ਕਰਹਲੇ ਹੈ।",
-   "en": "Karhala: a camel, or a young camel. A camel with no nose-rope goes wherever it likes, and so the mind wanders. From this word these two hymns are named Karhale.",
-   "facts": [
-    {
-     "fact": "Karabha: a camel, a young camel",
-     "type": "language",
-     "source": "Monier-Williams, करभ",
-     "check": null
-    },
-    {
-     "fact": "ਕਰਹਲਾ is the mind that roams like a camel without a nose-rope",
-     "type": "commentary",
-     "source": "Darpan, Ang 234; Faridkot Teeka, Ang 234",
-     "check": null
-    }
-   ]
-  }
- },
+ "new_shared": {},
  "checked": false
 }

@@ -9,7 +9,14 @@ For every footnote in it that is not a shared key:
 3. **The Punjabi:** would someone from a village in Punjab, who does not read commentaries, follow every word? Replace what they would not. Grammar and spelling right, and the same content as the English.
 4. **The tone:** respectful; no Hindu story as Sikh doctrine; tradition called tradition.
 
-Then: each **shared key** fits its verse (Gaj the elephant, not the word for a yard; Kabir speaking is not a reason to introduce Kabir). Each **meaning fix**: from the Gurmukhi, the Darpan and the Teeka, right and needed: `"check": "confirmed"`, else `"check": "refused"` with the reason. Each **dropped** footnote: was it right to drop? Each **new_shared** note: checked as above.
+Then: each **shared key** fits its verse (Gaj the elephant, not the word for a yard; Kabir speaking is not a reason to introduce Kabir). Each **meaning fix**: from the Gurmukhi, the Darpan and the Teeka, right and needed: `"check": "confirmed"`, else `"check": "refused"` with the reason. Each **dropped** footnote: was it right to drop? The shared notes' own words and facts are checked by another agent: do not edit `shared.json`; where one does not fit a verse, take the key off that verse and say so, and where one is wrong, say so in the reply.
+**Settled for the whole Granth**, so that every batch does the same:
+- A note on how a spelling is read aloud (two vowel signs on one letter), on grammar, or on a word the tapped word explains, goes.
+- A name of God that the meaning gives as "the Lord" needs no note; one left bare in the meaning (Murari) has its shared note.
+- What one commentary alone tells (an occasion, a person) stays only if the line needs it, and names that commentary; where commentaries disagree, both are given, evenly.
+- A hymn that stands twice in the Granth has the same footnotes in both places: the earlier Ang's, when its batch is applied.
+- One shabad rarely needs more than two or three. Keep the stories, people, customs and history; cut repeats and general terms.
+
 Last, skim `/home/claude/fnwork/NN.txt` for references left unexplained that would lose a reader, and add those, with facts and sources, checked.
 
 Edit only `NN.json`. Set `"checked": true` when all is done; `python3 tools/meanings/footnotes.py check NN --final` must have 0 failures (a key in `new_shared` may fail until the session adds it). Do not use git. Reply in under 120 words: facts confirmed / corrected / removed, footnotes added or removed, meaning fixes confirmed and refused (each in one line), what the owner should look at.

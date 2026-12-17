@@ -280,22 +280,7 @@
     "key": "saakat"
    },
    {
-    "pa": "ਬਗਲਾ ਪਾਣੀ ਵਿੱਚ ਇਉਂ ਚੁੱਪ ਖੜ੍ਹਾ ਰਹਿੰਦਾ ਹੈ ਜਿਵੇਂ ਭਗਤੀ ਕਰਦਾ ਹੋਵੇ, ਪਰ ਉਸ ਦਾ ਧਿਆਨ ਮੱਛੀ ਫੜਨ ਵਿੱਚ ਹੁੰਦਾ ਹੈ। ਇਸ ਲਈ ਬਗਲਾ ਪਖੰਡੀ ਬੰਦੇ ਨੂੰ ਆਖਦੇ ਹਨ।",
-    "en": "The crane stands still in the water as if it were praying, but its mind is on catching a fish. So a hypocrite is called a crane.",
-    "facts": [
-     {
-      "fact": "a crane (bagula) means a hypocrite",
-      "type": "commentary",
-      "source": "Darpan, Ang 315 (ਬਗੁਲਾ, ਭਾਵ ਪਖੰਡੀ); Faridkot Teeka, the same salok (ਭਾਵ ਦੰਭੀ ਹੈ)",
-      "check": null
-     },
-     {
-      "fact": "his austerity is a show like the crane's, to catch fish",
-      "type": "commentary",
-      "source": "Santhya, books/santhya/ocr/pothi-4.txt lines 22834-22838 (on Ang 315)",
-      "check": null
-     }
-    ]
+    "key": "heron"
    }
   ],
   "313.6": [
@@ -386,97 +371,6 @@
   ]
  },
  "meaning_fixes": [],
- "new_shared": {
-  "thiti": {
-   "pa": "ਥਿਤਾਂ: ਚੰਦ ਦੇ ਪੱਖ (ਪੰਦਰਾਂ ਦਿਨਾਂ) ਦੇ ਦਿਨ: ਏਕਮ ਪਹਿਲਾ, ਦੁਤੀਆ (ਦੂਜ) ਦੂਜਾ, ਤ੍ਰਿਤੀਆ (ਤੀਜ) ਤੀਜਾ, ਇਸੇ ਤਰ੍ਹਾਂ ਮੱਸਿਆ ਜਾਂ ਪੂਰਨਮਾਸ਼ੀ ਤੱਕ। ਲੋਕ ਕਈ ਥਿਤਾਂ ਨੂੰ ਵਰਤ ਰੱਖਦੇ ਸਨ। ਥਿਤੀ ਨਾਂ ਦੀ ਬਾਣੀ ਵਿੱਚ ਪਉੜੀਆਂ ਥਿਤਾਂ ਦੇ ਨਾਂ ਲੈ ਕੇ ਚੱਲਦੀਆਂ ਹਨ, ਅਤੇ ਸਿੱਖਿਆ ਉਸ ਨਾਂ ਤੋਂ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ।",
-   "en": "Thiti (lunar days): the days of the moon's fortnight: Ekam the first, Dutiya the second, Tritiya the third, and so on to the night of no moon or the full moon. People kept fasts on some of them. In a bani called Thiti the pauris go by the names of these days, and the teaching is drawn from the name.",
-   "facts": [
-    {
-     "fact": "the names of the lunar days, from Ekam to the full moon",
-     "type": "commentary",
-     "source": "Darpan, Ang 343 (the note on Kabir Ji's Thiti)",
-     "check": null
-    },
-    {
-     "fact": "the pauris open with Ekam, Dutiya, Tritiya and so on to Amavas and Puranma, each teaching from the name",
-     "type": "scripture",
-     "source": "guru-granth-sahib 296.2-300.2, with the Darpan's word notes",
-     "check": null
-    },
-    {
-     "fact": "many Hindus fast on some of them, such as Ekadasi",
-     "type": "commentary",
-     "source": "Darpan, Ang 299 (word note on ਏਕਾਦਸੀ)",
-     "check": null
-    }
-   ]
-  },
-  "ekadasi": {
-   "pa": "ਏਕਾਦਸੀ: ਚੰਦ ਦੇ ਪੱਖ ਦਾ ਗਿਆਰ੍ਹਵਾਂ ਦਿਨ। ਇਸ ਦਿਨ ਬਹੁਤ ਹਿੰਦੂ ਵਰਤ ਰੱਖਦੇ ਹਨ ਅਤੇ ਅੰਨ ਨਹੀਂ ਖਾਂਦੇ।",
-   "en": "Ekadasi: the eleventh day of the moon's fortnight. On it many Hindus keep a fast and eat no grain.",
-   "facts": [
-    {
-     "fact": "many Hindu women and men fast on this day and eat no grain",
-     "type": "commentary",
-     "source": "Darpan, Ang 299 (word note on ਏਕਾਦਸੀ)",
-     "check": null
-    },
-    {
-     "fact": "the eleventh day of a fortnight, on which fasting is held to be indispensable",
-     "type": "language",
-     "source": "Monier-Williams, एकादशी",
-     "check": null
-    }
-   ]
-  },
-  "three-fevers": {
-   "pa": "ਤਿੰਨ ਤਾਪ: ਤਿੰਨ ਤਰ੍ਹਾਂ ਦੇ ਦੁੱਖ: ਆਧਿ (ਮਨ ਦੇ ਰੋਗ), ਬਿਆਧਿ (ਸਰੀਰ ਦੇ ਰੋਗ) ਅਤੇ ਉਪਾਧਿ (ਝਗੜੇ ਅਤੇ ਬਾਹਰੋਂ ਪਈਆਂ ਮੁਸੀਬਤਾਂ)।",
-   "en": "The three fevers: three kinds of suffering: aadhi (ills of the mind), biaadhi (ills of the body) and upaadhi (quarrels and troubles that come from outside).",
-   "facts": [
-    {
-     "fact": "the three fevers are aadhi, biaadhi and upaadhi: ills of the mind, ills of the body, quarrels and the like",
-     "type": "commentary",
-     "source": "Darpan, Ang 714 (word note on ਤੀਨੇ ਤਾਪ); Darpan, Ang 297 (ਆਧਿ, ਬਿਆਧਿ, ਉਪਾਧਿ); Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt line 42376",
-     "check": null
-    }
-   ]
-  },
-  "fourteen-worlds": {
-   "pa": "ਚੌਦਾਂ ਭਵਨ (ਲੋਕ): ਪੁਰਾਣਾਂ ਦੀ ਗਿਣਤੀ ਵਿੱਚ ਸੱਤ ਲੋਕ ਉੱਪਰ ਅਤੇ ਸੱਤ ਹੇਠਾਂ ਹਨ; ਭਾਵ ਸਾਰੀ ਸ੍ਰਿਸ਼ਟੀ।",
-   "en": "The fourteen worlds: by the count of the Puranas there are seven worlds above and seven below; that is, the whole creation.",
-   "facts": [
-    {
-     "fact": "seven worlds above and seven below",
-     "type": "scripture",
-     "source": "bhagavata-purana 2.5.36, 2.5.38-2.5.41",
-     "check": null
-    },
-    {
-     "fact": "fourteen worlds in all",
-     "type": "scripture",
-     "source": "bhagavata-purana 2.7.30",
-     "check": null
-    }
-   ]
-  },
-  "chandal": {
-   "pa": "ਚੰਡਾਲ: ਜਾਤ-ਪਾਤ ਮੰਨਣ ਵਾਲੇ ਲੋਕ ਇਸ ਜਾਤ ਨੂੰ ਚਾਰਾਂ ਵਰਣਾਂ ਤੋਂ ਬਾਹਰ ਅਤੇ ਸਭ ਤੋਂ ਨੀਵੀਂ ਗਿਣਦੇ ਸਨ।",
-   "en": "Chandal: a caste that people who kept caste counted as outside the four varnas and the lowest of all.",
-   "facts": [
-    {
-     "fact": "an outcast, held to be the lowest of the mixed tribes",
-     "type": "language",
-     "source": "Monier-Williams, चण्डाल",
-     "check": null
-    },
-    {
-     "fact": "he stands here beside the four varnas, as one more",
-     "type": "scripture",
-     "source": "guru-granth-sahib 300.4",
-     "check": null
-    }
-   ]
-  }
- },
+ "new_shared": {},
  "checked": false
 }

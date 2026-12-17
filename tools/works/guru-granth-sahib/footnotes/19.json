@@ -458,37 +458,6 @@
    "check": null
   }
  ],
- "new_shared": {
-  "seven-pools": {
-   "pa": "ਸੱਤ ਸਰੋਵਰ: ਦਰਪਣ ਅਨੁਸਾਰ ਪੰਜ ਗਿਆਨ-ਇੰਦਰੇ (ਅੱਖਾਂ, ਕੰਨ, ਨੱਕ, ਜੀਭ ਅਤੇ ਚਮੜੀ), ਮਨ ਅਤੇ ਬੁੱਧੀ।",
-   "en": "The seven pools: by the Darpan, the five senses (sight, hearing, smell, taste and touch), the mind and the intellect.",
-   "facts": [
-    {
-     "fact": "the seven pools are the five organs of sense, the mind and the intellect",
-     "type": "commentary",
-     "source": "Darpan, Ang 437 (ਸਪਤ ਸਰੇ); Santhya pothi 6, Ang 435 (ਸਾਤ ਸਰ)",
-     "check": null
-    }
-   ]
-  },
-  "heron": {
-   "pa": "ਬਗਲਾ: ਇਹ ਵੀ ਹੰਸ ਵਾਂਗ ਚਿੱਟਾ ਹੁੰਦਾ ਹੈ। ਪਾਣੀ ਵਿੱਚ ਇਉਂ ਖੜ੍ਹਦਾ ਹੈ ਜਿਵੇਂ ਸਮਾਧੀ ਲਾਈ ਹੋਵੇ, ਪਰ ਧਿਆਨ ਮੱਛੀ ਫੜਨ ਵੱਲ ਹੁੰਦਾ ਹੈ; ਇਸ ਲਈ ਇਹ ਪਖੰਡੀ ਦੀ ਨਿਸ਼ਾਨੀ ਹੈ।",
-   "en": "The heron: it is as white as the swan. It stands in the water as if in meditation, but its mind is on catching fish; so it stands for a hypocrite.",
-   "facts": [
-    {
-     "fact": "the heron is white, and stands in the water as if in meditation only to catch fish",
-     "type": "commentary",
-     "source": "Darpan, Ang 485 and 751; guru-granth-sahib 485",
-     "check": null
-    },
-    {
-     "fact": "it stands for a hypocrite",
-     "type": "commentary",
-     "source": "Darpan, Ang 315; Faridkot Teeka on ਬਗ ਸਿ ਬਗਾ (Ang 438)",
-     "check": null
-    }
-   ]
-  }
- },
+ "new_shared": {},
  "checked": false
 }
