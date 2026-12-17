@@ -108,6 +108,9 @@ def apply(ns):
     for n in ns:
         assert check(n, final=True, quiet=True), f'batch {n} does not pass check --final'
         d = load(bpath(n))
+        if not d.get('applied'):   # the words of a dropped footnote stay in the record
+            for k, v in d.get('dropped', {}).items():
+                for x in v: x.update(en=E['footnotes'][k][x['from']], pa=P['footnotes'][k][x['from']])
         for l, M in (('en', E), ('pa', P)):
             for k in B[f'{int(n):02d}']: M['footnotes'].pop(k, None)
             M['footnotes'].update(made(d, sh, l))

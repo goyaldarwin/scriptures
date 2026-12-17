@@ -510,19 +510,25 @@
   "154.4": [
    {
     "from": 0,
-    "why": "the meaning already names who is spoken to and who speaks, line by line: (O body,), (O soul,), (The body says:)"
+    "why": "the meaning already names who is spoken to and who speaks, line by line: (O body,), (O soul,), (The body says:)",
+    "en": "In this shabad the soul speaks, now to the body (kaaia), now to itself (jeearre); in the second Rahao the body speaks.",
+    "pa": "ਇਸ ਸ਼ਬਦ ਵਿੱਚ ਜੀਵਾਤਮਾ ਕਦੇ ਕਾਇਆ ਨੂੰ ਅਤੇ ਕਦੇ ਆਪਣੇ ਆਪ (ਜੀਅੜੇ) ਨੂੰ ਸੰਬੋਧਨ ਕਰਦਾ ਹੈ; ਦੂਜੇ ਰਹਾਉ ਵਿੱਚ ਕਾਇਆ ਬੋਲਦੀ ਹੈ।"
    }
   ],
   "164.2": [
    {
     "from": 0,
-    "why": "both meanings already give preet as delight (ਖ਼ੁਸ਼ੀ) in every line"
+    "why": "both meanings already give preet as delight (ਖ਼ੁਸ਼ੀ) in every line",
+    "en": "Preet in this hymn and the next is the delight love takes in what it loves (Sanskrit priti: pleasure, joy, affection).",
+    "pa": "ਪ੍ਰੀਤਿ ਇਸ ਸ਼ਬਦ ਵਿੱਚ ਅਤੇ ਅਗਲੇ ਵਿੱਚ ਉਹ ਖ਼ੁਸ਼ੀ ਹੈ ਜੋ ਪਿਆਰ ਨੂੰ ਆਪਣੇ ਪਿਆਰੇ ਤੋਂ ਮਿਲਦੀ ਹੈ (ਸੰਸਕ੍ਰਿਤ ਪ੍ਰੀਤਿ: ਪ੍ਰਸੰਨਤਾ, ਅਨੰਦ, ਪਿਆਰ)।"
    }
   ],
   "167.1": [
    {
     "from": 0,
-    "why": "the meaning already gives matu its sense: in the hope that"
+    "why": "the meaning already gives matu its sense: in the hope that",
+    "en": "Mat here means perhaps, in the hope that; it is not mat(i), the intellect.",
+    "pa": "ਮਤੁ ਇੱਥੇ ਸ਼ਾਇਦ ਹੈ, ਇਸ ਆਸ ਨਾਲ ਕਿ; ਇਹ ਮਤਿ (ਬੁੱਧੀ) ਨਹੀਂ।"
    }
   ]
  },
@@ -547,5 +553,6 @@
   }
  ],
  "new_shared": {},
- "checked": true
+ "checked": true,
+ "applied": true
 }

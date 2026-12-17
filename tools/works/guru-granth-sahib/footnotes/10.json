@@ -10,6 +10,9 @@
   ],
   "198.1": [
    {
+    "key": "saakat"
+   },
+   {
     "key": "kamdhen"
    }
   ],
@@ -28,46 +31,48 @@
   ],
   "199.3": [
    {
-    "pa": "ਪਰੰਪਰਾ ਹੈ ਕਿ ਇਹ ਸ਼ਬਦ ਮੁਗ਼ਲ ਅਫ਼ਸਰ ਸੁਲਹੀ ਖ਼ਾਨ ਬਾਰੇ ਹੈ। ਉਹ ਦਾੜ੍ਹੀ ਉੱਤੇ ਹੱਥ ਫੇਰ ਕੇ ਸਹੁੰ ਖਾ ਕੇ ਤੁਰਿਆ ਸੀ ਕਿ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਤੋਂ ਗੱਦੀ ਖੋਹ ਕੇ ਉਹਨਾਂ ਦੇ ਵੱਡੇ ਭਰਾ ਪ੍ਰਿਥੀ ਚੰਦ ਨੂੰ ਦੇਵੇਗਾ। ਰਾਹ ਵਿੱਚ ਉਸ ਦਾ ਘੋੜਾ ਇੱਟਾਂ ਦੇ ਬਲਦੇ ਭੱਠੇ ਉੱਤੇ ਜਾ ਚੜ੍ਹਿਆ ਅਤੇ ਉਹ ਸੜ ਕੇ ਮਰ ਗਿਆ।",
+    "pa": "ਪਰੰਪਰਾ ਹੈ ਕਿ ਇਹ ਸ਼ਬਦ ਮੁਗ਼ਲ ਅਫ਼ਸਰ ਸੁਲਹੀ ਖ਼ਾਨ ਬਾਰੇ ਹੈ। ਉਸ ਨੇ ਦਾੜ੍ਹੀ ਉੱਤੇ ਹੱਥ ਫੇਰ ਕੇ ਸਹੁੰ ਖਾਧੀ ਸੀ ਕਿ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਤੋਂ ਗੱਦੀ ਖੋਹ ਕੇ ਉਹਨਾਂ ਦੇ ਵੱਡੇ ਭਰਾ ਪ੍ਰਿਥੀ ਚੰਦ ਨੂੰ ਦੇ ਦੇਵੇਗਾ। ਰਾਹ ਵਿੱਚ ਉਸ ਦਾ ਘੋੜਾ ਇੱਟਾਂ ਦੇ ਬਲਦੇ ਭੱਠੇ ਉੱਤੇ ਜਾ ਚੜ੍ਹਿਆ ਅਤੇ ਉਹ ਸੜ ਕੇ ਮਰ ਗਿਆ।",
     "en": "By tradition this shabad is about Sulhi Khan, a Mughal officer. He stroked his beard and swore to take the Guru's seat from Guru Arjan Dev Ji and give it to the Guru's elder brother, Prithi Chand. On the way his horse ran on to a burning brick kiln, and he was burnt to death.",
     "facts": [
      {
       "fact": "the shabad is told of Sulhi, who set out with his hand on his beard, vowing to seat Prithi Chand in place of Guru Arjan Dev Ji",
       "type": "tradition",
-      "source": "Faridkot Teeka, Ang 199 (before ਗਰੀਬਾ ਉਪਰਿ ਜਿ ਖਿੰਜੈ ਦਾੜੀ); Santhya, pothi 3, Ang 199, shabad 167",
-      "check": null
+      "source": "Faridkot Teeka, Ang 199 (before ਗਰੀਬਾ ਉਪਰਿ ਜਿ ਖਿੰਜੈ ਦਾੜੀ); Santhya, pothi 3, Ang 199, shabad 167; Shabdarth (SGPC 2009), vol. 1, Ang 199",
+      "check": "confirmed"
      },
      {
       "fact": "he died when his horse went on to a burning brick kiln at Prithi Chand's village",
       "type": "tradition",
-      "source": "https://thesikhencyclopedia.com/sulahi-khan ; https://eos.learnpunjabi.org/SULAHI%20KHAN.html ; Santhya, pothi 3, Ang 199",
-      "check": null
+      "source": "https://thesikhencyclopedia.com/sulahi-khan ; https://eos.learnpunjabi.org/SULAHI%20KHAN.html ; Santhya, pothi 3, Ang 199; Shabdarth (SGPC 2009), vol. 1, Ang 199 (the brick kiln); Faridkot Teeka, Ang 199 (the kiln at Guru ka Kotha)",
+      "check": "confirmed"
      },
      {
-      "fact": "Sulhi Khan was a Mughal official whom Prithi Chand had befriended to press his claim to the Guruship",
-      "type": "history",
+      "fact": "Sulhi Khan was a Mughal courtier or officer whom Prithi Chand had befriended to press his claim to the Guruship; his exact post is not known, so the footnote says only \"officer\", under \"by tradition\"",
+      "type": "tradition",
       "source": "https://thesikhencyclopedia.com/sulahi-khan ; https://www.allaboutsikhs.com/guru-sakhis/the-menace-of-sulahi-khan",
-      "check": null
+      "check": "corrected",
+      "was": "his being a Mughal official was recorded as settled history; his exact post is not"
      }
     ]
    }
   ],
   "199.4": [
    {
-    "pa": "ਇਹ ਕਿਹੜੀ ਸ਼ਿਕਾਇਤ ਸੀ, ਇਸ ਬਾਰੇ ਟੀਕਿਆਂ ਦੀ ਇੱਕ ਰਾਇ ਨਹੀਂ। ਫਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਇਹ ਉਹ ਹੈ ਜੋ ਗੋਇੰਦਵਾਲ ਦੇ ਮਰਵਾਹਾ ਖੱਤਰੀਆਂ ਨੇ ਗੁਰੂ ਅਮਰਦਾਸ ਜੀ ਦੇ ਵਿਰੁੱਧ ਅਕਬਰ ਬਾਦਸ਼ਾਹ ਕੋਲ ਕੀਤੀ ਸੀ। ਕਈ ਵਿਦਵਾਨ ਮੰਨਦੇ ਹਨ ਕਿ ਇਹ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦੇ ਆਪਣੇ ਵਿਰੁੱਧ ਸੀ।",
-    "en": "The commentaries do not agree on which complaint this was. By the Faridkot Teeka, it is the one that the Marwaha Khatris of Goindwal took to Emperor Akbar against Guru Amar Das Ji. Some scholars hold that it was against Guru Arjan Dev Ji himself.",
+    "pa": "ਇਹ ਕਿਹੜੀ ਸ਼ਿਕਾਇਤ ਸੀ, ਇਸ ਬਾਰੇ ਟੀਕਿਆਂ ਦੀ ਇੱਕ ਰਾਇ ਨਹੀਂ। ਕਈ ਕਹਿੰਦੇ ਹਨ ਕਿ ਗੋਇੰਦਵਾਲ ਦੇ ਕੁਝ ਬੰਦਿਆਂ ਨੇ ਇਹ ਅਕਬਰ ਬਾਦਸ਼ਾਹ ਕੋਲ ਗੁਰੂ ਅਮਰਦਾਸ ਜੀ ਦੇ ਵਿਰੁੱਧ ਕੀਤੀ ਸੀ; ਕਈ ਕਹਿੰਦੇ ਹਨ ਕਿ ਇਹ ਅਕਬਰ ਕੋਲ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦੇ ਆਪਣੇ ਵਿਰੁੱਧ ਹੋਈ ਸੀ।",
+    "en": "The commentaries do not agree on which complaint this was. Some say that some men of Goindwal took it to Emperor Akbar against Guru Amar Das Ji; others, that it was made to Akbar against Guru Arjan Dev Ji himself.",
     "facts": [
      {
-      "fact": "the mahzar is the Marwaha Khatri's false claim on the offerings at the Goindwal baoli, which Akbar threw out",
+      "fact": "the mahzar is the false claim of a Marwaha of Goindwal to the offerings at the baoli, made against Guru Amar Das Ji, which Akbar threw out",
       "type": "commentary",
       "source": "Faridkot Teeka, Ang 199 (on ਮਹਜਰੁ ਝੂਠਾ)",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "the same story of the sons of Gonda Marwaha; and that several scholars take the mahzar to be one laid before Akbar against Guru Arjan Dev Ji, though history names no particular one",
+      "fact": "the Santhya tells the same story of the sons of Gonda, the owner of Goindwal, and adds that several scholars take the mahzar as laid before Akbar against Guru Arjan Dev Ji, though history names no particular one; the Shabdarth, that it was sent to Akbar against the Guru and the shabad was spoken on that; the Darpan, only that it was drawn up against us",
       "type": "commentary",
-      "source": "Santhya, pothi 3, Ang 199, shabad 168",
-      "check": null
+      "source": "Santhya, pothi 3, Ang 199, shabad 168; Shabdarth (SGPC 2009), vol. 1, Ang 199 (note on ਮਹਜਰੁ); Darpan, Ang 199",
+      "check": "corrected",
+      "was": "the second reading was given to \"some scholars\" only, from the Santhya; the Shabdarth itself holds it, and the Darpan takes the complaint as made \"against us\""
      }
     ]
    }
@@ -83,26 +88,26 @@
      {
       "fact": "Sitala is smallpox, and the goddess held to send it",
       "type": "language",
-      "source": "Platts, śītalā",
-      "check": null
+      "source": "Platts, सीतला",
+      "check": "confirmed"
      },
      {
       "fact": "women urged the worship of the goddess Sitala when the child Hargobind had smallpox",
       "type": "commentary",
       "source": "Darpan, Ang 200 (note on ਸੀਤਲਾ ਤੇ ਰਖਿਆ)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the shabad was spoken when he recovered and his eyes, long shut, opened safely",
       "type": "commentary",
       "source": "Faridkot Teeka, Ang 200; Santhya, pothi 3, Ang 200, before shabad 171",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Guru Hargobind had smallpox as a child",
       "type": "history",
-      "source": "https://wikiwand.com/en/articles/Hargobind ; https://library.gurmat.info/download/guru-hargobind-his-life-and-teachings-amrita-sharma.pdf",
-      "check": null
+      "source": "https://eos.learnpunjabi.org/HARGOBIND%20GURU%20(1595-1644).html ; https://www.allaboutsikhs.com/sikh-gurus-their-lives-and-teachings-guru-arjan-dev",
+      "check": "confirmed"
      }
     ]
    }
@@ -119,7 +124,7 @@
       "fact": "a rahoa is a Punjabi song sung with a long call, especially by women at weddings, and this shabad is to be sung in its ghar",
       "type": "commentary",
       "source": "Darpan, Ang 203 (ਪਦਅਰਥ on ਰਹੋਆ); Shabdarth (SGPC 2009), vol. 1, Ang 203",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -142,26 +147,26 @@
       "fact": "Vitthal is a form of Vishnu worshipped at Pandharpur",
       "type": "history",
       "source": "https://en.wikipedia.org/wiki/Vithoba ; https://vitthalrukminimandir.org/shrivitthal.php",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rama is of the line of Raghu",
       "type": "scripture",
       "source": "bhagavata-purana 9.10.1-9.10.2",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "here Bithal is God, who stands beyond Maya, and the one who hears the prayer is God",
       "type": "commentary",
       "source": "Darpan, Ang 205",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "206.2": [
    {
-    "key": "kasumbh"
+    "key": "kasumbha"
    }
   ],
   "207.1": [
@@ -176,50 +181,53 @@
       "fact": "ਸਿਵ here means the One whose nature is well-being",
       "type": "commentary",
       "source": "Darpan, Ang 207; Faridkot Teeka, Ang 207",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "śiva means auspicious, kind",
       "type": "language",
-      "source": "Monier-Williams, śiva",
-      "check": null
+      "source": "Monier-Williams, शिव",
+      "check": "confirmed"
      }
     ]
    }
   ],
   "208.1": [
    {
-    "pa": "ਜੋਗੀ ਕੰਨਾਂ ਵਿੱਚ ਮੁੰਦਰਾਂ ਪਾਉਂਦੇ, ਪਿੰਡੇ ਉੱਤੇ ਸੁਆਹ ਮਲਦੇ, ਸਿੰਙੀ (ਸਿੰਙ ਦਾ ਛੋਟਾ ਵਾਜਾ) ਵਜਾਉਂਦੇ ਅਤੇ ਹੱਥ ਵਿੱਚ ਡੰਡਾ ਰੱਖਦੇ ਹਨ। ਗੁਰੂ ਜੀ ਇਹਨਾਂ ਚੀਜ਼ਾਂ ਦੇ ਨਾਂ ਲੈ ਕੇ ਮਨ ਦਾ ਜੋਗ ਦੱਸਦੇ ਹਨ। ਦਸ ਹਨ ਪੰਜ ਗਿਆਨ-ਇੰਦਰੀਆਂ (ਅੱਖ, ਕੰਨ ਆਦਿ) ਅਤੇ ਕੰਮ ਕਰਨ ਵਾਲੇ ਪੰਜ ਅੰਗ (ਹੱਥ, ਪੈਰ ਆਦਿ)।",
-    "en": "Yogis wear earrings, smear their bodies with ash, blow a singi (a small horn) and carry a staff. The Guru names these things to tell of a yoga of the mind. The ten are the five senses (eyes, ears and the rest) and the five organs that act (hands, feet and the rest).",
+    "pa": "ਜੋਗੀ ਕੰਨਾਂ ਵਿੱਚ ਮੁੰਦਰਾਂ ਪਾਉਂਦੇ, ਪਿੰਡੇ ਉੱਤੇ ਸੁਆਹ ਮਲਦੇ, ਸਿੰਙੀ (ਸਿੰਙ ਦਾ ਛੋਟਾ ਵਾਜਾ) ਵਜਾਉਂਦੇ ਅਤੇ ਹੱਥ ਵਿੱਚ ਡੰਡਾ ਰੱਖਦੇ ਹਨ। ਗੁਰੂ ਜੀ ਇਹਨਾਂ ਚੀਜ਼ਾਂ ਦੇ ਨਾਂ ਲੈ ਕੇ ਮਨ ਦਾ ਜੋਗ ਦੱਸਦੇ ਹਨ। ਦਸ ਹਨ ਪੰਜ ਗਿਆਨ-ਇੰਦਰੀਆਂ ਅਤੇ ਕੰਮ ਕਰਨ ਵਾਲੇ ਪੰਜ ਅੰਗ (ਹੱਥ, ਪੈਰ ਆਦਿ)।",
+    "en": "Yogis wear earrings, smear their bodies with ash, blow a singi (a small horn) and carry a staff. The Guru names these things to tell of a yoga of the mind. The ten are the five senses and the five organs that act (hands, feet and the rest).",
     "from": [
      0
     ],
     "facts": [
      {
-      "fact": "the singi is a small horn that yogis blow; the staff and the food too are the yogis' own, given an inner sense here; the five disciples are the five senses",
+      "fact": "the singi is a small horn that yogis blow, and the staff is the yogis' own, each given an inner sense here; the five disciples are the five senses",
       "type": "commentary",
-      "source": "Darpan, Ang 208",
-      "check": null
+      "source": "Darpan, Ang 208; Faridkot Teeka, Ang 208 (the singi and the staff)",
+      "check": "confirmed"
      },
      {
       "fact": "the ten are the ten organs brought to obedience",
       "type": "commentary",
       "source": "Faridkot Teeka, Ang 208",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "five organs of sense and five of action, such as hands and feet",
       "type": "scripture",
-      "source": "bhagavata-purana 4.29.20; bhagavata-purana 2.5.30",
-      "check": null
+      "source": "bhagavata-purana 4.29.20; bhagavata-purana 2.5.30-2.5.31",
+      "check": "confirmed"
      },
      {
       "fact": "yogis wear earrings and smear ash",
       "type": "commentary",
       "source": "Darpan, Ang 208 (ਮੁੰਦ੍ਰਾ, ਬਿਭੂਤਾ); Darpan, Ang 145",
-      "check": null
+      "check": "confirmed"
      }
     ]
+   },
+   {
+    "key": "unstruck-sound"
    }
   ],
   "208.3": [
@@ -228,6 +236,11 @@
     "from": [
      0
     ]
+   }
+  ],
+  "210.3": [
+   {
+    "key": "kalyug"
    }
   ],
   "210.4": [
@@ -242,13 +255,13 @@
       "fact": "in Mughal times the officer over an area was called diwan and kept many servants; servants got wages (vajahu) and gifts for good work",
       "type": "commentary",
       "source": "Santhya, pothi 3, Ang 210 (notes on ਦੀਬਾਨੁ, ਵਜਹੁ, ਬਖਸੀਸ)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "diwan here is the ruler, the support",
       "type": "commentary",
       "source": "Darpan, Ang 210",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -289,8 +302,8 @@
   ],
   "214.1": [
    {
-    "pa": "ਪੋਚਾ: ਸ਼ਰਾਬ ਕੱਢਣ ਵੇਲੇ ਭੱਠੀ ਦੀ ਨਾਲ ਉੱਤੇ ਗਿੱਲਾ ਪੋਚਾ ਫੇਰਿਆ ਜਾਂਦਾ ਹੈ। ਨਾਲ ਠੰਢੀ ਰਹਿੰਦੀ ਹੈ ਅਤੇ ਅੰਦਰਲੀ ਭਾਫ਼ ਸ਼ਰਾਬ ਬਣ ਕੇ ਚੋਂਦੀ ਹੈ।",
-    "en": "The cooling cloth (pocha): when liquor is made, the pipe of the still is kept wet from outside. This cools it, and the vapour inside turns to liquor and drips out.",
+    "pa": "ਪੋਚਾ: ਸ਼ਰਾਬ ਕੱਢਣ ਵੇਲੇ ਭੱਠੀ ਦੀ ਨਾਲੀ (ਪਾਈਪ) ਉੱਤੇ ਰੱਖਿਆ ਗਿੱਲਾ ਕੱਪੜਾ। ਇਸ ਕਰਕੇ ਨਾਲੀ ਠੰਢੀ ਰਹਿੰਦੀ ਹੈ ਅਤੇ ਅੰਦਰਲੀ ਭਾਫ਼ ਸ਼ਰਾਬ ਬਣ ਕੇ ਚੋਂਦੀ ਹੈ।",
+    "en": "The cooling cloth (pocha): a wet cloth laid on the pipe of the still when liquor is made. It keeps the pipe cool, so that the vapour inside turns to liquor and drips out.",
     "from": [
      0
     ],
@@ -299,13 +312,19 @@
       "fact": "the pocha is the coating put on the still's pipe to cool it",
       "type": "commentary",
       "source": "Darpan, Ang 214 (ਪਦਅਰਥ on ਪੋਚਾ)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the vapour going through the pipe is cooled with water so that it becomes liquor; this is called pocha",
       "type": "commentary",
       "source": "Santhya, pothi 3, Ang 214 (note on ਪੋਚਾ)",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "the pocha is a strip of cloth kept on the still's pipe to cool it",
+      "type": "commentary",
+      "source": "Shabdarth (SGPC 1936-41), Ang 969 (note on ਪੋਚਨਹਾਰੀ); Shabdarth (SGPC 2009), vol. 1, Ang 214 (cold water)",
+      "check": "confirmed"
      }
     ]
    }
@@ -322,21 +341,24 @@
       "fact": "people hope to win these cities by fire offerings, sacrifices and pilgrimages",
       "type": "commentary",
       "source": "Darpan, Ang 214 (on ਸਿਵ ਪੁਰੀ)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the Puranas promise Indra's world for dwelling by holy rivers, Brahma's for austerity, and Shiva's world for hearing his story",
       "type": "scripture",
       "source": "shiva-purana 1.12.18; shiva-purana 5.12.43; shiva-purana m.1.15",
-      "check": null
+      "check": "confirmed"
      }
     ]
+   },
+   {
+    "key": "saakat"
    }
   ],
   "216.1": [
    {
-    "pa": "ਰਾਹ ਵਿੱਚ ਲੁੱਟੇ ਜਾਣਾ: ਟੀਕਿਆਂ ਅਨੁਸਾਰ ਇਹ ਇੱਕ ਪੁਰਾਣੇ ਵਿਸ਼ਵਾਸ ਵੱਲ ਇਸ਼ਾਰਾ ਹੈ। ਮਰਨ ਤੋਂ ਬਾਅਦ ਜਮ ਦੇ ਰਾਹ ਵਿੱਚ ਜੀਵ ਨੂੰ ਪਿਆਸ ਲੱਗਦੀ ਹੈ, ਅਤੇ ਜਮਦੂਤ ਪਾਣੀ ਬਦਲੇ ਉਸ ਦੇ ਸਾਰੇ ਪੁੰਨ ਲੈ ਲੈਂਦੇ ਹਨ।",
-    "en": "Robbed on this side: by the commentaries, this points to an old belief. After death the soul grows thirsty on Jam's road, and Jam's messengers take all its merit in exchange for water.",
+    "pa": "ਰਾਹ ਵਿੱਚ ਲੁੱਟੇ ਜਾਣਾ: ਫਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਤੇ ਸੰਥਿਆ ਅਨੁਸਾਰ ਇਹ ਇੱਕ ਪੁਰਾਣੇ ਵਿਸ਼ਵਾਸ ਵੱਲ ਇਸ਼ਾਰਾ ਹੈ। ਮਰਨ ਤੋਂ ਬਾਅਦ ਜਮ ਦੇ ਰਾਹ ਵਿੱਚ ਜੀਵ ਨੂੰ ਪਿਆਸ ਲੱਗਦੀ ਹੈ, ਅਤੇ ਜਮਦੂਤ ਪਾਣੀ ਬਦਲੇ ਉਸ ਦੇ ਸਾਰੇ ਪੁੰਨ ਲੈ ਲੈਂਦੇ ਹਨ।",
+    "en": "Robbed on this side: by the Faridkot Teeka and the Santhya, this points to an old belief. After death the soul grows thirsty on Jam's road, and Jam's messengers take all its merit in exchange for water.",
     "from": [
      0
     ],
@@ -345,7 +367,8 @@
       "fact": "on the road to Jam's city the messengers take all a thirsty soul's merit for a cup of water; this is the robbing",
       "type": "commentary",
       "source": "Faridkot Teeka, Ang 216 (on ਇਹਿ ਓਰੈ ਮੂਸੇ); Santhya, pothi 3, Ang 216 (note on ਮੂਸੇ)",
-      "check": null
+      "check": "corrected",
+      "was": "the footnote said \"by the commentaries\"; the Darpan and the Shabdarth read only that these deeds do not reach the Lord's court"
      }
     ]
    },
@@ -371,120 +394,24 @@
   "213.3": [
    {
     "from": 0,
-    "why": "the meaning already says the staff is the sannyasi's and gives ho as 'O brother'"
+    "why": "the meaning already says the staff is the sannyasi's and gives ho as 'O brother'",
+    "en": "The staff-bearers (dandi) are sannyasis who carry a staff. Ho in this hymn is a call (O brother) that also fills out the tune.",
+    "pa": "ਡੰਡਾ ਧਾਰਨ ਵਾਲੇ: ਦੰਡੀ ਸੰਨਿਆਸੀ, ਜੋ ਹੱਥ ਵਿੱਚ ਡੰਡਾ ਰੱਖਦੇ ਹਨ। ਇਸ ਸ਼ਬਦ ਵਿੱਚ ਹੋ ਸੰਬੋਧਨ (ਹੇ ਭਾਈ) ਹੈ, ਜੋ ਸੁਰ ਨੂੰ ਵੀ ਪੂਰਾ ਕਰਦਾ ਹੈ।"
    }
   ]
  },
- "meaning_fixes": [],
- "new_shared": {
-  "grahan": {
-   "pa": "ਗ੍ਰਹਿਣ: ਮੰਨਿਆ ਜਾਂਦਾ ਸੀ ਕਿ ਸੂਰਜ ਜਾਂ ਚੰਦ ਨੂੰ ਗ੍ਰਹਿਣ ਲੱਗਣ ਵੇਲੇ ਤੀਰਥ ਉੱਤੇ ਨਹਾਉਣ ਅਤੇ ਦਾਨ ਕਰਨ ਦਾ ਪੁੰਨ ਬਹੁਤ ਵੱਡਾ ਹੁੰਦਾ ਹੈ।",
-   "en": "Eclipses: it was believed that bathing at a tirath and giving alms during an eclipse of the sun or moon earned very great merit.",
-   "facts": [
-    {
-     "fact": "gifts made at holy places in a solar eclipse bear great fruit; the merit of a lunar eclipse is many times that of other days",
-     "type": "scripture",
-     "source": "shiva-purana 1.2.30; shiva-purana 1.15.9-1.15.12",
-     "check": null
-    },
-    {
-     "fact": "the line speaks of the merit of bathing and giving at eclipses",
-     "type": "commentary",
-     "source": "Santhya, pothi 3, Ang 197; Darpan, Ang 197",
-     "check": null
-    }
-   ]
-  },
-  "baisno": {
-   "pa": "ਬੈਸਨੋ (ਵੈਸ਼ਨਵ): ਵਿਸ਼ਨੂੰ ਦਾ ਪੁਜਾਰੀ, ਜੋ ਸੁੱਚ, ਵਰਤ ਅਤੇ ਪੂਜਾ ਦੇ ਨੇਮ ਰੱਖਦਾ ਹੈ। ਗੁਰਬਾਣੀ ਦੱਸਦੀ ਹੈ ਕਿ ਅਸਲੀ ਬੈਸਨੋ ਕੌਣ ਹੈ।",
-   "en": "Baisno (Vaishnav): a worshipper of Vishnu, who keeps rules of purity, fasts and worship. Gurbani tells who the true Baisno is.",
-   "facts": [
-    {
-     "fact": "a Vaishnava is a worshipper of Vishnu",
-     "type": "language",
-     "source": "Monier-Williams, vaiṣṇava; Darpan, Ang 199 (ਬੈਸਨੋ)",
-     "check": null
-    },
-    {
-     "fact": "the shabad sets the true Vaishnav against Vaishnav rites, fasts and image worship",
-     "type": "commentary",
-     "source": "Santhya, pothi 3, Ang 199, shabad 165",
-     "check": null
-    }
-   ]
-  },
-  "chakor": {
-   "pa": "ਚਕੋਰ: ਤਿੱਤਰ ਵਰਗਾ ਇੱਕ ਪੰਛੀ। ਕਹਿੰਦੇ ਹਨ ਕਿ ਇਹ ਚੰਦ ਨੂੰ ਬਹੁਤ ਪਿਆਰ ਕਰਦਾ ਹੈ ਅਤੇ ਉਸ ਵੱਲ ਤੱਕਦਾ ਰਹਿੰਦਾ ਹੈ।",
-   "en": "The chakor: a bird of the partridge kind. It is said to love the moon and to keep gazing at it.",
-   "facts": [
-    {
-     "fact": "the chakor is a partridge, fabled to live on moonbeams",
-     "type": "language",
-     "source": "Monier-Williams, cakora",
-     "check": null
-    },
-    {
-     "fact": "the chakor keeps its gaze fixed on the moon",
-     "type": "commentary",
-     "source": "Faridkot Teeka, Ang 208 (on ਚੰਦ ਚਕੋਰੀ)",
-     "check": null
-    }
-   ]
-  },
-  "raj-jog": {
-   "pa": "ਰਾਜ ਜੋਗ: ਰਾਜ ਵੀ ਅਤੇ ਜੋਗ ਵੀ। ਭਾਵ ਘਰ-ਪਰਿਵਾਰ ਵਿੱਚ ਰਹਿ ਕੇ, ਦੁਨੀਆ ਦੇ ਕੰਮ ਕਰਦਿਆਂ ਪ੍ਰਭੂ ਨਾਲ ਜੁੜੇ ਰਹਿਣਾ।",
-   "en": "Raj Jog: kingship and yoga together; that is, staying joined to God while living in a family and doing the world's work.",
-   "facts": [
-    {
-     "fact": "raj jog is the householder's life and the renunciate's together",
-     "type": "commentary",
-     "source": "Darpan, Ang 211 (ਰਾਜ ਜੋਗੁ)",
-     "check": null
-    },
-    {
-     "fact": "it is to stay turned to God in whatever station one lives, carrying on one's dealings",
-     "type": "commentary",
-     "source": "Faridkot Teeka, Ang 211",
-     "check": null
-    }
-   ]
-  },
-  "chintamani": {
-   "pa": "ਚਿੰਤਾਮਣੀ: ਕਥਾਵਾਂ ਦੀ ਇੱਕ ਮਣੀ। ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਜਿਸ ਕੋਲ ਇਹ ਹੋਵੇ, ਉਸ ਦੇ ਮਨ ਦੀ ਹਰ ਮੰਗ ਪੂਰੀ ਹੋ ਜਾਂਦੀ ਹੈ।",
-   "en": "Chintamani: a jewel of legend, held to grant its owner every wish of the mind.",
-   "facts": [
-    {
-     "fact": "a fabulous gem supposed to give its owner all desires",
-     "type": "language",
-     "source": "Monier-Williams, cintāmaṇi",
-     "check": null
-    },
-    {
-     "fact": "the jewel that fulfils every wish",
-     "type": "commentary",
-     "source": "Darpan, Ang 212 (ਚਿੰਤਾਮਣਿ)",
-     "check": null
-    }
-   ]
-  },
-  "elephant-bath": {
-   "pa": "ਹਾਥੀ ਦਾ ਇਸ਼ਨਾਨ: ਹਾਥੀ ਨਹਾ ਕੇ ਫਿਰ ਆਪਣੇ ਉੱਤੇ ਮਿੱਟੀ ਪਾ ਲੈਂਦਾ ਹੈ, ਇਸ ਲਈ ਉਸ ਦਾ ਨਹਾਉਣਾ ਬੇਕਾਰ ਜਾਂਦਾ ਹੈ।",
-   "en": "The elephant's bath: after a bath an elephant throws dust over itself again, so its bath is wasted.",
-   "facts": [
-    {
-     "fact": "an elephant covers itself with dust after a bath, so its washing is useless",
-     "type": "scripture",
-     "source": "bhagavata-purana 6.1.10; bhagavata-purana 6.3.33; bhagavata-purana 7.15.26",
-     "check": null
-    },
-    {
-     "fact": "that is the sense of the likeness in this line",
-     "type": "commentary",
-     "source": "Darpan, Ang 212; Faridkot Teeka, Ang 212",
-     "check": null
-    }
-   ]
+ "meaning_fixes": [
+  {
+   "id": "205.3",
+   "lang": "en",
+   "line": 3,
+   "now": "The troublemakers are five, and I am one, and poor; protect (me), O Protector.",
+   "new": "The troublemakers are five (lust and the rest), and I am one, and poor; protect (me), O Protector.",
+   "why": "the English does not say who the five are; the Punjabi meaning (ਕਾਮ ਆਦਿਕ), the Darpan (Ang 206) and the Faridkot Teeka do, as the English of 210.4 does",
+   "check": "confirmed"
   }
- },
- "checked": false
+ ],
+ "new_shared": {},
+ "checked": true,
+ "applied": true
 }

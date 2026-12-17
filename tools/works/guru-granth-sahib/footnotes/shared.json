@@ -1679,5 +1679,402 @@
     "check": "confirmed"
    }
   ]
+ },
+ "goil": {
+  "pa": "ਗੋਇਲ: ਦਰਿਆ ਕੰਢੇ ਵਰਗੀ ਹਰੀ ਚਰਾਂਦ, ਜਿੱਥੇ ਲੋਕ ਘਾਹ ਨਾ ਮਿਲਣ ਤੇ ਥੋੜ੍ਹੇ ਦਿਨਾਂ ਲਈ ਡੰਗਰ ਚਾਰਨ ਲੈ ਜਾਂਦੇ ਸਨ। ਉੱਥੇ ਉਹ ਘਰ ਨਹੀਂ ਸਨ ਬਣਾਉਂਦੇ, ਕਿਉਂਕਿ ਛੇਤੀ ਮੁੜਨਾ ਹੁੰਦਾ ਸੀ।",
+  "en": "Goil: green grassland, as by a river, where herders took their cattle for a few days when there was no grass at home. They built no houses there, because they would soon go back.",
+  "facts": [
+   {
+    "fact": "goil is the green place by rivers where people of drought-struck land took cattle to graze",
+    "type": "commentary",
+    "source": "Darpan, Ang 50 (ਗੋਇਲ); Santhya, pothi 1, on the same shabad (grassy open country, forests and hills, when grass was scarce)",
+    "check": "corrected",
+    "was": "the footnote had only the river bank and drought; the Santhya tells of other pastures too"
+   },
+   {
+    "fact": "the herdsman stays a short time (a few days) and puts up no buildings there",
+    "type": "commentary",
+    "source": "Faridkot Teeka, Ang 50 (ਗੋਇਲਿ ਆਇਆ ਗੋਇਲੀ); Santhya, pothi 1, on the same shabad",
+    "check": "confirmed"
+   }
+  ]
+ },
+ "muklava": {
+  "pa": "ਮੁਕਲਾਵਾ: ਪਹਿਲਾਂ ਕਈ ਕੁੜੀਆਂ ਦਾ ਵਿਆਹ ਛੋਟੀ ਉਮਰੇ ਹੋ ਜਾਂਦਾ ਸੀ ਅਤੇ ਉਹ ਪੇਕੇ ਹੀ ਰਹਿੰਦੀਆਂ ਸਨ। ਵੱਡੀ ਹੋਣ ਤੇ ਕੁੜੀ ਨੂੰ ਪੱਕੇ ਤੌਰ ਤੇ ਸਹੁਰੇ ਤੋਰਿਆ ਜਾਂਦਾ ਸੀ; ਇਸ ਨੂੰ ਮੁਕਲਾਵਾ ਕਹਿੰਦੇ ਹਨ।",
+  "en": "Muklava: girls were often married very young and stayed on with their parents; when they grew up they were sent to the husband's home for good. That sending-off is the muklava.",
+  "facts": [
+   {
+    "fact": "after the wedding girls stayed at their parents' home; the muklava was held when they came of age, and then they lived with the in-laws",
+    "type": "commentary",
+    "source": "Santhya, pothi 1, Ang 50 (ਮੁਕਲਾਵਣਹਾਰ)",
+    "check": "confirmed"
+   },
+   {
+    "fact": "the bride was often a child and stayed with her parents until she grew up",
+    "type": "history",
+    "source": "https://punjab.global.ucsb.edu/sites/secure.lsit.ucsb.edu.gisp.d7_sp/files/sitefiles/journals/volume11/no2/5_myrvold.pdf ; https://www.sikhiwiki.org/index.php/Muklaawaa",
+    "check": "corrected",
+    "was": "'girls were married very young', as if all were; the article says the bride was often a child"
+   }
+  ]
+ },
+ "peke-sahure": {
+  "pa": "ਪੇਕੇ ਅਤੇ ਸਹੁਰੇ: ਗੁਰਬਾਣੀ ਵਿੱਚ ਪੇਕਾ ਘਰ ਇਹ ਦੁਨੀਆ ਹੈ, ਜਿੱਥੇ ਥੋੜ੍ਹਾ ਚਿਰ ਰਹਿਣਾ ਹੈ, ਅਤੇ ਸਹੁਰਾ ਘਰ ਪਰਲੋਕ ਹੈ, ਜਿੱਥੇ ਪਤੀ-ਪ੍ਰਭੂ ਹੈ।",
+  "en": "Parents' home and in-laws' home: in Gurbani the parents' home is this world, where one stays a short while, and the in-laws' home is the world hereafter, where the Husband, God, is.",
+  "facts": [
+   {
+    "fact": "the parents' home stands for this world and the in-laws' home for the world hereafter",
+    "type": "commentary",
+    "source": "Darpan, Ang 50 (ਪੇਈਅੜੈ, ਸਾਹੁਰੜੈ) and Ang 56 (ਪੇਈਐ)",
+    "check": "confirmed"
+   }
+  ]
+ },
+ "brahma": {
+  "pa": "ਬ੍ਰਹਮਾ: ਪੁਰਾਣਾਂ ਵਿੱਚ ਦੁਨੀਆ ਬਣਾਉਣ ਵਾਲਾ ਦੇਵਤਾ; ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਚਾਰੇ ਵੇਦ ਉਸ ਦੇ ਚਾਰ ਮੂੰਹਾਂ ਵਿੱਚੋਂ ਨਿਕਲੇ।",
+  "en": "Brahma: in the Puranas the god who makes the world; the four Vedas are held to have come from his four mouths.",
+  "facts": [
+   {
+    "fact": "the Vedas came out of the four mouths of Brahma as he was thinking how to make the worlds",
+    "type": "scripture",
+    "source": "bhagavata-purana 3.12.34",
+    "check": "confirmed"
+   }
+  ]
+ },
+ "siddhas": {
+  "pa": "ਸਿੱਧ: ਉਹ ਜੋਗੀ ਜਿਨ੍ਹਾਂ ਬਾਰੇ ਮੰਨਿਆ ਜਾਂਦਾ ਸੀ ਕਿ ਉਹਨਾਂ ਨੂੰ ਜੋਗ ਨਾਲ ਕਰਾਮਾਤੀ ਤਾਕਤਾਂ ਮਿਲ ਗਈਆਂ ਹਨ।",
+  "en": "Siddhas: yogis who were held to have gained miraculous powers by their practices.",
+  "facts": [
+   {
+    "fact": "the Siddhas are yogis with miraculous powers, accomplished in yoga",
+    "type": "commentary",
+    "source": "Darpan, Ang 64 (ਸਿਧ—ਕਰਾਮਾਤੀ ਜੋਗੀ) and Ang 67 (ਸਿਧ—ਜੋਗ-ਸਾਧਨਾਂ ਵਿਚ ਪੁੱਗੇ ਹੋਏ ਜੋਗੀ)",
+    "check": "confirmed"
+   },
+   {
+    "fact": "endowed with supernatural faculties",
+    "type": "language",
+    "source": "Monier-Williams, सिद्ध",
+    "check": "confirmed"
+   }
+  ]
+ },
+ "thagauri": {
+  "pa": "ਠਗਉਲੀ (ਠਗਉਰੀ): ਧਤੂਰੇ ਵਰਗੀ ਨਸ਼ੇ ਵਾਲੀ ਬੂਟੀ, ਜੋ ਠੱਗ ਰਾਹੀਆਂ ਨੂੰ ਖੁਆ ਕੇ ਬੇਹੋਸ਼ ਕਰ ਦਿੰਦੇ ਸਨ ਅਤੇ ਫਿਰ ਲੁੱਟ ਲੈਂਦੇ ਸਨ।",
+  "en": "The thugs' drug (thagauri): an herb such as datura that thugs gave to travellers to make them senseless, and then robbed them.",
+  "facts": [
+   {
+    "fact": "an herb such as datura that a thug gives his victim to cheat him",
+    "type": "commentary",
+    "source": "Darpan, Ang 61 (ਠਗਉਲੀ)",
+    "check": "confirmed"
+   },
+   {
+    "fact": "thugs gave it to travellers",
+    "type": "commentary",
+    "source": "Darpan, Ang 394 (ਠਗਉਰੀ—ਠਗਮੂਰੀ)",
+    "check": "confirmed"
+   },
+   {
+    "fact": "it made the victim senseless (or killed him), and then he was robbed",
+    "type": "commentary",
+    "source": "Santhya, pothi 2, Ang 61 (ਠਗਉਲੀ)",
+    "check": "confirmed"
+   }
+  ]
+ },
+ "karvat": {
+  "pa": "ਕਰਵਤ (ਆਰਾ): ਦੱਸਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਕਾਸ਼ੀ (ਬਨਾਰਸ) ਦੇ ਇੱਕ ਸ਼ਿਵ ਮੰਦਰ ਵਿੱਚ ਇੱਕ ਆਰਾ ਸੀ, ਜਿਸ ਨਾਲ ਕਈ ਲੋਕ ਮੁਕਤੀ ਦੀ ਆਸ ਵਿੱਚ ਆਪਣਾ ਸਰੀਰ ਚਿਰਵਾ ਲੈਂਦੇ ਸਨ।",
+  "en": "The saw (karvat): by tradition there was a saw in a Shiva temple at Kashi (Banaras), and some people had themselves cut in two by it in the hope of liberation.",
+  "facts": [
+   {
+    "fact": "a saw in the Shiva temple at Banaras by which people had themselves cut to reach Shiva's world",
+    "type": "tradition",
+    "source": "Darpan, Ang 642 (ਸਿਰਿ ਕਰਵਤ ਧਰਾਏ)",
+    "check": "confirmed"
+   },
+   {
+    "fact": "people had themselves cut in two under the saw at Banaras, believing it gave liberation",
+    "type": "tradition",
+    "source": "Santhya, pothi 2, Ang 62 (ਕਰਵਤੁ) and pothi 6, Ang 484 (ਕਰਵਤੁ ਭਲਾ)",
+    "check": "confirmed"
+   },
+   {
+    "fact": "the Kashi Karvat temple in Banaras is named after the saw, and is told of as a place where people died by the blade to win liberation",
+    "type": "tradition",
+    "source": "https://en.wikipedia.org/wiki/Shree_Kashi_Karvat_Mandir ; https://nomadiclad.blogspot.com/2018/05/the-suicide-temple-of-varanasi.html (quoting Parry, Justice and Singh)",
+    "check": "corrected",
+    "was": "told as plain history; both pages give it as what is said, and differ on how people died (the saw fell on them, they threw themselves on it, priests killed them), so the footnote now says 'by tradition'"
+   }
+  ]
+ },
+ "himalaya-snow": {
+  "pa": "ਬਰਫ਼ ਵਿੱਚ ਸਰੀਰ ਗਾਲਣਾ: ਕਈ ਤਪੱਸਵੀ ਹਿਮਾਲੇ ਵਿੱਚ ਜਾ ਕੇ ਆਪਣਾ ਸਰੀਰ ਛੱਡ ਦਿੰਦੇ ਸਨ। ਹਿੰਦੂ ਪਰੰਪਰਾ ਵਿੱਚ ਇਸ ਨੂੰ ਪੁੰਨ ਵਾਲੀ ਮੌਤ ਮੰਨਿਆ ਜਾਂਦਾ ਸੀ।",
+  "en": "Wasting the body away in the snow: some ascetics went into the Himalaya to give up their bodies there. In Hindu tradition this was held to be a death that earned merit.",
+  "facts": [
+   {
+    "fact": "the body wasted in Himalayan snow is named as a penance",
+    "type": "commentary",
+    "source": "Darpan, Ang 62 (ਹੈਮੰਚਲਿ) and Ang 973 (ਹਿਵਾਲੇ)",
+    "check": "confirmed"
+   },
+   {
+    "fact": "ending one's life in the Himalaya (the 'great journey') was an approved religious death; the Ain-i-Akbari lists burying oneself in snow among the deaths Hindus held meritorious, and such deaths were for ascetics",
+    "type": "history",
+    "source": "https://jainqq.org/pagetext/Traverses_on_Less_Trodden_Path_of_Indian_Philosophy_and_Religion/001577/177 and /178 ; https://www.hindu-blog.com/2025/01/mahaprasthana-in-mahabharata-final.html",
+    "check": "corrected",
+    "was": "'a holy death' is now 'a death that earned merit', as the page says; the Pandavas' last journey is taken out, true to the Mahabharata (17.2) but not needed for the line"
+   }
+  ]
+ },
+ "shiv-shakti": {
+  "en": "Shiv and Shakti: in Hindu belief the god Shiva and his power, pictured as a goddess. Named together in Gurbani, they mostly mean the soul and Maya, whose union makes the world.",
+  "pa": "ਸ਼ਿਵ ਅਤੇ ਸ਼ਕਤੀ: ਹਿੰਦੂ ਧਰਮ ਵਿੱਚ ਸ਼ਿਵ ਦੇਵਤਾ ਅਤੇ ਉਸ ਦੀ ਤਾਕਤ, ਜਿਸ ਨੂੰ ਦੇਵੀ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ। ਗੁਰਬਾਣੀ ਵਿੱਚ ਇਹ ਦੋਵੇਂ ਨਾਂ ਇਕੱਠੇ ਆਉਣ ਤਾਂ ਬਹੁਤੀ ਥਾਈਂ ਮਤਲਬ ਹੈ ਆਤਮਾ ਅਤੇ ਮਾਇਆ, ਜਿਨ੍ਹਾਂ ਦੇ ਮੇਲ ਤੋਂ ਦੁਨੀਆ ਬਣੀ ਹੈ।",
+  "facts": [
+   {
+    "fact": "Shiv is the soul and Shakti is Maya; so too where the pair is named at Ang 920 and elsewhere, though not everywhere",
+    "type": "commentary",
+    "source": "Darpan, Ang 21, on \"ਸਿਵ\" and \"ਸਕਤੀ\"; Ang 920, on \"ਸਿਵ ਸਕਤਿ ਆਪਿ ਉਪਾਇ ਕੈ\"",
+    "check": "corrected",
+    "was": "said \"here\", which does not hold for a note shared by many verses"
+   },
+   {
+    "fact": "the world is the union of spirit (purush) and Maya (prakriti)",
+    "type": "commentary",
+    "source": "Faridkot Teeka, Ang 21, on \"ਸਿਵ ਸਕਤੀ ਕਾ ਮੇਲੁ\"",
+    "check": "confirmed"
+   },
+   {
+    "fact": "śakti: the active power of a deity, personified as his wife",
+    "type": "language",
+    "source": "Monier-Williams, śakti",
+    "check": "confirmed"
+   }
+  ]
+ },
+ "four-fires": {
+  "en": "The four fires: cruelty, attachment, greed and anger. Guru Nanak Dev Ji names them on Ang 147.",
+  "pa": "ਚਾਰ ਅੱਗਾਂ: ਬੇਰਹਿਮੀ, ਮੋਹ, ਲੋਭ ਅਤੇ ਕ੍ਰੋਧ। ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਨੇ ਅੰਗ ੧੪੭ ਉੱਤੇ ਇਹਨਾਂ ਦੇ ਨਾਂ ਲਏ ਹਨ।",
+  "facts": [
+   {
+    "fact": "the four fires are cruelty, attachment, greed and anger",
+    "type": "commentary",
+    "source": "Darpan, Ang 22, on \"ਚਾਰੇ ਅਗਨਿ\"",
+    "check": "confirmed"
+   },
+   {
+    "fact": "\"ਹੰਸੁ ਹੇਤੁ ਲੋਭੁ ਕੋਪੁ ਚਾਰੇ ਨਦੀਆ ਅਗਿ\", First Guru",
+    "type": "scripture",
+    "source": "Sri Guru Granth Sahib, Ang 147",
+    "check": "confirmed"
+   }
+  ]
+ },
+ "puranas": {
+  "en": "The Puranas: the eighteen old Hindu books that tell the stories of the gods, the sages and the kings.",
+  "pa": "ਪੁਰਾਣ: ਹਿੰਦੂ ਧਰਮ ਦੀਆਂ ਅਠਾਰਾਂ ਪੁਰਾਣੀਆਂ ਕਿਤਾਬਾਂ, ਜਿਨ੍ਹਾਂ ਵਿੱਚ ਦੇਵਤਿਆਂ, ਰਿਸ਼ੀਆਂ ਅਤੇ ਰਾਜਿਆਂ ਦੀਆਂ ਕਥਾਵਾਂ ਹਨ।",
+  "facts": [
+   {
+    "fact": "the Puranas are eighteen",
+    "type": "scripture",
+    "source": "bhagavata-purana 12.7.22-24",
+    "check": "confirmed"
+   },
+   {
+    "fact": "a Purana tells of creation, of the gods and sages of each age, and of the dynasties of kings and their deeds",
+    "type": "scripture",
+    "source": "bhagavata-purana 12.7.10, 12.7.15-16; Monier-Williams, purāṇa",
+    "check": "confirmed"
+   }
+  ]
+ },
+ "simriti-shastra": {
+  "en": "The Simritis are the Hindu books of law and right conduct. The Shastras are the six books of Hindu philosophy: Sankhya, Yoga, Nyaya, Vaisheshika, Mimamsa and Vedanta.",
+  "pa": "ਸਿਮ੍ਰਿਤੀਆਂ: ਹਿੰਦੂ ਧਰਮ ਦੀਆਂ ਉਹ ਕਿਤਾਬਾਂ ਜਿਨ੍ਹਾਂ ਵਿੱਚ ਰਹਿਣ-ਸਹਿਣ ਦੇ ਨਿਯਮ ਹਨ। ਸ਼ਾਸਤਰ: ਹਿੰਦੂ ਫ਼ਲਸਫ਼ੇ ਦੀਆਂ ਛੇ ਕਿਤਾਬਾਂ: ਸਾਂਖ, ਯੋਗ, ਨਿਆਇ, ਵੈਸ਼ੇਸ਼ਿਕ, ਮੀਮਾਂਸਾ ਅਤੇ ਵੇਦਾਂਤ।",
+  "facts": [
+   {
+    "fact": "the Simritis were written by Hindu sages to guide their society; the Shastras are the six books of philosophy, named",
+    "type": "commentary",
+    "source": "Darpan, Ang 11, on \"ਸਿਮ੍ਰਿਤਿ\" and \"ਸਾਸਤ\"",
+    "check": "confirmed"
+   },
+   {
+    "fact": "smṛti: the body of codes of law handed down by tradition",
+    "type": "language",
+    "source": "Monier-Williams, smṛti",
+    "check": "confirmed"
+   }
+  ]
+ },
+ "six-duties": {
+  "en": "The six duties (khat karam) laid down for a Brahmin: to study and to teach, to make the fire sacrifice and to have others make it, to give alms and to take them.",
+  "pa": "ਛੇ ਕਰਮ (ਖਟੁ ਕਰਮ): ਬ੍ਰਾਹਮਣ ਲਈ ਮਿੱਥੇ ਛੇ ਕੰਮ: ਵਿੱਦਿਆ ਪੜ੍ਹਨੀ ਅਤੇ ਪੜ੍ਹਾਉਣੀ, ਜੱਗ ਕਰਨਾ ਅਤੇ ਕਰਾਉਣਾ, ਦਾਨ ਦੇਣਾ ਅਤੇ ਲੈਣਾ।",
+  "facts": [
+   {
+    "fact": "the six duties by the Manu Simriti",
+    "type": "commentary",
+    "source": "Darpan, Ang 11, on \"ਖਟੁ ਕਰਮ\"",
+    "check": "confirmed"
+   },
+   {
+    "fact": "a Brahmin's six duties: sacrificing for himself and for others, studying and teaching, giving and receiving",
+    "type": "scripture",
+    "source": "mahabharata 3.191.15, 12.189.3",
+    "check": "confirmed"
+   }
+  ]
+ },
+ "saakat": {
+  "en": "Saakat: the word first meant a worshipper of Shakti, the goddess. In Gurbani it is one who has broken away from God and is lost in Maya.",
+  "pa": "ਸਾਕਤ: ਇਸ ਸ਼ਬਦ ਦਾ ਪਹਿਲਾ ਮਤਲਬ ਸੀ ਸ਼ਕਤੀ (ਦੇਵੀ) ਦਾ ਪੁਜਾਰੀ। ਗੁਰਬਾਣੀ ਵਿੱਚ ਸਾਕਤ ਉਹ ਬੰਦਾ ਹੈ ਜੋ ਰੱਬ ਨਾਲੋਂ ਟੁੱਟ ਕੇ ਮਾਇਆ ਵਿੱਚ ਡੁੱਬਾ ਹੋਇਆ ਹੈ।",
+  "facts": [
+   {
+    "fact": "shakta: a worshipper of Shakti",
+    "type": "language",
+    "source": "Monier-Williams and Apte, śākta",
+    "check": "confirmed"
+   },
+   {
+    "fact": "in Gurbani the saakat is one broken away from God and wrapped up in Maya",
+    "type": "commentary",
+    "source": "Darpan, Ang 169 and 170 (word notes)",
+    "check": "confirmed"
+   }
+  ]
+ },
+ "majith": {
+  "pa": "ਮਜੀਠ: ਇੱਕ ਬੂਟਾ, ਜਿਸ ਦੀ ਜੜ੍ਹ ਤੋਂ ਪੱਕਾ ਲਾਲ ਰੰਗ ਬਣਦਾ ਹੈ, ਜੋ ਧੋਤਿਆਂ ਨਹੀਂ ਉਤਰਦਾ। ਗੁਰਬਾਣੀ ਵਿੱਚ ਇਹ ਪੱਕੇ ਪਿਆਰ ਦੀ ਨਿਸ਼ਾਨੀ ਹੈ।",
+  "en": "Majith (madder): a plant whose root gives a red dye that does not wash out. In Gurbani it stands for a love that lasts.",
+  "facts": [
+   {
+    "fact": "majith is Indian madder, a plant",
+    "type": "language",
+    "source": "Monier-Williams, मञ्जिष्ठा",
+    "check": "confirmed"
+   },
+   {
+    "fact": "its colour is fast and does not come off, and the Guru uses it for love of the Name",
+    "type": "commentary",
+    "source": "Darpan, Ang 111, 252 and 346",
+    "check": "confirmed"
+   },
+   {
+    "fact": "the red dye comes from the root",
+    "type": "history",
+    "source": "https://en.wikipedia.org/wiki/Rubia_cordifolia",
+    "check": "confirmed"
+   }
+  ]
+ },
+ "grahan": {
+  "pa": "ਗ੍ਰਹਿਣ: ਮੰਨਿਆ ਜਾਂਦਾ ਸੀ ਕਿ ਸੂਰਜ ਜਾਂ ਚੰਦ ਨੂੰ ਗ੍ਰਹਿਣ ਲੱਗਣ ਵੇਲੇ ਤੀਰਥ ਉੱਤੇ ਨਹਾਉਣ ਅਤੇ ਦਾਨ ਕਰਨ ਦਾ ਪੁੰਨ ਬਹੁਤ ਵੱਡਾ ਹੁੰਦਾ ਹੈ।",
+  "en": "Eclipses: it was believed that bathing at a tirath and giving alms during an eclipse of the sun or moon earned very great merit.",
+  "facts": [
+   {
+    "fact": "at an eclipse of the sun one should bathe and give gifts, and the merit is full; gifts at holy places then bear great fruit; the merit of a lunar eclipse is many times that of other days",
+    "type": "scripture",
+    "source": "shiva-purana 1.15.9-1.15.11; shiva-purana 1.2.30",
+    "check": "corrected",
+    "was": "bathing was not in the fact"
+   },
+   {
+    "fact": "the line speaks of the merit of bathing and giving at eclipses",
+    "type": "commentary",
+    "source": "Santhya, pothi 3, Ang 197; Darpan, Ang 197; Shabdarth (SGPC 2009), vol. 1, Ang 197 (note on ਮਜਨੁ)",
+    "check": "confirmed"
+   }
+  ]
+ },
+ "baisno": {
+  "pa": "ਬੈਸਨੋ (ਵੈਸ਼ਨਵ): ਵਿਸ਼ਨੂੰ ਦਾ ਭਗਤ, ਜੋ ਸੁੱਚ, ਵਰਤ ਅਤੇ ਪੂਜਾ ਦੇ ਪੱਕੇ ਨੇਮ ਰੱਖਦਾ ਹੈ।",
+  "en": "Baisno (Vaishnav): a devotee of Vishnu, who keeps strict rules of purity, fasts and worship.",
+  "facts": [
+   {
+    "fact": "a Vaishnava is a worshipper of Vishnu",
+    "type": "language",
+    "source": "Monier-Williams, वैष्णव; Darpan, Ang 199 (ਬੈਸਨੋ)",
+    "check": "confirmed"
+   },
+   {
+    "fact": "Vaishnavs keep rites, rules, fasts and image worship, and rules of purity in eating and drinking",
+    "type": "commentary",
+    "source": "Santhya, pothi 3, Ang 199, shabad 165 (on ਕਰਮ ਧਰਮ ਨੇਮ ਬ੍ਰਤ ਪੂਜਾ); Darpan, Ang 258 (ਬੈਸਨੋ)",
+    "check": "corrected",
+    "was": "the rule of purity had no source, and \"Gurbani tells who the true Baisno is\" did not fit every verse that has the word (the meaning says it here)"
+   }
+  ]
+ },
+ "chakor": {
+  "pa": "ਚਕੋਰ: ਤਿੱਤਰ ਵਰਗਾ ਇੱਕ ਪੰਛੀ। ਕਹਿੰਦੇ ਹਨ ਕਿ ਇਹ ਚੰਦ ਨੂੰ ਬਹੁਤ ਪਿਆਰ ਕਰਦਾ ਹੈ ਅਤੇ ਉਸ ਵੱਲ ਤੱਕਦਾ ਰਹਿੰਦਾ ਹੈ।",
+  "en": "The chakor: a bird of the partridge kind. It is said to love the moon and to keep gazing at it.",
+  "facts": [
+   {
+    "fact": "the chakor is a partridge, fabled to live on moonbeams",
+    "type": "language",
+    "source": "Monier-Williams, चकोर",
+    "check": "confirmed"
+   },
+   {
+    "fact": "the chakor keeps its gaze fixed on the moon, looking at it with love",
+    "type": "commentary",
+    "source": "Faridkot Teeka, Ang 208 (on ਚੰਦ ਚਕੋਰੀ); Shabdarth (SGPC 2009), vol. 1, Ang 208",
+    "check": "confirmed"
+   }
+  ]
+ },
+ "raj-jog": {
+  "pa": "ਰਾਜ ਜੋਗ: ਰਾਜ ਵੀ ਅਤੇ ਜੋਗ ਵੀ। ਭਾਵ ਘਰ-ਪਰਿਵਾਰ ਵਿੱਚ ਰਹਿ ਕੇ, ਦੁਨੀਆ ਦੇ ਕੰਮ ਕਰਦਿਆਂ ਪ੍ਰਭੂ ਨਾਲ ਜੁੜੇ ਰਹਿਣਾ।",
+  "en": "Raj Jog: kingship and yoga together; that is, staying joined to God while living in a family and doing the world's work.",
+  "facts": [
+   {
+    "fact": "raj jog is the householder's life and the renunciate's together",
+    "type": "commentary",
+    "source": "Darpan, Ang 211 (ਰਾਜ ਜੋਗੁ); Santhya, pothi 3, Ang 211 (its second and third senses)",
+    "check": "confirmed"
+   },
+   {
+    "fact": "it is to stay turned to God in whatever station one lives, carrying on one's dealings",
+    "type": "commentary",
+    "source": "Faridkot Teeka, Ang 211",
+    "check": "confirmed"
+   }
+  ]
+ },
+ "chintamani": {
+  "pa": "ਚਿੰਤਾਮਣੀ: ਕਥਾਵਾਂ ਦੀ ਇੱਕ ਮਣੀ। ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਜਿਸ ਕੋਲ ਇਹ ਹੋਵੇ, ਉਸ ਦੇ ਮਨ ਦੀ ਹਰ ਮੰਗ ਪੂਰੀ ਹੋ ਜਾਂਦੀ ਹੈ।",
+  "en": "Chintamani: a jewel of legend, held to grant its owner every wish of the mind.",
+  "facts": [
+   {
+    "fact": "a fabulous gem supposed to give its owner all desires",
+    "type": "language",
+    "source": "Monier-Williams, चिन्तामणि",
+    "check": "confirmed"
+   },
+   {
+    "fact": "the jewel that fulfils every wish",
+    "type": "commentary",
+    "source": "Darpan, Ang 212 (ਚਿੰਤਾਮਣਿ)",
+    "check": "confirmed"
+   }
+  ]
+ },
+ "elephant-bath": {
+  "pa": "ਹਾਥੀ ਦਾ ਇਸ਼ਨਾਨ: ਹਾਥੀ ਨਹਾ ਕੇ ਫਿਰ ਆਪਣੇ ਉੱਤੇ ਮਿੱਟੀ ਪਾ ਲੈਂਦਾ ਹੈ, ਇਸ ਲਈ ਉਸ ਦਾ ਨਹਾਉਣਾ ਬੇਕਾਰ ਜਾਂਦਾ ਹੈ।",
+  "en": "The elephant's bath: after a bath an elephant throws dust over itself again, so its bath is wasted.",
+  "facts": [
+   {
+    "fact": "an elephant covers itself with dust after a bath, so its washing is useless",
+    "type": "scripture",
+    "source": "bhagavata-purana 6.1.10; bhagavata-purana 6.3.33; bhagavata-purana 7.15.26",
+    "check": "confirmed"
+   },
+   {
+    "fact": "that is the sense of the likeness in this line",
+    "type": "commentary",
+    "source": "Darpan, Ang 212; Faridkot Teeka, Ang 212",
+    "check": "confirmed"
+   }
+  ]
  }
 }
