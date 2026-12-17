@@ -2,8 +2,8 @@
  "notes": {
   "134.2": [
    {
-    "pa": "ਹਾੜ: ਅੱਧ ਜੂਨ ਤੋਂ ਅੱਧ ਜੁਲਾਈ ਤੱਕ ਦਾ ਮਹੀਨਾ, ਪੰਜਾਬ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਗਰਮੀ ਦਾ ਸਮਾਂ; ਇਸ ਲਈ ਇਸ ਦੀ ਤਪਸ਼ ਪ੍ਰਭੂ ਤੋਂ ਵਿਛੋੜੇ ਦਾ ਦੁੱਖ ਹੈ।",
-    "en": "Asarh (Haarh): mid-June to mid-July, the hottest time of the year in Punjab; so its heat stands for the pain of being parted from the Lord.",
+    "pa": "ਹਾੜ: ਅੱਧ ਜੂਨ ਤੋਂ ਅੱਧ ਜੁਲਾਈ ਤੱਕ ਦਾ ਮਹੀਨਾ, ਜਦੋਂ ਪੰਜਾਬ ਵਿੱਚ ਕਹਿਰ ਦੀ ਗਰਮੀ ਪੈਂਦੀ ਹੈ; ਇੱਥੇ ਇਹ ਤਪਸ਼ ਪ੍ਰਭੂ ਤੋਂ ਵਿਛੋੜੇ ਦਾ ਦੁੱਖ ਹੈ।",
+    "en": "Asarh (Haarh): mid-June to mid-July, a month of burning heat in Punjab; here the heat is the pain of being parted from the Lord.",
     "facts": [
      {
       "fact": "Asarh is the burning hot month, pleasant only to one with the Lord in mind",
@@ -14,7 +14,7 @@
      {
       "fact": "Asarh is mid-June to mid-July",
       "type": "language",
-      "source": "platts, asāṛh; the months as at guru-granth-sahib 133.1 and 172.3",
+      "source": "platts, āsāṛh (June-July)",
       "check": null
      }
     ]
@@ -34,7 +34,7 @@
      {
       "fact": "Sawan is mid-July to mid-August, the month of the rains",
       "type": "language",
-      "source": "platts, sāwan; footnote at guru-granth-sahib 172.3",
+      "source": "platts, sāwan (July-August)",
       "check": null
      }
     ]
@@ -86,6 +86,26 @@
       "fact": "bathing at Prayag on Maghi, the first of Magh, is held to bring great merit",
       "type": "commentary",
       "source": "Darpan, Ang 135-136",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "136.1": [
+   {
+    "pa": "ਫੱਗਣ: ਅੱਧ ਫ਼ਰਵਰੀ ਤੋਂ ਅੱਧ ਮਾਰਚ ਤੱਕ, ਜਦੋਂ ਸਿਆਲ ਮੁੱਕਦਾ ਹੈ ਅਤੇ ਲੋਕ ਰੰਗਾਂ ਤੇ ਗੀਤਾਂ ਨਾਲ ਹੋਲੀ ਮਨਾਉਂਦੇ ਹਨ। ਇੱਥੇ ਖ਼ੁਸ਼ੀ ਪ੍ਰਭੂ ਨੂੰ ਮਿਲਣ ਦੀ ਹੈ।",
+    "en": "Phagun: mid-February to mid-March, when winter ends and people celebrate Holi with colours and songs. Here the joy is that of having met the Lord.",
+    "facts": [
+     {
+      "fact": "in Phagun, after the cold, people celebrate Holi; the true joy is theirs who have the Lord within",
+      "type": "commentary",
+      "source": "Darpan, Ang 136",
+      "check": null
+     },
+     {
+      "fact": "Phagun is mid-February to mid-March",
+      "type": "language",
+      "source": "monier-williams, phAlguna (February-March)",
       "check": null
      }
     ]
@@ -256,9 +276,15 @@
       "check": null
      },
      {
-      "fact": "the Kaaba is the shrine at Mecca; the kalma is the declaration of one God and his Prophet",
+      "fact": "the Kaaba at Mecca is what Muslims face in prayer; the declaration of faith is of one God and his Prophet",
+      "type": "history",
+      "source": "https://www.iis.ac.uk/scholarly-contributions/kaba-or-kaaba/; https://www.sacred-destinations.com/Saudi-Arabia/mecca-kaba",
+      "check": null
+     },
+     {
+      "fact": "a pir is a spiritual guide",
       "type": "language",
-      "source": "platts, kaʻba, kalima",
+      "source": "platts, pīr",
       "check": null
      }
     ]
@@ -281,7 +307,7 @@
      {
       "fact": "halal is what the law allows, haram what it forbids",
       "type": "language",
-      "source": "platts, ḥalāl, ḥarām",
+      "source": "platts, ḥalāl",
       "check": null
      }
     ]
@@ -411,8 +437,8 @@
   ],
   "143.2": [
    {
-    "pa": "ਕੁਸ਼ਤਾ: ਧਾਤ ਨੂੰ ਅੱਗ ਵਿੱਚ ਫੂਕ ਕੇ ਬਣਾਈ ਸੁਆਹ, ਜੋ ਹਕੀਮ ਦਵਾਈ ਲਈ ਵਰਤਦੇ ਸਨ।",
-    "en": "Reducing a metal to calx (kushta): burning it in fire until it can be crushed to powder; physicians gave such powders as medicine.",
+    "pa": "ਕੁਸ਼ਤਾ: ਧਾਤ ਨੂੰ ਅੱਗ ਵਿੱਚ ਫੂਕ ਕੇ ਬਣਾਈ ਸੁਆਹ। ਤੁਕ ਆਖਦੀ ਹੈ ਕਿ ਲੋਹਾ ਇਉਂ ਵੀ ਕਪਾਹ ਵਰਗਾ ਨਰਮ ਨਹੀਂ ਬਣਦਾ।",
+    "en": "Reducing a metal to calx (kushta): burning it in fire until only its ash is left. Even then, says the line, iron does not turn soft like cotton.",
     "from": [
      0
     ],
@@ -449,7 +475,7 @@
      {
       "fact": "pir and mashaikh are Muslim spiritual teachers",
       "type": "language",
-      "source": "platts, pīr, mashāʼiḵẖ",
+      "source": "platts, pīr; Darpan, Ang 53 (ਮਸਾਇਕ—ਅਨੇਕਾਂ ਸ਼ੇਖ਼)",
       "check": null
      }
     ]
@@ -597,9 +623,9 @@
       "check": null
      },
      {
-      "fact": "a mantri is one who knows spells, a charmer",
-      "type": "language",
-      "source": "monier-williams, mantrin",
+      "fact": "mandris treated snake bites and scorpion stings with spells",
+      "type": "history",
+      "source": "https://allaboutsikhs.com/punjab-the-folk-beliefs-sorcery; monier-williams, mantrin",
       "check": null
      }
     ]
@@ -686,7 +712,7 @@
      {
       "fact": "the mountain Mandara was the churning rod and the serpent Vasuki the rope",
       "type": "scripture",
-      "source": "bhagavata-purana 8.6.22-8.6.23, 8.7.1-8.7.2",
+      "source": "bhagavata-purana 8.6.23, 8.7.2",
       "check": null
      },
      {
@@ -706,8 +732,8 @@
     "key": "dhadhi"
    },
    {
-    "pa": "ਰਾਜਾ ਜਿਸ ਗਾਉਣ ਵਾਲੇ ਜਾਂ ਸੇਵਕ ਤੇ ਖ਼ੁਸ਼ ਹੁੰਦਾ, ਉਸ ਨੂੰ ਸਿਰੋਪਾ (ਇੱਜ਼ਤ ਦਾ ਕੱਪੜਾ) ਦਿੰਦਾ ਸੀ। ਇੱਥੇ ਸਿਰੋਪਾ ਪ੍ਰਭੂ ਦੀ ਸਿਫ਼ਤ ਹੈ ਅਤੇ ਖਾਣਾ ਉਸ ਦਾ ਨਾਮ।",
-    "en": "A ruler honoured a singer or servant who pleased him with a robe (siropa) and food from his own kitchen. Here the robe is the Lord's praise and the food his Name.",
+    "pa": "ਸਰਦਾਰ ਜਿਸ ਢਾਡੀ ਤੇ ਖ਼ੁਸ਼ ਹੁੰਦਾ, ਉਸ ਨੂੰ ਸਿਰੋਪਾ (ਇੱਜ਼ਤ ਦਾ ਕੱਪੜਾ) ਦਿੰਦਾ ਸੀ। ਇੱਥੇ ਸਿਰੋਪਾ ਪ੍ਰਭੂ ਦੀ ਸਿਫ਼ਤ ਹੈ ਅਤੇ ਖਾਣਾ ਉਸ ਦਾ ਨਾਮ।",
+    "en": "A patron who was pleased with a dhadhi gave him a robe of honour (siropa). Here the robe is the Lord's praise and the food his Name.",
     "facts": [
      {
       "fact": "the kapra here is a siropa given by the Master, the food the Name",
@@ -718,10 +744,13 @@
      {
       "fact": "patrons rewarded a dhadhi with a robe",
       "type": "tradition",
-      "source": "footnote at guru-granth-sahib 91.6; Darpan, Ang 91",
+      "source": "guru-granth-sahib 91 (ਨਾਨਕੁ ਪੈਨਾਇਆ, the dhadhi robed at the Lord's door)",
       "check": null
      }
     ]
+   },
+   {
+    "key": "sudhu"
    }
   ],
   "151.1": [
@@ -885,7 +914,7 @@
     {
      "fact": "the three kinds are Maya's three qualities, rajo, tamo, sato",
      "type": "commentary",
-     "source": "Darpan on ਤ੍ਰਿਬਿਧਿ, Ang 140, and ਤ੍ਰਿਬਿਧਿ ਕਰਮ, Siri Raag (ਮਾਇਆ ਦੇ ਤਿੰਨ ਗੁਣਾਂ (ਰਜੋ, ਸਤੋ, ਤਮੋ))",
+     "source": "Darpan, Ang 140 (ਤ੍ਰਿਬਿਧਿ) and Ang 18 (ਮਾਇਆ ਦੇ ਤਿੰਨ ਗੁਣਾਂ (ਰਜੋ, ਸਤੋ, ਤਮੋ))",
      "check": null
     },
     {
@@ -915,7 +944,7 @@
     {
      "fact": "lucky times (muhurat) were worked out for a task",
      "type": "commentary",
-     "source": "Darpan, Ang 140 (ਥਿੱਤ ਮੁਹੂਰਤ ਦੇ ਭਰਮ) and on ਲਗਨੁ ਗਣਾਇ (ਮੁਹੂਰਤ ਕਢਾ ਕੇ)",
+     "source": "Darpan, Ang 140 (ਥਿੱਤ ਮੁਹੂਰਤ ਦੇ ਭਰਮ) and Ang 763-764 (ਲਗਨੁ ਗਣਾਇ—ਮੁਹੂਰਤ ਕਢਾ ਕੇ)",
      "check": null
     }
    ]
@@ -933,7 +962,7 @@
     {
      "fact": "four are of the day and four of the night",
      "type": "commentary",
-     "source": "Darpan on ਅਠੇ ਪਹਰ (ਚਾਰ ਪਹਿਰ ਦਿਨ ਤੇ ਚਾਰ ਪਹਿਰ ਰਾਤ), Gauri ki Vaar",
+     "source": "Darpan on ਅਠੇ ਪਹਰ (ਚਾਰ ਪਹਿਰ ਦਿਨ ਤੇ ਚਾਰ ਪਹਿਰ ਰਾਤ), Ang 320",
      "check": null
     }
    ]
@@ -945,7 +974,7 @@
     {
      "fact": "one leaf of each plant weighed together makes eighteen bhaar; so, all plant life",
      "type": "commentary",
-     "source": "Darpan on ਅਠਾਰਹ ਭਾਰ, Sorath ki Vaar",
+     "source": "Darpan, Ang 554 (ਅਠਾਰਹ ਭਾਰ); the same sense at Ang 1163",
      "check": null
     }
    ]
@@ -999,7 +1028,7 @@
     {
      "fact": "the singi is a yogi's small horn",
      "type": "commentary",
-     "source": "Darpan on ਸਿੰਙੀ (ਸਿੰਙ ਦਾ ਵਾਜਾ, ਜੋਗੀਆਂ ਦੀ ਤੁਰੀ)",
+     "source": "Darpan, Ang 730 (ਸਿੰਙੀ—ਸਿੰਙ ਦਾ ਵਾਜਾ)",
      "check": null
     },
     {
@@ -1024,6 +1053,24 @@
      "fact": "Guru Nanak Dev Ji calls himself a dhadhi of the Lord",
      "type": "scripture",
      "source": "guru-granth-sahib 150 (ਹਉ ਢਾਢੀ ਵੇਕਾਰੁ ਕਾਰੈ ਲਾਇਆ)",
+     "check": null
+    }
+   ]
+  },
+  "sudhu": {
+   "pa": "ਸੁਧੁ (ਸੋਧਿਆ ਹੋਇਆ): ਵਾਰ ਦੇ ਆਖ਼ਰੀ ਅੰਕ ਤੋਂ ਬਾਅਦ ਲਿਖਿਆ ਇਹ ਸ਼ਬਦ ਦੱਸਦਾ ਹੈ ਕਿ ਲਿਖਤ ਅਸਲ ਨਾਲ ਮਿਲਾ ਕੇ ਸੋਧੀ ਗਈ ਹੈ। ਇਹ ਬਾਣੀ ਦਾ ਹਿੱਸਾ ਨਹੀਂ।",
+   "en": "Sudhu (corrected): written after the last number of a vaar, it marks that the text was checked against the original. It is not part of the bani itself.",
+   "facts": [
+    {
+     "fact": "it marks that the text was corrected against the original",
+     "type": "commentary",
+     "source": "Shabdarth, Ang 91 (ਸੁਧੁ, the note)",
+     "check": null
+    },
+    {
+     "fact": "the word stands outside the margin and has no link with the bani",
+     "type": "commentary",
+     "source": "Darpan, Ang 323 (ਸੁਧੁ ਕੀਚੇ, the note)",
      "check": null
     }
    ]

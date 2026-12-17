@@ -14,33 +14,12 @@
     ]
    },
    {
-    "key": "brahma-vishnu-shiva"
-   },
-   {
-    "key": "indra"
-   },
-   {
     "key": "siddh"
    },
    {
-    "pa": "ਰਤਨ: ਚੌਦਾਂ ਰਤਨ। ਪੁਰਾਣਾਂ ਦੀ ਕਥਾ ਹੈ ਕਿ ਦੇਵਤਿਆਂ ਅਤੇ ਦੈਂਤਾਂ ਨੇ ਸਮੁੰਦਰ ਨੂੰ ਰਿੜਕਿਆ ਅਤੇ ਇਹ ਉਸ ਵਿੱਚੋਂ ਨਿਕਲੇ।",
-    "en": "The jewels: the fourteen jewels which, in the Puranas' story, came out of the ocean when the gods and the demons churned it.",
+    "key": "ocean-churning",
     "from": [
      1
-    ],
-    "facts": [
-     {
-      "fact": "treasures such as the Kaustubha jewel, the Parijat tree and the elephant Airavata came out of the churned ocean",
-      "type": "scripture",
-      "source": "bhagavata-purana 8.8.1-8.8.6",
-      "check": null
-     },
-     {
-      "fact": "the jewels here are the fourteen by tradition",
-      "type": "tradition",
-      "source": "Mahan Kosh tradition; the count as in shared note ocean-churning",
-      "check": null
-     }
     ]
    },
    {
@@ -201,7 +180,7 @@
     ]
    },
    {
-    "pa": "'ਜਨੁ ਨਾਨਕੁ' (ਔਂਕੜ ਨਾਲ) ਦਾ ਮਤਲਬ ਹੈ: ਦਾਸ ਨਾਨਕ ਆਪ (ਕੁਰਬਾਨ ਜਾਂਦਾ ਹੈ, ਗੁਣ ਗਾਉਂਦਾ ਹੈ)। 'ਜਨ ਨਾਨਕ' (ਔਂਕੜ ਤੋਂ ਬਿਨਾਂ) ਦਾ ਮਤਲਬ ਹੈ: ਹੇ ਦਾਸ ਨਾਨਕ!",
+    "pa": "'ਜਨੁ ਨਾਨਕੁ' (ਔਂਕੜ ਨਾਲ) ਦਾ ਮਤਲਬ ਹੈ: ਦਾਸ ਨਾਨਕ ਆਪ (ਕੁਰਬਾਨ ਜਾਂਦਾ ਹੈ, ਗੁਣ ਗਾਉਂਦਾ ਹੈ)। 'ਜਨ ਨਾਨਕ' (ਔਂਕੜ ਤੋਂ ਬਿਨਾਂ) ਵਿੱਚ ਦਾਸ ਨਾਨਕ ਨੂੰ ਬੁਲਾਇਆ ਗਿਆ ਹੈ।",
     "en": "With the u-sign, janu Nanaku, the words mean that servant Nanak himself does the thing (is a sacrifice, sings). Without it, jan Nanak, they speak to him: O servant Nanak.",
     "from": [
      3
@@ -394,7 +373,7 @@
   ],
   "12.4": [
    {
-    "pa": "ਛੇ ਘਰ: ਹਿੰਦੂ ਫ਼ਲਸਫ਼ੇ ਦੇ ਛੇ ਸ਼ਾਸਤਰ। ਬ੍ਰੈਕਟਾਂ ਵਿੱਚ ਉਹਨਾਂ ਦੇ ਬਣਾਉਣ ਵਾਲੇ ਗੁਰੂ ਹਨ: ਸਾਂਖ (ਕਪਿਲ), ਨਿਆਇ (ਗੋਤਮ), ਵੈਸ਼ੇਸ਼ਿਕ (ਕਣਾਦ), ਯੋਗ (ਪਤੰਜਲੀ), ਮੀਮਾਂਸਾ (ਜੈਮਿਨੀ) ਅਤੇ ਵੇਦਾਂਤ (ਵਿਆਸ)।",
+    "pa": "ਛੇ ਘਰ: ਹਿੰਦੂ ਫ਼ਲਸਫ਼ੇ ਦੇ ਛੇ ਸ਼ਾਸਤਰ। ਹਰ ਇੱਕ ਨਾਲ ਉਸ ਨੂੰ ਬਣਾਉਣ ਵਾਲਾ ਗੁਰੂ: ਸਾਂਖ (ਕਪਿਲ), ਨਿਆਇ (ਗੋਤਮ), ਵੈਸ਼ੇਸ਼ਿਕ (ਕਣਾਦ), ਯੋਗ (ਪਤੰਜਲੀ), ਮੀਮਾਂਸਾ (ਜੈਮਿਨੀ) ਅਤੇ ਵੇਦਾਂਤ (ਵਿਆਸ)।",
     "en": "The six houses: the six schools of Hindu philosophy, each with the teacher who founded it: Sankhya (Kapila), Nyaya (Gautama), Vaisheshika (Kanada), Yoga (Patanjali), Mimamsa (Jaimini) and Vedanta (Vyasa).",
     "from": [
      0
@@ -466,9 +445,9 @@
       "check": null
      },
      {
-      "fact": "a chaurī is a fly-whisk of yak-tail hair, an emblem of honour",
+      "fact": "the chowrie (cāmara) is made from the hair of the yak (camara)",
       "type": "language",
-      "source": "Platts, chaurī; Monier-Williams, cāmara",
+      "source": "Monier-Williams, cāmara and camara",
       "check": null
      }
     ]
@@ -501,9 +480,6 @@
       "check": null
      }
     ]
-   },
-   {
-    "key": "saakat"
    }
   ],
   "15.1": [
@@ -528,8 +504,8 @@
   ],
   "15.2": [
    {
-    "pa": "ਚੂਹੜਾ (ਸਫ਼ਾਈ ਕਰਨ ਵਾਲਾ) ਅਤੇ ਚੰਡਾਲ: ਜਾਤ-ਪਾਤ ਮੰਨਣ ਵਾਲੇ ਇਹਨਾਂ ਨੂੰ ਨੀਵਾਂ ਆਖ ਕੇ ਇਹਨਾਂ ਨਾਲ ਛੂਹਣ ਤੋਂ ਵੀ ਡਰਦੇ ਸਨ। ਗੁਰੂ ਜੀ ਆਖਦੇ ਹਨ ਕਿ ਅਸਲੀ ਭਿੱਟ ਬੰਦੇ ਦੇ ਆਪਣੇ ਅੰਦਰ ਹੈ: ਲਾਲਚ, ਝੂਠ, ਠੱਗੀ, ਨਿੰਦਾ ਅਤੇ ਕ੍ਰੋਧ।",
-    "en": "Chuhra (the sweeper) and chandal: people who kept caste called them low and would not touch them. The Guru says the real uncleanness is within oneself: greed, falsehood, cheating, slander and anger.",
+    "pa": "ਚੂਹੜਾ (ਸਫ਼ਾਈ ਕਰਨ ਵਾਲਾ) ਅਤੇ ਚੰਡਾਲ: ਜਾਤ-ਪਾਤ ਮੰਨਣ ਵਾਲੇ ਇਹਨਾਂ ਨੂੰ ਨੀਵਾਂ ਆਖ ਕੇ ਇਹਨਾਂ ਨਾਲ ਛੂਹਣ ਤੋਂ ਵੀ ਡਰਦੇ ਸਨ। ਗੁਰੂ ਜੀ ਇਹ ਨਾਂ ਕਿਸੇ ਜਾਤ ਨੂੰ ਨਹੀਂ, ਬੰਦੇ ਦੇ ਆਪਣੇ ਅੰਦਰ ਦੇ ਝੂਠ ਅਤੇ ਕ੍ਰੋਧ ਨੂੰ ਦਿੰਦੇ ਹਨ।",
+    "en": "Chuhra (the sweeper) and chandal: people who kept caste called them low and would not touch them. The Guru gives these names not to any caste but to the falsehood and the anger within oneself.",
     "from": [
      0
     ],
@@ -551,8 +527,8 @@
   ],
   "15.3": [
    {
-    "pa": "ਉਸ ਸਮੇਂ ਸ਼ਰਾਬ ਗੁੜ ਅਤੇ ਕਿੱਕਰ ਵਰਗੇ ਰੁੱਖਾਂ ਦੇ ਸੱਕ ਤੋਂ ਬਣਦੀ ਸੀ। ਗੁਰੂ ਜੀ ਆਖਦੇ ਹਨ ਕਿ ਸੱਚ ਦੀ ਮਸਤੀ ਨੂੰ ਗੁੜ ਨਹੀਂ ਚਾਹੀਦਾ; ਉਹ ਪ੍ਰਭੂ ਦੇ ਨਾਮ ਤੋਂ ਬਣਦੀ ਹੈ।",
-    "en": "Liquor in Punjab was made from molasses (gur) and tree bark. The Guru says the wine of truth needs no molasses; it is made of God's Name.",
+    "pa": "ਦੇਸੀ ਸ਼ਰਾਬ ਗੁੜ ਅਤੇ ਰੁੱਖਾਂ ਦੇ ਸੱਕ ਤੋਂ ਬਣਦੀ ਹੈ। ਗੁਰੂ ਜੀ ਆਖਦੇ ਹਨ ਕਿ ਸੱਚ ਦੀ ਮਸਤੀ ਨੂੰ ਗੁੜ ਨਹੀਂ ਚਾਹੀਦਾ; ਉਹ ਪ੍ਰਭੂ ਦੇ ਨਾਮ ਤੋਂ ਬਣਦੀ ਹੈ।",
+    "en": "Country liquor is made from molasses (gur) and tree bark. The Guru says the wine of truth needs no molasses; it is made of God's Name.",
     "facts": [
      {
       "fact": "ordinary liquor is made from gur and bark; this wine is made from the Name",
@@ -868,7 +844,7 @@
      {
       "fact": "the fasts are those of Ramadan and the namaz is said five times a day",
       "type": "tradition",
-      "source": "Platts, roza, ramaẓān and namāz",
+      "source": "Santhya, pothi 1, on Ang 24, on \"ਤੀਹ\" and \"ਪੰਜ\"",
       "check": null
      }
     ]
