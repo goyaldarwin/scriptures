@@ -983,5 +983,177 @@
     "check": "confirmed"
    }
   ]
+ },
+ "three-gunas": {
+  "pa": "ਮਾਇਆ ਦੇ ਤਿੰਨ ਗੁਣ (ਸੁਭਾਅ): ਰਜੋ (ਲਾਲਚ ਤੇ ਦੌੜ-ਭੱਜ), ਸਤੋ (ਨੇਕੀ ਤੇ ਸ਼ਾਂਤੀ) ਅਤੇ ਤਮੋ (ਆਲਸ ਤੇ ਅਗਿਆਨ)। ਹਿੰਦੂ ਗ੍ਰੰਥਾਂ ਅਨੁਸਾਰ ਦੁਨੀਆ ਦਾ ਕੋਈ ਜੀਵ ਇਹਨਾਂ ਤਿੰਨਾਂ ਦੇ ਅਸਰ ਤੋਂ ਬਾਹਰ ਨਹੀਂ।",
+  "en": "Maya's three qualities (gunas): rajo (craving and restless activity), sato (goodness and calm) and tamo (sloth and ignorance). By Hindu scripture, no being in the world is outside their influence.",
+  "facts": [
+   {
+    "fact": "the three qualities of Maya are rajo, sato and tamo",
+    "type": "commentary",
+    "source": "Darpan, Ang 30 (ਤ੍ਰੈਗੁਣ ਬਿਖਿਆ) and Ang 33 (ਤ੍ਰੈ ਗੁਣ)",
+    "check": "confirmed"
+   },
+   {
+    "fact": "Maya consists of sattva, rajas and tamas, and the universe was made through it",
+    "type": "scripture",
+    "source": "bhagavata-purana (tagare) 1.2.30",
+    "check": "confirmed"
+   },
+   {
+    "fact": "rajas: passion, craving, greed, activity; sattva: purity, self-control, contentment; tamas: ignorance, delusion, sloth",
+    "type": "scripture",
+    "source": "bhagavata-purana (tagare) 11.25.2-11.25.4; bhagavad-gita 14.6-14.8",
+    "check": "confirmed"
+   },
+   {
+    "fact": "no being on earth or in heaven is free of the three gunas",
+    "type": "scripture",
+    "source": "bhagavad-gita 18.40",
+    "check": "corrected",
+    "was": "the claim that they work in everything in the world had no source of its own"
+   }
+  ]
+ },
+ "fourth-state": {
+  "pa": "ਚੌਥਾ ਪਦ (ਤੁਰੀਆ): ਮਨ ਦੀ ਉਹ ਉੱਚੀ ਅਵਸਥਾ ਜਿੱਥੇ ਮਾਇਆ ਦੇ ਤਿੰਨਾਂ ਗੁਣਾਂ (ਰਜੋ, ਸਤੋ, ਤਮੋ) ਦਾ ਅਸਰ ਨਹੀਂ ਰਹਿੰਦਾ।",
+  "en": "The fourth state (turiya): the high spiritual state where Maya's three qualities (rajo, sato, tamo) no longer have a hold.",
+  "facts": [
+   {
+    "fact": "the fourth state is the spiritual state above Maya's three qualities",
+    "type": "commentary",
+    "source": "Darpan, Ang 33 (ਚਉਥੈ ਪਦਿ)",
+    "check": "confirmed"
+   },
+   {
+    "fact": "the fourth state (ਚਉਥਾ ਪਦ) is turiya, reached when the three qualities are wiped out",
+    "type": "commentary",
+    "source": "Santhya, books/santhya/ocr/pothi-1.txt line 4817; Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 5610-5612",
+    "check": "confirmed"
+   },
+   {
+    "fact": "in Hindu scripture waking, dream and deep sleep belong to sattva, rajas and tamas, and the fourth state transcends them",
+    "type": "scripture",
+    "source": "bhagavata-purana (tagare) 11.25.20, 11.13.28",
+    "check": "corrected",
+    "was": "7.9.32 was given for \"free of the gunas\"; there it speaks of waking, dream and sleep"
+   }
+  ]
+ },
+ "eighty-four-lakh": {
+  "pa": "ਚੌਰਾਸੀ ਲੱਖ ਜੂਨਾਂ: ਹਿੰਦੂ ਪਰੰਪਰਾ ਵਿੱਚ ਜੀਵਾਂ ਦੀਆਂ ਕਿਸਮਾਂ ਦੀ ਗਿਣਤੀ। ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਜੀਵ ਇਹਨਾਂ ਵਿੱਚ ਮੁੜ ਮੁੜ ਜੰਮਦਾ-ਮਰਦਾ ਹੈ, ਅਤੇ ਮਨੁੱਖਾ ਜਨਮ ਬੜੀ ਮੁਸ਼ਕਲ ਨਾਲ ਮਿਲਦਾ ਹੈ।",
+  "en": "The eighty-four lakh (8.4 million): in Hindu tradition, the number of the kinds of living beings. The soul is held to be born in them again and again, and a human birth comes only with difficulty.",
+  "facts": [
+   {
+    "fact": "the soul wanders through eighty-four lakh births, and human birth is hard to get",
+    "type": "scripture",
+    "source": "guru-granth-sahib 50.2: ਲਖ ਚਉਰਾਸੀਹ ਭ੍ਰਮਤਿਆ ਦੁਲਭ ਜਨਮੁ ਪਾਇਓਇ; Darpan, Ang 50",
+    "check": "confirmed"
+   },
+   {
+    "fact": "84 lakh is the traditional Hindu count of the kinds of living beings; the soul wanders in them, and God in mercy now and then gives the human body",
+    "type": "scripture",
+    "source": "manas bal.8.cau1 (आकर चारि लाख चौरासी। जाति जीव…) and uttar.44.cau2-cau3",
+    "check": "corrected",
+    "was": "the sources were a blog that names no scripture and a mailing list"
+   },
+   {
+    "fact": "the count is credited to the Padma Purana (not read in the Purana itself)",
+    "type": "tradition",
+    "source": "https://lists.advaita-vedanta.org/archives/advaita-l/2021-February/056246.html",
+    "check": "confirmed"
+   }
+  ]
+ },
+ "dying-while-living": {
+  "pa": "ਜੀਉਂਦਿਆਂ ਮਰਨਾ: ਦੁਨੀਆ ਵਿੱਚ ਰਹਿੰਦਿਆਂ, ਕੰਮ-ਕਾਰ ਕਰਦਿਆਂ ਹੀ ਆਪਣੀ 'ਮੈਂ' ਅਤੇ ਵਿਕਾਰ (ਕਾਮ, ਕ੍ਰੋਧ, ਲੋਭ ਆਦਿ) ਮਾਰ ਲੈਣੇ।",
+  "en": "To die while living: while still living and working in the world, to put an end to one's self-conceit and vices (lust, anger, greed and the rest).",
+  "facts": [
+   {
+    "fact": "jeevat marai: to stay clear of the vices while doing the world's work",
+    "type": "commentary",
+    "source": "Darpan, Ang 33 (ਜੀਵਤੁ ਮਰੈ)",
+    "check": "confirmed"
+   },
+   {
+    "fact": "by leaving self-conceit one dies to the vices while living",
+    "type": "commentary",
+    "source": "Darpan, Ang 34 (ਅਰਥ, stanza 4)",
+    "check": "confirmed"
+   }
+  ]
+ },
+ "unstruck-sound": {
+  "pa": "ਅਨਹਦ: ਉਹ ਸੰਗੀਤ ਜੋ ਕਿਸੇ ਸਾਜ਼ ਨੂੰ ਵਜਾਏ ਬਿਨਾਂ ਵੱਜਦਾ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ਗੁਰਬਾਣੀ ਵਿੱਚ ਇਹ ਪ੍ਰਭੂ ਦੀ ਸਿਫ਼ਤ ਦਾ ਸੰਗੀਤ ਹੈ, ਜੋ ਨਾਮ ਨਾਲ ਜੁੜੇ ਮਨ ਵਿੱਚ ਲਗਾਤਾਰ ਚੱਲਦਾ ਹੈ।",
+  "en": "Unstruck (anhad): music that sounds without any instrument being played. By the Darpan, in Gurbani it is the music of God's praise that goes on unbroken within a mind joined to the Name.",
+  "facts": [
+   {
+    "fact": "anhad is what sounds without being struck, in an unbroken tone",
+    "type": "commentary",
+    "source": "Darpan, Ang 21 and Ang 41-42 (ਅਨਹਦ)",
+    "check": "confirmed"
+   },
+   {
+    "fact": "it is God's praise sounding within those absorbed in the Name",
+    "type": "commentary",
+    "source": "Darpan, Ang 41-42 (ਅਰਥ, stanza 3)",
+    "check": "corrected",
+    "was": "the Darpan's reading was given without naming it"
+   }
+  ]
+ },
+ "murari": {
+  "pa": "ਮੁਰਾਰੀ: ਮੁਰ ਦੈਂਤ ਦਾ ਵੈਰੀ, ਪੁਰਾਣਾਂ ਵਿੱਚ ਵਿਸ਼ਨੂੰ ਅਤੇ ਕ੍ਰਿਸ਼ਨ ਜੀ ਦਾ ਨਾਂ। ਗੁਰਬਾਣੀ ਵਿੱਚ ਇਹ ਇੱਕ ਪ੍ਰਭੂ ਦਾ ਹੀ ਨਾਂ ਹੈ।",
+  "en": "Murari: the foe of the demon Mur, in the Puranas a name of Vishnu and Krishna. In Gurbani it is a name of the one God.",
+  "facts": [
+   {
+    "fact": "Murari is Vishnu, slayer of the demon Mura",
+    "type": "scripture",
+    "source": "bhagavata-purana (tagare) 5.6.13",
+    "check": "confirmed"
+   },
+   {
+    "fact": "Krishna, slayer of the demon Mura",
+    "type": "scripture",
+    "source": "bhagavata-purana (tagare) 10.14.58, 3.3.11",
+    "check": "confirmed"
+   },
+   {
+    "fact": "in Gurbani Murari (ਮੁਰ-ਅਰਿ) is God",
+    "type": "commentary",
+    "source": "Darpan, Ang 29 and Ang 38 (ਮੁਰਾਰਿ)",
+    "check": "confirmed"
+   },
+   {
+    "fact": "Krishna killed the demon Mura (told as a story)",
+    "type": "scripture",
+    "source": "mahabharata (gitapress) 2.38.29d437",
+    "check": "confirmed"
+   }
+  ]
+ },
+ "robe-of-honour": {
+  "pa": "ਪੈਧਾ: ਸਿਰੋਪਾ ਪਹਿਨ ਕੇ, ਇੱਜ਼ਤ ਨਾਲ। ਉਸ ਸਮੇਂ ਬਾਦਸ਼ਾਹ ਭਰੇ ਦਰਬਾਰ ਵਿੱਚ ਕਿਸੇ ਦਾ ਮਾਣ ਕਰਨ ਲਈ ਉਸ ਨੂੰ ਕੀਮਤੀ ਪੁਸ਼ਾਕ (ਸਿਰੋਪਾ) ਦਿੰਦੇ ਸਨ।",
+  "en": "Robed in honour (paidha): wearing a siropa, with honour. Kings of that time gave a costly robe (siropa) in open court to a person they wished to honour.",
+  "facts": [
+   {
+    "fact": "paidha means having received a siropa, with honour",
+    "type": "commentary",
+    "source": "Darpan, Ang 45 and Ang 62 (ਪੈਧਾ)",
+    "check": "confirmed"
+   },
+   {
+    "fact": "the Mughal emperors publicly gave costly robes of honour, called khilat or sarapa (\"head to foot\")",
+    "type": "history",
+    "source": "https://rct.uk/collection/themes/publications/eastern-encounters/chapter-1 ; https://en.wikipedia.org/wiki/Robe_of_honour",
+    "check": "confirmed"
+   },
+   {
+    "fact": "siropa is the Persian saropa / sarapa, an honorary dress; the Gurus' hymns use such words (kapra, patola, sirpau) for honour given",
+    "type": "history",
+    "source": "https://www.thesikhencyclopedia.com/siropa ; https://eos.learnpunjabi.org/SIROPA.html",
+    "check": "confirmed"
+   }
+  ]
  }
 }
