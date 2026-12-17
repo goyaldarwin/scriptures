@@ -485,23 +485,30 @@
   "390.4": [
    {
     "from": 1,
-    "why": "the meaning says it: (O body,) and (the soul) stand in the lines"
+    "why": "the meaning says it: (O body,) and (the soul) stand in the lines",
+    "en": "In this shabad the Guru speaks to the body (ri, a feminine address); the detached one who leaves it is the soul.",
+    "pa": "ਇਸ ਸ਼ਬਦ ਵਿੱਚ ਗੁਰੂ ਜੀ ਦੇਹੀ ਨੂੰ ਸੰਬੋਧਨ ਕਰਦੇ ਹਨ (ਰੀ, ਇਸਤ੍ਰੀ-ਲਿੰਗ); ਉਸ ਨੂੰ ਛੱਡ ਜਾਣ ਵਾਲਾ ਬੈਰਾਗੀ ਆਤਮਾ ਹੈ।"
    }
   ],
   "399.2": [
    {
     "from": 0,
-    "why": "the meaning says it: the last two lines have 'debauched' and 'addicted'; the rest is the derivation of a word the reader can tap"
+    "why": "the meaning says it: the last two lines have 'debauched' and 'addicted'; the rest is the derivation of a word the reader can tap",
+    "en": "Bikhli pati (Sanskrit vrishali-pati): the husband or keeper of a dissolute woman, a byword for a debauched man. Amali: one addicted to a drug, who cannot do without it.",
+    "pa": "ਬਿਖਲੀ ਪਤਿ (ਸੰਸਕ੍ਰਿਤ ਵ੍ਰਿਸ਼ਲੀ-ਪਤਿ): ਬਦਚਲਣ ਇਸਤਰੀ ਦਾ ਪਤੀ ਜਾਂ ਯਾਰ, ਦੁਰਾਚਾਰੀ ਮਨੁੱਖ ਲਈ ਇੱਕ ਅਖਾਣ। ਅਮਲੀ: ਨਸ਼ੇ ਦਾ ਆਦੀ, ਜੋ ਉਸ ਤੋਂ ਬਿਨਾਂ ਰਹਿ ਨਹੀਂ ਸਕਦਾ।"
    }
   ],
   "386.3": [
    {
     "from": 0,
-    "why": "the meaning says it: the Guru has given the Lord's Name as the charm and the mantra; the words are everyday ones"
+    "why": "the meaning says it: the Guru has given the Lord's Name as the charm and the mantra; the words are everyday ones",
+    "en": "Tantra and mantra (tantu, mantu): charms and spells by which people sought to harm others or gain their ends; the charm and the mantra the Guru gives is the Name of the Lord.",
+    "pa": "ਤੰਤਰ ਅਤੇ ਮੰਤਰ: ਟੂਣੇ ਅਤੇ ਜਾਦੂ ਦੇ ਬੋਲ, ਜਿਨ੍ਹਾਂ ਨਾਲ ਲੋਕ ਦੂਜਿਆਂ ਦਾ ਬੁਰਾ ਕਰਨਾ ਜਾਂ ਆਪਣਾ ਕੰਮ ਸਾਧਣਾ ਚਾਹੁੰਦੇ ਸਨ; ਗੁਰੂ ਦਾ ਦਿੱਤਾ ਤੰਤਰ-ਮੰਤਰ ਹਰੀ ਦਾ ਨਾਮ ਹੈ।"
    }
   ]
  },
  "meaning_fixes": [],
  "new_shared": {},
- "checked": true
+ "checked": true,
+ "applied": true
 }

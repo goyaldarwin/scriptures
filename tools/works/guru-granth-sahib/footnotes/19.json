@@ -126,6 +126,9 @@
   ],
   "431.1": [
    {
+    "key": "asavari"
+   },
+   {
     "key": "murari",
     "from": [
      0
@@ -395,31 +398,41 @@
   "432.7": [
    {
     "from": 0,
-    "why": "the meaning already says \"Khundkar (the Lord) is the King of the world\" in both languages; only the words' Persian origin was left, which a tap on the word gives"
+    "why": "the meaning already says \"Khundkar (the Lord) is the King of the world\" in both languages; only the words' Persian origin was left, which a tap on the word gives",
+    "en": "Khundkar (Persian khudavandgar): the Lord; Shah Alam: the King of the world.",
+    "pa": "ਖੁੰਦਕਾਰ (ਫ਼ਾਰਸੀ ਖ਼ੁਦਾਵੰਦਗਾਰ): ਮਾਲਕ, ਰੱਬ; ਸਾਹ ਆਲਮ: ਜਹਾਨ ਦਾ ਪਾਤਸ਼ਾਹ।"
    }
   ],
   "435.14": [
    {
     "from": 0,
-    "why": "it explains how our meaning treats the sung word Ram, not something the verse takes for granted; no commentary was found that states it, and the many other chhants with the same Ram have no such note"
+    "why": "it explains how our meaning treats the sung word Ram, not something the verse takes for granted; no commentary was found that states it, and the many other chhants with the same Ram have no such note",
+    "en": "Ram at the end of many lines of these Chhants is a sung word of the measure, a calling on the Lord; it is not rendered.",
+    "pa": "ਇਹਨਾਂ ਛੰਤਾਂ ਦੀਆਂ ਕਈ ਤੁਕਾਂ ਦੇ ਅਖ਼ੀਰ ਵਿੱਚ ਆਇਆ ਰਾਮ ਗਾਇਨ ਦੀ ਚਾਲ ਦਾ ਸ਼ਬਦ ਹੈ, ਪ੍ਰਭੂ ਨੂੰ ਪੁਕਾਰ; ਅਰਥ ਵਿੱਚ ਇਹ ਵੱਖਰਾ ਨਹੀਂ ਲਿਖਿਆ ਗਿਆ।"
    }
   ],
   "431.2": [
    {
     "from": 1,
-    "why": "the meaning already shows it: 'O dear one' where a Sikh is spoken to, 'O Beloved' where God is; it is one commentary's reading, and the line is clear without it"
+    "why": "the meaning already shows it: 'O dear one' where a Sikh is spoken to, 'O Beloved' where God is; it is one commentary's reading, and the line is clear without it",
+    "en": "In the first Birhara, and in the first line of the second, O dear one addresses a dear Sikh; after that, O Beloved addresses God (Bhai Vir Singh's Santhya).",
+    "pa": "ਪਹਿਲੇ ਬਿਰਹੜੇ ਵਿੱਚ, ਅਤੇ ਦੂਜੇ ਦੀ ਪਹਿਲੀ ਤੁਕ ਵਿੱਚ, ਹੇ ਪਿਆਰੇ ਕਿਸੇ ਪਿਆਰੇ ਸਿੱਖ ਨੂੰ ਸੰਬੋਧਨ ਹੈ; ਉਸ ਤੋਂ ਪਿੱਛੋਂ ਪ੍ਰਭੂ ਨੂੰ (ਭਾਈ ਵੀਰ ਸਿੰਘ ਦੀ ਸੰਥਿਆ)।"
    }
   ],
   "434.6": [
    {
     "from": 0,
-    "why": "the meaning already says \"Vasudev, the Supreme God\" in both languages"
+    "why": "the meaning already says \"Vasudev, the Supreme God\" in both languages",
+    "en": "Vasudev: a name of Krishna, son of Vasudeva; in Gurbani it names God, who dwells in all.",
+    "pa": "ਵਾਸੁਦੇਵ: ਕ੍ਰਿਸ਼ਨ ਜੀ ਦਾ ਇੱਕ ਨਾਂ (ਵਸੁਦੇਵ ਦਾ ਪੁੱਤਰ); ਗੁਰਬਾਣੀ ਵਿੱਚ ਇਹ ਸਭ ਵਿੱਚ ਵੱਸਣ ਵਾਲੇ ਪ੍ਰਭੂ ਦਾ ਨਾਂ ਹੈ।"
    }
   ],
   "440.1": [
    {
     "from": 0,
-    "why": "it explains how hymns are counted, not anything the verse says; no reader is lost without it"
+    "why": "it explains how hymns are counted, not anything the verse says; no reader is lost without it",
+    "en": "The closing figures count the Chhants of Raag Asa so far: five by the First Guru and two by the Third, seven in all.",
+    "pa": "ਅਖ਼ੀਰਲੇ ਅੰਕ ਹੁਣ ਤਕ ਦੇ ਰਾਗ ਆਸਾ ਦੇ ਛੰਤ ਗਿਣਦੇ ਹਨ: ਪੰਜ ਪਹਿਲੇ ਗੁਰੂ ਦੇ ਅਤੇ ਦੋ ਤੀਜੇ ਗੁਰੂ ਦੇ, ਕੁੱਲ ਸੱਤ।"
    }
   ]
  },
@@ -435,5 +448,6 @@
   }
  ],
  "new_shared": {},
- "checked": true
+ "checked": true,
+ "applied": true
 }

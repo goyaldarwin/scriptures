@@ -15,6 +15,7 @@ Then: each **shared key** fits its verse (Gaj the elephant, not the word for a y
 - A name of God that the meaning gives as "the Lord" needs no note; one left bare in the meaning (Murari) has its shared note.
 - What one commentary alone tells (an occasion, a person) stays only if the line needs it, and names that commentary; where commentaries disagree, both are given, evenly.
 - A hymn that stands twice in the Granth has the same footnotes in both places: the earlier Ang's, when its batch is applied.
+- A heading that names Partal or Kafi has the shared note (`partal`, `kafi`) each time; a run of hymns in Asavari, at its first.
 - One shabad rarely needs more than two or three. Keep the stories, people, customs and history; cut repeats and general terms.
 
 Last, skim `/home/claude/fnwork/NN.txt` for references left unexplained that would lose a reader, and add those, with facts and sources, checked.
