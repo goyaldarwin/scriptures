@@ -12,30 +12,38 @@
       "fact": "jumla is the total; 18 + 9 + 2 + 15 = 44 Ashtapadis of Raag Gauri",
       "type": "commentary",
       "source": "Darpan, Ang 242, note after the shabad (ਜੁਮਲਾ); Santhya, pothi 3, on Ang 242, on \"ਜੁਮਲਾ\"",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "242.2": [
    {
-    "pa": "ਚੋਇਆ ਹੋਇਆ ਦੁੱਧ ਮੁੜ ਥਣਾਂ ਵਿੱਚ ਨਹੀਂ ਜਾਂਦਾ; ਇਸੇ ਤਰ੍ਹਾਂ ਹੰਕਾਰ ਵਿੱਚ ਗਵਾਈ ਜਵਾਨੀ, ਅਤੇ ਉਸ ਦੇ ਨਾਲ ਮਿਲਾਪ ਦਾ ਮੌਕਾ, ਮੁੜ ਹੱਥ ਨਹੀਂ ਆਉਂਦਾ।",
-    "en": "Milk once drawn does not go back into the teats: in the same way youth lost in pride, and with it the chance of union, does not come back.",
+    "pa": "ਜਿਵੇਂ ਚੋਇਆ ਹੋਇਆ ਦੁੱਧ ਮੁੜ ਥਣਾਂ ਵਿੱਚ ਨਹੀਂ ਜਾਂਦਾ, ਉਸੇ ਤਰ੍ਹਾਂ ਹੰਕਾਰ ਵਿੱਚ ਗਵਾਈ ਜਵਾਨੀ ਮੁੜ ਨਹੀਂ ਆਉਂਦੀ। ਦਰਪਣ ਇਸ ਨੂੰ ਇੱਕੋ ਸ਼ਬਦ 'ਦੁਧਾਥਣੀ' ਪੜ੍ਹਦਾ ਹੈ: ਅਜਿਹੀ ਔਰਤ ਨੂੰ ਪਤੀ ਦੇ ਮਿਲਾਪ ਦਾ ਸੁਖ ਨਸੀਬ ਨਹੀਂ ਹੁੰਦਾ।",
+    "en": "As milk once drawn does not go back into the teats, so youth lost in pride does not come back. The Darpan reads this as one word, dudhathani: such a woman never comes to the joy of union with her husband.",
     "from": [
      0
     ],
     "facts": [
      {
-      "fact": "the drawn milk that does not return is youth that does not return (the Darpan instead reads dudhathani as one word, the state of union with the husband)",
+      "fact": "youth, once gone, does not come back to the body, as drawn milk does not go back into the teats",
       "type": "commentary",
-      "source": "Faridkot Teeka, Ang 242, on \"ਦੁਧਾ ਥਣੀ ਨ ਆਵਏ\"; compare Darpan, Ang 242",
-      "check": null
+      "source": "Faridkot Teeka, Ang 242, on \"ਦੁਧਾ ਥਣੀ ਨ ਆਵਏ\"; Shabdarth (SGPC 1936-41), Ang 242, note 27 (the milk)",
+      "check": "corrected",
+      "was": "the footnote added that the chance of union, too, does not come back; the Teeka speaks only of youth"
      },
      {
       "fact": "dudha is 'drawn' (milk), thani 'into the teats'",
       "type": "language",
       "source": "Santhya, pothi 4, on Ang 242, on \"ਦੁਧਾ ਥਣੀ\"",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "the Darpan reads dudhathani as one compound word, the state of a wife united with her husband, which the proud one does not reach",
+      "type": "commentary",
+      "source": "Darpan, Ang 242, on \"ਦੁਧਾਥਣੀ\"; also Darpan, Ang 794, on the same word in Sheikh Farid's shabad",
+      "check": "corrected",
+      "was": "this reading stood only in the facts; the footnote gave the other as the only one"
      }
     ]
    },
@@ -50,7 +58,7 @@
       "fact": "the friends are the good qualities, the wicked the vices",
       "type": "commentary",
       "source": "Darpan, Ang 242; Faridkot Teeka, Ang 242, on \"ਸਾਜਨ ਰਹੰਸੇ\"",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -58,39 +66,28 @@
   "245.2": [
    {
     "key": "dying-while-living"
-   },
-   {
-    "key": "paras"
    }
   ],
   "246.1": [
    {
-    "pa": "ਇਸ ਸ਼ਬਦ ਵਿੱਚ ਪਤਨੀ ਆਪਣੇ ਪਤੀ ਨਾਲ ਗੱਲ ਕਰਦੀ ਹੈ, ਜੋ ਬਿਗਾਨੀ ਨੌਕਰੀ ਲਈ ਘਰ ਛੱਡ ਕੇ ਪਰਦੇਸ ਜਾਂਦਾ ਹੈ। ਟੀਕਿਆਂ ਅਨੁਸਾਰ ਇਹ ਪਤੀ ਬੰਦੇ ਦੀ ਜਿੰਦ ਹੈ, ਜੋ ਅੰਦਰ ਦਾ ਘਰ ਛੱਡ ਕੇ ਮਾਇਆ ਪਿੱਛੇ ਭੱਜਦੀ ਹੈ।",
-    "en": "In this hymn a wife speaks to her husband, who leaves home to serve a stranger in foreign lands. By the commentaries the husband is the soul, which leaves its own home within and runs after Maya.",
+    "pa": "ਇਸ ਸ਼ਬਦ ਵਿੱਚ ਪਤਨੀ ਆਪਣੇ ਪਤੀ ਨਾਲ ਗੱਲ ਕਰਦੀ ਹੈ, ਜੋ ਬਿਗਾਨੀ ਨੌਕਰੀ ਲਈ ਘਰ ਛੱਡ ਕੇ ਪਰਦੇਸ ਜਾਂਦਾ ਹੈ। ਟੀਕਿਆਂ ਅਨੁਸਾਰ ਇਹ ਪਤੀ ਬੰਦੇ ਦੀ ਜਿੰਦ ਹੈ; ਦਰਪਣ ਅਨੁਸਾਰ ਉਹ ਆਪਣੇ ਅੰਦਰ ਦਾ ਘਰ ਛੱਡ ਕੇ ਮਾਇਆ ਪਿੱਛੇ ਭੱਜਦੀ ਹੈ।",
+    "en": "In this hymn a wife speaks to her husband, who leaves home to serve a stranger in foreign lands. By the commentaries the husband is the soul; by the Darpan, it leaves its own home within and runs after Maya.",
     "from": [
      0
     ],
     "facts": [
      {
-      "fact": "the one addressed is the soul; the foreign land is its wandering away from its inner place after Maya",
+      "fact": "the husband addressed is the soul",
       "type": "commentary",
-      "source": "Darpan, Ang 246-247, on \"ਏਹ ਵਿਡਾਣੀ ਚਾਕਰੀ\"; Faridkot Teeka, Ang 246 (ਹੇ ਜੀਵ ਪਤੀ)",
-      "check": null
-     }
-    ]
-   },
-   {
-    "pa": "ਅਖ਼ੀਰਲਾ ਅੰਕ ੭ ਰਾਗ ਗਉੜੀ ਦੇ ਇਹਨਾਂ ਛੰਤਾਂ ਦਾ ਜੋੜ ਹੈ: ਪਹਿਲੇ ਗੁਰੂ ਜੀ ਦੇ ਦੋ ਅਤੇ ਤੀਜੇ ਗੁਰੂ ਜੀ ਦੇ ਪੰਜ।",
-    "en": "The closing figure 7 is the total of these Chhants in Raag Gauri: two by the First Guru and five by the Third.",
-    "from": [
-     1
-    ],
-    "facts": [
+      "source": "Faridkot Teeka, Ang 246, on \"ਏਹ ਵਿਡਾਣੀ ਚਾਕਰੀ\" (ਹੇ ਜੀਵ ਪਤੀ); Darpan, Ang 246-247 (ਹੇ ਪਿਆਰੀ ਜਿੰਦੇ)",
+      "check": "confirmed"
+     },
      {
-      "fact": "Chhants 242.2 and 243.1 are by the First Guru; 243.2, 244.1, 245.1, 245.2 and 246.1 by the Third; the last closes with 5 and 7",
-      "type": "scripture",
-      "source": "guru-granth-sahib 242.2-246.1, the headings and closing figures",
-      "check": null
+      "fact": "going to foreign lands is the soul's leaving its place within and wandering about for Maya",
+      "type": "commentary",
+      "source": "Darpan, Ang 246-247, on \"ਏਹ ਵਿਡਾਣੀ ਚਾਕਰੀ\" and the next line (the Faridkot Teeka: leaving good understanding for deeds done out of desire)",
+      "check": "corrected",
+      "was": "given to both commentaries alike; the wandering from within after Maya is the Darpan's"
      }
     ]
    }
@@ -108,72 +105,68 @@
   ],
   "248.1": [
    {
-    "pa": "ਮੋਹਨ (ਮਨ ਮੋਹਣ ਵਾਲਾ) ਇੱਥੇ ਪ੍ਰਭੂ ਦਾ ਨਾਂ ਹੈ। ਕਹਿੰਦੇ ਹਨ ਕਿ ਗੁਰੂ ਅਮਰਦਾਸ ਜੀ ਦੇ ਪੁੱਤਰ ਬਾਬਾ ਮੋਹਨ ਜੀ ਤੋਂ ਗੁਰਬਾਣੀ ਦੀਆਂ ਪੋਥੀਆਂ ਲੈਣ ਲਈ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੇ ਗੋਇੰਦਵਾਲ ਵਿੱਚ ਉਹਨਾਂ ਦੇ ਚੁਬਾਰੇ ਹੇਠ ਇਹ ਸ਼ਬਦ ਗਾਇਆ ਸੀ। ਦਰਪਣ ਇਹ ਸਾਖੀ ਨਹੀਂ ਮੰਨਦਾ: ਇਹ ਸਿਫ਼ਤ ਸਿਰਫ਼ ਪ੍ਰਭੂ ਦੀ ਹੈ।",
-    "en": "Mohan, \"the one who charms the mind\", is here a name of God. By tradition Guru Arjan Dev Ji sang this hymn at Goindwal, below the room of Baba Mohan, Guru Amar Das Ji's son, when he came for the books (pothis) of the Gurus' bani. The Darpan does not accept that story: the praise is of God alone.",
+    "pa": "ਮੋਹਨ (ਮਨ ਮੋਹਣ ਵਾਲਾ) ਪ੍ਰਭੂ ਦਾ ਨਾਂ ਹੈ। ਪਰੰਪਰਾ ਅਨੁਸਾਰ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੇ ਇਹ ਸ਼ਬਦ ਗੋਇੰਦਵਾਲ ਵਿੱਚ ਗੁਰੂ ਅਮਰਦਾਸ ਜੀ ਦੇ ਵੱਡੇ ਪੁੱਤਰ ਬਾਬਾ ਮੋਹਨ ਜੀ ਦੇ ਚੁਬਾਰੇ ਹੇਠ ਗਾਇਆ ਸੀ, ਉਹਨਾਂ ਤੋਂ ਗੁਰਬਾਣੀ ਦੀਆਂ ਪੋਥੀਆਂ ਲੈਣ ਲਈ; ਫ਼ਰੀਦਕੋਟ ਟੀਕਾ ਇਸ ਨੂੰ ਬਾਬਾ ਜੀ ਦੀ ਸਿਫ਼ਤ ਮੰਨਦਾ ਹੈ। ਦਰਪਣ ਇਹ ਸਾਖੀ ਨਹੀਂ ਮੰਨਦਾ: ਉਸ ਅਨੁਸਾਰ ਇਹ ਸਿਫ਼ਤ ਸਿਰਫ਼ ਪ੍ਰਭੂ ਦੀ ਹੈ।",
+    "en": "Mohan, \"the one who charms the mind\", is a name of God. By tradition Guru Arjan Dev Ji sang this hymn at Goindwal, below the upper room of Baba Mohan, Guru Amar Das Ji's eldest son, to get from him the books (pothis) of Gurbani; the Faridkot Teeka takes it as praise of him. The Darpan does not accept this story: by it, the praise is of God alone.",
     "facts": [
      {
       "fact": "the story: Guru Arjan Dev Ji went to Goindwal for the pothis, sat below the chaubara where Mohan, Guru Amar Das Ji's eldest son, lived, and sang this hymn",
       "type": "tradition",
-      "source": "Faridkot Teeka, Ang 248, before \"ਮੋਹਨ ਤੇਰੇ ਊਚੇ ਮੰਦਰ\"; Darpan, introduction, section \"ਬਾਬਾ ਮੋਹਨ ਜੀ ਵਾਲੀ ਸਾਖੀ\"",
-      "check": null
+      "source": "Faridkot Teeka, Ang 248, before \"ਮੋਹਨ ਤੇਰੇ ਊਚੇ ਮੰਦਰ\"; Shabdarth (SGPC 1936-41), Ang 248, note on ਬਾਬਾ ਮੋਹਨ ਜੀ; retold in the Darpan, introduction, section \"ਬਾਬਾ ਮੋਹਨ ਜੀ ਵਾਲੀ ਸਾਖੀ\"",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the Faridkot Teeka explains the lines as addressed to Baba Mohan (so does the Shabdarth, on \"ਚਾਲ ਨਿਰਾਲੀ\")",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 248, on each line (ਹੇ ਮੋਹਨ ਜੀ); Shabdarth (SGPC 1936-41), Ang 248, notes",
+      "check": "corrected",
+      "was": "the footnote gave the Darpan's reading and not that of those who accept the story"
      },
      {
       "fact": "Mohan here is God, not Baba Mohan; the story is called made up",
       "type": "commentary",
-      "source": "Darpan, Ang 248, word note on \"ਮੋਹਨ\"",
-      "check": null
+      "source": "Darpan, Ang 248, word note on \"ਮੋਹਨ\"; Darpan, introduction, the same section",
+      "check": "confirmed"
      },
      {
-      "fact": "the words of the hymn are a prayer to God, though the Guru may have sung it on that occasion",
+      "fact": "the words of the hymn are a prayer to God, though the Guru may well have sung it on that occasion",
       "type": "commentary",
-      "source": "Santhya, pothi 4, on Ang 248, after the hymn",
-      "check": null
+      "source": "Santhya, pothi 4, pp. 1585-1586, after the hymn",
+      "check": "confirmed"
      }
     ]
+   },
+   {
+    "key": "murari"
    }
   ],
   "248.3": [
    {
-    "pa": "ਨਰਾਇਣ, ਗੋਵਿੰਦ, ਮਾਧੋ, ਮੁਰਾਰੀ, ਮੁਕੰਦ, ਸ੍ਰੀਧਰ, ਦਾਮੋਦਰ ਅਤੇ ਸ੍ਰੀਰੰਗ: ਪੁਰਾਣਾਂ ਵਿੱਚ ਇਹ ਵਿਸ਼ਨੂੰ ਅਤੇ ਕ੍ਰਿਸ਼ਨ ਜੀ ਦੇ ਨਾਂ ਹਨ। ਇੱਥੇ ਇਹ ਸਾਰੇ ਇੱਕੋ ਪ੍ਰਭੂ ਦੇ ਨਾਂ ਹਨ।",
-    "en": "Narain, Govind, Madho, Murari, Mukand, Sridhar, Damodar and Sri Rang are, in the Puranas, names of Vishnu and Krishna. Here they are all names of the one God.",
+    "pa": "ਨਰਾਇਣ, ਗੋਵਿੰਦ, ਮਾਧੋ, ਮੁਰਾਰੀ, ਮੁਕੰਦ, ਸ੍ਰੀਧਰ, ਦਾਮੋਦਰ ਅਤੇ ਸ੍ਰੀਰੰਗ: ਹਿੰਦੂ ਪਰੰਪਰਾ ਵਿੱਚ ਇਹ ਵਿਸ਼ਨੂੰ ਅਤੇ ਕ੍ਰਿਸ਼ਨ ਜੀ ਦੇ ਨਾਂ ਹਨ। ਇੱਥੇ ਇਹ ਸਾਰੇ ਇੱਕੋ ਪ੍ਰਭੂ ਦੇ ਨਾਂ ਹਨ।",
+    "en": "Narain, Govind, Madho, Murari, Mukand, Sridhar, Damodar and Sri Rang are, in Hindu tradition, names of Vishnu and Krishna. Here they are all names of the one God.",
     "facts": [
      {
       "fact": "these are names of Vishnu or of Krishna",
       "type": "language",
       "source": "Monier-Williams, nārāyaṇa, govinda, mādhava, murāri, mukunda, śrīdhara, dāmodara, śrīraṅga",
-      "check": null
+      "check": "corrected",
+      "was": "'in the Puranas' for all eight; the dictionary does not cite a Purana for each (Sri Rang, Damodar)"
      },
      {
       "fact": "here they mean God",
       "type": "commentary",
-      "source": "Darpan, Ang 248-249, word notes on \"ਮਾਧੋ\", \"ਮੁਰਾਰਿ\", \"ਮੁਕੰਦ\", \"ਦਾਮੋਦਰੁ\"",
-      "check": null
+      "source": "Darpan, Ang 248-249, word notes on \"ਮਾਧੋ\", \"ਮੁਰਾਰਿ\", \"ਦਾਮੋਦਰੁ\" (each glossed ਪਰਮਾਤਮਾ)",
+      "check": "confirmed"
      }
     ]
    },
    {
-    "pa": "ਸਿੱਧ: ਕਰਾਮਾਤੀ ਮੰਨੇ ਜਾਂਦੇ ਜੋਗੀ। ਗੰਧਰਬ: ਸੁਰਗ ਵਿੱਚ ਗਾਉਣ ਵਾਲੇ। ਗਣ: ਸ਼ਿਵ ਜੀ ਦੇ ਸੇਵਕ।",
-    "en": "Siddhas: yogis held to have miraculous powers. Gandharvas: the singers of heaven. Ganas: the attendants of Shiva.",
-    "facts": [
-     {
-      "fact": "who the Siddhas, ganas and gandharvas are",
-      "type": "commentary",
-      "source": "Darpan, Ang 248-249, word notes on \"ਸਿਧ\", \"ਗਣ\", \"ਗੰਧਰਬ\"",
-      "check": null
-     },
-     {
-      "fact": "gana, an attendant of Shiva; gandharva, a heavenly singer",
-      "type": "language",
-      "source": "Monier-Williams, gaṇa and gandharva",
-      "check": null
-     }
-    ]
+    "key": "heavenly-beings"
    }
   ],
   "250.1": [
    {
-    "pa": "ਬਾਵਨ ਅੱਖਰੀ (ਬਵੰਜਾ ਅੱਖਰਾਂ ਵਾਲੀ): ਸੰਸਕ੍ਰਿਤ ਦੇ ਸਾਰੇ ਅੱਖਰਾਂ (ਵਰਣਮਾਲਾ) ਦਾ ਨਾਂ, ਅਤੇ ਇਹਨਾਂ ਅੱਖਰਾਂ ਉੱਤੇ ਲਿਖੀ ਬਾਣੀ ਦਾ ਵੀ। ਇੱਥੇ ਹਰ ਪਉੜੀ ਇੱਕ ਅੱਖਰ ਨਾਲ ਸ਼ੁਰੂ ਹੁੰਦੀ ਹੈ (ਓਅੰ, ਸਸਾ, ਧਧਾ, ਙੰਙਾ ਆਦਿ), ਅਤੇ ਉਸ ਤੋਂ ਪਹਿਲਾ ਸਲੋਕ ਉਹ ਗੱਲ ਦੱਸਦਾ ਹੈ ਜੋ ਪਉੜੀ ਖੋਲ੍ਹ ਕੇ ਸਮਝਾਉਂਦੀ ਹੈ।",
-    "en": "Bavan Akhri (\"of fifty-two letters\") was a name for the Sanskrit alphabet, and so for a composition written on its letters. Here each pauri begins with a letter (Ong, Sassa, Dhadha, Nganga and the rest), and the salok before it gives the thought that the pauri opens out.",
+    "pa": "ਬਾਵਨ ਅੱਖਰੀ (ਬਵੰਜਾ ਅੱਖਰਾਂ ਵਾਲੀ): ਸੰਸਕ੍ਰਿਤ ਦੀ ਵਰਣਮਾਲਾ (ਸਾਰੇ ਅੱਖਰਾਂ) ਦਾ ਨਾਂ, ਅਤੇ ਇਹਨਾਂ ਅੱਖਰਾਂ ਉੱਤੇ ਲਿਖੀ ਬਾਣੀ ਦਾ ਵੀ। ਇੱਥੇ ਪਉੜੀਆਂ ਵਾਰੀ ਵਾਰੀ ਇੱਕ ਇੱਕ ਅੱਖਰ ਨਾਲ ਚੱਲਦੀਆਂ ਹਨ (ਓਅੰ, ਸਸਾ, ਧਧਾ, ਙੰਙਾ ਆਦਿ), ਅਤੇ ਹਰ ਪਉੜੀ ਤੋਂ ਪਹਿਲੇ ਸਲੋਕ ਵਿੱਚ ਉਸ ਪਉੜੀ ਦਾ ਸਾਰ ਹੁੰਦਾ ਹੈ।",
+    "en": "Bavan Akhri (\"of fifty-two letters\") was a name for the Sanskrit alphabet, and so for a composition written on its letters. Here the pauris take the letters one by one (Ong, Sassa, Dhadha, Nganga and the rest), and the salok before each pauri gives its gist.",
     "from": [
      0
     ],
@@ -182,13 +175,13 @@
       "fact": "the Sanskrit alphabet of 52 letters was called bavan akhri; this bani is written on its letters, pauri by pauri",
       "type": "commentary",
       "source": "Shabdarth (SGPC 1936-41), note on \"ਬਾਵਨ ਅਖਰੀ\", Ang 250; Santhya, pothi 4, on Ang 250, introduction to Bavan Akhri",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "each salok holds the whole sense of the pauri that follows it",
       "type": "commentary",
       "source": "Shabdarth (SGPC 1936-41), the same note",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -198,8 +191,8 @@
   ],
   "250.3": [
    {
-    "pa": "ਓਅੰ: ਪੰਜਾਬ ਦੇ ਪੁਰਾਣੇ ਸਕੂਲਾਂ (ਪਾਠਸ਼ਾਲਾਂ) ਵਿੱਚ ਪਾਂਧੇ (ਪੜ੍ਹਾਉਣ ਵਾਲੇ) ਅੱਖਰਾਂ ਦਾ ਪਾਠ ਇਸੇ ਸ਼ਬਦ ਤੋਂ ਸ਼ੁਰੂ ਕਰਦੇ ਸਨ, ਇਸ ਲਈ ਪਹਿਲੀਆਂ ਪਉੜੀਆਂ ਵੀ ਇਸੇ ਨਾਲ ਸ਼ੁਰੂ ਹੁੰਦੀਆਂ ਹਨ। ਇੱਥੇ ਇਹ ਇੱਕ ਪਰਮਾਤਮਾ (ਇੱਕ ਓਅੰਕਾਰ) ਦਾ ਨਾਂ ਹੈ।",
-    "en": "Ong (Om): teachers in Punjab's old schools began the alphabet lesson with this word, and so the first pauris begin with it. Here it is the name of the One God, Ik Oankar.",
+    "pa": "ਓਅੰ: ਪੰਜਾਬ ਦੇ ਪੁਰਾਣੇ ਸਕੂਲਾਂ (ਪਾਠਸ਼ਾਲਾਂ) ਵਿੱਚ ਅੱਖਰਾਂ ਦਾ ਪਾਠ ਇਸੇ ਸ਼ਬਦ ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦਾ ਸੀ, ਇਸ ਲਈ ਇਹ ਬਾਣੀ ਵੀ ਇਸੇ ਨਾਲ ਸ਼ੁਰੂ ਹੁੰਦੀ ਹੈ। ਇੱਥੇ ਇਹ ਇੱਕ ਪਰਮਾਤਮਾ (ਇੱਕ ਓਅੰਕਾਰ) ਦਾ ਨਾਂ ਹੈ।",
+    "en": "Ong (Om): in Punjab's old schools the alphabet lesson began with this word, and so the pauris begin with it. Here it is the name of the One God, Ik Oankar.",
     "from": [
      0
     ],
@@ -207,29 +200,30 @@
      {
       "fact": "the teachers' recitation of the letters began \"ਓਅੰ ਸਿਧੰ\", and the bani keeps that order",
       "type": "commentary",
-      "source": "Shabdarth (SGPC 1936-41), note on \"ਬਾਵਨ ਅਖਰੀ\", Ang 250; Santhya, pothi 4, on Ang 250, introduction to Bavan Akhri",
-      "check": null
+      "source": "Shabdarth (SGPC 1936-41), note on \"ਬਾਵਨ ਅਖਰੀ\", Ang 250; Santhya, pothi 4, pp. 1598-1599, introduction to Bavan Akhri",
+      "check": "confirmed"
      },
      {
       "fact": "oang here is God, the Maker",
       "type": "commentary",
       "source": "Santhya, pothi 4, on Ang 250, word note on \"ਓਅੰ\"",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
    {
-    "pa": "ਸੁੰਨ: ਦੁਨੀਆ ਬਣਨ ਤੋਂ ਪਹਿਲਾਂ ਦੀ ਹਾਲਤ, ਜਦੋਂ ਪ੍ਰਭੂ ਤੋਂ ਬਿਨਾਂ ਹੋਰ ਕੁਝ ਨਹੀਂ ਸੀ।",
-    "en": "Sunn (the void): the state before creation, when there was nothing but God.",
+    "pa": "ਸੁੰਨ: ਉਹ ਹਾਲਤ ਜਦੋਂ ਦੁਨੀਆ ਨਹੀਂ ਹੁੰਦੀ, ਸਿਰਫ਼ ਪ੍ਰਭੂ ਆਪ ਹੀ ਹੁੰਦਾ ਹੈ।",
+    "en": "Sunn (the void): the state when there is no world, only God himself.",
     "from": [
      0
     ],
     "facts": [
      {
-      "fact": "sunn is where nothing at all exists; the line speaks of God when there was no creation",
+      "fact": "sunn is where nothing at all exists: God alone, when there is no world",
       "type": "commentary",
-      "source": "Darpan, Ang 250, on \"ਸੁੰਨ\"",
-      "check": null
+      "source": "Darpan, Ang 250, on \"ਸੁੰਨ\" and the meaning of the pauri; Shabdarth (SGPC 1936-41), Ang 250, note on \"ਸੁੰਨ\"",
+      "check": "corrected",
+      "was": "'the state before creation'; the Darpan says whenever the world does not exist, and the Shabdarth speaks of the great dissolution"
      }
     ]
    }
@@ -248,23 +242,6 @@
    },
    {
     "key": "nirgun-sargun"
-   }
-  ],
-  "251.3": [
-   {
-    "pa": "ਇਹ ਪਉੜੀ ਅੱਖਰ ਙ (ਙੰਙਾ) ਦੀ ਹੈ, ਇਸ ਲਈ ਇੱਥੇ ਗਿਆਨ ਅਤੇ ਗਿਆਨੀ ਨੂੰ ਗ ਦੀ ਥਾਂ ਙ ਨਾਲ ਲਿਖਿਆ ਹੈ: ਙਿਆਨੁ, ਙਿਆਨੀ।",
-    "en": "Nganga is the letter ਙ. To fit it, this pauri spells giaan (spiritual wisdom) and giaani (a wise person) with ਙ in place of ਗ.",
-    "from": [
-     0
-    ],
-    "facts": [
-     {
-      "fact": "ngiaan and ngiaani are giaan and giaani",
-      "type": "commentary",
-      "source": "Darpan, Ang 251, on \"ਙੰਙਾ ਙਿਆਨੁ ਨਹੀ ਮੁਖ ਬਾਤਉ\"",
-      "check": null
-     }
-    ]
    }
   ],
   "251.5": [
@@ -289,23 +266,24 @@
   ],
   "253.5": [
    {
-    "pa": "ਪੂਰਕ, ਕੁੰਭਕ ਅਤੇ ਰੇਚਕ: ਜੋਗੀਆਂ ਦੇ ਪ੍ਰਾਣਾਯਾਮ (ਸਾਹ ਨੂੰ ਕਾਬੂ ਕਰਨ) ਦੇ ਤਿੰਨ ਹਿੱਸੇ। ਆਪਣੀ ਰੋਟੀ ਆਪ ਪਕਾਉਣੀ (ਸੋਮਪਾਕ) ਅਤੇ ਕਿਸੇ ਨੂੰ ਛੂਹਣ ਨਾ ਦੇਣਾ (ਅਪਰਸ) ਸੁੱਚ ਦੇ ਨੇਮ ਸਨ, ਇਸ ਡਰ ਤੋਂ ਕਿ ਨੀਵੇਂ ਕਹੇ ਜਾਂਦੇ ਬੰਦੇ ਦੀ ਛੋਹ ਨਾਲ ਅਸ਼ੁੱਧ ਹੋ ਜਾਵਾਂਗੇ।",
-    "en": "Purak, kumbhak and rechak are the three parts of the yogis' breath control (pranayam). Cooking one's own food (sompaak) and letting no one touch one (aparas) were rules of purity, kept for fear that the touch of a person called low would make one impure.",
+    "pa": "ਆਪਣੀ ਰੋਟੀ ਆਪ ਪਕਾਉਣੀ (ਸੋਮਪਾਕ) ਅਤੇ ਕਿਸੇ ਨੂੰ ਛੂਹਣ ਨਾ ਦੇਣਾ (ਅਪਰਸ): ਸੁੱਚ ਦੇ ਨੇਮ, ਇਸ ਡਰ ਤੋਂ ਕਿ ਨੀਵੇਂ ਕਹੇ ਜਾਂਦੇ ਬੰਦੇ ਦੀ ਛੋਹ ਨਾਲ ਅਸ਼ੁੱਧ ਹੋ ਜਾਵਾਂਗੇ।",
+    "en": "Cooking one's own food (sompaak) and letting no one touch one (aparas): rules of purity, kept for fear that the touch of a person called low would make one impure.",
     "from": [
      0
     ],
     "facts": [
      {
-      "fact": "purak is drawing the breath in, kumbhak holding it, rechak letting it out",
+      "fact": "sompaak cooks with his own hands, and does not eat what another has cooked",
       "type": "commentary",
-      "source": "Darpan, Ang 253; Santhya, pothi 4, on Ang 253, word notes",
-      "check": null
+      "source": "Darpan, Ang 253, on \"ਸੋਮ ਪਾਕ\"; Santhya, pothi 4, on Ang 253, on \"ਸੋਮਪਾਕ\"",
+      "check": "confirmed"
      },
      {
-      "fact": "sompaak cooks with his own hands; aparas is one who will not be touched, as by a Shudra",
+      "fact": "aparas is one who will not be touched, as by a Shudra, thinking that the touch would make him impure",
       "type": "commentary",
-      "source": "Darpan, Ang 253, on \"ਸੋਮ ਪਾਕ\" and \"ਅਪਰਸ\"; Santhya, pothi 4, on Ang 253, on \"ਸੋਮਪਾਕ\"",
-      "check": null
+      "source": "Darpan, Ang 253, on \"ਅਪਰਸ\" (the Shudra); Santhya, pothi 4, pp. 1614-1615, on \"ਅਪਰਸ\" (the fear of impurity)",
+      "check": "corrected",
+      "was": "the fear of impurity was not in the fact, and is the Santhya's, not the Darpan's"
      }
     ]
    },
@@ -316,41 +294,11 @@
   "254.4": [
    {
     "key": "kalyug"
-   },
-   {
-    "pa": "ਪੁਨਹਚਰਨ: ਹਿੰਦੂ ਰੀਤ ਵਿੱਚ ਉਹ ਕਰਮ ਜੋ ਕਿਸੇ ਪਾਪ ਦਾ ਅਸਰ ਮਿਟਾਉਣ ਲਈ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।",
-    "en": "Punahcharan: in Hindu custom, a rite done to wipe out the effect of a sin.",
-    "from": [
-     0
-    ],
-    "facts": [
-     {
-      "fact": "punahcharan is a rite done in repentance, to wipe out the effect of a sinful act",
-      "type": "commentary",
-      "source": "Darpan, Ang 254, word note on \"ਪੁਨਹ ਚਰਨਾ\"",
-      "check": null
-     }
-    ]
    }
   ],
   "254.7": [
    {
     "key": "inverted-lotus"
-   },
-   {
-    "pa": "ਗੋੁਬਿੰਦ ਦੇ ਗ ਨੂੰ ਦੋ ਲਗਾਂ (ੋ ਅਤੇ ੁ) ਲੱਗੀਆਂ ਹਨ। ਅਸਲ ਸ਼ਬਦ ਗੋਬਿੰਦ ਹੈ, ਪਰ ਇੱਥੇ ਤੁਕ ਦੀ ਚਾਲ ਲਈ ਗੁਬਿੰਦ ਪੜ੍ਹਿਆ ਜਾਂਦਾ ਹੈ।",
-    "en": "In the Gurmukhi the ਗ of ਗੋੁਬਿੰਦ carries two vowel signs (ੋ and ੁ). The word is Gobind, but here it is read Gubind, for the metre of the line.",
-    "from": [
-     0
-    ],
-    "facts": [
-     {
-      "fact": "the letter g has two vowel signs; the word is Gobind, read Gubind here",
-      "type": "commentary",
-      "source": "Darpan, Ang 254, note on \"ਗੋੁਬਿੰਦ\"",
-      "check": null
-     }
-    ]
    }
   ],
   "255.2": [
@@ -383,9 +331,6 @@
   ],
   "258.4": [
    {
-    "key": "eighty-four-lakh"
-   },
-   {
     "key": "kalyug"
    }
   ],
@@ -412,18 +357,10 @@
     "key": "vasudev"
    }
   ],
-  "260.4": [
-   {
-    "key": "simriti-shastra"
-   }
-  ],
   "261.6": [
    {
-    "key": "simriti-shastra"
-   },
-   {
-    "pa": "ਅਖਰ ਦੇ ਦੋ ਮਤਲਬ ਹਨ: ਇੱਕ, ਲਿਖਣ-ਬੋਲਣ ਵਾਲਾ ਅੱਖਰ; ਦੂਜਾ, ਜੋ ਕਦੇ ਨਾਸ ਨਹੀਂ ਹੁੰਦਾ (ਸੰਸਕ੍ਰਿਤ ਅਕਸ਼ਰ)। ਇਸ ਪਉੜੀ ਵਿੱਚ ਗੱਲ ਅੱਖਰਾਂ ਦੀ ਹੈ, ਜਿਨ੍ਹਾਂ ਨਾਲ ਸਭ ਕੁਝ ਦੱਸਿਆ ਜਾਂਦਾ ਹੈ; ਇਸ ਤੋਂ ਪਹਿਲੇ ਸਲੋਕ ਵਿੱਚ ਅਖਰੁ ਅਬਿਨਾਸੀ ਪ੍ਰਭੂ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ਇਸ ਪਉੜੀ ਵਿੱਚ ਅਖਰ ਪ੍ਰਭੂ ਦਾ ਹੁਕਮ ਹੈ।",
-    "en": "Akhar has two meanings: a letter, and \"that which never perishes\" (Sanskrit akshara). This pauri speaks of letters and words, in which everything is told; in the salok before it akhar is the Lord who never perishes. By the Darpan, akhar in this pauri is God's Hukam.",
+    "pa": "ਅਖਰ ਦੇ ਦੋ ਮਤਲਬ ਹਨ: ਲਿਖਣ-ਬੋਲਣ ਵਾਲਾ ਅੱਖਰ, ਅਤੇ ਜੋ ਕਦੇ ਨਾਸ ਨਹੀਂ ਹੁੰਦਾ (ਸੰਸਕ੍ਰਿਤ ਅਕਸ਼ਰ)। ਇਸ ਤੋਂ ਪਹਿਲੇ ਸਲੋਕ ਵਿੱਚ ਅਖਰੁ ਪ੍ਰਭੂ ਹੈ, ਜੋ ਕਦੇ ਨਾਸ ਨਹੀਂ ਹੁੰਦਾ; ਇੱਥੇ ਅਖਰ ਉਹ ਅੱਖਰ ਤੇ ਬੋਲ ਹਨ ਜਿਨ੍ਹਾਂ ਨਾਲ ਸਭ ਕੁਝ ਦੱਸਿਆ ਜਾਂਦਾ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ਇੱਥੇ ਅਖਰ ਪ੍ਰਭੂ ਦਾ ਹੁਕਮ ਹੈ।",
+    "en": "Akhar has two meanings: a letter, and \"that which never perishes\" (Sanskrit akshara). In the salok before this, akhar is the Lord, who never perishes; here it is the letters and words in which everything is told. By the Darpan, akhar here is God's Hukam.",
     "from": [
      0
     ],
@@ -432,26 +369,52 @@
       "fact": "akshara is 'imperishable', and also a letter",
       "type": "language",
       "source": "Monier-Williams, akṣara",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "in the salok akhar is the imperishable Lord; in the pauri the Darpan takes it as God's Hukam",
       "type": "commentary",
       "source": "Darpan, Ang 261, word notes on \"ਅਖਰੁ\" and \"ਅਖਰ ਮਹਿ\"",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "the pauri read as letters",
+      "fact": "in the pauri akhar is letters, by which everything is described",
       "type": "commentary",
-      "source": "Faridkot Teeka, Ang 261, on \"ਅਖਰ ਮਹਿ ਤ੍ਰਿਭਵਨ\"",
-      "check": null
+      "source": "Santhya, pothi 4, p. 1644, on Ang 261; Shabdarth (SGPC 1936-41), Ang 261, note on \"ਅਖਰ\"; Faridkot Teeka, Ang 261, on \"ਅਖਰ ਮਹਿ ਤ੍ਰਿਭਵਨ\" (letters, or else the imperishable Lord)",
+      "check": "corrected",
+      "was": "sourced to the Faridkot Teeka alone, which gives both readings"
      }
     ]
    }
   ]
  },
- "dropped": {},
+ "dropped": {
+  "246.1": [
+   {
+    "from": 1,
+    "why": "only counts the Chhants of the Raag; the meaning of the shabad does not need it"
+   }
+  ],
+  "251.3": [
+   {
+    "from": 0,
+    "why": "on how a word is spelt: the meaning gives giaan and giaani, and the tapped word explains ਙਿਆਨੁ"
+   }
+  ],
+  "254.4": [
+   {
+    "from": 0,
+    "why": "the meaning already says it: 'act of atonement'"
+   }
+  ],
+  "254.7": [
+   {
+    "from": 0,
+    "why": "only how the word is read aloud; the meaning does not need it"
+   }
+  ]
+ },
  "meaning_fixes": [],
  "new_shared": {},
- "checked": false
+ "checked": true
 }

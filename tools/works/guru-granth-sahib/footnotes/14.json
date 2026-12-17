@@ -20,49 +20,6 @@
     ]
    }
   ],
-  "319.9": [
-   {
-    "pa": "ਅੱਕ ਦੀਆਂ ਕੱਕੜੀਆਂ ਜਦ ਬੂਟੇ ਨਾਲੋਂ ਟੁੱਟਦੀਆਂ ਹਨ, ਤਾਂ ਖਿੱਲਰ ਜਾਂਦੀਆਂ ਹਨ ਅਤੇ ਅੰਦਰਲੀ ਰੂੰ ਦੇ ਹਜ਼ਾਰਾਂ ਤੂੰਬੇ ਉੱਡ ਜਾਂਦੇ ਹਨ।",
-    "en": "When the pods of the ak, a wild shrub with milky sap, break off the plant, they come apart, and the fluff inside flies off in a thousand tufts.",
-    "from": [
-     0
-    ],
-    "facts": [
-     {
-      "fact": "ak pods broken from the branch fly apart in tufts",
-      "type": "commentary",
-      "source": "Darpan, Ang 319 (ਨੋਟ)",
-      "check": "confirmed"
-     },
-     {
-      "fact": "the ak is Calotropis gigantea, a small tree or shrub with sap",
-      "type": "language",
-      "source": "sanskrit_dict.py look अर्क (Apte)",
-      "check": "confirmed"
-     }
-    ]
-   }
-  ],
-  "319.10": [
-   {
-    "pa": "ਸੂਲੀ: ਤਿੱਖੀ ਨੋਕ ਵਾਲਾ ਕਿੱਲਾ, ਜਿਸ ਉੱਤੇ ਪੁਰਾਣੇ ਸਮੇਂ ਵਿੱਚ ਚੋਰਾਂ ਨੂੰ ਚਾੜ੍ਹ ਦਿੱਤਾ ਜਾਂਦਾ ਸੀ। ਉਹ ਛੇਤੀ ਨਹੀਂ ਸਨ ਮਰਦੇ, ਤੜਫਦੇ ਰਹਿੰਦੇ ਸਨ।",
-    "en": "The stake: a sharpened stake on which thieves were set in old times. They did not die quickly, but went on writhing.",
-    "facts": [
-     {
-      "fact": "those turned from the Lord are like thieves put on the stake",
-      "type": "commentary",
-      "source": "Darpan, Ang 319",
-      "check": "confirmed"
-     },
-     {
-      "fact": "the sage Mandavya, taken for a thief, was set on the point of a stake and lived on it a long time",
-      "type": "scripture",
-      "source": "mahabharata 1.63.93, 1.106.13-1.106.16",
-      "check": "confirmed"
-     }
-    ]
-   }
-  ],
   "319.13": [
    {
     "pa": "ਇਹ ਸਲੋਕ ਇੱਕ ਮੁਸਲਮਾਨ ਨੂੰ ਉਸ ਦੇ ਆਪਣੇ ਲਫ਼ਜ਼ਾਂ ਵਿੱਚ ਕਿਹਾ ਗਿਆ ਹੈ: ਦੋਜ਼ਕ ਨਰਕ ਹੈ, ਅਤੇ ਰਸੂਲ ਰੱਬ ਦਾ ਪੈਗ਼ੰਬਰ, ਜੋ ਇੱਥੇ ਗੁਰੂ ਦੀ ਥਾਂ ਆਇਆ ਹੈ।",
@@ -107,7 +64,7 @@
   "322.1": [
    {
     "pa": "ਪ੍ਰਯਾਗ (ਹੁਣ ਪ੍ਰਯਾਗਰਾਜ): ਜਿੱਥੇ ਗੰਗਾ ਅਤੇ ਜਮੁਨਾ ਮਿਲਦੀਆਂ ਹਨ। ਹਿੰਦੂ ਪਰੰਪਰਾ ਵਿੱਚ ਉੱਥੇ ਇਸ਼ਨਾਨ ਕਰਨ ਦਾ ਬਹੁਤ ਵੱਡਾ ਪੁੰਨ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ।",
-    "en": "Prayag (now Prayagraj): the place where the Ganga and the Yamuna meet. To bathe there is held in Hindu tradition to bring very great merit.",
+    "en": "Prayag (now Prayagraj): the place where the Ganga and the Jamuna meet. To bathe there is held in Hindu tradition to bring very great merit.",
     "facts": [
      {
       "fact": "Prayag is where the Ganga and the Yamuna (and the unseen Saraswati) meet, and bathing there is held to bring great merit",
@@ -750,8 +707,8 @@
   ],
   "335.1": [
    {
-    "pa": "ਇੱਥੇ ਸਰੀਰ ਖੱਡੀ ਉੱਤੇ ਚੜ੍ਹਿਆ ਕੱਪੜਾ ਹੈ; ਕਬੀਰ ਜੀ ਆਪ ਜੁਲਾਹੇ ਸਨ। ਦਰਪਣ ਅਨੁਸਾਰ ਨੌਂ ਗਜ਼ ਸਰੀਰ ਦੇ ਨੌਂ ਛੇਕ ਹਨ, ਦਸ ਗਜ਼ ਦਸ ਇੰਦਰੇ, ਅਤੇ ਇੱਕੀ ਗਜ਼ ਤੱਤ, ਪ੍ਰਾਣ (ਸਾਹ) ਅਤੇ ਮਨ; ਧਾਗੇ ਨਾੜੀਆਂ ਹਨ ਅਤੇ ਨੌਂ ਟੋਟੇ ਜੋੜ।",
-    "en": "Here the body is cloth on a loom; Kabir himself was a weaver. By the Darpan the nine yards are its nine openings, the ten its ten organs, and the twenty-one the elements, the breaths and the mind; the threads are its veins and the nine pieces its joints.",
+    "pa": "ਇੱਥੇ ਸਰੀਰ ਖੱਡੀ ਉੱਤੇ ਚੜ੍ਹਿਆ ਕੱਪੜਾ ਹੈ; ਕਬੀਰ ਜੀ ਆਪ ਜੁਲਾਹੇ ਸਨ। ਦਰਪਣ ਅਨੁਸਾਰ ਨੌਂ ਗਜ਼ ਸਰੀਰ ਦੇ ਨੌਂ ਛੇਕ ਹਨ, ਦਸ ਗਜ਼ ਦਸ ਇੰਦਰੇ (ਅੱਖਾਂ, ਕੰਨ, ਹੱਥ, ਪੈਰ ਆਦਿ), ਅਤੇ ਇੱਕੀ ਗਜ਼ ਤੱਤ, ਪ੍ਰਾਣ (ਸਾਹ) ਅਤੇ ਮਨ; ਧਾਗੇ ਨਾੜੀਆਂ ਹਨ ਅਤੇ ਨੌਂ ਟੋਟੇ ਜੋੜ।",
+    "en": "Here the body is cloth on a loom; Kabir himself was a weaver. By the Darpan the nine yards are its nine openings, the ten its ten organs (eyes, ears, hands, feet and so on), and the twenty-one the elements, the breaths and the mind; the threads are its veins and the nine pieces its joints.",
     "from": [
      0
     ],
@@ -766,6 +723,12 @@
       "fact": "Kabir was a weaver by caste",
       "type": "scripture",
       "source": "Guru Granth Sahib 328.5",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the ten organs: five of sense and five of action (hand, foot and others)",
+      "type": "language",
+      "source": "sanskrit_dict.py look कर्मेन्द्रिय (Monier-Williams)",
       "check": "confirmed"
      }
     ]
@@ -968,6 +931,12 @@
    {
     "from": 0,
     "why": "a count of hymns; the heading's own meaning gives it"
+   }
+  ],
+  "319.9": [
+   {
+    "from": 0,
+    "why": "the meaning already says it: the pods, parted from the plant, burst into a thousand tufts"
    }
   ]
  },
