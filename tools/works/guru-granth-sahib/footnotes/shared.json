@@ -1543,5 +1543,141 @@
     "check": "confirmed"
    }
   ]
+ },
+ "kachi-pakki": {
+  "pa": "ਕੱਚੀ-ਪੱਕੀ ਨਰਦ: ਚੌਪੜ ਪਾਸੇ ਸੁੱਟ ਕੇ ਖੇਡੀ ਜਾਂਦੀ ਖੇਡ ਹੈ। ਜਿਹੜੀ ਨਰਦ (ਗੋਟੀ) ਸਾਰਾ ਚੱਕਰ ਲਾ ਕੇ ਘਰ ਦੇ ਖ਼ਾਨਿਆਂ ਵਿੱਚ ਪਹੁੰਚ ਜਾਵੇ, ਉਹ ਪੱਕੀ; ਜਿਹੜੀ ਅਜੇ ਚੱਕਰ ਵਿੱਚ ਹੋਵੇ, ਉਹ ਕੱਚੀ।",
+  "en": "Raw and ripe pieces: chaupar is a board game played by throwing dice. A piece that has gone all the way round and reached its home squares is ripe (pakki); one still going round is raw (kachi).",
+  "facts": [
+   {
+    "fact": "the raw and ripe pieces are those of chaupar",
+    "type": "commentary",
+    "source": "Darpan, Ang 113 and Ang 474",
+    "check": "confirmed"
+   },
+   {
+    "fact": "a piece that has gone round and reached the final track is 'ripe'",
+    "type": "history",
+    "source": "https://www.ancient-history-sites.com/?p=146038 (its account of chaupar in the Ain-i-Akbari; opened)",
+    "check": "corrected",
+    "was": "the Ain-i-Akbari itself was cited from a search result (ludii.games), which could not be opened"
+   },
+   {
+    "fact": "ripe is the piece that has made it, raw the one still caught in the round",
+    "type": "commentary",
+    "source": "Santhya, pothi 2, Ang 113 (the note on ਸਾਰੀ)",
+    "check": "confirmed"
+   },
+   {
+    "fact": "chaupar is played by throwing dice and moving the pieces by the count",
+    "type": "commentary",
+    "source": "Santhya, pothi 2 (the notes on ਪਾਸਾ ਢਾਲਣਾ and ਪਾਸਾ ਢਾਲਿਆ)",
+    "check": "confirmed"
+   }
+  ]
+ },
+ "four-sources": {
+  "pa": "ਚਾਰ ਖਾਣੀਆਂ: ਜੀਵਾਂ ਦੇ ਜੰਮਣ ਦੇ ਚਾਰ ਤਰੀਕੇ: ਅੰਡੇ ਤੋਂ (ਪੰਛੀ), ਕੁੱਖ ਤੋਂ (ਮਨੁੱਖ, ਪਸ਼ੂ), ਪਸੀਨੇ ਤੋਂ (ਜੂੰਆਂ) ਅਤੇ ਧਰਤੀ ਵਿੱਚੋਂ (ਰੁੱਖ-ਬੂਟੇ)। ਪੁਰਾਣੇ ਖ਼ਿਆਲ ਅਨੁਸਾਰ ਹਰ ਜੀਵ ਇਹਨਾਂ ਵਿੱਚੋਂ ਕਿਸੇ ਇੱਕ ਤਰੀਕੇ ਨਾਲ ਜੰਮਦਾ ਹੈ।",
+  "en": "The four sources of life (khaani): birth from an egg (birds), from the womb (people and animals), from sweat (lice) and from the earth (plants). By the old belief every living thing is born in one of these four ways.",
+  "facts": [
+   {
+    "fact": "khaani are the four sources: andaj, jeraj, setaj, utbhuj",
+    "type": "commentary",
+    "source": "Darpan, Ang 116 (gloss of ਖਾਣੀ)",
+    "check": "confirmed"
+   },
+   {
+    "fact": "egg: birds; womb: people and animals; sweat: lice; earth: plants",
+    "type": "commentary",
+    "source": "Darpan, Ang 467 (the gloss of ਅੰਡਜ ਜੇਰਜ ਉਤਭੁਜ ਸੇਤਜ)",
+    "check": "corrected",
+    "was": "no example was given, and the source was Ang 276"
+   },
+   {
+    "fact": "beings are of four kinds by birth: egg, womb, sweat, seed",
+    "type": "scripture",
+    "source": "bhagavata-purana 2.10.40, 11.3.39",
+    "check": "confirmed"
+   }
+  ]
+ },
+ "chauka": {
+  "pa": "ਚੌਂਕਾ: ਰੋਟੀ ਪਕਾਉਣ ਲਈ ਪੋਚਾ ਫੇਰ ਕੇ, ਲਕੀਰ ਮਾਰ ਕੇ ਵੱਖਰੀ ਕੀਤੀ ਥਾਂ। ਸੁੱਚ-ਭਿੱਟ ਮੰਨਣ ਵਾਲੇ ਕਿਸੇ ਹੋਰ ਨੂੰ ਉਸ ਵਿੱਚ ਪੈਰ ਨਹੀਂ ਸਨ ਰੱਖਣ ਦਿੰਦੇ, ਕਿ ਕਿਤੇ ਉਹ ਭਿੱਟਿਆ ਨਾ ਜਾਵੇ।",
+  "en": "The cooking square (chauka): a place plastered clean and marked off with a line for cooking. Those who kept the rules of purity let no one else step into it, for fear it would be polluted.",
+  "facts": [
+   {
+    "fact": "the chauka is the place marked off for cooking bread, with lines round it to keep it pure",
+    "type": "commentary",
+    "source": "Darpan, Ang 1168-1169 (gloss and meaning of ਚਉਕਾ)",
+    "check": "confirmed"
+   },
+   {
+    "fact": "it is plastered for the sake of purity",
+    "type": "commentary",
+    "source": "Faridkot Teeka, Ang 121 (ਮੈਲਾ ਚਉਕਾ ਮੈਲੈ ਥਾਇ)",
+    "check": "confirmed"
+   },
+   {
+    "fact": "others are kept out of it, lest it be polluted",
+    "type": "scripture",
+    "source": "Guru Granth Sahib, Ang 472 (Asa di Vaar: ਚਉਕੇ ਉਪਰਿ ਕਿਸੈ ਨ ਜਾਣਾ ॥ ਦੇ ਕੈ ਚਉਕਾ ਕਢੀ ਕਾਰ), with the Darpan there",
+    "check": "corrected",
+    "was": "the footnote said only those thought impure were kept out; the verse says no one else"
+   }
+  ]
+ },
+ "crow-empty-house": {
+  "en": "A crow in a deserted house: the crow looks for something to eat, but no one lives there, so it finds nothing.",
+  "pa": "ਸੁੰਞੇ ਘਰ ਦਾ ਕਾਂ: ਕਾਂ ਕੁਝ ਖਾਣ ਨੂੰ ਲੱਭਦਾ ਹੈ, ਪਰ ਸੁੰਞੇ (ਖ਼ਾਲੀ) ਘਰ ਵਿੱਚ ਕੋਈ ਵੱਸਦਾ ਹੀ ਨਹੀਂ, ਇਸ ਲਈ ਉਸ ਨੂੰ ਉੱਥੋਂ ਕੁਝ ਨਹੀਂ ਮਿਲਦਾ।",
+  "facts": [
+   {
+    "fact": "the crow finds nothing to eat in the deserted house and goes away with nothing",
+    "type": "commentary",
+    "source": "Darpan, Ang 122; the same image at Ang 30 and Ang 58",
+    "check": "corrected",
+    "was": "the Punjabi said the crow goes away hungry, the English that it leaves empty; the Darpan says it finds nothing to eat"
+   }
+  ]
+ },
+ "palla": {
+  "en": "To take hold of someone's hem (larh, palla) is to come under their protection. At a Punjabi wedding the bride is given the other end of the groom's scarf to hold, and so the two are joined.",
+  "pa": "ਲੜ ਲੱਗਣਾ (ਪੱਲਾ ਫੜਨਾ): ਕਿਸੇ ਦੇ ਆਸਰੇ ਵਿੱਚ ਆ ਜਾਣਾ। ਪੰਜਾਬੀ ਵਿਆਹ ਵਿੱਚ ਲਾੜੇ ਦੇ ਪੱਲੇ ਦਾ ਦੂਜਾ ਸਿਰਾ ਲਾੜੀ ਦੇ ਹੱਥ ਫੜਾਇਆ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਇਸ ਤਰ੍ਹਾਂ ਦੋਵੇਂ ਜੁੜ ਜਾਂਦੇ ਹਨ।",
+  "facts": [
+   {
+    "fact": "to be at God's hem is to be safe from Jam; larh and daavan are the palla, the hem",
+    "type": "commentary",
+    "source": "Darpan, Ang 134 (ਸਜਣ ਦਾਵਣਿ) and Ang 135 (gloss of ਲੜਿ)",
+    "check": "confirmed"
+   },
+   {
+    "fact": "at the wedding one end of a scarf is put in the groom's hand, over his shoulder, and the other in the bride's, joining them",
+    "type": "history",
+    "source": "https://thesikhencyclopedia.com/anand-karaj (opened); https://punjabisahit.com/?p=1743 (opened)",
+    "check": "confirmed"
+   }
+  ]
+ },
+ "nihkarmi": {
+  "en": "Nihkarmi: free of the bond of deeds. Not one who does nothing, but one who acts without Haumai and without wanting a reward, so that the deeds do not bind.",
+  "pa": "ਨਿਹਕਰਮੀ: ਕਰਮਾਂ ਦੇ ਬੰਧਨ ਤੋਂ ਆਜ਼ਾਦ। ਉਹ ਨਹੀਂ ਜੋ ਕੋਈ ਕੰਮ ਹੀ ਨਾ ਕਰੇ, ਸਗੋਂ ਉਹ ਜੋ ਹਉਮੈ ਅਤੇ ਫਲ ਦੀ ਇੱਛਾ ਤੋਂ ਬਿਨਾਂ ਕੰਮ ਕਰੇ; ਇਸ ਲਈ ਉਸ ਦੇ ਕੰਮ ਉਸ ਨੂੰ ਬੰਨ੍ਹਦੇ ਨਹੀਂ।",
+  "facts": [
+   {
+    "fact": "nihkarmi is one who goes on working in the world, but without desire for the fruit",
+    "type": "commentary",
+    "source": "Darpan, Ang 128 (gloss and meaning of ਨਿਹਕਰਮੀ) and Ang 274 (gloss of ਨਿਹਕਰਮ)",
+    "check": "confirmed"
+   },
+   {
+    "fact": "his deeds do not stain or bind him",
+    "type": "commentary",
+    "source": "Santhya, pothi 2, Ang 128 (the note on ਨਿਹਕਰਮੀ)",
+    "check": "confirmed"
+   },
+   {
+    "fact": "one who acts in Haumai is not nihkarmi",
+    "type": "scripture",
+    "source": "Guru Granth Sahib, Ang 128 (ਹਉਮੈ ਕਰੈ ਨਿਹਕਰਮੀ ਨ ਹੋਵੈ)",
+    "check": "confirmed"
+   }
+  ]
  }
 }

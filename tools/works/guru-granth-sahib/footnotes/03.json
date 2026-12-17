@@ -1,28 +1,5 @@
 {
  "notes": {
-  "49.2": [
-   {
-    "pa": "ਪਥੁ ਉਹ ਪਰਹੇਜ਼ ਵਾਲੀ ਖ਼ੁਰਾਕ ਹੈ ਜੋ ਵੈਦ ਬੀਮਾਰ ਨੂੰ ਦੱਸਦਾ ਹੈ। ਇੱਥੇ ਬੀਮਾਰੀ ਮੁੜ-ਮੁੜ ਜੰਮਣਾ-ਮਰਨਾ ਹੈ, ਅਤੇ ਉਸ ਦੀ ਖ਼ੁਰਾਕ ਨਾਮ ਹੈ।",
-    "en": "ਪਥੁ is the diet a physician orders for a sick person. Here the sickness is being born and dying again and again, and its diet is the Naam.",
-    "from": [
-     0
-    ],
-    "facts": [
-     {
-      "fact": "path is the regimen of the sick",
-      "type": "commentary",
-      "source": "Darpan, Ang 49 (ਪਥੁ—ਪਰਹੇਜ਼)",
-      "check": null
-     },
-     {
-      "fact": "Sanskrit pathya: wholesome, said of diet in medicine",
-      "type": "language",
-      "source": "Monier-Williams, पथ्य",
-      "check": null
-     }
-    ]
-   }
-  ],
   "50.2": [
    {
     "key": "goil",
@@ -35,21 +12,6 @@
    }
   ],
   "50.3": [
-   {
-    "pa": "ਪਹਿਲੇ ਦੋ ਬੰਦਾਂ ਵਿੱਚ ਸਰੀਰ ਵਹੁਟੀ ਹੈ ਅਤੇ ਜਿੰਦ ਉਸ ਦਾ ਸਾਥੀ, ਉਸ ਦਾ ਪਤੀ। ਤੀਜੇ ਬੰਦ ਤੋਂ ਜਿੰਦ ਵਹੁਟੀ ਹੈ ਅਤੇ ਪ੍ਰਭੂ ਪਤੀ।",
-    "en": "In the first two stanzas the body is the bride, and the soul is her companion and husband. From the third stanza on, the soul is the bride and God is the Husband.",
-    "from": [
-     0
-    ],
-    "facts": [
-     {
-      "fact": "in stanzas 1-2 the body is addressed and the soul is its companion and husband; in stanzas 3-4 the soul is addressed and God is the Husband",
-      "type": "commentary",
-      "source": "Darpan, Ang 50 (ਤਿਚਰੁ ਵਸਹਿ ਸੁਹੇਲੜੀ)",
-      "check": null
-     }
-    ]
-   },
    {
     "key": "muklava",
     "from": [
@@ -67,89 +29,61 @@
   ],
   "53.1": [
    {
-    "key": "ashtapadi",
-    "from": [
-     0
-    ]
-   },
-   {
-    "pa": "ਇੱਥੇ ਨਾਈ ਅਰਬੀ ਦਾ ਲਫ਼ਜ਼ 'ਸਨਾ' ਹੈ: ਸਿਫ਼ਤ, ਵਡਿਆਈ। ਇਹ ਨਾਉ (ਨਾਮ) ਨਹੀਂ। ਪਰਵਦਿਗਾਰ ਫ਼ਾਰਸੀ ਦਾ ਲਫ਼ਜ਼ ਹੈ: ਸਭ ਨੂੰ ਪਾਲਣ ਵਾਲਾ।",
-    "en": "ਨਾਈ here is the Arabic word sana: praise, glory. It is not ਨਾਉ, the Name. Parvardigar is Persian for the one who feeds and looks after all.",
-    "from": [
-     1
-    ],
-    "facts": [
-     {
-      "fact": "naai is the Arabic sana, praise",
-      "type": "commentary",
-      "source": "Darpan, Ang 53 (ਨਾਈ)",
-      "check": null
-     },
-     {
-      "fact": "parvardigar is the one who nourishes all",
-      "type": "commentary",
-      "source": "Darpan, Ang 53 (ਪਰਵਦਿਗਾਰੁ)",
-      "check": null
-     }
-    ]
-   },
-   {
-    "pa": "ਇਹ ਸਾਰੇ ਮੁਸਲਮਾਨ ਬਜ਼ੁਰਗ ਅਤੇ ਫ਼ਕੀਰ ਹਨ। ਸਾਲਕ ਸੂਫ਼ੀ ਰਾਹ ਤੇ ਤੁਰਨ ਵਾਲਾ ਹੈ; ਮਸਾਇਕ ਵੱਡੇ ਸ਼ੇਖ਼ ਹਨ। ਦਰੂਦ ਨਮਾਜ਼ ਤੋਂ ਬਾਅਦ ਪੜ੍ਹੀ ਜਾਂਦੀ ਸਿਫ਼ਤ ਅਤੇ ਦੁਆ ਹੈ।",
-    "en": "These are Muslim holy men. Salik is one who walks the Sufi path; mashaikh are the great shaikhs. Darood is the prayer of praise and blessing said after the namaz.",
+    "pa": "ਸਾਲਕ: ਸੂਫ਼ੀ ਰਾਹ ਤੇ ਤੁਰਨ ਵਾਲਾ। ਮਸ਼ਾਇਖ਼: ਵੱਡੇ ਸ਼ੇਖ਼। ਦਰੂਦ: ਨਮਾਜ਼ ਤੋਂ ਬਾਅਦ ਪੜ੍ਹੀ ਜਾਂਦੀ ਦੁਆ, ਸਿਫ਼ਤ ਅਤੇ ਬਰਕਤ ਦੀ।",
+    "en": "Salik: one who walks the Sufi path. Mashaikh: the elder shaikhs. Darood: a prayer of praise and blessing, said after the namaz.",
     "from": [
      2
     ],
     "facts": [
      {
-      "fact": "salik is the traveller on the Sufi path (the Darpan takes it as one who shows the way)",
+      "fact": "salik is a follower of the Sufi path (the Darpan and the Santhya take it as one who shows the way)",
       "type": "history",
-      "source": "https://www.juancole.com/library/dictionary-of-islam-hughes/sufi ; https://en.wikipedia.org/wiki/Salik",
-      "check": null
+      "source": "https://en.wikipedia.org/wiki/Salik",
+      "check": "confirmed"
      },
      {
-      "fact": "masaik is the many shaikhs; darood is the prayer after the namaz",
+      "fact": "mashaikh is the plural of shaikh: elders, holy persons",
+      "type": "language",
+      "source": "Platts, mashāʼiḵẖ; Santhya, pothi 2, Ang 53 (ਸੇਖ ਮਸਾਇਕ)",
+      "check": "corrected",
+      "was": "the Darpan has only 'many shaikhs'; the verse's list also has prophets, qazis and mullas, so 'These are Muslim holy men' is taken out"
+     },
+     {
+      "fact": "darood is the prayer after the namaz",
       "type": "commentary",
-      "source": "Darpan, Ang 53 (ਮਸਾਇਕ, ਦਰੂਦ)",
-      "check": null
+      "source": "Darpan, Ang 53 (ਦਰੂਦ)",
+      "check": "confirmed"
      },
      {
-      "fact": "durud: benediction, praise",
+      "fact": "durud: benediction, blessing, praise",
       "type": "language",
       "source": "Platts, durūd",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "53.2": [
    {
-    "pa": "ਸੂਹਾ (ਲਾਲ) ਵੇਸ ਸੁਹਾਗ ਦੀ ਨਿਸ਼ਾਨੀ ਹੈ। ਪਰ ਇੱਥੇ ਉਹ ਪਿਆਰ ਤੋਂ ਬਿਨਾਂ, ਸਿਰਫ਼ ਵਿਖਾਵੇ ਲਈ ਪਾਇਆ ਹੋਇਆ ਹੈ, ਇਸ ਲਈ ਉਸ ਨੂੰ ਐਬ ਕਿਹਾ ਹੈ।",
-    "en": "Bright red clothes are the sign of a wife whose husband is living. Here they are worn only for show, without love, and so the red dress itself is called a fault.",
+    "pa": "ਸੂਹਾ (ਲਾਲ) ਵੇਸ ਸੁਹਾਗਣ ਦੀ ਨਿਸ਼ਾਨੀ ਹੈ। ਇੱਥੇ ਉਹ ਪਿਆਰ ਤੋਂ ਬਿਨਾਂ, ਸਿਰਫ਼ ਵਿਖਾਵੇ ਲਈ ਪਾਇਆ ਹੋਇਆ ਹੈ, ਇਸ ਲਈ ਉਸ ਨੂੰ ਐਬ ਕਿਹਾ ਹੈ।",
+    "en": "Bright red clothes are the sign of a wife whose husband is living. Here they are worn only for show, without love, and so they are called a vice.",
     "facts": [
      {
-      "fact": "the red dress is the sign of the married state, but it is of no use to those who come to have their love counted",
+      "fact": "the red dress is the sign of suhag, but it is of no use to those who come to have their love counted",
       "type": "commentary",
-      "source": "Santhya, pothi 2, Ang 54 (ਸੂਹਾ ਵੇਸੁ ਵਿਕਾਰੁ)",
-      "check": null
+      "source": "Santhya, pothi 2, Ang 54 (ਸੂਹਾ ਵੇਸ ਜੋ ਸੁਹਾਗ ਦਾ ਚਿੰਨ੍ਹ ਹੈ; ਸੂਹਾ: suhagans wear it)",
+      "check": "confirmed"
      },
      {
-      "fact": "ganat is show; sooha is the striking deep red",
+      "fact": "ganat is show; sooha is deep red",
       "type": "commentary",
       "source": "Darpan, Ang 54 (ਗਣਤ, ਸੂਹਾ)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
    {
     "key": "tenth-gate",
-    "from": [
-     0
-    ]
-   }
-  ],
-  "54.1": [
-   {
-    "key": "majith",
     "from": [
      0
     ]
@@ -162,21 +96,6 @@
   ],
   "57.1": [
    {
-    "pa": "ਦਰਪਣ ਅਨੁਸਾਰ ਇਹ ਮੰਦਰ ਉਸ ਬੰਦੇ ਦਾ ਹਿਰਦਾ ਹੈ ਜਿਸ ਉੱਤੇ ਗੁਰੂ ਖ਼ੁਸ਼ ਹੈ: ਸੂਰਜ ਗਿਆਨ ਦਾ ਚਾਨਣ ਹੈ, ਅਤੇ ਚੰਦ ਉਹ ਸ਼ਾਂਤੀ ਹੈ ਜੋ ਕਾਮ-ਕ੍ਰੋਧ ਦੀ ਤਪਸ਼ ਠੰਢੀ ਕਰਦੀ ਹੈ।",
-    "en": "By the Darpan, the temple is the heart of the one on whom the Guru is pleased: the sun that lights it is wisdom, and the moon is the calm that cools lust and anger.",
-    "facts": [
-     {
-      "fact": "the Lord's temple is the heart; the sun is wisdom that ends ignorance, the moon the calm that cools lust and anger",
-      "type": "commentary",
-      "source": "Darpan, Ang 57 (stanza 2, ਹਰਿ ਕਾ ਮੰਦਰੁ ਸੋਹਣਾ)",
-      "check": null
-     }
-    ]
-   },
-   {
-    "key": "kasvatti"
-   },
-   {
     "key": "brahma",
     "from": [
      0
@@ -186,37 +105,6 @@
     "key": "vyas",
     "from": [
      0
-    ]
-   }
-  ],
-  "57.2": [
-   {
-    "pa": "ਕਾਂ ਰੋਟੀ ਦੀ ਬੁਰਕੀ ਲੱਭਣ ਘਰ ਆਉਂਦਾ ਹੈ। ਸੁੰਞੇ ਘਰ ਵਿੱਚ ਕੁਝ ਨਹੀਂ ਮਿਲਦਾ, ਅਤੇ ਉਹ ਖ਼ਾਲੀ ਮੁੜ ਜਾਂਦਾ ਹੈ।",
-    "en": "A crow comes to a house looking for scraps of food. In an empty house there is nothing, and it flies off hungry.",
-    "facts": [
-     {
-      "fact": "the crow comes to an empty house and goes away with nothing, as one without the Name leaves the world empty-handed",
-      "type": "commentary",
-      "source": "Darpan, Ang 58 (ਜਿਉ ਸੁੰਞੈ ਘਰਿ ਕਾਉ)",
-      "check": null
-     }
-    ]
-   }
-  ],
-  "58.1": [
-   {
-    "pa": "ਤੋੁਲਾਇਸੀ ਵਿੱਚ ਅੱਖਰ ਤ ਨੂੰ ਦੋ ਲਗਾਂ ਲੱਗੀਆਂ ਹਨ: ੋ ਅਤੇ ੁ। ਅਸਲ ਲਫ਼ਜ਼ ਤੋਲਾਇਸੀ ਹੈ, ਪਰ ਇੱਥੇ ਤੁਕ ਦੀ ਚਾਲ ਲਈ ਤੁਲਾਇਸੀ ਪੜ੍ਹਨਾ ਹੈ।",
-    "en": "In ਤੋੁਲਾਇਸੀ the letter ਤ has two vowel signs, ੋ and ੁ. The word is tolaaisee, but here it is read tulaaisee, to fit the measure of the line.",
-    "from": [
-     0
-    ],
-    "facts": [
-     {
-      "fact": "two vowel signs on ta; the word is tolaaisee, here read tulaaisee",
-      "type": "commentary",
-      "source": "Darpan, Ang 59 (ਤੋਲਿ ਤੋੁਲਾਇਸੀ)",
-      "check": null
-     }
     ]
    }
   ],
@@ -232,18 +120,6 @@
    },
    {
     "key": "vyas"
-   },
-   {
-    "pa": "ਇੱਥੇ ਦੈਂਤ ਬੰਦੇ ਦੇ ਅੰਦਰ ਦੇ ਵਿਕਾਰ ਹਨ, ਜਿਵੇਂ ਕਾਮ ਅਤੇ ਕ੍ਰੋਧ।",
-    "en": "The demons here are the evils inside a person, such as lust and anger.",
-    "facts": [
-     {
-      "fact": "the demons are lust and the other vices",
-      "type": "commentary",
-      "source": "Darpan, Ang 59 (ਅਸੁਰ—ਕਾਮਾਦਿਕ ਦੈਂਤ)",
-      "check": null
-     }
-    ]
    }
   ],
   "59.2": [
@@ -260,20 +136,8 @@
     ]
    },
    {
-    "pa": "ਸਰੋਵਰ ਇਹ ਦੁਨੀਆ ਹੈ, ਅਤੇ ਪੰਛੀ ਉਹ ਜੀਵ ਹਨ ਜੋ ਥੋੜ੍ਹੇ ਚਿਰ ਲਈ ਇੱਥੇ ਆਉਂਦੇ ਹਨ। ਪਿੜ ਖਿਡਾਰੀਆਂ ਦੇ ਖੇਡਣ ਦੀ ਥਾਂ ਹੈ; ਪਿੜ ਮੱਲਣਾ ਜ਼ਿੰਦਗੀ ਦੀ ਬਾਜ਼ੀ ਜਿੱਤਣਾ ਹੈ।",
-    "en": "The pool is the world, and the birds are living beings who come to it for a short while. The arena (ਪਿੜੁ) is the ground where players play; to win it is to win the game of life.",
-    "facts": [
-     {
-      "fact": "the birds are living beings and the pool the world; pir is the players' ground, and to take it is to win the game",
-      "type": "commentary",
-      "source": "Darpan, Ang 60 (ਪੰਖਣੂੰ, ਸਰ ਤਲਿ, ਪਿੜੁ ਮਲਿ)",
-      "check": null
-     }
-    ]
-   },
-   {
-    "pa": "ਸੋਹੰ ਸੰਸਕ੍ਰਿਤ ਦਾ ਲਫ਼ਜ਼ ਹੈ: 'ਉਹ ਮੈਂ ਹਾਂ'। ਭਾਵ ਇਹ ਪਛਾਣ ਲੈਣਾ ਕਿ ਮੇਰੇ ਅੰਦਰ ਉਸੇ ਪ੍ਰਭੂ ਦੀ ਜੋਤ ਹੈ।",
-    "en": "Sohang is Sanskrit for 'he am I'. The line means coming to see that one's own self is of the same light as God.",
+    "pa": "ਸੋਹੰ ਸੰਸਕ੍ਰਿਤ ਦਾ ਲਫ਼ਜ਼ ਹੈ: 'ਉਹ ਮੈਂ ਹਾਂ'। ਦਰਪਣ ਅਨੁਸਾਰ ਇੱਥੇ ਇਸ ਦਾ ਭਾਵ ਇਹ ਪਛਾਣ ਹੈ ਕਿ ਮੇਰਾ ਸੁਭਾਅ ਪ੍ਰਭੂ ਦੇ ਸੁਭਾਅ ਨਾਲ ਮਿਲ ਗਿਆ ਹੈ ਜਾਂ ਨਹੀਂ।",
+    "en": "Sohang is Sanskrit for 'he am I'. By the Darpan, it is here the knowledge of whether one's own nature has become one with God's.",
     "from": [
      1
     ],
@@ -282,13 +146,14 @@
       "fact": "soham means 'he am I'",
       "type": "language",
       "source": "Darpan, Ang 60 (ਸੋਹੰ)",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "the line is about recognising one's own self as joined with God's",
+      "fact": "the line is about recognising whether one's own nature has joined with God's",
       "type": "commentary",
       "source": "Darpan, Ang 60 (ਸੋਹੰ ਆਪੁ ਪਛਾਣੀਐ)",
-      "check": null
+      "check": "corrected",
+      "was": "the footnote said 'one's own self is of the same light as God' as a fact; the Darpan does not speak of light here, and its own reading is now named"
      }
     ]
    }
@@ -298,27 +163,6 @@
     "key": "thagauri",
     "from": [
      0
-    ]
-   },
-   {
-    "pa": "ਅਸਟ ਧਾਤੁ ਦਾ ਅਰਥ ਹੈ ਅੱਠ ਧਾਤਾਂ। ਇੱਥੇ ਬੰਦੇ ਦਾ ਸਰੀਰ ਪਾਤਸ਼ਾਹ (ਪ੍ਰਭੂ) ਦਾ ਸਿੱਕਾ ਹੈ: ਇਹ ਸ਼ਬਦ ਦੀ ਟਕਸਾਲ ਵਿੱਚ ਘੜਿਆ ਜਾਂਦਾ ਹੈ, ਪਰਖਿਆ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਖਰਾ ਹੋਵੇ ਤਾਂ ਖ਼ਜ਼ਾਨੇ ਵਿੱਚ ਪੈਂਦਾ ਹੈ।",
-    "en": "Asht dhatu is eight metals together. Here the human body is the King's (God's) coin: it is struck in the mint of the Shabad, tested, and taken into the treasury if it is genuine.",
-    "from": [
-     1
-    ],
-    "facts": [
-     {
-      "fact": "asht dhatu: the body made of eight metals, shaped in the mint of the Shabad, tested by God and received into his treasury",
-      "type": "commentary",
-      "source": "Darpan, Ang 61 (ਅਸਟ ਧਾਤੁ ਪਾਤਿਸਾਹ ਕੀ)",
-      "check": null
-     },
-     {
-      "fact": "ashtadhatu: the eight metals taken together",
-      "type": "language",
-      "source": "Monier-Williams, अष्टधातु",
-      "check": null
-     }
     ]
    }
   ],
@@ -338,92 +182,69 @@
   ],
   "63.1": [
    {
-    "key": "peke-sahure"
-   },
-   {
-    "pa": "ਦਰਪਣ ਅਨੁਸਾਰ ਇਹ ਪਹਾੜ ਆਤਮਕ ਜੀਵਨ ਦੀ ਔਖੀ ਚੜ੍ਹਾਈ ਹੈ: ਪੇਕਿਆਂ ਦੇ ਮੋਹ ਵਿੱਚ ਬੱਝੀ ਜੀਵ-ਵਹੁਟੀ ਡਰਦੀ ਹੈ ਕਿ ਇਹ ਮੋਹ ਉਸ ਤੋਂ ਛੱਡਿਆ ਨਹੀਂ ਜਾਣਾ।",
-    "en": "By the Darpan, the mountain is the steep climb to a spiritual life: the soul-bride, tied to her parents' home, is afraid she can never give up her attachments.",
+    "pa": "ਪੇਕਾ ਘਰ ਇਹ ਦੁਨੀਆ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ਪਹਾੜ ਰੂਹਾਨੀ ਜ਼ਿੰਦਗੀ ਦੀ ਔਖੀ ਚੜ੍ਹਾਈ ਹੈ, ਅਤੇ ਜੀਵ-ਵਹੁਟੀ ਡਰਦੀ ਹੈ ਕਿ ਉਸ ਤੋਂ ਦੁਨੀਆ ਦਾ ਮੋਹ ਛੱਡਿਆ ਨਹੀਂ ਜਾਣਾ।",
+    "en": "The parents' home is this world. By the Darpan, the mountain is the steep climb to a spiritual life, and the soul-bride is afraid she can never give up her love of the world.",
     "facts": [
      {
-      "fact": "to reach the height of spiritual life is like climbing a high fearful mountain; the soul-bride caught in love of her parents' home is afraid the attachment cannot be put away",
+      "fact": "the parents' home is this world",
+      "type": "commentary",
+      "source": "Darpan, Ang 50 (ਪੇਈਅੜੈ—ਪੇਕੇ ਘਰ ਵਿਚ, ਇਸ ਲੋਕ ਵਿਚ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "to reach the height of spiritual life is like climbing a high fearful mountain; the soul-bride caught in love of her parents' home is afraid that love of the world cannot be put away",
       "type": "commentary",
       "source": "Darpan, Ang 63 (ਡੂੰਗਰੁ ਦੇਖਿ ਡਰਾਵਣੋ)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "64.1": [
    {
-    "pa": "ਮੁਕਾਮ: ਟਿਕਾਣਾ, ਪੱਕੇ ਰਹਿਣ ਦੀ ਥਾਂ। ਮੁੱਲਾਂ ਜਾਂ ਫ਼ਕੀਰ ਦਾ ਮੁਕਾਮ ਉਸ ਦਾ ਡੇਰਾ (ਤਕੀਆ) ਹੈ।",
-    "en": "Mukaam: a halting place, a place to settle for good. A mulla's or fakir's mukaam is the place where he sits, his takia.",
+    "pa": "ਮੁਕਾਮ ਦਾ ਅਰਥ ਹੈ ਪੱਕਾ ਟਿਕਾਣਾ। ਮੁੱਲਾਂ ਜਾਂ ਫ਼ਕੀਰ ਦੇ ਡੇਰੇ (ਤਕੀਏ) ਨੂੰ ਵੀ ਮੁਕਾਮ ਕਹਿੰਦੇ ਹਨ। ਇਸ ਸ਼ਬਦ ਵਿੱਚ ਇਹ ਦੋਵੇਂ ਅਰਥ ਹਨ।",
+    "en": "Mukaam means a lasting home. The place where a mulla or a fakir stays (his takia) is called a mukaam too. This hymn uses the word in both senses.",
     "from": [
      0
     ],
     "facts": [
      {
-      "fact": "mukaam is a lasting abode, and a takia",
+      "fact": "mukaam is a lasting abode (ਮੁਕਾਮੁ), and in the mulla's line a takia (ਮੁਕਾਮਿ)",
       "type": "commentary",
       "source": "Darpan, Ang 64 (ਮੁਕਾਮੁ, ਮੁਕਾਮਿ)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "takya: the abode of a fakir",
       "type": "language",
       "source": "Platts, takya",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
    {
     "key": "siddhas"
-   },
-   {
-    "pa": "ਸਿਰ ਤੇ ਲਿਖਿਆ ਲੇਖ: ਦਰਪਣ ਅਨੁਸਾਰ ਮੌਤ ਦਾ ਲੇਖ, ਜੋ ਹਰ ਜੀਵ ਦੇ ਸਿਰ ਤੇ ਹੈ; ਸਿਰਫ਼ ਪ੍ਰਭੂ ਦੇ ਸਿਰ ਤੇ ਨਹੀਂ।",
-    "en": "The writ on the head: by the Darpan, the writ of death, which every being carries and God alone does not.",
-    "facts": [
-     {
-      "fact": "only God can be called lasting, on whose head the writ of death is not",
-      "type": "commentary",
-      "source": "Darpan, Ang 64 (ਜਿਸੁ ਸਿਸਿ ਨ ਹੋਵੀ ਲੇਖੁ)",
-      "check": null
-     }
-    ]
-   },
-   {
-    "pa": "ਆਖ਼ਰੀ ਤੁਕ ਗਿਣਤੀ ਦੱਸਦੀ ਹੈ: ਸਿਰੀਰਾਗ ਵਿੱਚ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੀਆਂ ਅਸਟਪਦੀਆਂ, ਜੋ ਅੰਗ ੫੩ ਤੋਂ ਸ਼ੁਰੂ ਹੋਈਆਂ ਸਨ, ਇੱਥੇ ਪੂਰੀਆਂ ਹੁੰਦੀਆਂ ਹਨ; ਇਹ ਸਤਾਰਾਂ ਹਨ।",
-    "en": "The last line is a count: Guru Nanak Dev Ji's Ashtapadis in Sri Raag, which began on Ang 53, end here, and there are seventeen of them.",
-    "facts": [
-     {
-      "fact": "the seventeen run from 53.1 to 64.1, and the last carries the number 17",
-      "type": "scripture",
-      "source": "guru-granth-sahib 53.1-64.1 (॥੮॥੧੭॥ ਮਹਲੇ ਪਹਿਲੇ ਸਤਾਰਹ ਅਸਟਪਦੀਆ)",
-      "check": null
-     }
-    ]
-   },
-   {
-    "key": "ashtapadi"
-   }
-  ],
-  "64.2": [
-   {
-    "key": "ashtapadi"
    }
   ],
   "66.1": [
    {
-    "pa": "ਪਹਿਲਾਂ ਪੰਛੀ ਜਿੰਦ ਹੈ, ਰੁੱਖ ਸਰੀਰ ਹੈ, ਅਤੇ ਸੱਚ ਦਾ ਚੋਗਾ ਪ੍ਰਭੂ ਦਾ ਨਾਮ ਹੈ। ਅੱਗੇ ਜਾ ਕੇ ਬੰਦਾ ਆਪ ਰੁੱਖ ਹੈ: ਗੁਰਮੁਖ ਹਰਾ ਅਤੇ ਫਲ ਵਾਲਾ, ਮਨਮੁਖ ਸੁੱਕਾ ਹੋਇਆ।",
-    "en": "First the bird is the soul, the tree is the body, and the food it pecks is the Lord's Name. Later the person is the tree: the Gurmukh is green and full of fruit, the manmukh is dry.",
+    "pa": "ਪੰਛੀ ਜੀਵ ਹੈ, ਰੁੱਖ ਸਰੀਰ ਹੈ, ਅਤੇ ਸੱਚ ਦਾ ਚੋਗਾ ਪ੍ਰਭੂ ਦਾ ਨਾਮ ਹੈ। ਅੱਗੇ ਜਾ ਕੇ ਬੰਦਾ ਆਪ ਰੁੱਖ ਹੈ।",
+    "en": "The bird is the soul, the tree is the body, and the food it pecks is the Lord's Name. Further on, the person is the tree.",
     "from": [
      0
     ],
     "facts": [
      {
-      "fact": "the bird is the living being, the tree the body, the feed the Name; then the Gurmukh is a green tree, the manmukhs dried trees without fruit or shade",
+      "fact": "the bird is the living being, the tree the body, the feed the Name",
       "type": "commentary",
       "source": "Darpan, Ang 66 (ਪੰਖੀ ਬਿਰਖਿ ਸੁਹਾਵੜਾ); Faridkot Teeka on the same line",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "then the Gurmukh is a green tree, the manmukhs dried trees without fruit or shade",
+      "type": "commentary",
+      "source": "Darpan, Ang 66 (stanzas 3 and 4)",
+      "check": "confirmed"
      }
     ]
    },
@@ -467,57 +288,100 @@
   ],
   "68.1": [
    {
-    "key": "sahaj"
+    "key": "three-gunas"
    },
    {
-    "key": "three-gunas"
+    "key": "fourth-state"
    }
   ],
   "69.1": [
    {
-    "key": "die-while-living"
+    "key": "dying-while-living"
    },
    {
     "key": "eighty-four-lakh"
    }
   ]
  },
- "dropped": {},
+ "dropped": {
+  "49.2": [
+   {
+    "from": 0,
+    "why": "the meaning says it: 'the healing regimen against (the disease of) birth and death'; the tapped word gives the rest"
+   }
+  ],
+  "50.3": [
+   {
+    "from": 0,
+    "why": "the meaning names each one: 'O body, the bride', 'companion (the soul)', 'O soul-bride'"
+   }
+  ],
+  "53.1": [
+   {
+    "from": 0,
+    "why": "a term whose tapped word meaning (a composition of eight stanzas) is enough, like the other names of forms"
+   },
+   {
+    "from": 1,
+    "why": "the meaning says glory and the Sustainer, and the tapped words give the rest"
+   }
+  ],
+  "54.1": [
+   {
+    "from": 0,
+    "why": "the meaning says '(fast) colour of madder' and the tapped word tells of the root and its fast red dye; the line is of God, not of a lasting love"
+   }
+  ],
+  "58.1": [
+   {
+    "from": 0,
+    "why": "a note on reading a spelling, not context for the verse; the same double vowel stands unexplained elsewhere (ਜੋੁਲਾਹਾ, 67.1)"
+   }
+  ],
+  "61.1": [
+   {
+    "from": 1,
+    "why": "the meaning says it: the body of eight metals, the King's coin, minted in the Shabad, assayed, taken into the treasury"
+   }
+  ]
+ },
  "meaning_fixes": [],
  "new_shared": {
   "goil": {
-   "pa": "ਗੋਇਲ: ਦਰਿਆ ਕੰਢੇ ਦੀ ਹਰੀ ਚਰਾਂਦ, ਜਿੱਥੇ ਸੋਕੇ ਵੇਲੇ ਲੋਕ ਕੁਝ ਦਿਨਾਂ ਲਈ ਡੰਗਰ ਚਾਰਨ ਲੈ ਜਾਂਦੇ ਸਨ। ਉੱਥੇ ਉਹ ਘਰ ਨਹੀਂ ਸਨ ਬਣਾਉਂਦੇ, ਕਿਉਂਕਿ ਛੇਤੀ ਮੁੜਨਾ ਹੁੰਦਾ ਸੀ।",
-   "en": "Goil: the green grassland by a river where herders take their cattle for a few days in a drought. They do not build a house there, because they must soon go home.",
+   "pa": "ਗੋਇਲ: ਦਰਿਆ ਕੰਢੇ ਵਰਗੀ ਹਰੀ ਚਰਾਂਦ, ਜਿੱਥੇ ਲੋਕ ਘਾਹ ਨਾ ਮਿਲਣ ਤੇ ਥੋੜ੍ਹੇ ਦਿਨਾਂ ਲਈ ਡੰਗਰ ਚਾਰਨ ਲੈ ਜਾਂਦੇ ਸਨ। ਉੱਥੇ ਉਹ ਘਰ ਨਹੀਂ ਸਨ ਬਣਾਉਂਦੇ, ਕਿਉਂਕਿ ਛੇਤੀ ਮੁੜਨਾ ਹੁੰਦਾ ਸੀ।",
+   "en": "Goil: green grassland, as by a river, where herders took their cattle for a few days when there was no grass at home. They built no houses there, because they would soon go back.",
    "facts": [
     {
      "fact": "goil is the green place by rivers where people of drought-struck land took cattle to graze",
      "type": "commentary",
-     "source": "Darpan, Ang 50 (ਗੋਇਲਿ ਆਇਆ ਗੋਇਲੀ)",
-     "check": null
+     "source": "Darpan, Ang 50 (ਗੋਇਲ); Santhya, pothi 1, on the same shabad (grassy open country, forests and hills, when grass was scarce)",
+     "check": "corrected",
+     "was": "the footnote had only the river bank and drought; the Santhya tells of other pastures too"
     },
     {
-     "fact": "the herdsman stays a short time and puts up no buildings there",
+     "fact": "the herdsman stays a short time (a few days) and puts up no buildings there",
      "type": "commentary",
      "source": "Faridkot Teeka, Ang 50 (ਗੋਇਲਿ ਆਇਆ ਗੋਇਲੀ); Santhya, pothi 1, on the same shabad",
-     "check": null
+     "check": "confirmed"
     }
    ]
   },
   "muklava": {
-   "pa": "ਮੁਕਲਾਵਾ: ਪਹਿਲਾਂ ਕੁੜੀਆਂ ਦਾ ਵਿਆਹ ਛੋਟੀ ਉਮਰੇ ਹੋ ਜਾਂਦਾ ਸੀ ਅਤੇ ਉਹ ਪੇਕੇ ਹੀ ਰਹਿੰਦੀਆਂ ਸਨ। ਵੱਡੀ ਹੋਣ ਤੇ ਕੁੜੀ ਨੂੰ ਪੱਕੇ ਤੌਰ ਤੇ ਸਹੁਰੇ ਤੋਰਿਆ ਜਾਂਦਾ ਸੀ; ਇਸ ਨੂੰ ਮੁਕਲਾਵਾ ਕਹਿੰਦੇ ਹਨ।",
-   "en": "Muklava: girls were married very young and stayed on with their parents; when they grew up they were sent to the husband's home for good. That sending-off is the muklava.",
+   "pa": "ਮੁਕਲਾਵਾ: ਪਹਿਲਾਂ ਕਈ ਕੁੜੀਆਂ ਦਾ ਵਿਆਹ ਛੋਟੀ ਉਮਰੇ ਹੋ ਜਾਂਦਾ ਸੀ ਅਤੇ ਉਹ ਪੇਕੇ ਹੀ ਰਹਿੰਦੀਆਂ ਸਨ। ਵੱਡੀ ਹੋਣ ਤੇ ਕੁੜੀ ਨੂੰ ਪੱਕੇ ਤੌਰ ਤੇ ਸਹੁਰੇ ਤੋਰਿਆ ਜਾਂਦਾ ਸੀ; ਇਸ ਨੂੰ ਮੁਕਲਾਵਾ ਕਹਿੰਦੇ ਹਨ।",
+   "en": "Muklava: girls were often married very young and stayed on with their parents; when they grew up they were sent to the husband's home for good. That sending-off is the muklava.",
    "facts": [
     {
      "fact": "after the wedding girls stayed at their parents' home; the muklava was held when they came of age, and then they lived with the in-laws",
      "type": "commentary",
      "source": "Santhya, pothi 1, Ang 50 (ਮੁਕਲਾਵਣਹਾਰ)",
-     "check": null
+     "check": "confirmed"
     },
     {
      "fact": "the bride was often a child and stayed with her parents until she grew up",
      "type": "history",
      "source": "https://punjab.global.ucsb.edu/sites/secure.lsit.ucsb.edu.gisp.d7_sp/files/sitefiles/journals/volume11/no2/5_myrvold.pdf ; https://www.sikhiwiki.org/index.php/Muklaawaa",
-     "check": null
+     "check": "corrected",
+     "was": "'girls were married very young', as if all were; the article says the bride was often a child"
     }
    ]
   },
@@ -528,68 +392,8 @@
     {
      "fact": "the parents' home stands for this world and the in-laws' home for the world hereafter",
      "type": "commentary",
-     "source": "Darpan, Ang 50 (ਪੇਈਅੜੈ, ਸਾਹੁਰੜੈ) and Ang 56 (ਪੇਈਐ ਸਾਹੁਰੈ)",
-     "check": null
-    }
-   ]
-  },
-  "ashtapadi": {
-   "pa": "ਅਸਟਪਦੀ: ਅੱਠ ਬੰਦਾਂ ਵਾਲਾ ਸ਼ਬਦ (ਅਸਟ = ਅੱਠ, ਪਦ = ਬੰਦ); ਕਈਆਂ ਵਿੱਚ ਬੰਦ ਵੱਧ ਜਾਂ ਘੱਟ ਵੀ ਹੁੰਦੇ ਹਨ।",
-   "en": "Ashtapadi: a hymn of eight stanzas (asht is eight, pad is a stanza); some have a few more or fewer.",
-   "facts": [
-    {
-     "fact": "asht is eight and pad is a stanza: a hymn of eight stanzas",
-     "type": "commentary",
-     "source": "Darpan, Ang 53 (ਅਸਟਪਦੀ)",
-     "check": null
-    },
-    {
-     "fact": "the number is not always eight",
-     "type": "scripture",
-     "source": "guru-granth-sahib 59.2 and 68.1 (Ashtapadis of ten stanzas)",
-     "check": null
-    }
-   ]
-  },
-  "majith": {
-   "pa": "ਮਜੀਠ: ਇੱਕ ਬੂਟਾ, ਜਿਸ ਦੀ ਜੜ੍ਹ ਤੋਂ ਪੱਕਾ ਲਾਲ ਰੰਗ ਬਣਦਾ ਹੈ, ਜੋ ਧੋਤਿਆਂ ਨਹੀਂ ਉਤਰਦਾ। ਗੁਰਬਾਣੀ ਵਿੱਚ ਇਹ ਪੱਕੇ ਪਿਆਰ ਦੀ ਨਿਸ਼ਾਨੀ ਹੈ।",
-   "en": "Majith (madder): a plant whose root gives a red dye that does not wash out. In Gurbani it stands for a love that lasts.",
-   "facts": [
-    {
-     "fact": "majith is Indian madder",
-     "type": "language",
-     "source": "Monier-Williams, मञ्जिष्ठा (Rubia munjista)",
-     "check": null
-    },
-    {
-     "fact": "majith's colour is fast and never comes off, unlike safflower's",
-     "type": "commentary",
-     "source": "Darpan, Ang 346 (ਰਮਈਏ ਰੰਗੁ ਮਜੀਠ ਕਾ) and Ang 252 (ਗੂੜਾ ਰੰਗ)",
-     "check": null
-    },
-    {
-     "fact": "the red dye comes from the madder root",
-     "type": "history",
-     "source": "https://eclecticlight.co/2025/07/13/the-fleeting-brilliance-of-crimson/ ; https://en.wikipedia.org/wiki/Rose_madder",
-     "check": null
-    }
-   ]
-  },
-  "kasvatti": {
-   "pa": "ਕਸਵੱਟੀ: ਇੱਕ ਕਾਲਾ ਪੱਥਰ, ਜਿਸ ਉੱਤੇ ਸੁਨਿਆਰਾ ਸੋਨਾ ਘਸਾਉਂਦਾ ਹੈ; ਜੋ ਲੀਕ ਪੈਂਦੀ ਹੈ, ਉਸ ਤੋਂ ਪਤਾ ਲੱਗਦਾ ਹੈ ਕਿ ਸੋਨਾ ਖਰਾ ਹੈ ਜਾਂ ਖੋਟਾ।",
-   "en": "Touchstone (kasvatti): a dark stone on which a goldsmith rubs gold; the streak it leaves shows whether the gold is pure.",
-   "facts": [
-    {
-     "fact": "gold is rubbed on the kasvatti to test it",
-     "type": "commentary",
-     "source": "Darpan, Ang 57 (ਕਸਿ ਕਸਵਟੀ ਲਾਈਐ)",
-     "check": null
-    },
-    {
-     "fact": "the streak gold leaves on the dark stone shows its purity",
-     "type": "history",
-     "source": "https://en.wikipedia.org/wiki/Touchstone_(assaying_tool) ; Platts, kasauṭī",
-     "check": null
+     "source": "Darpan, Ang 50 (ਪੇਈਅੜੈ, ਸਾਹੁਰੜੈ) and Ang 56 (ਪੇਈਐ)",
+     "check": "confirmed"
     }
    ]
   },
@@ -601,7 +405,7 @@
      "fact": "the Vedas came out of the four mouths of Brahma as he was thinking how to make the worlds",
      "type": "scripture",
      "source": "bhagavata-purana 3.12.34",
-     "check": null
+     "check": "confirmed"
     }
    ]
   },
@@ -612,137 +416,85 @@
     {
      "fact": "the Siddhas are yogis with miraculous powers, accomplished in yoga",
      "type": "commentary",
-     "source": "Darpan, Ang 64 (ਸਿਧ) and Ang 67 (ਸਿਧ)",
-     "check": null
+     "source": "Darpan, Ang 64 (ਸਿਧ—ਕਰਾਮਾਤੀ ਜੋਗੀ) and Ang 67 (ਸਿਧ—ਜੋਗ-ਸਾਧਨਾਂ ਵਿਚ ਪੁੱਗੇ ਹੋਏ ਜੋਗੀ)",
+     "check": "confirmed"
     },
     {
      "fact": "endowed with supernatural faculties",
      "type": "language",
      "source": "Monier-Williams, सिद्ध",
-     "check": null
-    }
-   ]
-  },
-  "three-gunas": {
-   "pa": "ਮਾਇਆ ਦੇ ਤਿੰਨ ਗੁਣ: ਰਜੋ (ਲਾਲਸਾ ਅਤੇ ਦੌੜ-ਭੱਜ), ਤਮੋ (ਹਨੇਰਾ ਅਤੇ ਅਗਿਆਨ) ਅਤੇ ਸਤੋ (ਨੇਕੀ)। ਸਾਰੀ ਦੁਨੀਆ ਇਹਨਾਂ ਵਿੱਚ ਜਿਉਂਦੀ ਹੈ; ਇਹਨਾਂ ਤਿੰਨਾਂ ਤੋਂ ਉੱਪਰ ਦੀ ਅਵਸਥਾ ਨੂੰ ਚੌਥਾ ਪਦ ਕਹਿੰਦੇ ਹਨ।",
-   "en": "The three qualities of Maya: rajas (desire and running about), tamas (darkness and ignorance) and sattva (goodness). The whole world lives within them; the state above all three is called the fourth state.",
-   "facts": [
-    {
-     "fact": "the three qualities are rajas, tamas and sattva, and the fourth state is past them",
-     "type": "commentary",
-     "source": "Darpan, Ang 68 (ਤ੍ਰੈ ਗੁਣ; ਚਉਥੇ ਪਦ)",
-     "check": null
-    },
-    {
-     "fact": "sattva is goodness, rajas passion and tamas ignorance",
-     "type": "scripture",
-     "source": "bhagavata-purana 1.2.23",
-     "check": null
-    }
-   ]
-  },
-  "eighty-four-lakh": {
-   "pa": "ਚੌਰਾਸੀ ਲੱਖ: ਹਿੰਦੂ ਪਰੰਪਰਾ ਵਿੱਚ ਜੀਵਾਂ ਦੀਆਂ ਜੂਨਾਂ ਦੀ ਗਿਣਤੀ। ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਮਨੁੱਖ ਦਾ ਜਨਮ ਮਿਲਣ ਤੋਂ ਪਹਿਲਾਂ ਜੀਵ ਇਹਨਾਂ ਜੂਨਾਂ ਵਿੱਚ ਭਟਕਦਾ ਹੈ।",
-   "en": "The eighty-four lakh (8.4 million): the number of kinds of living beings in Hindu tradition. The soul is held to wander through them, birth after birth, before it gets a human life.",
-   "facts": [
-    {
-     "fact": "the soul wanders through eighty-four lakh kinds of birth and gets the human birth with difficulty",
-     "type": "commentary",
-     "source": "Darpan, Ang 50 (ਲਖ ਚਉਰਾਸੀਹ) and Ang 69",
-     "check": null
+     "check": "confirmed"
     }
    ]
   },
   "thagauri": {
-   "pa": "ਠਗਉਲੀ: ਧਤੂਰੇ ਵਰਗੀ ਨਸ਼ੇ ਵਾਲੀ ਬੂਟੀ, ਜੋ ਠੱਗ ਰਾਹੀਆਂ ਨੂੰ ਖੁਆ ਕੇ ਬੇਹੋਸ਼ ਕਰ ਦਿੰਦੇ ਸਨ ਅਤੇ ਫਿਰ ਲੁੱਟ ਲੈਂਦੇ ਸਨ।",
+   "pa": "ਠਗਉਲੀ (ਠਗਉਰੀ): ਧਤੂਰੇ ਵਰਗੀ ਨਸ਼ੇ ਵਾਲੀ ਬੂਟੀ, ਜੋ ਠੱਗ ਰਾਹੀਆਂ ਨੂੰ ਖੁਆ ਕੇ ਬੇਹੋਸ਼ ਕਰ ਦਿੰਦੇ ਸਨ ਅਤੇ ਫਿਰ ਲੁੱਟ ਲੈਂਦੇ ਸਨ।",
    "en": "The thugs' drug (thagauri): an herb such as datura that thugs gave to travellers to make them senseless, and then robbed them.",
    "facts": [
     {
-     "fact": "thagauli is an herb such as datura that a thug gives his victim to cheat him",
+     "fact": "an herb such as datura that a thug gives his victim to cheat him",
      "type": "commentary",
      "source": "Darpan, Ang 61 (ਠਗਉਲੀ)",
-     "check": null
+     "check": "confirmed"
+    },
+    {
+     "fact": "thugs gave it to travellers",
+     "type": "commentary",
+     "source": "Darpan, Ang 394 (ਠਗਉਰੀ—ਠਗਮੂਰੀ)",
+     "check": "confirmed"
+    },
+    {
+     "fact": "it made the victim senseless (or killed him), and then he was robbed",
+     "type": "commentary",
+     "source": "Santhya, pothi 2, Ang 61 (ਠਗਉਲੀ)",
+     "check": "confirmed"
     }
    ]
   },
   "karvat": {
-   "pa": "ਕਰਵਤ (ਆਰਾ): ਕਾਸ਼ੀ (ਬਨਾਰਸ) ਦੇ ਇੱਕ ਸ਼ਿਵ ਮੰਦਰ ਵਿੱਚ ਇੱਕ ਆਰਾ ਸੀ, ਜਿਸ ਨਾਲ ਕਈ ਲੋਕ ਮੁਕਤੀ ਦੀ ਆਸ ਵਿੱਚ ਆਪਣਾ ਸਰੀਰ ਚਿਰਵਾ ਲੈਂਦੇ ਸਨ।",
-   "en": "The saw (karvat): at Kashi (Banaras) there was a saw in a Shiva temple, and some people had themselves cut in two by it in the hope of liberation.",
+   "pa": "ਕਰਵਤ (ਆਰਾ): ਦੱਸਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਕਾਸ਼ੀ (ਬਨਾਰਸ) ਦੇ ਇੱਕ ਸ਼ਿਵ ਮੰਦਰ ਵਿੱਚ ਇੱਕ ਆਰਾ ਸੀ, ਜਿਸ ਨਾਲ ਕਈ ਲੋਕ ਮੁਕਤੀ ਦੀ ਆਸ ਵਿੱਚ ਆਪਣਾ ਸਰੀਰ ਚਿਰਵਾ ਲੈਂਦੇ ਸਨ।",
+   "en": "The saw (karvat): by tradition there was a saw in a Shiva temple at Kashi (Banaras), and some people had themselves cut in two by it in the hope of liberation.",
    "facts": [
     {
      "fact": "a saw in the Shiva temple at Banaras by which people had themselves cut to reach Shiva's world",
-     "type": "commentary",
+     "type": "tradition",
      "source": "Darpan, Ang 642 (ਸਿਰਿ ਕਰਵਤ ਧਰਾਏ)",
-     "check": null
+     "check": "confirmed"
     },
     {
-     "fact": "those who wanted liberation were cut in two by the saw at Kashi (and, the Santhya adds, Prayag)",
-     "type": "commentary",
-     "source": "Santhya, pothi 6, Ang 484 (ਕਰਵਤੁ ਭਲਾ)",
-     "check": null
+     "fact": "people had themselves cut in two under the saw at Banaras, believing it gave liberation",
+     "type": "tradition",
+     "source": "Santhya, pothi 2, Ang 62 (ਕਰਵਤੁ) and pothi 6, Ang 484 (ਕਰਵਤੁ ਭਲਾ)",
+     "check": "confirmed"
     },
     {
-     "fact": "the Kashi Karvat temple in Banaras is named after it",
-     "type": "history",
-     "source": "https://en.wikipedia.org/wiki/Shree_Kashi_Karvat_Mandir ; https://nomadiclad.blogspot.com/2018/05/the-suicide-temple-of-varanasi.html (quoting Jonathan Parry and Rana Singh)",
-     "check": null
+     "fact": "the Kashi Karvat temple in Banaras is named after the saw, and is told of as a place where people died by the blade to win liberation",
+     "type": "tradition",
+     "source": "https://en.wikipedia.org/wiki/Shree_Kashi_Karvat_Mandir ; https://nomadiclad.blogspot.com/2018/05/the-suicide-temple-of-varanasi.html (quoting Parry, Justice and Singh)",
+     "check": "corrected",
+     "was": "told as plain history; both pages give it as what is said, and differ on how people died (the saw fell on them, they threw themselves on it, priests killed them), so the footnote now says 'by tradition'"
     }
    ]
   },
   "himalaya-snow": {
-   "pa": "ਬਰਫ਼ ਵਿੱਚ ਸਰੀਰ ਗਾਲਣਾ: ਕਈ ਤਪੱਸਵੀ ਹਿਮਾਲੇ ਵਿੱਚ ਜਾ ਕੇ ਸਰੀਰ ਛੱਡ ਦਿੰਦੇ ਸਨ ਅਤੇ ਇਸ ਨੂੰ ਪਵਿੱਤਰ ਮੌਤ ਮੰਨਦੇ ਸਨ। ਮਹਾਭਾਰਤ ਵਿੱਚ ਪਾਂਡਵ ਵੀ ਅੰਤ ਵੇਲੇ ਹਿਮਾਲੇ ਵੱਲ ਤੁਰੇ ਅਤੇ ਰਾਹ ਵਿੱਚ ਇੱਕ-ਇੱਕ ਕਰ ਕੇ ਡਿੱਗਦੇ ਗਏ।",
-   "en": "Wasting the body away in the snow: some ascetics went into the Himalaya to give up their bodies there, holding it a holy death. In the Mahabharata the Pandavas too set out for the Himalaya at the end, and fell one by one on the way.",
+   "pa": "ਬਰਫ਼ ਵਿੱਚ ਸਰੀਰ ਗਾਲਣਾ: ਕਈ ਤਪੱਸਵੀ ਹਿਮਾਲੇ ਵਿੱਚ ਜਾ ਕੇ ਆਪਣਾ ਸਰੀਰ ਛੱਡ ਦਿੰਦੇ ਸਨ। ਹਿੰਦੂ ਪਰੰਪਰਾ ਵਿੱਚ ਇਸ ਨੂੰ ਪੁੰਨ ਵਾਲੀ ਮੌਤ ਮੰਨਿਆ ਜਾਂਦਾ ਸੀ।",
+   "en": "Wasting the body away in the snow: some ascetics went into the Himalaya to give up their bodies there. In Hindu tradition this was held to be a death that earned merit.",
    "facts": [
-    {
-     "fact": "the Pandavas went past the Himalaya on their last journey and fell one after another; only Yudhishthira walked on",
-     "type": "scripture",
-     "source": "mahabharata 17.2.1-17.2.24",
-     "check": null
-    },
     {
      "fact": "the body wasted in Himalayan snow is named as a penance",
      "type": "commentary",
      "source": "Darpan, Ang 62 (ਹੈਮੰਚਲਿ) and Ang 973 (ਹਿਵਾਲੇ)",
-     "check": null
+     "check": "confirmed"
     },
     {
-     "fact": "ending one's life on the 'great journey' into the Himalaya was an approved religious death",
+     "fact": "ending one's life in the Himalaya (the 'great journey') was an approved religious death; the Ain-i-Akbari lists burying oneself in snow among the deaths Hindus held meritorious, and such deaths were for ascetics",
      "type": "history",
-     "source": "https://jainqq.org/pagetext/Traverses_on_Less_Trodden_Path_of_Indian_Philosophy_and_Religion/001577/177 ; https://www.hindu-blog.com/2025/01/mahaprasthana-in-mahabharata-final.html",
-     "check": null
-    }
-   ]
-  },
-  "sahaj": {
-   "pa": "ਸਹਿਜ: ਮਨ ਦੀ ਉਹ ਸ਼ਾਂਤ ਅਤੇ ਟਿਕੀ ਹੋਈ ਹਾਲਤ, ਜਿਸ ਵਿੱਚ ਮਨ ਡੋਲਦਾ ਨਹੀਂ ਅਤੇ ਪ੍ਰਭੂ ਦਾ ਪਿਆਰ ਬਿਨਾਂ ਜ਼ੋਰ ਲਾਏ ਆਪੇ ਬਣਿਆ ਰਹਿੰਦਾ ਹੈ।",
-   "en": "Sahaj: the calm, steady state of a mind that no longer wavers, in which love of God comes by itself, without force.",
-   "facts": [
-    {
-     "fact": "sahaj is spiritual steadiness and peace of mind",
-     "type": "commentary",
-     "source": "Darpan, Ang 68 (ਸਹਜੁ)",
-     "check": null
-    },
-    {
-     "fact": "sahaja: natural, one's own nature",
-     "type": "language",
-     "source": "Monier-Williams, सहज",
-     "check": null
-    }
-   ]
-  },
-  "die-while-living": {
-   "pa": "ਜੀਉਂਦਿਆਂ ਮਰਨਾ: ਸਰੀਰ ਦੀ ਮੌਤ ਨਹੀਂ, ਸਗੋਂ ਆਪਣੀ ਹਉਮੈ ਅਤੇ ਮਨ-ਮਰਜ਼ੀ ਛੱਡ ਦੇਣੀ।",
-   "en": "To die while living: not the death of the body, but the end of one's self-will and pride (Haumai).",
-   "facts": [
-    {
-     "fact": "to die while living is to give up the self and stop following one's own mind",
-     "type": "commentary",
-     "source": "Darpan, Ang 69 (ਜੀਵਤੁ ਮਰੈ)",
-     "check": null
+     "source": "https://jainqq.org/pagetext/Traverses_on_Less_Trodden_Path_of_Indian_Philosophy_and_Religion/001577/177 and /178 ; https://www.hindu-blog.com/2025/01/mahaprasthana-in-mahabharata-final.html",
+     "check": "corrected",
+     "was": "'a holy death' is now 'a death that earned merit', as the page says; the Pandavas' last journey is taken out, true to the Mahabharata (17.2) but not needed for the line"
     }
    ]
   }
  },
- "checked": false
+ "checked": true
 }
