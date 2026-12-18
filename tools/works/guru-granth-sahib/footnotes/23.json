@@ -472,29 +472,38 @@
   "510.3": [
    {
     "from": 0,
-    "why": "the meaning says it in both languages: a snake-charmer, one who takes out the poison; the rest is how the word is derived"
+    "why": "the meaning says it in both languages: a snake-charmer, one who takes out the poison; the rest is how the word is derived",
+    "en": "Gararu: one who knows the spell that draws out snake venom, named after Garuda, the bird who is the enemy of snakes.",
+    "pa": "ਗਾਰੜੂ: ਸੱਪ ਦਾ ਜ਼ਹਿਰ ਉਤਾਰਨ ਵਾਲਾ ਮੰਤਰ ਜਾਣਨ ਵਾਲਾ; ਇਹ ਨਾਂ ਸੱਪਾਂ ਦੇ ਵੈਰੀ ਪੰਛੀ ਗਰੁੜ ਤੋਂ ਹੈ।"
    }
   ],
   "512.2": [
    {
     "from": 0,
-    "why": "the first line of the meaning says it: one who knows Brahm is the one to be called a Brahmin; the rest is how the word ਬਿੰਦੇ is derived"
+    "why": "the first line of the meaning says it: one who knows Brahm is the one to be called a Brahmin; the rest is how the word ਬਿੰਦੇ is derived",
+    "en": "Binde: knows (Sanskrit vid, to know); by the word's own sense, a Brahmin is one who knows Brahm.",
+    "pa": "ਬਿੰਦੇ: ਜਾਣਦਾ ਹੈ (ਸੰਸਕ੍ਰਿਤ ਵਿਦ੍, ਜਾਣਨਾ); ਬ੍ਰਾਹਮਣ ਦਾ ਅਰਥ ਹੀ ਬ੍ਰਹਮ ਨੂੰ ਜਾਣਨ ਵਾਲਾ ਹੈ।"
    }
   ],
   "513.5": [
    {
     "from": 0,
-    "why": "the meaning says it: the remedy (in Punjabi, the herb) that kills the poison of Maya; the rest explains a word"
+    "why": "the meaning says it: the remedy (in Punjabi, the herb) that kills the poison of Maya; the rest explains a word",
+    "en": "Maaran: in the physicians' usage, the herb that kills a poison such as arsenic (reduces it to ash) and makes it harmless.",
+    "pa": "ਮਾਰਣੁ: ਵੈਦਾਂ ਦੀ ਬੋਲੀ ਵਿੱਚ ਉਹ ਬੂਟੀ ਜੋ ਸੰਖੀਏ ਵਰਗੇ ਜ਼ਹਿਰ ਨੂੰ ਮਾਰ ਕੇ (ਕੁਸ਼ਤਾ ਕਰ ਕੇ) ਬੇਅਸਰ ਕਰ ਦਿੰਦੀ ਹੈ।"
    }
   ],
   "526.2": [
    {
     "from": 0,
-    "why": "grammar only (the Sanskrit case endings), and the meaning already gives their sense: 'by remembering it', 'what by yoga, what by sacrifices'"
+    "why": "grammar only (the Sanskrit case endings), and the meaning already gives their sense: 'by remembering it', 'what by yoga, what by sacrifices'",
+    "en": "Jaidev writes in a language close to Sanskrit, and its case endings decide the sense: jasamarnen is by remembering it, and jogen, jagen, daanen and tapsaa are by yoga, by sacrifice, by charity, by austerity.",
+    "pa": "ਜੈਦੇਵ ਜੀ ਦੀ ਬੋਲੀ ਸੰਸਕ੍ਰਿਤ ਦੇ ਨੇੜੇ ਹੈ, ਅਤੇ ਇਸ ਦੇ ਕਾਰਕ-ਅੰਤ ਅਰਥ ਤੈਅ ਕਰਦੇ ਹਨ: ਜਸਮਰਣੇਨ ਹੈ ਜਿਸ ਦੇ ਸਿਮਰਨ ਨਾਲ, ਅਤੇ ਜੋਗੇਨ, ਜਗੇਨ, ਦਾਨੇਨ, ਤਪਸਾ ਹਨ ਜੋਗ ਨਾਲ, ਜੱਗ ਨਾਲ, ਦਾਨ ਨਾਲ, ਤਪ ਨਾਲ।"
    }
   ]
  },
  "meaning_fixes": [],
  "new_shared": {},
- "checked": true
+ "checked": true,
+ "applied": true
 }

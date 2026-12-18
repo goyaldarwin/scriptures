@@ -345,35 +345,46 @@
   "594.7": [
    {
     "from": 0,
-    "why": "the meaning says it in both languages: 'free of care, at ease, with limbs stretched out'"
+    "why": "the meaning says it in both languages: 'free of care, at ease, with limbs stretched out'",
+    "en": "Nisal: lying at ease, the body loosened and the limbs stretched out; that is, hoping in no one else and fearing no one else.",
+    "pa": "ਨਿਸਲੁ: ਸਰੀਰ ਢਿੱਲਾ ਛੱਡ ਕੇ, ਲੱਤਾਂ ਪਸਾਰ ਕੇ ਬੇਫ਼ਿਕਰ ਪਏ ਰਹਿਣਾ; ਭਾਵ, ਕਿਸੇ ਹੋਰ ਦੀ ਨਾ ਆਸ ਰੱਖਣੀ, ਨਾ ਡਰ।"
    }
   ],
   "604.2": [
    {
     "from": 0,
-    "why": "a grammar point (the ending -ahu), and the meaning already says 'from (every) mouth'"
+    "why": "a grammar point (the ending -ahu), and the meaning already says 'from (every) mouth'",
+    "en": "Muhahu: from the mouth; the ending -ahu means from, as in dhurahu, from the very source.",
+    "pa": "ਮੁਹਾਹੁ: ਮੂੰਹੋਂ; -ਆਹੁ ਅੰਤ ਤੋਂ ਦਾ ਅਰਥ ਦਿੰਦਾ ਹੈ, ਜਿਵੇਂ ਧੁਰਾਹੁ, ਧੁਰ ਤੋਂ।"
    }
   ],
   "608.1": [
    {
     "from": 1,
-    "why": "a point of reading and grammar; the meaning already says 'your gifts that satisfy me'"
+    "why": "a point of reading and grammar; the meaning already says 'your gifts that satisfy me'",
+    "en": "Raja here is not king but a verb: rajan, I am sated.",
+    "pa": "ਰਾਜਾ: ਇੱਥੇ ਇਹ ਬਾਦਸ਼ਾਹ ਨਹੀਂ, ਕਿਰਿਆ ਹੈ: ਰਾਜਾਂ, ਮੈਂ ਰੱਜਦਾ ਹਾਂ।"
    }
   ],
   "597.2": [
    {
     "from": 0,
-    "why": "the meaning says it: 'the sixty-eight places of pilgrimage'; a term whose tapped word meaning is enough (PLAYBOOK §4), as at 8.1 and 347.1"
+    "why": "the meaning says it: 'the sixty-eight places of pilgrimage'; a term whose tapped word meaning is enough (PLAYBOOK §4), as at 8.1 and 347.1",
+    "en": "The sixty-eight places of pilgrimage are the tiraths held most holy in India.",
+    "pa": "ਅਠਾਹਠ ਤੀਰਥ ਭਾਰਤ ਦੇ ਸਭ ਤੋਂ ਪਵਿੱਤਰ ਮੰਨੇ ਜਾਂਦੇ ਤੀਰਥ ਹਨ।"
    }
   ],
   "598.3": [
    {
     "from": 0,
-    "why": "the meaning says it in both languages: 'Sohang (he am I); there is no division (between him and the soul)'. The Faridkot Teeka and the Santhya read the word so; the Darpan alone reads it as ਸੋਹੈ, 'is shining'"
+    "why": "the meaning says it in both languages: 'Sohang (he am I); there is no division (between him and the soul)'. The Faridkot Teeka and the Santhya read the word so; the Darpan alone reads it as ਸੋਹੈ, 'is shining'",
+    "en": "Sohang (so-ham, he am I): the awareness of the one who has merged in God that the soul is not apart from him.",
+    "pa": "ਸੋਹੰ (ਉਹ ਮੈਂ ਹਾਂ): ਪ੍ਰਭੂ ਵਿੱਚ ਲੀਨ ਹੋਏ ਜੀਵ ਦੀ ਇਹ ਸੋਝੀ ਕਿ ਜੀਵਾਤਮਾ ਉਸ ਤੋਂ ਵੱਖਰਾ ਨਹੀਂ।"
    }
   ]
  },
  "meaning_fixes": [],
  "new_shared": {},
- "checked": true
+ "checked": true,
+ "applied": true
 }
