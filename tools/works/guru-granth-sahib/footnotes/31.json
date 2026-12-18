@@ -57,8 +57,8 @@
     ]
    },
    {
-    "pa": "ਸੁੰਨ ਮੰਡਲ: ਮਨ ਦੀ ਉਹ ਸ਼ਾਂਤ ਹਾਲਤ, ਜਿਸ ਵਿੱਚ ਮਾਇਆ ਦਾ ਕੋਈ ਖ਼ਿਆਲ ਨਹੀਂ ਉੱਠਦਾ। ਜੋਗੀਆਂ ਦੇ ਵੱਡੇ ਗੁਰੂਆਂ ਨੂੰ ਨਾਥ ਆਖਦੇ ਹਨ, ਜਿਵੇਂ ਗੋਰਖਨਾਥ।",
-    "en": "The realm of Sunn (emptiness): the still state of mind in which no thought of Maya rises. Nath is the title of the great masters of the yogis, such as Gorakhnath.",
+    "pa": "ਸੁੰਨ ਮੰਡਲ: ਮਨ ਦੀ ਉਹ ਸ਼ਾਂਤ ਹਾਲਤ, ਜਿਸ ਵਿੱਚ ਮਾਇਆ ਦਾ ਕੋਈ ਖ਼ਿਆਲ ਨਹੀਂ ਉੱਠਦਾ।",
+    "en": "The realm of Sunn (emptiness): the still state of mind in which no thought of Maya rises.",
     "from": [
      2
     ],
@@ -67,13 +67,7 @@
       "fact": "sunn mandal is the state where no stirring of Maya arises",
       "type": "commentary",
       "source": "Darpan, Ang 685 (ਸੁੰਨ ਮੰਡਲ)",
-      "check": null
-     },
-     {
-      "fact": "the great masters of the yogis are called Nath, such as Gorakhnath",
-      "type": "tradition",
-      "source": "Darpan, Ang 685; the shared note 'gorakh'",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -100,29 +94,8 @@
   ],
   "687.1": [
    {
-    "pa": "ਦਸ ਪੁਰਬ: ਦਰਪਣ ਅਨੁਸਾਰ ਸਾਲ ਦੇ ਦਸ ਪਵਿੱਤਰ ਦਿਨ, ਜਿਵੇਂ ਮੱਸਿਆ, ਪੂਰਨਮਾਸ਼ੀ, ਸੰਗਰਾਂਦ ਅਤੇ ਸੂਰਜ ਜਾਂ ਚੰਦ ਦਾ ਗ੍ਰਹਿਣ। ਲੋਕ ਇਹਨਾਂ ਦਿਨਾਂ ਤੇ ਤੀਰਥਾਂ ਉੱਤੇ ਨਹਾਉਣ ਜਾਂਦੇ ਹਨ।",
-    "en": "The ten holy days (das purab): by the Darpan, days such as the new moon, the full moon, the first day of the month (sangrand) and the eclipses of the sun and moon. On them people go to bathe at the tiraths.",
-    "from": [
-     1
-    ],
-    "facts": [
-     {
-      "fact": "the ten holy days are the new moon, sangrand, the full moon, a bright-half Sunday, the eclipses of the sun and moon, two eighths and two fourteenths",
-      "type": "commentary",
-      "source": "Darpan, Ang 687 (ਦਸ ਪੁਰਬ)",
-      "check": null
-     },
-     {
-      "fact": "people bathe at tiraths on such days",
-      "type": "tradition",
-      "source": "guru-granth-sahib 687.1; the shared note 'grahan'",
-      "check": null
-     }
-    ]
-   },
-   {
-    "pa": "ਦਸਾਹਰਾ: ਇੱਥੇ ਇਹ ਰਾਵਣ ਵਾਲਾ ਦੁਸਹਿਰਾ ਨਹੀਂ, ਜੇਠ ਮਹੀਨੇ ਦਾ ਗੰਗਾ ਦਸਹਿਰਾ ਹੈ। ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਇਸ ਦਿਨ ਗੰਗਾ ਧਰਤੀ ਉੱਤੇ ਆਈ ਸੀ, ਅਤੇ ਇਸ ਵਿੱਚ ਨਹਾਉਣ ਨਾਲ ਦਸ ਪਾਪ ਲਹਿ ਜਾਂਦੇ ਹਨ।",
-    "en": "Dasahara: here not the Dussehra of Ravan's defeat, but the Ganga Dasahara in the month of Jeth. It is held that the Ganga came down to earth on that day, and that bathing in it then takes away ten sins.",
+    "pa": "ਦਸਾਹਰਾ (ਗੰਗਾ ਦਸਹਿਰਾ): ਰਾਵਣ ਵਾਲਾ ਦੁਸਹਿਰਾ ਨਹੀਂ, ਜੇਠ ਮਹੀਨੇ ਦਾ ਉਹ ਦਿਨ ਜਦੋਂ ਗੰਗਾ ਧਰਤੀ ਉੱਤੇ ਆਈ ਮੰਨੀ ਜਾਂਦੀ ਹੈ। ਕਹਿੰਦੇ ਹਨ ਕਿ ਇਸ ਦਿਨ ਗੰਗਾ ਵਿੱਚ ਨਹਾਉਣ ਨਾਲ ਦਸ ਪਾਪ ਲਹਿ ਜਾਂਦੇ ਹਨ। ਦਸ ਪੁਰਬ ਦਰਪਣ ਅਨੁਸਾਰ ਮੱਸਿਆ, ਪੂਰਨਮਾਸ਼ੀ ਅਤੇ ਗ੍ਰਹਿਣ ਵਰਗੇ ਦਸ ਪਵਿੱਤਰ ਦਿਨ ਹਨ; ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਦਸ ਚੰਗੇ ਸ਼ਗਨ, ਜੋ ਇਸੇ ਇੱਕ ਦਿਨ ਇਕੱਠੇ ਹੁੰਦੇ ਹਨ।",
+    "en": "Dasahara: not the Dussehra of Ravan's defeat, but the day in the month of Jeth when the Ganga is held to have come down to earth. Bathing in it on that day is said to take away ten sins. The ten holy days (das purab) are, by the Darpan, days such as the new moon, the full moon and the eclipses; by the Faridkot Teeka, ten good signs that meet on this one day.",
     "from": [
      1
     ],
@@ -131,13 +104,26 @@
       "fact": "Dasahara here is the tenth of the bright half of Jeth, the Ganga's birthday, the day that takes away ten sins",
       "type": "commentary",
       "source": "Darpan, Ang 687 (ਦਸਾਹਰਾ)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Ganga Dussehra, on the tenth of bright Jyeshtha, marks the Ganga's descent to earth; bathing then is believed to remove ten sins",
       "type": "tradition",
       "source": "https://en.wikipedia.org/wiki/Ganga_Dussehra",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "the ten holy days are the new moon, sangrand, the full moon, a bright-half Sunday, the eclipses of the sun and moon, two eighths and two fourteenths",
+      "type": "commentary",
+      "source": "Darpan, Ang 687 (ਦਸ ਪੁਰਬ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the ten purabs are the month of Jeth, its bright half, the tenth, the Hast nakshatra, Wednesday and five more signs together; bathing then takes away ten sins",
+      "type": "commentary",
+      "source": "Faridkot Teeka, the introduction to the shabad at Ang 687",
+      "check": "corrected",
+      "was": "the ten purabs were given only as the Darpan's ten days; the Teeka's reading, which differs, was left out"
      }
     ]
    },
@@ -153,20 +139,27 @@
   ],
   "688.1": [
    {
-    "pa": "ਦੋ ਰਾਹ: ਦਰਪਣ ਅਨੁਸਾਰ ਇੱਕ ਰਾਹ ਭਗਤੀ ਦਾ ਹੈ ਅਤੇ ਦੂਜਾ ਮਾਇਆ ਦਾ। ਫ਼ਰੀਦਕੋਟ ਵਾਲਾ ਟੀਕਾ ਇਹਨਾਂ ਨੂੰ ਹਿੰਦੂ ਅਤੇ ਮੁਸਲਮਾਨ, ਜਾਂ ਰੱਬ ਨੂੰ ਮੰਨਣ ਵਾਲੇ ਅਤੇ ਨਾ ਮੰਨਣ ਵਾਲੇ, ਵਰਗੇ ਰਾਹ ਸਮਝਦਾ ਹੈ।",
-    "en": "The two paths: by the Darpan, one is the path of devotion and the other of Maya. The Faridkot Teeka takes them as paths such as those of Hindu and Muslim, or of believer and unbeliever.",
+    "pa": "ਦੋ ਰਾਹ: ਦਰਪਣ ਇਹਨਾਂ ਦਾ ਮਤਲਬ ਇੱਕ ਥਾਂ ਭਗਤੀ ਅਤੇ ਮਾਇਆ ਦੱਸਦਾ ਹੈ, ਅਤੇ ਦੂਜੀ ਥਾਂ ਜੰਮਣਾ ਅਤੇ ਮਰਨਾ। ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਇਹ ਹਿੰਦੂ ਅਤੇ ਮੁਸਲਮਾਨ, ਜਾਂ ਰੱਬ ਨੂੰ ਮੰਨਣ ਵਾਲੇ ਅਤੇ ਨਾ ਮੰਨਣ ਵਾਲੇ, ਵਰਗੇ ਵੱਖ-ਵੱਖ ਰਾਹ ਹਨ।",
+    "en": "The two paths: the Darpan explains them in one place as devotion and Maya, in another as birth and death. The Faridkot Teeka takes them as differing ways such as those of Hindu and Muslim, or of believer and unbeliever.",
     "facts": [
      {
       "fact": "the two paths are devotion and Maya",
       "type": "commentary",
-      "source": "Darpan, Ang 688 (ਦੁਇ ਰਾਹ)",
-      "check": null
+      "source": "Darpan, Ang 688 (ਪਦਅਰਥ, ਦੁਇ ਰਾਹ)",
+      "check": "confirmed"
      },
      {
-      "fact": "the two paths are those of gods and demons, Hindu and Muslim, believer and unbeliever and the like",
+      "fact": "the two paths are birth and death",
+      "type": "commentary",
+      "source": "Darpan, Ang 688 (ਅਰਥ, stanza 3)",
+      "check": "corrected",
+      "was": "only the Darpan's word gloss (devotion and Maya) was given, as its one reading; its explanation of the stanza says birth and death"
+     },
+     {
+      "fact": "the paths are those of gods and demons, Hindu and Muslim, believer and unbeliever and the like, in which beings quarrel",
       "type": "commentary",
       "source": "Faridkot Teeka, Ang 688 (ਏਕੁ ਸਾਹਿਬੁ ਦੁਇ ਰਾਹ)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -176,8 +169,8 @@
   ],
   "689.1": [
    {
-    "pa": "ਅੱਕ: ਇੱਕ ਛੋਟਾ ਜੰਗਲੀ ਬੂਟਾ, ਜਿਸ ਦੀ ਛਾਂ ਨਾਂ-ਮਾਤਰ ਹੀ ਹੁੰਦੀ ਹੈ।",
-    "en": "The akk (swallow-wort): a small wild shrub that gives hardly any shade.",
+    "pa": "ਅੱਕ: ਬੰਜਰ ਥਾਂਵਾਂ ਉੱਤੇ ਉੱਗਣ ਵਾਲਾ ਇੱਕ ਜੰਗਲੀ ਬੂਟਾ। ਇੱਥੇ ਇਸ ਦੀ ਛਾਂ ਦਾ ਮਤਲਬ ਹੈ ਨਿਗੂਣੀ ਚੀਜ਼।",
+    "en": "The akk (swallow-wort): a wild shrub that grows on waste land. Here its shade stands for a thing of little worth.",
     "from": [
      0
     ],
@@ -186,13 +179,20 @@
       "fact": "ak is the swallow-wort, Calotropis gigantea",
       "type": "language",
       "source": "platts, āk",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "the shade of the akk stands for what is slight and worthless",
+      "fact": "it is a shrub of waste lands",
+      "type": "language",
+      "source": "https://mpforest.gov.in/MPSBB/virtualherbarium/Home/PlantDetail/140",
+      "check": "corrected",
+      "was": "called a small shrub; the source calls it a large one"
+     },
+     {
+      "fact": "the shade of the akk stands for what is slight and painful",
       "type": "commentary",
       "source": "Faridkot Teeka, Ang 689 (ਧਨੁ ਜੋਬਨੁ ਆਕ ਕੀ ਛਾਇਆ)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -228,14 +228,14 @@
      {
       "fact": "Hanuman, the mighty monkey, serves Rama",
       "type": "scripture",
-      "source": "valmiki-ramayana bala.17.16, yuddha.101.33",
-      "check": null
+      "source": "valmiki-ramayana bala.17.16, yuddha.101.31-yuddha.101.41",
+      "check": "confirmed"
      },
      {
       "fact": "Garuda is the king of birds and Vishnu's mount",
       "type": "scripture",
       "source": "bhagavata-purana 8.4.26; valmiki-ramayana yuddha.50.36",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -257,14 +257,14 @@
      {
       "fact": "Kabir left Banaras late in life and settled at Magahar, to remove the belief",
       "type": "commentary",
-      "source": "Darpan, Ang 326 (ਨੋਟ); guru-granth-sahib 326.2",
-      "check": null
+      "source": "Darpan, Ang 326 (ਨੋਟ); Darpan, the life of Kabir before his hymns (ਮਗਹਰ)",
+      "check": "confirmed"
      },
      {
       "fact": "he died at Magahar, to dispel the belief about dying there",
       "type": "tradition",
       "source": "https://sknagar.nic.in/?p=20800",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -301,13 +301,13 @@
       "fact": "no one is seen to be as long-lived as Markandeya",
       "type": "scripture",
       "source": "mahabharata 3.188.2-3.188.3; bhagavata-purana 12.8.2",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "he spent his whole life in a hut of straw",
       "type": "commentary",
       "source": "Darpan, Ang 692 (ਮਾਰਕੰਡੇ)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -316,30 +316,6 @@
     "from": [
      1
     ]
-   },
-   {
-    "pa": "ਛਤਰ: ਰਾਜੇ ਦੇ ਸਿਰ ਉੱਤੇ ਤਾਣੀ ਜਾਂਦੀ ਛਤਰੀ, ਰਾਜ ਦੀ ਨਿਸ਼ਾਨੀ। ਜੋਜਨ ਚਾਰ ਕੋਹ ਦਾ ਹੁੰਦਾ ਹੈ, ਇਸ ਲਈ ਬਾਰਾਂ ਜੋਜਨ ਅਠਤਾਲੀ ਕੋਹ ਹੋਏ; ਦਰਪਣ ਅਨੁਸਾਰ ਉਹਨਾਂ ਦੀ ਫ਼ੌਜ ਇੰਨੀ ਥਾਂ ਵਿੱਚ ਫੈਲੀ ਹੋਈ ਸੀ।",
-    "en": "The canopy (chhatar) is the umbrella held over a king, the sign of his rule. A jojan is four kos, so twelve make forty-eight kos; by the Darpan their army was spread over that much ground.",
-    "from": [
-     1
-    ],
-    "facts": [
-     {
-      "fact": "a jojan is four kos, twelve jojans forty-eight; the canopy's reach means the spread of the army",
-      "type": "commentary",
-      "source": "Darpan, Ang 693 (ਜੋਜਨ, ਛਤ੍ਰੁ ਚਲੈ ਥਾ)",
-      "check": null
-     },
-     {
-      "fact": "chhattra is the parasol, an ensign of royal power",
-      "type": "language",
-      "source": "monier-williams, chattra",
-      "check": null
-     }
-    ]
-   },
-   {
-    "key": "ravan"
    },
    {
     "pa": "ਦੁਰਬਾਸਾ: ਛੇਤੀ ਗੁੱਸੇ ਹੋ ਕੇ ਸਰਾਪ ਦੇਣ ਵਾਲਾ ਰਿਸ਼ੀ। ਕਥਾ ਹੈ ਕਿ ਜਾਦਵਾਂ (ਕ੍ਰਿਸ਼ਨ ਜੀ ਦੇ ਖ਼ਾਨਦਾਨ) ਦੇ ਮੁੰਡੇ ਇੱਕ ਮੁੰਡੇ ਨੂੰ ਗਰਭਵਤੀ ਔਰਤ ਬਣਾ ਕੇ ਲਿਆਏ ਅਤੇ ਮਖ਼ੌਲ ਵਿੱਚ ਪੁੱਛਿਆ ਕਿ ਇਹ ਕੀ ਜੰਮੇਗੀ। ਸਰਾਪ ਲੱਗਾ, ਅਤੇ ਸਾਰੇ ਜਾਦਵ ਆਪਸ ਵਿੱਚ ਲੜ ਕੇ ਮਰ ਗਏ।",
@@ -352,44 +328,24 @@
       "fact": "the Yadav youths put the trick to Durbasa, who was quick to curse, and he cursed the clan",
       "type": "commentary",
       "source": "Darpan, Ang 693 (ਦੁਰਬਾਸਾ); Faridkot Teeka on the same shabad",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the sages, Durvasas named among them, were mocked with Samba dressed as a pregnant woman, and cursed the clan",
       "type": "scripture",
-      "source": "bhagavata-purana 11.1.12-11.1.16; mahabharata 16.1.16-16.1.22 names other sages",
-      "check": null
+      "source": "bhagavata-purana 11.1.12-11.1.16",
+      "check": "confirmed"
      },
      {
       "fact": "the Yadavs killed one another in a drunken fight",
       "type": "scripture",
       "source": "bhagavata-purana 11.30.12-11.30.19",
-      "check": null
-     }
-    ]
-   }
-  ],
-  "693.1": [
-   {
-    "pa": "ਜੋਗ ਅਨੁਸਾਰ ਸਰੀਰ ਵਿੱਚ ਬਹੱਤਰ ਹਜ਼ਾਰ ਨਾੜੀਆਂ ਹਨ। ਸਾਰੀਆਂ ਨੂੰ ਅੰਮ੍ਰਿਤ ਨਾਲ ਭਰਨ ਦਾ ਮਤਲਬ ਹੈ ਕਿ ਨਾਮ ਰਗ-ਰਗ ਵਿੱਚ ਵੱਸ ਗਿਆ।",
-    "en": "In yoga the body is held to have seventy-two thousand channels (nadis). To fill them all with Amrit means that the Name has come to live in every vein.",
-    "from": [
-     0
-    ],
-    "facts": [
-     {
-      "fact": "sattar doi is the seventy-two thousand nadis; the sense is that every vein is filled with the Name's Amrit",
-      "type": "commentary",
-      "source": "Darpan, Ang 693 (ਸਤਰਿ ਦੋਇ)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "693.2": [
-   {
-    "key": "deer-bell"
-   },
    {
     "key": "chakvi",
     "from": [
@@ -426,54 +382,34 @@
    },
    {
     "key": "jootha"
-   },
-   {
-    "key": "four-sources",
-    "from": [
-     1
-    ]
    }
   ],
   "695.1": [
    {
-    "pa": "ਚੰਦ ਦਾ ਦਾਗ਼: ਦਰਪਣ ਅਨੁਸਾਰ ਕਥਾ ਹੈ ਕਿ ਗੋਤਮ ਰਿਸ਼ੀ ਦੀ ਪਤਨੀ ਅਹੱਲਿਆ ਦੇ ਮਾਮਲੇ ਵਿੱਚ ਚੰਦ ਨੇ ਮਾੜਾ ਕੰਮ ਕੀਤਾ, ਅਤੇ ਰਿਸ਼ੀ ਨੇ ਉਸ ਨੂੰ ਦਾਗ਼ ਲਾ ਦਿੱਤਾ। ਕ੍ਰਿਸ਼ਨ ਜੀ, ਜਿਨ੍ਹਾਂ ਨੂੰ ਵਿਸ਼ਨੂੰ ਦਾ ਅਵਤਾਰ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ, ਚੰਦ ਦੇ ਖ਼ਾਨਦਾਨ ਵਿੱਚ ਜੰਮੇ ਸਨ।",
-    "en": "The moon's stain: by the Darpan, the story is that the moon did wrong in the matter of the sage Gautam's wife, Ahalya, and the sage put the stain on it. Krishna, held to be Vishnu's avatar, was born in the moon's line.",
+    "pa": "ਚੰਦ ਦਾ ਦਾਗ਼: ਪੁਰਾਣੀ ਕਥਾ ਹੈ ਕਿ ਇੰਦਰ ਨੇ ਗੌਤਮ ਰਿਸ਼ੀ ਦੀ ਪਤਨੀ ਅਹੱਲਿਆ ਨਾਲ ਮਾੜਾ ਕੰਮ ਕੀਤਾ ਅਤੇ ਚੰਦ ਨੇ ਉਸ ਦੀ ਮਦਦ ਕੀਤੀ; ਦਰਪਣ ਅਨੁਸਾਰ ਗੌਤਮ ਨੇ ਚੰਦ ਨੂੰ ਦਾਗ਼ ਲਾ ਦਿੱਤਾ। ਕ੍ਰਿਸ਼ਨ ਜੀ, ਜਿਨ੍ਹਾਂ ਨੂੰ ਵਿਸ਼ਨੂੰ ਦਾ ਅਵਤਾਰ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ, ਚੰਦ ਦੇ ਖ਼ਾਨਦਾਨ ਵਿੱਚ ਜੰਮੇ ਸਨ।",
+    "en": "The moon's stain: the old story is that Indra wronged Ahalya, the wife of the sage Gautam, and the moon helped him; by the Darpan, Gautam put the stain on it. Krishna, held to be Vishnu's avatar, was born in the moon's line.",
     "from": [
      0
     ],
     "facts": [
      {
+      "fact": "the moon's misdeed was to help Indra reach Ahalya, the wife of Gautam",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 695 (ਕਰਮ ਕਰਿ ਕਲੰਕੁ)",
+      "check": "corrected",
+      "was": "'the moon did wrong in the matter of Ahalya' did not say what it did"
+     },
+     {
       "fact": "Gautam marked the moon with a stain in the matter of his wife Ahalya",
       "type": "commentary",
-      "source": "Darpan, Ang 695 (note 1); Faridkot Teeka, Ang 695",
-      "check": null
+      "source": "Darpan, Ang 695 (ਜ਼ਰੂਰੀ ਨੋਟ, 1)",
+      "check": "confirmed"
      },
      {
       "fact": "Vishnu was born as Krishna in the moon's line",
       "type": "commentary",
-      "source": "Darpan, Ang 695",
-      "check": null
-     }
-    ]
-   },
-   {
-    "pa": "ਅਰੁਣ: ਸੂਰਜ ਦਾ ਰੱਥ ਚਲਾਉਣ ਵਾਲਾ ਅਤੇ ਗਰੁੜ ਦਾ ਵੱਡਾ ਭਰਾ। ਮਹਾਭਾਰਤ ਦੀ ਕਥਾ ਵਿੱਚ ਮਾਂ ਨੇ ਕਾਹਲੀ ਵਿੱਚ ਉਸ ਦਾ ਅੰਡਾ ਸਮੇਂ ਤੋਂ ਪਹਿਲਾਂ ਭੰਨ ਦਿੱਤਾ, ਇਸ ਲਈ ਉਸ ਦਾ ਸਰੀਰ ਅਧੂਰਾ ਰਹਿ ਗਿਆ।",
-    "en": "Arun: the driver of the sun's chariot, and Garur's elder brother. In the Mahabharata's story his mother, in her haste, broke his egg too soon, and so his body was left unfinished.",
-    "from": [
-     0
-    ],
-    "facts": [
-     {
-      "fact": "Aruna came from an egg his mother broke too soon, with his limbs unfinished, and became the sun's charioteer",
-      "type": "scripture",
-      "source": "mahabharata 1.16.19-1.16.23, 1.31.34",
-      "check": null
-     },
-     {
-      "fact": "he was Garur's elder brother and lame from birth",
-      "type": "commentary",
-      "source": "Darpan, Ang 695 (ਅਰੁਣ)",
-      "check": null
+      "source": "Darpan and Faridkot Teeka, Ang 695",
+      "check": "confirmed"
      }
     ]
    },
@@ -487,20 +423,20 @@
      {
       "fact": "Shiva's form Bhairava cut off Brahma's fifth head",
       "type": "scripture",
-      "source": "shiva-purana 3.8.52-3.8.53",
-      "check": null
+      "source": "shiva-purana 3.8.39, 3.8.52-3.8.53",
+      "check": "confirmed"
      },
      {
       "fact": "the skull did not leave his hand anywhere until it fell at Kapalamochana in Kashi",
       "type": "scripture",
-      "source": "shiva-purana 3.9.56-3.9.60",
-      "check": null
+      "source": "shiva-purana 3.9.2-3.9.4, 3.9.56-3.9.59",
+      "check": "confirmed"
      },
      {
       "fact": "this is the story the line refers to",
       "type": "commentary",
       "source": "Darpan, Ang 695 (ਕਪਾਲੁ)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -511,29 +447,17 @@
     ]
    },
    {
-    "pa": "ਹਨੂਮਾਨ: ਰਾਮਾਇਣ ਵਿੱਚ ਉਸ ਨੇ ਲੰਕਾ ਸਾੜੀ ਅਤੇ ਜ਼ਖ਼ਮੀ ਲਛਮਣ ਲਈ ਬੂਟੀ ਲਿਆਂਦੀ। ਕਹਿੰਦੇ ਹਨ ਕਿ ਰਾਮ ਜੀ ਦੀ ਇੰਨੀ ਸੇਵਾ ਕਰ ਕੇ ਵੀ ਉਸ ਨੂੰ ਪਹਿਨਣ ਲਈ ਸਿਰਫ਼ ਇੱਕ ਛੋਟੀ ਜਿਹੀ ਕੱਛ ਹੀ ਮਿਲੀ।",
-    "en": "Hanuman: in the Ramayana he burned Lanka and brought the herb for the wounded Lachhman. It is said that for all his service to Ram he still had only a small loincloth to wear.",
+    "pa": "ਇਹ ਤੁਕਾਂ ਹਨੂਮਾਨ ਬਾਰੇ ਹਨ। ਕਹਿੰਦੇ ਹਨ ਕਿ ਰਾਮ ਜੀ ਦੀ ਇੰਨੀ ਸੇਵਾ ਕਰ ਕੇ ਵੀ ਉਸ ਨੂੰ ਪਹਿਨਣ ਲਈ ਸਿਰਫ਼ ਇੱਕ ਛੋਟੀ ਜਿਹੀ ਕੱਛ ਹੀ ਮਿਲੀ।",
+    "en": "These lines are about Hanuman. It is said that for all his service to Ram he still got only a small loincloth to wear.",
     "from": [
      0
     ],
     "facts": [
      {
-      "fact": "Hanuman burned Lanka",
-      "type": "scripture",
-      "source": "valmiki-ramayana sundara.54.30, sundara.54.47",
-      "check": null
-     },
-     {
-      "fact": "Hanuman was sent for the healing herb for the wounded Lakshmana",
-      "type": "scripture",
-      "source": "valmiki-ramayana yuddha.101.33-yuddha.101.36",
-      "check": null
-     },
-     {
       "fact": "for all his service he got only a small loincloth",
       "type": "tradition",
-      "source": "Darpan, Ang 695 (note 4); Faridkot Teeka, Ang 695",
-      "check": null
+      "source": "Darpan, Ang 695 (ਜ਼ਰੂਰੀ ਨੋਟ, 4); Faridkot Teeka, Ang 695 (ਕਛਉਟੀ)",
+      "check": "confirmed"
      }
     ]
    }
@@ -547,16 +471,22 @@
     ],
     "facts": [
      {
-      "fact": "Kamala is a name of Lakshmi, Vishnu's wife",
+      "fact": "Kamala is a name of Lakshmi",
       "type": "language",
       "source": "monier-williams, kamalā",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "kamla pati, Lakshmi's husband, is here the Lord",
       "type": "commentary",
-      "source": "Faridkot Teeka and Darpan, Ang 695 (ਕਮਲਾ ਪਤੀ)",
-      "check": null
+      "source": "Darpan (ਕਮਲਾਪਤੀ) and Faridkot Teeka, Ang 695",
+      "check": "confirmed"
+     },
+     {
+      "fact": "in the Puranas Kamala's husband is Vishnu",
+      "type": "scripture",
+      "source": "shiva-purana 3.9.8",
+      "check": "confirmed"
      }
     ]
    }
@@ -573,13 +503,13 @@
       "fact": "Jangams are wandering yogis who worship Shiva and tie peacock feathers on their heads",
       "type": "commentary",
       "source": "Darpan, Ang 695 (ਜੰਗਮ)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "they carry a bell which they keep ringing",
       "type": "language",
-      "source": "platts, jangam",
-      "check": null
+      "source": "platts, jangam; Darpan, Ang 513 (ਜੰਗਮ)",
+      "check": "confirmed"
      }
     ]
    }
@@ -604,23 +534,11 @@
     "from": [
      1
     ]
-   },
-   {
-    "key": "saakat",
-    "from": [
-     0
-    ]
    }
   ],
   "698.2": [
    {
     "key": "madhusudan",
-    "from": [
-     1
-    ]
-   },
-   {
-    "key": "madho",
     "from": [
      1
     ]
@@ -638,13 +556,13 @@
       "fact": "ghoomar is dancing by whirling round and round",
       "type": "commentary",
       "source": "Darpan, Ang 698 (ਘੂਮਰਿ)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "it is a folk dance performed mostly by women, who whirl in and out of a wide circle",
       "type": "tradition",
-      "source": "https://en.wikipedia.org/wiki/Ghoomar ; https://rooftopapp.com/art-wiki/ghoomar",
-      "check": null
+      "source": "https://en.wikipedia.org/wiki/Ghoomar",
+      "check": "confirmed"
      }
     ]
    }
@@ -666,53 +584,32 @@
       "fact": "chaturanga is an army of elephants, chariots, horses and foot",
       "type": "commentary",
       "source": "Darpan, Ang 700 (ਚਤੁਰਾਂਗਾ); monier-williams, catur-aṅga",
-      "check": null
-     }
-    ]
-   }
-  ],
-  "700.2": [
-   {
-    "pa": "ਸੁਹਾਗਣ: ਉਹ ਔਰਤ ਜਿਸ ਦਾ ਪਤੀ ਜੀਉਂਦਾ ਹੋਵੇ। ਇੱਥੇ ਸੁਹਾਗਣਾਂ ਉਹ ਹਨ ਜਿਨ੍ਹਾਂ ਨੂੰ ਪਤੀ-ਪ੍ਰਭੂ ਮਿਲ ਚੁੱਕਾ ਹੈ, ਇਸ ਲਈ ਉਹਨਾਂ ਤੋਂ ਉਸ ਦਾ ਪਤਾ ਪੁੱਛਿਆ ਜਾ ਰਿਹਾ ਹੈ।",
-    "en": "Happy soul-bride (suhagan): a suhagan is a woman whose husband is living. Here they are those who have already met the Husband, God, and so they are asked about him.",
-    "from": [
-     1
-    ],
-    "facts": [
-     {
-      "fact": "suhagan is a woman whose husband is living",
-      "type": "language",
-      "source": "Darpan, Ang 90 (ਸੁਹਾਗਣਿ)",
-      "check": null
-     },
-     {
-      "fact": "here the suhagans are those who have met God",
-      "type": "commentary",
-      "source": "Darpan, Ang 700",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "701.2": [
    {
-    "pa": "ਅਜਰੁ ਜਰਾ: ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਅਜਰ ਉਹ ਕਰਾਮਾਤੀ ਤਾਕਤਾਂ ਹਨ ਜਿਨ੍ਹਾਂ ਨੂੰ ਪਚਾਉਣਾ ਔਖਾ ਹੈ; ਉਹਨਾਂ ਨੂੰ ਜਰਨਾ ਹੈ ਵਿਖਾਵਾ ਨਾ ਕਰਨਾ। ਦਰਪਣ ਅਨੁਸਾਰ ਇਹ ਮਨ ਦੀ ਉਹ ਉੱਚੀ ਹਾਲਤ ਹੈ ਜੋ ਕਦੇ ਬੁੱਢੀ ਨਹੀਂ ਹੁੰਦੀ।",
-    "en": "Bearing the unbearable (ajar jara): by the Faridkot Teeka, the unbearable is miraculous powers, which are hard to contain; to bear them is not to show them off. By the Darpan it is a high state of mind that never grows old.",
+    "pa": "ਅਜਰੁ ਜਰਾ: ਦਰਪਣ ਅਨੁਸਾਰ ਇਸ ਦਾ ਮਤਲਬ ਹੈ ਮਨ ਦੀ ਉਸ ਉੱਚੀ ਹਾਲਤ ਨੂੰ ਪਾ ਲੈਣਾ ਜੋ ਕਦੇ ਬੁੱਢੀ ਨਹੀਂ ਹੁੰਦੀ। ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਇਸ ਦਾ ਮਤਲਬ ਹੈ ਕਰਾਮਾਤੀ ਤਾਕਤਾਂ ਨੂੰ ਆਪਣੇ ਅੰਦਰ ਜਰ ਲੈਣਾ, ਜਾਂ ਕਾਮ ਵਰਗੇ ਵਿਕਾਰਾਂ ਨੂੰ ਰੋਕ ਲੈਣਾ।",
+    "en": "Bearing the unbearable (ajar jara): by the Darpan this is to have reached a high state of mind that never grows old. By the Faridkot Teeka it is to contain miraculous powers within oneself, or to hold back lust and the other vices.",
     "from": [
      0
     ],
     "facts": [
      {
-      "fact": "ajar is the powers and miracles, which he has borne (or he has held back lust and the rest)",
+      "fact": "ajar is the spiritual state that old age cannot touch, and jara is to have reached it",
       "type": "commentary",
-      "source": "Faridkot Teeka, Ang 701 (ਅਜਰੁ ਜਰਾ)",
-      "check": null
+      "source": "Darpan, Ang 701 (ਅਜਰੁ, ਜਰਾ)",
+      "check": "corrected",
+      "was": "jara (has reached it) was left out"
      },
      {
-      "fact": "ajar is the spiritual state that old age cannot touch",
+      "fact": "ajar is the powers and miracles, which he has borne; or he has held back lust and the rest",
       "type": "commentary",
-      "source": "Darpan, Ang 701 (ਅਜਰੁ)",
-      "check": null
+      "source": "Faridkot Teeka, Ang 701 (ਅਜਰੁ ਜਰਾ)",
+      "check": "corrected",
+      "was": "'to bear them is not to show them off' is not in the Teeka; its second reading was left out"
      }
     ]
    }
@@ -737,9 +634,6 @@
     "from": [
      0
     ]
-   },
-   {
-    "key": "palla"
    }
   ],
   "702.3": [
@@ -825,10 +719,32 @@
    {
     "from": 0,
     "why": "a name of a form whose tapped word meaning is enough; no line needs it (dropped at 53.1 too)"
+   },
+   {
+    "from": 1,
+    "why": "the meaning already says 'happy soul-brides', and the lines show they are the ones who know the Beloved"
+   }
+  ],
+  "693.1": [
+   {
+    "from": 0,
+    "why": "the meaning already says each: the ten (senses), the five (passions), the seventy-two (thousand channels of the body)"
+   }
+  ],
+  "694.4": [
+   {
+    "from": 1,
+    "why": "a list of terms the tapped words explain; the meaning gives the Puranas, the places of pilgrimage, the sources of life and the food offered"
+   }
+  ],
+  "698.1": [
+   {
+    "from": 0,
+    "why": "the meaning already says it: 'the Saakats (those who have turned from God)'"
    }
   ]
  },
  "meaning_fixes": [],
  "new_shared": {},
- "checked": false
+ "checked": true
 }

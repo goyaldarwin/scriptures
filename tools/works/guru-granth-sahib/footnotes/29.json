@@ -577,19 +577,25 @@
   "657.1": [
    {
     "from": 0,
-    "why": "on a sung syllable (ਹੋ) that the meaning leaves out: how the line is sung, no story or custom the reader needs"
+    "why": "on a sung syllable (ਹੋ) that the meaning leaves out: how the line is sung, no story or custom the reader needs",
+    "en": "Ho, sung at the end of the lines, is a call that carries the tune; it is not rendered.",
+    "pa": "ਹੋ, ਜੋ ਤੁਕਾਂ ਦੇ ਅਖ਼ੀਰ ਵਿੱਚ ਗਾਇਆ ਜਾਂਦਾ ਹੈ, ਸੁਰ ਨੂੰ ਨਿਭਾਉਣ ਵਾਲਾ ਸੱਦ ਹੈ; ਇਸ ਦਾ ਅਰਥ ਨਹੀਂ ਲਿਖਿਆ ਗਿਆ।"
    }
   ],
   "637.1": [
    {
     "from": 0,
-    "why": "terms whose tapped word meaning is enough: riddhis and siddhis (the same was dropped at 10.2 and 495.1)"
+    "why": "terms whose tapped word meaning is enough: riddhis and siddhis (the same was dropped at 10.2 and 495.1)",
+    "en": "Riddhis and siddhis: wealth and the miraculous powers of yoga.",
+    "pa": "ਰਿੱਧੀਆਂ ਸਿੱਧੀਆਂ: ਧਨ-ਪਦਾਰਥ ਅਤੇ ਜੋਗ ਦੀਆਂ ਕਰਾਮਾਤੀ ਸ਼ਕਤੀਆਂ।"
    }
   ],
   "640.1": [
    {
     "from": 0,
-    "why": "the meaning already shows it: 'O Beloved' where God is spoken to, 'O dear one' where a listener is (the same was dropped at 431.2 and 634.2)"
+    "why": "the meaning already shows it: 'O Beloved' where God is spoken to, 'O dear one' where a listener is (the same was dropped at 431.2 and 634.2)",
+    "en": "In the Rahao and in the lines that speak to God as you, O Beloved addresses God; in the other lines, as the Darpan reads them, O dear one addresses the listener.",
+    "pa": "ਰਹਾਉ ਵਿੱਚ ਅਤੇ ਜਿਨ੍ਹਾਂ ਤੁਕਾਂ ਵਿੱਚ ਪ੍ਰਭੂ ਨੂੰ ਤੂੰ ਕਹਿ ਕੇ ਗੱਲ ਕੀਤੀ ਗਈ ਹੈ, ਉੱਥੇ ਹੇ ਪਿਆਰੇ! ਪ੍ਰਭੂ ਨੂੰ ਸੰਬੋਧਨ ਹੈ; ਬਾਕੀ ਤੁਕਾਂ ਵਿੱਚ, ਦਰਪਣ ਅਨੁਸਾਰ, ਇਹ ਸੁਣਨ ਵਾਲੇ ਨੂੰ ਸੰਬੋਧਨ ਹੈ।"
    }
   ]
  },
@@ -614,5 +620,6 @@
   }
  ],
  "new_shared": {},
- "checked": true
+ "checked": true,
+ "applied": true
 }

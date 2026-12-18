@@ -1,0 +1,533 @@
+{
+ "notes": {
+  "770.1": [
+   {
+    "key": "unstruck-sound",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "771.1": [
+   {
+    "key": "murari"
+   }
+  ],
+  "772.1": [
+   {
+    "key": "unstruck-sound"
+   }
+  ],
+  "773.1": [
+   {
+    "pa": "ਕੁੜਮ: ਲਾੜੇ ਅਤੇ ਲਾੜੀ ਦੇ ਪਿਉ ਇੱਕ ਦੂਜੇ ਦੇ ਕੁੜਮ ਲੱਗਦੇ ਹਨ। ਕੁੜਮਾਈ (ਮੰਗਣੀ) ਵੇਲੇ ਰਿਸ਼ਤਾ ਪੱਕਾ ਹੁੰਦਾ ਹੈ। ਇੱਥੇ ਗੁਰੂ ਨੂੰ ਕੁੜਮ ਕਿਹਾ ਹੈ, ਕਿਉਂਕਿ ਉਹ ਜਿੰਦ ਦਾ ਰਿਸ਼ਤਾ ਪ੍ਰਭੂ ਨਾਲ ਜੋੜਦਾ ਹੈ।",
+    "en": "Kurham: the father of the bride and the father of the groom are each other's kurham. At the betrothal (kurmai) the match is settled. Here the Guru is called the kurham, because he joins the soul-bride to the Lord.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "kurham (kuram) is the co-father-in-law: what the two fathers are to each other",
+      "type": "language",
+      "source": "https://kaikki.org/dictionary/Punjabi/meaning/ਕ/ਕੁ/ਕੁੜਮ.html",
+      "check": null
+     },
+     {
+      "fact": "here the Guru is called kurham because he unites the soul-bride and the Lord",
+      "type": "commentary",
+      "source": "Shabdarth (SGPC 1936-41), Ang 773, note 7; Darpan, Ang 773 (ਕੁੜਮੁ)",
+      "check": null
+     },
+     {
+      "fact": "kurmai is the engagement, before the wedding",
+      "type": "history",
+      "source": "https://sikhri.org/inspiration/kurmai-a-sacred-sikh-engagement ; Shabdarth (SGPC 1936-41), Ang 773, note 8 (ਨਾਤਾ ਕਰਨ ਲਈ)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "773.2": [
+   {
+    "pa": "ਲਾਵਾਂ: ਸਿੱਖ ਵਿਆਹ (ਅਨੰਦ ਕਾਰਜ) ਵਿੱਚ ਇਹ ਚਾਰ ਲਾਵਾਂ ਪੜ੍ਹੀਆਂ ਅਤੇ ਗਾਈਆਂ ਜਾਂਦੀਆਂ ਹਨ। ਹਰ ਲਾਂਵ ਨਾਲ ਲਾੜਾ-ਲਾੜੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਦੇ ਦੁਆਲੇ ਇੱਕ ਫੇਰਾ ਲੈਂਦੇ ਹਨ। ਸ਼ਬਦ ਵਿੱਚ ਚਾਰ ਲਾਵਾਂ ਜਿੰਦ ਦੇ ਆਪਣੇ ਪਤੀ, ਪ੍ਰਭੂ, ਨਾਲ ਮਿਲਣ ਦੇ ਚਾਰ ਪੜਾਅ ਹਨ।",
+    "en": "The lavan: these four are read and sung at a Sikh wedding (Anand Karaj), and with each lav the couple walk once round Guru Granth Sahib. In the hymn the four lavan are four stages in the soul-bride's union with her Husband, the Lord.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "at the Sikh wedding each of the four stanzas is read and then sung while the couple walk once round Guru Granth Sahib",
+      "type": "history",
+      "source": "https://smarthistory.org/?p=56241 ; https://en.wikipedia.org/wiki/Laavaan",
+      "check": null
+     },
+     {
+      "fact": "each lav is a stage of the soul's wedding with the Husband Lord",
+      "type": "commentary",
+      "source": "Darpan, Ang 773-774; Faridkot Teeka, Ang 773 (the lavan as a picture of four stages, ਚਾਰ ਭੂਮਕਾ)",
+      "check": null
+     }
+    ]
+   },
+   {
+    "pa": "ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਵੇਦ ਬ੍ਰਹਮਾ ਦੇਵਤੇ ਦੇ ਮੂੰਹਾਂ ਵਿੱਚੋਂ ਨਿਕਲੇ। ਸਿਮ੍ਰਿਤੀਆਂ ਹਿੰਦੂ ਧਰਮ ਦੀਆਂ ਉਹ ਕਿਤਾਬਾਂ ਹਨ ਜਿਨ੍ਹਾਂ ਵਿੱਚ ਕਾਨੂੰਨ ਅਤੇ ਰਹਿਣ-ਸਹਿਣ ਦੇ ਨਿਯਮ ਹਨ।",
+    "en": "The Vedas are held to have come from the mouths of the god Brahma. The Simritis are the Hindu books of law and right conduct.",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "the four Vedas came from Brahma's mouths",
+      "type": "scripture",
+      "source": "bhagavata-purana 3.12.34-3.12.37",
+      "check": null
+     },
+     {
+      "fact": "the Smritis are the books of law and conduct",
+      "type": "language",
+      "source": "Monier-Williams, स्मृति",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "unstruck-sound"
+   }
+  ],
+  "775.1": [
+   {
+    "key": "dying-while-living"
+   }
+  ],
+  "777.1": [
+   {
+    "key": "kasumbha"
+   },
+   {
+    "key": "cowrie"
+   },
+   {
+    "key": "dying-while-living"
+   }
+  ],
+  "777.2": [
+   {
+    "key": "unstruck-sound"
+   },
+   {
+    "key": "peke-sahure",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "778.1": [
+   {
+    "key": "unstruck-sound"
+   }
+  ],
+  "780.1": [
+   {
+    "key": "murari"
+   }
+  ],
+  "780.2": [
+   {
+    "key": "unstruck-sound"
+   }
+  ],
+  "781.1": [
+   {
+    "pa": "ਸ਼ਬਦਾਰਥ ਅਨੁਸਾਰ ਇਹ ਅੰਮ੍ਰਿਤਸਰ ਦਾ ਹਰਿਮੰਦਰ ਸਾਹਿਬ ਹੈ, ਜੋ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੇ ਬਣਵਾਇਆ; ਇਸ ਦੀ ਨੀਂਹ 1588 ਵਿੱਚ ਰੱਖੀ ਗਈ ਮੰਨੀ ਜਾਂਦੀ ਹੈ। ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਵਿੱਚ ਇਸ ਦਾ ਅਰਥ ਸਤਸੰਗ ਵੀ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ਹਰੀ ਦਾ ਮੰਦਰ ਮਨੁੱਖ ਦਾ ਸਰੀਰ ਹੈ।",
+    "en": "By the Shabdarth this is the Harimandir Sahib at Amritsar, which Guru Arjan Dev Ji built; its foundation is held to have been laid in 1588. The Faridkot Teeka takes it to mean the Satsang as well. By the Darpan the Lord's temple is the human body.",
+    "facts": [
+     {
+      "fact": "the hymn is about the Harimandir Sahib at Amritsar",
+      "type": "commentary",
+      "source": "Shabdarth (SGPC 2009), vol. 3, Ang 781, the footnote to the hymn (ocr line 8767) and note 16",
+      "check": null
+     },
+     {
+      "fact": "the temple is the Satsang, or the visible Harimandir",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 781 (ਹਰਿ ਜਪੇ ਹਰਿ ਮੰਦਰੁ ਸਾਜਿਆ)",
+      "check": null
+     },
+     {
+      "fact": "the temple is the human body",
+      "type": "commentary",
+      "source": "Darpan, Ang 781 (ਅਰਥ, stanza 1)",
+      "check": null
+     },
+     {
+      "fact": "Guru Arjan Dev Ji built the Harimandir; its foundation was laid in December 1588",
+      "type": "history",
+      "source": "https://eos.learnpunjabi.org/HARIMANDAR%20.html ; https://sgpc.net/sri-harmandir-sahib-2/",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "unstruck-sound"
+   }
+  ],
+  "783.1": [
+   {
+    "pa": "ਸ਼ਬਦਾਰਥ ਅਨੁਸਾਰ ਇਹ ਨਗਰ ਅੰਮ੍ਰਿਤਸਰ ਹੈ, ਜੋ ਗੁਰੂ ਰਾਮਦਾਸ ਜੀ ਨੇ ਵਸਾਇਆ ਸੀ। ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਵਿੱਚ ਇਸ ਦਾ ਅਰਥ ਸਤਸੰਗ ਵੀ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ਇਹ ਮਨੁੱਖ ਦਾ ਸਰੀਰ ਹੈ, ਜਿਸ ਵਿੱਚ ਪ੍ਰਭੂ ਵੱਸਦਾ ਹੈ।",
+    "en": "By the Shabdarth this city is Amritsar, which Guru Ram Das Ji founded. The Faridkot Teeka takes it to mean the Satsang as well. By the Darpan it is the human body, in which God dwells.",
+    "facts": [
+     {
+      "fact": "the city is Amritsar, and the hymn was spoken at its settling",
+      "type": "commentary",
+      "source": "Shabdarth (SGPC 2009), vol. 3, Ang 783, note 1 and the footnote to the hymn",
+      "check": null
+     },
+     {
+      "fact": "the city is Amritsar or the Satsang",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 783 (ਘਰ ਮੰਦਰ ਹਟਨਾਲੇ; ਜਿਨਿ ਏਹੁ ਥਾਨੁ ਸੁਹਾਇਆ)",
+      "check": null
+     },
+     {
+      "fact": "the city is the body, made ready for God to dwell in",
+      "type": "commentary",
+      "source": "Darpan, Ang 783 (ਨਗਰੁ—(ਸਰੀਰ-) ਸ਼ਹਰ)",
+      "check": null
+     },
+     {
+      "fact": "Guru Ram Das Ji founded Amritsar",
+      "type": "history",
+      "source": "https://en.wikipedia.org/wiki/Amritsar ; https://sgpc.net/sri-harmandir-sahib-2/",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "unstruck-sound"
+   }
+  ],
+  "783.2": [
+   {
+    "pa": "ਸ਼ਬਦਾਰਥ ਅਨੁਸਾਰ ਇਹ ਸ਼ਬਦ ਅੰਮ੍ਰਿਤਸਰ ਦਾ ਸਰੋਵਰ ਤਿਆਰ ਹੋਣ ਤੇ ਧੰਨਵਾਦ ਵਜੋਂ ਉਚਾਰਿਆ ਗਿਆ। ਸਰੋਵਰ ਦਾ ਕੰਮ ਗੁਰੂ ਰਾਮਦਾਸ ਜੀ ਨੇ ਸ਼ੁਰੂ ਕਰਾਇਆ ਅਤੇ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੇ ਪੂਰਾ ਕਰਾਇਆ। ਦਰਪਣ ਅਨੁਸਾਰ ਤਾਲ ਸੰਤਾਂ ਦਾ ਹਿਰਦਾ ਹੈ ਅਤੇ ਅੰਮ੍ਰਿਤ ਵਰਗਾ ਪਾਣੀ ਪ੍ਰਭੂ ਦਾ ਨਾਮ।",
+    "en": "By the Shabdarth this hymn was spoken in thanks when the pool at Amritsar was finished. Guru Ram Das Ji began the pool and Guru Arjan Dev Ji completed it. By the Darpan the pool is the heart of the Sants, and the Amrit water is God's Name.",
+    "facts": [
+     {
+      "fact": "the hymn was spoken in thanks when the pool of Amritsar was ready",
+      "type": "commentary",
+      "source": "Shabdarth (SGPC 2009), vol. 3, Ang 783, the footnote to the hymn (ਇਹ ਸ਼ਬਦ ਸ੍ਰੀ ਅੰਮ੍ਰਿਤ-ਸਰੋਵਰ ਦੇ ਤਿਆਰ ਹੋਣ ਤੇ); the Faridkot Teeka, Ang 783, also ties it to the digging of the pool",
+      "check": null
+     },
+     {
+      "fact": "the pool is the heart of the Sants and the water the Name",
+      "type": "commentary",
+      "source": "Darpan, Ang 783 (ਤਾਲੁ—(ਸੰਤ ਜਨਾਂ ਦਾ ਹਿਰਦਾ-) ਤਾਲਾਬ)",
+      "check": null
+     },
+     {
+      "fact": "Guru Ram Das Ji began the pool and Guru Arjan Dev Ji completed it",
+      "type": "history",
+      "source": "https://eos.learnpunjabi.org/HARIMANDAR%20.html ; https://sgpc.net/?p=312",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "784.1": [
+   {
+    "key": "four-padarath",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "785.1": [
+   {
+    "key": "vaar"
+   },
+   {
+    "key": "suha"
+   }
+  ],
+  "785.2": [
+   {
+    "key": "suha"
+   }
+  ],
+  "785.4": [
+   {
+    "key": "suha"
+   }
+  ],
+  "785.5": [
+   {
+    "key": "suha"
+   }
+  ],
+  "786.2": [
+   {
+    "key": "suha"
+   }
+  ],
+  "786.3": [
+   {
+    "key": "suha"
+   }
+  ],
+  "786.5": [
+   {
+    "key": "suha"
+   },
+   {
+    "key": "peke-sahure"
+   }
+  ],
+  "786.6": [
+   {
+    "key": "suha"
+   }
+  ],
+  "786.8": [
+   {
+    "key": "suha"
+   }
+  ],
+  "787.1": [
+   {
+    "key": "suha"
+   }
+  ],
+  "787.3": [
+   {
+    "key": "sati",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "787.4": [
+   {
+    "key": "sati"
+   }
+  ],
+  "787.5": [
+   {
+    "key": "sati"
+   }
+  ],
+  "788.4": [
+   {
+    "pa": "ਪਾਨ ਦਾ ਬੀੜਾ: ਮਸਾਲੇ ਪਾ ਕੇ ਲਪੇਟਿਆ ਪਾਨ ਦਾ ਪੱਤਾ। ਵਿਆਹੀ ਔਰਤ ਪਤੀ ਲਈ ਸੁਰਮੇ, ਫੁੱਲਾਂ ਤੇ ਗਹਿਣਿਆਂ ਨਾਲ ਸ਼ਿੰਗਾਰ ਕਰਦੀ ਤਾਂ ਪਾਨ ਵੀ ਚੱਬਦੀ ਸੀ।",
+    "en": "Betel (paan): a leaf chewed with spices. A wife who adorned herself for her husband with kohl, flowers and ornaments chewed paan too.",
+    "facts": [
+     {
+      "fact": "ਤਬੋਲ / ਤੰਬੋਲ is paan; a wife's adornment is of kohl, flowers and paan",
+      "type": "commentary",
+      "source": "Darpan, Ang 788 (word note on ਤਬੋਲ, and the meaning of ਕਾਜਲ ਫੂਲ ਤੰਬੋਲ ਰਸੁ)",
+      "check": null
+     },
+     {
+      "fact": "a folded paan is named with ornaments among the adornments for the Husband",
+      "type": "commentary",
+      "source": "Darpan, Ang 400 (ਤੰਬੋਲਾ)",
+      "check": null
+     },
+     {
+      "fact": "betel: an aromatic leaf chewed with areca-nut, catechu and spices",
+      "type": "language",
+      "source": "Monier-Williams, ताम्बूल",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "788.5": [
+   {
+    "pa": "ਪਾਨ ਦਾ ਬੀੜਾ: ਮਸਾਲੇ ਪਾ ਕੇ ਲਪੇਟਿਆ ਪਾਨ ਦਾ ਪੱਤਾ। ਵਿਆਹੀ ਔਰਤ ਪਤੀ ਲਈ ਸੁਰਮੇ, ਫੁੱਲਾਂ ਤੇ ਗਹਿਣਿਆਂ ਨਾਲ ਸ਼ਿੰਗਾਰ ਕਰਦੀ ਤਾਂ ਪਾਨ ਵੀ ਚੱਬਦੀ ਸੀ।",
+    "en": "Betel (paan): a leaf chewed with spices. A wife who adorned herself for her husband with kohl, flowers and ornaments chewed paan too.",
+    "facts": [
+     {
+      "fact": "ਤਬੋਲ / ਤੰਬੋਲ is paan; a wife's adornment is of kohl, flowers and paan",
+      "type": "commentary",
+      "source": "Darpan, Ang 788 (word note on ਤਬੋਲ, and the meaning of ਕਾਜਲ ਫੂਲ ਤੰਬੋਲ ਰਸੁ)",
+      "check": null
+     },
+     {
+      "fact": "a folded paan is named with ornaments among the adornments for the Husband",
+      "type": "commentary",
+      "source": "Darpan, Ang 400 (ਤੰਬੋਲਾ)",
+      "check": null
+     },
+     {
+      "fact": "betel: an aromatic leaf chewed with areca-nut, catechu and spices",
+      "type": "language",
+      "source": "Monier-Williams, ताम्बूल",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "788.7": [
+   {
+    "key": "murari"
+   }
+  ],
+  "788.9": [
+   {
+    "pa": "ਦਰਪਣ ਅਨੁਸਾਰ ਮੋਤੀ ਸੋਹਣੇ ਚਿੱਟੇ ਦੰਦ ਹਨ ਅਤੇ ਰਤਨ ਅੱਖਾਂ। ਬੁਢਾਪਾ ਆਉਣ ਤੇ ਦੰਦ ਡਿੱਗ ਪੈਂਦੇ ਹਨ ਅਤੇ ਨਜ਼ਰ ਘਟ ਜਾਂਦੀ ਹੈ।",
+    "en": "By the Darpan the pearls are fine white teeth and the jewels are the eyes. When old age comes, the teeth fall out and the sight grows weak.",
+    "facts": [
+     {
+      "fact": "the pearls are the teeth and the jewels the eyes, whose enemy is old age",
+      "type": "commentary",
+      "source": "Darpan, Ang 788 (ਮੋਤੀ—ਭਾਵ, ਦੰਦ । ਰਤਨੁ—ਭਾਵ, ਅੱਖਾਂ)",
+      "check": null
+     },
+     {
+      "fact": "in old age the teeth fall out and the eyes lose their light",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 788 (its second reading of ਉਜਲ ਮੋਤੀ)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "789.2": [
+   {
+    "pa": "ਦਰਪਣ ਅਨੁਸਾਰ ਸਰੀਰ ਨੂੰ ਸਾੜਨਾ ਸਰੀਰ ਦਾ ਮੋਹ ਮੁਕਾਉਣਾ ਹੈ; ਨੀਵਾਂ ਤਲਾਅ ਡਿੱਗਿਆ ਹੋਇਆ ਮਨ ਹੈ ਅਤੇ ਪਰਾਲੀ ਪਾਪ। ਤਲਾਅ ਵਿੱਚੋਂ ਘਾਹ-ਫੂਸ ਨਾਲੋ-ਨਾਲ ਨਾ ਕੱਢੀਏ ਤਾਂ ਪਿੱਛੋਂ ਸਾਫ਼ ਕਰਨਾ ਔਖਾ ਹੋ ਜਾਂਦਾ ਹੈ।",
+    "en": "By the Darpan, to burn the body is to end one's attachment to it; the low-lying pond is the fallen mind, and the straw is sins. If the straw and grass are not cleared from a pond as they fall, it is hard to clean it later.",
+    "facts": [
+     {
+      "fact": "to burn the body is to end attachment to it; the straw is sins, the low pond the fallen heart",
+      "type": "commentary",
+      "source": "Darpan, Ang 789 (ਤਨੁ, ਪਰਾਲਿ, ਨਿਵੰਧੈ ਤਾਲਿ)",
+      "check": null
+     },
+     {
+      "fact": "grass and straw gather in a pond, and if not taken out as they fall the cleaning is hard later",
+      "type": "commentary",
+      "source": "Shabdarth (SGPC 1936-41), Ang 789, note 7",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "789.5": [
+   {
+    "pa": "ਇਹ ਤਸਵੀਰ ਉਸ ਨੌਕਰ ਦੀ ਹੈ ਜੋ ਕਮਾਈ ਦੀ ਥੈਲੀ ਲਿਆ ਕੇ ਮਾਲਕ ਅੱਗੇ ਰੱਖਦਾ ਹੈ, ਅਤੇ ਖੋਟੇ-ਖਰੇ ਰੁਪਏ ਪਰਖੇ ਜਾਂਦੇ ਹਨ। ਦਰਪਣ ਅਨੁਸਾਰ ਥੈਲੀ ਬੰਦੇ ਦੇ ਕੀਤੇ ਕੰਮ ਹਨ, ਚੰਗੇ ਵੀ ਤੇ ਮੰਦੇ ਵੀ।",
+    "en": "The picture is of a servant who brings in the bag of money he has earned and sets it before his master, where the false coins are sorted from the good. By the Darpan the bag is a person's deeds, good and bad.",
+    "facts": [
+     {
+      "fact": "a master's servant brings in the bag of rupees, and the false and good ones are tested before the master; the bag is the store of one's deeds, good and bad",
+      "type": "commentary",
+      "source": "Darpan, Ang 789 (ਬਦਰਾ, and the meaning)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "789.6": [
+   {
+    "pa": "ਤੂੰਬੜੀ: ਕੱਦੂ ਵਰਗਾ ਕੌੜਾ ਫਲ, ਜਿਸ ਨੂੰ ਸੁਕਾ ਕੇ ਸਾਧੂ ਪਾਣੀ ਦਾ ਭਾਂਡਾ ਬਣਾਉਂਦੇ ਸਨ। ਬਾਹਰੋਂ ਜਿੰਨਾ ਮਰਜ਼ੀ ਧੋਵੋ, ਅੰਦਰਲੀ ਕੁੜੱਤਣ ਨਹੀਂ ਜਾਂਦੀ। ਤਨ ਦੇ ਚੋਰ ਕਾਮ, ਕ੍ਰੋਧ ਵਰਗੇ ਵਿਕਾਰ ਹਨ।",
+    "en": "The gourd (toombri): a bitter fruit of the pumpkin kind, which holy men dried and made into a water pot. However much it is washed outside, the bitterness inside does not go. The thieves in the body are lust, anger and the other vices.",
+    "facts": [
+     {
+      "fact": "the poison inside the gourd is its bitterness, which washing the outside leaves there",
+      "type": "commentary",
+      "source": "Darpan, Ang 789 (ਵਿਸੁ … ਕੌੜੱਤਣ) and Ang 656 (ਲਉਕੀ—ਤੂੰਬੀ); Faridkot Teeka, Ang 789",
+      "check": null
+     },
+     {
+      "fact": "the thieves are lust and the other vices",
+      "type": "commentary",
+      "source": "Darpan, Ang 789 (ਚੋਰ—ਕਾਮਾਦਿਕ ਚੋਰ)",
+      "check": null
+     },
+     {
+      "fact": "the toombi is the fruit of a kaddu (pumpkin, gourd)",
+      "type": "commentary",
+      "source": "Shabdarth (SGPC 1936-41), ocr line 174805 (ਤੂੰਬੀ (ਕੱਦੂ ਦਾ ਫਲ))",
+      "check": null
+     },
+     {
+      "fact": "ascetics used a gourd vessel, the tumari; the water pot (kamandal) was made of a dry gourd",
+      "type": "history",
+      "source": "https://vishvasa.github.io/AgamaH/AryaH/hinduism/sAmya-vaiShamye/articles/lochtefeld_hinduism-encyclopedia/entries/T/Tumari ; https://en.wikipedia.org/wiki/Kamandal",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "789.8": [
+   {
+    "pa": "ਦੋ ਦੀਵੇ ਸੂਰਜ ਅਤੇ ਚੰਦ ਹਨ; ਚੌਦਾਂ ਬਜ਼ਾਰ ਚੌਦਾਂ ਲੋਕ ਹਨ।",
+    "en": "The two lamps are the sun and the moon; the fourteen markets are the fourteen worlds.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the two lamps are the sun and the moon, the fourteen markets the fourteen worlds",
+      "type": "commentary",
+      "source": "Darpan, Ang 789 (ਦੁਇ … ਚਉਦਹ); Faridkot Teeka, Ang 789",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "fourteen-worlds"
+   }
+  ]
+ },
+ "dropped": {
+  "772.1": [
+   {
+    "from": 0,
+    "why": "it explains the closing figures that count the Chhants, not anything the verse says (dropped at 440.1 and 547.2 for the same reason)"
+   }
+  ],
+  "773.2": [
+   {
+    "from": 2,
+    "why": "it explains how our meaning treats the sung words Bal Ram Jio, not something the verse takes for granted (as at 435.14, 537.3)"
+   }
+  ],
+  "776.2": [
+   {
+    "from": 0,
+    "why": "it explains how our meaning treats the sung refrain, not something the verse takes for granted (as at 435.14, 537.3)"
+   },
+   {
+    "from": 1,
+    "why": "it explains the closing figures that count the Chhants, not anything the verse says (dropped at 440.1 and 547.2 for the same reason)"
+   }
+  ]
+ },
+ "meaning_fixes": [],
+ "new_shared": {
+  "suha": {
+   "pa": "ਸੂਹਾ: ਕਸੁੰਭੇ ਦੇ ਫੁੱਲ ਦਾ ਸ਼ੋਖ਼ ਲਾਲ ਰੰਗ, ਜੋ ਛੇਤੀ ਲਹਿ ਜਾਂਦਾ ਹੈ। ਸੂਹੀ ਦੀ ਵਾਰ ਵਿੱਚ ਸੂਹੇ ਵੇਸ ਵਾਲੀ ਉਹ ਜਿੰਦ ਹੈ ਜੋ ਮਾਇਆ ਦੇ ਥੋੜ੍ਹੇ ਦਿਨਾਂ ਦੇ ਸੁਖ ਵਿੱਚ ਖੁੱਭੀ ਹੋਈ ਹੈ। ਪੱਕਾ ਲਾਲ ਰੰਗ ਮਜੀਠ ਦਾ ਹੈ; ਉਹ ਪ੍ਰਭੂ ਦਾ ਪਿਆਰ ਹੈ।",
+   "en": "Bright red (suha): the showy red of the safflower, which soon fades. In the Vaar of Suhi the bride dressed in it is a soul taken up with the short-lived pleasures of Maya. The red that lasts is that of madder (majith), which is the love of God.",
+   "facts": [
+    {
+     "fact": "suha is the showy red of the safflower (kasumbha), and the bride in it is lost in the world's fine things",
+     "type": "commentary",
+     "source": "Darpan, Ang 785 (ਸੂਹਾ—ਚੁਹਚੁਹਾ ਰੰਗ ਜਿਵੇਂ ਕਸੁੰਭੇ ਦਾ) and the meaning of the first salok",
+     "check": null
+    },
+    {
+     "fact": "it soon fades",
+     "type": "scripture",
+     "source": "guru-granth-sahib 786.3 (ਇਸੁ ਲਹਦੇ ਬਿਲਮ ਨ ਹੋਵਈ); Darpan, Ang 786",
+     "check": null
+    },
+    {
+     "fact": "the lasting colour is madder's, that of the Name and of God's praise",
+     "type": "commentary",
+     "source": "Darpan, Ang 786 (on 786.2 and 786.6)",
+     "check": null
+    }
+   ]
+  }
+ },
+ "checked": false
+}

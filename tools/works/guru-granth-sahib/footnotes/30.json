@@ -425,69 +425,93 @@
   "660.1": [
    {
     "from": 0,
-    "why": "the name of a form; the tapped word gives it (hymns of four stanzas)"
+    "why": "the name of a form; the tapped word gives it (hymns of four stanzas)",
+    "en": "Chaupade (chau, four; pad, stanza): hymns of four stanzas.",
+    "pa": "ਚਉਪਦੇ (ਚਉ, ਚਾਰ; ਪਦ, ਬੰਦ): ਚਾਰ ਬੰਦਾਂ ਵਾਲੇ ਸ਼ਬਦ।"
    },
    {
     "from": 1,
-    "why": "that each stanza has its own Rahao is seen in the text itself and changes nothing in the sense (as at 81.1)"
+    "why": "that each stanza has its own Rahao is seen in the text itself and changes nothing in the sense (as at 81.1)",
+    "en": "Each of the four stanzas of this shabad is followed by a Rahao line of its own.",
+    "pa": "ਇਸ ਸ਼ਬਦ ਦੇ ਚਾਰੇ ਬੰਦਾਂ ਵਿੱਚੋਂ ਹਰ ਇੱਕ ਨਾਲ ਰਹਾਉ ਦੀ ਤੁਕ ਆਉਂਦੀ ਹੈ।"
    }
   ],
   "661.2": [
    {
     "from": 0,
-    "why": "a general term; the tapped word gives it (a divided mind, set on another beside God)"
+    "why": "a general term; the tapped word gives it (a divided mind, set on another beside God)",
+    "en": "Dubidha (duality): the divided mind, which loves another besides God.",
+    "pa": "ਦੁਬਿਧਾ: ਦੋ-ਚਿੱਤਾ ਮਨ, ਜੋ ਪ੍ਰਭੂ ਤੋਂ ਬਿਨਾਂ ਹੋਰ ਨੂੰ ਵੀ ਪਿਆਰ ਕਰਦਾ ਹੈ।"
    }
   ],
   "662.3": [
    {
     "from": 3,
-    "why": "the meaning says it: 'the eight (works of grammar)'; which eight they are is not needed for the line"
+    "why": "the meaning says it: 'the eight (works of grammar)'; which eight they are is not needed for the line",
+    "en": "The eight (asht saaj): works of grammar; by the Faridkot Teeka the eight grammars composed by the rishis, by the Darpan works such as Panini's Ashtadhyayi (eight chapters).",
+    "pa": "ਅੱਠ (ਅਸਟ ਸਾਜ): ਵਿਆਕਰਨ ਦੇ ਗ੍ਰੰਥ; ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਰਿਸ਼ੀਆਂ ਦੇ ਰਚੇ ਅੱਠ ਵਿਆਕਰਨ, ਦਰਪਣ ਅਨੁਸਾਰ ਪਾਣਿਨੀ ਦੀ ਅਸ਼ਟਾਧਿਆਈ (ਅੱਠ ਅਧਿਆਇ) ਵਰਗੇ ਗ੍ਰੰਥ।"
    },
    {
     "from": 1,
-    "why": "the meaning says 'lotus posture', and the tapped word gives it; how the feet are placed is not needed for the line"
+    "why": "the meaning says 'lotus posture', and the tapped word gives it; how the feet are placed is not needed for the line",
+    "en": "Padam asan: the lotus posture of yoga, sitting cross-legged with each foot upon the opposite thigh.",
+    "pa": "ਪਦਮ ਆਸਣ: ਜੋਗ ਦਾ ਕਮਲ ਆਸਣ, ਚੌਂਕੜੀ ਮਾਰ ਕੇ ਹਰ ਪੈਰ ਦੂਜੇ ਪੱਟ ਉੱਤੇ ਰੱਖ ਕੇ ਬੈਠਣਾ।"
    }
   ],
   "664.1": [
    {
     "from": 0,
-    "why": "a term of the Gurus' teaching whose word meaning, tapped, is enough (the brief names Naam, Maya and Hukam; Haumai is of the same kind), and the verse turns on nothing more"
+    "why": "a term of the Gurus' teaching whose word meaning, tapped, is enough (the brief names Naam, Maya and Hukam; Haumai is of the same kind), and the verse turns on nothing more",
+    "en": "Haumai (I-am-ness): the sense of a self apart from God.",
+    "pa": "ਹਉਮੈ (ਮੈਂ-ਪਨ): ਪ੍ਰਭੂ ਤੋਂ ਵੱਖਰੀ ਹੋਂਦ ਦਾ ਭਾਵ।"
    }
   ],
   "665.3": [
    {
     "from": 0,
-    "why": "no source says it of this shabad: the Darpan here has only ਵੈਰਾਗ ਵਿਚ (the sources at 29.2 speak of that shabad); the tapped word is enough"
+    "why": "no source says it of this shabad: the Darpan here has only ਵੈਰਾਗ ਵਿਚ (the sources at 29.2 speak of that shabad); the tapped word is enough",
+    "en": "Bairag: in Gurbani often a loving longing for the Lord, not only renunciation of the world.",
+    "pa": "ਬੈਰਾਗੁ: ਗੁਰਬਾਣੀ ਵਿੱਚ ਅਕਸਰ ਪ੍ਰਭੂ ਲਈ ਪ੍ਰੇਮ-ਭਰੀ ਲਗਨ, ਨਾ ਕਿ ਕੇਵਲ ਸੰਸਾਰ ਦਾ ਤਿਆਗ।"
    }
   ],
   "668.2": [
    {
     "from": 1,
-    "why": "the meaning says it in both languages: 'the moon of Shiv, the auspicious One'"
+    "why": "the meaning says it in both languages: 'the moon of Shiv, the auspicious One'",
+    "en": "Shiv here means the auspicious One, the giver of good, not the god Shiva.",
+    "pa": "ਸਿਵ: ਇੱਥੇ ਕਲਿਆਣ-ਸਰੂਪ, ਸੁਖਾਂ ਦਾ ਦਾਤਾ ਪ੍ਰਭੂ, ਦੇਵਤਾ ਸ਼ਿਵ ਨਹੀਂ।"
    }
   ],
   "668.3": [
    {
     "from": 1,
-    "why": "the meaning says it: 'the nine (grammars) and the six (Shastras)'"
+    "why": "the meaning says it: 'the nine (grammars) and the six (Shastras)'",
+    "en": "The nine and the six: by the Darpan and the Shabdarth, the nine Sanskrit grammars and the six Shastras (schools of philosophy).",
+    "pa": "ਨੌਂ ਅਤੇ ਛੇ: ਦਰਪਣ ਅਤੇ ਸ਼ਬਦਾਰਥ ਅਨੁਸਾਰ ਸੰਸਕ੍ਰਿਤ ਦੇ ਨੌਂ ਵਿਆਕਰਣ ਅਤੇ ਛੇ ਸ਼ਾਸਤਰ (ਦਰਸ਼ਨ)।"
    }
   ],
   "675.1": [
    {
     "from": 0,
-    "why": "the meaning says 'the very banner (Ketu) of pain', as the Shabdarth reads it, and the tapped word gives it; the planet or comet is not needed for the line"
+    "why": "the meaning says 'the very banner (Ketu) of pain', as the Shabdarth reads it, and the tapped word gives it; the planet or comet is not needed for the line",
+    "en": "Ketu: a banner; it is also the name of an ill-omened planet of astrology.",
+    "pa": "ਕੇਤੁ: ਝੰਡਾ; ਇਹ ਜੋਤਿਸ਼ ਦੇ ਇੱਕ ਅਸ਼ੁਭ ਗ੍ਰਹਿ ਦਾ ਨਾਂ ਵੀ ਹੈ।"
    }
   ],
   "679.2": [
    {
     "from": 0,
-    "why": "the name of a form; the tapped word gives it (hymns of two stanzas)"
+    "why": "the name of a form; the tapped word gives it (hymns of two stanzas)",
+    "en": "Dupade (du, two; pad, stanza): hymns of two stanzas.",
+    "pa": "ਦੁਪਦੇ (ਦੁ, ਦੋ; ਪਦ, ਬੰਦ): ਦੋ ਬੰਦਾਂ ਵਾਲੇ ਸ਼ਬਦ।"
    }
   ],
   "679.3": [
    {
     "from": 0,
-    "why": "terms whose tapped word meaning is enough: the nine treasures, riddhis and siddhis (as at 10.2, 495.1 and 637.1)"
+    "why": "terms whose tapped word meaning is enough: the nine treasures, riddhis and siddhis (as at 10.2, 495.1 and 637.1)",
+    "en": "The nine treasures (nidhis): by tradition, the nine treasures of Kuber, the god of wealth; that is, all the riches of the world. Riddhis and siddhis: wealth and the miraculous powers of yoga.",
+    "pa": "ਨੌਂ ਨਿਧੀਆਂ: ਪਰੰਪਰਾ ਅਨੁਸਾਰ ਧਨ ਦੇ ਦੇਵਤੇ ਕੁਬੇਰ ਦੇ ਨੌਂ ਖ਼ਜ਼ਾਨੇ, ਭਾਵ ਸੰਸਾਰ ਦੇ ਸਾਰੇ ਪਦਾਰਥ। ਰਿੱਧੀਆਂ ਸਿੱਧੀਆਂ: ਧਨ-ਪਦਾਰਥ ਅਤੇ ਜੋਗ ਦੀਆਂ ਕਰਾਮਾਤੀ ਸ਼ਕਤੀਆਂ।"
    }
   ],
   "659.3": [
@@ -517,5 +541,6 @@
  },
  "meaning_fixes": [],
  "new_shared": {},
- "checked": true
+ "checked": true,
+ "applied": true
 }

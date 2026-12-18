@@ -1,0 +1,686 @@
+{
+ "notes": {
+  "725.1": [
+   {
+    "key": "robe-of-honour"
+   },
+   {
+    "key": "feet-water"
+   },
+   {
+    "key": "paan",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "726.1": [
+   {
+    "key": "kafi",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "727.2": [
+   {
+    "key": "kateb",
+    "from": [
+     0
+    ]
+   },
+   {
+    "pa": "ਸਿਆਮ ਮੂਰਤਿ: ਸਾਂਵਲੇ ਰੰਗ ਵਾਲੇ ਕ੍ਰਿਸ਼ਨ ਜੀ ਦੀ ਮੂਰਤੀ, ਜਿਸ ਨੂੰ ਲੋਕ ਰੱਬ ਮੰਨ ਕੇ ਪੂਜਦੇ ਹਨ।",
+    "en": "The dark image (Siam murat): the image of the dark-skinned Krishna, which people worship as God.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Siam murat is the image of Krishna; some say that this image itself is God",
+      "type": "commentary",
+      "source": "Darpan, Ang 727 (word note on ਸਿਆਮ ਮੂਰਤਿ, and the closing note)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "727.4": [
+   {
+    "pa": "ਦੁਆਰਕਾ: ਗੁਜਰਾਤ ਦੇ ਸਮੁੰਦਰ ਕੰਢੇ ਕ੍ਰਿਸ਼ਨ ਜੀ ਦਾ ਸ਼ਹਿਰ। ਪਰੰਪਰਾ ਅਨੁਸਾਰ ਉੱਥੇ ਇੱਕ ਮੁਗ਼ਲ ਨੇ ਨਾਮਦੇਵ ਜੀ ਤੋਂ ਵਗਾਰ (ਮੁਫ਼ਤ ਦਾ ਕੰਮ) ਕਰਵਾਈ, ਅਤੇ ਨਾਮਦੇਵ ਜੀ ਨੇ ਉਸ ਵਿੱਚ ਰੱਬ ਨੂੰ ਵੇਖਿਆ। ਦਰਪਣ ਇਸ ਕਹਾਣੀ ਨੂੰ ਨਹੀਂ ਮੰਨਦਾ; ਉਸ ਅਨੁਸਾਰ ਭਾਵ ਹੈ ਕਿ ਰੱਬ ਨਾ ਸਿਰਫ਼ ਦੁਆਰਕਾ ਵਿੱਚ ਹੈ, ਨਾ ਸਿਰਫ਼ ਮੱਕੇ ਵਿੱਚ।",
+    "en": "Dwarka: Krishna's city, on the sea coast of Gujarat. By tradition a Mughal there made Namdev work without pay, and Namdev saw God in him. The Darpan does not accept the story: by its reading, God is not in Dwarka alone, nor in Mecca alone.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Dwarka is Krishna's capital, on the western coast of Gujarat",
+      "type": "scripture",
+      "source": "bhagavata-purana 1.10.27; monier-williams, द्वारका",
+      "check": null
+     },
+     {
+      "fact": "a Mughal seized Namdev at Dwarka for unpaid labour, and Namdev saw God in him",
+      "type": "tradition",
+      "source": "Shabdarth (SGPC 2009, vol. 2), Ang 727, footnote on the shabad; Faridkot Teeka, Ang 727 (near Dwarka; God himself took a Mughal's form and had Namdev carry a foal)",
+      "check": null
+     },
+     {
+      "fact": "the story is not accepted; the line means that God is neither only in Dwarka nor only in Mecca",
+      "type": "commentary",
+      "source": "Darpan, Ang 727 (word note on ਮਗੋਲ, the meaning of stanza 2, and the closing note)",
+      "check": null
+     }
+    ]
+   },
+   {
+    "pa": "ਦਰਪਣ ਅਨੁਸਾਰ ਘੋੜਿਆਂ ਦਾ ਮਾਲਕ ਸੂਰਜ ਦੇਵਤਾ ਹੈ, ਹਾਥੀਆਂ ਦਾ ਮਾਲਕ ਇੰਦਰ, ਅਤੇ ਮਨੁੱਖਾਂ ਦਾ ਰਾਜਾ ਬ੍ਰਹਮਾ। ਮੁਕੰਦ (ਮੁਕਤੀ ਦੇਣ ਵਾਲਾ): ਵਿਸ਼ਨੂੰ ਅਤੇ ਕ੍ਰਿਸ਼ਨ ਜੀ ਦਾ ਨਾਂ।",
+    "en": "By the Darpan the lord of horses is the sun god, the lord of elephants Indra, and the king of men Brahma. Mukand (the giver of liberation): a name of Vishnu and Krishna.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "ਅਸਪਤਿ is the sun god, ਗਜਪਤਿ Indra, ਨਰਹ ਨਰਿੰਦ Brahma",
+      "type": "commentary",
+      "source": "Darpan, Ang 727; Faridkot Teeka, Ang 727 (for the last, Manu or Brahma)",
+      "check": null
+     },
+     {
+      "fact": "Mukand: giver of liberation, a name of Vishnu and Krishna",
+      "type": "language",
+      "source": "Darpan, Ang 727; monier-williams, मुकुन्द",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "728.1": [
+   {
+    "pa": "ਚਉਪਦੇ: ਚਾਰ ਬੰਦਾਂ ਵਾਲੇ ਸ਼ਬਦ (ਚਉ, ਚਾਰ; ਪਦ, ਬੰਦ)।",
+    "en": "Chaupade: hymns of four stanzas (chau, four; pad, stanza).",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "chaupade are hymns of four stanzas",
+      "type": "commentary",
+      "source": "Darpan, Ang 728 (word note on ਚਉਪਦੇ)",
+      "check": null
+     }
+    ]
+   },
+   {
+    "pa": "ਪਹਿਲੀ ਤਸਵੀਰ ਮੱਖਣ ਕੱਢਣ ਦੀ ਹੈ: ਭਾਂਡਾ ਧੋ ਕੇ ਉਸ ਨੂੰ ਧੂਪ ਦਿੰਦੇ ਹਨ, ਦੁੱਧ ਨੂੰ ਜਾਗ ਲਾ ਕੇ ਜਮਾਉਂਦੇ ਹਨ, ਅਤੇ ਫਿਰ ਰਿੜਕਦੇ ਹਨ। ਨੇਤਰਾ ਮਧਾਣੀ ਦੁਆਲੇ ਵਲ੍ਹੇਟੀ ਰੱਸੀ ਹੈ, ਅਤੇ ਈਟੀਆਂ ਉਸ ਦੀਆਂ ਮੁੱਠੀਆਂ, ਜਿਨ੍ਹਾਂ ਨੂੰ ਹੱਥਾਂ ਵਿੱਚ ਫੜ ਕੇ ਖਿੱਚਦੇ ਹਨ।",
+    "en": "The first picture is of making butter. The pot is washed and given incense smoke, the milk is set to curd with a starter, and then it is churned. The cord is wound round the churning staff and pulled by the grips held in the hands.",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "the pot is washed and given incense, the milk is set with a starter and churned for butter; the netra is the cord round the churning staff, the eeti are held in the hands",
+      "type": "commentary",
+      "source": "Darpan, Ang 728 (the note before the word notes; word note on ਨੇਤ੍ਰਉ; the meanings of stanzas 1 and 2)",
+      "check": null
+     }
+    ]
+   },
+   {
+    "pa": "ਦੂਜੀ ਤਸਵੀਰ ਮੂਰਤੀ ਦੀ ਪੂਜਾ ਦੀ ਹੈ: ਪੁਜਾਰੀ ਠਾਕੁਰ ਦੀ ਮੂਰਤੀ ਨੂੰ ਡੱਬੇ (ਸੰਪਟ) ਵਿੱਚ ਰੱਖਦਾ ਹੈ, ਉਸ ਨੂੰ ਨੁਹਾਉਂਦਾ ਹੈ, ਅਤੇ ਫੁੱਲ ਤੇ ਪੱਤੇ ਚੜ੍ਹਾਉਂਦਾ ਹੈ।",
+    "en": "The second picture is of the worship of an image. The worshipper keeps the image of his god in a casket (sampat), bathes it, and offers it flowers and leaves.",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "the thakur's image is kept in a box (sampat), bathed, and offered flowers and leaves",
+      "type": "commentary",
+      "source": "Darpan, Ang 728 (the note before the word notes, and word note on ਸੰਪਟੁ)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "729.1": [
+   {
+    "key": "heron"
+   },
+   {
+    "pa": "ਸਿੰਮਲ: ਇੱਕ ਉੱਚਾ, ਸਿੱਧਾ ਰੁੱਖ, ਜਿਸ ਨੂੰ ਵੱਡੇ ਲਾਲ ਫੁੱਲ ਲੱਗਦੇ ਹਨ। ਪਰ ਇਸ ਦੇ ਫਲ ਵਿੱਚ ਖਾਣ ਵਾਲਾ ਕੁਝ ਨਹੀਂ ਹੁੰਦਾ, ਸਿਰਫ਼ ਰੂੰ ਹੁੰਦੀ ਹੈ।",
+    "en": "The simmal (silk-cotton) tree: tall and straight, with big red flowers. But its pods have nothing to eat in them, only a cotton-like floss.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the simmal is tall and straight; parrots are deceived by its fruit, which is of no use to them",
+      "type": "commentary",
+      "source": "Darpan, Ang 470 and 729",
+      "check": null
+     },
+     {
+      "fact": "it is the silk-cotton tree, with red flowers and pods of floss",
+      "type": "history",
+      "source": "https://en.wikipedia.org/wiki/Bombax_ceiba",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "729.2": [
+   {
+    "key": "majith",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "730.2": [
+   {
+    "key": "neesan"
+   }
+  ],
+  "730.3": [
+   {
+    "pa": "ਗੋਦੜੀ (ਖਿੰਥਾ), ਡੰਡਾ, ਪਿੰਡੇ ਉੱਤੇ ਸੁਆਹ, ਕੰਨਾਂ ਦੀਆਂ ਮੁੰਦਰਾਂ, ਮੁੰਨਿਆ ਸਿਰ ਅਤੇ ਸਿੰਙੀ (ਸਿੰਙ ਦਾ ਛੋਟਾ ਵਾਜਾ) ਜੋਗੀਆਂ ਦੇ ਭੇਖ ਦੀਆਂ ਨਿਸ਼ਾਨੀਆਂ ਹਨ। ਬਿਨਾਂ ਵਜਾਏ ਵੱਜਦੀ ਸਿੰਙੀ, ਦਰਪਣ ਅਨੁਸਾਰ, ਸਿਮਰਨ ਨਾਲ ਅੰਦਰ ਬਣਿਆ ਅਨੰਦ ਹੈ।",
+    "en": "The patched coat (khintha), the staff, ash on the body, earrings, a shaven head and the singi (a small horn) are the signs of a yogi's garb. The horn that sounds without being blown is, by the Darpan, the joy that comes within from remembering God.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "patched coat, staff, ash, earrings, shaven head and horn are the yogi's outward signs",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 730 (spoken in answer to the Siddhas); Darpan, Ang 208 and 730",
+      "check": null
+     },
+     {
+      "fact": "the horn sounding without being blown is the joy within one who practises Simran",
+      "type": "commentary",
+      "source": "Darpan, Ang 730 (the meaning of stanza 4)",
+      "check": null
+     }
+    ]
+   },
+   {
+    "pa": "ਇੱਥੇ ਦੋ ਲਫ਼ਜ਼ਾਂ ਦੀ ਖੇਡ ਹੈ: ਅੰਜਨ ਸੁਰਮੇ ਦੀ ਕਾਲਖ ਹੈ, ਇੱਥੇ ਮਾਇਆ ਦੀ ਮੈਲ; ਨਿਰੰਜਨ ਪ੍ਰਭੂ ਦਾ ਨਾਂ ਹੈ, ਮਤਲਬ ਜਿਸ ਨੂੰ ਅੰਜਨ (ਕਾਲਖ) ਨਹੀਂ ਲੱਗਦੀ।",
+    "en": "A play on two words: anjan is the black of kohl, here Maya's stain; Niranjan is a name of God, the one whom no anjan (black) can stain.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "anjan is the black of attachment to Maya; Niranjan the Lord untouched by Maya",
+      "type": "commentary",
+      "source": "Darpan, Ang 730 (the meaning of stanza 1) and Ang 112",
+      "check": null
+     },
+     {
+      "fact": "niranjan: spotless, pure",
+      "type": "language",
+      "source": "monier-williams, निरञ्जन",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "dying-while-living",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "731.3": [
+   {
+    "key": "majith"
+   }
+  ],
+  "732.1": [
+   {
+    "key": "kora",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "732.3": [
+   {
+    "key": "kora"
+   }
+  ],
+  "733.2": [
+   {
+    "key": "bidar",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "namdev-temple",
+    "from": [
+     1
+    ]
+   },
+   {
+    "key": "sixty-eight-tiraths",
+    "from": [
+     2
+    ]
+   }
+  ],
+  "733.3": [
+   {
+    "pa": "ਚਾਰ ਪੀੜ੍ਹੀਆਂ: ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਤੋਂ ਗੁਰੂ ਰਾਮਦਾਸ ਜੀ ਤੱਕ ਪਹਿਲੇ ਚਾਰ ਗੁਰੂ। ਗੁਰਗੱਦੀ ਹਰ ਵਾਰ ਸੇਵਾ ਕਰਨ ਵਾਲੇ ਨੂੰ ਮਿਲੀ, ਹੱਕ ਜਤਾਉਣ ਵਾਲੇ ਨੂੰ ਨਹੀਂ। ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਤੇ ਸ਼ਬਦਾਰਥ ਅਨੁਸਾਰ ਇਹ ਸ਼ਬਦ ਗੁਰੂ ਰਾਮਦਾਸ ਜੀ ਦੇ ਵੱਡੇ ਪੁੱਤਰ ਪ੍ਰਿਥੀ ਚੰਦ ਲਈ ਹੈ, ਜੋ ਆਪ ਗੱਦੀ ਚਾਹੁੰਦਾ ਸੀ।",
+    "en": "Four generations: the first four Gurus, from Guru Nanak Dev Ji to Guru Ram Das Ji. Each time the Guru's seat went to the one who served, not to one who claimed it. By the Faridkot Teeka and the Shabdarth, this shabad is meant for Guru Ram Das Ji's eldest son, Prithi Chand, who wanted the seat for himself.",
+    "facts": [
+     {
+      "fact": "the four generations are the first four Gurus, and envy never won the Guru's seat, only service did",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 733 (stanza 4); Shabdarth (SGPC 2009, vol. 3), Ang 733. The Darpan takes ਚਹੁ ਪੀੜੀ as 'ever'",
+      "check": null
+     },
+     {
+      "fact": "the shabad is addressed to Prithi Chand",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 733 (introduction to the shabad); Shabdarth (SGPC 2009, vol. 3), Ang 733, footnote",
+      "check": null
+     },
+     {
+      "fact": "Guru Nanak, Guru Angad and Guru Amar Das passed over their own sons for the disciple who served",
+      "type": "history",
+      "source": "https://sikhizm.com/how-guru-ramdas-passed-gurgaddi-to-guru-arjan-dev-ji/ ; https://en.wikipedia.org/wiki/Guru_Ram_Das",
+      "check": null
+     },
+     {
+      "fact": "Prithi Chand was Guru Ram Das's eldest son and wanted the guruship",
+      "type": "history",
+      "source": "https://en.wikipedia.org/wiki/Prithi_Chand ; https://sikhizm.com/how-guru-ramdas-passed-gurgaddi-to-guru-arjan-dev-ji/",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "733.4": [
+   {
+    "pa": "ਵੱਤਰ: ਮੀਂਹ ਜਾਂ ਪਾਣੀ ਤੋਂ ਬਾਅਦ ਉਹ ਵੇਲਾ ਜਦੋਂ ਜ਼ਮੀਨ ਵਿੱਚ ਬੀਜਣ ਜੋਗੀ ਸਿੱਲ੍ਹ ਹੁੰਦੀ ਹੈ। ਵੱਤਰ ਲੰਘ ਜਾਵੇ ਤਾਂ ਬੀਜ ਨਹੀਂ ਉੱਗਦਾ। ਇੱਥੇ ਨਾਮ ਬੀਜਣ ਦਾ ਵੱਤਰ ਅੰਮ੍ਰਿਤ ਵੇਲਾ ਹੈ।",
+    "en": "The time ripe for sowing (vattar): the time after rain or watering when the soil has just the right dampness for sowing. Once it has passed, the seed does not sprout. Here the vattar for sowing the Naam is the Amrit vela.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "vattar is when the soil has the right dampness; seed sown at any other time does not grow",
+      "type": "commentary",
+      "source": "Darpan, the note on farming in its explanation of Farid's saloks (from Ang 1377; ~/.cache/scriptures-dict/darpan.txt, lines 169862-169880); Darpan, Ang 450",
+      "check": null
+     },
+     {
+      "fact": "wattar is the proper moisture a field reaches after watering, when it is made ready for sowing",
+      "type": "history",
+      "source": "https://dergipark.org.tr/en/download/article-file/158624",
+      "check": null
+     },
+     {
+      "fact": "the Amrit vela is the vattar for this wealth",
+      "type": "commentary",
+      "source": "Darpan, Ang 734 (ਵਤੈ)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "735.1": [
+   {
+    "key": "fire-in-wood"
+   },
+   {
+    "pa": "ਬੱਕਰੀ ਅਤੇ ਸ਼ੇਰ: ਇੱਕ ਦੂਜੇ ਦੇ ਵੈਰੀ। ਟੀਕਿਆਂ ਅਨੁਸਾਰ ਇਹ ਧਰਤੀ ਤੇ ਪਾਣੀ, ਅਤੇ ਲੱਕੜ ਤੇ ਅੱਗ ਹਨ: ਇੱਕ ਦੂਜੇ ਨੂੰ ਮੁਕਾ ਸਕਦਾ ਹੈ, ਪਰ ਪ੍ਰਭੂ ਨੇ ਦੋਹਾਂ ਨੂੰ ਇਕੱਠੇ ਰੱਖਿਆ ਹੋਇਆ ਹੈ।",
+    "en": "The goat and the lion: natural foes. By the commentaries they are the earth and the water, and the wood and the fire: the one could destroy the other, but God keeps them together.",
+    "facts": [
+     {
+      "fact": "earth and wood are like the goat, water and fire like the lion; the water cannot dissolve the earth",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 735 (stanza 3)",
+      "check": null
+     },
+     {
+      "fact": "opposites such as earth and water, and fire in wood, are kept in one place like a goat and a lion",
+      "type": "commentary",
+      "source": "Shabdarth (SGPC 2009, vol. 3), Ang 735; Darpan, Ang 735",
+      "check": null
+     }
+    ]
+   },
+   {
+    "pa": "ਪੈਰਾਂ ਹੇਠਲੀ ਧਰਤੀ ਉੱਪਰ ਕਿਵੇਂ ਆਉਂਦੀ ਹੈ: ਦਰਪਣ ਅਨੁਸਾਰ ਮਰਨ ਤੇ ਬੰਦੇ ਦੇ ਉੱਪਰ ਮਿੱਟੀ ਪੈ ਜਾਂਦੀ ਹੈ; ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਧਰਤੀ ਧੂੜ ਬਣ ਕੇ ਸਭ ਦੇ ਸਿਰ ਉੱਤੇ ਆ ਪੈਂਦੀ ਹੈ।",
+    "en": "How the earth under our feet comes up above us: by the Darpan, when a person dies the earth lies over him; by the Faridkot Teeka, the earth turns to dust and settles on everyone's head.",
+    "facts": [
+     {
+      "fact": "at death the earth comes over the person who walked on it",
+      "type": "commentary",
+      "source": "Darpan, Ang 735 (the meaning of stanza 4)",
+      "check": null
+     },
+     {
+      "fact": "the earth, low under the feet, becomes fine dust and comes on everyone's head",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 735 (stanza 4)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "735.3": [
+   {
+    "key": "brahma-vishnu-shiva"
+   },
+   {
+    "key": "three-gunas",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "737.2": [
+   {
+    "key": "murari"
+   },
+   {
+    "key": "paan"
+   }
+  ],
+  "740.4": [
+   {
+    "key": "feet-water"
+   }
+  ],
+  "741.2": [
+   {
+    "key": "dying-while-living"
+   },
+   {
+    "key": "murari"
+   }
+  ],
+  "742.2": [
+   {
+    "key": "murari"
+   }
+  ],
+  "742.4": [
+   {
+    "key": "baikunth",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "742.5": [
+   {
+    "key": "murari"
+   },
+   {
+    "key": "palla"
+   }
+  ],
+  "743.3": [
+   {
+    "key": "three-fevers",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "743.5": [
+   {
+    "key": "madho",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "744.1": [
+   {
+    "key": "narayan"
+   }
+  ],
+  "744.3": [
+   {
+    "key": "palla"
+   }
+  ],
+  "745.1": [
+   {
+    "key": "syam-sundar",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "745.3": [
+   {
+    "pa": "ਚੌਰ: ਵਾਲਾਂ ਦਾ ਬਣਿਆ ਪੱਖਾ, ਜੋ ਰਾਜੇ, ਮੂਰਤੀ ਜਾਂ ਕਿਸੇ ਵੱਡੇ ਮਹਾਂਪੁਰਖ ਉੱਤੇ ਆਦਰ ਨਾਲ ਝੁਲਾਇਆ ਜਾਂਦਾ ਹੈ।",
+    "en": "The chaur: a whisk of hair, waved in honour over a king, an image or a great holy person.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the devotee would make a fan of his own hair and wave it as a chaur over the Sant",
+      "type": "commentary",
+      "source": "Darpan, Ang 745; Faridkot Teeka, Ang 745",
+      "check": null
+     },
+     {
+      "fact": "a chaur is a whisk of yak's hair, waved over the great",
+      "type": "language",
+      "source": "monier-williams, चामर and चमर",
+      "check": null
+     },
+     {
+      "fact": "it is waved before images in worship",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 393; Darpan, Ang 393",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "746.1": [
+   {
+    "key": "partal",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "746.2": [
+   {
+    "key": "raas",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "746.3": [
+   {
+    "key": "dharam-raj"
+   }
+  ],
+  "747.2": [
+   {
+    "key": "ten-avatars",
+    "from": [
+     0
+    ]
+   },
+   {
+    "pa": "ਮਹਾਦੇਵ: ਸ਼ਿਵ। ਹਿੰਦੂ ਪਰੰਪਰਾ ਵਿੱਚ ਉਹ ਵੱਡਾ ਤਿਆਗੀ ਜੋਗੀ ਹੈ, ਜੋ ਪਿੰਡੇ ਉੱਤੇ ਸੁਆਹ ਮਲ ਕੇ ਰੱਖਦਾ ਹੈ।",
+    "en": "Mahadev: Shiva. In Hindu tradition he is a great yogi who has given up the world and keeps his body smeared with ash.",
+    "facts": [
+     {
+      "fact": "Mahadev is Shiva, famed as one who gave up the world",
+      "type": "commentary",
+      "source": "Darpan, Ang 747 (word notes and the meaning of stanza 3)",
+      "check": null
+     },
+     {
+      "fact": "Shiva's body is smeared with ash",
+      "type": "scripture",
+      "source": "bhagavata-purana 3.14.24; shiva-purana 1.18.70",
+      "check": null
+     }
+    ]
+   }
+  ]
+ },
+ "dropped": {
+  "727.3": [
+   {
+    "from": 0,
+    "why": "a list of Persian word glosses; the meaning says each of them"
+   }
+  ],
+  "731.2": [
+   {
+    "from": 0,
+    "why": "a point of form: the ਘਾ added for the rhyme, which changes nothing in the sense"
+   }
+  ],
+  "731.3": [
+   {
+    "from": 0,
+    "why": "a point of spelling: ਙ written for the rhyme, which changes nothing in the sense"
+   }
+  ],
+  "743.1": [
+   {
+    "from": 0,
+    "why": "word glosses; the meaning says 'faith', 'the world' and 'store of faith'"
+   }
+  ]
+ },
+ "meaning_fixes": [
+  {
+   "id": "745.1",
+   "lang": "pa",
+   "line": 10,
+   "now": "ਕਿਸੇ ਨੂੰ ਦੋਸ਼ ਨਹੀਂ ਦਿੱਤਾ ਜਾ ਸਕਦਾ, (ਮੇਰੀ) ਕਿਰਤ (ਹੀ ਮੈਨੂੰ) ਭਟਕਾਉਂਦੀ ਹੈ।",
+   "new": "ਕਿਸੇ ਨੂੰ ਦੋਸ਼ ਨਹੀਂ ਦਿੱਤਾ ਜਾ ਸਕਦਾ, (ਮੇਰੇ ਆਪਣੇ) ਪਿਛਲੇ ਕੀਤੇ ਕਰਮ (ਹੀ ਮੈਨੂੰ) ਭਟਕਾਉਂਦੇ ਹਨ।",
+   "why": "ਕਿਰਤ today means work or labour; here ਕਿਰਤੁ is the gathered record of past deeds (Darpan, Ang 745), as the English meaning already says. With this the old footnote's gloss of kirat is not needed.",
+   "check": null
+  }
+ ],
+ "new_shared": {
+  "feet-water": {
+   "pa": "ਚਰਨ ਧੋ ਕੇ ਪੀਣਾ: ਉਸ ਸਮੇਂ ਲੋਕ ਗੁਰੂ ਜਾਂ ਕਿਸੇ ਮਹਾਂਪੁਰਖ ਦੇ ਪੈਰ ਧੋ ਕੇ ਉਹ ਪਾਣੀ (ਚਰਨਾਮ੍ਰਿਤ) ਪੀਂਦੇ ਜਾਂ ਸਿਰ ਉੱਤੇ ਲਾਉਂਦੇ ਸਨ। ਇਹ ਡੂੰਘੀ ਸ਼ਰਧਾ ਅਤੇ ਨਿਮਰਤਾ ਦੀ ਨਿਸ਼ਾਨੀ ਸੀ।",
+   "en": "To wash the feet and drink the water: in those days people washed the feet of a guru or a holy person and drank that water (charnamrit) or put it on their heads. It was a sign of deep reverence and humility.",
+   "facts": [
+    {
+     "fact": "charanamrit is the water in which the feet of a spiritual guide have been washed",
+     "type": "language",
+     "source": "monier-williams, चरणामृत",
+     "check": null
+    },
+    {
+     "fact": "the water from washing honoured feet was put on the head",
+     "type": "scripture",
+     "source": "bhagavata-purana 8.20.18, 10.48.16, 10.85.36",
+     "check": null
+    },
+    {
+     "fact": "water poured over the Guru's toe was drunk by those who became his Sikhs, until 1699",
+     "type": "history",
+     "source": "https://eos.learnpunjabi.org/PAHUL.html ; https://en.wikipedia.org/wiki/Amrit_Sanskar",
+     "check": null
+    }
+   ]
+  },
+  "paan": {
+   "pa": "ਪਾਨ: ਸੁਪਾਰੀ ਅਤੇ ਮਸਾਲੇ ਪਾ ਕੇ ਲਪੇਟਿਆ ਪੱਤਾ (ਬੀੜਾ), ਜਿਸ ਨੂੰ ਚੱਬਦੇ ਹਨ। ਵਿਆਹੀ ਔਰਤ ਪਤੀ ਲਈ ਸੁਰਮੇ ਅਤੇ ਗਹਿਣਿਆਂ ਨਾਲ ਸ਼ਿੰਗਾਰ ਕਰਦੀ ਤਾਂ ਪਾਨ ਵੀ ਚੱਬਦੀ ਸੀ।",
+   "en": "Betel (paan): a leaf folded round areca nut and spices, and chewed. A wife who adorned herself for her husband with kohl and ornaments chewed paan too.",
+   "facts": [
+    {
+     "fact": "betel is an aromatic leaf chewed with areca nut, catechu and spices",
+     "type": "language",
+     "source": "monier-williams, ताम्बूल",
+     "check": null
+    },
+    {
+     "fact": "paan is counted with kohl, bangles and ornaments in a wife's adornment for her husband",
+     "type": "scripture",
+     "source": "guru-granth-sahib 737.2 (ਅੰਮ੍ਰਿਤ ਨਾਮੁ ਤੰਬੋਲੁ ਮੁਖਿ ਖਾਇਆ); Ang 788 (ਕਾਜਲ ਫੂਲ ਤੰਬੋਲ ਰਸੁ)",
+     "check": null
+    },
+    {
+     "fact": "the beeri are rolled betel leaves",
+     "type": "commentary",
+     "source": "Darpan, Ang 726 (word note on ਬੀੜੀਆ)",
+     "check": null
+    }
+   ]
+  },
+  "kora": {
+   "pa": "ਕੋਰਾ: ਨਵਾਂ, ਅਣਧੋਤਾ ਕੱਪੜਾ। ਰੰਗਣ ਤੋਂ ਪਹਿਲਾਂ ਉਸ ਨੂੰ ਧੋ ਕੇ ਪਾਹ (ਰੰਗ ਪੱਕਾ ਕਰਨ ਵਾਲਾ ਮਸਾਲਾ) ਲਾਇਆ ਜਾਂਦਾ ਹੈ; ਇਸ ਤੋਂ ਬਿਨਾਂ ਕੋਰੇ ਕੱਪੜੇ ਤੇ ਪੱਕਾ ਰੰਗ ਨਹੀਂ ਚੜ੍ਹਦਾ।",
+   "en": "Raw cloth (kora): new, unwashed cloth. Before dyeing it is washed and given a mordant (paah) to fix the colour; without that, no fast dye takes on it.",
+   "facts": [
+    {
+     "fact": "raw cloth must be cleaned and given the mordant before it takes a fast dye",
+     "type": "commentary",
+     "source": "Darpan, Ang 468 (ਕੋਰੈ, ਪਾਹ, and its note)",
+     "check": null
+    },
+    {
+     "fact": "as dye never takes on raw cloth, so there is no devotion without the Guru",
+     "type": "commentary",
+     "source": "Darpan, Ang 732; Faridkot Teeka, Ang 732",
+     "check": null
+    }
+   ]
+  },
+  "syam-sundar": {
+   "pa": "ਸਿਆਮ ਸੁੰਦਰ (ਸੋਹਣਾ, ਸਾਂਵਲੇ ਰੰਗ ਵਾਲਾ): ਹਿੰਦੂ ਪਰੰਪਰਾ ਵਿੱਚ ਕ੍ਰਿਸ਼ਨ ਜੀ ਦਾ ਨਾਂ; ਗੁਰਬਾਣੀ ਵਿੱਚ ਪ੍ਰਭੂ ਦਾ ਨਾਂ।",
+   "en": "Siam Sundar (the beautiful, dark-hued one): in Hindu tradition a name of Krishna; in Gurbani a name of God.",
+   "facts": [
+    {
+     "fact": "Shyamasundara, 'dark and beautiful', is a name of Krishna",
+     "type": "language",
+     "source": "monier-williams, श्यामसुन्दर",
+     "check": null
+    },
+    {
+     "fact": "here it is the beautiful Lord",
+     "type": "commentary",
+     "source": "Darpan, Ang 745 (word note on ਸਿਆਮ ਸੁੰਦਰ)",
+     "check": null
+    }
+   ]
+  },
+  "ten-avatars": {
+   "pa": "ਦਸ ਅਵਤਾਰ: ਹਿੰਦੂ ਪਰੰਪਰਾ ਵਿੱਚ ਵਿਸ਼ਨੂੰ ਦੇ ਦਸ ਰੂਪ, ਜਿਨ੍ਹਾਂ ਵਿੱਚ ਉਹ ਦੁਨੀਆ ਵਿੱਚ ਆਇਆ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ: ਮੱਛ, ਕੱਛੂ, ਸੂਰ, ਨਰਸਿੰਘ, ਵਾਮਨ, ਪਰਸਰਾਮ, ਰਾਮ, ਕ੍ਰਿਸ਼ਨ, ਬੁੱਧ ਅਤੇ ਕਲਕੀ, ਜਿਸ ਨੇ ਅਜੇ ਆਉਣਾ ਹੈ।",
+   "en": "The ten avatars: in Hindu tradition ten forms in which Vishnu is held to come into the world: the fish, the tortoise, the boar, Narasimha, Vaman, Parashuram, Ram, Krishna, Buddha, and Kalki, who is still to come.",
+   "facts": [
+    {
+     "fact": "the ten are Machh, Kachh, Varah, Narsingh, Vaman, Paras Ram, Ram Chandar, Krishna, Buddha and Kalki",
+     "type": "commentary",
+     "source": "Darpan, Ang 747 (word note on ਦਸ ਅਉਤਾਰ)",
+     "check": null
+    },
+    {
+     "fact": "this is the common list, though lists vary; Kalki is yet to come",
+     "type": "history",
+     "source": "https://en.wikipedia.org/wiki/Dashavatara",
+     "check": null
+    },
+    {
+     "fact": "these forms are told of among Vishnu's incarnations",
+     "type": "scripture",
+     "source": "bhagavata-purana 1.3.15-1.3.25",
+     "check": null
+    }
+   ]
+  }
+ },
+ "checked": false
+}
