@@ -4345,13 +4345,13 @@
     "fact": "eighteen of the 130 saloks are by the Gurus (nos. 13, 32, 52, 75, 82, 83, 104, 105, 108-111, 113, 120-124), written to explain Farid Ji's thought more openly",
     "type": "commentary",
     "source": "Darpan, introduction to the saloks of Farid (ਸ਼ਲੋਕਾਂ ਦਾ ਵੇਰਵਾ)",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "the headings name the Third and the Fifth Guru where the name in the salok is Farid's",
     "type": "scripture",
     "source": "guru-granth-sahib 1378.11, 1381.17, 1383.8, 1383.11",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -4362,50 +4362,44 @@
    {
     "fact": "the nine Naths are the yogis' chief masters, Machhendar and Gorakh among them",
     "type": "commentary",
-    "source": "Darpan, Ang 839-840 (ਨਵੇ ਨਾਥ) and Ang 1390 (ਨਵ ਨਾਥ)",
-    "check": null
+    "source": "Darpan, Ang 839-840 (ਨਵੇ ਨਾਥ, the nine named, Machhendar and Gorakh among them) and Ang 1390 (ਨਵ ਨਾਥ)",
+    "check": "confirmed"
    },
    {
     "fact": "the Siddhas are yogis perfected in the practices of yoga; eighty-four is the traditional count",
     "type": "tradition",
     "source": "Darpan, Ang 1375 (ਸਿਧ) and 1158; https://en.wikipedia.org/wiki/Mahasiddha",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
  "bhatts": {
-  "pa": "ਭੱਟ: ਰਾਜਿਆਂ ਅਤੇ ਸੂਰਮਿਆਂ ਦੀ ਵਡਿਆਈ ਗਾਉਣ ਵਾਲੇ ਕਵੀ। ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਵਿੱਚ ਗਿਆਰਾਂ ਭੱਟਾਂ ਦੇ ਸਵਈਏ ਗਿਣੇ ਜਾਂਦੇ ਹਨ। ਦਰਪਣ ਅਨੁਸਾਰ ਉਹ ਗੁਰੂ ਰਾਮਦਾਸ ਜੀ ਦੇ ਜੋਤੀ ਜੋਤ ਸਮਾਉਣ ਤੋਂ ਥੋੜ੍ਹੇ ਦਿਨ ਬਾਅਦ ਗੋਇੰਦਵਾਲ ਵਿੱਚ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਕੋਲ ਆਏ, ਅਤੇ ਪਹਿਲੇ ਪੰਜ ਗੁਰੂ ਸਾਹਿਬਾਂ ਦੀ ਵਡਿਆਈ ਵਿੱਚ ਇਹ ਸਵਈਏ ਉਚਾਰੇ।",
-  "en": "The Bhatts: poets who sang the praise of kings and heroes. By the usual count eleven of them have swayye in Guru Granth Sahib. By the Darpan they came to Guru Arjan Dev Ji at Goindwal a few days after Guru Ram Das Ji passed away, and spoke these swayye in praise of the first five Gurus.",
+  "pa": "ਭੱਟ: ਰਾਜਿਆਂ ਅਤੇ ਸੂਰਮਿਆਂ ਦੀ ਵਡਿਆਈ ਗਾਉਣ ਵਾਲੇ ਕਵੀ। ਆਮ ਗਿਣਤੀ ਅਨੁਸਾਰ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਵਿੱਚ ਗਿਆਰਾਂ ਭੱਟਾਂ ਦੇ ਸਵਈਏ ਹਨ, ਜੋ ਪਹਿਲੇ ਪੰਜ ਗੁਰੂ ਸਾਹਿਬਾਂ ਦੀ ਵਡਿਆਈ ਕਰਦੇ ਹਨ। ਦਰਪਣ ਅਨੁਸਾਰ ਭੱਟ ਗੁਰੂ ਰਾਮਦਾਸ ਜੀ ਦੇ ਜੋਤੀ ਜੋਤ ਸਮਾਉਣ ਤੋਂ ਥੋੜ੍ਹੇ ਦਿਨ ਬਾਅਦ ਗੋਇੰਦਵਾਲ ਵਿੱਚ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਕੋਲ ਆਏ ਸਨ।",
+  "en": "The Bhatts: poets who sang the praise of kings and heroes. By the usual count, eleven of them have swayye in Guru Granth Sahib, in praise of the first five Gurus. By the Darpan, they came to Guru Arjan Dev Ji at Goindwal a few days after Guru Ram Das Ji passed away.",
   "facts": [
    {
     "fact": "bhatts were bards who praised rulers and warriors",
     "type": "history",
-    "source": "https://www.thesikhencyclopedia.com/bhatt-bani",
-    "check": null
+    "source": "https://www.thesikhencyclopedia.com/bhatt-bani ; https://www.sikhiwiki.org/index.php/Eleven_Bhattas",
+    "check": "confirmed"
    },
    {
-    "fact": "they came together to Guru Arjan Dev Ji at Goindwal soon after Guru Ram Das Ji's passing",
-    "type": "commentary",
-    "source": "Darpan, introduction to the swayye of the Bhatts (ਸਮਾ; ਗੋਇੰਦਵਾਲ; ਇੱਕ ਇੱਕ ਗੁਰ-ਵਿਅਕਤੀ ਦੀ ਵਡਿਆਈ)",
-    "check": null
+    "fact": "eleven is the count of most modern scholars; older ones count 17, others 10 to 19",
+    "type": "history",
+    "source": "https://www.thesikhencyclopedia.com/bhatt-bani ; Darpan, introduction to the swayye of the Bhatts (ਭੱਟਾਂ ਦੀ ਗਿਣਤੀ; ੧੧ ਭੱਟਾਂ ਦੇ ਨਾਮ)",
+    "check": "confirmed"
    },
    {
     "fact": "their swayye praise the first five Gurus",
     "type": "history",
     "source": "https://www.thesikhencyclopedia.com/bhatt-bani ; https://en.wikipedia.org/wiki/Bhattan_De_Savaiye",
-    "check": null
+    "check": "confirmed"
    },
    {
-    "fact": "the Bhatts were bards who praised the Gurus; modern scholars count eleven whose Swayye are in Guru Granth Sahib, older ones more",
-    "type": "history",
-    "source": "https://www.thesikhencyclopedia.com/bhatt-bani ; https://www.sikhiwiki.org/index.php/Eleven_Bhattas",
-    "check": null
-   },
-   {
-    "fact": "the eleven names",
+    "fact": "they came together to Guru Arjan Dev Ji at Goindwal a few days after Guru Ram Das Ji's passing",
     "type": "commentary",
-    "source": "Darpan, introduction to the Bhatts' Swayye, Ang 1389",
-    "check": null
+    "source": "Darpan, introduction to the swayye of the Bhatts (ਸਮਾ; ਗੋਇੰਦਵਾਲ; ਪੰਜਾਂ ਦਾ ਹੀ ਜ਼ਿਕਰ)",
+    "check": "confirmed"
    }
   ]
  },
@@ -4417,13 +4411,13 @@
     "fact": "his other names are Kalsahar and Tal",
     "type": "commentary",
     "source": "Darpan, introduction to the swayye of the Bhatts (੧੧ ਭੱਟਾਂ ਦੇ ਨਾਮ) and Ang 1392 (ਟਲ)",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "he led the group and has the most bani of all the Bhatts",
     "type": "commentary",
     "source": "Darpan, introduction to the swayye of the Bhatts (ਪੰਜਾਂ ਦਾ ਹੀ ਜ਼ਿਕਰ)",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -4434,14 +4428,14 @@
    {
     "fact": "Uddhava was a great devotee of Krishna, prominent among those near him",
     "type": "scripture",
-    "source": "bhagavata-purana 3.4.24",
-    "check": null
+    "source": "bhagavata-purana 3.4.24, 10.46.1",
+    "check": "confirmed"
    },
    {
     "fact": "Akrur was a devotee, whom Krishna would call uncle, and brought him to Mathura",
     "type": "scripture",
     "source": "bhagavata-purana 10.38.2, 10.38.21, 10.41.6",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -4453,13 +4447,13 @@
     "fact": "Yama is the son of the Sun (Vivasvat)",
     "type": "scripture",
     "source": "bhagavata-purana 6.6.40, 5.26.6",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "the 'son of the Sun' in the Bhatts' lines is Jam",
     "type": "commentary",
-    "source": "Darpan, Ang 1400",
-    "check": null
+    "source": "Darpan, Ang 1400 and 1404",
+    "check": "confirmed"
    }
   ]
  },
@@ -4471,7 +4465,7 @@
     "fact": "Guru Ram Das Ji died at Goindwal in September 1581; his youngest son, Guru Arjan Dev Ji, followed him",
     "type": "history",
     "source": "https://en.wikipedia.org/wiki/Guru_Ram_Das ; https://www.dawn.com/news/1869434",
-    "check": null
+    "check": "confirmed"
    }
   ]
  }

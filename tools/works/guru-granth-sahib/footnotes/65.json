@@ -16,36 +16,38 @@
      {
       "fact": "Dhanasri is the name of a raagani, and through it the line tells who is dhanvanti, the one with wealth",
       "type": "commentary",
-      "source": "Darpan, Ang 1419 (ਧਨਾਸਰੀ—ਇਕ ਰਾਗਣੀ; ਧਨਵੰਤੀ—ਧਨ ਵਾਲੀ); Shabdarth (SGPC 2009, vol. 4), Ang 1419, note on ਧਨਾਸਰੀ",
-      "check": null
+      "source": "Darpan, Ang 1419 (ਧਨਾਸਰੀ—ਇਕ ਰਾਗਣੀ; ਧਨਵੰਤੀ—ਧਨ ਵਾਲੀ); Shabdarth (SGPC 2009, vol. 4), Ang 1419, note on ਧਨਾਸਰੀ (sgpc-2009-vol4.txt near line 39232)",
+      "check": "confirmed"
      }
     ]
    }
   ],
   "1419.3": [
    {
-    "pa": "ਦਾੜ੍ਹੀ ਇਸ ਗੱਲ ਦੀ ਨਿਸ਼ਾਨੀ ਮੰਨੀ ਜਾਂਦੀ ਸੀ ਕਿ ਬੰਦਾ ਇਤਬਾਰ ਅਤੇ ਇੱਜ਼ਤ ਦੇ ਲਾਇਕ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ਇੱਥੇ ਦਾੜ੍ਹੀ ਨੂੰ ਸੱਚੀ ਉਦੋਂ ਕਿਹਾ ਹੈ, ਜਦੋਂ ਬੰਦਾ ਸੱਚਮੁੱਚ ਉਸ ਇੱਜ਼ਤ ਦੇ ਲਾਇਕ ਹੋਵੇ।",
-    "en": "A beard was held to be the sign that a man could be trusted and deserved respect. By the Darpan, a beard is called true here when the man really does deserve that respect.",
+    "pa": "ਦਰਪਣ ਅਨੁਸਾਰ ਦਾੜ੍ਹੀ ਇਸ ਗੱਲ ਦੀ ਨਿਸ਼ਾਨੀ ਮੰਨੀ ਗਈ ਹੈ ਕਿ ਬੰਦਾ ਹੁਣ ਇਤਬਾਰ ਅਤੇ ਇੱਜ਼ਤ ਦੇ ਲਾਇਕ ਹੈ। ਸੱਚੀ ਦਾੜ੍ਹੀ ਉਸ ਦੀ ਹੈ ਜੋ ਸੱਚਮੁੱਚ ਇਸ ਲਾਇਕ ਹੋਵੇ।",
+    "en": "By the Darpan, a beard has been held to be the sign that a man can now be trusted and respected. A true beard is that of one who really deserves it.",
     "facts": [
      {
       "fact": "a beard is held to be the mark of a man who has become trustworthy and deserving of respect; the 'true' beards are those truly deserving of respect",
       "type": "commentary",
-      "source": "Darpan, Ang 1419 (the note before ਸੇ ਦਾੜੀਆਂ ਸਚੀਆ, and ਪਦ ਅਰਥ and ਅਰਥ of saloks 52 and 53)",
-      "check": null
+      "source": "Darpan, Ang 1419 (the note before the word meanings of salok 52, and ਅਰਥ of saloks 52 and 53; darpan.txt lines 186747-186775)",
+      "check": "corrected",
+      "was": "the belief stood as a general fact; only the Darpan says it, so the footnote now names it for the whole"
      }
     ]
    }
   ],
   "1419.4": [
    {
-    "pa": "ਦਾੜ੍ਹੀ ਇਸ ਗੱਲ ਦੀ ਨਿਸ਼ਾਨੀ ਮੰਨੀ ਜਾਂਦੀ ਸੀ ਕਿ ਬੰਦਾ ਇਤਬਾਰ ਅਤੇ ਇੱਜ਼ਤ ਦੇ ਲਾਇਕ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ਇੱਥੇ ਦਾੜ੍ਹੀ ਨੂੰ ਸੱਚੀ ਉਦੋਂ ਕਿਹਾ ਹੈ, ਜਦੋਂ ਬੰਦਾ ਸੱਚਮੁੱਚ ਉਸ ਇੱਜ਼ਤ ਦੇ ਲਾਇਕ ਹੋਵੇ।",
-    "en": "A beard was held to be the sign that a man could be trusted and deserved respect. By the Darpan, a beard is called true here when the man really does deserve that respect.",
+    "pa": "ਦਰਪਣ ਅਨੁਸਾਰ ਦਾੜ੍ਹੀ ਇਸ ਗੱਲ ਦੀ ਨਿਸ਼ਾਨੀ ਮੰਨੀ ਗਈ ਹੈ ਕਿ ਬੰਦਾ ਹੁਣ ਇਤਬਾਰ ਅਤੇ ਇੱਜ਼ਤ ਦੇ ਲਾਇਕ ਹੈ। ਸੱਚੀ ਦਾੜ੍ਹੀ ਉਸ ਦੀ ਹੈ ਜੋ ਸੱਚਮੁੱਚ ਇਸ ਲਾਇਕ ਹੋਵੇ।",
+    "en": "By the Darpan, a beard has been held to be the sign that a man can now be trusted and respected. A true beard is that of one who really deserves it.",
     "facts": [
      {
       "fact": "a beard is held to be the mark of a man who has become trustworthy and deserving of respect; the 'true' beards are those truly deserving of respect",
       "type": "commentary",
-      "source": "Darpan, Ang 1419 (the note before ਸੇ ਦਾੜੀਆਂ ਸਚੀਆ, and ਪਦ ਅਰਥ and ਅਰਥ of saloks 52 and 53)",
-      "check": null
+      "source": "Darpan, Ang 1419 (the note before the word meanings of salok 52, and ਅਰਥ of saloks 52 and 53; darpan.txt lines 186747-186775)",
+      "check": "corrected",
+      "was": "the belief stood as a general fact; only the Darpan says it, so the footnote now names it for the whole"
      }
     ]
    }
@@ -94,46 +96,48 @@
     "key": "five-vices"
    },
    {
-    "pa": "ਮਾਰੂ ਇੱਕ ਰਾਗ ਦਾ ਨਾਂ ਹੈ। ਪਰੰਪਰਾ ਹੈ ਕਿ ਇਹ ਜੰਗ ਦੇ ਮੈਦਾਨ ਵਿੱਚ ਗਾਇਆ ਜਾਂਦਾ ਸੀ; ਇੱਥੇ ਲੜਾਈ ਇਹਨਾਂ ਪੰਜਾਂ ਵੈਰੀਆਂ ਨਾਲ ਹੈ।",
-    "en": "Maru is the name of a raag. By tradition it was sung on the battlefield; here the battle is with these five enemies.",
+    "pa": "ਮਾਰੂ ਇੱਕ ਰਾਗ ਦਾ ਨਾਂ ਹੈ। ਪਰੰਪਰਾ ਹੈ ਕਿ ਇਹ ਜੰਗ ਦੇ ਮੈਦਾਨ ਵਿੱਚ ਗਾਇਆ ਜਾਂਦਾ ਸੀ।",
+    "en": "Maru is the name of a raag. By tradition it was sung on the battlefield.",
     "from": [
      0
     ],
     "facts": [
      {
-      "fact": "Maru is the name of the raag, and singing it bears fruit for those who have conquered the five enemies, lust, anger and the rest (the Darpan instead reads maru as a medicine that kills, and raag as love)",
+      "fact": "Maru here is the name of the raag, whose singing bears fruit for those who have conquered the five enemies, lust, anger and the rest (the Darpan instead reads maru as a medicine that kills, and raag as love)",
       "type": "commentary",
       "source": "Faridkot Teeka, Ang 1425 (faridkot.txt lines 168724-168731); Darpan, Ang 1425 (ਮਾਰੂ, ਰਾਗੁ)",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "Maru was traditionally sung on the battlefield; the measure has a martial undertone",
+      "fact": "Maru was sung on the battlefield",
       "type": "tradition",
-      "source": "https://www.sikhiwiki.org/index.php/Raag_Maru ; https://sikher.com/wiki/sikh-scriptures/raag-melodies/maru/ ; https://www.thesikhencyclopedia.com/maru-var/ (all opened)",
-      "check": null
+      "source": "https://www.sikhiwiki.org/index.php/Raag_Maru (sikher.com's page has the same words, so it is not a second source); https://www.thesikhencyclopedia.com/maru-var/ (a martial undertone); the Ramcharitmanas, lanka.79.cau5 (in the library: with the war drums and pipes, Raag Maru gladdens the warriors)",
+      "check": "corrected",
+      "was": "'here the battle is with these five enemies' was the writer's own reading, with no source; taken out"
      }
     ]
    }
   ],
   "1425.4": [
    {
-    "pa": "ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਇਹ ਸਲੋਕ ਇੱਕ ਲਾਲਚੀ ਬ੍ਰਾਹਮਣ ਨੂੰ ਕਿਹਾ ਗਿਆ। ਉਸ ਨੇ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਤੋਂ ਦਾਨ ਲੈ ਕੇ ਸ਼ੇਖ਼ੀ ਮਾਰੀ ਕਿ ਮੇਰੇ ਕੋਲ ਮੰਗਣ ਲਈ ਹੋਰ ਬਹੁਤ ਘਰ ਹਨ। ਦਰਪਣ ਅਜਿਹੀ ਕੋਈ ਘਟਨਾ ਨਹੀਂ ਦੱਸਦਾ: ਉਸ ਅਨੁਸਾਰ ਪਹਿਲੀ ਤੁਕ ਪ੍ਰਭੂ ਨੂੰ ਕਹੀ ਹੈ, ਜਿਸ ਦੇ ਦਰ ਉੱਤੇ ਸਾਰੀ ਦੁਨੀਆ ਮੰਗਦੀ ਹੈ।",
-    "en": "By the Faridkot Teeka this was said to a greedy Brahmin. He took alms from Guru Arjan Dev Ji and boasted that he had many other houses to beg at. The Darpan names no such event: it takes the first line as said to God, at whose door the whole world begs.",
+    "pa": "ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਇਹ ਸਲੋਕ ਇੱਕ ਬ੍ਰਾਹਮਣ ਨੂੰ ਕਿਹਾ ਗਿਆ, ਜਿਸ ਨੇ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਤੋਂ ਦਾਨ ਲੈ ਕੇ ਕਿਹਾ ਕਿ ਮੇਰੇ ਕੋਲ ਮੰਗਣ ਲਈ ਹੋਰ ਬਹੁਤ ਘਰ ਹਨ। ਦਰਪਣ ਇਹ ਸਾਖੀ ਨਹੀਂ ਦਿੰਦਾ: ਉਸ ਅਨੁਸਾਰ ਪਹਿਲੀ ਤੁਕ ਪ੍ਰਭੂ ਨੂੰ ਕਹੀ ਹੈ, ਜਿਸ ਦੇ ਦਰ ਉੱਤੇ ਸਾਰੇ ਮੰਗਦੇ ਹਨ।",
+    "en": "By the Faridkot Teeka, this was said to a Brahmin who took alms from Guru Arjan Dev Ji and then said that he had many other houses to beg at. The Darpan does not give this story: by it, the first line is said to God, at whose door all beg.",
     "from": [
      0
     ],
     "facts": [
      {
-      "fact": "a greedy Brahmin, given alms by Guru Arjan Dev Ji, said that he had many other houses to beg at, and the salok was spoken about him",
+      "fact": "a Brahmin, given alms by Guru Arjan Dev Ji, said that he had many other houses to beg at, and the salok was spoken about him",
       "type": "commentary",
-      "source": "Faridkot Teeka, Ang 1425 (faridkot.txt lines 168731-168744)",
-      "check": null
+      "source": "Faridkot Teeka alone, Ang 1425 (faridkot.txt lines 168731-168744)",
+      "check": "corrected",
+      "was": "'boasted': the Teeka says only that he said it, out of greed; 'greedy' is left out as not needed"
      },
      {
-      "fact": "the Darpan gives no occasion: the first line is spoken to God (when you alone are on my side, lakhs are), and all creation are beggars at his door",
+      "fact": "the Darpan gives no occasion: the first line is spoken to God, and all creation are beggars at his door",
       "type": "commentary",
-      "source": "Darpan, Ang 1425, ਅਰਥ of salok 4",
-      "check": null
+      "source": "Darpan, Ang 1425, ਅਰਥ of salok 4 (darpan.txt lines 187454-187466)",
+      "check": "confirmed"
      }
     ]
    }
@@ -147,7 +151,7 @@
       "fact": "Sorath is the name of a raagani",
       "type": "commentary",
       "source": "Darpan, Ang 1425 (ਸੋਰਠਿ—ਇਕ ਰਾਗਣੀ); Faridkot Teeka, Ang 1425 (before ਸੋਰਠਿ ਸੋ ਰਸੁ)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -170,29 +174,23 @@
     ]
    },
    {
-    "pa": "ਗੰਧਰਬ-ਨਗਰ (ਗੰਧਰਬ ਦੇਵਤਿਆਂ ਦੇ ਗਵਈਏ ਹਨ): ਅਸਮਾਨ ਵਿੱਚ ਦਿਸਦਾ ਖ਼ਿਆਲੀ ਸ਼ਹਿਰ, ਜੋ ਅਸਲ ਵਿੱਚ ਹੁੰਦਾ ਨਹੀਂ। ਇਸ ਨੂੰ ਹਰਿਚੰਦ ਦੀ ਨਗਰੀ ਵੀ ਕਹਿੰਦੇ ਹਨ।",
-    "en": "The city of the gandharvas, the gods' musicians: an imaginary city seen in the sky, which is not really there. It is also called the city of Harichand.",
+    "pa": "ਗੰਧਰਬ-ਨਗਰ: ਅਸਮਾਨ ਵਿੱਚ ਦਿਸਦਾ ਖ਼ਿਆਲੀ ਸ਼ਹਿਰ, ਜੋ ਅਸਲ ਵਿੱਚ ਹੁੰਦਾ ਨਹੀਂ; ਅੱਖਾਂ ਦਾ ਧੋਖਾ। ਗੰਧਰਬ ਪੁਰਾਣਾਂ ਵਿੱਚ ਦੇਵਤਿਆਂ ਦੇ ਗਵੱਈਏ ਹਨ।",
+    "en": "The city of the gandharvas: an imaginary city seen in the sky, which is not really there; a trick of the eyes. In the Puranas the gandharvas are the gods' musicians.",
     "from": [
      0
     ],
     "facts": [
      {
-      "fact": "the gandharva city is an imaginary city in the sky, a mirage",
+      "fact": "an imaginary city in the sky, which only seems to be there",
       "type": "language",
-      "source": "monier-williams, gandharva-nagara; Faridkot Teeka, Ang 1425 (on ਵੁਠੇ ਨਗਰ ਗੰਧ੍ਰਬ)",
-      "check": null
-     },
-     {
-      "fact": "it is the same as the city of Harichand",
-      "type": "commentary",
-      "source": "Darpan, Ang 1425 (ਨਗਰ ਗੰਧ੍ਰਬ—ਗੰਧਰਬ ਨਗਰ, ਹਰਿਚੰਦ ਦੀ ਨਗਰੀ)",
-      "check": null
+      "source": "monier-williams, gandharva-nagara; Faridkot Teeka, Ang 1425 (on ਵੁਠੇ ਨਗਰ ਗੰਧ੍ਰਬ, faridkot.txt lines 168819-168821); Darpan, Ang 1425 (ਨਗਰ ਗੰਧ੍ਰਬ)",
+      "check": "confirmed"
      },
      {
       "fact": "the gandharvas are the gods' musicians",
       "type": "commentary",
-      "source": "Darpan, on ਗੰਧਰਬ (ਦੇਵਤਿਆਂ ਦੇ ਗਵਈਏ, ਦੇਵਤਿਆਂ ਦੇ ਰਾਗੀ; darpan.txt lines 29791, 54178)",
-      "check": null
+      "source": "Darpan, on ਗੰਧਰਬ (darpan.txt lines 29791, 54178)",
+      "check": "confirmed"
      }
     ]
    }
@@ -204,43 +202,27 @@
   ],
   "1426.8": [
    {
-    "pa": "ਆਮ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਜੀ ਨੇ ਇਹ ਸਲੋਕ ਦਿੱਲੀ ਦੀ ਕੈਦ ਵਿੱਚ, ਆਪਣੀ ਸ਼ਹੀਦੀ (੧੬੭੫) ਤੋਂ ਥੋੜ੍ਹਾ ਪਹਿਲਾਂ ਲਿਖੇ; ਕਈ ਇਹਨਾਂ ਨੂੰ ਉਸ ਤੋਂ ਪਹਿਲਾਂ ਦੇ ਮੰਨਦੇ ਹਨ। ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਨੇ ਇਹ ਗ੍ਰੰਥ ਵਿੱਚ ਸ਼ਾਮਲ ਕੀਤੇ।",
-    "en": "It is commonly believed that Guru Tegh Bahadur Ji composed these saloks in prison in Delhi, shortly before his martyrdom (1675); some hold that they are earlier. Guru Gobind Singh Ji added them to the Granth.",
+    "pa": "ਆਮ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਗੁਰੂ ਤੇਗ਼ ਬਹਾਦਰ ਜੀ ਨੇ ਇਹ ਸਲੋਕ ਦਿੱਲੀ ਦੀ ਕੈਦ ਵਿੱਚ, ਆਪਣੀ ਸ਼ਹੀਦੀ (੧੬੭੫) ਤੋਂ ਪਹਿਲਾਂ ਲਿਖੇ; ਕੁਝ ਲੋਕ ਕਹਿੰਦੇ ਹਨ ਕਿ ਇਹ ਉਸ ਤੋਂ ਵੀ ਪਹਿਲਾਂ ਦੇ ਹਨ। ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਨੇ ਇਹ ਗ੍ਰੰਥ ਵਿੱਚ ਸ਼ਾਮਲ ਕੀਤੇ।",
+    "en": "It is commonly believed that Guru Tegh Bahadur Ji composed these saloks in prison in Delhi, before his martyrdom (1675); some say that they are earlier. Guru Gobind Singh Ji added them to the Granth.",
     "facts": [
      {
       "fact": "the saloks are commonly believed to have been composed in the kotwali in Delhi before the Guru's martyrdom; some hold that they are earlier",
       "type": "tradition",
-      "source": "https://eos.learnpunjabi.org/SALOK%20MAHALLA%209%20.html ; https://www.thesikhencyclopedia.com/salok-mahalla (both opened); Faridkot Teeka, Ang 1426 (introduction to the saloks, faridkot.txt lines 168905-168926)",
-      "check": null
+      "source": "https://eos.learnpunjabi.org/SALOK%20MAHALLA%209%20.html ; https://www.thesikhencyclopedia.com/salok-mahalla (both opened); Faridkot Teeka, Ang 1426 (introduction to the saloks: a letter written from the kotwali in Delhi, faridkot.txt lines 168905-168926)",
+      "check": "corrected",
+      "was": "'shortly before' his martyrdom: the sources say only 'before'"
      },
      {
       "fact": "Guru Gobind Singh Ji added them to the Granth",
       "type": "history",
       "source": "https://eos.learnpunjabi.org/SALOK%20MAHALLA%209%20.html ; https://www.thesikhencyclopedia.com/salok-mahalla",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Guru Tegh Bahadur Ji was martyred in Delhi in 1675",
       "type": "history",
       "source": "https://en.wikipedia.org/wiki/Guru_Tegh_Bahadur ; https://escholarship.org/content/qt3t47n1kj/qt3t47n1kj.pdf",
-      "check": null
-     }
-    ]
-   }
-  ],
-  "1427.2": [
-   {
-    "pa": "ਪੰਜ ਤੱਤ: ਧਰਤੀ, ਪਾਣੀ, ਅੱਗ, ਹਵਾ ਅਤੇ ਆਕਾਸ਼।",
-    "en": "The five elements: earth, water, fire, air and ether.",
-    "from": [
-     0
-    ],
-    "facts": [
-     {
-      "fact": "the five elements are earth, water, fire, air and ether",
-      "type": "scripture",
-      "source": "bhagavata-purana 2.5.25-2.5.29",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -270,19 +252,19 @@
       "fact": "the Ram of this line is Sri Ram Chandra",
       "type": "commentary",
       "source": "Darpan, Ang 1429, ਅਰਥ of salok 50",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "Ram was born as a part of Vishnu and was crowned at Ayodhya",
+      "fact": "Ram was born as a half of Vishnu and was crowned king at Ayodhya",
       "type": "scripture",
       "source": "valmiki-ramayana bala.18.11, yuddha.128.61-yuddha.128.67",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "elsewhere in these saloks Ram is God",
       "type": "scripture",
       "source": "guru-granth-sahib 1426.16, 1427.18, 1428.11",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -301,48 +283,67 @@
     ]
    },
    {
-    "pa": "ਪਰੰਪਰਾ ਹੈ ਕਿ ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਜੀ ਨੇ ਇਹ ਦੋਹਰਾ ਦਿੱਲੀ ਦੀ ਕੈਦ ਵਿੱਚੋਂ ਆਪਣੇ ਪੁੱਤਰ, ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ, ਨੂੰ ਪਰਖਣ ਲਈ ਭੇਜਿਆ, ਅਤੇ ਅਗਲਾ ਦੋਹਰਾ ਪੁੱਤਰ ਦਾ ਜਵਾਬ ਹੈ। ਦਰਪਣ ਇਸ ਸਾਖੀ ਨੂੰ ਨਹੀਂ ਮੰਨਦਾ: ਉਸ ਅਨੁਸਾਰ ਇੱਥੇ ਬੰਧਨ ਮਾਇਆ ਦੇ ਮੋਹ ਦੇ ਹਨ।",
-    "en": "By tradition Guru Tegh Bahadur Ji sent this couplet from prison in Delhi to test his son, Guru Gobind Singh Ji, and the next couplet is the son's answer. The Darpan does not accept the story: by it, the bonds here are those of attachment to Maya.",
+    "pa": "ਪਰੰਪਰਾ ਹੈ ਕਿ ਗੁਰੂ ਤੇਗ਼ ਬਹਾਦਰ ਜੀ ਨੇ ਇਹ ਦੋਹਰਾ ਦਿੱਲੀ ਦੀ ਕੈਦ ਵਿੱਚੋਂ ਆਪਣੇ ਪੁੱਤਰ, ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ, ਦਾ ਹੌਸਲਾ ਪਰਖਣ ਲਈ ਲਿਖ ਭੇਜਿਆ, ਅਤੇ ਅਗਲਾ ਦੋਹਰਾ ਉਹਨਾਂ ਦਾ ਜਵਾਬ ਹੈ। ਦਰਪਣ ਇਹ ਸਾਖੀ ਨਹੀਂ ਮੰਨਦਾ: ਉਸ ਅਨੁਸਾਰ ਗੁਰੂ ਜੀ ਆਪਣੀ ਖ਼ੁਸ਼ੀ ਨਾਲ ਸ਼ਹੀਦ ਹੋਣ ਗਏ ਸਨ, ਅਤੇ ਇੱਥੇ ਬੰਧਨ ਮਾਇਆ ਦੇ ਮੋਹ ਦੇ ਹਨ।",
+    "en": "By tradition Guru Tegh Bahadur Ji wrote this couplet from prison in Delhi to test the courage of his son, Guru Gobind Singh Ji, and the next couplet is his answer. The Darpan does not accept the story: by it, the Guru went to his martyrdom of his own free will, and the bonds here are those of attachment to Maya.",
     "facts": [
      {
-      "fact": "the couplet was written from prison in Delhi to test Guru Gobind Singh Ji, and the next is his answer",
+      "fact": "the couplet was written from prison in Delhi to Guru Gobind Singh Ji, to test the strength of his heart, and the next is his answer",
       "type": "tradition",
-      "source": "Shabdarth (SGPC 1936-41), Ang 1429, footnote to ਦੋਹਰਾ (sgpc-1936-41.txt near line 176313); Faridkot Teeka, Ang 1429 (before saloks 53 and 54)",
-      "check": null
+      "source": "Shabdarth (SGPC 1936-41), Ang 1429, footnote to ਦੋਹਰਾ ('they say', sgpc-1936-41.txt after the notes to Ang 1429); Faridkot Teeka, Ang 1429 (before saloks 53 and 54). The Teeka's own footnote there records another tradition too: the first couplet is the Guru's prayer, and the second God's answer",
+      "check": "confirmed"
      },
      {
-      "fact": "the Darpan holds the story of the test to be made up, and reads the bonds as those of attachment to Maya",
+      "fact": "the Darpan holds the story of the test to be made up: the Guru went to Delhi gladly, to be martyred for the suffering",
       "type": "commentary",
-      "source": "Darpan, the discussion of Bhagat Sadhna's shabad, Ang 858 (darpan.txt lines 105417-105466); Darpan, Ang 1429, ਅਰਥ of salok 53",
-      "check": null
+      "source": "Darpan, the discussion of Bhagat Sadhna's shabad, Ang 858 (darpan.txt lines 105417-105466)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the Darpan reads the bonds as those of attachment to Maya",
+      "type": "commentary",
+      "source": "Darpan, Ang 1429, ਅਰਥ of salok 53 (darpan.txt lines 187978-187984)",
+      "check": "confirmed"
      }
     ]
    }
   ],
   "1429.7": [
    {
-    "pa": "ਪਰੰਪਰਾ ਹੈ ਕਿ ਇਹ ਦੋਹਰਾ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਦਾ ਜਵਾਬ ਹੈ, ਉਸ ਪਹਿਲੇ ਦੋਹਰੇ ਦਾ ਜੋ ਉਹਨਾਂ ਦੇ ਪਿਤਾ ਜੀ ਨੇ ਦਿੱਲੀ ਦੀ ਕੈਦ ਵਿੱਚੋਂ ਭੇਜਿਆ ਸੀ; ਗ੍ਰੰਥ ਦੀਆਂ ਕੁਝ ਪੁਰਾਣੀਆਂ ਬੀੜਾਂ ਵਿੱਚ ਇਸ ਨਾਲ ਦਸਵੇਂ ਗੁਰੂ ਦਾ ਨਿਸ਼ਾਨ (ਮਹਲਾ ੧੦) ਹੈ। ਦਰਪਣ ਇਸ ਸਾਖੀ ਨੂੰ ਨਹੀਂ ਮੰਨਦਾ।",
-    "en": "By tradition this couplet is the answer of Guru Gobind Singh Ji to the one before it, which his father had sent him from prison in Delhi; some old copies of the Granth mark it as the Tenth Guru's (Mahalla 10). The Darpan does not accept the story.",
+    "pa": "ਪਰੰਪਰਾ ਹੈ ਕਿ ਇਹ ਦੋਹਰਾ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਦਾ ਜਵਾਬ ਹੈ, ਉਸ ਪਿਛਲੇ ਦੋਹਰੇ ਦਾ ਜੋ ਉਹਨਾਂ ਦੇ ਪਿਤਾ ਜੀ ਨੇ ਦਿੱਲੀ ਦੀ ਕੈਦ ਵਿੱਚੋਂ ਭੇਜਿਆ ਸੀ। ਕੁਝ ਪੁਰਾਣੀਆਂ ਬੀੜਾਂ ਵਿੱਚ ਇਸ ਨਾਲ 'ਮਹਲਾ ੧੦' (ਦਸਵੇਂ ਗੁਰੂ) ਲਿਖਿਆ ਹੈ; ਅੱਜ ਦੇ ਗ੍ਰੰਥ ਵਿੱਚ ਇਹ ਨੌਵੇਂ ਗੁਰੂ ਦੇ ਸਲੋਕਾਂ ਵਿੱਚ ਹੀ ਹੈ। ਦਰਪਣ ਇਹ ਸਾਖੀ ਨਹੀਂ ਮੰਨਦਾ।",
+    "en": "By tradition this couplet is Guru Gobind Singh Ji's answer to the one before it, which his father had sent from prison in Delhi. Some old copies of the Granth mark it 'Mahalla 10' (the Tenth Guru); in today's Granth it stands among the Ninth Guru's saloks, with no such mark. The Darpan does not accept the story.",
     "facts": [
      {
-      "fact": "the couplet is Guru Gobind Singh Ji's answer; some copies, such as Bhai Banno's, head it Mahalla 10",
+      "fact": "the couplet is Guru Gobind Singh Ji's answer to his father's couplet from prison",
       "type": "tradition",
-      "source": "Shabdarth (SGPC 1936-41), Ang 1429, footnote to ਦੋਹਰਾ (sgpc-1936-41.txt lines 176313-176316); Faridkot Teeka, Ang 1429 (between saloks 53 and 54); https://escholarship.org/content/qt3t47n1kj/qt3t47n1kj.pdf (Pashaura Singh: the Banno and some other manuscripts have the label; he himself holds the couplet to be Guru Tegh Bahadur Ji's and rejects the story)",
-      "check": null
+      "source": "Shabdarth (SGPC 1936-41), Ang 1429, footnote to ਦੋਹਰਾ; Faridkot Teeka, Ang 1429 (between saloks 53 and 54)",
+      "check": "confirmed"
      },
      {
-      "fact": "the Darpan holds the story to be made up",
+      "fact": "some old copies, such as Bhai Banno's, head it Mahalla 10",
+      "type": "history",
+      "source": "Shabdarth and Faridkot Teeka, as above; https://escholarship.org/content/qt3t47n1kj/qt3t47n1kj.pdf (Pashaura Singh: the Banno and some other manuscripts have the label, the Damdama ones do not; he himself holds the couplet to be Guru Tegh Bahadur Ji's and rejects the story)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "in today's Granth it stands under the heading Salok Mahalla 9, with no heading of its own",
+      "type": "scripture",
+      "source": "guru-granth-sahib 1426.8, 1429.7",
+      "check": "corrected",
+      "was": "the footnote gave the Mahalla 10 mark without saying that the Granth as it is read has none"
+     },
+     {
+      "fact": "the Darpan holds the story to be made up, and reads this couplet too of the bonds of attachment to Maya",
       "type": "commentary",
-      "source": "Darpan, the discussion of Bhagat Sadhna's shabad, Ang 858 (darpan.txt lines 105438-105466)",
-      "check": null
+      "source": "Darpan, the discussion of Bhagat Sadhna's shabad, Ang 858 (darpan.txt lines 105438-105466); Darpan, Ang 1429, ਅਰਥ of salok 54",
+      "check": "confirmed"
      }
     ]
    }
   ],
   "1429.11": [
    {
-    "pa": "ਮੁੰਦਾਵਣੀ: ਸ਼ਬਦਾਰਥ ਅਨੁਸਾਰ ਬੁਝਾਰਤ; ਹੋਰ ਇਸ ਨੂੰ ਗ੍ਰੰਥ ਦੇ ਅੰਤ ਤੇ ਲੱਗੀ ਮੋਹਰ ਮੰਨਦੇ ਹਨ। ਪਹਿਲੀ ਮੁਦਾਵਣੀ (ਅੰਗ ੬੪੫) ਵਿੱਚ ਗੁਰੂ ਅਮਰਦਾਸ ਜੀ ਨੇ ਥਾਲ ਦੀਆਂ ਤਿੰਨ ਚੀਜ਼ਾਂ ਦੇ ਨਾਂ ਨਹੀਂ ਦੱਸੇ; ਇੱਥੇ ਦੱਸੇ ਹਨ। ਸ਼ਬਦਾਰਥ ਅਨੁਸਾਰ ਥਾਲ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਹੈ; ਦਰਪਣ ਅਨੁਸਾਰ ਬੰਦੇ ਦਾ ਹਿਰਦਾ।",
-    "en": "Mundavani: by the Shabdarth, a riddle; others take it as the seal that closes the Granth. In an earlier Mudavani (Ang 645) Guru Amar Das Ji left the three things in the plate unnamed; here they are named. By the Shabdarth the plate is Guru Granth Sahib; by the Darpan it is a person's heart.",
+    "pa": "ਮੁੰਦਾਵਣੀ: ਸ਼ਬਦਾਰਥ ਅਨੁਸਾਰ ਬੁਝਾਰਤ; ਆਮ ਕਰਕੇ ਇਸ ਨੂੰ ਗ੍ਰੰਥ ਦੇ ਅੰਤ ਤੇ ਲੱਗੀ ਮੋਹਰ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ। ਸ਼ਬਦਾਰਥ ਅਤੇ ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਥਾਲ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਹੈ; ਦਰਪਣ ਅਨੁਸਾਰ ਬੰਦੇ ਦਾ ਹਿਰਦਾ।",
+    "en": "Mundavani: by the Shabdarth, a riddle; more commonly it is taken as the seal set at the end of the Granth. By the Shabdarth and the Faridkot Teeka the plate is Guru Granth Sahib; by the Darpan, a person's heart.",
     "from": [
      0
     ],
@@ -350,46 +351,48 @@
      {
       "fact": "mundavani is a riddle, and the plate is Guru Granth Sahib, which ends here",
       "type": "commentary",
-      "source": "Shabdarth (SGPC 1936-41), Ang 1429, footnote to ਮੁੰਦਾਵਣੀ (sgpc-1936-41.txt after line 176316)",
-      "check": null
+      "source": "Shabdarth (SGPC 1936-41), Ang 1429, footnote to ਮੁੰਦਾਵਣੀ",
+      "check": "confirmed"
      },
      {
-      "fact": "more commonly it is understood as a seal or stamp set at the close of the Granth",
+      "fact": "more commonly it is understood as a seal set at the close of the Granth",
       "type": "commentary",
       "source": "https://eos.learnpunjabi.org/MUNDAVANI%20(LIT.%20A%20SEAL%20OR%20RIDDLE).html (opened); Faridkot Teeka, Ang 1429 (before ਮੁੰਦਾਵਣੀ: a cover set over the plate, so that nothing more is added)",
-      "check": null
+      "check": "corrected",
+      "was": "'others take it' did not say that this is the commoner view"
      },
      {
-      "fact": "Guru Amar Das Ji's salok on the same theme does not name the three things",
-      "type": "scripture",
-      "source": "guru-granth-sahib 645.5; Darpan, Ang 1429 (note on the heading)",
-      "check": null
+      "fact": "the plate is Guru Granth Sahib",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 1429 (on ਥਾਲ ਵਿਚਿ)",
+      "check": "confirmed"
      },
      {
       "fact": "by the Darpan the plate is a person's heart",
       "type": "commentary",
-      "source": "Darpan, Ang 1429 (ਥਾਲ ਵਿਚਿ—ਹਿਰਦੇ-ਥਾਲ ਵਿਚ)",
-      "check": null
+      "source": "Darpan, Ang 1429 (ਥਾਲ ਵਿਚਿ, and ਅਰਥ)",
+      "check": "confirmed"
      }
     ]
    }
   ],
   "1429.12": [
    {
-    "pa": "ਸ਼ਬਦਾਰਥ ਅਤੇ ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ, ਗ੍ਰੰਥ ਪੂਰਾ ਹੋਣ ਤੇ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਇੱਥੇ ਪ੍ਰਭੂ ਦਾ ਸ਼ੁਕਰ ਕਰਦੇ ਹਨ ਕਿ ਉਸ ਨੇ ਉਹਨਾਂ ਨੂੰ ਇੰਨਾ ਵੱਡਾ ਕੰਮ ਕਰਨ ਜੋਗਾ ਬਣਾਇਆ।",
-    "en": "By the Shabdarth and the Faridkot Teeka, Guru Arjan Dev Ji here thanks God, now that the Granth is complete, for making him able to do so great a work.",
+    "pa": "ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੇ ਇਹ ਬੇਨਤੀ ਗ੍ਰੰਥ ਪੂਰਾ ਹੋਣ ਤੇ ਕੀਤੀ। ਸ਼ਬਦਾਰਥ ਅਨੁਸਾਰ ਉਹ ਇੱਥੇ ਪ੍ਰਭੂ ਦਾ ਸ਼ੁਕਰ ਕਰਦੇ ਹਨ ਕਿ ਉਸ ਨੇ ਉਹਨਾਂ ਨੂੰ ਇੰਨਾ ਵੱਡਾ ਕੰਮ ਕਰਨ ਜੋਗਾ ਬਣਾਇਆ।",
+    "en": "By the Faridkot Teeka, Guru Arjan Dev Ji made this prayer when the Granth was complete. By the Shabdarth, he thanks God here for making him able to do so great a work.",
     "facts": [
      {
       "fact": "in this salok the Guru thanks God for the power to do so great a work; jog is 'worthy' of making this bani",
       "type": "commentary",
       "source": "Shabdarth (SGPC 1936-41), Ang 1429, footnote to the second salok and the note on ਜੋਗੁ",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the Guru makes this prayer at the completion of Guru Granth Sahib",
       "type": "commentary",
       "source": "Faridkot Teeka, Ang 1429 (before ਤੇਰਾ ਕੀਤਾ ਜਾਤੋ ਨਾਹੀ, faridkot.txt lines 169262-169266)",
-      "check": null
+      "check": "corrected",
+      "was": "the two commentaries were run together; each now has what it says"
      }
     ]
    }
@@ -403,7 +406,7 @@
       "fact": "Raagmala means a garland of raags, and the text is a list of raags, their raginis and sons",
       "type": "language",
       "source": "monier-williams, mālā; guru-granth-sahib 1429.13; https://www.thesikhencyclopedia.com/ragmaia/",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -412,8 +415,18 @@
    }
   ]
  },
- "dropped": {},
+ "dropped": {
+  "1427.2": [
+   {
+    "from": 0,
+    "why": "a general term: the meaning says 'the body of the five elements', and the line is plain without the list; the same words have no footnote at the Granth's other verses (19.2, 884.3, 1030.1, 1038.1)",
+    "en": "The five elements: earth, water, fire, air and ether.",
+    "pa": "ਪੰਜ ਤੱਤ: ਧਰਤੀ, ਪਾਣੀ, ਅੱਗ, ਹਵਾ ਅਤੇ ਆਕਾਸ਼।"
+   }
+  ]
+ },
  "meaning_fixes": [],
  "new_shared": {},
- "checked": false
+ "checked": true,
+ "applied": true
 }
