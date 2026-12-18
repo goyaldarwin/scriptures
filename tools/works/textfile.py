@@ -10,13 +10,23 @@
     <line>                         … and its lines, one per line
     [take <work> <id>]             a verse of another work, unchanged; it joins this text's part and section
     [take <work> <id> .. <id>]     a run of another work's verses, with their sections and topics; it joins this text's part
+    [take <work> <id> .. <id> as <section id>]   a run that has this work's own numbers: its verses are <section id>.1, .2 … in this
+                                   text's section, counted and cited here as this book counts them (the Gītā in the Mahābhārata)
 
 write() makes the file from verses; source scripts use it, so a text made from a book or a PDF reads like a typed one.
 """
 import re
 
 HEAD = re.compile(r'\[(?P<id>[^\s\]]+) (?P<y>[a-z0-9_]+)(?: (?P<n>[^\s\]]+))?\]')
-TAKE = re.compile(r'\[take (?P<w>[a-z0-9-]+) (?P<a>[^\s\]]+)(?: \.\. (?P<b>[^\s\]]+))?\]')
+TAKE = re.compile(r'\[take (?P<w>[a-z0-9-]+) (?P<a>[^\s\]]+)(?: \.\. (?P<b>[^\s\]]+))?(?: as (?P<as>[^\s\]]+))?\]')
+
+def renumber(v, by):
+    """The numbers between ॥ … ॥ in a verse's lines, or in a meaning, moved by a number (a taken verse counted as another book counts it)."""
+    if not by: return v
+    if isinstance(v, list): return [renumber(x, by) for x in v]
+    if not isinstance(v, str): return v
+    def num(m): n = str(int(m[0]) + by); return n.translate(str.maketrans('0123456789', '०१२३४५६७८९')) if m[0][0] > '9' else n
+    return re.sub('॥[^॥\u0904-\u0963]*॥', lambda m: re.sub('[०-९]+|[0-9]+', num, m[0]), v)
 
 def write(path, items, topics, part_keys, lang, header):
     """items: [{id, p, s, y, n, v, l?}] in order; topics: [{id, hi, en, pa?}]; part_keys: the key of each part by index;
@@ -29,7 +39,9 @@ def write(path, items, topics, part_keys, lang, header):
         if x['s'] != sec: sec = x['s']; out.append(f'@section {sec}')
         l = x.get('l', lang)
         if l != cur: cur = l; out.append(f'@lang {l}')
-        if x['id'] in T: t = T[x['id']]; out.append(f"@topic {t['hi']} | {t['en']}" + (f" | {t['pa']}" if t.get('pa') else ''))
+        if x['id'] in T and 'take' in x: x = dict(x); t = T[x['id']]; out.append(f"@topic {t['hi']} | {t['en']}")
+        elif x['id'] in T: t = T[x['id']]; out.append(f"@topic {t['hi']} | {t['en']}" + (f" | {t['pa']}" if t.get('pa') else ''))
+        if 'take' in x: out.append(x['take']); continue
         out.append(f"[{x['id']} {x['y']}{' ' + x['n'] if x.get('n') else ''}]")
         out += x['v']
     open(path, 'w', encoding='utf-8').write('\n'.join(out) + '\n')

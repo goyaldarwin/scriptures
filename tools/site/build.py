@@ -5,7 +5,7 @@ python3 tools/site/build.py
      re-writes the shared glossary and shelf files one entry per line (tools/jsonio.py) and checks that app.js parses;
      stops on any problem
   2. writes the website at the repository root: index.html, app/ (app.js, style.css, fonts.css, fonts, icons), manifest.json, sw.js,
-     privacy.html, get/ (the shared link), CNAME, .nojekyll and .well-known/assetlinks.json
+     privacy.html, get/ (the shared link), CNAME, _config.yml (what GitHub Pages publishes) and .well-known/assetlinks.json
   3. writes dist/Scriptures-offline.html (everything in one file) and dist/Scriptures-artifact.html (for a claude.ai artifact)
 Sources of the app: tools/site/app.js and tools/site/index_template.html. Never edit the generated files.
 """
@@ -238,7 +238,12 @@ function netFirst(req,name,ms){
 self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(u.origin!==location.origin||e.request.method!=='GET')return;
  e.respondWith(u.pathname.includes('/library/')?netFirst(e.request,LIB,2500):netFirst(e.request,V,0));});
 """ % (ver, json.dumps(files)))
-open(os.path.join(SITE, '.nojekyll'), 'w').write('')
+open(os.path.join(SITE, '_config.yml'), 'w').write('''# The site GitHub Pages publishes from main: the app and the library it reads, and nothing else. What we work with (tools, the
+# sources, the records, the notes) stays in the repository and is not published: it is more than half the size, and GitHub's
+# limit for a site is 1 GB. tools/site/published.py checks what is published, and how big it is.
+include: [".well-known"]
+exclude: [tools, docs, apps, dist, CLAUDE.md, README.md, requirements.txt]
+''')
 shutil.copy(os.path.join(ROOT, 'tools', 'site', 'privacy.html'), os.path.join(SITE, 'privacy.html'))   # the privacy policy the app stores link to
 # /get: the one link ☰ › Share the app sends. An Android phone goes on to the store app's page (library/apps.json → "store"),
 # an iPhone or iPad to its App Store page ("appstore", once the app is there); ?app=<id> picks the app, else the first that has

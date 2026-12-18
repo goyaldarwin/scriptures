@@ -1427,6 +1427,16 @@ async def main():
             return {none, fn1, fn0, sw, pick, shown}; })()""")
         check('footnotes: under their meaning, hidden by ☰ › More settings › Footnotes, which only a work with footnotes shows', all(cm['none']) and cm['fn1'] and cm['fn0'] and cm['sw'], cm)
         check('commentary: its picker only for a work with one, Off until chosen; when chosen, after the meanings under its name, with its footnotes', all(cm['pick']) and all(cm['shown']), cm)
+        # one commentary in two languages: one line in Sources, shown in the languages lit in the capsule, its name once; an
+        # older choice of either language is that commentary
+        cl = await ev("""(async () => { await openWork('narayana-upanishad', true); show('home'); const S0 = JSON.stringify(S.settings), C0 = JSON.stringify(S.src[W.id] || {});
+            S.settings.recite = false; S.settings.layers = {h: false, e: true, w: false}; S.src[W.id] = {cm: 'hi-scriptures'}; await loadSources('meanings');
+            show('settings'); await new Promise(r => setTimeout(r, 200)); const sel = document.querySelector('#setBody [data-src="cm"]');
+            const menu = [...sel.options].map(o => o.textContent), old = []; for (const v of ['en-scriptures', 'hi-scriptures']){ S.src[W.id] = {cm: v}; renderSettings(); old.push(document.querySelector('#setBody [data-src="cm"]').value); }
+            const at = (h, e) => { S.settings.layers = {h, e, w: false}; const d = document.createElement('div'); d.innerHTML = verseHTML(0); return [...d.querySelectorAll('.layer.cm')].map(c => c.lang + (c.querySelector('.lbl') ? '*' : '')).join(' '); };
+            const r = {menu, old, en: at(false, true), hi: at(true, false), both: at(true, true), none: at(false, false)};
+            S.settings = JSON.parse(S0); S.src[W.id] = JSON.parse(C0); save(); await loadSources('meanings'); show('home'); return r; })()""")
+        check('commentary in two languages: one line in Sources; shown in the languages lit in the capsule, its name once', len(cl['menu']) == 2 and cl['old'] == ['hi-scriptures'] * 2 and [cl['en'], cl['hi'], cl['both'], cl['none']] == ['en*', 'hi*', 'hi* en', ''], cl)
         # a footnote grows and shrinks with A−/A+, a step below its meaning, never larger
         fz = await ev("""(async () => { await openWork('bhagavata-purana', true); show('home'); const S0 = JSON.stringify(S.settings);
             S.settings.layers = {h: true, e: false, w: false}; S.settings.recite = false; delete S.settings.fn; syncLayers();

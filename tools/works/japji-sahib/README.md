@@ -24,6 +24,8 @@ The folder's format: `tools/works/README.md`.
   They were checked against Prof. Sahib Singh's Darpan and the Faridkot Teeka, and against the translations of Sant Singh
   Khalsa and Manmohan Singh (English) and Manmohan Singh, Prof. Sahib Singh and the Faridkot Teeka (Punjabi), with no
   run of 10 or more words in common (`tools/meanings/overlap.py`).
+- **Footnotes** are ours, written and corrected in `footnotes/`, each with its facts and their sources, checked by a second reader (`docs/HOW-TO.md`, "Write footnotes or a commentary"); the footnotes in `meanings/` are made from there.
+- **Our commentary** (`commentary/pa/scriptures.json`, `commentary/en/scriptures.json`; the owner asked for it on this bani alone, in Punjabi and English): made from `commentary-record/`, each fact with its source (the Darpan, the Faridkot Teeka, the Shabdarth, the Granth), checked by a second reader; the five khands (pauris 34–37) are told as one journey.
 - `commentary/pa/faridkot.json` — the Faridkot Teeka, line by line, as typed in the Shabad OS database (CC BY-SA 4.0), made by
   `tools/works/guru-granth-sahib/source/faridkot.py` (its choices: `tools/works/guru-granth-sahib/reconciliation.md` §5).
 - The meanings of the Japji's Gurmukhi words are in `library/glossary/pa.json`.

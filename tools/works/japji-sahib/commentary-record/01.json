@@ -1,0 +1,565 @@
+{
+ "notes": {
+  "mool": [
+   {
+    "pa": "ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਇੱਕ ਦੇ ਅੰਕ ਨਾਲ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ। ਅੱਗੇ ਦੱਸਿਆ ਹੈ ਕਿ ਉਹ ਇੱਕ ਕੌਣ ਹੈ। ਉਹ ਆਪਣੀ ਬਣਾਈ ਦੁਨੀਆ ਤੋਂ ਦੂਰ ਨਹੀਂ ਬੈਠਾ: ਬਣਾਉਣ ਵਾਲਾ ਵੀ ਉਹੀ ਹੈ, ਤੇ ਸਭ ਦੇ ਅੰਦਰ ਵੀ ਉਹੀ ਵੱਸਦਾ ਹੈ। ਆਸਾ ਦੀ ਵਾਰ ਵਿੱਚ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਕਹਿੰਦੇ ਹਨ ਕਿ ਹਵਾ, ਦਰਿਆ, ਸੂਰਜ ਤੇ ਚੰਦ ਸਭ ਰੱਬ ਦੇ ਡਰ ਵਿੱਚ ਚੱਲਦੇ ਹਨ; ਸਿਰਫ਼ ਨਿਰੰਕਾਰ ਨੂੰ ਕਿਸੇ ਦਾ ਡਰ ਨਹੀਂ। ਅਸੀਂ ਆਪਣੇ ਤੋਂ ਤਕੜੇ ਤੋਂ ਡਰਦੇ ਹਾਂ, ਤੇ ਵੈਰ ਉਸ ਨਾਲ ਰੱਖਦੇ ਹਾਂ ਜਿਸ ਨੂੰ ਬਿਗਾਨਾ ਸਮਝਦੇ ਹਾਂ। ਉਸ ਇੱਕ ਲਈ ਨਾ ਕੋਈ ਤਕੜਾ ਹੈ, ਨਾ ਕੋਈ ਬਿਗਾਨਾ। ਅਖ਼ੀਰਲੇ ਸ਼ਬਦ ਦੱਸਦੇ ਹਨ ਕਿ ਉਹ ਮਿਲਦਾ ਕਿਵੇਂ ਹੈ: ਗੁਰੂ ਦੀ ਮਿਹਰ ਨਾਲ, ਆਪਣੀ ਚਲਾਕੀ ਨਾਲ ਨਹੀਂ। ਦਰਪਣ ਅਨੁਸਾਰ ‘ਸਤਿ’ ਉਸ ਦਾ ਨਾਮ ਹੈ: ਉਹ ਜੋ ਹੈ। ਫ਼ਰੀਦਕੋਟ ਵਾਲਾ ਟੀਕਾ ਸ਼ਬਦਾਂ ਨੂੰ ਹੋਰ ਤਰ੍ਹਾਂ ਵੰਡਦਾ ਹੈ: ਉਹ ‘ਸਤਿ’ ਹੈ, ਭਾਵ ਕਦੇ ਨਹੀਂ ਮਿਟਦਾ, ਅਤੇ ਨਾਂਵਾਂ ਤੇ ਸ਼ਕਲਾਂ ਵਾਲੀ ਇਸ ਦੁਨੀਆ ਦਾ ਕਰਤਾ ਹੈ।",
+    "en": "The Guru Granth Sahib begins with a number: one. What follows tells who that One is. He is not far from what he made: he is the Creator, and he lives in all of it. In Asa di Var, Guru Nanak Dev Ji says that the wind, the rivers, the sun and the moon all move in God's fear; only the Formless One fears no one. We fear someone stronger than us, and we bear a grudge against someone we take to be a stranger. For the One, no one is stronger and no one is a stranger. The last words say how he is found: by the Guru's grace, not by our own cleverness. By the Darpan, Sat is his Name: the One who is. The Faridkot Teeka divides the words in another way: he is Sat, one who never perishes, and he is the maker of this world of names and forms.",
+    "facts": [
+     {
+      "fact": "wind, rivers, sun and moon are in God's fear; only the Formless One is without fear",
+      "type": "scripture",
+      "source": "guru-granth-sahib 464.3 (Ang 464)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the One is maker and dwells in all; unborn, self-existent, found by the Guru's grace; Sat, the One who is, is his Name",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, Mool Mantar (Ang 1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "sat: never perishing in the three times; naam: the world of name and form, of which he is the maker",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Japji Sahib, the short meaning of the Mool Mantar given after the opening salok (tools/works/japji-sahib/commentary/pa/faridkot.json, salok.open)",
+      "check": "corrected",
+      "was": "the commentary said 'true in past, present and future' and 'world of names'; the Teeka says free of destruction in the three times, and the world of name and form"
+     },
+     {
+      "fact": "fear is of one who is stronger and enmity is towards another; the One has neither over or beside him (our opening of nirbhau nirvair after Ik Oankar)",
+      "type": "scripture",
+      "source": "japji-sahib mool, lines 1-2, with the Darpan's meaning of them (Ang 1)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "jap": [
+   {
+    "pa": "ਜਪਣਾ ਹੈ ਰੱਬ ਦਾ ਨਾਮ ਮੁੜ ਮੁੜ ਲੈਣਾ, ਤੇ ਮਨ ਵੀ ਉਸ ਵਿੱਚ ਲਾਈ ਰੱਖਣਾ। ਪਹਿਲੀ ਪਉੜੀ ਸਾਨੂੰ ਰੱਬ ਦੀ ਰਜ਼ਾ ਵਿੱਚ ਚੱਲਣ ਨੂੰ ਕਹੇਗੀ। ਪਰ ਜੋ ਗੱਲ ਸਾਡੀ ਮਰਜ਼ੀ ਦੀ ਨਾ ਹੋਵੇ, ਉਹ ਖ਼ੁਸ਼ੀ ਨਾਲ ਕਿਵੇਂ ਮੰਨੀਏ? ਦਰਪਣ ਇਸੇ ਵਿੱਚੋਂ ਬਾਣੀ ਦੇ ਨਾਂ ਦਾ ਕਾਰਨ ਦੱਸਦਾ ਹੈ: ਰੋਜ਼ ਦੀ ਯਾਦ ਵਿੱਚੋਂ ਪਿਆਰ ਜੰਮਦਾ ਹੈ, ਤੇ ਜਿੱਥੇ ਪਿਆਰ ਹੋਵੇ ਉੱਥੇ ਰਜ਼ਾ ਭਾਰੀ ਨਹੀਂ ਲੱਗਦੀ। ਫ਼ਰੀਦਕੋਟ ਵਾਲਾ ਟੀਕਾ ਇਸ ਸ਼ਬਦ ਨੂੰ ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਨੂੰ ਕਹੀ ਗੱਲ ਮੰਨਦਾ ਹੈ: ਇਸ ਮੰਤਰ ਨੂੰ ਜਪ।",
+    "en": "To jap is to say God's Name again and again, and to keep the mind on him too. Pauri 1 will ask us to walk in God's will. But how can we gladly accept what is not to our own liking? From this the Darpan explains the name of the bani: out of daily remembrance love is born, and where there is love his will does not feel heavy. The Faridkot Teeka takes the word as spoken to Guru Angad Dev Ji: repeat this mantra.",
+    "facts": [
+     {
+      "fact": "the bani is named Jap because remembrance (simran, jap) is what closes the distance: remembering brings love, and love makes God's will sweet",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, introduction, 'Jap ji da samucha bhav', question on the name of the bani",
+      "check": "confirmed"
+     },
+     {
+      "fact": "jap: 'O Angad, repeat this mantra'; from this word the bani has its name",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Japji Sahib, the short meaning of the Mool Mantar given after the opening salok (tools/works/japji-sahib/commentary/pa/faridkot.json, salok.open)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "salok.open": [
+   {
+    "pa": "ਬਾਣੀ ਸਾਨੂੰ ਕੁਝ ਕਹਿਣ ਤੋਂ ਪਹਿਲਾਂ ਇਹ ਦੱਸਦੀ ਹੈ ਕਿ ਗੱਲ ਕਿਸ ਦੀ ਹੈ। ਸੋਚੋ, ਅਸੀਂ ਕਿਸ ਦੇ ਸਹਾਰੇ ਜੀਉਂਦੇ ਹਾਂ: ਘਰ, ਚੰਗਾ ਨਾਂ, ਸਰੀਰ। ਇਹ ਸਭ ਕਦੇ ਸ਼ੁਰੂ ਹੋਏ ਸਨ, ਤੇ ਇੱਕ ਦਿਨ ਮੁੱਕ ਜਾਣਗੇ। ਗੁਰੂ ਜੀ ਸਾਰੇ ਸਮੇਂ ਉੱਤੇ ਨਜ਼ਰ ਮਾਰਦੇ ਹਨ, ਤੇ ਹਰ ਵੇਲੇ ਉਹੀ ਇੱਕ ਲੱਭਦਾ ਹੈ। ਆਸਾ ਦੀ ਵਾਰ ਵਿੱਚ ਉਹ ਮਹਿਲ, ਸੋਨੇ ਤੇ ਸਰੀਰ ਨੂੰ ਕੂੜ ਕਹਿੰਦੇ ਹਨ, ਤੇ ਦੱਸਦੇ ਹਨ ਕਿ ਸਾਰੀ ਦੁਨੀਆ ਤੁਰੀ ਜਾ ਰਹੀ ਹੈ। ਸੋ ਸੱਚ ਉਹ ਹੈ ਜੋ ਟਿਕਿਆ ਰਹੇ। ਇਸ ਨਾਲ ਅਗਲੀ ਪਉੜੀ ਦਾ ਸਵਾਲ ਸੌਖਾ ਹੋ ਜਾਂਦਾ ਹੈ: ਸੱਚਾ ਬਣਨ ਦਾ ਮਤਲਬ ਹੈ ਉਸ ਨਾਲ ਜੁੜ ਕੇ ਜੀਉਣਾ ਜੋ ਸਦਾ ਰਹਿੰਦਾ ਹੈ। ਦਰਪਣ ਇਸ ਸਲੋਕ ਨੂੰ ਬਾਣੀ ਦੇ ਸ਼ੁਰੂ ਦੀ ਉਸਤਤ ਮੰਨਦਾ ਹੈ: ਜਿਸ ਨੂੰ ਯਾਦ ਕਰਨਾ ਹੈ, ਪਹਿਲਾਂ ਉਸ ਨੂੰ ਪਛਾਣ ਲਈਏ।",
+    "en": "Before it asks anything of us, the bani says who it is about. Think of what we lean on: a house, a good name, a body. Each began at some time, and one day each will end. The Guru looks over the whole of time, and at every point finds the same One. In Asa di Var he calls palaces, gold and the body falsehood, and says that the whole world is passing away. So the true is what stays. This makes the next pauri's question easier: to become true is to live joined to the One who stays. The Darpan takes this salok as the praise that opens the bani: first we come to know the One we are to remember.",
+    "facts": [
+     {
+      "fact": "the True One is the same before all, at the start of the ages, now and hereafter; the salok is the opening praise, giving the form of the One whose remembrance the bani teaches",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, opening salok and its note (Ang 1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "palaces, gold, the body are falsehood; the whole world is passing away",
+      "type": "scripture",
+      "source": "guru-granth-sahib 468.2 (Ang 468)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "p1": [
+   {
+    "pa": "ਇਹ ਉਹ ਸਵਾਲ ਹੈ ਜਿਸ ਦਾ ਜਵਾਬ ਸਾਰੀ ਬਾਣੀ ਹੈ। ਬੰਦਾ ਸੱਚਾ ਹੋਣਾ ਚਾਹੁੰਦਾ ਹੈ, ਪਰ ਰਾਹ ਵਿੱਚ ਕੂੜ ਦੀ ਕੰਧ ਖੜ੍ਹੀ ਹੈ। ਲੋਕ ਚਾਰ ਗੱਲਾਂ ਅਜ਼ਮਾਉਂਦੇ ਹਨ, ਤੇ ਗੁਰੂ ਜੀ ਵਿਖਾਉਂਦੇ ਹਨ ਕਿ ਹਰ ਇੱਕ ਕਿੱਥੇ ਜਾ ਕੇ ਰੁਕ ਜਾਂਦੀ ਹੈ। ਪਾਣੀ ਚਮੜੀ ਤੱਕ ਜਾਂਦਾ ਹੈ, ਮਨ ਤੱਕ ਨਹੀਂ। ਮੂੰਹ ਬੰਦ ਹੋ ਜਾਂਦਾ ਹੈ, ਪਰ ਮਨ ਬੋਲੀ ਜਾਂਦਾ ਹੈ। ਲਾਲਚ ਨੂੰ ਜਿੰਨਾ ਦਿਓ, ਉਹ ਭੁੱਖਾ ਹੀ ਰਹਿੰਦਾ ਹੈ। ਸਿਆਣਪ ਇੱਥੇ ਹੀ ਰਹਿ ਜਾਂਦੀ ਹੈ। ਆਸਾ ਦੀ ਵਾਰ ਵਿੱਚ ਵੀ ਗੁਰੂ ਜੀ ਕਹਿੰਦੇ ਹਨ ਕਿ ਸੁੱਚੇ ਉਹ ਨਹੀਂ ਜੋ ਸਰੀਰ ਧੋ ਕੇ ਬਹਿ ਜਾਂਦੇ ਹਨ, ਸੁੱਚੇ ਉਹ ਹਨ ਜਿਨ੍ਹਾਂ ਦੇ ਮਨ ਵਿੱਚ ਰੱਬ ਵੱਸਦਾ ਹੈ। ਫਿਰ ਇੱਕੋ ਰਾਹ ਬਚਦਾ ਹੈ: ਹੁਕਮ ਵਿੱਚ, ਭਾਵ ਰੱਬ ਦੀ ਰਜ਼ਾ ਵਿੱਚ ਚੱਲਣਾ। ਦਰਪਣ ਇਸ ਨੂੰ ਘਰ ਦੀ ਮਿਸਾਲ ਨਾਲ ਸਮਝਾਉਂਦਾ ਹੈ: ਜਿਹੜਾ ਪੁੱਤ ਪਿਓ ਦੀ ਸੁਣਦਾ ਹੈ, ਉਹ ਉਸ ਦੇ ਨੇੜੇ ਰਹਿੰਦਾ ਹੈ। ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਹੁਕਮ ਵਿੱਚ ਚੱਲਣਾ ਹੈ ਦੁੱਖ ਹੋਵੇ ਜਾਂ ਸੁਖ, ਰਾਜ਼ੀ ਰਹਿਣਾ। ਇਹ ਕਿਵੇਂ ਸਿੱਖੀਏ, ਅਗਲੀਆਂ ਪਉੜੀਆਂ ਦੱਸਦੀਆਂ ਹਨ: ਸੁਣ ਕੇ, ਮੰਨ ਕੇ, ਯਾਦ ਕਰ ਕੇ, ਅਤੇ ਉਸ ਦੀ ਮਿਹਰ ਨਾਲ।",
+    "en": "Here is the question that the whole bani answers. A person wants to be true, and a wall of falsehood stands in the way. People try four things, and the Guru shows where each one stops. Water reaches the skin, not the mind. The mouth can be shut while the mind talks on. Greed stays hungry however much it is given. Cleverness is left behind here. In Asa di Var too the Guru says that the pure are not those who wash the body and sit down, but those in whose mind God lives. One way is left: to walk in the Hukam, God's will. The Darpan explains it by an example from home: a son who listens to his father stays close to him. For the Faridkot Teeka, walking in the Hukam is to stay content, in sorrow or in joy. The pauris ahead tell how this is learnt: by listening, accepting and remembering, and by his grace.",
+    "facts": [
+     {
+      "fact": "the four lines speak of ways people used (bathing, silent trance, filling the craving, philosophy), and none gives the mind's purity, quiet or fullness",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 1 and its note (Ang 1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the only way to close the distance from God is to walk in his will; a son who obeys his father keeps love, one who does not grows distant",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 1, the thought drawn at its end (Ang 1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "walking in the Hukam is to accept sorrow and joy as God's will and stay glad; so the wall of falsehood breaks",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Japji Sahib, pauri 1 (tools/works/japji-sahib/commentary/pa/faridkot.json, p1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "those are not pure who only wash the body; they are pure in whose mind God dwells",
+      "type": "scripture",
+      "source": "guru-granth-sahib 472.3 (Ang 472)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the bani's thread: the question of Pauri 1 is answered by hearing and accepting (8-15), remembrance (28-33), all by God's grace",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, introduction, 'Jap ji da samucha bhav'",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "p2": [
+   {
+    "pa": "ਜੇ ਹੁਕਮ ਵਿੱਚ ਚੱਲਣਾ ਹੈ, ਤਾਂ ਹੁਕਮ ਹੈ ਕੀ? ਇਹ ਪੂਰਾ ਦੱਸਿਆ ਨਹੀਂ ਜਾ ਸਕਦਾ, ਇਸ ਲਈ ਗੁਰੂ ਜੀ ਇਸ ਦਾ ਕੰਮ ਵਿਖਾਉਂਦੇ ਹਨ: ਸਰੀਰ, ਜਾਨ, ਵਡਿਆਈ, ਦੁੱਖ-ਸੁਖ, ਸਭ ਹੁਕਮ ਨਾਲ ਹੀ ਆਉਂਦੇ ਹਨ। ਦਰਪਣ ਹੁਕਮ ਨੂੰ ਰੱਬ ਦਾ ਕਾਨੂੰਨ ਕਹਿੰਦਾ ਹੈ, ਜਿਸ ਨਾਲ ਦੁਨੀਆ ਚੱਲਦੀ ਹੈ ਤੇ ਜਿਸ ਵਿੱਚ ਬੰਦਾ ਆਪਣਾ ਬੀਜਿਆ ਵੱਢਦਾ ਹੈ। ਪਉੜੀ ਜਿਸ ਨੂੰ ਕੱਢਣਾ ਚਾਹੁੰਦੀ ਹੈ, ਉਹ ਹੈ ‘ਮੈਂ’। ਹੁਕਮ ਤੋਂ ਬਾਹਰ ਕੋਈ ਨਹੀਂ, ਸੋ ਕੌਣ ਕਹਿ ਸਕਦਾ ਹੈ ਕਿ ਇਹ ਸਭ ਮੈਂ ਕੀਤਾ ਹੈ? ਜਿਸ ਨੂੰ ਇਹ ਸਮਝ ਆ ਜਾਵੇ, ਉਸ ਦੀ ਆਕੜ ਮੁੱਕ ਜਾਂਦੀ ਹੈ। ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਹਉਮੈ ਨੂੰ ਲੰਮੀ ਬਿਮਾਰੀ ਕਹਿੰਦੇ ਹਨ, ਪਰ ਇਸ ਦਾ ਇਲਾਜ ਵੀ ਦੱਸਦੇ ਹਨ: ਰੱਬ ਮਿਹਰ ਕਰੇ, ਤਾਂ ਬੰਦਾ ਗੁਰੂ ਦੇ ਸ਼ਬਦ ਅਨੁਸਾਰ ਜੀਉਂਦਾ ਹੈ।",
+    "en": "If we are to walk in the Hukam, what is it? It cannot be fully told, so the Guru shows it by its work: body, life, honour, sorrow and joy all come by it. The Darpan calls the Hukam God's law, by which the world runs and in which a person reaps what he has sown. What the pauri wants to take out is the “I”. No one stands outside the Hukam, so who can say, all this is my doing? Whoever understands this loses his pride. Guru Angad Dev Ji calls Haumai a long illness, but he tells its cure too: if God is gracious, a person lives by the Guru's Shabad.",
+    "facts": [
+     {
+      "fact": "the Hukam is the set laws by which God runs creation; by them a person gets the fruit of what he does",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 20, the note at its end, which explains pauris 1 and 2 (Ang 4)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "whoever understands the Hukam and learns to walk in it loses self-centredness",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, introduction, thought of pauri 2; pauri 2, meaning of the last two lines (Ang 1)",
+      "check": "corrected",
+      "was": "'while the I speaks the wall stands' was given as the Darpan's; it says only that one who learns to walk in the Hukam loses self-centredness"
+     },
+     {
+      "fact": "Haumai is a long illness, but has its cure: by God's grace one lives by the Guru's Shabad",
+      "type": "scripture",
+      "source": "guru-granth-sahib 466.4 (Ang 466)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "p3": [
+   {
+    "pa": "ਲੋਕ ਸਦਾ ਤੋਂ ਰੱਬ ਨੂੰ ਗਾਉਂਦੇ ਆਏ ਹਨ, ਤੇ ਹਰ ਕੋਈ ਉਹੀ ਗਾਉਂਦਾ ਹੈ ਜੋ ਉਸ ਨੂੰ ਦਿਸਿਆ ਹੈ। ਕਿਸੇ ਨੂੰ ਤਾਕਤ ਦਿਸਦੀ ਹੈ, ਕਿਸੇ ਨੂੰ ਦਾਤਾਂ। ਕਿਸੇ ਨੂੰ ਰੱਬ ਦੂਰ ਲੱਗਦਾ ਹੈ, ਕਿਸੇ ਨੂੰ ਇੱਥੇ ਹੀ, ਸਾਨੂੰ ਵੇਖਦਾ ਹੋਇਆ। ਕਰੋੜਾਂ ਨੇ ਦੱਸਿਆ, ਪਰ ਗੱਲ ਮੁੱਕੀ ਨਹੀਂ। ਦਰਪਣ ਇਸ ਨੂੰ ਹੁਕਮ ਨਾਲ ਜੋੜਦਾ ਹੈ: ਇਹ ਸਾਰੇ ਗੀਤ ਉਸ ਦੇ ਹੁਕਮ ਨੂੰ ਮਿਣਨ ਦੇ ਜਤਨ ਹਨ, ਤੇ ਕੋਈ ਵੀ ਪੂਰਾ ਨਹੀਂ ਉਤਰਿਆ। ਫਿਰ ਗੱਲ ਗਾਉਣ ਵਾਲਿਆਂ ਤੋਂ ਦਾਤੇ ਵੱਲ ਮੁੜਦੀ ਹੈ। ਉਹ ਦੇਈ ਜਾਂਦਾ ਹੈ, ਥੱਕਦੇ ਲੈਣ ਵਾਲੇ ਹਨ। ਸਾਰੀ ਦੁਨੀਆ ਚਲਾ ਕੇ ਵੀ ਉਸ ਉੱਤੇ ਕੋਈ ਭਾਰ ਨਹੀਂ: ਉਹ ਖਿੜਿਆ ਹੋਇਆ ਹੈ। ਪਉੜੀ ੮ ਤੋਂ ੧੧ ਉਸ ਦੇ ਭਗਤਾਂ ਬਾਰੇ ਵੀ ਇਹੀ ਕਹਿਣਗੀਆਂ ਕਿ ਉਹ ਸਦਾ ਖਿੜੇ ਰਹਿੰਦੇ ਹਨ।",
+    "en": "People have always sung of God, each one of what he has seen. One sees strength, another gifts. To one God seems far; another finds him right here, looking on. Crores have told of him, and the telling is not finished. The Darpan ties this to the Hukam: all these songs are attempts to measure his Hukam, and not one has come up to it. Then the pauri turns from the singers to the Giver. He goes on giving, and it is those who take that get tired. He runs the whole world, yet it is no load on him: he is in bloom. Pauris 8 to 11 will say the same of his devotees, that they too are always in bloom.",
+    "facts": [
+     {
+      "fact": "people guess at the power of the Hukam from God's different works, each by his own understanding, and no one has got its full measure; so large a work does not trouble him",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 3 and the thought at its end (Ang 2)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "vigasai of God here, vigasu of the devotees in Pauris 8 to 11",
+      "type": "scripture",
+      "source": "japji-sahib p3 line 13; p8-p11 line 4",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "p4": [
+   {
+    "pa": "ਰੱਬ ਅੱਗੇ ਜੋ ਵੀ ਰੱਖੀਏ, ਉਹ ਪਹਿਲਾਂ ਹੀ ਉਸ ਦੀ ਦਾਤ ਹੈ। ਫਿਰ ਉਸ ਕੋਲ ਕੀ ਲੈ ਕੇ ਜਾਈਏ, ਤੇ ਕਹੀਏ ਕੀ? ਅੱਧਾ ਜਵਾਬ ਪਹਿਲੀ ਤੁਕ ਵਿੱਚ ਹੀ ਹੈ: ਉਸ ਦੀ ਬੋਲੀ ਪਿਆਰ ਹੈ। ਦਰਪਣ ਇਸ ਤੋਂ ਇਹ ਸਮਝਾਉਂਦਾ ਹੈ ਕਿ ਦਾਨ ਜਾਂ ਪੈਸੇ ਨਾਲ ਰੱਬ ਦੇ ਨੇੜੇ ਨਹੀਂ ਹੋਇਆ ਜਾਂਦਾ; ਉਹ ਪਿਆਰ ਦੀ ਗੱਲ ਸੁਣਦਾ ਹੈ। ਫਿਰ ਗੁਰੂ ਜੀ ਪੂਰਾ ਜਵਾਬ ਦਿੰਦੇ ਹਨ: ਤੜਕੇ ਉੱਠ ਕੇ ਸੱਚਾ ਨਾਮ ਜਪਣਾ, ਤੇ ਉਸ ਦੀ ਵਡਿਆਈ ਬਾਰੇ ਸੋਚਣਾ। ਪਰ ਇਸ ਨਾਲ ਵੀ ਰੱਬ ਖ਼ਰੀਦਿਆ ਨਹੀਂ ਜਾਂਦਾ। ਆਦਰ ਦਾ ਸਿਰੋਪਾ ਤੇ ਮੁਕਤੀ ਦਾ ਬੂਹਾ ਉਸ ਦੀ ਮਿਹਰ ਨਾਲ ਮਿਲਦੇ ਹਨ, ਮਜ਼ਦੂਰੀ ਵਾਂਗ ਨਹੀਂ। ਦਰਪਣ ਅਨੁਸਾਰ ਮੁਕਤੀ ਇੱਥੇ ਕੂੜ ਤੋਂ ਛੁੱਟਣਾ ਹੈ; ਸੋ ਪਹਿਲੀ ਪਉੜੀ ਵਾਲੀ ਕੰਧ ਵੀ ਉਸ ਦੀ ਮਿਹਰ ਨਾਲ ਹੀ ਡਿੱਗਦੀ ਹੈ।",
+    "en": "Whatever we could put before God is already his gift. Then what can we take to him, and what can we say? Half the answer is in the first line itself: his language is love. From this the Darpan explains that alms or money do not bring us near to God; what he listens to is love. Then the Guru gives the full answer: to rise before dawn and repeat the true Name, and to think on his greatness. Yet even this does not buy him. The robe of honour and the door of liberation come by his grace, not as wages. By the Darpan, liberation here is getting free of falsehood; so the wall of Pauri 1 too falls only by his grace.",
+    "facts": [
+     {
+      "fact": "giving alms or a gift of money cannot close the distance, since it is all God's gift; one can speak with him only in his language, love",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 4, the thought at its end (Ang 2)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "by his glance of grace one is freed from the wall of falsehood and sees him in every place",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 4, word meaning of mokh and meaning of the last three lines (Ang 2)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the answer to what to offer and what to say: repeat the true Name at the amrit vela and think on his greatness",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Japji Sahib, pauri 4 (tools/works/japji-sahib/commentary/pa/faridkot.json, p4)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the robe and the door come by grace, not as wages",
+      "type": "scripture",
+      "source": "japji-sahib p4, line 5, with the Darpan's meaning (Ang 2)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "p5": [
+   {
+    "pa": "ਮੂਰਤੀ ਬਣਾਈ ਜਾ ਸਕਦੀ ਹੈ ਤੇ ਕਿਸੇ ਥਾਂ ਰੱਖੀ ਜਾ ਸਕਦੀ ਹੈ। ਰੱਬ ਨੂੰ ਕਿਸੇ ਨੇ ਬਣਾਇਆ ਨਹੀਂ, ਸੋ ਕੋਈ ਉਸ ਨੂੰ ਕਿਤੇ ਰੱਖ ਵੀ ਨਹੀਂ ਸਕਦਾ। ਫਿਰ ਉਸ ਦੇ ਨੇੜੇ ਕਿਵੇਂ ਹੋਈਏ? ਉਸ ਨੂੰ ਗਾ ਕੇ, ਸੁਣ ਕੇ, ਤੇ ਮਨ ਵਿੱਚ ਉਸ ਦਾ ਪਿਆਰ ਰੱਖ ਕੇ। ਇਹ ਗੁਰੂ ਸਿਖਾਉਂਦਾ ਹੈ। ਲੋਕ ਸ਼ਿਵ, ਬ੍ਰਹਮਾ ਤੇ ਪਾਰਬਤੀ ਨੂੰ ਪੂਜਦੇ ਹਨ; ਸਿੱਖ ਲਈ ਇਹ ਸਭ ਗੁਰੂ ਹੀ ਹੈ। ਅਖ਼ੀਰ ਵਿੱਚ ਅਰਦਾਸ ਹੈ। ਗੁਰੂ ਜੀ ਕੁਝ ਵੀ ਮੰਗ ਸਕਦੇ ਸਨ, ਪਰ ਮੰਗਦੇ ਇੱਕੋ ਸਮਝ ਹਨ: ਸਾਰਿਆਂ ਦਾ ਦਾਤਾ ਇੱਕ ਹੈ, ਉਹ ਮੈਨੂੰ ਭੁੱਲ ਨਾ ਜਾਵੇ। ਦਰਪਣ ਅਨੁਸਾਰ ਸਾਡੀ ਮੰਗ ਵੀ ਇਹੀ ਹੋਵੇ, ਕਿਉਂਕਿ ਰੱਬ ਨੂੰ ਯਾਦ ਰੱਖਣਾ ਵੀ ਗੁਰੂ ਦੀ ਦਿੱਤੀ ਦਾਤ ਹੈ।",
+    "en": "An image can be made and set up in its place. No one made God, so no one can put him anywhere. Then how do we come near him? By singing of him, by listening, and by keeping love for him in the mind. The Guru teaches this. People worship Shiva, Brahma and Parvati; for a Sikh, the Guru is all of these. The pauri ends in a prayer. The Guru could ask for anything, and he asks for one understanding: everyone has the same Giver, and may I not forget him. By the Darpan, we should ask for this too, because even to remember God is a gift that the Guru gives.",
+    "facts": [
+     {
+      "fact": "God is not made by anyone and cannot be set up; whoever sings, listens and keeps love has peace in the heart",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 5 (Ang 2)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "remembrance comes from the Guru, through whom the distance goes; so ask the Guru for the gift of it",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 5, the thought at its end (Ang 2)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "for us the Guru is Shiva, Gorakh, Brahma and Parvati",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 5, meaning of lines 7-8 (Ang 2)",
+      "check": "corrected",
+      "was": "the commentary said that yogis look for God in the Naad and pandits in the Veda; the Darpan does not say it, and reads naad and ved as the Name and knowledge. Taken out"
+     }
+    ]
+   }
+  ],
+  "p6": [
+   {
+    "pa": "ਗੁਰੂ ਜੀ ਦਾ ਤੀਰਥ ਦੇ ਪਾਣੀ ਨਾਲ ਕੋਈ ਝਗੜਾ ਨਹੀਂ। ਉਹ ਪੁੱਛਦੇ ਹਨ ਕਿ ਨ੍ਹਾਉਣਾ ਕਿਸ ਲਈ ਹੈ। ਜੇ ਰੱਬ ਖ਼ੁਸ਼ ਨਾ ਹੋਇਆ, ਤਾਂ ਨ੍ਹਾਉਣ ਵਾਲਾ ਘਰ ਕੀ ਲੈ ਕੇ ਆਇਆ? ਧਨਾਸਰੀ ਵਿੱਚ ਉਹ ਦੱਸਦੇ ਹਨ ਕਿ ਉਹ ਆਪ ਕਿੱਥੇ ਨ੍ਹਾਉਂਦੇ ਹਨ: ਉਹਨਾਂ ਦਾ ਤੀਰਥ ਨਾਮ ਹੈ। ਅਸਲੀ ਦੌਲਤ ਦੂਰ ਨਹੀਂ। ਉਹ ਸਾਡੀ ਆਪਣੀ ਮੱਤ ਵਿੱਚ ਪਈ ਹੈ, ਜਿਵੇਂ ਗਹਿਣੇ ਉਸ ਡੱਬੇ ਵਿੱਚ ਜੋ ਕਦੇ ਖੋਲ੍ਹਿਆ ਹੀ ਨਹੀਂ। ਗੁਰੂ ਦੀ ਇੱਕ ਗੱਲ ਧਿਆਨ ਨਾਲ ਸੁਣ ਲਈਏ, ਤਾਂ ਡੱਬਾ ਖੁੱਲ੍ਹ ਜਾਂਦਾ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ਇਹ ਗਹਿਣੇ ਰੱਬ ਦੇ ਗੁਣ ਹਨ, ਜੋ ਬੰਦੇ ਵਿੱਚ ਵੀ ਆਉਣ ਲੱਗਦੇ ਹਨ। ਪਹਿਲੀ ਪਉੜੀ ਨੇ ਕਿਹਾ ਸੀ ਕਿ ਧੋਣ ਨਾਲ ਮਨ ਸਾਫ਼ ਨਹੀਂ ਹੁੰਦਾ। ਇਹ ਪਉੜੀ ਦੱਸਦੀ ਹੈ ਕਿ ਫਿਰ ਕੀ ਕਰੀਏ: ਗੁਰੂ ਦੀ ਸੁਣੀਏ।",
+    "en": "The Guru does not quarrel with the water of the tirath. He asks what the bath is for. If God was not pleased, what has the bather brought home? In Dhanasari he tells where he himself goes to bathe: his tirath is the Naam. The real wealth is not far away. It lies within our own understanding, like jewels in a box that was never opened. Listen with care to one thing the Guru says, and the box opens. By the Darpan these jewels are God's virtues, which begin to come into a person too. Pauri 1 said that washing does not clean the mind. This pauri says what to do instead: listen to the Guru.",
+    "facts": [
+     {
+      "fact": "bathing at tiraths is not the means to God's love; one on whom he is gracious walks the Guru's road in remembrance",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 6, the thought at its end (Ang 2)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the jewels are God's virtues, which arise in the mind that hears one teaching of the Guru",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 6, meaning of line 3 (Ang 2)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "I go to bathe at a tirath: the tirath is the Naam",
+      "type": "scripture",
+      "source": "guru-granth-sahib 687.1 (Ang 687)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "p7": [
+   {
+    "pa": "ਸੋਚੋ, ਕਿਸੇ ਕੋਲ ਉਹ ਸਭ ਕੁਝ ਹੋਵੇ ਜੋ ਦੁਨੀਆ ਦੇ ਸਕਦੀ ਹੈ: ਜੁਗਾਂ ਤੋਂ ਲੰਮੀ ਉਮਰ, ਹਰ ਥਾਂ ਮਸ਼ਹੂਰ ਨਾਂ, ਪਿੱਛੇ ਤੁਰਨ ਵਾਲੇ ਲੋਕ। ਗੁਰੂ ਜੀ ਇਹ ਸਭ ਇੱਕ ਪਾਸੇ ਰੱਖਦੇ ਹਨ, ਤੇ ਦੂਜੇ ਪਾਸੇ ਰੱਬ ਦੀ ਮਿਹਰ ਦੀ ਨਜ਼ਰ। ਉਸ ਨਜ਼ਰ ਤੋਂ ਬਿਨਾਂ ਐਡਾ ਵੱਡਾ ਬੰਦਾ ਵੀ ਕੀੜਿਆਂ ਵਿੱਚੋਂ ਇੱਕ ਕੀੜਾ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ਅਜਿਹੇ ਬੰਦੇ ਕੋਲ ਘਾਟ ਰੱਬ ਦੀ ਯਾਦ ਦੀ ਹੈ, ਤੇ ਇਹ ਘਾਟ ਨਾ ਲੰਮੀ ਉਮਰ ਪੂਰੀ ਕਰਦੀ ਹੈ, ਨਾ ਲੋਕਾਂ ਦੀ ਇੱਜ਼ਤ। ਫਿਰ ਪਉੜੀ ਆਸ ਬੰਨ੍ਹਾਉਂਦੀ ਹੈ। ਜਿਸ ਵਿੱਚ ਕੋਈ ਗੁਣ ਨਹੀਂ, ਰੱਬ ਉਸ ਨੂੰ ਵੀ ਗੁਣ ਦੇ ਸਕਦਾ ਹੈ; ਤੇ ਚੰਗਿਆਂ ਨੂੰ ਵੀ ਚੰਗਿਆਈ ਉਸੇ ਤੋਂ ਮਿਲੀ ਹੈ। ਸੋ ਨਾ ਕਿਸੇ ਨੂੰ ਆਸ ਛੱਡਣ ਦੀ ਲੋੜ ਹੈ, ਨਾ ਕਿਸੇ ਨੂੰ ਆਕੜਨ ਦੀ।",
+    "en": "Think of someone who has all that the world can give: a life longer than the ages, a name known everywhere, people who follow him. The Guru sets all this on one side, and on the other God's look of grace. Without that look even so great a person is one worm among worms. By the Darpan, what such a person lacks is the remembrance of God, and neither a long life nor people's respect makes up for it. Then the pauri gives hope. To one who has no virtue, God can give virtue too; and the good have their goodness from him. So no one needs to give up hope, and no one has reason to be proud.",
+    "facts": [
+     {
+      "fact": "long life by breath control and the world's respect do not make one fit for God's grace if the virtue of remembrance is missing; that virtue comes only by his grace",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 7, the thought at its end (Ang 2)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "without his look of grace the famous person is an ordinary small worm before God",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 7, meaning of lines 3-5 (Ang 2)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "God makes virtue in the virtueless, and the virtuous too have it from him; hence no despair and no boasting",
+      "type": "scripture",
+      "source": "japji-sahib p7, lines 5-6, with the Darpan's meaning (Ang 2)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "p8": [
+   {
+    "pa": "ਬੰਦਾ ਹੁਕਮ ਵਿੱਚ ਚੱਲਣਾ ਕਿਵੇਂ ਸਿੱਖੇ? ਪਹਿਲਾ ਕਦਮ ਹੈ ਸੁਣਨਾ। ਅਗਲੀਆਂ ਤਿੰਨ ਪਉੜੀਆਂ ਵੀ ਇਸੇ ਬਾਰੇ ਹਨ। ਇਹ ਨਿਰਾ ਕੰਨਾਂ ਦਾ ਕੰਮ ਨਹੀਂ: ਦਰਪਣ ਅਨੁਸਾਰ ਮਨ ਵੀ ਨਾਮ ਵਿੱਚ ਲੱਗਾ ਹੋਵੇ। ਸਿੱਧ, ਪੀਰ, ਦੇਵਤੇ ਤੇ ਨਾਥ ਉਹ ਹਨ ਜਿਨ੍ਹਾਂ ਅੱਗੇ ਲੋਕ ਸਿਰ ਝੁਕਾਉਂਦੇ ਹਨ। ਦਰਪਣ ਇਸ ਤੁਕ ਨੂੰ ਇਉਂ ਸਮਝਦਾ ਹੈ ਕਿ ਸੁਣਨ ਵਾਲਾ ਆਮ ਬੰਦਾ ਵੀ ਉਹਨਾਂ ਦੇ ਦਰਜੇ ਤੱਕ ਪਹੁੰਚ ਜਾਂਦਾ ਹੈ। ਉਸ ਨੂੰ ਇਹ ਵੀ ਦਿਸ ਪੈਂਦਾ ਹੈ ਕਿ ਧਰਤੀ ਤੇ ਅਸਮਾਨ ਨੂੰ ਰੱਬ ਨੇ ਸੰਭਾਲਿਆ ਹੋਇਆ ਹੈ, ਤੇ ਕੋਈ ਥਾਂ ਉਸ ਤੋਂ ਖ਼ਾਲੀ ਨਹੀਂ। ਜਿਸ ਨੂੰ ਰੱਬ ਹਰ ਥਾਂ ਦਿਸੇ, ਉਸ ਨੂੰ ਮੌਤ ਕਿਵੇਂ ਡਰਾਵੇ? ਇਸੇ ਲਈ ਭਗਤ ਸਦਾ ਖਿੜਿਆ ਰਹਿੰਦਾ ਹੈ।",
+    "en": "How does a person learn to walk in the Hukam? The first step is to listen. The next three pauris are about this too. It is not the ears' work alone: by the Darpan, the mind must be on the Name as well. Siddhas, Pirs, gods and Naths are those before whom people bow. The Darpan understands the line to say that an ordinary person who listens also comes up to their rank. He also sees that God holds up the earth and the sky, and that no place is empty of him. If someone sees God everywhere, how can death frighten him? That is why the devotee is always in bloom.",
+    "facts": [
+     {
+      "fact": "to walk in the Hukam one joins the attention to God's praise: the pauris on hearing and accepting answer how the Hukam is kept",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, introduction, 'Jap ji da samucha bhav', on pauris 8 to 15",
+      "check": "confirmed"
+     },
+     {
+      "fact": "ordinary people who join in God's praise reach high stations; they see that God is the support of earth and sky, present in all worlds; so the fear of death cannot touch them",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 8 and the thought at its end (Ang 2)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "p9": [
+   {
+    "pa": "ਅੱਠਵੀਂ ਪਉੜੀ ਵਿੱਚ ਉਹਨਾਂ ਦੇ ਨਾਂ ਸਨ ਜਿਨ੍ਹਾਂ ਨੂੰ ਲੋਕ ਵੱਡੇ ਕਹਿੰਦੇ ਹਨ। ਇਹ ਵੀ ਇਵੇਂ ਹੀ ਸ਼ੁਰੂ ਹੁੰਦੀ ਹੈ, ਪਰ ਫਿਰ ਇਸ ਵਿੱਚ ਉਹ ਬੰਦਾ ਆਉਂਦਾ ਹੈ ਜਿਸ ਨੂੰ ਲੋਕ ਮਾੜਾ ਕਹਿੰਦੇ ਹਨ। ਸੁਣ ਉਹ ਵੀ ਸਕਦਾ ਹੈ, ਤੇ ਫਿਰ ਉਸ ਦੇ ਮੂੰਹੋਂ ਵੀ ਰੱਬ ਦੀ ਸਿਫ਼ਤ ਨਿਕਲਦੀ ਹੈ। ਫ਼ਰੀਦਕੋਟ ਵਾਲਾ ਟੀਕਾ ਇੱਥੇ ਬਾਲਮੀਕ ਜੀ ਦੀ ਕਥਾ ਯਾਦ ਕਰਦਾ ਹੈ: ਪਹਿਲਾਂ ਉਹ ਰਾਹੀਆਂ ਨੂੰ ਲੁੱਟਦੇ ਸਨ, ਤੇ ਨਾਮ ਸੁਣ ਕੇ ਆਦਿ ਕਵੀ, ਭਾਵ ਪਹਿਲੇ ਕਵੀ ਅਖਵਾਏ। ਦਰਪਣ ਅਨੁਸਾਰ ਸੁਣਨ ਵਾਲਾ ਆਪਣੇ ਆਪ ਨੂੰ ਵੀ ਸਮਝਣ ਲੱਗਦਾ ਹੈ: ਅੱਖਾਂ, ਕੰਨ ਤੇ ਜੀਭ ਉਸ ਨੂੰ ਕਿੱਧਰ ਖਿੱਚਦੇ ਹਨ, ਤੇ ਰੱਬ ਨਾਲ ਕਿਵੇਂ ਜੁੜਨਾ ਹੈ। ਧਰਮ ਦੀਆਂ ਕਿਤਾਬਾਂ ਦੀ ਗੱਲ ਵੀ ਫਿਰ ਦਿਲ ਨੂੰ ਲੱਗਦੀ ਹੈ; ਨਹੀਂ ਤਾਂ ਪੜ੍ਹਨਾ ਅੱਖਰਾਂ ਤੱਕ ਹੀ ਰਹਿ ਜਾਂਦਾ ਹੈ।",
+    "en": "Pauri 8 named those whom people call great. This one begins the same way, but then it brings in the person whom people call bad. He too can listen, and then God's praise comes from his mouth as well. The Faridkot Teeka remembers the story of Valmiki Ji here: at first he robbed travellers, and by hearing the Name he came to be called the Adi Kavi, the first poet. By the Darpan, one who listens begins to understand himself too: where his eyes, ears and tongue pull him, and how to be joined to God. Then what the holy books say also touches the heart; otherwise the reading stops at the letters.",
+    "facts": [
+     {
+      "fact": "even a bad person begins to praise God by listening; one comes to know how eyes, ears and tongue run to vice, and the way of union; the books' real aim opens only so, else one reads bare words",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 9, meaning (Ang 2)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Valmiki, a highway robber, came by listening to the rank of the first poet",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Japji Sahib, pauri 9 (tools/works/japji-sahib/commentary/pa/faridkot.json, p9)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "p10": [
+   {
+    "pa": "ਇੱਥੇ ਸੁਣਨ ਨਾਲ ਬੰਦੇ ਦਾ ਰੋਜ਼ ਦਾ ਜੀਉਣਾ ਬਦਲਦਾ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ਉਸ ਦਾ ਦਿਲ ਵੱਡਾ ਹੋ ਜਾਂਦਾ ਹੈ: ਉਹ ਲੋੜਵੰਦਾਂ ਦੇ ਕੰਮ ਆਉਂਦਾ ਹੈ, ਤੇ ਜੋ ਕੋਲ ਹੈ ਉਸ ਵਿੱਚ ਰਾਜ਼ੀ ਰਹਿੰਦਾ ਹੈ। ਅਗਲੀਆਂ ਤੁਕਾਂ ਵਿੱਚ ਉਹ ਚੀਜ਼ਾਂ ਹਨ ਜਿਨ੍ਹਾਂ ਲਈ ਲੋਕ ਦੂਰ-ਦੂਰ ਜਾਂਦੇ ਤੇ ਸਾਲਾਂ ਤੱਕ ਪੜ੍ਹਦੇ ਹਨ: ਤੀਰਥਾਂ ਦਾ ਇਸ਼ਨਾਨ, ਤੇ ਪੜ੍ਹੇ-ਲਿਖਿਆਂ ਵਾਲੀ ਇੱਜ਼ਤ। ਸੁਣਨ ਵਾਲੇ ਨੂੰ ਦੋਵੇਂ ਘਰ ਬੈਠੇ ਮਿਲ ਜਾਂਦੀਆਂ ਹਨ। ਫਿਰ ਮਨ ਸਹਿਜ ਵਿੱਚ, ਭਾਵ ਬਿਨਾਂ ਜ਼ੋਰ ਲਾਏ, ਟਿਕ ਜਾਂਦਾ ਹੈ। ਪਹਿਲੀ ਪਉੜੀ ਵਿੱਚ ਲੰਮੀ ਚੁੱਪ ਵੀ ਮਨ ਨੂੰ ਚੁੱਪ ਨਹੀਂ ਸੀ ਕਰਾ ਸਕੀ। ਇੱਥੇ ਉਹ ਆਪੇ ਚੁੱਪ ਹੋ ਜਾਂਦਾ ਹੈ, ਕਿਉਂਕਿ ਉਸ ਨੂੰ ਟਿਕਣ ਲਈ ਨਾਮ ਮਿਲ ਗਿਆ ਹੈ।",
+    "en": "Here listening changes how a person lives from day to day. By the Darpan, his heart grows big: he is of use to those in need, and he is content with what he has. The next lines name what people travel far and study for years to get: the bath at the tiraths, and the honour of the learned. One who listens gets both sitting at home. Then the mind comes to rest in sahaj, that is, without being forced. In Pauri 1 even long silence could not quiet the mind. Here it grows quiet of itself, because it has been given the Name to rest on.",
+    "facts": [
+     {
+      "fact": "joined to the Naam the mind grows wide, a life of serving the needy and of contentment is made; the dip in the Naam is the bath at the sixty-eight tiraths; the mind stays in sahaj",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 10, the thought at its end (Ang 3)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "silence kept from outside does not quiet the mind (Pauri 1); by listening the attention settles in sahaj",
+      "type": "scripture",
+      "source": "japji-sahib p1 line 1 and p10 line 3, with the Darpan's meanings (Ang 1, Ang 3)",
+      "check": "corrected",
+      "was": "the commentary ended 'listening has given it something to love', which neither source says; now the Name on which the mind settles"
+     }
+    ]
+   }
+  ],
+  "p11": [
+   {
+    "pa": "ਸੁਣਨ ਵਾਲੀਆਂ ਚਾਰ ਪਉੜੀਆਂ ਵਿੱਚੋਂ ਇਹ ਅਖ਼ੀਰਲੀ ਡੂੰਘਾਈ ਦੀ ਗੱਲ ਕਰਦੀ ਹੈ। ਰੱਬ ਦੇ ਗੁਣ ਸਮੁੰਦਰ ਵਰਗੇ ਹਨ, ਤੇ ਸੁਣਨ ਵਾਲਾ ਉਹਨਾਂ ਵਿੱਚ ਉਤਰ ਸਕਦਾ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ਦੁਨੀਆ ਵੀ ਇੱਕ ਡੂੰਘਾ ਸਮੁੰਦਰ ਹੈ। ਰੱਬ ਨੂੰ ਭੁੱਲ ਕੇ ਇਸ ਵਿੱਚ ਕੁਝ ਨਹੀਂ ਸੁੱਝਦਾ ਕਿ ਕਿੱਧਰ ਜਾਈਏ; ਨਾਮ ਸੁਣੀਏ ਤਾਂ ਰਾਹ ਦਿਸ ਪੈਂਦਾ ਹੈ। ਚਾਰੇ ਪਉੜੀਆਂ ਇਕੱਠੀਆਂ ਪੜ੍ਹੀਏ, ਤਾਂ ਗੱਲ ਇੱਕੋ ਹੈ: ਜਿਸ ਦਰਜੇ ਨੂੰ ਵੀ ਲੋਕ ਉੱਚਾ ਮੰਨਦੇ ਹਨ, ਸੱਚੇ ਦਿਲੋਂ ਸੁਣਨ ਵਾਲਾ ਉੱਥੇ ਪਹੁੰਚ ਸਕਦਾ ਹੈ। ਅਗਲਾ ਕਦਮ ਹੈ ਸੁਣੀ ਹੋਈ ਗੱਲ ਨੂੰ ਦਿਲ ਵਿੱਚ ਵਸਾਉਣਾ। ਇਹੀ ਮੰਨਣਾ ਹੈ, ਤੇ ਬਾਣੀ ਹੁਣ ਉਸ ਵੱਲ ਮੁੜਦੀ ਹੈ।",
+    "en": "The last of the four pauris on listening is about depth. God's virtues are like oceans, and one who listens can go down into them. By the Darpan, the world too is a deep ocean. When we forget God, we cannot tell in it which way to go; when we listen to the Name, the way comes into sight. Read together, the four pauris say one thing: whatever rank people hold to be high, a person who listens with a true heart can reach it. The next step is to let what was heard live in the heart. That is accepting, and the bani turns to it now.",
+    "facts": [
+     {
+      "fact": "the listener dives in the ocean of God's virtues; the world is a fathomless ocean where one parted from God flounders like the blind, and one joined to the Naam finds the right way",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 11, the thought at its end (Ang 3)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Pauris 8 to 11 are one series on hearing, 12 to 15 one series on accepting",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, the notes before pauri 8 (Ang 2) and pauri 12 (Ang 3)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the stations of Siddhas, Pirs, Naths, gods, sheikhs and kings, the tiraths and the books are all said to come by listening",
+      "type": "scripture",
+      "source": "japji-sahib p8 to p11",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "p12": [
+   {
+    "pa": "ਸੁਣਨ ਨਾਲ ਗੱਲ ਅੰਦਰ ਆਉਂਦੀ ਹੈ। ਮੰਨਣ ਨਾਲ ਉਹ ਅੰਦਰ ਟਿਕਦੀ ਹੈ ਤੇ ਜ਼ਿੰਦਗੀ ਨੂੰ ਚਲਾਉਂਦੀ ਹੈ। ਬੰਦਾ ਰੋਜ਼ ਚੰਗੀਆਂ ਗੱਲਾਂ ਸੁਣ ਕੇ ਵੀ ਉਹੋ ਜਿਹਾ ਰਹਿ ਸਕਦਾ ਹੈ; ਜਿਸ ਨੇ ਮੰਨ ਲਿਆ, ਉਹ ਅੰਦਰੋਂ ਬਦਲ ਜਾਂਦਾ ਹੈ। ਜੋ ਉਸ ਦੀ ਹਾਲਤ ਦੱਸਣ ਲੱਗੇ, ਉਹ ਪਿੱਛੋਂ ਪਛਤਾਉਂਦਾ ਹੈ, ਕਿਉਂਕਿ ਗੱਲ ਉਸ ਦੇ ਕਹਿਣ ਤੋਂ ਵੱਡੀ ਸੀ। ਦਰਪਣ ਅਨੁਸਾਰ ਅਜਿਹੇ ਬੰਦੇ ਦਾ ਪਿਆਰ ਨਾਮ ਨਾਲ ਪੈ ਗਿਆ ਹੈ, ਤੇ ਮਾਇਆ ਹੁਣ ਉਸ ਨੂੰ ਹੇਠਾਂ ਨਹੀਂ ਸੁੱਟ ਸਕਦੀ। ਫਿਰ ਪਤਾ ਕਿਵੇਂ ਲੱਗੇ? ਅਖ਼ੀਰਲੀ ਤੁਕ ਦੱਸਦੀ ਹੈ: ਆਪ ਮੰਨ ਕੇ ਆਪਣੇ ਮਨ ਵਿੱਚ ਵੇਖ ਲਵੋ। ਗੁਰੂ ਰਾਮਦਾਸ ਜੀ ਕਹਿੰਦੇ ਹਨ ਕਿ ਰੱਬ ਉਹਨਾਂ ਦਾ ਗਾਇਆ ਤੇ ਸੁਣਿਆ ਕਬੂਲ ਕਰਦਾ ਹੈ ਜੋ ਸਤਿਗੁਰੂ ਦਾ ਹੁਕਮ ਸੱਚ ਕਰ ਕੇ ਮੰਨਦੇ ਹਨ।",
+    "en": "Listening brings the word in. Accepting lets it stay and run the life. One can hear good things every day and remain the same; one who has accepted is changed inside. Whoever tries to tell his state is sorry afterwards, because it was more than he could say. By the Darpan, such a person has fallen in love with the Name, and Maya can no longer bring him down. How can we find out, then? The last line tells us: accept, and see for yourself in your own mind. Guru Ram Das Ji says that God accepts the singing and hearing of those who take the True Guru's command as true.",
+    "facts": [
+     {
+      "fact": "one whose love has caught on the Name rises above Maya's blows, as God is above Maya; his state cannot be told or written; it is understood only by one who tries it within",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 12 and the thought at its end (Ang 3)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "only one who accepts knows its greatness in his mind",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Japji Sahib, pauri 12 (tools/works/japji-sahib/commentary/pa/faridkot.json, p12)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "God accepts the singing and hearing of those who have taken the True Guru's command as wholly true",
+      "type": "scripture",
+      "source": "guru-granth-sahib 669.3 (Ang 669)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "p13": [
+   {
+    "pa": "ਮੰਨਣ ਵਾਲੇ ਵਿੱਚ ਕੀ ਬਦਲਦਾ ਹੈ? ਪਹਿਲਾਂ ਮਨ ਜਾਗਦਾ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ਉਹ ਮਾਇਆ ਵਿੱਚ ਸੁੱਤਾ ਪਿਆ ਸੀ; ਹੁਣ ਅੱਖ ਖੁੱਲ੍ਹੀ ਹੈ, ਤੇ ਜਿੱਧਰ ਵੇਖੇ ਰੱਬ ਦਿਸਦਾ ਹੈ। ਫਿਰ ਸੱਟਾਂ ਦੀ ਗੱਲ ਹੈ। ਦਰਪਣ ਇਹਨਾਂ ਨੂੰ ਮਾੜੀਆਂ ਆਦਤਾਂ ਦੀ ਮਾਰ ਸਮਝਦਾ ਹੈ: ਜਾਗਦੇ ਬੰਦੇ ਉੱਤੇ ਇਹਨਾਂ ਦਾ ਜ਼ੋਰ ਨਹੀਂ ਚੱਲਦਾ। ਤੇ ਉਹ ਜਮ ਦੇ ਨਾਲ ਨਹੀਂ ਜਾਂਦਾ, ਭਾਵ ਜੰਮਣ-ਮਰਨ ਦੇ ਗੇੜ ਤੋਂ ਨਿਕਲ ਜਾਂਦਾ ਹੈ। ਅੱਠਵੀਂ ਪਉੜੀ ਨੇ ਕਿਹਾ ਸੀ ਕਿ ਸੁਣਨ ਵਾਲੇ ਨੂੰ ਕਾਲ ਛੂਹ ਨਹੀਂ ਸਕਦਾ; ਮੰਨਣ ਵਾਲੇ ਬਾਰੇ ਵੀ ਇਹੀ ਗੱਲ ਹੈ। ਸੋ ਪਹਿਲਾਂ ਸਾਫ਼ ਨਜ਼ਰ ਮਿਲਦੀ ਹੈ, ਫਿਰ ਮਾੜੇ ਨੂੰ ਨਾਂਹ ਕਹਿਣ ਦੀ ਤਾਕਤ, ਫਿਰ ਮੌਤ ਦੇ ਡਰ ਤੋਂ ਛੁਟਕਾਰਾ।",
+    "en": "What changes in a person who accepts? First, the mind wakes up. By the Darpan, it was asleep in Maya; now its eyes are open, and wherever it looks it sees God. Then come the blows. The Darpan takes them as the beating that bad habits give: they have no power over a person who is awake. And he does not go with Jam, that is, he comes out of the round of birth and death. Pauri 8 said that death cannot touch one who listens; the same is true of one who accepts. So first comes clear sight, then the strength to say no to what is bad, then freedom from the fear of death.",
+    "facts": [
+     {
+      "fact": "the mind asleep in Maya wakes; it knows God in all worlds; the world's vices cannot overpower it; it escapes the round of birth and death",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 13, meaning (Ang 3)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the blows of vice do not strike him, nor can death frighten him",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 13, the thought at its end (Ang 3)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "by listening, death cannot touch one; by accepting, one does not go with Jam",
+      "type": "scripture",
+      "source": "japji-sahib p8, line 3; p13, line 3",
+      "check": "corrected",
+      "was": "the commentary said that accepting makes Pauri 8's promise 'firm', which no source says; now only that the same is said of both"
+     }
+    ]
+   }
+  ],
+  "p14": [
+   {
+    "pa": "ਇੱਥੇ ਜ਼ਿੰਦਗੀ ਇੱਕ ਸਫ਼ਰ ਹੈ। ਮੰਨਣ ਵਾਲਾ ਰਾਹ ਵਿੱਚ ਅਟਕਦਾ ਨਹੀਂ, ਤੇ ਦੁਨੀਆ ਤੋਂ ਇੱਜ਼ਤ ਨਾਲ ਜਾਂਦਾ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ਉਸ ਦਾ ਧਰਮ ਰੱਬ ਨੂੰ ਯਾਦ ਰੱਖਣਾ ਹੈ, ਤੇ ਇਸ ਨਾਲ ਉਸ ਦੀ ਸਾਂਝ ਇੰਨੀ ਪੱਕੀ ਹੈ ਕਿ ਉਹ ਇੱਧਰ-ਉੱਧਰ ਨਹੀਂ ਭਟਕਦਾ। ਗੁਰੂ ਜੀ ਇੱਥੇ ਕਿਸੇ ਦੇ ਧਰਮ ਨੂੰ ਮਾੜਾ ਨਹੀਂ ਕਹਿ ਰਹੇ। ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਮੰਨਣ ਵਾਲਾ ਆਪਣੇ ਭੇਖ, ਭਾਵ ਬਾਹਰਲੇ ਧਾਰਮਿਕ ਪਹਿਰਾਵੇ, ਦਾ ਮਾਣ ਨਹੀਂ ਕਰਦਾ, ਤੇ ਧਰਮ ਨੂੰ ਕਦੇ ਨਹੀਂ ਛੱਡਦਾ। ਸੋ ਵੱਡੀ ਗੱਲ ਇਹ ਨਹੀਂ ਕਿ ਸਾਡੇ ਰਾਹ ਦਾ ਨਾਂ ਕੀ ਹੈ, ਸਗੋਂ ਇਹ ਕਿ ਅਸੀਂ ਉਸ ਉੱਤੇ ਤੁਰਦੇ ਕਿਵੇਂ ਹਾਂ। ਪਹਿਲੀ ਪਉੜੀ ਨੇ ਕਿਹਾ ਸੀ ਕਿ ਹੁਕਮ ਵਿੱਚ ਚੱਲੋ; ਇੱਥੇ ਉਹ ਬੰਦਾ ਦਿਸਦਾ ਹੈ ਜੋ ਚੱਲ ਰਿਹਾ ਹੈ।",
+    "en": "Here life is a journey. One who accepts is not held up on the road, and he leaves the world with honour. By the Darpan, his dharam is to keep God in mind, and his tie with it is so firm that he does not stray here and there. The Guru is not running down anyone's faith here. By the Faridkot Teeka, one who accepts takes no pride in his bhekh, the outward religious dress, and never lets go of dharam. So what matters is not the name of our road but how we walk on it. Pauri 1 said to walk in the Hukam; here we see someone walking.",
+    "facts": [
+     {
+      "fact": "one's bond with the dharam of remembrance grows so deep that no obstacle and no side path can draw one from the aim",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 14 and the thought at its end (Ang 3)",
+      "check": "corrected",
+      "was": "said that the deep bond is with God; the Darpan says it is with the dharam of remembering him"
+     },
+     {
+      "fact": "those who accept take no pride in the garb of sects and do not leave dharam",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Japji Sahib, pauri 14 (tools/works/japji-sahib/commentary/pa/faridkot.json, p14)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Pauri 1 asks for walking in the Hukam; Pauri 14 tells of the road walked by one who accepts",
+      "type": "scripture",
+      "source": "japji-sahib p1 line 5; p14 lines 0-3",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "p15": [
+   {
+    "pa": "ਮੰਨਣ ਵਾਲੀ ਇਹ ਅਖ਼ੀਰਲੀ ਪਉੜੀ ਆਲੇ-ਦੁਆਲੇ ਦੇ ਲੋਕਾਂ ਵੱਲ ਵੇਖਦੀ ਹੈ। ਮੰਨਣ ਵਾਲੇ ਨੂੰ ਮੁਕਤੀ ਦਾ ਬੂਹਾ ਲੱਭਦਾ ਹੈ, ਪਰ ਉਹ ਇਕੱਲਾ ਨਹੀਂ ਲੰਘਦਾ। ਉਸ ਦਾ ਪਰਿਵਾਰ ਵੀ ਉਸ ਤੋਂ ਰੱਬ ਦਾ ਸਹਾਰਾ ਲੈਣਾ ਸਿੱਖਦਾ ਹੈ, ਤੇ ਗੁਰੂ ਸਿੱਖਾਂ ਨੂੰ ਪਾਰ ਲੰਘਾਉਂਦਾ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ਮੁਕਤੀ ਦਾ ਬੂਹਾ ਕੂੜ ਤੋਂ ਛੁੱਟਣ ਦਾ ਰਾਹ ਹੈ। ਸੋ ਇਹ ਪਹਿਲੀ ਪਉੜੀ ਦੇ ਸਵਾਲ ਦਾ ਜਵਾਬ ਵੀ ਹੈ ਕਿ ਕੂੜ ਦੀ ਕੰਧ ਕਿਵੇਂ ਟੁੱਟੇ। ਤੇ ਉਹ ਮੰਗਦਾ ਨਹੀਂ ਫਿਰਦਾ। ਜਿਸ ਦਾ ਦਾਤਾ ਰੱਬ ਹੈ, ਉਸ ਨੂੰ ਦਰ-ਦਰ ਜਾਣ ਦੀ ਕੀ ਲੋੜ? ਬਾਣੀ ਦਾ ਅਖ਼ੀਰਲਾ ਸਲੋਕ ਨਾਮ ਜਪਣ ਵਾਲਿਆਂ ਬਾਰੇ ਵੀ ਇਹੀ ਕਹਿੰਦਾ ਹੈ ਕਿ ਉਹਨਾਂ ਨਾਲ ਹੋਰ ਵੀ ਕਿੰਨੇ ਛੁੱਟ ਜਾਂਦੇ ਹਨ।",
+    "en": "The last pauri on accepting looks at the people around us. One who accepts finds the door of liberation, and does not go through it alone. His family learns from him to lean on God, and the Guru carries the Sikhs across. By the Darpan, the door of liberation is the way out of falsehood. So this also answers the question of Pauri 1, how the wall of falsehood is to be broken. And he does not go about begging. If God is his Giver, what need has he to go from door to door? The closing salok of the bani says the same of those who repeat the Naam: many others are set free along with them.",
+    "facts": [
+     {
+      "fact": "mokh duar is the way of release from falsehood",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 15, word meanings (Ang 3)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "he does not save himself only but joins his family to the Master; those who get this gift from the Guru do not stray from God's door",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, introduction, thought of pauri 15",
+      "check": "confirmed"
+     },
+     {
+      "fact": "many are set free along with those who meditated on the Naam",
+      "type": "scripture",
+      "source": "japji-sahib salok.close, lines 5-6",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "p16": [
+   {
+    "pa": "ਜਿਨ੍ਹਾਂ ਨੇ ਸੁਣਿਆ ਤੇ ਮੰਨਿਆ, ਹੁਣ ਉਹਨਾਂ ਨੂੰ ਨਾਂ ਮਿਲਦਾ ਹੈ: ਪੰਚ। ਫਿਰ ਗੱਲ ਰੱਬ ਦੀ ਬਣਾਈ ਦੁਨੀਆ ਵੱਲ ਮੁੜਦੀ ਹੈ। ਲੋਕ ਕਹਿੰਦੇ ਸਨ ਕਿ ਧਰਤੀ ਬਲਦ ਨੇ ਚੁੱਕੀ ਹੋਈ ਹੈ। ਗੁਰੂ ਜੀ ਪੁੱਛਦੇ ਹਨ ਕਿ ਉਹ ਬਲਦ ਆਪ ਕਿਸ ਉੱਤੇ ਖੜ੍ਹਾ ਹੋਵੇਗਾ। ਅਸਲ ਵਿੱਚ ਦੁਨੀਆ ਨੂੰ ਧਰਮ ਨੇ ਸੰਭਾਲਿਆ ਹੋਇਆ ਹੈ, ਤੇ ਧਰਮ ਦਇਆ ਦਾ ਪੁੱਤ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ਧਰਮ ਰੱਬ ਦਾ ਕਾਨੂੰਨ ਹੈ, ਜੋ ਉਸ ਦੀ ਮਿਹਰ ਵਿੱਚੋਂ ਨਿਕਲਿਆ। ਜੋ ਇਹ ਸਮਝ ਲਵੇ, ਉਹ ਸਚਿਆਰ ਹੋ ਜਾਂਦਾ ਹੈ; ਪਹਿਲੀ ਪਉੜੀ ਦੇ ਸਵਾਲ ਵਿੱਚ ਵੀ ਇਹੀ ਸ਼ਬਦ ਸੀ। ਦੁਨੀਆ ਦਾ ਹਿਸਾਬ ਕਦੇ ਮੁੱਕ ਨਹੀਂ ਸਕਦਾ। ਸੋ ਗੁਰੂ ਜੀ ਅਖ਼ੀਰ ਵਿੱਚ ਹਿਸਾਬ ਨਹੀਂ ਲਾਉਂਦੇ, ਕਹਿੰਦੇ ਹਨ: ਜੋ ਤੈਨੂੰ ਚੰਗਾ ਲੱਗੇ, ਉਹੀ ਚੰਗਾ। ਇਹੀ ਹੁਕਮ ਵਿੱਚ ਚੱਲਣਾ ਹੈ। ਦਰਪਣ ਕਹਿੰਦਾ ਹੈ ਕਿ ਬੰਦਾ ਦੁਨੀਆ ਨੂੰ ਮਿਣਨ ਨਹੀਂ ਆਇਆ; ਗੁਰੂ ਦੇ ਰਾਹ ਤੁਰਨ ਵਾਲਿਆਂ ਨੂੰ ਰੱਬ ਦੀ ਰਜ਼ਾ ਵਿੱਚ ਰਹਿਣਾ ਹੀ ਚੰਗਾ ਲੱਗਦਾ ਹੈ।",
+    "en": "Those who listened and accepted now have a name: the Panch. Then the pauri turns to the world that God made. People said that a bull carries the earth. The Guru asks what that bull itself would be standing on. What really holds the world is dharam, and dharam is the child of compassion. By the Darpan, dharam is God's law, and it came out of his kindness. Whoever understands this becomes Sachiar, the very word of Pauri 1's question. The account of the world can never be finished. So at the end the Guru does not reckon; he says: what pleases you is good. That is walking in the Hukam. The Darpan says that we have not come here to measure the world; those who walk the Guru's road love to live in God's will.",
+    "facts": [
+     {
+      "fact": "panch are those who heard and accepted, of the eight pauris before",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 16, lines 1-4 and the note (Ang 3)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "dharam, God's law made in his mercy, upholds creation; it gave birth to contentment; a bull would need another earth and bull without end",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 16, lines 7-12 (Ang 3)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "finding the end of God and his creation cannot be the aim of a human life; those who walk the Guru's road love to live in his will",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, introduction, thought of pauri 16; pauri 16, the thought at its end (Ang 3)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "sachiar: the word of Pauri 1's question, answered here",
+      "type": "scripture",
+      "source": "japji-sahib p1 line 4; p16 line 8",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "p17": [
+   {
+    "pa": "ਪਹਿਲਾਂ ਚੰਗਿਆਂ ਦੀ ਗੱਲ। ਕਿੰਨੇ ਹੀ ਜਪ ਕਰਦੇ ਹਨ, ਪਿਆਰ ਕਰਦੇ ਹਨ, ਪੂਜਾ ਕਰਦੇ ਹਨ, ਗ੍ਰੰਥ ਪੜ੍ਹਦੇ ਹਨ, ਦਾਨ ਦਿੰਦੇ ਹਨ, ਚੁੱਪ ਰਹਿੰਦੇ ਹਨ, ਤੇ ਕਿੰਨੇ ਹੀ ਲੜਾਈ ਵਿੱਚ ਪਿੱਠ ਨਹੀਂ ਵਿਖਾਉਂਦੇ। ਗੁਰੂ ਜੀ ਵੱਖ-ਵੱਖ ਰਾਹਾਂ ਵਾਲਿਆਂ ਦੀ ਗੱਲ ਇਕੱਠੀ ਕਰਦੇ ਹਨ, ਤੇ ਮਾੜਾ ਕਿਸੇ ਨੂੰ ਨਹੀਂ ਕਹਿੰਦੇ। ਦਰਪਣ ਸਮਝਾਉਂਦਾ ਹੈ ਕਿ ਜਦੋਂ ਇਹਨਾਂ ਭਲੇ ਲੋਕਾਂ ਨੂੰ ਗਿਣਨਾ ਹੀ ਸਾਡੇ ਵੱਸ ਦਾ ਨਹੀਂ, ਤਾਂ ਰੱਬ ਦੀ ਸਾਰੀ ਦੁਨੀਆ ਅਸੀਂ ਨਹੀਂ ਗਿਣ ਸਕਦੇ। ਇੱਥੇ ਹੰਕਾਰ ਦੀ ਥਾਂ ਵੀ ਨਹੀਂ ਬਚਦੀ: ਜਿਸ ਨੂੰ ਆਪਣੇ ਪਾਠ ਦਾ ਮਾਣ ਹੈ, ਉਹ ਅਣਗਿਣਤਾਂ ਵਿੱਚੋਂ ਇੱਕ ਹੈ। ਗੁਰੂ ਜੀ ਆਪ ਕਹਿੰਦੇ ਹਨ ਕਿ ਮੈਂ ਇੱਕ ਵਾਰ ਵੀ ਤੇਰੇ ਤੋਂ ਵਾਰੇ ਜਾਣ ਜੋਗਾ ਨਹੀਂ। ਫ਼ਰੀਦਕੋਟ ਵਾਲਾ ਟੀਕਾ ਕਹਿੰਦਾ ਹੈ ਕਿ ਇਹਨਾਂ ਵਰਗਾ ਸੁਭਾਅ ਸਾਨੂੰ ਵੀ ਬਣਾਉਣਾ ਚਾਹੀਦਾ ਹੈ।",
+    "en": "First, the good. So many do jap, love, worship, read the holy books, give, keep silence, and so many do not turn their backs in battle. The Guru speaks of people of many ways together, and calls none of them bad. The Darpan's point is that when even these good people are more than we can count, we cannot hope to count the whole of God's world. No room is left for pride here either: whoever is proud of his prayers is one among the countless. The Guru says of himself, I am not worthy to be offered up to you even once. The Faridkot Teeka says that we too should make our nature like theirs.",
+    "facts": [
+     {
+      "fact": "leave aside all creation: if one counted only those who repeat, do penance, worship, read and sit in yoga, the account would not end",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 17, the thought at its end (Ang 4)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the nature of the people of Pauri 17 should be taken up, that of those in Pauri 18 given up",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Japji Sahib, end of pauri 18 (tools/works/japji-sahib/commentary/pa/faridkot.json, p18)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "warriors who face the weapons and do not turn their backs",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Japji Sahib, pauri 17 (tools/works/japji-sahib/commentary/pa/faridkot.json, p17)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "not worthy to be offered even once: the Guru's humility",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 17, the closing lines (Ang 4)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "p18": [
+   {
+    "pa": "ਹੁਣ ਦੂਜਾ ਪਾਸਾ: ਮੂਰਖ, ਚੋਰ, ਜ਼ਾਲਮ, ਕਾਤਲ, ਝੂਠੇ, ਨਿੰਦਕ। ਇਹ ਵੀ ਅਣਗਿਣਤ ਹਨ, ਤੇ ਗੁਰੂ ਜੀ ਇਹ ਗੱਲ ਲੁਕਾਉਂਦੇ ਨਹੀਂ। ਮਾਝ ਵਿੱਚ ਉਹ ਕਹਿੰਦੇ ਹਨ ਕਿ ਪਰਾਇਆ ਹੱਕ ਖਾਣਾ ਮੁਸਲਮਾਨ ਲਈ ਸੂਰ ਖਾਣ ਵਰਗਾ ਹੈ ਤੇ ਹਿੰਦੂ ਲਈ ਗਾਂ ਖਾਣ ਵਰਗਾ। ਜੋ ਧੱਕੇ ਨਾਲ ਹੁਕਮ ਚਲਾਉਂਦੇ ਹਨ, ਅਖ਼ੀਰ ਉਹ ਵੀ ਤੁਰ ਜਾਂਦੇ ਹਨ। ਨਿੰਦਕ ਦੂਜੇ ਦਾ ਬੁਰਾ ਕਰਨ ਲੱਗਦਾ ਹੈ, ਪਰ ਭਾਰ ਆਪਣੇ ਸਿਰ ਚੜ੍ਹਾ ਲੈਂਦਾ ਹੈ। ਫਿਰ ਵੀ ਗੁਰੂ ਜੀ ਆਪਣੇ ਆਪ ਨੂੰ ਇਹਨਾਂ ਤੋਂ ਉੱਚਾ ਨਹੀਂ ਦੱਸਦੇ; ਆਪਣੇ ਆਪ ਨੂੰ ਨੀਵਾਂ ਕਹਿੰਦੇ ਹਨ। ਸੂਹੀ ਵਿੱਚ ਵੀ ਉਹ ਕਹਿੰਦੇ ਹਨ: ਨਾ ਮੈਂ ਚੰਗਾ ਹਾਂ, ਨਾ ਕੋਈ ਮਾੜਾ ਹੈ। ਫ਼ਰੀਦਕੋਟ ਵਾਲਾ ਟੀਕਾ ਇੱਥੋਂ ਸਿੱਖਿਆ ਲੈਂਦਾ ਹੈ ਕਿ ਸਤਾਰ੍ਹਵੀਂ ਪਉੜੀ ਵਾਲਾ ਸੁਭਾਅ ਅਪਣਾਈਏ, ਤੇ ਇਹ ਵਾਲਾ ਛੱਡੀਏ।",
+    "en": "Now the other side: fools, thieves, tyrants, murderers, liars, slanderers. They too are countless, and the Guru does not hide it. In Majh he says that to take what is another's is like eating pork for a Muslim and like eating beef for a Hindu. Those who rule by force go away too in the end. The slanderer sets out to harm another, and piles the load on his own head. Yet the Guru does not say that he is above them; he calls himself lowly. In Suhi too he says: I am not good, and no one is bad. The Faridkot Teeka takes this lesson: let us make the nature of Pauri 17 our own, and give up this one.",
+    "facts": [
+     {
+      "fact": "another's right is as the pig to the Muslim and the cow to the Hindu",
+      "type": "scripture",
+      "source": "guru-granth-sahib 141.1 (Ang 141)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "I am not good, and no one is bad",
+      "type": "scripture",
+      "source": "guru-granth-sahib 728.2 (Ang 728)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "those who rule by force leave the world in the end; the slanderer loads his own head; the Guru calls himself lowly in humility",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 18, meaning and note on nanak nich (Ang 4)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the nature of the people of Pauri 17 should be taken up, that of those in Pauri 18 given up",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Japji Sahib, end of pauri 18 (tools/works/japji-sahib/commentary/pa/faridkot.json, p18)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ]
+ },
+ "skip": {},
+ "checked": true,
+ "applied": true
+}

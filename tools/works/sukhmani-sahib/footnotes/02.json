@@ -1,0 +1,327 @@
+{
+ "notes": {
+  "a06.p1": [
+   {
+    "key": "thirty-six-foods"
+   }
+  ],
+  "a06.p3": [
+   {
+    "key": "eighty-four-lakh"
+   }
+  ],
+  "a07.p2": [
+   {
+    "key": "five-vices"
+   }
+  ],
+  "a07.p5": [
+   {
+    "key": "dharam-raj"
+   }
+  ],
+  "a07.p8": [
+   {
+    "key": "three-gunas"
+   }
+  ],
+  "a08.p1": [
+   {
+    "en": "Sandal paste: sweet-smelling sandalwood rubbed down with water. It is put on the body to cool it, so to spread it on someone is to treat them kindly; to dig is to hurt.",
+    "pa": "ਚੰਦਨ ਦਾ ਲੇਪ: ਖ਼ੁਸ਼ਬੂਦਾਰ ਚੰਦਨ ਦੀ ਲੱਕੜ ਪਾਣੀ ਨਾਲ ਘਸਾ ਕੇ ਬਣਾਇਆ ਲੇਪ। ਇਹ ਸਰੀਰ ਨੂੰ ਠੰਢਕ ਦੇਣ ਲਈ ਲਾਉਂਦੇ ਹਨ, ਇਸ ਲਈ ਕਿਸੇ ਨੂੰ ਇਹ ਲਾਉਣਾ ਉਸ ਨਾਲ ਚੰਗਾ ਵਰਤਾਅ ਹੈ ਅਤੇ ਪੁੱਟਣਾ ਦੁੱਖ ਦੇਣਾ।",
+    "hi": "चन्दनका लेप: सुगन्धित चन्दनकी लकड़ीको पानीके साथ घिसकर बनाया हुआ लेप। इसे शरीरको ठण्डक देनेके लिये लगाते हैं, इसलिये किसीको यह लगाना उससे अच्छा बर्ताव करना है और खोदना दुःख देना।",
+    "facts": [
+     {
+      "fact": "sandal paste is put on the body to cool it",
+      "type": "scripture",
+      "source": "valmiki-ramayana ayodhya.114.23, sundara.10.20; guru-granth-sahib, Ang 709 (ਚੰਦਨ ਚੰਦੁ ਨ ਸਰਦ ਰੁਤਿ), with the Darpan",
+      "check": "confirmed"
+     },
+     {
+      "fact": "sandalwood is rubbed with water to make the paste",
+      "type": "scripture",
+      "source": "guru-granth-sahib 694.4 (ਘਸਿ ਜਪੇ ਨਾਮੁ); Darpan on the same",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the earth does not curse the one who digs it nor bless the one who puts sandal on it; the two are ill and good treatment",
+      "type": "commentary",
+      "source": "Faridkot Teeka on the line (sukhmani-sahib/commentary/pa/faridkot.json, a08.p1); Darpan, Ang 272",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "a08.p2": [
+   {
+    "en": "The sky above the earth: by the Darpan, the sky is everywhere over the earth, and the light in this mind is the knowledge that God is present everywhere.",
+    "pa": "ਧਰਤੀ ਉੱਤੇ ਅਕਾਸ਼: ਦਰਪਣ ਅਨੁਸਾਰ, ਜਿਵੇਂ ਅਕਾਸ਼ ਧਰਤੀ ਉੱਤੇ ਹਰ ਥਾਂ ਹੈ, ਤਿਵੇਂ ਇਸ ਮਨ ਦਾ ਚਾਨਣ ਇਹ ਸਮਝ ਹੈ ਕਿ ਪ੍ਰਭੂ ਹਰ ਥਾਂ ਮੌਜੂਦ ਹੈ।",
+    "hi": "धरतीके ऊपर आकाश: दर्पणके अनुसार, जैसे आकाश धरतीके ऊपर हर जगह है, वैसे ही इस मनका प्रकाश यह समझ है कि प्रभु हर जगह मौजूद है।",
+    "facts": [
+     {
+      "fact": "as the sky is everywhere over the earth, so this mind has the light that God is present everywhere",
+      "type": "commentary",
+      "source": "Darpan, Ang 272, meaning of ਜੈਸੇ ਧਰ ਊਪਰਿ ਆਕਾਸੁ; the Faridkot Teeka (a08.p2) and the Santhya, pothi 4 (ਆਕਾਸੁ) also take the sky as a picture of what is all-pervading",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "a09.salok": [
+   {
+    "en": "Apras (untouched): a Hindu who, for the sake of purity, lets no one touch him, or a sadhu who will not touch money or metal. In this Ashtapadi the Guru takes up such names and tells who truly deserves each.",
+    "pa": "ਅਪਰਸ (ਜਿਸ ਨੂੰ ਕੋਈ ਛੂਹੇ ਨਾ): ਉਹ ਹਿੰਦੂ ਜੋ ਸੁੱਚ ਰੱਖਣ ਲਈ ਕਿਸੇ ਨੂੰ ਆਪਣੇ ਨਾਲ ਲੱਗਣ ਨਹੀਂ ਦਿੰਦਾ, ਜਾਂ ਉਹ ਸਾਧੂ ਜੋ ਪੈਸੇ ਜਾਂ ਧਾਤ ਨੂੰ ਹੱਥ ਨਹੀਂ ਲਾਉਂਦਾ। ਇਸ ਅਸਟਪਦੀ ਵਿੱਚ ਗੁਰੂ ਜੀ ਅਜਿਹੇ ਨਾਂ ਲੈ ਕੇ ਦੱਸਦੇ ਹਨ ਕਿ ਹਰ ਨਾਂ ਦਾ ਅਸਲ ਹੱਕਦਾਰ ਕੌਣ ਹੈ।",
+    "hi": "अपरस (जिसे कोई छुए नहीं): वह हिन्दू जो शुद्धता रखनेके लिये किसीको अपनेसे छूने नहीं देता, या वह साधु जो पैसे या धातुको हाथ नहीं लगाता। इस अष्टपदीमें गुरुजी ऐसे नाम लेकर बताते हैं कि हर नामका असली हकदार कौन है।",
+    "facts": [
+     {
+      "fact": "some Hindus kept such strict purity that they touched no one",
+      "type": "commentary",
+      "source": "Darpan, Ang 274 (gloss of ਅਪਰਸੁ and the note after the salok)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "an apras is also a sadhu who does not touch coins or metal vessels, nor lets even his clothes be touched",
+      "type": "commentary",
+      "source": "Santhya, pothi 4, p. 1700 (ਨਿਰੁਕਤ, ਅਪਰਸ); Shabdarth, Ang 274 (note on the Ashtapadi: ਧਾਤ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the Ashtapadi takes the names Apras, Baisno, Bhagauti, Pandit, Ramdas and Jivan Mukat and gives the true marks of each",
+      "type": "commentary",
+      "source": "Santhya, pothi 4, the introduction to the ninth Ashtapadi; Shabdarth, Ang 274, note",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "a09.p1": [
+   {
+    "key": "five-vices"
+   }
+  ],
+  "a09.p2": [
+   {
+    "key": "baisno"
+   }
+  ],
+  "a09.p3": [
+   {
+    "key": "bhagauti"
+   }
+  ],
+  "a09.p4": [
+   {
+    "key": "four-varnas"
+   },
+   {
+    "en": "By the Santhya, the Pandits of that time gave religious learning only to Brahmins and kept it from the others. The Bhagavata Purana too says that Shudras are not to hear the Vedas.",
+    "pa": "ਸੰਥਿਆ ਅਨੁਸਾਰ ਉਸ ਸਮੇਂ ਦੇ ਪੰਡਿਤ ਧਰਮ ਦੀ ਵਿੱਦਿਆ ਸਿਰਫ਼ ਬ੍ਰਾਹਮਣਾਂ ਨੂੰ ਦਿੰਦੇ ਸਨ, ਅਤੇ ਬਾਕੀਆਂ ਨੂੰ ਇਸ ਤੋਂ ਦੂਰ ਰੱਖਦੇ ਸਨ। ਭਾਗਵਤ ਪੁਰਾਣ ਵਿੱਚ ਵੀ ਲਿਖਿਆ ਹੈ ਕਿ ਸ਼ੂਦਰਾਂ ਨੂੰ ਵੇਦ ਨਹੀਂ ਸੁਣਨੇ ਚਾਹੀਦੇ।",
+    "hi": "संथियाके अनुसार उस समयके पण्डित धर्मकी विद्या केवल ब्राह्मणोंको देते थे, और बाकी लोगोंको इससे दूर रखते थे। भागवतपुराणमें भी लिखा है कि शूद्रोंको वेद नहीं सुनने चाहिये।",
+    "facts": [
+     {
+      "fact": "the Pandits taught Brahmins only, and kept the other castes from learning",
+      "type": "commentary",
+      "source": "Santhya, pothi 4, p. 1698, note on ਚਹੁ ਵਰਨਾ; p. 1701 (ਨਿਰੁਕਤ, ਪੰਡਿਤ)",
+      "check": "corrected",
+      "was": "told as plain fact, though it is the Santhya's statement; women were brought in, though the line is about the four castes"
+     },
+     {
+      "fact": "the three Vedas are not to be heard by Shudras (the verse names women and unworthy men of the upper castes too)",
+      "type": "scripture",
+      "source": "bhagavata-purana 1.4.25",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "a09.p5": [
+   {
+    "en": "The seed mantra (beej mantra): in Hindu practice, the syllable held to be the root of a mantra, as a seed is of a tree. By the Santhya, Om is called so too, and the Pandits taught it only to Brahmins.",
+    "pa": "ਬੀਜ ਮੰਤਰ: ਹਿੰਦੂ ਰੀਤ ਵਿੱਚ ਉਹ ਅੱਖਰ ਜਿਸ ਨੂੰ ਮੰਤਰ ਦੀ ਜੜ੍ਹ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ, ਜਿਵੇਂ ਰੁੱਖ ਦਾ ਬੀਜ। ਸੰਥਿਆ ਅਨੁਸਾਰ ‘ਓਅੰ’ ਨੂੰ ਵੀ ਬੀਜ ਮੰਤਰ ਕਹਿੰਦੇ ਹਨ, ਅਤੇ ਪੰਡਿਤ ਇਹ ਸਿਰਫ਼ ਬ੍ਰਾਹਮਣਾਂ ਨੂੰ ਸਿਖਾਉਂਦੇ ਸਨ।",
+    "hi": "बीज-मन्त्र: हिन्दू रीतिमें वह अक्षर जिसे मन्त्रकी जड़ माना जाता है, जैसे पेड़का बीज। संथियाके अनुसार ‘ॐ’ को भी बीज-मन्त्र कहते हैं, और पण्डित इसे केवल ब्राह्मणोंको सिखाते थे।",
+    "facts": [
+     {
+      "fact": "the bija is the mystical syllable that forms the essential part of a deity's mantra",
+      "type": "language",
+      "source": "Monier-Williams, bīja",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Om is also called the beej mantra, and the Pandits gave its teaching to no caste but the Brahmins",
+      "type": "commentary",
+      "source": "Santhya, pothi 4, p. 1698, note on ਬੀਜ ਮੰਤ੍ਰੁ",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "a09.p6": [
+   {
+    "en": "Ramdas (Ram's servant) was also the name of an order of holy men who danced with bells on their feet. Guru Arjan Dev Ji says elsewhere that some took that name only to earn their bread (Ang 1003).",
+    "pa": "ਰਾਮਦਾਸ (ਰਾਮ ਦਾ ਸੇਵਕ): ਇਹ ਉਹਨਾਂ ਸਾਧੂਆਂ ਦੀ ਇੱਕ ਟੋਲੀ ਦਾ ਨਾਂ ਵੀ ਸੀ ਜੋ ਪੈਰਾਂ ਵਿੱਚ ਘੁੰਗਰੂ ਬੰਨ੍ਹ ਕੇ ਨੱਚਦੇ ਸਨ। ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਇੱਕ ਹੋਰ ਥਾਂ ਕਹਿੰਦੇ ਹਨ ਕਿ ਕਈ ਇਹ ਨਾਂ ਸਿਰਫ਼ ਰੋਟੀ ਕਮਾਉਣ ਲਈ ਰੱਖਦੇ ਸਨ (ਅੰਗ ੧੦੦੩)।",
+    "hi": "रामदास (रामका सेवक): यह उन साधुओंकी एक टोलीका नाम भी था जो पैरोंमें घुँघरू बाँधकर नाचते थे। गुरु अर्जनदेवजी एक और स्थानपर कहते हैं कि कई लोग यह नाम केवल रोटी कमानेके लिये रखते थे (अंग १००३)।",
+    "facts": [
+     {
+      "fact": "Ramdas: an order of bairagis (in the south) who dance",
+      "type": "commentary",
+      "source": "Darpan, Ang 867 (gloss of ਰਾਮਦਾਸ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "those who danced in temples were called Ramdas, and here the Guru gives the marks of the true Ramdas",
+      "type": "commentary",
+      "source": "Santhya, pothi 4, p. 1701 (ਨਿਰੁਕਤ, ਸਤਿ ਰਾਮਦਾਸੁ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "they tied on ankle bells and became Ramdas, as a means to get bread",
+      "type": "scripture",
+      "source": "guru-granth-sahib, Ang 1003, Maru M5 (ਘੂੰਘਰ ਬਾਧਿ ਭਏ ਰਾਮਦਾਸਾ ਰੋਟੀਅਨ ਕੇ ਓਪਾਵਾ); Faridkot Teeka on it",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "a10.p3": [
+   {
+    "key": "siddhas"
+   },
+   {
+    "en": "Indra: in the Puranas the king of the gods. Each very long age of the world (manvantara) has an Indra of its own.",
+    "pa": "ਇੰਦਰ: ਪੁਰਾਣਾਂ ਵਿੱਚ ਦੇਵਤਿਆਂ ਦਾ ਰਾਜਾ। ਦੁਨੀਆ ਦੇ ਹਰ ਬਹੁਤ ਲੰਮੇ ਦੌਰ (ਮਨਵੰਤਰ) ਦਾ ਆਪਣਾ ਵੱਖਰਾ ਇੰਦਰ ਹੁੰਦਾ ਹੈ।",
+    "hi": "इन्द्र: पुराणोंमें देवताओंका राजा। संसारके हर बहुत लम्बे दौर (मन्वन्तर) का अपना अलग इन्द्र होता है।",
+    "facts": [
+     {
+      "fact": "Indra sits on the throne as lord of the three worlds, among the gods",
+      "type": "scripture",
+      "source": "bhagavata-purana 6.7.6",
+      "check": "confirmed"
+     },
+     {
+      "fact": "each Manvantara has its own Indra (Vibhu in the fifth, Bali in the eighth)",
+      "type": "scripture",
+      "source": "bhagavata-purana 8.5.3, 8.13.12",
+      "check": "corrected",
+      "was": "the Punjabi and Hindi called the Manvantara a jug, which is another, shorter age"
+     }
+    ]
+   }
+  ],
+  "a10.p4": [
+   {
+    "key": "three-gunas"
+   },
+   {
+    "key": "simriti-shastra"
+   },
+   {
+    "key": "sumer"
+   },
+   {
+    "key": "heavenly-beings"
+   }
+  ],
+  "a10.p5": [
+   {
+    "en": "The nether worlds (paatal): in the Puranas there are seven worlds below the earth, where demons and serpents live.",
+    "pa": "ਪਤਾਲ: ਪੁਰਾਣਾਂ ਅਨੁਸਾਰ ਧਰਤੀ ਦੇ ਹੇਠਾਂ ਸੱਤ ਲੋਕ ਹਨ, ਜਿੱਥੇ ਦੈਂਤ ਅਤੇ ਨਾਗ ਰਹਿੰਦੇ ਹਨ।",
+    "hi": "पाताल: पुराणोंके अनुसार धरतीके नीचे सात लोक हैं, जहाँ दैत्य और नाग रहते हैं।",
+    "facts": [
+     {
+      "fact": "seven regions lie below the earth, Atala to Patala, and Daityas, Danavas and serpents live there",
+      "type": "scripture",
+      "source": "bhagavata-purana 5.24.7-5.24.8",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "key": "eighty-four-lakh"
+   }
+  ],
+  "a10.p7": [
+   {
+    "key": "four-sources"
+   },
+   {
+    "en": "Incarnations (avatars): in Hindu tradition, the forms in which Vishnu is held to come into the world, usually counted as ten. By the Darpan, the word here means simply the living beings God has made.",
+    "pa": "ਅਵਤਾਰ: ਹਿੰਦੂ ਪਰੰਪਰਾ ਵਿੱਚ ਵਿਸ਼ਨੂੰ ਦੇ ਉਹ ਰੂਪ ਜਿਨ੍ਹਾਂ ਵਿੱਚ ਉਸ ਦਾ ਦੁਨੀਆ ਵਿੱਚ ਆਉਣਾ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ; ਆਮ ਤੌਰ ਉੱਤੇ ਇਹ ਦਸ ਗਿਣੇ ਜਾਂਦੇ ਹਨ। ਦਰਪਣ ਅਨੁਸਾਰ ਇੱਥੇ ਇਸ ਸ਼ਬਦ ਦਾ ਮਤਲਬ ਸਿਰਫ਼ ਪ੍ਰਭੂ ਦੇ ਪੈਦਾ ਕੀਤੇ ਜੀਵ ਹੈ।",
+    "hi": "अवतार: हिन्दू परम्परामें विष्णुके वे रूप जिनमें उनका संसारमें आना माना जाता है; आम तौरपर ये दस गिने जाते हैं। दर्पणके अनुसार यहाँ इस शब्दका अर्थ केवल प्रभुके पैदा किये हुए जीव है।",
+    "facts": [
+     {
+      "fact": "the avatars are Vishnu's forms in the world, usually counted as ten",
+      "type": "tradition",
+      "source": "the shared note ten-avatars and its sources; the Faridkot Teeka on the line (a10.p7) reads avatars of Hari",
+      "check": "confirmed"
+     },
+     {
+      "fact": "ਅਵਤਾਰ here: the living beings that have been made",
+      "type": "commentary",
+      "source": "Darpan, Ang 276 (gloss of ਅਵਤਾਰ); Santhya, pothi 4 (ਨਿਰੁਕਤ, ਅਵਤਾਰ) gives this sense first and the other second",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "By the Darpan, God has made the world many times, each time gathering it back into himself. The Puranas also say that the world is dissolved at the end of a vast age (kalpa) and then made again.",
+    "pa": "ਦਰਪਣ ਅਨੁਸਾਰ ਪ੍ਰਭੂ ਨੇ ਦੁਨੀਆ ਕਈ ਵਾਰ ਬਣਾਈ ਹੈ, ਅਤੇ ਹਰ ਵਾਰ ਇਸ ਨੂੰ ਮੁੜ ਆਪਣੇ ਵਿੱਚ ਸਮੇਟ ਲਿਆ ਹੈ। ਪੁਰਾਣਾਂ ਵਿੱਚ ਵੀ ਲਿਖਿਆ ਹੈ ਕਿ ਬਹੁਤ ਲੰਮੇ ਸਮੇਂ (ਕਲਪ) ਦੇ ਅਖੀਰ ਵਿੱਚ ਦੁਨੀਆ ਮਿਟ ਜਾਂਦੀ ਹੈ ਅਤੇ ਫਿਰ ਮੁੜ ਬਣਾਈ ਜਾਂਦੀ ਹੈ।",
+    "hi": "दर्पणके अनुसार प्रभुने संसार कई बार बनाया है, और हर बार इसे फिर अपनेमें समेट लिया है। पुराणोंमें भी लिखा है कि बहुत लम्बे समय (कल्प) के अन्तमें संसार मिट जाता है और फिर दोबारा बनाया जाता है।",
+    "facts": [
+     {
+      "fact": "God has made the world many times and gathers it back, and is then One alone",
+      "type": "commentary",
+      "source": "Darpan, Ang 276, meaning of ਕਈ ਬਾਰ ਪਸਰਿਓ ਪਾਸਾਰ; Faridkot Teeka (a10.p7): the expanse was spread out many times",
+      "check": "confirmed"
+     },
+     {
+      "fact": "at the end of each Kalpa the three worlds are dissolved",
+      "type": "scripture",
+      "source": "bhagavata-purana 12.4.2-12.4.4",
+      "check": "corrected",
+      "was": "the Punjabi and Hindi called the Kalpa a jug, which is another, shorter age"
+     },
+     {
+      "fact": "after the dissolution Brahma made the world again as it was before",
+      "type": "scripture",
+      "source": "bhagavata-purana 2.2.1",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ]
+ },
+ "dropped": {},
+ "meaning_fixes": [
+  {
+   "id": "a06.p4",
+   "lang": "hi",
+   "line": 9,
+   "now": "हे नानक! वह लोक-परलोकमें तेरी रक्षा करेगा।",
+   "new": "हे नानक! वह लोक-परलोकमें तेरी लाज रखेगा।",
+   "why": "ਤੇਰੀ ਰਖੈ: the thing kept is one's honour (ਲਾਜ, Darpan Ang 270; ਪਤਿਸਟਾ, Faridkot Teeka); our Punjabi and English say honour, only the Hindi says 'protect'",
+   "check": "confirmed"
+  },
+  {
+   "id": "a09.p2",
+   "lang": "hi",
+   "line": 1,
+   "now": "जो विष्णुकी मायासे अलग रहता है;",
+   "new": "जो विष्णु (सर्वव्यापक प्रभु) की मायासे अलग रहता है;",
+   "why": "ਬਿਸਨ here is God, the keeper of the world (Darpan, Ang 274; Shabdarth: ਵਾਹਿਗੁਰੂ); our Punjabi and English say so in brackets, the Hindi does not",
+   "check": "confirmed"
+  },
+  {
+   "id": "a09.p3",
+   "lang": "hi",
+   "line": 7,
+   "now": "वह विष्णुकी प्रीतिमें अपना मन और तन अर्पण कर देता है।",
+   "new": "वह सर्वव्यापक प्रभुकी प्रीतिमें अपना मन और तन अर्पण कर देता है।",
+   "why": "ਬਿਸਨ ਪਰੀਤਿ: love of God (ਪ੍ਰਭੂ-ਪਿਆਰ, Darpan Ang 274); our Punjabi and English say the all-pervading Lord, only the Hindi names the god Vishnu",
+   "check": "confirmed"
+  }
+ ],
+ "new_shared": {},
+ "shared_hi": {},
+ "checked": true,
+ "applied": true
+}

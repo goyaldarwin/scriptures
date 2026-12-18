@@ -1,0 +1,167 @@
+{
+ "notes": {
+  "a11.p2": [
+   {
+    "pa": "ਪੱਥਰ: ਦਰਪਣ ਅਤੇ ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਇਹ ਪੱਥਰ-ਦਿਲ ਲੋਕ ਹਨ, ਜਿਨ੍ਹਾਂ ਨੂੰ ਪ੍ਰਭੂ ਸੰਸਾਰ-ਸਮੁੰਦਰ ਤੋਂ ਪਾਰ ਲੰਘਾ ਦਿੰਦਾ ਹੈ। ਟੀਕਾ ਇਹ ਵੀ ਦੱਸਦਾ ਹੈ ਕਿ ਇਹ ਸੱਚਮੁੱਚ ਦੇ ਪੱਥਰ ਵੀ ਹੋ ਸਕਦੇ ਹਨ।",
+    "hi": "पत्थर: दर्पण और फरीदकोट टीकाके अनुसार ये पत्थर-दिल लोग हैं, जिन्हें प्रभु संसार-सागरसे पार उतार देता है। टीका यह भी बताता है कि ये सचमुचके पत्थर भी हो सकते हैं।",
+    "en": "Stones: by the Darpan and the Faridkot Teeka, people with hearts as hard as stone, whom God carries across the ocean of the world. The Teeka adds that real stones may also be meant.",
+    "facts": [
+     {
+      "fact": "the stones are the stone-hearted, whom God saves",
+      "type": "commentary",
+      "source": "Darpan, Ang 277 (ਪੱਥਰ (-ਦਿਲਾਂ) ਨੂੰ ਭੀ ਤਾਰ ਲੈਂਦਾ ਹੈ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "people hard as stones, or actual stones",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 277, on ਪ੍ਰਭ ਭਾਵੈ ਤਾ ਪਾਥਰ ਤਰਾਵੈ",
+      "check": "corrected",
+      "was": "the note gave the Teeka only the sense of real stones; its first sense is also hard-hearted people"
+     }
+    ]
+   }
+  ],
+  "a11.p7": [
+   {
+    "key": "siddhas"
+   },
+   {
+    "key": "eighty-four-lakh"
+   }
+  ],
+  "a12.p1": [
+   {
+    "key": "eighty-four-lakh"
+   }
+  ],
+  "a12.p3": [
+   {
+    "pa": "ਮੁੜ ਮੁੜ ਨਰਕ ਅਤੇ ਸੁਰਗ: ਹਿੰਦੂ ਵਿਸ਼ਵਾਸ ਅਨੁਸਾਰ ਦੋਵੇਂ ਸਦਾ ਲਈ ਨਹੀਂ ਹੁੰਦੇ। ਜਿਨ੍ਹਾਂ ਪੁੰਨਾਂ ਕਰਕੇ ਜੀਵ ਸੁਰਗ ਗਿਆ, ਉਹ ਮੁੱਕ ਜਾਣ ਤਾਂ ਉਹ ਹੇਠਾਂ ਆ ਕੇ ਫਿਰ ਜੰਮਦਾ ਹੈ; ਨਰਕ ਤੋਂ ਬਾਅਦ ਵੀ ਉਹ ਫਿਰ ਜੰਮਦਾ ਹੈ।",
+    "hi": "बार-बार नरक और स्वर्ग: हिन्दू विश्वासके अनुसार दोनों सदाके लिये नहीं होते। जिन पुण्योंसे जीव स्वर्ग गया, वे समाप्त हो जायँ तो वह नीचे आकर फिर जन्म लेता है; नरकके बाद भी वह फिर जन्म लेता है।",
+    "en": "Born again into hell and heaven: in Hindu belief neither lasts for ever. When the merit that took a soul to heaven is used up, it falls back to be born again; and after hell too it is born again.",
+    "facts": [
+     {
+      "fact": "when the merit is used up the soul falls from heaven and comes back to the mortal world",
+      "type": "scripture",
+      "source": "bhagavata-purana 11.10.26; bhagavad-gita 9.21",
+      "check": "confirmed"
+     },
+     {
+      "fact": "after hell the soul passes through lower births and is born a human being again",
+      "type": "scripture",
+      "source": "bhagavata-purana 3.30.34",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the proud ascetic stays in hell and heaven and is born again and again",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 278, on ਨਰਕ ਸੁਰਗ ਫਿਰਿ ਫਿਰਿ ਅਵਤਾਰ",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "a12.p4": [
+   {
+    "key": "dharam-raj"
+   }
+  ],
+  "a13.p6": [
+   {
+    "pa": "ਬੂਆੜ ਤਿਲ: ਤਿਲਾਂ ਦਾ ਉਹ ਬੂਟਾ ਜਿਸ ਦੀਆਂ ਫਲੀਆਂ ਅੰਦਰੋਂ ਸੜੀਆਂ ਹੁੰਦੀਆਂ ਹਨ ਅਤੇ ਉਹਨਾਂ ਵਿੱਚ ਦਾਣੇ ਨਹੀਂ ਹੁੰਦੇ। ਉਹ ਕਿਸੇ ਕੰਮ ਦਾ ਨਹੀਂ ਹੁੰਦਾ, ਇਸ ਲਈ ਖੇਤ ਵਿੱਚ ਹੀ ਛੱਡ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ।",
+    "hi": "ਬੂਆੜੁ (बूआड़) तिल: तिलका वह पौधा जिसकी फलियाँ भीतरसे सड़ी होती हैं और उनमें दाने नहीं होते। वह किसी कामका नहीं होता, इसलिये खेतमें ही छोड़ दिया जाता है।",
+    "en": "Barren sesame (buaar): a sesame plant whose pods are blighted inside and hold no seed. As it is of no use to anyone, it is left standing in the field.",
+    "facts": [
+     {
+      "fact": "ਬੂਆੜੁ is a sesame plant whose pod is blighted inside; it is left lying in the field",
+      "type": "commentary",
+      "source": "Darpan, Ang 280 and 463 (ਛੁਟੇ ਤਿਲ ਬੂਆੜ, with the note after it)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "a sesame plant empty of seed",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 280, on ਜਿਉ ਬੂਆੜੁ ਤਿਲੁ",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the farmer leaves it in the field, because it is of no use",
+      "type": "commentary",
+      "source": "Shabdarth (1936-41), Ang 280, note 19 (OCR sgpc-1936-41.txt, line 31650)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "a14.p4": [
+   {
+    "key": "jam-noose"
+   }
+  ],
+  "a15.p3": [
+   {
+    "key": "feet-dust"
+   }
+  ],
+  "a15.p4": [
+   {
+    "pa": "ਪਤੰਗਾ: ਦੀਵੇ ਦੀ ਚਮਕ ਪਿੱਛੇ ਪਤੰਗਾ ਲਾਟ ਵਿੱਚ ਜਾ ਕੇ ਸੜ ਜਾਂਦਾ ਹੈ।",
+    "hi": "पतंगा: दीपककी चमकके पीछे पतंगा लौमें जाकर जल जाता है।",
+    "en": "The moth: drawn by the brightness of the lamp, it flies into the flame and burns.",
+    "facts": [
+     {
+      "fact": "a moth flies into the fire, as one drawn by the senses falls to ruin",
+      "type": "scripture",
+      "source": "bhagavata-purana 11.8.7",
+      "check": "confirmed"
+     },
+     {
+      "fact": "clinging to pleasures, one is destroyed like the moth",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 283, on ਲਪਟਿ ਰਹਿਓ ਰਸਿ ਲੋਭੀ ਪਤੰਗ",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "pa": "ਘਰ ਇੱਥੇ ਪਰਲੋਕ ਹੈ।",
+    "hi": "घर यहाँ परलोक है।",
+    "en": "Home here is the world hereafter.",
+    "facts": [
+     {
+      "fact": "the home is the home in the next world",
+      "type": "commentary",
+      "source": "Darpan, Ang 283 ((ਪਰਲੋਕ ਵਾਲੇ) ਘਰ ਵਿਚ); Faridkot Teeka, Ang 283 (ਪ੍ਰਲੋਕ ਘਰ)",
+      "check": "corrected",
+      "was": "the note added 'with God', which neither commentary says"
+     }
+    ]
+   }
+  ],
+  "a15.p6": [
+   {
+    "key": "feet-water"
+   },
+   {
+    "key": "feet-dust"
+   }
+  ]
+ },
+ "dropped": {},
+ "meaning_fixes": [
+  {
+   "id": "a13.p1",
+   "lang": "hi",
+   "line": 8,
+   "now": "संतकी निन्दासे स्थान भ्रष्ट हो जाता है।",
+   "new": "संतकी निन्दासे मनुष्य अपने स्थानसे गिर जाता है।",
+   "why": "Our English and Punjabi say that the slanderer falls from his place; the Hindi says that the place itself is defiled. The Santhya reads ਥਾਨ ਭ੍ਰਸਟੁ as Sanskrit sthāna-bhraṣṭa, 'fallen from one's place' (pothi 4 on this line; pothi 3, OCR line 29350, quotes this line and says that 'a defiled place' is not needed); Monier-Williams has the compound. ਥਾਨ without ੁ agrees. The Darpan and the Faridkot Teeka read 'the place becomes defiled'.",
+   "check": "confirmed"
+  }
+ ],
+ "new_shared": {},
+ "shared_hi": {},
+ "checked": true,
+ "applied": true
+}

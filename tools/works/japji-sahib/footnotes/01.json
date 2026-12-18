@@ -1,0 +1,2230 @@
+{
+ "notes": {
+  "mool": [
+   {
+    "en": "These four lines are the Mool Mantar (the root statement), which stands at the head of the Guru Granth Sahib; the bani (sacred composition) Jap begins after it.",
+    "pa": "ਇਹ ਚਾਰ ਤੁਕਾਂ ਮੂਲ ਮੰਤਰ ਹਨ, ਜੋ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਦੇ ਸਭ ਤੋਂ ਸ਼ੁਰੂ ਵਿੱਚ ਹੈ। ਬਾਣੀ ਜਪੁ ਇਸ ਤੋਂ ਬਾਅਦ ਸ਼ੁਰੂ ਹੁੰਦੀ ਹੈ।",
+    "hi": "ये चार पंक्तियाँ मूल मन्त्र हैं, जो गुरु ग्रन्थ साहिबके बिलकुल आरम्भमें है। जपु वाणी इसके बाद आरम्भ होती है।",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the Mool Mantar is written at the head of the Guru Granth Sahib and is separate from the bani Jap, which begins after it",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, the Mool Mantar (Ang 1)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "ੴ is read Ik Oankar. It is the numeral one (੧) joined to the letter ਓ, with an open stroke (kaar) above it. The numeral says that God is one, without a second; the stroke, that the One is ever the same and everywhere.",
+    "pa": "ੴ ਨੂੰ ਇੱਕ ਓਅੰਕਾਰ ਪੜ੍ਹਦੇ ਹਨ। ਇਹ ਅੰਕ ੧ ਅਤੇ ਅੱਖਰ ਓ ਦਾ ਜੋੜ ਹੈ, ਜਿਸ ਦੇ ਉੱਪਰ ਇੱਕ ਖੁੱਲ੍ਹੀ ਲਕੀਰ (ਕਾਰ) ਹੈ। ਅੰਕ ਦੱਸਦਾ ਹੈ ਕਿ ਪਰਮਾਤਮਾ ਇੱਕ ਹੈ, ਦੂਜਾ ਕੋਈ ਨਹੀਂ; ਲਕੀਰ ਦੱਸਦੀ ਹੈ ਕਿ ਉਹ ਇੱਕ ਸਦਾ ਇੱਕੋ ਜਿਹਾ ਹੈ ਅਤੇ ਹਰ ਥਾਂ ਹੈ।",
+    "hi": "ੴ को एक ओंकार पढ़ते हैं। यह अंक ੧ और अक्षर ਓ का जोड़ है, जिसके ऊपर एक खुली रेखा (कार) है। अंक बताता है कि परमेश्वर एक हैं, दूसरा कोई नहीं; रेखा बताती है कि वे एक सदा एक-से हैं और हर जगह हैं।",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "it is read Ik (Ek) Oankar and means the One God who pervades all, always the same; the ending kaar means without a break",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, the Mool Mantar (Ang 1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the numeral one says that there is no second",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Japji Sahib, the Mool Mantar (tools/works/japji-sahib/commentary/pa/faridkot.json, mool)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "Sat comes from Sanskrit satya (from the root as, to be): the One who truly and always exists. By the Darpan, Sat is his Name.",
+    "pa": "ਸਤਿ ਸੰਸਕ੍ਰਿਤ ਦੇ ‘ਸਤ੍ਯ’ ਤੋਂ ਬਣਿਆ ਹੈ, ਜਿਸ ਦੀ ਜੜ੍ਹ ‘ਅਸ’ ਦਾ ਮਤਲਬ ਹੈ ਹੋਣਾ: ਉਹ ਜੋ ਸੱਚਮੁੱਚ ਹੈ ਅਤੇ ਸਦਾ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ‘ਸਤਿ’ ਉਸ ਦਾ ਨਾਮ ਹੈ।",
+    "hi": "ਸਤਿ (सति) संस्कृत ‘सत्य’से बना है, जिसकी जड़ ‘अस्’का अर्थ है होना: वे जो सचमुच हैं और सदा हैं। दर्पणके अनुसार ‘सत्’ उनका नाम है।",
+    "from": [
+     2
+    ],
+    "facts": [
+     {
+      "fact": "sati is Sanskrit satya, from the root as, to be; satinamu means the One whose Name is Sat, the One who is",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, the Mool Mantar (Ang 1)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "Purakh here is not a man, but the Being who is present in the whole creation.",
+    "pa": "ਪੁਰਖੁ ਦਾ ਮਤਲਬ ਇੱਥੇ ਬੰਦਾ ਨਹੀਂ, ਸਗੋਂ ਉਹ ਪਰਮਾਤਮਾ ਹੈ ਜੋ ਸਾਰੀ ਦੁਨੀਆ ਵਿੱਚ ਵੱਸਦਾ ਹੈ।",
+    "hi": "ਪੁਰਖੁ (पुरख)का अर्थ यहाँ मनुष्य नहीं, बल्कि वे परमेश्वर हैं जो सारी सृष्टिमें बसते हैं।",
+    "from": [
+     3
+    ],
+    "facts": [
+     {
+      "fact": "in the Guru Granth Sahib purakhu is the One who pervades the whole world; in some places the word also means a person or the soul",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, the Mool Mantar (Ang 1)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "Akaal Moorat: moorat (ਮੂਰਤਿ) is a form, and akaal means that time and death do not touch it. A different word, moorat written ਮੂਰਤੁ, means a moment of time.",
+    "pa": "ਅਕਾਲ ਮੂਰਤਿ: ਮੂਰਤਿ ਦਾ ਮਤਲਬ ਹੈ ਸਰੂਪ, ਅਤੇ ਅਕਾਲ ਉਹ ਜਿਸ ਨੂੰ ਸਮਾਂ ਅਤੇ ਮੌਤ ਛੂਹ ਨਹੀਂ ਸਕਦੇ। ‘ਮੂਰਤੁ’ (ਔਂਕੜ ਨਾਲ) ਵੱਖਰਾ ਸ਼ਬਦ ਹੈ, ਜਿਸ ਦਾ ਮਤਲਬ ਹੈ ਸਮੇਂ ਦੀ ਇੱਕ ਘੜੀ।",
+    "hi": "अकाल मूरति: ਮੂਰਤਿ का अर्थ है स्वरूप, और अकाल वह जिसे समय और मृत्यु छू नहीं सकते। ਮੂਰਤੁ (औंकड़के साथ) अलग शब्द है, जिसका अर्थ है समयकी एक घड़ी (मुहूर्त)।",
+    "from": [
+     4
+    ],
+    "facts": [
+     {
+      "fact": "moorati, with sihari, is feminine and means form; akaal describes it; mooratu is Sanskrit muhūrta, a division of time",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, the Mool Mantar (Ang 1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "muhūrta: a moment; the thirtieth part of a day",
+      "type": "language",
+      "source": "Monier-Williams, muhūrta",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "Ajooni: one who is not born into any form of life. Saibhang (Sanskrit svayambhū): one who exists of himself, whom no one made.",
+    "pa": "ਅਜੂਨੀ: ਜੋ ਕਿਸੇ ਜੂਨ ਵਿੱਚ ਨਹੀਂ ਜੰਮਦਾ। ਸੈਭੰ (ਸੰਸਕ੍ਰਿਤ ਸ੍ਵਯੰਭੂ): ਜੋ ਆਪਣੇ ਆਪ ਤੋਂ ਹੈ, ਜਿਸ ਨੂੰ ਕਿਸੇ ਨੇ ਨਹੀਂ ਬਣਾਇਆ।",
+    "hi": "अजूनी: जो किसी योनिमें जन्म नहीं लेते। सैभं (संस्कृत स्वयम्भू): जो अपने-आपसे हैं, जिन्हें किसीने नहीं बनाया।",
+    "from": [
+     5
+    ],
+    "facts": [
+     {
+      "fact": "ajooni: free of births; saibhan: svayambhū, existing of himself",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, the Mool Mantar (Ang 1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "svayambhū: self-existing, independent",
+      "type": "language",
+      "source": "Monier-Williams, svayambhū",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "jap": [
+   {
+    "en": "Jap is the name of the whole bani that follows; out of respect it is called Japji Sahib.",
+    "pa": "ਜਪੁ ਅੱਗੇ ਆਉਣ ਵਾਲੀ ਸਾਰੀ ਬਾਣੀ ਦਾ ਨਾਂ ਹੈ; ਸਤਿਕਾਰ ਨਾਲ ਇਸ ਨੂੰ ਜਪੁਜੀ ਸਾਹਿਬ ਕਹਿੰਦੇ ਹਨ।",
+    "hi": "ਜਪੁ (जपु) आगे आनेवाली पूरी वाणीका नाम है; आदरसे इसे जपुजी साहिब कहते हैं।",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Jap is the name of this whole bani",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, the heading ਜਪੁ (Ang 1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "it is called Japji Sahib or Japji out of reverence",
+      "type": "tradition",
+      "source": "Rawel Singh, Understanding Japji Sahib, introduction (https://www.sadhsangat.com/?p=7015)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "This is Guru Nanak Dev Ji's bani: a salok (a short verse) to open it, 38 pauris, and a salok to close it. Pauri means a step of a ladder; in a bani it is a stanza.",
+    "pa": "ਇਹ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੀ ਬਾਣੀ ਹੈ: ਸ਼ੁਰੂ ਵਿੱਚ ਇੱਕ ਸਲੋਕ (ਛੋਟਾ ਬੰਦ), ਫਿਰ ੩੮ ਪਉੜੀਆਂ, ਅਤੇ ਅੰਤ ਵਿੱਚ ਇੱਕ ਸਲੋਕ। ਪਉੜੀ ਦਾ ਮਤਲਬ ਹੈ ਪੌੜੀ ਦਾ ਡੰਡਾ; ਬਾਣੀ ਵਿੱਚ ਇਹ ਇੱਕ ਬੰਦ ਹੈ।",
+    "hi": "यह गुरु नानक देवजीकी वाणी है: आरम्भमें एक सलोक (छोटा पद), फिर ३८ पउड़ियाँ, और अन्तमें एक सलोक। पउड़ीका अर्थ है सीढ़ीका डंडा; वाणीमें यह एक पद है।",
+    "facts": [
+     {
+      "fact": "Guru Nanak Dev Ji's bani has 38 pauris, with one salok at the beginning and one at the end",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, the introduction (ਕਾਵਯ ਬਣਤਰ) and the note after the Mool Mantar (Ang 1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "pauri (paurī, pauṛī): literally a ladder, a step or stair; in poetry, a stanza",
+      "type": "language",
+      "source": "https://www.sikhiwiki.org/index.php/Pauree ; Platts, पैड़ी paiṛī (a ladder, a flight of steps, a step)",
+      "check": "corrected",
+      "was": "the source was Platts, पौड़ी, whose only entry of that spelling is a kind of soil"
+     }
+    ]
+   }
+  ],
+  "salok.open": [
+   {
+    "en": "Sach (the True One) is God himself here, the One who truly and always exists. The salok names every time: before all things, when the ages (yugas) began, now, and hereafter.",
+    "pa": "ਸਚੁ ਇੱਥੇ ਪ੍ਰਭੂ ਆਪ ਹੈ, ਜੋ ਸੱਚਮੁੱਚ ਹੈ ਅਤੇ ਸਦਾ ਹੈ। ਸਲੋਕ ਵਿੱਚ ਹਰ ਸਮਾਂ ਆ ਜਾਂਦਾ ਹੈ: ਸਭ ਕੁਝ ਬਣਨ ਤੋਂ ਪਹਿਲਾਂ, ਜੁਗਾਂ ਦੇ ਸ਼ੁਰੂ ਵਿੱਚ, ਹੁਣ, ਅਤੇ ਅੱਗੇ।",
+    "hi": "ਸਚੁ (सचु) यहाँ स्वयं प्रभु हैं, जो सचमुच हैं और सदा हैं। सलोकमें हर समय आ जाता है: सब कुछ बननेसे पहले, युगोंके आरम्भमें, अब, और आगे।",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "sachu is from Sanskrit satya, root as, to be: the One who is; here it is Akal Purakh",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, the opening salok (Ang 1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "ādi is before the creation of all; jugādi the time when the world had come to be but the dharma of Satjug and the other ages had not yet spread; then now, and the time of the world's end",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Japji Sahib, the opening salok (tools/works/japji-sahib/commentary/pa/faridkot.json, salok.open)",
+      "check": "corrected",
+      "was": "the fact gave the Teeka's jugādi as the time when the ages began"
+     },
+     {
+      "fact": "jugādi: from the beginning of the ages",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, the opening salok (Ang 1)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "p1": [
+   {
+    "en": "Soch here is washing and the purity it is meant to bring (Sanskrit śauca), not thinking. The first four lines speak in turn of the mind's purity, silence, hunger and cleverness. The line is also read: by thinking, he cannot be conceived.",
+    "pa": "ਸੋਚ ਇੱਥੇ ਨ੍ਹਾਉਣ-ਧੋਣ ਦੀ ਸੁੱਚ ਹੈ (ਸੰਸਕ੍ਰਿਤ ਸ਼ੌਚ), ਸੋਚਣਾ ਨਹੀਂ। ਪਹਿਲੀਆਂ ਚਾਰ ਤੁਕਾਂ ਵਾਰੀ-ਵਾਰੀ ਮਨ ਦੀ ਸੁੱਚ, ਚੁੱਪ, ਭੁੱਖ ਅਤੇ ਸਿਆਣਪ ਦੀ ਗੱਲ ਕਰਦੀਆਂ ਹਨ। ਇਸ ਤੁਕ ਦਾ ਅਰਥ ਇਉਂ ਵੀ ਕਰਦੇ ਹਨ: ਸੋਚਣ ਨਾਲ ਉਹ ਸੋਚ ਵਿੱਚ ਨਹੀਂ ਆਉਂਦਾ।",
+    "hi": "ਸੋਚ (सोच) यहाँ नहाने-धोनेकी शुद्धि है (संस्कृत शौच), सोचना नहीं। पहली चार पंक्तियाँ बारी-बारीसे मनकी शुद्धि, चुप, भूख और चतुराईकी बात करती हैं। इस पंक्तिका अर्थ यों भी करते हैं: सोचनेसे वे सोचमें नहीं आते।",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "sochi is purity, kept by bathing and the like; the first four lines are about the mind's purity, quiet, hunger and cleverness",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 1 (Ang 1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "śauca: cleanness, purification",
+      "type": "language",
+      "source": "Monier-Williams, śauca",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the older reading, by thought, and the reading, by purification, are both given",
+      "type": "commentary",
+      "source": "Santhya, pothi 1, Japji Sahib, pauri 1 (scriptures-data guru-granth-sahib/books/santhya/ocr/pothi-1.txt, lines 3265-3300)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "by thinking, he cannot be conceived",
+      "type": "commentary",
+      "source": "scriptures-data japji-sahib/meaning-records/scriptures/batches/batch-01.doubts.jsonl (p1: the readings of Sant Singh Khalsa and Manmohan Singh)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "Liv taar: an unbroken thread of attention, the long, unmoving trance of an ascetic.",
+    "pa": "ਲਿਵ ਤਾਰ: ਧਿਆਨ ਦੀ ਨਾ ਟੁੱਟਣ ਵਾਲੀ ਡੋਰ, ਜਿਵੇਂ ਸਾਧੂ ਲੰਮੀ ਸਮਾਧੀ ਲਾ ਕੇ ਬੈਠਦਾ ਹੈ।",
+    "hi": "ਲਿਵ ਤਾਰ (लिव तार): ध्यानकी न टूटनेवाली डोर, जैसे साधु लम्बी समाधि लगाकर बैठता है।",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "liv taar: the cord of attention, an unbroken samadhi; the line speaks of those who went to the forests to sit in samadhi",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 1 (Ang 1)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "The puris are the worlds of the gods and of men; their loads are all the goods they hold.",
+    "pa": "ਪੁਰੀਆਂ: ਦੇਵਤਿਆਂ ਅਤੇ ਮਨੁੱਖਾਂ ਦੇ ਲੋਕ (ਦੁਨੀਆਵਾਂ)। ਭਾਰ: ਉਹਨਾਂ ਦੀਆਂ ਸਾਰੀਆਂ ਚੀਜ਼ਾਂ ਦੀਆਂ ਪੰਡਾਂ।",
+    "hi": "पुरियाँ: देवताओं और मनुष्योंके लोक। भार: उनकी सब वस्तुओंके गट्ठर।",
+    "from": [
+     2
+    ],
+    "facts": [
+     {
+      "fact": "puri: a world; bhaar: heaps of goods",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 1 (Ang 1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the goods of all the puris, Indra's and the others",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Japji Sahib, pauri 1 (tools/works/japji-sahib/commentary/pa/faridkot.json, p1)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "Sachiar, by the Darpan, is sach + alaya, a house of truth: a person in whom the True One can shine. This line asks the question that the whole Japji answers.",
+    "pa": "ਸਚਿਆਰ: ਦਰਪਣ ਅਨੁਸਾਰ ਸਚ + ਆਲਯ, ਸੱਚ ਦਾ ਘਰ, ਭਾਵ ਉਹ ਬੰਦਾ ਜਿਸ ਦੇ ਅੰਦਰ ਸੱਚਾ ਪ੍ਰਭੂ ਪ੍ਰਗਟ ਹੋ ਸਕੇ। ਇਹ ਤੁਕ ਉਹ ਸਵਾਲ ਪੁੱਛਦੀ ਹੈ ਜਿਸ ਦਾ ਜਵਾਬ ਸਾਰਾ ਜਪੁਜੀ ਸਾਹਿਬ ਦਿੰਦਾ ਹੈ।",
+    "hi": "सचियार: दर्पणके अनुसार सच + आलय, सत्यका घर, अर्थात् वह मनुष्य जिसके भीतर सत्यस्वरूप प्रभु प्रकट हो सकें। यह पंक्ति वह प्रश्न पूछती है जिसका उत्तर पूरा जपुजी साहिब देता है।",
+    "from": [
+     3
+    ],
+    "facts": [
+     {
+      "fact": "sachiara is sach + alaya, a house of truth, fit for truth to shine in",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 1 (Ang 1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "all of the Japji turns on this one line",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, the introduction (the end of \"ਜਪੁ ਜੀ ਕਦੋਂ ਲਿਖੀ ਗਈ ਸੀ\")",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "The wall of falsehood is what stands between a person and God.",
+    "pa": "ਕੂੜ ਦੀ ਕੰਧ: ਉਹ ਝੂਠ ਜੋ ਬੰਦੇ ਅਤੇ ਪ੍ਰਭੂ ਦੇ ਵਿਚਕਾਰ ਕੰਧ ਬਣ ਕੇ ਖੜ੍ਹਾ ਹੈ।",
+    "hi": "झूठकी दीवार: वह झूठ जो मनुष्य और प्रभुके बीच दीवार बनकर खड़ा है।",
+    "from": [
+     4
+    ],
+    "facts": [
+     {
+      "fact": "kurai pali is the wall or curtain of falsehood within us; the pauri asks how the gap between the soul and God can close",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 1 (Ang 1)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "Hukam is the order by which God makes and runs everything; Rajaai is the Lord whose will (raza) it is. What is written with every being from the start is this, to walk in the Hukam. It is also read: the Hukam itself is written with each being.",
+    "pa": "ਹੁਕਮ: ਉਹ ਹੁਕਮ ਜਿਸ ਨਾਲ ਪ੍ਰਭੂ ਸਭ ਕੁਝ ਬਣਾਉਂਦਾ ਅਤੇ ਚਲਾਉਂਦਾ ਹੈ। ਰਜਾਈ: ਉਹ ਪ੍ਰਭੂ ਜਿਸ ਦੀ ਰਜ਼ਾ (ਮਰਜ਼ੀ) ਹੈ। ਸ਼ੁਰੂ ਤੋਂ ਹਰ ਜੀਵ ਦੇ ਨਾਲ ਇਹੀ ਲਿਖਿਆ ਹੈ ਕਿ ਹੁਕਮ ਵਿੱਚ ਚੱਲਣਾ ਹੈ। ਇਸ ਦਾ ਅਰਥ ਇਉਂ ਵੀ ਕਰਦੇ ਹਨ: ਹੁਕਮ ਆਪ ਹਰ ਜੀਵ ਦੇ ਨਾਲ ਲਿਖਿਆ ਹੋਇਆ ਹੈ।",
+    "hi": "हुक्म: वह आज्ञा जिससे प्रभु सब कुछ बनाते और चलाते हैं। रजाई: वे प्रभु जिनकी रजा (इच्छा) है। आरम्भसे हर जीवके साथ यही लिखा है कि हुक्ममें चलना है। इसका अर्थ यों भी करते हैं: हुक्म स्वयं हर जीवके साथ लिखा हुआ है।",
+    "from": [
+     5
+    ],
+    "facts": [
+     {
+      "fact": "hukami: in the Hukam; rajai: the Lord of raza; this way of walking in the Hukam has been written since the world was made",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 1 (Ang 1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "raẓā: pleasure, will",
+      "type": "language",
+      "source": "Platts, raẓā",
+      "check": "confirmed"
+     },
+     {
+      "fact": "what is written, read as one's lot or as the pre-ordained Hukam",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Japji Sahib, pauri 1 (tools/works/japji-sahib/commentary/pa/faridkot.json, p1); scriptures-data japji-sahib/meaning-records/scriptures/batches/batch-01.doubts.jsonl (p1: the readings of Sant Singh Khalsa and Manmohan Singh)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "p2": [
+   {
+    "en": "The pauri does not say what the Hukam is, because that cannot be told; it says what the Hukam does: it makes every form and every being, and gives each its lot.",
+    "pa": "ਪਉੜੀ ਇਹ ਨਹੀਂ ਦੱਸਦੀ ਕਿ ਹੁਕਮ ਕਿਹੋ ਜਿਹਾ ਹੈ, ਕਿਉਂਕਿ ਇਹ ਦੱਸਿਆ ਨਹੀਂ ਜਾ ਸਕਦਾ। ਇਹ ਦੱਸਦੀ ਹੈ ਕਿ ਹੁਕਮ ਕੀ ਕਰਦਾ ਹੈ: ਹਰ ਸਰੀਰ ਅਤੇ ਹਰ ਜੀਵ ਨੂੰ ਬਣਾਉਂਦਾ ਹੈ, ਅਤੇ ਹਰ ਇੱਕ ਨੂੰ ਉਸ ਦਾ ਹਿੱਸਾ ਦਿੰਦਾ ਹੈ।",
+    "hi": "पउड़ी यह नहीं बताती कि हुक्म कैसा है, क्योंकि यह बताया नहीं जा सकता। वह बताती है कि हुक्म क्या करता है: हर शरीर और हर जीवको बनाता है, और हर एकको उसका भाग देता है।",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "bodies and beings are made by the Hukam, but what it is like cannot be told; honour, sorrow and joy come by it",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 2 (Ang 1)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "They are made to wander: from birth to birth, through the round of births and deaths.",
+    "pa": "ਭਵਾਈਅਹਿ: ਉਹ ਜੰਮਣ-ਮਰਨ ਦੇ ਚੱਕਰ ਵਿੱਚ ਇੱਕ ਜੂਨ ਤੋਂ ਦੂਜੀ ਜੂਨ ਵਿੱਚ ਘੁਮਾਏ ਜਾਂਦੇ ਹਨ।",
+    "hi": "ਭਵਾਈਅਹਿ (भवाईअहि): वे जन्म-मरणके चक्रमें एक योनिसे दूसरी योनिमें घुमाये जाते हैं।",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "bhavaiah: they are put into the round of birth and death",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 2 (Ang 1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "they are made to wander through the eighty-four lakh births",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Japji Sahib, pauri 2 (tools/works/japji-sahib/commentary/pa/faridkot.json, p2)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "Haumai is, word for word, I-I: the feeling of being separate that says, I did this, I will do that. One who sees that all moves by the Hukam no longer speaks so.",
+    "pa": "ਹਉਮੈ: ਸਿੱਧਾ ਅਰਥ ਹੈ ਮੈਂ-ਮੈਂ, ਭਾਵ ਆਪਣੇ ਆਪ ਨੂੰ ਵੱਖਰਾ ਸਮਝ ਕੇ ਕਹਿਣਾ ਕਿ ਇਹ ਮੈਂ ਕੀਤਾ, ਉਹ ਮੈਂ ਕਰਾਂਗਾ। ਜੋ ਸਮਝ ਲਵੇ ਕਿ ਸਭ ਕੁਝ ਹੁਕਮ ਨਾਲ ਚੱਲਦਾ ਹੈ, ਉਹ ਇਉਂ ਨਹੀਂ ਬੋਲਦਾ।",
+    "hi": "हउमै: सीधा अर्थ है मैं-मैं, अर्थात् अपनेको अलग समझकर कहना कि यह मैंने किया, वह मैं करूँगा। जो समझ ले कि सब कुछ हुक्मसे चलता है, वह ऐसे नहीं बोलता।",
+    "from": [
+     2
+    ],
+    "facts": [
+     {
+      "fact": "to speak haumai is to say I, I",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 2 (Ang 1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "one who knows the Hukam does not say, I did this and I will do this",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Japji Sahib, pauri 2 (tools/works/japji-sahib/commentary/pa/faridkot.json, p2)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "p3": [
+   {
+    "en": "Each singer praises the side of God he has seen: his power, his gifts, his virtues, the making and unmaking of bodies, his being far or near. Lines 9 and 10 say that no telling reaches the end.",
+    "pa": "ਹਰ ਗਾਉਣ ਵਾਲਾ ਪ੍ਰਭੂ ਦੀ ਉਹੀ ਗੱਲ ਗਾਉਂਦਾ ਹੈ ਜੋ ਉਸ ਨੇ ਵੇਖੀ ਹੈ: ਉਸ ਦੀ ਤਾਕਤ, ਦਾਤਾਂ, ਗੁਣ, ਸਰੀਰਾਂ ਨੂੰ ਬਣਾਉਣਾ ਤੇ ਮਿਟਾਉਣਾ, ਉਸ ਦਾ ਦੂਰ ਹੋਣਾ ਜਾਂ ਨੇੜੇ ਹੋਣਾ। ਨੌਵੀਂ ਅਤੇ ਦਸਵੀਂ ਤੁਕ ਦੱਸਦੀਆਂ ਹਨ ਕਿ ਦੱਸ-ਦੱਸ ਕੇ ਵੀ ਕੋਈ ਅੰਤ ਤੱਕ ਨਹੀਂ ਪਹੁੰਚਦਾ।",
+    "hi": "हर गानेवाला प्रभुकी वही बात गाता है जो उसने देखी है: उनकी शक्ति, दातें, गुण, शरीरोंको बनाना और मिटाना, उनका दूर होना या निकट होना। नौवीं और दसवीं पंक्ति बताती हैं कि कह-कहकर भी कोई अन्ततक नहीं पहुँचता।",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "people judge God's power each by his own understanding, from his different works, and none has told it fully",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 3 (Ang 1-2)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "Chaar here is beautiful (Sanskrit cāru). The number four is written with a sihari, ਚਾਰਿ; the Faridkot Teeka does read it as four, the four Vedas.",
+    "pa": "ਚਾਰ ਦਾ ਮਤਲਬ ਇੱਥੇ ਸੋਹਣਾ ਹੈ (ਸੰਸਕ੍ਰਿਤ ਚਾਰੁ)। ਗਿਣਤੀ ਵਾਲਾ ਚਾਰ ਸਿਹਾਰੀ ਨਾਲ ਲਿਖਿਆ ਜਾਂਦਾ ਹੈ: ਚਾਰਿ। ਫ਼ਰੀਦਕੋਟ ਵਾਲਾ ਟੀਕਾ ਇੱਥੇ ਵੀ ਚਾਰ ਵੇਦ ਅਰਥ ਕਰਦਾ ਹੈ।",
+    "hi": "ਚਾਰ (चार)का अर्थ यहाँ सुन्दर है (संस्कृत चारु)। गिनतीका चार सिहारीके साथ लिखा जाता है: ਚਾਰਿ। फरीदकोट टीका यहाँ भी चार वेद अर्थ करता है।",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "chaar is the adjective beautiful; chaari is the number four",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 3 (Ang 1-2)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "cāru: pleasing, lovely, beautiful",
+      "type": "language",
+      "source": "Monier-Williams, cāru",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the four Vedas tell his virtues and glories",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Japji Sahib, pauri 3 (tools/works/japji-sahib/commentary/pa/faridkot.json, p3)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "Haadraa hadoor (from Arabic haazir, present, and huzoor, presence): right here, before our eyes.",
+    "pa": "ਹਾਦਰਾ ਹਦੂਰਿ (ਅਰਬੀ ਦੇ ਹਾਜ਼ਰ ਅਤੇ ਹਜ਼ੂਰ ਤੋਂ): ਇੱਥੇ ਹੀ, ਅੱਖਾਂ ਦੇ ਸਾਹਮਣੇ।",
+    "hi": "हादरा हदूरि (अरबीके हाजिर और हुजूरसे): यहीं, आँखोंके सामने।",
+    "from": [
+     2
+    ],
+    "facts": [
+     {
+      "fact": "haadraa hadoori is haazar hazoor, in plain sight",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Japji Sahib, pauri 3 (tools/works/japji-sahib/commentary/pa/faridkot.json, p3)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "ḥuẓūr: presence",
+      "type": "language",
+      "source": "Platts, ḥuẓūr",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "Hukami in line 13 is God himself, the one whose Hukam it is.",
+    "pa": "ਤੇਰ੍ਹਵੀਂ ਤੁਕ ਵਿੱਚ ਹੁਕਮੀ ਪ੍ਰਭੂ ਆਪ ਹੈ, ਜਿਸ ਦਾ ਹੁਕਮ ਚੱਲਦਾ ਹੈ।",
+    "hi": "तेरहवीं पंक्तिमें हुकमी स्वयं प्रभु हैं, जिनका हुक्म चलता है।",
+    "from": [
+     3
+    ],
+    "facts": [
+     {
+      "fact": "hukami: the master of the Hukam, Akal Purakh",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 3 (Ang 1-2)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "Veparvaah, free of care: feeding everyone through all the ages is no burden to him.",
+    "pa": "ਵੇਪਰਵਾਹੁ, ਬੇਫ਼ਿਕਰ: ਜੁਗਾਂ ਤੋਂ ਸਭ ਨੂੰ ਦੇਈ ਜਾਣਾ ਉਸ ਨੂੰ ਭਾਰਾ ਨਹੀਂ ਲੱਗਦਾ।",
+    "hi": "ਵੇਪਰਵਾਹੁ (वेपरवाहु), बेफिक्र: युगोंसे सबको देते जाना उन्हें भारी नहीं लगता।",
+    "from": [
+     4
+    ],
+    "facts": [
+     {
+      "fact": "veparvahu: free of worry; providing for endless beings does not trouble him",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 3 (Ang 1-2)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "p4": [
+   {
+    "en": "Naai is read here as niaai, justice: the law by which he runs the world. If the Name were meant, the Darpan says, the word would be ਨਾਉ, as in line 5. It is also read: true is his Name.",
+    "pa": "ਨਾਇ ਦਾ ਅਰਥ ਇੱਥੇ ਨਿਆਇ (ਇਨਸਾਫ਼) ਕੀਤਾ ਹੈ, ਉਹ ਨਿਯਮ ਜਿਸ ਨਾਲ ਉਹ ਦੁਨੀਆ ਚਲਾਉਂਦਾ ਹੈ। ਦਰਪਣ ਕਹਿੰਦਾ ਹੈ ਕਿ ਜੇ ਇੱਥੇ ਗੱਲ ਨਾਮ ਦੀ ਹੁੰਦੀ, ਤਾਂ ਸ਼ਬਦ ਨਾਉ ਹੁੰਦਾ, ਜਿਵੇਂ ਪੰਜਵੀਂ ਤੁਕ ਵਿੱਚ। ਇਸ ਦਾ ਅਰਥ ਇਉਂ ਵੀ ਕਰਦੇ ਹਨ: ਉਸ ਦਾ ਨਾਮ ਸੱਚਾ ਹੈ।",
+    "hi": "ਨਾਇ (नाइ)का अर्थ यहाँ निआइ (न्याय) किया है, वह नियम जिससे वे संसार चलाते हैं। दर्पण कहता है कि यदि यहाँ बात नामकी होती, तो शब्द ਨਾਉ होता, जैसे पाँचवीं पंक्तिमें। इसका अर्थ यों भी करते हैं: उनका नाम सच्चा है।",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "naai is niaai, justice, the law that runs the world; naau is the subject and object form of the Name, naai its other forms",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 4 (Ang 2)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "his Name too is true",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Japji Sahib, pauri 4 (tools/works/japji-sahib/commentary/pa/faridkot.json, p4)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "By the Darpan, love is the speech in which he talks with us and we can talk with him.",
+    "pa": "ਦਰਪਣ ਅਨੁਸਾਰ ਪਿਆਰ ਹੀ ਉਹ ਬੋਲੀ ਹੈ ਜਿਸ ਵਿੱਚ ਉਹ ਸਾਡੇ ਨਾਲ ਗੱਲ ਕਰਦਾ ਹੈ ਅਤੇ ਅਸੀਂ ਉਸ ਨਾਲ ਕਰ ਸਕਦੇ ਹਾਂ।",
+    "hi": "दर्पणके अनुसार प्रेम ही वह भाषा है जिसमें वे हमसे बात करते हैं और हम उनसे कर सकते हैं।",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "his language is love, the means by which he speaks with us and we with him",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 4 (Ang 2)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "Lines 3 and 4 ask what gift and what words could win him, since everything we have is his gift; lines 5 to 7 answer.",
+    "pa": "ਤੀਜੀ ਅਤੇ ਚੌਥੀ ਤੁਕ ਪੁੱਛਦੀਆਂ ਹਨ ਕਿ ਕਿਹੜੀ ਭੇਟਾ ਜਾਂ ਕਿਹੜੇ ਬੋਲ ਉਸ ਨੂੰ ਖ਼ੁਸ਼ ਕਰ ਸਕਦੇ ਹਨ, ਜਦੋਂ ਸਭ ਕੁਝ ਉਸ ਦਾ ਹੀ ਦਿੱਤਾ ਹੋਇਆ ਹੈ। ਪੰਜਵੀਂ ਤੋਂ ਸੱਤਵੀਂ ਤੁਕ ਇਸ ਦਾ ਜਵਾਬ ਹਨ।",
+    "hi": "तीसरी और चौथी पंक्ति पूछती हैं कि कौन-सी भेंट या कौन-से बोल उन्हें प्रसन्न कर सकते हैं, जब सब कुछ उन्हींका दिया हुआ है। पाँचवींसे सातवीं पंक्ति इसका उत्तर हैं।",
+    "from": [
+     2
+    ],
+    "facts": [
+     {
+      "fact": "if he himself gives every gift, what offering can we place before him? The last three lines answer the question of the third and fourth",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 4 (Ang 2)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "Amrit vela: the last part of the night, before dawn, when the mind is free of the day's work.",
+    "pa": "ਅੰਮ੍ਰਿਤ ਵੇਲਾ: ਤੜਕਾ, ਰਾਤ ਦਾ ਪਿਛਲਾ ਪਹਿਰ, ਜਦੋਂ ਮਨ ਦਿਨ ਦੇ ਕੰਮਾਂ ਤੋਂ ਵਿਹਲਾ ਹੁੰਦਾ ਹੈ।",
+    "hi": "अमृत वेला: तड़का, रातका पिछला पहर, जब मन दिनके कामोंसे खाली होता है।",
+    "from": [
+     3
+    ],
+    "facts": [
+     {
+      "fact": "amrit vela: before dawn, when the mind is usually free of worldly affairs",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 4 (Ang 2)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the Guru's word for the last watch of the night",
+      "type": "commentary",
+      "source": "Santhya, pothi 1, Japji Sahib, pauri 4 (scriptures-data guru-granth-sahib/books/santhya/ocr/pothi-1.txt, lines 4172-4174)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "Karam here is grace (an Arabic word), as in Pauris 6 and 24. The robe is the robe of honour a king gives, here the gift of God's praise and love. Others read karam as one's past deeds, and the robe as this human body.",
+    "pa": "ਕਰਮ ਦਾ ਮਤਲਬ ਇੱਥੇ ਮਿਹਰ ਹੈ (ਅਰਬੀ ਸ਼ਬਦ), ਜਿਵੇਂ ਛੇਵੀਂ ਅਤੇ ਚੌਵੀਵੀਂ ਪਉੜੀ ਵਿੱਚ। ਕੱਪੜਾ ਉਹ ਸਿਰੋਪਾ ਹੈ ਜੋ ਰਾਜਾ ਕਿਸੇ ਨੂੰ ਆਦਰ ਨਾਲ ਦਿੰਦਾ ਹੈ, ਇੱਥੇ ਪ੍ਰਭੂ ਦੀ ਸਿਫ਼ਤ ਅਤੇ ਪਿਆਰ ਦੀ ਦਾਤ। ਕਈ ਇਸ ਦਾ ਅਰਥ ਇਉਂ ਕਰਦੇ ਹਨ: ਪਿਛਲੇ ਕੰਮਾਂ (ਕਰਮਾਂ) ਕਰਕੇ ਇਹ ਮਨੁੱਖਾ ਸਰੀਰ ਮਿਲਦਾ ਹੈ।",
+    "hi": "करमका अर्थ यहाँ कृपा है (अरबी शब्द), जैसे छठी और चौबीसवीं पउड़ीमें। कपड़ा वह सिरोपा है जो राजा किसीको आदरसे देता है, यहाँ प्रभुकी स्तुति और प्रेमकी देन। कई लोग इसका अर्थ यों करते हैं: पिछले कर्मोंसे यह मनुष्य-शरीर मिलता है।",
+    "from": [
+     4
+    ],
+    "facts": [
+     {
+      "fact": "karmi is by God's grace, as in pauris 6 and 24; the robe is that of his praise and love",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 4 (Ang 2)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "karam: grace, favour, kindness",
+      "type": "language",
+      "source": "Platts, karam (Arabic)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the robe is a siropa of devotion",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Japji Sahib, pauri 4 (tools/works/japji-sahib/commentary/pa/faridkot.json, p4)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "by deeds comes the robe of the body; the reading by grace is given as well",
+      "type": "commentary",
+      "source": "Santhya, pothi 1, Japji Sahib, pauri 4 (scriptures-data guru-granth-sahib/books/santhya/ocr/pothi-1.txt, lines 4179-4184)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "kings of that time gave a costly robe of honour (siropa) in open court to a person they wished to honour",
+      "type": "history",
+      "source": "the sources of the Granth's shared note robe-of-honour (tools/works/guru-granth-sahib/footnotes/shared.json)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "Sachiar here is God himself, the True One; in Pauri 1 it is the person made fit for him.",
+    "pa": "ਸਚਿਆਰੁ ਇੱਥੇ ਪ੍ਰਭੂ ਆਪ ਹੈ; ਪਹਿਲੀ ਪਉੜੀ ਵਿੱਚ ਇਹੀ ਸ਼ਬਦ ਉਸ ਬੰਦੇ ਲਈ ਹੈ ਜੋ ਸੱਚੇ ਪ੍ਰਭੂ ਦੇ ਲਾਇਕ ਬਣ ਜਾਵੇ।",
+    "hi": "ਸਚਿਆਰੁ (सचियार) यहाँ स्वयं प्रभु हैं; पहली पउड़ीमें यही शब्द उस मनुष्यके लिये है जो सत्यस्वरूप प्रभुके योग्य बन जाय।",
+    "from": [
+     5
+    ],
+    "facts": [
+     {
+      "fact": "sachiar: the house of being, its master, Akal Purakh",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 4 (Ang 2)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "in pauri 1: fit for truth to shine in",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 1 (Ang 1)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "p5": [
+   {
+    "en": "Thapia is set up, as an image is installed in a temple; kita is made. No one sets God up, and no one makes him.",
+    "pa": "ਥਾਪਿਆ: ਟਿਕਾਇਆ ਹੋਇਆ, ਜਿਵੇਂ ਮੰਦਰ ਵਿੱਚ ਮੂਰਤੀ ਰੱਖੀ ਜਾਂਦੀ ਹੈ। ਕੀਤਾ: ਬਣਾਇਆ ਹੋਇਆ। ਪ੍ਰਭੂ ਨੂੰ ਨਾ ਕੋਈ ਕਿਤੇ ਟਿਕਾਉਂਦਾ ਹੈ, ਨਾ ਕੋਈ ਬਣਾਉਂਦਾ ਹੈ।",
+    "hi": "ਥਾਪਿਆ (थापिआ): स्थापित किया हुआ, जैसे मन्दिरमें मूर्ति स्थापित की जाती है। ਕੀਤਾ (कीता): बनाया हुआ। प्रभुको न कोई स्थापित करता है, न कोई बनाता है।",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "thapana is to set up, to install in a place; he is not something made, as images are",
+      "type": "commentary",
+      "source": "Santhya, pothi 1, Japji Sahib, pauri 5 (scriptures-data guru-granth-sahib/books/santhya/ocr/pothi-1.txt, lines 4372-4377)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "sthāpana: fixing, erecting (an image)",
+      "type": "language",
+      "source": "Monier-Williams, sthāpana",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "Niranjan is nir, without, and anjan, the black of eye-paint: one on whom Maya (the world's lure) leaves no stain.",
+    "pa": "ਨਿਰੰਜਨ: ਨਿਰ (ਬਿਨਾਂ) ਅਤੇ ਅੰਜਨ (ਸੁਰਮਾ, ਕਾਲਖ); ਜਿਸ ਉੱਤੇ ਮਾਇਆ ਦਾ ਕੋਈ ਦਾਗ਼ ਨਹੀਂ ਲੱਗਦਾ।",
+    "hi": "निरंजन: निर् (बिना) और अंजन (काजल, कालिख); जिनपर मायाका कोई दाग नहीं लगता।",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "nir, without, and anjan, collyrium, soot: free of Maya's effect",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 5 (Ang 2)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "nirañjana: unpainted, spotless",
+      "type": "language",
+      "source": "Monier-Williams, nirañjana",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "To serve God here is to remember him.",
+    "pa": "ਪ੍ਰਭੂ ਦੀ ਸੇਵਾ ਦਾ ਮਤਲਬ ਇੱਥੇ ਹੈ ਉਸ ਦਾ ਸਿਮਰਨ ਕਰਨਾ।",
+    "hi": "प्रभुकी सेवाका अर्थ यहाँ है उनका स्मरण करना।",
+    "from": [
+     2
+    ],
+    "facts": [
+     {
+      "fact": "sevia: remembered Akal Purakh",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 5 (Ang 2)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "Gaviai, suniai and rakhiai call everyone gently: let us sing, let us listen, let us keep. The call runs from line 4 into line 5.",
+    "pa": "ਗਾਵੀਐ, ਸੁਣੀਐ, ਰਖੀਐ: ਇਹ ਸਭ ਨੂੰ ਪਿਆਰ ਨਾਲ ਕਿਹਾ ਹੈ: ਆਓ ਗਾਈਏ, ਸੁਣੀਏ, ਰੱਖੀਏ। ਇਹ ਗੱਲ ਚੌਥੀ ਤੁਕ ਤੋਂ ਪੰਜਵੀਂ ਤੁਕ ਤੱਕ ਚੱਲਦੀ ਹੈ।",
+    "hi": "गावीऐ, सुणीऐ, रखीऐ: यह सबको प्रेमसे कहा है: आओ गायें, सुनें, रखें। यह बात चौथी पंक्तिसे पाँचवीं पंक्तितक चलती है।",
+    "from": [
+     3
+    ],
+    "facts": [
+     {
+      "fact": "come, let us sing, hear and keep his love in the mind",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 5 (Ang 2)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "Ghari, home, is the heart: peace comes to live within.",
+    "pa": "ਘਰਿ: ਘਰ, ਭਾਵ ਦਿਲ; ਸੁਖ ਬੰਦੇ ਦੇ ਅੰਦਰ ਆ ਵੱਸਦਾ ਹੈ।",
+    "hi": "ਘਰਿ (घरि): घर, अर्थात् हृदय; सुख मनुष्यके भीतर आ बसता है।",
+    "from": [
+     4
+    ],
+    "facts": [
+     {
+      "fact": "ghari: in the heart",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 5 (Ang 2)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "The Naad is the sound of the horn that yogis blow; the Vedas are the Hindus' oldest scriptures, which pandits read. Here they mean the Word (the Naam) and true knowledge, which come through the Guru. It is also read: the Guru's word is the Naad, the Guru's word is the Veda.",
+    "pa": "ਨਾਦ: ਜੋਗੀਆਂ ਦੀ ਸਿੰਙੀ (ਸਿੰਗ ਦੇ ਵਾਜੇ) ਦੀ ਆਵਾਜ਼; ਵੇਦ: ਹਿੰਦੂਆਂ ਦੇ ਸਭ ਤੋਂ ਪੁਰਾਣੇ ਧਾਰਮਿਕ ਗ੍ਰੰਥ, ਜੋ ਪੰਡਿਤ ਪੜ੍ਹਦੇ ਹਨ। ਇੱਥੇ ਇਹਨਾਂ ਦਾ ਮਤਲਬ ਹੈ ਸ਼ਬਦ (ਨਾਮ) ਅਤੇ ਸੱਚਾ ਗਿਆਨ, ਜੋ ਗੁਰੂ ਰਾਹੀਂ ਮਿਲਦੇ ਹਨ। ਇਸ ਦਾ ਅਰਥ ਇਉਂ ਵੀ ਕਰਦੇ ਹਨ: ਗੁਰੂ ਦਾ ਸ਼ਬਦ ਹੀ ਨਾਦ ਹੈ, ਗੁਰੂ ਦਾ ਸ਼ਬਦ ਹੀ ਵੇਦ ਹੈ।",
+    "hi": "नाद: योगियोंकी सिंगी (सींगके बाजे)की ध्वनि; वेद: हिन्दुओंके सबसे पुराने धर्मग्रन्थ, जिन्हें पण्डित पढ़ते हैं। यहाँ इनका अर्थ है शब्द (नाम) और सच्चा ज्ञान, जो गुरुके द्वारा मिलते हैं। इसका अर्थ यों भी करते हैं: गुरुका शब्द ही नाद है, गुरुका शब्द ही वेद है।",
+    "from": [
+     5
+    ],
+    "facts": [
+     {
+      "fact": "gurmukhi: through the Guru; naad: the word, the Naam; ved: knowledge",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 5 (Ang 2)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the Guru's word is my Naad and my Veda",
+      "type": "commentary",
+      "source": "Santhya, pothi 1, Japji Sahib, pauri 5 (scriptures-data guru-granth-sahib/books/santhya/ocr/pothi-1.txt, lines 4252-4258, 4383-4387)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the Naad is the yogis' horn and such instruments, the Ved the scriptures of the Hindus, read by pandits",
+      "type": "commentary",
+      "source": "Darpan, Ang 879 (ਸਭਿ ਨਾਦ ਬੇਦ ਗੁਰਬਾਣੀ) and Ang 1058 (ਗੁਰਮੁਖਿ ਨਾਦ ਬੇਦ ਬੀਚਾਰੁ)",
+      "check": "corrected",
+      "was": "the note had the Naad as a sound on which yogis fix their minds, and Monier-Williams does not say that"
+     },
+     {
+      "fact": "the Vedas are the works on which the first period of the Hindu religion rests",
+      "type": "language",
+      "source": "Monier-Williams, veda",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "Isar is the god Shiva. Gorakh, keeper of the earth, is read by the Faridkot Teeka and the Santhya as Vishnu, who keeps the world; it is also the name of Gorakhnath, the yogis' great teacher, and some take it so. Parvati is Shiva's wife. For the disciple, the Guru is all the gods that others worship.",
+    "pa": "ਈਸਰ: ਸ਼ਿਵ ਦੇਵਤਾ। ਗੋਰਖ (ਧਰਤੀ ਦਾ ਰਾਖਾ): ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਤੇ ਸੰਥਿਆ ਵਿੱਚ ਇਸ ਦਾ ਅਰਥ ਵਿਸ਼ਨੂੰ ਹੈ, ਜੋ ਦੁਨੀਆ ਨੂੰ ਪਾਲਦਾ ਹੈ; ਇਹ ਜੋਗੀਆਂ ਦੇ ਵੱਡੇ ਗੁਰੂ ਗੋਰਖਨਾਥ ਦਾ ਨਾਂ ਵੀ ਹੈ, ਅਤੇ ਕਈ ਇਹੀ ਅਰਥ ਲੈਂਦੇ ਹਨ। ਪਾਰਬਤੀ: ਸ਼ਿਵ ਦੀ ਪਤਨੀ। ਸਿੱਖ ਲਈ ਗੁਰੂ ਹੀ ਉਹ ਸਾਰੇ ਦੇਵਤੇ ਹੈ ਜਿਨ੍ਹਾਂ ਨੂੰ ਹੋਰ ਲੋਕ ਪੂਜਦੇ ਹਨ।",
+    "hi": "ईसर: शिव। गोरख (धरतीका रखवाला): फरीदकोट टीका और संथियामें इसका अर्थ विष्णु है, जो संसारका पालन करते हैं; यह योगियोंके बड़े गुरु गोरखनाथका नाम भी है, और कुछ लोग यही अर्थ लेते हैं। पार्वती: शिवकी पत्नी। सिखके लिये गुरु ही वे सब देवता हैं जिन्हें दूसरे लोग पूजते हैं।",
+    "from": [
+     6
+    ],
+    "facts": [
+     {
+      "fact": "Isar is Shiva; the Guru alone is for us Shiva, Gorakh, Brahma and mother Parvati",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 5 (Ang 2)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Gorakh is Vishnu; the Guru is the form of all the gods",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Japji Sahib, pauri 5 (tools/works/japji-sahib/commentary/pa/faridkot.json, p5); Santhya, pothi 1, Japji Sahib, pauri 5 (scriptures-data guru-granth-sahib/books/santhya/ocr/pothi-1.txt, lines 4246-4252)",
+      "check": "corrected",
+      "was": "the note said 'the commentaries'; the Darpan leaves Gorakh as a name in this line"
+     },
+     {
+      "fact": "Gorakh: go, the earth, and rakh, who keeps it",
+      "type": "commentary",
+      "source": "Darpan, Ang 886 (ਗੋਰਖ—ਗੋਪਾਲ {ਗੋ—ਧਰਤੀ । ਰਖ—ਰੱਖਿਆ ਕਰਨ ਵਾਲਾ})",
+      "check": "corrected",
+      "was": "the fact was given from Ang 877 (ਗੋਰਖੁ ਸੋ ਜਿਨਿ ਗੋਇ ਉਠਾਲੀ), where the Darpan reads: who brought forth the earth"
+     },
+     {
+      "fact": "Gorakh in the line taken as Gorakhnath",
+      "type": "commentary",
+      "source": "Ujagar Singh Sehgal, Nathbani and Gurbani (https://www.allaboutsikhs.com/nathbani-and-gurbani-dr-ujagar-singh-sehgal)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Vishnu preserves the world; Gorakhnath is the yogis' great teacher",
+      "type": "scripture",
+      "source": "shiva-purana 2.1.4.34; Darpan, Ang 1390 (Gorakh among the nine Naths) and the sources of the Granth's shared note gorakh",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "The Faridkot Teeka reads this as a question about the Guru's greatness: if I knew it, would I not tell? Either way, it cannot be put into words.",
+    "pa": "ਫ਼ਰੀਦਕੋਟ ਵਾਲਾ ਟੀਕਾ ਇਸ ਨੂੰ ਗੁਰੂ ਦੀ ਵਡਿਆਈ ਬਾਰੇ ਇੱਕ ਸਵਾਲ ਵਜੋਂ ਪੜ੍ਹਦਾ ਹੈ: ਜੇ ਮੈਂ ਜਾਣਦਾ, ਤਾਂ ਕੀ ਦੱਸਦਾ ਨਾ? ਦੋਹਾਂ ਤਰ੍ਹਾਂ ਮਤਲਬ ਇੱਕੋ ਹੈ: ਇਹ ਗੱਲ ਸ਼ਬਦਾਂ ਵਿੱਚ ਨਹੀਂ ਆਉਂਦੀ।",
+    "hi": "फरीदकोट टीका इसे गुरुकी बड़ाईके विषयमें एक प्रश्नके रूपमें पढ़ता है: यदि मैं जानता, तो क्या बताता नहीं? दोनों तरह अर्थ एक ही है: यह बात शब्दोंमें नहीं आती।",
+    "from": [
+     7
+    ],
+    "facts": [
+     {
+      "fact": "even if I understand, I cannot describe it",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 5 (Ang 2)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "if I knew the greatness of such a Guru, what would I not say? It is beyond mind and speech",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Japji Sahib, pauri 5 (tools/works/japji-sahib/commentary/pa/faridkot.json, p5)",
+      "check": "corrected",
+      "was": "the note gave the Teeka's question as about God; the Teeka asks it of the Guru's greatness"
+     }
+    ]
+   },
+   {
+    "en": "The word one comes twice. ਇਕ, without aunkar, goes with understanding: this one understanding. ਇਕੁ, with aunkar, goes with the Giver: the one Giver.",
+    "pa": "‘ਇੱਕ’ ਇੱਥੇ ਦੋ ਵਾਰ ਆਇਆ ਹੈ। ਔਂਕੜ ਤੋਂ ਬਿਨਾਂ ਇਕ ‘ਬੁਝਾਈ’ (ਸਮਝ) ਨਾਲ ਹੈ: ਇਹ ਇੱਕ ਸਮਝ। ਔਂਕੜ ਵਾਲਾ ਇਕੁ ‘ਦਾਤਾ’ ਨਾਲ ਹੈ: ਇੱਕੋ ਦਾਤਾ।",
+    "hi": "‘एक’ यहाँ दो बार आया है। बिना औंकड़का ਇਕ ‘बुझाई’ (समझ)के साथ है: यह एक समझ। औंकड़वाला ਇਕੁ ‘दाता’के साथ है: एक ही दाता।",
+    "from": [
+     8
+    ],
+    "facts": [
+     {
+      "fact": "ik is feminine and describes bujhai; iku is masculine and describes data",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 5 (Ang 2)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "p6": [
+   {
+    "en": "Tirath: a holy place beside a river or pool, where bathing is held to wash away sins.",
+    "pa": "ਤੀਰਥ: ਦਰਿਆ ਜਾਂ ਸਰੋਵਰ ਕੰਢੇ ਦੀ ਪਵਿੱਤਰ ਥਾਂ। ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਉੱਥੇ ਨ੍ਹਾਉਣ ਨਾਲ ਪਾਪ ਧੋਤੇ ਜਾਂਦੇ ਹਨ।",
+    "hi": "तीर्थ: नदी या सरोवरके किनारेका पवित्र स्थान। माना जाता है कि वहाँ नहानेसे पाप धुल जाते हैं।",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "tirath: a place held holy beside rivers or other waters, where bathing is thought to remove sins",
+      "type": "commentary",
+      "source": "Santhya, pothi 1, Japji Sahib, pauri 6 (scriptures-data guru-granth-sahib/books/santhya/ocr/pothi-1.txt, lines 4545-4548)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "Nava, bhava and vekha are all I: I bathe, I please him, I see. Nai is having bathed.",
+    "pa": "ਨਾਵਾ, ਭਾਵਾ, ਵੇਖਾ: ਤਿੰਨਾਂ ਵਿੱਚ ਗੱਲ ‘ਮੈਂ’ ਦੀ ਹੈ: ਮੈਂ ਨ੍ਹਾਵਾਂ, ਮੈਂ ਉਸ ਨੂੰ ਚੰਗਾ ਲੱਗਾਂ, ਮੈਂ ਵੇਖਦਾ ਹਾਂ। ਨਾਇ: ਨ੍ਹਾ ਕੇ।",
+    "hi": "नावा, भावा, वेखा: तीनोंमें बात ‘मैं’की है: मैं नहाऊँ, मैं उन्हें अच्छा लगूँ, मैं देखता हूँ। नाइ: नहाकर।",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "nava: may I bathe; bhava: may I please; vekha: I see; nai: having bathed",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 6 (Ang 2)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "Karam here is grace, as in Pauri 4; the Faridkot Teeka reads it as one's own deeds.",
+    "pa": "ਕਰਮ ਦਾ ਮਤਲਬ ਇੱਥੇ ਵੀ ਮਿਹਰ ਹੈ, ਜਿਵੇਂ ਚੌਥੀ ਪਉੜੀ ਵਿੱਚ; ਫ਼ਰੀਦਕੋਟ ਵਾਲਾ ਟੀਕਾ ਇਸ ਦਾ ਅਰਥ ਆਪਣੇ ਕੀਤੇ ਕੰਮ ਕਰਦਾ ਹੈ।",
+    "hi": "करमका अर्थ यहाँ भी कृपा है, जैसे चौथी पउड़ीमें; फरीदकोट टीका इसका अर्थ अपने किये कर्म करता है।",
+    "from": [
+     2
+    ],
+    "facts": [
+     {
+      "fact": "vinu karma: without God's grace",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 6 (Ang 2)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "without deeds, what does anyone get?",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Japji Sahib, pauri 6 (tools/works/japji-sahib/commentary/pa/faridkot.json, p6)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "The jewels are the priceless virtues that the Guru's teaching wakes in the mind.",
+    "pa": "ਰਤਨ, ਜਵਾਹਰ, ਮਾਣਕ: ਉਹ ਕੀਮਤੀ ਗੁਣ ਜੋ ਗੁਰੂ ਦੀ ਸਿੱਖਿਆ ਨਾਲ ਮਨ ਵਿੱਚ ਜਾਗ ਪੈਂਦੇ ਹਨ।",
+    "hi": "रत्न, जवाहर, माणिक्य: वे अनमोल गुण जो गुरुकी सीखसे मनमें जाग उठते हैं।",
+    "from": [
+     3
+    ],
+    "facts": [
+     {
+      "fact": "the jewels that arise in the mind are God's virtues",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 6 (Ang 2)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "p7": [
+   {
+    "en": "The four ages (yugas) are Satjug, Treta, Duapar and Kalyug: by the Puranas' count, 4,320,000 years in all.",
+    "pa": "ਚਾਰ ਜੁਗ: ਸਤਜੁਗ, ਤ੍ਰੇਤਾ, ਦੁਆਪਰ ਅਤੇ ਕਲਜੁਗ; ਪੁਰਾਣਾਂ ਦੀ ਗਿਣਤੀ ਵਿੱਚ ਕੁੱਲ ੪੩ ਲੱਖ ੨੦ ਹਜ਼ਾਰ ਸਾਲ।",
+    "hi": "चार युग: सतयुग, त्रेता, द्वापर और कलियुग; पुराणोंकी गिनतीमें कुल ४३ लाख २० हजार वर्ष।",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the four yugas last twelve thousand years of the gods (a year of the gods is 360 human years: 4,320,000)",
+      "type": "scripture",
+      "source": "bhagavata-purana 3.11.18-3.11.20; a year of men is one day and night of heaven, 3.11.12",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Satjug 1,728,000 years, Treta 1,296,000, Duapar 864,000, Kalyug 432,000: 4,320,000 in all",
+      "type": "commentary",
+      "source": "Santhya, pothi 1, Japji Sahib, pauri 7 (scriptures-data guru-granth-sahib/books/santhya/ocr/pothi-1.txt, lines 4838-4841)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "Yogis believed that by holding the breath and other hard practices they could live very long. The Darpan and the Santhya hear this in the line.",
+    "pa": "ਜੋਗੀ ਮੰਨਦੇ ਸਨ ਕਿ ਸਾਹ ਰੋਕਣ (ਪ੍ਰਾਣਾਯਾਮ) ਅਤੇ ਹੋਰ ਔਖੇ ਸਾਧਨਾਂ ਨਾਲ ਉਮਰ ਬਹੁਤ ਲੰਮੀ ਹੋ ਜਾਂਦੀ ਹੈ। ਦਰਪਣ ਅਤੇ ਸੰਥਿਆ ਅਨੁਸਾਰ ਇੱਥੇ ਇਸੇ ਵੱਲ ਇਸ਼ਾਰਾ ਹੈ।",
+    "hi": "योगी मानते थे कि साँस रोकने (प्राणायाम) और दूसरे कठिन साधनोंसे आयु बहुत लम्बी हो जाती है। दर्पण और संथियाके अनुसार यहाँ इसीकी ओर संकेत है।",
+    "facts": [
+     {
+      "fact": "life lengthened with the help of pranayam wins honour but not God's grace",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 7 (Ang 2)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the pauri takes up the long life got by hatha yoga",
+      "type": "commentary",
+      "source": "Santhya, pothi 1, Japji Sahib, pauri 7 (scriptures-data guru-granth-sahib/books/santhya/ocr/pothi-1.txt, lines 4680-4690)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "The nine khands: the nine parts into which the earth was held to be divided; that is, the whole world.",
+    "pa": "ਨੌਂ ਖੰਡ: ਪੁਰਾਣੇ ਖ਼ਿਆਲ ਅਨੁਸਾਰ ਧਰਤੀ ਦੇ ਨੌਂ ਹਿੱਸੇ; ਭਾਵ ਸਾਰੀ ਦੁਨੀਆ।",
+    "hi": "नौ खण्ड: पुराने विचारके अनुसार धरतीके नौ भाग; अर्थात् सारा संसार।",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "the earth is held to have nine khands, so the whole earth is meant",
+      "type": "commentary",
+      "source": "Santhya, pothi 1, Japji Sahib, pauri 7 (scriptures-data guru-granth-sahib/books/santhya/ocr/pothi-1.txt, lines 4687-4688, 4846)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "in all the world",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 7 (Ang 2)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Jambudvipa, the land we live in, has nine regions (varshas)",
+      "type": "scripture",
+      "source": "bhagavata-purana 5.16.5-5.16.6",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "Nadar is God's look of grace, from the Arabic-Persian nazar, a look.",
+    "pa": "ਨਦਰਿ: ਪ੍ਰਭੂ ਦੀ ਮਿਹਰ ਦੀ ਨਜ਼ਰ; ਇਹ ਅਰਬੀ-ਫ਼ਾਰਸੀ ਦੇ ‘ਨਜ਼ਰ’ ਤੋਂ ਬਣਿਆ ਹੈ।",
+    "hi": "ਨਦਰਿ (नदरि): प्रभुकी कृपाकी दृष्टि; यह अरबी-फारसीके ‘नजर’से बना है।",
+    "from": [
+     2
+    ],
+    "facts": [
+     {
+      "fact": "nadari: in his look of grace",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 7 (Ang 2)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "naz̤ar: look, glance; favourable regard",
+      "type": "language",
+      "source": "Platts, naz̤ar",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "The one who makes him a worm and the one who lays the blame are the same: God. The Faridkot Teeka reads: even sinners find fault with him.",
+    "pa": "ਜੋ ਉਸ ਨੂੰ ਕੀੜਾ ਬਣਾਉਂਦਾ ਹੈ, ਦੋਸ਼ ਵੀ ਉਹੀ ਲਾਉਂਦਾ ਹੈ: ਪ੍ਰਭੂ। ਫ਼ਰੀਦਕੋਟ ਵਾਲਾ ਟੀਕਾ ਇਉਂ ਅਰਥ ਕਰਦਾ ਹੈ: ਪਾਪੀ ਵੀ ਉਸ ਉੱਤੇ ਦੋਸ਼ ਲਾਉਂਦੇ ਹਨ।",
+    "hi": "जो उसे कीड़ा बनाते हैं, दोष भी वही लगाते हैं: प्रभु। फरीदकोट टीका यों अर्थ करता है: पापी भी उसपर दोष लगाते हैं।",
+    "from": [
+     3
+    ],
+    "facts": [
+     {
+      "fact": "Akal Purakh holds him guilty and lays the blame on him",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 7 (Ang 2)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "even sinners lay blame on him",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Japji Sahib, pauri 7 (tools/works/japji-sahib/commentary/pa/faridkot.json, p7)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "Nirguni is in the virtueless one: God makes virtue grow in him. Gunvantia is to those who have virtue: to them too he gives it.",
+    "pa": "ਨਿਰਗੁਣਿ: ਜਿਸ ਵਿੱਚ ਕੋਈ ਗੁਣ ਨਹੀਂ, ਉਸ ਦੇ ਅੰਦਰ; ਪ੍ਰਭੂ ਉਸ ਵਿੱਚ ਵੀ ਗੁਣ ਪੈਦਾ ਕਰ ਦਿੰਦਾ ਹੈ। ਗੁਣਵੰਤਿਆ: ਗੁਣਾਂ ਵਾਲਿਆਂ ਨੂੰ; ਉਹਨਾਂ ਨੂੰ ਵੀ ਗੁਣ ਉਹੀ ਦਿੰਦਾ ਹੈ।",
+    "hi": "ਨਿਰਗੁਣਿ (निरगुणि): जिसमें कोई गुण नहीं, उसके भीतर; प्रभु उसमें भी गुण उपजा देते हैं। ਗੁਣਵੰਤਿਆ (गुणवंतिआ): गुणवालोंको; उन्हें भी गुण वही देते हैं।",
+    "from": [
+     4
+    ],
+    "facts": [
+     {
+      "fact": "nirguni: in a person without virtue; gunvantia: to people of virtue",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 7 (Ang 2)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "That one is the virtueless person of the line before. The Faridkot Teeka takes it as God: no one can do God a good turn in return.",
+    "pa": "ਤਿਸੁ: ਉਸ ਨੂੰ, ਭਾਵ ਪਿਛਲੀ ਤੁਕ ਵਾਲੇ ਗੁਣਾਂ ਤੋਂ ਖ਼ਾਲੀ ਬੰਦੇ ਨੂੰ। ਫ਼ਰੀਦਕੋਟ ਵਾਲਾ ਟੀਕਾ ‘ਉਸ’ ਦਾ ਅਰਥ ਪ੍ਰਭੂ ਕਰਦਾ ਹੈ: ਪ੍ਰਭੂ ਦੇ ਭਲੇ ਦਾ ਬਦਲਾ ਕੋਈ ਨਹੀਂ ਦੇ ਸਕਦਾ।",
+    "hi": "ਤਿਸੁ (तिसु): उसको, अर्थात् पिछली पंक्तिके गुणहीन मनुष्यको। फरीदकोट टीका ‘उस’का अर्थ प्रभु करता है: प्रभुके उपकारका बदला कोई नहीं दे सकता।",
+    "from": [
+     5
+    ],
+    "facts": [
+     {
+      "fact": "tisu: to that virtueless one",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 7 (Ang 2)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "none can be seen who could return God's favours",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Japji Sahib, pauri 7 (tools/works/japji-sahib/commentary/pa/faridkot.json, p7)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "p8": [
+   {
+    "en": "Suniai, by listening: hearing God's praise with the mind fixed on the Naam. Pauris 8 to 11 tell what listening brings; Pauris 12 to 15 go on to accepting.",
+    "pa": "ਸੁਣਿਐ: ਸੁਣਨ ਨਾਲ, ਭਾਵ ਮਨ ਨੂੰ ਨਾਮ ਵਿੱਚ ਟਿਕਾ ਕੇ ਪ੍ਰਭੂ ਦੀ ਸਿਫ਼ਤ ਸੁਣਨ ਨਾਲ। ਪਉੜੀ ੮ ਤੋਂ ੧੧ ਦੱਸਦੀਆਂ ਹਨ ਕਿ ਸੁਣਨ ਨਾਲ ਕੀ ਮਿਲਦਾ ਹੈ; ਪਉੜੀ ੧੨ ਤੋਂ ੧੫ ਵਿੱਚ ਅੱਗੇ ਮੰਨਣ ਦੀ ਗੱਲ ਹੈ।",
+    "hi": "ਸੁਣਿਐ (सुणिऐ): सुननेसे, अर्थात् मनको नाममें टिकाकर प्रभुकी स्तुति सुननेसे। पउड़ी ८ से ११ बताती हैं कि सुननेसे क्या मिलता है; पउड़ी १२ से १५ में आगे माननेकी बात है।",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "suniai: by hearing, with the attention joined to the Naam; pauris 8 to 11 are one series",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 8 (Ang 2)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "pauris 12 to 15 are one series, on accepting",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 12 (Ang 3)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "The line has no verb. We read it, with the Darpan, as what listening brings: the listener rises to their station. The Faridkot Teeka reads: they themselves won their station by listening.",
+    "pa": "ਇਸ ਤੁਕ ਵਿੱਚ ਕੰਮ ਦੱਸਣ ਵਾਲਾ ਸ਼ਬਦ (ਕਿਰਿਆ) ਨਹੀਂ ਹੈ। ਅਸੀਂ ਦਰਪਣ ਵਾਂਗ ਇਸ ਨੂੰ ਸੁਣਨ ਦਾ ਫਲ ਪੜ੍ਹਦੇ ਹਾਂ: ਸੁਣਨ ਵਾਲਾ ਇਹਨਾਂ ਦੇ ਦਰਜੇ ਤੱਕ ਪਹੁੰਚ ਜਾਂਦਾ ਹੈ। ਫ਼ਰੀਦਕੋਟ ਵਾਲਾ ਟੀਕਾ ਇਉਂ ਅਰਥ ਕਰਦਾ ਹੈ: ਇਹਨਾਂ ਨੂੰ ਆਪਣਾ ਦਰਜਾ ਸੁਣਨ ਨਾਲ ਹੀ ਮਿਲਿਆ।",
+    "hi": "इस पंक्तिमें क्रिया नहीं है। हम दर्पणकी तरह इसे सुननेका फल पढ़ते हैं: सुननेवाला इनकी पदवीतक पहुँच जाता है। फरीदकोट टीका यों अर्थ करता है: इन्हें अपनी पदवी सुननेसे ही मिली।",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "ordinary people reach the rank of Siddhas, Pirs, gods and Naths",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 8 (Ang 2)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "they all got their rank by hearing",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Japji Sahib, pauri 8 (tools/works/japji-sahib/commentary/pa/faridkot.json, p8)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "Siddhas: yogis held to have reached their goal and gained miraculous powers. Pirs: holy guides of the Muslims. Suri: the gods. Naths: the great masters of the yogis, such as Gorakhnath.",
+    "pa": "ਸਿੱਧ: ਉਹ ਜੋਗੀ ਜਿਨ੍ਹਾਂ ਨੂੰ ਪੂਰੇ ਪਹੁੰਚੇ ਹੋਏ ਅਤੇ ਕਰਾਮਾਤਾਂ ਵਾਲੇ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ। ਪੀਰ: ਮੁਸਲਮਾਨਾਂ ਦੇ ਰੂਹਾਨੀ ਗੁਰੂ। ਸੁਰਿ: ਦੇਵਤੇ। ਨਾਥ: ਜੋਗੀਆਂ ਦੇ ਵੱਡੇ ਗੁਰੂ, ਜਿਵੇਂ ਗੋਰਖਨਾਥ।",
+    "hi": "सिद्ध: वे योगी जिन्हें पूरे पहुँचे हुए और चमत्कारी शक्तियोंवाला माना जाता है। पीर: मुसलमानोंके आध्यात्मिक गुरु। सुरि: देवता। नाथ: योगियोंके बड़े गुरु, जैसे गोरखनाथ।",
+    "from": [
+     2
+    ],
+    "facts": [
+     {
+      "fact": "siddh: yogis whose labour has borne fruit; suri: gods",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 8 (Ang 2)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "siddh: one with siddhis; pir: a holy man of the Muslims; nath: an elder of the yogis",
+      "type": "commentary",
+      "source": "Santhya, pothi 1, Japji Sahib, pauri 8 (scriptures-data guru-granth-sahib/books/santhya/ocr/pothi-1.txt, lines 5125-5133)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "pīr: a saint, a spiritual guide",
+      "type": "language",
+      "source": "Platts, pīr",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the nine Naths are meant",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Japji Sahib, pauri 8 (tools/works/japji-sahib/commentary/pa/faridkot.json, p8)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Gorakh is one of the nine Naths",
+      "type": "commentary",
+      "source": "Darpan, Ang 1390 (ਨਵ ਨਾਥ—ਗੋਰਖ ਮਛਿੰਦਰ ਆਦਿਕ; also the facts of the Granth's shared note naths-siddhas)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "from": [
+     3
+    ],
+    "pa": "ਧਵਲ (ਧੌਲ): ਚਿੱਟਾ ਬਲਦ; ਪੁਰਾਣਾ ਖ਼ਿਆਲ ਸੀ ਕਿ ਉਸ ਨੇ ਧਰਤੀ ਨੂੰ ਚੁੱਕਿਆ ਹੋਇਆ ਹੈ। ਸੋਲ੍ਹਵੀਂ ਪਉੜੀ ਵਿੱਚ ਗੁਰੂ ਜੀ ਕਹਿੰਦੇ ਹਨ ਕਿ ਉਹ ਬਲਦ ਅਸਲ ਵਿੱਚ ਧਰਮ ਹੈ, ਜੋ ਦਇਆ ਤੋਂ ਜੰਮਿਆ ਹੈ।",
+    "hi": "ਧਵਲ (धवल, धौल): सफेद बैल; पुराना विचार था कि उसने धरतीको उठाया हुआ है। सोलहवीं पउड़ीमें गुरुजी कहते हैं कि वह बैल असलमें धर्म है, जो दयासे जन्मा है।",
+    "en": "Dhaval (Dhaul): the white bull that, by an old belief, holds up the earth. In Pauri 16 the Guru says that this bull is really dharam, born of compassion.",
+    "facts": [
+     {
+      "fact": "dhaval: the bull, the earth's support; people had come to believe that a bull holds up the earth",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 8 (Ang 2) and pauri 16 (Ang 3)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "dhaval: a bull; white",
+      "type": "commentary",
+      "source": "Santhya, pothi 1, Japji Sahib, pauri 8 (scriptures-data guru-granth-sahib/books/santhya/ocr/pothi-1.txt, line 5135)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the bull is dharam, the son of compassion (ਧੌਲੁ ਧਰਮੁ ਦਇਆ ਕਾ ਪੂਤੁ)",
+      "type": "scripture",
+      "source": "japji-sahib p16",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "Deep: the seven great islands of which, by the Puranas, the earth is made. Loa: the worlds above. Patal: the worlds below the earth.",
+    "pa": "ਦੀਪ: ਪੁਰਾਣਾਂ ਅਨੁਸਾਰ ਉਹ ਸੱਤ ਵੱਡੇ ਟਾਪੂ ਜਿਨ੍ਹਾਂ ਤੋਂ ਧਰਤੀ ਬਣੀ ਹੈ। ਲੋਅ: ਉੱਪਰਲੀਆਂ ਦੁਨੀਆਵਾਂ। ਪਾਤਾਲ: ਧਰਤੀ ਦੇ ਹੇਠਲੀਆਂ ਦੁਨੀਆਵਾਂ।",
+    "hi": "दीप: पुराणोंके अनुसार वे सात बड़े द्वीप जिनसे धरती बनी है। लोअ: ऊपरके लोक। पाताल: धरतीके नीचेके लोक।",
+    "from": [
+     4
+    ],
+    "facts": [
+     {
+      "fact": "deep: the seven dvipas into which the earth is divided; loa: worlds",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 8 (Ang 2)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the seven dvipas",
+      "type": "scripture",
+      "source": "bhagavata-purana 5.20.1-5.20.25, 7.4.16",
+      "check": "confirmed"
+     },
+     {
+      "fact": "seven regions lie below the earth",
+      "type": "scripture",
+      "source": "bhagavata-purana 5.24.7",
+      "check": "confirmed"
+     },
+     {
+      "fact": "loa are the worlds above, patal those below",
+      "type": "commentary",
+      "source": "Santhya, pothi 1, Japji Sahib, pauri 8 (scriptures-data guru-granth-sahib/books/santhya/ocr/pothi-1.txt, lines 5138-5148)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "Kaal is death, and time that brings it. By the Darpan, the one who listens is no longer frightened by it.",
+    "pa": "ਕਾਲ: ਮੌਤ, ਅਤੇ ਉਹ ਸਮਾਂ ਜੋ ਮੌਤ ਲਿਆਉਂਦਾ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ਸੁਣਨ ਵਾਲੇ ਨੂੰ ਮੌਤ ਦਾ ਡਰ ਨਹੀਂ ਰਹਿੰਦਾ।",
+    "hi": "काल: मृत्यु, और वह समय जो मृत्यु लाता है। दर्पणके अनुसार सुननेवालेको मृत्युका डर नहीं रहता।",
+    "from": [
+     5
+    ],
+    "facts": [
+     {
+      "fact": "death cannot frighten or touch them",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 8 (Ang 2)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "kāla: time; time as destroying all, death",
+      "type": "language",
+      "source": "Monier-Williams, kāla",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "Vigasu is blossoming, as a flower opens: a joy that does not fade.",
+    "pa": "ਵਿਗਾਸੁ: ਖਿੜਨਾ, ਜਿਵੇਂ ਫੁੱਲ ਖਿੜਦਾ ਹੈ; ਅਜਿਹੀ ਖ਼ੁਸ਼ੀ ਜੋ ਕਦੇ ਮੁਰਝਾਉਂਦੀ ਨਹੀਂ।",
+    "hi": "ਵਿਗਾਸੁ (विगासु): खिलना, जैसे फूल खिलता है; ऐसी खुशी जो कभी मुरझाती नहीं।",
+    "from": [
+     6
+    ],
+    "facts": [
+     {
+      "fact": "vigasu: blossoming, joy; it stays always in the hearts of the devotees",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 8 (Ang 2)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "p9": [
+   {
+    "key": "brahma-vishnu-shiva",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "indra",
+    "from": [
+     0
+    ]
+   },
+   {
+    "en": "Salahan is a noun, praises, so it is the wicked person himself who praises God. The line is also read: the wicked come to be praised.",
+    "pa": "ਸਾਲਾਹਣ ਦਾ ਮਤਲਬ ਹੈ ਸਿਫ਼ਤਾਂ, ਇਸ ਲਈ ਮਾੜਾ ਬੰਦਾ ਆਪ ਪ੍ਰਭੂ ਦੀਆਂ ਸਿਫ਼ਤਾਂ ਕਰਨ ਲੱਗਦਾ ਹੈ। ਇਸ ਦਾ ਅਰਥ ਇਉਂ ਵੀ ਕਰਦੇ ਹਨ: ਮਾੜੇ ਬੰਦਿਆਂ ਦੀ ਵੀ ਸਿਫ਼ਤ ਹੋਣ ਲੱਗਦੀ ਹੈ।",
+    "hi": "ਸਾਲਾਹਣ (सालाहण)का अर्थ है स्तुतियाँ, इसलिये बुरा मनुष्य स्वयं प्रभुकी स्तुति करने लगता है। इसका अर्थ यों भी करते हैं: बुरे लोगोंकी भी सराहना होने लगती है।",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "salahan is a noun, praises, not a verb; mandu is one wicked person; some commentators read that the wicked are praised",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 9 (Ang 2)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the wicked became worthy of praise by hearing",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Japji Sahib, pauri 9 (tools/works/japji-sahib/commentary/pa/faridkot.json, p9)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "Jog jugat: the way of yoga, of being joined to God. The secrets of the body: by the Darpan, how the eyes, ears, tongue and other senses run after vice; by the Faridkot Teeka, the six chakras (energy centres) that yogis speak of.",
+    "pa": "ਜੋਗ ਜੁਗਤਿ: ਪ੍ਰਭੂ ਨਾਲ ਜੁੜਨ ਦਾ ਤਰੀਕਾ। ਸਰੀਰ ਦੇ ਭੇਤ: ਦਰਪਣ ਅਨੁਸਾਰ ਇਹ ਕਿ ਅੱਖਾਂ, ਕੰਨ, ਜੀਭ ਆਦਿ ਵਿਕਾਰਾਂ ਵੱਲ ਕਿਵੇਂ ਦੌੜਦੇ ਹਨ; ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਸਰੀਰ ਦੇ ਛੇ ਚੱਕਰ, ਜਿਨ੍ਹਾਂ ਦੀ ਗੱਲ ਜੋਗੀ ਕਰਦੇ ਹਨ।",
+    "hi": "जोग जुगति: प्रभुसे जुड़नेका ढंग। शरीरके भेद: दर्पणके अनुसार यह कि आँख, कान, जीभ आदि विकारोंकी ओर कैसे दौड़ते हैं; फरीदकोट टीकाके अनुसार शरीरके छः चक्र, जिनकी बात योगी करते हैं।",
+    "from": [
+     2
+    ],
+    "facts": [
+     {
+      "fact": "the way of union with God; the hidden things of the body, the senses' running to vice",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 9 (Ang 2)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the six chakras of the body known by eight-limbed yoga",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Japji Sahib, pauri 9 (tools/works/japji-sahib/commentary/pa/faridkot.json, p9)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "key": "simriti-shastra",
+    "from": [
+     3
+    ]
+   },
+   {
+    "en": "The Vedas: the four oldest scriptures of the Hindus: Rig, Yajur, Sama and Atharva.",
+    "pa": "ਵੇਦ: ਹਿੰਦੂਆਂ ਦੇ ਚਾਰ ਸਭ ਤੋਂ ਪੁਰਾਣੇ ਧਾਰਮਿਕ ਗ੍ਰੰਥ: ਰਿਗ, ਯਜੁਰ, ਸਾਮ ਅਤੇ ਅਥਰਵ।",
+    "hi": "वेद: हिन्दुओंके चार सबसे पुराने धर्मग्रन्थ: ऋग्, यजुर्, साम और अथर्व।",
+    "from": [
+     3
+    ],
+    "facts": [
+     {
+      "fact": "the four Vedas are meant",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Japji Sahib, pauri 9 (tools/works/japji-sahib/commentary/pa/faridkot.json, p9)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Vyasa arranged the Veda in four: Ṛg, Yajus, Sāman and Atharvan",
+      "type": "scripture",
+      "source": "bhagavata-purana 1.4.19-1.4.20",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the Vedas are the works on which the first period of the Hindu religion rests",
+      "type": "language",
+      "source": "Monier-Williams, veda",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "p10": [
+   {
+    "en": "Satu is read here as giving, which Gurbani often names together with contentment; in Asa di Var the givers are called sati. Many read it as truth.",
+    "pa": "ਸਤੁ ਦਾ ਅਰਥ ਇੱਥੇ ਦਾਨ ਕੀਤਾ ਹੈ, ਭਾਵ ਦੂਜਿਆਂ ਨੂੰ ਦੇਣ ਦਾ ਸੁਭਾਅ; ਗੁਰਬਾਣੀ ਵਿੱਚ ਇਹ ਕਈ ਥਾਈਂ ਸੰਤੋਖ ਦੇ ਨਾਲ ਆਉਂਦਾ ਹੈ, ਅਤੇ ਆਸਾ ਦੀ ਵਾਰ ਵਿੱਚ ਦਾਨੀਆਂ ਨੂੰ ‘ਸਤੀ’ ਕਿਹਾ ਹੈ। ਬਹੁਤ ਲੋਕ ਇਸ ਦਾ ਅਰਥ ਸੱਚ ਕਰਦੇ ਹਨ।",
+    "hi": "ਸਤੁ (सतु)का अर्थ यहाँ दान किया है, अर्थात् दूसरोंको देनेका स्वभाव; गुरबाणीमें यह कई जगह सन्तोषके साथ आता है, और आसा दी वारमें दानियोंको ‘सती’ कहा है। बहुत लोग इसका अर्थ सत्य करते हैं।",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "satu is giving, the habit of giving, and is often paired with santokh",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 10 (Ang 2-3)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "ਸਤੀਆ ਮਨਿ ਸੰਤੋਖੁ ਉਪਜੈ ਦੇਣੈ ਕੈ ਵੀਚਾਰਿ: the sati are the givers",
+      "type": "scripture",
+      "source": "guru-granth-sahib, Asa di Var, the salok before pauri 6 (Ang 465-466), which the Darpan cites on Japji pauri 10",
+      "check": "confirmed"
+     },
+     {
+      "fact": "truth",
+      "type": "commentary",
+      "source": "scriptures-data japji-sahib/meaning-records/scriptures/batches/batch-02.doubts.jsonl (p10: the other readings)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "The sixty-eight tiraths: the chief holy bathing places of the Hindus. Listening is like bathing in them all.",
+    "pa": "ਅਠਾਹਠ ਤੀਰਥ: ਹਿੰਦੂਆਂ ਦੇ ਮੁੱਖ ਤੀਰਥ, ਜਿੱਥੇ ਲੋਕ ਨ੍ਹਾਉਣ ਜਾਂਦੇ ਹਨ। ਸੁਣਨਾ ਇਹਨਾਂ ਸਾਰਿਆਂ ਵਿੱਚ ਨ੍ਹਾਉਣ ਵਰਗਾ ਹੈ।",
+    "hi": "अड़सठ तीर्थ: हिन्दुओंके मुख्य तीर्थ, जहाँ लोग नहाने जाते हैं। सुनना इन सबमें नहाने-जैसा है।",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "counting only the chief tiraths comes to sixty-eight",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Japji Sahib, pauri 10 (tools/works/japji-sahib/commentary/pa/faridkot.json, p10)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the baths of the sixty-eight tiraths are contained in the Naam",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 10 (Ang 2-3)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "Those who read and read win honour as scholars; the line says that this same honour comes by listening.",
+    "pa": "ਪੜਿ ਪੜਿ ਪਾਵਹਿ ਮਾਨੁ: ਵਿਦਵਾਨ ਪੜ੍ਹ-ਪੜ੍ਹ ਕੇ ਇੱਜ਼ਤ ਖੱਟਦੇ ਹਨ; ਤੁਕ ਕਹਿੰਦੀ ਹੈ ਕਿ ਉਹੀ ਇੱਜ਼ਤ ਸੁਣਨ ਨਾਲ ਮਿਲ ਜਾਂਦੀ ਹੈ।",
+    "hi": "पड़ि पड़ि पावहि मानु: विद्वान पढ़-पढ़कर मान पाते हैं; पंक्ति कहती है कि वही मान सुननेसे मिल जाता है।",
+    "from": [
+     2
+    ],
+    "facts": [
+     {
+      "fact": "the respect that people win by study comes to the devotees by joining with the Naam",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 10 (Ang 2-3)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "Sahaj (saha, with; ja, born) is the soul's own natural state: steady, beyond the pull of Maya's three qualities.",
+    "pa": "ਸਹਜ (ਸਹ: ਨਾਲ; ਜ: ਜੰਮਿਆ): ਆਤਮਾ ਦੀ ਆਪਣੀ ਕੁਦਰਤੀ ਹਾਲਤ, ਜਿਸ ਵਿੱਚ ਮਨ ਡੋਲਦਾ ਨਹੀਂ ਅਤੇ ਮਾਇਆ ਦੇ ਤਿੰਨ ਗੁਣ ਉਸ ਨੂੰ ਖਿੱਚ ਨਹੀਂ ਸਕਦੇ।",
+    "hi": "सहज (सह: साथ; ज: जन्मा): आत्माकी अपनी स्वाभाविक अवस्था, जिसमें मन डोलता नहीं और मायाके तीन गुण उसे खींच नहीं सकते।",
+    "from": [
+     3
+    ],
+    "facts": [
+     {
+      "fact": "sahaj: born along with the soul, its own nature; the state above Maya's three qualities, unshaken",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 10 (Ang 2-3)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "saha-ja: born together; innate, natural",
+      "type": "language",
+      "source": "Monier-Williams, sahaja",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "p11": [
+   {
+    "en": "Sara guna ke: of the oceans (word for word, pools) of virtues. Gah: those who go into them and find their depth.",
+    "pa": "ਸਰਾ ਗੁਣਾ ਕੇ: ਗੁਣਾਂ ਦੇ ਸਮੁੰਦਰਾਂ (ਸਰੋਵਰਾਂ) ਦੇ। ਗਾਹ: ਉਹਨਾਂ ਵਿੱਚ ਉਤਰ ਕੇ ਡੂੰਘਾਈ ਲੱਭਣ ਵਾਲੇ।",
+    "hi": "सरा गुणाके: गुणोंके सागरों (सरोवरों)के। गाह: उनमें उतरकर गहराई पानेवाले।",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "sara guna ke: of the pools of virtues, of endless virtues; gah: those who go through them, who know them",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 11 (Ang 3)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "Sheikhs: learned elders and leaders of the Muslims. As in Pauri 8, the listener rises to their station.",
+    "pa": "ਸ਼ੇਖ: ਮੁਸਲਮਾਨਾਂ ਦੇ ਵਿਦਵਾਨ ਬਜ਼ੁਰਗ ਅਤੇ ਆਗੂ। ਅੱਠਵੀਂ ਪਉੜੀ ਵਾਂਗ, ਸੁਣਨ ਵਾਲਾ ਇਹਨਾਂ ਦੇ ਦਰਜੇ ਤੱਕ ਪਹੁੰਚ ਜਾਂਦਾ ਹੈ।",
+    "hi": "शेख: मुसलमानोंके विद्वान बुजुर्ग और अगुआ। आठवीं पउड़ीकी तरह, सुननेवाला इनकी पदवीतक पहुँच जाता है।",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "they reach the rank of sheikhs, pirs and kings",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 11 (Ang 3)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "shaiḵẖs: elders, holy persons",
+      "type": "language",
+      "source": "Platts, mashā`iḵẖ (plural of shaiḵẖ)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "The blind are those without understanding; the way is the way to God.",
+    "pa": "ਅੰਨ੍ਹੇ: ਜਿਨ੍ਹਾਂ ਨੂੰ ਸਮਝ ਨਹੀਂ; ਰਾਹ: ਪ੍ਰਭੂ ਨੂੰ ਮਿਲਣ ਦਾ ਰਾਹ।",
+    "hi": "अन्धे: जिन्हें समझ नहीं; राह: प्रभुसे मिलनेकी राह।",
+    "from": [
+     2
+    ],
+    "facts": [
+     {
+      "fact": "the blind: people without knowledge; the way to meet Akal Purakh",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 11 (Ang 3)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "Haath here is a depth that can be sounded, not the hand. The fathomless ocean is the world. The Faridkot Teeka also reads: the unfathomable Lord becomes as plain as a thing in one's hand.",
+    "pa": "ਹਾਥ ਦਾ ਮਤਲਬ ਇੱਥੇ ਡੂੰਘਾਈ ਦਾ ਪਤਾ ਹੈ, ਹੱਥ ਨਹੀਂ। ਅਸਗਾਹੁ: ਬਹੁਤ ਡੂੰਘਾ ਸਮੁੰਦਰ, ਭਾਵ ਸੰਸਾਰ। ਫ਼ਰੀਦਕੋਟ ਵਾਲਾ ਟੀਕਾ ਇਹ ਅਰਥ ਵੀ ਕਰਦਾ ਹੈ: ਅਥਾਹ ਪ੍ਰਭੂ ਹੱਥ ਉੱਤੇ ਰੱਖੀ ਚੀਜ਼ ਵਾਂਗ ਸਾਫ਼ ਦਿੱਸ ਪੈਂਦਾ ਹੈ।",
+    "hi": "ਹਾਥ (हाथ)का अर्थ यहाँ गहराईका पता है, हाथ नहीं। असगाहु: बहुत गहरा सागर, अर्थात् संसार। फरीदकोट टीका यह अर्थ भी करता है: अथाह प्रभु हाथपर रखी वस्तुकी तरह साफ दिख जाते हैं।",
+    "from": [
+     3
+    ],
+    "facts": [
+     {
+      "fact": "haath (feminine): knowledge of the depth; asgahu: a deep ocean, the world",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 11 (Ang 3)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Akal Purakh becomes like a fruit on the palm; or the ocean of the world is found to have a bottom",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Japji Sahib, pauri 11 (tools/works/japji-sahib/commentary/pa/faridkot.json, p11)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "p12": [
+   {
+    "en": "Pauris 12 to 15 follow the four on listening. To accept (mannana) is to hold the Naam in a mind that trusts it fully, and to live by it: the step after hearing.",
+    "pa": "ਪਉੜੀ ੧੨ ਤੋਂ ੧੫ ਸੁਣਨ ਵਾਲੀਆਂ ਚਾਰ ਪਉੜੀਆਂ ਤੋਂ ਬਾਅਦ ਆਉਂਦੀਆਂ ਹਨ। ਮੰਨਣਾ: ਨਾਮ ਉੱਤੇ ਪੂਰਾ ਭਰੋਸਾ ਕਰ ਕੇ ਉਸ ਨੂੰ ਮਨ ਵਿੱਚ ਵਸਾਉਣਾ ਅਤੇ ਉਸ ਅਨੁਸਾਰ ਜੀਉਣਾ। ਇਹ ਸੁਣਨ ਤੋਂ ਅਗਲਾ ਕਦਮ ਹੈ।",
+    "hi": "पउड़ी १२ से १५ सुननेकी चार पउड़ियोंके बाद आती हैं। मानना: नामपर पूरा भरोसा करके उसे मनमें बसाना और उसके अनुसार जीना। यह सुननेसे अगला कदम है।",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "manne is one whose mind is convinced and has faith in the Naam; pauris 12 to 15 are one series",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 12 (Ang 3)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "hearing the Naam, accepting it and holding it by practice",
+      "type": "commentary",
+      "source": "Santhya, pothi 1, Japji Sahib, pauri 12 (scriptures-data guru-granth-sahib/books/santhya/ocr/pothi-1.txt, lines 5329-5333)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "In this pauri manne (ਮੰਨੇ) is the one who has accepted; in Pauris 13 to 15 mannai (ਮੰਨੈ) is by accepting, as suniai was by listening.",
+    "pa": "ਇਸ ਪਉੜੀ ਵਿੱਚ ਮੰਨੇ ਦਾ ਮਤਲਬ ਹੈ ਉਹ ਬੰਦਾ ਜਿਸ ਨੇ ਮੰਨ ਲਿਆ। ਪਉੜੀ ੧੩ ਤੋਂ ੧੫ ਵਿੱਚ ਮੰਨੈ ਦਾ ਮਤਲਬ ਹੈ ਮੰਨਣ ਨਾਲ, ਜਿਵੇਂ ਸੁਣਿਐ ਦਾ ਮਤਲਬ ਸੀ ਸੁਣਨ ਨਾਲ।",
+    "hi": "इस पउड़ीमें ਮੰਨੇ (मंने)का अर्थ है वह मनुष्य जिसने मान लिया। पउड़ी १३ से १५ में ਮੰਨੈ (मंनै)का अर्थ है माननेसे, जैसे ਸੁਣਿਐ (सुणिऐ)का अर्थ था सुननेसे।",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "manne in pauri 12 is of the person who has accepted; mannai elsewhere is by accepting, like suniai",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, the note after pauri 15 (Ang 3)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "Niranjan (nir, without; anjan, the black of eye-paint) is stainless, untouched by Maya; here it describes the Naam. These last two lines close each of Pauris 12 to 15.",
+    "pa": "ਨਿਰੰਜਨ (ਨਿਰ: ਬਿਨਾਂ; ਅੰਜਨ: ਸੁਰਮਾ, ਕਾਲਖ): ਬੇਦਾਗ਼, ਜਿਸ ਨੂੰ ਮਾਇਆ ਨਹੀਂ ਲੱਗਦੀ; ਇੱਥੇ ਇਹ ਨਾਮ ਲਈ ਕਿਹਾ ਹੈ। ਇਹ ਆਖ਼ਰੀ ਦੋ ਤੁਕਾਂ ਪਉੜੀ ੧੨ ਤੋਂ ੧੫ ਤੱਕ ਹਰ ਪਉੜੀ ਦੇ ਅੰਤ ਵਿੱਚ ਆਉਂਦੀਆਂ ਹਨ।",
+    "hi": "निरंजन (निर्: बिना; अंजन: काजल, कालिख): बेदाग, जिसे माया नहीं लगती; यहाँ यह नामके लिये कहा है। ये अन्तिम दो पंक्तियाँ पउड़ी १२ से १५ तक हर पउड़ीके अन्तमें आती हैं।",
+    "from": [
+     2
+    ],
+    "facts": [
+     {
+      "fact": "the Naam is very high and beyond Maya's effect",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 12 (Ang 3)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "nir, without, and anjan, collyrium, soot",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 5 (Ang 2)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the two lines end pauris 12, 13, 14 and 15",
+      "type": "scripture",
+      "source": "japji-sahib p12-p15",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "p13": [
+   {
+    "en": "Surat is the mind's awareness; sudh, in the next line, is knowing, having news of something.",
+    "pa": "ਸੁਰਤ: ਮਨ ਦਾ ਜਾਗਦੇ ਹੋਣਾ, ਹੋਸ਼। ਅਗਲੀ ਤੁਕ ਵਿੱਚ ਸੁਧਿ ਦਾ ਮਤਲਬ ਹੈ ਖ਼ਬਰ, ਪਤਾ ਹੋਣਾ।",
+    "hi": "सुरति: मनका जागते होना, होश। अगली पंक्तिमें ਸੁਧਿ (सुधि)का अर्थ है खबर, पता होना।",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the surat becomes high and the sleeping mind wakes; sudhi: news, understanding",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 13 (Ang 3)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "The blows on the face: by the Darpan, the blows of the world's vices, which can no longer overpower him; by the Faridkot Teeka, the blows of Jam.",
+    "pa": "ਮੂੰਹ ਉੱਤੇ ਚੋਟਾਂ: ਦਰਪਣ ਅਨੁਸਾਰ ਵਿਕਾਰਾਂ ਦੀਆਂ ਸੱਟਾਂ, ਜੋ ਹੁਣ ਉਸ ਨੂੰ ਦਬਾ ਨਹੀਂ ਸਕਦੀਆਂ; ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਜਮਾਂ ਦੀਆਂ ਸੱਟਾਂ।",
+    "hi": "मुँहपर चोटें: दर्पणके अनुसार विकारोंकी चोटें, जो अब उसे दबा नहीं सकतीं; फरीदकोट टीकाके अनुसार यमकी चोटें।",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "he does not take the blows of the world's vices on the face: the vices cannot press him down",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 13 (Ang 3)",
+      "check": "corrected",
+      "was": "the note said that the blows stand for punishment and shame; neither commentary says so"
+     },
+     {
+      "fact": "he does not take Jam's blows on the face",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Japji Sahib, pauri 13 (tools/works/japji-sahib/commentary/pa/faridkot.json, p13)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "Jam is Yama, in Hindu belief the god of death; the word is used for his messengers too, who take the soul to him after death to be judged by its deeds. Not to go with Jam is to be free of birth and death.",
+    "pa": "ਜਮ: ਹਿੰਦੂ ਵਿਸ਼ਵਾਸ ਅਨੁਸਾਰ ਮੌਤ ਦਾ ਦੇਵਤਾ; ਉਸ ਦੇ ਦੂਤਾਂ ਨੂੰ ਵੀ ਜਮ ਕਹਿੰਦੇ ਹਨ, ਜੋ ਮਰਨ ਤੋਂ ਬਾਅਦ ਜੀਵ ਨੂੰ ਉਸ ਕੋਲ ਕੀਤੇ ਕੰਮਾਂ ਦੇ ਇਨਸਾਫ਼ ਲਈ ਲੈ ਜਾਂਦੇ ਹਨ। ਜਮ ਦੇ ਨਾਲ ਨਾ ਜਾਣਾ: ਜੰਮਣ-ਮਰਨ ਦੇ ਚੱਕਰ ਤੋਂ ਛੁੱਟ ਜਾਣਾ।",
+    "hi": "यम: हिन्दू विश्वासके अनुसार मृत्युके देवता; उनके दूतोंको भी यम कहते हैं, जो मरनेके बाद जीवको उनके पास किये कर्मोंके न्यायके लिये ले जाते हैं। यमके साथ न जाना: जन्म-मरणके चक्रसे छूट जाना।",
+    "from": [
+     2
+    ],
+    "facts": [
+     {
+      "fact": "he has nothing to do with the Jams (in the plural: the messengers); he escapes the round of birth and death",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 13 (Ang 3)",
+      "check": "corrected",
+      "was": "the note explained Jam only as the god; the Darpan and the Teeka speak of the Jams, the messengers, as the meaning does"
+     },
+     {
+      "fact": "Yama's messengers carry the dying man to Yama's place to be dealt with for his deeds",
+      "type": "scripture",
+      "source": "bhagavata-purana 3.30.19-3.30.23; Yama deals with them by the gravity of their sins, 5.26.6",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "p14": [
+   {
+    "en": "Pargat is openly known: one who accepts leaves the world honoured and with a good name.",
+    "pa": "ਪਰਗਟੁ: ਜਿਸ ਨੂੰ ਸਭ ਜਾਣਦੇ ਹੋਣ; ਮੰਨਣ ਵਾਲਾ ਦੁਨੀਆ ਤੋਂ ਇੱਜ਼ਤ ਅਤੇ ਚੰਗੇ ਨਾਂ ਨਾਲ ਜਾਂਦਾ ਹੈ।",
+    "hi": "ਪਰਗਟੁ (परगटु): जिसे सब जानते हों; माननेवाला संसारसे सम्मान और अच्छे नामके साथ जाता है।",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "pargatu: well known; he earns a good name and leaves the world with honour",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 14 (Ang 3)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "Mag and panth both mean a road; here they are the different ways that the sects teach. By the Darpan, one who accepts is joined to dharam directly, and no longer asks which of these ways is good and which is bad.",
+    "pa": "ਮਗੁ ਅਤੇ ਪੰਥੁ ਦੋਹਾਂ ਦਾ ਮਤਲਬ ਹੈ ਰਾਹ; ਇੱਥੇ ਵੱਖ-ਵੱਖ ਮਜ਼ਹਬਾਂ ਦੇ ਦੱਸੇ ਰਾਹ। ਦਰਪਣ ਅਨੁਸਾਰ ਮੰਨਣ ਵਾਲਾ ਸਿੱਧਾ ਧਰਮ ਨਾਲ ਜੁੜ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਇਸ ਸੋਚ ਵਿੱਚ ਨਹੀਂ ਪੈਂਦਾ ਕਿ ਕਿਹੜਾ ਰਾਹ ਚੰਗਾ ਹੈ ਤੇ ਕਿਹੜਾ ਮਾੜਾ।",
+    "hi": "मगु और पंथु दोनोंका अर्थ है राह; यहाँ अलग-अलग मतोंकी बतायी राहें। दर्पणके अनुसार माननेवाला सीधा धर्मसे जुड़ जाता है, और इस सोचमें नहीं पड़ता कि कौन-सी राह अच्छी है और कौन-सी बुरी।",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "magu and panthu both mean a road; he does not walk the roads told by the different religions, for he is joined to dharam directly",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 14 (Ang 3)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "those who accept take no pride in sects",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Japji Sahib, pauri 14 (tools/works/japji-sahib/commentary/pa/faridkot.json, p14)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "Dharam here is right living, not the name of a religion; by the Darpan, it is the remembrance of God.",
+    "pa": "ਧਰਮ ਦਾ ਮਤਲਬ ਇੱਥੇ ਜੀਉਣ ਦਾ ਸੱਚਾ ਰਾਹ ਹੈ, ਕਿਸੇ ਮਜ਼ਹਬ ਦਾ ਨਾਂ ਨਹੀਂ; ਦਰਪਣ ਅਨੁਸਾਰ ਇਹ ਪ੍ਰਭੂ ਦਾ ਸਿਮਰਨ ਹੈ।",
+    "hi": "धर्मका अर्थ यहाँ जीनेकी सच्ची राह है, किसी मजहबका नाम नहीं; दर्पणके अनुसार यह प्रभुका स्मरण है।",
+    "from": [
+     2
+    ],
+    "facts": [
+     {
+      "fact": "the bond with dharam is set against the roads of the different religions; this dharam is the remembrance of God",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 14 (Ang 3)",
+      "check": "corrected",
+      "was": "the note left out what the Darpan takes this dharam to be"
+     },
+     {
+      "fact": "dharma: right, duty, virtue, morality",
+      "type": "language",
+      "source": "Monier-Williams, dharma",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "p15": [
+   {
+    "en": "Sadhar is with a support: one who accepts makes his family, too, lean on God.",
+    "pa": "ਸਾਧਾਰੁ: ਆਸਰੇ ਵਾਲਾ; ਮੰਨਣ ਵਾਲਾ ਆਪਣੇ ਪਰਿਵਾਰ ਨੂੰ ਵੀ ਪ੍ਰਭੂ ਦਾ ਆਸਰਾ ਲੈਣਾ ਸਿਖਾਉਂਦਾ ਹੈ।",
+    "hi": "ਸਾਧਾਰੁ (साधारु): सहारेवाला; माननेवाला अपने परिवारको भी प्रभुका सहारा लेना सिखाता है।",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "sadharu: makes them have a support, the support of Akal Purakh",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 15 (Ang 3)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "To cross over: the world is pictured as an ocean; whoever crosses it is free of birth and death.",
+    "pa": "ਤਰਨਾ: ਸੰਸਾਰ ਨੂੰ ਇੱਕ ਸਮੁੰਦਰ ਵਾਂਗ ਸਮਝਿਆ ਜਾਂਦਾ ਹੈ; ਜੋ ਇਸ ਤੋਂ ਪਾਰ ਲੰਘ ਜਾਵੇ, ਉਹ ਜੰਮਣ-ਮਰਨ ਤੋਂ ਛੁੱਟ ਜਾਂਦਾ ਹੈ।",
+    "hi": "तरना: संसारको एक सागर-जैसा माना जाता है; जो इससे पार हो जाय, वह जन्म-मरणसे छूट जाता है।",
+    "facts": [
+     {
+      "fact": "the Guru crosses the ocean of the world and carries the Sikhs over",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 15 (Ang 3); Faridkot Teeka, Japji Sahib, pauri 15 (tools/works/japji-sahib/commentary/pa/faridkot.json, p15)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "to be saved by accepting the Naam is to be free of the round of birth and death, of wandering in the eighty-four",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 13 (Ang 3); Faridkot Teeka, Japji Sahib, pauri 15 (tools/works/japji-sahib/commentary/pa/faridkot.json, p15)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "It is the Guru who crosses and carries the Sikhs over. The Faridkot Teeka reads: the one who accepts crosses over and, becoming a guru, carries his own Sikhs across.",
+    "pa": "ਇੱਥੇ ਆਪ ਤਰਨ ਵਾਲਾ ਅਤੇ ਸਿੱਖਾਂ ਨੂੰ ਤਾਰਨ ਵਾਲਾ ਗੁਰੂ ਹੈ। ਫ਼ਰੀਦਕੋਟ ਵਾਲਾ ਟੀਕਾ ਇਉਂ ਅਰਥ ਕਰਦਾ ਹੈ: ਮੰਨਣ ਵਾਲਾ ਆਪ ਤਰਦਾ ਹੈ, ਅਤੇ ਗੁਰੂ ਬਣ ਕੇ ਆਪਣੇ ਸਿੱਖਾਂ ਨੂੰ ਵੀ ਤਾਰ ਦਿੰਦਾ ਹੈ।",
+    "hi": "यहाँ स्वयं तरनेवाला और सिखोंको तारनेवाला गुरु है। फरीदकोट टीका यों अर्थ करता है: माननेवाला स्वयं तरता है, और गुरु बनकर अपने सिखोंको भी तार देता है।",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "the Guru himself crosses and carries the Sikhs over; sikh is plural here",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 15 (Ang 3)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "those who accept cross, and becoming gurus carry their Sikhs across",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Japji Sahib, pauri 15 (tools/works/japji-sahib/commentary/pa/faridkot.json, p15)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "They need not go from door to door, dependent on others. The Faridkot Teeka takes the begging as wandering through the eighty-four lakh births.",
+    "pa": "ਉਹਨਾਂ ਨੂੰ ਦਰ-ਦਰ ਜਾ ਕੇ ਦੂਜਿਆਂ ਦੇ ਆਸਰੇ ਨਹੀਂ ਰਹਿਣਾ ਪੈਂਦਾ। ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਇਹ ਭੀਖ ਚੌਰਾਸੀ ਲੱਖ ਜੂਨਾਂ ਵਿੱਚ ਭਟਕਣਾ ਹੈ।",
+    "hi": "उन्हें द्वार-द्वार जाकर दूसरोंके सहारे नहीं रहना पड़ता। फरीदकोट टीकाके अनुसार यह भीख चौरासी लाख योनियोंमें भटकना है।",
+    "from": [
+     2
+    ],
+    "facts": [
+     {
+      "fact": "they do not go about from door to door, dependent on this one and that",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 15 (Ang 3)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "they do not wander in the eighty-four",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Japji Sahib, pauri 15 (tools/works/japji-sahib/commentary/pa/faridkot.json, p15)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "p16": [
+   {
+    "en": "Panch is the word for the respected elders chosen to settle a village's affairs. Here it means those who have listened and accepted, of whom Pauris 8 to 15 tell. The Faridkot Teeka also hears the number five in it: those who have five virtues, or have conquered the five vices.",
+    "pa": "ਪੰਚ: ਪਿੰਡ ਦੇ ਉਹ ਇੱਜ਼ਤਦਾਰ ਬੰਦੇ ਜੋ ਪੰਚਾਇਤ ਵਿੱਚ ਬੈਠ ਕੇ ਫ਼ੈਸਲੇ ਕਰਦੇ ਹਨ। ਇੱਥੇ ਮਤਲਬ ਹੈ ਉਹ ਜਿਨ੍ਹਾਂ ਨੇ ਨਾਮ ਸੁਣਿਆ ਅਤੇ ਮੰਨਿਆ ਹੈ, ਜਿਨ੍ਹਾਂ ਦੀ ਗੱਲ ਪਉੜੀ ੮ ਤੋਂ ੧੫ ਵਿੱਚ ਹੈ। ਫ਼ਰੀਦਕੋਟ ਵਾਲਾ ਟੀਕਾ ਇਸ ਵਿੱਚ ਪੰਜ ਦੀ ਗਿਣਤੀ ਵੀ ਵੇਖਦਾ ਹੈ: ਪੰਜ ਗੁਣਾਂ ਵਾਲੇ, ਜਾਂ ਪੰਜ ਵਿਕਾਰਾਂ ਨੂੰ ਜਿੱਤਣ ਵਾਲੇ।",
+    "hi": "पंच: गाँवके वे सम्मानित लोग जो पंचायतमें बैठकर फैसले करते हैं। यहाँ अर्थ है वे जिन्होंने नाम सुना और माना है, जिनकी बात पउड़ी ८ से १५ में है। फरीदकोट टीका इसमें पाँचकी गिनती भी देखता है: पाँच गुणोंवाले, या पाँच विकारोंको जीतनेवाले।",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "panch are those who have heard and accepted the Naam, spoken of in the eight pauris before",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 16 (Ang 3)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "panch: headmen chosen, five of them, to give decisions in a community; in Punjab a village headman is still called panch",
+      "type": "commentary",
+      "source": "Santhya, pothi 1, Japji Sahib, pauri 16 (scriptures-data guru-granth-sahib/books/santhya/ocr/pothi-1.txt, lines 5716-5722)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "those with five virtues; those who have conquered lust, anger, greed, attachment and pride",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Japji Sahib, pauri 16 (tools/works/japji-sahib/commentary/pa/faridkot.json, p16)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "At the courts of kings: by the Darpan, the Panch are honoured in this world as well as in God's court. The Faridkot Teeka reads: at the door of the King, God.",
+    "pa": "ਰਾਜਿਆਂ ਦੇ ਦਰਬਾਰ ਵਿੱਚ: ਦਰਪਣ ਅਨੁਸਾਰ ਪੰਚਾਂ ਨੂੰ ਪ੍ਰਭੂ ਦੀ ਦਰਗਾਹ ਵਿੱਚ ਵੀ ਅਤੇ ਇਸ ਦੁਨੀਆ ਵਿੱਚ ਵੀ ਇੱਜ਼ਤ ਮਿਲਦੀ ਹੈ। ਫ਼ਰੀਦਕੋਟ ਵਾਲਾ ਟੀਕਾ ਇਉਂ ਅਰਥ ਕਰਦਾ ਹੈ: ਰਾਜੇ, ਭਾਵ ਪ੍ਰਭੂ, ਦੇ ਦਰ ਉੱਤੇ।",
+    "hi": "राजाओंके दरबारमें: दर्पणके अनुसार पंचोंको प्रभुकी दरगाहमें भी और इस संसारमें भी सम्मान मिलता है। फरीदकोट टीका यों अर्थ करता है: राजा, अर्थात् प्रभुके द्वारपर।",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "they shine at royal courts too",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 16 (Ang 3)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "they have honour at the door of the King, God",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Japji Sahib, pauri 16 (tools/works/japji-sahib/commentary/pa/faridkot.json, p16); Santhya, pothi 1, Japji Sahib, pauri 16 (scriptures-data guru-granth-sahib/books/santhya/ocr/pothi-1.txt, lines 5706-5710)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "Their minds are fixed on the Guru and his word. The Faridkot Teeka takes Guru here as God, the One.",
+    "pa": "ਉਹਨਾਂ ਦਾ ਮਨ ਗੁਰੂ ਅਤੇ ਗੁਰੂ ਦੇ ਸ਼ਬਦ ਵਿੱਚ ਟਿਕਿਆ ਹੋਇਆ ਹੈ। ਫ਼ਰੀਦਕੋਟ ਵਾਲਾ ਟੀਕਾ ਇੱਥੇ ਗੁਰੂ ਦਾ ਅਰਥ ਇੱਕ ਪ੍ਰਭੂ ਕਰਦਾ ਹੈ।",
+    "hi": "उनका मन गुरु और गुरुके शब्दमें टिका हुआ है। फरीदकोट टीका यहाँ गुरुका अर्थ एक प्रभु करता है।",
+    "from": [
+     2
+    ],
+    "facts": [
+     {
+      "fact": "the Guru alone is the aim of their attention, that is, the Guru's word",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 16 (Ang 3)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "guru here is the great One, God",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Japji Sahib, pauri 16 (tools/works/japji-sahib/commentary/pa/faridkot.json, p16)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "An old belief was that a white bull (dhaval, dhaul) holds up the earth. The Guru says that what holds the world is dharam, God's law, born of compassion. A bull would need another earth to stand on, and another bull under that, without end. Some read this line as more worlds beyond ours.",
+    "pa": "ਪੁਰਾਣਾ ਖ਼ਿਆਲ ਸੀ ਕਿ ਧਰਤੀ ਨੂੰ ਇੱਕ ਚਿੱਟੇ ਬਲਦ (ਧਵਲ, ਧੌਲ) ਨੇ ਚੁੱਕਿਆ ਹੋਇਆ ਹੈ। ਗੁਰੂ ਜੀ ਕਹਿੰਦੇ ਹਨ ਕਿ ਦੁਨੀਆ ਨੂੰ ਧਰਮ, ਭਾਵ ਪ੍ਰਭੂ ਦੇ ਨਿਯਮ, ਨੇ ਸੰਭਾਲਿਆ ਹੋਇਆ ਹੈ, ਜੋ ਦਇਆ ਤੋਂ ਜੰਮਿਆ ਹੈ। ਬਲਦ ਨੂੰ ਖੜ੍ਹਨ ਲਈ ਹੇਠਾਂ ਹੋਰ ਧਰਤੀ ਚਾਹੀਦੀ ਹੈ, ਤੇ ਉਸ ਹੇਠ ਹੋਰ ਬਲਦ; ਇਸ ਦਾ ਕੋਈ ਅੰਤ ਨਹੀਂ। ਕਈ ‘ਹੋਰੁ ਪਰੈ ਹੋਰੁ’ ਦਾ ਅਰਥ ਸਾਡੀ ਧਰਤੀ ਤੋਂ ਪਰੇ ਹੋਰ ਧਰਤੀਆਂ ਕਰਦੇ ਹਨ।",
+    "hi": "पुराना विचार था कि धरतीको एक सफेद बैल (धवल, धौल)ने उठाया हुआ है। गुरुजी कहते हैं कि संसारको धर्म, अर्थात् प्रभुके नियमने सँभाला हुआ है, जो दयासे जन्मा है। बैलको खड़े होनेके लिये नीचे और धरती चाहिये, और उसके नीचे और बैल; इसका कोई अन्त नहीं। कुछ लोग ‘होरु परै होरु’का अर्थ हमारी धरतीसे परे और धरतियाँ करते हैं।",
+    "from": [
+     3
+    ],
+    "facts": [
+     {
+      "fact": "people had come to believe that a bull holds up our earth; the Guru denies it: the law called dharam, born of God's kindness, is the bull; under each bull another earth and another bull would be needed",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 16 (Ang 3)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "under this earth another earth, and another bull, without end",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Japji Sahib, pauri 16 (tools/works/japji-sahib/commentary/pa/faridkot.json, p16)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "dhavala: white",
+      "type": "language",
+      "source": "Monier-Williams, dhavala",
+      "check": "confirmed"
+     },
+     {
+      "fact": "more worlds beyond this one (the English translations' reading)",
+      "type": "commentary",
+      "source": "scriptures-data japji-sahib/meaning-records/scriptures/batches/batch-03.review.jsonl (p16, line 10)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "Jini is by which, that is, by dharam; suti, on the thread, is in its order. Some take contentment here as patience, with which dharam keeps the earth in order.",
+    "pa": "ਜਿਨਿ: ਜਿਸ ਨੇ, ਭਾਵ ਧਰਮ ਨੇ। ਸੂਤਿ: ਧਾਗੇ ਵਿੱਚ, ਭਾਵ ਨਿਯਮ ਵਿੱਚ। ਕਈ ਇੱਥੇ ਸੰਤੋਖ ਦਾ ਅਰਥ ਧੀਰਜ ਕਰਦੇ ਹਨ, ਜਿਸ ਨਾਲ ਧਰਮ ਨੇ ਧਰਤੀ ਨੂੰ ਨਿਯਮ ਵਿੱਚ ਟਿਕਾਇਆ ਹੋਇਆ ਹੈ।",
+    "hi": "ਜਿਨਿ (जिनि): जिसने, अर्थात् धर्मने। ਸੂਤਿ (सूति): धागेमें, अर्थात् नियममें। कुछ लोग यहाँ सन्तोषका अर्थ धैर्य करते हैं, जिससे धर्मने धरतीको नियममें टिकाया हुआ है।",
+    "from": [
+     4
+    ],
+    "facts": [
+     {
+      "fact": "jini: which (dharam); suti: in the thread, in its order; dharam has given birth to contentment",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 16 (Ang 3)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "dharam patiently holds the earth in order",
+      "type": "commentary",
+      "source": "scriptures-data japji-sahib/meaning-records/scriptures/batches/batch-03.doubts.jsonl (p16: the readings of Sant Singh Khalsa and Manmohan Singh)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "Kavau is a word, a command. The Darpan takes the rivers as the countless streams of life; the Faridkot Teeka, as the ever-flowing world itself.",
+    "pa": "ਕਵਾਉ: ਬਚਨ, ਹੁਕਮ। ਦਰਪਣ ਅਨੁਸਾਰ ਦਰਿਆ ਜ਼ਿੰਦਗੀ ਦੀਆਂ ਅਣਗਿਣਤ ਧਾਰਾਂ ਹਨ; ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਇਹ ਸਦਾ ਵਗਦਾ ਰਹਿਣ ਵਾਲਾ ਸੰਸਾਰ ਹੀ ਹੈ।",
+    "hi": "ਕਵਾਉ (कवाउ): वचन, हुक्म। दर्पणके अनुसार नदियाँ जीवनकी अनगिनत धाराएँ हैं; फरीदकोट टीकाके अनुसार यह सदा बहता रहनेवाला संसार ही है।",
+    "from": [
+     5
+    ],
+    "facts": [
+     {
+      "fact": "kavau: word, command; from it came hundreds of thousands of rivers of life",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 16 (Ang 3)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the rivers are the world in the form of a flow",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Japji Sahib, pauri 16 (tools/works/japji-sahib/commentary/pa/faridkot.json, p16)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "Kudrat here is power: what power have I? It is also read: how can I describe your Kudrat (God's power, and the creation that shows it)? These four lines also close Pauris 17 and 19; the last three close Pauri 18.",
+    "pa": "ਕੁਦਰਤਿ ਦਾ ਮਤਲਬ ਇੱਥੇ ਤਾਕਤ ਹੈ: ਮੇਰੀ ਕੀ ਤਾਕਤ ਹੈ? ਇਸ ਦਾ ਅਰਥ ਇਉਂ ਵੀ ਕਰਦੇ ਹਨ: ਮੈਂ ਤੇਰੀ ਕੁਦਰਤ (ਪ੍ਰਭੂ ਦੀ ਤਾਕਤ ਅਤੇ ਉਸ ਦੀ ਬਣਾਈ ਦੁਨੀਆ) ਕਿਵੇਂ ਬਿਆਨ ਕਰਾਂ? ਇਹੀ ਚਾਰ ਤੁਕਾਂ ਪਉੜੀ ੧੭ ਅਤੇ ੧੯ ਦੇ ਅੰਤ ਵਿੱਚ ਵੀ ਹਨ, ਅਤੇ ਆਖ਼ਰੀ ਤਿੰਨ ਪਉੜੀ ੧੮ ਦੇ ਅੰਤ ਵਿੱਚ।",
+    "hi": "ਕੁਦਰਤਿ (कुदरति)का अर्थ यहाँ शक्ति है: मेरी क्या शक्ति है? इसका अर्थ यों भी करते हैं: मैं तेरी कुदरत (प्रभुकी शक्ति और उनकी बनायी सृष्टि)का वर्णन कैसे करूँ? यही चार पंक्तियाँ पउड़ी १७ और १९ के अन्तमें भी हैं, और अन्तिम तीन पउड़ी १८ के अन्तमें।",
+    "from": [
+     6
+    ],
+    "facts": [
+     {
+      "fact": "kudrati: power, ability; kavan describes it: what power have I?",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 16 (Ang 3)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "qudrat: power, ability; divine power, creation",
+      "type": "language",
+      "source": "Platts, qudrat",
+      "check": "confirmed"
+     },
+     {
+      "fact": "or: which of God's powers shall I tell?",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Japji Sahib, pauri 16 (tools/works/japji-sahib/commentary/pa/faridkot.json, p16)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "how can your creative power be described?",
+      "type": "commentary",
+      "source": "scriptures-data japji-sahib/meaning-records/scriptures/batches/batch-03.doubts.jsonl (p16: the readings of Sant Singh Khalsa and Manmohan Singh)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the same lines end pauris 17, 18 and 19",
+      "type": "scripture",
+      "source": "japji-sahib p16-p19",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "Vaariaa: offered up. By custom a thing is waved round the head of a loved one as an offering for his good; the Guru counts himself too small to be such an offering even once.",
+    "pa": "ਵਾਰਿਆ ਜਾਣਾ: ਸਦਕੇ ਜਾਣਾ, ਕੁਰਬਾਨ ਹੋਣਾ। ਰਿਵਾਜ ਹੈ ਕਿ ਪਿਆਰੇ ਦੇ ਭਲੇ ਲਈ ਉਸ ਦੇ ਸਿਰ ਉੱਤੋਂ ਕੋਈ ਚੀਜ਼ ਵਾਰਦੇ ਹਨ। ਗੁਰੂ ਜੀ ਆਪਣੇ ਆਪ ਨੂੰ ਇੰਨਾ ਛੋਟਾ ਸਮਝਦੇ ਹਨ ਕਿ ਇੱਕ ਵਾਰ ਵੀ ਵਾਰੇ ਜਾਣ ਦੇ ਲਾਇਕ ਨਹੀਂ।",
+    "hi": "वारिआ (ਵਾਰਿਆ) जाना: न्योछावर होना, बलि जाना। रिवाज है कि प्रियके भलेके लिये उसके सिरपरसे कोई वस्तु वारते हैं। गुरुजी अपनेको इतना छोटा मानते हैं कि एक बार भी न्योछावर होने योग्य नहीं।",
+    "facts": [
+     {
+      "fact": "I am not fit to be offered up for you even once; my being is of very little account",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, Pauri 16",
+      "check": "confirmed"
+     },
+     {
+      "fact": "wārnā: to wave a thing round or over a person to keep off evil, or as an offering; to offer, to devote oneself",
+      "type": "language",
+      "source": "Platts, 'wārnā'",
+      "check": "confirmed"
+     }
+    ],
+    "from": [
+     7
+    ]
+   }
+  ],
+  "p17": [
+   {
+    "en": "In Pauris 17 to 19 line after line opens with asankh, countless: first the good, then the wicked, then names, places and worlds, all of them in the creation that cannot be told.",
+    "pa": "ਪਉੜੀ ੧੭ ਤੋਂ ੧੯ ਵਿੱਚ ਇੱਕ ਤੋਂ ਬਾਅਦ ਇੱਕ ਤੁਕ ਅਸੰਖ (ਅਣਗਿਣਤ) ਨਾਲ ਸ਼ੁਰੂ ਹੁੰਦੀ ਹੈ: ਪਹਿਲਾਂ ਚੰਗੇ ਲੋਕ, ਫਿਰ ਮਾੜੇ, ਫਿਰ ਨਾਂ, ਥਾਂਵਾਂ ਅਤੇ ਦੁਨੀਆਵਾਂ; ਇਹ ਸਭ ਉਸ ਰਚਨਾ ਵਿੱਚ ਹਨ ਜੋ ਬਿਆਨ ਨਹੀਂ ਹੋ ਸਕਦੀ।",
+    "hi": "पउड़ी १७ से १९ में एकके बाद एक पंक्ति असंख (अनगिनत)से आरम्भ होती है: पहले अच्छे लोग, फिर बुरे, फिर नाम, स्थान और लोक; ये सब उस रचनामें हैं जो कही नहीं जा सकती।",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "even the doers of good in the world cannot be counted, nor the doers of evil; so too names, places and worlds",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 17 (Ang 3-4); pauris 18 and 19 (Ang 4)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "Tap tau is the heat of tap: penance in which the body is made to suffer, such as sitting among fires or fasting.",
+    "pa": "ਤਪ ਤਾਉ: ਤਪਾਂ ਦੀ ਤਪਸ਼; ਧਾਰਮਿਕ ਸਾਧਨਾ ਲਈ ਸਰੀਰ ਨੂੰ ਦੁੱਖ ਦੇਣਾ, ਜਿਵੇਂ ਧੂਣੀਆਂ ਵਿਚਕਾਰ ਬੈਠਣਾ ਜਾਂ ਭੁੱਖੇ ਰਹਿਣਾ।",
+    "hi": "तप ताउ: तपकी तपन; धार्मिक साधनाके लिये शरीरको कष्ट देना, जैसे धूनियोंके बीच बैठना या भूखे रहना।",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "tap tau: the heating of penances",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 17 (Ang 3-4)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "ascetics who bear the heat of tap",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Japji Sahib, pauri 17 (tools/works/japji-sahib/commentary/pa/faridkot.json, p17)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "sitting among the five fires and living on leaves, water or air as forms of tapas",
+      "type": "scripture",
+      "source": "bhagavata-purana 4.23.4-4.23.6",
+      "check": "corrected",
+      "was": "the note added 'done to gain merit', which the sources do not say"
+     },
+     {
+      "fact": "tapas: religious austerity, bodily mortification, penance",
+      "type": "language",
+      "source": "Monier-Williams, tapas",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "Sati here are people of truth and right living, not a widow burnt with her husband. In its meaning of the line the Darpan takes them as those who give in charity.",
+    "pa": "ਸਤੀ ਇੱਥੇ ਸੱਚੇ ਅਤੇ ਨੇਕ ਲੋਕ ਹਨ; ਪਤੀ ਦੀ ਚਿਤਾ ਵਿੱਚ ਸੜਨ ਵਾਲੀ ਸਤੀ ਨਹੀਂ। ਦਰਪਣ ਨੇ ਤੁਕ ਦੇ ਅਰਥ ਵਿੱਚ ਇਹਨਾਂ ਨੂੰ ਦਾਨੀ ਕਿਹਾ ਹੈ।",
+    "hi": "सती यहाँ सच्चे और नेक लोग हैं; पतिकी चितामें जलनेवाली सती नहीं। दर्पणने पंक्तिके अर्थमें इन्हें दानी कहा है।",
+    "from": [
+     2
+    ],
+    "facts": [
+     {
+      "fact": "sati: people of sat dharam (its word list); those who give in charity (its meaning of the line)",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 17 (Ang 3-4)",
+      "check": "corrected",
+      "was": "the note left out that the Darpan's own rendering of the line has givers"
+     },
+     {
+      "fact": "sati: those who speak the truth",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Japji Sahib, pauri 17 (tools/works/japji-sahib/commentary/pa/faridkot.json, p17)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "Muh bhakh sar, eating iron on the face: they face the enemy and take the blows of his weapons.",
+    "pa": "ਮੁਹ ਭਖ ਸਾਰ: ਮੂੰਹ ਉੱਤੇ ਲੋਹਾ ਖਾਣਾ; ਉਹ ਵੈਰੀ ਦੇ ਸਾਹਮਣੇ ਖੜ੍ਹ ਕੇ ਹਥਿਆਰਾਂ ਦੇ ਵਾਰ ਝੱਲਦੇ ਹਨ।",
+    "hi": "मुह भख सार: मुँहपर लोहा खाना; वे शत्रुके सामने खड़े होकर हथियारोंके वार झेलते हैं।",
+    "from": [
+     3
+    ],
+    "facts": [
+     {
+      "fact": "bhakh saar: eaters of iron, who bear the blows of weapons face to face",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 17 (Ang 3-4)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "they take the iron of the enemy's weapons on the face and do not turn their backs",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Japji Sahib, pauri 17 (tools/works/japji-sahib/commentary/pa/faridkot.json, p17)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "Moni: those who keep a vow of silence. Liv lai taar: holding the mind in one unbroken line, like a stretched string.",
+    "pa": "ਮੋਨਿ: ਚੁੱਪ ਰਹਿਣ ਦਾ ਵਰਤ ਰੱਖਣ ਵਾਲੇ ਸਾਧੂ। ਲਿਵ ਲਾਇ ਤਾਰ: ਮਨ ਨੂੰ ਇੱਕ ਤਣੀ ਹੋਈ ਤਾਰ ਵਾਂਗ ਲਗਾਤਾਰ ਜੋੜੀ ਰੱਖਣਾ।",
+    "hi": "मोनि: चुप रहनेका व्रत रखनेवाले साधु। लिव लाइ तार: मनको एक तनी हुई तारकी तरह लगातार जोड़े रखना।",
+    "from": [
+     4
+    ],
+    "facts": [
+     {
+      "fact": "moni: those who stay silent; liv lai taar: joining the mind without a break",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 17 (Ang 3-4)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "moni: those who practise silence",
+      "type": "commentary",
+      "source": "Santhya, pothi 1, Japji Sahib, pauri 17 (scriptures-data guru-granth-sahib/books/santhya/ocr/pothi-1.txt, lines 6276-6277)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "p18": [
+   {
+    "en": "Haramkhor: one who lives on what is haram (forbidden), on what belongs to others.",
+    "pa": "ਹਰਾਮਖੋਰ: ਜੋ ਹਰਾਮ ਦਾ, ਭਾਵ ਦੂਜਿਆਂ ਦਾ ਹੱਕ ਖਾਂਦਾ ਹੈ।",
+    "hi": "हरामखोर: जो हरामका, अर्थात् दूसरोंका हक खाता है।",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "haramkhor: one who eats others' goods",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 18 (Ang 4)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "Amar here is the Arabic amr, a command, not the word for immortal: they rule others by force, and in the end leave the world.",
+    "pa": "ਅਮਰ ਇੱਥੇ ਅਰਬੀ ਦਾ ਸ਼ਬਦ ਹੈ, ਮਤਲਬ ਹੁਕਮ; ‘ਨਾ ਮਰਨ ਵਾਲਾ’ ਨਹੀਂ। ਉਹ ਦੂਜਿਆਂ ਉੱਤੇ ਧੱਕੇ ਨਾਲ ਹੁਕਮ ਚਲਾਉਂਦੇ ਹਨ, ਅਤੇ ਅੰਤ ਵਿੱਚ ਦੁਨੀਆ ਤੋਂ ਤੁਰ ਜਾਂਦੇ ਹਨ।",
+    "hi": "अमर यहाँ अरबीका शब्द है, अर्थ हुक्म; ‘न मरनेवाला’ नहीं। वे दूसरोंपर जोरसे हुक्म चलाते हैं, और अन्तमें संसारसे चले जाते हैं।",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "amar: command; they command and oppress others and go from the world in the end",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 18 (Ang 4)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "amar is Arabic, a command, rule",
+      "type": "commentary",
+      "source": "Santhya, pothi 1, Japji Sahib, pauri 18 (scriptures-data guru-granth-sahib/books/santhya/ocr/pothi-1.txt, lines 6300)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "Malechh was the old word for foreigners and outsiders to Hindu ways. Here it is no people at all, but anyone of foul mind and conduct; mal, filth, is what is not fit to eat.",
+    "pa": "ਮਲੇਛ: ਪੁਰਾਣੇ ਸਮੇਂ ਵਿੱਚ ਪਰਦੇਸੀਆਂ ਅਤੇ ਹਿੰਦੂ ਰੀਤਾਂ ਤੋਂ ਬਾਹਰਲੇ ਲੋਕਾਂ ਨੂੰ ਕਹਿੰਦੇ ਸਨ। ਇੱਥੇ ਇਹ ਕੋਈ ਕੌਮ ਨਹੀਂ, ਸਗੋਂ ਮਾੜੀ ਸੋਚ ਅਤੇ ਮਾੜੇ ਕੰਮਾਂ ਵਾਲਾ ਬੰਦਾ ਹੈ। ਮਲੁ: ਮੈਲ, ਜੋ ਖਾਣ ਵਾਲੀ ਚੀਜ਼ ਨਹੀਂ।",
+    "hi": "मलेछ (म्लेच्छ): पुराने समयमें परदेसियों और हिन्दू रीतियोंसे बाहरके लोगोंको कहते थे। यहाँ यह कोई कौम नहीं, बल्कि बुरी सोच और बुरे कामोंवाला मनुष्य है। मलु: मैल, जो खानेकी वस्तु नहीं।",
+    "from": [
+     2
+    ],
+    "facts": [
+     {
+      "fact": "malechh: people of dirty, false understanding; mal: what should not be eaten",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 18 (Ang 4)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "malechh was said of foreigners and those outside Hindu religion; here it means people whose food, dealings and speech go against dharam",
+      "type": "commentary",
+      "source": "Santhya, pothi 1, Japji Sahib, pauri 18 (scriptures-data guru-granth-sahib/books/santhya/ocr/pothi-1.txt, lines 6309-6315)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "mleccha: a foreigner, one who does not follow Hindu ways; also a wicked man",
+      "type": "language",
+      "source": "Monier-Williams, mleccha",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "In humility the Guru calls himself lowly, and puts this line in place of the first of the closing lines. It is also read: Nanak tells the state of the lowly.",
+    "pa": "ਗੁਰੂ ਜੀ ਨਿਮਰਤਾ ਨਾਲ ਆਪਣੇ ਆਪ ਨੂੰ ਨੀਵਾਂ ਕਹਿੰਦੇ ਹਨ, ਅਤੇ ਅੰਤਲੀਆਂ ਚਾਰ ਤੁਕਾਂ ਵਿੱਚੋਂ ਪਹਿਲੀ ਦੀ ਥਾਂ ਇਹ ਤੁਕ ਰੱਖਦੇ ਹਨ। ਇਸ ਦਾ ਅਰਥ ਇਉਂ ਵੀ ਕਰਦੇ ਹਨ: ਨਾਨਕ ਨੀਵੇਂ ਲੋਕਾਂ ਦਾ ਹਾਲ ਦੱਸਦਾ ਹੈ।",
+    "hi": "गुरुजी नम्रतासे अपनेको नीचा कहते हैं, और अन्तकी चार पंक्तियोंमेंसे पहलीके स्थानपर यह पंक्ति रखते हैं। इसका अर्थ यों भी करते हैं: नानक नीचे लोगोंका हाल बताता है।",
+    "from": [
+     3
+    ],
+    "facts": [
+     {
+      "fact": "nanaku is the subject and nichu describes him: poor Nanak offers this thought",
+      "type": "commentary",
+      "source": "Darpan, Japji Sahib, pauri 18 (Ang 4)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "I, the lowly servant, have said this; or, this is the account of the lowly",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Japji Sahib, pauri 18 (tools/works/japji-sahib/commentary/pa/faridkot.json, p18)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the line stands where pauris 16, 17 and 19 have ਕੁਦਰਤਿ ਕਵਣ ਕਹਾ ਵੀਚਾਰੁ",
+      "type": "scripture",
+      "source": "japji-sahib p16-p19",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ]
+ },
+ "dropped": {},
+ "meaning_fixes": [],
+ "new_shared": {},
+ "shared_hi": {},
+ "checked": true,
+ "applied": true
+}

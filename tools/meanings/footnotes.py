@@ -23,15 +23,19 @@ To correct one, change it there (a shared note once, for every verse) and run `a
 import json, os, re, sys, unicodedata
 HERE = os.path.dirname(os.path.abspath(__file__)); REPO = os.path.dirname(os.path.dirname(HERE))
 sys.path.insert(0, os.path.join(REPO, 'tools')); import jsonio
+GURBANI = ('guru-granth-sahib', 'japji-sahib', 'sukhmani-sahib')   # one set of shared notes, the Granth's; a bani's Hindi of a note is in it too ("hi")
 def use(work='guru-granth-sahib', commentary=False):
     """The work, and which of its records: every command after this is about it."""
     global WID, W, F, CM, LANGS, B2
     WID, CM = work, commentary; W = os.path.join(REPO, 'tools', 'works', work); F = os.path.join(W, 'commentary-record' if CM else 'footnotes')
-    B2 = 'pa' if os.path.isdir(os.path.join(W, 'meanings', 'pa')) and not os.path.exists(os.path.join(W, 'meanings', 'hi', 'scriptures.json')) else 'hi'; LANGS = ('en', B2)
+    have = [l for l in ('pa', 'hi') if os.path.exists(os.path.join(W, 'meanings', l, 'scriptures.json'))]   # a bani with a work of its own (Japji, Sukhmani) has both
+    B2 = have[0] if have else 'hi'; LANGS = ('en', *(have or ['hi']))
+    if CM and WID in GURBANI: LANGS = ('en', 'pa')   # a commentary on Gurbani is in Punjabi and English (the owner)
 use()
 OTHER = {'pa': ('\u0900-\u0963\u0966-\u097f', 'Devanagari'), 'hi': ('\u0a00-\u0a7f', 'Gurmukhi'), 'en': ('\u0900-\u097f\u0a00-\u0a7f', 'Indian letters')}
-CM_HEAD = {'hi': {'title': {'hi': 'व्याख्या — शास्त्र', 'en': 'Commentary in Hindi — Scriptures'}, 'order': 1},
-           'en': {'title': {'hi': 'अंग्रेज़ी व्याख्या — शास्त्र', 'en': 'Commentary in English — Scriptures'}, 'order': 2}}
+CM_HEAD = {'pa': {'title': {'hi': 'व्याख्या — शास्त्र', 'en': 'Commentary — Scriptures'}, 'order': 1},
+           'hi': {'title': {'hi': 'व्याख्या — शास्त्र', 'en': 'Commentary — Scriptures'}, 'order': 1},
+           'en': {'title': {'hi': 'व्याख्या — शास्त्र', 'en': 'Commentary — Scriptures'}, 'order': 2}}
 CM_ABOUT = ("Our commentary, written for this library from the traditional commentaries, each named where its reading is given: made by tools/meanings/footnotes.py -c "
             "from commentary-record/, which holds the facts and the source of each.")
 TYPES = ('scripture', 'commentary', 'history', 'tradition', 'language')
@@ -59,7 +63,8 @@ def mpath(l): return os.path.join(W, 'meanings', l, 'scriptures.json')
 def cpath(l): return os.path.join(W, 'commentary', l, 'scriptures.json')
 def bpath(n): return os.path.join(F, f'{int(n):02d}.json')
 def batches(): return load(os.path.join(F, 'batches.json'))
-def shared(): p = os.path.join(F, 'shared.json'); return load(p) if os.path.exists(p) else {}
+def spath(): return os.path.join(REPO, 'tools', 'works', 'guru-granth-sahib', 'footnotes', 'shared.json') if WID in GURBANI and not CM else os.path.join(F, 'shared.json')
+def shared(): return load(spath()) if os.path.exists(spath()) else {}
 def lines(v): return [v] if isinstance(v, str) else v
 def words(v): return len(' '.join(x or '' for x in lines(v)).split())
 
@@ -76,6 +81,8 @@ def verse(k, E, P, gur=None):
     s += [f'{i}. {x}' for i, x in enumerate(lines(E['m'][k])) if x]
     if gur is not None: s += [f'{i}. {x}' for i, x in enumerate(lines(P['m'].get(k, []))) if x]
     for i, (a, b) in enumerate(zip(E.get('footnotes', {}).get(k, []), P.get('footnotes', {}).get(k, []))): s += [f'  NOTE {i} en: {a}', f'  NOTE {i} {B2}: {b}']
+    for l in LANGS[2:]:
+        H = load(mpath(l)); s += [f'  {l.upper()} ' + ' / '.join(x or '' for x in lines(H['m'].get(k, [])))] + [f'  NOTE {i} {l}: {x}' for i, x in enumerate(H.get('footnotes', {}).get(k, []))]
     for l in LANGS:
         if os.path.exists(cpath(l)):
             t = load(cpath(l))['m'].get(k)
@@ -105,16 +112,18 @@ def check(n, final=False, quiet=False):
             at = f'{k}[{i}]'
             if 'key' in x:
                 if x['key'] not in sh: bad.append(f'{at}: no shared note {x["key"]}')
+                elif any(not sh[x['key']].get(l) and not d.get('shared_hi', {}).get(x['key']) for l in LANGS): bad.append(f'{at}: the shared note {x["key"]} has no Hindi (write it in "shared_hi")')
                 if x['key'] in seen: bad.append(f'{at}: {x["key"]} twice')
                 seen.add(x['key']); continue
             for l in LANGS:
                 t = x.get(l, '')
                 if not t.strip(): bad.append(f'{at}: no {l}')
                 if unicodedata.normalize('NFC', t) != t: bad.append(f'{at}: {l} not NFC')
-                if (l != 'en' or WID != 'guru-granth-sahib') and re.search(f'[{OTHER[l][0]}]', t): bad.append(f'{at}: {OTHER[l][1]} in {l}')
+                if WID not in GURBANI[1:] and (l != 'en' or WID != 'guru-granth-sahib') and re.search(f'[{OTHER[l][0]}]', t): bad.append(f'{at}: {OTHER[l][1]} in {l}')
                 if len(t.split()) > (260 if CM else 75): warn.append(f'{at}: {l} is {len(t.split())} words')
-            if B2 == 'hi' and hindi(x.get('hi', '')) != x.get('hi', ''): bad.append(f'{at}: Hindi spelling (run tidy)')
-            if x.get(B2) and x[B2][-1] not in '।)?!': bad.append(f'{at}: {B2} does not end with ।')
+            if 'hi' in LANGS and hindi(x.get('hi', '')) != x.get('hi', ''): bad.append(f'{at}: Hindi spelling (run tidy)')
+            for l in LANGS[1:]:
+                if x.get(l) and x[l][-1] not in '।)?!': bad.append(f'{at}: {l} does not end with ।')
             warn += [f'{at}: {h} → {e}' for h, e in HARD.items() if h in x.get('pa', '')]
             if not x.get('facts'): bad.append(f'{at}: no facts')
             for f in x.get('facts', []):
@@ -131,7 +140,7 @@ def check(n, final=False, quiet=False):
             old = len(E.get('footnotes', {}).get(k, [])); got = {j for x in d['notes'].get(k, []) for j in x.get('from', [])} | {x['from'] for x in d.get('dropped', {}).get(k, [])}
             if set(range(old)) - got: bad.append(f'{k}: present footnote(s) {sorted(set(range(old)) - got)} neither kept nor dropped')
         for x in d.get('meaning_fixes', []):
-            m = {'en': E, B2: P}.get(x.get('lang'), E)['m'].get(x.get('id'))
+            m = ({'en': E, B2: P}.get(x.get('lang')) or load(mpath(x.get('lang', 'en'))))['m'].get(x.get('id'))
             if not m or not 0 <= x['line'] < len(m) or m[x['line']] != x['now']: bad.append(f'meaning fix {x.get("id")} line {x.get("line")}: "now" is not the line there')
     if final and not d.get('checked'): bad.append('not marked checked')
     if not quiet:
@@ -142,7 +151,7 @@ def check(n, final=False, quiet=False):
 
 def tidy(n):
     """A batch's Hindi in the spelling of our meanings."""
-    for p in [bpath(n)] + ([os.path.join(F, 'shared.json')] if os.path.exists(os.path.join(F, 'shared.json')) else []):
+    for p in [bpath(n)] + ([spath()] if os.path.exists(spath()) else []):
         d = load(p); k = 0
         for x in list(d.values()) if 'notes' not in d else [x for v in d['notes'].values() for x in v] + list(d.get('new_shared', {}).values()):
             if 'hi' in x and hindi(x['hi']) != x['hi']: x['hi'] = hindi(x['hi']); k += 1
@@ -201,7 +210,7 @@ def status():
     for s, v in row.items(): print(f'{s}: {len(v)}: ' + ', '.join(v))
 
 def find(w):
-    for p in [os.path.join(F, 'shared.json')] + [bpath(n) for n in batches() if os.path.exists(bpath(n))]:
+    for p in [spath()] + [bpath(n) for n in batches() if os.path.exists(bpath(n))]:
         d = load(p); it = d.items() if 'notes' not in d else [(k, x) for k, v in d['notes'].items() for x in v if 'key' not in x]
         for k, x in it:
             if w.lower() in json.dumps(x, ensure_ascii=False).lower(): print(os.path.basename(p), k, '|', x['en'], '|', '; '.join(f['source'] for f in x['facts']))
