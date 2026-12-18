@@ -276,7 +276,7 @@ def fixed_texts():
     strs = json.load(open(os.path.join(HERE, 'strings.json'), encoding='utf-8'))['strings']
     named = set(re.findall(r"\b(?:ST|STN|SP)\(\s*'([^']+)'", app)) | set(re.findall(r'data-s(?:-ph|-aria)?="([^"]+)"', tpl))
     check('every key app.js and the template name is in strings.json', named <= set(strs), str(sorted(named - set(strs))[:5]))
-    check('every string has Hindi and English', all(v.get('hi') and v.get('en') for v in strs.values()), str([k for k, v in strs.items() if not (v.get('hi') and v.get('en'))][:5]))
+    check('every string has Hindi, English and Punjabi', all(v.get('hi') and v.get('en') and v.get('pa') for v in strs.values()), str([k for k, v in strs.items() if not (v.get('hi') and v.get('en') and v.get('pa'))][:5]))
 
 def notes_and_commentaries():
     """docs/HOW-TO.md, "Write footnotes or a commentary": they are made from the work's footnotes/ or commentary-record/ (each note with

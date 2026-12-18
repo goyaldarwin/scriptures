@@ -1865,8 +1865,8 @@ async def main():
         hs2 = await ev("""(async () => { await openWork('sannyasa-suktam', true); openReader('k', 0); await new Promise(r => setTimeout(r, 500));
             const f = [...document.fonts].filter(x => x.family.replace(/['"]/g, '') === 'NSDev' && x.unicodeRange.includes('U+900')).map(x => x.sizeAdjust);
             const g = [...document.fonts].filter(x => x.family.replace(/['"]/g, '') === 'NSDevR' && x.unicodeRange.includes('U+900')).map(x => x.sizeAdjust), fam = q => { const e = document.querySelector(q); return e ? getComputedStyle(e).fontFamily.replace(/['"]/g, '').split(',')[0].trim() : ''; };
-            return [f.length > 0 && f.every(a => a === '120%'), fam('#rBody .vtext'), g.length > 0 && g.every(a => a === '110%'), fam('#pages'), fam('#sheet'), fam('body')]; })()""")
-        check('beside a verse Hindi and Punjabi are drawn 10% larger (NSDevR, 110%), everywhere else 20% (NSDev)', hs2[2] and hs2[3] == 'NSDevR' and hs2[4] == hs2[5] == 'NSDev', hs2)
+            const sheets = fam('#sheet'); wordSheet(document.querySelector('#rBody .vtext .w').textContent); const ws = fam('#sheetBody'); closeSheet(); return [f.length > 0 && f.every(a => a === '120%'), fam('#rBody .vtext'), g.length > 0 && g.every(a => a === '110%'), fam('#pages'), sheets, fam('body'), ws]; })()""")
+        check('beside a verse Hindi and Punjabi are drawn 10% larger (NSDevR, 110%), and on a tapped word\'s sheet, everywhere else 20% (NSDev)', hs2[2] and hs2[3] == 'NSDevR' and hs2[4] == hs2[5] == 'NSDev' and hs2[6] == 'NSDevR', hs2)
         check('Hindi drawn 20% larger (NSDev Devanagari size-adjust 120%); the verse keeps its size (Vedic or NSDevV first)', hs2[0] and hs2[1] in ('Vedic', 'NSDevV'), hs2)
         # a screen reader's labels follow the interface language (the owner: one interface language at a time): none in
         # Devanagari with the interface in English (the headers, the player, the reader and its verse buttons), the header's in Hindi in Hindi

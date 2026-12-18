@@ -237,7 +237,8 @@ window.addEventListener('popstate', e => { if ($('#sheet').classList.contains('o
 function onView(id){ if (PL.on) pSub(); backPill();   /* “Back to …” belongs to the reader of the work open: drawn again (or hidden) on every screen */ if (id === 'library') renderLibrary(); if (id === 'home') renderHome(); if (id === 'bookmarks') renderBookmarks(); if (id === 'settings'){ SETSEC = 'dr'; renderSettings(); } if (id === 'downloads') renderDownloads(); if (id === 'vidhi') renderVidhi(); wake(id === 'reader'); if (id === 'search') setTimeout(() => $('#q').focus(), 50); }
 $$('[data-back]').forEach(b => b.onclick = back);
 $$('[data-go]').forEach(b => b.onclick = () => show(b.dataset.go));
-function openSheet(html){ $('#sheetBody').innerHTML = html; $$('#sheetBody [data-tour]').forEach(b => b.onclick = () => { closeSheet(); startTour(); }); $('#sheet').classList.add('on'); $('#scrim').classList.add('on'); $('#sheet').scrollTop = 0; }
+function openSheet(html, beside){ $('#sheetBody').innerHTML = html; $('#sheetBody').classList.toggle('beside', !!beside);   // beside: Punjabi or Hindi read next to English, drawn as beside a verse (10%)
+  $$('#sheetBody [data-tour]').forEach(b => b.onclick = () => { closeSheet(); startTour(); }); $('#sheet').classList.add('on'); $('#scrim').classList.add('on'); $('#sheet').scrollTop = 0; }
 // the drawer closes by dragging it down (from its handle, or anywhere once it is scrolled to the top), as its handle suggests
 (function(){ const sh = $('#sheet'); let y0 = null, dy = 0;
   sh.addEventListener('touchstart', e => { const fromGrab = !!e.target.closest('.grab'); if (!fromGrab && sh.scrollTop > 0) { y0 = null; return; } y0 = e.touches[0].clientY; dy = 0; }, {passive: true});
@@ -451,20 +452,21 @@ const EDITS = false;
 const GRAMMAR = false;
 function wordSheet(raw, alt, lang){
   const w = cleanWord(raw); if (!w) return; const g = (alt && alt[w]) || lookup(raw, lang);
-  const ln = g && !g.none && g.lang && LANGS[g.lang] ? ' <span class="wlang">(' + esc(TT(LANGS[g.lang].name)) + ')</span>' : '';
+  const ln = g && !g.none && g.lang && LANGS[g.lang] ? ' <span class="wlang">(' + esc(TT(LANGS[g.lang].name).replace(/ \(.*\)$/, '')) + ')</span>' : '';
   let h = '<div class="shead"><h2>' + esc(w) + ln + '</h2></div>';   // the word and its language stay on top, the details scroll (the owner)
   if (g && !g.none){
     if (g.possible) h += '<p class="small muted">' + ST('word_possible_root') + '<b>' + esc(g.possible) + '</b></p>';
     const row = (k, v, c) => '<dt>' + k + '</dt><dd' + (c ? ' class="' + c + '"' : '') + '>' + v + '</dd>';
     // a word's meaning only in the languages the work has meanings in (the owner: no Hindi in the Granth, whose meanings are Punjabi and English)
+    const roots = (g.r || '').split(' / '), root = roots.every(x => x === roots[0]) ? roots[0] : g.r;   // a root per sense; the same one for every sense is said once
     const mk = l => !W || !W.sources || ((W.sources[l] || []).length > 0);
     h += '<dl class="kv">' + (g.p && g.p.length ? row(ST('word_part'), g.p.map(x => '<b>' + esc(x[0]) + '</b> (' + esc(x[1]) + ')').join(' + ')) : '')
       + (g.pa && mk('pa') ? row(ST('word_punjabi'), esc(g.pa), 'gur') : '') + (g.hi && mk('hi') ? row(ST('word_hindi'), esc(g.hi)) : '') + (g.en ? row(ST('word_english'), esc(g.en), 'lat') : '')
-      + (g.r && g.r !== w ? row(ST('word_root'), esc(g.r)) : '') + (GRAMMAR && g.g ? row(ST('word_grammar'), esc(g.g)) : '') + '</dl>';
+      + (root && root !== w ? row(ST('word_root'), esc(root)) : '') + (GRAMMAR && g.g ? row(ST('word_grammar'), esc(g.g)) : '') + '</dl>';
   }
   else h += '<p class="small muted">' + ST('word_no_meaning') + '</p>';
   if (EDITS) h += '<div class="acts"><button class="btn small ghost" id="gEdit">' + (g && !g.none ? ST('word_edit_meaning') : ST('word_add_meaning')) + '</button></div>';
-  openSheet(h); if ($('#gEdit')) $('#gEdit').onclick = () => glossEdit(w, lang || W.lang);
+  openSheet(h, true); if ($('#gEdit')) $('#gEdit').onclick = () => glossEdit(w, lang || W.lang);
 }
 function glossEdit(w, lang){
   const me = ME(), key = lang + ':' + w, cur = me.gloss[key] || {}, base = dictEntry(lang, w) || {};
@@ -750,7 +752,7 @@ function bookHTML(html, lang){
   return html.replace(re, (m, ...g) => '<button class="bk" data-bk="' + l[g.slice(0, l.length).findIndex(x => x)][0] + '" data-ml="' + lang + '"><svg><use href="#i-book"/></svg>' + m + '</button>');
 }
 function bookSheet(id, lang){ const b = (BOOKS.books || {})[id], L = (BOOKS.labels || {})[lang]; if (!b || !L) return;
-  openSheet('<div class="bksh ' + (lang === 'en' ? 'lat' : 'gur') + '" lang="' + lang + '"><div class="shead"><h2>' + esc(b.title[lang]) + '</h2></div><p>' + esc(b.about[lang]) + '</p><dl class="kv"><dt>' + L.by + '</dt><dd>' + esc(b.by[lang]) + '</dd><dt>' + L.when + '</dt><dd>' + esc(b.when[lang]) + '</dd></dl></div>'); }
+  openSheet('<div class="bksh ' + (lang === 'en' ? 'lat' : 'gur') + '" lang="' + lang + '"><div class="shead"><h2>' + esc(b.title[lang]) + '</h2></div><p>' + esc(b.about[lang]) + '</p><dl class="kv"><dt>' + L.by + '</dt><dd>' + esc(b.by[lang]) + '</dd><dt>' + L.when + '</dt><dd>' + esc(b.when[lang]) + '</dd></dl></div>', true); }
 const hasNotes = () => !!W && Object.values(W.sources || {}).some(l => l.some(s => s.footnotes));
 // a meaning given line by line ("p"; work.json → sources → lines): only then has "Meaning per line" anything to do
 const hasLines = () => !!W && Object.entries(W.sources || {}).some(([k, l]) => k !== 'cm' && l.some(s => s.lines));   // a commentary line by line is always shown so
@@ -2112,12 +2114,13 @@ function renderLibrary(){
   const cr = $('#libCrumbs'); cr.innerHTML = libPath.length ? crumbs : '<button class="ib" id="shelvesBtn" aria-label="' + esc(ST('library_shelf_button')) + '"><svg><use href="#i-shelves"/></svg></button>';
   if ($('#shelvesBtn')) $('#shelvesBtn').onclick = shelvesSheet;
   // too long for the header: shorten to Library › … › parent › this shelf, then Library › … › this shelf, then … › this shelf;
-  // “…” lists every level
-  if (libPath.length > 1 && cr.scrollWidth > cr.clientWidth + 1){
+  // “…” lists every level; last, ‹ (the shelf above) and this shelf
+  if (libPath.length && cr.scrollWidth > cr.clientWidth + 1){
     const names = []; let m = {children: LIB}; libPath.forEach(id => { m = m.children.find(x => x.id === id); names.push(TT(m.title)); });
     const L = libPath.length, lib = '<button data-lp="-1">' + ST('library_title') + '</button><span class="sep">›</span>', more = '<button class="crMore">…</button><span class="sep">›</span>', cur = '<span class="cur">' + esc(names[L - 1]) + '</span>';
     const par = L > 1 ? '<button data-lp="' + (L - 2) + '">' + esc(names[L - 2]) + '</button><span class="sep">›</span>' : '';
-    for (const v of [lib + (L > 2 ? more : '') + par + cur, lib + more + cur, more + cur]){ cr.innerHTML = v; if (cr.scrollWidth <= cr.clientWidth + 1) break; }
+    const up = '<button data-lp="' + (L - 2) + '" aria-label="' + esc(L > 1 ? names[L - 2] : ST('library_title')) + '">‹</button>' + cur;
+    for (const v of (L > 1 ? [lib + (L > 2 ? more : '') + par + cur, lib + more + cur, more + cur] : []).concat(up)){ cr.innerHTML = v; if (cr.scrollWidth <= cr.clientWidth + 1) break; }
     $$('#libCrumbs .crMore').forEach(b => b.onclick = () => { openSheet('<div class="menu"><button data-lpj="-1">' + ST('library_title') + '</button>' + names.slice(0, -1).map((nm, j) => '<button data-lpj="' + j + '">' + '&nbsp;'.repeat((j + 1) * 3) + esc(nm) + '</button>').join('') + '</div>'); $$('#sheetBody [data-lpj]').forEach(x => x.onclick = () => { closeSheet(); libPath = libPath.slice(0, +x.dataset.lpj + 1); pushNav(snap('library'), ''); renderLibrary(); window.scrollTo(0, 0); }); });
   }
   cr.scrollLeft = 1e5;   // if it still does not fit, the end (the shelf you are on) shows
