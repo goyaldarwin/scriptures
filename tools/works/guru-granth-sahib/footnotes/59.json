@@ -1,0 +1,450 @@
+{
+ "notes": {
+  "1285.7": [
+   {
+    "pa": "ਮਲਾਰ ਮੀਂਹਾਂ ਦੀ ਰੁੱਤ ਦਾ ਰਾਗ ਹੈ। ਲੋਕ ਮੰਨਦੇ ਸਨ ਕਿ ਇਹ ਰਾਗ ਗਾਉਣ ਨਾਲ ਘਟਾ ਆਉਂਦੀ ਅਤੇ ਮੀਂਹ ਪੈਂਦਾ ਹੈ।",
+    "en": "Malar is the raag of the rainy season. It was believed that singing it brings the clouds and makes the rain fall.",
+    "facts": [
+     {
+      "fact": "Malar (Malhar) is associated with the rains and sung in the rainy season",
+      "type": "history",
+      "source": "https://www.thesikhencyclopedia.com/var-malar-kl-mahalla-i ; https://en.wikipedia.org/wiki/Malhar",
+      "check": null
+     },
+     {
+      "fact": "the common belief is that clouds gather and rain falls when Malar is sung",
+      "type": "commentary",
+      "source": "Darpan, Ang 1285, on ਮਲਾਰ ਰਾਗੁ ਜੋ ਕਰਹਿ (darpan.txt lines 160223-160224); the same legend at https://en.wikipedia.org/wiki/Malhar",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "kalyug"
+   }
+  ],
+  "1285.8": [
+   {
+    "key": "indra"
+   }
+  ],
+  "1286.2": [
+   {
+    "pa": "ਕੁੱਲਾ (ਕੁਲਹ): ਉਹ ਟੋਪੀ ਜੋ ਪੀਰ ਆਪਣੇ ਚੇਲੇ ਨੂੰ ਆਪਣੀ ਗੱਦੀ ਉੱਤੇ ਬਿਠਾਉਣ ਵੇਲੇ ਦਿੰਦਾ ਸੀ।",
+    "en": "Kulah: the cap a pir gave a disciple when he made him his successor.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the cap a murshid gives a disciple when seating him in his own place",
+      "type": "commentary",
+      "source": "Darpan, Ang 1286, on ਕੁਲਹ",
+      "check": null
+     }
+    ]
+   },
+   {
+    "pa": "ਹਾੜੀ ਅਤੇ ਸਾਉਣੀ: ਕਿਸਾਨ ਦੇ ਸਾਲ ਦੀਆਂ ਦੋ ਫ਼ਸਲਾਂ। ਹਾੜੀ ਗਰਮੀਆਂ ਦੇ ਸ਼ੁਰੂ ਵਿੱਚ ਵੱਢੀ ਜਾਂਦੀ ਹੈ, ਸਾਉਣੀ ਮੀਂਹਾਂ ਵਿੱਚ ਬੀਜੀ ਜਾਂਦੀ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ਪੀਰ ਇਹਨਾਂ ਫ਼ਸਲਾਂ ਵੇਲੇ ਚੇਲਿਆਂ ਤੋਂ ਭੇਟਾ ਲੈਣ ਜਾਂਦੇ ਸਨ।",
+    "en": "The crops of Harh and Sawan (Harhi and Sauni): the two crops of the farmer's year. Harhi is reaped as the summer begins; Sauni is sown in the rains. By the Darpan, pirs went to their disciples at these harvests to collect offerings.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "pirs go to their disciples at the Harhi and Sauni harvests to take offerings",
+      "type": "commentary",
+      "source": "Darpan, Ang 1286, note on ਫਸਲਿ ਅਹਾੜੀ",
+      "check": null
+     },
+     {
+      "fact": "the winter-sown (rabi, Harhi) crop is reaped from April or May; the kharif (Sauni) crop is sown with the rains",
+      "type": "history",
+      "source": "Karnal District Gazetteer, Part A, ch. II (the two harvests are named sawani, the kharif, and sarhi, the rabi, with their times): https://cdnbbsr.s3waas.gov.in/s3d79c6256b9bdac53a55801a066b70da3/uploads/2020/10/2020101523.pdf ; https://en.wikipedia.org/wiki/Rabi_crop",
+      "check": null
+     },
+     {
+      "fact": "Sauni is the kharif crop, such as rice and maize",
+      "type": "commentary",
+      "source": "Darpan, darpan.txt line 138883 (ਮੁੰਜੀ ਮਕਈ ਆਦਿਕ ਸਾਵਣੀ ਦਾ ਫ਼ਸਲ)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "1286.4": [
+   {
+    "key": "dhadhi"
+   }
+  ],
+  "1288.1": [
+   {
+    "key": "kalyug"
+   }
+  ],
+  "1288.2": [
+   {
+    "pa": "ਸ਼ਿਕਾਰੀ ਹਿਰਨ ਅਤੇ ਬਾਜ਼ ਪਾਲ ਕੇ ਸਿਖਾਉਂਦੇ ਸਨ, ਅਤੇ ਉਹਨਾਂ ਰਾਹੀਂ ਹੋਰ ਹਿਰਨਾਂ ਤੇ ਪੰਛੀਆਂ ਨੂੰ ਫੜਦੇ ਸਨ। ਇਸੇ ਤਰ੍ਹਾਂ ਹਾਕਮ ਆਪਣੇ ਹੀ ਲੋਕਾਂ ਨੂੰ ਫਸਾਉਂਦੇ ਸਨ।",
+    "en": "Hunters kept and trained deer and hawks, and used them to catch other deer and birds. In the same way the officials preyed on their own people.",
+    "facts": [
+     {
+      "fact": "people keep and train deer and hawks and through them catch other deer and birds; officials likewise prey on their fellow men",
+      "type": "commentary",
+      "source": "Darpan, Ang 1288, note on ਏਨ੍ਹਾ ਪੜਿਆ ਨਾਉ, and its essay on this salok (darpan.txt line 172584)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "1289.4": [
+   {
+    "key": "kurukshetra-meat"
+   }
+  ],
+  "1289.5": [
+   {
+    "key": "kurukshetra-meat"
+   },
+   {
+    "pa": "ਨੱਕ ਫੜਨਾ: ਦਰਪਣ ਅਨੁਸਾਰ ਉਹ ਮਾਸ ਦੀ ਬੋ ਤੋਂ ਨੱਕ ਬੰਦ ਕਰ ਲੈਂਦੇ ਹਨ; ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਇਹ ਪੂਜਾ-ਪਾਠ ਵੇਲੇ ਨੱਕ ਫੜਨ ਦੀ ਰੀਤ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ਰਾਤ ਨੂੰ ਬੰਦੇ ਖਾਣਾ ਹੈ ਲੁਕ ਕੇ ਲੋਕਾਂ ਦਾ ਲਹੂ ਪੀਣ ਦੀਆਂ ਸੋਚਾਂ ਸੋਚਣੀਆਂ।",
+    "en": "Holding the nose: by the Darpan, they shut their noses at the smell of meat; by the Faridkot Teeka, it is the custom of holding the nose while praying. By the Darpan, to devour men at night is to plot in secret to suck people's blood.",
+    "facts": [
+     {
+      "fact": "they close their noses at the smell of meat; by night they scheme in secret to drink men's blood",
+      "type": "commentary",
+      "source": "Darpan, Ang 1289-1290, on ਨਕੁ ਪਕੜਹਿ and ਮਾਣਸ ਖਾਣੇ",
+      "check": null
+     },
+     {
+      "fact": "they hold the nose while offering water (tarpan) or reciting the Gayatri",
+      "type": "commentary",
+      "source": "Faridkot Teeka on ਮਾਸੁ ਛੋਡਿ ਬੈਸਿ ਨਕੁ ਪਕੜਹਿ (after faridkot.txt line 152896)",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "kateb"
+   }
+  ],
+  "1291.1": [
+   {
+    "key": "five-sounds",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "sukhmana",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "inverted-lotus"
+   },
+   {
+    "pa": "ਅਜਪਾ ਜਾਪ: ਮੰਤਰ ਦਾ ਉਹ ਜਾਪ ਜੋ ਬੁੱਲ੍ਹ ਹਿਲਾਏ ਬਿਨਾਂ ਹਰ ਸਾਹ ਨਾਲ ਆਪੇ ਚੱਲਦਾ ਰਹਿੰਦਾ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ। ਇਸ ਦਾ ਮੰਤਰ 'ਸੋਹੰ' (ਉਹ ਮੈਂ ਹਾਂ) ਹੈ।",
+    "en": "Ajapa jap: a way of repeating a mantra, held to go on by itself with every breath, without moving the lips. Its mantra is 'soham' (I am he).",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "ajapa jap is repetition done without saying the words",
+      "type": "commentary",
+      "source": "Darpan, Ang 840, on ਅਜਪਾ ਜਾਪੁ; Faridkot Teeka on the same line",
+      "check": null
+     },
+     {
+      "fact": "here too the ajapa jap is soham",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 1291, on ਅਜਪਾ ਜਾਪੁ ਨ ਵੀਸਰੈ (faridkot.txt line 153064)",
+      "check": null
+     },
+     {
+      "fact": "it goes on by itself with the breath",
+      "type": "history",
+      "source": "https://www.hindupedia.com/en/Ajapa-japa (as checked at 840.5)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "1291.3": [
+   {
+    "pa": "ਇਹ ਵਾਰ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੀ ਹੈ। 'ਨਵੀਂ ਪਉੜੀ' ਉਹ ਹੈ ਜੋ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੇ ਆਪ ਲਿਖ ਕੇ ਇਸ ਵਿੱਚ ਜੋੜੀ। ਇਸ ਵਾਰ ਦੀਆਂ ਬਾਕੀ ਸਾਰੀਆਂ ਪਉੜੀਆਂ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੀਆਂ ਹਨ।",
+    "en": "This vaar is Guru Nanak Dev Ji's. The 'new pauri' is one that Guru Arjan Dev Ji wrote and added to it; all its other pauris are by Guru Nanak Dev Ji.",
+    "facts": [
+     {
+      "fact": "Guru Nanak's pauris are twenty-seven; Guru Arjan added this one as new",
+      "type": "commentary",
+      "source": "Darpan, Ang 1291, note on ਪਉੜੀ ਨਵੀ ਮਃ ੫; Faridkot Teeka on the same heading (faridkot.txt line 153113)",
+      "check": null
+     },
+     {
+      "fact": "all the pauris but the twenty-seventh are Guru Nanak's, and that one is Guru Arjan's",
+      "type": "history",
+      "source": "https://www.thesikhencyclopedia.com/var-malar-kl-mahalla-i",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "1291.6": [
+   {
+    "key": "sudh",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1292.1": [
+   {
+    "key": "narhari",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "chitr-gupt",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "heavenly-beings"
+   },
+   {
+    "pa": "ਪੁਰਾਣਾਂ ਦੀ ਕਥਾ ਵਿੱਚ ਵਿਸ਼ਨੂੰ ਨੇ ਕੱਛੂ ਬਣ ਕੇ ਆਪਣੀ ਪਿੱਠ ਉੱਤੇ ਉਹ ਪਹਾੜ ਚੁੱਕਿਆ ਜਿਸ ਨਾਲ ਸਮੁੰਦਰ ਰਿੜਕਿਆ ਗਿਆ। ਬਾਸਕ ਨਾਗਾਂ ਦਾ ਰਾਜਾ ਹੈ; ਦਰਪਣ ਇੱਥੇ ਇਸ ਨੂੰ ਸ਼ੇਸ਼ਨਾਗ ਕਹਿੰਦਾ ਹੈ।",
+    "en": "In the Puranas' story Vishnu became a tortoise and held up on his back the mountain with which the ocean was churned. Basak is the king of the snakes; the Darpan takes him here as Sheshnag.",
+    "facts": [
+     {
+      "fact": "Vishnu as the tortoise bore the mountain with which the ocean was churned",
+      "type": "scripture",
+      "source": "bhagavata-purana 8.5.10, 8.7.8-8.7.10; Darpan, Ang 1292, on ਕੂਰਮਾ",
+      "check": null
+     },
+     {
+      "fact": "the thousand-hooded Basak here is Sheshnag",
+      "type": "commentary",
+      "source": "Darpan, Ang 1292, on ਬਾਸਕੁ",
+      "check": null
+     },
+     {
+      "fact": "Vasuki is the king of the snakes",
+      "type": "scripture",
+      "source": "bhagavata-purana 8.7.2, 11.16.18",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "eighteen-loads",
+    "from": [
+     0
+    ]
+   },
+   {
+    "pa": "ਪੁਰਾਣਾਂ ਦੀ ਕਥਾ ਹੈ ਕਿ ਗੰਗਾ ਵਿਸ਼ਨੂੰ ਦੇ ਪੈਰ ਤੋਂ ਨਿਕਲੀ: ਉਸ ਦੇ ਅੰਗੂਠੇ ਦੇ ਨਹੁੰ ਨਾਲ ਬ੍ਰਹਿਮੰਡ ਦੀ ਛੱਤ ਵਿੱਚ ਛੇਕ ਹੋਇਆ, ਅਤੇ ਉੱਥੋਂ ਪਾਣੀ ਵਗ ਪਿਆ।",
+    "en": "In the Puranas' story the Ganga came from Vishnu's foot: the nail of his big toe made a hole in the roof of the universe, and the water flowed in through it.",
+    "facts": [
+     {
+      "fact": "the nail of Vishnu's big toe cracked the shell of the cosmic egg and the stream that flowed in is the Ganga",
+      "type": "scripture",
+      "source": "bhagavata-purana 5.17.1",
+      "check": null
+     }
+    ]
+   },
+   {
+    "pa": "ਅਰਜਨ ਮਹਾਭਾਰਤ ਦਾ ਸੂਰਮਾ ਹੈ, ਜਿਸ ਦਾ ਰੱਥ ਕ੍ਰਿਸ਼ਨ ਜੀ ਨੇ ਚਲਾਇਆ। ਧ੍ਰੂ, ਪ੍ਰਹਿਲਾਦ ਅਤੇ ਅੰਬਰੀਕ ਪੁਰਾਣਾਂ ਦੇ ਮਸ਼ਹੂਰ ਭਗਤ ਹਨ, ਨਾਰਦ ਰਿਸ਼ੀ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ਨੇਜਾ ਵੀ ਇੱਕ ਰਿਸ਼ੀ ਦਾ ਨਾਂ ਹੈ।",
+    "en": "Arjun is the hero of the Mahabharata whose chariot Krishna drove. Dhru, Prahlad and Ambrik are famous devotees of the Puranas, and Narad is a sage. By the Darpan, Neja too is the name of a sage.",
+    "facts": [
+     {
+      "fact": "Arjun, son of Pandu, had Krishna for his charioteer",
+      "type": "scripture",
+      "source": "mahabharata 6.87.19, 6.95.80",
+      "check": null
+     },
+     {
+      "fact": "Dhru, Prahlad and Ambrik are devotees, Narad a sage and devotee",
+      "type": "scripture",
+      "source": "the shared notes dhru, prahlad, ambrik and narad: bhagavata-purana 4.8-4.9, 7.5, 9.4.13, 1.6.32-1.6.33",
+      "check": null
+     },
+     {
+      "fact": "Neja is the name of a rishi",
+      "type": "commentary",
+      "source": "Darpan, Ang 1292, on ਨੇਜੈ; Faridkot Teeka on the same line",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "1292.2": [
+   {
+    "key": "bithal",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "namdev-temple",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1293.1": [
+   {
+    "pa": "ਤਾੜ: ਖਜੂਰ ਵਰਗਾ ਉੱਚਾ ਰੁੱਖ, ਜਿਸ ਦੇ ਰਸ ਤੋਂ ਤਾੜੀ (ਸ਼ਰਾਬ) ਬਣਦੀ ਹੈ; ਇਸੇ ਲਈ ਇਸ ਨੂੰ ਅਸ਼ੁੱਧ ਮੰਨਿਆ ਜਾਂਦਾ ਸੀ। ਪੁਰਾਣੇ ਸਮੇਂ ਇਸ ਦੇ ਪੱਤਿਆਂ ਉੱਤੇ ਪੋਥੀਆਂ ਲਿਖੀਆਂ ਜਾਂਦੀਆਂ ਸਨ।",
+    "en": "The toddy palm (taar): a tall palm whose juice is made into toddy, a liquor; so it was held impure. In old times books were written on its leaves.",
+    "facts": [
+     {
+      "fact": "the toddy palms, which give an intoxicating juice, are held impure, and so is the paper made from them",
+      "type": "commentary",
+      "source": "Darpan, Ang 1293, on ਤਰ ਤਾਰਿ",
+      "check": null
+     },
+     {
+      "fact": "its sap is fermented into toddy, and its leaves were used for writing books",
+      "type": "history",
+      "source": "https://en.wikipedia.org/wiki/Borassus_flabellifer ; https://en.wikipedia.org/wiki/Palm-leaf_manuscript",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "1293.2": [
+   {
+    "key": "vyas"
+   },
+   {
+    "key": "sanak"
+   },
+   {
+    "key": "seven-continents"
+   }
+  ],
+  "1295.1": [
+   {
+    "key": "narhari",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1296.1": [
+   {
+    "key": "narhari"
+   }
+  ],
+  "1296.2": [
+   {
+    "key": "partal",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1297.2": [
+   {
+    "key": "six-duties",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1297.3": [
+   {
+    "key": "four-varnas"
+   },
+   {
+    "key": "four-ashrams"
+   }
+  ],
+  "1305.2": [
+   {
+    "pa": "ਛੇ ਅੰਗ: ਦਰਪਣ ਅਨੁਸਾਰ ਦੋ ਲੱਤਾਂ, ਦੋ ਬਾਹਾਂ, ਛਾਤੀ ਅਤੇ ਸਿਰ, ਜਿਨ੍ਹਾਂ ਉੱਤੇ ਕਈ ਲੋਕ ਧਾਰਮਿਕ ਨਿਸ਼ਾਨ ਲਾਉਂਦੇ ਸਨ।",
+    "en": "The six limbs: by the Darpan, the two legs, the two arms, the chest and the head, on which some people put religious marks.",
+    "facts": [
+     {
+      "fact": "the six limbs are the two legs, two arms, chest and head, marked with chakras and tilaks",
+      "type": "commentary",
+      "source": "Darpan, Ang 1305, on ਖਾਟੰਗਾ",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "1305.3": [
+   {
+    "key": "five-vices",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1305.5": [
+   {
+    "key": "six-duties"
+   }
+  ],
+  "1306.4": [
+   {
+    "key": "five-vices"
+   },
+   {
+    "key": "inverted-lotus",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1307.1": [
+   {
+    "key": "five-vices"
+   }
+  ]
+ },
+ "dropped": {
+  "1291.2": [
+   {
+    "from": 0,
+    "why": "a list of Persian word glosses; the meaning says each of them (as at 721.1 and 724.2)"
+   }
+  ],
+  "1294.1": [
+   {
+    "from": 0,
+    "why": "the name of a form of hymn (four stanzas): a term whose tapped word meaning is enough, as at 53.1 and 1254.1"
+   }
+  ],
+  "1296.2": [
+   {
+    "from": 1,
+    "why": "a note on a call of address in the singing: a point of grammar, and the meaning already gives the one addressed"
+   }
+  ],
+  "1297.3": [
+   {
+    "from": 0,
+    "why": "a plain name of God (Madho), settled for the whole Granth to have no note"
+   }
+  ],
+  "1304.3": [
+   {
+    "from": 0,
+    "why": "a term whose tapped word meaning is enough (PLAYBOOK §4: the nine treasures)"
+   },
+   {
+    "from": 1,
+    "why": "the meaning says it ('places of pilgrimage'); a term whose tapped word meaning is enough (PLAYBOOK §4)"
+   }
+  ]
+ },
+ "meaning_fixes": [],
+ "new_shared": {},
+ "checked": false
+}

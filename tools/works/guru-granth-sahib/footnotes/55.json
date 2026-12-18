@@ -7,20 +7,20 @@
   ],
   "1200.2": [
    {
-    "pa": "ਤਿੰਨ ਟੀਕੇ (ਦਰਪਣ, ਫ਼ਰੀਦਕੋਟ ਵਾਲਾ ਟੀਕਾ ਅਤੇ ਸ਼ਬਦਾਰਥ) ਦੱਸਦੇ ਹਨ ਕਿ ਇਹ ਸ਼ਬਦ ਗੁਰੂ ਰਾਮਦਾਸ ਜੀ ਨੇ ਆਪਣੇ ਵੱਡੇ ਪੁੱਤਰ ਪ੍ਰਿਥੀ ਚੰਦ ਨੂੰ ਕਿਹਾ। ਗੁਰਗੱਦੀ ਉਸ ਦੇ ਛੋਟੇ ਭਰਾ, ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ, ਨੂੰ ਮਿਲੀ, ਅਤੇ ਇਸੇ ਗੱਲ ਤੋਂ ਉਹ ਪਿਤਾ ਨਾਲ ਲੜ ਪਿਆ ਸੀ।",
-    "en": "Three commentaries (the Darpan, the Faridkot Teeka and the Shabdarth) say that Guru Ram Das Ji spoke this shabad to his eldest son, Prithi Chand. The Guru's seat had gone to his younger brother, Guru Arjan Dev Ji, and over this he quarrelled with his father.",
+    "pa": "ਦਰਪਣ, ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਤੇ ਸ਼ਬਦਾਰਥ ਅਨੁਸਾਰ ਇੱਥੇ ਪੁੱਤਰ ਪ੍ਰਿਥੀ ਚੰਦ ਹੈ, ਗੁਰੂ ਰਾਮਦਾਸ ਜੀ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਪੁੱਤਰ। ਜਦੋਂ ਗੁਰਗੱਦੀ ਉਸ ਦੇ ਛੋਟੇ ਭਰਾ, ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ, ਨੂੰ ਮਿਲੀ, ਤਾਂ ਉਹ ਇਸ ਗੱਲੋਂ ਪਿਤਾ ਨਾਲ ਲੜ ਪਿਆ।",
+    "en": "The son here, by the Darpan, the Faridkot Teeka and the Shabdarth, is Prithi Chand, the eldest son of Guru Ram Das Ji. When the Guru's seat was given to his younger brother, Guru Arjan Dev Ji, he quarrelled with his father over it.",
     "facts": [
      {
       "fact": "the shabad was spoken to Prithi Chand, who opposed his father when Guru Arjan Dev Ji was given the Guru's seat",
       "type": "commentary",
       "source": "Darpan, Ang 1200, the note (ਉਥਾਨਕਾ) after the shabad; Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 143031-143034; Shabdarth, sgpc-2009-vol4.txt lines 11728-11729",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Prithi Chand was the Guru's eldest son",
       "type": "commentary",
-      "source": "Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 143031-143034 (ਜੋ ਗੁਰੂ ਜੀ ਕਾ ਬੜਾ ਪੁਤ੍ਰ ਥਾ, in the file's old font)",
-      "check": null
+      "source": "Darpan, darpan.txt lines 189628-189631 (the three sons' births: 1557, 1560, 1563); Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 143031-143034 (ਜੋ ਗੁਰੂ ਜੀ ਕਾ ਬਡਾ ਪੁਤ੍ਰ ਥਾ, in the file's old font)",
+      "check": "confirmed"
      }
     ]
    }
@@ -101,7 +101,7 @@
       "fact": "sandhya is the worship done by Brahmins at morning, noon and evening",
       "type": "commentary",
       "source": "Darpan, Ang 603, on ਸੰਧਿਆ; Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt line 143277 (ਤ੍ਰਿਕਾਲ ਸੰਧਿਆ); monier-williams, saṃdhyā",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -189,26 +189,26 @@
   ],
   "1208.2": [
    {
-    "pa": "ਜਮ ਅਤੇ ਧਰਮ ਰਾਜ: ਹਿੰਦੂ ਪਰੰਪਰਾ ਵਿੱਚ ਇਹ ਇੱਕੋ ਦੇਵਤੇ ਦੇ ਦੋ ਨਾਂ ਹਨ, ਜੋ ਮਰਿਆਂ ਦਾ ਇਨਸਾਫ਼ ਕਰਦਾ ਹੈ। ਸ਼ਿਵ ਪੁਰਾਣ ਅਨੁਸਾਰ ਪਾਪੀਆਂ ਨੂੰ ਉਸ ਦਾ ਰੂਪ ਡਰਾਉਣਾ ਦਿਸਦਾ ਹੈ, ਅਤੇ ਚੰਗੇ ਬੰਦਿਆਂ ਨੂੰ ਕੋਮਲ।",
+    "pa": "ਜਮ ਅਤੇ ਧਰਮ ਰਾਜ: ਹਿੰਦੂ ਪਰੰਪਰਾ ਵਿੱਚ ਇਹ ਇੱਕੋ ਦੇਵਤੇ ਦੇ ਦੋ ਨਾਂ ਹਨ, ਜੋ ਮਰੇ ਹੋਇਆਂ ਦਾ ਇਨਸਾਫ਼ ਕਰਦਾ ਹੈ। ਸ਼ਿਵ ਪੁਰਾਣ ਅਨੁਸਾਰ ਪਾਪੀਆਂ ਨੂੰ ਉਸ ਦਾ ਰੂਪ ਡਰਾਉਣਾ ਦਿਸਦਾ ਹੈ, ਅਤੇ ਚੰਗੇ ਬੰਦਿਆਂ ਨੂੰ ਨਰਮ।",
     "en": "Jam and Dharam Raj: in Hindu tradition these are two names of one god, who judges the dead. The Shiva Purana says that sinners see him as terrifying, and good people see him with a gentle face.",
     "facts": [
      {
       "fact": "Dharam Raj is a name of Yama (Jam), the judge of the dead",
       "type": "scripture",
-      "source": "bhagavata-purana 6.3.1; monier-williams, dharmarāja",
-      "check": null
+      "source": "bhagavata-purana 6.3.1 (Dharmaraja is Yama), 5.26.6 (he punishes the departed by their deeds); monier-williams, dharmarāja",
+      "check": "confirmed"
      },
      {
       "fact": "the righteous see Yama with a gentle face, as the King of Dharma; those of cruel deeds see him terrifying",
       "type": "scripture",
-      "source": "shiva-purana 5.7.44-5.7.51",
-      "check": null
+      "source": "shiva-purana 5.7.48-5.7.51",
+      "check": "confirmed"
      },
      {
       "fact": "in this line Jam, who was feared, becomes the just Dharam Raj for one on whom God is merciful",
       "type": "commentary",
       "source": "Darpan, Ang 1208; Shabdarth, sgpc-2009-vol4.txt lines 12428-12429",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -232,27 +232,6 @@
     "from": [
      0
     ]
-   },
-   {
-    "pa": "ਮਲਯ: ਦੱਖਣ ਭਾਰਤ ਦੇ ਪਹਾੜ, ਜੋ ਚੰਦਨ ਲਈ ਮਸ਼ਹੂਰ ਹਨ।",
-    "en": "Malaya: hills of South India, famous for sandalwood.",
-    "from": [
-     0
-    ],
-    "facts": [
-     {
-      "fact": "Malaya: a mountain range of the Western Ghats, abounding in sandal trees",
-      "type": "language",
-      "source": "Monier-Williams and Apte, मलय",
-      "check": null
-     },
-     {
-      "fact": "ਮੈਲਾਗਰ here is the sandalwood that grows on the Malaya mountain",
-      "type": "commentary",
-      "source": "Darpan, Ang 1213",
-      "check": null
-     }
-    ]
    }
   ],
   "1215.3": [
@@ -271,8 +250,8 @@
     ]
    },
    {
-    "pa": "ਚੱਕਰ: ਕਿਸੇ ਦੇਵਤੇ ਦੇ ਨਿਸ਼ਾਨ, ਜੋ ਉਸ ਦੇ ਭਗਤ ਆਪਣੇ ਸਰੀਰ ਉੱਤੇ ਲਾਉਂਦੇ ਹਨ। ਫ਼ਰੀਦਕੋਟ ਵਾਲਾ ਟੀਕਾ ਇੱਥੇ ਮੱਥੇ ਦਾ ਤਿਲਕ ਸਮਝਦਾ ਹੈ।",
-    "en": "Chakra marks: marks of a god that his devotees put on their bodies. The Faridkot Teeka takes the word here as the tilak, the mark on the forehead.",
+    "pa": "ਚੱਕਰ: ਦਰਪਣ ਅਨੁਸਾਰ ਗਣੇਸ਼ ਜਾਂ ਕਿਸੇ ਹੋਰ ਦੇਵਤੇ ਦੇ ਨਿਸ਼ਾਨ, ਜੋ ਸਰੀਰ ਉੱਤੇ ਲਾਏ ਜਾਂਦੇ ਹਨ। ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਤਿਲਕ, ਜੋ ਮੱਥੇ ਉੱਤੇ ਲਾਇਆ ਜਾਂਦਾ ਹੈ।",
+    "en": "Chakra marks: by the Darpan, the marks of Ganesh or another god, put on the body. By the Faridkot Teeka, the tilak, the mark put on the forehead.",
     "from": [
      0
     ],
@@ -281,19 +260,20 @@
       "fact": "the chakra here is the mark of Ganesh or another god put on the body",
       "type": "commentary",
       "source": "Darpan, Ang 1216, on ਚਕ੍ਰ",
-      "check": null
-     },
-     {
-      "fact": "Vaishnavs put the chakra's marks on the body",
-      "type": "commentary",
-      "source": "Darpan, Ang 960, on ਚੱਕਰ",
-      "check": null
+      "check": "corrected",
+      "was": "the footnote gave this reading without naming the Darpan, as if settled, and the Teeka as an aside; the two are now given evenly"
      },
      {
       "fact": "the chakra here is the tilak",
       "type": "commentary",
       "source": "Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt line 144604",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "the tilak is a mark put on the forehead",
+      "type": "commentary",
+      "source": "Darpan, ~/.cache/scriptures-dict/darpan.txt line 172456 (ਮੱਥੇ ਉਤੇ ਤਿਲਕ)",
+      "check": "confirmed"
      }
     ]
    }
@@ -319,11 +299,33 @@
   "1201.2": [
    {
     "from": 0,
-    "why": "plain names of God (Madho, Madhusudan, Sri Rang) have no note; Narhar's story now stands at 1201.1, where the name is"
+    "why": "plain names of God (Madho, Madhusudan, Sri Rang) have no note; Narhar's story now stands at 1201.1, where the name is",
+    "en": "Madho (Madhav), Madhusudan (slayer of the demon Madhu) and Sri Rang are Puranic names of Vishnu, as is Narhar (Narsingh, the man-lion) in the hymn before; Gurbani uses them for the one Lord.",
+    "pa": "ਮਾਧੋ (ਮਾਧਵ), ਮਧੁਸੂਦਨ (ਮਧੁ ਦੈਂਤ ਨੂੰ ਮਾਰਨ ਵਾਲਾ) ਅਤੇ ਸ੍ਰੀਰੰਗ ਪੁਰਾਣਾਂ ਵਿੱਚ ਵਿਸ਼ਨੂ ਦੇ ਨਾਮ ਹਨ, ਜਿਵੇਂ ਪਿਛਲੇ ਸ਼ਬਦ ਵਿੱਚ ਨਰਹਰ (ਨਰਸਿੰਘ); ਗੁਰਬਾਣੀ ਇਹਨਾਂ ਨੂੰ ਇੱਕ ਪ੍ਰਭੂ ਲਈ ਵਰਤਦੀ ਹੈ।"
    }
   ]
  },
- "meaning_fixes": [],
+ "meaning_fixes": [
+  {
+   "id": "1208.2",
+   "lang": "en",
+   "line": 4,
+   "now": "When the Destroyer of the pain of the meek becomes kind, Jam (the messenger of Death) turns into Dharam Raj.",
+   "new": "When the Destroyer of the pain of the meek becomes kind, (even the dreaded) Jam turns into Dharam Raj.",
+   "why": "the Darpan reads Jamraj himself becoming Dharam Raj, and the Shabdarth Jam doing justice instead of punishing; \"the messenger\" cannot become the judge, and the Punjabi meaning already has (ਡਰਾਉਣਾ) ਜਮ (ਵੀ)",
+   "check": "confirmed"
+  },
+  {
+   "id": "1213.2",
+   "lang": "en",
+   "line": 4,
+   "now": "We are lowly trees, you are the sandal of Malaya; you keep the honour of those who dwell beside you.",
+   "new": "We are lowly trees, you are the sandal tree of the Malaya mountains; you keep the honour of those who dwell beside you.",
+   "why": "\"Malaya\" alone reads as the country; the Darpan has the sandal growing on the Malaya mountain (ਮਲਯ ਪਰਬਤ), as the Punjabi meaning does; no footnote is then needed for the place",
+   "check": "confirmed"
+  }
+ ],
  "new_shared": {},
- "checked": false
+ "checked": true,
+ "applied": true
 }

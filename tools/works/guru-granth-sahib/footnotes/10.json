@@ -171,24 +171,9 @@
   ],
   "207.1": [
    {
-    "pa": "ਸਿਵ: ਇੱਥੇ ਇਸ ਦਾ ਮਤਲਬ ਸ਼ਿਵ ਦੇਵਤਾ ਨਹੀਂ, ਸਭ ਦਾ ਭਲਾ ਕਰਨ ਵਾਲਾ ਪ੍ਰਭੂ ਹੈ।",
-    "en": "Shiv: here the word does not mean the god Shiva, but God, who does good to all.",
+    "key": "shiv-lord",
     "from": [
      0
-    ],
-    "facts": [
-     {
-      "fact": "ਸਿਵ here means the One whose nature is well-being",
-      "type": "commentary",
-      "source": "Darpan, Ang 207; Faridkot Teeka, Ang 207",
-      "check": "confirmed"
-     },
-     {
-      "fact": "śiva means auspicious, kind",
-      "type": "language",
-      "source": "Monier-Williams, शिव",
-      "check": "confirmed"
-     }
     ]
    }
   ],

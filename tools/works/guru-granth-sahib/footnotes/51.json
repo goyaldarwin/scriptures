@@ -1,10 +1,5 @@
 {
  "notes": {
-  "1109.3": [
-   {
-    "key": "four-sources"
-   }
-  ],
   "1109.4": [
    {
     "pa": "ਮਾਘ: ਅੱਧ ਜਨਵਰੀ ਤੋਂ ਅੱਧ ਫ਼ਰਵਰੀ ਤੱਕ ਦਾ ਮਹੀਨਾ। ਇਸ ਦੇ ਪਹਿਲੇ ਦਿਨ, ਮਾਘੀ ਨੂੰ, ਹਿੰਦੂ ਪ੍ਰਯਾਗ (ਇਲਾਹਾਬਾਦ) ਵਰਗੇ ਤੀਰਥਾਂ ਉੱਤੇ ਨ੍ਹਾਉਂਦੇ ਹਨ ਅਤੇ ਇਸ ਨੂੰ ਬਹੁਤ ਪੁੰਨ ਦਾ ਕੰਮ ਮੰਨਦੇ ਹਨ।",
@@ -17,13 +12,13 @@
       "fact": "Magh is mid-January to mid-February",
       "type": "language",
       "source": "platts, māgh (Jan.-Feb.); as at 135.4",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "bathing at Prayag on Maghi, the first of Magh, is held to bring great merit",
       "type": "commentary",
       "source": "Darpan, Ang 135-136",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -36,33 +31,6 @@
   ],
   "1110.1": [
    {
-    "pa": "ਮੁਈਏ ਦਾ ਸਿੱਧਾ ਮਤਲਬ ਹੈ 'ਮਰੀ ਹੋਈਏ'। ਫ਼ਰੀਦਕੋਟ ਵਾਲਾ ਟੀਕਾ ਇਸ ਨੂੰ ਲਾਡ ਦਾ ਬੋਲ ਮੰਨਦਾ ਹੈ, ਇਸੇ ਲਈ ਅਰਥ ਵਿੱਚ 'ਹੇ ਪਿਆਰੀਏ' ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ਇਹ ਉਹ ਜਿੰਦ ਹੈ ਜੋ ਅੰਦਰੋਂ ਮਰ ਰਹੀ ਹੈ।",
-    "en": "Muiye is literally 'O dead one'. The Faridkot Teeka takes it as a fond word, and so the meaning says 'dear one'. By the Darpan, it is a soul that is dying spiritually.",
-    "from": [
-     1
-    ],
-    "facts": [
-     {
-      "fact": "ਮੁਈਏ is read as ਪਿਆਰੀਏ, dear one",
-      "type": "commentary",
-      "source": "Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt line 132438 (on 1110.1)",
-      "check": null
-     },
-     {
-      "fact": "one woman fondly calls another ਮੁਈਏ",
-      "type": "language",
-      "source": "Shabdarth (SGPC 2009), vol. 2, Ang 567, note 29",
-      "check": null
-     },
-     {
-      "fact": "the soul that is bringing spiritual death on itself",
-      "type": "commentary",
-      "source": "Darpan, Ang 1110 (on ਮੁਈਏ, stanzas 1 and 2)",
-      "check": null
-     }
-    ]
-   },
-   {
     "pa": "ਸੂਰਜ ਅਤੇ ਚੰਦ ਦੇ ਦੀਵੇ: ਦਰਪਣ ਅਨੁਸਾਰ ਸੂਰਜ ਗਿਆਨ ਦਾ ਚਾਨਣ ਹੈ ਅਤੇ ਚੰਦ ਮਨ ਦੀ ਠੰਢ ਤੇ ਸ਼ਾਂਤੀ।",
     "en": "The lamps of the sun and the moon: by the Darpan, the sun is the light of wisdom, and the moon the coolness and peace of the mind.",
     "facts": [
@@ -70,7 +38,7 @@
       "fact": "ਰਵਿ, the sun, is knowledge; ਸਸਿ, the moon, coolness and peace",
       "type": "commentary",
       "source": "Darpan, Ang 1110 (on ਰਵਿ, ਸਸਿ); Shabdarth (SGPC 1936-41), Ang 1110, note 13",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -93,13 +61,13 @@
       "fact": "ਤਾਰਾ ਲੰਮਾ is the star with a tail, which people look for at nightfall; here the all-pervading divine light",
       "type": "commentary",
       "source": "Darpan, Ang 1110 (on ਤਾਰਾ ਲੰਮਾ)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the long star is the tailed star, here spiritual light in the night of life",
       "type": "commentary",
       "source": "Shabdarth (SGPC 1936-41), Ang 1110, note 32 and the note on the hymn",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -122,13 +90,13 @@
       "fact": "a woman who starts to dance does not draw her veil; breaking the pitcher is breaking the attachment to the body",
       "type": "commentary",
       "source": "Darpan, Ang 1112 (on ਨਾਚੀ, ਮਟੁਕੀ ਫੋੜਿ, stanza 4)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the dance is taking up God's praise, the veil regard for people, the pitcher shame",
       "type": "commentary",
       "source": "Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 132666-132668",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -148,8 +116,8 @@
   ],
   "1115.1": [
    {
-    "pa": "ਪ੍ਰਭੂ ਦਾ ਡਰ (ਭਉ): ਡਰ ਕੇ ਦੂਰ ਭੱਜਣਾ ਨਹੀਂ, ਸਗੋਂ ਮਨ ਵਿੱਚ ਪ੍ਰਭੂ ਦਾ ਅਦਬ ਰੱਖਣਾ।",
-    "en": "Fear of God (bhau): not fright that makes one run away, but keeping reverence for God in the mind.",
+    "pa": "ਪ੍ਰਭੂ ਦਾ ਡਰ (ਭਉ): ਦਰਪਣ ਅਨੁਸਾਰ ਇੱਥੇ ਇਸ ਦਾ ਮਤਲਬ ਹੈ ਮਨ ਵਿੱਚ ਪ੍ਰਭੂ ਦਾ ਅਦਬ ਰੱਖਣਾ।",
+    "en": "Fear of God (bhau): by the Darpan, here it means keeping reverence for God in the mind.",
     "from": [
      0
     ],
@@ -158,84 +126,57 @@
       "fact": "ਭਉ here is ਡਰ-ਅਦਬ, reverence, without which no one finds love",
       "type": "commentary",
       "source": "Darpan, Ang 1115-1116 (on ਭਉ, ਬਿਨੁ ਭੈ, stanza 4)",
-      "check": null
+      "check": "corrected",
+      "was": "the note added that it is not a fright that makes one run away, which no source says; the reading was not named as the Darpan's"
      }
     ]
    }
   ],
   "1116.1": [
    {
-    "pa": "ਇਹ ਸ਼ਬਦ ਗੁਰੂ ਅਮਰਦਾਸ ਜੀ ਦੀ ਕੁਲਖੇਤ (ਕੁਰੂਕਸ਼ੇਤਰ), ਜਮਨਾ ਅਤੇ ਗੰਗਾ ਦੀ ਯਾਤਰਾ ਬਾਰੇ ਹੈ। ਅਭੀਚ (ਅਭਿਜਿਤ) ਇੱਕ ਨਛੱਤਰ ਦਾ ਨਾਂ ਹੈ; ਉਸ ਵੇਲੇ ਲੱਗੇ ਸੂਰਜ ਗ੍ਰਹਿਣ ਉੱਤੇ ਕੁਰੂਕਸ਼ੇਤਰ ਨ੍ਹਾਉਣਾ ਬਹੁਤ ਪੁੰਨ ਵਾਲਾ ਮੰਨਿਆ ਜਾਂਦਾ ਸੀ। ਵਿਦਵਾਨ ਇਹ ਦਿਨ ੧੪ ਜਨਵਰੀ ੧੫੫੩ ਗਿਣਦੇ ਹਨ।",
-    "en": "This hymn tells of Guru Amar Das Ji's journey to Kulkhet (Kurukshetra), the Jamuna and the Ganga. Abhich (Abhijit) is the name of a nakshatra, a group of stars; to bathe at Kurukshetra when the sun was eclipsed under it was held to bring great merit. Scholars reckon the day as 14 January 1553.",
+    "pa": "ਟੀਕਿਆਂ ਅਨੁਸਾਰ ਇਸ ਸ਼ਬਦ ਵਿੱਚ ਜਿਸ ਗੁਰੂ ਦੀ ਯਾਤਰਾ ਦੱਸੀ ਹੈ, ਉਹ ਗੁਰੂ ਅਮਰਦਾਸ ਜੀ ਹਨ। ਅਭੀਚ: ਤੀਰਥ ਉੱਤੇ ਨ੍ਹਾਉਣ ਦਾ ਇੱਕ ਪਵਿੱਤਰ ਦਿਨ, ਜਿਸ ਦਾ ਨਾਂ ਅਭਿਜਿਤ ਤਾਰੇ (ਨਛੱਤਰ) ਤੋਂ ਪਿਆ; ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਉਸ ਦਿਨ ਸੂਰਜ ਗ੍ਰਹਿਣ ਸੀ। ਇਸ ਸ਼ਬਦ ਤੋਂ ਵਿਦਵਾਨ ਇਹ ਦਿਨ ੧੪ ਜਨਵਰੀ ੧੫੫੩ ਗਿਣਦੇ ਹਨ। ਮਸੂਲੀਏ ਸਰਕਾਰ ਦੇ ਬੰਦੇ ਸਨ, ਜੋ ਤੀਰਥਾਂ ਉੱਤੇ ਜਾਣ ਵਾਲਿਆਂ ਤੋਂ ਟੈਕਸ ਲੈਂਦੇ ਸਨ।",
+    "en": "By the commentaries, the Guru whose journey this hymn tells of is Guru Amar Das Ji. Abhich: a holy day for bathing at a tirath, named after the star (nakshatra) Abhijit; by the Faridkot Teeka the sun was in eclipse that day. From this hymn scholars reckon the day as 14 January 1553. The toll-collectors were the government's men, who took a tax from people going to the tiraths.",
     "from": [
      0
     ],
     "facts": [
      {
-      "fact": "the Guru of the hymn is Guru Amar Das, who went first to Kurukshetra, then to the Jamuna, then to the Ganga",
+      "fact": "the Guru of the hymn is Guru Amar Das, whose journey to Kurukshetra, the Jamuna and the Ganga it tells; the hymn itself does not name him",
       "type": "commentary",
-      "source": "Darpan, Ang 1116",
-      "check": null
+      "source": "Darpan, Ang 1116 (stanzas 1 to 5); Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 133098-133104",
+      "check": "corrected",
+      "was": "the note gave the name as if the hymn said it, and repeated the places, which the meaning gives"
      },
      {
-      "fact": "Abhich is the bathing festival at Kurukshetra when the sun is eclipsed under the nakshatra Abhijit",
+      "fact": "Abhich is a holy day for bathing at a tirath, of the nakshatra Abhijit",
+      "type": "commentary",
+      "source": "Darpan, Ang 1116 (on ਪੁਰਬੁ ਅਭੀਚੁ, and stanza 1); monier-williams and apte, अभिजित् (a star, one of the lunar mansions)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Abhich is the new-moon day at Kurukshetra when the sun is eclipsed under the nakshatra Abhijit; the Guru was there then",
       "type": "commentary",
       "source": "Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 133102-133104",
-      "check": null
+      "check": "corrected",
+      "was": "the eclipse was given as settled; only this Teeka tells it (the Darpan and the Shabdarth speak of an auspicious hour that brings victory)"
      },
      {
-      "fact": "the visit was at the solar eclipse of 14 January 1553, a date scholars worked out from this hymn",
+      "fact": "a scholar worked out 14 January 1553, a solar eclipse, from this hymn",
       "type": "history",
-      "source": "https://eos.learnpunjabi.org/THANESAR%20(KURUKSHETRA)%20(29%C2%BA-58'N,%2076%C2%BA-50'E).html ; https://thesikhencyclopedia.com/abhich",
-      "check": null
+      "source": "https://eos.learnpunjabi.org/THANESAR%20(KURUKSHETRA)%20(29%C2%BA-58'N,%2076%C2%BA-50'E).html ; the same date, without its basis, at https://thesikhencyclopedia.com/abhich",
+      "check": "confirmed"
      },
      {
-      "fact": "there was a total solar eclipse on 14 January 1553",
+      "fact": "there was a solar eclipse on 14 January 1553 (Julian)",
       "type": "history",
       "source": "https://eclipse.gsfc.nasa.gov/SEsearch/SEdata.php?Ecl=15530114",
-      "check": null
-     }
-    ]
-   },
-   {
-    "pa": "ਮਸੂਲੀਏ (ਜਾਗਾਤੀ): ਸਰਕਾਰ ਦੇ ਬੰਦੇ, ਜੋ ਤੀਰਥਾਂ ਉੱਤੇ ਜਾਣ ਵਾਲਿਆਂ ਤੋਂ ਟੈਕਸ ਲੈਂਦੇ ਸਨ। ਜੋ ਆਪਣੇ ਆਪ ਨੂੰ ਗੁਰੂ ਦਾ ਸਿੱਖ ਦੱਸਦਾ, ਉਸ ਤੋਂ ਉਹਨਾਂ ਨੇ ਟੈਕਸ ਨਾ ਲਿਆ, ਇਸ ਲਈ ਸਾਰੇ ਲੋਕ ਗੁਰੂ ਜੀ ਦੇ ਨਾਲ ਰਲ ਗਏ।",
-    "en": "The toll-collectors (jagati): the government's men, who took a tax from people going to the tiraths. They took none from anyone who said he was the Guru's Sikh, and so all the people joined the Guru.",
-    "from": [
-     0
-    ],
-    "facts": [
-     {
-      "fact": "ਜਾਗਾਤੀ are those who collected the government's tax from the pilgrims; they let pass untaxed all who called themselves the Guru's Sikhs",
-      "type": "commentary",
-      "source": "Darpan, Ang 1116 (stanzas 4 and 5)",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "whoever declared himself the Guru's Sikh was not taxed, and so all passed through",
+      "fact": "ਜਾਗਾਤੀ are those who collected the government's tax from the pilgrims",
       "type": "commentary",
-      "source": "Shabdarth (SGPC 1936-41), Ang 1116, note 22; Faridkot Teeka, on 1116.1, stanza 4",
-      "check": null
-     }
-    ]
-   },
-   {
-    "pa": "ਦਿਗੰਬਰ: ਨੰਗੇ ਰਹਿਣ ਵਾਲੇ ਜੈਨ ਸਾਧੂ।",
-    "en": "Digambars: Jain holy men who go naked.",
-    "from": [
-     1
-    ],
-    "facts": [
-     {
-      "fact": "digambar: one whose clothes are the four directions, who goes naked",
-      "type": "commentary",
-      "source": "Darpan, Ang 1116 (on ਦਿਗੰਬਰ)",
-      "check": null
-     },
-     {
-      "fact": "they are Jains",
-      "type": "commentary",
-      "source": "Darpan, Ang 356 (ਨਾਂਗਾ ਜੈਨੀ)",
-      "check": null
+      "source": "Darpan, Ang 1116 (stanza 4)",
+      "check": "confirmed"
      }
     ]
    },
@@ -243,12 +184,6 @@
     "key": "six-darshans",
     "from": [
      1
-    ]
-   },
-   {
-    "key": "simriti-shastra",
-    "from": [
-     2
     ]
    },
    {
@@ -267,11 +202,6 @@
   "1117.1": [
    {
     "key": "chatrik"
-   }
-  ],
-  "1118.2": [
-   {
-    "key": "feet-water"
    }
   ],
   "1119.1": [
@@ -300,9 +230,6 @@
     "from": [
      1
     ]
-   },
-   {
-    "key": "palla"
    }
   ],
   "1119.3": [
@@ -358,13 +285,13 @@
       "fact": "kalvari is kalalan, the woman who makes and sells liquor, said to the foolish intellect; the still stands for what draws out the Amrit of the Name",
       "type": "commentary",
       "source": "Darpan, Ang 1123 (on ਰੀ ਕਲਵਾਰਿ, ਭਾਠੀ, ਅੰਮ੍ਰਿਤ ਧਾਰ)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "she who makes or sells liquor",
       "type": "language",
       "source": "platts, kalwār",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -385,13 +312,13 @@
       "fact": "trikuti is the frown, fretting",
       "type": "commentary",
       "source": "Darpan, Ang 1123 (on ਤ੍ਰਿਕੁਟੀ)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "trikuti is the triad of meditator, what is meditated on and the rest, which ceases when the mind is absorbed",
       "type": "commentary",
       "source": "Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt line 133881",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -414,42 +341,18 @@
       "fact": "the naubat was beaten at the rulers' gate",
       "type": "commentary",
       "source": "Shabdarth (SGPC 1936-41; 2009, vol. 4), Ang 1124, on ਨਉਬਤਿ",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "to beat the naubat is to rule",
       "type": "commentary",
       "source": "Darpan, Ang 1124 (on ਨਉਬਤਿ ਬਜਾਇ)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "1124.3": [
-   {
-    "key": "six-duties"
-   },
-   {
-    "pa": "ਸੁਪਚ (ਕੁੱਤੇ ਦਾ ਮਾਸ ਰਿੰਨ੍ਹਣ ਵਾਲਾ): ਚੰਡਾਲ ਦਾ ਨਾਂ। ਜਾਤ-ਪਾਤ ਮੰਨਣ ਵਾਲੇ ਚੰਡਾਲਾਂ ਨੂੰ ਸਭ ਤੋਂ ਨੀਵੇਂ ਗਿਣਦੇ ਸਨ।",
-    "en": "Supach (one who cooks dogs' meat): a name for the chandal. People who kept caste counted the chandals the lowest of all.",
-    "from": [
-     0
-    ],
-    "facts": [
-     {
-      "fact": "supach: a chandal, one who cooks dogs",
-      "type": "commentary",
-      "source": "Darpan, Ang 1124 (on ਸੁਪਚ)",
-      "check": null
-     },
-     {
-      "fact": "the chandal was an outcast, held to be the lowest",
-      "type": "language",
-      "source": "monier-williams, चण्डाल",
-      "check": null
-     }
-    ]
-   },
    {
     "key": "balmik-supach",
     "from": [
@@ -463,7 +366,7 @@
     ]
    },
    {
-    "pa": "ਪਿੰਗੁਲਾ: ਪੁਰਾਣਾਂ ਦੀ ਕਥਾ ਵਿੱਚ ਰਾਜੇ ਜਨਕ ਦੇ ਸ਼ਹਿਰ ਦੀ ਇੱਕ ਵੇਸਵਾ। ਇੱਕ ਰਾਤ ਉਹ ਅੱਧੀ ਰਾਤ ਤੱਕ ਗਾਹਕ ਉਡੀਕਦੀ ਰਹੀ, ਪਰ ਕੋਈ ਨਾ ਆਇਆ। ਫਿਰ ਉਸ ਨੇ ਇਹ ਆਸ ਛੱਡ ਕੇ ਆਪਣਾ ਪਿਆਰ ਪ੍ਰਭੂ ਨਾਲ ਪਾ ਲਿਆ।",
+    "pa": "ਪਿੰਗੁਲਾ: ਪੁਰਾਣਾਂ ਦੀ ਕਥਾ ਵਿੱਚ ਰਾਜੇ ਜਨਕ ਦੇ ਸ਼ਹਿਰ ਦੀ ਇੱਕ ਵੇਸਵਾ। ਇੱਕ ਵਾਰ ਉਹ ਅੱਧੀ ਰਾਤ ਲੰਘਣ ਤੱਕ ਗਾਹਕ ਉਡੀਕਦੀ ਰਹੀ, ਪਰ ਕੋਈ ਨਾ ਆਇਆ। ਫਿਰ ਉਸ ਨੇ ਇਹ ਆਸ ਛੱਡ ਕੇ ਆਪਣਾ ਪਿਆਰ ਪ੍ਰਭੂ ਨਾਲ ਪਾ ਲਿਆ।",
     "en": "Pingula: in the Puranas' story a courtesan of King Janak's city. One night she waited until past midnight for a man who would pay her, but none came. Then she gave up that hope and gave her love to God.",
     "from": [
      1
@@ -473,20 +376,43 @@
       "fact": "Pingala, a courtesan of Videha (Mithila), waited past midnight for a rich lover, none came, and she turned to the Lord as her beloved",
       "type": "scripture",
       "source": "bhagavata-purana 11.8.22-11.8.43",
-      "check": null
+      "check": "corrected",
+      "was": "the Punjabi said only until midnight"
      },
      {
       "fact": "the Pingula of this hymn is that courtesan of Janakpuri",
       "type": "commentary",
       "source": "Darpan, Ang 1124 (on ਪਿੰਗੁਲਾ); Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt line 133996",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
    {
-    "key": "jara",
+    "pa": "ਸ਼ਿਕਾਰੀ: ਸ਼ਬਦ ਵਿੱਚ ਉਸ ਦਾ ਨਾਂ ਨਹੀਂ। ਪੁਰਾਣਾਂ ਦੀ ਕਥਾ ਵਿੱਚ ਜਰਾ ਨਾਂ ਦੇ ਸ਼ਿਕਾਰੀ ਨੇ ਕ੍ਰਿਸ਼ਨ ਜੀ ਦੇ ਪੈਰ ਨੂੰ ਹਿਰਨ ਸਮਝ ਕੇ ਤੀਰ ਮਾਰਿਆ, ਅਤੇ ਕ੍ਰਿਸ਼ਨ ਜੀ ਨੇ ਉਸ ਨੂੰ ਸੁਰਗ ਭੇਜ ਦਿੱਤਾ; ਦਰਪਣ ਅੰਗ ੩੪੫ ਅਤੇ ੯੯੯ ਦਾ ਸ਼ਿਕਾਰੀ ਇਸੇ ਨੂੰ ਮੰਨਦਾ ਹੈ। ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਇੱਥੇ ਕੋਈ ਹੋਰ ਸ਼ਿਕਾਰੀ ਹੈ, ਜਿਸ ਨੇ ਇੱਕ ਸੰਤ ਦਾ ਕਿਹਾ ਮੰਨ ਕੇ ਪੰਛੀ ਬਣੇ ਵਿਸ਼ਨੂੰ ਨੂੰ ਫੜ ਲਿਆ।",
+    "en": "The hunter: the hymn does not name him. In the Puranas' story the hunter Jara took Krishna's foot for a deer and shot it, and Krishna sent him to heaven; the Darpan takes the hunter of Ang 345 and 999 to be this one. By the Faridkot Teeka, the hunter here is another, who did as a saint told him and caught Vishnu in the form of a bird.",
     "from": [
      1
+    ],
+    "facts": [
+     {
+      "fact": "Jara took Krishna's foot for a deer and shot it; Krishna sent him to heaven",
+      "type": "scripture",
+      "source": "bhagavata-purana 11.30.33, 11.30.39",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the hunter (ਬਧਿਕ) is the one who shot Krishna, taking him for a deer",
+      "type": "commentary",
+      "source": "Darpan, Ang 999 (on ਬਧਿਕ); Darpan, Ang 345 (on ਚਰਨ ਬਧਿਕ). On Ang 1124 it says only ਸ਼ਿਕਾਰੀ",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the hunter of this hymn obeyed a saint and caught the four-armed one (Chaturbhuj, Vishnu) in the form of a bird",
+      "type": "commentary",
+      "source": "Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 133996-133998",
+      "check": "corrected",
+      "was": "the shared note jara alone stood here, though this Teeka names another hunter"
+     }
     ]
    },
    {
@@ -524,13 +450,13 @@
       "fact": "the three times are morning, noon and evening",
       "type": "commentary",
       "source": "Darpan, Ang 1127 (on ਤਿਕਾਲ)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "these are the times of the Brahmin's sandhya",
       "type": "commentary",
       "source": "Santhya, pothi 1, on Ang 23, on \"ਤੀਨ ਖੋੜਾ\"",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -581,19 +507,19 @@
       "fact": "what meditation gave in the first age, sacrifice in Treta and worship in Dvapara, the Name gives in Kali",
       "type": "scripture",
       "source": "bhagavata-purana 12.3.52",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the season of the rites was Treta and the other ages, not Kalyug, whose support is the Name alone",
       "type": "commentary",
       "source": "Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 134568-134572 (on 1129.5)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Kalyug is the last and present age",
       "type": "scripture",
       "source": "bhagavata-purana 12.2.29-12.2.39",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -620,17 +546,28 @@
   "1110.1": [
    {
     "from": 0,
-    "why": "it explains how our meaning treats the sung word Ram, not something the verse takes for granted (as at 435.14, 537.3, 698.2)"
+    "why": "it explains how our meaning treats the sung word Ram, not something the verse takes for granted (as at 435.14, 537.3, 698.2)",
+    "en": "Ram at the end of many lines of these Chhants is a sung word of the measure, a calling on the Lord; it is not rendered.",
+    "pa": "ਇਹਨਾਂ ਛੰਤਾਂ ਦੀਆਂ ਕਈ ਤੁਕਾਂ ਦੇ ਅਖ਼ੀਰ ਵਿੱਚ ਆਇਆ ਰਾਮ ਗਾਇਨ ਦੀ ਚਾਲ ਦਾ ਸ਼ਬਦ ਹੈ, ਪ੍ਰਭੂ ਨੂੰ ਪੁਕਾਰ; ਅਰਥ ਵਿੱਚ ਇਹ ਵੱਖਰਾ ਨਹੀਂ ਲਿਖਿਆ ਗਿਆ।"
+   },
+   {
+    "from": 1,
+    "why": "it explains a word and how our meaning renders it; the tapped word gives it (dear one, calling the soul-bride)",
+    "en": "Muiye (literally, O dead one) is a Punjabi word with which women address one another, here fondly; it is rendered dear one.",
+    "pa": "ਮੁਈਏ (ਸ਼ਬਦੀ ਅਰਥ: ਹੇ ਮੋਈਏ!) ਇਸਤਰੀਆਂ ਦੇ ਆਪਸ ਵਿੱਚ ਬੁਲਾਉਣ ਦਾ ਪੰਜਾਬੀ ਸ਼ਬਦ ਹੈ, ਇੱਥੇ ਲਾਡ ਨਾਲ; ਅਰਥ ਵਿੱਚ ਇਹ ਹੇ ਪਿਆਰੀਏ! ਲਿਖਿਆ ਗਿਆ ਹੈ।"
    }
   ],
   "1125.1": [
    {
     "from": 0,
-    "why": "the name of a form; the tapped word gives it (hymns of four stanzas), as at 660.1, 712.1 and 728.1"
+    "why": "the name of a form; the tapped word gives it (hymns of four stanzas), as at 660.1, 712.1 and 728.1",
+    "en": "Chaupade (chau, four; pad, stanza): hymns of four stanzas.",
+    "pa": "ਚਉਪਦੇ (ਚਉ, ਚਾਰ; ਪਦ, ਬੰਦ): ਚਾਰ ਬੰਦਾਂ ਵਾਲੇ ਸ਼ਬਦ।"
    }
   ]
  },
  "meaning_fixes": [],
  "new_shared": {},
- "checked": false
+ "checked": true,
+ "applied": true
 }

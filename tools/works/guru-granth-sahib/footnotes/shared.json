@@ -4180,13 +4180,13 @@
     "fact": "Shanda and Amarka were sons of Shukra, the demons' priest, and taught Prahlad and other boys sent by the king",
     "type": "scripture",
     "source": "bhagavata-purana 7.5.1-7.5.2",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "they are the Sanda and Marka of Gurbani",
     "type": "commentary",
     "source": "Darpan, Ang 1165 (ਸੰਡਾ ਮਰਕਾ)",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -4198,19 +4198,19 @@
     "fact": "Basant (vasanta) means spring",
     "type": "language",
     "source": "monier-williams, vasanta; https://en.wikipedia.org/wiki/Basant_(raga)",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "the raag is sung in spring",
     "type": "history",
     "source": "https://en.wikipedia.org/wiki/Basant_(raga)",
-    "check": null
+    "check": "confirmed"
    },
    {
-    "fact": "in these shabads the lasting spring is God's light within, and the mind blossoms with his praise",
+    "fact": "in these shabads the lasting spring is God within, and the mind blossoms with the Name as trees do in spring",
     "type": "scripture",
-    "source": "guru-granth-sahib 1168.1, 1173.1; Darpan, Ang 1168 (ਸਦਾ ਬਸੰਤੁ)",
-    "check": null
+    "source": "guru-granth-sahib 1168.1, 1173.1, 1176.2 (ਬਨਸਪਤਿ ਮਉਲੀ ਚੜਿਆ ਬਸੰਤੁ ॥ ਇਹੁ ਮਨੁ ਮਉਲਿਆ ਸਤਿਗੁਰੂ ਸੰਗਿ); Darpan, Ang 1168 (ਸਦਾ ਬਸੰਤੁ)",
+    "check": "confirmed"
    }
   ]
  },
@@ -4222,7 +4222,7 @@
     "fact": "the heading means the hymn is sung in Basant and Hindol joined",
     "type": "commentary",
     "source": "Darpan, Ang 1170-1171 (the note on the heading of ਸਾਲ ਗ੍ਰਾਮ ਬਿਪ ਪੂਜਿ ਮਨਾਵਹੁ)",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -4234,36 +4234,97 @@
     "fact": "the garur (garurari) is a charm that takes away snake poison",
     "type": "commentary",
     "source": "Darpan, Ang 1209, on ਗਰੁੜਾਰੀ; Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 143922-143924; Darpan, Ang 986-987",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "garuda: a charm against snake poison, from Garuda",
     "type": "language",
     "source": "apte, गारुड",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "Garuda is the enemy of the serpents, who were his prey",
     "type": "scripture",
     "source": "bhagavata-purana 10.17.3-10.17.8",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
  "vaid-haridas": {
-  "pa": "ਵੈਦ: ਪਰੰਪਰਾ ਅਨੁਸਾਰ ਜਵਾਨੀ ਵਿੱਚ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਚੁੱਪ ਰਹਿਣ ਲੱਗ ਪਏ ਅਤੇ ਖਾਣਾ-ਪੀਣਾ ਛੱਡ ਦਿੱਤਾ। ਪਿਤਾ ਜੀ ਨੇ ਉਹਨਾਂ ਨੂੰ ਬੀਮਾਰ ਸਮਝ ਕੇ ਹਰਿਦਾਸ ਵੈਦ ਨੂੰ ਸੱਦਿਆ। ਗੁਰੂ ਜੀ ਨੇ ਉਸ ਨੂੰ ਦੱਸਿਆ ਕਿ ਇਹ ਪੀੜ ਸਰੀਰ ਦੀ ਨਹੀਂ।",
-  "en": "The physician (vaid): by tradition, when Guru Nanak Dev Ji was young he grew silent and stopped eating and drinking. His father thought him ill and called the physician Haridas. The Guru told him that the pain was not of the body.",
+  "pa": "ਵੈਦ: ਪਰੰਪਰਾ ਅਨੁਸਾਰ ਜਵਾਨੀ ਵਿੱਚ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਚੁੱਪ ਰਹਿਣ ਲੱਗ ਪਏ ਅਤੇ ਖਾਣਾ-ਪੀਣਾ ਬਹੁਤ ਘਟਾ ਦਿੱਤਾ। ਪਿਤਾ ਜੀ ਨੇ ਉਹਨਾਂ ਨੂੰ ਬੀਮਾਰ ਸਮਝ ਕੇ ਹਰਿਦਾਸ ਵੈਦ ਨੂੰ ਸੱਦਿਆ। ਗੁਰੂ ਜੀ ਨੇ ਉਸ ਨੂੰ ਦੱਸਿਆ ਕਿ ਇਹ ਪੀੜ ਸਰੀਰ ਦੀ ਨਹੀਂ।",
+  "en": "The physician (vaid): by tradition, when Guru Nanak Dev Ji was young he grew silent and hardly ate or drank. His father thought him ill and called the physician Haridas. The Guru told him that the pain was not of the body.",
   "facts": [
    {
     "fact": "the Guru gave up food and drink in detachment, his father called the physician Haridas, and this shabad (Ang 1256) was spoken to him",
     "type": "tradition",
     "source": "Faridkot Teeka, Ang 1256, ~/.cache/scriptures-dict/faridkot.txt lines 149131-149133",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "the same story, with the young Guru silent and hardly eating, telling the physician that his sickness is not of the body; the salok at Ang 1279 is placed there",
     "type": "tradition",
-    "source": "https://eos.learnpunjabi.org/HARI%20DAS.html, citing the Puratan Janam Sakhi",
+    "source": "https://eos.learnpunjabi.org/HARI%20DAS.html, citing the Puratan Janam Sakhi; https://sikhizm.com/guru-nanak-dev-ji (a youth; his father called the physician)",
+    "check": "corrected",
+    "was": "the note said he stopped eating and drinking; only the Faridkot Teeka says so, the Puratan Janam Sakhi that he ate and drank little"
+   }
+  ]
+ },
+ "sawan": {
+  "pa": "ਸਾਵਣ: ਅੱਧ ਜੁਲਾਈ ਤੋਂ ਅੱਧ ਅਗਸਤ ਤੱਕ ਦਾ ਮਹੀਨਾ, ਜਦੋਂ ਮੀਂਹ ਪੈਂਦੇ ਹਨ ਅਤੇ ਸੁੱਕੀ ਧਰਤੀ ਹਰੀ ਹੋ ਜਾਂਦੀ ਹੈ।",
+  "en": "Sawan: the month from mid-July to mid-August, when the rains come and the dry land turns green.",
+  "facts": [
+   {
+    "fact": "Sawan is mid-July to mid-August, in the rainy season",
+    "type": "history",
+    "source": "https://en.wikipedia.org/wiki/Punjabi_calendar ; apte, śrāvaṇa (July-August)",
+    "check": null
+   },
+   {
+    "fact": "in Sawan the rain turns the plants green",
+    "type": "commentary",
+    "source": "Darpan, Ang 134 (as at 134.3) and Ang 1285 (the salok ਸਾਵਣਿ ਦਝੈ)",
+    "check": null
+   }
+  ]
+ },
+ "kurukshetra-meat": {
+  "pa": "ਪਰੰਪਰਾ ਅਨੁਸਾਰ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਨੇ ਸੂਰਜ ਗ੍ਰਹਿਣ ਦੇ ਮੇਲੇ ਵੇਲੇ ਕੁਰੂਕਸ਼ੇਤਰ ਵਿੱਚ ਹਿਰਨ ਦਾ ਮਾਸ ਰਿੰਨ੍ਹਣਾ ਰਖਵਾਇਆ। ਗ੍ਰਹਿਣ ਵੇਲੇ ਖਾਣਾ ਪਕਾਉਣਾ ਪਾਪ ਸਮਝਿਆ ਜਾਂਦਾ ਸੀ, ਅਤੇ ਬ੍ਰਾਹਮਣ ਗੁੱਸੇ ਹੋ ਕੇ ਬਹਿਸ ਕਰਨ ਲੱਗੇ। ਕਹਿੰਦੇ ਹਨ ਕਿ ਮਾਸ ਬਾਰੇ ਇਹ ਦੋ ਸਲੋਕ (ਅੰਗ ੧੨੮੯-੧੨੯੦) ਉਦੋਂ ਦੇ ਹਨ।",
+  "en": "By tradition Guru Nanak Dev Ji had deer's meat cooked at Kurukshetra during the fair of a solar eclipse. To cook during an eclipse was thought a sin, and the Brahmins came in anger to argue. These two saloks on meat (Ang 1289-1290) are said to be from that time.",
+  "facts": [
+   {
+    "fact": "at the solar eclipse at Kurukshetra the Guru had venison put on to cook; a Brahmin who called himself Nanak came with other pandits, took offence and argued; these saloks answer them",
+    "type": "tradition",
+    "source": "Faridkot Teeka, introduction to the salok ਪਹਿਲਾਂ ਮਾਸਹੁ ਨਿੰਮਿਆ (faridkot.txt, just before line 152896)",
+    "check": null
+   },
+   {
+    "fact": "the two saloks were spoken at Kurukshetra to the pandit Nanu",
+    "type": "tradition",
+    "source": "Shabdarth, Ang 1289, footnote (sgpc-2009-vol4.txt, after line 21444)",
+    "check": null
+   },
+   {
+    "fact": "cooking during an eclipse was counted a sacrilege, and the Brahmin priests were angered by the meat",
+    "type": "tradition",
+    "source": "https://eos.learnpunjabi.org/THANESAR%20(KURUKSHETRA)%20(29%C2%BA-58'N,%2076%C2%BA-50'E).html ; https://www.allaboutsikhs.com/guru-sakhis/solar-eclipse-at-kurukshetra",
+    "check": null
+   }
+  ]
+ },
+ "shiv-lord": {
+  "pa": "ਸਿਵ: ਇੱਥੇ ਇਸ ਦਾ ਮਤਲਬ ਸ਼ਿਵ ਦੇਵਤਾ ਨਹੀਂ, ਸਭ ਦਾ ਭਲਾ ਕਰਨ ਵਾਲਾ ਪ੍ਰਭੂ ਹੈ।",
+  "en": "Shiv: here the word does not mean the god Shiva, but God, who does good to all.",
+  "facts": [
+   {
+    "fact": "Shiv here is God, whose very nature is well-being",
+    "type": "commentary",
+    "source": "Darpan, Ang 207 and 1328 (ਸਿਵ ਜੋਤਿ; ਸਿਵ ਘਰਿ); Faridkot Teeka, Ang 1328",
+    "check": null
+   },
+   {
+    "fact": "śiva means auspicious, kind",
+    "type": "language",
+    "source": "monier-williams, शिव",
     "check": null
    }
   ]
