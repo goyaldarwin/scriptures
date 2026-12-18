@@ -3867,5 +3867,41 @@
     "check": null
    }
   ]
+ },
+ "eight-siddhis": {
+  "pa": "ਅੱਠ ਸਿੱਧੀਆਂ: ਉਹ ਕਰਾਮਾਤੀ ਤਾਕਤਾਂ ਜੋ ਜੋਗੀ ਹਾਸਲ ਕਰਨੀਆਂ ਚਾਹੁੰਦੇ ਸਨ: ਸਰੀਰ ਨੂੰ ਬਹੁਤ ਛੋਟਾ, ਵੱਡਾ, ਹੌਲਾ ਜਾਂ ਭਾਰਾ ਕਰ ਲੈਣਾ, ਮਨ-ਚਾਹੀ ਚੀਜ਼ ਪਾ ਲੈਣੀ, ਅਤੇ ਦੂਜਿਆਂ ਨੂੰ ਆਪਣੇ ਵੱਸ ਵਿੱਚ ਕਰ ਲੈਣਾ ਆਦਿ।",
+  "en": "The eight siddhis: miraculous powers that yogis sought to gain: to make the body tiny, huge, light or heavy, to get whatever one wants, to bring others under one's control, and the like.",
+  "facts": [
+   {
+    "fact": "the eight miraculous powers: anima, mahima, laghima, garima, prapti, prakamya, ishita, vashita; to make the body big, small or heavy, to get what one wishes, to bring all under control",
+    "type": "commentary",
+    "source": "Darpan, Ang 941 (pauri 31)",
+    "check": null
+   },
+   {
+    "fact": "eight of the yogis' powers: to become atomic, weightless or huge, and to enjoy or rule at will",
+    "type": "scripture",
+    "source": "bhagavata-purana 11.15.3-11.15.5",
+    "check": null
+   }
+  ]
+ },
+ "twelve-ten-orders": {
+  "pa": "ਜੋਗੀਆਂ ਦੇ ਬਾਰਾਂ ਪੰਥ ਹਨ ਅਤੇ ਸੰਨਿਆਸੀਆਂ ਦੇ ਦਸ (ਛੇ ਅਤੇ ਚਾਰ)। ਸੰਨਿਆਸੀਆਂ ਦੇ ਦਸ ਪੰਥਾਂ ਦੇ ਨਾਂ ਹਨ: ਤੀਰਥ, ਆਸ਼ਰਮ, ਬਨ, ਅਰਣਯ, ਗਿਰੀ, ਪਰਬਤ, ਸਾਗਰ, ਸਰਸਵਤੀ, ਭਾਰਤੀ ਅਤੇ ਪੁਰੀ।",
+  "en": "The yogis have twelve orders, and the sannyasis ten (six and four). The ten orders of the sannyasis are Tirath, Ashram, Ban, Aranya, Giri, Parbat, Sagar, Sarasvati, Bharati and Puri.",
+  "facts": [
+   {
+    "fact": "the yogis have twelve orders and the sannyasis ten, named here",
+    "type": "commentary",
+    "source": "Darpan, Ang 941-942 (pauri 34)",
+    "check": null
+   },
+   {
+    "fact": "sannyasis are of ten orders",
+    "type": "commentary",
+    "source": "Faridkot Teeka on ਬਾਰਹ ਮਹਿ ਜੋਗੀ ਭਰਮਾਏ, Ang 941",
+    "check": null
+   }
+  ]
  }
 }
