@@ -31,8 +31,8 @@ def use(work='guru-granth-sahib', commentary=False):
     B2 = have[0] if have else 'hi'; LANGS = ('en', *(have or ['hi']))
 use()
 OTHER = {'pa': ('\u0900-\u0963\u0966-\u097f', 'Devanagari'), 'hi': ('\u0a00-\u0a7f', 'Gurmukhi'), 'en': ('\u0900-\u097f\u0a00-\u0a7f', 'Indian letters')}
-CM_HEAD = {'hi': {'title': {'hi': 'व्याख्या — शास्त्र', 'en': 'Commentary in Hindi — Scriptures'}, 'order': 1},
-           'en': {'title': {'hi': 'अंग्रेज़ी व्याख्या — शास्त्र', 'en': 'Commentary in English — Scriptures'}, 'order': 2}}
+CM_HEAD = {'hi': {'title': {'hi': 'व्याख्या — शास्त्र', 'en': 'Commentary — Scriptures'}, 'order': 1},
+           'en': {'title': {'hi': 'व्याख्या — शास्त्र', 'en': 'Commentary — Scriptures'}, 'order': 2}}
 CM_ABOUT = ("Our commentary, written for this library from the traditional commentaries, each named where its reading is given: made by tools/meanings/footnotes.py -c "
             "from commentary-record/, which holds the facts and the source of each.")
 TYPES = ('scripture', 'commentary', 'history', 'tradition', 'language')

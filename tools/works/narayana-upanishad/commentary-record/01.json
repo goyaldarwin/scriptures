@@ -16,8 +16,8 @@
   ],
   "k1": [
    {
-    "hi": "यह खण्ड एक ही बात तीन ओरसे कहता है: सब नारायणसे निकलते हैं, उन्हींमें चलते हैं, उन्हींमें लौटते हैं। तैत्तिरीय उपनिषद्‌में ब्रह्मकी पहचान यही है: जिससे सब जन्मते, जिससे जीते और जिसमें समाते हैं। यहाँ उस ब्रह्मको एक नाम मिल जाता है। ब्रह्मा, रुद्र और इन्द्र भी सूचीमें हैं; जिन्हें हम आरम्भ मानते हैं, उनका भी आरम्भ है। नामकी व्याख्या महाभारतमें है: नार, यानी जल, उनका पहला निवास था; और वे मनुष्योंके अयन, यानी आश्रय, हैं। रामानुजाचार्यके लिये वेदान्तका परब्रह्म यही नारायण हैं।",
-    "en": "This khaṇḍa says one thing from three sides: all come from Nārāyaṇa, move in him and return to him. In the Taittirīya Upaniṣad this is how Brahman is known: that from which beings are born, by which they live and into which they enter. Here that Brahman is given a name. Brahmā, Rudra and Indra are in the list as well; those whom we take for the beginning have a beginning too. The Mahābhārata explains the name: the waters, nāra, were his first dwelling; and he is the ayana, the refuge, of men. For Rāmānuja the highest Brahman of the Vedānta is this Nārāyaṇa.",
+    "hi": "यह खण्ड एक ही बात तीन ओरसे कहता है: सब नारायणसे निकलते हैं, उन्हींमें चलते हैं, उन्हींमें लौटते हैं। तैत्तिरीय उपनिषद्‌में ब्रह्मकी पहचान यही है: जिससे सब जन्मते, जिससे जीते और जिसमें समाते हैं। यहाँ उस ब्रह्मको एक नाम मिल जाता है। ब्रह्मा, रुद्र और इन्द्र भी सूचीमें हैं; जिन्हें हम आरम्भ मानते हैं, उनका भी आरम्भ है। नामकी व्याख्या महाभारतमें है: जलका एक नाम ‘नार’ है (यह ‘नीर’से अलग शब्द है), और वही जल उनका पहला अयन, यानी निवास, था; और वे मनुष्योंके अयन, यानी आश्रय, हैं। रामानुजाचार्यके लिये वेदान्तका परब्रह्म यही नारायण हैं।",
+    "en": "This khaṇḍa says one thing from three sides: all come from Nārāyaṇa, move in him and return to him. In the Taittirīya Upaniṣad this is how Brahman is known: that from which beings are born, by which they live and into which they enter. Here that Brahman is given a name. Brahmā, Rudra and Indra are in the list as well; those whom we take for the beginning have a beginning too. The Mahābhārata explains the name: nāra is a name of the waters (a different word from nīra), and the waters were his first ayana, his dwelling; and he is the ayana, the refuge, of men. For Rāmānuja the highest Brahman of the Vedānta is this Nārāyaṇa.",
     "facts": [
      {
       "fact": "That from which beings are born, by which they live and into which they enter is Brahman",
@@ -35,6 +35,12 @@
       "fact": "Rāmānuja: Nārāyaṇa is the highest Brahman known from the Vedānta texts",
       "type": "commentary",
       "source": "Rāmānuja's Śrī-bhāṣya on II.2.43 (Thibaut), https://sacred-texts.com/hin/sbe48/sbe48246.htm",
+      "check": "confirmed"
+     },
+     {
+      "fact": "nāra, masculine plural, the waters (Manu 1.10), and nīra, water, are separate words",
+      "type": "language",
+      "source": "Monier-Williams and Apte, nāra; Monier-Williams, nīra",
       "check": "confirmed"
      }
     ]
