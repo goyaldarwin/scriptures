@@ -3188,5 +3188,17 @@
     "check": null
    }
   ]
+ },
+ "laahan": {
+  "pa": "ਲਾਹਣ: ਗੁੜ, ਕਿੱਕਰ ਦਾ ਸੱਕ ਅਤੇ ਪਾਣੀ, ਜੋ ਮੱਟੀ ਵਿੱਚ ਪਾ ਕੇ ਰੱਖਦੇ ਹਨ ਤਾਂ ਕਿ ਖ਼ਮੀਰ ਉੱਠ ਪਵੇ। ਫਿਰ ਇਸ ਨੂੰ ਭੱਠੀ ਉੱਤੇ ਚਾੜ੍ਹ ਕੇ ਸ਼ਰਾਬ ਕੱਢਦੇ ਹਨ।",
+  "en": "The mash (laahan): molasses, kikar bark and water, left in a clay pot to ferment. It is then heated on a fire, and liquor is distilled from it.",
+  "facts": [
+   {
+    "fact": "laahan is molasses, kikar bark and water put in a pot to ferment, from which liquor is then distilled",
+    "type": "commentary",
+    "source": "Santhya, pothi 7, Ang 553 (ਨਿਰੁਕਤ on ਲਾਹਣਿ); Darpan, Ang 553 (ਲਾਹਣਿ)",
+    "check": null
+   }
+  ]
  }
 }
