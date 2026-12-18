@@ -5,16 +5,21 @@
     "key": "moon-sun"
    }
   ],
+  "943.6": [
+   {
+    "key": "moon-sun"
+   }
+  ],
   "943.8": [
    {
-    "pa": "ਸੁੰਨ (ਖ਼ਾਲੀ): ਦਰਪਣ ਅਨੁਸਾਰ ਇੱਥੇ ਸੁੰਨ ਪ੍ਰਭੂ ਆਪ ਹੈ, ਜਿਸ ਦਾ ਕੋਈ ਰੂਪ ਨਹੀਂ ਅਤੇ ਜਿਸ ਵਿੱਚ ਮਾਇਆ ਦਾ ਕੋਈ ਖ਼ਿਆਲ ਨਹੀਂ ਉੱਠਦਾ।",
-    "en": "Sunn (emptiness): by the Darpan, Sunn here is God himself, who has no form and in whom no thought of Maya rises.",
+    "pa": "ਸੁੰਨ (ਖ਼ਾਲੀਪਣ): ਦਰਪਣ ਅਨੁਸਾਰ ਇੱਥੇ ਸੁੰਨ ਪ੍ਰਭੂ ਆਪ ਹੈ, ਜਿਸ ਵਿੱਚ ਮਾਇਆ ਦਾ ਕੋਈ ਖ਼ਿਆਲ ਨਹੀਂ ਉੱਠਦਾ।",
+    "en": "Sunn (emptiness): by the Darpan, Sunn here is God himself, in whom no thought of Maya rises.",
     "facts": [
      {
-      "fact": "Sunn in this pauri is the formless (nirgun) God in whom no thought of Maya rises",
+      "fact": "Sunn in this pauri is God himself (nirgun), in whom no thought of Maya rises",
       "type": "commentary",
-      "source": "Darpan, Ang 943, word note on ਸੁੰਨ",
-      "check": null
+      "source": "Darpan, Ang 943, word note on ਸੁੰਨ (pauri 51)",
+      "check": "confirmed"
      }
     ]
    },
@@ -29,17 +34,17 @@
   ],
   "944.5": [
    {
-    "pa": "ਦਸ ਉਂਗਲਾਂ: ਜੋਗੀ ਮੰਨਦੇ ਸਨ ਕਿ ਬਾਹਰ ਕੱਢਿਆ ਸਾਹ ਨੱਕ ਤੋਂ ਦਸ ਉਂਗਲਾਂ ਦੂਰ ਤੱਕ ਜਾਂਦਾ ਹੈ। ਤੁਕ ਵਿੱਚ ਇਹ ਗਿਣਤੀ 'ਤ੍ਰੈ ਸਤ' (ਤਿੰਨ ਅਤੇ ਸੱਤ) ਕਹਿ ਕੇ ਦੱਸੀ ਹੈ।",
-    "en": "Ten fingers' breadth: the yogis held that the breath let out goes ten fingers' breadth from the nose. The line gives the number as 'trai sat', three and seven.",
+    "pa": "ਦਸ ਉਂਗਲਾਂ: ਜੋਗੀ ਮੰਨਦੇ ਸਨ ਕਿ ਬਾਹਰ ਕੱਢਿਆ ਸਾਹ ਨੱਕ ਤੋਂ ਦਸ ਉਂਗਲਾਂ ਦੂਰ ਤੱਕ ਜਾਂਦਾ ਹੈ।",
+    "en": "Ten fingers' breadth: the yogis held that the breath let out goes ten fingers' breadth from the nose.",
     "from": [
      0
     ],
     "facts": [
      {
-      "fact": "the breath let out is said to go ten fingers' breadth from the nose; trai sat is three and seven",
+      "fact": "the yogis held that the breath let out goes ten fingers' breadth out from the nose",
       "type": "commentary",
-      "source": "Darpan, Ang 944 (ਤ੍ਰੈ ਸਤ ਅੰਗੁਲ ਵਾਈ); Faridkot Teeka, Ang 944, on the same line",
-      "check": null
+      "source": "Darpan, Ang 944 (pauri 58, note on ਵਾਈ: ਜੋਗੀਆਂ ਦੇ ਖ਼ਿਆਲ ਅਨੁਸਾਰ); Faridkot Teeka, Ang 944, on the same line (from the nose)",
+      "check": "confirmed"
      }
     ]
    }
@@ -65,6 +70,11 @@
     ]
    }
   ],
+  "945.5": [
+   {
+    "key": "navel-lotus"
+   }
+  ],
   "947.1": [
    {
     "key": "vaar",
@@ -73,23 +83,24 @@
     ]
    },
    {
-    "pa": "ਜੋਧਾ ਅਤੇ ਵੀਰਾ: ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਇਹ ਰਾਜੇ ਪੂਰਬਾਣ ਦੇ ਦੋ ਰਾਜਪੂਤ ਪੁੱਤਰ ਸਨ, ਜੋ ਅਕਬਰ ਦੀ ਫ਼ੌਜ ਨਾਲ ਲੜਦੇ ਮਾਰੇ ਗਏ। ਢਾਡੀਆਂ ਨੇ ਉਹਨਾਂ ਦੀ ਵਾਰ ਬਣਾਈ; ਇਹ ਵਾਰ ਉਸੇ ਦੀ ਸੁਰ (ਧੁਨੀ) ਤੇ ਗਾਉਣੀ ਹੈ।",
-    "en": "Jodha and Veera: by the Faridkot Teeka, two Rajput sons of Raja Poorban, who were killed fighting Akbar's army. Bards made a vaar about them, and this vaar is to be sung to its tune (dhuni).",
+    "pa": "ਜੋਧਾ ਅਤੇ ਵੀਰਾ: ਟੀਕਿਆਂ ਅਨੁਸਾਰ ਰਾਜਪੂਤ ਪੂਰਬਾਣ ਦੇ ਦੋ ਪੁੱਤਰ, ਜੋ ਅਕਬਰ ਦੀ ਫ਼ੌਜ ਨਾਲ ਲੜਦੇ ਮਾਰੇ ਗਏ। ਢਾਡੀਆਂ ਨੇ ਉਹਨਾਂ ਦੀ ਵਾਰ ਬਣਾਈ; ਇਹ ਵਾਰ ਉਸੇ ਦੀ ਸੁਰ (ਧੁਨੀ) ਤੇ ਗਾਉਣੀ ਹੈ।",
+    "en": "Jodha and Veera: by the commentaries, two sons of the Rajput Poorban, who were killed fighting Akbar's army. Bards made a vaar about them, and this vaar is to be sung to its tune (dhuni).",
     "from": [
      0
     ],
     "facts": [
      {
-      "fact": "Jodha and Veera were Rajput sons of Raja Purban, killed fighting an army sent by Akbar; bards made a vaar of it and this vaar is sung to its tune",
+      "fact": "Jodha and Veera were brothers, sons of the Rajput Poorban, killed fighting an army sent by Akbar; bards made a vaar of it, and this vaar is sung to its tune",
       "type": "commentary",
-      "source": "Faridkot Teeka, Ang 947, introduction to the vaar",
-      "check": null
+      "source": "Darpan, Ang 947, note on the heading ਜੋਧੈ ਵੀਰੈ ਪੂਰਬਾਣੀ ਕੀ ਧੁਨੀ; Shabdarth (SGPC 1936-41), Ang 947, foot of the page; Faridkot Teeka, Ang 947, introduction to the vaar (which calls Poorban a raja)",
+      "check": "corrected",
+      "was": "told as the Faridkot Teeka's alone, with Poorban a raja; the Darpan and the Shabdarth tell it too, and call him a Rajput"
      },
      {
       "fact": "the tune is that of the vaar of Jodha and Veera Poorbani",
       "type": "history",
-      "source": "https://fateh.sikhnet.com/sikhnet/gurbani.nsf/d9c75ce4db27be328725639a0063aecc/e43365ea66634903872565bc004de7d4!OpenDocument ; https://www.sikhiwiki.org/index.php/Vaar",
-      "check": null
+      "source": "guru-granth-sahib 947.1, the heading; https://www.sikhiwiki.org/index.php/Vaar",
+      "check": "confirmed"
      }
     ]
    }
@@ -118,8 +129,8 @@
      {
       "fact": "thirty-six ages means untold time, before creation",
       "type": "commentary",
-      "source": "Darpan, Ang 555 (ਜੁਗ ਛਤੀਹ—੩੬ ਜੁਗ, ਬੇਅੰਤ ਸਮਾ); Darpan, Ang 949",
-      "check": null
+      "source": "Darpan, Ang 949 (ਛਤੀਹ ਜੁਗ—ਕਈ ਜੁਗ, ਬੇਅੰਤ ਸਮਾ; before the world was made); Darpan, Ang 555 (ਜੁਗ ਛਤੀਹ)",
+      "check": "confirmed"
      }
     ]
    }
@@ -132,14 +143,14 @@
      {
       "fact": "the salok stands after Farid's on Ang 1380, which says that no blood comes from a body dyed in God",
       "type": "scripture",
-      "source": "guru-granth-sahib 1380 (Saloks of Sheikh Farid, 51 and 52); Darpan, Ang 947, introduction to the vaar (ਸਲੋਕਾਂ ਦਾ ਵੇਰਵਾ)",
-      "check": null
+      "source": "guru-granth-sahib 1380.11, 1380.12 (Saloks of Sheikh Farid, 51 and 52); Darpan, Ang 947, introduction to the vaar (ਸਲੋਕਾਂ ਦਾ ਵੇਰਵਾ)",
+      "check": "confirmed"
      },
      {
       "fact": "Guru Amar Das Ji spoke it to explain Farid's salok",
       "type": "commentary",
-      "source": "Darpan, Ang 949-950, note on the salok; Shabdarth (SGPC 1936-41), Ang 949",
-      "check": null
+      "source": "Darpan, Ang 949-950 and 1380, notes on the salok; Shabdarth (SGPC), Ang 949, note 25",
+      "check": "confirmed"
      }
     ]
    }
@@ -163,14 +174,21 @@
   ],
   "951.5": [
    {
-    "pa": "ਤੁਰਕ: ਉਸ ਵੇਲੇ ਦੇ ਮੁਸਲਮਾਨ ਹਾਕਮ। ਦਰਪਣ ਅਨੁਸਾਰ ਇਹ ਤੁਕਾਂ ਉਹਨਾਂ ਹਿੰਦੂ ਆਗੂਆਂ ਬਾਰੇ ਹਨ ਜੋ ਹਾਕਮਾਂ ਦਾ ਹੁਕਮ ਮੰਨਦੇ ਅਤੇ ਉਹਨਾਂ ਕੋਲ ਆਪਣੇ ਹੀ ਲੋਕਾਂ ਦੀਆਂ ਚੁਗਲੀਆਂ ਕਰਦੇ ਸਨ।",
-    "en": "Turks: the Muslim rulers of that time. By the Darpan, these lines are about the Hindu leaders who did the rulers' bidding and informed to them on their own people.",
+    "pa": "ਤੁਰਕ: ਉਸ ਵੇਲੇ ਦੇ ਮੁਸਲਮਾਨ ਹਾਕਮ। ਇਹ ਤੁਕਾਂ ਉਹਨਾਂ ਹਿੰਦੂਆਂ ਬਾਰੇ ਹਨ ਜੋ ਹਾਕਮਾਂ ਦੇ ਨਾਲ ਰਲ ਕੇ ਆਪਣੇ ਹੀ ਲੋਕਾਂ ਦੀ ਚੁਗਲੀ ਕਰਦੇ ਸਨ। 'ਤੁਰਕ ਮੰਤ੍ਰੁ' ਦਰਪਣ ਅਨੁਸਾਰ ਹਾਕਮਾਂ ਦਾ ਹੁਕਮ ਹੈ; ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਤੇ ਸ਼ਬਦਾਰਥ ਅਨੁਸਾਰ ਕਲਮਾ।",
+    "en": "Turks: the Muslim rulers of that time. These lines are about Hindus who sided with the rulers and informed on their own people. The Turks' word is, by the Darpan, the rulers' orders; by the Faridkot Teeka and the Shabdarth, the kalma, the Muslim creed.",
     "facts": [
      {
-      "fact": "the Turk here is the ruler; the lines are of Hindu leaders who keep his orders at heart and inform on the people to him",
+      "fact": "the lines are of Hindus (leaders, or clerks) who serve the rulers and inform on the people to them",
       "type": "commentary",
-      "source": "Darpan, Ang 951 (ਤੁਰਕ ਮੰਤ੍ਰੁ—ਤੁਰਕ (ਹਾਕਮ) ਦਾ ਮੰਤ੍ਰ)",
-      "check": null
+      "source": "Darpan, Ang 951; Faridkot Teeka, Ang 951 (ਹਿੰਦੂ ਮੁਨਸ਼ੀ, who speak against people to the raja)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "ਤੁਰਕ ਮੰਤ੍ਰੁ is the rulers' orders (Darpan), or the Islamic kalma (Faridkot Teeka, Shabdarth)",
+      "type": "commentary",
+      "source": "Darpan, Ang 951 (ਤੁਰਕ ਮੰਤ੍ਰੁ—ਤੁਰਕ (ਹਾਕਮ) ਦਾ ਮੰਤ੍ਰ); Faridkot Teeka, Ang 951 (ਤੁਰਕ ਮੰਤ੍ਰੁ, ਕਲਮਾ); Shabdarth (SGPC), Ang 951 (ਇਸਲਾਮੀ ਕਲਮਾ)",
+      "check": "corrected",
+      "was": "only the Darpan's reading was given; the two other commentaries read the kalma"
      }
     ]
    },
@@ -194,51 +212,52 @@
   ],
   "952.2": [
    {
-    "pa": "ਦਰਪਣ ਅਨੁਸਾਰ ਇੱਥੇ ਤਪੱਸਵੀਆਂ ਦੇ ਤਪਾਂ ਦੀ ਗੱਲ ਹੈ: ਪਾਣੀ ਵਿੱਚ ਖੜ੍ਹਨਾ, ਸਿਰ ਮੁਨਾਉਣਾ, ਬਹਿਸਾਂ ਜਿੱਤਣ ਲਈ ਦੇਸ ਦੇਸ ਫਿਰਨਾ, ਰੁੱਖਾਂ ਵਾਂਗ ਦੁੱਖ ਸਹਿਣਾ, ਹਾਥੀ ਵਾਂਗ ਲੱਕ ਨਾਲ ਸੰਗਲ ਬੰਨ੍ਹਣਾ, ਅਤੇ ਗਾਂ ਵਾਂਗ ਜੜ੍ਹਾਂ-ਬੂਟੀਆਂ ਖਾਣਾ।",
-    "en": "By the Darpan, these lines point to what ascetics did: standing in water, shaving the head, going from land to land to win debates, bearing pain like a tree, tying a chain round the waist like an elephant's, and living on roots as a cow does on grass.",
+    "pa": "ਦਰਪਣ ਅਨੁਸਾਰ ਇੱਥੇ ਸਾਧੂਆਂ ਦੇ ਤਪਾਂ ਵੱਲ ਇਸ਼ਾਰਾ ਹੈ: ਪਾਣੀ ਵਿੱਚ ਖੜ੍ਹਨਾ, ਸਿਰ ਮੁਨਾਉਣਾ, ਬਹਿਸਾਂ ਜਿੱਤਣ ਲਈ ਦੇਸ ਦੇਸ ਫਿਰਨਾ, ਰੁੱਖਾਂ ਵਾਂਗ ਦੁੱਖ ਸਹਿਣਾ, ਹਾਥੀ ਵਾਂਗ ਸੰਗਲ ਬੰਨ੍ਹਣਾ, ਅਤੇ ਗਾਂ ਦੇ ਘਾਹ ਖਾਣ ਵਾਂਗ ਜੜ੍ਹਾਂ ਖਾ ਕੇ ਜੀਣਾ।",
+    "en": "By the Darpan, these lines point to what ascetics did: standing in water, shaving the head, going from land to land to win debates, bearing pain like a tree, wearing a chain like an elephant, and living on roots as a cow does on grass.",
     "facts": [
      {
-      "fact": "each comparison points to an ascetic practice: standing in water, shaving the head, wandering to win debates, bearing pain, chains at the waist, eating roots",
+      "fact": "each comparison points to an ascetic practice: standing in water, shaving the head, wandering to win debates, bearing pain, a chain at the waist, eating roots",
       "type": "commentary",
       "source": "Darpan, Ang 952, meaning of the salok",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "952.3": [
    {
-    "pa": "ਇਹਨਾਂ ਪੰਜ ਸਲੋਕਾਂ ਵਿੱਚ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੱਸਦੇ ਹਨ ਕਿ ਸੱਚਾ ਗ੍ਰਿਹਸਤੀ, ਅਉਧੂਤ, ਉਦਾਸੀ, ਪਾਖੰਡੀ ਅਤੇ ਬੈਰਾਗੀ ਕੌਣ ਹੈ। ਹਰ ਸਲੋਕ ਵਿੱਚ ਇੱਕ ਜੋਗੀ ਦਾ ਨਾਂ ਹੈ; ਇੱਥੇ ਈਸਰ ਦਾ। ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਇਹ ਸਿੱਧਾਂ ਨਾਲ ਸਵਾਲ-ਜਵਾਬ ਹਨ।",
-    "en": "In these five saloks Guru Nanak Dev Ji tells who is a true householder, Avadhoot, Udasi, Pakhandi and Bairagi. Each names a yogi; here it is Isar. By the Faridkot Teeka, they are questions and answers with the Siddhas.",
+    "pa": "ਇਹਨਾਂ ਪੰਜ ਸਲੋਕਾਂ ਵਿੱਚ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੱਸਦੇ ਹਨ ਕਿ ਸੱਚਾ ਗ੍ਰਿਹਸਤੀ, ਅਉਧੂਤ, ਉਦਾਸੀ, ਪਾਖੰਡੀ ਅਤੇ ਬੈਰਾਗੀ ਕੌਣ ਹੈ। ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਇਹ ਸਿੱਧਾਂ ਦੇ ਸਵਾਲਾਂ ਦੇ ਜਵਾਬ ਹਨ। ਈਸਰ ਦਰਪਣ ਅਨੁਸਾਰ ਇੱਕ ਜੋਗੀ ਹੈ, ਸ਼ਬਦਾਰਥ ਅਨੁਸਾਰ ਇੱਕ ਗ੍ਰਿਹਸਤੀ।",
+    "en": "In these five saloks Guru Nanak Dev Ji tells who is a true householder, Avadhoot, Udasi, Pakhandi and Bairagi. By the Faridkot Teeka, they answer the Siddhas' questions. Isar is, by the Darpan, a yogi; by the Shabdarth, a householder.",
     "from": [
      0
     ],
     "facts": [
      {
-      "fact": "the five saloks define the true householder, Avadhoot, Udasi, Pakhandi and Bairagi, each with a name: Isar, Gorakh, Gopi Chand, Charpat, Bharthari",
+      "fact": "the five saloks define the true householder, Avadhoot, Udasi, Pakhandi and Bairagi",
       "type": "scripture",
       "source": "guru-granth-sahib 952.3-953.1",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "Isar was a yogi",
+      "fact": "Isar is a yogi (Darpan), a householder (Shabdarth)",
       "type": "commentary",
-      "source": "Darpan, Ang 952 (ਈਸ਼ਰ ਜੋਗੀ); the Shabdarth, Ang 952, calls him a householder",
-      "check": null
+      "source": "Darpan, Ang 952 (ਈਸ਼ਰ ਜੋਗੀ); Shabdarth (SGPC 1936-41), Ang 952, note 26 (ਇਕ ਗ੍ਰਿਹਸਤੀ ਦਾ ਨਾਮ); https://eos.learnpunjabi.org/ISAR.html has him a Gorakhpanthi yogi",
+      "check": "corrected",
+      "was": "the footnote called him a yogi and left out the Shabdarth's reading"
      },
      {
-      "fact": "they are questions and answers with the Siddhas",
+      "fact": "they are questions and answers with the Siddhas; Isar asks of the householder's duty",
       "type": "commentary",
       "source": "Faridkot Teeka, Ang 952, before the salok ਸੋ ਗਿਰਹੀ",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "952.4": [
    {
-    "pa": "ਅਉਧੂਤ: ਉਹ ਸਾਧੂ ਜਿਸ ਨੇ ਦੁਨੀਆ ਦੇ ਸਾਰੇ ਬੰਧਨ ਤੋੜ ਦਿੱਤੇ ਹੋਣ। ਦਰਪਣ ਅਨੁਸਾਰ ਇੱਥੇ ਸ਼ਿਵ ਦਾ ਮਤਲਬ ਪ੍ਰਭੂ ਹੈ।",
-    "en": "Avadhoot: a holy man who has broken every worldly tie. By the Darpan, Shiv here means God.",
+    "pa": "ਅਉਧੂਤ: ਉਹ ਸਾਧੂ ਜਿਸ ਨੇ ਦੁਨੀਆ ਦੇ ਸਾਰੇ ਬੰਧਨ ਤੋੜ ਦਿੱਤੇ ਹੋਣ। ਟੀਕਿਆਂ ਅਨੁਸਾਰ ਇੱਥੇ ਸ਼ਿਵ ਦਾ ਮਤਲਬ ਪ੍ਰਭੂ ਹੈ।",
+    "en": "Avadhoot: a holy man who has broken every worldly tie. By the commentaries, Shiv here means God.",
     "from": [
      0
     ],
@@ -246,14 +265,14 @@
      {
       "fact": "an Avadhoot has broken the ties of Maya",
       "type": "commentary",
-      "source": "Darpan, Ang 952 (ਅਉਧੂਤੀ)",
-      "check": null
+      "source": "Darpan, Ang 952 (ਅਉਧੂਤੀ); Apte, अवधूत",
+      "check": "confirmed"
      },
      {
       "fact": "Shiv here is God",
       "type": "commentary",
       "source": "Darpan, Ang 952 (ਸਿਵ); Faridkot Teeka, Ang 952; Shabdarth (SGPC 1936-41), Ang 952",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -270,57 +289,70 @@
       "fact": "king of Bengal who gave up his throne to become a yogi",
       "type": "tradition",
       "source": "https://publishing.cdlib.org/ucpressebooks/public/book/a-carnival-of-parting-the-tales-of-king-bharthari-and-king-gopi-chand-as-sung-and-told-by-madhu-natisar-nath-of-ghatiyali-rajasthan.html ; https://www.allaboutsikhs.com/natha-siddha-tradition-and-sri-guru-granth-sahib-dr-jodh-singh",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Bharthari's sister's son",
       "type": "tradition",
       "source": "https://publishing.cdlib.org/ucpressebooks/public/book/a-carnival-of-parting-the-tales-of-king-bharthari-and-king-gopi-chand-as-sung-and-told-by-madhu-natisar-nath-of-ghatiyali-rajasthan.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
    {
-    "pa": "ਚੰਦ ਅਤੇ ਸੂਰਜ: ਦਰਪਣ ਅਨੁਸਾਰ ਚੰਦ ਮਨ ਦੀ ਸ਼ਾਂਤੀ ਹੈ ਅਤੇ ਸੂਰਜ ਗਿਆਨ; ਸੱਚਾ ਉਦਾਸੀ ਦੋਹਾਂ ਨੂੰ ਇਕੱਠਾ ਰੱਖਦਾ ਹੈ। ਕੰਧ ਸਰੀਰ ਹੈ, ਜੋ ਵਿਕਾਰਾਂ ਵਿੱਚ ਨਹੀਂ ਡਿੱਗਦਾ।",
-    "en": "The moon and the sun: by the Darpan, the moon is the mind's peace and the sun is knowledge; a true Udasi holds the two together. The wall is the body, which does not fall into vice.",
+    "pa": "ਚੰਦ ਅਤੇ ਸੂਰਜ: ਦਰਪਣ ਅਨੁਸਾਰ ਮਨ ਦੀ ਸ਼ਾਂਤੀ ਅਤੇ ਗਿਆਨ, ਜਿਹਨਾਂ ਨੂੰ ਸੱਚਾ ਉਦਾਸੀ ਇਕੱਠਾ ਰੱਖਦਾ ਹੈ। ਕੰਧ ਸਰੀਰ ਹੈ: ਦਰਪਣ ਅਨੁਸਾਰ ਉਹ ਵਿਕਾਰਾਂ ਵਿੱਚ ਨਹੀਂ ਡਿੱਗਦਾ; ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਉਦਾਸੀ ਮੁੜ ਜਨਮ ਨਹੀਂ ਲੈਂਦਾ।",
+    "en": "The moon and the sun: by the Darpan, the mind's peace and knowledge, which a true Udasi holds together. The wall is the body: by the Darpan, it does not fall into vice; by the Faridkot Teeka, the Udasi is not born again.",
     "facts": [
      {
-      "fact": "the moon is peace, the sun the light of knowledge; the wall is the body, which does not fall into vices",
+      "fact": "the moon is peace or coolness, the sun knowledge; he holds the two together",
       "type": "commentary",
-      "source": "Darpan, Ang 952 (ਚੰਦ, ਸੂਰਜ, ਕੰਧੁ)",
-      "check": null
+      "source": "Darpan, Ang 952 (ਚੰਦ, ਸੂਰਜ); Shabdarth (SGPC), Ang 952",
+      "check": "confirmed"
      },
      {
-      "fact": "the moon is coolness and the sun knowledge; the wall is the body",
+      "fact": "the wall is the body, which does not fall into vices (Darpan); he does not come into a body again, free of birth and death (Faridkot Teeka)",
       "type": "commentary",
-      "source": "Shabdarth (SGPC 1936-41), Ang 952",
-      "check": null
+      "source": "Darpan, Ang 952 (ਕੰਧੁ); Faridkot Teeka, Ang 952, on ਤਿਸੁ ਉਦਾਸੀ ਕਾ ਪੜੈ ਨ ਕੰਧੁ",
+      "check": "corrected",
+      "was": "only the Darpan's reading of the wall was given"
      }
     ]
    }
   ],
   "952.6": [
    {
-    "pa": "ਪਾਖੰਡੀ: ਅੱਜ ਇਸ ਸ਼ਬਦ ਦਾ ਮਤਲਬ ਢੌਂਗੀ ਹੈ, ਪਰ ਇੱਥੇ ਇਹ ਇੱਕ ਫ਼ਿਰਕੇ ਦਾ ਨਾਂ ਹੈ: ਦਰਪਣ ਅਨੁਸਾਰ ਵਾਮ-ਮਾਰਗੀਆਂ ਦਾ, ਜੋ ਤੰਤਰਾਂ ਅਨੁਸਾਰ ਦੇਵੀ ਸ਼ਕਤੀ ਨੂੰ ਪੂਜਦੇ ਸਨ; ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਜੋਗੀਆਂ ਦਾ।",
-    "en": "Pakhandi: today the word means a hypocrite, but here it is the name of a sect: by the Darpan, one of the Vaam-margis (the 'left-hand path', who worshipped the goddess Shakti by the Tantras); by the Faridkot Teeka, one of the yogis.",
+    "pa": "ਪਾਖੰਡੀ: ਅੱਜ ਇਸ ਸ਼ਬਦ ਦਾ ਮਤਲਬ ਢੌਂਗੀ ਹੈ, ਪਰ ਇੱਥੇ ਇਹ ਸਾਧੂਆਂ ਦੇ ਇੱਕ ਫ਼ਿਰਕੇ ਦਾ ਨਾਂ ਹੈ: ਦਰਪਣ ਅਨੁਸਾਰ ਵਾਮ-ਮਾਰਗੀਆਂ ਦਾ, ਜੋ ਦੇਵੀ ਸ਼ਕਤੀ ਨੂੰ ਪੂਜਦੇ ਹਨ; ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਜੋਗੀਆਂ ਦਾ। ਚਰਪਟ: ਇੱਕ ਜੋਗੀ, ਜੋ ਸਿਧ ਗੋਸਟਿ ਵਿੱਚ ਵੀ ਗੁਰੂ ਜੀ ਨੂੰ ਸਵਾਲ ਪੁੱਛਦਾ ਹੈ।",
+    "en": "Pakhandi: today the word means a hypocrite, but here it is the name of a sect of ascetics: by the Darpan, of the Vaam-margis, who worship the goddess Shakti; by the Faridkot Teeka, of the yogis. Charpat: a yogi, who also questions the Guru in the Sidh Gosht.",
     "facts": [
      {
-      "fact": "a sect of unbelieving Vaam-margis",
+      "fact": "a sect of the Vaam-margis",
       "type": "commentary",
-      "source": "Darpan, Ang 952 (ਪਾਖੰਡੀ); Shabdarth (SGPC 1936-41), Ang 952 (ਇਕ ਵਾਮੀ ਮਤ)",
-      "check": null
+      "source": "Darpan, Ang 952 (ਪਾਖੰਡੀ—ਨਾਸਤਕ ਵਾਮ-ਮਾਰਗੀਆਂ ਦਾ ਇਕ ਫ਼ਿਰਕਾ); Shabdarth (SGPC), Ang 952 (ਇਕ ਵਾਮੀ ਮਤ)",
+      "check": "confirmed"
      },
      {
       "fact": "a name among the yogis",
       "type": "commentary",
-      "source": "Faridkot Teeka, Ang 952",
-      "check": null
+      "source": "Faridkot Teeka, Ang 952 (ਪਾਖੰਡੀ, ਜੋਗੀਆਂ ਕੀ ਸੰਗਿਆ)",
+      "check": "confirmed"
      },
      {
-      "fact": "the left-hand practices are those of the Tantras, the worship of Shakti",
+      "fact": "the left-hand practices (vāmācāra) are the worship of Shakti",
       "type": "language",
-      "source": "monier-williams, vāmācāra",
-      "check": null
+      "source": "Monier-Williams, वामाचार",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the word means a heretic or hypocrite",
+      "type": "language",
+      "source": "Monier-Williams, पाषण्ड",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Charpat is a yogi who questions the Guru in the Sidh Gosht",
+      "type": "scripture",
+      "source": "guru-granth-sahib 938.6; Darpan, Ang 938 (ਚਰਪਟ ਜੋਗੀ); https://eos.learnpunjabi.org/CHARPAT%20NATH.html",
+      "check": "confirmed"
      }
     ]
    }
@@ -340,18 +372,9 @@
   ],
   "953.5": [
    {
-    "pa": "ਅਜ਼ਰਾਈਲ: ਇਸਲਾਮ ਵਿੱਚ ਮੌਤ ਦਾ ਫ਼ਰਿਸ਼ਤਾ, ਜੋ ਬੰਦੇ ਦੀ ਜਾਨ ਕੱਢ ਕੇ ਲੈ ਜਾਂਦਾ ਹੈ।",
-    "en": "Azrail (Azrael): in Islamic tradition the angel of death, who takes the soul out of the body.",
+    "key": "azrail",
     "from": [
      0
-    ],
-    "facts": [
-     {
-      "fact": "Azrael is the angel of death in Islam, who takes the soul",
-      "type": "tradition",
-      "source": "Darpan, Ang 953 and 724 (ਅਜਰਾਈਲੁ); https://en.wikipedia.org/wiki/Azrael",
-      "check": null
-     }
     ]
    }
   ],
@@ -367,19 +390,19 @@
       "fact": "Gautama put the marks on Indra's whole body (a thousand, in the translation) for Ahalya's sake",
       "type": "scripture",
       "source": "mahabharata 13.41.21",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the thousand are the punishment Gautam gave Indra for deceiving Ahalya",
       "type": "commentary",
       "source": "Darpan, Ang 953; Faridkot Teeka, Ang 953",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
    {
-    "pa": "ਪਰਸ ਰਾਮ: ਕੁਹਾੜੇ ਵਾਲਾ ਬ੍ਰਾਹਮਣ ਸੂਰਮਾ। ਦਰਪਣ ਅਨੁਸਾਰ ਉਹ ਰੋਇਆ ਕਿਉਂਕਿ ਸ੍ਰੀ ਰਾਮ ਚੰਦਰ ਨੇ ਉਸ ਦਾ ਬਲ ਖਿੱਚ ਲਿਆ। ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਉਹ ਘਰ ਆਇਆ ਤਾਂ ਪਿਤਾ ਨੂੰ ਮਰਿਆ ਪਿਆ ਵੇਖਿਆ।",
-    "en": "Paras Ram (Parashuram): a Brahmin warrior who carried an axe. By the Darpan, he wept because Ramchandra took away his might; by the Faridkot Teeka, because he came home and found his father killed.",
+    "pa": "ਪਰਸ ਰਾਮ: ਕੁਹਾੜੇ ਵਾਲਾ ਬ੍ਰਾਹਮਣ ਸੂਰਮਾ। ਦਰਪਣ ਅਨੁਸਾਰ ਉਹ ਇਸ ਲਈ ਰੋਇਆ ਕਿ ਸ੍ਰੀ ਰਾਮ ਚੰਦਰ ਨੇ ਉਸ ਦਾ ਬਲ ਖਿੱਚ ਲਿਆ ਸੀ; ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਇਸ ਲਈ ਕਿ ਘਰ ਆ ਕੇ ਉਸ ਨੇ ਪਿਤਾ ਨੂੰ ਮਰਿਆ ਵੇਖਿਆ।",
+    "en": "Paras Ram (Parashuram): a Brahmin warrior who carried an axe. By the Darpan, he wept because Ramchandra had taken away his might; by the Faridkot Teeka, because he came home and found his father killed.",
     "from": [
      0
     ],
@@ -388,31 +411,31 @@
       "fact": "Rama left Parashurama powerless",
       "type": "scripture",
       "source": "valmiki-ramayana bala.76.11-bala.76.12",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "he came back to the hermitage and found his father Jamadagni killed",
       "type": "scripture",
       "source": "bhagavata-purana 9.16.10-9.16.15",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the axe",
       "type": "scripture",
       "source": "bhagavata-purana 9.16.16",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the two readings of the line",
       "type": "commentary",
       "source": "Darpan, Ang 953; Faridkot Teeka, Ang 953",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
    {
     "pa": "ਅਜੈ (ਰਾਜਾ ਅਜ): ਸ੍ਰੀ ਰਾਮ ਚੰਦਰ ਦਾ ਦਾਦਾ। ਦਰਪਣ ਅਨੁਸਾਰ ਉਸ ਨੇ ਇੱਕ ਸਾਧੂ ਨੂੰ ਭਿੱਖਿਆ ਵਿੱਚ ਲਿੱਦ ਦਿੱਤੀ, ਜੋ ਪਿੱਛੋਂ ਉਸ ਨੂੰ ਆਪ ਖਾਣੀ ਪਈ। ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਉਹ ਰਾਣੀ ਦੇ ਮਰਨ ਦੇ ਦੁੱਖ ਵਿੱਚ ਰਾਜ ਛੱਡ ਕੇ ਭਿੱਖਿਆ ਮੰਗਣ ਲੱਗਾ।",
-    "en": "Ajai (King Aj): Ramchandra's grandfather. By the Darpan, he gave a holy man horse dung as alms, and later had to eat it himself. By the Faridkot Teeka, he left his throne in grief at his queen's death and lived by begging.",
+    "en": "Ajai (King Aj): Ramchandra's grandfather. By the Darpan, he gave a holy man horse dung as alms, and later had to eat it himself. By the Faridkot Teeka, he left his throne in grief at his queen's death and begged for alms.",
     "from": [
      0
     ],
@@ -421,34 +444,34 @@
       "fact": "Aj, Ram's grandfather, gave a holy man dung as alms and had to eat it",
       "type": "commentary",
       "source": "Darpan, Ang 953; Shabdarth (SGPC 1936-41), Ang 953",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Aj, father of Dasrath, gave up his throne in grief for his queen Indumati and begged",
       "type": "commentary",
       "source": "Faridkot Teeka, Ang 953",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
    {
-    "pa": "ਪਾਂਡਵ: ਮਹਾਭਾਰਤ ਦੇ ਪੰਜ ਭਰਾ। ਜੂਏ ਵਿੱਚ ਰਾਜ ਹਾਰ ਕੇ ਉਹ ਬਾਰਾਂ ਸਾਲ ਜੰਗਲ ਵਿੱਚ ਰਹੇ, ਅਤੇ ਤੇਰ੍ਹਵੇਂ ਸਾਲ ਭੇਸ ਬਦਲ ਕੇ ਰਾਜੇ ਵਿਰਾਟ ਦੇ ਨੌਕਰ ਬਣੇ: ਭੀਮ ਰਸੋਈਆ ਸੀ ਅਤੇ ਅਰਜਨ ਨਾਚ ਸਿਖਾਉਂਦਾ ਸੀ।",
-    "en": "The Pandavs: the five brothers of the Mahabharata. They lost their kingdom at dice, lived twelve years in the forest, and in the thirteenth served King Virat in disguise: Bhim as a cook, Arjan as a dancing teacher.",
+    "pa": "ਪਾਂਡਵ: ਮਹਾਭਾਰਤ ਦੇ ਪੰਜ ਭਰਾ। ਉਹ ਜੂਏ ਵਿੱਚ ਰਾਜ ਹਾਰ ਕੇ ਬਾਰਾਂ ਸਾਲ ਜੰਗਲ ਵਿੱਚ ਰਹੇ, ਅਤੇ ਤੇਰ੍ਹਵੇਂ ਸਾਲ ਭੇਸ ਬਦਲ ਕੇ ਰਾਜੇ ਵਿਰਾਟ ਦੇ ਨੌਕਰ ਬਣੇ।",
+    "en": "The Pandavs: the five brothers of the Mahabharata. They lost their kingdom at dice, lived twelve years in the forest, and in the thirteenth served King Virat in disguise.",
     "from": [
      1
     ],
     "facts": [
      {
-      "fact": "in the year in hiding Bhima was Virata's cook, Arjuna taught dancing, Nakula kept the horses",
+      "fact": "in the year in hiding they took service with King Virata: Bhima as a cook, Arjuna to teach dancing, Nakula for the horses",
       "type": "scripture",
-      "source": "mahabharata 4.8.7-4.8.11, 4.11.10, 4.12.9",
-      "check": null
+      "source": "mahabharata 4.8.7-4.8.11, 4.11.8-4.11.10, 4.12.9",
+      "check": "confirmed"
      },
      {
       "fact": "they had lost all at dice; twelve years in the forest and a thirteenth in hiding",
       "type": "commentary",
       "source": "Faridkot Teeka, Ang 954 (ਰੋਵਹਿ ਪਾਂਡਵ ਭਏ ਮਜੂਰ)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -459,20 +482,20 @@
     ]
    },
    {
-    "pa": "ਕੰਨ ਪੜਵਾਉਣ ਵਾਲੇ ਰਾਜੇ: ਭਰਥਰੀ ਅਤੇ ਗੋਪੀ ਚੰਦ ਵਰਗੇ, ਜੋ ਰਾਜ ਛੱਡ ਕੇ ਜੋਗੀ ਬਣੇ। ਜੋਗੀ ਕੰਨ ਪੜਵਾ ਕੇ ਮੁੰਦਰਾਂ ਪਾਉਂਦੇ ਅਤੇ ਮੰਗ ਕੇ ਖਾਂਦੇ ਸਨ।",
-    "en": "The kings with split ears: such as Bharthari and Gopi Chand, who gave up their thrones and became yogis. Yogis had their ears split to wear earrings, and begged for their food.",
+    "pa": "ਕੰਨ ਪੜਵਾਉਣ ਵਾਲੇ ਰਾਜੇ: ਭਰਥਰੀ ਅਤੇ ਗੋਪੀ ਚੰਦ ਵਰਗੇ, ਜੋ ਰਾਜ ਛੱਡ ਕੇ ਜੋਗੀ ਬਣੇ। ਜੋਗੀ ਕੰਨ ਪੜਵਾ ਕੇ ਮੁੰਦਰਾਂ ਪਾਉਂਦੇ ਹਨ।",
+    "en": "The kings with split ears: such as Bharthari and Gopi Chand, who gave up their thrones and became yogis. Yogis have their ears split to wear earrings.",
     "facts": [
      {
       "fact": "the kings are Bharthari, Gopi Chand and the like, turned yogis",
       "type": "commentary",
       "source": "Darpan, Ang 953-954 (ਰਾਜੇ); Shabdarth (SGPC 1936-41), Ang 954",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Nath yogis have their ears split and wear earrings",
       "type": "history",
       "source": "https://publishing.cdlib.org/ucpressebooks/public/book/a-carnival-of-parting-the-tales-of-king-bharthari-and-king-gopi-chand-as-sung-and-told-by-madhu-natisar-nath-of-ghatiyali-rajasthan.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -487,8 +510,8 @@
   ],
   "955.2": [
    {
-    "pa": "ਸਾਉਣੀ ਅਤੇ ਹਾੜ੍ਹੀ ਪੰਜਾਬ ਦੀਆਂ ਦੋ ਫ਼ਸਲਾਂ ਹਨ: ਸਾਉਣੀ ਮੀਂਹਾਂ ਵਿੱਚ ਬੀਜੀ ਜਾਂਦੀ ਹੈ, ਹਾੜ੍ਹੀ ਸਿਆਲ ਵਿੱਚ ਬੀਜ ਕੇ ਗਰਮੀਆਂ ਦੇ ਸ਼ੁਰੂ ਵਿੱਚ ਵੱਢੀ ਜਾਂਦੀ ਹੈ। ਔਤਰਾ: ਜਿਸ ਦਾ ਕੋਈ ਪੁੱਤਰ ਨਾ ਹੋਵੇ; ਭਾਵ, ਉਹ ਦੁਨੀਆ ਤੋਂ ਖ਼ਾਲੀ ਹੱਥ ਜਾਂਦਾ ਹੈ।",
-    "en": "Sawan and Haarh name Punjab's two harvests: one is sown in the rains of Sawan, the other is sown in winter and reaped at the start of summer. Without an heir (autra): a man with no son; that is, he leaves the world with nothing to show for his life.",
+    "pa": "ਸਾਉਣੀ ਅਤੇ ਹਾੜ੍ਹੀ ਪੰਜਾਬ ਦੀਆਂ ਦੋ ਫ਼ਸਲਾਂ ਹਨ: ਸਾਉਣੀ ਮੀਂਹਾਂ ਵਿੱਚ ਬੀਜੀ ਜਾਂਦੀ ਹੈ, ਹਾੜ੍ਹੀ ਸਿਆਲ ਵਿੱਚ ਬੀਜ ਕੇ ਗਰਮੀਆਂ ਦੇ ਸ਼ੁਰੂ ਵਿੱਚ ਵੱਢੀ ਜਾਂਦੀ ਹੈ। ਔਤਰਾ: ਜਿਸ ਦੇ ਕੋਈ ਔਲਾਦ ਨਾ ਹੋਵੇ; ਭਾਵ, ਉਸ ਦਾ ਜੀਵਨ ਬੇਕਾਰ ਗਿਆ।",
+    "en": "Sawan and Haarh name Punjab's two harvests: one is sown in the rains, the other is sown in winter and reaped at the start of summer. Without an heir (autra): a man with no child; that is, his life has gone to waste.",
     "from": [
      0
     ],
@@ -497,27 +520,27 @@
       "fact": "Sawan and Haarh here are the two crops, sauni and haarhi",
       "type": "commentary",
       "source": "Darpan, Ang 955",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "kharif (sauni) is sown with the monsoon; rabi (haarhi) is sown about November and reaped in April or May",
       "type": "history",
       "source": "https://en.wikipedia.org/wiki/Kharif_crop ; https://en.wikipedia.org/wiki/Rabi_crop",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "autra is a man without a child; his life is wasted",
       "type": "commentary",
       "source": "Darpan, Ang 955 (ਅਉਤੁ)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "956.1": [
    {
-    "pa": "ਹਲਾਲ: ਇਸਲਾਮੀ ਕਾਨੂੰਨ (ਸ਼ਰ੍ਹਾ) ਅਨੁਸਾਰ ਉਹੀ ਮਾਸ ਜਾਇਜ਼ ਹੈ ਜਿਸ ਦਾ ਜਾਨਵਰ ਅੱਲਾ ਦਾ ਨਾਂ ਲੈ ਕੇ ਤਿੱਖੀ ਛੁਰੀ ਨਾਲ ਕੋਹਿਆ ਜਾਵੇ ਅਤੇ ਲਹੂ ਵਗ ਜਾਵੇ। ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਗੁਰੂ ਜੀ ਨੇ ਇਹ ਸਲੋਕ ਸ਼ੇਖ ਬ੍ਰਹਮ ਨੂੰ ਕਿਹਾ, ਜੋ ਉਹਨਾਂ ਲਈ ਬੱਕਰਾ ਲਿਆਇਆ ਸੀ।",
-    "en": "Halal: by Islamic law, meat is lawful when the animal is killed with a sharp knife in Allah's name and its blood is drained. By the Faridkot Teeka, the Guru spoke this to Sheikh Brahm, who had brought a goat for his guest.",
+    "pa": "ਹਲਾਲ: ਇਸਲਾਮੀ ਕਾਨੂੰਨ (ਸ਼ਰ੍ਹਾ) ਅਨੁਸਾਰ ਉਹੀ ਮਾਸ ਜਾਇਜ਼ ਹੈ ਜਿਸ ਦਾ ਜਾਨਵਰ ਅੱਲਾ ਦਾ ਨਾਂ ਲੈ ਕੇ ਤਿੱਖੀ ਛੁਰੀ ਨਾਲ ਕੋਹਿਆ ਜਾਵੇ ਅਤੇ ਲਹੂ ਵਗ ਜਾਵੇ। ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਗੁਰੂ ਜੀ ਨੇ ਇਹ ਸਲੋਕ ਸ਼ੇਖ ਬ੍ਰਹਮ ਨੂੰ ਕਿਹਾ, ਜੋ ਉਹਨਾਂ ਨੂੰ ਖੁਆਉਣ ਲਈ ਬੱਕਰਾ ਲਿਆਇਆ ਸੀ।",
+    "en": "Halal: by Islamic law, meat is lawful when the animal is killed with a sharp knife in Allah's name and its blood runs out. By the Faridkot Teeka, the Guru spoke this salok to Sheikh Brahm, who had brought a goat to feed him.",
     "from": [
      0
     ],
@@ -526,13 +549,13 @@
       "fact": "halal slaughter: a very sharp knife, God's name spoken, the blood drained",
       "type": "tradition",
       "source": "https://en.wikipedia.org/wiki/Dhabihah",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "spoken to Sheikh Brahm, who brought a goat to entertain the Guru",
       "type": "commentary",
       "source": "Faridkot Teeka, Ang 956, before the salok ਸਚ ਕੀ ਕਾਤੀ",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -577,36 +600,33 @@
      {
       "fact": "the first lines are addressed to the soul-bride who has left the Husband Lord; from ਨਾ ਹਉ ਭੁਲੀ she answers",
       "type": "commentary",
-      "source": "Darpan, Ang 959, meaning of the salok",
-      "check": null
+      "source": "Darpan, Ang 959, meaning of the salok; Faridkot Teeka, Ang 959 (one sakhi counsels another; ਹੇ ਸਖੀ ਨਾ ਮੈਂ ਭੁਲੀ)",
+      "check": "confirmed"
      }
     ]
    }
   ],
   "960.2": [
    {
-    "pa": "ਚੱਕਰ: ਵਿਸ਼ਨੂੰ ਦਾ ਗੋਲ ਹਥਿਆਰ। ਵੈਸ਼ਨੋ ਉਸ ਦੇ ਨਿਸ਼ਾਨ ਆਪਣੀਆਂ ਬਾਹਾਂ ਅਤੇ ਸਰੀਰ ਤੇ ਲਾਉਂਦੇ ਹਨ।",
-    "en": "The disc (chakra): Vishnu's round weapon. Vaishnavs put its mark on their arms and bodies.",
+    "pa": "ਚੱਕਰ: ਵਿਸ਼ਨੂੰ ਦਾ ਗੋਲ ਹਥਿਆਰ। ਵੈਸ਼ਨੋ (ਵਿਸ਼ਨੂੰ ਦੇ ਭਗਤ) ਉਸ ਦੇ ਨਿਸ਼ਾਨ ਆਪਣੀਆਂ ਬਾਹਾਂ ਅਤੇ ਸਰੀਰ ਤੇ ਲਾਉਂਦੇ ਹਨ।",
+    "en": "The disc (chakra): Vishnu's round weapon. Vaishnavs, the devotees of Vishnu, put its mark on their arms and bodies.",
     "from": [
      0
     ],
     "facts": [
      {
-      "fact": "he marks his body with the chakra",
+      "fact": "a Vaishnav, a devotee of Vishnu, marks his body with the chakra",
       "type": "commentary",
-      "source": "Darpan, Ang 960; Faridkot Teeka, Ang 960",
-      "check": null
+      "source": "Darpan, Ang 960 (ਬੈਸਨੋ—ਵਿਸ਼ਨੂੰ ਦਾ ਭਗਤ; ਚੱਕਰ ਬਣਾਉਂਦਾ ਹੈ); Faridkot Teeka, Ang 960",
+      "check": "confirmed"
      },
      {
       "fact": "Vaishnavas are marked with Vishnu's discus and conch on the upper arms or shoulders",
       "type": "history",
       "source": "https://www.roots.gov.sg/Collection-Landing/listing/1082491 ; https://cirdis-archive.univie.ac.at/ecsas2021/papers/mbk7d/",
-      "check": null
+      "check": "confirmed"
      }
     ]
-   },
-   {
-    "key": "baisno"
    },
    {
     "key": "swan"
@@ -623,8 +643,8 @@
      {
       "fact": "korrhu is the grain that does not soften when the pulse is cooked",
       "type": "commentary",
-      "source": "Faridkot Teeka, Ang 960 (ਕੋਰੜੂ)",
-      "check": null
+      "source": "Darpan, Ang 960 (ਜੋ ਰਿੰਨ੍ਹਿਆਂ ਗਲਦਾ ਨਹੀਂ); Faridkot Teeka, Ang 960 (ਕੋਰੜੂ)",
+      "check": "confirmed"
      }
     ]
    }
@@ -647,11 +667,14 @@
   "955.8": [
    {
     "from": 0,
-    "why": "the meaning itself says that the khumb is the washerman's vat"
+    "why": "the meaning itself says that the khumb is the washerman's vat",
+    "en": "Khumb: the washerman's vat or steaming pit, in which new cloth is boiled and bleached.",
+    "pa": "ਖੁੰਬ: ਧੋਬੀ ਦੀ ਭੱਠੀ ਜਾਂ ਕੜਾਹਾ, ਜਿਸ ਵਿੱਚ ਨਵਾਂ ਕੱਪੜਾ ਉਬਾਲ ਕੇ ਚਿੱਟਾ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।"
    }
   ]
  },
  "meaning_fixes": [],
  "new_shared": {},
- "checked": false
+ "checked": true,
+ "applied": true
 }

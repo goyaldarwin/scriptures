@@ -3913,14 +3913,14 @@
    {
     "fact": "the moon is peace, the sun knowledge; the sun in the moon's house is knowledge rising in a heart at peace",
     "type": "commentary",
-    "source": "Darpan, Ang 943 (pauris 48-49); Faridkot Teeka, Ang 943 and 945",
-    "check": null
+    "source": "Darpan, Ang 943 (pauris 48-49); Faridkot Teeka, Ang 943 and 945 (the moon as peace, and as the sato quality)",
+    "check": "confirmed"
    },
    {
     "fact": "moon and sun are terms of the yogis",
     "type": "commentary",
     "source": "Shabdarth (SGPC 1936-41), Ang 943, note on the pauri (ਜੋਗੀਆਂ ਦੇ ਇਸਤਲਾਹੀ ਸ਼ਬਦ)",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -3931,20 +3931,26 @@
    {
     "fact": "the breath begins at the navel, and the navel-chakra is its pillar",
     "type": "commentary",
-    "source": "Darpan, Ang 945 (ਨਾਭਿ ਪਵਨੁ; ਨਾਭਿ ਕਮਲ)",
-    "check": null
+    "source": "Darpan, Ang 945 (pauri 65, ਪ੍ਰਾਣਾਂ ਦਾ ਆਰੰਭ ਨਾਭੀ ਤੋਂ; pauri 66, ਨਾਭੀ ਦੇ ਚੱਕਰ ਦੀ ਥੰਮ੍ਹੀ); Faridkot Teeka, Ang 945",
+    "check": "confirmed"
+   },
+   {
+    "fact": "the yogis speak of the navel-lotus as the breath's support",
+    "type": "scripture",
+    "source": "guru-granth-sahib 945.5, the Siddhas' question",
+    "check": "confirmed"
    }
   ]
  },
  "yogi-earrings": {
   "pa": "ਮੁੰਦਰਾਂ: ਨਾਥ ਜੋਗੀ ਆਪਣੇ ਪੰਥ ਵਿੱਚ ਆਉਣ ਵੇਲੇ ਕੰਨ ਪੜਵਾ ਕੇ ਉਹਨਾਂ ਵਿੱਚ ਵੱਡੀਆਂ ਮੁੰਦਰਾਂ ਪਾਉਂਦੇ ਹਨ। ਇਸ ਲਈ ਉਹਨਾਂ ਨੂੰ ਕੰਨ-ਪਾਟੇ ਵੀ ਆਖਦੇ ਹਨ।",
-  "en": "The yogis' earrings (mundra): when a Nath yogi joins his order, his ears are split and large rings are put in them. So these yogis are also called kan-pate, 'split-eared'.",
+  "en": "The yogis' earrings (mundra): when a Nath yogi joins his order, his ears are split and large rings are put in them. So these yogis are also called kann-paate, 'split-eared'.",
   "facts": [
    {
-    "fact": "Nath yogis wear large earrings in split ears, cut at initiation, and are called split-eared (kanphata)",
+    "fact": "a Nath yogi's ears are cut at his initiation, he wears large earrings in them, and is called split-eared (kanphata)",
     "type": "history",
-    "source": "https://publishing.cdlib.org/ucpressebooks/public/book/a-carnival-of-parting-the-tales-of-king-bharthari-and-king-gopi-chand-as-sung-and-told-by-madhu-natisar-nath-of-ghatiyali-rajasthan.html ; https://www.allaboutsikhs.com/natha-siddha-tradition-and-sri-guru-granth-sahib-dr-jodh-singh",
-    "check": null
+    "source": "https://publishing.cdlib.org/ucpressebooks/public/book/a-carnival-of-parting-the-tales-of-king-bharthari-and-king-gopi-chand-as-sung-and-told-by-madhu-natisar-nath-of-ghatiyali-rajasthan.html (introduction); https://mahavidya.ca/2019/12/28/the-kanphata-yogis/ (large earrings, the name); Darpan, Ang 938 (ਕੰਨ-ਪਾਟੇ, ਵੱਡੀਆਂ ਮੁੰਦਰਾਂ)",
+    "check": "confirmed"
    }
   ]
  },
@@ -3956,13 +3962,13 @@
     "fact": "anjuli is the hollow of the two hands held out to ask, and so a prayer",
     "type": "commentary",
     "source": "Darpan, Ang 1007 (note on ਅੰਜੁਲੀ); monier-williams, अञ्जलि",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "the name stands over hymns of Guru Arjan Dev Ji in Raag Maru, which are prayers (ਅਰਜ਼ੋਈਆਂ)",
     "type": "commentary",
     "source": "guru-granth-sahib 1007.4, 1019.2 (headings); Darpan, Ang 1020 (closing note on the numbers)",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -3974,7 +3980,7 @@
     "fact": "solhe are hymns of sixteen stanzas, some with more or fewer, only in Raag Maru, without a Rahao",
     "type": "commentary",
     "source": "Darpan, Ang 1020 (note on ਸੋਲਹੇ)",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -3986,67 +3992,73 @@
     "fact": "renouncers light smoking fires and put their bodies through hardship by them as penance",
     "type": "commentary",
     "source": "Darpan, Ang 1012-1013 (ਧੂਣੀਆਂ, stanza 3) and Ang 1025 (the meaning of stanza 14)",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "penance amid five fires in summer",
     "type": "scripture",
     "source": "shiva-purana 4.28.5, 4.28.40",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
  "guru-to-kabir": {
-  "pa": "ਇਹ ਸਲੋਕ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦਾ ਹੈ, ਪਰ ਇਸ ਵਿੱਚ ਨਾਂ ਕਬੀਰ ਜੀ ਦਾ ਹੈ। ਕਬੀਰ ਜੀ ਦੀ ਗੱਲ ਹੋਰ ਖੋਲ੍ਹਣ ਲਈ ਗੁਰੂ ਜੀ ਨੇ ਕੁਝ ਸਲੋਕ ਉਹਨਾਂ ਨੂੰ ਬੁਲਾ ਕੇ ਲਿਖੇ; ਇਹ ਕਬੀਰ ਜੀ ਦੇ ਸਲੋਕਾਂ ਵਿੱਚ ਵੀ ਦਰਜ ਹਨ (ਅੰਗ ੧੩੭੫-੧੩੭੬)।",
-  "en": "This salok is by Guru Arjan Dev Ji, though the name in it is Kabir Ji's. To open out what Kabir Ji had said, the Guru wrote a few saloks that speak to him; they stand among Kabir Ji's saloks too (Ang 1375–1376).",
+  "pa": "ਇਹ ਸਲੋਕ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦਾ ਹੈ, ਪਰ ਇਸ ਵਿੱਚ ਨਾਂ ਕਬੀਰ ਜੀ ਦਾ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ਗੁਰੂ ਜੀ ਨੇ ਇਹ ਕਬੀਰ ਜੀ ਦੇ ਸਲੋਕਾਂ ਦੇ ਨਾਲ, ਉਹਨਾਂ ਦੀ ਗੱਲ ਹੋਰ ਖੋਲ੍ਹਣ ਲਈ ਲਿਖਿਆ; ਇਹ ਉਹਨਾਂ ਵਿੱਚ ਵੀ ਦਰਜ ਹੈ (ਅੰਗ ੧੩੭੫-੧੩੭੬)।",
+  "en": "This salok is by Guru Arjan Dev Ji, though the name in it is Kabir Ji's. By the Darpan, the Guru wrote it to go with Kabir Ji's own saloks and carry their thought further; it stands among them too (Ang 1375–1376).",
   "facts": [
    {
     "fact": "the saloks are Guru Arjan Dev Ji's, written to go with Kabir Ji's own and so with his name; they are nos. 210, 211 and 214 of Kabir Ji's saloks",
     "type": "commentary",
     "source": "Darpan, Ang 965 (notes on ਕਬੀਰਾ ਹਮਰਾ ਕੋ ਨਹੀ and on ਕਬੀਰ ਧਰਤੀ ਸਾਧ ਕੀ)",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "they stand again at Ang 1375-1376",
     "type": "scripture",
     "source": "guru-granth-sahib 1375.15, 1375.16, 1376.1",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
  "guru-to-farid": {
-  "pa": "ਇਹ ਸਲੋਕ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦਾ ਹੈ, ਪਰ ਇਸ ਵਿੱਚ ਨਾਂ ਸੂਫ਼ੀ ਫ਼ਕੀਰ ਸ਼ੇਖ਼ ਫ਼ਰੀਦ ਜੀ ਦਾ ਹੈ। ਗੁਰੂ ਜੀ ਨੇ ਇਹ ਫ਼ਰੀਦ ਜੀ ਦੇ ਸਲੋਕ ਦੇ ਨਾਲ ਲਿਖਿਆ, ਜਿਸ ਵਿੱਚ ਉਹ ਸਾਰੀ ਦੁਨੀਆ ਨੂੰ ਦੁਖੀ ਵੇਖਦੇ ਹਨ; ਇਹ ਉੱਥੇ ਵੀ ਦਰਜ ਹੈ (ਅੰਗ ੧੩੮੨)।",
-  "en": "This salok is by Guru Arjan Dev Ji, though the name in it is that of the Sufi saint Sheikh Farid Ji. The Guru wrote it to go with a salok in which Farid Ji sees the whole world in pain; it stands there too (Ang 1382).",
+  "pa": "ਇਹ ਸਲੋਕ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦਾ ਹੈ, ਪਰ ਇਸ ਵਿੱਚ ਨਾਂ ਸੂਫ਼ੀ ਫ਼ਕੀਰ ਸ਼ੇਖ਼ ਫ਼ਰੀਦ ਜੀ ਦਾ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ਗੁਰੂ ਜੀ ਨੇ ਇਹ ਫ਼ਰੀਦ ਜੀ ਦੇ ਉਸ ਸਲੋਕ ਦੇ ਨਾਲ ਲਿਖਿਆ, ਜਿਸ ਵਿੱਚ ਉਹ ਸਾਰੀ ਦੁਨੀਆ ਨੂੰ ਦੁਖੀ ਵੇਖਦੇ ਹਨ; ਇਹ ਉੱਥੇ ਵੀ ਦਰਜ ਹੈ (ਅੰਗ ੧੩੮੨)।",
+  "en": "This salok is by Guru Arjan Dev Ji, though the name in it is that of the Sufi saint Sheikh Farid Ji. By the Darpan, the Guru wrote it to go with a salok in which Farid Ji sees the whole world in pain; it stands there too (Ang 1382).",
   "facts": [
    {
     "fact": "both saloks are Guru Arjan Dev Ji's, nos. 82 and 83 of Farid Ji's saloks, written to go with his no. 81, on pain in every house",
     "type": "commentary",
     "source": "Darpan, Ang 966 (note on the two saloks)",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "they stand again at Ang 1382, after Farid Ji's salok ਫਰੀਦਾ ਮੈ ਜਾਨਿਆ ਦੁਖੁ ਮੁਝ ਕੂ",
     "type": "scripture",
     "source": "guru-granth-sahib 1382.3, 1382.4, 1382.5",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
  "basak-churning": {
-  "pa": "ਬਾਸਕ: ਸੱਪਾਂ ਦਾ ਰਾਜਾ, ਜਿਸ ਨੂੰ ਸਮੁੰਦਰ ਰਿੜਕਣ ਵੇਲੇ ਪਹਾੜ ਦੀ ਮਧਾਣੀ ਦੁਆਲੇ ਰੱਸੀ (ਨੇਤ੍ਰੇ) ਵਾਂਗ ਵਲਿਆ ਸੀ। ਦਰਪਣ ਅਨੁਸਾਰ ਇੱਥੇ ਸਮੁੰਦਰ ਗੁਰੂ ਦਾ ਸ਼ਬਦ ਹੈ, ਪਹਾੜ ਉੱਚੀ ਸੁਰਤ, ਸੱਪ ਕਾਬੂ ਕੀਤਾ ਮਨ, ਅਤੇ ਰਤਨ ਰੱਬੀ ਗੁਣ।",
-  "en": "Basak (Vasuki): the king of snakes, wound like a rope round the mountain that was the churning staff when the ocean was churned. By the Darpan, here the ocean is the Guru's Shabad, the mountain a lofty mind, the snake the mind brought under control, and the jewels God's virtues.",
+  "pa": "ਬਾਸਕ: ਸੱਪਾਂ ਦਾ ਰਾਜਾ। ਪੁਰਾਣਾਂ ਦੀ ਕਥਾ ਵਿੱਚ ਦੇਵਤਿਆਂ ਅਤੇ ਦੈਂਤਾਂ ਨੇ ਪਹਾੜ ਨੂੰ ਮਧਾਣੀ ਅਤੇ ਬਾਸਕ ਨੂੰ ਰੱਸੀ (ਨੇਤ੍ਰਾ) ਬਣਾ ਕੇ ਸਮੁੰਦਰ ਰਿੜਕਿਆ, ਅਤੇ ਚੌਦਾਂ ਰਤਨ ਨਿਕਲੇ। ਦਰਪਣ ਅਨੁਸਾਰ ਇੱਥੇ ਸਮੁੰਦਰ ਗੁਰੂ ਦਾ ਸ਼ਬਦ ਹੈ, ਪਹਾੜ ਉੱਚੀ ਸੁਰਤ, ਸੱਪ ਕਾਬੂ ਕੀਤਾ ਹੋਇਆ ਮਨ, ਅਤੇ ਰਤਨ ਰੱਬੀ ਗੁਣ।",
+  "en": "Basak (Vasuki): the king of snakes. In the Puranas' story the gods and the demons churned the ocean with a mountain as the staff and Basak as the rope, and fourteen jewels came out. By the Darpan, here the ocean is the Guru's Shabad, the mountain a lofty mind, the snake the mind brought under control, and the jewels God's virtues.",
   "facts": [
    {
     "fact": "the mountain was the churning rod and Vasuki, king of snakes, the rope",
     "type": "scripture",
     "source": "bhagavata-purana 8.6.23, 8.7.2",
-    "check": null
+    "check": "confirmed"
+   },
+   {
+    "fact": "fourteen jewels came out of the churned ocean",
+    "type": "commentary",
+    "source": "Darpan, Ang 967 (ਚਉਦਹ ਰਤਨ, pauri 4); Faridkot Teeka, Ang 967",
+    "check": "confirmed"
    },
    {
     "fact": "ocean: the Shabad; mountain: lofty awareness; snake: the mind held in check; jewels: divine virtues",
     "type": "commentary",
     "source": "Darpan, Ang 967 (pauri 4) and 968 (pauri 6)",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -4057,13 +4069,55 @@
    {
     "fact": "thirty-six ages means countless ages, endless time",
     "type": "commentary",
-    "source": "Darpan, Ang 1061 and 555 (ਜੁਗ ਛਤੀਹ)",
-    "check": null
+    "source": "Darpan, Ang 1061 and 555 (ਜੁਗ ਛਤੀਹ); Faridkot Teeka, Ang 555 and 1061",
+    "check": "confirmed"
    },
    {
     "fact": "it is the darkness of the time before the world was made",
     "type": "commentary",
     "source": "Darpan on ਛਤੀਹ ਜੁਗ ਗੁਬਾਰੁ ਸਾ (Ang 949)",
+    "check": "confirmed"
+   }
+  ]
+ },
+ "dhaul": {
+  "pa": "ਧੌਲ: ਪੁਰਾਣੀ ਮਨੌਤ ਸੀ ਕਿ ਧਰਤੀ ਨੂੰ ਇੱਕ ਬਲਦ ਨੇ ਆਪਣੇ ਸਿੰਙਾਂ ਉੱਤੇ ਚੁੱਕਿਆ ਹੋਇਆ ਹੈ। ਜਪੁਜੀ ਸਾਹਿਬ ਵਿੱਚ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਕਹਿੰਦੇ ਹਨ ਕਿ ਉਹ ਬਲਦ ਅਸਲ ਵਿੱਚ ਧਰਮ ਹੈ, ਜੋ ਦਇਆ ਤੋਂ ਜੰਮਿਆ ਹੈ (ਅੰਗ ੩)।",
+  "en": "Dhaul: by an old belief, a bull that holds up the earth on its horns. In Japji Sahib Guru Nanak Dev Ji says that the bull is really dharam, born of compassion (Ang 3).",
+  "facts": [
+   {
+    "fact": "a bull was believed to hold up the earth on its horns",
+    "type": "tradition",
+    "source": "Darpan, Ang 1021 (ਆਪੇ ਧਰਤੀ ਧਉਲੁ ਅਕਾਸੰ) and Ang 3",
+    "check": null
+   },
+   {
+    "fact": "the bull is dharam, the son of compassion",
+    "type": "scripture",
+    "source": "guru-granth-sahib, Ang 3 (Japji, pauri 16: ਧੌਲੁ ਧਰਮੁ ਦਇਆ ਕਾ ਪੂਤੁ)",
+    "check": null
+   }
+  ]
+ },
+ "ghariyal": {
+  "pa": "ਘੜਿਆਲ: ਪਿੱਤਲ ਵਰਗੀ ਧਾਤ ਦੀ ਮੋਟੀ ਥਾਲੀ, ਜਿਸ ਨੂੰ ਸਮਾਂ ਦੱਸਣ ਲਈ ਹਰ ਘੜੀ (੨੪ ਮਿੰਟ) ਬਾਅਦ ਕੁੱਟਿਆ ਜਾਂਦਾ ਸੀ। ਇਸ ਤਰ੍ਹਾਂ ਸਾਰਾ ਦਿਨ ਉਸ ਨੂੰ ਮਾਰ ਪੈਂਦੀ ਰਹਿੰਦੀ ਸੀ।",
+  "en": "The gong (ghariyal): a thick plate of brass or like metal that was struck after every ghari (24 minutes) to tell the time. So all day long it went on being beaten.",
+  "facts": [
+   {
+    "fact": "a ghariyal is a plate of brass or the like on which the hours are struck",
+    "type": "language",
+    "source": "Platts, ghaṛiyāl",
+    "check": null
+   },
+   {
+    "fact": "it is struck after every ghari, and again at each pahar",
+    "type": "commentary",
+    "source": "Darpan, Ang 1379 (ਘੜੀਏ ਘੜੀਏ ਮਾਰੀਐ; darpan.txt line 179996) and Ang 1088",
+    "check": null
+   },
+   {
+    "fact": "a ghari is 24 minutes",
+    "type": "language",
+    "source": "Monier-Williams and Apte, ghaṭikā",
     "check": null
    }
   ]

@@ -26,23 +26,20 @@
   ],
   "1051.1": [
    {
-    "key": "brahma-vishnu-shiva"
-   },
-   {
-    "pa": "ਮੂਲ (ਜੜ੍ਹ) ਪ੍ਰਭੂ ਹੈ, ਜਿਸ ਤੋਂ ਸਾਰੀ ਦੁਨੀਆ ਬਣੀ। ਡਾਲੀਆਂ, ਦਰਪਣ ਅਨੁਸਾਰ, ਮਾਇਆ ਦੀਆਂ ਚੀਜ਼ਾਂ ਹਨ; ਫ਼ਰੀਦਕੋਟ ਟੀਕੇ ਅਨੁਸਾਰ, ਦੇਵਤੇ, ਜਿਨ੍ਹਾਂ ਨੂੰ ਲੋਕ ਪ੍ਰਭੂ ਦੀ ਥਾਂ ਪੂਜਦੇ ਹਨ।",
+    "pa": "ਮੂਲ (ਜੜ੍ਹ) ਪ੍ਰਭੂ ਹੈ, ਜਿਸ ਤੋਂ ਸਾਰੀ ਦੁਨੀਆ ਬਣੀ। ਡਾਲੀਆਂ, ਦਰਪਣ ਅਨੁਸਾਰ, ਮਾਇਆ ਦੀਆਂ ਚੀਜ਼ਾਂ ਹਨ; ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ, ਦੇਵਤੇ, ਜਿਨ੍ਹਾਂ ਨੂੰ ਲੋਕ ਪ੍ਰਭੂ ਦੀ ਥਾਂ ਪੂਜਦੇ ਹਨ।",
     "en": "The root is God, from whom the whole world came. The branches are, by the Darpan, the things of Maya; by the Faridkot Teeka, the gods, whom people worship in God's place.",
     "facts": [
      {
       "fact": "the root is God, the maker of the world; the branches are the things of Maya",
       "type": "commentary",
       "source": "Darpan, Ang 1051 (ਮੂਲਿ, ਡਾਲੀ)",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "the root is God; those on the branches are those who worship the gods",
+      "fact": "the root is God; those on the branches are those who worship the gods instead of him",
       "type": "commentary",
       "source": "Faridkot Teeka on ਡਾਲੀ ਲਾਗੇ ਤਿਨੀ ਜਨਮੁ ਗਵਾਇਆ (Ang 1051)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -51,9 +48,6 @@
    }
   ],
   "1052.1": [
-   {
-    "key": "solhe"
-   },
    {
     "key": "simriti-shastra"
    }
@@ -65,14 +59,21 @@
   ],
   "1055.1": [
    {
-    "pa": "ਦੈਂਤ: ਦਰਪਣ ਅਨੁਸਾਰ ਇੱਥੇ ਭਾਵ ਬੰਦੇ ਦੇ ਅੰਦਰਲੇ ਵਿਕਾਰ ਹਨ: ਕਾਮ, ਕ੍ਰੋਧ ਅਤੇ ਬਾਕੀ।",
-    "en": "The demons: by the Darpan, these are the vices within a person: lust, anger and the rest.",
+    "pa": "ਦੈਂਤ: ਦਰਪਣ ਅਤੇ ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਇੱਥੇ ਭਾਵ ਬੰਦੇ ਦੇ ਅੰਦਰਲੀਆਂ ਬੁਰਾਈਆਂ ਹਨ, ਜਿਵੇਂ ਕਾਮ।",
+    "en": "The demons: by the Darpan and the Faridkot Teeka, these are the evils within a person, such as lust.",
     "facts": [
      {
       "fact": "the demons here are lust and the other vices within a person",
       "type": "commentary",
-      "source": "Darpan, Ang 1055-1056 (ਅਸੁਰ ਸੰਘਾਰਣੁ)",
-      "check": null
+      "source": "Darpan, Ang 1056 (ਅਸੁਰ ਸੰਘਾਰਣੁ: ਕਾਮਾਦਿਕ)",
+      "check": "corrected",
+      "was": "the note named anger too, which the Darpan does not, and gave the reading as the Darpan's alone"
+     },
+     {
+      "fact": "the Faridkot Teeka too reads them as the demonic qualities (ਆਸੁਰੀ ਸੰਪਤਾ), not as demons of a story",
+      "type": "commentary",
+      "source": "Faridkot Teeka on ਮੇਰਾ ਪ੍ਰਭੁ ਸਾਚਾ ਅਸੁਰ ਸੰਘਾਰਣੁ (Ang 1056)",
+      "check": "confirmed"
      }
     ]
    }
@@ -89,8 +90,8 @@
   ],
   "1058.1": [
    {
-    "pa": "ਨਾਦ: ਉਹ ਆਵਾਜ਼ ਜੋ ਜੋਗੀ ਆਪਣੀ ਸਿੰਙੀ (ਸਿੰਙ ਦਾ ਛੋਟਾ ਵਾਜਾ) ਵਜਾ ਕੇ ਕੱਢਦੇ ਹਨ। ਵੇਦ: ਹਿੰਦੂਆਂ ਦੇ ਚਾਰ ਪੁਰਾਣੇ ਧਰਮ-ਗ੍ਰੰਥ, ਜੋ ਪੰਡਿਤ ਪੜ੍ਹਦੇ ਹਨ।",
-    "en": "Naad: the sound yogis raise by blowing their small horn (singi). The Veda: the four ancient holy books of the Hindus, which pandits read.",
+    "pa": "ਨਾਦ: ਉਹ ਆਵਾਜ਼ ਜੋ ਜੋਗੀ ਆਪਣੀ ਸਿੰਙੀ (ਸਿੰਗ ਦਾ ਛੋਟਾ ਵਾਜਾ) ਵਜਾ ਕੇ ਕੱਢਦੇ ਹਨ। ਵੇਦ: ਹਿੰਦੂਆਂ ਦੇ ਚਾਰ ਧਰਮ-ਗ੍ਰੰਥ, ਜੋ ਪੰਡਿਤ ਪੜ੍ਹਦੇ ਹਨ।",
+    "en": "Naad: the sound yogis raise by blowing their small horn (singi). The Veda: the four holy books of the Hindus, which pandits read.",
     "from": [
      0
     ],
@@ -99,13 +100,20 @@
       "fact": "the Naad is the yogis' blowing of the singi; the pandits read the Vedas",
       "type": "commentary",
       "source": "Darpan, Ang 1058 (ਨਾਦ; ਅਰਥ of stanza 1)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the Vedas are four",
       "type": "scripture",
       "source": "bhagavata-purana 1.4.19-1.4.20; guru-granth-sahib 1066.1",
-      "check": null
+      "check": "corrected",
+      "was": "the note called them ancient, which neither source says"
+     },
+     {
+      "fact": "the singi is a small horn that yogis blow",
+      "type": "commentary",
+      "source": "Darpan, glosses of ਸਿੰਙੀ (darpan.txt lines 25063, 87959, 107496)",
+      "check": "confirmed"
      }
     ]
    }
@@ -136,12 +144,34 @@
     "key": "brahma"
    },
    {
-    "key": "kasumbha"
+    "pa": "ਸੂਹਾ ਰੰਗ: ਕਸੁੰਭੇ ਦੇ ਫੁੱਲ ਦਾ ਸ਼ੋਖ਼ ਲਾਲ ਰੰਗ, ਜੋ ਛੇਤੀ ਫਿੱਕਾ ਪੈ ਜਾਂਦਾ ਹੈ। ਇੱਥੇ ਭਾਵ ਮਾਇਆ ਦੇ ਥੋੜ੍ਹੇ ਦਿਨਾਂ ਦੇ ਸੁਖ ਹਨ।",
+    "en": "The crimson colour: the bright red dye of the safflower (kasumbha), which soon fades. Here it stands for the short-lived pleasures of Maya.",
+    "facts": [
+     {
+      "fact": "the crimson colour here is the safflower's, and stands for Maya",
+      "type": "commentary",
+      "source": "Darpan, Ang 1066 (ਸੂਹਾ ਰੰਗੁ, and the meaning of stanza 7)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "it is the safflower's colour: the enjoyment of worldly pleasures, which lasts a few days",
+      "type": "commentary",
+      "source": "Faridkot Teeka on ਸੂਹਾ ਰੰਗੁ ਦਿਨ ਥੋੜੇ ਹੋਵੈ (Ang 1066)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the safflower's red dye is bright and soon fades",
+      "type": "commentary",
+      "source": "Darpan, Ang 963 (ਰੰਗਿ ਕਸੁੰਭੈ)",
+      "check": "confirmed"
+     }
+    ]
    }
   ]
  },
  "dropped": {},
  "meaning_fixes": [],
  "new_shared": {},
- "checked": false
+ "checked": true,
+ "applied": true
 }

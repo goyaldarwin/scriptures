@@ -346,25 +346,6 @@
  },
  "dropped": {},
  "meaning_fixes": [],
- "new_shared": {
-  "dhaul": {
-   "pa": "ਧੌਲ: ਪੁਰਾਣੀ ਮਨੌਤ ਸੀ ਕਿ ਧਰਤੀ ਨੂੰ ਇੱਕ ਬਲਦ ਨੇ ਆਪਣੇ ਸਿੰਙਾਂ ਉੱਤੇ ਚੁੱਕਿਆ ਹੋਇਆ ਹੈ। ਜਪੁਜੀ ਸਾਹਿਬ ਵਿੱਚ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਕਹਿੰਦੇ ਹਨ ਕਿ ਉਹ ਬਲਦ ਅਸਲ ਵਿੱਚ ਧਰਮ ਹੈ, ਜੋ ਦਇਆ ਤੋਂ ਜੰਮਿਆ ਹੈ (ਅੰਗ ੩)।",
-   "en": "Dhaul: by an old belief, a bull that holds up the earth on its horns. In Japji Sahib Guru Nanak Dev Ji says that the bull is really dharam, born of compassion (Ang 3).",
-   "facts": [
-    {
-     "fact": "a bull was believed to hold up the earth on its horns",
-     "type": "tradition",
-     "source": "Darpan, Ang 1021 (ਆਪੇ ਧਰਤੀ ਧਉਲੁ ਅਕਾਸੰ) and Ang 3",
-     "check": null
-    },
-    {
-     "fact": "the bull is dharam, the son of compassion",
-     "type": "scripture",
-     "source": "guru-granth-sahib, Ang 3 (Japji, pauri 16: ਧੌਲੁ ਧਰਮੁ ਦਇਆ ਕਾ ਪੂਤੁ)",
-     "check": null
-    }
-   ]
-  }
- },
+ "new_shared": {},
  "checked": false
 }

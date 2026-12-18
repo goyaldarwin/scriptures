@@ -2,11 +2,8 @@
  "notes": {
   "963.4": [
    {
-    "key": "kasumbha"
-   },
-   {
-    "pa": "ਇਸ ਸਲੋਕ ਅਤੇ ਅਗਲੇ ਸਲੋਕਾਂ ਵਿੱਚ ਗੁਰੂ ਜੀ ਜੀਵ-ਵਹੁਟੀ ਬਣ ਕੇ ਬੋਲਦੇ ਹਨ; ਉਸ ਦਾ ਮਿੱਤਰ ਪ੍ਰਭੂ ਹੈ। 'ਨਾਨਕ ਜੀ' ਗੁਰੂ ਜੀ ਦਾ ਆਪਣਾ ਨਾਂ ਹੈ, ਜਿਵੇਂ ਵਹੁਟੀ ਉਹਨਾਂ ਨਾਲ ਗੱਲ ਕਰ ਰਹੀ ਹੋਵੇ।",
-    "en": "In this salok and the ones after it the Guru speaks as a soul-bride; her Friend is God. 'Nanak Ji' is the Guru's own name, as if the bride were talking to him.",
+    "pa": "ਇਸ ਸਲੋਕ ਅਤੇ ਇਹੋ ਜਿਹੇ ਅਗਲੇ ਸਲੋਕਾਂ ਵਿੱਚ ਗੁਰੂ ਜੀ ਜੀਵ-ਵਹੁਟੀ ਬਣ ਕੇ ਬੋਲਦੇ ਹਨ; ਉਸ ਦਾ ਮਿੱਤਰ ਪ੍ਰਭੂ ਹੈ। 'ਨਾਨਕ ਜੀ' ਗੁਰੂ ਜੀ ਦਾ ਆਪਣਾ ਨਾਂ ਹੈ, ਜਿਵੇਂ ਵਹੁਟੀ ਉਹਨਾਂ ਨਾਲ ਗੱਲ ਕਰ ਰਹੀ ਹੋਵੇ।",
+    "en": "In this salok and the ones like it that follow, the Guru speaks as a soul-bride; her Friend is God. 'Nanak Ji' is the Guru's own name, as if the bride were talking to him.",
     "from": [
      0
     ],
@@ -15,7 +12,7 @@
       "fact": "the speaker is a woman (ਭੁਲੀ, ਲਹਦੀ), the soul; the friend she has lost is God; she addresses 'Nanak Ji'",
       "type": "commentary",
       "source": "Darpan, Ang 963 (salok 1 with pauri 13); guru-granth-sahib 963.4, 963.5, 963.7, 963.8",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -29,13 +26,13 @@
       "fact": "mother-in-law: avidya; father-in-law: attachment to the body; elder brother-in-law: Jam, the fear of death",
       "type": "commentary",
       "source": "Darpan, Ang 963 (ਸਸੁ, ਸਸੁਰਾ, ਜੇਠ)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "sifting ashes: they may try as they like, they have no power over me",
       "type": "commentary",
       "source": "Darpan, Ang 963 (ਭਸੁ ਪੁਣੇਦੇ ਵਤਨੁ)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -62,9 +59,6 @@
   ],
   "965.8": [
    {
-    "key": "guru-to-kabir"
-   },
-   {
     "key": "dharam-raj"
    }
   ],
@@ -73,42 +67,38 @@
     "key": "guru-to-farid"
    }
   ],
-  "966.2": [
-   {
-    "key": "guru-to-farid"
-   }
-  ],
   "966.7": [
    {
-    "pa": "ਬਲਵੰਡ ਅਤੇ ਸੱਤਾ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦੇ ਦਰਬਾਰ ਦੇ ਰਬਾਬੀ ਸਨ (ਡੂਮ: ਮਰਾਸੀ)। ਕਹਿੰਦੇ ਹਨ ਕਿ ਉਹ ਗੁਰੂ ਜੀ ਨਾਲ ਰੁੱਸ ਕੇ ਚਲੇ ਗਏ ਸਨ; ਜਦੋਂ ਮਾਫ਼ੀ ਮਿਲੀ, ਤਾਂ ਉਹਨਾਂ ਨੇ ਗੁਰੂ ਸਾਹਿਬਾਨ ਦੀ ਵਡਿਆਈ ਵਿੱਚ ਇਹ ਵਾਰ ਗਾਈ। ਦਰਪਣ ਅਨੁਸਾਰ ਪਹਿਲੀਆਂ ਤਿੰਨ ਪਉੜੀਆਂ ਬਲਵੰਡ ਦੀਆਂ ਹਨ, ਬਾਕੀ ਪੰਜ ਸੱਤੇ ਦੀਆਂ।",
-    "en": "Balvand and Satta were rabab players at Guru Arjan Dev Ji's court (doom: a minstrel by caste). By tradition they quarrelled with the Guru and left; when they were forgiven, they sang this vaar in praise of the Gurus. By the Darpan the first three pauris are Balvand's and the other five Satta's.",
+    "pa": "ਬਲਵੰਡ ਅਤੇ ਸੱਤਾ ਗੁਰੂ ਦੇ ਦਰਬਾਰ ਵਿੱਚ ਕੀਰਤਨ ਕਰਨ ਵਾਲੇ ਰਬਾਬੀ ਸਨ (ਡੂਮ: ਮਰਾਸੀ)। ਪਰੰਪਰਾ ਹੈ ਕਿ ਉਹ ਗੁਰੂ ਜੀ ਨਾਲ ਰੁੱਸ ਕੇ ਚਲੇ ਗਏ ਸਨ; ਜਦੋਂ ਮਾਫ਼ੀ ਮਿਲੀ, ਤਾਂ ਉਹਨਾਂ ਨੇ ਗੁਰੂ ਸਾਹਿਬਾਨ ਦੀ ਵਡਿਆਈ ਵਿੱਚ ਇਹ ਵਾਰ ਗਾਈ। ਫ਼ਰੀਦਕੋਟ ਵਾਲਾ ਟੀਕਾ ਅਤੇ ਦਰਪਣ ਇਹ ਗੱਲ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦੇ ਸਮੇਂ ਦੀ ਦੱਸਦੇ ਹਨ, ਸ਼ਬਦਾਰਥ ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਦੇ ਸਮੇਂ ਦੀ।",
+    "en": "Balvand and Satta were rabab players, minstrels by caste (doom), who sang at the Guru's court. By tradition they fell out with the Guru and left; when he forgave them, they sang this vaar in praise of the Gurus. The Faridkot Teeka and the Darpan place this in Guru Arjan Dev Ji's time, the Shabdarth in Guru Angad Dev Ji's.",
     "from": [
      0
     ],
     "facts": [
      {
-      "fact": "they were rababis, doom (mirasi) by caste, and sang the vaar in Guru Arjan Dev Ji's court",
+      "fact": "they were rababis, doom (mirasi) by caste, who sang kirtan at the Guru's court",
       "type": "commentary",
-      "source": "Darpan, Ang 966 (heading of the vaar)",
-      "check": null
+      "source": "Faridkot Teeka, Ang 966 (before the first line of the vaar); Darpan, Ang 966 (introduction to the vaar); https://www.sikhiwiki.org/index.php/Balvand_Rai (mirasi)",
+      "check": "confirmed"
      },
      {
       "fact": "they left in anger, were forgiven, and then praised the Gurus in this vaar",
       "type": "tradition",
-      "source": "Faridkot Teeka, Ang 966 (before ਨਾਉ ਕਰਤਾ ਕਾਦਰੁ); https://www.sikhiwiki.org/index.php/Balvand_Rai",
-      "check": null
+      "source": "Faridkot Teeka, Ang 966 (before the first line of the vaar); Shabdarth, Ang 966 (note 2); https://www.sikhiwiki.org/index.php/Balvand_Rai",
+      "check": "confirmed"
      },
      {
-      "fact": "pauris 1-3 are Balvand's, 4-8 Satta's",
+      "fact": "the quarrel was with Guru Arjan Dev Ji by the Faridkot Teeka and the Darpan, with Guru Angad Dev Ji by the Shabdarth",
       "type": "commentary",
-      "source": "Darpan, Ang 966 (note on the heading); guru-granth-sahib 967.1, 968.1 (each names himself)",
-      "check": null
+      "source": "Faridkot Teeka, Ang 966; Darpan, Ang 966 (introduction: ਕਿਹੜੇ ਹਾਲਾਤ ਵਿਚ ਸੱਤਾ ਬਲਵੰਡ ਰੁੱਸੇ); Shabdarth, Ang 966 (note 2)",
+      "check": "corrected",
+      "was": "only Guru Arjan Dev Ji's court was named; which pauris are whose is left out, as the commentaries disagree and the verses do not need it"
      }
     ]
    },
    {
-    "pa": "ਲਹਣਾ: ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਦਾ ਪਹਿਲਾ ਨਾਂ, ਗੁਰੂ ਬਣਨ ਤੋਂ ਪਹਿਲਾਂ ਦਾ। ਛਤਰ ਰਾਜਿਆਂ ਦੇ ਸਿਰ ਉੱਤੇ ਹੁੰਦਾ ਸੀ; ਇੱਥੇ ਇਹ ਗੁਰਿਆਈ ਦਾ ਛਤਰ ਹੈ।",
-    "en": "Lahna: Guru Angad Dev Ji's name before he became Guru. The canopy was held over the heads of kings; here it is the canopy of the Guruship.",
+    "pa": "ਲਹਣਾ: ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਦਾ ਪਹਿਲਾ ਨਾਂ, ਗੁਰੂ ਬਣਨ ਤੋਂ ਪਹਿਲਾਂ ਦਾ।",
+    "en": "Lahna: Guru Angad Dev Ji's name before he became Guru.",
     "from": [
      1
     ],
@@ -117,27 +107,15 @@
       "fact": "Lahna (Lehna) was Guru Angad Dev Ji's birth name",
       "type": "history",
       "source": "https://en.wikipedia.org/wiki/Guru_Angad ; https://www.sikhiwiki.org/index.php/Guru_Angad_Dev_Ji",
-      "check": null
-     },
-     {
-      "fact": "the canopy set over Lahna is that of the Guruship",
-      "type": "commentary",
-      "source": "Darpan, Ang 967 (pauri 4, ਗੁਰਿਆਈ ਦਾ ਛਤਰ); Faridkot Teeka, Ang 966",
-      "check": null
-     },
-     {
-      "fact": "the canopy (chhatra) is a mark of royalty",
-      "type": "language",
-      "source": "monier-williams, chattra",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "966.8": [
    {
-    "pa": "ਅਲੂਣੀ ਸਿਲ ਚੱਟਣਾ: ਬਿਨਾਂ ਲੂਣ ਵਾਲਾ ਪੱਥਰ ਚੱਟਣਾ, ਭਾਵ ਬਹੁਤ ਔਖਾ ਤੇ ਬੇਸੁਆਦ ਕੰਮ। ਇੱਥੇ ਇਹ ਔਖਾ ਕੰਮ ਗੁਰੂ ਦਾ ਹਰ ਹੁਕਮ ਮੰਨਣਾ ਹੈ।",
-    "en": "To lick a saltless stone: a saying for a task that is very hard and has no taste in it. Here that hard task is to obey the Guru's every command.",
+    "pa": "ਅਲੂਣੀ ਸਿਲ ਚੱਟਣਾ: ਬਿਨਾਂ ਲੂਣ ਵਾਲਾ ਪੱਥਰ ਚੱਟਣਾ, ਭਾਵ ਬਹੁਤ ਔਖਾ ਤੇ ਬੇਸੁਆਦ ਕੰਮ। ਦਰਪਣ ਅਨੁਸਾਰ ਇੱਥੇ ਇਹ ਔਖਾ ਕੰਮ ਗੁਰੂ ਦਾ ਹੁਕਮ ਮੰਨਣਾ ਹੈ।",
+    "en": "To lick a saltless stone: a task that is very hard and has no taste in it. By the Darpan, here that hard task is to obey the Guru's command.",
     "from": [
      0
     ],
@@ -146,7 +124,8 @@
       "fact": "to obey the Guru's command is as hard a task as licking a saltless stone",
       "type": "commentary",
       "source": "Darpan, Ang 966 (ਸਿਲ ਅਲੂਣੀ ਚਟੀਐ)",
-      "check": null
+      "check": "corrected",
+      "was": "the reading was not named as the Darpan's; the Faridkot Teeka reads it as devotion free of the world's pleasures"
      }
     ]
    },
@@ -158,13 +137,13 @@
       "fact": "the sons of this line are Sri Chand and Lakhmi Chand (Das)",
       "type": "commentary",
       "source": "Faridkot Teeka, Ang 967 (ਪੁਤ੍ਰੀ ਕਉਲੁ ਨ ਪਾਲਿਓ)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Guru Nanak's sons were Sri Chand and Lakhmi Das; he chose Lahna to follow him",
       "type": "history",
       "source": "https://en.wikipedia.org/wiki/Sri_Chand ; https://en.wikipedia.org/wiki/Guru_Angad ; guru-granth-sahib 967.2",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -181,7 +160,7 @@
       "fact": "javanh is a thorny plant of raised ground; shali is rice, which thrives on low ground; so the one who stays low and obeys is honoured",
       "type": "commentary",
       "source": "Darpan, Ang 967 (ਜਿਵਾਹੇ, ਸਾਲੀ)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -196,13 +175,13 @@
       "fact": "Khivi is Guru Angad Dev Ji's wife, by whose service kheer is given out in the langar",
       "type": "commentary",
       "source": "Darpan, Ang 967 (ਖੀਵੀ, and the meaning of ਲੰਗਰਿ ਦਉਲਤਿ ਵੰਡੀਐ)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Mata Khivi, his wife, worked in the kitchen and served food",
       "type": "history",
       "source": "https://www.sikhiwiki.org/index.php/Guru_Angad_Dev_Ji ; https://en.wikipedia.org/wiki/Guru_Angad (his wife)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -216,20 +195,14 @@
       "fact": "the wonder is that the Guru made his servant his equal and bowed to him, a thing new to the world",
       "type": "commentary",
       "source": "Darpan, Ang 966 (introduction to the vaar, on pauris 1 and 4)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the Ganga turned: he passed over his sons and made the servant the master",
       "type": "commentary",
       "source": "Faridkot Teeka, Ang 967 (ਹੋਰਿਂਓ ਗੰਗ ਵਹਾਈਐ)",
-      "check": null
+      "check": "confirmed"
      }
-    ]
-   },
-   {
-    "key": "ocean-churning",
-    "from": [
-     0
     ]
    },
    {
@@ -241,7 +214,7 @@
   ],
   "967.3": [
    {
-    "pa": "ਫੇਰੂ: ਬਾਬਾ ਫੇਰੂ ਜੀ, ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਦੇ ਪਿਤਾ। ਖਡੂਰ (ਖਡੂਰ ਸਾਹਿਬ): ਤਰਨ ਤਾਰਨ ਕੋਲ ਉਹ ਪਿੰਡ, ਜਿੱਥੇ ਗੁਰੂ ਬਣਨ ਤੋਂ ਬਾਅਦ ਉਹ ਕਰਤਾਰਪੁਰ ਤੋਂ ਆ ਕੇ ਰਹੇ।",
+    "pa": "ਫੇਰੂ: ਬਾਬਾ ਫੇਰੂ ਜੀ, ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਦੇ ਪਿਤਾ। ਖਡੂਰ (ਖਡੂਰ ਸਾਹਿਬ): ਤਰਨ ਤਾਰਨ ਕੋਲ ਉਹ ਪਿੰਡ, ਜਿੱਥੇ ਗੁਰੂ ਬਣਨ ਤੋਂ ਬਾਅਦ ਉਹ ਕਰਤਾਰਪੁਰ ਛੱਡ ਕੇ ਆ ਵੱਸੇ।",
     "en": "Pheru: Baba Pheru Ji, Guru Angad Dev Ji's father. Khadur (Khadur Sahib): the village near Tarn Taran where he came to live from Kartarpur after he became Guru.",
     "from": [
      0
@@ -251,13 +224,13 @@
       "fact": "the son of Pheru is Guru Angad Dev Ji, who came from Kartarpur to Khadur after receiving the Guruship",
       "type": "commentary",
       "source": "Darpan, Ang 967 (ਫੇਰੁਆਣਿ, ਖਾਡੂਰੁ)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "his father was Pheru Mal; Khadur Sahib is near Tarn Taran, and he moved there from Kartarpur",
       "type": "history",
       "source": "https://en.wikipedia.org/wiki/Guru_Angad ; https://www.sikhiwiki.org/index.php/Guru_Angad_Dev_Ji",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -271,18 +244,15 @@
       "fact": "father: Guru Angad; grandfather: Guru Nanak; grandson: Guru Amar Das",
       "type": "commentary",
       "source": "Darpan, Ang 968 (ਪਿਯੂ, ਦਾਦੇ, ਪੋਤਾ); Faridkot Teeka, Ang 968",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Guru Amar Das was the son of Tej Bhan and Guru Angad's follower, not his blood kin",
       "type": "history",
       "source": "https://en.wikipedia.org/wiki/Guru_Amar_Das ; https://www.sikhiwiki.org/index.php/Guru_Amar_Das",
-      "check": null
+      "check": "confirmed"
      }
     ]
-   },
-   {
-    "key": "ocean-churning"
    },
    {
     "key": "basak-churning"
@@ -290,29 +260,23 @@
   ],
   "968.4": [
    {
-    "key": "laahan",
-    "from": [
-     0
-    ]
-   },
-   {
-    "pa": "ਭੱਠੀ ਉੱਤੇ ਲਾਹਣ ਦੀ ਭਾਫ਼ ਇੱਕ ਨਾਲੀ ਵਿੱਚੋਂ ਲੰਘਦੀ ਹੈ। ਨਾਲੀ ਉੱਤੇ ਠੰਢੇ ਪਾਣੀ ਦਾ ਪੋਚਾ ਫੇਰਦੇ ਹਨ, ਤਾਂ ਭਾਫ਼ ਸ਼ਰਾਬ ਬਣ ਕੇ ਟਪਕਦੀ ਹੈ। ਕਈ ਜੋਗੀ ਸਮਾਧੀ ਲਾਉਣ ਲਈ ਸ਼ਰਾਬ ਪੀਂਦੇ ਸਨ; ਕਬੀਰ ਜੀ ਦੀ ਸ਼ਰਾਬ ਪ੍ਰਭੂ ਦਾ ਨਾਮ ਹੈ।",
-    "en": "On the furnace the steam of the mash passes through a pipe. The pipe is wiped with cold water, and the steam turns to liquor and drips out. Some yogis drank liquor to help their trances; Kabir Ji's wine is God's Name.",
+    "pa": "ਇਹ ਸ਼ਰਾਬ ਕੱਢਣ ਦੀ ਮਿਸਾਲ ਹੈ। ਗੁੜ ਅਤੇ ਸੱਕ ਮੱਟੀ ਵਿੱਚ ਪਾ ਕੇ ਰੱਖਦੇ ਹਨ ਤਾਂ ਕਿ ਖ਼ਮੀਰ ਉੱਠ ਪਵੇ (ਲਾਹਣ)। ਫਿਰ ਭੱਠੀ ਉੱਤੇ ਇਸ ਦੀ ਭਾਫ਼ ਇੱਕ ਨਾਲੀ ਵਿੱਚੋਂ ਲੰਘਦੀ ਹੈ; ਨਾਲੀ ਉੱਤੇ ਠੰਢੇ ਪਾਣੀ ਦਾ ਪੋਚਾ ਫੇਰਦੇ ਹਨ, ਤਾਂ ਸ਼ਰਾਬ ਟਪਕਦੀ ਹੈ। ਕਈ ਜੋਗੀ ਸਮਾਧੀ ਲਾਉਣ ਲਈ ਇਹ ਪੀਂਦੇ ਸਨ; ਕਬੀਰ ਜੀ ਦੀ ਸ਼ਰਾਬ ਪ੍ਰਭੂ ਦਾ ਨਾਮ ਹੈ।",
+    "en": "The picture is of distilling liquor. Molasses and bark are left in a pot to ferment (the mash, laahan). Then, on the furnace, the steam passes through a pipe; the pipe is wiped with cold water, and liquor drips out. Some yogis drank it to help their trances; Kabir Ji's wine is God's Name.",
     "from": [
      0
     ],
     "facts": [
      {
-      "fact": "the pot on the furnace, the pipe at its mouth, the wiping with cold water that turns steam to spirit",
+      "fact": "molasses and bark are left in a pot to ferment; on the furnace the steam goes through a pipe, which is wiped with cold water and turns the steam to spirit",
       "type": "commentary",
       "source": "Darpan, Ang 968-969 (note at the end of the shabad)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "yogis drank liquor, thinking it helped the mind settle in samadhi; the wine here is the Name",
       "type": "commentary",
       "source": "Darpan, Ang 968-969 (the same note and the meaning); Faridkot Teeka, Ang 968 (before ਕਾਇਆ ਕਲਾਲਨਿ)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -322,20 +286,20 @@
   ],
   "969.1": [
    {
-    "pa": "ਮਹੂਆ: ਇੱਕ ਰੁੱਖ, ਜਿਸ ਦੇ ਫੁੱਲ ਸ਼ਰਾਬ ਬਣਾਉਣ ਲਈ ਗੁੜ ਵਿੱਚ ਪਾਉਂਦੇ ਸਨ। ਕਈ ਜੋਗੀ ਇਹ ਸ਼ਰਾਬ ਪੀ ਕੇ ਸਾਹ ਨੂੰ ਸੁਖਮਨਾ ਵਿੱਚ ਰੋਕਦੇ ਸਨ; ਅਵਧੂਤ ਕਹਿ ਕੇ ਕਬੀਰ ਜੀ ਅਜਿਹੇ ਜੋਗੀ ਨਾਲ ਗੱਲ ਕਰਦੇ ਹਨ।",
-    "en": "Mahua: a tree whose flowers were put in molasses to make liquor. Some yogis drank this liquor and then held their breath in Sukhmana; by 'Avadhoot' Kabir Ji speaks to such a yogi.",
+    "pa": "ਮਹੂਆ: ਇੱਕ ਰੁੱਖ, ਜਿਸ ਦੇ ਫੁੱਲ ਸ਼ਰਾਬ ਬਣਾਉਣ ਲਈ ਵਰਤਦੇ ਹਨ। ਕਈ ਜੋਗੀ ਇਹ ਸ਼ਰਾਬ ਪੀ ਕੇ ਸਾਹ ਨੂੰ ਸੁਖਮਨਾ ਵਿੱਚ ਰੋਕਦੇ ਸਨ; 'ਅਉਧੂ' (ਅਵਧੂਤ) ਕਹਿ ਕੇ ਕਬੀਰ ਜੀ ਅਜਿਹੇ ਜੋਗੀ ਨਾਲ ਗੱਲ ਕਰਦੇ ਹਨ।",
+    "en": "Mahua: a tree whose flowers are used in making liquor. Some yogis drank such liquor and then held their breath in Sukhmana; by 'Avadhoot' Kabir Ji speaks to such a yogi.",
     "facts": [
      {
       "fact": "mahua flowers are used in making liquor; yogis drank it and then held the breath in Sukhmana",
       "type": "commentary",
       "source": "Darpan, Ang 969 (ਮਹੂਆ, and the note after stanza 1)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "ਅਉਧੂ: O yogi",
       "type": "commentary",
       "source": "Darpan, Ang 969 (ਅਉਧੂ)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -344,9 +308,6 @@
    }
   ],
   "969.2": [
-   {
-    "key": "sumer"
-   },
    {
     "key": "kashi-maghar",
     "from": [
@@ -359,8 +320,8 @@
   ],
   "969.3": [
    {
-    "pa": "ਦਾਗੇ ਹੋਏ: ਕਈ ਦੇਸਾਂ ਵਿੱਚ ਸੂਰਮਿਆਂ ਦੇ ਸਰੀਰ ਉੱਤੇ ਤੱਤੇ ਲੋਹੇ ਨਾਲ ਮਾਲਕ ਦਾ ਨਿਸ਼ਾਨ ਲਾਇਆ ਜਾਂਦਾ ਸੀ। ਇੱਥੇ ਉਹ ਨਿਸ਼ਾਨ ਪ੍ਰਭੂ ਦੀ ਭਗਤੀ ਹੈ।",
-    "en": "Those who bear the brand: in some lands fighting men were marked with their master's sign by a hot iron. Here the mark is devotion to God.",
+    "pa": "ਦਾਗੇ ਹੋਏ: ਕਈ ਦੇਸਾਂ ਵਿੱਚ ਸਿਪਾਹੀ ਦੇ ਸਰੀਰ ਉੱਤੇ ਤੱਤੇ ਲੋਹੇ ਨਾਲ ਉਸ ਦੇ ਮਾਲਕ ਦਾ ਨਿਸ਼ਾਨ ਲਾਇਆ ਜਾਂਦਾ ਸੀ। ਇੱਥੇ ਉਹ ਨਿਸ਼ਾਨ ਪ੍ਰਭੂ ਦੀ ਭਗਤੀ ਹੈ।",
+    "en": "Those who bear the brand: in some lands a soldier was marked with a hot iron to show whose man he was. Here the mark is devotion to God.",
     "from": [
      0
     ],
@@ -369,19 +330,19 @@
       "fact": "in some lands warriors are branded",
       "type": "commentary",
       "source": "Faridkot Teeka, Ang 970 (ਦਾਗੇ ਹੋਹਿ ਸੁ ਰਨ ਮਹਿ ਜੂਝਹਿ)",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "the brand, made with a hot iron, shows that a man belongs to a master, or is his soldier",
+      "type": "commentary",
+      "source": "Shabdarth, Ang 970 (notes 2 and 3)",
+      "check": "confirmed"
      },
      {
       "fact": "the mark on the forehead is the Master's, that of devotion",
       "type": "commentary",
-      "source": "Darpan, Ang 970 (ਦਾਗੇ ਹੋਹਿ, and the meaning of stanza 3)",
-      "check": null
-     },
-     {
-      "fact": "dagh: a brand burnt on with a hot iron",
-      "type": "language",
-      "source": "platts, dāg̠ (P داغ: a mark burnt in, brand)",
-      "check": null
+      "source": "Darpan, Ang 970 (meaning of stanza 3)",
+      "check": "confirmed"
      }
     ]
    }
@@ -392,54 +353,34 @@
     "from": [
      0
     ]
-   },
-   {
-    "pa": "ਚੌਦੇਂ: ਚੰਦ ਦੇ ਪੱਖ ਦਾ ਚੌਦਵਾਂ ਦਿਨ; ਮੱਸਿਆ: ਉਹ ਰਾਤ ਜਦੋਂ ਚੰਦ ਨਹੀਂ ਦਿਸਦਾ। ਲੋਕ ਇਹਨਾਂ ਨੂੰ ਪਵਿੱਤਰ ਮੰਨ ਕੇ ਬ੍ਰਾਹਮਣਾਂ ਨੂੰ ਦਾਨ ਦਿੰਦੇ ਸਨ।",
-    "en": "The fourteenth day of the moon's fortnight, and the night when no moon is seen. People held them holy and gave gifts to Brahmins.",
-    "from": [
-     0
-    ],
-    "facts": [
-     {
-      "fact": "chaudas and amavas are lunar days set up as holy, on which the Brahmin begs from his patrons",
-      "type": "commentary",
-      "source": "Darpan, Ang 970 (meaning of stanza 2 and the note at the end)",
-      "check": null
-     },
-     {
-      "fact": "amavasya is the night when the moon is not seen; chaturdashi the fourteenth day of a lunar fortnight",
-      "type": "language",
-      "source": "monier-williams, amāvāsyā and caturdaśī",
-      "check": null
-     }
-    ]
    }
   ],
   "970.2": [
    {
-    "pa": "ਜੋਗੀਆਂ ਦੇ ਮੱਤ ਵਿੱਚ ਦਿਲ ਕੋਲ ਬਾਰਾਂ ਪੱਤੀਆਂ ਵਾਲਾ ਅਤੇ ਗਲੇ ਵਿੱਚ ਸੋਲਾਂ ਪੱਤੀਆਂ ਵਾਲਾ ਕੰਵਲ (ਚੱਕਰ) ਹੈ; ਅਕਾਸ਼ ਦਸਵਾਂ ਦੁਆਰ ਹੈ। ਫ਼ਰੀਦਕੋਟ ਵਾਲਾ ਟੀਕਾ ਇਹਨਾਂ ਨੂੰ ਬਾਰਾਂ ਅੱਖਰਾਂ ਅਤੇ ਸੋਲਾਂ ਨਾਂਵਾਂ ਦੇ ਮੰਤਰ ਮੰਨਦਾ ਹੈ।",
-    "en": "In yoga there is a lotus (chakra) of twelve petals at the heart and one of sixteen at the throat; the sky is the Tenth Gate. The Faridkot Teeka takes the two as mantras of twelve letters and of sixteen names.",
+    "pa": "ਬਾਰਾਂ ਅਤੇ ਸੋਲਾਂ: ਸ਼ਬਦਾਰਥ ਅਨੁਸਾਰ ਜੋਗੀਆਂ ਦਾ ਦਿਲ ਵਾਲਾ ਬਾਰਾਂ ਪੱਤੀਆਂ ਦਾ ਕੰਵਲ; ਦਰਪਣ ਅਨੁਸਾਰ ਉਹਨਾਂ ਦਾ ਗਲੇ ਵਾਲਾ ਸੋਲਾਂ ਪੱਤੀਆਂ ਦਾ ਕੰਵਲ। ਫ਼ਰੀਦਕੋਟ ਵਾਲਾ ਟੀਕਾ ਇਹਨਾਂ ਨੂੰ ਮੰਤਰ ਮੰਨਦਾ ਹੈ, ਇੱਕ ਬਾਰਾਂ ਅੱਖਰਾਂ ਦਾ ਅਤੇ ਇੱਕ ਸੋਲਾਂ ਨਾਂਵਾਂ ਦਾ। ਅਕਾਸ਼ ਦਸਵਾਂ ਦੁਆਰ ਹੈ।",
+    "en": "Twelve and sixteen: by the Shabdarth, the yogis' lotus of twelve petals at the heart; by the Darpan, their lotus of sixteen petals in the throat. The Faridkot Teeka takes them as mantras, one of twelve letters and one of sixteen names. The sky is the Tenth Gate.",
     "from": [
      0
     ],
     "facts": [
      {
-      "fact": "sixteen: the sixteen-petalled chakra yogis hold to be in the throat; the sky: the Tenth Gate",
+      "fact": "twelve: the heart-lotus of twelve petals",
       "type": "commentary",
-      "source": "Darpan, Ang 970 (ਸੋਰਹ, ਆਕਾਸੇ)",
-      "check": null
+      "source": "Shabdarth, Ang 970 (note 21); the count agrees with https://en.wikipedia.org/wiki/Anahata",
+      "check": "corrected",
+      "was": "given to yoga at large; the Darpan takes the twelve only as the open petals of a flower"
      },
      {
-      "fact": "the heart chakra has twelve petals, the throat chakra sixteen",
-      "type": "tradition",
-      "source": "https://en.wikipedia.org/wiki/Anahata ; https://en.wikipedia.org/wiki/Vishuddha",
-      "check": null
+      "fact": "sixteen: the sixteen-petalled Vishuddhi chakra, which yogis hold to be in the throat; the sky: the Tenth Gate",
+      "type": "commentary",
+      "source": "Darpan, Ang 970 (ਸੋਰਹ, ਆਕਾਸੇ); the count agrees with https://en.wikipedia.org/wiki/Vishuddha",
+      "check": "confirmed"
      },
      {
       "fact": "a mantra of twelve letters and one of sixteen names",
       "type": "commentary",
       "source": "Faridkot Teeka, Ang 970 (ਬਾਰਹ ਲੇ ਉਰ ਧਰਿਆ)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -447,19 +388,11 @@
   "970.3": [
    {
     "key": "yogi-garb"
-   },
-   {
-    "key": "kingri"
    }
   ],
   "970.4": [
    {
     "key": "damodar"
-   }
-  ],
-  "971.1": [
-   {
-    "key": "baikunth"
    }
   ],
   "971.2": [
@@ -470,20 +403,27 @@
     ]
    },
    {
-    "pa": "ਕਬੀਰ ਜੀ ਇੱਥੇ ਜੋਗੀਆਂ ਦੇ ਸ਼ਬਦ ਵਰਤਦੇ ਹਨ। ਸੱਪ ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਦੇ ਨਾਲ ਦੀ ਉਹ ਨਾੜੀ ਹੈ ਜਿਸ ਰਾਹੀਂ ਜੋਗੀ ਸਾਹ ਉੱਪਰ ਚੜ੍ਹਾਉਂਦੇ ਹਨ; ਅਕਾਸ਼ ਦਸਵਾਂ ਦੁਆਰ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ਚੰਦ ਮਨ ਦੀ ਸ਼ਾਂਤੀ ਹੈ, ਜੋ ਵਿਕਾਰਾਂ ਦੀ ਤਪਸ਼ (ਸੂਰਜ) ਨੂੰ ਬੁਝਾ ਦਿੰਦੀ ਹੈ।",
-    "en": "Kabir Ji uses the yogis' words here. The serpent is the channel along the spine by which yogis draw the breath up; the sky is the Tenth Gate. By the Darpan the moon is the mind's peace, which puts out the burning of the vices, the sun.",
+    "pa": "ਸੱਪ (ਭੁਅੰਗ): ਜੋਗੀਆਂ ਦੀ ਬੋਲੀ ਵਿੱਚ ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਦੇ ਨਾਲ ਦੀ ਨਾੜੀ, ਜਿਸ ਰਾਹੀਂ ਸਾਹ ਨੂੰ 'ਅਕਾਸ਼' (ਦਸਵੇਂ ਦੁਆਰ) ਤੱਕ ਚੜ੍ਹਾਉਂਦੇ ਹਨ। ਚੰਦ ਅਤੇ ਸੂਰਜ: ਦਰਪਣ ਅਨੁਸਾਰ ਮਨ ਦੀ ਸ਼ਾਂਤੀ ਅਤੇ ਵਿਕਾਰਾਂ ਦੀ ਤਪਸ਼, ਜਿਸ ਨੂੰ ਇਹ ਸ਼ਾਂਤੀ ਬੁਝਾ ਦਿੰਦੀ ਹੈ; ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਦੋ ਸਾਹ।",
+    "en": "The serpent: in the yogis' speech, the channel along the spine by which the breath is drawn up to the 'sky', the Tenth Gate. The moon and the sun: by the Darpan, the mind's peace and the burning of the vices, which that peace puts out; by the Faridkot Teeka, the two breaths.",
     "facts": [
      {
       "fact": "the bhuang channel runs along the spine from the navel to the head, and the breath goes up through it to the Tenth Gate",
       "type": "commentary",
       "source": "Faridkot Teeka, Ang 972 (ਬੇਧੀਅਲੇ ਚਕ੍ਰ ਭੁਅੰਗਾ)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the sky is the Tenth Gate; the moon is inner peace, the sun the heat of the vices",
       "type": "commentary",
       "source": "Darpan, Ang 971-972 (ਗਗਨ ਮਝਾਰੰ, ਸਸਿ, ਸੂਰ)",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "the moon and the sun are the two breaths (apan and pran), one drawing in the other",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 972 (ਸਸਿ ਕੀਨੋ ਸੂਰ ਗਿਰਾਸਾ)",
+      "check": "corrected",
+      "was": "only the Darpan's reading was given"
      }
     ]
    }
@@ -499,24 +439,12 @@
   "972.4": [
    {
     "key": "sukhmana"
-   },
-   {
-    "pa": "ਚੰਦ ਅਤੇ ਸੂਰਜ: ਜੋਗੀ ਖੱਬੀ ਨਾਸ ਦੇ ਸਾਹ (ਇੜਾ) ਨੂੰ ਚੰਦ ਅਤੇ ਸੱਜੀ ਨਾਸ ਦੇ ਸਾਹ (ਪਿੰਗਲਾ) ਨੂੰ ਸੂਰਜ ਆਖਦੇ ਹਨ।",
-    "en": "The moon and the sun: the yogis' names for the breath of the left nostril (Ida) and of the right (Pingala).",
-    "facts": [
-     {
-      "fact": "moon: the left breath, Ida; sun: the right breath, Pingala",
-      "type": "commentary",
-      "source": "Darpan, Ang 972-973 (ਚੰਦੁ, ਸੂਰਜੁ)",
-      "check": null
-     }
-    ]
    }
   ],
   "973.1": [
    {
-    "pa": "ਤੁਲਸੀ ਦੀ ਮਾਲਾ: ਤੁਲਸੀ ਦੇ ਮਣਕਿਆਂ ਦੀ ਮਾਲਾ, ਜੋ ਵਿਸ਼ਨੂੰ ਦੇ ਭਗਤ (ਵੈਸ਼ਨਵ) ਪਾਉਂਦੇ ਹਨ। ਹਿੰਦੂ ਤੁਲਸੀ ਦੇ ਬੂਟੇ ਨੂੰ ਪਵਿੱਤਰ ਮੰਨਦੇ ਹਨ।",
-    "en": "The rosary of tulsi: a string of tulsi (holy basil) beads, worn by Vaishnavs, the devotees of Vishnu. Hindus hold the tulsi plant sacred.",
+    "pa": "ਤੁਲਸੀ ਦੀ ਮਾਲਾ: ਤੁਲਸੀ ਦੇ ਮਣਕਿਆਂ ਦੀ ਮਾਲਾ, ਜੋ ਵਿਸ਼ਨੂੰ ਦੇ ਭਗਤ (ਵੈਸ਼ਨਵ) ਪਾਉਂਦੇ ਹਨ।",
+    "en": "The rosary of tulsi: beads made from the tulsi (holy basil) plant, worn by Vaishnavs, the devotees of Vishnu.",
     "from": [
      0
     ],
@@ -525,13 +453,13 @@
       "fact": "Vaishnavs wear the tulsi rosary",
       "type": "commentary",
       "source": "Faridkot Teeka, Ang 973 (ਖੇਚਰ ਭੂਚਰ ਤੁਲਸੀ ਮਾਲਾ)",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "tulsi is holy basil, sacred to Vishnu",
+      "fact": "tulsi is holy basil, revered by the worshippers of Vishnu",
       "type": "language",
-      "source": "monier-williams, tulasī",
-      "check": null
+      "source": "monier-williams and apte, tulasī",
+      "check": "confirmed"
      }
     ]
    }
@@ -544,8 +472,8 @@
     ]
    },
    {
-    "pa": "ਕੁੰਭ: ਗੰਗਾ ਅਤੇ ਗੋਦਾਵਰੀ ਵਰਗੇ ਤੀਰਥਾਂ ਉੱਤੇ ਹਰ ਬਾਰ੍ਹਵੇਂ ਸਾਲ ਲੱਗਣ ਵਾਲਾ ਨਹਾਉਣ ਦਾ ਮੇਲਾ। ਕੇਦਾਰ: ਹਿਮਾਲੇ ਵਿੱਚ ਸ਼ਿਵ ਦਾ ਤੀਰਥ। ਗੋਮਤੀ: ਗੰਗਾ ਵਿੱਚ ਮਿਲਣ ਵਾਲੀ ਨਦੀ, ਜਿਸ ਦੇ ਕੰਢੇ ਗਊਆਂ ਦਾਨ ਕਰਦੇ ਸਨ।",
-    "en": "The Kumbh: a bathing fair held every twelfth year at tiraths such as those on the Ganga and the Godavari. Kedar: a tirath of Shiva in the Himalaya. The Gomti: a river that joins the Ganga, on whose bank people gave cows in charity.",
+    "pa": "ਕੁੰਭ: ਹਰ ਬਾਰ੍ਹਵੇਂ ਸਾਲ ਲੱਗਣ ਵਾਲਾ ਨਹਾਉਣ ਦਾ ਮੇਲਾ, ਜਿਵੇਂ ਗੰਗਾ ਉੱਤੇ ਹਰਿਦੁਆਰ ਅਤੇ ਗੋਦਾਵਰੀ ਉੱਤੇ ਨਾਸਿਕ ਵਿੱਚ। ਕੇਦਾਰ: ਹਿਮਾਲੇ ਦੀ ਬਰਫ਼ ਵਿੱਚ ਸ਼ਿਵ ਦਾ ਤੀਰਥ।",
+    "en": "The Kumbh: a bathing fair held every twelfth year at tiraths such as Haridwar on the Ganga and Nashik on the Godavari. Kedar: a tirath of Shiva in the snows of the Himalaya.",
     "from": [
      1
     ],
@@ -554,40 +482,38 @@
       "fact": "the Kumbh is held every twelve years at each of four places, among them Haridwar on the Ganga and Nashik on the Godavari",
       "type": "history",
       "source": "https://garhwal.uk.gov.in/kumbh-mela/ (the four places, every twelve years); https://www.mapsofindia.com/fairs-and-festivals/kumbh-mela.html (the rivers)",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "Kedar is a tirath in the snows of the Himalaya with a temple of Shiva; the Gomti joins the Ganga, and cows are given on its bank",
+      "fact": "Kedar is a tirath in the snows of the Himalaya with a temple of Shiva",
       "type": "commentary",
-      "source": "Darpan, Ang 973 (ਕੇਦਾਰ, ਗੋਮਤੀ, and the meaning of stanza 2)",
-      "check": null
+      "source": "Darpan, Ang 973 (ਕੇਦਾਰ)",
+      "check": "corrected",
+      "was": "the Gomti was said to be the river that joins the Ganga; the Darpan names another Gomti by Dwarka too, and the line does not need it"
      }
     ]
    },
    {
-    "key": "himalaya-snow"
-   },
-   {
-    "pa": "ਜਸਰਥ ਦਾ ਪੁੱਤਰ ਰਾਮ ਚੰਦ: ਰਾਮਾਇਣ ਦੇ ਰਾਮ ਜੀ। ਦਰਪਣ ਅਨੁਸਾਰ ਨਾਮਦੇਵ ਜੀ ਕਹਿੰਦੇ ਹਨ ਕਿ ਮੇਰੇ ਲਈ ਤਾਂ ਪ੍ਰਭੂ ਦਾ ਨਾਮ ਹੀ ਰਾਜਾ ਰਾਮ ਚੰਦ ਹੈ। ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਉਹ ਰਾਮ ਚੰਦ ਨੂੰ ਆਪਣਾ ਮਾਲਕ ਆਖਦੇ ਹਨ।",
-    "en": "Ram Chand, the son of Jasrath (Dasharath), is the Ram of the Ramayana. By the Darpan, Namdev Ji says that for him God's Name itself is King Ram Chand. By the Faridkot Teeka, he calls Ram Chand his Master.",
+    "pa": "ਜਸਰਥ ਦਾ ਪੁੱਤਰ ਰਾਮ ਚੰਦ: ਰਾਮਾਇਣ ਦੇ ਰਾਮ ਜੀ। ਦਰਪਣ ਅਨੁਸਾਰ ਨਾਮਦੇਵ ਜੀ ਕਹਿੰਦੇ ਹਨ ਕਿ ਮੇਰੇ ਲਈ ਪ੍ਰਭੂ ਦਾ ਨਾਮ ਹੀ ਰਾਜਾ ਰਾਮ ਚੰਦ ਹੈ। ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਉਹ ਰਾਮ ਚੰਦ ਨੂੰ ਆਪਣਾ ਰਾਜਾ ਅਤੇ ਮਾਲਕ ਆਖਦੇ ਹਨ।",
+    "en": "Ram Chand, the son of Jasrath (Dasharath): the Ram of the Ramayana. By the Darpan, Namdev Ji says that God's Name itself is his King Ram Chand. By the Faridkot Teeka, he calls Ram Chand his King and Master.",
     "facts": [
      {
       "fact": "Rama is the son of King Dasharatha",
       "type": "scripture",
-      "source": "valmiki-ramayana bala.18.11, bala.18.13-bala.18.16, bala.18.22",
-      "check": null
+      "source": "valmiki-ramayana bala.18.11, bala.18.16, bala.18.22",
+      "check": "confirmed"
      },
      {
-      "fact": "the Name-nectar itself is Namdev's King Ram Chand, son of Jasrath; no avatar's worship equals the Name",
+      "fact": "the Name-nectar itself is Namdev's King Ram Chand, son of Jasrath; worship of an avatar's image is a small thing beside the Name",
       "type": "commentary",
-      "source": "Darpan, Ang 973-974 (the note and the meaning of stanza 4)",
-      "check": null
+      "source": "Darpan, Ang 973 (the note and the meaning of stanza 4)",
+      "check": "confirmed"
      },
      {
       "fact": "Dasharath's son, Ram Chand, is my king and master",
       "type": "commentary",
       "source": "Faridkot Teeka, Ang 973 (ਜਸਰਥ ਰਾਇ ਨੰਦੁ)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -602,9 +528,24 @@
     "key": "sukhmana"
    },
    {
-    "key": "beni",
+    "pa": "ਤ੍ਰਿਬੇਣੀ: ਪ੍ਰਯਾਗ (ਇਲਾਹਾਬਾਦ) ਵਿੱਚ ਉਹ ਥਾਂ ਜਿੱਥੇ ਗੰਗਾ ਅਤੇ ਜਮਨਾ ਮਿਲਦੀਆਂ ਹਨ, ਅਤੇ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਸਰਸਵਤੀ ਵੀ; ਨਹਾਉਣ ਦਾ ਬਹੁਤ ਵੱਡਾ ਤੀਰਥ।",
+    "en": "The Triveni: the place at Prayag (Allahabad) where the Ganga and the Jamuna meet, and, it is held, the Saraswati too; a very great tirath to bathe at.",
     "from": [
      0
+    ],
+    "facts": [
+     {
+      "fact": "beni sangam is the Triveni, where the Ganga, Jamuna and Saraswati meet, at Prayag",
+      "type": "commentary",
+      "source": "Darpan, Ang 974 (ਬੇਣੀ ਸੰਗਮੁ, ਪਿਰਾਗੁ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "bathing at the meeting of the Ganga and Yamuna at Prayag is held to bring very great merit",
+      "type": "scripture",
+      "source": "mahabharata 3.84.35, 3.85.85",
+      "check": "confirmed"
+     }
     ]
    },
    {
@@ -636,8 +577,8 @@
      {
       "fact": "the Lord tells Prahlada that his father is absolved of all sins and purified",
       "type": "scripture",
-      "source": "bhagavata-purana 7.10.17-7.10.18, 7.10.22",
-      "check": null
+      "source": "bhagavata-purana 7.10.18, 7.10.22",
+      "check": "confirmed"
      }
     ]
    }
@@ -709,29 +650,24 @@
   ],
   "982.1": [
    {
-    "key": "gaj"
-   },
-   {
-    "key": "musk-deer"
-   },
-   {
-    "pa": "ਚੰਦ੍ਰਹਾਂਸ: ਪੁਰਾਣੀ ਕਥਾ ਵਿੱਚ ਇੱਕ ਰਾਜੇ ਦਾ ਪੁੱਤਰ ਅਤੇ ਭਗਤ। ਵਜ਼ੀਰ ਧ੍ਰਿਸ਼ਟਬੁੱਧੀ ਉਸ ਨੂੰ ਵਾਰ-ਵਾਰ ਮਰਵਾਉਣਾ ਚਾਹੁੰਦਾ ਸੀ। ਅਖ਼ੀਰ ਉਸ ਦੇ ਭੇਜੇ ਕਾਤਲਾਂ ਨੇ ਭੁਲੇਖੇ ਨਾਲ ਉਸ ਦਾ ਆਪਣਾ ਪੁੱਤਰ ਮਾਰ ਦਿੱਤਾ।",
-    "en": "Chandrahans: in an old story, a king's son and a devotee. The minister Dhrishtabuddhi tried again and again to have him killed. In the end the killers he had sent killed his own son by mistake.",
+    "pa": "ਚੰਦ੍ਰਹਾਂਸ: ਪੁਰਾਣੀ ਕਥਾ ਵਿੱਚ ਇੱਕ ਰਾਜੇ ਦਾ ਪੁੱਤਰ ਅਤੇ ਭਗਤ। ਵਜ਼ੀਰ ਧ੍ਰਿਸ਼ਟਬੁੱਧੀ ਨੇ ਉਸ ਨੂੰ ਵਾਰ-ਵਾਰ ਮਰਵਾਉਣਾ ਚਾਹਿਆ। ਅਖ਼ੀਰ ਚੰਦ੍ਰਹਾਂਸ ਦੀ ਥਾਂ ਵਜ਼ੀਰ ਦਾ ਆਪਣਾ ਪੁੱਤਰ ਮਾਰਿਆ ਗਿਆ।",
+    "en": "Chandrahans: in an old story, a king's son and a devotee. The minister Dhrishtabuddhi tried again and again to have him killed. In the end his own son was killed in Chandrahans's place.",
     "from": [
      0
     ],
     "facts": [
      {
-      "fact": "Chandrahans was a king's son whom Dhrishtabuddhi tried to have killed; by mistake he had his own son killed",
+      "fact": "Chandrahans was a king's son whom Dhrishtabuddhi tried to have killed; the minister's own son was killed in his place",
       "type": "commentary",
       "source": "Darpan, Ang 982 (ਚੰਦ੍ਰਹਾਂਸੁ); Faridkot Teeka, Ang 982",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the minister made several attempts, and at the temple his son Madana was killed in Chandrahasa's place",
       "type": "tradition",
-      "source": "https://www.wisdomlib.org/hinduism/compilation/puranic-encyclopaedia/d/doc241494.html (from the Jaimini Ashvamedha Parva); https://www.thesikhencyclopedia.com/?p=8231",
-      "check": null
+      "source": "https://www.wisdomlib.org/hinduism/compilation/puranic-encyclopaedia/d/doc241494.html (from the Jaimini Ashvamedha Parva)",
+      "check": "corrected",
+      "was": "the Sikh Encyclopedia was cited too, but its page does not tell of Madana's death"
      }
     ]
    }
@@ -742,9 +678,6 @@
     "from": [
      0
     ]
-   },
-   {
-    "key": "saakat"
    }
   ],
   "983.1": [
@@ -759,9 +692,6 @@
     "from": [
      1
     ]
-   },
-   {
-    "key": "saakat"
    }
   ],
   "984.1": [
@@ -809,5 +739,5 @@
  },
  "meaning_fixes": [],
  "new_shared": {},
- "checked": false
+ "checked": true
 }

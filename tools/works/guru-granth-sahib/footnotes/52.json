@@ -1,0 +1,442 @@
+{
+ "notes": {
+  "1131.3": [
+   {
+    "key": "four-ages",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1133.1": [
+   {
+    "key": "prahlad",
+    "from": [
+     0
+    ]
+   },
+   {
+    "pa": "ਪਹਿਲੀ ਤੁਕ ਵਿੱਚ ਪ੍ਰਹਿਲਾਦ ਆਪਣੇ ਪੜ੍ਹਾਉਣ ਵਾਲਿਆਂ ਨੂੰ ਕਹਿੰਦਾ ਹੈ ਕਿ ਮੇਰੀ ਪੱਟੀ (ਲਿਖਣ ਵਾਲੀ ਫੱਟੀ) ਉੱਤੇ ਪ੍ਰਭੂ ਦਾ ਨਾਮ ਲਿਖੋ। ਸੰਡ ਅਤੇ ਮਰਕ (ਅਮਰਕ) ਉਹ ਦੋ ਭਰਾ ਸਨ ਜੋ ਉਸ ਨੂੰ ਪੜ੍ਹਾਉਂਦੇ ਸਨ।",
+    "en": "In the first line Prahlad is asking his teachers to write God's Name on his patti, the board he learns to write on. Sanda and Marka (Amarka) were the two brothers who taught him.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "in the first line Prahlad speaks to his teacher about his writing board",
+      "type": "commentary",
+      "source": "Darpan, Ang 1133 (the meaning of ਮੇਰੀ ਪਟੀਆ ਲਿਖਹੁ)",
+      "check": null
+     },
+     {
+      "fact": "Sanda and Amarka, two sons of Shukra, taught Prahlad and the other boys",
+      "type": "scripture",
+      "source": "bhagavata-purana 7.5.1-7.5.2; Darpan, Ang 1133 (ਸੰਡਾ ਮਰਕਾ) and Ang 1165",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "1133.2": [
+   {
+    "key": "prahlad"
+   },
+   {
+    "key": "gayatri",
+    "from": [
+     0
+    ]
+   },
+   {
+    "pa": "ਤਰਪਣ: ਵੱਡੇ-ਵਡੇਰਿਆਂ (ਪਿਤਰਾਂ) ਅਤੇ ਦੇਵਤਿਆਂ ਦੇ ਨਾਂ ਤੇ ਪਾਣੀ ਚੜ੍ਹਾਉਣ ਦੀ ਹਿੰਦੂ ਰਸਮ।",
+    "en": "Tarpan: the Hindu rite of offering water in the name of the forefathers and the gods.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "tarpan is the offering of water to the forefathers and the gods",
+      "type": "commentary",
+      "source": "Darpan, Ang 603 and 1133, on ਤਰਪਣੁ",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "1134.1": [
+   {
+    "key": "narhari",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1134.4": [
+   {
+    "key": "five-vices"
+   }
+  ],
+  "1136.1": [
+   {
+    "pa": "ਅਸ਼ਟਮੀ: ਇੱਥੇ ਜਨਮ ਅਸ਼ਟਮੀ, ਭਾਦੋਂ ਦੇ ਹਨੇਰੇ ਪੱਖ ਦੀ ਅੱਠਵੀਂ ਥਿੱਤ, ਜਦੋਂ ਹਿੰਦੂ ਕ੍ਰਿਸ਼ਨ ਜੀ ਦਾ ਜਨਮ ਦਿਨ ਮਨਾਉਂਦੇ ਹਨ। ਬਾਲ ਕ੍ਰਿਸ਼ਨ ਦੀ ਮੂਰਤੀ ਨੂੰ ਪੰਘੂੜੇ ਵਿੱਚ ਪਾਉਂਦੇ ਹਨ ਅਤੇ ਪੰਜੀਰੀ (ਘਿਓ ਵਿੱਚ ਭੁੰਨਿਆ ਮਿੱਠਾ ਆਟਾ) ਦਾ ਭੋਗ ਲਵਾਉਂਦੇ ਹਨ।",
+    "en": "The eighth lunar day: here Janmashtami, the eighth of the dark half of the month of Bhadon, when Hindus keep Krishna's birthday. An image of the child Krishna is laid in a cradle and offered panjiri, a sweet of flour roasted in ghee.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Krishna's birth is kept on the eighth day of the dark half of Bhadon",
+      "type": "commentary",
+      "source": "Darpan, Ang 1136, on ਸਗਲੀ ਥੀਤਿ; https://en.wikipedia.org/wiki/Krishna_Janmashtami",
+      "check": null
+     },
+     {
+      "fact": "an image of the child Krishna is laid in a cradle",
+      "type": "history",
+      "source": "https://en.wikipedia.org/wiki/Krishna_Janmashtami ; https://www.mapsofindia.com/my-india/festivals-festivals/janmashtami-2026-history-significance-and-celebrations",
+      "check": null
+     },
+     {
+      "fact": "panjiri, sweetened flour roasted in ghee, is offered at Janmashtami",
+      "type": "history",
+      "source": "https://en.wikipedia.org/wiki/Panjiri ; https://www.mapsofindia.com/my-india/festivals-festivals/janmashtami-2026-history-significance-and-celebrations ; Faridkot Teeka and Darpan, Ang 1136, on ਕਰਿ ਪੰਜੀਰੁ",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "saakat",
+    "from": [
+     1
+    ]
+   }
+  ],
+  "1136.3": [
+   {
+    "pa": "ਇਹ ਸ਼ਬਦ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦਾ ਹੈ, ਪਰ ਅਖ਼ੀਰ ਵਿੱਚ ਨਾਨਕ ਦੀ ਥਾਂ ਕਬੀਰ ਜੀ ਦਾ ਨਾਂ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ਇੱਥੇ ਗੁਰੂ ਜੀ ਕਬੀਰ ਜੀ ਦੀ ਉਹ ਗੱਲ ਖੋਲ੍ਹ ਕੇ ਦੱਸਦੇ ਹਨ, ਜੋ ਉਹਨਾਂ ਨੇ ਇਸੇ ਰਾਗ ਦੇ ਇੱਕ ਸ਼ਬਦ (ਅੰਗ ੧੧੫੮-੧੧੫੯) ਵਿੱਚ ਕਹੀ ਹੈ: ਮੈਂ ਪੰਡਿਤ ਤੇ ਮੁੱਲਾਂ ਦੋਵੇਂ ਛੱਡ ਦਿੱਤੇ।",
+    "en": "This shabad is by Guru Arjan Dev Ji, but it closes with Kabir's name instead of Nanak's. By the Darpan, the Guru is opening out what Kabir says in a shabad of his own in this raag (Ang 1158–1159): that he has left both the pandit and the mulla.",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "the heading gives the Fifth Guru, the closing name is Kabir, and the Guru explains a thought of Kabir's shabad ਹਮਰਾ ਝਗਰਾ ਰਹਾ ਨ ਕੋਊ ॥ ਪੰਡਿਤ ਮੁਲਾਂ ਛਾਡੇ ਦੋਊ",
+      "type": "commentary",
+      "source": "Darpan, Ang 1136 (the note under the shabad)",
+      "check": null
+     },
+     {
+      "fact": "that shabad of Kabir's is in Raag Bhairao, Ang 1158-1159",
+      "type": "scripture",
+      "source": "guru-granth-sahib, Ang 1158-1159 (ਉਲਟਿ ਜਾਤਿ ਕੁਲ ਦੋਊ ਬਿਸਾਰੀ)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "1136.4": [
+   {
+    "pa": "ਇਹ ਸ਼ਿਕਾਰ ਮਨ ਦੇ ਅੰਦਰ ਦਾ ਹੈ। ਦਸ ਹਿਰਨੀਆਂ ਸਰੀਰ ਦੀਆਂ ਦਸ ਇੰਦਰੀਆਂ ਹਨ: ਪੰਜ ਜਾਣਨ ਵਾਲੀਆਂ (ਅੱਖਾਂ, ਕੰਨ ਵਰਗੀਆਂ) ਅਤੇ ਪੰਜ ਕੰਮ ਕਰਨ ਵਾਲੀਆਂ (ਹੱਥ, ਪੈਰ ਵਰਗੀਆਂ)। ਪੰਜ ਹਿਰਨ ਕਾਮ, ਕ੍ਰੋਧ, ਲੋਭ, ਮੋਹ ਅਤੇ ਹੰਕਾਰ ਹਨ।",
+    "en": "This hunt is within the mind. The ten does are the body's ten senses: five by which we know (such as eyes and ears) and five by which we act (such as hands and feet). The five deer are lust, anger, greed, attachment and pride.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the ten does are the ten senses, the five deer lust and the rest; the game is found within the body",
+      "type": "commentary",
+      "source": "Darpan, Ang 1136, on ਦਸ ਮਿਰਗੀ; Faridkot Teeka on the same line",
+      "check": null
+     },
+     {
+      "fact": "the ten senses are five of knowing (eye, ear and others) and five of acting (hand, foot and others)",
+      "type": "language",
+      "source": "monier-williams, indriya, buddhīndriya and karmendriya",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "1137.2": [
+   {
+    "pa": "ਸਉਣਾਂ ਦਾ ਸ਼ਾਸਤਰ: ਉਹ ਕਿਤਾਬ ਜੋ ਚੰਗੇ-ਮਾੜੇ ਸ਼ਗਨ ਅਤੇ ਚੰਗਾ ਵੇਲਾ ਦੱਸਦੀ ਹੈ। ਲੋਕ ਕੋਈ ਕੰਮ ਸ਼ੁਰੂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਸ਼ਗਨ ਵੇਖਦੇ ਸਨ।",
+    "en": "The Shastra of omens: a book that tells good and bad omens and the lucky hour. People looked for omens before they began any work.",
+    "facts": [
+     {
+      "fact": "ਸਾਸਤ੍ਰ ਸਉਣ is the Shastra that tells omens and the lucky hour",
+      "type": "commentary",
+      "source": "Darpan, Ang 1137, on ਸਾਸਤ੍ਰ ਸਉਣ",
+      "check": null
+     },
+     {
+      "fact": "people looked for good omens and a lucky hour before an undertaking",
+      "type": "commentary",
+      "source": "Santhya, pothi 1, Ang 48 (books/santhya/ocr/pothi-1.txt, lines 29166-29170)",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "unstruck-sound",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1137.4": [
+   {
+    "pa": "ਟੀਕਿਆਂ ਅਨੁਸਾਰ ਇਹ ਸ਼ਬਦ ਉਦੋਂ ਦਾ ਹੈ ਜਦੋਂ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦੇ ਪੁੱਤਰ, ਬਾਲਕ ਹਰਿਗੋਬਿੰਦ ਜੀ (ਬਾਅਦ ਵਿੱਚ ਛੇਵੇਂ ਗੁਰੂ), ਦੀ ਜਾਨ ਬਚੀ। ਪਰੰਪਰਾ ਹੈ ਕਿ ਬਾਲਕ ਦੇ ਤਾਏ ਪ੍ਰਿਥੀ ਚੰਦ ਨੇ ਇੱਕ ਬ੍ਰਾਹਮਣ ਨੂੰ ਪੈਸੇ ਦੇ ਕੇ ਦਹੀਂ ਵਿੱਚ ਜ਼ਹਿਰ ਦਿਵਾਇਆ। ਬਾਲਕ ਨੂੰ ਕੁਝ ਨਾ ਹੋਇਆ, ਪਰ ਬ੍ਰਾਹਮਣ ਮਰ ਗਿਆ।",
+    "en": "By the commentaries, this shabad is from the time when Guru Arjan Dev Ji's son, the child Hargobind Ji (later the Sixth Guru), was saved from death. By tradition the child's uncle Prithi Chand had paid a Brahmin to give him poison in curd. The child came to no harm, but the Brahmin died.",
+    "facts": [
+     {
+      "fact": "the shabad is about the child Hargobind, whom a Brahmin's evil deed did not harm; the Brahmin died of colic",
+      "type": "commentary",
+      "source": "Darpan, Ang 1137; Faridkot Teeka, Ang 1137 (before ਲੇਪੁ ਨ ਲਾਗੋ); Shabdarth (SGPC 2009), vol. 4, Ang 1137, note 27 (the poison had no effect)",
+      "check": null
+     },
+     {
+      "fact": "Prithi Chand, the Guru's elder brother, paid the Brahmin five hundred rupees and had the poison put in curd",
+      "type": "tradition",
+      "source": "Faridkot Teeka, Ang 1137 (before ਲੇਪੁ ਨ ਲਾਗੋ)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "1139.1": [
+   {
+    "pa": "ਜੰਗਮ: ਸ਼ਿਵ ਨੂੰ ਮੰਨਣ ਵਾਲੇ ਸਾਧੂ, ਜੋ ਟੱਲੀਆਂ ਵਜਾ ਕੇ ਮੰਗਦੇ ਫਿਰਦੇ ਹਨ।",
+    "en": "Jangams: holy men devoted to Shiva, who go about ringing bells and asking for alms.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Jangams are worshippers of Shiva who ring bells and beg",
+      "type": "commentary",
+      "source": "Darpan, Ang 149 (word note on ਜੰਗਮ)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "1139.2": [
+   {
+    "key": "thagauri"
+   }
+  ],
+  "1140.1": [
+   {
+    "key": "narhari"
+   }
+  ],
+  "1140.2": [
+   {
+    "key": "five-vices"
+   }
+  ],
+  "1140.3": [
+   {
+    "key": "five-creatures",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1141.1": [
+   {
+    "pa": "ਸੁੰਨ: ਮਨ ਦੀ ਉਹ ਸ਼ਾਂਤ ਹਾਲਤ ਜਿਸ ਵਿੱਚ ਮਾਇਆ ਦਾ ਕੋਈ ਖ਼ਿਆਲ ਨਹੀਂ ਉੱਠਦਾ।",
+    "en": "Sunn (emptiness): the still state of mind in which no thought of Maya rises.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "sunn is the state in which no stirring of Maya arises in the mind",
+      "type": "commentary",
+      "source": "Darpan, Ang 1141, on ਸੁੰਨਿ",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "1143.1": [
+   {
+    "key": "unstruck-sound"
+   }
+  ],
+  "1143.2": [
+   {
+    "key": "cowrie"
+   }
+  ],
+  "1144.1": [
+   {
+    "key": "unstruck-sound"
+   }
+  ],
+  "1147.4": [
+   {
+    "key": "inverted-lotus"
+   }
+  ],
+  "1150.2": [
+   {
+    "key": "shiv-shakti",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1151.1": [
+   {
+    "key": "dharam-raj"
+   }
+  ],
+  "1151.2": [
+   {
+    "pa": "ਪੰਜ ਪੀਰ: ਪੰਜ ਮੁਸਲਮਾਨ ਫ਼ਕੀਰ, ਜਿਨ੍ਹਾਂ ਨੂੰ ਇਕੱਠਿਆਂ ਮੁਸਲਮਾਨ ਵੀ ਪੂਜਦੇ ਸਨ ਅਤੇ ਕਈ ਹਿੰਦੂ ਵੀ। ਉਹ ਪੰਜ ਕੌਣ ਹਨ, ਇਹ ਹਰ ਥਾਂ ਵੱਖਰਾ ਦੱਸਿਆ ਜਾਂਦਾ ਹੈ। ਇੱਥੇ ਕਾਮ, ਕ੍ਰੋਧ, ਲੋਭ, ਮੋਹ ਅਤੇ ਹੰਕਾਰ ਨੂੰ ਬੰਦੇ ਦੇ ਪੰਜ ਪੀਰ ਕਿਹਾ ਹੈ।",
+    "en": "The five pirs: five Muslim saints revered together by Muslims and by many Hindus too. Who the five are differs from place to place. Here lust, anger, greed, attachment and pride are called the man's five pirs.",
+    "facts": [
+     {
+      "fact": "the five pirs were venerated by Muslims and by many Hindus, and the lists differ from place to place",
+      "type": "history",
+      "source": "https://blog.sufinama.org/paanch-pir/ ; https://en.wikipedia.org/wiki/Panj_peer (the lists)",
+      "check": null
+     },
+     {
+      "fact": "here the five pirs are lust and the rest, whom such a person serves",
+      "type": "commentary",
+      "source": "Darpan, Ang 1151, on ਪੰਚ ਮਜਮੀ; Faridkot Teeka on the same line (a follower of five pirs). The Shabdarth takes ਮਜਮੀ as a gathering: he is the very form of the five",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "saakat"
+   },
+   {
+    "key": "chauka"
+   }
+  ],
+  "1151.3": [
+   {
+    "key": "heron"
+   }
+  ],
+  "1152.2": [
+   {
+    "key": "feet-water"
+   }
+  ],
+  "1153.1": [
+   {
+    "key": "partal",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "six-duties",
+    "from": [
+     1
+    ]
+   }
+  ],
+  "1153.2": [
+   {
+    "pa": "ਪਰਖ ਦੀ ਸੀਖ (ਸੂਲਾਕ): ਦਰਪਣ ਅਨੁਸਾਰ ਲੋਹੇ ਦੀ ਤਿੱਖੀ ਸੀਖ, ਜਿਸ ਨਾਲ ਸੋਨੇ ਵਿੱਚ ਛੇਕ ਕਰ ਕੇ ਵੇਖਦੇ ਸਨ ਕਿ ਸੋਨਾ ਖਰਾ ਹੈ ਜਾਂ ਨਹੀਂ।",
+    "en": "The testing-needle (sulaak): by the Darpan, a sharp iron spike with which holes were made in gold to see whether it was pure.",
+    "facts": [
+     {
+      "fact": "sulaak is a sharp iron spike used to make holes in gold when testing it",
+      "type": "commentary",
+      "source": "Darpan, Ang 1153, on ਸੂਲਾਕੁ (the Faridkot Teeka takes it as heating, that is, being burnt by sorrows)",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "six-darshans"
+   },
+   {
+    "key": "kateb",
+    "from": [
+     1
+    ]
+   }
+  ]
+ },
+ "dropped": {
+  "1133.1": [
+   {
+    "from": 1,
+    "why": "Raghurai: the meaning says it is the Lord; a plain name of God has no note: the tapped word explains it (settled for the whole Granth)"
+   }
+  ],
+  "1134.1": [
+   {
+    "from": 1,
+    "why": "a term whose tapped word meaning is enough (PLAYBOOK §4: the sixty-eight tiraths)"
+   }
+  ],
+  "1134.2": [
+   {
+    "from": 0,
+    "why": "Banwali: a plain name of God has no note: the tapped word explains it (settled for the whole Granth)"
+   }
+  ],
+  "1134.4": [
+   {
+    "from": 0,
+    "why": "Murari, Madhusudan: a plain name of God has no note: the tapped word explains it (settled for the whole Granth)"
+   }
+  ],
+  "1136.3": [
+   {
+    "from": 0,
+    "why": "Gosain: a plain name of God has no note: the tapped word explains it (settled for the whole Granth); the line itself sets it beside Allah"
+   }
+  ],
+  "1138.4": [
+   {
+    "from": 0,
+    "why": "Sridhar: a plain name of God has no note: the tapped word explains it (settled for the whole Granth)"
+   }
+  ],
+  "1144.1": [
+   {
+    "from": 0,
+    "why": "a term whose tapped word meaning is enough (PLAYBOOK §4: the nine treasures)"
+   }
+  ],
+  "1153.2": [
+   {
+    "from": 0,
+    "why": "Ashtapadi: a term of form whose tapped word meaning is enough; nothing in the sense hangs on it (as at 53.1)"
+   }
+  ]
+ },
+ "meaning_fixes": [
+  {
+   "id": "1149.1",
+   "lang": "en",
+   "line": 8,
+   "now": "in an instant the great ghost has been destroyed.",
+   "new": "in an instant the great ghost (of the impure nature within) has been destroyed.",
+   "why": "The bare 'great ghost' tells the reader nothing. The Darpan (Ang 1149, on ਪਰੇਤੁ) and the Faridkot Teeka both take it as one's own impure nature.",
+   "check": null
+  },
+  {
+   "id": "1149.1",
+   "lang": "pa",
+   "line": 8,
+   "now": "ਇੱਕ ਖਿਨ ਵਿੱਚ ਵੱਡਾ ਪ੍ਰੇਤ ਨਾਸ ਹੋ ਗਿਆ ਹੈ।",
+   "new": "ਇੱਕ ਖਿਨ ਵਿੱਚ (ਅੰਦਰਲੇ ਖੋਟੇ ਸੁਭਾਅ ਦਾ) ਵੱਡਾ ਪ੍ਰੇਤ ਨਾਸ ਹੋ ਗਿਆ ਹੈ।",
+   "why": "The bare 'great ghost' tells the reader nothing. The Darpan (Ang 1149, on ਪਰੇਤੁ) and the Faridkot Teeka both take it as one's own impure nature.",
+   "check": null
+  }
+ ],
+ "new_shared": {},
+ "checked": false
+}

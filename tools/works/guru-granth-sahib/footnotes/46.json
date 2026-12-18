@@ -14,9 +14,6 @@
    },
    {
     "key": "womb-fire"
-   },
-   {
-    "key": "womb-prayer"
    }
   ],
   "1008.2": [
@@ -40,7 +37,7 @@
       "fact": "Panchali is Draupadi, the daughter of the king of the land of Panchal",
       "type": "commentary",
       "source": "Darpan, Ang 1008 (word note on ਪੰਚਾਲੀ); Faridkot Teeka, Ang 1008, on the same line (faridkot.txt lines 120363-120365)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -53,26 +50,21 @@
   ],
   "1009.1": [
    {
-    "pa": "ਗਾਰੜ: ਸੱਪ ਦਾ ਜ਼ਹਿਰ ਲਾਹੁਣ ਵਾਲਾ ਮੰਤਰ। ਇਸ ਦਾ ਨਾਂ ਗਰੁੜ ਪੰਛੀ ਤੋਂ ਹੈ, ਜੋ ਪੁਰਾਣਾਂ ਵਿੱਚ ਸੱਪਾਂ ਦਾ ਵੈਰੀ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ਇੱਥੇ ਸੱਪ ਮਨ ਹੈ: ਧਾਰਮਿਕ ਭੇਖ ਪਾਉਣਾ ਉਸ ਨੂੰ ਪਟਾਰੀ ਵਿੱਚ ਬੰਦ ਕਰਨ ਵਰਗਾ ਹੈ, ਉਸ ਦਾ ਜ਼ਹਿਰ ਅੰਦਰ ਹੀ ਰਹਿੰਦਾ ਹੈ।",
-    "en": "Gaarar: a charm to draw out a snake's poison. It is named after Garuda, the bird who in the Puranas is the enemy of snakes. By the Darpan, the snake here is the mind: to put on religious garb is like shutting it in a basket, for its poison stays inside.",
+    "pa": "ਦਰਪਣ ਅਤੇ ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਇੱਥੇ ਸੱਪ ਮਨ ਹੈ: ਧਾਰਮਿਕ ਭੇਖ ਪਾਉਣਾ ਉਸ ਨੂੰ ਪਟਾਰੀ ਵਿੱਚ ਬੰਦ ਕਰਨ ਵਰਗਾ ਹੈ, ਉਸ ਦਾ ਜ਼ਹਿਰ ਅੰਦਰ ਹੀ ਰਹਿੰਦਾ ਹੈ। ਜ਼ਹਿਰ ਲਾਹੁਣ ਵਾਲਾ ਮੰਤਰ (ਗਾਰੜ) ਗੁਰੂ ਦਾ ਉਪਦੇਸ਼ ਹੈ।",
+    "en": "The snake here is the mind, by the Darpan and the Faridkot Teeka: to put on religious garb is like shutting it in a basket, for its poison stays inside. The charm (gaarar) that takes the poison away is the Guru's teaching.",
     "facts": [
      {
-      "fact": "gaarar is a charm that takes away snake poison",
-      "type": "language",
-      "source": "apte, गारुड; Darpan, Ang 1009 (word note on ਗਾਰੜੁ)",
-      "check": null
-     },
-     {
-      "fact": "Garuda is the enemy of the serpents",
-      "type": "language",
-      "source": "monier-williams, गरुड; bhagavata-purana 10.17.1",
-      "check": null
-     },
-     {
-      "fact": "the snake is the mind, whose bad nature no religious garb can change",
+      "fact": "the snake is the mind, and religious garb, like the basket, leaves its poison within",
       "type": "commentary",
-      "source": "Darpan, Ang 1009 (the meaning of stanza 4)",
-      "check": null
+      "source": "Darpan, Ang 1009 (the meaning of stanza 4); Faridkot Teeka, Ang 1009, on ਸਪੁ ਪਿੜਾਈ (faridkot.txt lines 120525-120531)",
+      "check": "corrected",
+      "was": "the reading was given to the Darpan alone; the Faridkot Teeka has it too"
+     },
+     {
+      "fact": "gaarar is a charm that takes away snake poison; here it is the Guru's teaching",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 1009, on ਗੁਰਮੁਖਿ ਗਾਰੜੁ (faridkot.txt lines 120535-120537); Darpan, Ang 1009 (word note on ਗਾਰੜੁ; the meaning of stanza 4); apte, गारुड",
+      "check": "confirmed"
      }
     ]
    }
@@ -88,8 +80,8 @@
      {
       "fact": "a letter sent with news of a death is torn a little on one side",
       "type": "commentary",
-      "source": "Darpan, Ang 1012 (word note on ਫਾਟੇ ਚੀਰੈ); so too Ang 418 (on ਚੀਰੀ)",
-      "check": null
+      "source": "Darpan, Ang 1012 (word note on ਫਾਟੇ ਚੀਰੈ); so too its word note on ਚੀਰੀ in 417.2",
+      "check": "confirmed"
      }
     ]
    },
@@ -116,9 +108,6 @@
     ]
    },
    {
-    "key": "shiv-shakti"
-   },
-   {
     "key": "dharam-raj"
    }
   ],
@@ -139,13 +128,13 @@
       "fact": "the one piece is the craving for Maya",
       "type": "commentary",
       "source": "Darpan, Ang 1015 (word note on ਏਕਾ ਸਾਰੀ; the meaning of stanza 4)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the pieces are the bodies, and One alone pervades them",
       "type": "commentary",
       "source": "Faridkot Teeka, Ang 1015, on ਹੁਕਮੀ ਬਾਧੇ ਪਾਸੈ ਖੇਲਹਿ",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -162,20 +151,20 @@
   ],
   "1017.3": [
    {
-    "pa": "ਇਸ ਸ਼ਬਦ ਵਿੱਚ ਸੰਤਾਂ ਦਾ ਸੁਭਾਅ ਮਿਸਾਲਾਂ ਨਾਲ ਦੱਸਿਆ ਹੈ: ਰੁੱਖ, ਬੇੜੀ, ਧਰਤੀ, ਅਸਮਾਨ, ਸੂਰਜ, ਹਵਾ ਅਤੇ ਅੱਗ। ਇਹ ਮਿੱਤਰ ਅਤੇ ਵੈਰੀ ਦੋਹਾਂ ਦੇ ਇੱਕੋ ਜਿਹੇ ਕੰਮ ਆਉਂਦੇ ਹਨ। ਤੁਕਾਂ ਵਿੱਚ ਇਹਨਾਂ ਦੇ ਨਾਂ ਨਹੀਂ ਲਏ ਗਏ।",
-    "en": "This shabad shows the nature of the Sants by examples: the tree, the boat, the earth, the sky, the sun, the wind and the fire. They serve friend and foe alike. The lines themselves do not name them.",
+    "pa": "ਇੱਥੇ ਸੰਤਾਂ ਦਾ ਸੁਭਾਅ ਮਿਸਾਲਾਂ ਨਾਲ ਦੱਸਿਆ ਹੈ: ਰੁੱਖ, ਬੇੜੀ, ਧਰਤੀ, ਅਸਮਾਨ, ਸੂਰਜ, ਹਵਾ ਅਤੇ ਅੱਗ ਵਾਂਗ ਉਹ ਮਿੱਤਰ ਅਤੇ ਵੈਰੀ ਦੋਹਾਂ ਦਾ ਇੱਕੋ ਜਿਹਾ ਭਲਾ ਕਰਦੇ ਹਨ।",
+    "en": "The way of the Sants is shown here by examples: like the tree, the boat, the earth, the sky, the sun, the wind and the fire, they do good to friend and foe alike.",
     "facts": [
      {
-      "fact": "the hymn describes the Sants' forbearance and other qualities by examples",
+      "fact": "the hymn describes the Sants' forbearance and even regard for all by examples",
       "type": "commentary",
-      "source": "Faridkot Teeka, Ang 1017, introduction to the shabad (faridkot.txt line 121403)",
-      "check": null
+      "source": "Faridkot Teeka, Ang 1017-1018 (introduction to the shabad and stanzas 1 to 7, faridkot.txt lines 121403-121465)",
+      "check": "confirmed"
      },
      {
-      "fact": "the unnamed examples are the tree, the boat, the earth, the sky, the sun, the wind and the fire",
+      "fact": "the examples are the tree, the boat, the earth, the sky, the sun, the wind and the fire",
       "type": "commentary",
-      "source": "Darpan, Ang 1017-1018 (the meanings of stanzas 1 to 7)",
-      "check": null
+      "source": "Faridkot Teeka, the same lines; Darpan, Ang 1017-1018 (the meanings of stanzas 1 to 7)",
+      "check": "confirmed"
      }
     ]
    }
@@ -188,9 +177,6 @@
   "1019.2": [
    {
     "key": "anjuli"
-   },
-   {
-    "key": "chaur"
    }
   ],
   "1019.3": [
@@ -206,9 +192,6 @@
     ]
    },
    {
-    "key": "chaupar"
-   },
-   {
     "key": "four-sources"
    }
   ],
@@ -217,23 +200,11 @@
     "key": "five-vices"
    },
    {
-    "pa": "ਡਰਾਉਣੀਆਂ ਜਟਾਂ ਵਾਲਾ ਰੂਪ: ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਇਹ ਸ਼ਿਵ ਦਾ ਰੂਪ ਹੈ।",
-    "en": "The form with the dreadful matted hair: by the Faridkot Teeka, this is the form of Shiva.",
-    "facts": [
-     {
-      "fact": "the fearsome one with matted hair is Shiva",
-      "type": "commentary",
-      "source": "Faridkot Teeka, Ang 1021, on ਜਟਾ ਬਿਕਟ (faridkot.txt lines 121864-121866)",
-      "check": null
-     }
-    ]
-   },
-   {
     "key": "kateb"
    },
    {
-    "pa": "ਇਹ ਹਿੰਦੂਆਂ ਦੇ ਤੀਰਥ ਹਨ। ਬਿੰਦ੍ਰਾਬਨ: ਜਿੱਥੇ ਕ੍ਰਿਸ਼ਨ ਜੀ ਖੇਡੇ। ਕੇਦਾਰ: ਹਿਮਾਲਿਆ ਵਿੱਚ ਸ਼ਿਵ ਦਾ ਮੰਦਰ। ਕਾਸੀ: ਬਨਾਰਸ। ਕਾਂਚੀ: ਦੱਖਣ ਭਾਰਤ ਦਾ ਸ਼ਹਿਰ। ਦੁਆਰਕਾ: ਗੁਜਰਾਤ ਵਿੱਚ ਕ੍ਰਿਸ਼ਨ ਜੀ ਦਾ ਸ਼ਹਿਰ। ਗੰਗਾ ਸਾਗਰ: ਜਿੱਥੇ ਗੰਗਾ ਸਮੁੰਦਰ ਵਿੱਚ ਪੈਂਦੀ ਹੈ।",
-    "en": "These are Hindu places of pilgrimage. Brindaban: where Krishna played. Kedar: Shiva's temple in the Himalaya. Kashi: Banaras. Kanchi: a city in South India. Dwarka: Krishna's city in Gujarat. Ganga Sagar: where the Ganga flows into the sea.",
+    "pa": "ਇਹ ਹਿੰਦੂਆਂ ਦੇ ਤੀਰਥ ਹਨ: ਬਿੰਦ੍ਰਾਬਨ ਅਤੇ ਦੁਆਰਕਾ ਕ੍ਰਿਸ਼ਨ ਜੀ ਦੇ ਹਨ, ਅਤੇ ਹਿਮਾਲਿਆ ਵਿੱਚ ਕੇਦਾਰ ਸ਼ਿਵ ਦਾ। ਕਾਸੀ ਬਨਾਰਸ ਹੈ, ਅਤੇ ਕਾਂਚੀ ਦੱਖਣ ਭਾਰਤ ਵਿੱਚ ਹੈ। ਗੰਗਾ ਸਾਗਰ ਉਹ ਥਾਂ ਹੈ ਜਿੱਥੇ ਗੰਗਾ ਸਮੁੰਦਰ ਵਿੱਚ ਪੈਂਦੀ ਹੈ।",
+    "en": "These are Hindu places of pilgrimage: Brindaban and Dwarka are Krishna's, and Kedar in the Himalaya is Shiva's. Kashi is Banaras, and Kanchi is in South India. Ganga Sagar is where the Ganga flows into the sea.",
     "from": [
      0
     ],
@@ -242,31 +213,31 @@
       "fact": "Kel is Brindaban, the place of Krishna's play; Ganga Sagar is where the Ganga falls into the sea; Kanti is Kanchi (Kanjivaram), one of the seven holy cities",
       "type": "commentary",
       "source": "Darpan, Ang 1022 (word notes on ਕੇਲ, ਕਾਂਤੀ, ਗੰਗਾ ਸਾਗਰੁ)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Kedar is a place of Shiva in the Himalaya",
       "type": "scripture",
       "source": "shiva-purana 3.42.3, 4.19.7; Darpan, Ang 654 (ਕੇਦਾਰਾ)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Kanchi is in the south: Balarama comes to it with the Kaveri and Srirangam",
       "type": "scripture",
-      "source": "bhagavata-purana 10.79.14",
-      "check": null
+      "source": "bhagavata-purana 10.79.14; monier-williams, काञ्ची (near Madras)",
+      "check": "confirmed"
      },
      {
-      "fact": "Dwarka is Krishna's capital in Gujarat",
+      "fact": "Dwarka is Krishna's city",
       "type": "language",
       "source": "monier-williams, द्वारका",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Kashi is Banaras",
       "type": "language",
       "source": "monier-williams, काशी",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -318,26 +289,26 @@
   ],
   "1025.1": [
    {
-    "pa": "ਅੱਗ ਦੀ ਨਦੀ: ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਇਹ ਵੈਤਰਨੀ ਹੈ, ਉਹ ਨਦੀ ਜੋ ਪੁਰਾਣਾਂ ਵਿੱਚ ਨਰਕ ਦੇ ਦੁਆਲੇ ਵਗਦੀ ਹੈ ਅਤੇ ਜਿਸ ਵਿੱਚ ਪਾਪੀ ਮਰਨ ਤੋਂ ਬਾਅਦ ਡਿੱਗਦੇ ਹਨ। ਦਰਪਣ ਅਨੁਸਾਰ ਇਹ ਨਿੰਦਾ, ਈਰਖਾ, ਕਾਮ ਅਤੇ ਕ੍ਰੋਧ ਦੀ ਅੱਗ ਹੈ, ਜਿਸ ਵਿੱਚ ਬੰਦਾ ਜੀਉਂਦਿਆਂ ਹੀ ਸੜਦਾ ਹੈ।",
-    "en": "The river of fire: by the Faridkot Teeka it is the Vaitarani, the river that in the Puranas flows round hell and into which sinners fall after death. By the Darpan it is the fire of slander, envy, lust and anger, in which a person burns while still alive.",
+    "pa": "ਅੱਗ ਦੀ ਨਦੀ: ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਇਹ ਵੈਤਰਨੀ ਹੈ, ਉਹ ਨਦੀ ਜੋ ਪੁਰਾਣਾਂ ਵਿੱਚ ਨਰਕ ਦੇ ਦੁਆਲੇ ਵਗਦੀ ਹੈ ਅਤੇ ਜਿਸ ਵਿੱਚ ਪਾਪੀ ਮਰਨ ਤੋਂ ਬਾਅਦ ਡਿੱਗਦੇ ਹਨ। ਦਰਪਣ ਅਨੁਸਾਰ ਇਹ ਨਿੰਦਾ, ਈਰਖਾ, ਕਾਮ ਅਤੇ ਕ੍ਰੋਧ ਦੀ ਅੱਗ ਹੈ; ਜੋ ਬੰਦਾ ਇਹਨਾਂ ਵਿੱਚ ਫਸਿਆ ਹੈ, ਉਹ ਇਸੇ ਜ਼ਿੰਦਗੀ ਵਿੱਚ ਇਸ ਅੱਗ ਵਿੱਚ ਸੜਦਾ ਹੈ।",
+    "en": "The river of fire: by the Faridkot Teeka it is the Vaitarani, the river that in the Puranas flows round hell and into which sinners fall after death. By the Darpan it is the fire of slander, envy, lust and anger, in which a person caught up in them burns in this very life.",
     "facts": [
      {
       "fact": "the river ahead is the Vaitarani, on Jam's road",
       "type": "commentary",
       "source": "Faridkot Teeka, Ang 1026, on ਆਗੈ ਬਿਮਲ ਨਦੀ (faridkot.txt lines 122402-122414)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the Vaitarani is the moat of hell, into which wrongdoers fall after death",
       "type": "scripture",
       "source": "bhagavata-purana 5.26.22",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the river of fire is a life spent in slander, envy, lust and anger",
       "type": "commentary",
       "source": "Darpan, Ang 1026 (the meaning of stanza 9)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -352,7 +323,7 @@
    "now": "whatever is seen merges in you.",
    "new": "Whatever is seen merges in you.",
    "why": "a new sentence: the line before ends with a full stop",
-   "check": null
+   "check": "confirmed"
   },
   {
    "id": "1021.1",
@@ -361,9 +332,10 @@
    "now": "(he himself is) the one of fearsome form, with wild and dreadful matted hair; (yet) he has no form or outline at all.",
    "new": "(He himself is) the one of fearsome form, with wild and dreadful matted hair; (yet) he has no form or outline at all.",
    "why": "a new sentence: the line before ends with a full stop",
-   "check": null
+   "check": "confirmed"
   }
  ],
  "new_shared": {},
- "checked": false
+ "checked": true,
+ "applied": true
 }
