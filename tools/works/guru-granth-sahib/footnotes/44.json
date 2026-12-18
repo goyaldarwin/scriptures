@@ -707,25 +707,33 @@
   "977.1": [
    {
     "from": 1,
-    "why": "ho ho ho is a word of address, with no story or custom behind it; the meaning gives the address"
+    "why": "ho ho ho is a word of address, with no story or custom behind it; the meaning gives the address",
+    "en": "Ho ho ho: a call of address (O!) sung in the Rahao lines of these shabads; the meaning gives it as the one the shabad addresses.",
+    "pa": "ਹੋ ਹੋ ਹੋ: ਇਹਨਾਂ ਸ਼ਬਦਾਂ ਦੀਆਂ ਰਹਾਉ ਤੁਕਾਂ ਵਿੱਚ ਗਾਇਆ ਸੰਬੋਧਨ (ਹੇ!); ਅਰਥ ਵਿੱਚ ਇਹ ਉਸ ਦੇ ਨਾਂ ਨਾਲ ਲਿਖਿਆ ਗਿਆ ਹੈ ਜਿਸ ਨੂੰ ਸ਼ਬਦ ਸੰਬੋਧਨ ਕਰਦਾ ਹੈ।"
    }
   ],
   "978.2": [
    {
     "from": 0,
-    "why": "the name of a form; the tapped word gives it (hymns of two stanzas), as at 53.1, 679.2 and 711.2"
+    "why": "the name of a form; the tapped word gives it (hymns of two stanzas), as at 53.1, 679.2 and 711.2",
+    "en": "Dupade (du, two; pad, stanza): hymns of two stanzas.",
+    "pa": "ਦੁਪਦੇ (ਦੁ, ਦੋ; ਪਦ, ਬੰਦ): ਦੋ ਬੰਦਾਂ ਵਾਲੇ ਸ਼ਬਦ।"
    }
   ],
   "980.3": [
    {
     "from": 0,
-    "why": "Madhusudan and Madho are plain names of God; the tapped word explains them"
+    "why": "Madhusudan and Madho are plain names of God; the tapped word explains them",
+    "en": "Madhusudan (the slayer of the demon Madhu): a name of Vishnu; in Gurbani, a name of God. Madho (maa, Maya or Lakshmi, and dhav, husband): a name of God.",
+    "pa": "ਮਧੁਸੂਦਨ (ਮਧੁ ਦੈਂਤ ਨੂੰ ਮਾਰਨ ਵਾਲਾ): ਵਿਸ਼ਨੂੰ ਦਾ ਨਾਂ; ਗੁਰਬਾਣੀ ਵਿੱਚ ਪ੍ਰਭੂ ਦਾ ਨਾਂ। ਮਾਧੋ (ਮਾ, ਮਾਇਆ ਜਾਂ ਲਕਸ਼ਮੀ, ਅਤੇ ਧਵ, ਪਤੀ): ਪ੍ਰਭੂ ਦਾ ਨਾਂ।"
    }
   ],
   "983.1": [
    {
     "from": 2,
-    "why": "it explains how hymns are counted (chhaka, a set of six), not anything the verse says; dropped at 440.1, 541.1 and 861.3 too"
+    "why": "it explains how hymns are counted (chhaka, a set of six), not anything the verse says; dropped at 440.1, 541.1 and 861.3 too",
+    "en": "Chhaka 1: the first set of six shabads; the count is written after the shabad's numbers.",
+    "pa": "ਛਕਾ ੧: ਛੇ ਸ਼ਬਦਾਂ ਦਾ ਪਹਿਲਾ ਜੁੱਟ; ਇਹ ਗਿਣਤੀ ਸ਼ਬਦ ਦੇ ਅੰਕਾਂ ਮਗਰੋਂ ਲਿਖੀ ਹੈ।"
    }
   ],
   "972.4": [
@@ -739,5 +747,6 @@
  },
  "meaning_fixes": [],
  "new_shared": {},
- "checked": true
+ "checked": true,
+ "applied": true
 }

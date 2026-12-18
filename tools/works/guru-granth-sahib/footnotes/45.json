@@ -504,19 +504,25 @@
   "988.1": [
    {
     "from": 0,
-    "why": "Murari is a plain name of God; the tapped word explains it (settled for the whole Granth)"
+    "why": "Murari is a plain name of God; the tapped word explains it (settled for the whole Granth)",
+    "en": "Murari (the foe of the demon Mur): a name of God.",
+    "pa": "ਮੁਰਾਰੀ (ਮੁਰ ਦੈਂਤ ਦਾ ਵੈਰੀ): ਪ੍ਰਭੂ ਦਾ ਨਾਂ।"
    }
   ],
   "990.3": [
    {
     "from": 0,
-    "why": "the meaning says 'the sixty-eight places of pilgrimage'; a term whose tapped word meaning is enough (PLAYBOOK §4), as at 597.2"
+    "why": "the meaning says 'the sixty-eight places of pilgrimage'; a term whose tapped word meaning is enough (PLAYBOOK §4), as at 597.2",
+    "en": "The sixty-eight places of pilgrimage are the tiraths held most holy in India.",
+    "pa": "ਅਠਾਹਠ ਤੀਰਥ ਭਾਰਤ ਦੇ ਸਭ ਤੋਂ ਪਵਿੱਤਰ ਮੰਨੇ ਜਾਂਦੇ ਤੀਰਥ ਹਨ।"
    }
   ],
   "993.2": [
    {
     "from": 0,
-    "why": "it explains a word (ਤਾਸੁ ਤਾਸੁ), and the meaning already gives its sense: 'cries: save me, save me'"
+    "why": "it explains a word (ਤਾਸੁ ਤਾਸੁ), and the meaning already gives its sense: 'cries: save me, save me'",
+    "en": "Taas taas is traahi traahi, the cry for protection: save me, save me.",
+    "pa": "ਤਾਸੁ ਤਾਸੁ ਤ੍ਰਾਹਿ ਤ੍ਰਾਹਿ ਹੈ: ਬਚਾਅ ਲਈ ਪੁਕਾਰ, ਬਚਾ ਲੈ, ਬਚਾ ਲੈ।"
    }
   ]
  },
@@ -540,37 +546,7 @@
    "check": "confirmed"
   }
  ],
- "new_shared": {
-  "balmik-supach": {
-   "pa": "ਬਾਲਮੀਕ: ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਇਹ ਕ੍ਰਿਸ਼ਨ ਜੀ ਦਾ ਉਹ ਭਗਤ ਸੀ ਜਿਸ ਨੂੰ ਲੋਕ ਨੀਵੀਂ ਜਾਤ ਦਾ ਗਿਣਦੇ ਸਨ। ਪਾਂਡਵਾਂ ਨੇ ਉਸ ਨੂੰ ਆਪਣੇ ਜੱਗ ਵਿੱਚ ਸੱਦਿਆ, ਅਤੇ ਉਸ ਦੇ ਆਉਣ ਨਾਲ ਜੱਗ ਪੂਰਾ ਮੰਨਿਆ ਗਿਆ। ਇਹ ਡਾਕੂ ਤੋਂ ਰਿਸ਼ੀ ਬਣੇ ਬਾਲਮੀਕ ਤੋਂ ਵੱਖਰਾ ਹੈ।",
-   "en": "Balmik: by the Faridkot Teeka, a devotee of Krishna whom people counted as low-caste. The Pandavas called him to their great sacrifice, and it was held complete because he came. He is not the Balmik who was a robber and became a sage.",
-   "facts": [
-    {
-     "fact": "Balmik, an outcaste, was called to the Pandavas' sacrifice",
-     "type": "commentary",
-     "source": "Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 119370-119371 (on 999.1)",
-     "check": "confirmed"
-    },
-    {
-     "fact": "he loved Krishna, and by his coming the Pandavas' sacrifice was held complete; he is a second Balmik",
-     "type": "commentary",
-     "source": "Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 133987-133991 (on 1124.3)",
-     "check": "confirmed"
-    },
-    {
-     "fact": "the Darpan also takes the Balmik of 999.1 as an outcaste (supach), without the story",
-     "type": "commentary",
-     "source": "Darpan, Ang 999 (ਸੁਪਚਾਰੋ)",
-     "check": "confirmed"
-    },
-    {
-     "fact": "the other Balmik was a robber who became exalted by repeating the Name",
-     "type": "commentary",
-     "source": "Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 458-459 and 119019-119021",
-     "check": "confirmed"
-    }
-   ]
-  }
- },
- "checked": true
+ "new_shared": {},
+ "checked": true,
+ "applied": true
 }

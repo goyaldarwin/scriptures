@@ -4121,5 +4121,53 @@
     "check": null
    }
   ]
+ },
+ "balmik-supach": {
+  "pa": "ਬਾਲਮੀਕ: ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਇਹ ਕ੍ਰਿਸ਼ਨ ਜੀ ਦਾ ਉਹ ਭਗਤ ਸੀ ਜਿਸ ਨੂੰ ਲੋਕ ਨੀਵੀਂ ਜਾਤ ਦਾ ਗਿਣਦੇ ਸਨ। ਪਾਂਡਵਾਂ ਨੇ ਉਸ ਨੂੰ ਆਪਣੇ ਜੱਗ ਵਿੱਚ ਸੱਦਿਆ, ਅਤੇ ਉਸ ਦੇ ਆਉਣ ਨਾਲ ਜੱਗ ਪੂਰਾ ਮੰਨਿਆ ਗਿਆ। ਇਹ ਡਾਕੂ ਤੋਂ ਰਿਸ਼ੀ ਬਣੇ ਬਾਲਮੀਕ ਤੋਂ ਵੱਖਰਾ ਹੈ।",
+  "en": "Balmik: by the Faridkot Teeka, a devotee of Krishna whom people counted as low-caste. The Pandavas called him to their great sacrifice, and it was held complete because he came. He is not the Balmik who was a robber and became a sage.",
+  "facts": [
+   {
+    "fact": "Balmik, an outcaste, was called to the Pandavas' sacrifice",
+    "type": "commentary",
+    "source": "Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 119370-119371 (on 999.1)",
+    "check": "confirmed"
+   },
+   {
+    "fact": "he loved Krishna, and by his coming the Pandavas' sacrifice was held complete; he is a second Balmik",
+    "type": "commentary",
+    "source": "Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 133987-133991 (on 1124.3)",
+    "check": "confirmed"
+   },
+   {
+    "fact": "the Darpan also takes the Balmik of 999.1 as an outcaste (supach), without the story",
+    "type": "commentary",
+    "source": "Darpan, Ang 999 (ਸੁਪਚਾਰੋ)",
+    "check": "confirmed"
+   },
+   {
+    "fact": "the other Balmik was a robber who became exalted by repeating the Name",
+    "type": "commentary",
+    "source": "Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 458-459 and 119019-119021",
+    "check": "confirmed"
+   }
+  ]
+ },
+ "bhagat-sadhna": {
+  "pa": "ਸਧਨਾ: ਸਿੰਧ ਦੇ ਪਿੰਡ ਸਿਹਵਾਨ ਦਾ ਇੱਕ ਭਗਤ, ਜਿਸ ਦਾ ਕੰਮ ਕਸਾਈ ਦਾ ਸੀ; ਉਸ ਦਾ ਇੱਕ ਸ਼ਬਦ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਵਿੱਚ ਹੈ।",
+  "en": "Sadhna: a Bhagat from Sehwan in Sindh, a butcher by trade; one of his hymns is in Guru Granth Sahib.",
+  "facts": [
+   {
+    "fact": "he was a butcher, held to have been born at Sehwan in Sindh",
+    "type": "history",
+    "source": "https://thesikhencyclopedia.com/sadhna ; https://eos.learnpunjabi.org/SADHNA.html",
+    "check": null
+   },
+   {
+    "fact": "one of his hymns is in Guru Granth Sahib",
+    "type": "scripture",
+    "source": "guru-granth-sahib 858.3; Darpan, introduction (ਸਧਨਾ ਜੀ -੧)",
+    "check": null
+   }
+  ]
  }
 }
