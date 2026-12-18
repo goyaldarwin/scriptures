@@ -2134,62 +2134,64 @@
    {
     "fact": "He gave his whole kingdom to Vishvamitra to keep his word, then sold his wife, son and himself to clear the debt",
     "type": "scripture",
-    "source": "Markandeya Purana 8, https://www.wisdomlib.org/hinduism/book/the-markandeya-purana/d/doc117035.html; Puranic Encyclopaedia, https://www.wisdomlib.org/hinduism/compilation/puranic-encyclopaedia/d/doc241617.html",
-    "check": null
+    "source": "Markandeya Purana 7 (the kingdom given) and 8 (the sales), https://www.wisdomlib.org/hinduism/book/the-markandeya-purana/d/doc117034.html ; https://www.wisdomlib.org/hinduism/book/the-markandeya-purana/d/doc117035.html ; Puranic Encyclopaedia, https://www.wisdomlib.org/hinduism/compilation/puranic-encyclopaedia/d/doc241617.html",
+    "check": "confirmed"
    },
    {
     "fact": "ਹਰੀਚੰਦੁ is this king",
     "type": "commentary",
     "source": "Darpan, Ang 224",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
  "janmejay": {
-  "pa": "ਜਨਮੇਜਾ: ਰਾਜਾ ਪਰੀਖਿਤ ਦਾ ਪੁੱਤਰ। ਰਵਾਇਤ ਅਨੁਸਾਰ ਉਸ ਨੇ ਗੁਰੂ ਬਿਆਸ ਦੇ ਵਰਜਣ ਤੇ ਵੀ ਉਸ ਦੀ ਨਹੀਂ ਮੰਨੀ, ਗੁੱਸੇ ਵਿੱਚ ਅਠਾਰਾਂ ਬ੍ਰਾਹਮਣ ਮਰਵਾ ਦਿੱਤੇ, ਅਤੇ ਉਸ ਨੂੰ ਕੋਹੜ ਹੋ ਗਿਆ।",
-  "en": "Janmejay: the son of King Parikhit. By tradition he did not heed the warning of his guru, Vyas; in anger he had eighteen Brahmins killed, and was struck with leprosy.",
+  "pa": "ਜਨਮੇਜਾ: ਰਾਜਾ ਪਰੀਖਿਤ ਦਾ ਪੁੱਤਰ। ਬਾਅਦ ਦੀ ਰਵਾਇਤ ਅਨੁਸਾਰ ਉਸ ਦੇ ਗੁਰੂ ਬਿਆਸ ਨੇ ਉਸ ਨੂੰ ਵਰਜਿਆ, ਪਰ ਉਸ ਨੇ ਗੱਲ ਨਾ ਮੰਨੀ। ਉਸ ਦੇ ਜੱਗ ਵਿੱਚ ਅਠਾਰਾਂ ਬ੍ਰਾਹਮਣ ਹੱਸ ਪਏ, ਤਾਂ ਉਸ ਨੇ ਉਹਨਾਂ ਨੂੰ ਮਰਵਾ ਦਿੱਤਾ, ਅਤੇ ਉਸ ਨੂੰ ਕੋਹੜ ਹੋ ਗਿਆ।",
+  "en": "Janmejay: the son of King Parikhit. By later tradition his guru, Vyas, warned him, but he did not listen. When eighteen Brahmins laughed at his sacrifice he had them killed, and he was struck with leprosy.",
   "facts": [
    {
     "fact": "Janmejay, Parikhit's son, had eighteen Brahmins killed at his sacrifice and got leprosy; Vyas was his guru",
-    "type": "commentary",
-    "source": "Darpan, Ang 225 (ਜਨਮੇਜੈ)",
-    "check": null
+    "type": "tradition",
+    "source": "Darpan, Ang 225 (ਜਨਮੇਜੈ) and Ang 954; Faridkot Teeka, Ang 954",
+    "check": "confirmed"
    },
    {
     "fact": "Vyas warned him beforehand and he did not listen",
     "type": "commentary",
     "source": "Darpan, Ang 1344",
-    "check": null
+    "check": "confirmed"
    },
    {
-    "fact": "Janamejaya, Parikshit's son, bore the guilt of killing a Brahmin",
+    "fact": "The killing of the eighteen Brahmins and the leprosy are not in the Mahabharata; in the Harivamsha he is angry with the priests of his horse sacrifice and banishes them",
     "type": "scripture",
-    "source": "mahabharata 12.150.3",
-    "check": null
+    "source": "Harivamsha, Bhavishya Parva 5, https://www.wisdomlib.org/hinduism/book/harivamsha-purana-dutt/d/doc485677.html ; mahabharata 12.150.3 with its footnote (another Janamejaya)",
+    "check": "corrected",
+    "was": "mahabharata 12.150.3 was given for this king; the Gita Press note there says that Janamejaya is another, older king, and he killed the Brahmin unknowingly. The note now says \"later tradition\""
    }
   ]
  },
  "five-creatures": {
-  "pa": "ਇਹ ਜੀਵ ਇੱਕ-ਇੱਕ ਚਸਕੇ ਪਿੱਛੇ ਮਰਦੇ ਹਨ: ਭੌਰਾ ਸੁਗੰਧ ਪਿੱਛੇ, ਕੰਵਲ ਦੇ ਫੁੱਲ ਵਿੱਚ ਫਸ ਕੇ; ਪਤੰਗਾ ਦੀਵੇ ਦੀ ਚਮਕ ਪਿੱਛੇ; ਹਾਥੀ ਹਥਣੀ ਦੇ ਲਾਲਚ ਵਿੱਚ; ਮੱਛੀ ਕੁੰਡੀ ਦੇ ਸੁਆਦ ਪਿੱਛੇ; ਅਤੇ ਹਿਰਨ ਸ਼ਿਕਾਰੀ ਦੇ ਸੰਗੀਤ ਪਿੱਛੇ।",
+  "pa": "ਇਹ ਜੀਵ ਇੱਕ-ਇੱਕ ਚਸਕੇ ਪਿੱਛੇ ਮਰਦੇ ਹਨ: ਭੌਰਾ ਸੁਗੰਧ ਪਿੱਛੇ, ਕੰਵਲ ਦੇ ਫੁੱਲ ਵਿੱਚ ਫਸ ਕੇ; ਪਤੰਗਾ ਦੀਵੇ ਦੀ ਚਮਕ ਪਿੱਛੇ; ਹਾਥੀ ਹਥਣੀ ਦੇ ਲਾਲਚ ਵਿੱਚ; ਮੱਛੀ ਕੁੰਡੀ ਉੱਤੇ ਲੱਗੇ ਚਾਰੇ ਦੇ ਸੁਆਦ ਪਿੱਛੇ; ਅਤੇ ਹਿਰਨ ਸ਼ਿਕਾਰੀ ਦੇ ਸੰਗੀਤ ਪਿੱਛੇ।",
   "en": "Each of these creatures dies of one craving: the bumble-bee of scent, trapped in the lotus flower; the moth of the lamp's brightness; the elephant of lust for a cow elephant; the fish of the taste of the bait; the deer of the hunter's music.",
   "facts": [
    {
     "fact": "Deer, fish, bee, moth and elephant each die of one sense: hearing, taste, smell, sight, lust",
     "type": "commentary",
     "source": "Darpan, Ang 486 (ਮ੍ਰਿਗ ਮੀਨ ਭ੍ਰਿੰਗ ਪਤੰਗ ਕੁੰਚਰ)",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "The bee is caught in the petals of the lotus",
     "type": "commentary",
     "source": "Darpan, Ang 454, Ang 462",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "The moth in the fire, the elephant caught through a she-elephant, the deer snared by the hunter's music, the fish by the bait",
     "type": "scripture",
     "source": "bhagavata-purana 11.8.7-8, 11.8.13, 11.8.17, 11.8.19",
-    "check": null
+    "check": "corrected",
+    "was": "the Punjabi had the taste of the hook, the English of the bait; the Purana says bait"
    }
   ]
  },
@@ -2201,37 +2203,44 @@
     "fact": "Brahma was born in the lotus that sprang from Vishnu's navel",
     "type": "scripture",
     "source": "bhagavata-purana 3.8.13-15",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "He went down through the hollow stalk looking for its support and did not reach it",
     "type": "scripture",
     "source": "bhagavata-purana 3.8.19-20",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "ਬ੍ਰਹਮ ਕਮਲੁ is this lotus",
     "type": "commentary",
     "source": "Darpan, Ang 227",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
  "karhala": {
-  "pa": "ਕਰਹਲਾ: ਊਠ, ਜਾਂ ਊਠ ਦਾ ਬੱਚਾ। ਬੇਮੁਹਾਰਾ ਊਠ (ਜਿਸ ਦੇ ਨੱਕ ਵਿੱਚ ਨਕੇਲ ਨਹੀਂ) ਜਿੱਧਰ ਜੀਅ ਕਰੇ ਤੁਰ ਪੈਂਦਾ ਹੈ; ਮਨ ਵੀ ਇਉਂ ਹੀ ਭਟਕਦਾ ਹੈ। ਇਸੇ ਤੋਂ ਇਹਨਾਂ ਦੋ ਸ਼ਬਦਾਂ ਦਾ ਨਾਂ ਕਰਹਲੇ ਹੈ।",
-  "en": "Karhala: a camel, or a young camel. A camel with no nose-rope goes wherever it likes, and so the mind wanders. From this word these two hymns are named Karhale.",
+  "pa": "ਕਰਹਲਾ: ਊਠ, ਜਾਂ ਊਠ ਦਾ ਬੱਚਾ। ਬੇਮੁਹਾਰਾ ਊਠ (ਜਿਸ ਦੇ ਨੱਕ ਵਿੱਚ ਨਕੇਲ ਨਹੀਂ) ਜਿੱਧਰ ਜੀਅ ਕਰੇ ਤੁਰ ਪੈਂਦਾ ਹੈ; ਮਨ ਵੀ ਇਉਂ ਹੀ ਭਟਕਦਾ ਹੈ। ਗੁਰੂ ਰਾਮਦਾਸ ਜੀ ਦੇ ਜਿਹੜੇ ਦੋ ਸ਼ਬਦ ਇਸ ਮਨ ਨਾਲ ਗੱਲ ਕਰਦੇ ਹਨ, ਉਹਨਾਂ ਦਾ ਨਾਂ ਕਰਹਲੇ ਹੈ।",
+  "en": "Karhala: a camel, or a young camel. A camel with no nose-rope goes wherever it likes, and so the mind wanders. The two hymns of Guru Ram Das Ji that speak to this mind are named Karhale.",
   "facts": [
    {
     "fact": "Karabha: a camel, a young camel",
     "type": "language",
     "source": "Monier-Williams, करभ",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "ਕਰਹਲਾ is the mind that roams like a camel without a nose-rope",
     "type": "commentary",
     "source": "Darpan, Ang 234; Faridkot Teeka, Ang 234",
-    "check": null
+    "check": "confirmed"
+   },
+   {
+    "fact": "the two hymns headed Karhale are by Guru Ram Das Ji, and speak to the camel-mind",
+    "type": "scripture",
+    "source": "guru-granth-sahib 234.1, 234.2",
+    "check": "corrected",
+    "was": "said \"these two hymns\", which does not hold for a shared note"
    }
   ]
  },
@@ -2243,13 +2252,13 @@
     "fact": "śrīdhara, 'bearer of fortune', is a name of Vishnu",
     "type": "language",
     "source": "Monier-Williams, śrīdhara",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "Sridhar is the support of Lakshmi; in the shabad, God",
     "type": "commentary",
     "source": "Darpan, Ang 248, word note on \"ਸ੍ਰੀਧਰ\"",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -2261,7 +2270,7 @@
     "fact": "without form he stays beyond the three qualities of Maya; making the world, he is seen in it, with those qualities",
     "type": "commentary",
     "source": "Darpan, Ang 250, on \"ਨਿਰੰਕਾਰ ਆਕਾਰ ਆਪਿ\" and \"ਨਿਰਗੁਨ ਤੇ ਸਰਗੁਨ\"",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -2273,7 +2282,7 @@
     "fact": "how the trap is made and how the parrot is caught by its own grip",
     "type": "commentary",
     "source": "Darpan, Ang 255, word note on \"ਨਲਿਨੀ\"; Santhya, pothi 5, note on \"ਨਲਨੀ\" (Ang 336); Faridkot Teeka, Ang 255",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -2285,37 +2294,37 @@
     "fact": "vāsudeva is the name of Krishna as Vasudeva's son",
     "type": "language",
     "source": "Monier-Williams, vāsudeva",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "in Gurbani it means God",
     "type": "commentary",
     "source": "Darpan, Ang 259, word note on \"ਵਾਸੁਦੇਵ\"",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
  "thiti": {
   "pa": "ਥਿਤਾਂ: ਚੰਦ ਦੇ ਪੱਖ (ਪੰਦਰਾਂ ਦਿਨਾਂ) ਦੇ ਦਿਨ: ਏਕਮ ਪਹਿਲਾ, ਦੁਤੀਆ (ਦੂਜ) ਦੂਜਾ, ਤ੍ਰਿਤੀਆ (ਤੀਜ) ਤੀਜਾ, ਇਸੇ ਤਰ੍ਹਾਂ ਮੱਸਿਆ ਜਾਂ ਪੂਰਨਮਾਸ਼ੀ ਤੱਕ। ਲੋਕ ਕਈ ਥਿਤਾਂ ਨੂੰ ਵਰਤ ਰੱਖਦੇ ਸਨ। ਥਿਤੀ ਨਾਂ ਦੀ ਬਾਣੀ ਵਿੱਚ ਪਉੜੀਆਂ ਥਿਤਾਂ ਦੇ ਨਾਂ ਲੈ ਕੇ ਚੱਲਦੀਆਂ ਹਨ, ਅਤੇ ਸਿੱਖਿਆ ਉਸ ਨਾਂ ਤੋਂ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ।",
-  "en": "Thiti (lunar days): the days of the moon's fortnight: Ekam the first, Dutiya the second, Tritiya the third, and so on to the night of no moon or the full moon. People kept fasts on some of them. In a bani called Thiti the pauris go by the names of these days, and the teaching is drawn from the name.",
+  "en": "Thiti (lunar days): the days of the moon's fortnight: Ekam the first, Dutiya the second, Tritiya the third, and so on to the day of no moon or of the full moon. People kept fasts on some of them. In a bani called Thiti the pauris go by the names of these days, and the teaching is drawn from the name.",
   "facts": [
    {
     "fact": "the names of the lunar days, from Ekam to the full moon",
     "type": "commentary",
-    "source": "Darpan, Ang 343 (the note on Kabir Ji's Thiti)",
-    "check": null
+    "source": "Darpan, Ang 296 (the note on ਥਿਤਿ) and Ang 343 (the note on Kabir Ji's Thiti)",
+    "check": "confirmed"
    },
    {
     "fact": "the pauris open with Ekam, Dutiya, Tritiya and so on to Amavas and Puranma, each teaching from the name",
     "type": "scripture",
     "source": "guru-granth-sahib 296.2-300.2, with the Darpan's word notes",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "many Hindus fast on some of them, such as Ekadasi",
     "type": "commentary",
-    "source": "Darpan, Ang 299 (word note on ਏਕਾਦਸੀ)",
-    "check": null
+    "source": "Darpan, Ang 299 (word note on ਏਕਾਦਸੀ); Darpan, Ang 343 (people keep the fifteen lunar days with fasts)",
+    "check": "confirmed"
    }
   ]
  },
@@ -2327,13 +2336,13 @@
     "fact": "many Hindu women and men fast on this day and eat no grain",
     "type": "commentary",
     "source": "Darpan, Ang 299 (word note on ਏਕਾਦਸੀ)",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "the eleventh day of a fortnight, on which fasting is held to be indispensable",
     "type": "language",
     "source": "Monier-Williams, एकादशी",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -2344,8 +2353,8 @@
    {
     "fact": "the three fevers are aadhi, biaadhi and upaadhi: ills of the mind, ills of the body, quarrels and the like",
     "type": "commentary",
-    "source": "Darpan, Ang 714 (word note on ਤੀਨੇ ਤਾਪ); Darpan, Ang 297 (ਆਧਿ, ਬਿਆਧਿ, ਉਪਾਧਿ); Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt line 42376",
-    "check": null
+    "source": "Darpan, Ang 714 (word note on ਤੀਨੇ ਤਾਪ); Darpan, Ang 297 (ਆਧਿ, ਬਿਆਧਿ, ਉਪਾਧਿ); Faridkot Teeka, Ang 327 (ਤੀਨੌ ਤਾਪ); Santhya, pothi 4, Ang 327 (upaadhi: troubles that come from outside; it also gives the older list, from the heavens, from creatures and from one's own body and mind)",
+    "check": "confirmed"
    }
   ]
  },
@@ -2357,13 +2366,13 @@
     "fact": "seven worlds above and seven below",
     "type": "scripture",
     "source": "bhagavata-purana 2.5.36, 2.5.38-2.5.41",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "fourteen worlds in all",
     "type": "scripture",
     "source": "bhagavata-purana 2.7.30",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -2375,13 +2384,14 @@
     "fact": "an outcast, held to be the lowest of the mixed tribes",
     "type": "language",
     "source": "Monier-Williams, चण्डाल",
-    "check": null
+    "check": "confirmed"
    },
    {
-    "fact": "he stands here beside the four varnas, as one more",
+    "fact": "Gurbani names the Chandal after the four varnas, as one more",
     "type": "scripture",
     "source": "guru-granth-sahib 300.4",
-    "check": null
+    "check": "corrected",
+    "was": "said \"here\", which does not hold for a shared note"
    }
   ]
  },
@@ -2392,8 +2402,8 @@
    {
     "fact": "a dakhna is a salok in the speech of the Multan region",
     "type": "commentary",
-    "source": "Darpan, Ang 80 (ਪਦਅਰਥ of ਡਖਣਾ) and Maaru Vaar M.5 note, Ang 1094 (ਲਹਿੰਦੀ)",
-    "check": null
+    "source": "Darpan, Ang 80 (ਪਦਅਰਥ of ਡਖਣਾ); Darpan, Ang 1094 (the note on Maaru Vaar M.5: the dakhnas are saloks in Lahndi)",
+    "check": "confirmed"
    }
   ]
  },
@@ -2404,14 +2414,14 @@
    {
     "fact": "Vaikuntha is the region of Vishnu, and those who worship him without selfish motive dwell there",
     "type": "scripture",
-    "source": "bhagavata-purana (tagare) 3.15.13-3.15.14",
-    "check": null
+    "source": "bhagavata-purana (tagare) 3.15.13-3.15.14; 6.2.43-6.2.44 (Ajamila goes there when he leaves his body)",
+    "check": "confirmed"
    },
    {
     "fact": "people say they must go to Baikunth (after death)",
     "type": "commentary",
     "source": "Darpan, Ang 325",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -2422,26 +2432,28 @@
    {
     "fact": "yogis draw the breath up by the left nostril, hold it in Sukhmana and let it out by the right",
     "type": "commentary",
-    "source": "Darpan, Ang 327 (ਪਦਅਰਥ of ਸੁਖਮਨ ਨਾਰੀ)",
-    "check": null
+    "source": "Darpan, Ang 327 (ਪਦਅਰਥ of ਸੁਖਮਨ ਨਾਰੀ) and Ang 974",
+    "check": "confirmed"
    },
    {
     "fact": "Ida is on the left, Pingala on the right and Sukhmana in the middle",
-    "type": "tradition",
-    "source": "https://chestofbooks.com/new-age/spirituality/tantra/Mahanirvana-Tantra/Nadi.html; Faridkot Teeka, Ang 334 (Sukhmana between the two)",
-    "check": null
+    "type": "commentary",
+    "source": "Darpan, Ang 944 and Ang 974 (ਇੜਾ, ਪਿੰਗੁਲਾ, ਸੁਖਮਨਾ); Monier-Williams, पिङ्गला (the right of three channels of breath); https://chestofbooks.com/new-age/spirituality/tantra/Mahanirvana-Tantra/Nadi.html",
+    "check": "corrected",
+    "was": "the Faridkot Teeka, Ang 334, does not say this (it reads the three as the three gunas); the Darpan, Ang 334, puts Ida on the right and Pingala on the left, but at Ang 944 and 974 as here, like the yoga books"
    }
   ]
  },
  "six-chakras": {
-  "pa": "ਛੇ ਚੱਕਰ: ਜੋਗ ਅਨੁਸਾਰ ਸਰੀਰ ਦੇ ਛੇ ਟਿਕਾਣੇ, ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਦੇ ਹੇਠਲੇ ਸਿਰੇ ਤੋਂ ਲੈ ਕੇ ਭਰਵੱਟਿਆਂ ਦੇ ਵਿਚਕਾਰ ਤੱਕ। ਜੋਗੀ ਸਾਹ ਨੂੰ ਇਹਨਾਂ ਵਿੱਚੋਂ ਲੰਘਾ ਕੇ ਉੱਪਰ ਚੜ੍ਹਾਉਣ ਦਾ ਜਤਨ ਕਰਦੇ ਹਨ।",
+  "pa": "ਛੇ ਚੱਕਰ: ਜੋਗ ਅਨੁਸਾਰ ਸਰੀਰ ਦੇ ਛੇ ਟਿਕਾਣੇ, ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਦੇ ਹੇਠਲੇ ਸਿਰੇ ਤੋਂ ਲੈ ਕੇ ਭਰਵੱਟਿਆਂ ਦੇ ਵਿਚਕਾਰ ਤੱਕ। ਜੋਗੀ ਸਾਹ ਨੂੰ ਇੱਕ ਇੱਕ ਕਰ ਕੇ ਇਹਨਾਂ ਵਿੱਚੋਂ ਲੰਘਾ ਕੇ ਉੱਪਰ ਚੜ੍ਹਾਉਣ ਦਾ ਜਤਨ ਕਰਦੇ ਹਨ।",
   "en": "The six chakras: in yoga, six centres in the body, from the base of the spine up to the point between the brows. Yogis work to raise the breath through them one by one.",
   "facts": [
    {
     "fact": "the six chakras and their places, from muladhara to ajna between the brows, and the raising of the breath through them",
     "type": "commentary",
-    "source": "Darpan, Ang 333 (ਪਦਅਰਥ of ਚਕ੍ਰ ਖਟੁ)",
-    "check": null
+    "source": "Darpan, Ang 333 (ਪਦਅਰਥ of ਚਕ੍ਰ ਖਟੁ); https://en.wikipedia.org/wiki/Chakra (the same six along the spine; other texts count other numbers); https://en.wikipedia.org/wiki/Muladhara (the lowest, by the tail-bone)",
+    "check": "corrected",
+    "was": "\"one by one\" was only in the English"
    }
   ]
  },
@@ -2453,13 +2465,13 @@
     "fact": "the narrow-mouthed pot of roasted chickpeas, the full fist that will not come out, the greedy monkey caught",
     "type": "commentary",
     "source": "Darpan, Ang 336 (ਪਦਅਰਥ of ਮਰਕਟ ਮੁਸਟੀ)",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "the caught monkey is made to dance at every door",
     "type": "scripture",
     "source": "Guru Granth Sahib 335.4 (ਨਾਚਿਓ ਘਰ ਘਰ ਬਾਰਿ); Darpan, Ang 336",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -2471,73 +2483,83 @@
     "fact": "unman is the mind raised up, turned back from its worldly bent; a high state of the mind",
     "type": "commentary",
     "source": "Santhya, pothi 5, Ang 346, on ਉਨਮਨ",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "it is the turiya state",
     "type": "commentary",
     "source": "Faridkot Teeka, Ang 342, pauri 33; Santhya, pothi 5, Ang 342",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
  "bavan-akhari": {
-  "pa": "ਬਾਵਨ ਅਖਰੀ: ਉਹ ਬਾਣੀ ਜੋ ਅੱਖਰਾਂ ਦੇ ਹਿਸਾਬ ਨਾਲ ਲਿਖੀ ਗਈ ਹੈ; ਹਰ ਬੰਦ ਇੱਕ ਅੱਖਰ ਦੇ ਨਾਂ ਨਾਲ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ: ਕਕਾ (ਕ), ਖਖਾ (ਖ) ਆਦਿ। ਬਾਵਨ ਮਤਲਬ ਬਵੰਜਾ, ਸੰਸਕ੍ਰਿਤ ਦੀ ਵਰਣਮਾਲਾ ਦੇ ਅੱਖਰਾਂ ਦੀ ਗਿਣਤੀ; ਬਾਣੀ ਵਿੱਚ ਪੂਰੇ ਬਵੰਜਾ ਅੱਖਰ ਨਹੀਂ ਹਨ।",
-  "en": "Bavan Akhari: a hymn that goes through the letters of the alphabet, each stanza opening with the name of a letter: kaka (ਕ), khakha (ਖ) and so on. Bavan is fifty-two, the count of letters in the Sanskrit alphabet; the hymn itself does not use that many.",
+  "pa": "ਬਾਵਨ ਅਖਰੀ: ਉਹ ਬਾਣੀ ਜੋ ਅੱਖਰਾਂ ਦੇ ਹਿਸਾਬ ਨਾਲ ਲਿਖੀ ਗਈ ਹੈ; ਬਹੁਤੇ ਬੰਦ ਇੱਕ ਅੱਖਰ ਦੇ ਨਾਂ ਨਾਲ ਸ਼ੁਰੂ ਹੁੰਦੇ ਹਨ: ਕਕਾ (ਕ), ਖਖਾ (ਖ) ਆਦਿ। ਬਾਵਨ ਮਤਲਬ ਬਵੰਜਾ, ਸੰਸਕ੍ਰਿਤ ਦੀ ਵਰਣਮਾਲਾ ਦੇ ਅੱਖਰਾਂ ਦੀ ਗਿਣਤੀ; ਬਾਣੀ ਵਿੱਚ ਪੂਰੇ ਬਵੰਜਾ ਅੱਖਰ ਨਹੀਂ ਹਨ।",
+  "en": "Bavan Akhari: a hymn that goes through the letters of the alphabet, most of its stanzas opening with the name of a letter: kaka (ਕ), khakha (ਖ) and so on. Bavan is fifty-two, the count of letters in the Sanskrit alphabet; the hymn itself does not use that many.",
   "facts": [
    {
     "fact": "bavan akhari is the hymn of fifty-two letters",
     "type": "commentary",
-    "source": "Darpan, Ang 340, on ਬਾਵਨ ਅਖਰੀ",
-    "check": null
+    "source": "Darpan, Ang 250, on ਬਾਵਨ ਅਖਰੀ",
+    "check": "confirmed"
    },
    {
     "fact": "the Sanskrit alphabet is counted as 52 letters; the name stands for the alphabet, and the hymns so named do not have all 52",
     "type": "commentary",
     "source": "Santhya, pothi 4, p. 1598, on the letters of the Bavan Akhari",
-    "check": null
+    "check": "confirmed"
+   },
+   {
+    "fact": "most stanzas open with the name of a letter; the first ones of Kabir Ji's hymn do not",
+    "type": "scripture",
+    "source": "guru-granth-sahib 340.1-340.7; 250.2 and on",
+    "check": "corrected",
+    "was": "said that each stanza opens with a letter"
    }
   ]
  },
  "ram-bridge": {
-  "pa": "ਤਰਦੇ ਪੱਥਰ: ਰਾਮਾਇਣ ਵਿੱਚ ਰਾਮ ਜੀ ਦੀ ਫ਼ੌਜ ਨੇ ਲੰਕਾ ਜਾਣ ਲਈ ਸਮੁੰਦਰ ਉੱਤੇ ਪੱਥਰਾਂ ਦਾ ਪੁਲ ਬਣਾਇਆ। ਲੋਕਾਂ ਵਿੱਚ ਕਥਾ ਚੱਲਦੀ ਹੈ ਕਿ ਪੱਥਰ ਇਸ ਲਈ ਤਰ ਪਏ ਕਿ ਉਹਨਾਂ ਉੱਤੇ ਰਾਮ ਦਾ ਨਾਮ ਲਿਖਿਆ ਹੋਇਆ ਸੀ।",
-  "en": "The stones that floated: in the Ramayana Ram's army built a bridge of rocks across the sea to Lanka. By popular tradition the rocks floated because Ram's Name was written on them.",
+  "pa": "ਤਰਦੇ ਪੱਥਰ: ਰਾਮਾਇਣ ਵਿੱਚ ਰਾਮ ਜੀ ਦੀ ਫ਼ੌਜ ਨੇ ਲੰਕਾ ਜਾਣ ਲਈ ਸਮੁੰਦਰ ਉੱਤੇ ਪੱਥਰਾਂ ਅਤੇ ਰੁੱਖਾਂ ਦਾ ਪੁਲ ਬਣਾਇਆ। ਲੋਕਾਂ ਵਿੱਚ ਕਥਾ ਚੱਲਦੀ ਹੈ ਕਿ ਪੱਥਰ ਇਸ ਲਈ ਤਰ ਪਏ ਕਿ ਉਹਨਾਂ ਉੱਤੇ ਰਾਮ ਦਾ ਨਾਮ ਲਿਖਿਆ ਹੋਇਆ ਸੀ।",
+  "en": "The stones that floated: in the Ramayana Ram's army built a bridge of rocks and trees across the sea to Lanka. By popular tradition the rocks floated because Ram's Name was written on them.",
   "facts": [
    {
-    "fact": "Nala and the monkeys built a bridge of rocks over the sea to Lanka",
+    "fact": "Nala and the monkeys built a bridge of rocks and trees over the sea to Lanka",
     "type": "scripture",
     "source": "valmiki-ramayana yuddha.22.63-22.87",
-    "check": null
+    "check": "corrected",
+    "was": "said rocks alone; the Ramayana has rocks and trees"
    },
    {
     "fact": "the rocks floated because the name Ram was written on them",
     "type": "tradition",
     "source": "Darpan, Ang 345, note on ਪਾਹਨ ਤਾਰੀਅਲੇ; Santhya, pothi 5, Ang 345",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
  "jara": {
-  "pa": "ਸ਼ਿਕਾਰੀ: ਜਰਾ, ਜਿਸ ਨੇ ਪੁਰਾਣਾਂ ਦੀ ਕਥਾ ਵਿੱਚ ਕ੍ਰਿਸ਼ਨ ਜੀ ਦੇ ਪੈਰ ਨੂੰ ਹਿਰਨ ਸਮਝ ਕੇ ਤੀਰ ਮਾਰ ਦਿੱਤਾ। ਕ੍ਰਿਸ਼ਨ ਜੀ ਨੇ ਉਸ ਨੂੰ ਮਾਫ਼ ਕਰ ਕੇ ਸੁਰਗ ਭੇਜ ਦਿੱਤਾ।",
-  "en": "The hunter: Jara, who in the Puranas' story took Krishna's foot for a deer and shot an arrow into it. Krishna forgave him and sent him to heaven.",
+  "pa": "ਜਰਾ: ਉਹ ਸ਼ਿਕਾਰੀ ਜਿਸ ਨੇ ਪੁਰਾਣਾਂ ਦੀ ਕਥਾ ਵਿੱਚ ਕ੍ਰਿਸ਼ਨ ਜੀ ਦੇ ਪੈਰ ਨੂੰ ਹਿਰਨ ਸਮਝ ਕੇ ਤੀਰ ਮਾਰ ਦਿੱਤਾ। ਕ੍ਰਿਸ਼ਨ ਜੀ ਨੇ ਕਿਹਾ, ਡਰ ਨਾ, ਅਤੇ ਉਸ ਨੂੰ ਸੁਰਗ ਭੇਜ ਦਿੱਤਾ।",
+  "en": "Jara: the hunter who, in the Puranas' story, took Krishna's foot for a deer and shot an arrow into it. Krishna told him not to be afraid, and sent him to heaven.",
   "facts": [
    {
     "fact": "the hunter Jara pierced Krishna's foot, taking it for a deer",
     "type": "scripture",
     "source": "bhagavata-purana 11.30.33",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "Krishna told him not to fear and sent him to heaven",
     "type": "scripture",
     "source": "bhagavata-purana 11.30.39",
-    "check": null
+    "check": "corrected",
+    "was": "the note said Krishna forgave him; in the Purana he tells him not to fear, for it was his own will"
    },
    {
-    "fact": "charan badhik in the shabad is this hunter",
+    "fact": "the hunter who struck the foot (ਚਰਨ ਬਧਿਕ) is this hunter",
     "type": "commentary",
     "source": "Darpan, Ang 345, on ਚਰਨ ਬਧਿਕ",
-    "check": null
+    "check": "corrected",
+    "was": "said \"in the shabad\", which does not hold for a shared note"
    }
   ]
  },
@@ -2549,19 +2571,20 @@
     "fact": "Kans arrested his father Ugrasena and took over the kingdom",
     "type": "scripture",
     "source": "bhagavata-purana 10.1.69",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "after the death of Kans, Krishna set Ugrasena on the throne",
     "type": "scripture",
     "source": "bhagavata-purana 10.45.12-10.45.13",
-    "check": null
+    "check": "confirmed"
    },
    {
-    "fact": "he is the Ugrasain of this shabad",
+    "fact": "ਉਗ੍ਰਸੈਨ, to whom the Lord gave the kingdom, is the king of Mathura whom Kans had put out",
     "type": "commentary",
     "source": "Darpan, Ang 345, on ਉਗ੍ਰਸੈਨ; Santhya, pothi 5, Ang 345",
-    "check": null
+    "check": "corrected",
+    "was": "said \"this shabad\", which does not hold for a shared note"
    }
   ]
  },
@@ -2573,79 +2596,88 @@
     "fact": "main raags were held to be male, each with wives (raaginis) and sons (raagputras)",
     "type": "history",
     "source": "https://scroll.in/article/746542/family-music-a-flashback-to-the-time-raags-had-many-wives-and-sons ; https://en.wikipedia.org/wiki/Ragamala_paintings",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "pari are the raginis; the whole family of the raags is meant",
     "type": "commentary",
     "source": "Darpan, Ang 351, on ਪਰੀਆ; Santhya, pothi 5, Ang 351, on ਪਰੀਆ",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
  "bharthari": {
-  "pa": "ਭਰਥਰੀ: ਜੋਗੀਆਂ ਦੀਆਂ ਕਥਾਵਾਂ ਵਿੱਚ ਉੱਜੈਨ ਦਾ ਰਾਜਾ, ਜੋ ਰਾਜ ਛੱਡ ਕੇ ਗੋਰਖਨਾਥ ਦਾ ਚੇਲਾ ਬਣ ਗਿਆ। ਜੋਗੀ ਆਪਣੇ ਵੱਡੇ ਜੋਗੀਆਂ ਦੇ ਨਾਂ ਵੀ ਰੱਖ ਲੈਂਦੇ ਸਨ; ਦਰਪਣ ਅਨੁਸਾਰ ਗੁਰੂ ਜੀ ਇਸੇ ਨਾਂ ਦੇ ਕਿਸੇ ਹੋਰ ਜੋਗੀ ਨਾਲ ਗੱਲ ਕਰਦੇ ਹਨ।",
-  "en": "Bharthari: by tradition a king of Ujjain who gave up his throne and became a yogi, a disciple of Gorakhnath. Yogis also took the names of their famous masters; by the Darpan the Guru speaks to a later yogi of that name.",
+  "pa": "ਭਰਥਰੀ: ਰਵਾਇਤ ਅਨੁਸਾਰ ਉੱਜੈਨ ਦਾ ਰਾਜਾ, ਜੋ ਰਾਜ ਛੱਡ ਕੇ ਜੋਗੀ ਅਤੇ ਗੋਰਖਨਾਥ ਦਾ ਚੇਲਾ ਬਣ ਗਿਆ। ਜੋਗੀ ਆਪਣੇ ਮਸ਼ਹੂਰ ਜੋਗੀਆਂ ਦੇ ਨਾਂ ਵੀ ਰੱਖ ਲੈਂਦੇ ਸਨ। ਜਿੱਥੇ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਭਰਥਰੀ ਨਾਲ ਗੱਲ ਕਰਦੇ ਹਨ, ਉੱਥੇ ਦਰਪਣ ਅਨੁਸਾਰ ਉਹ ਇਸੇ ਨਾਂ ਦਾ ਬਾਅਦ ਦਾ ਜੋਗੀ ਹੈ।",
+  "en": "Bharthari: by tradition a king of Ujjain who gave up his throne and became a yogi, a disciple of Gorakhnath. Yogis also took the names of their famous yogis. Where Guru Nanak Dev Ji speaks to a Bharthari, he is, by the Darpan, a later yogi of that name.",
   "facts": [
    {
     "fact": "a king of Ujjain who gave up the throne and became a yogi and a disciple of Gorakhnath",
     "type": "tradition",
-    "source": "https://en.wikipedia.org/wiki/Bharthari_(king) ; https://www.nathas.org/en/tradition/legends/bhartrihari/ (the throne, and Gorakhnath)",
-    "check": null
+    "source": "https://en.wikipedia.org/wiki/Bharthari_(king) (Ujjain, the throne, Gorakhnath) ; https://www.nathas.org/en/tradition/legends/bhartrihari/ (the throne and Gorakhnath)",
+    "check": "confirmed"
    },
    {
     "fact": "Gorakh and Bharthari lived before Guru Nanak Dev Ji; yogis take famous yogis' names, and this was one such",
     "type": "commentary",
-    "source": "Darpan, Ang 360 (first note after the word meanings)",
-    "check": null
+    "source": "Darpan, Ang 360 (first note after the word meanings) and Ang 411 (ਭਰਥਰਿ)",
+    "check": "corrected",
+    "was": "the note spoke of one verse, which does not hold for a shared note; the two languages differed"
    }
   ]
  },
  "babur": {
-  "pa": "ਬਾਬਰ: ਕਾਬਲ ਦਾ ਮੁਗ਼ਲ ਹਾਕਮ। ਉਸ ਨੇ ਪੰਜਾਬ ਉੱਤੇ ਕਈ ਹਮਲੇ ਕੀਤੇ, ਅਤੇ ੧੫੨੬ ਵਿੱਚ ਦਿੱਲੀ ਦੇ ਲੋਧੀ ਸੁਲਤਾਨ ਨੂੰ ਹਰਾ ਕੇ ਮੁਗ਼ਲ ਰਾਜ ਸ਼ੁਰੂ ਕੀਤਾ। ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ (੧੪੬੯–੧੫੩੯) ਇਸ ਸਮੇਂ ਵਿੱਚ ਹੋਏ।",
-  "en": "Babur: the Mughal ruler of Kabul. He raided Punjab several times, and in 1526 defeated the Lodi sultan of Delhi and founded the Mughal empire. Guru Nanak Dev Ji (1469–1539) lived through these years.",
+  "pa": "ਬਾਬਰ: ਕਾਬਲ ਦਾ ਮੁਗ਼ਲ ਹਾਕਮ। ਉਸ ਨੇ ਪੰਜਾਬ ਉੱਤੇ ਕਈ ਹਮਲੇ ਕੀਤੇ। ੧੫੨੦–੨੧ ਦੇ ਨੇੜੇ ਉਸ ਦੀ ਫ਼ੌਜ ਨੇ ਸੈਦਪੁਰ (ਹੁਣ ਐਮਨਾਬਾਦ) ਵਿੱਚ ਲੋਕਾਂ ਨੂੰ ਮਾਰਿਆ ਅਤੇ ਕੈਦ ਕੀਤਾ। ੧੫੨੬ ਵਿੱਚ ਉਸ ਨੇ ਦਿੱਲੀ ਦੇ ਲੋਧੀ ਸੁਲਤਾਨ ਨੂੰ ਹਰਾ ਕੇ ਮੁਗ਼ਲ ਰਾਜ ਸ਼ੁਰੂ ਕੀਤਾ। ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ (੧੪੬੯–੧੫੩੯) ਇਸ ਸਮੇਂ ਵਿੱਚ ਹੋਏ।",
+  "en": "Babur: the Mughal ruler of Kabul. He raided Punjab several times. In about 1520–21 his army killed and took captive the people of Saidpur (now Eminabad). In 1526 he defeated the Lodi sultan of Delhi and founded the Mughal empire. Guru Nanak Dev Ji (1469–1539) lived through these years.",
   "facts": [
    {
     "fact": "Babur took Kabul in 1504, raided and entered Punjab several times from 1519 on, and defeated Ibrahim Lodi at Panipat on 21 April 1526, the beginning of Mughal rule",
     "type": "history",
     "source": "https://eos.learnpunjabi.org/BABAR%20ZAHIR%20UD-DIN%20MUHAMMAD%20(1483-1530).html ; https://en.wikipedia.org/wiki/Babur ; https://en.wikipedia.org/wiki/First_Battle_of_Panipat",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "Guru Nanak Dev Ji was born in 1469 and died in 1539",
     "type": "history",
     "source": "https://en.wikipedia.org/wiki/Guru_Nanak ; https://southasia.ucla.edu/religions/gurus-saints/guru-nanak",
-    "check": null
+    "check": "confirmed"
+   },
+   {
+    "fact": "Babur took Saidpur by assault in 1520 or 1521; people were killed and taken captive",
+    "type": "history",
+    "source": "https://eos.learnpunjabi.org/BABAR%20ZAHIR%20UD-DIN%20MUHAMMAD%20(1483-1530).html (1520) ; https://www.historyofwar.org/articles/siege_sayyidpur.html (1520) ; https://www.mdpi.com/2077-1444/11/7/328/htm (1520-21; it places the two hymns of Ang 417 after Panipat, 1526) ; https://esamskriti.com/e/History/Indian-History/Guru-Nanak-on-Babur-Invasion--1.aspx (1521)",
+    "check": "corrected",
+    "was": "the sack of Saidpur was left out, though the note serves verses on it too"
    }
   ]
  },
  "sulhi-khan": {
-  "pa": "ਸੁਲਹੀ ਖ਼ਾਨ: ਮੁਗ਼ਲ ਦਰਬਾਰ ਦਾ ਇੱਕ ਅਫ਼ਸਰ। ਸਿੱਖ ਪਰੰਪਰਾ ਅਨੁਸਾਰ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦਾ ਵੱਡਾ ਭਰਾ ਪ੍ਰਿਥੀ ਚੰਦ ਗੁਰਗੱਦੀ ਲੈਣੀ ਚਾਹੁੰਦਾ ਸੀ, ਅਤੇ ਸੁਲਹੀ ਖ਼ਾਨ ਉਸ ਵੱਲੋਂ ਗੁਰੂ ਜੀ ਉੱਤੇ ਚੜ੍ਹ ਕੇ ਆਇਆ। ਉਸ ਦਾ ਘੋੜਾ ਇੱਟਾਂ ਦੇ ਬਲਦੇ ਭੱਠੇ ਉੱਤੇ ਜਾ ਚੜ੍ਹਿਆ ਅਤੇ ਉਹ ਸੜ ਕੇ ਮਰ ਗਿਆ।",
+  "pa": "ਸੁਲਹੀ ਖ਼ਾਨ: ਮੁਗ਼ਲ ਦਰਬਾਰ ਦਾ ਇੱਕ ਅਫ਼ਸਰ। ਸਿੱਖ ਰਵਾਇਤ ਅਨੁਸਾਰ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦਾ ਵੱਡਾ ਭਰਾ ਪ੍ਰਿਥੀ ਚੰਦ ਗੁਰਗੱਦੀ ਲੈਣੀ ਚਾਹੁੰਦਾ ਸੀ, ਅਤੇ ਸੁਲਹੀ ਖ਼ਾਨ ਉਸ ਵੱਲੋਂ ਗੁਰੂ ਜੀ ਉੱਤੇ ਚੜ੍ਹ ਕੇ ਆਇਆ। ਉਸ ਦਾ ਘੋੜਾ ਇੱਟਾਂ ਦੇ ਬਲਦੇ ਭੱਠੇ ਉੱਤੇ ਜਾ ਚੜ੍ਹਿਆ ਅਤੇ ਉਹ ਸੜ ਕੇ ਮਰ ਗਿਆ।",
   "en": "Sulhi Khan: an officer of the Mughal court. By Sikh tradition he set out against Guru Arjan Dev Ji on behalf of the Guru's elder brother, Prithi Chand, who wanted the Guru's seat. His horse ran on to a burning brick kiln, and he was burnt to death.",
   "facts": [
    {
     "fact": "Sulhi, helping Prithi Chand, marched on the Guru",
     "type": "tradition",
     "source": "Faridkot Teeka, Ang 371 (before ਪ੍ਰਥਮੇ ਮਤਾ); Santhya, pothi 5, Ang 371 (the introduction to the shabad)",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "a Mughal courtier befriended by Prithi Chand, who claimed the Guruship; his horse went on to a brick kiln and he was burnt to death",
     "type": "tradition",
-    "source": "https://thesikhencyclopedia.com/sulahi-khan ; https://eos.learnpunjabi.org/SULAHI%20KHAN.html",
-    "check": null
+    "source": "https://thesikhencyclopedia.com/sulahi-khan ; https://eos.learnpunjabi.org/SULAHI%20KHAN.html ; Shabdarth (SGPC 2009), vol. 1, Ang 199 (ਗਰੀਬਾ ਉਪਰਿ ਜਿ ਖਿੰਜੈ ਦਾੜੀ), and vol. 2, Ang 714 (a government officer, burnt in the brick kiln)",
+    "check": "confirmed"
    }
   ]
  },
  "kafi": {
-  "pa": "ਕਾਫੀ: ਇੱਕ ਰਾਗ ਦਾ ਨਾਂ। ਸਿਰਲੇਖ ਦੱਸਦਾ ਹੈ ਕਿ ਇਹ ਸ਼ਬਦ ਆਸਾ ਅਤੇ ਕਾਫੀ, ਦੋਹਾਂ ਰਾਗਾਂ ਨੂੰ ਮਿਲਾ ਕੇ ਗਾਉਣਾ ਹੈ।",
-  "en": "Kafi: the name of a raag. The heading says that this hymn is to be sung in Asa blended with Raag Kafi.",
+  "pa": "ਕਾਫੀ: ਇੱਕ ਰਾਗ ਦਾ ਨਾਂ। ਜਿੱਥੇ ਸਿਰਲੇਖ ਵਿੱਚ ਕਿਸੇ ਹੋਰ ਰਾਗ ਨਾਲ ਕਾਫੀ ਲਿਖਿਆ ਹੋਵੇ (ਜਿਵੇਂ ਆਸਾ ਕਾਫੀ), ਉੱਥੇ ਸ਼ਬਦ ਦੋਹਾਂ ਰਾਗਾਂ ਨੂੰ ਮਿਲਾ ਕੇ ਗਾਉਣਾ ਹੁੰਦਾ ਹੈ।",
+  "en": "Kafi: the name of a raag. Where a heading names Kafi with another raag (as in Asa Kafi), the hymn is to be sung in the two raags blended.",
   "facts": [
    {
-    "fact": "in 'Asa Ghar 8 Kafi' kafi is the name of a raag, and the shabads are to be sung with Asa and Kafi joined",
+    "fact": "kafi in a heading is the name of a raag, and the hymn is to be sung in the raag named and Kafi joined: Asa, Tilang, Suhi, Maru",
     "type": "commentary",
-    "source": "Darpan, Ang 369 (note on the heading ਆਸਾ ਘਰੁ ੮ ਕੇ ਕਾਫੀ)",
-    "check": null
+    "source": "Darpan, Ang 369 (note on the heading ਆਸਾ ਘਰੁ ੮ ਕੇ ਕਾਫੀ) and the Darpan's introduction (‘ਕਾਫੀ’ ਛੰਦ ਕਿ ਰਾਗ?)",
+    "check": "corrected",
+    "was": "the note spoke of one heading in Asa only; Kafi stands with Tilang, Suhi and Maru too"
    }
   ]
  },
@@ -2657,7 +2689,7 @@
     "fact": "Asavari has no separate chapter; its shabads are given within Asa, with which it is blended",
     "type": "commentary",
     "source": "Santhya, pothi 5, the introduction to Raag Asa (on ਆਸਾਵਰੀ) and Ang 369 (before ਹਉ ਅਨਦਿਨੁ)",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -2666,16 +2698,17 @@
   "en": "Sri Rang (the husband of Lakshmi): in the Puranas a name of Vishnu; in Gurbani a name of God.",
   "facts": [
    {
-    "fact": "Srirang is the husband of Lakshmi; here, God",
+    "fact": "Srirang is the husband of Lakshmi; in the shabads, God",
     "type": "commentary",
-    "source": "Darpan, Ang 359 (ਸ੍ਰੀਰੰਗੁ)",
-    "check": null
+    "source": "Darpan, Ang 359 (ਸ੍ਰੀਰੰਗੁ) and Ang 462",
+    "check": "corrected",
+    "was": "said \"here\", which does not hold for a shared note"
    },
    {
     "fact": "Sri-ranga is a name of Vishnu",
     "type": "language",
     "source": "Monier-Williams, śrīraṅga",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -2687,13 +2720,13 @@
     "fact": "the slanderer washes off the filth of others' sins of many births, and gathers that filth in his own mind",
     "type": "commentary",
     "source": "Darpan, Ang 380 (the meaning of ਜਨਮ ਜਨਮ ਕੀ ਮਲੁ ਧੋਵੈ ਪਰਾਈ); Faridkot Teeka, Ang 380 (he washes off others' sins and himself gets hell)",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "the slanderer takes the load of others' sins",
     "type": "commentary",
     "source": "Santhya, pothi 2, Ang 118 (on ਬਿਨੁ ਮਜੂਰੀ ਭਾਰੁ ਪਹੁਚਾਵਣਿਆ)",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -2705,25 +2738,25 @@
     "fact": "a small round stone from the Gandaki in Nepal, held to be an image of Vishnu",
     "type": "commentary",
     "source": "Darpan, Ang 393 (word note on ਸਾਲਗਿਰਾਮ); Santhya, pothi 5, Ang 393 (word note)",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "a black stone with a fossil ammonite, sacred to the Vaishnavas, found in the Gandaki",
     "type": "language",
     "source": "Monier-Williams, शालग्राम",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "it is black and rounded, comes from the Kali Gandaki valley in Nepal, and is venerated by Hindus as Vishnu",
     "type": "history",
-    "source": "https://theconversation.com/shaligrams-the-sacred-fossils-that-have-been-worshipped-by-hindus-and-buddhists-for-over-2-000-years-are-becoming-rarer-because-of-climate-change-209311 ; https://en.wikipedia.org/wiki/Shaligram",
-    "check": null
+    "source": "https://theconversation.com/shaligrams-the-sacred-fossils-that-have-been-worshipped-by-hindus-and-buddhists-for-over-2-000-years-are-becoming-rarer-because-of-climate-change-209311 (black, rounded, Nepal, Vishnu, bathed) ; https://en.wikipedia.org/wiki/Shaligram (the Kali Gandaki, Vishnu, bathed)",
+    "check": "confirmed"
    },
    {
     "fact": "the thakur (the worshipped image) is bathed and offered food",
     "type": "scripture",
     "source": "Guru Granth Sahib, Ang 485 (Namdev: ਠਾਕੁਰ ਕਉ ਇਸਨਾਨੁ ਕਰਉ ... ਠਾਕੁਰ ਕਉ ਨੈਵੇਦੁ ਕਰਉ), and Ang 393 (ਉਦਕ ਇਸਨਾਨੀ, ਭੋਗੁ ਲਗਾਇ)",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -2735,13 +2768,13 @@
     "fact": "God keeps the child safe in the fire of the womb",
     "type": "commentary",
     "source": "Darpan, Ang 398 (the meaning of ਰਾਖਨਹਾਰੁ ਅਪਾਰੁ ਰਾਖੈ ਅਗਨਿ ਮਾਹਿ); Faridkot Teeka, Ang 398-399 (ਗਰਭ ਅਗਨੀ)",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "the fire of the belly (jathar agni) in which the child lives and is saved",
     "type": "scripture",
     "source": "Guru Granth Sahib, Ang 337 (ਤਉ ਜਠਰ ਅਗਨਿ ਮਹਿ ਰਹਤਾ) and Ang 1084 (ਗਰਭ ਅਗਨਿ ਮਹਿ ਜਿਨਹਿ ਉਬਾਰਿਆ); Darpan, Ang 337 (word note on ਜਠਰ ਅਗਨਿ)",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -2753,7 +2786,7 @@
     "fact": "partal is singing in which the beat keeps changing",
     "type": "commentary",
     "source": "Darpan, Ang 408, note on \"ਪੜਤਾਲ\"; Santhya, pothi 6, note on \"ਪੜਤਾਲ\", Ang 408 (the beat changes from line to line)",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -2764,14 +2797,14 @@
    {
     "fact": "the five kinds of instrument are string, skin, metal, pot and wind",
     "type": "commentary",
-    "source": "Darpan, Ang 408, word note on \"ਪੰਚ ਨਾਦ ਤੂਰ\"; Santhya, pothi 6, same line, Ang 408",
-    "check": null
+    "source": "Darpan, Ang 408 (word note on \"ਪੰਚ ਨਾਦ ਤੂਰ\"), and the same list on ਪੰਚ ਸਬਦ at Ang 888; Santhya, pothi 6, same line, Ang 408",
+    "check": "confirmed"
    },
    {
     "fact": "it is as if all five kinds began to play within the one who sings God's praise",
     "type": "commentary",
     "source": "Darpan, Ang 408, meaning of the Rahao",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -2783,25 +2816,27 @@
     "fact": "Banwari, wearer of the forest garland, is a name of Krishna",
     "type": "language",
     "source": "Platts, banwārī and ban-mālī; Monier-Williams, vana-mālin",
-    "check": null
+    "check": "confirmed"
    },
    {
-    "fact": "here it is God who is addressed",
+    "fact": "in Gurbani it is God who is called Banwari",
     "type": "commentary",
-    "source": "Darpan, Ang 410",
-    "check": null
+    "source": "Darpan, Ang 410 and Ang 666 (ਬਨਵਾਰੀ)",
+    "check": "corrected",
+    "was": "said \"here\", which does not hold for a shared note"
    }
   ]
  },
  "seven-pools": {
   "pa": "ਸੱਤ ਸਰੋਵਰ: ਦਰਪਣ ਅਨੁਸਾਰ ਪੰਜ ਗਿਆਨ-ਇੰਦਰੇ (ਅੱਖਾਂ, ਕੰਨ, ਨੱਕ, ਜੀਭ ਅਤੇ ਚਮੜੀ), ਮਨ ਅਤੇ ਬੁੱਧੀ।",
-  "en": "The seven pools: by the Darpan, the five senses (sight, hearing, smell, taste and touch), the mind and the intellect.",
+  "en": "The seven pools: by the Darpan, the five organs of sense (eyes, ears, nose, tongue and skin), the mind and the intellect.",
   "facts": [
    {
     "fact": "the seven pools are the five organs of sense, the mind and the intellect",
     "type": "commentary",
-    "source": "Darpan, Ang 437 (ਸਪਤ ਸਰੇ); Santhya pothi 6, Ang 435 (ਸਾਤ ਸਰ)",
-    "check": null
+    "source": "Darpan, Ang 437 (ਸਪਤ ਸਰੇ) and Ang 1037 (ਸਪਤ ਸਰੋਵਰ); Santhya pothi 6, Ang 435 (ਸਾਤ ਸਰ)",
+    "check": "corrected",
+    "was": "the English named the senses, the Punjabi the organs"
    }
   ]
  },
@@ -2813,13 +2848,13 @@
     "fact": "the heron is white, and stands in the water as if in meditation only to catch fish",
     "type": "commentary",
     "source": "Darpan, Ang 485 and 751; guru-granth-sahib 485",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "it stands for a hypocrite",
     "type": "commentary",
     "source": "Darpan, Ang 315; Faridkot Teeka on ਬਗ ਸਿ ਬਗਾ (Ang 438)",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -2831,19 +2866,19 @@
     "fact": "he was seized and made to rise for his low caste, sat behind the temple, and it turned towards him as he sang",
     "type": "scripture",
     "source": "guru-granth-sahib 1164.3",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "the priests called him Shudra; the temple was turned round to him, its back to them",
     "type": "scripture",
     "source": "guru-granth-sahib 1292.2",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "the line on Ang 451 refers to this event",
     "type": "commentary",
     "source": "Santhya, pothi 6, OCR pothi-6.txt lines 15952-15967 (Ang 451)",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -2855,19 +2890,19 @@
     "fact": "the hunter hides and sounds the ghanda hera; the deer, charmed, comes to it and is caught",
     "type": "commentary",
     "source": "Shabdarth, OCR sgpc-2009-vol2.txt line 48603-48607; Darpan, Ang 873, word note on ਨਾਦ (a pot with hide stretched over it)",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "the sound meant on Ang 455 and 462 is the ghanda hera's; the deer takes the arrow",
     "type": "commentary",
     "source": "Darpan, Ang 455 (ਨਿਸਿ ਕੁਰੰਕ) and Ang 462 (ਸਨਮੁਖ ਸਹਿ ਬਾਨ)",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "deer are ensnared by the hunter's music",
     "type": "scripture",
     "source": "bhagavata-purana 11.8.17, 10.47.19",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -2879,7 +2914,7 @@
     "fact": "drunk on the scent the bee stays on the flower and is shut in when it closes, and perishes",
     "type": "commentary",
     "source": "Darpan, Ang 1141 (the bee shut in the flower perishes); Darpan, closing essay on the image of the bee (it lists Ang 461 and Ang 1364), points 1-3, darpan.txt lines 171555-171568",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -2891,49 +2926,50 @@
     "fact": "a pit was dug to catch the elephant, with a paper she-elephant set in it",
     "type": "commentary",
     "source": "Darpan, Ang 460 (ਹਸਤੀ ਗਰਤਿ ਪਇਆ)",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
  "heavenly-beings": {
-  "pa": "ਪੁਰਾਣਾਂ ਵਿੱਚ ਦੇਵਤਿਆਂ ਤੋਂ ਛੋਟੇ ਜੀਵ: ਗਣ ਸ਼ਿਵ ਜੀ ਦੇ ਸੇਵਕ ਹਨ, ਗੰਧਰਬ ਤੇ ਕਿੰਨਰ ਦੇਵਤਿਆਂ ਦੇ ਗਵੱਈਏ, ਅਤੇ ਜੱਖ ਧਨ ਦੇ ਦੇਵਤੇ ਕੁਬੇਰ ਦੇ ਸੇਵਕ।",
+  "pa": "ਪੁਰਾਣਾਂ ਵਿੱਚ ਦੇਵਤਿਆਂ ਤੋਂ ਹੇਠਲੇ ਦਰਜੇ ਦੇ ਜੀਵ: ਗਣ ਸ਼ਿਵ ਜੀ ਦੇ ਸੇਵਕ ਹਨ, ਗੰਧਰਬ ਤੇ ਕਿੰਨਰ ਦੇਵਤਿਆਂ ਦੇ ਗਵੱਈਏ, ਅਤੇ ਜੱਖ ਧਨ ਦੇ ਦੇਵਤੇ ਕੁਬੇਰ ਦੇ ਸੇਵਕ।",
   "en": "Beings of the Puranas, lesser than the gods: the ganas are Shiva's attendants, the gandharvas and kinnars the gods' musicians, and the yakshas the servants of Kuber, the god of wealth.",
   "facts": [
    {
     "fact": "ganas are Shiva's servants, gandharvas the gods' singers",
     "type": "commentary",
     "source": "Darpan, Ang 455, word notes on ਗਣ, ਗੰਧਰਬ",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "gandharvas and kinnaras are demigods and divine musicians",
     "type": "scripture",
     "source": "bhagavata-purana m.3.17, 4.1.54",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "yakshas are the servants and followers of Kubera, the god of wealth",
     "type": "scripture",
     "source": "bhagavata-purana 4.11.24, 4.1.37",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
  "five-vices": {
-  "pa": "ਪੰਜ ਦੁਸ਼ਟ (ਜਾਂ ਪੰਜ ਚੋਰ): ਕਾਮ, ਕ੍ਰੋਧ, ਲੋਭ, ਮੋਹ ਅਤੇ ਹੰਕਾਰ।",
-  "en": "The five villains (or five thieves): lust, anger, greed, attachment and pride.",
+  "pa": "ਪੰਜ: ਕਾਮ, ਕ੍ਰੋਧ, ਲੋਭ, ਮੋਹ ਅਤੇ ਹੰਕਾਰ। ਗੁਰਬਾਣੀ ਵਿੱਚ ਇਹਨਾਂ ਨੂੰ ਪੰਜ ਵੈਰੀ, ਪੰਜ ਦੁਸ਼ਟ ਜਾਂ ਪੰਜ ਚੋਰ ਵੀ ਆਖਿਆ ਹੈ।",
+  "en": "The five: lust, anger, greed, attachment and pride. Gurbani also calls them the five enemies, villains or thieves.",
   "facts": [
    {
-    "fact": "the five villains here are lust and the other vices",
+    "fact": "the five villains are lust and the other vices",
     "type": "commentary",
-    "source": "Darpan, Ang 452, on ਪੰਚ ਦੁਸਟ",
-    "check": null
+    "source": "Darpan, Ang 749 and Ang 452, on ਪੰਚ ਦੁਸਟ",
+    "check": "corrected",
+    "was": "said \"here\", which does not hold for a shared note"
    },
    {
     "fact": "the five thieves are lust, anger, greed, attachment and pride",
     "type": "scripture",
     "source": "guru-granth-sahib 366.1 (ਧੜੇ ਪੰਚ ਚੋਰ ਝਗੜਾਏ; ਕਾਮੁ ਕ੍ਰੋਧੁ ਲੋਭੁ ਮੋਹੁ ਅਭਿਮਾਨੁ)",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -2945,13 +2981,13 @@
     "fact": "a pahar is an eighth of the day, three hours",
     "type": "commentary",
     "source": "Darpan on Asa di Vaar, Ang 465 (ਪਹਰ)",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "four are of the day and four of the night",
     "type": "commentary",
     "source": "Darpan on ਅਠੇ ਪਹਰ (ਚਾਰ ਪਹਿਰ ਦਿਨ ਤੇ ਚਾਰ ਪਹਿਰ ਰਾਤ), Gauri ki Vaar",
-    "check": null
+    "check": "confirmed"
    }
   ]
  }

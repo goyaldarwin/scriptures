@@ -308,7 +308,7 @@
    },
    {
     "pa": "ਕਹਿੰਦੇ ਹਨ ਕਿ ਇਸ ਵਹਿਮ ਨੂੰ ਤੋੜਨ ਲਈ ਕਬੀਰ ਜੀ ਬੁਢਾਪੇ ਵਿੱਚ ਕਾਸ਼ੀ ਛੱਡ ਕੇ ਮਗਹਰ ਜਾ ਵੱਸੇ ਅਤੇ ਉੱਥੇ ਹੀ ਚਲਾਣਾ ਕੀਤਾ।",
-    "en": "By tradition Kabir left Kashi in old age, settled in Magahar and died there, to show that this belief was empty.",
+    "en": "By tradition Kabir left Kashi in old age, settled in Maghar and died there, to show that this belief was empty.",
     "from": [
      0
     ],
@@ -512,22 +512,7 @@
   ],
   "331.2": [
    {
-    "pa": "ਪੰਜ ਵੈਰੀ: ਕਾਮ, ਕ੍ਰੋਧ, ਲੋਭ, ਮੋਹ ਅਤੇ ਹੰਕਾਰ।",
-    "en": "The five enemies: lust, anger, greed, attachment and pride.",
-    "facts": [
-     {
-      "fact": "ਪੰਚ ਦੂਤ are the five enemies, lust and the rest",
-      "type": "commentary",
-      "source": "Darpan, Ang 331 (ਪਦਅਰਥ)",
-      "check": "confirmed"
-     },
-     {
-      "fact": "the five are lust, anger, greed, attachment and pride",
-      "type": "scripture",
-      "source": "Guru Granth Sahib 366.1",
-      "check": "confirmed"
-     }
-    ]
+    "key": "five-vices"
    }
   ],
   "331.3": [
@@ -960,7 +945,53 @@
    }
   ]
  },
- "meaning_fixes": [],
+ "meaning_fixes": [
+  {
+   "id": "326.2",
+   "lang": "en",
+   "line": 6,
+   "now": "(and) at the hour of death he got up and came to Magahar.",
+   "new": "(and) at the hour of death he got up and came to Maghar.",
+   "why": "one spelling for one place: Maghar, as the town is written in English and as the other meanings have it",
+   "check": "confirmed"
+  },
+  {
+   "id": "326.2",
+   "lang": "en",
+   "line": 8,
+   "now": "(yet) when death came, (he became) a dweller of Magahar.",
+   "new": "(yet) when death came, (he became) a dweller of Maghar.",
+   "why": "one spelling for one place: Maghar, as the town is written in English and as the other meanings have it",
+   "check": "confirmed"
+  },
+  {
+   "id": "326.2",
+   "lang": "en",
+   "line": 9,
+   "now": "(But I) have held Kashi and Magahar to be alike;",
+   "new": "(But I) have held Kashi and Maghar to be alike;",
+   "why": "one spelling for one place: Maghar, as the town is written in English and as the other meanings have it",
+   "check": "confirmed"
+  },
+  {
+   "id": "484.5",
+   "lang": "en",
+   "line": 8,
+   "now": "if the Lord's saint dies in Haramb (the barren land of Magahar), he carries all the people across.",
+   "new": "if the Lord's saint dies in Haramb (the barren land of Maghar), he carries all the people across.",
+   "why": "one spelling for one place: Maghar, as the town is written in English and as the other meanings have it",
+   "check": "confirmed"
+  },
+  {
+   "id": "692.2",
+   "lang": "en",
+   "line": 5,
+   "now": "what is Kashi, and what the barren Magahar, if Ram is in the heart?",
+   "new": "what is Kashi, and what the barren Maghar, if Ram is in the heart?",
+   "why": "one spelling for one place: Maghar, as the town is written in English and as the other meanings have it",
+   "check": "confirmed"
+  }
+ ],
  "new_shared": {},
  "checked": true,
  "applied": true
