@@ -49,20 +49,15 @@
       "fact": "paaee is the cup of a water-clock; water comes in through a hole in its bottom till it sinks, and so the time is told",
       "type": "commentary",
       "source": "Darpan, Ang 578-579, word note on ਪਾਈ",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the full cup is the measure of a life run out",
       "type": "commentary",
       "source": "Darpan, Ang 578-579, ਅਰਥ of stanza 1",
-      "check": null
+      "check": "confirmed"
      }
     ]
-   }
-  ],
-  "579.1": [
-   {
-    "key": "alahniyan"
    }
   ],
   "580.1": [
@@ -73,17 +68,17 @@
     ]
    },
    {
-    "pa": "ਨੌਂ ਦਰਵਾਜ਼ੇ: ਸਰੀਰ ਦੇ ਨੌਂ ਛੇਕ: ਦੋ ਅੱਖਾਂ, ਦੋ ਕੰਨ, ਦੋ ਨਾਸਾਂ, ਮੂੰਹ, ਅਤੇ ਪਿਸ਼ਾਬ ਤੇ ਟੱਟੀ ਦੇ ਦੋ ਰਾਹ। ਮੌਤ ਵੇਲੇ ਇਹ ਸਾਰੇ ਬੰਦ ਹੋ ਜਾਂਦੇ ਹਨ।",
-    "en": "The nine doors: the nine openings of the body: two eyes, two ears, two nostrils, the mouth and the two lower openings. At death they all shut.",
+    "pa": "ਨੌਂ ਦਰਵਾਜ਼ੇ: ਸਰੀਰ ਦੇ ਨੌਂ ਛੇਕ, ਯਾਨੀ ਦੋ ਅੱਖਾਂ, ਦੋ ਕੰਨ, ਦੋ ਨਾਸਾਂ, ਮੂੰਹ ਅਤੇ ਹੇਠਲੇ ਦੋ ਰਾਹ।",
+    "en": "The nine doors: the nine openings of the body: two eyes, two ears, two nostrils, the mouth and the two lower openings.",
     "from": [
      1
     ],
     "facts": [
      {
-      "fact": "the nine doors are the two eyes, two ears, two nostrils, the mouth and the two lower openings, which shut at death",
+      "fact": "the nine doors are the two eyes, two ears, two nostrils, the mouth and the two lower openings",
       "type": "commentary",
-      "source": "Darpan, Ang 580, word note on ਨਉ ਦਰ, and the ਅਰਥ of stanza 5",
-      "check": null
+      "source": "Darpan, Ang 580, word note on ਨਉ ਦਰ",
+      "check": "confirmed"
      }
     ]
    },
@@ -98,35 +93,18 @@
       "fact": "the true words are the call Ram naam sat hai",
       "type": "commentary",
       "source": "Darpan, Ang 580, word note on ਸਚੀ ਬਾਣੀ",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "it is called out as the body is carried from the house to the cremation ground",
       "type": "commentary",
       "source": "Santhya, pothi 7 (OCR lines 30728-30731, 30871-30874), Ang 580, stanza 6",
-      "check": null
+      "check": "confirmed"
      }
     ]
-   }
-  ],
-  "581.1": [
-   {
-    "key": "alahniyan"
    },
    {
-    "pa": "ਤੁਕਾਂ ਦੇ ਅਖ਼ੀਰ ਵਾਲਾ 'ਵਾ' (ਜਾਣੋਵਾ, ਪਛਾਣੋਵਾ) ਸਿਰਫ਼ ਅਲਾਹਣੀ ਗਾਉਣ ਦੀ ਲੈਅ ਪੂਰੀ ਕਰਦਾ ਹੈ; ਇਸ ਦਾ ਕੋਈ ਅਰਥ ਨਹੀਂ।",
-    "en": "The va at the end of some lines (jaanova, pachhaanova) only fills out the tune of the dirge; it adds nothing to the sense.",
-    "from": [
-     0
-    ],
-    "facts": [
-     {
-      "fact": "the va adds nothing to the sense: the words are explained without it (ਜਾਣੋ, ਪਛਾਣੋ, ਸੰਸਾਰੋ)",
-      "type": "commentary",
-      "source": "Darpan, Ang 581, word notes on ਕੁਦਰਤਿ ਜਾਣੋ, ਸਬਦੁ ਪਛਾਣੋ, ਸੰਸਾਰੋ, ਗੁਬਾਰੋ",
-      "check": null
-     }
-    ]
+    "key": "dying-while-living"
    }
   ],
   "581.2": [
@@ -144,31 +122,13 @@
       "fact": "saha is the wedding day fixed by a pandit, not moved forward or back, when the girl leaves her parents' home; here the fixed time of death",
       "type": "commentary",
       "source": "Darpan, Ang 581-582, word note on ਸਾਹਾ",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the Santhya gives this sense second, after 'the writing of the Shah, God'",
       "type": "commentary",
       "source": "Santhya, pothi 7 (OCR lines 31352-31353), Ang 582",
-      "check": null
-     }
-    ]
-   },
-   {
-    "pa": "ਗਲ ਦਾ ਧਾਗਾ: ਜਾਦੂ-ਟੂਣਾ ਕਰਨ ਵਾਲੇ ਧਾਗੇ ਉੱਤੇ ਮੰਤਰ ਪੜ੍ਹ ਕੇ ਕਿਸੇ ਦੇ ਗਲ ਪਾ ਦਿੰਦੇ ਸਨ, ਤਾਂ ਜੋ ਉਹ ਉਹਨਾਂ ਦੇ ਵੱਸ ਵਿੱਚ ਹੋ ਜਾਵੇ।",
-    "en": "The thread round the neck: people who worked magic would say a spell over a thread and put it round someone's neck, to bring him under their power.",
-    "facts": [
-     {
-      "fact": "magicians said a mantra over a thread and put it round the neck",
-      "type": "commentary",
-      "source": "Santhya, pothi 7 (OCR line 31361), Ang 582, word note on ਤਾਗਾ",
-      "check": null
-     },
-     {
-      "fact": "the sorceress is Maya, who brings people under her power",
-      "type": "commentary",
-      "source": "Santhya, pothi 7 (OCR line 31357); Darpan, Ang 581-582, word note on ਕਾਮਣਿਆਰੀ",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -191,33 +151,21 @@
       "fact": "two Rajput chiefs of Kangra; Lalan took water for a sixth of the crop, broke his promise, and Behlima won the fight; bards sang it as a vaar",
       "type": "tradition",
       "source": "Darpan, Ang 585, note on the title; Santhya, pothi 7 (OCR lines 32179-32197), quoting Dr Charan Singh's Bani Beura; Shabdarth, Ang 585, footnote",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "this vaar is to be sung to that tune",
       "type": "commentary",
       "source": "Darpan, Ang 585, note on the title",
-      "check": null
-     }
-    ]
-   },
-   {
-    "pa": "ਵੱਡਾ ਹੰਸ: ਗੁਰਮੁਖੀ ਵਿੱਚ ਇਹ 'ਵਡ ਹੰਸ' ਹੈ, ਅਤੇ ਇਹੀ ਇਸ ਰਾਗ ਦਾ ਨਾਂ ਵੀ ਹੈ।",
-    "en": "The great swan: in the Gurmukhi this is 'vad hans', which is also the name of this raag, Vadhans.",
-    "from": [
-     0
-    ],
-    "facts": [
-     {
-      "fact": "the salok's word is ਵਡ ਹੰਸ, great swan, and the raag is ਵਡਹੰਸ",
-      "type": "scripture",
-      "source": "guru-granth-sahib 585.1; Darpan, Ang 585, word note on ਵਡਹੰਸ",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
    {
     "key": "swan"
+   },
+   {
+    "key": "murari"
    }
   ],
   "585.2": [
@@ -244,6 +192,11 @@
     ]
    }
   ],
+  "588.6": [
+   {
+    "key": "madhusudan"
+   }
+  ],
   "589.1": [
    {
     "pa": "ਮਰਜੀਵੜਾ ਉਸ ਗੋਤਾਖ਼ੋਰ ਨੂੰ ਵੀ ਕਹਿੰਦੇ ਹਨ ਜੋ ਸਮੁੰਦਰ ਵਿੱਚ ਚੁੱਭੀ ਮਾਰ ਕੇ ਮੋਤੀ ਕੱਢ ਲਿਆਉਂਦਾ ਹੈ, ਜਿਵੇਂ ਮਰ ਕੇ ਫਿਰ ਜੀਉਂਦਾ ਹੋਇਆ ਹੋਵੇ।",
@@ -253,12 +206,17 @@
     ],
     "facts": [
      {
-      "fact": "marjeevra is also the pearl-diver, one who 'dies and lives'",
+      "fact": "marjeevra is also the diver who brings up pearls from the sea, one who 'dies and lives'",
       "type": "language",
-      "source": "Santhya, pothi 7 (OCR lines 33232-33243), Ang 589, ਨਿਰੁਕਤ on ਮਰਜੀਵੜੇ; https://rekhtadictionary.com/meaning-of-marjiyaa (marjiyaa: a diver who brings up things from the sea bed)",
-      "check": null
+      "source": "Santhya, pothi 7 (OCR lines 33232-33243), Ang 589, ਨਿਰੁਕਤ on ਮਰਜੀਵੜੇ; https://rekhtadictionary.com/meaning-of-marjiyaa (a diver, who brings up things lying on the sea bed)",
+      "check": "confirmed"
      }
     ]
+   }
+  ],
+  "589.6": [
+   {
+    "key": "murari"
    }
   ],
   "591.3": [
@@ -287,8 +245,15 @@
    }
   ]
  },
- "dropped": {},
+ "dropped": {
+  "581.1": [
+   {
+    "from": 0,
+    "why": "the sung va is a point of grammar and tune, which the meanings do not show; the dirge form is told once, at the head of the run (578.2)"
+   }
+  ]
+ },
  "meaning_fixes": [],
  "new_shared": {},
- "checked": false
+ "checked": true
 }
