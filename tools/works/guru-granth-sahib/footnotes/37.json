@@ -2,26 +2,27 @@
  "notes": {
   "815.3": [
    {
-    "pa": "ਖੋਤਾ ਭੱਜ ਨਾ ਜਾਵੇ, ਇਸ ਲਈ ਉਸ ਦੇ ਪਿਛਲੇ ਪੈਰ ਰੱਸੀ (ਪੈਖੜ) ਨਾਲ ਬੰਨ੍ਹੇ ਜਾਂਦੇ ਹਨ, ਅਤੇ ਭਾਰ ਲੱਦ ਕੇ ਹੀ ਖੋਲ੍ਹੇ ਜਾਂਦੇ ਹਨ। ਟੀਕਿਆਂ ਅਨੁਸਾਰ ਮਨ ਨੂੰ ਵੀ ਇਉਂ ਵਿਹਲਾ ਨਹੀਂ ਛੱਡਣਾ ਚਾਹੀਦਾ।",
-    "en": "A donkey's hind legs are kept tied with a rope so that it does not run off, and are untied only once it is loaded. By the commentaries, the mind too should not be left idle and free.",
+    "pa": "ਖੋਤੇ ਦੇ ਪਿਛਲੇ ਪੈਰ ਰੱਸੀ (ਪੈਖੜ) ਨਾਲ ਬੰਨ੍ਹੇ ਜਾਂਦੇ ਹਨ ਤਾਂ ਜੋ ਉਹ ਭੱਜ ਨਾ ਜਾਵੇ। ਦਰਪਣ ਅਤੇ ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਮਨ ਨੂੰ ਵੀ ਮਸਤੀਆਂ ਕਰਨ ਲਈ ਖੁੱਲ੍ਹਾ ਨਹੀਂ ਛੱਡਣਾ ਚਾਹੀਦਾ।",
+    "en": "A donkey's hind legs are tied with a rope (the hobble) so that it does not run off. By the Darpan and the Faridkot Teeka, the mind too should not be left free to run wild.",
     "facts": [
      {
       "fact": "the paikhar is the rope that ties a donkey's hind feet, undone only when it has been loaded; so the mind should be given no chance to run wild",
       "type": "commentary",
       "source": "Darpan, Ang 815 (word note on ਪੈਖਰੁ and the meaning of the Rahao)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "such a rope on an animal's hind feet keeps it from running",
       "type": "commentary",
       "source": "Darpan, Ang 1189, on ਹਉਮੈ ਪੈਖੜੁ ਤੇਰੇ ਮਨੈ ਮਾਹਿ (word note on ਪੈਖੜੁ)",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "the mind should not be left idle but kept at hearing and singing God's praise",
+      "fact": "the mind should not be left idle but kept in samadhi or at the discourse and kirtan",
       "type": "commentary",
       "source": "Faridkot Teeka, Ang 815 (on ਖਰ ਕਾ ਪੈਖਰੁ)",
-      "check": null
+      "check": "corrected",
+      "was": "the fact left out samadhi, which the Teeka names first"
      }
     ]
    },
@@ -46,8 +47,8 @@
   ],
   "817.1": [
    {
-    "pa": "ਰਾਮਚੰਦ: ਰਾਮਾਇਣ ਦੇ ਰਾਜਾ ਰਾਮ। ਦਰਪਣ ਅਤੇ ਸ਼ਬਦਾਰਥ ਅਨੁਸਾਰ ਉਹਨਾਂ ਦੀ ਸੋਟੀ ਰਾਜ ਦੀ ਨਿਸ਼ਾਨੀ ਸੀ, ਜਿਸ ਦੇ ਡਰ ਨਾਲ ਮਾੜੇ ਬੰਦੇ ਸਿਰ ਨਹੀਂ ਚੁੱਕਦੇ ਸਨ। ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਇਹ ਉਹ ਸੋਟੀ ਹੈ ਜਿਸ ਨਾਲ ਪ੍ਰਭੂ ਨੇ ਬੁੱਢਾ ਬ੍ਰਾਹਮਣ ਬਣ ਕੇ ਪ੍ਰਹਿਲਾਦ ਦਾ ਹੰਕਾਰ ਤੋੜਿਆ।",
-    "en": "Ramchand: King Ram of the Ramayana. By the Darpan and the Shabdarth, his staff was the sign of his rule, and fear of it kept wrongdoers down. By the Faridkot Teeka, it is the staff with which God, coming as an old Brahmin, broke Prahlad's pride.",
+    "pa": "ਰਾਮਚੰਦ: ਰਾਮਾਇਣ ਦੇ ਰਾਜਾ ਰਾਮ। ਦਰਪਣ ਅਤੇ ਸ਼ਬਦਾਰਥ ਅਨੁਸਾਰ ਉਹਨਾਂ ਦੀ ਸੋਟੀ ਰਾਜ ਦੀ ਨਿਸ਼ਾਨੀ ਸੀ, ਜਿਸ ਦੇ ਡਰ ਨਾਲ ਮਾੜੇ ਬੰਦੇ ਸਿਰ ਨਹੀਂ ਚੁੱਕਦੇ ਸਨ।",
+    "en": "Ramchand: King Ram of the Ramayana. By the Darpan and the Shabdarth, his staff was the sign of his rule, and for fear of it wrongdoers did not raise their heads.",
     "from": [
      0
     ],
@@ -56,19 +57,13 @@
       "fact": "for fear of Ram's staff no wicked person could raise his head",
       "type": "commentary",
       "source": "Darpan, Ang 817 (the meaning of the Rahao)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the staff was Ram's sign of kingship, which kept bad men in fear of punishment",
       "type": "commentary",
       "source": "Shabdarth (SGPC 2009), vol. 3, Ang 817, note on ਲਸਟਿਕਾ",
-      "check": null
-     },
-     {
-      "fact": "God came to the proud Prahlad as an old Brahmin, let his staff fall, and Prahlad could not lift it; so his pride went",
-      "type": "commentary",
-      "source": "Faridkot Teeka, Ang 817 (on ਰਾਮਚੰਦ ਕੀ ਲਸਟਿਕਾ)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -85,25 +80,26 @@
       "fact": "Guru Ram Das founded the town, which was first called Ramdaspur and later Amritsar",
       "type": "history",
       "source": "https://en.wikipedia.org/wiki/Amritsar ; https://www.allaboutsikhs.com/amp/tag/amritsar/",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Ramdaspur here is Amritsar",
       "type": "commentary",
-      "source": "Shabdarth (SGPC 2009), vol. 3, Ang 817, note on ਰਾਮਦਾਸਪੁਰਿ; Faridkot Teeka, Ang 817",
-      "check": null
+      "source": "Shabdarth (SGPC 2009), vol. 3, Ang 817, note on ਰਾਮਦਾਸਪੁਰਿ; Faridkot Teeka, Ang 817, which gives the Sat Sangat as a second sense",
+      "check": "corrected",
+      "was": "the source did not say that the Teeka also gives the Sat Sangat"
      },
      {
       "fact": "it is the town of Ram's servants, the Saadh Sangat",
       "type": "commentary",
       "source": "Darpan, Ang 817 (word note on ਰਾਮਦਾਸ ਪੁਰਿ)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
    {
-    "pa": "ਰਾਮ ਰਾਜ: ਰਾਮਾਇਣ ਵਿੱਚ ਰਾਜਾ ਰਾਮ ਦਾ ਰਾਜ, ਜਿਸ ਵਿੱਚ ਨਾ ਚੋਰ ਸਨ, ਨਾ ਬੀਮਾਰੀ ਅਤੇ ਨਾ ਕੋਈ ਦੁਖੀ ਸੀ। ਇਸ ਲਈ ਚੰਗੇ ਅਤੇ ਸੁਖੀ ਰਾਜ ਨੂੰ ਰਾਮ ਰਾਜ ਆਖਦੇ ਹਨ।",
-    "en": "The rule of Ram (Ram raj): in the Ramayana, King Ram's reign, when there were no thieves, no disease and no grief. So a good and happy reign is called Ram raj.",
+    "pa": "ਰਾਮ ਰਾਜ: ਰਾਮਾਇਣ ਵਿੱਚ ਰਾਜਾ ਰਾਮ ਦਾ ਰਾਜ, ਜਿਸ ਵਿੱਚ ਨਾ ਚੋਰ ਸਨ, ਨਾ ਬੀਮਾਰੀ ਅਤੇ ਨਾ ਕੋਈ ਦੁਖੀ ਸੀ।",
+    "en": "The rule of Ram (Ram raj): in the Ramayana, King Ram's reign, when there were no thieves, no disease and no grief.",
     "from": [
      0
     ],
@@ -112,13 +108,14 @@
       "fact": "in Ram's reign there was no fear of disease, there were no robbers or thieves, and people were free from disease and grief",
       "type": "scripture",
       "source": "valmiki-ramayana yuddha.128.98, yuddha.128.99, yuddha.128.101",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "the Guru is said to have set up Ram raj in Amritsar; the same note sets beside it the gentle rule (ਹਲੇਮੀ ਰਾਜੁ) of Ang 74",
+      "fact": "the Guru set up Ram raj in Ramdaspur, Amritsar; the note sets beside it the gentle rule (ਹਲੇਮੀ ਰਾਜੁ) of Ang 74",
       "type": "commentary",
       "source": "Shabdarth (SGPC 2009), vol. 3, Ang 817, note on ਰਾਮ ਰਾਜ",
-      "check": null
+      "check": "corrected",
+      "was": "'is said to have': the Shabdarth states it. The footnote's 'so a good and happy reign is called Ram raj' had no source and was taken out"
      }
     ]
    }
@@ -126,35 +123,11 @@
   "818.5": [
    {
     "key": "hargobind-poison"
-   },
-   {
-    "pa": "ਦਰਪਣ ਇਸ ਸ਼ਬਦ ਵਿੱਚ ਕੋਈ ਘਟਨਾ ਨਹੀਂ ਦੱਸਦਾ: ਜਿਹੜਾ ਵੀ ਗੁਰੂ ਦਾ ਸੇਵਕ ਬਣੇ, ਪ੍ਰਭੂ ਉਸ ਦੀ ਰਾਖੀ ਕਰਦਾ ਹੈ।",
-    "en": "The Darpan names no event in this shabad: God protects anyone who serves the Guru.",
-    "facts": [
-     {
-      "fact": "God always protects the one who stays the Guru's servant; no event is named",
-      "type": "commentary",
-      "source": "Darpan, Ang 818",
-      "check": null
-     }
-    ]
    }
   ],
   "818.6": [
    {
     "key": "hargobind-poison"
-   },
-   {
-    "pa": "ਦਰਪਣ ਇਸ ਸ਼ਬਦ ਵਿੱਚ ਕੋਈ ਘਟਨਾ ਨਹੀਂ ਦੱਸਦਾ: ਪ੍ਰਭੂ ਆਪਣੇ ਸਾਰੇ ਸੇਵਕਾਂ ਦੀ ਰਾਖੀ ਕਰਦਾ ਹੈ, ਅਤੇ ਨਿੰਦਕ ਅੰਦਰੋਂ ਮਰੇ ਹੋਏ ਹਨ।",
-    "en": "The Darpan names no event in this shabad: God protects all his servants, and the slanderers are dead within.",
-    "facts": [
-     {
-      "fact": "God surely protects his servants, and those who slander them die a death of the spirit; no event is named",
-      "type": "commentary",
-      "source": "Darpan, Ang 818-819",
-      "check": null
-     }
-    ]
    }
   ],
   "819.3": [
@@ -164,7 +137,7 @@
   ],
   "819.5": [
    {
-    "pa": "ਰਾਮ ਕਾਰ: ਰਾਮਾਇਣ ਦੀ ਪ੍ਰਚਲਿਤ ਕਥਾ ਵਿੱਚ ਲਛਮਣ ਸੀਤਾ ਨੂੰ ਜੰਗਲ ਵਿੱਚ ਇਕੱਲੀ ਛੱਡ ਕੇ ਜਾਣ ਲੱਗਾ ਤਾਂ ਉਸ ਦੀ ਰਾਖੀ ਲਈ ਦੁਆਲੇ ਲਕੀਰ ਖਿੱਚ ਗਿਆ। ਜਦੋਂ ਸੀਤਾ ਲਕੀਰ ਤੋਂ ਬਾਹਰ ਆਈ, ਤਾਂ ਹੀ ਰਾਵਣ ਉਸ ਨੂੰ ਚੁੱਕ ਕੇ ਲਿਜਾ ਸਕਿਆ।",
+    "pa": "ਰਾਮ ਕਾਰ: ਲੋਕਾਂ ਵਿੱਚ ਸੁਣਾਈ ਜਾਂਦੀ ਰਾਮਾਇਣ ਦੀ ਕਥਾ ਵਿੱਚ ਲਛਮਣ ਸੀਤਾ ਨੂੰ ਜੰਗਲ ਵਿੱਚ ਇਕੱਲੀ ਛੱਡ ਕੇ ਜਾਣ ਲੱਗਾ ਤਾਂ ਉਸ ਦੀ ਰਾਖੀ ਲਈ ਦੁਆਲੇ ਲਕੀਰ ਖਿੱਚ ਗਿਆ। ਜਦੋਂ ਸੀਤਾ ਲਕੀਰ ਤੋਂ ਬਾਹਰ ਆਈ, ਤਦੋਂ ਹੀ ਰਾਵਣ ਉਸ ਨੂੰ ਚੁੱਕ ਕੇ ਲਿਜਾ ਸਕਿਆ।",
     "en": "The line of Ram (Ram kar): in the popular telling of the Ramayana, when Lakshman had to leave Sita alone in the forest, he drew a line round her to keep her safe. Only when she stepped outside it could Ravan carry her off.",
     "from": [
      0
@@ -174,36 +147,13 @@
       "fact": "Lakshman drew the Ram kar round Sita before he left her, and Ravan got his chance only when she came out of it",
       "type": "commentary",
       "source": "Darpan, Ang 819 (note on ਰਾਮਕਾਰ); Shabdarth (SGPC 2009), vol. 3, Ang 819, note on ਰਾਮ ਕਾਰ",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Ravan is taunted that he could not cross the line Lakshman had drawn",
       "type": "scripture",
       "source": "manas lanka.36.cau1. Valmiki's account of Lakshman's leaving (valmiki-ramayana aranya.45.36-45.40) has no line, so the footnote says 'popular telling'",
-      "check": null
-     }
-    ]
-   }
-  ],
-  "819.6": [
-   {
-    "key": "hargobind-recovery"
-   },
-   {
-    "pa": "ਦਰਪਣ ਇਸ ਸ਼ਬਦ ਨੂੰ ਕਿਸੇ ਇੱਕ ਘਟਨਾ ਨਾਲ ਨਹੀਂ ਜੋੜਦਾ: ਬੱਚੇ ਅਸੀਂ ਸਾਰੇ ਜੀਵ ਹਾਂ, ਜਿਨ੍ਹਾਂ ਦੀ ਰਾਖੀ ਪ੍ਰਭੂ ਆਪ ਕਰਦਾ ਹੈ।",
-    "en": "The Darpan does not tie this shabad to any one event: the children are all of us, whom God himself protects.",
-    "facts": [
-     {
-      "fact": "this shabad was spoken of Guru Hargobind, saved from illness",
-      "type": "commentary",
-      "source": "Faridkot Teeka, Ang 819 (before ਅਪਣੇ ਬਾਲਕ); Shabdarth (SGPC 2009), vol. 3, Ang 817, the note on the sixteen dupade, which sees in some of them a hint of the child Hargobind's recovery",
-      "check": null
-     },
-     {
-      "fact": "all beings are God's children, whom he himself always protects",
-      "type": "commentary",
-      "source": "Darpan, Ang 819 (the meaning of the Rahao)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -218,20 +168,21 @@
     "key": "hargobind-recovery"
    },
    {
-    "pa": "ਲੋਕ ਚੇਚਕ (ਮਾਤਾ) ਨੂੰ ਸੀਤਲਾ ਦੇਵੀ ਦਾ ਗੁੱਸਾ ਸਮਝਦੇ ਸਨ। ਦਰਪਣ ਅਨੁਸਾਰ ਕਈਆਂ ਨੇ ਗੁਰੂ ਜੀ ਨੂੰ ਦੇਵੀ ਦੀ ਪੂਜਾ ਕਰਨ ਲਈ ਬਹੁਤ ਜ਼ੋਰ ਪਾਇਆ; ਇੱਜ਼ਤ ਰਹਿਣ ਦੀ ਗੱਲ ਇਸੇ ਬਾਰੇ ਹੈ।",
-    "en": "People took smallpox to be the anger of the goddess Sitala. By the Darpan, many pressed the Guru to worship her; that is why the shabad speaks of his honour being kept.",
+    "pa": "ਲੋਕ ਮੰਨਦੇ ਸਨ ਕਿ ਚੇਚਕ (ਮਾਤਾ) ਸੀਤਲਾ ਦੇਵੀ ਭੇਜਦੀ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ਵਹਿਮੀ ਲੋਕ ਗੁਰੂ ਜੀ ਨੂੰ ਉਸ ਦੀ ਪੂਜਾ ਕਰਨ ਲਈ ਕਹਿੰਦੇ ਰਹੇ; ਬਾਲਕ ਪੂਜਾ ਤੋਂ ਬਿਨਾਂ ਹੀ ਠੀਕ ਹੋ ਗਿਆ, ਅਤੇ ਇਉਂ ਗੁਰੂ ਜੀ ਦੀ ਲਾਜ ਰਹੀ।",
+    "en": "People believed that the goddess Sitala sent smallpox. By the Darpan, superstitious people kept telling the Guru to worship her; the child got well without it, and so the Guru's honour was kept.",
     "facts": [
      {
-      "fact": "the fever was the child Hargobind's, and superstitious people kept urging the worship of the goddess Sitala and others; so God kept the Guru's honour",
+      "fact": "God took away the child Hargobind's fever, though superstitious people had kept urging the worship of the goddess Sitala and others; so the Guru's honour was kept, and the child was kept from the worship of others",
       "type": "commentary",
       "source": "Darpan, Ang 821 (the meaning of the Rahao)",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "Sitala is smallpox, taken to be the goddess's anger",
+      "fact": "Sitala is smallpox, and the goddess who sends it",
       "type": "commentary",
-      "source": "as in the footnotes at guru-granth-sahib 200.3 and 627.4, with the sources given there",
-      "check": null
+      "source": "Platts, सीतला; Darpan, Ang 200 (note on ਸੀਤਲਾ ਤੇ ਰਖਿਆ); the footnotes at 200.3 and 627.4",
+      "check": "corrected",
+      "was": "the source named only other footnotes"
      }
     ]
    }
@@ -244,39 +195,20 @@
     ]
    }
   ],
-  "822.1": [
-   {
-    "pa": "ਪਾਨ ਦੇ ਪੱਤੇ ਪਏ-ਪਏ ਗਲ਼ ਜਾਂਦੇ ਹਨ। ਇਸ ਲਈ ਪਾਨ ਵੇਚਣ ਵਾਲਾ (ਤੰਬੋਲੀ) ਉਹਨਾਂ ਨੂੰ ਹਿਲਾਉਂਦਾ ਰਹਿੰਦਾ ਹੈ ਅਤੇ ਉਸ ਦਾ ਧਿਆਨ ਹਰ ਵੇਲੇ ਉਹਨਾਂ ਵਿੱਚ ਹੁੰਦਾ ਹੈ।",
-    "en": "Betel leaves rot if they are left lying. So the betel-seller (tamboli) keeps turning them over, and his mind is on them all the time.",
-    "facts": [
-     {
-      "fact": "the tamboli keeps his betel leaves in mind for fear that they rot, and is always turning them",
-      "type": "commentary",
-      "source": "Faridkot Teeka, Ang 822 (on ਜੈਸੇ ਪਾਨ ਤੰਬੋਲੀ)",
-      "check": null
-     }
-    ]
-   }
-  ],
   "823.3": [
    {
-    "pa": "ਦਰਪਣ ਅਨੁਸਾਰ ਸਦਾ ਰਹਿਣ ਵਾਲਾ (ਹੋਵਨੁ) ਪ੍ਰਭੂ ਹੈ, ਅਤੇ ਨਾ ਰਹਿਣ ਵਾਲੀ (ਅਨਹੋਵਨੁ) ਇਹ ਦੁਨੀਆ। ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਜੋ ਜ਼ਰੂਰ ਹੋਣੀ ਹੈ ਉਹ ਮੌਤ ਹੈ, ਅਤੇ ਜੋ ਨਹੀਂ ਹੋਣਾ ਉਹ ਸਦਾ ਜੀਉਂਦੇ ਰਹਿਣਾ।",
-    "en": "By the Darpan, that which ever is (hovan) is God, and that which is not (anhovan) is this passing world. By the Faridkot Teeka, what is sure to be is death, and what is not to be is living on for ever.",
+    "pa": "ਸਦਾ ਰਹਿਣ ਵਾਲਾ (ਹੋਵਨੁ) ਪ੍ਰਭੂ ਹੈ, ਅਤੇ ਨਾ ਰਹਿਣ ਵਾਲੀ (ਅਨਹੋਵਨੁ) ਇਹ ਦੁਨੀਆ।",
+    "en": "That which ever is (hovan) is God; that which is not (anhovan) is this passing world.",
     "from": [
      0
     ],
     "facts": [
      {
-      "fact": "hovan is what is ever there, God; anhovan is what does not last, the world",
+      "fact": "hovan is what ever is, God; anhovan is what does not last, the world or Maya. (The Faridkot Teeka alone reads death, which must come, and living on, which will not be; the meaning does not follow it)",
       "type": "commentary",
-      "source": "Darpan, Ang 823 (word notes)",
-      "check": null
-     },
-     {
-      "fact": "hovan is death, which must come; anhovan is living, which is not to be",
-      "type": "commentary",
-      "source": "Faridkot Teeka, Ang 823 (on ਹੋਵਨੁ ਕਉਰਾ)",
-      "check": null
+      "source": "Darpan, Ang 823 (word notes); Shabdarth (SGPC 2009), vol. 3, Ang 823, notes on ਹੋਵਨੁ and ਅਨਹੋਵਨੁ; Faridkot Teeka, Ang 823 (on ਹੋਵਨੁ ਕਉਰਾ)",
+      "check": "corrected",
+      "was": "the footnote set the Teeka's reading beside the Darpan's as its equal; the Shabdarth agrees with the Darpan, and the Teeka stands alone"
      }
     ]
    }
@@ -291,24 +223,6 @@
     "key": "sulhi-khan",
     "from": [
      0
-    ]
-   },
-   {
-    "pa": "ਦਰਪਣ ਅਨੁਸਾਰ ਕੁਹਾੜਾ ਮੌਤ ਹੈ, ਅਤੇ ਸੇਵਕ ਦਾ ਬਚਨ ਗੁਰੂ ਜੀ ਦੀ ਅਰਦਾਸ। ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਬਚਨ ਇਹ ਸੀ: ਗੁਰੂ ਜੀ ਨੇ ਸਿੱਖਾਂ ਨੂੰ ਪਹਿਲਾਂ ਹੀ ਕਹਿ ਦਿੱਤਾ ਸੀ ਕਿ ਸੁਲਹੀ ਇੱਥੇ ਤੱਕ ਨਹੀਂ ਪਹੁੰਚੇਗਾ।",
-    "en": "By the Darpan, the axe is death, and the word of the servant is the Guru's prayer. By the Faridkot Teeka, the word was this: the Guru had told his Sikhs beforehand that Sulhi would never reach them.",
-    "facts": [
-     {
-      "fact": "the axe is the axe of death, and the servant's word is his prayer",
-      "type": "commentary",
-      "source": "Darpan, Ang 825 (word notes on ਕੁਠਾਰੁ and ਜਨ ਕਾ ਵਾਕੁ)",
-      "check": null
-     },
-     {
-      "fact": "the Guru had said that Sulhi would not get that far and would die on the way",
-      "type": "commentary",
-      "source": "Faridkot Teeka, Ang 825 (before ਸੁਲਹੀ ਤੇ ਨਾਰਾਇਣ ਰਾਖੁ); Shabdarth (SGPC 2009), vol. 3, Ang 825, also takes it as a word spoken beforehand, and says that the cutting off of the head is not literal",
-      "check": null
-     }
     ]
    }
   ],
@@ -390,10 +304,11 @@
     ],
     "facts": [
      {
-      "fact": "mleccha: a foreigner, a person outside the Hindu order; one of an outcast race, also a wicked man; in the Darpan, people of unclean mind",
+      "fact": "mleccha: a foreigner, a man of an outcast race, one outside the Hindu order; an unclean person or race",
       "type": "language",
-      "source": "Monier-Williams, म्लेच्छ; Darpan, Ang 4 (word note on ਮਲੇਛ)",
-      "check": null
+      "source": "Monier-Williams, म्लेच्छ; Platts, म्लेच्छ ('an unclean person or race')",
+      "check": "corrected",
+      "was": "Monier-Williams does not give 'unclean', and the Darpan at Ang 4 means people of bad mind; Platts, which gives it, added"
      }
     ]
    },
@@ -455,5 +370,5 @@
  },
  "meaning_fixes": [],
  "new_shared": {},
- "checked": false
+ "checked": true
 }

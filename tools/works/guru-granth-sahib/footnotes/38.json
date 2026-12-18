@@ -321,8 +321,8 @@
     ]
    },
    {
-    "pa": "ਬੀਰ (ਵੀਰ): ਬਵੰਜਾ ਬਹਾਦਰ ਦੇਵਤੇ, ਜਿਵੇਂ ਹਨੂਮਾਨ, ਜਿਨ੍ਹਾਂ ਨੂੰ ਲੋਕ ਪੂਜਦੇ ਸਨ। ਇੱਥੇ ਵੀਰਵਾਰ ਦੇ ਨਾਂ ਤੋਂ ਉਹਨਾਂ ਦੀ ਗੱਲ ਚੱਲੀ ਹੈ।",
-    "en": "The Virs (Birs): fifty-two heroic spirits, such as Hanuman, whom people worshipped. Here the name of the day, Virvar, leads to them.",
+    "pa": "ਬੀਰ (ਵੀਰ): ਲੋਕਾਂ ਦੇ ਵਿਸ਼ਵਾਸ ਵਿੱਚ ਬਵੰਜਾ ਸੂਰਮੇ, ਜਿਵੇਂ ਹਨੂਮਾਨ। ਇੱਥੇ ਵੀਰਵਾਰ ਦੇ ਨਾਂ ਤੋਂ ਉਹਨਾਂ ਦੀ ਗੱਲ ਚੱਲੀ ਹੈ।",
+    "en": "The Virs (Birs): in popular belief fifty-two heroes, such as Hanuman. Here the name of the day, Virvar, leads to them.",
     "from": [
      1
     ],
@@ -334,9 +334,9 @@
       "check": null
      },
      {
-      "fact": "vira: a hero; a word also used for a worshipped hero or spirit",
+      "fact": "vira: a hero; a word also applied to gods",
       "type": "language",
-      "source": "monier-williams, vIra; https://hasp.ub.uni-heidelberg.de/catalog/view/358/499/80513",
+      "source": "monier-williams, vIra",
       "check": null
      },
      {

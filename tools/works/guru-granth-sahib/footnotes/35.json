@@ -380,23 +380,31 @@
   "772.1": [
    {
     "from": 0,
-    "why": "it explains the closing figures that count the Chhants, not anything the verse says (dropped at 440.1 and 547.2 for the same reason)"
+    "why": "it explains the closing figures that count the Chhants, not anything the verse says (dropped at 440.1 and 547.2 for the same reason)",
+    "en": "The closing figures count the Chhants of Raag Suhi so far: five by the First Guru and seven by the Third, twelve in all.",
+    "pa": "ਅਖ਼ੀਰਲੇ ਅੰਕ ਹੁਣ ਤਕ ਰਾਗ ਸੂਹੀ ਦੇ ਛੰਤ ਗਿਣਦੇ ਹਨ: ਪਹਿਲੇ ਗੁਰੂ ਦੇ ਪੰਜ ਅਤੇ ਤੀਜੇ ਗੁਰੂ ਦੇ ਸੱਤ, ਕੁੱਲ ਬਾਰਾਂ।"
    }
   ],
   "773.2": [
    {
     "from": 2,
-    "why": "it explains how our meaning treats the sung words Bal Ram Jio, not something the verse takes for granted (as at 435.14, 537.3)"
+    "why": "it explains how our meaning treats the sung words Bal Ram Jio, not something the verse takes for granted (as at 435.14, 537.3)",
+    "en": "Bal Ram Jio (I am a sacrifice, O dear Lord) is sung at the end of the first two lines of each lav, and Jio at the end of the last two lines of the third; they are not rendered again in each line.",
+    "pa": "ਬਲਿ ਰਾਮ ਜੀਉ (ਹੇ ਪ੍ਰਭੂ ਜੀ! ਮੈਂ ਸਦਕੇ ਹਾਂ) ਹਰ ਲਾਂਵ ਦੀਆਂ ਪਹਿਲੀਆਂ ਦੋ ਤੁਕਾਂ ਦੇ ਅਖ਼ੀਰ ਵਿੱਚ ਗਾਇਆ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਜੀਉ ਤੀਜੀ ਲਾਂਵ ਦੀਆਂ ਆਖ਼ਰੀ ਦੋ ਤੁਕਾਂ ਦੇ ਅਖ਼ੀਰ ਵਿੱਚ; ਹਰ ਤੁਕ ਦੇ ਅਰਥ ਵਿੱਚ ਇਹ ਵੱਖਰੇ ਨਹੀਂ ਲਿਖੇ ਗਏ।"
    }
   ],
   "776.2": [
    {
     "from": 0,
-    "why": "it explains how our meaning treats the sung refrain, not something the verse takes for granted (as at 435.14, 537.3)"
+    "why": "it explains how our meaning treats the sung refrain, not something the verse takes for granted (as at 435.14, 537.3)",
+    "en": "Ram Rajia (O Ram, my King), sung within these lines, and the Jio of the last line, are the refrain of the measure; they are not rendered.",
+    "pa": "ਇਹਨਾਂ ਤੁਕਾਂ ਵਿੱਚ ਗਾਇਆ ਰਾਮ ਰਾਜਿਆ (ਹੇ ਰਾਮ, ਮੇਰੇ ਪਾਤਸ਼ਾਹ!), ਅਤੇ ਅਖ਼ੀਰਲੀ ਤੁਕ ਦਾ ਜੀਉ, ਛੰਤ ਦੀ ਟੇਕ ਹਨ; ਅਰਥ ਵਿੱਚ ਇਹ ਵੱਖਰੇ ਨਹੀਂ ਲਿਖੇ ਗਏ।"
    },
    {
     "from": 1,
-    "why": "it explains the closing figures that count the Chhants, not anything the verse says (dropped at 440.1 and 547.2 for the same reason)"
+    "why": "it explains the closing figures that count the Chhants, not anything the verse says (dropped at 440.1 and 547.2 for the same reason)",
+    "en": "The closing figures count the Chhants of Raag Suhi so far: five by the First Guru, seven by the Third and six by the Fourth, eighteen in all.",
+    "pa": "ਅਖ਼ੀਰਲੇ ਅੰਕ ਹੁਣ ਤਕ ਰਾਗ ਸੂਹੀ ਦੇ ਛੰਤ ਗਿਣਦੇ ਹਨ: ਪਹਿਲੇ ਗੁਰੂ ਦੇ ਪੰਜ, ਤੀਜੇ ਗੁਰੂ ਦੇ ਸੱਤ ਅਤੇ ਚੌਥੇ ਗੁਰੂ ਦੇ ਛੇ, ਕੁੱਲ ਅਠਾਰਾਂ।"
    }
   ]
  },
@@ -412,5 +420,6 @@
   }
  ],
  "new_shared": {},
- "checked": true
+ "checked": true,
+ "applied": true
 }

@@ -408,11 +408,6 @@
     ]
    }
   ],
-  "807.5": [
-   {
-    "key": "hargobind-recovery"
-   }
-  ],
   "809.3": [
    {
     "key": "kasumbha"
@@ -450,7 +445,9 @@
   "798.1": [
    {
     "from": 0,
-    "why": "the meaning gives the sense, 'Bilaval (gladness)', and the heading names the raag"
+    "why": "the meaning gives the sense, 'Bilaval (gladness)', and the heading names the raag",
+    "en": "Bilaval is the name of this raag; the word means gladness, delight.",
+    "pa": "ਬਿਲਾਵਲ ਇਸ ਰਾਗ ਦਾ ਨਾਮ ਹੈ; ਇਸ ਲਫ਼ਜ਼ ਦਾ ਅਰਥ ਖ਼ੁਸ਼ੀ, ਖੇੜਾ ਹੈ।"
    }
   ]
  },
@@ -475,5 +472,6 @@
   }
  ],
  "new_shared": {},
- "checked": true
+ "checked": true,
+ "applied": true
 }
