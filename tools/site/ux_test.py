@@ -380,8 +380,8 @@ async def main():
             check(f'{tag}: the reader header still fits', wide2 <= 0, wide2)
             # English app, Hindi meaning only inside the work: the reader's words are Hindi; back on the work page, English
             await ev("S.settings.ui = 'en'; S.settings.layers.e = false; S.settings.layers.h = true; applyLang(); refreshReader()"); await pg.wait_for_timeout(400)
-            # (a work without Hindi, as Gurbani, stays English: a हिं left on in another work means nothing there)
-            check(f'{tag}: inside the work the words follow the Hindi meaning', await ev("LANG() === (capKinds().includes('hi') ? 'hi' : 'en')"))
+            # (in Gurbani, which has no Hindi, they follow the Punjabi meaning: a हिं left on in another work means nothing there)
+            check(f'{tag}: inside the work the words follow the Hindi meaning', await ev("LANG() === (capKinds().includes('hi') ? 'hi' : paOn() ? 'pa' : 'en')"))
             await ev("(document.querySelector('#rLayers [data-l=e]') || {click(){ S.settings.layers.e = true; S.settings.ui = 'en'; }}).click()"); await pg.wait_for_timeout(300)   # English meaning on → the app is English, in the work page too
             await ev("show('home')"); await pg.wait_for_timeout(200)
             check(f'{tag}: a meaning chosen inside the work sets the app language (both on → English)', await ev("[S.settings.ui, LANG()]") == ['en', 'en'])
@@ -1525,7 +1525,7 @@ async def main():
             [...document.querySelectorAll('#rLayers button')][1].click(); await new Promise(r => setTimeout(r, 200)); const off = [cap(), LANG(), S.settings.ui, layerOn('e')];
             [...document.querySelectorAll('#rLayers button')][1].click(); const on = layerOn('e'); S.settings = JSON.parse(S0); save(); syncLayers(); applyLang(); show('home'); return {order, shape, kinds, c1, off, on}; })()""")
         check('footnotes: after every meaning, named once, a paragraph each, left-aligned, in the order of the meanings', fo['order'] == ['x pa', 'e', 'fns'] and fo['shape'] == [1, True, 'left', 'pa en'], fo)
-        check('Gurbani: Punjabi and English only; English turned off and on again from the bar, the app staying English', sorted(fo['kinds'].split()) == ['en', 'pa'] and fo['c1'] == 'ਪੰ·En' and fo['off'] == ['ਪੰ·En', 'en', 'en', False] and fo['on'], fo)
+        check('Gurbani: Punjabi and English only; English turned off and on again from the bar, the words following the meaning that is on', sorted(fo['kinds'].split()) == ['en', 'pa'] and fo['c1'] == 'ਪੰ·En' and fo['off'] == ['ਪੰ·En', 'pa', 'pa', False] and fo['on'], fo)
         # a footnote grows and shrinks with A−/A+, a step below its meaning, never larger
         fz = await ev("""(async () => { await openWork('bhagavata-purana', true); show('home'); const S0 = JSON.stringify(S.settings);
             S.settings.layers = {h: true, e: false, w: false}; S.settings.recite = false; delete S.settings.fn; syncLayers();
