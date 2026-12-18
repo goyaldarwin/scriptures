@@ -1,0 +1,1265 @@
+{
+ "notes": {
+  "3.34": [
+   {
+    "hi": "पिछले श्लोकमें कहा गया कि सब अपने स्वभावके अनुसार चलते हैं। तो क्या कुछ करना हमारे हाथमें नहीं? है — इसी जगह। आँखको कुछ अच्छा लगेगा, कुछ बुरा; यह होता रहेगा। पर उसके पीछे चल पड़ना जरूरी नहीं। शंकराचार्य राग-द्वेषको राह रोकनेवाले लुटेरे कहते हैं, और उनसे छूटनेका उपाय विवेक बताते हैं। रामानुजाचार्यके अनुसार इन्द्रियोंको रोककर ध्यानमें बैठे साधकको भी यही दोनों पुराने संस्कारोंके बलसे खींच ले जाते हैं। मध्वाचार्य आशा देते हैं: रोकनेका असर पहले थोड़ी देर रहता है, बार-बारके अभ्याससे टिक जाता है।",
+    "en": "The verse before said that all beings follow their nature. Is nothing then in our hands? Something is, and it is here. The eye will like one thing and dislike another; that goes on. But we need not walk after it. Śaṅkara calls liking and disliking robbers who block the road, and names discernment as the way to be free of them. Rāmānuja says the same two, strong with old impressions, pull away even one who has curbed the senses and sat down to meditate. Madhva gives hope: restraint works only briefly at first, but with repeated practice it lasts.",
+    "facts": [
+     {
+      "fact": "All beings follow their own nature",
+      "type": "scripture",
+      "source": "bhagavad-gita 3.33",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: attraction and aversion are like robbers on the road to liberation; they are overcome by their opposite, discrimination",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 3.34 (English translation, https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_3.php)",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: attraction and aversion, fed by past impressions, drag the meditator to the objects in spite of his control",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 3.34 (English translation, https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: nature is strong, but restraint, temporary at first, becomes lasting through repeated practice",
+      "type": "commentary",
+      "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya on 3.34 (English translation, https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_118)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "3.35": [
+   {
+    "hi": "अर्जुन युद्ध छोड़कर भिक्षा माँगनेकी बात सोच रहा था। दूसरेका काम दूरसे सहज और पवित्र लगता है। शंकराचार्य इसका कारण बताते हैं: राग-द्वेषमें पड़ा मनुष्य शास्त्रको उलटा समझता है और मान लेता है कि दूसरेका धर्म भी उसीका है। रामानुजाचार्य यहाँ “स्वधर्म” कर्मयोगको मानते हैं, जो देहधारीके लिये सहज है; ज्ञानयोग उसके लिये पराया है और उसमें गिरनेका डर है। कर्मयोगमें लगा मनुष्य सिद्धिसे पहले मर जाय, तो भी उसकी साधना अगले जन्ममें साथ जाती है।",
+    "en": "Arjuna had thought of leaving the war and living on alms. Another's work looks easy and pure from a distance. Śaṅkara explains why: a man caught in liking and disliking misreads the scripture and takes another's dharma to be his own. For Rāmānuja “one's own dharma” here is the yoga of action, which comes naturally to someone living in a body; the yoga of knowledge is foreign to him, and he may fall from it. If he dies in the yoga of action before reaching the goal, his practice goes on with him into the next birth.",
+    "facts": [
+     {
+      "fact": "Arjuna says it would be better to live on alms than to slay his teachers",
+      "type": "scripture",
+      "source": "bhagavad-gita 2.5",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: one driven by attraction and aversion misreads the scripture and thinks another's duty is also his to do",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 3.35 (English translation, https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_3.php)",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: one's own duty is karma-yoga, natural and safe from lapses; jñāna-yoga is the alien duty; death before success is no loss, since the practice carries into the next birth",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 3.35 (English translation, https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "3.36": [
+   {
+    "hi": "यह हर किसीका प्रश्न है। हम जानते हैं कि काम गलत है, करना भी नहीं चाहते, फिर भी कर बैठते हैं। तो धक्का कौन देता है? शंकराचार्य यहाँ राजाके हुक्मसे चलनेवाले सेवकका चित्र देते हैं: इच्छा उसकी नहीं, पर पैर उसके चल रहे हैं। अर्जुन बहाना नहीं बना रहा; वह उस शत्रुका नाम जानना चाहता है, जिसे जाने बिना लड़ा नहीं जा सकता।",
+    "en": "Everyone has asked this. We know a thing is wrong, we do not even want to do it, and still we do it. Who pushes? Śaṅkara gives the picture of a servant under his king's order: the wish is not his, yet his are the feet that move. Arjuna is not making an excuse. He wants the name of an enemy who cannot be fought until he is known.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the man is driven as a servant is by a king",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 3.36 (English translation, https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_3.php)",
+      "check": null
+     },
+     {
+      "fact": "Arjuna asks what drives a man to sin against his own will; the answer names the enemy",
+      "type": "scripture",
+      "source": "bhagavad-gita 3.36–3.37",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "3.37": [
+   {
+    "hi": "उत्तर किसी बाहरी शक्तिका नाम नहीं लेता। शत्रु भीतर है: चाह। फिर दो नाम क्यों? शंकराचार्य और रामानुजाचार्य दोनों कहते हैं कि चाह रोकी जाय तो वही क्रोध बन जाती है; दो शत्रु नहीं, एक ही है। वह “बहुत खानेवाला” है, क्योंकि भोग देनेसे उसका पेट नहीं भरता, और “महापापी”, क्योंकि उसीके दबावमें मनुष्य पाप करता है। रजोगुण मनकी बेचैनी और दौड़ है; चाह वहींसे उठती है।",
+    "en": "The answer names no power outside us. The enemy is within: wanting. Why then two names? Śaṅkara and Rāmānuja both say that desire, when it is blocked, itself turns into anger; there is one enemy, not two. He is a “great devourer” because pleasure never fills him, and “greatly sinful” because it is under his pressure that people do wrong. Rajas is the restlessness and rush of the mind; from there desire rises.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: desire, when obstructed, becomes anger, so anger is the same; it is the enemy of the whole world, leading to all evil",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 3.37 (English translation, https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_3.php)",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: desire, born of rajas, when thwarted turns into anger, which incites harm to others",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 3.37 (English translation, https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
+      "check": null
+     },
+     {
+      "fact": "From desire anger arises",
+      "type": "scripture",
+      "source": "bhagavad-gita 2.62",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "3.38": [
+   {
+    "hi": "तीनों चित्र एक ही बात कहते हैं: ज्ञान नष्ट नहीं होता, ढक जाता है। धुएँके भीतर आग जल रही है, धूलके नीचे दर्पण साफ है, झिल्लीके भीतर शिशु जीवित है। शंकराचार्य ध्यान दिलाते हैं कि धुआँ आगके साथ ही पैदा होता है; चाह भी हमारे साथ ऐसे ही लगी रहती है। मध्वाचार्य इन तीनोंमें तीन तरहके लोग देखते हैं: उत्तम मनुष्यपर यह परदा धुएँ-सा है, मध्यमपर धूल-सा, और नीचेवालेपर झिल्ली-सा। परदा किसीका हलका है, किसीका भारी।",
+    "en": "All three pictures say one thing: knowledge is not destroyed, only covered. Within the smoke the fire is burning, under the dust the mirror is clear, inside the membrane the child is alive. Śaṅkara notes that smoke is born together with the fire; desire clings to us in the same way. Madhva sees three kinds of people here: on the best the covering is like smoke, on the middling like dust, on the lowest like the membrane. For some the veil is light, for others heavy.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: fire is covered by smoke that arises together with it; so knowledge is covered by desire",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 3.38 (English translation, https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_3.php)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: smoke on fire, dust on the mirror and the membrane on the embryo stand for desire's hold on the noble, the middling and the low, in that order",
+      "type": "commentary",
+      "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya on 3.38 (English translation, https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_121)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "3.39": [
+   {
+    "hi": "चाह सबको घेरती है, फिर उसे ज्ञानीका ही सदाका शत्रु क्यों कहा? शंकराचार्यका उत्तर पैना है: ज्ञानी चाह उठते ही जान लेता है कि यह मुझे अनर्थकी ओर ले जायगी, और उसी समय दुःखी होता है। नासमझ उसे मित्र मानता है; दुःख भोगनेके बाद ही उसकी आँख खुलती है। और यह ऐसी आग है कि ईंधन डालनेसे बुझती नहीं, बढ़ती है। मध्वाचार्य कहते हैं कि वह कभी “बस” नहीं कहती, और ज्ञान हो जानेके बाद भी बाधा डाल सकती है।",
+    "en": "Desire surrounds everyone; why call it the constant enemy of the wise alone? Śaṅkara's answer is sharp. The wise know, the moment desire stirs, that it will lead them to harm, and they feel the pain at once. The unwise think it a friend, and see clearly only after they have suffered. And it is a fire that fuel does not put out but feeds. Madhva says it never says “enough”, and can hinder a person even after knowledge has come.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: desire is the constant enemy of the wise, who know beforehand that it drives them to evil; the fool sees it as a friend until sorrow comes",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 3.39 (English translation, https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_3.php)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: it is an insatiable fire",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 3.39 (English translation, https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_3.php)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: desire never says “enough”; it covers a person before realisation and can hinder even after it",
+      "type": "commentary",
+      "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya on 3.39 (English translation, https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_121)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "3.40": [
+   {
+    "hi": "शत्रुका नाम मिल गया; अब उसका घर दिखाया जाता है। वह हमारे ही औजारोंमें बैठा है। इन्द्रियाँ वस्तु सामने लाती हैं, मन उसमें रस लेता है, और बुद्धि, जिसे रोकना था, उसे ठीक ठहराने लगती है। रामानुजाचार्यके अनुसार चाह इन तीनोंको अपना सेवक बना लेती है और आत्माके ज्ञानको ढक देती है। घर जाननेका लाभ यह है कि अब मालूम है, पहरा कहाँ देना है।",
+    "en": "The enemy has been named; now his house is shown. He sits in our own instruments. The senses bring a thing before us, the mind enjoys it, and the intellect, which should have said no, begins to justify it. Rāmānuja says desire turns all three into its servants and hides the knowledge of the self. There is a gain in knowing the house: now we know where to keep watch.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the senses, mind and intellect are the abodes through which desire veils knowledge and deludes the embodied one",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 3.40 (English translation, https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_3.php)",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: desire makes the senses, mind and intellect its servants and obscures the knowledge of the self",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 3.40 (English translation, https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "3.41": [
+   {
+    "hi": "लड़ाई पहले द्वारसे शुरू होती है। मनको सीधे जीतना कठिन है; आँख, कान और जीभको रोकना आज भी हो सकता है। शंकराचार्य “ज्ञान” और “विज्ञान” में भेद करते हैं: ज्ञान वह है जो शास्त्र और गुरुसे समझा गया, विज्ञान उसीका अपना अनुभव। चाह दोनोंको खा जाती है। रामानुजाचार्यके लिये इन्द्रियोंको वशमें करनेका आरम्भ कर्मयोग ही है: इन्द्रियोंको ऐसे काममें लगा दो, जो चाहके लिये न हो।",
+    "en": "The fight begins at the outer gate. To conquer the mind directly is hard; to hold back the eye, the ear and the tongue can be done today. Śaṅkara tells knowledge from its realisation: the first is what one has understood from scripture and teacher, the second is one's own experience of it. Desire eats up both. For Rāmānuja the way to begin mastering the senses is the yoga of action itself: give them work that is not done for desire.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: jñāna is knowledge from scripture and teacher, vijñāna its full experience; desire destroys both",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 3.41 (English translation, https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_3.php)",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: at the start the senses are to be controlled through karma-yoga, and then desire slain",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 3.41 (English translation, https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "3.42": [
+   {
+    "hi": "सीढ़ी बाहरसे भीतर जाती है: देह, इन्द्रियाँ, मन, बुद्धि, और उससे भी परे “वह”। वह कौन? यहाँ आचार्य सचमुच अलग हो जाते हैं। शंकराचार्य: वह आत्मा है, बुद्धिका भी साक्षी। मध्वाचार्य: वह जीव नहीं, परमात्मा हैं, क्योंकि उन्हें जाने बिना चाह नहीं छूटती। रामानुजाचार्य: “वह” स्वयं काम है; इन्द्रियाँ, मन और बुद्धि शान्त हो जायँ, तो भी रजोगुणसे उठी चाह सबको फिर खींच लेती है। पहले दो बताते हैं कि कहाँ खड़े होना है; तीसरे, शत्रु कितने भीतर बैठा है।",
+    "en": "The ladder goes from outside inward: body, senses, mind, intellect, and beyond even that, “he”. Who is he? Here the teachers truly part. Śaṅkara: he is the Self, the witness even of the intellect. Madhva: he is not the soul but the Supreme Self, since desire does not go until he is known. Rāmānuja: “he” is desire itself; even when senses, mind and intellect grow quiet, desire rising from rajas drags them all out again. The first two tell us where to stand; the third, how deep the enemy sits.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the Self is superior to the intellect and its witness",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 3.42 (English translation, https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_3.php)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: the one beyond the intellect is the Supreme Self, not the jīva; desire is not overcome without knowing him",
+      "type": "commentary",
+      "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya on 3.42 (English translation, https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_122)",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: what is greater than the intellect is desire; even when senses, mind and intellect are quiet, it drives the senses back to their objects",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 3.42 (English translation, https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "3.43": [
+   {
+    "hi": "अध्याय वहीं पूरा होता है, जहाँ अर्जुनका प्रश्न उठा था: पाप कौन कराता है, और उसे कैसे रोकें? केवल दाँत भींचकर चाहसे लड़ना कठिन है। जो जान ले कि मैं इस हलचलसे परे हूँ, उसके पैर टिक जाते हैं, और तब वार किया जा सकता है। शंकराचार्यके अनुसार शुद्ध किये हुए मनसे आत्मामें स्थिर होना है। रामानुजाचार्यके अनुसार चाहको बुद्धिसे भी प्रबल जानकर, बुद्धिसे मनको कर्मयोगमें टिकाना है। मध्वाचार्यके अनुसार बल परमात्माके ज्ञानसे आता है।",
+    "en": "The chapter ends where Arjuna's question began: who makes us sin, and how is he stopped? To fight desire by clenched teeth alone is hard. One who knows “I am beyond this commotion” has firm ground under his feet, and then can strike. For Śaṅkara this means resting in the Self with a purified mind. For Rāmānuja it means knowing desire to be stronger even than the intellect, and steadying the mind in the yoga of action by means of the intellect. For Madhva the strength comes from knowing the Supreme Self.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: knowing the Self beyond the intellect and settling in it through the purified mind, one conquers desire, which is hard to subdue",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 3.43 (English translation, https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_3.php)",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: knowing desire to be above the intellect, one steadies the mind with the intellect in karma-yoga and slays it",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 3.43 (English translation, https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: here the mind is steadied by the intellect, and the knowledge meant is that of the Supreme Self",
+      "type": "commentary",
+      "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya on 3.43 (English translation, https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_122)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.1": [
+   {
+    "hi": "अर्जुनको लग सकता था कि युद्ध करानेके लिये यह बात अभी गढ़ी गयी है। रामानुजाचार्य कहते हैं कि नहीं: मनुके कालके आरम्भमें ही यह योग सबके मोक्षके लिये दिया गया था। पहले सुननेवाले सूर्य हैं, फिर राजा; यह ज्ञान राज चलानेवाले, काममें डूबे लोगोंका है। शंकराचार्यके अनुसार इससे उन राजाओंको बल मिला, जो जगत्‌की रक्षा करते हैं। और यह “अविनाशी” है, क्योंकि इसका फल, मोक्ष, कभी क्षीण नहीं होता।",
+    "en": "Arjuna might think this had been made up on the spot to get him to fight. No, says Rāmānuja: at the very start of Manu's age this yoga was given for the liberation of all. The first to hear it is the Sun, and after him kings; it belongs to people who rule and are deep in work. It gave strength, says Śaṅkara, to the rulers who protect the world. And it is “imperishable” because its fruit, liberation, never wears away.",
+    "facts": [
+     {
+      "fact": "Rāmānuja: this yoga is not invented now to urge Arjuna to war; it was taught at the beginning of Manu's age for the liberation of all",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 4.1 (English translation, https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: it was taught to strengthen the kṣatriyas, who protect the world; it is imperishable because its result, liberation, does not decay",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 4.1 (English translation, https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_4.php)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.2": [
+   {
+    "hi": "सत्य पुराना नहीं पड़ता, पर उसे सँभालनेवाले कम हो सकते हैं। यह योग पुस्तकमें बन्द होकर नहीं, एकसे दूसरेतक जीवनके साथ चला; राजर्षि वे थे जो राज भी करते थे और साधना भी। फिर कड़ी ढीली पड़ी। रामानुजाचार्यके अनुसार लम्बा समय बीता, सुननेवालोंकी बुद्धि मन्द हुई, और यह योग लगभग लुप्त हो गया।",
+    "en": "Truth does not grow old, but those who keep it can grow few. This yoga was not shut up in a book; it passed from one to the next along with a life. The royal sages were people who both ruled and practised. Then the chain went slack. A long time passed, says Rāmānuja, the hearers' minds grew dull, and the yoga was all but lost.",
+    "facts": [
+     {
+      "fact": "The yoga passed from one to the next among royal sages and was lost through long time",
+      "type": "scripture",
+      "source": "bhagavad-gita 4.2",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: through the length of time and the dullness of the hearers' intellects it was almost lost",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 4.2 (English translation, https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.3": [
+   {
+    "hi": "भगवान् नया धर्म नहीं चला रहे; खोया हुआ फिर हाथमें रख रहे हैं। पर अर्जुनको ही क्यों? कारण दो शब्दोंमें है: भक्त और सखा। भक्त सुनता है, सखा खुलकर पूछता है; इस ज्ञानको दोनों चाहिये। रामानुजाचार्य जोड़ते हैं कि अर्जुन पूरे मनसे शरणमें आ चुका है, और यह वेदान्तका ऐसा रहस्य है जिसे भगवान्‌के सिवा कोई पूरा नहीं समझा सकता। रहस्य इसलिये नहीं कि छिपाना है; इसलिये कि बिना भरोसेके यह समझमें नहीं उतरता।",
+    "en": "The Lord is not starting a new religion; he puts what was lost back into our hands. But why Arjuna? Two words give the reason: devotee and friend. A devotee listens, a friend asks freely, and this knowledge needs both. Rāmānuja adds that Arjuna has taken refuge with his whole heart, and that this is a secret of the Vedānta which no one but the Lord can fully explain. It is a secret not because it must be hidden, but because without trust it does not sink in.",
+    "facts": [
+     {
+      "fact": "Arjuna is told the ancient yoga because he is a devotee and a friend",
+      "type": "scripture",
+      "source": "bhagavad-gita 4.3",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: Arjuna has taken refuge with his whole being; this is the most secret knowledge of the Vedānta, which no one else can fully explain",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 4.3 (English translation, https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
+      "check": null
+     },
+     {
+      "fact": "Arjuna: I am your disciple; teach me, for I have taken refuge in you",
+      "type": "scripture",
+      "source": "bhagavad-gita 2.7",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.4": [
+   {
+    "hi": "सखा सीधा सवाल पूछता है: आप तो मेरे समयके हैं, फिर सूर्यको कैसे सिखाया? रामानुजाचार्यके अनुसार अर्जुन जानता है कि ये परमेश्वर हैं, फिर भी अनजान बनकर पूछता है, ताकि बात खुल जाय: भगवान्‌का जन्म क्या हमारे जन्म-जैसा है? सच्चा है या दिखावा? किसलिये होता है? इसी एक प्रश्नसे अवतारका सारा उपदेश निकलता है।",
+    "en": "A friend asks straight out: you are of my own time, so how did you teach the Sun? In Rāmānuja's reading Arjuna knows that this is the Supreme Lord, yet asks as if he did not, so that the matter may be opened. Is the Lord's birth like ours? Is it real or a show? What is it for? The whole teaching on the avatāra comes out of this one question.",
+    "facts": [
+     {
+      "fact": "Rāmānuja: Arjuna knows Kṛṣṇa is the Supreme Lord but asks as if he did not: is his birth like others', real or illusory, and for what purpose?",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 4.4 (English translation, https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.5": [
+   {
+    "hi": "उत्तर चौंकाता है: केवल मेरे नहीं, तुम्हारे भी अनेक जन्म हुए। अन्तर गिनतीका नहीं, जाननेका है। शंकराचार्यके अनुसार अर्जुनका ज्ञान पुण्य और पापसे रुका हुआ है; भगवान्‌का ज्ञान सदा खुला है। रामानुजाचार्य “तुम्हारे भी” पर ध्यान देते हैं: जैसे अर्जुनके जन्म सच्चे हैं, वैसे ही भगवान्‌के भी। मध्वाचार्यकी परम्परा इसमें यह देखती है कि भगवान् और जीव दो हैं: एक सब जानता है, दूसरा नहीं।",
+    "en": "The answer surprises: not only I, you too have had many births. The difference lies not in the number but in the knowing. Arjuna's understanding, says Śaṅkara, is blocked by his merit and sin; the Lord's is always open. Rāmānuja takes note of the words “of yours as well”: as Arjuna's births are real, so are the Lord's. Madhva's tradition sees here that the Lord and the soul are two: one knows all, the other does not.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: Arjuna does not know because his understanding is obstructed by righteousness and unrighteousness; the Lord is eternal, pure, enlightened and free",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 4.5 (English translation, https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_4.php)",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: “so is it with you” shows that the Lord's births are as real as Arjuna's",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 4.5 (English translation, https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: the Lord knows all his births and Arjuna does not, which shows that the Lord and the soul are distinct",
+      "type": "commentary",
+      "source": "S. Subba Rau, The Bhagavad-Gita … according to Sri Madhwacharya's Bhashyas (1906), on 4.5, reproduced at https://madhwabrahmanas.blogspot.com/2010/09",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.6": [
+   {
+    "hi": "हम जन्म लेते हैं, क्योंकि पुराने कर्म ले आते हैं; इसमें हमसे पूछा नहीं जाता। भगवान् कहते हैं: मैं आता हूँ, लाया नहीं जाता। पर वह जन्म कैसा है? शंकराचार्य: वे अजन्मा ही रहते हैं; जन्मे-से दीखते हैं, सचमुच जन्मते नहीं। रामानुजाचार्य: जन्म सच्चा है; अपनी इच्छासे वे सचमुच आते हैं और उनकी ईश्वरता जरा भी नहीं घटती। मध्वाचार्य: वे अपनी इच्छा और ज्ञानसे प्रकट होते हैं; अपने ऊपर डाले परदेके कारण लोग उनके शरीरको नाशवान् मान लेते हैं। तीनोंके लिये आनेवाला वही है, जो कभी बदलता नहीं।",
+    "en": "We are born because old actions bring us; no one asks us. The Lord says: I come, I am not brought. But what kind of birth is it? Śaṅkara: he stays unborn; he is seen as if born, and is not truly born. Rāmānuja: the birth is real; by his own will he truly comes, and his lordship is not lessened at all. Madhva: he shows himself by his own will and wisdom; because of the veil he puts round himself, people take his body to be perishable. For all three, the one who comes is the one who never changes.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: though unborn, the Lord appears as though embodied and born, through his own māyā, not as an ordinary man is born",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 4.6 (English translation, https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_4.php)",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: he is born by his own free will, without giving up his lordship or imperishability; the birth is not an illusion",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 4.6 (English translation, https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: ātmamāyā is his own will and wisdom; he surrounds himself with material darkness under his control, so that people mistake him for one born with a perishable body",
+      "type": "commentary",
+      "source": "S. Subba Rau, The Bhagavad-Gita … according to Sri Madhwacharya's Bhashyas (1906), on 4.6, reproduced at https://madhwabrahmanas.blogspot.com/2010/09",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.7": [
+   {
+    "hi": "“जब-जब” — कोई तिथि नहीं दी गयी, एक शर्त दी गयी है। धर्म यहाँ वह आधार है जिसपर लोगोंका साथ जीना टिका है; शंकराचार्यके अनुसार उसीसे सुख-समृद्धि भी मिलती है और मोक्ष भी। वह थोड़ा झुके, तो लोग सँभाल लेते हैं। जब अधर्म सिर उठा ले और लोगोंसे न सँभले, तब भगवान् स्वयं आते हैं। रामानुजाचार्य कहते हैं कि उनके आनेका कोई बँधा समय नहीं; वे अपनी इच्छासे आते हैं। मध्वाचार्यकी परम्पराके अनुसार उनका अपना कोई प्रयोजन नहीं; प्रयोजन जगत्‌का है।",
+    "en": "“Whenever”: no date is given, only a condition. Dharma here is the ground on which people's life together rests; from it, says Śaṅkara, come both well-being and liberation. If it leans a little, people set it right. When adharma raises its head and is past their strength, the Lord himself comes. There is no fixed time for it, says Rāmānuja; he comes by his own will. In Madhva's tradition he has no purpose of his own in coming; the need is the world's.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: dharma is the duties of the varṇas and stages of life, which lead to prosperity and liberation",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 4.7 (English translation, https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_4.php)",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: there is no restriction on the time of his birth; he comes by his own will whenever dharma declines and adharma rises",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 4.7 (English translation, https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: his appearance serves to establish righteousness, though he has no purpose of his own",
+      "type": "commentary",
+      "source": "S. Subba Rau, The Bhagavad-Gita … according to Sri Madhwacharya's Bhashyas (1906), on 4.7, reproduced at https://madhwabrahmanas.blogspot.com/2010/09",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.8": [
+   {
+    "hi": "तीन काम गिनाये गये हैं: बचाना, मिटाना, टिकाना। पर क्या सर्वशक्तिमान् यह सब दूरसे नहीं कर सकते? मध्वाचार्यकी परम्परा मानती है कि कर सकते हैं; वे विवश होकर नहीं, अपने आनन्द और दयासे आते हैं। रामानुजाचार्यका उत्तर कोमल है: “साधु” वे हैं जिन्हें उनके दर्शन बिना एक क्षण भी कल्प-सा लगता है। उन्हें दीखने, उनसे बोलने, उनके बीच रहनेके लिये वे आते हैं; दुष्टोंका नाश तो साथमें हो जाता है। शंकराचार्य तीनोंको सीधा लेते हैं: सन्मार्गपर चलनेवालोंकी रक्षा, पाप करनेवालोंका नाश और धर्मकी दृढ़ स्थापना, हर युगमें।",
+    "en": "Three works are named: to save, to remove, to make firm. But could the Almighty not do all this from afar? He could, Madhva's tradition grants; he comes not from need but from joy and mercy. Rāmānuja's answer is tender: the “good” are those for whom even a moment without the sight of him is like an age. He comes to be seen by them, to speak with them, to live among them; the end of the wicked comes along with it. Śaṅkara takes the three as they stand: guarding those on the right path, ending those who do evil, and setting dharma firm, in every age.",
+    "facts": [
+     {
+      "fact": "Madhva: God could protect the righteous without appearing; he comes out of supreme joy and mercy, not necessity",
+      "type": "commentary",
+      "source": "S. Subba Rau, The Bhagavad-Gita … according to Sri Madhwacharya's Bhashyas (1906), on 4.8, reproduced at https://madhwabrahmanas.blogspot.com/2010/09",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: the good are devotees who cannot bear separation from him, to whom it feels like thousands of aeons; he comes so that they may see him and speak with him; destroying the wicked is secondary",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 4.8 (English translation, https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: he is born in every age to protect the pious, destroy evildoers and firmly establish dharma",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 4.8 (English translation, https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_4.php)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.9": [
+   {
+    "hi": "भगवान् जन्म लेते हैं; जो इस जन्मको ठीक समझ ले, उसका अपना जन्म रुक जाता है। केवल कथा जान लेना काफी नहीं; “तत्त्वसे” जानना है कि वे कर्मसे बँधकर नहीं आये और करके भी नहीं बँधे। रामानुजाचार्यके अनुसार यह समझ शरणमें आनेकी सब रुकावटें हटा देती है, और भक्त इसी जीवनमें उनसे प्रेम करके उन्हें पा लेता है। मध्वाचार्य “तत्त्वसे” पर रुकते हैं: अधूरा जानना नहीं छुड़ाता; मुक्ति उनकी सर्वोच्चता जाननेसे है।",
+    "en": "The Lord takes birth, and whoever understands that birth rightly has no more births of his own. To know the story is not enough; one must know “in truth” that he did not come bound by action, and is not bound by what he does. This understanding, says Rāmānuja, clears away all that keeps a person from taking refuge, and the devotee, loving him, reaches him in this very life. Madhva stops at “in truth”: half knowledge does not free; freedom lies in knowing the Lord to be supreme.",
+    "facts": [
+     {
+      "fact": "Rāmānuja: his birth is not caused by karma and does not bind; knowing this removes the obstacles to taking refuge, and in this very life one comes to love, meditate on and reach him",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 4.9 (English translation, https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: tattvataḥ shows that the knowledge must be complete; merely knowing his birth or deeds does not free, knowing his supremacy does",
+      "type": "commentary",
+      "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya on 4.9 (English translation, https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_128)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.10": [
+   {
+    "hi": "कोई अकेला पहला यात्री नहीं है; बहुत लोग इस राहसे पहुँच चुके हैं। राग, भय और क्रोध एक ही जड़से निकलते हैं: जिसे चाहा, उसके छिननेका डर, और छीननेवालेपर क्रोध। वह जड़ कटी, तो मन भगवान्‌में लग सकता है। “ज्ञानरूप तप” क्यों? शंकराचार्यके अनुसार जाननेमें टिके रहना ही तप है; उसे और किसी तपका सहारा नहीं चाहिये। रामानुजाचार्यके लिये वह ज्ञान उनके जन्म और कर्मका रहस्य है। मध्वाचार्यके लिये “तन्मय” वह है, जिसे हर ओर भगवान् ही दीखते हैं।",
+    "en": "No one is the first on this road; many have reached the end of it. Attachment, fear and anger grow from one root: we fear to lose what we want, and are angry with whoever takes it. When the root is cut, the mind is free to rest in the Lord. Why “the austerity of knowledge”? For Śaṅkara, to stand firm in knowing is itself the austerity, and it leans on no other. For Rāmānuja that knowledge is the secret of the Lord's birth and deeds. For Madhva the one “absorbed in me” is he who sees nothing but the Lord on every side.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: knowledge itself is the austerity; steadfastness in it depends on no other austerity",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 4.10 (English translation, https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_4.php)",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: the austerity of knowledge is knowing the truth of his manifestation and deeds",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 4.10 (English translation, https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: manmaya means abiding firmly in the Lord, seeing nothing but him in every direction",
+      "type": "commentary",
+      "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya on 4.10 (English translation, https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_128)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.11": [
+   {
+    "hi": "क्या भगवान् पक्षपात करते हैं, किसीको मोक्ष देते हैं और किसीको केवल धन? शंकराचार्य कहते हैं, नहीं; जो माँगने आया है, वही मिलता है। फल चाहनेवालेको फल, जाननेकी इच्छावालेको ज्ञान, मुक्ति चाहनेवालेको मुक्ति; देनेमें राग-द्वेष नहीं। रामानुजाचार्य इसे रूपपर ले जाते हैं: भक्त जिस रूपमें उन्हें चाहता है, उसी रूपमें वे अपनेको दिखाते हैं। मध्वाचार्यकी परम्परामें यह देना हरेककी इच्छा और योग्यताके अनुसार है। सीढ़ियाँ अनेक हैं; चढ़नेवाले सब उन्हींकी ओर जाते हैं।",
+    "en": "Does the Lord take sides, giving one person freedom and another only wealth? No, says Śaṅkara; each receives what he came for. Those who want results get results, those who want to know get knowledge, those who want freedom get freedom, and there is no favour or dislike in the giving. Rāmānuja applies it to form: in whatever form a devotee longs for him, in that form he shows himself. In Madhva's tradition he gives according to each one's wish and capacity. The stairs are many; all who climb are going towards him.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: seekers of fruits receive fruits, seekers of knowledge knowledge, seekers of liberation liberation; he acts without love or aversion",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 4.11 (English translation, https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_4.php)",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: he reveals himself in the form each seeker chooses",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 4.11 (English translation, https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: he serves people according to their wish and capacity",
+      "type": "commentary",
+      "source": "S. Subba Rau, The Bhagavad-Gita … according to Sri Madhwacharya's Bhashyas (1906), on 4.11, reproduced at https://madhwabrahmanas.blogspot.com/2010/09",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.12": [
+   {
+    "hi": "यदि भगवान् सब कुछ दे सकते हैं, तो लोग उन्हींसे मुक्ति क्यों नहीं माँगते? क्योंकि छोटा फल जल्दी मिलता है। वैदिक यज्ञमें अलग-अलग देवताओंको आहुति देकर वर्षा, सन्तान, पशु और अन्न माँगा जाता था; मुक्तिमें समय लगता है और चाह छोड़नी पड़ती है। शंकराचार्य यहाँ बृहदारण्यकका वचन याद करते हैं: जो देवताको अपनेसे अलग मानकर पूजता है, वह देवताओंके लिये पशु-जैसा है। रामानुजाचार्य और मध्वाचार्य कहते हैं कि उन देवताओंके भीतर भी वही भगवान् हैं, जो आहुति ग्रहण करते हैं; पूजनेवाला यह नहीं जानता।",
+    "en": "If the Lord can give everything, why do people not ask him for freedom itself? Because small results come fast. In the Vedic sacrifice offerings were made to one god or another for rain, children, cattle and food; freedom takes time, and asks us to let go of wanting. Śaṅkara recalls the Bṛhadāraṇyaka here: whoever worships a god as other than himself is like a beast of burden to the gods. Rāmānuja and Madhva say that within those gods too it is the one Lord who receives the offering; the worshipper does not know it.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: success from action comes quickly in the human world; he cites Bṛhadāraṇyaka 1.4.10, that one who worships another deity is like an animal to the gods",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 4.12 (English translation, https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_4.php)",
+      "check": null
+     },
+     {
+      "fact": "One who worships another deity, thinking “he is one, I am another”, does not know; he is like an animal to the gods",
+      "type": "scripture",
+      "source": "brihadaranyaka-upanishad 1.4.10",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: he is the Self of Indra and the other gods and the true receiver of offerings; sons, cattle and food come quickly from rites, and few seek liberation",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 4.12 (English translation, https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: those who want quick results worship other gods without seeing that the Lord dwells in them and accepts all acts",
+      "type": "commentary",
+      "source": "S. Subba Rau, The Bhagavad-Gita … according to Sri Madhwacharya's Bhashyas (1906), on 4.12, reproduced at https://madhwabrahmanas.blogspot.com/2010/09",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.13": [
+   {
+    "hi": "समाजको पुराने समयमें चार वर्गोंमें देखा गया: विद्यावाले, रक्षा करनेवाले, खेती-व्यापार करनेवाले और सेवा करनेवाले। श्लोक इस भेदका आधार गुण और कर्म बताता है। शंकराचार्य हर वर्गमें सत्त्व, रज और तमका अलग मेल देखते हैं; मध्वाचार्य भेदको जीवके स्वभावसे मानते हैं, और कहते हैं कि भक्ति चारों वर्णोंमें जागती है। पर रचनेवाला होकर भी अकर्ता कैसे? शंकराचार्य: कर्तापन मायाकी दृष्टिसे है, परमार्थमें नहीं। रामानुजाचार्य: वे सारे जगत्‌को रचते और समेटते हैं, फिर भी अकर्ता और अविकारी रहते हैं। मध्वाचार्य: वे स्वतन्त्र हैं; उनसे कुछ करानेवाला, उनका कोई कर्ता नहीं।",
+    "en": "Society in old times was seen in four groups: those of learning, those who protect, those who farm and trade, and those who serve. The verse rests this division on guṇas and actions. Śaṅkara finds a different mix of sattva, rajas and tamas in each; Madhva traces the difference to the soul's own nature, and says devotion awakens in all four. But how can the maker be no doer? Śaṅkara: he is the doer from the standpoint of māyā, not in the highest truth. Rāmānuja: he brings forth the whole universe and draws it back, and yet stays a non-doer, unchanged. Madhva: he is independent; no one stands behind him as his maker or makes him act.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the four varṇas differ in their mixture of sattva, rajas and tamas, with duties to match; the Lord is the agent only from the standpoint of māyā, in truth a changeless non-agent",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 4.13 (English translation, https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_4.php)",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: he projects, sustains and withdraws the whole universe, the fourfold order being one instance, and yet is a non-agent and immutable",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 4.13 (English translation, https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: the order follows sattva, rajas and tamas; devotion arises among all four; the Lord is called non-doer because he is independent and has no other maker",
+      "type": "commentary",
+      "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya on 4.13 (English translation, https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_131)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: the varṇa differences go back to the soul's innate nature",
+      "type": "commentary",
+      "source": "S. Subba Rau, The Bhagavad-Gita … according to Sri Madhwacharya's Bhashyas (1906), on 4.13, reproduced at https://madhwabrahmanas.blogspot.com/2010/09",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.14": [
+   {
+    "hi": "कर्म चिपकता है दो गोंदसे: “मैंने किया” और “मुझे इसका फल चाहिये”। भगवान्‌में दोनों नहीं, इसलिये जगत् चलाकर भी वे अछूते हैं। शंकराचार्य कहते हैं कि जो यह पहचान ले और स्वयं भी कर्तापन छोड़ दे, उसे भी कर्म नहीं बाँधते। फिर जगत्‌में इतनी विषमता क्यों? रामानुजाचार्यके अनुसार ऊँच-नीच भगवान्‌की इच्छासे नहीं, हर जीवके अपने कर्मसे है। मध्वाचार्य जोड़ते हैं कि भगवान् लोगोंका भला चाहते अवश्य हैं, पर वह हमारी-जैसी लालसा नहीं।",
+    "en": "Action sticks to us with two kinds of glue: “I did it”, and “I want its fruit”. The Lord has neither, so he runs the world and stays untouched. Whoever sees this, says Śaṅkara, and lets go of doership in himself, is not bound by actions either. Why then is the world so unequal? High and low, Rāmānuja answers, come from each soul's own actions, not from the Lord's will. Madhva adds that the Lord does wish people well, but that is not a craving like ours.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: actions do not taint the Lord because he has no sense of “I” as doer and no craving for results; one who knows this is not bound",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 4.14 (English translation, https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_4.php)",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: the differences among beings come from their own karma, not from him; he is free of partiality and cruelty",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 4.14 (English translation, https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: he has desire for the good of people, but not craving as humans have",
+      "type": "commentary",
+      "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya on 4.14 (English translation, https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_132)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.15": [
+   {
+    "hi": "यह समझ काम छोड़नेका बहाना नहीं बनती। पुराने साधक भी यही जानते थे और काम करते रहे। शंकराचार्य दोनों तरहके मनुष्यके लिये कारण देते हैं: जिसे अभी आत्मज्ञान नहीं, वह मनकी शुद्धिके लिये काम करे; जिसे है, वह इसलिये कि उसे देखकर दूसरे राह न छोड़ दें। अर्जुनको कोई अनोखी बात नहीं कही जा रही; वह एक लम्बी पंक्तिमें खड़ा हो रहा है।",
+    "en": "This understanding is no excuse to stop working. The seekers of old knew it too, and went on acting. Śaṅkara gives a reason for each kind of person: one who does not yet know the Self should act to purify the mind; one who does, so that others who watch him may not lose their way. Nothing strange is being asked of Arjuna; he is taking his place in a long line.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: one without self-knowledge should act for purification, one with it to keep people from going astray, as Janaka and others did",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 4.15 (English translation, https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_4.php)",
+      "check": null
+     },
+     {
+      "fact": "The ancient seekers knew this and still acted",
+      "type": "scripture",
+      "source": "bhagavad-gita 4.15",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.16": [
+   {
+    "hi": "लगता है कि यह तो सब जानते हैं: हिलना-डुलना कर्म है, चुप बैठना अकर्म। शंकराचार्य यही सीधी समझ सामने रखकर कहते हैं कि इतनेसे काम नहीं चलता; इसमें बुद्धिमान् भी चूके हैं। बाहरसे शान्त मनुष्य भीतर दौड़ रहा हो सकता है। बात केवल समझनेकी नहीं, छूटनेकी है: “अशुभ” यहाँ जन्म-मरणका चक्र है। रामानुजाचार्यके अनुसार जानना इसलिये है कि वैसा किया जाय।",
+    "en": "It seems everyone knows this: moving about is action, sitting still is inaction. Śaṅkara sets out just this simple view and says it will not do; even clear minds have gone wrong here. A man who is quiet outside may be racing within. More is at stake than understanding: the “evil” here is the round of birth and death. One knows this action, says Rāmānuja, in order to do it.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: action is not simply bodily movement and inaction sitting still; even the wise are confused; evil means transmigration",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 4.16 (English translation, https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_4.php)",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: knowing the action leads to its performance, which frees from saṃsāra",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 4.16 (English translation, https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.17": [
+   {
+    "hi": "तीन बातें अलग करनी हैं, क्योंकि तीनों एक-दूसरेका रूप ले लेती हैं। शंकराचार्य: शास्त्रका बताया काम, उसका मना किया काम, और न करना। रामानुजाचार्य इन्हें साधनापर लगाते हैं: कर्म वह जो मुक्तिकी ओर ले जाय; विकर्म उसीके अनेक रूप, नित्य, नैमित्तिक और कामनावाले; अकर्म आत्माका ज्ञान। उनके अनुसार अनेक फलोंमें न उलझकर एक लक्ष्य, मोक्ष, रखना है। मध्वाचार्यके अनुसार भगवान्‌को जाने बिना यह पहचान होती ही नहीं, क्योंकि तीनों उन्हींसे निकलते हैं।",
+    "en": "Three things must be told apart, because each can look like the others. For Śaṅkara they are what scripture enjoins, what it forbids, and not acting. Rāmānuja applies them to practice: action is what leads to freedom; vikarma is its many forms, the daily rites, the occasional ones, and those done for a desire; inaction is knowledge of the self. One should not get lost in the many results, he says, but keep the one aim, liberation. For Madhva they cannot be told apart without knowing the Lord, since all three come from him.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: karma is enjoined action, vikarma prohibited action, akarma inaction; their true nature is hard to grasp",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 4.17 (English translation, https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_4.php)",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: karma is action leading to liberation, vikarma the varied obligatory, periodic and desiderative rites, akarma knowledge of the self; the diversity of results is to be given up for liberation",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 4.17 (English translation, https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: without knowing the Lord, from whom action comes, one cannot tell action, improper action and non-action apart",
+      "type": "commentary",
+      "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya on 4.17 (English translation, https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_133)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: karma, vikarma and akarma all proceed from the Lord",
+      "type": "commentary",
+      "source": "S. Subba Rau, The Bhagavad-Gita … according to Sri Madhwacharya's Bhashyas (1906), on 4.17, reproduced at https://madhwabrahmanas.blogspot.com/2010/09",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.18": [
+   {
+    "hi": "चलती नावसे देखो, तो किनारेके पेड़ चलते दीखते हैं। शंकराचार्य कहते हैं कि ऐसे ही देहका काम हम आत्मापर चढ़ा देते हैं; आत्मा कुछ नहीं करता। यह कर्ममें अकर्म है। और “मैं चुपचाप सुखसे बैठा हूँ” — इस “मैं” में अकर्मके भीतर भी कर्म है। रामानुजाचार्यके लिये अकर्म आत्मज्ञान है: काम करते हुए आत्माका ध्यान बना रहे, तो वही काम ज्ञान है, और वह ज्ञान भी कामके भीतर ही है। मध्वाचार्यके लिये स्वतन्त्र करनेवाले एक विष्णु हैं: जीव करता दीखे तब भी असलमें वे करते हैं, और जीव चुप हो तब भी उनका काम चलता रहता है। तीनों पूछते हैं: करनेवाला कौन है?",
+    "en": "From a moving boat the trees on the bank seem to move. In the same way, says Śaṅkara, we lay the body's work upon the Self, which does nothing. That is inaction in action. And in “I am sitting here quietly and happily”, that “I” is action within inaction. For Rāmānuja inaction is knowledge of the self: with the self kept in mind, the work itself is knowledge, and the knowledge lives within the work. For Madhva the one independent doer is Viṣṇu: when the soul seems to act it is really he who acts, and when the soul is still his work goes on. All three ask: who is the doer?",
+    "facts": [
+     {
+      "fact": "Śaṅkara: bodily action is superimposed on the actionless Self, as trees on the bank seem to move from a boat; “I sit quietly and happily” is itself egoism, action seen in inaction",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 4.18 (English translation, https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_4.php)",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: akarma is self-knowledge; work done with the self in mind is itself a form of knowledge, and that knowledge is part of karma-yoga",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 4.18 (English translation, https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: non-action belongs to Viṣṇu, who is independent and the performer of all actions; action belongs to the dependent jīva, who takes himself to be the doer",
+      "type": "commentary",
+      "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya on 4.18 (English translation, https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_135)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: the wise see the Lord as the only independent agent, ceaselessly active whether or not the soul seems active",
+      "type": "commentary",
+      "source": "S. Subba Rau, The Bhagavad-Gita … according to Sri Madhwacharya's Bhashyas (1906), on 4.18, reproduced at https://madhwabrahmanas.blogspot.com/2010/09",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.19": [
+   {
+    "hi": "आग बीजको जला दे, तो वह बोया जानेपर भी नहीं उगता; ज्ञानसे छुआ कर्म भी ऐसा ही है, होता है पर बाँधता नहीं। चाह अचानक नहीं आती; पहले मन संकल्प करता है, “यह मिल जाय तो अच्छा हो”। शंकराचार्य संकल्पको चाहका कारण कहते हैं, इसलिये जड़ वहीं काटनी है। रामानुजाचार्यके लिये संकल्प वह भूल है, जिसमें मनुष्य देहको ही अपना आपा मान लेता है। मध्वाचार्यके लिये वह ज्ञान यह है कि करनेवाले एकमात्र भगवान् हैं।",
+    "en": "A seed touched by fire does not sprout even when sown; action touched by knowledge is like that: it happens, but does not bind. Desire does not come all at once. First the mind imagines, “how good if I had this”. Śaṅkara calls this imagining the cause of desire, so the root is to be cut there. For Rāmānuja it is the mistake of taking the body to be oneself. For Madhva the knowledge that burns is that the Lord alone is the true doer.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: saṅkalpa is the cause of desire; for the wise, action burnt by the fire of knowledge becomes inaction",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 4.19 (English translation, https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_4.php)",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: saṅkalpa is the mistaken identification of the self with the body and prakṛti; past karma is burnt by the fire of realisation",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 4.19 (English translation, https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: the karma is burnt by the knowledge that the Lord is the absolute doer",
+      "type": "commentary",
+      "source": "S. Subba Rau, The Bhagavad-Gita … according to Sri Madhwacharya's Bhashyas (1906), on 4.19, reproduced at https://madhwabrahmanas.blogspot.com/2010/09",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.20": [
+   {
+    "hi": "हाथ काममें लगे हैं, फिर भी “कुछ नहीं करता”, क्योंकि भीतर कोई हिसाब नहीं चल रहा। आश्रय वह सहारा है, जिसके बिना लगता है कि मैं खड़ा नहीं रह सकूँगा। शंकराचार्यके अनुसार ज्ञानीने उस आत्माको जान लिया है, जो कुछ नहीं करता; वह केवल लोगोंके भलेके लिये करता है। रामानुजाचार्यके अनुसार उसका सहारा बदलनेवाली देह और दुनिया नहीं, आत्मा है। मध्वाचार्यका कहना अलग है: और किसीका आश्रय नहीं, क्योंकि वह भगवान्‌की शरणमें है।",
+    "en": "The hands are busy, and still he “does nothing”, for no accounts are being kept inside. What we depend on is the prop without which we feel we could not stand. The wise one, says Śaṅkara, has known the Self that does nothing; he acts only for the good of others. His support, says Rāmānuja, is not the changing body and world but the self. Madhva says it differently: he depends on no one else, because he is under the Lord's shelter.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the knower has realised the actionless Self, so his action is inaction; he acts for the sake of others",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 4.20 (English translation, https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_4.php)",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: independent means not relying on transient prakṛti, the body and the outer world",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 4.20 (English translation, https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: freedom from dependence means being under the shelter of the Lord",
+      "type": "commentary",
+      "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya on 4.20 (English translation, https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_136)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.21": [
+   {
+    "hi": "जिसने आशा और संग्रह दोनों छोड़ दिये, उसके काममें लेनेका भाव नहीं बचता; फिर पाप किसमें टिके? शंकराचार्यके लिये यह मुख्यतः संन्यासीकी बात है। वे चौंकानेवाली बात कहते हैं: मुक्ति चाहनेवालेके लिये पुण्य भी बन्धन है, इसलिये पुण्य और पाप दोनों उसे नहीं छूते। “केवल” का अर्थ है बिना “मैं करता हूँ” के। रामानुजाचार्य इसे कर्मयोगीकी बात मानते हैं: मन आत्मापर लगा हो और शरीर काम करे, तो अलगसे ज्ञानयोगके बिना भी वह आत्माको पा लेता है।",
+    "en": "When a man has let go of both expecting and hoarding, there is no grasping left in what he does; where then could sin settle? Śaṅkara has the renouncer chiefly in view. He says a startling thing: for one who wants freedom even merit is a bond, so neither merit nor sin touches this man. “Only” means without “I am doing it”. Rāmānuja takes it of the person in the yoga of action: if the mind is set on the self while the body works, he finds the self even without a separate path of knowledge.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: for a seeker of liberation even righteousness binds and so counts as evil; “only” means without the sense “I do”; the action is for the maintenance of the body",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 4.21 (English translation, https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_4.php)",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: with the self as his chief concern and the body at work, the karma-yogī reaches self-realisation without a separate practice of jñāna-yoga",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 4.21 (English translation, https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.22": [
+   {
+    "hi": "माँगा नहीं, मिल गया; नहीं मिला, तो भी ठीक। शंकराचार्य यहाँ भिक्षापर जीनेवाले संन्यासीको देखते हैं: लोग कहते हैं कि वह माँगता और खाता है, पर वह स्वयं जानता है कि गुण गुणोंमें बरत रहे हैं। रामानुजाचार्य युद्धकी भाषा रखते हैं: जीत हो या हार, मन वही रहे। और ईर्ष्या क्यों नहीं? क्योंकि वह अपने दुःखका कारण अपने ही कर्मको मानता है, किसी दूसरेको नहीं।",
+    "en": "It came without asking: good. It did not come: that too is well. Śaṅkara sees here the monk who lives on alms. People say he begs and eats, but he himself knows that the guṇas are acting among the guṇas. Rāmānuja keeps to the language of war: in victory or defeat the mind stays the same. And why is he free of envy? Because he holds his own past actions, and no one else, to be the cause of his pain.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: he is the mendicant living on what comes unasked; others call him a doer, but he knows that guṇas act on guṇas (Gītā 3.28)",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 4.22 (English translation, https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_4.php)",
+      "check": null
+     },
+     {
+      "fact": "The guṇas act among the guṇas",
+      "type": "scripture",
+      "source": "bhagavad-gita 3.28",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: he is balanced in success such as victory in war and in defeat; seeing his own karma as the cause of his suffering, he bears no ill will",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 4.22 (English translation, https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.23": [
+   {
+    "hi": "नदी समुद्रमें मिलकर अलग नहीं बचती; “विलीन हो जाता है” कुछ ऐसा ही है। काम यहाँ अपने लिये नहीं, अर्पणके लिये है, और जो अपने लिये रखा ही नहीं, उसका हिसाब किसके नाम चढ़े? शंकराचार्यके अनुसार कर्म अपने फलसमेत मिट जाता है। रामानुजाचार्यके अनुसार पहलेका जमा कर्म भी पूरा घुल जाता है, क्योंकि वह केवल भगवान्‌की प्रसन्नताके लिये करता है। यहींसे यज्ञका अर्थ फैलने लगता है; आगेके श्लोक जीवनके हर कामको यज्ञ बनाते हैं।",
+    "en": "A river that has met the sea is no longer separate; “melts away” is something like that. Work here is done as an offering, not for oneself, and if nothing was kept for oneself, in whose name could it be entered? The action vanishes together with its result, says Śaṅkara. Even action stored up from before is wholly dissolved, says Rāmānuja, for he works only to please the Lord. From here the meaning of sacrifice begins to widen; the verses that follow make an offering of every part of life.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: samagra means totally, together with its result",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 4.23 (English translation, https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_4.php)",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: he works only to please the Divine, and accumulated karma is dissolved without residue",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 4.23 (English translation, https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
+      "check": null
+     },
+     {
+      "fact": "The next verses name many kinds of sacrifice",
+      "type": "scripture",
+      "source": "bhagavad-gita 4.24–4.30",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.24": [
+   {
+    "hi": "यज्ञमें कितने अलग-अलग हिस्से होते हैं: करछुल, घी, आग, देनेवाला, फल। श्लोक एक-एकको छूकर कहता है: यह ब्रह्म है। शंकराचार्य: जैसे सीपको चाँदी समझनेवाला सचाई जाननेपर सीप ही देखता है, वैसे ही ज्ञानीको इन सबमें ब्रह्म ही दीखता है; भेद मिटा, तो कर्म कर्म नहीं रहा। रामानुजाचार्य: ये सब सच्ची वस्तुएँ हैं, ब्रह्मसे निकली और ब्रह्मसे व्याप्त; ब्रह्म जीवका भी अन्तरात्मा है। यह ध्यान रखकर किया गया काम ही ज्ञान है। मध्वाचार्य यज्ञको ही भगवान् विष्णु कहते हैं, जिन्हें हर अर्पण पहुँचता है; उनके यहाँ पानेवाला जीव उनसे भिन्न ही रहता है।",
+    "en": "A sacrifice has so many separate parts: ladle, butter, fire, giver, result. The verse touches them one by one and says: this is Brahman. Śaṅkara: a man who took a shell for silver sees only shell once he knows; so the knower sees only Brahman in all these, and with the divisions gone the action is no longer action. Rāmānuja: these are all real things, come from Brahman and pervaded by Brahman, who is the inner Self of the soul too; work done with this in mind is itself knowledge. Madhva calls the sacrifice itself Lord Viṣṇu, to whom every offering goes; in his teaching the soul that reaches him remains distinct from him.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the knower sees ladle, oblation, fire, agent and result as Brahman alone, as what seemed silver is seen to be shell; without distinctions the act is inaction",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 4.24 (English translation, https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_4.php)",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: ladle, oblation, agent and fire are Brahman because they are effects of Brahman, their ground; Brahman is the Over-Self of the individual self; work so contemplated is itself knowledge",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 4.24 (English translation, https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: the sacrifice itself is Lord Viṣṇu, to whom all sacrifices go",
+      "type": "commentary",
+      "source": "Madhva's Gītā-bhāṣya on 4.25 (English translation, https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_139)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: the Lord and the soul are distinct",
+      "type": "commentary",
+      "source": "S. Subba Rau, The Bhagavad-Gita … according to Sri Madhwacharya's Bhashyas (1906), note on 4.5, reproduced at https://madhwabrahmanas.blogspot.com/2010/09",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.25": [
+   {
+    "hi": "अब यज्ञके अनेक रूप गिनाये जाते हैं, और पहले ही श्लोकमें दो छोर हैं: एक ओर देवताओंको आहुति, दूसरी ओर स्वयंको ही ब्रह्मकी आगमें सौंप देना। शंकराचार्यके अनुसार ब्रह्मको आग इसलिये कहा कि वह अज्ञानको जला देता है। रामानुजाचार्य दोनोंको विधिपूर्वक यज्ञ करनेवाले कर्मयोगी मानते हैं। मध्वाचार्यके लिये दोनोंमें पानेवाले एक विष्णु ही हैं; यज्ञ भी उन्हींका नाम है।",
+    "en": "Now the many forms of sacrifice are told, and the first verse already holds the two ends: on one side offerings to the gods, on the other giving oneself into the fire of Brahman. Brahman is called fire, says Śaṅkara, because it burns up ignorance. Rāmānuja takes both groups as people in the yoga of action who perform the actual rites. For Madhva the receiver in both is Viṣṇu alone, and sacrifice is his own name.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: Brahman is called fire because it burns ignorance, or because all merges in it",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 4.25 (English translation, https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_4.php)",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: these are people devoted to sacrifice and fire-offerings performed as duty",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 4.25 (English translation, https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: daiva means the Lord himself; yajña is Viṣṇu, and every sacrifice goes to him",
+      "type": "commentary",
+      "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya on 4.25 (English translation, https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_139)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.26": [
+   {
+    "hi": "यज्ञ अब वेदीसे उठकर शरीरमें आ गया। दो रास्ते हैं। कोई इन्द्रियको ही रोकता है; शंकराचार्य कहते हैं कि हर इन्द्रियका संयम एक अलग आग है। दूसरा सुनता और देखता है, पर वही जो शास्त्रने मना नहीं किया, और उसे अर्पण मानता है। रामानुजाचार्यके अनुसार दूसरा साधक विषयोंको तुच्छ जानकर उनकी पकड़ ढीली करता है। दूर रहना भी साधना है, और बीचमें रहकर न फँसना भी।",
+    "en": "Sacrifice has now moved from the altar into the body. There are two ways. One person holds the sense itself back; the restraint of each sense, says Śaṅkara, is a fire of its own. Another hears and sees, but only what scripture does not forbid, and treats it as an offering. In Rāmānuja's reading the second loosens the hold of things by seeing how little they are worth. To keep away is a practice; so is to live among things and not be caught.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: “fires” is plural because restraint applies to each sense; perceiving objects not prohibited by scripture is itself a sacrifice",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 4.26 (English translation, https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_4.php)",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: the first strive for restraint and avoid pleasing objects; the second prevent attachment by seeing the objects as worthless",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 4.26 (English translation, https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.27": [
+   {
+    "hi": "पिछले श्लोकमें एक-एक इन्द्रिय थी; यहाँ सब एक साथ हैं, और साँसका काम भी। आग अपने-आपको रोकनेकी है, पर वह जबरदस्तीसे नहीं, ज्ञानसे जलती है; दबाया हुआ मन फिर उछलता है, समझा हुआ शान्त होता है। शंकराचार्यके अनुसार वह विवेकका ज्ञान है। रामानुजाचार्यके अनुसार आत्माका चिन्तन करते-करते मन इन क्रियाओंसे चिपकना छोड़ देता है।",
+    "en": "The verse before took the senses one at a time; here all go in together, with the work of the breath too. The fire is self-restraint, yet it is lit by knowledge, not by force: a mind held down leaps up again, a mind that has understood grows calm. For Śaṅkara this is the knowledge that discerns. For Rāmānuja the mind stops clinging to these workings as it goes on contemplating the self.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: all activities of the senses and breath are offered into the fire of self-restraint, lit by discriminating knowledge",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 4.27 (English translation, https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_4.php)",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: by contemplating the self they keep the mind from clinging to the functions of the senses and breath",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 4.27 (English translation, https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.28": [
+   {
+    "hi": "जिसके पास जो है, वही उसकी आहुति है। किसीके पास धन है; रामानुजाचार्यके अनुसार वह ईमानदारीसे कमाया हुआ हो, और दान तथा हवनमें लगे। किसीका तप है, व्रत और उपवास। “योग” को वे यहाँ तीर्थयात्रा मानते हैं। किसीके पास पाठ और समझ है; शंकराचार्य दोनोंमें भेद करते हैं: वेदको विधिसे पढ़ना स्वाध्याय है, उसका अर्थ समझना ज्ञान। कोई छोटा नहीं ठहराया गया; निष्ठा सबमें एक-सी चाहिये।",
+    "en": "Whatever a person has, that is his offering. One has wealth; Rāmānuja says it should be honestly earned, and go into giving and the fire-offering. Another has austerity, vows and fasts. “Yoga” here he takes as going to holy places. Another has recitation and understanding, and Śaṅkara tells them apart: to recite the Veda by its rules is study, to grasp its meaning is knowledge. None is called small; the same firmness is asked of all.",
+    "facts": [
+     {
+      "fact": "Rāmānuja: the material sacrifice is honestly acquired wealth used in charity and fire-offerings; austerity is vows and fasts; yoga here is pilgrimage to holy places",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 4.28 (English translation, https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: study is reciting the Veda by rule, knowledge is understanding its meaning",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 4.28 (English translation, https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_4.php)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.29": [
+   {
+    "hi": "जिनके पास देनेको और कुछ नहीं, उनके पास साँस तो है। प्राणायामको यहाँ यज्ञ कहा गया है। शंकराचार्य इसके तीन भाग बताते हैं: पूरक, जिसमें बाहर जानेवाली साँस भीतर आनेवालीमें अर्पित होती है; रेचक, जिसमें भीतर आनेवाली बाहर जानेवालीमें; और कुम्भक, जिसमें दोनों ठहर जाती हैं। साँस और मन साथ चलते हैं; एक धीमी हो, तो दूसरा भी ठहरता है। मध्वाचार्यकी परम्परा कुम्भकको इसी एकाग्रताके लिये मानती है।",
+    "en": "Those who have nothing else to give still have their breath. The control of breath is here called a sacrifice. Śaṅkara names its three parts: pūraka, where the outgoing breath is offered into the incoming; recaka, where the incoming is offered into the outgoing; and kumbhaka, where both stand still. Breath and mind move together; when one slows, the other too comes to rest. Madhva's tradition sees kumbhaka as serving just this concentration.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: offering the outgoing breath into the incoming is pūraka, the incoming into the outgoing recaka, and holding both kumbhaka",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 4.29 (English translation, https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_4.php)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: this is kumbhaka, suspending the breath for concentration",
+      "type": "commentary",
+      "source": "S. Subba Rau, The Bhagavad-Gita … according to Sri Madhwacharya's Bhashyas (1906), on 4.29, reproduced at https://madhwabrahmanas.blogspot.com/2010/09",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.30": [
+   {
+    "hi": "थाली भी वेदी बन सकती है: नापकर खाना संयमका सबसे रोजका रूप है। शंकराचार्यके अनुसार जिस प्राणको साध लिया गया, बाकी प्राण उसीमें समा जाते हैं। फिर सारी सूचीपर एक मुहर लगती है: ये “सभी” यज्ञको जानते हैं। धन देनेवाला, उपवास करनेवाला, पाठ करनेवाला, साँस साधनेवाला — रास्ते अलग, पर अर्पण एक। रामानुजाचार्य इन सबको कर्मयोगके ही रूप मानते हैं, जिन्हें हर कोई अपनी शक्तिके अनुसार चुनता है।",
+    "en": "Even the plate can become an altar: eating by measure is the most everyday form of restraint. Whichever life-breath is mastered, says Śaṅkara, the others are merged into it. Then one seal is set on the whole list: “all these” know sacrifice. The giver of wealth, the one who fasts, the one who recites, the one who trains the breath: the ways differ, the offering is one. For Rāmānuja they are all forms of the yoga of action, each taken up according to one's strength.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: whichever vital force is controlled, the others are merged into it; all these know sacrifice and have their sins destroyed",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 4.30 (English translation, https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_4.php)",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: all these follow forms of karma-yoga according to ability, from material sacrifice up to breath control",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 4.30 (English translation, https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.31": [
+   {
+    "hi": "यज्ञका बचा हुआ अन्न अमृत क्यों है? क्योंकि वह पहले दिया गया, फिर लिया गया। जो पहले बाँटता है और बचेसे तृप्त होता है, उसका भोजन ही उसे ऊपर ले जाता है। शंकराचार्यके अनुसार मोक्ष चाहनेवाले इस तरह क्रमसे ब्रह्मतक पहुँचते हैं। जो केवल अपने लिये जीता है, उसका यहाँका जीवन भी नहीं बनता। रामानुजाचार्य “यह लोक” को धर्म, अर्थ और कामका क्षेत्र मानते हैं: जो इन्हें भी न साध सका, उसके लिये मोक्ष तो दूरकी बात है।",
+    "en": "Why is the food left over from sacrifice called nectar? Because it was given first and taken after. One who shares first, and is content with what remains, is raised by his very meal. Those who seek freedom, says Śaṅkara, reach Brahman in this way by stages. Someone who lives only for himself does not make a life even here. Rāmānuja reads “this world” as the field of dharma, wealth and pleasure: for one who cannot win even these, liberation is far indeed.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: those who eat the nectar left from sacrifice reach Brahman in due course, if they seek liberation; without sacrifice even this world is not theirs",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 4.31 (English translation, https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_4.php)",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: “this world” is the realm of dharma, artha and kāma; one who does no sacrifice does not gain even these, much less mokṣa",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 4.31 (English translation, https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.32": [
+   {
+    "hi": "इतने यज्ञ गिनाकर अब उनका मूल बताया जाता है: सब कर्मसे पैदा होते हैं। शंकराचार्यके अनुसार इसका अर्थ है कि वे शरीर, वाणी और मनके काम हैं, आत्माके नहीं; “मैं तो कुछ नहीं करता”, यह जानना छुड़ाता है। रामानुजाचार्यके अनुसार अर्थ यह है कि ये रोजके और समयपर आनेवाले कर्तव्योंपर टिके हैं, और उन्हें वैसे ही करना छुड़ाता है। मध्वाचार्यकी परम्परा अर्जुनसे कहती है: युद्ध छोड़कर ध्यानमें बैठना भी कर्म ही है, फिर अपना कर्तव्य क्यों छोड़ना?",
+    "en": "After so many sacrifices their root is told: all of them are born of action. For Śaṅkara this means that they are works of body, speech and mind, not of the Self; to know “I do nothing” is what frees. For Rāmānuja it means that they rest on the daily and occasional duties, and to do them in that way is what frees. Madhva's tradition turns to Arjuna: to leave the battle and sit in meditation is action too, so why give up the duty that is yours?",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the sacrifices are born of action, while the Self is actionless; knowing this one is freed",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 4.32 (English translation, https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_4.php)",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: “born of action” means arising from the daily and periodic rites; “knowing” means practising them as prescribed",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 4.32 (English translation, https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: even leaving the war for meditation is action, so Arjuna should not give up his ordained duty",
+      "type": "commentary",
+      "source": "S. Subba Rau, The Bhagavad-Gita … according to Sri Madhwacharya's Bhashyas (1906), on 4.32, reproduced at https://madhwabrahmanas.blogspot.com/2010/09",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.33": [
+   {
+    "hi": "घी जलकर चुक जाता है और उसका फल भी; समझ नहीं चुकती। इसलिये ज्ञानयज्ञ ऊँचा है। शंकराचार्यके अनुसार द्रव्यका यज्ञ फल पैदा करता है, ज्ञान केवल उसे दिखाता है जो पहलेसे है। वे छान्दोग्यके रैक्वकी कथासे जुएका चित्र लेते हैं: सबसे बड़ा दाँव जीत ले, तो छोटे दाँव उसीमें आ जाते हैं; वैसे ही सब भले काम ज्ञानमें समा जाते हैं। रामानुजाचार्य दोनोंको एक ही कर्मयोगके दो पक्ष मानते हैं: सामग्री और समझ। श्रेष्ठ समझ है, और सब कर्म उसीतक पहुँचाते हैं।",
+    "en": "The butter burns and is used up, and so is its reward; understanding is not used up. That is why the sacrifice of knowledge stands higher. A material sacrifice produces a result, says Śaṅkara; knowledge only shows what already is. From the story of Raikva in the Chāndogya he takes the picture of dice: when the highest throw wins, the lower throws go into it, and so all good actions go into knowledge. Rāmānuja sees two sides of the one yoga of action, the materials and the understanding. Understanding is the better, and all action leads up to it.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: material sacrifice produces results, knowledge reveals what is already accomplished; as the lower throws are included in the winning kṛta throw (Chāndogya 4.1.4), all good actions are included in knowledge",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 4.33 (English translation, https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_4.php)",
+      "check": null
+     },
+     {
+      "fact": "As the lower throws go to the winning kṛta, all the good people do comes to Raikva",
+      "type": "scripture",
+      "source": "chandogya-upanishad 4.1.4",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: karma-yoga has two sides, material and awareness; awareness is superior, and all rites end in wisdom",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 4.33 (English translation, https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.34": [
+   {
+    "hi": "तीनों बातें साथ चाहिये। झुकना, क्योंकि भरा हुआ घड़ा और नहीं लेता। पूछना, क्योंकि बिना पूछे माना हुआ अपना नहीं होता; शंकराचार्य प्रश्न भी बताते हैं: बन्धन क्या है, मुक्ति क्या, ज्ञान क्या, अज्ञान क्या? और सेवा, क्योंकि साथ रहनेसे वह मिलता है जो शब्दोंमें नहीं आता। गुरु भी केवल जानकार न हो; “तत्त्वको देखनेवाला” हो, तभी उसका उपदेश फलता है। रामानुजाचार्यके अनुसार ऐसे ज्ञानी शिष्यका आदर और सच्ची जिज्ञासा देखकर उसकी योग्यताके अनुसार सिखाते हैं।",
+    "en": "All three are needed together. Bowing, because a full jar takes in no more. Asking, because what is accepted without a question never becomes one's own; Śaṅkara even gives the questions: what is bondage, what is freedom, what is knowledge, what is ignorance? And service, because living near someone gives what words do not carry. The teacher too must be more than well read; he must have “seen the truth”, for only then does his teaching bear fruit. Such teachers, says Rāmānuja, see the pupil's respect and honest wish to know, and teach him as far as he is ready.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: inquiry is into bondage and liberation, knowledge and ignorance; only teachers who have realised the truth can impart it effectively",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 4.34 (English translation, https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_4.php)",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: seeing the student's respect and sincere questions, the wise teach according to his level",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 4.34 (English translation, https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.35": [
+   {
+    "hi": "अर्जुनका मोह था: “ये मेरे हैं, इन्हें कैसे मारूँ?” ज्ञान इस “मेरे” का घेरा तोड़ देता है और किसीको बाहर नहीं छोड़ता। कैसे? शंकराचार्य: सब प्राणी अपने ही आत्मामें और भगवान्‌में दीखते हैं, क्योंकि आत्मा और ईश्वर एक हैं। रामानुजाचार्य: देहका भेद हटा दो, तो सब आत्मा ज्ञानरूपमें एक-से हैं, और भगवान्‌से भी उनकी यही समानता है; एक-से, पर एक नहीं। मध्वाचार्य: “आत्मा” यहाँ वे भगवान् हैं, जो सबके भीतर बैठकर सबको चलाते हैं; सब प्राणी उन्हींमें हैं।",
+    "en": "Arjuna's delusion was: “these are mine, how can I kill them?” Knowledge breaks the circle of that “mine” and leaves no one outside it. How? Śaṅkara: all beings are seen in one's own Self and in the Lord, because the Self and the Lord are one. Rāmānuja: take away the difference of bodies, and all selves are alike in being pure awareness, and alike in this to the Lord too; alike, but not one and the same. Madhva: the “self” here is the Lord who sits within all and moves them; all beings are in him.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: one sees all beings in the Self and in the Lord, realising that the individual self and God are identical",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 4.35 (English translation, https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_4.php)",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: freed from prakṛti all selves are equal, being pure consciousness; seeing all in the Lord follows from their likeness to each other and to him",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 4.35 (English translation, https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: the Ātman in whom all beings are seen is the one who sits within all beings and actuates them",
+      "type": "commentary",
+      "source": "S. Subba Rau, The Bhagavad-Gita … according to Sri Madhwacharya's Bhashyas (1906), on 4.35, reproduced at https://madhwabrahmanas.blogspot.com/2010/09",
+      "check": null
+     },
+     {
+      "fact": "Arjuna laments that he would have to kill his own people",
+      "type": "scripture",
+      "source": "bhagavad-gita 1.28–1.37",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.36": [
+   {
+    "hi": "यहाँ किसीको पापी नहीं कहा जा रहा; सबसे बुरी दशा मानकर भी आशा दी जा रही है। पापका समुद्र कितना चौड़ा है, यह नहीं पूछा जाता; नाव है या नहीं, यह पूछा जाता है। एक-एक लहर गिनकर कोई पार नहीं जाता। शंकराचार्यके अनुसार मुक्ति चाहनेवालेके लिये पुण्य भी बन्धन है, इसलिये नाव दोनोंके पार ले जाती है। रामानुजाचार्यके लिये वह नाव आत्माके सच्चे स्वरूपका ज्ञान है।",
+    "en": "No one is being called a sinner here; even granting the very worst, hope is given. How wide the sea of sin may be is not asked, only whether there is a boat. Nobody gets across by counting the waves. For one who seeks freedom, says Śaṅkara, merit too is a bond, and so the raft carries him beyond both. For Rāmānuja the raft is knowledge of what the self truly is.",
+    "facts": [
+     {
+      "fact": "Even the worst of sinners crosses over by the raft of knowledge",
+      "type": "scripture",
+      "source": "bhagavad-gita 4.36",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: for a seeker of liberation even righteousness counts as evil",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 4.36 (English translation, https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_4.php)",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: the raft is knowledge of the true nature of the self",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 4.36 (English translation, https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.37": [
+   {
+    "hi": "नाव पापके पार ले जाती है; यह चित्र आगे जाता है: आग पीछे कुछ छोड़ती ही नहीं। पर ज्ञानीका शरीर ज्ञान होते ही गिर क्यों नहीं जाता? शंकराचार्य यहाँ एक सीमा बताते हैं। जो कर्म अभी फल देने नहीं लगे, पहलेके हों या आगेके, वे सब जल जाते हैं। जिन्होंने फल देना शुरू कर दिया, जिनसे यह शरीर चल रहा है, वे भोगनेसे ही पूरे होते हैं। और ज्ञान कर्मको ईंधनकी तरह सीधे नहीं जलाता; वह “मैं करनेवाला हूँ” की भूल मिटा देता है।",
+    "en": "A boat carries one past sin; this picture goes further, for fire leaves nothing behind. Why then does a knower's body not drop the moment he knows? Śaṅkara marks a limit here. Actions that have not yet begun to bear fruit, past or still to come, are all burnt. Those already bearing fruit, by which this body goes on, end only by being lived through. Nor does knowledge burn action directly, as fire burns wood; it removes the mistake “I am the doer”.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: knowledge makes actions powerless by destroying ignorance and agentship; it destroys actions not yet bearing fruit, past and later, while those already bearing fruit are exhausted through experience",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 4.37 (English translation, https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_4.php)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.38": [
+   {
+    "hi": "जल देहको धोता है, व्रत आदतको; ज्ञान उस भूलको धोता है जिससे सारा मैल आता है। पर वह किसीके देनेसे सीधे हाथमें नहीं आता। गुरुने सुना दिया, फिर भी उसे “स्वयं” पाना है, और समय लगता है। रामानुजाचार्यके अनुसार कर्मयोगका लम्बा अभ्यास होता रहे, तो यह ज्ञान अपने-आप भीतर जागता है। खोजनेकी जगह भी बता दी गयी: अपना ही आत्मा। जल्दी नहीं, और निराशा भी नहीं।",
+    "en": "Water washes the body, a vow washes habit; knowledge washes away the mistake from which all the stain comes. Yet no one can simply hand it over. The teacher has spoken, and still it must be found “himself”, and that takes time. When the yoga of action is practised long, says Rāmānuja, this knowledge wakes within of its own accord. Where to look is told as well: in one's own self. There is no hurry here, and no despair.",
+    "facts": [
+     {
+      "fact": "Nothing purifies like knowledge; one perfected in yoga finds it himself, in time, within",
+      "type": "scripture",
+      "source": "bhagavad-gita 4.38",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: after long practice of karma-yoga, self-knowledge arises in oneself naturally; it destroys evil",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 4.38 (English translation, https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: one perfected through yoga realises it in his own heart in due time",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 4.38 (English translation, https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_4.php)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.39": [
+   {
+    "hi": "पिछले श्लोकने कहा कि ज्ञान समय पाकर मिलता है; यह बताता है कि किसे। शंकराचार्य एक बारीक भेद करते हैं: झुकना और सेवा दिखावेके भी हो सकते हैं; श्रद्धा, लगन और संयमका दिखावा नहीं चलता, इसलिये इनसे ज्ञान अवश्य मिलता है। श्रद्धा यहाँ आँख मूँदना नहीं, इतना भरोसा है कि चलना शुरू हो जाय। रामानुजाचार्य क्रम बताते हैं: पहले उपदेश, फिर दृढ़ श्रद्धा, फिर मन उसीमें और इन्द्रियाँ वशमें। ज्ञान आया, तो शान्तिको देर नहीं लगती।",
+    "en": "The last verse said that knowledge comes in time; this one says to whom. Śaṅkara draws a fine line: bowing and service may be only for show, but faith, earnestness and self-mastery cannot be faked, and so through them knowledge surely comes. Faith here is not shutting one's eyes; it is enough trust to start walking. Rāmānuja gives the order: first the teaching, then firm faith in it, then the mind on that alone and the senses in hand. Once knowledge has come, peace does not take long.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: prostration and the like are outward and may be feigned; faith, diligence and sense-control are unfailing means; knowledge soon brings liberation",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 4.39 (English translation, https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_4.php)",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: having been taught, one gains firm faith, fixes the mind on it, controls the senses, and so reaches knowledge and the supreme peace",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 4.39 (English translation, https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.40": [
+   {
+    "hi": "पूछना अच्छा है; छः श्लोक पहले प्रश्न करनेको कहा गया है। यहाँ बात दूसरे संशयकी है, जो उत्तर पाकर भी कहीं पैर नहीं रखता। शंकराचार्यके अनुसार तीनोंमें संशयवाला सबसे बुरी दशामें है। न वह इस संसारमें मन लगा पाता है, न आगेकी साधनामें; इसलिये सुख भी नहीं। रामानुजाचार्यके अनुसार हर कामके लिये, धर्म हो, धन हो या मोक्ष, पहले यह निश्चय चाहिये कि आत्मा देहसे अलग है।",
+    "en": "To ask is good; six verses ago Arjuna was told to ask. This is another kind of doubt, one that puts its foot down nowhere even after the answer. Of the three, says Śaṅkara, the doubter is worst off. He can give his heart neither to this world nor to the practice that leads beyond it, and so he has no happiness either. For Rāmānuja every aim, whether dharma, wealth or liberation, first needs the conviction that the self is other than the body.",
+    "facts": [
+     {
+      "fact": "Knowledge is to be learnt by searching questions",
+      "type": "scripture",
+      "source": "bhagavad-gita 4.34",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: the ignorant and the faithless perish, but the doubter is the worst; he has neither this world, nor the next, nor happiness",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 4.40 (English translation, https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_4.php)",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: all three fail in every human aim; right performance of duty needs the conviction that the self is different from the body",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 4.40 (English translation, https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.41": [
+   {
+    "hi": "दो रस्सियाँ बाँधती हैं: कर्मकी और संशयकी। पहली योगसे खुलती है, दूसरी ज्ञानसे कटती है। योगसे कर्मका संन्यास क्या है? शंकराचार्यके अनुसार परमार्थको जान लेनेपर कर्म अपने-आप छूट जाते हैं; वह देखता है कि गुण ही काम कर रहे हैं। मध्वाचार्यकी परम्पराके अनुसार कर्म भगवान्‌को सौंप दिये जाते हैं। “आत्मवान्” को शंकराचार्य सावधान मनुष्य कहते हैं; मध्वाचार्य उसे, जो परमात्माका भक्त है।",
+    "en": "Two ropes bind us, action and doubt. Yoga unties the first, knowledge cuts the second. What is it to renounce action through yoga? For Śaṅkara, when the highest truth is known, actions fall away by themselves; such a one sees that only the guṇas are at work. In Madhva's tradition the actions are handed over to the Lord. The “self-possessed” person is for Śaṅkara one who is watchful, and for Madhva one devoted to the Supreme Self.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the yoga is knowledge of the highest truth; actions are seen as the activity of the guṇas; ātmavat means not careless",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 4.41 (English translation, https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_4.php)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: the actions are offered to the Lord",
+      "type": "commentary",
+      "source": "S. Subba Rau, The Bhagavad-Gita … according to Sri Madhwacharya's Bhashyas (1906), on 4.41, reproduced at https://madhwabrahmanas.blogspot.com/2010/09",
+      "check": null
+     },
+     {
+      "fact": "Madhva: ātmavat means one devoted to the Supreme Self",
+      "type": "commentary",
+      "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya on 4.41 (English translation, https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_145)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.42": [
+   {
+    "hi": "सारी बात एक आज्ञामें सिमटती है: काटो और उठो। अर्जुन धनुष रखकर बैठ गया था; उसका संशय मनमें नहीं, हृदयमें धँसा था। इसलिये पहला शत्रु सामनेकी सेना नहीं, भीतरका यह अज्ञान है। “अपने” शब्दपर शंकराचार्य रुकते हैं: अपना संशय स्वयं ही काटना पड़ता है; दूसरा उसे नहीं काट सकता। गुरु तलवार दे सकते हैं, चलानी अपनेको है। और ज्ञानका फल बैठ जाना नहीं, योगमें, यानी बिना फल चाहे काम करनेमें, खड़े होना है।",
+    "en": "Everything is gathered into one command: cut, and stand up. Arjuna had laid down his bow and sunk to his seat, and his doubt was no passing thought; it had gone into the heart. So the first enemy is this ignorance within, not the army in front. Śaṅkara pauses at the words “your own”: a person must cut his own doubt, for another cannot remove it. A teacher can give the sword; the hand must be ours. And the fruit of knowledge is not to sit down but to stand up in yoga, in work done without craving its fruit.",
+    "facts": [
+     {
+      "fact": "Arjuna cast aside his bow and sat down on the seat of the chariot",
+      "type": "scripture",
+      "source": "bhagavad-gita 1.47",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: the doubt is one's own because another cannot remove it; yoga here is karma-yoga, the means to knowledge",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 4.42 (English translation, https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_4.php)",
+      "check": null
+     }
+    ]
+   }
+  ]
+ },
+ "skip": {
+  "3.iti": "closing line of the chapter",
+  "4.iti": "closing line of the chapter"
+ },
+ "checked": false
+}

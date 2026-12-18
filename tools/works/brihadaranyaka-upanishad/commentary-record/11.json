@@ -2,58 +2,59 @@
  "notes": {
   "6.1.8": [
    {
-    "hi": "झगड़ा यह है कि हममें सबसे बड़ा कौन, और परख सीधी है: जो निकले और शरीर सबसे बुरी दशामें पहुँचे, वही बड़ा। वाणी सबसे पहले निकलती है। लौटकर वह वही पूछती है जो हर जानेवाला पूछता है: मेरे बिना काम कैसे चला? उत्तर मिलता है: वैसे ही, जैसे गूँगोंका चलता है। फिर आँख, कान, मन और सन्तान देनेकी शक्ति भी बारी-बारीसे जाकर लौटती हैं, और हर बार जीवन चलता मिलता है। इनमें कोई बेकार नहीं; पर इनमेंसे किसीपर जीवन टिका भी नहीं है। शंकराचार्यके अनुसार वाणी समझ गयी कि वह सबसे बड़ी नहीं, और चुपचाप भीतर लौट गयी। मध्वाचार्य इन्हें देवता मानते हैं: वे एक-एक करके ब्रह्माजीके शरीरसे निकले, और शरीर गिरा नहीं।",
+    "hi": "झगड़ा यह है कि हममें सबसे बड़ा कौन, और परख सीधी है: जो निकले और शरीर सबसे बुरी दशामें पहुँचे, वही बड़ा। वाणी सबसे पहले निकलती है। लौटकर वह वही पूछती है जो हर जानेवाला पूछता है: मेरे बिना काम कैसे चला? उत्तर मिलता है: वैसे ही, जैसे गूँगोंका चलता है। फिर आँख, कान, मन और सन्तान देनेकी शक्ति भी बारी-बारीसे जाकर लौटती हैं, और हर बार जीवन चलता मिलता है। इनमें कोई बेकार नहीं; पर इनमेंसे किसीपर जीवन टिका भी नहीं है। शंकराचार्यके अनुसार वाणी समझ गयी कि वह सबसे बड़ी नहीं, और भीतर लौट गयी। मध्वाचार्य इन्हें देवता मानते हैं: वे एक-एक करके ब्रह्माजीके शरीरसे निकले, और शरीर गिरा नहीं।",
     "en": "The powers are quarrelling over who is greatest, and the test is plain: whoever leaves the body in the worst state by going is the greatest. Speech goes first. On her return she asks what everyone asks who has been away: how did you manage without me? As the mute manage, they tell her. Then eye, ear, mind and the power to beget each go and come back, and each finds life going on. None of them is useless; yet life does not stand on any of them. Speech understood that she was not the greatest, says Śaṅkara, and went back in. Madhva takes them as gods: one by one they left the body of Brahmā, and it did not fall.",
     "facts": [
      {
       "fact": "The test set by Brahman (Prajāpati): the one at whose going the body is thought worst off is the richest of them",
       "type": "scripture",
       "source": "brihadaranyaka-upanishad 6.1.7",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "6.1.9–6.1.12 repeat the same words for the eye, the ear, the mind and semen",
       "type": "scripture",
       "source": "brihadaranyaka-upanishad 6.1.9–6.1.12; Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.1.9–12 (bhashya/brihadaranyaka-upanishad.txt, ## 6.1.9)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: answered so by the others, speech understood that she was not the richest among them and entered again",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.1.8 (bhashya/brihadaranyaka-upanishad.txt, ## 6.1.8)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: the disputants are gods; when Suparṇa, Śeṣa, Rudra, Indra, Sūrya and the others went out one by one, the body of Brahmā did not fall",
       "type": "commentary",
       "source": "Madhva's Bṛhadāraṇyaka-bhāṣya, its quotation of the Pavamāna (bhashya/brihadaranyaka-upanishad.txt, ## 6.1.8, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "6.1.13": [
    {
-    "hi": "प्राण अभी निकला नहीं, बस चलनेको हुआ, और सब उखड़ने लगे। खूँटोंसे बँधा घोड़ा जब एक झटकेमें उठता है, तब एक खूँटा नहीं, सारे खूँटे साथ आ जाते हैं। अब बहसकी जरूरत नहीं रही। शंकराचार्य साफ कहते हैं कि यह कथा सचमुच घटी घटना नहीं है। जो शक्तियाँ मिलकर ही काम करती हैं, वे एक-एक साल बाहर नहीं रह सकतीं। यह विचार करनेका ढंग है: एक-एकको मनमें हटाकर देखो कि किसके बिना कुछ नहीं बचता। “बलि” यहाँ वह कर है जो छोटे राजा बड़ेको देते हैं।",
-    "en": "Prāṇa has not even gone; it only makes to go, and all the rest are pulled from their places. When a tethered horse rises with one heave, not one peg but every peg comes up with it. No more argument is needed. Śaṅkara says openly that the tale did not happen as an event: powers that work only together could not each spend a year away. It is a way of thinking. Take them away one at a time in your mind, and see without which nothing is left. The bali asked for here is tribute, such as lesser kings pay a greater one.",
+    "hi": "प्राण अभी निकला नहीं, बस चलनेको हुआ, और सब उखड़ने लगे। खूँटोंसे बँधा घोड़ा जब एक झटकेमें उठता है, तब एक खूँटा नहीं, सारे खूँटे साथ आ जाते हैं। अब बहसकी जरूरत नहीं रही। शंकराचार्य साफ कहते हैं कि यह कथा सचमुच घटी घटना नहीं है। जो शक्तियाँ मिलकर ही काम करती हैं, वे एक-एक साल बाहर नहीं रह सकतीं। यह विचार करनेका ढंग है: एक-एकको मनमें हटाकर देखो कि किसके बिना कुछ नहीं बचता। “बलि” यहाँ वह कर है जो अब सबसे बड़ा जाने गये प्राणको दिया जाता है।",
+    "en": "Prāṇa has not even gone; it only makes to go, and all the rest are pulled from their places. When a tethered horse rises with one heave, not one peg but every peg comes up with it. No more argument is needed. Śaṅkara says openly that the tale did not happen as an event: powers that work only together could not each spend a year away. It is a way of thinking. Take them away one at a time in your mind, and see without which nothing is left. The bali asked for here is tribute, a tax due to prāṇa, now known to be the greatest.",
     "facts": [
      {
       "fact": "Śaṅkara: the dispute is imagined, to teach the wise how to test which is the chief; powers that act together could not really go out for a year each",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.1.13 (bhashya/brihadaranyaka-upanishad.txt, ## 6.1.13)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the horse, when a rider mounts to try it, pulls up all its foot-pegs at once; so speech and the rest were shaken from their places as prāṇa was about to go",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.1.13 (bhashya/brihadaranyaka-upanishad.txt, ## 6.1.13)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: bali here means tax, tribute (kara), asked by the one now known to be chief",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.1.13 (bhashya/brihadaranyaka-upanishad.txt, ## 6.1.13)",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary spoke of lesser kings paying a greater one, which Śaṅkara does not say"
      }
     ]
    }
@@ -67,25 +68,25 @@
       "fact": "Śaṅkara: speech and the rest begin to pay their tribute, each giving over its own quality to prāṇa",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.1.14 (bhashya/brihadaranyaka-upanishad.txt, ## 6.1.14)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: what is enjoined is the view that all is prāṇa's food, not that one should eat everything; to break a prohibition on food is still a fault",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.1.14 (bhashya/brihadaranyaka-upanishad.txt, ## 6.1.14)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: poison keeps alive the worm born of poison but brings death to another, though it too is prāṇa's food",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.1.14 (bhashya/brihadaranyaka-upanishad.txt, ## 6.1.14)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the sipping laid down for purity stays as it is; only the thought that the water is prāṇa's garment is added to it",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.1.14 (bhashya/brihadaranyaka-upanishad.txt, ## 6.1.14)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -93,25 +94,26 @@
   "6.2.1": [
    {
     "hi": "कथा एक घमण्डी नौजवानसे शुरू होती है। शंकराचार्यके अनुसार श्वेतकेतु नाम कमाने निकला था: पञ्चालोंकी सभा जीत लूँ, फिर राजाकी सभा भी। राजाने उसके अभिमानकी बात पहले ही सुन रखी थी, इसलिये आते ही खींचकर कहा, “कुमार!” इस एक शब्दमें झिड़की थी। चिढ़कर उसने राजाको वैसा ही उत्तर दिया। फिर सवाल आया: पिताने सिखाया है? “हाँ” कहना आसान था। इसी “हाँ” की परीक्षा अब होगी।",
-    "en": "The story opens with a proud young man. Śvetaketu had set out to make his name, says Śaṅkara: first to win over the assembly of the Pañcālas, then the king's own court. The king had already heard of his conceit, and so greeted him at once with a long drawn-out “Boy!” There was a rebuke in that one word. Stung, he answered the king in kind. Then came the question: has your father taught you? To say “yes” was easy. It is this “yes” that will now be tested.",
+    "en": "The story opens with a proud young man. Śvetaketu had set out to make his name, says Śaṅkara: first to defeat the assembly of the Pañcālas, then the king's own court. The king had already heard of his conceit, and so greeted him at once with a long drawn-out “Boy!” There was a rebuke in that one word. Stung, he answered the king in kind. Then came the question: has your father taught you? To say “yes” was easy. It is this “yes” that will now be tested.",
     "facts": [
      {
       "fact": "Śaṅkara: Śvetaketu came out of pride, to spread his fame, meaning to defeat the Pañcāla assembly and then the king's",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.2.1 (bhashya/brihadaranyaka-upanishad.txt, ## 6.2.1)",
-      "check": null
+      "check": "corrected",
+      "was": "the English commentary had “win over” for jitvā, defeat"
      },
      {
       "fact": "Śaṅkara: the king had heard of his pride in learning and thought he should be humbled; the lengthened vowel in “kumārā3” is a rebuke",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.2.1 (bhashya/brihadaranyaka-upanishad.txt, ## 6.2.1)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: in anger he answered “bhoḥ”, a form not proper towards a kṣatriya",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.2.1 (bhashya/brihadaranyaka-upanishad.txt, ## 6.2.1)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -125,19 +127,19 @@
       "fact": "The five questions: the parting of the ways, the return, why that world is not filled, at which offering the waters speak, and the means to the two paths",
       "type": "scripture",
       "source": "brihadaranyaka-upanishad 6.2.2",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The verse on the two paths between the father and the mother is Ṛgveda 10.88.15",
       "type": "scripture",
       "source": "Ṛgveda 10.88.15 (Griffith's translation): https://sacred-texts.com/hin/rigveda/rv10088.htm",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: father and mother are heaven and earth, the two halves of the world-egg; both paths are within saṃsāra and do not lead to final immortality",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.2.2 (bhashya/brihadaranyaka-upanishad.txt, ## 6.2.2)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -151,33 +153,33 @@
       "fact": "Śaṅkara: having removed his pride in learning, the king invited him to stay and ordered water for the feet and the guest-offering",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.2.3 (bhashya/brihadaranyaka-upanishad.txt, ## 6.2.3)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: “rājanyabandhu” is a word of contempt; the son speaks to his father in reproach for having said, at the end of his studies, that he had been taught every science",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.2.3 (bhashya/brihadaranyaka-upanishad.txt, ## 6.2.3)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "6.2.4": [
    {
-    "hi": "बेटा क्रोधमें है, और पिता शान्त। वे अपनी रक्षामें कुछ नहीं कहते: जो मैं जानता था, सब दे दिया; यह मैं भी नहीं जानता। शंकराचार्य उनके मनकी बात खोलते हैं: तुमसे प्यारा मुझे कौन है, जिसके लिये कुछ बचाकर रखता? फिर बड़े आचार्य होकर भी वे शिष्य बननेको उठ खड़े होते हैं। बेटा कहता है, आप ही जाइये; शंकराचार्यके अनुसार वह राजाका मुँहतक नहीं देखना चाहता। एक ही प्रश्नके आगे एकका अभिमान बढ़ा, दूसरेकी जिज्ञासा।",
-    "en": "The son is angry; the father is calm. He offers no defence: all I knew I gave you, and this I do not know either. Śaṅkara opens what is in his heart: who is dearer to me than you, for whom I would have kept something back? Then, famous teacher though he is, he gets up to become a pupil. Go yourself, says the son; he cannot bear, Śaṅkara explains, even to look at the king's face. Before the same questions one man's pride grew, and the other's wish to know.",
+    "hi": "बेटा क्रोधमें है, और पिता शान्त। वे अपनी रक्षामें कुछ नहीं कहते: जो मैं जानता था, सब दे दिया; यह मैं भी नहीं जानता। शंकराचार्य उनके मनकी बात खोलते हैं: तुमसे प्यारा मुझे कौन है, जिसके लिये कुछ बचाकर रखता? फिर बड़े आचार्य होकर भी वे शिष्य बननेको उठ खड़े होते हैं। बेटा कहता है, आप ही जाइये; शंकराचार्यके अनुसार वह राजाका मुँहतक नहीं देखना चाहता। वे ही प्रश्न एकको भगा लाये, और दूसरेको सीखनेके लिये ले चले।",
+    "en": "The son is angry; the father is calm. He offers no defence: all I knew I gave you, and this I do not know either. Śaṅkara opens what is in his heart: who is dearer to me than you, for whom I would have kept something back? Then, famous teacher though he is, he gets up to become a pupil. Go yourself, says the son; he cannot bear, Śaṅkara explains, even to look at the king's face. The same questions that made the one run away send the other out to learn.",
     "facts": [
      {
       "fact": "Śaṅkara: the father, calming his angry son, says: who is dearer to me than you, for whom I should keep anything? I too do not know what the king asked",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.2.4 (bhashya/brihadaranyaka-upanishad.txt, ## 6.2.4)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the son says, go yourself; I cannot bear to look at his face",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.2.4 (bhashya/brihadaranyaka-upanishad.txt, ## 6.2.4)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -191,13 +193,13 @@
       "fact": "Śaṅkara: the boon the king offered was of cows, horses and the like",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.2.4 (bhashya/brihadaranyaka-upanishad.txt, ## 6.2.4)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: Gautama says, be firm in this promise; the questions you put to my son, that alone is our boon",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.2.5 (bhashya/brihadaranyaka-upanishad.txt, ## 6.2.5)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -211,7 +213,7 @@
       "fact": "Śaṅkara: the king said “that is among the boons of the gods” to guard the custom by which the knowledge had come down only among kṣatriyas, not because the boon was not to be given",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.2.8 (bhashya/brihadaranyaka-upanishad.txt, ## 6.2.8)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -225,39 +227,46 @@
       "fact": "Śaṅkara: what I already have I need not ask of you, nor need you give it",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.2.7 (bhashya/brihadaranyaka-upanishad.txt, ## 6.2.7)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: in time of need brāhmaṇas seeking knowledge went as pupils to kṣatriyas or vaiśyas by word alone, without gifts or service; so Gautama only declared himself a pupil",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.2.7 (bhashya/brihadaranyaka-upanishad.txt, ## 6.2.7)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: the greater may sometimes, in play, hear knowledge even from the lower; the difference of hearer and speaker does not show who is superior",
       "type": "commentary",
       "source": "Madhva's Bṛhadāraṇyaka-bhāṣya, its quotation of the Brahmatarka, “nīcād apy uttamā jñānaṃ śṛṇuyur līlayā kvacit” (bhashya/brihadaranyaka-upanishad.txt, ## 6.2.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "Ajātaśatru calls it against the natural order that a brāhmaṇa should come to a kṣatriya to be taught Brahman",
+      "type": "scripture",
+      "source": "brihadaranyaka-upanishad 2.1.15",
+      "check": "confirmed"
      }
     ]
    }
   ],
   "6.2.8": [
    {
-    "hi": "अब राजा क्षमा माँगते हैं। शंकराचार्यके अनुसार उन्हें लगा कि उनकी टालमटोलसे गौतमको दुःख पहुँचा है। वे पुरखोंकी याद दिलाते हैं: उन्होंने एक-दूसरेका बुरा नहीं माना, आप भी न मानें। फिर वे एक बन्द द्वार खोल देते हैं; जो विद्या अबतक किसी ब्राह्मणके पास नहीं गयी थी, वह अब दी जायगी। उसे धन या कुलने नहीं खुलवाया; इतने बड़े आचार्यके मुँहसे निकले “मैं आपका शिष्य हूँ” ने खुलवाया।",
-    "en": "Now the king asks pardon. He felt, says Śaṅkara, that his holding back had hurt Gautama. He calls the forefathers to mind: they took no offence at one another, and neither should you. Then he opens a closed door; what had never yet gone to a brāhmaṇa will now be given. Neither wealth nor birth opened it. It was opened by so great a teacher saying, “I come to you as a pupil.”",
+    "hi": "अब राजा क्षमा माँगते हैं। शंकराचार्यके अनुसार उन्हें लगा कि उनकी टालमटोलसे गौतमको दुःख पहुँचा है। वे पुरखोंकी याद दिलाते हैं: आपके पितामहोंने हमारे पितामहोंका दोष नहीं माना, आप भी हमारा न मानें। फिर वे एक बन्द द्वार खोल देते हैं; जो विद्या अबतक किसी ब्राह्मणके पास नहीं गयी थी, वह अब दी जायगी। उसे धन या कुलने नहीं खुलवाया; इतने बड़े आचार्यके मुँहसे निकले “मैं आपका शिष्य हूँ” ने खुलवाया।",
+    "en": "Now the king asks pardon. He felt, says Śaṅkara, that his holding back had hurt Gautama. He calls the forefathers to mind: your grandfathers did not hold a fault against ours, so do not hold this against us. Then he opens a closed door; what had never yet gone to a brāhmaṇa will now be given. Neither wealth nor birth opened it. It was opened by so great a teacher saying, “I come to you as a pupil.”",
     "facts": [
      {
-      "fact": "Śaṅkara: the king, thinking Gautama pained, asks forgiveness: keep towards us the conduct your grandfathers kept towards ours",
+      "fact": "Śaṅkara: the king, thinking Gautama pained, asks forgiveness: as your grandfathers did not hold a fault against our grandfathers, keep that conduct towards us",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.2.8 (bhashya/brihadaranyaka-upanishad.txt, ## 6.2.8)",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary said the forefathers took no offence at one another; it is Gautama's who took none at the king's"
      },
      {
       "fact": "Śaṅkara: this knowledge had always come down through a line of kṣatriyas; who could refuse one who speaks as you do?",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.2.8 (bhashya/brihadaranyaka-upanishad.txt, ## 6.2.8)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -271,45 +280,45 @@
       "fact": "Śaṅkara: the fourth question is answered first because the answers to the others depend on it; heaven, which is not fire, is to be looked upon as fire",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.2.9 (bhashya/brihadaranyaka-upanishad.txt, ## 6.2.9)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the milk offered in the agnihotra, turned into a subtle form, enters heaven with the sacrificer; these subtle waters are called faith, and in the sphere of the moon they begin a body for him",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.2.9 (bhashya/brihadaranyaka-upanishad.txt, ## 6.2.9)",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "Rāmānuja: the knowledge of the five fires shows that the soul goes to another body enveloped by the subtle rudiments of the elements",
+      "fact": "Rāmānuja: the knowledge of the five fires (he cites the Chāndogya's telling of it) shows that the soul goes to another body enveloped by the subtle rudiments of the elements",
       "type": "commentary",
       "source": "Rāmānuja's Śrībhāṣya on Brahmasūtra 3.1.1, Thibaut's translation: https://www.wisdomlib.org/hinduism/book/brahma-sutras-ramanuja/d/doc1083969.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: one who always meditates on Nārāyaṇa, Vāsudeva, Saṅkarṣaṇa, Pradyumna and Aniruddha in heaven, rain, earth, man and woman, in that order, is a knower of the five fires",
       "type": "commentary",
       "source": "Madhva's Bṛhadāraṇyaka-bhāṣya, its quotation of the Traividya, “dyuparjanyadharāpuṃstrīsaṃsthitaṃ pañcarūpiṇam” (bhashya/brihadaranyaka-upanishad.txt, ## 6.2.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "6.2.10": [
    {
-    "hi": "दूसरी आग वर्षाके देवता हैं। जो पहली आगसे निकला, वही दूसरीमें डाला जाता है: सोम गया, वर्षा निकली। हर चित्र अपनी जगह बैठता है। शंकराचार्यके अनुसार वर्ष इसकी लकड़ी है, क्योंकि ऋतुएँ घूमती हैं तभी मेघ जागता है; बिजली लपट है, क्योंकि चमकती है; और गरज बिखरकर चिनगारियों-सी फैलती है।",
-    "en": "The second fire is the god of rain. What came out of the first fire goes into this one: Soma is put in, rain comes out. Each picture has its place. The year is the wood, says Śaṅkara, since the cloud is kindled as the seasons turn; lightning is the flame because it shines; and the thunder breaks up and scatters like sparks.",
+    "hi": "दूसरी आग वर्षाके देवता हैं। जो पहली आगसे निकला, वही दूसरीमें डाला जाता है: सोम गया, वर्षा निकली। हर चित्र अपनी जगह बैठता है। शंकराचार्यके अनुसार वर्ष इसकी लकड़ी है, क्योंकि ऋतुओंके घूमनेसे ही यह आग जलती है; बिजली लपट है, क्योंकि चमकती है; और गरज बिखरकर चिनगारियों-सी फैलती है।",
+    "en": "The second fire is the god of rain. What came out of the first fire goes into this one: Soma is put in, rain comes out. Each picture has its place. The year is the wood, says Śaṅkara, since it is the turning of the seasons that kindles this fire; lightning is the flame because it shines; and the thunder breaks up and scatters like sparks.",
     "facts": [
      {
       "fact": "Śaṅkara: the Soma that arose from the offering in the fire of heaven is offered in the second fire, Parjanya, the deity presiding over the means of rain",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.2.10 (bhashya/brihadaranyaka-upanishad.txt, ## 6.2.10)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: Parjanya is kindled by the year turning through its seasons; lightning is the flame for its light, the thunder-sounds the sparks for their scattering and number",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.2.10 (bhashya/brihadaranyaka-upanishad.txt, ## 6.2.10)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -323,13 +332,13 @@
       "fact": "Śaṅkara: this world, the seat of creatures' birth and experience, is the third fire",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.2.11 (bhashya/brihadaranyaka-upanishad.txt, ## 6.2.11)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: night is the flame because it arises from contact with the earth as flame does from fuel; the darkness of night is said to be the earth's shadow. The moon is the embers, the stars the scattered sparks",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.2.11 (bhashya/brihadaranyaka-upanishad.txt, ## 6.2.11)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -343,13 +352,13 @@
       "fact": "Śaṅkara: the objection that gods are not seen offering food in man is met: the gods Indra and the rest are, within the body, the prāṇas, and these throw food into man",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.2.12 (bhashya/brihadaranyaka-upanishad.txt, ## 6.2.12)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: speech is the flame because it reveals its meaning as flame reveals things; semen is a product of food",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.2.12 (bhashya/brihadaranyaka-upanishad.txt, ## 6.2.12)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -363,13 +372,13 @@
       "fact": "Śaṅkara: the waters called faith, offered in the five fires in turn as faith, Soma, rain, food and seed, growing steadily grosser, come to be called man at the fifth offering; so the fourth question is settled",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.2.13 (bhashya/brihadaranyaka-upanishad.txt, ## 6.2.13)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: he lives as long as there is work (karma) that causes him to stay in this body",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.2.13 (bhashya/brihadaranyaka-upanishad.txt, ## 6.2.13)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -383,13 +392,13 @@
       "fact": "Śaṅkara: here the fire is the well-known fire, not an imagined one, and the fuel, smoke and the rest are as commonly known; they offer the man as the last oblation",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.2.14 (bhashya/brihadaranyaka-upanishad.txt, ## 6.2.14)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: he arises exceedingly bright because he has been refined by the rites from conception to the last oblation",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.2.14 (bhashya/brihadaranyaka-upanishad.txt, ## 6.2.14)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -403,31 +412,31 @@
       "fact": "Śaṅkara: the flame, the day, the fortnight and the months are presiding deities; those who die at night do not wait for the day",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.2.15 (bhashya/brihadaranyaka-upanishad.txt, ## 6.2.15)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: those who know thus are householders who know “I am born of fire, a child of fire”; the others are forest-dwellers and renouncers who with faith worship the True, Brahman as Hiraṇyagarbha",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.2.15 (bhashya/brihadaranyaka-upanishad.txt, ## 6.2.15)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: from the word “here” in another recension, they do not return in this cycle (kalpa), and return after it is understood",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.2.15 (bhashya/brihadaranyaka-upanishad.txt, ## 6.2.15)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: “those who know this” practise the meditation on the five fires, the others meditate on Brahman, for “the True” denotes Brahman",
       "type": "commentary",
       "source": "Rāmānuja's Śrībhāṣya on the Brahmasūtra “There is no restriction, since all have to go on that path”, Thibaut's translation: https://www.wisdomlib.org/hinduism/book/brahma-sutras-ramanuja/d/doc1084069.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: those who proceed on the path of light reach Brahman and do not return",
       "type": "commentary",
       "source": "Rāmānuja's Śrībhāṣya on Brahmasūtra 4.3.14, Thibaut's translation: https://www.wisdomlib.org/hinduism/book/brahma-sutras-ramanuja/d/doc1084207.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -441,57 +450,58 @@
       "fact": "Śaṅkara: these are men of rites alone who do not know the five fires; smoke, night and the rest are again deities",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.2.16 (bhashya/brihadaranyaka-upanishad.txt, ## 6.2.16)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the gods enjoy them as masters do servants, giving them the fruit that suits their work",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.2.16 (bhashya/brihadaranyaka-upanishad.txt, ## 6.2.16)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: that the gods eat them is metaphorical; not knowing the Self, they serve the gods and are a source of enjoyment to them",
       "type": "commentary",
       "source": "Rāmānuja's Śrībhāṣya on Brahmasūtra 3.1.7, Thibaut's translation: https://www.wisdomlib.org/hinduism/book/brahma-sutras-ramanuja/d/doc1083975.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: when the work is spent, the watery body melts like a lump of snow in the sun's heat; they go round and round like a water-wheel (ghaṭīyantra)",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.2.16 (bhashya/brihadaranyaka-upanishad.txt, ## 6.2.16)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: not to know the two paths is not to practise the knowledge or the work that leads to either; that world is not filled because of the return and because some become insects and moths; so all the questions are settled",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.2.16 (bhashya/brihadaranyaka-upanishad.txt, ## 6.2.16)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "6.3.1": [
    {
-    "hi": "ज्ञानका मार्ग बताकर उपनिषद् अब एक गृहस्थके अनुष्ठानपर आता है। शंकराचार्य जोड़ समझाते हैं: ज्ञान अपने-आपमें पूरा है, पर यज्ञके लिये धन चाहिये, और वह ऐसे उपायसे मिले जिससे किसीका बुरा न हो। महत्ता मिली तो धन अपने-आप आता है। इसलिये यह “मन्थ” है: बारह दिन केवल दूधपर रहना, सब अनाज, ओषधियाँ और फल जुटाना, उन्हें एक पात्रमें मथना। पहली आहुति उन शक्तियोंको दी जाती है जो काम बिगाड़ती हैं। उन्हें भगाया नहीं जाता; उनका भाग देकर उन्हें अपनी ओर कर लिया जाता है।",
-    "en": "After the way of knowledge the Upaniṣad turns to a rite for a householder. Śaṅkara explains the link: knowledge stands by itself, but sacrifice needs wealth, and wealth should come by a means that does no harm. Where there is greatness, wealth follows. Hence this “mantha”: twelve days on milk alone, then all grains, herbs and fruits brought together and stirred in one bowl. The first offering goes to the powers that spoil a man's work. They are not driven off; they are given their share and won over.",
+    "hi": "ज्ञानका मार्ग बताकर उपनिषद् अब एक गृहस्थके अनुष्ठानपर आता है। शंकराचार्य जोड़ समझाते हैं: ज्ञान अपने-आपमें पूरा है, पर यज्ञके लिये धन चाहिये, और वह ऐसे उपायसे मिले जिसमें दोष न लगे। महत्ता मिली तो धन अपने-आप आता है। इसलिये यह “मन्थ” है: बारह दिन केवल दूधपर रहना, सब अनाज, ओषधियाँ और फल जुटाना, उन्हें एक पात्रमें मथना। पहली आहुति उन देवताओंको दी जाती है जो मनुष्यकी कामनाओंके आड़े आते हैं। उन्हें भगाया नहीं जाता; उनका भाग देकर उन्हें अपनी ओर कर लिया जाता है।",
+    "en": "After the way of knowledge the Upaniṣad turns to a rite for a householder. Śaṅkara explains the link: knowledge stands by itself, but sacrifice needs wealth, and wealth should come by a means that brings no guilt. Where there is greatness, wealth follows. Hence this “mantha”: twelve days on milk alone, then all grains, herbs and fruits brought together and stirred in one bowl. The first offering goes to the gods who stand across a man's desires. They are not driven off; they are given their share and won over.",
     "facts": [
      {
       "fact": "Śaṅkara: knowledge is independent, but rites depend on wealth, which must be earned by a means that incurs no fault; so the rite called mantha is begun for greatness, and wealth follows on greatness",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.3.1 (bhashya/brihadaranyaka-upanishad.txt, ## 6.3.1)",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary had “does no harm to anyone”; Śaṅkara's word is apratyavāyakārin, bringing no fault on the doer"
      },
      {
       "fact": "Śaṅkara: the upasad vow here means living on milk only; the rite is a household (smārta) one, done in the domestic fire",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.3.1 (bhashya/brihadaranyaka-upanishad.txt, ## 6.3.1)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The first mantra offers a share to the gods who turn crosswise and destroy a man's desires, that they may be satisfied and satisfy him",
       "type": "scripture",
       "source": "brihadaranyaka-upanishad 6.3.1",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -505,13 +515,13 @@
       "fact": "The titles eldest, best, richest, firm ground, fulfilment, abode and procreation belong to prāṇa and the powers in 6.1",
       "type": "scripture",
       "source": "brihadaranyaka-upanishad 6.1.1–6.1.6, 6.1.14",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: from these marks of prāṇa only one who knows prāṇa as eldest and best is entitled to this rite; the ghee clinging to the ladle is let drip into the mantha",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.3.2–3 (bhashya/brihadaranyaka-upanishad.txt, ## 6.3.2)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -525,33 +535,39 @@
       "fact": "The thirteen offerings go to Agni, Soma, the three worlds singly and together, brahman, kṣatra, past, future, the universe, the all and Prajāpati, the remnant of each poured into the mantha; before eating it he says “May I indeed become all this”",
       "type": "scripture",
       "source": "brihadaranyaka-upanishad 6.3.3, 6.3.6; Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.3.2–3 (bhashya/brihadaranyaka-upanishad.txt, ## 6.3.3)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "6.3.4": [
    {
-    "hi": "अब वह मन्थको छूकर उससे ऐसे बोलता है जैसे वह जीता-जागता हो। शब्द दो ओरके हैं: चलनेवाला और निश्चल, पूर्ण और जलता हुआ। फिर सामगानके सब अंग आते हैं, हिंकारसे लेकर अन्तिम निधनतक; मानो सारा यज्ञ इसी कटोरेमें हो रहा है। आखिरी नाम “संवर्ग” है, जो सबको अपनेमें समेट ले। छान्दोग्यमें यह नाम प्राणका है: सोते समय वाणी, आँख, कान और मन उसीमें समा जाते हैं।",
-    "en": "Now he touches the mash and speaks to it as to something living. The words go both ways: moving and motionless, full and ablaze. Then come the parts of the sung chant, from the opening hiṃ to the closing nidhana, as if the whole sacrifice were going on inside this bowl. The last name is “gatherer”, one who draws everything into himself. In the Chāndogya that name is prāṇa's: in sleep, speech, eye, ear and mind all go into it.",
+    "hi": "अब वह मन्थको छूकर उससे ऐसे बोलता है जैसे वह जीता-जागता हो। वह उसे चलनेवाला भी कहता है और निश्चल भी, पूर्ण भी और जलता हुआ भी। फिर सामगानके अंग आते हैं: हिंकार, उद्गीथ और अन्तिम भाग निधन; मानो सारा यज्ञ इसी कटोरेमें हो रहा है। आखिरी नाम “संवर्ग” है, जो सबको अपनेमें समेट ले। छान्दोग्यमें यह नाम प्राणका है: सोते समय वाणी, आँख, कान और मन उसीमें समा जाते हैं।",
+    "en": "Now he touches the mash and speaks to it as to something living. He calls it moving and also motionless, full and also ablaze. Then come parts of the sung chant, the hiṃ, the udgītha and the closing nidhana, as if the whole sacrifice were going on inside this bowl. The last name is “gatherer”, one who draws everything into himself. In the Chāndogya that name is prāṇa's: in sleep, speech, eye, ear and mind all go into it.",
     "facts": [
      {
       "fact": "Śaṅkara: he touches the mantha with this mantra",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.3.4 (bhashya/brihadaranyaka-upanishad.txt, ## 6.3.4)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Nidhana is the closing passage of a sāman",
       "type": "language",
       "source": "Monier-Williams, under nidhana: “the concluding passage of a Sāman which is sung in chorus”",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Prāṇa is the gatherer (saṃvarga), into which speech, eye, ear and mind go in sleep",
       "type": "scripture",
       "source": "chandogya-upanishad 4.3.3",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "The mantra calls the mantha moving, blazing, full and motionless, the hiṃ, the udgītha, the nidhana and the gatherer (saṃvarga)",
+      "type": "scripture",
+      "source": "brihadaranyaka-upanishad 6.3.4",
+      "check": "confirmed"
      }
     ]
    }
@@ -565,13 +581,13 @@
       "fact": "Śaṅkara: he takes the mantha with its vessel in his hand, with this mantra",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.3.5 (bhashya/brihadaranyaka-upanishad.txt, ## 6.3.5)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "In the Chāndogya's mantha rite he says: he is the eldest and the best, the king, the overlord; may he bring me to kingship and overlordship",
       "type": "scripture",
       "source": "chandogya-upanishad 5.2.4, 5.2.6",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -583,5 +599,6 @@
   "6.1.11": "part of the run opened at 6.1.8: the same test, for the mind",
   "6.1.12": "part of the run opened at 6.1.8: the same test, for semen"
  },
- "checked": false
+ "checked": true,
+ "applied": true
 }

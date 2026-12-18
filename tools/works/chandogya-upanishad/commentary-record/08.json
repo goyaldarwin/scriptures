@@ -9,7 +9,7 @@
       "fact": "Śaṅkara: let it be so for water and tejas, but he is not yet certain that the mind is made of food, and so he asks again for an example",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 6.6.5 (bhashya/chandogya-upanishad.txt, ## 6.8.5)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -23,7 +23,7 @@
       "fact": "Śaṅkara: the power of the mind built up by food is divided into sixteen and called the parts of the person; with it one sees, hears, thinks and acts, and as it wanes one loses strength; prāṇa, made of water, would be cut off without water",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 6.7.1 (bhashya/chandogya-upanishad.txt, ## 6.7.1)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -37,13 +37,13 @@
       "fact": "Śaṅkara: wishing to see for himself that the mind is made of food, he did not eat; the ṛks and the rest do not appear in my mind, he says",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 6.7.2 (bhashya/chandogya-upanishad.txt, ## 6.7.2)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "He had come home after twelve years, proud and thinking himself learned",
       "type": "scripture",
       "source": "chandogya-upanishad 6.1.2",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -57,13 +57,13 @@
       "fact": "Śaṅkara: with one remaining part, like an ember the size of a firefly, he cannot grasp the Vedas; let him eat and he will understand everything",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 6.7.3 (bhashya/chandogya-upanishad.txt, ## 6.7.3)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "He ate, and answered all that he was asked",
       "type": "scripture",
       "source": "chandogya-upanishad 6.7.4",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -77,13 +77,13 @@
       "fact": "Śaṅkara: a part was lost each day like the moon’s in the dark fortnight; the remaining one, fed by food, blazed up; by absence and presence it is proved that the mind is made of food; Śvetaketu understood",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 6.7.6 (bhashya/chandogya-upanishad.txt, ## 6.7.6)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The teaching then turns to deep sleep and to one’s own Self",
       "type": "scripture",
       "source": "chandogya-upanishad 6.8.1",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -97,39 +97,39 @@
       "fact": "Śaṅkara: as the reflection returns to the man when the mirror is removed, so when the mind is at rest the deity that had entered as the living self returns to its own Self; dream is joined with pleasure and pain and is not this; tired by waking, the soul goes to its own nature to rest",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 6.8.1 (bhashya/chandogya-upanishad.txt, ## 6.6.1)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: the soul goes to its own Self, Brahman; in deep sleep it is free of name and form and rests in Being alone, embraced by the intelligent Self",
       "type": "commentary",
       "source": "Rāmānuja, Śrībhāṣya 1.1.10, tr. Thibaut: https://ibiblio.org/sripedia/ebooks/sbe48/sbe48043.htm",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: Viṣṇu is called Sva because he is independent; the wandering soul, called Mind, reaches him, and so one says svapiti; the soul does not become him",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 6.8–6.16 (bhashya/chandogya-upanishad.txt, ## 6.16.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "6.8.2": [
    {
-    "hi": "पैरमें डोरी बँधी चिड़िया हर दिशामें उड़कर देखती है और थककर वहीं लौट आती है जहाँ बँधी है। शंकराचार्यके अनुसार हम भी जागते और सपनेमें अपनी चाह और कर्मोंके पीछे सुख-दुःखकी दिशाओंमें ऐसे ही भटकते हैं; विश्राम केवल अपने मूलमें है। उनके लिये वह मूल अपना आत्मा है। मध्वाचार्यके अनुसार पक्षी जीव है और जिससे वह बँधा है वे भगवान्; दोनों अलग हैं, जैसे पक्षी और डोरी अलग हैं।",
-    "en": "A bird with a string on its leg tries every direction, and comes back tired to where it is tied. In waking and in dream, says Śaṅkara, we too fly about like this after our desires and deeds, towards pleasure and pain; rest is only in our source. For him that source is one's own Self. For Madhva the bird is the soul, and the one it is tied to is the Lord; the two are distinct, as bird and string are.",
+    "hi": "डोरीसे बँधी चिड़िया हर दिशामें उड़कर देखती है और थककर वहीं लौट आती है जहाँ बँधी है। शंकराचार्यके अनुसार हम भी जागते और सपनेमें अपनी चाह और कर्मोंके पीछे सुख-दुःखकी दिशाओंमें ऐसे ही भटकते हैं; विश्राम केवल अपने मूलमें है। उनके लिये वह मूल अपना आत्मा है। मध्वाचार्यके अनुसार पक्षी जीव है और जिससे वह बँधा है वे भगवान्; दोनों अलग हैं, जैसे पक्षी और डोरी अलग हैं।",
+    "en": "A bird tied by a string tries every direction, and comes back tired to where it is tied. In waking and in dream, says Śaṅkara, we too fly about like this after our desires and deeds, towards pleasure and pain; rest is only in our source. For him that source is one's own Self. For Madhva the bird is the soul, and the one it is tied to is the Lord; the two are distinct, as bird and string are.",
     "facts": [
      {
       "fact": "Śaṅkara: the living self, called mind, flies in waking and dream in the directions of pleasure and pain given by ignorance, desire and works, and finds no resting place except its own Self, called Being",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 6.8.2 (bhashya/chandogya-upanishad.txt, ## 6.6.2)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: the one named Mind is the soul, the one named Prāṇa is the Lord; the bird and the string are not one",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 6.8–6.16 (bhashya/chandogya-upanishad.txt, ## 6.16.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -143,7 +143,7 @@
       "fact": "Śaṅkara: water liquefies the food and turns it into juices, and when it is digested one wishes to eat; the body so formed is a shoot like that of a banyan seed, and being an effect it cannot be without a root",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 6.8.3 (bhashya/chandogya-upanishad.txt, ## 6.6.3)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -157,65 +157,66 @@
       "fact": "Śaṅkara: each has origin and end and so is itself a shoot, down to Being; creatures have Being as root, as abode even now while they last, and as their end, as pots have clay",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 6.8.4 (bhashya/chandogya-upanishad.txt, ## 6.6.4)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: Hari is the root of the world as its efficient cause, without changing, as a father is the root of his son’s body",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 6.8–6.16 (bhashya/chandogya-upanishad.txt, ## 6.16.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "6.8.6": [
    {
-    "hi": "जिस रास्ते जीवन आया, उसी रास्ते लौटता है। शंकराचार्य वही बताते हैं जो पास बैठे लोग देखते हैं: पहले बोलना बन्द होता है, फिर सोचना; फिर वे छूकर देखते हैं कि शरीर अभी गरम है या नहीं; और अन्तमें वह गरमी भी चली जाती है। वाणी मनमें, मन प्राणमें, प्राण तेजमें, तेज परम देवतामें। उनके अनुसार सत्यको जाननेवाला वहाँसे नहीं लौटता; दूसरा नींदसे उठनेकी तरह फिर किसी शरीरमें जाता है। रामानुजाचार्यके अनुसार वाणी मनमें मिटती नहीं, उससे जुड़ जाती है। मृत्यु यहाँ खो जाना नहीं, घरकी ओर लौटना है।",
-    "en": "Life goes back by the road it came. Śaṅkara describes what those sitting near can see: first speech stops, then thinking; then they touch the body to feel whether it is still warm; and at last that warmth too is gone. Speech into mind, mind into breath, breath into tejas, tejas into the highest deity. Whoever knows the truth, he says, does not come back from there; another goes on to some body again, like one waking from sleep. For Rāmānuja speech is not dissolved in the mind but joined to it. Death here is a going home, not a being lost.",
+    "hi": "जिस रास्ते जीवन आया, उसी रास्ते लौटता है। शंकराचार्य वही बताते हैं जो पास बैठे लोग देखते हैं: पहले बोलना बन्द होता है, फिर सोचना; फिर वे छूकर देखते हैं कि शरीर अभी गरम है या नहीं; और अन्तमें वह गरमी भी चली जाती है। वाणी मनमें, मन प्राणमें, प्राण तेजमें, तेज परम देवतामें। उनके अनुसार सत्यको जाननेवाला वहाँसे नहीं लौटता; दूसरा नींदसे उठनेकी तरह फिर किसी शरीरमें जाता है। रामानुजाचार्यके अनुसार वाणी मनमें मिटती नहीं, उससे जुड़ जाती है।",
+    "en": "Life goes back by the road it came. Śaṅkara describes what those sitting near can see: first speech stops, then thinking; then they touch the body to feel whether it is still warm; and at last that warmth too is gone. Speech into mind, mind into breath, breath into tejas, tejas into the highest deity. Whoever knows the truth, he says, does not come back from there; another goes on to some body again, like one waking from sleep. For Rāmānuja speech is not dissolved in the mind but joined to it.",
     "facts": [
      {
       "fact": "Śaṅkara: when speech is withdrawn the kinsmen say he does not speak, then that he does not think; they feel the body for warmth, and when the warmth goes, tejas is merged in the highest deity; one who has realised the truth does not return, another enters a new body as one wakes from deep sleep",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 6.8, tr. Ganganatha Jha: https://www.wisdomlib.org/hinduism/book/chandogya-upanishad-shankara-bhashya/d/doc1145311.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: at death speech itself is combined with the mind, not merged into it as into its cause",
       "type": "commentary",
       "source": "Rāmānuja, Śrībhāṣya 4.2.1, tr. Thibaut: https://ibiblio.org/sripedia/ebooks/sbe48/sbe48517.htm",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "6.8.7": [
    {
-    "hi": "सारी खोज एक वाक्यपर आकर रुकती है: “तत्त्वमसि”, तुम वही हो। शंकराचार्यके अनुसार यह प्रशंसा या कल्पना नहीं, सीधी सच्चाई है: जो अपनेको उद्दालकका पुत्र समझता है, उसका असली स्वरूप वही सत् है, जो जगत्‌का मूल है। रामानुजाचार्यके अनुसार “वह” सब कुछ जाननेवाले ब्रह्म हैं, और “तुम” भी वही ब्रह्म, जो जीवको अपना शरीर बनाकर उसके भीतर बसे हैं; एक ही परमात्मा दो रूपोंसे कहे गये हैं, और जीव मिटता नहीं। मध्वाचार्य इन्हीं अक्षरोंको “आत्मा अतत् त्वम् असि” पढ़ते हैं: तुम वह नहीं हो। उनके अनुसार सब भगवान्‌के वशमें है, इसलिये अपनेको भगवान् मानकर अकड़ो मत; उनपर आश्रित रहो। रास्ते अलग हैं, पर अलग खड़ा घमण्डी “मैं” किसीमें नहीं बचता। श्वेतकेतु फिर पूछते हैं: रोज नींदमें सत्‌से मिलते हैं, तो हमें पता क्यों नहीं चलता?",
-    "en": "The whole search comes to rest in one sentence: tat tvam asi, you are that. For Śaṅkara this is neither praise nor something to imagine, but plain truth: the one who takes himself for Uddālaka's son is in his real nature that Being which is the root of the world. For Rāmānuja “that” is Brahman who knows all, and “you” is the same Brahman, dwelling within the soul that is his body; one Supreme Self is named in two aspects, and the soul is not erased. Madhva reads the same syllables as ātmā atat tvam asi: you are not that. All things, he says, are under the Lord's rule, so do not grow stiff by taking yourself for God; depend on him. The roads differ, but on none of them does the proud “I” that stands by itself survive. Śvetaketu asks again: if we meet Being every night in sleep, why do we not know it?",
+    "hi": "सारी खोज एक वाक्यपर आकर रुकती है: “तत्त्वमसि”, तुम वही हो। शंकराचार्यके अनुसार यह प्रशंसा या कल्पना नहीं, सीधी सच्चाई है: जो अपनेको उद्दालकका पुत्र समझता है, उसका असली स्वरूप वही सत् है, जो जगत्‌का मूल है। रामानुजाचार्यके अनुसार “वह” सब कुछ जाननेवाले ब्रह्म हैं, और “तुम” भी वही ब्रह्म, जो जीवको अपना शरीर बनाकर उसके भीतर बसे हैं; एक ही परमात्मा दो रूपोंसे कहे गये हैं, और जीव मिटता नहीं। मध्वाचार्य इन्हीं अक्षरोंको “आत्मा अतत् त्वम् असि” पढ़ते हैं: तुम वह नहीं हो। उनके अनुसार सब भगवान्‌के वशमें है, इसलिये अपनेको ब्रह्म मानकर अकड़ो मत; जीव भगवान्‌पर टिका है, वह भगवान् कभी नहीं बनता। रास्ते अलग हैं, पर अलग खड़ा घमण्डी “मैं” किसीमें नहीं बचता। श्वेतकेतु फिर पूछते हैं: रोज नींदमें सत्‌से मिलते हैं, तो हमें पता क्यों नहीं चलता?",
+    "en": "The whole search comes to rest in one sentence: tat tvam asi, you are that. For Śaṅkara this is neither praise nor something to imagine, but plain truth: the one who takes himself for Uddālaka's son is in his real nature that Being which is the root of the world. For Rāmānuja “that” is Brahman who knows all, and “you” is the same Brahman, dwelling within the soul that is his body; one Supreme Self is named in two aspects, and the soul is not erased. Madhva reads the same syllables as ātmā atat tvam asi: you are not that. All things, he says, are under the Lord's rule, so do not grow stiff by taking yourself for Brahman; the soul rests on the Lord and never becomes him. The roads differ, but on none of them does the proud “I” that stands by itself survive. Śvetaketu asks again: if we meet Being every night in sleep, why do we not know it?",
     "facts": [
      {
       "fact": "Śaṅkara: all this has Being for its Self; that Being is the true, the Self, and you are that; Śvetaketu asks why creatures who merge in Being daily do not know it",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 6.8, tr. Ganganatha Jha: https://www.wisdomlib.org/hinduism/book/chandogya-upanishad-shankara-bhashya/d/doc1145311.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: “you are that” is not a symbol, a figure like “you are a lion”, praise, or an idea to be practised; Śvetaketu, who thinks himself Uddālaka’s son, learns that he is Being itself",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 6.16.3 (bhashya/chandogya-upanishad.txt, ## 6.16.3)",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "Rāmānuja: “that” denotes Brahman, all-knowing; “thou” denotes the same Brahman in so far as the soul joined to matter is its body; both words keep their primary meaning and name one being in two aspects; “all this has that for its Self” says the same",
+      "fact": "Rāmānuja: “that” denotes Brahman, all-knowing; “thou” denotes the same Brahman in so far as the soul joined to matter is its body; both words keep their primary meaning and name one being in two aspects, not the absolute unity of a substance without differences; “all this has that for its Self” says the same",
       "type": "commentary",
       "source": "Rāmānuja, Śrībhāṣya 1.1.1, tr. Thibaut: https://ibiblio.org/sripedia/ebooks/sbe48/sbe48031.htm",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "Madhva: in truth you are not that, so let there be no stiffness in you; aitadātmyam means that all is under his control; “atat tvam asi, my son,” was said nine times with examples",
+      "fact": "Madhva: in truth you are not that, so let there be no stiffness in you, as in those who think “I am Brahman”; aitadātmyam means that all is under his control; creatures rest on him and have him as their root, so how could they be he? “atat tvam asi, my son,” was said nine times with examples",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 6.8–6.16 (bhashya/chandogya-upanishad.txt, ## 6.16.1, Setutila edition)",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary had him command “depend on him”; he states that creatures have him as root and support and cannot be him"
      }
     ]
    }
@@ -229,13 +230,13 @@
       "fact": "Śaṅkara: juices sour, sweet, bitter and pungent, brought to oneness as honey, keep no distinction; so creatures merged in Being in deep sleep, death and dissolution do not know it",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 6.9.1–6.9.2 (bhashya/chandogya-upanishad.txt, ## 6.9.2)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: as the juices of flowers, though joined and not knowing it, are different, so are souls from Viṣṇu, even when they do not know it; an unseen difference is not an absent one",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 6.8–6.16 (bhashya/chandogya-upanishad.txt, ## 6.16.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -249,7 +250,7 @@
       "fact": "Śaṅkara: because they merge in Being without knowing that they are of its nature, they return as what they were, marked by the impressions of works and knowledge; an impression once formed is not lost even after crores of ages",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 6.9.3 (bhashya/chandogya-upanishad.txt, ## 6.9.3)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -263,13 +264,13 @@
       "fact": "Śaṅkara: as one who slept in his own house and went to another village knows he has come from his house, why do creatures not know that they have come from Being?",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 6.9.4 (bhashya/chandogya-upanishad.txt, ## 6.9.4)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The sentence “you are that” is said nine times",
       "type": "scripture",
       "source": "chandogya-upanishad 6.8.7, 6.9.4, 6.10.3, 6.11.3, 6.12.3, 6.13.3, 6.14.3, 6.15.3, 6.16.3",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -283,13 +284,13 @@
       "fact": "Śaṅkara: water drawn from the sea by clouds falls as rain, becomes the Gaṅgā and other rivers and enters the sea again; there they do not know “I am the Gaṅgā, I am the Yamunā”",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 6.10.1 (bhashya/chandogya-upanishad.txt, ## 6.10.1)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: the rivers enter the sea, but only the sea is the sea, not the rivers; the difference itself is affirmed",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 6.8–6.16 (bhashya/chandogya-upanishad.txt, ## 6.16.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -303,7 +304,7 @@
       "fact": "Śaṅkara: waves, foam and bubbles are seen to perish when they return to water, but souls going daily to their cause in sleep, death and dissolution do not; let this be explained by an example",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 6.10.2–6.10.3 (bhashya/chandogya-upanishad.txt, ## 6.10.3)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -317,19 +318,19 @@
       "fact": "Śaṅkara: from its flowing and drying sap, and from this text, it is shown that plants are conscious, and that the view of the Buddhists and the followers of Kaṇāda is without substance",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 6.11.1–6.11.2 (bhashya/chandogya-upanishad.txt, ## 6.11.2)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: the word jīva in “pervaded by the jīva-self, drinking and rejoicing” is used of the Lord as the inner ruler, for what is unconscious cannot rejoice",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 6.5–6.7 (bhashya/chandogya-upanishad.txt, ## 6.7.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: the presiding soul of the tree is not independent, for it dries up; so Hari is known as different from it",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 6.8–6.16 (bhashya/chandogya-upanishad.txt, ## 6.16.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -343,7 +344,7 @@
       "fact": "Śaṅkara: the jīva, entered into speech, mind, breath and senses, withdraws from a branch when works bring about the loss of that part, and then the sap goes and the branch dries",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 6.11.2 (bhashya/chandogya-upanishad.txt, ## 6.11.2)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -357,7 +358,7 @@
       "fact": "Śaṅkara: one who wakes remembers and finishes the work left over; newborn creatures desire the breast and feel fear, which shows memory of past births; so the jīva does not die; how does this gross world arise from the subtle Being?",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 6.11.3 (bhashya/chandogya-upanishad.txt, ## 6.11.3)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -371,13 +372,13 @@
       "fact": "Śaṅkara: if you wish to see this for yourself, bring a fruit of this great banyan; when the tiny seed is broken he says: I see nothing",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 6.12.1 (bhashya/chandogya-upanishad.txt, ## 6.12.1)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The great banyan stands from the fineness that he does not perceive",
       "type": "scripture",
       "source": "chandogya-upanishad 6.12.2",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -391,13 +392,13 @@
       "fact": "Śaṅkara: though reasoning and scripture settle the meaning, very subtle things are hard to grasp for a mind attached to outer objects without strong faith; with faith the mind is collected, and then comes understanding",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 6.12.2 (bhashya/chandogya-upanishad.txt, ## 6.12.2)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: as in the tiny banyan seed the presiding being that will become the great tree is not seen, so is Hari within the soul",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 6.8–6.16 (bhashya/chandogya-upanishad.txt, ## 6.16.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -411,13 +412,13 @@
       "fact": "Śaṅkara: if that Being is the root of the world, why is it not perceived? teach me by an example",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 6.12.3 (bhashya/chandogya-upanishad.txt, ## 6.12.3)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "He is told to put salt in water",
       "type": "scripture",
       "source": "chandogya-upanishad 6.13.1",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -431,13 +432,13 @@
       "fact": "Śaṅkara: salt not grasped by sight and touch is there and is found by the tongue; so Being is present here in this body, a product of tejas, water and food, though not perceived by the senses, and will be found by another means",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 6.13.2 (bhashya/chandogya-upanishad.txt, ## 6.13.2)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: as salt pervading water is not seen though its taste is, so Viṣṇu who is within the conscious self is not seen, though different from it",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 6.8–6.16 (bhashya/chandogya-upanishad.txt, ## 6.16.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -451,7 +452,7 @@
       "fact": "Śaṅkara: if Being, though not perceived by the senses, can be found by another means, and by finding it I should be fulfilled, what is the means?",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 6.13.3 (bhashya/chandogya-upanishad.txt, ## 6.13.6)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -465,7 +466,7 @@
       "fact": "Śaṅkara: like the man brought blindfold from Gandhāra by robbers, one is brought from Being into the forest of the body, blindfolded by delusion, by the robbers merit and demerit, crying: I am his son, these are my kin, my wealth is lost, how shall I live?",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 6.14.1–6.14.2 (bhashya/chandogya-upanishad.txt, ## 6.14.2)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -479,19 +480,19 @@
       "fact": "Śaṅkara: a compassionate man frees him and shows the way, and being wise he asks from village to village; for one with a teacher the delay is only until the works that began this body are used up, like an arrow released, and then he attains Being",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 6.14.2 (bhashya/chandogya-upanishad.txt, ## 6.14.2)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: for one who takes his stand on this teaching the delay lasts only until the mortal body falls away, and then he is united with Brahman",
       "type": "commentary",
       "source": "Rāmānuja, Śrībhāṣya 1.1.7, tr. Thibaut: https://ibiblio.org/sripedia/ebooks/sbe48/sbe48040.htm",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: as one whose eyes were bound reaches his home by another’s direction, so by the teacher’s instruction a person reaches the Lord, who is different",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 6.8–6.16 (bhashya/chandogya-upanishad.txt, ## 6.16.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -505,7 +506,7 @@
       "fact": "Śaṅkara: by what steps does the knower who has a teacher attain Being? teach me that order by an example",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 6.14.3 (bhashya/chandogya-upanishad.txt, ## 6.14.3)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -519,7 +520,7 @@
       "fact": "Śaṅkara: the order of dying of the wandering soul is the very order by which the knower attains Being; the ignorant rises from Being and enters again a state formed before, the knower enters Being lit by the lamp of knowledge and does not return",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 6.15.1–6.15.2 (bhashya/chandogya-upanishad.txt, ## 6.15.2)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -533,7 +534,7 @@
       "fact": "Śaṅkara: if the dying and the one to be freed attain Being alike, why does the knower not return and the ignorant return? teach me the reason by an example",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 6.15.3 (bhashya/chandogya-upanishad.txt, ## 6.15.3)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -547,13 +548,19 @@
       "fact": "Śaṅkara: the contact of the heated axe with the palm is the same for the thief and the innocent, yet the one set on the false is burnt and the one set on the true is not",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 6.16.1–6.16.2 (bhashya/chandogya-upanishad.txt, ## 6.16.2)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: likewise, though both attain Being at the body’s fall, the knower does not return, while the ignorant, set on the falsity of modifications, becomes again a tiger or a god",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 6.16.3 (bhashya/chandogya-upanishad.txt, ## 6.16.3)",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "A man accused of theft is made to grasp a heated axe; the guilty one is burnt, the innocent one is not burnt and is let go",
+      "type": "scripture",
+      "source": "chandogya-upanishad 6.16.1–6.16.2",
+      "check": "confirmed"
      }
     ]
    }
@@ -567,13 +574,19 @@
       "fact": "Madhva: one who thinks himself Brahman, which he is not, is the thief, like a taker of another’s goods; one who firmly holds “I am not Viṣṇu, Hari is ever my master” is released",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 6.8–6.16 (bhashya/chandogya-upanishad.txt, ## 6.16.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: release and bondage come from being set or not set on the Self which is the root of the world; you are that",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 6.16.3 (bhashya/chandogya-upanishad.txt, ## 6.16.3)",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: the innocent man, set on the true, is not burnt because truth stands between him and the axe",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 6.16.2 (bhashya/chandogya-upanishad.txt, ## 6.16.2)",
+      "check": "confirmed"
      }
     ]
    }
@@ -587,19 +600,19 @@
       "fact": "Śaṅkara: awakened by his father he understood “I am Being itself”; the fruit is that the idea of being entitled as doer and enjoyer ceases",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 6.16.3 (bhashya/chandogya-upanishad.txt, ## 6.16.3)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: Śvetaketu, who desires release, is taught through “thou art that” to meditate on himself as having his Self in that which truly is",
       "type": "commentary",
       "source": "Rāmānuja, Śrībhāṣya 1.1.7, tr. Thibaut: https://ibiblio.org/sripedia/ebooks/sbe48/sbe48040.htm",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: nine times, with examples, difference is taught; release comes from knowing the Lord’s supremacy as different from all",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 6.8–6.16 (bhashya/chandogya-upanishad.txt, ## 6.16.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -613,39 +626,45 @@
       "fact": "Śaṅkara: Nārada came in the proper way to Sanatkumāra, lord of yogins, established in Brahman; he was told: declare what you know of the Self, and I shall tell you what is beyond your knowledge",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 7.1.1 (bhashya/chandogya-upanishad.txt, ## 7.1.1)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: the divine seer Nārada sought Kumāra, the best knower of Brahman, for a settled conclusion",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 7.1–7.15 (bhashya/chandogya-upanishad.txt, ## 7.15.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Aśvapati begins by asking whom each of them worships as the Self",
       "type": "scripture",
       "source": "chandogya-upanishad 5.12.1",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "7.1.2": [
    {
-    "hi": "चार वेदोंसे लेकर गणित, तर्क, ज्योतिष और संगीततक: उस समय जो कुछ पढ़ा जा सकता था, लगभग सब। नारद यह डींग मारनेके लिये नहीं गिनाते; उनसे पूछा गया था। उपनिषद् इनमेंसे किसी विद्याको छोटा नहीं कहती। सूची इसलिये लम्बी है कि अगले मन्त्रका वाक्य पूरे वजनसे गिरे।",
-    "en": "From the four Vedas to mathematics, logic, astronomy and music: nearly all that could be studied in that age. Nārada does not list it to boast; he was asked. The Upaniṣad does not look down on any of these sciences. The list is long so that the sentence in the next verse may fall with its full weight.",
+    "hi": "चार वेदोंसे लेकर गणित, तर्क, ज्योतिष और संगीततक: उस समय जो कुछ पढ़ा जा सकता था, लगभग सब। नारद यह डींग मारनेके लिये नहीं गिनाते; उनसे पूछा गया था। इनमेंसे कुछ फेंका नहीं जाता: थोड़ा आगे उनसे इसी पढ़ाईसे ध्यान शुरू करनेको कहा जायगा। सूची इसलिये लम्बी है कि अगले मन्त्रका वाक्य पूरे वजनसे गिरे।",
+    "en": "From the four Vedas to mathematics, logic, astronomy and music: nearly all that could be studied in that age. Nārada does not list it to boast; he was asked. None of it is thrown away: a little later he will be told to begin his meditation from these very studies. The list is long so that the sentence in the next verse may fall with its full weight.",
     "facts": [
      {
       "fact": "Śaṅkara: Nārada names what he knows because he was asked for it; the sciences include mathematics, logic, astronomy, and dance, song and instrumental music",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 7.1.2 (bhashya/chandogya-upanishad.txt, ## 7.1.2)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "“I am only one who knows the mantras, not one who knows the Self”",
       "type": "scripture",
       "source": "chandogya-upanishad 7.1.3",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "All these studies are name, and Nārada is told to meditate on name",
+      "type": "scripture",
+      "source": "chandogya-upanishad 7.1.4",
+      "check": "confirmed"
      }
     ]
    }
@@ -659,13 +678,13 @@
       "fact": "Śaṅkara: he knows only the meaning of words, and works; sorrow is the burning of the mind at not having reached the goal; may I be taken across the ocean of sorrow by the raft of Self-knowledge",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 7.1.3 (bhashya/chandogya-upanishad.txt, ## 7.1.3)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: because he lacks the settled conclusion of the sciences, even one who knows them all is called unknowing; so Nārada sought Kumāra",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 7.1–7.15 (bhashya/chandogya-upanishad.txt, ## 7.15.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -679,13 +698,13 @@
       "fact": "Śaṅkara: meditate on name with the thought of Brahman, as one worships an image with the thought of Viṣṇu",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 7.1.4 (bhashya/chandogya-upanishad.txt, ## 7.1.4)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: Uṣas presides over name, and the supreme Brahman is to be remembered in her; to meditate on name and the rest as being Brahman itself is harmful, as if one took a servant for the king",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 7.1–7.15 (bhashya/chandogya-upanishad.txt, ## 7.15.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -699,13 +718,13 @@
       "fact": "Śaṅkara: within the range of name he moves at will, like a king in his own domain; Nārada asks for something greater that deserves to be seen as Brahman",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 7.1.5 (bhashya/chandogya-upanishad.txt, ## 7.1.5)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The same question is asked of speech and of mind",
       "type": "scripture",
       "source": "chandogya-upanishad 7.2.2, 7.3.2",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -719,13 +738,13 @@
       "fact": "Śaṅkara: speech, the organ that utters the sounds that make up name, is greater than name, as a cause is greater than its effect and a father than a son; without speech there would be no study, no hearing of meaning, and right and wrong would not be known",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 7.2.1 (bhashya/chandogya-upanishad.txt, ## 7.2.1)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: Svāhā, who presides over speech, is greater than Uṣas in all qualities",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 7.1–7.15 (bhashya/chandogya-upanishad.txt, ## 7.15.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -739,19 +758,19 @@
       "fact": "Śaṅkara: mind moves speech to what is to be said, so speech is contained in mind, and what contains is greater; mind is called the Self because the Self is doer and enjoyer only when there is mind",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 7.3.1 (bhashya/chandogya-upanishad.txt, ## 7.3.1)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: Parjanya, who presides over mind, is greater than she who presides over speech",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 7.1–7.15 (bhashya/chandogya-upanishad.txt, ## 7.15.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "There is something greater than mind",
       "type": "scripture",
       "source": "chandogya-upanishad 7.3.2",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -771,5 +790,6 @@
   "7.2.2": "the fruit and the next question, the same as at 7.1.5 where they are opened",
   "7.3.2": "the fruit and the next question, the same as at 7.1.5 where they are opened"
  },
- "checked": false
+ "checked": true,
+ "applied": true
 }

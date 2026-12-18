@@ -3,45 +3,53 @@
   "1.5.16": [
    {
     "hi": "मनुष्य क्या-क्या पा सकता है, और किससे? यहाँ उत्तर सीधा है: तीन लोक और तीन साधन। सन्तानसे इस लोकमें अपना क्रम चलता है, कर्मकाण्डसे पितरोंका लोक मिलता है, और विद्यासे देवताओंका। विद्याका अर्थ यहाँ देवताका ध्यान है, आत्माका ज्ञान नहीं। शंकराचार्य इसलिये चेताते हैं कि ये तीनों साधन गिने हुए फल ही देते हैं; मोक्ष इनकी सूचीमें नहीं है। वह आगेकी बात है।",
-    "en": "What can a person gain, and by what? The answer here is plain: three worlds, three means. Children carry one's line on in this world, rites lead to the world of the ancestors, knowledge to that of the gods. Knowledge here is meditation on a deity, not yet knowledge of the Self. So Śaṅkara cautions that these three means yield measured results, each its own; liberation is not on their list. That comes later.",
+    "en": "What can a person gain, and by what? The answer here is plain: three worlds, three means. Children carry one's line on in this world, rites lead to the world of the ancestors, knowledge to that of the gods. Knowledge here is meditation on a deity, not yet knowledge of the Self. So Śaṅkara cautions that these three means yield limited results; liberation is not on their list. That comes later.",
     "facts": [
      {
       "fact": "Śaṅkara: each world has its own means, the human world a son, the ancestors' world rites such as the agnihotra, the gods' world knowledge",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.5.16 (bhashya/brihadaranyaka-upanishad.txt, ## 1.5.16)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: son, rites and the lower knowledge are means to the three worlds, not to liberation",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.5.18 (bhashya/brihadaranyaka-upanishad.txt, ## 1.5.18)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "1.5.17": [
    {
-    "hi": "मृत्युके पास पहुँचा पिता क्या सौंपता है? धन नहीं, अधूरे काम। जो पढ़ना था, जो यज्ञ करने थे, जो लोक जीतने थे — तीन वाक्योंमें वह सब पुत्रको दे देता है, और पुत्र उसे “मैं” कहकर अपना लेता है। शंकराचार्यके अनुसार इस तरह पिता कर्तव्यके बन्धनसे छूट जाता है। उसकी वाणी, मन और प्राण अब एक शरीरमें बँधे नहीं रहते; जैसे घड़ा फूटनेपर भीतरके दीपकका प्रकाश फैल जाता है। जिसका काम कोई सँभाल ले, उसे मरा हुआ नहीं मानना चाहिये। उस समय यह भार पुत्रपर ही माना जाता था, इसलिये यहाँ पुत्रकी ही बात है।",
-    "en": "What does a dying father hand over? Not wealth, but what he has left unfinished. The study still to be done, the sacrifices, the worlds to be won: in three short sentences he gives it all, and the son takes it up by saying “I am”. This, says Śaṅkara, frees the father from the bond of duty. His speech, mind and breath are no longer shut inside one body, just as a lamp's light spreads when the pot around it breaks. A man whose work is carried on should not be thought of as dead. In that age the charge was held to fall on a son, and so the text speaks only of him.",
+    "hi": "मृत्युके पास पहुँचा पिता क्या सौंपता है? धन नहीं, अपना कर्तव्य। वेद पढ़ना, यज्ञ करना, लोक जीतना — कुछ हुआ, कुछ रह गया; तीन छोटे वाक्योंमें वह सारा भार पुत्रको दे देता है, और पुत्र उसे “मैं” कहकर अपना लेता है। शंकराचार्यके अनुसार इस तरह पिता कर्तव्यके बन्धनसे छूट जाता है। उसकी वाणी, मन और प्राण अब एक शरीरमें बँधे नहीं रहते; जैसे घड़ा फूटनेपर भीतरके दीपकका प्रकाश फैल जाता है। शंकराचार्य यह भी कहते हैं कि जिसका पुत्र इस तरह काम सँभाल ले, वह पिता पुत्रके रूपमें यहीं है; उसे मरा हुआ नहीं मानना चाहिये। उस समय यह भार पुत्रपर ही माना जाता था, इसलिये यहाँ पुत्रकी ही बात है।",
+    "en": "What does a dying father hand over? Not wealth, but his duty. To study the Veda, to sacrifice, to win the worlds: some of it is done, some is not. In three short sentences he gives the whole charge, and the son takes it up by saying “I am”. This, says Śaṅkara, frees the father from the bond of duty. His speech, mind and breath are no longer shut inside one body, just as a lamp's light spreads when the pot around it breaks. Śaṅkara adds that a father whose son takes up his work in this way is still here, in the form of the son, and should not be thought of as dead. In that age the charge was held to fall on a son, and so the text speaks only of him.",
     "facts": [
      {
-      "fact": "Śaṅkara: the father makes over to the son his duty of study, sacrifice and winning worlds, and is himself freed from the bond of duty",
+      "fact": "Śaṅkara: the father makes over to the son his whole duty of study, sacrifice and winning worlds, both what he has done and what he has not, and is himself freed from the bond of duty",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.5.17 (bhashya/brihadaranyaka-upanishad.txt, ## 1.5.17)",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary spoke only of work left unfinished; the bhāṣya makes over the whole duty, what was done and what was not"
      },
      {
       "fact": "Śaṅkara: the father's speech, mind and prāṇa spread out in their divine form like the light of a lamp in a broken pot",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.5.17 (bhashya/brihadaranyaka-upanishad.txt, ## 1.5.17)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: a father with a son so taught remains in this world in the form of the son and is not to be thought dead",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.5.17 (bhashya/brihadaranyaka-upanishad.txt, ## 1.5.17)",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "The charge is laid on a son: this world is won by a son alone",
+      "type": "scripture",
+      "source": "brihadaranyaka-upanishad 1.5.16 and 1.5.17",
+      "check": "corrected",
+      "was": "the commentary said this with no fact behind it"
      }
     ]
    }
@@ -55,65 +63,72 @@
       "fact": "1.5.18–1.5.20 tell of divine speech, mind and prāṇa entering him from earth and fire, heaven and sun, water and moon",
       "type": "scripture",
       "source": "brihadaranyaka-upanishad 1.5.18–1.5.20",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: divine speech is the source of everyone's speech, obstructed by faults such as attachment; when these go it pervades, like water when its barrier is broken",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.5.18 (bhashya/brihadaranyaka-upanishad.txt, ## 1.5.18)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: that speech is free of untruth and other faults, and is unfailing",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.5.18 (bhashya/brihadaranyaka-upanishad.txt, ## 1.5.18)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "1.5.20": [
    {
-    "hi": "यदि कोई सबका आत्मा हो जाय, तो क्या सबका दुःख भी उसपर न टूट पड़े? शंकराचार्य यही शंका उठाते हैं। उत्तर यह है कि दुःख “मैं” और “मेरा” की बाड़के भीतर उगता है। गाली चुभती है, क्योंकि हम मानते हैं कि वह मुझे दी गयी। किसीकी मृत्यु रुलाती है, क्योंकि वह मेरा था। जिसमें यह बाड़ नहीं रही, उससे दुःख किस जगह चिपके? वह प्राणकी तरह है, जो चले या ठहरे, थकता नहीं। मध्वाचार्यके अनुसार यह मुक्त जीवका वर्णन है: वह प्राणियोंके बीच रहकर भी दुःखी नहीं होता।",
-    "en": "If someone becomes the Self of all, will not everybody's pain fall upon him? Śaṅkara himself raises the doubt. Pain, he answers, grows inside the fence of “I” and “mine”. An insult stings because I take it as meant for me. A death makes us weep because the dead one was ours. Where that fence is gone, what is there for sorrow to cling to? Such a person is like prāṇa, which does not tire whether it moves or rests. Madhva takes this as a picture of the released soul, who lives among beings and yet does not suffer.",
+    "hi": "यदि कोई सबका आत्मा हो जाय, तो क्या सबका दुःख भी उसपर न टूट पड़े? शंकराचार्य यही शंका उठाते हैं। उत्तर यह है कि दुःख “मैं” और “मेरा” की बाड़के भीतर उगता है। गाली चुभती है, क्योंकि हम मानते हैं कि वह मुझे दी गयी। किसीकी मृत्यु रुलाती है, क्योंकि वह मेरा था। जिसमें यह बाड़ नहीं रही, उससे दुःख किस जगह चिपके? वह प्राणकी तरह है, जो चले या ठहरे, न व्यथित होता है, न नष्ट। मध्वाचार्यके अनुसार यह मुक्त जीवका वर्णन है: वह प्राणियोंके बीच रहकर भी दुःखी नहीं होता।",
+    "en": "If someone becomes the Self of all, will not everybody's pain fall upon him? Śaṅkara himself raises the doubt. Pain, he answers, grows inside the fence of “I” and “mine”. An insult stings because I take it as meant for me. A death makes us weep because the dead one was ours. Where that fence is gone, what is there for sorrow to cling to? Such a person is like prāṇa, which is neither troubled nor harmed, whether it moves or rests. Madhva takes this as a picture of the released soul, who lives among beings and yet does not suffer.",
     "facts": [
      {
       "fact": "Śaṅkara raises the objection that the Self of all would share all beings' pain, and answers that pain belongs to those who think of themselves as limited (I was insulted; he was my son)",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.5.20 (bhashya/brihadaranyaka-upanishad.txt, ## 1.5.20)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: the one entered by the three divine powers is the released soul, who is not sorrowful though he dwells among beings",
       "type": "commentary",
       "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on this brāhmaṇa (bhashya/brihadaranyaka-upanishad.txt, ## 1.5.16, Setutila edition)",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "Divine prāṇa, moving or not moving, is neither troubled nor harmed, and he who knows thus is as this deity is",
+      "type": "scripture",
+      "source": "brihadaranyaka-upanishad 1.5.20; Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.5.20 (bhashya/brihadaranyaka-upanishad.txt, ## 1.5.20)",
+      "check": "corrected",
+      "was": "the commentary said prāṇa does not tire, which belongs to 1.5.21, and had no fact for it"
      }
     ]
    }
   ],
   "1.5.21": [
    {
-    "hi": "बोलते-बोलते वाणी थक जाती है, देखते-देखते आँख। साँस नहीं थकती; हम सोते हैं, तब भी वह चलती रहती है। इसी छोटी-सी बातसे यहाँ मृत्युको पहचाना गया है: वह अन्तमें आनेवाली कोई घटना नहीं, थकान बनकर हर दिन आती है। इन्द्रियोंने हार मानकर होड़ नहीं बढ़ायी; जो श्रेष्ठ निकला, उसीमें मिल गयीं और उसीका नाम ले लिया। मध्वाचार्यके यहाँ यह भगवान्‌की सेवाकी कथा है: भगवान् हरिने कहा कि जो अपना काम बिना रुके करे, वही श्रेष्ठ है, और केवल वायु नहीं थके।",
-    "en": "Speech tires of speaking, the eye of seeing. Breath does not tire; it goes on even while we sleep. From this small fact the passage recognises death: it is no event waiting at the end, but comes every day as weariness. The beaten organs do not prolong the quarrel. They join the one who proved best and take his name. Madhva hears in it a story of service to the Lord: Hari declared that whoever does his work without rest is the best, and Vāyu alone did not tire.",
+    "hi": "बोलते-बोलते वाणी थक जाती है, देखते-देखते आँख। साँस नहीं थकती; हम सोते हैं, तब भी वह चलती रहती है। इसी छोटी-सी बातसे यहाँ मृत्युको पहचाना गया है: वह केवल जीवनके अन्तमें नहीं, थकान बनकर हर दिन आती है। इन्द्रियोंने हार मानकर होड़ नहीं बढ़ायी; जो श्रेष्ठ निकला, उसीमें मिल गयीं और उसीका नाम ले लिया। मध्वाचार्यके यहाँ यह भगवान्‌की सेवाकी कथा है: भगवान् हरिने कहा कि जो अपना काम बिना रुके करे, वही श्रेष्ठ है, और केवल वायु नहीं थके।",
+    "en": "Speech tires of speaking, the eye of seeing. Breath does not tire; it goes on even while we sleep. From this small fact the passage recognises death: it comes not only at the end of life, but every day, as weariness. The beaten organs do not prolong the quarrel. They join the one who proved best and take his name. Madhva hears in it a story of service to the Lord: Hari declared that whoever does his work without rest is the best, and Vāyu alone did not tire.",
     "facts": [
      {
       "fact": "Śaṅkara: death in the form of weariness made the organs fall away from their work, and even now they tire, while the chief prāṇa goes on unwearied",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.5.21 (bhashya/brihadaranyaka-upanishad.txt, ## 1.5.21)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the organs resolved to take prāṇa as their own self, since their own vows could not keep death off",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.5.21 (bhashya/brihadaranyaka-upanishad.txt, ## 1.5.21)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: Hari told the disputing gods that the one who does his work without rest is the best; weariness reached them all but not Vāyu, who kept on with the Lord's work",
       "type": "commentary",
       "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on this brāhmaṇa (bhashya/brihadaranyaka-upanishad.txt, ## 1.5.16, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -127,7 +142,7 @@
       "fact": "Śaṅkara: having inquired both in the body and among the gods, it is settled that the vow of prāṇa and Vāyu is unbroken",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.5.22 (bhashya/brihadaranyaka-upanishad.txt, ## 1.5.22)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -141,19 +156,19 @@
       "fact": "Śaṅkara: the sun rises from and sets in Vāyu, and in the body, as the eye, from and in prāṇa at waking and sleep",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.5.23 (bhashya/brihadaranyaka-upanishad.txt, ## 1.5.23)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the vow is held with the thought that all organs and gods are one's own self and that one is the prāṇa that moves everything; once begun it should be completed",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.5.23 (bhashya/brihadaranyaka-upanishad.txt, ## 1.5.23)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: the vow is the worship of the haṃsa in the form of the breath; the two gods in haṃsa form set breathing in motion, and one should remember that form while breathing in and out",
       "type": "commentary",
       "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on this brāhmaṇa (bhashya/brihadaranyaka-upanishad.txt, ## 1.5.16, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -167,19 +182,19 @@
       "fact": "Śaṅkara: the whole world, manifest and unmanifest, is just name, form and action and is not the Self; this is said so that one may turn away from it, for a mind not turned away from the non-self does not set out to know the Self",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.6.1 (bhashya/brihadaranyaka-upanishad.txt, ## 1.6.1)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: particular names arise from speech in general as grains of salt from a mountain of salt",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.6.1 (bhashya/brihadaranyaka-upanishad.txt, ## 1.6.1)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "1.6.2 says of forms and the eye what 1.6.1 says of names and speech",
       "type": "scripture",
       "source": "brihadaranyaka-upanishad 1.6.2",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -193,19 +208,19 @@
       "fact": "Śaṅkara: name, form and action depend on each other like three staves supporting one another, and are one as this body, the aggregate of body and organs",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.6.3 (bhashya/brihadaranyaka-upanishad.txt, ## 1.6.3)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the whole nature of saṃsāra, the field of ignorance, has been shown; from here the Self, the field of knowledge, is to be learnt",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.6.3 (bhashya/brihadaranyaka-upanishad.txt, ## 1.6.3)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: prāṇa is Vāyu, name is his wife Bhāratī and form is Rudra, both in his control",
       "type": "commentary",
       "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on this brāhmaṇa (bhashya/brihadaranyaka-upanishad.txt, ## 1.6.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -219,13 +234,13 @@
       "fact": "Śaṅkara: the king gives a thousand cows for the mere offer to teach Brahman",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.1.1, in Swāmī Mādhavānanda's English translation: https://www.wisdomlib.org/hinduism/book/the-brihadaranyaka-upanishad/d/doc117945.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: Gārgya stands for knowledge of the conditioned Brahman, Ajātaśatru for the unconditioned; the story form with a first view and a conclusion makes a difficult subject easier to grasp",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.1.1, in Swāmī Mādhavānanda's English translation: https://www.wisdomlib.org/hinduism/book/the-brihadaranyaka-upanishad/d/doc117945.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -239,25 +254,25 @@
       "fact": "2.1.2–2.1.13 name in turn twelve seats: sun, moon, lightning, space, air, fire, water, mirror, sound behind a walker, quarters, shadow, self",
       "type": "scripture",
       "source": "brihadaranyaka-upanishad 2.1.2–2.1.13",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the result accords with the attribute under which one meditates",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.1.2, in Swāmī Mādhavānanda's English translation: https://www.wisdomlib.org/hinduism/book/the-brihadaranyaka-upanishad/d/doc117945.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: Gārgya's Brahman is the conditioned one, the object of ignorance; the king already knows each",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.1.1–2.1.2, in Swāmī Mādhavānanda's English translation: https://www.wisdomlib.org/hinduism/book/the-brihadaranyaka-upanishad/d/doc117945.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: Hari is to be worshipped in sun, moon, lightning and the rest, but release comes after worshipping him in one's own heart",
       "type": "commentary",
       "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on this brāhmaṇa (bhashya/brihadaranyaka-upanishad.txt, ## 2.1.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -271,13 +286,13 @@
       "fact": "The person in space is worshipped as the full and unmoving; the fruit is being filled with offspring and cattle",
       "type": "scripture",
       "source": "brihadaranyaka-upanishad 2.1.5",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the results follow the two attributes, full and unmoving",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.1.5, in Swāmī Mādhavānanda's English translation: https://www.wisdomlib.org/hinduism/book/the-brihadaranyaka-upanishad/d/doc117945.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -291,7 +306,7 @@
       "fact": "Śaṅkara: the one being is in the mirror and other reflecting objects such as a sword, and in the pure intellect; its attribute is shining, and so is the result",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.1.9, in Swāmī Mādhavānanda's English translation: https://www.wisdomlib.org/hinduism/book/the-brihadaranyaka-upanishad/d/doc117945.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -305,13 +320,13 @@
       "fact": "Śaṅkara: the being in the shadow is in the body ignorance, a covering; its attribute is death",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.1.12, in Swāmī Mādhavānanda's English translation: https://www.wisdomlib.org/hinduism/book/the-brihadaranyaka-upanishad/d/doc117945.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The fruit is a full span of life, death not coming before its time",
       "type": "scripture",
       "source": "brihadaranyaka-upanishad 2.1.12",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -325,7 +340,7 @@
       "fact": "Śaṅkara: the being in the self is Hiraṇyagarbha, in the intellect and the heart; Gārgya's conceptions are exhausted, each being known to the king, and he is silent",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.1.13, in Swāmī Mādhavānanda's English translation: https://www.wisdomlib.org/hinduism/book/the-brihadaranyaka-upanishad/d/doc117945.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -339,13 +354,13 @@
       "fact": "Śaṅkara: the meditations and their results are not mere eulogy, yet by that much Brahman is not known; Gārgya asks to become a pupil",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.1.14, in Swāmī Mādhavānanda's English translation: https://www.wisdomlib.org/hinduism/book/the-brihadaranyaka-upanishad/d/doc117945.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: after worshipping the Lord in the deities and reaching them, release comes only by worshipping him in one's own heart; hence “by this much it is not known”",
       "type": "commentary",
       "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on this brāhmaṇa (bhashya/brihadaranyaka-upanishad.txt, ## 2.1.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -359,25 +374,25 @@
       "fact": "Śaṅkara: the king takes Gārgya's hand because he is abashed, to reassure him",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.1.15, in Swāmī Mādhavānanda's English translation: https://www.wisdomlib.org/hinduism/book/the-brihadaranyaka-upanishad/d/doc117945.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: if the vital force were the experiencer it would perceive the names called out; since it does not, the experiencer is another",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.1.15, in Swāmī Mādhavānanda's English translation: https://www.wisdomlib.org/hinduism/book/the-brihadaranyaka-upanishad/d/doc117945.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: the sleeper is not roused by the names such as Soma but by the touch, to show the special link of the soul with the Lord in its own heart",
       "type": "commentary",
       "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on this brāhmaṇa (bhashya/brihadaranyaka-upanishad.txt, ## 2.1.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Ajātaśatru calls it against the usual order for a brāhmaṇa to come to a kṣatriya to be taught of Brahman",
       "type": "scripture",
       "source": "brihadaranyaka-upanishad 2.1.15",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -391,7 +406,7 @@
       "fact": "Śaṅkara: the questions are asked to teach the self's own nature, free of action, its instruments and its results; in deep sleep no pleasure or pain, the result of work, is perceived",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.1.16, in Swāmī Mādhavānanda's English translation: https://www.wisdomlib.org/hinduism/book/the-brihadaranyaka-upanishad/d/doc117945.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -405,13 +420,13 @@
       "fact": "Śaṅkara: when the organs are withdrawn the self rests in its own self; its worldly state is due to its connection with the organs as adjuncts",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.1.17, in Swāmī Mādhavānanda's English translation: https://www.wisdomlib.org/hinduism/book/the-brihadaranyaka-upanishad/d/doc117945.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: the vijñānamaya is the supreme Lord, in whom the soul was asleep; when he takes in the organs the soul is said to sleep, for the soul does not knowingly take them in",
       "type": "commentary",
       "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on this brāhmaṇa (bhashya/brihadaranyaka-upanishad.txt, ## 2.1.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -425,19 +440,19 @@
       "fact": "Śaṅkara: “as it were” marks the dream achievements as false, since they are contradicted in waking; the dreamer moves only in his own body",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.1.18, in Swāmī Mādhavānanda's English translation: https://www.wisdomlib.org/hinduism/book/the-brihadaranyaka-upanishad/d/doc117945.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the dream objects are seen, so the seer is other than they and is pure",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.1.18, in Swāmī Mādhavānanda's English translation: https://www.wisdomlib.org/hinduism/book/the-brihadaranyaka-upanishad/d/doc117945.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: the supreme Self always moves about with the prāṇas like a great king, while the soul only sometimes sees itself in dream as a king or a brāhmaṇa",
       "type": "commentary",
       "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on this brāhmaṇa (bhashya/brihadaranyaka-upanishad.txt, ## 2.1.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -451,13 +466,13 @@
       "fact": "Śaṅkara: the child, emperor and brāhmaṇa are cited for their happiness in their normal state, not for their sleep, which is no different from others'; the self in deep sleep is in its own nature, beyond relative misery",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.1.19, in Swāmī Mādhavānanda's English translation: https://www.wisdomlib.org/hinduism/book/the-brihadaranyaka-upanishad/d/doc117945.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: the bliss is the supreme Self, “atighnī” nearness to him; the child is Rudra, the great king Vāyu, the great brāhmaṇa Brahmā",
       "type": "commentary",
       "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on this brāhmaṇa (bhashya/brihadaranyaka-upanishad.txt, ## 2.1.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -471,19 +486,19 @@
       "fact": "Śaṅkara: the parable of the prince brought up in a fowler's home, who learns from a compassionate man that he is a king's son; so the self, like a spark parted from the fire, learns from the teacher that it is Brahman",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.1.20, in Swāmī Mādhavānanda's English translation: https://www.wisdomlib.org/hinduism/book/the-brihadaranyaka-upanishad/d/doc117945.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: passages on creation are meant to strengthen the idea of oneness, not to establish multiplicity",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.1.20, in Swāmī Mādhavānanda's English translation: https://www.wisdomlib.org/hinduism/book/the-brihadaranyaka-upanishad/d/doc117945.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: Viṣṇu is the creator, protector, dissolver, controller and giver of release; the soul is not the creator of all prāṇas, worlds, gods and beings",
       "type": "commentary",
       "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on this brāhmaṇa (bhashya/brihadaranyaka-upanishad.txt, ## 2.1.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -497,25 +512,25 @@
       "fact": "2.1.20 calls the prāṇas truth; 2.2.1 describes the middle prāṇa as a young one with seat, post and tether",
       "type": "scripture",
       "source": "brihadaranyaka-upanishad 2.1.20 and 2.2.1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: it is like a young one because it is not keen towards objects as the other organs are; like a calf it leans on the post of strength, and food binds prāṇa and body together like a rope",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.2.1 (bhashya/brihadaranyaka-upanishad.txt, ## 2.2.1)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the rivals are the attachments born of the seven openings of the head, called kin because they are inborn",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.2.1 (bhashya/brihadaranyaka-upanishad.txt, ## 2.2.1)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: Vāyu dwells in all beings in the form of a calf, food is his rope and Lord Hari his post",
       "type": "commentary",
       "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on this brāhmaṇa (bhashya/brihadaranyaka-upanishad.txt, ## 2.2.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -529,33 +544,33 @@
       "fact": "Śaṅkara: these seven, being prāṇa's food, attend on it constantly; the lower lid is linked with earth as being below, the upper with heaven as being above",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.2.2 (bhashya/brihadaranyaka-upanishad.txt, ## 2.2.2)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: seven gods headed by Sadāśiva worship Vāyu who stands in the right eye",
       "type": "commentary",
       "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on this brāhmaṇa (bhashya/brihadaranyaka-upanishad.txt, ## 2.2.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "2.2.3": [
    {
-    "hi": "एक पहेली: ऐसा कौन-सा प्याला है जो उलटा रखा है, फिर भी भरा है? उत्तर हमारे कंधोंपर है। पेंदी ऊपर, यानी खोपड़ी; मुँह नीचे। यज्ञके प्यालेमें सोम भरा जाता था; शंकराचार्यके अनुसार वैसे ही सिरमें इन्द्रियाँ भरी हैं, और वे “यश” हैं, क्योंकि शब्द आदिका सारा ज्ञान उन्हींसे होता है। बाहरका यज्ञ इस तरह अपने ही शरीरमें दिखाया गया। जिसे हम साधारण समझते हैं, वह देखना-सुनना भी ऋषियोंका बैठना है।",
-    "en": "A riddle: which bowl is kept upside down and is full all the same? The answer rests on our shoulders. Its base above is the skull, its mouth below. In the sacrifice such a bowl was filled with Soma; in the same way, says Śaṅkara, the head is filled with the senses, and they are called glory because all our knowledge of sound and the rest comes through them. So the rite outside is shown within our own body. Seeing and hearing, which we think so ordinary, are a sitting of seers.",
+    "hi": "एक पहेली: ऐसा कौन-सा प्याला है जो उलटा रखा है, फिर भी भरा है? उत्तर हमारे कंधोंपर है। पेंदी ऊपर, यानी खोपड़ी; मुँह नीचे। यज्ञके प्यालेमें सोम भरा जाता था; शंकराचार्यके अनुसार वैसे ही सिरमें इन्द्रियाँ भरी हैं, और वे “यश” हैं, क्योंकि शब्द आदिका सारा ज्ञान उन्हींसे होता है। बाहरका यज्ञ इस तरह अपने ही शरीरमें दिखाया गया। देखना-सुनना हमें साधारण लगता है, पर मन्त्रके अनुसार वहाँ ऋषि बैठे हैं।",
+    "en": "A riddle: which bowl is kept upside down and is full all the same? The answer rests on our shoulders. Its base above is the skull, its mouth below. In the sacrifice such a bowl was filled with Soma; in the same way, says Śaṅkara, the head is filled with the senses, and they are called glory because all our knowledge of sound and the rest comes through them. So the rite outside is shown within our own body. Seeing and hearing seem ordinary to us, yet the verse says that seers are seated there.",
     "facts": [
      {
       "fact": "Śaṅkara: the head is shaped like the bowl, its mouth being the opening and the skull the base above; as Soma is in the bowl, so the prāṇas are in the head",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.2.3 (bhashya/brihadaranyaka-upanishad.txt, ## 2.2.3)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the prāṇas, the ear and the rest, are glory because they are the cause of the knowledge of sound and other objects",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.2.3 (bhashya/brihadaranyaka-upanishad.txt, ## 2.2.3)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -569,19 +584,19 @@
       "fact": "Śaṅkara: the teacher points to the ears, eyes and nostrils in turn; speech is the seventh",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.2.4 (bhashya/brihadaranyaka-upanishad.txt, ## 2.2.4)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: he who knows this becomes the middle prāṇa and is only the enjoyer, not a thing enjoyed",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.2.4 (bhashya/brihadaranyaka-upanishad.txt, ## 2.2.4)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: Gautama is a name of Rudra, Viśvāmitra of Āditya, and so on with the others",
       "type": "commentary",
       "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on this brāhmaṇa (bhashya/brihadaranyaka-upanishad.txt, ## 2.2.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -589,25 +604,25 @@
   "2.3.1": [
    {
     "hi": "आगे “नेति नेति” कहना है, पर नकारनेसे पहले यह तो दिखाना होगा कि नकारना क्या है। इसलिये यहाँ सब कुछ दो टोकरियोंमें रख दिया गया: एकमें वह जो ठोस है, टिका है और मिटता है; दूसरीमें वह जो सूक्ष्म है, बहता है और पकड़में नहीं आता। शंकराचार्यके अनुसार ये ब्रह्मपर हमारे अज्ञानके चढ़ाये रूप हैं; इन्हींको हटानेसे वह दिखाया जायगा। रामानुजाचार्यके अनुसार ये उसके सच्चे प्रकार हैं। मध्वाचार्य इन्हें प्रतिमा-जैसा मानते हैं, उसका अपना स्वरूप नहीं।",
-    "en": "The words “neti neti” lie ahead; but before anything can be denied, it must be shown what there is to deny. So everything is sorted here into two baskets: what is solid, stays put and perishes; and what is subtle, moves and slips out of the hand. For Śaṅkara these are forms our ignorance lays upon Brahman, and by taking them away he will be pointed out. For Rāmānuja they are real modes of his. Madhva likens them to an image of him, not his own nature.",
+    "en": "The words “neti neti” lie ahead; but before anything can be denied, it must be shown what there is to deny. So everything is sorted here into two baskets: what is solid, stays put and perishes; and what is subtle, moves and slips out of the hand. For Śaṅkara these are forms our ignorance lays upon Brahman, and by taking them away Brahman will be pointed out. For Rāmānuja they are real modes of Brahman. Madhva likens them to an image of Brahman, not its own nature.",
     "facts": [
      {
       "fact": "Śaṅkara: the section sets out the two forms, superimposed by ignorance, by whose removal Brahman is indicated as “neti neti”",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.3.1 (bhashya/brihadaranyaka-upanishad.txt, ## 2.3.1)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: the forms taught here are distinctive attributes and modes of Brahman, which the text would not first teach and then deny",
       "type": "commentary",
       "source": "Rāmānuja's Śrībhāṣya on Brahma-sūtra 3.2.21, in Thibaut's translation (SBE 48): https://sacred-texts.com/hin/sbe48/sbe48365.htm",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: this formed and formless is Brahman's form as an image (pratimā), not his own nature",
       "type": "commentary",
       "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on this brāhmaṇa (bhashya/brihadaranyaka-upanishad.txt, ## 2.3.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -615,45 +630,53 @@
   "2.3.2": [
    {
     "hi": "घड़ा दीवारसे टकराता है और टूट जाता है। शंकराचार्य इसी बातसे चारों शब्द जोड़ते हैं: जिसका आकार है, उसकी सीमा है; जिसकी सीमा है, वह दूसरेसे टकराता है; जो टकराता है, वह मिटता है। पृथ्वी, जल और अग्नि ऐसे ही हैं। इन सबका निचोड़ सूर्यका तपता मण्डल है। वह कितना भी चमके, दीखनेवाली वस्तुओंमें ही गिना गया है।",
-    "en": "A pot strikes a wall and breaks. From this Śaṅkara ties the four words together: what has shape has limits; what has limits runs up against other things; what does so perishes. Earth, water and fire are like this. The best of them all is the blazing disc of the sun. However bright it is, it is still counted among the things we can see.",
+    "en": "A pot strikes a wall and breaks. From this Śaṅkara ties the four words together: what has shape has limits; what has limits runs up against other things; what does so perishes. Earth, water and fire are like this. The essence of them all is the blazing disc of the sun. However bright it is, it is still counted among the things we can see.",
     "facts": [
      {
       "fact": "Śaṅkara: the formed is the three elements earth, water and fire; being limited, like a pot against a pillar or wall, it conflicts with other things and is therefore mortal",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.3.2 (bhashya/brihadaranyaka-upanishad.txt, ## 2.3.2)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the sun's disc is the essence of the three elements, itself formed",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.3.2 (bhashya/brihadaranyaka-upanishad.txt, ## 2.3.2)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "2.3.3": [
    {
-    "hi": "हवाको कोई तोड़ नहीं सकता, आकाशसे कुछ टकराता नहीं। जिसकी रेखा नहीं खिंची, वह इसीलिये यहाँ अमृत कहा गया। इसका सार वह पुरुष है जो सूर्यके मण्डलमें है, पर मण्डलकी तरह दीखता नहीं। मध्वाचार्यके अनुसार वे भगवान् विष्णु हैं। शंकराचार्य इसे भी अन्तिम सत्य नहीं मानते: सूक्ष्म होना अभी असीम होना नहीं है।",
-    "en": "Nobody can break the wind, and nothing knocks against space. What has no outline is called immortal here for that very reason. Its essence is the person who is in the sun's orb, yet is not seen as the orb is seen. For Madhva he is Lord Viṣṇu. Śaṅkara does not take even this one as the final truth: to be subtle is not yet to be without limit.",
+    "hi": "हवाको कोई तोड़ नहीं सकता, आकाशसे कुछ टकराता नहीं। जिसकी रेखा नहीं खिंची, वह इसीलिये यहाँ अमृत कहा गया। इसका सार वह पुरुष है जो सूर्यके मण्डलमें है, पर मण्डलकी तरह दीखता नहीं। मध्वाचार्यके अनुसार वे भगवान् विष्णु हैं। शंकराचार्यके अनुसार वे हिरण्यगर्भ हैं, यानी प्राण; और यह अमूर्त भी ब्रह्मपर चढ़ा एक रूप ही है, जिसे “नेति नेति” आगे हटा देगा।",
+    "en": "Nobody can break the wind, and nothing knocks against space. What has no outline is called immortal here for that very reason. Its essence is the person who is in the sun's orb, yet is not seen as the orb is seen. For Madhva he is Lord Viṣṇu. For Śaṅkara he is Hiraṇyagarbha, that is, prāṇa; and the formless too is only a form laid upon Brahman, which “neti neti” will presently take away.",
     "facts": [
      {
       "fact": "Śaṅkara: air and the mid-region, being formless and unlimited, conflict with nothing and so are immortal; the person in the orb is not perceived as the orb is",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.3.3 (bhashya/brihadaranyaka-upanishad.txt, ## 2.3.3)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: the person in the orb is Lord Viṣṇu",
       "type": "commentary",
       "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on this brāhmaṇa (bhashya/brihadaranyaka-upanishad.txt, ## 2.3.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the formless too is one of the two forms whose removal points to Brahman",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.3.1 (bhashya/brihadaranyaka-upanishad.txt, ## 2.3.1)",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary gave as Śaṅkara’s reason that the subtle is not yet without limit; on this verse he calls the formless unlimited (aparicchinna)"
+     },
+     {
+      "fact": "Śaṅkara: the person in the orb is Hiraṇyagarbha, called prāṇa",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.3.3 (bhashya/brihadaranyaka-upanishad.txt, ## 2.3.3)",
+      "check": "corrected",
+      "was": "the commentary gave only Madhva’s view of who this person is"
      }
     ]
    }
@@ -667,7 +690,7 @@
       "fact": "Śaṅkara: the body has its worth through the eye as the outer world through the sun's disc; the eyes are said to come into being first",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.3.4 (bhashya/brihadaranyaka-upanishad.txt, ## 2.3.4)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -684,5 +707,6 @@
   "2.1.10": "the sound behind a walker, part of the run of twelve opened at 2.1.2",
   "2.1.11": "the quarters, part of the run of twelve opened at 2.1.2"
  },
- "checked": false
+ "checked": true,
+ "applied": true
 }

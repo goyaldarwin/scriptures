@@ -921,5 +921,6 @@
   "1.7.9": "completes the result opened at 1.7.7",
   "1.8.3": "only a step in the talk: leave to ask is sought and given"
  },
- "checked": true
+ "checked": true,
+ "applied": true
 }

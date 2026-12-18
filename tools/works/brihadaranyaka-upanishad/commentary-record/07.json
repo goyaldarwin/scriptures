@@ -9,39 +9,40 @@
       "fact": "Śākalya challenges Yājñavalkya for speaking down to the brāhmaṇas, and Yājñavalkya offers as his knowledge of Brahman the quarters with their gods and supports",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 3.9.19 (bhashya/brihadaranyaka-upanishad.txt, ## 3.9.19)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: since Brahman is the support of all, knowing the quarters with their supports is knowing Brahman too, so this answers “what Brahman do you know”",
       "type": "commentary",
       "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on 3.9.19, “sarvapratiṣṭhātvena brahmaṇo ’pi jñānaṃ bhavati” (bhashya/brihadaranyaka-upanishad.txt, ## 3.9.26, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "3.9.20": [
    {
-    "hi": "पूर्व दिशासे आरम्भ होता है, और बाहरका सूर्य कदम-कदम भीतर आता है। शंकराचार्य याद दिलाते हैं कि वेदमें सूर्यको विराट् पुरुषकी आँखसे जन्मा कहा गया है; जो जिससे जन्मा, वह उसीपर टिका है। आँख रूपोंके लिये बनी है। और रूप? देखी हुई वस्तु सामनेसे हट जाय, तब भी मनमें बनी रहती है; रूप हृदयमें ही जाने और याद किये जाते हैं। जो जगत् हमसे अलग खड़ा लगता था, उसकी डोर हृदयतक पहुँच गयी। मध्वाचार्य इसे देवताओंकी सीढ़ी पढ़ते हैं: हर देवता अपनेसे बड़ेके सहारे है, और हृदयके स्थानपर उमा हैं।",
-    "en": "The east comes first, and step by step the sun out there is brought inside. Śaṅkara recalls that the Veda has the sun born from the eye of the cosmic Person, and what is born of a thing rests on it. The eye is made for forms. And forms? A thing once seen stays in the mind after it has gone from sight; it is in the heart that forms are known and remembered. The world that seemed to stand apart from us has been traced back to the heart. Madhva reads a stair of deities here: each leans on one greater, and Umā stands in the place of the heart.",
+    "hi": "पूर्व दिशासे आरम्भ होता है, और बाहरका सूर्य कदम-कदम भीतर आता है। शंकराचार्य याद दिलाते हैं कि वेदमें सूर्यको विराट् पुरुषकी आँखसे जन्मा कहा गया है; जो जिससे जन्मा, वह उसीपर टिका है। आँख रूपोंके लिये बनी है। और रूप? देखी हुई वस्तु सामनेसे हट जाय, तब भी मनमें बनी रहती है; रूप हृदयमें ही जाने और याद किये जाते हैं। जो जगत् हमसे अलग खड़ा लगता था, उसकी डोर हृदयतक पहुँच गयी। मध्वाचार्य इसे देवताओंकी सीढ़ी पढ़ते हैं: हर देवता किसी दूसरे देवताके सहारे है, और हृदयके स्थानपर उमा हैं।",
+    "en": "The east comes first, and step by step the sun out there is brought inside. Śaṅkara recalls that the Veda has the sun born from the eye of the cosmic Person, and what is born of a thing rests on it. The eye is made for forms. And forms? A thing once seen stays in the mind after it has gone from sight; it is in the heart that forms are known and remembered. The world that seemed to stand apart from us has been traced back to the heart. Madhva reads a stair of deities here: each leans on another, and Umā stands in the place of the heart.",
     "facts": [
      {
       "fact": "Śaṅkara: the mantras say the sun was born from the eye (cakṣoḥ sūryo ajāyata), and an effect rests on its cause",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 3.9.20 (bhashya/brihadaranyaka-upanishad.txt, ## 3.9.20)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the eye is made for grasping forms; forms are known by the heart, and remembered there as impressions, so they rest in the heart",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 3.9.20 (bhashya/brihadaranyaka-upanishad.txt, ## 3.9.20)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: the sun's support is Manu Svāyambhuva, named the eye, his is Indra as form, and Indra's is Umā, who is the principle of intellect, the heart",
       "type": "commentary",
       "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on 3.9.20, “ādityasyāśrayaś cakṣurnāmā svāyambhuvo manuḥ …” (bhashya/brihadaranyaka-upanishad.txt, ## 3.9.26, Setutila edition)",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary said each deity rests on one greater; the passage names only who rests on whom"
      }
     ]
    }
@@ -55,13 +56,13 @@
       "fact": "Śaṅkara: the rite is performed by the priests; the sacrificer buys it back from them with the fee and by it wins the southern quarter with Yama, so Yama rests on the sacrifice and the sacrifice on the fee",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 3.9.21 (bhashya/brihadaranyaka-upanishad.txt, ## 3.9.21)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: śraddhā is the wish to give, a believing mind joined with devotion; it is a movement of the heart",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 3.9.21 (bhashya/brihadaranyaka-upanishad.txt, ## 3.9.21)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -75,7 +76,7 @@
       "fact": "Śaṅkara: desire is a movement of the heart and semen is the heart's effect; people say of a son like his father that he is as if made from his heart, as an earring is made of gold",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 3.9.22 (bhashya/brihadaranyaka-upanishad.txt, ## 3.9.22)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -89,27 +90,33 @@
       "fact": "Śaṅkara: Soma here names the plant and the deity as one; the consecrated sacrificer buys the Soma",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 3.9.23 (bhashya/brihadaranyaka-upanishad.txt, ## 3.9.23)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the consecrated man is told to speak the truth so that the effect may not fail through the failing of its cause",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 3.9.23 (bhashya/brihadaranyaka-upanishad.txt, ## 3.9.23)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "3.9.24": [
    {
-    "hi": "अन्तिम दिशा ऊपरकी है, और उसके अग्नि वाणीपर टिके हैं, वाणी फिर हृदयपर। अब सब कुछ एक जगह आ गया। शंकराचार्य हिसाब जोड़ते हैं: पूर्वके साथ सारे रूप हृदयमें आये, दक्षिण, पश्चिम और उत्तरके साथ कर्म और उनके फल, और इस दिशाके साथ सारे नाम। जगत् रूप, कर्म और नाम ही तो है। तब एक ही प्रश्न बचता है, और शाकल्य वही पूछते हैं: यह हृदय स्वयं किसपर टिका है?",
-    "en": "The last quarter is the one overhead; its fire rests on speech, and speech again on the heart. Now everything has come to one place. Śaṅkara adds it up: with the east, all forms came to the heart; with the south, west and north, deeds and their fruits; with this quarter, all names. And the world is nothing but form, deed and name. One question is left, and Śākalya asks it: what does the heart itself rest on?",
+    "hi": "अन्तिम दिशा ध्रुव है, जो कभी नहीं बदलती; शंकराचार्य उसे ऊपरकी दिशा मानते हैं। उसके अग्नि वाणीपर टिके हैं, वाणी फिर हृदयपर। अब सब कुछ एक जगह आ गया। शंकराचार्य हिसाब जोड़ते हैं: पूर्वके साथ सारे रूप हृदयमें आये, दक्षिण, पश्चिम और उत्तरके साथ कर्म और उनके फल, और इस दिशाके साथ सारे नाम। जगत् रूप, कर्म और नाम ही तो है। तब एक ही प्रश्न बचता है, और शाकल्य वही पूछते हैं: यह हृदय स्वयं किसपर टिका है?",
+    "en": "The last quarter is the fixed one, which never changes; Śaṅkara takes it as the one overhead. Its fire rests on speech, and speech again on the heart. Now everything has come to one place. Śaṅkara adds it up: with the east, all forms came to the heart; with the south, west and north, deeds and their fruits; with this quarter, all names. And the world is nothing but form, deed and name. One question is left, and Śākalya asks it: what does the heart itself rest on?",
     "facts": [
      {
       "fact": "Śaṅkara: form with the east, action and its fruit with the south, west and north, and name with the fixed quarter have all come to the heart; all this is only form, action and name, so he asks what the heart rests on",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 3.9.24 (bhashya/brihadaranyaka-upanishad.txt, ## 3.9.24)",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: the fixed quarter is the upper one, so called because it does not change for those who live round Meru",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 3.9.24 (bhashya/brihadaranyaka-upanishad.txt, ## 3.9.24)",
+      "check": "confirmed"
      }
     ]
    }
@@ -123,13 +130,13 @@
       "fact": "Śaṅkara: were the heart elsewhere than in the body, dogs would eat the body or birds tear it; the heart rests in the body, and the body, being name, form and action, rests in the heart",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 3.9.25 (bhashya/brihadaranyaka-upanishad.txt, ## 3.9.25)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: ahallika is ahar-līka, one in whom the day, knowledge, has vanished: he rebukes him as ignorant",
       "type": "commentary",
       "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on 3.9.25, “ahar jñānam asya līnam ity aharlīka evāhallikaḥ” (bhashya/brihadaranyaka-upanishad.txt, ## 3.9.26, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -143,25 +150,25 @@
       "fact": "Śaṅkara: prāṇa would go straight out were it not held by apāna, apāna straight down were it not held by vyāna, and so on; body, heart and breaths hold one another",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 3.9.26 (bhashya/brihadaranyaka-upanishad.txt, ## 3.9.26)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: that by which all this is held and in which it rests is Brahman without limiting adjuncts, shown by “not this, not this”; the person of the Upaniṣads is known from them alone and by no other means",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 3.9.26 (bhashya/brihadaranyaka-upanishad.txt, ## 3.9.26)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: Hari, named samāna, is the support of all and has no other support, as Śrī has; he is called aupaniṣada because he cannot be known without the Upaniṣads",
       "type": "commentary",
       "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on 3.9.26, “sa eṣa bhagavān naivaṃ śrīvadanyāśrayo hariḥ”; “na vinopaniṣadbhiḥ sa jñeyaḥ” (bhashya/brihadaranyaka-upanishad.txt, ## 3.9.26, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the story is told for right conduct and in praise of knowledge: one should not speak ill of one who knows thus",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 3.9.26 (bhashya/brihadaranyaka-upanishad.txt, ## 3.9.26)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -175,39 +182,40 @@
       "fact": "The brāhmaṇas, though invited, did not venture any reply",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 3.9.27 (bhashya/brihadaranyaka-upanishad.txt, ## 3.9.27)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The debate began when Janaka offered cows to the best knower of Brahman, and its last question is put by Yājñavalkya",
       "type": "scripture",
       "source": "brihadaranyaka-upanishad 3.1.1–3.1.2 and 3.9.28",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "3.9.28": [
    {
-    "hi": "मनुष्य और वृक्ष अंग-अंग मिलते हैं: रोम और पत्ते, त्वचा और छाल, रक्त और रस। फिर एक जगह उपमा टूट जाती है। कटा वृक्ष जड़से फिर उगता है; मृत्यु जिसे काट दे, उस मनुष्यकी जड़ कहाँ है? वीर्य उत्तर नहीं, वह तो जीवितसे ही आता है। शंकराचार्यके अनुसार फिर जन्म होना ही चाहिये, नहीं तो किये कर्म बिना फलके रह जायँगे; इसलिये यह प्रश्न सारे जगत् की जड़का है। सभा चुप रही, तो उत्तर श्रुति स्वयं देती है: वह जड़ ब्रह्म है, चेतना और आनन्द। शंकराचार्य कहते हैं कि यह दुःखसे मिला विषय-सुख नहीं, सदा तृप्त आनन्द है। मध्वाचार्यके अनुसार मुनि उत्तर जानते थे, पर कह न सके; वह जड़ भगवान् हैं, जिन्हें कोई जन्म नहीं देता।",
-    "en": "Man and tree match part by part: hair and leaves, skin and bark, blood and sap. Then at one point the likeness breaks. A felled tree grows again from its root; where is the root of a man whom death has cut down? Semen is no answer, for it comes only from the living. Rebirth there must be, Śaṅkara reasons, or deeds would be left without their fruit; so the question is about the root of the whole world. The assembly stayed silent, and the scripture itself replies: that root is Brahman, consciousness and bliss. This is no pleasure of the senses mixed with pain, says Śaṅkara, but a joy always content. In Madhva's reading the sages knew the answer and could not bring themselves to say it; the root is the Lord, whom no one brings to birth.",
+    "hi": "मनुष्य और वृक्ष अंग-अंग मिलते हैं: रोम और पत्ते, त्वचा और छाल, रक्त और रस। फिर एक जगह उपमा टूट जाती है। कटा वृक्ष जड़से फिर उगता है; मृत्यु जिसे काट दे, उस मनुष्यकी जड़ कहाँ है? वीर्य उत्तर नहीं, वह तो जीवितसे ही आता है। शंकराचार्यके अनुसार फिर जन्म होना ही चाहिये, नहीं तो किये कर्म बिना फलके रह जायँगे; और यह प्रश्न सारे जगत् की जड़का है। सभा वह जड़ नहीं जानती थी, इसलिये उनके अनुसार उत्तर श्रुति स्वयं देती है: वह जड़ ब्रह्म है, चेतना और आनन्द; दुःखसे मिला विषय-सुख नहीं, सदा तृप्त आनन्द। मध्वाचार्यके अनुसार मुनि उत्तर जानते थे, पर कह न सके, और याज्ञवल्क्यने ही उसे बताया; वह जड़ भगवान् हैं, जिन्हें कोई जन्म नहीं देता।",
+    "en": "Man and tree match part by part: hair and leaves, skin and bark, blood and sap. Then at one point the likeness breaks. A felled tree grows again from its root; where is the root of a man whom death has cut down? Semen is no answer, for it comes only from the living. Rebirth there must be, Śaṅkara reasons, or deeds would be left without their fruit; and the question is about the root of the whole world. The assembly did not know that root, so in his reading the scripture itself replies: it is Brahman, consciousness and bliss; no pleasure of the senses mixed with pain, but a joy always content. In Madhva's reading the sages knew the answer but could not say it, and Yājñavalkya gave it himself; the root is the Lord, whom no one brings to birth.",
     "facts": [
      {
       "fact": "Śaṅkara: man and tree are alike in all but this, that a felled tree is seen to grow again; the dead man must be born again, or he would lose the fruit of deeds done and meet that of deeds not done",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 3.9.28 (bhashya/brihadaranyaka-upanishad.txt, ## 3.9.28) and ## 3.9.27",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the question is of the root of the whole world; the brāhmaṇas did not know it, and the śruti itself states it: Brahman, knowledge and bliss, not mixed with pain like the knowledge of objects but serene and ever content",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 3.9.28 (bhashya/brihadaranyaka-upanishad.txt, ## 3.9.27)",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "Madhva: the sages knew the Lord to be the cause of rebirth but fell silent, unable to answer in full; “he is ever born, and is not born” means that the Lord has no other begetter",
+      "fact": "Madhva: the sages knew the Lord to be the cause of rebirth but fell silent, unable to answer in full, and Yājñavalkya himself gave the answer; “he is ever born, and is not born” means that the Lord has no other begetter",
       "type": "commentary",
       "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on 3.9.28, “kāraṇaṃ bhagavantaṃ jānanto ’pi tūṣṇīm ṛṣayo babhūvuḥ” (bhashya/brihadaranyaka-upanishad.txt, ## 3.9.28, Setutila edition)",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary gave Śaṅkara's view, that the śruti itself answers, as everyone's; for Madhva Yājñavalkya answers (“svayam eva pariharati”)"
      }
     ]
    }
@@ -221,13 +229,13 @@
       "fact": "Śaṅkara: he came for his own maintenance, or, seeing the king's desire to know, to favour him",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.1.1 (bhashya/brihadaranyaka-upanishad.txt, ## 4.1.1)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "In 4.1.2–4.1.7 Yājñavalkya each time declines the gift, since his father held one should not take without having fully taught",
       "type": "scripture",
       "source": "brihadaranyaka-upanishad 4.1.2–4.1.7",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -241,19 +249,19 @@
       "fact": "Śaṅkara: Janaka had served many teachers; Brahman worshipped with one foot and lacking three bears no fruit; abode, support and the secret name prajñā are the others; speech is its deity",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.1.2 (bhashya/brihadaranyaka-upanishad.txt, ## 4.1.1)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "4.1.3–4.1.7 follow the same form for prāṇa, eye, ear, mind and heart",
       "type": "scripture",
       "source": "brihadaranyaka-upanishad 4.1.3–4.1.7",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: since the text says “the highest Brahman”, the mere organ of speech is not to be worshipped, but Viṣṇu who is in speech and is called speech because he utters",
       "type": "commentary",
       "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on 4.1.2, “vāgādiṣu sthitaṃ viṣṇuṃ ya upāste” (bhashya/brihadaranyaka-upanishad.txt, ## 4.1.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -267,13 +275,13 @@
       "fact": "Śaṅkara: for life's sake one performs sacrifice even for the fallen, takes gifts even from the cruel, and goes to a quarter full of robbers where there is fear of being killed; all this is because prāṇa is dear",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.1.3 (bhashya/brihadaranyaka-upanishad.txt, ## 4.1.3)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: it is Viṣṇu present in prāṇa; even the ignorant act by his will and do not know him as the self of prāṇa",
       "type": "commentary",
       "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on 4.1.3, “prāṇasaṃsthasya vai viṣṇoḥ …” (bhashya/brihadaranyaka-upanishad.txt, ## 4.1.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -287,13 +295,13 @@
       "fact": "Śaṅkara: what is heard by the ear may be false, but not what is seen by the eye; so the secret name of the eye is truth; the sun is the deity in the eye",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.1.4 (bhashya/brihadaranyaka-upanishad.txt, ## 4.1.4)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The person in the right eye opens the next teaching, and Śaṅkara identifies him with the one of 4.1.4",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.2.2 (bhashya/brihadaranyaka-upanishad.txt, ## 4.2.2)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -307,33 +315,33 @@
       "fact": "Śaṅkara: the quarters are the deity of the ear; no one reaches the end of any quarter, so the endlessness of the quarters is the endlessness of the ear",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.1.5 (bhashya/brihadaranyaka-upanishad.txt, ## 4.1.5)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: the all-pervading Lord is called the endless, and he is in the quarters",
       "type": "commentary",
       "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on 4.1.5, “sarvavyāpī tu bhagavān ananta iti kīrtitaḥ” (bhashya/brihadaranyaka-upanishad.txt, ## 4.1.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "4.1.6": [
    {
-    "hi": "मनका नाम आनन्द है, और प्रमाण घर-गृहस्थीसे लिया गया है। मन पुरुषको स्त्रीकी ओर खींचता है, और उनके जो अपने-जैसा बालक होता है, वह आनन्द है। शंकराचार्य कड़ी जोड़ते हैं: बालक आनन्दका कारण है, और वह जिस मनसे मिला, वह मन ही आनन्द है। उपनिषद् यहाँ कामनासे मुँह नहीं फेरता; उसमें भी ब्रह्मका चिह्न देखता है। मध्वाचार्य आगे ले जाते हैं: मनमें स्थित विष्णुके सम्बन्धसे मिला पुत्र इतना सुख देता है, तो स्वयं श्रीहरि कितने बड़े आनन्द होंगे!",
-    "en": "The mind's name is bliss, and the proof is taken from family life. The mind draws a man to a woman, and the child born to them in his likeness is bliss. Śaṅkara joins the links: the child is a cause of joy, and the mind through which he came is itself that joy. The Upaniṣad does not turn its face from desire here; even in it, it finds a mark of Brahman. Madhva takes it further: if a son, gained through the touch of Viṣṇu in the mind, gives such happiness, how great a bliss must the Lord himself be!",
+    "hi": "मनका नाम आनन्द है, और प्रमाण घर-गृहस्थीसे लिया गया है। मन पुरुषको स्त्रीकी ओर खींचता है, और उनके जो अपने-जैसा पुत्र होता है, वह आनन्द है। शंकराचार्य कड़ी जोड़ते हैं: पुत्र आनन्दका कारण है, और वह जिस मनसे मिला, वह मन ही आनन्द है। उपनिषद् यहाँ कामनासे मुँह नहीं फेरता; उसमें भी ब्रह्मका चिह्न देखता है। मध्वाचार्य आगे ले जाते हैं: मनमें स्थित विष्णुके सम्बन्धसे मिला पुत्र इतना सुख देता है, तो स्वयं श्रीहरि कितने बड़े आनन्द होंगे!",
+    "en": "The mind's name is bliss, and the proof is taken from family life. The mind draws a man to a woman, and the son born to them in his likeness is bliss. Śaṅkara joins the links: the son is a cause of joy, and the mind through which he came is itself that joy. The Upaniṣad does not turn its face from desire here; even in it, it finds a mark of Brahman. Madhva takes it further: if a son, gained through the touch of Viṣṇu in the mind, gives such happiness, how great a bliss must the Lord himself be!",
     "facts": [
      {
       "fact": "Śaṅkara: by the mind a man desires a woman; the son like him born of her is a cause of bliss, and the mind by which he is brought about is bliss",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.1.6 (bhashya/brihadaranyaka-upanishad.txt, ## 4.1.6)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: a son born of desire through the connection with Viṣṇu in the mind is a cause of happiness; how much more is Hari the highest bliss",
       "type": "commentary",
       "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on 4.1.6, “manaḥsthitasya yad viṣṇoḥ … parānando hariḥ kimu” (bhashya/brihadaranyaka-upanishad.txt, ## 4.1.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -347,19 +355,19 @@
       "fact": "Vidagdha Śākalya's head fell in the debate",
       "type": "scripture",
       "source": "brihadaranyaka-upanishad 3.9.26",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: beings made of name, form and action rest in the heart, as was said in the Śākalya brāhmaṇa; so it is to be worshipped as stability",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.1.7 (bhashya/brihadaranyaka-upanishad.txt, ## 4.1.7)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: all souls always rest in Viṣṇu in the heart, and especially in deep sleep",
       "type": "commentary",
       "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on 4.1.7, “sadā pratiṣṭhitāni bhavanti. viśeṣato ’pi pratiṣṭhitāni suptau” (bhashya/brihadaranyaka-upanishad.txt, ## 4.1.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -373,58 +381,61 @@
       "fact": "Śaṅkara: Janaka gives up his own position as a teacher, rises from his seat and falls at Yājñavalkya's feet",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.2.1 (bhashya/brihadaranyaka-upanishad.txt, ## 4.2.1)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the chariot and boat stand for the meditations; though endowed with every glory he is in the midst of fear, his end not gained, so long as he does not know the supreme Brahman",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.2.1 (bhashya/brihadaranyaka-upanishad.txt, ## 4.2.1)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "4.2.2": [
    {
-    "hi": "उपदेश बहुत पाससे आरम्भ होता है, दाहिनी आँखमें दीखनेवाले पुरुषसे। उसका सच्चा नाम इन्ध है, चमकनेवाला; लोग उसे घुमाकर इन्द्र कहते हैं। यह बात सुननेवालेके लिये भी इशारा है: जाने-पहचाने नामपर न रुको, उसके पीछे देखो। शंकराचार्यके अनुसार यह वैश्वानर है, जाग्रत् अवस्थाका आत्मा, और अपनी उपासनासे जनक यहाँतक पहुँच चुके हैं। मध्वाचार्यके अनुसार ये विष्णु हैं, जो जागते हुए जीवोंकी दाहिनी आँखमें रहते हैं।",
-    "en": "The teaching starts very near at hand, with the person seen in the right eye. His true name is Indha, the shining one; people say Indra, in a roundabout way. There is a hint in this for the hearer too: do not stop at the familiar name; look behind it. For Śaṅkara this is Vaiśvānara, the self of the waking state, and by his worship Janaka has already come this far. For Madhva it is Viṣṇu, who sits in the right eye of all who are awake.",
+    "hi": "उपदेश बहुत पाससे आरम्भ होता है, दाहिनी आँखमें दीखनेवाले पुरुषसे। उसका सच्चा नाम इन्ध है, चमकनेवाला; लोग उसे घुमाकर इन्द्र कहते हैं। कारण मन्त्र ही देता है: देवताओंको घुमाकर कही बात प्रिय है; शंकराचार्य जोड़ते हैं कि सीधे नाम लेना उन्हें नहीं भाता। शंकराचार्यके अनुसार यह वैश्वानर है, जाग्रत् अवस्थाका आत्मा, और अपनी उपासनासे जनक यहाँतक पहुँच चुके हैं। मध्वाचार्यके अनुसार ये विष्णु हैं, जो जागते हुए जीवोंकी दाहिनी आँखमें रहते हैं।",
+    "en": "The teaching starts very near at hand, with the person seen in the right eye. His true name is Indha, the shining one; people say Indra, in a roundabout way. The verse gives the reason: the gods are fond of what is said indirectly; they do not like, Śaṅkara adds, to have their plain name spoken. For Śaṅkara this is Vaiśvānara, the self of the waking state, and by his worship Janaka has already come this far. For Madhva it is Viṣṇu, who sits in the right eye of all who are awake.",
     "facts": [
      {
-      "fact": "Śaṅkara: he is named Indha from his quality of shining, and called Indra indirectly; “you have attained this self, Vaiśvānara”",
+      "fact": "Śaṅkara: he is named Indha from his quality of shining, and called Indra indirectly, because the gods dislike the use of their direct name; “you have attained this self, Vaiśvānara”",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.2.2 (bhashya/brihadaranyaka-upanishad.txt, ## 4.2.2)",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary drew from the two names a hint to look behind a familiar name, which no source gives; the reason the verse gives stands in its place"
      },
      {
       "fact": "Madhva: Viṣṇu is in the right eye of all waking souls",
       "type": "commentary",
       "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on 4.2.2, “jāgratāṃ sarvajīvānāṃ sa viṣṇur dakṣiṇākṣigaḥ” (bhashya/brihadaranyaka-upanishad.txt, ## 4.2.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "4.2.3": [
    {
-    "hi": "जाग्रत् से अब भीतर, स्वप्नकी ओर। चित्र एक घरका है: पति और पत्नी, मिलनेकी जगह, भोजन, ओढ़नी, और आने-जानेका रास्ता। शंकराचार्यके अनुसार पति खानेवाला है और पत्नी अन्न; स्वप्नमें दोनों एक हो जाते हैं। फिर वे शरीरकी पुरानी समझ देते हैं: भोजनका मोटा भाग निकल जाता है, बीचका रस शरीर बनाता है, और सबसे महीन रस बालसे भी पतली नाड़ियोंसे भीतरके सूक्ष्म आत्माको पालता है। कहना यह है कि इस शरीरसे सूक्ष्म भी कुछ है, जो शरीरके सोनेपर भी जीता है। मध्वाचार्य इस जोड़ीमें विष्णु और लक्ष्मीको देखते हैं।",
-    "en": "From waking we now move inward, towards dream. The picture is of a home: husband and wife, a place to meet, food, a covering, and a road to come and go by. For Śaṅkara the husband is the eater and the wife the food, and in dream the two become one. He then gives the old understanding of the body: the coarse part of food passes out, the middle essence builds the body, and the finest feeds the subtle self within, through channels thinner than a hair. The point is that there is something finer than this body, which lives on while the body sleeps. Madhva sees Viṣṇu and Śrī in the pair.",
+    "hi": "जाग्रत् से अब भीतर, स्वप्नकी ओर। चित्र एक घरका है: पति और पत्नी, मिलनेकी जगह, भोजन, ओढ़नी, और आने-जानेका रास्ता। शंकराचार्यके अनुसार पति खानेवाला है और पत्नी अन्न; स्वप्नमें दोनों एक हो जाते हैं। फिर वे शरीरकी पुरानी समझ देते हैं: भोजनका मोटा भाग निकल जाता है, बीचका रस शरीर बनाता है, और सबसे महीन रस बालसे भी पतली नाड़ियोंसे भीतरके सूक्ष्म आत्माको पालता है। कहना यह है कि इस शरीरसे सूक्ष्म भी कुछ है, जो और भी सूक्ष्म भोजनपर टिका है। मध्वाचार्य इस जोड़ीमें विष्णु और श्री (लक्ष्मी) को देखते हैं।",
+    "en": "From waking we now move inward, towards dream. The picture is of a home: husband and wife, a place to meet, food, a covering, and a road to come and go by. For Śaṅkara the husband is the eater and the wife the food, and in dream the two become one. He then gives the old understanding of the body: the coarse part of food passes out, the middle essence builds the body, and the finest feeds the subtle self within, through channels thinner than a hair. The point is that there is something finer than this body, kept up by a finer food. Madhva sees Viṣṇu and Śrī (Lakṣmī) in the pair.",
     "facts": [
      {
       "fact": "Śaṅkara: Indra is the eater and Virāj the food, one couple in dream; eaten food divides into the gross, which goes down, the middle essence, which builds the body, and the finest, which enters the fine channels and sustains the subtle self, taijasa",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.2.3 (bhashya/brihadaranyaka-upanishad.txt, ## 4.2.3)",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary added that the subtle self lives on while the body sleeps, which the passage does not say"
      },
      {
       "fact": "Madhva: the one called Indra is Viṣṇu in the heart, and she named Virāj who abides in him is Śrī",
       "type": "commentary",
       "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on 4.2.3, “sa virāṇṇāmā tadāśrayā śrīḥ” (bhashya/brihadaranyaka-upanishad.txt, ## 4.2.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ]
  },
  "skip": {},
- "checked": false
+ "checked": true,
+ "applied": true
 }

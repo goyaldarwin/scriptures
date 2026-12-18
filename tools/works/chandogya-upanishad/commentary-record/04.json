@@ -2,20 +2,20 @@
  "notes": {
   "3.11.1": [
    {
-    "hi": "अबतक सूर्य दिशा बदल-बदलकर निकलता रहा और समय दुगुना होता रहा। अब वह रुक जाता है, और रुककर अकेला बीचमें ठहर जाता है। शंकराचार्यके अनुसार सूर्य प्राणियोंके लिये ही उगता और डूबता है, ताकि वे अपने कर्मोंका फल भोग सकें। जब भोगनेको कुछ न रहा, तब वह सबको अपनेमें समेटकर अपने ही स्वरूपमें टिक जाता है। लम्बे-से-लम्बा समय भी समय ही है; यहाँ पहली बार उससे बाहर पैर रखा गया। मध्वाचार्यके अनुसार सूर्यमें रहनेवाले भगवान् विष्णु ही उसके मण्डलसे ऊपर वैकुण्ठ जाते हैं और प्रलयमें अकेले रहते हैं।",
-    "en": "Till now the sun kept rising from new quarters and the time kept doubling. Now it halts, and stands alone in the middle. It is for living beings, says Śaṅkara, that the sun rises and sets, so that they may live out the fruit of their deeds. When nothing is left to be lived out, it gathers them all into itself and rests in its own nature. Even the longest time is still time; here, for the first time, a foot is set outside it. For Madhva, it is Lord Viṣṇu, dwelling in the sun, who goes up from its orb to Vaikuṇṭha, and who alone remains at the dissolution.",
+    "hi": "अबतक सूर्य दिशा बदल-बदलकर निकलता रहा और समय दुगुना होता रहा। अब वह रुक जाता है, और रुककर अकेला बीचमें ठहर जाता है। शंकराचार्यके अनुसार सूर्य प्राणियोंके लिये ही उगता और डूबता है, ताकि वे अपने कर्मोंका फल भोग सकें। जब भोगनेको कुछ न रहा, तब वह सबको अपनेमें समेटकर अपने ही स्वरूपमें टिक जाता है। लम्बे-से-लम्बा समय भी समय ही है; इस ध्यानमें यहाँ पहली बार उससे बाहर पैर रखा गया। मध्वाचार्यके अनुसार सूर्यमें रहनेवाले भगवान् विष्णु ही उसके मण्डलसे ऊपर वैकुण्ठ जाते हैं और प्रलयमें अकेले रहते हैं।",
+    "en": "Till now the sun kept rising from new quarters and the time kept doubling. Now it halts, and stands alone in the middle. It is for living beings, says Śaṅkara, that the sun rises and sets, so that they may live out the fruit of their deeds. When nothing is left to be lived out, it gathers them all into itself and rests in its own nature. Even the longest time is still time; here, for the first time in this meditation, a foot is set outside it. For Madhva, it is Lord Viṣṇu, dwelling in the sun, who goes up from its orb to Vaikuṇṭha, and who alone remains at the dissolution.",
     "facts": [
      {
       "fact": "Śaṅkara: by rising and setting the sun favours beings so that they enjoy the fruit of their works; when that is exhausted it withdraws them into itself and stays in its own self, without a second",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 3.11.1 (bhashya/chandogya-upanishad.txt, ## 3.11.1)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: Viṣṇu in the sun goes up from the orb to Vaikuṇṭha and neither rises nor sets; he alone remains at the dissolution",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 3.11 (bhashya/chandogya-upanishad.txt, ## 3.11.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -29,33 +29,34 @@
       "fact": "Śaṅkara: one who has come from the world of Brahman is asked whether the sun there wears away life by day and night; he answers no, and swears it, calling the gods to witness",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 3.11.1 and 3.11.2 (bhashya/chandogya-upanishad.txt, ## 3.11.2)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: the four-faced Brahmā said this to the gods",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 3.11 (bhashya/chandogya-upanishad.txt, ## 3.11.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "3.11.3": [
    {
-    "hi": "हमारे दिनकी सुबह होती है, इसलिये उसकी रात भी होती है। जाननेवालेका दिन एक ही बार निकलता है और फिर ढलता नहीं। शंकराचार्यके अनुसार कारण यह है कि वह स्वयं प्रकाश है; जिसका उजाला अपना हो, उसे सूर्यके आने-जानेसे क्या? वह उस अजन्मे, नित्य ब्रह्मसे एक है जिसे समय नाप नहीं सकता। मध्वाचार्यके अनुसार यह वैकुण्ठमें रहनेवाले मुक्त पुरुषका सदाका दिन है। छत्तेसे शुरू हुई बात यहाँ पहुँचती है: मधु ढूँढ़ते-ढूँढ़ते प्रकाश मिल गया।",
-    "en": "Our day has a morning, and therefore also a night. The day of one who knows breaks once and does not decline. The reason, says Śaṅkara, is that he is himself light; when the brightness is one's own, what do the sun's comings and goings matter? He is one with the unborn, eternal Brahman, whom time cannot measure. For Madhva, this is the everlasting day of the freed soul living in Vaikuṇṭha. This is where the talk of a beehive has led: the search was for honey, and light was found.",
+    "hi": "हमारे दिनकी सुबह होती है, इसलिये उसकी रात भी होती है। जाननेवालेका दिन एक ही बार निकलता है और फिर ढलता नहीं। शंकराचार्यके अनुसार कारण यह है कि वह स्वयं प्रकाश है; जिसका उजाला अपना हो, उसे सूर्यके आने-जानेसे क्या? वे कहते हैं कि ऐसा जाननेवाला वही अजन्मा, नित्य ब्रह्म हो जाता है जिसे समय नाप नहीं सकता। मध्वाचार्यके अनुसार यह वैकुण्ठमें रहनेवाले मुक्त पुरुषका सदाका दिन है। छत्तेसे शुरू हुई बात यहाँ पहुँचती है: मधु ढूँढ़ते-ढूँढ़ते प्रकाश मिल गया।",
+    "en": "Our day has a morning, and therefore also a night. The day of one who knows breaks once and does not decline. The reason, says Śaṅkara, is that he is himself light; when the brightness is one's own, what do the sun's comings and goings matter? Such a knower, he adds, becomes the unborn, eternal Brahman whom time cannot measure. For Madhva, this is the everlasting day of the freed soul living in Vaikuṇṭha. This is where the talk of a beehive has led: the search was for honey, and light was found.",
     "facts": [
      {
       "fact": "Śaṅkara: for the knower of Brahman it is always day, because he is self-luminous; he becomes the eternal, unborn Brahman not bounded by the time of rising and setting",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 3.11.3 (bhashya/chandogya-upanishad.txt, ## 3.11.3)",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary gave the oneness with Brahman in its own voice, as if all the teachers held it; it is Śaṅkara's"
      },
      {
       "fact": "Madhva: for the freed one dwelling in Vaikuṇṭha it is always day, without rising or setting",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 3.11 (bhashya/chandogya-upanishad.txt, ## 3.11.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -69,67 +70,74 @@
       "fact": "Śaṅkara: the knowledge of the honey came from Hiraṇyagarbha to Virāj, to Manu, to Ikṣvāku and the rest; this descent is told in praise of it",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 3.11.4 (bhashya/chandogya-upanishad.txt, ## 3.11.4)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Uddālaka Āruṇi teaches his son Śvetaketu, with the words tat tvam asi",
       "type": "scripture",
       "source": "chandogya-upanishad 6.1.1 and 6.8.7",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "3.11.5": [
    {
-    "hi": "बताना किसे है? बड़े बेटेको, या उस योग्य शिष्यको जो साथ रहता हो। शंकराचार्य बताते हैं कि विद्या देनेके और भी मान्य पात्र थे, पर यहाँ केवल यही दो रखे गये। कारण अगला मन्त्र देगा। इतना तो इसी पंक्तिमें है कि सुननेवाला पास रहा हो, उसे जाना और परखा गया हो। उस समयका घर बेटेको विद्या सौंपता था; शिष्य भी उसी घरमें बेटेकी तरह रहता था।",
-    "en": "To whom may it be told? To the eldest son, or to a fit disciple who lives with the teacher. Śaṅkara notes that other recipients of learning were recognised, yet only these two are allowed here. The next verse will give the reason. This much is in the line itself: the hearer must have lived close by, and be known and proved. In those days a father handed learning down to his son, and the disciple too lived in the house like a son.",
+    "hi": "बताना किसे है? बड़े बेटेको, या उस योग्य शिष्यको जो साथ रहता हो। शंकराचार्य बताते हैं कि विद्या देनेके और भी मान्य पात्र थे, पर यहाँ केवल यही दो रखे गये। कारण अगला मन्त्र देगा। इतना तो इसी पंक्तिमें है कि सुननेवाला या तो अपने घरका हो, या साथ रहा हुआ और योग्य हो। उस समय पिता बेटेको विद्या सौंपता था, और शिष्य गुरुके घरमें ही रहकर पढ़ता था।",
+    "en": "To whom may it be told? To the eldest son, or to a fit disciple who lives with the teacher. Śaṅkara notes that other recipients of learning were recognised, yet only these two are allowed here. The next verse will give the reason. This much is in the line itself: the hearer is either of one's own house, or has lived with one and is fit. In those days a father handed learning down to his son, and a disciple lived and studied in the teacher's own house.",
     "facts": [
      {
       "fact": "Śaṅkara: of the several recipients available, only two are permitted, the eldest son and the fit resident disciple",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 3.11.5 and 3.11.6 (bhashya/chandogya-upanishad.txt, ## 3.11.6)",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "A father teaches his eldest son; a student lives in the house of the teacher",
+      "type": "scripture",
+      "source": "chandogya-upanishad 3.11.4 and 2.23.1",
+      "check": "confirmed"
      }
     ]
    }
   ],
   "3.11.6": [
    {
-    "hi": "कोई समुद्रोंसे घिरी, धनसे भरी सारी धरती दे दे, तब भी इस विद्याका मूल्य नहीं चुकता। ध्यान दीजिये, यहाँ विद्या बेचनेसे मना किया गया है। शंकराचार्यके अनुसार इस मधुविद्याका दान पृथ्वीके दानसे भी बड़ा फल देता है। धरती कितनी भी बड़ी हो, उसका सूर्य डूबता है; यह वह बात है जिससे दिन कभी नहीं ढलता। मध्वाचार्यके अनुसार सात समुद्रोंवाली रत्नभरी पृथ्वी देकर भी गुरुदक्षिणा पूरी नहीं होती।",
-    "en": "Were someone to give the whole earth, ringed by seas and filled with wealth, the price of this knowledge would still not be paid. Notice that this rules out selling it. To give this knowledge of the honey, says Śaṅkara, bears more fruit than to give the earth. However great the earth, its sun goes down; this is the teaching by which the day never ends. For Madhva, even an earth of seven seas filled with jewels does not complete what one owes to the teacher.",
+    "hi": "कोई समुद्रोंसे घिरी, धनसे भरी सारी धरती दे दे, तब भी इस विद्याका मूल्य नहीं चुकता। इसका कोई दाम हो ही नहीं सकता। शंकराचार्यके अनुसार इस मधुविद्याका दान पृथ्वीके दानसे भी बड़ा फल देता है। धरती कितनी भी बड़ी हो, उसका सूर्य डूबता है; यह वह बात है जिससे दिन कभी नहीं ढलता। मध्वाचार्यके अनुसार सात समुद्रोंवाली रत्नभरी पृथ्वी देकर भी गुरुदक्षिणा पूरी नहीं होती।",
+    "en": "Were someone to give the whole earth, ringed by seas and filled with wealth, the price of this knowledge would still not be paid. No price can be set on it. To give this knowledge of the honey, says Śaṅkara, bears more fruit than to give the earth. However great the earth, its sun goes down; this is the teaching by which the day never ends. For Madhva, even an earth of seven seas filled with jewels does not complete what one owes to the teacher.",
     "facts": [
      {
       "fact": "Śaṅkara: the whole sea-girt earth full of wealth is no price for this knowledge, for the gift of the Madhuvidyā has greater fruit than that gift",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 3.11.6 (bhashya/chandogya-upanishad.txt, ## 3.11.6)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: even by giving the teacher the earth with its seven seas filled with jewels the teacher's fee is not completed",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 3.11 (bhashya/chandogya-upanishad.txt, ## 3.11.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "3.12.1": [
    {
-    "hi": "ब्रह्मको सीधे बताना कठिन है; उसके बारेमें तो यही कहा जाता है कि “यह नहीं, यह नहीं”। इसलिये, शंकराचार्यके अनुसार, उपनिषद् एक परिचित द्वार चुनती है: गायत्री, जो उनके लिये माँके समान है जो उसे रोज जपते हैं। फिर मन्त्र गायत्रीको वाणीतक खोल देता है। वाणी सबका नाम लेती है, और बचाती भी है। शंकराचार्यका उदाहरण घरेलू है: “डरो मत, क्या हुआ?” इतना कहनेसे ही डर उतर जाता है। मध्वाचार्यके अनुसार गायत्री यहाँ भगवान् वासुदेवका नाम है: वेद उन्हींसे निकले, इसलिये वे गाते हैं, और वे ही सबकी रक्षा करते हैं।",
-    "en": "Brahman is hard to tell of directly; of it one can only say “not this, not this”. So the Upaniṣad, in Śaṅkara's account, chooses a familiar door: the Gāyatrī, dear as a mother to those who repeat it daily. The verse then opens the Gāyatrī out into speech itself. Speech gives everything its name, and it protects as well. Śaṅkara's example is a homely one: “Don't be afraid, what has happened?” Just these words, and the fear goes down. For Madhva, Gāyatrī here is a name of Lord Vāsudeva: the Vedas came forth from him, so he sings, and it is he who protects all.",
+    "hi": "ब्रह्मको सीधे बताना कठिन है; उसके बारेमें तो यही कहा जाता है कि “यह नहीं, यह नहीं”। इसलिये, शंकराचार्यके अनुसार, उपनिषद् एक परिचित द्वार चुनती है: गायत्री, जो ब्राह्मणके लिये माँके समान है और जिससे बड़ा वह कुछ नहीं मानता। फिर मन्त्र गायत्रीको वाणीतक खोल देता है। वाणी सबका नाम लेती है, और बचाती भी है। शंकराचार्यका उदाहरण घरेलू है: “डरो मत, क्या हुआ?” इतना कहनेसे ही डर उतर जाता है। मध्वाचार्यके अनुसार गायत्री यहाँ भगवान् वासुदेवका नाम है: वेद उन्हींसे निकले, इसलिये वे गाते हैं, और वे ही सबकी रक्षा करते हैं।",
+    "en": "Brahman is hard to tell of directly; of it one can only say “not this, not this”. So the Upaniṣad, in Śaṅkara's account, chooses a familiar door: the Gāyatrī, which is like a mother to a brāhmaṇa, who holds nothing greater. The verse then opens the Gāyatrī out into speech itself. Speech gives everything its name, and it protects as well. Śaṅkara's example is a homely one: “Don't be afraid, what has happened?” Just these words, and the fear goes down. For Madhva, Gāyatrī here is a name of Lord Vāsudeva: the Vedas came forth from him, so he sings, and it is he who protects all.",
     "facts": [
      {
-      "fact": "Śaṅkara: Brahman, known only by “not this, not this”, is hard to grasp and so is taught through the Gāyatrī, revered as a mother; speech names beings and protects them by words such as “do not fear, what danger has arisen?”",
+      "fact": "Śaṅkara: Brahman, known only by “not this, not this”, is hard to grasp and so is taught through the Gāyatrī, which is like a mother to the brāhmaṇa, who finds nothing weightier; speech names beings and protects them by words such as “do not fear, what danger has arisen?”",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 3.12.1 (bhashya/chandogya-upanishad.txt, ## 3.12.1)",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary had Śaṅkara say that it is dear as a mother “to those who repeat it daily”; he says it is as a mother to the brāhmaṇa, who finds nothing weightier"
      },
      {
       "fact": "Madhva: Vāsudeva is named Gāyatrī because the Vedas issued from him, so that he is their singer, and because he protects all",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 3.12 (bhashya/chandogya-upanishad.txt, ## 3.12.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -143,39 +151,39 @@
       "fact": "Śaṅkara: the earth is the Gāyatrī because all beings rest on it; the body, being of earth, because the prāṇas rest in it; the heart for the same reason",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 3.12.2, 3.12.3 and 3.12.4 (bhashya/chandogya-upanishad.txt, ## 3.12.4)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: Viṣṇu is sixfold as dwelling in the Gāyatrī, the incarnations, speech, the earth, the body and the heart, with these names",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 3.12 (bhashya/chandogya-upanishad.txt, ## 3.12.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "3.12.6": [
    {
-    "hi": "अबतक जो भी गिना गया, पृथ्वी, शरीर, प्राणी, वह सब उस पुरुषका एक चौथाई है। तीन भाग दीखते ही नहीं। यह कोई ठीक-ठीक बँटवारा नहीं; कहना यह है कि दुनियाको देखकर उसे पूरा मत समझ लेना। शंकराचार्यके अनुसार दीखनेवाला भाग बदलनेवाला और नाममात्र है, और जो उससे बड़ा है वही अविकारी सत्य है, अपने प्रकाशमय स्वरूपमें स्थित। रामानुजाचार्यके अनुसार यहाँ गायत्री छन्द नहीं, परब्रह्म है, जिसे चार पादोंके मेलसे गायत्री कहा गया। मध्वाचार्यके अनुसार जीव उसका भिन्न पाद हैं; तीन अपने स्वरूपके पाद नारायण, वासुदेव और वैकुण्ठ हैं।",
-    "en": "All that has been counted so far, earth, body, living things, is one quarter of that Puruṣa. The other three are not seen at all. This is no exact division; it warns us not to take him as complete once we have looked at the world. The visible part, says Śaṅkara, changes and is a matter of names, while what is greater than it is the changeless truth, resting in its own shining nature. For Rāmānuja, Gāyatrī here is not the metre but the highest Brahman, called so because both have four feet. For Madhva, souls are a foot distinct from him; the three that are his own nature are Nārāyaṇa, Vāsudeva and Vaikuṇṭha.",
+    "hi": "अबतक जो भी गिना गया, पृथ्वी, शरीर, प्राणी, वह सब उस पुरुषका एक चौथाई है। तीन भाग दीखते ही नहीं। कहना यह है कि दुनियाको देख लेनेसे वह पूरा नहीं जाना गया; वह इससे बड़ा है। शंकराचार्यके अनुसार दीखनेवाला भाग बदलनेवाला और नाममात्र है, और जो उससे बड़ा है वही अविकारी सत्य है, अपने प्रकाशमय स्वरूपमें स्थित। रामानुजाचार्यके अनुसार यहाँ गायत्री छन्द नहीं, परब्रह्म है, जिसे चार पादोंके मेलसे गायत्री कहा गया। मध्वाचार्यके अनुसार जीव उसका भिन्न पाद हैं; तीन अपने स्वरूपके पाद नारायण, वासुदेव और वैकुण्ठ हैं।",
+    "en": "All that has been counted so far, earth, body, living things, is one quarter of that Puruṣa. The other three are not seen at all. To have looked at the world is not to have known the whole of him; he is greater than it. The visible part, says Śaṅkara, changes and is a matter of names, while what is greater than it is the changeless truth, resting in its own shining nature. For Rāmānuja, Gāyatrī here is not the metre but the highest Brahman, called so because both have four feet. For Madhva, souls are a foot distinct from him; the three that are his own nature are Nārāyaṇa, Vāsudeva and Vaikuṇṭha.",
     "facts": [
      {
       "fact": "Śaṅkara: the fourfold, sixfold Gāyatrī is the modified foot of Brahman, a thing of words; the Puruṣa is greater, real and unchanging; the three immortal feet rest in his own luminous self",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 3.12.6 (bhashya/chandogya-upanishad.txt, ## 3.12.6)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: Gāyatrī does not mean the mere metre, which could not be the Self of all; Brahman is likened to it as having four feet",
       "type": "commentary",
       "source": "Rāmānuja's Śrībhāṣya on Brahma Sūtra 1.1.26, tr. G. Thibaut (SBE 48): https://ibiblio.org/sripedia/ebooks/sbe48/sbe48059.htm",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: all souls are the distinct foot, by likeness only; the three feet of his own nature are Nārāyaṇa, Vāsudeva and Vaikuṇṭha",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 3.12 (bhashya/chandogya-upanishad.txt, ## 3.12.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -189,7 +197,7 @@
       "fact": "Śaṅkara: the one space is told as three: outside is the place of waking with much pain, within the body that of dream with less, in the heart that of deep sleep where nothing is desired and no dream seen",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 3.12.7 to 3.12.9 (bhashya/chandogya-upanishad.txt, ## 3.12.9)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -203,13 +211,13 @@
       "fact": "Śaṅkara: the space in the heart is full and all-pervading, not limited to the heart, though the mind is concentrated there; it is not subject to destruction, and the prosperity gained is likewise",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 3.12.9 (bhashya/chandogya-upanishad.txt, ## 3.12.9)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: Hari is apravarti because, being ever independent, he is not set in motion by others",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 3.12 (bhashya/chandogya-upanishad.txt, ## 3.12.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -223,13 +231,13 @@
       "fact": "Śaṅkara: as doorkeepers won over by attendance let one reach the king, so here; one deity of prāṇa is both the eye and the sun; the chief fruit is the attainment of the heavenly world",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 3.13.1 (bhashya/chandogya-upanishad.txt, ## 3.13.1)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The five openings with their breaths, senses and deities",
       "type": "scripture",
       "source": "chandogya-upanishad 3.13.1 to 3.13.5; borne out by Śaṅkara's bhāṣya (bhashya/chandogya-upanishad.txt, ## 3.13.5)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -243,13 +251,13 @@
       "fact": "Śaṅkara: by eye, ear, speech, mind and prāṇa turned outward the doors to Brahman in the heart are closed; whoever masters them by meditation is let through as by a king's doorkeepers; the son, by discharging the debt, helps in the meditation",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 3.13.6 (bhashya/chandogya-upanishad.txt, ## 3.13.6)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: the five are doorkeepers in the heart and always in Viṣṇu's world",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 3.13 (bhashya/chandogya-upanishad.txt, ## 3.13.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -263,39 +271,39 @@
       "fact": "Śaṅkara: the light is self-luminous and always shining, not flaming like fire; “above all” means above saṃsāra; it is the light of the conscious Self",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 3.13.7 and 3.13.8 (bhashya/chandogya-upanishad.txt, ## 3.13.7)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: the light is the highest Person, recognised from “three feet are the immortal in heaven”; meditation on Brahman in the form of the bodily heat is enjoined, as in Gītā 15.14",
       "type": "commentary",
       "source": "Rāmānuja's Śrībhāṣya on Brahma Sūtra 1.1.25, tr. G. Thibaut (SBE 48): https://ibiblio.org/sripedia/ebooks/sbe48/sbe48058.htm",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: Viṣṇu in Vaikuṇṭha above the seven worlds is the same who is present in all persons",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 3.13 (bhashya/chandogya-upanishad.txt, ## 3.13.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "3.13.8": [
    {
-    "hi": "ऐसी ज्योतिका प्रमाण क्या है? उपनिषद् कहती है: अपना हाथ छूकर देखो, गरम है। कान बन्द करके सुनो, भीतर आग-सी गूँज है। शंकराचार्यके अनुसार जैसे धुआँ आगका चिह्न है, वैसे ही यह गरमी भीतर बैठे चेतन आत्माका: जो जीयेगा वह गरम रहता है, जो मरेगा वह ठण्डा पड़ जाता है। रोजका, इतना साधारण अनुभव यहाँ परम ज्योतिका सन्देश बन गया। मध्वाचार्यके अनुसार भीतरकी यह ध्वनि प्राणकी है, जो निरन्तर भगवान् विष्णुकी स्तुति कर रहा है।",
-    "en": "What proof is there of such a light? Touch your own hand, the Upaniṣad says; it is warm. Close your ears and listen; within is a hum like fire. As smoke is the sign of fire, says Śaṅkara, so this warmth is the sign of the conscious Self within: one who will live is warm, one who will die grows cold. So everyday, so plain an experience becomes word of the highest light. For Madhva, the sound heard within is Prāṇa, who praises Lord Viṣṇu without ceasing.",
+    "hi": "ऐसी ज्योतिका प्रमाण क्या है? उपनिषद् कहती है: अपने शरीरको छूकर देखो, गरम है। कान बन्द करके सुनो, भीतर आग-सी गूँज है। शंकराचार्यके अनुसार जैसे धुआँ आगका चिह्न है, वैसे ही यह गरमी भीतर बैठे चेतन आत्माका: जो जीयेगा वह गरम रहता है, जो मरेगा वह ठण्डा पड़ जाता है। रोजका, इतना साधारण अनुभव यहाँ परम ज्योतिका सन्देश बन गया। मध्वाचार्यके अनुसार भीतरकी यह ध्वनि प्राणकी है, जो निरन्तर भगवान् विष्णुकी स्तुति कर रहा है।",
+    "en": "What proof is there of such a light? Touch your own body, the Upaniṣad says; it is warm. Close your ears and listen; within is a hum like fire. As smoke is the sign of fire, says Śaṅkara, so this warmth is the sign of the conscious Self within: one who will live is warm, one who will die grows cold. So everyday, so plain an experience becomes word of the highest light. For Madhva, the sound heard within is Prāṇa, who praises Lord Viṣṇu without ceasing.",
     "facts": [
      {
       "fact": "Śaṅkara: the heat is the unfailing sign of the light of the conscious Self that has entered the body, as smoke of fire; “warm he will live, cold he will die”; closing the ears one hears the sound within",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 3.13.8 (bhashya/chandogya-upanishad.txt, ## 3.13.8)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: Prāṇa praises Viṣṇu, and that praise is always heard when the ears are closed",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 3.13 (bhashya/chandogya-upanishad.txt, ## 3.13.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -309,19 +317,20 @@
       "fact": "Śaṅkara: born from, dissolving in and living in Brahman, the world is not apart from it in the three times; since all is Brahman one is calm, free of attachment and hatred; kratu is firm conviction, and the result after death is in accord with it",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 3.14.1 (bhashya/chandogya-upanishad.txt, ## 3.14.1)",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "Rāmānuja: Brahman is the Self of the world, which is its body in the subtle and the gross state; knowing this gives the calm of mind that helps meditation",
+      "fact": "Rāmānuja: all this has its Self in Brahman; Brahman has all sentient and non-sentient beings as its body, in the subtle state as cause and in the gross state as effect",
       "type": "commentary",
       "source": "Rāmānuja's Śrībhāṣya on Brahma Sūtra 1.2.1, tr. G. Thibaut (SBE 48): https://ibiblio.org/sripedia/ebooks/sbe48/sbe48067.htm",
-      "check": null
+      "check": "corrected",
+      "was": "the fact also said that this knowledge gives the calm that helps meditation; on the page the calm of mind comes mostly in the view Rāmānuja answers, and the commentary does not use it"
      },
      {
       "fact": "Madhva: Brahman is called “all” from fullness of qualities, and jalān as Viṣṇu who breathes in the water, as the Veda says “it breathed without wind”; kratu is settled knowledge",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 3.14 (bhashya/chandogya-upanishad.txt, ## 3.14.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -335,39 +344,39 @@
       "fact": "Śaṅkara: like space he is all-pervading, subtle and without form; his resolves do not fail like ours; anādara is absence of flurry, for flurry belongs to one whose desires are not attained",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 3.14.2 (bhashya/chandogya-upanishad.txt, ## 3.14.2)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: “made of mind” means apprehended by the purified mind only; “form of light” means a divine form not made of Prakṛti",
       "type": "commentary",
       "source": "Rāmānuja's Śrībhāṣya on Brahma Sūtra 1.2.2, tr. G. Thibaut (SBE 48): https://ibiblio.org/sripedia/ebooks/sbe48/sbe48068.htm",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: “all odours” and the rest mean that he has the form of all odours and so on made of consciousness and bliss, and that he enjoys them",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 3.14 (bhashya/chandogya-upanishad.txt, ## 3.14.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "3.14.3": [
    {
-    "hi": "वही जो सबमें फैला है, “मेरा आत्मा” है, यहीं हृदयमें। इतना छोटा कि साँवाँके दानेकी गिरी भी उससे बड़ी। और तुरन्त उलटी बात: पृथ्वी, आकाश और सब लोकोंसे बड़ा। शंकराचार्यके अनुसार पहला वाक्य उसकी सूक्ष्मता दिखाता है; दूसरा इसलिये है कि कोई उसे सचमुच कणभर न मान ले। रामानुजाचार्यके अनुसार छोटापन केवल ध्यानके लिये है, क्योंकि ध्यान करनेवालेका हृदय छोटा है; स्वरूपसे वह अनन्त है, और करुणासे ही हमारे हृदयमें रहता है। नापके सारे शब्द यहाँ हार जाते हैं, और यही उनका काम था।",
+    "hi": "वही जो सबमें फैला है, “मेरा आत्मा” है, यहीं हृदयमें। इतना छोटा कि सावाँके दानेकी गिरी भी उससे बड़ी। और तुरन्त उलटी बात: पृथ्वी, आकाश और सब लोकोंसे बड़ा। शंकराचार्यके अनुसार पहला वाक्य उसकी सूक्ष्मता दिखाता है; दूसरा इसलिये है कि कोई उसे सचमुच कणभर न मान ले। रामानुजाचार्यके अनुसार छोटापन केवल ध्यानके लिये है, क्योंकि ध्यान करनेवालेका हृदय छोटा है; स्वरूपसे वह अनन्त है, और करुणासे ही हमारे हृदयमें रहता है। नापके सारे शब्द यहाँ हार जाते हैं, और यही उनका काम था।",
     "en": "The very one who pervades all is “my Self”, here in the heart. So small that the kernel of a millet grain is larger. And at once the reverse: greater than earth, sky and all the worlds. The first sentence shows how subtle he is, says Śaṅkara; the second is there so that no one should really take him for a speck. For Rāmānuja, the smallness is only for meditation, since the heart of the one who meditates is small; in his own nature he is infinite, and he dwells in our hearts out of kindness. Every word of measure is defeated here, and that was its task.",
     "facts": [
      {
       "fact": "Śaṅkara: the comparisons show extreme subtlety; “greater than the earth” is added to prevent the notion of atomic size, and shows infinite extent",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 3.14.3 (bhashya/chandogya-upanishad.txt, ## 3.14.3)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: the highest Self is called minute only for the purpose of meditation in the heart, which is minute; he is infinite, and abides in our hearts out of supreme kindness",
       "type": "commentary",
       "source": "Rāmānuja's Śrībhāṣya on Brahma Sūtra 1.2.7, tr. G. Thibaut (SBE 48): https://ibiblio.org/sripedia/ebooks/sbe48/sbe48073.htm",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -381,13 +390,13 @@
       "fact": "Śaṅkara: the Lord is to be meditated on with the qualities stated; this is not like “tat tvam asi”, since “my” and “I shall attain him” keep a slight distance; the knower without doubt attains the state of the Lord",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 3.14.4 (bhashya/chandogya-upanishad.txt, ## 3.14.4)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: one who makes this settled conviction goes to that very Puruṣottama",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 3.14 (bhashya/chandogya-upanishad.txt, ## 3.14.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -401,33 +410,33 @@
       "fact": "Śaṅkara: the knowledge of the chest is begun for the son's long life; it does not perish, being the three worlds; the treasure laid in it is the fruit of the actions of beings with its means",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 3.15.1 (bhashya/chandogya-upanishad.txt, ## 3.15.1)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: the kośa is the undecaying great Viṣṇu, on whom all this rests",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 3.15 (bhashya/chandogya-upanishad.txt, ## 3.15.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "3.15.2": [
    {
-    "hi": "दिशाएँ माताएँ हैं और वायु उनका बछड़ा, क्योंकि हवा किसी दिशासे ही चलती आती है। वायु कभी मरता नहीं; जो इस सदा जीवित पुत्रको जानता है, उसे अपने पुत्रके लिये रोना न पड़े। फिर आवाज बदल जाती है। अबतक नियम था; अब एक पिता अपने मुँहसे कहता है: मैं यह जानता हूँ, मुझे बेटेके लिये न रोना पड़े। वैदिक घरका सबसे पुराना डर इतने थोड़े शब्दोंमें बोल उठा है। मध्वाचार्यके अनुसार बोलनेवाली लक्ष्मीजी हैं, और वायु भगवान्‌के पुत्र हैं।",
+    "hi": "दिशाएँ माताएँ हैं और वायु उनका बछड़ा, क्योंकि हवा किसी दिशासे ही चलती आती है। वायु कभी मरता नहीं; जो इस सदा जीवित पुत्रको जानता है, उसे अपने पुत्रके लिये रोना न पड़े। फिर आवाज बदल जाती है। अबतक नियम था; अब एक पिता अपने मुँहसे कहता है: मैं यह जानता हूँ, मुझे बेटेके लिये न रोना पड़े। घरका सबसे पुराना डर इतने थोड़े शब्दोंमें बोल उठा है। मध्वाचार्यके अनुसार बोलनेवाली लक्ष्मीजी हैं, और वायु भगवान्‌के पुत्र हैं।",
     "en": "The quarters are mothers and the wind is their calf, for a wind always comes blowing from some quarter. The wind never dies; may one who knows this ever-living son never have to weep for his own. Then the voice changes. Till now it was a rule; now a father says with his own lips: I know this, may I not weep for my son. The oldest fear of a home has found its voice in these few words. For Madhva, the speaker is the goddess Lakṣmī, and the wind is the Lord's son.",
     "facts": [
      {
       "fact": "Śaṅkara: the wind is the calf of the quarters because it is born of them, and is immortal; one who wants his son to live long and knows this does not weep for a son; the father then applies it to himself",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 3.15.2 (bhashya/chandogya-upanishad.txt, ## 3.15.2)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: these are the words of Ramā, who knows Vāyu as the son of Hari",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 3.15 (bhashya/chandogya-upanishad.txt, ## 3.15.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -441,7 +450,7 @@
       "fact": "Śaṅkara: “I take refuge” in the imperishable chest for the son's life; at each the son's name is taken three times",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 3.15.3 (bhashya/chandogya-upanishad.txt, ## 3.15.3)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -455,19 +464,19 @@
       "fact": "Prāṇa is all this; bhūḥ stands for the three worlds, bhuvaḥ for fire, wind and sun, svaḥ for the three Vedas",
       "type": "scripture",
       "source": "chandogya-upanishad 3.15.4 to 3.15.7; borne out by Śaṅkara's bhāṣya (bhashya/chandogya-upanishad.txt, ## 3.15.7)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: one should repeat the mantras after meditating duly on the undecaying chest with the calf of the quarters",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 3.15.7 (bhashya/chandogya-upanishad.txt, ## 3.15.7)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: prāṇa is Vāsudeva, bhūḥ Saṅkarṣaṇa, bhuvaḥ Pradyumna, svaḥ Aniruddha",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 3.15 (bhashya/chandogya-upanishad.txt, ## 3.15.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -481,13 +490,13 @@
       "fact": "Śaṅkara: this is for one's own long life, for only the living have the fruit of a son; the first twenty-four years match the Gāyatrī's twenty-four syllables; the prāṇas are Vasus because while they dwell in the body all this dwells",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 3.16.1 (bhashya/chandogya-upanishad.txt, ## 3.16.1)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: one should meditate “I am a sacrifice for the worship of Viṣṇu”",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 3.16 (bhashya/chandogya-upanishad.txt, ## 3.16.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -501,7 +510,7 @@
       "fact": "Śaṅkara: one who thinks himself the sacrifice, when illness raises fear of death, should repeat this; by the repetition and meditation he rises from it and is free of pain",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 3.16.2 (bhashya/chandogya-upanishad.txt, ## 3.16.2)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -515,7 +524,7 @@
       "fact": "Śaṅkara: the prāṇas are Rudras because they weep or make weep; in middle age they are cruel",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 3.16.3 (bhashya/chandogya-upanishad.txt, ## 3.16.3)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -529,13 +538,13 @@
       "fact": "Śaṅkara: the prāṇas are Ādityas because they take in sound and the rest; the third pressing completes the life of a hundred and sixteen years, and so the sacrifice",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 3.16.5 and 3.16.6 (bhashya/chandogya-upanishad.txt, ## 3.16.6)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The three parts are of twenty-four, forty-four and forty-eight years, as the metres have twenty-four, forty-four and forty-eight syllables",
       "type": "scripture",
       "source": "chandogya-upanishad 3.16.1, 3.16.3, 3.16.5; borne out by Śaṅkara's bhāṣya (bhashya/chandogya-upanishad.txt, ## 3.16.6)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -549,41 +558,42 @@
       "fact": "Śaṅkara: “your labour is in vain”; the example shows that settled knowledge bears fruit; any other with this conviction also lives a hundred and sixteen years",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 3.16.6 and 3.16.7 (bhashya/chandogya-upanishad.txt, ## 3.16.7)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: this Mahidāsa is a sage, distinct from Viṣṇu of that name; he received the name from Brahmā by austerity",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 3.16 (bhashya/chandogya-upanishad.txt, ## 3.16.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "3.17.1": [
    {
-    "hi": "यज्ञ दीक्षासे शुरू होता है, जिसमें यजमान भूख-प्यास और संयम सहता है। पुरुष यज्ञ है, तो उसकी दीक्षा कहाँ है? जब भूख लगी, जब प्यास लगी, जब मनचाहा न मिला। शंकराचार्यके अनुसार मेल कष्टका है। जो दुःख व्यर्थ लगता था, वह यहाँ किसी बड़े कामकी तैयारी बन जाता है।",
-    "en": "A sacrifice begins with a consecration, in which the sacrificer bears hunger, thirst and restraint. If a person is a sacrifice, where is his consecration? Wherever he was hungry, wherever he was thirsty, wherever what he wanted did not come. The likeness, says Śaṅkara, is in the hardship. Pain that seemed pointless becomes here the preparation for a great work.",
+    "hi": "यज्ञ दीक्षासे शुरू होता है, जिसमें यजमान अपने ऊपर कष्ट लेता है। पुरुष यज्ञ है, तो उसकी दीक्षा कहाँ है? जब भूख लगी, जब प्यास लगी, जब मनचाहा न मिला। शंकराचार्यके अनुसार मेल कष्टका है। जो दुःख व्यर्थ लगता था, वह यहाँ किसी बड़े कामकी तैयारी बन जाता है।",
+    "en": "A sacrifice begins with a consecration, in which the sacrificer takes hardship upon himself. If a person is a sacrifice, where is his consecration? Wherever he was hungry, wherever he was thirsty, wherever what he wanted did not come. The likeness, says Śaṅkara, is in the hardship. Pain that seemed pointless becomes here the preparation for a great work.",
     "facts": [
      {
       "fact": "Śaṅkara: hunger, thirst and the lack of joy from not getting what one likes are his dīkṣās, because both are alike in pain",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 3.17.1 (bhashya/chandogya-upanishad.txt, ## 3.17.1)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "3.17.2": [
    {
-    "hi": "दीक्षाके बाद उपसदके दिन आते हैं, जिनमें यजमान केवल दूध लेता है। शंकराचार्यके अनुसार उनमें राहत है: दूधका सुख, और यह भरोसा कि थोड़े भोजनके दिन अब पूरे होनेको हैं। खाना, पीना और प्रसन्न होना इन्हीं दिनों जैसा है। सुख भी यज्ञका अंग है, उससे छुट्टी नहीं।",
-    "en": "After the consecration come the upasad days, on which the sacrificer takes only milk. There is relief in them, says Śaṅkara: the pleasure of the milk, and the comfort that the days of little food are nearly over. Eating, drinking and being glad are like those days. Happiness too is part of the sacrifice, not a holiday from it.",
+    "hi": "दीक्षाके बाद उपसदके दिन आते हैं, जिनमें यजमान केवल दूध लेता है। शंकराचार्यके अनुसार उनमें राहत है: दूधका सुख, और यह भरोसा कि वे दिन पास हैं जब थोड़ा भोजन किया जा सकेगा। खाना, पीना और प्रसन्न होना इन्हीं दिनों जैसा है। सुख भी यज्ञका अंग है, उससे छुट्टी नहीं।",
+    "en": "After the consecration come the upasad days, on which the sacrificer takes only milk. There is relief in them, says Śaṅkara: the pleasure of the milk, and the comfort that the days when a little may be eaten are near. Eating, drinking and being glad are like those days. Happiness too is part of the sacrifice, not a holiday from it.",
     "facts": [
      {
-      "fact": "Śaṅkara: the upasads bring the ease of the milk vow, and relief since the days of little food are near their end; so eating and the rest resemble them",
+      "fact": "Śaṅkara: the upasads have the pleasure of the milk vow, and the relief that the days on which a little food may be taken are near; so eating and the rest resemble them",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 3.17.2 (bhashya/chandogya-upanishad.txt, ## 3.17.2)",
-      "check": null
+      "check": "corrected",
+      "was": "Śaṅkara's words say that the days of little food are near (āsannāni), and that this is the relief; not that they are nearly over"
      }
     ]
    }
@@ -597,7 +607,7 @@
       "fact": "Śaṅkara: laughing, eating and intercourse are like the stutas and śastras because all are accompanied by sound",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 3.17.3 (bhashya/chandogya-upanishad.txt, ## 3.17.3)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -611,67 +621,70 @@
       "fact": "Śaṅkara: these are his dakṣiṇās because both alike nourish dharma",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 3.17.4 (bhashya/chandogya-upanishad.txt, ## 3.17.4)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "3.17.5": [
    {
-    "hi": "माँके जनने और सोम निचोड़नेके लिये संस्कृतमें एक ही शब्द है, इसलिये जन्मकी खबर यज्ञकी खबर जैसी सुनायी देती है। और मृत्यु? वह अवभृथ है, यज्ञ पूरा होनेपर किया जानेवाला स्नान। उस स्नानमें थकान धुलती है और काम पूरा होनेका सन्तोष होता है। जिसने पूरा जीवन यज्ञकी तरह जिया, उसके लिये अन्त काट दिया जाना नहीं, पूरा हो जाना है।",
-    "en": "Sanskrit uses one word for a mother giving birth and for the pressing of soma, so the news of a birth sounds like the news of a sacrifice. And death? It is the avabhṛtha, the bath taken when the sacrifice is done. In that bath the weariness is washed off, and there is the content of work completed. For one who has lived his whole life as a sacrifice, the end is a completion and not a cutting short.",
+    "hi": "माँके जनने और सोम निचोड़नेके लिये संस्कृतमें एक ही शब्द है, इसलिये जन्मकी खबर यज्ञकी खबर जैसी सुनायी देती है। और मृत्यु? वह अवभृथ है, यज्ञ पूरा होनेपर किया जानेवाला स्नान। शंकराचार्यके अनुसार मेल यह है कि दोनों समाप्ति हैं। जिसने पूरा जीवन यज्ञकी तरह जिया, उसके लिये अन्त काट दिया जाना नहीं, पूरा हो जाना है।",
+    "en": "Sanskrit uses one word for a mother giving birth and for the pressing of soma, so the news of a birth sounds like the news of a sacrifice. And death? It is the avabhṛtha, the bath taken when the sacrifice is done. The likeness, says Śaṅkara, is that each is the close. For one who has lived his whole life as a sacrifice, the end is a completion and not a cutting short.",
     "facts": [
      {
       "fact": "Śaṅkara: “soṣyati” and “asoṣṭa” are said both of the mother and of the presser of soma; death is the avabhṛtha because both are the conclusion",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 3.17.5 (bhashya/chandogya-upanishad.txt, ## 3.17.5)",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary described the bath as washing off weariness, which no source gives; Śaṅkara's likeness is the conclusion"
      }
     ]
    }
   ],
   "3.17.6": [
    {
-    "hi": "घोर आंगिरसने यह विद्या देवकीपुत्र कृष्णको दी, और उनकी प्यास बुझ गयी। शंकराचार्यके अनुसार इसका अर्थ है कि फिर उन्हें किसी दूसरी विद्याकी चाह न रही; इससे विद्याकी महिमा दिखती है। अन्तिम घड़ीके लिये तीन छोटे वाक्य हैं: तुम क्षय नहीं होते, तुम डिगते नहीं, तुम प्राणका सूक्ष्म सार हो। ये सूर्यमें और अपनेमें स्थित एक ही प्राणसे कहे गये हैं। जब सब छूट रहा हो, तब उसे याद करना है जो नहीं छूटता। मध्वाचार्यके अनुसार ये कृष्ण भगवान् वासुदेव नहीं, उसी नामके एक ऋषि हैं, और तीनों वाक्य भगवान्‌से कहे जाते हैं।",
-    "en": "Ghora Āṅgirasa gave this teaching to Kṛṣṇa, son of Devakī, and his thirst was gone. He had no wish left for any other knowledge, as Śaṅkara explains it, and this shows how great the teaching is. For the last hour there are three short sentences: you do not waste away, you do not fall, you are the fine essence of prāṇa. They are spoken to the one prāṇa that is in the sun and in oneself. When everything is slipping away, remember what does not slip. For Madhva, this Kṛṣṇa is not Lord Vāsudeva but a sage of the same name, and the three sentences are addressed to the Lord.",
+    "hi": "घोर आंगिरसने यह विद्या देवकीपुत्र कृष्णको दी, और उनकी प्यास बुझ गयी। शंकराचार्यके अनुसार इसका अर्थ है कि फिर उन्हें किसी दूसरी विद्याकी चाह न रही; इससे विद्याकी महिमा दिखती है। अन्तिम घड़ीके लिये तीन छोटे वाक्य हैं: तुम क्षय नहीं होते, तुम डिगते नहीं, तुम सूक्ष्म किया हुआ प्राण हो। शंकराचार्यके अनुसार ये उस प्राणसे कहे गये हैं जो सूर्यमें स्थित प्राणसे एक है। जब सब छूट रहा हो, तब उसे याद करना है जो नहीं छूटता। मध्वाचार्यके अनुसार ये कृष्ण भगवान् वासुदेव नहीं, उसी नामके एक ऋषि हैं, और तीनों वाक्य भगवान्‌से कहे जाते हैं।",
+    "en": "Ghora Āṅgirasa gave this teaching to Kṛṣṇa, son of Devakī, and his thirst was gone. He had no wish left for any other knowledge, as Śaṅkara explains it, and this shows how great the teaching is. For the last hour there are three short sentences: you do not waste away, you do not fall, you are prāṇa made fine and subtle. For Śaṅkara they are spoken to prāṇa as one with the prāṇa that is in the sun. When everything is slipping away, remember what does not slip. For Madhva, this Kṛṣṇa is not Lord Vāsudeva but a sage of the same name, and the three sentences are addressed to the Lord.",
     "facts": [
      {
-      "fact": "Śaṅkara: Kṛṣṇa, son of Devakī, the disciple, lost his thirst for other knowledge, which praises this one; the three formulas address prāṇa as one with what is in the sun: undecaying, unfallen from its nature, the subtle truth of prāṇa",
+      "fact": "Śaṅkara: Kṛṣṇa, son of Devakī, the disciple, lost his thirst for other knowledge, which praises this one; the three formulas address prāṇa as one with what is in the sun: undecaying, unfallen from its nature, prāṇa made fine and subtle",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 3.17.6 (bhashya/chandogya-upanishad.txt, ## 3.17.6)",
-      "check": null
+      "check": "corrected",
+      "was": "the third formula was given as “the fine essence (truth) of prāṇa”; Śaṅkara reads “prāṇa, made fine, the subtle: that you are”; and his view of whom the formulas address was not named as his"
      },
      {
       "fact": "Madhva: the pupil of Ghora is another Kṛṣṇa, son of Devakī, a sage who got the name as a boon; the Kṛṣṇa who is Vāsudeva is the Supreme Self",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 3.16 (bhashya/chandogya-upanishad.txt, ## 3.16.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: at death one should think “Lord, you are undecaying, ever unfallen in your qualities, blissful beyond prāṇa”",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 3.17 (bhashya/chandogya-upanishad.txt, ## 3.17.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "3.17.7": [
    {
-    "hi": "अन्तिम स्नानके बाद अँधेरा नहीं, प्रकाश है। पहली ऋचा जगत्‌के पुराने बीजकी ज्योतिकी बात करती है; दूसरी उन लोगोंका आनन्द है जो पहुँच गये। शंकराचार्यके अनुसार अँधेरा अज्ञान है, और जो ज्योति सूर्यमें है वही अपने हृदयमें भी; इसलिये उसे “अपनी” कहा गया। वे सब ज्योतियोंसे ऊँची ज्योतितक आ गये हैं, और दुहराना मानो उसी पहुँचनेका हर्ष है। मध्वाचार्यके अनुसार यह आनन्दरूप ज्योति अनादि भगवान् केशवकी है, जो उन्हींकी कृपासे दीखती है।",
-    "en": "After the final bath there is light, not darkness. The first verse speaks of the light of the world's ancient seed; the second is the joy of those who have arrived. The darkness is ignorance, says Śaṅkara, and the light in the sun is the same as the light in one's own heart; that is why it is called “our own”. They have come to the light above all lights, and the words said twice sound like the gladness of arrival. For Madhva, this light, whose form is joy, belongs to the beginningless Lord Keśava, and is seen by his grace.",
+    "hi": "अन्तिम स्नानके बाद अँधेरा नहीं, प्रकाश है। पहली ऋचा जगत्‌के पुराने बीजकी ज्योतिकी बात करती है; दूसरी उन लोगोंका आनन्द है जो पहुँच गये। शंकराचार्यके अनुसार अँधेरा अज्ञान है, और जो ज्योति सूर्यमें है वही अपने हृदयमें भी; इसलिये उसे “अपनी” कहा गया। वे सब ज्योतियोंसे ऊँची ज्योतितक आ गये हैं, और शंकराचार्य इस वाक्यको हर्षसे खोलते हैं: “अहो, हम पहुँच गये”। मध्वाचार्यके अनुसार यह आनन्दरूप ज्योति अनादि भगवान् केशवकी है, जो उन्हींकी कृपासे दीखती है।",
+    "en": "After the final bath there is light, not darkness. The first verse speaks of the light of the world's ancient seed; the second is the joy of those who have arrived. The darkness is ignorance, says Śaṅkara, and the light in the sun is the same as the light in one's own heart; that is why it is called “our own”. They have come to the light above all lights, and Śaṅkara opens the words with gladness: “ah, we have arrived”. For Madhva, this light, whose form is joy, belongs to the beginningless Lord Keśava, and is seen by his grace.",
     "facts": [
      {
       "fact": "Śaṅkara: the ancient seed is the cause of the world, called Being; darkness is ignorance; the light in the sun and that in our heart is one; “ah, we have reached” the light higher than all lights",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 3.17.7 (bhashya/chandogya-upanishad.txt, ## 3.17.7)",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary read the repeated words as gladness; for Śaṅkara the repetition marks the end of the sacrifice meditation, and the gladness is in his “ah, we have reached”"
      },
      {
       "fact": "Madhva: by the Lord's grace they see the blissful light of beginningless Keśava, which shines in Vaikuṇṭha beyond heaven",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 3.17 (bhashya/chandogya-upanishad.txt, ## 3.17.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -685,19 +698,19 @@
       "fact": "Śaṅkara: mind and space, earlier named as part of Brahman's qualities, are now to be viewed as the whole Brahman; both are subtle, Brahman is known by the mind, and space is all-pervading and without adjuncts",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 3.18.1 (bhashya/chandogya-upanishad.txt, ## 3.18.1)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: a symbol is used for the Supreme Self as an image is",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 1.1.1 (bhashya/chandogya-upanishad.txt, ## 1.1.1)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: the god in the mind is Nārāyaṇa himself, and he is also in space",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 3.18 (bhashya/chandogya-upanishad.txt, ## 3.18.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -711,7 +724,7 @@
       "fact": "Śaṅkara: speech is a foot of mind because by it, as a cow by its foot, mind reaches its object; so with smell, eye and ear; fire, wind, sun and quarters are attached to space as feet to the belly of a cow",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 3.18.2 (bhashya/chandogya-upanishad.txt, ## 3.18.2)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -725,7 +738,7 @@
       "fact": "Śaṅkara: speech shines by fire as its deity, or kindled by oil, ghee and other fiery food is eager to speak; smell by wind, eye by the sun, ear by the quarters; attainment of Brahman is the unseen fruit throughout",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 3.18.3 and 3.18.6 (bhashya/chandogya-upanishad.txt, ## 3.18.3)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -739,13 +752,13 @@
       "fact": "Śaṅkara: “non-existent” means with name and form unmanifested, not sheer absence, for how could the existent be born from the non-existent; without the sun nothing would be known, as in blind darkness; it stirred like a sprouting seed; this is praise of the sun",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 3.19.1 (bhashya/chandogya-upanishad.txt, ## 3.19.1)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: Brahman, named Nārāyaṇa, is called asat because he cannot be reached",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 3.19 (bhashya/chandogya-upanishad.txt, ## 3.19.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -759,27 +772,28 @@
       "fact": "Śaṅkara: the silver half is the earth, that is the lower shell, the golden the heaven, the upper shell; the thick membrane became the mountains, the fine one clouds and mist, the veins rivers, the fluid of the bladder the ocean",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 3.19.2 (bhashya/chandogya-upanishad.txt, ## 3.19.2)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "3.19.3": [
    {
-    "hi": "उस अण्डेसे जो जन्मा, वह सूर्य है। जैसे किसी बड़े घरमें पहला पुत्र होनेपर हर्षका शोर उठता है, वैसा ही तब उठा; यह उपमा शंकराचार्यकी है। और वह जन्म एक बार होकर रह नहीं गया: हर सुबह और हर शाम जीव बोल उठते हैं और उनकी इच्छाएँ जाग जाती हैं। भोरमें पक्षियोंका कलरव सुनिये; उपनिषद् उसमें उसी पहले जन्मकी बधाई सुनती है। मध्वाचार्यके अनुसार वे ध्वनियाँ गायत्री आदि वेदमन्त्र थीं, जिनसे ब्रह्मा आदि देवताओंने सूर्यमें प्रकट हुए भगवान्‌की सेवा की।",
-    "en": "What was born from that egg is the sun. A glad noise went up, as when a first son is born in a great house; the comparison is Śaṅkara's. Nor did that birth happen once and end: every morning and every evening creatures break into voice and their desires awaken. Listen to the birds at dawn; the Upaniṣad hears in them the greeting of that first birth. For Madhva, the sounds were the Gāyatrī and the other Vedic mantras, with which Brahmā and the gods attended on the Lord, who had appeared in the sun.",
+    "hi": "उस अण्डेसे जो जन्मा, वह सूर्य है। जैसे किसी बड़े घरमें पहला पुत्र होनेपर हर्षका शोर उठता है, वैसा ही तब उठा; यह उपमा शंकराचार्यकी है। और वह जन्म एक बार होकर रह नहीं गया: हर सुबह और हर शाम ऊँचे स्वर उठते हैं, और उनके साथ सब जीव और उनकी चाही हुई वस्तुएँ भी। भोरमें पक्षियोंका कलरव सुनिये; उपनिषद् उसमें उसी पहले जन्मकी बधाई सुनती है। मध्वाचार्यके अनुसार वे ध्वनियाँ गायत्री आदि वेदमन्त्र थीं, जिनसे ब्रह्मा आदि देवताओंने सूर्यमें प्रकट हुए भगवान्‌की सेवा की।",
+    "en": "What was born from that egg is the sun. A glad noise went up, as when a first son is born in a great house; the comparison is Śaṅkara's. Nor did that birth happen once and end: every morning and every evening loud cries rise again, and with them all creatures and the things they desire. Listen to the birds at dawn; the Upaniṣad hears in them the greeting of that first birth. For Madhva, the sounds were the Gāyatrī and the other Vedic mantras, with which Brahmā and the gods attended on the Lord, who had appeared in the sun.",
     "facts": [
      {
-      "fact": "Śaṅkara: wide-spreading sounds arose as at the birth of a lord's first son; even now at the sun's rising and setting beings, desires and sounds rise, as is well known",
+      "fact": "Śaṅkara: wide-spreading sounds arose as at the birth of a lord's first son, with all beings and the things they desire, such as food and clothes; even now they rise at the sun's rising and setting, as is well known",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 3.19.3 (bhashya/chandogya-upanishad.txt, ## 3.19.3)",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary said that “desires awaken”; Śaṅkara and our meaning take kāmāḥ as the things desired"
      },
      {
       "fact": "Madhva: when Viṣṇu was manifested in the sun's orb Brahmā and others attended him with the Vedas beginning with the Gāyatrī",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 3.19 (bhashya/chandogya-upanishad.txt, ## 3.19.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -793,13 +807,13 @@
       "fact": "Śaṅkara: he attains that state; the seen fruit is that good sounds soon come and delight him, their goodness being that no sin attaches to their enjoyment",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 3.19.4 (bhashya/chandogya-upanishad.txt, ## 3.19.4)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: the great sounds of the Gāyatrī and the rest dwell in him when freed; he is ever the abode of the Vedas",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 3.19 (bhashya/chandogya-upanishad.txt, ## 3.19.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -835,5 +849,6 @@
   "3.18.5": "the same joining for smell, eye and ear, opened at 3.18.3",
   "3.18.6": "the same joining for smell, eye and ear, opened at 3.18.3"
  },
- "checked": false
+ "checked": true,
+ "applied": true
 }

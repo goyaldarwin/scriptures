@@ -2,38 +2,39 @@
  "notes": {
   "7.26.2": [
    {
-    "hi": "नारद “मैं शोकमें हूँ” कहकर आये थे; यहाँ उन्हें अन्धकारका दूसरा किनारा दिखता है। जाननेवालेको मृत्यु और दुःख नहीं दीखते, क्योंकि शंकराचार्यके अनुसार वह सब कुछ अपने आत्माके रूपमें ही देखता है। वही एक सृष्टिमें अनेक होता है और प्रलयमें फिर एक। फिर व्यावहारिक रास्ता आता है, और वह बहुत साधारण जगहसे शुरू होता है: हम भीतर क्या लेते हैं। जो मनमें साफ जाय, उससे मन साफ रहता है; साफ मनको सत्यकी याद बनी रहती है; और वह याद टूटे नहीं, तो जन्मोंसे कसी हुई गाँठें खुल जाती हैं। मध्वाचार्यके अनुसार यहाँ आहार गुरुसे ग्रहण की हुई विद्या है। शंकराचार्य नारदके दोषोंको कपड़ेपर चढ़े रंग-जैसा बताते हैं, जो ज्ञान और वैराग्यके अभ्याससे धुल गया।",
-    "en": "Nārada came saying “I am in sorrow”; here he is shown the far shore of darkness. The one who knows does not see death and sorrow, since, for Śaṅkara, he sees everything as his own Self. That one becomes many in creation, and one again when it dissolves. Then comes the practical path, and it starts in a very ordinary place: what we take in. If what enters is clean, the mind stays clean; a clean mind keeps the truth in memory; and if that memory does not break, knots tightened over many births come undone. For Madhva the food here is the knowledge received from the teacher. Śaṅkara likens Nārada's faults to dye in a cloth, washed out by the practice of knowledge and dispassion.",
+    "hi": "नारद “मैं शोकमें हूँ” कहकर आये थे; यहाँ उन्हें अन्धकारका दूसरा किनारा दिखता है। जाननेवालेको मृत्यु और दुःख नहीं दीखते, क्योंकि शंकराचार्यके अनुसार वह सब कुछ अपने आत्माके रूपमें ही देखता है। वही एक सृष्टिमें अनेक होता है और प्रलयमें फिर एक। फिर व्यावहारिक रास्ता आता है, और वह बहुत साधारण जगहसे शुरू होता है: हम भीतर क्या लेते हैं। शंकराचार्यके अनुसार आँख, कान आदिसे जो कुछ जाना जाता है, वह सब आहार है; उसमें चाह, द्वेष और मोह न मिलें, तो मन साफ रहता है। साफ मनको अनन्त आत्माकी याद बनी रहती है; और वह याद टूटे नहीं, तो जन्मोंसे कसी हुई गाँठें खुल जाती हैं। मध्वाचार्यके अनुसार यहाँ आहार गुरुसे ग्रहण की हुई विद्या है। शंकराचार्य नारदके दोषोंको कपड़ेपर चढ़े रंग-जैसा बताते हैं, जो ज्ञान और वैराग्यके अभ्याससे धुल गया।",
+    "en": "Nārada came saying “I am in sorrow”; here he is shown the far shore of darkness. The one who knows does not see death and sorrow, since, for Śaṅkara, he sees everything as his own Self. That one becomes many in creation, and one again when it dissolves. Then comes the practical path, and it starts in a very ordinary place: what we take in. For Śaṅkara this food is all that we come to know through eye, ear and the other senses; if craving, hatred and delusion are not mixed in it, the mind stays clean. A clean mind keeps the infinite Self in memory; and if that memory does not break, knots tightened over many births come undone. For Madhva the food here is the knowledge received from the teacher. Śaṅkara likens Nārada's faults to dye in a cloth, washed out by the practice of knowledge and dispassion.",
     "facts": [
      {
       "fact": "Nārada said he was in sorrow and asked to be taken to its far shore",
       "type": "scripture",
       "source": "chandogya-upanishad 7.1.3",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the knower sees all as the Self; he is one before creation, manifold in creation and one again at dissolution",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 7.26.2 (bhashya/chandogya-upanishad.txt, ## 7.26.2)",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "Śaṅkara: when what is taken in is pure the inner instrument is pure, the memory of the infinite Self is unbroken, and the knots hardened over many births are destroyed",
+      "fact": "Śaṅkara: āhāra is the knowledge of sound and other objects that is taken in; it is pure when unmixed with attachment, aversion and delusion; then the inner instrument is pure, the memory of the infinite Self is unbroken, and the knots hardened over many births are destroyed",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 7.26.2 (bhashya/chandogya-upanishad.txt, ## 7.26.2)",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary gave the plain sense with Madhva's reading of āhāra and left out Śaṅkara's"
      },
      {
       "fact": "Śaṅkara: the stain of attachment and aversion, like dye from bark, was washed away in Nārada by the practice of knowledge and dispassion",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 7.26.2 (bhashya/chandogya-upanishad.txt, ## 7.26.2)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: āhāra is the taking of knowledge from the teacher; when it is pure, knowledge is pure and memory steady, and then Hari is seen directly and release follows",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 7.15–7.26 (bhashya/chandogya-upanishad.txt, ## 7.26.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -47,51 +48,52 @@
       "fact": "Śaṅkara: the body is Brahman's city, as a king's city with its ministers; the heart is the seat where Brahman is found, as the śālagrāma is for Viṣṇu; those who withdraw the senses and meditate find Brahman there",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 8.1.1 (bhashya/chandogya-upanishad.txt, ## 8.1.1)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: the small ether is the highest Brahman, and what is to be sought is both Brahman and the qualities abiding in it",
       "type": "commentary",
       "source": "Rāmānuja's Śrībhāṣya on Brahma-sūtra 1.3.13, G. Thibaut's English translation (SBE 48): https://ibiblio.org/sripedia/ebooks/sbe48/sbe48112.htm",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: the small inner space is the elemental space in the heart, and within it is the space called the supreme Brahman",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 8.1–8.6 (bhashya/chandogya-upanishad.txt, ## 8.6.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "8.1.3": [
    {
-    "hi": "शिष्योंकी शंका ठीक थी: इतने छोटे हृदयके भीतर और भी छोटी जगह; वहाँ रखा क्या होगा? उत्तर सारी नाप उलट देता है। शंकराचार्यके अनुसार छोटा केवल हृदय और मन है; साफ जलमें प्रतिबिम्बकी तरह ब्रह्म वहाँ उतना ही दिखता है। वे कहते हैं कि “आकाश जितना” भी केवल इसलिये कहा गया कि उससे बड़ी कोई उपमा नहीं मिलती। मध्वाचार्यके अनुसार भगवान् अपनी अचिन्त्य शक्तिसे छोटे होकर भी अनन्त हैं। इसलिये जो खो गया और जो अभी मिला नहीं, वह भी यहीं है।",
-    "en": "The pupils' doubt was fair: inside so small a heart a space smaller still; what could be kept there? The answer turns all measuring upside down. Only the heart and the mind are small, says Śaṅkara; Brahman appears there in that size, like a reflection in clear water. Even “as vast as space” is said, he adds, only because no better comparison can be found. For Madhva the Lord, by a power beyond our thought, is infinite even while small. And so what we have lost, and what has not yet come to us, is here too.",
+    "hi": "शिष्योंकी शंका ठीक थी: इतने छोटे हृदयके भीतर और भी छोटी जगह; वहाँ रखा क्या होगा? उत्तर सारी नाप उलट देता है। शंकराचार्यके अनुसार छोटा केवल हृदय और मन है; साफ जलमें प्रतिबिम्बकी तरह ब्रह्म वहाँ उतना ही दिखता है। वे कहते हैं कि “आकाश जितना” भी केवल इसलिये कहा गया कि उससे बड़ी कोई उपमा नहीं मिलती। मध्वाचार्यके अनुसार भगवान् अपनी अचिन्त्य शक्तिसे छोटे होकर भी अनन्त हैं। मन्त्र कहता है कि जो मनुष्यके पास नहीं है, वह भी यहीं है; शंकराचार्यके अनुसार यानी जो खो गया और जो अभी आना है।",
+    "en": "The pupils' doubt was fair: inside so small a heart a space smaller still; what could be kept there? The answer turns all measuring upside down. Only the heart and the mind are small, says Śaṅkara; Brahman appears there in that size, like a reflection in clear water. Even “as vast as space” is said, he adds, only because no better comparison can be found. For Madhva the Lord, by a power beyond our thought, is infinite even while small. What a person does not have is here too, says the verse; that means, for Śaṅkara, what is lost and what is still to come.",
     "facts": [
      {
       "fact": "The pupils ask what could be in so small a space that should be sought",
       "type": "scripture",
       "source": "chandogya-upanishad 8.1.2",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the space is called small because of the limiting inner instrument, in which Brahman is found like a reflection in clear water or a mirror; “as vast as space” is said for want of another fitting example",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 8.1.3 (bhashya/chandogya-upanishad.txt, ## 8.1.3)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: what one “has not” means what is lost and what is yet to be",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 8.1.3 (bhashya/chandogya-upanishad.txt, ## 8.1.3)",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary stated this gloss without his name, as if it followed from Madhva's view"
      },
      {
       "fact": "Madhva: by his inconceivable power what is of small measure can be of great measure",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 8.1–8.6 (bhashya/chandogya-upanishad.txt, ## 8.6.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -105,33 +107,35 @@
       "fact": "Śaṅkara: the pupils think that as milk or curd held in a pot is lost when the pot is destroyed, so what rests in the body is lost with the body",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 8.1.4 (bhashya/chandogya-upanishad.txt, ## 8.1.4)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "8.1.5": [
    {
-    "hi": "गुरुका उत्तर: घड़ा फूटता है, उसके भीतरका आकाश नहीं। शरीरको ब्रह्मका नगर कहा गया था, पर शंकराचार्यके अनुसार सच्चा ब्रह्मपुर स्वयं ब्रह्म है, और वही आत्मा तुम्हारा अपना स्वरूप है; इसलिये जो कामनाएँ बाहर खोजते हो, वे भीतर ही हैं। रामानुजाचार्यके अनुसार हृदयमें रहते हुए भी परब्रह्मको शरीरका बुढ़ापा नहीं छूता। फिर एक चेतावनी है: जो इसे न जाने, वह उस प्रजा-जैसा है जो राजाकी आज्ञापर चलती है और जितना टुकड़ा मिल जाय उसीपर जीती है। शंकराचार्य इसमें पराधीनता देखते हैं: पुण्यका सुख भी दूसरेका दिया हुआ है।",
-    "en": "The teacher's answer: the pot breaks, but not the space inside it. The body was called Brahman's city, yet the true city, says Śaṅkara, is Brahman itself, and this Self is your own nature; so the desires you chase outside are already within. For Rāmānuja, the supreme Brahman, though dwelling in the heart, is untouched by the body's old age. Then a warning: whoever does not know this is like subjects who live by a king's command, on whatever strip of land he lets them have. Śaṅkara sees in this the lack of freedom: even the joys earned by merit are handed out by another.",
+    "hi": "गुरुका उत्तर है कि शरीरके बुढ़ापेसे ब्रह्म बूढ़ा नहीं होता और उसके मारे जानेसे मारा नहीं जाता; शंकराचार्य आकाशका उदाहरण देते हैं, जिसे कोई चोट नहीं लगती। शरीरको ब्रह्मका नगर कहा गया था, पर शंकराचार्यके अनुसार सच्चा ब्रह्मपुर स्वयं ब्रह्म है, और वही आत्मा तुम्हारा अपना स्वरूप है; इसलिये जो कामनाएँ बाहर खोजते हो, वे भीतर ही हैं। रामानुजाचार्यके अनुसार हृदयमें रहते हुए भी परब्रह्मको शरीरका बुढ़ापा नहीं छूता। फिर एक चेतावनी है: जो इसे न जाने, वह उस प्रजा-जैसा है जो राजाकी आज्ञापर चलती है और जो इलाका या खेत चाहे, उसीके सहारे जीती है। शंकराचार्य इसमें पराधीनता देखते हैं: पुण्यका सुख भी दूसरेका दिया हुआ है।",
+    "en": "The teacher answers that Brahman does not grow old with the body, nor is it slain when the body is; Śaṅkara's example is space, which no blow can hurt. The body was called Brahman's city, yet the true city, says Śaṅkara, is Brahman itself, and this Self is your own nature; so the desires you chase outside are already within. For Rāmānuja, the supreme Brahman, though dwelling in the heart, is untouched by the body's old age. Then a warning: whoever does not know this is like subjects who live by a king's command, depending on whatever district or field they long for. Śaṅkara sees in this the lack of freedom: even the joys earned by merit are handed out by another.",
     "facts": [
      {
       "fact": "Śaṅkara: Brahman, like space, is not struck when the body is struck; the body is called Brahman's city only in common usage, and the true city is Brahman itself; the desires sought outside are in one's own Self",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 8.1.5 (bhashya/chandogya-upanishad.txt, ## 8.1.5)",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary put a broken pot and the space in it into the teacher's answer; neither the verse nor Śaṅkara has the pot here"
      },
      {
-      "fact": "Śaṅkara: the example of the subjects shows the fault of not being independent when enjoying the fruit of merit",
+      "fact": "Śaṅkara: subjects follow a master's command and live on the district or field they seek; the example shows the fault of not being independent when enjoying the fruit of merit",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 8.1.5 (bhashya/chandogya-upanishad.txt, ## 8.1.5)",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary had the king allot the subjects a strip of land; in the verse they live on the land they desire"
      },
      {
       "fact": "Rāmānuja: though the small ether is in the heart, a part of the body, it is not affected by the body's old age and decay",
       "type": "commentary",
       "source": "Rāmānuja's Śrībhāṣya on Brahma-sūtra 1.3.13, G. Thibaut's English translation (SBE 48): https://ibiblio.org/sripedia/ebooks/sbe48/sbe48112.htm",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -145,39 +149,40 @@
       "fact": "Śaṅkara: as what subjects win by service ends, so the world won by merit such as the Agnihotra ends",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 8.1.6 (bhashya/chandogya-upanishad.txt, ## 8.1.6)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: those who leave without having made the Self their own experience are not free, like subjects under a king's orders; those who have are free like a sovereign of the whole earth",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 8.1.6 (bhashya/chandogya-upanishad.txt, ## 8.1.6)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "8.2.1": [
    {
-    "hi": "यहाँसे दस मन्त्र एक ही टेकपर चलते हैं: जो चाहा, वह संकल्पसे ही सामने आ गया। सूची मनुष्यके मनको पढ़कर बनी लगती है। सबसे पहले बिछुड़े हुए पिता और माता, फिर भाई, बहन, मित्र; फिर सुगन्ध, भोजन, संगीत और स्त्री-संग। आत्माको पाना इन सुखोंको खो देना नहीं है। शंकराचार्यके अनुसार जिसने हृदयमें आत्माका साक्षात्कार किया, उसका मन इतना शुद्ध है कि शरीर छूटनेपर उसका संकल्प ईश्वरके संकल्पकी तरह सत्य होता है। वे यह भी कहते हैं कि ये भोग मनके हैं, बाहरकी वस्तुएँ नहीं।",
-    "en": "Ten verses now turn on one refrain: what he wishes for rises before him at his mere will. The list seems drawn from knowing the human heart. First the parents who are gone, then brothers, sisters, friends; after them perfumes, food, music and the company of women. To find the Self is not to lose these joys. For Śaṅkara, one who has seen the Self in the heart has a mind so pure that, once the body falls, his will comes true like the Lord's. These enjoyments, he also says, are of the mind and not outward things.",
+    "hi": "यहाँसे दस मन्त्र एक ही टेकपर चलते हैं: जो चाहा, वह संकल्पसे ही सामने आ गया। सूची मनुष्यके मनको पढ़कर बनी लगती है। सबसे पहले पिता और माता, फिर भाई, बहन, मित्र; फिर सुगन्ध, भोजन, संगीत और स्त्री-संग। आत्माको पाना इन सुखोंको खो देना नहीं है। शंकराचार्यके अनुसार जिसने हृदयमें आत्माका साक्षात्कार किया, उसका मन इतना शुद्ध है कि शरीर छूटनेपर उसका संकल्प ईश्वरके संकल्पकी तरह सत्य होता है। वे यह भी कहते हैं कि ये भोग मनके हैं, बाहरकी वस्तुएँ नहीं।",
+    "en": "Ten verses now turn on one refrain: what he wishes for rises before him at his mere will. The list seems drawn from knowing the human heart. First fathers and mothers, then brothers, sisters, friends; after them perfumes, food, music and the company of women. To find the Self is not to lose these joys. For Śaṅkara, one who has seen the Self in the heart has a mind so pure that, once the body falls, his will comes true like the Lord's. These enjoyments, he also says, are of the mind and not outward things.",
     "facts": [
      {
       "fact": "Śaṅkara: for one who has seen the Self in the heart, after the body falls the fathers come by his mere will, since his pure mind makes his will true like the Lord's",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 8.2.1 (bhashya/chandogya-upanishad.txt, ## 8.2.1)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the fathers and other desires born of will are mental, free of the impurity of outward enjoyment",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 8.5.4 (bhashya/chandogya-upanishad.txt, ## 8.5.4)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The list runs: fathers, mothers, brothers, sisters, friends, perfumes and garlands, food and drink, song and music, women, and whatever else is desired",
       "type": "scripture",
       "source": "chandogya-upanishad 8.2.1; chandogya-upanishad 8.2.10",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary called the parents “gone”; the verse and Śaṅkara say only fathers, those who begot him"
      }
     ]
    }
@@ -191,65 +196,66 @@
       "fact": "Śaṅkara: the untrue is the thirst for outward objects and the following of one's own whim because of it, called untrue as it comes from false knowledge",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 8.3.1 (bhashya/chandogya-upanishad.txt, ## 8.3.1)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the dear son or brother who has died, though present in the space of one's own heart, is not found here again to be seen",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 8.3.1 (bhashya/chandogya-upanishad.txt, ## 8.3.1)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: the untrue is ignorance",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 8.1–8.6 (bhashya/chandogya-upanishad.txt, ## 8.6.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "8.3.2": [
    {
-    "hi": "खेतके नीचे सोना गड़ा है, और मालिक रोज उसीपर चलकर मजदूरी करने जाता है। ऐसी है हमारी दशा। शंकराचार्यके अनुसार हम हर रात गाढ़ी नींदमें उसी ब्रह्ममें पहुँचते हैं, पर जागकर जानते नहीं कि कहाँ गये थे। रामानुजाचार्य एक और अर्थ भी देते हैं: नींदमें ही नहीं, हर समय हम उसीके ऊपर चल रहे हैं, क्योंकि वह सबका अन्तर्यामी है। मध्वाचार्य भी कहते हैं कि सोया जीव रोज भगवान्‌के पास जाकर भी अज्ञानसे उन्हें नहीं देखता। कमी सोनेकी नहीं, पता बतानेवालेकी है।",
-    "en": "Gold lies buried under a field, and every day the owner walks over it to go and work for wages. That is our condition. Every night in deep sleep, says Śaṅkara, we reach this very Brahman, and do not know that we have been there. Rāmānuja gives another sense as well: not only in sleep but at all times we are moving above it, since it is the inner ruler of all. Madhva too says that the sleeper goes daily to the Lord and, through ignorance, does not see him. It is not the gold that is missing, only the knowledge of where it lies.",
+    "hi": "धरतीके नीचे सोना गड़ा है; लोग बार-बार उसीके ऊपरसे चलते हैं, पर जगहका पता न होनेसे उसे पाते नहीं। ऐसी है हमारी दशा। शंकराचार्यके अनुसार हम हर रात गाढ़ी नींदमें उसी ब्रह्ममें पहुँचते हैं, पर जागकर जानते नहीं कि कहाँ गये थे। रामानुजाचार्य एक और अर्थ भी देते हैं: नींदमें ही नहीं, हर समय हम उसीके ऊपर चल रहे हैं, क्योंकि वह सबका अन्तर्यामी है। मध्वाचार्य भी कहते हैं कि सोया जीव रोज भगवान्‌के पास जाकर भी अज्ञानसे उन्हें नहीं देखता। कमी सोनेकी नहीं, उसका पता जाननेकी है।",
+    "en": "Gold lies buried in the ground; people walk over it again and again, and for want of knowing the spot they do not find it. That is our condition. Every night in deep sleep, says Śaṅkara, we reach this very Brahman, and do not know that we have been there. Rāmānuja gives another sense as well: not only in sleep but at all times we are moving above it, since it is the inner ruler of all. Madhva too says that the sleeper goes daily to the Lord and, through ignorance, does not see him. It is not the gold that is missing, only the knowledge of where it lies.",
     "facts": [
      {
       "fact": "Śaṅkara: all creatures go daily, in deep sleep, to the world that is Brahman, called the space of the heart, yet do not find it, like people ignorant of the field walking over a treasure",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 8.3.2 (bhashya/chandogya-upanishad.txt, ## 8.3.2)",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary had an owner of the field going over it to work for wages; the verse and Śaṅkara have people who do not know the ground"
      },
      {
       "fact": "Rāmānuja: or the passage may mean not deep sleep but that creatures are at all times moving above the small ether, the inner ruler, without knowing it",
       "type": "commentary",
       "source": "Rāmānuja's Śrībhāṣya on Brahma-sūtra 1.3.14, G. Thibaut's English translation (SBE 48): https://ibiblio.org/sripedia/ebooks/sbe48/sbe48113.htm",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: in sleep they go daily to Mādhava and, through ignorance, do not see him",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 8.1–8.6 (bhashya/chandogya-upanishad.txt, ## 8.6.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "8.3.3": [
    {
-    "hi": "खोयी हुई चीजका पता उसके नामपर ही लिखा निकला। “हृदयम्” को उपनिषद् यों सुनती है: हृदि अयम्, “हृदयमें यह है।” शंकराचार्यके अनुसार शब्दका यह अर्थ भी यही समझानेके लिये है कि आत्मा अपने ही हृदयमें है। मध्वाचार्यके अनुसार हृदय स्वयं विष्णुका नाम है, क्योंकि वे वहाँ बसते हैं। यह शब्दका इतिहास नहीं, एक याद दिलानेवाली बात है: जितनी बार हृदयका नाम लो, याद आये कि वहाँ कौन है।",
-    "en": "The address of the lost thing turns out to be written on its name. The Upaniṣad hears hṛdayam, heart, as hṛdi ayam, “in the heart is this”. The word's meaning too, says Śaṅkara, is there to make us understand that the Self is in our own heart. For Madhva, heart is itself a name of Viṣṇu, because he dwells there. This is not the history of a word but a reminder: each time we name the heart, to remember who is in it.",
+    "hi": "खोयी हुई चीजका पता उसके नामपर ही लिखा निकला। “हृदयम्” को उपनिषद् यों सुनती है: हृदि अयम्, “हृदयमें यह है।” शंकराचार्यके अनुसार शब्दका यह अर्थ भी यही समझानेके लिये है कि आत्मा अपने ही हृदयमें है। मध्वाचार्यके अनुसार हृदय स्वयं विष्णुका नाम है, क्योंकि वे वहाँ बसते हैं। इस तरह सुना हुआ शब्द याद दिलाता रहता है: जितनी बार हृदयका नाम लो, याद आये कि वहाँ कौन है।",
+    "en": "The address of the lost thing turns out to be written on its name. The Upaniṣad hears hṛdayam, heart, as hṛdi ayam, “in the heart is this”. The word's meaning too, says Śaṅkara, is there to make us understand that the Self is in our own heart. For Madhva, heart is itself a name of Viṣṇu, because he dwells there. Heard in this way the word becomes a reminder: each time we name the heart, to remember who is in it.",
     "facts": [
      {
       "fact": "Śaṅkara: because this Self is in the heart it is called hṛdayam; the well-known derivation too shows that the Self is in one's own heart",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 8.3.3 (bhashya/chandogya-upanishad.txt, ## 8.3.3)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: Viṣṇu is called hṛdaya because he is in the heart",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 8.1–8.6 (bhashya/chandogya-upanishad.txt, ## 8.6.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -263,19 +269,19 @@
       "fact": "Śaṅkara: in deep sleep it lets go the turbidity born of contact of senses and objects; rising from the body means giving up the idea that the body is the self, not rising as from a seat; its own form is bodilessness, always its own",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 8.3.4 (bhashya/chandogya-upanishad.txt, ## 8.3.4)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: as polishing does not create the gem's lustre, so the soul's essential qualities, obscured and contracted by karma, expand and manifest when it approaches the highest light",
       "type": "commentary",
       "source": "Rāmānuja's Śrībhāṣya on Brahma-sūtra 4.4.3, G. Thibaut's English translation (SBE 48): https://www.wisdomlib.org/hinduism/book/brahma-sutras-ramanuja/d/doc1084212.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: he is called samprasāda who has Viṣṇu's full favour; the one by reaching whom he gains his own form is the supreme Self, the Lord",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 8.1–8.6 (bhashya/chandogya-upanishad.txt, ## 8.6.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -289,33 +295,33 @@
       "fact": "Śaṅkara: sat is the immortal, ti the mortal, and yam that by which both are controlled; if the letters of the name have such greatness, how much more he who bears it",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 8.3.5 (bhashya/chandogya-upanishad.txt, ## 8.3.5)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: sat are the freed, immortal by nature, and Śrī; ti are the mortals; Hari is called satya because he controls them",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 8.1–8.6 (bhashya/chandogya-upanishad.txt, ## 8.6.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "8.4.1": [
    {
-    "hi": "खेतोंके बीचकी मेड़ पानीको थामती है, नहीं तो सब बह जाय। आत्मा वैसी ही मेड़ है: उसीके कारण लोक अपनी-अपनी मर्यादामें टिके हैं। शंकराचार्यके अनुसार ईश्वर न थामें, तो यह विश्व बिखर जाय। दिन और रात बाकी सबकी उम्र काटते रहते हैं, पर समय आत्माको नहीं काटता। रामानुजाचार्य यहाँसे सिद्ध करते हैं कि हृदयका आकाश परब्रह्म ही है, क्योंकि लोकोंको थामना और किसीका काम नहीं। पुण्य भी यहाँतक नहीं पहुँचता; वह नापके भीतरकी चीज है।",
+    "hi": "खेतोंके बीचकी मेड़ पानीको थामती है, नहीं तो सब बह जाय। आत्मा वैसी ही मेड़ है: उसीके कारण लोक अपनी-अपनी मर्यादामें टिके हैं। शंकराचार्यके अनुसार ईश्वर न थामें, तो यह विश्व नष्ट हो जाय। दिन और रात बाकी सबकी उम्र काटते रहते हैं, पर समय आत्माको नहीं काटता। रामानुजाचार्य यहाँसे सिद्ध करते हैं कि हृदयका आकाश परब्रह्म ही है, क्योंकि लोकोंको थामना और किसीका काम नहीं। पुण्य भी यहाँतक नहीं पहुँचता; वह नापके भीतरकी चीज है।",
     "en": "A bank of earth between fields holds back the water; without it everything would be washed away. The Self is such a bank, and because of it the worlds keep each to its own place. If the Lord did not hold it, says Śaṅkara, this universe would perish. Day and night keep cutting down the lifetime of everything else, but time does not cut the Self. From this Rāmānuja argues that the space in the heart is the supreme Brahman, for to hold the worlds apart belongs to no one else. Even good deeds do not reach here; they too belong to what can be measured.",
     "facts": [
      {
       "fact": "Śaṅkara: the Self is like a dam that supports; not upheld by the Lord this universe would perish; others are cut off by time, marked by day and night, but not the Self",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 8.4.1 (bhashya/chandogya-upanishad.txt, ## 8.4.1)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: the supporting of the worlds so that they are not confounded is a greatness of Brahman alone, so the small ether is Brahman",
       "type": "commentary",
       "source": "Rāmānuja's Śrībhāṣya on Brahma-sūtra 1.3.15, G. Thibaut's English translation (SBE 48): https://ibiblio.org/sripedia/ebooks/sbe48/sbe48114.htm",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -329,13 +335,13 @@
       "fact": "Śaṅkara: blindness and the rest, effects of evil, belong to one with a body, not to the bodiless; reaching the Self he is no longer blind, wounded or afflicted",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 8.4.2 (bhashya/chandogya-upanishad.txt, ## 8.4.2)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: since there is no day and night in it, for the knower all is like one unchanging day, the light of the conscious Self, for ever shining",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 8.4.2 (bhashya/chandogya-upanishad.txt, ## 8.4.2)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -349,39 +355,40 @@
       "fact": "Śaṅkara: brahmacarya is giving up the thirst for sexual objects; those who by it make the teaching of scripture and teacher their own experience have this world of Brahman, and not those in whom that thirst remains",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 8.4.3 (bhashya/chandogya-upanishad.txt, ## 8.4.3)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: moving in the supreme Brahman with mind, speech and action is brahmacarya",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 8.1–8.6 (bhashya/chandogya-upanishad.txt, ## 8.6.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "8.5.1": [
    {
-    "hi": "यज्ञ, पूजा, महीनोंके सत्र, मौन — लोग इन्हें बड़े-बड़े धर्म मानते हैं। उपनिषद् एक-एकका नाम लेकर कहती है: यह भी ब्रह्मचर्य ही है। जोड़ शब्दोंकी ध्वनिसे किया गया है: यज्ञमें “यो ज्ञाता” सुनायी देता है, सत्रायणमें सत् और त्राण, मौनमें मनन। शंकराचार्यके अनुसार जो फल यज्ञसे मिलता है, वह ब्रह्मचर्यवालेको भी मिलता है। मध्वाचार्य इन सब नामोंसे परब्रह्मका ज्ञान समझते हैं। बात यह नहीं कि बाहरके कर्म बेकार हैं; उनका प्राण भीतरका संयम और ध्यान है।",
+    "hi": "यज्ञ, पूजा, महीनोंके सत्र और मौन, लोग इन्हें बड़े-बड़े धर्म मानते हैं। उपनिषद् एक-एकका नाम लेकर कहती है: यह भी ब्रह्मचर्य ही है। जोड़ शब्दोंकी ध्वनिसे किया गया है: यज्ञमें “यो ज्ञाता” सुनायी देता है, सत्रायणमें सत् और त्राण, मौनमें मनन। शंकराचार्यके अनुसार जो फल यज्ञसे मिलता है, वह ब्रह्मचर्यवालेको भी मिलता है। मध्वाचार्य इन सब नामोंसे परब्रह्मका ज्ञान समझते हैं। बात यह नहीं कि बाहरके कर्म बेकार हैं; उनका प्राण भीतरका संयम और ध्यान है।",
     "en": "Sacrifice, worship, sessions lasting months, silence: people hold these to be the great acts of religion. Naming them one by one, the Upaniṣad says: this too is brahmacarya. The links are made by sound: in yajña one hears yo jñātā, “one who knows”; in sattrāyaṇa, sat and trāṇa, the Real and protection; in mauna, reflecting. The fruit that sacrifice gives, says Śaṅkara, comes also to one who lives in brahmacarya. Madhva takes all these names to mean the knowledge of the supreme Brahman. The outward rites are not called useless; their life is the restraint and meditation within.",
     "facts": [
      {
       "fact": "Śaṅkara: the fruit of sacrifice too is gained by one who keeps brahmacarya; from the syllables yo jñātā, sacrifice is brahmacarya",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 8.5.1 (bhashya/chandogya-upanishad.txt, ## 8.5.1)",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "Śaṅkara: brahmacarya protects the self from the Real (sat, trāṇa), and by it one knows the Self and then reflects on it (mauna)",
+      "fact": "Śaṅkara: by brahmacarya one finds from the Real (sat), the supreme Self, protection (trāṇa) for oneself, and by it one knows the Self and then reflects on it (mauna)",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 8.5.2 (bhashya/chandogya-upanishad.txt, ## 8.5.2)",
-      "check": null
+      "check": "corrected",
+      "was": "the fact read as if the self were protected from the Real"
      },
      {
       "fact": "Madhva: sacrifice, worship, the session, silence and fasting are all declared to be knowledge of the supreme Brahman",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 8.1–8.6 (bhashya/chandogya-upanishad.txt, ## 8.6.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -395,39 +402,39 @@
       "fact": "Śaṅkara: the city is called Aparājitā because it is not won by those without the means of brahmacarya",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 8.5.3 (bhashya/chandogya-upanishad.txt, ## 8.5.3)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the oceans and other things of the world of Brahman are mental, born of the will of a pure mind, and so of unsurpassed joy",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 8.5.4 (bhashya/chandogya-upanishad.txt, ## 8.5.4)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: in the world of the supreme Brahman called Śvetadvīpa are the two divine oceans, whose essence is consciousness and bliss, and Viṣṇu's city Aparājitā",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 8.1–8.6 (bhashya/chandogya-upanishad.txt, ## 8.6.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "8.6.1": [
    {
-    "hi": "अब बात शरीरकी नाड़ियोंपर आती है। पुराने ऋषि मानते थे कि हृदयसे महीन नाड़ियाँ चारों ओर वैसे फैली हैं जैसे सूर्यसे किरणें, और उनमें रंग-बिरंगा रस बहता है। शंकराचार्यके अनुसार ये सब रंग सूर्यके ही तेजसे आते हैं। मध्वाचार्य पाँच रंगोंमें भगवान्‌के पाँच रूप देखते हैं — नारायण, वासुदेव, संकर्षण, प्रद्युम्न, अनिरुद्ध — जो नाड़ियोंमें भी हैं और सूर्यमें भी। दोनोंका भाव एक है: हमारे भीतरका छोटा-सा हृदय और आकाशका सूर्य अलग-अलग दुनियाएँ नहीं हैं।",
-    "en": "The talk now turns to the channels of the body. The sages of old held that fine channels spread out from the heart on every side, as rays do from the sun, carrying a fluid of many colours. All these colours, says Śaṅkara, come from the sun's own fire. Madhva sees in the five colours five forms of the Lord — Nārāyaṇa, Vāsudeva, Saṅkarṣaṇa, Pradyumna and Aniruddha — present in the channels and in the sun alike. One thought runs through both: the little heart inside us and the sun in the sky are not two separate worlds.",
+    "hi": "अब बात शरीरकी नाड़ियोंपर आती है। पुराने ऋषि मानते थे कि हृदयसे महीन नाड़ियाँ चारों ओर वैसे फैली हैं जैसे सूर्यसे किरणें, और उनमें रंग-बिरंगा रस बहता है। शंकराचार्यके अनुसार ये सब रंग सूर्यके ही तेजसे आते हैं। मध्वाचार्य पाँच रंगोंमें भगवान्‌के पाँच रूप देखते हैं: नारायण, वासुदेव, संकर्षण, प्रद्युम्न और अनिरुद्ध। वे नाड़ियोंमें भी हैं और सूर्यमें भी। दोनोंका भाव एक है: हमारे भीतरका छोटा-सा हृदय और आकाशका सूर्य अलग-अलग दुनियाएँ नहीं हैं।",
+    "en": "The talk now turns to the channels of the body. The sages of old held that fine channels spread out from the heart on every side, as rays do from the sun, carrying a fluid of many colours. All these colours, says Śaṅkara, come from the sun's own fire. Madhva sees in the five colours five forms of the Lord: Nārāyaṇa, Vāsudeva, Saṅkarṣaṇa, Pradyumna and Aniruddha. They are in the channels and in the sun alike. One thought runs through both: the little heart inside us and the sun in the sky are not two separate worlds.",
     "facts": [
      {
       "fact": "Śaṅkara: the channels go out from the heart on all sides like rays from the sun's disc; the colours of their fluid come from their link with the sun's fire",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 8.6.1 (bhashya/chandogya-upanishad.txt, ## 8.6.1)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: Nārāyaṇa is red in the middle channel, Vāsudeva white, Saṅkarṣaṇa tawny, Pradyumna yellow and Aniruddha blue; the Lord is fivefold in the sun too",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 8.1–8.6 (bhashya/chandogya-upanishad.txt, ## 8.6.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -441,13 +448,13 @@
       "fact": "Śaṅkara: like a highway that enters both villages, the rays have entered both the sun's disc and the person",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 8.6.2 (bhashya/chandogya-upanishad.txt, ## 8.6.2)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "On leaving the body one goes up by these very rays",
       "type": "scripture",
       "source": "chandogya-upanishad 8.6.5",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -461,73 +468,82 @@
       "fact": "Śaṅkara: through the channels as doors the sleeper goes to the space of the heart; no evil, merit or demerit, touches him, since he abides in his own nature, and it touches only one joined to body and senses",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 8.6.3 (bhashya/chandogya-upanishad.txt, ## 8.6.3)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: he falls back to waking and dream because the seed of ignorance, desire and action has not been burnt by the fire of knowing Brahman",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 8.6.3 (bhashya/chandogya-upanishad.txt, ## 8.6.3)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "8.6.4": [
    {
-    "hi": "यह दृश्य हर घरने देखा है। बीमार या बूढ़ा अब बोल नहीं पाता; बेटा झुककर पूछता है, “मुझे पहचानते हो?” जबतक प्राण है, वह पहचानता है।",
-    "en": "Every family has seen this scene. The sick or aged one can no longer speak; a son bends down and asks, “Do you know me?” As long as there is life, he knows.",
+    "hi": "यह दृश्य हर घरने देखा है। रोग या बुढ़ापेसे शरीर हार चुका है; अपने लोग घेरकर बैठे हैं और पूछते हैं, “मुझे पहचानते हो?” उपनिषद् इसे यहाँ इसलिये लाती है कि आगे शरीरसे निकलनेका रास्ता बताना है। शरीरका बल चला गया, पर पहचाननेवाला अभी है; वह शरीरकी ताकतका नाम नहीं। जब वह निकलता है, तभी पहचान भी जाती है, और अगला मन्त्र बताता है कि वह किधर जाता है।",
+    "en": "Every family has seen this scene. Illness or age has beaten the body; the family sit round and ask, “Do you know me?” The Upaniṣad brings it in here because the way out of the body is to be told next. The body's strength has gone, yet the one who knows is still there; he is not another name for that strength. Only when he departs does the knowing go too, and the next verse tells where he goes.",
     "facts": [
      {
       "fact": "Śaṅkara: when one is weakened by illness or age and about to die, relatives sit round and ask “do you know me, your son, your father?”, and he knows them until he departs",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 8.6.4 (bhashya/chandogya-upanishad.txt, ## 8.6.4)",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "The next verse tells the way he goes when he departs from the body",
+      "type": "scripture",
+      "source": "chandogya-upanishad 8.6.4; chandogya-upanishad 8.6.5",
+      "check": "corrected",
+      "was": "the commentary only said the verse again, and had the dying man unable to speak, which neither the verse nor Śaṅkara says"
      }
     ]
    }
   ],
   "8.6.5": [
    {
-    "hi": "नींदमें रोज जो रास्ता चलते थे, अन्तमें उसीसे जाना है। फर्क इतना है कि इस बार कोई जानकर जाता है, कोई अनजाने। जाननेवाला ॐके सहारे आत्माका ध्यान करता हुआ मनकी-सी तेजीसे सूर्यतक पहुँचता है; शंकराचार्य कहते हैं कि “मनकी देर” से मतलब बहुत शीघ्र जाना है। वही सूर्य एकके लिये दरवाजा है और दूसरेके लिये दीवार। मध्वाचार्यके अनुसार यहाँ सूर्य-नामसे विष्णु ही कहे गये हैं, जिन्हें जीव अपनी विद्यासे पाता है।",
-    "en": "The road travelled daily in sleep is the road taken at the end. Only, this time one goes knowing and another unknowing. The knower, meditating on the Self with Om, reaches the sun at the speed of the mind; “the time it takes to cast the mind”, says Śaṅkara, means only that he goes very fast. The same sun is a door for one and a wall for another. For Madhva, Viṣṇu himself is here called by the sun's name, and the soul reaches him through its knowledge.",
+    "hi": "नींदमें रोज जो रास्ता चलते थे, अन्तमें उसीसे जाना है। फर्क इतना है कि इस बार कोई जानकर जाता है, कोई अनजाने। जाननेवाला ॐके सहारे आत्माका ध्यान करता हुआ मनकी-सी तेजीसे सूर्यतक पहुँचता है; शंकराचार्य कहते हैं कि “मनकी देर” से मतलब बहुत शीघ्र जाना है। वही सूर्य एकके लिये दरवाजा है और दूसरेके लिये रोक; शंकराचार्यके अनुसार न जाननेवाला सिरवाली नाड़ीसे निकल ही नहीं पाता। मध्वाचार्यके अनुसार यहाँ सूर्य-नामसे विष्णु ही कहे गये हैं, जिन्हें जीव अपनी विद्यासे पाता है।",
+    "en": "The road travelled daily in sleep is the road taken at the end. Only, this time one goes knowing and another unknowing. The knower, meditating on the Self with Om, reaches the sun at the speed of the mind; “the time it takes to cast the mind”, says Śaṅkara, means only that he goes very fast. The same sun is a door for one and a barrier for another; one who does not know, says Śaṅkara, never gets out by the channel of the crown. For Madhva, Viṣṇu himself is here called by the sun's name, and the soul reaches him through its knowledge.",
     "facts": [
      {
-      "fact": "Śaṅkara: “in the time it takes to cast the mind” means that he goes quickly, not literally in that time; by the sun the knower enters the world of Brahman, and the ignorant are held back there",
+      "fact": "Śaṅkara: “in the time it takes to cast the mind” means that he goes quickly, not literally in that time; by the sun as a door the knower enters the world of Brahman, while the ignorant, held in the body itself by the sun's fire, do not leave by the channel of the crown",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 8.6.5 (bhashya/chandogya-upanishad.txt, ## 8.6.5)",
-      "check": null
+      "check": "corrected",
+      "was": "the fact had the ignorant held back at the sun; Śaṅkara says they are held in the body and do not leave by the crown channel"
      },
      {
       "fact": "Madhva: by its own knowledge the soul goes to Viṣṇu, who is called Āditya",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 8.1–8.6 (bhashya/chandogya-upanishad.txt, ## 8.6.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "8.6.6": [
    {
-    "hi": "सौ रास्ते बाहर जाते हैं, एक ऊपर। यही श्लोक कठोपनिषद्‌में भी है, जहाँ यम नचिकेताको मृत्युका रहस्य बताते हैं। शंकराचार्यके अनुसार बाकी नाड़ियाँ फिर संसारमें ले जानेवाले दरवाजे हैं; सिरकी ओर जानेवाली एक ही अमृततक ले जाती है। रामानुजाचार्यके अनुसार इस नाड़ीसे निकला हुआ जीव सीधे परब्रह्मतक पहुँचता है।",
-    "en": "A hundred ways lead outwards and one leads up. The same verse stands in the Kaṭha Upaniṣad, where Yama tells Naciketas the secret of death. The other channels, says Śaṅkara, are doors leading back into the round of births; only the one that rises to the head leads to immortality. For Rāmānuja, the soul that leaves by it reaches the supreme Brahman itself.",
+    "hi": "सौ रास्ते बाहर जाते हैं, एक ऊपर। यही श्लोक कठोपनिषद्‌में भी है, जहाँ यम नचिकेताको मृत्युका रहस्य बताते हैं। शंकराचार्यके अनुसार बाकी नाड़ियाँ फिर संसारमें ले जानेवाले दरवाजे हैं; सिरकी ओर जानेवाली एक ही अमृततक ले जाती है। रामानुजाचार्यके अनुसार परब्रह्मका ध्यान करनेवाला इस नाड़ीसे निकलकर देवताओंके मार्गसे परब्रह्मतक पहुँचता है।",
+    "en": "A hundred ways lead outwards and one leads up. The same verse stands in the Kaṭha Upaniṣad, where Yama tells Naciketas the secret of death. The other channels, says Śaṅkara, are doors leading back into the round of births; only the one that rises to the head leads to immortality. For Rāmānuja, one who meditates on the supreme Brahman leaves by it and, along the path of the gods, reaches that Brahman itself.",
     "facts": [
      {
       "fact": "The same verse is spoken by Yama to Naciketas",
       "type": "scripture",
       "source": "katha-upanishad 2.3.16",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the other channels, running in many directions, are doors to going on in saṃsāra, not to immortality",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 8.6.6 (bhashya/chandogya-upanishad.txt, ## 8.6.6)",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "Rāmānuja: the soul that has departed by the artery in the crown of the head reaches the highest Brahman",
+      "fact": "Rāmānuja: scripture declares that the soul departed by the artery in the upper part of the head, passing along the path of the gods, reaches the highest Brahman; those led are the ones who meditate on the highest Brahman",
       "type": "commentary",
       "source": "Rāmānuja's Śrībhāṣya on Brahma-sūtra 4.3.12, G. Thibaut's English translation (SBE 48): https://www.wisdomlib.org/hinduism/book/brahma-sutras-ramanuja/d/doc1084205.html (his conclusion at 4.3.15: https://www.wisdomlib.org/hinduism/book/brahma-sutras-ramanuja/d/doc1084208.html)",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary said it of every soul that leaves by this channel; his conclusion at 4.3.15 limits the leading to those who meditate on the highest Brahman or on the soul as having Brahman for its Self"
      }
     ]
    }
@@ -541,19 +557,19 @@
       "fact": "The same eight qualities were said of the Self in the city of Brahman",
       "type": "scripture",
       "source": "chandogya-upanishad 8.1.5; chandogya-upanishad 8.7.1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: it is to be learnt from the teaching of scripture and teacher and made one's own experience; gaining all worlds and desires is being the Self of all",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 8.7.1 (bhashya/chandogya-upanishad.txt, ## 8.7.1)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: Prajāpati's teaching concerns the individual soul, whose true nature becomes manifest; the self that wishes to reach Brahman must know its own nature also",
       "type": "commentary",
       "source": "Rāmānuja's Śrībhāṣya on Brahma-sūtra 1.3.19, G. Thibaut's English translation (SBE 48): https://www.wisdomlib.org/hinduism/book/brahma-sutras-ramanuja/d/doc1083763.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -567,13 +583,13 @@
       "fact": "Śaṅkara: Indra went himself, leaving his enjoyments and retinue; this shows that teachers are to be approached humbly and that knowledge is weightier than the kingship of the three worlds",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 8.7.2 (bhashya/chandogya-upanishad.txt, ## 8.7.2)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: coming without agreement between them, they showed their jealousy of each other over the fruit of knowledge",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 8.7.2 (bhashya/chandogya-upanishad.txt, ## 8.7.2)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -587,7 +603,7 @@
       "fact": "Śaṅkara: though jealous of each other before, because of the weight of the purpose they gave up attachment, aversion, delusion and jealousy and lived as students; this shows the gravity of the knowledge of the Self",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 8.7.3 (bhashya/chandogya-upanishad.txt, ## 8.7.3)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -601,39 +617,39 @@
       "fact": "Śaṅkara: they took the reflected figure for the person in the eye",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 8.7.4 (bhashya/chandogya-upanishad.txt, ## 8.7.4)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: both were held, and held themselves, to be learned and great; told they were fools they would have been hurt and lost the zeal to ask and learn, so the teacher spared them, meaning to correct them by the pan of water",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 8.7.4 (bhashya/chandogya-upanishad.txt, ## 8.7.4)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: no untruth was told, for he had in mind the person in the eye, the innermost of all",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 8.7.4 (bhashya/chandogya-upanishad.txt, ## 8.7.4)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: Brahmā spoke of Hari in the eye; Virocana, unfit, took him to be the reflection",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 8.7–8.12 (bhashya/chandogya-upanishad.txt, ## 8.12.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "8.8.1": [
    {
-    "hi": "अब गुरु एक प्रयोग देते हैं: पानीमें देखो, और जो समझमें न आये, वह पूछो। दोनों देखते हैं और कुछ नहीं पूछते। शंकराचार्य इसी चुप्पीको पकड़ते हैं: उन्हें शंका हुई ही नहीं, प्रतिबिम्बको ही आत्मा मान लेना उनके मनमें पक्का हो चुका था। इसलिये गुरुको स्वयं पूछना पड़ता है कि क्या देखते हो। “बालों और नखोंतक हमारा ही रूप” — उत्तर बारीक है, पर जो देख रहा है, उसकी बात ही नहीं आयी।",
+    "hi": "अब गुरु एक प्रयोग देते हैं: पानीमें देखो, और जो समझमें न आये, वह पूछो। दोनों देखते हैं और कुछ नहीं पूछते। शंकराचार्य इसी चुप्पीको पकड़ते हैं: उन्हें शंका हुई ही नहीं, प्रतिबिम्बको ही आत्मा मान लेना उनके मनमें पक्का हो चुका था। इसलिये गुरुको स्वयं पूछना पड़ता है कि क्या देखते हो। “बालों और नखोंतक हमारा ही रूप”: उत्तर बारीक है, पर जो देख रहा है, उसकी बात ही नहीं आयी।",
     "en": "Now the teacher gives them an experiment: look into the water, and ask about what you do not understand. They look and ask nothing. Śaṅkara seizes on this silence: no doubt had arisen in them, for they were already sure that the reflection is the Self. So the teacher has to ask for himself what they see. “Our very form, down to the hairs and nails”: the answer is exact, and leaves out only the one who is looking.",
     "facts": [
      {
       "fact": "Śaṅkara: they did not say there was anything they had not understood, since their idea of the reflection as the Self was fixed; as pupils holding a wrong view should not be neglected, Prajāpati himself asked",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 8.8.1 (bhashya/chandogya-upanishad.txt, ## 8.8.1)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -647,13 +663,13 @@
       "fact": "Śaṅkara: as ornaments newly put on cast a reflection and cut hair and nails do not, the body too is shown to come and go, and so is not the Self",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 8.8.2 (bhashya/chandogya-upanishad.txt, ## 8.8.2)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: in the same way pleasure, pain, attachment, aversion and delusion, being occasional, are to be known as not the Self",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 8.8.2 (bhashya/chandogya-upanishad.txt, ## 8.8.2)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -667,13 +683,13 @@
       "fact": "Śaṅkara: he said “this is the Self” with the Self he himself meant in mind, not the one they meant, thinking that as they recalled his words again and again discernment would come by itself; he let them go to spare them pain",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 8.8.3 (bhashya/chandogya-upanishad.txt, ## 8.8.3)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: content at heart means satisfied, thinking their aim achieved, not true calm, for then the wrong view would have gone",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 8.8.3 (bhashya/chandogya-upanishad.txt, ## 8.8.3)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -687,19 +703,19 @@
       "fact": "Śaṅkara: Prajāpati spoke, fearing they would forget, thinking that this too would come to their hearing",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 8.8.4 (bhashya/chandogya-upanishad.txt, ## 8.8.4)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: Virocana taught the demons that the body alone is the self and is to be honoured and served",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 8.8.4 (bhashya/chandogya-upanishad.txt, ## 8.8.4)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: Virocana taught the demons that the supreme Brahman is the reflection; his view is not the materialist's, since he speaks of both worlds, but that the individual self itself is to be worshipped",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 8.7–8.12 (bhashya/chandogya-upanishad.txt, ## 8.12.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -713,13 +729,13 @@
       "fact": "Śaṅkara: the good say with regret “how demonic”, of one whose nature is not to give, not to have faith in good works and not to sacrifice",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 8.8.5 (bhashya/chandogya-upanishad.txt, ## 8.8.5)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: trained in that teaching they deck the corpse with perfumes, garlands, clothes and ornaments, thinking to win the world beyond by it",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 8.8.5 (bhashya/chandogya-upanishad.txt, ## 8.8.5)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -733,13 +749,13 @@
       "fact": "Śaṅkara: Indra, having godly qualities such as freedom from cruelty, went on recalling the teacher's words again and again, and part of the reasoning of the pan of water dawned on him",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 8.9.1 (bhashya/chandogya-upanishad.txt, ## 8.9.1)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Prajāpati had called the Self free from death, the immortal, the fearless",
       "type": "scripture",
       "source": "chandogya-upanishad 8.7.1; chandogya-upanishad 8.8.3",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -753,19 +769,19 @@
       "fact": "Śaṅkara: Indra took the reflection and Virocana the body, according to the smallness or greatness of the faults blocking their understanding; hearing the same, one grasps the meaning by the merits and faults of one's own mind, as with the syllable da",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 8.9.2 (bhashya/chandogya-upanishad.txt, ## 8.9.2)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: though he knew, Prajāpati asked so that Indra's meaning might come out",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 8.9.2 (bhashya/chandogya-upanishad.txt, ## 8.9.2)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Prajāpati said da to gods, human beings and demons, and each understood a different command",
       "type": "scripture",
       "source": "brihadaranyaka-upanishad 5.2.1–5.2.3",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -779,27 +795,28 @@
       "fact": "Śaṅkara: Prajāpati agreed that the reflection is not the Self; Indra had not grasped what the faultless grasp at one telling, so some fault was blocking him, and the further stay was to remove it",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 8.9.3 (bhashya/chandogya-upanishad.txt, ## 8.9.3)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "8.10.1": [
    {
-    "hi": "अब बात एक कदम भीतर जाती है। आँख बन्द है, शरीर खाटपर पड़ा है, फिर भी सपनेमें कोई घूमता है, आदर पाता है, सुख भोगता है। शंकराचार्यके अनुसार यह कोई दूसरा आत्मा नहीं; जागनेमें जो देखता था, वही सपनेमें देख रहा है। इन्द्रको यह उत्तर अच्छा लगा, क्योंकि पहली शंका मिट गयी: अंधा भी सपनेमें देखता है, लँगड़ा भी दौड़ता है। शरीरके दोष सपनेवालेको नहीं लगते।",
-    "en": "Now the teaching goes one step further in. The eyes are closed and the body lies on its bed, yet in a dream someone moves about, is honoured and enjoys himself. This is no other Self, says Śaṅkara; the one who saw in waking is the one who sees in the dream. Indra liked the answer, for it met his first doubt: in dreams the blind man sees and the lame man runs. The body's defects do not cling to the dreamer.",
+    "hi": "अब बात एक कदम भीतर जाती है। आँख बन्द है, शरीर खाटपर पड़ा है, फिर भी सपनेमें कोई घूमता है, आदर पाता है, सुख भोगता है। शंकराचार्यके अनुसार यह कोई दूसरा आत्मा नहीं; जागनेमें जो देखता था, वही सपनेमें देख रहा है। इन्द्रको यह उत्तर अच्छा लगा, क्योंकि पहली शंका मिट गयी: शरीर अंधा हो, तो भी सपनेमें वह अंधा नहीं; शरीर काना हो, तो भी वह काना नहीं। शरीरके दोष सपनेवालेको नहीं लगते।",
+    "en": "Now the teaching goes one step further in. The eyes are closed and the body lies on its bed, yet in a dream someone moves about, is honoured and enjoys himself. This is no other Self, says Śaṅkara; the one who saw in waking is the one who sees in the dream. Indra liked the answer, for it met his first doubt: the body may be blind, yet in the dream he is not; it may be one-eyed, yet he is not. The body's defects do not cling to the dreamer.",
     "facts": [
      {
       "fact": "Śaṅkara: the one taught as the person in the eye is he who, honoured in dream, experiences many dream enjoyments",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 8.10.1 (bhashya/chandogya-upanishad.txt, ## 8.10.1)",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "Śaṅkara: though the body is blind, the self in dream is not; he is not marred by the body's faults",
+      "fact": "Śaṅkara: though the body is blind or one-eyed (srāma), the self in dream is not; he is not marred by the body's faults",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 8.10.1 (bhashya/chandogya-upanishad.txt, ## 8.10.1)",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary had a lame man who runs; the verse, as Śaṅkara reads srāma at 8.9.1 and our meaning gives it, says one-eyed"
      }
     ]
    }
@@ -813,13 +830,13 @@
       "fact": "Śaṅkara: the sense throughout is “as it were”; they as it were kill him, chase him, and he as it were weeps; Indra, taking Prajāpati as his authority, could not make his word “this is immortal” false",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 8.10.2 (bhashya/chandogya-upanishad.txt, ## 8.10.2)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: even in knowing the dream self Indra finds no desired fruit",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 8.10.2 (bhashya/chandogya-upanishad.txt, ## 8.10.2)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -840,5 +857,6 @@
   "8.5.4": "closes the praise of brahmacarya with the words of 8.4.3, where it is opened",
   "8.10.3": "Indra repeats to the teacher the doubt opened at 8.10.1 and 8.10.2"
  },
- "checked": false
+ "checked": true,
+ "applied": true
 }

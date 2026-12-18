@@ -1,0 +1,1163 @@
+{
+ "notes": {
+  "13.21": [
+   {
+    "hi": "यहाँ दो काम बाँटे गये हैं। शरीर, इन्द्रियाँ और उनकी सारी हलचल प्रकृतिकी ओरसे आती है; सुख-दुःखको जानना पुरुषका काम है, क्योंकि जाननेके लिये चेतना चाहिये। शंकराचार्यके अनुसार भोगते समय भी पुरुष स्वयं बदलता नहीं; बस यह भोगना ही उसका संसार है। रामानुजाचार्यके अनुसार काम शरीरसे होता है, पर उसके पीछे इच्छा जीवकी है, इसलिये फल भी वही भोगता है। मध्वाचार्य जोड़ते हैं कि भोगनेकी यह शक्ति भी जीवको भगवान् विष्णु देते हैं।",
+    "en": "Two jobs are shared out here. The body, the senses and all their stir come from prakṛti; to know pleasure and pain belongs to puruṣa, for knowing needs awareness. Even while experiencing, says Śaṅkara, puruṣa itself does not change; yet this experiencing is the whole of its bondage to the world. For Rāmānuja the work is done through the body, but the will behind it is the soul's, and so the soul meets the result. Madhva adds that even the power to experience is given to the soul by Lord Viṣṇu.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: prakṛti is the cause of body and senses; the experiencer stays unchanged while experiencing pleasure and pain, and that experience is its saṃsāra",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 13.21 (XIII.20 there), tr. A. Mahadeva Sastri (Samata Books): https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: activity is rooted in prakṛti; the self wills and supports the body and so is responsible for the experience of pleasure and pain",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 13.21, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
+      "check": null
+     },
+     {
+      "fact": "Madhva: Viṣṇu gives the jīva the power of experiencing pleasure and pain",
+      "type": "commentary",
+      "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya on 13.21, tr. Nagesh D. Sonde: https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_300",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "13.22": [
+   {
+    "hi": "सुख-दुःखका आना बन्धन नहीं; उनसे चिपक जाना बन्धन है। शंकराचार्य इसकी दो जड़ें बताते हैं: शरीरको “मैं” मान लेना, और फिर गुणोंमें रस लेना। “मैं सुखी हूँ, मैं दुःखी हूँ” इसीसे निकलता है। रामानुजाचार्य इसे एक घूमता हुआ चक्र दिखाते हैं: शरीर मिला, उसके सुख-दुःख मिले, उनके लिये कर्म हुए, कर्मोंसे पुण्य-पाप बने, और पुण्य-पापसे फिर नया शरीर। मध्वाचार्य सावधान करते हैं कि भीतर अनुभव होनेवाले सुख-दुःख सच्चे हैं, भ्रम नहीं।",
+    "en": "That pleasure and pain come is not the bondage; holding on to them is. Śaṅkara names two roots: taking the body to be “I”, and then relishing the guṇas. From these come “I am happy, I am miserable”. Rāmānuja shows a turning wheel: a body is given, with it its joys and pains; for their sake deeds are done; the deeds leave merit and sin; and these bring a new body. Madhva cautions that the joy and pain felt within are real, not an illusion.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: avidyā, identifying oneself with body and senses, and kāma, attachment to the guṇas, are the causes of saṃsāra; from them come thoughts such as “I am happy”",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 13.22 (XIII.21 there), tr. A. Mahadeva Sastri (Samata Books): https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: embodied, the self takes on the pleasures and pains of each body; its deeds bring merit and demerit, and these bring further births, again and again",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 13.22, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
+      "check": null
+     },
+     {
+      "fact": "Madhva: the inner experience of pleasure and pain is not a product of delusion and is not to be called illusory",
+      "type": "commentary",
+      "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya on 13.22, tr. Nagesh D. Sonde: https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_302",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "13.23": [
+   {
+    "hi": "जो सुख-दुःखमें उलझा दीखता है, उसीके यहाँ ऊँचे नाम हैं। शंकराचार्य यज्ञका चित्र देते हैं: पुरोहित काममें लगे हैं, और पास बैठा एक जानकार कुछ करता नहीं, बस देखता है। आत्मा शरीर और मनके इतने ही पास बैठा साक्षी है; वह किसीको रोकता नहीं, और उसीकी चेतनासे सब चलते हैं। उनके अनुसार यही परमात्मा है। रामानुजाचार्य ये नाम जीवके मानते हैं: वह अपने शरीरको देखता, चलने देता और सँभालता है। इसलिये वह “महेश्वर” है, पर केवल अपने शरीर, इन्द्रियों और मनका।",
+    "en": "The one who seemed tangled in pleasure and pain is given high names here. Śaṅkara pictures a sacrifice: the priests are busy, and beside them sits an expert who does nothing but watch. Just so near to body and mind the Self sits as witness; it hinders no one, and by its awareness they all work. For him this is the supreme Self. Rāmānuja takes the names as the soul's own: it watches its body, lets it act and holds it up. It is therefore a “great lord”, but over its own body, senses and mind.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the witness is like an expert who sits beside the priests at a sacrifice without acting; the Self never obstructs, body and mind work by reflecting its consciousness, and it is the supreme Self",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 13.23 (XIII.22 there), tr. A. Mahadeva Sastri (Samata Books): https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: the embodied self is witness, permitter, supporter and experiencer; it is great lord and supreme only in relation to its body, senses and mind",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 13.23, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "13.24": [
+   {
+    "hi": "पिछले श्लोकोंने जन्मका कारण बताया था: गुणोंसे लगाव। कारण समझमें आकर छूट गया, तो जन्म किससे होगा? “सब प्रकारसे बरतता हुआ” — शंकराचार्यके अनुसार ज्ञानीका जीवन बाहरसे कैसा भी हो, वह फिर देह नहीं लेता। ज्ञान पुराने और आगेके कर्मोंका बीज जला देता है। पर जो कर्म फल देना शुरू कर चुके, वे पूरे होते हैं, जैसे छूटा हुआ तीर अपनी दूरी तय करके ही रुकता है। रामानुजाचार्यके अनुसार अर्थ यह है कि वह अभी चाहे जैसे दुःखभरे शरीरमें हो, उसका बन्धन फिर नहीं बनेगा।",
+    "en": "The verses before gave the cause of birth: clinging to the guṇas. Once that is understood and falls away, what would bring a birth? “In whatever way he may be living”: for Śaṅkara, whatever the knower's life looks like from outside, he takes no further body. Knowledge burns the seed of past and future deeds. Those that have already begun to bear fruit must finish, as an arrow let go stops only when its flight is done. For Rāmānuja the words mean: however painful the body he is in now, he will not be bound again.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: whatever life the knower leads he is not born again; knowledge burns up deeds, while those already bearing fruit run their course like a released arrow",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 13.24 (XIII.23 there), tr. A. Mahadeva Sastri (Samata Books): https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: one who discriminates self from prakṛti is never bound again, whatever distressing embodiment he now occupies",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 13.24, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "13.25": [
+   {
+    "hi": "पहुँचना एक ही जगह है, चलनेवाले अलग-अलग हैं। शंकराचार्य ध्यानको तेलकी अटूट धार-सा बताते हैं: इन्द्रियाँ मनमें सिमटीं, मन भीतरकी चेतनामें टिका। सांख्य है यह विवेक कि गुण मैं नहीं हूँ। कर्मयोग है भगवान्‌को अर्पित काम, जो मनको साफ करता है। वे इन्हें उत्तम, मध्यम और आरम्भके साधकोंके मार्ग मानते हैं। रामानुजाचार्यके अनुसार पहला भक्तियोग है; जिसका मन अभी इतना एकाग्र नहीं, वह सांख्यसे तैयार होता है; और जिससे वह भी न हो सके, वह कर्मयोगसे, जिसमें ज्ञान समाया हुआ है।",
+    "en": "The place to reach is one; those who walk there differ. Śaṅkara likens meditation to an unbroken stream of oil: the senses are gathered into the mind, and the mind rests in the awareness within. Sāṅkhya is discerning that the guṇas are not oneself. Karma-yoga is work offered to the Lord, which cleans the mind. He sees in these the paths of the highest, the middling and the beginning seeker. For Rāmānuja the first is bhakti-yoga; someone not yet so concentrated prepares through Sāṅkhya; and someone who cannot do that either, through karma-yoga, which has knowledge within it.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: meditation withdraws the senses into the mind and contemplates the inner consciousness like a flowing line of oil; Sāṅkhya is discriminating the guṇas from the Self; karma-yoga, offered to the Lord, purifies the mind; they suit the highest, middling and lowest aspirants",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 13.25 (XIII.24 there), tr. A. Mahadeva Sastri (Samata Books): https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: meditation with perfect concentration is bhakti-yoga; those who lack it use Sāṅkhya-yoga; those unable or unwilling to follow that begin with karma-yoga, which contains wisdom",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 13.25, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "13.26": [
+   {
+    "hi": "यह श्लोक उनके लिये है जिनसे ध्यान, विवेक या योग, कुछ भी अपने-आप नहीं सधता। उनके पास बस सुना हुआ वचन और उसपर भरोसा है। वह भी काफी है। शंकराचार्य कहते हैं: सुनकर श्रद्धासे चलनेवाला जब पार हो जाता है, तो जो स्वयं विवेक कर सके उसका क्या कहना! रामानुजाचार्यके अनुसार सुननेकी यह लगन ही मनुष्यको बदल देती है; समय आनेपर वह भी ऊपर कहे योगोंमें लगता है और मुक्त होता है।",
+    "en": "This verse is for those who cannot manage meditation, discernment or yoga on their own. All they have is a word heard from another, and trust in it. That too is enough. If even the one who hears and follows in faith gets across, says Śaṅkara, how much more surely one who can discern for himself. For Rāmānuja, devotion to listening itself changes a person; in time he too takes up the yogas just named and is freed.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: those who follow what teachers tell them, in faith, also cross death; how much more those who can discriminate for themselves",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 13.26 (XIII.25 there), tr. A. Mahadeva Sastri (Samata Books): https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: devoted to listening, they are transformed, in time begin the three yogas and gain liberation",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 13.26, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "13.27": [
+   {
+    "hi": "घास हो, पशु हो या मनुष्य, हर जीवनमें दो बातें साथ हैं: एक जो जाना जाता है, और एक जो जानता है। पर शंकराचार्य पूछते हैं: यह मेल किस तरहका है? वह दो वस्तुओंके छूने या जुड़ने-जैसा नहीं। अँधेरेमें रस्सी साँप दीखती है, यानी एकपर दूसरेका धर्म चढ़ जाता है। वैसे ही शरीरकी बातें हम अपनेपर और अपनी चेतना शरीरपर डाल देते हैं। दोनोंको अलग पहचानते ही यह मेल टूट जाता है।",
+    "en": "Grass, animal or human, every life has two things together: something that is known, and someone who knows. But what kind of union is this, asks Śaṅkara. It is not like two things touching or fastened together. In the dark a rope looks like a snake; that is, what belongs to one is laid upon the other. In the same way we lay the body's features on ourselves, and our awareness on the body. Once the two are told apart, the union comes undone.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the union of field and knower is neither contact nor inherence but mutual superimposition, as of a snake on a rope; discrimination dissolves it",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 13.27 (XIII.26 there), tr. A. Mahadeva Sastri (Samata Books): https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "13.28": [
+   {
+    "hi": "हमें पहले अन्तर दीखता है: बड़ा-छोटा, पशु-मनुष्य, जीता-मरता। श्लोक कहता है, इन्हीं मिटनेवाले शरीरोंमें जो एक-सा और न मिटनेवाला है, उसे देखो; देखना वही है। शंकराचार्यके अनुसार सबमें एक ही परमेश्वर है। जो अनेक आत्मा देखता है, वह आँखके रोगवाले उस मनुष्य-सा है जिसे एक चाँदकी जगह कई दीखते हैं। रामानुजाचार्य यहाँ हर शरीरके स्वामी आत्माको लेते हैं: शरीर कितने भी अलग हों, जाननेवाला आत्मा सबमें एक ही स्वभावका और अविनाशी है।",
+    "en": "What we notice first is difference: great and small, animal and human, living and dying. In these very bodies that perish, says the verse, see what is the same in all and does not perish; that alone is seeing. For Śaṅkara one supreme Lord is in them all. Whoever sees many selves is like a man with diseased eyes who sees several moons for one. Rāmānuja takes it of the self that rules each body: however different the bodies, the self that knows has one nature in all, and is imperishable.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: only one who sees the same supreme Lord in all sees rightly; others see many selves, as one with an eye disease sees several moons",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 13.28 (XIII.27 there), tr. A. Mahadeva Sastri (Samata Books): https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: one sees the self as it is when one sees it in all embodied beings as the knower, of one universal nature and imperishable",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 13.28, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "13.29": [
+   {
+    "hi": "अपनी ही हिंसा कोई क्यों करेगा? शंकराचार्य यही प्रश्न उठाते हैं। उत्तर: जो शरीरको आत्मा मानता है, वह पुण्य-पाप जोड़कर एकके बाद एक शरीर लेता और खोता है। हर बार मानो वह स्वयंको मारता है। जिसने सबमें एक ईश्वरको देख लिया, उसके लिये यह मरना समाप्त हुआ। रामानुजाचार्यके अनुसार भी हानि भूलभरी दृष्टिमें है: आत्माओंको जड़से ही अलग-अलग स्वभावका मानना अपनेको संसारमें रोके रखना है। समान देखना अपने-आपको बचा लेना है।",
+    "en": "Why would anyone harm himself? Śaṅkara raises just this question. Whoever takes the body for the self, he answers, piles up merit and sin, and so takes on and loses one body after another. Each time it is as if he killed himself. For one who has seen the one Lord in all, this dying is over. Rāmānuja too places the harm in a mistaken eye: to think that selves differ at root is to keep oneself held in the round of births. To see them as equal is to save oneself.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: an objector says no being destroys itself; the ignorant take the body for the self and by merit and demerit “kill” each body-self they adopt; knowledge ends this",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 13.29 (XIII.28 there), tr. A. Mahadeva Sastri (Samata Books): https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: harming oneself is the mistaken perception of an essential diversity among selves, which keeps one in saṃsāra; seeing the self as equal everywhere saves one",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 13.29, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "13.30": [
+   {
+    "hi": "“मैंने किया” — यह वाक्य हम दिनभर दोहराते हैं। श्लोक इसे जाँचनेको कहता है। हाथ, आँख, मन, सब प्रकृतिके हैं और काम उन्हींमें होता है। शंकराचार्यके अनुसार प्रकृति भगवान्‌की माया-शक्ति है; आत्मामें कोई भेद या क्रिया नहीं, जैसे आकाशमें नहीं। रामानुजाचार्यके अनुसार आत्मा चेतनास्वरूप है; शरीरसे उसका जुड़ना, उसे चलाना और सुख-दुःख भोगना पुराने कर्मरूपी अज्ञानसे है, उसके अपने स्वभावसे नहीं।",
+    "en": "“I did it”: we repeat this sentence all day long. The verse asks us to look into it. Hand, eye and mind are all prakṛti's, and the work goes on in them. For Śaṅkara prakṛti is the Lord's power, his māyā; in the Self there is neither division nor action, as there is none in space. For Rāmānuja the self is awareness by nature; its tie to the body, its driving of the body and its joys and pains come from the ignorance that is old karma, not from what it is.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: all actions belong to prakṛti, the Lord's māyā; the Self is a non-agent, unconditioned, like space",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 13.30 (XIII.29 there), tr. A. Mahadeva Sastri (Samata Books): https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: the self is consciousness; its union with prakṛti, its control of the body and its pleasure and pain come from ignorance in the form of karma",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 13.30, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "13.31": [
+   {
+    "hi": "श्लोक पूछता है कि यह सारी अनेकता टिकी किसपर है। “एक” क्या है, इसपर आचार्य अलग चलते हैं। शंकराचार्यके अनुसार वह एक आत्मा है: सारे प्राणी उसीमें हैं, उसीसे फैले हैं, और प्रकृति भी उसीमें समा जाती है। रामानुजाचार्यके अनुसार यहाँ “एक” प्रकृति है। देवता और मनुष्य, छोटे और बड़ेका भेद शरीरोंकी इस एक जड़से है, आत्मासे नहीं। यह दीख गया तो आत्मा अपनी सीमाओंसे छूटकर अपनी पूरी, फैली हुई चेतनामें रहता है; उनके लिये “ब्रह्म” होना यही है।",
+    "en": "The verse asks what all this variety rests upon. The teachers part over what the “One” is. For Śaṅkara it is the one Self: all beings are in it and have spread out from it, and prakṛti too is merged in it. For Rāmānuja the “one” here is prakṛti. That some are gods and some humans, some small and some great, comes from this common root of bodies, not from the self. When this is seen, the self is free of its limits and lives in its full, wide awareness; that, for him, is what it is to become Brahman.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: all beings rest in and evolve from the one Self; prakṛti too is to be merged in unity with the Self; then one becomes Brahman",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 13.31 (XIII.30 there), tr. A. Mahadeva Sastri (Samata Books): https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: the diversity of beings is rooted in one common ground, prakṛti, and not in the self; “Brahman” is the self free of limitation, in expanded consciousness",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 13.31, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "13.32": [
+   {
+    "hi": "शरीरमें रहकर भी उससे अछूता कैसे रहा जाय? श्लोक दो कारण देता है: आत्मा कभी शुरू नहीं हुआ, और वह गुणोंसे बना नहीं। इसलिये उसमें घटने-बिगड़नेवाला कुछ है ही नहीं। शंकराचार्य पूछते हैं: तब करता कौन है? उत्तर: करनेका भाव अविद्यासे दीखता है। रामानुजाचार्य इसे जीवात्माका स्वभाव मानते हैं, जो देहमें रहकर भी बना रहता है। मध्वाचार्यके अनुसार यह परमात्मा जीवसे भिन्न विष्णु हैं। वे सब कुछ करते हैं, पर देहका अभिमान न होनेसे पुण्य-पाप उन्हें नहीं छूते।",
+    "en": "How can one live in the body and stay clear of it? The verse gives two reasons: the Self never began, and it is not made of the guṇas. So there is nothing in it to wear away or be spoilt. Then who acts, asks Śaṅkara; the sense of acting, he answers, appears through ignorance. Rāmānuja reads this as the nature of the soul, which it keeps even while in a body. For Madhva this supreme Self is Viṣṇu, distinct from the soul. He does everything, yet merit and sin do not touch him, since he takes no pride in a body.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the Self is beginningless and without qualities, so it neither acts nor is affected; agency is an illusion of avidyā",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 13.32 (XIII.31 there), tr. A. Mahadeva Sastri (Samata Books): https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: the self has no beginning and is free of the guṇas, so even while embodied it neither acts nor is tainted",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 13.32, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
+      "check": null
+     },
+     {
+      "fact": "Madhva: the supreme Self is Viṣṇu, distinct from the jīva; he does all actions but merit and demerit do not attach to him, and he has no pride in the body",
+      "type": "commentary",
+      "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya on 13.32 (the page gives no verse number; it explains “beginningless” and “free of the guṇas”), tr. Nagesh D. Sonde: https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_315",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "13.33": [
+   {
+    "hi": "पिछली बात अब एक चित्रमें है। कमरेमें धुआँ भर जाय तो दीवारें काली होती हैं; जिस खाली जगहमें धुआँ था, वह नहीं। आकाश हर वस्तुके भीतर-बाहर है, फिर भी किसीका दाग नहीं लेता, क्योंकि वह बहुत सूक्ष्म है। आत्मा भी शरीरके हर भागमें है, पर शरीरका मैल, रोग या बुढ़ापा उसका नहीं हो जाता।",
+    "en": "What was just said is now put in a picture. Let smoke fill a room: the walls turn black, but not the space the smoke was in. Space is inside and outside everything, yet takes no stain from any of it, because it is so subtle. The Self too is in every part of the body, but the body's dirt, illness and old age do not become its own.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: space, though it pervades everything, is never stained by what it pervades; so the Self in the body is not soiled",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 13.33 (XIII.32 there), tr. A. Mahadeva Sastri (Samata Books): https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: ether is unstained because of its subtlety; likewise the self, present throughout the body, is not stained",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 13.33, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "13.34": [
+   {
+    "hi": "सूर्य जिसे दिखाता है, वह बन नहीं जाता। कीचड़ उसकी धूपमें चमकता है, पर सूर्य मैला नहीं होता। शंकराचार्य इस चित्रमें दो बातें देखते हैं: आत्मा सब शरीरोंमें एक है, और जिसे प्रकाशित करता है उससे अछूता है। रामानुजाचार्य इसमें भेद देखते हैं: प्रकाश देनेवाला और प्रकाशित होनेवाला अलग होते हैं; वैसे ही शरीरको जाननेवाला आत्मा शरीरसे सर्वथा अलग है।",
+    "en": "The sun does not turn into what it shows. Mud glistens in its light, and the sun stays clean. Śaṅkara sees two things in this picture: the Self is one in all bodies, and it is untouched by what it lights. Rāmānuja sees the difference in it: what gives light and what is lit are not the same; so too the self that knows the body is wholly other than the body.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: as one sun lights the world, one Self lights all bodies; the image shows both unity and freedom from defilement",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 13.34 (XIII.33 there), tr. A. Mahadeva Sastri (Samata Books): https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: the self is entirely distinct from the body as its knower, as the sun is distinct from the world it lights",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 13.34, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "13.35": [
+   {
+    "hi": "अध्याय वहीं लौटता है जहाँसे चला था: खेत और खेतको जाननेवाला। अब यह भेद पढ़ी हुई बात नहीं, देखनेवाली आँख बन जाय। शंकराचार्यके अनुसार इस आँखसे प्रकृतिका मिट जाना भी दीखता है, और फिर कोई शरीर नहीं लेना पड़ता। रामानुजाचार्य और मध्वाचार्य यहाँ “मोक्ष”से छूटनेका उपाय लेते हैं: वही नम्रता आदि गुण, जो इस अध्यायमें पहले गिनाये गये थे। यानी भेद समझना और वैसा जीना, दोनों साथ चलते हैं।",
+    "en": "The chapter returns to where it set out: the field, and the one who knows the field. Now this difference is to be more than something read; it is to become an eye that sees. For Śaṅkara that eye also sees prakṛti dissolve, and then no further body has to be taken. By “release” Rāmānuja and Madhva understand here the means of release: humility and the other qualities listed earlier in this chapter. To understand the difference and to live by it go together.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: those who discern field from knower by the eye of wisdom, and see prakṛti dissolved, reach Brahman and take no further body",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 13.35 (XIII.34 there), tr. A. Mahadeva Sastri (Samata Books): https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: one must also know the means of liberation from prakṛti, the qualities such as humility, and practise them",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 13.35, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
+      "check": null
+     },
+     {
+      "fact": "Madhva: the way of deliverance from prakṛti is the qualities such as absence of pride",
+      "type": "commentary",
+      "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya on 13.35, tr. Nagesh D. Sonde: https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_316",
+      "check": null
+     },
+     {
+      "fact": "the list of qualities that begins with humility (amānitvam)",
+      "type": "scripture",
+      "source": "bhagavad-gita 13.8–13.12",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "14.1": [
+   {
+    "hi": "पिछले अध्यायने कहा था कि गुणोंका संग ही जन्मका कारण है, और बात वहीं छोड़ दी थी। गुण क्या हैं? वे बाँधते कैसे हैं? उनसे छूटें कैसे? यही अब खुलेगा, इसलिये “फिरसे”। शंकराचार्यके अनुसार जिन ज्ञानोंसे इसे उत्तम कहा, वे यज्ञ आदिके ज्ञान हैं, जिनसे मुक्ति नहीं मिलती; और यह प्रशंसा सुननेवालेकी रुचि जगानेके लिये है।",
+    "en": "The last chapter said that clinging to the guṇas is what causes birth, and left it there. What are the guṇas? How do they bind? How does one get free of them? This now opens up, and so “once more”. The knowledge it is said to surpass, Śaṅkara explains, is knowledge of sacrifices and the like, which does not bring freedom; and the praise is there to wake the listener's interest.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: chapter 13 named attachment to the guṇas as the cause of birth; this chapter tells what they are, how they bind and how one is freed; “all knowledges” are the ritual ones, and the praise is to arouse interest",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 14.1, tr. A. Mahadeva Sastri (Samata Books): https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: a further knowledge about prakṛti and puruṣa is taught, now about the guṇas",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 14.1, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
+      "check": null
+     },
+     {
+      "fact": "attachment to the guṇas is the cause of birth in good and evil wombs",
+      "type": "scripture",
+      "source": "bhagavad-gita 13.22",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "14.2": [
+   {
+    "hi": "पुरानी मान्यतामें सृष्टि बार-बार बनती और लीन होती है, और जीव हर बार उसके साथ उठते और डूबते हैं। इस ज्ञानको पानेवाला उस चक्रसे बाहर है: न नयी सृष्टि उसे जन्म देती है, न प्रलय उसे कष्ट देता है। शंकराचार्य यहाँ एकता माननेका कारण देते हैं: केवल समानता कहें तो वह उपासनाका फल होगा, जबकि यहाँ ज्ञानका फल बताया जा रहा है। रामानुजाचार्यके अनुसार इस ज्ञानको अपनानेवालोंमें भगवान्‌के जैसे गुण आ जाते हैं, और इसीसे वे फिर नहीं जन्मते।",
+    "en": "In the old account, creation arises and dissolves again and again, and souls rise and sink with it each time. Whoever gains this knowledge stands outside that round: no new creation gives him birth, no dissolution distresses him. Śaṅkara gives his reason for reading oneness here: mere likeness would be the fruit of worship, while this verse speaks of the fruit of knowledge. For Rāmānuja, those who make this knowledge their own come to have qualities like the Lord's, and so are not born again.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: identity is meant, not equality of attributes; otherwise the verse would give the fruit of meditation and not of knowledge",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 14.2, tr. A. Mahadeva Sastri (Samata Books): https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: those who assimilate this teaching attain qualities akin to the Lord's and are not born at creation nor suffer at dissolution",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 14.2, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
+      "check": null
+     },
+     {
+      "fact": "at the end of an age all beings go into the Lord's prakṛti, and at the beginning of the next he sends them forth again",
+      "type": "scripture",
+      "source": "bhagavad-gita 9.7",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "14.3": [
+   {
+    "hi": "सृष्टि यहाँ एक परिवारके चित्रमें कही गयी है। प्रकृति माताका गर्भ है; पर अकेली प्रकृतिसे जीवन नहीं होता, उसमें चेतना चाहिये। शंकराचार्यके अनुसार “गर्भ रखना” है क्षेत्रज्ञको क्षेत्रसे जोड़ना; प्रकृति “महत्” है, क्योंकि अपने सब कार्योंसे बड़ी है। रामानुजाचार्यके अनुसार वह गर्भ चेतन जीवोंका समूह है, जिन्हें भगवान् अपने संकल्पसे जड़ प्रकृतिमें रखते हैं। मध्वाचार्य “योनि”का अर्थ पत्नी लेते हैं: यह प्रकृति श्रीलक्ष्मीजी हैं।",
+    "en": "Creation is told here in the picture of a family. Prakṛti is the mother's womb; but prakṛti alone makes no life, for there must be awareness in it. For Śaṅkara, “placing the seed” is joining the knower of the field to the field; prakṛti is called “great” because it is greater than all that comes from it. For Rāmānuja the seed is the whole company of conscious souls, whom the Lord by his will places in unconscious prakṛti. Madhva takes yoni to mean wife: this prakṛti is Śrī Lakṣmī.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the womb is prakṛti or māyā, greater than all its effects; the Lord places the seed by uniting the knower with the field",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 14.3, tr. A. Mahadeva Sastri (Samata Books): https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: the germ is the aggregate of sentient jīvas placed in insentient prakṛti; their union, by the Lord's will, produces all beings",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 14.3, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
+      "check": null
+     },
+     {
+      "fact": "Madhva: yoni here means wife, from the way the sentence uses it",
+      "type": "commentary",
+      "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya on 14.3–14.4, tr. Nagesh D. Sonde: https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_318",
+      "check": null
+     },
+     {
+      "fact": "Madhva: “Brahma” means prakṛti, Mahālakṣmī",
+      "type": "commentary",
+      "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya on 14.26–14.27, tr. Nagesh D. Sonde: https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_324",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "14.4": [
+   {
+    "hi": "पिछले श्लोकका चित्र अब हर जन्मपर लागू होता है। देवता, मनुष्य, पशु, पक्षी: शरीर कैसा भी हो, माता वही प्रकृति है और पिता वही भगवान्। जन्म देनेवाली माताएँ अलग-अलग दीखती हैं, पर सबके पीछे एक ही मूल है। रामानुजाचार्य जोड़ते हैं कि कौन-सा जीव किस शरीरमें जायगा, यह उसके अपने कर्मके अनुसार होता है।",
+    "en": "The picture now covers every birth. God, human, beast or bird: whatever the body, the mother is the same prakṛti and the father the same Lord. The mothers who give birth look different, yet one source stands behind them all. Rāmānuja adds that which soul goes into which body follows its own karma.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: whatever forms arise in any womb, prakṛti is their womb and the Lord the father who gives the seed",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 14.4, tr. A. Mahadeva Sastri (Samata Books): https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: the Lord places the jīvas in prakṛti according to the karma of each",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 14.4, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "14.5": [
+   {
+    "hi": "संस्कृतमें “गुण”का एक अर्थ रस्सीकी लड़ भी है, और यहाँ तीनों गुण बाँधते ही हैं। ये प्रकृतिके तीन अंग हैं, केवल अच्छे-बुरे स्वभावके नाम नहीं। पर जो अविनाशी है, वह बँधेगा कैसे? शंकराचार्य कहते हैं “मानो” बँधता है; सचमुच आत्माको कोई गाँठ नहीं लगती। रामानुजाचार्यके अनुसार आत्मा अपने स्वभावमें गुणोंसे अछूता है, पर देहमें रहते हुए उनसे बँध जाता है। गुण स्वयं दीखते नहीं; अपने असरसे पहचाने जाते हैं, जैसे सत्त्व प्रकाशसे।",
+    "en": "One sense of the Sanskrit word guṇa is a strand of a rope, and here the three guṇas do bind. They are the three constituents of prakṛti, and not just names for good and bad temper. But how could the imperishable be bound? “As it were” bound, says Śaṅkara; no knot is ever truly tied on the Self. For Rāmānuja the self is by nature untouched by the guṇas, yet becomes bound by them while it lives in a body. The guṇas themselves are never seen; they are known by what they do, as sattva is by its light.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: “guṇa” is a technical term, not a quality inhering in a substance; the guṇas bind the Self “as it were”",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 14.5, tr. A. Mahadeva Sastri (Samata Books): https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: the guṇas belong to prakṛti and are known only through their effects, such as light; the self is by nature unaffected but is bound by them when embodied",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 14.5, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
+      "check": null
+     },
+     {
+      "fact": "guṇa: a single thread or strand of a cord; a rope",
+      "type": "language",
+      "source": "Monier-Williams 1899, गुण",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "14.6": [
+   {
+    "hi": "सोनेकी बेड़ी भी बेड़ी है। सत्त्व साफ है, हलका है, समझ देता है; फिर भी बाँधता है, क्योंकि हम उसके सुख और ज्ञानसे चिपक जाते हैं। शंकराचार्यके अनुसार सुख और यह ज्ञान मनके हैं, आत्माके नहीं; “मैं सुखी हूँ, मैं जानकार हूँ” कहते ही मनकी वस्तु अपनी बन जाती है। रामानुजाचार्य आगेकी कड़ी दिखाते हैं: सुख और ज्ञानका चाव उनके साधन जुटवाता है, और उनका फल भोगनेके लिये फिर वैसा शरीर लेना पड़ता है।",
+    "en": "A golden chain is still a chain. Sattva is clean and light and gives understanding; yet it binds, because we cling to its happiness and its knowledge. For Śaṅkara this happiness and this knowledge belong to the mind, not to the Self; with “I am happy, I am learned”, what is the mind's becomes mine. Rāmānuja shows the next link: fondness for happiness and knowledge makes us work for them, and to enjoy the results a suitable body has to be taken again.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: sattva makes one think “I am happy”; happiness and this knowledge belong to the inner organ, the object, and to take them as the Self's is avidyā",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 14.6, tr. A. Mahadeva Sastri (Samata Books): https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: attraction to knowledge and happiness drives one to the means for them and so to rebirth in bodies fit to experience the results",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 14.6, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "14.7": [
+   {
+    "hi": "रजस् रंग है। शंकराचार्य गेरूका उदाहरण देते हैं: जैसे वह कपड़ेको रँग देता है, वैसे रजस् मनको चाहसे रँगता है। रामानुजाचार्य चाहके तीन रूप अलग करते हैं: स्त्री-पुरुषका आकर्षण, विषयोंकी प्यास, और सन्तान-सम्बन्धियोंका मोह। चाह बैठने नहीं देती; काम करवाती है। काम पुण्य-पाप छोड़ता है, और वे अगला जन्म। इसलिये रजस्‌की गाँठ “करते रहने”की गाँठ है।",
+    "en": "Rajas is a dye. As red chalk colours a cloth, says Śaṅkara, so rajas stains a person with desire. Rāmānuja tells three forms of it apart: the attraction between man and woman, the thirst for sense-objects, and attachment to children and kin. Desire does not let one sit still; it sets one to work. The work leaves merit and sin, and these bring the next birth. So the knot rajas ties is the knot of having to go on doing.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: rajas colours the self like red chalk and binds by attachment to action with seen and unseen results",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 14.7, tr. A. Mahadeva Sastri (Samata Books): https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: rāga is sexual attraction, tṛṣṇā craving for sense-objects, saṅga attachment to children, kin and friends; the actions they drive produce merit and demerit and rebirth",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 14.7, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "14.8": [
+   {
+    "hi": "सत्त्व और रजस् किसी चीजकी ओर खींचते हैं; तमस् आँखपर परदा डालता है। रामानुजाचार्य इसकी तीन गाँठें खोलते हैं। प्रमाद: जो करना है उसपर ध्यान न रहना, और इसीसे कुछ और कर बैठना। आलस्य: कामसे बचना। निद्रा: थककर बाहरकी सुध छोड़ देना; केवल इन्द्रियाँ रुकें तो स्वप्न, मन भी रुक जाय तो गहरी नींद। तीनोंमें एक ही बात है: वस्तुको जैसी है वैसी न देख पाना।",
+    "en": "Sattva and rajas draw us towards something; tamas lets down a curtain over the eye. Rāmānuja undoes its three knots. Heedlessness: attention slips from what is to be done, and so one does something else. Sloth: shrinking from work. Sleep: the tired senses let the outer world go; when only they stop there is dreaming, and when the mind stops too, deep sleep. One thing runs through all three: failing to see a thing as it is.",
+    "facts": [
+     {
+      "fact": "Rāmānuja: tamas is born of the opposite of knowing things as they are; negligence is inattention leading to wrong action, indolence the avoidance of work; in sleep, when only the senses stop there is dream, when the mind stops too, dreamless sleep",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 14.8, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: tamas deludes all embodied beings and veils discrimination",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 14.8–14.9, tr. A. Mahadeva Sastri (Samata Books): https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "14.10": [
+   {
+    "hi": "तीनों गुण हर मनुष्यमें हैं, तो एक ही मनुष्य सुबह शान्त, दोपहर बेचैन और रात सुस्त क्यों? क्योंकि वे बारी-बारीसे ऊपर आते हैं। जो प्रबल हुआ, उस समय काम उसीका चलता है। इसलिये कोई सदाके लिये “सात्त्विक” या “तामस” नहीं। रामानुजाचार्यके अनुसार किसका बल बढ़ेगा, यह पुराने कर्म और भोजनपर निर्भर है; और पता उसके असरसे चलता है। वे असर अगले तीन श्लोक गिनाते हैं।",
+    "en": "All three guṇas are in everyone; why then is the same person calm in the morning, restless at noon and dull at night? Because they come uppermost by turns. Whichever prevails does its own work for that time. So no one is simply “sāttvika” or “tāmasa” for good. Which of them grows, says Rāmānuja, depends on past karma and on food; and it is known by its effects. The next three verses list those effects.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the guṇas predominate in turn, not all at once; the one that grows stronger produces its own effect",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 14.10, tr. A. Mahadeva Sastri (Samata Books): https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: the guṇas coexist but struggle for supremacy; which prevails depends on earlier karma and on food, and is inferred from its effects",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 14.10, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "14.11": [
+   {
+    "hi": "शरीरके द्वार इन्द्रियाँ हैं। कभी-कभी सब साफ हो जाता है: आँख जो है वही देखती है, कान जो कहा गया वही सुनता है, और मन बीचमें अपनी बात नहीं मिलाता। यही सत्त्वके बढ़नेका चिह्न है। शंकराचार्यके अनुसार यह प्रकाश भीतरके मन-बुद्धिका है, जो हर द्वारपर चमकता है। रामानुजाचार्यके शब्दोंका भाव है कि तब वस्तुएँ जैसी हैं वैसी जानी जाती हैं।",
+    "en": "The gates of the body are the senses. Now and then everything grows clear: the eye sees what is there, the ear hears what was said, and the mind mixes nothing of its own into it. That is the sign of sattva rising. For Śaṅkara this is the light of the mind and intellect within, shining at every gate. In Rāmānuja's reading, things are then known as they really are.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the light of knowledge, an illumination of the inner organ, shines at every sense-gate",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 14.11, tr. A. Mahadeva Sastri (Samata Books): https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: sattva is dominant when the senses reveal things as they really are",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 14.11, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "14.12": [
+   {
+    "hi": "यह सूची दर्पण है। रामानुजाचार्य हर शब्दको अलग करते हैं। लोभ: अपना किसीको न दे पाना। प्रवृत्ति: बिना मतलब भी लगे रहना। आरम्भ: फलपर आँख रखकर नये-नये काम उठाना। अशम: इन्द्रियोंका कभी चुप न होना। स्पृहा: जो दीखे उसे पानेकी इच्छा। काम करना यहाँ दोष नहीं बताया गया; पहचान वह भीतरी बेचैनी है जो रुकने नहीं देती।",
+    "en": "This list is a mirror. Rāmānuja takes the words one by one. Greed: being unable to part with what is one's own. Activity: keeping busy even to no purpose. Undertaking: taking up work after work with an eye to the gain. Restlessness: senses that are never quiet. Longing: wanting to own whatever one sees. Work itself is not called a fault here; the sign is the unease within that will not let one stop.",
+    "facts": [
+     {
+      "fact": "Rāmānuja: greed is unwillingness to share, activity is action without a useful purpose, undertaking is pursuing specific goals, restlessness is incessant desire for sense stimulation, longing is desire to possess",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 14.12, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: greed, activity, undertaking, restlessness and desire are the signs of rajas",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 14.12, tr. A. Mahadeva Sastri (Samata Books): https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "14.13": [
+   {
+    "hi": "बाहरसे तमस् कभी-कभी शान्ति-सा दीखता है, पर भीतरसे वह उलटा है। शान्त मन जागता है; तामस मन बुझा हुआ है। शंकराचार्यके अनुसार अप्रकाश है भले-बुरेका विवेक न रहना। रामानुजाचार्य बाकीको खोलते हैं: अप्रवृत्ति जड़ता है, प्रमाद वह लापरवाही जिससे गलत काम हो जाय, और मोह उलटी समझ। यानी जानना, करना और समझना, तीनों धुँधले पड़ जाते हैं।",
+    "en": "From outside tamas can look like peace, but inside it is the reverse. A quiet mind is awake; a tāmasa mind has gone out. Darkness, says Śaṅkara, is the loss of discernment. Rāmānuja opens the rest: inactivity is stupor, heedlessness the carelessness by which wrong is done, and delusion thinking the wrong way round. Knowing, doing and understanding all grow dim together.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: darkness is the absence of discrimination",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 14.13, tr. A. Mahadeva Sastri (Samata Books): https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: non-illumination is absence of wisdom, inactivity is stupor, negligence the carelessness that causes wrongdoing, delusion erroneous thinking",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 14.13, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "14.14": [
+   {
+    "hi": "अन्त समयमें जो गुण बढ़ा हुआ है, वही आगेकी दिशा देता है। सत्त्वमें शरीर छूटा तो गति साफ लोकोंमें है। शंकराचार्यके अनुसार ये ब्रह्मलोक-जैसे लोक हैं, जहाँ रजस् और तमस् हावी नहीं होते। रामानुजाचार्य इसे आत्मज्ञानियोंके कुलमें जन्म मानते हैं, जहाँ मनुष्य वे पुण्य कर्म कर पाता है जो उसे आत्मज्ञानतक ले जाते हैं। दोनों तरहसे यह अच्छी यात्रा है, पर यात्राका अन्त नहीं।",
+    "en": "The guṇa that stands high at the end gives the direction of what follows. If the body is let go in sattva, the way leads to clear worlds. For Śaṅkara these are worlds such as that of Brahmā, where rajas and tamas never gain the upper hand. Rāmānuja takes it as birth in a family of those who know the self, where one can do the good deeds that lead on to that knowledge. Either way it is a good journey, but not yet its end.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the spotless regions are those such as Brahmaloka, where rajas and tamas never dominate",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 14.14, tr. A. Mahadeva Sastri (Samata Books): https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: he is born in the family of those who know the self and can perform the good acts that lead to self-realisation",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 14.14, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "14.15": [
+   {
+    "hi": "रजस्‌में छूटा मनुष्य फिर कामकाजमें डूबे लोगोंके बीच आता है; जो प्यास साथ गयी, उसे वैसा ही घर मिला। रामानुजाचार्यके अनुसार वहाँ वह स्वर्ग आदि फलोंके लिये कर्म करता है। तमस्‌में छूटा मनुष्य ऐसी योनिमें जाता है जहाँ विवेक नहीं होता; शंकराचार्य पशु आदिका नाम लेते हैं। रामानुजाचार्य बताते हैं कि हानि क्या है: वहाँ धर्म, अर्थ, काम और मोक्ष, किसीके लिये भी यत्न नहीं हो सकता।",
+    "en": "One who dies in rajas comes back among people sunk in work; the thirst he carried finds a home to match. There, says Rāmānuja, he works for heaven and other rewards. One who dies in tamas goes where there is no discernment; Śaṅkara names cattle and the like. Rāmānuja tells what is lost by it: there no effort can be made for any of the four human aims, dharma, wealth, pleasure or freedom.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: death in tamas leads to the wombs of irrational creatures such as cattle",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 14.15, tr. A. Mahadeva Sastri (Samata Books): https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: death in rajas leads to birth among those who act for heaven and other results; death in tamas to a species unable to pursue any of the four human goals",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 14.15, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "14.16": [
+   {
+    "hi": "बीज जैसा, फल वैसा। शंकराचार्यके अनुसार रजस्‌का काम दुःख देता है, क्योंकि फल अपने कारणके समान होता है। मध्वाचार्य जोड़ते हैं कि यह कोरा दुःख नहीं, सुखमें मिला हुआ दुःख है। रामानुजाचार्यके अनुसार फलकी इच्छा छोड़कर किया भला काम सत्त्वको और बढ़ाता है, रजस् फिर वैसे ही भागदौड़के घरमें लाता है, और तमस् अज्ञानको लम्बा करता है। अगला श्लोक इसकी जड़ बताता है: सत्त्वसे ज्ञान, रजस्‌से लोभ, तमस्‌से प्रमाद और मोह।",
+    "en": "As the seed, so the fruit. Rajas brings pain, says Śaṅkara, because a fruit is like its cause. Madhva adds that this is not bare pain but pain mixed with pleasure. For Rāmānuja, good work done without wanting its reward makes sattva grow further, rajas brings one back to another house of busy striving, and tamas draws ignorance out longer. The next verse gives the root of it: from sattva comes knowledge, from rajas greed, from tamas heedlessness and delusion.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: rajasic action yields pain, for the effect must match its cause; tamasic action yields ignorance",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 14.16, tr. A. Mahadeva Sastri (Samata Books): https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
+      "check": null
+     },
+     {
+      "fact": "Madhva: the pain that is the fruit of rajas is not absolute pain but pleasure mixed with pain",
+      "type": "commentary",
+      "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya on 14.16, tr. Nagesh D. Sonde: https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_320",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: good deeds done without desire for reward produce more sattva; rajas means continued saṃsāra in families given to goal-driven work; tamas a continuing unawareness",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 14.16, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
+      "check": null
+     },
+     {
+      "fact": "from sattva knowledge, from rajas greed, from tamas heedlessness, delusion and ignorance",
+      "type": "scripture",
+      "source": "bhagavad-gita 14.17",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "14.18": [
+   {
+    "hi": "पिछली सारी बात अब तीन दिशाओंमें है: ऊपर, बीचमें, नीचे। शंकराचार्यके अनुसार ये देवताओंके लोक, मनुष्यलोक और पशु-योनियाँ हैं। रामानुजाचार्य “ऊपर”को मुक्तितक जानेवाली सीढ़ी मानते हैं; “बीच” है बार-बार इसी लोकमें लौटना; और “नीचे” धीरे-धीरे गिरना — पशु, कीट, पेड़-पौधे और अन्तमें पत्थरतक। पर ऊपर जाना भी अभी गुणोंके भीतर ही चलना है। उनके पार क्या है, यह अगला श्लोक कहता है।",
+    "en": "All that went before is now laid out in three directions: up, in the middle, down. For Śaṅkara these are the worlds of the gods, the human world and the wombs of animals. Rāmānuja takes “upward” as a stair that leads by stages to freedom; the “middle” is coming back to this world again and again; “down” is a slow falling, through beasts, insects and plants, as far as stone. Yet going up is still moving within the guṇas. What lies past them is told in the next verse.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: sattva leads to the realms of the gods, rajas to the human world, tamas to the wombs of animals",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 14.18, tr. A. Mahadeva Sastri (Samata Books): https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: those in sattva rise by stages towards liberation; those in rajas are reborn in this world; those in tamas sink to the lowest humans, animals, insects, plants and finally stones",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 14.18, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "14.19": [
+   {
+    "hi": "अबतक गुणोंकी बात थी; अब उसकी जो उन्हें देख रहा है। करनेवाले गुण ही हैं, यह देख लिया तो “मैं कर्ता हूँ” ढीला पड़ जाता है। शंकराचार्यके अनुसार जो सबको वासुदेव देखता है, वह वासुदेव ही हो जाता है। रामानुजाचार्यके अनुसार आत्मा स्वभावसे कर्ता नहीं, पुराने कर्मसे गुणोंके संगमें कर्ता बना है; यह जाननेवाला भगवान्‌के समान स्थिति पाता है। मध्वाचार्य यहाँ गुणोंसे भिन्न उस एकको देखते हैं जो असली कर्ता है: न मैं, न तुम, सदा भगवान्।",
+    "en": "So far it was the guṇas; now it is the one who watches them. Once it is seen that the guṇas do the work, “I am the doer” loosens its hold. For Śaṅkara, whoever sees everything as Vāsudeva becomes Vāsudeva himself. For Rāmānuja the self is no doer by nature; old karma has tied it to the guṇas and made it one, and whoever knows this comes to a state like the Lord's. Madhva sees here the One, other than the guṇas, who is the real doer: not I, not you, but always the Lord.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the guṇas alone act; seeing all as Vāsudeva one becomes Vāsudeva",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 14.19, tr. A. Mahadeva Sastri (Samata Books): https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: the self is by nature pure and not the agent; it takes on agency by contact with the guṇas due to past karma; knowing this one attains likeness to the Lord",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 14.19, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
+      "check": null
+     },
+     {
+      "fact": "Madhva: he who sees the One, different from the guṇas, as the doer truly sees; “neither I nor you are the doer, it is always the Lord”",
+      "type": "commentary",
+      "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya on 14.19, tr. Nagesh D. Sonde: https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_320",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "14.20": [
+   {
+    "hi": "जन्म, बुढ़ापा और मृत्यु शरीरके हैं, और शरीर गुणोंसे बना है। जो गुणोंके पार गया, उसके पीछे इनकी पूरी कतार छूट जाती है। इसके लिये मरनेकी राह नहीं देखनी पड़ती: शंकराचार्यके अनुसार यह जीते-जी होता है। शरीर अपनी चाल चलता रहता है; “मैं” उसमें बन्द नहीं रहता। यही सुनकर अर्जुन पूछ उठेंगे कि ऐसा मनुष्य पहचाना कैसे जाय।",
+    "en": "Birth, old age and death belong to the body, and the body is made of the guṇas. When one goes past the guṇas, that whole train is left behind. There is no need to wait for death: this happens, says Śaṅkara, while one is still alive. The body goes on in its own way; the “I” is no longer shut up in it. Hearing this, Arjuna will ask how such a person can be known.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: one crosses the three guṇas, the source of the body, and gains immortality while still living",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 14.20, tr. A. Mahadeva Sastri (Samata Books): https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
+      "check": null
+     },
+     {
+      "fact": "Arjuna asks the marks of one who has gone beyond the guṇas",
+      "type": "scripture",
+      "source": "bhagavad-gita 14.21",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "14.21": [
+   {
+    "hi": "अर्जुनने पहले भी स्थिर बुद्धिवाले मनुष्यके लक्षण पूछे थे; ऊँची बात उन्हें चलते-फिरते जीवनमें देखनी है। यहाँ तीन प्रश्न हैं: उसकी पहचान क्या है, वह रहता कैसे है, और वहाँतक पहुँचता कैसे है। उत्तर भी इसी क्रममें आते हैं: पहले भीतरकी पहचान, फिर तीन श्लोकोंमें उसका व्यवहार, और अन्तमें उपाय, जो भक्ति है।",
+    "en": "Arjuna had asked once before for the marks of a person of steady mind; he wants to see a high truth walking about in a life. Here he has three questions: how is such a one known, how does he live, and how does he get there? The answers keep that order: first the mark within, then his conduct in three verses, and last the means, which is devotion.",
+    "facts": [
+     {
+      "fact": "Arjuna asks for the marks of one whose wisdom is steady",
+      "type": "scripture",
+      "source": "bhagavad-gita 2.54",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: the Lord answers in turn: the marks (14.22), the conduct (14.23–14.25) and the way across the guṇas (14.26)",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 14.21–14.26, tr. A. Mahadeva Sastri (Samata Books): https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "14.22": [
+   {
+    "hi": "प्रकाश सत्त्वका काम है, प्रवृत्ति रजस्‌का, मोह तमस्‌का। गुणातीतमें भी ये आते हैं; फर्क यह है कि वह इनसे लड़ता नहीं। हम सुस्तीपर झुँझलाते हैं, और मनकी साफ घड़ी चली जाय तो उसे लौटाना चाहते हैं। वह आनेवालेको आने और जानेवालेको जाने देता है। शंकराचार्य कहते हैं कि यह पहचान केवल अपने लिये है: दूसरेके मनका द्वेष या चाह कोई बाहरसे नहीं देख सकता।",
+    "en": "Light is the work of sattva, activity of rajas, delusion of tamas. They come even to one who is beyond the guṇas; the difference is that he does not fight them. We are vexed at our dullness, and when a clear hour has passed we want it back. He lets what comes come, and what goes go. This mark, says Śaṅkara, is only for oneself: no one can see from outside the dislike or longing in another's mind.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: light, activity and delusion are the effects of sattva, rajas and tamas; the ignorant are troubled by them, the freed one is not; the mark is perceptible only to the person himself",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 14.22, tr. A. Mahadeva Sastri (Samata Books): https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: he does not resent the effects of the guṇas when they arise unwanted nor crave the desirable ones when they are withdrawn",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 14.22, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "14.23": [
+   {
+    "hi": "अब उसका व्यवहार। दो पक्ष झगड़ रहे हों और कोई किसीका न हो, तो वह शान्त बैठकर देख सकता है। शंकराचार्यके अनुसार गुण ही शरीर, इन्द्रिय और विषय बनकर आपसमें बरत रहे हैं; वह यह देखता है और अपने स्वरूपसे नहीं हिलता। रामानुजाचार्य जोड़ते हैं कि यह रूखी उदासी नहीं; अपनेको गुणोंसे अलग देखकर वह भीतर प्रसन्न है। मध्वाचार्यके अनुसार भी इसका अर्थ सत्य और भगवान्‌की ओरसे बेपरवाह होना नहीं है।",
+    "en": "Now his conduct. When two sides quarrel, someone who belongs to neither can sit quietly and look on. For Śaṅkara it is the guṇas that, as body, senses and objects, are at work upon one another; he sees this and does not move from what he is. This is no dry gloom, adds Rāmānuja: seeing himself apart from the guṇas, he is glad within. For Madhva too it does not mean being careless of the truth and of the Lord.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: he sits like a neutral who leans to neither side; he sees the guṇas, as body, senses and objects, acting on each other, and stays in his own nature",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 14.23, tr. A. Mahadeva Sastri (Samata Books): https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: he is like a detached observer, joyful in knowing the self as separate from the guṇas",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 14.23, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
+      "check": null
+     },
+     {
+      "fact": "Madhva: being impassive does not mean being unconcerned with the essential truth, that of Viṣṇu",
+      "type": "commentary",
+      "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya on 14.23 (explained at the head of the page), tr. Nagesh D. Sonde: https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_324",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "14.24": [
+   {
+    "hi": "“स्वस्थ”का सीधा अर्थ है अपने-आपमें ठहरा हुआ। जो वहाँ ठहरा है, उसे सोना खींचता नहीं और ढेला हटाना नहीं पड़ता। इसका अर्थ यह नहीं कि उसे दोनोंका भेद पता नहीं; भेद उसके मनको हिलाता नहीं। निन्दा और स्तुतिपर रामानुजाचार्यका तर्क सीधा है: जिन गुण-दोषोंकी बात लोग करते हैं वे मनुष्य-शरीरके हैं, आत्माके नहीं। तो निन्दा किसकी हुई, और प्रशंसा किसकी?",
+    "en": "The word svastha, “at ease”, means literally standing in oneself. One who stands there is not drawn by gold and need not push the clod away. It is not that he cannot tell them apart; the difference does not shake him. On blame and praise Rāmānuja's reasoning is simple: the good and bad points people talk of belong to the human body, not to the self. Who then has been blamed, and who praised?",
+    "facts": [
+     {
+      "fact": "svastha: self-abiding, being in one's self; at ease",
+      "type": "language",
+      "source": "Monier-Williams 1899, स्वस्थ",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: centred within by love of the self; he treats praise and blame alike because good and bad qualities belong to the human body, not to the true self",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 14.24, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: dwelling in the Self he is calm; a clod, a stone and gold, praise and blame are alike to him, and he never loses discernment",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 14.24, tr. A. Mahadeva Sastri (Samata Books): https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "14.25": [
+   {
+    "hi": "मान और अपमान तभी चुभते हैं जब मैं अपनेको यह शरीर और नाम मानूँ; रामानुजाचार्य इसी भूलको इनकी जड़ बताते हैं। शंकराचार्य कहते हैं कि लोग उसे किसी पक्षका मान भी लें, उसके मनमें पक्ष नहीं होता। “सब आरम्भोंका त्याग” उनके अनुसार शरीर चलानेभरका काम छोड़कर बाकीका त्याग है; मध्वाचार्यके अनुसार उन कामोंका, जो भगवान्‌की भक्तिसे जुड़े नहीं। शंकराचार्यकी एक बात कामकी है: साधकके लिये ये गुण अभ्यास हैं, मुक्तके लिये स्वभाव।",
+    "en": "Honour and insult sting only when I take myself to be this body and this name; Rāmānuja names that mistake as their root. Others may count him on one side, says Śaṅkara, but in his own mind there are no sides. “Giving up every undertaking” means for him all but what keeps the body going; for Madhva, all that has no tie with devotion to the Lord. And Śaṅkara adds something useful: for the seeker these traits are a practice, for the freed they are nature.",
+    "facts": [
+     {
+      "fact": "Rāmānuja: honour and dishonour rest on the mistaken belief that the body is the self",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 14.25, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: others may think he favours a side but he is even; he gives up all works except what maintains the body; seekers are to cultivate these traits, which are natural in the liberated",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 14.25, tr. A. Mahadeva Sastri (Samata Books): https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
+      "check": null
+     },
+     {
+      "fact": "Madhva: giving up all undertakings means those unrelated to devotion to Viṣṇu",
+      "type": "commentary",
+      "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya on 14.25, tr. Nagesh D. Sonde: https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_324",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "14.26": [
+   {
+    "hi": "तीसरे प्रश्नका उत्तर एक शब्दमें है: भक्ति। रामानुजाचार्य कारण बताते हैं। गुण और आत्मा अलग हैं, यह सोच लेना काफी नहीं; अनादि कालके संस्कार उस समझको फिर दबा देते हैं। भगवान्‌की एकनिष्ठ शरण ही उसे टिकाती है, और तब आत्मा अपने असली, अविनाशी रूपमें जाना जाता है। शंकराचार्यके अनुसार यह भक्ति मनको बाहरसे हटाकर निरन्तर भगवान्‌में लगाना है, और वह उन्हींकी कृपासे मिलती है; उसका अन्त ब्रह्म होना है। मध्वाचार्य “ब्रह्म होने”का अर्थ ब्रह्म-जैसी समान स्थिति करते हैं।",
+    "en": "The third question is answered in one word: devotion. Rāmānuja gives the reason. To reflect that the guṇas and the self are different is not enough; impressions gathered since time without beginning push that understanding down again. Single-hearted refuge in the Lord makes it hold, and then the self is known as it truly is, deathless. For Śaṅkara this devotion is keeping the mind, drawn back from outer things, always on the Lord; it comes by his grace, and ends in being Brahman. By “becoming Brahman” Madhva understands a state of likeness.",
+    "facts": [
+     {
+      "fact": "Rāmānuja: mere reflection on the difference can be overturned by beginningless impressions; unwavering devotion and refuge in the Lord cross the guṇas, and the state of Brahman is knowing the self as it is, immortal and immutable",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 14.26, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: devotion is constant contemplation of the Lord with the mind withdrawn from outer objects; it comes by the Lord's grace and makes one fit to become Brahman",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 14.26, tr. A. Mahadeva Sastri (Samata Books): https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
+      "check": null
+     },
+     {
+      "fact": "Madhva: bhūyāya means bhāvāya, the state of being similar",
+      "type": "commentary",
+      "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya on 14.26, tr. Nagesh D. Sonde: https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_323",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "14.27": [
+   {
+    "hi": "भक्तिसे ब्रह्म कैसे मिलता है? क्योंकि ब्रह्म भगवान्‌पर ही टिका है। “ब्रह्म” शब्दपर आचार्य तीन ओर जाते हैं। शंकराचार्य: कृष्ण सबका भीतरी आत्मा हैं, और ज्ञान होनेपर वही परमात्मा जाना जाता है; आधार और ब्रह्म दो नहीं। वे यह भी मानते हैं कि भगवान् ब्रह्मकी वह शक्ति हैं जिससे वह भक्तोंपर कृपा करता है, या यहाँ ब्रह्मका अर्थ सगुण ब्रह्म हो, जिसका आधार निर्गुण है। रामानुजाचार्य: ब्रह्म-भाव है अपने शुद्ध, अविनाशी रूपमें जाना गया आत्मा; उसका, धर्मसे मिलनेवाले सनातन लक्ष्यका और आनन्दका आधार भगवान् हैं, इसलिये शरण ही उपाय है। मध्वाचार्य: ब्रह्म यहाँ श्रीलक्ष्मीजी हैं, और उनके भी आधार भगवान् विष्णु हैं।",
+    "en": "How does devotion lead to Brahman? Because Brahman itself rests on the Lord. Over the word “Brahman” the teachers go three ways. Śaṅkara: Kṛṣṇa is the inmost Self of all, and knowledge shows that same Self to be the supreme; foundation and Brahman are not two. He also allows that the Lord is the power by which Brahman shows grace to devotees, or that Brahman with attributes is meant, resting on the one without. Rāmānuja: the state of Brahman is the self known in its pure, deathless form; of that, of the eternal goal dharma leads to and of bliss, the Lord is the ground, and so refuge is the only means. Madhva: Brahman here is Śrī Lakṣmī, and Lord Viṣṇu is her foundation too.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: (1) the Lord as inner Self is the abode of the supreme Self, which knowledge reveals it to be; (2) he is the power by which Brahman, as Īśvara, shows grace to devotees, and power and its possessor are not different; (3) Brahman is the conditioned Brahman, and the unconditioned Lord is its abode",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 14.27, tr. A. Mahadeva Sastri (Samata Books): https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: the state of Brahman is the self known as immortal and immutable; “eternal dharma” here names the goal, not the practice; refuge in the Lord is the only means to it (the translation prints “ground of Matter” for brahmaṇaḥ in the verse line, while its commentary speaks of the self)",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 14.26–14.27, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
+      "check": null
+     },
+     {
+      "fact": "Madhva: “Brahman” here is Śrī Lakṣmī",
+      "type": "commentary",
+      "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya on 14.27, tr. Nagesh D. Sonde: https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_324",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "15.1": [
+   {
+    "hi": "संसारका पूरा चित्र एक उलटे पेड़में है। कठोपनिषद्‌में भी यही पेड़ है। जड़ ऊपर है, क्योंकि हम जो फैलाव देखते हैं उसका स्रोत हमारी आँखसे ऊँचा है: शंकराचार्यके अनुसार ब्रह्म, रामानुजाचार्यके अनुसार सात लोकोंके पार बैठे ब्रह्माजी। शंकराचार्य “अश्वत्थ”को यों खोलते हैं: जो कलतक भी वैसा न रहे। फिर वह अविनाशी कैसे? क्योंकि जन्मोंकी धारा कभी शुरू हुई ऐसा नहीं मिलता, और ज्ञानके बिना कटती भी नहीं। पत्ते पेड़को ढकते हैं; वेदके कर्म-वचन भी संसारको वैसे ही ढकते और बढ़ाते हैं। वेदका जाननेवाला वह है जो पत्ते नहीं, पूरे पेड़को जान ले, और जान ले कि उसे काटना है।",
+    "en": "The whole world of births is shown in one upside-down tree, the same tree as in the Kaṭha Upaniṣad. Its root is above, because the source of all this spreading lies higher than our eyes reach: Brahman, for Śaṅkara; Brahmā, seated beyond the seven worlds, for Rāmānuja. Śaṅkara opens the word aśvattha as that which will not stay the same even till tomorrow. How then is it imperishable? Because no beginning is found to the stream of births, and nothing but knowledge cuts it. Leaves cover a tree; so the Veda's words on rites cover this world and make it grow. The one who knows the Veda is the one who knows the whole tree and not its leaves alone, and knows that it is to be cut.",
+    "facts": [
+     {
+      "fact": "the eternal aśvattha with its root above and branches below",
+      "type": "scripture",
+      "source": "katha-upanishad 2.3.1",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: the root above is Brahman; aśvattha is what does not remain even till tomorrow; it is called imperishable because the chain of births has no beginning, and only knowledge cuts it; the Vedas cover saṃsāra as leaves a tree",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 15.1, tr. A. Mahadeva Sastri (Samata Books): https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: the root is Brahmā beyond the seven realms; the tree flows like a current and only perfect knowledge fells it; the Vedic prescriptions are leaves because it grows through desire-driven rites; knowing the tree shows how to cut it",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 15.1, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "15.2": [
+   {
+    "hi": "पेड़ अब पास आता है। गुण उसे पानीकी तरह सींचते हैं, और विषय उसकी कोंपलें हैं; मध्वाचार्यके अनुसार कोंपल इसलिये कि वे लुभाते हैं। एक जड़ ऊपर थी, तो ये नीचेवाली कौन-सी हैं? शंकराचार्यके अनुसार ये मनमें जमे राग-द्वेषके संस्कार हैं, जो नये कर्म करवाते हैं। मनुष्यलोक ही क्यों? क्योंकि नया कर्म यहीं होता है। रामानुजाचार्यके अनुसार मनुष्य-जन्ममें किये कर्मोंसे ही ऊपर देवता या नीचे पशु आदिका जन्म मिलता है।",
+    "en": "The tree now comes closer. The guṇas feed it like water, and sense-objects are its shoots; shoots, says Madhva, because they are so alluring. One root was above; which are these below? For Śaṅkara they are the traces of liking and disliking settled in the mind, which set new deeds going. And why the human world? Because it is here that new deeds are done. From what is done in a human birth, says Rāmānuja, come the births above, among the gods, or below, as animals and the rest.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the secondary roots are the vāsanās of attraction and aversion, which spread especially in the human world, where people can act",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 15.2, tr. A. Mahadeva Sastri (Samata Books): https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: deeds done in the human state bring rebirth either above, as celestial beings, or below",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 15.2, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
+      "check": null
+     },
+     {
+      "fact": "Madhva: sense-objects are called shoots because they allure",
+      "type": "commentary",
+      "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya on 15.2, tr. Nagesh D. Sonde: https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_328",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "15.3": [
+   {
+    "hi": "पेड़पर बैठा मनुष्य पूरे पेड़को नहीं देख पाता। शंकराचार्यके अनुसार वह सपने, मृगजल या जादूगरके रचे नगर-सा है: दीखता है, पकड़ो तो हाथ नहीं आता; इसलिये उसका आदि-अन्त भी नहीं मिलता। रामानुजाचार्यके अनुसार उसमें फँसे लोग नहीं जानते कि वह लगावसे उगा है, शरीरको आत्मा माननेसे पलता है और अनासक्तिसे समाप्त होता है। दोनोंके लिये कुल्हाड़ी एक है: विवेकसे तेज की हुई अनासक्ति। मध्वाचार्यके अनुसार काटना है विचार; जो विचार करता है, उसे संसार नहीं बाँधता।",
+    "en": "One who sits in a tree cannot see the whole of it. For Śaṅkara it is like a dream, a mirage, a city raised by a magician: it appears, but reach for it and nothing is there; so no beginning or end of it is found. In Rāmānuja's reading, those caught in it do not know that it grows from attachment, feeds on taking the body for the self, and ends with detachment. For both the axe is one: non-attachment, sharpened by discernment. For Madhva the cutting is reflection; the world does not bind one who reflects.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the tree is like a dream, a mirage or a magician's city, so its form, end and origin are not perceived; it is cut by dispassion sharpened by discrimination",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 15.3, tr. A. Mahadeva Sastri (Samata Books): https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: those caught in saṃsāra do not perceive its end (detachment), its origin (attachment to the guṇas) or its support (taking the body for the self); it is felled by the axe of non-attachment forged by right knowledge",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 15.3, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
+      "check": null
+     },
+     {
+      "fact": "Madhva: “cutting” means reflection; one who reflects is not bound",
+      "type": "commentary",
+      "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya on 15.3–15.4, tr. Nagesh D. Sonde: https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_328",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "15.4": [
+   {
+    "hi": "केवल काट देना काफी नहीं; खाली हाथ रह जाना लक्ष्य नहीं है। काटनेके बाद उसे खोजना है जहाँसे पेड़ निकला था। खोजनेका ढंग भी बताया है: “मैं शरण लेता हूँ”। शंकराचार्यके अनुसार यह सारी प्रवृत्ति उस पुरुषसे वैसे ही निकली है जैसे जादूगरसे उसकी माया। रामानुजाचार्यके अनुसार उसकी शरणसे ही अज्ञान मिटता है। मध्वाचार्य कहते हैं कि उस एक भगवान्‌के सिवा शरण लेनेयोग्य कोई है ही नहीं।",
+    "en": "To cut is not enough; being left empty-handed is not the goal. After the cutting one must look for that from which the tree came. The way of looking is given too: “I take refuge”. For Śaṅkara all this activity has come out of that Person as an illusion comes from a magician. For Rāmānuja it is refuge in him that dispels ignorance. Besides that one Lord, says Madhva, there is no one at all in whom to take refuge.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the goal is sought by taking refuge in the primal Puruṣa, from whom the tree streamed forth as illusions come from a magician",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 15.4, tr. A. Mahadeva Sastri (Samata Books): https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: taking refuge in the Primal Person dispels ignorance",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 15.4, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
+      "check": null
+     },
+     {
+      "fact": "Madhva: none but the Lord is a refuge",
+      "type": "commentary",
+      "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya on 15.4, tr. Nagesh D. Sonde: https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_329",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "15.5": [
+   {
+    "hi": "वहाँ पहुँचता कौन है? सूची पढ़िये तो हर शब्द कुछ छूटनेका नाम है: मान, मोह, आसक्ति, कामना, सुख-दुःखका झूला। जोड़नेकी बात बस एक है: मनका सदा आत्मामें रहना। पेड़की एक-एक जड़ यहीं कटती दिखायी देती है। शंकराचार्य इसे उन संन्यासियोंका चित्र मानते हैं जिनकी सब इच्छाएँ रुक चुकी हैं। श्लोक उन्हें “अमूढ” कहता है: उन्होंने कुछ नया बनाया नहीं, केवल भूल छोड़ी है।",
+    "en": "Who gets there? Read the list, and nearly every word names something let go: pride, delusion, attachment, desire, the swing of pleasure and pain. Only one thing is held to: the mind stays always with the Self. Here the roots of the tree are seen being cut one by one. Śaṅkara takes it as a picture of renunciates in whom all desire has come to rest. The verse calls them “undeluded”: they have not made something new, only given up a mistake.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: free from pride, delusion and attachment, dwelling in the Self, with desires ended, beyond the pairs of opposites; these are renunciates who have stopped all desire",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 15.5, tr. A. Mahadeva Sastri (Samata Books): https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "15.6": [
+   {
+    "hi": "सूर्य, चन्द्र और अग्नि हमारे सारे उजालेके नाम हैं। उपनिषद् भी यही कहते हैं: वहाँ सूर्य नहीं चमकता; उसीके प्रकाशसे सब चमकते हैं। रामानुजाचार्य इसे सरल करते हैं: दीपक केवल अँधेरा हटाता है, देखना तो ज्ञानसे होता है; और वह ज्ञान किसी दीपकसे नहीं दीखता। उनके अनुसार यह धाम भगवान्‌का ही वैभव है। शंकराचार्य एक शंका रखते हैं: जो कहीं जाता है वह लौटता भी है, फिर यहाँसे क्यों नहीं? उत्तर अगले श्लोकमें है।",
+    "en": "Sun, moon and fire are the names of all the light we have. The Upaniṣads say the same: the sun does not shine there; by its light all these shine. Rāmānuja makes it simple: a lamp only takes the darkness away, while the seeing is done by knowledge; and no lamp can show that knowledge. This abode, for him, is the Lord's own glory. Śaṅkara raises a doubt: whoever goes somewhere also comes back; why not from here? The answer is in the next verse.",
+    "facts": [
+     {
+      "fact": "the sun does not shine there; by its light all this shines",
+      "type": "scripture",
+      "source": "katha-upanishad 2.2.15; mundaka-upanishad 2.2.10 (the same verse, na tatra sūryo bhāti)",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: knowledge of the self illumines everything, while sun, moon and fire only remove the darkness that blocks the senses; the abode is the Lord's glory (vibhūti)",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 15.6, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: objection: all going ends in returning, since union ends in separation; how can there be no return? (answered at 15.7)",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 15.6, tr. A. Mahadeva Sastri (Samata Books): https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "15.7": [
+   {
+    "hi": "जो भगवान्‌तक पहुँचकर नहीं लौटता, वह उन्हींका था: यह श्लोकका उत्तर है। पर जिसका कोई टुकड़ा नहीं होता, उसका “अंश” कैसे? शंकराचार्य दो चित्र देते हैं: पानीमें सूर्यकी छाया, और घड़ेके भीतरका आकाश। पानी हटा, घड़ा फूटा, तो छाया सूर्यमें और भीतरका आकाश आकाशमें ही है। अंश केवल उपाधिसे दीखता है। रामानुजाचार्यके अनुसार जीव सदाके लिये भगवान्‌का अंश है। कुछ अंश मुक्त हैं; जो अनादि कर्मसे ढका है, वह मन और इन्द्रियोंको लिये शरीरोंमें घूमता है। मध्वाचार्यके अनुसार जीव भगवान्‌से अलग है; थोड़ी-सी समानताके कारण उसे अंश कहा गया, और इन्द्रियोंको भी असलमें भगवान् ही चलाते हैं।",
+    "en": "Whoever reaches the Lord and does not return was his all along: that is this verse's answer. But how can there be a “portion” of one who has no parts? Śaṅkara gives two pictures: the sun mirrored in water, and the space inside a jar. Take away the water, break the jar, and the image is back in the sun, the space within is simply space. The portion only appears, through what seems to limit it. For Rāmānuja the soul is for ever a part of the Lord. Some such parts are free; the one covered by beginningless karma goes from body to body with mind and senses. For Madhva the soul is distinct from the Lord; it is called a portion for a slight likeness to him, and it is really the Lord who moves the senses.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the jīva is a portion as the sun reflected in water or the space in a jar is; remove the water or the jar and it is one with its source; the partless Self has only an imagined portion, limited by an adjunct of ignorance",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 15.7, tr. A. Mahadeva Sastri (Samata Books): https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: the jīva is an everlasting part of the Lord; some remain free in their original state, another, enveloped by ignorance rooted in beginningless karma, is bound with the senses and mind",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 15.7, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
+      "check": null
+     },
+     {
+      "fact": "Madhva: jīvas, though distinct, are called portions because of a slight similarity; the Lord energises the senses and mind, and the jīva is not to be thought to act independently",
+      "type": "commentary",
+      "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya on 15.7, tr. Nagesh D. Sonde: https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_330",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "15.8": [
+   {
+    "hi": "मृत्युपर शरीर यहीं रह जाता है। तो साथ क्या जाता है? फूलसे हवा गुजरती है, फूल वहीं रहता है, पर सुगन्ध साथ चली जाती है। वैसे ही जीव इन्द्रियों और मनको, उनके सूक्ष्म रूपमें, लेकर चलता है। “ईश्वर” यहाँ इसी जीवको कहा है, क्योंकि वह अपने शरीरका स्वामी है। जो साथ गया वही अगले शरीरमें फिर देखने, सुनने और चाहने लगता है; इस तरह चाह मरनेसे नहीं मरती।",
+    "en": "At death the body stays behind. What then goes along? Wind passes over a flower; the flower remains, but its scent travels on. So the soul moves on with the senses and the mind in their subtle form. It is this soul that is called “lord” here, being the master of its body. What went with it begins to see, hear and want again in the next body; and so desire does not die by dying.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the jīva, lord of the aggregate of body and senses, takes the five senses and the mind with it, as wind carries scent from flowers",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 15.8, tr. A. Mahadeva Sastri (Samata Books): https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: the self, lord of the body, takes the senses and mind in subtle form, as wind carries fragrance from garlands, sandal paste or musk",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 15.8, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "15.9": [
+   {
+    "hi": "पाँच इन्द्रियाँ पाँच खिड़कियाँ हैं; खिड़की स्वयं कुछ नहीं देखती। भीतर कोई बैठा है जो मनको साथ लेकर उन्हें बाहर लगाता है और रंग, स्वर, स्वाद लेता है। मन हट जाय तो खुली आँख भी नहीं देखती। रामानुजाचार्यके अनुसार जीव इनका संचालक है। फिर भी अपनेको वह विषयोंके बीच भूला रहता है; अगला श्लोक इसीपर आता है।",
+    "en": "The five senses are five windows; a window itself sees nothing. Someone sits within who, with the mind beside him, turns them outwards and takes in colour, sound and taste. Let the mind wander, and even an open eye does not see. For Rāmānuja the soul is the one who directs them. Yet among these objects it forgets itself; the next verse turns to this.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the dweller in the body enjoys sound and other objects through each sense together with the mind",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 15.9, tr. A. Mahadeva Sastri (Samata Books): https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: the self presides over the six faculties, directs them to their objects and enjoys them",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 15.9, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "15.10": [
+   {
+    "hi": "जो सबसे पास है, वही नहीं दीखता। जीव शरीरमें रहता है, भोगता है, छोड़कर चला जाता है, और हमें बस शरीर दीखता है: चलता हुआ, खाता हुआ, फिर पड़ा हुआ। शंकराचार्यके अनुसार कारण यह है कि मन देखे और अनदेखे विषयोंकी ओर खिंचा रहता है; उन्हें यहाँ भगवान्‌का खेद सुनायी देता है। रामानुजाचार्यके अनुसार मूढ़ वह है जो शरीरको ही आत्मा मानता है; विवेककी आँखवाला आत्माको शरीरसे सर्वथा अलग देखता है।",
+    "en": "What is nearest of all goes unseen. The soul lives in the body, experiences through it, leaves it and is gone, and we notice only a body: walking, eating, then lying still. The cause, for Śaṅkara, is that the mind is always pulled towards things seen and unseen; he hears the Lord's sorrow in this verse. For Rāmānuja the deluded are those who take the body itself for the self; those with the eye of discernment see the self as wholly other than it.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the deluded do not see the self because their minds are drawn to seen and unseen objects; the Lord laments this",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 15.10, tr. A. Mahadeva Sastri (Samata Books): https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: the deluded take the body to be the self; those with discriminating knowledge see the self as wholly distinct from the body",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 15.10, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "15.11": [
+   {
+    "hi": "कोशिश दोनों करते हैं; एकको दीखता है, दूसरेको नहीं। अन्तर मेहनतका नहीं, मनकी सफाईका है। शंकराचार्यके अनुसार जिसने तप और इन्द्रिय-संयम नहीं किया, बुरा आचरण नहीं छोड़ा, वह शास्त्र पढ़कर भी नहीं देख पाता। रामानुजाचार्यके अनुसार देखनेवाले वे हैं जो भगवान्‌की शरण लेकर कर्म, ज्ञान और भक्तिके योगोंमें लगे हैं। खोजकी जगह दूर नहीं; श्लोक कहता है, वह “अपनेमें” ही है।",
+    "en": "Both make the effort; one sees and the other does not. The difference is not in how hard they try but in how clean the mind is. Without austerity and mastery of the senses, says Śaṅkara, and without giving up bad conduct, one may study scripture and still not see. For Rāmānuja those who see have taken refuge in the Lord and practise the yogas of action, knowledge and devotion. The place to look is not far off; it is, says the verse, “in themselves”.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: those whose minds are not purified by austerity and control of the senses, and who have not given up evil conduct, do not see the Self even with the help of scripture",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 15.11, tr. A. Mahadeva Sastri (Samata Books): https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: the yogīs who see have taken refuge in the Lord and practise karma-, jñāna- and bhakti-yoga",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 15.11, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
+      "check": null
+     }
+    ]
+   }
+  ]
+ },
+ "skip": {
+  "13.iti": "closing line of the chapter",
+  "14.iti": "closing line of the chapter",
+  "14.9": "repeats in one line the three ways of binding opened at 14.6–14.8",
+  "14.17": "part of the thought opened at 14.16"
+ },
+ "checked": false
+}

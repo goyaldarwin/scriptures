@@ -9,19 +9,19 @@
       "fact": "Śaṅkara: the effect-Brahman rises from the full yet does not give up its fullness, its being the supreme Self; otherness is an appearance made by ignorance through the limits of name and form; when knowledge removes it, the full alone remains",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.1.1 (bhashya/brihadaranyaka-upanishad.txt, ## 5.1.1)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the mantra has the sense of “Brahman indeed was this in the beginning; it knew itself … therefore it became all” (1.4.10)",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.1.1 (bhashya/brihadaranyaka-upanishad.txt, ## 5.1.1)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: all the descents of Mahāviṣṇu are full, and that supreme form is full; there is no higher and lower among them in place, time or power",
       "type": "commentary",
       "source": "Madhva's bhāṣya on Bṛhadāraṇyaka 5.1 (bhashya/brihadaranyaka-upanishad.txt, ## 5.1.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -35,83 +35,91 @@
       "fact": "Śaṅkara: each match rests on a likeness: dawn and the head are both chief, sky and back both high, mid-region and belly both hollow, rivers flow like veins",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.1.1 (bhashya/brihadaranyaka-upanishad.txt, ## 1.1.1)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the horse is made Prajāpati by laying on it the thought of time, worlds and gods, as an image is made Viṣṇu",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.1.1 (bhashya/brihadaranyaka-upanishad.txt, ## 1.1.1)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: Viṣṇu pervades the horse limb by limb, so all the world that rests in his limbs is said to be in the limbs of the sacrificial horse",
       "type": "commentary",
       "source": "Madhva's bhāṣya on Bṛhadāraṇyaka 1.1.1 (bhashya/brihadaranyaka-upanishad.txt, ## 1.1.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The horse is the animal of the aśvamedha sacrifice, whose sense the next section gives",
       "type": "scripture",
       "source": "brihadaranyaka-upanishad 1.2.7, with Śaṅkara’s bhāṣya on 1.1.1 (karmāṅgasya paśoḥ)",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "The aśvamedha, the horse sacrifice, was offered by kings",
+      "type": "tradition",
+      "source": "Monier-Williams, aśvamedha (tools/meanings/sanskrit_dict.py look अश्वमेध)",
+      "check": "confirmed"
      }
     ]
    }
   ],
   "1.1.2": [
    {
-    "hi": "यज्ञमें घोड़ेके आगे सोनेका और पीछे चाँदीका पात्र रखा जाता था; दोनोंका नाम “महिमा” था। शंकराचार्यके अनुसार सोना दिनकी तरह चमकता है, इसलिये आगेका पात्र दिन है; चाँदीका पात्र रात। यों घोड़ा दिन और रातके बीच खड़ा है, समयके भीतर चलते जगत्‌की तरह। देवता, गन्धर्व, असुर और मनुष्य, सब अपने-अपने नामके घोड़ेपर सवार हैं, पर ढोनेवाला एक है। मध्वाचार्यके अनुसार इन चारों नामोंसे विष्णु ही उन वाहनोंमें रहते हैं। और जहाँसे वह आया, वहीं वह बँधा भी है: समुद्र, जिसे शंकराचार्य परमात्मा भी समझते हैं।",
-    "en": "In the rite a gold cup was set before the horse and a silver one behind it; both were called “mahiman”, greatness. Gold shines like day, says Śaṅkara, so the front cup is day and the silver one night. The horse thus stands between day and night, like the world moving within time. Gods, gandharvas, asuras and men each ride a horse of their own name, yet the bearer is one. Madhva says it is Viṣṇu who dwells in those mounts under the four names. And where the horse came from, there it is also held: the sea, which Śaṅkara can take as the supreme Self.",
+    "hi": "यज्ञमें घोड़ेके आगे सोनेका और पीछे चाँदीका पात्र रखा जाता था; दोनोंका नाम “महिमा” था। शंकराचार्यके अनुसार सोना दिनकी तरह चमकता है, इसलिये आगेका पात्र दिन है; चाँदीका पात्र रात। यों घोड़ा दिन और रातके बीच खड़ा है, समयके भीतर चलते जगत्‌की तरह। देवता, गन्धर्व, असुर और मनुष्य, सबको वह अलग-अलग नामसे ढोता है: हय, वाजी, अर्वा, अश्व; पर ढोनेवाला एक है। मध्वाचार्यके अनुसार इन चारों नामोंसे विष्णु ही उन वाहनोंमें रहते हैं। और जहाँसे वह आया, वहीं वह बँधा भी है: समुद्र, जिसे शंकराचार्य परमात्मा भी समझते हैं।",
+    "en": "In the rite a gold cup was set before the horse and a silver one behind it; both were called “mahiman”, greatness. Gold shines like day, says Śaṅkara, so the front cup is day and the silver one night. The horse thus stands between day and night, like the world moving within time. Gods, gandharvas, asuras and men are carried under four names, haya, vājin, arvan and aśva; yet the bearer is one. Madhva says it is Viṣṇu who dwells in those mounts under the four names. And where the horse came from, there it is also held: the sea, which Śaṅkara can take as the supreme Self.",
     "facts": [
      {
       "fact": "Śaṅkara: a gold and a silver cup named mahiman are placed before and behind the horse; the gold is day because both shine, the silver is night",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.1.2 (bhashya/brihadaranyaka-upanishad.txt, ## 1.1.2)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the sea is the supreme Self, or else the sea known as the horse’s birthplace",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.1.2 (bhashya/brihadaranyaka-upanishad.txt, ## 1.1.2)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: Viṣṇu, named haya, vājin, arvan and aśva, dwells in the mounts of the gods, gandharvas, asuras and men, and does their work",
       "type": "commentary",
       "source": "Madhva's bhāṣya on Bṛhadāraṇyaka 1.1.2 (bhashya/brihadaranyaka-upanishad.txt, ## 1.1.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "1.2.1": [
    {
-    "hi": "“कुछ भी नहीं था”, और फिर “सब मृत्युसे ढका था”। अगर कुछ था ही नहीं, तो ढका क्या? शंकराचार्य यहीं पकड़ते हैं: यह सूना शून्य नहीं था। मिट्टीके लोंदेमें घड़ा दीखता नहीं, पर उसकी सामग्री वहीं है; वैसे ही जगत् अपने कारणमें छिपा था, नाम और रूप अभी अलग नहीं हुए थे। मृत्युका नाम भूख है, क्योंकि जिसे खाना है, वह किसीको मारता है। हर प्राणीका जीवन इसी भूखसे चलता है। शंकराचार्यके अनुसार यह मृत्यु हिरण्यगर्भ हैं; मध्वाचार्यके अनुसार प्रलयमें सबको ढक लेनेवाले परमात्मा विष्णु, और “अशनाया” वे, जो इस भोग्य जगत्‌को अपनी इच्छासे चलाते हैं। पहला काम क्या हुआ? मन बना। मनके बिना रचना नहीं होती।",
-    "en": "“There was nothing”, and then “all was covered by Death”. If there was nothing, what was covered? Śaṅkara stops exactly here: this was no empty void. In a lump of clay no pot is seen, yet the pot is there in its cause; so the world lay hidden, its names and forms not yet apart. Death is called hunger because whoever must eat kills something; every creature lives by that hunger. For Śaṅkara this Death is Hiraṇyagarbha, the first cosmic mind. For Madhva it is the supreme Viṣṇu, who covers all at the dissolution, and aśanāyā is he who leads this world, his food, by his own will. And what comes first? A mind. Without a mind nothing is made.",
+    "hi": "“कुछ भी नहीं था”, और फिर “सब मृत्युसे ढका था”। अगर कुछ था ही नहीं, तो ढका क्या? शंकराचार्य यहीं पकड़ते हैं: यह सूना शून्य नहीं था। मिट्टीके लोंदेमें घड़ा दीखता नहीं, पर अपने कारणमें वह छिपा हुआ है; वैसे ही जगत् अपने कारणमें छिपा था, नाम और रूप अभी अलग नहीं हुए थे। मृत्युका नाम भूख है, क्योंकि जिसे खाना है, वह किसीको मारता है। हर प्राणीका जीवन इसी भूखसे चलता है। शंकराचार्यके अनुसार यह मृत्यु बुद्धिरूप हिरण्यगर्भ हैं; मध्वाचार्यके अनुसार प्रलयमें सबको ढक लेनेवाले परमात्मा विष्णु, और “अशनाया” वे, जो इस भोग्य जगत्‌को अपनी इच्छासे चलाते हैं। पहला काम क्या हुआ? मन बना। मनके बिना रचना नहीं होती।",
+    "en": "“There was nothing”, and then “all was covered by Death”. If there was nothing, what was covered? Śaṅkara stops exactly here: this was no empty void. In a lump of clay no pot is seen, yet the pot is there in its cause; so the world lay hidden, its names and forms not yet apart. Death is called hunger because whoever must eat kills something; every creature lives by that hunger. For Śaṅkara this Death is Hiraṇyagarbha in his form as intellect. For Madhva it is the supreme Viṣṇu, who covers all at the dissolution, and aśanāyā is he who leads this world, his food, by his own will. And what comes first? A mind. Without a mind nothing is made.",
     "facts": [
      {
       "fact": "Śaṅkara: “nothing” means nothing marked off by name and form; it was not a void, for the text says it was covered, and both the coverer and the covered must then exist",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.2.1 (bhashya/brihadaranyaka-upanishad.txt, ## 1.2.1)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: an effect exists in its cause before it appears, as a pot in the lump of clay that hides it",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.2.1 (bhashya/brihadaranyaka-upanishad.txt, ## 1.2.1)",
-      "check": null
+      "check": "corrected",
+      "was": "the Hindi said only that the pot’s material is in the clay; Śaṅkara says the pot itself is there, hidden"
      },
      {
       "fact": "Śaṅkara: hunger is death because one who wishes to eat straightway kills creatures; Hiraṇyagarbha, in the state of intellect, is called Death",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.2.1 (bhashya/brihadaranyaka-upanishad.txt, ## 1.2.1)",
-      "check": null
+      "check": "corrected",
+      "was": "the English called Hiraṇyagarbha “the first cosmic mind”, which the bhāṣya does not say (and the mind is made only afterwards); the Hindi had no gloss"
      },
      {
       "fact": "Madhva: at the dissolution all was covered by the supreme Self; Hari is called aśanāyā because he leads (nayati) this world, which is food (aśana), by his own will",
       "type": "commentary",
       "source": "Madhva's bhāṣya on Bṛhadāraṇyaka 1.2.1 (bhashya/brihadaranyaka-upanishad.txt, ## 1.2.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -125,19 +133,19 @@
       "fact": "Śaṅkara: the waters are called arka as the cause of the fire arka, not directly",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.2.2 (bhashya/brihadaranyaka-upanishad.txt, ## 1.2.2)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: everyone tires after doing a work, and making the earth was Prajāpati’s great work; the fire that came out is Virāj, the first-born, the first embodied one",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.2.2 (bhashya/brihadaranyaka-upanishad.txt, ## 1.2.2)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: śrama said of Hari is never loss of power; it means lying down; he lay on the earth, and from his thought arose Vāyu, named Agni",
       "type": "commentary",
       "source": "Madhva's bhāṣya on Bṛhadāraṇyaka 1.2.2 (bhashya/brihadaranyaka-upanishad.txt, ## 1.2.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -151,19 +159,19 @@
       "fact": "Śaṅkara: prāṇa divided itself as fire, air and sun without destroying its own nature as Virāj; fire is understood as the third that the text leaves unsaid",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.2.3 (bhashya/brihadaranyaka-upanishad.txt, ## 1.2.3)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the altar fire is here to be seen as the horse was: the east is its head, and so on",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.2.3 (bhashya/brihadaranyaka-upanishad.txt, ## 1.2.3)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: Vāyu in his tortoise form stands in the waters of the cosmic egg, sky on his back, mid-region in his belly, earth at his chest",
       "type": "commentary",
       "source": "Madhva's bhāṣya on Bṛhadāraṇyaka 1.2.3 (bhashya/brihadaranyaka-upanishad.txt, ## 1.2.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -177,19 +185,19 @@
       "fact": "Śaṅkara: the seed was the knowledge and work of a former birth; from it Prajāpati, maker of the time called the year, was born",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.2.4 (bhashya/brihadaranyaka-upanishad.txt, ## 1.2.4)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the child cried out in fear, having natural ignorance",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.2.4 (bhashya/brihadaranyaka-upanishad.txt, ## 1.2.4)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: Viṣṇu united with the goddess Śrī, who presides over the Vedas; Brahmā was born; from his cry bhāṇ arose the goddess of speech, Sarasvatī",
       "type": "commentary",
       "source": "Madhva's bhāṣya on Bṛhadāraṇyaka 1.2.4 (bhashya/brihadaranyaka-upanishad.txt, ## 1.2.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -203,19 +211,19 @@
       "fact": "Śaṅkara: to eat the child would yield little food, as there is no crop when the seed is eaten",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.2.5 (bhashya/brihadaranyaka-upanishad.txt, ## 1.2.5)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: no single person is seen to eat everything; so the fruit means that the knower becomes the Self of all",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.2.5 (bhashya/brihadaranyaka-upanishad.txt, ## 1.2.5)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: Janārdana eats whatever Brahmā brought forth and so is named Aditi; one who worships him so becomes an eater of all according to his own fitness",
       "type": "commentary",
       "source": "Madhva's bhāṣya on Bṛhadāraṇyaka 1.2.5 (bhashya/brihadaranyaka-upanishad.txt, ## 1.2.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -229,19 +237,19 @@
       "fact": "Śaṅkara: “again” looks to a former birth, in which Prajāpati sacrificed with the aśvamedha; he came into this age with that thought",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.2.6 (bhashya/brihadaranyaka-upanishad.txt, ## 1.2.6)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the organs are glory and vigour because no one whose prāṇas have left is famous or strong",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.2.6 (bhashya/brihadaranyaka-upanishad.txt, ## 1.2.6)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: his mind was in the body as the mind of one gone far is in what is dear to him",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.2.6 (bhashya/brihadaranyaka-upanishad.txt, ## 1.2.6)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -255,19 +263,19 @@
       "fact": "Śaṅkara: Prajāpati made himself the victim, let it go unconfined and offered it after a year; another sacrificer should likewise think of himself as the horse",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.2.7 (bhashya/brihadaranyaka-upanishad.txt, ## 1.2.7)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the earthly fire is the means and the sun the fruit; they are one deity again, Death; one who knows “I myself am Death, the aśvamedha” dies once and is not born to die again",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.2.7 (bhashya/brihadaranyaka-upanishad.txt, ## 1.2.7)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: Brahmā took the form of a horse and offered it to the supreme Self; Nṛsiṃha, death even of death, becomes his Self by his grace, so death does not reach him",
       "type": "commentary",
       "source": "Madhva's bhāṣya on Bṛhadāraṇyaka 1.2.7, quoting the Mahāsaṃhitā (bhashya/brihadaranyaka-upanishad.txt, ## 1.2.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -281,19 +289,19 @@
       "fact": "Śaṅkara: the natural activity of the organs is the greater because its gain is visible; that formed by scripture is small and needs the utmost effort; so the gods are few",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.3.1 (bhashya/brihadaranyaka-upanishad.txt, ## 1.3.1)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the rise of one tendency is the defeat of the other; the gods’ victory raises one up to Prajāpati’s state, the asuras’ lowers one to the immobile, and their balance gives human birth",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.3.1 (bhashya/brihadaranyaka-upanishad.txt, ## 1.3.1)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: the daityas were many and had conquered the gods, also through Śaṅkara’s (Śiva’s) boon; the gods resolved to win by worshipping Viṣṇu in the sacrifice and by the strength of the chanter",
       "type": "commentary",
       "source": "Madhva's bhāṣya on Bṛhadāraṇyaka 1.3.1 (bhashya/brihadaranyaka-upanishad.txt, ## 1.3.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -307,19 +315,19 @@
       "fact": "Śaṅkara: the demons found their opening in the deity’s attachment to its own good speaking; the evil they joined to it is this attachment",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.3.2 (bhashya/brihadaranyaka-upanishad.txt, ## 1.3.2)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: under that evil one speaks, even unwillingly, what is unrefined, hateful or false",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.3.2 (bhashya/brihadaranyaka-upanishad.txt, ## 1.3.2)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: smell, eye, ear and mind were tried in turn and failed for the same attachment to their own special excellence",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.3.3 (bhashya/brihadaranyaka-upanishad.txt, ## 1.3.3)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -333,25 +341,25 @@
       "fact": "Śaṅkara: the chief prāṇa is untouched by the fault of attachment that gave the demons entry to speech and the rest",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.3.7 (bhashya/brihadaranyaka-upanishad.txt, ## 1.3.7)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the organs had been fire and the rest even before, their knowledge hidden by natural evil; freed of it they took up that identity",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.3.7 (bhashya/brihadaranyaka-upanishad.txt, ## 1.3.7)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the hating rival is the evil born of attachment of the senses to objects, since it hides one’s true nature",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.3.7 (bhashya/brihadaranyaka-upanishad.txt, ## 1.3.7)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: the chief Vāyu is of unbroken power, resting on the strength of Vāsudeva; the demons perished on him like a ball of dust on a diamond rock",
       "type": "commentary",
       "source": "Madhva's bhāṣya on Bṛhadāraṇyaka 1.3.7 (bhashya/brihadaranyaka-upanishad.txt, ## 1.3.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -365,13 +373,13 @@
       "fact": "Śaṅkara: as people in the world remember one who has helped them, the gods considered and found prāṇa within their own body",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.3.8 (bhashya/brihadaranyaka-upanishad.txt, ## 1.3.8)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: it belongs to no one organ in particular, and as the essence of the limbs it is the common self of body and organs",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.3.8 (bhashya/brihadaranyaka-upanishad.txt, ## 1.3.8)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -385,13 +393,13 @@
       "fact": "Śaṅkara: the doubt that prāṇa might be impure by contact with speech and the rest is answered by its name: death, the evil of attachment, is far from it though near, for it does not cling",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.3.9 (bhashya/brihadaranyaka-upanishad.txt, ## 1.3.9)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: upāsana is approaching in mind the form of the deity as scripture makes it known and dwelling on it, without any worldly thought between, until one identifies with it as one now does with the ordinary self",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.3.9 (bhashya/brihadaranyaka-upanishad.txt, ## 1.3.9)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -405,19 +413,19 @@
       "fact": "Śaṅkara: the quarters are counted by the bounds of people who have Vedic knowledge; the country of those opposed to it is called their end",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.3.10 (bhashya/brihadaranyaka-upanishad.txt, ## 1.3.10)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: one should not mix, by talk or sight, with those people, nor go to their country, for evil dwells there",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.3.10 (bhashya/brihadaranyaka-upanishad.txt, ## 1.3.10)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the evil is born of attachment in the contact of senses and objects, urged by natural ignorance; by it everyone dies, so it is death",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.3.10 (bhashya/brihadaranyaka-upanishad.txt, ## 1.3.10)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -431,19 +439,19 @@
       "fact": "Prāṇa carried speech, smell, eye, ear and mind beyond death; they became fire, air, sun, quarters and moon; so it carries the knower",
       "type": "scripture",
       "source": "brihadaranyaka-upanishad 1.3.11–1.3.16",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the evil that is death is what limits the organs to one body; beyond it prāṇa brought each to its unlimited divine form",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.3.11 (bhashya/brihadaranyaka-upanishad.txt, ## 1.3.11)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: speech had been fire even before, but bound by death within the body it did not shine as it does now",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.3.12 (bhashya/brihadaranyaka-upanishad.txt, ## 1.3.12)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -457,7 +465,7 @@
       "fact": "Śaṅkara: prāṇa’s eating is only for its own staying in the body, so the evil born of attachment to excellence, found in speech and the rest, does not arise in it",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.3.17 (bhashya/brihadaranyaka-upanishad.txt, ## 1.3.17)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -471,13 +479,13 @@
       "fact": "Śaṅkara: speech and the rest have no independent connection with food; seated round prāṇa with its leave, they are satisfied by what prāṇa eats",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.3.18 (bhashya/brihadaranyaka-upanishad.txt, ## 1.3.18)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: his kinsmen gather round the knower as the organs round prāṇa, and he feeds and leads them",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.3.18 (bhashya/brihadaranyaka-upanishad.txt, ## 1.3.18)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -491,39 +499,51 @@
       "fact": "Śaṅkara: from whatever limb prāṇa departs, that limb dries up; so prāṇa is the self of body and organs, and is to be meditated on, setting speech and the rest aside",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.3.19 (bhashya/brihadaranyaka-upanishad.txt, ## 1.3.19)",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "The others live on when the eye has gone, as the blind do; when prāṇa is about to go, they say they cannot live without it",
+      "type": "scripture",
+      "source": "brihadaranyaka-upanishad 6.1.9, 6.1.13",
+      "check": "confirmed"
      }
     ]
    }
   ],
   "1.3.20": [
    {
-    "hi": "यहाँसे प्राणको एकके बाद एक बड़े नाम मिलते हैं: बृहस्पति, ब्रह्मणस्पति, साम, उद्गीथ। बृहस्पति देवताओंके गुरु माने जाते हैं; यहाँ अर्थ शब्दसे निकलता है: “बृहती” वाणी है, “पति” उसका स्वामी। शंकराचार्यके अनुसार ये नाम क्रमसे ऋचा, यजुः, साम और उद्गीथको लेते हैं; सबका आत्मा प्राण है, क्योंकि साँसके बिना कोई मन्त्र बोला नहीं जा सकता। जिस वेदको हम पवित्र शब्द मानते हैं, वह बोलनेवालेकी साँसपर टिका है। मध्वाचार्यके अनुसार वाणी सरस्वती हैं और उनके पति वायुदेव।",
-    "en": "From here prāṇa receives one great name after another: Bṛhaspati, Brahmaṇaspati, sāman, udgītha. Bṛhaspati is known as the teacher of the gods; here the sense is drawn from the word: bṛhatī is speech, pati its lord. In Śaṅkara's account the names take up in turn the Ṛk, the Yajus, the Sāman and the udgītha; prāṇa is the self of them all, since without breath no mantra can be spoken. The Veda we honour as sacred word rests on the breath of the one who utters it. For Madhva, speech is Sarasvatī and her lord is the god Vāyu.",
+    "hi": "यहाँसे प्राणको एकके बाद एक बड़े नाम मिलते हैं: बृहस्पति, ब्रह्मणस्पति, साम, उद्गीथ। बृहस्पति देवताओंके पुरोहित माने जाते हैं; यहाँ अर्थ शब्दसे निकलता है: “बृहती” वाणी है, “पति” उसका स्वामी। उद्गीथमें “उत्” प्राण है, जो सबको थामे है, और “गीथा” गान, यानी वाणी। शंकराचार्यके अनुसार ये नाम क्रमसे ऋचा, यजुः, साम और उद्गीथको लेते हैं; सबका आत्मा प्राण है, क्योंकि साँसके बिना कोई मन्त्र बोला नहीं जा सकता। जिस वेदको हम पवित्र शब्द मानते हैं, वह बोलनेवालेकी साँसपर टिका है। मध्वाचार्यके अनुसार वाणी सरस्वती हैं और उनके पति वायुदेव।",
+    "en": "From here prāṇa receives one great name after another: Bṛhaspati, Brahmaṇaspati, sāman, udgītha. Bṛhaspati is known as the priest of the gods; here the sense is drawn from the word: bṛhatī is speech, pati its lord. In udgītha, ut is prāṇa, which holds everything up, and gīthā is song, that is, speech. In Śaṅkara's account the names take up in turn the Ṛk, the Yajus, the Sāman and the udgītha; prāṇa is the self of them all, since without breath no mantra can be spoken. The Veda we honour as sacred word rests on the breath of the one who utters it. For Madhva, speech is Sarasvatī and her lord is the god Vāyu.",
     "facts": [
      {
       "fact": "Śaṅkara: prāṇa is lord of speech, the Ṛk, since it produces it and guards it; one without breath has no power to utter a word",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.3.20 (bhashya/brihadaranyaka-upanishad.txt, ## 1.3.20)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: brahman here is the Yajus, so the sequence is Ṛk, Yajus, Sāman, udgītha",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.3.21 (bhashya/brihadaranyaka-upanishad.txt, ## 1.3.21)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Prāṇa is the udgītha too: ut is prāṇa, which holds all up, and gīthā is speech",
       "type": "scripture",
       "source": "brihadaranyaka-upanishad 1.3.23",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: speech, bṛhatī and brahman, is Sarasvatī; her lord is Vāyu",
       "type": "commentary",
       "source": "Madhva's bhāṣya on Bṛhadāraṇyaka 1.3.20–1.3.21 (bhashya/brihadaranyaka-upanishad.txt, ## 1.3.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "Bṛhaspati is the priest (purohita) of the gods",
+      "type": "tradition",
+      "source": "Monier-Williams, bṛhaspati (tools/meanings/sanskrit_dict.py look बृहस्पति)",
+      "check": "confirmed"
      }
     ]
    }
@@ -537,13 +557,13 @@
       "fact": "Śaṅkara: prāṇa is equal to the bodies of insect, mosquito and elephant in being complete in each, as cowhood is in each cow, not by having their size, nor by shrinking and spreading like lamplight in a pot or a mansion",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.3.22 (bhashya/brihadaranyaka-upanishad.txt, ## 1.3.22)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: sāman is sā (speech) and ama (prāṇa); the song is only a whole of tones that prāṇa produces",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.3.22 (bhashya/brihadaranyaka-upanishad.txt, ## 1.3.22)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -557,13 +577,13 @@
       "fact": "Śaṅkara: Brahmadatta swore that his head should fall if he spoke falsely; this shows the firmness of conviction to be had in this knowledge",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.3.24 (bhashya/brihadaranyaka-upanishad.txt, ## 1.3.24)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the “king” is the Soma he was drinking at the sacrifice",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.3.24 (bhashya/brihadaranyaka-upanishad.txt, ## 1.3.24)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -577,19 +597,19 @@
       "fact": "Śaṅkara: svara is sweetness of the throat; it does not come by wishing alone, so cleaning the teeth, drinking oil and the like are to be done",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.3.25 (bhashya/brihadaranyaka-upanishad.txt, ## 1.3.25)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the “gold” is also good tone, but the one that belongs to correct sounding by the rules (lākṣaṇika)",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.3.26 (bhashya/brihadaranyaka-upanishad.txt, ## 1.3.26)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: this second tone is more inward than the first",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.3.28 (bhashya/brihadaranyaka-upanishad.txt, ## 1.3.28)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -603,13 +623,19 @@
       "fact": "Śaṅkara: speech is a name for the places such as the root of the tongue, resting on which prāṇa becomes song",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.3.27 (bhashya/brihadaranyaka-upanishad.txt, ## 1.3.27)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the view that it rests on food is not blamed, so one may meditate on either as the support",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.3.27 (bhashya/brihadaranyaka-upanishad.txt, ## 1.3.27)",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: food, changed into the form of the body, is where prāṇa rests",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.3.17 (bhashya/brihadaranyaka-upanishad.txt, ## 1.3.17)",
+      "check": "confirmed"
      }
     ]
    }
@@ -623,25 +649,25 @@
       "fact": "Śaṅkara: abhyāroha is the recitation by which one who knows climbs to his divine self; it is recited by the sacrificer",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.3.28 (bhashya/brihadaranyaka-upanishad.txt, ## 1.3.28)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: asat is natural action and knowledge, which lead downward, sat those taught by scripture; darkness is ignorance, light knowledge; the third mantra gives the joined sense of the first two",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.3.28 (bhashya/brihadaranyaka-upanishad.txt, ## 1.3.28)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: one does not long for what one already is, as a man in the village does not wish, like one in the forest, to reach the village",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.3.28 (bhashya/brihadaranyaka-upanishad.txt, ## 1.3.28)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: the three are prayers to Viṣṇu; asat is sorrow, sat bliss; darkness is ignorance, light knowledge; in the third, death is dying itself",
       "type": "commentary",
       "source": "Madhva's bhāṣya on Bṛhadāraṇyaka 1.3.28, quoting the Mahāsaṃhitā (bhashya/brihadaranyaka-upanishad.txt, ## 1.3.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -655,39 +681,45 @@
       "fact": "Śaṅkara: this self is Virāj, the first embodied being, the product of Vedic meditation and rites; he is puruṣa because he burnt attachment and ignorance before the other aspirants",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.4.1, in Swāmī Mādhavānanda's English translation: https://www.wisdomlib.org/hinduism/book/the-brihadaranyaka-upanishad/d/doc117939.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the burning is not literal harm: the weaker in meditation fail to reach that state first, like runners in a race",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.4.1, in Swāmī Mādhavānanda's English translation: https://www.wisdomlib.org/hinduism/book/the-brihadaranyaka-upanishad/d/doc117939.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: before all this was Nārāyaṇa alone with Śrī; then Brahmā, puruṣavidha since he is like the Puruṣa, Viṣṇu; he said “I am”, thinking of himself as not to be given up (aheya)",
       "type": "commentary",
       "source": "Madhva's bhāṣya on Bṛhadāraṇyaka 1.4.1 (bhashya/brihadaranyaka-upanishad.txt, ## 1.4.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "1.4.2": [
    {
-    "hi": "अकेलेका डर हम सब जानते हैं। प्रजापति भी डरे, पर भागे नहीं; उन्होंने डरको सामने रखकर पूछा: यहाँ मेरे सिवा कोई है ही नहीं, तो किससे? और डर चला गया। किसीने उसे हटाया नहीं; देख लेनेसे ही वह गिर गया। “भय दूसरेसे होता है”, यह वचन पूरे वेदान्तकी कुंजी है। शंकराचार्यके अनुसार डर मिट जानेके झूठे खयालसे उठा था, और वह “दूसरा” भी अज्ञानसे ही दीखता है; एक आत्माको जाना, तो डर किसका? मध्वाचार्यके अनुसार भय बराबरवाले, विरोधी या बड़ेसे होता है। ब्रह्माजीके ऊपर केवल विष्णु थे, जिनके वे अत्यन्त प्रिय हैं; इसलिये डरनेका कोई कारण न था।",
-    "en": "We all know the fear of being alone. Prajāpati too was afraid, but he did not run; he put the fear before him and asked: there is no one here but me, so of whom? And it was gone. Nobody drove it away; it fell once it was looked at. “Fear comes from a second” is a key to the whole of Vedānta. The fear, says Śaṅkara, rose from a false idea that he would perish, and that “second” too is only seen through ignorance; with one Self known, who is there to fear? For Madhva, fear comes from an equal, an enemy or one greater. Above Brahmā there was only Viṣṇu, to whom he is most dear, so there was no cause to fear.",
+    "hi": "अकेलेका डर हम सब जानते हैं। प्रजापति भी डरे, पर भागे नहीं; उन्होंने डरको सामने रखकर पूछा: यहाँ मेरे सिवा कोई है ही नहीं, तो किससे? और डर चला गया। किसीने उसे हटाया नहीं; देख लेनेसे ही वह गिर गया। “भय दूसरेसे ही होता है।” तैत्तिरीय उपनिषद् भी यही कहती है: जो ब्रह्ममें थोड़ा-सा भी भेद करता है, उसे भय होता है। शंकराचार्यके अनुसार डर मिट जानेके झूठे खयालसे उठा था, और वह “दूसरा” भी अज्ञानसे ही दीखता है; एक आत्माको जाना, तो डर किसका? मध्वाचार्यके अनुसार भय बराबरवाले, विरोधी या बड़ेसे होता है। ब्रह्माजीके ऊपर केवल विष्णु थे, जिनके वे अत्यन्त प्रिय हैं; इसलिये डरनेका कोई कारण न था।",
+    "en": "We all know the fear of being alone. Prajāpati too was afraid, but he did not run; he put the fear before him and asked: there is no one here but me, so of whom? And it was gone. Nobody drove it away; it fell once it was looked at. “It is from a second that fear arises.” The Taittirīya Upaniṣad says the same: whoever makes even the least difference in Brahman has fear. The fear, says Śaṅkara, rose from a false idea that he would perish, and that “second” too is only seen through ignorance; with one Self known, who is there to fear? For Madhva, fear comes from an equal, an enemy or one greater. Above Brahmā there was only Viṣṇu, to whom he is most dear, so there was no cause to fear.",
     "facts": [
      {
       "fact": "Śaṅkara: Virāj feared through a false notion of his own extinction; right knowledge of the Self removed it; the second from which fear comes is projected by ignorance",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.4.2, in Swāmī Mādhavānanda's English translation: https://www.wisdomlib.org/hinduism/book/the-brihadaranyaka-upanishad/d/doc117939.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: fear arises from an equal, an opponent or one greater; all others were yet to be created by Brahmā and under his power, and he is very dear to Viṣṇu",
       "type": "commentary",
       "source": "Madhva's bhāṣya on Bṛhadāraṇyaka 1.4.2 (bhashya/brihadaranyaka-upanishad.txt, ## 1.4.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "When one makes in Brahman even the least difference, there is fear for him",
+      "type": "scripture",
+      "source": "taittiriya-upanishad 2.7.1",
+      "check": "confirmed"
      }
     ]
    }
@@ -707,5 +739,6 @@
   "1.3.23": "prāṇa’s names (1.3.20–1.3.23), opened at 1.3.20",
   "1.3.26": "the gold of the sāman, its tone, opened at 1.3.25"
  },
- "checked": false
+ "checked": true,
+ "applied": true
 }

@@ -9,19 +9,19 @@
       "fact": "Śaṅkara: first mouthful with the first foot of the Gāyatrī, the first honey verse and the first world-call, the second and third likewise, and the rest at the end; it is to be measured so that four mouthfuls finish it",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.3.6 (bhashya/brihadaranyaka-upanishad.txt, ## 6.3.6)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The honey verses are Ṛgveda 1.90.6–8",
       "type": "scripture",
       "source": "Ṛgveda 1.90.6–8 (Griffith's translation): https://sacred-texts.com/hin/rigveda/rv01090.htm",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "He says “May I indeed become all this”, lies down behind the fire, worships the sun at dawn and recites the line of teachers",
       "type": "scripture",
       "source": "brihadaranyaka-upanishad 6.3.6",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -35,33 +35,33 @@
       "fact": "Śaṅkara: the mantha came down from Uddālaka through one teacher after another to Satyakāma; the saying about the stump is praise of the rite, whose fruit is certain",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.3.7–12 (bhashya/brihadaranyaka-upanishad.txt, ## 6.3.7)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Uddālaka, Yājñavalkya, Madhuka Paiṅgya, Cūla Bhāgavitti, Jānaki Āyasthūṇa and Satyakāma each say the same words",
       "type": "scripture",
       "source": "brihadaranyaka-upanishad 6.3.7–6.3.12",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Uddālaka Āruṇi questioned Yājñavalkya on the thread and the inner ruler, and fell silent",
       "type": "scripture",
       "source": "brihadaranyaka-upanishad 3.7.1, 3.7.23",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "6.3.12": [
    {
-    "hi": "हर गुरुने एक शिष्यको बताया था; सत्यकाम अपने सब शिष्योंको बताते हैं। फिर भी एक रोक रहती है: केवल पुत्र या शिष्यको। शंकराचार्यके अनुसार विद्या पानेके छः द्वार माने गये हैं, पर इसके लिये दो ही खुले रखे गये। जिस कर्मसे इतनी शक्तिकी आशा हो, वह उसीको दिया जाता है जिसे देनेवाला भलीभाँति जानता है।",
-    "en": "Each teacher had told one pupil; Satyakāma tells all of his. Even so, one limit stays: only to a son or a pupil. There are held to be six gateways by which knowledge is gained, says Śaṅkara, and only two are left open for this. A rite from which so much power is hoped is given only to someone the giver knows well.",
+    "hi": "हर गुरुने एक शिष्यको बताया था; सत्यकाम अपने सब शिष्योंको बताते हैं। फिर भी एक रोक रहती है: केवल पुत्र या शिष्यको। शंकराचार्यके अनुसार विद्या पानेके छः द्वार माने गये हैं, पर इसके लिये दो ही खुले रखे गये। पुत्र और शिष्य, ये ही दो हैं जिन्हें देनेवालेने स्वयं सिखाया है।",
+    "en": "Each teacher had told one pupil; Satyakāma tells all of his. Even so, one limit stays: only to a son or a pupil. There are held to be six gateways by which knowledge is gained, says Śaṅkara, and only two are left open for this. A son and a pupil are the two whom the giver has taught himself.",
     "facts": [
      {
       "fact": "Śaṅkara: Satyakāma told it to many pupils; of the six gateways to knowledge only two, the son and the pupil, are allowed for this one",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.3.7–12 (bhashya/brihadaranyaka-upanishad.txt, ## 6.3.12)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -75,73 +75,87 @@
       "fact": "Śaṅkara: the ten village grains must be taken; beyond these all herbs and fruits as one is able, leaving out what is unfit for sacrifice",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.3.13 (bhashya/brihadaranyaka-upanishad.txt, ## 6.3.13)",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "Ladle, bowl, fuel and the two stirring-rods are of udumbara wood; the ten grains, from rice and barley to khalakula, are steeped in curd, honey and ghee",
+      "type": "scripture",
+      "source": "brihadaranyaka-upanishad 6.3.13",
+      "check": "confirmed"
      }
     ]
    }
   ],
   "6.4.1": [
    {
-    "hi": "अब सन्तानकी बात शुरू होती है, और शुरू होती है पृथ्वीसे। पृथ्वी, जल, पौधे, फूल, फल, मनुष्य, बीज: हर कड़ी पिछलीका निचोड़ है। तो बीज तुच्छ नहीं, सारे संसारका सार है। शंकराचार्यके अनुसार इस भागका प्रश्न है: पुत्र कैसे जन्मे कि अपने लिये भी अच्छा हो और पिताके लिये भी? और इसे वही करे जो प्राणको जानता है और मन्थ-कर्म कर चुका है। मध्वाचार्यके अनुसार इस विधिसे, विष्णुमें मन लगाये माता-पितासे जन्मा बालक प्रायः स्वर्ग और मोक्षके योग्य होता है।",
-    "en": "The subject is now the birth of a child, and it begins with the earth. Earth, water, plant, flower, fruit, man, seed: each link is the pressed-out best of the one before. So the seed is no mean thing; it is the essence of the whole world. The question of this section, for Śaṅkara, is how a son may be born so as to be a good both to himself and to his father. It is for one who knows prāṇa and has performed the mantha. Madhva says that a child born in this way, of parents whose minds rest on Viṣṇu, is as a rule fit for heaven and for liberation.",
+    "hi": "अब सन्तानकी बात शुरू होती है, और शुरू होती है पृथ्वीसे। पृथ्वी, जल, पौधे, फूल, फल, मनुष्य, बीज: हर कड़ी पिछलीका निचोड़ है। तो बीज तुच्छ नहीं, सारे संसारका सार है। शंकराचार्यके अनुसार इस भागका प्रश्न है: पुत्र कैसे जन्मे कि वह अपने और पिता, दोनोंके लिये उत्तम लोक पाये? और इसे वही करे जो प्राणको जानता है और मन्थ-कर्म कर चुका है। मध्वाचार्यके अनुसार इस विधिसे, विष्णुमें मन लगाये माता-पितासे जन्मा बालक प्रायः स्वर्ग और मोक्षके योग्य होता है।",
+    "en": "The subject is now the birth of a child, and it begins with the earth. Earth, water, plant, flower, fruit, man, seed: each link is the pressed-out best of the one before. So the seed is no mean thing; it is the essence of the whole world. The question of this section, for Śaṅkara, is how a son may be born who will win good worlds both for himself and for his father. It is for one who knows prāṇa and has performed the mantha. Madhva says that a child born in this way, of parents whose minds rest on Viṣṇu, is as a rule fit for heaven and for liberation.",
     "facts": [
      {
       "fact": "Śaṅkara: the section is begun to bring about a son whose birth and qualities win the worlds for himself and his father; it is for one who sees prāṇa and has done the mantha rite",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.4.1 (bhashya/brihadaranyaka-upanishad.txt, ## 6.4.1)",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary had only “a good to himself and to his father”; Śaṅkara's word is lokya, winning worlds"
      },
      {
       "fact": "Śaṅkara: the chain praises the seed as the finest essence of plants and the rest",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.4.1 (bhashya/brihadaranyaka-upanishad.txt, ## 6.4.1)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: a son born by the rule of this Upaniṣad is mostly fit for heaven and liberation, if the minds of his parents do not go elsewhere than to Viṣṇu",
       "type": "commentary",
       "source": "Madhva's Bṛhadāraṇyaka-bhāṣya, “anenopaniṣaduktavidhānena jātaḥ putraḥ …” and the verses quoted there (bhashya/brihadaranyaka-upanishad.txt, ## 6.2.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "6.4.2": [
    {
-    "hi": "जो सबका सार है, वह रखा कहाँ जाय? प्रजापति इसी सोचमें स्त्रीको रचते हैं, और उसे “प्रतिष्ठा” कहते हैं, यानी दृढ़ आधार। सृष्टि टिकती है तो उसीपर। मनुष्य जो करता है, वह प्रजापतिके पहले कामको दोहराना है। शंकराचार्य यहाँसे सोमयज्ञकी तुलना शुरू होती देखते हैं: दम्पतिका मिलन भी एक यज्ञ है, भोगकी वस्तु नहीं।",
-    "en": "Where is the essence of all things to be placed? Pondering this, Prajāpati creates woman, and calls her pratiṣṭhā, firm ground. If creation stands, it stands on her. What human beings do here repeats what Prajāpati did first. Śaṅkara sees a comparison with the soma sacrifice begin at this point: the union of husband and wife, too, is looked on as a sacrifice and not as mere pleasure.",
+    "hi": "जो सबका सार है, वह रखा कहाँ जाय? प्रजापति इसी सोचमें स्त्रीको रचते हैं, और उसे “प्रतिष्ठा” कहते हैं, यानी दृढ़ आधार। सृष्टि टिकती है तो उसीपर। मनुष्य जो करता है, वह प्रजापतिके पहले कामको दोहराना है। शंकराचार्य यहाँसे वाजपेय नामके सोमयज्ञकी तुलना शुरू होती देखते हैं: दम्पतिका मिलन भी एक यज्ञके रूपमें देखा गया है।",
+    "en": "Where is the essence of all things to be placed? Pondering this, Prajāpati creates woman, and calls her pratiṣṭhā, firm ground. If creation stands, it stands on her. What human beings do here repeats what Prajāpati did first. Śaṅkara sees a comparison with the Vājapeya, a soma sacrifice, begin at this point: the union of husband and wife, too, is looked on as a sacrifice.",
     "facts": [
      {
       "fact": "Śaṅkara: since the seed is the essence of all beings, the creator considered what would be a fit ground for it and created woman; creatures follow what the best has done",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.4.2 (bhashya/brihadaranyaka-upanishad.txt, ## 6.4.2)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: here the likeness to the Vājapeya sacrifice is set out",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.4.2 (bhashya/brihadaranyaka-upanishad.txt, ## 6.4.2)",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary added “not as mere pleasure”, which Śaṅkara does not say here"
      }
     ]
    }
   ],
   "6.4.3": [
    {
-    "hi": "स्त्रीके शरीरको यहाँ यज्ञकी वेदी कहा गया है; उसके अंग सोमयज्ञकी पवित्र वस्तुओंके नाम पाते हैं। ऐसी जगहके सामने मन आदरसे ही खड़ा हो सकता है। शंकराचार्य यही निकालते हैं कि इस कर्मसे घृणा नहीं करनी चाहिये; जो इसे यज्ञ जानकर करे, उसका फल वाजपेय-जैसे बड़े यज्ञके बराबर कहकर सराहा गया है। पुण्य एकसे दूसरेके पास खिंच जाता है, यह उस समयका विश्वास था। उसके पीछे चेतावनी यह है कि बिना समझके, केवल चाहसे किया हुआ मिलन मनुष्यको खाली करता है।",
-    "en": "A woman's body is called here the altar of a sacrifice, and its parts are given the names of the holy things of the soma rite. Before such a place the mind can only stand in reverence. Śaṅkara draws just this from it: there should be no disgust at this act. Done with the knowledge that it is a sacrifice, its fruit is praised as equal to that of a great rite, the Vājapeya. That merit can be drawn from one person to another was a belief of those times. Behind it stands a warning: union without understanding, out of desire alone, leaves one empty.",
+    "hi": "स्त्रीके शरीरको यहाँ यज्ञकी वेदी कहा गया है; उसके अंग सोमयज्ञकी पवित्र वस्तुओंके नाम पाते हैं। जिसे ऐसे नाम मिले, वह तुच्छ नहीं है। शंकराचार्य कहते हैं कि इस कर्मसे घृणा नहीं करनी चाहिये; जो इसे यज्ञ जानकर करे, उसका फल वाजपेय-जैसे बड़े यज्ञके बराबर कहकर सराहा गया है। पुण्य एकसे दूसरेके पास खिंच जाता है, यह उस समयका विश्वास था। उसके पीछे चेतावनी यह है कि बिना समझके, केवल चाहसे किया हुआ मिलन मनुष्यको खाली करता है।",
+    "en": "A woman's body is called here the altar of a sacrifice, and its parts are given the names of the holy things of the soma rite. What is given such names is nothing low. There should be no disgust at this act, says Śaṅkara. Done with the knowledge that it is a sacrifice, its fruit is praised as equal to that of a great rite, the Vājapeya. That merit can be drawn from one person to another was a belief of those times. Behind it stands a warning: union without understanding, out of desire alone, leaves one empty.",
     "facts": [
      {
       "fact": "Śaṅkara: the fruit of the act for one who knows is praised as being as great as the world won by the Vājapeya; therefore one should feel no disgust",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.4.3 (bhashya/brihadaranyaka-upanishad.txt, ## 6.4.3)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: one who does not know the likeness to the Vājapeya loses his merit to the women; he who knows draws theirs",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.4.3 (bhashya/brihadaranyaka-upanishad.txt, ## 6.4.3)",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "The altar, the sacred grass, the hide, the fire and the boards of the soma-press are named in a woman's body",
+      "type": "scripture",
+      "source": "brihadaranyaka-upanishad 6.4.3",
+      "check": "confirmed"
      }
     ]
    }
@@ -155,13 +169,13 @@
       "fact": "Śaṅkara: “brāhmaṇāyana” are those who live on their birth alone; not knowing, attached to the act, they fall from the other world",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.4.4 (bhashya/brihadaranyaka-upanishad.txt, ## 6.4.4)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Uddālaka Āruṇi, Nāka Maudgalya and Kumārahārita say the same",
       "type": "scripture",
       "source": "brihadaranyaka-upanishad 6.4.4",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -175,13 +189,13 @@
       "fact": "Śaṅkara: having done the mantha he waits in continence for his wife's season; if meanwhile the seed is lost, asleep or awake, he touches it or recites over it",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.4.4 (bhashya/brihadaranyaka-upanishad.txt, ## 6.4.4); Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.4.5 (bhashya/brihadaranyaka-upanishad.txt, ## 6.4.5)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The mantra asks that virility, brightness and good fortune return",
       "type": "scripture",
       "source": "brihadaranyaka-upanishad 6.4.5",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -195,27 +209,40 @@
       "fact": "Śaṅkara: the wife who has put off her soiled clothes is śrī among women; after her three nights, when she has bathed, he goes to her and invites her: today we two are to beget a son",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.4.6 (bhashya/brihadaranyaka-upanishad.txt, ## 6.4.6)",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "Seeing his reflection in water he says: in me be brightness, virility, fame, wealth, merit",
+      "type": "scripture",
+      "source": "brihadaranyaka-upanishad 6.4.6",
+      "check": "confirmed"
      }
     ]
    }
   ],
   "6.4.7": [
    {
-    "hi": "यह मन्त्र आज पढ़नेमें कठिन लगता है। पत्नी न माने तो पहले उसे गहनों आदिसे मनानेको कहा गया है, और फिर भी न माने तो मारने और शापका डर दिखानेकी भी छूट दी गयी है। शंकराचार्य भी इसे इसी सीधे अर्थमें लेते हैं। यह उस समाजकी बात है जो पतिको पत्नीपर ऐसा अधिकार देता था और सन्तानको धर्मका काम मानता था। मन्त्र स्वयं बताता है कि इस रास्तेका अन्त क्या है: यश मिलता नहीं, छिन जाता है। अगला मन्त्र दूसरा चित्र रखता है।",
-    "en": "This verse is hard to read today. If the wife does not consent, the husband is told first to win her with ornaments and the like; if she still refuses, he is even allowed to strike her and frighten her with a curse. Śaṅkara takes it in this same plain sense. It comes from a society that gave a husband such power over his wife and held the begetting of children to be a sacred duty. The verse itself shows where this road ends: glory is not gained on it but taken away. The next verse sets another picture beside it.",
+    "hi": "यह मन्त्र आज पढ़नेमें कठिन लगता है। पत्नी न माने तो पहले उसे उपहारोंसे मनानेको कहा गया है; फिर भी न माने तो पतिको उसे मारकर बलपूर्वक वशमें करनेकी भी छूट दी गयी है, और मन्त्र उसका यश छीन लेता है। शंकराचार्य भी इसे इसी सीधे अर्थमें लेते हैं और शापका डर भी जोड़ते हैं, जिससे वह बाँझ और अभागिन कहलाती है। यह उस समाजकी बात है जो पतिको पत्नीपर ऐसा अधिकार देता था, और मानता था कि यह लोक पुत्रसे ही जीता जाता है। अगला मन्त्र इसके सामने वह मिलन रखता है जिसमें पत्नीकी भी इच्छा है।",
+    "en": "This verse is hard to read today. If the wife does not consent, the husband is told first to win her with gifts; if she still refuses, he is even allowed to strike her and overcome her by force, and the mantra takes her glory from her. Śaṅkara reads it in this same plain sense, and adds the threat of a curse, by which she comes to be called barren and ill-fated. It comes from a society that gave a husband such power over his wife, and held that this world is won by a son alone. Against it the next verse sets the union in which the wife too is willing.",
     "facts": [
      {
       "fact": "Śaṅkara: he should win her over with ornaments; if she still refuses he may strike her with a stick or the hand, announcing that he will curse her; by that curse she becomes known as barren and unfortunate, without glory",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.4.7 (bhashya/brihadaranyaka-upanishad.txt, ## 6.4.7)",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "Where she is taken by force the result named is loss of glory; where she is willing both become glorious",
+      "fact": "If she still refuses he may beat her and prevail over her, and she becomes without glory; where she is willing both become glorious",
       "type": "scripture",
       "source": "brihadaranyaka-upanishad 6.4.7, 6.4.8",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary turned the loss of glory into a warning to the husband; in the verse it is the wife who is left without glory"
+     },
+     {
+      "fact": "This world of men can be won by a son alone",
+      "type": "scripture",
+      "source": "brihadaranyaka-upanishad 1.5.16",
+      "check": "confirmed"
      }
     ]
    }
@@ -229,7 +256,7 @@
       "fact": "When she is willing he says “I place glory in you”, and both become glorious; Śaṅkara: when she is in accord with her husband",
       "type": "scripture",
       "source": "brihadaranyaka-upanishad 6.4.8; Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.4.8 (bhashya/brihadaranyaka-upanishad.txt, ## 6.4.8)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -243,13 +270,13 @@
       "fact": "Śaṅkara: “she of whom he wishes” is his own wife, that she may love him",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.4.9 (bhashya/brihadaranyaka-upanishad.txt, ## 6.4.9)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The mantra: from every limb you come into being, from the heart you are born; make her mad for me as one pierced by a poisoned arrow",
       "type": "scripture",
       "source": "brihadaranyaka-upanishad 6.4.9",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -263,59 +290,79 @@
       "fact": "Śaṅkara: for no conception he first breathes out and then draws in, with the mantra of taking back; she does not become pregnant",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.4.10 (bhashya/brihadaranyaka-upanishad.txt, ## 6.4.10)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: for conception the order is reversed, first drawing in, then breathing out, with the mantra of placing",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.4.11 (bhashya/brihadaranyaka-upanishad.txt, ## 6.4.11)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "6.4.12": [
    {
-    "hi": "यह बदलेका कर्म है। कच्चा घड़ा, उलटे बिछाये सरकंडे: मंगलके यज्ञमें जो सीधा होता है, यहाँ सब उलटा है, क्योंकि काम भी उलटा है। पत्नीको पतिकी “अग्नि” कहा गया है, और परायेने उसमें आहुति डाली है; इसलिये उसके प्राण, सन्तान, पुण्य और आशाएँ छीननेकी बात है। ऐसे शाप-कर्मपर तब विश्वास था। पर मन्त्र जिस बातपर पहुँचता है, वह चेतावनी है: दूसरेकी पत्नीपर बुरी दृष्टि मत डालो। शंकराचार्यके अनुसार हँसी-मजाकतक नहीं, आगेकी तो बात ही क्या।",
-    "en": "This is a rite of revenge. An unbaked pot, reeds laid the wrong way: whatever is done straight in a rite of blessing is turned round here, because the purpose too is turned round. The wife is called the husband's “fire”, and a stranger has made an offering in it; so his breath, his children, his merit and his hopes are to be taken from him. People then believed in such curses. But the verse arrives at a warning: do not look with desire on another man's wife. Not even in jest, says Śaṅkara, let alone more.",
+    "hi": "यह बदलेका कर्म है। कच्चा घड़ा, उलटे बिछाये सरकंडे: मंगलके यज्ञमें जो सीधा होता है, यहाँ सब उलटा है, क्योंकि काम भी उलटा है। पत्नीको पतिकी “अग्नि” कहा गया है, और परायेने उसमें आहुति डाली है; इसलिये उसके प्राण, सन्तान, पुण्य और आशाएँ छीननेकी बात है। ऐसे शाप-कर्मपर तब विश्वास था। अन्तमें एक चेतावनी है: जो वेदज्ञ यह जानता है, उसकी पत्नीसे छेड़छाड़की इच्छा भी न करो, क्योंकि वह शत्रु बन जाता है। शंकराचार्यके अनुसार हँसी-मजाकतक नहीं, आगेकी तो बात ही क्या।",
+    "en": "This is a rite of revenge. An unbaked pot, reeds laid the wrong way: whatever is done straight in a rite of blessing is turned round here, because the purpose too is turned round. The wife is called the husband's “fire”, and a stranger has made an offering in it; so his breath, his children, his merit and his hopes are to be taken from him. People then believed in such curses. It ends in a warning: seek no dalliance with the wife of a Vedic scholar who knows this, for he becomes an enemy. Not even a joke, says Śaṅkara, let alone more.",
     "facts": [
      {
       "fact": "Śaṅkara: the rite is for one who hates his wife's lover and means to work harm on him; everything in it is done in reverse order",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.4.12 (bhashya/brihadaranyaka-upanishad.txt, ## 6.4.12)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: one should not even joke with the wife of a learned man who knows this, much less go further, for he becomes an enemy",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.4.12 (bhashya/brihadaranyaka-upanishad.txt, ## 6.4.12)",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary made the warning one about any man's wife; the verse and Śaṅkara speak of the wife of a śrotriya who knows this rite"
+     },
+     {
+      "fact": "The lover has “made an offering in my kindled fire”; his breaths, sons and cattle, sacrifices and good works, hope and expectation are taken from him",
+      "type": "scripture",
+      "source": "brihadaranyaka-upanishad 6.4.12",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Woman is spoken of as a fire in which the seed is offered",
+      "type": "scripture",
+      "source": "brihadaranyaka-upanishad 6.2.13",
+      "check": "confirmed"
      }
     ]
    }
   ],
   "6.4.13": [
    {
-    "hi": "उस समय मासिक दिनोंमें पत्नीके लिये तीन रातका व्रत था। पीनेके बर्तनका अलग नियम था, और शूद्रोंका उसे छूना मना था। यह उस युगके शौच और वर्णके नियम हैं, और मन्त्र इन्हें वैसे ही कहता है। तीन रातोंके बाद स्नान, नये वस्त्र, और पतिके साथ उसका पहला काम: उस धानको कूटना जिससे आगेका भात बनेगा। शंकराचार्यके अनुसार यह बात पिछले “श्री” वाले मन्त्रसे पहलेकी है।",
-    "en": "In those days a wife kept a vow of three nights during her monthly course. There was a rule about the vessel she drank from, and Śūdras were not to touch her. These are that age's rules of purity and of class, and the verse states them as they stood. Then come the bath, new clothes, and her first task in the rite: pounding the rice from which the meal to follow will be cooked. In order, says Śaṅkara, this belongs before the earlier verse that calls her śrī.",
+    "hi": "उस समय मासिक दिनोंमें पत्नीके लिये तीन रातका व्रत था। पीनेके बर्तनका अलग नियम था, और शूद्रोंका उसे छूना मना था। यह उस युगके शौच और वर्णके नियम हैं, और मन्त्र इन्हें वैसे ही कहता है। तीन रातोंके बाद स्नान, नये वस्त्र, और पतिके साथ उसका पहला काम: उस धानको कूटना जिसके चावल आगेकी आहुतिके लिये पकेंगे। शंकराचार्यके अनुसार यह बात पिछले “श्री” वाले मन्त्रसे पहलेकी है।",
+    "en": "In those days a wife kept a vow of three nights during her monthly course. There was a rule about the vessel she drank from, and Śūdras were not to touch her. These are that age's rules of purity and of class, and the verse states them as they stood. Then come the bath, new clothes, and her first task in the rite: pounding the rice that will be cooked for the offering to come. In order, says Śaṅkara, this belongs before the earlier verse that calls her śrī.",
     "facts": [
      {
       "fact": "Śaṅkara: this passage is to be read before “she is śrī among women”",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.4.13 (bhashya/brihadaranyaka-upanishad.txt, ## 6.4.13)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: at the end of the three-night observance she bathes and puts on new clothes, and is set to pound the rice",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.4.13 (bhashya/brihadaranyaka-upanishad.txt, ## 6.4.13)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the morning offering is cooked from the rice she has pounded",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.4.19 (bhashya/brihadaranyaka-upanishad.txt, ## 6.4.19)",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary spoke of the meal to follow; Śaṅkara says it of the rice of the morning offering"
+     },
+     {
+      "fact": "For three days there is a rule about the bronze vessel, and no Śūdra man or woman is to touch her",
+      "type": "scripture",
+      "source": "brihadaranyaka-upanishad 6.4.13",
+      "check": "confirmed"
      }
     ]
    }
@@ -329,19 +376,19 @@
       "fact": "The three wishes: fair, one Veda, rice in milk; tawny, two Vedas, rice with curd; dark with reddish eyes, three Vedas, rice in water; both parents eat it with ghee",
       "type": "scripture",
       "source": "brihadaranyaka-upanishad 6.4.14–6.4.16",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the full span of life is a hundred years",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.4.14 (bhashya/brihadaranyaka-upanishad.txt, ## 6.4.14)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the rice in water is the ordinary plain rice",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.4.16 (bhashya/brihadaranyaka-upanishad.txt, ## 6.4.16)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -355,25 +402,25 @@
       "fact": "The text has paṇḍitā for the daughter and paṇḍita for the son",
       "type": "language",
       "source": "brihadaranyaka-upanishad 6.4.17, 6.4.18",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: her learning is in household matters only, as she has no right to the Veda",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.4.17 (bhashya/brihadaranyaka-upanishad.txt, ## 6.4.17)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Gārgī questions Yājñavalkya in the assembly",
       "type": "scripture",
       "source": "brihadaranyaka-upanishad 3.6.1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Maitreyī asks for what makes one immortal, not for wealth",
       "type": "scripture",
       "source": "brihadaranyaka-upanishad 2.4.3",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -387,165 +434,172 @@
       "fact": "Śaṅkara: one who goes into assemblies is bold, since learning is mentioned separately; his speech is refined and full of meaning, pleasant to hear",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.4.18 (bhashya/brihadaranyaka-upanishad.txt, ## 6.4.18)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the rice is mixed with meat, and the meat is that of a bull able to sire or of one older",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.4.18 (bhashya/brihadaranyaka-upanishad.txt, ## 6.4.18)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Digests and Purāṇas (the Smṛticandrikā, Aparārka's quotations, the Nāradīya and others) list the killing of a cow in sacrifice among acts forbidden in the Kali age",
       "type": "history",
       "source": "P.V. Kane, History of Dharmaśāstra, vol. III, ch. XXXIV, Kalivarjya: https://vishvasa.github.io/kalpAntaram/dharmaH/nibandhaH/en/kANe/history/v3/3_sadAchAra/34_Kalivarjya",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "6.4.19": [
    {
-    "hi": "सन्तानका आरम्भ रातसे नहीं, सबेरेके एक छोटे यज्ञसे होता है। पकाये हुए चावलकी आहुति अग्निको, अनुमतिको और सविताको दी जाती है; अनुमति “सम्मति” की देवी हैं। बचा हुआ अन्न पति-पत्नी दोनों खाते हैं। फिर जल छिड़ककर गन्धर्व विश्वावसुसे कहा जाता है कि वह चला जाय। ऋग्वेदके विवाह-सूक्तमें भी उसे यही कहकर विदा किया जाता है: इसका अब पति है, तुम किसी और कन्याको खोजो।",
-    "en": "The making of a child begins not at night but with a small sacrifice in the morning. Cooked rice is offered to Agni, to Anumati and to Savitṛ; Anumati is the goddess of assent. What is left is eaten by husband and wife both. Then with sprinkled water the gandharva Viśvāvasu is told to leave. In the Ṛgveda's marriage hymn he is sent away with the same words: she has a husband now, go and look for another maiden.",
+    "hi": "सन्तानका आरम्भ रातसे नहीं, सबेरेके एक छोटे यज्ञसे होता है। पकाये हुए चावलकी आहुति अग्निको, अनुमतिको और सविताको दी जाती है; अनुमति “सम्मति” की देवी हैं। बचा हुआ अन्न पति-पत्नी दोनों खाते हैं। फिर जल छिड़ककर गन्धर्व विश्वावसुसे कहा जाता है कि वह चला जाय। ऋग्वेदके विवाह-सूक्तमें भी उसे लगभग यही कहकर विदा किया जाता है: इसका अब पति है, तुम किसी और कन्याको खोजो।",
+    "en": "The making of a child begins not at night but with a small sacrifice in the morning. Cooked rice is offered to Agni, to Anumati and to Savitṛ; Anumati is the goddess of assent. What is left is eaten by husband and wife both. Then with sprinkled water the gandharva Viśvāvasu is told to leave. In the Ṛgveda's marriage hymn he is sent away in much the same words: she has a husband now, go and look for another maiden.",
     "facts": [
      {
       "fact": "Śaṅkara: early in the morning he cooks the pounded rice by the sthālīpāka rule, offers portions of it, eats what is left and gives the rest to his wife",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.4.19 (bhashya/brihadaranyaka-upanishad.txt, ## 6.4.19)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Anumati: assent, personified as a goddess",
       "type": "language",
       "source": "Monier-Williams, under anumati",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "In Sūryā's bridal hymn Viśvāvasu is told to go, since this maiden has a husband, and to seek another",
       "type": "scripture",
       "source": "Ṛgveda 10.85.21–22 (Griffith's translation): https://sacred-texts.com/hin/rigveda/rv10085.htm",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "6.4.20": [
    {
-    "hi": "पति जो कहता है, वह जोड़ियोंकी कविता है: प्राण और वाणी, गान और ऋचा, आकाश और धरती। “साम” शब्द ही “सा” और “अम” से बना बताया गया है; यानी दोनों मिलें तभी गीत बनता है। छान्दोग्यके अनुसार साम ऋचापर टिककर ही गाया जाता है। कोई एक दूसरेका स्वामी नहीं कहलाता; दोनों मिलकर एक पूरी चीज बनाते हैं। “आओ” में बुलावा है, और बार-बार “साथ” में साझेदारी।",
+    "hi": "पति जो कहता है, वह जोड़ियोंकी कविता है: प्राण और वाणी, गान और ऋचा, द्युलोक और पृथ्वी। “साम” शब्द ही “सा” और “अम” से बना बताया गया है; यानी दोनों मिलें तभी गीत बनता है। छान्दोग्यके अनुसार साम ऋचापर टिककर ही गाया जाता है। कोई एक दूसरेका स्वामी नहीं कहलाता; दोनों मिलकर एक पूरी चीज बनाते हैं। “आओ” में बुलावा है, और बार-बार “साथ” में साझेदारी।",
     "en": "What the husband says is a poem of pairs: breath and speech, chant and verse, heaven and earth. The very word sāman is explained as made of sā and ama; only when the two meet is there a song. The chant, says the Chāndogya, is sung resting on the verse. Neither is called the master of the other; together they make one whole thing. In “come” there is an invitation, and in the repeated “together” a sharing.",
     "facts": [
      {
       "fact": "Speech is sā and prāṇa is ama; from the two together the sāman has its name",
       "type": "scripture",
       "source": "brihadaranyaka-upanishad 1.3.22",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The sāman is sung resting upon the ṛk",
       "type": "scripture",
       "source": "chandogya-upanishad 1.6.1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: he approaches her with this mantra at the time of lying down, after the meal of the kind they have chosen",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.4.20 (bhashya/brihadaranyaka-upanishad.txt, ## 6.4.20)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "6.4.21": [
    {
-    "hi": "इस घड़ीको अकेले दो मनुष्योंका काम नहीं माना गया। हर चरणपर एक देवता बुलाया जाता है: विष्णु गर्भको तैयार करें, त्वष्टा रूप गढ़ें, प्रजापति सींचें, धाता उसे टिकायें; फिर सिनीवाली और अश्विनीकुमार। ये ऋचाएँ ऋग्वेदके उस छोटे सूक्तकी हैं जो सन्तानके लिये ही है। माता-पिता बीज देते हैं; रूप और जीवन देनेवाला कोई और है, यही इस प्रार्थनाका भाव है।",
-    "en": "This hour is not taken to be the work of two people alone. At each step a god is called: may Viṣṇu make the womb ready, Tvaṣṭṛ shape the form, Prajāpati pour in, Dhātṛ hold it firm; then Sinīvālī and the Aśvins. The verses belong to a short hymn of the Ṛgveda that is itself a prayer for a child. The parents give the seed; form and life are given by another. That is the thought of the prayer.",
+    "hi": "इस घड़ीको अकेले दो मनुष्योंका काम नहीं माना गया। हर चरणपर एक देवता बुलाया जाता है: विष्णु गर्भको तैयार करें, त्वष्टा रूप गढ़ें, प्रजापति सींचें, धाता गर्भको स्थापित करें; फिर सिनीवाली और अश्विनीकुमार। ये ऋचाएँ ऋग्वेदके उस छोटे सूक्तकी हैं जो सन्तानके लिये ही है। माता-पिता बीज देते हैं; रूप और जीवन देनेवाला कोई और है, यही इस प्रार्थनाका भाव है।",
+    "en": "This hour is not taken to be the work of two people alone. At each step a god is called: may Viṣṇu make the womb ready, Tvaṣṭṛ shape the form, Prajāpati pour in, Dhātṛ set the child in its place; then Sinīvālī and the Aśvins. The verses belong to a short hymn of the Ṛgveda that is itself a prayer for a child. The parents give the seed; form and life are given by another. That is the thought of the prayer.",
     "facts": [
      {
       "fact": "The verses to Viṣṇu, Tvaṣṭṛ, Prajāpati, Dhātṛ, Sinīvālī and the Aśvins are Ṛgveda 10.184.1–2",
       "type": "scripture",
       "source": "Ṛgveda 10.184.1–2 (Griffith's translation): https://sacred-texts.com/hin/rigveda/rv10184.htm",
-      "check": null
-     },
-     {
-      "fact": "Śaṅkara: he strokes her from the head downward, once with each mantra",
-      "type": "commentary",
-      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.4.21 (bhashya/brihadaranyaka-upanishad.txt, ## 6.4.21)",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary had Dhātṛ holding the embryo firm; the verse asks him to place it"
      }
     ]
    }
   ],
   "6.4.22": [
    {
-    "hi": "आग लकड़ीके भीतर छिपी रहती है और मथनेसे निकलती है; बच्चा भी ऐसे ही गर्भमें आता है। फिर चित्र बड़ा होता जाता है: पृथ्वीके गर्भमें आग, आकाशके गर्भमें इन्द्र, दिशाओंके गर्भमें वायु। एक घरमें होनेवाला जन्म उसी क्रमका हिस्सा है जिससे संसार भरा है। शंकराचार्यके अनुसार अन्तमें पत्नीका नाम लिया जाता है; यह प्रार्थना किसी एक, नामवाली माँके लिये है।",
+    "hi": "आग लकड़ीके भीतर छिपी रहती है और मथनेसे निकलती है; बच्चा भी ऐसे ही गर्भमें आता है। फिर चित्र बड़ा होता जाता है: पृथ्वीके गर्भमें आग, द्युलोकके गर्भमें इन्द्र, दिशाओंके गर्भमें वायु। एक घरमें होनेवाला जन्म उसी क्रमका हिस्सा है जिससे संसार भरा है। शंकराचार्यके अनुसार अन्तमें पत्नीका नाम लिया जाता है; यह प्रार्थना किसी एक, नामवाली माँके लिये है।",
     "en": "Fire lies hidden in wood and comes out when the sticks are churned; so too a child comes in the womb. Then the picture grows: fire in the womb of the earth, Indra in the womb of heaven, wind in the womb of the quarters. A birth in one house is part of the same order that fills the world. At the end the wife's name is spoken, says Śaṅkara; the prayer is for one mother, who has a name.",
     "facts": [
      {
       "fact": "The verse of the golden fire-sticks and the tenth month is Ṛgveda 10.184.3",
       "type": "scripture",
       "source": "Ṛgveda 10.184.3 (Griffith's translation): https://sacred-texts.com/hin/rigveda/rv10184.htm",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: at the end he takes her name, in the place of “so-and-so”",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.4.22 (bhashya/brihadaranyaka-upanishad.txt, ## 6.4.22)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "6.4.23": [
    {
-    "hi": "अब प्रसवकी घड़ी है। शंकराचार्यके अनुसार यह जल और यह मन्त्र इसलिये हैं कि जन्म सुखसे हो। चित्र कोमल है: कमलोंका ताल हवासे जैसे हिलता है, वैसे ही धीरेसे शिशु हिले और बाहर आये। ये पंक्तियाँ ऋग्वेदके एक सूक्तसे मिलती हैं, जहाँ जीती माँसे जीते बच्चेके सकुशल आनेकी प्रार्थना है। फिर इन्द्रसे कहा जाता है कि बाड़ा खोल दो। माँका डर और घरकी आशा, दोनों इस छोटी प्रार्थनामें हैं।",
-    "en": "The hour of birth has come. The water and the mantra, says Śaṅkara, are for an easy delivery. The picture is a gentle one: as the wind stirs a pond of lotuses, so may the child stir and come out. The lines are close to those of a hymn in the Ṛgveda which prays that the child may come living and unharmed from a living mother. Then Indra is asked to open the pen. A mother's fear and a household's hope are both in this short prayer.",
+    "hi": "अब प्रसवकी घड़ी है। शंकराचार्यके अनुसार यह जल और यह मन्त्र इसलिये हैं कि जन्म सुखसे हो। चित्र कोमल है: कमलोंका ताल हवासे जैसे हिलता है, वैसे ही धीरेसे शिशु हिले और बाहर आये। ये पंक्तियाँ ऋग्वेदके एक सूक्तसे मिलती हैं, जहाँ जीती माँसे जीते बच्चेके सकुशल आनेकी प्रार्थना है। फिर एक बाड़ेका चित्र है, अर्गला और घेरेवाला; इन्द्रसे कहा जाता है कि वे शिशुको वहाँसे बाहर निकालें। माँका डर और घरकी आशा, दोनों इस छोटी प्रार्थनामें हैं।",
+    "en": "The hour of birth has come. The water and the mantra, says Śaṅkara, are for an easy delivery. The picture is a gentle one: as the wind stirs a pond of lotuses, so may the child stir and come out. The lines are close to those of a hymn in the Ṛgveda which prays that the child may come living and unharmed from a living mother. Then comes the picture of a pen with its bolt and its fence, and Indra is asked to bring the child out of it. A mother's fear and a household's hope are both in this short prayer.",
     "facts": [
      {
       "fact": "Śaṅkara: he sprinkles her at the time of birth for an easy delivery",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.4.23 (bhashya/brihadaranyaka-upanishad.txt, ## 6.4.23)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Ṛgveda 5.78.7–9 has the wind on the lotus pond, the child coming with the afterbirth, and the prayer that it come living and unharmed from its living mother",
       "type": "scripture",
       "source": "Ṛgveda 5.78.7–9 (Griffith's translation): https://sacred-texts.com/hin/rigveda/rv05078.htm",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "The pen of Indra, with its bolt and fence; Indra is asked to drive it out together with the child and the afterbirth",
+      "type": "scripture",
+      "source": "brihadaranyaka-upanishad 6.4.23",
+      "check": "confirmed"
      }
     ]
    }
   ],
   "6.4.24": [
    {
-    "hi": "बच्चा आ गया। पिता उसे गोदमें लेता है और पहली आहुति देता है। वह माँगता है कि इस बच्चेमें घर बढ़े और वंश न टूटे। फिर वह कहता है, मेरे प्राण मैं मनसे तुममें रखता हूँ; पिताका जीवन अब आगे यहीं चलेगा। आखिरमें वह क्षमा-सी माँगता है: मुझसे जो ज्यादा या कम हुआ हो, अग्नि उसे ठीक कर दें। शंकराचार्य इसे जातकर्म कहते हैं, यानी जन्मके समयका संस्कार।",
-    "en": "The child has come. The father takes him in his lap and makes the first offering. He asks that the house may thrive in this child and the line not be broken. Then he says: my own breaths I place in you, with my mind. From now on the father's life will go forward here. At the end he almost asks pardon: whatever I did too much or too little, may Agni set right. Śaṅkara calls this the jātakarma, the rite at birth.",
+    "hi": "बच्चा आ गया। पिता उसे गोदमें लेता है और दही-घीकी आहुति देता है। वह माँगता है कि इस बच्चेमें घर बढ़े और वंश न टूटे। फिर वह कहता है, मेरे प्राण मैं मनसे तुममें रखता हूँ; पिताका जीवन अब आगे यहीं चलेगा। आखिरमें वह क्षमा-सी माँगता है: मुझसे जो ज्यादा या कम हुआ हो, अग्नि उसे ठीक कर दें। शंकराचार्य इसे जातकर्म कहते हैं, यानी जन्मके समयका संस्कार।",
+    "en": "The child has come. The father takes him in his lap and makes an offering of curds and ghee. He asks that the house may thrive in this child and the line not be broken. Then he says: my own breaths I place in you, with my mind. From now on the father's life will go forward here. At the end he almost asks pardon: whatever I did too much or too little, may Agni set right. Śaṅkara calls this the jātakarma, the rite at birth.",
     "facts": [
      {
       "fact": "Śaṅkara: now the birth rite (jātakarma); with the son in his lap he offers curds and ghee in portions, with these mantras",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.4.24 (bhashya/brihadaranyaka-upanishad.txt, ## 6.4.24)",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "He prays to thrive in this son and that the line be not broken, offers his own prāṇas in the child with his mind, and asks Agni to set right what was too much or too little",
+      "type": "scripture",
+      "source": "brihadaranyaka-upanishad 6.4.24",
+      "check": "confirmed"
      }
     ]
    }
   ],
   "6.4.25": [
    {
-    "hi": "संसारमें आये बच्चेके कानमें पहला शब्द पड़ता है: “वाक्”, यानी वाणी। तीन बार। जो आगे बोलेगा, पढ़ेगा, मन्त्र सीखेगा, उसे वाणीका परिचय सबसे पहले दिया जाता है। फिर सोनेसे दही, मधु और घीका पहला स्वाद, और उसके साथ पृथ्वी, अन्तरिक्ष और स्वर्ग: तीनों लोक तुममें रखता हूँ। छोटे-से शिशुको खाली नहीं माना गया; उसमें सारा संसार समा सकता है।",
-    "en": "The first word to reach the child's ear in this world is vāk, speech, said three times. To one who will speak and study and learn the mantras, speech is introduced before all else. Then comes a first taste of curd, honey and ghee, given with gold, and with it earth, mid-space and heaven: I place the three worlds in you. The tiny child is not thought of as small; there is room in him for the whole world.",
+    "hi": "नये जन्मे बच्चेके कानमें पिता तीन बार कहता है: “वाक्”, यानी वाणी। जो आगे बोलेगा, पढ़ेगा, मन्त्र सीखेगा, उसके कानमें पहले वाणीका नाम रखा जाता है। फिर सोनेसे दही, मधु और घीका पहला स्वाद, और उसके साथ पृथ्वी, अन्तरिक्ष और स्वर्ग: तीनों लोक तुममें रखता हूँ। छोटे-से शिशुको खाली नहीं माना गया; उसमें सारा संसार समा सकता है।",
+    "en": "Into the ear of the newborn child the father says three times: vāk, speech. One who will speak and study and learn the mantras is first given the name of speech. Then comes a first taste of curd, honey and ghee, given with gold, and with it earth, mid-space and heaven: I place the three worlds in you. The tiny child is not thought of as small; there is room in him for the whole world.",
     "facts": [
      {
       "fact": "Śaṅkara: putting his own mouth to the child's right ear he says “speech, speech” three times; then he feeds him with gold, with one mantra each time",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.4.25 (bhashya/brihadaranyaka-upanishad.txt, ## 6.4.25)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Bhūḥ, bhuvaḥ and svaḥ stand for earth, the mid-space and heaven",
       "type": "scripture",
       "source": "brihadaranyaka-upanishad 6.3.3, 6.4.25",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -559,7 +613,7 @@
       "fact": "Śaṅkara: he names him “You are Veda”; Veda is his secret name",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.4.26 (bhashya/brihadaranyaka-upanishad.txt, ## 6.4.26)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -573,53 +627,54 @@
       "fact": "The verse “yas te stanaḥ” is Ṛgveda 1.164.49, addressed to Sarasvatī",
       "type": "scripture",
       "source": "Ṛgveda 1.164.49 (Griffith's translation): https://sacred-texts.com/hin/rigveda/rv01164.htm",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: he gives the child from his own lap to the mother and puts him to the breast with this mantra",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.4.27 (bhashya/brihadaranyaka-upanishad.txt, ## 6.4.27)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "6.4.28": [
    {
-    "hi": "अन्तमें पिता माँसे बोलता है, और शब्द आदरके हैं: तुम इला हो, मित्र और वरुणकी पुत्री; वीर स्त्रीने वीरको जन्म दिया। फिर बच्चेके लिये एक अनोखी आशीष है: तुम पितासे, पितामहसे भी आगे निकल गये। इस पूरे कर्मकी यही इच्छा थी; पिता हारना चाहता है, अपने बेटेसे। शंकराचार्यके अनुसार ऐसी सन्तान सम्पत्ति, यश और ब्रह्मतेजकी चोटीपर पहुँची कही जाती है, और जिसके घर वह जन्मे, उसकी भी वैसी ही प्रशंसा होती है।",
-    "en": "At the end the father speaks to the mother, and his words honour her: you are Ilā, daughter of Mitra and Varuṇa; a heroic woman has borne a hero. Then comes a striking blessing for the child: you have gone beyond your father, beyond your grandfather too. This is what the whole rite was longing for; here is a father who wants to be outdone, by his own son. Such a child, says Śaṅkara, is praised as having reached the summit of prosperity, fame and sacred lustre, and the man to whom he is born is praised in the same way.",
+    "hi": "अन्तमें पिता माँसे बोलता है, और शब्द आदरके हैं: तुम इला हो, मित्र और वरुणकी पुत्री; वीर स्त्रीने वीरको जन्म दिया। फिर बताया गया है कि ऐसे पुत्रसे लोग क्या कहते हैं: तुम पितासे, पितामहसे भी आगे निकल गये। इस पूरे कर्मकी यही इच्छा थी; पिता हारना चाहता है, अपने बेटेसे। शंकराचार्यके अनुसार ऐसी सन्तान सम्पत्ति, यश और ब्रह्मतेजकी चोटीपर पहुँची कही जाती है, और जिसके घर वह जन्मे, उसकी भी वैसी ही प्रशंसा होती है।",
+    "en": "At the end the father speaks to the mother, and his words honour her: you are Ilā, daughter of Mitra and Varuṇa; a heroic woman has borne a hero. Then we are told what people say to such a son: you have gone beyond your father, beyond your grandfather too. This is what the whole rite was longing for; here is a father who wants to be outdone, by his own son. Such a child, says Śaṅkara, is praised as having reached the summit of prosperity, fame and sacred lustre, and the man to whom he is born is praised in the same way.",
     "facts": [
      {
       "fact": "Śaṅkara: a son born by this rule surpasses father and grandfather and is praised as having reached the highest point in prosperity, fame and the lustre of Brahman; the brāhmaṇa who knows this and to whom he is born is praised likewise",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.4.28 (bhashya/brihadaranyaka-upanishad.txt, ## 6.4.28)",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary made “you have gone beyond your father” the father's blessing; the verse gives it as what people say"
      },
      {
       "fact": "The mother is addressed as Ilā, daughter of Mitra and Varuṇa, who has borne a hero",
       "type": "scripture",
       "source": "brihadaranyaka-upanishad 6.4.28",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "6.5.1": [
    {
-    "hi": "अब आचार्योंकी परम्परा, जो चार मन्त्रोंतक चलती है। इससे पहलेकी दो सूचियोंसे यह अलग है: यहाँ गुरु अपनी माताओंके नामसे पुकारे गये हैं, पौतिमाषीका पुत्र, कात्यायनीका पुत्र, गौतमीका पुत्र। इन स्त्रियोंके बारेमें हम और कुछ नहीं जानते, पर पूरी विद्या उनके नामोंपर चलकर आती है। अभी-अभी बताया गया था कि अच्छी सन्तान कैसे जन्मती है; परम्परा माताको धन्यवाद-सी लगती है। सूची बताती है कि यह ज्ञान किसी एकका नहीं; हर एकने लिया और आगे दिया।",
-    "en": "Now the line of teachers, which runs through four verses. It differs from the two lists before it: here the teachers are called by their mothers' names, the son of Pautimāṣī, the son of Kātyāyanī, the son of Gautamī. The text tells us nothing more of these women, yet the whole teaching comes down along their names. It has just been told how a good child is born; the list reads almost like thanks to the mothers. And it shows that this knowledge belongs to no one person: each received it and passed it on.",
+    "hi": "अब आचार्योंकी परम्परा, जो चार मन्त्रोंतक चलती है। इससे पहलेकी दो सूचियोंसे यह अलग है: यहाँ गुरु अपनी माताओंके नामसे पुकारे गये हैं, पौतिमाषीका पुत्र, कात्यायनीका पुत्र, गौतमीका पुत्र। सूची इन स्त्रियोंके केवल नाम देती है, पर पूरी विद्या उनके नामोंपर चलकर आती है। अभी-अभी बताया गया था कि अच्छी सन्तान कैसे जन्मती है; परम्परा माताको धन्यवाद-सी लगती है। सूची बताती है कि यह ज्ञान किसी एकका नहीं; हर एकने लिया और आगे दिया।",
+    "en": "Now the line of teachers, which runs through four verses. It differs from the two lists before it: here the teachers are called by their mothers' names, the son of Pautimāṣī, the son of Kātyāyanī, the son of Gautamī. The list gives only the names of these women, yet the whole teaching comes down along their names. It has just been told how a good child is born; the list reads almost like thanks to the mothers. And it shows that this knowledge belongs to no one person: each received it and passed it on.",
     "facts": [
      {
       "fact": "Śaṅkara: this is the line of the whole teaching; since the woman is foremost here and it has been told how a son of merit is born, the teachers are named through the women",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.5.1–4 (bhashya/brihadaranyaka-upanishad.txt, ## 6.5.1)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The two earlier lists, at 2.6 and 4.6, do not go by the mothers' names in this way",
       "type": "scripture",
       "source": "brihadaranyaka-upanishad 2.6.1–2.6.3, 4.6.1–4.6.3",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -633,13 +688,13 @@
       "fact": "The line rises through Yājñavalkya, Uddālaka, Aruṇa and the Kaśyapas to Vāc, Ambhiṇī and Āditya; the white Yajus formulas come from Āditya and are made known by Yājñavalkya",
       "type": "scripture",
       "source": "brihadaranyaka-upanishad 6.5.3",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The sun, pleased by Yājñavalkya's praise, appeared in the form of a horse and gave him Yajus formulas no one else had",
       "type": "scripture",
       "source": "bhagavata-purana 12.6.73",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -653,13 +708,13 @@
       "fact": "Śaṅkara: Brahman, called the teaching (pravacana), eternal, without beginning or end, self-existent, has come to us through the succession from Prajāpati; salutation to it, and to the teachers who follow it",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.5.1–4 (bhashya/brihadaranyaka-upanishad.txt, ## 6.5.4)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: Viṣṇu is supreme, the Lord of all lords; he is called the self-existent Brahman, and to him is the salutation",
       "type": "commentary",
       "source": "Madhva's Bṛhadāraṇyaka-bhāṣya, closing verses, “eteṣāṃ paramo viṣṇur netā … svayambhubrahmasañjño ’sau” (bhashya/brihadaranyaka-upanishad.txt, ## 6.5.4, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -675,5 +730,6 @@
   "6.4.16": "part of the row of three wishes opened at 6.4.14",
   "6.5.2": "part of the line of teachers opened at 6.5.1"
  },
- "checked": false
+ "checked": true,
+ "applied": true
 }

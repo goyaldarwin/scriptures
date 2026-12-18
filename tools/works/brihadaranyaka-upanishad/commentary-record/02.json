@@ -9,19 +9,19 @@
       "fact": "The body is one half of oneself, like half of a split pea, and the space is filled by the wife",
       "type": "scripture",
       "source": "brihadaranyaka-upanishad 1.4.3",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: he divided the body, from which came husband and wife, while he remained the same Virāj",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.4.3, in Swāmī Mādhavānanda's English translation: https://www.wisdomlib.org/hinduism/book/the-brihadaranyaka-upanishad/d/doc117939.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: Brahmā divided his body, as large as himself and Sarasvatī together; so the two have one happiness, like the halves of a vessel",
       "type": "commentary",
       "source": "Madhva's bhāṣya on Bṛhadāraṇyaka 1.4.3 (bhashya/brihadaranyaka-upanishad.txt, ## 1.4.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -35,59 +35,61 @@
       "fact": "Śaṅkara: she thought the union wrong and hid in other species; the past actions of the creatures to be produced impelled the same thought in them again and again",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.4.4, in Swāmī Mādhavānanda's English translation: https://www.wisdomlib.org/hinduism/book/the-brihadaranyaka-upanishad/d/doc117939.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: the goddess, all-knowing and aware of the beginningless bond of the two, showed a woman’s nature and took the forms of cow and the rest for the sake of varied creation",
       "type": "commentary",
       "source": "Madhva's bhāṣya on Bṛhadāraṇyaka 1.4.4 (bhashya/brihadaranyaka-upanishad.txt, ## 1.4.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "1.4.5": [
    {
-    "hi": "बढ़ई मेज बनाकर उससे अलग रहता है। प्रजापति ऐसे नहीं कहते कि मैंने सृष्टि बनायी; वे कहते हैं, मैं ही सृष्टि हूँ। जो कुछ निकला, उन्हींसे और उन्हींमें निकला। शंकराचार्यके अनुसार जो यह जान ले, वह भी अपने जगत्‌का रचनेवाला होता है, क्योंकि जगत् उससे अलग नहीं रहता। मध्वाचार्यके अनुसार ऐसा जाननेवाला ब्रह्माजीकी सन्तान होता है।",
-    "en": "A carpenter makes a table and stands apart from it. Prajāpati does not say, I have made creation; he says, I am creation. Whatever came forth came from him and within him. One who knows this, says Śaṅkara, likewise becomes a maker of his world, for the world is no longer apart from him. In Madhva's reading such a knower becomes a child of Brahmā.",
+    "hi": "बढ़ई मेज बनाकर उससे अलग रहता है। प्रजापति ऐसे नहीं कहते कि मैंने सृष्टि बनायी; वे कहते हैं, मैं ही सृष्टि हूँ। जो कुछ निकला, उन्हींसे निकला और उनसे अलग नहीं। शंकराचार्यके अनुसार जो यह जान ले, वह भी अपने जगत्‌का रचनेवाला होता है, क्योंकि जगत् उससे अलग नहीं रहता। मध्वाचार्यके अनुसार ऐसा जाननेवाला ब्रह्माजीकी सन्तान होता है।",
+    "en": "A carpenter makes a table and stands apart from it. Prajāpati does not say, I have made creation; he says, I am creation. Whatever came forth came from him and is not apart from him. One who knows this, says Śaṅkara, likewise becomes a maker of his world, for the world is no longer apart from him. In Madhva's reading such a knower becomes a child of Brahmā.",
     "facts": [
      {
-      "fact": "Śaṅkara: Virāj knew “I am creation” since he projected all this; one who knows himself so becomes a creator in this creation",
+      "fact": "Śaṅkara: Virāj knew “I am creation” since he projected all this and it is not different from him; one who knows this becomes, like him, a creator of a world not different from himself",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.4.5, in Swāmī Mādhavānanda's English translation: https://www.wisdomlib.org/hinduism/book/the-brihadaranyaka-upanishad/d/doc117939.html",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary said creation came forth “within him”; the bhāṣya says only that the world is not different from him"
      },
      {
       "fact": "Madhva: he was named creation from creating; one who knows this becomes his son",
       "type": "commentary",
       "source": "Madhva's bhāṣya on Bṛhadāraṇyaka 1.4.5 (bhashya/brihadaranyaka-upanishad.txt, ## 1.4.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "1.4.6": [
    {
-    "hi": "लोग कहते हैं: इस देवताको पूजो, उस देवताको पूजो। उपनिषद् कहती है कि ये सब एकके ही फैलाव हैं; नाम अनेक हैं, देवता एक। फिर वह सारे जगत्‌को दो शब्दोंमें समेट देती है: अन्न और खानेवाला। जो गीला और पोसनेवाला है, वह सोम है; जो जलाता और पचाता है, वह अग्नि। हर वस्तु कभी खाती है, कभी खायी जाती है। सबसे बड़ा अचरज अन्तमें है: मरणशील होते हुए उन्होंने अमर देवताओंको रचा। शंकराचार्यके अनुसार वे पहले एक साधक मनुष्य थे, जो ज्ञान और कर्मसे यहाँतक आये; रचना रचनेवालेसे आगे निकल गयी।",
-    "en": "People say: worship this god, worship that god. They are all the spreading out of one, says the Upaniṣad; the names are many, the deity one. Then it gathers the whole world into two words: food and the eater. What is moist and nourishing is Soma; what burns and digests is fire. Everything eats at one time and is eaten at another. The greatest wonder comes last: though mortal, he brought forth immortal gods. For Śaṅkara he had once been a human seeker, who came this far by knowledge and rites; what he made went beyond its maker.",
+    "hi": "लोग कहते हैं: इस देवताको पूजो, उस देवताको पूजो। उपनिषद् कहती है कि ये सब एकके ही फैलाव हैं; नाम अनेक हैं, देवता एक। फिर वह सारे जगत्‌को दो शब्दोंमें समेट देती है: अन्न और खानेवाला। जो गीला है और खाया जाता है, वह सोम है; जो गरम और सूखा है और खाता है, वह अग्नि। शंकराचार्यके अनुसार ये जगहें बदलती भी हैं: अग्निकी भी जब आहुति दी जाती है, तब वह सोम है; और सोमको जब आहुति दी जाती है, तब वह अग्नि है। सबसे बड़ा अचरज अन्तमें है: मरणशील होते हुए उन्होंने अमर देवताओंको रचा। शंकराचार्यके अनुसार वे पहले एक साधक मनुष्य थे, जो ज्ञान और कर्मसे यहाँतक आये; रचना रचनेवालेसे आगे निकल गयी।",
+    "en": "People say: worship this god, worship that god. They are all the spreading out of one, says the Upaniṣad; the names are many, the deity one. Then it gathers the whole world into two words: food and the eater. What is moist and is eaten is Soma; what is hot and dry and eats is fire. The places can change, says Śaṅkara: fire too, when it is offered, is Soma, and Soma, when an offering is made to it, is fire. The greatest wonder comes last: though mortal, he brought forth immortal gods. For Śaṅkara he had once been a human seeker, who came this far by knowledge and rites; what he made went beyond its maker.",
     "facts": [
      {
-      "fact": "Śaṅkara: the gods named one by one in the rites are all Virāj’s projection, for he is all the gods; Soma is food, fire the eater, and the universe is just these two",
+      "fact": "Śaṅkara: the gods named one by one in the rites are all Virāj’s projection, for he is all the gods; whatever is eaten is Soma, whoever eats is fire, which is hot and dry; fire when offered counts as Soma, and Soma when it receives an offering as fire",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.4.6, in Swāmī Mādhavānanda's English translation: https://www.wisdomlib.org/hinduism/book/the-brihadaranyaka-upanishad/d/doc117939.html",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary said that fire “digests” and that everything eats and is eaten in turn; the bhāṣya calls fire hot and dry and gives only the two cases of fire offered and Soma receiving an offering"
      },
      {
       "fact": "Śaṅkara: it is a super-creation because he, himself a mortal, projected the immortal gods",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.4.6, in Swāmī Mādhavānanda's English translation: https://www.wisdomlib.org/hinduism/book/the-brihadaranyaka-upanishad/d/doc117939.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: Virāj’s state is the result of Vedic meditation and rites in a former life",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.4.1, in Swāmī Mādhavānanda's English translation: https://www.wisdomlib.org/hinduism/book/the-brihadaranyaka-upanishad/d/doc117939.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -101,57 +103,58 @@
       "fact": "Śaṅkara: the undifferentiated world was like a tree in its seed and became manifest as name and form",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.4.7, in Swāmī Mādhavānanda's English translation: https://www.wisdomlib.org/hinduism/book/the-brihadaranyaka-upanishad/d/doc117939.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the entering is a figure of speech, for the Self has no parts and does not move: it is perceived in the world like the sun’s reflection in water",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.4.7, in Swāmī Mādhavānanda's English translation: https://www.wisdomlib.org/hinduism/book/the-brihadaranyaka-upanishad/d/doc117939.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: as one is called cook or cutter from an act, so prāṇa, speech, eye, ear and mind are its names by function; seen in one function it is incomplete; in the Self all are one, as reflections of the sun in the sun",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.4.7, in Swāmī Mādhavānanda's English translation: https://www.wisdomlib.org/hinduism/book/the-brihadaranyaka-upanishad/d/doc117939.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: as a lost animal is found by its footprints, everything is attained by attaining the Self",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.4.7, in Swāmī Mādhavānanda's English translation: https://www.wisdomlib.org/hinduism/book/the-brihadaranyaka-upanishad/d/doc117939.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: names such as prāṇa tell only the Lord’s acts of breathing and the like; the word Self alone tells that he is full of all qualities, so he is to be meditated on by it",
       "type": "commentary",
       "source": "Madhva's bhāṣya on Bṛhadāraṇyaka 1.4.7 (bhashya/brihadaranyaka-upanishad.txt, ## 1.4.7, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "1.4.8": [
    {
-    "hi": "पुत्र प्रिय है, धन प्रिय है; पर क्यों? वे “मेरे” हैं, इसलिये। तो सारा प्यार जिस “मैं” से निकलता है, वह इन सबसे प्रिय हुआ। शंकराचार्यके अनुसार आत्मा शरीर और इन्द्रियोंसे भी भीतर है, और जो सबसे प्रिय है, उसीको पानेमें सबसे बड़ा यत्न लगना चाहिये। “तुम्हारा प्रिय नष्ट होगा”, यह शाप नहीं, सीधा सच है: बाहरकी हर प्यारी चीज एक दिन छूटेगी। इसका अर्थ घरवालोंसे कम प्यार करना नहीं; प्यारकी जड़ वहाँ रखना है, जहाँसे वह छिन न सके। मध्वाचार्यके अनुसार सबसे प्रिय वह आत्मा विष्णु हैं; अपने ऊपर हमारा प्यार भी उन्हींका दिया है।",
-    "en": "A son is dear, wealth is dear; but why? Because they are “mine”. Then the “I” from which all this love flows is dearer than they are. The Self lies further in than body and senses, says Śaṅkara, and what is dearest deserves our greatest effort. “What you hold dear will perish” is no curse but plain fact: everything loved outside must one day be given up. This does not ask us to love our own people less; it asks us to root our love where it cannot be taken away. For Madhva this dearest Self is Viṣṇu, and even the love we have for ourselves is his gift.",
+    "hi": "पुत्र प्रिय है, धन प्रिय है; पर क्यों? वे “मेरे” हैं, इसलिये। तो सारा प्यार जिस “मैं” से निकलता है, वह इन सबसे प्रिय हुआ। शंकराचार्यके अनुसार आत्मा शरीर और इन्द्रियोंसे भी भीतर है, और जो सबसे प्रिय है, उसीको पानेमें सबसे बड़ा यत्न लगना चाहिये। “तुम्हारा प्रिय नष्ट होगा”, यह उनके अनुसार सच बोलनेवालेका वचन है, इसलिये वैसा ही होता है: बाहरकी हर प्यारी चीज एक दिन छूटेगी। इसका अर्थ घरवालोंसे कम प्यार करना नहीं; प्यारकी जड़ वहाँ रखना है, जहाँसे वह छिन न सके। मध्वाचार्यके अनुसार सबसे प्रिय वह आत्मा विष्णु हैं; अपने ऊपर हमारा प्यार भी उन्हींका दिया है।",
+    "en": "A son is dear, wealth is dear; but why? Because they are “mine”. Then the “I” from which all this love flows is dearer than they are. The Self lies further in than body and senses, says Śaṅkara, and what is dearest deserves our greatest effort. “What you hold dear will perish”: one who says this, in his reading, speaks the truth, and so it comes true: everything loved outside must one day be given up. This does not ask us to love our own people less; it asks us to root our love where it cannot be taken away. For Madhva this dearest Self is Viṣṇu, and even the love we have for ourselves is his gift.",
     "facts": [
      {
-      "fact": "Śaṅkara: the Self is nearer than body and organs, and being dearest should be sought with the utmost effort; the words about the dear thing perishing may be taken as a plain statement of fact",
+      "fact": "Śaṅkara: the Self is innermost, nearer than body and organs, and being dearest should be sought with the utmost effort; he who says that the other dear thing will perish is able to say so, for he speaks the truth, and it will come true",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.4.8, in Swāmī Mādhavānanda's English translation: https://www.wisdomlib.org/hinduism/book/the-brihadaranyaka-upanishad/d/doc117939.html",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary and the fact said the words are “no curse but plain fact”; Śaṅkara says the speaker is able to say so because he speaks the truth, and that it will come true"
      },
      {
       "fact": "Madhva: Viṣṇu is by nature dearer than son, wealth, oneself and all else; even that one’s own self is dear is his doing",
       "type": "commentary",
       "source": "Madhva's bhāṣya on Bṛhadāraṇyaka 1.4.8, quoting the Adhyātma (bhashya/brihadaranyaka-upanishad.txt, ## 1.4.7, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Husband, wife, sons and wealth are dear for the sake of the Self",
       "type": "scripture",
       "source": "brihadaranyaka-upanishad 2.4.5",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -165,13 +168,13 @@
       "fact": "Śaṅkara: if Brahman became all without knowing anything, knowledge is useless; if through knowledge, the result would be transitory like that of action; the next passage answers",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.4.9, in Swāmī Mādhavānanda's English translation: https://www.wisdomlib.org/hinduism/book/the-brihadaranyaka-upanishad/d/doc117939.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: by the knowledge of Brahman one gains all that one is fit for; the soul’s nature of sorrowless bliss, hidden by ignorance, is made manifest by it",
       "type": "commentary",
       "source": "Madhva's bhāṣya on Bṛhadāraṇyaka 1.4.9 (bhashya/brihadaranyaka-upanishad.txt, ## 1.4.7, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -185,31 +188,31 @@
       "fact": "Śaṅkara: everyone is Brahman even before knowing it; knowledge only removes the superimposed idea of not being Brahman, as of silver on mother-of-pearl",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.4.10, in Swāmī Mādhavānanda's English translation: https://www.wisdomlib.org/hinduism/book/the-brihadaranyaka-upanishad/d/doc117939.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: there is no difference in this knowledge between great ones like Vāmadeva and people of today; the gods cannot prevent it, for the knower is their Self",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.4.10, in Swāmī Mādhavānanda's English translation: https://www.wisdomlib.org/hinduism/book/the-brihadaranyaka-upanishad/d/doc117939.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the ignorant man serves the gods like an animal, and losing one is painful to them; so a seeker of liberation should be devoted to worshipping the gods, with faith",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.4.10, in Swāmī Mādhavānanda's English translation: https://www.wisdomlib.org/hinduism/book/the-brihadaranyaka-upanishad/d/doc117939.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: Vāmadeva saw that Brahman is the inner Self of all and all things its body, so with “I” he names the highest Brahman, of which he is the body, and says Manu and Sūrya of it",
       "type": "commentary",
       "source": "Rāmānuja’s Śrībhāṣya 1.1.31, in G. Thibaut’s English translation (SBE 48): https://sacred-texts.com/hin/sbe48/sbe48064.htm",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: aham means aheya, not to be given up; Brahman has always known its own self as full; the soul is distinct from the Lord",
       "type": "commentary",
       "source": "Madhva's bhāṣya on Bṛhadāraṇyaka 1.4.10 (bhashya/brihadaranyaka-upanishad.txt, ## 1.4.7, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -223,13 +226,13 @@
       "fact": "Śaṅkara: the one brāhmaṇa order did not flourish for want of a protector, so the kṣatriya was projected; at the rājasūya the brāhmaṇa honours the king from a lower seat, yet is the kṣatriya’s source",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.4.11, in Swāmī Mādhavānanda's English translation: https://www.wisdomlib.org/hinduism/book/the-brihadaranyaka-upanishad/d/doc117939.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: the brāhmaṇa sits below the king at the rājasūya, yet he is the teacher; so at its end the king should bow to the brāhmaṇas",
       "type": "commentary",
       "source": "Madhva's bhāṣya on Bṛhadāraṇyaka 1.4.11, quoting the Vāmana (bhashya/brihadaranyaka-upanishad.txt, ## 1.4.7, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -243,7 +246,7 @@
       "fact": "Śaṅkara: for want of one to acquire wealth, the means of rites, the vaiśya was projected; vaiśyas mostly work in groups, and so these gods are named in groups",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.4.12, in Swāmī Mādhavānanda's English translation: https://www.wisdomlib.org/hinduism/book/the-brihadaranyaka-upanishad/d/doc117939.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -257,13 +260,13 @@
       "fact": "Śaṅkara: for want of a servant the śūdra was projected; Pūṣan, who nourishes, is this earth, for it nourishes all that exists",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.4.13, in Swāmī Mādhavānanda's English translation: https://www.wisdomlib.org/hinduism/book/the-brihadaranyaka-upanishad/d/doc117939.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The four orders came from the one brahman, and among the gods too there are kṣatriyas, vaiśyas and the śūdra Pūṣan",
       "type": "scripture",
       "source": "brihadaranyaka-upanishad 1.4.11–1.4.15",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -277,85 +280,88 @@
       "fact": "Śaṅkara: dharma was projected from fear that the fierce kṣatriya might be unruly; it controls even him; understood as what accords with scripture it is truth, practised it is dharma",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.4.14, in Swāmī Mādhavānanda's English translation: https://www.wisdomlib.org/hinduism/book/the-brihadaranyaka-upanishad/d/doc117939.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: Brahmā brought forth dharma as another form of Vāyu, named dharma because he upholds creatures",
       "type": "commentary",
       "source": "Madhva's bhāṣya on Bṛhadāraṇyaka 1.4.14, quoting the Nāradīya (bhashya/brihadaranyaka-upanishad.txt, ## 1.4.7, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "1.4.15": [
    {
-    "hi": "वर्ण, यज्ञ, पुण्य, इन सबका हिसाब बताकर उपनिषद् अब पूछती है: और तुम्हारा अपना लोक? कर्मसे मिले लोक पराये घर हैं, पुण्य चुका कि निकलना पड़ा। शंकराचार्यके अनुसार अपना लोक केवल आत्मा है, जो कभी छिनता नहीं; पर बिना जाने वह काम नहीं आता, जैसे अपने ही घरमें रखा वेद बिना पढ़े। जो आत्माको ही अपना लोक जानता है, उसके पास क्षीण होनेवाला कुछ बचा ही नहीं। वे जनकका वचन याद करते हैं: मिथिला जल जाय, तो भी मेरा कुछ नहीं जलता। मध्वाचार्यके अनुसार वह आश्रय भगवान् विष्णु हैं; उन्हें जानकर किये हुए कर्मका फल कभी क्षीण नहीं होता।",
-    "en": "Orders, rites and merit have been accounted for; now the Upaniṣad asks: and what of your own world? Worlds won by works are other people's houses; when the merit is spent, one must leave. Only the Self is one's own world, says Śaṅkara, and it is never taken away; but unknown it is of no help, like a Veda lying unread in one's own house. For one who knows the Self alone as his world, nothing is left that could waste away. He recalls Janaka's words: if Mithilā burns, nothing of mine is burnt. For Madhva this refuge is Lord Viṣṇu; the fruit of work done in knowledge of him never wastes away.",
+    "hi": "वर्ण, यज्ञ, पुण्य, इन सबका हिसाब बताकर उपनिषद् अब पूछती है: और तुम्हारा अपना लोक? कर्मसे मिले लोक पराये घर हैं, पुण्य चुका कि निकलना पड़ा। शंकराचार्यके अनुसार अपना लोक केवल आत्मा है; पर बिना जाने वह काम नहीं आता, जैसे बिना पढ़ा वेद या बिना की हुई खेती। जो आत्माको ही अपना लोक जानता है, उसके पास क्षीण होनेवाला कुछ बचा ही नहीं। वे जनकका वचन याद करते हैं: मिथिला जल जाय, तो भी मेरा कुछ नहीं जलता। मध्वाचार्यके अनुसार वह आश्रय भगवान् विष्णु हैं; उन्हें जानकर किये हुए कर्मका फल कभी क्षीण नहीं होता।",
+    "en": "Orders, rites and merit have been accounted for; now the Upaniṣad asks: and what of your own world? Worlds won by works are other people's houses; when the merit is spent, one must leave. Only the Self is one's own world, says Śaṅkara; but unknown it is of no help, like a Veda never studied or a field never tilled. For one who knows the Self alone as his world, nothing is left that could waste away. He recalls Janaka's words: if Mithilā burns, nothing of mine is burnt. For Madhva this refuge is Lord Viṣṇu; the fruit of work done in knowledge of him never wastes away.",
     "facts": [
      {
-      "fact": "Śaṅkara: one’s own world is the Self; worlds made through ignorance are not one’s own; works done without knowing it are exhausted",
+      "fact": "Śaṅkara: one’s own world is the Self; worlds made through ignorance are not one’s own; unknown it does not protect, like the Veda not studied or farming not undertaken; works done without knowing it are exhausted",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.4.15, in Swāmī Mādhavānanda's English translation: https://www.wisdomlib.org/hinduism/book/the-brihadaranyaka-upanishad/d/doc117939.html",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary gave Śaṅkara the words that this world is never taken away and the image of a Veda lying unread at home; he compares an unstudied Veda and farming not undertaken"
      },
      {
       "fact": "Śaṅkara: one who meditates on the Self has no work left to be exhausted; Janaka’s words “if Mithilā is ablaze, nothing of mine is burning” are cited",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.4.15, in Swāmī Mādhavānanda's English translation: https://www.wisdomlib.org/hinduism/book/the-brihadaranyaka-upanishad/d/doc117939.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: the world is Hari, the support of all souls; unknown he does not give the fruit in full; the good works of one who worships him as the support of all never waste away",
       "type": "commentary",
       "source": "Madhva's bhāṣya on Bṛhadāraṇyaka 1.4.15, quoting the Brahmāṇḍa (bhashya/brihadaranyaka-upanishad.txt, ## 1.4.7, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "1.4.16": [
    {
-    "hi": "एक साधारण गृहस्थ कितनोंका सहारा है! हवनसे देवताओंका, पाठसे ऋषियोंका, सन्तान और पिण्डसे पितरोंका, भोजनसे अतिथियोंका, घास-पानीसे पशुओंका; और घरमें गिरे दानोंसे चींटियोंका भी। इन्हींसे गृहस्थके पाँच महायज्ञ बने। शंकराचार्यके अनुसार यह एक ऋण भी है: मनुष्य इन सबका देनदार है, इसलिये वे उसकी कुशल चाहते हैं, जैसे कोई अपनी सम्पत्तिकी। मध्वाचार्यके अनुसार गृहस्थके भीतर बैठे विष्णु ही यह सब करते हैं; सबका असली आश्रय वही हैं। दोनों तरह बात एक जगह पहुँचती है: कोई अपने लिये अकेला नहीं जीता।",
-    "en": "How many one ordinary householder supports! The gods by his offerings, the seers by his recitation, the ancestors by children and oblations, guests by food, animals by grass and water; and by the grains dropped in his house, even the ants. From these come the householder's five great sacrifices. For Śaṅkara it is also a debt: a man owes something to each of them, so they wish him well, as one does one's own property. For Madhva it is Viṣṇu within the householder who does all this; he is the true support of everyone. Either way it comes to the same place: no one lives for himself alone.",
+    "hi": "एक साधारण गृहस्थ कितनोंका सहारा है! हवनसे देवताओंका, पाठसे ऋषियोंका, सन्तान और पिण्डसे पितरोंका, भोजनसे अतिथियोंका, घास-पानीसे पशुओंका; और घरमें गिरे दानोंसे चींटियोंका भी। यही गृहस्थके पाँच महायज्ञ हैं। शंकराचार्यके अनुसार यह एक ऋण भी है: मनुष्य इन सबका देनदार है, इसलिये वे अपना हक बचानेको उसकी रक्षा करते हैं, जैसे गृहस्थ अपने पशुओंकी। मध्वाचार्यके अनुसार गृहस्थके भीतर बैठे विष्णु ही यह सब करते हैं; सबका असली आश्रय वही हैं। दोनों तरह बात एक जगह पहुँचती है: कोई अपने लिये अकेला नहीं जीता।",
+    "en": "How many one ordinary householder supports! The gods by his offerings, the seers by his recitation, the ancestors by children and oblations, guests by food, animals by grass and water; and by the grains dropped in his house, even the ants. These are the householder's five great sacrifices. For Śaṅkara it is also a debt: a man owes something to each of them, so they guard him to keep their claim on him, as a householder guards his animals. For Madhva it is Viṣṇu within the householder who does all this; he is the true support of everyone. Either way it comes to the same place: no one lives for himself alone.",
     "facts": [
      {
-      "fact": "Śaṅkara: the householder is an object of enjoyment to all beings through these services, which are the five great sacrifices; he is bound to them like a debtor, and they protect him to keep their claim",
+      "fact": "Śaṅkara: the householder is an object of enjoyment to all beings through these services, the duties of the five great sacrifices; he is bound to them like a debtor, and they protect him to keep their rights on him, as a householder does his animals",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.4.16, in Swāmī Mādhavānanda's English translation: https://www.wisdomlib.org/hinduism/book/the-brihadaranyaka-upanishad/d/doc117939.html",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary compared the householder to one’s property; Śaṅkara’s comparison is a householder guarding his animals"
      },
      {
       "fact": "Madhva: the supreme Self, as inner ruler of the householder, is the world and support of all beings",
       "type": "commentary",
       "source": "Madhva's bhāṣya on Bṛhadāraṇyaka 1.4.16 (bhashya/brihadaranyaka-upanishad.txt, ## 1.4.7, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "1.4.17": [
    {
-    "hi": "यहाँ मनुष्यकी सारी चाहतें गिन दी गयी हैं: साथी, सन्तान, धन और कर्म। उपनिषद् कहती है, इससे बाहर कुछ चाहनेको है ही नहीं। और जबतक इनमेंसे एक भी कम है, आदमी अपनेको अधूरा मानता है। तो जो इन्हें न पा सके, वह क्या करे? उसकी पूर्णता भीतर ही रखी है: मन स्वयं, वाणी पत्नी, प्राण सन्तान, आँख और कान धन, शरीर कर्म। शंकराचार्यके अनुसार यह ध्यान उसके लिये है जो बाहरका यज्ञ नहीं कर सकता। पत्नी इसलिये वाणी है कि वह मनके साथ चलती है; दोनोंसे प्राण जन्म लेता है। “पाँच” की गिनती यज्ञ, पशु, मनुष्य, सबमें है; इसलिये अपनेको पाँचोंका यज्ञ जाननेवाला सब पा लेता है।",
-    "en": "Here all human wanting is counted: a partner, children, wealth and work. There is nothing to want beyond this, says the Upaniṣad. And while even one is missing, a man thinks himself incomplete. What then of someone who cannot have them? His completeness lies within: the mind is himself, speech the wife, prāṇa the child, eye and ear the wealth, the body the work. This meditation, says Śaṅkara, is for one who does not perform the outward rite. Speech is the wife because it goes along with the mind, and of the two prāṇa is born. The count of five runs through sacrifice, animal and man, through everything; so one who knows himself as this fivefold sacrifice attains all.",
+    "hi": "यहाँ मनुष्यकी सारी चाहतें गिन दी गयी हैं: साथी, सन्तान, धन और कर्म। उपनिषद् कहती है, इससे बाहर कुछ चाहनेको है ही नहीं। और जबतक इनमेंसे एक भी कम है, आदमी अपनेको अधूरा मानता है। तो जो इन्हें न पा सके, वह क्या करे? उसकी पूर्णता भीतर ही रखी है: मन स्वयं, वाणी पत्नी, प्राण सन्तान, आँख और कान धन, शरीर कर्म। शंकराचार्यके अनुसार जो बाहरका यज्ञ नहीं करता, उसका यज्ञ भी इस ध्यानसे पूरा हो जाता है। पत्नी इसलिये वाणी है कि वह मनके साथ चलती है; दोनोंसे प्राण जन्म लेता है। “पाँच” की गिनती यज्ञ, पशु, मनुष्य, सबमें है; इसलिये अपनेको यह पाँच भागोंवाला यज्ञ जाननेवाला सब पा लेता है।",
+    "en": "Here all human wanting is counted: a partner, children, wealth and work. There is nothing to want beyond this, says the Upaniṣad. And while even one is missing, a man thinks himself incomplete. What then of someone who cannot have them? His completeness lies within: the mind is himself, speech the wife, prāṇa the child, eye and ear the wealth, the body the work. By this meditation, says Śaṅkara, even one who does not perform the outward rite accomplishes the sacrifice. Speech is the wife because it goes along with the mind, and of the two prāṇa is born. The count of five runs through sacrifice, animal and man, through everything; so one who knows himself as this fivefold sacrifice attains all.",
     "facts": [
      {
       "fact": "Wife, offspring, wealth and work are the whole of desire; lacking one, a man thinks himself incomplete; his completeness is mind, speech, prāṇa, eye and ear, and body",
       "type": "scripture",
       "source": "brihadaranyaka-upanishad 1.4.17",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "Śaṅkara: for one who does not perform rites this completeness is brought about by meditation; speech is the wife since it follows the mind, and prāṇa their child",
+      "fact": "Śaṅkara: the fivefold sacrifice is accomplished through meditation alone even by one who does not perform rites; speech is the wife since it follows the mind, and prāṇa is like their child",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.4.17, in Swāmī Mādhavānanda's English translation: https://www.wisdomlib.org/hinduism/book/the-brihadaranyaka-upanishad/d/doc117939.html",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary said the meditation is for one who cannot perform the rite; Śaṅkara says that even one who does not perform it accomplishes the sacrifice so"
      },
      {
       "fact": "Śaṅkara: one who knows himself as the fivefold sacrifice attains the whole universe as his own self",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.4.17, in Swāmī Mādhavānanda's English translation: https://www.wisdomlib.org/hinduism/book/the-brihadaranyaka-upanishad/d/doc117939.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -369,51 +375,51 @@
       "fact": "Śaṅkara: each one, by his works and knowledge, is the enjoyer of the whole world and is enjoyed by it; everyone is maker and product of everything",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.5.1 (bhashya/brihadaranyaka-upanishad.txt, ## 1.5.1)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: the father is Viṣṇu; by tapas, the works of creatures, and by medhā, his own will",
       "type": "commentary",
       "source": "Madhva's bhāṣya on Bṛhadāraṇyaka 1.5.1 (bhashya/brihadaranyaka-upanishad.txt, ## 1.5.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "1.5.2": [
    {
-    "hi": "पहला अन्न वह भोजन है जो सब खाते हैं। वह सबका है: एक कौर भी उठाओ, तो उसपर किसी औरकी आशा लगी थी। इसलिये जो केवल अपने पेटके लिये जीता है, वह पापसे नहीं छूटता; बाँटकर खाना ही रास्ता है। दो अन्न देवताओंके हैं; यज्ञको बस अपनी कामनाएँ पूरी करनेका साधन न बनाया जाय। चौथा दूध है, जिसे हर बच्चा, मनुष्यका हो या पशुका, बिना सिखाये पीता है। वर्षभर हवन करनेकी गिनती यहाँ ठुकरा दी गयी: समझकर किया एक दिन भी काफी है। अब वह प्रश्न: अन्न चुकता क्यों नहीं? क्योंकि खानेवाला ही उसे फिर-फिर बनाता है, हर सोच और हर कामसे। शंकराचार्य यहाँ चेताते हैं: यह संसार नदीकी धारा और दीपककी लौ-सा है; हर क्षण नया, पर ठोस और सदाका लगता है। हम ही इसे चलाते हैं; यह देख लेनेपर मन इससे हटकर ब्रह्मकी ओर मुड़ता है। मध्वाचार्यके अनुसार अक्षय भगवान् विष्णु हैं, जो इसे बार-बार रचते हैं।",
-    "en": "The first food is what everyone eats. It belongs to all: lift one mouthful, and someone else had hoped for it. So a man who lives only for his own stomach is not freed from evil; the way is to share and eat. Two foods are the gods'; sacrifice is not to be made a mere means to one's own wishes. The fourth is milk, which every newborn, human or animal, lives on untaught. The reckoning of a whole year's offerings is set aside here: even one day, done with understanding, is enough. Now the question: why does the food not run out? Because the eater himself makes it again and again, with every thought and every deed. Here Śaṅkara gives a warning: this world is like a river's current or a lamp's flame, new each moment, yet it looks solid and lasting. It is we who keep it going; seeing this, the mind turns from it towards Brahman. For Madhva the imperishable one is Lord Viṣṇu, who makes it over and over.",
+    "hi": "पहला अन्न वह भोजन है जो सब खाते हैं। वह सबका है: एक कौर भी उठाओ, तो उसपर किसी औरकी आशा लगी थी। इसलिये जो केवल अपने पेटके लिये जीता है, वह पापसे नहीं छूटता; बाँटकर खाना ही रास्ता है। दो अन्न देवताओंके हैं; यज्ञको बस अपनी कामनाएँ पूरी करनेका साधन न बनाया जाय। चौथा दूध है, जिसे हर बच्चा, मनुष्यका हो या पशुका, बिना सिखाये पीता है। वर्षभर हवन करनेकी गिनती यहाँ ठुकरा दी गयी: समझकर किया एक दिन भी काफी है। अब वह प्रश्न: अन्न चुकता क्यों नहीं? शंकराचार्यके अनुसार इसलिये कि खानेवाला ही उसे फिर-फिर बनाता है, हर सोच और हर कामसे। वे यहाँ चेताते हैं: यह संसार नदीकी धारा और दीपककी लौ-सा है; हर क्षण नया, पर ठोस और सदाका लगता है। हम ही इसे चलाते हैं; यह देख लेनेपर मन इससे हटकर ब्रह्मकी ओर मुड़ता है। मध्वाचार्यके अनुसार अक्षय भगवान् विष्णु हैं, जो इसे बार-बार रचते हैं।",
+    "en": "The first food is what everyone eats. It belongs to all: lift one mouthful, and someone else had hoped for it. So a man who lives only for his own stomach is not freed from evil; the way is to share and eat. Two foods are the gods'; sacrifice is not to be made a mere means to one's own wishes. The fourth is milk, which every newborn, human or animal, lives on untaught. The reckoning of a whole year's offerings is set aside here: even one day, done with understanding, is enough. Now the question: why does the food not run out? Because, says Śaṅkara, the eater himself makes it again and again, with every thought and every deed. Here he gives a warning: this world is like a river's current or a lamp's flame, new each moment, yet it looks solid and lasting. It is we who keep it going; seeing this, the mind turns from it towards Brahman. For Madhva the imperishable one is Lord Viṣṇu, who makes it over and over.",
     "facts": [
      {
       "fact": "Śaṅkara: common food belongs undivided to all, each having his hope fixed on it, so no mouthful is taken without paining another; he cites the saying that one who eats without giving to them is a thief; one devoted only to it is not freed from evil",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.5.2 (bhashya/brihadaranyaka-upanishad.txt, ## 1.5.2)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the two foods were meant for the gods, so one should not be given chiefly to sacrifices for desired ends",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.5.2 (bhashya/brihadaranyaka-upanishad.txt, ## 1.5.2)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the knower wins over repeated death on the very day he offers and does not need a year’s repetition",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.5.2 (bhashya/brihadaranyaka-upanishad.txt, ## 1.5.2)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the eater is the cause of not wasting, for he makes the food again and again by thought and deed; the world is like a river’s stream or a lamp’s flame, momentary yet seeming lasting; this is said to bring dispassion, from which the knowledge of Brahman is to begin",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.5.2 (bhashya/brihadaranyaka-upanishad.txt, ## 1.5.2)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: the imperishable (akṣiti) is Lord Viṣṇu, who creates the seven foods again and again by the works of creatures and his own will",
       "type": "commentary",
       "source": "Madhva's bhāṣya on Bṛhadāraṇyaka 1.5.2, quoting the Nārāyaṇīya (bhashya/brihadaranyaka-upanishad.txt, ## 1.5.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -427,71 +433,72 @@
       "fact": "Śaṅkara: an object before the eye is not seen when the mind is elsewhere, so there is a mind apart from the outer organs; desire and the rest are its forms",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.5.3 (bhashya/brihadaranyaka-upanishad.txt, ## 1.5.3)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the body, made of speech, mind and prāṇa, is taken as the self by those without discernment",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.5.3 (bhashya/brihadaranyaka-upanishad.txt, ## 1.5.3)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: one should desire devotion to him, use speech always in telling his qualities, and prāṇa in his work",
       "type": "commentary",
       "source": "Madhva's bhāṣya on Bṛhadāraṇyaka 1.5.3, quoting the Nārāyaṇīya (bhashya/brihadaranyaka-upanishad.txt, ## 1.5.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "1.5.4": [
    {
-    "hi": "यहाँसे चार छोटे मन्त्र इन्हीं तीनको बाहर फैला देते हैं: तीन लोक, तीन वेद, देवता-पितर-मनुष्य, पिता-माता-सन्तान। जहाँ भी तीनका मेल दीखे, वहाँ यही तीन हैं। घरवाला उदाहरण सबसे साफ है: मन पिता है, वाणी माता, और दोनोंसे जन्मा प्राण सन्तान। जो अपने भीतर है, वही पूरे जगत्‌का ढाँचा है।",
-    "en": "From here four short verses spread these same three outward: the three worlds, the three Vedas, gods and ancestors and men, father and mother and child. Wherever a set of three is seen, these three are there. The family is the plainest example: mind is the father, speech the mother, and prāṇa, born of both, the child. What is within oneself is the frame of the whole world.",
+    "hi": "यहाँसे चार छोटे मन्त्र इन्हीं तीनको बाहर फैला देते हैं: तीन लोक, तीन वेद, देवता-पितर-मनुष्य, पिता-माता-सन्तान। इन सब तिकड़ियोंमें यही तीन हैं। घरवाला उदाहरण सबसे साफ है: मन पिता है, वाणी माता, और दोनोंसे जन्मा प्राण सन्तान। जो अपने भीतर है, वही पूरे जगत्‌का ढाँचा है।",
+    "en": "From here four short verses spread these same three outward: the three worlds, the three Vedas, gods and ancestors and men, father and mother and child. In each of these sets of three it is the same three. The family is the plainest example: mind is the father, speech the mother, and prāṇa, born of both, the child. What is within oneself is the frame of the whole world.",
     "facts": [
      {
       "fact": "Speech, mind and prāṇa are the three worlds, the three Vedas, gods, ancestors and men, and father, mother and offspring",
       "type": "scripture",
       "source": "brihadaranyaka-upanishad 1.5.4–1.5.7",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: from here the outward extension (ādhibhautika) of these three foods is told; the sentences are plain in sense",
       "type": "commentary",
-      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.5.3 (bhashya/brihadaranyaka-upanishad.txt, ## 1.5.3)",
-      "check": null
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.5.3 (end) and 1.5.5–1.5.7 (bhashya/brihadaranyaka-upanishad.txt, ## 1.5.3, ## 1.5.5)",
+      "check": "corrected",
+      "was": "the source named only 1.5.3; that the sentences are plain in sense is said at 1.5.5–1.5.7"
      }
     ]
    }
   ],
   "1.5.8": [
    {
-    "hi": "जाननेकी तीन दशाएँ हैं: जो साफ जान लिया, जिसे जानना चाहते हैं, और जिसका पता ही नहीं। जाना हुआ वाणीका है, क्योंकि जो जान लिया, वह कहा जा सकता है। जिसपर मन अटका है, वह मनका है; मनका स्वभाव ही टटोलना है। और अनजाना प्राणका है, जो चुपचाप चलता रहता है। अगले दो मन्त्र यही कहते हैं। तीनों हमें पालते हैं, अनजाना भी! शंकराचार्यका उदाहरण सुन्दर है: गुरु और पिता भला करते रहते हैं, चाहे शिष्य या पुत्रको उसका पता न हो, या सन्देह हो।",
-    "en": "Knowing has three states: what is clearly known, what we want to know, and what we have no idea of. The known belongs to speech, for what is known can be told. What the mind is busy with belongs to mind, whose nature is to probe. And the unknown belongs to prāṇa, which goes on working in silence. The next two verses say so. All three sustain us, even the unknown. Śaṅkara's example is a lovely one: a teacher or a father goes on doing good though the pupil or son may not know it, or may doubt it.",
+    "hi": "जाननेकी तीन दशाएँ हैं: जो साफ जान लिया, जिसे जानना चाहते हैं, और जिसका पता ही नहीं। जाना हुआ वाणीका है, क्योंकि जो जान लिया, वह कहा जा सकता है। जिसपर मन अटका है, वह मनका है; मनका स्वभाव ही टटोलना है। और अनजाना प्राणका है, जो चुपचाप चलता रहता है। अगले दो मन्त्र यही कहते हैं। तीनों हमें पालते हैं, अनजाना भी! शंकराचार्य रोजके जीवनका उदाहरण देते हैं: गुरु और पिता भला करते रहते हैं, चाहे शिष्य या पुत्रको उसका पता न हो, या सन्देह हो।",
+    "en": "Knowing has three states: what is clearly known, what we want to know, and what we have no idea of. The known belongs to speech, for what is known can be told. What the mind is busy with belongs to mind, whose nature is to probe. And the unknown belongs to prāṇa, which goes on working in silence. The next two verses say so. All three sustain us, even the unknown. Śaṅkara gives an example from everyday life: a teacher or a father goes on doing good though the pupil or son may not know it, or may doubt it.",
     "facts": [
      {
       "fact": "The known is a form of speech, what is sought to be known of mind, the unknown of prāṇa; each protects the knower",
       "type": "scripture",
       "source": "brihadaranyaka-upanishad 1.5.8–1.5.10",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: speech is the known because it is of the nature of light and makes other things known",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.5.8 (bhashya/brihadaranyaka-upanishad.txt, ## 1.5.8)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: mind is what is sought to be known because its form is one of doubt",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.5.9 (bhashya/brihadaranyaka-upanishad.txt, ## 1.5.9)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: teachers and fathers are seen to help pupils and sons whose knowledge of that help is doubtful or wanting; so mind and prāṇa can nourish though doubted or unknown",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.5.10 (bhashya/brihadaranyaka-upanishad.txt, ## 1.5.10)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -505,7 +512,7 @@
       "fact": "Śaṅkara: Prajāpati’s speech is twofold: the support, which does not shine, is earth; the organ resting on it, which shines, is fire; as far as speech extends, so far do they",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.5.11 (bhashya/brihadaranyaka-upanishad.txt, ## 1.5.11)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -519,47 +526,54 @@
       "fact": "Śaṅkara: fire and sun, speech and mind, are mother and father, and prāṇa, air, was born of them; a rival is a second who comes as an opponent; mind and speech are not so, being subordinate to prāṇa",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.5.12 (bhashya/brihadaranyaka-upanishad.txt, ## 1.5.12)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "It is from a second that fear arises",
       "type": "scripture",
       "source": "brihadaranyaka-upanishad 1.4.2",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "1.5.13": [
    {
-    "hi": "मन, वाणी और प्राण, इन तीनोंमें कोई छोटा-बड़ा नहीं; शंकराचार्यके अनुसार जहाँतक प्राणी हैं, वहाँतक ये फैले हैं। पर हम इन्हें “मेरी साँस, मेरा मन” कहकर छोटा कर लेते हैं। जैसी दृष्टि, वैसा फल: सीमित मानो, तो सीमित ही मिलेगा और सीमित ही जन्म होगा; सबमें फैला हुआ जानो, तो अनन्त। चीज वही है, बदलता केवल यह है कि हम उसे कहाँतक देखते हैं।",
-    "en": "Among mind, speech and prāṇa none is greater or less; they spread as far as there are living beings, says Śaṅkara. Yet we make them small by saying “my breath, my mind”. As the seeing, so the fruit: hold them to be limited, and one gains a limited world and is born limited; know them as spread through all, and it is endless. The thing is the same; what changes is how far we see it.",
+    "hi": "मन, वाणी और प्राण, तीनों बराबर हैं; शंकराचार्यके अनुसार जहाँतक प्राणी हैं, वहाँतक ये फैले हैं। मध्वाचार्यके अनुसार यह बराबरी फैलावकी है; इनके देवताओंमें ब्रह्माजी और वायुदेव गुणोंमें बड़े हैं। पर हम इन्हें “मेरी साँस, मेरा मन” कहकर छोटा कर लेते हैं। जैसी दृष्टि, वैसा फल: सीमित मानो, तो सीमित ही मिलेगा और सीमित ही जन्म होगा; सबमें फैला हुआ जानो, तो अनन्त। चीज वही है, बदलता केवल यह है कि हम उसे कहाँतक देखते हैं।",
+    "en": "Mind, speech and prāṇa are equal; they spread as far as there are living beings, says Śaṅkara. For Madhva they are equal in extent; of the deities who preside over them, Brahmā and Vāyu are greater in qualities. Yet we make them small by saying “my breath, my mind”. As the seeing, so the fruit: hold them to be limited, and one gains a limited world and is born limited; know them as spread through all, and it is endless. The thing is the same; what changes is how far we see it.",
     "facts": [
      {
       "fact": "Śaṅkara: speech, mind and prāṇa are equal and pervade all that concerns living beings; one who worships them as limited to body or beings is born limited and does not become their self; one who worships them as the self of all beings wins an infinite world",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.5.13 (bhashya/brihadaranyaka-upanishad.txt, ## 1.5.13)",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: Brahmā, Sarasvatī and Vāyu preside over mind, speech and prāṇa; they are equal in pervading, but Brahmā and Vāyu are higher in qualities",
+      "type": "commentary",
+      "source": "Madhva's bhāṣya on Bṛhadāraṇyaka 1.5.13, quoting the Nārāyaṇīya (bhashya/brihadaranyaka-upanishad.txt, ## 1.5.1, Setutila edition)",
+      "check": "confirmed"
      }
     ]
    }
   ],
   "1.5.14": [
    {
-    "hi": "चन्द्रमा पन्द्रह दिन घटता है, पर कभी मिटता नहीं; एक कला बची रहती है, और उसीसे वह फिर भरता है। शंकराचार्यके अनुसार अमावास्याकी रात वह कला जल और वनस्पतियोंके रास्ते सब प्राणियोंमें समायी रहती है। इसलिये उस रात किसी जीवको मारना उस देवताका अनादर है। गिरगिटका नाम क्यों लिया? क्योंकि लोग उसे अशुभ मानकर यों ही मार देते थे; उपनिषद् उसे भी बचाती है। शंकराचार्य साफ कहते हैं कि इसका अर्थ यह नहीं कि बाकी दिन हिंसाकी छूट है; हिंसा तो सदा ही मना है। यह वचन चन्द्रदेवके सम्मानके लिये है।",
-    "en": "For fifteen days the moon wanes, yet it is never wholly gone; one part stays, and from it the moon fills again. On the new-moon night, says Śaṅkara, that part is lodged in all living beings, through water and plants. To kill any creature that night is therefore to dishonour that deity. Why name the lizard? Because people thought it unlucky and killed it without a thought; the Upaniṣad shelters even that one. Śaṅkara is clear that this gives no leave to do harm on other days; harming is always forbidden. The words are there to honour the moon.",
+    "hi": "चन्द्रमा पन्द्रह दिन घटता है, पर कभी मिटता नहीं; एक कला बची रहती है, और उसीसे वह फिर भरता है। शंकराचार्यके अनुसार अमावास्याकी रात वह कला जल और वनस्पतियोंके रास्ते सब प्राणियोंमें समायी रहती है। इसलिये उस रात किसी जीवको मारना उस देवताका अनादर है। गिरगिटका नाम क्यों लिया? क्योंकि लोग उसे अशुभ मानकर यों ही मार देते थे; उपनिषद् उसे भी बचाती है। शंकराचार्य साफ कहते हैं कि इसका अर्थ यह नहीं कि बाकी दिन हिंसाकी छूट है; यज्ञको छोड़कर हिंसा तो शास्त्रमें यों भी मना है। यह वचन चन्द्रदेवके सम्मानके लिये है।",
+    "en": "For fifteen days the moon wanes, yet it is never wholly gone; one part stays, and from it the moon fills again. On the new-moon night, says Śaṅkara, that part is lodged in all living beings, through water and plants. To kill any creature that night is therefore to dishonour that deity. Why name the lizard? Because people thought it unlucky and killed it without a thought; the Upaniṣad shelters even that one. Śaṅkara is clear that this gives no leave to do harm on other days; outside the sacrifice, scripture forbids harming creatures on any day. The words are there to honour the moon.",
     "facts": [
      {
       "fact": "Śaṅkara: the moon waxes and wanes by its parts until one constant part is left; with that part it enters all living beings on the new-moon night, through the water they drink and the plants they eat",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.5.14 (bhashya/brihadaranyaka-upanishad.txt, ## 1.5.14)",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "Śaṅkara: the lizard is killed by people as sinful and inauspicious; killing is forbidden anyway, and the sentence does not permit it on other days but is meant to honour the moon deity",
+      "fact": "Śaṅkara: the lizard is killed by people as sinful and inauspicious; killing is forbidden anyway by “not harming any creature, except at the sacrifice”, and the sentence does not permit it on other days but is meant to honour the moon deity",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.5.14 (bhashya/brihadaranyaka-upanishad.txt, ## 1.5.14)",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary and the fact said that harming is always forbidden; the rule Śaṅkara quotes excepts the sacrifice (anyatra tīrthebhyaḥ)"
      }
     ]
    }
@@ -573,7 +587,7 @@
       "fact": "Śaṅkara: the knower’s wealth is the fifteen parts because it grows and shrinks; his body is the constant sixteenth, like the hub, and wealth is the outer spokes and rim; if he lives he is filled out with wealth again",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 1.5.15 (bhashya/brihadaranyaka-upanishad.txt, ## 1.5.15)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -586,5 +600,6 @@
   "1.5.9": "known, sought and unknown (1.5.8–1.5.10), opened at 1.5.8",
   "1.5.10": "known, sought and unknown (1.5.8–1.5.10), opened at 1.5.8"
  },
- "checked": false
+ "checked": true,
+ "applied": true
 }

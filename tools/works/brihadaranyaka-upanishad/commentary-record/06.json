@@ -9,13 +9,13 @@
       "fact": "3.7.4–3.7.14 say of water, fire, the mid-region, air, heaven, sun, quarters, moon and stars, space, darkness and light what 3.7.3 says of the earth",
       "type": "scripture",
       "source": "brihadaranyaka-upanishad 3.7.3–3.7.14",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: this is the vision of the inner ruler in the deities; darkness is the outer darkness that covers, and light its opposite",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 3.7.4–3.7.14 (bhashya/brihadaranyaka-upanishad.txt, ## 3.7.4)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -29,27 +29,28 @@
       "fact": "Śaṅkara: 'with regard to beings' means the vision of the inner ruler in beings from Brahmā down to a clump of grass",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 3.7.14–3.7.15 (bhashya/brihadaranyaka-upanishad.txt, ## 3.7.4)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "3.7.16": [
    {
-    "hi": "अब खोज अपने ही देहमें आती है: प्राण, वाणी, आँख, कान, मन, त्वचा, बुद्धि। इन्हें हम “मेरा” कहते हैं, पर इनमें कोई नहीं जानता कि उसे भीतरसे कौन चलाता है। शंकराचार्य यहाँ पूछते हैं: देवता इतने सामर्थ्यवान् हैं, फिर वे भी मनुष्योंकी तरह अपने भीतर बैठेको क्यों नहीं जानते? उत्तर 3.7.23 में मिलेगा: जो देखनेवाला है, वह देखी जानेवाली वस्तु नहीं बनता।",
-    "en": "The search now comes into one's own body: breath, speech, eye, ear, mind, skin, intellect. We call them “mine”, yet none of them knows who moves it from within. Śaṅkara raises a question here: the gods are so powerful; why do they, like human beings, not know the one seated in them? The answer comes in 3.7.23: the one who sees does not become a thing seen.",
+    "hi": "अब खोज अपनी ही देहमें आती है: प्राण, वाणी, आँख, कान, मन, त्वचा, बुद्धि और वीर्य। इन्हें हम “मेरा” कहते हैं, पर इनमें कोई नहीं जानता कि उसे भीतरसे कौन चलाता है। शंकराचार्य यहाँ पूछते हैं: देवता इतने सामर्थ्यवान् हैं, फिर वे भी मनुष्योंकी तरह अपने भीतर बैठेको क्यों नहीं जानते? उत्तर 3.7.23 में मिलेगा: जो देखनेवाला है, वह देखी जानेवाली वस्तु नहीं बनता।",
+    "en": "The search now comes into one's own body: breath, speech, eye, ear, mind, skin, intellect and semen. We call them “mine”, yet none of them knows who moves it from within. Śaṅkara raises a question here: the gods are so powerful; why do they, like human beings, not know the one seated in them? The answer comes in 3.7.23: the one who sees does not become a thing seen.",
     "facts": [
      {
       "fact": "3.7.16–3.7.23 take up what is within the body: prāṇa, speech, eye, ear, mind, skin, intellect and semen",
       "type": "scripture",
       "source": "brihadaranyaka-upanishad 3.7.16–3.7.23",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary left semen out of the list"
      },
      {
       "fact": "Śaṅkara: why do the deities, great as they are, not know the ruler who dwells in them, like men? Because he is unseen, never an object of anyone's sight, himself the seer",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 3.7.15–3.7.23 (bhashya/brihadaranyaka-upanishad.txt, ## 3.7.15)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -63,19 +64,19 @@
       "fact": "The Mādhyandina recension reads 'he who dwells in the Self, whom the Self does not know' where the Kāṇva reads 'in vijñāna'; both Śaṅkara and Rāmānuja take it of the individual soul",
       "type": "commentary",
       "source": "Śaṅkara on Vedānta Sūtra 1.2.20, Thibaut's translation (SBE 34): https://sacred-texts.com/hin/sbe34/sbe34057.htm; Rāmānuja's Śrī Bhāṣya on Vedānta Sūtra 1.2.21, Thibaut's translation (SBE 48): https://www.wisdomlib.org/hinduism/book/brahma-sutras-ramanuja/d/doc1083731.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: two inner Selves are impossible; the one Self is treated as two because of the limiting adjunct, like the space in a jar and the universal space",
       "type": "commentary",
       "source": "Śaṅkara on Vedānta Sūtra 1.2.20, Thibaut's translation (SBE 34): https://sacred-texts.com/hin/sbe34/sbe34057.htm",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: since the individual soul is ruled by the inner ruler, the ruler is different from it: the highest Self, Nārāyaṇa",
       "type": "commentary",
       "source": "Rāmānuja's Śrī Bhāṣya on Vedānta Sūtra 1.2.21, Thibaut's translation (SBE 48): https://www.wisdomlib.org/hinduism/book/brahma-sutras-ramanuja/d/doc1083731.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -89,19 +90,19 @@
       "fact": "Śaṅkara: from 'whom the earth does not know' it would follow that the knowers who are ruled are other than the ruler; 'there is no other seer' is said to remove that doubt",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 3.7.23 (bhashya/brihadaranyaka-upanishad.txt, ## 3.7.15)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: the sentence denies another ruler of this ruler; his seeing does not depend on organs but belongs to his nature",
       "type": "commentary",
       "source": "Rāmānuja's Śrī Bhāṣya on Vedānta Sūtra 1.2.19, Thibaut's translation (SBE 48): https://www.wisdomlib.org/hinduism/book/brahma-sutras-ramanuja/d/doc1083729.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: there is no other independent knower; all souls suffer, and if they were independent they never would",
       "type": "commentary",
       "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on 3.7, “nānyo vettā svatantro 'sti jīvāḥ sarve hi duḥkhinaḥ yadi svatantrā naivaite duḥkhinaḥ syuḥ kadācana” (bhashya/brihadaranyaka-upanishad.txt, ## 3.7.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -115,13 +116,13 @@
       "fact": "Śaṅkara: having been forbidden before and stopped for fear of her head falling, she asks the brāhmaṇas' permission to question again",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 3.8.1 (bhashya/brihadaranyaka-upanishad.txt, ## 3.8.1)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: though she knows her own husband's strength of knowledge, she lets the brāhmaṇas know that he cannot be defeated, and asks for their benefit",
       "type": "commentary",
       "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on 3.8, “svabhartur vidyābalaṃ jānanty api … teṣām upakārārthaṃ ca papraccha” (bhashya/brihadaranyaka-upanishad.txt, ## 3.8.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -135,7 +136,7 @@
       "fact": "Śaṅkara: the simile is given to show that the two questions are hard to answer; 'tell me, if you are a knower of Brahman'",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 3.8.2 (bhashya/brihadaranyaka-upanishad.txt, ## 3.8.2)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -149,13 +150,13 @@
       "fact": "Gārgī's earlier question went up from water through one world after another",
       "type": "scripture",
       "source": "brihadaranyaka-upanishad 3.6.1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: what is above, below and between heaven and earth, with past, present and future, is the whole of duality",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 3.8.3 (bhashya/brihadaranyaka-upanishad.txt, ## 3.8.3)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -163,25 +164,25 @@
   "3.8.4": [
    {
     "hi": "उत्तर है आकाश; पर यह वह आकाश नहीं जो सिरके ऊपर दीखता है, क्योंकि भूत, वर्तमान और भविष्य भी इसीमें हैं। वह क्या है, इसपर आचार्योंके अपने-अपने नाम हैं। शंकराचार्य: वह अप्रकट दशा, जिसमें प्रकट जगत् बननेसे पहले, रहते हुए और मिटनेके बाद रहता है। रामानुजाचार्य: सूक्ष्म मूल प्रकृति, जिसने अभी रूप नहीं लिया। मध्वाचार्य: सबको आश्रय देनेवाली श्रीदेवी। तीनोंमें यह बात एक है कि यात्रा यहाँ पूरी नहीं होती; इसका भी कोई आधार है।",
-    "en": "The answer is space; but not the sky we see overhead, since past, present and future are in it too. The teachers name it each in his own way. Śaṅkara: the unmanifest state in which the manifest world rests before it arises, while it lasts and after it dissolves. Rāmānuja: subtle primal matter that has not yet taken form. Madhva: the goddess Śrī, who gives shelter to all. On one thing all three agree: the journey does not end here, for this too has a support.",
+    "en": "The answer is space; but not the sky we see overhead, since past, present and future are in it too. The teachers name it each in his own way. Śaṅkara: the unmanifest state in which the manifest world rests before it arises, while it lasts and after it dissolves. Rāmānuja: subtle primal matter that has not yet taken form. Madhva: the goddess Śrī, the support of all. On one thing all three agree: the journey does not end here, for this too has a support.",
     "facts": [
      {
       "fact": "Śaṅkara: the manifest world, the sūtra, abides in unmanifest space in all three times, at its arising, in its lasting and at its dissolution",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 3.8.4 (bhashya/brihadaranyaka-upanishad.txt, ## 3.8.4)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: the space here is not the ordinary element, since all that is past, present and future rests on it, but unevolved matter; the Imperishable supports it",
       "type": "commentary",
       "source": "Rāmānuja's Śrī Bhāṣya on Vedānta Sūtra 1.3.9, Thibaut's translation (SBE 48): https://www.wisdomlib.org/hinduism/book/brahma-sutras-ramanuja/d/doc1083753.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: the word space here denotes Śrī, the support of all, and her support is Viṣṇu, the supreme",
       "type": "commentary",
       "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on 3.8, “dīpter ākāśaśabdoktā śrīr hi sarvāśrayā matā tadāśrayaḥ paro viṣṇuḥ” (bhashya/brihadaranyaka-upanishad.txt, ## 3.8.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -195,7 +196,7 @@
       "fact": "Śaṅkara: the salutation shows how hard the question was to answer, since the sūtra itself is beyond the reach of others, let alone that in which it is woven",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 3.8.5 (bhashya/brihadaranyaka-upanishad.txt, ## 3.8.5)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -209,45 +210,46 @@
       "fact": "Śaṅkara: the question and answer are repeated only to make the same meaning certain; nothing new is said",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 3.8.6 (bhashya/brihadaranyaka-upanishad.txt, ## 3.8.6)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the Imperishable cannot be spoken of; if he does not answer, he is defeated for not understanding, and if he speaks of what cannot be spoken of, for contradiction; so Gārgī thinks the question unanswerable",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 3.8.7 (bhashya/brihadaranyaka-upanishad.txt, ## 3.8.7)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "3.8.8": [
    {
-    "hi": "याज्ञवल्क्य जालसे निकल जाते हैं: “यह ब्रह्मको जाननेवाले कहते हैं।” फिर वे बताते नहीं कि वह क्या है; एक-एक करके हटाते हैं कि क्या नहीं है। शंकराचार्य इसे बातचीतकी तरह सुनते हैं: मोटा नहीं, तो क्या सूक्ष्म होगा? वह भी नहीं। छाया? हवा? आकाश? कोई नहीं। आँखसे पकड़ी जानेवाली हर वस्तु छूट गयी, और आँखें भी। उनके अनुसार वह एक और अद्वितीय है, उसपर कोई विशेषण ठहर नहीं सकता। रामानुजाचार्यके अनुसार अक्षर परब्रह्म है, जो मूल प्रकृतिको भी धारण करता है। मध्वाचार्यके अनुसार ये “नहीं” भगवान्‌को रूपहीन नहीं बताते; वे हमारे जाने हुए मोटे और सूक्ष्म, सबसे निराले हैं।",
-    "en": "Yājñavalkya slips out of the snare: “This is what the knowers of Brahman say.” Then he does not tell what it is; one by one he takes away what it is not. Śaṅkara hears it as a conversation: not gross, so is it fine? Not that either. A shadow, then? Air? Space? None of them. Everything the eye could catch has gone, and the eye too. It is one without a second, he says, and no description can settle on it. For Rāmānuja the Imperishable is the highest Brahman, which upholds even primal matter. For Madhva these denials do not make the Lord formless; he is unlike anything gross or fine that we know.",
+    "hi": "याज्ञवल्क्य जालसे निकल जाते हैं: “यह ब्रह्मको जाननेवाले कहते हैं।” फिर वे बताते नहीं कि वह क्या है; एक-एक करके हटाते हैं कि क्या नहीं है। शंकराचार्य इसे बातचीतकी तरह सुनते हैं: मोटा नहीं, तो क्या सूक्ष्म होगा? वह भी नहीं। छाया? हवा? आकाश? कोई नहीं। आँखसे पकड़ी जानेवाली हर वस्तु छूट गयी, और आँखें भी। उनके अनुसार वह एक और अद्वितीय है, उसपर कोई विशेषण ठहर नहीं सकता। रामानुजाचार्यके अनुसार अक्षर परब्रह्म है, जो मूल प्रकृतिको भी धारण करता है। मध्वाचार्यके अनुसार इन “नहीं” का अर्थ यह नहीं कि भगवान्‌में स्थूलता आदि हैं ही नहीं; अर्थ यह है कि वे हमारे जाने हुए हर मोटे और सूक्ष्मसे निराले हैं।",
+    "en": "Yājñavalkya slips out of the snare: “This is what the knowers of Brahman say.” Then he does not tell what it is; one by one he takes away what it is not. Śaṅkara hears it as a conversation: not gross, so is it fine? Not that either. A shadow, then? Air? Space? None of them. Everything the eye could catch has gone, and the eye too. It is one without a second, he says, and no description can settle on it. For Rāmānuja the Imperishable is the highest Brahman, which upholds even primal matter. For Madhva these denials do not mean that grossness and the rest are simply absent in the Lord; they mean that he is unlike anything gross or fine that we know.",
     "facts": [
      {
       "fact": "Śaṅkara: by saying that the knowers of Brahman declare it, he avoids both faults, of speaking the unspeakable and of not understanding",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 3.8.8 (bhashya/brihadaranyaka-upanishad.txt, ## 3.8.8)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: each denial answers a guess raised by the one before; it is free of every attribute, for it is one without a second",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 3.8.8 (bhashya/brihadaranyaka-upanishad.txt, ## 3.8.8)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: the Imperishable is the highest Brahman, because it supports unevolved matter",
       "type": "commentary",
       "source": "Rāmānuja's Śrī Bhāṣya on Vedānta Sūtra 1.3.9, Thibaut's translation (SBE 48): https://www.wisdomlib.org/hinduism/book/brahma-sutras-ramanuja/d/doc1083753.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: Janārdana is called not gross and so on because he is unlike the known gross and subtle, not because he lacks grossness and the like",
       "type": "commentary",
       "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on 3.8, “prasiddhasthūlasūkṣmādivailakṣaṇyāj janārdanaḥ asthūlādir iti prokto naiva sthaulyādyabhāvataḥ” (bhashya/brihadaranyaka-upanishad.txt, ## 3.8.1, Setutila edition)",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary said that the denials do not make the Lord formless; the bhāṣya speaks of grossness and the like, not of form"
      }
     ]
    }
@@ -261,63 +263,64 @@
       "fact": "Śaṅkara: the denials already imply that it exists, but as a doubt may remain in ordinary minds, an inference is given: as a kingdom stays whole and orderly under a king's rule, so the world under the Imperishable",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 3.8.9 (bhashya/brihadaranyaka-upanishad.txt, ## 3.8.9)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: sun and moon are like lamps made and held by one who knows their use; the parts of time are like an accountant appointed by a master; rivers keep their direction",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 3.8.9 (bhashya/brihadaranyaka-upanishad.txt, ## 3.8.9)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: what is given, the givers and the receivers are seen to perish, yet those who know praise givers; this would not be so without a ruler who joins the doer with the fruit",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 3.8.9 (bhashya/brihadaranyaka-upanishad.txt, ## 3.8.9)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: such supreme command cannot belong to an individual soul, bound or released; the Imperishable is the supreme Person",
       "type": "commentary",
       "source": "Rāmānuja's Śrī Bhāṣya on Vedānta Sūtra 1.3.10, Thibaut's translation (SBE 48): https://www.wisdomlib.org/hinduism/book/brahma-sutras-ramanuja/d/doc1083754.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: that Śrī is the support of all is itself by Viṣṇu's rule; he alone is independent",
       "type": "commentary",
       "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on 3.8, “ādhāratvaṃ śriyo yac ca tac ca viṣṇoḥ praśāsanāt” (bhashya/brihadaranyaka-upanishad.txt, ## 3.8.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "3.8.10": [
    {
-    "hi": "हजारों वर्षकी तपस्या, और अन्तमें सब चुक जाता है! कर्म जितना भी बड़ा हो, उसका फल नपा हुआ है; भोगा और समाप्त। “कृपण” का चित्र शंकराचार्य यों खोलते हैं: मूल्य देकर खरीदे हुए दासकी तरह, जो बस अपने कियेका फल भोगता और जन्म-मरणमें घूमता है। अन्तिम वाक्य “ब्राह्मण”का अर्थ भी बदल देता है: यहाँ वह जन्मसे नहीं, अक्षरको जानकर संसारसे जानेसे पहचाना गया। रामानुजाचार्य भी यही कहते हैं कि इसे न जाननेसे संसार है और जाननेसे अमृतत्व।",
-    "en": "Thousands of years of austerity, and in the end it is all used up! However great a deed, its fruit is measured; it is enjoyed, and it is over. Śaṅkara opens the picture in kṛpaṇa, one to be pitied: such a person is like a slave bought for a price, living only on the fruit of what he has done and going round through birth and death. The last sentence also gives “brāhmaṇa” another sense: here he is known by departing with knowledge of the Imperishable, not by birth. Rāmānuja too says that not knowing it means the round of births, and knowing it, immortality.",
+    "hi": "हजारों वर्षकी तपस्या, और अन्तमें सब चुक जाता है! कर्म जितना भी बड़ा हो, उसका फल नपा हुआ है; भोगा और समाप्त। “कृपण” का चित्र शंकराचार्य यों खोलते हैं: मूल्य देकर खरीदे हुए दासकी तरह, जो बस अपने कियेका फल भोगता और जन्म-मरणमें घूमता है। अन्तिम वाक्य “ब्राह्मण”का अर्थ भी बदल देता है: यहाँ ब्राह्मण वह है जो अक्षरको जानकर इस लोकसे जाता है। रामानुजाचार्य भी यही कहते हैं कि इसे न जाननेसे संसार है और जाननेसे अमृतत्व।",
+    "en": "Thousands of years of austerity, and in the end it is all used up! However great a deed, its fruit is measured; it is enjoyed, and it is over. Śaṅkara opens the picture in kṛpaṇa, one to be pitied: such a person is like a slave bought for a price, living only on the fruit of what he has done and going round through birth and death. The last sentence also gives “brāhmaṇa” another sense: here it is the one who leaves this world knowing the Imperishable. Rāmānuja too says that not knowing it means the round of births, and knowing it, immortality.",
     "facts": [
      {
       "fact": "Śaṅkara: the fruit of such works has an end, and when it has been enjoyed the works are exhausted",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 3.8.10 (bhashya/brihadaranyaka-upanishad.txt, ## 3.8.10)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the kṛpaṇa is like a slave or the like bought for a price, who only enjoys the fruit of what he has done and wanders through birth and death",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 3.8.10 (bhashya/brihadaranyaka-upanishad.txt, ## 3.8.10)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The verse itself calls brāhmaṇa the one who departs knowing the Imperishable",
       "type": "scripture",
       "source": "brihadaranyaka-upanishad 3.8.10",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary added 'not by birth', which neither the verse nor the bhāṣya says here"
      },
      {
       "fact": "Rāmānuja: ignorance of the Imperishable leads to transmigration and knowledge of it to immortality, so it is the highest Brahman",
       "type": "commentary",
       "source": "Rāmānuja's Śrī Bhāṣya on Vedānta Sūtra 1.3.11, Thibaut's translation (SBE 48): https://www.wisdomlib.org/hinduism/book/brahma-sutras-ramanuja/d/doc1083755.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -331,19 +334,19 @@
       "fact": "Śaṅkara: the verse answers the thought that its rule might be that of something insentient, like fire's burning; it is the seer everywhere, through every mind and intellect, and not insentient matter",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 3.8.11 (bhashya/brihadaranyaka-upanishad.txt, ## 3.8.11) and the end of ## 3.8.10",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: that it sees excludes non-intelligent matter, and that it sees all while unseen by any excludes the individual soul",
       "type": "commentary",
       "source": "Rāmānuja's Śrī Bhāṣya on Vedānta Sūtra 1.3.11, Thibaut's translation (SBE 48): https://www.wisdomlib.org/hinduism/book/brahma-sutras-ramanuja/d/doc1083755.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: this in which space is woven is the furthest limit and the highest goal",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 3.8.11 (bhashya/brihadaranyaka-upanishad.txt, ## 3.8.11)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -357,19 +360,19 @@
       "fact": "Śaṅkara: to be freed from him by a salutation is to be thought much of; victory over him is not to be hoped for even in the mind",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 3.8.12 (bhashya/brihadaranyaka-upanishad.txt, ## 3.8.12)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the difference between the knower of the field, the inner ruler and the Imperishable is made by limiting adjuncts only: with body and organs it is called the soul, with eternal unsurpassed knowledge and power the inner ruler, the Lord, and without adjunct the Imperishable",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 3.8.12 (bhashya/brihadaranyaka-upanishad.txt, ## 3.8.12)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: the inner ruler is the highest Self, Nārāyaṇa, different from the individual soul; the Imperishable is the supreme Person, and the soul is excluded",
       "type": "commentary",
       "source": "Rāmānuja's Śrī Bhāṣya on Vedānta Sūtra 1.2.21 and 1.3.10–11, Thibaut's translation (SBE 48): https://www.wisdomlib.org/hinduism/book/brahma-sutras-ramanuja/d/doc1083731.html, https://www.wisdomlib.org/hinduism/book/brahma-sutras-ramanuja/d/doc1083754.html and https://www.wisdomlib.org/hinduism/book/brahma-sutras-ramanuja/d/doc1083755.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -383,19 +386,19 @@
       "fact": "The numbers are three and three hundred and three and three thousand (3,306), thirty-three, six, three, two, one and a half, one, and Śākalya assents to each",
       "type": "scripture",
       "source": "brihadaranyaka-upanishad 3.9.1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the questions are about the number of the gods in contraction and expansion; the endless gods are included in fewer and fewer up to the one prāṇa, and the endless expansion is of that one",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 3.9.1 (bhashya/brihadaranyaka-upanishad.txt, ## 3.9.1) and ## 3.9.9",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: the thirty-three have the others as their retinue, and so on step by step, each group dependent on the higher; the one Lord Puruṣottama alone is independent",
       "type": "commentary",
       "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on 3.9, “trayastriṃśat surāṇāṃ hi parivārās tataḥ pare … eka eva svatantro 'sau bhagavān puruṣottamaḥ” (bhashya/brihadaranyaka-upanishad.txt, ## 3.9.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -409,27 +412,27 @@
       "fact": "Śaṅkara: the three hundred and three and the rest are the glories, the manifestations, of the thirty-three, who alone are the gods in truth",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 3.9.2 (bhashya/brihadaranyaka-upanishad.txt, ## 3.9.2)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The Vasus are fire, earth, air and the rest, the Rudras the prāṇas in a person, the Ādityas the months of the year",
       "type": "scripture",
       "source": "brihadaranyaka-upanishad 3.9.3–3.9.5",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "3.9.3": [
    {
-    "hi": "आठ वसु वे हैं जिनके बिना कोई जी नहीं सकता: पैरोंके नीचे धरती, साँसके लिये हवा, गरमी, प्रकाश, आकाश। शंकराचार्यके अनुसार यही हमारे देह और इन्द्रियोंका रूप भी लेते हैं। इसलिये हम जगत्‌में बसे हैं और जगत् हममें। जिसमें बसे हैं, उसीको यहाँ देवता कहा गया।",
+    "hi": "आठ वसु वे हैं जिनके बिना कोई जी नहीं सकता: पैरोंके नीचे धरती, साँसके लिये हवा, गरमी, प्रकाश, आकाश। शंकराचार्यके अनुसार यही हमारी देह और इन्द्रियोंका रूप भी लेते हैं। इसलिये हम जगत्‌में बसे हैं और जगत् हममें। जिसमें बसे हैं, उसीको यहाँ देवता कहा गया।",
     "en": "The eight Vasus are those without whom nobody can live: the ground underfoot, air to breathe, warmth, light, open space. They also take the form, says Śaṅkara, of our bodies and senses. We are lodged in the world, then, and the world in us. What gives us our dwelling is here called a god.",
     "facts": [
      {
       "fact": "Śaṅkara: the eight from fire to the stars turn into the aggregate of bodies and organs of living beings and into their dwelling, and so make all this world dwell, and dwell themselves",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 3.9.3 (bhashya/brihadaranyaka-upanishad.txt, ## 3.9.3)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -443,7 +446,7 @@
       "fact": "Śaṅkara: the ten organs and the mind, when they depart from the mortal body at the exhaustion of the fruit of action, make its relations weep",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 3.9.4 (bhashya/brihadaranyaka-upanishad.txt, ## 3.9.4)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -457,7 +460,7 @@
       "fact": "Śaṅkara: the twelve months, turning again and again, go on taking up the lifespans of beings and the fruits of their action; hence they are Ādityas",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 3.9.5 (bhashya/brihadaranyaka-upanishad.txt, ## 3.9.5)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -471,13 +474,13 @@
       "fact": "Śaṅkara: aśani is the thunderbolt, the strength that slays living beings; that is Indra, for it is his work",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 3.9.6 (bhashya/brihadaranyaka-upanishad.txt, ## 3.9.6)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: animals are the means of the sacrifice; as the sacrifice has no form and depends on animals as its means, they are called the sacrifice",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 3.9.6 (bhashya/brihadaranyaka-upanishad.txt, ## 3.9.6)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -491,85 +494,87 @@
       "fact": "Śaṅkara: earth and fire together are one god, the mid-region and air the second, heaven and the sun the third",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 3.9.8 (bhashya/brihadaranyaka-upanishad.txt, ## 3.9.8)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: in food and prāṇa all the gods named before are included",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 3.9.8 (bhashya/brihadaranyaka-upanishad.txt, ## 3.9.8)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "3.9.9": [
    {
-    "hi": "“डेढ़” आधा देवता नहीं, शब्दका खेल है: जिसके होनेसे सब बढ़ता है, वह अध्यर्ध। साँस रुके तो बढ़ना भी रुके। और अन्तमें एक: प्राण, जो ब्रह्म है। शंकराचार्यके अनुसार एक और अनन्त, दोनों गिनतियाँ उसीकी हैं; नाम, रूप और कामके भेदसे वही अनेक कहलाता है। मध्वाचार्यके अनुसार “डेढ़” वायु हैं, क्योंकि उनके गुण दूसरे देवताओंसे डेढ़ गुने हैं; और “एक” प्राण स्वयं भगवान् विष्णु हैं, जिनके समान दूसरा कोई नहीं।",
-    "en": "“One and a half” is a play on a word, not half a god: that through which everything grows is adhyardha. Let the breath stop, and growing stops. And at last one: prāṇa, which is Brahman. Both numbers, the one and the endless, belong to it, says Śaṅkara; through differences of name, form and work the one is called many. For Madhva the “one and a half” is Vāyu, whose virtues are half as great again as those of the other gods; and the “one”, prāṇa, is Lord Viṣṇu himself, who has no equal.",
+    "hi": "“डेढ़” आधा देवता नहीं, शब्दका खेल है: बहनेवाली वायु “अध्यर्ध” कहलाती है, क्योंकि उसके होनेसे ही सब बढ़ता है। साँस रुके तो बढ़ना भी रुके। और अन्तमें एक: प्राण, जो ब्रह्म है। शंकराचार्यके अनुसार एक और अनन्त, दोनों गिनतियाँ उसीकी हैं; नाम, रूप और कामके भेदसे वही अनेक कहलाता है। मध्वाचार्यके अनुसार “डेढ़” वायु हैं, क्योंकि उनके गुण दूसरे देवताओंसे डेढ़ गुने हैं; और “एक” प्राण स्वयं भगवान् विष्णु हैं, जिनके समान दूसरा कोई नहीं।",
+    "en": "“One and a half” is a play on a word, not half a god: the blowing air is called adhyardha because it is through it that everything grows. Let the breath stop, and growing stops. And at last one: prāṇa, which is Brahman. Both numbers, the one and the endless, belong to it, says Śaṅkara; through differences of name, form and work the one is called many. For Madhva the “one and a half” is Vāyu, whose virtues are half as great again as those of the other gods; and the “one”, prāṇa, is Lord Viṣṇu himself, who has no equal.",
     "facts": [
      {
-      "fact": "Śaṅkara: when Vāyu is present all this attains growth, so he is adhyardha",
+      "fact": "Śaṅkara: when Vāyu, the blowing air, is present all this attains growth, so he is called adhyardha",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 3.9.9 (bhashya/brihadaranyaka-upanishad.txt, ## 3.9.9)",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary did not say that the one and a half is the air"
      },
      {
       "fact": "Śaṅkara: prāṇa alone is one, endless and of the numbers between; the one god has different names, forms, actions, qualities and powers through difference of function",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 3.9.9 (bhashya/brihadaranyaka-upanishad.txt, ## 3.9.9)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: Vāyu's qualities are always one and a half times those of the host of the gods, so he is called adhyardha; prāṇa is Viṣṇu, called one because there is no other like him",
       "type": "commentary",
       "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on 3.9, “prāṇo hi bhagavān viṣṇur adhyardho vāyur ucyate … eka ity ucyate nityaṃ yasmān nānyas tathāvidhaḥ” (bhashya/brihadaranyaka-upanishad.txt, ## 3.9.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "3.9.10": [
    {
-    "hi": "एकतक पहुँचकर अब उसी एकको आठ रूपोंमें देखा जाता है: देह, काम, सूर्य, सुननेमें बसा पुरुष, छाया, दर्पणका प्रतिबिम्ब, जल और पुत्र। हर बार ढाँचा वही है: वह कहाँ रहता है, किससे देखता है, और किससे उपजा। शंकराचार्यके अनुसार ये एक ही प्राणके भेद हैं, ध्यानके लिये अलग-अलग बताये गये। शाकल्यके प्रश्नमें चुभन है: इसे जाने बिना ही तुम पण्डित बनते हो! याज्ञवल्क्य हर बार कहते हैं, “मैं जानता हूँ; और पूछो।” शंकराचार्य शाकल्यको अंकुशसे छेड़े हुए हाथी-जैसा बताते हैं: अब पूछना जाननेके लिये नहीं, क्रोधसे है।",
-    "en": "Having come to the one, the teaching now looks at that one in eight forms: the body, desire, the sun, the one in hearing, shadow, the reflection in a mirror, water and the son. The frame is the same each time: where he lives, by what he sees, and from what he has arisen. These are divisions of the one prāṇa, says Śaṅkara, set out separately for meditation. Śākalya's question has a sting: you pose as learned without knowing this! Each time Yājñavalkya replies, “I know; ask on.” Śaṅkara likens Śākalya to an elephant pricked by the goad: he is asking now out of anger, not to learn.",
+    "hi": "एकतक पहुँचकर अब उसी एकको आठ रूपोंमें देखा जाता है: देह, काम, सूर्य, सुननेमें बसा पुरुष, छाया, दर्पणका प्रतिबिम्ब, जल और पुत्र। हर बार ढाँचा वही है: वह कहाँ रहता है, किससे देखता है, और किससे उपजा। शंकराचार्यके अनुसार ये एक ही प्राणके भेद हैं, ध्यानके लिये अलग-अलग बताये गये। शाकल्यके प्रश्नमें चुभन है: इसे जाने बिना ही तुम पण्डित बनते हो! याज्ञवल्क्य हर बार कहते हैं, “मैं जानता हूँ; और पूछो।” शंकराचार्य शाकल्यको अंकुशसे छेड़े हुए हाथी-जैसा बताते हैं: अब वे क्रोधमें पूछते जाते हैं।",
+    "en": "Having come to the one, the teaching now looks at that one in eight forms: the body, desire, the sun, the one in hearing, shadow, the reflection in a mirror, water and the son. The frame is the same each time: where he lives, by what he sees, and from what he has arisen. These are divisions of the one prāṇa, says Śaṅkara, set out separately for meditation. Śākalya's question has a sting: you pose as learned without knowing this! Each time Yājñavalkya replies, “I know; ask on.” Śaṅkara likens Śākalya to an elephant pricked by the goad: he now asks on in anger.",
     "facts": [
      {
       "fact": "3.9.10–3.9.17 name eight persons: of the body, of desire, in the sun, in hearing, of shadow, in the mirror, in the waters and of the son, each with abode, loka and deity",
       "type": "scripture",
       "source": "brihadaranyaka-upanishad 3.9.10–3.9.17",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: each god, divided threefold in these eight ways, is a division of prāṇa taught for meditation; the deity is that from which each arises",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 3.9.10 (bhashya/brihadaranyaka-upanishad.txt, ## 3.9.10), the end of ## 3.9.9 and the opening of ## 3.9.18",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: Śākalya means 'without knowing him you think yourself a learned man'; provoked, he asks on in anger like an elephant pricked by a goad",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 3.9.10 (bhashya/brihadaranyaka-upanishad.txt, ## 3.9.10)",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary added that he no longer asks in order to learn, which the bhāṣya does not say"
      }
     ]
    }
   ],
   "3.9.11": [
    {
-    "hi": "चाह कहाँसे जलती है? उत्तर उस सभाके पुरुषोंकी दृष्टिसे है: स्त्रियोंसे। शंकराचार्य यहाँ कामका अर्थ स्त्री-संगकी चाह लेते हैं और कहते हैं कि वह स्त्रीसे ही भड़कती है। इसमें स्त्रीकी निन्दा नहीं; हर पुरुषके पीछे वह बताया जा रहा है जिससे वह उपजा, और चाह अपने विषयसे उपजती है। मध्वाचार्यका पाठ अलग है: यहाँ काम देवता प्रद्युम्न हैं, और “स्त्रियाँ” श्री, सरस्वती और उमा देवियाँ हैं।",
-    "en": "What sets desire alight? The answer is given from the side of the men of that assembly: women. Śaṅkara takes desire here as the longing for union with a woman, and says that it is kindled by her. No blame of women is meant; for each of these persons the verses name that from which he has arisen, and desire arises from what it desires. Madhva reads it differently: desire here is the god Pradyumna, and the “women” are the goddesses Śrī, Sarasvatī and Umā.",
+    "hi": "चाह कहाँसे जलती है? उत्तर पुरुषकी ओरसे कहा गया है: स्त्रियोंसे। शंकराचार्य यहाँ कामका अर्थ स्त्री-संगकी चाह लेते हैं और कहते हैं कि वह स्त्रीसे ही भड़कती है। इसमें स्त्रीकी निन्दा नहीं; हर पुरुषके पीछे वह बताया जा रहा है जिससे वह उपजा, और चाह अपने विषयसे उपजती है। मध्वाचार्यका पाठ अलग है: यहाँ काम देवता प्रद्युम्न हैं, और “स्त्रियाँ” श्री, सरस्वती और उमा देवियाँ हैं।",
+    "en": "What sets desire alight? The answer speaks from a man's side: women. Śaṅkara takes desire here as the longing for union with a woman, and says that it is kindled by her. No blame of women is meant; for each of these persons the verses name that from which he has arisen, and desire arises from what it desires. Madhva reads it differently: desire here is the god Pradyumna, and the “women” are the goddesses Śrī, Sarasvatī and Umā.",
     "facts": [
      {
       "fact": "Śaṅkara: desire is the longing for union with a woman, and its deity is women, because it is from woman that desire is kindled; deity in this section means that from which the person arises",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 3.9.11 (bhashya/brihadaranyaka-upanishad.txt, ## 3.9.11) and ## 3.9.10",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: the desire here is Pradyumna, and the women are Śrī, Gīr (Sarasvatī) and Umā",
       "type": "commentary",
       "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on 3.9, “kāmaḥ pradyumna ucyate … striyaḥ śrīr gīr umā tathā” (bhashya/brihadaranyaka-upanishad.txt, ## 3.9.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -583,13 +588,13 @@
       "fact": "Śaṅkara: the brāhmaṇas have surely made you their tongs for live coals, and you do not understand that you are being burnt by me",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 3.9.18 (bhashya/brihadaranyaka-upanishad.txt, ## 3.9.18)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śākalya questions on, cannot answer Yājñavalkya's question and his head falls off",
       "type": "scripture",
       "source": "brihadaranyaka-upanishad 3.9.26",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -612,7 +617,7 @@
   "3.7.20": "part of the list within the body, opened at 3.7.16",
   "3.7.21": "part of the list within the body, opened at 3.7.16",
   "3.8.6": "the first question asked again word for word, to make the answer sure: opened at 3.8.7",
-  "3.9.7": "part of the counting down of the gods opened at 3.9.1: the Vasus of 3.9.3 without the moon and the stars",
+  "3.9.7": "part of the counting down of the gods opened at 3.9.1 and 3.9.8: the Vasus of 3.9.3 without the moon and the stars",
   "3.9.12": "one of the eight persons, opened at 3.9.10",
   "3.9.13": "one of the eight persons, opened at 3.9.10",
   "3.9.14": "one of the eight persons, opened at 3.9.10",
@@ -620,5 +625,6 @@
   "3.9.16": "one of the eight persons, opened at 3.9.10",
   "3.9.17": "one of the eight persons, opened at 3.9.10"
  },
- "checked": false
+ "checked": true,
+ "applied": true
 }

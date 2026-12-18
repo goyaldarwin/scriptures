@@ -9,13 +9,13 @@
       "fact": "Śaṅkara: the person in the right eye is the subtle body (liṅga), whose special seat there is known from scripture",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.3.5 (bhashya/brihadaranyaka-upanishad.txt, ## 2.3.5)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: the person in the right eye, like the one in the orb, is Viṣṇu",
       "type": "commentary",
       "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on this brāhmaṇa (bhashya/brihadaranyaka-upanishad.txt, ## 2.3.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -23,37 +23,37 @@
   "2.3.6": [
    {
     "hi": "रंगोंकी लम्बी सूचीके बाद भाषा रुक जाती है: नेति नेति। शंकराचार्यके अनुसार शब्द नाम, रूप, कर्म, जाति या गुणके सहारे चलता है, और ब्रह्ममें इनमेंसे कुछ नहीं; इसलिये उसे केवल इन सबको हटाकर दिखाया जा सकता है। “नेति” दो बार इसलिये कि जो भी मनमें आये, वह सब हटे, और खोज अपने ही आत्मामें आकर ठहरे। यह शून्य नहीं है; अन्तमें नाम दिया गया है — सत्यका सत्य। रामानुजाचार्यके अनुसार गुण नहीं, केवल सीमा नकारी गयी: ब्रह्म उतना ही नहीं है जितना कहा गया। प्राण यहाँ जीव हैं, और वह उनसे भी अधिक सत्य है। मध्वाचार्यके अनुसार दो बार “नेति” इसलिये कि भगवान् न मूर्त-जैसे हैं, न अमूर्त-जैसे; वे दोनोंसे परे हैं।",
-    "en": "After the long row of colours, language stops: neti neti. A word, says Śaṅkara, works by way of a name, a form, an action, a class or a quality, and Brahman has none of these; so he can be shown only by setting them all aside. “Not thus” is said twice so that whatever comes to mind is put away, and the search comes to rest in one's own Self. What remains is no void: a name is given at the end, the truth of the truth. Rāmānuja holds that limits are denied here, not qualities: Brahman is more than all that has been said. The prāṇas, for him, are the souls, and he is truer even than they. For Madhva it is said twice because the Lord is like neither the formed nor the formless, but beyond both.",
+    "en": "After the long row of colours, language stops: neti neti. A word, says Śaṅkara, works by way of a name, a form, an action, a class or a quality, and Brahman has none of these; so it can be shown only by setting them all aside. “Not thus” is said twice so that whatever comes to mind is put away, and the search comes to rest in one's own Self. What remains is no void: a name is given at the end, the truth of the truth. Rāmānuja holds that limits are denied here, not qualities: Brahman is more than all that has been said. The prāṇas, for him, are the souls, and Brahman is truer even than they. For Madhva it is said twice because the Lord is like neither the formed nor the formless, but beyond both.",
     "facts": [
      {
       "fact": "Śaṅkara: words work through name, form, action, difference, class or quality, none of which is in Brahman; so he is indicated only by denying every attribute",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.3.6 (bhashya/brihadaranyaka-upanishad.txt, ## 2.3.6)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the two negations are a repetition meant to cover everything that may present itself, after which the desire to know ends and the mind rests in the Self",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.3.6 (bhashya/brihadaranyaka-upanishad.txt, ## 2.3.6)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: “not so” denies only the limited measure of Brahman, not the attributes; nothing is higher than he",
       "type": "commentary",
       "source": "Rāmānuja's Śrībhāṣya on Brahma-sūtra 3.2.21, in Thibaut's translation (SBE 48): https://sacred-texts.com/hin/sbe48/sbe48365.htm",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: the prāṇas here are the individual souls, and the highest Self is more true than they since he undergoes no contraction or expansion of knowledge",
       "type": "commentary",
       "source": "Rāmānuja's Śrībhāṣya on Brahma-sūtra 3.2.21, in Thibaut's translation (SBE 48): https://sacred-texts.com/hin/sbe48/sbe48365.htm",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: the negation is twofold to deny likeness to both the formed and the formless; nothing is higher than he",
       "type": "commentary",
       "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on this brāhmaṇa (bhashya/brihadaranyaka-upanishad.txt, ## 2.3.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -67,7 +67,7 @@
       "fact": "Śaṅkara: he wishes to go from the householder's life to the renouncer's, asks her consent, and will part the two wives by dividing the property",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.4.1 (bhashya/brihadaranyaka-upanishad.txt, ## 2.4.1)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -81,7 +81,7 @@
       "fact": "Śaṅkara: there is no hope of immortality through wealth, that is, through the rites such as the agnihotra performed with it; it brings a life furnished with the means of enjoyment",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.4.2 (bhashya/brihadaranyaka-upanishad.txt, ## 2.4.2)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -95,7 +95,7 @@
       "fact": "Maitreyī refuses what cannot make her immortal and asks for what Yājñavalkya knows; Śaṅkara: the means to immortality",
       "type": "scripture",
       "source": "brihadaranyaka-upanishad 2.4.3; Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.4.3 (bhashya/brihadaranyaka-upanishad.txt, ## 2.4.3)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -109,39 +109,46 @@
       "fact": "Śaṅkara: he is pleased that she has rejected a means to immortality that depends on wealth, in accord with his own intention; she is to meditate on the meaning of his sentences with certainty",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.4.4 (bhashya/brihadaranyaka-upanishad.txt, ## 2.4.4)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "2.4.5": [
    {
-    "hi": "पति, पत्नी, सन्तान, धन, देवता — जिसे भी हम चाहते हैं, उस चाहके भीतर क्या है? यह प्रेमकी निन्दा नहीं, उसकी जड़की खोज है। शंकराचार्यके अनुसार सब चीजें इसलिये प्रिय लगती हैं कि उनसे अपने आत्माको सुख मिलता है; असली प्रेम आत्मासे ही है, बाकी उसीकी छाया है। तो जो सबसे प्रिय है, उसीको जानना चाहिये। केवल सुननेसे काम नहीं चलता; सुनना, विचारना और ध्यान एक हो जायँ, तब वह दीखता है। रामानुजाचार्य और मध्वाचार्यके अनुसार आत्मा यहाँ परमात्मा हैं: पति या पत्नी अपनी इच्छासे प्रिय नहीं बनते, भगवान्‌की इच्छासे बनते हैं। इसलिये देखने और ध्यान करने योग्य वे ही हैं।",
-    "en": "Husband, wife, children, wealth, the gods: whatever we love, what lies inside the loving? This does not run love down; it looks for its root. Things are dear to us, says Śaṅkara, because they bring joy to our own Self; love in the true sense is for the Self, and every other love is borrowed from it. Then what is dearest is what we ought to know. Hearing alone will not do; when hearing, reflection and meditation become one, it is seen. Rāmānuja and Madhva take the Self here to be the supreme Self: a husband or wife does not become dear by wishing to be, but by the Lord's will. He, then, is the one to be seen and meditated on.",
+    "hi": "पति, पत्नी, सन्तान, धन, देवता — जिसे भी हम चाहते हैं, उस चाहके भीतर क्या है? यह प्रेमकी निन्दा नहीं, उसकी जड़की खोज है। शंकराचार्यके अनुसार यहाँ मैत्रेयीके मनमें वैराग्य जगाया जा रहा है, जो अमृतत्वका साधन है। सब चीजें इसलिये प्रिय लगती हैं कि उनसे अपने आत्माको सुख मिलता है; असली प्रेम आत्मासे ही है, बाकी उसीकी छाया है। तो जो सबसे प्रिय है, उसीको जानना चाहिये। केवल सुननेसे काम नहीं चलता; सुनना, विचारना और ध्यान एक हो जायँ, तब वह दीखता है। रामानुजाचार्य और मध्वाचार्यके अनुसार आत्मा यहाँ परमात्मा हैं: पति या पत्नी अपनी इच्छासे प्रिय नहीं बनते, भगवान्‌की इच्छासे बनते हैं। इसलिये देखने और ध्यान करने योग्य वे ही हैं।",
+    "en": "Husband, wife, children, wealth, the gods: whatever we love, what lies inside the loving? This does not run love down; it looks for its root. Śaṅkara says the words are meant to wake detachment in Maitreyī, as a means to immortality. Things are dear to us, in his reading, because they bring joy to our own Self; love in the true sense is for the Self, and every other love is borrowed from it. Then what is dearest is what we ought to know. Hearing alone will not do; when hearing, reflection and meditation become one, it is seen. Rāmānuja and Madhva take the Self here to be the supreme Self: a husband or wife does not become dear by wishing to be, but by the Lord's will. He, then, is the one to be seen and meditated on.",
     "facts": [
      {
       "fact": "Śaṅkara: love for other things is secondary, since they serve the Self's joy; love for the Self alone is primary",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.4.5 (bhashya/brihadaranyaka-upanishad.txt, ## 2.4.5)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: right vision comes when hearing, reflection and meditation are united, not by hearing alone",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.4.5 (bhashya/brihadaranyaka-upanishad.txt, ## 2.4.5)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: husband, wife and the rest are dear by the wish of the highest Self, who makes them dear according to each person's works; the Self to be seen is the highest Self",
       "type": "commentary",
       "source": "Rāmānuja's Śrībhāṣya on Brahma-sūtra 1.4.19, in Thibaut's translation (SBE 48): https://www.ibiblio.org/sripedia/ebooks/sbe48/sbe48161.htm",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: the Self is Nārāyaṇa; husband and wife become dear by his will, not by merely wishing to be dear",
       "type": "commentary",
       "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on this brāhmaṇa (bhashya/brihadaranyaka-upanishad.txt, ## 2.4.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: wishing to teach detachment as a means to immortality, he produces dispassion towards wife, husband, sons and the rest",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.4.5 (bhashya/brihadaranyaka-upanishad.txt, ## 2.4.5)",
+      "check": "corrected",
+      "was": "the purpose Śaṅkara gives for the passage was left out"
      }
     ]
    }
@@ -155,19 +162,19 @@
       "fact": "Śaṅkara: nothing exists apart from the Self, so when it is known all is known; all is born of the Self, dissolves in it and consists of it while it lasts",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.4.6 (bhashya/brihadaranyaka-upanishad.txt, ## 2.4.6)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the class rejects the man who sees it as something other than the Self",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.4.6 (bhashya/brihadaranyaka-upanishad.txt, ## 2.4.6)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: to know brahman “elsewhere than the Self” is not to know it as dependent on the Lord; “yad ayam ātmā” means where this Self is",
       "type": "commentary",
       "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on this brāhmaṇa (bhashya/brihadaranyaka-upanishad.txt, ## 2.4.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -181,19 +188,19 @@
       "fact": "Śaṅkara: particular sounds are not grasped apart from the drum-sound in general; so in waking and dream nothing is grasped apart from consciousness",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.4.7 (bhashya/brihadaranyaka-upanishad.txt, ## 2.4.7)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: several examples are given because there are many kinds of general classes, all included at last in one, the mass of consciousness",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.4.9 (bhashya/brihadaranyaka-upanishad.txt, ## 2.4.9)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: the examples show dependence on him and his being the cause; the drum is not itself its sound",
       "type": "commentary",
       "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on this brāhmaṇa (bhashya/brihadaranyaka-upanishad.txt, ## 2.4.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -207,25 +214,25 @@
       "fact": "Śaṅkara: as sparks, smoke and flame are only fire before they separate, the world before its rise is only Brahman",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.4.10 (bhashya/brihadaranyaka-upanishad.txt, ## 2.4.10)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the Veda appears without effort like a person's breath, not from anyone's thought, and so is an independent authority",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.4.10 (bhashya/brihadaranyaka-upanishad.txt, ## 2.4.10)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: being the cause of the world from whom the Vedas are breathed forth belongs only to the supreme Person, not to the bound individual soul",
       "type": "commentary",
       "source": "Rāmānuja's Śrībhāṣya on Brahma-sūtra 1.4.19, in Thibaut's translation (SBE 48): https://www.ibiblio.org/sripedia/ebooks/sbe48/sbe48161.htm",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva, quoting the Hayagrīva-saṃhitā: all this came out of the mouth of the horse-faced one",
       "type": "commentary",
       "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on this brāhmaṇa (bhashya/brihadaranyaka-upanishad.txt, ## 2.4.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -239,13 +246,13 @@
       "fact": "Śaṅkara: particulars of touch merge in touch in general, that in the mind's object, that in the intellect's, and that in Brahman, the mass of consciousness, as waters in the sea",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.4.11 (bhashya/brihadaranyaka-upanishad.txt, ## 2.4.11)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: the similes from the drum onwards illustrate the government of the organs and the mind, an aid to meditation",
       "type": "commentary",
       "source": "Rāmānuja's Śrībhāṣya on Brahma-sūtra 1.4.22, in Thibaut's translation (SBE 48): https://www.ibiblio.org/sripedia/ebooks/sbe48/sbe48164.htm",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -259,19 +266,19 @@
       "fact": "Śaṅkara: the separate self, like the lump, is made by ignorance through body and organs and is dissolved by knowledge; the boundless mass of consciousness remains; what ceases is the notion “I am so-and-so, this is mine”",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.4.12 (bhashya/brihadaranyaka-upanishad.txt, ## 2.4.12)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: in release the soul's knowledge is not contracted, and the cognitions by which it takes itself for a man or a god no longer occur",
       "type": "commentary",
       "source": "Rāmānuja's Śrībhāṣya on Brahma-sūtra 1.4.22, in Thibaut's translation (SBE 48): https://www.ibiblio.org/sripedia/ebooks/sbe48/sbe48164.htm",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: the released reach the Lord like salt thrown into the sea and stay in him as their support; their consciousness is not known by others without scripture; total ignorance is no human goal",
       "type": "commentary",
       "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on this brāhmaṇa (bhashya/brihadaranyaka-upanishad.txt, ## 2.4.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -285,13 +292,13 @@
       "fact": "Śaṅkara: Maitreyī sees contradictory attributes in one Brahman, as if one fire were both hot and cold",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.4.13 (bhashya/brihadaranyaka-upanishad.txt, ## 2.4.13)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: what perishes is the separate self made by ignorance, with its particular consciousness, like the moon's reflection when the water is gone; the true nature does not perish, like the moon itself",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.4.13 (bhashya/brihadaranyaka-upanishad.txt, ## 2.4.13)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -305,25 +312,25 @@
       "fact": "Śaṅkara: acting, its means and its fruit exist only in ignorance, where there is duality as it were; for the knower of Brahman all is the Self and nothing else is there to be known",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.4.14 (bhashya/brihadaranyaka-upanishad.txt, ## 2.4.14)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the knower cannot be the object of its own knowing, as fire is not of its own burning",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.4.14 (bhashya/brihadaranyaka-upanishad.txt, ## 2.4.14)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: the vision of plurality apart from Brahman is ignorance, dispelled for one who sees the world as having Brahman for its Self; the highest Self cannot be fully known by the individual soul",
       "type": "commentary",
       "source": "Rāmānuja's Śrībhāṣya on Brahma-sūtra 1.4.22, in Thibaut's translation (SBE 48): https://www.ibiblio.org/sripedia/ebooks/sbe48/sbe48164.htm",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: the word iva signifies lack of independence; what depends on him is not called separate",
       "type": "commentary",
       "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on this brāhmaṇa (bhashya/brihadaranyaka-upanishad.txt, ## 2.4.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -337,39 +344,39 @@
       "fact": "Śaṅkara: beings and the earth are each other's effect and help one another like bees and a honeycomb; so they come from one cause, which alone is real, Brahman",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.5.1 (bhashya/brihadaranyaka-upanishad.txt, ## 2.5.1)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: “he is just this Self” takes up “all this is this Self”, promised to Maitreyī",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.5.1 (bhashya/brihadaranyaka-upanishad.txt, ## 2.5.1)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: the earth is called honey because it gives happiness; the one Viṣṇu in his horse-headed form stands in the earth and the other gods and in the body",
       "type": "commentary",
       "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on this brāhmaṇa (bhashya/brihadaranyaka-upanishad.txt, ## 2.5.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "2.5.2": [
    {
-    "hi": "जलसे आकाशतक नौ मन्त्रोंमें वही पाठ चलता है, और हर बार बाहरकी एक शक्तिका भीतरका साथी मिलता है: जल और बीज, अग्नि और वाणी, वायु और प्राण, सूर्य और आँख, दिशाएँ और कान, चन्द्रमा और मन, बिजली और त्वचाका तेज, गर्जन और स्वर, आकाश और हृदयका अवकाश। जो बाहर इतना बड़ा दीखता है, वह हमारे भीतर भी काम कर रहा है। शंकराचार्यके अनुसार प्राणियोंके शरीर इन्हींसे बनते हैं; इसी उपकारसे ये उनके मधु हैं। बार-बारकी टेक एक ही बात बैठाती है: दोनों ओर वही आत्मा है।",
-    "en": "From water to space, nine verses follow the same text, and each time a power outside finds its partner within: water and the seed, fire and speech, air and breath, the sun and the eye, the quarters and the ear, the moon and the mind, lightning and the glow of the skin, thunder and the voice, space and the openness of the heart. What looks so vast out there is at work inside us as well. The bodies of beings are built from these, says Śaṅkara, and by that service they are honey to them. The returning refrain settles one thing in the mind: on both sides it is the same Self.",
+    "hi": "जलसे आकाशतक नौ मन्त्रोंमें वही पाठ चलता है, और हर बार बाहरकी एक शक्तिका भीतरका साथी मिलता है: जल और बीज, अग्नि और वाणी, वायु और प्राण, सूर्य और आँख, दिशाएँ और कान, चन्द्रमा और मन, बिजली और त्वचाका तेज, गर्जन और स्वर, आकाश और हृदयके भीतरका आकाश। जो बाहर इतना बड़ा दीखता है, वह हमारे भीतर भी काम कर रहा है। शंकराचार्यके अनुसार प्राणियोंके शरीर इन्हींसे बनते हैं; इसी उपकारसे ये उनके मधु हैं। बार-बारकी टेक एक ही बात बैठाती है: दोनों ओर वही आत्मा है।",
+    "en": "From water to space, nine verses follow the same text, and each time a power outside finds its partner within: water and the seed, fire and speech, air and breath, the sun and the eye, the quarters and the ear, the moon and the mind, lightning and the glow of the skin, thunder and the voice, space and the space within the heart. What looks so vast out there is at work inside us as well. The bodies of beings are built from these, says Śaṅkara, and by that service they are honey to them. The returning refrain settles one thing in the mind: on both sides it is the same Self.",
     "facts": [
      {
       "fact": "2.5.2–2.5.10 pair water and seed, fire and speech, air and prāṇa, sun and eye, quarters and ear, moon and mind, lightning and the body's radiance, thunder and voice, space and the space in the heart",
       "type": "scripture",
       "source": "brihadaranyaka-upanishad 2.5.2–2.5.10",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the elements are honey because they help beings by making up their bodies, and the persons within them by serving as organs",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.5.4 (bhashya/brihadaranyaka-upanishad.txt, ## 2.5.4)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -383,7 +390,7 @@
       "fact": "Śaṅkara: what sets the elements and gods to help embodied beings is told here, dharma; though unseen it is called “this” from its visible effects, and it makes the world's variety",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.5.10 (bhashya/brihadaranyaka-upanishad.txt, ## 2.5.10); Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.5.11 (bhashya/brihadaranyaka-upanishad.txt, ## 2.5.11)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -397,13 +404,13 @@
       "fact": "Śaṅkara: dharma in its visible form, practised as conduct, is called truth; it is present both in the elements and in the body",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.5.12 (bhashya/brihadaranyaka-upanishad.txt, ## 2.5.12)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Another śruti, quoted by Śaṅkara: by truth the wind blows",
       "type": "scripture",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.5.12 (bhashya/brihadaranyaka-upanishad.txt, ## 2.5.12)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -417,13 +424,13 @@
       "fact": "Śaṅkara: all groups of living beings, marked by a kind such as the human, are seen helping one another, so the human and other kinds too are honey of all beings",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.5.13 (bhashya/brihadaranyaka-upanishad.txt, ## 2.5.13)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: mānuṣa is Manu, and Viṣṇu present in him is called by that name",
       "type": "commentary",
       "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on this brāhmaṇa (bhashya/brihadaranyaka-upanishad.txt, ## 2.5.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -437,27 +444,27 @@
       "fact": "Śaṅkara: here no separate bodily aspect is named; the one left over is the self made of understanding, for whose sake the body exists, and 2.5.15 shows it entered into the true Self",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.5.14 (bhashya/brihadaranyaka-upanishad.txt, ## 2.5.14); Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.5.15 (bhashya/brihadaranyaka-upanishad.txt, ## 2.5.15)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "2.5.15": [
    {
-    "hi": "पहिया घूमता है, तीलियाँ अलग-अलग दीखती हैं, पर सब एक ही नाभिमें जड़ी हैं। मधुकी पूरी बात यहाँ पूरी होती है: पहले सब एक-दूसरेके सहारे दीखे, अब सब एक आत्माके सहारे। शंकराचार्यके अनुसार यह उस ज्ञानीकी स्थिति है जो सदासे ब्रह्म ही था, पर भूलसे अपनेको कुछ और मानता था। मध्वाचार्यके अनुसार नाभि और नेमि दोनों भगवान् विष्णु हैं: भीतर और बाहर वे ही सब जीवोंके आश्रय, पालक और राजा हैं।",
-    "en": "A wheel turns, and its spokes look separate, yet all are fixed in one hub. The whole teaching of the honey is complete here: first all things were seen resting on each other, now all rest on one Self. For Śaṅkara this is how it stands with the knower, who had always been Brahman but by mistake took himself for something else. For Madhva hub and rim are both Lord Viṣṇu: within and without, he is the support of all souls, their keeper and their king.",
+    "hi": "पहिया घूमता है, तीलियाँ अलग-अलग दीखती हैं, पर सब एक ही नाभि और नेमि (पहियेके घेरे) में जुड़ी हैं। मधुकी पूरी बात यहाँ पूरी होती है: पहले सब एक-दूसरेके सहारे दीखे, अब सब एक आत्माके सहारे। शंकराचार्यके अनुसार यह उस ज्ञानीकी स्थिति है जो सदासे ब्रह्म ही था, पर भूलसे अपनेको कुछ और मानता था। मध्वाचार्यके अनुसार नाभि और नेमि दोनों भगवान् विष्णु हैं: भीतर और बाहर वे ही सब जीवोंके आश्रय, पालक और राजा हैं।",
+    "en": "A wheel turns, and its spokes look separate, yet all are held in one hub and one rim. The whole teaching of the honey is complete here: first all things were seen resting on each other, now all rest on one Self. For Śaṅkara this is how it stands with the knower, who had always been Brahman but by mistake took himself for something else. For Madhva hub and rim are both Lord Viṣṇu: within and without, he is the support of all souls, their keeper and their king.",
     "facts": [
      {
       "fact": "Śaṅkara: even before knowledge he was Brahman, and all, but through ignorance was not so; by knowledge he became what he was; in him the whole world is fixed",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.5.15 (bhashya/brihadaranyaka-upanishad.txt, ## 2.5.15)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: as hub and rim support the spokes from inside and outside, Viṣṇu is the support of the souls, their king and overlord",
       "type": "commentary",
       "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on this brāhmaṇa (bhashya/brihadaranyaka-upanishad.txt, ## 2.5.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -471,39 +478,46 @@
       "fact": "Indra threatened to cut off Dadhyañc's head if he taught the honey; the Aśvins replaced his head with a horse's, he taught through it, Indra cut it off, and they restored his own",
       "type": "tradition",
       "source": "the brāhmaṇa passage on the pravargya quoted in Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.5.16 (bhashya/brihadaranyaka-upanishad.txt, ## 2.5.16)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the verse is praise of the Aśvins, not blame",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.5.16 (bhashya/brihadaranyaka-upanishad.txt, ## 2.5.16)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the story praises the knowledge of Brahman, which even the Aśvins, physicians of the gods, got only with great effort",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.5.15 (bhashya/brihadaranyaka-upanishad.txt, ## 2.5.15)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "2.5.17": [
    {
-    "hi": "दध्यङ् चुप रह सकते थे; जानका डर सच्चा था। पर वे वचन दे चुके थे। शंकराचार्य इसीपर उँगली रखते हैं: सत्यका पालन जीवनसे भी भारी है। उन्होंने दो बातें सौंपीं, एक यज्ञसे जुड़ी और एक छिपाकर रखने योग्य। मध्वाचार्य इन्हें दूसरी तरह पहचानते हैं: गुप्त मधु नारायण-कवच है, और त्वष्टाका मधु वह, जो त्वष्टाके पुत्र विश्वरूपने इन्द्रको बताया था।",
-    "en": "Dadhyañc could have kept silent; the danger to his life was real. But he had given his word. Śaṅkara puts his finger here: to keep the truth weighs more than to stay alive. He handed over two things, one tied to the sacrifice and one to be guarded as a secret. Madhva identifies them differently: the secret honey is the Nārāyaṇa-kavaca, and the honey of Tvaṣṭṛ is what Viśvarūpa, Tvaṣṭṛ's son, taught to Indra.",
+    "hi": "दध्यङ् चुप रह सकते थे; जानका डर सच्चा था। पर वे वचन दे चुके थे। शंकराचार्य इसीपर उँगली रखते हैं: सत्यका पालन जीवनसे भी भारी है। उनके अनुसार दध्यङ्‌ने दो बातें सौंपीं: एक यज्ञसे जुड़ी, और एक छिपाकर रखने योग्य, यानी परमात्माका ज्ञान। मध्वाचार्य इन्हें दूसरी तरह पहचानते हैं: गुप्त मधु नारायण-कवच है, और त्वष्टाका मधु वह, जो त्वष्टाके पुत्र विश्वरूपने इन्द्रको बताया था।",
+    "en": "Dadhyañc could have kept silent; the danger to his life was real. But he had given his word. Śaṅkara puts his finger here: to keep the truth weighs more than to stay alive. In his reading Dadhyañc handed over two things: one tied to the sacrifice, and one to be guarded as a secret, the knowledge of the supreme Self. Madhva identifies them differently: the secret honey is the Nārāyaṇa-kavaca, and the honey of Tvaṣṭṛ is what Viśvarūpa, Tvaṣṭṛ's son, taught to Indra.",
     "facts": [
      {
       "fact": "Śaṅkara: he taught at the risk of his life to keep the promise he had made; this is a sign that keeping truth is weightier than life",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.5.17 (bhashya/brihadaranyaka-upanishad.txt, ## 2.5.17)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: the secret is the Nārāyaṇa-kavaca; the tvāṣṭra is what Viśvarūpa, son of Tvaṣṭṛ, told Indra",
       "type": "commentary",
       "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on this brāhmaṇa (bhashya/brihadaranyaka-upanishad.txt, ## 2.5.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: the tvāṣṭra honey is the knowledge belonging to the pravargya rite; the kakṣya honey is the secret knowledge of the supreme Self",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.5.17 (bhashya/brihadaranyaka-upanishad.txt, ## 2.5.17)",
+      "check": "corrected",
+      "was": "the commentary said this without a name and with no fact behind it"
      }
     ]
    }
@@ -517,45 +531,46 @@
       "fact": "Śaṅkara: he is called puruṣa because he lies in the pur, the body; there is nothing not covered or not entered by him; in brief the mantra tells the oneness of the Self",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.5.18 (bhashya/brihadaranyaka-upanishad.txt, ## 2.5.18)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: he is puruṣa because he dwells in the bodies called pura and in the city of the heart; nothing is unpervaded by him",
       "type": "commentary",
       "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on this brāhmaṇa (bhashya/brihadaranyaka-upanishad.txt, ## 2.5.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "2.5.19": [
    {
-    "hi": "इतने रूप क्यों? मन्त्र कहता है: अपनेको दिखानेके लिये। शंकराचार्यके अनुसार नाम और रूप प्रकट न होते, तो उस एक चेतनाका पता ही न चलता। पर इन्द्रियोंके घोड़े बाहर दौड़ते हैं, इसलिये हम रूप गिनते रह जाते हैं और जो सबमें है उसे चूक जाते हैं। फिर दो अध्यायोंका निचोड़ एक वाक्यमें आता है: यह आत्मा ब्रह्म है। जो इस समय देख और सुन रहा है, वही; शंकराचार्यके अनुसार सब उपनिषदोंका उपदेश यही है। मध्वाचार्यके अनुसार जीव भगवान्‌का प्रतिबिम्ब है; दस, सौ और हजार उनके मत्स्य आदि रूप हैं; और वे आत्मा इसलिये हैं कि सबमें व्याप्त हैं, ब्रह्म इसलिये कि गुणोंसे पूर्ण हैं।",
-    "en": "Why so many forms? To make himself known, the verse says. Had name and form never unfolded, says Śaṅkara, nothing would have told us of that one awareness. But the horses of the senses run outwards, and so we go on counting forms and miss what is in them all. Then the gist of two chapters comes in one sentence: this Self is Brahman. It is the very one who is seeing and hearing now; this, for Śaṅkara, is what all the Upaniṣads teach. For Madhva the soul is the Lord's reflection; the ten, the hundreds and the thousands are his own forms, Matsya and others; and he is called Self because he pervades all, Brahman because he is full of every quality.",
+    "hi": "इतने रूप क्यों? मन्त्र कहता है: अपनेको दिखानेके लिये। शंकराचार्यके अनुसार नाम और रूप प्रकट न होते, तो उस एक चेतनाका पता ही न चलता। पर इन्द्रियोंके घोड़े बाहर दौड़ते हैं, इसलिये हम रूप गिनते रह जाते हैं और जो सबमें है उसे चूक जाते हैं। फिर दो अध्यायोंका निचोड़ एक वाक्यमें आता है: यह आत्मा ब्रह्म है। जो इस समय देख और सुन रहा है, वही; शंकराचार्यके अनुसार सब उपनिषदोंका उपदेश यही है। मध्वाचार्यके अनुसार जीव भगवान्‌का प्रतिबिम्ब है; “दस” उनके मत्स्य आदि रूप हैं, और सौ तथा हजार भी उन्हींके रूप हैं; और वे आत्मा इसलिये हैं कि सबमें व्याप्त हैं, ब्रह्म इसलिये कि गुणोंसे पूर्ण हैं।",
+    "en": "Why so many forms? To make himself known, the verse says. Had name and form never unfolded, says Śaṅkara, nothing would have told us of that one awareness. But the horses of the senses run outwards, and so we go on counting forms and miss what is in them all. Then the gist of two chapters comes in one sentence: this Self is Brahman. It is the very one who is seeing and hearing now; this, for Śaṅkara, is what all the Upaniṣads teach. For Madhva the soul is the Lord's reflection; the ten are his forms, Matsya and the rest, and the hundreds and thousands are forms of his too; and he is called Self because he pervades all, Brahman because he is full of every quality.",
     "facts": [
      {
       "fact": "Śaṅkara: if name and form were not unfolded, the Self's unconditioned nature as consciousness would not be made known",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.5.19 (bhashya/brihadaranyaka-upanishad.txt, ## 2.5.19)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the senses are yoked to reveal their objects, not the Self; so he is perceived in those forms and not in his own nature",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.5.19 (bhashya/brihadaranyaka-upanishad.txt, ## 2.5.19)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: this Self, the inner seer, hearer and knower, is Brahman; this is the teaching of all the Upaniṣads",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.5.19 (bhashya/brihadaranyaka-upanishad.txt, ## 2.5.19)",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "Madhva: the soul is his reflection; his forms are ten as Matsya and the rest, a hundred, a thousand, endless; he is ātman as pervading and brahman as full of qualities",
+      "fact": "Madhva: the soul is his reflection; his forms are ten as Matsya and the rest, a hundred as Nārāyaṇa and the rest, a thousand as Viśva and the rest, and endless; he is ātman as pervading and brahman as full of qualities",
       "type": "commentary",
       "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on this brāhmaṇa (bhashya/brihadaranyaka-upanishad.txt, ## 2.5.1, Setutila edition)",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary gave Matsya and the rest as the hundreds and thousands too; Madhva gives them as the ten, Nārāyaṇa and the rest as the hundred, Viśva and the rest as the thousand"
      }
     ]
    }
@@ -569,13 +584,13 @@
       "fact": "Śaṅkara: the line of teachers is called vaṃśa because it is like a bamboo, divided joint by joint from the top down to the root",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.6.1 (bhashya/brihadaranyaka-upanishad.txt, ## 2.6.1)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "vaṃśa: bamboo; lineage",
       "type": "language",
       "source": "Monier-Williams, s.v. vaṃśa (sanskrit_dict.py look वंश)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -583,25 +598,25 @@
   "2.6.3": [
    {
     "hi": "सूची पीछे चलते-चलते मनुष्योंसे आगे निकल जाती है। अश्विनीकुमार और दध्यङ् मिलते हैं, जिनकी कथा अभी सुनी; फिर मृत्यु, सनातन, परमेष्ठी। अन्तमें वह ब्रह्म, जिसने किसीसे नहीं सीखा। ज्ञान किसी मनुष्यने बनाया नहीं, इसलिये अन्तिम शब्द किसी गुरुका नाम नहीं, नमस्कार है। मध्वाचार्य गरुडपुराणके वचनसे कहते हैं कि ब्रह्माजीने यह विद्या हयग्रीव-रूप विष्णुसे पढ़ी।",
-    "en": "Going back and back, the list passes beyond human teachers. It meets the Aśvins and Dadhyañc, whose story has just been heard; then Death, Sanātana, Parameṣṭhin. At the end stands Brahman, who learnt from no one. No human being made this knowledge, and so the last word is not a teacher's name but a salutation. Madhva, quoting the Garuḍa, says that Brahmā learnt it from Viṣṇu in his horse-headed form.",
+    "en": "Going back and back, the list passes beyond human teachers. It meets the Aśvins and Dadhyañc, whose story has just been heard; then Death, Sanātana, Parameṣṭhin. At the end stands Brahman, who learnt from no one. No human being made this knowledge, and so the last word is not a teacher's name but a salutation. Madhva, quoting the Garuḍa Purāṇa, says that Brahmā learnt it from Viṣṇu in his horse-headed form.",
     "facts": [
      {
       "fact": "The list names the two Aśvins as taught by Dadhyañc, the story of 2.5.16–2.5.17, and ends with self-existent Brahman and a salutation",
       "type": "scripture",
       "source": "brihadaranyaka-upanishad 2.6.3",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: beyond that there is no line of teachers; Brahman is eternal and self-existent",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.6.1 (bhashya/brihadaranyaka-upanishad.txt, ## 2.6.1)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva, quoting the Garuḍa(-purāṇa): Brahmā learnt this knowledge of Brahman from Viṣṇu the horse-headed, then Sanaka",
       "type": "commentary",
       "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on this brāhmaṇa (bhashya/brihadaranyaka-upanishad.txt, ## 2.6.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -620,5 +635,6 @@
   "2.5.9": "thunder and the voice, part of the run of pairs opened at 2.5.2",
   "2.5.10": "space and the heart, part of the run of pairs opened at 2.5.2"
  },
- "checked": false
+ "checked": true,
+ "applied": true
 }

@@ -9,7 +9,7 @@
       "fact": "Śaṅkara: the brahmā priest tends one track with a mind possessed of discernment; the hotṛ, adhvaryu and udgātṛ tend the other, speech; if the brahmā gives up his silence between the opening of the morning litany and its closing verse only the track of speech is tended and the track of mind is broken",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 4.16.2 (bhashya/chandogya-upanishad.txt, ## 4.16.4)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -23,13 +23,13 @@
       "fact": "Śaṅkara: as a one-legged man on a road or a chariot on one wheel comes to harm, so the sacrifice is ruined by a bad brahmā; the sacrificer has the sacrifice for his life, so its harm is rightly his",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 4.16.3 (bhashya/chandogya-upanishad.txt, ## 4.16.4)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "When the brahmā keeps silence both tracks are tended, and the sacrifice and the sacrificer stand firm",
       "type": "scripture",
       "source": "chandogya-upanishad 4.16.4-4.16.5",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -43,33 +43,33 @@
       "fact": "Śaṅkara: Prajāpati performed austerity in the form of meditation upon the worlds, wishing to take their essence",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 4.17.1 (bhashya/chandogya-upanishad.txt, ## 4.17.1)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: therefore the great utterances are the essence of the worlds, the gods and the Vedas",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 4.17.3 (bhashya/chandogya-upanishad.txt, ## 4.17.4)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "4.17.4": [
    {
-    "hi": "टूटी चीज उसीके सारसे जुड़ती है जिसमें टूट आयी है। ऋचाके पाठमें दोष हुआ तो ऋचाओंका सार “भूः” घरकी अग्निमें, यजुष्‌में हुआ तो “भुवः” दक्षिणकी अग्निमें, साममें हुआ तो “स्वः” आहुतिकी अग्निमें। शंकराचार्य जोड़ते हैं कि चूक स्वयं ब्रह्माकी हो, तो तीनों अग्नियोंमें तीनों शब्दोंसे आहुति दी जाय, क्योंकि उसका काम तीनों वेदोंसे होता है। दोष माना गया, उसकी जगह पहचानी गयी, और वहीं उपचार हुआ; न उसे छिपाया गया, न उसके कारण यज्ञ छोड़ा गया।",
-    "en": "What is broken is joined by the essence of the very thing in which the break came. A fault in the ṛks is mended with their essence, bhūḥ, in the household fire; one in the yajuses with bhuvaḥ in the southern fire; one in the sāmans with svaḥ in the fire of offerings. If the slip is the brahmā's own, Śaṅkara adds, all three words should be offered in all three fires, for his work is done by the three Vedas together. The fault is admitted, its place is found, and it is treated there; it is neither hidden nor made a reason to give up the sacrifice.",
+    "hi": "टूटी चीज उसीके सारसे जुड़ती है जिसमें टूट आयी है। ऋचाके पाठमें दोष हुआ तो ऋचाओंका सार “भूः” घरकी अग्निमें, यजुष्‌में हुआ तो “भुवः” दक्षिणकी अग्निमें, साममें हुआ तो “स्वः” आहुतिकी अग्निमें। शंकराचार्य जोड़ते हैं कि चूक स्वयं ब्रह्माकी हो, तो तीनों अग्नियोंमें इन तीन शब्दोंसे आहुतियाँ दी जायँ, क्योंकि उसका काम तीनों वेदोंसे होता है। दोष माना गया, उसकी जगह पहचानी गयी, और वहीं उपचार हुआ; न उसे छिपाया गया, न उसके कारण यज्ञ छोड़ा गया।",
+    "en": "What is broken is joined by the essence of the very thing in which the break came. A fault in the ṛks is mended with their essence, bhūḥ, in the household fire; one in the yajuses with bhuvaḥ in the southern fire; one in the sāmans with svaḥ in the fire of offerings. If the slip is the brahmā's own, Śaṅkara adds, offerings are made in the three fires with the three words, for his work is done by the three Vedas together. The fault is admitted, its place is found, and it is treated there; it is neither hidden nor made a reason to give up the sacrifice.",
     "facts": [
      {
       "fact": "Śaṅkara: if the sacrifice is hurt on account of the ṛks he should offer with bhūḥ in the gārhapatya; that is the expiation, joining the wound by the essence of the ṛks",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 4.17.4 (bhashya/chandogya-upanishad.txt, ## 4.17.4)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: for a fault of the brahmā he should offer in the three fires with the three utterances, for it is a fault of the threefold knowledge by which the brahmā's office is done",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 4.17.6 (bhashya/chandogya-upanishad.txt, ## 4.17.6)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -77,13 +77,14 @@
   "4.17.7": [
    {
     "hi": "उपमा कारीगरकी दुकानसे आयी है। शंकराचार्यके अनुसार सुहागा कड़े सोनेको नरम करता है, तभी वह जुड़ता है; और चाँदी, जो अपने-आप नहीं जुड़ती, सोनेसे जोड़ी जाती है। हर धातुका अपना जोड़ है, हर टूटका अपना उपाय। किसी काममें दोष आ जाय, तो पूछना यह है कि इसे कौन-सी चीज जोड़ेगी।",
-    "en": "The image comes from a craftsman's shop. Borax softens hard gold, says Śaṅkara, and only then will it join; silver, which is difficult to join, is joined with gold. Each metal has its own solder, each break its own remedy. When a fault has come into some work, the thing to ask is what will join it.",
+    "en": "The image comes from a craftsman's shop. Borax softens hard gold, says Śaṅkara, and only then will it join; silver, which will not join by itself, is joined with gold. Each metal has its own solder, each break its own remedy. When a fault has come into some work, the thing to ask is what will join it.",
     "facts": [
      {
-      "fact": "Śaṅkara: gold is joined with a salt such as borax, which makes the hard soft; silver, hard to join, is joined with gold; and so on to leather thongs for wood",
+      "fact": "Śaṅkara: gold is joined with a salt such as borax, which makes the hard soft; silver, which cannot be joined, is joined with gold; and so on to leather thongs for wood",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 4.17.7 (bhashya/chandogya-upanishad.txt, ## 4.17.8)",
-      "check": null
+      "check": "corrected",
+      "was": "the fact and the English had silver “hard to join”; Śaṅkara says aśakya-sandhāna, that cannot be joined"
      }
     ]
    }
@@ -97,47 +98,48 @@
       "fact": "Śaṅkara: the sacrifice is like a sick man treated by a well-trained physician, where the brahmā knows the expiation by the utterances; he mends it by the essence of the worlds, the gods and the threefold knowledge",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 4.17.8 (bhashya/chandogya-upanishad.txt, ## 4.17.8)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "4.17.9": [
    {
-    "hi": "उत्तरकी ओर झुका हुआ यज्ञ वह है जो करनेवालेको उत्तरके मार्ग, यानी देवताओंके मार्गकी ओर ले जाय; मध्वाचार्य इसे ऊपरके लोकोंकी ओर झुका हुआ कहते हैं। गाथा ब्रह्माकी प्रशंसा करती है: यज्ञ जहाँ भी लड़खड़ाकर लौटता है, वह वहीं पहुँच जाता है और उसे सँभाल लेता है। रखवालेकी सबसे अच्छी पहचान यही है कि जहाँ टूट है, वह वहीं मिलता है।",
-    "en": "A sacrifice that slopes towards the north is one that leads its doer to the northern path, the path of the gods; Madhva calls it one that leans towards the higher worlds. The verse praises the brahmā: wherever the sacrifice stumbles and turns back, there he arrives and makes it whole. A guardian is best known by this, that he is found where the break is.",
+    "hi": "शंकराचार्यके अनुसार उत्तरकी ओर झुका हुआ यज्ञ वह है जो करनेवालेको उत्तरके मार्ग, यानी देवताओंके मार्गकी ओर ले जाय; मध्वाचार्य इसे ऊपरके लोकोंकी ओर झुका हुआ कहते हैं। गाथा ब्रह्माकी प्रशंसा करती है: यज्ञ जहाँ भी लड़खड़ाकर लौटता है, वह वहीं पहुँच जाता है और उसे सँभाल लेता है। रखवालेकी सबसे अच्छी पहचान यही है कि जहाँ टूट है, वह वहीं मिलता है।",
+    "en": "A sacrifice that slopes towards the north is, for Śaṅkara, one that leads its doer to the northern path, the path of the gods; Madhva calls it one that leans towards the higher worlds. The verse praises the brahmā: wherever the sacrifice stumbles and turns back, there he arrives and makes it whole. A guardian is best known by this, that he is found where the break is.",
     "facts": [
      {
       "fact": "Śaṅkara: sloping to the north means a cause of reaching the northern path; the verse praises the brahmā: from whatever place the sacrifice turns back, wounded, he goes there, mending it by expiation, and protects it",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 4.17.9 (bhashya/chandogya-upanishad.txt, ## 4.17.9)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: sloping to the north means sloping upward, following the higher worlds",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 4.16-4.17 (bhashya/chandogya-upanishad.txt, ## 4.17.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "4.17.10": [
    {
-    "hi": "घोड़ी युद्धमें अपने सवारको बचाती है; चुप बैठा ब्रह्मा यज्ञ करनेवालोंको। शंकराचार्यके अनुसार वह दूसरोंसे हुए दोष मिटाता है, इसीलिये सबका रक्षक है। अध्याय रैक्वसे शुरू हुआ था, जिसकी महिमा किसीको दिखती नहीं थी, और ऐसे पुरुषपर पूरा होता है जिसका काम भी दिखायी नहीं देता। इसीलिये आग्रह दो बार है: इस जगहपर जाननेवालेको ही बैठाओ, न जाननेवालेको नहीं।",
-    "en": "A mare saves her rider in battle; the brahmā, sitting silent, saves those who perform the sacrifice. He clears away the faults that others have made, says Śaṅkara, and so he is the protector of all. The chapter began with Raikva, whose greatness nobody could see, and it ends with a man whose work cannot be seen either. This is why it insists twice: seat in this place only one who knows, never one who does not.",
+    "hi": "घोड़ी युद्धमें अपने सवारको बचाती है; चुप बैठा ब्रह्मा यज्ञ करनेवालोंको। शंकराचार्यके अनुसार वह दूसरोंसे हुए दोष मिटाता है, इसीलिये सबका रक्षक है। अध्याय रैक्वसे शुरू हुआ था, जिनकी महिमा बाहरसे दिखती नहीं थी, और ऐसे पुरुषपर पूरा होता है जिसका काम भी दिखायी नहीं देता। इसीलिये आग्रह दो बार है: इस जगहपर जाननेवालेको ही बैठाओ, न जाननेवालेको नहीं।",
+    "en": "A mare saves her rider in battle; the brahmā, sitting silent, saves those who perform the sacrifice. He clears away the faults that others have made, says Śaṅkara, and so he is the protector of all. The chapter began with Raikva, whose greatness did not show from outside, and it ends with a man whose work cannot be seen either. This is why it insists twice: seat in this place only one who knows, never one who does not.",
     "facts": [
      {
       "fact": "Śaṅkara: as a mare protects the fighters mounted on her, so the brahmā who knows protects the sacrifice, the sacrificer and all the priests by removing the faults they have made; therefore one who knows the utterances should be made brahmā",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 4.17.10 (bhashya/chandogya-upanishad.txt, ## 4.17.10)",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "Raikva is found under a cart, scratching himself",
+      "fact": "Raikva, whom the swan sets above the king, is found under a cart, scratching himself",
       "type": "scripture",
-      "source": "chandogya-upanishad 4.1.8",
-      "check": null
+      "source": "chandogya-upanishad 4.1.3-4.1.8",
+      "check": "corrected",
+      "was": "the commentary said that nobody could see his greatness; the swan knew it (4.1.3-4.1.4)"
      }
     ]
    }
@@ -151,13 +153,13 @@
       "fact": "Śaṅkara: how is prāṇa best among speech and the rest when all act together; it is eldest in age, for in the womb its activity begins before that of speech and the others, and by it the embryo grows; its being best will be shown by the example of the fine horse",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 5.1.1 (bhashya/chandogya-upanishad.txt, ## 5.1.1)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: whoever knows Vāyu, the best and eldest of all the gods, becomes eldest and best among his equals",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 5.1 (bhashya/chandogya-upanishad.txt, ## 5.2.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -171,13 +173,13 @@
       "fact": "Śaṅkara: eloquent people prevail over others and are the richest, so speech is vasiṣṭha",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 5.1.2 (bhashya/chandogya-upanishad.txt, ## 5.1.2)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: seeing with the eye one stands firm on even and difficult ground; by the ear the Vedas and their meaning are grasped, then rites are done and desires fulfilled; the mind is the abode of the objects brought by the senses",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 5.1.3-5.1.5 (bhashya/chandogya-upanishad.txt, ## 5.1.3, 5.1.4, 5.1.5)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -191,7 +193,7 @@
       "fact": "Śaṅkara: the conversation of speech and the rest is imagined by scripture, so that the wise may settle by presence and absence that prāṇa is best, as people who dispute over who is best put it to the test",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 5.1.15 (bhashya/chandogya-upanishad.txt, ## 5.1.15)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -205,7 +207,7 @@
       "fact": "Śaṅkara: the one at whose departure the body looks most wretched, like a corpse that is unclean and not to be touched, is best; he said it by a hint, wishing to avoid giving them pain",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 5.1.7 (bhashya/chandogya-upanishad.txt, ## 5.1.7)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -219,7 +221,7 @@
       "fact": "Śaṅkara: speech ceased from its work for a year, returned and asked how they had lived; they said, as the mute live doing everything else; knowing that it was not the best it entered again and resumed its work; so the eye, the ear and the mind; infants are those whose mind has not yet grown",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 5.1.8-5.1.11 (bhashya/chandogya-upanishad.txt, ## 5.1.11)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -233,7 +235,7 @@
       "fact": "Śaṅkara: as a fine horse, struck with the whip by a rider who tries it, tears up the pegs binding its feet, so it uprooted speech and the others; unable to stay in their places they came and said: be our master",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 5.1.12 (bhashya/chandogya-upanishad.txt, ## 5.1.12)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -247,7 +249,7 @@
       "fact": "Śaṅkara: like subjects bringing tribute to a king, speech said: the quality of being richest is yours, made by you; through ignorance I thought it mine; so too eye, ear and mind",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 5.1.13-5.1.14 (bhashya/chandogya-upanishad.txt, ## 5.1.14)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -261,7 +263,7 @@
       "fact": "Śaṅkara: people and those who know scripture call the senses prāṇas, for prāṇa is all these; the Lord, who has no organs, “sees without eyes, hears without ears”, is the ruler of the deities of the senses; the enjoyer, bound to the fruit of deeds, is the soul, different from them",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 5.1.15 (bhashya/chandogya-upanishad.txt, ## 5.1.15)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -275,33 +277,34 @@
       "fact": "Śaṅkara: whatever food is eaten in the world by living beings is eaten by prāṇa; for one who knows “I am prāṇa, dwelling in all beings, the eater of all food”, nothing eaten by any creature is not food",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 5.2.1 (bhashya/chandogya-upanishad.txt, ## 5.2.1)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: only the view that the food eaten by creatures is prāṇa's is enjoined; otherwise even the food of worms would be prescribed for eating",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 5.2.2 (bhashya/chandogya-upanishad.txt, ## 5.2.2)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: one should offer one's own to Viṣṇu, as the gods of old did to prāṇa",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 5.2 (bhashya/chandogya-upanishad.txt, ## 5.2.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "5.2.2": [
    {
-    "hi": "भोजनसे पहले और पीछे पानीका आचमन सब करते थे। उसी रोजकी क्रियाको नया अर्थ मिलता है: यह प्राणका वस्त्र है। शंकराचार्य स्पष्ट करते हैं कि कोई नयी क्रिया नहीं जोड़नी है; आचमन शुद्धिके लिये होता ही है, बस उसे करते हुए यह दृष्टि रखनी है। भोजन पेट भरना नहीं रह जाता, भीतर बैठे अतिथिका सत्कार हो जाता है, जिसे पहले और बादमें वस्त्र ओढ़ाया जाता है।",
-    "en": "Everyone sipped water before and after a meal. This daily act is given a new meaning: it is the clothing of prāṇa. No new rite is being added, Śaṅkara makes clear; the sipping is done for purity in any case, and one is only to see it in this way while doing it. Eating then is more than filling the stomach; it becomes the honouring of a guest within, who is robed at the beginning and at the end.",
+    "hi": "भोजनसे पहले और पीछे पानीका आचमन करनेका नियम था। उसी रोजकी क्रियाको नया अर्थ मिलता है: यह प्राणका वस्त्र है। शंकराचार्य स्पष्ट करते हैं कि कोई नयी क्रिया नहीं जोड़नी है; आचमन शुद्धिके लिये होता ही है, बस उसे करते हुए यह दृष्टि रखनी है। भोजन पेट भरना नहीं रह जाता, भीतर बैठे अतिथिका सत्कार हो जाता है, जिसे पहले और बादमें वस्त्र ओढ़ाया जाता है।",
+    "en": "It was the rule to sip water before and after a meal. This daily act is given a new meaning: it is the clothing of prāṇa. No new rite is being added, Śaṅkara makes clear; the sipping is done for purity in any case, and one is only to see it in this way while doing it. Eating then is more than filling the stomach; it becomes the honouring of a guest within, who is robed at the beginning and at the end.",
     "facts": [
      {
       "fact": "Śaṅkara: the sipping of water before and after eating is already known as a means of purity; only the view of it as prāṇa's garment is enjoined, not another sipping",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 5.2.2 (bhashya/chandogya-upanishad.txt, ## 5.2.2)",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary said that everyone sipped water; Śaṅkara speaks of learned brāhmaṇas and of a known rule of purity"
      }
     ]
    }
@@ -315,19 +318,19 @@
       "fact": "Śaṅkara: the vision of prāṇa is praised: if one told it to a dry stump branches would grow; how much more if told to a living person",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 5.2.3 (bhashya/chandogya-upanishad.txt, ## 5.2.3)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: for one fit for the knowledge of prāṇa leaves would come even on a stump; afterwards, gaining the knowledge of Viṣṇu, there is liberation",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 5.2 (bhashya/chandogya-upanishad.txt, ## 5.2.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Satyakāma was taught by a bull, fire, a swan and a diver-bird",
       "type": "scripture",
       "source": "chandogya-upanishad 4.5.1-4.8.3",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -341,13 +344,13 @@
       "fact": "Śaṅkara: this rite is for one who desires greatness so as to have wealth, then rites, then the path of the gods or of the fathers, not for one who desires enjoyment of objects; he sleeps on the ground, speaks truth, keeps brahmacarya and takes only milk; herbs of village and forest are taken a little of each",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 5.2.4 (bhashya/chandogya-upanishad.txt, ## 5.2.4)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The further offerings are to the richest, the firm ground, fulfilment and the abode",
       "type": "scripture",
       "source": "chandogya-upanishad 5.2.5",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -361,7 +364,7 @@
       "fact": "Śaṅkara: Ama is the name of prāṇa; the mash is praised as prāṇa because by food prāṇa breathes in the body; all this world is together with it; may it lead me to its qualities, and may I become all this world, like prāṇa",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 5.2.6 (bhashya/chandogya-upanishad.txt, ## 5.2.6)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -375,19 +378,19 @@
       "fact": "Śaṅkara: he eats one mouthful with each quarter of the verse; prāṇa and the sun are spoken of as one; by this food may we attain the nature of Savitṛ; he lies down silent, with mind restrained; if he sees a woman in a dream he should know that the rite has prospered",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 5.2.7 (bhashya/chandogya-upanishad.txt, ## 5.2.7)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: by the sight of such an auspicious dream, of a woman or the like, the fruit of the rite is known to be sure",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 5.2.8 (bhashya/chandogya-upanishad.txt, ## 5.2.8)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: from Savitṛ, Viṣṇu who brings forth the world, we choose food, protection and all enjoyments",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 5.2 (bhashya/chandogya-upanishad.txt, ## 5.2.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -401,13 +404,13 @@
       "fact": "Śaṅkara: the courses of transmigration, from Brahmā to a blade of grass, are to be told for the dispassion of those who seek liberation, so the story is begun",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 5.3.1 (bhashya/chandogya-upanishad.txt, ## 5.3.1)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: Śvetaketu came to the assembly to spread his own fame, proud that he would win over the king's assembly too; the king had heard of his pride in learning and thought that he should be corrected",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.2.1 (bhashya/brihadaranyaka-upanishad.txt, ## 6.2.1)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -421,33 +424,34 @@
       "fact": "Śaṅkara: where creatures go upward from this world; in what manner they return; the place where those who travel together on the path of the gods and of the fathers part from each other",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 5.3.2 (bhashya/chandogya-upanishad.txt, ## 5.3.2)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The five fires, the two paths, the return and the third state answer the king's questions",
       "type": "scripture",
       "source": "chandogya-upanishad 5.4.1-5.10.8",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "5.3.3": [
    {
-    "hi": "चौथा प्रश्न: इतने लोग सदासे मर रहे हैं, तो परलोक भर क्यों नहीं जाता? पाँचवाँ सबसे विचित्र है: आहुतिका जल मनुष्य कैसे बन जाता है? शंकराचार्यके अनुसार यज्ञमें डाली गयी जलमय आहुति पाँच बार बदलती है और अन्तमें “पुरुष” कहलाती है। उत्तर देते समय राजा इसी आखिरी प्रश्नसे शुरू करेंगे, क्योंकि इसके खुलनेसे बाकी भी खुल जाते हैं।",
-    "en": "The fourth question: people have always been dying, so why is the other world not full? The fifth is the strangest: how does the water of an offering become a human being? The liquid offered in a sacrifice changes five times, says Śaṅkara, and in the end is called “man”. When he answers, the king will begin from this last question, because once it is opened the others open too.",
+    "hi": "चौथा प्रश्न: इतने लोग सदासे मर रहे हैं, तो परलोक भर क्यों नहीं जाता? पाँचवाँ सबसे विचित्र है: आहुतिका जल मनुष्य कैसे बन जाता है? शंकराचार्यके अनुसार यज्ञमें डाली गयी जलमय आहुति एक-एक कदमपर बदलती है और पाँचवीं आहुतिमें “पुरुष” कहलाती है। उत्तर देते समय राजा इसी आखिरी प्रश्नसे शुरू करेंगे, क्योंकि इसके खुलनेसे बाकी भी खुल जाते हैं।",
+    "en": "The fourth question: people have always been dying, so why is the other world not full? The fifth is the strangest: how does the water of an offering become a human being? The liquid offered in a sacrifice changes step by step, says Śaṅkara, and at the fifth offering is called “man”. When he answers, the king will begin from this last question, because once it is opened the others open too.",
     "facts": [
      {
       "fact": "Śaṅkara: why is the world of the fathers not filled though many go there; how the waters, the means of the offering, changed step by step, are called man when the fifth offering is made",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 5.3.3 (bhashya/chandogya-upanishad.txt, ## 5.3.3)",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary said that the water changes five times; Śaṅkara says step by step (krameṇa), till the fifth offering"
      },
      {
       "fact": "Śaṅkara: the question about the fifth offering is answered first, for its answer helps in answering the others",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 5.4.1 (bhashya/chandogya-upanishad.txt, ## 5.4.1)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -461,7 +465,7 @@
       "fact": "Śaṅkara: how could one who does not know these things say among the learned that he has been taught; distressed by the king he came to his father and said: without teaching me you told me at my homecoming that you had taught me",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 5.3.4 (bhashya/chandogya-upanishad.txt, ## 5.3.4)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -475,33 +479,33 @@
       "fact": "Śaṅkara: “so-called kṣatriya” is said of one whose own conduct is bad; as you do not know these questions, so I do not; you should not think otherwise of me; had I known, how should I not have told you, my dear son, at your homecoming",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 5.3.5 (bhashya/chandogya-upanishad.txt, ## 5.3.5)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "5.3.6": [
    {
-    "hi": "गौतम स्वयं राजाके पास जाते हैं। बृहदारण्यकके अनुसार बेटेने साथ चलनेसे मना कर दिया था। राजा धनका वर देते हैं; गौतम कहते हैं, वह आप ही रखिये, मुझे वे बातें चाहिये जो आपने मेरे बेटेसे पूछी थीं। जानश्रुतिने ज्ञानके लिये धन दिया था, गौतम ज्ञानके लिये धन छोड़ देते हैं। राजा दुविधामें हैं, क्योंकि यह विद्या अबतक बाहर दी नहीं गयी थी।",
-    "en": "Gautama goes to the king himself. In the Bṛhadāraṇyaka his son has refused to come with him. The king offers a boon of wealth; keep that yourself, says Gautama, what I want are the words you put to my boy. Jānaśruti gave wealth for knowledge; Gautama lets wealth go for it. The king is in difficulty, since this knowledge had never yet been given outside.",
+    "hi": "गौतम स्वयं राजाके पास जाते हैं। बृहदारण्यकके अनुसार बेटेने साथ चलनेसे मना कर दिया था। राजा धनका वर देते हैं; गौतम कहते हैं, वह आप ही रखिये, मुझे वे बातें चाहिये जो आपने मेरे बेटेसे पूछी थीं। जानश्रुतिने ज्ञानके लिये धन दिया था, गौतम ज्ञानके लिये धन छोड़ देते हैं। राजा दुविधामें हैं, क्योंकि यह विद्या अबतक क्षत्रियोंसे बाहर नहीं गयी थी।",
+    "en": "Gautama goes to the king himself. In the Bṛhadāraṇyaka his son has refused to come with him. The king offers a boon of wealth; keep that yourself, says Gautama, what I want are the words you put to my boy. Jānaśruti gave wealth for knowledge; Gautama lets wealth go for it. The king is in difficulty, since this knowledge had never yet gone outside the kṣatriyas.",
     "facts": [
      {
       "fact": "Śaṅkara: let human wealth such as villages stay with you; tell me the speech of five questions that you spoke before my son; so addressed the king was troubled",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 5.3.6 (bhashya/chandogya-upanishad.txt, ## 5.3.5)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the son said: go yourself, I cannot bear to look at his face",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.2.4 (bhashya/brihadaranyaka-upanishad.txt, ## 6.2.4)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Jānaśruti brought wealth to be taught; the king says that this knowledge had not gone to brāhmaṇas before",
       "type": "scripture",
       "source": "chandogya-upanishad 4.2.4, 5.3.7",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -515,7 +519,7 @@
       "fact": "Śaṅkara: thinking that a brāhmaṇa could not be refused and that knowledge must be told according to rule, he bade him stay long, and asked forgiveness by giving the reason: this knowledge came down through a line of kṣatriyas only; after you it will go to brāhmaṇas; forgive what I said",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 5.3.7 (bhashya/chandogya-upanishad.txt, ## 5.3.7)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -529,13 +533,13 @@
       "fact": "Śaṅkara: the two offerings of the agnihotra, morning and evening, of milk and the like, rise and enter heaven; heaven is the fire as the āhavanīya is here; the sun is its fuel because it blazes by it; the moon is the embers, seen when the day dies down; the stars are scattered like sparks",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 5.4.1 (bhashya/chandogya-upanishad.txt, ## 5.4.1)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: the five fires are Nārāyaṇa and the others in order; Viṣṇu is called fuel, smoke, flame, embers and sparks for his qualities",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 5.3-5.10 (bhashya/chandogya-upanishad.txt, ## 5.10.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -549,13 +553,13 @@
       "fact": "Śaṅkara: the subtle waters that are the transformed agnihotra offerings enter heaven and begin a lunar product; the sacrificers, drawn by the act and made of the offering, enter heaven and become soma",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 5.4.2 (bhashya/chandogya-upanishad.txt, ## 5.4.2)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: from this offering comes a body of amṛta called the moon; the soul moves towards a new body together with the subtle elements from which that body springs",
       "type": "commentary",
       "source": "Rāmānuja, Śrībhāṣya 3.1.1, tr. Thibaut: https://ibiblio.org/sripedia/ebooks/sbe48/sbe48318.htm",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -569,13 +573,13 @@
       "fact": "Śaṅkara: Parjanya is the deity presiding over the means of rain; air is its fuel, for rain is seen when the wind is strong; cloud is an effect of smoke and looks like it; lightning shines; the thunder-sounds are scattered like sparks",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 5.5.1 (bhashya/chandogya-upanishad.txt, ## 5.5.1)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the waters called faith, having become soma, reach the second fire and are changed into rain",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 5.5.2 (bhashya/chandogya-upanishad.txt, ## 5.5.2)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -589,13 +593,13 @@
       "fact": "Śaṅkara: kindled by the time of a year the earth is ready to bring forth rice and the rest; night is its flame, as it suits the earth, which is not luminous, being dark",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 5.6.1 (bhashya/chandogya-upanishad.txt, ## 5.6.1)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: from that offering food, rice, barley and the like, arises",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 5.6.2 (bhashya/chandogya-upanishad.txt, ## 5.6.2)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -609,13 +613,13 @@
       "fact": "Śaṅkara: a man is kindled by speech through the mouth, not the mute; breath goes out of the mouth like smoke; the tongue is red like flame",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 5.7.1 (bhashya/chandogya-upanishad.txt, ## 5.7.1)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the food offered is rice, barley and the like; from that offering seed arises",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 5.7.2 (bhashya/chandogya-upanishad.txt, ## 5.7.2)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -629,19 +633,19 @@
       "fact": "Śaṅkara: by that she is kindled for the bringing forth of sons and others; the parts are likened to fuel, smoke, flame, embers and sparks",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 5.8.1 (bhashya/chandogya-upanishad.txt, ## 5.8.1)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: from that offering the foetus arises; so the waters, offered as faith, soma, rain, food and seed, have become the foetus",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 5.8.2 (bhashya/chandogya-upanishad.txt, ## 5.8.2)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: he is called yoṣā because he is to be loved by all",
       "type": "commentary",
       "source": "Madhva's Chāndogya-bhāṣya on 5.3-5.10 (bhashya/chandogya-upanishad.txt, ## 5.10.1, Setutila edition)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -655,13 +659,13 @@
       "fact": "Śaṅkara: one question is thus explained; the stay in the womb, covered, with strength and understanding blocked, and the painful birth, are told as a cause of dispassion",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 5.9.1 (bhashya/chandogya-upanishad.txt, ## 5.9.1)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: water alone does not begin these products; all the elements together are called water because water predominates in soma, rain, food, seed and body",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 5.8.2 (bhashya/chandogya-upanishad.txt, ## 5.8.2)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -675,7 +679,7 @@
       "fact": "Śaṅkara: as long as life lasts he does deeds that bring him to and fro like a water-wheel; when dead the priests or sons carry him to the fire from which he came, through the offerings of faith and the rest; they bring him to his own source",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 5.9.2 (bhashya/chandogya-upanishad.txt, ## 5.9.2)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -689,13 +693,13 @@
       "fact": "Śaṅkara: those who know thus are householders who know “we are born in order from the fires, of the nature of fire”; householders without this knowledge have attachment and aversion through friends and enemies and are not purified; forest-dwellers and wandering monks go by the northern path",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 5.10.1 (bhashya/chandogya-upanishad.txt, ## 5.10.2)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: those who know this are the ones who practise the five-fires meditation; those in the forest meditate on Brahman; all who meditate on Brahman go by the path of the gods",
       "type": "commentary",
       "source": "Rāmānuja, Śrībhāṣya 3.3.32, tr. Thibaut: https://www.wisdomlib.org/hinduism/book/brahma-sutras-ramanuja/d/doc1084069.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -709,19 +713,19 @@
       "fact": "Śaṅkara: by immortality is meant a place that lasts till the dissolution of beings; those who know Being, one without a second, do not go by the path, for “his breaths do not depart”; the path of the gods ends at Satyaloka",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 5.10.2 (bhashya/chandogya-upanishad.txt, ## 5.10.2)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: those who know the five fires and those who meditate in the forest are led by a person not human to the highest Brahman",
       "type": "commentary",
       "source": "Rāmānuja, Śrībhāṣya 4.3.14, tr. Thibaut: https://www.wisdomlib.org/hinduism/book/brahma-sutras-ramanuja/d/doc1084207.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Satyakāma tells the same stages to Upakosala",
       "type": "scripture",
       "source": "chandogya-upanishad 4.15.5",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -735,13 +739,13 @@
       "fact": "Śaṅkara: iṣṭa is the agnihotra and other Vedic rites, pūrta the making of wells, tanks and gardens, datta the giving of wealth to the deserving as one is able; being without the vision they reach the smoke; they do not reach the deity of the year, of which the two half-years are parts",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 5.10.3 (bhashya/chandogya-upanishad.txt, ## 5.10.3)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Jānaśruti gives much, and the swan sets the one who knows above him",
       "type": "scripture",
       "source": "chandogya-upanishad 4.1.1-4.1.4",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -755,19 +759,19 @@
       "fact": "Rāmānuja: the eating is metaphorical; those who do not know the Self serve the gods here by sacrifices and in the next world become a means of enjoyment for them, like a faithful servant; he cites Gītā 7.23",
       "type": "commentary",
       "source": "Rāmānuja, Śrībhāṣya 3.1.7, tr. Thibaut: https://ibiblio.org/sripedia/ebooks/sbe48/sbe48324.htm",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: though enjoyed by the gods those who did rites are happy and play with the gods; a body fit for pleasure is made for them in the sphere of the moon",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 5.10.4 (bhashya/chandogya-upanishad.txt, ## 5.10.4)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Worshippers of the gods go to the gods; the Lord's devotees come to him",
       "type": "scripture",
       "source": "bhagavad-gita 7.23",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -781,19 +785,19 @@
       "fact": "Śaṅkara: when the deeds enjoyed there are spent they cannot stay even a moment, as a lamp when the oil is gone; the watery body melts as solid ghee does at the touch of fire, becoming subtle like space, then wind, smoke, cloud; other deeds remain, and from that remainder rebirth follows",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 5.10.5 (bhashya/chandogya-upanishad.txt, ## 5.10.5)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: the soul descending attains only likeness with ether and the rest by contact with them, since no enjoyment of pleasure or pain is served by becoming them",
       "type": "commentary",
       "source": "Rāmānuja, Śrībhāṣya 3.1.22, tr. Thibaut: https://ibiblio.org/sripedia/ebooks/sbe48/sbe48339.htm",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: the soul descends with a remainder of its works",
       "type": "commentary",
       "source": "Rāmānuja, Śrībhāṣya 3.1.8, tr. Thibaut: https://www.wisdomlib.org/hinduism/book/brahma-sutras-ramanuja/d/doc1083976.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -807,13 +811,13 @@
       "fact": "Śaṅkara: fallen with the rain on mountains, carried to rivers and the sea, eaten by creatures, or dried up in deserts, they can hardly get out; even in food, only by rare chance are they eaten by one who begets; in between they are without awareness, like one in a faint, while the grain is cut, husked and ground",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 5.10.6 (bhashya/chandogya-upanishad.txt, ## 5.10.6)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: the descending souls only cling to rice and other plants that are the bodies of other souls; no deed is named for which they would be embodied there",
       "type": "commentary",
       "source": "Rāmānuja, Śrībhāṣya 3.1.24, tr. Thibaut: https://ibiblio.org/sripedia/ebooks/sbe48/sbe48341.htm",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -827,25 +831,25 @@
       "fact": "Śaṅkara: those of pleasing conduct, free from cruelty, falsehood and deceit, have good remaining deeds and soon reach a pleasing womb according to their deeds; those of the contrary kind reach a foul womb, cut off from dharma, according to their deeds",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 5.10.7 (bhashya/chandogya-upanishad.txt, ## 5.10.7)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: the text on good and foul conduct shows that the souls descend still joined to good or evil works",
       "type": "commentary",
       "source": "Rāmānuja, Śrībhāṣya 3.1.8, tr. Thibaut: https://www.wisdomlib.org/hinduism/book/brahma-sutras-ramanuja/d/doc1083976.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The wise look with an equal eye on a learned brāhmaṇa, a cow, an elephant, a dog and an outcaste",
       "type": "scripture",
       "source": "bhagavad-gita 5.18",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: since the course of rebirth is so painful one should turn from it: let there be no such fall into the ocean of rebirth",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Chāndogya 5.10.8 (bhashya/chandogya-upanishad.txt, ## 5.10.8)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -872,5 +876,6 @@
   "5.7.2": "the fourth offering, in which food becomes seed; opened at 5.7.1",
   "5.8.2": "the fifth offering, in which seed becomes the unborn child; opened at 5.8.1, and the whole chain at 5.9.1"
  },
- "checked": false
+ "checked": true,
+ "applied": true
 }
