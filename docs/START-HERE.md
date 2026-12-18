@@ -48,7 +48,7 @@ recordings ─ transcription ─► tools/works/<work>/audio/<source>/transcript
 library/ ─ tools/site/build.py (checks everything first) ─► index.html, app/, sw.js, manifest.json  +  dist/ (offline file)
 ```
 
-- The verse and its number are the core of each work. Meanings (Hindi, English, Punjabi), commentaries (off until the reader picks one) and recordings are selectable sources, footnotes coming with their meaning; word meanings are one dictionary per language (`library/glossary/<lang>.json`), each verse looked up in its own language.
+- The verse and its number are the core of each work. Meanings (Hindi, English, Punjabi), commentaries (off until the reader turns them on) and recordings are selectable sources, footnotes coming with their meaning; word meanings are one dictionary per language (`library/glossary/<lang>.json`), each verse looked up in its own language.
 - The app is the same for every work: the library, the work's home (parts, plans, ▶), and a continuous reader. Bookmarks, notes, progress and hands-free playing are built in; readers' data stays on their phone.
 - The working rules (branches, tests, merging, the environment) are in `docs/PLAYBOOK.md` §10.
 

@@ -609,13 +609,29 @@ async function persRemove(id){ if (!W) return; try { await persTx('readwrite', s
 
 /* ---------------- sources: meanings, commentaries and audio ---------------- */
 function srcList(kind){ return ((W.sources || {})[kind] || []).filter(s => s.status !== 'draft' || S.timing.on); }   // a draft recording is heard only while reviewing timings
-// a commentary ("cm") is off until the reader picks one (☰ › More settings › Sources › Commentary); the other kinds start on their first source
+// the commentaries ("cm") are chosen apart (cmOn below); the other kinds start on their first source
 // a single recording is never Off: its menu is not offered, so Off could not be undone
-function srcChoice(kind){ const list = srcList(kind); const sel = ((S.src[W.id] || {})[kind]); if ((sel === 'off' && !(kind === 'au' && list.length < 2)) || (kind === 'cm' && !sel)) return null; return (list.find(s => s.id === sel) || list[0] || null); }
+function srcChoice(kind){ const list = srcList(kind); const sel = ((S.src[W.id] || {})[kind]); if (sel === 'off' && !(kind === 'au' && list.length < 2)) return null; return (list.find(s => s.id === sel) || list[0] || null); }
 // one commentary written in two languages or more (hi-scriptures, en-scriptures) is one choice, and the reader shows it in
 // the languages lit in the capsule (the owner: the language is the capsule's to choose); a commentary in one language shows in it
 const cmName = s => s.personal ? s.id : s.id.slice(s.id.indexOf('-') + 1);
 const cmSet = s => srcList('cm').filter(o => cmName(o) === cmName(s));
+// the commentaries turned on (☰ › More settings › Sources, a switch each; all off at first), each by its first source, in the work's
+// order; kept in S.src[work].cm as source ids in the order they were turned on (an older file has one id, or 'off')
+const cmIds = () => { const x = (S.src[W.id] || {}).cm; return Array.isArray(x) ? x : x && x !== 'off' ? [x] : []; };
+const cmAll = () => srcList('cm').filter(s => cmSet(s)[0] === s);
+const cmIs = s => cmIds().some(id => cmSet(s).some(o => o.id === id));
+const cmOn = () => cmAll().filter(cmIs);
+const cmTitle = s => TT(s.title).replace(/ \([^()]*\)$/, '');   // its language is said beside its switch, not in its name
+function cmSwitch(s, on){ const c = S.src[W.id] = S.src[W.id] || {}, l = cmIds().filter(id => !cmSet(s).some(o => o.id === id)); if (on) l.push(s.id);
+  if (l.length) c.cm = l; else delete c.cm; if (c.cmo) delete c.cmo[cmName(s)]; save(); }
+// with two or more on, each is a row under the verse with its name, opened and closed by a tap (the owner); what is open is kept for the
+// whole work, so it is opened once, not at every verse. Until tapped, the first one turned on is open and the others closed
+const cmOpen = s => { const o = ((S.src[W.id] || {}).cmo || {})[cmName(s)], f = cmIds()[0]; return o != null ? o : cmSet(s).some(x => x.id === f); };
+function cmFold(btn){ const k = btn.dataset.k, s = cmOn().find(x => cmName(x) === k); if (!s) return; const open = !cmOpen(s), c = S.src[W.id], y = btn.getBoundingClientRect().top;
+  (c.cmo = c.cmo || {})[k] = open; save();
+  $$('#reader .cmh').forEach(b => { if (b.dataset.k === k) b.setAttribute('aria-expanded', open); }); $$('#reader .cmb').forEach(d => { if (d.dataset.k === k) d.hidden = !open; });
+  window.scrollBy(0, btn.getBoundingClientRect().top - y); }   // the same row in every verse above opened too: the row tapped stays under the finger
 // only: 'au' the recording alone (all the work's page needs), 'meanings' the meaning sources alone; nothing: both. The
 // sources are fetched together, not one after another; ALT keeps each kind's sources in their listed order.
 let PREAU = null;   // the recording fetched alongside the work (openWork), taken by loadSources if it is still the one chosen
@@ -626,12 +642,12 @@ async function loadSources(only){
   if (only !== 'meanings'){ const c = srcChoice('au'), pre = PREAU; PREAU = null; SRC.au = null;
     if (c){ try { SRC.au = Object.assign({meta: c}, (pre && pre.file === c.file && await pre.got) || await getJSON(W.path + '/' + c.file)); WS().au = c.file; } catch (e) {} } buildAudio(); }
   if (only === 'au') return;
-  await Promise.all(MK().concat('cm').map(async kind => { const c = srcChoice(kind); SRC[kind] = null; if (c){ try { SRC[kind] = await get(c); } catch (e) {} } }));
+  await Promise.all(MK().map(async kind => { const c = srcChoice(kind); SRC[kind] = null; if (c){ try { SRC[kind] = await get(c); } catch (e) {} } }));
   // the other meaning sources of a kind fill in verses the chosen one doesn't cover (e.g. a stotra appended to a kāṇḍa)
   await Promise.all(MK().map(async kind => { const c = SRC[kind] && SRC[kind].meta;
     const got = await Promise.all(((W.sources || {})[kind] || []).filter(s => c && s.id !== c.id).map(s => get(s).catch(() => null)));
     ALT[kind] = got.filter(Boolean); }));
-  const cc = SRC.cm && SRC.cm.meta; ALT.cm = cc ? (await Promise.all(cmSet(cc).filter(s => s.id !== cc.id).map(s => get(s).catch(() => null)))).filter(Boolean) : [];   // the chosen commentary in its other languages
+  SRC.cm = (await Promise.all(cmOn().flatMap(cmSet).map(s => get(s).catch(() => null)))).filter(Boolean);   // each commentary on, in all its languages
   for (let n = 0; n < 2 && BYPART(); n++) await Promise.all([...PWANT].map(loadPart));   // the parts already open, from the sources now chosen
   syncLayers();
 }
@@ -642,7 +658,7 @@ async function loadSources(only){
 const BYPART = () => !!W && W.load === 'parts';
 let PWANT = new Set(), PLOAD = {}, WGOT = new Set(), SLOADING = false, SFAIL = 0;   // the parts opened in this work; the loads under way; the parts of WG in
 function partReset(){ PWANT = new Set(); PLOAD = {}; WGOT = new Set(); }
-function partObjs(){ return MK().flatMap(k => [SRC[k]].concat(ALT[k] || [])).concat(SRC.cm, ALT.cm || []).filter(Boolean); }
+function partObjs(){ return MK().flatMap(k => [SRC[k]].concat(ALT[k] || [])).concat(SRC.cm || []).filter(Boolean); }
 function partReady(k){ return !BYPART() || k == null || (partObjs().every(o => !o.got || o.got.has(k)) && (!W.glossary || WGOT.has(k))); }
 // resolves true when something new came in (then the page is drawn again); false when nothing was needed or nothing could be fetched
 function loadPart(k){
@@ -686,9 +702,8 @@ const fnHTML = f => f.map(x => '<p>' + esc(x).replace(/\n/g, '<br>') + '</p>').j
 const hasNotes = () => !!W && Object.values(W.sources || {}).some(l => l.some(s => s.footnotes));
 // a meaning given line by line ("p"; work.json → sources → lines): only then has "Meaning per line" anything to do
 const hasLines = () => !!W && Object.entries(W.sources || {}).some(([k, l]) => k !== 'cm' && l.some(s => s.lines));   // a commentary line by line is always shown so
-// the chosen commentary as it is shown: itself, or in each language lit in the capsule where it is written in more than one
-function cmShown(){ const c = SRC.cm; if (!c) return []; const set = cmSet(c.meta); if (set.length < 2) return [c];
-  return set.map(s => [c].concat(ALT.cm || []).find(o => o.id === s.id)).filter(o => o && layerOn(LK(o.meta.lang))); }
+// a commentary as it is shown on a verse: itself, or in each language lit in the capsule where it is written in more than one
+function cmShown(s, id){ const set = cmSet(s); return set.filter(o => set.length < 2 || layerOn(LK(o.lang))).map(o => (SRC.cm || []).find(c => c.id === o.id)).filter(c => c && c.m[id]); }
 // a commentary written line by line (its "p": one piece per verse line, as the Faridkot Teeka) shows each line's piece as
 // its own paragraph, and a paragraph break inside a piece as a line break; any other, its text whole
 function cmBody(i, c){ const cm = c.m[IT[i].id], pc = c.p && c.p[IT[i].id], br = x => esc(x).replace(/\n/g, '<br>'); return pc ? pc.filter(x => x).map(br).join('<br>') : br(cm[0]); }
@@ -772,9 +787,13 @@ function verseHTML(i){
   // two meanings, and read as a commentary does)
   const fns = fnOn() ? on.filter(k => (MS[k].f || []).length) : [];
   if (fns.length) h += '<div class="layer fns"><span class="lbl">' + ST('common_footnote') + '</span>' + fns.map(k => '<div class="fn ' + LCLS(k) + '" lang="' + k + '">' + fnHTML(MS[k].f) + '</div>').join('') + '</div>';
-  // the commentary, when one is chosen: after the meanings, under its name, in its own language's letters
-  // (in two languages, the name once, over the first)
-  cmShown().filter(c => c.m[IT[i].id]).forEach((c, n) => { const cm = c.m[IT[i].id]; h += '<div class="layer cm' + (c.meta.lang === 'en' ? ' lat' : '') + '" lang="' + esc(c.meta.lang) + '">' + (n ? '' : '<span class="lbl">' + esc(TT(c.meta.title)) + '</span>') + cmBody(i, c) + (cm[1] && fnOn() ? '<div class="fn">' + fnHTML(cm[1]) + '</div>' : '') + '</div>'; });
+  // the commentaries turned on, after the footnotes, each under its name (in two languages, the name once, over the first) and in its own
+  // language's letters; one is simply shown, two or more are rows that open and close
+  const cms = cmOn().map(s => [s, cmShown(s, id)]).filter(x => x[1].length), rows = cmOn().length > 1;
+  cms.forEach(([s, cs]) => { const k = esc(cmName(s)), open = !rows || cmOpen(s);
+    if (rows) h += '<button class="cmh" data-a="cmf" data-k="' + k + '" aria-expanded="' + open + '"><span>' + esc(cmTitle(s)) + '</span><svg class="chev"><use href="#i-chev"/></svg></button>';
+    cs.forEach((c, n) => { const cm = c.m[id]; h += '<div class="layer cm' + (rows ? ' cmb' : '') + (c.meta.lang === 'en' ? ' lat' : '') + '"' + (rows ? ' data-k="' + k + '"' : '') + (open ? '' : ' hidden') + ' lang="' + esc(c.meta.lang) + '">' +
+      (n || rows ? '' : '<span class="lbl">' + esc(cmTitle(s)) + '</span>') + cmBody(i, c) + (cm[1] && fnOn() ? '<div class="fn">' + fnHTML(cm[1]) + '</div>' : '') + '</div>'; }); });
   for (const p of SHOWN()) (p.notes[KEY(id)] || []).forEach((n, k) => { h += '<div class="note"><div class="who">' + new Date(n.ts).toLocaleDateString(LANG() === 'en' ? 'en-IN' : 'hi-IN') + (p.id === me.id ? '<button data-a="enote" data-k="' + k + '">' + ST('reader_verse_note_edit') + '</button>' : '') + '</div>' + esc(n.t).replace(/\n/g, '<br>') + '</div>'; });
   return h + '</div>';
 }
@@ -1149,6 +1168,7 @@ function readerTap(ev){
     else if (act === 'tnone'){ setTime(i, 2, null); rerenderItem(i); }
     else if (act === 'bm'){ const me = ME(), k = KEY(IT[i].id); const had = !!me.bm[k]; if (had) delete me.bm[k]; else { me.bm[k] = Date.now(); if (TOUR) TOUR.bmAdded = true; } save(); rerenderItem(i); toast(!had ? ST('reader_verse_bookmark_added') : ST('common_bookmark_removed')); }
     else if (act === 'enote') noteSheet(i, +a.dataset.k);
+    else if (act === 'cmf') cmFold(a);
     else if (act === 'menu') itemMenu(i);
     else if (act === 'done'){ const o = a.dataset.o, n = +a.dataset.n, d = DONE(ME(), o); if (d[n]) delete d[n]; else d[n] = Date.now(); save(); const box = a.closest('.pause'); const tmp = document.createElement('div'); tmp.innerHTML = pauseHTML(+a.dataset.i); const nb = Array.from(tmp.children).find(x => x.dataset.pause === o + n); if (box && nb) box.replaceWith(nb); if (d[n]) toast(VN(n, o) + ST('common_complete_suffix')); }
     return;
@@ -2739,12 +2759,15 @@ function renderSettings(){   // the "More settings" page: the rare things only �
   if (!W || FROMV === 'library') return renderLibSettings();
   const cur = S.src[W ? W.id : ''] || {};
   // a source is offered only where there is a choice (the owner: a menu with one answer only clutters): two sources or
-  // more, or a single commentary with Off (Off is its default, so turning it on is the choice); a single recording is not
+  // more; a single recording is not
   // offered (the owner: Off alone is no choice for audio), two or more come with Off
-  const pick = (kind, label, off) => { const list = (W ? srcList(kind) : []).filter(s => kind !== 'cm' || cmSet(s)[0] === s); if (list.length + (off && kind !== 'au' ? 1 : 0) < 2) return ''; const now = kind === 'cm' && srcChoice('cm'), sel = now ? cmSet(now)[0].id : cur[kind] || (kind === 'cm' ? 'off' : list[0].id); return '<div class="field"><label>' + label + '</label><select data-src="' + kind + '">' + list.map(s => '<option value="' + s.id + '"' + (sel === s.id ? ' selected' : '') + '>' + esc(TT(s.title)) + (s.draft ? ST('settings_source_draft_suffix') : '') + '</option>').join('') + (off ? '<option value="off"' + (sel === 'off' ? ' selected' : '') + '>' + ST('common_off') + '</option>' : '') + '</select></div>'; };
+  const pick = (kind, label, off) => { const list = W ? srcList(kind) : []; if (list.length < 2) return ''; const sel = cur[kind] || list[0].id; return '<div class="field"><label>' + label + '</label><select data-src="' + kind + '">' + list.map(s => '<option value="' + s.id + '"' + (sel === s.id ? ' selected' : '') + '>' + esc(TT(s.title)) + (s.draft ? ST('settings_source_draft_suffix') : '') + '</option>').join('') + (off ? '<option value="off"' + (sel === 'off' ? ' selected' : '') + '>' + ST('common_off') + '</option>' : '') + '</select></div>'; };
   // Reading: Transliteration (the owner: kept, people may find it useful) and the switches this work has
   const rd = sw('str', ST('settings_reading_transliteration'), ST('settings_reading_transliteration_hint'), S.settings.tr) + (hasSvara() ? sw('ssv', ST('settings_reading_accent_mark'), ST('settings_reading_accent_mark_hint'), svOn()) : '') + (hasLines() ? sw('slines', ST('settings_reading_meaning_per_line'), ST('settings_reading_meaning_per_line_note'), S.settings.lines) : '') + (hasNotes() ? sw('sfn', ST('common_footnote'), ST('settings_reading_footnote_hint'), fnOn()) : '');
-  const sr = W ? MK().map(k => pick(k, LBM(k))).join('') + pairPick() + pick('cm', ST('settings_source_commentary'), true) + pick('au', ST('common_recording'), true) +
+  // the commentaries: a switch each, with the languages it is written in
+  const lname = k => TT(((LANGS[k] || {}).meaning || {}).name || (LANGS[k] || {}).name || {hi: k, en: k}), cl = W ? cmAll() : [];
+  const cmRows = cl.length ? '<div class="cmsw"><h3>' + ST('settings_source_commentary') + '</h3>' + cl.map((s, n) => sw('scm' + n, esc(cmTitle(s).replace(/^.+ — /, '')), esc(cmSet(s).map(o => lname(o.lang)).join(' · ')), cmIs(s))).join('') + '</div>' : '';
+  const sr = W ? MK().map(k => pick(k, LBM(k))).join('') + pairPick() + cmRows + pick('au', ST('common_recording'), true) +
       Object.values(W.sources || {}).flat().filter(o => o.personal).map(o => '<div class="acts"><button class="btn ghost" data-prm="' + esc(o.id) + '">' + ST('settings_source_remove') + esc(TT(o.title)) + '</button></div>').join('') : '';
   let h = '<h2>' + ST('settings_reading_title') + '</h2>' + rd +
     (sr ? '<h2>' + ST('settings_source_title') + '</h2><p class="srcof">' + esc(TT(W.title)) + '</p>' + sr : '') +
@@ -2756,6 +2779,7 @@ function renderSettings(){   // the "More settings" page: the rare things only �
   if ($('#ssv')) $('#ssv').onchange = e => { S.settings.svara = e.target.checked; save(); };
   if ($('#slines')) $('#slines').onchange = e => { S.settings.lines = e.target.checked; save(); };
   if ($('#sfn')) $('#sfn').onchange = e => { S.settings.fn = e.target.checked; save(); };
+  cl.forEach((s, n) => { $('#scm' + n).onchange = async e => { cmSwitch(s, e.target.checked); await loadSources('meanings'); }; });
   bindTiming();
   if ($('#sPair')) $('#sPair').onchange = e => { S.settings.pair = e.target.value; save(); syncLayers(); toast(ST('settings_reading_pair_changed')); };
   $$('[data-prm]').forEach(b => b.onclick = () => askYes(ST('settings_source_remove_question'), ST('common_yes_remove'), async () => { await persRemove(b.dataset.prm); renderSettings(); }));

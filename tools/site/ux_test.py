@@ -1411,33 +1411,47 @@ async def main():
         # a work with footnotes) hides them; a commentary is off until chosen in Sources (its picker shown only for a work that has
         # one), then sits after the meanings under its name, with its own footnotes
         cm = await ev("""(async () => { await openWork('shiv-aarti', true); show('settings'); await new Promise(r => setTimeout(r, 200));
-            const none = [!document.querySelector('#setBody [data-src="cm"]'), !document.querySelector('#setBody #sfn')];
+            const none = [!document.querySelector('#setBody #scm0'), !document.querySelector('#setBody #sfn')];
             await openWork('bhagavata-purana', true); show('home'); const S0 = JSON.stringify(S.settings), C0 = JSON.stringify(S.src[W.id] || {});
             S.settings.layers = {h: true, e: false, w: false}; S.settings.recite = false; delete S.settings.fn;
             const i = IT.findIndex(x => x.id === '10.9.14'); openReader('k', i); for (let n = 0; n < 40 && !(SRC.hi && SRC.hi.m['10.9.14']); n++) await new Promise(r => setTimeout(r, 150));
             const at = () => { const d = document.createElement('div'); d.innerHTML = verseHTML(i); return d.firstElementChild; };
             const fn1 = !!at().querySelector('.layer.h ~ .layer.fns .fn.h'); S.settings.fn = false; const fn0 = !at().querySelector('.fn'); delete S.settings.fn;
-            show('settings'); await new Promise(r => setTimeout(r, 200)); const sw = !!document.querySelector('#setBody #sfn') && !document.querySelector('#setBody [data-src="cm"]');
+            show('settings'); await new Promise(r => setTimeout(r, 200)); const sw = !!document.querySelector('#setBody #sfn') && !document.querySelector('#setBody #scm0');
             W.sources.cm = [{id: 'sa-test', file: 'commentary/sa-test', title: {hi: 'परीक्षा टीका', en: 'Test commentary'}, lang: 'sa'}];
-            show('settings'); await new Promise(r => setTimeout(r, 200)); const sel = document.querySelector('#setBody [data-src="cm"]');
-            const pick = [!!sel, sel && sel.value === 'off', srcChoice('cm') === null, !at().querySelector('.layer.cm')];
-            SRC.cm = {meta: W.sources.cm[0], id: 'sa-test', m: {'10.9.14': ['परीक्षा व्याख्या', ['टीकाकी टिप्पणी']]}, got: new Set(PARTS.map(P => P.k))};
+            show('settings'); await new Promise(r => setTimeout(r, 200)); const sel = document.querySelector('#setBody #scm0');
+            const pick = [!!sel, sel && !sel.checked, cmOn().length === 0, !at().querySelector('.layer.cm')];
+            S.src[W.id] = {cm: ['sa-test']}; SRC.cm = [{meta: W.sources.cm[0], id: 'sa-test', m: {'10.9.14': ['परीक्षा व्याख्या', ['टीकाकी टिप्पणी']]}, got: new Set(PARTS.map(P => P.k))}];
             const v = at(), c = v.querySelector('.layer.cm'), last = [...v.children].filter(x => x.classList.contains('layer')).pop();
             const shown = [!!c, c && c.querySelector('.lbl').textContent === TT(W.sources.cm[0].title), c && c.textContent.includes('परीक्षा व्याख्या'), c && !!c.querySelector('.fn'), last === c];
             delete W.sources.cm; SRC.cm = null; S.settings = JSON.parse(S0); S.src[W.id] = JSON.parse(C0); save(); show('home');
             return {none, fn1, fn0, sw, pick, shown}; })()""")
         check('footnotes: under their meaning, hidden by ☰ › More settings › Footnotes, which only a work with footnotes shows', all(cm['none']) and cm['fn1'] and cm['fn0'] and cm['sw'], cm)
-        check('commentary: its picker only for a work with one, Off until chosen; when chosen, after the meanings under its name, with its footnotes', all(cm['pick']) and all(cm['shown']), cm)
+        check('commentary: its switch only for a work with one, off until turned on; then after the meanings under its name, with its footnotes', all(cm['pick']) and all(cm['shown']), cm)
         # one commentary in two languages: one line in Sources, shown in the languages lit in the capsule, its name once; an
         # older choice of either language is that commentary
         cl = await ev("""(async () => { await openWork('narayana-upanishad', true); show('home'); const S0 = JSON.stringify(S.settings), C0 = JSON.stringify(S.src[W.id] || {});
             S.settings.recite = false; S.settings.layers = {h: false, e: true, w: false}; S.src[W.id] = {cm: 'hi-scriptures'}; await loadSources('meanings');
-            show('settings'); await new Promise(r => setTimeout(r, 200)); const sel = document.querySelector('#setBody [data-src="cm"]');
-            const menu = [...sel.options].map(o => o.textContent), old = []; for (const v of ['en-scriptures', 'hi-scriptures']){ S.src[W.id] = {cm: v}; renderSettings(); old.push(document.querySelector('#setBody [data-src="cm"]').value); }
+            show('settings'); await new Promise(r => setTimeout(r, 200)); const menu = [...document.querySelectorAll('#setBody .cmsw .sw')].map(o => o.textContent), old = [];
+            for (const v of ['en-scriptures', 'hi-scriptures', 'off']){ S.src[W.id] = {cm: v}; renderSettings(); old.push(document.querySelector('#setBody #scm0').checked); } S.src[W.id] = {cm: 'hi-scriptures'};
             const at = (h, e) => { S.settings.layers = {h, e, w: false}; const d = document.createElement('div'); d.innerHTML = verseHTML(0); return [...d.querySelectorAll('.layer.cm')].map(c => c.lang + (c.querySelector('.lbl') ? '*' : '')).join(' '); };
             const r = {menu, old, en: at(false, true), hi: at(true, false), both: at(true, true), none: at(false, false)};
             S.settings = JSON.parse(S0); S.src[W.id] = JSON.parse(C0); save(); await loadSources('meanings'); show('home'); return r; })()""")
-        check('commentary in two languages: one line in Sources; shown in the languages lit in the capsule, its name once', len(cl['menu']) == 2 and cl['old'] == ['hi-scriptures'] * 2 and [cl['en'], cl['hi'], cl['both'], cl['none']] == ['en*', 'hi*', 'hi* en', ''], cl)
+        check('commentary in two languages: one line in Sources; shown in the languages lit in the capsule, its name once', len(cl['menu']) == 1 and cl['old'] == [True, True, False] and [cl['en'], cl['hi'], cl['both'], cl['none']] == ['en*', 'hi*', 'hi* en', ''], cl)
+        # two commentaries: a switch each; one on is simply shown; with both on each is a row under its name, the first turned on open,
+        # opened and closed for the whole work at once, the row tapped staying where it is
+        ct = await ev("""(async () => { await openWork('japji-sahib', true); show('home'); const S0 = JSON.stringify(S.settings), C0 = JSON.stringify(S.src[W.id] || {}), wait = n => new Promise(r => setTimeout(r, n));
+            S.settings.ui = 'en'; S.settings.recite = false; S.settings.layers = {h: false, e: false, w: false, pa: true}; delete S.src[W.id]; await loadSources('meanings');
+            const tap = async n => { show('settings'); await wait(200); const b = document.querySelector('#setBody #scm' + n); b.click(); await wait(600); };
+            const names = async () => { show('settings'); await wait(200); return [...document.querySelectorAll('#setBody .cmsw .sw')].map(o => o.textContent); }, menu = await names();
+            const at = () => [...document.querySelectorAll('#v12 .cmh, #v12 .layer.cm')].map(e => e.classList.contains('cmh') ? 'row' + (e.getAttribute('aria-expanded') === 'true' ? '+' : '-') : e.hidden ? '' : e.querySelector('.lbl') ? 'text*' : 'text').filter(Boolean).join(' ');
+            const open = async () => { show('home'); openReader('k', 12); await wait(500); return at(); };
+            const off = await open(); await tap(1); const one = await open(); await tap(0); const two = await open();
+            const btn = () => [...document.querySelectorAll('#v12 .cmh')].find(b => b.getAttribute('aria-expanded') === 'false'); btn().scrollIntoView({block: 'center'}); await wait(200);
+            const b = btn(), y = b.getBoundingClientRect().top; b.click(); await wait(100); const both = at(), still = Math.abs(b.getBoundingClientRect().top - y) < 3, all = [...document.querySelectorAll('#reader .cmh')].every(x => x.getAttribute('aria-expanded') === 'true'); const again = await open();
+            S.settings = JSON.parse(S0); S.src[W.id] = JSON.parse(C0); save(); await loadSources('meanings'); syncLayers(); show('home'); return {menu, off, one, two, both, still, all, again}; })()""")
+        check('two commentaries: a switch each; one shown as it is; both as rows under their names, the first turned on open; opened for the whole work, the row staying in place',
+              len(ct['menu']) == 2 and ct['off'] == '' and ct['one'] == 'text*' and sorted(ct['two'].split(' ')) == ['row+', 'row-', 'text'] and ct['both'] == 'row+ text row+ text' and ct['still'] and ct['all'] and ct['again'] == ct['both'], ct)
         # old works clear by themselves (docs/PLAYBOOK.md §10): over the limit, the one unopened the longest first, and no more than
         # needed; never the open one, one opened lately, one downloaded, or one with no date yet; never offline; nothing else goes
         cw = await ev("""(async () => { await openWork('shiv-aarti', true); const S0 = JSON.stringify(S.w), D0 = JSON.stringify(DEVS), day = 864e5, now = Date.now();
