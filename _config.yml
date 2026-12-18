@@ -1,0 +1,5 @@
+# The site GitHub Pages publishes from main: the app and the library it reads, and nothing else. What we work with (tools, the
+# sources, the records, the notes) stays in the repository and is not published: it is more than half the size, and GitHub's
+# limit for a site is 1 GB. tools/site/published.py checks what is published, and how big it is.
+include: [".well-known"]
+exclude: [tools, docs, apps, dist, CLAUDE.md, README.md, requirements.txt]

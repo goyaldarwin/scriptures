@@ -47,3 +47,12 @@ jobs:
         run: |
           python tools/site/check.py --browser 2>&1 | tee /tmp/ux.txt; rc=${PIPESTATUS[0]}
           grep -hE '^FAIL|Error|error' /tmp/ux.txt /tmp/check-*.log | head -20 | sed 's/^/::error::/'; tail -n 8 /tmp/ux.txt | sed 's/^/::notice::/'; exit $rc
+
+  published:   # the site as GitHub Pages will publish it: the app and the library whole, nothing else, and well under the 1 GB a site may have
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/jekyll-build-pages@v1
+        with: {source: ./, destination: ./_site}
+      - run: python3 tools/site/published.py _site
