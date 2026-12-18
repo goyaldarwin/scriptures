@@ -16,7 +16,7 @@ The base is the owner's Gita Press e-books (codes 32–37). Every change below i
 - **Every line was laid beside three other editions** (`source/witness.py`): the Calcutta text printed with Dutt's English (D), the Kumbakonam edition (K) and the critical edition (B); the Gītā's adhyāyas and the Viṣṇu Sahasranāma beside this library's own. Each difference that could be a slip of the typing was judged by one reader and read again by another, from the letters, the grammar, the book's Hindi and the editions.
 - **Corrected:** about 2,300 slips, each in `source/corrections.json` with the word as printed, the word as it should be, and why (the editions that have it are named by their letters): a word that is not Sanskrit (श्रीतुं for श्रोतुं), a letter or a mark lost or doubled (गुढम for गूढम), a form the sentence cannot take (भवन्तों for भवन्तो).
 - **Left as printed:** another edition's different word, epic grammar, and spellings the dictionaries allow (निष्ठानक, शिविर, बालखिल्य beside वालखिल्य).
-- **Open** (`source/misprints.tsv`, 25): words that can stand, or where the evidence does not decide between two; a printed copy of the book settles them.
+- **Printed so** (`source/printed-so.tsv`, 25): words that looked doubtful but can stand. The printed book, read on scans of its pages (archive.org, the University of Toronto's copy; the page is given for each), has every one of them as here, so they are Gita Press's own and stay; what another edition has is noted beside each.
 
 ## Verse numbers
 - **A misprinted number** that breaks the run while its neighbours keep it (… १२, ५३, १४ … in Virāṭa 1) is corrected to its place in the run, and the printed number with it (17 places, each listed with its neighbours in `source/check.md`).
