@@ -23,12 +23,6 @@
   "705.1": [
    {
     "key": "dharam-raj"
-   },
-   {
-    "key": "sridhar",
-    "from": [
-     0
-    ]
    }
   ],
   "705.2": [
@@ -334,12 +328,6 @@
   ],
   "719.1": [
    {
-    "key": "riddhi-siddhi",
-    "from": [
-     1
-    ]
-   },
-   {
     "key": "thirty-three-crore",
     "from": [
      2
@@ -488,14 +476,6 @@
     ]
    }
   ],
-  "722.1": [
-   {
-    "key": "nine-treasures",
-    "from": [
-     0
-    ]
-   }
-  ],
   "722.2": [
    {
     "pa": "ਲਾਲੋ: ਸੈਦਪੁਰ (ਹੁਣ ਐਮਨਾਬਾਦ) ਦਾ ਇੱਕ ਤਰਖਾਣ। ਪਰੰਪਰਾ ਅਨੁਸਾਰ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਉਸ ਦੇ ਘਰ ਠਹਿਰੇ ਸਨ, ਅਤੇ ਇਹ ਸ਼ਬਦ ਉਸੇ ਨੂੰ ਕਿਹਾ ਹੈ।",
@@ -622,6 +602,12 @@
    {
     "from": 0,
     "why": "the name of a form of hymn (two stanzas): a term whose tapped word meaning is enough, as at 53.1"
+   },
+   {
+    "from": 1,
+    "why": "a plain name of God, or a term: the tapped word explains it",
+    "en": "Riddhis and siddhis: wealth and the miraculous powers of yoga.",
+    "pa": "ਰਿੱਧੀਆਂ ਸਿੱਧੀਆਂ: ਧਨ-ਪਦਾਰਥ ਅਤੇ ਜੋਗ ਦੀਆਂ ਕਰਾਮਾਤੀ ਸ਼ਕਤੀਆਂ।"
    }
   ],
   "715.4": [
@@ -641,46 +627,25 @@
     "from": 0,
     "why": "a list of Persian word glosses; the meaning says each of them"
    }
+  ],
+  "705.1": [
+   {
+    "from": 0,
+    "why": "a plain name of God, or a term: the tapped word explains it",
+    "en": "Sridhar (he who holds Sri, Lakshmi): a name of Vishnu; in Gurbani, a name of God.",
+    "pa": "ਸ੍ਰੀਧਰ (ਸ੍ਰੀ ਅਰਥਾਤ ਲੱਛਮੀ ਨੂੰ ਧਾਰਨ ਵਾਲਾ): ਵਿਸ਼ਨੂੰ ਦਾ ਨਾਮ; ਗੁਰਬਾਣੀ ਵਿੱਚ ਪ੍ਰਭੂ ਦਾ ਨਾਮ।"
+   }
+  ],
+  "722.1": [
+   {
+    "from": 0,
+    "why": "a plain name of God, or a term: the tapped word explains it",
+    "en": "The nine treasures (nidhis): by tradition, the nine treasures of Kuber, the god of wealth; that is, all the riches of the world.",
+    "pa": "ਨੌਂ ਨਿਧੀਆਂ: ਪਰੰਪਰਾ ਅਨੁਸਾਰ ਧਨ ਦੇ ਦੇਵਤੇ ਕੁਬੇਰ ਦੇ ਨੌਂ ਖ਼ਜ਼ਾਨੇ, ਭਾਵ ਸੰਸਾਰ ਦੇ ਸਾਰੇ ਪਦਾਰਥ।"
+   }
   ]
  },
  "meaning_fixes": [],
- "new_shared": {
-  "azrail": {
-   "pa": "ਅਜ਼ਰਾਈਲ: ਇਸਲਾਮ ਵਿੱਚ ਮੌਤ ਦਾ ਫ਼ਰਿਸ਼ਤਾ, ਜੋ ਬੰਦੇ ਦੀ ਜਾਨ ਕੱਢ ਕੇ ਲੈ ਜਾਂਦਾ ਹੈ।",
-   "en": "Azrail (Azrael): in Islamic tradition the angel of death, who takes the soul out of the body.",
-   "facts": [
-    {
-     "fact": "Azrail is the angel of death",
-     "type": "commentary",
-     "source": "Darpan, Ang 721 and 723 (word notes on ਅਜਰਾਈਲ); https://en.wikipedia.org/wiki/Azrael",
-     "check": null
-    },
-    {
-     "fact": "he takes out the life",
-     "type": "commentary",
-     "source": "Faridkot Teeka, Ang 315 (faridkot.txt lines 40864-40866); https://en.wikipedia.org/wiki/Azrael",
-     "check": null
-    }
-   ]
-  },
-  "riddhi-siddhi": {
-   "pa": "ਰਿੱਧੀਆਂ-ਸਿੱਧੀਆਂ: ਧਨ-ਦੌਲਤ ਅਤੇ ਉਹ ਕਰਾਮਾਤੀ ਤਾਕਤਾਂ ਜੋ ਜੋਗੀ ਹਾਸਲ ਕਰਨੀਆਂ ਚਾਹੁੰਦੇ ਸਨ।",
-   "en": "Riddhis and siddhis: wealth, and the miraculous powers that yogis sought to gain.",
-   "facts": [
-    {
-     "fact": "riddhi is wealth and siddhi miraculous powers",
-     "type": "commentary",
-     "source": "Darpan, Ang 719 (word notes on ਰਿਧਿ and ਸਿਧਿ); monier-williams, ṛddhi",
-     "check": null
-    },
-    {
-     "fact": "the siddhis are powers that come to a yogi",
-     "type": "scripture",
-     "source": "bhagavata-purana 11.15.1-11.15.8",
-     "check": null
-    }
-   ]
-  }
- },
+ "new_shared": {},
  "checked": false
 }

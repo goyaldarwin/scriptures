@@ -379,8 +379,8 @@
   ],
   "492.3": [
    {
-    "pa": "ਕਉਲਾ (ਕਮਲਾ): ਧਨ ਦੀ ਦੇਵੀ ਲੱਛਮੀ ਦਾ ਨਾਂ। ਰਿੱਧੀਆਂ-ਸਿੱਧੀਆਂ: ਧਨ-ਦੌਲਤ ਅਤੇ ਉਹ ਕਰਾਮਾਤੀ ਤਾਕਤਾਂ ਜੋ ਜੋਗੀ ਲੱਭਦੇ ਸਨ।",
-    "en": "Kaula (Kamala): a name of Lakshmi, the goddess of wealth. Riddhis and siddhis: riches, and the miraculous powers that yogis sought.",
+    "pa": "ਕਉਲਾ (ਕਮਲਾ): ਧਨ ਦੀ ਦੇਵੀ ਲੱਛਮੀ ਦਾ ਨਾਂ।",
+    "en": "Kaula (Kamala): a name of Lakshmi, the goddess of wealth.",
     "from": [
      0
     ],
@@ -389,12 +389,6 @@
       "fact": "Kamala is a name of Lakshmi",
       "type": "language",
       "source": "monier-williams, kamalā; apte, kamalā",
-      "check": "confirmed"
-     },
-     {
-      "fact": "riddhi is prosperity and wealth; siddhi, a miraculous power gained by yoga",
-      "type": "language",
-      "source": "monier-williams, ṛddhi and siddhi",
       "check": "confirmed"
      }
     ]

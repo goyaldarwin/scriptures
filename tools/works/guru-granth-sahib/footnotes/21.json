@@ -1400,29 +1400,38 @@
   "463.8": [
    {
     "from": 0,
-    "why": "the meaning already says it: \"Seeing (his) marvels, (the mind) is lost in wonder (vismaad)\""
+    "why": "the meaning already says it: \"Seeing (his) marvels, (the mind) is lost in wonder (vismaad)\"",
+    "en": "Vismaad: the wonder and awe that rise in the mind at the marvels of God's creation.",
+    "pa": "ਵਿਸਮਾਦ: ਪ੍ਰਭੂ ਦੀ ਰਚਨਾ ਦੇ ਅਚਰਜ ਵੇਖ ਕੇ ਮਨ ਵਿੱਚ ਉੱਠਦੀ ਹੈਰਾਨੀ ਅਤੇ ਥਰਥਰਾਹਟ।"
    }
   ],
   "469.6": [
    {
     "from": 0,
-    "why": "the meaning already reads sabadam as \"the way\" of each, in every line"
+    "why": "the meaning already reads sabadam as \"the way\" of each, in every line",
+    "en": "Sabadam here is the way, the duty (dharma), laid down for each.",
+    "pa": "ਸਬਦੰ ਇੱਥੇ ਹਰੇਕ ਲਈ ਮਿਥਿਆ ਰਾਹ, ਧਰਮ (ਫ਼ਰਜ਼) ਹੈ।"
    }
   ],
   "469.7": [
    {
     "from": 0,
-    "why": "the meaning already says \"The one Krishna (the Lord)\""
+    "why": "the meaning already says \"The one Krishna (the Lord)\"",
+    "en": "Krishna here is a name of the one God.",
+    "pa": "ਕ੍ਰਿਸ਼ਨ ਇੱਥੇ ਇੱਕ ਪਰਮਾਤਮਾ ਦਾ ਨਾਮ ਹੈ।"
    }
   ],
   "469.9": [
    {
     "from": 0,
-    "why": "the meaning already says \"the unlettered one\"; only the word's Arabic origin was left, which a tap on the word gives"
+    "why": "the meaning already says \"the unlettered one\"; only the word's Arabic origin was left, which a tap on the word gives",
+    "en": "Omi (Arabic ummi): unlettered, one who cannot read or write.",
+    "pa": "ਓਮੀ (ਅਰਬੀ ਉੱਮੀ): ਅਨਪੜ੍ਹ, ਜੋ ਪੜ੍ਹਨਾ ਲਿਖਣਾ ਨਹੀਂ ਜਾਣਦਾ।"
    }
   ]
  },
  "meaning_fixes": [],
  "new_shared": {},
- "checked": true
+ "checked": true,
+ "applied": true
 }

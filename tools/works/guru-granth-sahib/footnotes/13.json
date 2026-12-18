@@ -241,24 +241,9 @@
     ]
    },
    {
-    "pa": "ਅਜ਼ਰਾਈਲ: ਇਸਲਾਮ ਵਿੱਚ ਮੌਤ ਦਾ ਫ਼ਰਿਸ਼ਤਾ, ਜੋ ਬੰਦੇ ਦੀ ਜਾਨ ਕੱਢ ਕੇ ਲੈ ਜਾਂਦਾ ਹੈ।",
-    "en": "Azrail (Azrael): in Islamic tradition the angel of death, who takes the soul out of the body.",
+    "key": "azrail",
     "from": [
      0
-    ],
-    "facts": [
-     {
-      "fact": "Azrail is the angel of death",
-      "type": "commentary",
-      "source": "Darpan, Ang 724 (word note on ਅਜਰਾਈਲ) and Ang 315 (the meaning); https://en.wikipedia.org/wiki/Azrael (the angel of death in Islam)",
-      "check": "confirmed"
-     },
-     {
-      "fact": "he is the one who takes out the life",
-      "type": "commentary",
-      "source": "Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 40864-40866; https://en.wikipedia.org/wiki/Azrael",
-      "check": "confirmed"
-     }
     ]
    }
   ],

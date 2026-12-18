@@ -306,14 +306,6 @@
     "key": "baikunth"
    }
   ],
-  "890.3": [
-   {
-    "key": "riddhi-siddhi",
-    "from": [
-     0
-    ]
-   }
-  ],
   "891.1": [
    {
     "pa": "ਬੀਜ ਮੰਤਰ: ਹਿੰਦੂ ਰੀਤ ਵਿੱਚ ਉਹ ਅੱਖਰ ਜਿਸ ਨੂੰ ਕਿਸੇ ਦੇਵਤੇ ਦੇ ਮੰਤਰ ਦੀ ਜੜ੍ਹ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ, ਜਿਵੇਂ ਰੁੱਖ ਦਾ ਬੀਜ। ਦਰਪਣ ਅਨੁਸਾਰ ਇੱਥੇ ਭਾਵ ਹੈ ਸਭ ਤੋਂ ਵੱਡਾ ਮੰਤਰ।",
@@ -353,11 +345,6 @@
   "894.1": [
    {
     "key": "brahma"
-   }
-  ],
-  "894.2": [
-   {
-    "key": "riddhi-siddhi"
    }
   ],
   "896.4": [
@@ -492,46 +479,17 @@
     "from": 0,
     "why": "the meaning already names Maya in its first line; the rest is grammar"
    }
+  ],
+  "890.3": [
+   {
+    "from": 0,
+    "why": "a plain name of God, or a term: the tapped word explains it",
+    "en": "Riddhi and siddhi: the occult powers yogis seek; riddhi to obtain whatever is wished for, siddhi to work miracles.",
+    "pa": "ਰਿੱਧੀ ਅਤੇ ਸਿੱਧੀ: ਜੋਗੀਆਂ ਦੀਆਂ ਕਰਾਮਾਤੀ ਤਾਕਤਾਂ; ਰਿੱਧੀ ਮਨ-ਚਾਹੇ ਪਦਾਰਥ ਪਾਉਣ ਦੀ, ਸਿੱਧੀ ਕਰਾਮਾਤ ਵਿਖਾਉਣ ਦੀ।"
+   }
   ]
  },
  "meaning_fixes": [],
- "new_shared": {
-  "dharma-feet": {
-   "pa": "ਧਰਮ ਦੇ ਪੈਰ: ਪੁਰਾਣਾਂ ਵਿੱਚ ਧਰਮ ਨੂੰ ਬਲਦ ਮੰਨਿਆ ਗਿਆ ਹੈ। ਸਤਜੁਗ ਵਿੱਚ ਉਹ ਚਾਰ ਪੈਰਾਂ ਉੱਤੇ ਖੜ੍ਹਾ ਸੀ, ਅਤੇ ਹਰ ਅਗਲੇ ਜੁਗ ਵਿੱਚ ਉਸ ਦਾ ਇੱਕ ਪੈਰ ਘਟਦਾ ਗਿਆ।",
-   "en": "The feet of dharma: the Puranas picture dharma as a bull. In Satjug it stood on four feet, and in each age after that it lost one.",
-   "facts": [
-    {
-     "fact": "dharma appears as a bull left with one leg",
-     "type": "scripture",
-     "source": "bhagavata-purana 1.17.7, 1.17.12, 1.17.24",
-     "check": null
-    },
-    {
-     "fact": "whole on four legs in the first age, dharma loses one leg in each age after",
-     "type": "scripture",
-     "source": "bhagavata-purana 3.11.21",
-     "check": null
-    }
-   ]
-  },
-  "riddhi-siddhi": {
-   "pa": "ਰਿੱਧੀਆਂ-ਸਿੱਧੀਆਂ: ਧਨ-ਦੌਲਤ ਅਤੇ ਉਹ ਕਰਾਮਾਤੀ ਤਾਕਤਾਂ ਜੋ ਜੋਗੀ ਲੱਭਦੇ ਸਨ।",
-   "en": "Riddhis and siddhis: riches, and the miraculous powers that yogis sought.",
-   "facts": [
-    {
-     "fact": "riddhi is prosperity and wealth, also supernatural power; siddhi, a supernatural power",
-     "type": "language",
-     "source": "monier-williams, ṛddhi and siddhi",
-     "check": null
-    },
-    {
-     "fact": "riddhi and siddhi are miraculous powers",
-     "type": "commentary",
-     "source": "Darpan, Ang 890 (word note on ਰਿਧਿ ਸਿਧਿ)",
-     "check": null
-    }
-   ]
-  }
- },
+ "new_shared": {},
  "checked": false
 }

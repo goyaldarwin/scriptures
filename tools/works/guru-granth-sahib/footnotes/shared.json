@@ -3532,19 +3532,6 @@
    }
   ]
  },
- "charan-amrit": {
-  "pa": "ਪੈਰ ਧੋ ਕੇ ਪੀਣਾ: ਉਸ ਸਮੇਂ ਸ਼ਰਧਾ ਨਾਲ ਗੁਰੂ ਦੇ ਪੈਰ ਧੋ ਕੇ ਉਹ ਪਾਣੀ ਪੀਤਾ ਜਾਂਦਾ ਸੀ (ਚਰਨਾਮ੍ਰਿਤ)। ਪਰੰਪਰਾ ਅਨੁਸਾਰ 1699 ਤੱਕ, ਜਦੋਂ ਖ਼ਾਲਸਾ ਬਣਿਆ, ਨਵੇਂ ਸਿੱਖ ਗੁਰੂ ਦੇ ਪੈਰ ਦੇ ਅੰਗੂਠੇ ਉੱਤੇ ਪਾਇਆ ਪਾਣੀ ਪੀ ਕੇ ਸਿੱਖ ਬਣਦੇ ਸਨ।",
-  "en": "Washing the feet and drinking: in those days people washed the Guru's feet and drank the water in devotion (charanamrit). By tradition, until the Khalsa was founded in 1699, new Sikhs were initiated by drinking water poured over the Guru's toe.",
-  "facts": [
-   {
-    "fact": "charanamrit, water poured over the Guru's toe and drunk, was the initiation from Guru Nanak Dev Ji's time to 1699, when khande di pahul replaced it",
-    "type": "tradition",
-    "source": "https://eos.learnpunjabi.org/PAHUL.html ; https://en.wikipedia.org/wiki/Amrit_Sanskar",
-    "check": "corrected",
-    "was": "the note said washing the feet was itself the initiation; the sources say it was water poured over the toe"
-   }
-  ]
- },
  "feet-water": {
   "pa": "ਚਰਨ ਧੋ ਕੇ ਪੀਣਾ: ਉਸ ਸਮੇਂ ਲੋਕ ਗੁਰੂ ਜਾਂ ਕਿਸੇ ਮਹਾਂਪੁਰਖ ਦੇ ਪੈਰ ਧੋ ਕੇ ਉਹ ਪਾਣੀ (ਚਰਨਾਮ੍ਰਿਤ) ਪੀਂਦੇ ਜਾਂ ਸਿਰ ਉੱਤੇ ਲਾਉਂਦੇ ਸਨ। ਇਹ ਡੂੰਘੀ ਸ਼ਰਧਾ ਅਤੇ ਨਿਮਰਤਾ ਦੀ ਨਿਸ਼ਾਨੀ ਸੀ।",
   "en": "To wash the feet and drink the water: in those days people washed the feet of a guru or a holy person and drank that water (charnamrit) or put it on their heads. It was a sign of deep reverence and humility.",
@@ -3775,6 +3762,108 @@
     "fact": "Machhindra is a yogi",
     "type": "commentary",
     "source": "Darpan, Ang 877 (word note on ਮਾਛਿੰਦ੍ਰਾ); Faridkot Teeka, Ang 877",
+    "check": null
+   }
+  ]
+ },
+ "azrail": {
+  "pa": "ਅਜ਼ਰਾਈਲ: ਇਸਲਾਮ ਵਿੱਚ ਮੌਤ ਦਾ ਫ਼ਰਿਸ਼ਤਾ, ਜੋ ਬੰਦੇ ਦੀ ਜਾਨ ਕੱਢ ਕੇ ਲੈ ਜਾਂਦਾ ਹੈ।",
+  "en": "Azrail (Azrael): in Islamic tradition the angel of death, who takes the soul out of the body.",
+  "facts": [
+   {
+    "fact": "Azrail is the angel of death",
+    "type": "commentary",
+    "source": "Darpan, Ang 721 and 723 (word notes on ਅਜਰਾਈਲ); https://en.wikipedia.org/wiki/Azrael",
+    "check": null
+   },
+   {
+    "fact": "he takes out the life",
+    "type": "commentary",
+    "source": "Faridkot Teeka, Ang 315 (faridkot.txt lines 40864-40866); https://en.wikipedia.org/wiki/Azrael",
+    "check": null
+   }
+  ]
+ },
+ "dharma-feet": {
+  "pa": "ਧਰਮ ਦੇ ਪੈਰ: ਪੁਰਾਣਾਂ ਵਿੱਚ ਧਰਮ ਨੂੰ ਬਲਦ ਮੰਨਿਆ ਗਿਆ ਹੈ। ਸਤਜੁਗ ਵਿੱਚ ਉਹ ਚਾਰ ਪੈਰਾਂ ਉੱਤੇ ਖੜ੍ਹਾ ਸੀ, ਅਤੇ ਹਰ ਅਗਲੇ ਜੁਗ ਵਿੱਚ ਉਸ ਦਾ ਇੱਕ ਪੈਰ ਘਟਦਾ ਗਿਆ।",
+  "en": "The feet of dharma: the Puranas picture dharma as a bull. In Satjug it stood on four feet, and in each age after that it lost one.",
+  "facts": [
+   {
+    "fact": "dharma appears as a bull left with one leg",
+    "type": "scripture",
+    "source": "bhagavata-purana 1.17.7, 1.17.12, 1.17.24",
+    "check": null
+   },
+   {
+    "fact": "whole on four legs in the first age, dharma loses one leg in each age after",
+    "type": "scripture",
+    "source": "bhagavata-purana 3.11.21",
+    "check": null
+   }
+  ]
+ },
+ "kingri": {
+  "pa": "ਕਿੰਗੁਰੀ: ਜੋਗੀਆਂ ਦਾ ਤਾਰ ਵਾਲਾ ਛੋਟਾ ਸਾਜ, ਜਿਸ ਦੀ ਡੰਡੀ ਨਾਲ ਤੂੰਬੇ ਲੱਗੇ ਹੁੰਦੇ ਹਨ। ਜੋਗੀ ਇਸ ਨੂੰ ਵਜਾਉਂਦੇ ਹੋਏ ਘਰ ਘਰ ਮੰਗਣ ਜਾਂਦੇ ਸਨ।",
+  "en": "Kingri: the yogis' small stringed instrument, with gourds fixed to its neck. Yogis played it as they went begging from door to door.",
+  "facts": [
+   {
+    "fact": "a small kind of stringed instrument (king, veena) of the yogis",
+    "type": "commentary",
+    "source": "Darpan, Ang 908 and 970 (ਕਿੰਗੁਰੀ)",
+    "check": null
+   },
+   {
+    "fact": "it has a neck (dandi), two gourds and a string",
+    "type": "commentary",
+    "source": "guru-granth-sahib 908.1 and 907.2; Darpan, Ang 908",
+    "check": null
+   },
+   {
+    "fact": "yogis play it while begging",
+    "type": "commentary",
+    "source": "Faridkot Teeka on Ang 62 (ਘਟਿ ਘਟਿ ਵਾਜੈ ਕਿੰਗੁਰੀ), ~/.cache/scriptures-dict/faridkot.txt lines 9672-9674",
+    "check": null
+   }
+  ]
+ },
+ "yogi-garb": {
+  "pa": "ਨਾਥ ਜੋਗੀ ਪਾਟੇ ਕੰਨਾਂ ਵਿੱਚ ਵੱਡੀਆਂ ਮੁੰਦਰਾਂ ਅਤੇ ਗਲ ਟਾਕੀਆਂ ਵਾਲੀ ਗੋਦੜੀ ਪਾਉਂਦੇ, ਅਤੇ ਪਿੰਡੇ ਉੱਤੇ ਸੁਆਹ (ਬਿਭੂਤ) ਮਲਦੇ ਹਨ। ਉਹਨਾਂ ਕੋਲ ਡੰਡਾ, ਮੰਗਣ ਲਈ ਖੱਪਰ ਤੇ ਝੋਲੀ, ਅਤੇ ਵਜਾਉਣ ਲਈ ਸਿੰਙੀ (ਸਿੰਙ ਦਾ ਛੋਟਾ ਵਾਜਾ) ਹੁੰਦੀ ਹੈ।",
+  "en": "Nath yogis wear large earrings in split ears and a patched coat, and rub ash (bibhut) on their bodies. They carry a staff, a bowl and bag for begging, and a small horn (singi) to blow.",
+  "facts": [
+   {
+    "fact": "Nath yogis wear large earrings in split ears",
+    "type": "history",
+    "source": "Darpan, introduction to Sidh Gosht, Ang 938 (ਕੰਨ-ਪਾਟੇ); https://mahavidya.ca/2019/12/28/the-kanphata-yogis/",
+    "check": null
+   },
+   {
+    "fact": "the patched coat, the ash, the staff, the bowl and the bag are a yogi's things",
+    "type": "scripture",
+    "source": "guru-granth-sahib 908.1; Darpan, Ang 908",
+    "check": null
+   },
+   {
+    "fact": "the singi is a small horn that a yogi blows",
+    "type": "commentary",
+    "source": "Darpan, Ang 908 (ਸਿੰਙੀ)",
+    "check": null
+   }
+  ]
+ },
+ "nivli-bhuangam": {
+  "pa": "ਨਿਵਲੀ: ਹਠ ਜੋਗ ਦੀ ਇੱਕ ਕਸਰਤ, ਜਿਸ ਵਿੱਚ ਢਿੱਡ ਨੂੰ ਘੁਮਾ ਕੇ ਆਂਦਰਾਂ ਸਾਫ਼ ਕੀਤੀਆਂ ਜਾਂਦੀਆਂ ਹਨ। ਭੁਅੰਗਮ: ਮਤਲਬ ਸੱਪ; ਦਰਪਣ ਅਨੁਸਾਰ ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਦੇ ਨਾਲ ਸੱਪਣੀ ਵਰਗੀ ਨਾੜੀ (ਕੁੰਡਲਨੀ), ਜਿਸ ਰਾਹੀਂ ਜੋਗੀ ਸਾਹ ਉੱਪਰ ਚੜ੍ਹਾਉਂਦੇ ਹਨ।",
+  "en": "Nivli: an exercise of hatha yoga in which the belly is rolled round to clean the bowels. Bhuangam means snake: by the Darpan, the snake-like channel (kundalini) along the spine, up which yogis draw the breath.",
+  "facts": [
+   {
+    "fact": "nivli turns the bowels round to clean them",
+    "type": "commentary",
+    "source": "Darpan, Ang 641 (ਨਿਵਲਿ)",
+    "check": null
+   },
+   {
+    "fact": "bhuangam is the snake-shaped kundalini channel along the spine, by which the breath is raised",
+    "type": "commentary",
+    "source": "Darpan, Ang 641 (ਭੁਅੰਗਮ); Darpan, Ang 912 (ਭੁਇਅੰਗਮ)",
     "check": null
    }
   ]

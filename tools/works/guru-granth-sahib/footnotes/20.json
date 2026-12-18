@@ -16,30 +16,9 @@
     ]
    },
    {
-    "pa": "ਧਰਮ ਦੇ ਪੈਰ: ਪੁਰਾਣਾਂ ਵਿੱਚ ਧਰਮ ਨੂੰ ਬਲਦ ਮੰਨਿਆ ਗਿਆ ਹੈ। ਸਤਜੁਗ ਵਿੱਚ ਉਹ ਚਾਰ ਪੈਰਾਂ ਉੱਤੇ ਖੜ੍ਹਾ ਸੀ, ਅਤੇ ਹਰ ਅਗਲੇ ਜੁਗ ਵਿੱਚ ਉਸ ਦਾ ਇੱਕ ਪੈਰ ਘਟਦਾ ਗਿਆ।",
-    "en": "The feet of dharma: the Puranas picture dharma as a bull. In Satjug it stood on four feet, and in each age after that it lost one.",
+    "key": "dharma-feet",
     "from": [
      0
-    ],
-    "facts": [
-     {
-      "fact": "Dharma appears as a bull left with one leg",
-      "type": "scripture",
-      "source": "bhagavata-purana 1.17.7, 1.17.12, 1.17.24",
-      "check": "confirmed"
-     },
-     {
-      "fact": "whole on four legs in the first age, dharma loses one leg in each age after",
-      "type": "scripture",
-      "source": "bhagavata-purana 3.11.21",
-      "check": "confirmed"
-     },
-     {
-      "fact": "the feet in this shabad are those of the bull of dharma",
-      "type": "commentary",
-      "source": "Darpan, Ang 445",
-      "check": "confirmed"
-     }
     ]
    },
    {
