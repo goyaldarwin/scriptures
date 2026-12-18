@@ -385,8 +385,9 @@ async def main():
             await ev("(document.querySelector('#rLayers [data-l=e]') || {click(){ S.settings.layers.e = true; S.settings.ui = 'en'; }}).click()"); await pg.wait_for_timeout(300)   # English meaning on → the app is English, in the work page too
             await ev("show('home')"); await pg.wait_for_timeout(200)
             check(f'{tag}: a meaning chosen inside the work sets the app language (both on → English)', await ev("[S.settings.ui, LANG()]") == ['en', 'en'])
-            await ev("document.querySelector('#home .lyr.uilang [data-u=hi]').click()"); await pg.wait_for_timeout(300)
-            check(f'{tag}: हिं on the work page → Hindi meaning only', await ev("[S.settings.ui, S.settings.layers.h, S.settings.layers.e]") == ['hi', True, False])
+            own = 'pa' if await ev("workKinds().includes('pa')") else 'hi'   # the page's other language: Punjabi in Gurbani, Hindi elsewhere
+            await ev(f"document.querySelector('#home .lyr.uilang [data-u={own}]').click()"); await pg.wait_for_timeout(300)
+            check(f'{tag}: हिं (ਪੰ in Gurbani) on the work page → its meaning only', await ev("[S.settings.ui, S.settings.layers[LK(S.settings.ui)], S.settings.layers.e]") == [own, True, False])
             await ev("S.settings.ui = 'en'; S.settings.layers.e = true; S.settings.layers.h = false; applyLang(); syncLayers()")
             await ev("show('reader')"); await pg.wait_for_timeout(200)
             await ev("S.settings.ui = 'hi'; S.settings.layers.h = true; S.settings.layers.e = false; applyLang()")
@@ -1438,6 +1439,26 @@ async def main():
             const r = {menu, old, en: at(false, true), hi: at(true, false), both: at(true, true), none: at(false, false)};
             S.settings = JSON.parse(S0); S.src[W.id] = JSON.parse(C0); save(); await loadSources('meanings'); show('home'); return r; })()""")
         check('commentary in two languages: one line in Sources; shown in the languages lit in the capsule, its name once', len(cl['menu']) == 1 and cl['old'] == [True, True, False] and [cl['en'], cl['hi'], cl['both'], cl['none']] == ['en*', 'hi*', 'hi* en', ''], cl)
+        # the app in Punjabi (docs/PLAYBOOK.md §7): the pill shows the languages the page has; ਪੰ in the library turns every page Punjabi; a work
+        # without Punjabi takes the next language chosen, whole; each kind of work keeps the meanings last on in it
+        pj = await ev("""(async () => { const S0 = JSON.stringify(S.settings), w0 = W && W.id, wait = n => new Promise(r => setTimeout(r, n)), pill = v => [...document.querySelectorAll('#' + v + ' .lyr.uilang button')].filter(b => !b.hidden).map(b => b.dataset.u + (b.classList.contains('on') ? '*' : '')).join(' ');
+            const has = (sel, re) => [...document.querySelectorAll(sel)].filter(e => e.offsetParent && !e.closest('.lyr') && re.test(e.innerText)).map(e => e.innerText.slice(0, 40)), O = {}, DEVA = /[\u0900-\u0963]/, LAT = /[A-Za-z]{3}/, GURM = /[\u0A00-\u0A7F]/;
+            Object.assign(S.settings, {ui: 'en', langs: [], recite: false, fn: true, lines: false}); delete S.settings.lay; delete S.settings.layOf; delete S.settings.pair; libPath = []; show('library'); await wait(100);
+            S.settings.layers = {h: false, e: true, w: false, pa: true}; const tap = async (v, l) => { document.querySelector('#' + v + ' .lyr.uilang [data-u=' + l + ']').click(); await wait(300); };
+            await tap('library', 'hi'); await tap('library', 'pa'); O.library = [pill('library'), document.documentElement.lang, has('#libTitle, #libSub, #libCrumbs, #libList > *, #library .views', DEVA).length, has('#libTitle, #libSub, #libCrumbs, #libList > *, #library .views', LAT).length];
+            libPath = ['gurbani']; renderLibrary(); O.shelf = [has('#libTitle, #libSub, #libCrumbs, #libList > *, #library .views', DEVA).length, has('#libTitle, #libSub, #libCrumbs, #libList > *, #library .views', LAT).length]; libPath = [];
+            await openWork('japji-sahib', true); show('home'); await wait(300); O.gurbani = [pill('home'), has('#home', DEVA).length, has('#home', LAT).length];
+            const n = IT.findIndex(x => x.id === 'p34'); openReader('k', n); await wait(400); O.reader = [S.settings.layers.pa, S.settings.layers.e, document.querySelector('#v' + n + ' .fns .fnt, #v' + n + ' .fns').innerText.split('\\n')[0]];
+            show('settings'); await wait(300); O.settings = [has('#setBody', DEVA).length, has('#setBody', LAT)]; mainMenu(); await wait(200); O.menu = has('#sheetBody', DEVA).concat(has('#sheetBody', LAT)); closeSheet();
+            show('home'); openSearch('text', true); O.chips = [...document.querySelectorAll('#scope .chip')].filter(c => !c.hidden).map(c => c.dataset.scope).join(' ');
+            await openWork('hanuman-chalisa', true); show('home'); await wait(300); O.hindu = [pill('home'), document.documentElement.lang, has('#home', GURM).length, S.settings.layers.h, S.settings.layers.e];
+            S.settings.layers.e = true; save(); await openWork('japji-sahib', true); show('home'); O.kept = [S.settings.layers.pa, S.settings.layers.e]; await openWork('hanuman-chalisa', true); show('home'); O.kept2 = [S.settings.layers.h, S.settings.layers.e];
+            show('library'); await wait(100); O.back = document.documentElement.lang; openSearch('lib'); const q = $('#q'); q.value = 'ਜਪੁਜੀ'; q.dispatchEvent(new Event('input', {bubbles: true})); await wait(600); O.found = ($('#sRes .snip') || {}).innerText;
+            S.settings = JSON.parse(S0); save(); if (w0) await openWork(w0, true); applyLang(); syncLayers(); show('library'); return O; })()""")
+        check('Punjabi: ਪੰ · हिं · En in the library, ਪੰ · En in Gurbani, हिं · En elsewhere, the chosen one lit', [pj['library'][0], pj['gurbani'][0], pj['hindu'][0]] == ['pa* hi en', 'pa* en', 'hi* en'], pj)
+        check('Punjabi chosen in the library: the library, a Gurbani work, its settings and the menu are whole in Punjabi', pj['library'][1:] == ['pa', 0, 0] and pj['shelf'] == [0, 0] and pj['gurbani'][1:] == [0, 0] and pj['settings'][0] == 0 and not pj['menu'] and pj['reader'] == [True, False, 'ਪਦ-ਟਿੱਪਣੀਆਂ'] and pj['back'] == 'pa', pj)
+        check('a work without Punjabi opens whole in the next language chosen, with its meaning; each kind of work keeps its own meanings', pj['hindu'][1:] == ['hi', 0, True, False] and pj['kept'] == [True, False] and pj['kept2'] == [True, True], pj)
+        check('search: a Punjabi name is found, and a meaning\'s chip only where the work has that meaning', pj['found'] == 'ਜਪੁਜੀ ਸਾਹਿਬ' and pj['chips'] == 'v e pa n', pj)
         # two commentaries: a switch each; one on is simply shown; with both on each is a row under its name, the first turned on open,
         # opened and closed for the whole work at once, the row tapped staying where it is
         ct = await ev("""(async () => { await openWork('japji-sahib', true); show('home'); const S0 = JSON.stringify(S.settings), C0 = JSON.stringify(S.src[W.id] || {}), wait = n => new Promise(r => setTimeout(r, n));
@@ -2143,10 +2164,10 @@ async def group_paath(b, url, shots):
     # one word for one thing (docs/PLAYBOOK.md §6): a reader may be on a laptop, a tablet or a phone, so every text says device
     here = os.path.dirname(os.path.abspath(__file__)); root = os.path.dirname(os.path.dirname(here))
     src = open(os.path.join(here, 'app.js'), encoding='utf-8').read()
-    said = [v[l] for v in json.load(open(os.path.join(here, 'strings.json'), encoding='utf-8'))['strings'].values() for l in ('hi', 'en')]   # every fixed text (strings.json)
+    said = [v[l] for v in json.load(open(os.path.join(here, 'strings.json'), encoding='utf-8'))['strings'].values() for l in ('hi', 'en', 'pa')]   # every fixed text (strings.json)
     said += re.findall(r"toast(?:Light|Act)?\(\s*'((?:[^'\\]|\\.)*)'", src)
     priv = re.sub(r'<style>.*?</style>', '', open(os.path.join(here, 'privacy.html'), encoding='utf-8').read(), flags=re.S)
-    bad = [x for x in said if re.search(r'(?<!i)[Pp]hone|फ़ोन|फोन', x)] + (['privacy.html'] if re.search(r'(?<!i)[Pp]hone|फ़ोन|फोन', priv) else [])   # iPhone is a name (the iPhone app), not a phone
+    bad = [x for x in said if re.search(r'(?<!i)[Pp]hone|फ़ोन|फोन|ਫ਼ੋਨ|ਫੋਨ', x)] + (['privacy.html'] if re.search(r'(?<!i)[Pp]hone|फ़ोन|फोन', priv) else [])   # iPhone is a name (the iPhone app), not a phone
     check('words: every text says device / डिवाइस, never phone / फ़ोन', len(said) > 500 and not bad, bad[:5])
     emo = [x for x in said if re.search('[\U0001F300-\U0001FAFF]', x)]
     check('words: no emoji in any text (docs/PLAYBOOK.md §6)', not emo, emo[:5])
