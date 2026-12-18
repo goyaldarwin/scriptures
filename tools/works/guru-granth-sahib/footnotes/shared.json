@@ -4277,37 +4277,45 @@
     "fact": "Sawan is mid-July to mid-August, in the rainy season",
     "type": "history",
     "source": "https://en.wikipedia.org/wiki/Punjabi_calendar ; apte, śrāvaṇa (July-August)",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "in Sawan the rain turns the plants green",
     "type": "commentary",
     "source": "Darpan, Ang 134 (as at 134.3) and Ang 1285 (the salok ਸਾਵਣਿ ਦਝੈ)",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
  "kurukshetra-meat": {
-  "pa": "ਪਰੰਪਰਾ ਅਨੁਸਾਰ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਨੇ ਸੂਰਜ ਗ੍ਰਹਿਣ ਦੇ ਮੇਲੇ ਵੇਲੇ ਕੁਰੂਕਸ਼ੇਤਰ ਵਿੱਚ ਹਿਰਨ ਦਾ ਮਾਸ ਰਿੰਨ੍ਹਣਾ ਰਖਵਾਇਆ। ਗ੍ਰਹਿਣ ਵੇਲੇ ਖਾਣਾ ਪਕਾਉਣਾ ਪਾਪ ਸਮਝਿਆ ਜਾਂਦਾ ਸੀ, ਅਤੇ ਬ੍ਰਾਹਮਣ ਗੁੱਸੇ ਹੋ ਕੇ ਬਹਿਸ ਕਰਨ ਲੱਗੇ। ਕਹਿੰਦੇ ਹਨ ਕਿ ਮਾਸ ਬਾਰੇ ਇਹ ਦੋ ਸਲੋਕ (ਅੰਗ ੧੨੮੯-੧੨੯੦) ਉਦੋਂ ਦੇ ਹਨ।",
-  "en": "By tradition Guru Nanak Dev Ji had deer's meat cooked at Kurukshetra during the fair of a solar eclipse. To cook during an eclipse was thought a sin, and the Brahmins came in anger to argue. These two saloks on meat (Ang 1289-1290) are said to be from that time.",
+  "pa": "ਪਰੰਪਰਾ ਅਨੁਸਾਰ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਸੂਰਜ ਗ੍ਰਹਿਣ ਵੇਲੇ ਕੁਰੂਕਸ਼ੇਤਰ ਗਏ, ਅਤੇ ਉੱਥੇ ਹਿਰਨ ਦਾ ਮਾਸ ਰਿੱਝਣਾ ਰੱਖਿਆ ਗਿਆ। ਗ੍ਰਹਿਣ ਵੇਲੇ ਖਾਣਾ ਪਕਾਉਣਾ ਪਾਪ ਸਮਝਿਆ ਜਾਂਦਾ ਸੀ, ਅਤੇ ਬ੍ਰਾਹਮਣ ਗੁੱਸੇ ਹੋ ਕੇ ਬਹਿਸ ਕਰਨ ਲੱਗੇ। ਕਹਿੰਦੇ ਹਨ ਕਿ ਇਹ ਸਲੋਕ ਅਤੇ ਇਸ ਤੋਂ ਅਗਲਾ ਉਦੋਂ ਉਚਾਰੇ ਗਏ। ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਅਖ਼ੀਰ ਵਿੱਚ ਗੁਰੂ ਜੀ ਨੇ ਦੇਗਚੇ ਵਿੱਚ ਮਾਸ ਦੀ ਥਾਂ ਖੀਰ ਵਿਖਾਈ।",
+  "en": "By tradition Guru Nanak Dev Ji went to Kurukshetra at a solar eclipse, and deer's meat was put on to cook there. To cook during an eclipse was thought a sin, and Brahmins came in anger to argue. This salok and the next are said to be from that time. By the Faridkot Teeka, at the end the Guru showed them kheer (rice cooked in milk) in the pot in place of the meat.",
   "facts": [
    {
-    "fact": "at the solar eclipse at Kurukshetra the Guru had venison put on to cook; a Brahmin who called himself Nanak came with other pandits, took offence and argued; these saloks answer them",
+    "fact": "at the solar eclipse at Kurukshetra deer's meat was put on to cook; a Brahmin who called himself Nanak came with other pandits, took offence and argued; these saloks answer them",
     "type": "tradition",
-    "source": "Faridkot Teeka, introduction to the salok ਪਹਿਲਾਂ ਮਾਸਹੁ ਨਿੰਮਿਆ (faridkot.txt, just before line 152896)",
-    "check": null
+    "source": "Faridkot Teeka, Ang 1289, introduction to the salok ਪਹਿਲਾਂ ਮਾਸਹੁ ਨਿੰਮਿਆ (faridkot.txt lines 152864-152869) and Ang 1410 (lines 167021-167024); https://www.allaboutsikhs.com/guru-sakhis/solar-eclipse-at-kurukshetra",
+    "check": "corrected",
+    "was": "the footnote said the Guru had the meat cooked; tellings differ (the Faridkot Teeka, Ang 1289: the Guru had it put on; Ang 1410: a prince had killed the deer and offered it; the web page: the ruler of Hansi's men cooked it)"
    },
    {
     "fact": "the two saloks were spoken at Kurukshetra to the pandit Nanu",
     "type": "tradition",
     "source": "Shabdarth, Ang 1289, footnote (sgpc-2009-vol4.txt, after line 21444)",
-    "check": null
+    "check": "confirmed"
    },
    {
-    "fact": "cooking during an eclipse was counted a sacrilege, and the Brahmin priests were angered by the meat",
+    "fact": "cooking during an eclipse was counted a sin, and the Brahmin priests were angered",
     "type": "tradition",
     "source": "https://eos.learnpunjabi.org/THANESAR%20(KURUKSHETRA)%20(29%C2%BA-58'N,%2076%C2%BA-50'E).html ; https://www.allaboutsikhs.com/guru-sakhis/solar-eclipse-at-kurukshetra",
-    "check": null
+    "check": "confirmed"
+   },
+   {
+    "fact": "at the end the Guru showed the pandits tasmai (kheer) in the pot in place of the meat",
+    "type": "commentary",
+    "source": "Faridkot Teeka, Ang 1290, end of the second salok (faridkot.txt line 152975), and Ang 1410 (line 167024); tasmai is kheer: Darpan, darpan.txt line 145632",
+    "check": "corrected",
+    "was": "left out, so that the story was told on one side only"
    }
   ]
  },
@@ -4318,13 +4326,151 @@
    {
     "fact": "Shiv here is God, whose very nature is well-being",
     "type": "commentary",
-    "source": "Darpan, Ang 207 and 1328 (ਸਿਵ ਜੋਤਿ; ਸਿਵ ਘਰਿ); Faridkot Teeka, Ang 1328",
-    "check": null
+    "source": "Darpan, Ang 207 (ਸਿਵ), Ang 1328 (ਸਿਵ ਜੋਤਿ), Ang 1329 (ਸਿਵ ਘਰਿ); Faridkot Teeka, Ang 1328 (ਸਿਵ ਜੋਤਿ, faridkot.txt lines 156803-156805)",
+    "check": "confirmed"
    },
    {
     "fact": "śiva means auspicious, kind",
     "type": "language",
     "source": "monier-williams, शिव",
+    "check": "confirmed"
+   }
+  ]
+ },
+ "guru-among-farid": {
+  "pa": "ਇਹ ਸਲੋਕ ਗੁਰੂ ਸਾਹਿਬ ਦਾ ਹੈ, ਪਰ ਇਸ ਵਿੱਚ ਨਾਂ ਫ਼ਰੀਦ ਜੀ ਦਾ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ਫ਼ਰੀਦ ਜੀ ਦੇ ਸਲੋਕਾਂ ਵਿੱਚ ਅਠਾਰਾਂ ਸਲੋਕ ਗੁਰੂ ਸਾਹਿਬਾਂ ਦੇ ਹਨ, ਜੋ ਫ਼ਰੀਦ ਜੀ ਦੀ ਗੱਲ ਹੋਰ ਖੋਲ੍ਹ ਕੇ ਸਮਝਾਉਣ ਲਈ ਲਿਖੇ ਗਏ।",
+  "en": "This salok is the Guru's, though the name in it is Farid Ji's. By the Darpan, eighteen of the saloks among Farid Ji's are by the Gurus, written to explain more fully what Farid Ji says.",
+  "facts": [
+   {
+    "fact": "eighteen of the 130 saloks are by the Gurus (nos. 13, 32, 52, 75, 82, 83, 104, 105, 108-111, 113, 120-124), written to explain Farid Ji's thought more openly",
+    "type": "commentary",
+    "source": "Darpan, introduction to the saloks of Farid (ਸ਼ਲੋਕਾਂ ਦਾ ਵੇਰਵਾ)",
+    "check": null
+   },
+   {
+    "fact": "the headings name the Third and the Fifth Guru where the name in the salok is Farid's",
+    "type": "scripture",
+    "source": "guru-granth-sahib 1378.11, 1381.17, 1383.8, 1383.11",
+    "check": null
+   }
+  ]
+ },
+ "naths-siddhas": {
+  "pa": "ਨੌਂ ਨਾਥ: ਜੋਗੀਆਂ ਦੇ ਨੌਂ ਵੱਡੇ ਗੁਰੂ, ਜਿਵੇਂ ਮਛੇਂਦਰ ਨਾਥ ਅਤੇ ਗੋਰਖ ਨਾਥ। ਚੌਰਾਸੀ ਸਿੱਧ: ਉਹ ਚੌਰਾਸੀ ਵੱਡੇ ਜੋਗੀ ਜਿਨ੍ਹਾਂ ਨੂੰ ਜੋਗ ਵਿੱਚ ਪੂਰੇ ਪਹੁੰਚੇ ਹੋਏ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ।",
+  "en": "The nine Naths: the nine great masters of the yogis, such as Machhendar Nath and Gorakh Nath. The eighty-four Siddhas: the eighty-four great yogis held to have reached perfection in yoga.",
+  "facts": [
+   {
+    "fact": "the nine Naths are the yogis' chief masters, Machhendar and Gorakh among them",
+    "type": "commentary",
+    "source": "Darpan, Ang 839-840 (ਨਵੇ ਨਾਥ) and Ang 1390 (ਨਵ ਨਾਥ)",
+    "check": null
+   },
+   {
+    "fact": "the Siddhas are yogis perfected in the practices of yoga; eighty-four is the traditional count",
+    "type": "tradition",
+    "source": "Darpan, Ang 1375 (ਸਿਧ) and 1158; https://en.wikipedia.org/wiki/Mahasiddha",
+    "check": null
+   }
+  ]
+ },
+ "bhatts": {
+  "pa": "ਭੱਟ: ਰਾਜਿਆਂ ਅਤੇ ਸੂਰਮਿਆਂ ਦੀ ਵਡਿਆਈ ਗਾਉਣ ਵਾਲੇ ਕਵੀ। ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਵਿੱਚ ਗਿਆਰਾਂ ਭੱਟਾਂ ਦੇ ਸਵਈਏ ਗਿਣੇ ਜਾਂਦੇ ਹਨ। ਦਰਪਣ ਅਨੁਸਾਰ ਉਹ ਗੁਰੂ ਰਾਮਦਾਸ ਜੀ ਦੇ ਜੋਤੀ ਜੋਤ ਸਮਾਉਣ ਤੋਂ ਥੋੜ੍ਹੇ ਦਿਨ ਬਾਅਦ ਗੋਇੰਦਵਾਲ ਵਿੱਚ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਕੋਲ ਆਏ, ਅਤੇ ਪਹਿਲੇ ਪੰਜ ਗੁਰੂ ਸਾਹਿਬਾਂ ਦੀ ਵਡਿਆਈ ਵਿੱਚ ਇਹ ਸਵਈਏ ਉਚਾਰੇ।",
+  "en": "The Bhatts: poets who sang the praise of kings and heroes. By the usual count eleven of them have swayye in Guru Granth Sahib. By the Darpan they came to Guru Arjan Dev Ji at Goindwal a few days after Guru Ram Das Ji passed away, and spoke these swayye in praise of the first five Gurus.",
+  "facts": [
+   {
+    "fact": "bhatts were bards who praised rulers and warriors",
+    "type": "history",
+    "source": "https://www.thesikhencyclopedia.com/bhatt-bani",
+    "check": null
+   },
+   {
+    "fact": "they came together to Guru Arjan Dev Ji at Goindwal soon after Guru Ram Das Ji's passing",
+    "type": "commentary",
+    "source": "Darpan, introduction to the swayye of the Bhatts (ਸਮਾ; ਗੋਇੰਦਵਾਲ; ਇੱਕ ਇੱਕ ਗੁਰ-ਵਿਅਕਤੀ ਦੀ ਵਡਿਆਈ)",
+    "check": null
+   },
+   {
+    "fact": "their swayye praise the first five Gurus",
+    "type": "history",
+    "source": "https://www.thesikhencyclopedia.com/bhatt-bani ; https://en.wikipedia.org/wiki/Bhattan_De_Savaiye",
+    "check": null
+   },
+   {
+    "fact": "the Bhatts were bards who praised the Gurus; modern scholars count eleven whose Swayye are in Guru Granth Sahib, older ones more",
+    "type": "history",
+    "source": "https://www.thesikhencyclopedia.com/bhatt-bani ; https://www.sikhiwiki.org/index.php/Eleven_Bhattas",
+    "check": null
+   },
+   {
+    "fact": "the eleven names",
+    "type": "commentary",
+    "source": "Darpan, introduction to the Bhatts' Swayye, Ang 1389",
+    "check": null
+   }
+  ]
+ },
+ "bhatt-kal": {
+  "pa": "ਕਲੵ: ਭੱਟਾਂ ਵਿੱਚੋਂ ਇੱਕ। ਉਹ ਆਪਣੇ ਆਪ ਨੂੰ ਕਲੵਸਹਾਰ ਅਤੇ ਟਲ ਵੀ ਆਖਦਾ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ਉਹ ਇਸ ਜਥੇ ਦਾ ਆਗੂ ਸੀ, ਅਤੇ ਸਭ ਤੋਂ ਵੱਧ ਸਵਈਏ ਉਸੇ ਦੇ ਹਨ।",
+  "en": "Kal: one of the Bhatts. He also calls himself Kalsahar and Tal. By the Darpan he was the leader of their group, and more of the swayye are his than anyone else's.",
+  "facts": [
+   {
+    "fact": "his other names are Kalsahar and Tal",
+    "type": "commentary",
+    "source": "Darpan, introduction to the swayye of the Bhatts (੧੧ ਭੱਟਾਂ ਦੇ ਨਾਮ) and Ang 1392 (ਟਲ)",
+    "check": null
+   },
+   {
+    "fact": "he led the group and has the most bani of all the Bhatts",
+    "type": "commentary",
+    "source": "Darpan, introduction to the swayye of the Bhatts (ਪੰਜਾਂ ਦਾ ਹੀ ਜ਼ਿਕਰ)",
+    "check": null
+   }
+  ]
+ },
+ "udho-akrur": {
+  "pa": "ਊਧੋ ਅਤੇ ਅਕ੍ਰੂਰ: ਕ੍ਰਿਸ਼ਨ ਜੀ ਦੇ ਭਗਤ। ਪੁਰਾਣਾਂ ਦੀ ਕਥਾ ਵਿੱਚ ਊਧੋ ਕ੍ਰਿਸ਼ਨ ਜੀ ਦਾ ਨੇੜੇ ਦਾ ਸਾਥੀ ਹੈ, ਅਤੇ ਅਕ੍ਰੂਰ, ਜੋ ਰਿਸ਼ਤੇ ਵਿੱਚ ਚਾਚਾ ਸੀ, ਉਹਨਾਂ ਨੂੰ ਮਥੁਰਾ ਲੈ ਕੇ ਆਇਆ ਸੀ।",
+  "en": "Udho and Akrur: devotees of Krishna. In the Puranas' story Udho (Uddhava) is his close companion, and Akrur, an uncle of his, brought him to Mathura.",
+  "facts": [
+   {
+    "fact": "Uddhava was a great devotee of Krishna, prominent among those near him",
+    "type": "scripture",
+    "source": "bhagavata-purana 3.4.24",
+    "check": null
+   },
+   {
+    "fact": "Akrur was a devotee, whom Krishna would call uncle, and brought him to Mathura",
+    "type": "scripture",
+    "source": "bhagavata-purana 10.38.2, 10.38.21, 10.41.6",
+    "check": null
+   }
+  ]
+ },
+ "sun-son": {
+  "pa": "ਸੂਰਜ ਦਾ ਪੁੱਤਰ: ਜਮ, ਮੌਤ ਦਾ ਦੇਵਤਾ। ਪੁਰਾਣਾਂ ਵਿੱਚ ਉਹ ਸੂਰਜ ਦਾ ਪੁੱਤਰ ਹੈ।",
+  "en": "The son of the Sun: Jam (Yama), the god of death. In the Puranas he is the Sun's son.",
+  "facts": [
+   {
+    "fact": "Yama is the son of the Sun (Vivasvat)",
+    "type": "scripture",
+    "source": "bhagavata-purana 6.6.40, 5.26.6",
+    "check": null
+   },
+   {
+    "fact": "the 'son of the Sun' in the Bhatts' lines is Jam",
+    "type": "commentary",
+    "source": "Darpan, Ang 1400",
+    "check": null
+   }
+  ]
+ },
+ "ramdas-passing": {
+  "pa": "ਗੁਰੂ ਰਾਮਦਾਸ ਜੀ ੧੫੮੧ ਵਿੱਚ ਗੋਇੰਦਵਾਲ ਵਿੱਚ ਜੋਤੀ ਜੋਤ ਸਮਾਏ। ਉਹਨਾਂ ਨੇ ਗੁਰਗੱਦੀ ਆਪਣੇ ਸਭ ਤੋਂ ਛੋਟੇ ਪੁੱਤਰ, ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੂੰ ਦਿੱਤੀ।",
+  "en": "Guru Ram Das Ji passed away at Goindwal in 1581. He gave the Guruship to his youngest son, Guru Arjan Dev Ji.",
+  "facts": [
+   {
+    "fact": "Guru Ram Das Ji died at Goindwal in September 1581; his youngest son, Guru Arjan Dev Ji, followed him",
+    "type": "history",
+    "source": "https://en.wikipedia.org/wiki/Guru_Ram_Das ; https://www.dawn.com/news/1869434",
     "check": null
    }
   ]
