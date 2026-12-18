@@ -1,0 +1,503 @@
+{
+ "notes": {
+  "a01.title": [
+   {
+    "en": "Sukhmani has twenty-four ashtapadis (hymns of eight stanzas), and a salok comes before each. By tradition Guru Arjan Dev Ji composed it on the bank of the Ramsar pool in Amritsar, in about 1602–03.",
+    "pa": "ਸੁਖਮਨੀ ਵਿੱਚ ਚੌਵੀ ਅਸਟਪਦੀਆਂ (ਅੱਠ ਅੱਠ ਬੰਦਾਂ ਵਾਲੇ ਸ਼ਬਦ) ਹਨ, ਅਤੇ ਹਰ ਅਸਟਪਦੀ ਤੋਂ ਪਹਿਲਾਂ ਇੱਕ ਸਲੋਕ ਹੈ। ਕਹਿੰਦੇ ਹਨ ਕਿ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੇ ਇਹ ਬਾਣੀ ਅੰਮ੍ਰਿਤਸਰ ਵਿੱਚ ਰਾਮਸਰ ਸਰੋਵਰ ਦੇ ਕੰਢੇ, ਲਗਭਗ ੧੬੦੨–੦੩ ਵਿੱਚ, ਰਚੀ ਸੀ।",
+    "hi": "सुखमनीमें चौबीस अष्टपदियाँ (आठ-आठ पदोंवाले शबद) हैं, और हर अष्टपदीसे पहले एक सलोक है। परम्परा है कि गुरु अर्जन देव जीने यह वाणी अमृतसरमें रामसर सरोवरके किनारे, लगभग १६०२–०३ में, रची थी।",
+    "facts": [
+     {
+      "fact": "24 saloks and 24 ashtapadis",
+      "type": "commentary",
+      "source": "Darpan, ~/.cache/scriptures-dict/darpan.txt lines 245 and 31174-31177",
+      "check": "confirmed"
+     },
+     {
+      "fact": "an ashtapadi has eight stanzas",
+      "type": "commentary",
+      "source": "Darpan, Ang 262 (ਅਸਟਪਦੀ—ਅੱਠ ਪਦਾਂ ਵਾਲੀ, ਅੱਠ ਬੰਦਾਂ ਵਾਲੀ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "composed by Guru Arjan Dev Ji at the Ramsar pool in Amritsar",
+      "type": "tradition",
+      "source": "Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 34141-34145; Santhya, pothi 4, scriptures-data santhya/ocr/pothi-4.txt lines 6759-6832; https://thesikhencyclopedia.com/sukhmani",
+      "check": "confirmed"
+     },
+     {
+      "fact": "in about 1602-03",
+      "type": "history",
+      "source": "https://thesikhencyclopedia.com/sukhmani; https://www.sikhnet.com/node/72720",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "a01.salok": [
+   {
+    "en": "By the Faridkot Teeka, the Guru bows here to the four Gurus before him: Guru Nanak Dev Ji, Guru Angad Dev Ji, Guru Amar Das Ji and Guru Ram Das Ji. By the Darpan, the first two salutations are to God and the last two to the Guru.",
+    "pa": "ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਗੁਰੂ ਜੀ ਇੱਥੇ ਆਪਣੇ ਤੋਂ ਪਹਿਲੇ ਚਾਰ ਗੁਰੂਆਂ ਨੂੰ ਨਮਸਕਾਰ ਕਰਦੇ ਹਨ: ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ, ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ, ਗੁਰੂ ਅਮਰਦਾਸ ਜੀ ਅਤੇ ਗੁਰੂ ਰਾਮਦਾਸ ਜੀ। ਦਰਪਣ ਅਨੁਸਾਰ ਪਹਿਲੀਆਂ ਦੋ ਨਮਸਕਾਰਾਂ ਰੱਬ ਨੂੰ ਹਨ ਅਤੇ ਪਿਛਲੀਆਂ ਦੋ ਗੁਰੂ ਨੂੰ।",
+    "hi": "फरीदकोट टीकाके अनुसार गुरुजी यहाँ अपनेसे पहलेके चार गुरुओंको नमस्कार करते हैं: गुरु नानक देव जी, गुरु अंगद देव जी, गुरु अमरदास जी और गुरु रामदास जी। दर्पणके अनुसार पहले दो नमस्कार परमेश्वरको हैं और बादके दो गुरुको।",
+    "facts": [
+     {
+      "fact": "the four salutations are to the first four Gurus, in order",
+      "type": "commentary",
+      "source": "Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 34149-34161",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the first two lines bow to God, who is the source of all and from the start of the ages; the last two to the True Guru",
+      "type": "commentary",
+      "source": "Darpan, Ang 262, ~/.cache/scriptures-dict/darpan.txt lines 31212-31219",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "a01.p1": [
+   {
+    "key": "puranas"
+   },
+   {
+    "key": "simriti-shastra"
+   }
+  ],
+  "a01.rahao": [
+   {
+    "en": "Sukhmani: sukh is joy or peace, and mani a jewel. The Faridkot Teeka gives a second sense too: that which gives joy to the mind (man).",
+    "pa": "ਸੁਖਮਨੀ: ਸੁਖਾਂ ਦੀ ਮਣੀ (ਰਤਨ)। ਫ਼ਰੀਦਕੋਟ ਵਾਲਾ ਟੀਕਾ ਇੱਕ ਹੋਰ ਅਰਥ ਵੀ ਦਿੰਦਾ ਹੈ: ਮਨ ਨੂੰ ਸੁਖ ਦੇਣ ਵਾਲੀ।",
+    "hi": "सुखमनी (ਸੁਖਮਨੀ): सुखोंकी मणि (रत्न)। फरीदकोट टीका एक और अर्थ भी देता है: मनको सुख देनेवाली।",
+    "facts": [
+     {
+      "fact": "sukhmani is the jewel of joys, the best joy of all",
+      "type": "commentary",
+      "source": "Darpan, Ang 262, ~/.cache/scriptures-dict/darpan.txt lines 31238-31242",
+      "check": "confirmed"
+     },
+     {
+      "fact": "it gives joy to this mind, or it is the jewel of joys",
+      "type": "commentary",
+      "source": "Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 34193-34195",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "Rahao: the refrain of a hymn. By the Darpan, the main thought of the whole bani is in these two lines, and the twenty-four ashtapadis open it out.",
+    "pa": "ਰਹਾਉ: ਸ਼ਬਦ ਦੀ ਟੇਕ, ਜੋ ਮੁੜ ਮੁੜ ਗਾਈ ਜਾਂਦੀ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ਸਾਰੀ ਬਾਣੀ ਦੀ ਮੁੱਖ ਗੱਲ ਇਨ੍ਹਾਂ ਦੋ ਤੁਕਾਂ ਵਿੱਚ ਹੈ, ਅਤੇ ਚੌਵੀ ਅਸਟਪਦੀਆਂ ਇਸੇ ਨੂੰ ਖੋਲ੍ਹ ਕੇ ਸਮਝਾਉਂਦੀਆਂ ਹਨ।",
+    "hi": "रहाउ (ਰਹਾਉ): शबदकी टेक, जो बार-बार गायी जाती है। दर्पणके अनुसार सारी वाणीकी मुख्य बात इन दो पंक्तियोंमें है, और चौबीस अष्टपदियाँ इसीको खोलकर समझाती हैं।",
+    "facts": [
+     {
+      "fact": "the whole bani's main thought is in the Rahao, and all 24 ashtapadis explain it",
+      "type": "commentary",
+      "source": "Darpan, ~/.cache/scriptures-dict/darpan.txt lines 31174-31181",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the Rahao is the line of a hymn sung again and again as its refrain",
+      "type": "tradition",
+      "source": "guru-granth-sahib footnotes/shared.json, rahao-dooja; Santhya, pothi 4, scriptures-data santhya/ocr/pothi-4.txt lines 6990-6997 (the Rahao is given for the singing, and can be joined to each ashtapadi)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "a01.p5": [
+   {
+    "key": "feet-dust"
+   }
+  ],
+  "a01.p7": [
+   {
+    "key": "unstruck-sound"
+   }
+  ],
+  "a01.p8": [
+   {
+    "key": "siddhas"
+   }
+  ],
+  "a02.p1": [
+   {
+    "key": "jam-noose"
+   }
+  ],
+  "a02.p4": [
+   {
+    "en": "By the Faridkot Teeka, this is the road to Jam's city after death. The Puranas tell of its burning sand, fierce sun and darkness, with no shade and no water. By the Darpan, it is the long journey of this life.",
+    "pa": "ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਇਹ ਮਰਨ ਤੋਂ ਬਾਅਦ ਜਮ ਦੀ ਨਗਰੀ ਨੂੰ ਜਾਣ ਵਾਲਾ ਰਾਹ ਹੈ। ਪੁਰਾਣਾਂ ਵਿੱਚ ਆਉਂਦਾ ਹੈ ਕਿ ਉੱਥੇ ਤਪਦੀ ਰੇਤ, ਕੜਕਦੀ ਧੁੱਪ ਅਤੇ ਹਨੇਰਾ ਹੈ, ਨਾ ਛਾਂ ਹੈ ਨਾ ਪਾਣੀ। ਦਰਪਣ ਅਨੁਸਾਰ ਇਹ ਜ਼ਿੰਦਗੀ ਦਾ ਲੰਮਾ ਸਫ਼ਰ ਹੈ।",
+    "hi": "फरीदकोट टीकाके अनुसार यह मरनेके बाद यमकी नगरीको जानेवाला मार्ग है। पुराणोंमें आता है कि वहाँ तपती रेत, कड़ी धूप और अँधेरा है, न छाया है न पानी। दर्पणके अनुसार यह जीवनका लम्बा सफर है।",
+    "facts": [
+     {
+      "fact": "the road whose miles cannot be counted is Jam's road (ਜਮ ਮਾਰਗ)",
+      "type": "commentary",
+      "source": "Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 34440-34462",
+      "check": "confirmed"
+     },
+     {
+      "fact": "on the road to Yama the soul goes over hot sand, scorched by the sun, with neither shelter nor water, by a dark path, for ninety-nine thousand yojanas",
+      "type": "scripture",
+      "source": "bhagavata-purana 3.30.22-24",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the road is the road of life, dark with the vices",
+      "type": "commentary",
+      "source": "Darpan, Ang 264, stanza 4 (ਜਿਸ (ਜ਼ਿੰਦਗੀ ਰੂਪੀ) ਪੈਂਡੇ)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "a02.p6": [
+   {
+    "en": "Enjoyment and Yoga (bhog, jog): enjoyment is the householder's life, with the pleasures of the world; Yoga is the path of the one who has given up the world.",
+    "pa": "ਭੋਗ ਅਤੇ ਜੋਗ: ਭੋਗ ਘਰ-ਗ੍ਰਿਹਸਤੀ ਵਾਲੇ ਦਾ ਜੀਵਨ ਹੈ, ਜਿਸ ਵਿੱਚ ਦੁਨੀਆ ਦੇ ਸੁਖ ਹਨ; ਜੋਗ ਦੁਨੀਆ ਛੱਡ ਦੇਣ ਵਾਲੇ ਦਾ ਰਾਹ ਹੈ।",
+    "hi": "भोग और योग (ਭੋਗ ਜੋਗ): भोग गृहस्थका जीवन है, जिसमें संसारके सुख हैं; योग संसार छोड़ देनेवालेका मार्ग है।",
+    "facts": [
+     {
+      "fact": "jog is the practice of one who has renounced, bhog the householder's enjoyment of Maya; for the devotee the Name is both",
+      "type": "commentary",
+      "source": "Darpan, Ang 265, stanza 6",
+      "check": "corrected",
+      "was": "the footnote also said the two were held to be opposite paths; no source says so in these words, and it is taken out"
+     },
+     {
+      "fact": "bhog is the joys of the householder, jog renunciation",
+      "type": "commentary",
+      "source": "Shabdarth, Ang 265, notes on ਭੋਗ and ਜੋਗ (scriptures-data shabdarth/ocr/sgpc-2009-vol1.txt, ਗ੍ਰਿਹਸਤ ਦੇ ਅਨੰਦ; ਤਿਆਗ)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "a02.p7": [
+   {
+    "en": "Sunn Samadhi: the yogis' deep meditation, in which no thought stirs. By the Shabdarth, to be lost in the taste of the Naam is itself this Samadhi.",
+    "pa": "ਸੁੰਨ ਸਮਾਧੀ: ਜੋਗੀਆਂ ਦੀ ਉਹ ਡੂੰਘੀ ਸਮਾਧੀ ਜਿਸ ਵਿੱਚ ਕੋਈ ਖ਼ਿਆਲ ਨਹੀਂ ਉੱਠਦਾ। ਸ਼ਬਦਾਰਥ ਅਨੁਸਾਰ ਨਾਮ ਦੇ ਰਸ ਵਿੱਚ ਮਸਤ ਹੋ ਜਾਣਾ ਹੀ ਇਹ ਸਮਾਧੀ ਹੈ।",
+    "hi": "शून्य समाधि (ਸੁੰਨ ਸਮਾਧਿ): योगियोंकी वह गहरी समाधि जिसमें कोई विचार नहीं उठता। शब्दार्थके अनुसार नामके रसमें मस्त हो जाना ही यह समाधि है।",
+    "facts": [
+     {
+      "fact": "sunn samadhi is the stillness of mind in which no thought stirs",
+      "type": "commentary",
+      "source": "Darpan, Ang 265, ~/.cache/scriptures-dict/darpan.txt lines 31507-31508",
+      "check": "confirmed"
+     },
+     {
+      "fact": "it is the yogis' samadhi without thought; being absorbed in the taste of the Name is itself sunn samadhi",
+      "type": "commentary",
+      "source": "Shabdarth, Ang 265, note on ਸੁੰਨ ਸਮਾਧਿ (scriptures-data shabdarth/ocr/sgpc-2009-vol1.txt, ਅਫੁਰ ਸਮਾਧੀ ਯੋਗੀਆਂ ਵਾਲੀ); Santhya, pothi 4, scriptures-data santhya/ocr/pothi-4.txt lines 8199-8207",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "a02.p8": [
+   {
+    "en": "In the Puranas' story the gods and the demons churned the ocean for nectar, and the Parijat and the Kamadhenu came out of it. The Parijat became a tree of Indra's heaven.",
+    "pa": "ਪੁਰਾਣਾਂ ਦੀ ਕਥਾ ਵਿੱਚ ਦੇਵਤਿਆਂ ਅਤੇ ਦੈਂਤਾਂ ਨੇ ਅੰਮ੍ਰਿਤ ਲਈ ਸਮੁੰਦਰ ਰਿੜਕਿਆ, ਅਤੇ ਪਾਰਜਾਤ ਤੇ ਕਾਮਧੇਨ ਉਸ ਵਿੱਚੋਂ ਨਿਕਲੇ। ਪਾਰਜਾਤ ਇੰਦਰ ਦੇ ਸੁਰਗ ਦਾ ਰੁੱਖ ਬਣਿਆ।",
+    "hi": "पुराणोंकी कथामें देवताओं और दैत्योंने अमृतके लिये समुद्र मथा, और पारिजात तथा कामधेनु उसमेंसे निकले। पारिजात इन्द्रके स्वर्गका वृक्ष बना।",
+    "facts": [
+     {
+      "fact": "the celestial cow (Surabhi, the wish-yielding cow) and the Parijata, which grants all desires, rose from the churning of the sea",
+      "type": "scripture",
+      "source": "bhagavata-purana 8.8.1, 8.8.6 (Surabhi as the wish-yielding cow: 10.27.1); the churning for nectar: 8.6.21",
+      "check": "confirmed"
+     },
+     {
+      "fact": "both came out of the churning of the ocean, and the Parijat went to Indra and to heaven",
+      "type": "commentary",
+      "source": "Santhya, pothi 4, scriptures-data santhya/ocr/pothi-4.txt lines 8209-8218; Shabdarth, Ang 265, notes on ਪਾਰਜਾਤੁ and ਕਾਮਧੇਨ",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "a03.salok": [
+   {
+    "key": "simriti-shastra"
+   }
+  ],
+  "a03.p1": [
+   {
+    "key": "simriti-shastra"
+   },
+   {
+    "en": "The sacred fire (hom, havan): a Hindu rite in which ghee and other offerings are put into the fire. By the Darpan, the 'jewels' here are the ghee; by the Santhya, ghee and other costly things.",
+    "pa": "ਹੋਮ (ਹਵਨ): ਹਿੰਦੂ ਰੀਤ, ਜਿਸ ਵਿੱਚ ਘਿਉ ਅਤੇ ਹੋਰ ਚੀਜ਼ਾਂ ਅੱਗ ਵਿੱਚ ਪਾਈਆਂ ਜਾਂਦੀਆਂ ਹਨ। ਦਰਪਣ ਅਨੁਸਾਰ ਇੱਥੇ 'ਰਤਨ' ਘਿਉ ਹੈ; ਸੰਥਿਆ ਅਨੁਸਾਰ ਘਿਉ ਵਰਗੀਆਂ ਕੀਮਤੀ ਚੀਜ਼ਾਂ।",
+    "hi": "होम (हवन): हिन्दू रीति, जिसमें घी और दूसरी चीजें अग्निमें डाली जाती हैं। दर्पणके अनुसार यहाँ 'रत्न' (ਰਤਨਾ) घी है; सन्थ्याके अनुसार घी-जैसी कीमती चीजें।",
+    "facts": [
+     {
+      "fact": "homai is to make a havan, to put into the fire; ratna is ghee",
+      "type": "commentary",
+      "source": "Darpan, Ang 265, stanza 1 (ਹੋਮੈ; ਰਤਨਾ—ਘਿਉ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "costly things such as ghee are offered by putting them in the fire",
+      "type": "commentary",
+      "source": "Santhya, pothi 4, scriptures-data santhya/ocr/pothi-4.txt lines 8246; Shabdarth, Ang 265 (ਘਿਉ ਆਦਿਕ ਰਤਨ ਯੱਗ ਵਿੱਚ ਹਵਨ ਕੀਤੇ)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "a03.p2": [
+   {
+    "en": "The nine regions (nau khand): in the Puranas the earth is divided into nine parts; that is, the whole earth.",
+    "pa": "ਨੌਂ ਖੰਡ: ਪੁਰਾਣਾਂ ਵਿੱਚ ਧਰਤੀ ਦੇ ਨੌਂ ਹਿੱਸੇ ਮੰਨੇ ਗਏ ਹਨ; ਭਾਵ ਸਾਰੀ ਧਰਤੀ।",
+    "hi": "नौ खण्ड (ਨਉ ਖੰਡ): पुराणोंमें धरतीके नौ भाग माने गये हैं; यानी सारी धरती।",
+    "facts": [
+     {
+      "fact": "the Puranas divide the inhabited earth into nine regions (varsha)",
+      "type": "scripture",
+      "source": "bhagavata-purana 5.16.6, 11.2.19",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the nine khands of the earth mean the whole earth",
+      "type": "commentary",
+      "source": "Darpan, Ang 265, stanza 2 (ਨਉ ਖੰਡ ਪ੍ਰਿਥਮੀ)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "en": "The Jain way: Jain monks live by a strict rule of harming no living thing. They sweep insects from where they sit or walk, drink only boiled water, do not bathe, and pluck out their hair as an austerity.",
+    "pa": "ਜੈਨ ਮਾਰਗ: ਜੈਨੀ ਸਾਧੂਆਂ ਦਾ ਪੱਕਾ ਨਿਯਮ ਹੈ ਕਿ ਕਿਸੇ ਜੀਵ ਨੂੰ ਦੁੱਖ ਨਾ ਦਿੱਤਾ ਜਾਵੇ। ਉਹ ਬੈਠਣ ਤੇ ਤੁਰਨ ਵਾਲੀ ਥਾਂ ਤੋਂ ਕੀੜੇ ਪਾਸੇ ਕਰਦੇ ਹਨ, ਉਬਲਿਆ ਪਾਣੀ ਹੀ ਪੀਂਦੇ ਹਨ, ਨ੍ਹਾਉਂਦੇ ਨਹੀਂ, ਅਤੇ ਤਪ ਵਜੋਂ ਆਪਣੇ ਵਾਲ ਪੁੱਟਦੇ ਹਨ।",
+    "hi": "जैन-मार्ग: जैन साधुओंका पक्का नियम है कि किसी जीवको कष्ट न दिया जाय। वे बैठने और चलनेकी जगहसे कीड़े हटाते हैं, उबला हुआ पानी ही पीते हैं, नहाते नहीं, और तपके रूपमें अपने बाल नोचते हैं।",
+    "facts": [
+     {
+      "fact": "they do not bathe and drink only boiled water so as not to harm minute life, and carry a broom to brush small creatures aside",
+      "type": "tradition",
+      "source": "https://herenow4u.net/?id=104975",
+      "check": "confirmed"
+     },
+     {
+      "fact": "they clear insects from where they sit or walk with a broom, and pluck out their hair as an austerity",
+      "type": "tradition",
+      "source": "https://jainsite.com/?p=16909",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the line speaks of the Jains' very hard practices and restraints",
+      "type": "commentary",
+      "source": "Darpan, Ang 265, stanza 2; Santhya, pothi 4, scriptures-data santhya/ocr/pothi-4.txt lines 8279",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "a03.p3": [
+   {
+    "en": "It was believed that whoever dies at a great tirath, such as Kashi (Banaras), is liberated. So some people wished to die at one.",
+    "pa": "ਮੰਨਿਆ ਜਾਂਦਾ ਸੀ ਕਿ ਕਾਸ਼ੀ (ਬਨਾਰਸ) ਵਰਗੇ ਵੱਡੇ ਤੀਰਥ ਤੇ ਮਰਨ ਵਾਲਾ ਮੁਕਤ ਹੋ ਜਾਂਦਾ ਹੈ। ਇਸ ਲਈ ਕਈ ਲੋਕ ਚਾਹੁੰਦੇ ਸਨ ਕਿ ਉਹ ਤੀਰਥ ਤੇ ਹੀ ਮਰਨ।",
+    "hi": "माना जाता था कि काशी (बनारस)-जैसे बड़े तीर्थपर मरनेवाला मुक्त हो जाता है। इसलिये कई लोग चाहते थे कि वे तीर्थपर ही मरें।",
+    "facts": [
+     {
+      "fact": "Shiva gives liberation to those who leave the body in Kashi",
+      "type": "scripture",
+      "source": "shiva-purana 6.13.62",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the wish is to go to a tirath, die there and be liberated; some readers name Kashi's Manikarnika ghat",
+      "type": "commentary",
+      "source": "Santhya, pothi 4, p. 1668 (scriptures-data santhya/ocr/pothi-4.txt lines 8285-8400, its first and later notes); Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 34608-34618",
+      "check": "confirmed"
+     },
+     {
+      "fact": "many people wish to leave the body at a tirath",
+      "type": "commentary",
+      "source": "Darpan, Ang 265, stanza 3",
+      "check": "corrected",
+      "was": "the footnote said they went there to die; the Darpan speaks of the wish"
+     }
+    ]
+   }
+  ],
+  "a03.p5": [
+   {
+    "key": "four-padarath"
+   }
+  ],
+  "a04.p1": [
+   {
+    "key": "womb-fire"
+   }
+  ],
+  "a04.p4": [
+   {
+    "key": "cowrie"
+   },
+   {
+    "en": "Sandalwood paste is put on the body for its sweet scent. A donkey, even when rubbed with sandalwood, goes back to rolling in ash.",
+    "pa": "ਚੰਦਨ ਦਾ ਲੇਪ ਖ਼ੁਸ਼ਬੂ ਲਈ ਸਰੀਰ ਤੇ ਲਾਇਆ ਜਾਂਦਾ ਹੈ। ਖੋਤੇ ਨੂੰ ਚੰਦਨ ਵੀ ਮਲ ਦੇਈਏ, ਤਾਂ ਵੀ ਉਹ ਜਾ ਕੇ ਸੁਆਹ ਵਿੱਚ ਹੀ ਲੇਟਦਾ ਹੈ।",
+    "hi": "चन्दनका लेप सुगन्धके लिये शरीरपर लगाया जाता है। गधेको चन्दन भी मल दें, तो भी वह जाकर राखमें ही लोटता है।",
+    "facts": [
+     {
+      "fact": "rub a donkey with sandalwood, and still its way is with ash",
+      "type": "scripture",
+      "source": "guru-granth-sahib, Ang 790 (ਗਦਹੁ ਚੰਦਨਿ ਖਉਲੀਐ ਭੀ ਸਾਹੂ ਸਿਉ ਪਾਣੁ; text.txt line 36588); Darpan on it, ~/.cache/scriptures-dict/darpan.txt lines 94689-94693",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the donkey's love is always for ash, and it washes off the sandalwood paste",
+      "type": "commentary",
+      "source": "Darpan, Ang 267, stanza 4",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the paste of sandalwood is prized as a perfume, and was put on the body",
+      "type": "language",
+      "source": "monier-williams, candana; bhagavata-purana 6.14.53",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "a04.p5": [
+   {
+    "key": "yogi-garb"
+   }
+  ],
+  "a04.p8": [
+   {
+    "en": "The thread (sutr): as beads are held by the string that runs through them, so the world is held by God. The Gita has the same picture. By the Darpan, the thread is God's order (hukam).",
+    "pa": "ਧਾਗਾ (ਸੂਤ੍ਰ): ਜਿਵੇਂ ਮਣਕੇ ਧਾਗੇ ਵਿੱਚ ਪਰੋਏ ਟਿਕੇ ਰਹਿੰਦੇ ਹਨ, ਤਿਵੇਂ ਸਾਰਾ ਜਗਤ ਪ੍ਰਭੂ ਦੇ ਸਹਾਰੇ ਟਿਕਿਆ ਹੈ। ਗੀਤਾ ਵਿੱਚ ਵੀ ਇਹੀ ਮਿਸਾਲ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ਇਹ ਧਾਗਾ ਪ੍ਰਭੂ ਦਾ ਹੁਕਮ ਹੈ।",
+    "hi": "सूत्र (ਸੂਤ੍ਰ), यानी धागा: जैसे मनके धागेमें पिरोये टिके रहते हैं, वैसे ही सारा जगत् प्रभुके सहारे टिका है। गीतामें भी यही उपमा है। दर्पणके अनुसार यह धागा प्रभुका हुक्म है।",
+    "facts": [
+     {
+      "fact": "all this is strung on me like gems on a thread",
+      "type": "scripture",
+      "source": "bhagavad-gita 7.7",
+      "check": "confirmed"
+     },
+     {
+      "fact": "in your sutr means in your order, your hukam",
+      "type": "commentary",
+      "source": "Darpan, Ang 268, stanza 8 (ਸੂਤ੍ਰਿ—ਸੂਤ੍ਰ ਵਿਚ, ਮਰਯਾਦਾ ਵਿਚ, ਹੁਕਮ ਵਿਚ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "God holds creation in the thread of his order",
+      "type": "commentary",
+      "source": "Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 34952-34957",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "a05.p2": [
+   {
+    "en": "A Banker (Shah) lent traders money to do business with. Here the Banker is God, the trader is the person, and the capital is all that God has given him.",
+    "pa": "ਸ਼ਾਹ ਉਹ ਸ਼ਾਹੂਕਾਰ ਸੀ ਜੋ ਵਪਾਰੀਆਂ ਨੂੰ ਵਪਾਰ ਲਈ ਪੈਸਾ ਉਧਾਰ ਦਿੰਦਾ ਸੀ। ਇੱਥੇ ਸ਼ਾਹ ਪ੍ਰਭੂ ਹੈ, ਵਪਾਰੀ ਬੰਦਾ ਹੈ, ਅਤੇ ਪੂੰਜੀ ਉਹ ਸਭ ਕੁਝ ਹੈ ਜੋ ਪ੍ਰਭੂ ਨੇ ਉਸ ਨੂੰ ਦਿੱਤਾ ਹੈ।",
+    "hi": "साहूकार (ਸਾਹੁ) व्यापारियोंको व्यापारके लिये पैसा उधार देता था। यहाँ साहूकार प्रभु है, व्यापारी मनुष्य है, और पूँजी वह सब कुछ है जो प्रभुने उसे दिया है।",
+    "facts": [
+     {
+      "fact": "God the Shah gives the trader, the living being, a capital of countless things",
+      "type": "commentary",
+      "source": "Darpan, Ang 268, stanza 2; Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 34996-35001",
+      "check": "confirmed"
+     },
+     {
+      "fact": "a sahu is a banker; bankers of Mughal India lent money to traders",
+      "type": "history",
+      "source": "Platts, sāhū; https://lotusarise.com/indian-mercantile-classes-banking-insurance-and-credit-systems-in-mughal-india/ (as at guru-granth-sahib footnote 180.3)",
+      "check": "corrected",
+      "was": "the footnote said the money was lent on trust; neither source says that"
+     }
+    ]
+   }
+  ],
+  "a05.p6": [
+   {
+    "key": "saakat"
+   }
+  ],
+  "a05.p8": [
+   {
+    "key": "palla"
+   }
+  ]
+ },
+ "dropped": {},
+ "meaning_fixes": [
+  {
+   "id": "a01.p2",
+   "lang": "en",
+   "line": 5,
+   "now": "Through Simran of God, one stays awake night and day.",
+   "new": "Through Simran of God, one stays awake and watchful night and day.",
+   "why": "'stays awake' alone reads as going without sleep; the Darpan has 'alert to the vices', the Faridkot Teeka the waking of pure knowledge in which the vices take no hold; the Punjabi and Hindi already say (ਮਾਇਆ ਵੱਲੋਂ)",
+   "check": "confirmed"
+  },
+  {
+   "id": "a01.p6",
+   "lang": "en",
+   "line": 8,
+   "now": "By the grace of the Sant (saint), they stay awake night and day.",
+   "new": "By the grace of the Sant (saint), they stay awake and watchful night and day.",
+   "why": "the same word (ਅਨਦਿਨੁ ਜਾਗਿ) in the same sense as in stanza 2 (Darpan: the waking of Simran)",
+   "check": "confirmed"
+  },
+  {
+   "id": "a01.rahao",
+   "lang": "hi",
+   "line": 1,
+   "now": "वह भक्तजनोंके मनमें बसता है। (रहाउ — यही इस वाणीका केन्द्रीय भाव है।)",
+   "new": "वह भक्तजनोंके मनमें बसता है।",
+   "why": "the bracket about the Rahao is a comment, not the verse's meaning, and the other two languages do not have it; the new footnote now says it",
+   "check": "confirmed"
+  },
+  {
+   "id": "a03.p3",
+   "lang": "en",
+   "line": 0,
+   "now": "One may give up the body at a place of pilgrimage with desire still in the mind,",
+   "new": "One may give up the body at a place of pilgrimage, as the mind had wished,",
+   "why": "Darpan, Shabdarth and Santhya (p. 1668) all take ਮਨ ਕਾਮਨਾ as the wish to leave the body at a tirath, which is then fulfilled, not as other desire still left in the mind; only the Faridkot Teeka has 'holding a wish in the mind'",
+   "check": "confirmed"
+  },
+  {
+   "id": "a03.p3",
+   "lang": "pa",
+   "line": 0,
+   "now": "ਮਨ ਵਿੱਚ ਕਾਮਨਾ ਰੱਖ ਕੇ ਤੀਰਥ ਉੱਤੇ ਸਰੀਰ ਛੁੱਟ ਜਾਵੇ,",
+   "new": "ਮਨ ਦੀ ਇੱਛਾ ਅਨੁਸਾਰ ਤੀਰਥ ਉੱਤੇ ਸਰੀਰ ਛੁੱਟ ਜਾਵੇ,",
+   "why": "Darpan, Shabdarth and Santhya (p. 1668) all take ਮਨ ਕਾਮਨਾ as the wish to leave the body at a tirath, which is then fulfilled, not as other desire still left in the mind; only the Faridkot Teeka has 'holding a wish in the mind'",
+   "check": "confirmed"
+  },
+  {
+   "id": "a03.p3",
+   "lang": "hi",
+   "line": 0,
+   "now": "मनमें कामना रखकर तीर्थपर शरीर छूट जाय,",
+   "new": "मनकी इच्छाके अनुसार तीर्थपर शरीर छूट जाय,",
+   "why": "Darpan, Shabdarth and Santhya (p. 1668) all take ਮਨ ਕਾਮਨਾ as the wish to leave the body at a tirath, which is then fulfilled, not as other desire still left in the mind; only the Faridkot Teeka has 'holding a wish in the mind'",
+   "check": "confirmed"
+  },
+  {
+   "id": "a04.p4",
+   "lang": "hi",
+   "line": 8,
+   "now": "वह अन्धे कुएँमें गिरा हुआ है, (इस) भयानक (दशा) में है।",
+   "new": "वह अन्धे और भयानक कुएँमें गिरा हुआ है।",
+   "why": "ਬਿਕਰਾਲ describes the pit (Darpan: ਬਿਕਰਾਲ ਕੂਪ ਮਹਿ—ਭਿਆਨਕ ਖੂਹ ਵਿਚ), as the Punjabi and English have it",
+   "check": "confirmed"
+  },
+  {
+   "id": "a05.p1",
+   "lang": "en",
+   "line": 2,
+   "now": "Over one thing he loses his good faith.",
+   "new": "Over one thing he was not given, he loses his good faith.",
+   "why": "'one thing' is the one he did not get (Darpan, Faridkot Teeka); the Punjabi and Hindi say so, the English does not",
+   "check": "confirmed"
+  }
+ ],
+ "new_shared": {},
+ "shared_hi": {},
+ "checked": true,
+ "applied": true
+}
