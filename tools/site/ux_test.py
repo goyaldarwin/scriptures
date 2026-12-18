@@ -1452,6 +1452,14 @@ async def main():
             S.settings = JSON.parse(S0); S.src[W.id] = JSON.parse(C0); save(); await loadSources('meanings'); syncLayers(); show('home'); return {menu, off, one, two, both, still, all, again}; })()""")
         check('two commentaries: a switch each; one shown as it is; both as rows under their names, the first turned on open; opened for the whole work, the row staying in place',
               len(ct['menu']) == 2 and ct['off'] == '' and ct['one'] == 'text*' and sorted(ct['two'].split(' ')) == ['row+', 'row-', 'text'] and ct['both'] == 'row+ text row+ text' and ct['still'] and ct['all'] and ct['again'] == ct['both'], ct)
+        # A+ / A− and a meaning switched on or off, pressed inside a long commentary, keep the words being read where they are (the owner)
+        kp = await ev("""(async () => { await openWork('japji-sahib', true); show('home'); const S0 = JSON.stringify(S.settings), C0 = JSON.stringify(S.src[W.id] || {}), wait = n => new Promise(r => setTimeout(r, n));
+            S.settings.ui = 'en'; S.settings.size = 22; applyTheme(); S.settings.recite = false; S.settings.layers = {h: false, e: false, w: false, pa: true}; S.src[W.id] = {cm: ['pa-scriptures']}; await loadSources('meanings'); openReader('k', IT.findIndex(x => x.id === 'p34')); await wait(500);
+            const c = () => document.querySelector('#v' + IT.findIndex(x => x.id === 'p34') + ' .layer.cm'), bar = document.querySelector('#reader .bar').getBoundingClientRect().bottom; window.scrollBy(0, c().getBoundingClientRect().top - bar + 120); await wait(300);
+            const out = []; for (const b of ['#rBigger', '#rBigger', '#rSmaller', '#rSmaller']){ const t = topWords(), y = t(); document.querySelector(b).click(); await wait(300); out.push(Math.round(Math.abs(t() - y))); }
+            const y = c().getBoundingClientRect().top; S.settings.layers.e = true; refreshReader(); await wait(200); out.push(Math.round(Math.abs(c().getBoundingClientRect().top - y)));
+            S.settings = JSON.parse(S0); applyTheme(); S.src[W.id] = JSON.parse(C0); save(); await loadSources('meanings'); syncLayers(); show('home'); return out; })()""")
+        check('A+ / A− and a meaning switched on keep the words being read where they are, inside a long commentary too', max(kp) <= 2, kp)
         # old works clear by themselves (docs/PLAYBOOK.md §10): over the limit, the one unopened the longest first, and no more than
         # needed; never the open one, one opened lately, one downloaded, or one with no date yet; never offline; nothing else goes
         cw = await ev("""(async () => { await openWork('shiv-aarti', true); const S0 = JSON.stringify(S.w), D0 = JSON.stringify(DEVS), day = 864e5, now = Date.now();

@@ -1016,11 +1016,14 @@ function refreshReader(){
   if (!$('#reader').classList.contains('on')) return;
   // keep the line at the top where it is, not only its verse: meanings that arrive with a part (needPart) grow the lines above it
   const bar = $('#reader .bar').getBoundingClientRect().bottom, top = [...document.querySelectorAll('#pages .verse .vtext p')].find(p => p.getBoundingClientRect().top >= bar - 2);
+  // inside a long meaning, footnote or commentary: that one stays where it is, if the new page still has it
+  const ly = [...document.querySelectorAll('#pages .verse > .layer')].find(p => p.getBoundingClientRect().bottom > bar + 40), lk = ly && ly.getBoundingClientRect().top < bar - 2 && [ly.closest('.verse').id, ly.className, ly.lang, ly.dataset.k || ''], ly0 = lk && ly.getBoundingClientRect().top;
   const tv = top && top.closest('.verse'), i = tv ? +tv.dataset.i : topVisibleItem(), k = tv ? [...tv.querySelectorAll('.vtext p')].indexOf(top) : -1;
   const at = () => (k >= 0 && lineEl(i, k)) || document.getElementById('v' + i), off = document.getElementById('v' + i) ? at().getBoundingClientRect().top : 80;
   const pf = R.pf, pt = R.pt; let h = ''; for (let p = pf; p <= pt; p++) h += pageHTML(p);
   $('#pages').innerHTML = h; $('#endB').innerHTML = endHTML();
-  if (document.getElementById('v' + i)) window.scrollBy(0, at().getBoundingClientRect().top - off);
+  const same = lk && document.getElementById(lk[0]) && [...document.querySelectorAll('#' + lk[0] + ' > .layer')].find(p => p.className === lk[1] && p.lang === lk[2] && (p.dataset.k || '') === lk[3]);
+  if (same) window.scrollBy(0, same.getBoundingClientRect().top - ly0); else if (document.getElementById('v' + i)) window.scrollBy(0, at().getBoundingClientRect().top - off);
   if (PL.on && PL.cur >= 0){ const c = document.getElementById('v' + PL.cur); if (c) c.classList.add('now'); }
   markNear();
   updateHeader();
@@ -1128,9 +1131,19 @@ async function shareApp(){
   try { if (navigator.share){ await navigator.share({title: ST('common_app_name'), text}); return; } } catch (e) { if (e && e.name === 'AbortError') return; }
   try { await navigator.clipboard.writeText(text); toast(ST('common_copied')); } catch (e) { toast(link); }
 }
+// the words at the top of the reader's page (a text node and a place in it), so that a change of letter size can keep them there: a verse
+// with its footnotes and commentary is longer than the screen, so keeping only its verse would throw the reader back to its start
+function topWords(){ const b = $('#reader .bar').getBoundingClientRect().bottom;
+  for (let y = b + 6; y < innerHeight - 60; y += 12) for (const x of [.5, .3, .7]){
+    let n, o; if (document.caretPositionFromPoint){ const c = document.caretPositionFromPoint(innerWidth * x, y); n = c && c.offsetNode; o = c && c.offset; } else { const c = document.caretRangeFromPoint(innerWidth * x, y); n = c && c.startContainer; o = c && c.startOffset; }
+    if (!n || n.nodeType !== 3 || !n.data.trim() || !n.parentElement.closest('#pages')) continue;
+    const r = document.createRange(), k = Math.min(o, n.data.length - 1), top = () => { r.setStart(n, k); r.setEnd(n, k + 1); return r.getBoundingClientRect().top; };
+    if (top() >= b - 2 && Math.abs(top() - y) < 60) return top; }
+  return null; }
 function setSize(d){
-  const i = topVisibleItem(); S.settings.size = Math.max(16, Math.min(34, S.settings.size + d)); applyTheme(); save();
-  if ($('#reader').classList.contains('on') && i != null) scrollToItem(i);
+  const on = $('#reader').classList.contains('on'), top = on ? topWords() : null, y = top && top(), i = on && !top ? topVisibleItem() : null;
+  S.settings.size = Math.max(16, Math.min(34, S.settings.size + d)); applyTheme(); save();
+  if (top) window.scrollBy(0, top() - y); else if (i != null) scrollToItem(i);
   toast(ST('header_letter_size') + ' ' + DEV(S.settings.size));
 }
 $$('.szm').forEach(b => b.onclick = () => setSize(-2)); $$('.szp').forEach(b => b.onclick = () => setSize(2));
