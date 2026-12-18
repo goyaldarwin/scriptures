@@ -1,0 +1,834 @@
+{
+ "notes": {
+  "680.5": [
+   {
+    "key": "damodar",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "681.2": [
+   {
+    "key": "mirage",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "saakat"
+   }
+  ],
+  "681.4": [
+   {
+    "key": "murari"
+   }
+  ],
+  "682.3": [
+   {
+    "key": "baikunth",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "damodar"
+   }
+  ],
+  "683.2": [
+   {
+    "key": "partal",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "685.3": [
+   {
+    "key": "swan",
+    "from": [
+     1
+    ]
+   },
+   {
+    "key": "heron",
+    "from": [
+     1
+    ]
+   },
+   {
+    "pa": "ਸੁੰਨ ਮੰਡਲ: ਮਨ ਦੀ ਉਹ ਸ਼ਾਂਤ ਹਾਲਤ, ਜਿਸ ਵਿੱਚ ਮਾਇਆ ਦਾ ਕੋਈ ਖ਼ਿਆਲ ਨਹੀਂ ਉੱਠਦਾ। ਜੋਗੀਆਂ ਦੇ ਵੱਡੇ ਗੁਰੂਆਂ ਨੂੰ ਨਾਥ ਆਖਦੇ ਹਨ, ਜਿਵੇਂ ਗੋਰਖਨਾਥ।",
+    "en": "The realm of Sunn (emptiness): the still state of mind in which no thought of Maya rises. Nath is the title of the great masters of the yogis, such as Gorakhnath.",
+    "from": [
+     2
+    ],
+    "facts": [
+     {
+      "fact": "sunn mandal is the state where no stirring of Maya arises",
+      "type": "commentary",
+      "source": "Darpan, Ang 685 (ਸੁੰਨ ਮੰਡਲ)",
+      "check": null
+     },
+     {
+      "fact": "the great masters of the yogis are called Nath, such as Gorakhnath",
+      "type": "tradition",
+      "source": "Darpan, Ang 685; the shared note 'gorakh'",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "fourth-state",
+    "from": [
+     3
+    ]
+   }
+  ],
+  "686.2": [
+   {
+    "key": "four-ashrams",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "rahao-dooja",
+    "from": [
+     1
+    ]
+   }
+  ],
+  "687.1": [
+   {
+    "pa": "ਦਸ ਪੁਰਬ: ਦਰਪਣ ਅਨੁਸਾਰ ਸਾਲ ਦੇ ਦਸ ਪਵਿੱਤਰ ਦਿਨ, ਜਿਵੇਂ ਮੱਸਿਆ, ਪੂਰਨਮਾਸ਼ੀ, ਸੰਗਰਾਂਦ ਅਤੇ ਸੂਰਜ ਜਾਂ ਚੰਦ ਦਾ ਗ੍ਰਹਿਣ। ਲੋਕ ਇਹਨਾਂ ਦਿਨਾਂ ਤੇ ਤੀਰਥਾਂ ਉੱਤੇ ਨਹਾਉਣ ਜਾਂਦੇ ਹਨ।",
+    "en": "The ten holy days (das purab): by the Darpan, days such as the new moon, the full moon, the first day of the month (sangrand) and the eclipses of the sun and moon. On them people go to bathe at the tiraths.",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "the ten holy days are the new moon, sangrand, the full moon, a bright-half Sunday, the eclipses of the sun and moon, two eighths and two fourteenths",
+      "type": "commentary",
+      "source": "Darpan, Ang 687 (ਦਸ ਪੁਰਬ)",
+      "check": null
+     },
+     {
+      "fact": "people bathe at tiraths on such days",
+      "type": "tradition",
+      "source": "guru-granth-sahib 687.1; the shared note 'grahan'",
+      "check": null
+     }
+    ]
+   },
+   {
+    "pa": "ਦਸਾਹਰਾ: ਇੱਥੇ ਇਹ ਰਾਵਣ ਵਾਲਾ ਦੁਸਹਿਰਾ ਨਹੀਂ, ਜੇਠ ਮਹੀਨੇ ਦਾ ਗੰਗਾ ਦਸਹਿਰਾ ਹੈ। ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਇਸ ਦਿਨ ਗੰਗਾ ਧਰਤੀ ਉੱਤੇ ਆਈ ਸੀ, ਅਤੇ ਇਸ ਵਿੱਚ ਨਹਾਉਣ ਨਾਲ ਦਸ ਪਾਪ ਲਹਿ ਜਾਂਦੇ ਹਨ।",
+    "en": "Dasahara: here not the Dussehra of Ravan's defeat, but the Ganga Dasahara in the month of Jeth. It is held that the Ganga came down to earth on that day, and that bathing in it then takes away ten sins.",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "Dasahara here is the tenth of the bright half of Jeth, the Ganga's birthday, the day that takes away ten sins",
+      "type": "commentary",
+      "source": "Darpan, Ang 687 (ਦਸਾਹਰਾ)",
+      "check": null
+     },
+     {
+      "fact": "Ganga Dussehra, on the tenth of bright Jyeshtha, marks the Ganga's descent to earth; bathing then is believed to remove ten sins",
+      "type": "tradition",
+      "source": "https://en.wikipedia.org/wiki/Ganga_Dussehra",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "paras"
+   },
+   {
+    "key": "beni",
+    "from": [
+     2
+    ]
+   }
+  ],
+  "688.1": [
+   {
+    "pa": "ਦੋ ਰਾਹ: ਦਰਪਣ ਅਨੁਸਾਰ ਇੱਕ ਰਾਹ ਭਗਤੀ ਦਾ ਹੈ ਅਤੇ ਦੂਜਾ ਮਾਇਆ ਦਾ। ਫ਼ਰੀਦਕੋਟ ਵਾਲਾ ਟੀਕਾ ਇਹਨਾਂ ਨੂੰ ਹਿੰਦੂ ਅਤੇ ਮੁਸਲਮਾਨ, ਜਾਂ ਰੱਬ ਨੂੰ ਮੰਨਣ ਵਾਲੇ ਅਤੇ ਨਾ ਮੰਨਣ ਵਾਲੇ, ਵਰਗੇ ਰਾਹ ਸਮਝਦਾ ਹੈ।",
+    "en": "The two paths: by the Darpan, one is the path of devotion and the other of Maya. The Faridkot Teeka takes them as paths such as those of Hindu and Muslim, or of believer and unbeliever.",
+    "facts": [
+     {
+      "fact": "the two paths are devotion and Maya",
+      "type": "commentary",
+      "source": "Darpan, Ang 688 (ਦੁਇ ਰਾਹ)",
+      "check": null
+     },
+     {
+      "fact": "the two paths are those of gods and demons, Hindu and Muslim, believer and unbeliever and the like",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 688 (ਏਕੁ ਸਾਹਿਬੁ ਦੁਇ ਰਾਹ)",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "paras"
+   }
+  ],
+  "689.1": [
+   {
+    "pa": "ਅੱਕ: ਇੱਕ ਛੋਟਾ ਜੰਗਲੀ ਬੂਟਾ, ਜਿਸ ਦੀ ਛਾਂ ਨਾਂ-ਮਾਤਰ ਹੀ ਹੁੰਦੀ ਹੈ।",
+    "en": "The akk (swallow-wort): a small wild shrub that gives hardly any shade.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "ak is the swallow-wort, Calotropis gigantea",
+      "type": "language",
+      "source": "platts, āk",
+      "check": null
+     },
+     {
+      "fact": "the shade of the akk stands for what is slight and worthless",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 689 (ਧਨੁ ਜੋਬਨੁ ਆਕ ਕੀ ਛਾਇਆ)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "691.1": [
+   {
+    "key": "palla"
+   },
+   {
+    "key": "banwari"
+   }
+  ],
+  "691.2": [
+   {
+    "key": "sanak",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "sheshnag",
+    "from": [
+     0
+    ]
+   },
+   {
+    "pa": "ਹਨੂਮਾਨ: ਰਾਮਾਇਣ ਵਿੱਚ ਰਾਮ ਜੀ ਦਾ ਸੇਵਕ, ਬਹੁਤ ਬਲ ਵਾਲਾ ਬਾਂਦਰ। ਗਰੁੜ: ਪੰਛੀਆਂ ਦਾ ਰਾਜਾ, ਜਿਸ ਉੱਤੇ ਵਿਸ਼ਨੂੰ ਸਵਾਰੀ ਕਰਦਾ ਹੈ।",
+    "en": "Hanuman: in the Ramayana the mighty monkey who serves Ram. Garur (Garuda): the king of birds, on whom Vishnu rides.",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "Hanuman, the mighty monkey, serves Rama",
+      "type": "scripture",
+      "source": "valmiki-ramayana bala.17.16, yuddha.101.33",
+      "check": null
+     },
+     {
+      "fact": "Garuda is the king of birds and Vishnu's mount",
+      "type": "scripture",
+      "source": "bhagavata-purana 8.4.26; valmiki-ramayana yuddha.50.36",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "692.2": [
+   {
+    "key": "kashi-maghar",
+    "from": [
+     0
+    ]
+   },
+   {
+    "pa": "ਕਹਿੰਦੇ ਹਨ ਕਿ ਇਸ ਵਹਿਮ ਨੂੰ ਤੋੜਨ ਲਈ ਕਬੀਰ ਜੀ ਬੁਢਾਪੇ ਵਿੱਚ ਕਾਸ਼ੀ ਛੱਡ ਕੇ ਮਗਹਰ ਜਾ ਵੱਸੇ ਅਤੇ ਉੱਥੇ ਹੀ ਚਲਾਣਾ ਕੀਤਾ।",
+    "en": "By tradition Kabir left Kashi in old age, settled in Maghar and died there, to show that this belief was empty.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Kabir left Banaras late in life and settled at Magahar, to remove the belief",
+      "type": "commentary",
+      "source": "Darpan, Ang 326 (ਨੋਟ); guru-granth-sahib 326.2",
+      "check": null
+     },
+     {
+      "fact": "he died at Magahar, to dispel the belief about dying there",
+      "type": "tradition",
+      "source": "https://sknagar.nic.in/?p=20800",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "692.4": [
+   {
+    "key": "ajamal",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "gaj",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "ganika",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "692.5": [
+   {
+    "pa": "ਮਾਰਕੰਡੇ: ਪੁਰਾਣਾਂ ਦਾ ਇੱਕ ਰਿਸ਼ੀ, ਜਿਸ ਦੀ ਉਮਰ ਸਭ ਤੋਂ ਲੰਮੀ ਮੰਨੀ ਜਾਂਦੀ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ਉਸ ਨੇ ਸਾਰੀ ਉਮਰ ਕੱਖਾਂ ਦੀ ਕੁੱਲੀ ਵਿੱਚ ਹੀ ਕੱਟ ਲਈ।",
+    "en": "Markandeya: a sage of the Puranas, held to have lived longer than anyone. By the Darpan he spent all that life in a hut of straw.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "no one is seen to be as long-lived as Markandeya",
+      "type": "scripture",
+      "source": "mahabharata 3.188.2-3.188.3; bhagavata-purana 12.8.2",
+      "check": null
+     },
+     {
+      "fact": "he spent his whole life in a hut of straw",
+      "type": "commentary",
+      "source": "Darpan, Ang 692 (ਮਾਰਕੰਡੇ)",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "duryodhan",
+    "from": [
+     1
+    ]
+   },
+   {
+    "pa": "ਛਤਰ: ਰਾਜੇ ਦੇ ਸਿਰ ਉੱਤੇ ਤਾਣੀ ਜਾਂਦੀ ਛਤਰੀ, ਰਾਜ ਦੀ ਨਿਸ਼ਾਨੀ। ਜੋਜਨ ਚਾਰ ਕੋਹ ਦਾ ਹੁੰਦਾ ਹੈ, ਇਸ ਲਈ ਬਾਰਾਂ ਜੋਜਨ ਅਠਤਾਲੀ ਕੋਹ ਹੋਏ; ਦਰਪਣ ਅਨੁਸਾਰ ਉਹਨਾਂ ਦੀ ਫ਼ੌਜ ਇੰਨੀ ਥਾਂ ਵਿੱਚ ਫੈਲੀ ਹੋਈ ਸੀ।",
+    "en": "The canopy (chhatar) is the umbrella held over a king, the sign of his rule. A jojan is four kos, so twelve make forty-eight kos; by the Darpan their army was spread over that much ground.",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "a jojan is four kos, twelve jojans forty-eight; the canopy's reach means the spread of the army",
+      "type": "commentary",
+      "source": "Darpan, Ang 693 (ਜੋਜਨ, ਛਤ੍ਰੁ ਚਲੈ ਥਾ)",
+      "check": null
+     },
+     {
+      "fact": "chhattra is the parasol, an ensign of royal power",
+      "type": "language",
+      "source": "monier-williams, chattra",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "ravan"
+   },
+   {
+    "pa": "ਦੁਰਬਾਸਾ: ਛੇਤੀ ਗੁੱਸੇ ਹੋ ਕੇ ਸਰਾਪ ਦੇਣ ਵਾਲਾ ਰਿਸ਼ੀ। ਕਥਾ ਹੈ ਕਿ ਜਾਦਵਾਂ (ਕ੍ਰਿਸ਼ਨ ਜੀ ਦੇ ਖ਼ਾਨਦਾਨ) ਦੇ ਮੁੰਡੇ ਇੱਕ ਮੁੰਡੇ ਨੂੰ ਗਰਭਵਤੀ ਔਰਤ ਬਣਾ ਕੇ ਲਿਆਏ ਅਤੇ ਮਖ਼ੌਲ ਵਿੱਚ ਪੁੱਛਿਆ ਕਿ ਇਹ ਕੀ ਜੰਮੇਗੀ। ਸਰਾਪ ਲੱਗਾ, ਅਤੇ ਸਾਰੇ ਜਾਦਵ ਆਪਸ ਵਿੱਚ ਲੜ ਕੇ ਮਰ ਗਏ।",
+    "en": "Durbasa: a sage quick to anger and to curse. The story is that youths of the Yadavs (Krishna's clan) dressed a boy as a pregnant woman and asked in jest what she would bear. They were cursed, and the whole clan died fighting among themselves.",
+    "from": [
+     2
+    ],
+    "facts": [
+     {
+      "fact": "the Yadav youths put the trick to Durbasa, who was quick to curse, and he cursed the clan",
+      "type": "commentary",
+      "source": "Darpan, Ang 693 (ਦੁਰਬਾਸਾ); Faridkot Teeka on the same shabad",
+      "check": null
+     },
+     {
+      "fact": "the sages, Durvasas named among them, were mocked with Samba dressed as a pregnant woman, and cursed the clan",
+      "type": "scripture",
+      "source": "bhagavata-purana 11.1.12-11.1.16; mahabharata 16.1.16-16.1.22 names other sages",
+      "check": null
+     },
+     {
+      "fact": "the Yadavs killed one another in a drunken fight",
+      "type": "scripture",
+      "source": "bhagavata-purana 11.30.12-11.30.19",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "693.1": [
+   {
+    "pa": "ਜੋਗ ਅਨੁਸਾਰ ਸਰੀਰ ਵਿੱਚ ਬਹੱਤਰ ਹਜ਼ਾਰ ਨਾੜੀਆਂ ਹਨ। ਸਾਰੀਆਂ ਨੂੰ ਅੰਮ੍ਰਿਤ ਨਾਲ ਭਰਨ ਦਾ ਮਤਲਬ ਹੈ ਕਿ ਨਾਮ ਰਗ-ਰਗ ਵਿੱਚ ਵੱਸ ਗਿਆ।",
+    "en": "In yoga the body is held to have seventy-two thousand channels (nadis). To fill them all with Amrit means that the Name has come to live in every vein.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "sattar doi is the seventy-two thousand nadis; the sense is that every vein is filled with the Name's Amrit",
+      "type": "commentary",
+      "source": "Darpan, Ang 693 (ਸਤਰਿ ਦੋਇ)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "693.2": [
+   {
+    "key": "deer-bell"
+   },
+   {
+    "key": "chakvi",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "chatrik"
+   },
+   {
+    "key": "bithal",
+    "from": [
+     1
+    ]
+   }
+  ],
+  "693.3": [
+   {
+    "key": "persian-wheel"
+   }
+  ],
+  "694.4": [
+   {
+    "key": "aarti"
+   },
+   {
+    "key": "murari"
+   },
+   {
+    "key": "eighteen-loads",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "jootha"
+   },
+   {
+    "key": "four-sources",
+    "from": [
+     1
+    ]
+   }
+  ],
+  "695.1": [
+   {
+    "pa": "ਚੰਦ ਦਾ ਦਾਗ਼: ਦਰਪਣ ਅਨੁਸਾਰ ਕਥਾ ਹੈ ਕਿ ਗੋਤਮ ਰਿਸ਼ੀ ਦੀ ਪਤਨੀ ਅਹੱਲਿਆ ਦੇ ਮਾਮਲੇ ਵਿੱਚ ਚੰਦ ਨੇ ਮਾੜਾ ਕੰਮ ਕੀਤਾ, ਅਤੇ ਰਿਸ਼ੀ ਨੇ ਉਸ ਨੂੰ ਦਾਗ਼ ਲਾ ਦਿੱਤਾ। ਕ੍ਰਿਸ਼ਨ ਜੀ, ਜਿਨ੍ਹਾਂ ਨੂੰ ਵਿਸ਼ਨੂੰ ਦਾ ਅਵਤਾਰ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ, ਚੰਦ ਦੇ ਖ਼ਾਨਦਾਨ ਵਿੱਚ ਜੰਮੇ ਸਨ।",
+    "en": "The moon's stain: by the Darpan, the story is that the moon did wrong in the matter of the sage Gautam's wife, Ahalya, and the sage put the stain on it. Krishna, held to be Vishnu's avatar, was born in the moon's line.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Gautam marked the moon with a stain in the matter of his wife Ahalya",
+      "type": "commentary",
+      "source": "Darpan, Ang 695 (note 1); Faridkot Teeka, Ang 695",
+      "check": null
+     },
+     {
+      "fact": "Vishnu was born as Krishna in the moon's line",
+      "type": "commentary",
+      "source": "Darpan, Ang 695",
+      "check": null
+     }
+    ]
+   },
+   {
+    "pa": "ਅਰੁਣ: ਸੂਰਜ ਦਾ ਰੱਥ ਚਲਾਉਣ ਵਾਲਾ ਅਤੇ ਗਰੁੜ ਦਾ ਵੱਡਾ ਭਰਾ। ਮਹਾਭਾਰਤ ਦੀ ਕਥਾ ਵਿੱਚ ਮਾਂ ਨੇ ਕਾਹਲੀ ਵਿੱਚ ਉਸ ਦਾ ਅੰਡਾ ਸਮੇਂ ਤੋਂ ਪਹਿਲਾਂ ਭੰਨ ਦਿੱਤਾ, ਇਸ ਲਈ ਉਸ ਦਾ ਸਰੀਰ ਅਧੂਰਾ ਰਹਿ ਗਿਆ।",
+    "en": "Arun: the driver of the sun's chariot, and Garur's elder brother. In the Mahabharata's story his mother, in her haste, broke his egg too soon, and so his body was left unfinished.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Aruna came from an egg his mother broke too soon, with his limbs unfinished, and became the sun's charioteer",
+      "type": "scripture",
+      "source": "mahabharata 1.16.19-1.16.23, 1.31.34",
+      "check": null
+     },
+     {
+      "fact": "he was Garur's elder brother and lame from birth",
+      "type": "commentary",
+      "source": "Darpan, Ang 695 (ਅਰੁਣ)",
+      "check": null
+     }
+    ]
+   },
+   {
+    "pa": "ਖੋਪਰੀ: ਪੁਰਾਣਾਂ ਦੀ ਕਥਾ ਵਿੱਚ ਸ਼ਿਵ ਦੇ ਇੱਕ ਰੂਪ ਨੇ ਬ੍ਰਹਮਾ ਦਾ ਪੰਜਵਾਂ ਸਿਰ ਵੱਢ ਦਿੱਤਾ, ਅਤੇ ਖੋਪਰੀ ਉਸ ਦੇ ਹੱਥ ਨਾਲ ਹੀ ਚਿੰਬੜ ਗਈ। ਬਹੁਤ ਥਾਂਵਾਂ ਤੇ ਫਿਰਨ ਤੋਂ ਬਾਅਦ ਉਹ ਕਾਸ਼ੀ ਦੇ ਕਪਾਲ-ਮੋਚਨ ਤੀਰਥ ਉੱਤੇ ਜਾ ਕੇ ਲੱਥੀ।",
+    "en": "The skull: in the Puranas' story a form of Shiva cut off Brahma's fifth head, and the skull stuck to his hand. After long wandering it fell away at last at the tirath of Kapal-mochan in Kashi.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Shiva's form Bhairava cut off Brahma's fifth head",
+      "type": "scripture",
+      "source": "shiva-purana 3.8.52-3.8.53",
+      "check": null
+     },
+     {
+      "fact": "the skull did not leave his hand anywhere until it fell at Kapalamochana in Kashi",
+      "type": "scripture",
+      "source": "shiva-purana 3.9.56-3.9.60",
+      "check": null
+     },
+     {
+      "fact": "this is the story the line refers to",
+      "type": "commentary",
+      "source": "Darpan, Ang 695 (ਕਪਾਲੁ)",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "ocean-churning",
+    "from": [
+     0
+    ]
+   },
+   {
+    "pa": "ਹਨੂਮਾਨ: ਰਾਮਾਇਣ ਵਿੱਚ ਉਸ ਨੇ ਲੰਕਾ ਸਾੜੀ ਅਤੇ ਜ਼ਖ਼ਮੀ ਲਛਮਣ ਲਈ ਬੂਟੀ ਲਿਆਂਦੀ। ਕਹਿੰਦੇ ਹਨ ਕਿ ਰਾਮ ਜੀ ਦੀ ਇੰਨੀ ਸੇਵਾ ਕਰ ਕੇ ਵੀ ਉਸ ਨੂੰ ਪਹਿਨਣ ਲਈ ਸਿਰਫ਼ ਇੱਕ ਛੋਟੀ ਜਿਹੀ ਕੱਛ ਹੀ ਮਿਲੀ।",
+    "en": "Hanuman: in the Ramayana he burned Lanka and brought the herb for the wounded Lachhman. It is said that for all his service to Ram he still had only a small loincloth to wear.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Hanuman burned Lanka",
+      "type": "scripture",
+      "source": "valmiki-ramayana sundara.54.30, sundara.54.47",
+      "check": null
+     },
+     {
+      "fact": "Hanuman was sent for the healing herb for the wounded Lakshmana",
+      "type": "scripture",
+      "source": "valmiki-ramayana yuddha.101.33-yuddha.101.36",
+      "check": null
+     },
+     {
+      "fact": "for all his service he got only a small loincloth",
+      "type": "tradition",
+      "source": "Darpan, Ang 695 (note 4); Faridkot Teeka, Ang 695",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "695.2": [
+   {
+    "pa": "ਕਮਲਾ: ਧਨ ਦੀ ਦੇਵੀ ਲੱਛਮੀ ਦਾ ਨਾਂ। ਪੁਰਾਣਾਂ ਵਿੱਚ ਉਸ ਦਾ ਪਤੀ ਵਿਸ਼ਨੂੰ ਹੈ; ਇੱਥੇ ਕਮਲਾ ਪਤੀ ਇੱਕ ਪ੍ਰਭੂ ਦਾ ਨਾਂ ਹੈ।",
+    "en": "Kamla: a name of Lakshmi, the goddess of wealth. In the Puranas her husband is Vishnu; here the Lord of Kamla is a name of the one God.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Kamala is a name of Lakshmi, Vishnu's wife",
+      "type": "language",
+      "source": "monier-williams, kamalā",
+      "check": null
+     },
+     {
+      "fact": "kamla pati, Lakshmi's husband, is here the Lord",
+      "type": "commentary",
+      "source": "Faridkot Teeka and Darpan, Ang 695 (ਕਮਲਾ ਪਤੀ)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "695.3": [
+   {
+    "pa": "ਜੰਗਮ: ਥਾਂ-ਥਾਂ ਫਿਰਨ ਵਾਲੇ ਜੋਗੀ, ਜੋ ਸ਼ਿਵ ਨੂੰ ਪੂਜਦੇ ਹਨ। ਉਹ ਸਿਰ ਉੱਤੇ ਮੋਰ ਦੇ ਖੰਭ ਲਾਉਂਦੇ ਅਤੇ ਤੁਰਦਿਆਂ ਟੱਲੀ ਵਜਾਉਂਦੇ ਹਨ।",
+    "en": "Jangams: yogis who wander from place to place and worship Shiva. They wear peacock feathers on their heads and ring a bell as they go.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Jangams are wandering yogis who worship Shiva and tie peacock feathers on their heads",
+      "type": "commentary",
+      "source": "Darpan, Ang 695 (ਜੰਗਮ)",
+      "check": null
+     },
+     {
+      "fact": "they carry a bell which they keep ringing",
+      "type": "language",
+      "source": "platts, jangam",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "697.3": [
+   {
+    "key": "kalyug",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "dharam-raj",
+    "from": [
+     1
+    ]
+   }
+  ],
+  "698.1": [
+   {
+    "key": "unstruck-sound",
+    "from": [
+     1
+    ]
+   },
+   {
+    "key": "saakat",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "698.2": [
+   {
+    "key": "madhusudan",
+    "from": [
+     1
+    ]
+   },
+   {
+    "key": "madho",
+    "from": [
+     1
+    ]
+   }
+  ],
+  "698.3": [
+   {
+    "pa": "ਘੁੰਮਰ: ਔਰਤਾਂ ਦਾ ਨਾਚ, ਜਿਸ ਵਿੱਚ ਉਹ ਘੇਰਾ ਬਣਾ ਕੇ ਘੁੰਮ-ਘੁੰਮ ਕੇ ਨੱਚਦੀਆਂ ਹਨ।",
+    "en": "Ghoomar: a women's dance, in which they form a circle and whirl round and round.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "ghoomar is dancing by whirling round and round",
+      "type": "commentary",
+      "source": "Darpan, Ang 698 (ਘੂਮਰਿ)",
+      "check": null
+     },
+     {
+      "fact": "it is a folk dance performed mostly by women, who whirl in and out of a wide circle",
+      "type": "tradition",
+      "source": "https://en.wikipedia.org/wiki/Ghoomar ; https://rooftopapp.com/art-wiki/ghoomar",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "699.3": [
+   {
+    "key": "madhusudan"
+   }
+  ],
+  "700.1": [
+   {
+    "pa": "ਚਾਰ ਅੰਗਾਂ ਵਾਲੀ ਫ਼ੌਜ: ਪੁਰਾਣੇ ਸਮੇਂ ਦੀ ਪੂਰੀ ਫ਼ੌਜ, ਜਿਸ ਵਿੱਚ ਹਾਥੀ, ਰੱਥ, ਘੋੜ-ਸਵਾਰ ਅਤੇ ਪੈਦਲ ਸਿਪਾਹੀ ਹੁੰਦੇ ਸਨ।",
+    "en": "An army of four wings (chaturang): the full army of old times, with elephants, chariots, horsemen and foot soldiers.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "chaturanga is an army of elephants, chariots, horses and foot",
+      "type": "commentary",
+      "source": "Darpan, Ang 700 (ਚਤੁਰਾਂਗਾ); monier-williams, catur-aṅga",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "700.2": [
+   {
+    "pa": "ਸੁਹਾਗਣ: ਉਹ ਔਰਤ ਜਿਸ ਦਾ ਪਤੀ ਜੀਉਂਦਾ ਹੋਵੇ। ਇੱਥੇ ਸੁਹਾਗਣਾਂ ਉਹ ਹਨ ਜਿਨ੍ਹਾਂ ਨੂੰ ਪਤੀ-ਪ੍ਰਭੂ ਮਿਲ ਚੁੱਕਾ ਹੈ, ਇਸ ਲਈ ਉਹਨਾਂ ਤੋਂ ਉਸ ਦਾ ਪਤਾ ਪੁੱਛਿਆ ਜਾ ਰਿਹਾ ਹੈ।",
+    "en": "Happy soul-bride (suhagan): a suhagan is a woman whose husband is living. Here they are those who have already met the Husband, God, and so they are asked about him.",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "suhagan is a woman whose husband is living",
+      "type": "language",
+      "source": "Darpan, Ang 90 (ਸੁਹਾਗਣਿ)",
+      "check": null
+     },
+     {
+      "fact": "here the suhagans are those who have met God",
+      "type": "commentary",
+      "source": "Darpan, Ang 700",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "701.2": [
+   {
+    "pa": "ਅਜਰੁ ਜਰਾ: ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਅਜਰ ਉਹ ਕਰਾਮਾਤੀ ਤਾਕਤਾਂ ਹਨ ਜਿਨ੍ਹਾਂ ਨੂੰ ਪਚਾਉਣਾ ਔਖਾ ਹੈ; ਉਹਨਾਂ ਨੂੰ ਜਰਨਾ ਹੈ ਵਿਖਾਵਾ ਨਾ ਕਰਨਾ। ਦਰਪਣ ਅਨੁਸਾਰ ਇਹ ਮਨ ਦੀ ਉਹ ਉੱਚੀ ਹਾਲਤ ਹੈ ਜੋ ਕਦੇ ਬੁੱਢੀ ਨਹੀਂ ਹੁੰਦੀ।",
+    "en": "Bearing the unbearable (ajar jara): by the Faridkot Teeka, the unbearable is miraculous powers, which are hard to contain; to bear them is not to show them off. By the Darpan it is a high state of mind that never grows old.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "ajar is the powers and miracles, which he has borne (or he has held back lust and the rest)",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 701 (ਅਜਰੁ ਜਰਾ)",
+      "check": null
+     },
+     {
+      "fact": "ajar is the spiritual state that old age cannot touch",
+      "type": "commentary",
+      "source": "Darpan, Ang 701 (ਅਜਰੁ)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "702.1": [
+   {
+    "key": "chatrik",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "chakvi",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "702.2": [
+   {
+    "key": "thagauri",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "palla"
+   }
+  ],
+  "702.3": [
+   {
+    "key": "palla"
+   }
+  ]
+ },
+ "dropped": {
+  "682.4": [
+   {
+    "from": 0,
+    "why": "a list of word glosses; the meaning says each of them (the state of well-being; from the middle to the end, always)"
+   }
+  ],
+  "685.3": [
+   {
+    "from": 0,
+    "why": "a name of a form whose tapped word meaning is enough; no line needs it (dropped at 53.1 too)"
+   }
+  ],
+  "687.1": [
+   {
+    "from": 0,
+    "why": "a name of a form whose tapped word meaning is enough; no line needs it (dropped at 53.1 too)"
+   }
+  ],
+  "688.1": [
+   {
+    "from": 0,
+    "why": "jeeo is a plain word of address with no story or custom behind it; the meaning is whole without it (dropped at 71.2 too)"
+   }
+  ],
+  "689.1": [
+   {
+    "from": 1,
+    "why": "a grammar point; the meaning already says who is dear to whom"
+   }
+  ],
+  "693.3": [
+   {
+    "from": 0,
+    "why": "a list of word glosses; the meaning says each of them (of the white lotuses, the Purakh became manifest, Maya, the pots, the Master, the house)"
+   }
+  ],
+  "695.1": [
+   {
+    "from": 1,
+    "why": "a grammar point; the meaning already gives the address: O brother, O dear one"
+   }
+  ],
+  "695.4": [
+   {
+    "from": 0,
+    "why": "the meaning already says 'a needy one' and 'a field ploughed seven times'; the rest is the derivation of a word"
+   }
+  ],
+  "696.1": [
+   {
+    "from": 0,
+    "why": "a name of a form whose tapped word meaning is enough; no line needs it (dropped at 53.1 too)"
+   }
+  ],
+  "697.1": [
+   {
+    "from": 0,
+    "why": "only how the word is read; the meaning already says the doors (of the mind)"
+   }
+  ],
+  "698.2": [
+   {
+    "from": 0,
+    "why": "it explains how our meaning treats the sung word Ram, not something the verse takes for granted (dropped at 435.14 and 537.3 too)"
+   }
+  ],
+  "698.3": [
+   {
+    "from": 1,
+    "why": "only how the word is read and what it means; the meaning says 'eager delight'"
+   }
+  ],
+  "700.2": [
+   {
+    "from": 0,
+    "why": "a name of a form whose tapped word meaning is enough; no line needs it (dropped at 53.1 too)"
+   }
+  ]
+ },
+ "meaning_fixes": [],
+ "new_shared": {},
+ "checked": false
+}

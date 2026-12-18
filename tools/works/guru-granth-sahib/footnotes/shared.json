@@ -3428,5 +3428,65 @@
     "check": null
    }
   ]
+ },
+ "mirage": {
+  "pa": "ਮ੍ਰਿਗ ਤ੍ਰਿਸ਼ਨਾ (ਹਿਰਨ ਦੀ ਤੇਹ): ਤਪਦੀ ਰੇਤ ਦੂਰੋਂ ਪਾਣੀ ਵਰਗੀ ਲੱਗਦੀ ਹੈ। ਤਿਹਾਇਆ ਹਿਰਨ ਉਸ ਦੇ ਪਿੱਛੇ ਦੌੜਦਾ ਰਹਿੰਦਾ ਹੈ, ਪਰ ਪਾਣੀ ਉੱਥੇ ਹੁੰਦਾ ਹੀ ਨਹੀਂ।",
+  "en": "The mirage (the deer's thirst): hot sand looks like water from afar. The thirsty deer keeps running after it, but there is no water there.",
+  "facts": [
+   {
+    "fact": "mrig trishna is sand that looks like water to the thirsty deer, which runs on after it",
+    "type": "commentary",
+    "source": "Darpan, Ang 219, 1120 and 1356 (ਮ੍ਰਿਗ ਤ੍ਰਿਸਨਾ)",
+    "check": null
+   }
+  ]
+ },
+ "beni": {
+  "pa": "ਬੇਣੀ (ਤ੍ਰਿਬੇਣੀ): ਪ੍ਰਯਾਗ (ਇਲਾਹਾਬਾਦ) ਵਿੱਚ ਉਹ ਥਾਂ ਜਿੱਥੇ ਗੰਗਾ ਅਤੇ ਜਮਨਾ ਮਿਲਦੀਆਂ ਹਨ, ਅਤੇ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਸਰਸਵਤੀ ਵੀ। ਹਿੰਦੂ ਇਸ ਨੂੰ ਨਹਾਉਣ ਦਾ ਬਹੁਤ ਵੱਡਾ ਤੀਰਥ ਮੰਨਦੇ ਹਨ।",
+  "en": "Beni (Tribeni): the place at Prayag (Allahabad) where the Ganga and the Jamuna meet, and, it is held, the Saraswati too. Hindus count it a very great tirath to bathe at.",
+  "facts": [
+   {
+    "fact": "Beni is Tribeni, the meeting of the Ganga, Jamuna and Saraswati at Prayag near Allahabad",
+    "type": "commentary",
+    "source": "Darpan, Ang 687 (ਬੇਣੀ ਸੰਗਮੁ)",
+    "check": null
+   },
+   {
+    "fact": "it is a great place of holy bathing",
+    "type": "scripture",
+    "source": "mahabharata 3.84.35, 3.85.85",
+    "check": null
+   }
+  ]
+ },
+ "aarti": {
+  "pa": "ਆਰਤੀ: ਮੂਰਤੀ ਅੱਗੇ ਕੀਤੀ ਜਾਂਦੀ ਪੂਜਾ। ਥਾਲ ਵਿੱਚ ਦੀਵਾ, ਫੁੱਲ ਅਤੇ ਚੰਦਨ ਵਰਗੀਆਂ ਖ਼ੁਸ਼ਬੂਆਂ ਰੱਖ ਕੇ ਉਸ ਨੂੰ ਮੂਰਤੀ ਅੱਗੇ ਘੁਮਾਉਂਦੇ ਅਤੇ ਭਜਨ ਗਾਉਂਦੇ ਹਨ।",
+  "en": "Aarti: worship done before an image. A platter with a lit lamp, flowers and scents such as sandal is waved before it, and hymns are sung.",
+  "facts": [
+   {
+    "fact": "aarti is waving a platter with a lamp, flowers and scents before an image while singing its praise",
+    "type": "commentary",
+    "source": "Darpan, Ang 694 (ਆਰਤੀ)",
+    "check": null
+   }
+  ]
+ },
+ "persian-wheel": {
+  "pa": "ਹਲਟ: ਖੂਹ ਵਿੱਚੋਂ ਪਾਣੀ ਕੱਢਣ ਵਾਲਾ ਚੱਕਰ। ਉਸ ਦੀ ਮਾਲ੍ਹ ਨਾਲ ਬੱਝੀਆਂ ਟਿੰਡਾਂ ਖ਼ਾਲੀ ਹੇਠਾਂ ਜਾਂਦੀਆਂ ਅਤੇ ਭਰੀਆਂ ਉੱਪਰ ਆਉਂਦੀਆਂ ਹਨ, ਵਾਰ-ਵਾਰ।",
+  "en": "The Persian wheel (halt): a wheel that draws water from a well. The pots tied along its chain go down empty and come up full, over and over.",
+  "facts": [
+   {
+    "fact": "pots are fixed along the chain of the well-wheel; one empties and another fills",
+    "type": "scripture",
+    "source": "guru-granth-sahib Ang 1329 (ਜੈਸੇ ਹਰਹਟ ਕੀ ਮਾਲਾ ਟਿੰਡ ਲਗਤ ਹੈ); Darpan on the same line",
+    "check": null
+   },
+   {
+    "fact": "pindhi here is the pots of the well-wheel",
+    "type": "commentary",
+    "source": "Darpan, Ang 693 (ਪਿੰਧੀ)",
+    "check": null
+   }
+  ]
  }
 }
