@@ -3110,5 +3110,65 @@
     "check": null
    }
   ]
+ },
+ "keshav": {
+  "pa": "ਕੇਸ਼ਵ (ਸੋਹਣੇ, ਲੰਮੇ ਕੇਸਾਂ ਵਾਲਾ): ਪੁਰਾਣਾਂ ਵਿੱਚ ਵਿਸ਼ਨੂੰ ਅਤੇ ਕ੍ਰਿਸ਼ਨ ਜੀ ਦਾ ਨਾਂ; ਗੁਰਬਾਣੀ ਵਿੱਚ ਪ੍ਰਭੂ ਦਾ ਨਾਂ।",
+  "en": "Keshav (he of the long, beautiful hair): in the Puranas a name of Vishnu and Krishna; in Gurbani a name of God.",
+  "facts": [
+   {
+    "fact": "keshava: having long or handsome hair; a name of Vishnu or Krishna",
+    "type": "language",
+    "source": "Monier-Williams and Apte, केशव",
+    "check": null
+   },
+   {
+    "fact": "in the shabad Keshav is God, of beautiful long hair",
+    "type": "commentary",
+    "source": "Darpan, Ang 508 (word note on ਕੇਸਵ)",
+    "check": null
+   }
+  ]
+ },
+ "jootha": {
+  "pa": "ਜੂਠਾ: ਜਿਸ ਚੀਜ਼ ਨੂੰ ਕਿਸੇ ਨੇ ਪਹਿਲਾਂ ਹੀ ਮੂੰਹ ਲਾ ਲਿਆ ਜਾਂ ਸੁੰਘ ਲਿਆ ਹੋਵੇ। ਹਿੰਦੂ ਪੂਜਾ ਵਿੱਚ ਦੇਵਤੇ ਅੱਗੇ ਸਿਰਫ਼ ਸੁੱਚੀ ਚੀਜ਼ ਹੀ ਚੜ੍ਹਾਈ ਜਾਂਦੀ ਹੈ, ਜੂਠੀ ਨਹੀਂ।",
+  "en": "Leavings (jootha): a thing that someone has already put their mouth to, or smelled. In Hindu worship only what is untouched (sucha) is offered to a god, never what is jootha.",
+  "facts": [
+   {
+    "fact": "milk, flower and water are jootha, since the calf, the bee and the fish have had them first, and so are not fit to be offered",
+    "type": "commentary",
+    "source": "Darpan, Ang 525; Faridkot Teeka on the same shabad; the same thought in Namdev's shabad, guru-granth-sahib 485 (ਪਹਿਲੇ ਦੂਧੁ ਬਿਟਾਰਿਓ ਬਛਰੈ)",
+    "check": null
+   },
+   {
+    "fact": "incense and food too are jootha once their smell has been taken",
+    "type": "commentary",
+    "source": "Darpan and Faridkot Teeka, Ang 525 (ਧੂਪ ਦੀਪ ਨਈਬੇਦਹਿ ਬਾਸਾ)",
+    "check": null
+   }
+  ]
+ },
+ "pitambar": {
+  "pa": "ਪੀਤੰਬਰ (ਪੀਲੇ ਕੱਪੜਿਆਂ ਵਾਲਾ): ਪੁਰਾਣਾਂ ਵਿੱਚ ਵਿਸ਼ਨੂੰ ਅਤੇ ਕ੍ਰਿਸ਼ਨ ਜੀ ਦਾ ਨਾਂ; ਗੁਰਬਾਣੀ ਵਿੱਚ ਪ੍ਰਭੂ ਦਾ ਨਾਂ।",
+  "en": "Pitambar (he who wears yellow): in the Puranas a name of Vishnu and Krishna; in Gurbani a name of God.",
+  "facts": [
+   {
+    "fact": "pitambara: dressed in yellow; a name of Vishnu-Krishna",
+    "type": "language",
+    "source": "Monier-Williams, पीताम्बर",
+    "check": null
+   },
+   {
+    "fact": "Krishna, and Vishnu, in yellow silk",
+    "type": "scripture",
+    "source": "bhagavata-purana 1.9.30, 3.4.7",
+    "check": null
+   },
+   {
+    "fact": "in Trilochan's shabad Pitambar is God",
+    "type": "commentary",
+    "source": "Darpan, Ang 526 (word note on ਪੀਤੰਬਰੁ)",
+    "check": null
+   }
+  ]
  }
 }
