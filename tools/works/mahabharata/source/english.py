@@ -8,8 +8,8 @@
     python3 tools/works/mahabharata/source/english.py status | names
 
 NNN.tsv: one verse a line, "id<TAB>English"; "@1.2<TAB>a plain English title" for each adhyāya (kept in source/titles_en.tsv);
-"checked" alone on the last line once the second reader is done. The closing words (iti) and the Bhagavad Gītā's verses (6.25–6.42, our
-own meanings of that work) are not written by hand: `add` makes them.
+"checked" alone on the last line once the second reader is done. The closing words (iti) are not written by hand: `add` makes them; the
+Bhagavad Gītā's verses (6.25–6.42) are taken from that work with its English.
 """
 import collections, json, os, re, sys, unicodedata
 HERE = os.path.dirname(os.path.abspath(__file__)); W = os.path.dirname(HERE); REPO = os.path.dirname(os.path.dirname(os.path.dirname(W)))
@@ -17,8 +17,8 @@ sys.path.insert(0, os.path.join(REPO, 'tools')); import jsonio
 E = os.path.join(HERE, 'english'); OUT = os.path.join(W, 'meanings', 'en', 'scriptures.json')
 SAID = re.compile(r'(उवाच|वाच|ऊचुः|ूचुः|ऊचतुः|ूचतुः)$')
 ABOUT = ("English meaning written for this library (en-scriptures): from each verse of the Gita Press text, with Gita Press's Hindi as the guide to the traditional "
-         "sense and Monier-Williams and Apte for the words, then read against the verse by a second reader (source/english.py); the Bhagavad Gītā's verses have this "
-         "library's meanings of that work; the closing words are made in one pattern.")
+         "sense and Monier-Williams and Apte for the words, then read against the verse by a second reader (source/english.py); the Bhagavad Gītā's verses come with "
+         "this library's meanings of that work; the closing words are made in one pattern.")
 PARVA = ('Ādi Sabhā Vana Virāṭa Udyoga Bhīṣma Droṇa Karṇa Śalya Sauptika Strī Śānti Anuśāsana Āśvamedhika Āśramavāsika Mausala Mahāprasthānika Svargārohaṇa').split()
 
 def text():
@@ -28,7 +28,7 @@ def text():
         l = l.rstrip('\n')
         if l.startswith('@section'): sec = l.split()[1]; continue
         if l.startswith('@topic'): titles.setdefault(sec, l[7:]); continue
-        if not l or l[0] in '#@': continue
+        if not l or l[0] in '#@' or l.startswith('[take '): continue   # the Gītā's verses are that work's, its English too
         m = re.match(r'\[(\S+) (\S+)(?: .*)?\]$', l)
         if m: out.append((m[1], m[2], sec, [])); continue
         out[-1][3].append(l)
@@ -104,15 +104,9 @@ def add(ns):
         assert check(n, quiet=True), f'{n} does not pass, or is not checked'
         d, t, _ = read(n); m.update(d); tt.update(t)
     have = {x[2] for x in T if x[0] in m}
-    G = {l: json.load(open(os.path.join(REPO, 'tools', 'works', 'bhagavad-gita', 'meanings', 'en', 'scriptures.json'), encoding='utf-8')) for l in ['en']}['en']['m']
     for k, ty, s, ls in T:
         if ty == 'iti' and (s in have or gita(s) and '6.24' in have):
             a = s.split('.'); m[k] = f'Thus ends the {ordinal(a[1])} adhyāya of the {PARVA[int(a[0]) - 1]}-parva in the revered Mahābhārata.' if a[1].isdigit() else 'Thus it ends.'
-        elif gita(s) and '6.24' in have:
-            g = re.match(r'6\.(\d+)\.(\d+)$', k); v = G.get(f'{int(g[1]) - 24}.{int(g[2]) + (g[1] == "37")}') if g else None   # our Gītā's thirteenth chapter opens with Arjuna's question, which this book does not number
-            if v: m[k] = v if isinstance(v, str) else ' '.join(y for y in v if y)
-    for k, v in {'6.34.40d1': '6.34.41', '6.39.2d1': '6.39.1'}.items():   # the book prints the verse a second time, in its notes
-        if v in m: m[k] = m[v]
     order = [x[0] for x in T]; miss = [k for k in order if k not in m]
     D = {'about': ABOUT, 'order': 2, 'numbers': 'verse', **({'partial': True} if miss else {}), 'm': {k: m[k] for k in order if k in m}}
     os.makedirs(os.path.dirname(OUT), exist_ok=True); jsonio.dump_meanings(OUT, D)

@@ -72,6 +72,7 @@ Every other key is copied into `library/<path>/work.json` as it is.
 दूसरी पंक्ति ॥१॥
 [take manas bal.17.so17]            a verse of another work, unchanged; it joins this part and section
 [take sundarkand aarti.tek .. aarti.pad6]   a run of another work's verses, with their sections and topics
+[take bhagavad-gita 1.1 .. 1.47 as 6.25]   a run counted as this book counts it: its verses are 6.25.1, 6.25.2 … here, in this text's section, under its topic
 ```
 
 - A verse id is permanent: readers' bookmarks, notes and timings are stored by it.

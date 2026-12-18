@@ -23,15 +23,18 @@ To correct one, change it there (a shared note once, for every verse) and run `a
 import json, os, re, sys, unicodedata
 HERE = os.path.dirname(os.path.abspath(__file__)); REPO = os.path.dirname(os.path.dirname(HERE))
 sys.path.insert(0, os.path.join(REPO, 'tools')); import jsonio
+GURBANI = ('guru-granth-sahib', 'japji-sahib', 'sukhmani-sahib')   # one set of shared notes, the Granth's; a bani's Hindi of a note is in it too ("hi")
 def use(work='guru-granth-sahib', commentary=False):
     """The work, and which of its records: every command after this is about it."""
     global WID, W, F, CM, LANGS, B2
     WID, CM = work, commentary; W = os.path.join(REPO, 'tools', 'works', work); F = os.path.join(W, 'commentary-record' if CM else 'footnotes')
     have = [l for l in ('pa', 'hi') if os.path.exists(os.path.join(W, 'meanings', l, 'scriptures.json'))]   # a bani with a work of its own (Japji, Sukhmani) has both
     B2 = have[0] if have else 'hi'; LANGS = ('en', *(have or ['hi']))
+    if CM and WID in GURBANI: LANGS = ('en', 'pa')   # a commentary on Gurbani is in Punjabi and English (the owner)
 use()
 OTHER = {'pa': ('\u0900-\u0963\u0966-\u097f', 'Devanagari'), 'hi': ('\u0a00-\u0a7f', 'Gurmukhi'), 'en': ('\u0900-\u097f\u0a00-\u0a7f', 'Indian letters')}
-CM_HEAD = {'hi': {'title': {'hi': 'व्याख्या — शास्त्र', 'en': 'Commentary — Scriptures'}, 'order': 1},
+CM_HEAD = {'pa': {'title': {'hi': 'व्याख्या — शास्त्र', 'en': 'Commentary — Scriptures'}, 'order': 1},
+           'hi': {'title': {'hi': 'व्याख्या — शास्त्र', 'en': 'Commentary — Scriptures'}, 'order': 1},
            'en': {'title': {'hi': 'व्याख्या — शास्त्र', 'en': 'Commentary — Scriptures'}, 'order': 2}}
 CM_ABOUT = ("Our commentary, written for this library from the traditional commentaries, each named where its reading is given: made by tools/meanings/footnotes.py -c "
             "from commentary-record/, which holds the facts and the source of each.")
@@ -60,7 +63,6 @@ def mpath(l): return os.path.join(W, 'meanings', l, 'scriptures.json')
 def cpath(l): return os.path.join(W, 'commentary', l, 'scriptures.json')
 def bpath(n): return os.path.join(F, f'{int(n):02d}.json')
 def batches(): return load(os.path.join(F, 'batches.json'))
-GURBANI = ('guru-granth-sahib', 'japji-sahib', 'sukhmani-sahib')   # one set of shared notes, the Granth's; a bani's Hindi of a note is in it too ("hi")
 def spath(): return os.path.join(REPO, 'tools', 'works', 'guru-granth-sahib', 'footnotes', 'shared.json') if WID in GURBANI and not CM else os.path.join(F, 'shared.json')
 def shared(): return load(spath()) if os.path.exists(spath()) else {}
 def lines(v): return [v] if isinstance(v, str) else v

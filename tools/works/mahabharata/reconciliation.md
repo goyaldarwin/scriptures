@@ -10,6 +10,7 @@ The base is the owner's Gita Press e-books (codes 32–37). Every change below i
 - **A half verse printed after the number at an adhyāya's end** (its Hindi covers both) is a line of the verse before it (Droṇa 60, 112, 138; Anuśāsana 96).
 
 - **The nasal l** typed after its vowel (सर्वाल्लोँकान्, ईप्सिताल्लँभते) is written where it is said (सर्वाँल्लोकान्, ईप्सिताँल्लभते), as the book prints it elsewhere; **a line break's hyphen** left inside prose (शमयितु-मन्तरेण) goes (`source/make_text.py`, 92 lines).
+- **A verse broken in two:** fifteen verses have their first lines closed with ॥ as if they were a verse of their own (Bhīṣma 34.41, the Gītā's यद् यद् विभूतिमत् सत्त्वं). They stand outside the brackets of the dākṣiṇātya reading and the book counts none in the adhyāya, so they open the numbered verse after them (`source/make_text.py`, `OPENS`).
 
 ## Misprints
 - **Every line was laid beside three other editions** (`source/witness.py`): the Calcutta text printed with Dutt's English (D), the Kumbakonam edition (K) and the critical edition (B); the Gītā's adhyāyas and the Viṣṇu Sahasranāma beside this library's own. Each difference that could be a slip of the typing was judged by one reader and read again by another, from the letters, the grammar, the book's Hindi and the editions.
@@ -40,5 +41,5 @@ The base is the owner's Gita Press e-books (codes 32–37). Every change below i
 
 ## English
 - **Ours, from the verse.** Gita Press's Hindi helps with the sense, but where it explains, softens or differs, the English keeps the plain Sanskrit. Every place where a choice was made is in `source/readings_en.tsv` (verse, what ours says, what Gita Press or the dictionaries say).
-- **The Gītā's thirteenth chapter** (Bhīṣma 37) is numbered here without Arjuna's opening question, so each verse has our English of the Gītā's next one.
-- **A verse the book prints twice among the Gītā's notes** (Bhīṣma 34.41 and 39.1) has the same English both times.
+- **The Gītā's verses** are the library's one Gītā's (`README.md`, Structure), so seven words there are that text's valid readings where Gita Press prints another: 1.19 अभ्यनुनादयन् (व्यनुनादयन्), 2.64 विमुक्तैः (वियुक्तैः), 8.7 असंशयः (असंशयम्), 13.21 कार्यकारण (कार्यकरण), 14.23 इत्येवं (इत्येव), 18.25 अनपेक्ष्य (अनवेक्ष्य), 18.68 य इदं (य इमं); and 13.1, Arjuna's question, which Gita Press's Mahābhārata does not number, is left out here.
+- **A verse the book prints twice** (Bhīṣma 39.1, again among the notes after 39.2) stands once.

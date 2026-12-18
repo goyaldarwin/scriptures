@@ -48,7 +48,7 @@ def manifest(wid):
     return settings.work(m)[0]   # with what its shelf and the common layer set (tools/settings/)
 
 # ---- text.txt ----
-from textfile import HEAD, TAKE   # the format of text.txt
+from textfile import HEAD, TAKE, renumber   # the format of text.txt
 sys.path.insert(0, os.path.join(HERE, '..', 'settings')); import settings
 
 def takes(wid):
@@ -70,7 +70,7 @@ def read_text(wid, M, lib):
     """text.txt → (items, topics, taken {item id: source work})"""
     keys = [p.get('key') for p in M['partitions'][0]['list']]
     part, sec, lang, topic, title = 0, None, M['lang'], None, None
-    items, topics, taken = [], [], {}
+    items, topics, taken = [], [], {}; lib.as_ = AS = {}   # AS: a verse taken under this work's own number → its id in its own work
     def add_topic(iid):
         nonlocal topic
         if topic: topics.append({'id': iid, **topic}); topic = None
@@ -96,6 +96,13 @@ def read_text(wid, M, lib):
             need(m.group('a') in sid and (not m.group('b') or m.group('b') in sid), f'{where}: {m.group("w")} has no verse {m.group("a")} / {m.group("b")}')
             a = sid.index(m.group('a')); b = sid.index(m.group('b')) if m.group('b') else a
             run = S['items'][a:b + 1]
+            if m.group('as'):   # a run counted as this book counts it: its ids, numbers, section and topic are this text's
+                need(m.group('b') and sec, f'{where}: "as" needs a run and a @section')
+                for k, x in enumerate(run, 1):
+                    need(x['n'].isdigit(), f'{where}: {x["id"]} has no plain number to count')
+                    it = {a_: v for a_, v in x.items() if a_ not in ('p', 's', 'l', 't', 'c', 'vt')}; it.update(id=f"{m.group('as')}.{k}", n=str(k), p=part, s=sec, v=renumber(x['v'], k - int(x['n'])))
+                    items.append(it); taken[it['id']] = m.group('w'); AS[it['id']] = (x['id'], k - int(x['n']))
+                add_topic(f"{m.group('as')}.1"); continue
             for x in run:
                 it = {k: v for k, v in x.items() if k not in ('p', 'l', 't')}   # it keeps its citation c: its number is its place in its own work
                 it['p'] = part
@@ -155,9 +162,9 @@ def export(wid, lib):
     need(not isinstance(M.get('sections'), dict) or all(isinstance(v, dict) and isinstance(v.get('hi'), str) and isinstance(v.get('en'), str) and isinstance(v.get('pa', ''), str) for v in M['sections'].values()),
          f'{wid}/work.json: sections maps a section id to its label {{hi, en, pa?}}')
     items, topics, taken = read_text(wid, M, lib)
-    try: cite.compute([x for x in items if x['id'] not in taken], M)   # every verse's number as cited (tools/text/cite.py): the one source of every number shown
+    try: cite.compute([x for x in items if x['id'] not in taken or x['id'] in lib.as_], M)   # every verse's number as cited (tools/text/cite.py): the one source of every number shown
     except AssertionError as e: need(False, f'{wid}/work.json: {e}')
-    ids = [x['id'] for x in items]; BYID = {x['id']: x for x in items}; own = [i for i in ids if i not in taken]
+    AS = lib.as_; ids = [x['id'] for x in items]; BYID = {x['id']: x for x in items}; own = [i for i in ids if i not in taken]
     if 'sections' in M:
         bad = sorted(set(M['sections']) - {x['s'] for x in items}); need(not bad, f'{wid}/work.json: sections names sections the text does not have: {bad[:5]}')
     work = {k: v for k, v in M.items() if k not in BYID and k not in BUILD_ONLY}
@@ -218,9 +225,10 @@ def export(wid, lib):
             for i in ids:
                 if i in taken:   # a taken verse: the same source of the work it comes from
                     S = taken_from[taken[i]].get(sid)
-                    if S and i in S['m']:
-                        m[i] = S['m'][i]
-                        if i in S.get('p', {}): p[i] = S['p'][i]
+                    j, by = AS.get(i, (i, 0))
+                    if S and j in S['m']:
+                        m[i] = [renumber(S['m'][j][0], by)] + S['m'][j][1:]
+                        if j in S.get('p', {}): p[i] = renumber(S['p'][j], by)
                     continue
                 if i not in mine: continue
                 v = mine[i]

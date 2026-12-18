@@ -92,6 +92,18 @@ def renumber(blocks, sec, report, stats):
             b['lines'][-1] = re.sub(r'\s*॥\s*$', '', b['lines'][-1]) + ' ॥' + new.translate(str.maketrans('0123456789', '०१२३४५६७८९')) + '॥'
             stats['number_restored'] += 1
 
+# a verse the e-book breaks after its first lines, closing them with ॥ as if they were a verse of their own: they are outside the
+# brackets of the dākṣiṇātya reading and the book counts none in the adhyāya, so they open the numbered verse that follows
+OPENS = '1.190.25 1.192.24 2.61.5 3.67.19 4.30.16 4.37.5 6.34.41 6.103.14 8.42.37 12.122.53 12.160.10 13.16.12 13.39.14 13.47.31 13.144.17'.split()
+def join_opening(blocks, sec, stats):
+    for i, b in enumerate(blocks):
+        if b.get('end') != 'n' or f'{sec}.{asc(b["n"])}' not in OPENS: continue
+        j = next(j for j in range(i - 1, -1, -1) if blocks[j].get('kind') == 'v'); a = blocks[j]
+        assert a['end'] == 'bare' and not a['paren'], (sec, a['lines'])
+        b['lines'] = [re.sub(r'\s*॥\s*$', ' ।', l) for l in a['lines']] + b['lines']; b['notes'] = a.get('notes', []) + b.get('notes', [])
+        a['kind'] = 'joined'; stats['verse_joined'] += 1
+    return [b for b in blocks if b.get('kind') != 'joined']
+
 def main(out):
     vols = [json.load(open(f'v{k}.json', encoding='utf-8')) for k in range(1, 7)]
     parvas = [p for v in vols for p in v['parvas']]
@@ -112,6 +124,7 @@ def main(out):
                 if A['n'] != ai + 1: report.append(f'- {pk}.{ai + 1}: the closing words number it {A["n"]}')
                 sec = f'{pk}.{ai + 1}'
             renumber(A['blocks'], sec, report, stats)
+            A['blocks'] = join_opening(A['blocks'], sec, stats)
             sec_items = []; last_n = '0'; dk = 0; cover = []; pend = None; target_of = {}; seen = set(); last_tid = None; ahead = []
             def add(it):
                 nonlocal dk
@@ -222,6 +235,20 @@ def main(out):
             if nums and nums != list(range(1, len(nums) + 1)):
                 gaps = [(x, y) for x, y in zip([0] + nums, nums) if y != x + 1]
                 report.append(f'- {sec}: the verse numbers jump {gaps[:6]}'); stats['number_jumps'] += 1
+    # the Bhagavad Gītā (Bhīṣma 25–42) is one work in the library, tools/works/bhagavad-gita: its verses are taken from there, counted as
+    # this book counts them (its thirteenth chapter has no number for Arjuna's opening question), and the book's Hindi and notes of them
+    # are kept there too. The closing words are this book's
+    GITA = os.path.join(os.path.dirname(out.rstrip('/')), 'bhagavad-gita'); gm, gn, keep = {}, {}, []
+    for x in items:
+        c, n = (lambda a: (int(a[1]) - 24, a[2]) if a[0] == '6' and a[1].isdigit() else (0, ''))(x['id'].split('.')); d = int(c == 13)
+        if not 1 <= c <= 18 or x['y'] == 'iti': keep.append(x); continue
+        if x['id'] == '6.39.2d1': stats['gita_repeat'] += 1; assert x['id'] not in mean; continue   # the verse of 6.39.1 a second time, from the book's notes
+        i, g = x['id'], f'{c}.{int(n) + d}'
+        if i in mean: gm[g] = textfile.renumber(mean.pop(i), d)
+        if i in notes: gn[g] = notes.pop(i)
+        if n == '1': run = dict(id=i, p=x['p'], s=x['s'], y='take', first=g); keep.append(run)
+        run['take'] = f'[take bhagavad-gita {run["first"]} .. {g} as {x["s"]}]'; run['count'] = int(n)
+    items = keep
     ids = [x['id'] for x in items]
     assert len(ids) == len(set(ids))
     assert not [k for k in notes if k not in mean]
@@ -233,6 +260,8 @@ def main(out):
          "title": {"hi": "गीताप्रेस — हिंदी अर्थ", "en": "Gita Press — Hindi meaning"}, "order": 1, "copied": True,
          "m": {k: mean[k] for k in ids if k in mean}, "footnotes": {k: notes[k] for k in ids if k in notes}}
     os.makedirs(os.path.join(out, 'meanings', 'hi'), exist_ok=True)
+    jsonio.dump_meanings(os.path.join(GITA, 'meanings', 'hi', 'gitapress.json'), {"about": "Gita Press's Hindi of the Gītā in its Mahābhārata (codes 32–37, Bhīṣma 25–42), with the book's notes, made by tools/works/mahabharata/source/make_text.py; copied as printed, the thirteenth chapter's verse marks one higher, as this text counts Arjuna's opening question",
+        "title": {"hi": "गीताप्रेस — हिंदी अर्थ", "en": "Gita Press — Hindi meaning"}, "order": 2, "copied": True, "m": gm, "footnotes": gn})
     jsonio.dump_meanings(os.path.join(out, 'meanings', 'hi', 'gitapress.json'), M)
     ty = Counter(x['y'] for x in items)
     head = [f'# What the checks found', '', f'{len(items):,} items: ' + ', '.join(f'{k} {v:,}' for k, v in ty.most_common()),

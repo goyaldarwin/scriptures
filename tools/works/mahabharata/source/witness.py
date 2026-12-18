@@ -31,7 +31,8 @@ def N(s):
 def ours():
     out={};k=None
     for l in open(R+'text.txt'):
-        if l.startswith('['): k=l[1:].split(' ')[0].rstrip(']\n'); out[k]=[]
+        if l.startswith('[take '): k=None
+        elif l.startswith('['): k=l[1:].split(' ')[0].rstrip(']\n'); out[k]=[]
         elif l.startswith('@') or l.startswith('#'): k=None if l.startswith('@') else k
         elif k: out[k].append(l.rstrip('\n'))
     return out
