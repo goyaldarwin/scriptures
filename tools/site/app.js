@@ -16,7 +16,7 @@ const STR = '%STRINGS%';
 function ST(key, vars){ const s = STR[key]; if (!s) return key; let t = s[LANG()]; if (t == null) t = s.en;
   return vars ? t.replace(/\{(\w+)\}/g, (m, k) => vars[k] == null ? m : typeof vars[k] === 'object' ? TT(vars[k]) : String(vars[k])) : t; }
 function STN(key, n, vars){ return ST(n === 1 && STR[key + '_one'] ? key + '_one' : key, Object.assign({n}, vars)); }
-const SP = key => [STR[key].hi, STR[key].en];
+const SP = key => [STR[key].hi, STR[key].en, STR[key].pa];
 // every number is shown as 1 2 3, in Hindi too (the owner: few read १ २ ३ today); the texts keep their own digits and are
 // shown so: each Devanagari or Gurmukhi number on the page is written in Latin digits as it appears (a digit inside a word,
 // the pluta ३ of ओ३म्, stays); a textarea keeps what it holds, so a correction or a note is saved as written
@@ -35,8 +35,8 @@ new MutationObserver(ms => ms.forEach(m => m.type === 'characterData' ? latNode(
 latNode(document.body);
 const ORDH = ['', 'पहला', 'दूसरा', 'तीसरा', 'चौथा', 'पाँचवाँ', 'छठा', 'सातवाँ', 'आठवाँ', 'नवाँ', 'दसवाँ', 'ग्यारहवाँ', 'बारहवाँ', 'तेरहवाँ', 'चौदहवाँ', 'पंद्रहवाँ', 'सोलहवाँ', 'सत्रहवाँ', 'अठारहवाँ', 'उन्नीसवाँ', 'बीसवाँ', 'इक्कीसवाँ', 'बाईसवाँ', 'तेईसवाँ', 'चौबीसवाँ', 'पचीसवाँ', 'छब्बीसवाँ', 'सत्ताईसवाँ', 'अट्ठाईसवाँ', 'उनतीसवाँ', 'तीसवाँ'];
 const TYPEN = {do: SP('common_verse_type_doha'), so: SP('common_verse_type_soratha'), cha: SP('common_verse_type_chhand'), shloka: SP('common_verse_type_shloka'), cau: SP('common_verse_type_chaupai')};
-const TYPE = new Proxy({}, {get: (o, k) => TYPEN[k] ? (PAH() && TYPEN[k][2] ? TYPEN[k][2] : T(TYPEN[k][0], TYPEN[k][1])) : ''});
-const TT = o => o ? (typeof o === 'string' ? o : T(o.hi, o.en || o.hi)) : '';
+const TYPE = new Proxy({}, {get: (o, k) => TYPEN[k] ? T(...TYPEN[k]) : ''});
+const TT = o => o ? (typeof o === 'string' ? o : T(o.hi, o.en || o.hi, o.pa)) : '';
 
 /* ---------------- loading ---------------- */
 const BUNDLE = window.__BUNDLE || null;            // offline file / claude.ai link carry everything inside
@@ -63,7 +63,7 @@ function pairOptions(){ const ks = workKinds(), extra = ks.filter(k => k !== 'hi
 // with one (its other switch is hidden), two otherwise
 function capKinds(){ const ks = workKinds(); if (W && ks.length < 2) return ks; if (ks.filter(k => k !== 'hi' && k !== 'en').length === 0) return ['hi', 'en'];
   const opts = pairOptions(), sel = (S.settings.pair || '').split(','), ok = opts.find(p => p.join(',') === sel.join(','));
-  return ok || opts.find(p => p[1] === (S.settings.ui === 'hi' ? 'hi' : 'en')) || opts[0]; }
+  return ok || opts.find(p => p[1] === (langOrder().find(l => l !== 'pa'))) || opts[0]; }
 const LBM = kind => kind === 'hi' ? ST('common_hindi_meaning') : kind === 'en' ? ST('common_english_meaning') : TT((LANGS[kind] && LANGS[kind].meaning || {}).name || {hi: kind, en: kind}) + ST('common_meaning_suffix');
 
 /* ---------------- personal store ---------------- */
@@ -157,14 +157,29 @@ async function cloudInit(){
 // Inside a work's text (the reader) the words around the verses follow the meanings chosen there:
 // English meaning on → English; only the Hindi meaning → Hindi; neither → the app's language.
 let CURVIEW = 'library';
-// Gurbani's titles in Gurmukhi (the owner): in the reader of a work in Gurmukhi, with ਪੰ chosen and not En, a part's, a
-// section's and a verse type's name is its Punjabi one (work.json "pa"), where it has one
-const PAH = () => !!(W && W.lang === 'pa' && CURVIEW === 'reader' && S.settings.layers.pa && !S.settings.layers.e);
-const TP = o => o && typeof o === 'object' && o.pa && PAH() ? o.pa : TT(o);
-// the Hindi meaning counts only where the work has one in its capsule: left on in another work, it never turns a Punjabi and English work (the Granth) Hindi
-const hiOn = () => !!S.settings.layers.h && (!W || capKinds().includes('hi'));
-const LANG = () => CURVIEW === 'reader' ? (S.settings.layers.e ? 'en' : hiOn() ? 'hi' : (S.settings.ui === 'hi' ? 'hi' : 'en')) : (S.settings.ui === 'hi' ? 'hi' : 'en');
-function T(hi, en){ return LANG() === 'en' ? en : hi; }   // only for text made from data (a title's hi/en); fixed words come from ST (strings.json)
+// hiOn, paOn: a meaning counts only where the work has one in its capsule
+const hiOn = () => !!S.settings.layers.h && (!W || capKinds().includes('hi')), paOn = () => !!S.settings.layers.pa && !!W && capKinds().includes('pa');
+// The app speaks Punjabi, Hindi and English (docs/PLAYBOOK.md §7). The reader's languages are kept in the order they were last chosen
+// (S.settings.langs; S.settings.ui is the first), and each page speaks the first of them it has: the library has all three, a work
+// the languages of its meanings (Gurbani ਪੰ · En, the others हिं · En). So ਪੰ chosen once holds everywhere it can, with no other setting
+const UILANGS = ['pa', 'hi', 'en'], LANGNEXT = {pa: ['pa', 'hi', 'en'], hi: ['hi', 'pa', 'en'], en: ['en', 'hi', 'pa']};
+const langOrder = () => { const u = LANGNEXT[S.settings.ui] ? S.settings.ui : 'en'; return [...new Set([u].concat((S.settings.langs || []).filter(l => UILANGS.includes(l)), LANGNEXT[u]))]; };
+const workLangs = () => { const k = workKinds(); return k.includes('pa') ? UILANGS.filter(l => k.includes(l)) : ['hi', 'en']; };
+const pageLangs = () => !W || CURVIEW === 'library' || (['settings', 'bookmarks', 'search', 'downloads'].includes(CURVIEW) && FROMV === 'library') ? UILANGS : workLangs();
+const pageLang = () => langOrder().find(l => pageLangs().includes(l));
+const LANG = () => CURVIEW === 'reader' ? (S.settings.layers.e ? 'en' : hiOn() ? 'hi' : paOn() ? 'pa' : pageLang()) : pageLang();
+const LOCALE = () => ({pa: 'pa-IN', hi: 'hi-IN', en: 'en-IN'})[LANG()];
+// only for text made from data (a title's hi/en/pa); fixed words come from ST (strings.json). A name not yet written in Punjabi shows in the reader's next language
+function T(hi, en, pa){ const l = LANG(); return l === 'en' ? en : l === 'hi' ? hi : pa || (langOrder().find(x => x !== 'pa') === 'en' ? en : hi); }
+// the meanings on are remembered for Gurbani and for the other works apart (S.settings.lay), so that Punjabi in one never leaves the other without
+// a meaning: the open work's are S.settings.layers; layerSwap changes them when a work of the other kind opens
+const layFam = () => workLangs().includes('pa') ? 'pa' : 'hi';
+function layFor(f, cur){ const l = langOrder().find(x => x !== (f === 'pa' ? 'hi' : 'pa')), o = {h: false, e: l === 'en', w: !!cur.w}; if (f === 'hi') o.h = l === 'hi'; o.pa = f === 'pa' ? l === 'pa' || cur.pa !== false : cur.pa !== false; return o; }
+function layerSwap(){ const s = S.settings, f = layFam(), k = s.recite && s.preRecite ? 'preRecite' : 'layers'; if (!s.layOf) s.layOf = f; if (s.layOf === f) return;
+  s.lay = s.lay || {}; s.lay[s.layOf] = Object.assign({}, s[k]); const n = Object.assign(s.lay[f] || layFor(f, s[k]), {w: !!s[k].w}); s.layOf = f; s[k] = Object.assign({}, n); }
+// a language chosen: first in the order; its meaning shows, in this kind of work and (kept for when one opens) in the other. reader: chosen by a meaning switch, which has set this work's own
+function chooseLang(l, reader){ const s = S.settings; s.langs = [l].concat(langOrder().filter(x => x !== l)); s.ui = l; s.lay = s.lay || {};
+  const here = W ? layFam() : s.layOf || 'hi'; s.layOf = here; for (const f of ['pa', 'hi']){ if (f === here){ if (!reader) Object.assign(s.layers, layFor(f, s.layers)); } else s.lay[f] = layFor(f, s.lay[f] || s.layers); } }
 const ME = () => S.profiles.find(p => p.id === S.active) || S.profiles[0];
 const SHOWN = () => S.profiles.filter(p => S.show.includes(p.id));
 const WS = () => (S.w[W.id] = S.w[W.id] || {pos: {}, last: null, org: 'k'});
@@ -182,7 +197,7 @@ function toastAct(msg, label, fn){ const t = $('#toast'); t.innerHTML = esc(msg)
 // a message in the white capsule of "Finished · ▶ Play on", without a button
 function toastLight(msg, ms){ const t = $('#toast'); t.textContent = msg; t.classList.add('on', 'act'); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('on', 'act'), ms || 4000); }
 function toast(msg){ $('#toast').classList.remove('act'); const t = $('#toast'); t.textContent = msg; t.classList.add('on'); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('on'), 2600); }
-function applyLang(){ const en = LANG() === 'en'; document.documentElement.lang = en ? 'en' : 'hi'; if (NATIVE && applyLang.ui !== S.settings.ui){ applyLang.ui = S.settings.ui; nativeSend({type: 'widget', lang: S.settings.ui === 'hi' ? 'hi' : 'en'}); }   // the iPhone widget follows हिं · En
+function applyLang(){ const en = LANG() === 'en'; document.documentElement.lang = LANG(); if (NATIVE && applyLang.ui !== S.settings.ui){ applyLang.ui = S.settings.ui; nativeSend({type: 'widget', lang: langOrder().find(l => l !== 'pa')}); }   // the iPhone widget follows हिं · En
   // the template's fixed words come from strings.json too: data-s (text), data-s-ph (placeholder), data-s-aria (a screen
   // reader's label, and a tooltip with it; one interface language at a time)
   $$('[data-s]').forEach(el => { el.textContent = ST(el.dataset.s); });
@@ -191,7 +206,7 @@ function applyLang(){ const en = LANG() === 'en'; document.documentElement.lang 
 function applyTheme(){ const r = document.documentElement; if (S.settings.theme === 'auto') r.removeAttribute('data-theme'); else r.setAttribute('data-theme', S.settings.theme); r.style.setProperty('--verse-size', S.settings.size + 'px'); r.style.setProperty('--mean-size', Math.round(S.settings.size * 0.78 * 10) / 10 + 'px'); r.style.setProperty('--ui-zoom', (1 + (S.settings.size - 21) * 0.025).toFixed(3));
   const m = document.querySelector('meta[name=theme-color]'); if (m) m.setAttribute('content', S.settings.theme === 'dark' ? '#14130F' : '#2B3A8C'); }   // the phone's own bar dark too at night   // A−/A+ also scale the library and work pages
 let FROMV = 'library';   // the page a page was opened from: More settings opened from the library searches the library
-function show(id, push = true, from){ { const was = LANG(); if (from) FROMV = from; else if (id !== CURVIEW && !['settings', 'bookmarks', 'vidhi', 'search', 'downloads'].includes(CURVIEW)) FROMV = CURVIEW; CURVIEW = id; if (LANG() !== was) applyLang(); }
+function show(id, push = true, from){ { const was = LANG(); if (from) FROMV = from; else if (id !== CURVIEW && !['settings', 'bookmarks', 'vidhi', 'search', 'downloads'].includes(CURVIEW)) FROMV = CURVIEW; CURVIEW = id; if (LANG() !== was) applyLang(); syncLayers(); }
   if (push && history.state) history.replaceState(Object.assign({}, history.state, {y: scrollY}), '');   // the height of the page left, for Back (not the reader: it returns to its verse)
   $$('.view').forEach(v => v.classList.toggle('on', v.id === id)); if (push) pushNav(snap(id), ''); else history.replaceState(snap(id), ''); if (id !== 'reader') window.scrollTo(0, 0); onView(id); }
 // Every page is an entry in the browser's history that carries where you are: the page, the open work and the library
@@ -520,10 +535,10 @@ function bmGroup(part){
   for (const p of SHOWN()) for (const k in p.bm) if (k.startsWith(pre) && ID[k.slice(pre.length)] != null && (part == null || IT[ID[k.slice(pre.length)]].p === part)) set.add(ID[k.slice(pre.length)]);
   const list = [...set].sort((a, b) => a - b), pgs = [...new Set(list.map(i => itemPage[i]))];
   delete GROUP.bm; if (!list.length) return null;
-  return GROUP.bm = {key: 'bm', m: {hi: 'बुकमार्क', en: 'Bookmarks'}, list, set, ix: new Map(list.map((i, n) => [i, n])), pgs, pos: new Map(pgs.map((p, n) => [p, n]))};
+  return GROUP.bm = {key: 'bm', m: {hi: 'बुकमार्क', en: 'Bookmarks', pa: 'ਬੁੱਕਮਾਰਕ'}, list, set, ix: new Map(list.map((i, n) => [i, n])), pgs, pos: new Map(pgs.map((p, n) => [p, n]))};
 }
 const RG = () => GROUP[R.org] || null;   // the group the reader shows (a writer), or none
-const GNAME = o => T(GROUP[o].m.hi, GROUP[o].m.en);
+const GNAME = o => TT(GROUP[o].m);
 const isOrg = o => o === 'k' || !!PLAN[o] || !!GROUP[o];
 // what the reader shows, by name: the part, the plan's day, or the group (a writer)
 const RNAME = () => R.org === 'k' ? KNAME(R.n) : GROUP[R.org] ? GNAME(R.org) : VN(R.n);
@@ -533,8 +548,8 @@ function topicOf(i){ let lo = 0, hi = TOPICS.length - 1, r = null; while (lo <= 
 function dayRange(plan, n){ const P = PLAN[plan]; return [n === 1 ? 0 : P.ends[n - 2] + 1, P.ends[n - 1]]; }
 function dayOf(plan, i){ const P = PLAN[plan]; for (let n = 1; n <= P.n; n++){ if (i <= P.ends[n - 1]) return n; } return P.n; }
 const BOOK = () => W.partitions[0];   // the book's own partition (kind "book"); the reading plans and groupings follow it
-const KNAME = k => TP(BOOK().list[k]);
-const TNAME = t => t.pa && PAH() ? t.pa : T(t.hi, t.en || t.hi);
+const KNAME = k => TT(BOOK().list[k]);
+const TNAME = t => TT(t);
 // a plan's day by the plan's own word for it (a plan partition's unit: the Mānas's विश्राम / Vishram, a Saptāha's दिन / Day):
 // "Vishram 3", "तीसरा विश्राम", "Day 3", "तीसरा दिन"; o is the plan (the one open in the reader when not given)
 const UNIT = o => (PLAN[o || R.org] || {}).unit || {hi: 'विश्राम', en: 'Vishram'};
@@ -548,12 +563,12 @@ const CIT = it => it.c != null ? it.c : (it.n || '');
 function vNum(n){ return n && !/^u/.test(n) ? DEV(n) : ''; }
 function vLabel(it){ const n = vNum(CIT(it)); return TYPE[it.y] + (n ? ' ' + n : ''); }
 // a section counted by number has a name only where the work gives one (the Mānas: work.json → cite.sec, "Doha")
-const SECW = () => W && W.cite && W.cite.sec ? TP(W.cite.sec) : '';
+const SECW = () => W && W.cite && W.cite.sec ? TT(W.cite.sec) : '';
 // a numbered section's number: the number its id ends with ("106"; the Valmiki's "sundara.15" → 15), none for a named section
 const SNUM = s => { const m = /(\d+)$/.exec(s || ''); return m && +m[1] && !SECN(s) ? String(+m[1]) : ''; };
 const isNum = s => !!SECW() && !!SNUM(s);
 // a work may name its sections (work.json → "sections": {section id: {hi, en}}, e.g. bala.1 → सर्ग १ / Sarga 1)
-const SECN = s => W && W.sections && W.sections[s] ? TP(W.sections[s]) : '';
+const SECN = s => W && W.sections && W.sections[s] ? TT(W.sections[s]) : '';
 const hasSec = p => isNum(p.s) || !!SECN(p.s);
 // two section labels as one range: the same words before a number are written once (Sarga 1–3, सर्ग १–३)
 function secSpan(la, lb){ if (la === lb) return la; const x = /^(.*?)([0-9०-९੦-੯]+)$/.exec(la), y = /^(.*?)([0-9०-९੦-੯]+)$/.exec(lb); return x && y && x[1] === y[1] ? la + '–' + y[2] : la + ' – ' + lb; }
@@ -831,7 +846,7 @@ function verseHTML(i){
     if (rows) h += '<button class="cmh" data-a="cmf" data-k="' + k + '" aria-expanded="' + open + '"><span>' + esc(cmTitle(s)) + '</span><svg class="chev"><use href="#i-chev"/></svg></button>';
     cs.forEach((c, n) => { const cm = c.m[id]; h += '<div class="layer cm' + (rows ? ' cmb' : '') + (c.meta.lang === 'en' ? ' lat' : '') + '"' + (rows ? ' data-k="' + k + '"' : '') + (open ? '' : ' hidden') + ' lang="' + esc(c.meta.lang) + '">' +
       (n || rows ? '' : '<span class="lbl">' + esc(cmTitle(s)) + '</span>') + bookHTML(cmBody(i, c), c.meta.lang) + (cm[1] && fnOn() ? '<div class="fn">' + fnHTML(cm[1], c.meta.lang, i) + '</div>' : '') + '</div>'; }); });
-  for (const p of SHOWN()) (p.notes[KEY(id)] || []).forEach((n, k) => { h += '<div class="note"><div class="who">' + new Date(n.ts).toLocaleDateString(LANG() === 'en' ? 'en-IN' : 'hi-IN') + (p.id === me.id ? '<button data-a="enote" data-k="' + k + '">' + ST('reader_verse_note_edit') + '</button>' : '') + '</div>' + esc(n.t).replace(/\n/g, '<br>') + '</div>'; });
+  for (const p of SHOWN()) (p.notes[KEY(id)] || []).forEach((n, k) => { h += '<div class="note"><div class="who">' + new Date(n.ts).toLocaleDateString(LOCALE()) + (p.id === me.id ? '<button data-a="enote" data-k="' + k + '">' + ST('reader_verse_note_edit') + '</button>' : '') + '</div>' + esc(n.t).replace(/\n/g, '<br>') + '</div>'; });
   return h + '</div>';
 }
 function pauseHTML(i){
@@ -844,7 +859,7 @@ function typeHead(i, pv){
   const y = IT[i].y, nm = TYPEN[y]; if (!nm) return '';
   const q = pv !== undefined ? pv : i !== R.a && i > 0 ? i - 1 : null;   // the verse before it in what is read (in a group: its own)
   if (q != null && IT[q].y === y && IT[q].p === IT[i].p) return '';
-  return '<div class="vtype">॥ ' + esc(PAH() && nm[2] ? nm[2] : T(nm[0], nm[1])) + ' ॥</div>';
+  return '<div class="vtype">॥ ' + esc(T(...nm)) + ' ॥</div>';
 }
 function pageHTML(pg){
   const g = RG(); if (g && !g.pos.has(pg)) return '';   // a group's reading: a page without its verses is not drawn
@@ -1112,16 +1127,16 @@ $$('.lyr.layers button').forEach(b => b.onclick = () => { if (b.dataset.l === 'r
   if (S.settings.recite){ S.settings.recite = false; delete S.settings.preRecite; applyRecite(); }   // a meaning turned on ends recitation mode: only that meaning shows
   const was = LANG(), l = b.dataset.l; S.settings.layers[l] = !S.settings.layers[l];
   // the meanings and the app's language are coupled: English meaning on → English; only Hindi → Hindi; neither → unchanged
-  if (S.settings.layers.e) S.settings.ui = 'en'; else if (hiOn()) S.settings.ui = 'hi';
+  if (S.settings.layers.e) chooseLang('en', true); else if (hiOn()) chooseLang('hi', true); else if (paOn()) chooseLang('pa', true);
   save(); syncLayers(); if (LANG() !== was) applyLang();
   const v = CURVIEW; if (v === 'reader') refreshReader(); });
 // हिं · En on the library and work pages sets the language and the meaning with it: Hindi → the Hindi meaning only, English → the English meaning only
-$$('.lyr.uilang button').forEach(b => b.onclick = () => { if (S.settings.ui === b.dataset.u) return; S.settings.ui = b.dataset.u; S.settings.layers.h = b.dataset.u === 'hi'; S.settings.layers.e = b.dataset.u === 'en'; if (S.settings.recite){ S.settings.recite = false; delete S.settings.preRecite; applyRecite(); } save(); applyLang(); syncLayers(); onView(CURVIEW); });
+$$('.lyr.uilang button').forEach(b => b.onclick = () => { if (LANG() === b.dataset.u && S.settings.ui === b.dataset.u) return; chooseLang(b.dataset.u); if (S.settings.recite){ S.settings.recite = false; delete S.settings.preRecite; applyRecite(); } save(); applyLang(); syncLayers(); onView(CURVIEW); });
 function syncLayers(){
   // the capsule's first two places are the two meaning switches shown for this work (capKinds)
   const cb = $$('#rLayers button'), ck = capKinds(); if (cb.length >= 2) [0, 1].forEach(n => { cb[n].hidden = !!W && n >= ck.length; });   // a meaning switch only for a meaning the work has
   if (cb.length >= 2 && Object.keys(LANGS).length) ck.forEach((k, n) => { const b = cb[n], M = LANGS[k] && LANGS[k].meaning; b.dataset.l = LK(k); b.textContent = M ? M.short : k; b.classList.toggle('lat', k === 'en'); b.classList.toggle('gur', k === 'pa'); });
-  $$('.lyr.layers button').forEach(b => b.classList.toggle('on', b.dataset.l === 'r' ? !!S.settings.recite : layerOn(b.dataset.l))); $$('.lyr.uilang button').forEach(b => b.classList.toggle('on', S.settings.ui === b.dataset.u)); }
+  $$('.lyr.layers button').forEach(b => b.classList.toggle('on', b.dataset.l === 'r' ? !!S.settings.recite : layerOn(b.dataset.l))); const pl = pageLangs(); $$('.lyr.uilang button').forEach(b => { b.hidden = !pl.includes(b.dataset.u); b.classList.toggle('on', pageLang() === b.dataset.u); }); }   // only the languages this page has
 // a whole new state (a file opened with "Replace everything", or the cloud's): theme, language, meanings and the page all follow it
 function applyState(){ applyTheme(); applyLang(); applyRecite(); applyTiming(); if (CURVIEW === 'reader' && W) refreshReader(); else onView(CURVIEW); }
 function applyRecite(){ document.body.classList.toggle('recite', !!S.settings.recite); syncLayers(); }
@@ -2119,8 +2134,8 @@ function renderLibrary(){
   // the library: one card per genre (the owner: the medium look), its name in Hindi (and in English when the app is in English),
   // "All N ›", and its first three works, the ones used most recently on this phone first; the name or "All N" opens the shelf
   const shelfCard = c => { const ws = recent(worksIn(c));
-    return '<li class="lcli"><div class="lcard"><div class="lchw"><button class="lch" data-node="' + esc(c.id) + '"><span class="lhi">' + esc(c.title.hi) + '</span>' +
-      (S.settings.ui === 'hi' ? '' : '<span class="len">' + esc(c.title.en) + '</span>') + '</button>' +
+    return '<li class="lcli"><div class="lcard"><div class="lchw"><button class="lch" data-node="' + esc(c.id) + '"><span class="lhi">' + esc(LANG() === 'pa' ? TT(c.title) : c.title.hi) + '</span>' +
+      (LANG() !== 'en' ? '' : '<span class="len">' + esc(c.title.en) + '</span>') + '</button>' +
       '<button class="lall" data-node="' + esc(c.id) + '">' + ST('library_all') + DEV(ws.length) + ' ›</button></div>' +
       ws.slice(0, 3).map(w => wrow(w)).join('') + '</div></li>'; };
   // a shelf's page: every shelf of works is a title (its name and how many) over a card of its works; a shelf that holds
@@ -2138,14 +2153,14 @@ function renderLibrary(){
   // the deities being the only classification there): the three works opened most recently on it, then every deity in a tidy
   // grid, named with its salutation (docs/PLAYBOOK.md §6) and sorted by the name itself (Shri Ram under R, Durga Mata under D)
   const isIndex = libPath.length && kids.length > 12 && kids.every(c => c.children && !c.children.some(g => g.children));
-  const sortName = t => t.replace(/^(Shri |Bhagwan |Baba |Guru )/, '').replace(/^(श्री |भगवान |बाबा |गुरु )/, '');
+  const sortName = t => t.replace(/^(Shri |Bhagwan |Baba |Guru )/, '').replace(/^(श्री |भगवान |बाबा |गुरु )/, '').replace(/^(ਸ੍ਰੀ |ਭਗਵਾਨ |ਬਾਬਾ |ਗੁਰੂ )/, '');
   const index = node => {
     const used = recent(worksIn(node)).filter(w => at(w)).slice(0, 3);
     return (used.length ? '<li class="lhead">' + ST('common_recently_opened') + '</li><li class="lcli"><div class="lcard">' + used.map(w => wrow(w, true)).join('') + '</div></li>' : '') +
-      '<li class="lcli"><div class="lindex">' + kids.map(c => [c, sortName(TT(c.title))]).sort((x, y) => x[1].localeCompare(y[1], S.settings.ui === 'hi' ? 'hi' : 'en')).map(([c]) =>
+      '<li class="lcli"><div class="lindex">' + kids.map(c => [c, sortName(TT(c.title))]).sort((x, y) => x[1].localeCompare(y[1], LANG())).map(([c]) =>
         '<button data-node="' + esc(c.id) + '"><span>' + esc(TT(c.title)) + '</span><span class="cnt">' + DEV(worksIn(c).length) + '</span></button>').join('') + '</div></li>';
   };
-  const sub = $('#libSub'); sub.textContent = libPath.length ? (S.settings.ui === 'hi' ? '' : node.title.hi + ' · ') + works(worksIn(node).length) : '';   // in Hindi no English name (one interface language at a time); in English the Hindi name
+  const sub = $('#libSub'); sub.textContent = libPath.length ? (LANG() !== 'en' ? '' : node.title.hi + ' · ') + works(worksIn(node).length) : '';   // in Hindi no English name (one interface language at a time); in English the Hindi name
   $('#libList').innerHTML = !libPath.length ? kids.filter(c => !shelfHidden(c.id)).map(shelfCard).join('') : isIndex ? index(node) :
     kids.every(c => c.work) ? group(node, '', null) :
     kids.map(c => holdsShelves(c) ? section(c, c.id) : c.work ? group(c, c.id, mixed ? (c.by || c.title) : null) : group(c, c.id, c.title)).join('');
@@ -2292,7 +2307,7 @@ async function openWork(id, noShow){
       $('#rAnchor').hidden = true; $('#rAnchor').innerHTML = ''; AN.cand = null; AN.calm = 0; const path = workPath(id), auf = (S.w[id] || {}).au;   /* fetched together, not one after another: the work, the meaning languages (once) and, on a phone that has opened it before, the recording it played */
       const pre = auf ? getJSON(path + '/' + auf).catch(() => null) : null;
       const [w0] = await Promise.all([getJSON(path + '/work'), Object.keys(LANGS).length ? null : getJSON('glossary/languages').then(l => { LANGS = l; })]);
-      W = w0; W.path = path; PREAU = pre && {file: auf, got: pre};   /* another work: nothing of the last one's reading stays */ partReset(); buildWork(); moveRenamed(); fixLast();
+      W = w0; W.path = path; PREAU = pre && {file: auf, got: pre};   /* another work: nothing of the last one's reading stays */ layerSwap(); partReset(); buildWork(); moveRenamed(); fixLast();
       await loadSources('au'); await persJoin();
       wReady = false; const w = W;
       WREADY = Promise.all([loadSources('meanings'), loadGlossaries()]).then(() => { if (W !== w) return; if (BYPART()){ const l = WS().last; loadPart(l && IT[l.i] ? IT[l.i].p : 0); } })   // the part “Continue” opens
@@ -2337,9 +2352,9 @@ function pageTitle(pg){ const V = W.vidhi || {}, t = pg === 'visarjan' ? V.visar
 // titles and refrains are not counted, and a dhyana shloka is a shloka
 const NOCOUNT = new Set(['iti', 'shanti', 'title', 'mool', 'tek', 'gadya']);
 function verseCount(a, b, k){
-  const word = (nm, n) => S.settings.ui === 'hi' ? DEV(n) + ' ' + (n > 1 ? nm[0].replace(/ा$/, 'े') : nm[0]) : n + ' ' + (n === 1 ? nm[1].toLowerCase() : nm[1].toLowerCase().replace(/([^s])$/, '$1s'));
+  const word = (nm, n) => LANG() === 'pa' && nm[2] ? DEV(n) + ' ' + (n > 1 ? nm[2].replace(/ਾ$/, 'ੇ').replace(/ੀ$/, 'ੀਆਂ') : nm[2]) : LANG() !== 'en' ? DEV(n) + ' ' + (n > 1 ? nm[0].replace(/ा$/, 'े') : nm[0]) : n + ' ' + (n === 1 ? nm[1].toLowerCase() : nm[1].toLowerCase().replace(/([^s])$/, '$1s'));
   const sec = W.cite && W.cite.sec;
-  if (sec && k != null){ const n = PAGES.filter(g => g.k === k && +String(g.s).split('.').pop() > 0).length; if (n) return word([sec.hi, sec.en], n); }
+  if (sec && k != null){ const n = PAGES.filter(g => g.k === k && +String(g.s).split('.').pop() > 0).length; if (n) return word([sec.hi, sec.en, sec.pa], n); }
   const c = new Map();
   for (let i = a; i <= b; i++){ const y = IT[i].y === 'dhyana' ? 'shloka' : IT[i].y; if (!y || NOCOUNT.has(y)) continue; c.set(y, (c.get(y) || 0) + 1); }
   return [...c].map(([y, n]) => { const nm = TYPEN[y] || [ST('work_part_row_verse'), 'Verse']; return /\(/.test(nm[1]) ? word([ST('work_part_row_verse'), 'Verse'], n) : word(nm, n); }).join(' · ');
@@ -2372,7 +2387,7 @@ function renderHome(){
   else if (GROUPING[org] && GROUPING[org].groups) GROUPING[org].groups.forEach(gr => {   // the writers, under their titles (Gurus, Bhagats …)
     h += '<li class="lhead">' + esc(TT(gr)) + '</li>';
     gr.list.forEach((m, n) => { const G = GROUP[org + '.' + m.id]; if (!G.list.length) return; const parts = new Set(G.list.map(i => IT[i].p)).size;
-      const ds = [m.mahala ? ST('work_part_row_mahala', {n: m.mahala}) : '', STN('work_part_row_verse_count', G.list.length), DEV(parts) + ' ' + T(TT(BOOK().name), parts === 1 ? TT(BOOK().name).toLowerCase() : TT(BOOK().name).toLowerCase() + 's')].filter(Boolean).join(' · ');
+      const ds = [m.mahala ? ST('work_part_row_mahala', {n: m.mahala}) : '', STN('work_part_row_verse_count', G.list.length), DEV(parts) + ' ' + (LANG() !== 'en' ? TT(BOOK().name) : TT(BOOK().name).toLowerCase() + (parts === 1 ? '' : 's'))].filter(Boolean).join(' · ');
       h += '<li class="rowp">' + play(G.key, Math.min(...G.list), Math.max(...G.list)) + '<button class="it" data-group="' + G.key + '"><span class="no">' + DEV(n + 1) + '</span><span class="grow"><span class="ti">' + esc(GNAME(G.key)) + '</span><br><span class="ds">' + esc(ds) + '</span></span><span class="chev">›</span></button></li>'; }); });
   else if (GROUPING[org] && GROUPING[org].at){   // numbered pages (the Angs) by the hundred; a hundred opens to its numbers, a number opens its page
     const at = GROUPING[org].at.map(id => ID[id]), nm = TT(GROUPING[org].name), open = (S.settings.atOpen || {})[W.id];
@@ -2385,7 +2400,7 @@ function renderHome(){
     // Puranas, the Manas, the Sundarkand, the Valmiki Ramayan, the Mahabharat) its prasangs; a part
     // outside the numbered ones (the Gita Dhyanam) has the diya, as a plan's pages do
     const tw = W.topicWord, nsec = W.cite && W.cite.sec ? PAGES.filter(g => g.k === p.k && +String(g.s).split('.').pop() > 0).length : 0;
-    const line = [verseCount(p.a, p.b, p.k), tw && tps > 1 && tps < nsec ? DEV(tps) + ' ' + (S.settings.ui === 'hi' ? tw.hi : (tw.en + 's').toLowerCase()) : ''].filter(Boolean).join(' · ');   // prasangs that gather dohas; where each sarga or adhyay is its own, the count says it once
+    const line = [verseCount(p.a, p.b, p.k), tw && tps > 1 && tps < nsec ? DEV(tps) + ' ' + (LANG() !== 'en' ? TT(tw) : (tw.en + 's').toLowerCase()) : ''].filter(Boolean).join(' · ');   // prasangs that gather dohas; where each sarga or adhyay is its own, the count says it once
     const no = p.no != null && !/^[0-9०-९]+$/.test(String(p.no)) ? '<span class="no pg"><svg><use href="#i-lamp"/></svg></span>' : '<span class="no">' + DEV(p.no != null ? p.no : p.k + 1) + '</span>';
     h += '<li class="rowp rm">' + play('k', p.a, p.b) + '<button class="lmore" data-ma="' + p.a + '" data-mb="' + p.b + '" aria-label="' + ST('work_part_row_more') + '"><svg><use href="#i-more"/></svg></button>' + '<button class="it" data-open="' + p.a + '" data-part="' + p.k + '" data-pb="' + p.b + '">' + no + '<span class="grow"><span class="ti">' + esc(KNAME(p.k)) + '</span><br><span class="ds">' + esc(line) + '</span></span></button></li>'; });
   else { const P = PLAN[org]; const dn = Object.keys(DONE(ME(), org)).length; h += '<li class="pdone" aria-label="' + ST('work_page_plan_done', {n: dn, total: P.n, unit: {hi: UNIT(org).hi, en: UNIT(org).en.toLowerCase()}}) + '"><span class="pdbar"><span style="width:' + Math.round(100 * dn / P.n) + '%"></span></span><span class="pdn">' + DEV(dn) + ' / ' + DEV(P.n) + '</span></li>';   // how much of the plan is done; a vishram's number marks it done
@@ -2802,7 +2817,7 @@ function setShelf(id, show){
 function shelvesSheet(){
   const off = LIB.some(c => shelfHidden(c.id));
   openSheet('<h2>' + ST('library_shelf_choice_title') + '</h2><p class="small muted">' + ST('library_shelf_choice_hint') + '</p>' +
-    LIB.map(c => sw('ssh-' + c.id, '<span class="shn' + (S.settings.ui === 'hi' ? ' dev' : '') + '">' + esc(S.settings.ui === 'hi' ? c.title.hi : c.title.en) + '</span>', '', !shelfHidden(c.id))).join('') +   // the name in the language chosen, blue, at the size of the other settings (the owner)
+    LIB.map(c => sw('ssh-' + c.id, '<span class="shn' + (LANG() !== 'en' ? ' dev' : '') + '">' + esc(TT(c.title)) + '</span>', '', !shelfHidden(c.id))).join('') +   // the name in the language chosen, blue, at the size of the other settings (the owner)
     (off ? '<div class="acts"><button class="btn ghost" id="shAll">' + ST('library_shelf_choice_show_all') + '</button></div>' : ''));
   LIB.forEach(c => { const el = document.getElementById('ssh-' + c.id); if (el) el.onchange = () => { if (!setShelf(c.id, el.checked)) el.checked = true; shelvesSheet(); }; });
   if ($('#shAll')) $('#shAll').onclick = () => { delete S.settings.hideShelves; save(); if (CURVIEW === 'library') renderLibrary(); shelvesSheet(); };
@@ -2845,7 +2860,7 @@ function renderLibSettings(){
   if (NATIVE){
     const r = rem(), D = [['settings_reminder_sunday_short', 'settings_reminder_sunday'], ['settings_reminder_monday_short', 'settings_reminder_monday'], ['settings_reminder_tuesday_short', 'settings_reminder_tuesday'], ['settings_reminder_wednesday_short', 'settings_reminder_wednesday'], ['settings_reminder_thursday_short', 'settings_reminder_thursday'], ['settings_reminder_friday_short', 'settings_reminder_friday'], ['settings_reminder_saturday_short', 'settings_reminder_saturday']];
     const hm = String(r.h).padStart(2, '0') + ':' + String(r.m).padStart(2, '0'), n = r.days.filter(Boolean).length;
-    const tm = new Date(2000, 0, 1, r.h, r.m).toLocaleTimeString(S.settings.ui === 'hi' ? 'hi-IN' : 'en-US', {hour: 'numeric', minute: '2-digit'});
+    const tm = new Date(2000, 0, 1, r.h, r.m).toLocaleTimeString(LANG() === 'en' ? 'en-US' : LOCALE(), {hour: 'numeric', minute: '2-digit'});
     const sum = !r.on ? ST('common_off') : ST('settings_reminder_on') + ' · ' + tm + ' · ' + (n === 7 ? ST('settings_reminder_every_day') : ST('settings_reminder_day_per_week', {n}));
     h += foldSec('dr', ST('settings_reminder_title'), sum, sw('srem', ST('settings_reminder_switch'), ST('settings_reminder_switch_hint'), r.on) +
       (r.on ? '<div class="remrow"><label for="srt">' + ST('settings_reminder_time') + '</label><input type="time" id="srt" value="' + hm + '"></div>' +
@@ -2994,7 +3009,7 @@ function askYes(msg, yes, cb){ openSheet('<p style="font-size:17px">' + msg + '<
 /* ---------------- vidhi & āratī ---------------- */
 let vidTab = 'v';
 $$('#vidSeg button').forEach(b => b.onclick = () => { vidTab = b.dataset.v; renderVidhi(); });
-$$('#vidLang button').forEach(b => b.onclick = () => { const en = b.dataset.l === 'e'; if (en === (LANG() === 'en')) return; S.settings.ui = en ? 'en' : 'hi'; save(); applyLang(); syncLayers(); renderVidhi(); });
+$$('#vidLang button').forEach(b => b.onclick = () => { const en = b.dataset.l === 'e'; if (en === (LANG() === 'en')) return; chooseLang(en ? 'en' : 'hi'); save(); applyLang(); syncLayers(); renderVidhi(); });
 const vW = l => wordsHTML(l);
 function renderVidhi(){
   if (!W || !W.vidhi) return;

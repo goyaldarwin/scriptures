@@ -3,19 +3,23 @@
  "path": "sikhism/gurbani/guru-arjan-dev/barah-maha-majh",
  "title": {
   "hi": "बारह माहा मांझ",
-  "en": "Barah Maha Majh"
+  "en": "Barah Maha Majh",
+  "pa": "ਬਾਰਹ ਮਾਹਾ ਮਾਂਝ"
  },
  "by": {
   "hi": "गुरु अर्जन देव जी",
-  "en": "Guru Arjan Dev Ji"
+  "en": "Guru Arjan Dev Ji",
+  "pa": "ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ"
  },
  "edition": {
   "hi": "श्री गुरु ग्रन्थ साहिब, अंग १३३–१३६ · शबद ओएस डेटाबेस",
-  "en": "Sri Guru Granth Sahib, Ang 133–136 · Shabad OS database"
+  "en": "Sri Guru Granth Sahib, Ang 133–136 · Shabad OS database",
+  "pa": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ, ਅੰਗ 133–136 · Shabad OS ਡਾਟਾਬੇਸ"
  },
  "from": {
   "hi": "श्री गुरु ग्रन्थ साहिब, अंग १३३–१३६",
-  "en": "Sri Guru Granth Sahib, Ang 133–136"
+  "en": "Sri Guru Granth Sahib, Ang 133–136",
+  "pa": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ, ਅੰਗ 133–136"
  },
  "cite": {
   "by": [

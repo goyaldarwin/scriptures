@@ -3,19 +3,23 @@
  "path": "sikhism/gurbani/guru-nanak-dev/japji-sahib",
  "title": {
   "hi": "जपुजी साहिब",
-  "en": "Japji Sahib"
+  "en": "Japji Sahib",
+  "pa": "ਜਪੁਜੀ ਸਾਹਿਬ"
  },
  "by": {
   "hi": "गुरु नानक देव जी",
-  "en": "Guru Nanak Dev Ji"
+  "en": "Guru Nanak Dev Ji",
+  "pa": "ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ"
  },
  "edition": {
   "hi": "श्री गुरु ग्रन्थ साहिब, अंग १–८",
-  "en": "Sri Guru Granth Sahib, Ang 1–8"
+  "en": "Sri Guru Granth Sahib, Ang 1–8",
+  "pa": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ, ਅੰਗ 1–8"
  },
  "from": {
   "hi": "श्री गुरु ग्रन्थ साहिब, अंग १–८",
-  "en": "Sri Guru Granth Sahib, Ang 1–8"
+  "en": "Sri Guru Granth Sahib, Ang 1–8",
+  "pa": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ, ਅੰਗ 1–8"
  },
  "partitions": [
   {
