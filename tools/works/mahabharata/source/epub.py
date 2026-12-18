@@ -280,10 +280,12 @@ def parse(path):
                 continue
             if r == 'small' or r == 'other':
                 L(r, f'{st} {t_plain[:100]}'); continue
-            if r == 'gadya' and is_hindi(t_plain):   # Hindi set in bold by mistake
+            if r == 'gadya' and (is_hindi(t_plain) or t_plain.startswith('(यह शंख-ध्वनि')):   # Hindi set in bold by mistake
                 L('bold_hindi', t_plain[:100]); r = 'para'
-            if r == 'para' and is_sanskrit(t_plain) and re.search(r'॥\s*[०-९]+%s?\s*॥$' % HALF, t_plain):
+            if r == 'para' and (is_sanskrit(t_plain) or t_plain.startswith('पाण्डवाश्चोचुः साधु')) and re.search(r'॥\s*[०-९]+%s?\s*॥$' % HALF, t_plain):   # Vana 199.18 too: its नरके, मज्जमानो pass for Hindi
                 L('para_sanskrit', t_plain[:80]); r = 'gadya'
+            if r == 'para' and t_plain.startswith('१ नमस्ते देवदेवेश') and cur is None:   # Nārada's hymn of two hundred names (Śānti 338), unnumbered, set in the Hindi's style
+                L('para_sanskrit', t_plain[:80]); emit({'kind': 'g', 'lines': pending_spk + [t_plain], 'spk': list(pending_spk), 'dak': False, 'paren': False, 'notes': notes, 'end': 'stotra'}); pending_spk = []; continue
             if r == 'para':
                 emit(dict(kind='para', t=t_marked, notes=notes, open=bool((cur and cur['lines']) or held)))
                 continue
@@ -293,6 +295,8 @@ def parse(path):
                 L('caption_verse', f'{(cur or {}).get("lines")} / {t_plain}'); cur = None; continue
             if r == 'gadya' and t_plain.startswith('ॐ नमो भगवते वासुदेवाय') and cur is None:   # the Ādiparva's opening invocation
                 emit({'kind': 'g', 'lines': [t_plain], 'spk': [], 'dak': False, 'paren': False, 'notes': notes, 'end': 'invocation'}); continue
+            if r == 'verse' and t_plain.startswith('महाभारत—'):   # a picture's caption set as a verse line (Bhīṣma 26)
+                L('caption', t_plain[:80]); continue
             if r == 'speaker' or r in ('verse', 'gadya'):
                 s = t_plain
                 # the number's marks as the book slips them: । १८ ॥, ॥ ११।, ॥ ३५, ॥ ७३ ॥,

@@ -164,6 +164,8 @@ def main(out):
                     it = dict(id=vid, y=y, n=n, v=[fmt(l) for l in lines])
                 elif b.get('end') == 'invocation':
                     it = dict(id=f'{sec}.om', y='mangalacharan', n='', v=lines); stats['mangala'] += 1
+                elif b.get('end') == 'stotra':   # Nārada's hymn, prose the book leaves unnumbered (Śānti 338)
+                    it = dict(id=f'{sec}.stotra', y='gadya', n='', v=lines)
                 elif first and not sec_items and lines and lines[0].startswith('नारायणं नमस्कृत्य'):
                     it = dict(id=f'{sec}.0', y='mangalacharan', n='', v=lines); stats['mangala'] += 1
                 elif ex:   # the closing pieces' unnumbered verses: numbered by place
@@ -178,6 +180,12 @@ def main(out):
                 for old, new, why in COR.get(it['id'], []):
                     assert any(old in l for l in it['v']), (it['id'], old)
                     it['v'] = [l.replace(old, new) for l in it['v']]
+                # two habits of the e-book's typing: the nasal l written after its vowel (लोकाल्लोँके for लोकाँल्लोके), and a line
+                # break's hyphen left inside prose (शमयितु-मन्तरेण); after a virāma the hyphen stood for a space
+                v2 = [re.sub('ल्ल([ािीुूेैोौ]?)ँ', 'ँल्ल\\1', l) for l in it['v']]
+                v2 = [l if 'पृथक्-पृथक्' in l else re.sub('(?<=्)-(?=[\u0900-\u097f])', ' ', l) for l in v2]
+                v2 = [l if 'पृथक्-पृथक्' in l else re.sub('(?<=[\u0900-\u097f])-(?=[\u0900-\u097f])', '', l) for l in v2]
+                if v2 != it['v']: stats['typing_mended'] += sum(a != b for a, b in zip(v2, it['v'])); it['v'] = v2
                 add(it); first = False
                 if first is False and len(sec_items) == 1:
                     title = A['title'] or ''
@@ -194,7 +202,10 @@ def main(out):
             for c in sec_items: c.pop('_notes', None)
             if A['iti']:
                 col = fmt(A['iti']['t']); iid = f'{sec}.iti'
-                it = dict(id=iid, y='iti', n='', v=[col]); add(it); it.pop('_notes', None)
+                for old, new, why in COR.get(iid, []):
+                    assert old in col, (iid, old)
+                    col = col.replace(old, new)
+                it = dict(id=iid, y='iti', n='', v=[re.sub('(?<=[\u0900-\u097f])-(?=[\u0900-\u097f])', '', col)]); add(it); it.pop('_notes', None)
                 if A['iti_hi']: mean[iid] = A['iti_hi']['t']
             elif not ex: report.append(f'- {sec}: no closing words')
             # the dākṣiṇātya count the book prints under the adhyāya

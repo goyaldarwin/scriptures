@@ -109,7 +109,7 @@ def add(ns):
         if ty == 'iti' and (s in have or gita(s) and '6.24' in have):
             a = s.split('.'); m[k] = f'Thus ends the {ordinal(a[1])} adhyāya of the {PARVA[int(a[0]) - 1]}-parva in the revered Mahābhārata.' if a[1].isdigit() else 'Thus it ends.'
         elif gita(s) and '6.24' in have:
-            g = re.match(r'6\.(\d+)\.(\d+)$', k); v = G.get(f'{int(g[1]) - 24}.{g[2]}') if g else None
+            g = re.match(r'6\.(\d+)\.(\d+)$', k); v = G.get(f'{int(g[1]) - 24}.{int(g[2]) + (g[1] == "37")}') if g else None   # our Gītā's thirteenth chapter opens with Arjuna's question, which this book does not number
             if v: m[k] = v if isinstance(v, str) else ' '.join(y for y in v if y)
     for k, v in {'6.34.40d1': '6.34.41', '6.39.2d1': '6.39.1'}.items():   # the book prints the verse a second time, in its notes
         if v in m: m[k] = m[v]

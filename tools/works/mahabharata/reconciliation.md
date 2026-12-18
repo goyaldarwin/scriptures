@@ -1,13 +1,21 @@
 # Reconciliation: the Mahābhārata and its source
 
-The base is the owner's Gita Press e-books (codes 32–37). Every change below is one the book itself settles (its own sequence of numbers, its Hindi, its own counts) or a fault of the e-book's encoding, never a reading taken from another edition, but for one garbled word settled by a witness (below). Every place is listed, with what the book has and what the text has, in `source/check.md` (made by `source/make_text.py` with the text); the rules are these.
+The base is the owner's Gita Press e-books (codes 32–37). Every change below is one the book itself settles (its own sequence of numbers, its Hindi, its own counts) or a slip of the e-book's typing, never a reading taken from another edition: where editions differ, Gita Press's reading stays. Every place is listed, with what the book has and what the text has, in `source/check.md` (made by `source/make_text.py` with the text); the rules are these.
 
 ## The e-book's encoding
 - **Lost virāmas.** Between two consonants the e-book often has a zero-width joiner where the virāma belongs (बुद्ध‍या for बुद्ध्या, वह‍ने for वह्ने, द्व‍यधिक for द्व्यधिक: 925 places in the verses), or a zero-width non-joiner before य (विद्ध‌यनादी for विद्ध्यनादी). The joiner is read as the virāma it stands for (`source/epub.py` → `joiners`). Every other joiner only steers the glyphs (भगवान्‌, महद्‌दिव्यं, a non-joiner before र) and is dropped; the letters are the same.
 - **The ½ of a verse number** is an image in the e-book (॥ ८½ ॥); it is written ½.
 - **Marks:** ।। is ॥ (the standard), word joiners and no-break spaces are spaces; an ASCII colon typed for the visarga in a verse (सोमपा:) is ः (11 places).
-- **Styles set by mistake** are read by what the block is: Sanskrit prose set in the Hindi paragraph's style (6 passages: Vana 192 (two), Śānti 190, Śānti 342 (three)) is prose; Hindi set in the prose's bold (3 paragraphs) is Hindi; a speaker's line set as a paragraph is a speaker's line; closing words set as prose are closing words. A verse that ends "। २३ ॥", "॥ ११।" or "॥ ३५" ends ॥ २३ ॥ (11 places).
+- **Styles set by mistake** are read by what the block is: Sanskrit prose set in the Hindi paragraph's style (8 passages: Vana 192 (two), Vana 199.18, Śānti 190, Śānti 338 (Nārada's hymn of two hundred names, which the book leaves unnumbered: `12.338.stotra`), Śānti 342 (three)) is prose; Hindi set in the prose's bold (4 paragraphs, with the bracketed line after Virāṭa 46.24) is Hindi; a picture's caption set as a verse line (Bhīṣma 26.7) is left out; a speaker's line set as a paragraph is a speaker's line; closing words set as prose are closing words. A verse that ends "। २३ ॥", "॥ ११।" or "॥ ३५" ends ॥ २३ ॥ (11 places).
 - **A half verse printed after the number at an adhyāya's end** (its Hindi covers both) is a line of the verse before it (Droṇa 60, 112, 138; Anuśāsana 96).
+
+- **The nasal l** typed after its vowel (सर्वाल्लोँकान्, ईप्सिताल्लँभते) is written where it is said (सर्वाँल्लोकान्, ईप्सिताँल्लभते), as the book prints it elsewhere; **a line break's hyphen** left inside prose (शमयितु-मन्तरेण) goes (`source/make_text.py`, 92 lines).
+
+## Misprints
+- **Every line was laid beside three other editions** (`source/witness.py`): the Calcutta text printed with Dutt's English (D), the Kumbakonam edition (K) and the critical edition (B); the Gītā's adhyāyas and the Viṣṇu Sahasranāma beside this library's own. Each difference that could be a slip of the typing was judged by one reader and read again by another, from the letters, the grammar, the book's Hindi and the editions.
+- **Corrected:** about 2,300 slips, each in `source/corrections.json` with the word as printed, the word as it should be, and why (the editions that have it are named by their letters): a word that is not Sanskrit (श्रीतुं for श्रोतुं), a letter or a mark lost or doubled (गुढम for गूढम), a form the sentence cannot take (भवन्तों for भवन्तो).
+- **Left as printed:** another edition's different word, epic grammar, and spellings the dictionaries allow (निष्ठानक, शिविर, बालखिल्य beside वालखिल्य).
+- **Open** (`source/misprints.tsv`, 25): words that can stand, or where the evidence does not decide between two; a printed copy of the book settles them.
 
 ## Verse numbers
 - **A misprinted number** that breaks the run while its neighbours keep it (… १२, ५३, १४ … in Virāṭa 1) is corrected to its place in the run, and the printed number with it (17 places, each listed with its neighbours in `source/check.md`).
@@ -32,6 +40,5 @@ The base is the owner's Gita Press e-books (codes 32–37). Every change below i
 
 ## English
 - **Ours, from the verse.** Gita Press's Hindi helps with the sense, but where it explains, softens or differs, the English keeps the plain Sanskrit. Every place where a choice was made is in `source/readings_en.tsv` (verse, what ours says, what Gita Press or the dictionaries say).
-- **Likely misprints of the e-book's Sanskrit** (`source/misprints.tsv`: verse, as printed, as it probably should be) stand in the text as printed until a printed copy settles them; where the printed word gives no sense, the English follows the word the Hindi reads.
+- **The Gītā's thirteenth chapter** (Bhīṣma 37) is numbered here without Arjuna's opening question, so each verse has our English of the Gītā's next one.
 - **A verse the book prints twice among the Gītā's notes** (Bhīṣma 34.41 and 39.1) has the same English both times.
-- **Two passages are missing from the text,** set by the e-book in the Hindi paragraph's style: Nārada's prose hymn of two hundred names (after Śānti 338.3) and Vana 199.18. They can be read in the Hindi meaning there, and have no English.
