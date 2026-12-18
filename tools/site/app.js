@@ -197,7 +197,7 @@ function toastAct(msg, label, fn){ const t = $('#toast'); t.innerHTML = esc(msg)
 // a message in the white capsule of "Finished · ▶ Play on", without a button
 function toastLight(msg, ms){ const t = $('#toast'); t.textContent = msg; t.classList.add('on', 'act'); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('on', 'act'), ms || 4000); }
 function toast(msg){ $('#toast').classList.remove('act'); const t = $('#toast'); t.textContent = msg; t.classList.add('on'); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('on'), 2600); }
-function applyLang(){ const en = LANG() === 'en'; document.documentElement.lang = LANG(); if (NATIVE && applyLang.ui !== S.settings.ui){ applyLang.ui = S.settings.ui; nativeSend({type: 'widget', lang: langOrder().find(l => l !== 'pa')}); }   // the iPhone widget follows हिं · En
+function applyLang(){ applyLang.l = LANG(); document.documentElement.lang = LANG(); if (NATIVE && applyLang.ui !== S.settings.ui){ applyLang.ui = S.settings.ui; nativeSend({type: 'widget', lang: langOrder().find(l => l !== 'pa')}); }   // the iPhone widget follows हिं · En
   // the template's fixed words come from strings.json too: data-s (text), data-s-ph (placeholder), data-s-aria (a screen
   // reader's label, and a tooltip with it; one interface language at a time)
   $$('[data-s]').forEach(el => { el.textContent = ST(el.dataset.s); });
@@ -206,7 +206,7 @@ function applyLang(){ const en = LANG() === 'en'; document.documentElement.lang 
 function applyTheme(){ const r = document.documentElement; if (S.settings.theme === 'auto') r.removeAttribute('data-theme'); else r.setAttribute('data-theme', S.settings.theme); r.style.setProperty('--verse-size', S.settings.size + 'px'); r.style.setProperty('--mean-size', Math.round(S.settings.size * 0.78 * 10) / 10 + 'px'); r.style.setProperty('--ui-zoom', (1 + (S.settings.size - 21) * 0.025).toFixed(3));
   const m = document.querySelector('meta[name=theme-color]'); if (m) m.setAttribute('content', S.settings.theme === 'dark' ? '#14130F' : '#2B3A8C'); }   // the phone's own bar dark too at night   // A−/A+ also scale the library and work pages
 let FROMV = 'library';   // the page a page was opened from: More settings opened from the library searches the library
-function show(id, push = true, from){ { const was = LANG(); if (from) FROMV = from; else if (id !== CURVIEW && !['settings', 'bookmarks', 'vidhi', 'search', 'downloads'].includes(CURVIEW)) FROMV = CURVIEW; CURVIEW = id; if (LANG() !== was) applyLang(); syncLayers(); }
+function show(id, push = true, from){ { if (from) FROMV = from; else if (id !== CURVIEW && !['settings', 'bookmarks', 'vidhi', 'search', 'downloads'].includes(CURVIEW)) FROMV = CURVIEW; CURVIEW = id; if (LANG() !== applyLang.l) applyLang(); syncLayers(); }   // the page may be in another language than the one left (pageLangs), and so may the work just opened
   if (push && history.state) history.replaceState(Object.assign({}, history.state, {y: scrollY}), '');   // the height of the page left, for Back (not the reader: it returns to its verse)
   $$('.view').forEach(v => v.classList.toggle('on', v.id === id)); if (push) pushNav(snap(id), ''); else history.replaceState(snap(id), ''); if (id !== 'reader') window.scrollTo(0, 0); onView(id); }
 // Every page is an entry in the browser's history that carries where you are: the page, the open work and the library
@@ -2196,7 +2196,7 @@ function libSearch(q){
   let out = [];
   const qw = nq.split(/\s+/).filter(Boolean), root = libScopeNode(), base = LSIN && !LALL ? LSIN.map((id, j) => { let n = {children: LIB}; LSIN.slice(0, j + 1).forEach(x => n = n.children.find(c => c.id === x)); return n; }) : [];
   (function walk(nodes, trail){ (nodes || []).forEach(n => {
-    const raw = [n.id, n.path, n.work, ...['title', 'by', 'edition', 'desc'].map(k => n[k] ? (n[k].hi || '') + ' ' + (n[k].en || '') : '')].join(' ');
+    const raw = [n.id, n.path, n.work, ...['title', 'by', 'edition', 'desc'].map(k => n[k] ? (n[k].hi || '') + ' ' + (n[k].en || '') + ' ' + (n[k].pa || '') : '')].join(' ');
     const nr = normQ(raw), typed = nr.includes(nq) || (qw.length > 1 && qw.every(w => nr.includes(w)));   // as typed, or every word typed, in any order
     if (typed || (fq.length >= 2 && near(fq, (latin ? fL(raw) : fD(raw)).join(''), k) <= k)) out.push({n, trail, typed});
     if (n.children) walk(n.children, trail.concat([n]));
@@ -2209,7 +2209,7 @@ function libSearch(q){
   if (out.some(r => r.typed)) out = out.filter(r => r.typed);
   // what is typed as it stands comes before a spelling a letter or two away (the owner: “Sai chalisa” finds Shri Sai Chalisa
   // first, not every chālīsā one letter from it); then every word typed, then the nearest spelling, the closest first
-  const ttl = n => n.title ? (n.title.hi || '') + ' ' + (n.title.en || '') : '', words = nq.split(/\s+/).filter(Boolean);
+  const ttl = n => n.title ? (n.title.hi || '') + ' ' + (n.title.en || '') + ' ' + (n.title.pa || '') : '', words = nq.split(/\s+/).filter(Boolean);
   const dist = n => fq.length >= 2 ? near(fq, (latin ? fL(ttl(n)) : fD(ttl(n))).join(''), k) : k + 1;
   const fit = n => { const t = normQ(ttl(n)); return t.includes(nq) ? 0 : words.length > 1 && words.every(w => t.includes(w)) ? 1 : dist(n) <= k ? 2 : 3; };
   const named = out.filter(r => !r.n.work && fit(r.n) < 2).map(r => r.n);
@@ -2242,7 +2242,7 @@ function renderSIn(){ const el = $('#sIn');
   $$('#sIn .chip').forEach(c => c.onclick = () => { SALL = c.dataset.in === 'all'; renderSIn(); if ($('#q').value.trim()) runSearch(); }); }
 const inSearch = i => !SIN || SALL || (SIN.set ? SIN.set.has(i) : i >= SIN.a && i <= SIN.b);
 function setScope(scope){ SCOPE = scope; const lib = scope === 'lib'; $('#scope').hidden = lib;
-  $$('#scope .chip').forEach(c => { if (!['v', 'h', 'e', 'n'].includes(c.dataset.scope)) c.hidden = !workKinds().includes(c.dataset.scope); });   // a third meaning language's chip, on works that have it
+  $$('#scope .chip').forEach(c => { const l = c.dataset.scope; if (!['v', 'n'].includes(l)) c.hidden = !workKinds().includes({h: 'hi', e: 'en'}[l] || l); });   // a meaning's chip only where the work has that meaning (Gurbani has no Hindi)
   $('#q').placeholder = lib ? ST('search_library_placeholder') : ST('search_work_placeholder'); }
 function openSearch(scope, stay, fromReader){   // stay: only reset the page (the box was cleared), without another history entry
   setScope(scope); const lib = scope === 'lib';
@@ -2584,10 +2584,10 @@ function numQuery(q){
   const f = x => fold(GUR(String(x || '').normalize('NFC')).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()).replace(/\s/g, '');
   const w = f(word), is = nm => (nm || []).some(x => x && (f(x) === w || f(x) === w.replace(/e$/, 'a')));
   let ty = null; const C = W.cite || {};
-  if (word){ ty = Object.keys(TYPEN).filter(k => is(TYPEN[k]) || is(VSHORT[k]) || (C.word && C.word[k] && is([C.word[k].hi, C.word[k].en])));
+  if (word){ ty = Object.keys(TYPEN).filter(k => is(TYPEN[k]) || is(VSHORT[k]) || (C.word && C.word[k] && is([C.word[k].hi, C.word[k].en, C.word[k].pa])));
     // the section's own name ("दोहा ४५", "Sarga 15"): as the bare number, in the numbered sections
-    if (C.sec && is([C.sec.hi, C.sec.en]) && !ty.length && !m[2].includes('.')) return {c: m[2] + m[3], base: m[2], ty: Object.keys(C.types || {}), word: false};
-    if (C.sec && is([C.sec.hi, C.sec.en])) ty = ty.concat(Object.keys(C.types || {}));
+    if (C.sec && is([C.sec.hi, C.sec.en, C.sec.pa]) && !ty.length && !m[2].includes('.')) return {c: m[2] + m[3], base: m[2], ty: Object.keys(C.types || {}), word: false};
+    if (C.sec && is([C.sec.hi, C.sec.en, C.sec.pa])) ty = ty.concat(Object.keys(C.types || {}));
     if (!ty.length) return null; }
   else if (C.sec && !m[2].includes('.')) ty = Object.keys(C.types || {});   // a bare number in a work counted by dohā is the dohā
   return {c: m[2] + m[3], base: m[2], ty, word: !!word};
@@ -3037,7 +3037,7 @@ $('#vidBody').addEventListener('click', ev => { const w = ev.target.closest('.w'
    word, close its drawer, switch a meaning on, play one verse — with that spot lit and the rest dimmed; each step moves on
    when it has been done. Shown once; ☰ › “Take the tour” shows it again. closeTour() ends it at any point. */
 let TOUR = null;   // {k: step, t0, base}
-function tourWork(){ const leafs = []; (function walk(n){ (n || []).forEach(c => c.work ? leafs.push(c.work) : walk(c.children)); })(LIB); return leafs.includes('sundarkand') ? 'sundarkand' : leafs[0]; }
+function tourWork(){ const leafs = []; (function walk(n){ (n || []).forEach(c => c.work ? leafs.push(c.work) : walk(c.children)); })(LIB); const w = LANG() === 'pa' ? 'japji-sahib' : 'sundarkand'; return leafs.includes(w) ? w : leafs[0]; }   // in Punjabi a work whose pages are in Punjabi
 function inView(el){ const r = el.getBoundingClientRect(); return r.width && r.top > 70 && r.bottom < innerHeight - 90; }
 function firstVisible(sel){ const all = $$(sel); return all.find(inView) || all[0] || null; }
 // the tour's first step finds the Sundarakāṇḍa part by its Hindi name, which does not change with the English spelling
@@ -3049,7 +3049,7 @@ function tourSteps(){
     {t: () => $('#reader .szp'), allow: '#reader .szp', p: ST('tour_step_larger'), enter: () => { TOUR.base = S.settings.size; }, done: () => S.settings.size > TOUR.base || (TOUR.tap && TOUR.base >= 34)},   // already at the largest: the tap is enough
     // A− is a step of its own: after A+, people reach for it
     {t: () => $('#reader .szm'), allow: '#reader .szm', p: ST('tour_step_smaller'), enter: () => { TOUR.base = S.settings.size; }, done: () => S.settings.size < TOUR.base || (TOUR.tap && TOUR.base <= 16)},   // already at the smallest: the tap is enough
-    {t: () => { const [a, b] = capKinds().map(LK); return $('#rLayers [data-l="' + (layerOn(a) ? b : a) + '"]'); }, allow: '#rLayers [data-l="h"], #rLayers [data-l="e"], #rLayers [data-l="pa"], #rLayers [data-l="w"]', p: () => S.settings.layers.h ? ST('tour_step_layer_english') : ST('tour_step_layer_hindi'),
+    {t: () => { const [a, b] = capKinds().map(LK); return $('#rLayers [data-l="' + (layerOn(a) ? b : a) + '"]'); }, allow: '#rLayers [data-l="h"], #rLayers [data-l="e"], #rLayers [data-l="pa"], #rLayers [data-l="w"]', p: () => { const [a, b] = capKinds(), l = layerOn(LK(a)) ? b : a; return l === 'en' ? ST('tour_step_layer_english') : l === 'pa' ? ST('tour_step_layer_punjabi') : ST('tour_step_layer_hindi'); },
      enter: () => { TOUR.base = JSON.stringify(S.settings.layers); }, done: () => JSON.stringify(S.settings.layers) !== TOUR.base},
     {t: () => $('#rLayers [data-l="r"]'), allow: '#rLayers [data-l="r"]', p: ST('tour_step_recitation'), done: () => !!S.settings.recite},
     {t: () => firstVisible('#rBody .vbm'), allow: '#rBody .vbm', p: ST('tour_step_bookmark'),
