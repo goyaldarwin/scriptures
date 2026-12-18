@@ -25,19 +25,19 @@
       "fact": "kurham (kuram) is the co-father-in-law: what the two fathers are to each other",
       "type": "language",
       "source": "https://kaikki.org/dictionary/Punjabi/meaning/ਕ/ਕੁ/ਕੁੜਮ.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "here the Guru is called kurham because he unites the soul-bride and the Lord",
       "type": "commentary",
       "source": "Shabdarth (SGPC 1936-41), Ang 773, note 7; Darpan, Ang 773 (ਕੁੜਮੁ)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "kurmai is the engagement, before the wedding",
       "type": "history",
       "source": "https://sikhri.org/inspiration/kurmai-a-sacred-sikh-engagement ; Shabdarth (SGPC 1936-41), Ang 773, note 8 (ਨਾਤਾ ਕਰਨ ਲਈ)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -54,13 +54,13 @@
       "fact": "at the Sikh wedding each of the four stanzas is read and then sung while the couple walk once round Guru Granth Sahib",
       "type": "history",
       "source": "https://smarthistory.org/?p=56241 ; https://en.wikipedia.org/wiki/Laavaan",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "each lav is a stage of the soul's wedding with the Husband Lord",
       "type": "commentary",
       "source": "Darpan, Ang 773-774; Faridkot Teeka, Ang 773 (the lavan as a picture of four stages, ਚਾਰ ਭੂਮਕਾ)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -75,13 +75,13 @@
       "fact": "the four Vedas came from Brahma's mouths",
       "type": "scripture",
       "source": "bhagavata-purana 3.12.34-3.12.37",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the Smritis are the books of law and conduct",
       "type": "language",
       "source": "Monier-Williams, स्मृति",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -97,9 +97,6 @@
   "777.1": [
    {
     "key": "kasumbha"
-   },
-   {
-    "key": "cowrie"
    },
    {
     "key": "dying-while-living"
@@ -128,32 +125,32 @@
   ],
   "781.1": [
    {
-    "pa": "ਸ਼ਬਦਾਰਥ ਅਨੁਸਾਰ ਇਹ ਅੰਮ੍ਰਿਤਸਰ ਦਾ ਹਰਿਮੰਦਰ ਸਾਹਿਬ ਹੈ, ਜੋ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੇ ਬਣਵਾਇਆ; ਇਸ ਦੀ ਨੀਂਹ 1588 ਵਿੱਚ ਰੱਖੀ ਗਈ ਮੰਨੀ ਜਾਂਦੀ ਹੈ। ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਵਿੱਚ ਇਸ ਦਾ ਅਰਥ ਸਤਸੰਗ ਵੀ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ਹਰੀ ਦਾ ਮੰਦਰ ਮਨੁੱਖ ਦਾ ਸਰੀਰ ਹੈ।",
-    "en": "By the Shabdarth this is the Harimandir Sahib at Amritsar, which Guru Arjan Dev Ji built; its foundation is held to have been laid in 1588. The Faridkot Teeka takes it to mean the Satsang as well. By the Darpan the Lord's temple is the human body.",
+    "pa": "ਸ਼ਬਦਾਰਥ ਅਨੁਸਾਰ ਇਹ ਮੰਦਰ ਅੰਮ੍ਰਿਤਸਰ ਦਾ ਹਰਿਮੰਦਰ ਸਾਹਿਬ ਹੈ, ਜੋ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੇ ਬਣਵਾਇਆ; ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਇਸ ਦੀ ਨੀਂਹ ੧੫੮੮ ਵਿੱਚ ਰੱਖੀ ਗਈ। ਦਰਪਣ ਅਨੁਸਾਰ ਇਹ ਮਨੁੱਖ ਦਾ ਸਰੀਰ ਹੈ, ਜੋ ਨਾਮ ਜਪਣ ਲਈ ਬਣਿਆ ਹੈ। ਫ਼ਰੀਦਕੋਟ ਵਾਲਾ ਟੀਕਾ ਦੋਵੇਂ ਅਰਥ ਦਿੰਦਾ ਹੈ: ਹਰਿਮੰਦਰ ਅਤੇ ਸਤਸੰਗ।",
+    "en": "By the Shabdarth this temple is the Harimandir Sahib at Amritsar, which Guru Arjan Dev Ji built; its foundation is held to have been laid in 1588. By the Darpan it is the human body, made for repeating God's Name. The Faridkot Teeka gives both the Harimandir and the Satsang.",
     "facts": [
      {
       "fact": "the hymn is about the Harimandir Sahib at Amritsar",
       "type": "commentary",
       "source": "Shabdarth (SGPC 2009), vol. 3, Ang 781, the footnote to the hymn (ocr line 8767) and note 16",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the temple is the Satsang, or the visible Harimandir",
       "type": "commentary",
       "source": "Faridkot Teeka, Ang 781 (ਹਰਿ ਜਪੇ ਹਰਿ ਮੰਦਰੁ ਸਾਜਿਆ)",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "the temple is the human body",
+      "fact": "the temple is the human body, made by God for repeating the Name",
       "type": "commentary",
       "source": "Darpan, Ang 781 (ਅਰਥ, stanza 1)",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "Guru Arjan Dev Ji built the Harimandir; its foundation was laid in December 1588",
+      "fact": "Guru Arjan Dev Ji built the Harimandir; its foundation is held (the Encyclopaedia: by current tradition) to have been laid on 1 Magh 1645 Bikrami, December 1588",
       "type": "history",
       "source": "https://eos.learnpunjabi.org/HARIMANDAR%20.html ; https://sgpc.net/sri-harmandir-sahib-2/",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -163,32 +160,33 @@
   ],
   "783.1": [
    {
-    "pa": "ਸ਼ਬਦਾਰਥ ਅਨੁਸਾਰ ਇਹ ਨਗਰ ਅੰਮ੍ਰਿਤਸਰ ਹੈ, ਜੋ ਗੁਰੂ ਰਾਮਦਾਸ ਜੀ ਨੇ ਵਸਾਇਆ ਸੀ। ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਵਿੱਚ ਇਸ ਦਾ ਅਰਥ ਸਤਸੰਗ ਵੀ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ਇਹ ਮਨੁੱਖ ਦਾ ਸਰੀਰ ਹੈ, ਜਿਸ ਵਿੱਚ ਪ੍ਰਭੂ ਵੱਸਦਾ ਹੈ।",
-    "en": "By the Shabdarth this city is Amritsar, which Guru Ram Das Ji founded. The Faridkot Teeka takes it to mean the Satsang as well. By the Darpan it is the human body, in which God dwells.",
+    "pa": "ਸ਼ਬਦਾਰਥ ਅਨੁਸਾਰ ਇਹ ਨਗਰ ਅੰਮ੍ਰਿਤਸਰ ਹੈ, ਜੋ ਗੁਰੂ ਰਾਮਦਾਸ ਜੀ ਨੇ ਵਸਾਇਆ ਸੀ। ਦਰਪਣ ਅਨੁਸਾਰ ਇਹ ਮਨੁੱਖ ਦਾ ਸਰੀਰ ਹੈ, ਜਿਸ ਵਿੱਚ ਪ੍ਰਭੂ ਵੱਸਦਾ ਹੈ। ਫ਼ਰੀਦਕੋਟ ਵਾਲਾ ਟੀਕਾ ਦੋਵੇਂ ਅਰਥ ਦਿੰਦਾ ਹੈ: ਅੰਮ੍ਰਿਤਸਰ ਅਤੇ ਸਤਸੰਗ।",
+    "en": "By the Shabdarth this city is Amritsar, which Guru Ram Das Ji founded. By the Darpan it is the human body, in which God dwells. The Faridkot Teeka gives both Amritsar and the Satsang.",
     "facts": [
      {
       "fact": "the city is Amritsar, and the hymn was spoken at its settling",
       "type": "commentary",
       "source": "Shabdarth (SGPC 2009), vol. 3, Ang 783, note 1 and the footnote to the hymn",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the city is Amritsar or the Satsang",
       "type": "commentary",
       "source": "Faridkot Teeka, Ang 783 (ਘਰ ਮੰਦਰ ਹਟਨਾਲੇ; ਜਿਨਿ ਏਹੁ ਥਾਨੁ ਸੁਹਾਇਆ)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the city is the body, made ready for God to dwell in",
       "type": "commentary",
       "source": "Darpan, Ang 783 (ਨਗਰੁ—(ਸਰੀਰ-) ਸ਼ਹਰ)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Guru Ram Das Ji founded Amritsar",
       "type": "history",
-      "source": "https://en.wikipedia.org/wiki/Amritsar ; https://sgpc.net/sri-harmandir-sahib-2/",
-      "check": null
+      "source": "https://en.wikipedia.org/wiki/Amritsar ; https://sgpc.net/?p=599",
+      "check": "corrected",
+      "was": "the second source, sgpc.net/sri-harmandir-sahib-2, does not name the founder"
      }
     ]
    },
@@ -205,19 +203,19 @@
       "fact": "the hymn was spoken in thanks when the pool of Amritsar was ready",
       "type": "commentary",
       "source": "Shabdarth (SGPC 2009), vol. 3, Ang 783, the footnote to the hymn (ਇਹ ਸ਼ਬਦ ਸ੍ਰੀ ਅੰਮ੍ਰਿਤ-ਸਰੋਵਰ ਦੇ ਤਿਆਰ ਹੋਣ ਤੇ); the Faridkot Teeka, Ang 783, also ties it to the digging of the pool",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the pool is the heart of the Sants and the water the Name",
       "type": "commentary",
       "source": "Darpan, Ang 783 (ਤਾਲੁ—(ਸੰਤ ਜਨਾਂ ਦਾ ਹਿਰਦਾ-) ਤਾਲਾਬ)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Guru Ram Das Ji began the pool and Guru Arjan Dev Ji completed it",
       "type": "history",
-      "source": "https://eos.learnpunjabi.org/HARIMANDAR%20.html ; https://sgpc.net/?p=312",
-      "check": null
+      "source": "https://eos.learnpunjabi.org/HARIMANDAR%20.html ; https://sgpc.net/?p=312 ; https://sgpc.net/?p=599 (begun by Guru Ram Das Ji in 1577)",
+      "check": "confirmed"
      }
     ]
    }
@@ -238,50 +236,17 @@
     "key": "suha"
    }
   ],
-  "785.2": [
-   {
-    "key": "suha"
-   }
-  ],
-  "785.4": [
-   {
-    "key": "suha"
-   }
-  ],
-  "785.5": [
-   {
-    "key": "suha"
-   }
-  ],
   "786.2": [
-   {
-    "key": "suha"
-   }
-  ],
-  "786.3": [
    {
     "key": "suha"
    }
   ],
   "786.5": [
    {
-    "key": "suha"
-   },
-   {
     "key": "peke-sahure"
    }
   ],
-  "786.6": [
-   {
-    "key": "suha"
-   }
-  ],
   "786.8": [
-   {
-    "key": "suha"
-   }
-  ],
-  "787.1": [
    {
     "key": "suha"
    }
@@ -294,22 +259,7 @@
     ]
    }
   ],
-  "787.4": [
-   {
-    "key": "sati"
-   }
-  ],
-  "787.5": [
-   {
-    "key": "sati"
-   }
-  ],
   "788.4": [
-   {
-    "key": "paan"
-   }
-  ],
-  "788.5": [
    {
     "key": "paan"
    }
@@ -323,87 +273,89 @@
       "fact": "the pearls are the teeth and the jewels the eyes, whose enemy is old age",
       "type": "commentary",
       "source": "Darpan, Ang 788 (ਮੋਤੀ—ਭਾਵ, ਦੰਦ । ਰਤਨੁ—ਭਾਵ, ਅੱਖਾਂ)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "in old age the teeth fall out and the eyes lose their light",
       "type": "commentary",
       "source": "Faridkot Teeka, Ang 788 (its second reading of ਉਜਲ ਮੋਤੀ)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "789.2": [
    {
-    "pa": "ਦਰਪਣ ਅਨੁਸਾਰ ਸਰੀਰ ਨੂੰ ਸਾੜਨਾ ਸਰੀਰ ਦਾ ਮੋਹ ਮੁਕਾਉਣਾ ਹੈ; ਨੀਵਾਂ ਤਲਾਅ ਡਿੱਗਿਆ ਹੋਇਆ ਮਨ ਹੈ ਅਤੇ ਪਰਾਲੀ ਪਾਪ। ਤਲਾਅ ਵਿੱਚੋਂ ਘਾਹ-ਫੂਸ ਨਾਲੋ-ਨਾਲ ਨਾ ਕੱਢੀਏ ਤਾਂ ਪਿੱਛੋਂ ਸਾਫ਼ ਕਰਨਾ ਔਖਾ ਹੋ ਜਾਂਦਾ ਹੈ।",
-    "en": "By the Darpan, to burn the body is to end one's attachment to it; the low-lying pond is the fallen mind, and the straw is sins. If the straw and grass are not cleared from a pond as they fall, it is hard to clean it later.",
+    "pa": "ਦਰਪਣ ਅਨੁਸਾਰ ਸਰੀਰ ਨੂੰ ਸਾੜਨਾ ਸਰੀਰ ਦਾ ਮੋਹ ਮੁਕਾਉਣਾ ਹੈ; ਨੀਵਾਂ ਤਲਾਅ ਵਿਕਾਰਾਂ ਵਿੱਚ ਡਿੱਗਿਆ ਹੋਇਆ ਹਿਰਦਾ ਹੈ ਅਤੇ ਪਰਾਲੀ ਪਾਪ। ਤਲਾਅ ਵਿੱਚੋਂ ਘਾਹ-ਫੂਸ ਨਾਲੋ-ਨਾਲ ਨਾ ਕੱਢੀਏ ਤਾਂ ਪਿੱਛੋਂ ਸਾਫ਼ ਕਰਨਾ ਔਖਾ ਹੋ ਜਾਂਦਾ ਹੈ।",
+    "en": "By the Darpan, to burn the body is to end one's attachment to it; the low-lying pond is the heart fallen into vice, and the straw is sins. If the straw and grass are not cleared from a pond as they fall, it is hard to clean it later.",
     "facts": [
      {
       "fact": "to burn the body is to end attachment to it; the straw is sins, the low pond the fallen heart",
       "type": "commentary",
       "source": "Darpan, Ang 789 (ਤਨੁ, ਪਰਾਲਿ, ਨਿਵੰਧੈ ਤਾਲਿ)",
-      "check": null
+      "check": "corrected",
+      "was": "the footnote said the fallen mind; the Darpan says the heart (ਹਿਰਦਾ)"
      },
      {
       "fact": "grass and straw gather in a pond, and if not taken out as they fall the cleaning is hard later",
       "type": "commentary",
       "source": "Shabdarth (SGPC 1936-41), Ang 789, note 7",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "789.5": [
    {
-    "pa": "ਇਹ ਤਸਵੀਰ ਉਸ ਨੌਕਰ ਦੀ ਹੈ ਜੋ ਕਮਾਈ ਦੀ ਥੈਲੀ ਲਿਆ ਕੇ ਮਾਲਕ ਅੱਗੇ ਰੱਖਦਾ ਹੈ, ਅਤੇ ਖੋਟੇ-ਖਰੇ ਰੁਪਏ ਪਰਖੇ ਜਾਂਦੇ ਹਨ। ਦਰਪਣ ਅਨੁਸਾਰ ਥੈਲੀ ਬੰਦੇ ਦੇ ਕੀਤੇ ਕੰਮ ਹਨ, ਚੰਗੇ ਵੀ ਤੇ ਮੰਦੇ ਵੀ।",
-    "en": "The picture is of a servant who brings in the bag of money he has earned and sets it before his master, where the false coins are sorted from the good. By the Darpan the bag is a person's deeds, good and bad.",
+    "pa": "ਦਰਪਣ ਅਨੁਸਾਰ ਥੈਲੀ ਬੰਦੇ ਦੇ ਚੰਗੇ-ਮੰਦੇ ਕੰਮ ਹਨ: ਜਿਵੇਂ ਨੌਕਰ ਆਪਣੀ ਕਮਾਈ ਮਾਲਕ ਅੱਗੇ ਲਿਆ ਰੱਖਦਾ ਹੈ ਅਤੇ ਖੋਟੇ-ਖਰੇ ਰੁਪਏ ਪਰਖੇ ਜਾਂਦੇ ਹਨ। ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਥੈਲੀ ਚੰਗੇ ਅਤੇ ਪਾਪੀ ਬੰਦੇ ਆਪ ਹਨ, ਜੋ ਧਰਮਰਾਜ ਦੀ ਕਚਹਿਰੀ ਵਿੱਚ ਲਿਆਂਦੇ ਜਾਂਦੇ ਹਨ।",
+    "en": "By the Darpan the bag is a person's deeds, good and bad: as a servant brings his earnings in to his master and the false coins are sorted from the good. By the Faridkot Teeka the bag is the good people and the sinners themselves, brought into Dharam Raj's court.",
     "facts": [
      {
       "fact": "a master's servant brings in the bag of rupees, and the false and good ones are tested before the master; the bag is the store of one's deeds, good and bad",
       "type": "commentary",
       "source": "Darpan, Ang 789 (ਬਦਰਾ, and the meaning)",
-      "check": null
+      "check": "corrected",
+      "was": "only the Darpan's reading was given, where the Faridkot Teeka reads the bag otherwise"
+     },
+     {
+      "fact": "the bag is the good and the sinful souls, whom the messengers of Jam bring into Dharam Raj's court",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 789 (ਬਦਰਾ ਮਾਲ ਕਾ)",
+      "check": "confirmed"
      }
     ]
    }
   ],
   "789.6": [
    {
-    "pa": "ਤੂੰਬੜੀ: ਕੱਦੂ ਵਰਗਾ ਕੌੜਾ ਫਲ, ਜਿਸ ਨੂੰ ਸੁਕਾ ਕੇ ਸਾਧੂ ਪਾਣੀ ਦਾ ਭਾਂਡਾ ਬਣਾਉਂਦੇ ਸਨ। ਬਾਹਰੋਂ ਜਿੰਨਾ ਮਰਜ਼ੀ ਧੋਵੋ, ਅੰਦਰਲੀ ਕੁੜੱਤਣ ਨਹੀਂ ਜਾਂਦੀ। ਤਨ ਦੇ ਚੋਰ ਕਾਮ, ਕ੍ਰੋਧ ਵਰਗੇ ਵਿਕਾਰ ਹਨ।",
-    "en": "The gourd (toombri): a bitter fruit of the pumpkin kind, which holy men dried and made into a water pot. However much it is washed outside, the bitterness inside does not go. The thieves in the body are lust, anger and the other vices.",
+    "pa": "ਤੂੰਬੜੀ: ਕੱਦੂ ਵਰਗਾ ਕੌੜਾ ਫਲ। ਜ਼ਹਿਰ ਇਸ ਦੇ ਅੰਦਰਲੀ ਕੁੜੱਤਣ ਹੈ, ਜੋ ਬਾਹਰੋਂ ਧੋਤਿਆਂ ਨਹੀਂ ਜਾਂਦੀ। ਤਨ ਦੇ ਚੋਰ ਕਾਮ ਅਤੇ ਦੂਜੇ ਵਿਕਾਰ ਹਨ।",
+    "en": "The gourd (toombri): a bitter fruit of the pumpkin kind. The poison is the bitterness inside it, which no washing of the outside takes away. The thieves in the body are lust and the other vices.",
     "facts": [
      {
       "fact": "the poison inside the gourd is its bitterness, which washing the outside leaves there",
       "type": "commentary",
-      "source": "Darpan, Ang 789 (ਵਿਸੁ … ਕੌੜੱਤਣ) and Ang 656 (ਲਉਕੀ—ਤੂੰਬੀ); Faridkot Teeka, Ang 789",
-      "check": null
+      "source": "Darpan, Ang 789 (ਵਿਸੁ … ਕੌੜੱਤਣ); Faridkot Teeka, Ang 789 (ਤੂੰਬੀ … ਕਉੜਤਣ)",
+      "check": "confirmed"
      },
      {
       "fact": "the thieves are lust and the other vices",
       "type": "commentary",
       "source": "Darpan, Ang 789 (ਚੋਰ—ਕਾਮਾਦਿਕ ਚੋਰ)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the toombi is the fruit of a kaddu (pumpkin, gourd)",
       "type": "commentary",
-      "source": "Shabdarth (SGPC 1936-41), ocr line 174805 (ਤੂੰਬੀ (ਕੱਦੂ ਦਾ ਫਲ))",
-      "check": null
-     },
-     {
-      "fact": "ascetics used a gourd vessel, the tumari; the water pot (kamandal) was made of a dry gourd",
-      "type": "history",
-      "source": "https://vishvasa.github.io/AgamaH/AryaH/hinduism/sAmya-vaiShamye/articles/lochtefeld_hinduism-encyclopedia/entries/T/Tumari ; https://en.wikipedia.org/wiki/Kamandal",
-      "check": null
+      "source": "Shabdarth (SGPC 1936-41), note 12 to the verse at ocr line 174805 (ਤੂੰਬੀ, ਕੱਦੂ ਦਾ ਫਲ)",
+      "check": "confirmed"
      }
     ]
    }
   ],
   "789.8": [
    {
-    "pa": "ਦੋ ਦੀਵੇ ਸੂਰਜ ਅਤੇ ਚੰਦ ਹਨ; ਚੌਦਾਂ ਬਜ਼ਾਰ ਚੌਦਾਂ ਲੋਕ ਹਨ।",
-    "en": "The two lamps are the sun and the moon; the fourteen markets are the fourteen worlds.",
+    "pa": "ਦੋ ਦੀਵੇ ਸੂਰਜ ਅਤੇ ਚੰਦ ਹਨ। ਚੌਦਾਂ ਬਜ਼ਾਰ ਪੁਰਾਣਾਂ ਦੇ ਚੌਦਾਂ ਲੋਕ ਹਨ, ਸੱਤ ਉੱਪਰ ਅਤੇ ਸੱਤ ਹੇਠਾਂ; ਭਾਵ ਸਾਰੀ ਸ੍ਰਿਸ਼ਟੀ।",
+    "en": "The two lamps are the sun and the moon. The fourteen markets are the fourteen worlds of the Puranas, seven above and seven below; that is, the whole creation.",
     "from": [
      0
     ],
@@ -412,12 +364,15 @@
       "fact": "the two lamps are the sun and the moon, the fourteen markets the fourteen worlds",
       "type": "commentary",
       "source": "Darpan, Ang 789 (ਦੁਇ … ਚਉਦਹ); Faridkot Teeka, Ang 789",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "the fourteen worlds are seven above and seven below, that is, the whole creation",
+      "type": "commentary",
+      "source": "bhagavata-purana 2.5.36, 2.5.38-2.5.41, 2.7.30; Darpan, Ang 1062-1063 (ਚਉਦਹ ਭਵਨ—ਚੌਦਾਂ ਲੋਕ, ਸਾਰਾ ਜਗਤ)",
+      "check": "confirmed"
      }
     ]
-   },
-   {
-    "key": "fourteen-worlds"
    }
   ]
  },
@@ -445,7 +400,17 @@
    }
   ]
  },
- "meaning_fixes": [],
+ "meaning_fixes": [
+  {
+   "id": "788.7",
+   "lang": "en",
+   "line": 4,
+   "now": "Mind and body become stainless and most beautiful when Krishna, Murari, is met.",
+   "new": "Mind and body become stainless and most beautiful when Krishna, Murari (the Lord), is met.",
+   "why": "the Punjabi meaning has (ਪ੍ਰਭੂ) and the Darpan glosses the name as God; bare, the English reads as meeting the Krishna of the Puranas. Proposed by the checker",
+   "check": "confirmed"
+  }
+ ],
  "new_shared": {},
- "checked": false
+ "checked": true
 }

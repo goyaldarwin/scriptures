@@ -2,8 +2,8 @@
  "notes": {
   "790.2": [
    {
-    "pa": "ਇਹ ਮੰਗਣ ਦੇ ਵੱਖ ਵੱਖ ਢੰਗ ਹਨ: ਮੁੱਲਾਂ ਬਾਂਗ ਦਿੰਦਾ ਹੈ (ਨਮਾਜ਼ ਲਈ ਸੱਦਦਾ ਹੈ), ਫ਼ਕੀਰ ਬੁਰਗੂ (ਸਿੰਗ ਜਾਂ ਤੂਤੀ) ਵਜਾਉਂਦਾ ਹੈ, ਜੋਗੀ ਸਿੰਙੀ (ਛੋਟਾ ਸਿੰਗ) ਵਜਾਉਂਦਾ ਹੈ, ਅਤੇ ਮਿਰਾਸੀ ਕਲਾਣ (ਦਾਤੇ ਦੀ ਸਿਫ਼ਤ ਦਾ ਗੀਤ) ਗਾਉਂਦਾ ਹੈ।",
-    "en": "These are different ways of asking for alms: the mullah gives the call to prayer, the faqir blows a horn or pipe (burgoo), the yogi his small horn (singi), and the minstrel (mirasi) sings a giver's praises (kalaan).",
+    "pa": "ਦਰਪਣ ਅਨੁਸਾਰ ਇਹ ਲੋਕਾਂ ਦੇ ਦਰ ਤੋਂ ਮੰਗਣ ਦੇ ਢੰਗ ਹਨ: ਮੁੱਲਾਂ ਬਾਂਗ ਦਿੰਦਾ ਹੈ (ਨਮਾਜ਼ ਲਈ ਸੱਦਦਾ ਹੈ), ਫ਼ਕੀਰ ਬੁਰਗੂ (ਸਿੰਗ ਜਾਂ ਤੂਤੀ) ਵਜਾਉਂਦਾ ਹੈ, ਜੋਗੀ ਸਿੰਙੀ (ਛੋਟਾ ਸਿੰਗ) ਵਜਾਉਂਦਾ ਹੈ, ਅਤੇ ਮਿਰਾਸੀ ਕਲਾਣ (ਦਾਤੇ ਦੀ ਸਿਫ਼ਤ ਦਾ ਗੀਤ) ਗਾਉਂਦਾ ਹੈ।",
+    "en": "By the Darpan these are ways of asking for alms at people's doors: the mullah gives the call to prayer, the faqir blows a horn or pipe (burgoo), the yogi his small horn (singi), and the minstrel (mirasi) sings a giver's praises (kalaan).",
     "from": [
      0
     ],
@@ -12,19 +12,20 @@
       "fact": "the mullah's call, the faqir's burgoo, the yogi's singi and the mirasi's kalaan are ways of begging at people's doors",
       "type": "commentary",
       "source": "Darpan, Ang 790",
-      "check": null
+      "check": "corrected",
+      "was": "the reading was given as plain fact; it is the Darpan's (the Faridkot Teeka takes burgoo as the qazi, and the kalaan as the bards' praise of kings' forefathers)"
      },
      {
       "fact": "the burgoo is a horn that Muslim faqirs blow, or a pipe (tooti)",
       "type": "commentary",
       "source": "Darpan, Ang 790 (tooti) and Ang 1084 (a horn)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "kalaan is praise",
       "type": "commentary",
       "source": "Darpan, Ang 148 (ਕਲਾਣਿ) and Ang 962 (ਕਲਾਣੇ)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -59,13 +60,13 @@
       "fact": "the crow is shooed in waiting for the husband",
       "type": "commentary",
       "source": "Darpan, Ang 792",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the crow's flying off is taken as a sign that the husband is coming",
       "type": "commentary",
       "source": "Darpan, Ang 337 (ਨੋਟ)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -82,13 +83,13 @@
       "fact": "amal is the time of service in a post; here the time of life, for which the account must be given",
       "type": "commentary",
       "source": "Darpan, Ang 792",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "an amil was a collector of the revenue",
       "type": "language",
-      "source": "platts, ʻāmil",
-      "check": null
+      "source": "platts, `āmil (s.m., a collector of revenues; an official)",
+      "check": "confirmed"
      }
     ]
    },
@@ -111,7 +112,7 @@
       "fact": "the hymn is to be sung in Suhi and Lalit blended",
       "type": "commentary",
       "source": "Darpan, Ang 793, note on the heading",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -134,19 +135,19 @@
       "fact": "the patwari makes up the tax accounts; here he is Dharam Raj, who keeps the account of deeds",
       "type": "commentary",
       "source": "Darpan, Ang 793",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the patwari kept a village's land revenue records in Sultanate and Mughal times",
       "type": "history",
       "source": "https://en.banglapedia.org/index.php/Patwari ; Darpan, Ang 793",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the body is held to have seventy-two main channels",
       "type": "commentary",
-      "source": "Darpan, Ang 477 (ਬਟੂਆ ਏਕੁ ਬਹਤਰਿ ਆਧਾਰੀ); Santhya, pothi 6, on the same line",
-      "check": null
+      "source": "Darpan, Ang 477 (ਬਟੂਆ ਏਕੁ ਬਹਤਰਿ ਆਧਾਰੀ) and Ang 793 (ਬਹਤਰਿ ਘਰ: the body of seventy-two chambers); Santhya, pothi 6, on the line of Ang 477",
+      "check": "confirmed"
      }
     ]
    }
@@ -163,13 +164,13 @@
       "fact": "a bridge over hell-fire, thin as a hair, that everyone must cross",
       "type": "commentary",
       "source": "Darpan, Ang 793",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the crossing is in the hereafter, on the Day of Resurrection",
       "type": "tradition",
       "source": "https://en.wikipedia.org/wiki/As-Sir%C4%81t",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -183,13 +184,14 @@
       "fact": "the lines tell what the family says and does when the person has died",
       "type": "commentary",
       "source": "Darpan, Ang 794",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the dead body is called a ghost (pret, bhoot) and taken out of the house",
       "type": "commentary",
-      "source": "Darpan, Ang 134 and Ang 634 (ਪ੍ਰੇਤ); Ang 794 (ਭੂਤੁ: dead)",
-      "check": null
+      "source": "Darpan, Ang 134 (ਪ੍ਰੇਤ: the body is called unclean and taken out quickly); Guru Granth Sahib, Ang 634 (ਪ੍ਰੇਤ ਪ੍ਰੇਤ ਕਰਿ ਭਾਗੀ); Faridkot Teeka, Ang 794 (the wife flees from the body in fear, saying ghost)",
+      "check": "corrected",
+      "was": "Darpan, Ang 794 was given for the calling of the body a ghost: it glosses ਭੂਤੁ only as 'dead, passed away'"
      }
     ]
    }
@@ -210,14 +212,15 @@
      {
       "fact": "miyan is a respectful address: sir, good man, master",
       "type": "language",
-      "source": "platts, miyāṅ",
-      "check": null
+      "source": "platts, miyāṅ (an address of respect: Sir, good man, master)",
+      "check": "confirmed"
      },
      {
-      "fact": "Mian is a minor chief, and to call a great king Mian does him no honour",
+      "fact": "to call a great king Mian does him no honour; Mian can also mean a minor chief",
       "type": "commentary",
-      "source": "Faridkot Teeka, Ang 795; Darpan, Ang 795",
-      "check": null
+      "source": "Faridkot Teeka, Ang 795 (both); Darpan, Ang 795 (the first)",
+      "check": "corrected",
+      "was": "the fact joined two readings: 'a minor chief' is the Teeka's second reading of the line"
      }
     ]
    },
@@ -229,7 +232,7 @@
       "fact": "a strange dog is attacked by the village's dogs and barks to save itself; the dogs are lust and the other vices, the bark a plea at God's door",
       "type": "commentary",
       "source": "Darpan, Ang 795, note on pada 4",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -251,10 +254,11 @@
     ],
     "facts": [
      {
-      "fact": "liv is the mind turned to God, dhaat Maya or the mind turned to Maya",
+      "fact": "liv is the mind turned to God; dhaat is Maya, the mind turned to Maya, its running about",
       "type": "commentary",
-      "source": "Faridkot Teeka, Ang 797 and Ang 87 (ਲਿਵ ਧਾਤੁ ਦੁਇ ਰਾਹ ਹੈ); Darpan, Ang 797 (ਧਾਤੁ: Maya)",
-      "check": null
+      "source": "Faridkot Teeka, Ang 87 (ਲਿਵ ਧਾਤੁ ਦੁਇ ਰਾਹ ਹੈ) and Ang 797; Darpan, Ang 797 (ਧਾਤੁ: Maya), and on ਧਾਤੁ as running, wandering (darpan.txt lines 19752, 68738)",
+      "check": "corrected",
+      "was": "no source was given for the running after Maya"
      }
     ]
    }
@@ -264,29 +268,6 @@
     "key": "four-ages",
     "from": [
      0
-    ]
-   }
-  ],
-  "798.1": [
-   {
-    "pa": "ਬਿਲਾਵਲ ਇਸ ਰਾਗ ਦਾ ਨਾਂ ਵੀ ਹੈ, ਅਤੇ ਇਸ ਸ਼ਬਦ ਦਾ ਮਤਲਬ ਖ਼ੁਸ਼ੀ ਵੀ ਹੈ।",
-    "en": "Bilaval is the name of this raag, and the word also means gladness.",
-    "from": [
-     0
-    ],
-    "facts": [
-     {
-      "fact": "bilaval means gladness, joy",
-      "type": "commentary",
-      "source": "Darpan, Ang 150 (ਬਿਲਾਵਲੁ: ਖ਼ੁਸ਼ੀ, ਚਾਉ); Faridkot Teeka, Ang 798 (ਆਨੰਦ)",
-      "check": null
-     },
-     {
-      "fact": "Bilaval is the name of a raag",
-      "type": "language",
-      "source": "platts, bilāwal",
-      "check": null
-     }
     ]
    }
   ],
@@ -358,13 +339,13 @@
       "fact": "Yaanariye names the Tilang hymn on Ang 722 in whose ghar this one is to be sung",
       "type": "commentary",
       "source": "Darpan, Ang 802, note on the heading",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "ianariye: O simple, foolish one (a woman)",
       "type": "commentary",
       "source": "Darpan, Ang 722",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -408,22 +389,28 @@
   ],
   "807.4": [
    {
-    "pa": "ਦਰਪਣ ਅਨੁਸਾਰ ਇਹ ਘਰ ਗੁਰੂ ਦਾ ਘਰ, ਭਾਵ ਸਾਧ ਸੰਗਤ, ਹਨ। ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੇ ਇਹ ਸ਼ਬਦ ਉਦੋਂ ਉਚਾਰਿਆ ਜਦੋਂ ਉਹ ਵਡਾਲੀ ਪਿੰਡ ਵਿੱਚ ਕੁਝ ਸਾਲ ਰਹਿ ਕੇ ਅੰਮ੍ਰਿਤਸਰ ਆਪਣੇ ਘਰ ਮੁੜੇ।",
-    "en": "By the Darpan these homes are the Guru's house, that is, the Saadh Sangat. By the Faridkot Teeka, Guru Arjan Dev Ji spoke this shabad when he came back to his home in Amritsar after some years in the village of Wadali.",
+    "pa": "ਦਰਪਣ ਅਨੁਸਾਰ ਇਹ ਘਰ ਗੁਰੂ ਦਾ ਘਰ, ਭਾਵ ਸਾਧ ਸੰਗਤ, ਹਨ। ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਇਹ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦਾ ਆਪਣਾ ਘਰ ਹੈ: ਇਹ ਸ਼ਬਦ ਉਹਨਾਂ ਨੇ ਉਦੋਂ ਉਚਾਰਿਆ ਜਦੋਂ ਉਹ ਵਡਾਲੀ ਪਿੰਡ ਵਿੱਚ ਤਿੰਨ ਸਾਲ ਰਹਿ ਕੇ ਅੰਮ੍ਰਿਤਸਰ ਮੁੜੇ।",
+    "en": "By the Darpan these homes are the Guru's house, that is, the Saadh Sangat. By the Faridkot Teeka they are Guru Arjan Dev Ji's own home: he spoke this shabad when he came back to Amritsar after three years in the village of Wadali.",
     "facts": [
      {
       "fact": "the homes are the Guru's house, the Sadh Sangat",
       "type": "commentary",
       "source": "Darpan, Ang 807",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "the shabad was spoken on the Guru's return to Amritsar after three years at Wadali",
+      "fact": "the homes are the Guru's own ('our home'); the shabad was spoken on his return to Amritsar after three years at Wadali",
       "type": "commentary",
-      "source": "Faridkot Teeka, Ang 807",
-      "check": null
+      "source": "Faridkot Teeka, Ang 807, before and on the shabad",
+      "check": "corrected",
+      "was": "'some years' (the Teeka says three), and the Teeka's reading of the homes was not stated"
      }
     ]
+   }
+  ],
+  "807.5": [
+   {
+    "key": "hargobind-recovery"
    }
   ],
   "809.3": [
@@ -440,12 +427,9 @@
       "fact": "worm, cat and straw are humility; elephant and lion are pride",
       "type": "commentary",
       "source": "Darpan, Ang 809",
-      "check": null
+      "check": "confirmed"
      }
     ]
-   },
-   {
-    "key": "sumer"
    }
   ],
   "811.2": [
@@ -462,7 +446,14 @@
    }
   ]
  },
- "dropped": {},
+ "dropped": {
+  "798.1": [
+   {
+    "from": 0,
+    "why": "the meaning gives the sense, 'Bilaval (gladness)', and the heading names the raag"
+   }
+  ]
+ },
  "meaning_fixes": [
   {
    "id": "794.3",
@@ -471,7 +462,7 @@
    "now": "the swan will leave in two minds, and this body will become a heap (of dust).",
    "new": "the swan (the soul) will leave in two minds, and this body will become a heap (of dust).",
    "why": "the swan is the soul (Darpan, Ang 794), as our meaning of 792.4 says; without it the line is lost on a reader",
-   "check": null
+   "check": "confirmed"
   },
   {
    "id": "794.3",
@@ -480,9 +471,9 @@
    "now": "ਹੰਸ ਦੁਚਿੱਤਾ ਹੋ ਕੇ ਤੁਰੇਗਾ, ਅਤੇ ਇਹ ਸਰੀਰ (ਮਿੱਟੀ ਦੀ) ਢੇਰੀ ਹੋ ਜਾਏਗਾ।",
    "new": "ਹੰਸ (ਜੀਵਾਤਮਾ) ਦੁਚਿੱਤਾ ਹੋ ਕੇ ਤੁਰੇਗਾ, ਅਤੇ ਇਹ ਸਰੀਰ (ਮਿੱਟੀ ਦੀ) ਢੇਰੀ ਹੋ ਜਾਏਗਾ।",
    "why": "as the English; the same gloss as 792.4",
-   "check": null
+   "check": "confirmed"
   }
  ],
  "new_shared": {},
- "checked": false
+ "checked": true
 }
