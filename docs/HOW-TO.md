@@ -81,7 +81,7 @@ The footnotes are written and corrected in `tools/works/guru-granth-sahib/footno
 
 1. `python3 tools/meanings/footnotes.py status` lists the batches to do; `work NN /home/claude/fnwork/NN.txt` writes one out.
 2. One agent writes a batch (`tools/meanings/briefs/footnote-writer.md`); another, which did not write it, opens every source and checks it (`footnote-checker.md`). Up to ten batches side by side: each agent writes its own `NN.json` only.
-3. Once a round of batches is written, the session moves their `new_shared` notes to `shared.json` (one key for one thing), before they are checked, and one agent checks those notes while others check the batches. Then it runs `apply NN ...`, then `python3 tools/works/export.py guru-granth-sahib asa-di-vaar`, and commits after each round.
+3. Once a round of batches is written, the session moves their `new_shared` notes to `shared.json` (one key for one thing), before they are checked, and one agent checks those notes while others check the batches. Then it runs `apply NN ...`, then `python3 tools/works/export.py guru-granth-sahib anand-sahib asa-di-vaar barah-maha-majh bavan-akhri kirtan-sohila lavan salok-mahala-9 shabad-hazare sidh-gosht` (the Granth and every bani that takes its verses, and so its footnotes, from it), and commits after each round.
 
 **To correct a footnote:** `python3 tools/meanings/footnotes.py find <word>` shows where it is written; change it there (a shared one once, for every shabad that uses it), with its fact and source, then `apply` the batch (`apply all` for a shared one) and export.
 

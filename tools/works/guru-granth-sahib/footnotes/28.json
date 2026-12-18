@@ -16,12 +16,6 @@
     "from": [
      0
     ]
-   },
-   {
-    "key": "nine-treasures",
-    "from": [
-     0
-    ]
    }
   ],
   "618.3": [
@@ -35,14 +29,21 @@
     "from": [
      0
     ]
+   },
+   {
+    "pa": "ਦਰਪਣ ਇਸ ਸ਼ਬਦ ਨੂੰ ਹਰ ਉਸ ਬੰਦੇ ਬਾਰੇ ਮੰਨਦਾ ਹੈ ਜੋ ਗੁਰੂ ਦੀ ਸ਼ਰਨ ਆਉਂਦਾ ਹੈ: ਤਾਪ ਉਸ ਦੇ ਦੁੱਖ ਹਨ, ਅਤੇ ਗੁਰੂ ਉਸ ਨੂੰ ਇਉਂ ਬਚਾਉਂਦਾ ਹੈ ਜਿਵੇਂ ਪਿਉ ਆਪਣੇ ਪੁੱਤਰ ਨੂੰ।",
+    "en": "The Darpan takes the shabad to be about anyone who comes to the Guru's refuge: the fever is that person's suffering, and the Guru saves him as a father saves his son.",
+    "facts": [
+     {
+      "fact": "the child is whoever comes to the Guru's refuge, saved as a father protects his son, and the fever is suffering",
+      "type": "commentary",
+      "source": "Darpan, Ang 619 (the meaning of stanza 1, ਤਾਪ (ਦੁੱਖ-ਕਲੇਸ਼))",
+      "check": "confirmed"
+     }
+    ]
    }
   ],
   "620.2": [
-   {
-    "key": "hargobind-recovery"
-   }
-  ],
-  "620.3": [
    {
     "key": "hargobind-recovery"
    }
@@ -59,20 +60,21 @@
   ],
   "621.2": [
    {
-    "pa": "ਦਰਪਣ ਅਨੁਸਾਰ ਇਹ ਝਗੜਾ ਕਾਮ, ਕ੍ਰੋਧ ਵਰਗੇ ਵਿਕਾਰਾਂ ਨਾਲ ਹੈ, ਜੋ ਬੰਦੇ ਨੂੰ ਡਰਾਉਂਦੇ ਹਨ। ਮਿਸਾਲ ਇਹ ਹੈ ਕਿ ਕੋਈ ਆਪਣੀ ਸ਼ਿਕਾਇਤ ਲੈ ਕੇ ਪਹਿਲਾਂ ਪਿੰਡ ਦੇ ਪੈਂਚਾਂ ਕੋਲ ਜਾਂਦਾ ਹੈ, ਫਿਰ ਸਰਦਾਰਾਂ ਕੋਲ, ਫਿਰ ਸਰਕਾਰੀ ਹਾਕਮਾਂ ਕੋਲ; ਫ਼ੈਸਲਾ ਰਾਜਾ ਹੀ ਕਰਦਾ ਹੈ।",
-    "en": "By the Darpan, the dispute is with lust, anger and the other vices, which keep a person in fear. The picture is of someone who takes his complaint to the village headmen, then to the chiefs, then to the government officers, and only the king settles it.",
+    "pa": "ਦਰਪਣ ਅਨੁਸਾਰ ਇਹ ਸ਼ਿਕਾਇਤ ਕਾਮ, ਕ੍ਰੋਧ ਵਰਗੇ ਵਿਕਾਰਾਂ ਦੀ ਹੈ, ਜੋ ਬੰਦੇ ਨੂੰ ਡਰਾਈ ਰੱਖਦੇ ਹਨ। ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਪੈਂਚ ਪੰਡਤ ਹਨ, ਸਰਦਾਰ ਜੋਤਸ਼ੀ ਅਤੇ ਉਮਰਾਵ ਦੇਵਤੇ: ਇਹਨਾਂ ਵਿੱਚੋਂ ਕੋਈ ਉਸ ਦਾ ਸ਼ੱਕ ਦੂਰ ਨਾ ਕਰ ਸਕਿਆ।",
+    "en": "The Darpan takes the complaint to be against lust, anger and the other vices, which keep a person in fear. The Faridkot Teeka takes the headmen as pandits, the chiefs as astrologers and the nobles as gods: none of them could end his doubt.",
     "facts": [
      {
       "fact": "the dispute and the fear come from the enemies lust and the rest",
       "type": "commentary",
       "source": "Darpan, Ang 621 (ਮਿਲਿ ਪੰਚਹੁ; ਸਹਸਾ, ਪੂਕਾਰਾ and the meaning of stanza 1)",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "panch are the headmen of the town, sikdar the chiefs, umrao the government officers, and the King is God",
+      "fact": "the headmen are pandits, the chiefs astrologers and the nobles gods, who could not remove the seeker's doubt",
       "type": "commentary",
-      "source": "Darpan, Ang 621 (the word meanings of stanza 1)",
-      "check": null
+      "source": "Faridkot Teeka, Ang 621 (under ਮਿਲਿ ਪੰਚਹੁ, ਸਿਕਦਾਰਹੁ and ਉਮਰਾਵਹੁ)",
+      "check": "corrected",
+      "was": "only the Darpan's reading was given, and the note retold the village-to-king picture, which the meaning already shows"
      }
     ]
    },
@@ -88,11 +90,6 @@
   "622.2": [
    {
     "key": "unstruck-sound"
-   }
-  ],
-  "622.3": [
-   {
-    "key": "hargobind-recovery"
    }
   ],
   "623.1": [
@@ -124,20 +121,21 @@
   ],
   "625.2": [
    {
-    "pa": "ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਇਹ ਅੰਮ੍ਰਿਤਸਰ ਦਾ ਸਰੋਵਰ ਹੈ, ਅਤੇ ਮਾਇਆ ਉਹ ਧਨ ਹੈ ਜੋ ਬਿਨਾਂ ਮੁੱਕਿਆਂ ਆਉਂਦਾ ਰਿਹਾ। ਦਰਪਣ ਵਿੱਚ ਤਾਲੁ ਦਾ ਅਰਥ ਤਾਲਾ ਹੈ: ਤਾਲੇ ਅੰਦਰ ਲੁਕਿਆ ਨਾਮ ਦਾ ਖ਼ਜ਼ਾਨਾ, ਜੋ ਗੁਰੂ ਤੋਂ ਮਿਲਦਾ ਹੈ।",
-    "en": "By the Faridkot Teeka this is the pool at Amritsar, and Maya is the wealth that kept coming in and did not run short. The Darpan reads the word taal as a lock: the hidden treasure of the Name, which the Guru gives.",
+    "pa": "ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਤੇ ਸ਼ਬਦਾਰਥ ਅਨੁਸਾਰ ਇਹ ਅੰਮ੍ਰਿਤਸਰ ਦਾ ਸਰੋਵਰ ਹੈ, ਅਤੇ ਮਾਇਆ ਉਹ ਧਨ ਹੈ ਜੋ ਆਉਂਦਾ ਰਿਹਾ ਅਤੇ ਮੁੱਕਿਆ ਨਹੀਂ। ਦਰਪਣ ਵਿੱਚ ਤਾਲੁ ਦਾ ਅਰਥ ਤਾਲਾ (ਜੰਦਰਾ) ਹੈ: ਨਾਮ ਦਾ ਲੁਕਿਆ ਹੋਇਆ ਖ਼ਜ਼ਾਨਾ, ਜੋ ਬੰਦੇ ਨੂੰ ਗੁਰੂ ਰਾਹੀਂ ਮਿਲਦਾ ਹੈ।",
+    "en": "By the Faridkot Teeka and the Shabdarth this is the pool at Amritsar, and Maya is the wealth that kept coming in and did not run short. The Darpan reads the word taal as a lock: the hidden treasure of the Name, which a person receives through the Guru.",
     "facts": [
      {
       "fact": "taal is the pool of Amritsar, and wealth came from all sides without running out",
       "type": "commentary",
-      "source": "Faridkot Teeka, Ang 625 (ਕਰਤੈ ਪੁਰਖਿ ਤਾਲੁ ਦਿਵਾਇਆ … ਤੋਟਿ ਨ ਕਤਹੂ ਆਵੈ)",
-      "check": null
+      "source": "Faridkot Teeka, Ang 625 (ਕਰਤੈ ਪੁਰਖਿ ਤਾਲੁ ਦਿਵਾਇਆ … ਤੋਟਿ ਨ ਕਤਹੂ ਆਵੈ); Shabdarth (SGPC 2009), vol. 2, Ang 625, note 19 (a pool, and wealth without end)",
+      "check": "corrected",
+      "was": "the pool was given as the Faridkot Teeka's reading alone; the Shabdarth has it too"
      },
      {
       "fact": "taal is a lock, the hidden treasure of the Name, given through the Guru",
       "type": "commentary",
       "source": "Darpan, Ang 625 (ਤਾਲੁ—ਤਾਲਾ, ਜੰਦ੍ਰਾ)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -172,13 +170,13 @@
       "fact": "Sitala is smallpox, and the goddess held to send it",
       "type": "language",
       "source": "Platts, सीतला",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the shabad was spoken when Hargobind recovered from smallpox",
       "type": "tradition",
       "source": "Faridkot Teeka, Ang 627 (before ਸਦਾ ਸਦਾ ਹਰਿ ਜਾਪੇ); Shabdarth (SGPC 2009), vol. 2, Ang 627 (note); Darpan, Ang 627 names the child Hargobind",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -186,23 +184,6 @@
   "628.2": [
    {
     "key": "thagauri"
-   }
-  ],
-  "628.3": [
-   {
-    "pa": "ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ, ਜਦੋਂ ਸੁਲਹੀ ਖ਼ਾਨ ਚੜ੍ਹਾਈ ਕਰ ਕੇ ਆ ਰਿਹਾ ਸੀ, ਸਿੱਖਾਂ ਨੇ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੂੰ ਕਿਹਾ ਕਿ ਤੁਸੀਂ ਵੀ ਹਥਿਆਰ ਅਤੇ ਧਨ ਕੋਲ ਰੱਖੋ। ਗੁਰੂ ਜੀ ਨੇ ਇਸ ਸ਼ਬਦ ਨਾਲ ਜਵਾਬ ਦਿੱਤਾ।",
-    "en": "By the Faridkot Teeka, when Sulhi Khan was coming to attack, the Sikhs asked Guru Arjan Dev Ji to keep weapons and money by him too. This shabad was his answer.",
-    "facts": [
-     {
-      "fact": "the Sikhs asked the Guru to keep weapons and wealth when Sulhi was coming, and he answered with this shabad",
-      "type": "tradition",
-      "source": "Faridkot Teeka, Ang 628 (the introduction before ਗਰੀਬੀ ਗਦਾ ਹਮਾਰੀ)",
-      "check": null
-     }
-    ]
-   },
-   {
-    "key": "sulhi-khan"
    }
   ],
   "628.5": [
@@ -268,25 +249,25 @@
   ],
   "634.2": [
    {
-    "pa": "ਕਈ ਜੋਗੀ ਅਤੇ ਤਿਆਗੀ ਸਾਧੂ ਮੜ੍ਹੀਆਂ ਅਤੇ ਮਸਾਣਾਂ (ਸ਼ਮਸ਼ਾਨ) ਵਿੱਚ ਜਾ ਕੇ ਰਹਿੰਦੇ ਸਨ। ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਅੰਗ ੭੩੦ ਤੇ ਵੀ ਕਹਿੰਦੇ ਹਨ ਕਿ ਜੋਗ ਮੜ੍ਹੀਆਂ-ਮਸਾਣਾਂ ਵਿੱਚ ਨਹੀਂ ਮਿਲਦਾ।",
+    "pa": "ਕਈ ਜੋਗੀ ਅਤੇ ਤਿਆਗੀ ਸਾਧੂ ਮੜ੍ਹੀਆਂ ਅਤੇ ਮਸਾਣਾਂ ਵਿੱਚ ਜਾ ਕੇ ਰਹਿੰਦੇ ਸਨ। ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਅੰਗ ੭੩੦ ਤੇ ਵੀ ਕਹਿੰਦੇ ਹਨ ਕਿ ਜੋਗ ਉੱਥੇ ਨਹੀਂ ਮਿਲਦਾ।",
     "en": "Some yogis and ascetics went to live among tombs and on cremation grounds. Guru Nanak Dev Ji says on Ang 730 too that yoga is not found there.",
     "facts": [
      {
       "fact": "ascetics lived among tombs and on cremation grounds",
       "type": "commentary",
-      "source": "Darpan, Ang 467 (ਰਹੈ ਬੇਬਾਣੀ ਮੜੀ ਮਸਾਣੀ)",
-      "check": null
+      "source": "Darpan, Ang 467 (ਰਹੈ ਬੇਬਾਣੀ ਮੜੀ ਮਸਾਣੀ) and Ang 730 (ਜੋਗੁ ਨ ਬਾਹਰਿ ਮੜੀ ਮਸਾਣੀ)",
+      "check": "confirmed"
      },
      {
       "fact": "Guru Nanak Dev Ji says yoga is not outside at tombs and cremation grounds",
       "type": "scripture",
       "source": "guru-granth-sahib, Ang 730 (ਜੋਗੁ ਨ ਬਾਹਰਿ ਮੜੀ ਮਸਾਣੀ); Darpan, Ang 730",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
    {
-    "pa": "ਸੁੰਨ ਸਮਾਧਿ: ਉਹ ਸਮਾਧੀ ਜਿਸ ਵਿੱਚ ਸਭ ਕੁਝ ਸ਼ਾਂਤ ਹੈ ਅਤੇ ਦੁਨੀਆ ਦਾ ਕੋਈ ਖ਼ਿਆਲ ਨਹੀਂ ਉੱਠਦਾ।",
+    "pa": "ਸੁੰਨ ਸਮਾਧੀ: ਸੁੰਨ ਵਿੱਚ ਟਿਕੀ ਹੋਈ ਸਮਾਧੀ, ਜਿੱਥੇ ਸਭ ਕੁਝ ਸ਼ਾਂਤ ਹੈ ਅਤੇ ਦੁਨੀਆ ਦਾ ਕੋਈ ਖ਼ਿਆਲ ਨਹੀਂ ਉੱਠਦਾ।",
     "en": "Sunn Samadhi: absorption in Sunn, the stillness where no worldly thought stirs.",
     "from": [
      0
@@ -296,7 +277,7 @@
       "fact": "Sunn Samadhi is the state where no worldly thought stirs",
       "type": "commentary",
       "source": "Darpan, Ang 634 (ਸੁੰਨ—ਜਿਥੇ ਫੁਰਨਿਆਂ ਵਲੋਂ ਸੁੰਝ ਹੈ, ਅਫੁਰ ਅਵਸਥਾ); Faridkot Teeka, Ang 634",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -314,23 +295,40 @@
   "617.1": [
    {
     "from": 0,
-    "why": "a term of form whose word meaning, tapped, is enough; nothing in the sense hangs on it (as with Ashtapadi, 53.1)"
+    "why": "a term of form whose word meaning, tapped, is enough; nothing in the sense hangs on it (as with Ashtapadi, 53.1)",
+    "en": "Dupade (du, two; pad, stanza): hymns of two stanzas.",
+    "pa": "ਦੁਪਦੇ (ਦੁ, ਦੋ; ਪਦ, ਬੰਦ): ਦੋ ਬੰਦਾਂ ਵਾਲੇ ਸ਼ਬਦ।"
    }
   ],
   "631.4": [
    {
     "from": 0,
-    "why": "the meaning itself now says it: the holy, who are the true tiraths"
+    "why": "the meaning itself now says it: the holy, who are the true tiraths",
+    "en": "Tirath: here the holy, who are themselves the true places of pilgrimage; the like line of the next shabad has gur janu, the Guru, in its place.",
+    "pa": "ਤੀਰਥ: ਇੱਥੇ ਸੰਤ ਜਨ, ਜੋ ਆਪ ਸੱਚੇ ਤੀਰਥ ਹਨ; ਅਗਲੇ ਸ਼ਬਦ ਦੀ ਇਸੇ ਤਰ੍ਹਾਂ ਦੀ ਤੁਕ ਵਿੱਚ ਇਸ ਦੀ ਥਾਂ ਗੁਰ ਜਨੁ ਹੈ।"
    }
   ],
   "634.2": [
    {
     "from": 1,
-    "why": "the meaning already gives each ਭਾਈ as O dear one (to God) or O brother, so the reader sees it"
+    "why": "the meaning already gives each ਭਾਈ as O dear one (to God) or O brother, so the reader sees it",
+    "en": "Bhai: in the lines that speak to God as you, it is a loving address to him, O dear one; in the other lines, O brother.",
+    "pa": "ਭਾਈ: ਜਿਨ੍ਹਾਂ ਤੁਕਾਂ ਵਿੱਚ ਪ੍ਰਭੂ ਨੂੰ ਤੂੰ ਕਹਿ ਕੇ ਸੰਬੋਧਨ ਹੈ, ਉੱਥੇ ਇਹ ਪ੍ਰਭੂ ਲਈ ਪਿਆਰ ਭਰਿਆ ਸੰਬੋਧਨ ਹੈ, ਹੇ ਪਿਆਰੇ; ਬਾਕੀ ਤੁਕਾਂ ਵਿੱਚ ਹੇ ਭਾਈ।"
    }
   ]
  },
- "meaning_fixes": [],
+ "meaning_fixes": [
+  {
+   "id": "634.1",
+   "lang": "en",
+   "line": 6,
+   "now": "the moment the swan (the soul) left this body, fled from him, crying, pret, pret (a ghost).",
+   "new": "the moment the swan (the soul) left this body, fled from him, crying, pret, pret (he is dead).",
+   "why": "the Darpan glosses ਪ੍ਰੇਤ here as one who has died, and the wife says he is dead, he is dead; a ghost also goes against the verse's own footnote (pret) and against the same word elsewhere (a pret, the dead). The Punjabi keeps ਪ੍ਰੇਤ and needs no change",
+   "check": "confirmed"
+  }
+ ],
  "new_shared": {},
- "checked": false
+ "checked": true,
+ "applied": true
 }

@@ -3,33 +3,6 @@
   "637.1": [
    {
     "key": "prahlad"
-   },
-   {
-    "pa": "ਰਿੱਧੀਆਂ-ਸਿੱਧੀਆਂ: ਧਨ-ਦੌਲਤ ਅਤੇ ਉਹ ਕਰਾਮਾਤੀ ਤਾਕਤਾਂ ਜੋ ਜੋਗੀ ਹਾਸਲ ਕਰਨੀਆਂ ਚਾਹੁੰਦੇ ਸਨ।",
-    "en": "Riddhis and siddhis: wealth, and the miraculous powers that yogis sought to gain.",
-    "from": [
-     0
-    ],
-    "facts": [
-     {
-      "fact": "riddhi sidhi here are miraculous powers",
-      "type": "commentary",
-      "source": "Darpan, Ang 637 (ਰਿਧਿ ਸਿਧਿ)",
-      "check": null
-     },
-     {
-      "fact": "riddhi is prosperity, wealth",
-      "type": "language",
-      "source": "monier-williams, ṛddhi",
-      "check": null
-     },
-     {
-      "fact": "the siddhis are powers that come to a yogi",
-      "type": "scripture",
-      "source": "bhagavata-purana 11.15.1-11.15.8",
-      "check": null
-     }
-    ]
    }
   ],
   "638.1": [
@@ -51,21 +24,6 @@
    },
    {
     "key": "saakat"
-   },
-   {
-    "pa": "ਇਸ ਸ਼ਬਦ ਵਿੱਚ 'ਪਿਆਰੇ' ਦੋ ਤਰ੍ਹਾਂ ਆਇਆ ਹੈ। ਜਿੱਥੇ ਪ੍ਰਭੂ ਨੂੰ 'ਤੂੰ' ਕਹਿ ਕੇ ਗੱਲ ਹੈ, ਉੱਥੇ ਪਿਆਰਾ ਪ੍ਰਭੂ ਹੈ; ਬਾਕੀ ਤੁਕਾਂ ਵਿੱਚ, ਦਰਪਣ ਅਨੁਸਾਰ, ਸੁਣਨ ਵਾਲੇ ਭਰਾ ਨੂੰ 'ਪਿਆਰੇ' ਆਖਿਆ ਹੈ।",
-    "en": "The word piare (dear) is used in two ways here. In the lines that speak to God as 'you', the Beloved is God; in the others, by the Darpan, 'dear one' is the brother who is listening.",
-    "from": [
-     0
-    ],
-    "facts": [
-     {
-      "fact": "the Darpan reads piare as O brother (ਹੇ ਭਾਈ) where the line does not speak to God",
-      "type": "commentary",
-      "source": "Darpan, Ang 640-641 (ਅਰਥ of the stanzas)",
-      "check": null
-     }
-    ]
    }
   ],
   "641.1": [
@@ -80,13 +38,13 @@
       "fact": "nivli turns the bowels round to clean them",
       "type": "commentary",
       "source": "Darpan, Ang 641 (ਨਿਵਲਿ)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "bhuangam is the snake-shaped kundalini channel along the spine, by which the breath is raised",
       "type": "commentary",
       "source": "Darpan, Ang 641 (ਭੁਅੰਗਮ)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -107,7 +65,7 @@
       "fact": "karpati (kar, hand; patra, vessel): one who makes his hands his only vessel",
       "type": "commentary",
       "source": "Darpan, Ang 641 (ਕਰਪਾਤੀ)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -121,27 +79,6 @@
     "key": "six-duties",
     "from": [
      2
-    ]
-   },
-   {
-    "pa": "ਚੌਰਾਸੀ ਆਸਣ: ਹਠ ਜੋਗ ਵਿੱਚ ਸਿਖਾਏ ਜਾਂਦੇ ਬੈਠਣ ਦੇ ਚੌਰਾਸੀ ਢੰਗ। ਦਰਪਣ ਅਨੁਸਾਰ ਸਿੱਧ ਉਹ ਜੋਗੀ ਹਨ ਜੋ ਇਹਨਾਂ ਆਸਣਾਂ ਵਿੱਚ ਮਾਹਰ ਹਨ।",
-    "en": "The eighty-four postures (asans): the ways of sitting taught in hatha yoga. By the Darpan, the Siddhs are yogis who have mastered them.",
-    "from": [
-     2
-    ],
-    "facts": [
-     {
-      "fact": "the Siddhs are yogis accomplished in the postures, of which eighty-four are well known",
-      "type": "commentary",
-      "source": "Darpan, Ang 642 (ਸਿਧ; ਅਰਥ of stanza 6)",
-      "check": null
-     },
-     {
-      "fact": "eighty-four sitting postures are counted",
-      "type": "language",
-      "source": "monier-williams, āsana",
-      "check": null
-     }
     ]
    }
   ],
@@ -169,7 +106,7 @@
       "fact": "the younger and elder brothers-in-law are the sons of the mother-in-law, Maya: lust and the other vices",
       "type": "commentary",
       "source": "Darpan, Ang 642 (ਦੇਵਰ ਜੇਠ)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -198,19 +135,20 @@
       "fact": "cloth is given the mordant and then dyed in madder; so the colour of love comes only by giving oneself",
       "type": "commentary",
       "source": "Darpan, Ang 644 (ਅਰਥ)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the mordant is salt, soda or alum in water",
       "type": "commentary",
-      "source": "Darpan, Ang 721-722 (ਪਾਹ, its note)",
-      "check": null
+      "source": "Darpan, Ang 722 (ਪਾਹ, its ਨੋਟ)",
+      "check": "corrected",
+      "was": "the page was given as Ang 721-722"
      },
      {
       "fact": "madder's root gives a red dye",
       "type": "history",
       "source": "https://en.wikipedia.org/wiki/Rubia_cordifolia ; monier-williams, mañjiṣṭhā (Indian madder)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -227,8 +165,8 @@
   ],
   "645.5": [
    {
-    "pa": "ਮੁਦਾਵਣੀ: ਮੋਹਰ ਲਾ ਕੇ ਬੰਦ ਕੀਤੀ ਚੀਜ਼, ਬੁਝਾਰਤ। ਇੱਥੇ ਬੁਝਾਰਤ ਇਹ ਹੈ ਕਿ ਥਾਲ ਵਿੱਚ ਤਿੰਨ ਚੀਜ਼ਾਂ ਕਿਹੜੀਆਂ ਹਨ। ਇਸ ਦਾ ਜਵਾਬ ਗ੍ਰੰਥ ਦੇ ਅੰਤ ਤੇ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦੀ ਮੁੰਦਾਵਣੀ (ਅੰਗ ੧੪੨੯) ਵਿੱਚ ਹੈ: ਸਤ, ਸੰਤੋਖ ਅਤੇ ਵੀਚਾਰ।",
-    "en": "Mudavani: a thing sealed up, a riddle. The riddle here is what the three things in the plate are. The answer is in Guru Arjan Dev Ji's Mundavani at the end of the Granth (Ang 1429): truth, contentment and reflection.",
+    "pa": "ਮੁਦਾਵਣੀ: ਸ਼ਬਦਾਰਥ ਅਨੁਸਾਰ ਮੋਹਰ ਲਾ ਕੇ ਬੰਦ ਕੀਤੀ ਚੀਜ਼, ਬੁਝਾਰਤ; ਦਰਪਣ ਅਨੁਸਾਰ ਮਨ ਨੂੰ ਖ਼ੁਸ਼ੀ ਦੇਣ ਵਾਲੀ ਚੀਜ਼, ਨਾਮ। ਥਾਲ ਦੀਆਂ ਤਿੰਨ ਚੀਜ਼ਾਂ ਇੱਥੇ ਦੱਸੀਆਂ ਨਹੀਂ ਗਈਆਂ। ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੇ ਗ੍ਰੰਥ ਦੇ ਅੰਤ ਤੇ ਆਪਣੀ ਮੁੰਦਾਵਣੀ (ਅੰਗ ੧੪੨੯) ਵਿੱਚ ਦੱਸੀਆਂ ਹਨ: ਸਤ, ਸੰਤੋਖ ਅਤੇ ਵੀਚਾਰ।",
+    "en": "Mudavani: by the Shabdarth, a thing sealed up, a riddle; by the Darpan, that which gives inner joy, the Name. The three things are not named here. Guru Arjan Dev Ji names them in his Mundavani at the end of the Granth (Ang 1429): truth, contentment and reflection.",
     "from": [
      0
     ],
@@ -237,39 +175,54 @@
       "fact": "mudavani is a thing sealed, a riddle; the riddle is that the three things are not named",
       "type": "commentary",
       "source": "Shabdarth, books/shabdarth/ocr/sgpc-2009-vol2.txt lines 44749-44765",
-      "check": null
+      "check": "corrected",
+      "was": "the riddle was given as the only sense; the Darpan reads the word otherwise"
+     },
+     {
+      "fact": "mudavani is what gives inner joy, the Name",
+      "type": "commentary",
+      "source": "Darpan, Ang 645 (ਮੁਦਾਵਣੀ)",
+      "check": "confirmed"
      },
      {
       "fact": "the Mundavani names them: sat, santokh, vichar",
       "type": "scripture",
       "source": "guru-granth-sahib 1429 (ਮੁੰਦਾਵਣੀ ਮਹਲਾ ੫; text.txt line 69116)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the Mundavani explains this salok",
       "type": "commentary",
       "source": "Darpan, Ang 645 (ਨੋਟ)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "646.6": [
    {
-    "pa": "ਸ਼ੇਖ਼: ਮੁਸਲਮਾਨ ਧਾਰਮਿਕ ਆਗੂ। ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਇਹ ਸਲੋਕ ਗੋਇੰਦਵਾਲ ਦੇ ਸ਼ੇਖ਼ਾਂ ਦੇ ਮੁਖੀ ਨੂੰ ਆਖਿਆ ਗਿਆ। ਉਹ ਦੂਜਿਆਂ ਦੀ ਚੁੱਕ ਵਿੱਚ ਆ ਕੇ ਪਾਣੀ ਭਰਨ ਆਏ ਸਿੱਖਾਂ ਦੇ ਘੜੇ ਭੰਨ ਦਿੰਦੇ ਸਨ।",
-    "en": "Sheikh: a Muslim religious leader. By the Faridkot Teeka, this salok was spoken to the head of the sheikhs of Goindwal, who, stirred up by others, used to break the pitchers of the Sikhs who came to fetch water.",
+    "pa": "ਸ਼ੇਖ਼: ਮੁਸਲਮਾਨਾਂ ਦਾ ਬਜ਼ੁਰਗ ਜਾਂ ਧਾਰਮਿਕ ਆਗੂ। ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਇਹ ਸਲੋਕ ਗੋਇੰਦਵਾਲ ਦੇ ਇੱਕ ਸ਼ੇਖ਼ ਨੂੰ ਆਖਿਆ ਗਿਆ; ਸ਼ਬਦਾਰਥ ਅਨੁਸਾਰ ਉਸੇ ਸ਼ੇਖ਼ ਨੂੰ, ਜਿਸ ਨਾਲ ਅੰਗ ੫੫੧ ਉੱਤੇ ਗੱਲ ਕੀਤੀ ਗਈ ਹੈ।",
+    "en": "Sheikh: a Muslim elder or religious leader. By the Faridkot Teeka this salok was spoken to a sheikh of Goindwal; by the Shabdarth, to the same sheikh who is addressed on Ang 551.",
     "facts": [
      {
-      "fact": "sheikhs of Goindwal, taught by the Marwahas, broke the Sikhs' pitchers with pellets; Guru Amar Das Ji spoke this salok to their chief",
-      "type": "tradition",
+      "fact": "the salok was spoken to the chief of the sheikhs of Goindwal",
+      "type": "commentary",
       "source": "Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 78373-78380",
-      "check": null
+      "check": "corrected",
+      "was": "the story of the broken pitchers, which the Faridkot Teeka alone tells and the line does not need, was in the footnote"
      },
      {
-      "fact": "a sheikh is a Muslim spiritual teacher",
+      "fact": "this is the sheikh addressed in the Vaar of Bihagara, Ang 551, whom the Shabdarth places at Goindwal",
       "type": "commentary",
-      "source": "Darpan, Ang 53 (ਮਸਾਇਕ—ਅਨੇਕਾਂ ਸ਼ੇਖ਼)",
-      "check": null
+      "source": "Shabdarth, books/shabdarth/ocr/sgpc-2009-vol2.txt lines 44903-44909 (note 23 on Ang 646) and line 30240 (on Ang 551)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "shaikh: a venerable old man, an elder, the head of a religious community",
+      "type": "language",
+      "source": "platts, shaiḵẖ (شيخ)",
+      "check": "corrected",
+      "was": "the Darpan at Ang 53 only names sheikhs; it does not say what a sheikh is"
      }
     ]
    }
@@ -296,13 +249,14 @@
       "fact": "hasan is the dry well where Parsis lay their dead for the vultures",
       "type": "commentary",
       "source": "Darpan, Ang 648 (ਹਸਣਿ)",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "others too read hasan as a (dry) well",
+      "fact": "the Shabdarth too reads a dry well; the Faridkot Teeka gives a well as its second reading",
       "type": "commentary",
       "source": "Shabdarth, books/shabdarth/ocr/sgpc-2009-vol2.txt lines 45200-45209 (note 22); Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 78611-78619",
-      "check": null
+      "check": "corrected",
+      "was": "the Faridkot Teeka gives the well as its second reading, after 'laugh'"
      }
     ]
    }
@@ -335,20 +289,15 @@
       "fact": "kavla is Maya, Lakshmi; Kavla's husband is the husband of Maya",
       "type": "commentary",
       "source": "Darpan, Ang 650 (ਕਵਲਾ; ਕਵਲਾਕੰਤ)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Kamala is Lakshmi, and Kamala's husband is Vishnu",
       "type": "language",
       "source": "monier-williams, kamalā; apte, kamalā (kamalā-pati)",
-      "check": null
+      "check": "confirmed"
      }
     ]
-   }
-  ],
-  "650.6": [
-   {
-    "key": "dying-while-living"
    }
   ],
   "651.1": [
@@ -366,46 +315,48 @@
   ],
   "653.2": [
    {
-    "pa": "ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਇਹ ਗੋਇੰਦਵਾਲ ਦੇ ਮਰਵਾਹਾ ਪਰਿਵਾਰ ਦੇ ਉਸ ਬੰਦੇ ਬਾਰੇ ਹੈ ਜੋ ਗੁਰੂ ਅਮਰਦਾਸ ਜੀ ਦੀ ਝੂਠੀ ਸ਼ਿਕਾਇਤ ਲੈ ਕੇ ਬਾਦਸ਼ਾਹ ਕੋਲ ਗਿਆ। ਬਾਦਸ਼ਾਹ ਨੇ ਉਸ ਨੂੰ ਝੂਠਾ ਜਾਣ ਕੇ ਧੱਕੇ ਮਾਰ ਕੇ ਕੱਢ ਦਿੱਤਾ।",
-    "en": "By the Faridkot Teeka, this is about a man of the Marwaha family of Goindwal who took a false complaint against Guru Amar Das Ji to the emperor. The emperor saw that he was lying and had him thrown out.",
+    "pa": "ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਤੇ ਸ਼ਬਦਾਰਥ ਅਨੁਸਾਰ ਇਹ ਸਲੋਕ ਗੋਇੰਦਵਾਲ ਦੇ ਮਰਵਾਹਾ ਪਰਿਵਾਰ ਦੇ ਉਸ ਬੰਦੇ ਵੱਲ ਇਸ਼ਾਰਾ ਹੈ ਜੋ, ਰਵਾਇਤ ਅਨੁਸਾਰ, ਗੁਰੂ ਅਮਰਦਾਸ ਜੀ ਦੀ ਝੂਠੀ ਸ਼ਿਕਾਇਤ ਲੈ ਕੇ ਬਾਦਸ਼ਾਹ ਕੋਲ ਗਿਆ ਅਤੇ ਬੇਇੱਜ਼ਤ ਹੋ ਕੇ ਮੁੜਿਆ। ਅੰਗ ੩੦੬ ਦਾ ਇੱਕ ਸਲੋਕ ਵੀ ਉਸੇ ਬਾਰੇ ਹੈ।",
+    "en": "By the Faridkot Teeka and the Shabdarth, this salok points to the man of the Marwaha family of Goindwal who, by tradition, took a false complaint against Guru Amar Das Ji to the emperor and came back disgraced. A salok on Ang 306 is about him too.",
     "facts": [
      {
-      "fact": "this salok is about the Marwaha who complained at Delhi against Guru Amar Das Ji and was pushed out as a liar",
+      "fact": "this salok is about the Marwaha of the salok in Raag Gauri, who complained against Guru Amar Das Ji and was disgraced",
       "type": "tradition",
-      "source": "Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 79153-79161",
-      "check": null
+      "source": "Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 79153-79165; Shabdarth, books/shabdarth/ocr/sgpc-1936-41.txt lines 80332-80341 (on Ang 653: 'seems to point to' him)",
+      "check": "corrected",
+      "was": "given on the Faridkot Teeka's word alone, with its detail that the emperor had him pushed out; the Shabdarth bears out the reference, so both are named and the detail is left out"
      },
      {
       "fact": "a Marwaha took a complaint against Guru Amar Das Ji to the emperor",
       "type": "tradition",
       "source": "Shabdarth, books/shabdarth/ocr/sgpc-1936-41.txt lines 34645-34651 (on Ang 306); https://www.discoversikhism.com/sikh_gurus/complaints_against_the_guru_amar_das.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "653.3": [
    {
-    "pa": "ਇਹ ਨਗਰ, ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ, ਗੋਇੰਦਵਾਲ ਹੈ, ਜੋ ਗੁਰੂ ਅਮਰਦਾਸ ਜੀ ਨੇ ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਦੇ ਹੁਕਮ ਨਾਲ ਵਸਾਇਆ। ਦਰਪਣ ਅਨੁਸਾਰ ਇਹ ਸਤਸੰਗ ਹੈ, ਅਤੇ ਰਾਖੇ ਸਤਸੰਗੀ ਹਨ।",
-    "en": "The settlement, by the Faridkot Teeka, is Goindwal, which Guru Amar Das Ji founded at the word of Guru Angad Dev Ji. By the Darpan, it is the holy company, and its guardians are those who sit in it.",
+    "pa": "ਦਰਪਣ ਅਨੁਸਾਰ ਇਹ ਨਗਰ ਸਤਸੰਗ ਹੈ, ਅਤੇ ਇਸ ਦੇ ਰਾਖੇ ਸਤਸੰਗੀ ਹਨ। ਫ਼ਰੀਦਕੋਟ ਵਾਲਾ ਟੀਕਾ ਵੀ ਇਹ ਅਰਥ ਦਿੰਦਾ ਹੈ, ਪਰ ਪਹਿਲਾਂ ਇਸ ਨੂੰ ਗੋਇੰਦਵਾਲ ਦੱਸਦਾ ਹੈ, ਜੋ ਗੁਰੂ ਅਮਰਦਾਸ ਜੀ ਨੇ ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਦੇ ਹੁਕਮ ਨਾਲ ਵਸਾਇਆ।",
+    "en": "By the Darpan, the settlement is the holy company, and its guardians are those who sit in it. The Faridkot Teeka gives this too, but first takes it as the town of Goindwal, which Guru Amar Das Ji founded at the word of Guru Angad Dev Ji.",
     "facts": [
      {
       "fact": "the town is Goindwal, founded by Guru Amar Das Ji at Guru Angad Dev Ji's order; or the holy company",
       "type": "commentary",
       "source": "Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 79181-79188",
-      "check": null
+      "check": "corrected",
+      "was": "the footnote gave Goindwal as the Faridkot Teeka's only reading; it gives the holy company too"
      },
      {
       "fact": "the town is the holy company, its guardians the satsangis",
       "type": "commentary",
       "source": "Darpan, Ang 653 (ਥੇਹੁ; ਅਰਥ)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Guru Angad Dev Ji sent Amar Das to found Goindwal",
       "type": "history",
       "source": "https://en.wikipedia.org/wiki/Goindwal ; https://www.discoversikhism.com/sikh_gurus/guru_angad_bhai_amar_das_and_goindwal.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -420,8 +371,8 @@
   ],
   "654.1": [
    {
-    "pa": "ਕਾਪੜੀ: ਲੀਰਾਂ ਦੀ ਬਣੀ ਗੋਦੜੀ ਪਾਉਣ ਵਾਲੇ ਸਾਧੂ। ਕੇਦਾਰ (ਕੇਦਾਰਨਾਥ): ਹਿਮਾਲਿਆ ਵਿੱਚ ਸ਼ਿਵ ਦਾ ਮੰਦਰ, ਹਿੰਦੂਆਂ ਦਾ ਵੱਡਾ ਤੀਰਥ।",
-    "en": "Kaparis: holy men who wore a cloak of patched rags. Kedar (Kedarnath): a temple of Shiva in the Himalaya, a great place of Hindu pilgrimage.",
+    "pa": "ਕਾਪੜੀ: ਲੀਰਾਂ ਦੀ ਬਣੀ ਗੋਦੜੀ ਪਾਉਣ ਵਾਲੇ ਸਾਧੂ। ਕੇਦਾਰ (ਕੇਦਾਰਨਾਥ): ਹਿਮਾਲਿਆ ਵਿੱਚ ਸ਼ਿਵ ਦਾ ਮੰਦਰ, ਹਿੰਦੂਆਂ ਦਾ ਇੱਕ ਤੀਰਥ।",
+    "en": "Kaparis: holy men who wore a cloak of patched rags. Kedar (Kedarnath): a temple of Shiva in the Himalaya, a Hindu place of pilgrimage.",
     "from": [
      0
     ],
@@ -430,19 +381,20 @@
       "fact": "the Kaparis are an order that wore patched rags",
       "type": "commentary",
       "source": "Darpan, Ang 654 (ਕਪੜ)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Kedar is a Hindu tirath in the Himalaya with a temple of Shiva",
       "type": "commentary",
       "source": "Darpan, Ang 654 (ਕੇਦਾਰਾ)",
-      "check": null
+      "check": "corrected",
+      "was": "the footnote said a great tirath; the source says a tirath"
      },
      {
       "fact": "Shiva is worshipped at Kedar on the Himalaya",
       "type": "scripture",
       "source": "shiva-purana 3.42.23-3.42.25",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -463,8 +415,8 @@
     "key": "narad"
    },
    {
-    "pa": "ਖ਼ਾਲਸਾ: ਉਹ ਜ਼ਮੀਨ ਜੋ ਸਿੱਧੀ ਬਾਦਸ਼ਾਹ ਦੀ ਹੁੰਦੀ ਸੀ, ਵਿਚਕਾਰ ਕੋਈ ਜਾਗੀਰਦਾਰ ਨਹੀਂ ਸੀ ਹੁੰਦਾ। ਇੱਥੇ ਉਹ ਭਗਤ ਜੋ ਜਮ ਦੇ ਲੇਖੇ ਤੋਂ ਆਜ਼ਾਦ ਹਨ ਅਤੇ ਸਿੱਧੇ ਪ੍ਰਭੂ ਦੇ ਹਨ।",
-    "en": "Khalsa: land that belonged straight to the king, with no lord in between. Here it is the devotees who are free of Jam's ledger and belong straight to God.",
+    "pa": "ਖ਼ਾਲਸਾ: ਦਰਪਣ ਅਨੁਸਾਰ, ਆਜ਼ਾਦ। ਇਹ ਲਫ਼ਜ਼ ਉਸ ਜ਼ਮੀਨ ਲਈ ਵੀ ਵਰਤਿਆ ਜਾਂਦਾ ਸੀ ਜੋ ਸਿੱਧੀ ਬਾਦਸ਼ਾਹ ਦੀ ਹੁੰਦੀ ਸੀ, ਜਿਸ ਵਿੱਚ ਵਿਚਕਾਰ ਕੋਈ ਜਾਗੀਰਦਾਰ ਨਹੀਂ ਸੀ।",
+    "en": "Khalsa: by the Darpan, free. The word was also used for land that belonged straight to the king, with no lord in between.",
     "from": [
      0
     ],
@@ -473,13 +425,14 @@
       "fact": "khalisa was crown land held directly by the king with no jagirdar between",
       "type": "history",
       "source": "https://eos.learnpunjabi.org/KHALSA.html ; https://en.wikipedia.org/wiki/Khalsa",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "khalse here means free",
       "type": "commentary",
-      "source": "Darpan, Ang 654 (ਖਾਲਸੇ)",
-      "check": null
+      "source": "Darpan, Ang 654 (ਖਾਲਸੇ); Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 79383-79384 (free of bonds)",
+      "check": "corrected",
+      "was": "the footnote said as fact that the devotees here 'belong straight to God', from the sense of crown land; the Darpan and the Faridkot Teeka say only free"
      }
     ]
    }
@@ -493,15 +446,15 @@
       "fact": "the maid is the soul (ਹੇ ਜਿੰਦੇ), the vat the holy company where the scriptures are pondered, the buttermilk the ordinary joy of it, which God does not take away",
       "type": "commentary",
       "source": "Darpan, Ang 655 (ਮਾਟਾ, ਛਾਛਿ, ਚੇਰੀ; ਅਰਥ of stanza 1)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "655.3": [
    {
-    "pa": "ਇਹ ਤੁਕਾਂ ਬੁਝਾਰਤ ਵਾਂਗ ਹਨ। ਦਰਪਣ ਅਨੁਸਾਰ ਕੇਸਰ ਅਤੇ ਪੁੱਤਰ ਬੰਦੇ ਦੀ ਆਤਮਾ ਹੈ, ਚੰਦਨ ਅਤੇ ਪਿਤਾ ਪ੍ਰਭੂ। ਆਤਮਾ ਆਪਣੀ 'ਮੈਂ' ਘਸਾ ਕੇ ਪ੍ਰਭੂ ਨਾਲ ਮਿਲ ਗਈ ਅਤੇ ਉਸ ਨੂੰ ਆਪਣੇ ਅੰਦਰ ਵੇਖ ਲਿਆ; ਭਟਕਦਾ ਮਨ ਟਿਕ ਗਿਆ।",
-    "en": "These lines are like riddles. By the Darpan, the saffron and the son are the soul, the sandalwood and the Father are God. The soul rubbed away its self, became one with God and brought him to light within; the wandering mind came to rest.",
+    "pa": "ਇਹ ਤੁਕਾਂ ਬੁਝਾਰਤ ਵਾਂਗ ਹਨ। ਦਰਪਣ ਅਨੁਸਾਰ ਕੇਸਰ ਅਤੇ ਪੁੱਤਰ ਬੰਦੇ ਦੀ ਆਤਮਾ ਹੈ, ਚੰਦਨ ਅਤੇ ਪਿਤਾ ਪ੍ਰਭੂ। ਆਤਮਾ ਆਪਣੀ 'ਮੈਂ' ਘਸਾ ਕੇ ਪ੍ਰਭੂ ਨਾਲ ਇੱਕ ਹੋ ਗਈ ਅਤੇ ਉਸ ਨੂੰ ਆਪਣੇ ਅੰਦਰ ਪਰਗਟ ਕਰ ਲਿਆ; ਉਸ ਦਾ ਭਟਕਣਾ ਮੁੱਕ ਗਿਆ।",
+    "en": "These lines are like riddles. By the Darpan, the saffron and the son are the soul, the sandalwood and the Father are God. The soul rubbed away its self, became one with God and brought him to light within; its wandering came to an end.",
     "from": [
      0
     ],
@@ -510,12 +463,10 @@
       "fact": "saffron and sandalwood are the soul and God; the son, the soul, has made the Father manifest within; the one without a place is the ever-wandering one",
       "type": "commentary",
       "source": "Darpan, Ang 655 (ਘਸਿ, ਕੁੰਕਮ ਚੰਦਨੁ, ਪੂਤਿ, ਜਾਇਆ, ਬਿਨੁ ਠਾਹਰ; ਅਰਥ of stanza 2)",
-      "check": null
+      "check": "corrected",
+      "was": "'the wandering mind': in the Darpan it is the soul that wandered; and the Punjabi said 'saw him within' where the English said 'brought him to light'"
      }
     ]
-   },
-   {
-    "key": "dying-while-living"
    }
   ],
   "656.1": [
@@ -526,11 +477,6 @@
   "656.3": [
    {
     "key": "unstruck-sound"
-   }
-  ],
-  "656.4": [
-   {
-    "key": "madho"
    }
   ],
   "656.5": [
@@ -547,19 +493,19 @@
       "fact": "his hut burnt down, God came in the form of a carpenter and built it with his own hands, and the neighbour asked who had made it",
       "type": "tradition",
       "source": "Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 79717-79730",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "God thatched Namdev's hut",
       "type": "tradition",
       "source": "Bhai Gurdas, Vaar 10, pauri 11 (https://www.igurbani.com/shabad/myhp)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "his house had fallen; the Darpan has a loving person rebuild it, God working through him",
       "type": "commentary",
       "source": "Darpan, Ang 657 (ਨੋਟ)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -577,46 +523,47 @@
       "fact": "a bridge was built across the sea",
       "type": "scripture",
       "source": "valmiki-ramayana yuddha.22.53-yuddha.22.65",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Vibhishan, Ravan's younger brother, sought refuge with Ram",
       "type": "scripture",
       "source": "valmiki-ramayana yuddha.17.16, yuddha.17.26",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "he was consecrated on the throne of Lanka",
       "type": "scripture",
       "source": "valmiki-ramayana yuddha.19.25-yuddha.19.26, yuddha.112.18; bhagavata-purana 9.10.36",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Ram found Sita again after Ravan was killed",
       "type": "scripture",
-      "source": "bhagavata-purana 9.10.30-9.10.36",
-      "check": null
+      "source": "bhagavata-purana 9.10.23-9.10.36",
+      "check": "confirmed"
      }
     ]
    }
   ],
   "657.2": [
    {
-    "key": "unstruck-sound"
+    "pa": "ਦਰਪਣ ਅਨੁਸਾਰ ਇਹ ਸਭ ਬੰਦੇ ਦੇ ਮਨ ਅੰਦਰ ਵਾਪਰਦਾ ਹੈ: ਢੋਲ ਪ੍ਰਭੂ ਦਾ ਨਾਮ ਹੈ, ਜਿਸ ਅੱਗੇ ਵਿਕਾਰਾਂ ਦਾ ਰੌਲਾ ਸੁਣਾਈ ਨਹੀਂ ਦਿੰਦਾ, ਅਤੇ ਮੀਂਹ ਵੀ ਨਾਮ ਦਾ ਹੈ, ਜੋ ਹਰ ਵੇਲੇ ਪੈਂਦਾ ਹੈ।",
+    "en": "By the Darpan, all this happens within the mind: the drum is God's Name, which drowns out the noise of the vices, and the rain too is the Name, falling at all times.",
+    "facts": [
+     {
+      "fact": "the drum, the thunder and the rain are within the one who reflects; the drum of the Name drowns the noise of the vices, and the Name rains at all times",
+      "type": "commentary",
+      "source": "Darpan, Ang 657 (ਅਰਥ of stanza 1 and its ਨੋਟ)",
+      "check": "confirmed"
+     }
+    ]
    },
    {
     "key": "paras"
    }
   ],
-  "657.3": [
-   {
-    "key": "madho"
-   }
-  ],
   "658.1": [
-   {
-    "key": "madho"
-   },
    {
     "pa": "ਦਰਪਣ ਅਨੁਸਾਰ ਮੱਛੀ ਖਾਧੀ ਜਾਣ ਤੋਂ ਬਾਅਦ ਵੀ ਪਾਣੀ ਨੂੰ ਨਹੀਂ ਭੁੱਲਦੀ: ਜਿਸ ਦੇ ਪੇਟ ਵਿੱਚ ਜਾਂਦੀ ਹੈ, ਉਸ ਨੂੰ ਵੀ ਪਾਣੀ ਦੀ ਪਿਆਸ ਲਾ ਦਿੰਦੀ ਹੈ।",
     "en": "By the Darpan, the fish does not forget water even after it is eaten: it makes the one who has eaten it thirst for water.",
@@ -625,7 +572,7 @@
       "fact": "in the eater's belly the fish makes him too thirst for water",
       "type": "commentary",
       "source": "Darpan, Ang 658 (ਅਰਥ of stanza 2)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -637,6 +584,18 @@
     "from": 0,
     "why": "on a sung syllable (ਹੋ) that the meaning leaves out: how the line is sung, no story or custom the reader needs"
    }
+  ],
+  "637.1": [
+   {
+    "from": 0,
+    "why": "terms whose tapped word meaning is enough: riddhis and siddhis (the same was dropped at 10.2 and 495.1)"
+   }
+  ],
+  "640.1": [
+   {
+    "from": 0,
+    "why": "the meaning already shows it: 'O Beloved' where God is spoken to, 'O dear one' where a listener is (the same was dropped at 431.2 and 634.2)"
+   }
   ]
  },
  "meaning_fixes": [
@@ -647,7 +606,7 @@
    "now": "Sorath is ever beautiful if the True One is in the mind,",
    "new": "(Raag) Sorath is ever beautiful if the True One is in the mind,",
    "why": "the Gurmukhi's ਸੋਰਠਿ is the raag's own name: the Punjabi meaning says (ਰਾਗਣੀ), the Shabdarth ਸੋਰਠ ਰਾਗਣੀ (sgpc-2009-vol2.txt line 44225); the English reader is not told what Sorath is",
-   "check": null
+   "check": "confirmed"
   },
   {
    "id": "642.2",
@@ -656,9 +615,9 @@
    "now": "Sorath is beautiful only then, when (through it the soul-bride) searches out the Lord's Name,",
    "new": "(Raag) Sorath is beautiful only then, when (through it the soul-bride) searches out the Lord's Name,",
    "why": "the Gurmukhi's ਸੋਰਠਿ is the raag's own name: the Punjabi meaning says (ਰਾਗਣੀ), the Shabdarth ਸੋਰਠ ਰਾਗਣੀ (sgpc-2009-vol2.txt line 44225); the English reader is not told what Sorath is",
-   "check": null
+   "check": "confirmed"
   }
  ],
  "new_shared": {},
- "checked": false
+ "checked": true
 }

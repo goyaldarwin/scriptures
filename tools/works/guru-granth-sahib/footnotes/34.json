@@ -1,0 +1,339 @@
+{
+ "notes": {
+  "747.3": [
+   {
+    "key": "kateb"
+   },
+   {
+    "key": "four-varnas"
+   }
+  ],
+  "748.4": [
+   {
+    "key": "chaur"
+   }
+  ],
+  "749.1": [
+   {
+    "key": "baikunth"
+   },
+   {
+    "key": "charan-amrit"
+   }
+  ],
+  "749.3": [
+   {
+    "key": "five-vices",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "750.1": [
+   {
+    "key": "dying-while-living"
+   }
+  ],
+  "750.2": [
+   {
+    "key": "nine-treasures",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "751.1": [
+   {
+    "key": "kasumbha",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "751.2": [
+   {
+    "key": "kafi",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "752.1": [
+   {
+    "key": "saakat"
+   }
+  ],
+  "753.1": [
+   {
+    "key": "cowrie"
+   }
+  ],
+  "754.1": [
+   {
+    "pa": "ਨੌਂ ਖੰਡ: ਪੁਰਾਣਾਂ ਵਿੱਚ ਧਰਤੀ ਦੇ ਨੌਂ ਹਿੱਸੇ ਮੰਨੇ ਗਏ ਹਨ; ਭਾਵ ਸਾਰੀ ਧਰਤੀ।",
+    "en": "The nine regions (nau khand): in the Puranas the earth is divided into nine parts; that is, the whole earth.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the Puranas divide the (inhabited) earth into nine regions (varsha, khand)",
+      "type": "scripture",
+      "source": "bhagavata-purana 5.16.6, 5.17.14, 11.2.19",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "brahma-vishnu-shiva"
+   }
+  ],
+  "756.1": [
+   {
+    "pa": "ਮਾਨਸਰੋਵਰ: ਕੈਲਾਸ਼ ਪਹਾੜ ਕੋਲ ਇੱਕ ਝੀਲ, ਜਿਸ ਨੂੰ ਹਿੰਦੂ ਪਵਿੱਤਰ ਮੰਨਦੇ ਹਨ। ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਉੱਥੇ ਹੰਸ ਰਹਿੰਦੇ ਹਨ ਅਤੇ ਮੋਤੀ ਚੁਗਦੇ ਹਨ।",
+    "en": "Mansarovar: a lake by Mount Kailash that Hindus hold sacred. It is believed that swans live there and feed on pearls.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Manasa is a sacred lake and place of pilgrimage on mount Kailasa",
+      "type": "language",
+      "source": "monier-williams, mānasa (with saras)",
+      "check": null
+     },
+     {
+      "fact": "swans are held to live on it",
+      "type": "tradition",
+      "source": "bhagavata-purana 4.28.54, 12.12.50; Darpan, word note on ਮਾਨਸਰੋਵਰ (darpan.txt line 122568)",
+      "check": null
+     },
+     {
+      "fact": "swans are held to eat pearls; the Darpan reads the Naam here as the pearl the swans find in the Guru's Mansarovar",
+      "type": "commentary",
+      "source": "Darpan, Ang 757 (stanza 2) and Ang 352",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "759.1": [
+   {
+    "key": "rahao-dooja",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "760.1": [
+   {
+    "key": "narayan"
+   },
+   {
+    "key": "five-vices"
+   }
+  ],
+  "760.2": [
+   {
+    "key": "robe-of-honour"
+   }
+  ],
+  "761.1": [
+   {
+    "key": "kafi"
+   }
+  ],
+  "762.1": [
+   {
+    "pa": "ਕੁਚੱਜੀ: ਜਿਸ ਔਰਤ ਨੂੰ ਕੰਮ-ਕਾਰ ਅਤੇ ਰਹਿਣ-ਸਹਿਣ ਦਾ ਚੱਜ ਨਹੀਂ। ਇੱਥੇ ਪ੍ਰਭੂ ਦੀ ਉਹ ਵਹੁਟੀ (ਜਿੰਦ) ਬੋਲਦੀ ਹੈ ਜਿਸ ਨੇ ਜੀਵਨ ਦਾ ਚੰਗਾ ਚੱਜ ਨਹੀਂ ਸਿੱਖਿਆ। ਅਗਲਾ ਸ਼ਬਦ ਸੁਚੱਜੀ ਬੋਲਦੀ ਹੈ।",
+    "en": "Kuchaji: a woman without skill or good ways. Here the soul-bride who has not learned the right way to live is speaking. In the next hymn the Suchaji, the one with good ways, speaks.",
+    "facts": [
+     {
+      "fact": "kuchaji is one of poor ways, who does not know how to live; the soul-bride speaks",
+      "type": "commentary",
+      "source": "Darpan, Ang 762 (ਕੁਚਜੀ); Faridkot Teeka, Ang 762, heading",
+      "check": null
+     }
+    ]
+   },
+   {
+    "pa": "ਕੂੰਜਾਂ ਅਤੇ ਬਗਲੇ: ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਕਾਲੇ ਵਾਲ ਚਲੇ ਗਏ ਅਤੇ ਚਿੱਟੇ ਆ ਗਏ, ਭਾਵ ਬੁਢਾਪਾ। ਦਰਪਣ ਅਨੁਸਾਰ ਚੰਗੇ ਗੁਣ ਉੱਡ ਗਏ ਅਤੇ ਪਖੰਡ ਆ ਬੈਠਾ।",
+    "en": "The cranes and the herons: by the Faridkot Teeka, the black hair has gone and the white has come; that is, old age. By the Darpan, the good qualities have flown off and hypocrisy has settled in.",
+    "facts": [
+     {
+      "fact": "cranes leaving = black hair gone, herons = white hair come",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 762 (on ਅੰਬਰਿ ਕੂੰਜਾ); the Shabdarth, Ang 762, notes 22-23, also takes it as old age (the cranes' cry a ringing in the head, the herons white hair)",
+      "check": null
+     },
+     {
+      "fact": "cranes = good qualities gone far off, herons = hypocrisy",
+      "type": "commentary",
+      "source": "Darpan, Ang 762 (ਕੂੰਜਾ, ਬਗ)",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "peke-sahure"
+   }
+  ],
+  "762.2": [
+   {
+    "pa": "ਸੁਚੱਜੀ: ਚੰਗੇ ਚੱਜ ਵਾਲੀ ਔਰਤ। ਇੱਥੇ ਪ੍ਰਭੂ ਦੀ ਉਹ ਵਹੁਟੀ (ਜਿੰਦ) ਬੋਲਦੀ ਹੈ ਜਿਸ ਨੇ ਜੀਵਨ ਦਾ ਚੰਗਾ ਚੱਜ ਸਿੱਖ ਲਿਆ ਹੈ। ਇਸ ਤੋਂ ਪਹਿਲਾ ਸ਼ਬਦ ਕੁਚੱਜੀ, ਬਿਨਾਂ ਚੱਜ ਵਾਲੀ, ਬੋਲਦੀ ਹੈ।",
+    "en": "Suchaji: a woman of good ways. Here the soul-bride who has learned the right way to live is speaking. The hymn before this is spoken by the Kuchaji, the one without good ways.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "suchaji is one who has learned the good way of living; she speaks this hymn",
+      "type": "commentary",
+      "source": "Darpan, Ang 762 (ਸੁਚਜੀ); Faridkot Teeka, Ang 762, heading",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "763.1": [
+   {
+    "pa": "ਗੁਣਵੰਤੀ: ਗੁਣਾਂ ਵਾਲੀ। ਸ਼ਬਦ ਵਿੱਚ ਇੱਕ ਖੋਜੀ ਗੁਰੂ ਦੇ ਸਿੱਖ ਅੱਗੇ ਬੇਨਤੀ ਕਰਦਾ ਹੈ। 'ਇਤੁ ਮਾਰਗਿ' (ਇਸ ਰਾਹ ਤੇ) ਤੋਂ, ਦਰਪਣ ਅਨੁਸਾਰ, ਗੁਰੂ ਦਾ ਸਿੱਖ ਉਸ ਨੂੰ ਜਵਾਬ ਦਿੰਦਾ ਹੈ।",
+    "en": "Gunvanti: the one with virtues. In this hymn a seeker pleads with a Sikh of the Guru. From 'On this path', by the Darpan, the Sikh answers him.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "gunvanti means the virtuous one; from ਇਤੁ ਮਾਰਗਿ an answer comes to the seeker",
+      "type": "commentary",
+      "source": "Darpan, Ang 763 (ਗੁਣਵੰਤੀ; 'ਅੱਗੋਂ ਉੱਤਰ ਮਿਲਦਾ ਹੈ')",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "763.2": [
+   {
+    "pa": "ਬਲਿ ਰਾਮ ਜੀਉ (ਹੇ ਪ੍ਰਭੂ ਜੀ, ਮੈਂ ਸਦਕੇ ਜਾਂਦਾ ਹਾਂ) ਇਸ ਛੰਤ ਦੀਆਂ ਕਈ ਤੁਕਾਂ ਦੇ ਅਖ਼ੀਰ ਵਿੱਚ ਮੁੜ-ਮੁੜ ਗਾਇਆ ਜਾਂਦਾ ਹੈ। ਅਰਥ ਵਿੱਚ ਇਹ ਹਰ ਵਾਰ ਨਹੀਂ ਲਿਖਿਆ ਗਿਆ।",
+    "en": "Bal Ram Jio (O dear Lord, I am a sacrifice to you) is sung again and again at the end of many lines of this Chhant. The meaning does not repeat it each time.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "ਬਲਿ ਰਾਮ ਜੀਉ ends many lines of the Chhant and means 'O Ram, I am a sacrifice'",
+      "type": "commentary",
+      "source": "guru-granth-sahib 763.2; Darpan, Ang 763 (ਬਲਿ—ਸਦਕੇ, ਰਾਮ—ਹੇ ਰਾਮ)",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "peke-sahure"
+   },
+   {
+    "pa": "ਇੱਥੇ 'ਬਾਬਾ' (ਪਿਤਾ) ਗੁਰੂ ਹੈ, ਜੋ ਵਹੁਟੀ (ਜਿੰਦ) ਨੂੰ ਪਤੀ-ਪ੍ਰਭੂ ਨਾਲ ਵਿਆਹੁੰਦਾ ਹੈ। ਵਿਆਹ ਤੋਂ ਪਹਿਲਾਂ ਪੰਡਿਤ ਪੱਤਰੀ ਵੇਖ ਕੇ ਚੰਗਾ ਦਿਨ ਅਤੇ ਵੇਲਾ ਕੱਢਦਾ ਸੀ; ਉਸ ਨੂੰ ਸਾਹਾ ਆਖਦੇ ਹਨ।",
+    "en": "The father here is the Guru, who gives the soul-bride in marriage to the Husband, God. Before a wedding a pandit looked in his almanac and worked out a lucky day and hour; this is called the saha.",
+    "facts": [
+     {
+      "fact": "ਬਾਬਾ and ਬਾਬੁਲ are the Guru",
+      "type": "commentary",
+      "source": "Darpan, Ang 763-764 (ਬਾਬਾ—ਹੇ ਗੁਰੂ; ਬਾਬੁਲਿ—ਸਤਿਗੁਰੂ ਨੇ); Faridkot Teeka, Ang 763-764",
+      "check": null
+     },
+     {
+      "fact": "the lagan / saha is the auspicious time, worked out by pandits from the patri",
+      "type": "commentary",
+      "source": "guru-granth-sahib, Ang 773 (ਆਇਆ ਲਗਨੁ ਗਣਾਇ … ਪੰਡਿਤ ਪਾਧੇ ਆਣਿ ਪਤੀ); Darpan, Ang 763 and 773 (ਲਗਨੁ ਗਣਾਇ, ਪਤੀ)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "764.1": [
+   {
+    "key": "five-sounds",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "764.2": [
+   {
+    "key": "neesan"
+   }
+  ],
+  "765.1": [
+   {
+    "key": "five-sounds"
+   },
+   {
+    "pa": "ਪਿੜ: ਉਹ ਥਾਂ ਜਿੱਥੇ ਕੁਸ਼ਤੀ ਹੁੰਦੀ ਹੈ। ਆਪਣਾ ਪਿੜ ਮੱਲਣਾ: ਅਖਾੜੇ ਵਿੱਚ ਆਪਣੀ ਥਾਂ ਤੇ ਡਟ ਕੇ ਖੜ੍ਹੇ ਰਹਿਣਾ। ਦਰਪਣ ਅਨੁਸਾਰ ਇੱਥੇ ਕੁਸ਼ਤੀ ਵਿਕਾਰਾਂ ਨਾਲ ਹੈ।",
+    "en": "The arena (pir): the place where wrestling is held. To hold one's ground there is to stand firm in one's place in the ring. By the Darpan, the wrestling here is against the vices.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "pir is the place where wrestling bouts are held; the bout here is with lust and the other vices",
+      "type": "commentary",
+      "source": "Darpan, Ang 766 (on ਆਪਣਾ ਪਿੜੁ ਮਲੀਐ)",
+      "check": null
+     }
+    ]
+   }
+  ]
+ },
+ "dropped": {
+  "755.1": [
+   {
+    "from": 0,
+    "why": "a note on a word and its grammar (the plural of ਪਲਰ, straw); the meaning already says 'for the price of straw'"
+   }
+  ]
+ },
+ "meaning_fixes": [
+  {
+   "id": "765.1",
+   "lang": "en",
+   "line": 8,
+   "now": "I am a sacrifice to my friends and companions, on whom (Maya's) veil has not fallen.",
+   "new": "I am a sacrifice to my friends and companions, on whom (Maya's) veil has not fallen,",
+   "why": "the sentence goes on in the next line ('with whom this body is bound up'), as the Punjabi's comma shows; the full stop breaks it",
+   "check": null
+  }
+ ],
+ "new_shared": {
+  "chaur": {
+   "pa": "ਚੌਰ: ਹੱਥੀ ਵਿੱਚ ਜੜਿਆ ਯਾਕ (ਪਹਾੜੀ ਗਾਂ) ਦੀ ਪੂਛ ਦੇ ਵਾਲਾਂ ਦਾ ਗੁੱਛਾ। ਨੌਕਰ ਇਸ ਨੂੰ ਰਾਜਿਆਂ ਉੱਤੇ ਝੁਲਾਉਂਦੇ ਸਨ; ਇਹ ਰਾਜੇ ਦੀ ਸ਼ਾਨ ਦੀ ਨਿਸ਼ਾਨੀ ਸੀ। ਅੱਜ ਇਹ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਉੱਤੇ ਝੁਲਾਇਆ ਜਾਂਦਾ ਹੈ।",
+   "en": "Chaur: a whisk made of the hair of a yak's tail set in a handle. Servants waved it over kings, and it was a sign of royalty. Today it is waved over Guru Granth Sahib.",
+   "facts": [
+    {
+     "fact": "the yak's bushy tail used as a whisk, one of the insignia of royalty",
+     "type": "language",
+     "source": "monier-williams, camara; bhagavata-purana 4.4.5, 4.15.15",
+     "check": null
+    },
+    {
+     "fact": "attendants waved it over kings; it is waved over Guru Granth Sahib today",
+     "type": "history",
+     "source": "https://theprint.in/pageturner/excerpt/the-divine-and-royal-past-of-ceremonial-fly-whisks/2631523 ; https://www.basicsofsikhi.com/post/why-is-there-a-chaur-sahib",
+     "check": null
+    }
+   ]
+  },
+  "charan-amrit": {
+   "pa": "ਪੈਰ ਧੋ ਕੇ ਪੀਣਾ: ਉਸ ਸਮੇਂ ਸ਼ਰਧਾ ਨਾਲ ਗੁਰੂ ਦੇ ਪੈਰ ਧੋ ਕੇ ਉਹ ਪਾਣੀ ਪੀਤਾ ਜਾਂਦਾ ਸੀ (ਚਰਨਾਮ੍ਰਿਤ)। ਪਰੰਪਰਾ ਅਨੁਸਾਰ 1699 ਵਿੱਚ ਖ਼ਾਲਸਾ ਬਣਨ ਤੱਕ ਸਿੱਖ ਇਸੇ ਤਰ੍ਹਾਂ ਸਿੱਖੀ ਵਿੱਚ ਆਉਂਦੇ ਸਨ।",
+   "en": "Washing the feet and drinking: in those days people washed the Guru's feet and drank the water in devotion (charanamrit). By tradition this was how Sikhs were initiated until the Khalsa was founded in 1699.",
+   "facts": [
+    {
+     "fact": "charanamrit, water poured over the Guru's toe and drunk, was the initiation from Guru Nanak Dev Ji's time to 1699, when khande di pahul replaced it",
+     "type": "tradition",
+     "source": "https://eos.learnpunjabi.org/PAHUL.html ; https://en.wikipedia.org/wiki/Amrit_Sanskar",
+     "check": null
+    }
+   ]
+  }
+ },
+ "checked": false
+}

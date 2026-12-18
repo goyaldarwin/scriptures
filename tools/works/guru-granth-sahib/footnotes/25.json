@@ -2,20 +2,22 @@
  "notes": {
   "551.7": [
    {
-    "pa": "ਸ਼ੇਖ਼: ਮੁਸਲਮਾਨਾਂ ਵਿੱਚ ਬਜ਼ੁਰਗ ਜਾਂ ਧਾਰਮਿਕ ਆਗੂ। ਸੰਥਯਾ ਅਨੁਸਾਰ ਗੁਰੂ ਅਮਰਦਾਸ ਜੀ ਇਹ ਗੱਲ ਗੋਇੰਦਵਾਲ ਦੇ ਇੱਕ ਹੰਕਾਰੀ ਅਤੇ ਜ਼ਿੱਦੀ ਸ਼ੇਖ਼ ਨੂੰ ਕਹਿ ਰਹੇ ਲੱਗਦੇ ਹਨ।",
-    "en": "Sheikh: a respected elder or religious teacher among Muslims. By the Santhya, Guru Amar Das Ji seems to be speaking here to a proud and stubborn sheikh of Goindwal.",
+    "pa": "ਸ਼ੇਖ਼: ਮੁਸਲਮਾਨਾਂ ਦਾ ਬਜ਼ੁਰਗ ਜਾਂ ਧਾਰਮਿਕ ਆਗੂ। ਸੰਥਯਾ ਅਤੇ ਸ਼ਬਦਾਰਥ ਅਨੁਸਾਰ ਇਹ ਸਲੋਕ ਗੋਇੰਦਵਾਲ ਦੇ ਇੱਕ ਸ਼ੇਖ਼ ਨੂੰ ਆਖਿਆ ਗਿਆ।",
+    "en": "Sheikh: a Muslim elder or religious leader. The Santhya and the Shabdarth take this salok as spoken to a sheikh of Goindwal.",
     "facts": [
      {
-      "fact": "shaikh is said of a venerable elder; there was a proud, stubborn sheikh at Goindwal, to whom this salok seems to be addressed",
+      "fact": "the salok seems to have been spoken to a sheikh of Goindwal, whom the Santhya calls proud and stubborn and the Shabdarth envious",
       "type": "commentary",
-      "source": "Santhya, pothi 7, Ang 551 (ਭਾਵ on ਸੇਖਾ ਅੰਦਰਹੁ ਜੋਰੁ ਛਡਿ)",
-      "check": null
+      "source": "Santhya, pothi 7, Ang 551 (ਭਾਵ on ਸੇਖਾ ਅੰਦਰਹੁ ਜੋਰੁ ਛਡਿ); Shabdarth (SGPC 2009), vol. 2, Ang 551, the note on the salok below the numbered notes",
+      "check": "corrected",
+      "was": "the Santhya was given as the only source, and the note called the sheikh proud and stubborn on its word alone; the Shabdarth says the same of Goindwal"
      },
      {
-      "fact": "sheikhs are Muslim religious teachers",
-      "type": "commentary",
-      "source": "Darpan, Ang 53 (ਮਸਾਇਕ—ਅਨੇਕਾਂ ਸ਼ੇਖ਼) and Ang 143",
-      "check": null
+      "fact": "shaikh: a venerable old man, an elder, the head of a religious community",
+      "type": "language",
+      "source": "Platts, A Dictionary of Urdu, Classical Hindi and English, s.v. shaiḵẖ; Santhya, pothi 7, Ang 551 ('ਬਜ਼ੁਰਗ')",
+      "check": "corrected",
+      "was": "the Darpan at Ang 53 and Ang 143 only names sheikhs; it does not say what a sheikh is"
      }
     ]
    }
@@ -32,23 +34,36 @@
   ],
   "553.1": [
    {
-    "pa": "ਮਰਦਾਨਾ: ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੇ ਸਾਥੀ ਭਾਈ ਮਰਦਾਨਾ ਜੀ, ਜੋ ਰਬਾਬ ਵਜਾਉਂਦੇ ਸਨ। ਦਰਪਣ ਅਨੁਸਾਰ ਇਹ ਤਿੰਨੇ ਸਲੋਕ ਗੁਰੂ ਜੀ ਦੇ ਆਪਣੇ ਹਨ (ਪਹਿਲੇ ਦੋਹਾਂ ਵਿੱਚ 'ਨਾਨਕ' ਨਾਮ ਆਉਂਦਾ ਹੈ), ਜੋ ਉਹਨਾਂ ਨੇ ਮਰਦਾਨੇ ਨੂੰ ਸੁਣਾਏ।",
-    "en": "Mardana: Bhai Mardana, Guru Nanak Dev Ji's companion, who played the rebab. By the Darpan these three saloks are the Guru's own (the first two carry the name Nanak), spoken to Mardana.",
+    "pa": "ਮਰਦਾਨਾ: ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੇ ਸਾਥੀ ਭਾਈ ਮਰਦਾਨਾ ਜੀ, ਜੋ ਰਬਾਬ ਵਜਾਉਂਦੇ ਸਨ। ਸਲੋਕ ਵਿੱਚ 'ਨਾਨਕ' ਨਾਂ ਆਉਂਦਾ ਹੈ, ਇਸ ਲਈ ਟੀਕਿਆਂ ਵਿੱਚ ਇਹ ਗੁਰੂ ਜੀ ਦਾ ਆਪਣਾ ਮੰਨਿਆ ਗਿਆ ਹੈ: ਦਰਪਣ ਅਨੁਸਾਰ ਮਰਦਾਨੇ ਨੂੰ ਸੁਣਾਇਆ ਹੋਇਆ, ਸ਼ਬਦਾਰਥ ਅਨੁਸਾਰ ਮਰਦਾਨੇ ਦੀ ਥਾਂ ਹੋ ਕੇ ਲਿਖਿਆ ਹੋਇਆ।",
+    "en": "Mardana: Bhai Mardana, Guru Nanak Dev Ji's companion, who played the rebab. The salok carries the name Nanak, so the commentaries take it as the Guru's own: by the Darpan spoken to Mardana, by the Shabdarth written in Mardana's voice.",
     "from": [
      0
     ],
     "facts": [
      {
-      "fact": "the three saloks are the First Guru's, spoken to Mardana; he could not have used the name Nanak in verses of his own",
+      "fact": "the salok has the name Nanak, which Mardana could not have used in verses of his own; it is the First Guru's, spoken to Mardana",
       "type": "commentary",
-      "source": "Darpan, Ang 553 (ਨੋਟ on the heading)",
-      "check": null
+      "source": "Darpan, Ang 553 (ਨੋਟ on the heading); the Faridkot Teeka, Ang 553, too: the Guru answers Mardana's question",
+      "check": "corrected",
+      "was": "the footnote gave the Darpan's reading alone, and said it of all three saloks; the third has neither the heading nor the name Nanak, and the Encyclopaedia of Sikhism takes one of the three as Mardana's own"
+     },
+     {
+      "fact": "the name Nanak shows the salok to be the Guru's; the 1 of the heading ਸਲੋਕੁ ਮਰਦਾਨਾ ੧ stands for the First Guru",
+      "type": "commentary",
+      "source": "Santhya, pothi 7, Ang 553 (ਨਿਰੁਕਤ on ਸਲੋਕ ਮਰਦਾਨਾ ੧)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Guru Nanak Dev Ji writes on Bhai Mardana's behalf (ਮਰਦਾਨੇ ਵਲੋਂ ਹੋ ਕੇ)",
+      "type": "commentary",
+      "source": "Shabdarth (SGPC 2009), vol. 2, Ang 553, note on ਮਰਦਾਨਾ ੧",
+      "check": "confirmed"
      },
      {
       "fact": "Mardana was Guru Nanak Dev Ji's companion on his travels and played the rabab",
       "type": "history",
       "source": "https://en.wikipedia.org/wiki/Bhai_Mardana ; https://eos.learnpunjabi.org/MARDANA%20BHAI%20(1459-1534).html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -58,20 +73,33 @@
   ],
   "553.2": [
    {
-    "pa": "ਮਰਦਾਨਾ: ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੇ ਸਾਥੀ ਭਾਈ ਮਰਦਾਨਾ ਜੀ, ਜੋ ਰਬਾਬ ਵਜਾਉਂਦੇ ਸਨ। ਦਰਪਣ ਅਨੁਸਾਰ ਇਹ ਸਲੋਕ ਗੁਰੂ ਜੀ ਦਾ ਆਪਣਾ ਹੈ, ਜੋ ਉਹਨਾਂ ਨੇ ਮਰਦਾਨੇ ਨੂੰ ਸੁਣਾਇਆ।",
-    "en": "Mardana: Bhai Mardana, Guru Nanak Dev Ji's companion, who played the rebab. By the Darpan this salok is the Guru's own, spoken to Mardana.",
+    "pa": "ਮਰਦਾਨਾ: ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੇ ਸਾਥੀ ਭਾਈ ਮਰਦਾਨਾ ਜੀ, ਜੋ ਰਬਾਬ ਵਜਾਉਂਦੇ ਸਨ। ਸਲੋਕ ਵਿੱਚ 'ਨਾਨਕ' ਨਾਂ ਆਉਂਦਾ ਹੈ, ਇਸ ਲਈ ਟੀਕਿਆਂ ਵਿੱਚ ਇਹ ਗੁਰੂ ਜੀ ਦਾ ਆਪਣਾ ਮੰਨਿਆ ਗਿਆ ਹੈ: ਦਰਪਣ ਅਨੁਸਾਰ ਮਰਦਾਨੇ ਨੂੰ ਸੁਣਾਇਆ ਹੋਇਆ, ਸ਼ਬਦਾਰਥ ਅਨੁਸਾਰ ਮਰਦਾਨੇ ਦੀ ਥਾਂ ਹੋ ਕੇ ਲਿਖਿਆ ਹੋਇਆ।",
+    "en": "Mardana: Bhai Mardana, Guru Nanak Dev Ji's companion, who played the rebab. The salok carries the name Nanak, so the commentaries take it as the Guru's own: by the Darpan spoken to Mardana, by the Shabdarth written in Mardana's voice.",
     "facts": [
      {
-      "fact": "the three saloks are the First Guru's, spoken to Mardana; he could not have used the name Nanak in verses of his own",
+      "fact": "the salok has the name Nanak, which Mardana could not have used in verses of his own; it is the First Guru's, spoken to Mardana",
       "type": "commentary",
-      "source": "Darpan, Ang 553 (ਨੋਟ on the heading)",
-      "check": null
+      "source": "Darpan, Ang 553 (ਨੋਟ on the heading); the Faridkot Teeka, Ang 553, too: the Guru answers Mardana's question",
+      "check": "corrected",
+      "was": "the footnote gave the Darpan's reading alone, and said it of all three saloks; the third has neither the heading nor the name Nanak, and the Encyclopaedia of Sikhism takes one of the three as Mardana's own"
+     },
+     {
+      "fact": "the name Nanak shows the salok to be the Guru's; the 1 of the heading ਸਲੋਕੁ ਮਰਦਾਨਾ ੧ stands for the First Guru",
+      "type": "commentary",
+      "source": "Santhya, pothi 7, Ang 553 (ਨਿਰੁਕਤ on ਸਲੋਕ ਮਰਦਾਨਾ ੧)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Guru Nanak Dev Ji writes on Bhai Mardana's behalf (ਮਰਦਾਨੇ ਵਲੋਂ ਹੋ ਕੇ)",
+      "type": "commentary",
+      "source": "Shabdarth (SGPC 2009), vol. 2, Ang 553, note on ਮਰਦਾਨਾ ੧",
+      "check": "confirmed"
      },
      {
       "fact": "Mardana was Guru Nanak Dev Ji's companion on his travels and played the rabab",
       "type": "history",
       "source": "https://en.wikipedia.org/wiki/Bhai_Mardana ; https://eos.learnpunjabi.org/MARDANA%20BHAI%20(1459-1534).html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -86,20 +114,21 @@
   ],
   "553.7": [
    {
-    "pa": "ਅਠਾਰਾਂ ਵਰਣ: ਫ਼ਰੀਦਕੋਟੀ ਟੀਕੇ ਅਨੁਸਾਰ ਹਿੰਦੂ ਸਮਾਜ ਦੇ ਚਾਰ ਵਰਣ (ਬ੍ਰਾਹਮਣ, ਖੱਤਰੀ, ਵੈਸ਼, ਸ਼ੂਦਰ), ਅਤੇ ਚੌਦਾਂ ਹੋਰ ਜਾਤਾਂ, ਜੋ ਇਹਨਾਂ ਚਾਰਾਂ ਦੇ ਆਪਸ ਵਿੱਚ ਰਲਣ ਤੋਂ ਬਣੀਆਂ ਮੰਨੀਆਂ ਜਾਂਦੀਆਂ ਸਨ।",
-    "en": "The eighteen castes: by the Faridkot Teeka, the four varnas of Hindu society (Brahmin, Khatri, Vaish, Shudra) and fourteen more castes that were held to have come from the mixing of these four.",
+    "pa": "ਅਠਾਰਾਂ ਵਰਣ: ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਤੇ ਸ਼ਬਦਾਰਥ ਅਨੁਸਾਰ ਹਿੰਦੂ ਸਮਾਜ ਦੇ ਚਾਰ ਵਰਣ (ਬ੍ਰਾਹਮਣ, ਖੱਤਰੀ, ਵੈਸ਼, ਸ਼ੂਦਰ) ਅਤੇ ਚੌਦਾਂ ਹੋਰ ਜਾਤਾਂ, ਜੋ ਇਹਨਾਂ ਚਾਰਾਂ ਦੇ ਆਪਸ ਵਿੱਚ ਰਲਣ ਤੋਂ ਬਣੀਆਂ ਮੰਨੀਆਂ ਜਾਂਦੀਆਂ ਸਨ।",
+    "en": "The eighteen castes: by the Faridkot Teeka and the Shabdarth, the four varnas of Hindu society (Brahmin, Khatri, Vaish, Shudra) and fourteen more castes held to have come from the mixing of these four.",
     "facts": [
      {
       "fact": "the four varnas, by mixing, make eighteen: the four and fourteen mixed (sankar) castes",
       "type": "commentary",
-      "source": "Faridkot Teeka, Ang 553, on ਆਪੇ ਦਸ ਅਠ ਵਰਨ ਉਪਾਇਅਨੁ",
-      "check": null
+      "source": "Faridkot Teeka, Ang 553, on ਆਪੇ ਦਸ ਅਠ ਵਰਨ ਉਪਾਇਅਨੁ; Shabdarth (SGPC 2009), vol. 2, Ang 553, note on ਦਸ ਅਠ ਵਰਨ (4, then 6, 6 and the rest from mixed unions)",
+      "check": "corrected",
+      "was": "the Faridkot Teeka was given as the only source; the Shabdarth counts them the same way"
      },
      {
       "fact": "the four varnas are Brahmin, Khatri, Vaish and Shudra",
       "type": "commentary",
-      "source": "Darpan, Ang 861",
-      "check": null
+      "source": "Shabdarth (SGPC 2009), vol. 2, Ang 553, the same note; Darpan on ਚਾਰਿ ਵਰਨ (ਬ੍ਰਾਹਮਣ, ਖਤ੍ਰੀ, ਵੈਸ਼, ਸ਼ੂਦਰ)",
+      "check": "confirmed"
      }
     ]
    }
@@ -146,19 +175,19 @@
       "fact": "thirty-six ages means endless time",
       "type": "commentary",
       "source": "Darpan, Ang 555 (ਜੁਗ ਛਤੀਹ—੩੬ ਜੁਗ, ਬੇਅੰਤ ਸਮਾ)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "it is the darkness of the time before the world was made",
       "type": "commentary",
       "source": "Darpan on ਛਤੀਹ ਜੁਗ ਗੁਬਾਰੁ ਸਾ (Ang 949)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "in the state of sunn only God himself is, with no world and no scriptures",
       "type": "commentary",
       "source": "Darpan, Ang 555, meaning of the pauri; Santhya, pothi 7, Ang 555",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -175,19 +204,19 @@
       "fact": "jinn were created from smokeless fire",
       "type": "scripture",
       "source": "Quran 55:15 (https://quran.com/en/55/15/tafsirs?tafsirId=168)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "they are normally unseen, and many are held to be harmful",
       "type": "tradition",
       "source": "https://ebsco.com/research-starters/ethnic-and-cultural-studies/jinn-genie",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "jinn here means ghost",
       "type": "commentary",
       "source": "Darpan, Ang 556 (ਜਿੰਨ—ਭੂਤ)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -204,19 +233,19 @@
       "fact": "the rishi Narad laid down image worship",
       "type": "commentary",
       "source": "Santhya, pothi 7, Ang 556 (ਨਿਰੁਕਤ on ਨਾਰਦਿ)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "it is taught in the Pancharatra composed by him",
       "type": "commentary",
-      "source": "Shabdarth (SGPC 2009), vol. 2, Ang 556, note 23",
-      "check": null
+      "source": "Shabdarth (SGPC 2009), vol. 2, Ang 556, note 23; Faridkot Teeka, Ang 556 (ਨਾਰਦ ਪੰਚਰਾਤ੍ਰ); bhagavata-purana 1.3.8 (Narada taught the Pancharatra)",
+      "check": "confirmed"
      },
      {
       "fact": "Narada is a sage of the Puranas",
       "type": "scripture",
       "source": "bhagavata-purana 1.6.32-1.6.33",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -226,26 +255,6 @@
     "key": "sudh",
     "from": [
      0
-    ]
-   }
-  ],
-  "557.2": [
-   {
-    "pa": "ਕਾਮਣ: ਟੂਣੇ, ਜਿਨ੍ਹਾਂ ਨਾਲ ਮੰਨਿਆ ਜਾਂਦਾ ਸੀ ਕਿ ਔਰਤ ਆਪਣੇ ਪਤੀ ਨੂੰ ਵੱਸ ਵਿੱਚ ਕਰ ਲੈਂਦੀ ਹੈ। ਜੰਞ ਢੁੱਕਣ ਵੇਲੇ ਕੁੜੀਆਂ ਜੋ ਗੀਤ ਇਸ ਖ਼ਿਆਲ ਨਾਲ ਗਾਉਂਦੀਆਂ ਸਨ ਕਿ ਲਾੜਾ ਵਹੁਟੀ ਦੇ ਕਹੇ ਵਿੱਚ ਰਹੇ, ਉਹਨਾਂ ਨੂੰ ਵੀ ਕਾਮਣ ਕਹਿੰਦੇ ਹਨ।",
-    "en": "The love-charm (kaaman): a charm by which, it was believed, a wife could win her husband over. The songs girls sang when the groom's party arrived, so that he would do as his bride says, are called kaaman too.",
-    "facts": [
-     {
-      "fact": "kaaman are charms to bring the husband under one's sway; at a wedding girls sing songs with that idea when the groom's party arrives",
-      "type": "commentary",
-      "source": "Darpan, Ang 557 (ਨੋਟ on ਕਾਮਣ)",
-      "check": null
-     },
-     {
-      "fact": "charms that women work to bring a husband under their sway",
-      "type": "commentary",
-      "source": "Shabdarth (SGPC 2009), vol. 2, Ang 725 (note on ਕਾਮਣ)",
-      "check": null
-     }
     ]
    }
   ],
@@ -261,19 +270,19 @@
       "fact": "in Saavan the dark clouds make the peacocks sing; the sight wakes the pain of separation",
       "type": "commentary",
       "source": "Darpan, Ang 557",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "in Saavan the rains fall and the wife longs for the husband gone abroad",
       "type": "scripture",
       "source": "guru-granth-sahib 1108 (Tukhari Barahmaha, ਸਾਵਣਿ ਸਰਸ ਮਨਾ)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Saavan is mid-July to mid-August",
       "type": "history",
       "source": "https://en.wikipedia.org/wiki/Punjabi_calendar",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -287,14 +296,14 @@
      {
       "fact": "the chooda is a set of bangles, usually red with white, worn by brides from the wedding",
       "type": "tradition",
-      "source": "https://en.wikipedia.org/wiki/Choora ; https://www.yahoo.com/gma/significance-chooda-kalire-punjabi-bride-102016599.html",
-      "check": null
+      "source": "Santhya, pothi 7, Ang 558 (ਚੂੜਾ: the red bangles a bride puts on at her wedding); https://en.wikipedia.org/wiki/Choora ; https://www.yahoo.com/gma/significance-chooda-kalire-punjabi-bride-102016599.html",
+      "check": "confirmed"
      },
      {
       "fact": "vermilion in the hair parting marks a married woman",
       "type": "tradition",
       "source": "https://en.wikipedia.org/wiki/Sindoor",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -307,23 +316,23 @@
     ]
    },
    {
-    "pa": "ਕਿਸਨੁ ਕ੍ਰਿਸ਼ਨ ਜੀ ਦਾ ਨਾਂ ਹੈ, ਪਰ ਦਰਪਣ ਅਨੁਸਾਰ ਇੱਥੇ ਇਸ ਦਾ ਮਤਲਬ ਵਿਸ਼ਨੂੰ ਹੈ। ਪੁਰਾਣਾਂ ਵਿੱਚ ਕ੍ਰਿਸ਼ਨ ਜੀ ਅਤੇ ਰਾਮ ਜੀ ਵਿਸ਼ਨੂੰ ਦੇ ਅਵਤਾਰ ਹਨ।",
-    "en": "Kisan is Krishna's name, but by the Darpan it means Vishnu here. In the Puranas Krishna and Ram are incarnations (avatars) of Vishnu.",
+    "pa": "ਕਿਸਨੁ ਕ੍ਰਿਸ਼ਨ ਜੀ ਦਾ ਨਾਂ ਹੈ, ਪਰ ਟੀਕਿਆਂ ਵਿੱਚ ਇੱਥੇ ਇਸ ਦਾ ਮਤਲਬ ਵਿਸ਼ਨੂੰ ਲਿਆ ਗਿਆ ਹੈ, ਕਿਉਂਕਿ ਪੁਰਾਣਾਂ ਵਿੱਚ ਕ੍ਰਿਸ਼ਨ ਜੀ ਵਿਸ਼ਨੂੰ ਦੇ ਅਵਤਾਰ ਹਨ।",
+    "en": "Kisan is Krishna's name, but the commentaries take it here as Vishnu, because in the Puranas Krishna is an incarnation (avatar) of Vishnu.",
     "from": [
      0
     ],
     "facts": [
      {
-      "fact": "ਕਿਸਨੁ here is Vishnu, busy taking incarnations",
+      "fact": "ਕਿਸਨੁ here is Vishnu, ever busy taking incarnations",
       "type": "commentary",
-      "source": "Darpan, Ang 559",
-      "check": null
+      "source": "Darpan, Ang 559; Faridkot Teeka, Ang 559; Santhya, pothi 7, Ang 559 (ਨਿਰੁਕਤ on ਕਿਸਨੁ: because Krishna is held to be Vishnu's avatar)",
+      "check": "confirmed"
      },
      {
-      "fact": "Rama and Krishna are counted among the incarnations of Vishnu",
+      "fact": "Krishna is counted among the incarnations of Vishnu",
       "type": "scripture",
-      "source": "bhagavata-purana 1.3.22-1.3.23",
-      "check": null
+      "source": "bhagavata-purana 1.3.23",
+      "check": "confirmed"
      }
     ]
    },
@@ -353,16 +362,17 @@
     ],
     "facts": [
      {
-      "fact": "ਕ੍ਰਿਸਨ ਮਾਲਾ is the Vaijayanti garland that Krishna wore",
+      "fact": "ਕ੍ਰਿਸਨ ਮਾਲਾ is the Vaijayanti garland; the Santhya says Krishna wore it, the Darpan calls it Vishnu's",
       "type": "commentary",
-      "source": "Darpan, Ang 567; Santhya, pothi 7, Ang 567",
-      "check": null
+      "source": "Santhya, pothi 7, Ang 567; Darpan, Ang 567",
+      "check": "corrected",
+      "was": "the fact had the Darpan say that Krishna wore it; the Darpan says it is Vishnu's. The footnote stands on the Santhya and the Bhagavata"
      },
      {
       "fact": "Krishna wears the Vaijayanti, made of flowers of five colours",
       "type": "scripture",
       "source": "bhagavata-purana 10.21.5",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -381,8 +391,8 @@
   ],
   "567.1": [
    {
-    "pa": "ਮੁਈਏ ('ਮਰ-ਜਾਣੀਏ') ਕਹਿ ਕੇ ਪੰਜਾਬ ਵਿੱਚ ਔਰਤਾਂ ਇੱਕ ਦੂਜੀ ਨੂੰ ਲਾਡ ਨਾਲ ਬੁਲਾਉਂਦੀਆਂ ਹਨ। ਇਸੇ ਲਈ ਅਰਥ ਵਿੱਚ 'ਹੇ ਪਿਆਰੀਏ' ਲਿਖਿਆ ਹੈ।",
-    "en": "Muiye (literally, O dead one) is a word by which Punjabi women fondly call one another. So the meaning says 'dear one'.",
+    "pa": "ਮੁਈਏ ਦਾ ਸਿੱਧਾ ਮਤਲਬ ਹੈ 'ਮਰੀ ਹੋਈਏ'। ਸ਼ਬਦਾਰਥ ਅਤੇ ਸੰਥਯਾ ਅਨੁਸਾਰ ਇਹ ਲਾਡ ਦਾ ਬੋਲ ਹੈ, ਜਿਵੇਂ ਪੰਜਾਬ ਵਿੱਚ ਔਰਤਾਂ ਇੱਕ ਦੂਜੀ ਨੂੰ 'ਮਰ-ਜਾਣੀਏ' ਕਹਿੰਦੀਆਂ ਹਨ; ਇਸੇ ਲਈ ਅਰਥ ਵਿੱਚ 'ਹੇ ਪਿਆਰੀਏ' ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ਪਹਿਲਾਂ ਇਹ ਉਹ ਜਿੰਦ ਹੈ ਜੋ ਮਾਇਆ ਦੇ ਮੋਹ ਵੱਲੋਂ ਮਰ ਚੁੱਕੀ ਹੈ, ਅਤੇ ਅੱਗੇ ਉਹ ਜੋ ਅੰਦਰੋਂ ਮਰ ਰਹੀ ਹੈ।",
+    "en": "Muiye is literally 'O dead one'. By the Shabdarth and the Santhya, it is how Punjabi women fondly call one another; so the meaning says 'dear one'. By the Darpan, it is first a soul dead to Maya's pull, and later a soul that is dying spiritually.",
     "from": [
      1
     ],
@@ -391,13 +401,20 @@
       "fact": "one woman fondly calls another ਮੁਈਏ or ਮਰ-ਜਾਣੀਏ",
       "type": "language",
       "source": "Shabdarth (SGPC 2009), vol. 2, Ang 567, note 29",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "it is no abuse here but said fondly, meaning 'dear one'",
       "type": "commentary",
-      "source": "Santhya, pothi 7, Ang 567-568 (on ਮੁਈਏ)",
-      "check": null
+      "source": "Santhya, pothi 7, Ang 567-568 (on ਮੁਈਏ); Faridkot Teeka, Ang 567 (ਪਿਆਰੀਏ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "ਮੁਈਏ: in the first stanza a soul now untouched by attachment to Maya; in the second, third and fourth, one bringing spiritual death on itself",
+      "type": "commentary",
+      "source": "Darpan, Ang 567-568",
+      "check": "corrected",
+      "was": "the footnote gave only the reading of the Santhya and the Shabdarth, as if it were the only one"
      }
     ]
    }
@@ -415,11 +432,14 @@
   "567.1": [
    {
     "from": 0,
-    "why": "it explains how our meaning treats the sung word Ram, not something the verse takes for granted; the many other chhants with the same Ram have no such note, and it was dropped at 435.14 for the same reason"
+    "why": "it explains how our meaning treats the sung word Ram, not something the verse takes for granted; the many other chhants with the same Ram have no such note, and it was dropped at 435.14 for the same reason",
+    "en": "Ram at the end of many lines of these Chhants is a sung word of the measure, a calling on the Lord; it is not rendered.",
+    "pa": "ਇਹਨਾਂ ਛੰਤਾਂ ਦੀਆਂ ਕਈ ਤੁਕਾਂ ਦੇ ਅਖ਼ੀਰ ਵਿੱਚ ਆਇਆ ਰਾਮ ਗਾਇਨ ਦੀ ਚਾਲ ਦਾ ਸ਼ਬਦ ਹੈ, ਪ੍ਰਭੂ ਨੂੰ ਪੁਕਾਰ; ਅਰਥ ਵਿੱਚ ਇਹ ਵੱਖਰਾ ਨਹੀਂ ਲਿਖਿਆ ਗਿਆ।"
    }
   ]
  },
  "meaning_fixes": [],
  "new_shared": {},
- "checked": false
+ "checked": true,
+ "applied": true
 }
