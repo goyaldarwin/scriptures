@@ -1,0 +1,906 @@
+{
+ "notes": {
+  "855.4": [
+   {
+    "key": "bithal",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "cowrie"
+   }
+  ],
+  "856.1": [
+   {
+    "pa": "ਕਬੀਰ ਜੀ ਜੁਲਾਹੇ ਸਨ। ਪਹਿਲੇ ਦੋ ਬੰਦਾਂ ਅਤੇ ਰਹਾਉ ਵਿੱਚ ਉਹ ਆਪਣੀ ਮਾਂ ਦਾ ਗਿਲਾ ਉਸ ਦੇ ਆਪਣੇ ਬੋਲਾਂ ਵਿੱਚ ਦੱਸਦੇ ਹਨ; ਪਿਛਲੇ ਦੋ ਬੰਦਾਂ ਵਿੱਚ ਉਸ ਨੂੰ ਜਵਾਬ ਦਿੰਦੇ ਹਨ। ਮਾਂ ਆਪਣੀ ਜਿਠਾਣੀ (ਜੇਠ ਦੀ ਪਤਨੀ) ਅਤੇ ਦਿਰਾਣੀ (ਦਿਓਰ ਦੀ ਪਤਨੀ) ਨਾਲ ਗੱਲ ਕਰਦੀ ਹੈ।",
+    "en": "Kabir was a weaver. In the first two stanzas and the Rahao he gives his mother's complaint in her own words; in the last two he answers her. She speaks to the wives of her husband's elder and younger brothers.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Kabir himself sets out his mother's attitude and complaints, and then his own practice",
+      "type": "commentary",
+      "source": "Darpan, Ang 856 (the note after the word notes of ਨਿਤ ਉਠਿ ਕੋਰੀ, darpan.txt lines 105004-105007)",
+      "check": null
+     },
+     {
+      "fact": "she complains that her weaver son has left his work at the loom",
+      "type": "commentary",
+      "source": "Darpan, Ang 856 (ਅਰਥ, stanzas 1-2)",
+      "check": null
+     },
+     {
+      "fact": "Kabir was a weaver of Kashi",
+      "type": "scripture",
+      "source": "guru-granth-sahib 328.5, 482.3",
+      "check": null
+     },
+     {
+      "fact": "jethani and dirani are the wives of the husband's elder and younger brothers",
+      "type": "language",
+      "source": "Platts, जेठानी and देवरानी",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "prahlad"
+   }
+  ],
+  "856.2": [
+   {
+    "key": "unstruck-sound"
+   },
+   {
+    "key": "dhru"
+   },
+   {
+    "key": "prahlad"
+   }
+  ],
+  "856.4": [
+   {
+    "key": "bhagat-jaidev",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "bhagat-namdev"
+   },
+   {
+    "key": "sudama",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "four-padarath"
+   }
+  ],
+  "858.1": [
+   {
+    "key": "eighteen-siddhis"
+   }
+  ],
+  "858.2": [
+   {
+    "pa": "ਡੂਮ: ਗਾਉਣ-ਵਜਾਉਣ ਵਾਲਿਆਂ (ਮਿਰਾਸੀਆਂ) ਦੀ ਜਾਤ, ਜਿਸ ਨੂੰ ਜਾਤ ਦਾ ਮਾਣ ਕਰਨ ਵਾਲੇ ਨੀਵੀਂ ਗਿਣਦੇ ਸਨ।",
+    "en": "Dom: a caste of singers and musicians (mirasis), which people who were proud of their own caste counted low.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Dom here is the doom, the mirasi",
+      "type": "commentary",
+      "source": "Darpan, Ang 858 (word note on ਡੋਮ)",
+      "check": null
+     },
+     {
+      "fact": "the caste was counted low",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 858 (on ਡੋਮ ਚੰਡਾਰ, faridkot.txt line 102560)",
+      "check": null
+     },
+     {
+      "fact": "ḍom: a low caste of Hindus, and a caste of Muslims whose men are musicians and whose women sing and dance",
+      "type": "language",
+      "source": "Platts, डोम",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "chandal"
+   }
+  ],
+  "858.3": [
+   {
+    "pa": "ਟੀਕਿਆਂ ਵਿੱਚ ਕਥਾ ਹੈ ਕਿ ਇੱਕ ਰਾਜਕੁਮਾਰੀ ਨੇ ਸਿਰਫ਼ ਵਿਸ਼ਨੂੰ ਨਾਲ ਵਿਆਹ ਕਰਨ ਦਾ ਪ੍ਰਣ ਕੀਤਾ। ਇੱਕ ਬੰਦਾ ਵਿਸ਼ਨੂੰ ਦਾ ਭੇਸ ਬਣਾ ਕੇ, ਨਕਲੀ ਗਰੁੜ (ਵਿਸ਼ਨੂੰ ਦਾ ਪੰਛੀ) ਤੇ ਚੜ੍ਹ ਕੇ ਆਇਆ ਅਤੇ ਉਸ ਨੂੰ ਵਿਆਹ ਲਿਆ। ਜਦੋਂ ਉਸ ਦੇ ਪਿਉ ਤੇ ਵੈਰੀ ਨੇ ਹਮਲਾ ਕੀਤਾ ਅਤੇ ਬੰਦੇ ਨੂੰ ਲੜਨਾ ਪਿਆ, ਤਾਂ ਉਸ ਨੇ ਅਰਦਾਸ ਕੀਤੀ, ਅਤੇ ਵਿਸ਼ਨੂੰ ਨੇ ਆਪ ਉਸ ਨੂੰ ਜਿਤਾ ਕੇ ਉਸ ਦੀ ਇੱਜ਼ਤ ਰੱਖੀ।",
+    "en": "The commentaries tell that a princess vowed to marry only Vishnu. A man dressed up as Vishnu, riding a made-up Garuda (Vishnu's bird), and won her. When an enemy attacked her father and he had to fight, he prayed, and Vishnu himself helped him win and saved his honour.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the princess vowed to marry Vishnu; a man came as four-armed Vishnu on a contrived Garuda and married her; an enemy king attacked, and God came in person and gave him the victory",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 858 (on ਨ੍ਰਿਪ ਕੰਨਿਆ ਕੇ ਕਾਰਨੈ, faridkot.txt lines 102591-102603)",
+      "check": null
+     },
+     {
+      "fact": "the same story (the man a carpenter there), with the prayer of the helpless son-in-law and the victory; it names the Bhagat-mal and the Panchatantra, tantra 1",
+      "type": "commentary",
+      "source": "Shabdarth (SGPC 1936-41), Ang 858, footnote on ਨ੍ਰਿਪ ਕੰਨਿਆ",
+      "check": null
+     },
+     {
+      "fact": "Garuda is the bird Vishnu rides",
+      "type": "language",
+      "source": "Monier-Williams, गरुड",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "chatrik"
+   }
+  ],
+  "859.1": [
+   {
+    "pa": "ਚਉਪਦੇ: ਚਾਰ ਬੰਦਾਂ ਵਾਲੇ ਸ਼ਬਦ (ਚਉ, ਚਾਰ; ਪਦ, ਬੰਦ)।",
+    "en": "Chaupade: hymns of four stanzas (chau, four; pad, stanza).",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "pad is a stanza, and chaupade are shabads of four stanzas",
+      "type": "commentary",
+      "source": "Darpan, Ang 96 (word note on ਚਉਪਦੇ); footnotes 94.1 and 728.1 say the same",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "861.1": [
+   {
+    "key": "kasumbha",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "four-ashrams",
+    "from": [
+     1
+    ]
+   },
+   {
+    "key": "sandalwood"
+   }
+  ],
+  "862.1": [
+   {
+    "key": "nirgun-sargun",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "862.2": [
+   {
+    "key": "monkey-trap",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "kasumbha"
+   },
+   {
+    "key": "five-creatures",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "864.1": [
+   {
+    "key": "inverted-lotus",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "865.2": [
+   {
+    "key": "five-vices"
+   },
+   {
+    "key": "four-sources",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "three-gunas",
+    "from": [
+     1
+    ]
+   }
+  ],
+  "866.1": [
+   {
+    "key": "five-vices"
+   }
+  ],
+  "867.1": [
+   {
+    "key": "five-vices"
+   }
+  ],
+  "868.1": [
+   {
+    "key": "womb-fire"
+   }
+  ],
+  "870.4": [
+   {
+    "pa": "ਰਵਾਇਤ ਅਨੁਸਾਰ ਬਨਾਰਸ ਵਿੱਚ ਸੁਲਤਾਨ ਸਿਕੰਦਰ ਲੋਧੀ ਕੋਲ ਕਬੀਰ ਜੀ ਦੀ ਸ਼ਿਕਾਇਤ ਹੋਈ ਕਿ ਉਹ ਧਰਮ ਦੇ ਉਲਟ ਚੱਲਦੇ ਹਨ। ਉਹਨਾਂ ਨੂੰ ਬੰਨ੍ਹ ਕੇ ਹਾਥੀ ਅੱਗੇ ਸੁੱਟਿਆ ਗਿਆ ਕਿ ਹਾਥੀ ਮਿੱਧ ਦੇਵੇ, ਪਰ ਹਾਥੀ ਨੇ ਉਹਨਾਂ ਨੂੰ ਕੁਝ ਨਹੀਂ ਕਿਹਾ। ਇੱਥੇ ਕਬੀਰ ਜੀ ਆਪ ਇਹ ਗੱਲ ਦੱਸਦੇ ਹਨ।",
+    "en": "By tradition Kabir was accused before Sultan Sikandar Lodi at Banaras of going against religion. He was tied up and thrown before an elephant to be trampled, but the elephant would not harm him. Kabir himself tells of it here.",
+    "facts": [
+     {
+      "fact": "a complaint was made to the emperor that Kabir had left Muslim law; he was thrown before an elephant and came to no harm, and then told people what had happened",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 870 (before ਭੁਜਾ ਬਾਂਧਿ, faridkot.txt lines 103972-103979)",
+      "check": null
+     },
+     {
+      "fact": "it was at Banaras in the time of Sikandar Lodi",
+      "type": "commentary",
+      "source": "Shabdarth (SGPC 1936-41), Ang 870, footnote",
+      "check": null
+     },
+     {
+      "fact": "the story of Sikandar Lodi, the elephant and Kabir is told as a story, which a historian doubts: so 'by tradition'",
+      "type": "tradition",
+      "source": "https://blog.sufinama.org/kabir-as-depicted-in-the-persian-sufistic-and-historical-works-dr-qamaruddin/ ; https://sikhnet.com/node/92604 (both opened)",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "qazi"
+   },
+   {
+    "key": "fourth-state",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "871.2": [
+   {
+    "pa": "ਪਹਿਲੇ ਤਿੰਨ ਬੰਦਾਂ ਵਿੱਚ ਕਬੀਰ ਜੀ ਘਰ ਵਾਲਿਆਂ ਦਾ ਗਿਲਾ ਦੱਸਦੇ ਹਨ, ਜੋ ਰਵਾਇਤ ਅਨੁਸਾਰ ਉਹਨਾਂ ਦੀ ਪਤਨੀ ਲੋਈ ਦਾ ਹੈ; ਚੌਥੇ ਵਿੱਚ ਉਸ ਨੂੰ ਜਵਾਬ ਦਿੰਦੇ ਹਨ। ਮੁੰਡੀਏ (ਮੁੰਨੇ ਸਿਰਾਂ ਵਾਲੇ) ਘਰ ਆਉਂਦੇ ਸਾਧ ਹਨ; ਪਹਿਲੇ ਦੋ ਬੰਦਾਂ ਵਿੱਚ 'ਇਹ ਮੁੰਡੀਆ' ਕਬੀਰ ਜੀ ਆਪ ਹਨ।",
+    "en": "In the first three stanzas Kabir gives the complaint of his household, by tradition his wife Loi's; in the fourth he answers her. The shaven ones (mundia) are the holy men who visit them; in the first two stanzas the shaven one is Kabir himself.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "stanzas 1-3 are the worldly person's complaint, the last the devotee's answer; the words are Kabir's own, telling his wife's dislike of the visitors",
+      "type": "commentary",
+      "source": "Darpan, Ang 871 (the notes before the word notes and after stanza 3)",
+      "check": null
+     },
+     {
+      "fact": "'this mundia' is the husband, Kabir, in lines 4 and 5; the mundias are the holy company",
+      "type": "commentary",
+      "source": "Darpan, Ang 871 (ਇਆ ਮੁੰਡੀਆ ਸਿਰਿ; ਮੁੰਡੀਆ)",
+      "check": null
+     },
+     {
+      "fact": "Loi complains of Kabir leaving his work to serve holy men, and the last line is his answer",
+      "type": "commentary",
+      "source": "Shabdarth (SGPC 1936-41), Ang 871, footnote",
+      "check": null
+     },
+     {
+      "fact": "Loi was by tradition Kabir's wife",
+      "type": "tradition",
+      "source": "Shabdarth (SGPC 1936-41), Ang 484, notes on ਲੋਈ (sgpc-1936-41.txt line 57243)",
+      "check": null
+     }
+    ]
+   },
+   {
+    "pa": "ਇਹ ਜੁਲਾਹੇ ਦੇ ਸੰਦ ਹਨ, ਜੋ ਵਿਹਲੇ ਪਏ ਹਨ; ਕਬੀਰ ਜੀ ਜੁਲਾਹੇ ਸਨ। ਪਾਣ ਆਟੇ ਦੀ ਲੇਵੀ ਹੈ, ਜੋ ਬੁਣਨ ਤੋਂ ਪਹਿਲਾਂ ਸੂਤ ਨੂੰ ਲਾਈ ਜਾਂਦੀ ਹੈ। ਨਾਲ ਵਿੱਚ ਧਾਗੇ ਦੀ ਨਲੀ ਪਾਈ ਜਾਂਦੀ ਹੈ, ਅਤੇ ਤੁਰੀ ਉੱਤੇ ਬੁਣਿਆ ਕੱਪੜਾ ਵਲੇਟਿਆ ਜਾਂਦਾ ਹੈ।",
+    "en": "These are a weaver's tools, lying unused; Kabir was a weaver. The sizing (paan) is flour paste put on the thread before weaving, and the bobbin (naal) holds the thread as it goes across.",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "paan: flour starch put on yarn before weaving; turi: the beam on which the woven cloth is wound; naal: what holds the bobbin of thread; they lie unused",
+      "type": "commentary",
+      "source": "Darpan, Ang 871 (word notes and stanza 1)",
+      "check": null
+     },
+     {
+      "fact": "Kabir was a weaver",
+      "type": "scripture",
+      "source": "guru-granth-sahib 328.5, 482.3",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "872.1": [
+   {
+    "pa": "ਨਾਰਦ: ਪੁਰਾਣਾਂ ਦਾ ਇੱਕ ਰਿਸ਼ੀ। ਕਹਿੰਦੇ ਹਨ ਕਿ ਉਸ ਨੂੰ ਦੇਵਤਿਆਂ ਅਤੇ ਬੰਦਿਆਂ ਵਿੱਚ ਝਗੜੇ ਪਵਾਉਣ ਦਾ ਸ਼ੌਕ ਸੀ। ਇੱਥੇ ਪੰਜ ਇੰਦਰਿਆਂ ਨੂੰ ਨਾਰਦ ਆਖਿਆ ਹੈ, ਕਿਉਂਕਿ ਮਾਇਆ ਦੇ ਅਸਰ ਵਿੱਚ ਉਹ ਬੰਦੇ ਦੇ ਅੰਦਰ ਗੜਬੜ ਪਾਉਂਦੇ ਹਨ।",
+    "en": "Narad: a sage of the Puranas, said to enjoy stirring up quarrels between gods and people. Here the five senses are called Narads because, drawn by Maya, they stir up trouble within a person.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Narad was fond of setting gods and people quarrelling; here he is the senses, which under Maya's sway disturb a person's inner life",
+      "type": "commentary",
+      "source": "Darpan, Ang 872 (word note on ਨਾਰਦ)",
+      "check": null
+     },
+     {
+      "fact": "the five Narads are the senses",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 872 (on ਪਾਂਚ ਨਾਰਦ)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "872.3": [
+   {
+    "pa": "ਇਹ ਚਾਰੇ ਗਾਲ੍ਹ ਵਾਂਗ ਵਰਤੇ ਜਾਂਦੇ ਲਫ਼ਜ਼ ਹਨ: ਕੂਟਨ, ਦੱਲਾ ਜਾਂ ਠੱਗ ('ਕੁੱਟਣ ਵਾਲਾ' ਵੀ); ਨਾਚਨ, ਨੱਚਣ ਵਾਲਾ ਕੰਜਰ; ਬਜਾਰੀ, ਬਜ਼ਾਰਾਂ ਵਿੱਚ ਫਿਰਨ ਵਾਲਾ ਮਸ਼ਕਰਾ; ਤਸਕਰ, ਚੋਰ। ਕਬੀਰ ਜੀ ਹਰ ਇੱਕ ਨੂੰ ਚੰਗਾ ਮਤਲਬ ਦਿੰਦੇ ਹਨ।",
+    "en": "These four are words of abuse: kootan, a pimp or cheat (kootna also means to pound); nachan, a dancing man; bajari, a loafer or clown of the bazaar; taskar, a thief. Kabir gives each a good meaning.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "kootan: cheat, pimp, also one who pounds; nachan: kanjar; bajari: one who wanders the bazaars, a clown; taskar: thief; Kabir gives each another sense",
+      "type": "commentary",
+      "source": "Darpan, Ang 872 (word notes and meaning of ਕੂਟਨੁ ਸੋਇ)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "873.1": [
+   {
+    "key": "saringpani"
+   }
+  ],
+  "873.2": [
+   {
+    "key": "ashvamedh",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "pind",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "six-duties",
+    "from": [
+     1
+    ]
+   },
+   {
+    "pa": "ਪ੍ਰਯਾਗ (ਇਲਾਹਾਬਾਦ), ਗਇਆ ਅਤੇ ਬਨਾਰਸ ਹਿੰਦੂਆਂ ਦੇ ਵੱਡੇ ਤੀਰਥ ਹਨ; ਗਇਆ ਜਾ ਕੇ ਮਰੇ ਹੋਏ ਵੱਡਿਆਂ ਲਈ ਪਿੰਡ ਦਿੱਤੇ ਜਾਂਦੇ ਹਨ। ਅਸਿ ਬਨਾਰਸ ਦੀ ਇੱਕ ਨਦੀ ਹੈ। ਸ਼ਿਵ ਅਤੇ ਸ਼ਕਤੀ ਦੀ ਗੱਲਬਾਤ, ਦਰਪਣ ਅਨੁਸਾਰ, ਰਾਮਾਇਣ ਹੈ, ਜੋ ਕਹਿੰਦੇ ਹਨ ਸ਼ਿਵ ਨੇ ਪਾਰਬਤੀ ਨੂੰ ਸੁਣਾਈ ਸੀ।",
+    "en": "Prayag (Allahabad), Gaya and Banaras are great Hindu tiraths; Gaya is where pinds are offered for the dead. The Asi is a stream at Banaras. The dialogue of Shiva and Shakti is, by the Darpan, the Ramayana, which Shiva is said to have told to Parvati.",
+    "from": [
+     0,
+     1
+    ],
+    "facts": [
+     {
+      "fact": "Prag is the Hindu tirath now called Allahabad; Gaya is a Hindu tirath where rites for the dead are done; Asi is the stream that runs by Banaras",
+      "type": "commentary",
+      "source": "Darpan, Ang 873 (word notes on ਪ੍ਰਾਗ, ਗਇਆ, ਅਸਿ)",
+      "check": null
+     },
+     {
+      "fact": "pinds are offered for the forefathers at Gaya",
+      "type": "commentary",
+      "source": "Darpan, Ang 873 (ਅਰਥ, stanza 2)",
+      "check": null
+     },
+     {
+      "fact": "Siva sakat sanbaad is the talk of Shiva and Parvati, the Ramayana",
+      "type": "commentary",
+      "source": "Darpan, Ang 873 (word note on ਸਿਵਾ ਸਕਤਿ ਸੰਬਾਦ)",
+      "check": null
+     },
+     {
+      "fact": "Shiva tells Parvati the story of Ram",
+      "type": "scripture",
+      "source": "manas bal.35.cau6, bal.47.do47",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "873.3": [
+   {
+    "key": "deer-bell"
+   }
+  ],
+  "873.4": [
+   {
+    "key": "bithal",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "dhru",
+    "from": [
+     1
+    ]
+   },
+   {
+    "key": "narad"
+   }
+  ],
+  "874.2": [
+   {
+    "key": "prahlad",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "ajamal",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "ganika",
+    "from": [
+     0
+    ]
+   },
+   {
+    "pa": "ਪੂਤਨਾ: ਇੱਕ ਰਾਖਸ਼ਣੀ, ਜਿਸ ਨੂੰ ਰਾਜੇ ਕੰਸ ਨੇ ਬਾਲਕ ਕ੍ਰਿਸ਼ਨ ਨੂੰ ਮਾਰਨ ਲਈ ਭੇਜਿਆ ਸੀ। ਪੁਰਾਣਾਂ ਦੀ ਕਥਾ ਵਿੱਚ ਉਸ ਨੇ ਛਾਤੀਆਂ ਤੇ ਜ਼ਹਿਰ ਲਾ ਕੇ ਕ੍ਰਿਸ਼ਨ ਨੂੰ ਦੁੱਧ ਚੁੰਘਾਇਆ, ਪਰ ਕ੍ਰਿਸ਼ਨ ਨੇ ਉਸ ਦੀ ਜਾਨ ਹੀ ਚੂਸ ਲਈ, ਅਤੇ ਉਹ ਵੀ ਤਰ ਗਈ।",
+    "en": "Putna: a demoness whom King Kans sent to kill the child Krishna. In the Puranas' story she put poison on her breasts and suckled him, but he sucked out her life, and even she was saved.",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "Putana, killer of infants, was sent by Kans",
+      "type": "scripture",
+      "source": "bhagavata-purana 10.6.2",
+      "check": null
+     },
+     {
+      "fact": "she gave Krishna her poisoned breast, and he sucked out her life",
+      "type": "scripture",
+      "source": "bhagavata-purana 10.6.10",
+      "check": null
+     },
+     {
+      "fact": "she attained liberation",
+      "type": "scripture",
+      "source": "bhagavata-purana 10.6.35",
+      "check": null
+     },
+     {
+      "fact": "she put poison on her breasts",
+      "type": "commentary",
+      "source": "Darpan, Ang 874 (word note on ਪੂਤਨਾ)",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "dropadi",
+    "from": [
+     1
+    ]
+   },
+   {
+    "key": "ahalya",
+    "from": [
+     1
+    ]
+   },
+   {
+    "pa": "ਕੇਸੀ: ਇੱਕ ਦੈਂਤ, ਜਿਸ ਨੂੰ ਕੰਸ ਨੇ ਕ੍ਰਿਸ਼ਨ ਜੀ ਨੂੰ ਮਾਰਨ ਲਈ ਭੇਜਿਆ ਸੀ। ਉਹ ਬਹੁਤ ਵੱਡਾ ਘੋੜਾ ਬਣ ਕੇ ਆਇਆ, ਅਤੇ ਕ੍ਰਿਸ਼ਨ ਜੀ ਨੇ ਉਸ ਨੂੰ ਮਾਰ ਦਿੱਤਾ।",
+    "en": "Keshi: a demon whom Kans sent to kill Krishna. He came in the form of a huge horse, and Krishna killed him.",
+    "from": [
+     2
+    ],
+    "facts": [
+     {
+      "fact": "Kans told Keshi to kill Krishna",
+      "type": "scripture",
+      "source": "bhagavata-purana 10.36.20",
+      "check": null
+     },
+     {
+      "fact": "he came as a gigantic horse",
+      "type": "scripture",
+      "source": "bhagavata-purana 10.37.2",
+      "check": null
+     },
+     {
+      "fact": "Krishna killed him",
+      "type": "scripture",
+      "source": "bhagavata-purana 10.37.6-10.37.7, 10.37.26",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "kans",
+    "from": [
+     2
+    ]
+   },
+   {
+    "key": "krishna-kaliya",
+    "from": [
+     2
+    ]
+   }
+  ],
+  "874.3": [
+   {
+    "pa": "ਭੈਰਉ: ਸ਼ਿਵ ਦਾ ਇੱਕ ਡਰਾਉਣਾ ਰੂਪ। ਸੀਤਲਾ: ਉਹ ਦੇਵੀ ਜਿਸ ਦਾ ਗੁੱਸਾ ਲੋਕ ਚੇਚਕ (ਮਾਤਾ) ਦੀ ਬੀਮਾਰੀ ਨੂੰ ਸਮਝਦੇ ਸਨ; ਉਸ ਦੀ ਸਵਾਰੀ ਖੋਤਾ ਹੈ। ਮਹਾ ਮਾਈ ਅਤੇ ਭਵਾਨੀ ਦੇਵੀ ਪਾਰਬਤੀ ਜਾਂ ਦੁਰਗਾ ਦੇ ਨਾਂ ਹਨ।",
+    "en": "Bhairau: a fearsome form of Shiva. Sitala: the goddess whose anger people took smallpox to be; she rides a donkey. Maha Mai and Bhavani are names of the goddess Parvati, or Durga.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Bhairau is one of Shiva's eight fearsome forms; Sitala is the goddess of smallpox and rides a donkey; Maha Mai is Parvati, Bhavani Durga",
+      "type": "commentary",
+      "source": "Darpan, Ang 874 (word notes on ਭੈਰਉ ਭੂਤ ਸੀਤਲਾ ਧਾਵੈ)",
+      "check": null
+     },
+     {
+      "fact": "people took smallpox to be the goddess Sitala's anger",
+      "type": "tradition",
+      "source": "the checked footnotes of guru-granth-sahib 200.3 and 627.4",
+      "check": null
+     }
+    ]
+   },
+   {
+    "pa": "ਦਰਪਣ ਅਤੇ ਸ਼ਬਦਾਰਥ ਅਨੁਸਾਰ ਜੋ ਜਿਸ ਦੇਵਤੇ ਨੂੰ ਪੂਜਦਾ ਹੈ, ਉਹ ਵੱਧ ਤੋਂ ਵੱਧ ਉਸੇ ਵਰਗਾ ਬਣ ਸਕਦਾ ਹੈ: ਸੀਤਲਾ ਦਾ ਪੁਜਾਰੀ ਖੋਤੇ ਤੇ ਚੜ੍ਹਦਾ ਹੈ, ਸ਼ਿਵ ਦਾ ਬਲਦ ਤੇ, ਅਤੇ ਦੇਵੀ ਦਾ ਪੁਜਾਰੀ ਔਰਤ ਬਣ ਕੇ ਜੰਮਦਾ ਹੈ। ਗੀਤਾ ਵੀ ਕਹਿੰਦੀ ਹੈ ਕਿ ਦੇਵਤਿਆਂ ਨੂੰ ਪੂਜਣ ਵਾਲੇ ਦੇਵਤਿਆਂ ਕੋਲ ਜਾਂਦੇ ਹਨ, ਅਤੇ ਪ੍ਰਭੂ ਨੂੰ ਪੂਜਣ ਵਾਲੇ ਪ੍ਰਭੂ ਕੋਲ।",
+    "en": "By the Darpan and the Shabdarth, one who worships a god can at most become like that god: so Sitala's worshipper rides a donkey, Shiva's a bull, and the goddess's is born a woman. The Gita too says that those who worship the gods go to the gods, and those who worship God come to him.",
+    "facts": [
+     {
+      "fact": "a worshipper can at most take the form of the one he worships",
+      "type": "commentary",
+      "source": "Darpan, Ang 874 (ਸ਼ਬਦ ਦਾ ਭਾਵ, and the meaning of stanza 3)",
+      "check": null
+     },
+     {
+      "fact": "the same, by ਜੈਸਾ ਸੇਵੈ ਤੈਸੋ ਹੋਇ",
+      "type": "commentary",
+      "source": "Shabdarth (SGPC 1936-41), Ang 874, note on ਖਰ ਬਾਹਨੁ",
+      "check": null
+     },
+     {
+      "fact": "those vowed to the gods go to the gods, worshippers of spirits to the spirits, and God's worshippers to him",
+      "type": "scripture",
+      "source": "bhagavad-gita 9.25",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "874.4": [
+   {
+    "key": "bithal"
+   },
+   {
+    "key": "gayatri"
+   },
+   {
+    "pa": "ਇਹ ਕਥਾਵਾਂ ਪਾਂਡਾ ਆਪ ਸੁਣਾਉਂਦਾ ਹੈ। ਸਰਾਪ ਨਾਲ ਗਾਇਤ੍ਰੀ ਗਾਂ ਬਣ ਗਈ, ਅਤੇ ਖੇਤ ਖਾਣ ਕਰਕੇ ਲੋਧਾ ਜਾਤ ਦੇ ਇੱਕ ਕਿਸਾਨ ਨੇ ਉਸ ਦੀ ਲੱਤ ਤੋੜ ਦਿੱਤੀ। ਸ਼ਿਵ ਨੂੰ ਇੱਕ ਮੋਦੀ (ਭੰਡਾਰੀ) ਦੇ ਘਰ ਦਾ ਖਾਣਾ ਪਸੰਦ ਨਾ ਆਇਆ, ਤਾਂ ਉਸ ਨੇ ਸਰਾਪ ਦੇ ਕੇ ਉਸ ਦਾ ਪੁੱਤਰ ਮਾਰ ਦਿੱਤਾ। ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਇਹ ਪੁੱਤਰ ਗਣੇਸ਼ ਹੈ, ਜਿਸ ਦਾ ਸਿਰ ਸ਼ਿਵ ਨੇ ਵੱਢਿਆ ਸੀ।",
+    "en": "These are stories the Pandit himself tells. By a curse the Gayatri became a cow, and a farmer of the Lodha caste broke her leg for eating his field. Shiva, not liking the meal at a storekeeper's house, cursed the man's son to death. The Faridkot Teeka takes the son to be Ganesh, whose head Shiva cut off.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the Pandit himself tells that the Gayatri, cursed to be a cow, ate a Lodha's field and had her leg broken; and that Shiva cursed the storekeeper's son to death",
+      "type": "commentary",
+      "source": "Darpan, Ang 874-875 (ਅਰਥ, stanzas 1-2)",
+      "check": null
+     },
+     {
+      "fact": "the Gayatri was cursed, became a cow and ruined fields; a Jatt of the Lodha people broke her leg; the food did not please Shiva, and he killed the boy by a curse",
+      "type": "commentary",
+      "source": "Shabdarth (SGPC 1936-41), Ang 874-875, notes on ਗਾਇਤ੍ਰੀ and ਮੋਦੀ",
+      "check": null
+     },
+     {
+      "fact": "modi's son taken as Ganesh, whom Parvati set at the door and whose head Shiva cut off; the Gayatri as a cursed cow in a farmer's field",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 874-875 (faridkot.txt lines 104604-104629)",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "ravan"
+   },
+   {
+    "pa": "ਦਰਪਣ ਅਨੁਸਾਰ ਦੋ ਅੱਖਾਂ ਹਨ: ਆਪਣੇ ਰਾਹ ਦੱਸਣ ਵਾਲੇ ਤੇ ਪੂਰਾ ਭਰੋਸਾ, ਅਤੇ ਰੱਬ ਨੂੰ ਹਰ ਥਾਂ ਵੇਖਣਾ। ਹਿੰਦੂ ਕੋਲ ਦੋਵੇਂ ਨਹੀਂ: ਉਹ ਆਪਣੇ ਇਸ਼ਟਾਂ ਬਾਰੇ ਇਹੋ ਜਿਹੀਆਂ ਕਥਾਵਾਂ ਸੁਣਾਉਂਦਾ ਹੈ, ਅਤੇ ਰੱਬ ਨੂੰ ਸਿਰਫ਼ ਮੰਦਰ ਵਿੱਚ ਵੇਖਦਾ ਹੈ। ਮੁਸਲਮਾਨ ਨੂੰ ਆਪਣੇ ਪੈਗ਼ੰਬਰ ਤੇ ਪੂਰਾ ਭਰੋਸਾ ਹੈ, ਪਰ ਉਹ ਰੱਬ ਨੂੰ ਸਿਰਫ਼ ਮਸੀਤ ਵਿੱਚ ਵੇਖਦਾ ਹੈ।",
+    "en": "By the Darpan, the two eyes are faith in one's own teachers and the sight of God everywhere. The Hindu has neither: he tells such stories of those he worships, and sees God only in the temple. The Muslim has full faith in his Prophet, but sees God only in the mosque.",
+    "facts": [
+     {
+      "fact": "one eye is holding to one's teacher in faith, the other the true sight of God; the Hindu lost both, the Muslim only the second, taking the mosque alone as God's house",
+      "type": "commentary",
+      "source": "Darpan, Ang 875 (the long note, and the meaning of stanza 4)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "875.2": [
+   {
+    "pa": "ਬਾਰਾਂ ਸਿਲਾਂ: ਸ਼ਿਵ ਦੇ ਬਾਰਾਂ ਮਸ਼ਹੂਰ ਪੱਥਰ ਦੇ ਲਿੰਗ (ਜੋਤਿਰਲਿੰਗ), ਜਿਨ੍ਹਾਂ ਦੀ ਪੂਜਾ ਸੋਮਨਾਥ, ਕੇਦਾਰ, ਬਨਾਰਸ, ਰਾਮੇਸ਼ਵਰ ਅਤੇ ਹੋਰ ਥਾਵਾਂ ਤੇ ਹੁੰਦੀ ਹੈ।",
+    "en": "The twelve stones: twelve famous stone lingas in which Shiva is worshipped (the jyotirlingas), at Somnath, Kedar, Banaras, Rameshvar and other places.",
+    "facts": [
+     {
+      "fact": "duadas sila are the twelve Shiva-lingas",
+      "type": "commentary",
+      "source": "Darpan, Ang 875 (word note on ਦੁਆਦਸ ਸਿਲਾ)",
+      "check": null
+     },
+     {
+      "fact": "the twelve jyotirlingas and their places",
+      "type": "scripture",
+      "source": "shiva-purana 4.1.21-4.1.24",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "grahan"
+   }
+  ],
+  "876.1": [
+   {
+    "pa": "ਸਹਸਕ੍ਰਿਤੀ: ਦਰਪਣ ਅਨੁਸਾਰ ਬੋਧੀਆਂ ਅਤੇ ਜੈਨੀਆਂ ਦੀਆਂ ਪ੍ਰਾਕ੍ਰਿਤ ਵਿੱਚ ਲਿਖੀਆਂ ਕਿਤਾਬਾਂ; ਪ੍ਰਾਕ੍ਰਿਤ ਸੰਸਕ੍ਰਿਤ ਨਾਲ ਮਿਲਦੀ ਇੱਕ ਪੁਰਾਣੀ ਬੋਲੀ ਹੈ। ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਸੰਸਕ੍ਰਿਤ ਦੀ ਵਿਆਕਰਣ।",
+    "en": "Sahaskriti: by the Darpan, the books of the Buddhists and Jains in Prakrit, an old language close to Sanskrit; by the Faridkot Teeka, Sanskrit grammar.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "sahsa kirta is the Prakrit form of the word Sanskrit; here the Buddhist and Jain books in Magadhi Prakrit",
+      "type": "commentary",
+      "source": "Darpan, Ang 876 (word note on ਸਹਸਾ ਕਿਰਤਾ)",
+      "check": null
+     },
+     {
+      "fact": "sansakrita, that is, grammar",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 876 (on ਕੋਈ ਪੜਤਾ ਸਹਸਾਕਿਰਤਾ)",
+      "check": null
+     },
+     {
+      "fact": "Prakrit: any language akin to Sanskrit",
+      "type": "language",
+      "source": "Monier-Williams, प्राकृत",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "876.2": [
+   {
+    "key": "narhari",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "877.2": [
+   {
+    "pa": "ਜੋਗੀ ਕਿਸੇ ਦੇ ਘਰ ਮੰਗਣ ਜਾਂਦਾ ਹੈ ਤਾਂ ਸਿੰਙੀ (ਸਿੰਙ ਦਾ ਛੋਟਾ ਵਾਜਾ) ਵਜਾਉਂਦਾ ਹੈ ਅਤੇ ਝੋਲੀ ਤੇ ਖੱਪਰ ਵਿੱਚ ਭਿੱਖਿਆ ਪਵਾਉਂਦਾ ਹੈ। ਇੱਥੇ ਗੁਰੂ ਜੀ ਦੱਸਦੇ ਹਨ ਕਿ ਉਹਨਾਂ ਦੀ ਆਪਣੀ ਸਿੰਙੀ, ਝੋਲੀ ਅਤੇ ਖੱਪਰ ਕੀ ਹਨ।",
+    "en": "A yogi who comes begging to a house blows his small horn (singi) and takes the alms in his bag and bowl. The Guru tells here what his own horn, bag and bowl are.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "a yogi goes to a householder's door, calls, blows the singi and takes alms in his bag",
+      "type": "commentary",
+      "source": "Darpan, Ang 877 (the note opening the word notes)",
+      "check": null
+     },
+     {
+      "fact": "pat is the yogi's begging bowl, the khappar",
+      "type": "commentary",
+      "source": "Shabdarth (SGPC 1936-41), Ang 877, note on ਪਤੁ",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "gorakh",
+    "from": [
+     1
+    ]
+   },
+   {
+    "pa": "ਇੱਥੇ ਗੁਰੂ ਜੀ ਗੋਰਖ ਨਾਂ ਪ੍ਰਭੂ ਨੂੰ ਦਿੰਦੇ ਹਨ, ਜਿਸ ਨੇ ਧਰਤੀ ਬਣਾਈ: 'ਗੋ' ਦਾ ਮਤਲਬ ਧਰਤੀ ਹੈ।",
+    "en": "Here the Guru gives the name Gorakh to God, who made the earth: 'go' means the earth.",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "the Guru's Gorakh is he who made the creation; goi is the earth",
+      "type": "commentary",
+      "source": "Darpan, Ang 877 (ਗੋਇ, and the meaning of the Rahao); Shabdarth, Ang 877 (ਗੋਰਖ: ਵਾਹਿਗੁਰੂ)",
+      "check": null
+     },
+     {
+      "fact": "go also means the earth",
+      "type": "language",
+      "source": "Monier-Williams, गो",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "877.3": [
+   {
+    "key": "machhindra",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "six-darshans"
+   }
+  ],
+  "878.2": [
+   {
+    "pa": "ਕੱਤਕ ਦੀ ਪੂਰਨਮਾਸ਼ੀ ਦੀ ਰਾਤ ਨੂੰ ਔਰਤਾਂ ਆਟੇ ਦੇ ਦੀਵੇ ਛੋਟੇ ਤੁਲਹਿਆਂ ਤੇ ਰੱਖ ਕੇ ਦਰਿਆ ਵਿੱਚ ਤਾਰਦੀਆਂ ਹਨ। ਗੁਰੂ ਜੀ ਦੱਸਦੇ ਹਨ ਕਿ ਇਸ ਦੀ ਥਾਂ ਕਿਹੜਾ ਦੀਵਾ ਤਾਰਨਾ ਚਾਹੀਦਾ ਹੈ।",
+    "en": "On the full-moon night of the month of Kattak, women float lamps made of flour on rivers, on small rafts (tulha). The Guru tells of the lamp that should be floated instead.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "on the full-moon night of Kattak women make lamps of flour and float them on a tulha",
+      "type": "commentary",
+      "source": "Darpan, Ang 878 (the note opening the word notes)",
+      "check": null
+     },
+     {
+      "fact": "the same custom, and that the shabad answers it",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 878 (faridkot.txt lines 104972-104978)",
+      "check": null
+     },
+     {
+      "fact": "lamps of flour are floated on the river Kshipra on Kartik Purnima",
+      "type": "history",
+      "source": "https://www.freepressjournal.in/amp/ujjain/madhya-pradesh-diyaslight-up-kshipra-on-kartik-purnima (opened)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "878.3": [
+   {
+    "pa": "ਇਹ ਰਾਜੇ ਦੇ ਦਰਬਾਰ ਦੀ ਤਸਵੀਰ ਹੈ: ਅਰਜ਼ ਲੈ ਕੇ ਆਇਆ ਬੰਦਾ ਸਿਰ ਨਿਵਾਉਂਦਾ, ਭੇਟਾ ਰੱਖਦਾ, ਅਤੇ ਫਿਰ ਉਸ ਨੂੰ ਬੈਠਣ ਲਈ ਥਾਂ ਮਿਲਦੀ ਸੀ।",
+    "en": "The picture is of a king's court: one who came with a request bowed, laid down a gift, and was then given a place to sit.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "at a king's court a petitioner bows, presents a gift and is then given a seat",
+      "type": "commentary",
+      "source": "Darpan, Ang 878 (the note opening the word notes of ਤੁਧਨੋ ਨਿਵਣੁ)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "878.4": [
+   {
+    "key": "four-sources",
+    "from": [
+     0
+    ]
+   }
+  ]
+ },
+ "dropped": {
+  "861.3": [
+   {
+    "from": 0,
+    "why": "it explains how hymns are counted (chhaka, a set of six), not anything the verse says; no reader is lost without it (dropped at 440.1 and 541.1 for the same reason)"
+   }
+  ],
+  "873.1": [
+   {
+    "from": 0,
+    "why": "it explains a word (anaad, grain), which the meaning gives as grain and the tapped word explains"
+   }
+  ],
+  "875.2": [
+   {
+    "from": 0,
+    "why": "it explains the closing figures that count the shabads of the Raag, not anything the verse says (as at 440.1, 547.2 and 772.1)"
+   }
+  ],
+  "878.2": [
+   {
+    "from": 1,
+    "why": "it explains a turn of phrase (vadda hona, of a lamp); the meaning already says that the lamp does not go out"
+   }
+  ]
+ },
+ "meaning_fixes": [],
+ "new_shared": {
+  "ashvamedh": {
+   "pa": "ਅਸ਼ਵਮੇਧ: ਰਾਜਿਆਂ ਦਾ ਘੋੜੇ ਵਾਲਾ ਜੱਗ। ਸਜਾਇਆ ਹੋਇਆ ਘੋੜਾ ਇੱਕ ਸਾਲ ਲਈ ਖੁੱਲ੍ਹਾ ਛੱਡਿਆ ਜਾਂਦਾ ਸੀ। ਜਿਸ ਦੇ ਰਾਜ ਵਿੱਚੋਂ ਉਹ ਲੰਘੇ, ਉਹ ਰਾਜਾ ਜਾਂ ਲੜੇ ਜਾਂ ਹਾਰ ਮੰਨੇ। ਘੋੜਾ ਮੁੜਨ ਤੇ ਜੱਗ ਹੁੰਦਾ ਸੀ।",
+   "en": "Ashvamedh: the horse sacrifice of kings. A decorated horse was let loose for a year, and a king whose land it crossed had either to fight or to submit. When it came home, the sacrifice was held.",
+   "facts": [
+    {
+     "fact": "a decorated horse was sent out for a year under guard; the king whose land it crossed fought or submitted; on its return the sacrifice was held",
+     "type": "commentary",
+     "source": "Darpan, Ang 873 (word note on ਅਸੁਮੇਧ)",
+     "check": null
+    },
+    {
+     "fact": "ashvamedha: the horse sacrifice, done by kings",
+     "type": "language",
+     "source": "Monier-Williams, अश्वमेध",
+     "check": null
+    }
+   ]
+  },
+  "machhindra": {
+   "pa": "ਮਾਛਿੰਦ੍ਰ (ਮਛਿੰਦਰਨਾਥ): ਨਾਥ ਜੋਗੀਆਂ ਦੇ ਪਹਿਲੇ ਵੱਡੇ ਗੁਰੂਆਂ ਵਿੱਚੋਂ ਇੱਕ; ਰਵਾਇਤ ਅਨੁਸਾਰ ਗੋਰਖਨਾਥ ਦਾ ਗੁਰੂ।",
+   "en": "Machhindra (Machhindranath): one of the first great masters of the Nath yogis; by tradition the teacher of Gorakhnath.",
+   "facts": [
+    {
+     "fact": "teacher of Gorakhnath, and one of the nine Naths",
+     "type": "tradition",
+     "source": "https://en.wikipedia.org/wiki/Matsyendranatha ; https://www.hindu-blog.com/2015/11/story-of-matsyendranath.html?hl=en (both opened)",
+     "check": null
+    },
+    {
+     "fact": "Machhindra is a yogi",
+     "type": "commentary",
+     "source": "Darpan, Ang 877 (word note on ਮਾਛਿੰਦ੍ਰਾ); Faridkot Teeka, Ang 877",
+     "check": null
+    }
+   ]
+  }
+ },
+ "checked": false
+}

@@ -352,23 +352,30 @@
   "827.1": [
    {
     "from": 0,
-    "why": "plain names of God (Madho, Shyam Sundar) take no footnote, settled for the whole Granth; the meaning itself gives 'the beautiful dark one'"
+    "why": "plain names of God (Madho, Shyam Sundar) take no footnote, settled for the whole Granth; the meaning itself gives 'the beautiful dark one'",
+    "en": "Madho (maa, Maya or Lakshmi, and dhav, husband) and Shyam Sundar (the beautiful dark-hued one) are names of Vishnu and Krishna in the Puranas; in Gurbani they are names of the one God.",
+    "pa": "ਮਾਧੋ (ਮਾ, ਮਾਇਆ ਜਾਂ ਲਕਸ਼ਮੀ, ਅਤੇ ਧਵ, ਪਤੀ) ਅਤੇ ਸਿਆਮ ਸੁੰਦਰ (ਸੋਹਣਾ ਸਾਂਵਲਾ) ਪੁਰਾਣਾਂ ਵਿੱਚ ਵਿਸ਼ਨੂੰ ਅਤੇ ਕ੍ਰਿਸ਼ਨ ਦੇ ਨਾਂ ਹਨ; ਗੁਰਬਾਣੀ ਵਿੱਚ ਇਹ ਇੱਕ ਪਰਮਾਤਮਾ ਦੇ ਨਾਂ ਹਨ।"
    }
   ],
   "829.3": [
    {
     "from": 0,
-    "why": "a plain name of God (Keshav) takes no footnote, settled for the whole Granth"
+    "why": "a plain name of God (Keshav) takes no footnote, settled for the whole Granth",
+    "en": "Keshav (of the beautiful hair) is a name of Vishnu and Krishna in the Puranas; in Gurbani it is a name of the one God.",
+    "pa": "ਕੇਸ਼ਵ (ਸੋਹਣੇ ਕੇਸਾਂ ਵਾਲਾ) ਪੁਰਾਣਾਂ ਵਿੱਚ ਵਿਸ਼ਨੂੰ ਅਤੇ ਕ੍ਰਿਸ਼ਨ ਦਾ ਨਾਂ ਹੈ; ਗੁਰਬਾਣੀ ਵਿੱਚ ਇਹ ਇੱਕ ਪਰਮਾਤਮਾ ਦਾ ਨਾਂ ਹੈ।"
    }
   ],
   "831.2": [
    {
     "from": 0,
-    "why": "a term whose tapped word meaning (a composition of eight stanzas) is enough, as at 53.1"
+    "why": "a term whose tapped word meaning (a composition of eight stanzas) is enough, as at 53.1",
+    "en": "Ashtapadi (ashta, eight; pad, stanza): a hymn of about eight stanzas.",
+    "pa": "ਅਸਟਪਦੀ (ਅਸਟ, ਅੱਠ; ਪਦ, ਬੰਦ): ਲਗਭਗ ਅੱਠ ਬੰਦਾਂ ਵਾਲਾ ਸ਼ਬਦ।"
    }
   ]
  },
  "meaning_fixes": [],
  "new_shared": {},
- "checked": true
+ "checked": true,
+ "applied": true
 }

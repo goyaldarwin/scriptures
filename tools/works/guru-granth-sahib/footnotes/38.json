@@ -558,37 +558,6 @@
   ]
  },
  "meaning_fixes": [],
- "new_shared": {
-  "bilaval": {
-   "pa": "ਬਿਲਾਵਲ ਇਸ ਰਾਗ ਦਾ ਨਾਂ ਵੀ ਹੈ, ਅਤੇ ਇਸ ਸ਼ਬਦ ਦਾ ਮਤਲਬ ਖ਼ੁਸ਼ੀ ਵੀ ਹੈ।",
-   "en": "Bilaval is the name of this raag, and the word also means gladness.",
-   "facts": [
-    {
-     "fact": "bilaval means gladness, joy",
-     "type": "commentary",
-     "source": "Darpan, Ang 150 (ਬਿਲਾਵਲੁ: ਖ਼ੁਸ਼ੀ, ਚਾਉ); Faridkot Teeka, Ang 798 (ਆਨੰਦ)",
-     "check": null
-    },
-    {
-     "fact": "Bilaval is the name of a raag",
-     "type": "language",
-     "source": "platts, bilāwal",
-     "check": null
-    }
-   ]
-  },
-  "kaaman": {
-   "pa": "ਕਾਮਣ: ਪਤੀ ਦਾ ਮਨ ਮੋਹਣ ਵਾਲੇ ਟੂਣੇ। ਵਿਆਹ ਵਿੱਚ ਜੰਞ ਢੁਕਣ ਵੇਲੇ ਕੁੜੀਆਂ ਜਿਹੜੇ ਗੀਤ ਗਾਉਂਦੀਆਂ ਹਨ, ਉਹਨਾਂ ਨੂੰ ਵੀ ਕਾਮਣ ਆਖਦੇ ਹਨ; ਖ਼ਿਆਲ ਇਹ ਹੈ ਕਿ ਲਾੜਾ ਲਾੜੀ ਦੇ ਆਖੇ ਲੱਗੇਗਾ।",
-   "en": "Kaaman: charms to win a husband's heart. The songs that girls sing when the groom's party arrives at a wedding are also called kaaman; the idea is that they will make the groom do as the bride says.",
-   "facts": [
-    {
-     "fact": "kaaman are charms, and the songs girls sing at the arrival of the groom's party so that he will do as the bride says",
-     "type": "commentary",
-     "source": "Darpan, Ang 836 (ਕਾਮਣ); Darpan, darpan.txt line 69078 (the note on ਕਾਮਣ)",
-     "check": null
-    }
-   ]
-  }
- },
+ "new_shared": {},
  "checked": false
 }
