@@ -12,32 +12,27 @@
       "fact": "hymns of all seven are in the Granth",
       "type": "scripture",
       "source": "guru-granth-sahib 486.1 (Namdev), 526.2 (Jaidev), 482.3 (Kabir), 92.1 (Trilochan), 486.2 (Ravidas), 695.4 (Dhanna), 695.2 (Sain)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Namdev a cloth printer, Kabir a weaver, Ravidas a leather worker, Dhanna a Jatt, Sain a barber",
       "type": "scripture",
       "source": "guru-granth-sahib 487.3, 486.1, 328.5, 1293.1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Jaidev was a poet, held to have written the Gita Govind",
       "type": "history",
       "source": "https://thesikhencyclopedia.com/jaidev-jayadeva ; https://en.wikipedia.org/wiki/Jayadeva (as in the shared note bhagat-jaidev)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Trilochan was of Namdev's time",
       "type": "scripture",
       "source": "guru-granth-sahib 1375.17, 1375.18",
-      "check": null
+      "check": "confirmed"
      }
     ]
-   }
-  ],
-  "835.2": [
-   {
-    "key": "kaaman"
    }
   ],
   "836.1": [
@@ -56,16 +51,10 @@
     ]
    },
    {
-    "key": "chakor",
+    "key": "chakvi",
     "from": [
      1
     ]
-   },
-   {
-    "key": "chakvi"
-   },
-   {
-    "key": "deer-bell"
    }
   ],
   "838.1": [
@@ -83,39 +72,40 @@
       "fact": "jati is a way (gat) of playing the jori",
       "type": "commentary",
       "source": "Darpan, Ang 838 (ਜਤਿ)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the jori is a pair of drums akin to the tabla",
       "type": "history",
       "source": "https://en.wikipedia.org/wiki/Jori_(instrument)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "839.3": [
    {
-    "pa": "ਪੁਰਾਣਾਂ ਦੀ ਕਥਾ ਹੈ ਕਿ ਪਹਿਲਾਂ ਸਾਰੀ ਦੁਨੀਆ ਇੱਕ ਅੰਡੇ ਵਿੱਚ ਸੀ। ਅੰਡਾ ਟੁੱਟ ਕੇ ਦੋ ਹਿੱਸੇ ਹੋਇਆ, ਅਤੇ ਉਹਨਾਂ ਤੋਂ ਅਸਮਾਨ ਅਤੇ ਧਰਤੀ ਬਣੇ। ਦਰਪਣ ਇਸ ਤੁਕ ਦਾ ਅਰਥ ਕਰਦਾ ਹੈ ਕਿ ਪ੍ਰਭੂ ਦੁਨੀਆ ਨੂੰ ਢਾਹੁੰਦਾ ਅਤੇ ਫਿਰ ਬਣਾਉਂਦਾ ਹੈ।",
-    "en": "In the Puranas' story the whole world was at first in an egg. The egg was split in two, and heaven and earth were made from the halves. The Darpan takes the line to mean that God destroys the world and makes it again.",
+    "pa": "ਪੁਰਾਣਾਂ ਦੀ ਕਥਾ ਹੈ ਕਿ ਦੁਨੀਆ ਬਣਨ ਤੋਂ ਪਹਿਲਾਂ ਪਾਣੀ ਵਿੱਚ ਇੱਕ ਸੁਨਹਿਰੀ ਅੰਡਾ ਸੀ। ਉਹ ਟੁੱਟ ਕੇ ਦੋ ਹਿੱਸੇ ਹੋਇਆ, ਅਤੇ ਉਹਨਾਂ ਤੋਂ ਅਸਮਾਨ ਅਤੇ ਧਰਤੀ ਬਣੇ। ਦਰਪਣ ਇਸ ਤੁਕ ਦਾ ਅਰਥ ਕਰਦਾ ਹੈ ਕਿ ਪ੍ਰਭੂ ਦੁਨੀਆ ਨੂੰ ਢਾਹੁੰਦਾ ਅਤੇ ਫਿਰ ਬਣਾਉਂਦਾ ਹੈ।",
+    "en": "In the Puranas' story there was, before the world was made, a golden egg in the waters. It was split in two, and heaven and earth were made from the halves. The Darpan takes the line to mean that God destroys the world and makes it again.",
     "facts": [
      {
-      "fact": "the golden egg was split in two and heaven and earth were made of it",
+      "fact": "a golden egg lay in the waters; it was split in two, and heaven and earth were made of it",
       "type": "scripture",
-      "source": "shiva-purana 5.29.13-5.29.14, 2.1.8.22; mahabharata 12.311.3-12.311.5",
-      "check": null
+      "source": "shiva-purana 5.29.12-5.29.14, 2.1.8.22; mahabharata 12.311.3-12.311.5",
+      "check": "corrected",
+      "was": "the footnote said the whole world was at first in the egg; the passages say a golden egg lay in the waters, with Brahma born in it"
      },
      {
       "fact": "the line likens the making of the world to an egg joined and broken apart",
       "type": "commentary",
       "source": "Faridkot Teeka, Ang 839 (ਅੰਡਜ ਫੋੜਿ ਜੋੜਿ ਵਿਛੋੜਿ)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the line means destroying and creating the world again",
       "type": "commentary",
       "source": "Darpan, Ang 839",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -133,12 +123,6 @@
     ]
    },
    {
-    "key": "puranas"
-   },
-   {
-    "key": "six-shastras"
-   },
-   {
     "key": "fourth-state"
    }
   ],
@@ -153,27 +137,23 @@
     "key": "unstruck-sound"
    }
   ],
-  "839.9": [
-   {
-    "key": "neesan"
-   }
-  ],
   "839.10": [
    {
-    "pa": "ਹਵਾ, ਪਾਣੀ ਅਤੇ ਅੱਗ: ਦਰਪਣ ਅਨੁਸਾਰ ਮਾਇਆ ਦੇ ਤਿੰਨ ਗੁਣ: ਹਵਾ ਰਜੋ (ਦੌੜ-ਭੱਜ), ਪਾਣੀ ਸਤੋ (ਸ਼ਾਂਤੀ) ਅਤੇ ਅੱਗ ਤਮੋ (ਅਗਿਆਨ)। ਫ਼ਰੀਦਕੋਟ ਵਾਲਾ ਟੀਕਾ ਇੱਕ ਹੋਰ ਅਰਥ ਵੀ ਦਿੰਦਾ ਹੈ: ਇਹਨਾਂ ਤੱਤਾਂ ਤੋਂ ਬਣੇ ਸਰੀਰ ਦਾ ਮਾਣ।",
-    "en": "Air, water and fire: by the Darpan, Maya's three qualities: air is rajo (restless activity), water sato (calm) and fire tamo (ignorance). The Faridkot Teeka also gives another sense: pride in the body, which is made of these elements.",
+    "pa": "ਹਵਾ, ਪਾਣੀ ਅਤੇ ਅੱਗ: ਦਰਪਣ ਅਤੇ ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਮਾਇਆ ਦੇ ਤਿੰਨ ਗੁਣ: ਰਜੋ (ਦੌੜ-ਭੱਜ), ਸਤੋ (ਸ਼ਾਂਤੀ) ਅਤੇ ਤਮੋ (ਅਗਿਆਨ)। ਟੀਕਾ ਇੱਕ ਹੋਰ ਅਰਥ ਵੀ ਦਿੰਦਾ ਹੈ: ਇਹਨਾਂ ਤੱਤਾਂ ਤੋਂ ਬਣੇ ਸਰੀਰ ਦਾ ਮਾਣ।",
+    "en": "Air, water and fire: by the Darpan and the Faridkot Teeka, Maya's three qualities: rajo (restless activity), sato (calm) and tamo (ignorance). The Teeka also gives another sense: pride in the body, which is made of these elements.",
     "facts": [
      {
-      "fact": "air is rajo, water sato, fire tamo",
+      "fact": "air, water and fire stand for rajo, sato and tamo",
       "type": "commentary",
-      "source": "Darpan, Ang 839 (ਪਉਣ, ਪਾਣੀ, ਅਗਨੀ)",
-      "check": null
+      "source": "Darpan, Ang 839 (ਪਉਣ, ਪਾਣੀ, ਅਗਨੀ); Faridkot Teeka, Ang 839 (ਪਉਣ ਪਾਣੀ ਅਗਨੀ ਬਿਸਰਾਉ)",
+      "check": "corrected",
+      "was": "the pairing air-rajo, water-sato, fire-tamo was given; it is the Darpan's alone, and the Teeka lists the qualities in another order (tamo, rajo, sato)"
      },
      {
       "fact": "the three qualities, or pride in the body made of these elements",
       "type": "commentary",
       "source": "Faridkot Teeka, Ang 839 (ਪਉਣ ਪਾਣੀ ਅਗਨੀ ਬਿਸਰਾਉ)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -190,19 +170,19 @@
       "fact": "the nine Naths are the yogis' chief masters, Machhendar and Gorakh among them",
       "type": "commentary",
       "source": "Darpan, Ang 839-840 (ਨਵੇ ਨਾਥ)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the nine regions are the nine parts of the earth, the whole earth",
       "type": "commentary",
       "source": "Darpan, Ang 839-840 (ਨਵ ਖੰਡ)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the Puranas count nine regions (varsha)",
       "type": "scripture",
       "source": "bhagavata-purana 5.16.6",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -224,7 +204,7 @@
       "fact": "on the Ekadasi fast people leave grain, eat only fruit and hold that this earns the fast's fruit",
       "type": "commentary",
       "source": "Darpan, Ang 840 (ਫਲੋਹਾਰ)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -241,21 +221,21 @@
       "fact": "twelve badges of the orders: five of the brahmchari, three of the Vaishnav, two of the Shaiv, one of the yogi, one of the sannyasi",
       "type": "commentary",
       "source": "Darpan, Ang 840 (ਦੁਆਦਸਿ ਮੁਦ੍ਰਾ)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the twelve are the ten organs, the mind and the intellect, held in check",
       "type": "commentary",
       "source": "Faridkot Teeka, Ang 840 (ਦੁਆਦਸਿ ਮੁਦ੍ਰਾ ਮਨੁ ਅਉਧੂਤਾ)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "840.5": [
    {
-    "pa": "ਅਜਪਾ ਜਾਪ: ਜੋਗੀਆਂ ਦਾ ਉਹ ਜਾਪ ਜੋ ਬੁੱਲ੍ਹ ਹਿਲਾਏ ਬਿਨਾਂ ਹਰ ਸਾਹ ਨਾਲ ਆਪੇ ਚੱਲਦਾ ਰਹਿੰਦਾ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ। ਇਸ ਦਾ ਮੰਤਰ 'ਸੋਹੰ' (ਉਹ ਮੈਂ ਹਾਂ) ਹੈ।",
-    "en": "Ajapa jap: a yogis' way of repeating a mantra, held to go on by itself with every breath, without moving the lips. Its mantra is 'soham' (I am he).",
+    "pa": "ਅਜਪਾ ਜਾਪ: ਮੰਤਰ ਦਾ ਉਹ ਜਾਪ ਜੋ ਬੁੱਲ੍ਹ ਹਿਲਾਏ ਬਿਨਾਂ ਹਰ ਸਾਹ ਨਾਲ ਆਪੇ ਚੱਲਦਾ ਰਹਿੰਦਾ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ। ਇਸ ਦਾ ਮੰਤਰ 'ਸੋਹੰ' (ਉਹ ਮੈਂ ਹਾਂ) ਹੈ।",
+    "en": "Ajapa jap: a way of repeating a mantra, held to go on by itself with every breath, without moving the lips. Its mantra is 'soham' (I am he).",
     "from": [
      0
     ],
@@ -264,13 +244,14 @@
       "fact": "ajapa jap is repetition done without saying the words",
       "type": "commentary",
       "source": "Darpan, Ang 840 (ਅਜਪਾ ਜਾਪੁ); Faridkot Teeka on the same line, which names soham",
-      "check": null
+      "check": "corrected",
+      "was": "the footnote called it the yogis' way; neither commentary says so"
      },
      {
       "fact": "it goes on by itself with the breath, and its mantra is hamsa / soham, 'I am he'",
       "type": "history",
       "source": "https://www.hindupedia.com/en/Ajapa-japa",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -287,21 +268,21 @@
       "fact": "the moon's house is peace, the sun the mind's heat",
       "type": "commentary",
       "source": "Darpan, Ang 840 (ਸਸੀਅਰ ਕੈ ਘਰਿ, ਸੂਰੁ)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the sun is knowledge, set in the heart",
       "type": "commentary",
       "source": "Faridkot Teeka, Ang 840 (ਸਸੀਅਰ ਕੈ ਘਰਿ ਸੂਰੁ ਸਮਾਵੈ)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "841.1": [
    {
-    "pa": "ਵਾਰ ਸਤ: ਹਫ਼ਤੇ ਦੇ ਸੱਤ ਵਾਰ (ਦਿਨ)। ਲੋਕ ਕਈ ਵਾਰਾਂ ਨੂੰ ਪਵਿੱਤਰ ਮੰਨ ਕੇ ਖ਼ਾਸ ਰਸਮਾਂ ਕਰਦੇ ਸਨ। ਇੱਥੇ ਬਹੁਤੇ ਬੰਦ ਇੱਕ ਵਾਰ ਦਾ ਨਾਂ ਲੈ ਕੇ ਸ਼ੁਰੂ ਹੁੰਦੇ ਹਨ ਅਤੇ ਰਸਮ ਦੀ ਥਾਂ ਪ੍ਰਭੂ ਦੀ ਗੱਲ ਕਰਦੇ ਹਨ।",
-    "en": "Vaar Sat: the seven days of the week. People held certain days holy and performed special rites on them. Here most stanzas open with the name of a day, and speak of God in place of the rite.",
+    "pa": "ਵਾਰ ਸਤ: ਹਫ਼ਤੇ ਦੇ ਸੱਤ ਵਾਰ (ਦਿਨ)। ਲੋਕ ਕਈ ਵਾਰਾਂ ਨੂੰ ਪਵਿੱਤਰ ਮੰਨ ਕੇ ਖ਼ਾਸ ਰਸਮਾਂ ਕਰਦੇ ਸਨ। ਇੱਥੇ ਬਹੁਤੇ ਬੰਦ ਇੱਕ ਵਾਰ ਦਾ ਨਾਂ ਲੈ ਕੇ ਪ੍ਰਭੂ ਦੀ ਗੱਲ ਕਰਦੇ ਹਨ।",
+    "en": "Vaar Sat: the seven days of the week. People held certain days holy and performed special rites on them. Here most stanzas take the name of a day and speak of God.",
     "from": [
      0
     ],
@@ -310,48 +291,40 @@
       "fact": "most stanzas open with a weekday's name",
       "type": "scripture",
       "source": "guru-granth-sahib 841.1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "people hold certain lunar days and weekdays holy and do special rites on them",
       "type": "commentary",
       "source": "Darpan, Ang 842 (the meaning of ਥਿਤੀ ਵਾਰ ਸਭਿ ਸਬਦਿ ਸੁਹਾਏ)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
    {
-    "pa": "ਬੀਰ (ਵੀਰ): ਲੋਕਾਂ ਦੇ ਵਿਸ਼ਵਾਸ ਵਿੱਚ ਬਵੰਜਾ ਸੂਰਮੇ, ਜਿਵੇਂ ਹਨੂਮਾਨ। ਇੱਥੇ ਵੀਰਵਾਰ ਦੇ ਨਾਂ ਤੋਂ ਉਹਨਾਂ ਦੀ ਗੱਲ ਚੱਲੀ ਹੈ।",
-    "en": "The Virs (Birs): in popular belief fifty-two heroes, such as Hanuman. Here the name of the day, Virvar, leads to them.",
+    "pa": "ਬੀਰ (ਵੀਰ): ਦਰਪਣ ਅਤੇ ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਬਵੰਜਾ ਬੀਰ; ਦਰਪਣ ਉਹਨਾਂ ਵਿੱਚ ਹਨੂਮਾਨ ਦਾ ਨਾਂ ਲੈਂਦਾ ਹੈ। 'ਬੀਰ' ਦਾ ਮਤਲਬ ਹੈ ਸੂਰਮਾ।",
+    "en": "The Virs (Birs): by the Darpan and the Faridkot Teeka, the fifty-two Birs; the Darpan names Hanuman as one. The word means a hero.",
     "from": [
      1
     ],
     "facts": [
      {
-      "fact": "the virs are the fifty-two birs, Hanuman and others",
+      "fact": "the virs are the fifty-two birs; the Darpan names Hanuman among them",
       "type": "commentary",
       "source": "Darpan, Ang 841 (ਵੀਰ); Faridkot Teeka on the same line (ਬਵੰਜਾ ਬੀਰ)",
-      "check": null
+      "check": "corrected",
+      "was": "the footnote called them heroes of popular belief, which neither commentary says; Hanuman is named by the Darpan alone"
      },
      {
-      "fact": "vira: a hero; a word also applied to gods",
+      "fact": "vira means a hero",
       "type": "language",
-      "source": "monier-williams, vIra",
-      "check": null
-     },
-     {
-      "fact": "the line plays on Virvar and vir",
-      "type": "scripture",
-      "source": "guru-granth-sahib 841.1 (ਵੀਰਵਾਰਿ ਵੀਰ ਭਰਮਿ ਭੁਲਾਏ)",
-      "check": null
+      "source": "monier-williams, vīra",
+      "check": "confirmed"
      }
     ]
    }
   ],
   "842.1": [
-   {
-    "key": "neesan"
-   },
    {
     "key": "kachi-pakki",
     "from": [
@@ -359,14 +332,14 @@
     ]
    },
    {
-    "pa": "ਥਿਤਾਂ ਅਤੇ ਵਾਰ: ਚੰਦ ਦੇ ਹਿਸਾਬ ਦੇ ਦਿਨ ਅਤੇ ਹਫ਼ਤੇ ਦੇ ਦਿਨ। ਲੋਕ ਕਈ ਦਿਨਾਂ ਨੂੰ ਪਵਿੱਤਰ ਮੰਨਦੇ ਸਨ ਅਤੇ ਉਸ ਦਿਨ ਖ਼ਾਸ ਰਸਮਾਂ ਕਰ ਕੇ ਖ਼ਾਸ ਫਲ ਦੀ ਆਸ ਰੱਖਦੇ ਸਨ।",
-    "en": "Lunar days and weekdays: the days counted by the moon and the days of the week. People held certain days holy, and hoped for a special reward from the rites they did on them.",
+    "pa": "ਥਿਤਾਂ ਅਤੇ ਵਾਰ: ਚੰਦ ਦੇ ਹਿਸਾਬ ਦੇ ਦਿਨ ਅਤੇ ਹਫ਼ਤੇ ਦੇ ਦਿਨ। ਲੋਕ ਖ਼ਾਸ ਦਿਨਾਂ ਨੂੰ ਪਵਿੱਤਰ ਮੰਨ ਕੇ ਰਸਮਾਂ ਕਰਦੇ ਸਨ ਅਤੇ ਖ਼ਾਸ ਫਲ ਦੀ ਆਸ ਰੱਖਦੇ ਸਨ।",
+    "en": "Lunar days and weekdays: the days counted by the moon and the days of the week. People held certain days holy, performed rites on them and hoped for a special reward.",
     "facts": [
      {
       "fact": "people hold certain lunar days and weekdays holy, do special rites on them and hope for special fruits",
       "type": "commentary",
       "source": "Darpan, Ang 842 (the meaning of ਥਿਤੀ ਵਾਰ ਸਭਿ ਸਬਦਿ ਸੁਹਾਏ)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -379,14 +352,15 @@
     ]
    },
    {
-    "pa": "ਮਟਕੀ ਲਾਹ ਕੇ ਰੱਖਣੀ: ਦਰਪਣ ਅਨੁਸਾਰ ਸਰੀਰ ਦਾ ਮੋਹ ਛੱਡ ਦੇਣਾ, ਜਿਵੇਂ ਕੋਈ ਔਰਤ ਸਿਰ ਤੋਂ ਘੜਾ ਲਾਹ ਕੇ ਰੱਖ ਦੇਵੇ।",
-    "en": "To set down the pot: by the Darpan, to give up attachment to the body, as a woman takes the pot off her head and sets it aside.",
+    "pa": "ਮਟਕੀ ਲਾਹ ਕੇ ਰੱਖਣੀ: ਦਰਪਣ ਅਤੇ ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਸਰੀਰ ਦਾ ਮੋਹ ਅਤੇ ਮਾਣ ਛੱਡ ਦੇਣਾ, ਜਿਵੇਂ ਕੋਈ ਔਰਤ ਸਿਰ ਤੋਂ ਘੜਾ ਲਾਹ ਕੇ ਰੱਖ ਦੇਵੇ।",
+    "en": "To set down the pot: by the Darpan and the Faridkot Teeka, to give up attachment to the body and pride in it, as a woman takes the pot off her head and sets it aside.",
     "facts": [
      {
-      "fact": "taking the pot off the head and setting it aside is giving up attachment to the body",
+      "fact": "taking the pot off the head and setting it aside is giving up attachment to the body (Darpan), pride in the body (Teeka)",
       "type": "commentary",
-      "source": "Darpan, Ang 843 (ਮਟੁਕੀ ਡਾਰਿ ਧਰੀ)",
-      "check": null
+      "source": "Darpan, Ang 843 (ਮਟੁਕੀ ਡਾਰਿ ਧਰੀ); Faridkot Teeka on the same line",
+      "check": "corrected",
+      "was": "only the Darpan was named; the Teeka reads it so too (pride in the body, or else shame before people)"
      }
     ]
    }
@@ -423,7 +397,7 @@
       "fact": "the crows are lust and the other vices, eating the body from within",
       "type": "commentary",
       "source": "Darpan, Ang 848 (ਕਾਕ ਗ੍ਰਸਨਾ); the Faridkot Teeka gives lust and anger as its second reading",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -431,21 +405,6 @@
   "849.1": [
    {
     "key": "vaar"
-   }
-  ],
-  "849.2": [
-   {
-    "key": "bilaval"
-   }
-  ],
-  "849.4": [
-   {
-    "key": "bilaval"
-   }
-  ],
-  "849.5": [
-   {
-    "key": "bilaval"
    }
   ],
   "851.5": [
@@ -458,46 +417,48 @@
     "key": "three-gunas"
    },
    {
-    "pa": "ਜੰਗਮ: ਸ਼ਿਵ ਨੂੰ ਮੰਨਣ ਵਾਲੇ ਸਾਧੂ, ਜੋ ਟੱਲੀਆਂ ਵਜਾ ਕੇ ਮੰਗਦੇ ਫਿਰਦੇ ਹਨ। ਸੰਨਿਆਸੀ: ਘਰ-ਬਾਰ ਛੱਡ ਚੁੱਕੇ ਸਾਧੂ।",
-    "en": "Jangams: holy men devoted to Shiva, who go about ringing bells and asking for alms. Sannyasis: holy men who have given up home and family.",
+    "pa": "ਜੰਗਮ: ਸ਼ਿਵ ਨੂੰ ਮੰਨਣ ਵਾਲੇ ਸਾਧੂ, ਜੋ ਟੱਲੀਆਂ ਵਜਾ ਕੇ ਮੰਗਦੇ ਫਿਰਦੇ ਹਨ।",
+    "en": "Jangams: holy men devoted to Shiva, who go about ringing bells and asking for alms.",
     "facts": [
      {
       "fact": "jangams are worshippers of Shiva who go about begging, ringing bells",
       "type": "commentary",
       "source": "Darpan, Ang 149 (word note on ਜੰਗਮ)",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "Jangama is the name of a Shaiva sect; a sannyasin is one who has given up worldly life",
+      "fact": "Jangama is the name of a Shaiva sect",
       "type": "language",
-      "source": "monier-williams, jaṅgama and saṃnyāsin",
-      "check": null
+      "source": "monier-williams, jaṅgama",
+      "check": "confirmed"
      }
     ]
    }
   ],
   "853.6": [
    {
-    "pa": "ਦਰਪਣ ਅਤੇ ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਇੱਥੇ ਗੱਲ ਗੁਰੂ ਅਮਰਦਾਸ ਜੀ ਦੀ ਹੈ। ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਨੇ ੧੫੫੨ ਵਿੱਚ ਆਪਣੇ ਪੁੱਤਰਾਂ ਦੀ ਥਾਂ ਉਹਨਾਂ ਨੂੰ ਗੁਰਗੱਦੀ ਦਿੱਤੀ। ਪੁੱਤਰ ਦਾਤੂ ਨੇ ਵਿਰੋਧ ਕੀਤਾ ਅਤੇ ਆਪ ਗੁਰੂ ਬਣ ਬੈਠਾ, ਪਰ ਸੰਗਤ ਨੇ ਉਸ ਨੂੰ ਨਹੀਂ ਮੰਨਿਆ।",
-    "en": "By the Darpan and the Faridkot Teeka this is about Guru Amar Das Ji. In 1552 Guru Angad Dev Ji made him Guru in place of his own sons. One son, Datu, opposed it and set himself up as Guru, but the Sikhs did not follow him.",
+    "pa": "ਦਰਪਣ ਅਤੇ ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਇੱਥੇ ਗੱਲ ਗੁਰੂ ਅਮਰਦਾਸ ਜੀ ਦੀ ਹੈ। ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਨੇ ੧੫੫੨ ਵਿੱਚ ਆਪਣੇ ਪੁੱਤਰਾਂ ਦੀ ਥਾਂ ਉਹਨਾਂ ਨੂੰ ਗੁਰਗੱਦੀ ਦਿੱਤੀ। ਸਿੱਖ ਪਰੰਪਰਾ ਅਨੁਸਾਰ ਪੁੱਤਰ ਦਾਤੂ ਆਪ ਗੁਰੂ ਬਣ ਬੈਠਾ, ਪਰ ਸੰਗਤ ਨੇ ਉਸ ਨੂੰ ਨਹੀਂ ਮੰਨਿਆ।",
+    "en": "By the Darpan and the Faridkot Teeka this is about Guru Amar Das Ji. In 1552 Guru Angad Dev Ji made him Guru in place of his own sons. By Sikh tradition one son, Datu, set himself up as Guru, but the Sikhs did not follow him.",
     "facts": [
      {
-      "fact": "Guru Angad Dev Ji gave the Guruship to Guru Amar Das Ji; sons, nephews, sons-in-law and kin had been tested",
+      "fact": "Guru Angad Dev Ji gave the Guruship to Guru Amar Das Ji, and the pride of the sons and kin was taken away",
       "type": "commentary",
       "source": "Darpan, Ang 853; Faridkot Teeka, Ang 853 (ਪੁਤੀ ਭਾਤੀਈ ਜਾਵਾਈ ਸਕੀ)",
-      "check": null
+      "check": "corrected",
+      "was": "the fact said the sons and kin had been tested by the Guru; the Teeka says so, while in the Darpan it is they who looked closely"
      },
      {
       "fact": "Guru Amar Das Ji succeeded Guru Angad Dev Ji in 1552",
       "type": "history",
       "source": "https://en.wikipedia.org/wiki/Guru_Amar_Das ; https://www.sikhiwiki.org/index.php/Sri_Guru_Amar_Das",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Datu, Guru Angad's son, set himself up as Guru, found no following and went back to Khadur",
-      "type": "history",
-      "source": "https://en.wikipedia.org/wiki/Guru_Amar_Das ; https://mail.sikhs.org/guru3.htm",
-      "check": null
+      "type": "tradition",
+      "source": "https://en.wikipedia.org/wiki/Guru_Amar_Das ; https://mail.sikhs.org/guru3.htm ; https://www.sikhiwiki.org/index.php/Sri_Guru_Amar_Das",
+      "check": "corrected",
+      "was": "the footnote told it as plain history; the pages tell it from the traditional accounts"
      }
     ]
    },
@@ -509,19 +470,19 @@
       "fact": "the food is that given out in Guru Amar Das Ji's langar",
       "type": "commentary",
       "source": "Faridkot Teeka, Ang 854 (ਪਉਦੀ ਭਿਤਿ ਦੇਖਿ ਕੈ)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the food is spiritual food",
       "type": "commentary",
       "source": "Darpan, Ang 853 (ਭਿਤਿ)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "in Guru Amar Das Ji's langar anyone was given a free meal",
       "type": "history",
       "source": "https://en.wikipedia.org/wiki/Guru_Amar_Das ; https://mail.sikhs.org/guru3.htm",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -547,17 +508,22 @@
   "835.1": [
    {
     "from": 0,
-    "why": "a plain name of God; settled for the whole Granth: the tapped word explains it"
+    "why": "a plain name of God; settled for the whole Granth: the tapped word explains it",
+    "en": "Madhusudan (the slayer of the demon Madhu): a name of Vishnu; in Gurbani, a name of God.",
+    "pa": "ਮਧੁਸੂਦਨ (ਮਧੁ ਦੈਂਤ ਨੂੰ ਮਾਰਨ ਵਾਲਾ): ਵਿਸ਼ਨੂੰ ਦਾ ਨਾਂ; ਗੁਰਬਾਣੀ ਵਿੱਚ ਪ੍ਰਭੂ ਦਾ ਨਾਂ।"
    }
   ],
   "843.1": [
    {
     "from": 0,
-    "why": "it tells how the sung word Ram at the line ends is treated, a matter of form, not of context"
+    "why": "it tells how the sung word Ram at the line ends is treated, a matter of form, not of context",
+    "en": "Ram at the end of many lines of these Chhants is a sung word of the measure, a calling on the Lord; it is not rendered.",
+    "pa": "ਇਹਨਾਂ ਛੰਤਾਂ ਦੀਆਂ ਕਈ ਤੁਕਾਂ ਦੇ ਅਖ਼ੀਰ ਵਿੱਚ ਆਇਆ ਰਾਮ ਗਾਇਨ ਦੀ ਚਾਲ ਦਾ ਸ਼ਬਦ ਹੈ, ਪ੍ਰਭੂ ਨੂੰ ਪੁਕਾਰ; ਅਰਥ ਵਿੱਚ ਇਹ ਵੱਖਰਾ ਨਹੀਂ ਲਿਖਿਆ ਗਿਆ।"
    }
   ]
  },
  "meaning_fixes": [],
  "new_shared": {},
- "checked": false
+ "checked": true,
+ "applied": true
 }

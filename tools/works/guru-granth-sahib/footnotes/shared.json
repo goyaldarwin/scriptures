@@ -3708,13 +3708,13 @@
     "fact": "bilaval means gladness, joy",
     "type": "commentary",
     "source": "Darpan, Ang 150 (ਬਿਲਾਵਲੁ: ਖ਼ੁਸ਼ੀ, ਚਾਉ); Faridkot Teeka, Ang 798 (ਆਨੰਦ)",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "Bilaval is the name of a raag",
     "type": "language",
     "source": "platts, bilāwal",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -3725,26 +3725,26 @@
    {
     "fact": "kaaman are charms, and the songs girls sing at the arrival of the groom's party so that he will do as the bride says",
     "type": "commentary",
-    "source": "Darpan, Ang 836 (ਕਾਮਣ); Darpan, darpan.txt line 69078 (the note on ਕਾਮਣ)",
-    "check": null
+    "source": "Darpan, Ang 836 and Ang 557 (ਕਾਮਣ)",
+    "check": "confirmed"
    }
   ]
  },
  "ashvamedh": {
-  "pa": "ਅਸ਼ਵਮੇਧ: ਰਾਜਿਆਂ ਦਾ ਘੋੜੇ ਵਾਲਾ ਜੱਗ। ਸਜਾਇਆ ਹੋਇਆ ਘੋੜਾ ਇੱਕ ਸਾਲ ਲਈ ਖੁੱਲ੍ਹਾ ਛੱਡਿਆ ਜਾਂਦਾ ਸੀ। ਜਿਸ ਦੇ ਰਾਜ ਵਿੱਚੋਂ ਉਹ ਲੰਘੇ, ਉਹ ਰਾਜਾ ਜਾਂ ਲੜੇ ਜਾਂ ਹਾਰ ਮੰਨੇ। ਘੋੜਾ ਮੁੜਨ ਤੇ ਜੱਗ ਹੁੰਦਾ ਸੀ।",
+  "pa": "ਅਸ਼ਵਮੇਧ: ਰਾਜਿਆਂ ਦਾ ਘੋੜੇ ਵਾਲਾ ਜੱਗ। ਇੱਕ ਸਜਾਇਆ ਹੋਇਆ ਘੋੜਾ ਸਾਲ ਭਰ ਲਈ ਖੁੱਲ੍ਹਾ ਛੱਡਿਆ ਜਾਂਦਾ ਸੀ। ਜਿਸ ਰਾਜੇ ਦੇ ਰਾਜ ਵਿੱਚੋਂ ਉਹ ਲੰਘਦਾ, ਉਸ ਨੂੰ ਜਾਂ ਲੜਨਾ ਪੈਂਦਾ ਸੀ ਜਾਂ ਹਾਰ ਮੰਨਣੀ ਪੈਂਦੀ ਸੀ। ਘੋੜੇ ਦੇ ਮੁੜਨ ਤੇ ਜੱਗ ਹੁੰਦਾ ਸੀ।",
   "en": "Ashvamedh: the horse sacrifice of kings. A decorated horse was let loose for a year, and a king whose land it crossed had either to fight or to submit. When it came home, the sacrifice was held.",
   "facts": [
    {
     "fact": "a decorated horse was sent out for a year under guard; the king whose land it crossed fought or submitted; on its return the sacrifice was held",
     "type": "commentary",
     "source": "Darpan, Ang 873 (word note on ਅਸੁਮੇਧ)",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "ashvamedha: the horse sacrifice, done by kings",
     "type": "language",
     "source": "Monier-Williams, अश्वमेध",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -3753,16 +3753,17 @@
   "en": "Machhindra (Machhindranath): one of the first great masters of the Nath yogis; by tradition the teacher of Gorakhnath.",
   "facts": [
    {
-    "fact": "teacher of Gorakhnath, and one of the nine Naths",
+    "fact": "one of the foremost teachers, held to be a founder, of the Nath tradition, and the teacher of Gorakhnath",
     "type": "tradition",
     "source": "https://en.wikipedia.org/wiki/Matsyendranatha ; https://www.hindu-blog.com/2015/11/story-of-matsyendranath.html?hl=en (both opened)",
-    "check": null
+    "check": "corrected",
+    "was": "the fact said \"one of the nine Naths\", which only one of the two pages says and the footnote does not"
    },
    {
     "fact": "Machhindra is a yogi",
     "type": "commentary",
     "source": "Darpan, Ang 877 (word note on ਮਾਛਿੰਦ੍ਰਾ); Faridkot Teeka, Ang 877",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },

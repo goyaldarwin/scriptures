@@ -65,11 +65,6 @@
     ]
    }
   ],
-  "945.5": [
-   {
-    "key": "navel-lotus"
-   }
-  ],
   "947.1": [
    {
     "key": "vaar",
@@ -100,11 +95,6 @@
    }
   ],
   "948.3": [
-   {
-    "key": "dying-while-living"
-   }
-  ],
-  "948.5": [
    {
     "key": "dying-while-living"
    }
@@ -311,8 +301,8 @@
   ],
   "952.6": [
    {
-    "pa": "ਪਾਖੰਡੀ: ਅੱਜ ਇਸ ਸ਼ਬਦ ਦਾ ਮਤਲਬ ਢੌਂਗੀ ਹੈ, ਪਰ ਇੱਥੇ ਇਹ ਇੱਕ ਫ਼ਿਰਕੇ ਦਾ ਨਾਂ ਹੈ: ਦਰਪਣ ਅਨੁਸਾਰ ਵਾਮ-ਮਾਰਗੀਆਂ ਦਾ, ਜੋ ਵੇਦਾਂ ਤੋਂ ਉਲਟੇ ਰਾਹ ਚੱਲਦੇ ਸਨ; ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਜੋਗੀਆਂ ਦਾ।",
-    "en": "Pakhandi: today the word means a hypocrite, but here it is the name of a sect: by the Darpan, one of the Vaam-margis (those of the 'left-hand path', against the Vedas); by the Faridkot Teeka, one of the yogis.",
+    "pa": "ਪਾਖੰਡੀ: ਅੱਜ ਇਸ ਸ਼ਬਦ ਦਾ ਮਤਲਬ ਢੌਂਗੀ ਹੈ, ਪਰ ਇੱਥੇ ਇਹ ਇੱਕ ਫ਼ਿਰਕੇ ਦਾ ਨਾਂ ਹੈ: ਦਰਪਣ ਅਨੁਸਾਰ ਵਾਮ-ਮਾਰਗੀਆਂ ਦਾ, ਜੋ ਤੰਤਰਾਂ ਅਨੁਸਾਰ ਦੇਵੀ ਸ਼ਕਤੀ ਨੂੰ ਪੂਜਦੇ ਸਨ; ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਜੋਗੀਆਂ ਦਾ।",
+    "en": "Pakhandi: today the word means a hypocrite, but here it is the name of a sect: by the Darpan, one of the Vaam-margis (the 'left-hand path', who worshipped the goddess Shakti by the Tantras); by the Faridkot Teeka, one of the yogis.",
     "facts": [
      {
       "fact": "a sect of unbelieving Vaam-margis",
@@ -327,30 +317,15 @@
       "check": null
      },
      {
-      "fact": "the vama way is contrary to the Vedas",
+      "fact": "the left-hand practices are those of the Tantras, the worship of Shakti",
       "type": "language",
-      "source": "monier-williams, vāma, vāmamārga",
-      "check": null
-     }
-    ]
-   },
-   {
-    "pa": "ਚਰਪਟ: ਰਵਾਇਤ ਅਨੁਸਾਰ ਨਾਥ ਜੋਗੀਆਂ ਦੇ ਵੱਡੇ ਜੋਗੀਆਂ ਵਿੱਚੋਂ ਇੱਕ।",
-    "en": "Charpat: by tradition one of the great yogis of the Naths.",
-    "facts": [
-     {
-      "fact": "Charpat was a Nath yogi of renown",
-      "type": "tradition",
-      "source": "https://publishing.cdlib.org/ucpressebooks/public/book/a-carnival-of-parting-the-tales-of-king-bharthari-and-king-gopi-chand-as-sung-and-told-by-madhu-natisar-nath-of-ghatiyali-rajasthan.html ; https://www.allaboutsikhs.com/natha-siddha-tradition-and-sri-guru-granth-sahib-dr-jodh-singh",
+      "source": "monier-williams, vāmācāra",
       "check": null
      }
     ]
    }
   ],
   "953.1": [
-   {
-    "key": "tenth-gate"
-   },
    {
     "key": "bharthari"
    }
@@ -457,9 +432,6 @@
     ]
    },
    {
-    "key": "ravan"
-   },
-   {
     "pa": "ਪਾਂਡਵ: ਮਹਾਭਾਰਤ ਦੇ ਪੰਜ ਭਰਾ। ਜੂਏ ਵਿੱਚ ਰਾਜ ਹਾਰ ਕੇ ਉਹ ਬਾਰਾਂ ਸਾਲ ਜੰਗਲ ਵਿੱਚ ਰਹੇ, ਅਤੇ ਤੇਰ੍ਹਵੇਂ ਸਾਲ ਭੇਸ ਬਦਲ ਕੇ ਰਾਜੇ ਵਿਰਾਟ ਦੇ ਨੌਕਰ ਬਣੇ: ਭੀਮ ਰਸੋਈਆ ਸੀ ਅਤੇ ਅਰਜਨ ਨਾਚ ਸਿਖਾਉਂਦਾ ਸੀ।",
     "en": "The Pandavs: the five brothers of the Mahabharata. They lost their kingdom at dice, lived twelve years in the forest, and in the thirteenth served King Virat in disguise: Bhim as a cook, Arjan as a dancing teacher.",
     "from": [
@@ -515,8 +487,8 @@
   ],
   "955.2": [
    {
-    "pa": "ਸਾਉਣੀ ਅਤੇ ਹਾੜ੍ਹੀ ਪੰਜਾਬ ਦੀਆਂ ਦੋ ਫ਼ਸਲਾਂ ਹਨ: ਸਾਉਣੀ ਮੀਂਹਾਂ ਵਿੱਚ ਬੀਜੀ ਜਾਂਦੀ ਹੈ, ਹਾੜ੍ਹੀ ਹਾੜ੍ਹ ਦੇ ਨੇੜੇ ਵੱਢੀ ਜਾਂਦੀ ਹੈ। ਔਤਰਾ: ਜਿਸ ਦਾ ਕੋਈ ਪੁੱਤਰ ਨਾ ਹੋਵੇ; ਭਾਵ, ਉਹ ਦੁਨੀਆ ਤੋਂ ਖ਼ਾਲੀ ਹੱਥ ਜਾਂਦਾ ਹੈ।",
-    "en": "Sawan and Haarh name Punjab's two harvests: one is sown in the rains of Sawan, the other reaped around the month of Haarh. Without an heir (autra): a man with no son; that is, he leaves the world with nothing to show for his life.",
+    "pa": "ਸਾਉਣੀ ਅਤੇ ਹਾੜ੍ਹੀ ਪੰਜਾਬ ਦੀਆਂ ਦੋ ਫ਼ਸਲਾਂ ਹਨ: ਸਾਉਣੀ ਮੀਂਹਾਂ ਵਿੱਚ ਬੀਜੀ ਜਾਂਦੀ ਹੈ, ਹਾੜ੍ਹੀ ਸਿਆਲ ਵਿੱਚ ਬੀਜ ਕੇ ਗਰਮੀਆਂ ਦੇ ਸ਼ੁਰੂ ਵਿੱਚ ਵੱਢੀ ਜਾਂਦੀ ਹੈ। ਔਤਰਾ: ਜਿਸ ਦਾ ਕੋਈ ਪੁੱਤਰ ਨਾ ਹੋਵੇ; ਭਾਵ, ਉਹ ਦੁਨੀਆ ਤੋਂ ਖ਼ਾਲੀ ਹੱਥ ਜਾਂਦਾ ਹੈ।",
+    "en": "Sawan and Haarh name Punjab's two harvests: one is sown in the rains of Sawan, the other is sown in winter and reaped at the start of summer. Without an heir (autra): a man with no son; that is, he leaves the world with nothing to show for his life.",
     "from": [
      0
     ],
@@ -528,7 +500,7 @@
       "check": null
      },
      {
-      "fact": "kharif (sauni) is sown with the monsoon; rabi (haarhi) is reaped in spring and early summer",
+      "fact": "kharif (sauni) is sown with the monsoon; rabi (haarhi) is sown about November and reaped in April or May",
       "type": "history",
       "source": "https://en.wikipedia.org/wiki/Kharif_crop ; https://en.wikipedia.org/wiki/Rabi_crop",
       "check": null
