@@ -1158,7 +1158,7 @@
     "fact": "the Guru or God clothes the servant in a sirpau, that is, gives him honour",
     "type": "commentary",
     "source": "Darpan, Ang 629 (ਪਹਿਰਾਇਆ—ਸਰੋਪਾ ਦਿੱਤਾ) and 631",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -3004,14 +3004,15 @@
    {
     "fact": "the four ashrams are brahmcharaj, grihast, vanprasth and sannyas",
     "type": "commentary",
-    "source": "Darpan, Ang 535",
-    "check": null
+    "source": "Darpan, Ang 686 (ਆਸ੍ਰਮ)",
+    "check": "corrected",
+    "was": "the source named Ang 535, where the Darpan only speaks of four ashrams and does not list them"
    },
    {
     "fact": "the orders of the celibate, the householder, the forest-dwelling hermit and the sannyasi",
     "type": "scripture",
     "source": "bhagavata-purana 11.17.14",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -3023,19 +3024,19 @@
     "fact": "fire is in every piece of wood but is not had without the right method",
     "type": "commentary",
     "source": "Darpan, Ang 535",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "the method is the rubbing of two pieces of wood together",
     "type": "commentary",
     "source": "Faridkot Teeka on ਜਿਉ ਬੈਸੰਤਰੁ ਕਾਸਟ ਮਝਾਰਿ (Ang 535)",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "fire exists latent in fuel",
     "type": "scripture",
     "source": "bhagavata-purana 10.46.36",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -3047,31 +3048,32 @@
     "fact": "the servants of Yama make a man or woman guilty of forbidden intercourse embrace a red-hot iron image",
     "type": "scripture",
     "source": "bhagavata-purana 5.26.20",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "the red-hot pillars of Gurbani are these figures of iron",
     "type": "commentary",
     "source": "Faridkot Teeka on ਤਪਤ ਥੰਮ ਗਲਿ ਲਾਇ (Ang 1001)",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
  "ghorian": {
-  "pa": "ਘੋੜੀਆਂ: ਵਿਆਹ ਦੇ ਗੀਤ। ਜਦੋਂ ਲਾੜਾ ਵਿਆਹੁਣ ਜਾਣ ਲਈ ਘੋੜੀ ਚੜ੍ਹਦਾ ਹੈ, ਉਸ ਦੀਆਂ ਭੈਣਾਂ ਅਤੇ ਘਰ ਦੀਆਂ ਔਰਤਾਂ ਇਹ ਗਾਉਂਦੀਆਂ ਹਨ। ਇੱਥੇ ਮਨੁੱਖ ਦਾ ਸਰੀਰ ਹੀ ਘੋੜੀ ਹੈ।",
-  "en": "Ghorian ('mares'): wedding songs. The groom's sisters and the women of the house sing them as he mounts the mare to ride to his wedding. Here the mare is the human body.",
+  "pa": "ਘੋੜੀਆਂ: ਵਿਆਹ ਦੇ ਗੀਤ। ਜਦੋਂ ਲਾੜਾ ਵਿਆਹੁਣ ਜਾਣ ਲਈ ਘੋੜੀ ਚੜ੍ਹਦਾ ਹੈ, ਉਸ ਦੀਆਂ ਭੈਣਾਂ ਅਤੇ ਘਰ ਦੀਆਂ ਔਰਤਾਂ ਇਹ ਗਾਉਂਦੀਆਂ ਹਨ। ਗੁਰੂ ਰਾਮਦਾਸ ਜੀ ਨੇ ਇਸੇ ਤਰਜ਼ ਉੱਤੇ ਛੰਤ ਲਿਖੇ, ਜਿਨ੍ਹਾਂ ਵਿੱਚ ਘੋੜੀ ਮਨੁੱਖ ਦਾ ਸਰੀਰ ਹੈ।",
+  "en": "Ghorian ('mares'): wedding songs. The groom's sisters and the women of the house sing them as he mounts the mare to ride to his wedding. Guru Ram Das Ji wrote chhants in this form, in which the mare is the human body.",
   "facts": [
    {
     "fact": "ghorian are wedding songs sung by the groom's sisters, joined by other women, as he mounts the mare",
     "type": "commentary",
     "source": "Darpan, Ang 575, note on ਘੋੜੀਆ; https://www.sikhiwiki.org/index.php/Ghorians",
-    "check": null
+    "check": "confirmed"
    },
    {
-    "fact": "these two chhants (575.1 and 575.2) are in the manner of those songs, and the mare is the human body",
+    "fact": "Guru Ram Das Ji wrote two chhants (575.1 and 575.2) in the manner of those songs, and in them the mare is the human body",
     "type": "commentary",
     "source": "Darpan, Ang 575, note on ਘੋੜੀਆ and word note on ਦੇਹ, ਤੇਜਣਿ",
-    "check": null
+    "check": "corrected",
+    "was": "the note said 'Here the mare is the human body', which spoke of one verse"
    }
   ]
  },
@@ -3083,13 +3085,13 @@
     "fact": "alahniyan are the songs women sang together at a death, praising the dead, weeping and beating themselves in time",
     "type": "commentary",
     "source": "Darpan, Ang 578-579, note on ਅਲਾਹਣੀਆ; Santhya, pothi 7 (OCR lines 30035-30041)",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "the Guru's alahniyan turn this to God's praise and acceptance of his will; there are five by Guru Nanak Dev Ji (578.2-581.2)",
     "type": "commentary",
     "source": "Darpan, Ang 578-579, note on ਅਲਾਹਣੀਆ, and darpan.txt line 59694",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -3101,19 +3103,19 @@
     "fact": "Vasishtha was the family priest of King Dasharatha, Ram's father",
     "type": "scripture",
     "source": "valmiki-ramayana bala.7.5, bala.8.7",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "he was Ram's guru, and the Yoga Vasishtha gives his teaching to Ram",
     "type": "tradition",
     "source": "Santhya, pothi 7 (OCR lines 33724-33727), Ang 591; https://en.wikipedia.org/wiki/Yoga_Vasistha ; https://www.wisdomlib.org/hinduism/book/yoga-vasistha-english/d/doc118251.html",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "the line is read of his telling God's teaching to Ram",
     "type": "commentary",
     "source": "Faridkot Teeka, Ang 591, on ਗੁਰਮੁਖਿ ਬਸਿਸਟਿ (faridkot.txt line 72269)",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -3136,20 +3138,26 @@
   ]
  },
  "jootha": {
-  "pa": "ਜੂਠਾ: ਜਿਸ ਚੀਜ਼ ਨੂੰ ਕਿਸੇ ਨੇ ਪਹਿਲਾਂ ਹੀ ਮੂੰਹ ਲਾ ਲਿਆ ਜਾਂ ਸੁੰਘ ਲਿਆ ਹੋਵੇ। ਹਿੰਦੂ ਪੂਜਾ ਵਿੱਚ ਦੇਵਤੇ ਅੱਗੇ ਸਿਰਫ਼ ਸੁੱਚੀ ਚੀਜ਼ ਹੀ ਚੜ੍ਹਾਈ ਜਾਂਦੀ ਹੈ, ਜੂਠੀ ਨਹੀਂ।",
-  "en": "Leavings (jootha): a thing that someone has already put their mouth to, or smelled. In Hindu worship only what is untouched (sucha) is offered to a god, never what is jootha.",
+  "pa": "ਜੂਠਾ: ਜਿਸ ਚੀਜ਼ ਨੂੰ ਕਿਸੇ ਨੇ ਪਹਿਲਾਂ ਹੀ ਮੂੰਹ ਲਾ ਲਿਆ ਜਾਂ ਸੁੰਘ ਲਿਆ ਹੋਵੇ। ਹਿੰਦੂ ਰੀਤ ਵਿੱਚ ਮੂਰਤੀ ਅੱਗੇ ਸੁੱਚੀਆਂ ਚੀਜ਼ਾਂ (ਜਿਨ੍ਹਾਂ ਨੂੰ ਪਹਿਲਾਂ ਕਿਸੇ ਨੇ ਮੂੰਹ ਨਾ ਲਾਇਆ ਹੋਵੇ) ਚੜ੍ਹਾਈਆਂ ਜਾਂਦੀਆਂ ਹਨ।",
+  "en": "Jootha: a thing that someone has already put their mouth to, or smelled. By Hindu custom the things offered before an image are to be sucha, that is, such as no one has put their mouth to before.",
   "facts": [
    {
     "fact": "milk, flower and water are jootha, since the calf, the bee and the fish have had them first, and so are not fit to be offered",
     "type": "commentary",
     "source": "Darpan, Ang 525; Faridkot Teeka on the same shabad; the same thought in Namdev's shabad, guru-granth-sahib 485 (ਪਹਿਲੇ ਦੂਧੁ ਬਿਟਾਰਿਓ ਬਛਰੈ)",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "incense and food too are jootha once their smell has been taken",
     "type": "commentary",
     "source": "Darpan and Faridkot Teeka, Ang 525 (ਧੂਪ ਦੀਪ ਨਈਬੇਦਹਿ ਬਾਸਾ)",
-    "check": null
+    "check": "confirmed"
+   },
+   {
+    "fact": "people offer the images of gods water, flowers and milk that they count as sucha",
+    "type": "commentary",
+    "source": "Darpan, Ang 525 (ਭਾਵ, after the meaning)",
+    "check": "confirmed"
    }
   ]
  },
@@ -3185,13 +3193,13 @@
     "fact": "the scent of sandalwood settles in the trees beside it and makes them sandalwood too",
     "type": "tradition",
     "source": "Santhya, pothi 6, Ang 486, word note on ਚੰਦਨ; guru-granth-sahib 833.2, 1365.1",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "the castor plant beside sandalwood is like the fallen one who joins the Sat Sangat",
     "type": "scripture",
     "source": "guru-granth-sahib 861.1",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -3202,56 +3210,65 @@
    {
     "fact": "laahan is molasses, kikar bark and water put in a pot to ferment, from which liquor is then distilled",
     "type": "commentary",
-    "source": "Santhya, pothi 7, Ang 553 (ਨਿਰੁਕਤ on ਲਾਹਣਿ); Darpan, Ang 553 (ਲਾਹਣਿ)",
-    "check": null
+    "source": "Darpan, Ang 553 (ਲਾਹਣਿ: bark, molasses and water put in a pot to ferment); Darpan, Ang 360 (ਕਸੁ: kikar bark; ਭਾਠੀ: the still)",
+    "check": "corrected",
+    "was": "the source named the Santhya on Ang 553, where the recipe was not found; the kikar bark is in the Darpan at Ang 360"
    }
   ]
  },
  "hargobind-recovery": {
-  "pa": "ਪਰੰਪਰਾ ਅਨੁਸਾਰ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੇ ਇਹ ਸ਼ਬਦ ਸ਼ੁਕਰਾਨੇ ਵਿੱਚ ਉਚਾਰਿਆ, ਜਦੋਂ ਉਹਨਾਂ ਦੇ ਪੁੱਤਰ, ਬਾਲਕ ਹਰਿਗੋਬਿੰਦ ਜੀ (ਬਾਅਦ ਵਿੱਚ ਛੇਵੇਂ ਗੁਰੂ), ਬੀਮਾਰੀ ਤੋਂ ਠੀਕ ਹੋਏ।",
-  "en": "By tradition Guru Arjan Dev Ji spoke this shabad in thanks when his son, the child Hargobind (later the Sixth Guru), got well after an illness.",
+  "pa": "ਪਰੰਪਰਾ ਅਨੁਸਾਰ ਇਹ ਉਹਨਾਂ ਸ਼ਬਦਾਂ ਵਿੱਚੋਂ ਹੈ ਜੋ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੇ ਰੱਬ ਦੇ ਸ਼ੁਕਰਾਨੇ ਵਿੱਚ ਉਚਾਰੇ, ਜਦੋਂ ਉਹਨਾਂ ਦੇ ਪੁੱਤਰ, ਬਾਲਕ ਹਰਿਗੋਬਿੰਦ ਜੀ (ਬਾਅਦ ਵਿੱਚ ਛੇਵੇਂ ਗੁਰੂ), ਬੀਮਾਰੀ ਤੋਂ ਠੀਕ ਹੋਏ।",
+  "en": "By tradition this is one of the shabads that Guru Arjan Dev Ji spoke in thanks to God when his son, the child Hargobind Ji (later the Sixth Guru), got well after an illness.",
   "facts": [
    {
     "fact": "the Guru spoke several shabads in Raag Sorath when the fever of the child Hargobind went down (619.1, 620.2-620.5, 622.3, 626.4) and when his troubles passed (627.3)",
     "type": "tradition",
     "source": "Faridkot Teeka, Ang 619 (before ਸੂਖ ਮੰਗਲ ਕਲਿਆਣ), 620 (ਤਾਪੁ ਗਵਾਇਆ), 622 (before ਠਾਢਿ ਪਾਈ ਕਰਤਾਰੇ), 626 (two shabads, before ਗੁਰ ਅਪੁਨੇ ਬਲਿਹਾਰੀ), 627 (before ਪਾਰਬ੍ਰਹਮਿ ਸਾਜਿ ਸਵਾਰਿਆ)",
-    "check": null
+    "check": "confirmed"
    },
    {
-    "fact": "from Ang 619 eleven shabads were spoken in thanks for his recovery, and others after them",
+    "fact": "several of the shabads of thanks from Ang 619, and some of the thirty that follow from Ang 625, are for his recovery",
     "type": "tradition",
     "source": "Shabdarth (SGPC 2009), vol. 2, Ang 619 (note) and Ang 625 (note on the thirty shabads)",
-    "check": null
+    "check": "corrected",
+    "was": "the fact said eleven shabads from Ang 619; the Shabdarth says several of the shabads there, and some of the thirty from Ang 625"
    },
    {
     "fact": "Hargobind, the son of Guru Arjan Dev Ji, became the Sixth Guru",
     "type": "history",
     "source": "https://eos.learnpunjabi.org/HARGOBIND%20GURU%20(1595-1644).html ; https://sgpc.net/?p=310",
-    "check": null
+    "check": "confirmed"
+   },
+   {
+    "fact": "the shabad at 806.6 is on his recovery from smallpox",
+    "type": "tradition",
+    "source": "Darpan, Ang 806 (ਨੋਟ after the meaning)",
+    "check": "confirmed"
    }
   ]
  },
  "ramdas-sarovar": {
-  "pa": "ਰਾਮਦਾਸ ਸਰੋਵਰ: ਅੰਮ੍ਰਿਤਸਰ ਦਾ ਪਵਿੱਤਰ ਸਰੋਵਰ। ਇਸ ਦੀ ਖੁਦਾਈ ਗੁਰੂ ਰਾਮਦਾਸ ਜੀ ਨੇ ਸ਼ੁਰੂ ਕਰਾਈ ਅਤੇ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੇ ਇਸ ਨੂੰ ਪੂਰਾ ਕੀਤਾ। ਦਰਪਣ ਇਸ ਦਾ ਅਰਥ ਕਰਦਾ ਹੈ ਰਾਮ ਦੇ ਦਾਸਾਂ ਦਾ ਸਰੋਵਰ, ਯਾਨੀ ਸਾਧ ਸੰਗਤ।",
-  "en": "The pool of Ramdas (Ramdas Sarovar): the sacred pool at Amritsar. Guru Ram Das Ji began digging it and Guru Arjan Dev Ji completed it. The Darpan takes the words to mean the pool of Ram's servants, that is, the Saadh Sangat.",
+  "pa": "ਰਾਮਦਾਸ ਸਰੋਵਰ: ਅੰਮ੍ਰਿਤਸਰ ਦਾ ਪਵਿੱਤਰ ਸਰੋਵਰ, ਜਿਸ ਦੀ ਖੁਦਾਈ ਗੁਰੂ ਰਾਮਦਾਸ ਜੀ ਨੇ ਸ਼ੁਰੂ ਕਰਾਈ ਅਤੇ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੇ ਪੂਰੀ ਕਰਾਈ। ਫ਼ਰੀਦਕੋਟ ਟੀਕਾ ਇਸ ਦਾ ਅਰਥ ਇਹੀ ਸਰੋਵਰ ਕਰਦਾ ਹੈ; ਦਰਪਣ ਇਸ ਦਾ ਅਰਥ ਕਰਦਾ ਹੈ ਰਾਮ ਦੇ ਦਾਸਾਂ ਦਾ ਸਰੋਵਰ, ਯਾਨੀ ਸਾਧ ਸੰਗਤ।",
+  "en": "The pool of Ramdas (Ramdas Sarovar): the sacred pool at Amritsar, which Guru Ram Das Ji began to dig and Guru Arjan Dev Ji completed. The Faridkot Teeka takes the words to mean this pool; the Darpan takes them to mean the pool of Ram's servants, that is, the Saadh Sangat.",
   "facts": [
    {
     "fact": "the shabad praises the pool of Guru Ram Das Ji at Amritsar",
     "type": "commentary",
     "source": "Faridkot Teeka, Ang 623 (ਸੰਤਹੁ ਰਾਮਦਾਸ ਸਰੋਵਰੁ ਨੀਕਾ)",
-    "check": null
+    "check": "corrected",
+    "was": "the note gave this reading as plain fact and named only the Darpan; both commentaries are now named"
    },
    {
     "fact": "Guru Ram Das Ji began the digging in 1577 and Guru Arjan Dev Ji completed the pool",
     "type": "history",
     "source": "https://www.allaboutsikhs.com/amp/tag/amritsar/ ; https://www.indiawaterportal.org/agriculture/farm/amritsar-pond-nectar ; https://sgpc.net/?p=599 (begun in 1577; ready by 1581, renovated by Guru Arjan Dev Ji)",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "it is read as the pool of Ram's servants, the Saadh Sangat",
     "type": "commentary",
     "source": "Darpan, Ang 623, 624 and 625 (ਰਾਮਦਾਸ ਸਰੋਵਰ)",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -3262,26 +3279,33 @@
    {
     "fact": "Vitthal is a form of Vishnu worshipped at Pandharpur",
     "type": "history",
-    "source": "https://en.wikipedia.org/wiki/Vithoba ; https://vitthalrukminimandir.org/shrivitthal.php (as in batches 05 and 10, 92.1 and 205.1)",
-    "check": null
+    "source": "https://en.wikipedia.org/wiki/Vithoba ; https://vitthalrukminimandir.org/shrivitthal.php ; monier-williams, viṭṭhala",
+    "check": "confirmed"
    },
    {
     "fact": "in Gurbani Bithal is God",
     "type": "commentary",
     "source": "Darpan, Ang 205 and 624",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
  "pret": {
-  "pa": "ਪ੍ਰੇਤ: ਮਰਿਆ ਹੋਇਆ ਬੰਦਾ। ਜਾਨ ਨਿਕਲਦਿਆਂ ਹੀ ਲੋਕ ਸਰੀਰ ਨੂੰ ਪ੍ਰੇਤ ਆਖਦੇ ਹਨ, ਉਸ ਨੂੰ ਅਸ਼ੁੱਧ ਮੰਨਦੇ ਹਨ ਅਤੇ ਛੇਤੀ ਘਰੋਂ ਬਾਹਰ ਲੈ ਜਾਂਦੇ ਹਨ।",
-  "en": "Pret: one who has died. As soon as life leaves it, people call the body a pret, hold it unclean and carry it out of the house quickly.",
+  "pa": "ਪ੍ਰੇਤ: ਮਰਿਆ ਹੋਇਆ ਬੰਦਾ; ਭੂਤ ਨੂੰ ਵੀ ਪ੍ਰੇਤ ਆਖਦੇ ਹਨ। ਜਾਨ ਨਿਕਲਦਿਆਂ ਹੀ ਲੋਕ ਸਰੀਰ ਨੂੰ ਪ੍ਰੇਤ ਆਖਣ ਲੱਗਦੇ ਹਨ ਅਤੇ ਛੇਤੀ ਘਰੋਂ ਬਾਹਰ ਲੈ ਜਾਂਦੇ ਹਨ।",
+  "en": "Pret: one who has died; a ghost is called a pret too. As soon as life leaves it, people begin to call the body a pret, and soon carry it out of the house.",
   "facts": [
    {
-    "fact": "the dead body is called pret, held unclean and taken out quickly",
+    "fact": "once life has left it the body is called pret and soon taken out of the house",
     "type": "commentary",
-    "source": "Darpan, Ang 134 (ਪ੍ਰੇਤ—ਗੁਜ਼ਰ ਚੁਕਿਆ, ਅਪਵਿਤ੍ਰ) and Ang 634 (ਪ੍ਰੇਤ—ਗੁਜ਼ਰ ਚੁਕਾ, ਮਰ ਚੁਕਾ); the note of 134.4",
-    "check": null
+    "source": "Darpan, Ang 536 (ਪ੍ਰੇਤ, ਨਿਕਾਰਿ) and Ang 634 (ਪ੍ਰੇਤ—ਗੁਜ਼ਰ ਚੁਕਾ, ਮਰ ਚੁਕਾ)",
+    "check": "corrected",
+    "was": "the note said people hold the body unclean: that is only the Darpan's gloss of the word at Ang 134, not a thing to say of the dead in every verse"
+   },
+   {
+    "fact": "preta: dead, a dead person; also the spirit of a dead person, a ghost",
+    "type": "language",
+    "source": "monier-williams, preta",
+    "check": "confirmed"
    }
   ]
  },
@@ -3293,13 +3317,13 @@
     "fact": "the sabadi are the yogis who say Alakh",
     "type": "commentary",
     "source": "Darpan, Ang 654 (ਸਬਦੀ); Darpan and Shabdarth, Ang 71",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "alakh means unseen, is a greeting among Jogis, and alakh jagana is to ask alms in God's name",
     "type": "language",
     "source": "platts, alakh",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -3335,13 +3359,13 @@
     "fact": "the bajaaris are raasdharis, who put on raas in the bazaars in the guise of kings and queens",
     "type": "commentary",
     "source": "Darpan, Ang 464",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "they dance for their bread, and sing in the guise of the gopis, Kaanh, Sita and Ram",
     "type": "scripture",
     "source": "guru-granth-sahib 465.3; Darpan, Ang 465",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -3353,13 +3377,13 @@
     "fact": "the Gayatri is a verse of the Rig Veda (3.62.10), recited by every Brahmin at his sandhya",
     "type": "commentary",
     "source": "Darpan, Ang 470",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "it has three parts (tripada), and is held very sacred",
     "type": "language",
     "source": "monier-williams, gāyatrī and tripadā; Darpan, Ang 470",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -3371,19 +3395,19 @@
     "fact": "the body is three and a half cubits, and fits in that much ground",
     "type": "commentary",
     "source": "Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt line 80017-80020 (Ang 659), and on Ang 1376, salok 218",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "a person takes up at most three and a half cubits when he sleeps",
     "type": "commentary",
     "source": "Darpan, Ang 659 (ਅਰਥ, stanza 2)",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "hath, the cubit: from the elbow to the tip of the middle finger",
     "type": "language",
     "source": "monier-williams, hasta",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -3395,13 +3419,13 @@
     "fact": "Krishna lifted Mount Govardhan with one hand to shelter the people from Indra's rain",
     "type": "scripture",
     "source": "bhagavata-purana 10.25.1-10.25.23",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "in Gurbani Girdhari is God",
     "type": "commentary",
     "source": "Darpan, Ang 670 (ਗਿਰਧਾਰੇ)",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -3437,7 +3461,7 @@
     "fact": "mrig trishna is sand that looks like water to the thirsty deer, which runs on after it",
     "type": "commentary",
     "source": "Darpan, Ang 219, 1120 and 1356 (ਮ੍ਰਿਗ ਤ੍ਰਿਸਨਾ)",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -3449,13 +3473,13 @@
     "fact": "Beni is Tribeni, the meeting of the Ganga, Jamuna and Saraswati at Prayag near Allahabad",
     "type": "commentary",
     "source": "Darpan, Ang 687 (ਬੇਣੀ ਸੰਗਮੁ)",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "it is a great place of holy bathing",
     "type": "scripture",
     "source": "mahabharata 3.84.35, 3.85.85",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -3467,7 +3491,7 @@
     "fact": "aarti is waving a platter with a lamp, flowers and scents before an image while singing its praise",
     "type": "commentary",
     "source": "Darpan, Ang 694 (ਆਰਤੀ)",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -3479,13 +3503,13 @@
     "fact": "pots are fixed along the chain of the well-wheel; one empties and another fills",
     "type": "scripture",
     "source": "guru-granth-sahib Ang 1329 (ਜੈਸੇ ਹਰਹਟ ਕੀ ਮਾਲਾ ਟਿੰਡ ਲਗਤ ਹੈ); Darpan on the same line",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "pindhi here is the pots of the well-wheel",
     "type": "commentary",
     "source": "Darpan, Ang 693 (ਪਿੰਧੀ)",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -3497,25 +3521,27 @@
     "fact": "the yak's bushy tail used as a whisk, one of the insignia of royalty",
     "type": "language",
     "source": "monier-williams, camara; bhagavata-purana 4.4.5, 4.15.15",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "attendants waved it over kings; it is waved over Guru Granth Sahib today",
     "type": "history",
-    "source": "https://theprint.in/pageturner/excerpt/the-divine-and-royal-past-of-ceremonial-fly-whisks/2631523 ; https://www.basicsofsikhi.com/post/why-is-there-a-chaur-sahib",
-    "check": null
+    "source": "https://theprint.in/pageturner/excerpt/the-divine-and-royal-past-of-ceremonial-fly-whisks/2631523",
+    "check": "corrected",
+    "was": "the second page named (basicsofsikhi.com) does not say it is waved over Guru Granth Sahib; taken out"
    }
   ]
  },
  "charan-amrit": {
-  "pa": "ਪੈਰ ਧੋ ਕੇ ਪੀਣਾ: ਉਸ ਸਮੇਂ ਸ਼ਰਧਾ ਨਾਲ ਗੁਰੂ ਦੇ ਪੈਰ ਧੋ ਕੇ ਉਹ ਪਾਣੀ ਪੀਤਾ ਜਾਂਦਾ ਸੀ (ਚਰਨਾਮ੍ਰਿਤ)। ਪਰੰਪਰਾ ਅਨੁਸਾਰ 1699 ਵਿੱਚ ਖ਼ਾਲਸਾ ਬਣਨ ਤੱਕ ਸਿੱਖ ਇਸੇ ਤਰ੍ਹਾਂ ਸਿੱਖੀ ਵਿੱਚ ਆਉਂਦੇ ਸਨ।",
-  "en": "Washing the feet and drinking: in those days people washed the Guru's feet and drank the water in devotion (charanamrit). By tradition this was how Sikhs were initiated until the Khalsa was founded in 1699.",
+  "pa": "ਪੈਰ ਧੋ ਕੇ ਪੀਣਾ: ਉਸ ਸਮੇਂ ਸ਼ਰਧਾ ਨਾਲ ਗੁਰੂ ਦੇ ਪੈਰ ਧੋ ਕੇ ਉਹ ਪਾਣੀ ਪੀਤਾ ਜਾਂਦਾ ਸੀ (ਚਰਨਾਮ੍ਰਿਤ)। ਪਰੰਪਰਾ ਅਨੁਸਾਰ 1699 ਤੱਕ, ਜਦੋਂ ਖ਼ਾਲਸਾ ਬਣਿਆ, ਨਵੇਂ ਸਿੱਖ ਗੁਰੂ ਦੇ ਪੈਰ ਦੇ ਅੰਗੂਠੇ ਉੱਤੇ ਪਾਇਆ ਪਾਣੀ ਪੀ ਕੇ ਸਿੱਖ ਬਣਦੇ ਸਨ।",
+  "en": "Washing the feet and drinking: in those days people washed the Guru's feet and drank the water in devotion (charanamrit). By tradition, until the Khalsa was founded in 1699, new Sikhs were initiated by drinking water poured over the Guru's toe.",
   "facts": [
    {
     "fact": "charanamrit, water poured over the Guru's toe and drunk, was the initiation from Guru Nanak Dev Ji's time to 1699, when khande di pahul replaced it",
     "type": "tradition",
     "source": "https://eos.learnpunjabi.org/PAHUL.html ; https://en.wikipedia.org/wiki/Amrit_Sanskar",
-    "check": null
+    "check": "corrected",
+    "was": "the note said washing the feet was itself the initiation; the sources say it was water poured over the toe"
    }
   ]
  },
@@ -3527,19 +3553,20 @@
     "fact": "charanamrit is the water in which the feet of a spiritual guide have been washed",
     "type": "language",
     "source": "monier-williams, चरणामृत",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "the water from washing honoured feet was put on the head",
     "type": "scripture",
     "source": "bhagavata-purana 8.20.18, 10.48.16, 10.85.36",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "water poured over the Guru's toe was drunk by those who became his Sikhs, until 1699",
-    "type": "history",
+    "type": "tradition",
     "source": "https://eos.learnpunjabi.org/PAHUL.html ; https://en.wikipedia.org/wiki/Amrit_Sanskar",
-    "check": null
+    "check": "corrected",
+    "was": "the type was history; the sources give it as the tradition from Guru Nanak Dev Ji on"
    }
   ]
  },
@@ -3551,19 +3578,19 @@
     "fact": "betel is an aromatic leaf chewed with areca nut, catechu and spices",
     "type": "language",
     "source": "monier-williams, ताम्बूल",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "paan is counted with kohl, bangles and ornaments in a wife's adornment for her husband",
     "type": "scripture",
     "source": "guru-granth-sahib 737.2 (ਅੰਮ੍ਰਿਤ ਨਾਮੁ ਤੰਬੋਲੁ ਮੁਖਿ ਖਾਇਆ); Ang 788 (ਕਾਜਲ ਫੂਲ ਤੰਬੋਲ ਰਸੁ)",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "the beeri are rolled betel leaves",
     "type": "commentary",
     "source": "Darpan, Ang 726 (word note on ਬੀੜੀਆ)",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -3575,13 +3602,13 @@
     "fact": "raw cloth must be cleaned and given the mordant before it takes a fast dye",
     "type": "commentary",
     "source": "Darpan, Ang 468 (ਕੋਰੈ, ਪਾਹ, and its note)",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "as dye never takes on raw cloth, so there is no devotion without the Guru",
     "type": "commentary",
     "source": "Darpan, Ang 732; Faridkot Teeka, Ang 732",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -3604,50 +3631,53 @@
   ]
  },
  "ten-avatars": {
-  "pa": "ਦਸ ਅਵਤਾਰ: ਹਿੰਦੂ ਪਰੰਪਰਾ ਵਿੱਚ ਵਿਸ਼ਨੂੰ ਦੇ ਦਸ ਰੂਪ, ਜਿਨ੍ਹਾਂ ਵਿੱਚ ਉਹ ਦੁਨੀਆ ਵਿੱਚ ਆਇਆ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ: ਮੱਛ, ਕੱਛੂ, ਸੂਰ, ਨਰਸਿੰਘ, ਵਾਮਨ, ਪਰਸਰਾਮ, ਰਾਮ, ਕ੍ਰਿਸ਼ਨ, ਬੁੱਧ ਅਤੇ ਕਲਕੀ, ਜਿਸ ਨੇ ਅਜੇ ਆਉਣਾ ਹੈ।",
-  "en": "The ten avatars: in Hindu tradition ten forms in which Vishnu is held to come into the world: the fish, the tortoise, the boar, Narasimha, Vaman, Parashuram, Ram, Krishna, Buddha, and Kalki, who is still to come.",
+  "pa": "ਦਸ ਅਵਤਾਰ: ਹਿੰਦੂ ਪਰੰਪਰਾ ਵਿੱਚ ਵਿਸ਼ਨੂੰ ਦੇ ਉਹ ਦਸ ਰੂਪ ਜਿਨ੍ਹਾਂ ਵਿੱਚ ਉਸ ਦਾ ਦੁਨੀਆ ਵਿੱਚ ਆਉਣਾ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ। ਆਮ ਗਿਣਤੀ ਇਹ ਹੈ: ਮੱਛ, ਕੱਛੂ, ਵਰਾਹ (ਸੂਰ), ਨਰਸਿੰਘ, ਵਾਮਨ, ਪਰਸਰਾਮ, ਰਾਮ, ਕ੍ਰਿਸ਼ਨ, ਬੁੱਧ ਅਤੇ ਕਲਕੀ, ਜਿਸ ਨੇ ਅਜੇ ਆਉਣਾ ਹੈ।",
+  "en": "The ten avatars: in Hindu tradition the ten forms in which Vishnu is held to come into the world. The usual list is the fish, the tortoise, Varah (the boar), Narasimha, Vaman, Parashuram, Ram, Krishna, Buddha, and Kalki, who is still to come.",
   "facts": [
    {
     "fact": "the ten are Machh, Kachh, Varah, Narsingh, Vaman, Paras Ram, Ram Chandar, Krishna, Buddha and Kalki",
     "type": "commentary",
     "source": "Darpan, Ang 747 (word note on ਦਸ ਅਉਤਾਰ)",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "this is the common list, though lists vary; Kalki is yet to come",
     "type": "history",
     "source": "https://en.wikipedia.org/wiki/Dashavatara",
-    "check": null
+    "check": "corrected",
+    "was": "the note gave the list as the only one, though lists vary"
    },
    {
     "fact": "these forms are told of among Vishnu's incarnations",
     "type": "scripture",
-    "source": "bhagavata-purana 1.3.15-1.3.25",
-    "check": null
+    "source": "bhagavata-purana 1.3.7, 1.3.15-1.3.25",
+    "check": "corrected",
+    "was": "the verses named left out the boar (1.3.7)"
    }
   ]
  },
  "suha": {
-  "pa": "ਸੂਹਾ: ਕਸੁੰਭੇ ਦੇ ਫੁੱਲ ਦਾ ਸ਼ੋਖ਼ ਲਾਲ ਰੰਗ, ਜੋ ਛੇਤੀ ਲਹਿ ਜਾਂਦਾ ਹੈ। ਸੂਹੀ ਦੀ ਵਾਰ ਵਿੱਚ ਸੂਹੇ ਵੇਸ ਵਾਲੀ ਉਹ ਜਿੰਦ ਹੈ ਜੋ ਮਾਇਆ ਦੇ ਥੋੜ੍ਹੇ ਦਿਨਾਂ ਦੇ ਸੁਖ ਵਿੱਚ ਖੁੱਭੀ ਹੋਈ ਹੈ। ਪੱਕਾ ਲਾਲ ਰੰਗ ਮਜੀਠ ਦਾ ਹੈ; ਉਹ ਪ੍ਰਭੂ ਦਾ ਪਿਆਰ ਹੈ।",
-  "en": "Bright red (suha): the showy red of the safflower, which soon fades. In the Vaar of Suhi the bride dressed in it is a soul taken up with the short-lived pleasures of Maya. The red that lasts is that of madder (majith), which is the love of God.",
+  "pa": "ਸੂਹਾ: ਕਸੁੰਭੇ ਦੇ ਫੁੱਲ ਦਾ ਸ਼ੋਖ਼ ਲਾਲ ਰੰਗ, ਜੋ ਛੇਤੀ ਲਹਿ ਜਾਂਦਾ ਹੈ। ਸੂਹੀ ਦੀ ਵਾਰ ਵਿੱਚ ਸੂਹੇ ਵੇਸ ਵਾਲੀ ਔਰਤ ਉਹ ਜਿੰਦ ਹੈ ਜੋ ਮਾਇਆ ਦੇ ਥੋੜ੍ਹੇ ਦਿਨਾਂ ਦੇ ਸੁਖ ਵਿੱਚ ਖੁੱਭੀ ਹੋਈ ਹੈ। ਪੱਕਾ ਲਾਲ ਰੰਗ ਮਜੀਠ ਦਾ ਹੈ; ਉਹ ਪ੍ਰਭੂ ਦੇ ਨਾਮ ਅਤੇ ਸਿਫ਼ਤ ਦਾ ਰੰਗ ਹੈ।",
+  "en": "Bright red (suha): the showy red of the safflower, which soon fades. In the Vaar of Suhi the woman dressed in it is a soul taken up with the short-lived pleasures of Maya. The red that lasts is that of madder (majith); it is the colour of God's Name and praise.",
   "facts": [
    {
     "fact": "suha is the showy red of the safflower (kasumbha), and the bride in it is lost in the world's fine things",
     "type": "commentary",
     "source": "Darpan, Ang 785 (ਸੂਹਾ—ਚੁਹਚੁਹਾ ਰੰਗ ਜਿਵੇਂ ਕਸੁੰਭੇ ਦਾ) and the meaning of the first salok",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "it soon fades",
     "type": "scripture",
     "source": "guru-granth-sahib 786.3 (ਇਸੁ ਲਹਦੇ ਬਿਲਮ ਨ ਹੋਵਈ); Darpan, Ang 786",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "the lasting colour is madder's, that of the Name and of God's praise",
     "type": "commentary",
     "source": "Darpan, Ang 786 (on 786.2 and 786.6)",
-    "check": null
+    "check": "corrected",
+    "was": "the note said madder is the love of God; the Darpan says the Name and God's praise"
    }
   ]
  },

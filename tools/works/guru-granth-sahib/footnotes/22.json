@@ -31,11 +31,6 @@
     ]
    }
   ],
-  "485.1": [
-   {
-    "key": "murari"
-   }
-  ],
   "485.2": [
    {
     "pa": "ਬੀਠਲ (ਵਿੱਠਲ) ਵਿਸ਼ਨੂੰ ਦਾ ਉਹ ਨਾਂ ਹੈ ਜਿਸ ਨਾਲ ਮਹਾਰਾਸ਼ਟਰ ਦੇ ਪੰਢਰਪੁਰ ਵਿੱਚ ਉਸ ਦੀ ਪੂਜਾ ਹੁੰਦੀ ਹੈ; ਇੱਥੇ ਨਾਮਦੇਵ ਜੀ ਇਹ ਨਾਂ ਹਰ ਥਾਂ ਵੱਸਦੇ ਪ੍ਰਭੂ ਲਈ ਵਰਤਦੇ ਹਨ। ਪਰੰਪਰਾ ਅਨੁਸਾਰ ਚੌਰਾਸੀ ਲੱਖ ਜੂਨਾਂ ਵਿੱਚੋਂ ਬਤਾਲੀ ਲੱਖ ਪਾਣੀ ਵਿੱਚ ਰਹਿੰਦੀਆਂ ਹਨ।",
@@ -299,12 +294,6 @@
     ]
    },
    {
-    "key": "murari",
-    "from": [
-     1
-    ]
-   },
-   {
     "key": "siddhas",
     "from": [
      1
@@ -531,14 +520,6 @@
     ]
    }
   ],
-  "501.1": [
-   {
-    "key": "sridhar",
-    "from": [
-     0
-    ]
-   }
-  ],
   "502.1": [
    {
     "key": "three-fevers",
@@ -605,9 +586,6 @@
     ]
    },
    {
-    "key": "murari"
-   },
-   {
     "key": "chatrik"
    }
   ],
@@ -642,71 +620,102 @@
   "485.4": [
    {
     "from": 0,
-    "why": "the meaning says it: 'the lion's way of food (a living got by violence)' and 'O stone-hearted one'; the rest is another reading of one word (dagra) that the meaning does not follow"
+    "why": "the meaning says it: 'the lion's way of food (a living got by violence)' and 'O stone-hearted one'; the rest is another reading of one word (dagra) that the meaning does not follow",
+    "en": "Singhach bhojan: the lion's food, a living got by force and deceit. Dagra: by the Darpan a Marathi word for stone, the stone-hearted; the Santhya also reads it as the path, or as deceiver.",
+    "pa": "ਸਿੰਘਚ ਭੋਜਨੁ: ਸ਼ੇਰ ਦਾ ਭੋਜਨ, ਭਾਵ ਧੱਕੇ ਅਤੇ ਛਲ ਨਾਲ ਕਮਾਈ ਰੋਜ਼ੀ। ਦਗਰਾ: ਦਰਪਣ ਅਨੁਸਾਰ ਮਰਾਠੀ ਸ਼ਬਦ, ਪੱਥਰ, ਭਾਵ ਪੱਥਰ-ਦਿਲ; ਸੰਥਿਆ ਇਸ ਨੂੰ ਰਸਤਾ, ਜਾਂ ਦਗ਼ਾਬਾਜ਼, ਵੀ ਪੜ੍ਹਦੀ ਹੈ।"
    }
   ],
   "486.3": [
    {
     "from": 0,
-    "why": "a list of Marathi word forms; the meaning gives each of them, and the reader can tap a word"
+    "why": "a list of Marathi word forms; the meaning gives each of them, and the reader can tap a word",
+    "en": "Several words of this shabad are Marathi: chi, cho, cha (of), majhai (to me), olhag (a servant), olhagani (service).",
+    "pa": "ਇਸ ਸ਼ਬਦ ਦੇ ਕਈ ਸ਼ਬਦ ਮਰਾਠੀ ਬੋਲੀ ਦੇ ਹਨ: ਚੀ, ਚੋ, ਚ (ਦੀ, ਦਾ, ਦੇ), ਮਾਝੈ (ਮੈਨੂੰ), ਓਲ੍ਹਗ (ਸੇਵਕ), ਓਲ੍ਹਗਣੀ (ਸੇਵਾ)।"
    }
   ],
   "487.1": [
    {
     "from": 0,
-    "why": "it tells how the two shabads are counted, not anything the verse takes for granted; the text itself shows the second Rahao"
+    "why": "it tells how the two shabads are counted, not anything the verse takes for granted; the text itself shows the second Rahao",
+    "en": "This verse holds two shabads; the second begins at Mati ko putra, with its own Rahao.",
+    "pa": "ਇਸ ਵਿੱਚ ਦੋ ਸ਼ਬਦ ਹਨ; ਦੂਜਾ ਮਾਟੀ ਕੋ ਪੁਤਰਾ ਤੋਂ ਆਪਣੇ ਰਹਾਉ ਨਾਲ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ।"
    }
   ],
   "487.3": [
    {
     "from": 0,
-    "why": "the meaning says it: the heading has 'By the Fifth Guru', and the last lines that Dhanna, hearing of this, set himself to devotion"
+    "why": "the meaning says it: the heading has 'By the Fifth Guru', and the last lines that Dhanna, hearing of this, set himself to devotion",
+    "en": "This shabad is the Fifth Guru's, set among Bhagat Dhanna Ji's; it tells what moved Dhanna to devotion.",
+    "pa": "ਇਹ ਸ਼ਬਦ ਪੰਜਵੇਂ ਗੁਰੂ ਜੀ ਦਾ ਹੈ, ਭਗਤ ਧੰਨਾ ਜੀ ਦੇ ਸ਼ਬਦਾਂ ਵਿਚਕਾਰ ਦਰਜ; ਇਹ ਦੱਸਦਾ ਹੈ ਕਿ ਧੰਨਾ ਜੀ ਭਗਤੀ ਵੱਲ ਕਿਵੇਂ ਲੱਗੇ।"
    }
   ],
   "491.3": [
    {
     "from": 1,
-    "why": "the meaning says it: 'the self made of the five elements (the mind)'; the rest is another commentary's reading of the same words"
+    "why": "the meaning says it: 'the self made of the five elements (the mind)'; the rest is another commentary's reading of the same words",
+    "en": "The self made of the five elements (panch bhu atma): by Bhai Vir Singh's Santhya and the Faridkot Teeka, the mind; the Darpan reads it as the mind fallen under the five (lust, anger and the rest).",
+    "pa": "ਪੰਚ ਭੂ ਆਤਮਾ: ਭਾਈ ਵੀਰ ਸਿੰਘ ਦੀ ਸੰਥਿਆ ਅਤੇ ਫ਼ਰੀਦਕੋਟ ਟੀਕੇ ਅਨੁਸਾਰ ਪੰਜ ਤੱਤਾਂ ਤੋਂ ਬਣਿਆ ਮਨ; ਦਰਪਣ ਇਸ ਨੂੰ ਕਾਮ ਆਦਿਕ ਪੰਜਾਂ ਦੇ ਵੱਸ ਪਿਆ ਮਨ ਪੜ੍ਹਦਾ ਹੈ।"
    }
   ],
   "492.2": [
    {
     "from": 0,
-    "why": "the meaning says 'my provision for the road'; the name of the evening bani is not needed for the line (the same footnote was dropped from the same shabad at 10.1)"
+    "why": "the meaning says 'my provision for the road'; the name of the evening bani is not needed for the line (the same footnote was dropped from the same shabad at 10.1)",
+    "en": "This shabad is also in Rehras (Ang 10), with a few small differences of wording. Rahraas: the provisions for a journey; for the journey of life, the Lord's praise. The evening bani, Rehras, takes its name from it.",
+    "pa": "ਇਹ ਸ਼ਬਦ ਰਹਿਰਾਸ (ਅੰਗ ੧੦) ਵਿੱਚ ਵੀ ਹੈ, ਸ਼ਬਦਾਂ ਦੇ ਕੁਝ ਨਿੱਕੇ ਫ਼ਰਕ ਨਾਲ। ਰਹਰਾਸਿ: ਰਾਹ ਦੀ ਰਾਸ, ਸਫ਼ਰ ਲਈ ਨਾਲ ਲਿਆ ਖ਼ਰਚ; ਜੀਵਨ ਦੇ ਸਫ਼ਰ ਲਈ ਪ੍ਰਭੂ ਦੀ ਕੀਰਤੀ। ਸ਼ਾਮ ਦੀ ਬਾਣੀ ਦਾ ਨਾਂ ਰਹਿਰਾਸ ਇਸੇ ਸ਼ਬਦ ਤੋਂ ਹੈ।"
    }
   ],
   "493.3": [
    {
     "from": 0,
-    "why": "a term whose tapped word meaning is enough, and the meaning of the same line says 'free of desire'"
+    "why": "a term whose tapped word meaning is enough, and the meaning of the same line says 'free of desire'",
+    "en": "Nirban (nirvana): free of desire; the nirban pad is the state in which desire is extinguished.",
+    "pa": "ਨਿਰਬਾਣ: ਵਾਸ਼ਨਾ ਤੋਂ ਰਹਿਤ; ਨਿਰਬਾਣ ਪਦ ਉਹ ਅਵਸਥਾ ਹੈ ਜਿਸ ਵਿੱਚ ਵਾਸ਼ਨਾ ਬੁੱਝ ਜਾਂਦੀ ਹੈ।"
    }
   ],
   "495.1": [
    {
     "from": 1,
-    "why": "terms whose tapped word meaning is enough: the treasures and the siddhis (the same footnote was dropped from the same shabad at 10.2)"
+    "why": "terms whose tapped word meaning is enough: the treasures and the siddhis (the same footnote was dropped from the same shabad at 10.2)",
+    "en": "The treasures: by tradition, the nine treasures (nidhis). Of the eighteen siddhis, eight (anima, laghima and the rest) are the best known.",
+    "pa": "ਖ਼ਜ਼ਾਨੇ: ਪਰੰਪਰਾ ਅਨੁਸਾਰ ਨੌ ਨਿਧੀਆਂ। ਅਠਾਰਾਂ ਸਿੱਧੀਆਂ ਵਿੱਚੋਂ ਅੱਠ (ਅਣਿਮਾ, ਲਘਿਮਾ ਆਦਿ) ਪ੍ਰਸਿੱਧ ਹਨ।"
    }
   ],
   "503.1": [
    {
     "from": 1,
-    "why": "names of God that the meaning already gives as the Lord: 'Vasudev, Banwali (the Lord)'"
+    "why": "names of God that the meaning already gives as the Lord: 'Vasudev, Banwali (the Lord)'",
+    "en": "Vasudev (who dwells in all) and Banwali (who wears the garland of the forest): names of Krishna, which in Gurbani name God.",
+    "pa": "ਵਾਸੁਦੇਵ (ਸਭ ਵਿੱਚ ਵੱਸਣ ਵਾਲਾ) ਅਤੇ ਬਨਵਾਲੀ (ਬਨ ਦੀ ਮਾਲਾ ਪਹਿਨਣ ਵਾਲਾ): ਕ੍ਰਿਸ਼ਨ ਦੇ ਨਾਂ, ਜੋ ਗੁਰਬਾਣੀ ਵਿੱਚ ਪ੍ਰਭੂ ਦੇ ਨਾਂ ਹਨ।"
    }
   ],
   "503.2": [
    {
     "from": 0,
-    "why": "a plain word of address; the meaning turns it each time ('O dear Lord', 'O God')"
+    "why": "a plain word of address; the meaning turns it each time ('O dear Lord', 'O God')",
+    "en": "Ai ji: a respectful call, O dear one; in these hymns it is addressed now to the listener, now to the Guru, now to God, as the line shows.",
+    "pa": "ਐ ਜੀ: ਆਦਰ ਭਰਿਆ ਸੰਬੋਧਨ, ਹੇ ਪਿਆਰੇ ਜੀ; ਇਹਨਾਂ ਸ਼ਬਦਾਂ ਵਿੱਚ ਇਹ ਕਦੇ ਸੁਣਨ ਵਾਲੇ ਨੂੰ, ਕਦੇ ਗੁਰੂ ਨੂੰ, ਕਦੇ ਪ੍ਰਭੂ ਨੂੰ ਹੈ, ਜਿਵੇਂ ਤੁਕ ਦੱਸਦੀ ਹੈ।"
    }
   ],
   "506.1": [
    {
     "from": 0,
-    "why": "the meaning says it: 'Shakti (Maya)' and 'the house of Shiv (the Lord)', with no sleep in the one and the world asleep in the other"
+    "why": "the meaning says it: 'Shakti (Maya)' and 'the house of Shiv (the Lord)', with no sleep in the one and the world asleep in the other",
+    "en": "Shiv and Shakti: here Shiv is the Lord, the source of good, and Shakti is Maya; the house of Shiv is wakefulness in God, the house of Shakti the sleep of Maya.",
+    "pa": "ਸ਼ਿਵ ਅਤੇ ਸ਼ਕਤੀ: ਇੱਥੇ ਸ਼ਿਵ ਕਲਿਆਣ-ਸਰੂਪ ਪ੍ਰਭੂ ਹੈ ਅਤੇ ਸ਼ਕਤੀ ਮਾਇਆ; ਸ਼ਿਵ ਦਾ ਘਰ ਪ੍ਰਭੂ ਵਿੱਚ ਜਾਗਣਾ ਹੈ, ਸ਼ਕਤੀ ਦਾ ਘਰ ਮਾਇਆ ਦੀ ਨੀਂਦ।"
+   }
+  ],
+  "501.1": [
+   {
+    "from": 0,
+    "why": "a plain name of God, or a term: the tapped word explains it",
+    "en": "Sridhar (he who holds Sri, Lakshmi): a name of Vishnu; in Gurbani, a name of God.",
+    "pa": "ਸ੍ਰੀਧਰ (ਸ੍ਰੀ ਅਰਥਾਤ ਲੱਛਮੀ ਨੂੰ ਧਾਰਨ ਵਾਲਾ): ਵਿਸ਼ਨੂੰ ਦਾ ਨਾਮ; ਗੁਰਬਾਣੀ ਵਿੱਚ ਪ੍ਰਭੂ ਦਾ ਨਾਮ।"
    }
   ]
  },
  "meaning_fixes": [],
  "new_shared": {},
- "checked": true
+ "checked": true,
+ "applied": true
 }

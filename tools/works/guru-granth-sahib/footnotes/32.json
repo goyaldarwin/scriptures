@@ -1,0 +1,686 @@
+{
+ "notes": {
+  "703.4": [
+   {
+    "key": "chatrik"
+   },
+   {
+    "pa": "ਇਹ ਛੰਤ ਦੋ ਸਹੇਲੀਆਂ ਦੀ ਗੱਲਬਾਤ ਵਾਂਗ ਹੈ। ਇੱਕ ਅਜੇ ਪਤੀ-ਪ੍ਰਭੂ ਨੂੰ ਲੱਭ ਰਹੀ ਹੈ; ਦੂਜੀ, ਜਿਸ ਤੋਂ ਉਹ ਰਾਹ ਪੁੱਛਦੀ ਹੈ, ਉਸ ਨੂੰ ਮਿਲ ਚੁੱਕੀ ਹੈ, ਭਾਵ ਕੋਈ ਸਤਸੰਗੀ।",
+    "en": "This chhant is like a talk between two friends. One is still searching for the Husband, God; the other, whom she asks the way, has already met him: that is, someone of the Sangat.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the seeker asks a friend of the Sangat who has met the Lord",
+      "type": "commentary",
+      "source": "Darpan, Ang 703-704 (ਹੇ ਸਤਸੰਗੀ ਸੱਜਣ); guru-granth-sahib 703.4 (ਸੁਣਿ ਬਿਨਉ ਸੁਹਾਗਣਿ; ਤੈ ਰਾਵਿਆ ਲਾਲਨੁ)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "705.1": [
+   {
+    "key": "dharam-raj"
+   },
+   {
+    "key": "sridhar",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "705.2": [
+   {
+    "key": "vaar"
+   },
+   {
+    "pa": "ਇਸ ਵਾਰ ਦੀਆਂ ਪਉੜੀਆਂ ਵੀ ਅਤੇ ਸਲੋਕ ਵੀ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦੇ ਆਪਣੇ ਹਨ। ਹਰ ਪਉੜੀ ਤੋਂ ਪਹਿਲਾਂ ਦੋ ਸਲੋਕ ਹਨ; ਪਹਿਲਾ ਸਹਸਕ੍ਰਿਤੀ ਵਿੱਚ ਹੈ, ਜੋ ਸੰਸਕ੍ਰਿਤ ਨਾਲ ਰਲਦੀ-ਮਿਲਦੀ ਬੋਲੀ ਹੈ।",
+    "en": "In this vaar both the pauris and the saloks are Guru Arjan Dev Ji's own. Two saloks stand before each pauri; the first is in Sahaskriti, a language close to Sanskrit.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the vaar is Guru Arjan Dev Ji's, with two saloks to each pauri, written together with it",
+      "type": "commentary",
+      "source": "Darpan, the note comparing the vaars of Jaitsri and Maru (darpan.txt lines 136581-136594); guru-granth-sahib 705.2, heading",
+      "check": null
+     },
+     {
+      "fact": "the saloks are in Sahaskriti (the Darpan says so of all of them; here it is said only of the first of each pair, whose forms show it)",
+      "type": "commentary",
+      "source": "the same note, lines 136586-136587; guru-granth-sahib 705.2, 706.3 (ਸਿਮਰੰਤਿ, ਰਚੰਤਿ)",
+      "check": null
+     },
+     {
+      "fact": "Sahaskriti is a language near Sanskrit",
+      "type": "commentary",
+      "source": "Darpan, note on ਸਹਸਕ੍ਰਿਤੀ (darpan.txt line 173269)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "706.3": [
+   {
+    "key": "womb-fire"
+   }
+  ],
+  "706.4": [
+   {
+    "key": "womb-prayer"
+   }
+  ],
+  "706.5": [
+   {
+    "key": "womb-fire"
+   }
+  ],
+  "706.11": [
+   {
+    "key": "pret"
+   }
+  ],
+  "708.2": [
+   {
+    "pa": "ਤੁੰਮਾ: ਇੱਕ ਜੰਗਲੀ ਵੇਲ ਦਾ ਫਲ, ਜੋ ਵੇਖਣ ਨੂੰ ਸੋਹਣਾ ਲੱਗਦਾ ਹੈ ਪਰ ਬਹੁਤ ਕੌੜਾ ਹੁੰਦਾ ਹੈ।",
+    "en": "The tumma (colocynth): the fruit of a wild vine, lovely to look at but very bitter.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the tumma looks lovely but is bitter, and so is worth nothing",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 708 (faridkot.txt lines 85540-85545); Darpan, Ang 708 and 403",
+      "check": null
+     },
+     {
+      "fact": "it is the fruit of a wild vine",
+      "type": "history",
+      "source": "https://en.wikipedia.org/wiki/Citrullus_colocynthis",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "cowrie",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "708.6": [
+   {
+    "key": "majith",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "708.7": [
+   {
+    "key": "chatrik"
+   },
+   {
+    "key": "deer-bell",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "bee-lotus",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "708.9": [
+   {
+    "key": "chatrik"
+   },
+   {
+    "key": "deer-bell"
+   },
+   {
+    "key": "bee-lotus"
+   }
+  ],
+  "709.11": [
+   {
+    "pa": "ਗਰਮੀ ਵਿੱਚ ਠੰਢਕ ਲਈ ਲੋਕ ਸਰੀਰ ਉੱਤੇ ਚੰਦਨ ਘਸਾ ਕੇ ਲਾਉਂਦੇ ਸਨ। ਚੰਦ ਦੀ ਚਾਨਣੀ ਨੂੰ ਵੀ ਠੰਢੀ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ।",
+    "en": "In the heat people rubbed sandalwood paste on the body to cool it. Moonlight too is held to be cooling.",
+    "facts": [
+     {
+      "fact": "the sandalwood is a paste put on, and the moon is its light; both are named as cooling things that cannot cool the mind",
+      "type": "commentary",
+      "source": "Darpan, Ang 709 (darpan.txt lines 85626-85628)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "710.9": [
+   {
+    "key": "five-vices",
+    "from": [
+     0
+    ]
+   },
+   {
+    "pa": "ਪੁਰਾਣਾਂ ਦੀਆਂ ਕਥਾਵਾਂ: ਇੰਦਰ ਨੇ ਗੌਤਮ ਰਿਸ਼ੀ ਦੀ ਪਤਨੀ ਅਹੱਲਿਆ ਨਾਲ ਪਾਪ ਕੀਤਾ, ਤਾਂ ਰਿਸ਼ੀ ਦੇ ਸਰਾਪ ਨਾਲ ਉਸ ਦੇ ਸਰੀਰ ਉੱਤੇ ਹਜ਼ਾਰ ਭਗਾਂ ਦੇ ਨਿਸ਼ਾਨ ਪੈ ਗਏ। ਬ੍ਰਹਮਾ ਨੇ ਆਪਣੀ ਧੀ ਨੂੰ ਮੈਲੀ ਅੱਖ ਨਾਲ ਵੇਖਿਆ, ਤਾਂ ਸ਼ਿਵ ਨੇ ਉਸ ਦਾ ਪੰਜਵਾਂ ਸਿਰ ਵੱਢ ਦਿੱਤਾ, ਅਤੇ ਉਹ ਸਿਰ ਸ਼ਿਵ ਦੇ ਹੱਥ ਨਾਲ ਚਿੰਬੜ ਗਿਆ।",
+    "en": "Stories of the Puranas: Indra sinned with Ahalya, the wife of the sage Gautam, and by the sage's curse a thousand marks of the female organ came on his body. Brahma looked with lust at his own daughter, so Shiva cut off his fifth head, and the head stuck to Shiva's hand.",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "Indra sinned with Ahalya and Gautam cursed him",
+      "type": "scripture",
+      "source": "valmiki-ramayana bala.48.17-bala.48.33; mahabharata 13.41.21",
+      "check": null
+     },
+     {
+      "fact": "the curse put a thousand marks of the female organ on Indra's body",
+      "type": "scripture",
+      "source": "mahabharata 13.41.21; Skanda Purana, https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425865.html ; Darpan, Ang 710",
+      "check": null
+     },
+     {
+      "fact": "Brahma lusted after his daughter, Shiva cut off his fifth head and it stuck to Shiva's hand",
+      "type": "scripture",
+      "source": "Skanda Purana (Badarikashrama Mahatmya 2), https://greenmesg.org/bharatavarsha/scriptures/puranas/skanda_purana/badarikashrama_mahatmya/badarikashrama/presence_of_lord_shiva.php ; Darpan, Ang 710 (note on ਸੀਸੁ ਧਰਨਿ). The Shiva Purana (1.8.4-1.8.9, 3.8.39-3.8.53) gives Brahma's pride as the cause",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "711.3": [
+   {
+    "pa": "ਸੱਪ ਦੀ ਉਮਰ: ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਸੱਪ ਬਹੁਤ ਲੰਮਾ ਸਮਾਂ ਜੀਉਂਦਾ ਹੈ। ਪਰ ਦਰਪਣ ਅਨੁਸਾਰ ਉਹ ਸਾਰੀ ਉਮਰ ਆਪਣੇ ਅੰਦਰ ਜ਼ਹਿਰ ਬਣਾਉਂਦਾ ਰਹਿੰਦਾ ਹੈ; ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਉਹ ਉਸ ਜ਼ਹਿਰ ਨਾਲ ਸੜਦਾ ਰਹਿੰਦਾ ਹੈ।",
+    "en": "The life of a snake: a snake is held to live very long. But by the Darpan, all its life it goes on making poison inside itself; by the Faridkot Teeka, it goes on burning with that poison.",
+    "facts": [
+     {
+      "fact": "the snake's life may be long, but it keeps making poison within itself",
+      "type": "commentary",
+      "source": "Darpan, Ang 711 (darpan.txt lines 85825-85827)",
+      "check": null
+     },
+     {
+      "fact": "it goes on burning with its poison",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 711 (faridkot.txt lines 85942-85946)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "712.1": [
+   {
+    "key": "kasumbha",
+    "from": [
+     1
+    ]
+   }
+  ],
+  "714.3": [
+   {
+    "pa": "ਪਿੱਤ ਅਤੇ ਵਾਈ: ਪੁਰਾਣੀ ਵੈਦਗੀ ਵਿੱਚ ਸਰੀਰ ਦੇ ਤਿੰਨ ਦੋਸ਼ ਗਿਣੇ ਜਾਂਦੇ ਹਨ: ਪਿੱਤ (ਗਰਮੀ), ਵਾਈ ਅਤੇ ਬਲਗ਼ਮ। ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਇਹ ਵਿਗੜ ਜਾਣ ਤਾਂ ਰੋਗ ਲੱਗਦੇ ਹਨ। ਦਰਪਣ ਅਨੁਸਾਰ ਇੱਥੇ ਪਿੱਤ ਗੁੱਸਾ ਹੈ ਅਤੇ ਵਾਈ ਹੰਕਾਰ।",
+    "en": "Bile and wind: the old Indian medicine counts three humours in the body: bile (heat), wind and phlegm. When they go wrong, people are held to fall ill. By the Darpan, bile here is anger and wind is pride.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "bile, wind and phlegm are the three humours, whose disorder is disease",
+      "type": "language",
+      "source": "monier-williams, pitta, doṣa and tridoṣa (citing Suśruta)",
+      "check": null
+     },
+     {
+      "fact": "here bile is anger and wind is pride",
+      "type": "commentary",
+      "source": "Darpan, Ang 714 (darpan.txt lines 86086-86094)",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "three-fevers",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "717.5": [
+   {
+    "key": "four-padarath",
+    "from": [
+     0
+    ]
+   },
+   {
+    "pa": "ਅੱਠ ਵੱਡੀਆਂ ਸਿੱਧੀਆਂ: ਜੋਗੀਆਂ ਦੀਆਂ ਸਭ ਤੋਂ ਵੱਡੀਆਂ ਕਰਾਮਾਤੀ ਤਾਕਤਾਂ, ਜਿਵੇਂ ਸਰੀਰ ਨੂੰ ਬਹੁਤ ਛੋਟਾ, ਬਹੁਤ ਹਲਕਾ ਜਾਂ ਬਹੁਤ ਵੱਡਾ ਕਰ ਲੈਣਾ।",
+    "en": "The eight great siddhis: the greatest of the yogis' miraculous powers, such as making the body very small, very light or very big.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "eight of the siddhis are the chief ones: making oneself tiny, light, huge, and the rest",
+      "type": "scripture",
+      "source": "bhagavata-purana 11.15.3-11.15.5",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "kamdhen",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "parjat",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "718.3": [
+   {
+    "key": "ekadasi",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "718.4": [
+   {
+    "key": "three-gunas",
+    "from": [
+     0
+    ]
+   },
+   {
+    "pa": "ਗੋਕਲ: ਉਹ ਪਿੰਡ ਜਿੱਥੇ ਕ੍ਰਿਸ਼ਨ ਜੀ ਪਲੇ; ਸ਼ਿਆਮ (ਸਾਂਵਲਾ) ਉਹਨਾਂ ਦਾ ਨਾਂ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ਸ਼ਬਦ ਦਾ ਭਾਵ ਇਹ ਹੈ: ਜਿਵੇਂ ਹਰ ਚੀਜ਼ ਆਪਣੀ ਥਾਂ ਤੋਂ ਮਿਲਦੀ ਹੈ, ਤਿਵੇਂ ਪ੍ਰਭੂ ਸੰਤਾਂ ਦੇ ਹਿਰਦੇ ਵਿੱਚ ਮਿਲਦਾ ਹੈ।",
+    "en": "Gokul: the village where Krishna grew up; Shyam (the dark one) is a name of his. By the Darpan, the sense of the shabad is this: as each thing is found in its own place, so God is found in the hearts of the Sants.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Krishna was brought up in Gokul",
+      "type": "scripture",
+      "source": "bhagavata-purana 10.5.2, 10.5.9, 10.5.18",
+      "check": null
+     },
+     {
+      "fact": "Shyam, the dark one, is Krishna",
+      "type": "commentary",
+      "source": "Darpan, Ang 718 (ਗੋਕਲ ਵਿੱਚ ਕ੍ਰਿਸ਼ਨ ਜੀ); bhagavata-purana 10.8.13",
+      "check": null
+     },
+     {
+      "fact": "each thing is met with in its own place; the maker of the play is in the Sants' hearts",
+      "type": "commentary",
+      "source": "Darpan, Ang 718 (darpan.txt lines 86610-86635)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "719.1": [
+   {
+    "key": "riddhi-siddhi",
+    "from": [
+     1
+    ]
+   },
+   {
+    "key": "thirty-three-crore",
+    "from": [
+     2
+    ]
+   },
+   {
+    "key": "heavenly-beings",
+    "from": [
+     2
+    ]
+   }
+  ],
+  "719.3": [
+   {
+    "pa": "ਪੰਜ ਤੱਤ: ਧਰਤੀ, ਪਾਣੀ, ਅੱਗ, ਹਵਾ ਅਤੇ ਆਕਾਸ਼; ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਸਾਰੀ ਦੁਨੀਆ ਇਹਨਾਂ ਤੋਂ ਬਣੀ ਹੈ। ਪੰਜ ਗੁਣ, ਦਰਪਣ ਅਨੁਸਾਰ: ਪਾਣੀ ਵਿੱਚ ਸੁਆਦ, ਅੱਗ ਵਿੱਚ ਰੂਪ, ਧਰਤੀ ਵਿੱਚ ਗੰਧ, ਹਵਾ ਵਿੱਚ ਛੋਹ ਅਤੇ ਆਕਾਸ਼ ਵਿੱਚ ਆਵਾਜ਼।",
+    "en": "The five elements: earth, water, fire, air and ether; the whole world is held to be made of them. The five qualities, by the Darpan: taste in water, form in fire, smell in earth, touch in air and sound in ether.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the five elements and the quality in each",
+      "type": "commentary",
+      "source": "Darpan, Ang 719 (word notes on ਪੰਚ ਤਤੁ and ਪੰਚ ਧਾਤੂ, darpan.txt lines 86680-86681)",
+      "check": null
+     },
+     {
+      "fact": "God spread out the world as these five elements",
+      "type": "scripture",
+      "source": "guru-granth-sahib 719.3",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "720.2": [
+   {
+    "key": "womb-prayer"
+   }
+  ],
+  "721.1": [
+   {
+    "pa": "ਇਹ ਸ਼ਬਦ ਫ਼ਾਰਸੀ ਵਿੱਚ ਹੈ, ਜੋ ਉਸ ਸਮੇਂ ਦਿੱਲੀ ਦੇ ਮੁਸਲਮਾਨ ਸੁਲਤਾਨਾਂ ਦੇ ਦਰਬਾਰ ਦੀ ਬੋਲੀ ਸੀ।",
+    "en": "This shabad is in Persian, the language at that time of the court of the Muslim sultans of Delhi.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the shabad is in Persian",
+      "type": "commentary",
+      "source": "Darpan, Ang 721 (its word notes give each word's Persian form)",
+      "check": null
+     },
+     {
+      "fact": "Persian was the language of the Delhi Sultanate's court and papers",
+      "type": "history",
+      "source": "https://en.wikipedia.org/wiki/Persian_language_in_the_Indian_subcontinent ; https://en.wikipedia.org/wiki/Indo-Persian_culture",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "azrail",
+    "from": [
+     1
+    ]
+   },
+   {
+    "pa": "ਤਕਬੀਰ: 'ਅੱਲਾਹੁ ਅਕਬਰ' (ਰੱਬ ਸਭ ਤੋਂ ਵੱਡਾ ਹੈ) ਕਹਿਣਾ। ਮੁਸਲਮਾਨ ਮੁਰਦੇ ਨੂੰ ਦੱਬਣ ਤੋਂ ਪਹਿਲਾਂ ਜਨਾਜ਼ੇ ਦੀ ਨਮਾਜ਼ ਵਿੱਚ ਇਹ ਕਹਿੰਦੇ ਹਨ।",
+    "en": "Takbir: saying 'Allahu akbar' (God is greatest). Muslims say it in the funeral prayer, before the dead person is buried.",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "the takbir is the words Allahu akbar, and it is said in the funeral prayer",
+      "type": "history",
+      "source": "https://en.wikipedia.org/wiki/Takbir ; https://en.wikipedia.org/wiki/Salat_al-Janazah",
+      "check": null
+     },
+     {
+      "fact": "here it is the prayer said when the dead are buried",
+      "type": "commentary",
+      "source": "Darpan, Ang 721 (word note on ਤਕਬੀਰ)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "721.2": [
+   {
+    "pa": "ਕਈ ਸਾਧੂ ਨਸ਼ੇ ਲਈ ਗੁੱਥੀ ਵਿੱਚ ਭੰਗ ਰੱਖਦੇ ਸਨ ਅਤੇ ਹੱਥ ਵਿੱਚ ਕਾਸਾ (ਮੰਗਣ ਵਾਲਾ ਪਿਆਲਾ) ਲੈ ਕੇ ਦਰ-ਦਰ ਮੰਗਦੇ ਸਨ।",
+    "en": "Some holy men kept bhang (cannabis) in a pouch to get drunk on, and begged from door to door with a begging bowl in hand.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "bhang, the pouch for it, the cup for alms and the beggar's cry are here the things of a begging ascetic",
+      "type": "commentary",
+      "source": "Darpan, Ang 721 (word notes on ਭਾਂਗ, ਖਲੜੀ, ਕਾਸਾ, ਸਮਾਇ)",
+      "check": null
+     }
+    ]
+   },
+   {
+    "pa": "ਜਾਤ ਦੀ ਭਿੱਟ ਮੰਨਣ ਵਾਲੇ ਲੋਕ ਵੀ ਘਿਉ, ਰੇਸ਼ਮ, ਕੇਸਰ ਅਤੇ ਕਸਤੂਰੀ ਵਰਗੀਆਂ ਚੀਜ਼ਾਂ ਨੂੰ ਕਿਸੇ ਦਾ ਹੱਥ ਲੱਗਣ ਨਾਲ ਭਿੱਟੀਆਂ ਨਹੀਂ ਸਨ ਮੰਨਦੇ।",
+    "en": "Even people who believed that the touch of a low caste pollutes did not hold such things as ghee, silk, saffron and musk to be polluted, whoever had handled them.",
+    "facts": [
+     {
+      "fact": "no one asks whose hands have touched silk or the ghee vessel; no one holds saffron, flowers, musk or gold to be polluted",
+      "type": "commentary",
+      "source": "Darpan, Ang 721 (ਇਹਨਾਂ ਦੀ ਭਿੱਟ ਕੋਈ ਨਹੀਂ ਮੰਨਦਾ)",
+      "check": null
+     },
+     {
+      "fact": "they do not become impure by a low-caste person's hand",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 721 (faridkot.txt lines 86918-86932)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "721.3": [
+   {
+    "pa": "ਪਾਹ: ਲੂਣ, ਸੋਡੇ ਜਾਂ ਫਟਕੜੀ ਦਾ ਪਾਣੀ, ਜਿਸ ਵਿੱਚ ਰੰਗਣ ਤੋਂ ਪਹਿਲਾਂ ਕੱਪੜਾ ਡੋਬਿਆ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਜੋ ਰੰਗ ਪੱਕਾ ਚੜ੍ਹੇ।",
+    "en": "The mordant (paah): water with salt, soda or alum, in which cloth is dipped before dyeing so that the colour holds fast.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "cloth is dipped in salt, alum or soda boiled in water before a fast dye is put on it",
+      "type": "commentary",
+      "source": "Darpan, Ang 722 (note on ਪਾਹ)",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "majith",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "722.1": [
+   {
+    "key": "nine-treasures",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "722.2": [
+   {
+    "pa": "ਲਾਲੋ: ਸੈਦਪੁਰ (ਹੁਣ ਐਮਨਾਬਾਦ) ਦਾ ਇੱਕ ਤਰਖਾਣ। ਪਰੰਪਰਾ ਅਨੁਸਾਰ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਉਸ ਦੇ ਘਰ ਠਹਿਰੇ ਸਨ, ਅਤੇ ਇਹ ਸ਼ਬਦ ਉਸੇ ਨੂੰ ਕਿਹਾ ਹੈ।",
+    "en": "Lalo: a carpenter of Saidpur (now Eminabad). By tradition Guru Nanak Dev Ji stayed at his house, and this shabad is spoken to him.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Bhai Lalo was a carpenter of Saidpur with whom Guru Nanak Dev Ji stayed",
+      "type": "tradition",
+      "source": "https://eos.learnpunjabi.org/LALO%20BHAI.html ; https://www.sikhiwiki.org/index.php/Gurdwara_Khuhi_Bhai_Lalo",
+      "check": null
+     },
+     {
+      "fact": "the shabad is spoken to Bhai Lalo at Saidpur",
+      "type": "commentary",
+      "source": "Darpan and Faridkot Teeka, Ang 722",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "babur",
+    "from": [
+     0
+    ]
+   },
+   {
+    "pa": "ਇੱਥੇ ਹਮਲੇ ਨੂੰ ਵਿਆਹ ਵਾਂਗ ਦੱਸਿਆ ਹੈ। ਹਿੰਦੂਆਂ ਦਾ ਵਿਆਹ ਬ੍ਰਾਹਮਣ ਪੜ੍ਹਾਉਂਦਾ ਹੈ ਅਤੇ ਮੁਸਲਮਾਨਾਂ ਦਾ ਨਿਕਾਹ ਕਾਜ਼ੀ। ਖ਼ੁਸ਼ੀ ਦੇ ਗੀਤ (ਸੋਹਿਲੇ) ਗਾਏ ਜਾਂਦੇ ਸਨ ਅਤੇ ਜਾਂਞੀਆਂ ਉੱਤੇ ਕੇਸਰ ਛਿੜਕਿਆ ਜਾਂਦਾ ਸੀ।",
+    "en": "The invasion is told here as a wedding. A Brahmin performs a Hindu wedding and a qazi a Muslim one. Songs of joy (sohile) were sung, and saffron was sprinkled on the groom's party.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the wedding customs the shabad draws on: the groom's party, the Brahmin or the qazi, the songs, the saffron",
+      "type": "commentary",
+      "source": "Darpan, Ang 722 (note on ਦਾਨੁ)",
+      "check": null
+     }
+    ]
+   },
+   {
+    "pa": "ਅਠੱਤਰ ਅਤੇ ਸਤਾਨਵੇਂ: ਦਰਪਣ ਅਨੁਸਾਰ ਬਿਕ੍ਰਮੀ ਸੰਮਤ ੧੫੭੮ ਅਤੇ ੧੫੯੭ (੧੫੨੧ ਅਤੇ ੧੫੪੦); 'ਮਰਦ ਕਾ ਚੇਲਾ' ਸ਼ੇਰ ਸ਼ਾਹ ਸੂਰੀ ਹੈ, ਜਿਸ ਨੇ ੧੫੪੦ ਵਿੱਚ ਬਾਬਰ ਦੇ ਪੁੱਤਰ ਹਮਾਯੂੰ ਨੂੰ ਹਰਾ ਕੇ ਕੱਢ ਦਿੱਤਾ। ਫ਼ਰੀਦਕੋਟ ਵਾਲਾ ਟੀਕਾ ਦੂਜਾ ਸੰਮਤ ੧੭੯੭ ਮੰਨਦਾ ਹੈ, ਅਤੇ 'ਮਰਦ ਕਾ ਚੇਲਾ' ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਦਾ ਖ਼ਾਲਸਾ।",
+    "en": "Seventy-eight and ninety-seven: by the Darpan, the Bikrami years 1578 and 1597 (1521 and 1540); the man of valour is Sher Shah Suri, who in 1540 defeated Babur's son Humayun and drove him out. The Faridkot Teeka takes the second year as 1797, and the man of valour as the Khalsa of Guru Gobind Singh Ji.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the years are 1578 and 1597 Bikrami (1521 and 1540), and the man of valour is Sher Shah Suri",
+      "type": "commentary",
+      "source": "Darpan, Ang 723 (darpan.txt lines 87000-87010)",
+      "check": null
+     },
+     {
+      "fact": "Sher Shah Suri defeated Humayun, son of Babur, at Kannauj in May 1540, and Humayun went into exile",
+      "type": "history",
+      "source": "https://en.wikipedia.org/wiki/Humayun ; https://en.wikipedia.org/wiki/Sher_Shah_Suri",
+      "check": null
+     },
+     {
+      "fact": "the second year is 1797 and the disciple of the man is the Khalsa of Guru Gobind Singh Ji",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 723 (it also gives a second reading: Guru Tegh Bahadur Ji, and Guru Gobind Singh Ji after him)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "723.3": [
+   {
+    "key": "azrail"
+   },
+   {
+    "pa": "ਮੁਰਦਾਰ: ਆਪੇ ਮਰੇ ਪਸ਼ੂ ਦਾ ਮਾਸ, ਜੋ ਇਸਲਾਮ ਵਿੱਚ ਹਰਾਮ ਹੈ (ਖਾਣਾ ਮਨ੍ਹਾ ਹੈ)। ਦਰਪਣ ਅਨੁਸਾਰ ਇੱਥੇ ਮੁਰਦਾਰ ਖਾਣ ਦਾ ਮਤਲਬ ਪਰਾਇਆ ਹੱਕ ਖੋਹਣਾ ਹੈ। ਇਹ ਸ਼ਬਦ ਫ਼ਾਰਸੀ ਵਿੱਚ ਹੈ।",
+    "en": "Carrion (murdar): the flesh of an animal that has died of itself, which Islam forbids people to eat. By the Darpan, to eat carrion here is to seize what belongs to others. This shabad is in Persian.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "carrion is forbidden food in Islam",
+      "type": "scripture",
+      "source": "Quran 5:3, https://quran.com/5/3",
+      "check": null
+     },
+     {
+      "fact": "murdar here is the forbidden, the taking of what is another's due",
+      "type": "commentary",
+      "source": "Darpan, Ang 723 (word note and ਅਰਥ of the Rahao)",
+      "check": null
+     },
+     {
+      "fact": "the shabad is in Persian",
+      "type": "commentary",
+      "source": "Darpan, Ang 723 (its word notes give each word's Persian form)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "724.2": [
+   {
+    "key": "azrail"
+   }
+  ]
+ },
+ "dropped": {
+  "711.2": [
+   {
+    "from": 0,
+    "why": "the name of a form of hymn (two stanzas): a term whose tapped word meaning is enough, as at 53.1"
+   }
+  ],
+  "712.1": [
+   {
+    "from": 0,
+    "why": "the name of a form of hymn (four stanzas): a term whose tapped word meaning is enough, as at 53.1"
+   }
+  ],
+  "719.1": [
+   {
+    "from": 0,
+    "why": "the name of a form of hymn (two stanzas): a term whose tapped word meaning is enough, as at 53.1"
+   }
+  ],
+  "715.4": [
+   {
+    "from": 0,
+    "why": "a list of word glosses (crazed, fish, the body, the store); the meaning says each of them"
+   }
+  ],
+  "724.2": [
+   {
+    "from": 0,
+    "why": "a list of Persian and Arabic word glosses; the meaning says each of them"
+   }
+  ],
+  "724.3": [
+   {
+    "from": 0,
+    "why": "a list of Persian word glosses; the meaning says each of them"
+   }
+  ]
+ },
+ "meaning_fixes": [],
+ "new_shared": {
+  "azrail": {
+   "pa": "ਅਜ਼ਰਾਈਲ: ਇਸਲਾਮ ਵਿੱਚ ਮੌਤ ਦਾ ਫ਼ਰਿਸ਼ਤਾ, ਜੋ ਬੰਦੇ ਦੀ ਜਾਨ ਕੱਢ ਕੇ ਲੈ ਜਾਂਦਾ ਹੈ।",
+   "en": "Azrail (Azrael): in Islamic tradition the angel of death, who takes the soul out of the body.",
+   "facts": [
+    {
+     "fact": "Azrail is the angel of death",
+     "type": "commentary",
+     "source": "Darpan, Ang 721 and 723 (word notes on ਅਜਰਾਈਲ); https://en.wikipedia.org/wiki/Azrael",
+     "check": null
+    },
+    {
+     "fact": "he takes out the life",
+     "type": "commentary",
+     "source": "Faridkot Teeka, Ang 315 (faridkot.txt lines 40864-40866); https://en.wikipedia.org/wiki/Azrael",
+     "check": null
+    }
+   ]
+  },
+  "riddhi-siddhi": {
+   "pa": "ਰਿੱਧੀਆਂ-ਸਿੱਧੀਆਂ: ਧਨ-ਦੌਲਤ ਅਤੇ ਉਹ ਕਰਾਮਾਤੀ ਤਾਕਤਾਂ ਜੋ ਜੋਗੀ ਹਾਸਲ ਕਰਨੀਆਂ ਚਾਹੁੰਦੇ ਸਨ।",
+   "en": "Riddhis and siddhis: wealth, and the miraculous powers that yogis sought to gain.",
+   "facts": [
+    {
+     "fact": "riddhi is wealth and siddhi miraculous powers",
+     "type": "commentary",
+     "source": "Darpan, Ang 719 (word notes on ਰਿਧਿ and ਸਿਧਿ); monier-williams, ṛddhi",
+     "check": null
+    },
+    {
+     "fact": "the siddhis are powers that come to a yogi",
+     "type": "scripture",
+     "source": "bhagavata-purana 11.15.1-11.15.8",
+     "check": null
+    }
+   ]
+  }
+ },
+ "checked": false
+}
