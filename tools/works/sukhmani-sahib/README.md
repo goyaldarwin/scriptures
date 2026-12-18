@@ -22,7 +22,7 @@ The folder's format: `tools/works/README.md`.
 - `source/structure.py` — printed lines → the 218 verses (below), with structural checks.
 - `source/make.py` — runs both checks, then writes `text.txt` (with the parts and topics) and
   `meanings/en/sant-singh-khalsa.json` (the PDF's English, copied, `order: 2`, still selectable).
-- `meanings/hi/scriptures.json`, `meanings/en/scriptures.json`, `meanings/pa/scriptures.json` — our Hindi, English and
+- `meanings/en/scriptures.json`, `meanings/pa/scriptures.json` — our English and
   Punjabi meanings of every verse, written for this library from the Gurmukhi (`tools/meanings/style.md` §12–13); ours
   are the default, and the export checks that our English shares no run of 10+ words with the PDF's.
 - The meanings of all 2,536 Gurmukhi words of the text, written for this library, are in `library/glossary/pa.json`.

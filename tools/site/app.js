@@ -161,7 +161,9 @@ let CURVIEW = 'library';
 // section's and a verse type's name is its Punjabi one (work.json "pa"), where it has one
 const PAH = () => !!(W && W.lang === 'pa' && CURVIEW === 'reader' && S.settings.layers.pa && !S.settings.layers.e);
 const TP = o => o && typeof o === 'object' && o.pa && PAH() ? o.pa : TT(o);
-const LANG = () => CURVIEW === 'reader' ? (S.settings.layers.e ? 'en' : S.settings.layers.h ? 'hi' : (S.settings.ui === 'hi' ? 'hi' : 'en')) : (S.settings.ui === 'hi' ? 'hi' : 'en');
+// the Hindi meaning counts only where the work has one in its capsule: left on in another work, it never turns a Punjabi and English work (the Granth) Hindi
+const hiOn = () => !!S.settings.layers.h && (!W || capKinds().includes('hi'));
+const LANG = () => CURVIEW === 'reader' ? (S.settings.layers.e ? 'en' : hiOn() ? 'hi' : (S.settings.ui === 'hi' ? 'hi' : 'en')) : (S.settings.ui === 'hi' ? 'hi' : 'en');
 function T(hi, en){ return LANG() === 'en' ? en : hi; }   // only for text made from data (a title's hi/en); fixed words come from ST (strings.json)
 const ME = () => S.profiles.find(p => p.id === S.active) || S.profiles[0];
 const SHOWN = () => S.profiles.filter(p => S.show.includes(p.id));
@@ -275,6 +277,34 @@ async function removeDownload(id){
   const m = await dlMap(); delete DEVS.dl[id]; devSave();
   if (m && m.works[id]) try { const c = await caches.open('lib-v1'); await Promise.all(m.works[id][1].map(f => c.delete('library/' + f + '.json'))); } catch (e) {}
   renderDownloads();
+}
+/* A work opened once stays on the phone for reading offline (the service worker's LIB cache). So that this never fills a phone, works
+   are cleared by themselves, on the website and in both apps (docs/PLAYBOOK.md §10, the owner's rules): only when the works saved take
+   more than SAVED_MAX; the one unopened the longest first, until they fit; never the open work, one opened in the last SAVED_DAYS
+   days, or one the reader downloaded; only online, so nothing goes that cannot come back at once. Only library files go: bookmarks,
+   notes, the reading place and settings are kept elsewhere and never touched. Opened again, a work is fetched as the first time. */
+const SAVED_MAX = 150e6, SAVED_DAYS = 30;
+async function clearOldWorks(max = SAVED_MAX){
+  try {
+    if (navigator.onLine === false || !window.caches) return [];
+    const est = navigator.storage && navigator.storage.estimate ? await navigator.storage.estimate() : {};
+    if (est.usage != null && est.usage <= max) return [];   // everything the app keeps is under the limit: nothing to measure
+    const at = []; (function walk(ns){ (ns || []).forEach(n => { if (n.work && n.path) at.push([n.path + '/', n.work]); walk(n.children); }); })(LIB); at.sort((a, b) => b[0].length - a[0].length);
+    const c = await caches.open('lib-v1'), K = {}, now = Date.now(); let total = 0;
+    for (const q of await c.keys()){
+      const p = decodeURIComponent(new URL(q.url).pathname).split('/library/')[1] || '', w = at.find(x => p.startsWith(x[0])); if (!w) continue;   // the dictionaries and the shelf are every work's
+      const r = await c.match(q), n = r ? (await r.blob()).size : 0, k = K[w[1]] = K[w[1]] || {n: 0, q: []}; k.n += n; k.q.push(q); total += n; }
+    if (total <= max) return [];
+    const seen = DEVS.seen = DEVS.seen || {}; for (const id in seen) if (!K[id]) delete seen[id];
+    for (const id in K) if (!(S.w[id] || {}).at && !seen[id]) seen[id] = now;   // saved, and nothing says when it was opened: its days count from now
+    devSave();
+    const last = id => Math.max((S.w[id] || {}).at || 0, seen[id] || 0);
+    const old = Object.keys(K).filter(id => !(W && W.id === id) && !DEVS.dl[id] && !DLBUSY[id] && now - last(id) > SAVED_DAYS * 864e5).sort((a, b) => last(a) - last(b));
+    if (!old.length || !await fetch('library/.ping?' + now, {cache: 'no-store'}).then(() => true, () => false)) return [];   // really online, as openWork asks
+    const gone = [];
+    for (const id of old){ if (total <= max) break; if (W && W.id === id) continue; for (const q of K[id].q) await c.delete(q); total -= K[id].n; delete seen[id]; gone.push(id); }
+    devSave(); return gone;
+  } catch (e) { return []; }
 }
 async function renderDownloads(){
   const m = await dlMap(), body = $('#dlBody'); if (!body) return;
@@ -652,6 +682,7 @@ function mean(kind, i){
 const layerOn = l => !!S.settings.layers[l];
 // footnotes: on unless turned off (☰ › More settings › Footnotes, shown for a work that has any)
 const fnOn = () => S.settings.fn !== false;
+const fnHTML = f => f.map(x => '<p>' + esc(x).replace(/\n/g, '<br>') + '</p>').join('');
 const hasNotes = () => !!W && Object.values(W.sources || {}).some(l => l.some(s => s.footnotes));
 // a meaning given line by line ("p"; work.json → sources → lines): only then has "Meaning per line" anything to do
 const hasLines = () => !!W && Object.entries(W.sources || {}).some(([k, l]) => k !== 'cm' && l.some(s => s.lines));   // a commentary line by line is always shown so
@@ -710,7 +741,7 @@ function verseHTML(i){
   const trl = l => '<div>' + svT(l).split(/(?<=,)\s+/).map(x => '<span class="half">' + esc(x).replace(/\s*॥\s*([^॥]*?)\s*॥((?:[^॥\s]+॥)*)/g, ' <span class="dd">॥$1॥$2</span>') + '</span>').join(' ') + '</div>';
   const num = x => esc(x).replace(/\s*(॥[^॥]*॥)\s*$/, '<span style="white-space:nowrap"> $1</span>');
   // one meaning layer: Hindi and Punjabi keep the verse number on its line; English only when line by line
-  const lay = (kind, m, x, fn) => '<div class="layer ' + LCLS(kind) + '">' + hardWords(kind !== 'en' || m.p ? num(x) : esc(x), kind).replace(/\n/g, '<br>') + (m.edited ? '<span class="tag">' + ST('reader_verse_edited') + '</span>' : '') + (fn && m.f && fnOn() ? '<div class="fn">' + m.f.map(esc).join('<br>') + '</div>' : '') + '</div>';
+  const lay = (kind, m, x) => '<div class="layer ' + LCLS(kind) + '">' + hardWords(kind !== 'en' || m.p ? num(x) : esc(x), kind).replace(/\n/g, '<br>') + (m.edited ? '<span class="tag">' + ST('reader_verse_edited') + '</span>' : '') + '</div>';
   const ks = shownKinds(), MS = {}; ks.forEach(k => { const m = mean(k, i); if (m) MS[k] = m; });
   const on = ks.filter(k => MS[k]);
   // line by line (☰ › More settings › "Meaning per line", off by default): a source that gives one piece per verse line
@@ -720,13 +751,12 @@ function verseHTML(i){
   const PS = {}; on.forEach(k => { PS[k] = lines(MS[k]); });
   const trOk = S.settings.tr && it.t && it.t.length === vv.v.length;
   // whole meanings: English after the word meanings, the others before them (as with हिं · En)
-  const whole = (late) => on.filter(k => !PS[k] && (k === 'en') === late).map(k => lay(k, Object.assign({}, MS[k], {p: null}), MS[k].x, true)).join('');
+  const whole = (late) => on.filter(k => !PS[k] && (k === 'en') === late).map(k => lay(k, Object.assign({}, MS[k], {p: null}), MS[k].x)).join('');
   if (on.some(k => PS[k])){
-    const lastOf = ps => ps ? ps.map(x => !!x.trim()).lastIndexOf(true) : -1, LAST = {}; on.forEach(k => { LAST[k] = lastOf(PS[k]); });
     pl.forEach((p, y) => {
       h += vcls.replace('vtext', 'vtext vline') + p + '</div>';
       if (trOk) h += '<div class="tr">' + trl(it.t[y]) + '</div>';
-      on.forEach(k => { if (PS[k] && PS[k][y].trim()) h += lay(k, MS[k], PS[k][y], y === LAST[k]); });
+      on.forEach(k => { if (PS[k] && PS[k][y].trim()) h += lay(k, MS[k], PS[k][y]); });
     });
     if (S.timing.on && SRC.au) h += markBar(i);
     if (S.settings.tr && it.t && it.t.length && !trOk) h += '<div class="tr">' + it.t.map(trl).join('') + '</div>';
@@ -738,9 +768,13 @@ function verseHTML(i){
   h += whole(false);
   if (layerOn('w')) h += '<div class="layer wl">' + wbHTML(vv.v, langOf(i)) + '</div>';
   h += whole(true);
+  // the footnotes: after every meaning, under their name once, each a paragraph, in the order of the meanings (the owner: they never stand between
+  // two meanings, and read as a commentary does)
+  const fns = fnOn() ? on.filter(k => (MS[k].f || []).length) : [];
+  if (fns.length) h += '<div class="layer fns"><span class="lbl">' + ST('common_footnote') + '</span>' + fns.map(k => '<div class="fn ' + LCLS(k) + '" lang="' + k + '">' + fnHTML(MS[k].f) + '</div>').join('') + '</div>';
   // the commentary, when one is chosen: after the meanings, under its name, in its own language's letters
   // (in two languages, the name once, over the first)
-  cmShown().filter(c => c.m[IT[i].id]).forEach((c, n) => { const cm = c.m[IT[i].id]; h += '<div class="layer cm' + (c.meta.lang === 'en' ? ' lat' : '') + '" lang="' + esc(c.meta.lang) + '">' + (n ? '' : '<span class="lbl">' + esc(TT(c.meta.title)) + '</span>') + cmBody(i, c) + (cm[1] && fnOn() ? '<div class="fn">' + cm[1].map(esc).join('<br>') + '</div>' : '') + '</div>'; });
+  cmShown().filter(c => c.m[IT[i].id]).forEach((c, n) => { const cm = c.m[IT[i].id]; h += '<div class="layer cm' + (c.meta.lang === 'en' ? ' lat' : '') + '" lang="' + esc(c.meta.lang) + '">' + (n ? '' : '<span class="lbl">' + esc(TT(c.meta.title)) + '</span>') + cmBody(i, c) + (cm[1] && fnOn() ? '<div class="fn">' + fnHTML(cm[1]) + '</div>' : '') + '</div>'; });
   for (const p of SHOWN()) (p.notes[KEY(id)] || []).forEach((n, k) => { h += '<div class="note"><div class="who">' + new Date(n.ts).toLocaleDateString(LANG() === 'en' ? 'en-IN' : 'hi-IN') + (p.id === me.id ? '<button data-a="enote" data-k="' + k + '">' + ST('reader_verse_note_edit') + '</button>' : '') + '</div>' + esc(n.t).replace(/\n/g, '<br>') + '</div>'; });
   return h + '</div>';
 }
@@ -1019,7 +1053,7 @@ $$('.lyr.layers button').forEach(b => b.onclick = () => { if (b.dataset.l === 'r
   if (S.settings.recite){ S.settings.recite = false; delete S.settings.preRecite; applyRecite(); }   // a meaning turned on ends recitation mode: only that meaning shows
   const was = LANG(), l = b.dataset.l; S.settings.layers[l] = !S.settings.layers[l];
   // the meanings and the app's language are coupled: English meaning on → English; only Hindi → Hindi; neither → unchanged
-  if (S.settings.layers.e) S.settings.ui = 'en'; else if (S.settings.layers.h) S.settings.ui = 'hi';
+  if (S.settings.layers.e) S.settings.ui = 'en'; else if (hiOn()) S.settings.ui = 'hi';
   save(); syncLayers(); if (LANG() !== was) applyLang();
   const v = CURVIEW; if (v === 'reader') refreshReader(); });
 // हिं · En on the library and work pages sets the language and the meaning with it: Hindi → the Hindi meaning only, English → the English meaning only
@@ -2190,7 +2224,7 @@ async function openWork(id, noShow){
       await loadSources('au'); await persJoin();
       wReady = false; const w = W;
       WREADY = Promise.all([loadSources('meanings'), loadGlossaries()]).then(() => { if (W !== w) return; if (BYPART()){ const l = WS().last; loadPart(l && IT[l.i] ? IT[l.i].p : 0); } })   // the part “Continue” opens
-        .finally(() => { if (W === w) wReady = true; });
+        .finally(() => { if (W === w) wReady = true; setTimeout(() => clearOldWorks(), 8000); });   // once the work is in, old ones make room if need be
     }
     if (S.work !== id && rem().on && rem().opens === 'left'){ S.work = id; remSend(); }   // the reminder names the work last read
     S.work = id; WS().at = Date.now(); save();   // when it was last used: the shelf lists recent works first
@@ -2709,7 +2743,7 @@ function renderSettings(){   // the "More settings" page: the rare things only �
   // offered (the owner: Off alone is no choice for audio), two or more come with Off
   const pick = (kind, label, off) => { const list = (W ? srcList(kind) : []).filter(s => kind !== 'cm' || cmSet(s)[0] === s); if (list.length + (off && kind !== 'au' ? 1 : 0) < 2) return ''; const now = kind === 'cm' && srcChoice('cm'), sel = now ? cmSet(now)[0].id : cur[kind] || (kind === 'cm' ? 'off' : list[0].id); return '<div class="field"><label>' + label + '</label><select data-src="' + kind + '">' + list.map(s => '<option value="' + s.id + '"' + (sel === s.id ? ' selected' : '') + '>' + esc(TT(s.title)) + (s.draft ? ST('settings_source_draft_suffix') : '') + '</option>').join('') + (off ? '<option value="off"' + (sel === 'off' ? ' selected' : '') + '>' + ST('common_off') + '</option>' : '') + '</select></div>'; };
   // Reading: Transliteration (the owner: kept, people may find it useful) and the switches this work has
-  const rd = sw('str', ST('settings_reading_transliteration'), ST('settings_reading_transliteration_hint'), S.settings.tr) + (hasSvara() ? sw('ssv', ST('settings_reading_accent_mark'), ST('settings_reading_accent_mark_hint'), svOn()) : '') + (hasLines() ? sw('slines', ST('settings_reading_meaning_per_line'), ST('settings_reading_meaning_per_line_note'), S.settings.lines) : '') + (hasNotes() ? sw('sfn', ST('settings_reading_footnote'), ST('settings_reading_footnote_hint'), fnOn()) : '');
+  const rd = sw('str', ST('settings_reading_transliteration'), ST('settings_reading_transliteration_hint'), S.settings.tr) + (hasSvara() ? sw('ssv', ST('settings_reading_accent_mark'), ST('settings_reading_accent_mark_hint'), svOn()) : '') + (hasLines() ? sw('slines', ST('settings_reading_meaning_per_line'), ST('settings_reading_meaning_per_line_note'), S.settings.lines) : '') + (hasNotes() ? sw('sfn', ST('common_footnote'), ST('settings_reading_footnote_hint'), fnOn()) : '');
   const sr = W ? MK().map(k => pick(k, LBM(k))).join('') + pairPick() + pick('cm', ST('settings_source_commentary'), true) + pick('au', ST('common_recording'), true) +
       Object.values(W.sources || {}).flat().filter(o => o.personal).map(o => '<div class="acts"><button class="btn ghost" data-prm="' + esc(o.id) + '">' + ST('settings_source_remove') + esc(TT(o.title)) + '</button></div>').join('') : '';
   let h = '<h2>' + ST('settings_reading_title') + '</h2>' + rd +

@@ -124,7 +124,7 @@ A place is one screen, sheet, bar or part of one that the reader meets in the ap
 | `settings_my_file` | More settings › My file | और सेटिंग › मेरी फ़ाइल | Save and Open of the reader's own data file. |
 | `settings_reminder` | More settings › Reminder | और सेटिंग › याद दिलाना | The daily reminder and its days. |
 | `settings_audio_timing` | More settings › Audio timing | और सेटिंग › ऑडियोका समय | The admins' tools for setting and publishing verse times. |
-| `downloads` | Downloads | डाउनलोड | The page of works kept on the device for reading offline (☰ › Downloads). |
+| `downloads` | Downloads | डाउनलोड | The page of works kept on the device for reading offline (☰ › Downloads); a work downloaded is never cleared by itself. |
 | `contact` | Contact us | संपर्क करें | The sheet for writing to the owner: something not working, or an idea. |
 | `parayan_vidhi` | Parayan vidhi | पारायण-विधि | The page with the Parayan vidhi, Aarti and Visarjan. |
 | `group_path` | Group paath | सामूहिक पाठ | The sheet that leads or joins a group paath. |

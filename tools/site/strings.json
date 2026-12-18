@@ -200,7 +200,7 @@
   "downloads": {
    "hi": "डाउनलोड",
    "en": "Downloads",
-   "is": "The page of works kept on the device for reading offline (☰ › Downloads)."
+   "is": "The page of works kept on the device for reading offline (☰ › Downloads); a work downloaded is never cleared by itself."
   },
   "contact": {
    "hi": "संपर्क करें",
@@ -285,6 +285,7 @@
   "common_copied": {"hi": "कॉपी हुआ", "en": "Copied", "used": ["reader_verse_menu", "menu"]},
   "common_copy_failed": {"hi": "कॉपी नहीं हो सका", "en": "Could not copy", "used": ["work_part_menu", "about", "reader_verse_menu"]},
   "common_english_meaning": {"hi": "अंग्रेज़ी अर्थ", "en": "English meaning", "used": ["reader_correction", "word", "search_work", "settings_source"]},
+  "common_footnote": {"hi": "पाद-टिप्पणियाँ", "en": "Footnotes", "used": ["reader_verse", "settings_reading"]},
   "common_go_to_verse": {"hi": "पदपर जाएँ ›", "en": "Go to verse ›", "used": ["player", "group_path_following"]},
   "common_hindi_meaning": {"hi": "हिंदी अर्थ", "en": "Hindi meaning", "used": ["reader_correction", "word", "search_work", "settings_source"]},
   "common_hour_short": {"hi": " घं", "en": " h", "used": ["work_page", "work_part_row", "about"]},
@@ -555,8 +556,7 @@
   "settings_privacy": {"hi": "गोपनीयता", "en": "Privacy", "used": ["settings"]},
   "settings_reading_accent_mark": {"hi": "स्वर-चिह्न", "en": "Accent marks", "used": ["settings_reading"]},
   "settings_reading_accent_mark_hint": {"hi": "वैदिक स्वर: उदात्त, अनुदात्त, स्वरित", "en": "Vedic svaras: udātta, anudātta, svarita", "used": ["settings_reading"]},
-  "settings_reading_footnote": {"hi": "पाद-टिप्पणियाँ", "en": "Footnotes", "used": ["settings_reading"]},
-  "settings_reading_footnote_hint": {"hi": "अर्थ और टीकाके नीचे पुस्तककी टिप्पणियाँ", "en": "The book's notes, under the meaning or commentary", "used": ["settings_reading"]},
+  "settings_reading_footnote_hint": {"hi": "कौन, क्या और कौन-सी कथा, अर्थोंके बाद", "en": "Who, what and which story, after the meanings", "used": ["settings_reading"]},
   "settings_reading_meaning_per_line": {"hi": "हर पंक्तिका अर्थ", "en": "Meaning per line", "used": ["settings_reading"]},
   "settings_reading_meaning_per_line_note": {"hi": "पदके अंतमें नहीं, हर पंक्तिके नीचे", "en": "Under each line, not after the verse", "used": ["settings_reading"]},
   "settings_reading_pair": {"hi": "बारमें अर्थ", "en": "Meanings in the bar", "used": ["settings_reading"]},

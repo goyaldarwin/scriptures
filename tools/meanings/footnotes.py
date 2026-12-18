@@ -112,7 +112,7 @@ def check(n, final=False, quiet=False):
             at = f'{k}[{i}]'
             if 'key' in x:
                 if x['key'] not in sh: bad.append(f'{at}: no shared note {x["key"]}')
-                elif any(not sh[x['key']].get(l) and not d.get('shared_hi', {}).get(x['key']) for l in LANGS): bad.append(f'{at}: the shared note {x["key"]} has no Hindi (write it in "shared_hi")')
+                elif any(not sh[x['key']].get(l) for l in LANGS): bad.append(f'{at}: the shared note {x["key"]} lacks a language')
                 if x['key'] in seen: bad.append(f'{at}: {x["key"]} twice')
                 seen.add(x['key']); continue
             for l in LANGS:

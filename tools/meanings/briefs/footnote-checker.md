@@ -20,6 +20,6 @@ Then: each **shared key** fits its verse (Gaj the elephant, not the word for a y
 
 Last, skim `/home/claude/fnwork/NN.txt` for references left unexplained that would lose a reader, and add those, with facts and sources, checked.
 
-For the Japji Sahib and the Sukhmani Sahib (the last section of the writer's brief; `-w japji-sahib`, `-w sukhmani-sahib`): the three languages say the same, and each `shared_hi` says what the shared note's Punjabi says.
+For the Japji Sahib and the Sukhmani Sahib (the last section of the writer's brief; `-w japji-sahib`, `-w sukhmani-sahib`): the two languages say the same.
 
 Edit only `NN.json`. Set `"checked": true` when all is done; `python3 tools/meanings/footnotes.py check NN --final` must have 0 failures (a key in `new_shared` may fail until the session adds it). Do not use git. Reply in under 120 words: facts confirmed / corrected / removed, footnotes added or removed, meaning fixes confirmed and refused (each in one line), what the owner should look at.

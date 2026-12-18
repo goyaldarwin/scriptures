@@ -395,6 +395,7 @@ def check_gurbani(g, GURUS):   # GURUS: the Gurus' ids in their order (the shelf
         return (max(k for k in range(len(AT)) if AT[k] < a or (AT[k] == a and V['line'][k] == 0)) + 1, max(k for k in range(len(AT)) if AT[k] <= b) + 1)
     def bani(w, by=None):
         M = json.load(open(os.path.join(WORKS, w['work'], 'work.json'), encoding='utf-8'))
+        _need(not os.path.isdir(os.path.join(WORKS, w['work'], 'meanings', 'hi')), f"tools/works/{w['work']}/meanings/hi: Gurbani's meanings are Punjabi and English, no Hindi (the owner; docs/PLAYBOOK.md §4)")
         if by: _need({k: M['by'].get(k) for k in ('hi', 'en')} == by, f"tools/works/{w['work']}/work.json: a bani on a Guru's shelf is by that Guru ({by['en']!r}), not {M['by'].get('en')!r}")
         else: _need(', ' in M['by']['en'], f"tools/works/{w['work']}/work.json: a bani beside Sri Guru Granth Sahib is one of several Gurus, its by naming them; one Guru's bani goes on his shelf ({M['by']['en']!r})")
         a, b = angs(w); r = (a, b) if a != b else (a,)
