@@ -14,6 +14,7 @@ To correct one, change it there (a shared note once, for every verse) and run `a
     work NN OUT            write batch NN's verses, meanings and present footnotes to OUT (-c: with the text and both meanings)
     show ID ...            a verse: its text, both meanings, present footnotes, commentary
     check NN [--final]     a batch's form; --final: every fact checked too
+    tidy NN                a batch's Hindi in the spelling of our meanings (joined postpositions, लिये, no nukta on borrowed letters)
     apply NN ... | all     write the batches to the meanings (and settled meaning fixes) or to the commentary
     same                   the meanings' footnotes (the commentary) equal what the applied batches make
     status                 which batches are to do, written, checked, applied
@@ -38,6 +39,19 @@ TYPES = ('scripture', 'commentary', 'history', 'tradition', 'language')
 HARD = {'ਅਪਵਿੱਤਰਤਾ': 'ਅਸ਼ੁੱਧ', 'ਸਾਮੀ ਮਤ': 'ਯਹੂਦੀ, ਈਸਾਈ ਅਤੇ ਮੁਸਲਮਾਨ', 'ਧਰਮ-ਪੁਸਤਕ': 'ਧਾਰਮਿਕ ਕਿਤਾਬ', 'ਮਨੌਤ': 'ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ', 'ਮੋਏ': 'ਮਰੇ ਹੋਏ',
         'ਪ੍ਰਾਣੀ': 'ਬੰਦਾ', 'ਨਿਆਂਕਾਰ': 'ਜੱਜ', 'ਵਰਖਾ': 'ਮੀਂਹ', 'ਬਿਸਾਤ': 'ਬੋਰਡ', 'ਉਪਰੰਤ': 'ਤੋਂ ਬਾਅਦ', 'ਨਮਿਤ': 'ਦੇ ਨਾਂ ਤੇ', 'ਪਰਥਾਇ': 'ਬਾਰੇ',
         'ਦ੍ਰਿਸ਼ਟਾਂਤ': 'ਮਿਸਾਲ', 'ਪ੍ਰਤੀਕ': 'ਨਿਸ਼ਾਨੀ', 'ਲਿਖਾਰੀ': 'ਮੁਨਸ਼ੀ / ਲਿਖਣ ਵਾਲਾ', 'ਜਲ ': 'ਪਾਣੀ', 'ਇਸਤਰੀ': 'ਔਰਤ', 'ਸੰਗਿਆ': 'ਨਾਂ', 'ਚਾਵਲ': 'ਚੌਲ', 'ਪਿੰਨ': 'ਪਿੰਡ'}
+
+# the Hindi spelling of our meanings (tools/meanings/style.md §4): (pattern, what it becomes); a letter is D, a word starts or ends where no D stands
+D = '\u0900-\u0963\u0970-\u097f\u200c'
+HINDI = [(r'([कखगजफ])\u093c', r'\1'), ('[\u0958-\u095b\u095e]', lambda m: dict(zip('\u0958\u0959\u095a\u095b\u095e', 'कखगजफ'))[m[0]]),
+         (f'िए(?![{D}])', 'िये'), (f'(?<![{D}])जाए(?![{D}])', 'जाय'), (f'(?<![{D}])जाएँ(?![{D}])', 'जायँ'), (f'ाए(?![{D}])', 'ाये'), (f'ोए(?![{D}])', 'ोये'), (f'(?<![{D}])नए(?![{D}])', 'नये'),
+         ('ाएग', 'ायेग'), (f'(?<![{D}])(ग|न)ई(?![{D}])', r'\1यी'), (f'(?<![{D}])गईं(?![{D}])', 'गयीं'), (f'(?<![{D}])आई(?![{D}])', 'आयी'), ('इसलिए', 'इसलिये'), ('चाहिए', 'चाहिये'), ('हुये', 'हुए'),
+         (f'(?<![{D}])दुख', 'दुःख'), ('भगवान(?=[ ।,;?!ने को से का की के में पर]|$)(?!्)', 'भगवान्'), ('हनुमान(?=जी)', 'हनुमान्\u200c'),
+         ('मंत्र', 'मन्त्र'), ('आनंद', 'आनन्द'), ('इंद्र', 'इन्द्र'), ('चंद्र', 'चन्द्र'), ('सुंदर', 'सुन्दर'), ('संबंध', 'सम्बन्ध'), ('ग्रंथ', 'ग्रन्थ'), ('शांत', 'शान्त'), ('गंधर्व', 'गन्धर्व'), ('पंडित', 'पण्डित'), ('ब्रह्मांड', 'ब्रह्माण्ड'),
+         ('स्वतंत्र', 'स्वतन्त्र'), ('संपूर्ण', 'सम्पूर्ण'), ('परंपरा', 'परम्परा'), ('अंधकार', 'अन्धकार'), ('बंधन', 'बन्धन'), ('दंड', 'दण्ड'), ('अरविंद', 'अरविन्द'), ('वेदांत', 'वेदान्त'), ('कुंभ', 'कुम्भ'), ('पांडव', 'पाण्डव'), ('कांड', 'काण्ड'), (f'(?<![{D}])अंत(?![{D}])', 'अन्त'),
+         (f'([{D}]) (ने|को|का|के|में)(?![{D}])', r'\1\2')]
+def hindi(t):
+    for a, b in HINDI: t = re.sub(a, b, t)
+    return t
 
 def load(p): return json.load(open(p, encoding='utf-8'))
 def save(p, d): open(p, 'w', encoding='utf-8').write(json.dumps(d, ensure_ascii=False, indent=1) + '\n')
@@ -99,6 +113,7 @@ def check(n, final=False, quiet=False):
                 if unicodedata.normalize('NFC', t) != t: bad.append(f'{at}: {l} not NFC')
                 if (l != 'en' or WID != 'guru-granth-sahib') and re.search(f'[{OTHER[l][0]}]', t): bad.append(f'{at}: {OTHER[l][1]} in {l}')
                 if len(t.split()) > (260 if CM else 75): warn.append(f'{at}: {l} is {len(t.split())} words')
+            if B2 == 'hi' and hindi(x.get('hi', '')) != x.get('hi', ''): bad.append(f'{at}: Hindi spelling (run tidy)')
             if x.get(B2) and x[B2][-1] not in '।)?!': bad.append(f'{at}: {B2} does not end with ।')
             warn += [f'{at}: {h} → {e}' for h, e in HARD.items() if h in x.get('pa', '')]
             if not x.get('facts'): bad.append(f'{at}: no facts')
@@ -124,6 +139,14 @@ def check(n, final=False, quiet=False):
         for b in warn[:60]: print('look', b)
         print(f'batch {int(n):02d}: {len(d["notes"])} verses with {"a commentary" if CM else "footnotes"}, {sum(map(len, d["notes"].values()))} in all, {len(bad)} failures')
     return not bad
+
+def tidy(n):
+    """A batch's Hindi in the spelling of our meanings."""
+    for p in [bpath(n)] + ([os.path.join(F, 'shared.json')] if os.path.exists(os.path.join(F, 'shared.json')) else []):
+        d = load(p); k = 0
+        for x in list(d.values()) if 'notes' not in d else [x for v in d['notes'].values() for x in v] + list(d.get('new_shared', {}).values()):
+            if 'hi' in x and hindi(x['hi']) != x['hi']: x['hi'] = hindi(x['hi']); k += 1
+        if k: save(p, d); print(os.path.basename(p), k, 'notes tidied')
 
 def made(d, sh, l): return {k: [expand(x, sh)[l] for x in v] for k, v in d['notes'].items() if v}
 
@@ -198,6 +221,7 @@ def main(a):
         else:
             g = text(set(a[1:])); print('\n\n'.join(verse(k, E, P, g.get(k, [])) for k in a[1:]))
     elif c == 'check': sys.exit(0 if check(a[1], '--final' in a) else 1)
+    elif c == 'tidy': tidy(a[1])
     elif c == 'apply': apply([n for n in batches() if os.path.exists(bpath(n)) and load(bpath(n)).get('checked')] if a[1:] == ['all'] else a[1:])
     elif c == 'same': sys.exit(0 if same() else 1)
     elif c == 'status': status()

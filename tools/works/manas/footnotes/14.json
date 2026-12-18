@@ -1,0 +1,1326 @@
+{
+ "notes": {
+  "sundar.57.cau6": [
+   {
+    "hi": "शुक पहले यज्ञ करनेवाले ब्राह्मण थे। एक राक्षसने छलसे उनके यहाँ अगस्त्यजीको मनुष्यका मांस परोस दिया, और मुनिने शुकको राक्षस होनेका शाप दे दिया। सच जानकर उन्होंने कहा कि श्रीरामजीके दर्शनसे शाप छूटेगा।",
+    "en": "Śuka had been a brāhmaṇa devoted to sacrifices. By a trick, a demon served Agastya human flesh at his house, and the sage cursed Śuka to become a demon. Learning the truth, he said that the sight of Śrī Rāma would free him.",
+    "facts": [
+     {
+      "fact": "Śuka was a brāhmaṇa who performed sacrifices; the demon Vajradaṃṣṭra bore him enmity",
+      "type": "scripture",
+      "source": "Adhyātma Rāmāyaṇa, Yuddhakāṇḍa 5.5-5.7, https://sanskritdocuments.org/doc_raama/adhyaatmaRamyuddha.html",
+      "check": null
+     },
+     {
+      "fact": "The demon tricked him and served human flesh to Agastya, who cursed Śuka",
+      "type": "scripture",
+      "source": "Adhyātma Rāmāyaṇa, Yuddhakāṇḍa 5.8-5.15, same page",
+      "check": null
+     },
+     {
+      "fact": "Agastya saw the trick and said he would be freed on seeing Śrī Rāma",
+      "type": "scripture",
+      "source": "Adhyātma Rāmāyaṇa, Yuddhakāṇḍa 5.17-5.22, same page",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "sundar.58.do58": [
+   {
+    "hi": "केलेका हर तना एक ही बार फलता है। फल लेकर उसे काट देते हैं, तब जड़से निकला नया पौधा बढ़कर फल देता है; सींचनेसे पुराना तना दुबारा नहीं फलता।",
+    "en": "Each stem of a banana plant fruits only once. After the harvest it is cut down, and a new shoot from the root grows up and bears; no watering will make the old stem fruit again.",
+    "facts": [
+     {
+      "fact": "A banana stem fruits once, is cut at the base after harvest, and new shoots from the rhizome bear the next crop",
+      "type": "history",
+      "source": "https://growables.org/information/TropicalFruit/BananaMatPruningEdis.htm",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "sundar.59.cau3": [
+   {
+    "hi": "यह बात डरा हुआ समुद्र अपनी सफाईमें कहता है, श्रीरामजी नहीं। ‘ताड़ना’ का अर्थ डाँटना-मारना भी होता है और सिखाना-सुधारना भी, इसलिये इस पंक्तिके अर्थपर विद्वानोंमें मतभेद है।",
+    "en": "These are the words of the frightened Ocean, excusing himself; Śrī Rāma does not say them. The word tāṛanā can mean scolding or beating, and also teaching and correcting, so scholars differ over the sense of this line.",
+    "facts": [
+     {
+      "fact": "The Ocean is the speaker, seized with fear",
+      "type": "scripture",
+      "source": "manas sundar.59.cau1-cau4",
+      "check": null
+     },
+     {
+      "fact": "tāḍana means beating, chastising",
+      "type": "language",
+      "source": "Monier-Williams, tāḍana",
+      "check": null
+     },
+     {
+      "fact": "Gita Press reads it as instruction (śikṣā)",
+      "type": "commentary",
+      "source": "manas sundar.59.cau3, Gita Press",
+      "check": null
+     },
+     {
+      "fact": "Scholars differ: reprimand or beating, or teaching and correcting; it is the sea's statement, not the poet's view",
+      "type": "history",
+      "source": "https://www.outlookindia.com/national/a-debate-on-tulsidas-ramcharitmanas-and-analysis-of-controverisal-verses-news-268532",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "sundar.60.cau1": [
+   {
+    "hi": "परम्परामें कथा है कि बचपनमें नल-नील एक मुनिकी पूजाके शालग्राम उठाकर पानीमें फेंक देते थे। मुनिने खीझकर कहा कि तुम्हारी फेंकी चीज पानीपर तैरेगी। वही बात अब वरदान बन गयी।",
+    "en": "Tradition tells that as children Nala and Nīla used to throw a sage's śālagrāma stones into the water. Out of patience, he said that whatever they threw would float. Now those words have become a blessing.",
+    "facts": [
+     {
+      "fact": "Two young monkeys, Nala and Nīla, threw the sage Sutīkṣṇa's śālagrāma stones into the lake; he declared that what they threw would float",
+      "type": "tradition",
+      "source": "https://www.hindu-blog.com/2021/06/story-of-nala-and-nila-of-ramayana-cursed-by-sage-sutikshna.html",
+      "check": null
+     },
+     {
+      "fact": "The Mānas speaks only of a sage's blessing in childhood",
+      "type": "scripture",
+      "source": "manas sundar.60.cau1",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "sundar.60.cau3": [
+   {
+    "hi": "चढ़ाया हुआ बाण खाली नहीं लौटाया जाता, इसलिये समुद्र उसका निशाना बताता है। वाल्मीकि-रामायणमें वह उत्तरका द्रुमकुल्य प्रदेश है, जहाँके लुटेरे समुद्रका जल दूषित करते थे। बाणसे वह जगह मरुभूमि बन गयी।",
+    "en": "An arrow once set to the bow is not put back unused, so the Ocean names a target for it. In Vālmīki it is the northern region of Drumakulya, whose robbers defiled his water. Where the arrow struck, the land became a desert.",
+    "facts": [
+     {
+      "fact": "Drumakulya lies to the Ocean's north; sinful marauders there touched his water",
+      "type": "scripture",
+      "source": "valmiki-ramayana yuddha.22.32-22.34",
+      "check": null
+     },
+     {
+      "fact": "The arrow was shot there and the place became Marukāntāra, the desert",
+      "type": "scripture",
+      "source": "valmiki-ramayana yuddha.22.35-22.41",
+      "check": null
+     },
+     {
+      "fact": "The arrow fitted to the bow must be given a target",
+      "type": "scripture",
+      "source": "valmiki-ramayana yuddha.22.30-22.35",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "lanka.0.dou1": [
+   {
+    "hi": "परमाणु समयका सबसे छोटा टुकड़ा है और कल्प ब्रह्माजीका पूरा एक दिन। बीतता हुआ हर छोटा-बड़ा समय एक बाणकी तरह सबकी आयु काटता है, पर जिस धनुषसे ये बाण छूटते हैं, वह श्रीरामजीके हाथमें है।",
+    "en": "The paramāṇu is the smallest measure of time, and a kalpa is a whole day of Brahmā. Every span that passes, short or long, cuts into life like an arrow; but the bow these arrows come from is in Śrī Rāma's hand.",
+    "facts": [
+     {
+      "fact": "The atomic period is the smallest measure of time",
+      "type": "scripture",
+      "source": "bhagavata-purana 3.11.4",
+      "check": null
+     },
+     {
+      "fact": "A day of Brahmā is a thousand cycles of the four ages",
+      "type": "scripture",
+      "source": "bhagavata-purana 3.11.22",
+      "check": null
+     },
+     {
+      "fact": "Time, from paramāṇu to the longest span, rules beings but has no power over the Lord",
+      "type": "scripture",
+      "source": "bhagavata-purana 3.11.38",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "lanka.1.cau1": [
+   {
+    "key": "badavanal"
+   }
+  ],
+  "lanka.3.cau1": [
+   {
+    "hi": "रामेश्वर तमिलनाडुके एक द्वीपपर है। वह शिवजीके बारह ज्योतिर्लिंगोंमें और चार धामोंमें गिना जाता है। आज भी यात्री काशीसे गंगाजल लाकर वहाँ चढ़ाते हैं और वहाँकी रेत काशीमें गंगाजीको अर्पण करते हैं।",
+    "en": "Rāmeśvara stands on an island in Tamil Nadu. It is counted among the twelve jyotirliṅgas of Śiva and the four great dhāmas. Pilgrims still bring Gaṅgā water there from Kāśī, and take its sand back to offer to the Gaṅgā.",
+    "facts": [
+     {
+      "fact": "On Rameswaram island, Tamil Nadu; one of the twelve jyotirliṅgas and four dhāmas",
+      "type": "history",
+      "source": "https://hindutone.com/temples/ramanathaswamy-temple-guide/",
+      "check": null
+     },
+     {
+      "fact": "Pilgrims carry sand to the Gaṅgā at Kāśī and bring Gaṅgā water back to offer",
+      "type": "tradition",
+      "source": "same page",
+      "check": null
+     },
+     {
+      "fact": "Bathing Rāmeśvara with Gaṅgā water is praised",
+      "type": "scripture",
+      "source": "shiva-purana 4.31.43-4.31.45",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "lanka.5.do5": [
+   {
+    "hi": "ये दसों समुद्रके ही नाम हैं। घबराहटमें रावणके हर मुँहसे एक-एक नाम निकल पड़ता है: दस मुँह, दस नाम।",
+    "en": "All ten are names of the one ocean. In his alarm each of Rāvaṇa's mouths cries out a name of its own: ten mouths, ten names.",
+    "facts": [
+     {
+      "fact": "The verse has ten words, each a name of the ocean",
+      "type": "language",
+      "source": "manas lanka.5.do5",
+      "check": null
+     },
+     {
+      "fact": "Rāvaṇa speaks with all ten mouths in alarm",
+      "type": "scripture",
+      "source": "manas lanka.5.cau5",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "lanka.6.cau4": [
+   {
+    "key": "madhu-kaitabha-hiranyaksha"
+   },
+   {
+    "hi": "वामन बनकर भगवान्‌ने दैत्यराज बलिसे तीन पग भूमि माँगी और उन्हें बाँधा। परशुराम बनकर उन्होंने हजार भुजाओंवाले राजा सहस्रबाहुको मारा। मन्दोदरीका कहना है कि इन सबको हरानेवाले ही अब श्रीराम बनकर आये हैं।",
+    "en": "As Vāmana the Lord asked the asura king Bali for three paces of land, and bound him. As Paraśurāma he killed the thousand-armed king Sahasrabāhu. Mandodarī is saying that the one who overcame them all has now come as Śrī Rāma.",
+    "facts": [
+     {
+      "fact": "Vāmana asked three paces and bound Bali",
+      "type": "scripture",
+      "source": "bhagavata-purana 8.19.16, 8.21.26-8.21.29",
+      "check": null
+     },
+     {
+      "fact": "Paraśurāma, a portion of Vāsudeva, killed the thousand-armed Arjuna",
+      "type": "scripture",
+      "source": "bhagavata-purana 9.15.14, 9.15.34-9.15.35",
+      "check": null
+     },
+     {
+      "fact": "Mandodarī says the same one has come down now",
+      "type": "scripture",
+      "source": "manas lanka.6.cau4",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "lanka.8.cau1": [
+   {
+    "hi": "मय दानवोंका प्रसिद्ध शिल्पी था। लंकाको मणियोंसे उसीने सजाया था, और अपनी बेटी मन्दोदरीका विवाह उसने रावणसे किया (बालकाण्ड, दोहा १७८)।",
+    "en": "Maya was the famous builder of the dānavas. It was he who adorned Laṅkā with jewels, and he gave his daughter Mandodarī to Rāvaṇa in marriage (Bālakāṇḍa, dohā 178).",
+    "facts": [
+     {
+      "fact": "Maya is the master builder of the dānavas",
+      "type": "scripture",
+      "source": "bhagavata-purana 5.24.9, 5.24.28",
+      "check": null
+     },
+     {
+      "fact": "Maya gave Mandodarī to Rāvaṇa and adorned the fort on Trikūṭa",
+      "type": "scripture",
+      "source": "manas bal.178.cau1-cau3",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "lanka.12.cau3": [
+   {
+    "key": "rahu"
+   }
+  ],
+  "lanka.12.cau4": [
+   {
+    "hi": "रति कामदेवकी पत्नी हैं और सुन्दरताकी मिसाल मानी जाती हैं। कहनेवाला सोचता है कि उनका मुख इतना सुन्दर तभी बना, जब ब्रह्माजीने चन्द्रमाका सबसे अच्छा हिस्सा निकाल लिया।",
+    "en": "Rati is the wife of Kāma and a byword for beauty. The speaker fancies that her face could only be made so lovely by taking the best part out of the moon.",
+    "facts": [
+     {
+      "fact": "Rati is Kāma's wife",
+      "type": "scripture",
+      "source": "shiva-purana 2.2.4.6-2.2.4.8",
+      "check": null
+     },
+     {
+      "fact": "Her face is like the full moon and charms even sages",
+      "type": "scripture",
+      "source": "shiva-purana 2.2.3.53",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "lanka.12.cau5": [
+   {
+    "key": "moon-and-poison"
+   }
+  ],
+  "lanka.12.do12क": [
+   {
+    "hi": "दाग एक ही है, पर हर कोई उसमें अपने मनकी बात देखता है। सीताजीसे बिछुड़े श्रीरामजीको उसमें विरहियोंको जलानेवाला विष दिखा; हनुमान्‌जीके हृदयमें प्रभु ही बसे हैं, इसलिये उन्हें वहाँ भी प्रभु ही दिखे।",
+    "en": "The mark is one, but each sees in it what fills his own mind. Śrī Rāma, parted from Sītā, saw the poison that burns separated lovers; in Hanumān's heart only the Lord lives, and so he saw the Lord there too.",
+    "facts": [
+     {
+      "fact": "Śrī Rāma speaks of poison that burns those parted from their loved ones",
+      "type": "scripture",
+      "source": "manas lanka.12.cau5",
+      "check": null
+     },
+     {
+      "fact": "Hanumān sees the Lord's image in the moon",
+      "type": "scripture",
+      "source": "manas lanka.12.do12क",
+      "check": null
+     },
+     {
+      "fact": "Śrī Rāma dwells in Hanumān's heart",
+      "type": "scripture",
+      "source": "manas bal.17.so17",
+      "check": null
+     },
+     {
+      "fact": "That each answer mirrors its speaker is a reading of the passage, not stated in it",
+      "type": "commentary",
+      "source": "manas lanka.12.cau3-do12क, read together",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "lanka.14.cau2": [
+   {
+    "key": "ravana-heads"
+   }
+  ],
+  "lanka.14.do14": [
+   {
+    "key": "world-as-body"
+   }
+  ],
+  "lanka.15.do15क": [
+   {
+    "hi": "भीतरी मनके चार काम माने गये हैं: मन सोचता है, बुद्धि निश्चय करती है, चित्त चेतता है और अहंकार ‘मैं’ कहता है। हरेकका एक देवता है। यहाँ कहा है कि वे देवता ही श्रीरामजीका मन, बुद्धि, चित्त और अहंकार हैं।",
+    "en": "The inner mind is said to have four sides: manas thinks, buddhi decides, citta is aware, and ahaṃkāra says \"I\". Each has its own deity. The verse says that these deities are themselves Śrī Rāma's mind, intellect, citta and ego.",
+    "facts": [
+     {
+      "fact": "The inner organ is fourfold: manas, buddhi, ahaṃkāra, citta, told apart by their functions",
+      "type": "scripture",
+      "source": "bhagavata-purana 3.26.14",
+      "check": null
+     },
+     {
+      "fact": "The moon goes with manas, Brahmā with buddhi, Rudra with ahaṃkāra",
+      "type": "scripture",
+      "source": "bhagavata-purana 3.26.61, 3.26.68-3.26.69",
+      "check": null
+     },
+     {
+      "fact": "Citta is linked with Vāsudeva",
+      "type": "scripture",
+      "source": "bhagavata-purana 3.26.21",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "lanka.16.cau2": [
+   {
+    "hi": "ऐसी सूची पुराने नीति-श्लोकोंमें भी मिलती है। यहाँ इसे रावण कहता है, पत्नीकी सच्ची सलाह हँसीमें उड़ानेके लिये। आगे कवि दिखाते हैं कि भूल मन्दोदरीकी नहीं थी; कालके वशमें पड़े रावणकी ही मति फिरी थी।",
+    "en": "Lists like this are found in old maxims. Here it is Rāvaṇa who quotes it, to laugh off his wife's true counsel. The poet soon shows that the error was not hers: it was Rāvaṇa, in the grip of Death, whose reason had gone astray.",
+    "facts": [
+     {
+      "fact": "A similar list of seven faults stands in the Cāṇakya-nīti",
+      "type": "scripture",
+      "source": "Cāṇakya-nīti 2.1, https://vedapath.app/lo/chanakya-niti/adhyaya-2-virtuous-company/1",
+      "check": null
+     },
+     {
+      "fact": "Rāvaṇa says it, laughing at Mandodarī's counsel",
+      "type": "scripture",
+      "source": "manas lanka.16.cau1",
+      "check": null
+     },
+     {
+      "fact": "Mandodarī sees that his mind has gone astray under Death's power",
+      "type": "scripture",
+      "source": "manas lanka.16.cau4",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "lanka.20.cau1": [
+   {
+    "key": "vali-ravana"
+   }
+  ],
+  "lanka.21.cau2": [
+   {
+    "key": "vali-ravana"
+   }
+  ],
+  "lanka.24.do24": [
+   {
+    "key": "vali-ravana"
+   }
+  ],
+  "lanka.20.cau2": [
+   {
+    "key": "pulastya"
+   }
+  ],
+  "lanka.20.cau4": [
+   {
+    "key": "grass-in-teeth"
+   }
+  ],
+  "lanka.21.cau3": [
+   {
+    "key": "bamboo-fire"
+   }
+  ],
+  "lanka.22.cau3": [
+   {
+    "hi": "दूत हनुमान्‌जीको रावणने पहले मार डालनेका हुक्म दिया था। विभीषणने नीति समझाकर रोका, तो उनकी पूँछमें आग लगवा दी (सुन्दरकाण्ड, दोहा २४–२५)। अंगद इसीपर ताना मारते हैं।",
+    "en": "When Hanumān came as an envoy, Rāvaṇa first ordered him killed. Vibhīṣaṇa pleaded that this was against right policy, and so his tail was set on fire instead (Sundarakāṇḍa, dohās 24 and 25). This is what Aṅgada is mocking.",
+    "facts": [
+     {
+      "fact": "Rāvaṇa ordered Hanumān killed; Vibhīṣaṇa said an envoy must not be slain",
+      "type": "scripture",
+      "source": "manas sundar.24.cau3-cau4",
+      "check": null
+     },
+     {
+      "fact": "His tail was set on fire",
+      "type": "scripture",
+      "source": "manas sundar.24.do24, sundar.25.cau4",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "lanka.22.cau4": [
+   {
+    "hi": "शूर्पणखा रावणकी बहन थी, जिसके नाक-कान लक्ष्मणजीने काटे थे। रावण उसका बदला आमने-सामने लड़कर न ले सका और छिपकर सीताजीको हर लाया। अंगद तानेमें इसी कमजोरीको ‘क्षमा’ कहते हैं।",
+    "en": "Śūrpaṇakhā was Rāvaṇa's sister, whose nose and ears Lakṣmaṇa had cut off. Rāvaṇa did not avenge her in open battle; he stole Sītā by stealth. With a sneer Aṅgada calls this weakness \"forgiveness\".",
+    "facts": [
+     {
+      "fact": "Lakṣmaṇa cut off Śūrpaṇakhā's nose and ears; she was Rāvaṇa's sister",
+      "type": "scripture",
+      "source": "manas aranya.17.cau2, aranya.17.do17",
+      "check": null
+     },
+     {
+      "fact": "Rāvaṇa came when Sītā was alone, stealthily like a thief",
+      "type": "scripture",
+      "source": "manas aranya.28.cau4-cau5",
+      "check": null
+     },
+     {
+      "fact": "Aṅgada throws the same at him later",
+      "type": "scripture",
+      "source": "manas lanka.30.cau3",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "lanka.22.do22क": [
+   {
+    "key": "rahu"
+   }
+  ],
+  "lanka.22.do22ख": [
+   {
+    "key": "ravana-kailasa"
+   }
+  ],
+  "lanka.23.cau2": [
+   {
+    "hi": "नदीके किनारेका पेड़ कितना भी बड़ा हो, उसकी मिट्टी कटती रहती है और वह कभी भी गिर सकता है। रावणका मतलब है कि अंगद और सुग्रीवका कोई भरोसा नहीं।",
+    "en": "However big a tree on a riverbank may be, the water keeps eating away the soil and it may fall at any time. Rāvaṇa means that Aṅgada and Sugrīva cannot be relied on to stand.",
+    "facts": [
+     {
+      "fact": "The trees on the bank may be washed away at any moment",
+      "type": "commentary",
+      "source": "manas lanka.23.cau2, Gita Press (English)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "lanka.23.do23क": [
+   {
+    "hi": "यह अंगदका मजाक है, सच नहीं। लंका जलाकर हनुमान्‌जी सीधे लौटे थे और सुग्रीवने उन्हें गले लगाया था (सुन्दरकाण्ड, दोहा २९)। अंगद जताते हैं कि जिससे तुम इतना डरे, वह हमारे यहाँ मामूली है।",
+    "en": "This is Aṅgada's mockery, not the truth. After burning Laṅkā, Hanumān went straight back, and Sugrīva embraced him (Sundarakāṇḍa, dohā 29). Aṅgada is hinting that the one who frightened Rāvaṇa so much counts as ordinary among them.",
+    "facts": [
+     {
+      "fact": "Hanumān returned and Sugrīva embraced him",
+      "type": "scripture",
+      "source": "manas sundar.29.cau2-cau3",
+      "check": null
+     },
+     {
+      "fact": "Aṅgada calls him a mere runner of Sugrīva's",
+      "type": "scripture",
+      "source": "manas lanka.23.cau5",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "lanka.24.cau5": [
+   {
+    "hi": "रावणका ताना है कि जिन श्रीरामजीने बालिको मारा, उसीका बेटा उनका दूत बना फिरता है। असलमें बालिने मरते समय खुद अंगदका हाथ श्रीरामजीको सौंपा था (किष्किन्धाकाण्ड, दोहा १०)।",
+    "en": "Rāvaṇa's taunt is that Vāli's own son now runs errands for Śrī Rāma, who killed Vāli. In truth Vāli himself, as he lay dying, had placed Aṅgada in Śrī Rāma's care (Kiṣkindhākāṇḍa, dohā 10).",
+    "facts": [
+     {
+      "fact": "Śrī Rāma's arrow killed Vāli",
+      "type": "scripture",
+      "source": "manas kishkindha.8.do8",
+      "check": null
+     },
+     {
+      "fact": "Dying, Vāli asked him to take Aṅgada by the arm as his servant",
+      "type": "scripture",
+      "source": "manas kishkindha.10.cha2",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "lanka.24.cau6": [
+   {
+    "hi": "बालिने रावणको काँखमें दबाकर हराया था। जबतक रावण जीता है, उसे देखकर लोग बालिका बल याद करेंगे; इसीसे अंगद उसे पिताके यशका पात्र कहते हैं।",
+    "en": "Vāli had beaten Rāvaṇa by holding him fast under his arm. As long as Rāvaṇa lives, the sight of him will remind people of Vāli's strength; that is why Aṅgada calls him a vessel of his father's fame.",
+    "facts": [
+     {
+      "fact": "Vāli held Rāvaṇa in his armpit",
+      "type": "scripture",
+      "source": "valmiki-ramayana uttara.34.20-34.34; manas lanka.24.do24",
+      "check": null
+     },
+     {
+      "fact": "Gita Press: a living memorial of Vāli's fame",
+      "type": "commentary",
+      "source": "manas lanka.24.cau6, Gita Press (English)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "lanka.24.cau7": [
+   {
+    "key": "bali-vamana"
+   }
+  ],
+  "lanka.24.cau8": [
+   {
+    "hi": "सहस्रबाहु हजार भुजाओंवाला राजा था। नर्मदाके तटपर रावण उससे भिड़ा, तो उसने रावणको पकड़कर बाँध लिया और अपने नगर ले गया। रावणके दादा पुलस्त्य मुनिने जाकर उसे छुड़ाया।",
+    "en": "Sahasrabāhu was a king with a thousand arms. When Rāvaṇa fought him by the river Narmadā, he seized him, bound him and took him to his city. Rāvaṇa's grandfather, the sage Pulastya, had to go and get him released.",
+    "facts": [
+     {
+      "fact": "The thousand-armed Arjuna was at the Narmadā and fought Rāvaṇa",
+      "type": "scripture",
+      "source": "valmiki-ramayana uttara.32.4, uttara.32.50",
+      "check": null
+     },
+     {
+      "fact": "He seized and bound him and took him to his city",
+      "type": "scripture",
+      "source": "valmiki-ramayana uttara.32.63-32.73",
+      "check": null
+     },
+     {
+      "fact": "Pulastya, his grandfather, obtained his release",
+      "type": "scripture",
+      "source": "valmiki-ramayana uttara.33.13-33.20",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "lanka.25.cau1": [
+   {
+    "key": "ravana-kailasa"
+   }
+  ],
+  "lanka.25.cau2": [
+   {
+    "key": "ravana-heads"
+   }
+  ],
+  "lanka.25.cau3": [
+   {
+    "hi": "पुराणोंके अनुसार हर दिशामें एक विशाल हाथी पृथ्वीको सँभाले खड़ा है। इन्हें दिग्गज कहते हैं। रावणकी डींग है कि ऐसे हाथियोंके दाँत भी उसकी छातीपर टूट गये।",
+    "en": "In the old accounts a giant elephant stands in each quarter, holding up the earth. They are called diggajas. Rāvaṇa's boast is that the tusks of even such elephants broke on his chest.",
+    "facts": [
+     {
+      "fact": "A huge elephant guards each quarter and supports the earth",
+      "type": "scripture",
+      "source": "valmiki-ramayana bala.40.13-40.22",
+      "check": null
+     },
+     {
+      "fact": "Rāvaṇa says their tusks snapped on his chest",
+      "type": "scripture",
+      "source": "manas lanka.25.cau3",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "lanka.26.cau1": [
+   {
+    "key": "sahasrabahu-parashurama"
+   }
+  ],
+  "lanka.26.cau2": [
+   {
+    "hi": "पिताकी हत्याके बदलेमें परशुरामने इक्कीस बार पृथ्वीके क्षत्रिय राजाओंको मारा था। वही परशुराम जनकपुरमें श्रीरामजीपर क्रोध करने आये, पर उन्हें पहचानकर क्षमा माँगी और वनको लौट गये (बालकाण्ड, दोहा २८४–२८५)।",
+    "en": "To avenge his father, Paraśurāma killed the kṣatriya kings of the earth twenty-one times over. Yet when he came in anger to Śrī Rāma at Janaka's city, he recognised him, asked his forgiveness and went back to the forest (Bālakāṇḍa, dohās 284 and 285).",
+    "facts": [
+     {
+      "fact": "He destroyed the kṣatriyas thrice seven times because of his father's murder",
+      "type": "scripture",
+      "source": "bhagavata-purana 9.16.16-9.16.19",
+      "check": null
+     },
+     {
+      "fact": "He came in wrath, knew Śrī Rāma's power, asked forgiveness and left for the forest",
+      "type": "scripture",
+      "source": "manas bal.268.cau1-cau3, bal.284.cau4-do284, bal.285.cau3-cau4",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "lanka.27.do27": [
+   {
+    "key": "indrajit"
+   }
+  ],
+  "lanka.28.cau4": [
+   {
+    "key": "ravana-kailasa"
+   }
+  ],
+  "lanka.29.cau1": [
+   {
+    "key": "fate-on-forehead"
+   },
+   {
+    "hi": "रावणने ब्रह्माजीसे वर माँगा था कि मनुष्य और वानरके सिवा कोई उसे न मार सके, क्योंकि इन्हें वह तुच्छ समझता था। जिस लेखको झूठ मानकर वह हँसता है, वही आगे सच होता है।",
+    "en": "Rāvaṇa had asked Brahmā that none but men and monkeys should be able to kill him, for he thought them too weak to matter. The writing he laughs at as false is what comes true in the end.",
+    "facts": [
+     {
+      "fact": "He asked to die at no hand but that of men and monkeys",
+      "type": "scripture",
+      "source": "manas bal.177.cau2",
+      "check": null
+     },
+     {
+      "fact": "He counted men as mere straw",
+      "type": "scripture",
+      "source": "valmiki-ramayana uttara.10.20",
+      "check": null
+     },
+     {
+      "fact": "Śrī Rāma kills him",
+      "type": "scripture",
+      "source": "manas lanka.103.cau1-cau3",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "lanka.29.cau4": [
+   {
+    "hi": "अंगद ताना मार रहे हैं। इन तीनोंसे रावण हारा था: सहस्रबाहुने उसे बाँध लिया, बलिके यहाँ बच्चोंने उसे अस्तबलमें बाँधा और बालिने काँखमें दबाया (दोहा २४)। अंगद जताते हैं कि इन हारोंकी बात वह छिपा गया।",
+    "en": "Aṅgada is being sarcastic. Rāvaṇa had lost to all three: Sahasrabāhu tied him up, the children at Bali's home kept him in the stables, and Vāli held him under his arm (dohā 24). These, Aṅgada hints, are the stories he keeps to himself.",
+    "facts": [
+     {
+      "fact": "The three defeats",
+      "type": "scripture",
+      "source": "manas lanka.24.cau7-do24",
+      "check": null
+     },
+     {
+      "fact": "Sahasrabāhu bound him; Vāli held him in his armpit",
+      "type": "scripture",
+      "source": "valmiki-ramayana uttara.32.64, uttara.34.21",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "lanka.31.cau1": [
+   {
+    "hi": "कौल शक्तिके वे उपासक हैं जो तन्त्रके वाममार्गपर चलते हैं। उनकी पूजामें मद्य और मांस-जैसी वे चीजें भी आती हैं जो वैदिक आचारमें मना हैं। यहाँ अंगद वेदमार्गकी दृष्टिसे बोलते हैं; उस पंथमें यह साधना मानी जाती है।",
+    "en": "Kaulas are worshippers of Śakti who follow the left-hand path of tantra. Their worship may include things such as wine and meat, which Vedic practice forbids. Aṅgada speaks from the Vedic side; within that tradition it is held to be a spiritual discipline.",
+    "facts": [
+     {
+      "fact": "Kaula: a worshipper of Śakti according to the left-hand ritual",
+      "type": "language",
+      "source": "Monier-Williams and Apte, kaula",
+      "check": null
+     },
+     {
+      "fact": "The left-hand path is a mode of sādhanā that may use wine and meat, not permitted in orthodox practice",
+      "type": "history",
+      "source": "https://en.wikipedia.org/wiki/Vamachara",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "lanka.34.cau2": [
+   {
+    "hi": "गूलरके फलके भीतर छोटे-छोटे कीड़े रहते हैं और उसीको सारी दुनिया समझते हैं। उन्हें पता नहीं होता कि कोई पूरा फल ही खा सकता है। लंकाके राक्षस भी ऐसे ही निडर बैठे हैं।",
+    "en": "Tiny insects live inside the fruit of the cluster fig and take it for the whole world. They do not know that someone may eat the fruit, and them with it. The demons of Laṅkā sit just as unafraid.",
+    "facts": [
+     {
+      "fact": "Creatures inside the cluster fig know nothing beyond it, and Time eats the fruit: the same image",
+      "type": "scripture",
+      "source": "manas aranya.13.cau3-cau4",
+      "check": null
+     },
+     {
+      "fact": "The demons live in Laṅkā like insects in the fig, unafraid",
+      "type": "scripture",
+      "source": "manas lanka.34.cau2",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "lanka.34.cau5": [
+   {
+    "hi": "अंगद यह बात अपने बलके घमण्डमें नहीं कहते। उन्हें श्रीरामजीके प्रतापपर पूरा भरोसा है कि पैर हिलेगा ही नहीं, इसलिये हारनेका प्रश्न ही नहीं। शिवजी भी आगे यही कारण बताते हैं (दोहा ३५)।",
+    "en": "Aṅgada does not say this out of pride in his own strength. He trusts Śrī Rāma's glory so completely that he knows the foot will not move, and so there is nothing to lose. Śiva gives the same reason a little later (dohā 35).",
+    "facts": [
+     {
+      "fact": "He plants his foot bearing Śrī Rāma's glory in mind",
+      "type": "scripture",
+      "source": "manas lanka.34.cau4",
+      "check": null
+     },
+     {
+      "fact": "Śiva: he makes grass a thunderbolt; how could his messenger's vow fail",
+      "type": "scripture",
+      "source": "manas lanka.35.cau4",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "lanka.36.cau1": [
+   {
+    "hi": "परम्परामें कथा है कि सीताजीको अकेला छोड़ते समय लक्ष्मणजीने कुटीके चारों ओर एक रेखा खींच दी थी, और रावण उसे पार नहीं कर सका। मानसके अरण्यकाण्डमें यह बात नहीं आती; इसका जिक्र यहीं है।",
+    "en": "Tradition tells that when Lakṣmaṇa had to leave Sītā alone, he drew a line around the hut, and Rāvaṇa could not cross it. The Araṇyakāṇḍa of the Mānas does not tell this; it is spoken of only here.",
+    "facts": [
+     {
+      "fact": "Lakṣmaṇa drew a protective line around the hut which Rāvaṇa could not pass; found in later Rāmāyaṇas, not in Vālmīki",
+      "type": "tradition",
+      "source": "https://en.wikipedia.org/wiki/Lakshmana_rekha",
+      "check": null
+     },
+     {
+      "fact": "The Araṇyakāṇḍa passage has no line",
+      "type": "scripture",
+      "source": "manas aranya.28.cau1-do28",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "lanka.36.cau5": [
+   {
+    "hi": "विश्वामित्रजीके यज्ञके समय श्रीरामजीके बिना नोकके बाणने मारीचको सौ योजन दूर फेंक दिया था; इसीसे उसने रावणको वैर करनेसे रोका था (अरण्यकाण्ड, दोहा २५)। जनकजीके यहाँ रावण शिवधनुषको देखकर ही चुपचाप चल दिया था (बालकाण्ड, दोहा २५०)।",
+    "en": "At Viśvāmitra's sacrifice Śrī Rāma's headless arrow had flung Mārīca a hundred yojanas, and so he warned Rāvaṇa against this enmity (Araṇyakāṇḍa, dohā 25). At Janaka's city Rāvaṇa only looked at Śiva's bow and slipped away (Bālakāṇḍa, dohā 250).",
+    "facts": [
+     {
+      "fact": "The headless arrow threw Mārīca a hundred yojanas",
+      "type": "scripture",
+      "source": "manas bal.210.cau2",
+      "check": null
+     },
+     {
+      "fact": "He told Rāvaṇa of it and warned him",
+      "type": "scripture",
+      "source": "manas aranya.25.cau2-cau4",
+      "check": null
+     },
+     {
+      "fact": "Rāvaṇa saw the bow and slipped away",
+      "type": "scripture",
+      "source": "manas bal.250.cau1",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "lanka.36.cau6": [
+   {
+    "key": "jayanta"
+   }
+  ],
+  "lanka.36.cau7": [
+   {
+    "key": "shurpanakha"
+   }
+  ],
+  "lanka.36.do36": [
+   {
+    "hi": "विराध और कबन्ध वनके राक्षस थे, जिन्हें श्रीरामजीने रास्तेमें ही मार गिराया। खर और दूषण रावणके भाई-बंधु थे, उसीके जैसे बलवान्। बालि वह था जिससे खुद रावण हार चुका था। मन्दोदरी यही याद दिलाती हैं।",
+    "en": "Virādha and Kabandha were forest demons whom Śrī Rāma struck down on his way. Khara and Dūṣaṇa were Rāvaṇa's kinsmen, as strong as he. And Vāli had beaten Rāvaṇa himself. This is what Mandodarī is reminding him of.",
+    "facts": [
+     {
+      "fact": "Virādha met them on the way and was struck down",
+      "type": "scripture",
+      "source": "manas aranya.7.cau3",
+      "check": null
+     },
+     {
+      "fact": "Kabandha came at them on the way and was struck down",
+      "type": "scripture",
+      "source": "manas aranya.33.cau3",
+      "check": null
+     },
+     {
+      "fact": "Khara and Dūṣaṇa were brothers of Śūrpaṇakhā, Rāvaṇa's sister, and as strong as he",
+      "type": "scripture",
+      "source": "manas aranya.18.cau1, aranya.23.cau1",
+      "check": null
+     },
+     {
+      "fact": "Vāli had overcome Rāvaṇa",
+      "type": "scripture",
+      "source": "manas lanka.24.do24; valmiki-ramayana uttara.34.20-34.43",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "lanka.37.do37": [
+   {
+    "hi": "एक बेटा अक्षयकुमार था, जिसे हनुमान्‌जीने मारा (सुन्दरकाण्ड, दोहा १८)। दूसरा वह था जिसे अंगदने लंकामें घुसते ही पटककर मार डाला (इसी काण्डमें, दोहा १८)।",
+    "en": "One was Akṣaya Kumāra, killed by Hanumān (Sundarakāṇḍa, dohā 18). The other was the son whom Aṅgada dashed to the ground as he entered Laṅkā (dohā 18 of this kāṇḍa).",
+    "facts": [
+     {
+      "fact": "Hanumān felled Akṣaya Kumāra",
+      "type": "scripture",
+      "source": "manas sundar.18.cau4",
+      "check": null
+     },
+     {
+      "fact": "Aṅgada killed a son of Rāvaṇa inside the city",
+      "type": "scripture",
+      "source": "manas lanka.18.cau2-cau4",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "lanka.38.cau5": [
+   {
+    "key": "four-means"
+   }
+  ],
+  "lanka.40.cau3": [
+   {
+    "hi": "कहते हैं कि टिटिहरी टाँगें ऊपर करके सोती है, इस घमण्डमें कि आकाश गिरा तो उसे अपने पैरोंपर थाम लेगी। श्रीरामजीको रोक लेनेका रावणका घमण्ड भी वैसा ही है।",
+    "en": "The lapwing is said to sleep on its back with both feet raised, proud that they will hold up the sky if it should fall. Rāvaṇa's pride in thinking he can stop Śrī Rāma is of the same kind.",
+    "facts": [
+     {
+      "fact": "The plover lies with claws upstretched to prop the falling sky, an example of self-conceit",
+      "type": "scripture",
+      "source": "Pañcatantra, book 1, https://www.swaveda.com/texts/panchatantra/114/",
+      "check": null
+     },
+     {
+      "fact": "The same belief is given for this line",
+      "type": "commentary",
+      "source": "manas lanka.40.cau3, Gita Press",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "lanka.41.cau1": [
+   {
+    "hi": "पुराणोंमें मेरु यानी सुमेरु सोनेका पर्वत है। लंकाका परकोटा भी सोनेका था और राक्षस काले थे, इसलिये वे सुनहरी चोटियोंपर बैठे काले बादल-जैसे दिखते हैं।",
+    "en": "In the Purāṇas Meru is a mountain of gold. Laṅkā's ramparts too were of gold and the demons were dark, and so they look like black clouds sitting on golden peaks.",
+    "facts": [
+     {
+      "fact": "Meru is all of gold",
+      "type": "scripture",
+      "source": "bhagavata-purana 5.16.7",
+      "check": null
+     },
+     {
+      "fact": "Laṅkā's rampart was of gold",
+      "type": "scripture",
+      "source": "manas bal.178.do178क",
+      "check": null
+     },
+     {
+      "fact": "The demons were all dark",
+      "type": "scripture",
+      "source": "manas lanka.46.cau4",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "lanka.45.cau2": [
+   {
+    "key": "enmity-remembrance"
+   }
+  ],
+  "lanka.45.cau4": [
+   {
+    "key": "mandara-churning"
+   }
+  ],
+  "lanka.46.cau2": [
+   {
+    "hi": "पुरानी मान्यता है कि साँझ होते ही राक्षसोंका बल बढ़ जाता है। इसीलिये विश्वामित्रजीने भी ताड़काको साँझसे पहले मारनेको कहा था।",
+    "en": "It is an old belief that the strength of demons grows as night comes on. For the same reason Viśvāmitra had told Śrī Rāma to kill Tāṛakā before dusk.",
+    "facts": [
+     {
+      "fact": "Viśvāmitra: kill her before twilight, for at twilight rākṣasas become hard to conquer",
+      "type": "scripture",
+      "source": "valmiki-ramayana bala.26.20-26.22 (the Hindi, printed under bala.26.35)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "lanka.48.cau3": [
+   {
+    "hi": "वाल्मीकि-रामायणमें माल्यवान् रावणके नाना सुमालीका बड़ा भाई है। जवानीमें वह भगवान् विष्णुसे लड़कर हारा था और लंका छोड़कर भागा था, इसलिये उसकी चेतावनी अपने अनुभवकी बात है।",
+    "en": "In Vālmīki, Mālyavān is the elder brother of Sumālī, the father of Rāvaṇa's mother. Long before, he had fought Viṣṇu, lost, and fled from Laṅkā; so his warning comes from experience.",
+    "facts": [
+     {
+      "fact": "Mālyavān is the eldest brother of Sumālī, Rāvaṇa's maternal grandfather",
+      "type": "scripture",
+      "source": "valmiki-ramayana uttara.25.22-25.23",
+      "check": null
+     },
+     {
+      "fact": "He fought Viṣṇu and was driven off; the rākṣasas left Laṅkā for the nether world",
+      "type": "scripture",
+      "source": "valmiki-ramayana uttara.8.1-8.22",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "lanka.48.do48क": [
+   {
+    "key": "madhu-kaitabha-hiranyaksha"
+   }
+  ]
+ },
+ "dropped": {},
+ "meaning_fixes": [
+  {
+   "id": "lanka.28.cau3",
+   "lang": "en",
+   "line": 1,
+   "now": "if he is truly a great warrior in battle, that master of yours whose praises you sing over and over,",
+   "new": "If he is truly a great warrior in battle, that master of yours whose praises you sing over and over,",
+   "why": "the line before ends with a full stop, so this one begins a new sentence",
+   "check": null
+  }
+ ],
+ "new_shared": {
+  "vali-ravana": {
+   "hi": "रावण एक बार बालिसे लड़ने गया था। बालिने उसे पकड़कर काँखमें दबा लिया और वैसे ही चारों समुद्रोंपर जाकर संध्या की। तब रावणने उनका बल मानकर उनसे मित्रता कर ली।",
+   "en": "Rāvaṇa once went to fight Vāli. Vāli caught him, tucked him under his arm and carried him so to all four oceans while he said his twilight prayers. Rāvaṇa then owned his strength and made friends with him.",
+   "facts": [
+    {
+     "fact": "Rāvaṇa came to challenge Vāli and tried to seize him at his twilight prayers",
+     "type": "scripture",
+     "source": "valmiki-ramayana uttara.34.3-34.18",
+     "check": null
+    },
+    {
+     "fact": "Vāli held him in his armpit and prayed at the four oceans",
+     "type": "scripture",
+     "source": "valmiki-ramayana uttara.34.20-34.34",
+     "check": null
+    },
+    {
+     "fact": "Rāvaṇa praised his might and they became friends before the fire",
+     "type": "scripture",
+     "source": "valmiki-ramayana uttara.34.38-34.43",
+     "check": null
+    }
+   ]
+  },
+  "ravana-kailasa": {
+   "hi": "रावणने कैलासको हाथोंपर उठा लिया था। तब शिवजीने पैरके अँगूठेसे पर्वतको दबाया और रावणकी भुजाएँ नीचे पिस गयीं; बहुत समयतक स्तुति करनेपर ही वह छूटा। अपनी बड़ाईमें वह यह हिस्सा नहीं बताता।",
+   "en": "Rāvaṇa had once lifted Kailāsa on his hands. Śiva pressed the mountain down with his toe and Rāvaṇa's arms were crushed beneath it; only after long praise of Śiva was he freed. In his boasting he leaves this part out.",
+   "facts": [
+    {
+     "fact": "Rāvaṇa put his arms under the mountain and lifted it",
+     "type": "scripture",
+     "source": "valmiki-ramayana uttara.16.25",
+     "check": null
+    },
+    {
+     "fact": "Śiva pressed it with his great toe and crushed Rāvaṇa's arms",
+     "type": "scripture",
+     "source": "valmiki-ramayana uttara.16.27-16.29",
+     "check": null
+    },
+    {
+     "fact": "He praised Śiva for a thousand years and was released",
+     "type": "scripture",
+     "source": "valmiki-ramayana uttara.16.34-16.37",
+     "check": null
+    },
+    {
+     "fact": "The Mānas passages where he boasts of Kailāsa do not mention the crushing",
+     "type": "scripture",
+     "source": "manas lanka.22.do22ख, lanka.25.cau1, lanka.28.cau4",
+     "check": null
+    }
+   ]
+  },
+  "ravana-heads": {
+   "hi": "तपस्यामें रावणने अपने सिर एक-एक करके काटे और शिवजीको चढ़ाये थे। जब एक ही सिर बचा, तब शिवजी प्रसन्न हुए, सारे सिर फिर लगा दिये और उसे बड़ा बल दिया।",
+   "en": "In his austerities Rāvaṇa had cut off his heads one by one and offered them to Śiva. When only one was left Śiva was pleased, restored them all and gave him great strength.",
+   "facts": [
+    {
+     "fact": "Rāvaṇa cut off nine heads in the worship of Śiva; Śiva appeared when one remained",
+     "type": "scripture",
+     "source": "shiva-purana 4.28.7-4.28.9",
+     "check": null
+    },
+    {
+     "fact": "Śiva restored the heads and granted matchless strength",
+     "type": "scripture",
+     "source": "shiva-purana 4.28.10",
+     "check": null
+    },
+    {
+     "fact": "In the Mānas too the offering is to Śiva (in Vālmīki, uttara.10.10-10.12, the boon comes from Brahmā)",
+     "type": "scripture",
+     "source": "manas lanka.25.cau1-cau2, lanka.28.do28",
+     "check": null
+    }
+   ]
+  },
+  "bali-vamana": {
+   "hi": "बलि असुरोंके दानी राजा थे। भगवान्‌ने वामन बनकर उनसे तीन पग भूमि माँगी, दो पगमें सब कुछ नाप लिया और उन्हें बाँधा; फिर उन्हें पातालके सुतल लोकका राज्य दे दिया।",
+   "en": "Bali was the generous king of the asuras. As Vāmana, the dwarf, the Lord asked him for three paces of land, covered everything in two and bound him; then he gave him the realm of Sutala, in the nether world, to rule.",
+   "facts": [
+    {
+     "fact": "Vāmana asked Bali for three paces of land",
+     "type": "scripture",
+     "source": "bhagavata-purana 8.19.16",
+     "check": null
+    },
+    {
+     "fact": "Two steps covered the whole world, and Bali was bound",
+     "type": "scripture",
+     "source": "bhagavata-purana 8.21.26-8.21.29",
+     "check": null
+    },
+    {
+     "fact": "The Lord sent him to live and rule in Sutala, one of the lower worlds",
+     "type": "scripture",
+     "source": "bhagavata-purana 8.22.32-8.22.33, 5.24.18",
+     "check": null
+    }
+   ]
+  },
+  "sahasrabahu-parashurama": {
+   "hi": "सहस्रबाहु यानी राजा कार्तवीर्य अर्जुन, जिसकी हजार भुजाएँ थीं। भगवान्‌के अवतार परशुरामने अपने फरसेसे उसकी सारी भुजाएँ काट डालीं और उसे मार दिया।",
+   "en": "Sahasrabāhu is King Kārtavīrya Arjuna, who had a thousand arms. Paraśurāma, an incarnation of the Lord, cut off all his arms with his axe and killed him.",
+   "facts": [
+    {
+     "fact": "Kārtavīrya Arjuna received a thousand arms",
+     "type": "scripture",
+     "source": "bhagavata-purana 9.15.19",
+     "check": null
+    },
+    {
+     "fact": "Paraśurāma cut off his arms with the axe, then his head",
+     "type": "scripture",
+     "source": "bhagavata-purana 9.15.34-9.15.35",
+     "check": null
+    },
+    {
+     "fact": "Paraśurāma is called a portion of Vāsudeva",
+     "type": "scripture",
+     "source": "bhagavata-purana 9.15.14",
+     "check": null
+    }
+   ]
+  },
+  "madhu-kaitabha-hiranyaksha": {
+   "hi": "मधु और कैटभ सृष्टिके आरम्भके दो दैत्य थे, जिन्हें भगवान् विष्णुने मारा। हिरण्याक्ष और हिरण्यकशिपु दितिके पुत्र थे; एकको भगवान्‌ने वराह बनकर मारा, दूसरेको नृसिंह बनकर।",
+   "en": "Madhu and Kaiṭabha were two demons of the beginning of creation, slain by Viṣṇu. Hiraṇyākṣa and Hiraṇyakaśipu were the sons of Diti; the Lord killed the first as the Boar and the second as Narasiṃha, the Man-Lion.",
+   "facts": [
+    {
+     "fact": "Nārāyaṇa killed Madhu and Kaiṭabha on the waters before the creation of beings",
+     "type": "scripture",
+     "source": "mahabharata 2.38.29d56",
+     "check": null
+    },
+    {
+     "fact": "The sons of Diti were Hiraṇyakaśipu and Hiraṇyākṣa",
+     "type": "scripture",
+     "source": "bhagavata-purana 7.1.39, 3.17.18",
+     "check": null
+    },
+    {
+     "fact": "Hari killed one as the Man-Lion, the other as the Boar",
+     "type": "scripture",
+     "source": "bhagavata-purana 7.1.40",
+     "check": null
+    }
+   ]
+  },
+  "rahu": {
+   "hi": "राहु असुर था, जो देवताओंकी पंक्तिमें छिपकर अमृत पीने लगा। सूर्य और चन्द्रमाने उसे पहचनवा दिया और भगवान्‌ने उसका सिर काट दिया; अमृतसे सिर अमर हो गया। उसी वैरसे वह सूर्य-चन्द्रमाको ग्रसता है, और यही ग्रहण माना जाता है।",
+   "en": "Rāhu, an asura, slipped in among the gods to drink the nectar. The sun and moon pointed him out, and the Lord cut off his head, which the nectar had made immortal. In that enmity he still seizes the sun and moon: this is the eclipse.",
+   "facts": [
+    {
+     "fact": "Rāhu sat disguised among the gods, drank and was pointed out by the sun and moon",
+     "type": "scripture",
+     "source": "bhagavata-purana 8.9.24",
+     "check": null
+    },
+    {
+     "fact": "Hari severed his head, which became immortal",
+     "type": "scripture",
+     "source": "bhagavata-purana 8.9.25-8.9.26",
+     "check": null
+    },
+    {
+     "fact": "He attacks the sun and moon out of that enmity at new and full moon",
+     "type": "scripture",
+     "source": "bhagavata-purana 8.9.26",
+     "check": null
+    }
+   ]
+  },
+  "fate-on-forehead": {
+   "hi": "पुरानी मान्यता है कि ब्रह्माजी हर प्राणीके ललाटपर उसका भाग्य लिख देते हैं, और वह लिखा मिटता नहीं।",
+   "en": "It is an old belief that Brahmā writes each being's fate on its forehead, and that what is written there cannot be wiped away.",
+   "facts": [
+    {
+     "fact": "What the Creator has written on the forehead none can erase",
+     "type": "scripture",
+     "source": "manas bal.68.do68",
+     "check": null
+    },
+    {
+     "fact": "What Brahmā has written on the forehead cannot be otherwise",
+     "type": "scripture",
+     "source": "shiva-purana 5.44.35",
+     "check": null
+    }
+   ]
+  },
+  "jayanta": {
+   "hi": "इन्द्रके बेटे जयन्तने कौआ बनकर सीताजीके पैरमें चोंच मारी थी। श्रीरामजीका सींकका बाण उसके पीछे लगा और तीनों लोकोंमें किसीने उसे नहीं बचाया। शरण आनेपर प्रभुने उसकी एक आँख लेकर छोड़ दिया (अरण्यकाण्ड, दोहा १–२)।",
+   "en": "Jayanta, Indra's son, came as a crow and pecked Sītā's foot. Śrī Rāma's arrow, a mere reed, pursued him, and no one in any world would shelter him. When he begged for refuge, the Lord took one eye and let him go (Araṇyakāṇḍa, dohās 1 and 2).",
+   "facts": [
+    {
+     "fact": "As a crow he pecked Sītā's foot, and Śrī Rāma shot a reed",
+     "type": "scripture",
+     "source": "manas aranya.1.cau3-cau4",
+     "check": null
+    },
+    {
+     "fact": "No world would keep him",
+     "type": "scripture",
+     "source": "manas aranya.2.cau1-cau3",
+     "check": null
+    },
+    {
+     "fact": "On taking refuge he lost one eye and was spared",
+     "type": "scripture",
+     "source": "manas aranya.2.cau5-cau7",
+     "check": null
+    }
+   ]
+  },
+  "bamboo-fire": {
+   "hi": "माना जाता है कि वनमें बाँस आपसमें रगड़ खाकर आग पैदा करते हैं और वही आग पूरे बाँस-वनको जला देती है। जो अपने ही कुलके नाशका कारण बने, उसे इसी आगकी उपमा दी जाती है।",
+   "en": "Bamboos in a forest are believed to catch fire by rubbing against each other, and that fire burns down the whole grove. One who brings ruin on his own family is likened to it.",
+   "facts": [
+    {
+     "fact": "Fire born of the friction of bamboos burns down the bamboo forest",
+     "type": "scripture",
+     "source": "bhagavata-purana 1.11.34, 3.4.2",
+     "check": null
+    },
+    {
+     "fact": "The image is used of a clan destroying itself",
+     "type": "scripture",
+     "source": "bhagavata-purana 3.4.2",
+     "check": null
+    }
+   ]
+  },
+  "moon-and-poison": {
+   "hi": "समुद्र-मंथनमें एक ही समुद्रसे भयंकर विष भी निकला और चन्द्रमा भी, इसलिये दोनों भाई कहे जाते हैं।",
+   "en": "When the ocean was churned, the deadly poison and the moon both came out of the same water, and so they are called brothers.",
+   "facts": [
+    {
+     "fact": "The poison Halāhala came out of the churned ocean",
+     "type": "scripture",
+     "source": "bhagavata-purana 8.7.18",
+     "check": null
+    },
+    {
+     "fact": "The moon rose from the same churned ocean",
+     "type": "scripture",
+     "source": "mahabharata 1.18.34",
+     "check": null
+    },
+    {
+     "fact": "The line calls the poison the moon's brother",
+     "type": "scripture",
+     "source": "manas lanka.12.cau5",
+     "check": null
+    }
+   ]
+  },
+  "mandara-churning": {
+   "hi": "देवताओं और असुरोंने अमृतके लिये क्षीरसागरको मथा था। मन्दराचल पर्वत उसमें मथानी बना था।",
+   "en": "The gods and the asuras once churned the Ocean of Milk to obtain nectar, and Mount Mandara was their churning rod.",
+   "facts": [
+    {
+     "fact": "Mandara was the churning rod when gods and demons churned the sea of milk",
+     "type": "scripture",
+     "source": "bhagavata-purana 2.7.13",
+     "check": null
+    }
+   ]
+  },
+  "grass-in-teeth": {
+   "hi": "दाँतोंमें तिनका दबाना हार मानकर शरणमें आनेकी पुरानी रीति है, मानो कह रहे हों कि हम आपकी गाय हैं, हमें न मारिये। गलेमें कुल्हाड़ी रखनेका भाव है कि हमारे प्राण आपके हाथमें हैं।",
+   "en": "To hold grass between the teeth was an old way of giving oneself up, as if to say: we are your cattle, do not kill us. The axe at the throat says: our life is in your hands.",
+   "facts": [
+    {
+     "fact": "Grass between the teeth was a sign of abject submission in India, explained as \"we are your oxen\"; the people of Kohat met Babur so in 1519",
+     "type": "history",
+     "source": "Indian Antiquary vol. 25, https://jainqq.org/pagetext/Indian_Antiquary_Vol_25/032517/259 (the author himself doubts the explanation)",
+     "check": null
+    },
+    {
+     "fact": "The axe at the throat offers one's life; the sense is taken from the cry for protection that follows",
+     "type": "language",
+     "source": "manas lanka.20.cau4-do20",
+     "check": null
+    }
+   ]
+  },
+  "four-means": {
+   "hi": "राजनीतिके चार उपाय माने गये हैं: साम यानी समझा-बुझाकर मनाना, दान यानी कुछ देकर मिलाना, दण्ड यानी बल लगाना, और भेद यानी शत्रुओंमें फूट डालना।",
+   "en": "Statecraft knows four means: sāma, winning someone over with words; dāna, with gifts; daṇḍa, using force; and bheda, dividing one's enemies.",
+   "facts": [
+    {
+     "fact": "Sāma, dāna, daṇḍa and bheda are the four means of kings",
+     "type": "scripture",
+     "source": "mahabharata 3.150.41",
+     "check": null
+    },
+    {
+     "fact": "The four means are used in dealing with enemies",
+     "type": "scripture",
+     "source": "mahabharata 2.5.62",
+     "check": null
+    }
+   ]
+  },
+  "enmity-remembrance": {
+   "hi": "भागवतमें नारदजी कहते हैं कि मन किसी भी भावसे भगवान्‌में डूब जाय, तो उन्हें पा लेता है: गोपियोंने प्रेमसे पाया, कंसने डरसे, शिशुपालने वैरसे। राक्षस भी वैरमें दिन-रात श्रीरामजीको ही सोचते हैं।",
+   "en": "In the Bhāgavata, Nārada says that a mind sunk in the Lord reaches him, whatever the feeling: the gopīs reached him through love, Kaṃsa through fear, Śiśupāla through hatred. The demons too, in their enmity, think only of Śrī Rāma.",
+   "facts": [
+    {
+     "fact": "Through love, hatred or fear many reached the Lord by fixing the mind on him",
+     "type": "scripture",
+     "source": "bhagavata-purana 7.1.25-7.1.29",
+     "check": null
+    },
+    {
+     "fact": "Gopīs by love, Kaṃsa by fear, Śiśupāla by hatred",
+     "type": "scripture",
+     "source": "bhagavata-purana 7.1.30",
+     "check": null
+    },
+    {
+     "fact": "The demons remember Śrī Rāma in enmity",
+     "type": "scripture",
+     "source": "manas lanka.45.cau2",
+     "check": null
+    }
+   ]
+  },
+  "shurpanakha": {
+   "hi": "शूर्पणखा रावणकी बहन थी। पंचवटीमें उसने अपना भयंकर रूप दिखाकर सीताजीको डराया, तब श्रीरामजीके इशारेपर लक्ष्मणजीने उसके नाक-कान काट दिये (अरण्यकाण्ड, दोहा १७)।",
+   "en": "Śūrpaṇakhā was Rāvaṇa's sister. At Pañcavaṭī she showed her dreadful form and frightened Sītā, and at a sign from Śrī Rāma, Lakṣmaṇa cut off her nose and ears (Araṇyakāṇḍa, dohā 17).",
+   "facts": [
+    {
+     "fact": "She was Rāvaṇa's sister and came to Pañcavaṭī",
+     "type": "scripture",
+     "source": "manas aranya.17.cau2",
+     "check": null
+    },
+    {
+     "fact": "She frightened Sītā; Śrī Rāma signalled; Lakṣmaṇa cut off her nose and ears",
+     "type": "scripture",
+     "source": "manas aranya.17.cau10-do17",
+     "check": null
+    }
+   ]
+  },
+  "world-as-body": {
+   "hi": "सारे जगत्‌को भगवान्‌का एक शरीर मानकर ध्यान करना पुरानी रीति है; भागवतमें भी ऐसा ही वर्णन है। मन्दोदरी यही समझाती हैं कि जिन्हें रावण एक मनुष्य समझ रहा है, यह पूरा जगत् उन्हींका रूप है।",
+   "en": "To picture the whole world as the one body of the Lord is an old form of meditation; the Bhāgavata describes it in the same way. Mandodarī's point is that the one Rāvaṇa takes for a mere man has this entire universe as his form.",
+   "facts": [
+    {
+     "fact": "Pātāla is his soles, the highest world his head, rivers his veins, mountains his bones, Yama his teeth, māyā his laugh",
+     "type": "scripture",
+     "source": "bhagavata-purana 2.1.26-2.1.34",
+     "check": null
+    },
+    {
+     "fact": "Mandodarī tells him not to take Śrī Rāma for a man",
+     "type": "scripture",
+     "source": "manas lanka.14.cau4-do14",
+     "check": null
+    }
+   ]
+  }
+ },
+ "checked": false
+}

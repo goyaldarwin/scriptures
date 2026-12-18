@@ -42,3 +42,6 @@ Only `tools/works/manas/footnotes/NN.json` (nothing else; others are writing bes
 `type`: scripture, commentary, history, tradition or language. `source`: exact enough to open again. One fact per claim. Write the file as you go, every 60 verses or so.
 
 Then `python3 tools/meanings/footnotes.py -w manas check NN` until 0 failures (a key from your `new_shared` fails until the session adds it: fine). Reply in under 100 words: footnotes new / kept / dropped, new shared keys, meaning fixes, doubts.
+
+**The same in every batch.** Sources a checker can trust: the teacher's own text or a published translation of it. A blog, a forum, or notes of a talk is not a source for what a teacher says: leave the view out instead. A search extract is not a page read. The shell cannot reach web sites: WebSearch and WebFetch only, and what they refuse is left alone.
+`python3 tools/meanings/footnotes.py -w manas tidy NN` puts the Hindi in the house spelling (joined postpositions, लिये, गये, मन्त्र, आनन्द, no dot under क ख ग ज फ): run it before the last check. भगवान्, दुःख, शिवजी, ब्रह्माजी, इन्द्र; “ ” for quoted words in both languages, and no bold or other marks.

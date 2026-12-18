@@ -10,3 +10,6 @@ For every verse:
 4. **`skip`:** the reason holds, and the verse it points to covers it; else write the commentary.
 
 Edit only that `NN.json`. Set `"checked": true` when all is done; `python3 tools/meanings/footnotes.py -w <work> -c check NN --final` must have 0 failures. No git. Reply in under 100 words: facts confirmed / corrected / removed, commentaries rewritten or added, what the owner should look at.
+
+**The same in every batch.** Sources a checker can trust: the teacher's own text or a published translation of it. A blog, a forum, or notes of a talk is not a source for what a teacher says: leave the view out instead. A search extract is not a page read. The shell cannot reach web sites: WebSearch and WebFetch only, and what they refuse is left alone.
+`python3 tools/meanings/footnotes.py -w <work> -c tidy NN` puts the Hindi in the house spelling (joined postpositions, लिये, गये, मन्त्र, आनन्द, no dot under क ख ग ज फ): run it before the last check. भगवान्, दुःख, शिवजी, ब्रह्माजी, इन्द्र; “ ” for quoted words in both languages, and no bold or other marks.

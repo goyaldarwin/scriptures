@@ -1,0 +1,768 @@
+{
+ "notes": {
+  "shanti.1": [
+   {
+    "hi": "पाठ आरम्भ होनेसे पहले पूरे शरीरके लिये बल माँगा जाता है। जो आत्मा इन्द्रियोंसे परे है, उसकी खोज भी इन्हीं कान, वाणी और मनको लेकर शुरू होती है। फिर असली डर सामने आता है: कहीं हम ही ब्रह्मसे मुँह न मोड़ लें। इसलिये प्रार्थना दोनों ओरसे है — न मैं उसे छोड़ूँ, न वह मुझे। और केवल जानना काफी नहीं; उपनिषदोंके सद्गुण जीवनमें उतरें, यह भी माँगा गया है।",
+    "en": "Before the study begins, strength is asked for the whole body. The Self lies beyond the senses, yet the search for it starts with these very ears, this speech and this mind. Then the real fear comes out: that we ourselves may turn our back on Brahman. So the prayer runs both ways: may I not let go of it, nor it of me. And knowing is not enough; the virtues the Upaniṣads teach must come to live in us.",
+    "facts": [
+     {
+      "fact": "The prayer asks for strong limbs and senses, for no rejection on either side between the seeker and Brahman, and for the Upaniṣads' virtues to be in the one who prays",
+      "type": "scripture",
+      "source": "kena-upanishad shanti.1; the same prayer stands at bhashya/kena-upanishad.txt ## 1.1.1 and ## 4.1.10",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The Self is beyond the reach of eye, speech and mind",
+      "type": "scripture",
+      "source": "kena-upanishad 1.3",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.1": [
+   {
+    "hi": "हम कहते हैं “मैं सोचता हूँ, मैं देखता हूँ”, और वहीं रुक जाते हैं। शिष्य एक कदम पीछे जाकर पूछता है: इस सोचने और देखनेके पीछे कौन है? शंकराचार्य यहाँ शंका उठाते हैं कि मन तो अपने-आप चलता है। फिर उत्तर देते हैं: मन स्वतन्त्र होता तो कोई बुरी बात न सोचता; पर वह हानि जानकर भी उधर दौड़ता है। प्राणको “पहला” कहा, क्योंकि इन्द्रियोंका काम उसके चलनेपर ही चलता है। उनके अनुसार पूछनेवाला नाशवान् वस्तुओंसे विरक्त है और उसे खोजता है जो नहीं बदलता। मध्वाचार्य यही प्रश्न शिवजीसे ब्रह्माजीके सामने रखवाते हैं, और उत्तर है: भगवान् विष्णु।",
+    "en": "We say “I think, I see”, and stop there. The disciple takes one step back and asks who stands behind the thinking and the seeing. Śaṅkara raises the obvious doubt: does the mind not move by itself? If it were free, he answers, nobody would ever think a harmful thought; yet the mind runs towards what it knows will hurt. Breath is called “first” because the senses work only once it moves. The one who asks, he says, has tired of passing things and seeks what does not change. In Madhva's telling it is Śiva who puts these questions to Brahmā, and the answer is Lord Viṣṇu.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: if the mind were free, no one would think what is harmful; it goes even towards what it knows to be harmful, so the question is fitting",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Kena 1.1 (bhashya/kena-upanishad.txt, ## 1.1.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: prāṇa is called first because the activity of all the senses follows it",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Kena 1.1 (bhashya/kena-upanishad.txt, ## 1.1.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: the questioner is detached from the impermanent body and the results of action and wants to know the unchanging, eternal",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Kena 1.1 (bhashya/kena-upanishad.txt, ## 1.1.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: Sadāśiva asks Brahmā who sends the mind, prāṇa, eye, ear and speech; the one who leads them is Viṣṇu",
+      "type": "commentary",
+      "source": "Madhva's Talavakāra-bhāṣya, its quotation of the Brahmapāra, opening verses (bhashya/kena-upanishad.txt, ## 4.1.1, Setutila edition)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.2": [
+   {
+    "hi": "उत्तर पहेली-सा है, पर सीधा है। कानके पीछे कोई दूसरा कान नहीं बैठा। शंकराचार्य कहते हैं कि कान तभी सुनता है जब भीतर चेतनाका प्रकाश है; वही “कानका कान” है। घर अपने लिये नहीं, रहनेवालेके लिये होता है; वैसे ही आँख, कान और मन किसी औरके लिये जुटे हैं। हम भूलसे इन्हींको “मैं” मान लेते हैं, और इन्हींके साथ जन्मते-मरते हैं। यह भूल छूटी तो मृत्यु किसकी? शंकराचार्यके अनुसार वह प्रकाश अपना ही आत्मा है; मध्वाचार्यके अनुसार वह जीवसे भिन्न भगवान् विष्णु हैं, जो प्राण और इन्द्रियोंको चलाते हैं।",
+    "en": "The answer sounds like a riddle but is quite direct. No second ear sits behind the ear. The ear can hear, says Śaṅkara, only while the light of awareness is there within; that is the “ear of the ear”. A house exists for whoever lives in it, not for itself; so too eye, ear and mind are put together for another. By mistake we take them to be “I”, and are born and die along with them. When the mistake goes, who is left to die? For Śaṅkara that light is one's own Self; for Madhva it is Lord Viṣṇu, distinct from the soul, who moves the breath and the senses.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the ear can reveal sound only when the light of the Self, consciousness, is present; it is not that the ear needs another ear",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Kena 1.2 (bhashya/kena-upanishad.txt, ## 1.1.2)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: ear and the rest are an assemblage serving another, like a house",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Kena 1.2 (bhashya/kena-upanishad.txt, ## 1.1.2)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: taking the senses to be the self, one is born, dies and wanders with them; giving that up, knowing Brahman as the Self, one is immortal",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Kena 1.2 (bhashya/kena-upanishad.txt, ## 1.1.2)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: the leader of prāṇa and of the eye and the rest is Viṣṇu, who is not the jīva's own nature",
+      "type": "commentary",
+      "source": "Madhva's Talavakāra-bhāṣya, its quotation of the Brahmapāra, verses on 1.1–1.8 (bhashya/kena-upanishad.txt, ## 4.1.1, Setutila edition)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.3": [
+   {
+    "hi": "आँख सब कुछ देखती है, पर अपने-आपको नहीं। शंकराचार्य आगका उदाहरण देते हैं: वह दूसरी चीजोंको जलाती है, स्वयंको नहीं। मन भी वैसे ही अपने मूलको विषय नहीं बना सकता। पर इसका अर्थ यह नहीं कि ब्रह्म बस एक अनजानी चीज है। शंकराचार्यके अनुसार जाना हुआ वह सारा जगत् है जो प्रकट हो चुका, और अनजाना उसका छिपा हुआ बीज। ब्रह्म दोनोंसे अलग है; और ऐसा तो केवल अपना आत्मा ही हो सकता है। मध्वाचार्यके अनुसार भगवान् इतने पूर्ण हैं कि देवता भी उन्हें पूरा नहीं पाते। इसलिये गुरु अपनी सूझका दावा नहीं करता; जो परम्परासे सुना, वही सौंपता है।",
+    "en": "The eye sees everything except itself. Śaṅkara points to fire: it burns other things, never itself. In the same way the mind cannot turn its own source into an object. Yet this does not make Brahman just one more unknown thing. The known, says Śaṅkara, is the whole world that has taken shape; the unknown is the hidden seed it came from. Brahman is neither, and only one's own Self can be like that. For Madhva, the Lord is so full that even the gods cannot reach the whole of him. And so the teacher claims no discovery of his own; he hands on what he heard from those before him.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: as fire burns and lights other things but not itself, the mind does not make its own Self an object",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Kena 1.3 (bhashya/kena-upanishad.txt, ## 1.1.3)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: the known is the whole manifest world, the unknown its unmanifest seed; only the Self can be other than both, so the Self is Brahman",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Kena 1.3 (bhashya/kena-upanishad.txt, ## 1.1.4)",
+      "check": "corrected",
+      "was": "the commentary explained the unknown as “what might one day be” set before us; Śaṅkara explains it as the unmanifest seed"
+     },
+     {
+      "fact": "Madhva: he is beyond the reach of all the gods because of his fullness; no one knows him wholly, without remainder",
+      "type": "commentary",
+      "source": "Madhva's Talavakāra-bhāṣya, its quotation of the Brahmapāra, “agamyaḥ sarvadevaiś ca paripūrṇatvahetutaḥ … yaṃ samyaṅ naiva jānāti kaścin niravaśeṣataḥ” (bhashya/kena-upanishad.txt, ## 4.1.1, Setutila edition)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: Brahman is to be reached through the teachers' line of instruction, not by reasoning",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Kena 1.3 (bhashya/kena-upanishad.txt, ## 1.1.4)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.4": [
+   {
+    "hi": "यहाँसे पाँच मन्त्र पहले प्रश्नकी बातोंको एक-एक करके लेते हैं: वाणी, मन, आँख, कान, प्राण। हर बार वही टेक लौटती है — इसे नहीं, उसे जानो। शब्द गिने-चुने अक्षरोंसे बनता है और उसका अर्थ बँधा होता है; जिसके प्रकाशसे वाणी स्वयं चलती है, उसे वह कैसे कह दे? टेकका अर्थ आचार्य अलग-अलग करते हैं। शंकराचार्य: ब्रह्म तुम्हारा अपना आत्मा है, सामने रखी कोई वस्तु नहीं। मध्वाचार्य: “यह” जीव ब्रह्म नहीं; ब्रह्म वे विष्णु हैं, जो उसके पास रहकर उसे चलाते हैं। रामानुजाचार्यकी परम्पराके रंगरामानुज मुनि: लोग जिसे हथेलीपर रखे आँवलेकी तरह पूरा जाना हुआ मानकर पूजते हैं, वह ब्रह्म नहीं।",
+    "en": "Five verses now take up the things asked about at the start, one by one: speech, mind, eye, ear, breath. Each returns to the same refrain: know that, not this. A word is made of a few letters and has a fixed meaning; how could it express the light by which speech itself works? The teachers hear the refrain differently. Śaṅkara: Brahman is your own Self, not something placed before you. Madhva: “this” soul is not Brahman; Brahman is Viṣṇu, who stays near it and guides it. Raṅgarāmānuja, of Rāmānuja's tradition: what people worship as if it were fully known, like a gooseberry on the palm, is not Brahman.",
+    "facts": [
+     {
+      "fact": "1.4–1.8 take up speech, mind, eye, ear and prāṇa in turn, the things asked about in 1.1, with one refrain",
+      "type": "scripture",
+      "source": "kena-upanishad 1.1 and 1.4–1.8",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: speech is bounded by fixed letters and agreed meanings, and is itself lit and set to work by Brahman; Brahman is the Self, not the non-self that people worship",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Kena 1.4 (bhashya/kena-upanishad.txt, ## 1.1.5)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: this, the jīva's own nature, is not Brahman called Viṣṇu; know as Brahman the one who stands near you as your controller",
+      "type": "commentary",
+      "source": "Madhva's Talavakāra-bhāṣya, its quotation of the Brahmapāra, “nedaṃ jīvasvarūpaṃ tad …” (bhashya/kena-upanishad.txt, ## 4.1.1, Setutila edition)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Raṅgarāmānuja: that which people worship as a “this”, as if it were fully known like a gooseberry in the palm, is not Brahman",
+      "type": "commentary",
+      "source": "Raṅgarāmānuja's bhāṣya on Kena 1.5–1.8, in K.C. Varadachari's English translation (Dr. KCV Works, vol. 8, Kenopaniṣad Bhāṣya): https://drkcv.org/Books/kcv8chap_20.htm",
+      "check": "corrected",
+      "was": "the view was taken from a blog's notes of a talk, and given as a warning against saying “only this is Brahman”"
+     }
+    ]
+   }
+  ],
+  "1.5": [
+   {
+    "hi": "अपने विचार हमें सबसे निकट लगते हैं, मानो वही “मैं” हों। पर विचार आते-जाते दिखायी भी देते हैं। चाह, शंका, डर — ये सब उठते हैं और जान लिये जाते हैं। तो जो इन्हें जान रहा है, वह इनमेंसे कोई एक कैसे होगा? शंकराचार्यके अनुसार भीतरकी चेतनाके प्रकाशसे ही मन सोच पाता है। इसीलिये मन उस प्रकाशको सोचकर पकड़ नहीं सकता।",
+    "en": "Our thoughts feel closest to us, as if they were the “I”. Yet we can also notice them come and go. Desire, doubt, fear: each rises, and each is known. How then could the one who knows them be just one among them? It is the light of awareness within, says Śaṅkara, that lets the mind think at all. That is why the mind cannot catch that light by thinking.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: mind here means the whole inner instrument, with desire, resolve, doubt, faith, fear and the rest as its movements",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Kena 1.5 (bhashya/kena-upanishad.txt, ## 1.1.6)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: the mind can think only because it is lit by the light of consciousness within; that light pervades and knows the mind with its movements, so the mind does not think it",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Kena 1.5 (bhashya/kena-upanishad.txt, ## 1.1.6)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.6": [
+   {
+    "hi": "आँख रंग और रूप दिखाती है, कान आवाज। पर आँख तेज है या धुँधली, कान सुन रहा है या नहीं, यह भी तो हमें पता चलता है! यानी देखना और सुनना स्वयं भी किसीके जाने हुए हैं। शंकराचार्यके अनुसार वह आत्माकी चेतना है, जिसके प्रकाशमें आँखके सब व्यापार दीखते हैं। इसलिये यह मन्त्र और अगला, कानवाला मन्त्र, ब्रह्मको किसी अनोखे दृश्य या ध्वनिमें खोजनेसे रोकते हैं। वह देखा हुआ नहीं; देखना उसीसे होता है।",
+    "en": "The eye shows colour and shape, the ear brings sound. But we also know whether the eye is sharp or dim, whether the ear is hearing or not. So seeing and hearing are themselves known to someone. For Śaṅkara this is the awareness of the Self, in whose light all the eye's workings appear. This verse and the next, on the ear, therefore keep us from looking for Brahman in some rare sight or sound. It is not a thing seen; by it seeing happens.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: by the light of the conscious Self one perceives the various workings of the eye, which the eye cannot turn upon that Self",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Kena 1.6 (bhashya/kena-upanishad.txt, ## 1.1.7)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: in the same way the ear is made an object by the light of the conscious Self",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Kena 1.7 (bhashya/kena-upanishad.txt, ## 1.1.8)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.8": [
+   {
+    "hi": "साँस या सूँघना ऐसा लगता है मानो अपने-आप चल रहा हो। मन्त्र कहता है कि इसके पीछे भी कोई है जो इसे चलाता है। इस तरह पहले प्रश्नकी सूची पूरी हुई: वाणी, मन, आँख, कान, प्राण। सबमें एक ही उत्तर निकला। हर शक्तिके पीछे अलग-अलग स्वामी नहीं; एक ही ब्रह्म है, जो किसी भी इन्द्रियकी पकड़में नहीं आता और जिसके बिना कोई इन्द्रिय काम नहीं करती।",
+    "en": "Breath, or the sense of smell, seems to run by itself. Behind this too, the verse says, there is one who leads it. With that the list of the first question is complete: speech, mind, eye, ear, prāṇa. One answer has served for all. There is no separate master behind each power; there is one Brahman, whom no sense can grasp and without whom no sense can work.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: prāṇa is led towards its own object because it is lit by the light of the conscious Self; the rest is as in the earlier verses",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Kena 1.8 (bhashya/kena-upanishad.txt, ## 1.1.9)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: the sense of the whole passage is that Brahman is that for whose sake all the senses act",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Kena 1.2 (bhashya/kena-upanishad.txt, ## 1.1.2)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "2.1": [
+   {
+    "hi": "“समझ गया!” — यही वह जगह है जहाँ खोज रुक जाती है। इसलिये गुरु शिष्यका भरोसा हिलाते हैं। शंकराचार्यके अनुसार जिसे भलीभाँति जान लिया जाय, वह तो सामनेकी कोई वस्तु हुई; पर ब्रह्म तो स्वयं जाननेवाला है। अपनेमें या देवताओंमें उसका जो रूप दीखता है, वह भी छोटा है, क्योंकि शरीर और इन्द्रियोंकी सीमामें बँधा है। वे याद दिलाते हैं कि एक ही उपदेश सुनकर विरोचनने शरीरको आत्मा समझ लिया, और इन्द्र भी कई बार सुननेपर समझे। शिष्य एकान्तमें बैठकर विचार करता है, अनुभव करता है, और तब कहता है: अब जाना।",
+    "en": "“I have understood!” is just where a search stops. So the teacher shakes the disciple's confidence. Whatever is known through and through is a thing in front of us, says Śaṅkara, while Brahman is the very one who knows. Even the form of it seen in oneself or in the gods is small, being held within the limits of body and senses. He recalls that Virocana heard the teaching and took the body for the Self, and that Indra too understood only after hearing it several times. The disciple sits alone, thinks it through, finds it in his own experience, and only then says: now it is known.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the teacher speaks so to unsettle the disciple's thought “I know it well”; what can be well known is an object, and the knower cannot be known so; there is no other knower than Brahman",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Kena 2.1 (bhashya/kena-upanishad.txt, ## 2.1.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: the form in oneself and the form among the gods are both little, being limited by adjuncts",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Kena 2.1 (bhashya/kena-upanishad.txt, ## 2.1.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Virocana took the body for the Self; Indra came back again and again before he understood",
+      "type": "scripture",
+      "source": "chandogya-upanishad 8.8.4 and 8.11.3; cited in Śaṅkara's bhāṣya on Kena 2.1 (bhashya/kena-upanishad.txt, ## 2.1.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: the disciple sat alone, composed, reflected, reasoned, made it his own experience and returned to say he knew",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Kena 2.1 (bhashya/kena-upanishad.txt, ## 2.1.1)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "2.2": [
+   {
+    "hi": "शिष्यका उत्तर उलझा हुआ लगता है, पर वह डगमगा नहीं रहा। जैसे घड़ेको जानते हैं, वैसे ब्रह्मको नहीं जाना; इसलिये “भलीभाँति जानता हूँ” नहीं कहता। फिर भी वह अनजाना नहीं; इसलिये “नहीं जानता” भी नहीं कहता। शंकराचार्यके अनुसार यह वही बात है जो गुरुने कही थी — जाने और अनजाने, दोनोंसे परे — अब शिष्यके अपने अनुभवसे निकली है। मध्वाचार्य इसे यों पढ़ते हैं: भगवान् न पूरी तरह जाने जा सकते हैं, न बिलकुल अनजाने हैं।",
+    "en": "The disciple's reply sounds tangled, but he is not wavering. He has not known Brahman as one knows a pot, so he will not say “I know it well”. Nor is it a stranger to him, so he will not say “I do not know”. For Śaṅkara this is the teacher's own word, beyond the known and the unknown, now spoken out of the disciple's experience. Madhva takes it this way: the Lord can never be known completely, nor is he wholly unknown.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the disciple is not shaken; he restates “other than the known and beyond the unknown” in other words, joined to reasoning and his own experience",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Kena 2.2 (bhashya/kena-upanishad.txt, ## 2.1.2)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: the supreme Lord is neither fully knowable nor unknowable",
+      "type": "commentary",
+      "source": "Madhva's Talavakāra-bhāṣya, its quotation of the Brahmapāra, “nātivedyo na cāvedyas …” (bhashya/kena-upanishad.txt, ## 4.1.1, Setutila edition)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "2.3": [
+   {
+    "hi": "गुरु-शिष्यकी बातचीत पूरी हुई; अब उपनिषद् स्वयं निचोड़ कहती है। जो सोचता है “मैंने पा लिया”, उसने किसी छोटी चीजको ब्रह्म मान लिया है। जो जानता है कि ब्रह्म मुट्ठीमें नहीं आता, वही ठीक जानता है। यह आलस्य या अज्ञानकी प्रशंसा नहीं: शंकराचार्य कहते हैं कि यहाँ बात उनकी नहीं जिन्होंने कभी सोचा ही नहीं, क्योंकि उन्हें जान लेनेका भ्रम भी नहीं होता। मध्वाचार्यके लिये भी जो कहे “मैं भगवान्‌को पूरा जानता हूँ”, उससे वे अनजाने ही रह गये।",
+    "en": "The talk between teacher and disciple is over; now the Upaniṣad itself gives its essence. Whoever thinks “I have got it” has taken something smaller for Brahman. Whoever sees that Brahman cannot be held in the fist knows it rightly. This is no praise of idleness or ignorance: Śaṅkara notes that people who have never thought about it are not meant, for they do not even imagine that they know. For Madhva too, the Lord stays unknown to anyone who claims to know him entirely.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: here the Upaniṣad turns from the dialogue and speaks in its own voice, giving the result of the whole dialogue",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Kena 2.3 (bhashya/kena-upanishad.txt, ## 2.1.3)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: those of wholly untaught mind are not meant, since they do not think “we have known Brahman”",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Kena 2.3 (bhashya/kena-upanishad.txt, ## 2.1.3)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: to the one who holds “I know him entirely” the Lord is unknown; he is known to the one who never thinks so",
+      "type": "commentary",
+      "source": "Madhva's Talavakāra-bhāṣya, its quotation of the Brahmapāra, “sarvātmanā vijānāmīti …” (bhashya/kena-upanishad.txt, ## 4.1.1, Setutila edition)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "2.4": [
+   {
+    "hi": "तो ब्रह्मको जानें कैसे, अगर वह वस्तु नहीं? शंकराचार्यका उत्तर है: हर अनुभवमें। मीठा, कड़वा, सुख, डर — सबमें एक बात समान है: वह जाना जा रहा है। इन सब बोधोंका एक ही साक्षी है, आत्मा, और बोध बदलनेपर भी वह नहीं बदलता। जैसे घड़े, पहाड़ और गुफाका आकाश एक ही है, वैसे वह सब प्राणियोंमें एक है। वे कहते हैं कि धन, साथी, मन्त्र, औषधि और तपका बल मृत्युको नहीं जीतता, क्योंकि वह नाशवान् चीजोंसे बना है; आत्मज्ञानका बल आत्मासे ही मिलता है। रंगरामानुज मुनि “प्रतिबोध” का अर्थ निश्चित ज्ञान करते हैं, और उनके अनुसार यह बल प्रसन्न हुए परमात्मा देते हैं।",
+    "en": "How then is Brahman known, if it is not a thing? In every experience, answers Śaṅkara. Sweet or bitter, joy or fear, all have one thing in common: they are being known. All of them have one witness, the Self, which does not change as they change. The space in a pot, a hill and a cave is one space; so is it one in all beings. Strength from wealth, friends, mantras, medicines or austerity cannot defeat death, he says, being made of things that perish; the strength of Self-knowledge comes from the Self alone. Raṅgarāmānuja takes pratibodha as firm, definite knowledge, and for him this strength is given by the Supreme Self when he is pleased.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the Self is the witness of all cognitions, free of rising and passing, one in all beings like space in a pot, a mountain and a cave",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Kena 2.4 (bhashya/kena-upanishad.txt, ## 2.1.4)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: strength from wealth, helpers, mantra, medicine, austerity and yoga cannot overcome death, being the work of impermanent things; the strength of Self-knowledge is won by the Self alone",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Kena 2.4 (bhashya/kena-upanishad.txt, ## 2.1.4)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Raṅgarāmānuja: pratibodha means definite comprehension; the strength is gained through the Supreme Self, who is pleased",
+      "type": "commentary",
+      "source": "Raṅgarāmānuja's bhāṣya on Kena 2.4, in K.C. Varadachari's English translation (Dr. KCV Works, vol. 8, Kenopaniṣad Bhāṣya): https://drkcv.org/Books/kcv8chap_20.htm",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "2.5": [
+   {
+    "hi": "उपनिषद् अब समयकी बात करती है: यहीं, इसी जीवनमें। शंकराचार्यके अनुसार जान लिया तो मनुष्य-जन्म सार्थक हुआ; नहीं जाना तो हानि यह है कि जन्म, बुढ़ापा और मृत्युकी कड़ी चलती रहती है। और जानना कहाँ है? हर प्राणीमें। फिर “इस लोकसे विमुख होना” क्या है? शंकराचार्यके लिये यह प्राणियोंसे मुँह मोड़ना नहीं, “मैं” और “मेरा” के घेरेसे निकलना है; चर-अचर सबमें एक ही आत्मा दीखे, तो यह घेरा छूट जाता है। दूसरे मन्त्रका वचन “अमर हो जाते हैं” यहाँ लौटकर बात पूरी करता है।",
+    "en": "Now the Upaniṣad speaks of time: here, in this very life. If one has known, says Śaṅkara, human birth has found its purpose; if not, the loss is that the chain of birth, old age and death goes on. And where is it to be known? In each and every being. What then is “turning away from this world”? For Śaṅkara it is not turning one's back on beings but stepping out of the ring of “I” and “mine”; when one Self is seen in all that moves and does not move, that ring falls away. The promise of the second verse, “become immortal”, returns here and closes the thought.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the truth gained is that this human birth has its purpose and imperishability; the loss is the unbroken course of birth, ageing and death",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Kena 2.5 (bhashya/kena-upanishad.txt, ## 2.1.5)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: realising the one Self in all beings, moving and unmoving, the wise turn from the ignorance of “mine” and “I” and become Brahman",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Kena 2.5 (bhashya/kena-upanishad.txt, ## 2.1.5)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The words “turning away from this world, become immortal” stand at 1.2 and again here",
+      "type": "scripture",
+      "source": "kena-upanishad 1.2 and 2.5",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "3.1": [
+   {
+    "hi": "अब वही बात कहानीमें आती है। जो कभी जाना न जाय, उसे कोई “है ही नहीं” भी समझ सकता है; शंकराचार्यके अनुसार कहानीका एक प्रयोजन यही भ्रम हटाना है। देवता जीते, पर जिसकी शक्तिसे जीते, उसे भूल गये। शंकराचार्य इसमें सबकी कहानी देखते हैं: “मैं करता हूँ, मैं भोगता हूँ” का अभिमान भी देवताओंके इस अभिमान जैसा ही झूठा है।",
+    "en": "The same truth now comes as a story. What can never be known might be thought not to exist; one purpose of the story, says Śaṅkara, is to remove that mistake. The gods won, and forgot by whose power they had won. Śaṅkara sees everyone's story in it: our pride in being the one who does and enjoys is as false as their pride in the victory.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the story is told so that the slow-minded may not think that Brahman, being unknown, does not exist; this is the first of several purposes he offers",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Kena 3.1 (bhashya/kena-upanishad.txt, ## 3.1.1)",
+      "check": "corrected",
+      "was": "the commentary called it the story's first purpose, as if ranked above the others he offers"
+     },
+     {
+      "fact": "Śaṅkara: or it shows that living beings' pride of being doer and enjoyer is false, like the gods' pride in victory",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Kena 3.1 (bhashya/kena-upanishad.txt, ## 3.1.1)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "3.2": [
+   {
+    "hi": "अभिमान तोड़नेके लिये ब्रह्म दण्ड लेकर नहीं आता; वह सामने आकर खड़ा हो जाता है। शंकराचार्य इसे दया कहते हैं: असुरोंकी तरह देवता भी झूठे अभिमानसे न गिर जायँ। ध्यान देनेकी बात यह है कि देवता देख तो रहे हैं, पर पहचान नहीं रहे। पहले खण्डमें यही कहा गया था कि ब्रह्म आँखकी पकड़में नहीं आता। मध्वाचार्यके अनुसार यक्षरूपमें स्वयं विष्णु आये थे, और उनके साथ ब्रह्माजी, शिवजी और उमा भी।",
+    "en": "Brahman does not come with a punishment to break their pride; it simply comes and stands before them. Śaṅkara calls this compassion: the gods should not fall through false pride as the asuras did. Notice that they see, and still do not recognise. The first section had said as much: the eye cannot grasp Brahman. In Madhva's account the yakṣa was Viṣṇu himself, and Brahmā, Śiva and Umā came with him.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: Brahman appeared out of compassion, so that the gods might not be defeated by false pride as the asuras were",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Kena 3.2 (bhashya/kena-upanishad.txt, ## 3.1.2)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: Janārdana appeared in the form of a yakṣa, together with Umā, Śiva and Brahmā, to awaken them",
+      "type": "commentary",
+      "source": "Madhva's Talavakāra-bhāṣya, its quotation of the Brahmapāra, “yakṣarūpaḥ prādurabhūd umāśivasamanvitaḥ” (bhashya/kena-upanishad.txt, ## 4.1.1, Setutila edition)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The eye does not go there",
+      "type": "scripture",
+      "source": "kena-upanishad 1.3",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "3.3": [
+   {
+    "hi": "देवता सबसे पहले अग्निको भेजते हैं, जो आगे चलनेवाला और “सब जाननेवाला” कहलाता है। शंकराचार्य बताते हैं कि देवता भीतरसे डरे हुए थे। जिसका नाम ही “जाननेवाला” है, वही नहीं जान पायेगा कि सामने खड़ा यह यक्ष कौन है।",
+    "en": "The gods send Agni first, the one who goes in front and is called the “knower of all”. Inwardly, Śaṅkara tells us, they were afraid. He whose very name is “knower” will not be able to find out what is standing before him.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the gods, inwardly afraid, spoke to Agni, who goes in front and is all but all-knowing",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Kena 3.3 (bhashya/kena-upanishad.txt, ## 3.1.3)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Agni comes back saying he could not find out what the yakṣa is",
+      "type": "scripture",
+      "source": "kena-upanishad 3.6",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "3.4": [
+   {
+    "hi": "यक्षका प्रश्न छोटा-सा है: तुम कौन हो? अग्नि उत्तरमें अपना नाम बताता है, और फिर दूसरा, बड़ा नाम। शंकराचार्य इसमें अपनी बड़ाई सुनते हैं। अगला प्रश्न है: तुममें शक्ति क्या है? वह कहता है कि सब कुछ जला दूँ। नाम और काम, हम भी अपना परिचय इन्हींसे देते हैं। उपनिषद् इन दोनोंके पीछे देखनेको कहती है।",
+    "en": "The yakṣa's question is a small one: who are you? Agni answers with his name, and then with a second, grander one. Śaṅkara hears self-praise in it. The next question is: what power is in you? I could burn everything, he says. A name and a deed: we introduce ourselves in the same way. The Upaniṣad asks us to look behind both.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: Agni praises himself as well known by two names",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Kena 3.4 (bhashya/kena-upanishad.txt, ## 3.1.4)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Agni answers the question about his power with “I could burn all this”",
+      "type": "scripture",
+      "source": "kena-upanishad 3.5",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "3.6": [
+   {
+    "hi": "एक तिनका! जो सारी धरती जला सकता है, वह इतनी-सी चीज नहीं जला पाता। कहानीकी पूरी बात यहीं खुलती है: आगमें जलानेकी शक्ति है, पर वह आगकी अपनी नहीं। पहले खण्डमें जो बात आँख और कानके लिये कही गयी, वही अब देवताओंके लिये है। शंकराचार्य यक्षका भाव यों बताते हैं: न जला सको तो “मैं जलानेवाला हूँ” यह अभिमान छोड़ दो। अग्नि लज्जित और चुप लौट आता है; फिर भी सच बोलता है — मैं नहीं जान सका।",
+    "en": "A blade of grass! He who could burn the whole earth cannot burn so small a thing. The point of the story opens here: fire has the power to burn, but the power is not fire's own. What the first section said of the eye and ear is now said of the gods. Śaṅkara spells out the yakṣa's meaning: if you cannot burn it, give up the pride of being the burner. Agni goes back silent and ashamed, yet he speaks the truth: I could not find out.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the yakṣa means, if you are not able to burn this, give up everywhere the pride of being the burner; Agni returned silent and ashamed",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Kena 3.6 (bhashya/kena-upanishad.txt, ## 3.1.6)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The gods' powers come from Brahman, whose victory it was",
+      "type": "scripture",
+      "source": "kena-upanishad 3.1 and 4.1",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "3.7": [
+   {
+    "hi": "अब वायुकी बारी है, और आगेके मन्त्रोंमें सब कुछ लगभग उन्हीं शब्दोंमें दोहराया जाता है: वही प्रश्न, वही दो नाम, वही दावा, वही तिनका, वही हार। दोहराव बताता है कि यह अकेले अग्निकी कमी नहीं थी: किसी देवताकी शक्ति उसकी अपनी नहीं। श्रीअरविन्दके अनुसार अग्नि यहाँ जड़ जगत्‌की शक्ति है और वायु प्राणकी। दोनों अपने बलसे ब्रह्मतक नहीं पहुँचते।",
+    "en": "Now it is Vāyu's turn, and the next verses repeat everything in nearly the same words: the same question, two names again, the same boast, the same blade of grass, the same defeat. The repetition shows that this was not Agni's weakness alone: no god's power is his own. For Sri Aurobindo, Agni here is the power of the material world and Vāyu that of life. Neither reaches Brahman by its own strength.",
+    "facts": [
+     {
+      "fact": "3.7–3.10 repeat 3.3–3.6 with Vāyu in Agni's place",
+      "type": "scripture",
+      "source": "kena-upanishad 3.3–3.10; Śaṅkara says the sense is the same as before (bhashya/kena-upanishad.txt ## 3.1.7)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Sri Aurobindo: Agni is the power of conscious force in Matter, the knower of births, Vāyu the great Life-principle; the Unknown is too great for both",
+      "type": "commentary",
+      "source": "Sri Aurobindo, Kena and Other Upanishads (CWSA 18), Kena commentary, chapter XIII: https://sriaurobindoashram.org/sriaurobindo/downloadpdf.php?id=33",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The victory and the greatness of the gods are Brahman's",
+      "type": "scripture",
+      "source": "kena-upanishad 4.1",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "3.11": [
+   {
+    "hi": "दो देवता हार चुके, तब राजा जाता है। “मघवन्” कहकर उसका ऐश्वर्य याद दिलाया जाता है, पर यही ऐश्वर्य उसके रास्तेमें सबसे बड़ी रुकावट है। शंकराचार्यके अनुसार “मैं इन्द्र हूँ” यह अभिमान मिटाना सबसे जरूरी था, इसलिये अगले मन्त्रमें उसे बातचीततक नहीं मिलती।",
+    "en": "Two gods have failed, and now the king goes. “Maghavan”, they call him, recalling his bounty and might; but that greatness is the largest thing in his way. The pride of being Indra, says Śaṅkara, most needed removing, and so in the next verse he is not granted even a conversation.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: Indra's pride of being Indra was most of all to be removed, so Brahman did not give him even a conversation",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Kena 3.11 (bhashya/kena-upanishad.txt, ## 3.1.11)",
+      "check": "corrected",
+      "was": "the Hindi said that Indra's pride was the greatest; Śaṅkara says that it most needed removing"
+     }
+    ]
+   }
+  ],
+  "3.12": [
+   {
+    "hi": "अग्नि और वायुको कमसे-कम एक प्रश्न मिला था; इन्द्रको केवल खाली आकाश। पर वह लौटता नहीं। शंकराचार्य कहते हैं कि वह वहीं खड़ा सोचता रहा: यह कौन था? यही ठहरना उसे औरोंसे अलग करता है। उसकी भक्ति देखकर विद्या उमाके रूपमें आती हैं; उन्हें सबसे सुन्दर कहा, क्योंकि शंकराचार्यके अनुसार विद्यासे सुन्दर कुछ नहीं। मध्वाचार्यके अनुसार विष्णु इसलिये छिपे कि इन्द्र सीधे उनसे सुननेका अधिकारी न था; उमा ही उसे ज्ञान देनेके योग्य थीं। श्रीअरविन्द इन्द्रमें मनको देखते हैं। जहाँ बल और दावा चुप हो जाते हैं, वहाँ पूछना शुरू होता है।",
+    "en": "Agni and Vāyu had at least been asked a question; Indra gets only empty space. Yet he does not turn back. He stood there, says Śaṅkara, pondering what it had been. This staying sets him apart. Seeing his devotion, knowledge comes to him as Umā; she is called very beautiful because, for Śaṅkara, nothing is as beautiful as knowledge. In Madhva's account Viṣṇu hid because Indra was not fit to hear from him directly; Umā was the right one to teach him. Sri Aurobindo sees the mind in Indra. Where strength and boasting fall silent, asking begins.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: Indra stayed in that very space pondering what the yakṣa was and did not turn back like Agni and the others; seeing his devotion to it, knowledge appeared in Umā's form",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Kena 3.12 (bhashya/kena-upanishad.txt, ## 3.1.12)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: knowledge is the most beautiful of all beautiful things",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Kena 3.12 (bhashya/kena-upanishad.txt, ## 3.1.12)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: Keśava was not seen, to show that Indra was not able to hear from him, Śiva or Brahmā, and showed Umā as the one fit to give him knowledge",
+      "type": "commentary",
+      "source": "Madhva's Talavakāra-bhāṣya, its quotation of the Brahmapāra, “tatrendro’dhikabuddhitvāt …” (bhashya/kena-upanishad.txt, ## 4.1.1, Setutila edition)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Sri Aurobindo: Indra is the mind",
+      "type": "commentary",
+      "source": "Sri Aurobindo, Kena and Other Upanishads (CWSA 18), Kena commentary, chapter XIII: https://sriaurobindoashram.org/sriaurobindo/downloadpdf.php?id=33",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "4.1": [
+   {
+    "hi": "उमाका उत्तर दो छोटे वाक्योंका है, और दूसरा देवताओंकी भूल ठीक कर देता है: जीत तुम्हारी नहीं, ब्रह्मकी थी; तुम्हारी महिमा उसीसे है। शंकराचार्य “उनके वचनसे ही” पर जोर देते हैं: इन्द्रने यह अपने बूते नहीं जाना। देवताओंका राजा भी सुनकर ही जानता है। पहले खण्डमें गुरुने भी यही कहा था: हमने पहलेके आचार्योंसे सुना है।",
+    "en": "Umā answers in two short sentences, and the second puts right the gods' mistake: the victory was Brahman's, not yours, and your glory comes from it. Śaṅkara stresses “from her words alone”: Indra did not find this out by himself. Even the king of the gods learns by listening. The teacher had said the same in the first section: we have heard it from those before us.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the asuras were conquered by the Lord, the gods were only the occasion, and their thought “ours is the victory” was false pride",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Kena 4.1 (bhashya/kena-upanishad.txt, ## 4.1.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: “from that alone” shows that Indra knew it from Umā's words, not independently",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Kena 4.1 (bhashya/kena-upanishad.txt, ## 4.1.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The teacher says they heard it from the teachers of old",
+      "type": "scripture",
+      "source": "kena-upanishad 1.3",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "4.2": [
+   {
+    "hi": "तीनों देवता यक्षके सामने हारे थे, फिर भी बड़े वही कहलाये। कारण उनका बल नहीं, निकटता है: वे उसके पास गये, उसे देखा या उससे बात की, और अन्तमें उसे जाना। शंकराचार्य “छुआ” का यही अर्थ करते हैं। यहाँ बड़प्पन इससे नापा जाता है कि कोई ब्रह्मके कितने पास पहुँचा।",
+    "en": "All three gods had failed before the yakṣa, and yet they are the ones called great. The reason is nearness, not strength: they went to it, saw it or spoke with it, and in the end knew it. This is how Śaṅkara explains “touched”. Greatness here is measured by how near one has come to Brahman.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: these gods came near Brahman by conversing with it, seeing it and so on, and so excel the others",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Kena 4.2 (bhashya/kena-upanishad.txt, ## 4.1.2)",
+      "check": "corrected",
+      "was": "the commentary said that all three spoke with the yakṣa; Indra was given no conversation (3.12; Śaṅkara on 3.11)"
+     }
+    ]
+   }
+  ],
+  "4.3": [
+   {
+    "hi": "तीनोंमें भी इन्द्र आगे है। शंकराचार्यके अनुसार उसने उमासे सबसे पहले सुना, और अग्नि तथा वायुने उससे सुनकर जाना। ज्ञान एकसे दूसरेतक इसी तरह चलता है। मध्वाचार्य इस कथासे देवताओंका क्रम भी निकालते हैं: विष्णुसे सम्बन्ध और उन्हें पहले या पीछे जाननेके अनुसार कोई ऊँचा है, कोई नीचा; सबसे ऊपर स्वयं विष्णु हैं।",
+    "en": "Even among the three, Indra stands first. He heard it from Umā before anyone, says Śaṅkara, and Agni and Vāyu knew it by hearing it from him. This is how knowledge travels, from one to another. Madhva also draws from the story an order among the gods: each stands higher or lower by his bond with Viṣṇu and by knowing him earlier or later, and above them all is Viṣṇu himself.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: Agni and Vāyu knew it from Indra's words, for Indra first heard it from Umā's words",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Kena 4.3 (bhashya/kena-upanishad.txt, ## 4.1.3)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: the higher and lower rank of the gods comes from their connection with Viṣṇu; Indra knew first and is high, Agni knew later from Indra's word and is the lowest of these, Viṣṇu is the highest",
+      "type": "commentary",
+      "source": "Madhva's Talavakāra-bhāṣya, its quotation of the Brahmapāra, “tasmād viṣṇvabhisambandhāt pārāvaryaṃ sureṣv idam” (bhashya/kena-upanishad.txt, ## 4.1.1, Setutila edition)",
+      "check": "corrected",
+      "was": "the Hindi ranked the gods also by how much they know of Viṣṇu; the passage speaks of who knew first and who later"
+     }
+    ]
+   }
+  ],
+  "4.4": [
+   {
+    "hi": "शंकराचार्य कहते हैं कि जिसकी कोई उपमा नहीं, उस ब्रह्मको यहाँ उपमासे समझाया गया है। बिजली पलभर चमकती है और सब कुछ दिखा जाती है; पकड़ो तो हाथमें कुछ नहीं। देवताओंको यक्ष ऐसे ही दिखा और छिप गया। श्रीअरविन्दके अनुसार भीतरकी झलक भी पहले ऐसे ही आती है, पलक उठी और गिर गयी; बार-बार आकर वह टिकने लगती है। मध्वाचार्य यहाँ विष्णुको देखते हैं: वही बिजली और सूर्यको प्रकाश देते हैं, वही क्षीरसागरमें आँखें मूँदकर सोते हैं।",
+    "en": "Brahman has no likeness, says Śaṅkara, and yet it is taught here through one. Lightning flashes for an instant and shows everything; reach for it and the hand is empty. So the yakṣa appeared to the gods and was gone. Inner sight too, says Sri Aurobindo, first comes like this, an eyelid lifted and fallen again; coming repeatedly, it begins to stay. Madhva sees Viṣṇu here: it is he who gives lightning and sun their light, and he who sleeps with closed eyes on the ocean of milk.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: this is teaching by comparison of Brahman, who is beyond compare",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Kena 4.4 (bhashya/kena-upanishad.txt, ## 4.1.4)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Sri Aurobindo: the divine touches come like lightning or a briefly lifted eyelid, and by repetition fix the gaze upward",
+      "type": "commentary",
+      "source": "Sri Aurobindo, Kena and Other Upanishads (CWSA 18), Kena commentary, chapter XIV: https://sriaurobindoashram.org/sriaurobindo/downloadpdf.php?id=33",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: Hari lights up lightning, sun and the rest, and closing his eyes lies on the ocean of milk",
+      "type": "commentary",
+      "source": "Madhva's Talavakāra-bhāṣya, on 4.4 and the Brahmapāra verses “vyadyotayad vidyudādīn …” (bhashya/kena-upanishad.txt, ## 4.1.1, Setutila edition)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "4.5": [
+   {
+    "hi": "बाहरकी उपमा बिजली थी; भीतरकी उपमा अपना मन है। मन ब्रह्मतक “मानो” जाता है। यह “मानो” जरूरी है, क्योंकि पहले कहा जा चुका है कि मन वहाँ नहीं पहुँचता। फिर भी बार-बार याद करना बेकार नहीं। शंकराचार्यके अनुसार हर विचार और स्मृतिके साथ ब्रह्म झलकता है; और जो उसे सीधे नहीं समझ पाते, उनके लिये यह सहारा दिया गया है। मध्वाचार्यके अनुसार मन उसतक पूरा कभी नहीं जाता; ब्रह्म वे भगवान् हैं, जिनकी शक्तिसे मन याद करता है।",
+    "en": "Outside us the likeness was lightning; within us it is our own mind. The mind goes to Brahman “as it were”. The words matter, for we were told earlier that the mind does not reach there. Still, remembering again and again is not wasted. For Śaṅkara, Brahman shines out along with every thought and memory, and this help is given to those who cannot grasp it directly. For Madhva the mind never fully arrives; Brahman is the Lord by whom the mind is able to remember.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: Brahman is manifested together with the mind's cognitions such as resolve and memory, as if made an object; it is taught so because the slow-minded cannot grasp Brahman without adjuncts",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Kena 4.5 (bhashya/kena-upanishad.txt, ## 4.1.5)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: the mind goes as it were but nowhere goes fully; he by whom it remembers, called Aniruddha, is Brahman",
+      "type": "commentary",
+      "source": "Madhva's Talavakāra-bhāṣya, its quotation of the Brahmapāra, “samyaṅ na gacchati kvāpi …” (bhashya/kena-upanishad.txt, ## 4.1.1, Setutila edition)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The mind does not go there",
+      "type": "scripture",
+      "source": "kena-upanishad 1.3",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "4.6": [
+   {
+    "hi": "अबतक ब्रह्म वह था जिसे पकड़ा नहीं जा सकता; अब उसका एक नाम मिलता है, और उस नाममें चाह है। शंकराचार्यके अनुसार वह हर प्राणीका भीतरी आत्मा है, इसलिये सबके भजने योग्य है। रंगरामानुज मुनि “वन” का अर्थ “चाहने योग्य” करते हैं। मध्वाचार्य इसमें दो बातें पढ़ते हैं: विष्णु सबमें फैले हैं, और चाहने योग्य हैं। श्रीअरविन्द इसे ब्रह्मका आनन्द कहते हैं। फल भी वैसा ही है: जो सबके प्रियको जान लेता है, उसकी ओर सब अपने-आप खिंचते हैं।",
+    "en": "So far Brahman was what cannot be grasped; now it is given a name, and the name speaks of longing. It is the inmost Self of every creature, says Śaṅkara, and so all should adore it. For Raṅgarāmānuja vana means what is worth desiring. Madhva reads two things in it: Viṣṇu is spread through all, and is worthy of longing. Sri Aurobindo calls it the delight of Brahman. The fruit is of the same kind: whoever knows the one dear to all finds all drawn towards him.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: it is called Tadvana because, being the inner Self of all living beings, it is to be adored; beings pray to one who worships it so, as they do to Brahman",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Kena 4.6 (bhashya/kena-upanishad.txt, ## 4.1.6)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Raṅgarāmānuja: Brahman is named vana because it is desirable (vananīya); whoever meditates on it so is desired by all",
+      "type": "commentary",
+      "source": "Raṅgarāmānuja's bhāṣya on Kena 4.6, in K.C. Varadachari's English translation (Dr. KCV Works, vol. 8, Kenopaniṣad Bhāṣya): https://drkcv.org/Books/kcv8chap_20.htm",
+      "check": "corrected",
+      "was": "the view was taken from a blog's notes of a talk, and said vana means desired by all"
+     },
+     {
+      "fact": "Madhva: Viṣṇu is named tad vana because he is pervading (tata) and to be longed for (vananīya)",
+      "type": "commentary",
+      "source": "Madhva's Talavakāra-bhāṣya, its quotation of the Brahmapāra, “sa viṣṇus tad vanaṃ nāma tatatvād vananīyataḥ” (bhashya/kena-upanishad.txt, ## 4.1.1, Setutila edition)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Sri Aurobindo: Tadvana is “That Delight”, the Ānanda of Brahman, and its knower becomes a centre of it to whom creatures are drawn",
+      "type": "commentary",
+      "source": "Sri Aurobindo, Kena and Other Upanishads (CWSA 18), Kena commentary, chapter XIV: https://sriaurobindoashram.org/sriaurobindo/downloadpdf.php?id=33",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "4.7": [
+   {
+    "hi": "सब सुन लेनेके बाद शिष्य कहता है: अब रहस्य बताइये। हमें भी लगता है कि असली बात कहीं आगे छिपी होगी। गुरु कहते हैं: वह तो कह दी। शंकराचार्यके अनुसार शिष्य पूछ रहा है कि इस ज्ञानको पूरा होनेके लिये किसी और सहारेकी जरूरत है या नहीं, और उत्तर है: नहीं, अमरताके लिये यही पूरा है। मध्वाचार्यके अनुसार प्रश्न विद्याके आधारोंका भी है; विद्या कही जा चुकी, उसके आधार अगले मन्त्रमें हैं।",
+    "en": "Having heard it all, the disciple says: now tell me the secret. We too suspect that the real thing is hidden somewhere further on. It has been told, says the teacher. For Śaṅkara the disciple wants to know whether this knowledge needs any further help to be complete, and the answer is no: for immortality it is enough. For Madhva the question also asks for the supports of the knowledge; the knowledge itself has been told, and its supports come in the next verse.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the disciple asks whether the upaniṣad told needs any other auxiliary means; the teacher affirms that just this much, needing nothing else, is told for immortality",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Kena 4.7 (bhashya/kena-upanishad.txt, ## 4.1.7)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: asked to tell the upaniṣad with its foundation and abode, the teacher says its nature has been fully told; then austerity, restraint and action are given as its foundation",
+      "type": "commentary",
+      "source": "Madhva's Talavakāra-bhāṣya, prose on 4.7–4.8 (bhashya/kena-upanishad.txt, ## 4.1.1, Setutila edition)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "4.8": [
+   {
+    "hi": "कही हुई बात हर मनमें क्यों नहीं टिकती? क्योंकि ज्ञानको खड़े होनेके लिये पैर चाहिये। तप यानी शरीर, इन्द्रिय और मनको एकाग्र रखना; दम यानी उन्हें शान्त करना; कर्म यानी अग्निहोत्र जैसे विहित काम। शंकराचार्यके अनुसार इनसे मन निर्मल होता है, तब सुनी हुई बात समझमें आती है। सत्यको अलगसे घर कहा, क्योंकि छल-कपटवाले मनमें विद्या नहीं बसती; वे वह वचन याद करते हैं कि तराजूपर हजार अश्वमेध यज्ञोंसे सत्य भारी निकला। मध्वाचार्य यहाँ “सत्य” का अर्थ मीमांसा करते हैं, यानी वह विचार जिससे सचका निर्णय हो।",
+    "en": "Why does the same teaching not stay in every mind? Because knowledge needs feet to stand on. Austerity is keeping body, senses and mind collected; restraint is quieting them; karma is enjoined work such as the daily fire offering. These make the mind clean, says Śaṅkara, and then what was heard is understood. Truth is named separately as the home, since knowledge does not settle in a crooked mind; he recalls the saying that truth outweighed a thousand horse sacrifices on the scales. Madhva takes “truth” here as mīmāṃsā, the inquiry by which what is true is decided.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: tapas is the composure of body, senses and mind, dama their quieting, karma the agnihotra and the like; by these the mind is purified and knowledge arises",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Kena 4.8 (bhashya/kena-upanishad.txt, ## 4.1.8)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: truth is freedom from deceit and crookedness in speech, mind and body; knowledge rests in those without guile",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Kena 4.8 (bhashya/kena-upanishad.txt, ## 4.1.8)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Truth weighed in the scales is heavier than a thousand aśvamedhas",
+      "type": "scripture",
+      "source": "mahabharata 1.74.103 12.162.26 and 13.75.29; quoted in Śaṅkara's bhāṣya on Kena 4.8 (bhashya/kena-upanishad.txt, ## 4.1.8)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: satya here is mīmāṃsā, by which it is clearly determined what is true",
+      "type": "commentary",
+      "source": "Madhva's Talavakāra-bhāṣya, prose on 4.8, quoting the Śabdanirṇaya (bhashya/kena-upanishad.txt, ## 4.1.1, Setutila edition)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "4.9": [
+   {
+    "hi": "उपनिषद् “किसके चलानेसे?” पूछकर शुरू हुई थी; अन्तमें वह कहती है कि जाननेवाला कहाँ पहुँचता है। यहाँ पाप केवल बुरे काम नहीं। शंकराचार्यके अनुसार वह संसारका बीज है: अज्ञान, उससे चाह, और चाहसे कर्म। बीज ही न रहे तो लौटना नहीं होता। रंगरामानुज मुनिके अनुसार यह लोक भगवान्‌का वैकुण्ठ है, जो समयकी सीमासे परे है; मध्वाचार्यके अनुसार जाननेवाला विष्णुमें प्रतिष्ठित होता है। जो मन पहले मन्त्रमें इधर-उधर दौड़ रहा था, उसकी खोज यहाँ ठहर जाती है।",
+    "en": "The Upaniṣad began by asking “by whom?”; it ends by saying where the one who knows arrives. Sin here is more than bad deeds. For Śaṅkara it is the seed of worldly existence: ignorance, the desire that comes of it, and the action that comes of desire. Once the seed is gone, there is no coming back. For Raṅgarāmānuja this world is Vaikuṇṭha, the Lord's own, beyond the limits of time; for Madhva, the knower is established in Viṣṇu. The search that began with a mind running to its objects comes to rest here.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: sin is the seed of saṃsāra, made of ignorance, desire and action; shaking it off, one does not return to saṃsāra",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Kena 4.9 (bhashya/kena-upanishad.txt, ## 4.1.9)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Raṅgarāmānuja: the svarga world here is the world of the Lord, Vaikuṇṭha, beyond the limits of time, as the words “endless” and “highest” show",
+      "type": "commentary",
+      "source": "Raṅgarāmānuja's bhāṣya on Kena 4.9, in K.C. Varadachari's English translation (Dr. KCV Works, vol. 8, Kenopaniṣad Bhāṣya): https://drkcv.org/Books/kcv8chap_20.htm",
+      "check": "corrected",
+      "was": "the view was taken from a blog's notes of a talk, and added eternal service of Nārāyaṇa, which his bhāṣya on this verse does not say"
+     },
+     {
+      "fact": "Madhva: whoever knows all this so is established in Viṣṇu",
+      "type": "commentary",
+      "source": "Madhva's Talavakāra-bhāṣya, its quotation of the Brahmapāra, “vedaitām evam akhilaṃ yo viṣṇau pratitiṣṭhati” (bhashya/kena-upanishad.txt, ## 4.1.1, Setutila edition)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The Upaniṣad opens by asking by whom the mind is sent to its objects",
+      "type": "scripture",
+      "source": "kena-upanishad 1.1",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ]
+ },
+ "skip": {
+  "1.7": "the ear, said with the eye: opened at 1.6",
+  "3.5": "Agni's answer about his power, opened at 3.4",
+  "3.8": "part of Vāyu's turn (3.7–3.10), opened at 3.7",
+  "3.9": "part of Vāyu's turn (3.7–3.10), opened at 3.7",
+  "3.10": "part of Vāyu's turn (3.7–3.10), opened at 3.7; the blade of grass is opened at 3.6",
+  "1.iti": "closing words of the section",
+  "2.iti": "closing words of the section",
+  "3.iti": "closing words of the section",
+  "4.iti": "closing words of the section"
+ },
+ "checked": true
+}

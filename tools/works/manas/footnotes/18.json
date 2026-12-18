@@ -1,0 +1,1426 @@
+{
+ "notes": {
+  "uttar.92.cau4": [
+   {
+    "key": "shesha_earth"
+   }
+  ],
+  "uttar.93.cau2": [
+   {
+    "hi": "लंकाके युद्धमें श्रीरामजीने मेघनादके नागपाशमें खुदको बँधने दिया था, और गरुड़जीने आकर वे साँप खा लिये थे। तब गरुड़जीको सन्देह हुआ कि जो खुद बँध गया वह ब्रह्म कैसे हो सकता है (उत्तरकाण्ड, दोहा ५८)।",
+    "en": "In the war at Laṅkā Śrī Rāma let Meghanāda bind him in a noose of serpents, and Garuḍa came and devoured them. Garuḍa then began to doubt: how could one who had been bound be Brahman (Uttarakāṇḍa, dohā 58)?",
+    "facts": [
+     {
+      "fact": "Śrī Rāma let himself be bound in Meghanāda's serpent noose",
+      "type": "scripture",
+      "source": "manas lanka.73.cau6-lanka.73.cau7",
+      "check": null
+     },
+     {
+      "fact": "Garuḍa devoured the serpents",
+      "type": "scripture",
+      "source": "manas lanka.74.do74क",
+      "check": null
+     },
+     {
+      "fact": "Garuḍa then doubted that Rāma was Brahman",
+      "type": "scripture",
+      "source": "manas uttar.58.cau2-uttar.58.do58",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "uttar.93.cau4": [
+   {
+    "hi": "साँपका विष उतारनेवाले मन्त्र-वैद्यको गारुड़ी कहते हैं; यह नाम साँपोंके शत्रु गरुड़से ही बना है। यहाँ मजेकी बात यह है कि खुद गरुड़को संशयके साँपने डस लिया, और उन्हें भी गारुड़ीकी जरूरत पड़ी।",
+    "en": "A healer who draws out snake poison with charms is called a gāruḍī, a word made from the name of Garuḍa, the enemy of snakes. Here the snake of doubt has bitten Garuḍa himself, and even he needs a gāruḍī.",
+    "facts": [
+     {
+      "fact": "gāruḍa: relating to Garuḍa; a charm against snake poison",
+      "type": "language",
+      "source": "Monier-Williams and Apte, gAruqa",
+      "check": null
+     },
+     {
+      "fact": "The snake of doubt had bitten Garuḍa",
+      "type": "scripture",
+      "source": "manas uttar.93.cau3",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "uttar.94.cau3": [
+   {
+    "hi": "ब्रह्माजीका एक दिन बीतनेपर तीनों लोकोंका प्रलय होता है। महाप्रलय इससे बड़ा है: ब्रह्माजीकी पूरी आयु बीतनेपर सारा ब्रह्माण्ड ही अपने कारणमें लीन हो जाता है। गरुड़जी पूछते हैं कि तब भी यह कौआ कैसे बचा रहता है।",
+    "en": "When a day of Brahmā ends, the three worlds are dissolved. The great dissolution is larger: when Brahmā's whole life is over, the universe itself sinks back into its cause. Garuḍa asks how a crow can outlast even that.",
+    "facts": [
+     {
+      "fact": "At the end of a kalpa, Brahmā's day, the three worlds are dissolved",
+      "type": "scripture",
+      "source": "bhagavata-purana 12.4.2-12.4.4",
+      "check": null
+     },
+     {
+      "fact": "At the end of Brahmā's life the universe itself is dissolved into primal nature",
+      "type": "scripture",
+      "source": "bhagavata-purana 12.4.5-12.4.6",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "uttar.96.do96ख": [
+   {
+    "key": "kalpa"
+   }
+  ],
+  "uttar.97.do97ख": [
+   {
+    "hi": "आगेके दोहोंमें कलियुगकी बिगड़ी हुई दशाका वर्णन है, नियमोंका नहीं। ऐसा ही वर्णन भागवतमें भी है। इसमें ब्राह्मण, राजा, संन्यासी, गृहस्थ, गुरु और शिष्य, कोई नहीं छूटता: सबने अपना-अपना धर्म छोड़ दिया है।",
+    "en": "The dohās that follow describe how things go wrong in the Kali age; they do not lay down rules. The Bhāgavata has a like description. No one is spared, Brahmin, king, ascetic, householder, guru or disciple: all have left their own dharma.",
+    "facts": [
+     {
+      "fact": "The Bhāgavata describes the decline of people and conduct in the Kali age",
+      "type": "scripture",
+      "source": "bhagavata-purana 12.2.1-12.2.2, 12.3.31-12.3.34",
+      "check": null
+     },
+     {
+      "fact": "Brahmins, kings, ascetics, householders, gurus and disciples are all named here",
+      "type": "scripture",
+      "source": "manas uttar.98.cau1-uttar.101.cau1",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "uttar.99.cau3": [
+   {
+    "hi": "गहने और शृंगार सुहागकी, यानी पतिके जीवित होनेकी, निशानी माने जाते थे, और पुरानी रीतिमें विधवा इन्हें छोड़ देती थी। यहाँ दोनों बातें उलट गयी हैं। कवि उस समयकी मर्यादाका टूटना दिखा रहे हैं।",
+    "en": "Ornaments and adornment were the sign of a wife whose husband was living, and by the old custom a widow gave them up. Here both are turned round: the poet is showing the customs of his time breaking down.",
+    "facts": [
+     {
+      "fact": "The smṛti tells a widow to give up ornaments, flowers, perfumes and dyed clothes",
+      "type": "history",
+      "source": "P. V. Kane, History of Dharmaśāstra II.1 ch. 12, Vṛddha-Hārīta XI.205-210: https://vishvasa.github.io/kalpAntaram/dharmaH/nibandhaH/en/kANe/history/v2p1/12_Duties_of_Widows",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "uttar.100.cau1": [
+   {
+    "hi": "अभेदवादी कहते हैं कि जीव और ब्रह्म एक ही हैं। यह उपनिषदोंकी ऊँची बात है, और यहाँ दोष उस बातका नहीं है। दोष उन लोगोंका है जो मुँहसे यह कहते हैं और मनसे पराई स्त्री, छल और ममतामें डूबे हैं।",
+    "en": "Those who preach non-duality say that the soul and Brahman are one. That is a high teaching of the Upaniṣads, and it is not what is blamed here. The blame is for those who have it on their lips while living in lust, deceit and possessiveness.",
+    "facts": [
+     {
+      "fact": "The Upaniṣad teaches: you are that",
+      "type": "scripture",
+      "source": "chandogya-upanishad 6.8.7",
+      "check": null
+     },
+     {
+      "fact": "The verse names the lustful, deceitful and possessive as the ones who preach non-duality",
+      "type": "scripture",
+      "source": "manas uttar.100.cau1",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "uttar.100.cau3": [
+   {
+    "hi": "संन्यास वैराग्यसे लिया जाता है; यहाँ लोग पत्नी या धन चले जानेपर उसे ले लेते हैं, यही दोष है। ये जातियाँ उस समयकी गिनतीके अनुसार कही गयी हैं। इसी मानसमें श्रीरामजी निषादराजको गले लगाते हैं और शबरीसे कहते हैं कि वे केवल भक्तिका नाता मानते हैं।",
+    "en": "Renunciation should come from dispassion; here people take it up because a wife or their wealth is gone, and that is the fault. The castes are ranked as that age ranked them. In this same Mānas Śrī Rāma embraces the Niṣāda chief, and tells Śabarī that he acknowledges no bond but devotion.",
+    "facts": [
+     {
+      "fact": "They become sannyāsīs when the wife dies or the wealth is lost",
+      "type": "scripture",
+      "source": "manas uttar.100.cau3",
+      "check": null
+     },
+     {
+      "fact": "Śrī Rāma embraced the Niṣāda chief",
+      "type": "scripture",
+      "source": "manas ayodhya.241.do241",
+      "check": null
+     },
+     {
+      "fact": "He tells Śabarī that the one bond he acknowledges is devotion",
+      "type": "scripture",
+      "source": "manas aranya.35.cau2-aranya.35.cau3",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "uttar.101.do101ख": [
+   {
+    "hi": "गीताके अनुसार जो तप नासमझीके हठसे, खुदको सताकर या दूसरेका बुरा करनेके लिये किया जाय, वह तामसी है। काम वही रहता है, पर भाव बिगड़ जाता है, इसलिये उसका अच्छा फल नहीं मिलता।",
+    "en": "The Gītā calls austerity tāmasa when it is done out of a deluded notion, by torturing oneself or to ruin someone else. The act looks the same, but the spirit has gone bad, and so it brings no good fruit.",
+    "facts": [
+     {
+      "fact": "Austerity done from delusion, by self-torment or to ruin another is tāmasa",
+      "type": "scripture",
+      "source": "bhagavad-gita 17.19",
+      "check": null
+     },
+     {
+      "fact": "Sacrifice and gifts too are of three kinds",
+      "type": "scripture",
+      "source": "bhagavad-gita 17.11-17.13, 17.20-17.22",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "uttar.102.do102ख": [
+   {
+    "hi": "सत्ययुगका ही दूसरा नाम कृतयुग है। चारों युग इसी क्रमसे आते हैं: सत्ययुग, त्रेता, द्वापर और कलियुग। भागवत भी यही कहता है कि ध्यान, यज्ञ और पूजासे पहलेके युगोंमें जो मिलता था, कलियुगमें वह हरिनामसे मिलता है।",
+    "en": "Kṛta is another name for the Satya age. The four ages follow in this order: Satya, Tretā, Dvāpara and Kali. The Bhāgavata says the same: what meditation, sacrifice and worship won in the earlier ages, the name of Hari gives in the Kali age.",
+    "facts": [
+     {
+      "fact": "What meditation gave in Kṛta, sacrifice in Tretā and worship in Dvāpara, the name of Hari gives in Kali",
+      "type": "scripture",
+      "source": "bhagavata-purana 12.3.52",
+      "check": null
+     },
+     {
+      "fact": "Kṛtayuga is the Satya age (Gita Press renders कृत as सत्ययुग)",
+      "type": "language",
+      "source": "bhagavata-purana 12.3.52 (Hindi)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "uttar.103.cau4": [
+   {
+    "hi": "भागवतमें भी कलियुगका यही गुण बताया गया है: अच्छे कामका संकल्प करते ही फल मिलता है, पर पापका फल उसे कर डालनेपर ही लगता है। इसीलिये राजा परीक्षित्‌ने कलियुगसे बैर नहीं किया।",
+    "en": "The Bhāgavata names the same merit of the Kali age: a good deed bears fruit as soon as it is resolved on, but a sin only once it is done. That is why King Parīkṣit did not hate the Kali age.",
+    "facts": [
+     {
+      "fact": "In Kali good actions bear fruit when intended, sins only when committed; so Parīkṣit did not hate Kali",
+      "type": "scripture",
+      "source": "bhagavata-purana 1.18.7",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "uttar.103.do103ख": [
+   {
+    "hi": "धर्मको चार पैरोंवाला माना गया है: सत्य, दया, तप और दान। सत्ययुगमें चारों पूरे रहते हैं और हर युगमें घटते जाते हैं। मनुस्मृति भी कहती है कि कलियुगमें दान ही मुख्य है।",
+    "en": "Dharma is pictured as standing on four feet: truth, compassion, austerity and giving. In the Satya age all four are whole, and they weaken age by age. The Manusmṛti too says that in the Kali age giving is the chief dharma.",
+    "facts": [
+     {
+      "fact": "The four feet are truth, compassion, austerity and giving (so the Hindi; abhaya-dāna, protection, in the English)",
+      "type": "scripture",
+      "source": "bhagavata-purana 12.3.18",
+      "check": null
+     },
+     {
+      "fact": "They lessen through the ages",
+      "type": "scripture",
+      "source": "bhagavata-purana 12.3.20-12.3.24",
+      "check": null
+     },
+     {
+      "fact": "In the Kali age giving alone is the chief dharma",
+      "type": "scripture",
+      "source": "Manusmṛti 1.86: https://www.wisdomlib.org/hinduism/book/manusmriti-with-the-commentary-of-medhatithi/d/doc145529.html",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "uttar.104.cau1": [
+   {
+    "hi": "युग केवल बाहर नहीं बदलते, मनके भीतर भी रोज आते-जाते हैं। जब मन शान्त और निर्मल हो, तब भीतर सत्ययुग है; जब उसमें झगड़ा और आलस्य भर जाय, तब कलियुग।",
+    "en": "The ages do not change only in the world outside; they come and go within the mind every day. When the mind is calm and clear, it is the Satya age within; when strife and dullness fill it, it is the Kali age.",
+    "facts": [
+     {
+      "fact": "The guṇas wax and wane in all beings; a mind ruled by sattva is to be known as the Kṛta age, and one full of deceit, sloth and strife as Kali",
+      "type": "scripture",
+      "source": "bhagavata-purana 12.3.26-12.3.30",
+      "check": null
+     },
+     {
+      "fact": "The dharmas of all the ages arise in every heart daily",
+      "type": "scripture",
+      "source": "manas uttar.104.cau1",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "uttar.104.cau2": [
+   {
+    "key": "three-gunas"
+   }
+  ],
+  "uttar.105.cau1": [
+   {
+    "hi": "उज्जैन शिवजीकी नगरी है। यहाँ महाकाल विराजते हैं, जो शिवजीके बारह ज्योतिर्लिंगोंमेंसे एक हैं।",
+    "en": "Ujjain is a city of Śiva. Mahākāla, one of his twelve jyotirliṅgas, the liṅgas of light, stands there.",
+    "facts": [
+     {
+      "fact": "Mahākāla in Ujjayinī is one of the twelve jyotirliṅgas",
+      "type": "scripture",
+      "source": "shiva-purana 4.1.21, 3.42.2-3.42.4",
+      "check": null
+     },
+     {
+      "fact": "Śiva stayed there as Mahākāla to protect his devotees",
+      "type": "scripture",
+      "source": "shiva-purana 4.16.46-4.16.49",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "uttar.106.cau2": [
+   {
+    "hi": "मानसमें शिवजी श्रीरामजीका नाम जपते हैं और श्रीरामजी शिवजीकी पूजा करते हैं। श्रीरामजी खुद कहते हैं कि जो एकका भक्त होकर दूसरेसे बैर रखे, वह नरकमें जाता है (लंकाकाण्ड, दोहा २)। गुरुजी यही समझा रहे हैं।",
+    "en": "In the Mānas Śiva repeats Śrī Rāma's name, and Śrī Rāma worships Śiva. Śrī Rāma himself says that anyone devoted to one of them and hostile to the other goes to hell (Laṅkākāṇḍa, dohā 2). This is what the guru is trying to teach.",
+    "facts": [
+     {
+      "fact": "Śrī Rāma installed and worshipped the liṅga and said no one is as dear to him as Śiva",
+      "type": "scripture",
+      "source": "manas lanka.2.cau3",
+      "check": null
+     },
+     {
+      "fact": "Those dear to one and hostile to the other dwell in hell for an aeon",
+      "type": "scripture",
+      "source": "manas lanka.2.do2",
+      "check": null
+     },
+     {
+      "fact": "Śiva repeats the name of Rāma day and night",
+      "type": "scripture",
+      "source": "manas bal.108.cau4",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "uttar.106.cau3": [
+   {
+    "hi": "पुरानी कहावत है कि साँपको दूध पिलाओ तो उसका जहर ही बढ़ता है। दूध अच्छी चीज है, पर साँपमें जाकर विष बनती है; वैसे ही विद्या पाकर इनका घमण्ड ही बढ़ा।",
+    "en": "There is an old saying that milk given to a snake only adds to its poison. Milk is good, but in the snake it turns to venom; in the same way, learning only fed his pride.",
+    "facts": [
+     {
+      "fact": "Giving milk to snakes only increases their venom",
+      "type": "tradition",
+      "source": "Pañcatantra 1.420: https://de.wisdomlib.org/hinduism/book/panchatantra-sanskrit/d/doc277584.html",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "uttar.106.cau5": [
+   {
+    "hi": "पुराने समयमें मानते थे कि बादल धुएँसे बनता है। इसलिये आगका ही बच्चा धुआँ ऊपर जाकर बादल बनता है और पानी बरसाकर अपनी माँ, आगको बुझा देता है।",
+    "en": "It was an old belief that clouds are made from smoke. So smoke, the child of fire, rises, becomes a cloud, and then rains down and puts out the very fire that gave it birth.",
+    "facts": [
+     {
+      "fact": "Kālidāsa calls a cloud a mixture of smoke, light, water and wind",
+      "type": "tradition",
+      "source": "Meghadūta, the verse dhūmajyotiḥsalilamarutām: https://gurukul-yu2.pages.dev/text/meghaduta",
+      "check": null
+     },
+     {
+      "fact": "Smoke born of fire becomes a cloud and puts the fire out",
+      "type": "scripture",
+      "source": "manas uttar.106.cau5",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "uttar.107.cau3": [
+   {
+    "key": "raurava"
+   }
+  ],
+  "uttar.108.cau1": [
+   {
+    "hi": "आकाश सब जगह है और सबको जगह देता है, पर कोई चीज उसे मैला नहीं करती। शिवजीको चेतनाका आकाश कहनेका भाव यही है: वे सबमें हैं, फिर भी सबसे अछूते।",
+    "en": "Space is everywhere and makes room for everything, yet nothing soils it. This is the sense of calling Śiva the sky of consciousness: he is in all things and touched by none.",
+    "facts": [
+     {
+      "fact": "As all-pervading space is not tainted, so the Self present everywhere is not tainted",
+      "type": "scripture",
+      "source": "bhagavad-gita 13.33",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "uttar.108.cau2": [
+   {
+    "key": "turiya"
+   }
+  ],
+  "uttar.108.cau3": [
+   {
+    "key": "shiva-ganga"
+   }
+  ],
+  "uttar.108.cau4": [
+   {
+    "key": "nilakantha"
+   }
+  ],
+  "uttar.108.cau5": [
+   {
+    "key": "three-afflictions"
+   }
+  ],
+  "uttar.108.cau6": [
+   {
+    "key": "tripura"
+   },
+   {
+    "key": "kama-burned"
+   }
+  ],
+  "uttar.110.cau7": [
+   {
+    "key": "eshana"
+   }
+  ],
+  "uttar.110.cau8": [
+   {
+    "key": "nirguna-saguna"
+   }
+  ],
+  "uttar.110.do110ख": [
+   {
+    "hi": "लोमश मुनि अपनी बहुत लम्बी आयुके लिये प्रसिद्ध हैं। स्कन्दपुराणके अनुसार शिवजीके वरसे एक कल्प बीतनेपर उनका एक रोम गिरता है, और सब रोम गिरनेपर ही उनकी मृत्यु होगी। मेरु देवताओंका सोनेका पर्वत है।",
+    "en": "The sage Lomaśa is famous for his immense age. In the Skanda Purāṇa, by a boon of Śiva, he loses one hair of his body with each kalpa that passes, and he will die only when all of them have fallen. Meru is the golden mountain of the gods.",
+    "facts": [
+     {
+      "fact": "One hair falls from Lomaśa's body each kalpa, by a boon of Śiva, and he dies when all are gone",
+      "type": "scripture",
+      "source": "Skanda Purāṇa, Kaumārikā-khaṇḍa 12.27, 12.46-47: https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc365998.html",
+      "check": null
+     },
+     {
+      "fact": "Meru has golden peaks and gods and gandharvas live on it",
+      "type": "scripture",
+      "source": "mahabharata 1.17.6",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "uttar.111.cau3": [
+   {
+    "hi": "उपनिषद्‌का प्रसिद्ध वचन है: तत्त्वमसि, यानी वह तू ही है। लहर पानीसे अलग दिखती है, पर है पानी ही; ज्ञानमार्गमें जीव और ब्रह्म भी ऐसे ही एक हैं। भुशुण्डिजीका मन इस बातपर नहीं, श्रीरामजीके दर्शनपर लगा है।",
+    "en": "This is the famous saying of the Upaniṣad, tat tvam asi: you are that. A wave looks separate from the water, but it is only water; on the path of knowledge the soul and Brahman are one in the same way. Bhuśuṇḍi's heart, though, is set on seeing Śrī Rāma.",
+    "facts": [
+     {
+      "fact": "You are that, Śvetaketu",
+      "type": "scripture",
+      "source": "chandogya-upanishad 6.8.7",
+      "check": null
+     },
+     {
+      "fact": "Bhuśuṇḍi wants to see Śrī Rāma with his own eyes before hearing of the attributeless",
+      "type": "scripture",
+      "source": "manas uttar.111.cau5-uttar.111.cau6",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "uttar.111.cau8": [
+   {
+    "hi": "चन्दन अपनी ठंडकके लिये जाना जाता है। ऐसी ठंडी लकड़ी भी बहुत रगड़नेपर आग पकड़ लेती है, तो शान्त ज्ञानीको भी कोई हदसे ज्यादा छेड़े तो गुस्सा आ सकता है।",
+    "en": "Sandalwood is known for its coolness. If even so cool a wood takes fire when rubbed too long, then a calm and wise man too may grow angry when he is provoked beyond measure.",
+    "facts": [
+     {
+      "fact": "Sandal is proverbially cool",
+      "type": "tradition",
+      "source": "Mahāsubhāṣitasaṃgraha 8029: https://www.wisdomlib.org/sanskrit/quote/mss/subhashita-8029",
+      "check": null
+     },
+     {
+      "fact": "Anger arises even in the wise under too much disrespect, as fire from sandal",
+      "type": "scripture",
+      "source": "manas uttar.111.cau8",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "uttar.111.do111ख": [
+   {
+    "hi": "गुस्सा किसी दूसरेपर ही आता है। जो सचमुच सबको एक देखे, उसे गुस्सा किसपर आयेगा? मुनि एकताका उपदेश दे रहे थे और गुस्सा भी कर रहे थे, इसीसे भुशुण्डिजीको लगा कि देहमें बँधा जीव ईश्वरके बराबर नहीं हो सकता।",
+    "en": "Anger needs someone else to be angry with; one who truly saw all as one would have no one. The sage was teaching oneness and was angry as he taught it. So Bhuśuṇḍi concluded that a soul bound in a body cannot be the equal of God.",
+    "facts": [
+     {
+      "fact": "Fear arises only from a second",
+      "type": "scripture",
+      "source": "brihadaranyaka-upanishad 1.4.2",
+      "check": null
+     },
+     {
+      "fact": "The sage expounded knowledge in anger while Bhuśuṇḍi reasoned in his mind",
+      "type": "scripture",
+      "source": "manas uttar.111.do111क-uttar.111.do111ख",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "uttar.112.cau1": [
+   {
+    "key": "paras"
+   }
+  ],
+  "uttar.112.cau8": [
+   {
+    "hi": "मूलका शब्द है पच्छी चंडाला, यानी कौआ। नीतिके पुराने श्लोकमें कौएको पक्षियोंका चण्डाल कहा गया है। आगे यही नीचा समझा गया शरीर उन्हें सबसे प्यारा हुआ, क्योंकि इसीमें उन्हें श्रीरामजीके दर्शन मिले।",
+    "en": "The words are pacchī caṇḍālā, the outcaste among birds: the crow, which an old verse of maxims calls by that name. Yet this body, thought so low, became the dearest of all to him, for in it he had the sight of Śrī Rāma.",
+    "facts": [
+     {
+      "fact": "Among birds the crow is called a caṇḍāla",
+      "type": "tradition",
+      "source": "Cāṇakya Nīti 6.2: https://vedapath.app/en/chanakya-niti/adhyaya-6-self-discipline/2",
+      "check": null
+     },
+     {
+      "fact": "He became a crow at once",
+      "type": "scripture",
+      "source": "manas uttar.112.do112क",
+      "check": null
+     },
+     {
+      "fact": "This body is dear to him because in it he had the Lord's sight",
+      "type": "scripture",
+      "source": "manas uttar.114.do114क",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "uttar.113.cau4": [
+   {
+    "hi": "यह ध्यान इसी काण्डके दोहा ७५ से ७७ में है: दशरथजीके आँगनमें खेलते बालक श्रीराम, जिनके साथ भुशुण्डिजी छोटे कौएका रूप लेकर घूमते हैं।",
+    "en": "That meditation is given in this same kāṇḍa, dohās 75 to 77: the child Śrī Rāma at play in Daśaratha's courtyard, with Bhuśuṇḍi following him about in the form of a small crow.",
+    "facts": [
+     {
+      "fact": "Bhuśuṇḍi's chosen deity is Rāma as a child; he stays with him as a small crow",
+      "type": "scripture",
+      "source": "manas uttar.75.cau3-uttar.75.do75क",
+      "check": null
+     },
+     {
+      "fact": "The child Rāma in the palace courtyard is described",
+      "type": "scripture",
+      "source": "manas uttar.76.cau1-uttar.77.cau4",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "uttar.113.cau6": [
+   {
+    "hi": "रामचरितमानसको पहले शिवजीने रचा था। बालकाण्ड (दोहा ३०) कहता है कि उन्होंने उसे काकभुशुण्डिजीको दिया। यहाँ पता चलता है कि वह उन्हें लोमश मुनिके हाथसे मिला, जिन्होंने उसे शिवजीकी कृपासे पाया था।",
+    "en": "The Rāmacaritamānasa was first composed by Śiva, and the Bālakāṇḍa (dohā 30) says that he gave it to Kākabhuśuṇḍi. Here we learn how it reached him: through the sage Lomaśa, who had received it by Śiva's grace.",
+    "facts": [
+     {
+      "fact": "Śiva composed the story and gave it to Kākabhuśuṇḍi",
+      "type": "scripture",
+      "source": "manas bal.30.cau2",
+      "check": null
+     },
+     {
+      "fact": "Lomaśa received it by Śiva's grace and told it to Bhuśuṇḍi",
+      "type": "scripture",
+      "source": "manas uttar.113.cau5-uttar.113.cau6",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "uttar.114.cau5": [
+   {
+    "key": "kalpa"
+   }
+  ],
+  "uttar.115.cau1": [
+   {
+    "hi": "आक (मदार) की टहनी तोड़नेपर दूध-जैसा सफेद रस निकलता है, पर वह जहरीला होता है। देखनेमें दूध है, पीनेका नहीं। घरकी कामधेनु भक्ति है, जो बिना ऐसी भटकनके सब कुछ दे देती है।",
+    "en": "When a twig of the āka, the milkweed, is broken, a white sap like milk comes out, but it is poisonous: milk to look at, not to drink. The wish-fulfilling cow at home is devotion, which gives everything without such a search.",
+    "facts": [
+     {
+      "fact": "The āka or madār has a milky latex which is poisonous",
+      "type": "history",
+      "source": "https://en.wikipedia.org/wiki/Calotropis_gigantea",
+      "check": null
+     },
+     {
+      "fact": "Leaving devotion to toil for knowledge alone is leaving the cow at home to look for āka",
+      "type": "scripture",
+      "source": "manas uttar.115.cau1",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "uttar.115.cau8": [
+   {
+    "hi": "यह सारी उपमा शब्दोंके लिंगपर टिकी है। भाषामें ज्ञान, वैराग्य, योग और विज्ञान पुंल्लिंग हैं, माया और भक्ति स्त्रीलिंग। यहाँ अबलासे मतलब मायासे है: वह स्वभावसे जड़ है, फिर भी ज्ञानीको मोह लेती है।",
+    "en": "The whole comparison rests on grammar. In the language the words for knowledge, dispassion, yoga and realised knowledge are masculine, and māyā and devotion are feminine. The weak woman here stands for māyā, which is inert by nature and yet bewitches the wise.",
+    "facts": [
+     {
+      "fact": "Māyā and devotion are both of the feminine class",
+      "type": "scripture",
+      "source": "manas uttar.116.cau2",
+      "check": null
+     },
+     {
+      "fact": "The weak one (abalā) here is māyā",
+      "type": "commentary",
+      "source": "manas uttar.115.cau8, Gita Press Hindi",
+      "check": null
+     },
+     {
+      "fact": "māyā and bhakti are feminine nouns",
+      "type": "language",
+      "source": "Monier-Williams, mAyA, Bakti",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "uttar.115.so115ख": [
+   {
+    "hi": "ऐसा नारदजीके साथ हुआ था: राजकुमारी विश्वमोहिनीको देखते ही वे अपना वैराग्य भूल गये, और वह राजकुमारी भगवान्‌की माया ही थी (बालकाण्ड, दोहा १३०–१३१)। यहाँ स्त्रीकी निन्दा नहीं, पुरुषके मनमें बैठे मोहकी चेतावनी है।",
+    "en": "It happened to Nārada: at the sight of the princess Viśvamohinī he forgot his dispassion, and she was the Lord's own māyā (Bālakāṇḍa, dohās 130 and 131). The warning is about the infatuation in a man's own mind, not a slight on women.",
+    "facts": [
+     {
+      "fact": "Viśvamohinī was the Lord's māyā itself",
+      "type": "scripture",
+      "source": "manas bal.130.cau2-bal.130.cau3",
+      "check": null
+     },
+     {
+      "fact": "Nārada forgot his dispassion on seeing her",
+      "type": "scripture",
+      "source": "manas bal.131.cau1",
+      "check": null
+     },
+     {
+      "fact": "It is the man ruled by the senses who cannot give up woman",
+      "type": "scripture",
+      "source": "manas uttar.115.do115क",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "uttar.116.cau2": [
+   {
+    "hi": "नर्तकी मालिकके इशारेपर नाचती है। माया सारे संसारको नचाती है, पर श्रीरामजीकी भौंहके इशारेपर खुद नाचती है (उत्तरकाण्ड, दोहा ७२)। भक्ति उनकी प्यारी है, इसलिये उसके आगे मायाका जोर नहीं चलता।",
+    "en": "A dancer dances at her master's sign. Māyā makes the whole world dance, yet she herself dances at a movement of Śrī Rāma's brows (Uttarakāṇḍa, dohā 72). Devotion is the one he loves, and so māyā has no power before her.",
+    "facts": [
+     {
+      "fact": "Māyā, who makes the world dance, dances at the play of the Lord's brows",
+      "type": "scripture",
+      "source": "manas uttar.72.cau1",
+      "check": null
+     },
+     {
+      "fact": "Māyā fears devotion because Śrī Rāma favours her",
+      "type": "scripture",
+      "source": "manas uttar.116.cau3",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "uttar.117.cau1": [
+   {
+    "hi": "गीतामें भी भगवान् जीवको अपना ही सनातन अंश कहते हैं। भाव यह है कि दुःख और बन्धन जीवका स्वभाव नहीं हैं; वह तो सुखरूप है, और आगेकी सारी कथा यह बताती है कि वह बँधा कैसे।",
+    "en": "In the Gītā too the Lord calls the individual soul an eternal portion of himself. Sorrow and bondage, then, are not its nature, which is joy; and the story that follows tells how it came to be bound.",
+    "facts": [
+     {
+      "fact": "The individual soul is an eternal portion of the Lord",
+      "type": "scripture",
+      "source": "bhagavad-gita 15.7",
+      "check": null
+     },
+     {
+      "fact": "The soul, stainless and joyful, fell under māyā and was bound",
+      "type": "scripture",
+      "source": "manas uttar.117.cau1-uttar.117.cau2",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "uttar.117.cau2": [
+   {
+    "hi": "तोता दानेके लोभमें नलीपर बैठता है; नली घूम जाती है, तो वह उलटा लटककर भी उसे छोड़ता नहीं। बंदर सँकरे मुँहके घड़ेमें दानोंकी मुट्ठी भरता है और मुट्ठी खोलता नहीं। उन्हें किसीने बाँधा नहीं। जीव भी मायाको खुद पकड़कर बैठा है।",
+    "en": "Wanting the grain, the parrot sits on a tube; the tube turns over, and though it hangs upside down it will not let go. The monkey fills its fist in a narrow-necked pot and will not open it. No one has tied them. In the same way, the soul itself is holding on to māyā.",
+    "facts": [
+     {
+      "fact": "The parrot sits on the turning device for the grain, hangs head down and grips it out of fear; the monkey will not open its fist of grain in a narrow-mouthed pot",
+      "type": "tradition",
+      "source": "Guru Granth Sahib Darpan, Ang 336, on नलनी सूअटा and मरकट मुसटी: https://gurugranthdarpan.net/hindi2/0336.html",
+      "check": null
+     },
+     {
+      "fact": "The soul bound itself, like a parrot or a monkey",
+      "type": "commentary",
+      "source": "manas uttar.117.cau2, Gita Press Hindi",
+      "check": null
+     }
+    ]
+   },
+   {
+    "hi": "देह जड़ है और आत्मा चेतन। दोनोंका मेल मानकर यह समझ बैठना कि देह ही मैं हूँ, यही वह गाँठ है। वह सच्ची नहीं, केवल मानी हुई है; फिर भी आदत इतनी पक्की है कि खुलती नहीं। उपनिषद् भी इसे हृदयकी गाँठ कहते हैं।",
+    "en": "The body is inert and the Self is conscious. To run the two together and take the body to be oneself is the knot. It is not real, only supposed, yet the habit is so strong that it will not come undone. The Upaniṣads too speak of the knot of the heart.",
+    "facts": [
+     {
+      "fact": "The knot of the heart is broken when the Supreme is seen",
+      "type": "scripture",
+      "source": "mundaka-upanishad 2.2.8",
+      "check": null
+     },
+     {
+      "fact": "When all the knots of the heart are cut the mortal becomes immortal",
+      "type": "scripture",
+      "source": "katha-upanishad 2.3.15",
+      "check": null
+     },
+     {
+      "fact": "The false knot is tied between the inert and the conscious",
+      "type": "scripture",
+      "source": "manas uttar.117.cau2",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "uttar.117.cau5": [
+   {
+    "hi": "यहाँसे ज्ञानका दीपक शुरू होता है। गाँठ अँधेरेमें दिखती नहीं, इसलिये दीया चाहिये; दीयेको घी चाहिये, और घीको गाय। वह गाय सात्त्विक श्रद्धा है। गीता श्रद्धा तीन तरहकी बताती है, जिनमें सात्त्विक श्रद्धा निर्मल मनकी होती है।",
+    "en": "Here begins the lamp of knowledge. The knot cannot be seen in the dark, so a lamp is needed; the lamp needs ghee, and the ghee a cow. That cow is sāttvika faith. The Gītā says that faith is of three kinds, and the sāttvika is the faith of a pure nature.",
+    "facts": [
+     {
+      "fact": "The knot cannot be seen for the darkness of delusion",
+      "type": "scripture",
+      "source": "manas uttar.117.cau4",
+      "check": null
+     },
+     {
+      "fact": "Faith is of three kinds, according to one's nature: sāttvika, rājasa and tāmasa",
+      "type": "scripture",
+      "source": "bhagavad-gita 17.2-17.4",
+      "check": null
+     },
+     {
+      "fact": "The cow's milk becomes the ghee of the lamp of knowledge",
+      "type": "scripture",
+      "source": "manas uttar.117.cau5-uttar.117.so117घ",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "uttar.117.cau6": [
+   {
+    "hi": "गाय बछड़ेको देखकर ही थनमें दूध उतारती है। वैसे ही जप, तप और नियम घास-जैसे हैं: जरूरी हैं, पर उनसे धर्मका दूध तभी उतरता है जब मनमें सच्चा भाव हो।",
+    "en": "A cow lets down her milk only when she has her calf. Prayers, austerities and observances are like the grass: they are needed, but they yield the milk of dharma only when there is true feeling in the heart.",
+    "facts": [
+     {
+      "fact": "The cow of faith lets down her milk on finding the calf of feeling, after grazing on prayers, austerities and observances",
+      "type": "scripture",
+      "source": "manas uttar.117.cau5-uttar.117.cau6",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "uttar.117.cau7": [
+   {
+    "hi": "दूध औटानेसे उसका पानी उड़ जाता है। वैसे ही निष्काम होनेपर धर्ममेंसे फलकी चाहका पानी निकल जाता है। फिर सन्तोष और क्षमा उसकी गरमी शान्त करते हैं, और धैर्य उसे जमाकर टिकाऊ बनाता है।",
+    "en": "Boiling drives the water out of milk. In the same way, freedom from desire drives out of dharma the water of wanting a reward. Contentment and forbearance then take away its heat, and fortitude sets it firm.",
+    "facts": [
+     {
+      "fact": "The milk of dharma is boiled on the fire of desirelessness, cooled by contentment and forbearance, and set with fortitude",
+      "type": "scripture",
+      "source": "manas uttar.117.cau7",
+      "check": null
+     },
+     {
+      "fact": "Work done without desire for its fruit leads to peace; desire for the fruit binds",
+      "type": "scripture",
+      "source": "bhagavad-gita 5.12",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "uttar.117.cau8": [
+   {
+    "hi": "मक्खन दहीमें पहलेसे होता है, पर मथे बिना दिखता नहीं। विचारसे मथनेका अर्थ है बार-बार परखना कि क्या टिकता है और क्या नहीं। जो इससे निकले, वही सच्चा वैराग्य है।",
+    "en": "The butter is already in the curd, but it is not seen until the curd is churned. To churn with reflection is to ask again and again what lasts and what does not. What comes of it is true dispassion.",
+    "facts": [
+     {
+      "fact": "By churning with reflection the butter of dispassion is drawn out",
+      "type": "scripture",
+      "source": "manas uttar.117.cau8",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "uttar.117.do117क": [
+   {
+    "hi": "मक्खनको तपानेपर उसका मैल जल जाता है और घी बचता है। यहाँ अच्छे कर्म भी जलाये जाते हैं, क्योंकि उनका फल भोगनेके लिये भी जन्म लेना पड़ता है। गीता कहती है कि ज्ञानकी आग सब कर्मोंको राख कर देती है।",
+    "en": "When butter is heated, its dross burns off and ghee is left. Good deeds too go into this fire, because they also bring a fruit that one must be born to enjoy. The Gītā says that the fire of knowledge burns all actions to ashes.",
+    "facts": [
+     {
+      "fact": "The fire of knowledge burns all actions to ashes",
+      "type": "scripture",
+      "source": "bhagavad-gita 4.37",
+      "check": null
+     },
+     {
+      "fact": "When the merit of good deeds is spent they return to the world of mortals",
+      "type": "scripture",
+      "source": "bhagavad-gita 9.21",
+      "check": null
+     },
+     {
+      "fact": "Good and bad deeds are burnt in the fire of yoga and the dross of attachment goes",
+      "type": "scripture",
+      "source": "manas uttar.117.do117क",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "uttar.117.do117ग": [
+   {
+    "key": "turiya"
+   }
+  ],
+  "uttar.118.cau1": [
+   {
+    "hi": "सोऽहमस्मि, यानी वह परमात्मा मैं ही हूँ। यह ईशोपनिषद्‌का वचन है। वृत्ति अखण्ड हो, यानी यह बात केवल सोची हुई न रहे, हर पल बनी रहे, तभी वह लौ है और तभी गाँठ दिखती है।",
+    "en": "So'ham asmi means: I am that Supreme Self. The words are from the Īśā Upaniṣad. The awareness must be unbroken, not a thought now and then but present at every moment; only then is it a flame, and only then can the knot be seen.",
+    "facts": [
+     {
+      "fact": "That Person yonder, He am I (so'ham asmi)",
+      "type": "scripture",
+      "source": "isha-upanishad m16",
+      "check": null
+     },
+     {
+      "fact": "The unbroken awareness is the flame, and by its light the intellect sits to untie the knot",
+      "type": "scripture",
+      "source": "manas uttar.118.cau1-uttar.118.cau2",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "uttar.118.cau4": [
+   {
+    "hi": "सिद्धियाँ योगसे मिलनेवाली शक्तियाँ हैं, जैसे बहुत छोटा या बहुत बड़ा हो जाना। योगसूत्र और भागवत दोनों इन्हें परमात्मातक पहुँचनेमें रुकावट कहते हैं: साधक इनमें लग जाय तो असली काम छूट जाता है।",
+    "en": "Siddhis are powers that come with yoga, such as becoming very small or very large. Both the Yoga Sūtra and the Bhāgavata call them obstacles on the way to the Supreme: a seeker taken up with them leaves the real work undone.",
+    "facts": [
+     {
+      "fact": "Becoming minute, large and light are among the eight siddhis",
+      "type": "scripture",
+      "source": "bhagavata-purana 11.15.4-11.15.5",
+      "check": null
+     },
+     {
+      "fact": "The wise call them obstacles for one practising the highest yoga",
+      "type": "scripture",
+      "source": "bhagavata-purana 11.15.33",
+      "check": null
+     },
+     {
+      "fact": "The powers are obstacles to samādhi",
+      "type": "scripture",
+      "source": "Yoga Sūtra 3.37: https://www.wisdomlib.org/hinduism/book/yoga-sutras-study/d/doc628798.html",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "uttar.118.cau6": [
+   {
+    "hi": "उपनिषद् कहता है कि हर इन्द्रियमें एक देवता बैठा है: आँखमें सूर्य, वाणीमें अग्नि, नाकमें वायु। उन्हें विषयोंका भोग प्यारा है, इसलिये विषयकी हवा आते ही वे खिड़की खोल देते हैं।",
+    "en": "The Upaniṣad says that a god sits in each sense: the sun in the eye, fire in speech, the wind in the nostrils. They love the enjoyment of sense-objects, and so when the wind of those objects blows they open the window.",
+    "facts": [
+     {
+      "fact": "Fire entered the mouth as speech, the wind the nostrils, the sun the eyes",
+      "type": "scripture",
+      "source": "aitareya-upanishad 1.2.4",
+      "check": null
+     },
+     {
+      "fact": "The senses and their gods do not like knowledge and always love enjoyment",
+      "type": "scripture",
+      "source": "manas uttar.118.cau8",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "uttar.119.cau1": [
+   {
+    "hi": "कठोपनिषद् भी इस रास्तेको छुरेकी तेज धार कहता है, जिसपर चलना कठिन है। कैवल्य यानी केवल आत्माका रह जाना: जीव प्रकृतिसे पूरी तरह छूटकर अपने स्वरूपमें ठहर जाता है।",
+    "en": "The Kaṭha Upaniṣad too compares this path to the sharp edge of a razor, hard to walk. Kaivalya means being alone: the soul, wholly freed from matter, rests in its own true self.",
+    "facts": [
+     {
+      "fact": "The path is like the sharpened edge of a razor, hard to tread",
+      "type": "scripture",
+      "source": "katha-upanishad 1.3.14",
+      "check": null
+     },
+     {
+      "fact": "kaivalya: isolation, detachment of the soul from matter, beatitude",
+      "type": "language",
+      "source": "Monier-Williams, kEvalya",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "uttar.119.cau4": [
+   {
+    "key": "moksha-prakar"
+   }
+  ],
+  "uttar.119.do119क": [
+   {
+    "hi": "ज्ञानका दीपक इस भावसे जलता है कि वह मैं हूँ; भक्ति इस भावसे चलती है कि मैं सेवक हूँ और वे मेरे स्वामी। श्रीरामजीने हनुमान्‌जीको भी यही बताया था: सारा चराचर जगत् मेरे स्वामीका रूप है और मैं उनका सेवक (किष्किन्धाकाण्ड, दोहा ३)।",
+    "en": "The lamp of knowledge burns with the thought, I am that; devotion lives by the thought, I am the servant and he is my master. Śrī Rāma told Hanumān the same: all that moves and does not move is my master's form, and I am his servant (Kiṣkindhākāṇḍa, dohā 3).",
+    "facts": [
+     {
+      "fact": "So'ham asmi is the flame of the lamp of knowledge",
+      "type": "scripture",
+      "source": "manas uttar.118.cau1",
+      "check": null
+     },
+     {
+      "fact": "The single-minded devotee knows: I am the servant, and all that is is the form of my master the Lord",
+      "type": "scripture",
+      "source": "manas kishkindha.3.do3",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "uttar.120.cau2": [
+   {
+    "hi": "यह ज्ञानके दीपकसे मिलान है। दीयेको घी, बत्ती और ओट चाहिये, और विषयोंकी हवा उसे बुझा देती है। मणि अपने-आप चमकती है, इसलिये उसमें न कुछ जुटाना पड़ता है, न उसके बुझनेका डर है। भक्ति ऐसी ही है।",
+    "en": "This is set against the lamp of knowledge. A lamp needs ghee, a wick and shelter, and the wind of the senses puts it out. A gem shines of itself: nothing has to be got ready for it, and there is no fear of its going out. Devotion is like that.",
+    "facts": [
+     {
+      "fact": "The lamp of knowledge needed ghee, wick and stand, and was blown out by the wind of the sense-objects",
+      "type": "scripture",
+      "source": "manas uttar.117.do117क-uttar.118.cau7",
+      "check": null
+     },
+     {
+      "fact": "The gem of devotion shines day and night without lamp, ghee or wick",
+      "type": "scripture",
+      "source": "manas uttar.120.cau1-uttar.120.cau2",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "uttar.120.cau9": [
+   {
+    "hi": "समुद्रका पानी खारा है और सबकी पहुँचमें नहीं; बादल उसीको मीठा करके सबके घर बरसा देते हैं। चन्दन अपनी जगह खड़ा रहता है, पर हवा उसकी सुगन्ध दूरतक ले जाती है। संत भी ऐसे ही भगवान्‌को सबतक पहुँचाते हैं।",
+    "en": "The water of the sea is salt and out of most people's reach; the clouds make it sweet and rain it down at every door. The sandal tree stays where it stands, but the breeze carries its scent far. In the same way the saints bring the Lord to everyone.",
+    "facts": [
+     {
+      "fact": "Śrī Rāma is the sea and the good the clouds; Śrī Hari the sandal tree and the saints the breeze; devotion is not gained without a saint",
+      "type": "scripture",
+      "source": "manas uttar.120.cau9",
+      "check": null
+     },
+     {
+      "fact": "The saints are like winds that spread the sandal's perfume",
+      "type": "commentary",
+      "source": "manas uttar.120.cau9, Gita Press English",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "uttar.120.do120क": [
+   {
+    "key": "samudra-manthan"
+   }
+  ],
+  "uttar.121.cau6": [
+   {
+    "key": "paras"
+   }
+  ],
+  "uttar.121.cau8": [
+   {
+    "hi": "भोजपत्र हिमालयका पेड़ है, जिसकी छाल कागज-जैसी परतोंमें उतरती है। पुराने समयमें लोग उसीपर ग्रन्थ लिखते थे। पेड़ अपनी खाल उतरवाकर दूसरोंका काम बनाता है; संत भी ऐसे ही हैं।",
+    "en": "The birch is a Himalayan tree whose bark comes away in layers like paper, and in old times books were written on it. The tree lets its own skin be peeled off so that others may be served; the saints are like that.",
+    "facts": [
+     {
+      "fact": "The bark of the Himalayan birch peels off in broad belts and was used for writing Sanskrit manuscripts",
+      "type": "history",
+      "source": "https://www.wikiwand.com/en/articles/Betula_utilis",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "uttar.121.cau9": [
+   {
+    "hi": "सनके डंठल पानीमें सड़ाकर पीटे जाते हैं, उनका रेशा उतारा जाता है, और उससे रस्सी बनती है। भोजपत्र और सन, दोनोंकी खाल उतरती है: एककी दूसरोंके भलेके लिये, दूसरेकी दूसरोंको बाँधनेके लिये।",
+    "en": "Stalks of hemp are steeped in water and beaten until the fibre comes off, and from it rope is made. The birch and the hemp both lose their skin, the one for the good of others, the other to tie them up.",
+    "facts": [
+     {
+      "fact": "Sunn hemp stems are soaked for days, beaten until the fibre separates, and the fibre is spun into rope",
+      "type": "history",
+      "source": "https://www.gaonconnection.com/english/jharkhand-hemp-ropes-sunn-sanayi-rassi-polymer-plastic-farmers-nylon-traditional-craft-mallah-community-51497/articleshow/124941930.html",
+      "check": null
+     },
+     {
+      "fact": "The birch is named in the verse before as the image of the saint",
+      "type": "scripture",
+      "source": "manas uttar.121.cau8",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "uttar.121.cau10": [
+   {
+    "hi": "केतु पुच्छल तारेको भी कहते हैं। पुराने ज्योतिषमें उसका दिखना प्रायः अशुभ माना गया: भय, अकाल, रोग और युद्धका संकेत। दुष्टकी बढ़ती भी लोगोंके लिये ऐसी ही होती है।",
+    "en": "Ketu is also the name for a comet. In the old astrology the rising of one was mostly a bad sign, of fear, famine, disease and war. The rise of a wicked man means the same for the people around him.",
+    "facts": [
+     {
+      "fact": "The Bṛhat Saṃhitā's chapter on ketus, comets, gives many that bring fear, hunger, disease and war",
+      "type": "history",
+      "source": "Bṛhat Saṃhitā 11.13, 11.24, 11.27, 11.30-31, 11.35-36: https://de.wisdomlib.org/hinduism/book/brihat-samhita/d/doc226728.html",
+      "check": null
+     },
+     {
+      "fact": "The line means the rise of a comet-like ketu",
+      "type": "commentary",
+      "source": "manas uttar.121.cau10, Gita Press English",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "uttar.121.cau15": [
+   {
+    "hi": "आयुर्वेद मानता है कि शरीर वात, पित्त और कफपर चलता है, और इनके बिगड़नेसे रोग होते हैं। काकभुशुण्डिजी मनकी वैद्यकी बता रहे हैं: वहाँ काम, क्रोध और लोभ यही काम करते हैं, और सबकी जड़ मोह है।",
+    "en": "Āyurveda holds that the body runs on three humours, wind, bile and phlegm, and that disease comes when they go wrong. Kākabhuśuṇḍi is giving a medicine of the mind: there desire, anger and greed do the same work, and delusion is the root of all.",
+    "facts": [
+     {
+      "fact": "Vāta, pitta and kapha in balance sustain life, and their disturbance is disease",
+      "type": "history",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3296333",
+      "check": null
+     },
+     {
+      "fact": "Desire is wind, greed phlegm, anger bile, and delusion the root",
+      "type": "scripture",
+      "source": "manas uttar.121.cau15",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "uttar.121.cau16": [
+   {
+    "hi": "तीनों दोष एक साथ बिगड़ जायँ तो उसे सन्निपात कहते हैं, और वैद्य उसे बहुत कठिन रोग मानते हैं। काम, क्रोध और लोभ भी मिल जायँ तो मनका बचना ऐसा ही कठिन है।",
+    "en": "When all three humours go wrong together it is called sannipāta, and physicians count it among the hardest conditions to cure. When desire, anger and greed join hands, it is just as hard to save the mind.",
+    "facts": [
+     {
+      "fact": "Sannipāta is the derangement of all three doṣas together, with a worse outlook than one or two",
+      "type": "history",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3296333",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "uttar.121.cau18": [
+   {
+    "key": "eshana"
+   }
+  ],
+  "uttar.122.cau6": [
+   {
+    "key": "shukadeva"
+   },
+   {
+    "key": "sanakadi"
+   }
+  ],
+  "uttar.123.cau3": [
+   {
+    "key": "shukadeva"
+   },
+   {
+    "key": "sanakadi"
+   }
+  ],
+  "uttar.124.cau1": [
+   {
+    "key": "neti-neti"
+   }
+  ],
+  "uttar.124.do124क": [
+   {
+    "key": "three-afflictions"
+   }
+  ],
+  "uttar.127.cau4": [
+   {
+    "hi": "नीतिका पुराना वचन है कि धनकी तीन ही गतियाँ हैं: दान, भोग और नाश। जो न देता है, न भोगता है, उसके धनकी तीसरी गति होती है। इनमें पहली और सबसे अच्छी गति दान है।",
+    "en": "An old maxim says that wealth has only three courses: to be given, to be enjoyed or to be lost. The wealth of one who neither gives nor enjoys it takes the third. The first of them, and the best, is giving.",
+    "facts": [
+     {
+      "fact": "Giving, enjoying and loss are the three courses of wealth; he who neither gives nor enjoys meets the third",
+      "type": "scripture",
+      "source": "Skanda Purāṇa, Nāgara-khaṇḍa 158.78: https://vedapath.app/sa/skanda-purana/nagara-khanda/tirtha-mahatmya/158/78",
+      "check": null
+     },
+     {
+      "fact": "The first course is giving",
+      "type": "commentary",
+      "source": "manas uttar.127.cau4, Gita Press Hindi",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "uttar.129.cau2": [
+   {
+    "hi": "सात सोपान मानसके सात काण्ड हैं। बालकाण्ड (दोहा ३७) में रामचरितमानसको सरोवर कहा गया है, और ये काण्ड उसके घाटकी सीढ़ियाँ हैं, जिनसे उतरकर मनुष्य उस जलतक पहुँचता है।",
+    "en": "The seven steps are the seven kāṇḍas of the Mānas. The Bālakāṇḍa (dohā 37) pictures the Rāmacaritamānasa as a lake, and the kāṇḍas are the steps of its bank, by which one goes down to the water.",
+    "facts": [
+     {
+      "fact": "The seven books are the lovely steps of the lake",
+      "type": "scripture",
+      "source": "manas bal.37.cau1",
+      "check": null
+     },
+     {
+      "fact": "The name means the Mānasa lake of Śrī Rāma's deeds",
+      "type": "scripture",
+      "source": "manas bal.35.cau4",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "uttar.130.cha1": [
+   {
+    "hi": "गणिका तोतेको भगवान्‌का नाम सिखाते-सिखाते तर गयी। अजामिलने मरते समय अपने बेटे नारायणको पुकारा, और वही नाम उसे बचा गया। भागवतमें जरा नामका एक व्याध है, जिसका बाण श्रीकृष्णके पैरमें लगा और जिसे उन्होंने स्वर्ग भेजा। गीध जटायु हैं। गजराजने मगरकी पकड़में भगवान्‌को पुकारा था।",
+    "en": "The courtesan was saved by teaching her parrot the Lord's name. Ajāmila, dying, called his son Nārāyaṇa, and that name saved him. The Bhāgavata has a hunter, Jarā, whose arrow struck Śrī Kṛṣṇa's foot and whom he sent to heaven. The vulture is Jaṭāyu. The elephant cried to the Lord from a crocodile's grip.",
+    "facts": [
+     {
+      "fact": "Gaṇikā taught her parrot to repeat the Lord's name and was saved by it",
+      "type": "tradition",
+      "source": "Lochtefeld, Encyclopedia of Hinduism, Ganika: https://vishvasa.github.io/AgamaH/AryaH/hinduism/sAmya-vaiShamye/articles/lochtefeld_hinduism-encyclopedia/entries/G/Ganika",
+      "check": null
+     },
+     {
+      "fact": "Ajāmila at death thought of and called his son Nārāyaṇa, and the Name saved him",
+      "type": "scripture",
+      "source": "bhagavata-purana 6.1.24-6.1.28, 6.2.7",
+      "check": null
+     },
+     {
+      "fact": "The hunter Jarā pierced Kṛṣṇa's foot and was sent to heaven (the verse does not name its hunter)",
+      "type": "scripture",
+      "source": "bhagavata-purana 11.30.33-11.30.39",
+      "check": null
+     },
+     {
+      "fact": "Jaṭāyu left the vulture's body and took the Lord's form",
+      "type": "scripture",
+      "source": "manas aranya.31.cau5-aranya.32.cau1",
+      "check": null
+     },
+     {
+      "fact": "Gajendra, seized by a crocodile, prayed and was rescued",
+      "type": "scripture",
+      "source": "bhagavata-purana 8.2.27-8.3.33",
+      "check": null
+     }
+    ]
+   },
+   {
+    "hi": "आभीर, यवन, किरात, खस और श्वपच उन लोगोंके नाम हैं जिन्हें उस समय वैदिक आचारसे बाहर गिना जाता था। भागवतमें भी ऐसी ही सूची है, और बात भी यही है: भगवान्‌की शरणका दरवाजा सबके लिये खुला है।",
+    "en": "Ābhīras, Yavanas, Kirātas, Khasas and Śvapacas are peoples who were counted in those days as outside the Vedic way of life. The Bhāgavata has a like list, and makes the same point: the Lord's shelter is open to all.",
+    "facts": [
+     {
+      "fact": "Kirātas, Hūṇas, Ābhīras, Yavanas, Khasas and others are purified by taking refuge in those who depend on the Lord",
+      "type": "scripture",
+      "source": "bhagavata-purana 2.4.18",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "uttar.130.cha2": [
+   {
+    "hi": "पाँच अविद्याएँ योगसूत्रमें गिनायी गयी हैं: अविद्या (अज्ञान), अस्मिता (मैं-पन), राग (लगाव), द्वेष (बैर) और अभिनिवेश (मरनेका डर)। बाकी चारों पहलीसे ही पैदा होती हैं।",
+    "en": "The five forms of ignorance are listed in the Yoga Sūtra: avidyā (not knowing the truth), asmitā (the sense of I), rāga (attachment), dveṣa (hatred) and abhiniveśa (clinging to life). The other four grow from the first.",
+    "facts": [
+     {
+      "fact": "The five afflictions are avidyā, asmitā, rāga, dveṣa and abhiniveśa; the commentary calls them five forms of false knowledge, the rest depending on avidyā",
+      "type": "scripture",
+      "source": "Yoga Sūtra 2.3 with Vyāsa and Vācaspati: https://www.wisdomlib.org/hinduism/book/yoga-sutras-with-commentaries/d/doc1216654.html",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "uttar.end.shloka1": [
+   {
+    "hi": "यहाँ पहली रामायण शिवजीकी है। उन्होंने उसे रचकर अपने मानस, यानी मनमें रखा और समय आनेपर पार्वतीजीको सुनाया; इसीसे उसका नाम रामचरितमानस हुआ (बालकाण्ड, दोहा ३५)। तुलसीदासजी कहते हैं कि उन्होंने उसीको लोगोंकी भाषामें बाँधा।",
+    "en": "The first Rāmāyaṇa meant here is Śiva's. He composed it, kept it in his mānasa, his mind, and told it to Pārvatī when the time came; hence its name, Rāmacaritamānasa (Bālakāṇḍa, dohā 35). Tulasīdāsa says that he has only put it into the people's language.",
+    "facts": [
+     {
+      "fact": "Śiva composed it, kept it in his mind, told it to Pārvatī at the right time, and so named it Rāmacaritamānasa",
+      "type": "scripture",
+      "source": "manas bal.35.cau6",
+      "check": null
+     },
+     {
+      "fact": "Tulasīdāsa set it in the common tongue",
+      "type": "scripture",
+      "source": "manas uttar.end.shloka1",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "uttar.end.shloka2": [
+   {
+    "hi": "मानसके दो अर्थ हैं: मन, और उत्तरका मानसरोवर। इसीलिये पुस्तक पढ़नेको यहाँ डुबकी लगाना कहा है, और संसारके दुःखको सूर्यकी तपन। जो इस सरोवरमें उतर गया, उसे वह धूप नहीं जलाती।",
+    "en": "Mānasa has two senses: the mind, and the lake of that name far in the north. That is why to read the book is here to bathe in it, and the sorrow of the world is the sun's heat. One who has gone down into this lake is not burnt by that sun.",
+    "facts": [
+     {
+      "fact": "mānasa: of the mind; also the name of a lake in the far north, the home of swans",
+      "type": "language",
+      "source": "Apte and Monier-Williams, mAnasa",
+      "check": null
+     },
+     {
+      "fact": "The Rāmacaritamānasa is pictured as a lake one enters for rest from burning",
+      "type": "scripture",
+      "source": "manas bal.35.cau4",
+      "check": null
+     }
+    ]
+   }
+  ]
+ },
+ "dropped": {},
+ "meaning_fixes": [
+  {
+   "id": "uttar.112.cau1",
+   "lang": "en",
+   "line": 0,
+   "now": "Does sorrow ever come to one who looks to the good of all? Can poverty touch one who owns the touchstone?",
+   "new": "Does sorrow ever come to one who looks to the good of all? Can poverty touch one who owns the philosopher's stone?",
+   "why": "परस मनि is the stone that turns iron to gold; a touchstone only tests gold. Every other verse (bal.3.cau5, ayodhya.111.cau1, uttar.44.cau2, uttar.121.cau6) has philosopher's stone, and ayodhya.283.cau3 uses touchstone for the testing stone.",
+   "check": null
+  }
+ ],
+ "new_shared": {
+  "turiya": {
+   "hi": "जागना, सपना और गहरी नींद — ये तीन अवस्थाएँ सबकी बदलती रहती हैं। जो इन तीनोंको देखता है और खुद नहीं बदलता, उस शुद्ध चेतनाको उपनिषद् तुरीय, यानी चौथा, कहता है।",
+   "en": "Waking, dream and deep sleep are three states that come and go in everyone. The pure awareness that witnesses all three and does not itself change is what the Upaniṣad calls turīya, the fourth.",
+   "facts": [
+    {
+     "fact": "Waking, dream and deep sleep are the first three quarters of the Self",
+     "type": "scripture",
+     "source": "mandukya-upanishad m03-m05",
+     "check": null
+    },
+    {
+     "fact": "The fourth is the one awareness in which the world comes to rest; that is the Self",
+     "type": "scripture",
+     "source": "mandukya-upanishad m07",
+     "check": null
+    }
+   ]
+  },
+  "shiva-ganga": {
+   "hi": "भगीरथकी तपस्यासे गंगाजी धरतीपर आनेको राजी हुईं, पर उनके वेगको धरती सह नहीं सकती थी। इसलिये शिवजीने उन्हें अपने सिरपर धारण कर लिया।",
+   "en": "Won by Bhagīratha's austerities, the Gaṅgā agreed to come down to the earth, but the earth could not have borne her force. So Śiva received her on his own head.",
+   "facts": [
+    {
+     "fact": "Bhagīratha's austerities won the Gaṅgā; she said the earth would not bear her force",
+     "type": "scripture",
+     "source": "bhagavata-purana 9.9.2-9.9.4",
+     "check": null
+    },
+    {
+     "fact": "Śiva, pleased by Bhagīratha, bore her on his head",
+     "type": "scripture",
+     "source": "bhagavata-purana 9.9.7-9.9.9",
+     "check": null
+    }
+   ]
+  },
+  "nilakantha": {
+   "hi": "समुद्रमन्थनसे सबसे पहले हालाहल विष निकला, जिससे सब प्राणी घबरा गये। उन्हें बचानेके लिये शिवजी उसे पी गये। उससे उनका गला नीला पड़ गया, इसलिये वे नीलकण्ठ कहलाते हैं।",
+   "en": "When the ocean was churned, the poison Hālāhala came out first, and every creature was in terror. To save them Śiva drank it. It turned his throat blue, and so he is called Nīlakaṇṭha, the blue-throated.",
+   "facts": [
+    {
+     "fact": "Hālāhala came out of the churned ocean and the frightened creatures went to Śiva",
+     "type": "scripture",
+     "source": "bhagavata-purana 8.7.18-8.7.19",
+     "check": null
+    },
+    {
+     "fact": "Śiva drank it out of compassion to protect them",
+     "type": "scripture",
+     "source": "bhagavata-purana 8.7.37-8.7.42",
+     "check": null
+    },
+    {
+     "fact": "It turned his throat blue, and became his ornament",
+     "type": "scripture",
+     "source": "bhagavata-purana 8.7.43",
+     "check": null
+    }
+   ]
+  },
+  "eshana": {
+   "hi": "एषणा यानी गहरी चाह। उपनिषद् तीन एषणाएँ गिनाता है: सन्तानकी, धनकी और लोकोंकी, जिसमें इस लोकका मान-यश भी आ जाता है।",
+   "en": "An eṣaṇā is a deep craving. The Upaniṣad counts three: for sons, for wealth and for worlds, which takes in honour and fame in this one.",
+   "facts": [
+    {
+     "fact": "The three desires are for sons, for wealth and for worlds",
+     "type": "scripture",
+     "source": "brihadaranyaka-upanishad 3.5.1",
+     "check": null
+    },
+    {
+     "fact": "In the Mānas the third is read as the desire for honour or fame",
+     "type": "commentary",
+     "source": "manas uttar.110.cau7, Gita Press Hindi and English",
+     "check": null
+    }
+   ]
+  },
+  "paras": {
+   "hi": "माना जाता है कि पारस वह मणि है जिसके छूनेसे लोहा सोना हो जाता है। जिसके पास पारस हो, उसे धनकी कमी कभी नहीं हो सकती।",
+   "en": "The pārasa, or philosopher's stone, is believed to turn iron to gold by its touch. Whoever owns it can never be short of wealth.",
+   "facts": [
+    {
+     "fact": "Base metal becomes gold at the touch of the pārasa",
+     "type": "scripture",
+     "source": "manas bal.3.cau5",
+     "check": null
+    },
+    {
+     "fact": "sparśamaṇi: a stone supposed to turn everything it touches to gold",
+     "type": "language",
+     "source": "Monier-Williams, sparSa-maRi",
+     "check": null
+    }
+   ]
+  },
+  "raurava": {
+   "hi": "रौरव एक नरकका नाम है। भागवतके अनुसार जिन जीवोंको किसीने यहाँ सताया, वे वहाँ साँपसे भी क्रूर रुरु नामक प्राणी बनकर उसे वैसे ही सताते हैं।",
+   "en": "Raurava is the name of a hell. The Bhāgavata says that the creatures a man has hurt here become rurus there, beings crueller than snakes, and hurt him in the same way.",
+   "facts": [
+    {
+     "fact": "In Raurava the creatures a man tormented become rurus, crueller than snakes, and torment him; hence the name",
+     "type": "scripture",
+     "source": "bhagavata-purana 5.26.10-5.26.11 (Hindi)",
+     "check": null
+    }
+   ]
+  },
+  "three-gunas": {
+   "hi": "प्रकृतिके तीन गुण माने गये हैं: सत्त्व (प्रकाश और शान्ति), रज (दौड़-धूप और चाह) और तम (आलस्य और अज्ञान)। हर मनमें ये तीनों रहते हैं, कभी एक बढ़ता है, कभी दूसरा।",
+   "en": "Nature is said to have three strands, the guṇas: sattva (light and calm), rajas (restless action and desire) and tamas (dullness and ignorance). All three are in every mind, now one stronger, now another.",
+   "facts": [
+    {
+     "fact": "Sattva, rajas and tamas are the guṇas born of prakṛti that bind the soul in the body",
+     "type": "scripture",
+     "source": "bhagavad-gita 14.5-14.8",
+     "check": null
+    },
+    {
+     "fact": "All three are in every being, and each rises above the others in turn",
+     "type": "scripture",
+     "source": "bhagavad-gita 14.10; bhagavata-purana 12.3.26",
+     "check": null
+    }
+   ]
+  },
+  "samudra-manthan": {
+   "hi": "देवताओं और असुरोंने अमृत पानेके लिये क्षीरसागरको मथा था। मन्दर पर्वत मथानी बना और वासुकि नाग रस्सी। अन्तमें अमृत निकला, जो देवताओंको मिला।",
+   "en": "To win the nectar of immortality, the gods and the asuras churned the Ocean of Milk, with Mount Mandara as the churning-stick and the serpent Vāsuki as the rope. At last the nectar came out, and the gods received it.",
+   "facts": [
+    {
+     "fact": "Mandara was the churning-rod and Vāsuki the rope, for the sake of nectar",
+     "type": "scripture",
+     "source": "bhagavata-purana 8.6.21-8.6.23, 8.7.1-8.7.5",
+     "check": null
+    },
+    {
+     "fact": "The gods, not the asuras, obtained the nectar",
+     "type": "scripture",
+     "source": "bhagavata-purana 8.9.21, 8.9.28",
+     "check": null
+    }
+   ]
+  },
+  "shukadeva": {
+   "hi": "शुकदेवजी व्यासजीके पुत्र और जन्मसे ही विरक्त ज्ञानी थे। फिर भी भगवान्‌के गुणोंने उनका मन खींच लिया, और उन्होंने भागवतकी कथा कही।",
+   "en": "Śuka, the son of Vyāsa, was a knower of Brahman with no tie to the world. Yet the Lord's virtues drew his heart, and it was he who told the Bhāgavata.",
+   "facts": [
+    {
+     "fact": "Śuka learnt the Bhāgavata from his father Vyāsa, and tells it",
+     "type": "scripture",
+     "source": "bhagavata-purana 2.1.8",
+     "check": null
+    },
+    {
+     "fact": "His mind was drawn by the virtues of Hari",
+     "type": "scripture",
+     "source": "bhagavata-purana 1.7.11",
+     "check": null
+    },
+    {
+     "fact": "He went forth as a renunciant, free of ties, while Vyāsa called after him",
+     "type": "scripture",
+     "source": "bhagavata-purana 1.2.2",
+     "check": null
+    }
+   ]
+  }
+ },
+ "checked": false
+}
