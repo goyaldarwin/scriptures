@@ -3712,5 +3712,41 @@
     "check": null
    }
   ]
+ },
+ "ashvamedh": {
+  "pa": "ਅਸ਼ਵਮੇਧ: ਰਾਜਿਆਂ ਦਾ ਘੋੜੇ ਵਾਲਾ ਜੱਗ। ਸਜਾਇਆ ਹੋਇਆ ਘੋੜਾ ਇੱਕ ਸਾਲ ਲਈ ਖੁੱਲ੍ਹਾ ਛੱਡਿਆ ਜਾਂਦਾ ਸੀ। ਜਿਸ ਦੇ ਰਾਜ ਵਿੱਚੋਂ ਉਹ ਲੰਘੇ, ਉਹ ਰਾਜਾ ਜਾਂ ਲੜੇ ਜਾਂ ਹਾਰ ਮੰਨੇ। ਘੋੜਾ ਮੁੜਨ ਤੇ ਜੱਗ ਹੁੰਦਾ ਸੀ।",
+  "en": "Ashvamedh: the horse sacrifice of kings. A decorated horse was let loose for a year, and a king whose land it crossed had either to fight or to submit. When it came home, the sacrifice was held.",
+  "facts": [
+   {
+    "fact": "a decorated horse was sent out for a year under guard; the king whose land it crossed fought or submitted; on its return the sacrifice was held",
+    "type": "commentary",
+    "source": "Darpan, Ang 873 (word note on ਅਸੁਮੇਧ)",
+    "check": null
+   },
+   {
+    "fact": "ashvamedha: the horse sacrifice, done by kings",
+    "type": "language",
+    "source": "Monier-Williams, अश्वमेध",
+    "check": null
+   }
+  ]
+ },
+ "machhindra": {
+  "pa": "ਮਾਛਿੰਦ੍ਰ (ਮਛਿੰਦਰਨਾਥ): ਨਾਥ ਜੋਗੀਆਂ ਦੇ ਪਹਿਲੇ ਵੱਡੇ ਗੁਰੂਆਂ ਵਿੱਚੋਂ ਇੱਕ; ਰਵਾਇਤ ਅਨੁਸਾਰ ਗੋਰਖਨਾਥ ਦਾ ਗੁਰੂ।",
+  "en": "Machhindra (Machhindranath): one of the first great masters of the Nath yogis; by tradition the teacher of Gorakhnath.",
+  "facts": [
+   {
+    "fact": "teacher of Gorakhnath, and one of the nine Naths",
+    "type": "tradition",
+    "source": "https://en.wikipedia.org/wiki/Matsyendranatha ; https://www.hindu-blog.com/2015/11/story-of-matsyendranath.html?hl=en (both opened)",
+    "check": null
+   },
+   {
+    "fact": "Machhindra is a yogi",
+    "type": "commentary",
+    "source": "Darpan, Ang 877 (word note on ਮਾਛਿੰਦ੍ਰਾ); Faridkot Teeka, Ang 877",
+    "check": null
+   }
+  ]
  }
 }

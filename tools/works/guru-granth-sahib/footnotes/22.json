@@ -2,8 +2,8 @@
  "notes": {
   "484.4": [
    {
-    "pa": "ਬਨਾਰਸ ਦੇ ਕਬੀਰ ਜੀ ਆਪ ਜੁਲਾਹੇ ਸਨ। ਦਰਪਣ ਅਨੁਸਾਰ ਬ੍ਰਾਹਮਣ ਉਹਨਾਂ ਨੂੰ ਜੁਲਾਹਾ ਕਹਿ ਕੇ ਛੁਟਿਆਉਂਦੇ ਸਨ; ਕਬੀਰ ਜੀ ਜਵਾਬ ਦਿੰਦੇ ਹਨ ਕਿ ਪਰਮਾਤਮਾ ਵੀ ਜੁਲਾਹਾ ਹੈ। ਤਾਣਾ ਖੱਡੀ ਉੱਤੇ ਲੰਬੇ ਤਣੇ ਹੋਏ ਧਾਗੇ ਹਨ; ਨਾਲ ਉਹਨਾਂ ਵਿੱਚੋਂ ਆਰ-ਪਾਰ ਧਾਗਾ ਲੰਘਾਉਂਦੀ ਹੈ।",
-    "en": "Kabir of Banaras was himself a weaver. By the Darpan, Brahmins belittled him as a weaver, and he answers that God is a weaver too. The warp is the threads stretched lengthwise on the loom; the shuttle carries the thread across them.",
+    "pa": "ਕਬੀਰ ਜੀ ਆਪ ਜੁਲਾਹੇ ਸਨ। ਦਰਪਣ ਅਨੁਸਾਰ ਬ੍ਰਾਹਮਣ ਇਸੇ ਕਰਕੇ ਉਹਨਾਂ ਨੂੰ ਨੀਵਾਂ ਦੱਸਦੇ ਸਨ, ਅਤੇ ਕਬੀਰ ਜੀ ਜਵਾਬ ਦਿੰਦੇ ਹਨ ਕਿ ਪਰਮਾਤਮਾ ਵੀ ਜੁਲਾਹਾ ਹੈ। ਤਾਣਾ ਖੱਡੀ ਉੱਤੇ ਲੰਬਾਈ ਵਿੱਚ ਤਣੇ ਹੋਏ ਧਾਗੇ ਹੁੰਦੇ ਹਨ; ਨਾਲ ਉਹ ਸੰਦ ਹੈ ਜੋ ਉਹਨਾਂ ਵਿੱਚੋਂ ਆਰ-ਪਾਰ ਧਾਗਾ ਲੰਘਾਉਂਦਾ ਹੈ।",
+    "en": "Kabir himself was a weaver. By the Darpan, Brahmins belittled him for it, and he answers that God is a weaver too. The warp is the threads stretched lengthwise on the loom; the shuttle carries the thread across them.",
     "from": [
      0
     ],
@@ -12,19 +12,13 @@
       "fact": "Kabir, a weaver of Banaras, was taunted as one by the Brahmins, and answers that God too is a weaver",
       "type": "commentary",
       "source": "Darpan, Ang 484, the note before the word meanings of ਕੋਰੀ ਕੋ ਕਾਹੂ ਮਰਮੁ ਨ ਜਾਨਾਂ, and the meaning of the Rahao",
-      "check": null
-     },
-     {
-      "fact": "karghah is the comb of the loom, saath the shuttles, paai jor the pair of treadles",
-      "type": "commentary",
-      "source": "Darpan, Ang 484, word meanings of bandhs 2 and 3",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the warp is the threads stretched lengthwise; the shuttle passes the cross thread through them",
       "type": "language",
       "source": "platts, tānā; nāl (a weaver's shuttle)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -44,8 +38,8 @@
   ],
   "485.2": [
    {
-    "pa": "ਬੀਠਲ (ਵਿੱਠਲ) ਵਿਸ਼ਨੂੰ ਦਾ ਉਹ ਨਾਂ ਹੈ ਜਿਸ ਨਾਲ ਮਹਾਰਾਸ਼ਟਰ ਦੇ ਪੰਢਰਪੁਰ ਵਿੱਚ ਉਸ ਦੀ ਪੂਜਾ ਹੁੰਦੀ ਹੈ। ਇੱਥੇ ਨਾਮਦੇਵ ਜੀ ਮੂਰਤੀ ਨੂੰ ਠਾਕੁਰ ਕਹਿੰਦੇ ਹਨ ਅਤੇ ਹਰ ਥਾਂ ਵੱਸਦੇ ਪ੍ਰਭੂ ਨੂੰ ਬੀਠਲ।",
-    "en": "Bithal (Vitthal) is the name by which Vishnu is worshipped at Pandharpur in Maharashtra. Here Namdev calls the image the Thakur, and the Lord who is present everywhere Bithal.",
+    "pa": "ਬੀਠਲ (ਵਿੱਠਲ) ਵਿਸ਼ਨੂੰ ਦਾ ਉਹ ਨਾਂ ਹੈ ਜਿਸ ਨਾਲ ਮਹਾਰਾਸ਼ਟਰ ਦੇ ਪੰਢਰਪੁਰ ਵਿੱਚ ਉਸ ਦੀ ਪੂਜਾ ਹੁੰਦੀ ਹੈ; ਇੱਥੇ ਨਾਮਦੇਵ ਜੀ ਇਹ ਨਾਂ ਹਰ ਥਾਂ ਵੱਸਦੇ ਪ੍ਰਭੂ ਲਈ ਵਰਤਦੇ ਹਨ। ਪਰੰਪਰਾ ਅਨੁਸਾਰ ਚੌਰਾਸੀ ਲੱਖ ਜੂਨਾਂ ਵਿੱਚੋਂ ਬਤਾਲੀ ਲੱਖ ਪਾਣੀ ਵਿੱਚ ਰਹਿੰਦੀਆਂ ਹਨ।",
+    "en": "Bithal (Vitthal) is the name by which Vishnu is worshipped at Pandharpur in Maharashtra; here Namdev uses it for the Lord who is everywhere. By tradition, forty-two lakh of the eighty-four lakh kinds of living beings live in the water.",
     "from": [
      0
     ],
@@ -53,29 +47,20 @@
      {
       "fact": "Vitthal is a form of Vishnu / Krishna worshipped at Pandharpur, Maharashtra",
       "type": "history",
-      "source": "https://en.wikipedia.org/wiki/Vithoba ; https://vitthalrukminimandir.org/shrivitthal.php (as recorded for 92.1 in 05.json)",
-      "check": null
+      "source": "https://en.wikipedia.org/wiki/Vithoba ; https://vitthalrukminimandir.org/shrivitthal.php ; Santhya, pothi 6, Ang 485, word notes on ਬੀਠਲ",
+      "check": "confirmed"
      },
      {
-      "fact": "here Thakur is the image, and Bithal the Lord who was already in the water's creatures, the bee and the calf",
+      "fact": "here Bithal is the Lord present everywhere, already in the water's creatures, the bee and the calf",
       "type": "commentary",
-      "source": "Darpan, Ang 485, word meanings and meaning of ਆਨੀਲੇ ਕੁੰਭ ਭਰਾਈਲੇ ਊਦਕ",
-      "check": null
-     }
-    ]
-   },
-   {
-    "pa": "ਪਰੰਪਰਾ ਅਨੁਸਾਰ ਚੌਰਾਸੀ ਲੱਖ ਜੂਨਾਂ ਵਿੱਚੋਂ ਅੱਧੀਆਂ, ਬਤਾਲੀ ਲੱਖ, ਪਾਣੀ ਵਿੱਚ ਰਹਿੰਦੀਆਂ ਹਨ।",
-    "en": "By tradition half of the eighty-four lakh kinds of living beings, forty-two lakh, live in the water.",
-    "from": [
-     0
-    ],
-    "facts": [
+      "source": "Darpan, Ang 485, the meaning of ਆਨੀਲੇ ਕੁੰਭ ਭਰਾਈਲੇ ਊਦਕ and the note after it",
+      "check": "confirmed"
+     },
      {
       "fact": "beings of forty-two lakh kinds (joons) live in the water",
       "type": "tradition",
-      "source": "Darpan, Ang 485, the meaning of bandh 1 (ਬਿਤਾਲੀ ਲੱਖ (ਜੂਨਾਂ ਦੇ) ਜੀਵ)",
-      "check": null
+      "source": "Darpan, Ang 485, the meaning of bandh 1 (ਬਿਤਾਲੀ ਲੱਖ (ਜੂਨਾਂ ਦੇ) ਜੀਵ); Faridkot Teeka and Santhya (pothi 6: the Shastras say so), the same line",
+      "check": "confirmed"
      }
     ]
    }
@@ -92,19 +77,19 @@
       "fact": "Namdev was a calico printer by caste",
       "type": "scripture",
       "source": "guru-granth-sahib 486.1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the proud of high caste held him to be a chhimba of low caste, and he answers them in this shabad",
       "type": "commentary",
       "source": "Darpan, Ang 485, the note before the meaning of ਮਨੁ ਮੇਰੋ ਗਜੁ",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "gaj is the cloth measure, kaati the scissors, raangan the dyer's vat, seevan the seam",
       "type": "commentary",
       "source": "Darpan, Ang 485, word meanings of the same shabad",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -137,13 +122,13 @@
       "fact": "Ravidas says his caste folk cut hides and carry dead cattle around Banaras, and names himself Chamar",
       "type": "scripture",
       "source": "guru-granth-sahib 1293.1, 486.4",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Chamars were held untouchable because of their work with carcasses and leather",
       "type": "history",
       "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/chamars ; https://ccnmtl.columbia.edu/projects/mmt/ambedkar/web/groups/6838.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -160,21 +145,22 @@
       "fact": "Namdev milked the cow, set the bowl before the Lord and asked him to drink; he gave the milk and had the Lord's sight",
       "type": "scripture",
       "source": "guru-granth-sahib 1163.3",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the Lord drank the milk from his hand",
-      "type": "commentary",
-      "source": "Darpan, note on ਨਿਮਤ ਨਾਮਦੇਉ ਦੂਧੁ ਪੀਆਇਆ, in the essay after the shabad on Ang 1163",
-      "check": null
+      "type": "scripture",
+      "source": "guru-granth-sahib 1163.3 (ਦੂਧੁ ਪੀਆਇ ਭਗਤੁ ਘਰਿ ਗਇਆ); Darpan, in the essay after the shabad on Ang 1163, where it quotes this shabad of Ravidas",
+      "check": "corrected",
+      "was": "the Darpan's words are not in a note on the line but in its argument about the milk story; the shabad itself also says the Lord was given the milk to drink"
      }
     ]
    }
   ],
   "487.3": [
    {
-    "pa": "ਇਹ ਪੰਜੇ ਭਗਤ ਹਨ, ਅਤੇ ਇਹਨਾਂ ਦੀ ਬਾਣੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਵਿੱਚ ਹੈ: ਮਹਾਰਾਸ਼ਟਰ ਦੇ ਨਾਮਦੇਵ ਜੀ, ਬਨਾਰਸ ਦੇ ਕਬੀਰ ਜੀ ਅਤੇ ਰਵਿਦਾਸ ਜੀ, ਸੈਣ ਜੀ, ਅਤੇ ਜੱਟ ਕਿਸਾਨ ਧੰਨਾ ਜੀ। ਰਵਿਦਾਸ ਜੀ ਦੀ ਜਾਤ ਦੇ ਲੋਕ ਚਮੜੇ ਦਾ ਕੰਮ ਕਰਦੇ ਅਤੇ ਮਰੇ ਹੋਏ ਪਸ਼ੂ ਢੋਂਦੇ ਸਨ।",
-    "en": "All five are Bhagats whose hymns are in Guru Granth Sahib: Namdev of Maharashtra, Kabir and Ravidas of Banaras, Sain, and the Jatt farmer Dhanna. The people of Ravidas's caste worked leather and carried away dead cattle.",
+    "pa": "ਇਹ ਪੰਜੇ ਭਗਤ ਹਨ, ਅਤੇ ਇਹਨਾਂ ਦੀ ਬਾਣੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਵਿੱਚ ਹੈ: ਮਹਾਰਾਸ਼ਟਰ ਦੇ ਨਾਮਦੇਵ ਜੀ, ਬਨਾਰਸ ਦੇ ਕਬੀਰ ਜੀ ਅਤੇ ਰਵਿਦਾਸ ਜੀ, ਸੈਣ ਜੀ, ਅਤੇ ਜੱਟ ਕਿਸਾਨ ਧੰਨਾ ਜੀ।",
+    "en": "All five are Bhagats whose hymns are in Guru Granth Sahib: Namdev of Maharashtra, Kabir and Ravidas of Banaras, Sain, and the Jatt farmer Dhanna.",
     "from": [
      1
     ],
@@ -183,31 +169,31 @@
       "fact": "hymns of all five are in the Granth",
       "type": "scripture",
       "source": "guru-granth-sahib 485.1 (Namdev), 484.4 (Kabir), 486.2 (Ravidas), 695.2 (Sain), 487.2 (Dhanna)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Namdev was from Maharashtra",
       "type": "history",
-      "source": "https://link.springer.com/referenceworkentry/10.1007/978-94-024-0846-1_500 ; https://en.wikipedia.org/wiki/Namdev (as recorded for the shared note bhagat-namdev)",
-      "check": null
+      "source": "https://link.springer.com/referenceworkentry/10.1007/978-94-024-0846-1_500 ; https://en.wikipedia.org/wiki/Namdev",
+      "check": "confirmed"
      },
      {
       "fact": "Kabir was of Banaras",
       "type": "commentary",
       "source": "Darpan, Ang 484, note on ਕੋਰੀ ਕੋ ਕਾਹੂ ਮਰਮੁ ਨ ਜਾਨਾਂ",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "Ravidas's caste folk cut hides and carried dead cattle around Banaras",
+      "fact": "Ravidas was of Banaras: his caste folk worked around the city",
       "type": "scripture",
       "source": "guru-granth-sahib 1293.1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the jaatro of the last bandh is Dhanna, a Jatt",
       "type": "commentary",
       "source": "Darpan, Ang 487, the meaning of bandh 4",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -239,8 +225,8 @@
     ]
    },
    {
-    "pa": "ਕੂੰਜਾਂ ਕੱਤਕ (ਅਕਤੂਬਰ-ਨਵੰਬਰ) ਵਿੱਚ ਆਉਂਦੀਆਂ ਹਨ, ਚੇਤ (ਮਾਰਚ-ਅਪ੍ਰੈਲ) ਵਿੱਚ ਜੰਗਲਾਂ ਨੂੰ ਅੱਗ ਲੱਗਦੀ ਹੈ ਅਤੇ ਸਾਉਣ (ਜੁਲਾਈ-ਅਗਸਤ) ਵਿੱਚ ਬਿਜਲੀ ਚਮਕਦੀ ਹੈ। ਹਰ ਚੀਜ਼ ਆਪਣੀ ਰੁੱਤ ਵਿੱਚ ਆਉਂਦੀ ਅਤੇ ਲੰਘ ਜਾਂਦੀ ਹੈ।",
-    "en": "Cranes come in Katik (October-November), forests catch fire in Chet (March-April) and lightning flashes in Savan (July-August). Each thing comes in its season and passes.",
+    "pa": "ਕੱਤਕ ਅਕਤੂਬਰ-ਨਵੰਬਰ ਹੈ, ਚੇਤ ਮਾਰਚ-ਅਪ੍ਰੈਲ ਅਤੇ ਸਾਉਣ ਜੁਲਾਈ-ਅਗਸਤ। ਕੂੰਜਾਂ, ਜੰਗਲ ਦੀ ਅੱਗ ਅਤੇ ਬਿਜਲੀ ਆਪਣੀ ਆਪਣੀ ਰੁੱਤ ਵਿੱਚ ਆਉਂਦੀਆਂ ਅਤੇ ਲੰਘ ਜਾਂਦੀਆਂ ਹਨ; ਬੰਦੇ ਵੀ ਇਸੇ ਤਰ੍ਹਾਂ ਤੁਰ ਜਾਂਦੇ ਹਨ।",
+    "en": "Katik is October-November, Chet March-April and Savan July-August. Cranes, forest fires and lightning each come in their season and pass; so do people.",
     "from": [
      0
     ],
@@ -249,13 +235,13 @@
       "fact": "each comes in its own season and passes, and so do people",
       "type": "commentary",
       "source": "Darpan, Ang 488, the meaning of bandhs 6 and 7; Santhya, pothi 6, Ang 488, the same bandh (four examples of the world's passing)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Katik is October-November, Chet March-April, Savan July-August",
       "type": "language",
       "source": "platts, kārttik (Oct.-Nov.), ćait and sāwan (July-August)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -270,21 +256,21 @@
       "fact": "khevat is the boatman, here the great leaders",
       "type": "commentary",
       "source": "Darpan, Ang 488, word meanings and meaning of bandh 8",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the boatmen are the souls that drive the boat of the body",
       "type": "commentary",
       "source": "Santhya, pothi 6, Ang 488, commentary on ਖੇਵਟ ਕਿੰਨਿ ਗਏ",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "489.1": [
    {
-    "pa": "ਮੰਦਰ ਦੀ ਪੂਜਾ ਵਿੱਚ ਚੰਦਨ ਦੀ ਲੱਕੜ ਨੂੰ ਪਾਣੀ ਨਾਲ ਸਿਲ ਉੱਤੇ ਘਸਾ ਕੇ ਲੇਪ ਬਣਾਉਂਦੇ ਹਨ, ਉਸ ਵਿੱਚ ਕੇਸਰ ਰਲਾਉਂਦੇ ਹਨ, ਅਤੇ ਮੂਰਤੀ ਨੂੰ ਨੁਹਾ ਕੇ ਉਸ ਉੱਤੇ ਲਾਉਂਦੇ ਹਨ।",
-    "en": "In temple worship sandalwood is rubbed with water on a stone to make a paste, saffron is mixed into it, and it is put on the image after the image has been bathed.",
+    "pa": "ਮੰਦਰ ਦੀ ਪੂਜਾ ਵਿੱਚ ਚੰਦਨ ਦੀ ਲੱਕੜ ਨੂੰ ਪਾਣੀ ਨਾਲ ਸਿਲ ਉੱਤੇ ਘਸਾ ਕੇ ਲੇਪ ਬਣਾਉਂਦੇ ਹਨ, ਅਤੇ ਕੇਸਰ ਨਾਲ ਮੂਰਤੀ ਨੂੰ ਚੜ੍ਹਾਉਂਦੇ ਹਨ।",
+    "en": "In temple worship sandalwood is rubbed with water on a stone to make a paste, and it is offered to the image with saffron.",
     "from": [
      0
     ],
@@ -293,19 +279,14 @@
       "fact": "the ursa is the stone on which sandalwood is rubbed, and kungu is saffron",
       "type": "commentary",
       "source": "Darpan, Ang 489, word meanings of ਤੇਰਾ ਨਾਮੁ ਕਰੀ ਚਨਣਾਠੀਆ",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "in worship sandalwood is rubbed with water and offered to the image, with saffron",
       "type": "scripture",
       "source": "guru-granth-sahib 694.4 (ਨਾਮੁ ਤੇਰੋ ਉਰਸਾ ਨਾਮੁ ਤੇਰਾ ਕੇਸਰੋ ... ਘਸਿ ਜਪੇ ਨਾਮੁ ਲੇ ਤੁਝਹਿ ਕਉ ਚਾਰੇ); Darpan on the same",
-      "check": null
-     },
-     {
-      "fact": "the images are washed",
-      "type": "scripture",
-      "source": "guru-granth-sahib 489.1 (ਬਾਹਰਿ ਦੇਵ ਪਖਾਲੀਅਹਿ)",
-      "check": null
+      "check": "corrected",
+      "was": "the footnote said the paste is put on the image after it has been bathed; no source gives that order"
      }
     ]
    }
@@ -356,19 +337,20 @@
       "fact": "the Guru tells his own experience: the Sikh, through the Guru, became the Guru",
       "type": "commentary",
       "source": "Santhya, pothi 7, Ang 490, the meaning of bandh 4",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "anyone who takes the Guru's refuge takes on the Guru's form",
       "type": "commentary",
       "source": "Darpan, Ang 490, the meaning of bandh 4",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Amar Das was Guru Angad's Sikh and was made Guru by him in 1552",
       "type": "history",
-      "source": "https://en.wikipedia.org/wiki/Guru_Amar_Das ; https://www.twinkl.com/homework-help/religion-homework-help/sikhism/guru-amar-das",
-      "check": null
+      "source": "https://en.wikipedia.org/wiki/Guru_Amar_Das ; https://eos.learnpunjabi.org/AMAR%20DAS%20GURU%20(1479-1574).html",
+      "check": "corrected",
+      "was": "one of the two web pages (twinkl.com) did not show its article; another source took its place"
      }
     ]
    }
@@ -387,24 +369,6 @@
     "from": [
      0
     ]
-   },
-   {
-    "pa": "ਇੱਥੇ ਪਾਰਸ ਗੁਰੂ ਹੈ, ਜੋ ਆਪਣੇ ਨਾਲ ਜੁੜਨ ਵਾਲੇ ਨੂੰ ਸਿਰਫ਼ ਸੋਨਾ ਨਹੀਂ, ਆਪਣੇ ਵਰਗਾ ਪਾਰਸ ਬਣਾ ਦਿੰਦਾ ਹੈ।",
-    "en": "Here the paras is the Guru, who makes the one who meets him not merely gold but a paras like himself.",
-    "facts": [
-     {
-      "fact": "meeting the Guru, one becomes a paras oneself",
-      "type": "scripture",
-      "source": "guru-granth-sahib 491.2 (ਸਤਗੁਰੁ ਭੇਟੇ ਤਾ ਪਾਰਸੁ ਹੋਵੈ), 27.1 (ਪਾਰਸਿ ਪਰਸਿਐ ਪਾਰਸੁ ਹੋਇ)",
-      "check": null
-     },
-     {
-      "fact": "the stone turns metal to gold",
-      "type": "commentary",
-      "source": "Darpan, Ang 491, word meaning of ਪਾਰਸੁ",
-      "check": null
-     }
-    ]
    }
   ],
   "491.3": [
@@ -419,7 +383,7 @@
       "fact": "a holy city of the Hindus on the Ganges, and a centre of learning through the ages",
       "type": "history",
       "source": "https://www.newworldencyclopedia.org/entry/Benares ; https://worldatlas.com/cities/varanasi-india.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -436,13 +400,13 @@
       "fact": "Kamala is a name of Lakshmi",
       "type": "language",
       "source": "monier-williams, kamalā; apte, kamalā",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "riddhi is prosperity and wealth; siddhi, a miraculous power gained by yoga",
       "type": "language",
       "source": "monier-williams, ṛddhi and siddhi",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -465,13 +429,13 @@
       "fact": "the crane leaves her young behind, and her remembering rears them",
       "type": "commentary",
       "source": "Santhya, pothi 1, on Ang 10, commentary on the same shabad; Darpan, Ang 10",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the demoiselle crane (koonj) breeds in Central Eurasia and winters in the Indian subcontinent",
       "type": "history",
-      "source": "https://en.wikipedia.org/wiki/Demoiselle_crane ; https://biozoojournals.ro/nwjz/content/v21n2/nwjz_251601_Zulfiqar.pdf (as recorded for 10.2 in 01.json)",
-      "check": null
+      "source": "https://en.wikipedia.org/wiki/Demoiselle_crane ; https://biozoojournals.ro/nwjz/content/v21n2/nwjz_251601_Zulfiqar.pdf",
+      "check": "confirmed"
      }
     ]
    }
@@ -504,19 +468,19 @@
       "fact": "hymns of all four are in the Granth",
       "type": "scripture",
       "source": "guru-granth-sahib 485.1 (Namdev), 92.1 (Trilochan), 484.4 (Kabir), 486.2 (Ravidas)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Namdev a calico printer, Kabir a weaver of a low family, Ravidas a Chamar, low in caste",
       "type": "scripture",
       "source": "guru-granth-sahib 487.3, 486.4",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Namdev's caste was held low",
       "type": "commentary",
       "source": "Darpan, Ang 485, the note before the meaning of ਮਨੁ ਮੇਰੋ ਗਜੁ",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -545,23 +509,24 @@
   ],
   "500.5": [
    {
-    "pa": "ਪਰੰਪਰਾ ਅਨੁਸਾਰ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਇਸ ਸ਼ਬਦ ਵਿੱਚ ਪ੍ਰਭੂ ਦਾ ਸ਼ੁਕਰ ਕਰਦੇ ਹਨ ਕਿ ਉਹਨਾਂ ਦੇ ਪੁੱਤਰ, ਬਾਲਕ ਹਰਿਗੋਬਿੰਦ ਜੀ (ਬਾਅਦ ਵਿੱਚ ਛੇਵੇਂ ਗੁਰੂ), ਦਾ ਚੇਚਕ (ਮਾਤਾ) ਦਾ ਤਾਪ ਉਤਰ ਗਿਆ।",
-    "en": "By tradition Guru Arjan Dev Ji thanks God in this shabad that his son, the child Hargobind, later the Sixth Guru, recovered from the fever of smallpox.",
+    "pa": "ਦਰਪਣ ਅਤੇ ਸੰਥਿਆ ਅਨੁਸਾਰ ਇਹ ਤਾਪ ਚੇਚਕ (ਮਾਤਾ) ਦਾ ਸੀ: ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦੇ ਪੁੱਤਰ, ਬਾਲਕ ਹਰਿਗੋਬਿੰਦ ਜੀ (ਬਾਅਦ ਵਿੱਚ ਛੇਵੇਂ ਗੁਰੂ), ਇਸ ਤੋਂ ਰਾਜ਼ੀ ਹੋ ਗਏ, ਅਤੇ ਇਸ ਸ਼ਬਦ ਵਿੱਚ ਪ੍ਰਭੂ ਦਾ ਸ਼ੁਕਰ ਹੈ।",
+    "en": "By the Darpan and the Santhya, the fever was smallpox: the child Hargobind, Guru Arjan Dev Ji's son and later the Sixth Guru, recovered from it, and this shabad gives thanks to God.",
     "from": [
      0
     ],
     "facts": [
      {
-      "fact": "the shabad gives thanks that the child Hargobind's fever, most likely that of smallpox, had gone",
+      "fact": "the fever was that of smallpox, and the child Hargobind recovered; the shabad gives thanks",
       "type": "commentary",
-      "source": "Santhya, pothi 7, Ang 500, commentary on ਆਪਨੇ ਸੇਵਕ ਕੀ / ਹਰਿਗੋਬਿਦੁ ਰਖਿਓ",
-      "check": null
+      "source": "Santhya, pothi 7, Ang 500, introduction and commentary on the shabad; Darpan, Ang 500, the meaning of bandh 1 and the note after it",
+      "check": "corrected",
+      "was": "called it a tradition only; two commentaries say it, and are now named"
      },
      {
       "fact": "Guru Hargobind, son of Guru Arjan Dev Ji and the Sixth Guru, had smallpox as a child",
       "type": "history",
-      "source": "https://eos.learnpunjabi.org/HARGOBIND%20GURU%20(1595-1644).html ; https://www.allaboutsikhs.com/sikh-gurus-their-lives-and-teachings-guru-arjan-dev (as recorded for 200.3 in 10.json)",
-      "check": null
+      "source": "https://eos.learnpunjabi.org/HARGOBIND%20GURU%20(1595-1644).html ; https://www.allaboutsikhs.com/sikh-gurus-their-lives-and-teachings-guru-arjan-dev",
+      "check": "confirmed"
      }
     ]
    }
@@ -600,13 +565,13 @@
       "fact": "the fig tree with roots above and branches below, whose leaves are the Vedic hymns",
       "type": "scripture",
       "source": "bhagavad-gita 15.1-15.2",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "here the tree is Maya, whose root is God above her power, and the spread of the world is under it",
       "type": "commentary",
       "source": "Darpan, Ang 503, the meaning of bandh 2",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -628,14 +593,14 @@
      {
       "fact": "sunn is where nothing at all exists: God alone, when there is no world",
       "type": "commentary",
-      "source": "Darpan, Ang 250, on ਸੁੰਨ",
-      "check": null
+      "source": "Darpan, Ang 250, on ਸੁੰਨ and the meaning of the pauri; Darpan, Ang 503, the meaning of bandh 2 (God alone, before water, land and sky)",
+      "check": "confirmed"
      },
      {
       "fact": "before creation there was no water, land or sky, only God in his own trance",
       "type": "scripture",
       "source": "guru-granth-sahib 503.2 (ਸੁੰਨ ਸਮਾਧਿ ਰਹਹਿ ਲਿਵ ਲਾਗੇ ... ਤਦਿ ਪਾਣੀ ਥਲੁ ਧਰਣਿ ਗਗਨੁ)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -648,41 +613,20 @@
   ],
   "506.1": [
    {
-    "pa": "ਉਸ ਸਮੇਂ ਰਾਸਧਾਰੀਏ ਕ੍ਰਿਸ਼ਨ ਜੀ ਦੀ ਲੀਲਾ (ਰਾਸ) ਨੱਚ ਕੇ ਵਿਖਾਉਂਦੇ ਸਨ ਅਤੇ ਇਸ ਨਾਚ ਨੂੰ ਭਗਤੀ ਮੰਨਿਆ ਜਾਂਦਾ ਸੀ। ਦਰਪਣ ਅਨੁਸਾਰ ਗੁਰੂ ਜੀ ਇੱਥੇ ਸਰੀਰ ਦੀ ਥਾਂ ਮਨ ਨਚਾਉਣ ਦੀ ਗੱਲ ਕਰਦੇ ਹਨ, ਯਾਨੀ ਗੁਰੂ ਦੇ ਹੁਕਮ ਵਿੱਚ ਤੁਰਨਾ।",
-    "en": "In those days troupes danced the story of Krishna (raas), and this dancing was held to be worship. By the Darpan, the Guru speaks here of making the mind dance in place of the body, that is, of moving at the Guru's command.",
+    "pa": "ਉਸ ਸਮੇਂ ਰਾਸਧਾਰੀਏ ਕ੍ਰਿਸ਼ਨ ਜੀ ਦੀ ਲੀਲਾ (ਰਾਸ) ਨੱਚ ਕੇ ਵਿਖਾਉਂਦੇ ਸਨ ਅਤੇ ਇਸ ਨਾਚ ਨੂੰ ਭਗਤੀ ਮੰਨਿਆ ਜਾਂਦਾ ਸੀ। ਦਰਪਣ ਅਤੇ ਸੰਥਿਆ ਅਨੁਸਾਰ ਇੱਥੇ ਗੁਰੂ ਜੀ ਦਾ ਇਸ਼ਾਰਾ ਉਸੇ ਨਾਚ ਵੱਲ ਹੈ।",
+    "en": "In those days troupes danced the story of Krishna (raas), and this dancing was held to be worship. By the Darpan and the Santhya, the Guru has that dancing in view here.",
     "facts": [
      {
-      "fact": "raas dancers dance and are called devotees; the Guru makes the mind dance instead, which is to walk in the Guru's command",
+      "fact": "the hymn has in view the raas troupes, whose dancing was called devotion",
       "type": "commentary",
-      "source": "Darpan, Ang 506, the meaning of the Rahao and bandh 1",
-      "check": null
+      "source": "Darpan, Ang 506, the meaning of bandh 1; Santhya, pothi 7, Ang 506, commentary on the Ashtapadi",
+      "check": "confirmed"
      },
      {
-      "fact": "dancing in raas was taken for devotion in the Gurus' time",
+      "fact": "raas was danced in devotion to Krishna and taken for worship in the Gurus' time",
       "type": "commentary",
-      "source": "Darpan and Santhya (pothi 5), Ang 350, shabad 6",
-      "check": null
-     }
-    ]
-   },
-   {
-    "pa": "ਹਿੰਦੂ ਵਿਸ਼ਵਾਸ ਵਿੱਚ ਸ਼ਕਤੀ ਦੇਵੀ ਹੈ, ਜਿਸ ਨੂੰ ਸ਼ਿਵ ਦੀ ਤਾਕਤ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ। ਇੱਥੇ ਸ਼ਿਵ ਪਰਮਾਤਮਾ ਹੈ ਅਤੇ ਸ਼ਕਤੀ ਮਾਇਆ।",
-    "en": "In Hindu belief Shakti is the goddess, held to be Shiv's power. Here Shiv is God, and Shakti is Maya.",
-    "from": [
-     0
-    ],
-    "facts": [
-     {
-      "fact": "sakti is Maya, and siv God, the source of good",
-      "type": "commentary",
-      "source": "Darpan, Ang 506, word meanings of bandh 3",
-      "check": null
-     },
-     {
-      "fact": "Shakti is a god's active power, thought of as a goddess, his wife; chiefly Shiva's",
-      "type": "language",
-      "source": "monier-williams, śakti; shiva-purana 1.19.15, 3.3.24",
-      "check": null
+      "source": "Darpan, Ang 350, shabad 6, the meaning of bandh 1 and the Rahao; Santhya, pothi 5, Ang 350, the same shabad",
+      "check": "confirmed"
      }
     ]
    },
@@ -754,9 +698,15 @@
     "from": 0,
     "why": "a plain word of address; the meaning turns it each time ('O dear Lord', 'O God')"
    }
+  ],
+  "506.1": [
+   {
+    "from": 0,
+    "why": "the meaning says it: 'Shakti (Maya)' and 'the house of Shiv (the Lord)', with no sleep in the one and the world asleep in the other"
+   }
   ]
  },
  "meaning_fixes": [],
  "new_shared": {},
- "checked": false
+ "checked": true
 }
