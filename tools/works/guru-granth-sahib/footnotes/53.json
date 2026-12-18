@@ -1,0 +1,905 @@
+{
+ "notes": {
+  "1154.1": [
+   {
+    "key": "prahlad"
+   },
+   {
+    "key": "sanda-marka"
+   },
+   {
+    "pa": "ਲੱਛਮੀ: ਧਨ ਦੀ ਦੇਵੀ, ਪੁਰਾਣਾਂ ਵਿੱਚ ਵਿਸ਼ਨੂੰ ਦੀ ਪਤਨੀ। ਪੁਰਾਣਾਂ ਦੀ ਕਥਾ ਵਿੱਚ ਹਰਣਾਖਸ਼ ਨੂੰ ਮਾਰ ਕੇ ਨਰਸਿੰਘ ਇੰਨੇ ਗੁੱਸੇ ਵਿੱਚ ਸੀ ਕਿ ਕੋਈ ਦੇਵਤਾ ਨੇੜੇ ਨਾ ਗਿਆ। ਦੇਵਤਿਆਂ ਨੇ ਲੱਛਮੀ ਨੂੰ ਭੇਜਿਆ, ਪਰ ਉਹ ਵੀ ਡਰ ਗਈ। ਫਿਰ ਬਾਲਕ ਪ੍ਰਹਿਲਾਦ ਗਿਆ ਅਤੇ ਉਸ ਦਾ ਗੁੱਸਾ ਠੰਢਾ ਹੋਇਆ।",
+    "en": "Lakshmi: the goddess of wealth, in the Puranas the wife of Vishnu. In their story Narsingh was so angry after killing Harnakhash that no god went near him. They sent Lakshmi, but she too was afraid. Then the boy Prahlad went, and his anger cooled.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Lakshmi is the goddess of wealth and wife of Vishnu",
+      "type": "language",
+      "source": "monier-williams, lakṣmī",
+      "check": null
+     },
+     {
+      "fact": "no god dared go near the angry Narasimha; Lakshmi was sent and was afraid; Prahlad went up and bowed at his feet, and the Lord was filled with compassion",
+      "type": "scripture",
+      "source": "bhagavata-purana 7.9.1-7.9.5",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "1156.1": [
+   {
+    "key": "brahma-vishnu-shiva"
+   },
+   {
+    "key": "baikunth",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "sanak"
+   }
+  ],
+  "1157.3": [
+   {
+    "key": "ravan"
+   }
+  ],
+  "1158.1": [
+   {
+    "pa": "ਜੰਗਮ: ਸ਼ਿਵ ਨੂੰ ਮੰਨਣ ਵਾਲੇ ਸਾਧੂ, ਜੋ ਟੱਲੀਆਂ ਵਜਾ ਕੇ ਮੰਗਦੇ ਫਿਰਦੇ ਹਨ।",
+    "en": "Jangams: holy men devoted to Shiva, who go about ringing bells and asking for alms.",
+    "facts": [
+     {
+      "fact": "Jangams are worshippers of Shiva who ring bells and beg",
+      "type": "commentary",
+      "source": "Darpan, Ang 149 (word note on ਜੰਗਮ); Darpan, Ang 1158 (a Shaiva order)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "1158.2": [
+   {
+    "pa": "ਮੱਕਾ: ਅਰਬ ਦਾ ਉਹ ਸ਼ਹਿਰ ਜਿੱਥੇ ਮੁਸਲਮਾਨ ਹੱਜ ਕਰਨ ਜਾਂਦੇ ਹਨ। ਕਿਬਲਾ: ਉੱਥੋਂ ਦਾ ਕਾਬਾ, ਜਿਸ ਵੱਲ ਮੂੰਹ ਕਰ ਕੇ ਉਹ ਨਮਾਜ਼ ਪੜ੍ਹਦੇ ਹਨ। ਬਿਸਮਿਲ: ਜਾਨਵਰ ਕੋਹਣ ਵੇਲੇ ਮੁਸਲਮਾਨ 'ਬਿਸਮਿੱਲਾ' (ਅੱਲਾ ਦੇ ਨਾਂ ਤੇ) ਕਹਿੰਦੇ ਹਨ; ਇੱਥੋਂ ਇਸ ਦਾ ਮਤਲਬ ਕੋਹਣਾ ਬਣ ਗਿਆ।",
+    "en": "Mecca: the city in Arabia where Muslims go on the Hajj. Qibla: the Kaaba there, towards which they turn in prayer. Bismil: when slaughtering an animal Muslims say 'bismillah' (in Allah's name), and so the word came to mean slaughter.",
+    "facts": [
+     {
+      "fact": "Mecca is the Arabian city of the Hajj, and the qibla the Kaaba to which Muslims turn",
+      "type": "commentary",
+      "source": "Darpan, Ang 1158 (ਮਕਾ, ਕਿਬਲਾ)",
+      "check": null
+     },
+     {
+      "fact": "Muslims turn towards the Kaaba in prayer",
+      "type": "history",
+      "source": "https://www.iis.ac.uk/scholarly-contributions/kaba-or-kaaba/ (as at 480.1)",
+      "check": null
+     },
+     {
+      "fact": "bismil comes from the bismillah said at the killing of an animal",
+      "type": "commentary",
+      "source": "Darpan, Ang 1158 (ਮਿਸਿਮਿਲਿ)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "1158.3": [
+   {
+    "pa": "ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਲੋਕ ਕਬੀਰ ਜੀ ਨੂੰ ਭੰਡਦੇ ਸਨ ਕਿ ਉਹ ਫ਼ਕੀਰਾਂ ਨਾਲ ਰਲ ਕੇ ਵਿਗੜ ਗਏ ਹਨ। ਕਬੀਰ ਜੀ ਲੋਕਾਂ ਦਾ ਉਹੀ ਲਫ਼ਜ਼ ਲੈ ਕੇ ਜਵਾਬ ਦਿੰਦੇ ਹਨ।",
+    "en": "By the Faridkot Teeka, people ran Kabir down, saying that he had been spoiled by keeping company with faqirs. He takes up their own word in his answer.",
+    "facts": [
+     {
+      "fact": "people slandered Kabir, saying he had gone bad by mixing with faqirs, and this shabad is his reply",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 1158 (before ਗੰਗਾ ਕੈ ਸੰਗਿ ਸਲਿਤਾ ਬਿਗਰੀ, faridkot.txt lines 137998-138001)",
+      "check": null
+     },
+     {
+      "fact": "it is in people's eyes that Kabir has been spoiled",
+      "type": "commentary",
+      "source": "Darpan, Ang 1158 (ਅਰਥ, Rahao)",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "sandalwood",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "paras",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1158.5": [
+   {
+    "pa": "ਕਬੀਰ ਜੀ ਜੁਲਾਹੇ ਸਨ, ਅਤੇ ਕੱਪੜਾ ਬੁਣਨ ਦੀ ਮਿਸਾਲ ਆਪਣੇ ਹੀ ਕੰਮ ਤੋਂ ਦਿੰਦੇ ਹਨ। ਦਰਪਣ ਅਨੁਸਾਰ ਇੱਥੇ ਬੁਣਨਾ ਮਨ ਨੂੰ ਪ੍ਰਭੂ ਦੇ ਚਰਨਾਂ ਨਾਲ ਜੋੜੀ ਜਾਣਾ ਹੈ।",
+    "en": "Kabir was a weaver, and he takes the picture of weaving from his own work. By the Darpan, the weaving here is to keep joining the mind to the Lord's feet.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Kabir was a weaver by caste and draws the image from his trade; the weaving is joining the mind to God's feet",
+      "type": "commentary",
+      "source": "Darpan, Ang 1158-1159 (the note under ਉਲਟਿ ਜਾਤਿ ਕੁਲ; darpan.txt lines 144906-144908)",
+      "check": null
+     },
+     {
+      "fact": "Kabir was a weaver",
+      "type": "scripture",
+      "source": "guru-granth-sahib 328.5, 482.3",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "1159.2": [
+   {
+    "key": "saringpani"
+   }
+  ],
+  "1159.3": [
+   {
+    "pa": "ਕਬੀਰ ਜੀ ਇੱਥੇ ਜੋਗੀਆਂ ਦੇ ਲਫ਼ਜ਼ ਵਰਤਦੇ ਹਨ। ਜੋਗੀਆਂ ਦੀ ਬੋਲੀ ਵਿੱਚ ਮੂਲ ਦੁਆਰ ਰੀੜ੍ਹ ਦਾ ਹੇਠਲਾ ਸਿਰਾ ਹੈ, ਸੂਰਜ ਅਤੇ ਚੰਦ ਸੱਜੀ ਅਤੇ ਖੱਬੀ ਨਾਸ ਦਾ ਸਾਹ, ਪੱਛਮੀ ਦੁਆਰ ਪਿੱਠ ਵਾਲੇ ਪਾਸੇ ਦਾ ਰਾਹ, ਅਤੇ ਮੇਰ-ਡੰਡ ਰੀੜ੍ਹ। ਦਰਪਣ ਅਨੁਸਾਰ ਇੱਥੇ ਮੂਲ ਪ੍ਰਭੂ ਹੈ, ਸੂਰਜ ਮਨ ਦੀ ਤਪਸ਼, ਚੰਦ ਸ਼ਾਂਤੀ, ਅਤੇ ਪੱਛਮ ਅਗਿਆਨ ਦਾ ਹਨੇਰਾ।",
+    "en": "Kabir uses the yogis' words here. In their speech the root door is the base of the spine, the sun and the moon the breath of the right and left nostrils, the western door the way up the back, and the Meru staff the spine. By the Darpan, here the root is God, the sun the mind's heat, the moon its peace, and the west the dark of ignorance.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the yogic sense: the root opening closed, sun and moon the pingala and ida breaths on the right and left, the western door the back, the Meru staff the spine",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 1159 (on ਮੂਲ ਦੁਆਰੈ ਬੰਧਿਆ ਬੰਧੁ to ਮੇਰ ਡੰਡ, faridkot.txt lines 138160-138176); Shabdarth (SGPC 2009, vol. 4), Ang 1159 (Kabir uses the words of yoga)",
+      "check": null
+     },
+     {
+      "fact": "the root is God, the source of the world; the sun heat, the moon peace, the west the dark of ignorance",
+      "type": "commentary",
+      "source": "Darpan, Ang 1159 (ਮੂਲ, ਰਵਿ, ਚੰਦੁ, ਪਛਮ ਦੁਆਰੈ)",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "tenth-gate",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1159.4": [
+   {
+    "key": "qazi"
+   },
+   {
+    "key": "gorakh",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1160.1": [
+   {
+    "pa": "ਇਹ ਸ਼ਬਦ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦਾ ਹੈ, ਪਰ ਅਖ਼ੀਰ ਵਿੱਚ ਨਾਨਕ ਦੀ ਥਾਂ ਕਬੀਰ ਜੀ ਦਾ ਨਾਂ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ਗੁਰੂ ਜੀ ਇੱਥੇ ਕਬੀਰ ਜੀ ਦੇ ਪਿਛਲੇ ਸ਼ਬਦ ਦੀ ਆਖ਼ਰੀ ਗੱਲ ਖੋਲ੍ਹਦੇ ਹਨ: ਰੱਬ ਮੂਰਤੀ ਵਿੱਚ ਨਹੀਂ, ਸਭ ਵਿੱਚ ਵੱਸਦਾ ਹੈ। ਮੁਰਦਾ ਇੱਥੇ ਪੱਥਰ ਦੀ ਬੇਜਾਨ ਮੂਰਤੀ ਹੈ।",
+    "en": "This shabad is by Guru Arjan Dev Ji, but it closes with Kabir's name instead of Nanak's. By the Darpan, the Guru opens out the last thought of Kabir's shabad just before it: God is not in an image but in everyone. The corpse here is the lifeless stone image.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the heading gives the Fifth Guru, the closing name is Kabir, and the Guru explains the end of Kabir's shabad 11, so that God is not taken to sit in one image",
+      "type": "commentary",
+      "source": "Darpan, Ang 1160 (the notes before and after the shabad)",
+      "check": null
+     },
+     {
+      "fact": "the corpse is the lifeless stone image",
+      "type": "commentary",
+      "source": "Shabdarth (SGPC 2009, vol. 4), Ang 1160 (note on ਮਿਰਤਕ)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "1160.2": [
+   {
+    "key": "five-creatures"
+   },
+   {
+    "pa": "ਚੌਰਾਸੀ ਸਿੱਧ ਅਤੇ ਨੌਂ ਨਾਥ: ਜੋਗੀਆਂ ਦੇ ਵੱਡੇ ਗੁਰੂ। ਛੇ ਜਤੀ (ਜਿਨ੍ਹਾਂ ਕਾਮ ਨੂੰ ਵੱਸ ਵਿੱਚ ਰੱਖਿਆ): ਪਰੰਪਰਾ ਅਨੁਸਾਰ ਹਨੂਮਾਨ, ਭੀਸ਼ਮ, ਲਛਮਣ, ਭੈਰਵ, ਗੋਰਖ ਅਤੇ ਦੱਤਾਤ੍ਰੇਯ।",
+    "en": "The eighty-four Siddhas and the nine Naths: the great masters of the yogis. The six celibates (jatis), who kept lust under control: by tradition Hanuman, Bhishma, Lakshman, Bhairav, Gorakh and Dattatreya.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the six jatis are these six",
+      "type": "tradition",
+      "source": "Darpan, Ang 1160 (ਛਿਅ ਜਤੀ); Faridkot Teeka and Shabdarth, Ang 1160, the same six",
+      "check": null
+     },
+     {
+      "fact": "the nine Naths are the great masters of the yogis",
+      "type": "commentary",
+      "source": "Darpan, Ang 839-840 (ਨਵੇ ਨਾਥ)",
+      "check": null
+     },
+     {
+      "fact": "the eighty-four Siddhas are masters of yoga",
+      "type": "language",
+      "source": "https://en.wikipedia.org/wiki/Mahasiddha ; Darpan, Ang 1160 (ਸਿਧ ਚਉਰਾਸੀਹ)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "1161.1": [
+   {
+    "pa": "ਸੱਤਰ ਸੌ ਸਰਦਾਰ: ਟੀਕਿਆਂ ਅਨੁਸਾਰ ਉਹ ਸੱਤ ਹਜ਼ਾਰ ਫ਼ਰਿਸ਼ਤੇ, ਜੋ ਰੱਬ ਨੇ ਜਬਰਾਈਲ ਨਾਲ ਮੁਹੰਮਦ ਸਾਹਿਬ ਕੋਲ ਵੱਡੀ ਆਇਤ ਪਹੁੰਚਾਉਣ ਲਈ ਭੇਜੇ। ਸਵਾ ਲੱਖ ਪੈਗ਼ੰਬਰ: ਇਸਲਾਮੀ ਰਵਾਇਤ ਵਿੱਚ ਪੈਗ਼ੰਬਰਾਂ ਦੀ ਗਿਣਤੀ ਇੱਕ ਲੱਖ ਚੌਵੀ ਹਜ਼ਾਰ ਦੱਸੀ ਜਾਂਦੀ ਹੈ।",
+    "en": "The seventy hundred commanders: by the commentaries, the seven thousand angels God sent with Gabriel to carry the great verse (ayat) to Muhammad. The one and a quarter lakh prophets: Islamic tradition gives their number as 124,000.",
+    "facts": [
+     {
+      "fact": "the seven thousand angels sent with Gabriel to bring the great ayat to Muhammad",
+      "type": "commentary",
+      "source": "Darpan, Ang 1161 (ਸਤਰਿ ਸੈਇ ਸਲਾਰ); Shabdarth (SGPC 2009, vol. 4), Ang 1161 (note on ਸਲਾਰ)",
+      "check": null
+     },
+     {
+      "fact": "the prophets are counted in tradition as 124,000",
+      "type": "tradition",
+      "source": "https://al-islam.org/node/34281 ; https://juancole.com/library/dictionary-of-islam-hughes/prophet",
+      "check": null
+     }
+    ]
+   },
+   {
+    "pa": "ਬਾਬਾ ਆਦਮ: ਯਹੂਦੀਆਂ, ਈਸਾਈਆਂ ਅਤੇ ਮੁਸਲਮਾਨਾਂ ਅਨੁਸਾਰ ਦੁਨੀਆ ਦਾ ਪਹਿਲਾ ਬੰਦਾ। ਉਹ ਬਹਿਸ਼ਤ ਵਿੱਚ ਰਹਿੰਦਾ ਸੀ, ਪਰ ਜਿਸ ਰੁੱਖ ਤੋਂ ਰੱਬ ਨੇ ਰੋਕਿਆ ਸੀ, ਉਸੇ ਦਾ ਫਲ ਖਾ ਲਿਆ, ਅਤੇ ਬਹਿਸ਼ਤ ਵਿੱਚੋਂ ਕੱਢਿਆ ਗਿਆ।",
+    "en": "Baba Adam: for Jews, Christians and Muslims the first man. He lived in paradise, but he ate from the tree God had forbidden and was sent out.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Adam was the first human, placed in paradise, ate of the forbidden tree and was sent down to earth",
+      "type": "tradition",
+      "source": "https://en.wikipedia.org/wiki/Adam_in_Islam ; platts, ādam",
+      "check": null
+     },
+     {
+      "fact": "the line refers to his being soon put out of paradise",
+      "type": "commentary",
+      "source": "Darpan, Ang 1161 (ਭਿਸਤਿ ਘਨੇਰੀ ਪਾਈ); Shabdarth (SGPC 2009, vol. 4), Ang 1161 (he disobeyed)",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "kateb"
+   }
+  ],
+  "1161.2": [
+   {
+    "key": "baikunth"
+   }
+  ],
+  "1161.3": [
+   {
+    "pa": "ਕਿਲ੍ਹਾ ਇੱਥੇ ਸਰੀਰ ਹੈ, ਜਿਸ ਦਾ ਆਕੀ ਰਾਜਾ ਮਨ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ਦੋਹਰੀ ਕੰਧ ਦੂਜਾ ਭਾਵ (ਪ੍ਰਭੂ ਤੋਂ ਬਿਨਾਂ ਹੋਰ ਦਾ ਮੋਹ) ਹੈ, ਅਤੇ ਤੀਹਰੀ ਖਾਈ ਮਾਇਆ ਦੇ ਤਿੰਨ ਗੁਣ। ਪੰਝੀ: ਸਾਂਖ ਸ਼ਾਸਤਰ ਦੇ ਪੰਝੀ ਤੱਤ, ਜਿਨ੍ਹਾਂ ਤੋਂ ਉਹ ਦੁਨੀਆ ਬਣੀ ਮੰਨਦਾ ਹੈ।",
+    "en": "The fortress here is the body, and its rebel king is the mind. By the Darpan, the double wall is duality (love of something other than God) and the triple moat Maya's three qualities. The twenty-five: the principles out of which, in the Sankhya school of philosophy, the world is made.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the double wall is duality and the triple moat the three qualities",
+      "type": "commentary",
+      "source": "Darpan, Ang 1161 (ਦੋਵਰ ਕੋਟ, ਤੇਵਰ ਖਾਈ); Shabdarth (SGPC 2009, vol. 4), Ang 1161, the same",
+      "check": null
+     },
+     {
+      "fact": "the twenty-five are the principles of Sankhya, from primal nature to the conscious self",
+      "type": "commentary",
+      "source": "Darpan, Ang 1161 (ਪਚੀਸ and the list after the shabad)",
+      "check": null
+     },
+     {
+      "fact": "the fortress is the body, where the mind is king",
+      "type": "commentary",
+      "source": "Darpan, Ang 1161 (ਅਰਥ)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "1162.1": [
+   {
+    "pa": "ਕਬੀਰ ਜੀ ਇੱਥੇ ਆਪਣੇ ਨਾਲ ਬੀਤੀ ਦੱਸਦੇ ਹਨ। ਰਵਾਇਤ ਹੈ ਕਿ ਬਨਾਰਸ ਵਿੱਚ ਵਿਰੋਧੀਆਂ ਨੇ ਸੁਲਤਾਨ ਸਿਕੰਦਰ ਲੋਧੀ ਕੋਲ ਉਹਨਾਂ ਦੀ ਸ਼ਿਕਾਇਤ ਕੀਤੀ, ਅਤੇ ਉਹਨਾਂ ਨੂੰ ਜ਼ੰਜੀਰਾਂ ਨਾਲ ਬੰਨ੍ਹ ਕੇ ਡੋਬਣ ਲਈ ਗੰਗਾ ਵਿੱਚ ਸੁੱਟਿਆ ਗਿਆ। ਜ਼ੰਜੀਰ ਟੁੱਟ ਗਈ ਅਤੇ ਉਹ ਬਚ ਗਏ।",
+    "en": "Kabir tells here of something that happened to him. By tradition his opponents in Banaras accused him before Sultan Sikandar Lodi, and he was bound in chains and thrown into the Ganga to drown. The chain broke and he was saved.",
+    "facts": [
+     {
+      "fact": "Kabir tells of his own ordeal: chained, taken into the Ganga, the chain broken by a wave",
+      "type": "scripture",
+      "source": "guru-granth-sahib 1162.1; Darpan, Ang 1162 (the note before the shabad: an ordeal brought on him by his opponents)",
+      "check": null
+     },
+     {
+      "fact": "the king had him thrown into the Ganga, to drown him, at the word of his opponents",
+      "type": "tradition",
+      "source": "Shabdarth (SGPC 2009, vol. 4), Ang 1162 (note on ਜੰਜੀਰ); Faridkot Teeka, Ang 1162 (before ਗੰਗ ਗੁਸਾਇਨਿ, faridkot.txt lines 138486-138488)",
+      "check": null
+     },
+     {
+      "fact": "the king was Sikandar Lodi, to whom Kabir had been accused",
+      "type": "tradition",
+      "source": "https://sikhnet.com/node/92604 ; https://blog.sufinama.org/kabir-as-depicted-in-the-persian-sufistic-and-historical-works-dr-qamaruddin/",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "1162.2": [
+   {
+    "pa": "ਬਾਰਾਂ ਪੱਤੀਆਂ ਵਾਲਾ ਦਿਲ: ਜੋਗੀ ਦਿਲ ਨੂੰ ਬਾਰਾਂ ਪੱਤੀਆਂ ਵਾਲਾ ਕੰਵਲ ਮੰਨਦੇ ਸਨ। ਦਰਪਣ ਅਨੁਸਾਰ ਇੱਥੇ ਭਾਵ ਹੈ ਪੂਰਾ ਖਿੜਿਆ ਦਿਲ।",
+    "en": "The twelve-petalled heart: the yogis pictured the heart as a lotus of twelve petals. By the Darpan, here it means a heart in full bloom.",
+    "facts": [
+     {
+      "fact": "in yoga the heart lotus has twelve petals",
+      "type": "tradition",
+      "source": "https://en.wikipedia.org/wiki/Anahata ; Shabdarth, Ang 970 (note 21)",
+      "check": null
+     },
+     {
+      "fact": "here it is the heart like a twelve-petalled lotus, fully opened",
+      "type": "commentary",
+      "source": "Darpan, Ang 1162 (ਦੁਆਦਸ ਦਲ ਅਭ)",
+      "check": null
+     }
+    ]
+   },
+   {
+    "pa": "ਸੋਹੰ: ਸੰਸਕ੍ਰਿਤ ਵਿੱਚ 'ਉਹ ਮੈਂ ਹਾਂ'। ਭਾਵ ਇਹ ਪਛਾਣ ਕਿ ਮੇਰੇ ਅੰਦਰ ਉਸੇ ਇੱਕ ਪ੍ਰਭੂ ਦੀ ਜੋਤ ਹੈ।",
+    "en": "Sohang: Sanskrit for 'he am I'; that is, knowing that the light within me is the light of the one Lord.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "sohang is so'ham, he am I",
+      "type": "language",
+      "source": "Darpan, Ang 60 (ਸੋਹੰ); Shabdarth (SGPC 2009, vol. 4), Ang 1162 (note 20)",
+      "check": null
+     },
+     {
+      "fact": "the line before says the One in the universe is in the body too",
+      "type": "scripture",
+      "source": "guru-granth-sahib 1162.2 (ਸੋ ਬ੍ਰਹਮੰਡਿ ਪਿੰਡਿ ਸੋ ਜਾਨੁ); Darpan, Ang 1162",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "1162.3": [
+   {
+    "pa": "ਕੈਲਾਸ਼: ਹਿਮਾਲਾ ਦਾ ਪਹਾੜ, ਜਿਸ ਨੂੰ ਸ਼ਿਵ ਦਾ ਘਰ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ। ਬਾਸਕ: ਪੁਰਾਣਾਂ ਵਿੱਚ ਨਾਗਾਂ ਦਾ ਰਾਜਾ; ਦਰਪਣ ਇੱਥੇ ਇਸ ਨੂੰ ਸ਼ੇਸ਼ਨਾਗ ਦੱਸਦਾ ਹੈ, ਜੋ ਪੁਰਾਣਾਂ ਵਿੱਚ ਵਿਸ਼ਨੂੰ ਦੀ ਸੇਜ ਹੈ।",
+    "en": "Kailash: a mountain in the Himalaya, held to be Shiva's home. Basak (Vasuki): in the Puranas the king of the snakes; the Darpan takes him here as Sheshnag, who in the Puranas is Vishnu's bed.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Kailasa is a Himalayan mountain, the paradise of Shiva",
+      "type": "language",
+      "source": "monier-williams, kailāsa; Shabdarth (SGPC 2009, vol. 4), Ang 1162 (note 26)",
+      "check": null
+     },
+     {
+      "fact": "Vasuki is the king of the serpents",
+      "type": "scripture",
+      "source": "bhagavata-purana 5.24.31, 8.7.2",
+      "check": null
+     },
+     {
+      "fact": "Basak here is Sheshnag",
+      "type": "commentary",
+      "source": "Darpan, Ang 1163 (ਬਾਸਕ—ਸ਼ੇਸ਼ਨਾਗ)",
+      "check": null
+     },
+     {
+      "fact": "Vishnu lies on the serpent Shesha",
+      "type": "scripture",
+      "source": "bhagavata-purana 3.8.10, 3.11.31",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "bal"
+   },
+   {
+    "key": "ravan"
+   },
+   {
+    "key": "duryodhan",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "saringpani"
+   }
+  ],
+  "1163.2": [
+   {
+    "key": "narhari"
+   },
+   {
+    "pa": "ਬੱਤੀ ਲੱਛਣ: ਪੁਰਾਣੇ ਖ਼ਿਆਲ ਅਨੁਸਾਰ ਬਹੁਤ ਸੋਹਣੇ ਬੰਦੇ ਦੇ ਸਰੀਰ ਵਿੱਚ ਸੁੰਦਰਤਾ ਦੀਆਂ ਬੱਤੀ ਨਿਸ਼ਾਨੀਆਂ ਹੁੰਦੀਆਂ ਹਨ। ਪਰ ਨੱਕ ਨਾ ਹੋਵੇ ਤਾਂ ਸਭ ਬੇਕਾਰ; ਭਗਤੀ ਤੋਂ ਬਿਨਾਂ ਬੰਦਾ ਵੀ ਇਹੋ ਜਿਹਾ ਹੈ।",
+    "en": "The thirty-two marks: by an old idea, a very handsome man has thirty-two marks of beauty on his body. Without a nose they all go for nothing; so it is with a person without devotion.",
+    "facts": [
+     {
+      "fact": "thirty-two marks of beauty are counted in a man",
+      "type": "commentary",
+      "source": "Darpan, Ang 1163 (ਬਤੀਸ ਲਖਨਾ)",
+      "check": null
+     },
+     {
+      "fact": "as a man with every mark but no nose is not handsome, so is one with no devotion or a divided mind",
+      "type": "commentary",
+      "source": "Darpan, Ang 1163 (ਅਰਥ); Faridkot Teeka, Ang 1163 (faridkot.txt lines 138716-138718)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "1163.3": [
+   {
+    "pa": "ਪਰੰਪਰਾ (ਭਾਈ ਗੁਰਦਾਸ ਜੀ ਵੀ ਦੱਸਦੇ ਹਨ): ਨਾਮਦੇਵ ਜੀ ਦੇ ਪਿਉ ਕੰਮ ਗਏ, ਅਤੇ ਕਹਿ ਗਏ ਕਿ ਠਾਕੁਰ ਨੂੰ ਦੁੱਧ ਪਿਆ ਦੇਈਂ। ਉਹਨਾਂ ਦੇ ਪਿਆਰ ਨੂੰ ਵੇਖ ਕੇ ਪ੍ਰਭੂ ਨੇ ਆਪ ਆ ਕੇ ਦੁੱਧ ਪੀਤਾ। ਦਰਪਣ ਅਨੁਸਾਰ ਸੋਨੇ ਦੀ ਕਟੋਰੀ ਪਵਿੱਤਰ ਦਿਲ ਹੈ, ਅਤੇ ਅੰਮ੍ਰਿਤ ਪ੍ਰਭੂ ਦਾ ਨਾਮ।",
+    "en": "By tradition, told by Bhai Gurdas too, Namdev's father went away on some work and told him to give the Thakur (the Lord's image) his milk. Seeing his love, the Lord came himself and drank it. By the Darpan, the golden bowl is a pure heart and the Amrit is God's Name.",
+    "facts": [
+     {
+      "fact": "Namdev's father, going out on work, told him to serve the Thakur milk; the Lord appeared and drank the bowl",
+      "type": "tradition",
+      "source": "Bhai Gurdas, Vaar 10, pauri 11 (https://www.igurbani.com/shabad/myhp)",
+      "check": null
+     },
+     {
+      "fact": "the golden bowl is the purified heart, filled with the Amrit of the Name",
+      "type": "commentary",
+      "source": "Darpan, Ang 1163 (ਸੋਇਨ ਕਟੋਰੀ; darpan.txt lines 145574-145582)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "1164.3": [
+   {
+    "key": "namdev-temple"
+   }
+  ],
+  "1164.5": [
+   {
+    "pa": "ਸਿੰਬਲ: ਇੱਕ ਉੱਚਾ ਰੁੱਖ, ਜਿਸ ਨੂੰ ਵੱਡੇ ਲਾਲ ਫੁੱਲ ਲੱਗਦੇ ਹਨ। ਤੋਤਾ ਫੁੱਲ ਵੇਖ ਕੇ ਫਲ ਖਾਣ ਦੀ ਆਸ ਵਿੱਚ ਆ ਬੈਠਦਾ ਹੈ, ਪਰ ਫਲ ਵਿੱਚੋਂ ਸਿਰਫ਼ ਰੂੰ ਨਿਕਲਦੀ ਹੈ।",
+    "en": "The simbal (silk-cotton): a tall tree with big red flowers. Seeing the flowers, the parrot settles on it hoping to eat the fruit, but there is nothing in the fruit but cotton floss.",
+    "facts": [
+     {
+      "fact": "the parrot is drawn by the simbal's red flowers and comes for the fruit, which holds only floss",
+      "type": "commentary",
+      "source": "Darpan, the note on images in its explanation of Farid's saloks (darpan.txt lines 170399-170401)",
+      "check": null
+     },
+     {
+      "fact": "a tall tree with red flowers and pods of cotton-like floss",
+      "type": "history",
+      "source": "https://en.wikipedia.org/wiki/Bombax_ceiba (as at 470.4)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "1165.1": [
+   {
+    "key": "prahlad"
+   },
+   {
+    "key": "sanda-marka"
+   },
+   {
+    "pa": "ਪੁਰਾਣਾਂ ਦੀ ਕਥਾ ਵਿੱਚ ਹਰਣਾਖਸ਼ ਨੇ ਪ੍ਰਹਿਲਾਦ ਨੂੰ ਮਾਰਨ ਲਈ ਪਹਾੜ ਤੋਂ ਸੁਟਵਾਇਆ, ਅੱਗ ਵਿੱਚ ਪਾਇਆ ਅਤੇ ਹੋਰ ਕਈ ਢੰਗ ਵਰਤੇ, ਪਰ ਉਸ ਦਾ ਕੁਝ ਨਾ ਵਿਗੜਿਆ।",
+    "en": "In the Puranas' story Harnakhash tried to kill Prahlad by having him thrown from a mountain, put in fire, and in many other ways, but he came to no harm.",
+    "facts": [
+     {
+      "fact": "the king had his son thrown from mountain peaks and into fire, and tried many other means, but could not kill him",
+      "type": "scripture",
+      "source": "bhagavata-purana 7.5.42-7.5.44",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "1165.2": [
+   {
+    "key": "bithal",
+    "from": [
+     0
+    ]
+   },
+   {
+    "pa": "ਦਰਪਣ ਅਤੇ ਸ਼ਬਦਾਰਥ ਅਨੁਸਾਰ ਇਹ ਸੁਲਤਾਨ ਦਿੱਲੀ ਦਾ ਮੁਹੰਮਦ ਬਿਨ ਤੁਗ਼ਲਕ ਸੀ (ਰਾਜ ੧੩੨੫-੧੩੫੧); ਫ਼ਰੀਦਕੋਟ ਵਾਲਾ ਟੀਕਾ ਸਲੀਮ ਸ਼ਾਹ ਦਾ ਨਾਂ ਲੈਂਦਾ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ਉਸ ਨੇ ਗਾਂ ਜਿਵਾਉਣ ਲਈ ਇੱਕ ਪਹਿਰ (ਅੱਠ ਘੜੀਆਂ, ਭਾਵ ਤਿੰਨ ਘੰਟੇ) ਦਿੱਤਾ ਸੀ; ਸੱਤ ਘੜੀਆਂ ਲੰਘ ਗਈਆਂ ਸਨ।",
+    "en": "By the Darpan and the Shabdarth, this Sultan was Muhammad bin Tughlaq of Delhi (ruled 1325–1351); the Faridkot Teeka names Salim Shah. By the Darpan, he had given one watch (eight gharis, that is, three hours) for the cow to be brought to life; seven gharis had gone by.",
+    "facts": [
+     {
+      "fact": "the Sultan was Muhammad bin Tughlaq",
+      "type": "commentary",
+      "source": "Darpan, Ang 1165-1166 (ਅਰਥ, stanza 1); Shabdarth (SGPC 2009, vol. 4), Ang 1165 (note 27)",
+      "check": null
+     },
+     {
+      "fact": "he ruled 1325 to 1351",
+      "type": "history",
+      "source": "https://en.wikipedia.org/wiki/Muhammad_bin_Tughluq ; https://en.wikiquote.org/wiki/Sultan_Muhammad_b._Tughluq",
+      "check": null
+     },
+     {
+      "fact": "the Faridkot Teeka names Salim Shah",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 1165 (before ਸੁਲਤਾਨੁ ਪੂਛੈ, faridkot.txt lines 138951-138954)",
+      "check": null
+     },
+     {
+      "fact": "the king had given one pahar for it",
+      "type": "commentary",
+      "source": "Darpan, Ang 1166 (ਅਰਥ, stanza 14)",
+      "check": null
+     },
+     {
+      "fact": "a watch is three hours and a ghari 24 minutes, so eight gharis are about a watch",
+      "type": "language",
+      "source": "platts, gharī and pahar; shared notes eight-watches and ghariyal",
+      "check": null
+     }
+    ]
+   },
+   {
+    "pa": "ਗਰੁੜ: ਪੁਰਾਣਾਂ ਵਿੱਚ ਪੰਛੀਆਂ ਦਾ ਰਾਜਾ, ਜਿਸ ਉੱਤੇ ਵਿਸ਼ਨੂੰ ਸਵਾਰੀ ਕਰਦਾ ਹੈ।",
+    "en": "Garur (Garuda): in the Puranas the king of birds, on whom Vishnu rides.",
+    "facts": [
+     {
+      "fact": "Garuda, king of birds, is Vishnu's mount",
+      "type": "scripture",
+      "source": "bhagavata-purana 8.4.26; monier-williams, garuḍa",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "1166.1": [
+   {
+    "key": "namdev-temple"
+   },
+   {
+    "pa": "ਰਵਾਇਤ ਹੈ ਕਿ ਨਾਮਦੇਵ ਜੀ ਦੀ ਕੁੱਲੀ (ਛੱਪਰੀ) ਪ੍ਰਭੂ ਨੇ ਆਪ ਬਣਾਈ। ਮੰਜੇ ਦੀ ਕਹਾਣੀ: ਇੱਕ ਬਾਦਸ਼ਾਹ ਨੇ ਉਹਨਾਂ ਨੂੰ ਮੰਜਾ ਦਿੱਤਾ, ਜੋ ਉਹਨਾਂ ਨੇ ਦਰਿਆ ਵਿੱਚ ਸੁੱਟ ਦਿੱਤਾ। ਬਾਦਸ਼ਾਹ ਨੇ ਵਾਪਸ ਮੰਗਿਆ, ਤਾਂ ਉਹ ਦਰਿਆ ਵਿੱਚੋਂ ਕੱਢ ਕੇ ਦੇ ਦਿੱਤਾ।",
+    "en": "By tradition God himself built Namdev's hut. The story of the bed: a king gave him a bed, and he threw it into the river. When the king asked for it back, he brought it out of the river and gave it.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "God himself made Namdev's hut",
+      "type": "tradition",
+      "source": "Faridkot Teeka and Darpan, Ang 1167 (ਛਾਪਰਿ ਛਾਈ); Bhai Gurdas, Vaar 10, pauri 11, as at 657.1",
+      "check": null
+     },
+     {
+      "fact": "the bed given by the king, thrown in the river and brought out again when he asked for it",
+      "type": "tradition",
+      "source": "Darpan, Ang 1167 (ਸਿਹਜ, darpan.txt lines 145956-145958); Faridkot Teeka, Ang 1167",
+      "check": null
+     }
+    ]
+   },
+   {
+    "pa": "ਵਿਸ਼ਨੂੰ ਦੇ ਭਗਤ ਦੁਆਰਕਾ (ਕ੍ਰਿਸ਼ਨ ਜੀ ਦੇ ਸ਼ਹਿਰ) ਜਾ ਕੇ ਆਪਣੇ ਸਰੀਰ ਉੱਤੇ ਉਸ ਦੇ ਚੱਕਰ ਦੇ ਨਿਸ਼ਾਨ ਲਵਾਉਂਦੇ ਸਨ। ਸ਼ਿਵ ਨੂੰ ਮੰਨਣ ਵਾਲੇ ਬਾਰਾਂ ਖ਼ਾਸ ਸ਼ਿਵ-ਲਿੰਗਾਂ ਦੀ ਪੂਜਾ ਨੂੰ ਬਹੁਤ ਵੱਡਾ ਪੁੰਨ ਗਿਣਦੇ ਹਨ।",
+    "en": "Devotees of Vishnu went to Dwarka, Krishna's city, and had the marks of his discus put on their bodies. Devotees of Shiva count the worship of twelve special lingas (his symbols) a very great merit.",
+    "facts": [
+     {
+      "fact": "Bairagis go to Dwarka and have the discus marked on their bodies",
+      "type": "commentary",
+      "source": "Darpan, Ang 1167 (ਅਰਥ, stanza 7); Faridkot Teeka, Ang 1167",
+      "check": null
+     },
+     {
+      "fact": "the twelve are Shiva-lingas",
+      "type": "commentary",
+      "source": "Darpan, Ang 1167 (ਦੁਆਦਸ ਸੇਵਾ)",
+      "check": null
+     },
+     {
+      "fact": "twelve jyotirlingas, which bring enjoyment and liberation",
+      "type": "scripture",
+      "source": "shiva-purana 3.42.1, 3.42.57",
+      "check": null
+     },
+     {
+      "fact": "Dwarka was Krishna's city",
+      "type": "scripture",
+      "source": "bhagavata-purana 1.10.27",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "1167.1": [
+   {
+    "key": "paras"
+   }
+  ],
+  "1167.2": [
+   {
+    "pa": "ਕਲੰਦਰ ਅਤੇ ਅਬਦਾਲ: ਥਾਂ-ਥਾਂ ਫਿਰਨ ਵਾਲੇ ਮੁਸਲਮਾਨ ਫ਼ਕੀਰ, ਜੋ ਟੋਪੀ, ਚੋਲਾ ਅਤੇ ਤੰਬਾ ਪਾਉਂਦੇ ਤੇ ਹੱਥ ਵਿੱਚ ਡੰਡਾ ਰੱਖਦੇ ਸਨ। ਨਾਮਦੇਵ ਜੀ ਪ੍ਰਭੂ ਨੂੰ ਇਸੇ ਪਹਿਰਾਵੇ ਵਿੱਚ ਵੇਖਦੇ ਹਨ।",
+    "en": "Kalandar and Abdal: wandering Muslim faqirs, who wore a cap, a long robe and a loose lower cloth, and carried a club. Namdev sees God in this dress.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "a qalandar is a wandering Muslim holy man who has given up everything; abdal, a class of wandering Muslim saints",
+      "type": "language",
+      "source": "platts, qalandar; abdāl",
+      "check": null
+     },
+     {
+      "fact": "their dress is a pointed cap, long robe and tamba, and they carry a club; Namdev describes God in this form",
+      "type": "commentary",
+      "source": "Darpan, Ang 1167 (the notes on ਅਬਦਾਲੀ ਭੇਸਵਾ, ਇਜਾਰਾ and ਮੁਦਗਰੁ)",
+      "check": null
+     }
+    ]
+   },
+   {
+    "pa": "ਛੈਣੇ ਖੋਹਣ ਵਾਲੀ ਗੱਲ: ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਪ੍ਰਭੂ ਕਲੰਦਰ ਬਣ ਕੇ ਆਇਆ ਅਤੇ ਨਾਮਦੇਵ ਜੀ ਦੇ ਛੈਣੇ ਖੋਹ ਲਏ। ਦਰਪਣ ਅਨੁਸਾਰ ਭਾਵ ਹੈ ਕਿ ਉਹਨਾਂ ਨੂੰ ਮੰਦਰ ਵਿੱਚੋਂ ਕਢਵਾ ਦਿੱਤਾ ਗਿਆ, ਜਿੱਥੇ ਛੈਣੇ ਵੱਜਦੇ ਹਨ।",
+    "en": "The cymbals: by the Faridkot Teeka, God came as a Kalandar and took Namdev's cymbals away. By the Darpan, it means that he was put out of the temple, where cymbals are played.",
+    "facts": [
+     {
+      "fact": "God came in a Kalandar's dress and snatched the cymbals",
+      "type": "tradition",
+      "source": "Faridkot Teeka, Ang 1167 (before ਆਉ ਕਲੰਦਰ)",
+      "check": null
+     },
+     {
+      "fact": "to have the cymbals snatched is to have been put out of the temple",
+      "type": "commentary",
+      "source": "Darpan, Ang 1167 (ਤਾਲ ਛਿਨਾਏ)",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "eighteen-loads"
+   }
+  ],
+  "1168.1": [
+   {
+    "key": "basant"
+   }
+  ],
+  "1168.2": [
+   {
+    "pa": "ਸੱਠ ਸੰਮਤ: ਹਿੰਦੂ ਜੰਤਰੀ ਵਿੱਚ ਸੱਠ ਸਾਲਾਂ ਦਾ ਚੱਕਰ, ਜਿਸ ਦੇ ਹਰ ਸਾਲ ਦਾ ਆਪਣਾ ਨਾਂ ਹੈ। ਵੀਹ-ਵੀਹ ਸਾਲ ਬ੍ਰਹਮਾ, ਵਿਸ਼ਨੂੰ ਅਤੇ ਸ਼ਿਵ ਦੇ ਅਸਰ ਹੇਠ ਮੰਨੇ ਜਾਂਦੇ ਹਨ।",
+    "en": "The sixty years (sathi sambat): in the Hindu calendar a cycle of sixty years, each with its own name. They are held to pass under Brahma, Vishnu and Shiva, twenty years under each.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "a cycle of sixty years, each with its name, in three twenties given to Brahma, Vishnu and Shiva",
+      "type": "tradition",
+      "source": "https://en.wikipedia.org/wiki/Samvatsara ; monier-williams, ṣaṣṭi-saṃvatsara",
+      "check": null
+     },
+     {
+      "fact": "the sixty are the three twenties of Brahma, Vishnu and Shiva",
+      "type": "commentary",
+      "source": "Darpan, Ang 1168 (ਸਠਿ ਸੰਬਤਿ); Shabdarth (SGPC 2009, vol. 4), Ang 1168",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "1168.3": [
+   {
+    "key": "chauka"
+   },
+   {
+    "pa": "ਜੱਗ ਵਾਲੀ ਅੱਗ: ਲੱਕੜ ਦੇ ਦੋ ਟੋਟੇ ਆਪਸ ਵਿੱਚ ਰਗੜ ਕੇ ਬਾਲੀ ਅੱਗ। ਜੱਗਾਂ ਵਿੱਚ ਇਸੇ ਨੂੰ ਸੁੱਚੀ ਮੰਨਿਆ ਜਾਂਦਾ ਸੀ।",
+    "en": "Fire as for a sacrifice (yajna): fire lit by rubbing two pieces of wood together. At sacrifices this was the fire held to be pure.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the sacrificial fire is made by turning one stick fast in another, and is held pure and used at yajnas",
+      "type": "commentary",
+      "source": "Darpan, Ang 1168-1169 (ਕਰੰਤੇ ਕੀ ਆਗਿ)",
+      "check": null
+     },
+     {
+      "fact": "the arani is the piece of wood rubbed to kindle fire",
+      "type": "language",
+      "source": "monier-williams, araṇi",
+      "check": null
+     }
+    ]
+   },
+   {
+    "pa": "ਜੰਗਮ: ਸ਼ਿਵ ਨੂੰ ਮੰਨਣ ਵਾਲੇ ਸਾਧੂ, ਜੋ ਟੱਲੀਆਂ ਵਜਾ ਕੇ ਮੰਗਦੇ ਫਿਰਦੇ ਹਨ।",
+    "en": "Jangams: holy men devoted to Shiva, who go about ringing bells and asking for alms.",
+    "facts": [
+     {
+      "fact": "Jangams are worshippers of Shiva who ring bells and beg",
+      "type": "commentary",
+      "source": "Darpan, Ang 149 (word note on ਜੰਗਮ); Darpan, Ang 1158 (a Shaiva order)",
+      "check": null
+     }
+    ],
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1169.1": [
+   {
+    "pa": "ਦਿਗੰਬਰ (ਜਿਸ ਦੇ ਕੱਪੜੇ ਖੁੱਲ੍ਹਾ ਅਸਮਾਨ ਹੀ ਹੈ): ਨੰਗਾ ਰਹਿਣ ਵਾਲਾ ਜੈਨ ਸਾਧੂ।",
+    "en": "Digambar (one whose clothes are the open sky): a Jain holy man who goes naked.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "digambar is one who has made the directions his clothing, a naked holy man",
+      "type": "commentary",
+      "source": "Darpan, Ang 1169 (ਦਿਗੰਬਰੁ); monier-williams, digambara (sky-clothed; a naked mendicant, especially Jain)",
+      "check": null
+     },
+     {
+      "fact": "a naked Jain",
+      "type": "commentary",
+      "source": "Darpan, Ang 356 (ਦਿਗੰਬਰੁ)",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "tenth-gate",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1170.3": [
+   {
+    "key": "basant-hindol",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "salagram",
+    "from": [
+     0
+    ]
+   },
+   {
+    "pa": "ਤੁਲਸੀ ਦੀ ਮਾਲਾ: ਤੁਲਸੀ ਦੇ ਮਣਕਿਆਂ ਦੀ ਮਾਲਾ, ਜੋ ਵਿਸ਼ਨੂੰ ਦੇ ਭਗਤ (ਵੈਸ਼ਨਵ) ਪਾਉਂਦੇ ਹਨ।",
+    "en": "The rosary of tulsi: beads made from the tulsi (holy basil) plant, worn by Vaishnavs, the devotees of Vishnu.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Vaishnavs wear the tulsi rosary",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 973 (ਖੇਚਰ ਭੂਚਰ ਤੁਲਸੀ ਮਾਲਾ)",
+      "check": null
+     },
+     {
+      "fact": "tulsi is holy basil, revered by the worshippers of Vishnu",
+      "type": "language",
+      "source": "monier-williams and apte, tulasī",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "heron",
+    "from": [
+     1
+    ]
+   }
+  ],
+  "1171.1": [
+   {
+    "key": "peke-sahure"
+   }
+  ],
+  "1171.2": [
+   {
+    "pa": "ਦੋ ਮਾਵਾਂ ਅਤੇ ਦੋ ਪਿਉ: ਦਰਪਣ ਅਨੁਸਾਰ ਮਨ ਦੀਆਂ ਮਾਵਾਂ ਅਕਲ ਅਤੇ ਅਗਿਆਨ ਹਨ, ਅਤੇ ਪਿਉ ਪਰਮਾਤਮਾ ਅਤੇ ਮਾਇਆ ਵਿੱਚ ਘਿਰਿਆ ਜੀਵ। ਫ਼ਰੀਦਕੋਟ ਵਾਲਾ ਟੀਕਾ ਕਈ ਅਰਥ ਦਿੰਦਾ ਹੈ, ਜਿਵੇਂ ਦੋ ਅੱਖਾਂ ਅਤੇ ਦੋ ਕੰਨ, ਜਿਨ੍ਹਾਂ ਨਾਲ ਵੇਖ-ਸੁਣ ਕੇ ਮਨ ਵਿੱਚ ਖ਼ਿਆਲ ਜੰਮਦੇ ਹਨ।",
+    "en": "The two mothers and two fathers: by the Darpan, the mind's mothers are wisdom and ignorance, and its fathers are God and the soul caught in Maya. The Faridkot Teeka gives several readings, such as the two eyes and the two ears, since thoughts are born in the mind from what is seen and heard.",
+    "facts": [
+     {
+      "fact": "mothers: wisdom and ignorance; fathers: God and the soul wrapped in Maya",
+      "type": "commentary",
+      "source": "Darpan, Ang 1171 (ਦੁਇ ਮਾਈ, ਦੁਇ ਬਾਪਾ)",
+      "check": null
+     },
+     {
+      "fact": "eyes the mothers and ears the fathers, among other readings",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 1171 (faridkot.txt lines 139672-139682)",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "fire-in-wood"
+   },
+   {
+    "pa": "ਤੋਲਾ ਅਤੇ ਮਾਸਾ: ਸੋਨਾ ਤੋਲਣ ਦੇ ਵੱਟੇ; ਬਾਰਾਂ ਮਾਸਿਆਂ ਦਾ ਇੱਕ ਤੋਲਾ। ਭਾਵ ਮਨ ਪਲ ਵਿੱਚ ਵੱਡਾ ਹੋ ਜਾਂਦਾ ਹੈ, ਪਲ ਵਿੱਚ ਛੋਟਾ।",
+    "en": "Tola and masha: weights for gold; twelve mashas make a tola. That is, the mind is big one moment and small the next.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "a masha is the twelfth part of a tola",
+      "type": "commentary",
+      "source": "Darpan, Ang 1171 (ਮਾਸਾ); platts, tolā, māshā",
+      "check": null
+     },
+     {
+      "fact": "the mind now swells, now shrinks",
+      "type": "commentary",
+      "source": "Faridkot Teeka and Darpan, Ang 1171 (ਖਿਨੁ ਤੋਲਾ ਖਿਨੁ ਮਾਸਾ)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "1172.2": [
+   {
+    "key": "four-fires",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1175.3": [
+   {
+    "key": "kalyug"
+   }
+  ]
+ },
+ "dropped": {
+  "1175.2": [
+   {
+    "from": 0,
+    "why": "a plain name of God, or a term: the tapped word explains it",
+    "en": "The nine treasures (nav nidh): in Puranic lore, the nine treasures of Kuber, the god of wealth; here, every kind of wealth.",
+    "pa": "ਨੌਂ ਨਿਧੀਆਂ: ਪੁਰਾਣਿਕ ਕਥਾ ਅਨੁਸਾਰ ਧਨ ਦੇ ਦੇਵਤੇ ਕੁਬੇਰ ਦੇ ਨੌਂ ਖ਼ਜ਼ਾਨੇ; ਇੱਥੇ ਹਰ ਤਰ੍ਹਾਂ ਦਾ ਧਨ।"
+   }
+  ]
+ },
+ "meaning_fixes": [],
+ "new_shared": {},
+ "checked": false
+}

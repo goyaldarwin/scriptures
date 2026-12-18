@@ -32,13 +32,13 @@
       "fact": "the drum the Veda beat is the way of ritual, and most people look to it",
       "type": "commentary",
       "source": "Darpan, Ang 1091 (on ਮਾਂਦਲੁ ਬੇਦਿ ਸਿ ਬਾਜਣੋ)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the Veda's drum tells of works, worship, sacrifice, alms and penance",
       "type": "commentary",
       "source": "Faridkot Teeka, Ang 1091 (on ਮਾਂਦਲੁ ਬੇਦਿ ਸਿ ਬਾਜਣੋ)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -91,28 +91,35 @@
   ],
   "1096.2": [
    {
-    "pa": "ਕੱਖਾਂ ਦਾ ਛੱਪਰ ਬੰਦੇ ਦਾ ਸਰੀਰ ਹੈ; ਅੱਗ, ਦਰਪਣ ਅਨੁਸਾਰ, ਤ੍ਰਿਸ਼ਨਾ (ਲਾਲਚ) ਦੀ ਅੱਗ ਹੈ।",
-    "en": "The straw hut is the person's body; the fire, by the Darpan, is the fire of craving.",
+    "pa": "ਕੱਖਾਂ ਦਾ ਛੱਪਰ ਬੰਦੇ ਦਾ ਸਰੀਰ ਹੈ। ਅੱਗ ਦਰਪਣ ਅਨੁਸਾਰ ਤ੍ਰਿਸ਼ਨਾ (ਲਾਲਚ) ਦੀ ਹੈ, ਅਤੇ ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਮੌਤ ਦੀ।",
+    "en": "The straw hut is the person's body. The fire is craving by the Darpan, and death by the Faridkot Teeka.",
     "facts": [
      {
       "fact": "the hut is the body",
       "type": "commentary",
       "source": "Darpan, Ang 1096 (on ਗਹਡੜੜਾ); Faridkot Teeka, the same salok",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the fire is the fire of craving",
       "type": "commentary",
       "source": "Darpan, Ang 1096 (on ਭਾਹਿ)",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "the fire that burns the hut is death (Kaal); in a second reading the Teeka takes the line as a grass-covered pit, the world, with the fire of craving, lust and anger in it",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 1096 (on ਗਹਡੜੜਾ)",
+      "check": "corrected",
+      "was": "gave only the Darpan's reading of the fire"
      }
     ]
    }
   ],
   "1096.3": [
    {
-    "pa": "ਦਰੂਦ: ਇੱਕ ਦੁਆ। ਈਦ ਵਰਗੇ ਦਿਨ ਮੁਸਲਮਾਨ ਰੱਬ ਦੇ ਨਾਂ ਤੇ ਕਾਜ਼ੀ ਲਈ ਚੰਗਾ ਖਾਣਾ ਪਕਾਉਂਦੇ ਸਨ। ਜਿੰਨਾ ਚਿਰ ਉਹ ਆ ਕੇ ਦਰੂਦ ਨਹੀਂ ਪੜ੍ਹਦਾ ਸੀ, ਘਰ ਵਾਲੇ ਖਾਣਾ ਸਾਹਮਣੇ ਰੱਖ ਕੇ ਉਡੀਕਦੇ ਰਹਿੰਦੇ ਸਨ।",
-    "en": "Darood: a blessing. On a holy day such as Eid, Muslims cooked good food for the qazi in God's name. Until he came and said the darood, the household sat waiting with the food before them.",
+    "pa": "ਦਰੂਦ: ਇੱਕ ਦੁਆ। ਦਰਪਣ ਅਨੁਸਾਰ, ਈਦ ਵਰਗੇ ਦਿਨ ਮੁਸਲਮਾਨ ਰੱਬ ਦੇ ਨਾਂ ਤੇ ਕਾਜ਼ੀ ਲਈ ਖਾਣਾ ਪਕਾਉਂਦੇ ਸਨ; ਜਦ ਤੱਕ ਉਹ ਆ ਕੇ ਦਰੂਦ ਨਾ ਪੜ੍ਹੇ, ਘਰ ਵਾਲੇ ਖਾਣਾ ਸਾਹਮਣੇ ਰੱਖ ਕੇ ਉਡੀਕਦੇ ਸਨ। ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਇਹ ਖਾਣਾ ਗੁਰਬਾਣੀ ਹੈ, ਜੋ ਪਹਿਲੇ ਚਾਰ ਗੁਰੂ ਸਾਹਿਬਾਨ ਨੇ ਤਿਆਰ ਕੀਤੀ; ਇਸ ਤੋਂ ਮੂੰਹ ਮੋੜਨ ਵਾਲਾ ਹੋਰ ਧਰਮਾਂ ਦੀਆਂ ਕਿਤਾਬਾਂ ਵੱਲ ਝਾਕਦਾ ਹੈ।",
+    "en": "Darood: a blessing. By the Darpan, on a day such as Eid Muslims cooked for the qazi in God's name, and till he came and said the darood the household sat waiting, the food before them. By the Faridkot Teeka this food is Gurbani, made ready by the first four Gurus; one who turns from it looks to the books of other faiths.",
     "from": [
      0
     ],
@@ -120,14 +127,21 @@
      {
       "fact": "on Eid and other holy days food was cooked for the qazi in God's name; he first said the darood, and till then the household waited with the food before them",
       "type": "commentary",
-      "source": "Darpan, Ang 1096 (on ਦਰੂਦ)",
-      "check": null
+      "source": "Darpan, Ang 1096 (on ਦਰੂਦ); Shabdarth, books/shabdarth/ocr/sgpc-2009-vol3.txt, Ang 1096, note 17 (the prayer said when food is offered on a festival; till then one sits waiting)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Guru Nanak Dev Ji ground it (composed the Bani), Guru Angad Dev Ji cooked it, Guru Amar Das Ji dressed it and Guru Ram Das Ji set it before the seekers; one turned away from the Guru's Bani looks to the books of other creeds, and gains nothing",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 1096 (on ਪੀਠਾ ਪਕਾ ਸਾਜਿਆ and ਬਾਝਹੁ ਸਤਿਗੁਰ ਆਪਣੇ)",
+      "check": "corrected",
+      "was": "gave the Darpan's reading without naming it, and not the Teeka's"
      },
      {
       "fact": "durud: benediction, blessing",
       "type": "language",
       "source": "Platts, durūd",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -141,13 +155,13 @@
       "fact": "bhusri is a loaf (rot, mann) baked on the ground, the food of the poor, who eat it with relish if the Guru is pleased",
       "type": "commentary",
       "source": "Darpan, Ang 1096 (on ਭੁਸਰੀ)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the platter is Guru Granth Sahib and the loaves are the shabads",
       "type": "commentary",
       "source": "Faridkot Teeka, Ang 1096 (on ਭੁਸਰੀਆ ਪਕਾਈਆ)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -167,20 +181,21 @@
   ],
   "1097.5": [
    {
-    "pa": "ਇੱਥੇ ਗੁੜ ਮਾਇਆ ਹੈ ਅਤੇ ਮੱਖੀ ਬੰਦੇ ਦਾ ਮਨ। ਮੱਖੀ ਗਿੱਲੇ ਗੁੜ ਤੇ ਬੈਠਦੀ ਹੈ ਤਾਂ ਉਸ ਨਾਲ ਚਿੰਬੜ ਕੇ ਉੱਥੇ ਹੀ ਮਰ ਜਾਂਦੀ ਹੈ।",
-    "en": "Here the jaggery is Maya, and the fly is a person's mind. When the fly settles on the moist jaggery it sticks to it, and dies there.",
+    "pa": "ਗੁੜ ਮਾਇਆ ਹੈ, ਅਤੇ ਮੱਖੀ ਉਹ ਬੰਦਾ ਜੋ ਉਸ ਵੱਲ ਖਿੱਚਿਆ ਜਾਂਦਾ ਹੈ। ਮੱਖੀ ਗਿੱਲੇ ਗੁੜ ਤੇ ਬੈਠਦੀ ਹੈ ਤਾਂ ਉਸ ਨਾਲ ਚਿੰਬੜ ਕੇ ਉੱਥੇ ਹੀ ਮਰ ਜਾਂਦੀ ਹੈ।",
+    "en": "The jaggery is Maya, and the fly is the person drawn to it. When the fly settles on the moist jaggery it sticks to it, and dies there.",
     "facts": [
      {
       "fact": "the fly sticks to the jaggery and dies there; so it is with people and Maya",
       "type": "commentary",
       "source": "Darpan, Ang 1097 (on ਗਿਲੀ ਗਿਲੀ ਰੋਡੜੀ)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the moist jaggery is Maya, and the fly the mind (budh) of the living being",
       "type": "commentary",
       "source": "Faridkot Teeka, Ang 1097 (on ਗਿਲੀ ਗਿਲੀ ਰੋਡੜੀ)",
-      "check": null
+      "check": "corrected",
+      "was": "the footnote gave the fly as a person's mind, the Teeka's wording alone; the Darpan has people, and both fit 'the person drawn to it'"
      }
     ]
    }
@@ -199,19 +214,19 @@
       "fact": "the cheats are lust and the rest",
       "type": "commentary",
       "source": "Darpan, Ang 1097 (pauri 10); Faridkot Teeka, the same pauri",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the great arena is the world",
       "type": "commentary",
       "source": "Darpan, Ang 1097 (pauri 10); Faridkot Teeka, the same pauri",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the fight that is won is with the vices",
       "type": "commentary",
       "source": "Faridkot Teeka, Ang 1097 (on ਜਿਤਾ ਪਾਵਾੜਾ)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -228,19 +243,19 @@
       "fact": "an imaginary town in the sky",
       "type": "language",
       "source": "monier-williams, gandharva-nagara",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "it is seen in the sky but is not really there; here the world is as false",
+      "fact": "at some times forts and towns seem to stand in the sky, though nothing is really there; here the world is as false",
       "type": "commentary",
       "source": "Faridkot Teeka, Ang 1098 (on ਗੰਧ੍ਰਬਾ ਨਗਰੀ); Darpan, Ang 1098 (ਛਲ, an illusion)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the gandharvas are the gods' musicians",
       "type": "commentary",
-      "source": "Darpan, word notes on ਗੰਧ੍ਰਬ (ਦੇਵਤਿਆਂ ਦੇ ਰਾਗੀ)",
-      "check": null
+      "source": "Darpan, Ang 456 (ਗੰਧਰਬ—ਦੇਵਤਿਆਂ ਦੇ ਰਾਗੀ)",
+      "check": "confirmed"
      }
     ]
    }
@@ -260,13 +275,13 @@
       "fact": "a fast regulated by the moon, the food lessened by a mouthful a day in the dark fortnight and raised likewise in the light one",
       "type": "language",
       "source": "monier-williams, cāndrāyaṇa",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the chandrayan fasts go by the moon",
       "type": "commentary",
       "source": "Darpan, Ang 1099 (on ਚੰਦ੍ਰਾਇਣ ਵਰਤ)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -290,30 +305,27 @@
       "fact": "Kedar, Mathura and Kashi are tiraths",
       "type": "commentary",
       "source": "Darpan, Ang 1100 (pauri 18)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Kedar is a place of Shiva in the Himalaya, with his temple",
       "type": "scripture",
       "source": "shiva-purana 3.42.3, 3.42.23-3.42.25; Darpan, Ang 654 (ਕੇਦਾਰਾ)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Krishna was born in Kans's prison at Mathura",
       "type": "scripture",
       "source": "bhagavata-purana 10.1.27-10.1.28, 10.1.66, 10.3.21, 10.3.49",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Kashi is Banaras",
       "type": "language",
       "source": "monier-williams, kāśī",
-      "check": null
+      "check": "confirmed"
      }
     ]
-   },
-   {
-    "key": "thirty-three-crore"
    },
    {
     "pa": "ਦਿਗੰਬਰ: ਨੰਗੇ ਰਹਿਣ ਵਾਲੇ ਜੈਨ ਸਾਧੂ।",
@@ -323,7 +335,7 @@
       "fact": "digambar: one clothed only in the directions (the open sky), a naked Jain holy man",
       "type": "commentary",
       "source": "Darpan, Ang 1100 (on ਦਿਗੰਬਰਾ) and Ang 356 (ਨਾਂਗਾ ਜੈਨੀ)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -345,13 +357,13 @@
       "fact": "the living beings are killed at the sacrifices, and it is taken for a work of dharma",
       "type": "commentary",
       "source": "Darpan, Ang 1103 (on ਜੀਅ ਬਧਹੁ)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "there were sacrifices in which animals were killed",
       "type": "scripture",
       "source": "bhagavata-purana 4.5.24, 7.15.49",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -383,8 +395,8 @@
   ],
   "1104.3": [
    {
-    "pa": "ਕਾਇਥ: ਕਾਇਸਥ ਜਾਤ ਦਾ ਮੁਨਸ਼ੀ। ਉਸ ਇਲਾਕੇ ਵਿੱਚ ਪਟਵਾਰੀ (ਪਿੰਡ ਦਾ ਹਿਸਾਬ ਰੱਖਣ ਵਾਲੇ) ਆਮ ਕਰਕੇ ਕਾਇਸਥ ਹੀ ਹੁੰਦੇ ਸਨ। ਇੱਥੇ ਇਹ ਪਟਵਾਰੀ ਚਿੱਤਰ-ਗੁਪਤ ਹੈ।",
-    "en": "The clerk (kayath): a man of the Kayasth caste. In that region the patwaris, who kept a village's accounts, were mostly Kayasths. Here the patwari is Chitr-Gupt.",
+    "pa": "ਕਾਇਥ: ਕਾਇਸਥ ਜਾਤ ਦਾ ਮੁਨਸ਼ੀ। ਉਸ ਇਲਾਕੇ ਵਿੱਚ ਪਟਵਾਰੀ (ਪਿੰਡ ਦਾ ਹਿਸਾਬ ਰੱਖਣ ਵਾਲੇ) ਆਮ ਕਰਕੇ ਕਾਇਸਥ ਹੀ ਹੁੰਦੇ ਸਨ।",
+    "en": "The clerk (kayath): a man of the Kayasth caste. In that region the patwaris, who kept a village's accounts, were mostly Kayasths.",
     "from": [
      0
     ],
@@ -393,19 +405,13 @@
       "fact": "kayath is a Kayasth; in that region the literate people and the patwaris were mostly Kayasths",
       "type": "commentary",
       "source": "Darpan, Ang 1104 (on ਕਾਇਥੁ)",
-      "check": null
-     },
-     {
-      "fact": "Chetu is Chitr-Gupt",
-      "type": "commentary",
-      "source": "Darpan, Ang 1104 (on ਚੇਤੂ); Faridkot Teeka, the same shabad",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the Kayasths are the writer caste",
       "type": "language",
       "source": "monier-williams, kāya-stha",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -418,28 +424,31 @@
   ],
   "1105.1": [
    {
-    "pa": "ਇਸ ਸ਼ਬਦ ਵਿੱਚ ਕਬੀਰ ਜੀ ਉਹ ਜਵਾਬ ਦੱਸਦੇ ਹਨ ਜੋ ਕ੍ਰਿਸ਼ਨ ਜੀ ਨੇ ਕੌਰਵਾਂ ਦੇ ਰਾਜੇ ਦੁਰਜੋਧਨ ਨੂੰ ਦਿੱਤਾ। ਦੁਰਜੋਧਨ ਨੇ ਗਿਲਾ ਕੀਤਾ ਸੀ ਕਿ ਉਹ ਉਸ ਦਾ ਮਹਿਲ ਛੱਡ ਕੇ ਗ਼ਰੀਬ ਬਿਦਰ ਦੇ ਘਰ ਕਿਉਂ ਠਹਿਰੇ।",
-    "en": "In this shabad Kabir gives the answer that Krishna made to Duryodhan, king of the Kauravas. Duryodhan had complained that Krishna passed by his palace and stayed in poor Bidar's house.",
+    "pa": "ਇਸ ਸ਼ਬਦ ਵਿੱਚ ਕਬੀਰ ਜੀ ਉਹ ਜਵਾਬ ਦੱਸਦੇ ਹਨ ਜੋ ਕ੍ਰਿਸ਼ਨ ਜੀ ਨੇ ਕੌਰਵਾਂ ਦੇ ਰਾਜੇ ਦੁਰਜੋਧਨ ਨੂੰ ਦਿੱਤਾ। ਉਸ ਨੇ ਗਿਲਾ ਕੀਤਾ ਸੀ ਕਿ ਕ੍ਰਿਸ਼ਨ ਜੀ ਉਸ ਦਾ ਮਹਿਲ ਛੱਡ ਕੇ ਬਿਦਰ ਦੇ ਘਰ ਕਿਉਂ ਠਹਿਰੇ। ਬਿਦਰ ਇੱਕ ਗ਼ਰੀਬ ਭਗਤ ਸੀ, ਦਾਸੀ ਦਾ ਪੁੱਤਰ।",
+    "en": "In this shabad Kabir gives the answer that Krishna made to Duryodhan, king of the Kauravas, who had complained that Krishna passed by his palace and stayed in Bidar's house. Bidar (Vidura) was a poor devotee, the son of a maidservant.",
     "from": [
      0
     ],
     "facts": [
      {
-      "fact": "the shabad gives Krishna's answer to Duryodhan, who complained that he had stayed with poor Bidar",
+      "fact": "the shabad gives Krishna's answer to Duryodhan, who complained that he had stayed with Bidar, his poor devotee",
       "type": "commentary",
       "source": "Darpan, Ang 1105 (note before the shabad); Shabdarth, books/shabdarth/ocr/sgpc-2009-vol3.txt, Ang 1105",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Krishna refused Duryodhan's hospitality and stayed with Vidura",
       "type": "scripture",
       "source": "mahabharata 5.91.15-5.91.41",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "Vidura was born of a maidservant",
+      "type": "scripture",
+      "source": "mahabharata 1.105.24-1.105.30",
+      "check": "confirmed"
      }
     ]
-   },
-   {
-    "key": "bidar"
    }
   ],
   "1105.3": [
@@ -454,13 +463,13 @@
       "fact": "the two saloks are counted with Kabir's last shabad, not apart from it",
       "type": "commentary",
       "source": "Darpan, Ang 1105 (note after the two saloks)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the hymn that follows is signed by Nama",
       "type": "scripture",
       "source": "guru-granth-sahib 1105.3",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -472,31 +481,38 @@
       "fact": "the four are salok, samip, sarup and sayuj, with these meanings",
       "type": "commentary",
       "source": "Darpan, Ang 1105 (on ਚਾਰਿ ਮੁਕਤਿ); Shabdarth, books/shabdarth/ocr/sgpc-2009-vol3.txt, Ang 1105",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "living in the same world, nearness, likeness of form and union are kinds of liberation",
       "type": "scripture",
       "source": "bhagavata-purana 3.29.13",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
    {
-    "pa": "ਸੰਖ ਅਤੇ ਚੱਕਰ ਵਿਸ਼ਨੂੰ ਦੀਆਂ ਨਿਸ਼ਾਨੀਆਂ ਹਨ। ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਭਗਤ ਮਰਨ ਤੋਂ ਬਾਅਦ ਵਿਸ਼ਨੂੰ ਵਰਗੇ ਰੂਪ ਵਿੱਚ ਬੈਕੁੰਠ ਵਿੱਚ ਸੋਭਦੇ ਹਨ, ਅਤੇ ਜਮ ਉਹਨਾਂ ਕੋਲ ਨਹੀਂ ਆਉਂਦਾ।",
-    "en": "The conch and the discus are the signs of Vishnu. By the Faridkot Teeka, after death the devotees shine in Baikunth (Vishnu's heaven) in a form like his, and Jam does not come near them.",
+    "pa": "ਸੰਖ ਅਤੇ ਚੱਕਰ ਵਿਸ਼ਨੂੰ ਦੀਆਂ ਨਿਸ਼ਾਨੀਆਂ ਹਨ। ਦਰਪਣ ਅਨੁਸਾਰ ਇਹ ਪਰਤਾਪ ਪ੍ਰਭੂ ਦਾ ਆਪਣਾ ਹੈ; ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਭਗਤਾਂ ਦਾ, ਜੋ ਮਰਨ ਤੋਂ ਬਾਅਦ ਵਿਸ਼ਨੂੰ ਵਰਗੇ ਰੂਪ ਵਿੱਚ ਬੈਕੁੰਠ (ਵਿਸ਼ਨੂੰ ਦੇ ਸੁਰਗ) ਵਿੱਚ ਸੋਭਦੇ ਹਨ।",
+    "en": "The conch and the discus are the signs of Vishnu. By the Darpan this splendour is God's own; by the Faridkot Teeka it is the devotees', who after death shine in Baikunth (Vishnu's heaven) in a form like his.",
     "facts": [
      {
       "fact": "the conch and the discus are among Vishnu's signs",
       "type": "commentary",
       "source": "Darpan, Ang 1402 (on ਸੰਖ ਚਕ੍ਰ ਗਦਾ ਪਦਮ); bhagavata-purana 8.17.4",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "the conch, discus, rosary and tilak that shine, and the splendour that frightens Jam, are God's",
+      "type": "commentary",
+      "source": "Darpan, Ang 1105 (ਅਰਥ of ਸੰਖ ਚਕ੍ਰ ਮਾਲਾ)",
+      "check": "corrected",
+      "was": "gave only the Faridkot Teeka's reading"
      },
      {
       "fact": "at death the devotees take Vishnu's form and shine in Baikunth with conch, discus, rosary and tilak; Jam fears to go near them",
       "type": "commentary",
       "source": "Faridkot Teeka, Ang 1105 (on ਸੰਖ ਚਕ੍ਰ ਮਾਲਾ)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -516,14 +532,14 @@
      {
       "fact": "Vibhishan, Ravan's brother, sought refuge with Ram",
       "type": "scripture",
-      "source": "valmiki-ramayana yuddha.17.16",
-      "check": null
+      "source": "valmiki-ramayana yuddha.17.16; Shabdarth, books/shabdarth/ocr/sgpc-2009-vol3.txt, Ang 1105 (ਰਾਵਣ ਦਾ ਭਰਾ)",
+      "check": "confirmed"
      },
      {
       "fact": "Ram had him consecrated king of Lanka",
       "type": "scripture",
       "source": "valmiki-ramayana yuddha.19.25-yuddha.19.26, yuddha.112.18",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -543,8 +559,8 @@
     ]
    },
    {
-    "pa": "ਪੁਰਾਣਾਂ ਦੀ ਕਥਾ ਵਿੱਚ, ਬਲਿ ਦਾ ਰਾਜ ਲੈਣ ਤੋਂ ਬਾਅਦ ਵਿਸ਼ਨੂੰ ਨੇ ਬਚਨ ਦਿੱਤਾ ਕਿ ਉਹ ਪਤਾਲ ਵਿੱਚ ਸਦਾ ਉਸ ਦੇ ਬੂਹੇ ਤੇ ਰਾਖਾ ਬਣ ਕੇ ਖੜ੍ਹਾ ਰਹੇਗਾ।",
-    "en": "In the Puranas' story, after taking Bali's kingdom, Vishnu promised to stand for ever at his door in the underworld as his guard.",
+    "pa": "ਕਥਾ ਵਿੱਚ, ਬਲਿ ਦਾ ਰਾਜ ਲੈਣ ਤੋਂ ਬਾਅਦ ਵਿਸ਼ਨੂੰ ਨੇ ਬਚਨ ਦਿੱਤਾ ਕਿ ਉਹ ਪਤਾਲ ਵਿੱਚ ਸਦਾ ਉਸ ਦੇ ਬੂਹੇ ਤੇ ਰਾਖਾ ਬਣ ਕੇ ਖੜ੍ਹਾ ਰਹੇਗਾ।",
+    "en": "In the story, after taking Bali's kingdom, Vishnu promised to stand for ever at his door in the underworld as his guard.",
     "from": [
      2
     ],
@@ -553,13 +569,13 @@
       "fact": "the Lord promised Bali to protect him and to be always present there, standing with a mace in hand",
       "type": "scripture",
       "source": "bhagavata-purana 8.22.35, 8.23.6, 8.23.10",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "he was sent to the underworld, and the Lord is still at his door, by his word",
       "type": "commentary",
       "source": "Darpan, Ang 1105 (on ਬਲਿ)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -569,8 +585,8 @@
     "key": "sukhmana"
    },
    {
-    "pa": "ਇੱਥੇ ਚੰਦ ਦੀ ਨਾੜੀ ਇੜਾ ਹੈ, ਸੂਰਜ ਦੀ ਪਿੰਗਲਾ ਅਤੇ ਨਾਦ ਸੁਖਮਨਾ। ਸੋਲਾਂ: ਦਰਪਣ ਅਨੁਸਾਰ ਸਾਹ ਛੱਡਣ ਵੇਲੇ 'ਓਂ' ਸੋਲਾਂ ਵਾਰੀ ਕਿਹਾ ਜਾਂਦਾ ਹੈ।",
-    "en": "Here the channel of the moon is Ida, that of the sun Pingala, and the Naad is Sukhmana. Sixteen: by the Darpan, Om is said sixteen times as the breath is let out.",
+    "pa": "ਇੱਥੇ ਚੰਦ ਇੜਾ ਹੈ ਅਤੇ ਸੂਰਜ ਪਿੰਗਲਾ। ਸੋਲਾਂ: 'ਓਂ' ਸੋਲਾਂ ਵਾਰੀ ਕਿਹਾ ਜਾਂਦਾ ਹੈ, ਦਰਪਣ ਅਨੁਸਾਰ ਸਾਹ ਛੱਡਣ ਵੇਲੇ, ਅਤੇ ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਸਾਹ ਉੱਪਰ ਚੜ੍ਹਾਉਣ ਵੇਲੇ।",
+    "en": "Here the moon is Ida and the sun Pingala. Sixteen: Om is said sixteen times, by the Darpan as the breath is let out, by the Faridkot Teeka as it is drawn up.",
     "from": [
      0
     ],
@@ -579,13 +595,20 @@
       "fact": "the moon is the left channel, the sun the right one, the Naad Sukhmana; the breath is drawn up, held and let out",
       "type": "commentary",
       "source": "Darpan, Ang 1106 (on ਚੰਦ, ਨਾਦ, ਸੂਰ)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "sixteen is the number of times Om is said as the breath is let out",
       "type": "commentary",
       "source": "Darpan, Ang 1106 (on ਖੋੜਸਾ)",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "Om is said sixteen times as the breath is given to the Tenth Gate, sixty-four times as it is held in Sukhmana, and thirty-two as it is brought down by the moon",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 1106 (on ਚੰਦ ਸਤ ਭੇਦਿਆ)",
+      "check": "corrected",
+      "was": "gave only the Darpan's reading of the sixteen"
      }
     ]
    }
@@ -597,19 +620,40 @@
   ],
   "1106.3": [
    {
-    "key": "bhagat-namdev"
-   },
-   {
-    "key": "bhagat-kabir"
-   },
-   {
-    "key": "bhagat-trilochan"
-   },
-   {
-    "key": "bhagat-sadhna"
-   },
-   {
-    "key": "bhagat-sain"
+    "pa": "ਇਹ ਪੰਜੇ ਭਗਤ ਹਨ, ਜਿਨ੍ਹਾਂ ਦੀ ਬਾਣੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਵਿੱਚ ਹੈ। ਨਾਮਦੇਵ ਜੀ ਛੀਂਬੇ (ਕੱਪੜਾ ਛਾਪਣ ਵਾਲੇ) ਸਨ, ਕਬੀਰ ਜੀ ਜੁਲਾਹੇ, ਸਧਨਾ ਜੀ ਕਸਾਈ ਅਤੇ ਸੈਣ ਜੀ ਨਾਈ; ਲੋਕ ਇਹਨਾਂ ਜਾਤਾਂ ਨੂੰ ਨੀਵੀਂ ਗਿਣਦੇ ਸਨ। ਤ੍ਰਿਲੋਚਨ ਜੀ ਨਾਮਦੇਵ ਜੀ ਦੇ ਸਮੇਂ ਦੇ ਸਨ।",
+    "en": "All five are Bhagats whose hymns are in Guru Granth Sahib. Namdev was a cloth printer, Kabir a weaver, Sadhna a butcher and Sain a barber, castes that people counted as low. Trilochan lived in Namdev's time.",
+    "facts": [
+     {
+      "fact": "hymns of all five are in the Granth",
+      "type": "scripture",
+      "source": "guru-granth-sahib 486.1 (Namdev), 482.3 (Kabir), 92.1 (Trilochan), 858.3 (Sadhna), 695.2 (Sain)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Namdev a cloth printer, Kabir a weaver, Sain a barber",
+      "type": "scripture",
+      "source": "guru-granth-sahib 487.3, 486.1, 328.5",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Sadhna was a butcher",
+      "type": "history",
+      "source": "Darpan, Ang 858 (the accounts it quotes); Faridkot Teeka, Ang 858 (ਕਸਾਈ ਜਾਤੀ ਕੇ ਭਗਤ ਸਧਨਾ ਜੀ); https://eos.learnpunjabi.org/SADHNA.html",
+      "check": "confirmed"
+     },
+     {
+      "fact": "they were of castes held low",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 1106 (on ਨਾਮਦੇਵ ਕਬੀਰੁ ਤਿਲੋਚਨੁ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Trilochan was of Namdev's time",
+      "type": "scripture",
+      "source": "guru-granth-sahib 1375.17, 1375.18",
+      "check": "confirmed"
+     }
+    ]
    }
   ],
   "1106.4": [
@@ -621,19 +665,19 @@
       "fact": "surtar are the trees of heaven; surtar is the tree that gives every fruit",
       "type": "commentary",
       "source": "Darpan, Ang 658 (ਸੁਰਤਰ); Shabdarth, books/shabdarth/ocr/sgpc-2009-vol2.txt, Ang 658, note 16",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the Parijata, a tree of heaven, grants what is asked",
       "type": "scripture",
       "source": "bhagavata-purana 8.8.6",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "chintamani is the jewel, and kamdhenu the cow of heaven, held to fulfil every wish",
       "type": "commentary",
       "source": "Darpan, Ang 658 (ਚਿੰਤਾਮਨਿ, ਕਾਮਧੇਨੁ); Shabdarth, books/shabdarth/ocr/sgpc-2009-vol2.txt, Ang 658, note 16",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -645,7 +689,7 @@
       "fact": "the thirty-four are the letters of the alphabet (four, then the twenty-five from ਕ to ਮ, then five), and stand for mere words",
       "type": "commentary",
       "source": "Darpan, Ang 658 (ਚਉਤੀਸ ਅਖਰ); Shabdarth, books/shabdarth/ocr/sgpc-2009-vol2.txt, Ang 658, note 19",
-      "check": null
+      "check": "confirmed"
      }
     ],
     "from": [
@@ -658,7 +702,7 @@
   ],
   "1107.1": [
    {
-    "pa": "ਬਾਰਹ ਮਾਹਾ (ਬਾਰਾਂ ਮਹੀਨੇ): ਸਾਲ ਦਾ ਗੀਤ, ਜਿਸ ਵਿੱਚ ਹਰ ਮਹੀਨੇ ਦੀ ਰੁੱਤ ਰਾਹੀਂ ਜੀਵ-ਵਹੁਟੀ ਦੀ ਆਪਣੇ ਪਤੀ-ਪ੍ਰਭੂ ਲਈ ਤਾਂਘ ਦੱਸੀ ਹੈ। ਪਹਿਲੇ ਚਾਰ ਛੰਤ ਤਾਂਘ ਅਤੇ ਬੇਨਤੀ ਦੇ ਹਨ; ਮਹੀਨੇ ਪੰਜਵੇਂ ਛੰਤ ਵਿੱਚ ਚੇਤ ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦੇ ਹਨ। ਅਖ਼ੀਰਲਾ ਛੰਤ ਸਾਰੇ ਸਮਿਆਂ ਨੂੰ ਚੰਗਾ ਕਹਿੰਦਾ ਹੈ।",
+    "pa": "ਬਾਰਹ ਮਾਹਾ (ਬਾਰਾਂ ਮਹੀਨੇ): ਸਾਲ ਦਾ ਗੀਤ, ਜਿਸ ਵਿੱਚ ਹਰ ਮਹੀਨੇ ਦੀ ਰੁੱਤ ਰਾਹੀਂ ਜੀਵ-ਵਹੁਟੀ ਦੀ ਆਪਣੇ ਪਤੀ-ਪ੍ਰਭੂ ਲਈ ਤਾਂਘ ਦੱਸੀ ਹੈ। ਪਹਿਲੇ ਚਾਰ ਛੰਤ ਤਾਂਘ ਅਤੇ ਬੇਨਤੀ ਦੇ ਹਨ; ਮਹੀਨੇ ਪੰਜਵੇਂ ਛੰਤ ਵਿੱਚ ਚੇਤ (ਮਾਰਚ-ਅਪ੍ਰੈਲ) ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦੇ ਹਨ। ਅਖ਼ੀਰਲਾ ਛੰਤ ਸਾਰੇ ਸਮਿਆਂ ਨੂੰ ਚੰਗਾ ਕਹਿੰਦਾ ਹੈ।",
     "en": "Barah Maha (the twelve months): a song of the year, in which each month's season speaks of the soul-bride's longing for her Husband Lord. The first four stanzas are longing and prayer; the months begin in the fifth, with Chet (March–April). The last stanza calls every time good.",
     "from": [
      0
@@ -668,19 +712,19 @@
       "fact": "four stanzas come first, the months run from Chet in the fifth, and the last calls all months, seasons, dates and days good",
       "type": "scripture",
       "source": "guru-granth-sahib 1107.1-1109.6",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "each month's season is used for the soul-bride parted from or joined to her Husband",
       "type": "commentary",
       "source": "Darpan, Ang 1107-1109",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Chet is March-April",
       "type": "language",
-      "source": "Platts, ćaitra",
-      "check": null
+      "source": "Platts, ćait (ćaitra)",
+      "check": "confirmed"
      }
     ]
    }
@@ -693,9 +737,37 @@
     ]
    },
    {
-    "key": "tenth-gate",
+    "pa": "ਨੌਂ ਘਰ: ਅੱਖਾਂ, ਕੰਨ, ਨੱਕ, ਮੂੰਹ ਆਦਿ ਨੌਂ ਦਰਵਾਜ਼ਿਆਂ ਵਾਲਾ ਸਰੀਰ। ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਉੱਚਾ ਮਹਿਲ ਦਸਵਾਂ ਦੁਆਰ ਹੈ, ਅੰਦਰ ਦਾ ਉਹ ਦਰਵਾਜ਼ਾ ਜਿੱਥੇ ਮਨ ਪ੍ਰਭੂ ਨਾਲ ਜੁੜਦਾ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ਇਹ ਪ੍ਰਭੂ ਦਾ ਟਿਕਾਣਾ ਹੈ, ਜਿੱਥੇ ਜੀਵ-ਵਹੁਟੀ ਸਰੀਰ ਨੂੰ ਕਾਬੂ ਵਿੱਚ ਰੱਖ ਕੇ ਪਹੁੰਚਦੀ ਹੈ।",
+    "en": "The nine houses: the body with its nine gates (eyes, ears, nostrils, mouth and the rest). By the Faridkot Teeka the high mansion is the Tenth Gate, the inner door where the mind is joined to God. By the Darpan it is God's own dwelling, which the soul-bride reaches by keeping the body in check.",
     "from": [
      1
+    ],
+    "facts": [
+     {
+      "fact": "the nine houses are the body with its nine openings",
+      "type": "commentary",
+      "source": "Darpan, Ang 1107 (on ਨਵ ਘਰ); Faridkot Teeka, Ang 1107 (on ਨਵ ਘਰ ਥਾਪਿ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "God has made the Tenth Gate high as his own home, and dwells there",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 1107 (on ਨਵ ਘਰ ਥਾਪਿ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the high mansion is God's dwelling; the soul-bride keeps the body's organs in order and takes her place there",
+      "type": "commentary",
+      "source": "Darpan, Ang 1107 (on ਮਹਲ ਘਰੁ)",
+      "check": "corrected",
+      "was": "the shared note of the Tenth Gate gave only the Teeka's reading"
+     },
+     {
+      "fact": "an inner tenth, through which the mind is joined to God",
+      "type": "commentary",
+      "source": "Darpan, Ang 92 and 124 (as in the shared note tenth-gate)",
+      "check": "confirmed"
+     }
     ]
    }
   ],
@@ -716,13 +788,13 @@
       "fact": "pilchhi and kahi on the river banks flower in Assu; the white flower is the whitened hair",
       "type": "commentary",
       "source": "Darpan, Ang 1109 (on ਕੁਕਹ ਕਾਹ)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the hair has turned white like kahi, and old age has come",
       "type": "commentary",
       "source": "Faridkot Teeka, Ang 1108 (on ਕੁਕਹ ਕਾਹ ਸਿ ਫੁਲੇ)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -735,11 +807,14 @@
   "1104.4": [
    {
     "from": 0,
-    "why": "it explains a sung refrain word with no meaning of its own and how our meaning treats it, not something the verse takes for granted (as at 776.2, 435.14)"
+    "why": "it explains a sung refrain word with no meaning of its own and how our meaning treats it, not something the verse takes for granted (as at 776.2, 435.14)",
+    "en": "Vanahambai, sung at the end of the second line of each stanza, is a refrain word of the measure with no meaning of its own; it is not rendered.",
+    "pa": "ਵਣਾਹੰਬੈ ਹਰੇਕ ਬੰਦ ਦੀ ਦੂਜੀ ਤੁਕ ਦੇ ਅੰਤ ਉੱਤੇ ਛੰਦ ਦੀ ਟੇਕ ਵਜੋਂ ਗਾਇਆ ਜਾਂਦਾ ਹੈ; ਇਸ ਦਾ ਆਪਣਾ ਕੋਈ ਅਰਥ ਨਹੀਂ, ਇਸ ਲਈ ਇਸ ਦਾ ਅਰਥ ਨਹੀਂ ਕੀਤਾ ਗਿਆ।"
    }
   ]
  },
  "meaning_fixes": [],
  "new_shared": {},
- "checked": false
+ "checked": true,
+ "applied": true
 }

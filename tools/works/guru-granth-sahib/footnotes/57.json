@@ -1,0 +1,417 @@
+{
+ "notes": {
+  "1242.8": [
+   {
+    "key": "kalyug"
+   }
+  ],
+  "1244.10": [
+   {
+    "key": "paras"
+   }
+  ],
+  "1245.1": [
+   {
+    "pa": "ਦਰਪਣ ਅਨੁਸਾਰ ਇਹ ਉਹ ਲੋਕ ਹਨ ਜੋ ਰੱਬ ਦਾ ਨਾਮ ਤਵੀਤਾਂ ਉੱਤੇ ਲਿਖ ਕੇ ਵੇਚਦੇ ਸਨ। ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਉਹ, ਜੋ ਨਾਮ ਲਿਖ ਕੇ, ਆਟੇ ਦੀਆਂ ਗੋਲੀਆਂ ਵਿੱਚ ਪਾ ਕੇ ਮੱਛੀਆਂ ਨੂੰ ਖੁਆਉਂਦੇ ਸਨ ਅਤੇ ਅਮੀਰਾਂ ਤੋਂ ਇਸ ਦੇ ਪੈਸੇ ਲੈਂਦੇ ਸਨ, ਜਾਂ ਜੋ ਪੋਥੀਆਂ ਲਿਖ ਕੇ ਵੇਚਦੇ ਸਨ।",
+    "en": "By the Darpan, these are people who wrote God's Name on amulets (taveez) and sold them. By the Faridkot Teeka, they are those who wrote the Name, fed it to fish in little balls of dough and took money for this from the rich, or who copied out books to sell.",
+    "facts": [
+     {
+      "fact": "the Name is sold in the form of amulets and charms",
+      "type": "commentary",
+      "source": "Darpan, Ang 1245 (word note on ਨਾਉ, and the meaning)",
+      "check": null
+     },
+     {
+      "fact": "the Name written out, put in balls of dough and fed to fish, with money taken from the rich; or books copied and sold",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 1245, ~/.cache/scriptures-dict/faridkot.txt lines 147840-147842",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "1245.4": [
+   {
+    "pa": "ਧੋਤੀ ਅਤੇ ਤਿਲਕ: ਪੂਜਾ ਕਰਨ ਵੇਲੇ ਬ੍ਰਾਹਮਣ ਧੋਤੀ ਬੰਨ੍ਹਦਾ ਹੈ ਅਤੇ ਮੱਥੇ ਉੱਤੇ ਤਿਲਕ (ਨਿਸ਼ਾਨ) ਲਾਉਂਦਾ ਹੈ।",
+    "en": "Dhoti and tilak: for worship a Brahmin ties on a dhoti (a cloth round the waist and legs) and puts a mark, the tilak, on his forehead.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the dhoti is the one worn for the worship of the gods; the tilak is put on the forehead",
+      "type": "commentary",
+      "source": "Darpan, Ang 1245 (the meaning of the salok)",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "chauka",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1245.5": [
+   {
+    "pa": "ਨੌਮੀ, ਦਸਮੀ, ਏਕਾਦਸੀ ਅਤੇ ਦੁਆਦਸੀ: ਚੰਦ ਦੇ ਪੱਖ ਦਾ ਨੌਵਾਂ, ਦਸਵਾਂ, ਗਿਆਰ੍ਹਵਾਂ ਅਤੇ ਬਾਰ੍ਹਵਾਂ ਦਿਨ। ਇਹਨਾਂ ਦਿਨਾਂ ਨੂੰ ਲੋਕ ਵਰਤ ਰੱਖਦੇ ਸਨ। ਗੁਰੂ ਜੀ ਇਹਨਾਂ ਨਾਵਾਂ ਤੋਂ ਹੀ ਗੱਲ ਬਣਾਉਂਦੇ ਹਨ: ਦਸਮੀ ਵਿੱਚ ਦਸ ਹੈ, ਏਕਾਦਸੀ ਵਿੱਚ ਏਕ (ਇੱਕ)।",
+    "en": "Naumi, Dasmi, Ekadasi and Duadasi: the ninth, tenth, eleventh and twelfth days of the moon's fortnight, on which people kept fasts. The Guru plays on the names: there is ten (das) in Dasmi, and one (ek) in Ekadasi.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the four are fasts, each turned into a vow of good conduct",
+      "type": "commentary",
+      "source": "Darpan, Ang 1245 (the meaning of the salok)",
+      "check": null
+     },
+     {
+      "fact": "navami, dashami, ekadashi and dvadashi are the ninth to twelfth days of the lunar fortnight",
+      "type": "language",
+      "source": "monier-williams, नवमी, दशमी, एकादशी, द्वादशी",
+      "check": null
+     },
+     {
+      "fact": "Dasmi is joined to the ten doors (ਦਸੇ ਦੁਆਰ) and Ekadasi to the One (ਏਕੁ)",
+      "type": "scripture",
+      "source": "guru-granth-sahib 1245.5, line 3",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "1246.1": [
+   {
+    "key": "inverted-lotus"
+   }
+  ],
+  "1246.5": [
+   {
+    "key": "thirty-six-foods"
+   }
+  ],
+  "1246.6": [
+   {
+    "key": "three-gunas"
+   }
+  ],
+  "1248.1": [
+   {
+    "key": "thagauri"
+   }
+  ],
+  "1248.3": [
+   {
+    "key": "unstruck-sound"
+   }
+  ],
+  "1250.7": [
+   {
+    "key": "unman"
+   }
+  ],
+  "1251.6": [
+   {
+    "key": "sudh",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1251.7": [
+   {
+    "key": "ravan"
+   }
+  ],
+  "1252.2": [
+   {
+    "key": "thagauri"
+   }
+  ],
+  "1252.4": [
+   {
+    "pa": "ਇਸ ਸ਼ਬਦ ਵਿੱਚ ਪ੍ਰਭੂ ਆਪ ਨਾਮਦੇਵ ਜੀ ਨਾਲ ਗੱਲ ਕਰਦਾ ਹੈ।",
+    "en": "In this shabad the Lord himself is speaking, to Namdev.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the Lord speaks, addressing Namdev (ਹੇ ਨਾਮਦੇਵ!)",
+      "type": "commentary",
+      "source": "Darpan, Ang 1252-1253 (the meaning of the shabad)",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "three-fevers",
+    "from": [
+     1
+    ]
+   }
+  ],
+  "1253.1": [
+   {
+    "pa": "ਪਰਮਾਨੰਦ: ਇੱਕ ਭਗਤ, ਜਿਸ ਨੂੰ ਪਰੰਪਰਾ ਮਹਾਰਾਸ਼ਟਰ ਦੇ ਬਾਰਸੀ ਦਾ ਰਹਿਣ ਵਾਲਾ ਦੱਸਦੀ ਹੈ। ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਵਿੱਚ ਉਹਨਾਂ ਦਾ ਇਹੋ ਇੱਕ ਸ਼ਬਦ ਹੈ।",
+    "en": "Parmanand: a Bhagat who by tradition lived at Barsi in Maharashtra. This is his only hymn in Guru Granth Sahib.",
+    "facts": [
+     {
+      "fact": "Parmanand was a Bhagat of Barsi, district Sholapur",
+      "type": "tradition",
+      "source": "Shabdarth, Ang 1253, sgpc-1936-41.txt lines 155338-155339; https://en.wikisource.org/wiki/The_Sikh_Religion/Volume_6/Parmanand (his time and history are not known); https://www.thesikhencyclopedia.com/parmanand",
+      "check": null
+     },
+     {
+      "fact": "one hymn of his is in Guru Granth Sahib, at Ang 1253",
+      "type": "history",
+      "source": "https://www.thesikhencyclopedia.com/parmanand",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "1253.2": [
+   {
+    "pa": "ਇਹ ਇੱਕੋ ਤੁਕ ਭਗਤ ਸੂਰਦਾਸ ਜੀ ਦੀ ਹੈ; ਉਹਨਾਂ ਦਾ ਬਾਕੀ ਸ਼ਬਦ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਵਿੱਚ ਨਹੀਂ ਹੈ। ਸ਼ਬਦਾਰਥ ਅਨੁਸਾਰ ਇਹ ਉਹ ਮਸ਼ਹੂਰ ਸੂਰਦਾਸ ਨਹੀਂ ਜੋ ਵੇਖ ਨਹੀਂ ਸਕਦੇ ਸਨ, ਸਗੋਂ ਅਕਬਰ ਬਾਦਸ਼ਾਹ ਦੇ ਇੱਕ ਹਾਕਮ ਸਨ, ਜੋ ਦੁਨੀਆ ਛੱਡ ਕੇ ਸਾਧੂ ਬਣ ਗਏ।",
+    "en": "This one line is Bhagat Surdas's; the rest of his hymn is not in Guru Granth Sahib. By the Shabdarth he is not the famous blind poet Surdas, but a governor under the emperor Akbar who gave up the world.",
+    "facts": [
+     {
+      "fact": "the single line is Surdas's, as the next heading shows",
+      "type": "commentary",
+      "source": "Darpan, Ang 1253 (the note after the line)",
+      "check": null
+     },
+     {
+      "fact": "only the first line stands; the rest is left out",
+      "type": "commentary",
+      "source": "Shabdarth, Ang 1253, sgpc-1936-41.txt lines 155344-155354",
+      "check": null
+     },
+     {
+      "fact": "this Surdas is not the famous blind one but Madan Mohan, governor of Sandila under Akbar, who later renounced the world",
+      "type": "tradition",
+      "source": "Shabdarth, Ang 1253, sgpc-1936-41.txt lines 155357-155365, quoted whole in the Darpan (darpan.txt lines 61677-61681); https://eos.learnpunjabi.org/SURDAS.html; https://www.thesikhencyclopedia.com/surdas",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "1253.3": [
+   {
+    "pa": "ਸਿਰਲੇਖ ਵਿੱਚ 'ਮਹਲਾ ੫' ਦੱਸਦਾ ਹੈ ਕਿ ਇਹ ਸ਼ਬਦ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦਾ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ਗੁਰੂ ਜੀ ਨੇ ਇਹ ਇਸ ਤੋਂ ਪਹਿਲੀ, ਭਗਤ ਸੂਰਦਾਸ ਜੀ ਦੀ ਇੱਕੋ ਤੁਕ ਦੀ ਗੱਲ ਖੋਲ੍ਹਣ ਲਈ ਉਚਾਰਿਆ; ਇਸੇ ਲਈ ਇੱਥੇ ਸੂਰਦਾਸ ਦਾ ਨਾਂ ਆਉਂਦਾ ਹੈ।",
+    "en": "'Mahla 5' in the heading shows that this hymn is Guru Arjan Dev Ji's. By the Darpan, the Guru spoke it to open out the single line of Bhagat Surdas just before it; that is why Surdas is named here.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Mahla 5 marks the hymn as Guru Arjan Dev Ji's; it explains Surdas's line and addresses him",
+      "type": "commentary",
+      "source": "Darpan, Ang 1253 (the notes before and after the hymn)",
+      "check": null
+     },
+     {
+      "fact": "Guru Arjan composed it to explain and supplement Surdas's single line",
+      "type": "history",
+      "source": "https://eos.learnpunjabi.org/SURDAS.html; https://www.thesikhencyclopedia.com/surdas",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "1256.2": [
+   {
+    "key": "vaid-haridas"
+   }
+  ],
+  "1257.1": [
+   {
+    "pa": "ਪਹਿਲੀਆਂ ਤਿੰਨ ਤੁਕਾਂ ਵਿੱਚ ਚਿੱਟੀ ਕੂੰਜ ਤੋਂ ਸਵਾਲ ਪੁੱਛਿਆ ਗਿਆ ਹੈ, ਅਤੇ ਅੱਗੇ ਕੂੰਜ ਜਵਾਬ ਦਿੰਦੀ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ਕੂੰਜ ਸਾਡੀ ਆਤਮਾ ਹੈ, ਜਿਸ ਨੂੰ ਸੋਹਣਾ ਸਰੀਰ ਮਿਲਿਆ ਹੈ; ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਇੱਕ ਜੋਗੀ, ਜੋ ਗੁਰੂ ਜੀ ਨੂੰ ਮਿਲਿਆ ਸੀ।",
+    "en": "The first three lines put a question to the white crane, and then the crane answers. By the Darpan the crane is the soul, which has been given a beautiful body; by the Faridkot Teeka, a yogi who met the Guru.",
+    "facts": [
+     {
+      "fact": "the white crane is asked whether she has seen the Master; she answers from ਊਡਾਂ ਊਡਿ on; she stands for the soul-bride given a beautiful body",
+      "type": "commentary",
+      "source": "Darpan, Ang 1257 (the meaning of the shabad)",
+      "check": null
+     },
+     {
+      "fact": "spoken to a yogi, likened to a crane, who then answers",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 1257, ~/.cache/scriptures-dict/faridkot.txt lines 149240-149254",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "1257.2": [
+   {
+    "pa": "ਸ਼ਿਵ ਅਤੇ ਸ਼ਕਤੀ: ਸ਼ਕਤੀ ਦੇਵੀ ਹੈ, ਜਿਸ ਨੂੰ ਸ਼ਿਵ ਦੀ ਤਾਕਤ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ। ਇੱਥੇ ਸ਼ਕਤੀ ਮਾਇਆ ਵੱਲ ਲੱਗਾ ਮਨ ਹੈ ਅਤੇ ਸ਼ਿਵ ਪਰਮਾਤਮਾ: ਮਨ ਮਾਇਆ ਵੱਲੋਂ ਮੁੜ ਕੇ ਪ੍ਰਭੂ ਕੋਲ ਘਰ ਆ ਜਾਂਦਾ ਹੈ।",
+    "en": "Shiv and Shakti: Shakti is the goddess, held to be Shiv's power. Here Shakti is the mind drawn to Maya, and Shiv is God: the mind turns back from Maya and comes home to him.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Shakti here is Maya, the mind's leaning to Maya; Shiv's home is God's side",
+      "type": "commentary",
+      "source": "Darpan, Ang 1257 (word notes on ਸਕਤਿ and ਸਿਵੈ ਘਰਿ); Faridkot Teeka, Ang 1257 (on ਏਹਾ ਸਕਤਿ ਸਿਵੈ ਘਰਿ)",
+      "check": null
+     },
+     {
+      "fact": "Shakti is the power of a god, above all of Shiva, pictured as his wife, a goddess",
+      "type": "language",
+      "source": "monier-williams, शक्ति",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "dying-while-living"
+   },
+   {
+    "key": "three-gunas",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1258.1": [
+   {
+    "key": "fourth-state",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1258.3": [
+   {
+    "key": "saringpani"
+   }
+  ],
+  "1259.1": [
+   {
+    "key": "heavenly-beings",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1260.3": [
+   {
+    "key": "garur",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "fourth-state"
+   }
+  ],
+  "1261.1": [
+   {
+    "key": "three-gunas"
+   }
+  ],
+  "1262.2": [
+   {
+    "key": "chatrik",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "fourth-state"
+   }
+  ],
+  "1263.1": [
+   {
+    "pa": "ਪੁਰਾਣਾਂ ਦੀ ਕਥਾ ਵਿੱਚ ਰਾਜਾ ਭਗੀਰਥ ਲੰਮਾ ਤਪ ਕਰ ਕੇ ਗੰਗਾ ਨੂੰ ਸੁਰਗ ਤੋਂ ਧਰਤੀ ਉੱਤੇ ਲਿਆਇਆ ਸੀ।",
+    "en": "In the Puranas' story King Bhagirath brought the Ganga down from heaven to the earth, after long austerities.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Bhagirath did severe austerities and brought the Ganga down to the earth",
+      "type": "scripture",
+      "source": "bhagavata-purana (tagare) 9.9.2-9.9.10; valmiki-ramayana bala.42.12, bala.43.15",
+      "check": null
+     }
+    ]
+   },
+   {
+    "pa": "ਕੇਦਾਰ: ਹਿਮਾਲਿਆ ਵਿੱਚ ਸ਼ਿਵ ਦਾ ਤੀਰਥ। ਕਾਸ਼ੀ (ਬਨਾਰਸ) ਨੂੰ ਸ਼ਿਵ ਦੀ ਨਗਰੀ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ। ਕ੍ਰਿਸ਼ਨ ਜੀ ਬਿੰਦ੍ਰਾਬਨ ਵਿੱਚ ਗਊਆਂ ਚਾਰਦੇ ਸਨ।",
+    "en": "Kedar: a tirath of Shiva in the Himalaya. Kashi (Banaras) is held to be Shiva's city. Krishna grazed the cows in Brindaban.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Kedar is a place of Shiva in the Himalaya",
+      "type": "scripture",
+      "source": "shiva-purana 3.42.3, 4.19.7",
+      "check": null
+     },
+     {
+      "fact": "Kashi is remembered as Shiva's dwelling-place",
+      "type": "scripture",
+      "source": "shiva-purana 4.2.1; Darpan, Ang 1263 (ਕਾਂਸ਼ੀ, ਸ਼ਿਵ ਦੀ ਨਗਰੀ)",
+      "check": null
+     },
+     {
+      "fact": "Krishna grazed the cows at Brindaban",
+      "type": "scripture",
+      "source": "bhagavata-purana (tagare) 10.15.1; Darpan, Ang 1263",
+      "check": null
+     }
+    ]
+   }
+  ]
+ },
+ "dropped": {
+  "1254.1": [
+   {
+    "from": 0,
+    "why": "the name of a form; the tapped word gives it (hymns of four stanzas), as at 53.1, 660.1 and 728.1"
+   }
+  ],
+  "1259.2": [
+   {
+    "from": 0,
+    "why": "the name of a form of hymn (two tuks to a stanza): a term whose tapped word meaning is enough, as Chaupade and Dupade are dropped throughout"
+   }
+  ],
+  "1262.3": [
+   {
+    "from": 0,
+    "why": "a plain name of God (Banwari), settled for the whole Granth to have no note; the meaning already says the Lord, Banwari"
+   }
+  ]
+ },
+ "meaning_fixes": [
+  {
+   "id": "1260.3",
+   "lang": "en",
+   "line": 2,
+   "now": "(One who) put the Shabad, the Garur (antidote), in his mouth, the Lord has killed his poison of Haumai.",
+   "new": "(One who) put the Shabad, the Garur (the charm against snakes), in his mouth, the Lord has killed his poison of Haumai.",
+   "why": "the gloss says a medicine, but the Darpan, the Faridkot Teeka and the Shabdarth all read the garur mantra here, the charm that draws out a snake's poison; the same fix as at 986.3",
+   "check": null
+  },
+  {
+   "id": "1260.3",
+   "lang": "pa",
+   "line": 2,
+   "now": "(ਜਿਸ ਨੇ) ਸ਼ਬਦ-ਰੂਪ ਗਰੁੜ (ਦਾਰੂ) ਮੂੰਹ ਵਿੱਚ ਪਾਇਆ, ਹਰੀ ਨੇ (ਉਸ ਦਾ) ਹਉਮੈ ਦਾ ਜ਼ਹਿਰ ਮਾਰ ਦਿੱਤਾ।",
+   "new": "(ਜਿਸ ਨੇ) ਸ਼ਬਦ-ਰੂਪ ਗਰੁੜ (ਮੰਤਰ) ਮੂੰਹ ਵਿੱਚ ਪਾਇਆ, ਹਰੀ ਨੇ (ਉਸ ਦਾ) ਹਉਮੈ ਦਾ ਜ਼ਹਿਰ ਮਾਰ ਦਿੱਤਾ।",
+   "why": "the gloss says a medicine, but the Darpan, the Faridkot Teeka and the Shabdarth all read the garur mantra here, the charm that draws out a snake's poison; the same fix as at 986.3",
+   "check": null
+  }
+ ],
+ "new_shared": {},
+ "checked": false
+}

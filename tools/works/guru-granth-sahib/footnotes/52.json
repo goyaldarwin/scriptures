@@ -6,6 +6,9 @@
     "from": [
      0
     ]
+   },
+   {
+    "key": "swan"
    }
   ],
   "1133.1": [
@@ -26,13 +29,13 @@
       "fact": "in the first line Prahlad speaks to his teacher about his writing board",
       "type": "commentary",
       "source": "Darpan, Ang 1133 (the meaning of ਮੇਰੀ ਪਟੀਆ ਲਿਖਹੁ)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Sanda and Amarka, two sons of Shukra, taught Prahlad and the other boys",
       "type": "scripture",
       "source": "bhagavata-purana 7.5.1-7.5.2; Darpan, Ang 1133 (ਸੰਡਾ ਮਰਕਾ) and Ang 1165",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -58,7 +61,7 @@
       "fact": "tarpan is the offering of water to the forefathers and the gods",
       "type": "commentary",
       "source": "Darpan, Ang 603 and 1133, on ਤਰਪਣੁ",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -88,19 +91,19 @@
       "fact": "Krishna's birth is kept on the eighth day of the dark half of Bhadon",
       "type": "commentary",
       "source": "Darpan, Ang 1136, on ਸਗਲੀ ਥੀਤਿ; https://en.wikipedia.org/wiki/Krishna_Janmashtami",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "an image of the child Krishna is laid in a cradle",
       "type": "history",
       "source": "https://en.wikipedia.org/wiki/Krishna_Janmashtami ; https://www.mapsofindia.com/my-india/festivals-festivals/janmashtami-2026-history-significance-and-celebrations",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "panjiri, sweetened flour roasted in ghee, is offered at Janmashtami",
       "type": "history",
-      "source": "https://en.wikipedia.org/wiki/Panjiri ; https://www.mapsofindia.com/my-india/festivals-festivals/janmashtami-2026-history-significance-and-celebrations ; Faridkot Teeka and Darpan, Ang 1136, on ਕਰਿ ਪੰਜੀਰੁ",
-      "check": null
+      "source": "https://en.wikipedia.org/wiki/Panjiri ; Darpan and Faridkot Teeka, Ang 1136, on ਕਰਿ ਪੰਜੀਰੁ ਖਵਾਇਓ (panjiri is made and offered to the image); https://www.mapsofindia.com/my-india/festivals-festivals/janmashtami-2026-history-significance-and-celebrations (among the offerings)",
+      "check": "confirmed"
      }
     ]
    },
@@ -123,13 +126,13 @@
       "fact": "the heading gives the Fifth Guru, the closing name is Kabir, and the Guru explains a thought of Kabir's shabad ਹਮਰਾ ਝਗਰਾ ਰਹਾ ਨ ਕੋਊ ॥ ਪੰਡਿਤ ਮੁਲਾਂ ਛਾਡੇ ਦੋਊ",
       "type": "commentary",
       "source": "Darpan, Ang 1136 (the note under the shabad)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "that shabad of Kabir's is in Raag Bhairao, Ang 1158-1159",
       "type": "scripture",
       "source": "guru-granth-sahib, Ang 1158-1159 (ਉਲਟਿ ਜਾਤਿ ਕੁਲ ਦੋਊ ਬਿਸਾਰੀ)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -146,13 +149,13 @@
       "fact": "the ten does are the ten senses, the five deer lust and the rest; the game is found within the body",
       "type": "commentary",
       "source": "Darpan, Ang 1136, on ਦਸ ਮਿਰਗੀ; Faridkot Teeka on the same line",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the ten senses are five of knowing (eye, ear and others) and five of acting (hand, foot and others)",
       "type": "language",
       "source": "monier-williams, indriya, buddhīndriya and karmendriya",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -166,13 +169,13 @@
       "fact": "ਸਾਸਤ੍ਰ ਸਉਣ is the Shastra that tells omens and the lucky hour",
       "type": "commentary",
       "source": "Darpan, Ang 1137, on ਸਾਸਤ੍ਰ ਸਉਣ",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "people looked for good omens and a lucky hour before an undertaking",
       "type": "commentary",
       "source": "Santhya, pothi 1, Ang 48 (books/santhya/ocr/pothi-1.txt, lines 29166-29170)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -185,20 +188,34 @@
   ],
   "1137.4": [
    {
-    "pa": "ਟੀਕਿਆਂ ਅਨੁਸਾਰ ਇਹ ਸ਼ਬਦ ਉਦੋਂ ਦਾ ਹੈ ਜਦੋਂ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦੇ ਪੁੱਤਰ, ਬਾਲਕ ਹਰਿਗੋਬਿੰਦ ਜੀ (ਬਾਅਦ ਵਿੱਚ ਛੇਵੇਂ ਗੁਰੂ), ਦੀ ਜਾਨ ਬਚੀ। ਪਰੰਪਰਾ ਹੈ ਕਿ ਬਾਲਕ ਦੇ ਤਾਏ ਪ੍ਰਿਥੀ ਚੰਦ ਨੇ ਇੱਕ ਬ੍ਰਾਹਮਣ ਨੂੰ ਪੈਸੇ ਦੇ ਕੇ ਦਹੀਂ ਵਿੱਚ ਜ਼ਹਿਰ ਦਿਵਾਇਆ। ਬਾਲਕ ਨੂੰ ਕੁਝ ਨਾ ਹੋਇਆ, ਪਰ ਬ੍ਰਾਹਮਣ ਮਰ ਗਿਆ।",
-    "en": "By the commentaries, this shabad is from the time when Guru Arjan Dev Ji's son, the child Hargobind Ji (later the Sixth Guru), was saved from death. By tradition the child's uncle Prithi Chand had paid a Brahmin to give him poison in curd. The child came to no harm, but the Brahmin died.",
+    "pa": "ਸ਼ਬਦ ਵਿੱਚ ਕਿਸੇ ਦਾ ਨਾਂ ਨਹੀਂ ਆਉਂਦਾ। ਦਰਪਣ ਅਨੁਸਾਰ ਇੱਥੇ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦੇ ਪੁੱਤਰ, ਬਾਲਕ ਹਰਿਗੋਬਿੰਦ ਜੀ (ਬਾਅਦ ਵਿੱਚ ਛੇਵੇਂ ਗੁਰੂ), ਦੇ ਬਚਣ ਦੀ ਗੱਲ ਹੈ, ਜਿਨ੍ਹਾਂ ਦਾ ਇੱਕ ਬ੍ਰਾਹਮਣ ਨੇ ਬੁਰਾ ਕਰਨਾ ਚਾਹਿਆ ਸੀ। ਫ਼ਰੀਦਕੋਟ ਵਾਲਾ ਟੀਕਾ ਅਤੇ ਸ਼ਬਦਾਰਥ ਇਹ ਵੀ ਦੱਸਦੇ ਹਨ ਕਿ ਬ੍ਰਾਹਮਣ ਨੇ ਬਾਲਕ ਦੇ ਤਾਏ ਪ੍ਰਿਥੀ ਚੰਦ ਦੇ ਕਹਿਣ ਤੇ ਜ਼ਹਿਰ ਦੇਣ ਦੀ ਕੋਸ਼ਿਸ਼ ਕੀਤੀ।",
+    "en": "The shabad names no one. By the Darpan, the one saved here is Guru Arjan Dev Ji's son, the child Hargobind Ji (later the Sixth Guru), whom a Brahmin had tried to harm. The Faridkot Teeka and the Shabdarth add that the Brahmin tried to poison him at the urging of the child's uncle, Prithi Chand.",
     "facts": [
      {
-      "fact": "the shabad is about the child Hargobind, whom a Brahmin's evil deed did not harm; the Brahmin died of colic",
-      "type": "commentary",
-      "source": "Darpan, Ang 1137; Faridkot Teeka, Ang 1137 (before ਲੇਪੁ ਨ ਲਾਗੋ); Shabdarth (SGPC 2009), vol. 4, Ang 1137, note 27 (the poison had no effect)",
-      "check": null
+      "fact": "the shabad itself tells only of a wicked Brahmin who died of colic and of the Lord's servant untouched; it names no one",
+      "type": "scripture",
+      "source": "guru-granth-sahib 1137.4",
+      "check": "confirmed"
      },
      {
-      "fact": "Prithi Chand, the Guru's elder brother, paid the Brahmin five hundred rupees and had the poison put in curd",
+      "fact": "a Brahmin's evil deed did the child Hargobind no harm, and the Brahmin died of colic; the Darpan names neither Prithi Chand nor poison",
+      "type": "commentary",
+      "source": "Darpan, Ang 1137 (the meaning of ਲੇਪੁ ਨ ਲਾਗੋ)",
+      "check": "corrected",
+      "was": "the Darpan, the Faridkot Teeka and the Shabdarth were given as telling one and the same story"
+     },
+     {
+      "fact": "the Brahmin tried to poison the child for Prithi Chand. The two tellings differ: in the Faridkot Teeka he was paid five hundred rupees, the poison was given in curd and had no effect; in the Shabdarth he was the child's minder, and the attempt was found out in time (though its note 27 says the poison had no effect)",
       "type": "tradition",
+      "source": "Faridkot Teeka, Ang 1137 (before ਲੇਪੁ ਨ ਲਾਗੋ); Shabdarth (SGPC 2009), vol. 4, Ang 1137, note 27 and the note at the foot of the page",
+      "check": "corrected",
+      "was": "'had paid a Brahmin to give him poison in curd' stood as the common tradition; the payment and the curd are in the Faridkot Teeka alone"
+     },
+     {
+      "fact": "Prithi Chand was the elder brother of Guru Arjan Dev Ji, so the child's uncle (ਤਾਇਆ)",
+      "type": "commentary",
       "source": "Faridkot Teeka, Ang 1137 (before ਲੇਪੁ ਨ ਲਾਗੋ)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -215,7 +232,7 @@
       "fact": "Jangams are worshippers of Shiva who ring bells and beg",
       "type": "commentary",
       "source": "Darpan, Ang 149 (word note on ਜੰਗਮ)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -255,7 +272,7 @@
       "fact": "sunn is the state in which no stirring of Maya arises in the mind",
       "type": "commentary",
       "source": "Darpan, Ang 1141, on ਸੁੰਨਿ",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -273,6 +290,11 @@
   "1144.1": [
    {
     "key": "unstruck-sound"
+   }
+  ],
+  "1147.2": [
+   {
+    "key": "baisno"
    }
   ],
   "1147.4": [
@@ -295,20 +317,28 @@
   ],
   "1151.2": [
    {
-    "pa": "ਪੰਜ ਪੀਰ: ਪੰਜ ਮੁਸਲਮਾਨ ਫ਼ਕੀਰ, ਜਿਨ੍ਹਾਂ ਨੂੰ ਇਕੱਠਿਆਂ ਮੁਸਲਮਾਨ ਵੀ ਪੂਜਦੇ ਸਨ ਅਤੇ ਕਈ ਹਿੰਦੂ ਵੀ। ਉਹ ਪੰਜ ਕੌਣ ਹਨ, ਇਹ ਹਰ ਥਾਂ ਵੱਖਰਾ ਦੱਸਿਆ ਜਾਂਦਾ ਹੈ। ਇੱਥੇ ਕਾਮ, ਕ੍ਰੋਧ, ਲੋਭ, ਮੋਹ ਅਤੇ ਹੰਕਾਰ ਨੂੰ ਬੰਦੇ ਦੇ ਪੰਜ ਪੀਰ ਕਿਹਾ ਹੈ।",
-    "en": "The five pirs: five Muslim saints revered together by Muslims and by many Hindus too. Who the five are differs from place to place. Here lust, anger, greed, attachment and pride are called the man's five pirs.",
+    "pa": "ਪੰਜ ਪੀਰ: ਪੰਜ ਮੁਸਲਮਾਨ ਫ਼ਕੀਰ, ਜਿਨ੍ਹਾਂ ਨੂੰ ਮੁਸਲਮਾਨ ਵੀ ਇਕੱਠਿਆਂ ਮੰਨਦੇ ਹਨ ਅਤੇ ਕਈ ਹਿੰਦੂ ਵੀ; ਉਹ ਪੰਜ ਕੌਣ ਹਨ, ਇਹ ਹਰ ਥਾਂ ਵੱਖਰਾ ਦੱਸਿਆ ਜਾਂਦਾ ਹੈ। ਦਰਪਣ ਅਤੇ ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਇਸ ਬੰਦੇ ਦੇ ਪੰਜ ਪੀਰ ਕਾਮ, ਕ੍ਰੋਧ, ਲੋਭ, ਮੋਹ ਅਤੇ ਹੰਕਾਰ ਹਨ। ਸ਼ਬਦਾਰਥ ‘ਮਜਮੀ’ ਦਾ ਮਤਲਬ ‘ਇਕੱਠ’ ਕਰਦਾ ਹੈ: ਉਹ ਬੰਦਾ ਇਹਨਾਂ ਪੰਜਾਂ ਦਾ ਹੀ ਰੂਪ ਹੈ।",
+    "en": "The five pirs: five Muslim saints revered together by Muslims and by some Hindus too; who the five are differs from place to place. By the Darpan and the Faridkot Teeka, this man's five pirs are lust, anger, greed, attachment and pride. The Shabdarth takes the word (majmi) as 'a gathering': he is the very form of those five.",
     "facts": [
      {
-      "fact": "the five pirs were venerated by Muslims and by many Hindus, and the lists differ from place to place",
+      "fact": "the five pirs are venerated by Muslims and by some Hindus, and the lists differ from place to place",
       "type": "history",
-      "source": "https://blog.sufinama.org/paanch-pir/ ; https://en.wikipedia.org/wiki/Panj_peer (the lists)",
-      "check": null
+      "source": "https://blog.sufinama.org/paanch-pir/ (both communities; the lists by region) ; https://en.wikipedia.org/wiki/Panj_peer (the lists)",
+      "check": "corrected",
+      "was": "'many Hindus' in English; the source names certain Hindu groups, and the Punjabi said ਕਈ"
      },
      {
-      "fact": "here the five pirs are lust and the rest, whom such a person serves",
+      "fact": "here the person is a follower of five pirs, lust and the rest, because he keeps them (the Faridkot Teeka: does not hold them back)",
       "type": "commentary",
-      "source": "Darpan, Ang 1151, on ਪੰਚ ਮਜਮੀ; Faridkot Teeka on the same line (a follower of five pirs). The Shabdarth takes ਮਜਮੀ as a gathering: he is the very form of the five",
-      "check": null
+      "source": "Darpan, Ang 1151, on ਪੰਚ ਮਜਮੀ; Faridkot Teeka on the same line",
+      "check": "confirmed"
+     },
+     {
+      "fact": "ਮਜਮੀ is from the Arabic for a gathering: he who harbours lust and the rest is their very form",
+      "type": "commentary",
+      "source": "Shabdarth (SGPC 2009), vol. 4, Ang 1151, the note on ਪੰਚ ਮਜਮੀ; the 1936-41 edition, Ang 1151",
+      "check": "corrected",
+      "was": "this second reading stood only in the source, not in the footnote"
      }
     ]
    },
@@ -345,14 +375,15 @@
   ],
   "1153.2": [
    {
-    "pa": "ਪਰਖ ਦੀ ਸੀਖ (ਸੂਲਾਕ): ਦਰਪਣ ਅਨੁਸਾਰ ਲੋਹੇ ਦੀ ਤਿੱਖੀ ਸੀਖ, ਜਿਸ ਨਾਲ ਸੋਨੇ ਵਿੱਚ ਛੇਕ ਕਰ ਕੇ ਵੇਖਦੇ ਸਨ ਕਿ ਸੋਨਾ ਖਰਾ ਹੈ ਜਾਂ ਨਹੀਂ।",
-    "en": "The testing-needle (sulaak): by the Darpan, a sharp iron spike with which holes were made in gold to see whether it was pure.",
+    "pa": "ਪਰਖ ਦੀ ਸੀਖ (ਸੂਲਾਕ): ਦਰਪਣ ਅਤੇ ਸ਼ਬਦਾਰਥ ਅਨੁਸਾਰ ਲੋਹੇ ਦੀ ਤਿੱਖੀ ਸੀਖ, ਜਿਸ ਨਾਲ ਸੋਨੇ ਵਿੱਚ ਛੇਕ ਕਰ ਕੇ ਵੇਖਦੇ ਸਨ ਕਿ ਸੋਨਾ ਖਰਾ ਹੈ ਜਾਂ ਨਹੀਂ।",
+    "en": "The testing-needle (sulaak): by the Darpan and the Shabdarth, a sharp iron spike with which holes were made in gold to see whether it was pure.",
     "facts": [
      {
-      "fact": "sulaak is a sharp iron spike used to make holes in gold when testing it",
+      "fact": "sulaak is a sharp iron spike used to make holes in gold when testing whether it is pure",
       "type": "commentary",
-      "source": "Darpan, Ang 1153, on ਸੂਲਾਕੁ (the Faridkot Teeka takes it as heating, that is, being burnt by sorrows)",
-      "check": null
+      "source": "Darpan, Ang 1153, on ਸੂਲਾਕੁ; Shabdarth (1936-41), Ang 1153, the note on ਸੂਲਾਕੁ (the Faridkot Teeka takes it as heating, that is, being burnt by sorrows)",
+      "check": "corrected",
+      "was": "given as the Darpan's alone; the Shabdarth says the same"
      }
     ]
    },
@@ -371,49 +402,65 @@
   "1133.1": [
    {
     "from": 1,
-    "why": "Raghurai: the meaning says it is the Lord; a plain name of God has no note: the tapped word explains it (settled for the whole Granth)"
+    "why": "Raghurai: the meaning says it is the Lord; a plain name of God has no note: the tapped word explains it (settled for the whole Granth)",
+    "en": "Raghurai: the king of the line of Raghu, Rama; in Gurbani, a name of the one God.",
+    "pa": "ਰਘੁਰਾਇ: ਰਘੂ ਦੀ ਕੁਲ ਦਾ ਰਾਜਾ, ਸ੍ਰੀ ਰਾਮ ਚੰਦਰ; ਗੁਰਬਾਣੀ ਵਿੱਚ ਇੱਕ ਪਰਮਾਤਮਾ ਦਾ ਨਾਂ।"
    }
   ],
   "1134.1": [
    {
     "from": 1,
-    "why": "a term whose tapped word meaning is enough (PLAYBOOK §4: the sixty-eight tiraths)"
+    "why": "a term whose tapped word meaning is enough (PLAYBOOK §4: the sixty-eight tiraths)",
+    "en": "The sixty-eight places of pilgrimage: the tiraths held most holy in India.",
+    "pa": "ਅਠਾਹਠ ਤੀਰਥ: ਭਾਰਤ ਦੇ ਸਭ ਤੋਂ ਪਵਿੱਤਰ ਮੰਨੇ ਜਾਂਦੇ ਤੀਰਥ।"
    }
   ],
   "1134.2": [
    {
     "from": 0,
-    "why": "Banwali: a plain name of God has no note: the tapped word explains it (settled for the whole Granth)"
+    "why": "Banwali: a plain name of God has no note: the tapped word explains it (settled for the whole Granth)",
+    "en": "Banwali, Banwari (wearer of the garland of forest flowers, a name of Krishna): in Gurbani, a name of God.",
+    "pa": "ਬਨਵਾਲੀ, ਬਨਵਾਰੀ (ਬਨ ਦੇ ਫੁੱਲਾਂ ਦੀ ਮਾਲਾ ਵਾਲਾ, ਕ੍ਰਿਸ਼ਨ ਦਾ ਇੱਕ ਨਾਂ): ਗੁਰਬਾਣੀ ਵਿੱਚ ਪ੍ਰਭੂ ਦਾ ਨਾਂ।"
    }
   ],
   "1134.4": [
    {
     "from": 0,
-    "why": "Murari, Madhusudan: a plain name of God has no note: the tapped word explains it (settled for the whole Granth)"
+    "why": "Murari, Madhusudan: a plain name of God has no note: the tapped word explains it (settled for the whole Granth)",
+    "en": "Murari (the foe of the demon Mur) and Madhusudan (the slayer of the demon Madhu): names of Vishnu; in Gurbani, names of God.",
+    "pa": "ਮੁਰਾਰੀ (ਮੁਰ ਦੈਂਤ ਦਾ ਵੈਰੀ) ਅਤੇ ਮਧੁਸੂਦਨ (ਮਧੁ ਦੈਂਤ ਨੂੰ ਮਾਰਨ ਵਾਲਾ): ਵਿਸ਼ਨੂੰ ਦੇ ਨਾਂ; ਗੁਰਬਾਣੀ ਵਿੱਚ ਪ੍ਰਭੂ ਦੇ ਨਾਂ।"
    }
   ],
   "1136.3": [
    {
     "from": 0,
-    "why": "Gosain: a plain name of God has no note: the tapped word explains it (settled for the whole Granth); the line itself sets it beside Allah"
+    "why": "Gosain: a plain name of God has no note: the tapped word explains it (settled for the whole Granth); the line itself sets it beside Allah",
+    "en": "Gosain (go-sain, master of the earth): a Hindu name of God.",
+    "pa": "ਗੁਸਾਈਂ (ਗੋ-ਸਾਈਂ, ਧਰਤੀ ਦਾ ਮਾਲਕ): ਹਿੰਦੂਆਂ ਵਿੱਚ ਪ੍ਰਭੂ ਦਾ ਨਾਂ।"
    }
   ],
   "1138.4": [
    {
     "from": 0,
-    "why": "Sridhar: a plain name of God has no note: the tapped word explains it (settled for the whole Granth)"
+    "why": "Sridhar: a plain name of God has no note: the tapped word explains it (settled for the whole Granth)",
+    "en": "Sridhar (he who holds Sri, Lakshmi): a name of Vishnu; in Gurbani, a name of God.",
+    "pa": "ਸ੍ਰੀਧਰ (ਸ੍ਰੀ ਅਰਥਾਤ ਲੱਛਮੀ ਨੂੰ ਧਾਰਨ ਵਾਲਾ): ਵਿਸ਼ਨੂੰ ਦਾ ਨਾਂ; ਗੁਰਬਾਣੀ ਵਿੱਚ ਪ੍ਰਭੂ ਦਾ ਨਾਂ।"
    }
   ],
   "1144.1": [
    {
     "from": 0,
-    "why": "a term whose tapped word meaning is enough (PLAYBOOK §4: the nine treasures)"
+    "why": "a term whose tapped word meaning is enough (PLAYBOOK §4: the nine treasures)",
+    "en": "The nine treasures (nidhis): by tradition, the nine treasures of Kuber, the god of wealth; that is, all the riches of the world.",
+    "pa": "ਨੌਂ ਨਿਧੀਆਂ: ਪਰੰਪਰਾ ਅਨੁਸਾਰ ਧਨ ਦੇ ਦੇਵਤੇ ਕੁਬੇਰ ਦੇ ਨੌਂ ਖ਼ਜ਼ਾਨੇ, ਭਾਵ ਸੰਸਾਰ ਦੇ ਸਾਰੇ ਪਦਾਰਥ।"
    }
   ],
   "1153.2": [
    {
     "from": 0,
-    "why": "Ashtapadi: a term of form whose tapped word meaning is enough; nothing in the sense hangs on it (as at 53.1)"
+    "why": "Ashtapadi: a term of form whose tapped word meaning is enough; nothing in the sense hangs on it (as at 53.1)",
+    "en": "Ashtapadi (ashta, eight; pad, stanza): a hymn of about eight stanzas.",
+    "pa": "ਅਸਟਪਦੀ (ਅਸਟ, ਅੱਠ; ਪਦ, ਬੰਦ): ਲਗਭਗ ਅੱਠ ਬੰਦਾਂ ਵਾਲਾ ਸ਼ਬਦ।"
    }
   ]
  },
@@ -424,8 +471,8 @@
    "line": 8,
    "now": "in an instant the great ghost has been destroyed.",
    "new": "in an instant the great ghost (of the impure nature within) has been destroyed.",
-   "why": "The bare 'great ghost' tells the reader nothing. The Darpan (Ang 1149, on ਪਰੇਤੁ) and the Faridkot Teeka both take it as one's own impure nature.",
-   "check": null
+   "why": "The bare 'great ghost' tells the reader nothing. The Darpan (Ang 1149, on ਪਰੇਤੁ) and the Faridkot Teeka both take it as one's own impure nature. The Shabdarth (note at Ang 1149) takes it as pride, which is also within; no commentary means a real ghost.",
+   "check": "confirmed"
   },
   {
    "id": "1149.1",
@@ -433,10 +480,11 @@
    "line": 8,
    "now": "ਇੱਕ ਖਿਨ ਵਿੱਚ ਵੱਡਾ ਪ੍ਰੇਤ ਨਾਸ ਹੋ ਗਿਆ ਹੈ।",
    "new": "ਇੱਕ ਖਿਨ ਵਿੱਚ (ਅੰਦਰਲੇ ਖੋਟੇ ਸੁਭਾਅ ਦਾ) ਵੱਡਾ ਪ੍ਰੇਤ ਨਾਸ ਹੋ ਗਿਆ ਹੈ।",
-   "why": "The bare 'great ghost' tells the reader nothing. The Darpan (Ang 1149, on ਪਰੇਤੁ) and the Faridkot Teeka both take it as one's own impure nature.",
-   "check": null
+   "why": "The bare 'great ghost' tells the reader nothing. The Darpan (Ang 1149, on ਪਰੇਤੁ) and the Faridkot Teeka both take it as one's own impure nature. The Shabdarth (note at Ang 1149) takes it as pride, which is also within; no commentary means a real ghost.",
+   "check": "confirmed"
   }
  ],
  "new_shared": {},
- "checked": false
+ "checked": true,
+ "applied": true
 }

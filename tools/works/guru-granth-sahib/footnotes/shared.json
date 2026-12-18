@@ -4081,44 +4081,45 @@
   ]
  },
  "dhaul": {
-  "pa": "ਧੌਲ: ਪੁਰਾਣੀ ਮਨੌਤ ਸੀ ਕਿ ਧਰਤੀ ਨੂੰ ਇੱਕ ਬਲਦ ਨੇ ਆਪਣੇ ਸਿੰਙਾਂ ਉੱਤੇ ਚੁੱਕਿਆ ਹੋਇਆ ਹੈ। ਜਪੁਜੀ ਸਾਹਿਬ ਵਿੱਚ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਕਹਿੰਦੇ ਹਨ ਕਿ ਉਹ ਬਲਦ ਅਸਲ ਵਿੱਚ ਧਰਮ ਹੈ, ਜੋ ਦਇਆ ਤੋਂ ਜੰਮਿਆ ਹੈ (ਅੰਗ ੩)।",
+  "pa": "ਧੌਲ: ਪੁਰਾਣਾ ਖ਼ਿਆਲ ਸੀ ਕਿ ਧਰਤੀ ਨੂੰ ਇੱਕ ਬਲਦ ਨੇ ਆਪਣੇ ਸਿੰਙਾਂ ਉੱਤੇ ਚੁੱਕਿਆ ਹੋਇਆ ਹੈ। ਜਪੁਜੀ ਸਾਹਿਬ ਵਿੱਚ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਕਹਿੰਦੇ ਹਨ ਕਿ ਉਹ ਬਲਦ ਅਸਲ ਵਿੱਚ ਧਰਮ ਹੈ, ਜੋ ਦਇਆ ਤੋਂ ਜੰਮਿਆ ਹੈ (ਅੰਗ ੩)।",
   "en": "Dhaul: by an old belief, a bull that holds up the earth on its horns. In Japji Sahib Guru Nanak Dev Ji says that the bull is really dharam, born of compassion (Ang 3).",
   "facts": [
    {
     "fact": "a bull was believed to hold up the earth on its horns",
     "type": "tradition",
     "source": "Darpan, Ang 1021 (ਆਪੇ ਧਰਤੀ ਧਉਲੁ ਅਕਾਸੰ) and Ang 3",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "the bull is dharam, the son of compassion",
     "type": "scripture",
     "source": "guru-granth-sahib, Ang 3 (Japji, pauri 16: ਧੌਲੁ ਧਰਮੁ ਦਇਆ ਕਾ ਪੂਤੁ)",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
  "ghariyal": {
-  "pa": "ਘੜਿਆਲ: ਪਿੱਤਲ ਵਰਗੀ ਧਾਤ ਦੀ ਮੋਟੀ ਥਾਲੀ, ਜਿਸ ਨੂੰ ਸਮਾਂ ਦੱਸਣ ਲਈ ਹਰ ਘੜੀ (੨੪ ਮਿੰਟ) ਬਾਅਦ ਕੁੱਟਿਆ ਜਾਂਦਾ ਸੀ। ਇਸ ਤਰ੍ਹਾਂ ਸਾਰਾ ਦਿਨ ਉਸ ਨੂੰ ਮਾਰ ਪੈਂਦੀ ਰਹਿੰਦੀ ਸੀ।",
-  "en": "The gong (ghariyal): a thick plate of brass or like metal that was struck after every ghari (24 minutes) to tell the time. So all day long it went on being beaten.",
+  "pa": "ਘੜਿਆਲ: ਪਿੱਤਲ ਜਾਂ ਅਜਿਹੀ ਹੋਰ ਧਾਤ ਦੀ ਥਾਲੀ, ਜਿਸ ਨੂੰ ਸਮਾਂ ਦੱਸਣ ਲਈ ਹਰ ਘੜੀ (੨੪ ਮਿੰਟ) ਬਾਅਦ ਕੁੱਟਿਆ ਜਾਂਦਾ ਸੀ। ਇਸ ਤਰ੍ਹਾਂ ਉਸ ਨੂੰ ਮੁੜ ਮੁੜ ਮਾਰ ਪੈਂਦੀ ਸੀ।",
+  "en": "The gong (ghariyal): a plate of brass or like metal that was struck after every ghari (24 minutes) to tell the time. So it was beaten again and again.",
   "facts": [
    {
     "fact": "a ghariyal is a plate of brass or the like on which the hours are struck",
     "type": "language",
     "source": "Platts, ghaṛiyāl",
-    "check": null
+    "check": "corrected",
+    "was": "the plate was called thick, which no source says"
    },
    {
     "fact": "it is struck after every ghari, and again at each pahar",
     "type": "commentary",
-    "source": "Darpan, Ang 1379 (ਘੜੀਏ ਘੜੀਏ ਮਾਰੀਐ; darpan.txt line 179996) and Ang 1088",
-    "check": null
+    "source": "Darpan, Ang 1379 (ਘੜੀਏ ਘੜੀਏ ਮਾਰੀਐ; darpan.txt line 179996) and Ang 1088 (struck again and again; line 135843)",
+    "check": "confirmed"
    },
    {
     "fact": "a ghari is 24 minutes",
     "type": "language",
     "source": "Monier-Williams and Apte, ghaṭikā",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -4153,19 +4154,116 @@
   ]
  },
  "bhagat-sadhna": {
-  "pa": "ਸਧਨਾ: ਸਿੰਧ ਦੇ ਪਿੰਡ ਸਿਹਵਾਨ ਦਾ ਇੱਕ ਭਗਤ, ਜਿਸ ਦਾ ਕੰਮ ਕਸਾਈ ਦਾ ਸੀ; ਉਸ ਦਾ ਇੱਕ ਸ਼ਬਦ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਵਿੱਚ ਹੈ।",
-  "en": "Sadhna: a Bhagat from Sehwan in Sindh, a butcher by trade; one of his hymns is in Guru Granth Sahib.",
+  "pa": "ਸਧਨਾ ਜੀ: ਇੱਕ ਭਗਤ, ਜੋ ਕਸਾਈ ਸਨ; ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਉਹ ਸਿੰਧ ਦੇ ਪਿੰਡ ਸਿਹਵਾਨ ਦੇ ਸਨ। ਉਹਨਾਂ ਦਾ ਇੱਕ ਸ਼ਬਦ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਵਿੱਚ ਹੈ।",
+  "en": "Sadhna: a Bhagat who was a butcher, held to have come from the village of Sehwan in Sindh; one of his hymns is in Guru Granth Sahib.",
   "facts": [
    {
     "fact": "he was a butcher, held to have been born at Sehwan in Sindh",
     "type": "history",
-    "source": "https://thesikhencyclopedia.com/sadhna ; https://eos.learnpunjabi.org/SADHNA.html",
-    "check": null
+    "source": "https://thesikhencyclopedia.com/sadhna ; https://eos.learnpunjabi.org/SADHNA.html (the same article); Darpan, Ang 858 (an account it quotes: born at the village of Sehwan in Sindh, a butcher)",
+    "check": "corrected",
+    "was": "gave Sehwan as settled; the sources say only that he is believed to have been born there"
    },
    {
     "fact": "one of his hymns is in Guru Granth Sahib",
     "type": "scripture",
     "source": "guru-granth-sahib 858.3; Darpan, introduction (ਸਧਨਾ ਜੀ -੧)",
+    "check": "confirmed"
+   }
+  ]
+ },
+ "sanda-marka": {
+  "pa": "ਸੰਡ ਅਤੇ ਮਰਕ (ਅਮਰਕ): ਦੈਂਤਾਂ ਦੇ ਪੁਰੋਹਿਤ ਸ਼ੁਕਰਾਚਾਰਜ ਦੇ ਦੋ ਪੁੱਤਰ। ਰਾਜੇ ਹਰਣਾਖਸ਼ ਨੇ ਪ੍ਰਹਿਲਾਦ ਅਤੇ ਹੋਰ ਮੁੰਡਿਆਂ ਨੂੰ ਪੜ੍ਹਾਉਣ ਲਈ ਉਹਨਾਂ ਕੋਲ ਭੇਜਿਆ ਸੀ।",
+  "en": "Sanda and Marka (Amarka): the two sons of Shukracharya, the priest of the demons. King Harnakhash sent Prahlad and other boys to them to be taught.",
+  "facts": [
+   {
+    "fact": "Shanda and Amarka were sons of Shukra, the demons' priest, and taught Prahlad and other boys sent by the king",
+    "type": "scripture",
+    "source": "bhagavata-purana 7.5.1-7.5.2",
+    "check": null
+   },
+   {
+    "fact": "they are the Sanda and Marka of Gurbani",
+    "type": "commentary",
+    "source": "Darpan, Ang 1165 (ਸੰਡਾ ਮਰਕਾ)",
+    "check": null
+   }
+  ]
+ },
+ "basant": {
+  "pa": "ਬਸੰਤ ਇਸ ਰਾਗ ਦਾ ਨਾਂ ਵੀ ਹੈ ਅਤੇ ਉਸ ਰੁੱਤ ਦਾ ਵੀ, ਜਿਸ ਵਿੱਚ ਰੁੱਖ ਹਰੇ ਹੁੰਦੇ ਅਤੇ ਫੁੱਲ ਖਿੜਦੇ ਹਨ। ਇਹ ਰਾਗ ਉਸੇ ਰੁੱਤ ਵਿੱਚ ਗਾਇਆ ਜਾਂਦਾ ਹੈ। ਇਸ ਦੇ ਸ਼ਬਦਾਂ ਵਿੱਚ ਨਾਮ ਨਾਲ ਖਿੜਿਆ ਮਨ ਹੀ ਅਸਲ ਬਸੰਤ ਹੈ।",
+  "en": "Basant is the name of this raag, and also of spring, the season when the trees turn green and the flowers open. The raag is sung in that season. In its shabads the true spring is a mind in bloom with the Name.",
+  "facts": [
+   {
+    "fact": "Basant (vasanta) means spring",
+    "type": "language",
+    "source": "monier-williams, vasanta; https://en.wikipedia.org/wiki/Basant_(raga)",
+    "check": null
+   },
+   {
+    "fact": "the raag is sung in spring",
+    "type": "history",
+    "source": "https://en.wikipedia.org/wiki/Basant_(raga)",
+    "check": null
+   },
+   {
+    "fact": "in these shabads the lasting spring is God's light within, and the mind blossoms with his praise",
+    "type": "scripture",
+    "source": "guru-granth-sahib 1168.1, 1173.1; Darpan, Ang 1168 (ਸਦਾ ਬਸੰਤੁ)",
+    "check": null
+   }
+  ]
+ },
+ "basant-hindol": {
+  "pa": "ਬਸੰਤ ਹਿੰਡੋਲ: ਜਿੱਥੇ ਸਿਰਲੇਖ ਵਿੱਚ ਇਹ ਲਿਖਿਆ ਹੋਵੇ, ਉੱਥੇ ਸ਼ਬਦ ਬਸੰਤ ਅਤੇ ਹਿੰਡੋਲ ਦੋਹਾਂ ਰਾਗਾਂ ਨੂੰ ਮਿਲਾ ਕੇ ਗਾਉਣਾ ਹੁੰਦਾ ਹੈ।",
+  "en": "Basant Hindol: where a heading says this, the hymn is to be sung in the two raags Basant and Hindol blended.",
+  "facts": [
+   {
+    "fact": "the heading means the hymn is sung in Basant and Hindol joined",
+    "type": "commentary",
+    "source": "Darpan, Ang 1170-1171 (the note on the heading of ਸਾਲ ਗ੍ਰਾਮ ਬਿਪ ਪੂਜਿ ਮਨਾਵਹੁ)",
+    "check": null
+   }
+  ]
+ },
+ "garur": {
+  "pa": "ਗਰੁੜ: ਸੱਪ ਦੇ ਜ਼ਹਿਰ ਤੋਂ ਬਚਾਉਣ ਵਾਲਾ ਮੰਤਰ। ਇਸ ਦਾ ਨਾਂ ਗਰੁੜ ਪੰਛੀ ਤੋਂ ਹੈ, ਜੋ ਪੁਰਾਣਾਂ ਵਿੱਚ ਸੱਪਾਂ ਦਾ ਵੈਰੀ ਹੈ।",
+  "en": "Garur: a charm against snake poison. It is named after Garuda, the bird who in the Puranas is the enemy of snakes.",
+  "facts": [
+   {
+    "fact": "the garur (garurari) is a charm that takes away snake poison",
+    "type": "commentary",
+    "source": "Darpan, Ang 1209, on ਗਰੁੜਾਰੀ; Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 143922-143924; Darpan, Ang 986-987",
+    "check": null
+   },
+   {
+    "fact": "garuda: a charm against snake poison, from Garuda",
+    "type": "language",
+    "source": "apte, गारुड",
+    "check": null
+   },
+   {
+    "fact": "Garuda is the enemy of the serpents, who were his prey",
+    "type": "scripture",
+    "source": "bhagavata-purana 10.17.3-10.17.8",
+    "check": null
+   }
+  ]
+ },
+ "vaid-haridas": {
+  "pa": "ਵੈਦ: ਪਰੰਪਰਾ ਅਨੁਸਾਰ ਜਵਾਨੀ ਵਿੱਚ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਚੁੱਪ ਰਹਿਣ ਲੱਗ ਪਏ ਅਤੇ ਖਾਣਾ-ਪੀਣਾ ਛੱਡ ਦਿੱਤਾ। ਪਿਤਾ ਜੀ ਨੇ ਉਹਨਾਂ ਨੂੰ ਬੀਮਾਰ ਸਮਝ ਕੇ ਹਰਿਦਾਸ ਵੈਦ ਨੂੰ ਸੱਦਿਆ। ਗੁਰੂ ਜੀ ਨੇ ਉਸ ਨੂੰ ਦੱਸਿਆ ਕਿ ਇਹ ਪੀੜ ਸਰੀਰ ਦੀ ਨਹੀਂ।",
+  "en": "The physician (vaid): by tradition, when Guru Nanak Dev Ji was young he grew silent and stopped eating and drinking. His father thought him ill and called the physician Haridas. The Guru told him that the pain was not of the body.",
+  "facts": [
+   {
+    "fact": "the Guru gave up food and drink in detachment, his father called the physician Haridas, and this shabad (Ang 1256) was spoken to him",
+    "type": "tradition",
+    "source": "Faridkot Teeka, Ang 1256, ~/.cache/scriptures-dict/faridkot.txt lines 149131-149133",
+    "check": null
+   },
+   {
+    "fact": "the same story, with the young Guru silent and hardly eating, telling the physician that his sickness is not of the body; the salok at Ang 1279 is placed there",
+    "type": "tradition",
+    "source": "https://eos.learnpunjabi.org/HARI%20DAS.html, citing the Puratan Janam Sakhi",
     "check": null
    }
   ]
