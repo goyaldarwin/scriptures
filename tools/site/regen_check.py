@@ -8,7 +8,7 @@ tools/works/<work>/source/ that write its text.txt, book.json or copied meanings
 file it writes differs from the committed one: a text edited by hand would be undone by the next run of its generator; and
 runs tools/audio/alignment_merge.py on each recording with MMS's raw results (alignment/), which must give its alignment.json and to-hear.json.
 Then makes the works again in an empty folder that holds only what is edited by hand (index.json, removed.json,
-apps.json and glossary/): each work with tools/works/export.py (works that take nothing from each other side by side,
+apps.json, books.json and glossary/): each work with tools/works/export.py (works that take nothing from each other side by side,
 one process each), then each recording's timings with tools/audio/make_timings.py (a recording that takes its timings
 from another work after that work's), then compares both folders file by file. It fails on any difference, so:
   - a hand edit to a generated file (it would be undone by the next regeneration) is caught;
@@ -39,7 +39,7 @@ sys.path.insert(0, os.path.join(REPO, 'tools', 'settings')); from settings impor
 GENERATORS = [('manas', ['make_appdata.py', 'make.py']), ('ramayan-aarti', ['make.py']), ('ramraksha', ['make.py']), ('sukhmani-sahib', ['make.py']),
               ('katha-upanishad', ['settle.py']), ('shri-rudram', ['settle.py']), ('purusha-suktam', ['settle.py']), ('narayana-suktam', ['settle.py']), ('shri-suktam', ['settle.py']), ('bhu-suktam', ['settle.py']), ('neela-suktam', ['settle.py']), ('durga-suktam', ['settle.py']), ('taittiriya-upanishad', ['settle.py']), ('prashna-upanishad', ['settle.py']), ('chandogya-upanishad', ['settle.py']), ('aitareya-upanishad', ['settle.py']), ('kena-upanishad', ['settle.py']), ('mundaka-upanishad', ['settle.py']), ('brihadaranyaka-upanishad', ['settle.py']),
               ('guru-granth-sahib', ['make.py'])]
-BY_HAND = ['index.json', 'removed.json', 'apps.json', 'glossary', 'links.json']   # library/ files no generator makes (links.json: build.py's copy of tools/works/links-global.json)
+BY_HAND = ['index.json', 'removed.json', 'apps.json', 'books.json', 'glossary', 'links.json']   # library/ files no generator makes (links.json: build.py's copy of tools/works/links-global.json)
 GENERATED_KEYS = ('sources', 'glossary')   # work.json keys build.py writes
 # files under tools/ that no export, generator or timing reads: a change to them never changes library/
 NOT_INPUT = ('tools/site/app.js', 'tools/site/index_template.html', 'tools/site/privacy.html', 'tools/site/ux_test.py',
