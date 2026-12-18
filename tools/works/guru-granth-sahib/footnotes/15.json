@@ -2,20 +2,21 @@
  "notes": {
   "338.2": [
    {
-    "pa": "ਪਾਣੀ ਵਿੱਚ ਡੋਬਣਾ: ਕਈ ਲੋਕ ਤੀਰਥ ਦੇ ਪਾਣੀ ਵਿੱਚ ਡੁੱਬ ਕੇ ਸਰੀਰ ਛੱਡ ਦਿੰਦੇ ਸਨ ਅਤੇ ਇਸ ਨੂੰ ਪਵਿੱਤਰ ਮੌਤ ਮੰਨਦੇ ਸਨ।",
-    "en": "Drowned in water: some people gave up their lives in the water of a tirath, holding it a holy death.",
+    "pa": "ਪਾਣੀ ਵਿੱਚ ਡੋਬਣਾ: ਕਈ ਲੋਕ ਜਾਣ-ਬੁੱਝ ਕੇ ਤੀਰਥ ਦੇ ਪਾਣੀ ਵਿੱਚ ਡੁੱਬ ਕੇ ਸਰੀਰ ਛੱਡ ਦਿੰਦੇ ਸਨ। ਉਹ ਮੰਨਦੇ ਸਨ ਕਿ ਇਸ ਨਾਲ ਮੁਕਤੀ ਮਿਲਦੀ ਹੈ।",
+    "en": "Drowned in water: some people gave up their lives in the water of a tirath on purpose, believing that this brought them salvation.",
     "facts": [
      {
       "fact": "the line speaks of drowning the body on purpose in the water of a tirath; giving up the body at tiraths is named among the outward religious acts",
       "type": "commentary",
       "source": "Darpan, Ang 338, shabad 67 (ਜਲਿ ਬੋਰਿਓ ਗਿਆਤਾ, and ਸ਼ਬਦ ਦਾ ਭਾਵ)",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "the body is knowingly drowned; the water is a tirath's",
+      "fact": "drowning oneself at the meeting of the rivers at Prayag was held to bring salvation",
       "type": "commentary",
-      "source": "Faridkot Teeka, Ang 338, the same line (its first sense); Santhya, pothi 5, Ang 338",
-      "check": null
+      "source": "Santhya, pothi 5, Ang 338, shabad 67, word note on ਗਿਆਤਾ (its second reading)",
+      "check": "corrected",
+      "was": "the footnote said \"a holy death\", and named the Faridkot Teeka, which reads the line as only bathing at tiraths"
      }
     ]
    }
@@ -35,21 +36,21 @@
       "fact": "sindhaura is a vermilioned coconut that a woman about to become sati took in her hand",
       "type": "commentary",
       "source": "Darpan, Ang 338, on ਸੰਧਉਰਾ; Santhya, pothi 5, Ang 338, on ਸੰਧਉਰਾ",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "having taken it she had to burn; people forced her if she drew back",
       "type": "commentary",
       "source": "Darpan, Ang 338, on ਸੰਧਉਰਾ; Santhya, pothi 5, Ang 338, commentary on the Rahao",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "338.5": [
    {
-    "pa": "ਨੰਦ: ਗੋਕੁਲ ਦਾ ਗਵਾਲਾ, ਜਿਸ ਦੇ ਘਰ ਪੁਰਾਣਾਂ ਦੀ ਕਥਾ ਵਿੱਚ ਕ੍ਰਿਸ਼ਨ ਜੀ ਪਲੇ। ਕ੍ਰਿਸ਼ਨ ਜੀ ਨੂੰ ਪਰਮਾਤਮਾ ਮੰਨਿਆ ਜਾਂਦਾ ਸੀ, ਇਸ ਲਈ ਲੋਕ ਕਹਿੰਦੇ ਸਨ ਕਿ ਪਰਮਾਤਮਾ ਨੰਦ ਦਾ ਪੁੱਤਰ ਬਣ ਕੇ ਜੰਮਿਆ; ਕਬੀਰ ਜੀ ਉਹਨਾਂ ਨੂੰ ਜਵਾਬ ਦੇ ਰਹੇ ਹਨ।",
-    "en": "Nand: the cowherd of Gokul in whose home, in the Puranas' story, Krishna was brought up. Krishna was held to be God himself, so people said that God was born as Nand's son; Kabir Ji is answering them.",
+    "pa": "ਨੰਦ: ਗੋਕੁਲ ਦਾ ਗਵਾਲਾ, ਜਿਸ ਦੇ ਘਰ ਪੁਰਾਣਾਂ ਦੀ ਕਥਾ ਵਿੱਚ ਕ੍ਰਿਸ਼ਨ ਜੀ ਪਲੇ। ਕ੍ਰਿਸ਼ਨ ਜੀ ਨੂੰ ਪਰਮਾਤਮਾ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ, ਇਸ ਲਈ ਲੋਕ ਕਹਿੰਦੇ ਸਨ ਕਿ ਪਰਮਾਤਮਾ ਨੰਦ ਦਾ ਪੁੱਤਰ ਬਣ ਕੇ ਜੰਮਿਆ; ਕਬੀਰ ਜੀ ਉਹਨਾਂ ਨੂੰ ਜਵਾਬ ਦੇ ਰਹੇ ਹਨ।",
+    "en": "Nand: the cowherd of Gokul in whose home, in the Puranas' story, Krishna was brought up. Krishna is held to be God himself, so people said that God was born as Nand's son; Kabir Ji is answering them.",
     "from": [
      0
     ],
@@ -58,15 +59,20 @@
       "fact": "Krishna was carried as a baby to the house of the cowherd Nand, who reared him",
       "type": "scripture",
       "source": "bhagavata-purana 10.3.51, 10.5.2, 10.36.17",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Nand was a cowherd of Gokul; the shabad answers those who say God took birth as his son",
       "type": "commentary",
       "source": "Darpan, Ang 338-339, shabad 70 (on ਨੰਦ, and ਸ਼ਬਦ ਦਾ ਭਾਵ)",
-      "check": null
+      "check": "confirmed"
      }
     ]
+   }
+  ],
+  "339.1": [
+   {
+    "key": "slanderer"
    }
   ],
   "339.3": [
@@ -77,9 +83,6 @@
   "339.4": [
    {
     "key": "sanak"
-   },
-   {
-    "key": "tenth-gate"
    }
   ],
   "340.1": [
@@ -99,7 +102,7 @@
       "fact": "the four stages, and tariqat as the second, with ways of purifying the heart",
       "type": "commentary",
       "source": "Darpan, Ang 340, on ਤਰੀਕਤਿ",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -116,14 +119,9 @@
       "fact": "the lotus opens at sunrise and closes when the moon rises",
       "type": "commentary",
       "source": "Darpan, Ang 340, note on pauri 7",
-      "check": null
+      "check": "confirmed"
      }
     ]
-   }
-  ],
-  "340.9": [
-   {
-    "key": "tenth-gate"
    }
   ],
   "341.6": [
@@ -138,8 +136,8 @@
   ],
   "342.4": [
    {
-    "pa": "ਸ਼ਕਤੀ ਦੇਵੀ ਹੈ, ਜਿਸ ਨੂੰ ਸ਼ਿਵ ਦੀ ਤਾਕਤ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ; ਇੱਥੇ ਸ਼ਕਤੀ ਦਾ ਮਤਲਬ ਮਾਇਆ ਹੈ ਅਤੇ ਸ਼ਿਵ ਦਾ ਮਤਲਬ ਪਰਮਾਤਮਾ। ਟੀਕਿਆਂ ਅਨੁਸਾਰ ਮਨ ਜਿਸ ਨਾਲ ਜੁੜਦਾ ਹੈ, ਉਹੀ ਹੋ ਜਾਂਦਾ ਹੈ: ਮਾਇਆ ਨਾਲ ਜੁੜ ਕੇ ਮਾਇਆ, ਪਰਮਾਤਮਾ ਨਾਲ ਜੁੜ ਕੇ ਪਰਮਾਤਮਾ, ਸਰੀਰ ਨਾਲ ਜੁੜ ਕੇ ਸਰੀਰ।",
-    "en": "Shakti is the goddess, held to be Shiv's power; here she stands for Maya, and Shiv for God. By the commentaries, the mind becomes whatever it joins: Maya when joined to Maya, God when joined to God, the body when joined to the body.",
+    "pa": "ਸ਼ਕਤੀ ਦੇਵੀ ਹੈ, ਜਿਸ ਨੂੰ ਸ਼ਿਵ ਦੀ ਤਾਕਤ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ; ਇੱਥੇ ਸ਼ਕਤੀ ਮਾਇਆ ਹੈ ਅਤੇ ਸ਼ਿਵ ਪਰਮਾਤਮਾ। ਦਰਪਣ ਅਤੇ ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਮਨ ਜਿਸ ਨਾਲ ਜੁੜਦਾ ਹੈ, ਉਹੀ ਹੋ ਜਾਂਦਾ ਹੈ: ਮਾਇਆ, ਪਰਮਾਤਮਾ ਜਾਂ ਸਰੀਰ।",
+    "en": "Shakti is the goddess, held to be Shiv's power; here Shakti is Maya, and Shiv is God. By the Darpan and the Faridkot Teeka, the mind becomes whatever it joins: Maya, God or the body.",
     "from": [
      0
     ],
@@ -148,13 +146,13 @@
       "fact": "sakti is Maya and siu is Shiv, God; the mind takes the form of what it meets: Maya, God or the body",
       "type": "commentary",
       "source": "Darpan, Ang 342, pauri 33; Faridkot Teeka, Ang 342, the same pauri",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Shakti is a god's active power, thought of as a goddess, his wife; chiefly Shiva's",
       "type": "language",
       "source": "monier-williams, śakti; shiva-purana 1.19.15, 3.3.24",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -162,35 +160,6 @@
     "key": "unman",
     "from": [
      0
-    ]
-   }
-  ],
-  "342.8": [
-   {
-    "pa": "ਬਿਸਨ ਮਤਲਬ ਵਿਸ਼ਨੂੰ, ਪੁਰਾਣਾਂ ਵਿੱਚ ਦੁਨੀਆ ਨੂੰ ਪਾਲਣ ਵਾਲਾ ਦੇਵਤਾ; ਇੱਥੇ ਇਹ ਇੱਕ ਪਰਮਾਤਮਾ ਦਾ ਨਾਂ ਹੈ। ਭਗਤ ਨੂੰ ਉਸ ਦਾ ਪੁੱਤਰ ਇਸ ਲਈ ਕਿਹਾ ਹੈ ਕਿ ਉਹ ਬੱਚੇ ਵਾਂਗ ਉਸੇ ਨੂੰ ਆਪਣਾ ਰਾਖਾ ਮੰਨਦਾ ਹੈ।",
-    "en": "Bisan is Vishnu, the god who in the Puranas keeps the world; here it is a name of the one God. His devotee is called his son because, like a child, he counts on him alone to look after him.",
-    "from": [
-     0
-    ],
-    "facts": [
-     {
-      "fact": "bisantana is the son of Vishnu, that is God's devotee, who like a small child holds his father to be his keeper",
-      "type": "commentary",
-      "source": "Darpan, Ang 342, pauri 37 and its note",
-      "check": null
-     },
-     {
-      "fact": "Bisan here is God",
-      "type": "commentary",
-      "source": "Darpan, Ang 342, pauri 37 (ਅਰਥ)",
-      "check": null
-     },
-     {
-      "fact": "Vishnu keeps the world",
-      "type": "scripture",
-      "source": "shiva-purana 2.1.4.34; bhagavata-purana 1.2.23",
-      "check": null
-     }
     ]
    }
   ],
@@ -203,19 +172,19 @@
       "fact": "Lakshmi chose Vishnu as her husband when the ocean was churned",
       "type": "scripture",
       "source": "bhagavata-purana 8.8.23-8.8.24",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "what the world cries out for is Lakshmi, Maya; lakhimi bar is the husband of Maya, God",
       "type": "commentary",
       "source": "Darpan, Ang 342, pauri 43",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Lakshmi is the goddess of wealth",
       "type": "language",
       "source": "monier-williams, lakṣmī (wealth; the goddess of fortune, wife of Vishnu)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -242,13 +211,13 @@
       "fact": "here the six are the five senses and the mind; the six directions are the four quarters, below and above",
       "type": "commentary",
       "source": "Darpan, Ang 343, pauri 7; Faridkot Teeka, Ang 343, the same pauri",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the chakras are circles or centres in the body, six in the usual count of yoga",
       "type": "language",
       "source": "monier-williams, cakra, ṣaṭcakra",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -262,15 +231,15 @@
       "fact": "sunn is the state where no thoughts of fear and the like arise",
       "type": "commentary",
       "source": "Darpan, Ang 343, pauri 8, on ਸੁੰਨ; Faridkot Teeka, Ang 343 (ਸੁੰਨ: ਅਫੁਰ)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "343.12": [
    {
-    "pa": "ਅੱਠ ਧਾਤਾਂ: ਪੁਰਾਣੇ ਹਿਸਾਬ ਨਾਲ ਉਹ ਚੀਜ਼ਾਂ ਜਿਨ੍ਹਾਂ ਦਾ ਸਰੀਰ ਬਣਿਆ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ: ਰਸ (ਹਜ਼ਮ ਹੋਏ ਖਾਣੇ ਦਾ), ਲਹੂ, ਮਾਸ, ਚਰਬੀ, ਹੱਡੀ, ਮਿੱਝ, ਵੀਰਜ ਅਤੇ ਨਾੜੀਆਂ।",
-    "en": "The eight elements (dhatu): the old count of what the body is made of. By the Darpan: chyle (the juice of digested food), blood, flesh, fat, bone, marrow, semen and the nerves.",
+    "pa": "ਅੱਠ ਧਾਤਾਂ: ਪੁਰਾਣੇ ਹਿਸਾਬ ਨਾਲ ਉਹ ਚੀਜ਼ਾਂ ਜਿਨ੍ਹਾਂ ਦਾ ਸਰੀਰ ਬਣਿਆ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ: ਰਸ (ਹਜ਼ਮ ਹੋਏ ਖਾਣੇ ਦਾ), ਲਹੂ, ਮਾਸ, ਚਰਬੀ, ਹੱਡੀ, ਮਿੱਝ (ਹੱਡੀ ਦੇ ਅੰਦਰ ਦਾ ਗੁੱਦਾ), ਵੀਰਜ ਅਤੇ ਨਾੜੀਆਂ।",
+    "en": "The eight elements (dhatu): the old count of what the body is made of. By the Darpan: chyle (the juice of digested food), blood, flesh, fat, bone, marrow, semen and the veins.",
     "from": [
      0
     ],
@@ -279,13 +248,14 @@
       "fact": "the eight, named",
       "type": "commentary",
       "source": "Darpan, Ang 343, pauri 9, on ਅਸਟ ਧਾਤੁ",
-      "check": null
+      "check": "corrected",
+      "was": "the footnote gave ਨਾੜੀ as the nerves; it is a vein (Monier-Williams, nāḍī: a tubular organ, a vein or artery)"
      },
      {
       "fact": "the Shastras count seven such constituents, beginning with ras; this hymn counts eight",
       "type": "commentary",
       "source": "Faridkot Teeka, Ang 343, pauri 9",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -293,25 +263,25 @@
   "344.2": [
    {
     "pa": "ਏਕਾਦਸੀ: ਚੰਦ ਦੇ ਹਿਸਾਬ ਨਾਲ ਗਿਆਰ੍ਹਵਾਂ ਦਿਨ, ਜਦੋਂ ਵਿਸ਼ਨੂੰ ਦੇ ਭਗਤ ਵਰਤ ਰੱਖਦੇ ਹਨ। ਕਬੀਰ ਜੀ ਇਸ ਦੇ ਨਾਂ ਤੋਂ ਹੀ ਗੱਲ ਬਣਾਉਂਦੇ ਹਨ: ਏਕ, ਯਾਨੀ ਇੱਕ ਪਰਮਾਤਮਾ ਵੱਲ।",
-    "en": "Ekadasi: the eleventh day of the moon, when devotees of Vishnu fast. Kabir Ji plays on its name: ek means one.",
+    "en": "Ekadasi: the eleventh day of the moon, when devotees of Vishnu fast. Kabir Ji plays on its name: ek means one, that is, towards the one God.",
     "facts": [
      {
       "fact": "Ekadashi is the eleventh day of the lunar fortnight, sacred to Vishnu's devotees, kept with a full fast",
       "type": "scripture",
       "source": "bhagavata-purana 10.28.1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "fasts are kept on Ekadashi",
       "type": "commentary",
       "source": "Darpan, Ang 343, opening note on the Thitis",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "ek dis is towards the one God",
       "type": "commentary",
       "source": "Darpan, Ang 344, pauri 12",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -328,21 +298,21 @@
       "fact": "the Adityas are twelve",
       "type": "scripture",
       "source": "bhagavata-purana 2.3.4, 8.13.4",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the twelve suns are the full light of knowledge within",
       "type": "commentary",
       "source": "Darpan, Ang 344, pauri 13",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "344.7": [
    {
-    "pa": "ਵਾਰ ਸਤ (ਸੱਤ ਵਾਰ): ਹਰ ਬੰਦ ਹਫ਼ਤੇ ਦੇ ਇੱਕ ਦਿਨ ਨਾਲ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ: ਆਦਿਤ (ਐਤਵਾਰ), ਸੋਮਵਾਰ, ਮੰਗਲਵਾਰ, ਬੁੱਧਵਾਰ, ਬ੍ਰਿਹਸਪਤਿ (ਵੀਰਵਾਰ) ਅਤੇ ਥਾਵਰ (ਸ਼ਨੀਵਾਰ)। ਸ਼ੁੱਕਰਵਾਰ ਦੀ ਥਾਂ ਉਸ ਨਾਲ ਰਲਦਾ ਸ਼ਬਦ ਸੁਕ੍ਰਿਤੁ (ਚੰਗਾ ਕੰਮ) ਹੈ। ਲੋਕ ਹਰ ਦਿਨ ਨਾਲ ਵਰਤ ਅਤੇ ਰਸਮਾਂ ਜੋੜਦੇ ਸਨ; ਕਬੀਰ ਜੀ ਦਿਨ ਦੇ ਨਾਂ ਤੋਂ ਭਗਤੀ ਦੀ ਸਿੱਖਿਆ ਦਿੰਦੇ ਹਨ।",
-    "en": "Vaar Sat (the seven days): each stanza opens with a day of the week: Aadit (Sunday), Somvar, Mangalvar, Budhvar, Brihaspati (Thursday) and Thavar (Saturday). For Friday (Shukarvar) it opens with the like-sounding sukrit, good deeds. People tied fasts and rites to each day; Kabir Ji draws from its name a lesson in devotion.",
+    "pa": "ਵਾਰ ਸਤ (ਸੱਤ ਵਾਰ): ਹਰ ਬੰਦ ਹਫ਼ਤੇ ਦੇ ਇੱਕ ਦਿਨ ਨਾਲ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ: ਆਦਿਤ (ਐਤਵਾਰ), ਸੋਮਵਾਰ, ਮੰਗਲਵਾਰ, ਬੁੱਧਵਾਰ, ਬ੍ਰਿਹਸਪਤਿ (ਵੀਰਵਾਰ) ਅਤੇ ਥਾਵਰ (ਸ਼ਨੀਵਾਰ)। ਸ਼ੁੱਕਰਵਾਰ ਦੀ ਥਾਂ ਉਸ ਨਾਲ ਰਲਦਾ ਸ਼ਬਦ ਸੁਕ੍ਰਿਤੁ (ਚੰਗਾ ਕੰਮ) ਹੈ। ਲੋਕ ਇਹਨਾਂ ਦਿਨਾਂ ਨਾਲ ਕਈ ਰਸਮਾਂ ਜੋੜਦੇ ਸਨ; ਕਬੀਰ ਜੀ ਦਿਨ ਦੇ ਨਾਂ ਤੋਂ ਭਗਤੀ ਦੀ ਸਿੱਖਿਆ ਦਿੰਦੇ ਹਨ।",
+    "en": "Vaar Sat (the seven days): each stanza opens with a day of the week: Aadit (Sunday), Somvar (Monday), Mangalvar (Tuesday), Budhvar (Wednesday), Brihaspati (Thursday) and Thavar (Saturday). For Friday (Shukarvar) it has the like-sounding sukrit, good deeds. People tied many rites to these days; Kabir Ji draws from each day's name a lesson in devotion.",
     "from": [
      0
     ],
@@ -351,19 +321,20 @@
       "fact": "each stanza is built on the first letter or name of a day; sukrit stands for Friday, Shukarvar",
       "type": "commentary",
       "source": "Darpan, Ang 344, note on pauri 6; Santhya, pothi 5, Ang 344",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Thavar is Saturday; Aadit, Sunday; Brihaspati, Thursday",
       "type": "commentary",
-      "source": "Darpan, Ang 344, pauris 1, 5 and 7",
-      "check": null
+      "source": "Darpan, Ang 344, pauris 1-5 and 7",
+      "check": "confirmed"
      },
      {
       "fact": "rites were tied to the days of the week, and Kabir teaches God's praise instead",
       "type": "commentary",
       "source": "Darpan, Ang 343, opening note on the Thitis",
-      "check": null
+      "check": "corrected",
+      "was": "the footnote said that fasts too were tied to each day; the Darpan names rites for the weekdays, and fasts for the lunar days"
      }
     ]
    },
@@ -374,8 +345,8 @@
     ]
    },
    {
-    "pa": "ਤ੍ਰਿਕੁਟੀ: ਮੱਥੇ ਦੀ ਤਿਊੜੀ; ਦਰਪਣ ਅਨੁਸਾਰ ਇੱਥੇ ਇਹ ਮਾਇਆ ਵਿੱਚ ਫਸੇ ਮਨ ਦੀ ਖਿੱਝ ਹੈ। ਜੋਗੀ ਭਰਵੱਟਿਆਂ ਦੇ ਵਿਚਕਾਰਲੀ ਥਾਂ ਨੂੰ ਤ੍ਰਿਕੁਟੀ ਕਹਿੰਦੇ ਹਨ, ਜਿੱਥੇ ਉਹ ਤਿੰਨ ਨਾੜੀਆਂ (ਇੜਾ, ਪਿੰਗਲਾ, ਸੁਖਮਨਾ) ਦਾ ਤਿੰਨ ਨਦੀਆਂ ਵਾਂਗ ਮੇਲ ਮੰਨਦੇ ਹਨ। ਫ਼ਰੀਦਕੋਟ ਵਾਲਾ ਟੀਕਾ ਅਤੇ ਸੰਥਿਆ ਇਹੀ ਅਰਥ ਲੈਂਦੇ ਹਨ: ਉੱਥੇ ਦਿਨ ਰਾਤ ਨ੍ਹਾ ਕੇ ਪਾਪ ਧੋਵੋ।",
-    "en": "Trikuti: the three-lined frown on the forehead; here, by the Darpan, it is the fretting of a mind caught in Maya. Yogis give the name to the spot between the brows where they hold that three inner channels (ida, pingala, sukhmana) meet like three rivers. The Faridkot Teeka and the Santhya follow that sense: bathe there day and night and wash away sins.",
+    "pa": "ਤ੍ਰਿਕੁਟੀ: ਦਰਪਣ ਅਨੁਸਾਰ ਮੱਥੇ ਦੀ ਤਿਊੜੀ, ਯਾਨੀ ਮਾਇਆ ਵਿੱਚ ਫਸੇ ਮਨ ਦੀ ਖਿੱਝ। ਫ਼ਰੀਦਕੋਟ ਵਾਲਾ ਟੀਕਾ ਅਤੇ ਸੰਥਿਆ ਜੋਗੀਆਂ ਵਾਲਾ ਅਰਥ ਲੈਂਦੇ ਹਨ: ਸਰੀਰ ਦੇ ਅੰਦਰ ਦੀ ਉਹ ਥਾਂ ਜਿੱਥੇ ਤਿੰਨ ਨਾੜੀਆਂ (ਇੜਾ, ਪਿੰਗਲਾ, ਸੁਖਮਨਾ) ਤਿੰਨ ਨਦੀਆਂ ਵਾਂਗ ਮਿਲਦੀਆਂ ਹਨ; ਉੱਥੇ ਦਿਨ ਰਾਤ ਨ੍ਹਾ ਕੇ ਪਾਪ ਧੋਵੋ।",
+    "en": "Trikuti: by the Darpan, the three-lined frown on the forehead, that is, the fretting of a mind caught in Maya. The Faridkot Teeka and the Santhya take the yogis' sense: the place within the body where three channels (ida, pingala, sukhmana) meet like three rivers; bathe there day and night and wash away sins.",
     "from": [
      1
     ],
@@ -384,19 +355,20 @@
       "fact": "trikuti is the frown, the fretting; the three rivers are Maya's three qualities",
       "type": "commentary",
       "source": "Darpan, Ang 344, pauri 5",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the three rivers are ida, pingala and sukhmana; bathing there day and night washes off sins",
       "type": "commentary",
       "source": "Faridkot Teeka, Ang 344, pauri 5; Santhya, pothi 5, Ang 344, pauri 5",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "yogis call the place between the brows, where the three channels meet, Trikuti",
-      "type": "tradition",
-      "source": "https://nathas.org/en/dictionary/ajnya/ ; https://www.yogaindailylife.org/practice-yoga/overview-yoga/chakras/agya-chakra",
-      "check": null
+      "fact": "the sense with ida, pingala and sukhmana belongs to the yogis' practice",
+      "type": "commentary",
+      "source": "Darpan, Ang 344, note after pauri 5",
+      "check": "corrected",
+      "was": "the footnote put Trikuti between the brows on the word of two yoga web sites; the two commentaries place it at the Tenth Gate"
      }
     ]
    }
@@ -453,8 +425,8 @@
   ],
   "345.2": [
    {
-    "pa": "ਬੇਗਮਪੁਰਾ (ਬੇ-ਗ਼ਮ, ਜਿੱਥੇ ਕੋਈ ਗ਼ਮ ਨਹੀਂ): ਦਰਪਣ ਅਨੁਸਾਰ ਇਹ ਸ਼ਹਿਰ ਪ੍ਰਭੂ ਨਾਲ ਜੁੜੇ ਮਨ ਦੀ ਹਾਲਤ ਹੈ। ਇਹ ਇਸੇ ਜ਼ਿੰਦਗੀ ਵਿੱਚ ਮਿਲਦੀ ਹੈ, ਮਰਨ ਤੋਂ ਬਾਅਦ ਮਿਲਣ ਵਾਲਾ ਸੁਰਗ ਨਹੀਂ ਜਿਸ ਦਾ ਲੋਕ ਇਕਰਾਰ ਕਰਦੇ ਹਨ।",
-    "en": "Begampura (be-gham, without sorrow): by the Darpan, this city is the state of a soul joined to God. It is reached in this very life, unlike the heaven that people are promised after death.",
+    "pa": "ਬੇਗਮਪੁਰਾ (ਬੇ-ਗ਼ਮ, ਜਿੱਥੇ ਕੋਈ ਗ਼ਮ ਨਹੀਂ): ਦਰਪਣ ਅਨੁਸਾਰ ਇਹ ਸ਼ਹਿਰ ਪ੍ਰਭੂ ਨਾਲ ਜੁੜੇ ਮਨ ਦੀ ਹਾਲਤ ਹੈ। ਇਹ ਇਸੇ ਜ਼ਿੰਦਗੀ ਵਿੱਚ ਮਿਲਦੀ ਹੈ; ਇਹ ਉਹ ਸੁਰਗ ਨਹੀਂ ਜਿਸ ਦੇ ਮਰਨ ਤੋਂ ਬਾਅਦ ਮਿਲਣ ਦੇ ਵਾਅਦੇ ਕੀਤੇ ਜਾਂਦੇ ਹਨ।",
+    "en": "Begampura (be-gham, without sorrow): by the Darpan, this city is the state of a mind joined to God. It is reached in this very life; it is not the heaven that people are promised after death.",
     "from": [
      0
     ],
@@ -463,21 +435,21 @@
       "fact": "be-gham is without sorrow",
       "type": "commentary",
       "source": "Darpan, Ang 345, on ਬੇਗਮ; Santhya, pothi 5, Ang 345",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the city is the state of union with God, felt in this life, set against the heaven promised after death",
       "type": "commentary",
       "source": "Darpan, Ang 345, note on the shabad",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "345.3": [
    {
-    "pa": "ਵਪਾਰੀ ਪ੍ਰਭੂ ਨੂੰ ਲੱਭਣ ਵਾਲਾ ਬੰਦਾ ਹੈ। ਉਸ ਦਾ ਬਲਦ ਮਨ ਹੈ, ਉਸ ਦੀ ਪੂੰਜੀ ਅਤੇ ਲੱਦਿਆ ਮਾਲ ਪ੍ਰਭੂ ਦਾ ਨਾਮ ਹੈ, ਅਤੇ ਪਹਾੜ ਦੇ ਔਖੇ ਰਾਹ ਅੱਖਾਂ, ਕੰਨਾਂ, ਜੀਭ ਆਦਿ ਦੇ ਲਾਲਚ ਹਨ।",
-    "en": "The trader is the seeker of God. His ox is the mind, his capital and his cargo are God's Name, and the hard mountain passes are the lures of the senses on the way.",
+    "pa": "ਵਪਾਰੀ ਪ੍ਰਭੂ ਨੂੰ ਲੱਭਣ ਵਾਲਾ ਬੰਦਾ ਹੈ। ਉਸ ਦਾ ਬਲਦ ਮਨ ਹੈ, ਉਸ ਦੀ ਪੂੰਜੀ ਅਤੇ ਲੱਦਿਆ ਮਾਲ ਪ੍ਰਭੂ ਦਾ ਨਾਮ ਹੈ, ਅਤੇ ਦਰਪਣ ਅਨੁਸਾਰ ਪਹਾੜ ਦੇ ਔਖੇ ਰਾਹ ਅੱਖਾਂ, ਜੀਭ ਆਦਿ ਦੇ ਲਾਲਚ ਹਨ।",
+    "en": "The trader is the seeker of God. His ox is the mind, his capital and his cargo are God's Name, and by the Darpan the hard mountain passes are the lures of the eyes, the tongue and the other senses.",
     "from": [
      0
     ],
@@ -485,15 +457,9 @@
      {
       "fact": "the ox is the mind; the goods are God's Name; the hard passes are the lures of sight, taste and the other senses",
       "type": "commentary",
-      "source": "Darpan, Ang 345-346 (ਅਰਥ, and the note after bandh 1)",
-      "check": null
+      "source": "Darpan, Ang 345-346 (ਅਰਥ, and the note after bandh 1); Santhya, pothi 5, Ang 345 (the ox is the mind, the capital the Name)",
+      "check": "confirmed"
      }
-    ]
-   },
-   {
-    "key": "chitr-gupt",
-    "from": [
-     1
     ]
    },
    {
@@ -507,8 +473,14 @@
       "fact": "urvaar paar ke daaneea is an address to Chitr and Gupt, who know the deeds of beings here and hereafter",
       "type": "commentary",
       "source": "Darpan, Ang 346, bandh 3",
-      "check": null
+      "check": "confirmed"
      }
+    ]
+   },
+   {
+    "key": "chitr-gupt",
+    "from": [
+     1
     ]
    },
    {
@@ -521,9 +493,6 @@
     "from": [
      0
     ]
-   },
-   {
-    "key": "unman"
    }
   ],
   "347.1": [
@@ -537,39 +506,6 @@
     "key": "siddhas"
    },
    {
-    "pa": "ਮਛੁ (ਮਾਤ ਲੋਕ) ਇਹ ਧਰਤੀ ਹੈ, ਜਿੱਥੇ ਸਭ ਨੇ ਮਰਨਾ ਹੈ; ਇਸ ਦੇ ਉੱਪਰ ਸੁਰਗ ਅਤੇ ਹੇਠਾਂ ਪਾਤਾਲ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ। ਰਤਨ: ਇੱਕ ਅਰਥ ਅਨੁਸਾਰ ਉਹ ਚੌਦਾਂ ਰਤਨ ਜੋ ਦੇਵਤਿਆਂ ਅਤੇ ਦੈਂਤਾਂ ਦੇ ਸਮੁੰਦਰ ਰਿੜਕਣ ਤੇ ਨਿਕਲੇ; ਦਰਪਣ ਅਨੁਸਾਰ ਪ੍ਰਭੂ ਦੇ ਬਣਾਏ ਸਾਰੇ ਰਤਨ।",
-    "en": "Machh is this earth, the world where all must die, between heaven above and the netherworld below. The jewels, in one reading, are the fourteen that came out when the gods and the demons churned the ocean; by the Darpan they are simply all the jewels God has made.",
-    "from": [
-     1
-    ],
-    "facts": [
-     {
-      "fact": "machh is the mortal world (maat lok), payaal the netherworld",
-      "type": "commentary",
-      "source": "Darpan, Ang 347 (ਮਛੁ—ਮਾਤ ਲੋਕ)",
-      "check": null
-     },
-     {
-      "fact": "the jewels of the So Dar line are the fourteen brought out by churning the ocean, such as the moon, Dhanvantari and Kamdhen",
-      "type": "commentary",
-      "source": "Shabdarth (SGPC 2009), vol. 1, Ang 6 (the same line in Japji Sahib), note 5",
-      "check": null
-     },
-     {
-      "fact": "they are the jewels God has brought forth",
-      "type": "commentary",
-      "source": "Darpan, Ang 347 (ਉਪਾਏ ਤੇਰੇ); Faridkot Teeka, Ang 9 (the same line)",
-      "check": null
-     }
-    ]
-   },
-   {
-    "key": "sixty-eight-tiraths",
-    "from": [
-     1
-    ]
-   },
-   {
     "key": "four-sources",
     "from": [
      2
@@ -578,81 +514,13 @@
   ],
   "348.1": [
    {
-    "pa": "ਨਿਰੰਜਨੁ: ਨਿਰ (ਬਿਨਾਂ) ਅਤੇ ਅੰਜਨ (ਸੁਰਮਾ, ਕਾਲਖ)। ਪਰਮਾਤਮਾ, ਜਿਸ ਉੱਤੇ ਮਾਇਆ ਦੀ ਕਾਲਖ ਨਹੀਂ ਲੱਗਦੀ।",
-    "en": "Niranjan: nir (without) and anjan (the black put on the eyes, soot). God, on whom the black stain of Maya never falls.",
-    "from": [
-     0
-    ],
-    "facts": [
-     {
-      "fact": "niranjan is free of anjan, the black of Maya",
-      "type": "commentary",
-      "source": "Darpan, Ang 348 (ਨਿਰੰਜਨੁ—ਨਿਰ-ਅੰਜਨੁ)",
-      "check": null
-     },
-     {
-      "fact": "nirañjana: without collyrium, pure",
-      "type": "language",
-      "source": "monier-williams, nirañjana, añjana",
-      "check": null
-     }
-    ]
-   },
-   {
-    "pa": "ਜੀ, ਜੋ ਇੱਥੇ ਲਗਭਗ ਹਰ ਤੁਕ ਵਿੱਚ ਆਉਂਦਾ ਹੈ, ਪ੍ਰਭੂ ਲਈ ਆਦਰ ਦਾ ਬੋਲ ਹੈ।",
-    "en": "Ji, which comes in nearly every line here, is a word of respect for God.",
-    "from": [
-     1
-    ],
-    "facts": [
-     {
-      "fact": "ji is a word of respect added in address",
-      "type": "language",
-      "source": "https://en.wikipedia.org/wiki/-ji",
-      "check": null
-     }
-    ]
-   },
-   {
-    "pa": "ਜਨੁ ਨਾਨਕੁ (ਔਂਕੜ ਨਾਲ) ਦਾ ਮਤਲਬ ਹੈ ਕਿ ਦਾਸ ਨਾਨਕ ਆਪ ਕੁਰਬਾਨ ਜਾਂਦਾ ਹੈ। ਜਨ ਨਾਨਕ (ਔਂਕੜ ਤੋਂ ਬਿਨਾਂ) ਦਾ ਮਤਲਬ ਹੈ 'ਹੇ ਦਾਸ ਨਾਨਕ!' ਜਾਂ 'ਦਾਸ ਨਾਨਕ ਦਾ'।",
-    "en": "ਜਨੁ ਨਾਨਕੁ, with the aunkar (ੁ), is the doer: servant Nanak himself is the sacrifice. ਜਨ ਨਾਨਕ, without it, is a call, \"O servant Nanak\", or means \"of servant Nanak\".",
-    "from": [
-     2
-    ],
-    "facts": [
-     {
-      "fact": "the two forms, jan Nanak and janu Nanaku, are to be told apart in this shabad",
-      "type": "commentary",
-      "source": "Darpan, Ang 11 (the same shabad), note on ਜਨੁ ਨਾਨਕੁ",
-      "check": null
-     },
-     {
-      "fact": "janu Nanaku with the aunkar is the subject: servant Nanak is a sacrifice, sings the praises",
-      "type": "commentary",
-      "source": "Darpan, Ang 348 (and Ang 11), bandhs 2, 3 and 5",
-      "check": null
-     }
-    ]
-   },
-   {
     "key": "simriti-shastra",
     "from": [
      3
     ]
    },
    {
-    "key": "six-duties",
-    "from": [
-     3
-    ]
-   }
-  ],
-  "348.2": [
-   {
-    "key": "siddhas",
-    "from": [
-     0
-    ]
+    "key": "six-duties"
    }
   ],
   "349.1": [
@@ -667,19 +535,19 @@
       "fact": "kamjaat is used as a taunt for low caste",
       "type": "commentary",
       "source": "Santhya, pothi 1, on Ang 9, footnote on \"ਕਮਜਾਤਿ\"",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "sanaat is one outside the four castes",
       "type": "commentary",
       "source": "Santhya, pothi 1, on Ang 24, on \"ਸਨਾਤਿ\"",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "here both are said of those who forget the Master",
       "type": "commentary",
       "source": "Darpan, Ang 9; Santhya, pothi 1, on Ang 9",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -693,7 +561,7 @@
    },
    {
     "pa": "ਨਾਰਦ ਵੀਣਾ ਲੈ ਕੇ ਗਾਉਂਦਾ ਨੱਚਦਾ ਹਰ ਵੇਲੇ ਘੁੰਮਦਾ ਰਹਿੰਦਾ ਹੈ, ਕਿਤੇ ਟਿਕਦਾ ਨਹੀਂ। ਇਸ ਲਈ ਇੱਥੇ ਉਹ ਮਨ ਹੈ, ਜੋ ਕਦੇ ਨਹੀਂ ਟਿਕਦਾ।",
-    "en": "Narad is always on the move from world to world with his vina, singing and dancing. So here he is the mind, which never stays still.",
+    "en": "Narad is always on the move from world to world with his vina, singing and dancing, and never settles. So here he is the mind, which never stays still.",
     "from": [
      0
     ],
@@ -702,56 +570,39 @@
       "fact": "Narad wanders through the worlds with no resting place, carrying a vina",
       "type": "scripture",
       "source": "bhagavata-purana 6.5.43, 1.5.1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "his devotion is singing and dancing, and here he is the mind, always dancing in its thoughts",
       "type": "commentary",
       "source": "Santhya, pothi 5, Ang 349-350, on ਨਾਰਦੁ; Darpan, Ang 349 (ਨਾਰਦੁ—ਮਨ)",
-      "check": null
+      "check": "confirmed"
      }
     ]
-   },
-   {
-    "key": "kalyug"
-   },
-   {
-    "pa": "ਤਾਮਿ ਅਰਬੀ ਦੇ 'ਤਆਮ' ਤੋਂ ਹੈ: ਖਾਣਾ, ਰੋਟੀ।",
-    "en": "ਤਾਮਿ comes from the Arabic ta'am, food: here, bread.",
-    "from": [
-     1
-    ],
-    "facts": [
-     {
-      "fact": "taam is ta'am, bread",
-      "type": "commentary",
-      "source": "Darpan, Ang 349, on ਤਾਮਿ; Santhya, pothi 5, Ang 349 (ਤੁਆਮ)",
-      "check": null
-     }
-    ]
-   }
-  ],
-  "350.1": [
-   {
-    "key": "kalyug"
    }
   ],
   "350.2": [
    {
-    "pa": "ਉਸ ਸਮੇਂ ਰਾਸਧਾਰੀਏ ਜੋੜੀ, ਛੈਣਿਆਂ ਅਤੇ ਘੁੰਘਰੂਆਂ ਨਾਲ ਕ੍ਰਿਸ਼ਨ ਜੀ ਦੀ ਲੀਲਾ (ਰਾਸ) ਨੱਚ ਕੇ ਵਿਖਾਉਂਦੇ ਸਨ, ਘੁੰਮਦੇ ਸਨ ਅਤੇ ਧਰਤੀ ਉੱਤੇ ਲੇਟਦੇ ਵੀ ਸਨ, ਅਤੇ ਇਸ ਨੂੰ ਭਗਤੀ ਮੰਨਿਆ ਜਾਂਦਾ ਸੀ। ਗੁਰੂ ਜੀ ਇਸ ਨਾਚ ਦੀ ਇੱਕ-ਇੱਕ ਚੀਜ਼ ਲੈ ਕੇ ਦੱਸਦੇ ਹਨ ਕਿ ਅਸਲੀ ਨਾਚ ਕੀ ਹੈ।",
-    "en": "In those days troupes danced the story of Krishna (raas) to drum, cymbals and ankle-bells, whirling round and even rolling on the ground, and this was held to be worship. The Guru takes up each part of that dance and tells what the true one is.",
+    "pa": "ਉਸ ਸਮੇਂ ਰਾਸਧਾਰੀਏ ਜੋੜੀ, ਛੈਣਿਆਂ ਅਤੇ ਘੁੰਘਰੂਆਂ ਨਾਲ ਕ੍ਰਿਸ਼ਨ ਜੀ ਦੀ ਲੀਲਾ (ਰਾਸ) ਨੱਚ ਕੇ ਵਿਖਾਉਂਦੇ ਸਨ। ਉਹ ਘੁੰਮਦੇ ਅਤੇ ਕਦੇ ਧਰਤੀ ਉੱਤੇ ਲੇਟ ਵੀ ਜਾਂਦੇ ਸਨ, ਅਤੇ ਇਸ ਨੂੰ ਭਗਤੀ ਮੰਨਿਆ ਜਾਂਦਾ ਸੀ। ਗੁਰੂ ਜੀ ਇਸ ਨਾਚ ਦੀ ਇੱਕ-ਇੱਕ ਚੀਜ਼ ਲੈ ਕੇ ਦੱਸਦੇ ਹਨ ਕਿ ਅਸਲੀ ਨਾਚ ਕੀ ਹੈ।",
+    "en": "In those days troupes danced the story of Krishna (raas) to drum, cymbals and ankle-bells. They whirled round and at times rolled on the ground, and this was held to be worship. The Guru takes up each part of that dance and tells what the true one is.",
     "facts": [
      {
       "fact": "dancing in raas before Krishna's image was taken for devotion, and the Guru answers it",
       "type": "commentary",
       "source": "Darpan, Ang 350, shabad 6 (bandh 1 and the Rahao)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "raas dancers whirl, and at times roll on the ground to the beat",
       "type": "commentary",
       "source": "Santhya, pothi 5, Ang 350, shabad 6, bandh 3 and commentary",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "in the Guru's time devotion had taken the form of raas and dancing, and the shabad uses the things of the raas",
+      "type": "commentary",
+      "source": "Santhya, pothi 5, Ang 350, shabad 6, commentary",
+      "check": "confirmed"
      }
     ]
    }
@@ -799,19 +650,19 @@
       "fact": "the two sides quarrelled over the jewels, and God as Mohini shared them out one by one",
       "type": "commentary",
       "source": "Darpan, Ang 350-351, bandh 4; Faridkot Teeka, Ang 350-351; Santhya, pothi 5, Ang 351, on ਖੀਰੁ",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "in the Purana Vishnu as Mohini takes over the sharing of the nectar",
+      "fact": "in the Purana Vishnu as Mohini takes over the sharing of the nectar (the nectar alone; the sharing of all the jewels is the commentaries' telling)",
       "type": "scripture",
       "source": "bhagavata-purana 8.9.1-8.9.21",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "killing Ravan or Kans, or subduing Kali, does not make the maker of all any greater",
       "type": "commentary",
       "source": "Darpan, Ang 350, bandhs 1-4; Santhya, pothi 5, Ang 350-351, commentary",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -826,7 +677,7 @@
   ],
   "352.1": [
    {
-    "pa": "ਦਰਪਣ ਅਨੁਸਾਰ ਸਰੋਵਰ ਸਾਧ ਸੰਗਤ ਹੈ, ਕੌਲ ਫੁੱਲ ਉਸ ਵਿੱਚ ਰਹਿਣ ਵਾਲੇ ਸੰਤ, ਅਤੇ ਹੰਸ ਗੁਰਮੁਖ। ਜਿਵੇਂ ਪਾਣੀ ਨਾਲ ਕੌਲ ਖਿੜਿਆ ਰਹਿੰਦਾ ਹੈ, ਤਿਵੇਂ ਸੰਗਤ ਵਿੱਚ ਰਹਿਣ ਵਾਲਾ ਮਨ ਨਾਮ ਨਾਲ ਖਿੜਿਆ ਰਹਿੰਦਾ ਹੈ।",
+    "pa": "ਦਰਪਣ ਅਨੁਸਾਰ ਸਰੋਵਰ ਸਾਧ ਸੰਗਤ ਹੈ, ਕੌਲ ਫੁੱਲ ਉਸ ਵਿੱਚ ਰਹਿਣ ਵਾਲੇ ਸੰਤ, ਅਤੇ ਹੰਸ ਗੁਰਮੁਖ। ਜਿਵੇਂ ਪਾਣੀ ਨਾਲ ਕੌਲ ਖਿੜਿਆ ਰਹਿੰਦਾ ਹੈ, ਉਸੇ ਤਰ੍ਹਾਂ ਸੰਗਤ ਵਿੱਚ ਰਹਿਣ ਵਾਲਾ ਮਨ ਨਾਮ ਨਾਲ ਖਿੜਿਆ ਰਹਿੰਦਾ ਹੈ।",
     "en": "By the Darpan, the lake is the Saadh Sangat, the lotuses are the holy people who live in it, and the swans are the Gurmukhs. As water keeps a lotus in bloom, the Name keeps in bloom the mind that stays in the Sangat.",
     "from": [
      0
@@ -836,7 +687,7 @@
       "fact": "the lake is the holy company, the lotuses the Sants, the swans the Gurmukhs; the lotus of the heart stays green in the Sangat as a lotus does by water",
       "type": "commentary",
       "source": "Darpan, Ang 352, shabad 12",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -867,7 +718,7 @@
       "fact": "tituka tells that each bandh has three lines, two short ones counted as one",
       "type": "commentary",
       "source": "Darpan, Ang 354, note on the heading of shabad 18",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -880,8 +731,8 @@
     ]
    },
    {
-    "pa": "ਕੁਸਪਾਤੀ: ਦੱਭ (ਇੱਕ ਪਵਿੱਤਰ ਮੰਨਿਆ ਜਾਂਦਾ ਘਾਹ) ਦਾ ਛੱਲਾ, ਜੋ ਬ੍ਰਾਹਮਣ ਪੂਜਾ ਵੇਲੇ ਉਂਗਲੀ ਵਿੱਚ ਪਾਉਂਦਾ ਹੈ। ਇਸ਼ਨਾਨ, ਧੋਤੀ ਅਤੇ ਮੱਥੇ ਦਾ ਟਿੱਕਾ ਵੀ ਉਸ ਦੀ ਰੋਜ਼ ਦੀ ਪੂਜਾ ਦਾ ਹਿੱਸਾ ਹਨ।",
-    "en": "The ring of kusha grass (kuspaati): a ring of sacred grass that a Brahmin wears on a finger during worship. The bath, the dhoti and the mark on the forehead are also parts of his daily worship.",
+    "pa": "ਕੁਸਪਾਤੀ: ਦੱਭ (ਇੱਕ ਪਵਿੱਤਰ ਮੰਨਿਆ ਜਾਂਦਾ ਘਾਹ) ਦਾ ਛੱਲਾ, ਜੋ ਬ੍ਰਾਹਮਣ ਪੂਜਾ ਵੇਲੇ ਉਂਗਲੀ ਵਿੱਚ ਪਾਉਂਦਾ ਹੈ।",
+    "en": "The ring of kusha grass (kuspaati): a ring of a grass held sacred, which a Brahmin wears on a finger during worship.",
     "from": [
      0
     ],
@@ -889,14 +740,9 @@
      {
       "fact": "kuspaati is a ring of kusha (dabh) grass worn on the finger next to the little one during worship",
       "type": "commentary",
-      "source": "Darpan, Ang 355, on ਕੁਸਪਾਤੀ; Santhya, pothi 5, Ang 355",
-      "check": null
-     },
-     {
-      "fact": "the shabad puts the Name in place of the Brahmin's rites: dhoti, thread, ring, bath, mark",
-      "type": "commentary",
-      "source": "Darpan, Ang 355, shabad 20; Santhya, pothi 5, Ang 355, commentary",
-      "check": null
+      "source": "Darpan, Ang 355, on ਕੁਸਪਾਤੀ; Santhya, pothi 5, Ang 355; Shabdarth (SGPC 2009), vol. 2, Ang 355",
+      "check": "corrected",
+      "was": "the footnote also counted the bath among the rites named here; the Darpan, the Santhya and the Shabdarth read ਨਾਉ as the Name, not a bath"
      }
     ]
    },
@@ -929,13 +775,13 @@
       "fact": "the bells are those of a dancing devotee (bhagtiya)",
       "type": "commentary",
       "source": "Darpan, Ang 356, shabad 25, Rahao; Santhya, pothi 5, Ang 356, Rahao",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
    {
-    "pa": "ਦਿਗੰਬਰ (ਜਿਸ ਦੇ ਕੱਪੜੇ ਅਸਮਾਨ ਹੀ ਹਨ): ਨੰਗਾ ਰਹਿਣ ਵਾਲਾ ਜੈਨ ਸਾਧੂ। ਜੈਨ ਧਰਮ ਵਿੱਚ ਕਿਸੇ ਵੀ ਜੀਵ ਨੂੰ ਨਾ ਮਾਰਨ (ਅਹਿੰਸਾ) ਦਾ ਪੱਕਾ ਨਿਯਮ ਹੈ।",
-    "en": "Digambar (one whose clothes are the sky): a Jain holy man who goes naked. Jains make it a rule to kill no living thing (ahimsa).",
+    "pa": "ਦਿਗੰਬਰ (ਜਿਸ ਦੇ ਕੱਪੜੇ ਖੁੱਲ੍ਹਾ ਅਸਮਾਨ ਹੀ ਹੈ): ਨੰਗਾ ਰਹਿਣ ਵਾਲਾ ਜੈਨ ਸਾਧੂ। ਜੈਨ ਧਰਮ ਵਿੱਚ ਕਿਸੇ ਵੀ ਜੀਵ ਨੂੰ ਨਾ ਮਾਰਨ (ਅਹਿੰਸਾ) ਦਾ ਪੱਕਾ ਨਿਯਮ ਹੈ।",
+    "en": "Digambar (one whose clothes are the open sky): a Jain holy man who goes naked. Jains hold firmly to the rule of killing no living thing (ahimsa).",
     "from": [
      0
     ],
@@ -943,14 +789,14 @@
      {
       "fact": "digambar is one whose clothing is the directions (sky), a naked Jain",
       "type": "commentary",
-      "source": "Darpan, Ang 356, on ਦਿਗੰਬਰੁ; Santhya, pothi 5, Ang 356",
-      "check": null
+      "source": "Darpan, Ang 356, on ਦਿਗੰਬਰੁ; Santhya, pothi 5, Ang 356; Monier-Williams, दिगम्बर (sky-clothed)",
+      "check": "confirmed"
      },
      {
       "fact": "the line answers the Jain rule of ahimsa, killing no one",
       "type": "commentary",
       "source": "Darpan, Ang 356, bandh 3; Santhya, pothi 5, Ang 356, bandh 3",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -967,7 +813,7 @@
       "fact": "a shabad usually has one Rahao, its central thought; this one has four, one with each bandh",
       "type": "commentary",
       "source": "Darpan, Ang 356-357, note on shabad 26",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -979,44 +825,17 @@
   ],
   "357.3": [
    {
-    "pa": "ਸਰੋਵਰ ਇੱਥੇ ਦੁਨੀਆ ਹੈ। ਇਸ ਵਿੱਚ ਪਾਣੀ ਦੀ ਥਾਂ ਬਲਦੀ ਅੱਗ ਤ੍ਰਿਸ਼ਨਾ (ਹੋਰ ਹੋਰ ਲੈਣ ਦੀ ਭੁੱਖ) ਹੈ, ਅਤੇ ਇਸ ਦਾ ਚਿੱਕੜ ਮੋਹ। ਪੰਕਜੁ ਆਮ ਤੌਰ ਤੇ ਕੌਲ ਫੁੱਲ ਨੂੰ ਕਹਿੰਦੇ ਹਨ; ਇੱਥੇ ਇਹ ਚਿੱਕੜ (ਪੰਕ) ਹੈ।",
-    "en": "The lake here is the world. The fire in it in place of water is craving, and its mire is attachment. ਪੰਕਜੁ usually means the lotus; here it is the mire (pank).",
+    "pa": "ਸਰੋਵਰ ਇੱਥੇ ਦੁਨੀਆ ਹੈ, ਅਤੇ ਇਸ ਦੇ ਪਾਣੀ ਦੀ ਥਾਂ ਬਲਦੀ ਅੱਗ ਤ੍ਰਿਸ਼ਨਾ (ਹੋਰ ਹੋਰ ਲੈਣ ਦੀ ਭੁੱਖ) ਹੈ।",
+    "en": "The lake here is the world, and the fire that burns in it in place of water is craving.",
     "from": [
      0
     ],
     "facts": [
      {
-      "fact": "the lake is the world we live in, holding the fire of craving in place of water and the mire of attachment; pank is mire",
+      "fact": "the lake is the world; in place of water it holds the fire of craving",
       "type": "commentary",
-      "source": "Darpan, Ang 357, shabad 29",
-      "check": null
-     },
-     {
-      "fact": "pankaja is mud-born, the lotus; panka is mud",
-      "type": "language",
-      "source": "monier-williams, paṅkaja, paṅka",
-      "check": null
-     }
-    ]
-   },
-   {
-    "pa": "ਭਈਲੇ (ਹੋਇਆ ਹੈ) ਅਤੇ ਡੂਬੀਅਲੇ (ਡੁੱਬ ਗਏ) ਪੂਰਬ ਵੱਲ ਦੀ ਬੋਲੀ ਦੇ ਸ਼ਬਦ ਹਨ।",
-    "en": "ਭਈਲੇ (has come to be) and ਡੂਬੀਅਲੇ (have drowned) are words of the speech of eastern India.",
-    "from": [
-     1
-    ],
-    "facts": [
-     {
-      "fact": "bhaile is has become, dubiale is drowned",
-      "type": "commentary",
-      "source": "Darpan, Ang 357, shabad 29",
-      "check": null
-     },
-     {
-      "fact": "-l- marks the past tense in the languages of eastern India such as Magahi",
-      "type": "language",
-      "source": "https://arxiv.org/pdf/1804.05095",
-      "check": null
+      "source": "Darpan, Ang 12",
+      "check": "confirmed"
      }
     ]
    }
@@ -1033,7 +852,7 @@
       "fact": "the six houses and their six makers, named",
       "type": "commentary",
       "source": "Darpan, Ang 12, on \"ਛਿਅ ਘਰ\"; Santhya, pothi 1, on Ang 12",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -1048,21 +867,22 @@
       "fact": "the measures in order: 15 visas = 1 chasa; 30 chasas = 1 pal; 60 pals = 1 ghari; 7½ gharis = 1 pahar; 8 pahars = a day and night; 15 thitis",
       "type": "commentary",
       "source": "Darpan, Ang 12; Santhya, pothi 1, on Ang 12-13",
-      "check": null
+      "check": "corrected",
+      "was": "gave fifteen blinks of the eye to a visa: the commentaries' figure, but by the same table a chasa is under a second, so 225 blinks cannot fit in it"
      },
      {
       "fact": "a pahar is about three hours, so a ghari is about 24 minutes",
       "type": "commentary",
       "source": "Santhya, pothi 1, on Ang 12-13, on \"ਪਹਰਾ\" (a pahar: 7½ gharis or three hours)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "358.2": [
    {
-    "pa": "ਇਸ ਸ਼ਬਦ ਵਿੱਚ ਮੌਤ ਤੋਂ ਬਾਅਦ ਦੀਆਂ ਹਿੰਦੂ ਰਸਮਾਂ ਦੀ ਗੱਲ ਹੈ। ਮਰੇ ਹੋਏ ਦੇ ਰਾਹ ਵਿੱਚ ਚਾਨਣ ਲਈ ਦੀਵਾ ਜਗਾਇਆ ਜਾਂਦਾ ਹੈ, ਪੱਤਲ (ਪੱਤਿਆਂ ਦੀ ਥਾਲੀ) ਉੱਤੇ ਪਿੰਡ ਰੱਖੇ ਜਾਂਦੇ ਹਨ, ਤੇਰ੍ਹਵੇਂ ਦਿਨ ਕਿਰਿਆ ਹੁੰਦੀ ਹੈ, ਅਤੇ ਹੱਡੀਆਂ (ਫੁੱਲ) ਗੰਗਾ ਵਿੱਚ ਪਾਈਆਂ ਜਾਂਦੀਆਂ ਹਨ। ਗੁਰੂ ਜੀ ਲਈ ਇਹਨਾਂ ਸਭ ਦੀ ਥਾਂ ਪ੍ਰਭੂ ਦਾ ਨਾਮ ਹੈ।",
-    "en": "The shabad goes through the Hindu rites for the dead. A lamp is lit to light the soul's way, rice balls (pind) are set out on a plate of leaves, the last rite (kiria) is held on the thirteenth day, and the bones are put into the Ganga. For the Guru, God's Name takes the place of them all.",
+    "pa": "ਇਸ ਸ਼ਬਦ ਵਿੱਚ ਮੌਤ ਤੋਂ ਬਾਅਦ ਦੀਆਂ ਹਿੰਦੂ ਰਸਮਾਂ ਦੀ ਗੱਲ ਹੈ। ਮਰਨ ਵਾਲੇ ਦੇ ਰਾਹ ਵਿੱਚ ਚਾਨਣ ਲਈ ਦੀਵਾ ਜਗਾਇਆ ਜਾਂਦਾ ਹੈ, ਪੱਤਲ (ਪੱਤਿਆਂ ਦੀ ਥਾਲੀ) ਉੱਤੇ ਪਿੰਡ ਰੱਖੇ ਜਾਂਦੇ ਹਨ, ਮੌਤ ਤੋਂ ਤੇਰਾਂ ਦਿਨ ਬਾਅਦ ਕਿਰਿਆ ਹੁੰਦੀ ਹੈ, ਅਤੇ ਹੱਡੀਆਂ (ਫੁੱਲ) ਗੰਗਾ ਵਿੱਚ ਪਾਈਆਂ ਜਾਂਦੀਆਂ ਹਨ। ਗੁਰੂ ਜੀ ਲਈ ਇਹਨਾਂ ਸਭ ਦੀ ਥਾਂ ਪ੍ਰਭੂ ਦਾ ਨਾਮ ਹੈ।",
+    "en": "The shabad goes through the Hindu rites for the dead. A lamp is lit to light the way of the one who dies, pinds are set out on a plate of leaves, the last rite (kiria) is held thirteen days after the death, and the bones are put into the Ganga. For the Guru, God's Name takes the place of them all.",
     "from": [
      0
     ],
@@ -1071,13 +891,13 @@
       "fact": "the lamp for the soul's dark road, the pinds on a leaf plate, the kiria thirteen days after the death, and the bones carried to the Ganga",
       "type": "commentary",
       "source": "Darpan, Ang 358, opening note on the shabad ਦੀਵਾ ਮੇਰਾ ਏਕੁ ਨਾਮੁ",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the Name is lamp, pind, plate, kiria and bathing for the Guru",
       "type": "commentary",
       "source": "Darpan, Ang 358 (ਅਰਥ); Faridkot Teeka, Ang 358",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -1086,38 +906,100 @@
     "from": [
      0
     ]
-   },
-   {
-    "pa": "ਲੋਕੀ ਅਤੇ ਛਮਿਛਰੀ: ਦਰਪਣ ਅਨੁਸਾਰ ਦੇਵਤੇ ਅਤੇ ਮਰੇ ਹੋਏ ਵੱਡੇ (ਪਿੱਤਰ); ਇੱਕ ਪਿੰਡ ਦੇਵਤਿਆਂ ਨੂੰ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ ਅਤੇ ਇੱਕ ਪਿੱਤਰਾਂ ਨੂੰ। ਰਹਾਉ ਵਿੱਚ 'ਰਤੀ' ਬਹੁਤ ਛੋਟਾ ਤੋਲ ਹੈ।",
-    "en": "ਲੋਕੀ and ਛਮਿਛਰੀ: by the Darpan, the gods and the forefathers, to each of whom a pind is offered. The speck of fire in the Rahao is a ratti, a very small weight.",
-    "from": [
-     1
-    ],
-    "facts": [
-     {
-      "fact": "loki are the gods of dev-lok, chhamichhari the forefathers, a pind for each",
-      "type": "commentary",
-      "source": "Darpan, Ang 358, on ਲੋਕੀ and ਛਮਿਛਰੀ; Santhya, pothi 5, Ang 358",
-      "check": null
-     },
-     {
-      "fact": "a ratti's worth of fire burns up heaps of wood",
-      "type": "commentary",
-      "source": "Darpan, Ang 358, the Rahao",
-      "check": null
-     },
-     {
-      "fact": "ratti: the seed of Abrus precatorius used as a weight; figuratively, very little",
-      "type": "language",
-      "source": "platts, rattī",
-      "check": null
-     }
-    ]
    }
   ]
  },
- "dropped": {},
- "meaning_fixes": [],
+ "dropped": {
+  "342.8": [
+   {
+    "from": 0,
+    "why": "the meaning says \"Bisan (the Lord)\" and \"the son of Bisan (his devotee)\"; a name of God that the meaning gives as \"the Lord\" needs no note",
+    "en": "Bisan (Vishnu) is here a name of the one Lord; the Bisantana, the son of Bisan, is his devotee, who like a child knows him alone as his keeper.",
+    "pa": "ਬਿਸਨ (ਵਿਸ਼ਨੂੰ) ਇੱਥੇ ਇੱਕ ਪ੍ਰਭੂ ਦਾ ਨਾਮ ਹੈ; ਬਿਸਨਤਨਾ, ਬਿਸਨ ਦਾ ਪੁੱਤਰ, ਉਸ ਦਾ ਭਗਤ ਹੈ, ਜੋ ਬੱਚੇ ਵਾਂਗ ਉਸੇ ਨੂੰ ਆਪਣਾ ਰਾਖਾ ਜਾਣਦਾ ਹੈ।"
+   }
+  ],
+  "347.1": [
+   {
+    "from": 1,
+    "why": "the same hymn stands on Ang 8 (8.1), which has no such note: the meaning says \"the mortal world\" and \"places of pilgrimage\", and the Darpan reads the jewels simply as jewels",
+    "en": "Mach is the mortal world, between heaven and the netherworld. The jewels: by tradition, the fourteen jewels that came out of the ocean when it was churned. The sixty-eight places of pilgrimage are the tiraths held most holy in India.",
+    "pa": "ਮਛੁ ਮਾਤ ਲੋਕ ਹੈ, ਸੁਰਗ ਅਤੇ ਪਾਤਾਲ ਦੇ ਵਿਚਕਾਰ। ਰਤਨ: ਪਰੰਪਰਾ ਅਨੁਸਾਰ ਉਹ ਚੌਦਾਂ ਰਤਨ ਜੋ ਸਮੁੰਦਰ ਰਿੜਕਣ ਤੇ ਨਿਕਲੇ। ਅਠਾਹਠ ਤੀਰਥ ਭਾਰਤ ਦੇ ਸਭ ਤੋਂ ਪਵਿੱਤਰ ਮੰਨੇ ਜਾਂਦੇ ਤੀਰਥ ਹਨ।"
+   }
+  ],
+  "348.1": [
+   {
+    "from": 0,
+    "why": "the meaning says \"Niranjan, free of the stain of Maya\"; the same hymn on Ang 10-11 (10.3) has no such note",
+    "en": "Niranjan: nir (without) and anjan (collyrium, black stain); the One on whom the stain of Maya does not fall.",
+    "pa": "ਨਿਰੰਜਨੁ: ਨਿਰ (ਬਿਨਾਂ) ਅਤੇ ਅੰਜਨ (ਸੁਰਮਾ, ਕਾਲਖ); ਜਿਸ ਉੱਤੇ ਮਾਇਆ ਦੀ ਕਾਲਖ ਨਹੀਂ ਲੱਗਦੀ।"
+   },
+   {
+    "from": 1,
+    "why": "ji is everyday speech, and the tapped word gives it; dropped at 10.3 too",
+    "en": "Ji, in nearly every line of this shabad, is a word of reverence for God.",
+    "pa": "ਜੀ ਇਸ ਸ਼ਬਦ ਦੀ ਲਗਭਗ ਹਰ ਤੁਕ ਵਿੱਚ ਪ੍ਰਭੂ ਲਈ ਆਦਰ ਦਾ ਬੋਲ ਹੈ।"
+   },
+   {
+    "from": 2,
+    "why": "a grammar point that the meaning already carries (\"your servant Nanak is a sacrifice\", \"O servant Nanak\"); dropped at 10.3 too",
+    "en": "ਜਨੁ ਨਾਨਕੁ (with the aunkar) is the subject: servant Nanak himself is the sacrifice; ਜਨ ਨਾਨਕ (without it) is an address, O servant Nanak, or, with a postposition understood, of servant Nanak.",
+    "pa": "ਜਨੁ ਨਾਨਕੁ (ਔਂਕੜ ਨਾਲ) ਕਰਤਾ ਹੈ: ਦਾਸ ਨਾਨਕ ਆਪ ਕੁਰਬਾਨ ਜਾਂਦਾ ਹੈ; ਜਨ ਨਾਨਕ (ਔਂਕੜ ਤੋਂ ਬਿਨਾਂ) ਸੰਬੋਧਨ ਹੈ, ਹੇ ਦਾਸ ਨਾਨਕ!, ਜਾਂ ਲੁਕਵੇਂ ਸੰਬੰਧਕ ਨਾਲ, ਦਾਸ ਨਾਨਕ ਦਾ।"
+   }
+  ],
+  "348.2": [
+   {
+    "from": 0,
+    "why": "the meaning says \"the Siddhas, the accomplished ones\" and \"siddhi (accomplishment)\"; the same hymn on Ang 9 (9.1) has no note",
+    "en": "The Siddhas are yogis held to have reached perfection; siddhi is attainment, the miraculous powers among it.",
+    "pa": "ਸਿੱਧ ਉਹ ਜੋਗੀ ਹਨ ਜਿਨ੍ਹਾਂ ਨੂੰ ਪੁੱਗੇ ਹੋਏ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ; ਸਿੱਧੀ ਪ੍ਰਾਪਤੀ ਹੈ, ਜਿਸ ਵਿੱਚ ਕਰਾਮਾਤੀ ਸ਼ਕਤੀਆਂ ਵੀ ਗਿਣੀਆਂ ਜਾਂਦੀਆਂ ਹਨ।"
+   }
+  ],
+  "349.3": [
+   {
+    "from": 1,
+    "why": "only the sense of one word, which the meaning gives (\"for love of bread\") and the tapped word explains",
+    "en": "Taam (Arabic ta'am): food, bread.",
+    "pa": "ਤਾਮਿ (ਅਰਬੀ ਤਆਮ): ਭੋਜਨ, ਰੋਟੀ।"
+   }
+  ],
+  "357.3": [
+   {
+    "from": 1,
+    "why": "the meaning says \"has come to be\" and \"have drowned\"; dropped at 12.1 too",
+    "en": "Bhaile and dubiale are past forms of an eastern dialect: has come to be, have drowned.",
+    "pa": "ਭਈਲੇ ਅਤੇ ਡੂਬੀਅਲੇ ਪੂਰਬੀ ਬੋਲੀ ਦੇ ਭੂਤਕਾਲ ਰੂਪ ਹਨ: ਹੋਇਆ ਹੈ, ਡੁੱਬ ਗਏ।"
+   }
+  ],
+  "358.2": [
+   {
+    "from": 1,
+    "why": "the meaning says \"One (pind) for the gods, another for the forefathers\" and \"a speck of fire\"",
+    "en": "Lokee and chhamichhari: by the Darpan, the gods and the forefathers (pitars), to whom pinds are offered in the rites for the dead (149.7). A ratti is a very small weight.",
+    "pa": "ਲੋਕੀ ਅਤੇ ਛਮਿਛਰੀ: ਦਰਪਣ ਅਨੁਸਾਰ ਦੇਵਤੇ ਅਤੇ ਪਿੱਤਰ, ਜਿਨ੍ਹਾਂ ਲਈ ਮਰਨ ਪਿੱਛੋਂ ਦੀਆਂ ਰੀਤਾਂ ਵਿੱਚ ਪਿੰਡ ਭਰੇ ਜਾਂਦੇ ਹਨ (149.7)। ਰਤੀ ਬਹੁਤ ਥੋੜ੍ਹਾ ਤੋਲ ਹੈ।"
+   }
+  ]
+ },
+ "meaning_fixes": [
+  {
+   "id": "355.1",
+   "lang": "en",
+   "line": 3,
+   "now": "The Lord's Name and his praise are the bath I beg for,",
+   "new": "The Lord's Name and the praise of his Name are all I beg for,",
+   "why": "ਨਾਉ here is the Name, not a bath: the Darpan (ਪਰਮਾਤਮਾ ਦਾ ਨਾਮ ਹੀ ਮੰਗਦਾ ਹਾਂ), the Santhya (ਨਾਉਂ-ਨਾਮ) and the Shabdarth all say so (the Faridkot Teeka: a boat); no commentary has a bath, and the line asks for it as the Brahmin asks for his fee.",
+   "check": "confirmed"
+  },
+  {
+   "id": "355.1",
+   "lang": "pa",
+   "line": 3,
+   "now": "ਹਰੀ ਦਾ ਨਾਮ ਅਤੇ (ਉਸ ਦਾ) ਜੱਸ (ਹੀ) ਇਸ਼ਨਾਨ ਹੈ, ਜੋ ਮੈਂ ਮੰਗਦਾ ਹਾਂ,",
+   "new": "ਮੈਂ ਹਰੀ ਦਾ ਨਾਮ ਅਤੇ (ਉਸ ਦੇ) ਨਾਮ ਦਾ ਜੱਸ (ਹੀ) ਮੰਗਦਾ ਹਾਂ,",
+   "why": "ਨਾਉ here is the Name, not a bath: the Darpan (ਪਰਮਾਤਮਾ ਦਾ ਨਾਮ ਹੀ ਮੰਗਦਾ ਹਾਂ), the Santhya (ਨਾਉਂ-ਨਾਮ) and the Shabdarth all say so (the Faridkot Teeka: a boat); no commentary has a bath, and the line asks for it as the Brahmin asks for his fee.",
+   "check": "confirmed"
+  }
+ ],
  "new_shared": {},
- "checked": false
+ "checked": true,
+ "applied": true
 }
