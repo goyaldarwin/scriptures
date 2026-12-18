@@ -1,98 +1,48 @@
 {
  "notes": {
-  "lanka.102.cau3": [
-   {
-    "hi": "अबतक रावणके सिर और भुजाएँ कटते ही फिर उग आती थीं (दोहा ९२)। विभीषणजी उसके भाई हैं, इसलिये यह भेद जानते हैं कि उसके प्राण सिरोंमें नहीं, नाभिके अमृतमें टिके हैं।",
-    "en": "Until now Rāvaṇa's heads and arms had grown back as soon as they were cut off (dohā 92). Vibhīṣaṇa, his brother, knows the secret: his life rests not in his heads but in the nectar at his navel.",
-    "facts": [
-     {
-      "fact": "Each time they are cut the heads and arms become new",
-      "type": "scripture",
-      "source": "manas lanka.92.cau6",
-      "check": null
-     },
-     {
-      "fact": "The heads multiply, Śrī Rāma looks at Vibhīṣaṇa, and he tells of the nectar",
-      "type": "scripture",
-      "source": "manas lanka.102.cau1-lanka.102.cau3",
-      "check": null
-     }
-    ]
-   }
-  ],
   "lanka.102.cau5": [
    {
-    "hi": "सूर्यग्रहण केवल अमावस्याको लगता है; वही उसका पर्व है। बिना अमावस्याके ग्रहण लगना और मूर्तियोंका रोना प्रकृतिके नियम टूटनेके चिह्न हैं, जो रावणके अन्तकी सूचना देते हैं।",
-    "en": "A solar eclipse comes only on the new-moon day. An eclipse on any other day, and images that weep, are signs of nature's order breaking down, and they foretell Rāvaṇa's end.",
+    "hi": "सूर्यग्रहण केवल अमावस्याको लगता है; वही उसका पर्व है। किसी और दिन ग्रहण लगना यहाँ रावणके अन्तसे पहलेके अपशकुनोंमेंसे एक है।",
+    "en": "A solar eclipse comes only on the new-moon day. One on any other day is among the ill omens here that come before Rāvaṇa's end.",
     "facts": [
      {
       "fact": "The sun is eclipsed on the new-moon day",
       "type": "scripture",
       "source": "mahabharata 14.39.15",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "These are told as omens just before Rāvaṇa's death",
       "type": "scripture",
       "source": "manas lanka.102.cau4-lanka.102.cha1",
-      "check": null
+      "check": "corrected",
+      "was": "the note called them signs of nature's order breaking down, which no source says"
      }
     ]
-   }
-  ],
-  "lanka.102.do102": [
-   {
-    "hi": "इकतीस बाणोंका हिसाब यह है: एक नाभिके अमृतके लिये, दस सिरोंके लिये और बीस भुजाओंके लिये।",
-    "en": "The thirty-one arrows are counted out: one for the nectar at his navel, ten for his heads and twenty for his arms.",
-    "facts": [
-     {
-      "fact": "One arrow dries the navel, the others strike the heads and arms",
-      "type": "scripture",
-      "source": "manas lanka.103.cau1",
-      "check": null
-     },
-     {
-      "fact": "Rāvaṇa has ten heads and twenty arms",
-      "type": "scripture",
-      "source": "manas uttar.14.cau2",
-      "check": null
-     }
-    ]
-   }
-  ],
-  "lanka.103.cau3": [
-   {
-    "key": "earth-bearers"
    }
   ],
   "lanka.103.cau5": [
    {
-    "hi": "तेजका समा जाना बताता है कि रावणका जीव प्रभुमें मिल गया। उसने पहले ही सोच लिया था कि यदि ये भगवान् हैं, तो इन्हींके बाणसे प्राण छोड़कर तर जाऊँगा (अरण्यकाण्ड, दोहा २३)। वैरसे भी उसका मन प्रभुमें लगा रहा।",
-    "en": "The light passing into the Lord shows that Rāvaṇa's soul was joined to him. He had resolved long before: if this is God, I will die by his arrow and be saved (Araṇyakāṇḍa, dohā 23). Even in enmity his mind stayed on the Lord.",
+    "hi": "तेजका समा जाना बताता है कि रावणका जीव प्रभुमें मिल गया। उसने पहले ही सोच लिया था कि यदि ये भगवान् हैं, तो इन्हींके बाणसे प्राण छोड़कर तर जाऊँगा (अरण्यकाण्ड, दोहा २३)।",
+    "en": "The light passing into the Lord shows that Rāvaṇa's soul was joined to him. He had resolved long before: if this is God, I will die by his arrow and be saved (Araṇyakāṇḍa, dohā 23).",
     "facts": [
      {
       "fact": "Rāvaṇa resolves to fight, die by the Lord's arrow and cross over",
       "type": "scripture",
       "source": "manas aranya.23.cau2",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāvaṇa is given the Lord's own abode, a state sages do not reach",
       "type": "scripture",
       "source": "manas lanka.104.cha1; lanka.114.cau5",
-      "check": null
-     },
-     {
-      "fact": "The demons' minds had taken on the form of Śrī Rāma",
-      "type": "scripture",
-      "source": "manas lanka.114.cau4",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The radiance is Rāvaṇa's soul",
       "type": "commentary",
       "source": "manas gitapress en lanka.103.cau5",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -111,13 +61,13 @@
       "fact": "Yama raises the rod of death and Brahmā asks him to hold it back for the sake of his boon",
       "type": "scripture",
       "source": "valmiki-ramayana uttara.22.36-uttara.22.46",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Yama withdraws and Rāvaṇa proclaims his victory",
       "type": "scripture",
       "source": "valmiki-ramayana uttara.22.47-uttara.22.50",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -131,13 +81,13 @@
       "fact": "Water, with sesame in some sources, is poured from the joined hands to quench the thirst of the dead",
       "type": "tradition",
       "source": "https://vishvasa.github.io/AgamaH/AryaH/hinduism/sAmya-vaiShamye/articles/lochtefeld_hinduism-encyclopedia/entries/T/Tarpana",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The family, women too, offer water to the dead Pāṇḍu",
       "type": "scripture",
       "source": "mahabharata 1.126.28-1.126.29",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -151,19 +101,19 @@
       "fact": "Kaikeyī's boon: Rāma is to live in the forest for fourteen years",
       "type": "scripture",
       "source": "manas ayodhya.29.cau2",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "For fourteen years he is to live in the forest; staying in a village is not proper",
       "type": "scripture",
       "source": "manas ayodhya.88.do88",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The term still has a day left when he reaches Ayodhyā",
       "type": "scripture",
       "source": "manas uttar.0.dou1",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -180,20 +130,20 @@
   ],
   "lanka.109.cau4": [
    {
-    "hi": "चन्दनका लेप ठंडक देता है। सीताजीकी प्रार्थना है कि यदि उनका मन सच्चा है, तो जलानेवाली आग भी उन्हें चन्दन-जैसी ठंडी लगे।",
-    "en": "Sandalwood paste cools the body. Sītā prays that, if her heart is true, the burning fire may feel as cool to her as sandalwood.",
+    "hi": "चन्दन ठंडक देता है। सीताजीकी प्रार्थना है कि उनका मन सच्चा हो, तो जलानेवाली आग भी उन्हें चन्दन-जैसी ठंडी लगे।",
+    "en": "Sandalwood is cooling. Sītā prays that, if her heart is true, the burning fire may feel as cool to her as sandalwood.",
     "facts": [
      {
       "fact": "The flames were cool to her like sandal-paste",
       "type": "commentary",
       "source": "manas gitapress en lanka.109.cha1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The wind that has touched sandalwood is cool",
       "type": "scripture",
       "source": "valmiki-ramayana kishkindha.1.17",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -217,13 +167,13 @@
       "fact": "Indra sends his chariot and Mātali brings it",
       "type": "scripture",
       "source": "manas lanka.89.cau1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Mātali is the charioteer of Indra",
       "type": "scripture",
       "source": "valmiki-ramayana yuddha.102.6-yuddha.102.9",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -237,37 +187,37 @@
       "fact": "The Fish draws the boat of Satyavrata and the seven sages",
       "type": "scripture",
       "source": "bhagavata-purana 8.24.33-8.24.45",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The Tortoise bears Mandara on his back",
       "type": "scripture",
       "source": "bhagavata-purana 8.7.8-8.7.10",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The Boar lifts the earth out of the water",
       "type": "scripture",
       "source": "bhagavata-purana 3.13.32",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The Man-Lion tears Hiraṇyakaśipu apart",
       "type": "scripture",
       "source": "bhagavata-purana 7.8.29",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The Dwarf covers the three worlds in two steps",
       "type": "scripture",
       "source": "bhagavata-purana 8.21.29",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Paraśurāma rids the earth of tyrant kṣatriyas",
       "type": "scripture",
       "source": "bhagavata-purana 9.16.19",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -291,13 +241,13 @@
       "fact": "As the sun and its light are both different and not different, so is the Lord from the world",
       "type": "commentary",
       "source": "manas gitapress hi lanka.111.cau8",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "He is all forms and yet has not become all things",
       "type": "scripture",
       "source": "manas lanka.111.cau8",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -311,13 +261,13 @@
       "fact": "He dies saying Rāma, Rāma, and goes to the world of the gods",
       "type": "scripture",
       "source": "manas ayodhya.155.do155",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "He goes back to the abode of the gods",
       "type": "scripture",
       "source": "manas lanka.112.cau4",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -331,51 +281,21 @@
       "fact": "Manu asks that his love for the Lord be that for a son, though he be called a fool",
       "type": "scripture",
       "source": "manas bal.151.cau3",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "He will be king of Avadha and the Lord his son",
       "type": "scripture",
       "source": "manas bal.151.so151",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The liberation he did not take is kaivalya",
       "type": "commentary",
       "source": "manas gitapress hi lanka.112.cau3",
-      "check": null
+      "check": "confirmed"
      }
     ]
-   }
-  ],
-  "lanka.112.cau4": [
-   {
-    "hi": "मोक्षमें जीव ब्रह्ममें मिल जाता है; फिर न सेवक रहता है, न स्वामी। सगुणके भक्तको सेवाका सुख इतना प्यारा है कि वह मोक्ष मिलनेपर भी नहीं लेता, भक्ति ही माँगता है।",
-    "en": "In liberation the soul becomes one with Brahman, and there is no longer a servant or a master. To one who loves the Lord in his form, the joy of serving is so dear that he declines even liberation and asks only for devotion.",
-    "facts": [
-     {
-      "fact": "Devotion keeps the difference of Lord and devotee; worshippers of the form do not take liberation",
-      "type": "scripture",
-      "source": "manas lanka.112.cau3-lanka.112.cau4",
-      "check": null
-     },
-     {
-      "fact": "In sāyujya liberation the soul is united with the Lord",
-      "type": "scripture",
-      "source": "manas lanka.3.cau1",
-      "check": null
-     }
-    ]
-   }
-  ],
-  "lanka.113.cha2": [
-   {
-    "key": "khara-dushana"
-   }
-  ],
-  "lanka.113.cha3": [
-   {
-    "key": "earth-burden"
    }
   ],
   "lanka.113.cha7": [
@@ -392,31 +312,13 @@
       "fact": "One attains whatever one remembers at the time of death",
       "type": "scripture",
       "source": "bhagavad-gita 8.5-8.6",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The demons do not revive because their minds had taken Rāma's form and they were freed",
       "type": "scripture",
       "source": "manas lanka.114.cau3-lanka.114.cau4",
-      "check": null
-     }
-    ]
-   },
-   {
-    "hi": "रावणके वधके लिये ब्रह्माजीने देवताओंको वानरोंका शरीर लेकर पृथ्वीपर जाने और श्रीहरिकी सेवा करनेको कहा था (बालकाण्ड, दोहा १८७–१८८)।",
-    "en": "For the slaying of Rāvaṇa, Brahmā had told the gods to go to the earth in the bodies of monkeys and serve Śrī Hari (Bālakāṇḍa, dohās 187 and 188).",
-    "facts": [
-     {
-      "fact": "Brahmā tells the gods to take monkey bodies and serve Śrī Hari",
-      "type": "scripture",
-      "source": "manas bal.187.do187",
-      "check": null
-     },
-     {
-      "fact": "The gods do so",
-      "type": "scripture",
-      "source": "manas bal.188.cau1-bal.188.cau2",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -428,26 +330,27 @@
   ],
   "lanka.115.cau3": [
    {
-    "hi": "देवताओं और असुरोंने मन्दराचलको मथानी बनाकर समुद्र मथा था, और उससे अमृत निकला था। भाव यह है कि प्रभु भवसागरको मथ डालते हैं और भक्तको उसमें डूबने नहीं देते।",
-    "en": "The gods and the asuras churned the ocean with Mount Mandara as the churning rod, and won nectar from it. So the Lord churns the ocean of worldly existence, and does not let his devotee drown in it.",
+    "hi": "देवताओं और असुरोंने मन्दराचलको मथानी बनाकर समुद्र मथा था। यहाँ संसार वह समुद्र है और प्रभु उसे मथ डालनेवाले मन्दराचल, जो भक्तको उसके पार उतारते हैं।",
+    "en": "The gods and the asuras churned the ocean with Mount Mandara as the churning rod. Here worldly existence is that ocean, and the Lord is the Mandara that churns it and carries his devotee across.",
     "facts": [
      {
       "fact": "The ocean is churned with Mandara",
       "type": "scripture",
       "source": "bhagavata-purana 8.7.8-8.7.10",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "He is Mandara for churning the ocean of existence",
+      "fact": "He is Mandara for churning the ocean of existence, and is asked to carry the devotee across it",
       "type": "commentary",
       "source": "manas gitapress hi lanka.115.cau3",
-      "check": null
+      "check": "corrected",
+      "was": "the note said he does not let his devotee drown; the verse asks him to carry the devotee across"
      },
      {
       "fact": "The same image: Mandara to churn the ocean of the world",
       "type": "scripture",
       "source": "manas aranya.4.cha2",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -461,20 +364,15 @@
       "fact": "Bharata vows to enter fire if he does not see Rāma on the first day after the fourteenth year",
       "type": "scripture",
       "source": "valmiki-ramayana ayodhya.112.28",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "In the Mānas too Bharata holds that to live past the term would be base",
       "type": "scripture",
       "source": "manas uttar.1.cau4",
-      "check": null
+      "check": "confirmed"
      }
     ]
-   }
-  ],
-  "lanka.116.do116घ": [
-   {
-    "key": "kalpa"
    }
   ],
   "lanka.117.cau2": [
@@ -501,13 +399,13 @@
       "fact": "Śrī Rāma installs the liṅga, called Rāmeśvara, at the bridge",
       "type": "scripture",
       "source": "manas lanka.2.cau2-lanka.3.cau1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The temple is on Rameswaram island, Tamil Nadu, one of the twelve Jyotirliṅgas, its liṅga held to be installed by Rāma",
       "type": "tradition",
       "source": "https://en.wikipedia.org/wiki/Ramanathaswamy_Temple",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -531,13 +429,13 @@
       "fact": "Sītā asks to return safely with her husband and brother-in-law and worship the Gaṅgā",
       "type": "scripture",
       "source": "manas ayodhya.103.cau1-ayodhya.103.cau2",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The Gaṅgā blesses her that it will be so",
       "type": "scripture",
       "source": "manas ayodhya.103.do103",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -551,13 +449,13 @@
       "fact": "One whose very shadow was thought to call for sprinkling with water is embraced",
       "type": "scripture",
       "source": "manas ayodhya.194.cau2",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Seeing his great love the Lord holds him to his heart as he would Bharata",
       "type": "scripture",
       "source": "manas lanka.121.cau6-lanka.121.cha2",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -581,13 +479,13 @@
       "fact": "He is to return after fourteen years in the forest",
       "type": "scripture",
       "source": "manas ayodhya.53.do53",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The people keep their lives in the hope of the term's end",
       "type": "scripture",
       "source": "manas ayodhya.86.cau4",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -605,14 +503,15 @@
      {
       "fact": "Bharata lives as an ascetic in a leaf hut at Nandigrāma with leave from the sandals",
       "type": "scripture",
-      "source": "manas ayodhya.324.cau1-ayodhya.324.cau2",
-      "check": null
+      "source": "manas ayodhya.324.cau1-ayodhya.324.cau2; ayodhya.325.do325",
+      "check": "corrected",
+      "was": "the source did not reach the verse on taking leave of the sandals"
      },
      {
       "fact": "He says he will wait outside the city, the rule resting on the sandals",
       "type": "scripture",
       "source": "valmiki-ramayana ayodhya.112.28",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -631,13 +530,13 @@
       "fact": "Bharata and Śatrughna were bound in love like master and servant",
       "type": "scripture",
       "source": "manas bal.198.cau2",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Lakṣmaṇa and Śatrughna were real brothers, but Śatrughna preferred to live with Bharata",
       "type": "commentary",
       "source": "manas gitapress en uttar.6.cau1, footnote",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -652,54 +551,9 @@
     "key": "gajamukta-chauk"
    }
   ],
-  "uttar.9.cau3": [
-   {
-    "key": "nichhavar"
-   }
-  ],
-  "uttar.9.do9क": [
-   {
-    "hi": "कुमुदिनी रातमें चाँद निकलनेपर खिलती है और दिनमें सूर्यके सामने मुँद जाती है। इसीलिये यहाँ विरह सूर्य है और श्रीरामजी चन्द्रमा।",
-    "en": "The night-lotus opens when the moon rises and closes before the sun by day. That is why separation is the sun here, and Śrī Rāma the moon.",
-    "facts": [
-     {
-      "fact": "At sunrise every lotus opens except the kumudinī",
-      "type": "scripture",
-      "source": "bhagavata-purana 10.20.47",
-      "check": null
-     },
-     {
-      "fact": "The kumudinī closes at the sight of the sun and delights in the moon",
-      "type": "scripture",
-      "source": "manas bal.264.so264; bal.32.do32ख",
-      "check": null
-     }
-    ]
-   }
-  ],
   "uttar.11.cau3": [
    {
     "key": "shesha-mouths"
-   }
-  ],
-  "uttar.12.do12ग": [
-   {
-    "hi": "भेद यह था कि ये भाट असलमें स्वयं चारों वेद हैं। केवल प्रभुने उन्हें पहचाना और उसीके योग्य आदर दिया; सभामें और किसीको पता नहीं चला।",
-    "en": "The secret was that these bards were the Vedas themselves. Only the Lord recognised them and honoured them as they deserved; no one else in the assembly knew.",
-    "facts": [
-     {
-      "fact": "The Vedas come in the guise of bards",
-      "type": "scripture",
-      "source": "manas uttar.12.do12ख",
-      "check": null
-     },
-     {
-      "fact": "The Lord recognised them and no one else knew the secret",
-      "type": "commentary",
-      "source": "manas gitapress hi uttar.12.do12ग",
-      "check": null
-     }
-    ]
    }
   ],
   "uttar.13.cha2": [
@@ -713,6 +567,24 @@
    },
    {
     "key": "ganga-from-foot"
+   },
+   {
+    "hi": "भगवान्‌के तलवोंमें ध्वजा, वज्र, अंकुश और कमलकी रेखाएँ मानी जाती हैं। भागवतमें गोपियाँ इन्हीं चिह्नोंसे श्रीकृष्णके चरण पहचानती हैं।",
+    "en": "The soles of the Lord's feet are held to bear the lines of a banner, a thunderbolt, a goad and a lotus. In the Bhāgavata the gopīs know Śrī Kṛṣṇa's footprints by these marks.",
+    "facts": [
+     {
+      "fact": "The gopīs recognise Kṛṣṇa's footprints by the marks of flag, lotus, vajra, goad and barley",
+      "type": "scripture",
+      "source": "bhagavata-purana 10.30.25",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The marks are on Śrī Rāma's feet too",
+      "type": "scripture",
+      "source": "manas bal.199.cau2; uttar.13.cha4",
+      "check": "confirmed"
+     }
+    ]
    }
   ],
   "uttar.13.cha5": [
@@ -724,38 +596,19 @@
       "fact": "What each part of the tree stands for",
       "type": "commentary",
       "source": "manas gitapress en uttar.13.cha5, footnote",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The bow is to the Lord who has taken the form of the tree of the world",
       "type": "commentary",
       "source": "manas gitapress hi uttar.13.cha5",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The same image of the world as a tree with two fruits, joy and sorrow, and six natures",
       "type": "scripture",
       "source": "bhagavata-purana 10.2.27",
-      "check": null
-     }
-    ]
-   }
-  ],
-  "uttar.15.cau1": [
-   {
-    "key": "three-afflictions"
-   }
-  ],
-  "uttar.15.cau3": [
-   {
-    "hi": "ये तीन तरहके सुननेवाले हैं और तीनोंका फल क्रमसे है: जो मुक्त हैं उन्हें भक्ति मिलती है, जो विरक्त हैं उन्हें परमगति, और जो भोग चाहते हैं उन्हें सम्पत्ति। मुक्त पुरुषके लिये भी भक्ति पाने लायक है।",
-    "en": "There are three kinds of hearers, and each has his own fruit, in order: the liberated gain devotion, the dispassionate the supreme state, and those who want pleasures wealth. Even for the liberated, devotion is something still to be gained.",
-    "facts": [
-     {
-      "fact": "The three fruits go to the three hearers respectively",
-      "type": "commentary",
-      "source": "manas gitapress hi uttar.15.cau3",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -769,54 +622,9 @@
       "fact": "Vāli asks the Lord to take Aṅgada by the arm and make him his servant",
       "type": "scripture",
       "source": "manas kishkindha.10.cha2",
-      "check": null
+      "check": "confirmed"
      }
     ]
-   }
-  ],
-  "uttar.19.cau4": [
-   {
-    "hi": "दस दिन बोलचालमें कुछ दिनके लिये कहा जाता है। हनुमान्‌जी सुग्रीवके सेवक हैं, इसलिये नम्रतासे थोड़े दिनोंकी छुट्टी माँगते हैं; सुग्रीव समझ जाते हैं और उन्हें प्रभुकी सेवाके लिये ही छोड़ देते हैं।",
-    "en": "Ten days is a way of saying a short while. Hanumān serves Sugrīva, and so he humbly asks for only a little leave; Sugrīva understands, and lets him go to serve the Lord.",
-    "facts": [
-     {
-      "fact": "दस दिन is used for a short while",
-      "type": "language",
-      "source": "manas lanka.21.cau4",
-      "check": null
-     },
-     {
-      "fact": "Sugrīva tells Hanumān to go and serve the Lord",
-      "type": "scripture",
-      "source": "manas uttar.19.cau5",
-      "check": null
-     }
-    ]
-   }
-  ],
-  "uttar.19.do19ग": [
-   {
-    "hi": "अंगदके रोने और गिड़गिड़ानेपर भी प्रभुने उन्हें घर भेज दिया, यह वज्र-जैसी कठोरता दिखी। पर उन्हींके प्रेमकी बात सुनकर प्रभु स्वयं प्रेममें डूब गये, यह फूल-जैसी कोमलता है। भीतरका कोमल मन बाहरसे नहीं दिखता।",
-    "en": "Though Aṅgada wept and begged to stay, the Lord sent him home: that looked as hard as a thunderbolt. Yet on hearing of Aṅgada's love he was himself overcome: that is the softness of a flower. The tender heart within does not show from outside.",
-    "facts": [
-     {
-      "fact": "Aṅgada begs to stay and the Lord, his eyes full of tears, sends him home",
-      "type": "scripture",
-      "source": "manas uttar.18.cau2-uttar.18.do18ख",
-      "check": null
-     },
-     {
-      "fact": "Told of Aṅgada's love, the Lord is overcome with it",
-      "type": "scripture",
-      "source": "manas uttar.19.do19ख",
-      "check": null
-     }
-    ]
-   }
-  ],
-  "uttar.21.cau1": [
-   {
-    "key": "three-afflictions"
    }
   ],
   "uttar.21.cau2": [
@@ -829,11 +637,6 @@
     "key": "seven-seas"
    }
   ],
-  "uttar.22.cau3": [
-   {
-    "key": "shesha-mouths"
-   }
-  ],
   "uttar.22.do22": [
    {
     "hi": "राजनीतिके चार उपाय हैं: साम (समझाना), दान, दण्ड (सजा) और भेद (फूट डालना)। दण्डका अर्थ संन्यासीकी लाठी भी है, और भेदका नृत्यके अलग-अलग प्रकार भी। रामराज्यमें न अपराधी थे, न शत्रु, इसलिये दोनों शब्द बस इन्हीं अर्थोंमें बचे।",
@@ -843,13 +646,13 @@
       "fact": "Sāma, dāna, bheda and daṇḍa are the four means of a king",
       "type": "scripture",
       "source": "mahabharata 2.5.62",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The pun: the ascetic's staff and the variety of music and dance",
       "type": "commentary",
       "source": "manas gitapress en uttar.22.do22, footnote",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -863,13 +666,13 @@
       "fact": "In the Satya age dharma has all four feet",
       "type": "scripture",
       "source": "bhagavata-purana 12.3.18",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "In the Tretā age a quarter of dharma is lost",
       "type": "scripture",
       "source": "bhagavata-purana 12.3.20",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -888,19 +691,19 @@
       "fact": "Sītā is left near Vālmīki's hermitage by Śrī Rāma's order",
       "type": "scripture",
       "source": "valmiki-ramayana uttara.45.19; uttara.49.1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "She gives birth to two sons there and Vālmīki protects them with kuśa and lava",
       "type": "scripture",
       "source": "valmiki-ramayana uttara.66.1-uttara.66.6",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The Mānas tells only of the birth",
       "type": "scripture",
       "source": "manas uttar.25.cau3",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -914,19 +717,19 @@
       "fact": "Takṣa and Puṣkala are made kings by Bharata",
       "type": "scripture",
       "source": "valmiki-ramayana uttara.101.11",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Aṅgada and Candraketu are Lakṣmaṇa's sons",
       "type": "scripture",
       "source": "valmiki-ramayana uttara.102.2",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Subāhu and Śatrughātin are Śatrughna's sons",
       "type": "scripture",
       "source": "valmiki-ramayana uttara.108.10",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -950,19 +753,20 @@
       "fact": "Each of the nine planets has its own colour",
       "type": "tradition",
       "source": "https://sanskritimagazine.com/?p=42232",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The battlements of the wall are of many colours",
       "type": "scripture",
       "source": "manas uttar.27.cau2",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Amarāvatī is the city of Indra",
       "type": "scripture",
-      "source": "mahabharata 1.100.45",
-      "check": null
+      "source": "manas bal.178.cau4",
+      "check": "corrected",
+      "was": "source was mahabharata 1.100.45, a passage in which the city is named only in passing"
      }
     ]
    }
@@ -977,7 +781,7 @@
    "now": "We gods, though highly qualified, were bent on self-interest and forgot devotion to the Lord.",
    "new": "We gods, though well fitted for the highest state, were bent on self-interest and forgot devotion to the Lord.",
    "why": "'highly qualified' does not say for what; अधिकारी here is one fit for the highest good (Gita Press's English: 'for the highest state')",
-   "check": null
+   "check": "confirmed"
   },
   {
    "id": "lanka.110.cau6",
@@ -986,9 +790,10 @@
    "now": "हम देवता ऊँचे अधिकारवाले हैं, फिर भी अपने स्वार्थमें डूबकर हमने प्रभुकी भक्ति बिसरा दी।",
    "new": "हम देवता परमगतिके उत्तम अधिकारी हैं, फिर भी अपने स्वार्थमें डूबकर हमने प्रभुकी भक्ति बिसरा दी।",
    "why": "ऊँचे अधिकारवाले reads as 'of high office'; the sense is fit for the highest good",
-   "check": null
+   "check": "confirmed"
   }
  ],
  "new_shared": {},
- "checked": false
+ "checked": true,
+ "applied": true
 }

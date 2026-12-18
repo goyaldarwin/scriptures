@@ -1,0 +1,822 @@
+{
+ "notes": {
+  "2.11.2": [
+   {
+    "hi": "यहाँसे हर सामके साथ दो बातें चलेंगी: एक फल और एक व्रत। फलका बड़ा भाग हर बार वही है: पूरी आयु, सन्तान, पशु और कीर्ति। व्रत बदलता है, और ध्यानकी परख वही है। जिसने अपने प्राणोंमें गान सुना, उससे पहली माँग यह है कि उसका मन बड़ा हो। शंकराचार्य इसे ओछेपनसे मुक्त मन कहते हैं। ध्यान आँख बन्द करके बैठनेतक नहीं रहता; वह लोगोंके साथ बरतावमें दीखना चाहिये। मध्वाचार्यके अनुसार यहाँ कही पूरी आयु मोक्ष है, जो सदा रहता है।",
+    "en": "From here two things go with every sāman: a fruit and a vow. Most of the fruit is the same each time: a full life, children, cattle, good name. It is the vow that changes, and the vow tests the meditation. Of one who has heard a song in his own breath, the first thing asked is a large heart. Śaṅkara explains it as a mind with nothing petty in it. Meditation does not end when the eyes open; it has to show in how we treat people. For Madhva, the full life spoken of here is liberation, which lasts for ever.",
+    "facts": [
+     {
+      "fact": "The vow of one who meditates on the Gāyatra is to be large-minded, that is, not petty of mind",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 2.11.2 (bhashya/chandogya-upanishad.txt, ## 2.11.2)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: the whole span of life here is liberation, because it is everlasting",
+      "type": "commentary",
+      "source": "Madhva's Chāndogya-bhāṣya on 2.11.2 (bhashya/chandogya-upanishad.txt, ## 2.11.2, Setutila edition)",
+      "check": null
+     },
+     {
+      "fact": "Each named sāman is given with a fruit, whose main part is repeated, and a vow of its own",
+      "type": "scripture",
+      "source": "chandogya-upanishad 2.11.2 to 2.20.2",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "2.12.1": [
+   {
+    "hi": "वैदिक घरमें आग दो लकड़ियोंको रगड़कर निकाली जाती थी: पहले धुआँ, फिर लपट, फिर अंगारे, और फिर शान्ति। उपनिषद् इस पूरे दृश्यको एक गानके रूपमें सुनती है। लपट बीचका ऊँचा सुर है, क्योंकि शंकराचार्यके अनुसार आहुति उसीमें पड़ती है। अन्तके दो चरण हैं: पहले आगका मन्द होना, जिसमें कुछ बचा रहता है, और फिर पूरा बुझ जाना। दोनों ही गानका समापन हैं। शंकराचार्य यह भी बताते हैं कि आग मथते समय सचमुच यही साम गाया जाता था।",
+    "en": "In a Vedic home fire was drawn by rubbing two pieces of wood: first smoke, then flame, then embers, then stillness. The Upaniṣad hears the whole scene as one song. The blaze is its high middle note, since it is there, says Śaṅkara, that the offering is poured. The end comes in two steps: a dying down, with something still left, and then a going out altogether. Both are the close of the song. He adds that this very sāman was in fact sung while the fire was being churned.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the blaze is the udgītha because the oblation is joined to it; dying down leaves a remainder, going out leaves none, and both are the close; the fire is sung at the churning with this sāman",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 2.12.1 (bhashya/chandogya-upanishad.txt, ## 2.12.1)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "2.12.2": [
+   {
+    "hi": "जिस आगमें गान सुना, उसकी ओर मुँह करके न खाना है, न थूकना। नियम छोटा है, पर आदर ऐसी ही छोटी आदतोंमें टिकता है। फल भी आगके स्वभावका है: तेज और अच्छी भूख। शंकराचार्य ब्रह्मतेजको साधारण चमकसे अलग करते हैं; यह वह प्रकाश है जो अच्छे आचरण और वेदके अध्ययनसे आता है।",
+    "en": "The fire in which one has heard a song is not to be faced while eating or spitting. It is a small rule, yet respect is kept alive by small habits like this. The fruit too has the nature of fire: radiance and a good appetite. Śaṅkara sets the radiance of sacred learning apart from mere brightness; it is the light that comes of good conduct and study of the Veda.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: brahmavarcasa is the lustre that comes from conduct and Vedic study, while plain tejas is only brightness; the eater of food is one whose digestive fire is strong; facing the fire he is not to eat or spit",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 2.12.2 (bhashya/chandogya-upanishad.txt, ## 2.12.2)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "2.13.1": [
+   {
+    "hi": "स्त्री और पुरुषका मिलन भी इस अध्यायमें एक गान है, और उपनिषद् उसे उसी सीधे ढंगसे कहती है जैसे आग या सूर्यको। बुलाना और प्रसन्न करना पहले आता है; साथका आरम्भ इन्हींसे है। जीवन इसी मिलनसे आगे बढ़ता है, इसलिये इसे पवित्र दृष्टिसे देखा गया है, छिपानेकी बात मानकर नहीं। शंकराचार्य सामका नाता बताते हैं: यह वामदेव्य साम वायु और जलके जोड़ेसे जुड़ा है। मध्वाचार्यके अनुसार इस जोड़ेमें भी पाँच रूपोंवाले भगवान् पुरुषोत्तमका ध्यान करना है।",
+    "en": "The union of woman and man is also a song in this chapter, and the Upaniṣad speaks of it as plainly as of fire or the sun. To invite and to please come first; that is how being together begins. Life goes forward through this union, and so it is looked upon as sacred and not as a thing to hide. Śaṅkara gives the link with the chant: the Vāmadevya is connected with the pair of wind and water. For Madhva, in this couple too one is to meditate on the Lord, Puruṣottama, in his five forms.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the invitation comes first, pleasing her follows; the Vāmadevya is woven into the couple because of its connection with the pair wind and water",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 2.13.1 (bhashya/chandogya-upanishad.txt, ## 2.13.1)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: one should meditate on Puruṣottama, fivefold, as present in the couple",
+      "type": "commentary",
+      "source": "Madhva's Chāndogya-bhāṣya on 2.13.1 (bhashya/chandogya-upanishad.txt, ## 2.13.1, Setutila edition)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "2.13.2": [
+   {
+    "hi": "इस व्रतपर पुराने आचार्य भी ठहरे थे। शंकराचार्य कहते हैं कि धर्मशास्त्र ऐसे सम्बन्धकी मनाही करते हैं; यह वचन केवल इस ध्यानके अंगके रूपमें है, इसके बाहर मनाही ही मान्य है। मध्वाचार्य इसे पतिका धर्म पढ़ते हैं: वह अपनी पत्नियोंको न त्यागे। यह उस समयका नियम है जब एक पुरुषकी कई पत्नियाँ हो सकती थीं। दोनों ही इसे मनमानीकी छूट नहीं मानते।",
+    "en": "The old teachers too paused over this vow. The law books forbid such a relation, says Śaṅkara; these words hold only as a part of this one meditation, and outside it the prohibition stands. Madhva reads here the duty of a husband: he is not to forsake his own wives. The rule comes from a time when a man might have several. Neither teacher takes it as leave to do as one likes.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: it is enjoined as a part of the meditation on the Vāmadevya; elsewhere the Smṛtis that forbid it hold, so there is no conflict",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 2.13.2 (bhashya/chandogya-upanishad.txt, ## 2.13.2)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: one who meditates on Puruṣottama in the couple and does not forsake his own wives is freed",
+      "type": "commentary",
+      "source": "Madhva's Chāndogya-bhāṣya on 2.13.2 (bhashya/chandogya-upanishad.txt, ## 2.13.2, Setutila edition)",
+      "check": null
+     },
+     {
+      "fact": "A man could have more than one wife, as Yājñavalkya had two",
+      "type": "history",
+      "source": "brihadaranyaka-upanishad 4.5.1",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "2.14.1": [
+   {
+    "hi": "सूर्यका एक दिन और गानके पाँच भाग। शंकराचार्य हर मेलका कारण दैनिक जीवनसे देते हैं: सूर्य निकल आया तो काम शुरू होते हैं; दोपहर सबसे ऊँची है; दिन ढलनेपर पशु घर लौटाये जाते हैं; और रातको सब प्राणी अपने-अपने घरमें रख दिये जाते हैं, इसलिये डूबना समापन है। जो इसे ऐसे देखता है, उसके लिये सुबहसे शामतकका साधारण दिन एक पूरा गीत है, जिसका हर पहर अपनी जगह ठीक है।",
+    "en": "One day of the sun, and the five parts of a song. Śaṅkara takes the reason for each match from daily life: once the sun is up, work begins; midday is the highest point; as the day declines the cattle are brought home; and at night all creatures are laid to rest in their houses, so the setting is the close. To one who sees it so, an ordinary day from morning to evening is a complete song, with every hour in its right place.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the risen sun is the prastāva because works are begun by it; midday the udgītha as the best; afternoon the pratihāra because cattle are brought home; setting the nidhana because creatures are laid in their houses at night",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 2.14.1 (bhashya/chandogya-upanishad.txt, ## 2.14.1)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "2.14.2": [
+   {
+    "hi": "तपते सूर्यको कोसना बहुत आसान है। यही व्रत अब हर बार लौटेगा: बरसते बादलकी, ऋतुओंकी, लोकोंकी, पशुओंकी निन्दा मत करो। ध्यान दीजिये कि सूर्यकी बात उसी समयकी कही गयी है जब वह जलाता है। जो वस्तु केवल अनुकूल होनेपर अच्छी लगे, उसमें गान सुना ही कहाँ? जिसने सुना है, वह धूप और वर्षाको अपनी सुविधासे नहीं तौलता। उसकी वाणी शिकायत छोड़ देती है।",
+    "en": "Nothing is easier than to curse a burning sun. The same vow will now return each time: do not speak ill of the cloud as it rains, of the seasons, of the worlds, of animals. Notice that the sun is named at the very hour when it scorches. If a thing pleases us only while it suits us, have we really heard the song in it? One who has heard it no longer measures heat and rain by his own comfort. His tongue lets go of complaint.",
+    "facts": [
+     {
+      "fact": "The vow: not to speak ill of the sun as it burns, the cloud as it rains, the seasons, the worlds, the animals",
+      "type": "scripture",
+      "source": "chandogya-upanishad 2.14.2, 2.15.2, 2.16.2, 2.17.2, 2.18.2; borne out by Śaṅkara's bhāṣya (bhashya/chandogya-upanishad.txt, ## 2.14.2)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "2.15.1": [
+   {
+    "hi": "बादल घिरते हैं, घने होते हैं, बरसते हैं, गरजते हैं, फिर थम जाते हैं। इस सामका नाम “वैरूप” है, अर्थात् अनेक रूपोंवाला। शंकराचार्यके अनुसार यही नाम वर्षापर ठीक बैठता है, क्योंकि एक ही पर्जन्य कभी धुन्ध, कभी घटा और कभी धार बनकर दीखता है। रूप बदलते रहते हैं, देनेवाला एक है।",
+    "en": "Clouds gather, thicken, pour, thunder, and then hold back. The name of this sāman, Vairūpa, means “of many forms”. Śaṅkara finds that the name fits the rain well, since the one Parjanya shows himself now as haze, now as cloud, now as downpour. The shapes keep changing; the giver is one.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the Vairūpa is woven into Parjanya because Parjanya has many forms, as light clouds and the rest",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 2.15.1 (bhashya/chandogya-upanishad.txt, ## 2.15.1)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "2.16.1": [
+   {
+    "hi": "सालका चक्र भी पाँच सुरोंमें गाया जाता है, और वर्षा उसका ऊँचा सुर है। हर ऋतुका अपना फूल, अपना फल और अपना स्वभाव है; वह किसी दूसरीकी नकल नहीं करती। शंकराचार्य अगले मन्त्रके फलको इसीसे समझाते हैं: जैसे ऋतुएँ अपने-अपने गुणोंसे शोभा पाती हैं, वैसे ही इसका जाननेवाला भी शोभा पाता है। “वैराज” नाममें भी यही चमकनेका भाव है।",
+    "en": "The round of the year too is sung in five notes, with the rains as the highest. Each season has its own flower, its own fruit and its own temper; none copies another. Śaṅkara explains the fruit in the next verse from this: as the seasons shine through the qualities that belong to each, so does the one who knows. The name Vairāja carries the same sense of shining.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: as the seasons shine with the qualities proper to each, so the knower shines with offspring and the rest",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 2.16.1 and 2.16.2 (bhashya/chandogya-upanishad.txt, ## 2.16.2)",
+      "check": null
+     },
+     {
+      "fact": "The text plays on Vairāja and virājati, shines",
+      "type": "scripture",
+      "source": "chandogya-upanishad 2.16.2",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "2.19.1": [
+   {
+    "hi": "सूर्य, वर्षा और लोकोंके बाद गान अपनी ही देहमें लौट आता है। क्रम बाहरसे भीतरका है: रोएँ, त्वचा, मांस, हड्डी और सबसे भीतर मज्जा, जहाँ वह समाप्त होता है। हम शरीरको बोझ मानते हैं या सजावट। यहाँ वह एक साधा हुआ स्वर है, जिसकी हर परतका अपना काम है।",
+    "en": "After sun, rain and worlds, the song comes back into our own body. The order runs from outside inward: hair, skin, flesh, bone, and innermost the marrow, where it ends. We treat the body as a burden or as an ornament. Here it is a tuned instrument, and each layer has its own part in the music.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: hair is first among the parts of the body, skin next to it, flesh the best, bone held back within, marrow the last",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 2.19.1 (bhashya/chandogya-upanishad.txt, ## 2.19.1)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "2.19.2": [
+   {
+    "hi": "जिसने शरीरके अंगोंमें गान सुना, वह दूसरे शरीरका मांस खाते समय ठहरेगा। व्रत एक वर्षका है, और उपनिषद् स्वयं दूसरा पक्ष भी रखती है: कभी न खाये। शंकराचार्यके अनुसार इसमें मछली भी आ जाती है। उस समय मांस खाना मना नहीं था, इसलिये यह सबपर लगाया नियम नहीं, इस ध्यानकी अपनी माँग है। फल भी उसीसे मेल खाता है: जो अंगोंका आदर करता है, उसके अपने अंग पूरे रहते हैं।",
+    "en": "One who has heard a song in the parts of a body will pause before eating the flesh of another. The vow is for a year, and the Upaniṣad itself sets a second choice beside it: never at all. Fish is included, says Śaṅkara. Eating meat was not forbidden in those days, so this is no law laid on everyone; it is what this meditation asks. The fruit fits it too: whoever honours limbs keeps his own limbs whole.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: for a year he should not eat meat, the plural including fish; or he should never eat it; he is whole of limb, neither lame nor maimed",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 2.19.2 (bhashya/chandogya-upanishad.txt, ## 2.19.2)",
+      "check": null
+     },
+     {
+      "fact": "The vow belongs to the one who meditates on the Yajñāyajñīya in the limbs, and is given in two forms, a year or always",
+      "type": "scripture",
+      "source": "chandogya-upanishad 2.19.2",
+      "check": null
+     },
+     {
+      "fact": "Rice cooked with meat is named without blame among the foods of a Vedic home",
+      "type": "history",
+      "source": "brihadaranyaka-upanishad 6.4.18",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "2.20.1": [
+   {
+    "hi": "अब गान आकाशमें है: आग, हवा, सूर्य, तारे, चन्द्रमा। सामका नाम “राजन” है, और शंकराचार्य इसे देवताओंकी चमकसे जोड़ते हैं। चन्द्रमा समापन क्यों? क्योंकि यज्ञ आदि शुभ कर्म करनेवाले मृत्युके बाद वहीं जाकर ठहरते हैं। जो ज्योतियाँ रोज ऊपर दीखती हैं, वे इस ध्यानमें एक ही सभाके गायक हैं।",
+    "en": "Now the song is in the sky: fire, wind, sun, stars, moon. The name of this sāman, Rājana, Śaṅkara connects with the brightness of the gods. Why is the moon the close? Because those who have done sacrifices and good works come to rest there after death. The lights we see overhead every day become, in this meditation, singers in a single assembly.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the moon is the nidhana because those who perform rites come to rest there; the Rājana is woven into the deities because the deities are bright",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 2.20.1 (bhashya/chandogya-upanishad.txt, ## 2.20.1)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "2.20.2": [
+   {
+    "hi": "फल तीन सीढ़ियोंमें है: देवताओंके लोकमें रहना, उनके समान शक्ति पाना, या उनसे एक हो जाना। शंकराचार्यके अनुसार तीनों एक साथ नहीं मिलते; जैसी भावना, वैसी सीढ़ी। व्रत है ब्राह्मणोंकी निन्दा न करना। वे वेदका वचन देते हैं कि ब्राह्मण आँखोंके सामने दीखनेवाले देवता हैं। वेदका पाठ और उसकी रक्षा उन्हींका काम था। इसलिये जो आकाशके देवताओंका ध्यान करे, वह धरतीपर उनकी वाणी सँभालनेवालोंका अनादर न करे।",
+    "en": "The fruit comes in three degrees: to live in the world of the gods, to share their power, or to become one with them. These do not come all together, says Śaṅkara; the degree follows the depth of the meditation. The vow is to speak no ill of brāhmaṇas. He cites the Veda, that brāhmaṇas are the gods one can see with the eyes. Reciting the Veda and keeping it alive was their charge. So whoever meditates on the gods in the sky should not dishonour those who keep their word on earth.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the three are alternatives, the fruit differing with the meditation; to speak ill of brāhmaṇas is to speak ill of the gods, for scripture says “the brāhmaṇas are the gods made visible”",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 2.20.2 (bhashya/chandogya-upanishad.txt, ## 2.20.2)",
+      "check": null
+     },
+     {
+      "fact": "Brāhmaṇas are those who recite and study the Veda, seeking to know the Self by it",
+      "type": "tradition",
+      "source": "brihadaranyaka-upanishad 4.4.22",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "2.21.1": [
+   {
+    "hi": "अबतक हर सामका एक ठिकाना था। इस सामका कोई विशेष नाम नहीं, और वह सबमें बुना है: वेद, लोक, देवता, तारे, पक्षी, किरणें, सर्प, गन्धर्व, पितर। पाँच भाग हैं और हर भागमें तीन-तीन; आगेका श्लोक कहेगा कि इन तीन-तीन पाँचसे बाहर कुछ है ही नहीं। शंकराचार्य यहाँ पीछेकी सारी उपासनाओंका नियम भी खोल देते हैं: जो साम जिस वस्तुमें बुना है, उसे गाते समय वही वस्तु मनमें रखनी है।",
+    "en": "Till now each sāman had one home. This one has no name of its own, and it is woven into everything: Vedas, worlds, gods, stars, birds, rays, serpents, gandharvas, ancestors. It has five parts with three things in each, and the verse that follows will say that outside these five threes there is nothing at all. Śaṅkara here gives the rule for all the meditations gone before: whatever a chant is woven into, that is what the mind should hold while it is sung.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: as no special name is given, the sāman here is the whole body of sāmans, woven into all; in the earlier meditations too the sāman is to be viewed as that into which it is woven",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 2.21.1 (bhashya/chandogya-upanishad.txt, ## 2.21.1)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: than these five threes nothing else is greater or other, for all is contained in them",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 2.21.3 (bhashya/chandogya-upanishad.txt, ## 2.21.3)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "2.21.4": [
+   {
+    "hi": "सारे सामोंकी यात्रा एक वाक्यपर आकर रुकती है: “सब मैं हूँ”। पहले गान प्राणोंमें सुना, फिर आग, सूर्य, वर्षा, पशु और देहमें; अब सुननेवाला स्वयं उस सबसे अलग नहीं रहा। यही दृष्टि व्रत है। शंकराचार्यके अनुसार इसे जाननेवाला सर्वज्ञ और सबका स्वामी होता है, और सब दिशाओंके लोग उसे भेंट देते हैं। मध्वाचार्य यहाँ जीव और ईश्वरकी एकता नहीं मानते। उनके लिये “अस्मि” भी भगवान्‌का नाम है, और “सर्व”का अर्थ है उनकी पूर्णता; जीवका “सब हो जाना” अपनी योग्यताभर पूरी उन्नति पाना है।",
+    "en": "The journey of all the sāmans comes to rest in one sentence: “I am all.” The song was heard first in the breath, then in fire, sun, rain, animals and the body; now the one who hears is no longer apart from it all. This way of seeing is itself the vow. One who knows this, says Śaṅkara, knows everything and is lord of all, and those in every quarter bring him gifts. Madhva does not find here the oneness of the soul and the Lord. For him asmi too is a name of the Lord, and “all” means his fullness; for the soul, to become all is to rise to the full height of which it is capable.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the knower becomes lord of all and all-knowing; those in all the quarters bring him enjoyments; meditating “I am all” is itself the vow",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 2.21.2 and 2.21.4 (bhashya/chandogya-upanishad.txt, ## 2.21.4)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: becoming all is the full rise of which each is capable, not being identical with all; asmi is a name of Hari, and “all” means fullness; the soul and the Lord are not one",
+      "type": "commentary",
+      "source": "Madhva's Chāndogya-bhāṣya on 2.21 (bhashya/chandogya-upanishad.txt, ## 2.21.1, Setutila edition)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "2.22.1": [
+   {
+    "hi": "बड़ी दृष्टिके बाद उपनिषद् गलेकी बातपर आती है: गाना कैसे है। साँड़की गूँज-सा, धुँधला, स्पष्ट, कोमल, जोरदार, क्रौंच पक्षी-सा; हर ढंगका एक देवता है। शंकराचार्यके अनुसार धुँधला गान प्रजापतिका है, क्योंकि प्रजापति स्वयं किसी एक रूपमें बताये नहीं जा सकते। किसी एक शैलीका हठ नहीं; सबका अभ्यास करना है। छोड़ना केवल वह है जो फूटे काँसेकी तरह बजे।",
+    "en": "After the great vision the Upaniṣad turns to the throat: how is one to sing? Booming like a bull, indistinct, clear, soft, forceful, like the cry of a curlew; each manner has its deity. The indistinct one is Prajāpati's, says Śaṅkara, because he himself cannot be pointed out as this or that. No one style is insisted on; the singer should practise them all. Only the voice that rings like cracked bronze is to be left out.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the indistinct chant is Prajāpati's because Prajāpati is undefined; the one like a broken bronze vessel is Varuṇa's, and that alone is to be avoided",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 2.22.1 (bhashya/chandogya-upanishad.txt, ## 2.22.1)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "2.22.2": [
+   {
+    "hi": "गाते समय मन कहाँ हो? सूचीको ऊपरसे नीचे देखिये: देवता, पितर, मनुष्य, पशु, यजमान और सबसे अन्तमें गायक स्वयं। पशुओंके लिये घास और पानी भी माँगा गया है। गायक अपने लिये केवल अन्न चाहता है, और वह भी सबके बाद। शंकराचार्य “अप्रमत्त”का अर्थ उच्चारणमें सावधानी करते हैं: मन सबके भलेमें लगा रहे, पर स्वर और व्यंजन भी न चूकें। मध्वाचार्यके अनुसार मनुष्य मोक्ष नहीं दे सकता; गायक स्मरण रखे कि उसके हृदयमें बैठे प्राण ही यह सब दे रहे हैं।",
+    "en": "Where should the mind be while one sings? Read the list downwards: gods, ancestors, men, cattle, the patron of the sacrifice, and last of all the singer himself. Even grass and water are asked for, for the animals. For himself he wants only food, and that after everyone else. Being without a slip means, for Śaṅkara, care in utterance: the mind holds to the good of all, yet no vowel or consonant may go wrong. A human being cannot grant liberation, says Madhva; the singer should remember that it is Prāṇa, dwelling in his heart, who gives all this.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: thinking of these in the mind he should sing without carelessness as to vowels, sibilants and consonants",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 2.22.2 (bhashya/chandogya-upanishad.txt, ## 2.22.2)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: no human has the power to give liberation and the rest; one is to remember that Prāṇa, present in the heart, gives them",
+      "type": "commentary",
+      "source": "Madhva's Chāndogya-bhāṣya on 2.22 (bhashya/chandogya-upanishad.txt, ## 2.21.4, Setutila edition)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "2.22.3": [
+   {
+    "hi": "वर्णमालाको भी उपनिषद् जीवित शरीरोंकी तरह देखती है: स्वर इन्द्रके अंग हैं, ऊष्म प्रजापतिके और स्पर्श मृत्युके। शंकराचार्यके अनुसार यहाँ इन्द्र बल देनेवाला प्राण है। अब कोई बीचमें टोके कि तुम्हारा स्वर गलत है, तो गायक अपनी कुशलताका बचाव नहीं करता। वह कहता है: मैं इन्द्रकी शरणमें था, उत्तर वही देंगे। अगले मन्त्रमें यही उत्तर और कठोर है। यह घमण्ड नहीं, भरोसेकी भाषा है; पर यह भरोसा उसीका है जिसने पहले सचमुच शरण ली हो। मध्वाचार्यके अनुसार ऐसे कड़े वचन केवल उपद्रव करनेवाले दुष्टबुद्धि लोगोंके लिये हैं।",
+    "en": "The Upaniṣad sees even the alphabet as living bodies: the vowels are Indra's limbs, the sibilants Prajāpati's, the stops Death's. Indra here, says Śaṅkara, is prāṇa, whose work is strength. If someone then breaks in to say that a vowel was wrong, the singer does not defend his skill. He answers: I had taken refuge in Indra, and he will reply. In the next verse the same answer grows harsher. This is the language of trust and not of pride, but it belongs only to one who has truly taken refuge first. For Madhva, such hard words are meant only for ill-minded people who set out to do harm.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the vowels are like limbs of Indra, that is prāṇa, whose work is strength; the singer replies that he had taken refuge there and the god will answer",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 2.22.3 and 2.22.4 (bhashya/chandogya-upanishad.txt, ## 2.22.3)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: it is right to say “Viṣṇu will crush you, Rudra will burn you” only to the demonic and ill-minded who cause every trouble, not otherwise",
+      "type": "commentary",
+      "source": "Madhva's Chāndogya-bhāṣya on 2.22 (bhashya/chandogya-upanishad.txt, ## 2.21.4, Setutila edition)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "2.22.5": [
+   {
+    "hi": "जो शरणकी बात थी, वह अब अभ्यास बन जाती है। स्वर गूँज और बलसे, ऊष्म खुले, और स्पर्श धीरे-धीरे, एक-दूसरेमें ठूँसे बिना। हर ध्वनिके साथ एक भाव है: बल देना, अपनेको सौंप देना, मृत्युसे अपनेको बचा लेना। शंकराचार्य अन्तिमके लिये कोमल चित्र देते हैं: जैसे कोई बच्चोंको धीरेसे खतरेसे हटा ले। ठीक बोलना इस तरह शुद्धताकी परीक्षासे आगे, देने और सौंपनेका काम बन जाता है।",
+    "en": "What was a matter of refuge now becomes practice. Vowels with resonance and strength, sibilants open, stops gently, never crushed into one another. With each sound goes a thought: to give strength, to hand oneself over, to draw oneself away from Death. For the last Śaṅkara has a tender picture, of someone slowly leading children out of danger. So right utterance goes beyond a test of correctness and becomes an act of giving and of surrender.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the stops are to be uttered slowly, not thrust on one another, withdrawing oneself from Death gently, as one does children",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 2.22.5 (bhashya/chandogya-upanishad.txt, ## 2.22.5)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "2.23.1": [
+   {
+    "hi": "जीवनके तीन रास्ते गिनाये गये, और तीनों अच्छे हैं: घर-गृहस्थीमें यज्ञ, अध्ययन और दान; तप; और गुरुके घरमें जीवनभर रहना। इनसे पुण्यके लोक मिलते हैं, पर पुण्य खर्च होता है। अमर वह है जो ब्रह्ममें टिक गया। वह कौन है? शंकराचार्यके अनुसार केवल संन्यासी: जिसने एक ही सत्यको देख लिया, उसके लिये “मैं करूँ, मुझे मिले” बचता ही नहीं, इसलिये कर्म छूट जाते हैं। रामानुजाचार्यके अनुसार ब्रह्ममें टिकनेवाला हर आश्रममें हो सकता है। मध्वाचार्यके अनुसार भी भगवान्‌को साक्षात् जान लेनेवाला, किसी भी आश्रमका हो, मुक्त होता है; केवल संन्यास ले लेनेसे नहीं, यद्यपि संन्यासी श्रेष्ठ है।",
+    "en": "Three ways of living are counted, and all three are good: sacrifice, study and giving in a home; austerity; a whole life in the teacher's house. They lead to worlds of merit, but merit is spent. The deathless one is he who has come to rest in Brahman. Who is that? Only the renunciate, says Śaṅkara: for one who has seen the single truth, “let me do, let me gain” no longer remains, and so works fall away. For Rāmānuja, a person grounded in Brahman may belong to any stage of life. Madhva too holds that whoever knows the Lord directly is freed, whatever the stage; renunciation alone does not free, though the renunciate stands highest.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the one established in Brahman is the renunciate alone, for knowledge of oneness removes the notion of doer, deed and result on which action rests",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 2.23.1 (bhashya/chandogya-upanishad.txt, ## 2.23.1)",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: “grounded in Brahman” applies to all the stages of life; those who only do the duties of their stage gain the worlds of the blessed, the one also grounded in Brahman gains immortality",
+      "type": "commentary",
+      "source": "Rāmānuja's Śrībhāṣya on Brahma Sūtra 3.4.19, tr. G. Thibaut (SBE 48): https://ibiblio.org/sripedia/ebooks/sbe48/sbe48466.htm",
+      "check": null
+     },
+     {
+      "fact": "Madhva: in every stage those without knowledge gain worlds of merit and those who see Viṣṇu directly gain immortality; not by renunciation alone; yet the renunciate is highest",
+      "type": "commentary",
+      "source": "Madhva's Chāndogya-bhāṣya on 2.23.1 (bhashya/chandogya-upanishad.txt, ## 2.23.1, Setutila edition)",
+      "check": null
+     },
+     {
+      "fact": "When their merit is spent they return from heaven to the world of mortals",
+      "type": "scripture",
+      "source": "bhagavad-gita 9.21",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "2.23.2": [
+   {
+    "hi": "प्रजापति लोकोंपर तप करते हैं, जैसे कोई ताप देकर किसी वस्तुका सार निकाले। लोकोंका सार तीन वेद निकले, और वेदोंका सार तीन छोटे शब्द: भूः, भुवः, स्वः, अर्थात् पृथ्वी, अन्तरिक्ष और स्वर्ग। शंकराचार्यके अनुसार यह तप ध्यान है, और सारका “बहना” प्रजापतिके मनमें उसका प्रकट होना है। गहरा ध्यान बातको बढ़ाता नहीं, घटाता है; वह मूलतक पहुँचाता है।",
+    "en": "Prajāpati bends his austerity upon the worlds, as one draws the essence out of a thing by heat. From the worlds came the three Vedas, and from the Vedas three small words: bhūḥ, bhuvaḥ, svaḥ, that is, earth, mid-region and heaven. This austerity is meditation, says Śaṅkara, and the “flowing out” is the essence coming to light in Prajāpati's mind. Deep meditation does not pile things up; it makes them fewer, until one reaches the root.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: wishing to take the essence of the worlds, Prajāpati performed austerity, that is meditation; the threefold knowledge flowed out, that is, shone forth in his mind",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 2.23.2 (bhashya/chandogya-upanishad.txt, ## 2.23.2)",
+      "check": null
+     },
+     {
+      "fact": "Bhūḥ stands for the three worlds, earth, mid-region and heaven; the three words are the vyāhṛtis",
+      "type": "scripture",
+      "source": "chandogya-upanishad 3.15.5",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "2.23.3": [
+   {
+    "hi": "तीन शब्दोंका सार एक अक्षर निकला: ॐ। पत्तेको उठाकर प्रकाशमें देखिये; एक डण्डी सारे पत्तेमें फैली है और उसका हर भाग उसीसे जुड़ा है। ॐ इसी तरह सारी वाणीमें फैला है। फिर उपनिषद् और आगे जाती है: ॐ ही यह सब है। शंकराचार्यका कारण है कि जगत् परमात्माका ही रूपान्तर है और वस्तुएँ केवल नाम हैं; और ॐ उन्हीं परमात्माका प्रतीक है। मध्वाचार्यके अनुसार ॐ भगवान्‌का नाम है, सारी वाणी उसीकी व्याख्या है, और “सब”का अर्थ है गुणोंसे पूर्ण। पूरे अध्यायके इतने सारे सामोंका सार इस एक ध्वनिमें समा गया।",
+    "en": "From the three words came one syllable: Om. Hold a leaf up to the light; a single rib runs through it, and every part is joined to that. So Om runs through all speech. Then the Upaniṣad goes further: Om is all this. Śaṅkara's reason is that the world is a modification of the Supreme Self and its things are no more than names; and Om is the symbol of that Self. For Madhva, Om is the Lord's name, all speech is its explanation, and “all” means full of every quality. The many sāmans of this whole chapter are now gathered into one sound.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: all speech is pervaded by Om, the symbol of the Supreme Self, as the parts of a leaf by its rib; what is a modification of the Supreme Self is a mere name, hence “Om is all this”",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 2.23.3 (bhashya/chandogya-upanishad.txt, ## 2.23.3)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: Om is the name of Brahman; it is all speech because all speech explains it, and “all” because of fullness of meaning",
+      "type": "commentary",
+      "source": "Madhva's Chāndogya-bhāṣya on 2.23 (bhashya/chandogya-upanishad.txt, ## 2.23.1, Setutila edition)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "2.24.1": [
+   {
+    "hi": "सोमयज्ञमें सोम दिनमें तीन बार निचोड़ा जाता था, और हर बारका अपना देवता था। ब्रह्मवादी एक चुभता हुआ प्रश्न उठाते हैं। सुबह वसुओंकी, और उनके साथ पृथ्वी; दोपहर रुद्रोंकी, और अन्तरिक्ष; शाम आदित्यों और विश्वेदेवोंकी, और स्वर्ग। तीनों लोक तो बँट गये! जो सारा खर्च और परिश्रम करके यज्ञ करा रहा है, उसके लिये क्या बचा?",
+    "en": "In the soma sacrifice the soma was pressed three times a day, and each pressing had its gods. The expounders of Brahman raise a sharp question. The morning is the Vasus', and with it the earth; midday is the Rudras', and the mid-region; evening is the Ādityas' and the Viśvedevas', and heaven. All three worlds are shared out. What is left for the one who bears the cost and labour of the sacrifice?",
+    "facts": [
+     {
+      "fact": "Śaṅkara: through the pressings the Vasus hold this world, the Rudras the mid-region, the Ādityas and Viśvedevas the third; no other world is left for the sacrificer",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 2.24.1 (bhashya/chandogya-upanishad.txt, ## 2.24.1)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "2.24.2": [
+   {
+    "hi": "यज्ञ किसी लोकके लिये ही किया जाता है। यदि करनेवाला जानता ही नहीं कि वह लोक कहाँ है और कैसे मिलेगा, तो वह कर क्या रहा है? शंकराचार्य यहाँ बात साफ करते हैं: इससे बिना जाने किये गये कर्मकी मनाही नहीं होती; यह जाननेकी प्रशंसा है। प्रश्न फिर भी खरा है, और यज्ञसे बाहर भी काम आता है: तुम जो कर रहे हो, उसका ठिकाना जानते हो?",
+    "en": "A sacrifice is made for the sake of a world. If the one who makes it does not know where that world is or how it is reached, what is he doing? Śaṅkara takes care to say that this does not forbid work done without such knowledge; it praises the knowing. The question is a fair one all the same, and of use beyond the sacrifice: do you know where the thing you are doing leads?",
+    "facts": [
+     {
+      "fact": "Śaṅkara: one sacrifices for a world; the words praise the knowledge of the chant, offering and formulas, and do not forbid the act to one who knows only the rite",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 2.24.2 (bhashya/chandogya-upanishad.txt, ## 2.24.2)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "2.24.3": [
+   {
+    "hi": "उत्तर एक छोटी-सी विधि है, जो दिनमें तीन बार दुहरायी जाती है। यजमान अग्निके पीछे उत्तरकी ओर मुँह करके बैठता है, उस समयके देवताओंका साम गाता है, आहुति देता है और उठ जाता है। सुबह घरकी अग्नि, दोपहर दक्षिणकी और शामको पूर्वकी अग्नि: जगह आगे बढ़ती जाती है, जैसे वह स्वयं एक लोकसे दूसरेकी ओर चल रहा हो।",
+    "en": "The answer is a small rite, repeated three times in the day. The sacrificer sits behind a fire, facing north, sings the sāman of the gods of that hour, makes an offering and rises. In the morning it is the fire of the household, at midday the southern one, in the evening the eastern: the place moves forward each time, as though he himself were walking from one world to the next.",
+    "facts": [
+     {
+      "fact": "The same rite at the Gārhapatya, the Āgnīdhrīya and the Āhavanīya fires before the three pressings",
+      "type": "scripture",
+      "source": "chandogya-upanishad 2.24.3, 2.24.7, 2.24.11; borne out by Śaṅkara's bhāṣya (bhashya/chandogya-upanishad.txt, ## 2.24.8)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: the Āgnīdhrīya here is the southern fire",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 2.24.8 (bhashya/chandogya-upanishad.txt, ## 2.24.8)",
+      "check": null
+     },
+     {
+      "fact": "The Gārhapatya is the householder's fire; the Āhavanīya is the eastern fire that receives the offerings",
+      "type": "language",
+      "source": "Monier-Williams, under gārhapatya and āhavanīya",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "2.24.4": [
+   {
+    "hi": "लोकका भी एक द्वार है, और वह माँगनेपर खुलता है। सुबह यजमान “राज्य” माँगता है, दोपहर “वैराज्य”, फिर “स्वाराज्य” और “साम्राज्य”: अधिकार हर बार बड़ा होता जाता है। पर राज्यसे पहले एक और बात माँगी गयी है: “हम तुम्हें देखें”। मध्वाचार्यके अनुसार देखना वसु आदि नामोंवाले भगवान्‌का है, जो इन सब देवताओंमें रहते हैं; उन्हींसे प्रार्थना है।",
+    "en": "A world has its door, and the door opens when one asks. In the morning the sacrificer asks for kingship, at midday for wider kingship, then for self-rule and for universal rule: the realm grows each time. Yet kingship is not what comes first; first comes “may we see you”. For Madhva, the one to be seen is the Lord, who lives in all these gods and bears the names Vasu and the rest; the prayer is to him.",
+    "facts": [
+     {
+      "fact": "The chants ask that the door be opened, “may we see you”, for rājya, vairājya, svārājya and sāmrājya",
+      "type": "scripture",
+      "source": "chandogya-upanishad 2.24.4, 2.24.8, 2.24.12, 2.24.13; borne out by Śaṅkara's bhāṣya (bhashya/chandogya-upanishad.txt, ## 2.24.13)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: it is the Lord Hari, present in the Vasus, Rudras, Ādityas and Viśvedevas and bearing their names, who is prayed to with these mantras",
+      "type": "commentary",
+      "source": "Madhva's Chāndogya-bhāṣya on 2.24 (bhashya/chandogya-upanishad.txt, ## 2.24.1, Setutila edition)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "2.24.6": [
+   {
+    "hi": "यज्ञ अभी चल रहा है, और यजमान मृत्युके बादकी बात साफ-साफ कहता है: आयु पूरी होनेपर मैं वहाँ जाऊँगा; आगल हटा दो। डर या रोना नहीं, एक ठहरी हुई प्रार्थना है। शंकराचार्यके अनुसार यह साम, आहुति और मन्त्र मिलकर उस लोकका मूल्य चुका देते हैं, और तब वसु प्रातःसवन यजमानको सौंप देते हैं। पहले प्रश्नका उत्तर मिल गया: लोक देवताओंका है, पर जो माँगना जानता है उसे वे दे देते हैं।",
+    "en": "The sacrifice is still going on, and the sacrificer speaks plainly of what comes after death: when my life is over I shall go there; take away the bolt. There is no fear or wailing in it, only a steady prayer. By the chant, the offering and the words together, says Śaṅkara, that world has been redeemed from the Vasus, and so they hand the morning pressing over to him. The first question has its answer: the world belongs to the gods, but they give it to one who knows how to ask.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: “after my life” means when I am dead; the bolt bars the door of the world; by these the world tied to the morning pressing is bought from the Vasus, who then give the pressing to the sacrificer",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 2.24.6 (bhashya/chandogya-upanishad.txt, ## 2.24.6)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "2.24.16": [
+   {
+    "hi": "जो यज्ञको बाहरसे देखता है, उसे अग्नि, पात्र और मन्त्र दीखते हैं। उसकी “मात्रा”, अर्थात् असली नाप, वह जानता है जो समझता है कि कौन-सा गान किस द्वारको खोलता है। शंकराचार्य इसे यज्ञका यथार्थ स्वरूप कहते हैं। मध्वाचार्यके लिये यज्ञके नापनेवालेकी रक्षा करनेवाले स्वयं भगवान् हरि ही यज्ञकी मात्रा हैं। सामके ध्यानोंका यह अध्याय यहीं पूरा होता है; अगला उस सूर्यसे शुरू होगा जिसमें सब यज्ञोंका फल इकट्ठा है।",
+    "en": "Seen from outside, a sacrifice is fire, vessels and words. Its measure, what it really amounts to, is known by the one who understands which chant opens which door. Śaṅkara calls this the true nature of the sacrifice. For Madhva, its measure is Lord Hari himself, who protects the one that measures out the sacrifice. Here the chapter of meditations on the sāman ends; the next will begin with the sun, in which the fruit of all sacrifices is gathered.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the measure of the sacrifice is its true nature, known by the one who knows the chant and the rest",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 2.24.16 (bhashya/chandogya-upanishad.txt, ## 2.24.16)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: Hari, who protects the measurer of the sacrifice, is the yajñamātrā",
+      "type": "commentary",
+      "source": "Madhva's Chāndogya-bhāṣya on 2.24 (bhashya/chandogya-upanishad.txt, ## 2.24.1, Setutila edition)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: the sun is the fruit of all sacrifices brought to completion, and so follows the teaching on the sacrifice",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 3.1.1 (bhashya/chandogya-upanishad.txt, ## 3.1.1)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "3.1.1": [
+   {
+    "hi": "सूर्यको एक मधुके छत्तेकी तरह देखिये। आकाश वह बाँस है जिससे छत्ता लटकता है, अन्तरिक्ष स्वयं छत्ता है, और किरणें मधुमक्खीके बच्चे। सूर्य मधु क्यों है? शंकराचार्यके अनुसार इसलिये कि देवता उससे आनन्द पाते हैं, और वह सब प्राणियोंके कर्मोंका इकट्ठा हुआ फल है, जिसके सहारे सब जीते हैं। मधु एक दिनमें नहीं बनता; अनगिनत फूलोंसे बूँद-बूँद आता है। रामानुजाचार्यके अनुसार यह ध्यान असलमें ब्रह्मका है, जो इन सब रूपोंमें और सूर्यके भीतर आत्मा होकर स्थित है। मध्वाचार्यके लिये सूर्यमें रहनेवाले भगवान् विष्णु ही, परम आनन्दरूप होनेसे, यह मधु हैं।",
+    "en": "Picture the sun as a hive of honey. The sky is the bar it hangs from, the mid-region is the comb, and the rays are the young bees. Why honey? Because the gods delight in it, says Śaṅkara, and because it is the gathered fruit of the deeds of all beings, by which everyone lives. Honey is not made in a day; it comes drop by drop from countless flowers. For Rāmānuja, this is really a meditation on Brahman, who abides in all these forms, and as the Self within the sun. For Madhva, it is Lord Viṣṇu dwelling in the sun who is called honey, being joy beyond measure.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the sun is honey because it delights the gods; it is the fruit of the actions of all beings and all live by it; the sky is the cross-beam, the mid-region the comb hanging from it",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 3.1.1 (bhashya/chandogya-upanishad.txt, ## 3.1.1)",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: the Madhuvidyā is a meditation on Brahman, first in its effect as the Vasus and the rest, then as the cause, the Self within the sun",
+      "type": "commentary",
+      "source": "Rāmānuja's Śrībhāṣya on Brahma Sūtra 1.3.32, tr. G. Thibaut (SBE 48): https://ibiblio.org/sripedia/ebooks/sbe48/sbe48130.htm",
+      "check": null
+     },
+     {
+      "fact": "Madhva: Viṣṇu within the sun is himself called madhu, as one of surpassing joy",
+      "type": "commentary",
+      "source": "Madhva's Chāndogya-bhāṣya on 3.1 (bhashya/chandogya-upanishad.txt, ## 3.5.1, Setutila edition)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "3.1.2": [
+   {
+    "hi": "चित्र अब पूरा होता है: फूल ऋग्वेद है, मधुमक्खियाँ उसकी ऋचाएँ। शंकराचार्य पूछते हैं कि केवल शब्दोंसे रस कैसे टपकेगा, और उत्तर देते हैं कि यहाँ फूल वेदका बताया हुआ कर्म है। मन्त्र उसमेंसे रस खींचते हैं। वेदके शब्द पढ़ लेनेसे मधु नहीं बनता; फूलपर बैठना पड़ता है। मध्वाचार्य इसे अध्ययनसे जोड़ते हैं: देवता वेदोंको सुनते, पढ़ते और विचारते हैं, और उसीसे भगवान् उनपर प्रकट होते हैं।",
+    "en": "Now the picture is filled in: the flower is the Ṛgveda, and its verses are the bees. How could juice drip from mere words, asks Śaṅkara, and he answers that the flower here is the action the Veda teaches. The mantras draw its sweetness out. Reading the words of the Veda makes no honey; one has to settle on the flower. Madhva links it with study: the gods hear, recite and ponder the Vedas, and through that the Lord is revealed to them.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: since no juice can flow from words alone, Ṛgveda here means the action it enjoins; the verses take up the liquid offerings and make honey as bees do",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 3.1.2 (bhashya/chandogya-upanishad.txt, ## 3.1.2)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: the drinking of the Veda is pondering, hearing and reciting it; from the Vedas so pondered by the gods the Lord becomes manifest",
+      "type": "commentary",
+      "source": "Madhva's Chāndogya-bhāṣya on 3.1 (bhashya/chandogya-upanishad.txt, ## 3.5.1, Setutila edition)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "3.1.3": [
+   {
+    "hi": "मधुमक्खी फूलपर टिकती है तो रस छूटता है; मन्त्र कर्ममें लगते हैं तो उसका सार निकलता है। वह सार पाँच नामोंका है: यश, शरीरका तेज, इन्द्रियोंकी शक्ति, बल और अन्न। यहाँ “तपाना” लगे रहनेका नाम है। मध्वाचार्य इन पाँचोंको भगवान्‌के ही गुण पढ़ते हैं, क्योंकि पूरा यश, बल और ऐश्वर्य किसी औरमें नहीं।",
+    "en": "When a bee stays on a flower the nectar is released; when mantras are put to work in the rite its essence comes out. The essence has five names: good name, brightness of body, strength of the senses, vigour, and food. “Brooding” here means staying with the thing. Madhva reads all five as qualities of the Lord himself, since complete fame, strength and lordship are found in no one else.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the verses used in the rite heat it, as it were, and it releases its juice like flowers sucked by bees; the juice is fame, bodily lustre, sound senses, strength and food",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 3.1.3 (bhashya/chandogya-upanishad.txt, ## 3.1.3)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: fame, lustre, power, vigour and food belong in the full sense to none but the Lord",
+      "type": "commentary",
+      "source": "Madhva's Chāndogya-bhāṣya on 3.1 (bhashya/chandogya-upanishad.txt, ## 3.5.1, Setutila edition)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "3.1.4": [
+   {
+    "hi": "सुबहका लाल सूर्य देखकर कौन सोचता है कि यह हमारे किये हुएका रंग है? पर मन्त्र यही कहता है: कर्मोंका रस बहकर सूर्यके पास जमा हुआ, और वही लाली है। शंकराचार्य किसानका उदाहरण देते हैं। वह खेत इसी आशासे बनाता है कि फल आगे मिलेगा; यज्ञ करनेवालेको भरोसा रहे, इसलिये फल आँखोंके सामने दिखा दिया गया। आगे दक्षिणमें सफेद, पश्चिममें काला और उत्तरमें गहरा काला रंग आयेगा, हर वेदका अपना। मध्वाचार्य इन रंगोंमें भगवान्‌के रूप देखते हैं: वासुदेव, संकर्षण, प्रद्युम्न और अनिरुद्ध।",
+    "en": "Who looks at the red morning sun and thinks it is coloured by what we have done? Yet that is what the verse says: the essence of our works flowed out and gathered beside the sun, and it is that red. Śaṅkara brings in the farmer, who makes his field in the hope of a harvest to come; so that the sacrificer may have trust, the fruit is shown before his eyes. White will follow in the south, dark in the west and deeper dark in the north, a colour for each Veda. Madhva sees in these colours the forms of the Lord: Vāsudeva, Saṅkarṣaṇa, Pradyumna and Aniruddha.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: people do works to enjoy the honey stored in the sun, as farmers make fields; it is shown visibly, as the red form of the rising sun, to give trust",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 3.1.4 (bhashya/chandogya-upanishad.txt, ## 3.1.4)",
+      "check": null
+     },
+     {
+      "fact": "The white, dark and intensely dark forms belong to the Yajurveda, Sāmaveda and Atharvaveda with Itihāsa-Purāṇa",
+      "type": "scripture",
+      "source": "chandogya-upanishad 3.2.3, 3.3.3, 3.4.3; borne out by Śaṅkara's bhāṣya (bhashya/chandogya-upanishad.txt, ## 3.4.3)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: Vāsudeva stands in the sun's red, Saṅkarṣaṇa in the white, Pradyumna in the dark, Aniruddha in the deep dark",
+      "type": "commentary",
+      "source": "Madhva's Chāndogya-bhāṣya on 3.1 to 3.5 (bhashya/chandogya-upanishad.txt, ## 3.5.1, Setutila edition)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "3.4.1": [
+   {
+    "hi": "चौथी दिशामें फूल बदल जाता है। यहाँ इतिहास और पुराण, अर्थात् पुरानी कथाएँ, वह फूल हैं जिनसे मधु आता है। अथर्वा और अंगिराके देखे मन्त्र उसकी मधुमक्खियाँ हैं। शंकराचार्य बताते हैं कि अश्वमेध यज्ञकी रातोंमें ये कथाएँ विधिसे सुनायी जाती थीं, इसलिये ये भी यज्ञका अंग हैं। कथा इस छत्तेमें वेदोंके साथ बैठी है; उसका रस भी सूर्यतक पहुँचता है।",
+    "en": "In the fourth direction the flower changes. Here Itihāsa and Purāṇa, the old stories, are the flower from which honey comes, and the mantras seen by Atharvan and Aṅgiras are its bees. On the nights of the horse sacrifice, Śaṅkara notes, these stories were told as a set part of the rite, and so they too belong to it. In this hive story sits beside the Vedas, and its sweetness also reaches the sun.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the Atharvāṅgiras are the mantras seen by Atharvan and Aṅgiras; Itihāsa and Purāṇa are used as part of the rite on the pāriplava nights of the Aśvamedha",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 3.4 (bhashya/chandogya-upanishad.txt, ## 3.4.3)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "3.5.1": [
+   {
+    "hi": "चार दिशाओंके बाद ऊपरकी ओर। यहाँ फूल कोई एक वेद नहीं, ब्रह्म है, और मधुमक्खियाँ वे गुप्त उपदेश हैं जो खुले बाजारमें नहीं कहे जाते। शंकराचार्यके अनुसार ये यज्ञके अंगोंसे जुड़े रहस्य हैं, जैसे पिछले अध्यायका “लोकका द्वार खोलो”, और ध्यान। मध्वाचार्यके लिये ब्रह्म यहाँ सारे वेदोंका नाम है, और मधुमक्खियाँ वे गुरु हैं जो सबको सबसे गुप्त बात सिखाते हैं। सबसे ऊँचा रस सबसे कम दीखता है और पास जाकर ही मिलता है।",
+    "en": "After the four directions, upward. The flower here is no single Veda but Brahman, and the bees are secret teachings that are not cried in the market. For Śaṅkara these are hidden instructions and meditations tied to parts of the sacrifice, such as “open the door of the world” in the last chapter. For Madhva, Brahman here is the name of all the Vedas, and the bees are the teachers who impart to everyone what is most hidden. The highest sweetness is the least seen, and is found only by coming close.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the secret teachings are injunctions such as that of the door of the world, and meditations on parts of the rite",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 3.5 (bhashya/chandogya-upanishad.txt, ## 3.5.3)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: Brahman is here a name for all the Vedas; the teachers of every secret, gurus of all, are meant by the secret teachings",
+      "type": "commentary",
+      "source": "Madhva's Chāndogya-bhāṣya on 3.5 (bhashya/chandogya-upanishad.txt, ## 3.5.1, Setutila edition)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "3.5.3": [
+   {
+    "hi": "चार रंग तो कोई भी देख सकता है; पाँचवाँ रंग नहीं, एक हलका कम्पन है, सूर्यके ठीक बीचमें। शंकराचार्यके अनुसार वह उसीको दीखता है जिसकी दृष्टि एकाग्र हो। मध्वाचार्यके अनुसार बीचमें भगवान् नारायण हैं; वे अचल हैं, पर तेजकी घनी किरणोंके कारण चलते-से लगते हैं।",
+    "en": "Anyone can see the four colours; the fifth is no colour but a faint quivering at the very centre of the sun. It shows itself, says Śaṅkara, only to one whose gaze is gathered. For Madhva, Lord Nārāyaṇa is there at the centre; he is unmoving, but the dense mass of his rays makes him seem to stir.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: it is seen as if moving by one of concentrated gaze",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 3.5.3 (bhashya/chandogya-upanishad.txt, ## 3.5.3)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: Nārāyaṇa is in the middle, and though unmoving seems to move because of the mass of great rays",
+      "type": "commentary",
+      "source": "Madhva's Chāndogya-bhāṣya on 3.5 (bhashya/chandogya-upanishad.txt, ## 3.5.1, Setutila edition)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "3.5.4": [
+   {
+    "hi": "सार निकालते-निकालते बात यहाँतक आ गयी: वेद लोकोंका सार हैं, और ये पाँच रूप वेदोंके भी सार। वेद अमृत हैं क्योंकि वे नित्य हैं, और ये उस अमृतके भी अमृत। शंकराचार्यके अनुसार यह कर्मकी प्रशंसा है: जिसका फल इतना मधुर है, उस कर्मको छोटा न समझो। मध्वाचार्यके अनुसार सारका सार भगवान् हरि हैं, जिनसे वेदोंको भी नित्यता मिली है।",
+    "en": "Essence has been drawn from essence until we arrive here: the Vedas are the essence of the worlds, and these five forms the essence of the Vedas. The Vedas are nectar because they are eternal, and these are the nectar of that nectar. Śaṅkara hears in this a praise of action: do not think little of the work whose fruit is so sweet. For Madhva, the essence of the essence is Lord Hari, from whom even the Vedas have their eternity.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the Vedas are essences as flowing from the worlds, and immortal as eternal; this is praise of action whose fruit is such nectar",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 3.5.4 (bhashya/chandogya-upanishad.txt, ## 3.5.4)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: the fivefold Hari is the essence of the Vedas and gives them their eternity, so he is the nectar of nectars",
+      "type": "commentary",
+      "source": "Madhva's Chāndogya-bhāṣya on 3.5 (bhashya/chandogya-upanishad.txt, ## 3.5.1, Setutila edition)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "3.6.1": [
+   {
+    "hi": "मधु तैयार है; अब उसे चखता कौन है? पहला भाग वसुओंका है। पर चखना हमारे जैसा नहीं: देवता न खाते हैं, न पीते हैं, देखकर ही तृप्त हो जाते हैं। शंकराचार्य “देखने”का अर्थ बढ़ाते हैं: सारी इन्द्रियोंसे अनुभव करना, क्योंकि यश तो कानसे ही मिलता है। सुन्दरताको देखकर भर जाना, उसे मुट्ठीमें लेनेकी इच्छाके बिना, यह सुख हम भी थोड़ा जानते हैं।",
+    "en": "The honey is ready; who tastes it? The first share is the Vasus'. But theirs is not our way of tasting: the gods neither eat nor drink, and are filled by seeing alone. Śaṅkara widens “seeing” to experience through all the senses, since fame, for one, reaches us by the ear. To be filled by the sight of something beautiful, with no wish to close one's hand on it, is a joy we too know a little.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: eating by mouthfuls is denied; “seeing” means experiencing through all the senses, fame for instance being known by the ear; so the gods are satisfied",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 3.6.1 (bhashya/chandogya-upanishad.txt, ## 3.6.1)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "3.6.2": [
+   {
+    "hi": "देवता भी सदा भोगमें डूबे नहीं रहते। जब समय नहीं होता, वे उसी रूपमें शान्त हो जाते हैं; समय आनेपर उत्साहसे उठते हैं। शंकराचार्य इसमें एक सीख रखते हैं: संसारमें आलसी और हाथपर हाथ धरे बैठे लोगोंको सुख मिलता नहीं देखा गया। मध्वाचार्यके अनुसार यह मोक्षकी दशा है: मुक्त देवता अपनी इच्छासे भगवान्‌में प्रवेश करते और बाहर आते हैं।",
+    "en": "Even the gods are not for ever sunk in enjoyment. When it is not the time they grow still in that very form; when the time comes they rise with eagerness. Śaṅkara finds a lesson here: in this world nobody has seen enjoyment come to the lazy who sit and do nothing. For Madhva this is the state of release: the freed gods enter into the Lord and come out again as they wish.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: when it is not the time for enjoyment they rest, when it is they are full of zeal; the idle who do not exert themselves are not seen to gain enjoyment",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 3.6.2 (bhashya/chandogya-upanishad.txt, ## 3.6.2)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: in liberation they enter into this very form and rise from it by their own will",
+      "type": "commentary",
+      "source": "Madhva's Chāndogya-bhāṣya on 3.6 to 3.10 (bhashya/chandogya-upanishad.txt, ## 3.9.1, Setutila edition)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "3.6.3": [
+   {
+    "hi": "ध्यानका पुराना नियम फिर लौटा: जिसे जानो, वैसे हो जाओ। जो इस पूरे क्रमको समझता है, फूलसे छत्तेतक और छत्तेसे देवताओंकी तृप्तितक, वह वसुओंमें एक हो जाता है और उन्हींकी तरह देखकर तृप्त होता है। रामानुजाचार्यके अनुसार वसुओंका ध्यान भी उन रूपोंमें स्थित ब्रह्मका ध्यान है; इसलिये वसु होना बीचका पड़ाव है, पहुँचना ब्रह्मतक है।",
+    "en": "The old law of meditation returns: what one knows, one becomes. Whoever understands the whole course, from flower to comb and from comb to the gods' delight, becomes one among the Vasus and like them is filled by seeing. For Rāmānuja, to meditate on the Vasus is to meditate on Brahman abiding in those forms; being a Vasu is thus a halt on the way, and the arrival is at Brahman.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: whoever knows the whole, from the verses as bees to the gods' satisfaction by sight and their rising and resting, experiences all as the Vasus do",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 3.6.3 (bhashya/chandogya-upanishad.txt, ## 3.6.3)",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: meditation on the parts of the sun enjoyed by the Vasus is meditation on Brahman abiding in those forms; it leads to the rank of Vasu and then to Brahman",
+      "type": "commentary",
+      "source": "Rāmānuja's Śrībhāṣya on Brahma Sūtra 1.3.32, tr. G. Thibaut (SBE 48): https://ibiblio.org/sripedia/ebooks/sbe48/sbe48130.htm",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "3.6.4": [
+   {
+    "hi": "यह सुख कबतक? जबतक सूर्य पूर्वमें निकलता और पश्चिममें डूबता रहे। समय बहुत लम्बा है, पर सीमा है। शंकराचार्य एक अन्तर दिखाते हैं: जो केवल कर्म करके चन्द्रलोक जाता है, वह वहाँ देवताओंके अधीन रहता है; जाननेवाला वहाँ स्वतन्त्र स्वामी होता है। काम एक हो सकता है, पर समझ उसके साथ हो तो फल अधीनतासे स्वराज्यमें बदल जाता है।",
+    "en": "How long does this joy last? As long as the sun rises in the east and sets in the west. It is a very long time, and still it has an end. Śaṅkara points to a difference: one who goes to the world of the moon by rites alone lives there at the command of the gods; the knower is there as his own master. The work may be the same, but where understanding goes with it the fruit turns from dependence into self-rule.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: he enjoys it as long as the Vasus do; he is not dependent and the food of the gods, like the mere performer of rites in the moon's sphere, but gains lordship and self-rule",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 3.6.4 (bhashya/chandogya-upanishad.txt, ## 3.6.4)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "3.7.4": [
+   {
+    "hi": "यहाँसे समय हर सीढ़ीपर दुगुना होता है: वसुओंसे रुद्र, फिर आदित्य, मरुत् और साध्य। सूर्य दक्षिणमें, फिर पश्चिममें, फिर उत्तरमें उगता कहा गया है। शंकराचार्यके अनुसार उगना-डूबना सूर्यका अपना बदलना नहीं; जो जहाँ रहता है, उसकी आँखोंमें सूर्यका आना उदय है और ओझल होना अस्त। मध्वाचार्य इन शब्दोंको एक ही रातके घटते हुए पहरोंपर लगाते हैं और यहाँ “दुगुना”का अर्थ “आधा” लेते हैं। पहला पाठ एक बड़ी बातकी तैयारी है: जो चीज सबसे पक्की लगती है, दिन और रात, वह भी देखनेवालेकी जगहसे बँधी है।",
+    "en": "From here the time doubles at every step: from Vasus to Rudras, then Ādityas, Maruts and Sādhyas. The sun is said to rise in the south, then the west, then the north. Rising and setting, says Śaṅkara, are no change in the sun itself; when it comes into the sight of those who live in a place it has risen, and when it passes out of sight it has set. Madhva applies the words to the shortening watches of a single night, and takes “twice” here to mean “half”. The first reading prepares us for something large: what seems most certain of all, day and night, also depends on where the watcher stands.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the sun's rising is its coming into the sight of those dwelling in a place, its setting their losing sight of it; in truth there is neither; the time of enjoyment doubles at each step",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 3.8.4 (bhashya/chandogya-upanishad.txt, ## 3.8.4)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: the rising from the south and the rest is daily, in the successive parts of the night, each half the one before; dvis tāvat means half",
+      "type": "commentary",
+      "source": "Madhva's Chāndogya-bhāṣya on 3.6 to 3.10 (bhashya/chandogya-upanishad.txt, ## 3.9.1, Setutila edition)",
+      "check": null
+     }
+    ]
+   }
+  ]
+ },
+ "skip": {
+  "2.15.2": "the vow of not speaking ill, with the fruit that matches the meditation; opened at 2.14.2 (the rule of the fruits at 2.2.3)",
+  "2.16.2": "the vow of not speaking ill, with the fruit that matches the meditation; opened at 2.14.2 (the rule of the fruits at 2.2.3)",
+  "2.17.1": "a row of the worlds in the pattern opened at 2.14.1; the worlds as a sāman are opened at 2.2.1",
+  "2.17.2": "the vow of not speaking ill, with the fruit that matches the meditation; opened at 2.14.2 (the rule of the fruits at 2.2.3)",
+  "2.18.1": "a row of the animals in the pattern opened at 2.14.1; the animals as a sāman are opened at 2.6.1",
+  "2.18.2": "the vow of not speaking ill, with the fruit that matches the meditation; opened at 2.14.2 (the rule of the fruits at 2.2.3)",
+  "2.21.2": "the fruit, to become all, is opened with the meditation “I am all” at 2.21.4",
+  "2.21.3": "the verse on the five threes, opened at 2.21.1",
+  "2.22.4": "the same answer for the sibilants and the stops, opened at 2.22.3",
+  "2.24.5": "the offering and prayer of the rite opened at 2.24.3 and 2.24.6",
+  "2.24.7": "the same rite at the midday and third pressings, opened at 2.24.3 and 2.24.6",
+  "2.24.8": "the same chant with a wider realm each time, opened at 2.24.4",
+  "2.24.9": "the same rite at the midday and third pressings, opened at 2.24.3 and 2.24.6",
+  "2.24.10": "the same rite at the midday and third pressings, opened at 2.24.3 and 2.24.6",
+  "2.24.11": "the same rite at the midday and third pressings, opened at 2.24.3 and 2.24.6",
+  "2.24.12": "the same chant with a wider realm each time, opened at 2.24.4",
+  "2.24.13": "the same chant with a wider realm each time, opened at 2.24.4",
+  "2.24.14": "the offering and prayer of the rite opened at 2.24.3 and 2.24.6",
+  "2.24.15": "the offering and prayer of the rite opened at 2.24.3 and 2.24.6",
+  "3.2.1": "the same picture for the Yajurveda and the Sāmaveda; bees and flower are opened at 3.1.2, the essence at 3.1.3, the colours at 3.1.4",
+  "3.2.2": "the same picture for the Yajurveda and the Sāmaveda; bees and flower are opened at 3.1.2, the essence at 3.1.3, the colours at 3.1.4",
+  "3.2.3": "the same picture for the Yajurveda and the Sāmaveda; bees and flower are opened at 3.1.2, the essence at 3.1.3, the colours at 3.1.4",
+  "3.3.1": "the same picture for the Yajurveda and the Sāmaveda; bees and flower are opened at 3.1.2, the essence at 3.1.3, the colours at 3.1.4",
+  "3.3.2": "the same picture for the Yajurveda and the Sāmaveda; bees and flower are opened at 3.1.2, the essence at 3.1.3, the colours at 3.1.4",
+  "3.3.3": "the same picture for the Yajurveda and the Sāmaveda; bees and flower are opened at 3.1.2, the essence at 3.1.3, the colours at 3.1.4",
+  "3.4.2": "the same essence and colour for the fourth direction, opened at 3.1.3 and 3.1.4",
+  "3.4.3": "the same essence and colour for the fourth direction, opened at 3.1.3 and 3.1.4",
+  "3.5.2": "the same essence for the upward direction, opened at 3.1.3",
+  "3.7.1": "the same for the Rudras with Indra at their head, opened at 3.6.1, 3.6.2 and 3.6.3",
+  "3.7.2": "the same for the Rudras with Indra at their head, opened at 3.6.1, 3.6.2 and 3.6.3",
+  "3.7.3": "the same for the Rudras with Indra at their head, opened at 3.6.1, 3.6.2 and 3.6.3"
+ },
+ "checked": false
+}

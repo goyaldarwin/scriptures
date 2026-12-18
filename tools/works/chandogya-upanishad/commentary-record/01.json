@@ -1,0 +1,925 @@
+{
+ "notes": {
+  "shanti.1": [
+   {
+    "hi": "यह उपनिषद् गानेवालोंके वेदकी है। इसका पहला ध्यान एक अक्षरके उच्चारणसे शुरू होगा, और उसके लिये वाणी, साँस और कान ही चाहिये। इसलिये सबसे पहले इन्हींके लिये बल माँगा जाता है। शरीर साधनामें बाधा नहीं, उसका पहला साधन है। फिर बात गहरी होती है: न मैं ब्रह्मसे मुँह मोड़ूँ, न वह मुझे छोड़े। अन्तमें ज्ञान नहीं, सद्गुण माँगे गये हैं, क्योंकि पढ़ी हुई बात तभी अपनी होती है जब वह स्वभावमें उतर आये।",
+    "en": "This Upaniṣad belongs to the Veda of the singers. Its first meditation will begin with the sounding of one syllable, and for that speech, breath and ear are just what is needed. So strength is asked for these before anything else. The body is no obstacle to the practice but its first instrument. Then the prayer goes deeper: may I not turn from Brahman, and may it not let go of me. At the end the request is for virtues, not for knowledge, because what we have studied becomes ours only when it enters our nature.",
+    "facts": [
+     {
+      "fact": "The prayer asks strength for speech, breath, eye, ear and all the senses; no rejection between the seeker and Brahman; and the virtues taught in the Upaniṣads",
+      "type": "scripture",
+      "source": "chandogya-upanishad shanti.1",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The Upaniṣad, of the Sāmaveda, opens with meditation on the syllable Om, with which the chant is begun aloud",
+      "type": "scripture",
+      "source": "chandogya-upanishad 1.1.1",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.1.1": [
+   {
+    "hi": "यज्ञमें सामवेदके पुरोहित ऋचाओंको धुनमें गाते थे। उस गानका मुख्य भाग उद्गीथ है, और वह ॐसे उठता है। उपनिषद् गाना बन्द नहीं कराती; कहती है कि इस एक अक्षरपर मन टिकाओ। यही “उपासना” है: एक चीजको बड़े अर्थके साथ देखना और उसी देखनेमें ठहरना। शंकराचार्यके अनुसार ॐ परमात्माका सबसे निकटका नाम है; जैसे कोई अपने प्रिय नामसे पुकारे जानेपर प्रसन्न होता है, वैसे ही वे इससे प्रसन्न होते हैं। मूर्तिकी तरह यह उनका प्रतीक भी है। मध्वाचार्यके अनुसार ॐ और उद्गीथ दोनों भगवान् विष्णुके नाम हैं: वे सबसे ऊँचे हैं और गाये जाते हैं। आगेके ध्यान इसी अक्षरको नये-नये ढंगसे देखना सिखाते हैं।",
+    "en": "At the sacrifice the priests of the Sāmaveda sang the verses to set melodies. The chief part of that singing is the udgītha, and it rises from Om. The Upaniṣad does not stop the singing; it asks the mind to settle on this one syllable. That is what “meditation” means here: to see a thing in a larger meaning, and to stay with that seeing. For Śaṅkara, Om is the closest name of the Supreme Self, who is pleased by it as people are when called by a name they love; it also stands for him as an image does. For Madhva, Om and udgītha are both names of Lord Viṣṇu, who is the highest and is sung. The meditations that follow teach us to look at this same syllable in one new way after another.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: Om is the nearest name of the Supreme Self, who is pleased when it is used, as people are when a dear name is spoken; it is also his symbol, like an image",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 1.1.1 (bhashya/chandogya-upanishad.txt, ## 1.1.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: the meditation is to keep up a firm, one-pointed thought on Om, the symbol of the Supreme Self, which is a part of the rite",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 1.1.1 (bhashya/chandogya-upanishad.txt, ## 1.1.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: the Lord named Om is to be worshipped; he is called udgītha because he is high, is sung, and is the place of all",
+      "type": "commentary",
+      "source": "Madhva's Chāndogya-bhāṣya on 1.1 (bhashya/chandogya-upanishad.txt, ## 1.1.1, Setutila edition)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The udgītha is the chanting of the Sāmaveda, the office of the udgātṛ priest",
+      "type": "language",
+      "source": "Monier-Williams, under udgītha",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.1.2": [
+   {
+    "hi": "“रस” यानी सार, जैसे फलका रस। यहाँ एकके बाद एक हर चीजका सार बताया गया है; पहली कड़ीमें शंकराचार्य “रस”का अर्थ आधार भी करते हैं, क्योंकि सब प्राणी धरतीपर टिके हैं। क्रम यह है: पृथ्वी, जल, पौधे, मनुष्य, वाणी, मन्त्र, गान और अन्तमें ॐ। शंकराचार्य कड़ियोंका मेल दिखाते हैं: पृथ्वी जलमें ओत-प्रोत है, पौधे जलसे बनते हैं, शरीर अन्नसे, और मनुष्यमें सबसे सारभरी वस्तु उसकी वाणी है। मन स्थूल जगत्‌से चलकर एक ध्वनितक आ जाता है, और सारी दुनिया उसमें सिमटी दीखती है। मध्वाचार्य हर सीढ़ीपर एक देवता देखते हैं — वरुण, सोम, रुद्र, सरस्वती, वायु — और सबके ऊपर भगवान् विष्णु। अगला मन्त्र इसी आठवें सारको सबसे ऊँचे स्थानके योग्य कहता है; शंकराचार्यके अनुसार इसलिये कि उसकी उपासना परमात्माके समान होनी है।",
+    "en": "“Essence” is the best of a thing, like the juice of a fruit. One after another the text names the essence of each; for the first link Śaṅkara takes the word to mean support as well, since all beings rest on the earth. The order runs: earth, water, plants, man, speech, verse, chant, and last of all Om. Śaṅkara shows how the links hold: earth is woven through with water, plants are made from water, the body from food, and of all that man has, speech is the richest. So the mind travels from the solid world down to a single sound, and finds the whole world gathered there. Madhva sees a deity on each step — Varuṇa, Soma, Rudra, Sarasvatī, Vāyu — with Lord Viṣṇu above them all. The next verse calls this eighth essence worthy of the highest place; that is, says Śaṅkara, because it is to be worshipped as the Supreme Self is.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the earth is woven in water; plants are a transformation of water, man of food; of man's parts speech is the most essential",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 1.1.2 (bhashya/chandogya-upanishad.txt, ## 1.1.2)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: the udgītha is worthy of the place of the Supreme Self because it is to be worshipped like the Supreme Self; it is the eighth, counting from earth",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 1.1.3 (bhashya/chandogya-upanishad.txt, ## 1.1.3)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: the steps are deities in rising order: Earth, Varuṇa, Soma, Rudra, Sarasvatī (speech and ṛk), Vāyu (sāman), and highest of all Viṣṇu",
+      "type": "commentary",
+      "source": "Madhva's Chāndogya-bhāṣya on 1.1 (bhashya/chandogya-upanishad.txt, ## 1.1.1, Setutila edition)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: rasa, said of the earth, means the recourse and support of all moving and unmoving beings",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 1.1.2 (bhashya/chandogya-upanishad.txt, ## 1.1.2)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.1.5": [
+   {
+    "hi": "मन्त्र और गान बाहरकी चीज लगते हैं। उपनिषद् उन्हें घर ले आती है: मन्त्र तुम्हारी वाणी है और गान तुम्हारी साँस। बिना साँसके शब्द नहीं उठता, और बिना शब्दके साँसमें अर्थ नहीं आता; इसलिये दोनों एक जोड़ा हैं। शंकराचार्य कहते हैं कि सारी ऋचाएँ वाणीसे और सारे साम प्राणसे निकलते हैं। इन दोको थाम लिया तो सब मन्त्र, उनसे होनेवाले सब कर्म और उनके सब फल हाथमें आ गये।",
+    "en": "Verse and chant seem to be things outside us. The Upaniṣad brings them home: the verse is your speech, the chant is your breath. No word rises without breath, and breath carries no meaning without a word, so the two are a pair. All verses, says Śaṅkara, come from speech, and all chants from prāṇa. Take hold of these two, and every verse, every rite done with them and everything those rites can bring is already within reach.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: speech and prāṇa are the sources of ṛk and sāman; taking them includes all ṛks and sāmans, all the rites done with them, and so all desires",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 1.1.5 (bhashya/chandogya-upanishad.txt, ## 1.1.5)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.1.6": [
+   {
+    "hi": "वाणी और साँस ॐमें आकर मिलते हैं। शंकराचार्यके अनुसार कारण सीधा है: ॐ शब्द है, इसलिये वाणीका है, और साँससे ही बोला जाता है। फिर मन्त्र स्त्री और पुरुषके मिलनका उदाहरण देता है, बिना झिझक: जैसे वे एक-दूसरेकी चाह पूरी करते हैं, वैसे ही यह मिलन भी अपूर्ण नहीं रहता। इसलिये ॐको ऐसे अक्षरके रूपमें देखा जाता है जिसमें हर चाह पूरी होती है। मध्वाचार्यके अनुसार वाणी और प्राण देव-दम्पती हैं, जो भगवान् विष्णुमें एक होते हैं।",
+    "en": "Speech and breath come together in Om. The reason, for Śaṅkara, is simple: Om is a word and so belongs to speech, and it is breath that sounds it. The verse then compares them to a man and a woman in union, without any shyness: as those two fulfil each other's longing, nothing is left wanting in this joining either. So Om is seen as the syllable in which every desire reaches its fulfilment. For Madhva, Speech and Prāṇa are a divine couple, and they are united in Lord Viṣṇu.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: Om is made of speech and is produced by prāṇa, and so the pair is joined in it; the example is man and woman, who give each other their desire",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 1.1.6 (bhashya/chandogya-upanishad.txt, ## 1.1.6)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: Vāk and Prāṇa, husband and wife, are united in Janārdana",
+      "type": "commentary",
+      "source": "Madhva's Chāndogya-bhāṣya on 1.1 (bhashya/chandogya-upanishad.txt, ## 1.1.1, Setutila edition)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.1.7": [
+   {
+    "hi": "इस अध्यायमें ऐसे फल बार-बार आयेंगे, इसलिये उनका नियम यहीं समझ लें। शंकराचार्य वेदका वचन देते हैं: मनुष्य जिसकी जैसी उपासना करता है, वैसा ही हो जाता है। जो ॐको सब चाहोंकी पूर्तिके रूपमें देखता रहा, वह स्वयं दूसरोंकी चाह पूरी करनेवाला बनता है। यहाँ फल भी अपने लिये नहीं: गानेवाला पुरोहित यह सब यजमानके लिये पाता है।",
+    "en": "Results like this will be named again and again in this chapter, so the rule behind them is worth knowing at the start. Śaṅkara quotes the Veda: as one meditates on it, so one becomes. Whoever has kept seeing Om as the fulfilment of all desires becomes, in turn, one who fulfils the desires of others. Nor is the gain for himself: the singing priest wins it for the one who has the sacrifice performed.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: he becomes a fulfiller of the sacrificer's desires, for scripture says “as one meditates on him, that one becomes”",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 1.1.7 (bhashya/chandogya-upanishad.txt, ## 1.1.7)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.1.8": [
+   {
+    "hi": "किसीको “हाँ” कहना छोटी बात लगती है। पर हाँ वही कह सकता है जिसके पास देनेको कुछ हो। शंकराचार्य यही बताते हैं: धनी धनके लिये और विद्वान् ज्ञानके लिये ॐ कहकर स्वीकृति देता है, इसलिये इस अक्षरमें भरपूरपन है। जो ॐको इस भरी हुई “हाँ”के रूपमें सुनता है, उसका मन मनाहीसे देनेकी ओर मुड़ता है। मध्वाचार्यके अनुसार लोग ॐ कहते समय असलमें यही कहते हैं कि भगवान् केशव तुम्हारी बात पूरी करें, चाहे वे इसे अपनी स्वीकृति समझें।",
+    "en": "Saying “yes” to someone looks like a small thing. Yet only a person who has something to give can say it. This is Śaṅkara's point: a rich man agrees to give wealth, and a learned man knowledge, with the word Om, and so there is plenty in the syllable. To hear Om as this full “yes” turns the mind from refusing to giving. For Madhva, people who say Om are really saying, “May Keśava himself bring about what you ask”, even when they take it for their own consent.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: whatever knowledge or wealth a learned or wealthy person assents to, he says Om; assent has prosperity as its root, for it is the prosperous who give assent",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 1.1.8 (bhashya/chandogya-upanishad.txt, ## 1.1.8)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: Om in assent was first used with the thought “may Lord Keśava do what you have said”; the ignorant take it as their own consent",
+      "type": "commentary",
+      "source": "Madhva's Chāndogya-bhāṣya on 1.1 (bhashya/chandogya-upanishad.txt, ## 1.1.1, Setutila edition)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.1.9": [
+   {
+    "hi": "सोमयज्ञमें एक पुरोहित देवताओंको पुकार दिलाता है, दूसरा मन्त्र पढ़ता है, तीसरा गाता है। काम तीन हैं, पर तीनों ॐसे ही मुँह खोलते हैं। उपनिषद् इस रोजकी बातको नयी आँखसे दिखाती है: पूरा यज्ञ इसी अक्षरकी पूजा है। शंकराचार्यके अनुसार ॐ परमात्माका प्रतीक है, इसलिये वह पूजा उन्हींतक पहुँचती है; वे गीताका वचन भी देते हैं कि मनुष्य अपने कर्मसे ईश्वरकी पूजा करके सिद्धि पाता है।",
+    "en": "At the soma sacrifice one priest has the call to the gods given, a second recites, a third sings. The tasks are three, yet each of them opens with Om. The Upaniṣad lets us see this everyday fact afresh: the whole sacrifice is the worship of this one syllable. Om stands for the Supreme Self, says Śaṅkara, and so the worship reaches him; he cites the Gītā's words that one finds perfection by worshipping the Lord through one's own work.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the rite is the soma sacrifice; it is for the worship of this syllable, and since that is the symbol of the Supreme Self the worship is his",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 1.1.9 (bhashya/chandogya-upanishad.txt, ## 1.1.9)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "By worshipping him with one's own work a person finds perfection; Śaṅkara quotes this line on Chāndogya 1.1.9",
+      "type": "scripture",
+      "source": "bhagavad-gita 18.46",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.1.10": [
+   {
+    "hi": "एक ही काम दो लोग करते हैं; एक जानकर, दूसरा बिना जाने। क्या अन्तर पड़ा? शंकराचार्य पहले शंका रखते हैं: हरड़ तो उसका गुण जाननेवाले और न जाननेवाले, दोनोंपर एक-सा असर करती है। फिर उत्तर देते हैं: वही माणिक जौहरी बेचे और वनमें रहनेवाला बेचे, तो दाम एक-से नहीं मिलते। जानकर, श्रद्धासे और एकाग्र होकर किया हुआ कर्म अधिक बल रखता है। पर वे यह भी दिखाते हैं कि बिना जाने किया हुआ कर्म व्यर्थ नहीं कहा गया। मध्वाचार्य यहाँ रेखा गहरी खींचते हैं: मुक्ति जाननेवालेको ही मिलती है।",
+    "en": "Two people do the same work, one with understanding and one without. Does it make a difference? Śaṅkara first lets the doubt speak: a medicinal fruit acts alike on those who know its properties and those who do not. Then he answers: let a jeweller and a man of the forest each sell the same ruby, and they will not come home with the same price. Work done with knowledge, trust and a gathered mind has more power in it. He adds that work done without knowing is not called worthless. Madhva draws the line more sharply: liberation comes only to the one who knows.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the objection is that harītakī acts alike on those who know its qualities and those who do not; the answer is the merchant and the forest man (śabara) selling a ruby",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 1.1.10 (bhashya/chandogya-upanishad.txt, ## 1.1.10)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: since the work of the knower is called more powerful, the work of one who does not know has power too",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 1.1.10 (bhashya/chandogya-upanishad.txt, ## 1.1.10)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: both the knower and the ignorant act; liberation is the knower's, not the ignorant one's",
+      "type": "commentary",
+      "source": "Madhva's Chāndogya-bhāṣya on 1.1 (bhashya/chandogya-upanishad.txt, ## 1.1.1, Setutila edition)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.2.1": [
+   {
+    "hi": "देवता और असुर एक ही पिताकी सन्तान हैं; झगड़ा घरका है। शंकराचार्यके अनुसार वह घर हम स्वयं हैं। प्रजापति यहाँ मनुष्य है, और उसकी इन्द्रियोंके दो स्वभाव उसकी सन्तान जैसे हैं: एक समझके उजालेमें चलता है, दूसरा अँधेरी चाहके पीछे। दोनों एक-दूसरेको दबाना चाहते हैं, और यह लड़ाई हर शरीरमें अनादि कालसे चल रही है। देवता हथियार नहीं, गान उठाते हैं। अब प्रश्न है कि गान किसके सहारे हो, जिसे बुराई छू न सके? आगेके मन्त्र यही खोज हैं।",
+    "en": "Gods and demons are children of one father; the quarrel is within the family. For Śaṅkara that family is ourselves. Prajāpati here is the human being, and the two leanings of our senses are like his children: one moves in the light of understanding, the other runs after dark craving. Each tries to put the other down, and the fight has gone on in every body from time without beginning. What the gods take up is a song, not a weapon. The question now is on whom the song can rest, so that evil cannot touch it. The verses ahead are that search.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the battle of gods and demons goes on in every living being, body by body, from beginningless time; Prajāpati is the human being fit for action and knowledge, and the two kinds of sense-activity are like his offspring",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 1.2.1 (bhashya/chandogya-upanishad.txt, ## 1.2.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The search ends at the chief prāṇa, which the demons cannot pierce",
+      "type": "scripture",
+      "source": "chandogya-upanishad 1.2.7",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.2.2": [
+   {
+    "hi": "यहाँसे पाँच मन्त्र एक ही जाँच दोहराते हैं: घ्राण, वाणी, आँख, कान, मन। हर एक भीतरका “देवता” है, और हर एक बिंध जाता है। कैसे? शंकराचार्य घ्राणके बारेमें कहते हैं कि वह अच्छी गन्धसे चिपक गया और उसे पानेका अभिमान करने लगा; इसी लगाव और अभिमानसे विवेक दब गया और बुराईको द्वार मिल गया। इसीलिये जिस मुँहसे सच निकलता है, उसीसे झूठ भी; जो मन भला सोचता है, वही बुरा भी। मन्त्र इन्द्रियोंकी निन्दा नहीं करता। वह बस दिखाता है कि जो अपने लिये कुछ चुनता है, वह पूरा भरोसेका सहारा नहीं हो सकता।",
+    "en": "From here five verses repeat a single test: smell, speech, eye, ear, mind. Each is a “god” within us, and each is pierced. How does it happen? Śaṅkara says of smell that it clung to pleasant scents and was proud of catching them; by that attachment and pride its judgement was overpowered, and evil found a way in. So the mouth that tells the truth also tells lies, and the mind that thinks well also thinks ill. The verses do not condemn the senses. They only show that whatever picks and chooses for itself cannot be a support to trust completely.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the prāṇa in the nose was overpowered by attachment to and pride in grasping pleasant smells, and so was touched by evil",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 1.2.2 (bhashya/chandogya-upanishad.txt, ## 1.2.2)",
+      "check": "corrected",
+      "was": "the commentary said that smell took the scents “as its own”; Śaṅkara speaks of attachment and pride (abhimāna) in grasping them"
+     },
+     {
+      "fact": "Śaṅkara: speech, eye, ear and mind are examined in turn and set aside as pierced by evil, so that the purity of the chief prāṇa may be felt",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 1.2.6 (bhashya/chandogya-upanishad.txt, ## 1.2.6)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: the senses are self-nourishing because of their attachment to what is pleasant",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 1.2.9 (bhashya/chandogya-upanishad.txt, ## 1.2.9)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.2.7": [
+   {
+    "hi": "मुख्य प्राण वह जीवन-शक्ति है जो सोते-जागते चलती रहती है। असुर उससे भी टकराये, और इस बार वे ही बिखर गये। शंकराचार्य कहते हैं कि प्राणका कुछ बिगाड़ना तो दूर, बिगाड़नेके विचारसे ही वे नष्ट हुए, जैसे चट्टान तोड़नेको फेंका गया मिट्टीका ढेला। चट्टान लड़ती नहीं; बस उसमें घुसनेकी जगह नहीं है। प्राणमें अपना कोई स्वार्थ नहीं, इसलिये बुराईको पकड़नेके लिये कुछ नहीं मिलता। अगला मन्त्र यही दृढ़ता प्राणके जाननेवालेको देता है: जो उसका बुरा चाहता है, वह आप ही टूटता है। मध्वाचार्यके अनुसार प्राण वायुदेव हैं, भगवान् विष्णुकी सबसे प्रिय प्रतिमा।",
+    "en": "The chief prāṇa is the life in us that keeps moving whether we sleep or wake. The demons ran at it too, and this time it was they who fell to pieces. They could do it no harm at all, says Śaṅkara; the mere intention undid them, like a lump of earth thrown to break a rock. The rock does not fight. It simply has no opening. Prāṇa wants nothing for itself, and so evil finds nothing to hold. The next verse gives the same firmness to the one who knows prāṇa: whoever wishes him harm breaks himself. For Madhva, prāṇa is the god Vāyu, the image dearest to Lord Viṣṇu.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the demons were destroyed by their intention alone, without doing anything to prāṇa, like a clod thrown at a rock to break it",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 1.2.7 (bhashya/chandogya-upanishad.txt, ## 1.2.7)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: the knower of prāṇa, having become prāṇa, is like the rock, not to be assailed",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 1.2.8 (bhashya/chandogya-upanishad.txt, ## 1.2.8)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: the chief prāṇa is not self-nourishing as the senses are, but is for the sake of all",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 1.2.9 (bhashya/chandogya-upanishad.txt, ## 1.2.9)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: Vāyu is the special image of Viṣṇu called udgītha; the demons, reaching prāṇa, Viṣṇu's dearest image, were shattered like a clod on a rock",
+      "type": "commentary",
+      "source": "Madhva's Chāndogya-bhāṣya on 1.2 (bhashya/chandogya-upanishad.txt, ## 1.2.1, Setutila edition)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.2.9": [
+   {
+    "hi": "प्राण न सुगन्ध चुनता है, न दुर्गन्धसे भागता है। खाना-पीना उसीसे होता है, पर वह उसे अपने पास नहीं रखता; उसीसे आँख, कान और मन, सब पलते हैं। शंकराचार्य इसीको उसकी निर्मलताका कारण बताते हैं: इन्द्रियाँ अपना पेट भरती हैं, प्राण सबका। उसके रुकते ही बाकी सब चल देते हैं; मरते समय मुँहका खुल जाना वे उसी अन्तिम भूखका चिह्न मानते हैं। जिसपर हमारा जीवन टिका है, वह चुपचाप सबको देता है।",
+    "en": "Prāṇa neither picks out the fragrant nor flees the foul. Through it we eat and drink, yet it keeps nothing back; eye, ear and mind all live on what it takes in. This, for Śaṅkara, is why it is pure: the senses feed themselves, prāṇa feeds everyone. When it stops, the rest depart, and he takes the open mouth of the dying as the sign of that last hunger. What our life rests on is something that quietly gives to all.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the senses nourish themselves, the chief prāṇa nourishes all and so is pure; the opening of the mouth at death is the sign of its wish for food",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 1.2.9 (bhashya/chandogya-upanishad.txt, ## 1.2.9)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.2.10": [
+   {
+    "hi": "तीन प्राचीन ऋषियोंके नाम, इस मन्त्र और अगले दोमें, प्राणके ही नाम बन जाते हैं: अंगोंका रस, वाणीका स्वामी, मुखसे निकलनेवाला। यह शब्दोंका खेल भर नहीं। शंकराचार्यके अनुसार इन ऋषियोंने प्राणकी उपासना उसे अपना आत्मा मानकर की, इसलिये उनमें और प्राणमें भेद नहीं रहा। साधकको भी यही करना है: प्राणको बाहरकी वस्तु नहीं, अपना ही स्वरूप जानकर ध्यान करे।",
+    "en": "In this verse and the next two, the names of three ancient sages turn into names of prāṇa itself: the sap of the limbs, the lord of speech, the one that comes out of the mouth. It is more than a play on words. These sages, says Śaṅkara, meditated on prāṇa as their own self, until no difference was left between them and it. The one who meditates now is to do the same: to hold prāṇa in thought as what he himself is, and not as some object outside.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the sage Aṅgiras, being prāṇa itself, meditated on himself as prāṇa, the udgītha; scripture identifies the sages with prāṇa to teach non-difference",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 1.2.10 (bhashya/chandogya-upanishad.txt, ## 1.2.10)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: another meditator too should meditate on his own self as prāṇa with the qualities of Āṅgirasa and the others",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 1.2.12 (bhashya/chandogya-upanishad.txt, ## 1.2.12)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.2.13": [
+   {
+    "hi": "पुराने ऋषियोंके बाद एक ऐसे गानेवालेका नाम आता है जिसने यही विद्या काममें लगायी। बक दाल्भ्य नैमिषारण्यके यज्ञमें उद्गाता बने। शंकराचार्यके अनुसार दूसरोंकी कामनाएँ वे इसी प्राण-ज्ञानके बलसे पूरी कराते थे। यही बक आगे कुत्तोंके उद्गीथमें फिर मिलेंगे।",
+    "en": "After the sages of old comes the name of a singer who put this knowledge to use. Baka Dālbhya became the chanting priest at a sacrifice in the Naimiṣa forest. It was by the strength of knowing prāṇa, says Śaṅkara, that he won for others what they wished. We shall meet the same Baka again in the udgītha of the dogs.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: Baka, having known prāṇa, became the udgātṛ of those of Naimiṣa and by the power of that knowledge sang their desires to them",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 1.2.13 (bhashya/chandogya-upanishad.txt, ## 1.2.13)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Baka Dālbhya is named in the passage on the udgītha of the dogs",
+      "type": "scripture",
+      "source": "chandogya-upanishad 1.12.1",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.2.14": [
+   {
+    "hi": "प्राणवाला ध्यान यहाँ पूरा होता है। “अध्यात्म” का अर्थ है अपने शरीर और प्राणके भीतर देखना; आगे यही उद्गीथ बाहर, सूर्यमें देखा जायगा। शंकराचार्य दो फल अलग करते हैं: दूसरोंके लिये कामनाएँ पाना इसी जीवनका फल है; गहरा फल यह है कि साधक स्वयं प्राणरूप हो जाता है।",
+    "en": "The meditation on prāṇa closes here. “With regard to oneself” means looking within one's own body and breath; next the same udgītha will be seen outside, in the sun. Śaṅkara separates two results. Winning desires for others is the one seen in this life; the deeper one is that the meditator himself comes to be of the nature of prāṇa.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: winning desires by song is the seen result; the unseen one is becoming prāṇa itself; this is the meditation with regard to oneself, and the one on the deities follows",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 1.2.14 (bhashya/chandogya-upanishad.txt, ## 1.2.14)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.3.1": [
+   {
+    "hi": "अब आँख भीतरसे बाहर जाती है। रोज उगनेवाला सूर्य गाता हुआ दीखे: यही अभ्यास है। शंकराचार्य समझाते हैं कि उद्गाता अन्नके लिये गाता है, और सूर्य भी उगकर सबके लिये अन्न पकाता है; इसलिये उसका उगना ही गान है। वह रातका अँधेरा और उससे जुड़ा डर हटाता है। फलको वे भीतर मोड़ते हैं: जाननेवालेका जन्म-मरणका डर मिटता है, और उस डरकी जड़, अज्ञानका अँधेरा भी। मध्वाचार्यके अनुसार सूर्यमें रहकर वायुदेव भगवान् विष्णुका गान करते हैं।",
+    "en": "Now the gaze turns from within to without. The practice is to see the sun, which rises every day, as singing. The chanting priest sings for food, explains Śaṅkara, and the sun by rising ripens food for all; so its rising is itself a song. It clears away the night and the fear that belongs to night. He turns the result inward: the one who knows this is freed from the fear of birth and death, and from its root, the darkness of not knowing. For Madhva, it is Vāyu dwelling in the sun who sings of Lord Viṣṇu.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the sun rises for the growing of food for creatures, so it sings as the udgātṛ does for food; the knower destroys the fear that is birth and death, and the darkness that is ignorance, its cause",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 1.3.1 (bhashya/chandogya-upanishad.txt, ## 1.3.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: it is prāṇa (Vāyu) in the sun's orb who shines and, rising, sings of Janārdana for all creatures",
+      "type": "commentary",
+      "source": "Madhva's Chāndogya-bhāṣya on 1.3 (bhashya/chandogya-upanishad.txt, ## 1.3.1, Setutila edition)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.3.2": [
+   {
+    "hi": "छातीकी साँस और आकाशका सूर्य: एक इतना पास, दूसरा इतना दूर। मन्त्र दोनोंमें एक ही बात दिखाता है, गरमी और चाल। जीवित शरीर गरम है, सूर्य भी। शंकराचार्य एक अन्तर भी बताते हैं: सूर्य डूबकर अगले दिन लौट आता है, मरे हुएकी साँस नहीं लौटती। फिर भी वे कहते हैं कि दोनों केवल स्थानमें अलग हैं, तत्त्वमें नहीं। जो इसे देखना सीख ले, उसके लिये भीतर और बाहरकी दीवार पतली हो जाती है।",
+    "en": "The breath in the chest and the sun in the sky: the one so near, the other so far. The verse finds the same two things in both, warmth and movement. A living body is warm, and so is the sun. Śaṅkara notes a difference too: the sun sets and is back the next day, while the breath of the dead does not return. Still, he says, they differ only in place and not in what they are. For someone who learns to see this, the wall between inside and outside grows thin.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: prāṇa and the sun are alike in warmth and in name; prāṇa goes and does not come back to the dead, the sun sets and returns day after day",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 1.3.2 (bhashya/chandogya-upanishad.txt, ## 1.3.2)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: though they seem different because of their places, they are not different in reality",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya leading into Chāndogya 1.3.2 (bhashya/chandogya-upanishad.txt, ## 1.3.1, last lines)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.3.3": [
+   {
+    "hi": "बोलते समय अपनी साँसपर ध्यान दें: न वह पूरी बाहर जा रही होती है, न भीतर आ रही। उसी थमे हुए सन्धिस्थलको यहाँ व्यान कहा है। अगले दो मन्त्र इसे आगे ले जाते हैं: मन्त्र पढ़ना, गाना, लकड़ी रगड़कर आग निकालना, दौड़ना, कड़ा धनुष खींचना, हर बलका काम इसी थामी हुई साँसमें होता है। शंकराचार्यके अनुसार इसीलिये व्यान बाकी वृत्तियोंसे बढ़कर है, और उसकी उपासनासे कर्ममें बल आता है। मन भी यही सीखता है: शक्ति हड़बड़ीमें नहीं, ठहरावमें है। मध्वाचार्यके अनुसार व्यान श्रेष्ठ वायु हैं, और उनमें भगवान् विष्णुका ध्यान करना है।",
+    "en": "Notice your breath as you speak: it is neither going fully out nor coming in. That held meeting-place is what is called vyāna here. The next two verses carry it further: reciting, singing, drawing fire from wood, running a race, bending a stiff bow, all work that needs strength is done in this held breath. For this reason, says Śaṅkara, vyāna stands above the other movements of breath, and meditating on it gives force to one's work. The mind learns something too: strength lies in steadiness, not in haste. For Madhva, vyāna is the best form of Vāyu, and Lord Viṣṇu is to be meditated on within him.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: vyāna is the movement between prāṇa and apāna, the cause of acts that need strength; speech is its work",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 1.3.3 (bhashya/chandogya-upanishad.txt, ## 1.3.3)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: vyāna is better than the movements of prāṇa and the rest; the result of the meditation is that the rite becomes more powerful",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 1.3.5 (bhashya/chandogya-upanishad.txt, ## 1.3.5)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: vyāna is Vāyu, the best of them; one should meditate on Hari, named udgītha, in him",
+      "type": "commentary",
+      "source": "Madhva's Chāndogya-bhāṣya on 1.3 (bhashya/chandogya-upanishad.txt, ## 1.3.1, Setutila edition)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.3.6": [
+   {
+    "hi": "अब पूरा गान नहीं, उसके नामके तीन अक्षर लिये जाते हैं। उद्, यानी उठना: प्राण हो तो शरीर उठता है, न हो तो गिर जाता है। गी, यानी वाणी। थ, यानी टिकना: सब कुछ अन्नपर टिका है। ये शब्दकी असली व्युत्पत्ति बतानेके लिये नहीं हैं; मनको सहारा देनेके लिये हैं। गाते समय हर अक्षरके साथ याद आता है कि जीवन किसपर खड़ा है: साँस, वाणी और भोजन।",
+    "en": "This time it is not the whole chant but the three syllables of its name. Ud is rising: with prāṇa the body stands up, without it the body sinks. Gī is speech. Tha is standing firm: all that lives stands on food. These are not meant as the real history of the word; they are supports for the mind. With each syllable the singer remembers what life stands on: breath, speech and food.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the syllables of the name udgītha are to be meditated on; ud is prāṇa, for all rise by it and sink without it; gī is speech; tha is food, on which all stands",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 1.3.6 (bhashya/chandogya-upanishad.txt, ## 1.3.6)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.3.7": [
+   {
+    "hi": "वही तीन अक्षर अब फैलते जाते हैं: द्युलोक, अन्तरिक्ष और पृथ्वी; सूर्य, वायु और अग्नि; तीनों वेद। शंकराचार्य मेल दिखाते हैं: जो ऊँचा है वह उद् है, जिसपर दूसरे टिके हैं वह थ है। एक छोटे-से नाममें सारा जगत् समा गया। फल गायकी उपमामें है: वाणी स्वयं अपना दूध दुहकर देती है। शंकराचार्यके अनुसार वह दूध वही फल है जो वेदके शब्दोंसे मिलता है। शब्दका अर्थ जाननेवालेको वाणी खाली नहीं लौटाती।",
+    "en": "The same three syllables now spread outward: heaven, mid-region and earth; sun, wind and fire; the three Vedas. Śaṅkara points out the likeness: what is high is ud, and what others rest on is tha. One small word has come to hold the world. The result is told through the image of a cow: speech milks herself and gives. That milk, for Śaṅkara, is the fruit to be had from the words of the Vedas. Those who know what their words mean are not sent away by speech with empty hands.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: heaven is ud because it is high, earth is tha because beings stand on it, the Ṛgveda is tha because the sāman rests on the ṛk; the milk of speech is the fruit to be won by the words of the Vedas, which speech itself yields",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 1.3.7 (bhashya/chandogya-upanishad.txt, ## 1.3.7)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.3.8": [
+   {
+    "hi": "गानेसे पहले गानेवाला क्या सोचे? यहाँसे 1.3.12तक एक क्रम दिया गया है: कौन-सा साम गाऊँगा, वह किस ऋचापर है, किस ऋषिका है, किस देवताके लिये है, छन्द कौन-सा है, स्तुतिका क्रम क्या है, और किस दिशाकी स्तुति करनी है। आज भी जो आदतसे प्रार्थना बोलता है, वह इनमेंसे कितना जानता है? शब्द चलते रहते हैं और मन कहीं और रहता है। यह सूची मनको एक-एक कदम करके उस गीतके पास ले आती है जिसे वह गाने जा रहा है।",
+    "en": "What should a singer think of before he sings? From here to 1.3.12 an order is given: which chant it is, which verse carries it, which sage it came from, which deity it praises, in what metre, in what order of hymns, and which direction is to be praised. How much of this does anyone know who says a prayer from habit? The words go on while the mind is somewhere else. Step by step, this list brings the mind up to the song it is about to sing.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: these are the things to be approached, that is, meditated on, so that wishes are fulfilled: the sāman he is to sing, with its origin and so on",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 1.3.8 (bhashya/chandogya-upanishad.txt, ## 1.3.8)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The order: sāman, ṛk, sage, deity, metre, stoma, the direction to be praised, and last oneself",
+      "type": "scripture",
+      "source": "chandogya-upanishad 1.3.8–1.3.12",
+      "check": "corrected",
+      "was": "the commentary had the singer “facing” a direction; 1.3.11 speaks of the direction he is about to praise"
+     }
+    ]
+   }
+  ],
+  "1.3.12": [
+   {
+    "hi": "सूचीका अन्तिम नाम गानेवालेका अपना है। साम, ऋषि और देवताको याद करनेके बाद वह अपने पास लौटता है: मैं कौन हूँ, और सचमुच क्या चाहता हूँ? शंकराचार्यके अनुसार वह अपने गोत्र और नामके साथ अपना स्मरण करे, और स्वर तथा व्यंजनमें कोई चूक न होने दे। मध्वाचार्य “आत्मा”का अर्थ परमात्मा करते हैं: अन्तमें सबसे ऊपर उन्हींके पास पहुँचना है। बिखरी हुई चाह और बिखरा हुआ गान कहीं नहीं पहुँचते; दोनों एक हों, तभी प्रार्थना पूरी होती है।",
+    "en": "The last name on the list is the singer's own. Having called to mind the chant, its sage and its deity, he comes back to himself: who am I, and what do I really want? Śaṅkara has him recall himself with his family and name, and make no slip in vowel or consonant. Madhva takes “self” as the Supreme Self: it is to him, above all the rest, that one comes at the end. A scattered wish and a scattered song arrive nowhere; when the two are one, the prayer is whole.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the udgātṛ recalls himself by his lineage and name after the sāman and the rest, and praises without carelessness in vowels, sibilants and consonants",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 1.3.12 (bhashya/chandogya-upanishad.txt, ## 1.3.12)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: “ātman” here is the Supreme Self, approached at the end as the highest of all",
+      "type": "commentary",
+      "source": "Madhva's Chāndogya-bhāṣya on 1.3 (bhashya/chandogya-upanishad.txt, ## 1.3.1, Setutila edition)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.4.1": [
+   {
+    "hi": "यही वाक्य इस उपनिषद्‌का पहला वाक्य था। बीचमें ध्यान नामके अक्षरोंकी ओर चला गया था, इसलिये, शंकराचार्य कहते हैं, उसे फिर ॐपर लाया जाता है। अब ॐका एक नया गुण सामने आयेगा: वह मृत्युसे परे और निर्भय है।",
+    "en": "This sentence was also the first of the Upaniṣad. In between, the meditation had moved to the syllables of a name, and so, says Śaṅkara, it is brought back to Om. Now a new side of Om will come forward: it is beyond death and without fear.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the syllable is taken up again because the meditation on the syllables of “udgītha” had come between; it is now to be meditated on as immortal and fearless",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 1.4.1 (bhashya/chandogya-upanishad.txt, ## 1.4.1)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.4.2": [
+   {
+    "hi": "देवता भी मृत्युसे डरते हैं, और वही करते हैं जो हम करते हैं: कोई ओट ढूँढ़ते हैं। उनकी ओट थी वेदके कर्म। उन्होंने छन्दोंको कपड़ेकी तरह ओढ़ लिया; मन्त्र “छन्द” शब्दको “ढकने”से जोड़ता है। शंकराचार्यके अनुसार उन्होंने सोचा था कि कर्ममें लगे रहना उन्हें मृत्युसे बचा लेगा। काम, नियम, पूजा, नाम: इनमें छिपकर मनुष्य भी कुछ देर भूल जाता है कि उसे मरना है। क्या यह ओट काफी है? उत्तर अगले मन्त्रमें है।",
+    "en": "Even gods fear death, and they do what we do: look for something to hide behind. Their shelter was the rites of the Veda. They wrapped themselves in the metres as in a garment; the verse links the word chandas, metre, with “covering”. They thought, says Śaṅkara, that being busy with ritual would save them from death. People too hide in work, rules, worship or a good name, and for a while forget that they must die. Is such a cover enough? The next verse answers.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the gods began the Vedic rites thinking them a protection from death, and covered themselves with mantras in recitation and offerings; from that covering the metres are called chandas",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 1.4.2 (bhashya/chandogya-upanishad.txt, ## 1.4.2)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.4.3": [
+   {
+    "hi": "मछली समझती है कि पानीने उसे छिपा लिया। मछुआरेकी आँखसे देखें तो वह साफ दीखती है। वैसे ही मृत्युने देवताओंको कर्मके भीतर देख लिया। शंकराचार्य कारण बताते हैं: कर्मका फल चुक जाता है, और जहाँ चुकना है वहाँ मृत्युका हाथ पहुँचता है। पर कर्म व्यर्थ नहीं गया; उसीसे उनका मन इतना शुद्ध हुआ कि वे यह बात समझ सके। तब वे ऊपर उठे और स्वरमें, यानी ॐमें, चले गये। मध्वाचार्यके अनुसार यह स्वर भगवान् विष्णु हैं, जिनकी ॐ नामसे उपासना करके देवता मुक्त हुए।",
+    "en": "A fish supposes that the water hides it. To the fisherman's eye it is in plain sight. In the same way Death saw the gods inside their rites. Śaṅkara gives the reason: what work earns is used up, and wherever something can run out, Death can reach. Yet the rites were not wasted; by them the minds of the gods had become clear enough to understand this. Then they rose above and went into the svara, the sound Om. For Madhva, that svara is Lord Viṣṇu, and it was by worshipping him under the name Om that the gods were freed.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: Death saw the gods intent on rites as a fisherman sees a fish in shallow water, to be caught through the exhausting of the fruit of work",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 1.4.3 (bhashya/chandogya-upanishad.txt, ## 1.4.3)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: purified by the Vedic rites the gods understood Death's intention, gave up hope of safety in rites and became devoted to meditation on Om",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 1.4.3 (bhashya/chandogya-upanishad.txt, ## 1.4.3)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: svara is Viṣṇu; the gods worshipped Viṣṇu as Om and obtained the immortality called liberation",
+      "type": "commentary",
+      "source": "Madhva's Chāndogya-bhāṣya on 1.4 (bhashya/chandogya-upanishad.txt, ## 1.4.1, Setutila edition)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.4.4": [
+   {
+    "hi": "हर मन्त्र पूरा होता है, पर उसके साथ उठा ॐ देरतक खिंचता है। शब्द बीत जाते हैं, स्वर ठहरता है। उपनिषद् इसी सुनी हुई बातको द्वार बनाती है: मन शब्दोंसे उस ध्वनिपर आये जिसमें शब्द उठते हैं। उसी स्वरको मन्त्र अमृत और अभय कहता है। शंकराचार्यके अनुसार देवता जिसमें प्रविष्ट हुए, उसीके जैसे हो गये। यहाँ बाहरसे कोई कवच नहीं मिलता; डरनेवालेका ठिकाना ही बदल जाता है।",
+    "en": "Each verse comes to its end, but the Om sounded with it is drawn out long. Words pass; the note stays. The Upaniṣad makes a doorway of something everyone there had heard: let the mind move from the words to the sound in which they rise. That svara is what the verse calls immortal and fearless. The gods, says Śaṅkara, became like the very thing they entered. No armour is handed to them from outside; it is the place where the fearful one lives that has changed.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: having entered the immortal and fearless syllable the gods became immortal and fearless, according to its qualities",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 1.4.4 (bhashya/chandogya-upanishad.txt, ## 1.4.4)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "On mastering a ṛk, a sāman or a yajus one sounds Om with a long note; this syllable is the svara",
+      "type": "scripture",
+      "source": "chandogya-upanishad 1.4.4",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.4.5": [
+   {
+    "hi": "यह द्वार केवल देवताओंके लिये नहीं था; जो भी इस अक्षरको ऐसा जानकर इसकी उपासना करे, वह इसमें प्रवेश करता है। राजमहलमें जानेवालोंमें कोई राजाके पास बैठता है, कोई द्वारपर। शंकराचार्य कहते हैं कि यहाँ ऐसा कोई भेद नहीं: मनुष्यको वही अमरता मिलती है जो देवताओंको मिली, न रत्तीभर कम, न अधिक।",
+    "en": "The door was not for the gods alone; whoever knows this syllable so, and meditates on it, goes in. Of those who enter a king's palace, some sit near the king and some stay by the gate. Here, says Śaṅkara, there is no such difference: a human being receives the same immortality the gods received, neither less nor more.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: praise here means meditation; unlike those who enter a king's house, those who enter the supreme Brahman are not nearer or farther; the immortality is neither less nor more than that of the gods",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 1.4.5 (bhashya/chandogya-upanishad.txt, ## 1.4.5)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.5.1": [
+   {
+    "hi": "ऋग्वेदवाले जिसे प्रणव कहते हैं, सामवेदवाले उसीको उद्गीथ। शंकराचार्य यही मेल दिखाते हैं: शब्द दो, अक्षर एक ॐ। फिर वही ॐ सूर्यमें सुना जाता है, मानो वह उसे गाता हुआ आकाश पार कर रहा हो। मध्वाचार्यके अनुसार सूर्यमें वायुदेव हैं, उनमें भगवान् विष्णु, और प्रणव तथा उद्गीथ उन्हींके नाम हैं। जो कल नामोंपर झगड़ता था, वह आज एक ही ध्वनि सुनना सीखता है।",
+    "en": "What the followers of the Ṛgveda call the praṇava, those of the Sāmaveda call the udgītha. Śaṅkara sets the two side by side: two words, one syllable, Om. Then this same Om is heard in the sun, as if it were crossing the sky and singing it. For Madhva, Vāyu is in the sun and Lord Viṣṇu in him, and praṇava and udgītha are names of Viṣṇu. A person who used to quarrel over names learns here to hear one sound.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the praṇava of the Ṛgvedins is what the Chāndogya calls udgītha; the sun moves as if uttering Om",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 1.5.1 (bhashya/chandogya-upanishad.txt, ## 1.5.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: Vāyu dwells in the sun, and Hari in him is the praṇava and the udgītha",
+      "type": "commentary",
+      "source": "Madhva's Chāndogya-bhāṣya on 1.5 (bhashya/chandogya-upanishad.txt, ## 1.5.1, Setutila edition)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.5.2": [
+   {
+    "hi": "एक पिता अपने पुत्रसे खुले मनसे कहता है: मैंने ध्यानमें सूर्य और उसकी किरणोंको एक ही माना, इसलिये मेरे तुम एक ही पुत्र हुए। तुम किरणोंको अलग-अलग और अनेक देखना। उस समय घरमें बहुत पुत्र होना बड़ा सौभाग्य माना जाता था; बातका भाव यह है कि ध्यान जैसा होगा, फल भी वैसा होगा। पिता अपनी पद्धति पुत्रपर नहीं थोपता; वह अपना अनुभव बताकर उससे आगे जानेको कहता है।",
+    "en": "A father speaks openly to his son: in my meditation I held the sun and its rays to be one, and so I have you, one son. See the rays as separate and many. In that age many sons were counted a great blessing to a house; the thought beneath is that the fruit takes the shape of the meditation. The father does not press his own way on his son. He tells him what he himself found, and asks him to go further.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: Kauṣītaki had meditated on the sun and its rays as not different, and so had one son; the son should meditate on the rays and the sun as different, and will have many",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 1.5.2 (bhashya/chandogya-upanishad.txt, ## 1.5.2)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.5.3": [
+   {
+    "hi": "सूर्य बाहर गाता है, भीतर प्राण। शंकराचार्य इसे यों समझाते हैं: प्राण चलता है तो मानो वाणी और दूसरी इन्द्रियोंसे “हाँ, चलो” कहता है, और वे अपने काममें लगती हैं। मरते हुएके पास बैठे लोग यह ॐ नहीं सुनते; वह स्वीकृति रुक चुकी होती है। अगले मन्त्रमें कौषीतकि वही सीख दोहराते हैं: प्राणको एक नहीं, वाणी आदि अनेक शक्तियोंके साथ देखो।",
+    "en": "Outside, the sun sings; inside, prāṇa. Śaṅkara explains it in this way: as prāṇa moves, it says to speech and the other powers, as it were, “Yes, go on”, and they set to work. People sitting beside the dying do not hear this Om; the consent has stopped. In the next verse Kauṣītaki repeats his advice: see prāṇa not as one alone but together with its many powers, speech and the rest.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: prāṇa moves as if giving assent with Om for the activity of speech and the rest; those near a dying person do not hear prāṇa's Om",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 1.5.3 (bhashya/chandogya-upanishad.txt, ## 1.5.3)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: one should see the udgītha as speech and the rest and the chief prāṇa, marked by difference, and so sing of it as many",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 1.5.4 (bhashya/chandogya-upanishad.txt, ## 1.5.4)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.5.5": [
+   {
+    "hi": "यज्ञमें कोई अकेला नहीं गाता। उद्गातासे चूक हो जाय तो होता, जो दूसरे वेदका पुरोहित है, अपने आसनसे उसे सँभाल लेता है; क्योंकि उसका प्रणव और उद्गाताका उद्गीथ एक ही ॐ है। शंकराचार्य वैद्यका उदाहरण देते हैं: जैसे दवा शरीरका बिगड़ा सन्तुलन ठीक करती है, वैसे ही ठीकसे किया हुआ होताका कर्म इस चोटको भर देता है। जो दोनोंको एक जानता है, वह दूसरेकी भूलपर हँसता नहीं, उसे सुधारता है।",
+    "en": "Nobody sings alone at a sacrifice. If the chanting priest slips, the hotṛ, a priest of another Veda, makes it good from his own seat; for his praṇava and the singer's udgītha are the same Om. Śaṅkara compares it to healing: as medicine sets right what is out of balance in the body, the hotṛ's work, rightly done, mends this hurt. Someone who knows the two to be one does not laugh at another's mistake. He repairs it.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the result of seeing praṇava and udgītha as one: from the hotṛ's work, rightly done, the flaw in the udgātṛ's singing is joined up again, as treatment levels an imbalance of the bodily humours",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 1.5.5 (bhashya/chandogya-upanishad.txt, ## 1.5.5)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.6.1": [
+   {
+    "hi": "साम कोई अलग शब्द नहीं; वह ऋचा ही है, जब उसे धुनमें गाया जाय। गान मन्त्रपर बैठता है, जैसे सवार घोड़ेपर। अब यही मेल संसारमें देखना है। पृथ्वी ऋचा है और उसपर जलती आग उसका गान; अगले मन्त्रोंमें यही जोड़ी अन्तरिक्ष और वायु, द्युलोक और सूर्य, तारे और चन्द्रमा बनती है। “साम” शब्द भी दो टुकड़ोंमें बँटता है, सा और अम, यानी दोनों मिलकर ही एक नाम हैं। शंकराचार्यके अनुसार सीख यह है कि ये जोड़े अलग दीखते हुए भी सदा जुड़े हैं। आँख सीखती है कि दुनिया बिखरी हुई वस्तुओंका ढेर नहीं, एक गाया जा रहा मन्त्र है। मध्वाचार्य इन जोड़ोंमें सरस्वती और वायुदेवको देखते हैं, और दोनोंके भीतर भगवान् विष्णुको।",
+    "en": "A sāman is not a separate set of words; it is a ṛk, a verse, when it is sung to a melody. The chant sits on the verse as a rider on a horse. This same joining is now to be seen in the world. The earth is the verse and the fire burning upon it is its song; in the next verses the pair becomes mid-region and wind, sky and sun, stars and moon. Even the word sāma is split into sā and ama, so that only the two together make the name. The point, for Śaṅkara, is that such pairs look separate and yet are always joined. The eye learns to see the world as one verse being sung, and not as a heap of scattered things. Madhva sees in each pair Sarasvatī and Vāyu, and Lord Viṣṇu within them both.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: fire rests upon the earth as the sāman on the ṛk; as ṛk and sāman are not wholly different, so earth and fire are always joined; sā and ama together make the one word sāma",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 1.6.1 (bhashya/chandogya-upanishad.txt, ## 1.6.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: the sāman rests in the ṛk",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 1.3.4 (bhashya/chandogya-upanishad.txt, ## 1.3.4)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: the ṛk in earth, sky, heaven and the white light is Sarasvatī; the sāman in fire, wind, sun and the dark is Vāyu; she is sā, he is ama, wife and husband; Viṣṇu is within both",
+      "type": "commentary",
+      "source": "Madhva's Chāndogya-bhāṣya on 1.6 (bhashya/chandogya-upanishad.txt, ## 1.6.1, Setutila edition)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.6.5": [
+   {
+    "hi": "सूर्यमें भी जोड़ी है: उजला प्रकाश और उसके भीतर गहरा नीला-काला। शंकराचार्य कहते हैं कि यह कालापन उसीको दीखता है जिसकी दृष्टि पूरी तरह एकाग्र हो। यानी बाहरकी चमकपर रुकना नहीं है। यह मन्त्र आँखको उस पुरुषके लिये तैयार करता है जो अगले मन्त्रमें सूर्यके भीतर दिखायी देगा।",
+    "en": "The sun too holds a pair: the white light, and a deep blue-black within it. That darkness, says Śaṅkara, is seen only by one whose gaze is wholly gathered. So the bright surface is not the place to stop. This verse readies the eye for the person who will appear inside the sun in the next.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the very dark within the sun is seen by one whose sight is wholly concentrated",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 1.6.5 (bhashya/chandogya-upanishad.txt, ## 1.6.5)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The golden person within the sun is told next",
+      "type": "scripture",
+      "source": "chandogya-upanishad 1.6.6",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.6.6": [
+   {
+    "hi": "अबतक पृथ्वी, आग और किरणें थीं; अब उनके भीतर एक “पुरुष” दिखायी देता है। हम सूर्यको रोज देखते हैं, पर इसे कौन देखता है? शंकराचार्यके अनुसार वे, जिनकी आँखें बाहरसे लौट आयी हैं और मन संयमसे शान्त है। उनके लिये सुनहरी दाढ़ी और केश प्रकाशके ही वर्णन हैं। रामानुजाचार्यके अनुसार ये परमात्मा हैं और उनका यह दिव्य रूप सच्चा है; वह प्रकृतिसे या कर्मसे नहीं बना, वे भक्तोंपर करुणा करके अपनी इच्छासे रूप लेते हैं। मध्वाचार्यके अनुसार ये भगवान् विष्णु हैं, जो ज्ञानकी आँखसे दीखते हैं।",
+    "en": "So far there were earth, fire and rays; now a “person” appears within them. We look at the sun every day, yet who sees this one? Those, says Śaṅkara, whose eyes have turned back from outward things and whose minds are quiet through self-restraint. For him the golden beard and hair describe light itself. For Rāmānuja this is the highest Self, and his divine form is real; it is not made of matter or by karma, but he takes form by his own will, in compassion for those who love him. For Madhva this is Lord Viṣṇu, who is seen by the eye of knowledge.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: he is seen by those whose eyes are turned back and whose minds are collected, with the help of brahmacarya and other means; beard and hair too are of light",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 1.6.6 (bhashya/chandogya-upanishad.txt, ## 1.6.6)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Rāmānuja: the person within the sun is the highest Self, not a soul; his form is not of prakṛti nor due to karma; out of compassion he takes shapes by his will to satisfy his devotees",
+      "type": "commentary",
+      "source": "Rāmānuja, Śrībhāṣya 1.1.21, tr. Thibaut: https://ibiblio.org/sripedia/ebooks/sbe48/sbe48054.htm",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: he who is the one ruler in the sun and the eye is seen with the eye of knowledge",
+      "type": "commentary",
+      "source": "Madhva's Chāndogya-bhāṣya on 1.7 (bhashya/chandogya-upanishad.txt, ## 1.7.1, Setutila edition)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.6.7": [
+   {
+    "hi": "सूर्य रोज उगता है और डूबता भी है। इस पुरुषका नाम ही “उत्” है, ऊपर उठा हुआ; वह किसी बुराईके नीचे नहीं आता। शंकराचार्य इसे आठवें अध्यायके उस वचनसे जोड़ते हैं जहाँ आत्माको पापरहित कहा है। रामानुजाचार्य इसीसे सिद्ध करते हैं कि यह कोई पुण्यवान् जीव नहीं, परमात्मा ही हैं, क्योंकि कर्मका कोई असर जिसपर न हो, ऐसा और कोई नहीं। आँखोंकी उपमा कमलसे है, और कमलकी लालीकी उपमा बन्दरके पिछले भागसे। सुननेमें यह अटपटा लगता है; शंकराचार्य बताते हैं कि यह उपमा कमलकी है, आँखोंकी नहीं, इसलिये इसमें कोई हीनता नहीं। आशय तेजसे भरी आँखोंका है। फल भी उसी नाममें है: जो उसे ऊपर उठा हुआ जानता है, वह स्वयं ऊपर उठता है।",
+    "en": "The sun rises every day, and every day it also sets. This person's very name is Ut, “risen up”; he never comes under any evil. Śaṅkara links this with the eighth chapter, where the Self is called free from evil. Rāmānuja rests his proof on it: this can be no soul of great merit but only the highest Self, for no one else is untouched by karma altogether. His eyes are likened to a lotus, and the red of the lotus to a monkey's rump. That may sound odd; Śaṅkara points out that it describes the lotus, not the eyes, and so nothing low is said of him. Eyes full of radiance are what is meant. The fruit too lies in the name: the one who knows him as risen rises himself.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: he has risen above evil and its effects, as “the Self free from evil” will say later; he is therefore named Ut, and the one who knows him so rises above all evils; the eyes are like a very radiant lotus, and since the monkey's seat is compared with the lotus and the lotus with the eyes, the comparison is not a low one",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 1.6.7 (bhashya/chandogya-upanishad.txt, ## 1.6.7)",
+      "check": "corrected",
+      "was": "the commentary called the lotus “open”, which Śaṅkara does not say, and left out his explanation of the comparison with the monkey"
+     },
+     {
+      "fact": "The Self is free from evil",
+      "type": "scripture",
+      "source": "chandogya-upanishad 8.7.1",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Rāmānuja: freedom from all evil means freedom from all influence of karma, which belongs to the highest Self alone, not to any individual soul",
+      "type": "commentary",
+      "source": "Rāmānuja, Śrībhāṣya 1.1.21, tr. Thibaut: https://ibiblio.org/sripedia/ebooks/sbe48/sbe48054.htm",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.6.8": [
+   {
+    "hi": "गानेवाला सोचता है कि वह एक मन्त्र गा रहा है। यह मन्त्र कहता है कि वह उत् नामवाले इसी पुरुषको गा रहा है, और इसीलिये उसका नाम “उद्गाता” है। उसका पेशा ही उसकी साधना निकला। शंकराचार्यके अनुसार यह देव सबका आत्मा और सबका मूल है; इसलिये पृथ्वी-अग्निसे लेकर सारे ऋचा-साम उसके जोड़ हैं, यानी उसीके अंग। सूर्यसे ऊपरके लोक और देवताओंकी चाहें भी उसीके अधीन हैं।",
+    "en": "The singer thinks he is singing a verse. He is singing this very person, says the text, the one named Ut, and that is why he is called udgātṛ, “singer of Ut”. His profession turns out to be his worship. For Śaṅkara this deity is the Self and the source of all; hence every ṛk and sāman, from earth and fire onward, is a joint in his body. The worlds above the sun, and the wishes of the gods, are in his hands as well.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the deity is the Self of all and the source of all, so ṛk and sāman, that is earth, fire and the rest, are his joints; the udgātṛ is so called because he sings this one named Ut; he rules and upholds the worlds above the sun",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 1.6.8 (bhashya/chandogya-upanishad.txt, ## 1.6.8)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.7.1": [
+   {
+    "hi": "जो बाहर देखा था, वही अब अपने शरीरमें देखना है। यहाँसे चार मन्त्र वही जोड़ी दोहराते हैं: वाणी और प्राण, आँख और उसमें झलकनेवाली छाया, कान और मन, आँखका सफेद और काला भाग। शंकराचार्य कारण देते हैं: मुँहके ऊपर नाक है, आँखमें छाया रहती है, कानको मन चलाता है; हर जगह एक दूसरेपर टिका है। पृथ्वी और आगका गान और इस चेहरेका गान एक ही है। बड़ा संसार और छोटा शरीर एक ही धुनमें पढ़े जाते हैं।",
+    "en": "What was seen outside is now to be seen in one's own body. Four verses repeat the same pairing: speech and breath, the eye and the reflection in it, the ear and the mind, the white of the eye and the dark. Śaṅkara gives the reasons: the nose is above the mouth, the reflection stands in the eye, the mind directs the ear; in each case one rests on the other. The song of earth and fire and the song of this face are the same. The great world and the small body are read to one tune.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: speech is the ṛk and prāṇa, the sense of smell with the breath, the sāman, because one stands below and the other above",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 1.7.1 (bhashya/chandogya-upanishad.txt, ## 1.7.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: the self in the eye is the reflection, which stands in it",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 1.7.2 (bhashya/chandogya-upanishad.txt, ## 1.7.2)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: the mind is the sāman because it directs the ear",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 1.7.3 (bhashya/chandogya-upanishad.txt, ## 1.7.3)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.7.5": [
+   {
+    "hi": "यही इस पूरे ध्यानका शिखर है। आँखके भीतर जो पुरुष दीखता है और सूर्यके भीतर जो पुरुष है, वे एक हैं: वही रूप, वही नाम। दूरसे दूर और पाससे पास एक ही मिला। शंकराचार्य कहते हैं कि “वही रूप” इसलिये कहा गया कि स्थान दो देखकर कोई दो देव न मान ले; चेतनके टुकड़े नहीं होते। रामानुजाचार्यके अनुसार आँख और सूर्य, दोनोंमें परमात्मा ही हैं, जो जीवसे भिन्न और उसके अन्तर्यामी हैं। मध्वाचार्यके अनुसार ये भगवान् विष्णु हैं; ऋक्, साम और ब्रह्म उन्हींके नाम हैं: ज्ञानरूप, सदा सम और पूर्ण।",
+    "en": "This is the summit of the whole meditation. The one who is seen within the eye and the person within the sun are the same: one form, one name. The farthest and the nearest turn out to be one. “The same form” is said, for Śaṅkara, so that no one seeing two places should suppose two deities; what is conscious does not come in pieces. For Rāmānuja it is the highest Self who is in both eye and sun, distinct from the soul and dwelling within it. For Madhva he is Lord Viṣṇu, and ṛk, sāman and Brahman are his own names: knowledge, ever the same, and full.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the person in the eye and the one in the sun are one; the form and name are transferred so that difference of place may not raise a suspicion of two; what is conscious and without parts cannot be divided",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 1.7.5 (bhashya/chandogya-upanishad.txt, ## 1.7.5)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Rāmānuja: the person within the sun and the eye is the highest Self, different from the individual souls and the inner Self of all",
+      "type": "commentary",
+      "source": "Rāmānuja, Śrībhāṣya 1.1.21, tr. Thibaut: https://ibiblio.org/sripedia/ebooks/sbe48/sbe48054.htm",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: the one ruler seen in the sun and the eye is named ṛk as being knowledge, sāman as being always the same, Brahman as being full",
+      "type": "commentary",
+      "source": "Madhva's Chāndogya-bhāṣya on 1.7 (bhashya/chandogya-upanishad.txt, ## 1.7.1, Setutila edition)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.7.6": [
+   {
+    "hi": "वीणापर गानेवाला शायद किसी राजाकी बड़ाई गा रहा हो। मन्त्र कहता है कि वह भी इसीको गा रहा है। शंकराचार्यके अनुसार उन्हें धन इसीलिये मिलता है कि वे ईश्वरको ही गाते हैं। गीत मन्दिरका हो या सभाका, सुननेवाला एक है। मध्वाचार्य यहाँ एक भूलसे बचाते हैं: “नीचेके लोकोंका स्वामी” कहनेसे भगवान् छोटे नहीं हुए। सर्वत्र उन्हींका राज्य है; जैसे एकको ही बदरिकानाथ भी कहते हैं और द्वारकानाथ भी।",
+    "en": "The singer with the vīṇā may well be praising some king. The verse says that he too is singing of this one. They gain wealth, says Śaṅkara, because it is the Lord they sing. Whether the song belongs to the temple or the hall, one listener hears it. Madhva guards against a mistake here: calling him lord of the worlds “below” does not make him small. All is his; it is as when the same one is called the Lord of Badarikā and also the Lord of Dvārakā.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the singers with the vīṇā sing of him; because they sing of the Lord they are possessed of wealth",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 1.7.6 (bhashya/chandogya-upanishad.txt, ## 1.7.6)",
+      "check": "corrected",
+      "was": "the Hindi made Śaṅkara say that the singers praise the Lord “unknowingly”; he does not say so"
+     },
+     {
+      "fact": "Madhva: the Lord of all is called lord of the lower or of the higher worlds because of a special presence, as one says Lord of Badarikā and Lord of Dvārakā",
+      "type": "commentary",
+      "source": "Madhva's Chāndogya-bhāṣya on 1.7 (bhashya/chandogya-upanishad.txt, ## 1.7.1, Setutila edition)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: Viṣṇu in the sun receives what is sung even to kings by the ignorant",
+      "type": "commentary",
+      "source": "Madhva's Chāndogya-bhāṣya on 1.11 (bhashya/chandogya-upanishad.txt, ## 1.11.1, Setutila edition)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.7.7": [
+   {
+    "hi": "जो जानकर गाता है, उसका एक गान दोनों जगह पहुँचता है, सूर्यमें भी और आँखमें भी। शंकराचार्यके अनुसार वह उसी देवका रूप होकर ऊपरके लोक भी पाता है और नीचेके भी, देवताओंकी चाहें भी और मनुष्योंकी भी। इसलिये अगले मन्त्रोंमें वह यजमानसे निडर होकर पूछ सकता है: बोलो, तुम्हारे लिये क्या गाऊँ? यह अधिकार सुरीले गलेका नहीं, समझका है।",
+    "en": "For the one who sings with knowledge, a single song reaches both places, the sun and the eye. Becoming one with that deity, says Śaṅkara, he gains the worlds above and the worlds below, what gods desire and what people desire. So in the next verses he can ask the sacrificer without hesitation: tell me, what shall I sing for you? It is understanding, not a fine voice, that gives him this right.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: he sings of both, the one in the eye and the one in the sun; having become the deity within the sun he gains the higher worlds and the desires of the gods",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 1.7.7 (bhashya/chandogya-upanishad.txt, ## 1.7.7)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: having become the one in the eye he gains the lower worlds and human desires; such an udgātṛ is able to bring about desires by singing",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 1.7.8-1.7.9 (bhashya/chandogya-upanishad.txt, ## 1.7.8)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.8.1": [
+   {
+    "hi": "अब ध्यान कहानीके रूपमें आता है। तीन जानकार लोग मिलते हैं, और उनमें कोई नहीं कहता कि मुझे सब आता है; वे कहते हैं, आइये, बात करें। शंकराचार्य इस कहानीसे यही सीख लेते हैं: जाननेवालोंके साथ बैठनेसे उलटी समझ मिटती है, नयी बात सूझती है और सन्देह कटता है। प्रश्न आगे एक ही रहेगा: यह गान अन्तमें किसपर टिका है?",
+    "en": "Now the meditation comes as a story. Three people who know the subject meet, and none of them says that he has it all; they say, come, let us talk. This is what Śaṅkara takes from the tale: sitting with others who know, we lose our wrong ideas, gain a new one and settle our doubts. Through what follows the question stays one: on what does this song finally rest?",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the story makes understanding easy; in discussion with those who know the subject wrong grasp is destroyed, new knowledge arises and doubt is removed, so such company should be sought",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 1.8.1 (bhashya/chandogya-upanishad.txt, ## 1.8.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The question of the support of the sāman is carried on to ākāśa",
+      "type": "scripture",
+      "source": "chandogya-upanishad 1.8.4–1.9.1",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.8.2": [
+   {
+    "hi": "प्रवाहण कहते हैं: पहले आप दोनों बोलें, मैं सुनूँगा। “दो ब्राह्मणोंकी वाणी” कहनेसे शंकराचार्य समझते हैं कि वे स्वयं राजा हैं। अन्तमें सबसे गहरा उत्तर उन्हींसे आयेगा, पर वे शुरू सुननेसे करते हैं। यही प्रवाहण जैवलि पाँचवें अध्यायमें श्वेतकेतुसे प्रश्न करेंगे। उपनिषदोंमें ज्ञान किसी एक वर्णका बँधा हुआ धन नहीं दीखता; ब्राह्मण राजासे सीखते हैं।",
+    "en": "Pravāhaṇa says: you two speak first, and I will listen. From his words “two brāhmaṇas” Śaṅkara gathers that he himself is a king. In the end the deepest answer will come from him, yet he starts by listening. It is this same Pravāhaṇa Jaivali who will question Śvetaketu in the fifth chapter. Knowledge in the Upaniṣads does not appear as the locked-up property of one class; here brāhmaṇas learn from a king.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the mention of “two brāhmaṇas” shows that he is a king",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Chāndogya 1.8.2 (bhashya/chandogya-upanishad.txt, ## 1.8.2)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Pravāhaṇa Jaivali questions Śvetaketu",
+      "type": "scripture",
+      "source": "chandogya-upanishad 5.3.1",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śālāvatya, a brāhmaṇa, asks Pravāhaṇa to teach him",
+      "type": "scripture",
+      "source": "chandogya-upanishad 1.8.8–1.9.1",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ]
+ },
+ "skip": {
+  "1.1.3": "the end of the chain of essences opened at 1.1.2",
+  "1.1.4": "only puts the question that 1.1.5 answers",
+  "1.2.3": "part of the testing of the senses opened at 1.2.2",
+  "1.2.4": "part of the testing of the senses opened at 1.2.2",
+  "1.2.5": "part of the testing of the senses opened at 1.2.2",
+  "1.2.6": "part of the testing of the senses opened at 1.2.2",
+  "1.2.8": "the same image of the rock, turned to the knower; opened at 1.2.7",
+  "1.2.11": "the second and third of the three names opened at 1.2.10",
+  "1.2.12": "the second and third of the three names opened at 1.2.10",
+  "1.3.4": "carries on the thought of the held breath opened at 1.3.3",
+  "1.3.5": "carries on the thought of the held breath opened at 1.3.3",
+  "1.3.9": "part of the order of recollection opened at 1.3.8",
+  "1.3.10": "part of the order of recollection opened at 1.3.8",
+  "1.3.11": "part of the order of recollection opened at 1.3.8",
+  "1.5.4": "the advice of 1.5.2 repeated for prāṇa; opened at 1.5.2 and 1.5.3",
+  "1.6.2": "part of the row of pairs opened at 1.6.1",
+  "1.6.3": "part of the row of pairs opened at 1.6.1",
+  "1.6.4": "part of the row of pairs opened at 1.6.1",
+  "1.7.2": "part of the row of pairs in the body opened at 1.7.1",
+  "1.7.3": "part of the row of pairs in the body opened at 1.7.1",
+  "1.7.4": "part of the row of pairs in the body opened at 1.7.1",
+  "1.7.8": "completes the result opened at 1.7.7",
+  "1.7.9": "completes the result opened at 1.7.7",
+  "1.8.3": "only a step in the talk: leave to ask is sought and given"
+ },
+ "checked": true
+}

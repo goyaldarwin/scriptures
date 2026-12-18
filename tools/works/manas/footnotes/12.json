@@ -9,19 +9,19 @@
       "fact": "Mandehas try to devour the sun at twilight every day; water consecrated with the Gāyatrī burns them",
       "type": "scripture",
       "source": "Viṣṇu Purāṇa 2.8, https://sacred-texts.com/hin/vp/vp066.htm",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Water is offered to the sun with the Gāyatrī to destroy the Mandehas",
       "type": "scripture",
       "source": "mahabharata 14.92.53d538",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The demons of this verse are the Mandehas",
       "type": "commentary",
       "source": "manas aranya.18.so18 (Gita Press)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -35,13 +35,13 @@
       "fact": "Constant thought of the Lord through hatred or fear also leads to him; Kaṃsa and Śiśupāla are the examples",
       "type": "scripture",
       "source": "bhagavata-purana 7.1.25-7.1.30",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāvaṇa's radiance passed into the Lord's face",
       "type": "scripture",
       "source": "manas lanka.103.cau5",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -55,13 +55,14 @@
       "fact": "The reflection burned in the fire and Fire returned the true Sītā to Śrī Rāma",
       "type": "scripture",
       "source": "manas lanka.108.cau7, lanka.109.cha1-lanka.109.cha2",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The shadow Sītā is in later tellings, not in Vālmīki",
-      "type": "scripture",
+      "type": "history",
       "source": "https://en.wikipedia.org/wiki/Maya_Sita",
-      "check": null
+      "check": "corrected",
+      "was": "type was scripture"
      }
     ]
    }
@@ -75,13 +76,13 @@
       "fact": "Trees bearing flowers and fruit out of season are listed among evil omens",
       "type": "scripture",
       "source": "mahabharata 6.3.1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The bending of these four brings pain, and so does that of the base",
       "type": "commentary",
       "source": "manas aranya.24.cau4 (Gita Press)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -95,13 +96,13 @@
       "fact": "Mārīca attacked Viśvāmitra's sacrifice and a headless arrow threw him a hundred yojanas across the ocean",
       "type": "scripture",
       "source": "manas bal.210.cau1-bal.210.cau2",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śrī Rāma spared his life then",
       "type": "scripture",
       "source": "valmiki-ramayana aranya.38.19-aranya.38.21",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -120,19 +121,25 @@
       "fact": "The Lord promised the gods to descend as a man for their sake",
       "type": "scripture",
       "source": "manas bal.187.cau1-bal.187.cau4",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "He had already told Sītā he would play a human part until the demons were destroyed",
       "type": "scripture",
       "source": "manas aranya.24.cau1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "He knows why Mārīca has become a deer and rises for the gods' work",
       "type": "commentary",
       "source": "manas aranya.27.cau3 (Gita Press)",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "Rāvaṇa drove the gods from their realms in terror",
+      "type": "scripture",
+      "source": "manas bal.182.cau3-bal.182.cau4",
+      "check": "confirmed"
      }
     ]
    }
@@ -151,13 +158,13 @@
       "fact": "Mārīca thought how to draw Lakṣmaṇa away so that Sītā would be alone, and cried out in Śrī Rāma's voice",
       "type": "scripture",
       "source": "valmiki-ramayana aranya.44.18-aranya.44.19",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Sītā hears it as a cry of distress and sends Lakṣmaṇa",
       "type": "scripture",
       "source": "manas aranya.28.cau1-aranya.28.cau2",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -171,13 +178,13 @@
       "fact": "Sītā accuses Lakṣmaṇa of being an enemy in a friend's guise who wants Śrī Rāma to perish",
       "type": "scripture",
       "source": "valmiki-ramayana aranya.45.6-aranya.45.7",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "She later grieves that fate made her speak bitter words to Lakṣmaṇa",
       "type": "scripture",
       "source": "manas lanka.99.cau4",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -194,13 +201,13 @@
       "fact": "Mandodarī tells Rāvaṇa that he could not cross the little line Śrī Rāma's younger brother drew",
       "type": "scripture",
       "source": "manas lanka.36.cau1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The Araṇyakāṇḍa of the Mānas tells Lakṣmaṇa's going without a line",
       "type": "scripture",
       "source": "manas aranya.28.cau3-aranya.28.cau5",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -214,13 +221,13 @@
       "fact": "Rāvaṇa's resolve to make an enemy of the Lord and be freed by his arrow",
       "type": "scripture",
       "source": "manas aranya.23.cau2-aranya.23.cau3",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "He bowed to her feet in his mind and was glad",
       "type": "scripture",
       "source": "manas aranya.28.cau8",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -232,20 +239,21 @@
   ],
   "aranya.29.cau3": [
    {
-    "hi": "पुरोडाश यज्ञमें देवताओंको चढ़ायी जानेवाली आहुति है, जो अन्नसे बनती है। गधा उसे छूनेका भी अधिकारी नहीं। सीताजी कहती हैं कि श्रीरामजीकी पत्नीपर रावणका हाथ डालना ऐसा ही है।",
-    "en": "The puroḍāśa is an offering of grain made to the gods in a sacrifice; a donkey has no right even to touch it. Sītā is saying that for Rāvaṇa to lay hands on Śrī Rāma's wife is just like that.",
+    "hi": "पुरोडाश यज्ञमें देवताओंको चढ़ायी जानेवाली आहुति है, जो अन्नसे बनती है। गधेका उसपर कोई अधिकार नहीं। सीताजी कहती हैं कि श्रीरामजीकी पत्नीपर रावणका हाथ डालना ऐसा ही है।",
+    "en": "The puroḍāśa is an offering of grain made to the gods in a sacrifice; a donkey has no claim to it. Sītā is saying that for Rāvaṇa to lay hands on Śrī Rāma's wife is just like that.",
     "facts": [
      {
-      "fact": "The puroḍāśa is an oblation offered in sacrifice",
+      "fact": "The puroḍāśa is a cake of ground rice offered as an oblation in the fire",
       "type": "language",
-      "source": "Monier-Williams 1899, puroḍāśa",
-      "check": null
+      "source": "Monier-Williams 1899, puroḍāś, puroḍāśa",
+      "check": "corrected",
+      "was": "the fact did not say it is made of grain; the note said a donkey may not even touch it, which no source said"
      },
      {
       "fact": "The line: a donkey wants to eat the food of the sacrifice",
       "type": "commentary",
       "source": "manas aranya.29.cau3 (Gita Press)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -267,19 +275,19 @@
       "fact": "The master is Viṣṇu",
       "type": "commentary",
       "source": "manas aranya.29.cau7 (Gita Press)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāvaṇa had fought Viṣṇu: his shoulders bore the marks of Viṣṇu's discus",
       "type": "scripture",
       "source": "valmiki-ramayana sundara.10.20",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Those who die in a holy city such as Kāśī or Ayodhyā are freed",
       "type": "scripture",
       "source": "manas bal.46.cau2, bal.35.cau2",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -293,13 +301,13 @@
       "fact": "Sugrīva was sitting with his ministers when she dropped the cloth, and he gave it to Śrī Rāma",
       "type": "scripture",
       "source": "manas kishkindha.5.cau2-kishkindha.5.cau3",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "She dropped it hoping the monkeys would tell Śrī Rāma",
       "type": "scripture",
       "source": "valmiki-ramayana aranya.54.1-aranya.54.3",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -313,7 +321,7 @@
       "fact": "The list names the usual comparisons for a lady's limbs, one by one",
       "type": "commentary",
       "source": "manas aranya.30.cau7 (Gita Press English edition, footnote)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -327,7 +335,7 @@
       "fact": "These were put to shame by Sītā's limbs and now swell with pride in her absence",
       "type": "commentary",
       "source": "manas aranya.30.cau7 (Gita Press)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -341,13 +349,19 @@
       "fact": "On the child Rāma's feet are the marks of the thunderbolt, banner and goad",
       "type": "scripture",
       "source": "manas bal.199.cau2",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The marks meant here are the banner, thunderbolt and others",
       "type": "commentary",
       "source": "manas aranya.30.cau9 (Gita Press)",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "The Lord's feet, marked with the thunderbolt, goad, banner and lotus, are to be meditated on",
+      "type": "scripture",
+      "source": "bhagavata-purana 3.28.21",
+      "check": "confirmed"
      }
     ]
    }
@@ -366,13 +380,13 @@
       "fact": "Daśaratha died in separation from Śrī Rāma and went to the abode of the gods",
       "type": "scripture",
       "source": "manas ayodhya.155.do155",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāvaṇa will come there with his family and tell it",
       "type": "commentary",
       "source": "manas aranya.31.do31 (Gita Press)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -386,13 +400,13 @@
       "fact": "The five kinds of liberation: sālokya, sārṣṭi, sāmīpya, sārūpya and union",
       "type": "scripture",
       "source": "bhagavata-purana 3.29.13",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Jaṭāyu took the form of Hari with four arms and yellow garments",
       "type": "scripture",
       "source": "manas aranya.32.cau1",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -404,52 +418,64 @@
   ],
   "aranya.33.cau3": [
    {
-    "hi": "कबन्ध बिना सिरका राक्षस था, जिसका मुँह पेटमें था और भुजाएँ बहुत लम्बी थीं। पहले वह गन्धर्व था। मानसमें उसे दुर्वासाका शाप है; वाल्मीकिमें स्थूलशिरा मुनिका, जिन्हें वह डराता था। श्रीरामजीके हाथों मरकर उसे अपना रूप वापस मिला।",
+    "hi": "कबन्ध बिना सिरका राक्षस था, जिसका मुँह पेटमें था और भुजाएँ बहुत लम्बी थीं। पहले वह गन्धर्व था। मानसमें उसे दुर्वासाका शाप है; वाल्मीकिमें स्थूलशिरा मुनिका, जिन्हें उसने सताया था। श्रीरामजीके हाथों मरकर उसे अपना रूप वापस मिला।",
     "en": "Kabandha was a headless demon with his mouth in his belly and enormous arms. He had once been a gandharva. In the Mānas it is Durvāsā who cursed him; in Vālmīki it is the sage Sthūlaśirā, whom he had troubled. Slain by Śrī Rāma, he got his own form back.",
     "facts": [
      {
       "fact": "Kabandha was a trunk without head or neck, with his mouth in his belly and very long arms",
       "type": "scripture",
       "source": "valmiki-ramayana aranya.69.27-aranya.69.32",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "He says he was a gandharva, made a demon by a brāhmaṇa's curse",
       "type": "scripture",
       "source": "mahabharata 3.279.43",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Durvāsā cursed him",
       "type": "scripture",
       "source": "manas aranya.33.cau4",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "In Vālmīki the sage Sthūlaśirā cursed him, and he regained his form after Śrī Rāma slew and cremated him",
       "type": "scripture",
       "source": "valmiki-ramayana aranya.71.3-aranya.71.7, aranya.72.4",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śrī Rāma sent him off and he regained his own state",
+      "type": "scripture",
+      "source": "manas aranya.34.cau2",
+      "check": "confirmed"
      }
     ]
    }
   ],
   "aranya.34.cau1": [
    {
-    "hi": "यह बात कबन्धसे कही गयी है, जिसकी दुर्दशा एक मुनिके अपराधसे हुई थी। इसके तुरंत बाद शबरीसे श्रीरामजी कहते हैं कि वे केवल भक्तिका नाता मानते हैं; भक्ति न हो तो जाति, कुल और गुण किसी कामके नहीं (दोहा ३५)।",
-    "en": "This is said to Kabandha, whose misery came from offending a sage. Right after it Śrī Rāma tells Śabarī that the only bond he accepts is devotion, and that without it caste, family and virtues are worth nothing (dohā 35).",
+    "hi": "यह बात कबन्धसे कही गयी है, जिसकी दुर्दशा एक मुनिको सतानेसे हुई थी। इसके तुरंत बाद शबरीसे श्रीरामजी कहते हैं कि वे केवल भक्तिका नाता मानते हैं; भक्ति न हो तो जाति, कुल और गुण किसी कामके नहीं (दोहा ३५)।",
+    "en": "This is said to Kabandha, whose misery came from troubling a sage. Right after it Śrī Rāma tells Śabarī that the only bond he accepts is devotion, and that without it caste, family and virtues are worth nothing (dohā 35).",
     "facts": [
      {
       "fact": "Kabandha had been cursed by Durvāsā and this is Śrī Rāma's answer to him",
       "type": "scripture",
       "source": "manas aranya.33.cau4",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "To Śabarī: the one bond he accepts is devotion; without it caste, lineage and virtues are like a cloud without water",
       "type": "scripture",
       "source": "manas aranya.35.cau2-aranya.35.cau3",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "He was cursed for attacking the sage Sthūlaśirā (in Vālmīki)",
+      "type": "scripture",
+      "source": "valmiki-ramayana aranya.71.3-aranya.71.7",
+      "check": "confirmed"
      }
     ]
    }
@@ -463,39 +489,47 @@
       "fact": "Śabarī was named after the forest tribe of the Śabaras",
       "type": "commentary",
       "source": "manas aranya.34.cau3 (Gita Press English edition, footnote)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "She served the sages of Mataṅga's hermitage, who told her as they left for heaven that Śrī Rāma would come",
       "type": "scripture",
       "source": "valmiki-ramayana aranya.74.14-aranya.74.16",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The sage of this verse is Mataṅga",
       "type": "commentary",
       "source": "manas aranya.34.cau3 (Gita Press)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "aranya.34.do34": [
    {
-    "hi": "लोकमें प्रसिद्ध है कि शबरीने बेर चख-चखकर मीठे बेर श्रीरामजीको खिलाये। यह कथा बादकी भक्ति-परम्पराकी है; मानस और वाल्मीकि-रामायणमें केवल कन्द, मूल और फल देनेकी बात है। दोनोंका भाव एक है: प्रभु प्रेम देखते हैं।",
-    "en": "It is popularly told that Śabarī tasted each berry and gave Śrī Rāma only the sweet ones. That story belongs to later devotional tradition; the Mānas and Vālmīki speak only of tubers, roots and fruits. The spirit is the same: the Lord looks at the love.",
+    "hi": "लोकमें प्रसिद्ध है कि शबरीने बेर चख-चखकर मीठे बेर श्रीरामजीको खिलाये। यह कथा बादकी भक्ति-रचनाओंमें मिलती है, जैसे भक्तमालपर प्रियादासकी टीकामें; मानस और वाल्मीकि-रामायणमें चखनेकी बात नहीं है। दोनोंका भाव एक है: प्रभु प्रेम देखते हैं।",
+    "en": "It is popularly told that Śabarī tasted each berry and gave Śrī Rāma only the sweet ones. That story is found in later devotional works, such as Priyādāsa's commentary on the Bhaktamāl; the Mānas and Vālmīki say nothing of tasting. The spirit is the same: the Lord looks at the love.",
     "facts": [
      {
-      "fact": "The tasted berries are in neither Vālmīki nor the Mānas; they come from later devotional tellings such as Priyādāsa's",
-      "type": "tradition",
-      "source": "https://devdutt.com/did-shabari-actually-feed-ram-tasted-berries/",
-      "check": null
+      "fact": "The tasting is in neither Vālmīki nor the Mānas; it is told in Priyādāsa's commentary on the Bhaktamāl (about 1712)",
+      "type": "history",
+      "source": "Philip Lutgendorf, on Śabarī, https://franpritchett.com/00generallinks/lutgendorf_santoshi/txt_lutgendorf_shabari.pdf; also https://devdutt.com/did-shabari-actually-feed-ram-tasted-berries/",
+      "check": "corrected",
+      "was": "called it a tradition from a blog alone, and the note said Vālmīki speaks only of tubers, roots and fruits, where he says forest produce of every kind"
      },
      {
-      "fact": "In Vālmīki she had gathered forest fruits and roots for him",
+      "fact": "In Vālmīki she had gathered forest produce of every kind for him; nothing is said of tasting",
       "type": "scripture",
-      "source": "valmiki-ramayana aranya.74.22 (Hindi, 17½)",
-      "check": null
+      "source": "valmiki-ramayana aranya.74.22",
+      "check": "corrected",
+      "was": "said fruits and roots; the passage says forest produce of every kind"
+     },
+     {
+      "fact": "The one bond the Lord accepts is devotion",
+      "type": "scripture",
+      "source": "manas aranya.35.cau2",
+      "check": "confirmed"
      }
     ]
    }
@@ -509,13 +543,13 @@
       "fact": "Prahlāda's nine forms of devotion",
       "type": "scripture",
       "source": "bhagavata-purana 7.5.24 (7.5.23-24)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śrī Rāma's nine, and that whoever has even one is dear to him",
       "type": "scripture",
       "source": "manas aranya.35.cau4-aranya.36.cau4",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -529,13 +563,13 @@
       "fact": "The soul is a part of the Lord, imperishable, conscious, stainless and naturally a mass of joy",
       "type": "scripture",
       "source": "manas uttar.117.cau1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "It fell under the sway of māyā and was bound",
       "type": "scripture",
       "source": "manas uttar.117.cau2",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -547,26 +581,27 @@
   ],
   "aranya.36.do36": [
    {
-    "hi": "शबरीने खुद अपनेको नीच जातिकी और मन्दबुद्धि कहा था (दोहा ३५), और कवि वही बात दोहराते हैं। श्रीरामजीने उन्हें ऐसा नहीं माना; उन्होंने कहा कि तुममें हर प्रकारकी भक्ति दृढ़ है। कविका उलाहना शबरीको नहीं, अपने मनको है।",
-    "en": "Śabarī had called herself low-born and dull of mind (dohā 35), and the poet repeats her words. Śrī Rāma did not see her so; he said that devotion of every kind was firm in her. The poet's reproach is not to Śabarī but to his own mind.",
+    "hi": "शबरीने खुद अपनेको नीच जातिकी और मन्दबुद्धि कहा था (दोहा ३५), और कवि भी उसी ढंगसे बोलते हैं। पर श्रीरामजीने केवल उनकी भक्ति देखी और कहा कि तुममें हर प्रकारकी भक्ति दृढ़ है। कविका उलाहना शबरीको नहीं, अपने मनको है।",
+    "en": "Śabarī had called herself low-born and dull of mind (dohā 35), and the poet speaks in the same way. But Śrī Rāma looked only at her devotion, and said that devotion of every kind was firm in her. The poet's reproach is not to Śabarī but to his own mind.",
     "facts": [
      {
       "fact": "Śabarī calls herself of lowly birth and dull of mind",
       "type": "scripture",
       "source": "manas aranya.35.cau1-aranya.35.cau2",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "Śrī Rāma says devotion of every kind is firm in her",
+      "fact": "Śrī Rāma says the one bond he accepts is devotion, and that devotion of every kind is firm in her",
       "type": "scripture",
-      "source": "manas aranya.36.cau4",
-      "check": null
+      "source": "manas aranya.35.cau2, aranya.36.cau4",
+      "check": "corrected",
+      "was": "the note said the poet repeats her words (his are harsher than hers) and that Śrī Rāma did not see her so, which he does not say"
      },
      {
       "fact": "The doha addresses the poet's own dull mind",
       "type": "scripture",
       "source": "manas aranya.36.do36",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -580,13 +615,13 @@
       "fact": "The world, though unreal, gives pain, as a head cut off in a dream hurts until one wakes",
       "type": "scripture",
       "source": "manas bal.118.cau1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "On knowing the Lord the world is lost as a dream is on waking",
       "type": "scripture",
       "source": "manas bal.112.cau1",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -610,25 +645,25 @@
       "fact": "Nārada asks why he was kept from marrying and this is the answer",
       "type": "scripture",
       "source": "manas aranya.43.cau2, aranya.44.do44",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Spring, summer, rains, autumn, winter and late winter are named in turn",
       "type": "scripture",
       "source": "manas aranya.44.cau1-aranya.44.cau3",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Nārada, at first free of passion, lost his dispassion on seeing the princess",
       "type": "scripture",
       "source": "manas bal.131.cau1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The kāṇḍa ends by telling the mind to give up desire",
       "type": "scripture",
       "source": "manas aranya.46.do46ख",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -642,7 +677,7 @@
       "fact": "The six are kāma, krodha, lobha, moha, mada and matsara",
       "type": "commentary",
       "source": "manas aranya.45.cau4 (Gita Press)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -661,7 +696,7 @@
       "fact": "Jasmine and blue lotus are for the fair and the dark brother, Lakṣmaṇa and Śrī Rāma",
       "type": "commentary",
       "source": "manas kishkindha.0.shloka1 (Gita Press)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -675,19 +710,19 @@
       "fact": "Nectar came out of the ocean churned by gods and asuras",
       "type": "scripture",
       "source": "bhagavata-purana 8.8.31-8.8.34",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śiva repeats the name of Rāma without ceasing",
       "type": "scripture",
       "source": "manas bal.19.cau2, bal.46.cau2",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The image is of the Veda churned like the ocean",
       "type": "commentary",
       "source": "manas kishkindha.0.shloka2 (Gita Press)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -715,14 +750,15 @@
      {
       "fact": "Hanumān lit a fire and the two walked round it and became friends",
       "type": "scripture",
-      "source": "valmiki-ramayana kishkindha.5.21-kishkindha.5.22",
-      "check": null
+      "source": "valmiki-ramayana kishkindha.5.21 (13-21)",
+      "check": "corrected",
+      "was": "the source named kishkindha.5.22, which is not in our text"
      },
      {
       "fact": "Śrī Rāma and Sītā walked round the fire at their wedding",
       "type": "scripture",
       "source": "valmiki-ramayana bala.73.36-bala.73.39",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -736,13 +772,19 @@
       "fact": "Maya built a golden city by his magic, had the daughter Mandodarī and two sons, Māyāvī and Dundubhi, and gave Mandodarī to Rāvaṇa",
       "type": "scripture",
       "source": "valmiki-ramayana uttara.12.3-uttara.12.19",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Māyāvī is Maya's son",
       "type": "scripture",
       "source": "valmiki-ramayana kishkindha.9.4; manas kishkindha.6.cau1",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "Maya is called the Viśvakarmā (divine builder) of the dānavas",
+      "type": "scripture",
+      "source": "mahabharata 2.3.26",
+      "check": "confirmed"
      }
     ]
    }
@@ -761,19 +803,19 @@
       "fact": "The heap of Dundubhi's bones was like a mountain-top, and there were seven great trees that Vāli could strip or pierce",
       "type": "scripture",
       "source": "valmiki-ramayana kishkindha.11.66-kishkindha.11.70",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Sugrīva asks for these as the test that Vāli can be slain",
       "type": "scripture",
       "source": "valmiki-ramayana kishkindha.11.71-kishkindha.11.72",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śrī Rāma flung the skeleton with his toe and pierced all seven trees with one arrow",
       "type": "scripture",
       "source": "valmiki-ramayana kishkindha.11.85, kishkindha.12.3",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -787,13 +829,13 @@
       "fact": "Sugrīva says foe and friend are the work of māyā and that Vāli did him the greatest good",
       "type": "scripture",
       "source": "manas kishkindha.7.cau8-kishkindha.7.cau10",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "On waking a dream's troubles are gone",
       "type": "scripture",
       "source": "bhagavata-purana 11.28.14",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -807,13 +849,13 @@
       "fact": "Because the brothers looked alike he did not shoot",
       "type": "scripture",
       "source": "manas kishkindha.8.cau3",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The flowering creeper was put round Sugrīva's neck as a mark to know him by",
       "type": "scripture",
       "source": "valmiki-ramayana kishkindha.12.38-kishkindha.12.40",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -827,19 +869,20 @@
       "fact": "Śrī Rāma watched from behind a tree and shot Vāli",
       "type": "scripture",
       "source": "manas kishkindha.8.cau4-kishkindha.8.do8",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "The story of the boon of half the opponent's strength",
+      "fact": "Vāli had a boon that he would get half the strength of an opponent who faced him in fight",
       "type": "tradition",
-      "source": "https://www.hindu-blog.com/2019/01/vali-in-ramayana-story-of-monkey-king-why-rama-killed-bali.html",
-      "check": null
+      "source": "Vettam Mani, Purāṇic Encyclopaedia, p. 112 (Bāli), https://sanskrit-lexicon.uni-koeln.de/scans/PEScan/PEScanpdf/pg_112.pdf",
+      "check": "corrected",
+      "was": "rested on a blog"
      },
      {
       "fact": "Śrī Rāma's answer in the Mānas",
       "type": "scripture",
       "source": "manas kishkindha.9.cau4-kishkindha.9.cau5",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -853,13 +896,13 @@
       "fact": "Vāli seized all that Sugrīva had, and his wife too",
       "type": "scripture",
       "source": "manas kishkindha.6.cau6",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śrī Rāma tells Vāli he is punished for living with Rumā, his younger brother's wife",
       "type": "scripture",
       "source": "valmiki-ramayana kishkindha.18.18-kishkindha.18.20",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -871,6 +914,9 @@
   ],
   "kishkindha.10.cha1": [
    {
+    "key": "neti-neti"
+   },
+   {
     "hi": "कल्पवृक्ष स्वर्गका पेड़ है, जो हर इच्छा पूरी करता है; बबूल काँटोंका पेड़ है। बालिके लिये भगवान्‌के सामने मरना कल्पवृक्ष है और यह शरीर बबूल। शरीर बचानेके लिये ऐसी मृत्यु छोड़ना मूर्खता होगी।",
     "en": "The wish-fulfilling tree of heaven grants every desire; the acacia is a tree of thorns. To Vāli, dying before the Lord is the wish-fulfilling tree and this body is the acacia. To give up such a death to save the body would be folly.",
     "facts": [
@@ -878,13 +924,19 @@
       "fact": "The wish-fulfilling tree of the gods grants whatever is asked",
       "type": "scripture",
       "source": "manas bal.149.cau3, bal.27.cau3",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Vāli refuses to keep his body because such a chance will not come again",
       "type": "scripture",
       "source": "manas kishkindha.10.cau1-kishkindha.10.cau3",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "Keeping this perishable body by giving up the Lord is what cutting the wish-fulfilling tree to fence an acacia means",
+      "type": "commentary",
+      "source": "manas kishkindha.10.cha1 (Gita Press)",
+      "check": "confirmed"
      }
     ]
    }
@@ -898,13 +950,19 @@
       "fact": "Kaikeyī's boon: fourteen years in the forest in ascetic dress",
       "type": "scripture",
       "source": "manas ayodhya.29.cau2",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "He sent Lakṣmaṇa to give Sugrīva the kingdom",
       "type": "scripture",
       "source": "manas kishkindha.11.cau5-kishkindha.11.do11",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "He is in the forest at his father's word",
+      "type": "scripture",
+      "source": "manas kishkindha.2.cau1",
+      "check": "confirmed"
      }
     ]
    }
@@ -918,13 +976,13 @@
       "fact": "In autumn the Kāśa grass in flower shines on the riverbanks like clean-washed linen",
       "type": "scripture",
       "source": "valmiki-ramayana kishkindha.30.51",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Kāśa is a species of tall grass, Saccharum spontaneum",
       "type": "language",
       "source": "Monier-Williams 1899, kāśa",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -938,13 +996,19 @@
       "fact": "When Canopus, sacred to Agastya, reappears, muddied waters become clear",
       "type": "tradition",
       "source": "Bṛhat Saṃhitā, Canopus chapter, stanza 7, https://www.wisdomlib.org/hinduism/book/brihat-samhita/d/doc226730.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The sage Agastya drank the ocean dry",
       "type": "scripture",
       "source": "mahabharata 3.105.3-3.105.6; manas bal.256.cau4",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "Agastya is the star Canopus; its path is the south",
+      "type": "language",
+      "source": "Monier-Williams 1899, agasti, agastya-mārga",
+      "check": "confirmed"
      }
     ]
    }
@@ -958,19 +1022,19 @@
       "fact": "Merchants, sages and kings, shut in by the rains, go out to their work in autumn",
       "type": "scripture",
       "source": "bhagavata-purana 10.20.49",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Autumn is the time for kings to march",
       "type": "scripture",
       "source": "valmiki-ramayana kishkindha.30.60-kishkindha.30.61",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Each leaves for his own purpose: conquest, austerity, trade, alms; and the four āśramas",
       "type": "commentary",
       "source": "manas kishkindha.16.do16 (Gita Press, Hindi and English)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -999,5 +1063,6 @@
  "dropped": {},
  "meaning_fixes": [],
  "new_shared": {},
- "checked": false
+ "checked": true,
+ "applied": true
 }

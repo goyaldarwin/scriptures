@@ -1,0 +1,102 @@
+{
+ "notes": {
+  "6.5": [
+   {
+    "hi": "गंगा और यमुना समुद्रमें पहुँचकर अपना नाम नहीं बतातीं; लोग बस “समुद्र” कहते हैं। वैसे ही प्राण, मन और नाम जब अपने मूलमें लौटते हैं, तो जो बचता है वह “पुरुष” ही कहलाता है। तीनों आचार्य यहाँ अलग-अलग देखते हैं। शंकराचार्य: नाम-रूप मिट जाते हैं; मृत्यु उन्हीं कलाओंकी थी जो अज्ञानसे बनी थीं, वे गयीं तो मनुष्य अमर है। मध्वाचार्य: मूलका शब्द “मिटना” नहीं, “अलग होना” कहता है; समुद्रमें नदियाँ और विष्णुमें मुक्त जीव अपने-अपने नाम-रूपके साथ रहते हैं, केवल अनजान उन्हें पहचान नहीं पाते। रंगरामानुज मुनि: पुरुष यहाँ वासुदेव हैं; उनमें पहुँचकर कलाएँ भोगका साधन नहीं रह जातीं, जैसे पत्थरपर पड़कर छुरेकी धार कुन्द हो जाय।",
+    "en": "The Gaṅgā and the Yamunā do not announce their names once they reach the sea; people say only “the sea”. So when breath, mind and name go back to their source, what remains is called simply “the Person”. The teachers see this differently. Śaṅkara: names and forms are lost; death belonged to the parts that ignorance had made, and when they are gone one is immortal. Madhva: the word in the text says “are distinct”, not “are destroyed”; rivers in the sea and freed souls in Viṣṇu keep their own names and forms, and only the ignorant cannot make them out. Raṅgarāmānuja: the Person here is Vāsudeva, and in him the parts no longer serve for enjoyment, as a blade is blunted on stone.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the names and forms, such as Gaṅgā and Yamunā, are destroyed and it is called the sea; so with the parts; what is not destroyed is called the Person; death is caused by the parts made by ignorance, and without them he is immortal",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Praśna 6.5 (bhashya/prashna-upanishad.txt, ## 6.1.5)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: “bhidyete” means that the names and forms are distinct; the word is nowhere used for destruction; the rivers in the sea and the freed in Viṣṇu have their separate names and forms, though not known by the ignorant",
+      "type": "commentary",
+      "source": "Madhva's Ṣaṭpraśna-bhāṣya (bhashya/prashna-upanishad.txt, ## 6.1.5, Setutila edition)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Raṅgarāmānuja: Puruṣa means Vāsudeva; reaching him the parts, like knife edges blunted on stone, can no longer procure enjoyment",
+      "type": "commentary",
+      "source": "Raṅgarāmānuja's bhāṣya on Praśna 6.5, in English (Dr. KCV Works, vol. 8, Praśnopaniṣad Bhāṣya): https://drkcv.org/Books/kcv8chap_21.htm",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "6.6": [
+   {
+    "hi": "दूसरे प्रश्नमें पहियेकी नाभि प्राण था; अब नाभि वह पुरुष है, जिसमें प्राण भी एक अरा है। घेरा घूमता है, नाभिके बीचका स्थान वहीं रहता है। शंकराचार्यके अनुसार कलाएँ उत्पत्ति, स्थिति और लय, तीनोंमें उसीपर टिकी हैं। फिर गुरु सब शिष्योंसे सीधे कहते हैं: उसे जानो, जिससे मृत्यु तुम्हें न सताये। शंकराचार्य इसका दूसरा पक्ष भी कहते हैं: उसे न जाना, तो मृत्युका दुःख बना ही रहेगा।",
+    "en": "In the second question prāṇa was the hub of the wheel; now the hub is the Person, in whom prāṇa too is one of the spokes. The rim goes round; the centre stays where it is. The parts rest on him, says Śaṅkara, in their birth, their staying and their dissolving. Then comes a direct word to all the disciples: know him, so that death may not afflict you. Śaṅkara gives the other side as well: if he is not known, the pain of death will remain.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the parts are set in the Person at the times of arising, staying and dissolving; O disciples, let death not afflict you; if the Person is not known you remain unhappy with the pain caused by death",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Praśna 6.6 (bhashya/prashna-upanishad.txt, ## 6.1.6)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "In 2.6 all is set in prāṇa like spokes in a hub; in 6.4 prāṇa is the first of the sixteen parts",
+      "type": "scripture",
+      "source": "prashna-upanishad 2.6 and 6.4",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "6.7": [
+   {
+    "hi": "छहों प्रश्नोंके उत्तर हो चुके। आरम्भमें पिप्पलादने कहा था “यदि हम जानते होंगे, तो सब बतायेंगे”; अब वे बताते हैं कि कुछ बचाकर नहीं रखा। रंगरामानुज मुनिके अनुसार गुरु यहाँ अपने ही ज्ञानकी सीमा बताते हैं: परब्रह्मका मेरा ज्ञान इतना ही है, इससे अधिक नहीं। शंकराचार्यके लिये जोर इसपर है कि इससे ऊँचा जानने योग्य कुछ है ही नहीं। दोनोंमें गुरु अपनी बात खोलकर रख देते हैं।",
+    "en": "All six questions have been answered. At the beginning Pippalāda had said, “if we know, we shall tell you everything”; now he tells them that nothing has been held back. For Raṅgarāmānuja the teacher is marking the limit of what he himself knows: my knowledge of the supreme Brahman goes this far and no further. For Śaṅkara the weight falls on this, that there is nothing higher to be known. In both, the teacher lays all he has open before them.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: this much is the supreme Brahman to be known; there is nothing higher than it to be known",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Praśna 6.7 (bhashya/prashna-upanishad.txt, ## 6.1.7)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Raṅgarāmānuja: his knowledge of the transcendent Brahman is only this much and not more",
+      "type": "commentary",
+      "source": "Raṅgarāmānuja's bhāṣya on Praśna 6.7, in English (Dr. KCV Works, vol. 8, Praśnopaniṣad Bhāṣya): https://drkcv.org/Books/kcv8chap_21.htm",
+      "check": "corrected",
+      "was": "the commentary had him hear modesty in the words; he only restates the limit"
+     },
+     {
+      "fact": "Pippalāda had said that if he knew he would tell them everything",
+      "type": "scripture",
+      "source": "prashna-upanishad 1.2",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "6.8": [
+   {
+    "hi": "जो हाथमें समिधा लेकर आये थे, वे अब फूल चढ़ाते और सिर झुकाते हैं। शंकराचार्य कहते हैं कि इस विद्याका मोल चुकानेको उन्हें कुछ नहीं सूझा। अज्ञान एक समुद्र है, जिसमें जन्म, बुढ़ापा और मृत्यु मगर-जैसे हैं; विद्या नाव है, और गुरु पार ले जानेवाले। जो पिता केवल शरीर देता है, वह भी सबसे पूज्य है; फिर जो सदाके लिये निर्भय कर दे, उसका क्या कहना! अन्तका प्रणाम एक गुरुपर नहीं रुकता, उन सब ऋषियोंतक जाता है जिनसे होकर यह ज्ञान आया।",
+    "en": "They had come with fuel-sticks in their hands; now they offer flowers and bow their heads. They could think of nothing, says Śaṅkara, that would repay this knowledge. Ignorance is an ocean, with birth, old age and death in it like crocodiles; knowledge is the boat, and the teacher takes them across. Even the father who gives only the body is most worthy of honour; what then of one who makes us fearless for ever? The last salutation does not stop at one teacher; it goes to all the seers through whom this knowledge has come.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: seeing nothing else to repay the knowledge, they worshipped him with handfuls of flowers at his feet and bowed heads; ignorance is an ocean with the sea-beasts of birth, age, death, sickness and sorrow, knowledge the boat; the father who gives only the body is most honoured, how much more the giver of complete fearlessness; the supreme seers are those who handed down the knowledge of Brahman",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Praśna 6.8 (bhashya/prashna-upanishad.txt, ## 6.1.8)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "They came with fuel-sticks in hand",
+      "type": "scripture",
+      "source": "prashna-upanishad 1.1",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ]
+ },
+ "skip": {
+  "6.iti": "closing words of the question"
+ },
+ "checked": true,
+ "applied": true
+}

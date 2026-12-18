@@ -829,5 +829,6 @@
  "dropped": {},
  "meaning_fixes": [],
  "new_shared": {},
- "checked": true
+ "checked": true,
+ "applied": true
 }

@@ -800,17 +800,18 @@
   ],
   "bal.19.cau3": [
    {
-    "hi": "परम्पराके अनुसार लुटेरे वाल्मीकि “राम” नहीं बोल सके, तो ऋषियोंने उन्हें “मरा मरा” जपनेको कहा, जो दोहरानेपर “राम राम” बन जाता है। पार्वतीजी भोजनसे पहले विष्णुसहस्रनामका पाठ करती थीं; शिवजीने बताया कि एक राम नाम उन हजार नामोंके समान है।",
-    "en": "By tradition Vālmīki, then a robber, could not say Rāma, so the sages had him repeat marā, marā, which as it goes round becomes Rāma, Rāma. Pārvatī used to recite the thousand names of Viṣṇu before eating; Śiva told her that the one name Rāma equals them all.",
+    "hi": "परम्पराके अनुसार वाल्मीकिजी पहले लुटेरे थे। ऋषियोंने उन्हें राम नाम उलटकर “मरा मरा” जपनेको कहा, जो दोहरानेपर “राम राम” बन जाता है। पार्वतीजी भोजनसे पहले विष्णुसहस्रनामका पाठ करती थीं; शिवजीने बताया कि एक राम नाम उन हजार नामोंके समान है।",
+    "en": "By tradition Vālmīki was once a robber. The sages had him repeat the name of Rāma reversed, marā, marā, which as it goes round becomes Rāma, Rāma. Pārvatī used to recite the thousand names of Viṣṇu before eating; Śiva told her that the one name Rāma equals them all.",
     "from": [
      0
     ],
     "facts": [
      {
-      "fact": "the robber Vālmīki could not say Rāma and repeated it reversed, marā",
-      "type": "tradition",
-      "source": "Gita Press, Śrī Rāmacaritamānasa (manas/meanings/en/gitapress.json), footnote to bal.19.cau3; https://www.hindu-blog.com/2013/04/story-of-mara-and-sage-valmiki-chanting.html",
-      "check": "confirmed"
+      "fact": "the robber Vālmīki was told by the sages to repeat the Name reversed, marā",
+      "type": "scripture",
+      "source": "Adhyātma Rāmāyaṇa, Ayodhyākāṇḍa 6.64-6.88, https://sanskritdocuments.org/doc_raama/adhyaatmaRamAyo.html; Gita Press, footnote to bal.19.cau3",
+      "check": "corrected",
+      "was": "a blog, and that he could not say Rāma; in the scripture the sages themselves give him the reversed Name (checked for the shared note valmiki-ulta-nam)"
      },
      {
       "fact": "Pārvatī recited the thousand names before eating; Śiva said one Rāma equals them",
@@ -2082,5 +2083,6 @@
  "dropped": {},
  "meaning_fixes": [],
  "new_shared": {},
- "checked": true
+ "checked": true,
+ "applied": true
 }

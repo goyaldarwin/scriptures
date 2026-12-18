@@ -1,31 +1,5 @@
 {
  "notes": {
-  "ayodhya.292.cau1": [
-   {
-    "hi": "जनकजी अपने ज्ञान और वैराग्यके लिये प्रसिद्ध थे; इसीसे वे विदेह कहलाते हैं, यानी जिसे देहका भी मोह नहीं। श्रीरामजीके प्रेमके आगे आज वही ज्ञान-वैराग्य उन्हें छोड़कर अलग हो गये।",
-    "en": "Janaka was famed for his knowledge and dispassion; he is called Videha, one who has no attachment even to the body. Before his love for Śrī Rāma, that very knowledge and dispassion have now left him.",
-    "facts": [
-     {
-      "fact": "Knowledge and dispassion themselves turned away from Janaka",
-      "type": "commentary",
-      "source": "manas ayodhya.292.cau1 (Gita Press Hindi)",
-      "check": null
-     },
-     {
-      "fact": "Janaka's mind was by nature all dispassion, and he was drawn by the sight of Rāma",
-      "type": "scripture",
-      "source": "manas bal.216.cau2",
-      "check": null
-     },
-     {
-      "fact": "videha: bodiless, a name of Janaka",
-      "type": "language",
-      "source": "Monier-Williams 1899, videha",
-      "check": null
-     }
-    ]
-   }
-  ],
   "ayodhya.292.cau2": [
    {
     "hi": "राजा दशरथने श्रीरामजीके वियोगमें प्राण छोड़ दिये; यही उनके प्रेमका प्रमाण था। जनकजी खुदपर ताना कसते हैं कि हम तो रामको और घने वनमें भेजकर जीते-जी घर लौटेंगे, और इसे अपना विवेक कहेंगे।",
@@ -35,13 +9,13 @@
       "fact": "Daśaratha gave up his life in separation from Rāma",
       "type": "scripture",
       "source": "manas ayodhya.155.do155",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The line is self-reproach: we did not die as Daśaratha did",
       "type": "commentary",
       "source": "manas ayodhya.292.cau2 (Gita Press Hindi)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -53,26 +27,27 @@
   ],
   "ayodhya.295.cau1": [
    {
-    "hi": "देवता चाहते हैं कि श्रीरामजी वनमें ही रहें और रावणको मारें। इसीलिये उन्होंने पहले भी सरस्वतीजीसे मन्थराकी बुद्धि फिरवायी थी। अब वे डरते हैं कि भरतजीका प्रेम श्रीरामजीको घर न लौटा ले जाय।",
+    "hi": "देवता चाहते हैं कि श्रीरामजी वनमें ही रहें और रावणको मारें। पहले भी उन्होंने इसीलिये सरस्वतीजीसे मन्थराकी बुद्धि फिरवायी थी। अब उन्हें डर है कि भरतजीके प्रेमसे श्रीरामजी घर न लौट जायँ।",
     "en": "The gods want Śrī Rāma to stay in the forest and kill Rāvaṇa. For this they had once before had Sarasvatī turn a mind, that of the maid Mantharā. Now they fear that Bharata's love may take Śrī Rāma home.",
     "facts": [
      {
       "fact": "At the gods' request Sarasvatī went to Ayodhyā and turned Mantharā's mind",
       "type": "scripture",
       "source": "manas ayodhya.12.cau1-ayodhya.12.do12",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The purpose was the killing of the demons through Rāma's exile",
-      "type": "scripture",
-      "source": "manas ayodhya.12.cau4 (Gita Press Hindi)",
-      "check": null
+      "type": "commentary",
+      "source": "manas ayodhya.11.do11; ayodhya.12.cau4 (Gita Press Hindi, in brackets)",
+      "check": "corrected",
+      "was": "the source was only the bracketed words of Gita Press, given as scripture; the gods' own words are at ayodhya.11.do11"
      },
      {
       "fact": "The gods fear Rāma is ruled by love and reserve",
       "type": "scripture",
       "source": "manas ayodhya.294.do294",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -97,22 +72,28 @@
     "key": "varaha"
    }
   ],
+  "ayodhya.301.cau2": [
+   {
+    "key": "four-fruits"
+   }
+  ],
   "ayodhya.301.so301": [
    {
-    "hi": "लोग श्रीरामजीके वियोगके दुःखसे पहले ही मरे-जैसे हैं। इन्द्र उन्हींपर अपनी माया डाल रहा है, ताकि वे उचटकर घर लौट जायँ और श्रीरामजी वनमें रहकर देवताओंका काम करें।",
-    "en": "The people are already as good as dead with the grief of losing Śrī Rāma. It is on them that Indra casts his māyā, so that they grow restless and go home, and Śrī Rāma stays in the forest to do the gods' work.",
+    "hi": "लोग श्रीरामजीके वियोगके दुःखसे पहले ही मरे-जैसे हैं। इन्द्र उन्हींपर अपनी माया डाल रहा है, ताकि वे उचटकर घर लौट जायँ और श्रीरामजी वनमें ही रहें।",
+    "en": "The people are already as good as dead with the grief of losing Śrī Rāma. It is on them that Indra casts his māyā, so that they grow restless and go home, and Śrī Rāma stays in the forest.",
     "facts": [
      {
       "fact": "The gods spread a māyā of fear, confusion, discontent and restlessness over the people",
       "type": "scripture",
       "source": "manas ayodhya.295.do295; ayodhya.302.cau2-ayodhya.302.cau3",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The gods' purpose is that Rāma stay in the forest",
       "type": "scripture",
-      "source": "manas ayodhya.12.cau1-ayodhya.12.cau4; ayodhya.294.do294",
-      "check": null
+      "source": "manas ayodhya.11.do11; ayodhya.294.do294",
+      "check": "corrected",
+      "was": "the wish itself is stated at ayodhya.11.do11, not in 12.cau1-12.cau4"
      }
     ]
    }
@@ -126,7 +107,7 @@
       "fact": "Pāka joined the battle, and Indra cut off the heads of Bala and Pāka with the thunderbolt",
       "type": "scripture",
       "source": "bhagavata-purana 8.11.19; 8.11.28",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -140,13 +121,13 @@
       "fact": "Pāṇini 6.4.133, śvayuvamaghonām ataddhite, treats śvan, yuvan and maghavan together",
       "type": "language",
       "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.4.133.htm",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The verse alludes to this rule",
       "type": "commentary",
       "source": "manas ayodhya.302.cau4 (Gita Press Hindi)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -158,65 +139,65 @@
   ],
   "ayodhya.306.cau1": [
    {
-    "key": "shesha-mouths"
-   }
-  ],
-  "ayodhya.306.cau2": [
-   {
-    "hi": "त्रिवेणी प्रयागमें गंगा, यमुना और सरस्वतीका संगम है, जहाँ स्नान करनेसे सब मंगल मिलते हैं। यहाँ बड़ोंकी आज्ञा मानना ही वह त्रिवेणी है; उसकी तीन धाराएँ हैं यश, सद्गति और ऐश्वर्य।",
-    "en": "At the Triveṇī in Prayāga three rivers meet, the Gaṅgā, the Yamunā and the Sarasvatī, and bathing brings every blessing. Here obeying one's elders is itself that holy meeting, and its three streams are fame, a blessed end and prosperity.",
+    "hi": "माना जाता है कि सारी पृथ्वी शेषनागके सिरपर टिकी है। वैसे ही सारा धर्म बड़ोंकी आज्ञा माननेपर टिका है।",
+    "en": "It is believed that the whole earth rests on the head of the serpent Śeṣa. In the same way, all dharma rests on obeying one's elders.",
     "facts": [
      {
-      "fact": "Gaṅgā, Sarasvatī and Yamunā meet at Prayāga, the Triveṇī",
+      "fact": "The whole earth rests on one of the thousand heads of Ananta (Śeṣa)",
       "type": "scripture",
-      "source": "manas bal.2.cau4-bal.2.cau5; bal.44.cau2",
-      "check": null
+      "source": "bhagavata-purana 5.25.2; manas ayodhya.126.cha1",
+      "check": "confirmed"
      },
      {
-      "fact": "The Triveṇī gives every blessing",
-      "type": "scripture",
-      "source": "manas ayodhya.106.cau3",
-      "check": null
+      "fact": "Obeying mother, father, guru and master is like Śeṣa in bearing up the earth of dharma",
+      "type": "commentary",
+      "source": "manas ayodhya.306.cau1 (Gita Press Hindi)",
+      "check": "confirmed"
      }
     ]
    }
   ],
+  "ayodhya.306.cau2": [
+   {
+    "key": "triveni"
+   }
+  ],
   "ayodhya.306.do306": [
    {
-    "hi": "हाथ, पैर और आँखें मेहनत करके जो लाते हैं, मुखको दे देते हैं। मुख भी उसे अपने पास नहीं रखता, पूरे शरीरको पहुँचा देता है। सेवक और स्वामीका प्रेम भी ऐसा ही हो। यही बात आगे दोहा ३१५ में खोली गयी है।",
-    "en": "Hands, feet and eyes work, and give what they bring to the mouth. The mouth does not keep it, but sends it on to the whole body. The love of servant and master should be like this. Dohā 315, further on, opens up the same thought.",
+    "hi": "हाथ, पैर और आँखें मेहनत करके जो लाते हैं, मुखको दे देते हैं। मुख भी उसे अपने पास नहीं रखता, पूरे शरीरको पहुँचा देता है। सेवक और स्वामीका प्रेम भी ऐसा ही हो (दोहा ३१५ भी देखें)।",
+    "en": "Hands, feet and eyes work, and give what they bring to the mouth. The mouth does not keep it, but sends it on to the whole body. The love of servant and master should be like this (see also dohā 315).",
     "facts": [
      {
       "fact": "The mouth alone eats and drinks, but nourishes every limb with discernment",
       "type": "scripture",
       "source": "manas ayodhya.315.do315",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "ayodhya.307.do307": [
    {
-    "hi": "राजतिलकमें राजाको तीर्थोंके पवित्र जलसे नहलाया जाता था। भरतजी यह जल इस आशासे साथ लाये थे कि वनमें ही श्रीरामजीका अभिषेक करके उन्हें लौटा ले चलेंगे।",
-    "en": "At a coronation the king was bathed with sacred water from the holy places. Bharata had brought this water with him, hoping to crown Śrī Rāma in the forest itself and take him home.",
+    "hi": "राजतिलकमें राजाको तीर्थोंके पवित्र जलसे नहलाया जाता था। भरतजी यह जल साथ लाये थे कि वनमें ही श्रीरामजीका अभिषेक कर दें।",
+    "en": "At a coronation the king was bathed with sacred water from the holy places. Bharata had brought this water so that Śrī Rāma could be crowned in the forest itself.",
     "facts": [
      {
       "fact": "Water of all the holy places was ordered for Rāma's coronation",
       "type": "scripture",
       "source": "manas ayodhya.6.cau1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Sugrīva was consecrated with water from the rivers, holy places and seas",
       "type": "scripture",
       "source": "valmiki-ramayana kishkindha.26.37 (Gita Press Hindi)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Bharata brought the water and all that the coronation needed, so that Rāma might be given the kingdom in the forest itself",
       "type": "scripture",
       "source": "manas ayodhya.307.do307; ayodhya.187.cau2",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -230,27 +211,26 @@
       "fact": "Bharat Koop is a huge well near Bharatpur village, about 20 km west of Chitrakoot; bathing there equals bathing in all tīrthas",
       "type": "tradition",
       "source": "https://chitrakoot.nic.in/?p=2809",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
+  "ayodhya.312.cau4": [
+   {
+    "key": "pahar"
+   }
+  ],
   "ayodhya.313.cau1": [
    {
-    "hi": "दिन विदाईके लिये शुभ है। पर यह कहना मेहमानोंसे जानेको कहना होगा, इसलिये श्रीरामजी संकोचमें चुप हैं। भरतजी उनका मन समझकर खुद विदा माँगते हैं।",
-    "en": "The day is a lucky one for setting out on the journey home. But to say so would be to ask his guests to leave, and so Śrī Rāma is too shy to speak. Bharata understands and asks leave himself.",
+    "hi": "दिन विदाईके लिये शुभ है। पर यह कहना मेहमानोंसे जानेको कहना होगा, इसलिये श्रीरामजी संकोचमें चुप हैं।",
+    "en": "The day is a lucky one for setting out on the journey home. But to say so would be to ask his guests to leave, and so Śrī Rāma is too shy to speak.",
     "facts": [
      {
       "fact": "The day was good for sending them all off",
       "type": "commentary",
       "source": "manas ayodhya.313.cau1 (Gita Press Hindi and English)",
-      "check": null
-     },
-     {
-      "fact": "Bharata, seeing Rāma's mind, rose and asked for his command to go",
-      "type": "scripture",
-      "source": "manas ayodhya.313.cau3-ayodhya.313.cau4",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -258,66 +238,6 @@
   "ayodhya.314.cau4": [
    {
     "key": "swan-milk"
-   }
-  ],
-  "ayodhya.316.cau1": [
-   {
-    "hi": "जैसे मनकी एक इच्छामें आगेके सारे काम छिपे रहते हैं, वैसे ही राजाका सारा धर्म पिछले दोहेकी एक बातमें छिपा है: मुखकी तरह लो, पर पूरे शरीरको पालो।",
-    "en": "As one wish in the mind holds hidden within it all the deeds that will follow, so the whole duty of a king lies hidden in the one thought of the dohā before: take as the mouth takes, but feed the whole body.",
-    "facts": [
-     {
-      "fact": "'This much' points to the mouth that feeds all the limbs",
-      "type": "scripture",
-      "source": "manas ayodhya.315.do315",
-      "check": null
-     },
-     {
-      "fact": "The whole of a king's dharma is contained in this, as a wish lies hidden in the mind",
-      "type": "commentary",
-      "source": "manas ayodhya.316.cau1 (Gita Press Hindi)",
-      "check": null
-     }
-    ]
-   }
-  ],
-  "ayodhya.316.cau2": [
-   {
-    "hi": "पादुकाएँ राजाकी जगह राज करनेका चिह्न हैं। भरतजी राज्य अपना नहीं मानते। वे इन्हें सिंहासनपर रखेंगे और श्रीरामजीके सेवक बनकर चौदह बरस काम चलायेंगे।",
-    "en": "The sandals stand for the king himself. Bharata does not count the kingdom as his own. He will set them on the throne and carry on the work for the fourteen years as Śrī Rāma's servant.",
-    "facts": [
-     {
-      "fact": "Bharata seated the sandals on the throne and did the royal work by asking their command",
-      "type": "scripture",
-      "source": "manas ayodhya.323.do323; ayodhya.325.do325",
-      "check": null
-     },
-     {
-      "fact": "He held the kingdom as a trust from Rāma, the sandals as good as his feet",
-      "type": "scripture",
-      "source": "valmiki-ramayana ayodhya.115.14-ayodhya.115.20",
-      "check": null
-     }
-    ]
-   }
-  ],
-  "ayodhya.317.cau1": [
-   {
-    "hi": "उचाट न होता, तो लोग श्रीरामजीसे बिछुड़नेका दुःख पूरा-पूरा सहते और जी न पाते। इन्द्रने अपने स्वार्थसे लोगोंका मन उचाटा था, पर उसी उचाटने उनके प्राण बचा लिये।",
-    "en": "Had their minds not been made restless, the people would have felt the whole pain of parting from Śrī Rāma and could not have lived. Indra unsettled them for his own ends, yet that very restlessness saved their lives.",
-    "facts": [
-     {
-      "fact": "But for the restlessness (uccāṭana) all would have died of the parting",
-      "type": "commentary",
-      "source": "manas ayodhya.317.cau1 (Gita Press Hindi)",
-      "check": null
-     },
-     {
-      "fact": "Indra spread the restlessness",
-      "type": "scripture",
-      "source": "manas ayodhya.302.cau2; ayodhya.316.do316",
-      "check": null
-     }
-    ]
    }
   ],
   "ayodhya.317.cau4": [
@@ -334,93 +254,69 @@
       "fact": "Vasiṣṭha and Vāmadeva were Daśaratha's priests; Jābāli was among his counsellors",
       "type": "scripture",
       "source": "valmiki-ramayana bala.7.5 (verses 4-5); ayodhya.113.2",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "ayodhya.321.cau4": [
    {
-    "hi": "देवताओंका दुःख रावण है। उसने उनके लोक उजाड़ दिये थे और सब देवताओंको अपने वशमें कर रखा था। वे इसी दुःखसे छूटनेकी आशामें श्रीरामजीको वनमें रोकना चाहते थे।",
-    "en": "The gods' trouble is Rāvaṇa. He had emptied their worlds and brought them all under his power. It was in the hope of being freed from him that they wanted to keep Śrī Rāma in the forest.",
+    "hi": "देवताओंका दुःख रावण है। उसके डरसे वे अपने लोक छोड़कर भागे थे, और उसने सारे संसारको अपने वशमें कर रखा था।",
+    "en": "The gods' trouble is Rāvaṇa. In fear of him they had fled from their own worlds, and he had brought the whole world under his power.",
     "facts": [
      {
-      "fact": "Rāvaṇa found the worlds of the guardians empty; the gods fled to Meru's caves; all came under his power",
+      "fact": "The gods fled to Meru's caves and Rāvaṇa found the worlds of the guardians empty; he brought the whole world under his power",
       "type": "scripture",
-      "source": "manas bal.182.cau3-bal.182.cau6",
-      "check": null
+      "source": "manas bal.182.cau3-bal.182.cau6; bal.182.do182क",
+      "check": "corrected",
+      "was": "the note said that Rāvaṇa had laid their worlds waste; the Mānas says that the gods had fled and he found them empty"
      },
      {
-      "fact": "The gods wanted Rāma's exile for their own cause",
-      "type": "scripture",
-      "source": "manas ayodhya.12.cau1-ayodhya.12.cau4",
-      "check": null
+      "fact": "Seeing Śrī Rāma, the gods tell him their own troubles",
+      "type": "commentary",
+      "source": "manas ayodhya.321.cau4 (Gita Press Hindi)",
+      "check": "confirmed"
      }
     ]
    }
   ],
   "ayodhya.321.do321": [
    {
-    "hi": "सीताजी भक्ति हैं, श्रीरामजी ज्ञान और लक्ष्मणजी वैराग्य। जैसे ये तीनों उस कुटीमें साथ रहते हैं, वैसे ही भक्ति, ज्ञान और वैराग्य भी साथ-साथ शोभा पाते हैं।",
-    "en": "Sītā is devotion, Śrī Rāma knowledge and Lakṣmaṇa dispassion. As the three live together in that hut, so devotion, knowledge and dispassion are at their most beautiful together.",
+    "hi": "यहाँ सीताजी भक्ति-जैसी, श्रीरामजी ज्ञान-जैसे और लक्ष्मणजी वैराग्य-जैसे कहे गये हैं।",
+    "en": "Here Sītā is likened to devotion, Śrī Rāma to knowledge and Lakṣmaṇa to dispassion.",
     "facts": [
      {
       "fact": "Lakṣmaṇa, Sītā and the Lord answer to dispassion, devotion and knowledge, in that order",
       "type": "commentary",
       "source": "manas ayodhya.321.do321 (Gita Press Hindi)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Sītā is likened to devotion embodied",
       "type": "scripture",
       "source": "manas ayodhya.239.do239",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "ayodhya.324.cau1": [
    {
-    "hi": "नन्दिग्राम अयोध्याके पास एक गाँव है। श्रीरामजी वनमें थे, इसलिये भरतजी भी महलमें नहीं रहे। आज यह स्थान अयोध्यासे लगभग १५ किलोमीटर दक्षिणमें माना जाता है।",
-    "en": "Nandigrāma is a village near Ayodhyā. Since Śrī Rāma was living in the forest, Bharata too would not live in the palace. The place is shown today about 15 km south of Ayodhyā.",
+    "hi": "नन्दिग्राम अयोध्याके पास एक गाँव है। श्रीरामजी वनमें थे, इसलिये भरतजी भी महलमें नहीं रहे।",
+    "en": "Nandigrāma is a village near Ayodhyā. Since Śrī Rāma was living in the forest, Bharata too would not live in the palace.",
     "facts": [
      {
       "fact": "Bharata lived at Nandigrāma in hermit's garb and looked after the kingdom from there",
       "type": "scripture",
       "source": "valmiki-ramayana ayodhya.115.2; ayodhya.115.22-ayodhya.115.24",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "Nandigram is about 15 km south of Ayodhya city",
+      "fact": "Nandigrāma is a village in Ayodhya district, south of the city",
       "type": "tradition",
       "source": "https://inditales.com/nandigram-ayodhya-bharat-tirtha/",
-      "check": null
-     }
-    ]
-   }
-  ],
-  "ayodhya.324.cau2": [
-   {
-    "hi": "वनमें श्रीरामजी धरतीपर कुश और पत्ते बिछाकर सोते हैं। भरतजीने धरती खोदकर अपना बिछौना उससे भी नीचे लगाया। भाव यह है कि सेवककी जगह स्वामीसे नीचे हो।",
-    "en": "In the forest Śrī Rāma sleeps on kuśa grass and leaves spread on the ground. Bharata dug into the ground and made his bed lower still. The feeling is that a servant's place should be below his master's.",
-    "facts": [
-     {
-      "fact": "Rāma sleeps on the ground on kuśa and leaves",
-      "type": "scripture",
-      "source": "manas ayodhya.211.do211; ayodhya.199.cau1",
-      "check": null
-     },
-     {
-      "fact": "Bharata dug the ground and laid his kuśa bed inside it",
-      "type": "commentary",
-      "source": "manas ayodhya.324.cau2 (Gita Press Hindi)",
-      "check": null
-     },
-     {
-      "fact": "The reason, a servant's place below his master's, is a reading; the verse does not state it",
-      "type": "commentary",
-      "source": "our reading of manas ayodhya.324.cau2 beside ayodhya.211.do211",
-      "check": null
+      "check": "corrected",
+      "was": "the note gave the distance as about 15 km; other pages say 19 km, so the figure is left out"
      }
     ]
    }
@@ -436,42 +332,43 @@
     "en": "The campaka flower is very fragrant, yet it is believed that the bee never settles on it. In the same way Bharata lives in the midst of all that splendour and does not touch it.",
     "facts": [
      {
-      "fact": "Bees are said not to go near champaka flowers",
+      "fact": "Bees do not go to the campaka, for all its rare fragrance",
       "type": "tradition",
-      "source": "https://www.poemhunter.com/poem/flower-8-the-champaka-flower/ (the poem and the poet's note)",
-      "check": null
+      "source": "Mahāsubhāṣitasaṃgraha 1226, https://www.wisdomlib.org/sanskrit/quote/mss/subhashita-1226",
+      "check": "corrected",
+      "was": "the source was a modern poem on poemhunter.com; an old Sanskrit verse says it"
      },
      {
       "fact": "Bharata lives unattached, as the bee in a campaka garden",
       "type": "commentary",
       "source": "manas ayodhya.324.cau4 (Gita Press Hindi)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "ayodhya.324.do324": [
    {
-    "hi": "माना जाता है कि चातक धरतीका पानी नहीं पीता, केवल वर्षाकी बूँद पीता है; और हंस मिले हुए दूध-पानीमेंसे दूध अलग कर लेता है। जब पक्षी भी अपनी टेक और विवेकसे सराहे जाते हैं, तो श्रीरामजीके प्यारे भरतजीके लिये भोग छोड़ना कौन-सी बड़ी बात है।",
-    "en": "The cātaka is believed to drink no water from the ground, only raindrops, and the swan to take the milk out of milk mixed with water. If even birds are praised for such resolve and discernment, then for Bharata, so dear to Śrī Rāma, giving up pleasures is no great feat.",
+    "hi": "माना जाता है कि चातक धरतीका पानी नहीं पीता, केवल वर्षाकी बूँद पीता है; और हंस मिले हुए दूध-पानीमेंसे दूध अलग कर लेता है। जब पक्षी भी ऐसे सराहे जाते हैं, तो भरतजीके लिये भोग छोड़ना कौन-सी बड़ी बात है।",
+    "en": "The cātaka is believed to drink no water from the ground, only raindrops, and the swan to take the milk out of milk mixed with water. If even birds win praise in this way, then for Bharata giving up pleasures is no great feat.",
     "facts": [
      {
       "fact": "The cātaka is said to live on raindrops",
       "type": "tradition",
       "source": "Monier-Williams 1899, cātaka",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The cātaka's vow is not to drink water lying on the earth; the swan parts milk from water",
       "type": "commentary",
       "source": "manas ayodhya.324.do324 (Gita Press Hindi)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The swan takes milk and leaves water",
       "type": "scripture",
       "source": "manas bal.6.do6",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -488,26 +385,20 @@
   ],
   "aranya.0.shloka1": [
    {
-    "hi": "भागवतमें कथा है कि रुद्र यानी शिवजी ब्रह्माजीकी भौंहोंके बीचसे प्रकट हुए थे, इसीलिये वे यहाँ ब्रह्माजीके कुलके कहे गये हैं। उपनिषद् कहते हैं कि वायु आकाशसे जन्मी है, इसलिये बादल उड़ानेवाला पवन आकाशका पुत्र है।",
-    "en": "The Bhāgavata tells that Rudra, Śiva, appeared from between Brahmā's eyebrows, and so he is said here to be of Brahmā's line. The Upaniṣad says that air was born of space, and so the wind that scatters the clouds is a child of the sky.",
+    "hi": "भागवतमें कथा है कि रुद्र यानी शिवजी ब्रह्माजीकी भौंहोंके बीचसे प्रकट हुए थे, इसीलिये वे यहाँ ब्रह्माजीके कुलके कहे गये हैं।",
+    "en": "The Bhāgavata tells that Rudra, Śiva, appeared from between Brahmā's eyebrows, and so he is said here to be of Brahmā's line.",
     "facts": [
      {
       "fact": "Rudra was born from between Brahmā's brows",
       "type": "scripture",
       "source": "bhagavata-purana 3.12.7-3.12.10",
-      "check": null
-     },
-     {
-      "fact": "From space (ākāśa) came air",
-      "type": "scripture",
-      "source": "taittiriya-upanishad 2.1.1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "brahmakula is read as descended from Brahmā",
       "type": "commentary",
       "source": "manas aranya.0.shloka1 (Gita Press Hindi)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -521,7 +412,7 @@
       "fact": "Sphatik Shila is a boulder on the Mandakini, upstream of Ram Ghat, where Jayanta as a crow is said to have pecked Sītā's foot",
       "type": "tradition",
       "source": "https://chitrakoot.nic.in/?p=2809",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -540,7 +431,7 @@
       "fact": "Brahmā's missile cannot be made fruitless; it destroyed the crow's right eye and his life was spared",
       "type": "scripture",
       "source": "valmiki-ramayana sundara.38.33-sundara.38.35",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -572,28 +463,10 @@
   ],
   "aranya.5.cau8": [
    {
-    "hi": "रौरव एक नरक है, जहाँ रुरु नामके साँपसे भी क्रूर जीव सताते हैं। कल्प ब्रह्माजीका एक दिन है, जिसमें चारों युग हजार बार बीतते हैं।",
-    "en": "Raurava is a hell where creatures called rurus, crueller than snakes, torment those who fall there. A kalpa is one day of Brahmā, in which the four ages pass a thousand times.",
-    "facts": [
-     {
-      "fact": "Raurava is named from the rurus, creatures crueller than serpents, who torment the sinner there",
-      "type": "scripture",
-      "source": "bhagavata-purana 5.26.10-5.26.11",
-      "check": null
-     },
-     {
-      "fact": "A thousand rounds of the four ages make one day of Brahmā",
-      "type": "scripture",
-      "source": "bhagavata-purana 3.11.22",
-      "check": null
-     },
-     {
-      "fact": "Brahmā's day is called a kalpa",
-      "type": "scripture",
-      "source": "bhagavata-purana 12.4.2",
-      "check": null
-     }
-    ]
+    "key": "raurava"
+   },
+   {
+    "key": "kalpa"
    }
   ],
   "aranya.5.so5क": [
@@ -615,39 +488,40 @@
       "fact": "Lakṣmī, risen from the churned ocean, sought a faultless one and found none among gods and sages",
       "type": "scripture",
       "source": "bhagavata-purana 8.8.19-8.8.22",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "She chose Viṣṇu and garlanded him",
       "type": "scripture",
       "source": "bhagavata-purana 8.8.23-8.8.24",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "She rose from the churned ocean",
       "type": "scripture",
       "source": "bhagavata-purana 8.8.8",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "aranya.7.cau2": [
    {
-    "hi": "श्रीरामजी ब्रह्म हैं, लक्ष्मणजी जीव और बीचमें सीताजी भगवान्‌की शक्ति माया। जीव ब्रह्मके पीछे-पीछे चलता है, और दोनोंके बीच माया रहती है। यहाँ माया धोखा नहीं, प्रभुकी अपनी सुन्दर शक्ति है।",
-    "en": "Śrī Rāma is Brahman, Lakṣmaṇa the individual soul, and Sītā between them māyā, the Lord's own power. The soul follows behind Brahman, and māyā stands between the two. Here māyā is not deceit but the Lord's own lovely power.",
+    "hi": "सीताजीको यहाँ माया इस अर्थमें कहा है कि वे भगवान्‌की अपनी शक्ति हैं, जो उनका रुख पाकर जगत्‌को रचती, पालती और समेटती हैं (अयोध्याकाण्ड, दोहा १२६)।",
+    "en": "Sītā is called māyā here as the Lord's own power, who at a sign from him creates the world, keeps it and draws it in again (Ayodhyākāṇḍa, dohā 126).",
     "facts": [
      {
-      "fact": "Rāma walks ahead, Lakṣmaṇa behind, Sītā between, like māyā between Brahman and the soul",
+      "fact": "Sītā is the māyā of the Lord, who creates, keeps and dissolves the world at his wish",
       "type": "scripture",
-      "source": "manas aranya.7.cau1-aranya.7.cau2; ayodhya.123.cau1",
-      "check": null
+      "source": "manas ayodhya.126.cha1",
+      "check": "corrected",
+      "was": "the note said that māyā here is not deceit but a lovely power, which no source said; the Mānas itself says what Sītā as māyā is"
      },
      {
       "fact": "Sītā is the Lord's Śakti",
       "type": "scripture",
       "source": "manas aranya.4.cha6",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -660,22 +534,23 @@
      {
       "fact": "Virādha was the gandharva Tumburu, cursed by Kubera, to be freed when Rāma killed him",
       "type": "scripture",
-      "source": "valmiki-ramayana aranya.4.16-aranya.4.19",
-      "check": null
+      "source": "valmiki-ramayana aranya.4.16; aranya.4.21",
+      "check": "corrected",
+      "was": "the verses 17-21 stand together as aranya.4.21"
      }
     ]
    }
   ],
   "aranya.8.cau1": [
    {
-    "hi": "वाल्मीकि-रामायणमें शरभंग मुनिको लेने खुद इन्द्र आये थे, क्योंकि तपसे उन्होंने ब्रह्मलोक जीत लिया था। पर श्रीरामजीके पास होनेकी बात जानकर वे उनसे मिले बिना नहीं गये।",
-    "en": "In Vālmīki's Rāmāyaṇa Indra himself came to fetch the sage Śarabhaṅga, who had won Brahmā's world by his austerity. But when he knew that Śrī Rāma was near, he would not go without seeing him.",
+    "hi": "वाल्मीकि-रामायणमें शरभंग मुनिको ब्रह्मलोक ले जानेके लिये खुद इन्द्र आये थे। पर श्रीरामजीके पास होनेकी बात जानकर मुनि उनसे मिले बिना नहीं गये।",
+    "en": "In Vālmīki's Rāmāyaṇa Indra himself came to take the sage Śarabhaṅga to Brahmā's world. But when the sage knew that Śrī Rāma was near, he would not go without seeing him.",
     "facts": [
      {
       "fact": "Indra wished to take Śarabhaṅga to Brahmaloka, won by penance; he would not go without seeing Rāma",
       "type": "scripture",
       "source": "valmiki-ramayana aranya.5.21-aranya.5.31",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -687,46 +562,46 @@
   ],
   "aranya.9.cau1": [
    {
-    "hi": "एक मुक्तिमें जीव ब्रह्ममें ऐसे मिल जाता है, जैसे बूँद समुद्रमें। पर प्रेमी भक्त यह नहीं चाहता; वह अलग रहकर प्रभुकी सेवा और दर्शनका सुख चाहता है। राजा दशरथने भी यही चुना था, जैसा लंकाकाण्ड, दोहा ११२ में कहा है।",
-    "en": "In one kind of liberation the soul merges in Brahman, as a drop in the ocean. But a loving devotee does not want this; he wishes to remain separate, and to have the joy of serving and seeing the Lord. King Daśaratha chose the same, as the Laṅkākāṇḍa says at dohā 112.",
+    "hi": "एक मुक्तिमें जीव ब्रह्ममें मिल जाता है। पर प्रेमी भक्त यह नहीं चाहता; वह अलग रहकर प्रभुकी भक्ति ही चाहता है। राजा दशरथने भी यही चुना था (लंकाकाण्ड, दोहा ११२)।",
+    "en": "In one kind of liberation the soul merges in Brahman. But a loving devotee does not want this; he wishes to remain separate and to go on loving the Lord. King Daśaratha chose the same (Laṅkākāṇḍa, dohā 112).",
     "facts": [
      {
       "fact": "Daśaratha set his heart on the devotion of separateness and so did not take the liberation of merging",
       "type": "scripture",
       "source": "manas lanka.112.cau3",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Worshippers of the saguṇa form do not take such liberation; Rāma gives them devotion",
       "type": "scripture",
       "source": "manas lanka.112.cau4",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "aranya.10.cau9": [
    {
-    "hi": "चार भुजाओंवाला रूप भी उन्हीं प्रभुका विष्णुरूप है। पर सुतीक्ष्णजीका मन धनुष लिये वनवासी श्रीरामजीमें बसा है। जिस रूपसे प्रेम हो, उसके छिपते ही भक्त बेचैन हो जाता है; अगली चौपाईमें यही होता है।",
-    "en": "The four-armed form is the same Lord, as Viṣṇu. But Sutīkṣṇa's heart is set on Śrī Rāma of the forest, bow in hand. When the form he loves is hidden, a devotee cannot rest, and that is what happens in the next verse.",
+    "hi": "चार भुजाओंवाला रूप भी उन्हीं प्रभुका विष्णुरूप है। पर सुतीक्ष्णजीका मन धनुष लिये वनवासी श्रीरामजीमें बसा है, इसलिये वह रूप छिपते ही वे बेचैन होकर जाग उठेंगे।",
+    "en": "The four-armed form is the same Lord, as Viṣṇu. But Sutīkṣṇa's heart is set on Śrī Rāma of the forest, bow in hand, and so when that form is hidden he will start up in distress.",
     "facts": [
      {
       "fact": "When the royal form was hidden and the four-armed one shown, the sage started up in distress",
       "type": "scripture",
       "source": "manas aranya.10.cau9-aranya.10.cau10",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Sutīkṣṇa asks that Rāma the forest-dweller, with bow and arrows, live in his heart",
       "type": "scripture",
       "source": "manas aranya.11.cau9-aranya.11.do11",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The Lord's form with four arms, conch, mace, lotus and discus is Viṣṇu's",
       "type": "scripture",
       "source": "bhagavata-purana 8.18.1",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -738,20 +613,27 @@
   ],
   "aranya.10.cau12": [
    {
-    "hi": "तमाल एक गहरे साँवले रंगका पेड़ है। श्रीरामजीका साँवला शरीर तमाल-जैसा है, और गोरे मुनि सोनेके पेड़-जैसे।",
-    "en": "The tamāla is a tree of very dark hue. Śrī Rāma's dark body is like the tamāla, and the fair sage like a tree of gold.",
+    "hi": "तमाल गहरे साँवले रंगका पेड़ है। साँवले श्रीरामजी तमाल-जैसे हैं, और मुनि सोनेके पेड़-जैसे।",
+    "en": "The tamāla is a tree of very dark hue. The dark Śrī Rāma is like the tamāla, and the sage like a tree of gold.",
     "facts": [
      {
       "fact": "Rāma's body is dark like the tamāla tree",
       "type": "scripture",
       "source": "manas bal.209.cau1; ayodhya.115.cau3",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "tamāla: a tree with very dark bark",
       "type": "language",
       "source": "Monier-Williams 1899, tamāla",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śrī Rāma meeting the sage is like a tamāla embracing a tree of gold",
+      "type": "commentary",
+      "source": "manas aranya.10.cau12 (Gita Press Hindi)",
+      "check": "corrected",
+      "was": "the note called the sage fair; no source says so"
      }
     ]
    }
@@ -773,27 +655,27 @@
       "fact": "He is equal, without attachment or anger, yet acts equally or unequally according to the heart of devotee and non-devotee",
       "type": "scripture",
       "source": "manas ayodhya.219.cau2-ayodhya.219.cau3",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "aranya.11.cau9": [
    {
-    "hi": "खर रावणका भाई है। श्रीरामजी उसे आगे इसी काण्डमें दोहा २० के पास मारेंगे। मुनि उस घटनासे पहले ही उन्हें ‘खरारि’ यानी खरका शत्रु कह रहे हैं।",
-    "en": "Khara is a brother of Rāvaṇa. Śrī Rāma will kill him later in this kāṇḍa, near dohā 20. The sage calls him Kharāri, the foe of Khara, even before it has happened.",
+    "hi": "खर रावणका भाई है, जिसे श्रीरामजी आगे इसी काण्डमें मारेंगे (दोहा २०)। मुनि उस घटनासे पहले ही उन्हें “खरारि” यानी खरका शत्रु कह रहे हैं।",
+    "en": "Khara is a brother of Rāvaṇa, whom Śrī Rāma will kill later in this kāṇḍa (dohā 20). The sage calls him Kharāri, the foe of Khara, even before it has happened.",
     "facts": [
      {
       "fact": "Khara is called brother by Rāvaṇa",
       "type": "scripture",
       "source": "valmiki-ramayana aranya.36.3 (Gita Press Hindi)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Khara and his army are killed in the Araṇyakāṇḍa, dohā 20-21",
       "type": "scripture",
       "source": "manas aranya.20.do20क; aranya.21.cau3",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -801,26 +683,6 @@
   "aranya.12.cau1": [
    {
     "key": "agastya-birth"
-   }
-  ],
-  "aranya.12.cau2": [
-   {
-    "hi": "परम्परामें कथा है कि अगस्त्यजीने सुतीक्ष्णजीसे गुरुदक्षिणामें यही माँगा था कि श्रीरामजीको मेरे पास ले आओ। अब उन्हें दक्षिणा भी चुकानी है और प्रभुका साथ भी मिल रहा है, पर कहते हैं कि इसमें आपपर कोई एहसान नहीं। इसी चतुराईपर दोनों भाई हँसे।",
-    "en": "Tradition tells that the fee Agastya asked of his pupil Sutīkṣṇa was to bring Śrī Rāma to him. So the sage can now pay his debt and enjoy the Lord's company too, while saying that he is doing the Lord no favour. It is at this cleverness that the brothers laugh.",
-    "facts": [
-     {
-      "fact": "Agastya asked Sutīkṣṇa, as guru-dakṣiṇā, to bring Rāma to him, and not to return without him",
-      "type": "tradition",
-      "source": "https://www.hindu-blog.com/2020/03/story-sutikshana-and-lord-ram-greatness.html",
-      "check": null
-     },
-     {
-      "fact": "Rāma saw the sage's cleverness and both brothers laughed",
-      "type": "scripture",
-      "source": "manas aranya.12.cau2",
-      "check": null
-     }
-    ]
    }
   ],
   "aranya.12.do12": [
@@ -850,40 +712,28 @@
   ],
   "aranya.15.cau4": [
    {
-    "hi": "सिद्धियाँ योगसे मिलनेवाली शक्तियाँ हैं, जैसे कण-जितना छोटा या बहुत बड़ा हो जाना। तीन गुण हैं सत्त्व, रज और तम, जो जीवको शरीरसे बाँधते हैं। सच्चा वैरागी चमत्कारी शक्तियोंका भी लोभ नहीं करता।",
-    "en": "The siddhis are powers gained through yoga, such as becoming as small as an atom or immensely large. The three guṇas are sattva, rajas and tamas, which bind the soul to the body. One who is truly dispassionate does not crave even miraculous powers.",
-    "facts": [
-     {
-      "fact": "Aṇimā, mahimā, laghimā and the rest are the eight siddhis",
-      "type": "scripture",
-      "source": "bhagavata-purana 11.15.4-11.15.5",
-      "check": null
-     },
-     {
-      "fact": "Sattva, rajas and tamas bind the soul in the body",
-      "type": "scripture",
-      "source": "bhagavad-gita 14.5",
-      "check": null
-     }
-    ]
+    "key": "eight-siddhis"
+   },
+   {
+    "key": "three-gunas"
    }
   ],
   "aranya.15.do15": [
    {
-    "hi": "लक्ष्मणजीने ईश्वर और जीवका भेद पूछा था। उत्तर यह है कि जीव मायाके वशमें है और खुदको भी भूला हुआ है, जबकि माया ईश्वरके वशमें है। इसीलिये बन्धनसे छुड़ाना भी ईश्वरके ही हाथमें है।",
-    "en": "Lakṣmaṇa had asked the difference between God and the soul. The answer is that the soul is under the power of māyā and has forgotten even itself, while māyā is under the power of God. That is why release from bondage too is in God's hands.",
+    "hi": "लक्ष्मणजीने ईश्वर और जीवका भेद पूछा था। उत्तर यह है कि जीव मायाके वशमें है और खुदको भी भूला हुआ है, जबकि माया ईश्वरके वशमें है।",
+    "en": "Lakṣmaṇa had asked the difference between God and the soul. The answer is that the soul is under the power of māyā and has forgotten even itself, while māyā is under the power of God.",
     "facts": [
      {
       "fact": "Lakṣmaṇa asked for the difference between Īśvara and jīva",
       "type": "scripture",
       "source": "manas aranya.14.do14",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The proud soul is in māyā's power, and māyā is in God's power",
       "type": "scripture",
       "source": "manas uttar.78.cau3",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -907,35 +757,42 @@
       "fact": "Rāvaṇa gave Śūrpaṇakhā in marriage to Vidyujjihva, chief of the dānavas",
       "type": "scripture",
       "source": "valmiki-ramayana uttara.12.2",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāvaṇa killed Vidyujjihva in battle",
       "type": "scripture",
-      "source": "valmiki-ramayana uttara.23.19; uttara.24.35 (Gita Press Hindi)",
-      "check": null
+      "source": "valmiki-ramayana uttara.23.20 (verses 17-20); uttara.24.35",
+      "check": "corrected",
+      "was": "the verse stands in the library as uttara.23.20, not 23.19"
      }
     ]
    }
   ],
   "aranya.17.cau6": [
    {
-    "hi": "लक्ष्मणजीका विवाह सीताजीकी बहन उर्मिलाजीसे हो चुका था। श्रीरामजी यहाँ शूर्पणखासे विनोद कर रहे हैं। वाल्मीकिजी भी इस बातचीतको हँसी-मजाक ही कहते हैं, जिसे वह सच मान बैठी।",
+    "hi": "लक्ष्मणजीका विवाह सीताजीकी बहन उर्मिलाजीसे हो चुका था। श्रीरामजी यहाँ शूर्पणखासे विनोद कर रहे हैं। वाल्मीकिजी भी इस बातचीतको हँसी-मजाक कहते हैं, जिसे वह सच मान बैठी।",
     "en": "Lakṣmaṇa was already married to Ūrmilā, Sītā's sister. Śrī Rāma is only joking with Śūrpaṇakhā here. Vālmīki too calls this talk a jest, which she took for the truth.",
     "facts": [
      {
       "fact": "Ūrmilā, Sītā's younger sister, was married to Lakṣmaṇa",
       "type": "scripture",
       "source": "manas bal.325.cha3",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāma spoke with a smile; she did not understand the jest and took the words as true",
       "type": "scripture",
-      "source": "valmiki-ramayana aranya.18.1-aranya.18.4; aranya.18.13",
-      "check": null
+      "source": "valmiki-ramayana aranya.18.1-aranya.18.5; aranya.18.13; aranya.18.19",
+      "check": "corrected",
+      "was": "aranya.18.19, where Śrī Rāma himself calls it jesting, was not named"
      }
     ]
+   }
+  ],
+  "aranya.17.cau8": [
+   {
+    "key": "four-fruits"
    }
   ],
   "aranya.17.cau9": [
@@ -963,9 +820,10 @@
    "now": "First comes deep love for the feet of the brāhmaṇas, and each being devoted to his own duties in the way the Vedas teach.",
    "new": "First comes deep love for the feet of the Brahmins, and each being devoted to his own duties in the way the Vedas teach.",
    "why": "The word is Brahmins everywhere else in these meanings (ayodhya.303.cau1, 319.cau2, 322.cau1, 323.cau2).",
-   "check": null
+   "check": "confirmed"
   }
  ],
  "new_shared": {},
- "checked": false
+ "checked": true,
+ "applied": true
 }

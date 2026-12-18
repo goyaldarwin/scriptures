@@ -1,0 +1,579 @@
+{
+ "notes": {
+  "m01": [
+   {
+    "hi": "श्री केवल धन नहीं हैं। शतपथ ब्राह्मणमें कथा है कि प्रजापति तप कर रहे थे, तब उनके भीतरसे श्री निकलीं, चमकती और काँपती हुई। देवताओंने उनसे जो लिया, वह सूची बताती है कि श्री क्या हैं: अन्न, राज्य, बल, पवित्र तेज, धन, पुष्टि और सुन्दर रूप। जीवन जिससे भरा-पूरा हो, वह सब श्री है। यहाँ उन्हें अग्निसे माँगा गया है, जिनका नाम जातवेद है: वे जो सब जन्मे हुओंको जानते हैं। आहुति उन्हींमें दी जाती है; इसलिये लक्ष्मीको घर ले आनेकी विनती भी उन्हींसे है।",
+    "en": "Śrī is more than money. The Śatapatha Brāhmaṇa tells how she came forth, shining and trembling, from Prajāpati as he laboured in tapas. What the gods then took from her shows what she is: food, kingship, strength, holy lustre, wealth, well-being and beautiful form. Whatever makes a life full is Śrī. Here she is asked for from Agni, whose name Jātavedas means the one who knows all that is born. The offering is given into him; so he is also the one begged to bring Lakṣmī home.",
+    "facts": [
+     {
+      "fact": "Śrī came forth, shining and trembling, from Prajāpati heated by tapas; the gods took from her food, royal power, sovereignty, power, holy lustre, wealth, prosperity and beautiful forms",
+      "type": "scripture",
+      "source": "Śatapatha Brāhmaṇa 11.4.3 (Eggeling), https://sacred-texts.com/hin/sbr/sbe44/sbe44023.htm",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Jātavedas, a name of Agni: knowing all created beings (or possessing them)",
+      "type": "language",
+      "source": "Monier-Williams, जातवेदस्; shri-suktam m01",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "m02": [
+   {
+    "hi": "धन चंचल है; माँगनेवाला यह जानता है। महाभारतमें गौएँ लक्ष्मीसे यही कहती हैं: आपका चित्त चंचल है, आप कहीं टिकती नहीं। इसलिये यहाँ पहली माँग सोनेकी नहीं, ऐसी लक्ष्मीकी है जो जायँ नहीं। पहले वे, फिर उनके रहते सोना, गायें, घोड़े और अपने लोग। उस समयके घरकी समृद्धि यही थी। वस्तुएँ श्रीके पीछे आती हैं; श्री वस्तुओंके पीछे नहीं।",
+    "en": "Fortune is restless, and the one who prays knows it. In the Mahābhārata the cows say just this to Lakṣmī: your mind is fickle, you stay nowhere. So the first thing asked for is not gold but a Lakṣmī who does not leave. First she; then, while she is there, gold, cows, horses and people of one's own, which is what a full house meant in that age. The things follow Śrī; she does not follow the things.",
+    "facts": [
+     {
+      "fact": "The cows tell Lakṣmī that her mind is fickle and she never stays steady anywhere",
+      "type": "scripture",
+      "source": "mahabharata 13.82.17",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Lakṣmī who does not go away is asked for first; gold, cows, horses and men are gained with her",
+      "type": "scripture",
+      "source": "shri-suktam m02",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "m03": [
+   {
+    "hi": "यह किसी राजाकी सवारीका दृश्य है: आगे घोड़े, चारों ओर रथ, और हाथियोंकी पुकार, जिससे सब जाग उठें। शतपथ ब्राह्मणमें राज्य और साम्राज्य भी श्रीके ही अंश हैं, इसलिये उनका आना रानीके आने-जैसा है। पर मन्त्र इस वैभवपर रुकता नहीं। अन्तमें एक छोटी-सी विनती है: देवी मुझे प्रेमसे अपनाएँ। बुलाना हमारे हाथमें है, प्रसन्न होना उनके।",
+    "en": "The picture is a royal procession: horses in front, chariots all around, and the call of elephants that wakes everyone. In the Śatapatha Brāhmaṇa royal power and sovereignty too are parts of Śrī, so she comes as a queen comes. Yet the mantra does not stop at the splendour. It ends in one small request: may the goddess take me lovingly. To call is in our hands; to be pleased is in hers.",
+    "facts": [
+     {
+      "fact": "Royal power and universal sovereignty are among what belongs to Śrī",
+      "type": "scripture",
+      "source": "Śatapatha Brāhmaṇa 11.4.3 (Eggeling), https://sacred-texts.com/hin/sbr/sbe44/sbe44023.htm",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Horses go before her, chariots are around her and elephants sound; she is invoked and asked to accept the singer with love",
+      "type": "scripture",
+      "source": "shri-suktam m03",
+      "check": "corrected",
+      "was": "the commentary put the chariots in the middle; it is the goddess who is in the midst of the chariots"
+     }
+    ]
+   }
+  ],
+  "m04": [
+   {
+    "hi": "इस वर्णनका मर्म एक जोड़ीमें है: वे स्वयं तृप्त हैं, और सबको तृप्त करती हैं। जिसके भीतर कमी है, वह दूसरेको क्या देगा? श्री भरी हुई हैं, इसलिये देना उनका स्वभाव है। वे जलती ज्योति-सी हैं और साथ ही आर्द्र, यानी स्नेहसे भीगी हुई; उनमें तेज है, पर रूखापन नहीं। चारों ओर सोनेका परकोटा है, फिर भी मुखपर मुसकान है।",
+    "en": "The heart of this description is one pair: she is content herself, and she contents all. What can anyone give who is empty within? Śrī is full, so giving is her nature. She blazes like a light and is moist as well, wet with tenderness; there is brilliance in her but no harshness. Walls of gold stand round her, and still she smiles.",
+    "facts": [
+     {
+      "fact": "Śrī is tṛptā, content, and tarpayantī, making others content; ārdrā, moist, and jvalantī, blazing",
+      "type": "scripture",
+      "source": "shri-suktam m04",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "m05": [
+   {
+    "hi": "अबतक बुलावा था, अब शरण है। और शरणके साथ चुनाव भी: “मैं आपको वरण करता हूँ।” एक ही घरमें श्री और अलक्ष्मी दोनोंको नहीं रखा जा सकता; इसलिये एकको चुनना दूसरीको विदा करना है। दुर्गासप्तशती इसका भेद बताती है: पुण्यवानोंके घरमें देवी स्वयं श्री हैं, पापियोंके घरमें अलक्ष्मी। यानी चुनाव केवल शब्दसे नहीं, जीवनसे होता है।",
+    "en": "Until now there was a call; now there is refuge, and with it a choice: “I choose you.” One house cannot keep both Śrī and Alakṣmī, so to choose the one is to send the other away. The Durgā Saptaśatī tells where each is found: the Devī is herself Śrī in the homes of the virtuous and Alakṣmī in the homes of the sinful. So the choice is made with one's life, more than with the word.",
+    "facts": [
+     {
+      "fact": "The Devī is Śrī in the homes of the virtuous and Alakṣmī in the homes of the sinful",
+      "type": "scripture",
+      "source": "durga-saptashati 4.5",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The singer takes refuge in Śrī, chooses her and asks that Alakṣmī perish",
+      "type": "scripture",
+      "source": "shri-suktam m05",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "m06": [
+   {
+    "hi": "बेल लक्ष्मीका वृक्ष है, और मन्त्र कहता है कि वह तपसे जन्मा। इसलिये उसका फल भी तपका फल है। दरिद्रता दो जगह रहती है: बाहर अभाव बनकर, और भीतर माया, यानी भ्रम बनकर। मन्त्र दोनोंको हटानेकी प्रार्थना करता है; केवल बाहरका धन आ जाय और भीतरका भ्रम बना रहे, तो काम अधूरा है। शिवपुराण भी लक्ष्मी चाहनेवालेको कमलके साथ बेलपत्रसे शिवजीकी पूजा करनेको कहता है।",
+    "en": "The bilva is Lakṣmī's tree, and the mantra says it was born of tapas; so its fruit too is the fruit of tapas. Poverty lives in two places: outside as want, and inside as māyā, illusion. The prayer is to be rid of both, for if wealth comes from outside and the illusion within stays, the work is only half done. The Śiva Purāṇa too tells one who desires Lakṣmī to worship Śiva with bilva leaves as well as lotuses.",
+    "facts": [
+     {
+      "fact": "The bilva, born of tapas, is the tree of Śrī; its fruits are to drive off the illusions within and the misfortunes without",
+      "type": "scripture",
+      "source": "shri-suktam m06; shri-suktam reconciliation.md, “Meanings”, m06",
+      "check": "confirmed"
+     },
+     {
+      "fact": "One who desires Lakṣmī should worship Śiva with lotuses, bilva leaves and other flowers",
+      "type": "scripture",
+      "source": "shiva-purana 2.1.14.4",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "m07": [
+   {
+    "hi": "यहाँ धनके साथ कीर्ति माँगी गयी है। गीतामें भगवान् अपनी विभूतियोंमें कीर्ति और श्रीको साथ गिनाते हैं। पहले भीतरकी दो चीजें आयें, देवताओंके मित्रका साथ और अच्छा नाम; मणि उनके “साथ” आती है। फिर मन्त्र कहता है, “मैं इस राष्ट्रमें जन्मा हूँ।” अपनी समृद्धि माँगनेवाला अपनेको अपनी भूमिसे जोड़कर देखता है।",
+    "en": "Fame is asked for here along with wealth. In the Gītā the Lord counts fame and fortune side by side among his glories. The company of the gods' friend and a good name come first; the jewel comes “together with” them. Then the mantra says, “I am born in this realm.” The one who asks for prosperity sees himself as bound to the land he was born in.",
+    "facts": [
+     {
+      "fact": "Fame (kīrti) and Śrī stand together among the glories the Lord names as himself",
+      "type": "scripture",
+      "source": "bhagavad-gita 10.34",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The friend of the gods and fame are asked to come with the jewel; the singer says he is born in this realm",
+      "type": "scripture",
+      "source": "shri-suktam m07",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "m08": [
+   {
+    "hi": "अलक्ष्मीका चेहरा कोई डरावनी मूर्ति नहीं, भूख और प्यास है। दरिद्रता सबसे पहले पेटपर लिखी जाती है। पद्मपुराणमें ज्येष्ठा समुद्र-मन्थनसे श्रीसे पहले निकलती हैं, और देवता उन्हें उन घरोंमें रहनेको कहते हैं जहाँ कलह और झूठ हो। यानी अभाव केवल बाहरसे नहीं आता, घरका स्वभाव भी उसे बुलाता है। मन्त्रमें दो क्रियाएँ हैं: “मैं नष्ट करता हूँ”, और “आप निकाल दीजिये”। अपना प्रयत्न भी है और देवीकी कृपा भी; किसी एकसे काम नहीं चलता।",
+    "en": "The face of Alakṣmī is no frightening image; it is hunger and thirst. Poverty is written on the stomach first. In the Padma Purāṇa Jyeṣṭhā comes out of the churned ocean before Śrī, and the gods tell her to live in homes where there are quarrels and lies. So want does not only come from outside; the ways of a house can invite it. The mantra has two verbs: “I destroy” and “drive out, O goddess”. There is one's own effort and there is her grace; neither is left to do the work alone.",
+    "facts": [
+     {
+      "fact": "At the churning of the ocean Jyeṣṭhā comes out after the poison and before Lakṣmī; the gods tell her to live where there are quarrels and in the houses of liars who speak harshly",
+      "type": "scripture",
+      "source": "Padma Purāṇa, Uttara Khaṇḍa 232, verses 22–45 (Deshpande), https://www.wisdomlib.org/hinduism/book/the-padma-purana/d/doc365816.html",
+      "check": "corrected",
+      "was": "“and so she is called the elder” was not in the source (Wilson's note only lists her); the Purāṇa itself is now the source"
+     },
+     {
+      "fact": "Alakṣmī is foul with hunger and thirst; the singer says “I destroy” and asks Śrī to drive want out of the house",
+      "type": "scripture",
+      "source": "shri-suktam m08",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "m09": [
+   {
+    "hi": "इस मन्त्रमें सुगन्ध और गोबर साथ-साथ हैं, और दोनों श्रीके हैं। जहाँ पशु हैं, वहाँ गोबर है; जहाँ गोबर है, वहाँ उपजाऊ खेत और अन्न है। महाभारतमें एक कथा है: लक्ष्मी गौओंके पास रहने आयीं, गौओंने उन्हें चंचल कहकर लौटाना चाहा। बहुत विनतीपर उन्होंने अपने गोबर और मूत्रमें स्थान दिया, और लक्ष्मीने उसे कृपा मानकर लिया। जिस चीजसे लोग मुँह फेरते हैं, उसे गौएँ परम पवित्र कहती हैं; और सब प्राणियोंकी स्वामिनी वहीं बस जाती हैं।",
+    "en": "Fragrance and dung stand side by side in this mantra, and both belong to Śrī. Where there are cattle there is dung, and where there is dung there are fertile fields and food. The Mahābhārata has a story: Lakṣmī came to live with the cows, and they, calling her fickle, wished to send her away. After much pleading they gave her a place in their dung and urine, and she took it as a kindness. What people turn away from, the cows call most pure; and there the sovereign of all beings makes her home.",
+    "facts": [
+     {
+      "fact": "Lakṣmī asks the cows for a place; they call her fickle, then let her live in their dung and urine, which they say are most pure, and she accepts it as their grace",
+      "type": "scripture",
+      "source": "mahabharata 13.82.17–25",
+      "check": "corrected",
+      "was": "the commentary called the dung “what is thought lowest”; in the story the cows call it most pure"
+     },
+     {
+      "fact": "Śrī is known by fragrance, is karīṣiṇī, rich in dung, and is sovereign of all beings",
+      "type": "scripture",
+      "source": "shri-suktam m09",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "m10": [
+   {
+    "hi": "समृद्धिकी सूची अब भीतर मुड़ती है। पहले मनकी चाह और संकल्प, फिर वाणीका सत्य, उसके बाद पशु और अन्न। जो मनमें है वही मुँहपर हो, और जो कहा वह पूरा हो, यह भी श्री है। गीतामें भगवान् श्रीके साथ ही वाणीको भी अपनी विभूति कहते हैं। अन्नका भी “सौन्दर्य” माँगा गया है, केवल मात्रा नहीं।",
+    "en": "The list of riches now turns inward. First come the wish and the intent of the mind, then the truth of speech, and only after them cattle and food. That one's words should match one's mind, and what is said should come true: this too is Śrī. In the Gītā the Lord names speech right beside Śrī among his glories. Even of food it is the beauty that is asked for, not only the amount.",
+    "facts": [
+     {
+      "fact": "Śrī and speech stand side by side among the Lord's glories",
+      "type": "scripture",
+      "source": "bhagavad-gita 10.34",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The wish and intent of the mind and truth of speech are asked before the beauty of cattle and food",
+      "type": "scripture",
+      "source": "shri-suktam m10",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "m11": [
+   {
+    "hi": "माता वहीं रहती है जहाँ उसके बच्चे रहते हैं। इसलिये इस मन्त्र और अगलेमें श्रीसे सीधे नहीं, उनके दो पुत्रोंसे विनती है कि वे हमारे यहाँ बस जायँ। दोनोंके नाम खेतकी भाषा हैं: कर्दम, गीली मिट्टी; चिक्लीत, नमी। मिट्टी और पानीके मिलनेसे ही अन्न उगता है, और कमल भी कीचड़से ही निकलता है। जो घर गीली मिट्टीको अपना लेता है, वहाँ श्री अपने-आप आती हैं।",
+    "en": "A mother lives where her children live. So this mantra and the next do not turn to Śrī directly; they ask her two sons to settle with us. Both names belong to the field: Kardama, wet earth, and Ciklīta, moisture. Food grows only where soil and water meet, and the lotus too comes up out of mud. Where the wet earth is made welcome, Śrī comes of herself.",
+    "facts": [
+     {
+      "fact": "Kardama (mud) and Ciklīta (moisture) are asked to dwell in the house and to make mother Śrī dwell in the family",
+      "type": "scripture",
+      "source": "shri-suktam m11–m12; the names: shri-suktam reconciliation.md, “Word meanings”",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "m13": [
+   {
+    "hi": "सूक्त जहाँसे चला था, वहीं लौट रहा है: फिर अग्निसे वही विनती। यहाँ दो मन्त्र जोड़ीमें हैं, और दोनों “आर्द्रा”, स्नेहसे भीगी हुई, से शुरू होते हैं। एकमें वे चन्द्रमा-सी हैं और कमलोंका सरोवर हैं; अगलेमें सूर्य-सी हैं और सहारा देनेवाला दण्ड। ठण्डी चाँदनी और तपता सूर्य, दोनों उन्हींके रूप हैं। श्री शीतलता भी हैं और शक्ति भी; पोसती भी हैं और थामती भी।",
+    "en": "The hymn is coming back to where it began: the same plea to Agni. Two mantras stand here as a pair, and both open with ārdrā, moist with tenderness. In one she is like the moon and is a pool of lotuses; in the next she is like the sun and is a staff to lean on. Cool moonlight and burning sun are both her forms. Śrī is coolness and strength at once; she nourishes, and she holds one up.",
+    "facts": [
+     {
+      "fact": "m13 and m14 share one frame: ārdrā, then moon and lotus pool, sun and supporting staff, with the refrain to Jātavedas",
+      "type": "scripture",
+      "source": "shri-suktam m13–m14; reconciliation.md, “Meanings”, m13–m14",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "m15": [
+   {
+    "hi": "पन्द्रह ऋचाओंका सूक्त अपनी दूसरी ऋचाकी प्रार्थनापर बन्द होता है: ऐसी लक्ष्मी जो जायँ नहीं। बीचमें जो कुछ माँगा गया, अन्तमें इसी एक बातपर आकर ठहरता है। यहाँ दासियोंका भी नाम है; उस समयके सम्पन्न घरमें सेवक भी घरकी गिनतीमें आते थे, और मन्त्र अपने समयकी भाषामें ही बोलता है।",
+    "en": "The hymn of fifteen ṛks closes on the prayer of its second: a Lakṣmī who does not go away. All that was asked for in between comes to rest on this one thing. Maidservants are named here too; a wealthy house of that age counted its servants as part of the household, and the mantra speaks in the language of its time.",
+    "facts": [
+     {
+      "fact": "m15 repeats the prayer of m02, for Lakṣmī who does not go away, and adds maidservants to the list",
+      "type": "scripture",
+      "source": "shri-suktam m02, m15",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "m16": [
+   {
+    "hi": "यहाँ सूक्त अपनी विधि बताता है: पवित्र रहना, संयम रखना, रोज घीकी आहुति और पन्द्रह ऋचाओंका जप। ध्यान देनेकी बात क्रम है। श्रीकी कामना मना नहीं है, पर पहले मनुष्यको अपनेको उनके योग्य बनाना है। महाभारतमें लक्ष्मी स्वयं कहती हैं कि वे कर्मशील, क्रोधरहित, कृतज्ञ और जितेन्द्रिय मनुष्यमें रहती हैं; आलसी और कृतघ्नमें नहीं।",
+    "en": "Here the hymn gives its own practice: to be pure, to be self-restrained, to offer ghee daily and to recite the fifteen ṛks. The order is worth noticing. Desiring Śrī is not forbidden, but one first makes oneself fit for her. In the Mahābhārata Lakṣmī says it herself: she lives in a person who is active, free of anger, grateful and master of the senses, and not in the idle or the ungrateful.",
+    "facts": [
+     {
+      "fact": "Lakṣmī says she dwells in one who is capable, active, free of anger, grateful and self-controlled, and not in the idle, the ungrateful or the cruel",
+      "type": "scripture",
+      "source": "mahabharata 13.11.6–7",
+      "check": "confirmed"
+     },
+     {
+      "fact": "One who desires Śrī is to be pure and restrained, offer ghee daily and recite the fifteen-verse hymn",
+      "type": "scripture",
+      "source": "shri-suktam m16",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "m17": [
+   {
+    "hi": "पन्द्रह ऋचाओंके बाद यहाँसे लक्ष्मीकी स्तुतिके श्लोक हैं, और पहला श्लोक कमलसे भरा है: मुख, नेत्र, जन्म, सब कमल। विष्णुपुराणमें जब वे समुद्रसे निकलती हैं, तब खिले कमलपर बैठी हैं और हाथमें भी कमल है। गीता कहती है कि कमलका पत्ता जलमें रहकर भी जलसे लिप्त नहीं होता। कमलवाली देवीसे सुख माँगना वैसी ही समृद्धि माँगना है: जो पास रहे, पर मनको मैला न करे।",
+    "en": "After the fifteen ṛks come verses in praise of Lakṣmī, and the first is full of lotuses: her face, her eyes, her birth. In the Viṣṇu Purāṇa, when she rises from the ocean, she is seated on an open lotus and holds another in her hand. The Gītā says that a lotus leaf lives in water and is not stained by it. To ask happiness of the lotus goddess is to ask for that kind of wealth: near at hand, yet leaving no stain on the mind.",
+    "facts": [
+     {
+      "fact": "Śrī rises from the churned ocean seated on a full-blown lotus, a water-lily in her hand",
+      "type": "scripture",
+      "source": "Viṣṇu Purāṇa 1.9 (Wilson), https://sacred-texts.com/hin/vp/vp044.htm",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The goddess is called lotus-faced, lotus-eyed and lotus-born and is asked for happiness",
+      "type": "scripture",
+      "source": "shri-suktam m17",
+      "check": "confirmed"
+     },
+     {
+      "fact": "A lotus leaf is not stained by water",
+      "type": "scripture",
+      "source": "bhagavad-gita 5.10",
+      "was": "the commentary said that mud does not cling to the lotus, with no source",
+      "check": "corrected"
+     }
+    ]
+   }
+  ],
+  "m18": [
+   {
+    "hi": "यह श्लोक और अगला सीधे-सीधे घर-गृहस्थीकी माँगें हैं: गायें, घोड़े, धन, अन्न, बेटे-पोते, लम्बी आयु। माँगनेमें संकोच नहीं, क्योंकि जिनसे माँगा जा रहा है वे अगले श्लोकमें “प्रजाओंकी माता” कही गयी हैं; विष्णुपुराण भी उन्हें जगत्‌की माता कहता है। बच्चा मातासे छोटी-से-छोटी चीज भी माँग लेता है। एक बात सुन्दर है: धन भी “प्रेमसे अपनाये”, छीना हुआ न हो।",
+    "en": "This verse and the next are the plain requests of a household: cows, horses, wealth, grain, sons and grandsons, a long life. There is no shyness in asking, for the next verse calls her the mother of creatures, and the Viṣṇu Purāṇa too calls her the mother of the world. A child asks its mother for even the smallest thing. One touch is lovely: wealth itself is to take the singer gladly, not to be seized.",
+    "facts": [
+     {
+      "fact": "Śrī, the bride of Viṣṇu, is the eternal mother of the world",
+      "type": "scripture",
+      "source": "Viṣṇu Purāṇa 1.8 (Wilson), https://sacred-texts.com/hin/vp/vp042.htm",
+      "check": "confirmed"
+     },
+     {
+      "fact": "m18–m19 ask for horses, cows, wealth, grain, sons and long life, and call her the mother of creatures",
+      "type": "scripture",
+      "source": "shri-suktam m18–m19",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "m20": [
+   {
+    "hi": "धन क्या है? यह श्लोक तिजोरी नहीं, देवताओंको दिखाता है: आग, हवा और सूर्य ही धन हैं। इनमेंसे एक भी न रहे तो सोना किस कामका? शतपथ ब्राह्मणकी कथामें देवता श्रीसे उनके गुण ले लेते हैं: अग्नि अन्न, इन्द्र बल, बृहस्पति पवित्र तेज, वरुण साम्राज्य; और श्री यज्ञ करके उन्हें वापस माँगती हैं। जो हमारे पास है, वह पहले देवताओंके पास है।",
+    "en": "What is wealth? This verse points to the gods, not to a strongbox: fire, wind and sun are the wealth. If even one of them were gone, of what use would gold be? In the Śatapatha Brāhmaṇa's story the gods take Śrī's powers from her: Agni her food, Indra her strength, Bṛhaspati her holy lustre, Varuṇa her sovereignty; and she asks for them back by a sacrifice. What we have is with the gods first.",
+    "facts": [
+     {
+      "fact": "Agni took Śrī's food, Indra her power, Bṛhaspati her holy lustre, Varuṇa her universal sovereignty; Prajāpati told her to ask for them back by sacrifice",
+      "type": "scripture",
+      "source": "Śatapatha Brāhmaṇa 11.4.3 (Eggeling), https://sacred-texts.com/hin/sbr/sbe44/sbe44023.htm",
+      "check": "corrected",
+      "was": "the commentary had her powers simply lying with the gods; the story has them taken, and asked for again by sacrifice"
+     },
+     {
+      "fact": "Agni, Vāyu, Sūrya, the Vasu, Indra and Bṛhaspati are called wealth",
+      "type": "scripture",
+      "source": "shri-suktam m20",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "m21": [
+   {
+    "hi": "धनकी प्रार्थनाके बीच सोमका आना बताता है कि धन किसलिये है। सोम यज्ञमें निचोड़ा और देवताओंको दिया जानेवाला रस था; पहले गरुड़ और इन्द्र पियें, फिर हमें मिले। जो बाँटा गया, वही लौटकर सार बनता है। गरुड़का नाम यहाँ उनकी मातासे है: विनताके पुत्र।",
+    "en": "Soma appears in the middle of a prayer for wealth, and shows what wealth is for. It was the juice pressed at the sacrifice and given to the gods: let Garuḍa and Indra drink first, and then let it come to us. What has been shared is what comes back as the essence. Garuḍa is named here after his mother: Vainateya, the son of Vinatā.",
+    "facts": [
+     {
+      "fact": "Garuḍa and Indra are to drink the Soma first, and then the giver is asked for the Soma of the Soma-offerer's wealth",
+      "type": "scripture",
+      "source": "shri-suktam m21; the subject of the gift: reconciliation.md, “Meanings”, m21",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Soma is the juice pressed and offered to the gods",
+      "type": "scripture",
+      "source": "durga-suktam m01",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "m22": [
+   {
+    "hi": "यह श्लोक भक्तको धनसे नहीं, स्वभावसे पहचानता है: क्रोध नहीं, जलन नहीं, लोभ नहीं, बुरा विचार नहीं। श्रीके रहनेकी पहचान यही है। महाभारतमें वे कहती हैं कि वे क्रोधरहित और जितेन्द्रिय मनुष्यमें रहती हैं, और क्रूर, चोर तथा गुरुजनोंके दोष देखनेवालेसे दूर। लोभसे जोड़ा हुआ धन श्रीका घर नहीं बनता।",
+    "en": "This verse knows a devotee by character, not by money: no anger, no envy, no greed, no evil thought. That is how one knows Śrī is living there. In the Mahābhārata she says that she stays with one who is free of anger and self-controlled, and away from the cruel, the thief and the one who finds fault with elders. Wealth piled up by greed does not become her home.",
+    "facts": [
+     {
+      "fact": "Lakṣmī dwells in one free of anger and self-controlled, not in the cruel, the thief or one who finds fault with elders",
+      "type": "scripture",
+      "source": "mahabharata 13.11.6–7",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Anger, envy, greed and evil mind do not arise in devotees of good deeds",
+      "type": "scripture",
+      "source": "shri-suktam m22",
+      "check": "corrected",
+      "was": "the commentary called these the gain of the recitation; the verse says they do not arise in devotees who have done good deeds"
+     }
+    ]
+   }
+  ],
+  "m23": [
+   {
+    "hi": "लक्ष्मी यहाँ वर्षा हैं। बिजली चमकती है, पानी गिरता है, और धरतीमें पड़ा हर बीज उठता है। सब बीज, केवल अपने खेतके नहीं। सबसे पुरानी समृद्धि यही है; सोना उसके बाद आता है। साथमें ज्ञानकी रक्षा भी माँगी गयी है, और उससे द्वेष मिटानेकी प्रार्थना; अन्न और वेद, दोनों रहें तभी जीवन बढ़ता है।",
+    "en": "Here Lakṣmī is the rain. Lightning flashes, water falls, and every seed lying in the earth rises: every seed, not only those of one's own field. This is the oldest prosperity of all; gold comes after it. With it the Veda's protection is asked for, and an end to those who hate. Life grows when food and sacred knowledge are both safe.",
+    "facts": [
+     {
+      "fact": "The goddess's lightnings are to bring rain and all seeds are to sprout; the Veda is to be protected and haters struck down",
+      "type": "scripture",
+      "source": "shri-suktam m23; reconciliation.md, “Meanings”, m23",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "m24": [
+   {
+    "hi": "सूक्तमें लक्ष्मी घरमें और कुलमें बुलायी गयी थीं; यहाँ भक्त कहता है, अपने चरण “मुझमें” रख दीजिये। घरसे यात्रा हृदयतक पहुँची। उन्हें विष्णुके मनके अनुकूल चलनेवाली कहा गया है। विष्णुपुराणमें वे समुद्रसे निकलकर श्रीहरिके वक्षपर विश्राम करती हैं, और उनके हर अवतारमें साथ जाती हैं: श्रीरामके साथ सीता, श्रीकृष्णके साथ रुक्मिणी।",
+    "en": "The hymn called Lakṣmī into the house and the family; here the devotee says, set your feet “within me”. The journey has gone from the home to the heart. She is called one in accord with Viṣṇu's mind. In the Viṣṇu Purāṇa she rises from the ocean and goes to rest on Hari's breast, and she accompanies him in each descent: Sītā with Rāma, Rukmiṇī with Kṛṣṇa.",
+    "facts": [
+     {
+      "fact": "After her bath Śrī rests on Hari's breast; she accompanies Viṣṇu's descents, as Sītā with Rāma and Rukmiṇī with Kṛṣṇa",
+      "type": "scripture",
+      "source": "Viṣṇu Purāṇa 1.9 (Wilson), https://sacred-texts.com/hin/vp/vp044.htm",
+      "check": "confirmed"
+     },
+     {
+      "fact": "She is in accord with Viṣṇu's mind and is asked to set her feet within the singer",
+      "type": "scripture",
+      "source": "shri-suktam m24",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "m25": [
+   {
+    "hi": "यह और अगला श्लोक मिलकर एक चित्र हैं: कमलपर बैठी श्वेतवस्त्रा लक्ष्मी, जिन्हें दिव्य हाथी सोनेके कलशोंसे नहला रहे हैं। विष्णुपुराण और भागवत दोनों यह दृश्य समुद्र-मन्थनके बाद बताते हैं: वे जलसे निकलीं, दिशाओंके हाथियोंने उनका अभिषेक किया, और वेदमन्त्र गूँजे। शरीरका वर्णन माताकी भरी-पूरी शोभाका है, जिससे पोषण मिलता है। प्रार्थना छोटी है: वे सदा मेरे घरमें रहें।",
+    "en": "This verse and the next make one picture: Lakṣmī in white on a lotus, bathed by heavenly elephants from golden jars. The Viṣṇu Purāṇa and the Bhāgavata both tell of this scene after the churning of the ocean: she rose from the water, the elephants of the quarters poured the bath over her, and Vedic hymns were chanted. Her body is described in the fullness of a mother from whom nourishment comes. The prayer itself is short: may she always live in my house.",
+    "facts": [
+     {
+      "fact": "The elephants of the sky bathe Śrī from golden vases after she rises from the ocean",
+      "type": "scripture",
+      "source": "Viṣṇu Purāṇa 1.9 (Wilson), https://sacred-texts.com/hin/vp/vp044.htm",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Elephants of the quarters bathe Śrī from gold pots while brāhmaṇas chant Vedic hymns",
+      "type": "scripture",
+      "source": "bhagavata-purana 8.8.14",
+      "check": "confirmed"
+     },
+     {
+      "fact": "m25–m26 are one sentence, ending in the prayer that she dwell in the house",
+      "type": "scripture",
+      "source": "shri-suktam m25–m26",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "m27": [
+   {
+    "hi": "जो सबको देते हैं, वे भी किसीसे पाते हैं। यह और अगला श्लोक मिलकर कहते हैं कि ब्रह्मा, इन्द्र और शिवका वैभव भी लक्ष्मीकी एक कोमल दृष्टिसे मिला। यह वैष्णव भक्तकी वाणी है; उसके लिये लक्ष्मी श्रीरंगधामकी, यानी विष्णुके धामकी, स्वामिनी हैं। फिर भी अन्तिम छवि किसी महारानीकी नहीं, एक गृहिणीकी है: तीनों लोक उनका परिवार हैं, और वे उस घरका दीया हैं।",
+    "en": "Even those who give to all receive from someone. This verse and the next together say that the glory of Brahmā, Indra and Śiva came from one gentle glance of Lakṣmī. It is the voice of a Vaiṣṇava devotee, for whom she is queen of Śrīraṅga, Viṣṇu's abode. And yet the last image is that of the woman of a house, more than of an empress: the three worlds are her family, and she is the lamp of that home.",
+    "facts": [
+     {
+      "fact": "Lakṣmī is queen of Śrīraṅga, the lamp of the worlds, mistress of the household of the three worlds, by whose glance Brahmā, Indra and Śiva won their glory",
+      "type": "scripture",
+      "source": "shri-suktam m27–m28",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "m29": [
+   {
+    "hi": "एक ही देवीके छह नाम, और हर नाम एक अलग चाह है: सिद्धि, मोक्ष, विजय, विद्या, शोभा और वरदान। सूचीमें सरस्वतीका होना बताता है कि विद्या भी लक्ष्मीका ही रूप है। विष्णुपुराणमें इन्द्र भी अपनी स्तुतिमें उन्हें सिद्धि और सरस्वती कहते हैं। जिसे जो चाहिये, वह उसी नामसे पुकारे; प्रसन्न होनेवाली एक ही हैं।",
+    "en": "One goddess has six names here, and each name is a different longing: attainment, liberation, victory, learning, splendour and boons. Sarasvatī's place in the list says that learning too is a form of Lakṣmī. In the Viṣṇu Purāṇa Indra also praises her as Siddhi and as Sarasvatī. Each may call her by the name of what he needs; the one who is pleased is the same.",
+    "facts": [
+     {
+      "fact": "Indra praises Śrī as Siddhi, Svadhā, Svāhā, Sudhā and Sarasvatī",
+      "type": "scripture",
+      "source": "Viṣṇu Purāṇa 1.9 (Wilson), https://sacred-texts.com/hin/vp/vp044.htm",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Siddhalakṣmī, Mokṣalakṣmī, Jayalakṣmī, Sarasvatī, Śrīlakṣmī and Varalakṣmī are named as one who is to be gracious",
+      "type": "scripture",
+      "source": "shri-suktam m29",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "m30": [
+   {
+    "hi": "चार हाथोंमेंसे दो देते हैं और दो रोकते हैं। एक हाथ वर देता है, एक कहता है “डरो मत”; बाकी दोमें अंकुश और पाश हैं, जिनसे हाथीको चलाया और बाँधा जाता है। देनेवाली माता शासन भी करती हैं। यहाँ लक्ष्मी विष्णुपत्नी-भर नहीं, आदि जगदीश्वरी हैं, तीन नेत्रोंवाली, करोड़ों उगते सूर्योंकी प्रभावाली।",
+    "en": "Of her four hands two give and two restrain. One grants boons and one says “do not fear”; the other two hold the goad and the noose, with which an elephant is driven and bound. The mother who gives also rules. Here the goddess is not only Viṣṇu's consort; she is the first one, sovereign of the world, three-eyed, with the light of countless rising suns.",
+    "facts": [
+     {
+      "fact": "Aṅkuśa, the hook for driving an elephant; pāśa, the noose or tether",
+      "type": "language",
+      "source": "Monier-Williams, अङ्कुश, पाश",
+      "check": "confirmed"
+     },
+     {
+      "fact": "She bears the gestures of boon and fearlessness, goad and noose, and is the three-eyed first sovereign of the world",
+      "type": "scripture",
+      "source": "shri-suktam m30",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "m31": [
+   {
+    "hi": "यह श्लोक दुर्गासप्तशतीका है, जहाँ असुरराजके मारे जानेपर देवता देवीकी स्तुति करते हैं। यहाँ “गौरी” के स्थानपर “देवी” पढ़ा जाता है। लक्ष्मीकी स्तुतिमें दुर्गाका श्लोक रखना अपने-आपमें एक बात कहता है: देवी एक हैं, नाम अनेक। “मंगलोंकी मंगल” का भाव यह है कि जो कुछ शुभ है, वह उन्हींसे शुभ है।",
+    "en": "This verse belongs to the Durgā Saptaśatī, where the gods praise the Devī after the lord of the asuras has been slain; here “Devī” is read in place of “Gaurī”. To set a verse of Durgā in the praise of Lakṣmī says something by itself: the goddess is one and her names are many. “Auspiciousness of all that is auspicious” means that whatever is blessed is blessed through her.",
+    "facts": [
+     {
+      "fact": "The verse is sung by the gods to the Devī after the great asura lord is slain; it reads gauri where the Śrī Sūkta's recitation has devi",
+      "type": "scripture",
+      "source": "durga-saptashati 11.2, 11.10",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "m33": [
+   {
+    "hi": "लक्ष्मीको यहाँ “क्षमा” कहा गया है। जिसके पास सब कुछ है, उसकी सबसे बड़ी शोभा सह लेना और माफ कर देना है। “क्षमा” पृथ्वीका भी नाम है, जो सबका भार चुपचाप सहती है; विष्णुपुराण कहता है कि श्री पृथ्वी हैं और हरि उसके आधार। और वे केवल पत्नी नहीं, “प्रिय सखी” भी हैं: साथ रहनेवाली, मनकी बात जाननेवाली।",
+    "en": "Lakṣmī is here called kṣamā, forbearance. For one who has everything, the greatest beauty is to bear and to forgive. Kṣamā is a name of the earth as well, who silently carries everyone's weight; the Viṣṇu Purāṇa says that Śrī is the earth and Hari its support. And she is Viṣṇu's dear friend as well as his consort: the companion who knows his mind.",
+    "facts": [
+     {
+      "fact": "Kṣamā means patience, forbearance, and also the earth",
+      "type": "language",
+      "source": "Monier-Williams, क्षमा; shri-suktam reconciliation.md, “Meanings”, m33",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śrī is the earth and Hari the support of it",
+      "type": "scripture",
+      "source": "Viṣṇu Purāṇa 1.8 (Wilson), https://sacred-texts.com/hin/vp/vp042.htm",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "m34": [
+   {
+    "hi": "गायत्री मन्त्रका एक ढाँचा है, और वही यहाँ लक्ष्मीके लिये है: पहले जानना, फिर ध्यान करना, फिर यह प्रार्थना कि वे हमें प्रेरित करें। अन्तिम बातमें सारा बल है। यहाँ धन नहीं माँगा गया; माँगा गया है कि हमारा मन ठीक दिशामें चले। बुद्धि ठीक चले तो श्री टिकती भी है।",
+    "en": "The Gāyatrī has a fixed frame, used here for Lakṣmī: first to know, then to meditate, then to ask that she impel us. All the weight lies on the last step. No wealth is asked for; what is asked is that our mind be moved in the right direction. Where the mind is guided well, Śrī also stays.",
+    "facts": [
+     {
+      "fact": "May we know, may we meditate, may she impel us: the frame of the Gāyatrī, said of Lakṣmī",
+      "type": "scripture",
+      "source": "shri-suktam m34; the same frame: durga-suktam gayatri, neela-suktam gayatri, medha-suktam gayatri",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "m35": [
+   {
+    "hi": "पवमान यानी जो पवित्र करता है। शतपथ ब्राह्मण अग्निके इस रूपको प्राण, यानी साँस, से जोड़ता है। इसलिये यहाँ तेज, आरोग्य और सौ वर्षकी आयु साथ-साथ हैं: भीतर शुद्ध रहे तो जीवन चलता रहे। धन, अन्न और सन्तान उसी लम्बे, स्वस्थ जीवनके साथ अर्थ रखते हैं।",
+    "en": "Pavamāna is that which purifies. The Śatapatha Brāhmaṇa links this form of Agni with prāṇa, the breath. So radiance, health and a life of a hundred years stand together here: let the inside be clean, and life goes on. Wealth, grain and children mean something when they come with such a long and healthy life.",
+    "facts": [
+     {
+      "fact": "The blowing one, Pavamāna, is the breath; by offering to him breath is put into the sacrificer",
+      "type": "scripture",
+      "source": "Śatapatha Brāhmaṇa 2.2.1.6 (Eggeling), https://sacred-texts.com/hin/sbr/sbe12/sbe1244.htm",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Pavamāna, the purifying one, is asked for radiance, health, wealth and a hundred years",
+      "type": "scripture",
+      "source": "shri-suktam m35",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "m36": [
+   {
+    "hi": "यह सूची बाहरसे भीतर जाती है: कर्ज, रोग, गरीबी, भूख; फिर भय, शोक और मनकी जलन। दरिद्रता केवल जेबकी नहीं होती। कर्जदारकी नींद जाती है, भूखेका धीरज जाता है। इसलिये अलक्ष्मीके जितने रूप हैं, सबका नाम लेकर उन्हें विदा किया गया है।",
+    "en": "This list moves from outside to inside: debt, disease, poverty, hunger; then fear, grief and the burning of the mind. Poverty is never only of the purse. The debtor loses sleep and the hungry lose patience. So each form that misfortune takes is named, and each is sent away.",
+    "facts": [
+     {
+      "fact": "Debt, disease, poverty, sin, hunger and untimely death, then fear, grief and anguish of mind, are asked to perish",
+      "type": "scripture",
+      "source": "shri-suktam m36",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ]
+ },
+ "skip": {
+  "m12": "part of the prayer to Śrī's two sons opened at m11",
+  "m14": "the second of the pair opened at m13",
+  "m19": "part of the household requests opened at m18",
+  "m26": "the second half of the picture opened at m25",
+  "m28": "the second half of the sentence opened at m27",
+  "m32": "a row of her epithets of the kind opened at m17 and m24",
+  "m37": "the closing words: the Gāyatrī opened at m34, with Mahādevī for Mahālakṣmī, and the śānti"
+ },
+ "checked": true,
+ "applied": true
+}

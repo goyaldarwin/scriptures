@@ -9,13 +9,13 @@
       "fact": "The same maxim stands in the Hitopadeśa: the sun with the back, fire with the belly, the master with one's whole being",
       "type": "scripture",
       "source": "Hitopadeśa 2.34, https://www.wisdomlib.org/hinduism/book/hitopadesha-sanskrit/d/doc276734.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The sun and fire are each served from one side, the master with one's whole being",
       "type": "commentary",
       "source": "Gita Press Hindi and English on manas kishkindha.23.cau2",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -29,7 +29,7 @@
       "fact": "Svayaṃprabhā, daughter of Merusāvarṇi, guards the place Maya built, given by Brahmā to her friend, the apsarā Hemā",
       "type": "scripture",
       "source": "valmiki-ramayana kishkindha.51.10-18",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -43,19 +43,26 @@
       "fact": "Nara and Nārāyaṇa practise austerity at the Badarī hermitage",
       "type": "scripture",
       "source": "bhagavata-purana 3.4.22",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Badarikāśrama is in the Himalayas",
       "type": "scripture",
       "source": "bhagavata-purana 12.2.37",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Others go there to practise austerity",
       "type": "scripture",
       "source": "bhagavata-purana 9.3.36; 10.52.4",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "Badrinath is also called Badarikāśrama, and the place is called Badarī in the scriptures",
+      "type": "history",
+      "source": "https://en.wikipedia.org/wiki/Badrinath",
+      "check": "corrected",
+      "was": "the note named Badrinath with no fact or source"
      }
     ]
    }
@@ -69,7 +76,7 @@
       "fact": "The monkeys resolve to starve themselves to death and sit on kuśa grass on the seashore",
       "type": "scripture",
       "source": "valmiki-ramayana kishkindha.55.20-22",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -93,19 +100,19 @@
       "fact": "Jaṭāyu fought Rāvaṇa and his wings were cut off",
       "type": "scripture",
       "source": "manas aranya.29.cau4-aranya.29.cau11",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "He told Rāma who had taken Sītā and went to Hari's abode",
       "type": "scripture",
       "source": "manas aranya.31.cau1-aranya.32.do32",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Sampāti is Jaṭāyu's elder brother",
       "type": "scripture",
       "source": "valmiki-ramayana aranya.14.33",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -119,33 +126,33 @@
       "fact": "Sesame with water is offered to the dead after the cremation",
       "type": "scripture",
       "source": "valmiki-ramayana yuddha.111.121; manas lanka.105.do105",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Sampāti's wings had been burnt",
       "type": "scripture",
       "source": "manas kishkindha.28.cau2",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "kishkindha.29.cau4": [
    {
-    "hi": "त्रिविक्रम यानी तीन पगवाले भगवान्‌ विष्णु, जिन्होंने राजा बलिके यज्ञमें तीन पगसे तीनों लोक नाप लिये। वही प्रभु अब श्रीराम हैं, इसलिये जाम्बवान्‌जी यहाँ श्रीरामजीका नाम लेते हैं।",
-    "en": "Trivikrama, 'he of the three strides', is Lord Viṣṇu, who measured out the three worlds in his strides at King Bali's sacrifice. The same Lord is now Śrī Rāma, and so Jāmbavān names Śrī Rāma here.",
+    "hi": "त्रिविक्रम यानी तीन पगवाले: यह भगवान्‌ विष्णुका नाम है, जिन्होंने वामन-अवतारमें तीन पगसे लोक नापे (कथा अगले दोहेमें)। वही प्रभु अब श्रीराम हैं, इसलिये जाम्बवान्‌जी यहाँ श्रीरामजीका नाम लेते हैं।",
+    "en": "Trivikrama, “he of the three strides”, is a name of Lord Viṣṇu, who as Vāmana measured the worlds with his strides (the story is at the next dohā). The same Lord is now Śrī Rāma, and so Jāmbavān names Śrī Rāma here.",
     "facts": [
      {
       "fact": "Jāmbavān went round Trivikrama as he strode over the universe at Bali's sacrifice",
       "type": "scripture",
       "source": "valmiki-ramayana kishkindha.65.15",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The Lord covered the worlds in his paces",
       "type": "scripture",
       "source": "bhagavata-purana 8.21.29-8.21.31",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -156,30 +163,45 @@
     "en": "Bali, king of the demons, had won all three worlds. Lord Viṣṇu came to him as Vāmana, a dwarf Brahmin, and asked for three paces of land. Then he grew so vast that two paces covered everything, and when no room was left for the third, Bali was bound.",
     "facts": [
      {
-      "fact": "Bali held the three worlds; the Lord as a dwarf asked for three paces, covered all in two, and asked where the third should go",
+      "fact": "Bali brought all three worlds under his control",
       "type": "scripture",
-      "source": "bhagavata-purana 8.21.9-8.21.34",
-      "check": null
+      "source": "bhagavata-purana 8.15.33",
+      "check": "corrected",
+      "was": "source did not say he had won them"
      },
      {
-      "fact": "Bali was bound by Vāmana",
+      "fact": "The Lord as a dwarf Brahmin asked for three paces of land, then grew to take in earth, heaven and everything else",
       "type": "scripture",
-      "source": "valmiki-ramayana uttara.32.64; bhagavata-purana 8.22.3",
-      "check": null
+      "source": "bhagavata-purana 8.18.12; 8.19.16; 8.20.21",
+      "check": "corrected",
+      "was": "source began after the asking and the growing"
+     },
+     {
+      "fact": "Two paces covered everything and no room was left for the third",
+      "type": "scripture",
+      "source": "bhagavata-purana 8.21.29-8.21.31",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Bali was bound",
+      "type": "scripture",
+      "source": "bhagavata-purana 8.21.26-8.21.28; valmiki-ramayana uttara.32.64",
+      "check": "confirmed"
      }
     ]
    }
   ],
   "kishkindha.30.cau2": [
    {
-    "hi": "बचपनमें हनुमान्‌जी अपने बलसे ऋषियोंके आश्रमोंमें ऊधम मचाते थे। ऋषियोंने शाप दिया कि वे अपना बल भूल जायँ। इसीसे वे चुप बैठे हैं, और जाम्बवान्‌जी उन्हें उनका बल याद दिलाते हैं।",
-    "en": "As a child Hanumān used his strength to make mischief in the sages' hermitages, and the sages cursed him to forget how strong he was. That is why he sits silent, and Jāmbavān reminds him of his strength.",
+    "hi": "बचपनमें हनुमान्‌जी अपने बलसे ऋषियोंके आश्रमोंमें ऊधम मचाते थे। ऋषियोंने शाप दिया कि जबतक कोई याद न दिलाये, वे अपना बल भूले रहेंगे। इसीसे वे चुप बैठे हैं, और जाम्बवान्‌जी उन्हें उनका बल याद दिलाते हैं।",
+    "en": "As a child Hanumān used his strength to make mischief in the sages' hermitages, and the sages cursed him to forget how strong he was until someone reminded him. That is why he sits silent, and Jāmbavān reminds him of his strength.",
     "facts": [
      {
-      "fact": "Hanumān troubled the hermitages and by the sages' curse lost the knowledge of his own strength",
+      "fact": "Hanumān troubled the hermitages; the sages cursed him to lose the knowledge of his strength until someone reminded him",
       "type": "scripture",
-      "source": "valmiki-ramayana uttara.36.29-43",
-      "check": null
+      "source": "valmiki-ramayana uttara.36.29-36",
+      "check": "corrected",
+      "was": "the curse was given without its end, and the source ran on past it"
      }
     ]
    }
@@ -193,13 +215,13 @@
       "fact": "Indra cut the mountains' wings; the Wind saved Maināka by throwing him into the sea",
       "type": "scripture",
       "source": "valmiki-ramayana sundara.1.122-127",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The Ocean wishes to repay Sagara's line, to which Rāma belongs",
       "type": "scripture",
       "source": "valmiki-ramayana sundara.1.87-91; sundara.1.112-114",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -213,7 +235,7 @@
       "fact": "Siṃhikā seizes Hanumān's shadow; he knows her from Sugrīva's description",
       "type": "scripture",
       "source": "valmiki-ramayana sundara.1.186-191",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -227,13 +249,13 @@
       "fact": "Dying in the holy city of Kāśī gives liberation",
       "type": "scripture",
       "source": "manas kishkindha.0.sou1; bal.46.cau2",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāvaṇa reflects that he will cross worldly existence by dying to the Lord's arrows",
       "type": "scripture",
       "source": "manas aranya.23.cau2",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -247,13 +269,13 @@
       "fact": "Rāvaṇa asked not to be killed by any but monkeys and men",
       "type": "scripture",
       "source": "manas bal.177.cau2",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "He counted such creatures as straw",
       "type": "scripture",
       "source": "valmiki-ramayana uttara.10.20",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -267,13 +289,13 @@
       "fact": "Viṣṇu prizes tulasī above other flowers and wears it",
       "type": "scripture",
       "source": "bhagavata-purana 3.15.19",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Watering the tulasī daily is an act of devotion like meditating on Hari",
       "type": "scripture",
       "source": "bhagavata-purana m.3.39",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -287,33 +309,35 @@
       "fact": "ekaveṇī: a single braid worn by women whose husbands are dead or long absent",
       "type": "language",
       "source": "Monier-Williams, ekaveṇi",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Sītā in the Aśoka grove wears one unkempt braid, named with her other austerities",
       "type": "scripture",
-      "source": "valmiki-ramayana sundara.19.19; sundara.20.8",
-      "check": null
+      "source": "valmiki-ramayana sundara.19.11-22; sundara.20.8",
+      "check": "corrected",
+      "was": "verse 19.19 is inside a passage numbered 19.11-22"
      }
     ]
    }
   ],
   "sundar.9.cau3": [
    {
-    "hi": "पतिव्रता स्त्री पराये पुरुषसे सीधे बात नहीं करती थी, इसलिये सीताजी बीचमें तिनकेकी ओट रखती हैं। साथ ही तीनों लोक जीतनेवाले रावणको वे तिनकेके बराबर दिखा देती हैं।",
-    "en": "A devoted wife would not speak directly to another man, and so Sītā keeps a blade of grass between them as a screen. It also shows Rāvaṇa, conqueror of the three worlds, that to her he is worth no more than a straw.",
+    "hi": "पतिव्रता स्त्री पराये पुरुषसे सीधे बात नहीं करती थी, इसलिये सीताजी बीचमें तिनकेकी ओट रखती हैं। टीकाकार इसका यह भाव भी बताते हैं कि तीनों लोक जीतनेवाला रावण उनके लिये तिनकेके बराबर है।",
+    "en": "A devoted wife would not speak directly to another man, and so Sītā keeps a blade of grass between them as a screen. Commentators also read in it that Rāvaṇa, conqueror of the three worlds, is worth no more than a straw to her.",
     "facts": [
      {
       "fact": "Sītā places a straw between herself and Rāvaṇa before answering, to avoid direct contact",
       "type": "scripture",
       "source": "valmiki-ramayana sundara.21.3",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "The straw as a sign of contempt is a common reading of the act",
-      "type": "tradition",
-      "source": "traditional explanation of Sītā's straw; compare Rāvaṇa's own use of 'mere straw' for the worthless, valmiki-ramayana uttara.10.20",
-      "check": null
+      "fact": "Sītā's straw is also read as a sign that Rāvaṇa is no more than a blade of grass to her",
+      "type": "commentary",
+      "source": "Periyavāccān Piḷḷai's commentary on valmiki-ramayana sundara.21.3, in English: https://granthams.koyil.org/2026/02/13/sri-ramayana-thani-slokam-41-english/",
+      "check": "corrected",
+      "was": "no page had been opened, and the note gave the reading as plain fact"
      }
     ]
    }
@@ -327,13 +351,13 @@
       "fact": "Śiva gave Rāvaṇa the sword Candrahāsa",
       "type": "scripture",
       "source": "valmiki-ramayana uttara.16.44-45",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "candrahāsa means 'moon-derider', a glittering scimitar",
       "type": "language",
       "source": "Monier-Williams, candrahāsa",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -347,13 +371,14 @@
       "fact": "Bharata dreams of Daśaratha in a donkey-drawn chariot going south and says such a dream means death",
       "type": "scripture",
       "source": "valmiki-ramayana ayodhya.69.15-20",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "Trijaṭā's dream shows Rāvaṇa shaven and drawn by asses as a sign of his fall",
+      "fact": "In Trijaṭā's dream Rāvaṇa is shaven, drawn by asses and naked, a sign of his fall",
       "type": "scripture",
-      "source": "valmiki-ramayana sundara.27.25-35",
-      "check": null
+      "source": "valmiki-ramayana sundara.27.24-27",
+      "check": "corrected",
+      "was": "the source did not cover the shaven head, and the naked body was left out"
      }
     ]
    }
@@ -367,43 +392,36 @@
       "fact": "Yama is the guardian of the south",
       "type": "scripture",
       "source": "valmiki-ramayana ayodhya.16.24; aranya.16.8",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "In Trijaṭā's dream Rāvaṇa goes south",
       "type": "scripture",
-      "source": "valmiki-ramayana sundara.27.25-35",
-      "check": null
+      "source": "valmiki-ramayana sundara.27.25-30",
+      "check": "corrected",
+      "was": "ended too late"
      }
     ]
    }
   ],
   "sundar.12.cau5": [
    {
-    "hi": "चाँदनी सबको ठंडक देती है, पर कवितामें बिछुड़े हुएको वही जलाती है। इसीसे सीताजीको चन्द्रमा आगका गोला लगता है। श्रीरामजीके संदेशमें भी यही है: उन्हें भी चन्द्रमा सूर्य-सा तपाता है (दोहा १५)।",
-    "en": "Moonlight cools everyone, but in poetry it burns those who are parted from their love. That is why the moon seems to Sītā a ball of fire. Śrī Rāma's message says the same: to him too the moon is like the sun (dohā 15).",
+    "hi": "चाँदनी सबको ठंडक देती है, पर बिछुड़े हुएको वही जलाती लगती है। इसीसे सीताजीको चन्द्रमा आगका गोला लगता है। श्रीरामजीके संदेशमें भी यही है: उन्हें भी चन्द्रमा सूर्य-सा तपाता है (दोहा १५)।",
+    "en": "Moonlight cools everyone, but to one parted from a loved one it seems to burn. That is why the moon seems to Sītā a ball of fire. Śrī Rāma's message says the same: to him too the moon is like the sun (dohā 15).",
     "facts": [
      {
       "fact": "In Rāma's message the moon is like the sun to him in separation",
       "type": "scripture",
       "source": "manas sundar.15.cau1",
-      "check": null
+      "check": "corrected",
+      "was": "the note spoke of all poetry, which no source bore out"
      }
     ]
    }
   ],
   "sundar.16.do16": [
    {
-    "hi": "साँप गरुड़का भोजन हैं; बड़े-से-बड़ा साँप भी उनसे डरता है। छोटा साँप गरुड़को खा जाय, यह उलटी बात है। हनुमान्‌जी कहते हैं कि ऐसी अनहोनी प्रभुके बलसे होती है, अपने बलसे नहीं।",
-    "en": "Snakes are Garuḍa's food; even the greatest serpent fears him. A tiny snake eating Garuḍa is the world turned upside down. Hanumān is saying that such a thing comes about by the Lord's power, not by one's own.",
-    "facts": [
-     {
-      "fact": "Garuḍa carries off huge serpents",
-      "type": "scripture",
-      "source": "valmiki-ramayana kishkindha.66.5",
-      "check": null
-     }
-    ]
+    "key": "garuda-serpents"
    }
   ],
   "sundar.17.cau2": [
@@ -415,7 +433,7 @@
       "fact": "Rāma grants that Hanumān will live as long as his story is current in the world",
       "type": "scripture",
       "source": "valmiki-ramayana uttara.40.17-22; uttara.108.37",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -427,20 +445,20 @@
   ],
   "sundar.19.do19": [
    {
-    "hi": "हनुमान्‌जीको ब्रह्माजीसे वर मिला था कि ब्रह्मास्त्र उन्हें मार नहीं सकेगा। फिर भी वे अस्त्रका मान रखनेके लिये उसे सह लेते हैं। बल होते हुए भी वे बड़ोंकी मर्यादा नहीं तोड़ते।",
-    "en": "Brahmā had granted Hanumān that his weapon would not kill him. Even so, Hanumān submits to it to keep its honour. Though he has the strength, he does not break the respect due to his elders.",
+    "hi": "हनुमान्‌जीको ब्रह्माजीसे वर मिला था कि ब्रह्मास्त्र उन्हें मार नहीं सकेगा। फिर भी वे अस्त्रका मान रखनेके लिये उसे सह लेते हैं।",
+    "en": "Brahmā had granted Hanumān that his weapon would not kill him. Even so, Hanumān submits to it to keep its honour.",
     "facts": [
      {
       "fact": "Brahmā's boon made Hanumān proof against Brahmā's weapons",
       "type": "scripture",
       "source": "valmiki-ramayana uttara.36.21; sundara.48.39-40",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "He submits to the weapon out of regard for Brahmā",
       "type": "scripture",
       "source": "valmiki-ramayana sundara.48.41-42",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -454,13 +472,13 @@
       "fact": "Rāvaṇa and Bāṇa saw the bow and quietly left",
       "type": "scripture",
       "source": "manas bal.250.cau1; bal.256.cau2",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāma broke the bow",
       "type": "scripture",
       "source": "manas bal.261.cau4",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -474,19 +492,19 @@
       "fact": "Rāvaṇa thinks Khara and Dūṣaṇa as strong as himself",
       "type": "scripture",
       "source": "manas aranya.23.cau1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Khara is Rāvaṇa's cousin; Śūrpaṇakhā calls Khara and Dūṣaṇa her brothers",
       "type": "scripture",
       "source": "valmiki-ramayana uttara.24.38; aranya.17.23",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Vāli held Rāvaṇa captive under his arm",
       "type": "scripture",
       "source": "valmiki-ramayana uttara.34.21-34",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -500,13 +518,13 @@
       "fact": "Sahasrabāhu (Arjuna Kārtavīrya) seized and bound Rāvaṇa; Pulastya had him freed",
       "type": "scripture",
       "source": "valmiki-ramayana uttara.32.63-72; uttara.33.14-18; manas lanka.24.cau8",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Vāli carried Rāvaṇa in his armpit",
       "type": "scripture",
       "source": "valmiki-ramayana uttara.34.21-34; manas lanka.24.do24",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -525,13 +543,13 @@
       "fact": "Sarasvatī turned Kumbhakarṇa's mind as he asked his boon",
       "type": "scripture",
       "source": "manas bal.177.cau4",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Sarasvatī turned Mantharā's mind",
       "type": "scripture",
       "source": "manas ayodhya.12.do12",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -545,7 +563,7 @@
       "fact": "Indra cut Diti's unborn child into seven times seven parts, which lived and became the Maruts",
       "type": "scripture",
       "source": "bhagavata-purana 6.18.61-6.18.72",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -559,39 +577,40 @@
       "fact": "Jayanta as a crow pecked Sītā's foot; Rāma shot a reed at him",
       "type": "scripture",
       "source": "manas aranya.1.cau3-aranya.1.cau4",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The arrow pursued him through the worlds; he took refuge and was let go with one eye lost",
       "type": "scripture",
       "source": "manas aranya.2.cau1-aranya.2.so2",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Sītā recalls the crow to ask why the same weapon is not used on the demons",
       "type": "scripture",
       "source": "valmiki-ramayana sundara.38.37-41",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "sundar.28.cau4": [
    {
-    "hi": "मधुवन सुग्रीवका प्यारा और सुरक्षित वन था, जिसकी रखवाली उनके मामा दधिमुख करते थे। बिना आज्ञा वहाँ कोई घुस नहीं सकता था। इसीसे सुग्रीव समझ जाते हैं कि वानर काम पूरा करके ही इतने निडर हुए हैं।",
-    "en": "Madhuvana was Sugrīva's cherished, guarded grove, kept by his maternal uncle Dadhimukha. No one could enter it without leave. From this Sugrīva understands that the monkeys are so bold only because their task is done.",
+    "hi": "मधुवन सुग्रीवका प्यारा और सुरक्षित वन था, जिसकी रखवाली उनके मामा दधिमुख करते थे। बिना आज्ञा वहाँ कोई घुस नहीं सकता था।",
+    "en": "Madhuvana was Sugrīva's cherished, guarded grove, kept by his maternal uncle Dadhimukha. No one could enter it without leave.",
     "facts": [
      {
-      "fact": "Madhuvana is Sugrīva's grove, inviolable and guarded by his maternal uncle Dadhimukha",
+      "fact": "Madhuvana is Sugrīva's grove, guarded by his maternal uncle Dadhimukha",
       "type": "scripture",
-      "source": "valmiki-ramayana sundara.61.10",
-      "check": null
+      "source": "valmiki-ramayana sundara.61.8-10",
+      "check": "confirmed"
      },
      {
-      "fact": "Sugrīva infers from the eating of its fruit that Sītā has been found",
+      "fact": "Sugrīva loves it dearly, and even the gods can hardly enter it",
       "type": "scripture",
-      "source": "manas sundar.28.do28-sundar.29.cau1",
-      "check": null
+      "source": "valmiki-ramayana sundara.62.31",
+      "check": "corrected",
+      "was": "“cherished” had no source"
      }
     ]
    }
@@ -605,13 +624,13 @@
       "fact": "The cry is to be saved from egoism",
       "type": "commentary",
       "source": "Gita Press English on manas sundar.32.do32",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The Lord has called himself Hanumān's debtor; Hanumān next speaks without pride",
       "type": "scripture",
       "source": "manas sundar.32.cau4; sundar.33.cau3",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -625,13 +644,13 @@
       "fact": "Śiva, the teller, steadies himself and resumes in the next verse",
       "type": "scripture",
       "source": "manas sundar.33.cau2",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Hanumān is an incarnation of Śiva",
       "type": "scripture",
       "source": "shiva-purana 3.20.7-3.20.9; 3.20.37",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -651,32 +670,7 @@
     "key": "right-side-throb"
    }
   ],
-  "sundar.35.cau4": [
-   {
-    "hi": "बायें अंगका फड़कना स्त्रीके लिये शुभ शकुन है, पर पुरुषके लिये अपशकुन। इसलिये एक ही लक्षण सीताजीको आशा देता है और रावणको नाशकी सूचना।",
-    "en": "A throbbing on the left is a good omen for a woman but a bad one for a man. So the very same sign gives Sītā hope and warns Rāvaṇa of his ruin.",
-    "facts": [
-     {
-      "fact": "Sītā's left eye, arm and thigh throb as a good omen",
-      "type": "scripture",
-      "source": "valmiki-ramayana sundara.29.2-4; manas lanka.100.cau3",
-      "check": null
-     },
-     {
-      "fact": "Rāma's left eye and arm, and Kumbhakarṇa's, throb as a bad omen",
-      "type": "scripture",
-      "source": "valmiki-ramayana aranya.59.4; yuddha.65.50",
-      "check": null
-     }
-    ]
-   }
-  ],
   "sundar.35.cau5": [
-   {
-    "key": "earth-bearers"
-   }
-  ],
-  "sundar.35.cha1": [
    {
     "key": "earth-bearers"
    }
@@ -688,20 +682,20 @@
   ],
   "sundar.38.cau3": [
    {
-    "hi": "भादोंके शुक्लपक्षकी चौथ, यानी गणेशचतुर्थीका चाँद देखनेसे झूठा कलंक लगता है, ऐसा विश्वास है। कहते हैं, उसे देखनेसे श्रीकृष्णपर भी स्यमन्तक मणिकी चोरीका झूठा दोष लगा। परस्त्रीको बुरी नजरसे देखना भी ऐसे ही कलंक लाता है।",
+    "hi": "भादोंके शुक्लपक्षकी चौथ, यानी गणेशचतुर्थीका चाँद देखनेसे झूठा कलंक लगता है, ऐसा विश्वास है। कहते हैं, उसे देखनेसे श्रीकृष्णपर भी स्यमन्तक मणिके लिये झूठा दोष लगा। परस्त्रीको बुरी नजरसे देखना भी ऐसे ही कलंक लाता है।",
     "en": "It is believed that whoever sees the moon on the fourth of the bright half of Bhādon, Gaṇeśa Caturthī, is falsely disgraced. Śrī Kṛṣṇa too, they say, saw it and was wrongly blamed over the Syamantaka jewel. To look with desire at another's wife brings disgrace in the same way.",
     "facts": [
      {
       "fact": "The moon of Bhādrapada bright fourth is not looked at, for fear of a false accusation; Kṛṣṇa's blame is put down to it",
       "type": "tradition",
-      "source": "https://hindutone.com/festivals/ganesh-chaturthi-moon-chandra-darshan/",
-      "check": null
+      "source": "https://www.backtogodhead.in/the-jewel-of-auspiciousness/ (retelling from the Skanda Purāṇa); https://hindutone.com/festivals/ganesh-chaturthi-moon-chandra-darshan/; Gita Press Hindi on manas sundar.38.cau3 (people do not look at the moon of the fourth)",
+      "check": "confirmed"
      },
      {
       "fact": "Kṛṣṇa was falsely suspected over Prasena's death and the Syamantaka jewel",
       "type": "scripture",
       "source": "bhagavata-purana 10.56.13-10.56.17",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -718,14 +712,21 @@
   ],
   "sundar.40.cau1": [
    {
-    "hi": "माल्यवान् रिश्तेमें रावणके नाना लगते थे, इसलिये उसे 'तात' कहकर समझाते हैं। घरके सबसे बड़े बूढ़े भी विभीषणकी बात ठीक बताते हैं, फिर भी रावण नहीं सुनता।",
-    "en": "Mālyavān was a grandfather to Rāvaṇa on his mother's side, and so he calls him 'dear one' as he counsels him. Even the eldest of the family says that Vibhīṣaṇa is right, and still Rāvaṇa does not listen.",
+    "hi": "माल्यवान् रावणके नाना सुमालीके बड़े भाई थे। रिश्तेमें नाना होनेसे वे उसे “तात” कहकर समझाते हैं।",
+    "en": "Mālyavān was the elder brother of Sumālī, the father of Rāvaṇa's mother. As a grandfather to him, he calls him “dear one” as he counsels him.",
     "facts": [
      {
-      "fact": "Mālyavān is Rāvaṇa's maternal grandfather (his grandfather Sumālī's brother)",
+      "fact": "Mālyavān is Rāvaṇa's maternal grandfather, very aged",
       "type": "scripture",
       "source": "valmiki-ramayana yuddha.35.6; manas lanka.48.cau3",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "Mālyavān and Sumālī are brothers, Mālyavān the elder; Sumālī is the father of Kaikasī, Rāvaṇa's mother",
+      "type": "scripture",
+      "source": "valmiki-ramayana uttara.25.24; uttara.6.39",
+      "check": "corrected",
+      "was": "the brothers' tie had no source"
      }
     ]
    }
@@ -739,19 +740,19 @@
       "fact": "Ahalyā, a stone by Gautama's curse, was restored by the touch of Rāma's feet",
       "type": "scripture",
       "source": "manas bal.210.do210-bal.211.cha4",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The realm of King Daṇḍa was destroyed by the curse of Śukra (Bhārgava) and became the Daṇḍaka forest",
       "type": "scripture",
       "source": "valmiki-ramayana uttara.80.2-5; uttara.81.10-19",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāma was asked to free the Daṇḍaka forest of the sage's curse",
       "type": "scripture",
       "source": "manas aranya.13.cau8",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -765,19 +766,19 @@
       "fact": "Mārīca became a false deer of gold",
       "type": "scripture",
       "source": "manas aranya.27.cau1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāvaṇa took Sītā while Rāma was away",
       "type": "scripture",
       "source": "manas aranya.28.cau7",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Sītā keeps in her heart the sight of Rāma running after the false deer",
       "type": "scripture",
       "source": "manas aranya.29.do29ख",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -791,19 +792,19 @@
       "fact": "Rāma gave Bharata his sandals",
       "type": "scripture",
       "source": "manas ayodhya.316.cau2",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Bharata set them on the throne",
       "type": "scripture",
       "source": "manas ayodhya.323.do323",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "He worshipped them daily and did the kingdom's work by their leave",
       "type": "scripture",
       "source": "manas ayodhya.325.do325",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -822,33 +823,33 @@
       "fact": "Kākabhuśuṇḍi lives on the blue mountain and always tells Rāma's story",
       "type": "scripture",
       "source": "manas uttar.62.cau1-uttar.62.cau2",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śiva told Umā the story that Bhuśuṇḍi told Garuḍa",
       "type": "scripture",
       "source": "manas uttar.52.cau3; bal.120.so120ख",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "sundar.49.cau3": [
    {
-    "hi": "यह चाह राज्यकी थी। वाल्मीकीय रामायणमें हनुमान्‌जी बताते हैं कि विभीषण लंकाका राज्य चाहते हुए आये हैं। प्रभुके प्रेमके आगे वह चाह भी नहीं रही; अब वे केवल भक्ति माँगते हैं।",
-    "en": "The desire was for the kingdom. In the Vālmīki Rāmāyaṇa Hanumān says that Vibhīṣaṇa has come wishing to rule Laṅkā. Before his love for the Lord even that wish is gone; now he asks only for devotion.",
+    "hi": "यह चाह लंकाके राज्यकी मानी जाती है। वाल्मीकीय रामायणमें हनुमान्‌जी कहते हैं कि विभीषण राज्य चाहते हुए आये हैं।",
+    "en": "The desire is taken to be for the kingdom of Laṅkā. In the Vālmīki Rāmāyaṇa Hanumān says that Vibhīṣaṇa has come wishing to rule.",
     "facts": [
      {
       "fact": "Hanumān says Vibhīṣaṇa has come longing for sovereignty",
       "type": "scripture",
       "source": "valmiki-ramayana yuddha.17.67",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Vibhīṣaṇa next asks only for devotion, and the Lord gives the kingdom though he does not desire it",
       "type": "scripture",
       "source": "manas sundar.49.cau4-sundar.49.cau5",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -862,53 +863,53 @@
       "fact": "Rāma has seawater brought and Vibhīṣaṇa consecrated king of the demons with it",
       "type": "scripture",
       "source": "valmiki-ramayana yuddha.19.25-26",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "sundar.49.do49ख": [
    {
-    "hi": "रावणने शिवजीको प्रसन्न करनेके लिये अपने सिर काट-काटकर चढ़ाये और तब ऐश्वर्य पाया। विभीषणको वही सब केवल शरणमें आनेसे मिल गया, फिर भी प्रभुको संकोच है कि दिया तो बहुत थोड़ा।",
-    "en": "To please Śiva, Rāvaṇa cut off his own heads one after another and offered them, and so won his splendour. Vibhīṣaṇa got all of it just by coming for refuge, and still the Lord is shy, feeling that he has given too little.",
+    "hi": "रावणने शिवजीको प्रसन्न करनेके लिये अपने सिर एक-एक करके काटकर चढ़ाये थे। विभीषणको वही सब केवल शरणमें आनेसे मिल गया, फिर भी प्रभुको लगता है कि दिया तो बहुत थोड़ा।",
+    "en": "To please Śiva, Rāvaṇa had cut off his own heads one after another and offered them. Vibhīṣaṇa got the same just by coming for refuge, and still the Lord feels that he has given too little.",
     "facts": [
      {
       "fact": "Rāvaṇa worshipped Śiva by cutting off his heads and received boons",
       "type": "scripture",
       "source": "shiva-purana 4.28.7-4.28.10; manas lanka.25.cau1-lanka.25.cau2; lanka.28.do28",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The Lord gave with sakuca, diffidence, as though the gift were small",
       "type": "language",
       "source": "manas sundar.49.do49ख (सकुचि)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "sundar.50.do50": [
    {
-    "hi": "श्रीरामजीके पूर्वज राजा सगरके पुत्रोंने यज्ञके घोड़ेको खोजते हुए धरती खोदी थी, और उसीसे समुद्र बढ़ा। उन्हींके नामपर वह सागर कहलाया। इस नाते समुद्र श्रीरामजीके कुलका बड़ा है।",
-    "en": "The sons of King Sagara, Śrī Rāma's forefather, dug up the earth in search of the sacrificial horse, and so the ocean was enlarged. From them it is called Sāgara. In this way the Ocean is an elder of Śrī Rāma's family.",
+    "hi": "श्रीरामजीके पूर्वज राजा सगरके पुत्रोंने यज्ञके घोड़ेको खोजते हुए धरती खोदी थी, और उसीसे समुद्र बढ़ा। सगरके नामपर वह सागर कहलाया। इस नाते समुद्र श्रीरामजीके कुलका बड़ा है।",
+    "en": "The sons of King Sagara, Śrī Rāma's forefather, dug up the earth in search of the sacrificial horse, and so the ocean was enlarged. From Sagara it is called Sāgara. In this way the Ocean is an elder of Śrī Rāma's family.",
     "facts": [
      {
       "fact": "Sagara's sons dug the earth looking for the sacrificial horse",
       "type": "scripture",
       "source": "valmiki-ramayana bala.39.15-18",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The ocean was enlarged by Sagara and his sons, of Rāma's line",
       "type": "scripture",
       "source": "valmiki-ramayana sundara.1.89; sundara.1.112; yuddha.19.31",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "sāgara, the ocean, is named from Sagara",
       "type": "language",
       "source": "Monier-Williams, sāgara",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -922,7 +923,7 @@
       "fact": "Rāma lay on kuśa grass on the shore for three nights under a vow, waiting on the Ocean",
       "type": "scripture",
       "source": "valmiki-ramayana yuddha.21.2-10",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -937,9 +938,10 @@
    "now": "He put out the fire on his tail, shook off his weariness, took a small form once more.",
    "new": "He put out the fire on his tail, shook off his weariness and took a small form once more.",
    "why": "the sentence lacks its 'and' and reads as broken off",
-   "check": null
+   "check": "confirmed"
   }
  ],
  "new_shared": {},
- "checked": false
+ "checked": true,
+ "applied": true
 }

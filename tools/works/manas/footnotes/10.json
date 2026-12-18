@@ -12,26 +12,27 @@
   ],
   "ayodhya.226.cau3": [
    {
-    "hi": "श्रीरामजी और सीताजी अभी नहीं जानते कि राजा दशरथ नहीं रहे। सासुएँ सपनेमें बदली हुई इसलिये दिखती हैं कि वे अब विधवा हैं।",
-    "en": "Śrī Rāma and Sītā do not yet know that King Daśaratha is dead. In the dream the mothers-in-law look changed because they are now widows.",
+    "hi": "श्रीरामजी और सीताजी अभी नहीं जानते कि राजा दशरथ नहीं रहे। सासुएँ अब विधवा हैं; सपनेमें उनका बदला हुआ रूप इसी ओर इशारा करता है।",
+    "en": "Śrī Rāma and Sītā do not yet know that King Daśaratha is dead. The mothers-in-law are now widows, and their changed look in the dream points to this.",
     "facts": [
      {
       "fact": "Śrī Rāma first learns of his father's death later, from Vasiṣṭha",
       "type": "scripture",
       "source": "manas ayodhya.247.cau2",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The king had died and the queens were widowed before Bharata set out",
       "type": "scripture",
       "source": "manas ayodhya.155.do155-ayodhya.156.cau4",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "The changed look is the look of widowhood (our reading; Gita Press only says \"in another appearance\")",
+      "fact": "The changed look hints at their widowhood (our reading; Gita Press only says \"in another appearance\"); Kausalyā, newly widowed, is described in soiled clothes, her colour gone",
       "type": "commentary",
-      "source": "Gita Press, Mānas ayodhya.226.cau3",
-      "check": null
+      "source": "manas ayodhya.226.cau3 (Gita Press); ayodhya.163.do163",
+      "check": "corrected",
+      "was": "the note gave our reading as the stated cause of the changed look"
      }
     ]
    }
@@ -44,14 +45,14 @@
      {
       "fact": "Dreams of the last watch bear fruit within a fortnight, those at sunrise within ten days",
       "type": "scripture",
-      "source": "Agni Purāṇa 229, https://www.wisdomlib.org/hinduism/book/the-agni-purana/d/doc1083458.html",
-      "check": null
+      "source": "Agni Purāṇa 229.15-229.18, https://www.wisdomlib.org/hinduism/book/the-agni-purana/d/doc1083458.html",
+      "check": "confirmed"
      },
      {
       "fact": "Śrī Rāma woke, and the dream was told, when a little of the night was left",
       "type": "scripture",
       "source": "manas ayodhya.226.cau2",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -63,32 +64,32 @@
   ],
   "ayodhya.228.do228": [
    {
-    "hi": "चन्द्रमा घमंडमें गुरु बृहस्पतिकी पत्नी ताराको उठा ले गया। इन्द्रके पदपर बैठे नहुषने ऋषियोंसे पालकी ढुलवायी और शापसे साँप बना। वेनने यज्ञ-दान बंद करवाये और अपनी ही पूजा चाही; ऋषियोंने उसे हुंकारसे मार डाला। तीनोंको सत्ताका मद ले डूबा।",
-    "en": "The Moon in his pride carried off Tārā, the wife of his guru Bṛhaspati. Nahuṣa, seated in Indra's place, made sages carry his litter and was cursed to become a snake. Vena banned sacrifice and charity and wanted worship for himself; the sages slew him with a cry. Pride of power ruined all three.",
+    "hi": "चन्द्रमा घमंडमें गुरु बृहस्पतिकी पत्नी ताराको उठा ले गया। इन्द्रके पदपर बैठे नहुषने ऋषियोंसे पालकी ढुलवायी और उनके शापसे वह साँप बन गया। वेनने यज्ञ-दान बंद करवाये और अपनी ही पूजा चाही; ऋषियोंने उसे हुंकारसे मार डाला। तीनोंको सत्ताका मद ले डूबा।",
+    "en": "The Moon in his pride carried off Tārā, the wife of his guru Bṛhaspati. Nahuṣa, seated in Indra's place, made sages carry his litter and was cursed to become a snake. Vena banned sacrifice and charity and wanted worship for himself; the sages killed him with the mere sound “huṃ”. Pride of power ruined all three.",
     "facts": [
      {
       "fact": "The Moon, proud after his Rājasūya, carried off Tārā, wife of Bṛhaspati",
       "type": "scripture",
       "source": "bhagavata-purana 9.14.4-9.14.8",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Nahuṣa, made king of the gods, yoked sages to his litter",
       "type": "scripture",
       "source": "mahabharata 5.11.9; 5.15.12-5.15.22",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "He kicked Agastya and was cursed to live as a snake for ten thousand years",
       "type": "scripture",
       "source": "mahabharata 5.17.8-5.17.17",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Vena forbade worship, gifts and sacrifice and demanded worship of himself; the sages killed him with the sound huṃ",
       "type": "scripture",
       "source": "bhagavata-purana 4.14.4-4.14.6; 4.14.23-4.14.34",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -102,45 +103,51 @@
       "fact": "Kārtavīrya Arjuna, the thousand-armed, took Jamadagni's cow and Paraśurāma killed him",
       "type": "scripture",
       "source": "bhagavata-purana 9.15.17-9.15.36",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Indra, drunk with lordship, did not honour Bṛhaspati, who went away; the demons then beat the gods",
       "type": "scripture",
       "source": "bhagavata-purana 6.7.6-6.7.23",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The verse does not say which fault of Indra is meant; his wrong to Ahalyā is the other that fits",
       "type": "scripture",
       "source": "valmiki-ramayana bala.48.17-bala.48.28",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Triśaṅku, refused by Vasiṣṭha, was sent to heaven in his body by Viśvāmitra and thrown down by Indra",
       "type": "scripture",
       "source": "valmiki-ramayana bala.57.12-bala.60.34",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "ayodhya.231.do231": [
    {
-    "hi": "काँजी खट्टा पानी है, जो चावलके माँड़-जैसी चीजको खट्टा करके बनता है। उसकी बूँदोंसे थोड़ा दूध फट सकता है, क्षीरसागर नहीं। वैसे ही राज्यका मद छोटे मनको बिगाड़ता है, भरतजी-जैसे गहरे मनको नहीं।",
-    "en": "Kāñjī is a sour water made by letting something like rice gruel ferment. Drops of it can curdle a little milk, but not the ocean of milk. So the pride of kingship spoils a small mind, not one as deep as Bharata's.",
+    "hi": "काँजी खट्टा पानी है, जो चावलके माँड़ या पिसी राईके पानीको कुछ दिन रखकर बनता है। उसकी बूँदोंसे थोड़ा दूध फट सकता है, क्षीरसागर नहीं। वैसे ही राज्यका मद छोटे मनको बिगाड़ता है, भरतजी-जैसे गहरे मनको नहीं।",
+    "en": "Kāñjī is a sour water made by leaving rice gruel, or water with ground mustard seed, to ferment for a few days. Drops of it can curdle a little milk, but not the ocean of milk. So the pride of kingship spoils a small mind, not one as deep as Bharata's.",
     "facts": [
      {
       "fact": "Kāñjika is sour gruel, the water of boiled rice left to ferment",
       "type": "language",
       "source": "Monier-Williams, kāñjika",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The image is of milk curdling",
       "type": "commentary",
       "source": "Gita Press, Mānas ayodhya.231.do231",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "Kāñjī is also made from powdered rāī seed kept in water for a few days",
+      "type": "commentary",
+      "source": "Gita Press, Mānas ayodhya.231.do231 (English footnote)",
+      "check": "confirmed"
      }
     ]
    }
@@ -164,25 +171,25 @@
       "fact": "The cātaka is said to live on raindrops",
       "type": "language",
       "source": "Monier-Williams, cātaka; https://vishvasa.github.io/AgamaH/AryaH/hinduism/sAmya-vaiShamye/articles/lochtefeld_hinduism-encyclopedia/entries/C/Cuckoo",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Though the cloud hurls thunderbolt and hail, the cātaka must not cease its call",
       "type": "scripture",
       "source": "manas ayodhya.205.cau2",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "A fish cannot live without water",
       "type": "scripture",
       "source": "manas bal.151.cau3",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Bharata has just said that he is Śrī Rāma's whether cast off or honoured",
       "type": "scripture",
       "source": "manas ayodhya.234.cau1",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -196,19 +203,19 @@
       "fact": "Whirligig beetles swim on the surface of water and also against a stream",
       "type": "history",
       "source": "https://en.wikipedia.org/wiki/Whirligig_beetle",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "His mother's wrong seems to turn him back while the strength of devotion carries him on",
       "type": "scripture",
       "source": "manas ayodhya.234.cau3",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The likeness is to this going forward and back (our reading from the verse before)",
       "type": "commentary",
       "source": "manas ayodhya.234.cau3-ayodhya.234.cau4",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -230,20 +237,28 @@
       "fact": "The seven limbs are the king himself, ministers, treasury, army, allies, realm and city",
       "type": "scripture",
       "source": "mahabharata 12.69.65",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Discernment is king, dispassion minister, yama and niyama warriors, peace a queen; he rules after defeating King Delusion",
       "type": "scripture",
       "source": "manas ayodhya.235.cau3-ayodhya.235.do235",
-      "check": null
+      "check": "confirmed"
      }
     ]
+   },
+   {
+    "key": "yama-niyama"
    }
   ],
   "ayodhya.236.cau2": [
    {
     "key": "fourfold-army"
+   }
+  ],
+  "ayodhya.238.cau2": [
+   {
+    "key": "paras"
    }
   ],
   "ayodhya.238.cau4": [
@@ -255,13 +270,13 @@
       "fact": "Beasts, birds and insentient things were lost in love on seeing him",
       "type": "scripture",
       "source": "manas ayodhya.238.cau3",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Thunderbolt and stone melt at his words",
       "type": "scripture",
       "source": "manas ayodhya.220.cau4",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -275,15 +290,20 @@
       "fact": "Gods and demons churned the ocean with Mount Mandara, and Dhanvantari rose with the jar of nectar",
       "type": "scripture",
       "source": "bhagavata-purana 8.7.6-8.7.12; 8.8.31-8.8.35",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The separation meant is the separation from Śrī Rāma",
       "type": "commentary",
       "source": "Gita Press, Mānas ayodhya.238.do238",
-      "check": null
+      "check": "confirmed"
      }
     ]
+   }
+  ],
+  "ayodhya.239.cau4": [
+   {
+    "key": "kamadeva"
    }
   ],
   "ayodhya.241.cau3": [
@@ -295,13 +315,13 @@
       "fact": "Gāṃḍar is a grass whose fragrant root is khas",
       "type": "language",
       "source": "https://rdict-dev.rekhta.org/meaning-of-gaandar?lang=hi",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The cord is of this grass, and the poet speaks of his own dull mind",
       "type": "commentary",
       "source": "Gita Press, Mānas ayodhya.241.cau3",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -320,13 +340,13 @@
       "fact": "People held that even a Niṣāda's shadow called for sprinkling with water",
       "type": "scripture",
       "source": "manas ayodhya.194.cau2",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Vasiṣṭha embraced him as Śrī Rāma's friend, and this is the power of devotion to him",
       "type": "scripture",
       "source": "manas ayodhya.243.cau3-ayodhya.243.do243",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -340,39 +360,40 @@
       "fact": "One sun is reflected in ten million pitchers",
       "type": "scripture",
       "source": "manas ayodhya.244.cau2",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "On his return he appeared in countless forms and met each person",
       "type": "scripture",
       "source": "manas uttar.6.cau3",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "ayodhya.246.cau2": [
    {
-    "hi": "सीताजीको अभी नहीं बताया गया है कि राजा दशरथ नहीं रहे। वे सासुओंको विधवाके वेषमें देखकर सहम जाती हैं। सपनेमें भी उन्होंने सासुओंको बदला हुआ देखा था (दोहा २२६)।",
-    "en": "Sītā has not yet been told that King Daśaratha is dead. She shrinks at seeing her mothers-in-law in the dress of widows. In her dream too she had seen them changed (dohā 226).",
+    "hi": "सीताजीको अभी नहीं बताया गया है कि राजा दशरथ नहीं रहे। सासुएँ विधवा हो चुकी हैं और शोकसे मुरझा गयी हैं; उन्हें ऐसा देखकर वे सहम जाती हैं। सपनेमें भी उन्होंने सासुओंको बदला हुआ देखा था (दोहा २२६)।",
+    "en": "Sītā has not yet been told that King Daśaratha is dead. Her mothers-in-law are now widows, worn down by grief, and she shrinks at seeing them so. In her dream too she had seen them changed (dohā 226).",
     "facts": [
      {
       "fact": "The king's death is told to them only afterwards, by the guru",
       "type": "scripture",
       "source": "manas ayodhya.247.cau2",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "In the dream the mothers-in-law looked other than themselves",
       "type": "scripture",
       "source": "manas ayodhya.226.cau3",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "What frightens her is their widowhood (our reading; the verse does not name the cause)",
+      "fact": "Śrī Rāma had seen the mothers stricken like creepers blighted by frost; that this sight is what frightens her is our reading",
       "type": "commentary",
-      "source": "manas ayodhya.246.cau2-ayodhya.246.cau3",
-      "check": null
+      "source": "manas ayodhya.244.cau3; ayodhya.246.cau2-ayodhya.246.cau3; Gita Press, Mānas ayodhya.246.cau3",
+      "check": "corrected",
+      "was": "the note said she saw them in the dress of widows, which the verse does not say"
      }
     ]
    }
@@ -383,16 +404,17 @@
     "en": "When someone in a home dies, the family is held to be impure for some days, and becomes pure when the rites are done. As a son, Śrī Rāma too kept this rule.",
     "facts": [
      {
-      "fact": "Āśauca is impurity, the term of the law-books for the state after a death",
-      "type": "language",
-      "source": "Monier-Williams, āśauca",
-      "check": null
+      "fact": "A death makes the near relatives impure for ten days; Bharata too bathed for purification after the tenth day and did the rites",
+      "type": "scripture",
+      "source": "Manusmṛti 5.59, https://www.wisdomlib.org/hinduism/book/manusmriti-with-the-commentary-of-medhatithi/d/doc200437.html; valmiki-ramayana ayodhya.77.1",
+      "check": "corrected",
+      "was": "the source given, Monier-Williams, says only \"impurity\", not that it follows a death or lasts some days"
      },
      {
       "fact": "He became pure after performing his father's rites as the Vedas lay down",
       "type": "scripture",
       "source": "manas ayodhya.248.cau1",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -406,13 +428,13 @@
       "fact": "The bathing verse gaṅge ca yamune caiva asks seven holy rivers to be present in the water",
       "type": "tradition",
       "source": "https://shlokam.org/shloka/prayers/while-bathing.htm",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The Gaṅgā is pure by nature, and so is Śrī Rāma",
       "type": "commentary",
       "source": "Gita Press, Mānas ayodhya.248.cau2",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -426,13 +448,13 @@
       "fact": "Amarāvatī is the home of Indra",
       "type": "scripture",
       "source": "manas bal.178.cau4",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The point is that Ayodhyā stands empty",
       "type": "commentary",
       "source": "Gita Press, Mānas ayodhya.248.cau4",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -454,19 +476,25 @@
       "fact": "The forest people called themselves killers of living things who spend day and night in sin",
       "type": "scripture",
       "source": "manas ayodhya.251.cau2-ayodhya.251.cau3",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The iron stands for the Kols and Bhils, lifted by Śrī Rāma's grace; Gita Press reads लौका as a boat that the iron carries",
       "type": "commentary",
       "source": "Gita Press, Mānas ayodhya.251.cha1 (meaning and English footnote)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The townspeople thought less of their own love on hearing them",
       "type": "scripture",
       "source": "manas ayodhya.251.cha1",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "लौका is the bottle gourd",
+      "type": "language",
+      "source": "https://www.rekhtadictionary.com/meaning-of-laukaa?lang=hi",
+      "check": "confirmed"
      }
     ]
    }
@@ -480,19 +508,19 @@
       "fact": "The primal Śakti who brought forth the world, the Lord's māyā, was to be born with him",
       "type": "scripture",
       "source": "manas bal.152.cau2; bal.148.cau1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Jānakī is the māyā who creates, sustains and takes away the world",
       "type": "scripture",
       "source": "manas ayodhya.126.cha1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "She took a form for each mother-in-law, and only Śrī Rāma knew",
       "type": "scripture",
       "source": "manas ayodhya.252.cau1-ayodhya.252.cau2",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -511,19 +539,19 @@
       "fact": "Vasiṣṭha prayed to Viṣṇu, and Ilā became Sudyumna",
       "type": "scripture",
       "source": "bhagavata-purana 9.1.13-9.1.22",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Vasiṣṭha had Śṛṅgī perform the sacrifice for sons for Daśaratha",
       "type": "scripture",
       "source": "manas bal.189.cau3",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "These are among the instances meant by \"held back the course of fate\"",
       "type": "commentary",
       "source": "Gita Press, Mānas ayodhya.255.cau4 (English footnote)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -537,13 +565,13 @@
       "fact": "Kodo is a millet with a small grain of poor quality",
       "type": "commentary",
       "source": "Gita Press, Mānas ayodhya.261.cau2 (English footnote)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "He calls it ten million misdeeds to think his mother wicked and himself good",
       "type": "scripture",
       "source": "manas ayodhya.261.cau2",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -572,13 +600,13 @@
       "fact": "One confused about direction says that the sun has risen in the west",
       "type": "scripture",
       "source": "manas uttar.73.cau2",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "His fear was of his own making",
       "type": "scripture",
       "source": "manas ayodhya.267.cau1-ayodhya.267.cau2",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -607,13 +635,19 @@
       "fact": "In urgent need a lucky moment within the hour may be chosen instead of an auspicious day",
       "type": "commentary",
       "source": "Gita Press, Mānas ayodhya.272.cau3 (English footnote)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "A ghaṭikā is 24 minutes",
       "type": "language",
       "source": "Apte, ghaṭikā",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "The name is दुघड़िया मुहूर्त",
+      "type": "commentary",
+      "source": "Gita Press, Mānas ayodhya.272.cau3 (Hindi)",
+      "check": "confirmed"
      }
     ]
    }
@@ -631,14 +665,14 @@
      {
       "fact": "Viṣṇu, Śiva, Sūrya, Gaṇeśa and the Goddess are worshipped together",
       "type": "tradition",
-      "source": "https://vishvasa.github.io/AgamaH/AryaH/hinduism/sAmya-vaiShamye/articles/lochtefeld_hinduism-encyclopedia/entries/P/Panchayatana_five-abode_Puja",
-      "check": null
+      "source": "https://vishvasa.github.io/AgamaH/AryaH/hinduism/sAmya-vaiShamye/articles/lochtefeld_hinduism-encyclopedia/entries/P/Panchayatana_five-abode_Puja; Gita Press, Mānas ayodhya.273.cau3 (English footnote)",
+      "check": "confirmed"
      },
      {
       "fact": "The poet names these five, and the prayer is for Śrī Rāma's reign",
       "type": "scripture",
       "source": "manas ayodhya.273.cau2-ayodhya.273.cau3",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -652,13 +686,13 @@
       "fact": "आँचल पसारना means to ask for something humbly",
       "type": "language",
       "source": "https://bharatdiscovery.org/india/आँचल_पसारना",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Here the women hold out the hem of the garment as beggars do",
       "type": "commentary",
       "source": "Gita Press, Mānas ayodhya.273.cau3 (English)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -672,13 +706,13 @@
       "fact": "Karuṇa is the rasa of pathos, of grief and sorrow; śānta means calm",
       "type": "language",
       "source": "Monier-Williams and Apte, karuṇa; Monier-Williams, śānta",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The river is of the karuṇa rasa and the ocean of the śānta rasa",
       "type": "commentary",
       "source": "Gita Press, Mānas ayodhya.275.do275",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -690,68 +724,32 @@
   ],
   "ayodhya.277.do277": [
    {
-    "hi": "निमि जनकजीके वंशके पहले राजा थे। एक यज्ञके झगड़ेमें गुरु वसिष्ठजीके शापसे उनकी देह छूट गयी, और उन्होंने फिर देहमें लौटना नहीं चाहा। उन्हींसे जन्मे पुत्र जनक और वैदेह कहलाये।",
-    "en": "Nimi was the first king of Janaka's line. In a quarrel over a sacrifice Vasiṣṭha, his guru, cursed him and he lost his body, and he did not wish to return to it. The son born from him was called Janaka and Vaideha.",
-    "facts": [
-     {
-      "fact": "Nimi, son of Ikṣvāku, began his sacrifice without waiting for Vasiṣṭha, who cursed his body to fall",
-      "type": "scripture",
-      "source": "bhagavata-purana 9.13.1-9.13.6",
-      "check": null
-     },
-     {
-      "fact": "He refused to return to a body; the son churned from it was called Janaka, Vaideha and Mithila",
-      "type": "scripture",
-      "source": "bhagavata-purana 9.13.8-9.13.13",
-      "check": null
-     }
-    ]
+    "key": "videha-nimi"
    }
   ],
   "ayodhya.278.cau1": [
    {
-    "hi": "यहाँ ‘हंस’ सूर्यका नाम है, इसलिये ‘हंस बंस गुर’ सूर्यवंशके गुरु वसिष्ठजी हैं। जनकजीके पुरोहित शतानन्दजी हैं, जो गौतम मुनिके बेटे थे।",
-    "en": "Here haṃsa is a name of the Sun, so the guru of the haṃsa line is Vasiṣṭha, guru of the solar race. Janaka's priest is Śatānanda, the son of the sage Gautama.",
+    "hi": "सूर्यवंशके गुरु वसिष्ठजी हैं। जनकजीके पुरोहित शतानन्दजी हैं, जो गौतम मुनि और अहल्याजीके बेटे थे।",
+    "en": "The guru of the solar race is Vasiṣṭha. Janaka's priest is Śatānanda, the son of the sage Gautama and Ahalyā.",
     "facts": [
-     {
-      "fact": "Haṃsa is also a name of the Sun",
-      "type": "language",
-      "source": "Monier-Williams, haṃsa",
-      "check": null
-     },
      {
       "fact": "The two are Vasiṣṭha and Śatānanda",
       "type": "commentary",
       "source": "Gita Press, Mānas ayodhya.278.cau1",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "Śatānanda was the eldest son of Gautama",
+      "fact": "Śatānanda was the eldest son of Gautama, and Ahalyā was his mother",
       "type": "scripture",
-      "source": "valmiki-ramayana bala.51.1-bala.51.2",
-      "check": null
+      "source": "valmiki-ramayana bala.51.2-bala.51.4",
+      "check": "confirmed"
      }
     ]
    }
   ],
   "ayodhya.278.cau3": [
    {
-    "hi": "एक पहर लगभग तीन घंटेका होता है। ढाई पहर बीतनेका अर्थ है कि दोपहर ढल चुकी थी, और लोगोंने पिछले दिनसे कुछ खाया-पीया नहीं था।",
-    "en": "A watch, or pahar, is about three hours. Two and a half watches gone means that it was already past noon, and the people had neither eaten nor drunk since the day before.",
-    "facts": [
-     {
-      "fact": "A prahara is about three hours, the eighth part of a day",
-      "type": "language",
-      "source": "Monier-Williams, prahara",
-      "check": null
-     },
-     {
-      "fact": "The day before had passed without even water",
-      "type": "scripture",
-      "source": "manas ayodhya.277.cau4",
-      "check": null
-     }
-    ]
+    "key": "pahar"
    }
   ],
   "ayodhya.278.cau4": [
@@ -759,26 +757,27 @@
     "key": "tirhut"
    },
    {
-    "hi": "श्रीरामजी वनवासमें मुनियोंका भोजन, यानी कन्द-मूल-फल ही लेते हैं (दोहा ८८)। इसलिये जनकजीको उनके आश्रममें अन्न खाना ठीक नहीं लगता।",
-    "en": "In his exile Śrī Rāma takes only hermits' food: tubers, roots and fruit (dohā 88). So it does not seem right to Janaka to eat grain in his hermitage.",
+    "hi": "श्रीरामजी वनवासमें मुनियोंका भोजन, यानी कन्द-मूल-फल ही लेते हैं (दोहा ८८)। शायद इसीलिये जनकजीको उनके आश्रममें अन्न खाना ठीक नहीं लगता।",
+    "en": "In his exile Śrī Rāma takes only hermits' food: tubers, roots and fruit (dohā 88). Perhaps this is why it does not seem right to Janaka to eat grain in his hermitage.",
     "facts": [
      {
       "fact": "He is to live with a hermit's vows, dress and food for fourteen years",
       "type": "scripture",
       "source": "manas ayodhya.88.do88",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The company then ate roots and fruit brought by the forest folk",
       "type": "scripture",
       "source": "manas ayodhya.278.do278; ayodhya.279.do279",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "That this is the reason is our reading; the verse gives none",
       "type": "commentary",
       "source": "manas ayodhya.278.cau4",
-      "check": null
+      "check": "corrected",
+      "was": "our reading was given in the note as certain"
      }
     ]
    }
@@ -797,7 +796,7 @@
       "fact": "The froth of milk stands for the gentle and blameless on whom misfortune is heaped",
       "type": "commentary",
       "source": "Gita Press, Mānas ayodhya.281.cau4",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -811,13 +810,19 @@
       "fact": "In the company of the good crows become cuckoos and herons swans; saints are swans",
       "type": "scripture",
       "source": "manas bal.3.cau1; bal.6.do6",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "Deceitful kings are owls, and sinners become owls",
+      "type": "scripture",
+      "source": "manas bal.255.cau1; uttar.121.cau13",
+      "check": "confirmed"
      },
      {
       "fact": "A swan is reared on the water of the Mānasa lake",
       "type": "scripture",
       "source": "manas ayodhya.63.cau3",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -831,13 +836,13 @@
       "fact": "Janaka of Videha bows to Yājñavalkya and asks him for instruction",
       "type": "scripture",
       "source": "brihadaranyaka-upanishad 4.2.1-4.2.4",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Yājñavalkya told the story of Rāma to Bharadvāja",
       "type": "scripture",
       "source": "manas bal.30.cau1",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -851,25 +856,25 @@
       "fact": "The undying banyan is at Prayāga",
       "type": "scripture",
       "source": "manas ayodhya.105.cau4",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "It alone survives the dissolution, and Mārkaṇḍeya saw the infant Lord there; it is identified with the banyan at the meeting of the Gaṅgā and the Yamunā",
       "type": "tradition",
       "source": "https://vishvasa.github.io/AgamaH/AryaH/hinduism/sAmya-vaiShamye/articles/lochtefeld_hinduism-encyclopedia/entries/A/Akshaya_Vata",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The infant Lord lay on a leaf of a banyan in the flood",
       "type": "scripture",
       "source": "bhagavata-purana 12.9.20-12.9.25",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The banyan here is the Akṣayavaṭa and the child the Lord in child form",
       "type": "commentary",
       "source": "Gita Press, Mānas ayodhya.286.cau3",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -883,45 +888,45 @@
       "fact": "Mārkaṇḍeya drifted in the deluge shown him by Viṣṇu's māyā",
       "type": "scripture",
       "source": "bhagavata-purana 12.9.10-12.9.19",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "His fatigue left him at the sight of the child on the banyan leaf",
       "type": "scripture",
       "source": "bhagavata-purana 12.9.20-12.9.26",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The long-lived sage of the verse is Mārkaṇḍeya",
       "type": "commentary",
       "source": "Gita Press, Mānas ayodhya.286.cau4",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "ayodhya.286.do286": [
    {
-    "hi": "जनकजीको सीताजी यज्ञकी भूमि जोतते समय धरतीसे मिली थीं। धरती अपनी सहनशीलताके लिये जानी जाती है, इसलिये ‘धरतीकी बेटी’ कहकर कवि उनके धीरजकी ओर इशारा करते हैं।",
-    "en": "Janaka found Sītā in the earth while ploughing the ground for a sacrifice. The earth is known for her patience, and by calling Sītā the daughter of the Earth the poet points to her courage.",
+    "hi": "जनकजीको सीताजी यज्ञकी भूमि जोतते समय धरतीसे मिली थीं। धरती अपनी सहनशीलताके लिये जानी जाती है, इसलिये “धरतीकी बेटी” कहकर कवि उनके धीरजकी ओर इशारा करते हैं।",
+    "en": "Janaka found Sītā in the earth while ploughing the ground for a sacrifice. The earth is known for her patience, and by calling Sītā the daughter of the Earth the poet points to the same patience in her.",
     "facts": [
      {
       "fact": "Sītā came up from the furrow as Janaka ploughed the sacrificial ground",
       "type": "scripture",
       "source": "valmiki-ramayana bala.66.14",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Forbearance is the earth's own nature",
       "type": "scripture",
       "source": "manas ayodhya.232.cau1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The name is chosen for her great steadfastness",
       "type": "commentary",
       "source": "Gita Press, Mānas ayodhya.286.do286",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -935,33 +940,33 @@
       "fact": "The Gaṅgā is rarest at Gaṅgādvāra, Prayāga and the meeting with the ocean",
       "type": "scripture",
       "source": "Matsya Purāṇa 106.54, https://vedapath.app/en/matsya-purana/procedure-for-going-to-prayaga-and-the-greatness-of-the/54",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "These are the three places of the verse",
       "type": "commentary",
       "source": "Gita Press, Mānas ayodhya.287.cau2",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "ayodhya.287.cau4": [
    {
-    "hi": "सीताजीके पति और सासुएँ श्रीरामजीके आश्रमकी ओर हैं। उनकी सेवा छोड़कर माता-पिताके डेरेमें रात बिताना सीताजीको ठीक नहीं लगता।",
-    "en": "Sītā's husband and her mothers-in-law are on the side of Śrī Rāma's hermitage. To leave their service and spend the night in her parents' camp does not seem right to her.",
+    "hi": "सीताजी माता-पितासे मिलने उनके डेरेपर आयी हैं। सासुओंकी सेवा छोड़कर वहाँ रात बिताना उन्हें ठीक नहीं लगता।",
+    "en": "Sītā has come to her parents' camp to meet them. To leave the service of her mothers-in-law and spend the night there does not seem right to her.",
     "facts": [
      {
       "fact": "Her hesitation is over leaving the service of her mothers-in-law",
       "type": "commentary",
-      "source": "Gita Press, Mānas ayodhya.287.cau4",
-      "check": null
+      "source": "Gita Press, Mānas ayodhya.287.cau4 (Hindi)",
+      "check": "confirmed"
      },
      {
       "fact": "She had gone with her mother to her parents' camp",
       "type": "scripture",
       "source": "manas ayodhya.285.do285-ayodhya.286.cau2",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -975,13 +980,13 @@
       "fact": "The Moon is the embodiment of nectar",
       "type": "scripture",
       "source": "bhagavata-purana 9.14.3",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Fragrance in gold and the nectar that is the moon's essence are the two likenesses for his conduct",
       "type": "commentary",
       "source": "Gita Press, Mānas ayodhya.288.cau1",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -995,13 +1000,13 @@
       "fact": "A ser is about 0.93 kg by the later standard, less in older ones",
       "type": "history",
       "source": "https://en.wikipedia.org/wiki/Indian_units_of_measurement",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Meru is a great mountain of gold",
       "type": "scripture",
       "source": "mahabharata 3.104.2",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -1016,7 +1021,7 @@
    "now": "Sītā went and met all her mothers-in-law, and at that moment compassion spread over the earth.",
    "new": "Sītā went and met all her mothers-in-law, and at that moment sorrow spread over the earth.",
    "why": "करुना here is karuṇa, the mood of grief, not mercy; 'compassion' misleads (Monier-Williams and Apte, karuṇa; Gita Press: pathos, करुण-रस). ayodhya.284.cau3 already has 'the mood of pathos'.",
-   "check": null
+   "check": "confirmed"
   },
   {
    "id": "ayodhya.275.do275",
@@ -1025,16 +1030,16 @@
    "now": "and the host was like a river of compassion that Śrī Rāma was leading towards it.",
    "new": "and the host was like a river of sorrow that Śrī Rāma was leading towards it.",
    "why": "करुना here is karuṇa, the mood of grief, not mercy; 'compassion' misleads (Monier-Williams and Apte, karuṇa; Gita Press: pathos, करुण-रस). ayodhya.284.cau3 already has 'the mood of pathos'.",
-   "check": null
+   "check": "confirmed"
   },
   {
    "id": "ayodhya.275.do275",
    "lang": "hi",
    "line": 1,
    "now": "और यह सेना मानो करुणाकी नदी है, जिसे श्रीरघुनाथजी उसकी ओर लिये जा रहे हैं।",
-   "new": "और यह सेना मानो करुणरस (शोक)की नदी है, जिसे श्रीरघुनाथजी उसकी ओर लिये जा रहे हैं।",
-   "why": "करुणा reads as दया; the verse sets the करुण रस, grief, against the शान्त रस of the line before",
-   "check": null
+   "new": "और यह सेना मानो करुणरसकी नदी है, जिसे श्रीरघुनाथजी उसकी ओर लिये जा रहे हैं।",
+   "why": "करुणा reads as दया; the verse sets the करुण रस, grief, against the शान्त रस of the line before; no gloss in the line, since the footnote explains the rasa",
+   "check": "confirmed"
   },
   {
    "id": "ayodhya.281.cau4",
@@ -1043,9 +1048,10 @@
    "now": "Every one of them is like an image of love for Sītā and Śrī Rāma, as if compassion herself, taking many forms, were grieving.",
    "new": "Every one of them is like an image of love for Sītā and Śrī Rāma, as if sorrow herself, taking many forms, were grieving.",
    "why": "करुना here is karuṇa, the mood of grief, not mercy; 'compassion' misleads (Monier-Williams and Apte, karuṇa; Gita Press: pathos, करुण-रस). ayodhya.284.cau3 already has 'the mood of pathos'.",
-   "check": null
+   "check": "confirmed"
   }
  ],
  "new_shared": {},
- "checked": false
+ "checked": true,
+ "applied": true
 }

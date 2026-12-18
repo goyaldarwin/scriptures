@@ -1,0 +1,807 @@
+{
+ "notes": {
+  "4.6.3": [
+   {
+    "hi": "४.६.१ से चली नामोंकी माला यहाँ अपने आरम्भतक पहुँचती है। मनुष्य गुरुओंके पीछे अश्विनीकुमार हैं, उनके पीछे दध्यङ् आथर्वण, और सबके पीछे ब्रह्म। उससे आगे किसीका नाम नहीं, क्योंकि शंकराचार्यके अनुसार वह नित्य है, स्वयं है; उसका कोई गुरु नहीं। इसीलिये सूची एक नमस्कारमें ठहर जाती है।",
+    "en": "The chain of names that began at 4.6.1 reaches its beginning here. Behind the human teachers stand the Aśvins, behind them Dadhyaṅ Ātharvaṇa, and behind all of them Brahman. No name comes before that, since Brahman, says Śaṅkara, is eternal and exists of itself; it has no teacher. And so the list comes to rest in a salutation.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: beyond Hiraṇyagarbha, from whom Parameṣṭhin (Virāj) learned, the line of teachers does not go; Brahman is eternal, self-existent; salutation to it",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 2.6.3 (bhashya/brihadaranyaka-upanishad.txt, ## 2.6.1)",
+      "check": null
+     },
+     {
+      "fact": "The two Aśvins learned from Dadhyaṅ Ātharvaṇa",
+      "type": "scripture",
+      "source": "brihadaranyaka-upanishad 4.6.3",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "5.1.1": [
+   {
+    "hi": "एक दीपकसे दूसरा जले, तो पहलेकी लौ कम नहीं होती। यहाँ पूर्ण कुछ वैसा ही है: उससे सब निकला, फिर भी वह उतना ही है। शंकराचार्यके अनुसार दो पूर्ण नहीं हैं; जो संसार अलग और अधूरा दीखता है, वह ज्ञानसे देखनेपर वही एक पूर्ण ब्रह्म है। मध्वाचार्य इसे भगवान्‌के अवतारोंपर लेते हैं: हर अवतार पूरा भगवान् है, अंश नहीं, और मूल रूपमें लौटकर भी पूर्ण ही रहता है। फिर ॐ दिया गया है। आकाश-जैसे ब्रह्मको पकड़ा नहीं जा सकता; शंकराचार्य कहते हैं कि जैसे लोग मूर्तिमें विष्णुको देखते हैं, वैसे श्रद्धासे इस अक्षरमें मन लगाया जाय। इस अध्यायकी उपासनाएँ यहींसे आरम्भ होती हैं।",
+    "en": "When one lamp is lit from another, the first flame grows no less. The whole is somewhat like this: everything has come out of it, and it is as much as it was. There are not two wholes, says Śaṅkara; the world that looks separate and incomplete is, when seen with knowledge, that one whole Brahman. Madhva applies it to the Lord's descents: each avatāra is the Lord entire and no mere part, and when he returns into his original form the whole is still whole. Then Om is given. Brahman, being like space, cannot be grasped. As people see Viṣṇu in an image, says Śaṅkara, so with faith one may settle the mind on this syllable. The meditations of this chapter begin from here.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the conditioned Brahman that comes forth never gives up its wholeness; when knowledge removes the appearance of otherness, the one whole Brahman remains",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.1.1 (bhashya/brihadaranyaka-upanishad.txt, ## 5.1.1)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: all the descents of Viṣṇu are whole, come from the whole; they do not differ in power, and when taken back into himself the whole remains",
+      "type": "commentary",
+      "source": "Madhva's bhāṣya on Bṛhadāraṇyaka 5.1.1 (bhashya/brihadaranyaka-upanishad.txt, ## 5.1.1, Setutila edition)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: space-like Brahman is without support and hard to grasp, so with faith and devotion the mind is placed in Om, as people place Viṣṇu in an image of stone",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.1.1 (bhashya/brihadaranyaka-upanishad.txt, ## 5.1.1)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: this section teaches meditations on the conditioned Self not told before, and Om, self-restraint, giving and compassion as parts of them all",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.1.1 (bhashya/brihadaranyaka-upanishad.txt, ## 5.1.1)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "5.2.1": [
+   {
+    "hi": "पिता एक ही अक्षर कहते हैं, और तीन तरहके पुत्र उसमें तीन उपदेश सुनते हैं। प्रजापति पूछते भी हैं: समझे? देवताओंने “द” में “दमन” सुना। शंकराचार्यके अनुसार उन्हें पहलेसे खटका था कि हममें संयम नहीं; इसलिये इशारा काफी रहा। जिसके पास सब सुख हैं, उसे अपनेको रोकना ही सीखना है। मध्वाचार्यके अनुसार देवता गुणोंमें ऊँचे हैं, इसलिये उनसे केवल अहंकार छोड़नेको कहा गया।",
+    "en": "The father speaks a single syllable, and three kinds of children hear three teachings in it. Prajāpati even asks: did you understand? The gods heard “restraint” in da. They already suspected, says Śaṅkara, that self-control was what they lacked, and so a hint was enough. Those who have every pleasure must learn to hold themselves back. For Madhva the gods stand high in virtue, and only the giving up of pride was asked of them.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: “you are by nature unrestrained, so be restrained”",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.2.1 (bhashya/brihadaranyaka-upanishad.txt, ## 5.2.1)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara, giving the view of some: each group already suspected its own fault and wondered what they would be told, and so understood from the sound da alone",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.2.3 (bhashya/brihadaranyaka-upanishad.txt, ## 5.2.3)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: for the gods, high in good qualities, only freedom from ego was laid down, for the highest release",
+      "type": "commentary",
+      "source": "Madhva's bhāṣya on Bṛhadāraṇyaka 5.2.1 (bhashya/brihadaranyaka-upanishad.txt, ## 5.2.1, Setutila edition)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "5.2.2": [
+   {
+    "hi": "मनुष्यकी कमजोरी इकट्ठा करना है। शंकराचार्यके शब्दोंमें: तुम स्वभावसे लोभी हो, इसलिये जितना बने, बाँटो। अक्षर वही रहा, पर सुननेवालेकी कमी बदली तो अर्थ बदल गया। मध्वाचार्यके अनुसार मनुष्योंके लिये देवता आदिको हवि देना ज्ञानका साधन है।",
+    "en": "The human weakness is hoarding. In Śaṅkara's words: you are greedy by nature, so share as far as you are able. The syllable stayed the same; the hearers' fault was different, and so was the meaning. For Madhva, offerings made to the gods and others are for men a means to knowledge.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: “you are by nature greedy, so share according to your power; what else could he say for our good?”",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.2.2 (bhashya/brihadaranyaka-upanishad.txt, ## 5.2.2)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: for men the giving of oblations and the like to the gods and others is a means of knowledge",
+      "type": "commentary",
+      "source": "Madhva's bhāṣya on Bṛhadāraṇyaka 5.2.2 (bhashya/brihadaranyaka-upanishad.txt, ## 5.2.2, Setutila edition)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "5.2.3": [
+   {
+    "hi": "असुर हिंसा करते हैं; उन्होंने “दया” सुनी। हर एकको दवा वही मिली जिसकी उसे जरूरत थी। शंकराचार्य सोचते हैं कि शायद ये तीनों मनुष्य ही हैं: जिसमें और गुण हों पर संयम नहीं, वह “देवता”; जो लोभी है, वह “मनुष्य”; जो क्रूर है, वह “असुर”। हममें तीनों बैठे हैं, इसलिये तीनों उपदेश हमारे हैं। वे गीताका वचन याद करते हैं कि काम, क्रोध और लोभ नरकके तीन द्वार हैं। और पिता चुप नहीं हुए: बादल गरजता है तो वही अक्षर फिर सुनायी देता है। अपनी कमी जाननेवालेके लिये एक अक्षर भी बहुत है।",
+    "en": "The demons do harm; they heard “compassion”. Each was given the medicine he needed. Perhaps, Śaṅkara reflects, all three are human beings. Those with other virtues but no self-control are the “gods”, the greedy are the “men”, and the cruel are the “demons”. All three sit in us, and so all three teachings are ours. He recalls the Gītā's word that desire, anger and greed are the three gates of hell. And the father has not fallen silent: when the clouds thunder, the same syllable is heard again. To one who knows his own fault, a single syllable is plenty.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: “you are cruel, given to harming; have compassion on living beings”",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.2.3 (bhashya/brihadaranyaka-upanishad.txt, ## 5.2.3)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: or there are no gods or demons other than men; men lacking restraint but rich in other virtues are gods, those ruled by greed are men, the cruel are demons; so men must learn all three",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.2.3 (bhashya/brihadaranyaka-upanishad.txt, ## 5.2.3)",
+      "check": null
+     },
+     {
+      "fact": "Desire, anger and greed are the threefold gate of hell",
+      "type": "scripture",
+      "source": "bhagavad-gita 16.21, quoted in Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.2.3 (bhashya/brihadaranyaka-upanishad.txt, ## 5.2.3)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: Prajāpati still teaches today through the divine voice of thunder",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.2.3 (bhashya/brihadaranyaka-upanishad.txt, ## 5.2.3)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara, giving the view of some: when one's own fault is known, even a small instruction can turn one from it",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.2.3 (bhashya/brihadaranyaka-upanishad.txt, ## 5.2.3)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "5.3.1": [
+   {
+    "hi": "अभी जिन प्रजापतिने उपदेश दिया, वे कहाँ हैं? यहीं, हृदयमें; शंकराचार्यके अनुसार हृदयका अर्थ यहाँ उसमें रहनेवाली बुद्धि है। फिर नामके अक्षर ही ध्यानका सहारा बन जाते हैं। आँख-कान अपना-अपना लाकर हृदयको सौंपते हैं, इसलिये “हृ”; देते हैं, इसलिये “द”; और “यम्” में जानेका अर्थ है। नामके अक्षर जाननेका ही इतना फल है, वे कहते हैं, तो स्वयं हृदयकी उपासनाका कितना होगा! मध्वाचार्य इसमें भगवान्‌का नाम पढ़ते हैं: वे यज्ञका भाग लेते हैं, ज्ञान देते हैं और सबको चलाते हैं।",
+    "en": "Where is the Prajāpati who has just taught? Here, in the heart; by the heart, says Śaṅkara, is meant the understanding that dwells in it. Then the very syllables of the name become a help to meditation. Eye and ear bring what they have and hand it to the heart, hence hṛ; they give, hence da; and yam carries the sense of going. If merely knowing the syllables bears such fruit, he says, how much more must worship of the heart itself! Madhva reads it as a name of the Lord, who takes the share of the sacrifice, gives knowledge and sets all in motion.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the Prajāpati who taught is the heart, meaning the intellect in the heart, the creator of beings and their Self",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.3.1 (bhashya/brihadaranyaka-upanishad.txt, ## 5.3.1)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: hṛ from bringing, da from giving, yam from going; the senses and their objects bring and give their work to the heart",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.3.1 (bhashya/brihadaranyaka-upanishad.txt, ## 5.3.1)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: if such fruit comes from the syllables of the name, what need be said of worship of the heart itself",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.3.1 (bhashya/brihadaranyaka-upanishad.txt, ## 5.3.1)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: he is called hṛdaya from taking the sacrificial share, from giving knowledge and the like, and from moving or causing to go; the supreme Self is Prajāpati",
+      "type": "commentary",
+      "source": "Madhva's bhāṣya on Bṛhadāraṇyaka 5.3.1–5.4.1 (bhashya/brihadaranyaka-upanishad.txt, ## 5.3.1, Setutila edition)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "5.4.1": [
+   {
+    "hi": "उसी हृदय-ब्रह्मका दूसरा नाम है “सत्य”। शंकराचार्य सत्यमें दोनों पढ़ते हैं: जो दीखता है और जो नहीं दीखता; पाँचों भूतोंवाला सारा जगत् इसमें आ गया। वह सबसे पहले जन्मा और पूज्य है। शत्रुपर जीतका फल पुराने ढंगकी स्तुति है, और उसका तर्क सीधा है: जिसने सत्यको पकड़ लिया, उसके आगे असत्य टिक नहीं सकता। मध्वाचार्यके अनुसार यह सत्य वासुदेव हैं, जो नारायणका अपना ही दूसरा रूप हैं।",
+    "en": "The same Brahman in the heart has another name, “the true”. Śaṅkara hears both parts in satya: what is seen and what is not; the whole world of the five elements comes into it. It was born before all else and is to be revered. The victory over an enemy is praise in the old manner, and its reasoning is simple: nothing untrue can stand before one who has laid hold of the true. For Madhva this “true” is Vāsudeva, a second form of Nārāyaṇa himself.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: satya is sat and tyat, the formed and the formless, Brahman made of the five elements; first-born, since it was born before all transmigrating beings",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.4.1 (bhashya/brihadaranyaka-upanishad.txt, ## 5.4.1)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: as the true Brahman has conquered these worlds, its knower conquers them and his enemy becomes as nothing; the fruit fits the knowledge, for Brahman is the true",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.4.1 (bhashya/brihadaranyaka-upanishad.txt, ## 5.4.1)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: the supreme Brahman called Nārāyaṇa itself became the true, named Vāsudeva",
+      "type": "commentary",
+      "source": "Madhva's bhāṣya on Bṛhadāraṇyaka 5.4.1 (bhashya/brihadaranyaka-upanishad.txt, ## 5.4.1, Setutila edition)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "5.5.1": [
+   {
+    "hi": "यहाँ जल पीनेका पानी नहीं। शंकराचार्यके अनुसार यह यज्ञमें डाली गयी आहुतियोंका सूक्ष्म रूप है: संसारका बीज, जिसमें सब कुछ अभी अलग नहीं हुआ। उसीसे सत्य जन्मा। फिर “सत्यम्”के तीन अक्षर एक चित्र बनाते हैं: बीचमें झूठ, और दोनों ओर उसे घेरे हुए सच। शंकराचार्य बताते हैं कि बीचका “त” अनृत (झूठ) और मृत्यु दोनों शब्दोंमें है। झूठ संसारमें है, पर घिरा हुआ; अन्तमें सच ही भारी पड़ता है। जो यह जानता है, उसे भूलसे मुँहसे निकला झूठ हानि नहीं पहुँचाता। यह जान-बूझकर झूठ बोलनेकी छूट नहीं।",
+    "en": "The waters here are not water to drink. They are, for Śaṅkara, the subtle form of the offerings poured in sacrifice: the seed of the world, with nothing yet told apart. From them the true was born. Then the three syllables of satyam make a picture: the untrue in the middle, and the true closing it in on both sides. The middle t, he points out, is found both in anṛta, untruth, and in mṛtyu, death. Untruth exists in the world, but it is hemmed in, and in the end the true outweighs it. A falsehood that slips out by mistake does not harm one who knows this. It is no leave to lie on purpose.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the waters are the oblations of the Agnihotra and other rites in subtle form, with the other elements, the seed of the world in its unmanifest state",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.5.1 (bhashya/brihadaranyaka-upanishad.txt, ## 5.5.1)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: the syllables sa and ya are the true; the middle t is untruth, which is death, since anṛta and mṛtyu share the letter t; enclosed by the true it is powerless",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.5.1 (bhashya/brihadaranyaka-upanishad.txt, ## 5.5.1)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: untruth once spoken through inadvertence does not harm the one who knows so",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.5.1 (bhashya/brihadaranyaka-upanishad.txt, ## 5.5.1)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "5.5.2": [
+   {
+    "hi": "सूर्य दूर है और आँख अपनी; पर दोनोंमें एक ही पुरुष है। सूर्य किरणोंसे आँखको प्रकाश देता है, और आँखका पुरुष प्राणोंसे सूर्यकी सेवा करता है। शंकराचार्यके अनुसार दोनों एक ही सत्यके दो स्थान हैं और एक-दूसरेका उपकार करते हैं। मरते समय किरणरहित सूर्य दीखना पुराने समयमें मृत्युका लक्षण माना जाता था: किरणोंका काम पूरा हुआ। वे कहते हैं कि यह डरानेके लिये नहीं, इसलिये बताया है कि मनुष्य जो करना है, उसमें लग जाय।",
+    "en": "The sun is far off and the eye is our own, yet one Person is in both. The sun gives the eye light through its rays, and the one in the eye serves the sun through the breaths. They are two seats of a single truth, says Śaṅkara, and each serves the other. To see the sun without rays near death was in old times held to be a sign of dying: the rays have finished their work. It is mentioned, he says, so that a person may set to work on what has to be done.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the persons in the sun and the eye are two particular seats of the one true Brahman and rest on each other because each helps the other, the sun by light, the eye by the prāṇas",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.5.2 (bhashya/brihadaranyaka-upanishad.txt, ## 5.5.2)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: the dying one sees the orb without rays, like the moon; this sign of approaching death is mentioned so that a person may be diligent in what is to be done",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.5.2 (bhashya/brihadaranyaka-upanishad.txt, ## 5.5.2)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "5.5.3": [
+   {
+    "hi": "भूः, भुवः, स्वः — ये व्याहृतियाँ हैं, पृथ्वी, अन्तरिक्ष और स्वर्गके पवित्र नाम। सूर्यके पुरुषका शरीर इन्हींसे बनाया गया है, मानो तीनों लोक उसीमें खड़े हों। ध्यान करनेवालेके लिये गिनती भी सहारा है: एक सिर, दो भुजाएँ, दो पैर। उसका गुप्त नाम “अहर्”, दिन, है। शंकराचार्यके अनुसार यह नाम मारने और छोड़नेके अर्थवाले शब्दोंसे जुड़ता है; इसीलिये जाननेवाला पापको मारता और छोड़ता है। वे कहते हैं कि नामसे पुकारनेपर ब्रह्म सम्मुख होता है, जैसे लोकमें कोई अपना नाम सुनकर मुड़ता है।",
+    "en": "Bhūḥ, bhuvaḥ, svaḥ are the vyāhṛtis, sacred names of earth, mid-region and heaven. The body of the Person in the sun is made of them, as if the three worlds stood within him. For one who meditates even the counting is a help: one head, two arms, two feet. His secret name is ahar, “day”. Śaṅkara connects the name with words for striking and for leaving, and so the one who knows it strikes evil down and leaves it. When called by its name, he says, Brahman turns to face one, as people do in the world.",
+    "facts": [
+     {
+      "fact": "The three words stand for earth, mid-region and heaven",
+      "type": "scripture",
+      "source": "taittiriya-upanishad 1.5.1–1.5.2",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: the vyāhṛtis are the limbs of the Person in the orb, alike in number: one head, two arms, two feet",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.5.3 (bhashya/brihadaranyaka-upanishad.txt, ## 5.5.3)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: ahar is a form of the roots for striking (han) and leaving (hā); by the secret name Brahman is made to face one, as in the world",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.5.3 (bhashya/brihadaranyaka-upanishad.txt, ## 5.5.3)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "5.5.4": [
+   {
+    "hi": "सब कुछ वही है, केवल नाम बदला: “अहर्”की जगह “अहम्”, यानी “मैं”। जो सूर्यमें दिनका प्रकाश है, वही आँखके पीछे “मैं” कहता है। शंकराचार्यके अनुसार यह नाम इसलिये कि वह हमारा भीतरी आत्मा है। मध्वाचार्य इस “अहम्”का अर्थ “जिसे छोड़ा नहीं जा सकता” करते हैं: भगवान्, जो सदा जीवके साथ हैं।",
+    "en": "All is the same; only the name has changed, from ahar to aham, “I”. What is daylight in the sun says “I” behind the eye. It has this name, says Śaṅkara, because it is our inner Self. Madhva explains this aham as “the one who cannot be given up”: the Lord, who is always with the soul.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: its secret name is aham, because it is the inner Self",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.5.4 (bhashya/brihadaranyaka-upanishad.txt, ## 5.5.4)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: he is aham because he is not to be given up (aheya), being together with the soul; he is ahar because he gives light to all the worlds",
+      "type": "commentary",
+      "source": "Madhva's bhāṣya on Bṛhadāraṇyaka 5.5.4 (bhashya/brihadaranyaka-upanishad.txt, ## 5.5.4, Setutila edition)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "5.6.1": [
+   {
+    "hi": "सबका शासक, और धान या जौके दाने-जितना! यह नाप ब्रह्मका नहीं, ध्यान करनेवालेके लिये है। शंकराचार्यके अनुसार योगी उसे हृदयमें इसी रूपमें देखते हैं। मनोमय इसलिये कि वह मनमें और मनसे ही पाया जाता है; और मन सब बातोंको उजाला देता है, इसलिये उसका स्वरूप प्रकाश है। वे वचन याद करते हैं: जैसी उपासना, वैसा ही मनुष्य बनता है।",
+    "en": "The ruler of everything, and as small as a grain of rice or barley! The size is for the one who meditates, and not a measure of Brahman. Yogis, says Śaṅkara, see him in the heart in this form. He is “made of mind” because he is found in the mind and by the mind; and since the mind lights up all things, his nature is light. Śaṅkara recalls the saying that one becomes just what one worships.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: of the size of a grain within the heart, so he is seen by yogis",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.6.1 (bhashya/brihadaranyaka-upanishad.txt, ## 5.6.1)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: made of mind, as he is perceived in and by the mind; luminous, since the mind lights all things",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.6.1 (bhashya/brihadaranyaka-upanishad.txt, ## 5.6.1)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara quotes: “as one worships him, that one becomes”",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.6.1 (bhashya/brihadaranyaka-upanishad.txt, ## 5.6.1)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "5.7.1": [
+   {
+    "hi": "बादलोंका अँधेरा एक कौंधमें फट जाता है; इसी दृश्यको यहाँ ध्यानका सहारा बनाया गया है। शंकराचार्य “विद्युत्”को काटनेके अर्थसे जोड़ते हैं: जो बिजलीको ब्रह्म मानकर ध्यान करता है, वह उसी तरह अपने रास्तेके पाप काटता है। मध्वाचार्य इसी शब्दमें “जानना” पढ़ते हैं: विष्णु सब कुछ जानते हैं, और अपने जाननेवालेको पापसे छुड़ाकर अपना ज्ञान देते हैं।",
+    "en": "The darkness of the clouds is split by one flash, and this sight is made a help to meditation. Śaṅkara links vidyut with cutting: whoever meditates on lightning as Brahman cuts away in the same manner the sins in his path. Madhva reads “knowing” in the same word: Viṣṇu knows everything, and he frees the one who knows him from sin and makes himself known to him.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: lightning is named from cutting, since it shines by tearing the darkness of clouds; its knower cuts away the sins opposed to him",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.7.1 (bhashya/brihadaranyaka-upanishad.txt, ## 5.7.1)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: Viṣṇu is vidyut because he knows all; he frees his knower from sins and makes him know himself",
+      "type": "commentary",
+      "source": "Madhva's bhāṣya on Bṛhadāraṇyaka 5.7.1 (bhashya/brihadaranyaka-upanishad.txt, ## 5.7.1, Setutila edition)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "5.8.1": [
+   {
+    "hi": "वाणीसे ही पोषण मिलता है, इसलिये वह गाय है। देवताओंको आहुति देते समय “स्वाहा” और “वषट्” कहते हैं, मनुष्योंको अन्न देते समय “हन्त”, और पितरोंको देते समय “स्वधा”। हर वर्गका भोजन किसी बोले हुए शब्दके साथ पहुँचता है; शंकराचार्यके अनुसार वही शब्द थन हैं, जिनसे अन्न दूधकी तरह झरता है। प्राणके बलसे वाणी उपजती है, इसलिये वह साँड़; और मन जिस बातको सोचे, वाणी उसीकी ओर बहती है, जैसे बछड़ेको देखकर दूध उतरता है।",
+    "en": "Speech feeds, and so it is a cow. With “svāhā” and “vaṣaṭ” offerings are made to the gods, with “hanta” food is given to people, and with “svadhā” to the ancestors. Each group's food reaches it together with a spoken word; these words, says Śaṅkara, are the teats from which food flows like milk. Speech is brought forth by the power of breath, and so breath is the bull. And speech flows towards whatever the mind has thought of, as a cow lets down her milk for the calf.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: svāhā and vaṣaṭ accompany offerings to the gods, hanta food given to men, svadhā offerings to the ancestors; from these teats food flows like milk",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.8.1 (bhashya/brihadaranyaka-upanishad.txt, ## 5.8.1)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: speech is made fruitful by prāṇa; the mind makes it flow, as speech turns to what the mind has considered, and so the mind is the calf",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.8.1 (bhashya/brihadaranyaka-upanishad.txt, ## 5.8.1)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "5.9.1": [
+   {
+    "hi": "कान बंद करो तो भीतर एक धीमी गूँज सुनायी देती है। पुराने समयमें इसे अन्न पचानेवाली आगकी आवाज माना गया। छान्दोग्य उपनिषद् भी इसे हृदयकी ज्योतिका सुनायी देनेवाला चिह्न कहती है। शंकराचार्यके अनुसार इस आगकी प्रजापतिके रूपमें उपासना करनी है। जो देवता यज्ञकी वेदीमें है, वह अपने पेटमें भी है; भोजन भी आहुति है। मध्वाचार्य उस गूँजको वह स्तुति कहते हैं जो वायु भीतर बैठे विष्णुकी सदा करते हैं। वह आवाज न सुनायी दे, तो उसे मृत्यु निकट होनेका लक्षण माना जाता था।",
+    "en": "Close your ears and you hear a low hum within. In old times this was taken for the sound of the fire that digests food. The Chāndogya too calls it the audible sign of the light in the heart. This fire, says Śaṅkara, is to be worshipped as Prajāpati. The god of the altar is in one's own belly as well, and a meal is also an offering. For Madhva the hum is the praise that Vāyu sings without end to Viṣṇu seated within. Not hearing it was held to be a sign that death was near.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the fire in the belly is Vaiśvānara; one hears its sound on stopping the ears with the fingers; one should worship it as Prajāpati; not hearing it is a sign of death",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.9.1 (bhashya/brihadaranyaka-upanishad.txt, ## 5.9.1)",
+      "check": null
+     },
+     {
+      "fact": "The sound heard on closing the ears is the hearing of the light within a person",
+      "type": "scripture",
+      "source": "chandogya-upanishad 3.13.7–3.13.8",
+      "check": null
+     },
+     {
+      "fact": "Food taken is an offering to the prāṇas, with the Self as Vaiśvānara",
+      "type": "scripture",
+      "source": "chandogya-upanishad 5.18.2–5.19.1",
+      "check": null
+     },
+     {
+      "fact": "Madhva: the sound is Vāyu's constant praise of Viṣṇu, who stands in the digestive fire",
+      "type": "commentary",
+      "source": "Madhva's bhāṣya on Bṛhadāraṇyaka 5.9.1 (bhashya/brihadaranyaka-upanishad.txt, ## 5.9.1, Setutila edition)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "5.10.1": [
+   {
+    "hi": "इन उपासनाओंका फल एक यात्राके रूपमें कहा गया है। वायु, सूर्य और चन्द्रमा पहले रास्ता रोके खड़े हैं, फिर जाननेवालेके लिये खुद खुल जाते हैं: पहियेके छेद-जितना, फिर बाजोंके छेद-जितना। शंकराचार्यके अनुसार अन्तमें वह लोक है जहाँ न मनका दुःख है, न शरीरका। यह क्रमसे ऊपर चढ़नेकी गति है; ४.४ में जिसकी सब कामना मिट गयी, उसके लिये कहीं जाना नहीं कहा गया। मध्वाचार्यके अनुसार इन देवताओंसे होकर वह भगवान्‌के परम पदतक पहुँचता है।",
+    "en": "The fruit of these meditations is told as a journey. Air, sun and moon stand across the way, and then each opens for the one who knows: as wide as the hole in a wheel, then as the holes of drums. At the end, says Śaṅkara, lies a world with pain neither of mind nor of body. This is a climb by stages; in 4.4 the person whose every desire has gone was said to go nowhere. For Madhva he passes through these gods and reaches the Lord's highest state.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: this is the way and the fruit of all the meditations of this section; air stands impenetrable and the sun blocks the road to Brahmā's world, and each gives an opening to the one who worships so",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.10.1 (bhashya/brihadaranyaka-upanishad.txt, ## 5.10.1)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: the one without desire does not go anywhere; his prāṇas do not depart",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.4.6 (bhashya/brihadaranyaka-upanishad.txt, ## 4.4.6)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: passing Pravaha the son of Vāyu, the sun, the moon, lightning and the chief Vāyu, he goes to that highest state",
+      "type": "commentary",
+      "source": "Madhva's bhāṣya on Bṛhadāraṇyaka 5.10.1 (bhashya/brihadaranyaka-upanishad.txt, ## 5.10.1, Setutila edition)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "5.11.1": [
+   {
+    "hi": "तप हम चुनते हैं; रोग और मृत्यु बिना बुलाये आते हैं। यहाँ उन्हींको तप मान लेनेको कहा है। शंकराचार्यके अनुसार जो बीमारीमें न किसीको कोसता है, न हिम्मत हारता है, और उसे तप समझता है, उसके पाप उसीमें जल जाते हैं। मरनेवाला पहलेसे सोच ले: मुझे वनमें ले जायेंगे, तो यह घर छोड़कर वन जाना हुआ; आगपर रखेंगे, तो यह अग्निमें प्रवेश हुआ। यह दुःख खोजनेको नहीं कहता; जो आ ही गया, उसे अर्थ देता है। मध्वाचार्यके अनुसार यह सब विष्णुके लिये तप मानकर सहना है।",
+    "en": "Austerity is something we choose; sickness and death come uninvited. Here we are asked to take these too as austerity. If someone who is ill neither complains of it nor loses heart, says Śaṅkara, and holds it as austerity, his sins burn up in it. One who is dying can think beforehand: they will carry me to the forest, and that will be my leaving home for the forest; they will lay me on the fire, and that will be my entering the fire. Nobody is told to look for pain; what has come anyway is given a meaning. For Madhva all this is to be borne as austerity for Viṣṇu.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: one should think of the suffering of fever and the like as the highest austerity; for one who neither reviles it nor despairs it destroys karma",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.11.1 (bhashya/brihadaranyaka-upanishad.txt, ## 5.11.1)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: one near death should think beforehand that being carried from village to forest is like going to the forest life, and being laid on the fire like entering fire",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.11.1 (bhashya/brihadaranyaka-upanishad.txt, ## 5.11.1)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: thinking of illness, the carrying of the corpse and its burning as austerity for Viṣṇu, one goes to the Supreme, if one knows Viṣṇu's nature",
+      "type": "commentary",
+      "source": "Madhva's bhāṣya on Bṛhadāraṇyaka 5.11.1 (bhashya/brihadaranyaka-upanishad.txt, ## 5.11.1, Setutila edition)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "5.12.1": [
+   {
+    "hi": "अन्न बिना प्राणके सड़ता है, प्राण बिना अन्नके सूखता है; अकेला कोई पूरा नहीं। प्रातृद समझता है कि दोनोंको एक जान लिया तो सब हो गया; अब ऐसे मनुष्यका कोई क्या बना या बिगाड़ सकता है! पिता हाथसे रोकते हैं। शंकराचार्यके अनुसार केवल इतना जाननेसे कोई परम पद नहीं पाता; दोनोंके गुण भी जानने हैं। अन्न सबका आधार है, इसलिये “वि”; प्राण सबका आनन्द है, इसलिये “रम्”। वे सीधी बात कहते हैं: बिना सहारेका कोई सुखी नहीं होता, और सहारा हो पर बल न हो, तो भी नहीं। मध्वाचार्य अन्नमें ब्रह्माजीको और प्राणमें वायुको देखते हैं, जो एक-दूसरेमें बसे हैं।",
+    "en": "Without breath food rots, and without food breath dries up; neither is complete alone. Prātṛda thinks that to know the two as one is everything, and that nobody can now do such a person any good or harm. His father stops him with a hand. By that much alone, says Śaṅkara, no one reaches the highest; the qualities of the two must be known as well. Food is the support of all, hence vi; breath is the delight of all, hence ram. He puts it plainly: nobody is happy without a place to rest on, nor with a place but no strength. Madhva sees Brahmā in food and Vāyu in breath, each dwelling in the other.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: Brahman is what does not perish, and so neither food nor prāṇa alone is Brahman",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.12.1 (bhashya/brihadaranyaka-upanishad.txt, ## 5.12.1)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: no knower reaches the highest by that view of Brahman alone; food has the quality of being the support of all beings, prāṇa that of being their delight",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.12.1 (bhashya/brihadaranyaka-upanishad.txt, ## 5.12.1)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: no one without a support is happy, nor one who has a support but is weak",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.12.1 (bhashya/brihadaranyaka-upanishad.txt, ## 5.12.1)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: Brahmā presides over food and prāṇa is Vāyu; they always dwell one within the other",
+      "type": "commentary",
+      "source": "Madhva's bhāṣya on Bṛhadāraṇyaka 5.12.1 (bhashya/brihadaranyaka-upanishad.txt, ## 5.12.1, Setutila edition)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "5.13.1": [
+   {
+    "hi": "चार मन्त्र, चार नाम, एक प्राण। उक्थ यज्ञका मुख्य स्तोत्र है, यजुः यज्ञका मन्त्र, साम गीत और क्षत्र राजाकी रक्षा करनेवाली शक्ति। इस तरह वेद और राज्य दोनों साँसपर ध्यानके सहारे बन जाते हैं। शंकराचार्य हर नामका कारण देते हैं: बिना प्राणके कोई उठ नहीं सकता; प्राण न हो तो कोई किसीसे जुड़ नहीं सकता; उसीमें सब मिलते हैं; और शरीरका घाव वही फिर मांससे भरता है। जो जिस गुणका ध्यान करे, वही उसे मिलता है: उससे वीर पुत्र उठता है, लोग उससे जुड़ते और उसके पास इकट्ठे होते हैं, और उसे रक्षाके लिये किसी दूसरेकी जरूरत नहीं रहती।",
+    "en": "Four verses, four names, one breath. The uktha is the chief hymn of the sacrifice, the yajus its formula, the sāman its song, and the kṣatra the power by which a king protects. In this way both Veda and kingdom become helps for meditating on the breath. Śaṅkara gives the reason for each name. Nobody without breath can rise; without it no one can join with anyone; in it all come together; and it fills the body's wound again with flesh. The fruit matches the quality meditated on: a brave son rises from such a person, people join him and gather round him, and he needs no one else to protect him.",
+    "facts": [
+     {
+      "fact": "The four verses 5.13.1–5.13.4 name prāṇa the uktha, the yajus, the sāman and the kṣatra",
+      "type": "scripture",
+      "source": "brihadaranyaka-upanishad 5.13.1–5.13.4",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: no one without prāṇa rises; prāṇa is chief among the organs as the uktha is among the recitations",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.13.1 (bhashya/brihadaranyaka-upanishad.txt, ## 5.13.1)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: without prāṇa no one has the power to join with another; in it all beings come together",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.13.2–5.13.3 (bhashya/brihadaranyaka-upanishad.txt, ## 5.13.2, ## 5.13.3)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: prāṇa guards the body, filling again with flesh what a weapon has wounded; the knower attains the kṣatra that is protected by no other",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.13.4 (bhashya/brihadaranyaka-upanishad.txt, ## 5.13.4)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "5.14.1": [
+   {
+    "hi": "अब गायत्रीकी उपासना आती है, जो बच्चेको उपनयनमें दी जाती है। शंकराचार्यके अनुसार वह सब छन्दोंमें मुख्य है। उसके तीन पाद हैं, हर एकमें आठ अक्षर; और यहाँ हर पाद एक पूरा संसार बन जाता है: पहला तीनों लोक, दूसरा (५.१४.२) तीनों वेद। आठ-आठ अक्षरोंकी समानतासे छोटा-सा मन्त्र सारे जगत्‌का नक्शा हो जाता है। जो उसे इस तरह जानकर बोलता है, वह तीन पंक्तियाँ नहीं, सब कुछ साथ लेता है।",
+    "en": "Now comes the meditation on the Gāyatrī, which is given to a child at the sacred-thread rite. It is chief among all metres, says Śaṅkara. It has three feet of eight syllables each, and here every foot becomes a whole world: the first the three worlds, the second (5.14.2) the three Vedas. Through the likeness of eight and eight, a small mantra becomes a map of the universe. Whoever speaks it knowing this takes up everything, and not three lines only.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: after the worship of Brahman with the heart and other adjuncts comes the worship of Brahman with the Gāyatrī as adjunct; it is chief among the metres and the cause of the second birth",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.14.1 (bhashya/brihadaranyaka-upanishad.txt, ## 5.14.1)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: the teacher gives the boy of eight years this Gāyatrī after the upanayana",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.14.4 (bhashya/brihadaranyaka-upanishad.txt, ## 5.14.4)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: by the likeness of eight syllables the first foot is the three worlds and the second the three Vedas",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.14.1–5.14.2 (bhashya/brihadaranyaka-upanishad.txt, ## 5.14.1, ## 5.14.2)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "5.14.3": [
+   {
+    "hi": "तीसरे पादमें सब साँस लेनेवाले आ गये: लोक, वेद और प्राणी। फिर एक चौथा पाद आता है, जो बोला नहीं जाता। शंकराचार्यके अनुसार पहले तीन पाद शब्द हैं और चौथा वह है जिसे वे शब्द बताते हैं: सूर्यमण्डलमें चमकनेवाला पुरुष। “मानो दीखता है”, क्योंकि हमें मण्डल दीखता है, उसमें बैठा हुआ नहीं। मध्वाचार्यके लिये चौथा पाद ॐ है, और उसका अर्थ भगवान्, जो सूर्यके भीतर रहकर भी प्रकृतिसे परे हैं।",
+    "en": "The third foot brings in all that breathes: worlds, Vedas, living beings. Then comes a fourth foot, one that is not spoken. The first three, says Śaṅkara, are words, and the fourth is the one the words tell of: the Person who shines in the sun's orb. He is “seen, as it were”, since what we see is the orb, not the one seated in it. For Madhva the fourth foot is Om, and its meaning is the Lord, who dwells in the sun and is yet beyond nature.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the Gāyatrī of three feet is made of words; the fourth foot is what they denote, the Person within the orb, who is seen as it were, and shines above all worlds as their lord",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.14.3 (bhashya/brihadaranyaka-upanishad.txt, ## 5.14.3)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: the fourth foot is the praṇava, denoting the Lord in the sun's orb, who is beyond rajas, that is, nature; he is seen as it were because the orb of light that depends on him is seen",
+      "type": "commentary",
+      "source": "Madhva's bhāṣya on Bṛhadāraṇyaka 5.14.3 (bhashya/brihadaranyaka-upanishad.txt, ## 5.14.3, Setutila edition)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "5.14.4": [
+   {
+    "hi": "मन्त्र किसपर टिका है? एक-एक परत खुलती है: गायत्री सूर्यपर, वह सत्यपर, सत्य आँखपर और आँख प्राणपर। आँखका उदाहरण घरका है: सुनी हुई बातसे देखी हुईपर अधिक भरोसा होता है। शंकराचार्य कहते हैं कि सुननेमें धोखा हो सकता है। “बल सत्यसे बड़ा है” का अर्थ जिसकी लाठी उसकी भैंस नहीं; आधार उसपर टिकी वस्तुसे मजबूत होता है, और आँख भी प्राण रहते ही देखती है। गायत्रीके नामका अर्थ भी यहीं है: जो “गय”, यानी प्राणोंको, बचाये। गुरु बच्चेको कुछ अक्षर नहीं, वही प्राणशक्ति सौंपता है।",
+    "en": "What does the mantra rest on? It opens layer by layer: the Gāyatrī on the sun, the sun on the true, the true in the eye, and that on breath. The example of the eye is a homely one: we trust what was seen more than what was heard, since hearing, says Śaṅkara, can deceive. “Strength is mightier than the true” is no claim that might is right. A support is stronger than what rests on it, and even the eye sees only while there is breath. The meaning of the name is here too: she who saves the gayas, the prāṇas. A teacher hands a child more than some syllables; he hands on that power of life.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: one may hear falsely, but the eye does not see falsely, so we believe the one who says “I saw”",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.14.4 (bhashya/brihadaranyaka-upanishad.txt, ## 5.14.4)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: what supports is stronger than what it supports; the true, the eye, rests on prāṇa, which is strength",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.14.4 (bhashya/brihadaranyaka-upanishad.txt, ## 5.14.4)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: the gayas are speech and the other prāṇas; by saving them she is Gāyatrī; the teacher gives the boy this very prāṇa, the Self of the world, and she saves him from falling into hell and the like",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.14.4 (bhashya/brihadaranyaka-upanishad.txt, ## 5.14.4)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "5.14.5": [
+   {
+    "hi": "उस समय कुछ आचार्य सविताका मन्त्र दूसरे छन्द, अनुष्टुप्, में सिखाते थे। उपनिषद् कहती है: गायत्री ही सिखाओ। शंकराचार्यके अनुसार गायत्री प्राण है; प्राण दे दिया, तो वाणी और बाकी इन्द्रियाँ उसीमें आ गयीं। दूसरी बात दानकी है। दान लेना तब भी बोझ माना जाता था, क्योंकि उसका दोष लेनेवालेपर आता है। यहाँ गायत्री जाननेवालेकी स्तुति है: वह जितना भी ले, गायत्रीके एक पादके बराबर भी नहीं।",
+    "en": "Some teachers of the time taught the verse to Savitṛ in another metre, the anuṣṭubh. Teach the Gāyatrī itself, says the Upaniṣad. The Gāyatrī is prāṇa, explains Śaṅkara; once prāṇa is given, speech and the other powers are given with it. The second point concerns gifts. To accept a gift was held to be a burden, since it could bring a fault upon the one who took it. Here the knower of the Gāyatrī is praised: however much he accepts, it does not equal even one foot of hers.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: some teach the Sāvitrī in the anuṣṭubh metre as Sarasvatī, speech; this is wrong; the Gāyatrī is prāṇa, and when prāṇa is taught, speech and the other organs are all given to the boy",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.14.5 (bhashya/brihadaranyaka-upanishad.txt, ## 5.14.5)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: accepting gifts can bring a fault, which does not touch the knower of the Gāyatrī",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.14.6 and 5.14.8 (bhashya/brihadaranyaka-upanishad.txt, ## 5.14.6, ## 5.14.8)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "5.14.6": [
+   {
+    "hi": "यह हिसाब सचमुच किसी दानका नहीं; तीनों लोक दानमें कौन देगा, कौन लेगा? शंकराचार्य कहते हैं कि यह कल्पना केवल गायत्रीका मूल्य दिखानेके लिये है। तीन पादोंकी बराबरी फिर भी सोची जा सकती है: लोक, वेद, प्राणी। चौथेकी नहीं। जो सूर्यमें चमकता है, उसका दाम किसी चीजसे नहीं चुकाया जा सकता।",
+    "en": "This is no account of any real gift; who could give the three worlds, and who could take them? It is imagined, says Śaṅkara, only to show the worth of the Gāyatrī. For three feet an equal can at least be thought of: worlds, Vedas, living beings. For the fourth there is none. Nothing can pay the price of him who shines in the sun.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: this is said by supposition; there is neither such a giver nor such a receiver; it praises the knowledge of the Gāyatrī",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.14.6 (bhashya/brihadaranyaka-upanishad.txt, ## 5.14.6)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: the fourth foot cannot be matched by any gift whatever",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.14.6 (bhashya/brihadaranyaka-upanishad.txt, ## 5.14.6)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "5.14.7": [
+   {
+    "hi": "पास जाकर की गयी यह वन्दना दो बातें साथ कहती है: तुम्हारे चार पाद हैं, और तुम्हारा कोई पाद नहीं। शंकराचार्यके अनुसार चार पादोंसे उपासक उसे जानते हैं; अपने असली रूपमें वह “नेति नेति” है, जहाँ कोई पाँव नहीं पहुँचता। शत्रुके विरुद्ध कही पंक्तियाँ भी यहाँ हैं; ऐसे वचन पुराने यज्ञ-कर्मोंमें मिलते हैं, और उपनिषद् उन्हें छिपाती नहीं। शंकराचार्य पहले शत्रुका अर्थ पाप करते हैं, जो भगवतीतक पहुँचनेमें रोड़ा डालता है: उसका काम सफल न हो। तीसरा विकल्प, “मैंने वह पा लिया”, किसीके विरुद्ध नहीं है।",
+    "en": "This homage, made by drawing near, says two things together: you have four feet, and you have no foot. By the four, says Śaṅkara, worshippers know her; in her true form she is “not thus, not thus”, where no step can reach. Lines spoken against an enemy are here too. Such formulas belong to the old rites, and the Upaniṣad does not hide them. Śaṅkara first takes the enemy as sin, which puts hindrances on the way to her: may its work not succeed. The third choice is against no one: “I have obtained that.”",
+    "facts": [
+     {
+      "fact": "Śaṅkara: by the four feet she is known by worshippers; in her own unconditioned form she is footless, being the Self that is neti neti",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.14.7 (bhashya/brihadaranyaka-upanishad.txt, ## 5.14.7)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: the enemy is sin, which hinders the attaining of her; may it not achieve its work of hindering; the formula may also be used naming a person one hates, and any of the three forms may be chosen",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.14.7 (bhashya/brihadaranyaka-upanishad.txt, ## 5.14.7)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "5.14.8": [
+   {
+    "hi": "राजा जनक गायत्रीके जानकारसे चुटकी लेते हैं: इतना जानते हो, तो हाथी बनकर बोझ क्यों ढो रहे हो? शंकराचार्यके अनुसार बुडिल दान लेनेके दोषसे हाथी हुए थे। ज्ञानमें एक ही कमी थी, गायत्रीका मुख, और उसीसे सारा ज्ञान निष्फल रहा। मुख अग्नि है: जो कुछ उसमें डालो, जल जाता है। “बहुत पाप भी करे” पाप करनेकी छूट नहीं; शंकराचार्य इसे दान लेने आदिके दोषपर लेते हैं। ज्ञानी स्वयं उस आगसे एक हो जाता है, और आगमें मैल नहीं टिकता। मध्वाचार्य उस मुखमें बैठे विष्णुको जाननेकी बात कहते हैं।",
+    "en": "King Janaka teases the expert in the Gāyatrī: if you know so much, why are you an elephant carrying loads? Buḍila had become one, says Śaṅkara, through the fault of accepting gifts. A single thing was missing from his knowledge, the mouth of the Gāyatrī, and for want of it all the rest bore no fruit. Her mouth is fire: whatever is put in burns. “Even if he does much evil” gives no leave to sin; Śaṅkara applies it to faults such as those of accepting gifts. The knower becomes one with that fire, and no stain stays in fire. For Madhva it is Viṣṇu, present in that mouth, who must be known.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: he became an elephant by the fault of accepting gifts; lacking one limb, his knowledge of the Gāyatrī was fruitless",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.14.8 (bhashya/brihadaranyaka-upanishad.txt, ## 5.14.8)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: the knower, himself the Gāyatrī with fire for mouth, consumes all sin, the faults of accepting gifts and the like, and is pure as fire",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.14.8 (bhashya/brihadaranyaka-upanishad.txt, ## 5.14.8)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: Viṣṇu, who stands in fire as the mouth of the Gāyatrī, is to be known; then the knowledge bears fruit",
+      "type": "commentary",
+      "source": "Madhva's bhāṣya on Bṛhadāraṇyaka 5.14.8 (bhashya/brihadaranyaka-upanishad.txt, ## 5.14.8, Setutila edition)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "5.15.1": [
+   {
+    "hi": "ईशोपनिषद्‌का यह अन्त यहाँ भी इसी जगह आता है: मरते हुए मनुष्यकी प्रार्थना। शंकराचार्य बताते हैं कि यहाँ क्यों: सूर्य गायत्रीका चौथा पाद है, और अभी उसीकी वन्दना हुई। प्रकाश ही परदा बन गया है; चकाचौंधमें सूर्यके भीतरवाला नहीं दीखता, इसलिये माँगा जाता है कि किरणें समेट लो। फिर देहसे विदाई है: साँस हवामें जाय, शरीर राखमें। अन्तिम समय जो याद रहे, वही आगेकी गति बनता है, इसलिये मनसे कहा जाता है: याद कर। मध्वाचार्य “वह मैं हूँ” में “मैं” को भगवान्‌का नाम पढ़ते हैं, जिन्हें छोड़ा नहीं जा सकता। अन्तमें केवल नमस्कार बचता है; मरनेवाला और कोई सेवा नहीं कर सकता।",
+    "en": "The closing verses of the Īśa stand here too, in the same office: a dying person's prayer. Śaṅkara tells us why at this point: the sun is the fourth foot of the Gāyatrī, to whom homage has just been paid. Light itself has become the veil. In the glare the one within the sun cannot be seen, and so he is asked to draw in his rays. Then comes the farewell to the body: breath to the air, the body to ash. What is remembered at the last hour shapes the way ahead, and so the mind is told: remember. In “He am I” Madhva reads “I” as a name of the Lord, who cannot be given up. At the end only salutation is left; one who is dying can offer no other service.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: one who has joined knowledge and works prays to the sun at the time of death; it is fitting here, since the sun is the fourth foot of the Gāyatrī, whose homage was just given",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.15.1 (bhashya/brihadaranyaka-upanishad.txt, ## 5.15.1)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: with sight struck by the brightness I could not see your true form, so withdraw your light",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.15.1 (bhashya/brihadaranyaka-upanishad.txt, ## 5.15.1)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: the desired way is reached by the power of remembrance at the time of death",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.15.1 (bhashya/brihadaranyaka-upanishad.txt, ## 5.15.1)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: we are unable to do other service, so we serve with words of salutation",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 5.15.1 (bhashya/brihadaranyaka-upanishad.txt, ## 5.15.1)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: “I” everywhere here means the one who cannot be given up (aheya), the Lord who dwells in prāṇa",
+      "type": "commentary",
+      "source": "Madhva's bhāṣya on Bṛhadāraṇyaka 5.15.1 (bhashya/brihadaranyaka-upanishad.txt, ## 5.15.1, Setutila edition)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "6.1.1": [
+   {
+    "hi": "पाँचवें अध्यायमें प्राणको उक्थ, यजुः, साम और गायत्री कहा गया। प्रश्न उठता है: इतना मान प्राणको ही क्यों, आँख या वाणीको क्यों नहीं? यहाँसे उसका उत्तर है। शंकराचार्यके अनुसार प्राण सबसे बड़ा इसलिये कि गर्भमें सबसे पहले वही काम करता है; आँख आदि पीछे जागती हैं। बड़ा होना एक बात है, श्रेष्ठ होना दूसरी: घरका बड़ा बेटा गुणोंमें छोटा भी हो सकता है। प्राण दोनों है। श्रेष्ठ कैसे, यह आगेकी कथा दिखायेगी। छान्दोग्य उपनिषद्‌में भी यही प्रसंग है (५.१.१)।",
+    "en": "The fifth chapter called prāṇa the uktha, the yajus, the sāman and the Gāyatrī. A question arises: why so much honour for breath, and not for the eye or for speech? The answer begins here. Breath is the eldest, says Śaṅkara, because it is the first to work in the womb; the eye and the others wake later. To be eldest is one thing and to be best another: the eldest son of a house may be the least in merit. Breath is both. How it is the best, the story that follows will show. The Chāndogya has the same passage (5.1.1).",
+    "facts": [
+     {
+      "fact": "Śaṅkara: prāṇa was said to be the Gāyatrī; this section gives the reason, that it is the eldest and the best, and speech and the others are not",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.1.1 (bhashya/brihadaranyaka-upanishad.txt, ## 6.1.1)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: from conception prāṇa is the first to function and nourishes the embryo; the eye and the rest begin to work after it",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.1.1 (bhashya/brihadaranyaka-upanishad.txt, ## 6.1.1)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: one may be eldest in a family and not best, for lack of qualities; prāṇa is both, and its being best is shown by the dialogue",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.1.1 (bhashya/brihadaranyaka-upanishad.txt, ## 6.1.1)",
+      "check": null
+     },
+     {
+      "fact": "The same passage opens the fifth chapter of the Chāndogya",
+      "type": "scripture",
+      "source": "chandogya-upanishad 5.1.1",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "6.1.2": [
+   {
+    "hi": "यहाँसे पाँच मन्त्र (६.१.२–६.१.६) एक-एक शक्तिका गुण बताते हैं, झगड़ेसे पहले सबका मान। शंकराचार्य कारण देते हैं: अच्छा बोलनेवाला धन पाता है और सुखसे रहता है; आँख देखकर पाँव टिकाती है, समतलपर भी और ऊबड़-खाबड़में भी, अच्छे समयमें भी और बुरेमें भी; कानसे वेद सुने जाते हैं और उन्हींके कर्मोंसे इच्छाएँ पूरी होती हैं; मन सब इन्द्रियोंका घर है, वही उन्हें चलाता और रोकता है; और सन्तान देनेकी शक्ति भी इसी गिनतीमें आदरसे रखी गयी है। जो जिस गुणको जानता है, वह उसीको पाता है। पर ये सारे गुण किसके हैं? आगेकी कथा यही पूछती है।",
+    "en": "From here five verses (6.1.2–6.1.6) name the quality of each power, an honour to every one before the quarrel. Śaṅkara gives the reasons. A good speaker wins wealth and lives in comfort. The eye finds a footing for us, on level ground and rough, in good times and bad. By the ear the Vedas are heard, and by the works they teach wishes are fulfilled. The mind is the home of all the senses; it sends them out and holds them back. The power of giving birth is placed with equal respect in the same list. Whoever knows a quality comes to have it. But whose are all these qualities? The story that follows asks just that.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: good speakers become wealthy and live in plenty, and overcome others by speech",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.1.2 (bhashya/brihadaranyaka-upanishad.txt, ## 6.1.2)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: by the eye one stands firm in level and rough places, and in good and hard times, as in a famine",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.1.3 (bhashya/brihadaranyaka-upanishad.txt, ## 6.1.3)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: the Vedas are gained by one who has hearing, and desires depend on the works the Vedas enjoin",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.1.4 (bhashya/brihadaranyaka-upanishad.txt, ## 6.1.4)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: the mind is the abode of the senses and their objects; they act and cease by its resolve",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.1.5 (bhashya/brihadaranyaka-upanishad.txt, ## 6.1.5)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: semen stands for the organ of generation; the fruit accords with the knowledge",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.1.6 (bhashya/brihadaranyaka-upanishad.txt, ## 6.1.6)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "6.1.7": [
+   {
+    "hi": "“मैं बड़ा, मैं बड़ा” — यह झगड़ा हमारे अपने शरीरके भीतर रखा गया है। प्रजापति किसीका पक्ष नहीं लेते; एक कसौटी देते हैं: जिसके जानेसे शरीर सबसे बुरा हो जाय, वही बड़ा। शंकराचार्यके अनुसार प्रजापति उत्तर जानते थे, पर बाकी सबको बुरा न लगे, इसलिये नाम नहीं लिया। बड़प्पन यहाँ दावेसे नहीं, इससे जाँचा जाता है कि उसके बिना क्या रहता है। मध्वाचार्य इसे देवताओंकी कथा पढ़ते हैं: वे नारायणके पास गये, और श्रेष्ठ निकले वायु।",
+    "en": "“I am greater, I am greater”: the quarrel is set inside our own body. Prajāpati takes no side. He gives a test: the one whose going leaves the body most wretched is the greatest. He knew the answer, says Śaṅkara, but did not name it, so that the others would not be hurt. Greatness is judged here by what is left when someone goes, and not by what anyone claims. Madhva reads it as a story of the gods: they went to Nārāyaṇa, and Vāyu proved to be the best.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: though he knew which was the vasiṣṭha, Prajāpati did not say it, to avoid displeasing the others",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.1.7 (bhashya/brihadaranyaka-upanishad.txt, ## 6.1.7)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: by the going out of that one the body, impure even while living, becomes worse still",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 6.1.7 (bhashya/brihadaranyaka-upanishad.txt, ## 6.1.7)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: all the gods, disputing, went to the Lord Nārāyaṇa; he on whose leaving none could stay is the best, and that is Vāyu",
+      "type": "commentary",
+      "source": "Madhva's bhāṣya on Bṛhadāraṇyaka 6.1.7 (bhashya/brihadaranyaka-upanishad.txt, ## 6.1.1, Setutila edition)",
+      "check": null
+     }
+    ]
+   }
+  ]
+ },
+ "skip": {
+  "5.13.2": "prāṇa as the yajus, part of the run opened at 5.13.1",
+  "5.13.3": "prāṇa as the sāman, part of the run opened at 5.13.1",
+  "5.13.4": "prāṇa as the kṣatra, part of the run opened at 5.13.1",
+  "5.14.2": "the second foot of the Gāyatrī, opened with the first at 5.14.1",
+  "6.1.3": "the eye, part of the list opened at 6.1.2",
+  "6.1.4": "the ear, part of the list opened at 6.1.2",
+  "6.1.5": "the mind, part of the list opened at 6.1.2",
+  "6.1.6": "the power of procreation, part of the list opened at 6.1.2"
+ },
+ "checked": false
+}

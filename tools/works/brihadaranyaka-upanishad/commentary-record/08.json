@@ -1,0 +1,814 @@
+{
+ "notes": {
+  "4.2.4": [
+   {
+    "hi": "स्वप्नका आत्मा भी अब पीछे छूटता है। भीतर जाते-जाते जाननेवाला प्राणतक पहुँचता है, जिसकी साँसें ही सारी दिशाएँ हैं; फिर वह भी उसमें समा जाता है जिसे केवल “नेति नेति” कहा जा सकता है। याज्ञवल्क्य यह नहीं कहते कि अभय मिलेगा; कहते हैं, आप उसे पा चुके। डर उसीको लगता है जो पकड़ा, तोड़ा या बाँधा जा सके; आत्मा इनमेंसे कुछ भी नहीं। शंकराचार्यके अनुसार यह जन्म-मृत्युके भयसे छुटकारा है। बदलेमें राजा क्या दें? वे राज्य और अपने-आपको सौंप देते हैं। मध्वाचार्यके अनुसार वे कहते हैं: आपकी कृपासे मिला यही अभय आपको तृप्त करे, हम और कुछ लौटा नहीं सकते।",
+    "en": "The self of dream is now left behind too. Going further and further in, the knower comes to prāṇa, whose breaths are all the quarters; then even that is drawn into what can only be called “not this, not this”. Yājñavalkya does not say that freedom from fear will come; he says, you have reached it. Fear belongs to what can be caught, broken or bound, and the Self is none of these. For Śaṅkara this is freedom from the fear of birth and death. What can the king give in return? He hands over his kingdom and himself. In Madhva's reading he says: let this same fearlessness, won by your grace, be your contentment, for we have nothing else with which to repay you.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the knower passes from Vaiśvānara through the dream self and the heart to prāṇa, the self of all, whose breaths are the quarters, and withdrawing it into the inner self reaches the Self called not this, not this; fearlessness is freedom from the fear caused by birth and death",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.2.4 (bhashya/brihadaranyaka-upanishad.txt, ## 4.2.4)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: Janaka offers the Videhas and himself to be used as Yājñavalkya pleases",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.2.4 (bhashya/brihadaranyaka-upanishad.txt, ## 4.2.4)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: let the fearlessness gained by your grace be for your satisfaction; we can make no other return",
+      "type": "commentary",
+      "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on 4.2.4, “tvatprasādād yad abhayam asmākaṃ prāptaṃ tad eva tava tṛptaye ’stu” (bhashya/brihadaranyaka-upanishad.txt, ## 4.2.1, Setutila edition)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.3.1": [
+   {
+    "hi": "याज्ञवल्क्य चुप रहनेका मन बनाकर आये थे, और फिर भी एक लम्बा संवाद यहीं आरम्भ होता है। कारण एक पुराना वचन है: अग्निहोत्रकी चर्चाके समय उन्होंने राजाको वर दिया था कि जो चाहो, पूछना। शंकराचार्य पूछते हैं कि तब उसी समय ब्रह्मकी बात क्यों न हुई? उनका उत्तर है कि ब्रह्मज्ञान अपने-आपमें पूरा है; वह यज्ञ-कर्मके सहारे नहीं खड़ा। मध्वाचार्यके अनुसार तो याज्ञवल्क्य इस संवादकी चाहसे ही आये थे, क्योंकि सज्जन शास्त्रकी चर्चाके लोभी होते हैं।",
+    "en": "Yājñavalkya came meaning to keep silent, and yet a long conversation begins here. The cause is an old promise: when the two had talked of the Agnihotra, he had granted the king the right to ask whatever he wished. Why, Śaṅkara asks, was Brahman not taught there and then? Because the knowledge of Brahman is complete in itself, he answers, and does not lean on ritual acts. Madhva tells it the other way: Yājñavalkya came longing for this very talk, since good people are greedy for scripture.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: he had resolved to say nothing; the knowledge of Brahman was not asked about on the earlier occasion because it is opposed to ritual action and independent of any other aid",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.3.1 (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.1)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: having given the boon, Yājñavalkya went to the king's city desiring conversation, for the good are eager for scripture",
+      "type": "commentary",
+      "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on 4.3.1, “rājñā saṃvādakāmukaḥ … santo yac chāstralolupāḥ”, quoted from the Skānda (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.1, Setutila edition)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.3.2": [
+   {
+    "hi": "प्रश्न सीधा है: मनुष्य किस प्रकाशसे चलता-फिरता और काम करता है? उत्तर भी सीधा है: सूर्यसे। फिर सूर्य हटा दिया जाता है और वही प्रश्न लौटता है; चन्द्रमा आता है, फिर अग्नि। शंकराचार्य इसमें एक विधि देखते हैं। हर बार प्रकाश उस शरीरसे अलग है जिसके वह काम आता है। जब बाहरका एक भी प्रकाश न बचे और काम फिर भी चले, तब वहाँका प्रकाश भी शरीरसे अलग ही होगा। तीन छोटे प्रश्न राजाको उसी एक उत्तरकी ओर ले जा रहे हैं।",
+    "en": "The question is plain: by what light does a person move about and work? So is the answer: by the sun. Then the sun is taken away and the same question returns; the moon comes, and then fire. Śaṅkara sees a method in this. Each time, the light is something other than the body it serves. When not one outer light is left and the work still goes on, the light there too must be other than the body. Three small questions are leading the king towards that one answer.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the question is whether the body acts by a light other than itself; Yājñavalkya names one outer light after another to show without exception that the light is distinct from the body, so that the light of the Self can be inferred in the same way",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.3.2 (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.2)",
+      "check": null
+     },
+     {
+      "fact": "4.3.3 and 4.3.4 repeat the question with the moon and with fire; the answer it leads to is at 4.3.6",
+      "type": "scripture",
+      "source": "brihadaranyaka-upanishad 4.3.3–4.3.6",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.3.5": [
+   {
+    "hi": "बरसातकी रात है, बादल घिरे हैं, अपना हाथ भी नहीं दीखता। कहीं कुत्ता भौंकता है, और पैर उसी ओर चल पड़ते हैं। शंकराचार्यका यह दृश्य दिखाता है कि आवाज भी प्रकाश है: वह कानको जगाती है, मन बात समझता है, शरीर चल देता है। तो यहाँ “ज्योति”का अर्थ चमक ही नहीं है; जिससे हम जानें और काम करें, वही ज्योति है। पर आवाज भी बाहरकी है। अगला प्रश्न इसे भी हटा देगा।",
+    "en": "It is a night in the rains, the clouds are thick, and you cannot see your own hand. Somewhere a dog barks, and your feet turn that way. With this scene Śaṅkara shows that sound too is a light: it wakes the ear, the mind makes sense of it, the body moves. “Light”, then, means more than brightness here; it is whatever lets us know and act. But sound still comes from outside. The next question will take that away as well.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: in the rains, when clouds have put out every light and one's own hand is not seen, one goes towards the barking of a dog or braying of an ass; sound kindles the ear, the mind discerns, and by the mind one acts",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.3.5 (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.5)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.3.6": [
+   {
+    "hi": "अब बाहर कुछ नहीं बचा। फिर भी स्वप्नमें हम मित्रोंसे मिलते हैं, और गहरी नींदसे उठकर कहते हैं: सुखसे सोया, कुछ पता न चला। यह किस प्रकाशमें जाना? उत्तर है: आत्मा ही ज्योति है। कोई कहे कि देखनेवाला तो शरीर ही है; शंकराचार्य दो बातें सामने रखते हैं। जिसकी आँखें जाती रहीं, वह भी पहले देखी वस्तुओंको स्वप्नमें देखता है; और मृत शरीरमें आँखें होती हैं, पर वह नहीं देखता। इसलिये देखनेवाला शरीरसे अलग है, और उसे दिखानेके लिये दूसरा दीपक नहीं चाहिये। मध्वाचार्यके अनुसार यह आत्मा भगवान् विष्णु हैं; सूर्यके रहते भी जीवोंकी ज्योति वही हैं, अँधेरेमें बस यह स्पष्ट हो जाता है।",
+    "en": "Nothing is left outside now. Still we meet friends in dreams, and on rising from deep sleep we say: I slept happily and knew nothing. By what light was that known? The answer is: the self is the light. Someone may say that the one who sees is simply the body. Śaṅkara sets two things before him. A man who has lost his eyes still sees in dreams what he once saw; and a dead body has eyes, yet sees nothing. The seer, then, is other than the body, and needs no second lamp to show it. For Madhva this self is Lord Viṣṇu; even while the sun shines he is the light of souls, and darkness only makes that plain.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: dreams of meeting friends and the waking memory “I slept happily, I knew nothing” show a light beyond the outer ones; it lights body and senses and is not lit by anything else",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.3.6 (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.6)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: the blind see in dreams what they saw before, and a dead body, though whole, does not see; therefore the body is not the seer",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.3.6 (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.6)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: the self here is the Lord; whether the sun is present or absent Viṣṇu is the light of souls, but in their absence this is known more especially",
+      "type": "commentary",
+      "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on 4.3.6, “ātmā bhagavān evāsya jyotiḥ”; “bhāve ’bhāve ’pi sūryāder …” (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.1, Setutila edition)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.3.7": [
+   {
+    "hi": "इन्द्रियाँ, मन, बुद्धि, सब जानते हुए-से लगते हैं; इनमें आत्मा कौन-सा है? उत्तर है: वह ज्योति जो इन सबके बीच है और इनमेंसे कोई नहीं। शंकराचार्य पन्नेका उदाहरण देते हैं: मणिको दूधमें डालो तो सारा दूध उसीके रंगका दीखता है। वैसे ही आत्माके प्रकाशसे बुद्धि चमकती है, और दोनों अलग पहचानमें नहीं आते। सोचती बुद्धि है, हम कहते हैं “मैं सोचता हूँ”। इसीलिये मन्त्रमें “मानो” शब्द है: मानो ध्यान करता है, मानो चलता है। लोक-परलोकमें भटकना भी इसी मिली-जुली पहचानसे है। रामानुजाचार्य यहाँ हृदयमें रहनेवाले जीवको लेते हैं। मध्वाचार्यके अनुसार ये विष्णु हैं, जो जीवसे ध्यान कराते हैं, इसलिये मानो स्वयं ध्यान करते हैं।",
+    "en": "Senses, mind and intellect all seem to be aware; which among them is the self? The answer: the light that is in the midst of them all and is none of them. Śaṅkara takes an emerald for his example: drop the gem into milk, and all the milk seems to take its colour. So the intellect shines with the light of the self, and the two cannot be told apart. It is the intellect that thinks, and we say “I think”. Hence the words “he seems”: he seems to meditate, he seems to move. Our wandering through this world and the next also comes from this mixed-up identity. Rāmānuja takes the person here as the individual soul, which lives in the heart. For Madhva he is Viṣṇu, who makes the soul meditate and so seems to meditate himself.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the self is called the light within the heart since it lights the intellect and is distinct from the organs; as an emerald dropped in milk gives the milk its own lustre, so the self lights the intellect, mind, senses and body in turn",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.3.7 (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.7)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: being like the intellect, undistinguished from it, he wanders through both worlds, and only seems to think and to move; not in truth",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.3.7 (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.7)",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: this passage introduces the individual Self, whose abode is the heart",
+      "type": "commentary",
+      "source": "Rāmānuja's Śrībhāṣya on Brahmasūtra 1.3.43, Thibaut's translation, https://sacred-texts.com/hin/sbe48/sbe48141.htm; and on 2.3.25, https://www.ibiblio.org/sripedia/ebooks/sbe48/sbe48271.htm",
+      "check": null
+     },
+     {
+      "fact": "Madhva: the Lord, always full of knowledge and unchanging, seems to meditate because he, being independent, makes the soul meditate",
+      "type": "commentary",
+      "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on 4.3.7, “svātantryād dhyāyatīvāsau dhyāyayan jīvam añjasā” (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.1, Setutila edition)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.3.8": [
+   {
+    "hi": "जन्म जुड़ना है, मृत्यु अलग होना। शंकराचार्यके अनुसार यहाँ “पाप”से शरीर और इन्द्रियाँ कही गयी हैं, जिनके सहारे भले-बुरे कर्म होते हैं। जो ओढ़ा और उतारा जा सके, वह अपना स्वभाव नहीं होता। रोज जागने और स्वप्नके बीच जो होता है, वही बड़े रूपमें जन्म और मृत्युके बीच होता है, और मोक्षतक चलता रहता है। मध्वाचार्य इसमें मोक्ष भी पढ़ते हैं: तब भगवान् पापोंका फल देना छोड़ देते हैं, और जीव पापसे सचमुच छूट जाता है।",
+    "en": "Birth is a joining, death a parting. By “evils”, says Śaṅkara, the verse means body and senses, on which good and bad deeds depend. What can be put on and taken off is not one's own nature. The thing that happens each day between waking and dream happens on a larger scale between birth and death, and goes on until liberation. Madhva reads liberation here as well: the Lord then stops giving the fruit of evil, and the soul is truly rid of it.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: evils here are the body and organs, the seat of merit and demerit; since he is joined to them and parted from them they are not his own property; as he moves between dream and waking, so he moves between this world and the next through birth and death until liberation",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.3.8 (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.8)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: giving the fruits of evils is called contact with them; in granting liberation the Lord gives no such fruit, and the soul too is called the leaver of evil at liberation",
+      "type": "commentary",
+      "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on 4.3.8, “mokṣadāne phalādānād vijahātīti cocyate” (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.1, Setutila edition)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.3.9": [
+   {
+    "hi": "दो गाँवोंकी सीमा तीसरा गाँव नहीं होती; शंकराचार्यके अनुसार स्वप्न भी ऐसी ही सन्धि है, जहाँसे यह लोक और परलोक दोनों दीखते हैं। स्वप्नमें बहुत कुछ ऐसा आता है जो इस जन्ममें कभी नहीं मिला; उनके लिये यही दूसरे जन्मका संकेत है। फिर स्वप्नकी रचना: जागनेकी दुनियासे थोड़ी-सी छाप ली, शरीरको लिटा दिया, और नयी दुनिया गढ़ ली। वहाँ न सूर्य है, न आँख; फिर भी सब दीखता है। किस प्रकाशसे? अपने। जागते समय यह ज्योति इन्द्रियोंमें मिली रहती है; स्वप्नमें म्यानसे निकली तलवारकी तरह अलग दीखती है। मध्वाचार्यके अनुसार स्वप्नकी वह ज्योति विष्णु हैं; सोया हुआ जीव स्वयं नहीं देख सकता।",
+    "en": "The border between two villages is not a third village. Dream, says Śaṅkara, is such a meeting line, from which both this world and the other can be seen. Much comes in dreams that was never met with in this life, and for him that is a sign of other births. Then the making of a dream: a few impressions are taken from the waking world, the body is laid down, and a new world is built. No sun is there, and no eye at work; yet all is seen. By what light? One's own. In waking this light is mixed up with the senses; in dream it stands apart, like a sword drawn from its sheath. For Madhva the light of dream is Viṣṇu; the sleeping soul cannot see by itself.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the junction of two villages is not counted as a third village; in dream one sees much not experienced in this birth, from which the two worlds are known to exist",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.3.9 (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.9)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: he takes a portion, the impressions of the waking world, lays the body low and fashions a dream body of impressions; there the light of the self is seen apart, like a sword drawn from its sheath",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.3.9 (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.9)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: here Viṣṇu himself is the soul's light, since the sleeping soul cannot see of itself",
+      "type": "commentary",
+      "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on 4.3.9, “nahi jīvaḥ svayaṃ draṣṭuṃ suptaḥ śaknoti” (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.1, Setutila edition)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.3.10": [
+   {
+    "hi": "कमरेमें न रथ है, न रास्ता, फिर भी सोनेवाला रथपर दौड़ रहा है। यह सब कहाँसे आया? शंकराचार्यके अनुसार मनमें पड़ी पुरानी छापें कर्मके वेगसे जाग उठती हैं और रथ बनकर दीखती हैं। आत्मा “कर्ता” इसी अर्थमें है कि सब उसीके प्रकाशमें दीखता है; वह हाथ-पैरसे कुछ नहीं करता। रामानुजाचार्यके अनुसार यह कर्ता परम पुरुष हैं: स्वप्नकी वस्तुएँ वही रचते हैं, केवल उस एक देखनेवालेके लिये और उतनी ही देरके लिये। मध्वाचार्य भी कहते हैं कि श्रीहरि उन्हें जीवके कर्मके अनुसार बनाते हैं।",
+    "en": "There is no chariot in the room and no road, yet the sleeper is racing along in one. Where has it all come from? Old impressions in the mind, says Śaṅkara, are stirred by the push of past deeds and appear as chariots. The self is “the maker” only in the sense that everything there is seen in its light; it does no work with hands and feet. For Rāmānuja the maker is the Supreme Person: he creates the things of a dream for that one dreamer alone, and only for that while. Madhva also says that Hari makes them, to fit the soul's deeds.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the mind's movements in the form of impressions of chariots and the like, aroused by karma, appear as objects; the self is called maker only figuratively, there being no means of action there",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.3.10 (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.10)",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: the things seen in dreams are created by the Supreme Person, to be perceived by the dreamer alone and lasting only a certain time; the soul in bondage cannot create them",
+      "type": "commentary",
+      "source": "Rāmānuja's Śrībhāṣya on Brahmasūtra 3.2.3, Thibaut's translation, https://ibiblio.org/sripedia/ebooks/sbe48/sbe48347.htm",
+      "check": null
+     },
+     {
+      "fact": "Madhva: no chariots were there before; Hari himself makes them then, as befits the soul's karma",
+      "type": "commentary",
+      "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on 4.3.10, “tadaiva tatkarmayogyān nirmimīte hariḥ svayam” (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.1, Setutila edition)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.3.11": [
+   {
+    "hi": "शरीर काठ-सा पड़ा है, इन्द्रियाँ चुप हैं, जगत् की वस्तुएँ भी छाप बनकर सो गयी हैं; पर कोई एक जाग रहा है और सबको देख रहा है। यही इन पुराने श्लोकोंकी बात है। नींद उसे नहीं आती, क्योंकि उसका देखना कभी बुझता नहीं। वह अकेला हंस है, जो जागने और स्वप्न, इस लोक और परलोकके बीच अकेला ही आता-जाता है। मध्वाचार्य यहाँ दो देखते हैं: कभी न सोनेवाले विष्णु, और सोये हुए जीव, जिसे वे साथ लेकर फिर जगानेके लिये लौटाते हैं।",
+    "en": "The body lies like a log, the senses are still, and even the things of the world have gone to sleep as mere impressions; yet someone is awake and watches them all. That is what these old verses say. Sleep does not come to him, because his seeing never goes out. He is the lone swan, coming and going by himself between waking and dream, this world and the next. Madhva sees two here: Viṣṇu, who never sleeps, and the sleeping soul, which he takes with him and brings back to waking.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: himself unsleeping because his power of seeing is never lost, he looks on all things, which have set in their own form and risen as impressions; he goes alone through waking and dream, this world and the next",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.3.11 (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.11)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: these verses are cited as authority for the difference of soul and Lord; the bright (śukra) that he takes up is the soul",
+      "type": "commentary",
+      "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on 4.3.11, “śukraṃ jīvam ādāya” (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.1, Setutila edition)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.3.12": [
+   {
+    "hi": "पक्षी उड़ गया, पर घोंसला उजड़ा नहीं; साँस पहरा दे रही है। साँस न चलती, तो लोग सोनेवालेको मरा हुआ समझ लेते, शंकराचार्य कहते हैं। घोंसला टूटनेवाला है, पक्षी अमर। पर क्या वह सचमुच बाहर जाता है? शंकराचार्य: नहीं, स्वप्न शरीरमें ही दीखता है; “बाहर”का अर्थ इतना ही है कि वह शरीरसे बँधा नहीं, जैसे आकाश हर वस्तुके भीतर होकर भी उससे बँधा नहीं। मध्वाचार्यके अनुसार स्वप्न प्रायः भीतर ही दिखाये जाते हैं, पर भगवान् कभी जीवको बाहर भी ले जाते हैं, जैसे श्रीकृष्ण अर्जुनको स्वप्नमें कैलास ले गये।",
+    "en": "The bird has flown, but the nest is not deserted; the breath keeps watch. Without it, says Śaṅkara, people would take the sleeper for dead. The nest will break; the bird is immortal. But does it truly go out? No, says Śaṅkara: the dream is seen inside the body, and “outside” means only that he is not tied to it, as space is inside a thing and yet not tied to it. In Madhva's view dreams are mostly shown within, but at times the Lord does take the soul outside, as Kṛṣṇa in a dream took Arjuna to Kailāsa.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: he guards the body by prāṇa, else it would be thought dead; though he sees the dream while in the body, he is said to go outside because he has no connection with it, like the space within it",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.3.12 (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.12)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: the Lord sometimes leads the soul out in dreams, as Kṛṣṇa brought Phalguna (Arjuna) to Kailāsa, but mostly shows things made of impressions within",
+      "type": "commentary",
+      "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on 4.3.12, “svapneṣu phalgunaṃ yadvat kṛṣṇaḥ kailāsam ānayat” (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.1, Setutila edition)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.3.13": [
+   {
+    "hi": "स्वप्नमें कोई देवता बन जाता है, कोई पशु; कभी मित्रोंके साथ हँसी है, कभी सामने बाघ। जबतक स्वप्न है, हँसी और डर दोनों पूरे सच्चे लगते हैं। पर मन्त्र बीचमें एक छोटा शब्द रख देता है: “मानो”। शंकराचार्यके अनुसार ये सब मनकी छापोंके रूप हैं; देखनेवाला न ऊँचा हुआ, न नीचा। मध्वाचार्यके अनुसार इन ऊँचे-नीचे रूपोंमें प्रवेश करके श्रीहरि ही अनेक रूप लेते हैं।",
+    "en": "In a dream one becomes a god, or an animal; now there is laughter with friends, now a tiger stands in front. While the dream lasts, the laughter and the fear both feel entirely real. But the verse slips in a small word: “he seems”. All these, for Śaṅkara, are shapes of the mind's impressions; the one who sees has become neither high nor low. For Madhva it is Hari who, entering these high and low forms, takes on many shapes.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: high is the state of gods and the like, low that of animals; he makes countless forms of impressions, as if enjoying with women, as if laughing with friends, as if seeing lions and tigers",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.3.13 (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.13)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: entering high and low forms, the Lord becomes manifold in dream",
+      "type": "commentary",
+      "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on 4.3.13, “uccāvaceṣu rūpeṣu praviśan puruṣottamaḥ” (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.1, Setutila edition)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.3.14": [
+   {
+    "hi": "खेल सब देखते हैं, खेलनेवालेको कोई नहीं। शंकराचार्य यहाँ श्रुतिकी करुणा सुनते हैं: इतना पास, स्वप्नमें इतना अलग और साफ, फिर भी लोग उसे नहीं देखते! सोनेवालेको झटकेसे न जगानेकी पुरानी मान्यता भी साक्षी बनायी गयी है: लोग मानते थे कि सोनेवाला शरीरसे हटा हुआ है और लौटनेमें रास्ता चूक सकता है। मध्वाचार्यके अनुसार वह न दीखनेवाला खिलाड़ी विष्णु हैं, जिन्हें मुक्त जीव ही देखते हैं। जनक हजार गौएँ देते हैं, पर उनका प्रश्न अभी बचा है: मुझे मुक्तिकी बात बताइये।",
+    "en": "Everyone sees the play; no one sees the player. Śaṅkara hears the scripture's pity in this: so near, and in dream so clear and separate, and still people do not see him! The old belief that a sleeper must not be woken with a jolt is called as a witness too: people held that the sleeper has moved away from the body and may miss the way back. For Madhva the unseen player is Viṣṇu, whom only the freed behold. Janaka gives a thousand cows, but his real question remains: speak to me of freedom.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the śruti shows compassion for people who do not see the self though it can be seen, wholly distinct, in dream",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.3.14 (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.14)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: the common saying of physicians that a sleeper should not be woken abruptly supports the view that in dream the self stands apart from the body and the gates of the senses",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.3.14 (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.14)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: Viṣṇu acts in dream and at death and is not seen; only the liberated see him",
+      "type": "commentary",
+      "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on 4.3.14, “muktair eva tu dṛśyate” (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.1, Setutila edition)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.3.15": [
+   {
+    "hi": "स्वप्नमें भी सुख और डर थे; तो क्या वे उसके साथ लगे रहते हैं? याज्ञवल्क्य कहते हैं: उसने केवल देखा, किया नहीं। शंकराचार्य इसे रोजके अनुभवसे दिखाते हैं: स्वप्नमें किये अपराधके लिये न कोई अपनेको अपराधी मानता है, न लोग उसे दोष देते हैं। कारण एक शब्दमें है: वह असंग है, किसीसे चिपकता नहीं। उनके लिये मोक्ष भी इसीसे सम्भव है; जो अपना स्वभाव नहीं, वह छूट सकता है। गहरी नींदका नाम यहाँ “सम्प्रसाद” है, पूरी निर्मलता: जागनेका मैल स्वप्नमें थोड़ा बैठता है, गहरी नींदमें पूरा।",
+    "en": "Even in dream there were joy and fear; do they stay with him? He only saw, says Yājñavalkya; he did not do. Śaṅkara shows it from common experience: nobody thinks himself guilty of an offence committed in a dream, nor do others blame him for it. The reason is in one word: he is unattached, and nothing sticks to him. For Śaṅkara this is also why liberation is possible; what is not one's own nature can fall away. Deep sleep is here called samprasāda, full clearness: the mud of waking settles a little in dream, and wholly in deep sleep.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: no one considers himself a sinner for an offence done in a dream, nor do people who hear of it blame or avoid him; so in dream he only seems to act",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.3.15 (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.15)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: if death (work) were his nature there would be no liberation; since it is absent in dream it is not his nature, and liberation is possible",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.3.15 (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.15)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: deep sleep is called samprasāda because there he is perfectly serene, having left the turbidity born of the activity of body and senses; in dream he is a little serene",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.3.15 (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.15)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.3.16": [
+   {
+    "hi": "वही बात अब स्वप्नसे जागनेपर लगायी जाती है। शंका हो सकती है: पहले कहा गया कि स्वप्नमें वह जहाँ कामना ले जाय, वहाँ जाता है; और कामना ही तो लगाव है। फिर वह असंग कैसे? शंकराचार्यका उत्तर है: यदि लगाव सचमुच उसमें होता, तो जागनेपर स्वप्नके दोष उसपर लगे मिलते। ऐसा नहीं होता। जनक फिर हजार गौएँ देते हैं और फिर वही माँगते हैं: मुक्तिकी बात।",
+    "en": "The same is now said of waking from a dream. A doubt may come up: earlier it was said that in dream he goes wherever desire takes him, and desire is just what attachment is. How then is he unattached? Śaṅkara replies: if the attachment were truly his, he would wake with the faults of the dream clinging to him. That does not happen. Janaka again gives a thousand cows, and again asks for the same thing: the word that frees.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: to the doubt that he is not unattached since he goes where desire leads (4.3.12), the answer is that if he were attached in dream he would be stained by its faults on returning to waking",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.3.16 (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.16)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.3.17": [
+   {
+    "hi": "स्वप्नकी बात मान लें, पर जागते हुए तो हम सचमुच भला-बुरा करते हैं! यही सबसे कठिन जगह है। शंकराचार्यके अनुसार करते शरीर और इन्द्रियाँ हैं, आत्माके प्रकाशमें; “मैंने किया” उसपर बस कहा जाता है। वे गीता याद दिलाते हैं: शरीरमें रहकर भी वह न करता है, न लिप्त होता है (१३.३२)। इस तरह तीनों अवस्थाओंमें वह आता-जाता है और किसीका रंग उसपर नहीं चढ़ता। मध्वाचार्यके अनुसार यह अछूता रहनेवाला ईश्वर है, जो स्वप्न और जाग्रत् दोनोंमें दुःखसे परे विचरता है।",
+    "en": "Grant it for dreams; but awake, surely, we do good and evil in earnest! This is the hardest place. The doing, says Śaṅkara, belongs to body and senses, working in the light of the self; “I did it” is only said of him. He recalls the Gītā: though dwelling in the body, he neither acts nor is tainted (13.32). So he comes and goes through all three states, and none of them leaves its colour on him. For Madhva the one who stays untouched is the Lord, who moves through dream and waking alike beyond all sorrow.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the body and senses act when lit by the self, and agency is attributed to it figuratively; in all three states he is unattached; he cites the Gītā verse “anāditvān nirguṇatvāt …”",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.3.17 (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.17)",
+      "check": null
+     },
+     {
+      "fact": "The Gītā: though dwelling in the body, the supreme Self neither acts nor is tainted",
+      "type": "scripture",
+      "source": "bhagavad-gita 13.32",
+      "check": null
+     },
+     {
+      "fact": "Madhva: seeing good and evil in dream and in waking, the Lord moves again and again, never touched by sorrows",
+      "type": "commentary",
+      "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on 4.3.17, “asaṃspṛṣṭaḥ sadā duḥkhaiś caratīśaḥ punaḥpunaḥ” (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.1, Setutila edition)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.3.18": [
+   {
+    "hi": "बड़ी मछली इतनी बलवान् है कि नदीकी धारा उसे बहा नहीं सकती। वह कभी इस किनारे जाती है, कभी उस, और किसी किनारेकी नहीं हो जाती। शंकराचार्य इसका अर्थ खोलते हैं: आत्मा स्वप्न और जाग्रत्में आता-जाता है; शरीर और इन्द्रियाँ, और उन्हें चलानेवाली कामना और कर्म, उसके अपने नहीं हैं। मध्वाचार्यके अनुसार यह महामत्स्य विष्णु हैं: स्वप्न और गहरी नींद मिलकर एक किनारा हैं, जागना दूसरा।",
+    "en": "A great fish is so strong that the current of the river cannot carry it off. It goes now to this bank, now to that, and comes to belong to neither. Śaṅkara opens the likeness: the self passes to and fro between dream and waking; body and senses, and the desire and work that drive them, are not its own. For Madhva the great fish is Viṣṇu: dream and deep sleep together are one bank, waking the other.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the great fish is not carried off by the river's stream and moves at will to both banks; the likeness shows that body and organs, with the desire and work that impel them, are not attributes of the self",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.3.18 (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.18)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: the state of dream and deep sleep is one bank, waking the other; Janārdana alone moves unattached like the great fish",
+      "type": "commentary",
+      "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on 4.3.18, “mahāmatsya ivāsaṅgī caraty eko janārdanaḥ” (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.1, Setutila edition)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.3.19": [
+   {
+    "hi": "मछलीने स्वतन्त्रता दिखायी थी; बाज थकान दिखाता है। दिनभर उड़कर वह पंख समेटता है और घोंसलेकी ओर उतरता है। शंकराचार्यके अनुसार जागना और स्वप्न दोनों ही आत्माके लिये उड़ान हैं, कर्मोंकी थकान; घोंसला उसका अपना स्वरूप है, जहाँ न कामना है, न कोई स्वप्न। वे कहते हैं कि श्रुति यहाँ जागतेमें देखी वस्तुओंको भी स्वप्न ही गिनती है। मध्वाचार्यके अनुसार घोंसला विष्णु हैं; उन्हें पाकर जीव और कुछ नहीं चाहता। नींदमें ही ऐसा है, तो ज्ञानसे उन्हें पाकर मुक्त होनेपर क्या कहना!",
+    "en": "The fish showed freedom; the falcon shows weariness. After a day of flying it folds its wings and comes down to its nest. Waking and dream, for Śaṅkara, are both flight, with the tiredness that work brings; the nest is one's own true being, where there is no desire and no dream. The scripture, he remarks, counts even the sights of waking as dream here. For Madhva the nest is Viṣṇu; having reached him the soul wants nothing more. It is so even in sleep; how much more when he is reached through knowledge, in liberation!",
+    "facts": [
+     {
+      "fact": "Śaṅkara: as a bird tired by flight goes to its nest, so he, wearied by the fruits of action in waking and dream, enters his own Self, empty of all worldly attributes; the śruti regards what is seen in waking as dream too",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.3.19 (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.19)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: the soul, wearied with wandering, goes to Viṣṇu as to a good home; on reaching him it desires nothing in deep sleep, how much less in liberation through knowledge",
+      "type": "commentary",
+      "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on 4.3.19, “suṣuptau ca kimu jñānān muktau prāptau janārdanam” (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.1, Setutila edition)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.3.20": [
+   {
+    "hi": "उन्हीं महीन नाड़ियोंमें दो तरहके स्वप्न उठते हैं। एकमें कोई मार रहा है, हाथी दौड़ा रहा है, गड्ढेमें गिर रहे हैं; पर वहाँ न हाथी है, न मारनेवाला। दूसरेमें मनुष्य देवता है, राजा है, और अन्तमें “यह सब मैं ही हूँ”। शंकराचार्यके अनुसार अन्तर केवल अविद्या और विद्याका है। अविद्या पूरेको टुकड़ा बना देती है; जहाँ दूसरा है, वहीं टकराव और डर है। जो सब कुछ है, उसे कौन मारेगा? ज्ञान बढ़नेपर अविद्या घटती है, इसलिये वह हमारा स्वभाव नहीं; रस्सी पहचानते ही साँप मिट जाता है। मध्वाचार्यके अनुसार “सब हूँ”का अर्थ है कि मैं अपनी योग्यताभर पूर्ण हूँ; जीव सारा जगत् नहीं बन जाता।",
+    "en": "Two kinds of dream rise in those same fine channels. In one, someone is killing him, an elephant chases him, he falls into a pit; yet there is no elephant and no killer. In the other he is a god, a king, and at last: “I alone am all this”. The whole difference, for Śaṅkara, is between ignorance and knowledge. Ignorance makes a fragment of one who is whole; and where there is another, there is conflict and fear. Who could kill one who is everything? As knowledge grows ignorance shrinks, so it is not our nature; once the rope is recognised, the snake is gone. For Madhva “I am all” means that I am full, to the measure I am fit for; the soul does not become the whole world.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: no one kills or overpowers him; it is an error born of impressions of ignorance; ignorance presents the self of all as not all, so that being divided he is opposed, killed and chased; being whole, by whom could he be killed?",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.3.20 (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.20)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: ignorance is not the self's nature, for it dwindles as knowledge grows and ceases altogether like the notion of a snake when the rope is ascertained",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.3.20 (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.20)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: “I am all” means I am full according to my own fitness; a king or god does not become the whole world",
+      "type": "commentary",
+      "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on 4.3.20, “sarvo ’smi svayogyatāpekṣayā pūrṇo ’smi” (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.1, Setutila edition)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.3.21": [
+   {
+    "hi": "मनुष्यके सबसे गहरे मिलनको यहाँ उपमा बनाया गया है। प्रियाके आलिंगनमें पुरुषको बाहर-भीतरकी सुध नहीं रहती; वह इसलिये नहीं कि चेतना बुझ गयी, बल्कि इसलिये कि दूरी मिट गयी। गहरी नींदमें कुछ न जाननेका कारण भी शंकराचार्य यही एकता बताते हैं। तब कोई चाह नहीं बचती, क्योंकि जो चाहा जाय, वह अपना आत्मा ही है। आलिंगन किसका? शंकराचार्य: अपने ही परम आत्माका, जिससे वह एक हो जाता है। रामानुजाचार्य: यहाँ दो हैं; अचेत सोया जीव अपने-आपको गले नहीं लगा सकता, उसे सब जाननेवाले परमात्मा लगाते हैं। मध्वाचार्य भी जीव और भगवान्को यहाँ अलग पढ़ते हैं, नींदमें भी और मोक्षमें भी।",
+    "en": "The deepest of human meetings is made a likeness here. In the arms of his beloved a man has no thought of outside or inside, and that is because distance has gone, not awareness. Śaṅkara gives the same oneness as the reason why nothing is known in deep sleep. No want is left then, since all that could be wanted is one's own Self. Whose is the embrace? Śaṅkara: his own supreme Self's, with which he becomes one. Rāmānuja: there are two here; the soul, unconscious in sleep, cannot embrace itself; the all-knowing supreme Self holds it. Madhva too reads soul and Lord as distinct here, in sleep and in liberation alike.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: oneness is the cause of not knowing; embraced by the prājña, his own true supreme Self, he becomes one, the self of all, and knows nothing outside or inside; his desires are only the Self",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.3.21 (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.21)",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: the individual self, unconscious in deep sleep, cannot be embraced by itself as all-knowing; the embracer is the highest Self, different from it",
+      "type": "commentary",
+      "source": "Rāmānuja's Śrībhāṣya on Brahmasūtra 1.3.43, Thibaut's translation, https://sacred-texts.com/hin/sbe48/sbe48141.htm",
+      "check": null
+     },
+     {
+      "fact": "Madhva: embraced by Hari the soul is asleep or liberated; passages such as this everywhere declare difference",
+      "type": "commentary",
+      "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on 4.3.21, “tenāśliṣṭo hy ayaṃ jīvaḥ supto mukto ’thavā bhavet” (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.1, Setutila edition)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.3.22": [
+   {
+    "hi": "जिन नामोंसे हम अपनेको पहचानते हैं, वे सम्बन्ध और कर्मसे बने हैं: पिता, माता, चोर, संन्यासी। गहरी नींद सब उतार देती है। शंकराचार्यके अनुसार पिता होना भी एक कर्मसे है, और उस समय वह उस कर्मसे छूटा है। घोरसे घोर पाप भी वहाँ साथ नहीं, और संन्यासी या वनवासी तपस्वीका धर्म भी नहीं। उस समाजमें चाण्डाल और पौल्कस जन्मसे ही सबसे नीचे गिने जाते थे; मन्त्र कहता है कि वह भेद भी आत्मातक नहीं पहुँचता। चोरीको भला नहीं कहा गया; कहा यह गया है कि हम इन सब नामोंसे गहरे हैं। तब हृदयका शोक भी पार हो जाता है, और शंकराचार्यके अनुसार शोककी जड़ कामना है। मध्वाचार्य यहाँ विष्णुको पा चुके मुक्त जीवका वर्णन देखते हैं।",
+    "en": "The names by which we know ourselves are made of ties and deeds: father, mother, thief, monk. Deep sleep takes them all off. Even being a father, says Śaṅkara, comes of a deed, and at that time one is free of it. The most terrible sin does not go with him there, nor does the discipline of the monk or the forest ascetic. That society counted the Cāṇḍāla and the Paulkasa lowest of all by birth; the verse says that this division too does not reach the Self. Theft is not called good; what is said is that we are deeper than all such names. The heart's sorrow is crossed as well, and the root of sorrow, for Śaṅkara, is desire. Madhva sees here the liberated soul, who has attained Viṣṇu.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: fatherhood is due to action, and he is then free of that action; so too with mother, worlds, gods and Vedas; nor is he bound by the most dreadful deeds, by birth as a Cāṇḍāla or Paulkasa, or by the duties of the monk and the forest-dweller",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.3.22 (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.22)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: the Cāṇḍāla and the Paulkasa are named as births held extremely low, brought about by past deeds",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.3.22 (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.22)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: sorrows are desires, since longing for a wished-for thing turns to sorrow when it is absent",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.3.22 (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.22)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: such is the liberated one, by the mere attaining of Viṣṇu; a father is then no father since the sons' sorrow does not touch him",
+      "type": "commentary",
+      "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on 4.3.22, “evaṃvidho mukto viṣṇoḥ samprāptimātrataḥ” (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.1, Setutila edition)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.3.23": [
+   {
+    "hi": "सीधी शंका है: आत्मा यदि चेतना ही है, तो गहरी नींदमें कुछ पता क्यों नहीं चलता? उत्तर है कि देखना नहीं गया, देखनेको दूसरा नहीं रहा। शंकराचार्य कहते हैं कि आगके रहते उसकी गर्मी नहीं जाती; वैसे ही द्रष्टाकी दृष्टि नहीं जाती। आगेके सात मन्त्र यही बात सूँघने, चखने, बोलने, सुनने, सोचने, छूने और जाननेपर कहते हैं। शंकराचार्यके अनुसार ये आठ शक्तियाँ नहीं, एक ही ज्योति है, जो अलग-अलग इन्द्रियोंसे अलग-अलग दीखती है। रामानुजाचार्य भी मानते हैं कि नींदमें चेतना रहती है, बस विषयोंसे नहीं जुड़ती। मध्वाचार्यके अनुसार यह द्रष्टा भगवान् हैं: जो उन्होंने नहीं देखा, वह है ही नहीं; पर जगत् उनसे भिन्न और सच्चा है।",
+    "en": "The doubt is an obvious one: if the Self is awareness, why do we know nothing in deep sleep? The answer is that the seeing has not gone; there is no second thing left to see. Fire never loses its heat while it is fire, says Śaṅkara, and the seer never loses his sight. The next seven verses say the same of smelling, tasting, speaking, hearing, thinking, touching and knowing. These are not eight powers for him but one light, which looks different through different senses. Rāmānuja agrees that consciousness is there in sleep, only not turned towards objects. For Madhva the seer is the Lord: what he has not seen does not exist; yet the world is real and distinct from him.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: as heat lasts as long as fire, the sight of the seer is imperishable; what he would see as separate, set up by ignorance, has become one",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.3.23 (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.23)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: 4.3.24–4.3.30 say the same of the other powers; they are not different attributes but one light of consciousness appearing various through its adjuncts",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.3.24 (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.24)",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: consciousness is present also in deep sleep, but only in waking and dream is it seen to relate itself to objects",
+      "type": "commentary",
+      "source": "Rāmānuja's Śrībhāṣya on Brahmasūtra 2.3.31, Thibaut's translation, https://www.ibiblio.org/sripedia/ebooks/sbe48/sbe48277.htm",
+      "check": null
+     },
+     {
+      "fact": "Madhva: whatever the Lord has not seen does not exist; the passage does not teach the absence of the world, which he sees as distinct from himself",
+      "type": "commentary",
+      "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on 4.3.23, “yat kiñcid vastu bhagavatā na dṛṣṭaṃ tan nāsty eva”; “naca jagadabhāvo ’trocyate” (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.1, Setutila edition)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.3.31": [
+   {
+    "hi": "देखना कब होता है? जब सामने कोई “दूसरा-सा” हो। शंकराचार्य “सा” शब्दपर रुकते हैं: जागनेमें और स्वप्नमें अविद्या दूसरी वस्तु खड़ी कर देती है, और देखनेवाला अपनेको भी उससे अलग मान लेता है। मैत्रेयीसे याज्ञवल्क्यने यही कहा था: जहाँ दो-सा है, वहीं एक दूसरेको देखता है। मध्वाचार्य “सा”को दूसरी तरह पढ़ते हैं: जैसे राजाका सेवक राजासे अलग-सा दीखता है, पर स्वतन्त्र नहीं, वैसे ही भगवान् से स्वतन्त्र होकर कोई कुछ नहीं देखता।",
+    "en": "When does seeing take place? When something stands there “as it were, another”. Śaṅkara stops at “as it were”: in waking and in dream ignorance sets up a second thing, and the one who sees takes himself to be apart from it. Yājñavalkya had told Maitreyī the same: where there is duality, as it were, there one sees another. Madhva reads the words differently: a king's servant seems separate from the king and yet is not independent; in the same way no one sees anything independently of the Lord.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: in waking or dream ignorance presents something as if other than the self; then, taking himself too as other, one sees another, though nothing is really divided from the self",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.3.31 (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.31)",
+      "check": null
+     },
+     {
+      "fact": "Yājñavalkya to Maitreyī: where there is duality, as it were, there one sees another",
+      "type": "scripture",
+      "source": "brihadaranyaka-upanishad 2.4.14",
+      "check": null
+     },
+     {
+      "fact": "Madhva: “as it were” marks a slight independence, like “the servant is as if separate from the king”; there being no independence of the Lord, no other sees anything else",
+      "type": "commentary",
+      "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on 4.3.31, “rājñaḥ pṛthag iva bhṛtyaḥ” (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.1, Setutila edition)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.3.32": [
+   {
+    "hi": "जलकी तरह निर्मल, एक, देखनेवाला, और दूसरा कोई नहीं: शंकराचार्यके अनुसार “ब्रह्मलोक” यहाँ कोई स्थान नहीं, ब्रह्म ही वह लोक है। दूसरी सब गतियाँ कर्मसे बनती हैं और बदलती हैं; यह अपना स्वभाव है। फिर एक वाक्य हमारे हर छोटे सुखका अर्थ बदल देता है: सारे प्राणी इसी आनन्दके एक कणपर जीते हैं। शंकराचार्य: वही आनन्द इन्द्रियों और विषयोंके मिलनेपर थोड़ी देर झलकता है। मध्वाचार्य: जलरूप प्रकृतिपर अकेले द्रष्टा विष्णु हैं, और मुक्त जीव, ब्रह्माजीतक, उन्हींके आनन्दकी प्रतिबिम्ब-जैसी बूँद पाते हैं।",
+    "en": "Clear as water, one, the seer, and no second: “the world of Brahman” is no place here, says Śaṅkara; Brahman itself is that world. All other goals are made by work, and change; this is one's own nature. Then a single sentence alters the meaning of every small joy we have: all beings live on a particle of this bliss. Śaṅkara: it is the same bliss, glimpsed for a while when the senses meet their objects. Madhva: Viṣṇu is the one seer over primal matter spread out as water, and the freed, up to Brahmā himself, taste a drop of his bliss, like a reflection.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: clear like water, one since no second is marked off by ignorance; the world of Brahman is Brahman itself; other attainments are produced by works, this is natural",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.3.32 (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.32)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: other beings live on a portion of this bliss, perceived at the time of the contact of senses and objects",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.3.32 (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.32)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: when prakṛti stands pervading as water, Viṣṇu is the one seer over it; all the freed, Brahmā and the rest, enjoy drops of his bliss in the form of reflections, in their degrees",
+      "type": "commentary",
+      "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on 4.3.32, “pratibimbarūpavipluṭkāṃs tadānandasya cākhilāḥ” (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.1, Setutila edition)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.3.33": [
+   {
+    "hi": "उस आनन्दको कैसे नापें? जाने हुए सुखसे आरम्भ करते हैं: स्वस्थ, धनी, सबका स्वामी मनुष्य; शंकराचार्य युधिष्ठिर-जैसे राजाका नाम लेते हैं। फिर छह बार सौ-सौ गुना बढ़ते हैं, और हिरण्यगर्भके लोकके बाद गिनती रुक जाती है। वे सब आनन्द इस समुद्रकी बूँदें थे। पर ऊपरकी सीढ़ियोंपर देवताओंके साथ एक और खड़ा है: वेदका जाननेवाला, निष्पाप, जिसे कामना नहीं सताती। शंकराचार्य व्यासका वचन देते हैं कि संसार और स्वर्गका सुख, तृष्णा मिटनेके सुखका सोलहवाँ भाग भी नहीं। तैत्तिरीय उपनिषद्में भी ऐसी ही सीढ़ी है। मध्वाचार्यके अनुसार ये मुक्त जीवोंके आनन्दकी श्रेणियाँ हैं, और पूर्ण आनन्द केवल विष्णु हैं।",
+    "en": "How can that bliss be measured? We begin from a happiness we know: a man in health, rich, lord over others; Śaṅkara names a king like Yudhiṣṭhira. Then it is multiplied by a hundred six times over, and after the world of Hiraṇyagarbha the counting stops. All those joys were drops of this ocean. Yet on the upper steps someone else stands beside the gods: one who knows the Veda, is free of sin, and is not struck by desire. Śaṅkara quotes Vyāsa: the pleasures of this world and of heaven are not worth a sixteenth part of the joy that comes when craving ends. The Taittirīya Upaniṣad has a ladder like this one. For Madhva these are the grades of bliss among freed souls, and the full bliss is Viṣṇu alone.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: a king like Yudhiṣṭhira is the example; beyond Hiraṇyagarbha's world counting ceases, and the blisses before are like drops of the ocean",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.3.33 (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.33)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: freedom from desire is what raises the bliss; he quotes Vyāsa: “yac ca kāmasukhaṃ loke …”, not a sixteenth part of the happiness of the ending of craving",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.3.33 (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.33)",
+      "check": null
+     },
+     {
+      "fact": "A like ladder of hundredfold bliss, with the one versed in the Veda and untouched by desire",
+      "type": "scripture",
+      "source": "taittiriya-upanishad 2.8.1–2.8.4",
+      "check": null
+     },
+     {
+      "fact": "Madhva: these are the freed kings, fathers, gods and others, each a hundredfold above the last; Viṣṇu alone is of full bliss, of which even Brahmā, when freed, tastes only a drop",
+      "type": "commentary",
+      "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on 4.3.33, “eṣa eva tato viṣṇuḥ pūrṇānandaḥ prakīrtitaḥ” (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.1, Setutila edition)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.3.34": [
+   {
+    "hi": "पुरानी पंक्ति लौट आती है, और उसके साथ जागनेकी दुनिया भी। शंकराचार्यके अनुसार गहरी नींद मोक्षकी उपमा थी; अब बन्धनकी बात कहनी है, इसलिये आत्माको वहाँसे जाग्रत्में उतारा जाता है। स्वप्नसे जागनेमें जाना आगेकी बड़ी यात्राका छोटा नमूना है: इस शरीरसे दूसरे शरीरमें। मध्वाचार्यके अनुसार बात दोहरायी इसलिये गयी कि जीव हर अवस्थामें विष्णुके ही साथ जाता है, अपने बलपर नहीं।",
+    "en": "An old line returns, and with it the waking world. Deep sleep, for Śaṅkara, was a likeness of liberation; bondage has now to be spoken of, and so the self is brought down from there into waking. Passing from dream to waking is a small model of the greater journey that follows: from this body to another. In Madhva's view it is repeated to show that in every state the soul goes with Viṣṇu and never by its own strength.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: deep sleep stood as an illustration of liberation; he is brought down from it to the waking state so that his transmigration may be described, of which the passage between dream and waking is the illustration",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.3.34 (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.34)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: the repetition shows that it is always Viṣṇu who goes through waking and the other states taking the soul with him, and that the soul is not independent",
+      "type": "commentary",
+      "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on 4.3.34, “sarvadā jīvam ādāya niyamād viṣṇur eva hi” (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.1, Setutila edition)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.3.35": [
+   {
+    "hi": "घर-गृहस्थीका सारा सामान लदा हो तो गाड़ी चरमराती चलती है। मृत्युके समय मनुष्य भी ऐसे ही कराहता हुआ निकलता है। गाड़ीपर चलानेवाला बैठा होता है; यहाँ वह प्राज्ञ आत्मा है। शंकराचार्यके अनुसार उसके प्रकाशमें सूक्ष्म शरीर चलता है, और आत्मा मानो चलता हुआ लगता है। रामानुजाचार्य कहते हैं कि अचेत होता जीव अपनी सवारी स्वयं नहीं हो सकता; चलानेवाले उससे भिन्न परमात्मा हैं। मध्वाचार्य भी यहाँ विष्णुको पढ़ते हैं। यह दुःख क्यों सुनाया गया? शंकराचार्य इसे करुणा कहते हैं: उस घड़ी न स्मृति साथ देगी, न शक्ति; जो करना है, पहले कर लो।",
+    "en": "Loaded with all the goods of a household, a cart creaks as it goes. A person at death goes out groaning in the same way. A driver sits on the cart; here he is the knowing Self. In its light, says Śaṅkara, the subtle body moves, and the self only seems to go. Rāmānuja argues that the soul, as it loses consciousness, cannot be mounted by itself; the driver is the highest Self, different from it. Madhva also reads Viṣṇu here. Why are we told of this pain? Śaṅkara calls it compassion: in that hour neither memory nor strength will serve; what you have to do, do before it comes.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the cart is loaded with household goods, mortar, pestle, pots and food; presided over and lit by the supreme Self the subtle body goes, and the self seems to go, groaning as the vital parts are cut",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.3.35 (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.35)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: out of compassion the śruti describes this visible state, when memory fails and nothing can be accomplished, so that one may be vigilant about the means to the goal before it comes",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.3.35 (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.35)",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: the departing self, being unconscious, cannot be mounted by itself; the prājña that mounts it is the highest Self, different from it",
+      "type": "commentary",
+      "source": "Rāmānuja's Śrībhāṣya on Brahmasūtra 1.3.43, Thibaut's translation, https://sacred-texts.com/hin/sbe48/sbe48141.htm",
+      "check": null
+     },
+     {
+      "fact": "Madhva: the soul presided over by Viṣṇu leaves the body, as a cart with its driver leaves a village",
+      "type": "commentary",
+      "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on 4.3.35, “evaṃ dehaṃ parityajya viṣṇunādhiṣṭhitaḥ pumān” (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.1, Setutila edition)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.3.36": [
+   {
+    "hi": "आम, गूलर, पीपल: फल डंठलसे छूटता है, कोई पककर, कोई हवाके झोंकेसे। शंकराचार्यके अनुसार कई फल इसलिये गिनाये गये कि मृत्युके कारण भी अनगिनत और अनिश्चित हैं; मनुष्य सदा मृत्युके मुखमें है। बुढ़ापा या रोग शरीरको गलाता है, और पकड़ छूट जाती है। पर यह अन्त नहीं है। “फिर उसी मार्गसे” कहनेका अर्थ है कि वह पहले भी बहुत बार ऐसे जा चुका है, और प्राणोंके काम करनेके लिये फिर नया शरीर लेता है।",
+    "en": "Mango, fig, pippala: the fruit comes away from its stalk, one because it is ripe, another in a gust of wind. Several fruits are named, says Śaṅkara, because the causes of death too are countless and uncertain; one lives always in the mouth of death. Age or illness wastes the body, and the hold gives way. But this is not the end. “Back again the way he came” means that he has gone like this many times before, and takes a new body once more so that the breaths may do their work.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: dissimilar examples are given to show that the causes of death are uncertain and innumerable; fruits fall through wind and many other causes; man is always in the mouth of death, and this is said for dispassion",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.3.36 (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.36)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: “again” shows that he has gone from body to body many times before; he goes so that the prāṇas may unfold for enjoying the fruit of deeds",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.3.36 (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.36)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.3.37": [
+   {
+    "hi": "शरीर छूट गया, हाथ खाली हैं; नया शरीर कौन बनायेगा? उपमा राजाकी है, जिसके पहुँचनेसे पहले ही भोजन और ठहरनेकी जगह तैयार मिलती है। शंकराचार्यके अनुसार मनुष्यके अपने कर्म ही सारे जगत्को उसके लिये लगा देते हैं; फल भोगनेके साधन पहलेसे उसकी बाट देखते हैं। भटकते जीवको भी यहाँ “ब्रह्म” कहा गया है। मध्वाचार्य इसे मुक्त जीवकी यात्रा पढ़ते हैं: ध्वजा देखकर लोग राजाका आना जान लेते हैं; वैसे ही मुक्त जीवको देखकर देवता उसके साथ आते परब्रह्मकी पूजा करते हैं।",
+    "en": "The body has been left and the hands are empty; who will make a new one? The likeness is of a king who, before he arrives, finds food and lodging already prepared. A person's own deeds, says Śaṅkara, set the whole world to work for him; the means of tasting their fruit wait for him beforehand. Even the wandering soul is called “Brahman” here. Madhva reads this as the journey of a freed soul: people who see the banner know that the king is coming; in the same way the gods, on seeing the freed one, worship the supreme Brahman who comes with him.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the world, impelled by his own karma, waits with the means of enjoying its fruit made ready; the beings say, this Brahman, the enjoyer and doer, is coming to us",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.3.37 (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.37) and ## 4.3.36",
+      "check": null
+     },
+     {
+      "fact": "Madhva: when the freed soul comes, the supreme Brahman comes with him; as people seeing the banner prepare to honour the king, so the gods worship Viṣṇu",
+      "type": "commentary",
+      "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on 4.3.37, “yathā dhvajādikaṃ dṛṣṭvā pūjāṃ rājñaḥ prakurvate” (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.1, Setutila edition)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.3.38": [
+   {
+    "hi": "आते राजाकी बात हुई, अब जाते राजाकी। उसके चलनेका मन जानते ही दरबारी बिना बुलाये इकट्ठे हो जाते हैं। मृत्युके समय वाणी, आँख, कान भी ऐसे ही अपना काम छोड़कर आत्माके पास जुटते हैं। पास बैठे लोगोंको लगता है कि शक्तियाँ एक-एक करके बुझ रही हैं; मन्त्र दिखाता है कि वे यात्राके लिये इकट्ठी हो रही हैं। मध्वाचार्यके अनुसार राजा भगवान् हैं, जो जीवको लेकर चलते हैं, और इन्द्रियोंके देवता उनके पीछे।",
+    "en": "We heard of a king arriving; now he is leaving. As soon as they know he means to go, his men gather without being called. At the time of death speech, eye and ear leave their posts in the same way and assemble round the self. To those sitting by, it looks as if the powers were going out one by one; the verse shows them gathering for a journey. For Madhva the king is the Lord, who sets out taking the soul with him, and the deities of the senses follow.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: they gather unordered, merely knowing the king's wish to go; so speech and the other organs gather round the self, the enjoyer, at the time of death",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.3.38 (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.38)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: the gods who preside over the prāṇas follow Viṣṇu as he goes taking the soul, as attendants follow a king",
+      "type": "commentary",
+      "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on 4.3.38, “jīvam ādāya gacchantam anuyānti divaukasaḥ” (bhashya/brihadaranyaka-upanishad.txt, ## 4.3.1, Setutila edition)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.4.1": [
+   {
+    "hi": "वही घड़ी अब भीतरसे दिखायी जाती है। दुर्बल शरीर होता है, घबराहट इन्द्रियोंके सिमटनेसे है; शंकराचार्यके अनुसार इसीलिये “मानो” कहा गया, आत्मा न थकता है, न घबराता है। आँखका प्रकाश बुझता नहीं, भीतर खिंच जाता है; नींदमें भी ऐसा होता है, पर इस बार पीछे कुछ नहीं छोड़ा जाता। आँखमें सूर्यका जो अंश था, वह सूर्यको लौट जाता है, और रूप पहचानमें नहीं आते। मध्वाचार्य “अबल्यम्”में “बल्य” पढ़ते हैं, बल देनेवाले विष्णु: मृत्युसे पहले जीव उन्हींके पास पहुँचता है और उन्हींमें टिककर कुछ नहीं जानता।",
+    "en": "The same hour is now shown from within. It is the body that grows weak, and the bewilderment comes from the senses drawing in; that, says Śaṅkara, is why the verse says “as it were”: the self neither tires nor is confused. The light of the eye is drawn inside, not put out; this happens in sleep too, but this time nothing is left behind. The share of the sun that was in the eye goes back to the sun, and forms are no longer known. Where the verse speaks of weakness, Madhva reads balya, the giver of strength, Viṣṇu: before death the soul comes to him and, resting in him, knows nothing.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: weakness and bewilderment are the body's and the organs', ascribed to the self; unlike in dream, here the organs are withdrawn completely",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.4.1 (bhashya/brihadaranyaka-upanishad.txt, ## 4.4.1)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: the person in the eye, a part of the sun, stops helping the eye at death and returns to the sun; the organs resort to him again when he takes a body",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.4.1 (bhashya/brihadaranyaka-upanishad.txt, ## 4.4.1)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: balya is Viṣṇu, who gives strength to all; reaching him before death the soul falls into a swoon and, resting in Brahman, knows nothing",
+      "type": "commentary",
+      "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on 4.4.1, “sarveṣāṃ balakāritvād balyo viṣṇuḥ prakīrtitaḥ” (bhashya/brihadaranyaka-upanishad.txt, ## 4.4.1, Setutila edition)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.4.2": [
+   {
+    "hi": "पास बैठे लोग कहते हैं: अब नहीं देखता, अब नहीं सुनता। भीतर वे सब शक्तियाँ एक हो रही हैं। फिर हृदयका सिरा चमकता है और वही प्रकाश रास्ता दिखाता है। साथ क्या जाता है? तीन ही बातें: जो जाना, जो किया, और पुराने अनुभवोंकी छाप। शंकराचार्य इन्हें रास्तेका भोजन कहते हैं; किसीमें बिना सीखे ही चित्र बनानेकी कुशलता हो, तो वह इसी छापसे है। उस घड़ी मन वही देखता है जो कर्म दिखाये, अपनी इच्छासे कुछ नहीं होता; इसलिये अभ्यास और भले काम अभी करने हैं। रामानुजाचार्यके अनुसार जाननेवालेका मार्ग हृदयमें रहनेवाले परम पुरुष अपनी कृपासे प्रकाशित करते हैं। मध्वाचार्यके अनुसार जीवको लेकर विष्णु ही निकलते हैं, और प्राण और देवता उनके पीछे चलते हैं।",
+    "en": "Those sitting by say: he no longer sees, he no longer hears. Within, all those powers are becoming one. Then the tip of the heart shines, and that light shows the way out. What goes along? Only three things: what he has known, what he has done, and the stamp of past experience. Śaṅkara calls them food for the road; when someone can paint with skill though never taught, that stamp is the cause. In that hour the mind sees what karma shows it, and nothing is done by choice; so practice and good deeds belong to now. For Rāmānuja the way of one who knows is lit by the grace of the Supreme Person who lives in the heart. For Madhva it is Viṣṇu who goes out, carrying the soul, and prāṇa and the gods follow him.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the organs become one with the subtle body, and the opening of the heart lights up for his departure",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.4.2 (bhashya/brihadaranyaka-upanishad.txt, ## 4.4.2)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: knowledge, work and past experience are the provisions for the road to the next world; some are skilled from birth in painting and the like without practice here, owing to past experience",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.4.2 (bhashya/brihadaranyaka-upanishad.txt, ## 4.4.2)",
+      "check": null
+     },
+     {
+      "fact": "Śaṅkara: the awareness at death is governed by karma, not free; therefore yoga, practice of discernment and the gathering of merit must be done beforehand",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.4.2 (bhashya/brihadaranyaka-upanishad.txt, ## 4.4.2)",
+      "check": null
+     },
+     {
+      "fact": "Rāmānuja: the point of the heart is lit up for the one who knows, who is assisted by the Supreme Person abiding in the heart, pleased by his knowledge",
+      "type": "commentary",
+      "source": "Rāmānuja's Śrībhāṣya on Brahmasūtra 4.2.16, Thibaut's translation, https://sacred-texts.com/hin/sbe48/sbe48532.htm",
+      "check": null
+     },
+     {
+      "fact": "Madhva: the tip of the heart shines by Viṣṇu's own light, and by that door Keśava goes out taking the soul; prāṇa follows him, and the other gods follow prāṇa",
+      "type": "commentary",
+      "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on 4.4.2, “tena dvāreṇa keśavaḥ niṣkrāmej jīvam ādāya” (bhashya/brihadaranyaka-upanishad.txt, ## 4.4.1, Setutila edition)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "4.4.3": [
+   {
+    "hi": "जोंक एक तिनका तभी छोड़ती है जब दूसरेको पकड़ चुकी हो। शंकराचार्यके अनुसार मरता हुआ मनुष्य भी ऐसे ही जाता है: उसकी छापें, जैसे स्वप्नमें, आगे फैलकर अगले शरीरको पकड़ लेती हैं, फिर वह अपनेको इस शरीरसे समेटता है। तो मृत्यु सूनेमें गिरना नहीं, एक सहारेसे दूसरेपर जाना है; छूटा हुआ शरीर अचेत पड़ा रहता है। मध्वाचार्य इसे दूसरी तरह पढ़ते हैं: भगवान् जीवके सूक्ष्म रूपको लेकर स्थूल शरीर छुड़ाते हैं, और ज्ञान देकर उसकी अविद्या दूर करते हैं।",
+    "en": "A leech lets go of one blade only when it has taken hold of the next. A dying person, says Śaṅkara, goes in the same way: his impressions stretch forward, as they do in dream, and grasp the next body, and then he gathers himself in from this one. So death is no fall into emptiness; it is passing from one support to another, while the body left behind lies without sense. Madhva reads it otherwise: the Lord takes the soul's subtle form, has it leave the gross body, and dispels its ignorance by giving knowledge.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: grasping another body by his extended impressions, as in dream, he draws himself in and begins to identify himself with it, like the leech with another blade; the former body he leaves senseless",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Bṛhadāraṇyaka 4.4.3 (bhashya/brihadaranyaka-upanishad.txt, ## 4.4.3)",
+      "check": null
+     },
+     {
+      "fact": "Madhva: like the leech the Lord, reaching the soul's subtle form, leaves the gross, and removes the soul's ignorance by creating knowledge",
+      "type": "commentary",
+      "source": "Madhva's Bṛhadāraṇyaka-bhāṣya on 4.4.3, “avidyāṃ caiva jīvasya gamayej jñānasarjanāt” (bhashya/brihadaranyaka-upanishad.txt, ## 4.4.1, Setutila edition)",
+      "check": null
+     }
+    ]
+   }
+  ]
+ },
+ "skip": {
+  "4.3.3": "the moon: part of the questions on the outer lights opened at 4.3.2",
+  "4.3.4": "fire: part of the questions on the outer lights opened at 4.3.2",
+  "4.3.24": "smelling: the same thought as seeing, opened at 4.3.23",
+  "4.3.25": "tasting: the same thought as seeing, opened at 4.3.23",
+  "4.3.26": "speaking: the same thought as seeing, opened at 4.3.23",
+  "4.3.27": "hearing: the same thought as seeing, opened at 4.3.23",
+  "4.3.28": "thinking: the same thought as seeing, opened at 4.3.23",
+  "4.3.29": "touching: the same thought as seeing, opened at 4.3.23",
+  "4.3.30": "knowing: the same thought as seeing, opened at 4.3.23"
+ },
+ "checked": false
+}

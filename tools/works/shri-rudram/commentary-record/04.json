@@ -1,0 +1,287 @@
+{
+ "notes": {
+  "chamakam.a07.m06": [
+   {
+    "hi": "वैश्वदेवका नाम इस अनुवाकमें दो बार आता है, यहाँ और आगे ऐन्द्राग्नके साथ। यह भूल नहीं। कांचीपुरम्की टीकाके अनुसार पहला सबेरेके सोम-सवनका प्याला है और दूसरा तीसरे सवनका। पूरे दिनका यज्ञ माँगा जा रहा है, उसका कोई एक हिस्सा नहीं।",
+    "en": "The vaiśvadeva cup is named twice in this anuvāka, here and later beside the aindrāgna. It is no slip. The Kanchipuram commentary explains that the first belongs to the morning pressing of soma and the second to the third pressing. The whole day's sacrifice is asked for, not one part of it.",
+    "facts": [
+     {
+      "fact": "Of the two words vaiśvadeva, the first is for the morning pressing and the second for the third pressing",
+      "type": "commentary",
+      "source": "The Kanchipuram commentary (R. Muthukrishna Sastri and S. Srinivasa Sarma, following Sāyaṇa, Bhaṭṭa Bhāskara and Abhinavaśaṅkara; English by P. R. Kannan), Chamakam, anuvāka 7: https://sanskritdocuments.org/sites/prkannan/SRI%20RUDRAM%20(WITH%20CHAMAKAM).pdf",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "chamakam.a08.m01": [
+   {
+    "hi": "यहाँ समिधा, घास, चम्मच, पत्थर और गड्ढेतक माँगे गये हैं। तैत्तिरीय संहिता इन्हें “यज्ञके आयुध” कहती है और बताती है कि ये स्वयं यज्ञ हैं; साधन और पूजा अलग नहीं। जिस हाथसे यज्ञ होता है, उसे छोटी-से-छोटी चीज भी ठीक चाहिये। सूची आगसे पहलेकी तैयारीसे चलकर समापनके स्नानतक जाती है, यानी काम शुरू ही नहीं, पूरा भी हो।",
+    "en": "Firewood, grass, ladles, stones, even holes in the ground are asked for here. The Taittirīya Saṃhitā calls such things the “weapons of the sacrifice” and says that they are the sacrifice itself: the tools and the worship are not two things. The hands that perform it need even the smallest article to be right. The list runs from what is made ready for the fire to the closing bath, so that the work is finished as well as begun.",
+    "facts": [
+     {
+      "fact": "He offers the weapons of the sacrifice; they are the sacrifice",
+      "type": "scripture",
+      "source": "Taittirīya Saṃhitā 5.4.8, Keith's translation: https://sacred-texts.com/hin/yv/yv05.htm",
+      "check": "confirmed"
+     },
+     {
+      "fact": "idhma, barhis and the rest are the articles used in the yajña, and all are asked to be favourable",
+      "type": "commentary",
+      "source": "The Kanchipuram commentary (R. Muthukrishna Sastri and S. Srinivasa Sarma, following Sāyaṇa, Bhaṭṭa Bhāskara and Abhinavaśaṅkara; English by P. R. Kannan), Chamakam, anuvāka 8: https://sanskritdocuments.org/sites/prkannan/SRI%20RUDRAM%20(WITH%20CHAMAKAM).pdf",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The list begins with fuel and grass and ends with the closing bath and the svagākāra",
+      "type": "scripture",
+      "source": "shri-rudram chamakam.a08.m01–m10",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "chamakam.a09.m01": [
+   {
+    "hi": "पात्रोंके बाद यज्ञ स्वयं आते हैं। कांचीपुरम्की टीकाके अनुसार अग्नि अग्नि-चयनका यज्ञ है, घर्म प्रवर्ग्य, और अर्क तथा सूर्य अपने-अपने देवताओंको दी जानेवाली हवि। इन्हींके साथ पृथ्वी, द्युलोक, वेद, दीक्षा, तप और ऋतुएँ भी हैं। तैत्तिरीय संहिता इनमें दो रूप देखती है: अग्नि और घर्म ब्रह्मतेजका रूप हैं, ऋक् और साम छन्दोंका।",
+    "en": "After the vessels come the rites themselves. In the Kanchipuram commentary, agni is the rite of building the fire-altar, gharma the pravargya, and arka and sūrya the offerings made to their own deities. With them stand earth and heaven, the Vedas, consecration, austerity and the seasons. The Taittirīya Saṃhitā sees two forms here: fire and gharma are the form of spiritual splendour, Ṛk and Sāman the form of the metres.",
+    "facts": [
+     {
+      "fact": "agni is the fire-building yāga, gharma the pravargya, arka the yāga with the offering “to Indra of the arka”, sūrya the yāga with the offering to Sūrya",
+      "type": "commentary",
+      "source": "The Kanchipuram commentary (R. Muthukrishna Sastri and S. Srinivasa Sarma, following Sāyaṇa, Bhaṭṭa Bhāskara and Abhinavaśaṅkara; English by P. R. Kannan), Chamakam, anuvāka 9: https://sanskritdocuments.org/sites/prkannan/SRI%20RUDRAM%20(WITH%20CHAMAKAM).pdf",
+      "check": "corrected",
+      "was": "named arka and sūrya loosely as offerings to Indra with arka and to Sūrya"
+     },
+     {
+      "fact": "The fire and the gharma are the form of splendour, the Ṛk and Sāman the form of the metres",
+      "type": "scripture",
+      "source": "Taittirīya Saṃhitā 5.4.8, Keith's translation: https://sacred-texts.com/hin/yv/yv05.htm",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "chamakam.a09.m04": [
+   {
+    "hi": "आकाश और दिशाओंके बीच उँगलियाँ कहाँसे आ गयीं? कांचीपुरम्की टीका उन्हें विराट् पुरुषके अंग मानती है: पृथ्वी, अन्तरिक्ष, द्युलोक, शक्वरी छन्द और दिशाएँ उसी एक विशाल शरीरकी उँगलियों-जैसे हैं। माँग है कि वे सब अपना-अपना काम कर सकें। इस दृष्टिसे पूरा विश्व एक ही देह है, और यज्ञ उसीको स्वस्थ रखनेका काम।",
+    "en": "How do fingers come in between heaven and the directions? The Kanchipuram commentary takes them as limbs of the cosmic Person, Virāṭ: earth, sky, heaven, the śakvarī verses and the directions are like fingers of one vast body. The wish is that each may be able to do its work. Seen so, the whole universe is a single body, and the sacrifice helps to keep it whole.",
+    "facts": [
+     {
+      "fact": "The fingers are the finger-like limbs of the Virāṭ Puruṣa: earth, sky, heaven, the śakvarīs and the directions; through the yajña may they become capable of their duties",
+      "type": "commentary",
+      "source": "The Kanchipuram commentary (R. Muthukrishna Sastri and S. Srinivasa Sarma, following Sāyaṇa, Bhaṭṭa Bhāskara and Abhinavaśaṅkara; English by P. R. Kannan), Chamakam, anuvāka 9: https://sanskritdocuments.org/sites/prkannan/SRI%20RUDRAM%20(WITH%20CHAMAKAM).pdf",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "chamakam.a09.m09": [
+   {
+    "hi": "व्रत और सामगानके बीच वर्षा माँगी गयी है। कांचीपुरम्की टीकाके अनुसार दिन और रात दोनोंमें बरसनेवाली वर्षा, जिससे खेत खूब उपजें। यज्ञका सबसे ऊँचा गान और किसानका बादल एक ही पंक्तिमें हैं; एकके बिना दूसरा नहीं सोचा गया।",
+    "en": "Between the vow and the great chants, rain is asked for. The Kanchipuram commentary understands rain that falls by day and by night, so that the fields bear well. The loftiest song of the sacrifice and the farmer's cloud share one line; neither was thought of without the other.",
+    "facts": [
+     {
+      "fact": "By rain during day and night, so that crops grow abundantly; bṛhat and rathantara are Sāma chants",
+      "type": "commentary",
+      "source": "The Kanchipuram commentary (R. Muthukrishna Sastri and S. Srinivasa Sarma, following Sāyaṇa, Bhaṭṭa Bhāskara and Abhinavaśaṅkara; English by P. R. Kannan), Chamakam, anuvāka 9: https://sanskritdocuments.org/sites/prkannan/SRI%20RUDRAM%20(WITH%20CHAMAKAM).pdf",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "chamakam.a10.m01": [
+   {
+    "hi": "गर्भमें पल रहे बछड़ेसे गिनती शुरू होती है और हर उम्रके बैल-गायतक चलती है। वैदिक घरका धन गाय-बैल ही थे: दूध, खेतीका बल और गाड़ी, सब उन्हींसे। शतपथ ब्राह्मण सीधे कहता है कि पशु अन्न हैं। सूची बाँझ और गर्भ गिरा देनेवाली गायको भी छोड़ती नहीं; पूरा झुण्ड माँगा गया है, केवल काम आनेवाले पशु नहीं।",
+    "en": "The count starts with the calf still in the womb and goes on through bulls and cows of every age. Cattle were the wealth of a Vedic home: milk, strength for the fields and the cart all came from them. The Śatapatha Brāhmaṇa says it plainly: cattle are food. The barren cow and the one that has miscarried are not passed over either; the whole herd is asked for, and not only the animals that pay.",
+    "facts": [
+     {
+      "fact": "Cattle are listed by age and kind, from the calf in the womb to the cow with her calf, with the barren cow and the draught ox",
+      "type": "commentary",
+      "source": "The Kanchipuram commentary (R. Muthukrishna Sastri and S. Srinivasa Sarma, following Sāyaṇa, Bhaṭṭa Bhāskara and Abhinavaśaṅkara; English by P. R. Kannan), Chamakam, anuvāka 10: https://sanskritdocuments.org/sites/prkannan/SRI%20RUDRAM%20(WITH%20CHAMAKAM).pdf",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The age-grades of cattle are offered; cattle are food",
+      "type": "scripture",
+      "source": "Śatapatha Brāhmaṇa 9.3.3.7, Eggeling's translation: https://www.sacred-texts.com/hin/sbr/sbe43/sbe4337.htm",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "chamakam.a10.m10": [
+   {
+    "hi": "दुधारू गायपर सूची रुकती है, और बात अचानक “मेरा हो” से “यज्ञसे सिद्ध हो” पर आ जाती है। अब आयु, प्राण, आँख, कान, मन और वाणी एक-एक करके यज्ञको सौंपे जाते हैं। पहले अनुवाकमें यही शक्तियाँ अपने लिये माँगी गयी थीं; अब वे यज्ञके काम आकर समर्थ बनें। शतपथ ब्राह्मणके अनुसार इन आहुतियोंसे यजमानमें प्राण ठीकसे बैठाये जाते हैं।",
+    "en": "The list stops at the milch cow, and “may it be mine” suddenly becomes “may it be made fit through the sacrifice”. Life, breath, eye, ear, mind and speech are now handed over to the sacrifice one by one. In the first anuvāka these same powers were asked for oneself; here they are to become able by serving the sacrifice. Through these offerings, says the Śatapatha Brāhmaṇa, the vital breaths are set rightly in the sacrificer.",
+    "facts": [
+     {
+      "fact": "Life, the breaths, eye, ear, mind, speech and self are prayed to become capable through the yajña",
+      "type": "commentary",
+      "source": "The Kanchipuram commentary (R. Muthukrishna Sastri and S. Srinivasa Sarma, following Sāyaṇa, Bhaṭṭa Bhāskara and Abhinavaśaṅkara; English by P. R. Kannan), Chamakam, anuvāka 10: https://sanskritdocuments.org/sites/prkannan/SRI%20RUDRAM%20(WITH%20CHAMAKAM).pdf",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The prospering libations are the vital airs; they put proper vital airs into him",
+      "type": "scripture",
+      "source": "Śatapatha Brāhmaṇa 9.3.3.12, Eggeling's translation: https://www.sacred-texts.com/hin/sbr/sbe43/sbe4337.htm",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Breath, sight, hearing, speech and mind are asked for with “ca me” in the first anuvāka",
+      "type": "scripture",
+      "source": "shri-rudram chamakam.a01.m08–m12",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "chamakam.a10.m16": [
+   {
+    "hi": "सब कुछ यज्ञको सौंपकर अन्तमें यज्ञ भी यज्ञको सौंप दिया जाता है। कांचीपुरम्की टीका इसे सीधे समझाती है: आज किया जा रहा यज्ञ आगे होनेवाले यज्ञको सफल करे। अच्छे कर्मका सबसे अच्छा फल यह है कि अगला अच्छा कर्म हो सके।",
+    "en": "With everything else handed over, the sacrifice itself is given to the sacrifice. The Kanchipuram commentary explains it simply: may the yajña being performed now make a later one bear fruit. The best reward of a good act is that another can follow it.",
+    "facts": [
+     {
+      "fact": "May the yāga to be performed later be made fruitful by the yāga now being performed",
+      "type": "commentary",
+      "source": "The Kanchipuram commentary (R. Muthukrishna Sastri and S. Srinivasa Sarma, following Sāyaṇa, Bhaṭṭa Bhāskara and Abhinavaśaṅkara; English by P. R. Kannan), Chamakam, anuvāka 10: https://sanskritdocuments.org/sites/prkannan/SRI%20RUDRAM%20(WITH%20CHAMAKAM).pdf",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "chamakam.a11.m01": [
+   {
+    "hi": "वस्तुओंके नाम पूरे हुए, तो गिनती स्वयं माँगी जाती है। पहले एक, तीन, पाँच: दो-दो बढ़ते हुए तैंतीसतक। तैत्तिरीय संहिता कहती है कि एक और तीन देवताओंके छन्द हैं, चार और आठ मनुष्योंके; दोनों बोलकर दोनों पाये जाते हैं। कांचीपुरम्की टीका भी यही मानती है: विषम संख्याएँ देवताओंको प्रिय छन्दोंकी हैं और सम संख्याएँ मनुष्योंको प्रिय छन्दोंकी। बढ़ता हुआ क्रम चढ़नेके लिये है। शतपथ ब्राह्मण इसे पेड़पर एक डालसे ऊपरकी डालपर चढ़नेसे समझाता है।",
+    "en": "When the names of things are done, number itself is asked for. First one, three, five, rising by twos to thirty-three. One and three, says the Taittirīya Saṃhitā, are the metres of the gods, four and eight those of human beings; by speaking both, both are won. The Kanchipuram commentary agrees: the odd numbers are for metres dear to the gods, the even for metres dear to people. The numbers rise because they are for going up. The Śatapatha Brāhmaṇa compares it to climbing a tree, from each branch to a higher one.",
+    "facts": [
+     {
+      "fact": "One and three are the metres of the gods, four and eight of men; the numbers are in ascending ratio, for ascent",
+      "type": "scripture",
+      "source": "Taittirīya Saṃhitā 5.4.8, Keith's translation: https://sacred-texts.com/hin/yv/yv05.htm",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Odd numbers 1–33 are for metres liked by the gods, even numbers 4–48 for metres liked by humans; both are named to win both",
+      "type": "commentary",
+      "source": "The Kanchipuram commentary (R. Muthukrishna Sastri and S. Srinivasa Sarma, following Sāyaṇa, Bhaṭṭa Bhāskara and Abhinavaśaṅkara; English by P. R. Kannan), Chamakam, anuvāka 11: https://sanskritdocuments.org/sites/prkannan/SRI%20RUDRAM%20(WITH%20CHAMAKAM).pdf",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The rising numbers are like climbing a tree by higher and higher branches",
+      "type": "scripture",
+      "source": "Śatapatha Brāhmaṇa 9.3.3.6, Eggeling's translation: https://www.sacred-texts.com/hin/sbr/sbe43/sbe4337.htm",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "chamakam.a11.m09": [
+   {
+    "hi": "देवताओंकी गिनती तैंतीसपर रुकती है, और मनुष्योंकी चारसे शुरू होती है। तैत्तिरीय संहिताके अनुसार तैंतीस इसलिये कि देवता तैंतीस हैं; और चार-चार बढ़कर अड़तालीसतक इसलिये कि जगती छन्दमें अड़तालीस अक्षर हैं और पशुओंका सम्बन्ध जगतीसे है। एक ही पंक्तिमें स्वर्ग और घर-आँगन मिल जाते हैं।",
+    "en": "The count of the gods stops at thirty-three, and that of human beings begins at four. The Taittirīya Saṃhitā explains: thirty-three, because the gods are thirty-three; then by fours to forty-eight, because the jagatī metre has forty-eight syllables and cattle belong with the jagatī. In a single line heaven and the farmyard meet.",
+    "facts": [
+     {
+      "fact": "He offers up to thirty-three, for the gods are thirty-three; up to forty-eight, for the jagatī has forty-eight syllables and cattle are connected with it",
+      "type": "scripture",
+      "source": "Taittirīya Saṃhitā 5.4.8, Keith's translation: https://sacred-texts.com/hin/yv/yv05.htm",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "chamakam.a11.m14": [
+   {
+    "hi": "चमकम् जिस शब्दसे शुरू हुआ था, उसीपर लौटता है: वाज और प्रसव। यहाँसे बारह शब्द हैं। कांचीपुरम्की टीकामें ये एक क्रम हैं: अन्न, उसकी उपज, उसका बार-बार होना, संकल्प, अन्न उपजानेवाला सूर्य, आकाश, फिर आकाशमें और अन्तमें जन्मे हुए, लोक और उसका राजा। दूसरे मतसे ये चैत्रसे फाल्गुनतकके बारह महीने हैं। तैत्तिरीय संहिता भी बारहकी इस गिनतीको वर्षके महीनोंसे जोड़ती है। माँग पूरे वर्षकी है: कोई महीना खाली न जाय।",
+    "en": "The Chamakam comes back to the words it began with: vāja and prasava. Twelve words follow from here. In the Kanchipuram commentary they form a chain: food, its growing, its coming again and again, the will, the sun that makes food grow, the sky, then what is born in the sky and at the end, the world, and its king. By another view they are the twelve months from Caitra to Phālguna. The Taittirīya Saṃhitā too links this set of twelve with the months. The wish covers the whole year: let no month be empty.",
+    "facts": [
+     {
+      "fact": "The twelve words are food, its production, its frequent production, resolve or yāga, Sūrya, sky, born in the sky, born at the end, born in the world, the world, king; or they are the twelve months from Caitra to Phālguna",
+      "type": "commentary",
+      "source": "The Kanchipuram commentary (R. Muthukrishna Sastri and S. Srinivasa Sarma, following Sāyaṇa, Bhaṭṭa Bhāskara and Abhinavaśaṅkara; English by P. R. Kannan), Chamakam, anuvāka 11: https://sanskritdocuments.org/sites/prkannan/SRI%20RUDRAM%20(WITH%20CHAMAKAM).pdf",
+      "check": "confirmed"
+     },
+     {
+      "fact": "A set of twelve is offered with vāja and prasava; the year has twelve months",
+      "type": "scripture",
+      "source": "Taittirīya Saṃhitā 5.4.8, Keith's translation: https://sacred-texts.com/hin/yv/yv05.htm",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The Chamakam's wishes begin with vāja and prasava",
+      "type": "scripture",
+      "source": "shri-rudram chamakam.a01.m02",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "chamakam.shanti.shanti": [
+   {
+    "hi": "इतना सब माँगनेके बाद अन्तमें मिठास माँगी जाती है: सोचनेमें, करनेमें, बोलनेमें। मनसे शुरू होकर वाणीतक आनेका यही क्रम है; मीठी बात मीठे मनसे ही निकलती है। वह वाणी देवताओंके लिये हो और मनुष्योंको भी सुननेमें भाये; दोनोंके लिये एक ही जीभ है। तैत्तिरीय संहितामें यह प्रार्थना सोमयागके गान और पाठसे पहले ऋत्विज्‌की है। वहाँ पूरा यज्ञ देवता चला रहे हैं, मनुष्य केवल अपना स्वर जोड़ता है। और पृथ्वी मातासे विनती है कि वह हमें चोट न पहुँचाये।",
+    "en": "After asking for so much, the devotee asks at the end for sweetness: in thought, in deed, in speech. The order runs from the mind to the tongue, for sweet words come only from a sweet mind. That speech is to be for the gods and good for people to hear; the same tongue serves for both. In the Taittirīya Saṃhitā this is a priest's prayer, said as the chanting and recitation of the soma sacrifice begin. There the gods carry on the whole rite, and the human being only adds a voice. And mother Earth is asked not to hurt us.",
+    "facts": [
+     {
+      "fact": "Iḍā, Manu, Bṛhaspati and the All-gods carry on the rite; Earth is asked not to harm; honey is asked in thought, act and speech, speech acceptable to gods and men; the Adhvaryu says the formula as he begins for the chanters",
+      "type": "scripture",
+      "source": "Taittirīya Saṃhitā 3.3.2, Keith's translation: https://www.sacred-texts.com/hin/yv/yv03.htm",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ]
+ },
+ "skip": {
+  "chamakam.a07.m07": "part of the list opened at chamakam.a07.m01",
+  "chamakam.a07.m08": "part of the list opened at chamakam.a07.m01",
+  "chamakam.a07.m09": "part of the list opened at chamakam.a07.m01",
+  "chamakam.a07.m10": "part of the list opened at chamakam.a07.m01",
+  "chamakam.a07.m11": "part of the list opened at chamakam.a07.m01",
+  "chamakam.a07.m12": "part of the list opened at chamakam.a07.m01",
+  "chamakam.a07.m13": "part of the list opened at chamakam.a07.m01",
+  "chamakam.a08.m02": "part of the list opened at chamakam.a08.m01",
+  "chamakam.a08.m03": "part of the list opened at chamakam.a08.m01",
+  "chamakam.a08.m04": "part of the list opened at chamakam.a08.m01",
+  "chamakam.a08.m05": "part of the list opened at chamakam.a08.m01",
+  "chamakam.a08.m06": "part of the list opened at chamakam.a08.m01",
+  "chamakam.a08.m07": "part of the list opened at chamakam.a08.m01",
+  "chamakam.a08.m08": "part of the list opened at chamakam.a08.m01",
+  "chamakam.a08.m09": "part of the list opened at chamakam.a08.m01",
+  "chamakam.a08.m10": "part of the list opened at chamakam.a08.m01",
+  "chamakam.a09.m02": "part of the list opened at chamakam.a09.m01",
+  "chamakam.a09.m03": "part of the list opened at chamakam.a09.m01",
+  "chamakam.a09.m05": "part of the list opened at chamakam.a09.m01",
+  "chamakam.a09.m06": "part of the list opened at chamakam.a09.m01",
+  "chamakam.a09.m07": "part of the list opened at chamakam.a09.m01",
+  "chamakam.a09.m08": "part of the list opened at chamakam.a09.m01",
+  "chamakam.a09.m10": "the closing words “through the sacrifice”, opened at chamakam.a01.m02",
+  "chamakam.a10.m02": "part of the list opened at chamakam.a10.m01",
+  "chamakam.a10.m03": "part of the list opened at chamakam.a10.m01",
+  "chamakam.a10.m04": "part of the list opened at chamakam.a10.m01",
+  "chamakam.a10.m05": "part of the list opened at chamakam.a10.m01",
+  "chamakam.a10.m06": "part of the list opened at chamakam.a10.m01",
+  "chamakam.a10.m07": "part of the list opened at chamakam.a10.m01",
+  "chamakam.a10.m08": "part of the list opened at chamakam.a10.m01",
+  "chamakam.a10.m09": "part of the list opened at chamakam.a10.m01",
+  "chamakam.a10.m11": "part of the run “through the sacrifice” opened at chamakam.a10.m10",
+  "chamakam.a10.m12": "part of the run “through the sacrifice” opened at chamakam.a10.m10",
+  "chamakam.a10.m13": "part of the run “through the sacrifice” opened at chamakam.a10.m10",
+  "chamakam.a10.m14": "part of the run “through the sacrifice” opened at chamakam.a10.m10",
+  "chamakam.a10.m15": "part of the run “through the sacrifice” opened at chamakam.a10.m10",
+  "chamakam.a11.m02": "part of the list opened at chamakam.a11.m01",
+  "chamakam.a11.m03": "part of the list opened at chamakam.a11.m01",
+  "chamakam.a11.m04": "part of the list opened at chamakam.a11.m01",
+  "chamakam.a11.m05": "part of the list opened at chamakam.a11.m01",
+  "chamakam.a11.m06": "part of the list opened at chamakam.a11.m01",
+  "chamakam.a11.m07": "part of the list opened at chamakam.a11.m01",
+  "chamakam.a11.m08": "part of the list opened at chamakam.a11.m01",
+  "chamakam.a11.m10": "part of the even numbers opened at chamakam.a11.m09",
+  "chamakam.a11.m11": "part of the even numbers opened at chamakam.a11.m09",
+  "chamakam.a11.m12": "part of the even numbers opened at chamakam.a11.m09",
+  "chamakam.a11.m13": "part of the even numbers opened at chamakam.a11.m09",
+  "chamakam.a11.m15": "part of the twelve names opened at chamakam.a11.m14",
+  "chamakam.a11.m16": "part of the twelve names opened at chamakam.a11.m14",
+  "chamakam.a11.m17": "part of the twelve names opened at chamakam.a11.m14"
+ },
+ "checked": true,
+ "applied": true
+}

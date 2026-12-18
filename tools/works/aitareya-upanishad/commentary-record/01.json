@@ -1,0 +1,706 @@
+{
+ "notes": {
+  "shanti.1": [
+   {
+    "hi": "हम अक्सर कहते कुछ हैं और मनमें कुछ और होता है। पढ़ाईसे पहले यही दरार भरनेकी प्रार्थना है: वाणी मनपर टिके और मन वाणीपर। फिर दोनोंसे कहा जाता है कि वे वेदको हमतक लायें, और यह भी माँगा जाता है कि सुनी हुई बात छूट न जाय। पर अपनी मेहनत ही काफी नहीं; परमात्मासे भी प्रार्थना है कि वे स्वयं प्रकट हों। फिर साधककी ओरसे वचन है: दिन-रात पढ़ूँगा, सच बोलूँगा। अन्तमें रक्षा केवल अपने लिये नहीं, आचार्यके लिये भी माँगी गयी है, क्योंकि ज्ञान दोनोंके बीच जीता है।",
+    "en": "We often say one thing while the mind holds another. Before the study begins, the prayer asks for that crack to be closed: let speech rest on mind, and mind on speech. The two are then asked to bring the Veda to us, and what we have heard is not to slip away. Our own effort is not enough, so the Lord too is asked to reveal himself. Then comes the student's promise: I will study day and night, I will speak the truth. At the end protection is asked for the teacher too, since knowledge lives between the two of them.",
+    "facts": [
+     {
+      "fact": "The prayer asks that speech and mind be set in each other, that the self-luminous one be revealed, that the two bring the Veda, that what is heard not leave; it promises study day and night and true speech, and asks protection for oneself and the teacher",
+      "type": "scripture",
+      "source": "aitareya-upanishad shanti.1",
+      "check": "corrected",
+      "was": "the commentary said that what is heard stays only when speech and mind are one; the prayer asks for the two things separately"
+     }
+    ]
+   }
+  ],
+  "1.1.1": [
+   {
+    "hi": "दुनिया अनगिनत नामों और रूपोंकी भीड़ दीखती है। उपनिषद् उससे पीछे जाती है, जहाँ न नाम था, न रूप, केवल आत्मा। शंकराचार्य झागका उदाहरण देते हैं: उठनेसे पहले वह बस “पानी” है; उठनेपर उसे “झाग” भी कहते हैं, पर है वह पानी ही। वैसे ही जगत् आज भी आत्मासे अलग कुछ नहीं। रामानुजाचार्यके अनुसार यह आत्मा परमात्मा हैं; जीव और जगत् उनका शरीर हैं, जो सृष्टिसे पहले सूक्ष्म रूपमें उन्हींमें थे। मध्वाचार्य ऐसे वचनोंमें सुनते हैं कि इस जगत्‌से पहले भी ब्रह्म थे, सदा पूर्ण और सदा ज्ञानवान्। सृष्टि किसी धक्केसे नहीं, एक विचारसे शुरू होती है।",
+    "en": "The world looks like a crowd of countless names and shapes. The Upaniṣad goes back behind it, to where there was neither name nor shape, only the Self. Śaṅkara's example is foam: before it rises it is simply “water”; once risen it is called “foam” as well, yet it is still water. So even today the world is nothing apart from the Self. For Rāmānuja this Self is the Supreme Self; souls and matter are his body, and before creation they were in him in a subtle form. Madhva hears in such sentences that Brahman was there before this world, always full and always knowing. Creation begins with a thought, not with a blind push.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: before creation the world, its names and forms not yet unfolded, was spoken of by the one word Self; now by many words and by that one too, as foam is first only “water” and then “water” and “foam”; even now it is the Self alone",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Aitareya 1.1.1 (bhashya/aitareya-upanishad.txt, ## 1.1.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Rāmānuja: the Self that “was this in the beginning” and thought of sending forth the worlds is the highest Self",
+      "type": "commentary",
+      "source": "Rāmānuja's Śrībhāṣya 3.3.16, Thibaut's translation (SBE 48): https://archive.sacred-texts.com/hin/sbe48/sbe48400.htm",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Rāmānuja: Brahman always has all sentient and non-sentient beings for its body; before creation, their names and forms undistinguished, they are in a subtle state and Brahman is called one without a second",
+      "type": "commentary",
+      "source": "Rāmānuja's Śrībhāṣya 1.4.23 and 1.4.27, Thibaut's translation (SBE 48): https://archive.sacred-texts.com/hin/sbe48/sbe48165.htm and https://archive.sacred-texts.com/hin/sbe48/sbe48169.htm",
+      "check": "corrected",
+      "was": "1.4.23 says only that names and forms are undistinguished and matter is subtle; that souls too are in a subtle state in him before creation is said at 1.4.27, now cited"
+     },
+     {
+      "fact": "Madhva: quoting this sentence with Chāndogya's “sad eva”, he takes such sentences to state Brahman's timeless knowledge and fullness, and reads “idam agre” as “before this”",
+      "type": "commentary",
+      "source": "Madhva's bhāṣya on Bṛhadāraṇyaka 1.4.10, “ātmā vā idam eka evāgra āsīt … ityādivat sadātanajñānaṃ pūrṇabhāvaṃ cāha; idam agre asyāgra iti” (bhashya/brihadaranyaka-upanishad.txt, line 3967–3971)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Creation begins with the Self's thought “let me create the worlds”; Śaṅkara: there was no independent, insentient matter beside the Self, as the Sāṃkhyas hold",
+      "type": "commentary",
+      "source": "aitareya-upanishad 1.1.1; Śaṅkara's bhāṣya on Aitareya 1.1.1 (bhashya/aitareya-upanishad.txt, ## 1.1.1)",
+      "check": "corrected",
+      "was": "stated in the commentary with no fact of its own"
+     }
+    ]
+   }
+  ],
+  "1.1.2": [
+   {
+    "hi": "पहले विचार आया, अब रचना होती है। यह पुराने समयका विश्व-चित्र है: स्वर्गके ऊपर जल, बीचमें किरणोंसे भरा आकाश, फिर पृथ्वी, और नीचे फिर जल। पृथ्वीका नाम “मर” है, क्योंकि यहाँ सब मरते हैं। शंकराचार्य पूछते हैं: बढ़ईके पास लकड़ी होती है, आत्माके पास क्या सामान था? उत्तर है: कुछ बाहरसे नहीं लाया गया। जैसे जादूगर बिना किसी सामानके अपनेको ही दूसरे रूपमें दिखा देता है, वैसे ही ईश्वर स्वयं जगत्‌के रूपमें दीखते हैं।",
+    "en": "The thought came first; now the making follows. This is an old picture of the universe: waters above heaven, a middle region full of rays, then the earth, and waters again below. The earth is named Mara because everything here dies. Śaṅkara asks: a carpenter has wood, but what material did the Self have? Nothing was brought from outside, he answers. As a magician with no material shows himself in another form, so the Lord himself appears as the world.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the earth is called mara because beings die on it; the mid-air is marīci from its link with rays",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Aitareya 1.1.2 (bhashya/aitareya-upanishad.txt, ## 1.1.2)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: to the objection that a carpenter has materials and the Self none, he answers that the unmanifest names and forms, one with the Self, are the material; or, better, that the Lord makes himself as the world, as a magician without material makes himself appear as another",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Aitareya 1.1.2 (bhashya/aitareya-upanishad.txt, ## 1.1.2)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.1.3": [
+   {
+    "hi": "घर बन जाय और उसे देखनेवाला कोई न हो, तो वह उजड़ जाता है। शंकराचार्यके अनुसार ईश्वर यही सोचते हैं: रक्षकोंके बिना ये लोक नष्ट हो जायँगे। रक्षक कहाँसे आयें? उसी जलसे। उनके अनुसार जल यहाँ पाँचों तत्त्वोंका नाम है, उन्हींका जिनसे लोक बने थे। जैसे कुम्हार मिट्टीका लोंदा उठाकर गढ़ता है, वैसे ही मनुष्यके आकारकी एक देह गढ़ी गयी। आगे इसीसे देवता निकलेंगे। यानी जगत् और शरीर एक ही मिट्टीके बने हैं।",
+    "en": "A house with no one to look after it falls to ruin. That, says Śaṅkara, is the Lord's thought: without guardians these worlds will perish. Where will guardians come from? From the same waters; by “waters”, he says, all five elements are meant, the very ones of which the worlds were made. As a potter lifts a lump of clay and shapes it, so a body in human form was shaped. The gods will come out of it next. So the world and the body are made of one clay.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the Lord reflects that the worlds, without protectors, would perish",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Aitareya 1.1.3 (bhashya/aitareya-upanishad.txt, ## 1.1.3)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: the waters are the five elements with water foremost, the same from which the worlds were made; he took up the human-shaped form as a potter takes a lump of clay from the earth",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Aitareya 1.1.3 (bhashya/aitareya-upanishad.txt, ## 1.1.3)",
+      "check": "corrected",
+      "was": "the commentary called the body vast, which Śaṅkara does not say here, and gave his sense of “waters” without his name"
+     },
+     {
+      "fact": "The deities arise from this person's body",
+      "type": "scripture",
+      "source": "aitareya-upanishad 1.1.4",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.1.4": [
+   {
+    "hi": "हर बार तीन चीजें एक क्रममें निकलती हैं: पहले शरीरमें जगह, फिर उसकी शक्ति, फिर उस शक्तिका देवता। मुख, वाणी, अग्नि; आँख, दृष्टि, सूर्य; हृदय, मन, चन्द्रमा। भाव यह है कि जो शक्ति बाहर विश्वमें काम कर रही है, वही हमारे भीतर भी है। आँख और सूर्य पराये नहीं, एक ही घरके हैं। शंकराचार्यके अनुसार यहाँ तप शरीरको कष्ट देना नहीं, ईश्वरका विचार और संकल्प है। और जैसे पक्षीका अण्डा भीतरसे फूटता है, वैसे ही यह देह खुलती है। जन्म देनेवाली शक्तिके साथ मृत्यु भी इसी सूचीमें है; जीवनमें दोनों शुरूसे हैं।",
+    "en": "Each time three things come out in order: a place in the body, then its power, then the deity of that power. Mouth, speech, fire; eye, sight, sun; heart, mind, moon. The thought is that the powers at work in the universe outside are at work within us too. The eye and the sun are no strangers; they belong to one family. For Śaṅkara, tapas here is no hardship of the body but the Lord's thought and resolve. And as a bird's egg breaks open, so this body opens. Death stands in the list along with the power to give birth; both are in life from the start.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: in every case the seat, the organ and the deity appear in that order",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Aitareya 1.1.4 (bhashya/aitareya-upanishad.txt, ## 1.1.4)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: the brooding is reflection, resolve, as in the text that his tapas is made of knowledge; the mouth opened as a bird's egg breaks",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Aitareya 1.1.4 (bhashya/aitareya-upanishad.txt, ## 1.1.4)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Death comes from apāna, and the waters from seed, in the same list",
+      "type": "scripture",
+      "source": "aitareya-upanishad 1.1.4",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The same powers that stand outside as deities dwell in the body as its organs: each deity becomes its organ and enters its seat",
+      "type": "scripture",
+      "source": "aitareya-upanishad 1.2.4",
+      "check": "corrected",
+      "was": "stated in the commentary with no fact of its own"
+     }
+    ]
+   }
+  ],
+  "1.2.1": [
+   {
+    "hi": "देवता भी भूखे हैं! रचे जाते ही वे समुद्रमें गिरते हैं। भूख-प्यास उस पुरुषको दी गयी जिससे वे निकले थे; शंकराचार्यके अनुसार इसीसे वह उनमें भी आ गयी। वे इस समुद्रका चित्र खींचते हैं: दुःख इसका पानी है, रोग, बुढ़ापा और मृत्यु इसके मगर; पर इसमें ज्ञानकी नाव भी है और सत्य, दया जैसे गुणोंका पाथेय भी। इससे वे यह भाव लेते हैं कि देवता बन जाना भी दुःखका अन्त नहीं; अन्त केवल आत्माको जाननेसे है। और कोई भी शक्ति अकेली नहीं जी सकती; उसे ठहरनेके लिये शरीर चाहिये और भोगनेके लिये अन्न।",
+    "en": "Even the gods are hungry! As soon as they are made they fall into an ocean. Hunger and thirst were laid on the person from whom they came, and so, says Śaṅkara, they have them too. He paints this ocean: sorrow is its water, and sickness, old age and death are its crocodiles; yet there is a boat on it too, knowledge, stocked with truth, kindness and other virtues. He draws this from it: even to become a god does not end sorrow; only knowing the Self does. And no power can live by itself; it needs a body to stay in and food to enjoy.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the ocean's water is the sorrow born of ignorance, desire and action; its great crocodiles are disease, old age and death; its raft is knowledge, provisioned with truth, uprightness, giving, compassion and the like",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Aitareya 1.2.1 (bhashya/aitareya-upanishad.txt, ## 1.2.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: what is meant is that even the goal of merging in deities such as Agni, the fruit of knowledge joined with works, does not suffice to still the sorrow of saṃsāra; the supreme Brahman, the Self, is to be known",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Aitareya 1.2.1 (bhashya/aitareya-upanishad.txt, ## 1.2.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The deities ask for a dwelling in which, established, they may eat food",
+      "type": "scripture",
+      "source": "aitareya-upanishad 1.2.1",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: it is the first-made person who is joined with hunger and thirst; because he, the cause, has them, the deities, his effects, have them too",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Aitareya 1.2.1 (bhashya/aitareya-upanishad.txt, ## 1.2.1)",
+      "check": "corrected",
+      "was": "stated in the commentary with no fact of its own"
+     }
+    ]
+   }
+  ],
+  "1.2.2": [
+   {
+    "hi": "देवताओंको गाय और घोड़ेमें अपनी पूरी जगह नहीं मिलती। शंकराचार्यके अनुसार ये शरीर भी उसी जलसे गढ़े गये थे, पर इनमें रहकर देवता अपना अन्न ठीकसे नहीं भोग सकते। पशुओंकी निन्दा यहाँ नहीं है। कहानी धीरे-धीरे पूछ रही है: वह कौन-सा शरीर है जिसमें सारी शक्तियाँ खुलकर काम कर सकें?",
+    "en": "The gods do not find full room in cow or horse. These bodies too, says Śaṅkara, were shaped from the same waters, but living in them the gods could not properly enjoy their food. No scorn is meant for animals. The story is asking, step by step, which body will let all the powers work freely.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the cow's form was raised from the same waters and shaped as before; the gods said it was not sufficient for them to dwell in and eat food, and the horse likewise",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Aitareya 1.2.2 (bhashya/aitareya-upanishad.txt, ## 1.2.2)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.2.3": [
+   {
+    "hi": "मनुष्यको देखते ही देवता खुश हो जाते हैं। क्यों? शंकराचार्य कहते हैं कि वे स्वयं उसी मानव-आकारवाले पुरुषसे निकले थे, और अपने मूल स्थानमें सबका मन लगता है। “सुकृत” का अर्थ “अच्छा बना” है, और पुण्य भी; उनके अनुसार मनुष्य सब पुण्य कर्मोंका कारण है, इसलिये यह नाम उसपर ठीक बैठता है। इस तरह पढ़ें तो मनुष्यका बड़प्पन इसमें है कि वह भला कर सकता है।",
+    "en": "At the sight of a human being the gods are delighted. Why? They had themselves come out of that person of human form, says Śaṅkara, and everyone is happy in the place they came from. Sukṛta means “well made”, and also a good deed; the name fits, he says, since the human being is the cause of all good works. Read in this way, human greatness lies in being able to do good.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the gods, seeing the person, their own source, were free of distress; all take delight in their own source",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Aitareya 1.2.3 (bhashya/aitareya-upanishad.txt, ## 1.2.3)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: the person is sukṛta because he is the cause of all meritorious works, or because the Lord made him by himself through his own māyā",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Aitareya 1.2.3 (bhashya/aitareya-upanishad.txt, ## 1.2.3)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Sukṛta: well made; a good or righteous deed, merit",
+      "type": "language",
+      "source": "Monier-Williams 1899, sukṛta (tools/meanings/sanskrit_dict.py look सुकृत)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.2.4": [
+   {
+    "hi": "पहले खण्डमें मुखसे वाणी और वाणीसे अग्नि निकली थी। अब रास्ता उलटा है: अग्नि वाणी बनकर मुखमें लौट आती है। जो भीतरसे बाहर गया, वही बाहरसे भीतर आया। यों हमारा शरीर विश्वसे कटा हुआ टुकड़ा नहीं; बोलनेमें अग्नि है, साँसमें वायु, देखनेमें सूर्य। शंकराचार्य इसे राजाकी आज्ञासे नगरमें प्रवेश करते सेनापतियों जैसा बताते हैं। यानी ये शक्तियाँ शरीरकी मालिक नहीं, किसीकी आज्ञामें काम करनेवाली हैं। मालिक अभी आया नहीं है।",
+    "en": "In the first section speech came from the mouth, and fire from speech. Now the road runs the other way: fire becomes speech and returns to the mouth. What went out from within comes back in from outside. So our body is no piece cut off from the universe; fire is in our speaking, wind in our breath, the sun in our seeing. Śaṅkara likens it to commanders entering a city with the king's leave. These powers, then, are not the body's owners; they work under orders. The owner has not yet come.",
+    "facts": [
+     {
+      "fact": "1.2.4 reverses the order of 1.1.4: there organ then deity came forth, here each deity becomes the organ and enters its seat",
+      "type": "scripture",
+      "source": "aitareya-upanishad 1.1.4 and 1.2.4",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: having received the Lord's permission they entered, as army chiefs and others enter a city; Agni, the deity of speech, became speech and entered the mouth, its own source",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Aitareya 1.2.4 (bhashya/aitareya-upanishad.txt, ## 1.2.4)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The Self enters the body later",
+      "type": "scripture",
+      "source": "aitareya-upanishad 1.3.11–1.3.12",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.2.5": [
+   {
+    "hi": "सबको घर मिल गया, भूख और प्यास बाहर रह गयीं। शंकराचार्य बताते हैं कि भूख कोई अलग प्राणी नहीं, एक अनुभव है; वह किसी चेतनके सहारेके बिना खा नहीं सकती। इसलिये उसे हर देवताके हिस्सेमें साझा मिला। पुराने यज्ञमें आहुति जिस देवताको दी जाती थी, उसीमें भूख-प्यासका भाग भी माना गया। शंकराचार्य यहाँ शरीरके भीतर बैठे देवता भी गिनते हैं, यानी हमारी इन्द्रियाँ। तो भूख केवल पेटकी नहीं: आँख देखना चाहती है, कान सुनना।",
+    "en": "Everyone has been given a home; hunger and thirst are left outside. Hunger is not a separate being, Śaṅkara explains, but something felt; it cannot eat without some conscious being to rest on. So it was given a share with every god. In the old sacrifice, whichever deity received the oblation, hunger and thirst were held to have their part in it. Śaṅkara counts here the gods seated within the body too, that is, our senses. So hunger is not of the stomach alone: the eye longs to see, the ear to hear.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: hunger and thirst, being states, cannot eat without resting on a conscious being; they are given a share in the deities, both within the body and in the world",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Aitareya 1.2.5 (bhashya/aitareya-upanishad.txt, ## 1.2.5)",
+      "check": "corrected",
+      "was": "the commentary drew from this, without a source, that feeding one sense does not end wanting; it now says only that the share is in the deities within the body too"
+     },
+     {
+      "fact": "Śaṅkara: so even now, when an oblation of cooked rice or rice cake is taken for any deity, hunger and thirst share in it",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Aitareya 1.2.5 (bhashya/aitareya-upanishad.txt, ## 1.2.5)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.3.1": [
+   {
+    "hi": "घर मिला, भूख भी मिली; अब अन्न चाहिये। शंकराचार्यके अनुसार ईश्वर देखते हैं कि भूख-प्यासके साथ रचे गये ये लोकपाल अन्नके बिना टिक नहीं सकते। जिसने भूख दी, वही अन्नका विचार भी करता है। शंकराचार्य इसमें ईश्वरकी स्वतन्त्रता भी देखते हैं: देना या रोकना, दोनों उनके हाथमें हैं।",
+    "en": "They have a home, and they have hunger; now they need food. The guardians were made with hunger and thirst, says Śaṅkara, and the Lord sees that they cannot last without food. He who gave the hunger also thinks of the food. Śaṅkara sees the Lord's freedom here as well: to give or to withhold is in his hands.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: they have been joined with hunger and thirst, so they cannot subsist without food; as lords in the world are free to favour or restrain their own, so is the great Lord towards all",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Aitareya 1.3.1 (bhashya/aitareya-upanishad.txt, ## 1.3.1)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.3.2": [
+   {
+    "hi": "लोक जलसे बने, शरीर जलसे बना, और अब अन्न भी उसी जलसे। खानेवाला और खाया जानेवाला, दोनोंकी जड़ एक है। शंकराचार्यके अनुसार यह “मूर्ति” ठोस रूप है, चलनेवाला भी और न चलनेवाला भी। अन्न यानी केवल दाना नहीं, हर वह ठोस वस्तु जो किसीके जीवनको थामती है।",
+    "en": "The worlds were made from the waters, the body was made from the waters, and now food comes from the same waters. The one who eats and what is eaten have one root. The “form”, says Śaṅkara, is something solid, both what moves and what does not. Food, then, is more than grain; it is every solid thing that holds up some life.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: from those same waters, as the material, came a solid form able to support, consisting of the moving and the unmoving; that is food",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Aitareya 1.3.2 (bhashya/aitareya-upanishad.txt, ## 1.3.2)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The person too was drawn from the waters, and the worlds, says Śaṅkara, were made from those same waters (the five elements)",
+      "type": "scripture",
+      "source": "aitareya-upanishad 1.1.3; Śaṅkara's bhāṣya on Aitareya 1.1.3 (bhashya/aitareya-upanishad.txt, ## 1.1.3)",
+      "check": "corrected",
+      "was": "the source bore out only the body; that the worlds too came from the waters is Śaṅkara on 1.1.3"
+     }
+    ]
+   }
+  ],
+  "1.3.3": [
+   {
+    "hi": "अन्न भाग रहा है! शंकराचार्य कहते हैं: जैसे चूहा बिल्लीको देखकर सोचे “यह मेरी मौत है”, वैसे ही। यहाँसे सात मन्त्रोंतक एक ही खेल चलता है: पहला देहधारी पुरुष वाणी, प्राण, दृष्टि, श्रोत्र, त्वचा, मन और जननेन्द्रियसे अन्न पकड़ना चाहता है और हर बार चूक जाता है। हर बार उपनिषद् मुस्कराकर कहती है: ऐसा हो जाता तो बोलने, सूँघने, देखने या सोचनेसे ही पेट भर जाता। शंकराचार्यके अनुसार आज “अन्न” कहनेसे किसीका पेट नहीं भरता, इसीसे हम जानते हैं कि पहला भी ऐसे नहीं पकड़ सका। बात सीधी है: नाम लेना, देखना और सोचना वस्तुको पाना नहीं है। हर शक्तिकी अपनी हद है।",
+    "en": "The food is running away! It is like a mouse, says Śaṅkara, that sees a cat and thinks, “here is my death”. From here one game goes on for seven verses: the first embodied person tries to catch food with speech, breath, sight, hearing, skin, mind and the organ of generation, and each time he misses. Each time the Upaniṣad says with a smile: had it worked, we should be full just by talking, smelling, looking or thinking. Nobody today is filled by saying “food”, says Śaṅkara, and from that we know the first one could not catch it so. The point is plain: to name a thing, to see it or to think of it is not to have it. Every power has its limit.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: food ran off as a mouse in the presence of a cat, thinking “the eater is my death”",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Aitareya 1.3.3 (bhashya/aitareya-upanishad.txt, ## 1.3.3)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: if the first embodied one had caught food by speech, all people, being his effects, would be satisfied just by naming it; this is not so, hence he too could not; the following verses are alike",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Aitareya 1.3.3 (bhashya/aitareya-upanishad.txt, ## 1.3.3)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "1.3.3–1.3.9 try speech, breath, sight, hearing, skin, mind and the organ of generation in turn, each failing",
+      "type": "scripture",
+      "source": "aitareya-upanishad 1.3.3–1.3.9",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.3.10": [
+   {
+    "hi": "जो काम वाणी, आँख और मन न कर सके, वह एक साँस कर देती है। शंकराचार्यके अनुसार मुखके छेदसे भीतर जानेवाली वायुने अन्नको पकड़ा और खा लिया। तभी वायु और अन्न एक-दूसरेसे बँधे हैं: वायु अन्नको भीतर लाती है और अन्नके सहारे ही टिकती है। जीवन ऊँची बातोंसे नहीं, इस चुपचाप चलनेवाली क्रियासे चल रहा है, जिसपर हमारा ध्यान भी नहीं जाता। पर यह भी सेवक है; अगले मन्त्रमें मालिक पूछेगा कि मैं कौन हूँ।",
+    "en": "What speech, eye and mind could not do, a breath does. The air that goes in through the opening of the mouth, says Śaṅkara, caught the food and ate it. So air and food are tied together: the air brings food in, and lasts only by food. Life is carried on less by our grand words than by this quiet working, which we hardly notice. Yet this too is a servant; in the next verse the master will ask who he is.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: after failing with the other organs he caught the food with the apāna air through the opening of the mouth, and ate it; this air is the catcher of food and is known to live by food",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Aitareya 1.3.10 (bhashya/aitareya-upanishad.txt, ## 1.3.10)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "In the next verse the Self asks “who am I?”",
+      "type": "scripture",
+      "source": "aitareya-upanishad 1.3.11",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.3.11": [
+   {
+    "hi": "अब कहानीका असली मोड़ है। शरीर तैयार है, देवता बैठ चुके हैं, अन्न मिल गया; सब चल रहा है। तब प्रश्न उठता है: बोलना वाणीने किया, देखना आँखने, सोचना मनने, तो मैं कौन हूँ? शंकराचार्य नगरका उदाहरण देते हैं: राजा ही न हो तो प्रजाकी भेंट और स्तुति किसके लिये? खम्भे और दीवारें मिलकर घर बनाते हैं, पर अपने लिये नहीं, रहनेवालेके लिये। वैसे ही यह जुड़ा हुआ शरीर किसी और चेतनके लिये है, और वही इन सब कामोंको जानता है। दो रास्ते हैं: पैरोंका अगला भाग और सिर। प्रवेशका विचार इसीलिये है कि घरमें उसका स्वामी आये।",
+    "en": "Here the story truly turns. The body is ready, the gods are seated, food has been found; everything is running. Then the question rises: if speech does the speaking, the eye the seeing and the mind the thinking, who am I? Śaṅkara takes the case of a city: with no king there, for whom are the people's tribute and praise? Pillars and walls together make a house, but for the one who lives in it, not for themselves. So this body, put together of parts, is for another who is conscious, and he knows all these doings. There are two ways in: the front of the feet, and the head. He thinks of entering so that the house may have its master.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: like the citizens' offerings and praise, which would be meaningless with no lord of the city, the workings of speech and the rest are for another; he must be there as their overseer, witness and enjoyer",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Aitareya 1.3.11 (bhashya/aitareya-upanishad.txt, ## 1.3.11)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: as pillars and walls joined in a mansion serve one who is not a part of them, so the combined organs serve the one who knows their doings",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Aitareya 1.3.11 (bhashya/aitareya-upanishad.txt, ## 1.3.11)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: the two ways of entry are the fore part of the feet and the crown of the head",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Aitareya 1.3.11 (bhashya/aitareya-upanishad.txt, ## 1.3.11)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.3.12": [
+   {
+    "hi": "आत्मा सेवकोंके दरवाजेसे नहीं आता। शंकराचार्यके अनुसार आँख-कान जैसे द्वार सेवकोंके हैं, और पैरोंकी ओरसे प्राण आया था; सिरकी चोटीका द्वार केवल परमेश्वरका है। इसका नाम आनन्दसे जुड़ा है, क्योंकि इसी मार्गसे जाकर मनुष्य ब्रह्ममें आनन्द पाता है; छान्दोग्य भी सिरकी ओर जानेवाली एक नाड़ीसे अमरताकी बात कहती है। श्रीअरविन्द इस मन्त्रको वहाँ याद करते हैं जहाँ वे बताते हैं कि हमारे भीतरकी मनरूप सत्ता शरीरमें कैसे आती है: पुरुष देह बनाता है, फिर जड़ पदार्थमें द्वार खोलकर उसमें प्रवेश करता है। पर भीतर आकर स्वामी सो जाता है! शंकराचार्य कहते हैं कि वह अज्ञानकी लम्बी, गहरी नींदमें है और दुःखके हथौड़ोंसे भी नहीं जागता। इसीलिये जागना भी यहाँ स्वप्न गिना गया।",
+    "en": "The Self does not come in by the servants' door. Doors such as the eye and ear are for servants, says Śaṅkara, and prāṇa had come in by way of the feet; the door at the crown belongs to the supreme Lord alone. Its name speaks of joy because one who goes out by it rejoices in Brahman; the Chāndogya too tells of a channel towards the crown that leads to immortality. Sri Aurobindo recalls this verse where he speaks of how the being of mind in us comes into a body: the Puruṣa shapes the body, then opens a door in matter and goes in. But once inside, the master falls asleep! He lies in the long, deep sleep of ignorance, says Śaṅkara, and even the hammer-blows of sorrow do not wake him. That is why waking too is counted here as a dream.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: he does not enter by the feet, the way of his servant prāṇa; the ear and other doors are the common ways of servants, but this door is the supreme Lord's alone; it is nāndana because going by it one rejoices in the supreme Brahman",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Aitareya 1.3.12 (bhashya/aitareya-upanishad.txt, ## 1.3.12)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: dwelling in these places in turn, long and deeply asleep through ignorance, he does not wake even under the hammer-blows of sorrow; waking too is a dream, for want of waking to one's true Self",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Aitareya 1.3.12 (bhashya/aitareya-upanishad.txt, ## 1.3.12)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "One channel of the heart goes to the crown of the head; going up by it one reaches immortality",
+      "type": "scripture",
+      "source": "chandogya-upanishad 8.6.6",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Sri Aurobindo: we may picture the mental being forming the body and entering it, as the Puruṣa in the Aitareya is said to form the body and then enter by breaking open a door in Matter",
+      "type": "commentary",
+      "source": "Sri Aurobindo, Kena and Other Upanishads (CWSA 18), Kena commentary, chapter VI, “The Necessity of Supermind”, p. 36: https://sriaurobindoashram.org/sriaurobindo/downloadpdf.php?id=33",
+      "check": "corrected",
+      "was": "given as his reading of this verse; he only recalls the Aitareya as an image of the mental being entering the body, and the footnote does not speak of the door"
+     }
+    ]
+   }
+  ],
+  "1.3.13": [
+   {
+    "hi": "जो सोया था, वह यहाँ जागता है। शरीरमें जन्म लेकर वह चारों ओर देखता है और पाता है कि अपनेसे अलग कहनेको कुछ है ही नहीं। शंकराचार्यके अनुसार यह अपने-आप नहीं होता: कोई दयालु आचार्य उसके कानके पास वेदान्तका बड़ा नगाड़ा बजाता है, तब वह जागकर देखता है कि शरीरमें रहनेवाला यह आत्मा ही ब्रह्म है, आकाशकी तरह सब जगह भरा हुआ। “मैंने इसे देख लिया!” यह किसी दूरकी वस्तुका समाचार नहीं। उनके अनुसार देखनेवालेने अपना ही स्वरूप पहचाना है। ग्यारहवें मन्त्रका प्रश्न “मैं कौन हूँ?” यहाँ उत्तर पाता है।",
+    "en": "The one who slept wakes here. Born in a body, he looks all around and finds nothing apart from himself to speak of. It does not happen by itself, says Śaṅkara: a compassionate teacher beats the great drum of Vedānta close to his ear, and he wakes to see that this Self dwelling in the body is Brahman, filling everything like space. “I have seen this!” is not news of some far-off thing. The one who sees, as Śaṅkara reads it, has recognised his own nature. The question of the eleventh verse, “who am I?”, finds its answer here.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: when a most compassionate teacher beat at his ear the great drum of Vedānta, whose sound wakes Self-knowledge, he saw this person, the Self lying in the body, as Brahman, all-filling like space: “I have seen Brahman, the nature of my own Self”",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Aitareya 1.3.13 (bhashya/aitareya-upanishad.txt, ## 1.3.13)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The question “who am I?” was asked when he thought of entering",
+      "type": "scripture",
+      "source": "aitareya-upanishad 1.3.11",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.3.14": [
+   {
+    "hi": "एक छोटी-सी शब्द-क्रीड़ा पूरे अध्यायको समेट लेती है। जिसने “इदम्”, यानी इसे, सामने देखा, वह इदन्द्र है; लोग उसे थोड़ा छिपाकर इन्द्र कहते हैं। क्यों छिपाना? शंकराचार्यके अनुसार यह आदर है: जो सबसे पूज्य हैं, उनका सीधा नाम लेते हुए ब्रह्मज्ञानी भी झिझकते हैं। बृहदारण्यकमें भी यही बात आती है, जहाँ इन्धको इन्द्र कहा गया है। भाव यह भी है कि पुराने नाम केवल नाम नहीं, उनके भीतर अर्थ रखा है; उसे वही पाता है जो रुककर देखे।",
+    "en": "A small play on words gathers up the whole chapter. He who saw idam, “this”, directly is Idandra; people veil the name a little and say Indra. Why veil it? For Śaṅkara it is reverence: even those who know Brahman hold back from speaking the plain name of the one most worthy of worship. The Bṛhadāraṇyaka says the same of Indha, who is called Indra. There is a hint here too that old names are more than labels; a meaning is kept inside them, for whoever stops to look.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: because he saw Brahman directly as “this”, the supreme Self is Idandra; knowers of Brahman call him Indra indirectly, out of fear of using the direct name of the most worshipful",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Aitareya 1.3.14 (bhashya/aitareya-upanishad.txt, ## 1.3.14)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The person in the right eye is Indha, whom they call Indra indirectly, for the gods are fond of the indirect",
+      "type": "scripture",
+      "source": "brihadaranyaka-upanishad 4.2.2",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "2.1.1": [
+   {
+    "hi": "पहला अध्याय बताता था कि आत्मा शरीरमें कैसे आया; अब उस आने-जानेकी कड़ी दिखायी जाती है। कहानी माताके गर्भसे पहले ही शुरू हो जाती है: पिताके भीतर, बीजके रूपमें। वहाँसे माताके भीतर पहुँचना ही पहला जन्म है। शंकराचार्यके अनुसार जन्म लेनेवाला यह वही जीव है जो कर्मका फल भोगकर चन्द्रलोकसे लौटता है, वर्षासे अन्नमें आता है और अन्नसे पुरुषमें। वीर्य सारे शरीरका सार माना गया है, इसलिये पिता अपनेमें अपनेको ही धारण करता है। गर्भाधानको यहाँ बिना संकोचके, जीवनकी एक बड़ी घटनाकी तरह कहा गया है।",
+    "en": "The first chapter told how the Self came into the body; now the chain of this coming and going is shown. The story begins even before the mother's womb: within the father, as a seed. To pass from there into the mother is the first birth. The one being born, for Śaṅkara, is the soul that has used up the fruit of its works, returns from the world of the moon, comes by rain into food, and by food into a man. Seed was held to be the essence of the whole body, and so the father carries his own self in himself. Begetting is spoken of here without embarrassment, as one of life's great events.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the soul, having done rites, goes to the moon, and when its works are spent comes by rain to this world, becomes food and is offered in the man",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Aitareya 2.1.1 (bhashya/aitareya-upanishad.txt, ## 2.1.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The way back from the moon through space, air, cloud and rain into plants and food, and so to a new birth",
+      "type": "scripture",
+      "source": "chandogya-upanishad 5.10.5–5.10.6",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: the seed is the essence of all the limbs and, being the man's own self, he bears himself in himself; its passing into the woman is the first birth",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Aitareya 2.1.1 (bhashya/aitareya-upanishad.txt, ## 2.1.1)",
+      "check": "corrected",
+      "was": "the commentary said that birth begins within the father; the verse and Śaṅkara call the passing into the woman the first birth"
+     }
+    ]
+   }
+  ],
+  "2.1.2": [
+   {
+    "hi": "जो बाहरसे आया, वह माताके लिये पराया नहीं रहता; उसके अपने अंग जैसा हो जाता है। शंकराचार्य कहते हैं कि इसीसे वह फोड़ेकी तरह दुःख नहीं देता। और माता केवल ढोती नहीं, पालती है: उनके अनुसार वह गर्भके लिये हानिकारक भोजन आदि छोड़ती है और हितकारी लेती है। एक जीव दूसरेको अपना मानकर जगह दे, गर्भ इसका सबसे सीधा उदाहरण है।",
+    "en": "What came from outside does not stay a stranger to the mother; it becomes like a limb of her own. That is why, says Śaṅkara, it does not hurt her as a boil would. Nor does she merely carry it; she nourishes it, giving up food and other things that would harm it and taking what helps. When one life makes room for another as its own, the womb is the plainest example.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the embryo becomes not separate from the woman, like her own limb, and so does not hurt her as a boil does",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Aitareya 2.1.2 (bhashya/aitareya-upanishad.txt, ## 2.1.2)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: knowing that her husband's self has entered her, she protects it, avoiding food and the like that harm the embryo and using what suits it",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Aitareya 2.1.2 (bhashya/aitareya-upanishad.txt, ## 2.1.2)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "2.1.3": [
+   {
+    "hi": "जो पालती है, उसे भी पाला जाय। शंकराचार्यके अनुसार यह पतिका कर्तव्य है, और वे इसका कारण देते हैं: संसारमें कोई सम्बन्ध एक-दूसरेका उपकार किये बिना नहीं टिकता। माताके गर्भसे बाहर आना दूसरा जन्म है। फिर पिता बालकके संस्कार करता है और उसमें अपनेको ही पालता है। इसी तरह पीढ़ियाँ जुड़ती हैं और लोक बने रहते हैं। शंकराचार्य एक बात साफ कर देते हैं: सन्तानसे संसार चलता है, मोक्ष नहीं मिलता।",
+    "en": "She who nourishes must herself be nourished. This, says Śaṅkara, is for the husband to do, and he gives the reason: no bond in the world holds without each helping the other. To come out of the mother's womb is the second birth. The father then performs the child's rites, and in the child he tends his own self. So the generations are joined and the worlds go on. Śaṅkara makes one thing clear: children keep the world going, they do not bring liberation.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: she is to be nourished by her husband, for in the world no relation of anyone with anyone is possible without help given and returned",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Aitareya 2.1.3 (bhashya/aitareya-upanishad.txt, ## 2.1.3)",
+      "check": "corrected",
+      "was": "the commentary said that the Upaniṣad names the husband; it is Śaṅkara who supplies him"
+     },
+     {
+      "fact": "Śaṅkara: the father tends the newborn with the birth rite and so on, and thereby himself, for the father's self is born as the son",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Aitareya 2.1.3 (bhashya/aitareya-upanishad.txt, ## 2.1.3)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: the begetting of children is for the unbroken continuance of the worlds, not for liberation; the coming forth from the mother is the second birth",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Aitareya 2.1.3 (bhashya/aitareya-upanishad.txt, ## 2.1.3)",
+      "check": "corrected",
+      "was": "the commentary added, without a source, that each has its own worth, and left out the second birth"
+     }
+    ]
+   }
+  ],
+  "2.1.4": [
+   {
+    "hi": "बेटा पिताका काम सँभालता है, और पिता हल्का होकर जाता है। बृहदारण्यकमें इस सौंपनेकी एक विधि भी है: जाते समय पिता अपना वेद, यज्ञ और लोक पुत्रको सौंपता है। पर जाना अन्त नहीं। शंकराचार्य घासके कीड़ेकी उपमा देते हैं, जो अगला तिनका पकड़कर ही पिछला छोड़ता है; वैसे ही जीव कर्मसे मिला नया शरीर लेता है। तीसरा जन्म पिताका है, फिर भी इसी गिनतीमें है, क्योंकि पिता और पुत्र यहाँ एक ही आत्मा माने गये हैं। पहिया फिर घूम गया। इससे निकला कैसे जाय, यह अगला मन्त्र कहता है।",
+    "en": "The son takes up the father's work, and the father leaves with a lighter load. The Bṛhadāraṇyaka has a rite for this handing over: as he departs, the father entrusts his Veda, his sacrifice and his world to the son. But leaving is not the end. Śaṅkara recalls the leech on the grass, which lets go of one blade only as it takes hold of the next; so the soul takes the new body its deeds have earned. The third birth is the father's, yet it is counted in the same row, since father and son are here held to be one self. The wheel has turned again. How to get out of it, the next verse tells.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the son is put in the father's place to do what the father had to do, as in the Vājasaneyaka's rite of handing over",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Aitareya 2.1.4 (bhashya/aitareya-upanishad.txt, ## 2.1.4)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "In the rite of handing over, the dying father says to his son: you are the Veda, the sacrifice, the world",
+      "type": "scripture",
+      "source": "brihadaranyaka-upanishad 1.5.17",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: leaving the body he takes another, earned by his works, like the grass-leech; the father's rebirth is counted as the third because father and son are meant as one self",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Aitareya 2.1.4 (bhashya/aitareya-upanishad.txt, ## 2.1.4)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The leech at the end of a blade of grass takes hold of another before drawing itself over",
+      "type": "scripture",
+      "source": "brihadaranyaka-upanishad 4.4.3",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "2.1.5": [
+   {
+    "hi": "तीन जन्मोंका चक्कर सुनाकर उपनिषद् एक ऐसे ऋषिको सामने लाती है जो उससे निकल गये, और वह भी जन्म लेनेसे पहले। वामदेव माताके गर्भमें ही जान गये कि देवता, यानी वाणी और अग्नि आदि, भी जन्म लेनेवाले हैं। शंकराचार्यके अनुसार यह अनेक जन्मोंकी साधनाके पकनेसे हुआ; और आत्मज्ञानके बलसे वे ऐसे निकले जैसे बाज जालको चीरकर निकलता है। सायणाचार्यके अनुसार जबतक उन्होंने शरीर और आत्माका भेद नहीं जाना, तबतक वे जन्म लेते रहे; जानते ही बन्धन छूट गये। मुक्ति उम्र या अवस्थाकी बात नहीं। शंकराचार्य कहते हैं: जिस किसी दशामें आत्माको जाना, उसी क्षण बन्धन गया।",
+    "en": "After the round of three births the Upaniṣad brings forward a seer who got out of it, and before he was even born. Still in the womb, Vāmadeva knew that the gods too, speech, fire and the rest, are things that are born. For Śaṅkara this was the ripening of practice through many lives; by the strength of Self-knowledge he broke out as a hawk tears through a net. Sāyaṇa says that he was born again and again until he knew the soul as different from the body; with that knowledge his bonds were gone. Freedom is not a matter of age or condition. In whatever state one comes to know the Self, says Śaṅkara, in that very moment the bonds fall.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: everyone is caught in the round of birth and death through these three births; but when one somehow knows the Self, in whatever state, at that very time one is freed from all bonds",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Aitareya 2.1.5 (bhashya/aitareya-upanishad.txt, ## 2.1.5)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: Vāmadeva knew the births of the gods, speech, fire and the rest, through the ripening of practice in many earlier lives; he came out by the power of Self-knowledge like a hawk breaking a net",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Aitareya 2.1.5 (bhashya/aitareya-upanishad.txt, ## 2.1.5)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Sāyaṇa: until he knew the difference of body and soul he was subject to repeated births; with divine knowledge he quickly left his bonds, as a hawk its nest",
+      "type": "commentary",
+      "source": "Sāyaṇa on Ṛgveda 4.27.1, as given in Wilson's translation: https://www.wisdomlib.org/hinduism/book/rig-veda-english-translation/d/doc832543.html",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "2.1.6": [
+   {
+    "hi": "ऊपर उठना यहाँ क्या है? शंकराचार्यके अनुसार कहीं दूर जाना नहीं: नीचेकी दशा, यानी संसार, से निकलकर सबका आत्मा हो जाना। शरीरको बार-बार बनानेवाला बीज अज्ञान था; ज्ञानने उसे मिटा दिया, इसलिये अगला शरीर नहीं बना। और “सब कामनाओंको पाकर” का अर्थ वे यों करते हैं: आत्माको जानते ही उनकी सब इच्छाएँ जीते-जी पूरी हो चुकी थीं। जिसे अपनेमें सब मिल गया, उसे मरनेके बाद कुछ पानेकी बाट नहीं रहती।",
+    "en": "What is this rising up? For Śaṅkara it is no journey to a far place; it is leaving the low state, worldly existence, and becoming the Self of all. Ignorance was the seed that kept making bodies; knowledge destroyed it, and so no further body was made. “Having attained all desires” he explains in this way: by knowing the Self, all his desires were already fulfilled while he lived. One who has found everything in himself has nothing left to wait for after death.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: he rose out of the low state of saṃsāra, having become the supreme Self and the Self of all; the chain of bodies broke because ignorance, the seed of bodies, was destroyed by knowledge",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Aitareya 2.1.6 (bhashya/aitareya-upanishad.txt, ## 2.1.6)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: having attained all desires means that through Self-knowledge, his desires already fulfilled, he attained them all while living",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Aitareya 2.1.6 (bhashya/aitareya-upanishad.txt, ## 2.1.6)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "3.1.1": [
+   {
+    "hi": "वामदेव जिसे जानकर अमर हुए, वह आत्मा है कौन-सा? अब साधक आपसमें यही पूछते हैं। “दोनोंमेंसे” इसलिये कि शंकराचार्यके अनुसार शरीरमें दो प्रवेश कर चुके हैं: प्राण पैरोंकी ओरसे, और ब्रह्म सिरके द्वारसे। एक वह साधन है जिससे देखा-सुना जाता है; दूसरा वह जो देखता-सुनता है। वे पहचानका सूत्र देते हैं: अलग-अलग इन्द्रियोंसे जाने हुएको जो याद करके जोड़ता है, वह इन्द्रियोंसे अलग एक ही जाननेवाला है। इसलिये उनके अनुसार जिसके द्वारा देखा जाता है, वह औजार है; वह आत्मा नहीं हो सकता।",
+    "en": "Vāmadeva became immortal by knowing the Self; but which is it? The seekers now ask one another. They say “which of the two” because, for Śaṅkara, two have entered the body: prāṇa by way of the feet, and Brahman by the door in the head. One is the instrument through which things are seen and heard; the other is the one who sees and hears. He gives a clue: whoever remembers and joins together what the different senses brought is one knower, other than the senses. So for him that through which we see is a tool; it cannot be the Self.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: seekers question one another about the Self by knowing which Vāmadeva became immortal; they recall that two entered the body from opposite sides, prāṇa by the feet and Brahman by the head",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Aitareya 3.1.1, in Swami Gambhirananda's English translation (bhashya/aitareya-upanishad.txt, ## 3.1.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: one is the instrument, varied in form, by which one perceives; the other is the one perceiver, inferred from the memory that links what different senses perceived; that by which one perceives cannot be the Self",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Aitareya 3.1.1, in Swami Gambhirananda's English translation (bhashya/aitareya-upanishad.txt, ## 3.1.1)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "3.1.2": [
+   {
+    "hi": "हम मनकी हर लहरको अलग नाम देते हैं: समझ, याद, धीरज, दुःख, चाह। यह लम्बी सूची एक ही वाक्यमें सिमट जाती है: सब प्रज्ञानके नाम हैं। जैसे एक ही प्रकाश रंग-बिरंगे काँचोंसे अलग-अलग दीखे। शंकराचार्यके अनुसार हृदय और मन एक ही भीतरी साधन हैं; वही आँख बनकर देखता है और कान बनकर सुनता है। उसकी ये सारी चालें साक्षी आत्माकी झलक देती हैं, इसलिये नाम उसीके हुए, पर सीधे नहीं, इस मनके सहारे। इसमें केवल ऊँचे भाव नहीं, पीड़ा और कामना भी गिनी गयी हैं: कोई अनुभव चेतनासे बाहर नहीं।",
+    "en": "We give every wave of the mind its own name: understanding, memory, patience, pain, desire. The long list folds into one sentence: all are names of consciousness. It is as if one light looked different through panes of many colours. Heart and mind, for Śaṅkara, are one inner instrument; as the eye it sees, as the ear it hears. All its movements let us glimpse the Self that witnesses them, and so the names are its own, though only by way of this mind and not directly. The list holds pain and longing beside the nobler states: no experience stands outside consciousness.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the heart and the mind are one inner organ, which as the eye sees colour, as the ear hears, and so on, for the perceiver to perceive all",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Aitareya 3.1.2, in Swami Gambhirananda's English translation (bhashya/aitareya-upanishad.txt, ## 3.1.2)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: these functions are means for perceiving the witness, pure Consciousness, and so are its names indirectly, through its limiting adjuncts, not naturally and directly",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Aitareya 3.1.2, in Swami Gambhirananda's English translation (bhashya/aitareya-upanishad.txt, ## 3.1.2)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The list includes distress of mind, desire and longing",
+      "type": "scripture",
+      "source": "aitareya-upanishad 3.1.2",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "3.1.3": [
+   {
+    "hi": "“मैं कौन हूँ?” से चली खोज यहाँ अपने शिखरपर है। देवतासे कीड़ेतक, घोड़ेसे पेड़तक, पाँचों तत्त्वोंतक, उपनिषद् सबको गिनती है और कहती है: इन सबका नेत्र एक ही चेतना है। शंकराचार्य इसमें यह अर्थ भी देखते हैं कि उसीसे सब अस्तित्व पाते और चलते हैं, उसीपर टिके हैं। उनके अनुसार वही शुद्ध चेतना, जिसका कोई गुण या भेद नहीं, अलग-अलग शरीरोंके कारण ब्रह्मासे तिनकेतक अनेक नाम पाती है। रामानुजाचार्य ब्रह्मको ज्ञान कहनेवाले वचनोंको ऐसे पढ़ते हैं: ज्ञान ब्रह्मका स्वरूप है, पर कोरा ज्ञान नहीं; ज्ञान किसी जाननेवालेका ही होता है। दोनोंके लिये जगत्‌की जड़में कोई अन्धी वस्तु नहीं।",
+    "en": "The search that set out with “who am I?” reaches its height here. From gods to crawling things, from horses to trees and the five elements, the Upaniṣad counts everything and says: one consciousness is the eye of them all. Śaṅkara hears in this, too, that from it all have their being and their movement, and on it they rest. The same pure consciousness, he says, without quality or division, receives many names through many bodies, from Brahmā down to a clump of grass. Rāmānuja reads the texts that call Brahman knowledge in this way: knowledge is Brahman's very nature, yet not bare knowledge, for knowledge belongs to one who knows. For both, nothing blind lies at the root of the world.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: prajñānetra means that consciousness gives all things their being or impels them, or that it is their eye; all rest on it in creation, continuance and dissolution",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Aitareya 3.1.3, in Swami Gambhirananda's English translation (bhashya/aitareya-upanishad.txt, ## 3.1.3)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: freed of all distinctions it is one without a second, beyond word and thought; through differing bodies, from Brahmā to a clump of grass, it takes their names and forms",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Aitareya 3.1.3, in Swami Gambhirananda's English translation (bhashya/aitareya-upanishad.txt, ## 3.1.3)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Rāmānuja: texts that speak of Brahman as knowledge declare knowledge to be its essential nature, but not that mere knowledge is the ultimate reality, for knowledge is the nature of a knowing subject only",
+      "type": "commentary",
+      "source": "Rāmānuja's Śrībhāṣya 1.1.1, the section on scriptural texts and a Brahman devoid of difference, Thibaut's translation (SBE 48): https://archive.sacred-texts.com/hin/sbe48/sbe48026.htm",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The question “who am I?” was asked at the entry into the body",
+      "type": "scripture",
+      "source": "aitareya-upanishad 1.3.11",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "3.1.4": [
+   {
+    "hi": "दूसरे अध्यायका अन्तिम वचन यहाँ लगभग वैसा ही लौटता है, पर अब इतना नया है: “इस प्रज्ञास्वरूप आत्माके द्वारा”। वामदेव कैसे अमर हुए, यह अब साफ हो गया। शंकराचार्य कहते हैं कि “वे” वामदेव हों या कोई और जाननेवाला; मार्ग सबके लिये वही है। उपनिषद् आत्मासे शुरू हुई थी, जब और कुछ न था; और आत्मामें ही पूरी होती है।",
+    "en": "The last words of the second chapter return here almost unchanged, but with something new: “by this conscious Self”. How Vāmadeva became immortal is now clear. “He”, says Śaṅkara, may be Vāmadeva or anyone else who knows; the way is the same for all. The Upaniṣad began with the Self, when there was nothing else, and in the Self it ends.",
+    "facts": [
+     {
+      "fact": "3.1.4 repeats 2.1.6, adding “by this conscious Self”",
+      "type": "scripture",
+      "source": "aitareya-upanishad 2.1.6 and 3.1.4",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: “he” is Vāmadeva or someone else who knew Brahman so; by that same conscious Self the knowers of old became immortal, and so does this one",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Aitareya 3.1.4, in Swami Gambhirananda's English translation (bhashya/aitareya-upanishad.txt, ## 3.1.4)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The Upaniṣad opens with the Self alone in the beginning",
+      "type": "scripture",
+      "source": "aitareya-upanishad 1.1.1",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ]
+ },
+ "skip": {
+  "1.3.4": "part of the seven attempts to seize food opened at 1.3.3",
+  "1.3.5": "part of the seven attempts to seize food opened at 1.3.3",
+  "1.3.6": "part of the seven attempts to seize food opened at 1.3.3",
+  "1.3.7": "part of the seven attempts to seize food opened at 1.3.3",
+  "1.3.8": "part of the seven attempts to seize food opened at 1.3.3",
+  "1.3.9": "part of the seven attempts to seize food opened at 1.3.3"
+ },
+ "checked": true,
+ "applied": true
+}

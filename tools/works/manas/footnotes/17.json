@@ -14,13 +14,13 @@
       "fact": "The sun of Śrī Rāma's glory ends the night of ignorance; the owls of sin hide and the lilies of desire and anger close",
       "type": "commentary",
       "source": "manas uttar.31.cau2 (Gita Press)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The kumuda is a lily that blooms with the moon",
       "type": "scripture",
       "source": "manas uttar.51.cau3",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -34,13 +34,13 @@
       "fact": "The cakora is fabled to live on moonbeams",
       "type": "tradition",
       "source": "Monier-Williams, cakora; manas aranya.12.do12",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "These are the binding karma, guṇas, time and nature",
       "type": "commentary",
       "source": "manas uttar.31.cau3 (Gita Press)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -54,13 +54,13 @@
       "fact": "Cakravāka couples are supposed to be separated and to mourn at night",
       "type": "tradition",
       "source": "Monier-Williams, cakravāka",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The Mānas uses the belief: the cakravāka grieves at night and pines without the sun",
       "type": "scripture",
       "source": "manas kishkindha.17.cau2; ayodhya.86.do86",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -74,13 +74,13 @@
       "fact": "The two lists, in the verses just before",
       "type": "scripture",
       "source": "manas uttar.31.cau2-uttar.31.cau4",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The last-named grow and the first-named perish",
       "type": "commentary",
       "source": "manas uttar.31.do31 (Gita Press)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -107,28 +107,7 @@
   ],
   "uttar.35.cau2": [
    {
-    "hi": "कालेय नामके दैत्य समुद्रमें छिपकर रातको मुनियोंको मार डालते थे। देवताओंके कहनेपर घड़ेसे जन्मे अगस्त्यजीने पूरा समुद्र पी लिया, और दैत्य मारे गये। वैसे ही श्रीरामजी भवसागरको सुखा देते हैं।",
-    "en": "Demons called the Kāleyas hid in the ocean and killed sages by night. At the gods' request the pot-born Agastya drank up the whole ocean, and the demons were slain. In the same way Śrī Rāma dries up the ocean of worldly existence.",
-    "facts": [
-     {
-      "fact": "The Kāleyas hid in the ocean and came out at night to kill sages",
-      "type": "scripture",
-      "source": "mahabharata 3.102.1-3.103.9",
-      "check": null
-     },
-     {
-      "fact": "At the gods' request Agastya drank the ocean dry and the gods slew the demons",
-      "type": "scripture",
-      "source": "mahabharata 3.104.19-3.105.12",
-      "check": null
-     },
-     {
-      "fact": "The Mānas itself recalls the pot-born sage drying up the ocean",
-      "type": "scripture",
-      "source": "manas bal.256.cau4",
-      "check": null
-     }
-    ]
+    "key": "agastya-ocean"
    }
   ],
   "uttar.35.cau4": [
@@ -138,26 +117,27 @@
   ],
   "uttar.39.cau1": [
    {
-    "hi": "कपिला भूरे रंगकी सीधी और दूध देनेवाली गाय है। हरहाई वह गाय है जो कहीं टिकती नहीं, भागती फिरती है। उसके साथ रहकर सीधी गाय भी बिगड़ जाती है; बुरी संगति अच्छेको भी बिगाड़ देती है।",
-    "en": "A kapilā is a tawny cow, gentle and good in milk. A harahāī is a cow that never stays in one place but keeps running off. In her company even the gentle cow goes bad; bad company spoils even the good.",
+    "hi": "कपिला भूरे रंगकी गाय है, सीधी और दूध देनेवाली। हरहाई वह बिगड़ी हुई गाय है जो एक जगह टिकती नहीं, इधर-उधर भागती फिरती है।",
+    "en": "A kapilā is a tawny cow, gentle and good in milk. A harahāī is an unruly one that will not stay in one place but keeps straying.",
     "facts": [
      {
-      "fact": "kapilā is a brown or tawny cow",
+      "fact": "kapilā is a brown cow",
       "type": "language",
       "source": "Monier-Williams, kapilā",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "The kapilā is gentle and gives milk; the bad cow ruins her by her company",
+      "fact": "The kapilā is gentle and gives milk; the other cow ruins her by her company",
       "type": "commentary",
       "source": "manas uttar.39.cau1 (Gita Press)",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "harhāī is restlessness, being unsettled",
+      "fact": "harhāī is restlessness, not staying in one place; harhā is an ox that is mischievous or strays",
       "type": "language",
-      "source": "Platts, harhāī",
-      "check": null
+      "source": "Rekhta Dictionary, harhaa and harhaa.ii (rekhtadictionary.com/meaning-of-harhaa)",
+      "check": "corrected",
+      "was": "cited Platts, which could not be opened; the note also repeated the meaning"
      }
     ]
    }
@@ -171,33 +151,34 @@
       "fact": "They rob others by lying in their dealings, or boast falsely of what they took, gave and ate: they lie in everything",
       "type": "commentary",
       "source": "manas uttar.39.cau4 (Gita Press)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "uttar.40.do40": [
    {
-    "hi": "चार युग बारी-बारीसे आते हैं: सत्ययुग, त्रेता, द्वापर और कलियुग। हर युगमें धर्म एक-एक चौथाई घटता है; कलियुगमें एक चौथाई ही बचता है। श्रीरामजी यह त्रेतामें कह रहे हैं, इसलिये कलियुग आगेकी बात है।",
-    "en": "The four ages come in turn: Kṛta, Tretā, Dvāpara and Kali. In each, dharma loses a quarter, until in the Kali age only a quarter is left. Śrī Rāma is speaking in the Tretā age, so for him the Kali age is still to come.",
+    "hi": "चार युग बारी-बारीसे आते हैं: सत्ययुग, त्रेता, द्वापर और कलियुग। पहलेके बाद हर युगमें धर्मका एक चौथाई घटता जाता है; कलियुगमें एक चौथाई ही बचता है। श्रीरामजी यह त्रेतामें कह रहे हैं, इसलिये कलियुग आगेकी बात है।",
+    "en": "The four ages come in turn: Kṛta, Tretā, Dvāpara and Kali. In each after the first, dharma loses a quarter, until in the Kali age only a quarter is left. Śrī Rāma is speaking in the Tretā age, so for him the Kali age is still to come.",
     "facts": [
      {
       "fact": "The four ages are Satya (Kṛta), Tretā, Dvāpara and Kali",
       "type": "scripture",
       "source": "bhagavata-purana 3.11.18",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Dharma stands on four feet in the first age and loses one in each age after",
       "type": "scripture",
       "source": "bhagavata-purana 3.11.21; 12.3.18-12.3.24",
-      "check": null
+      "check": "corrected",
+      "was": "the note had dharma losing a quarter in every age, the first too"
      },
      {
       "fact": "The Lord takes human form in the Tretā age",
       "type": "scripture",
       "source": "manas kishkindha.28.cau4",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -211,33 +192,34 @@
       "fact": "By offering all deeds to the Lord one is freed from the bonds of action with their good and evil fruits",
       "type": "scripture",
       "source": "bhagavad-gita 9.27-9.28",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Those who enjoy heaven return to birth when their merit is spent",
       "type": "scripture",
       "source": "bhagavad-gita 9.21",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "uttar.41.do41": [
    {
-    "hi": "संत-असंतके लक्षण भले-बुरेकी पहचानके लिये हैं, दूसरोंके गुण-दोष गिननेके लिये नहीं। भागवत (११.१९.४५) भी कहता है: गुण-दोषपर नजर जाना ही दोष है, और न जाना ही गुण।",
-    "en": "The marks of saints and the wicked are given so that we may tell good from bad, not so that we may count the merits and faults of others. The Bhāgavata (11.19.45) says the same: to look at merits and faults is the fault, and not to look at them is the merit.",
+    "hi": "संत-असंतके लक्षण इसलिये बताये गये कि भलेको अपनाया और बुरेको छोड़ा जा सके। पर मन गुण-दोष देखनेमें ही न अटका रहे। भागवत (११.१९.४५) भी कहता है: गुण-दोषपर नजर जाना ही दोष है, और न जाना ही गुण।",
+    "en": "The marks of saints and the wicked were given so that good may be taken up and bad left. But the mind should not stay caught in looking at merits and faults. The Bhāgavata (11.19.45) says the same: to look at them is the fault, and not to look is the merit.",
     "facts": [
      {
       "fact": "To look at merits and faults is itself a fault; to be free of both is merit",
       "type": "scripture",
       "source": "bhagavata-purana 11.19.45",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Saints and the wicked are described because good and bad must be known to be taken up or left",
       "type": "scripture",
       "source": "manas bal.6.cau1",
-      "check": null
+      "check": "corrected",
+      "was": "the note said the marks are not for counting the faults of others, which neither source says"
      }
     ]
    }
@@ -251,13 +233,19 @@
       "fact": "The gods praise human birth in Bhārata, fit for serving the Lord, and long for it",
       "type": "scripture",
       "source": "bhagavata-purana 5.19.21",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "In heaven excess of pleasures takes away the memory of the Lord's feet",
       "type": "scripture",
       "source": "bhagavata-purana 5.19.22",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "Even a short life in Bhārata is better than the long life of the higher worlds, for there a mortal can give all his deeds to the Lord and reach him",
+      "type": "scripture",
+      "source": "bhagavata-purana 5.19.23",
+      "check": "confirmed"
      }
     ]
    }
@@ -271,43 +259,38 @@
       "fact": "Having enjoyed heaven they return to the world of mortals when their merit is spent",
       "type": "scripture",
       "source": "bhagavad-gita 9.21",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "uttar.44.cau2": [
    {
-    "hi": "मानते हैं कि पारसमणि छूते ही लोहेको सोना बना देती है। घुँघची लाल-काले रंगका एक मामूली बीज है। मनुष्यजन्म पारस है और विषय-भोग घुँघची, जो देखनेमें ही सुन्दर है।",
-    "en": "The philosopher's stone is believed to turn iron to gold at a touch. The guñjā is a common red and black seed. Human birth is the stone; the pleasures of the senses are the seed, pretty only to look at.",
+    "hi": "मानते हैं कि पारसमणि छूते ही लोहेको सोना बना देती है। घुँघची लाल-काले रंगका एक मामूली बीज है। मनुष्यजन्म पारस है, और विषय-भोग घुँघची।",
+    "en": "The philosopher's stone is believed to turn iron to gold at a touch. The guñjā is a common red and black seed. Human birth is the stone; the pleasures of the senses are the seed.",
     "facts": [
      {
       "fact": "Iron becomes fair (gold) at the touch of the pāras stone",
       "type": "scripture",
       "source": "manas bal.3.cau5",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "guñjā is the red and black berry of Abrus precatorius, used as a small weight",
       "type": "language",
       "source": "Monier-Williams, guñjā",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The image is of those who gain a human body and give their minds to the senses",
       "type": "scripture",
       "source": "manas uttar.44.cau1",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
    {
     "key": "four-origins"
-   }
-  ],
-  "uttar.44.cau3": [
-   {
-    "key": "kala-karma"
    }
   ],
   "uttar.44.do44": [
@@ -317,26 +300,27 @@
   ],
   "uttar.45.do45": [
    {
-    "hi": "श्रीरामजीने सेतुके पास शिवलिंगकी स्थापना करके कहा था कि शिवजीके समान मुझे कोई प्रिय नहीं, और शिवजीसे द्रोह करनेवाला मेरा भक्त नहीं हो सकता (लंकाकाण्ड, दोहा २)। इसीलिये उनकी भक्ति शिवजीके भजनसे मिलती है।",
-    "en": "When Śrī Rāma set up a Śivaliṅga beside the bridge he said that no one is as dear to him as Śiva, and that one who bears Śiva ill will cannot be his devotee (Laṅkākāṇḍa, dohā 2). That is why devotion to him comes through the worship of Śiva.",
+    "hi": "श्रीरामजीने सेतुके पास शिवलिंगकी स्थापना करके कहा था कि शिवजीके समान मुझे कोई प्रिय नहीं, और शिवजीसे द्रोह करनेवाला मुझे सपनेमें भी नहीं पाता (लंकाकाण्ड, दोहा २)। इसीलिये उनकी भक्ति शिवजीके भजनसे मिलती है।",
+    "en": "When Śrī Rāma set up a Śivaliṅga beside the bridge he said that no one is as dear to him as Śiva, and that one who bears Śiva ill will does not reach him even in a dream (Laṅkākāṇḍa, dohā 2). That is why devotion to him comes through the worship of Śiva.",
     "facts": [
      {
       "fact": "Śrī Rāma sets up and worships a Śivaliṅga and says no one is as dear to him as Śiva",
       "type": "scripture",
       "source": "manas lanka.2.cau2-lanka.2.cau3",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "One hostile to Śiva who calls himself Śrī Rāma's devotee does not attain him",
       "type": "scripture",
       "source": "manas lanka.2.cau4",
-      "check": null
+      "check": "corrected",
+      "was": "the note said such a one cannot be his devotee; the verse says he does not attain him"
      },
      {
       "fact": "To those who serve Rāmeśvara, Śiva gives devotion to Śrī Rāma",
       "type": "scripture",
       "source": "manas lanka.3.cau2",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -350,39 +334,40 @@
       "fact": "anārambha is not acting from desire for the fruit, aniketa is having no sense of mine in one's home",
       "type": "commentary",
       "source": "manas uttar.46.cau3 (Gita Press)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The Gītā gives the same marks of a devotee",
       "type": "scripture",
       "source": "bhagavad-gita 12.16; 12.19",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śrī Rāma is speaking to the assembled citizens, who then go to their own homes",
       "type": "scripture",
       "source": "manas uttar.43.cau1; uttar.47.cau4",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "uttar.48.cau3": [
    {
-    "hi": "पुरोहितका गुजारा यजमानके दानसे चलता है। भागवत (६.७.३५–३६)में विश्वरूप देवताओंसे कहते हैं कि इस कामसे ब्राह्मणका तेज घटता है, इसलिये धर्मात्मा इसकी निन्दा करते हैं।",
-    "en": "A family priest lives on the gifts of those he serves. In the Bhāgavata (6.7.35–36) Viśvarūpa tells the gods that this work lessens a Brahmin's spiritual power, and so the righteous condemn it.",
+    "hi": "भागवत (६.७.३५–३६)में विश्वरूप देवताओंसे कहते हैं कि पुरोहितीसे ब्राह्मणका तेज घटता है, इसलिये धर्मात्मा इसकी निन्दा करते हैं। इससे तो खेत-बाजारमें गिरे दाने चुनकर जीना अच्छा है।",
+    "en": "In the Bhāgavata (6.7.35–36) Viśvarūpa tells the gods that a priest's work lessens a Brahmin's spiritual power, and so the righteous condemn it. It is better to live on grain gleaned from field and market.",
     "facts": [
      {
       "fact": "Viśvarūpa says priesthood is condemned by the righteous as it wears away spiritual power",
       "type": "scripture",
       "source": "bhagavata-purana 6.7.35",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "He would rather live on gleaned grain than take up priesthood for a living",
       "type": "scripture",
       "source": "bhagavata-purana 6.7.36",
-      "check": null
+      "check": "corrected",
+      "was": "the note also said that a priest lives on gifts, with no source; removed"
      }
     ]
    }
@@ -396,39 +381,45 @@
       "fact": "Vasiṣṭha is one of Brahmā's ten sons",
       "type": "scripture",
       "source": "bhagavata-purana 3.12.21-3.12.24",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The office was that of priest to the solar line",
       "type": "commentary",
       "source": "manas uttar.48.cau4 (Gita Press)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "uttar.49.cau3": [
    {
-    "hi": "मैलसे मैल धोना यानी कर्मसे ही कर्मका दोष मिटाना। भागवत (६.१.११) कहता है कि प्रायश्चित्तके कर्मसे पाप जड़से नहीं जाता, क्योंकि मनकी वासना बनी रहती है। उसे प्रेम-भक्ति ही धोती है।",
-    "en": "Washing dirt with dirt means trying to remove the stain of deeds by more deeds. The Bhāgavata (6.1.11) says that acts of atonement do not take sin out by the root, for the craving in the mind remains. Loving devotion is what washes that away.",
+    "hi": "मैलसे मैल धोना यानी कर्मसे ही कर्मका दोष मिटाना। भागवत (६.१.११) कहता है कि प्रायश्चित्तके कर्मसे पाप जड़से नहीं जाता, क्योंकि मनकी वासना बनी रहती है। मनका यह मैल प्रेम-भक्ति ही धोती है।",
+    "en": "Washing dirt with dirt means trying to remove the stain of deeds by more deeds. The Bhāgavata (6.1.11) says that acts of atonement do not take sin out by the root, for the craving in the mind remains. Only loving devotion washes this dirt from the mind.",
     "facts": [
      {
       "fact": "Action does not finally destroy action, since the sinful craving remains while ignorance remains",
       "type": "scripture",
       "source": "bhagavata-purana 6.1.11",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Mud does not clean muddy water",
       "type": "scripture",
       "source": "bhagavata-purana 1.8.52",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Only the water of loving devotion removes the dirt within",
       "type": "scripture",
       "source": "manas uttar.49.cau3",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "Devotees burn up all their sins by devotion alone; austerity and the like do not purify so well",
+      "type": "scripture",
+      "source": "bhagavata-purana 6.1.15-6.1.16",
+      "check": "confirmed"
      }
     ]
    }
@@ -452,20 +443,15 @@
       "fact": "Kākabhuśuṇḍi calls himself the lowest of birds and impure in every way",
       "type": "scripture",
       "source": "manas uttar.123.cau4",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Pārvatī asks how a crow gained so rare a devotion",
       "type": "scripture",
       "source": "manas uttar.54.cau4",
-      "check": null
+      "check": "confirmed"
      }
     ]
-   }
-  ],
-  "uttar.55.cau3": [
-   {
-    "key": "garuda-serpents"
    }
   ],
   "uttar.56.cau2": [
@@ -487,13 +473,13 @@
       "fact": "A thousand rounds of the four ages are one day of Brahmā, called a kalpa",
       "type": "scripture",
       "source": "bhagavata-purana 12.4.2",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "At its end the three worlds are dissolved",
       "type": "scripture",
       "source": "bhagavata-purana 12.4.3",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -507,19 +493,19 @@
       "fact": "Meghanāda's arrows become serpents and Śrī Rāma is bound by the nāgapāśa",
       "type": "scripture",
       "source": "manas lanka.73.cau5-lanka.73.cau6",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "He let himself be bound to grace the battle",
       "type": "scripture",
       "source": "manas lanka.73.cau7",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Nārada sends Garuḍa, who eats all the serpents of māyā",
       "type": "scripture",
       "source": "manas lanka.74.cau5-lanka.74.do74क",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -533,13 +519,19 @@
       "fact": "Satī doubts that Brahman could become a man and search for his wife like one without knowledge",
       "type": "scripture",
       "source": "manas bal.50.cau3-bal.51.cau2",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "She takes Sītā's form to test him and is shown his glory",
       "type": "scripture",
       "source": "manas bal.52.do52-bal.55.cau4",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "Pārvatī was Satī, daughter of Dakṣa, in her former birth",
+      "type": "scripture",
+      "source": "manas uttar.56.cau1",
+      "check": "confirmed"
      }
     ]
    }
@@ -558,45 +550,45 @@
       "fact": "Kadrū, mother of the serpents, made Vinatā her slave by a trick over a wager",
       "type": "scripture",
       "source": "mahabharata 1.23.3; 1.54.7",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The serpents asked for the nectar as the price of freedom, and Garuḍa brought it",
       "type": "scripture",
       "source": "mahabharata 1.27.14-1.27.16; 1.34.19-1.34.20",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Indra gave Garuḍa the boon that serpents be his food",
       "type": "scripture",
       "source": "mahabharata 1.34.13-1.34.16",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Garuḍa is Śrī Hari's mount",
       "type": "scripture",
       "source": "manas uttar.78.cau2",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "uttar.62.do62ख": [
    {
-    "hi": "भागवतमें शिवजी भगवान्‌का मोहिनीरूप देखकर अपनी सुध भूल गये (८.१२)। ब्रह्माजीने श्रीकृष्णके बछड़े और ग्वालबाल छिपा दिये, पर उन्हें ज्यों-के-त्यों वहीं देखकर खुद चकरा गये (१०.१३)।",
-    "en": "In the Bhāgavata, Śiva forgot himself on seeing the Lord's form as Mohinī (8.12). Brahmā hid Kṛṣṇa's calves and cowherd boys, but on seeing them all still there he was himself bewildered (10.13).",
+    "hi": "भागवतमें शिवजी भगवान्‌का मोहिनीरूप देखकर अपनी सुध भूल गये (८.१२)। ब्रह्माजीने श्रीकृष्णके बछड़े और ग्वालबाल छिपा दिये, पर श्रीकृष्ण खुद उन सबके रूप बन गये, और यह देखकर ब्रह्माजी ही चकरा गये (१०.१३)।",
+    "en": "In the Bhāgavata, Śiva forgot himself on seeing the Lord's form as Mohinī (8.12). Brahmā hid Kṛṣṇa's calves and cowherd boys, but Kṛṣṇa himself became every one of them, and it was Brahmā who was left bewildered (10.13).",
     "facts": [
      {
       "fact": "Śiva, seeing Mohinī, loses himself, and later says even he is deluded by this māyā",
       "type": "scripture",
       "source": "bhagavata-purana 8.12.22-8.12.43",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Brahmā hides the calves and boys; Kṛṣṇa becomes them all, and Brahmā is himself deluded",
       "type": "scripture",
       "source": "bhagavata-purana 10.13.15-10.13.44",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -615,27 +607,34 @@
       "fact": "Viśvāmitra, whose sacrifices the demons spoil, goes to Ayodhyā to bring the two brothers",
       "type": "scripture",
       "source": "manas bal.206.cau1-bal.206.do206",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "uttar.65.cau1": [
    {
-    "hi": "राजा दशरथ कैकेयीको दो वर देनेका वचन दे चुके थे। राजतिलकसे ठीक पहले कैकेयीने माँग लिया कि भरतको राज्य मिले और श्रीरामजी चौदह वर्ष वनमें रहें (अयोध्याकाण्ड, दोहा २९)।",
-    "en": "King Daśaratha had given Kaikeyī his word on two boons. Just before the consecration she claimed them: the kingdom for Bharata, and fourteen years in the forest for Śrī Rāma (Ayodhyākāṇḍa, dohā 29).",
+    "hi": "राजा दशरथ कैकेयीको दो वर देनेका वचन दे चुके थे। राजतिलकसे एक दिन पहले कैकेयीने माँग लिया कि भरतको राज्य मिले और श्रीरामजी चौदह वर्ष वनमें रहें (अयोध्याकाण्ड, दोहा २९)।",
+    "en": "King Daśaratha had given Kaikeyī his word on two boons. On the eve of the consecration she claimed them: the kingdom for Bharata, and fourteen years in the forest for Śrī Rāma (Ayodhyākāṇḍa, dohā 29).",
     "facts": [
      {
       "fact": "Kaikeyī asks two boons: Bharata's consecration and Śrī Rāma's fourteen years in the forest",
       "type": "scripture",
       "source": "manas ayodhya.29.cau1-ayodhya.29.cau2",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The king had promised her two boons and gives his word",
       "type": "scripture",
       "source": "manas ayodhya.27.cau4-ayodhya.28.cau3",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "The consecration was to be the next day",
+      "type": "scripture",
+      "source": "manas ayodhya.11.cau2; ayodhya.19.cau3",
+      "check": "corrected",
+      "was": "the note said 'just before', with no source"
      }
     ]
    }
@@ -649,13 +648,13 @@
       "fact": "Sumantra, with the chariot, takes leave of Śrī Rāma and turns back alone",
       "type": "scripture",
       "source": "manas ayodhya.99.cau4-ayodhya.99.do99",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The king hears him and dies calling Rāma's name",
       "type": "scripture",
       "source": "manas ayodhya.153.cau3; ayodhya.155.do155",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -674,45 +673,52 @@
       "fact": "Śrī Rāma meets the demon Virādha on the way and kills him",
       "type": "scripture",
       "source": "manas aranya.7.cau3",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śarabhaṅga waits for Śrī Rāma, then burns his body with the fire of yoga",
       "type": "scripture",
       "source": "manas aranya.8.cau1-aranya.9.cau1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Sutīkṣṇa, Agastya's disciple, runs to meet him, singing and dancing in love",
       "type": "scripture",
       "source": "manas aranya.10.cau1-aranya.10.cau6",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "uttar.66.cau1": [
    {
-    "hi": "वाल्मीकिरामायणमें यह राजा दण्डका राज्य था, जो शुक्राचार्यके शापसे भस्म होकर वन बन गया। अगस्त्यजीके कहनेपर श्रीरामजीने वहाँ रहकर उसे शापसे छुड़ाया। गिद्ध जटायु हैं, जिनसे वहीं मित्रता हुई (अरण्यकाण्ड, दोहा १३)।",
-    "en": "In Vālmīki's Rāmāyaṇa this was the kingdom of King Daṇḍa, burnt to ashes by Śukra's curse and turned into forest. At Agastya's word Śrī Rāma lived there and freed it from the curse. The vulture is Jaṭāyu, who became his friend there (Araṇyakāṇḍa, dohā 13).",
+    "hi": "दण्डकवन एक मुनिके शापसे उजड़ा हुआ था: वाल्मीकिरामायणमें शुक्राचार्यके, गीताप्रेसकी टीकामें गौतमके। अगस्त्यजीके कहनेपर श्रीरामजी वहाँ रहे और वन फिर सुहावना हो गया। गिद्ध जटायु हैं, जिनसे वहीं मित्रता हुई (अरण्यकाण्ड, दोहा १३–१४)।",
+    "en": "The Daṇḍaka forest lay waste under a sage's curse: Śukra's in Vālmīki's Rāmāyaṇa, Gautama's in the Gita Press commentary. At Agastya's word Śrī Rāma lived there, and it grew lovely again. The vulture is Jaṭāyu, who became his friend there (Araṇyakāṇḍa, dohās 13–14).",
     "facts": [
      {
-      "fact": "By Śukra's curse King Daṇḍa's realm was burnt to ashes, and the place is called Daṇḍakāraṇya",
+      "fact": "By Śukra's curse King Daṇḍa's realm was destroyed, and the place is called Daṇḍakāraṇya",
       "type": "scripture",
-      "source": "valmiki-ramayana uttara.81.19",
-      "check": null
+      "source": "valmiki-ramayana uttara.81.8-uttara.81.19",
+      "check": "confirmed"
      },
      {
-      "fact": "Agastya asks Śrī Rāma to hallow the Daṇḍaka forest and take away the sage's curse",
+      "fact": "Agastya asks Śrī Rāma to hallow the Daṇḍaka forest and take away the great sage's curse; Gita Press names the sage as Gautama",
+      "type": "commentary",
+      "source": "manas aranya.13.cau8-aranya.13.cau9 (Gita Press)",
+      "check": "corrected",
+      "was": "the note gave only Śukra's curse"
+     },
+     {
+      "fact": "From the time Śrī Rāma lived there the sages were happy and the hills, woods, rivers and lakes grew lovely",
       "type": "scripture",
-      "source": "manas aranya.13.cau8-aranya.13.cau9",
-      "check": null
+      "source": "manas aranya.14.cau1",
+      "check": "confirmed"
      },
      {
       "fact": "Śrī Rāma meets Jaṭāyu there and their love grows",
       "type": "scripture",
       "source": "manas aranya.13.do13",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -729,32 +735,32 @@
   ],
   "uttar.66.cau4": [
    {
-    "hi": "गिद्ध जटायुने सीताजीको बचानेमें प्राण दिये, इसलिये श्रीरामजीने अपने हाथसे उनका क्रिया-कर्म किया। कबन्ध शापसे राक्षस बना हुआ गन्धर्व था। शबरी वनमें रहनेवाली भक्त थीं, जो प्रभुके दर्शन करके परमपदको गयीं (अरण्यकाण्ड, दोहा ३१–३६)।",
-    "en": "The vulture Jaṭāyu gave his life trying to save Sītā, so Śrī Rāma performed his last rites with his own hands. Kabandha was a gandharva turned demon by a curse. Śabarī was a devotee living in the forest, who saw the Lord and reached the supreme state (Araṇyakāṇḍa, dohās 31–36).",
+    "hi": "गिद्ध जटायुने सीताजीको बचानेमें प्राण दिये, इसलिये श्रीरामजीने अपने हाथसे उनका क्रिया-कर्म किया। कबन्ध शापसे राक्षस बना हुआ गन्धर्व था। शबरी वनमें रहनेवाली भक्त थीं, जो प्रभुके दर्शन करके परमपदको गयीं (अरण्यकाण्ड, दोहा २९–३६)।",
+    "en": "The vulture Jaṭāyu gave his life trying to save Sītā, so Śrī Rāma performed his last rites with his own hands. Kabandha was a gandharva turned demon by a curse. Śabarī was a devotee living in the forest, who saw the Lord and reached the supreme state (Araṇyakāṇḍa, dohās 29–36).",
     "facts": [
      {
       "fact": "Jaṭāyu, struck down by Rāvaṇa who was carrying off Sītā, dies before Śrī Rāma",
       "type": "scripture",
       "source": "manas aranya.29.cau5-aranya.31.cau5",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śrī Rāma performs his rites with his own hands",
       "type": "scripture",
       "source": "manas aranya.32.do32",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Kabandha, a gandharva cursed by Durvāsā, is slain and regains his state",
       "type": "scripture",
       "source": "manas aranya.33.cau3-aranya.34.cau2",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śabarī sees the Lord and merges in his feet, never to return",
       "type": "scripture",
       "source": "manas aranya.34.cau3-aranya.36.cha1",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -768,13 +774,19 @@
       "fact": "Śrī Rāma says Sugrīva, having gained his kingdom, has forgotten him, and speaks of killing him",
       "type": "scripture",
       "source": "manas kishkindha.18.cau2-kishkindha.18.cau3",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Lakṣmaṇa comes with bow strung and Sugrīva is afraid",
       "type": "scripture",
       "source": "manas kishkindha.19.cau4-kishkindha.20.cau1",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "Sugrīva had promised to help in every way to bring Sītā back",
+      "type": "scripture",
+      "source": "manas kishkindha.5.cau4",
+      "check": "confirmed"
      }
     ]
    }
@@ -788,19 +800,19 @@
       "fact": "Thirsty, they enter a cavern and find a woman ascetic, who gives them water and fruit",
       "type": "scripture",
       "source": "manas kishkindha.24.cau2-kishkindha.25.cau2",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "They close their eyes and find themselves on the ocean shore",
       "type": "scripture",
       "source": "manas kishkindha.25.cau3",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Sampāti, Jaṭāyu's elder brother, tells them Sītā is in Laṅkā",
       "type": "scripture",
       "source": "manas kishkindha.28.cau1-kishkindha.28.cau6",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -814,13 +826,13 @@
       "fact": "Three days pass and the ocean does not heed the request",
       "type": "scripture",
       "source": "manas sundar.57.do57",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śrī Rāma fits the arrow of fire; the Ocean comes as a Brahmin with a dish of gems",
       "type": "scripture",
       "source": "manas sundar.58.cau1-sundar.59.cau1",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -834,19 +846,19 @@
       "fact": "Sannipāta is the illness that comes when wind, bile and phlegm join",
       "type": "scripture",
       "source": "manas uttar.121.cau15-uttar.121.cau16; Monier-Williams, saṃnipāta",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "One in sannipāta talks wildly",
       "type": "scripture",
       "source": "manas lanka.33.cau3; shiva-purana 2.1.14.70",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The guṇas meant are rajas, tamas and the rest",
       "type": "commentary",
       "source": "manas uttar.71.cau1 (Gita Press)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -860,39 +872,45 @@
       "fact": "The phrase means: I say this as a vow",
       "type": "commentary",
       "source": "manas uttar.71.do71ख (Gita Press)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Aṅgada makes a pledge and plants his foot in Rāvaṇa's court",
       "type": "scripture",
       "source": "manas lanka.34.cau4-lanka.34.cau5",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "uttar.73.do73ख": [
    {
-    "hi": "निर्गुणके कोई काम या लीला नहीं, इसलिये उसपर शंका नहीं उठती। पर भगवान् जब मनुष्य बनकर रोते, बँधते और दुःखी दीखते हैं, तब मन उन्हें साधारण मनुष्य समझ बैठता है। गरुड़जीका भ्रम यही था।",
-    "en": "The attributeless does no deeds, so no doubt arises about it. But when the Lord becomes a man and is seen weeping, bound and in distress, the mind takes him for an ordinary man. This was Garuḍa's error.",
+    "hi": "निर्गुणका न रूप है, न लीला, इसलिये उसपर ऐसी शंका नहीं उठती। पर भगवान् जब मनुष्य बनकर रोते, बँधते और दुःखी दीखते हैं, तब मन उन्हें साधारण मनुष्य समझ बैठता है। गरुड़जीका भ्रम यही था।",
+    "en": "The attributeless has neither form nor play, so no such doubt arises about it. But when the Lord becomes a man and is seen weeping, bound and in distress, the mind takes him for an ordinary man. This was Garuḍa's error.",
     "facts": [
      {
       "fact": "The nirguṇa is easily grasped, but the many deeds of the saguṇa Lord confuse even sages",
       "type": "commentary",
       "source": "manas uttar.73.do73ख (Gita Press)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Garuḍa doubted on seeing the Lord bound and acting like a man",
       "type": "scripture",
       "source": "manas uttar.68.so68ख; uttar.69.cau1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The deeds of the saguṇa Śrī Rāma cannot be settled by reasoning",
       "type": "scripture",
       "source": "manas lanka.74.cau1",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "The nirguṇa is formless, unseen and unborn; it becomes saguṇa through the love of devotees",
+      "type": "scripture",
+      "source": "manas bal.116.cau1",
+      "check": "confirmed"
      }
     ]
    }
@@ -906,13 +924,19 @@
       "fact": "The four are the thunderbolt, goad, banner and lotus, on the soles",
       "type": "commentary",
       "source": "manas uttar.76.cau4 (Gita Press)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The infant Śrī Rāma's feet bear the thunderbolt, banner and goad",
       "type": "scripture",
       "source": "manas bal.199.cau2",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "The gopīs know the Lord's footprints by the banner, lotus, thunderbolt and goad in them",
+      "type": "scripture",
+      "source": "bhagavata-purana 10.30.24-10.30.25",
+      "check": "confirmed"
      }
     ]
    }
@@ -926,13 +950,13 @@
       "fact": "Māyā is of two kinds: avidyā, by which the soul falls into the well of the world, and vidyā, which makes the world, prompted by the Lord",
       "type": "scripture",
       "source": "manas aranya.15.cau2-aranya.15.cau3",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The māyā sent by the Lord did not hurt Kākabhuśuṇḍi",
       "type": "scripture",
       "source": "manas uttar.78.cau1",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -946,27 +970,27 @@
       "fact": "Śarabhaṅga did not merge in the Lord because he had asked for bheda-bhakti",
       "type": "scripture",
       "source": "manas aranya.9.cau1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Daśaratha set his heart on bheda-bhakti and so did not take liberation; such devotees do not want it",
       "type": "scripture",
       "source": "manas lanka.112.cau3-lanka.112.cau4",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "uttar.79.do79ख": [
    {
-    "hi": "पुराणोंमें ब्रह्माण्ड एक अण्डे-जैसा है, जिसपर एकके ऊपर एक सात परतें हैं: जल, आग, हवा, आकाश, फिर अहंकार, महत्तत्त्व और मूल प्रकृति। इन्हें पार करना यानी सृष्टिसे ही बाहर चले जाना; प्रभुका हाथ वहाँ भी था।",
-    "en": "In the Purāṇas the universe is like an egg wrapped in seven layers, one over another: water, fire, air, space, the ego-principle, the great principle (mahat) and primal nature. To pierce them is to go beyond creation itself, and even there was the Lord's arm.",
+    "hi": "पुराणोंमें ब्रह्माण्ड एक अण्डे-जैसा है, जिसपर एकके ऊपर एक सात परतें हैं: जल, आग, हवा, आकाश, फिर अहंकार, महत्तत्त्व और मूल प्रकृति। इन्हें पार करना यानी सृष्टिसे ही बाहर चले जाना।",
+    "en": "In the Purāṇas the universe is like an egg wrapped in seven layers, one over another: water, fire, air, space, the ego-principle, the great principle (mahat) and primal nature. To pierce them is to go beyond creation itself.",
     "facts": [
      {
       "fact": "The cosmic egg is covered by water, fire, air, space, ahaṃkāra and mahat, with prakṛti as the seventh covering",
       "type": "scripture",
       "source": "bhagavata-purana 3.26.52",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -988,20 +1012,20 @@
   ],
   "uttar.88.so88क": [
    {
-    "hi": "शिवजीका वेष अशुभ कहलाता है: शरीरपर राख, साँपोंके गहने और गलेमें मुण्डोंकी माला (बालकाण्ड, दोहा ९२)। वे खुद मंगलरूप हैं। श्रीरामजीके जन्मपर वे छिपकर मनुष्यरूपमें काकभुशुण्डिजीके साथ अयोध्याकी गलियोंमें घूमे थे (बालकाण्ड, दोहा १९६)।",
-    "en": "Śiva's guise is called inauspicious: ash on his body, snakes for ornaments, a garland of skulls (Bālakāṇḍa, dohā 92); yet he is himself all that is auspicious. At Śrī Rāma's birth he roamed the lanes of Ayodhyā with Kākabhuśuṇḍi, unrecognised in human form (Bālakāṇḍa, dohā 196).",
+    "hi": "शिवजीका वेष अशुभ कहलाता है: शरीरपर राख, साँपोंके गहने और गलेमें मुण्डोंकी माला (बालकाण्ड, दोहा ९२)। श्रीरामजीके जन्मपर वे छिपकर मनुष्यरूपमें काकभुशुण्डिजीके साथ अयोध्याकी गलियोंमें घूमे थे (बालकाण्ड, दोहा १९६)।",
+    "en": "Śiva's guise is called inauspicious: ash on his body, snakes for ornaments, a garland of skulls (Bālakāṇḍa, dohā 92). At Śrī Rāma's birth he roamed the lanes of Ayodhyā with Kākabhuśuṇḍi, unrecognised in human form (Bālakāṇḍa, dohā 196).",
     "facts": [
      {
       "fact": "Śiva wears ash, snakes and a garland of skulls; his guise is inauspicious though he is the abode of good",
       "type": "scripture",
       "source": "manas bal.92.cau1-bal.92.cau2",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "At Śrī Rāma's birth Śiva and Kākabhuśuṇḍi roamed the lanes in human form, unrecognised",
       "type": "scripture",
       "source": "manas bal.196.cau2-bal.196.cau3",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -1011,19 +1035,25 @@
     "key": "element-qualities"
    }
   ],
-  "uttar.90.cau3": [
+  "uttar.68.cau2": [
    {
-    "key": "element-qualities"
-   }
-  ],
-  "uttar.90.cau4": [
-   {
-    "key": "element-qualities"
+    "key": "pushpaka"
    }
   ]
  },
  "dropped": {},
- "meaning_fixes": [],
+ "meaning_fixes": [
+  {
+   "id": "uttar.51.cau1",
+   "lang": "en",
+   "line": 1,
+   "now": "Dark as a blue lotus, you are a bee drinking the nectar in the heart-lotus of Kāma's enemy, O Hari.",
+   "new": "Dark as a blue lotus, you are a bee drinking the nectar in the heart-lotus of Śiva, the enemy of Kāma, O Hari.",
+   "why": "The English does not say who Kāma's enemy is; our Hindi and Gita Press name Śiva.",
+   "check": "confirmed"
+  }
+ ],
  "new_shared": {},
- "checked": false
+ "checked": true,
+ "applied": true
 }

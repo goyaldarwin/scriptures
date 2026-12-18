@@ -2,28 +2,28 @@
  "notes": {
   "shanti.1": [
    {
-    "hi": "काम एक है, करनेवाले दो; इसलिये पूरी प्रार्थनामें ‘मैं’ कहीं नहीं आता। जो रक्षा और बल शिष्यको चाहिये, वही गुरुको भी चाहिये। जो बिगड़ सकता है, उसका नाम भी लिया गया है: पढ़ाने या सुननेमें चूक हो जाय और मनमें खटास आ जाय। शंकराचार्यके अनुसार यह पाठ अनजानेमें हुए ऐसे दोषोंको दूर करता है, और रक्षा करनेवाले वे ईश्वर हैं जिन्हें उपनिषदें प्रकट करती हैं। जहाँ मन साफ हैं, वहीं विद्यामें उजाला आता है।",
+    "hi": "काम एक है, करनेवाले दो; इसलिये पूरी प्रार्थनामें “मैं” कहीं नहीं आता। जो रक्षा और बल शिष्यको चाहिये, वही गुरुको भी चाहिये। जो बिगड़ सकता है, उसका नाम भी लिया गया है: पढ़ाने या सुननेमें चूक हो जाय और मनमें खटास आ जाय। शंकराचार्यके अनुसार यह पाठ अनजानेमें हुए ऐसे दोषोंको दूर करता है, और रक्षा करनेवाले वे ईश्वर हैं जिन्हें उपनिषदें प्रकट करती हैं। जहाँ मन साफ हैं, वहीं विद्यामें उजाला आता है।",
     "en": "There is one piece of work and two people to do it, so the prayer nowhere says “I”. The protection and strength the pupil needs, the teacher needs as well. What may go wrong is named too: a slip in teaching or in listening, and then bitterness. For Śaṅkara the prayer clears away such faults committed unawares, and the protector is the Lord whom the Upaniṣads reveal. Learning grows bright where hearts are clean.",
     "facts": [
      {
       "fact": "Śaṅkara: the prayer removes faults teacher and disciple commit through oversight in giving and receiving knowledge; the protector is the Lord revealed by the Upaniṣads; they ask not to hate each other over mistakes",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 2.3.19 (the same prayer), tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145272.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "1.1.1": [
    {
-    "hi": "विश्वजित् यज्ञमें यजमानको अपना सब कुछ दे देना होता था। बाहरसे यह पूरा त्याग है, पर भीतर फलकी चाह बैठी है। कथा यहींसे अपना प्रश्न उठाती है: देना सचमुच क्या है? शंकराचार्य बताते हैं कि ‘वाजश्रवा’ नामका अर्थ भी हो सकता है — अन्न देनेसे जिसका यश फैला। ऐसे घरमें एक बालक है, नचिकेता, और वही इस दानको ध्यानसे देखेगा।",
+    "hi": "विश्वजित् यज्ञमें यजमानको अपना सब कुछ दे देना होता था। बाहरसे यह पूरा त्याग है, पर भीतर फलकी चाह बैठी है। कथा यहींसे अपना प्रश्न उठाती है: देना सचमुच क्या है? शंकराचार्य बताते हैं कि “वाजश्रवा” नामका अर्थ भी हो सकता है — अन्न देनेसे जिसका यश फैला। ऐसे घरमें एक बालक है, नचिकेता, और वही इस दानको ध्यानसे देखेगा।",
     "en": "In the Viśvajit sacrifice a man had to give away everything he owned. Outwardly this is complete renunciation, but within it sits the wish for a reward. From here the story raises its own question: what is it, really, to give? The name Vājaśravas, Śaṅkara notes, may itself mean one whose fame came from giving food. In such a house there is a boy, Naciketā, and it is he who will look closely at this gift.",
     "facts": [
      {
       "fact": "Śaṅkara: Vājaśravas performed the Viśvajit, in which all is given away, desiring its fruit; the name can mean one famed (śravas) through the giving of food (vāja), or be simply a name",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.1.1, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145148.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -37,7 +37,7 @@
       "fact": "Śaṅkara: faith in a future state entered the young boy, prompted by the wish for his father’s good, as the cows were brought for the priests; so he began to reflect",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.1.2, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145149.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -51,7 +51,7 @@
       "fact": "Śaṅkara: the cows are old, useless and past bearing; one who gives such cows as the priests’ fee reaches worlds devoid of happiness",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.1.3, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145150.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -65,7 +65,7 @@
       "fact": "Śaṅkara: as a good son he wished to ward off from his father the ill result of the imperfect sacrifice, even by giving himself; unheeded, he asked again, and the angry father gave him to Death",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.1.4, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145151.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -79,7 +79,7 @@
       "fact": "Śaṅkara: he ranks first or middling among sons or disciples, never worst; he sees that the father spoke in anger without a purpose, yet his words should not be made false",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.1.5, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145152.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -93,19 +93,19 @@
       "fact": "Śaṅkara: the father is grieving over what he has said",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.1.5, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145152.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: breaking one’s word is the way of bad men and gains nothing in a world where people decay and are reborn; “protect your truth and send me to Death”",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.1.6, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145153.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Naciketā later asks Yama whether a man who has died still is",
       "type": "scripture",
       "source": "katha-upanishad 1.1.20",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -119,19 +119,19 @@
       "fact": "Śaṅkara: a brāhmaṇa guest comes like fire and is pacified with water for the feet, a seat and the like; neglecting a guest brings evil consequences",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.1.7, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145154.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "“Let your guest be a god to you”",
       "type": "scripture",
       "source": "taittiriya-upanishad 1.11.2",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: Yama’s wife offered Naciketā food and arghya; he did not take them, and on his return she told Yama to bring water",
       "type": "commentary",
       "source": "Madhva's bhāṣya on Kaṭha 1.1.9, tr. Srisa Chandra Vasu: https://www.wisdomlib.org/hinduism/book/kathopanishad-madhva-commentary/d/doc626494.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -145,47 +145,48 @@
       "fact": "Śaṅkara: āśā is the wish for something attainable but uncertain, pratīkṣā the looking out for something known; pūrta is work such as laying out a garden; the fruit of all is lost to one in whose house a brāhmaṇa guest goes unfed, so a guest must never be neglected",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.1.8, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145155.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "1.1.9": [
    {
-    "hi": "जिससे सब डरते हैं, वह एक बालकके सामने हाथ जोड़े खड़ा है। यम अपने पदके पीछे नहीं छिपते; भूल अनजानेमें हुई, फिर भी उसे अपनी मानते हैं और अपना कल्याण उसी बालकसे चाहते हैं। शंकराचार्यके अनुसार हर भूखी रातके बदले एक वर है। आगे सारी शिक्षा इन्हीं तीन वरोंके सहारे खुलेगी।",
-    "en": "The one whom all fear stands with folded hands before a boy. Yama does not hide behind his rank; the fault was committed unawares, yet he takes it as his own and looks to the boy for his own well-being. There is one boon, says Śaṅkara, for each night without food. All the teaching that follows will open through these three boons.",
+    "hi": "जिससे सब डरते हैं, वह एक बालकके सामने आदरसे झुक रहा है। यम अपने पदके पीछे नहीं छिपते; भूल अनजानेमें हुई, फिर भी उसे अपनी मानते हैं और अपना कल्याण उसी बालकसे चाहते हैं। शंकराचार्यके अनुसार हर भूखी रातके बदले एक वर है। आगे सारी शिक्षा इन्हीं तीन वरोंके सहारे खुलेगी।",
+    "en": "The one whom all fear bows with respect to a boy. Yama does not hide behind his rank; the fault was committed unawares, yet he takes it as his own and looks to the boy for his own well-being. There is one boon, says Śaṅkara, for each night without food. All the teaching that follows will open through these three boons.",
     "facts": [
      {
       "fact": "Śaṅkara: Yama approaches with reverence, asks to be free of the fault of the guest’s fasting in his house, and offers three boons, one for each night",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.1.9, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145156.html",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary showed Yama with folded hands, which neither the verse nor Śaṅkara says"
      },
      {
       "fact": "Śaṅkara: Death was away while Naciketā waited three nights",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.1.7, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145154.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "1.1.10": [
    {
-    "hi": "देनेवाला स्वयं मृत्यु है, और पहली माँग पिताके मनकी शान्ति! जिनके एक वाक्यने उसे यहाँ भेजा, उनके विरुद्ध एक शब्द भी नहीं। वह बस इतना चाहता है कि घर लौटनेपर पिता उसे पहचानें और प्रेमसे बोलें। रामानुजाचार्य इसमें एक गहरी बात देखते हैं: पिता अप्रसन्न रहें तो पुत्र अध्यात्ममें भलेकी आशा कैसे करे? बड़ी खोजपर निकलनेसे पहले वह घरका टूटा धागा जोड़ता है।",
-    "en": "Death himself is ready to give, and the first request is for a father's peace of mind. Against the man whose one sentence sent him here there is not a single word. He wishes only that, on his return, his father should know him and speak to him with love. Rāmānuja sees something deeper in this: while his father is displeased, how could a son hope for spiritual good? Before setting out on the great search he mends the broken thread at home.",
+    "hi": "देनेवाला स्वयं मृत्यु है, और पहली माँग पिताके मनकी शान्ति! जिनके एक वाक्यने उसे यहाँ भेजा, उनके विरुद्ध एक शब्द भी नहीं। वह बस इतना चाहता है कि घर लौटनेपर पिता उसे पहचानें और प्रेमसे बोलें। रामानुजाचार्य इसका कारण बताते हैं: पिता अप्रसन्न रहें तो पुत्र अध्यात्ममें भलेकी आशा कैसे करे? बड़ी खोजपर निकलनेसे पहले वह घरका टूटा धागा जोड़ता है।",
+    "en": "Death himself is ready to give, and the first request is for a father's peace of mind. Against the man whose one sentence sent him here there is not a single word. He wishes only that, on his return, his father should know him and speak to him with love. Rāmānuja gives a reason for it: while his father is displeased, how could a son hope for spiritual good? Before setting out on the great search he mends the broken thread at home.",
     "facts": [
      {
       "fact": "Śaṅkara: he asks that his father be free of anxiety and anger and accept him on his return; the aim of the boon is to gladden the father",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.1.10, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145157.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: the first boon is that his father be well disposed to him, without which he could not hope for spiritual welfare",
       "type": "commentary",
       "source": "Rāmānuja's Śrībhāṣya 1.4.6, tr. G. Thibaut (SBE 48): https://ibiblio.org/sripedia/ebooks/sbe48/sbe48148.htm",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -199,33 +200,33 @@
       "fact": "Śaṅkara: by Death’s permission the father will look on his son with the same affection as before and sleep peacefully, his anger gone",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.1.11, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145158.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "1.1.12": [
    {
-    "hi": "दूसरे वरसे पहले नचिकेता स्वर्गका चित्र खींचता है: न बुढ़ापा, न भूख, न प्यास, न मृत्युका डर। ध्यान दें, यह सूची उन्हीं दुःखोंकी है जो यहाँ हमें घेरते हैं; स्वर्ग वह है जहाँ ये नहीं हैं। शंकराचार्यके अनुसार यह यज्ञसे मिलनेवाला देवताओंका लोक है। रामानुजाचार्यके अनुसार यहाँ ‘स्वर्ग’ का अर्थ मोक्ष ही है।",
+    "hi": "दूसरे वरसे पहले नचिकेता स्वर्गका चित्र खींचता है: न बुढ़ापा, न भूख, न प्यास, न मृत्युका डर। ध्यान दें, यह सूची उन्हीं दुःखोंकी है जो यहाँ हमें घेरते हैं; स्वर्ग वह है जहाँ ये नहीं हैं। शंकराचार्यके अनुसार यह यज्ञसे मिलनेवाला देवताओंका लोक है। रामानुजाचार्यके अनुसार यहाँ “स्वर्ग” का अर्थ मोक्ष ही है।",
     "en": "Before his second boon Naciketā draws a picture of heaven: no old age, no hunger, no thirst, no fear of death. The list, notice, is made of the very troubles that surround us here; heaven is where they are absent. For Śaṅkara this is the world of the gods, reached through sacrifice. For Rāmānuja “heaven” here means release itself.",
     "facts": [
      {
       "fact": "Śaṅkara: in heaven there is no fear of disease and the like, Death has no power there, and one who has passed beyond hunger and thirst is free from mental suffering",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.1.12, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145159.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: by this fire sacrificers reach heaven and become gods",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.1.13, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145160.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: the heaven-world of the second boon is release itself",
       "type": "commentary",
       "source": "Rāmānuja's Śrībhāṣya 1.4.6, tr. G. Thibaut (SBE 48): https://ibiblio.org/sripedia/ebooks/sbe48/sbe48148.htm",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -239,39 +240,39 @@
       "fact": "Śaṅkara: the fire is that by which sacrificers reach heaven and immortality, that is, become gods",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.1.13, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145160.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: the Nāciketa fire is a means towards final release",
       "type": "commentary",
       "source": "Rāmānuja's Śrībhāṣya 1.4.6, tr. G. Thibaut (SBE 48): https://ibiblio.org/sripedia/ebooks/sbe48/sbe48148.htm",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: one is to meditate on Viṣṇu in the fire and perform the rite three times; the immortality is release, reached by stages",
       "type": "commentary",
       "source": "Madhva's bhāṣya (introductory verses, Brahma-Sāra) on Kaṭha 1.1.13, tr. Srisa Chandra Vasu: https://www.wisdomlib.org/hinduism/book/kathopanishad-madhva-commentary/d/doc626494.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "1.1.14": [
    {
-    "hi": "आग तो वेदीपर जलती है; फिर उसे गुफामें बैठा क्यों कहा? गुफा यहाँ बुद्धि है। शंकराचार्यके अनुसार यही अग्नि विराट् है, जो सारे जगत्‌को धारण करता है, और जाननेवालोंकी बुद्धिमें रहता है। मध्वाचार्यके अनुसार ‘अग्नि’ स्वयं हरि हैं, जो सब प्राणियोंमें बसते हैं। दोनोंमें यज्ञका एक भीतरी पक्ष है: बाहर आग जलती है, भीतर उसका अर्थ समझना है।",
+    "hi": "आग तो वेदीपर जलती है; फिर उसे गुफामें बैठा क्यों कहा? गुफा यहाँ बुद्धि है। शंकराचार्यके अनुसार यही अग्नि विराट् है, जो सारे जगत्‌को धारण करता है, और जाननेवालोंकी बुद्धिमें रहता है। मध्वाचार्यके अनुसार “अग्नि” स्वयं हरि हैं, जो सब प्राणियोंमें बसते हैं। दोनोंमें यज्ञका एक भीतरी पक्ष है: बाहर आग जलती है, भीतर उसका अर्थ समझना है।",
     "en": "Fire burns on an altar; why then is it said to sit in a cave? The cave is the intellect. For Śaṅkara this fire is Virāj, the cosmic being who holds up the whole universe, and he lives in the understanding of those who know. For Madhva “Agni” is Hari himself, who dwells in all beings. Either way the sacrifice has an inner side: outside, the fire is lit; inside, its meaning has to be understood.",
     "facts": [
      {
       "fact": "Śaṅkara: the fire leads to heaven and, as Virāj, supports the universe; it is placed in the intellect of those who know",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.1.14, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145161.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: Agni is Hari; he is the foundation of all regions and dwells in all beings",
       "type": "commentary",
       "source": "Madhva's bhāṣya on Kaṭha 1.1.14, tr. Srisa Chandra Vasu: https://www.wisdomlib.org/hinduism/book/kathopanishad-madhva-commentary/d/doc626494.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -285,39 +286,39 @@
       "fact": "Śaṅkara: the fire is the source of the worlds, the first embodied existence; Naciketā repeated everything accurately, and Death, pleased, offered a further boon",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.1.15, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145162.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: Hari is the beginning of the worlds; the bricks (iṣṭakā) mean the deities",
       "type": "commentary",
       "source": "Madhva's bhāṣya on Kaṭha 1.1.15, tr. Srisa Chandra Vasu: https://www.wisdomlib.org/hinduism/book/kathopanishad-madhva-commentary/d/doc626494.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "1.1.16": [
    {
-    "hi": "यह वर माँगा नहीं गया था। अच्छा शिष्य मिलनेकी खुशीमें यम अपनी ओरसे देते हैं: अग्नि अब उसी बालकके नामसे जाना जायगा। साथमें एक माला भी है। यही ‘सृङ्का’ शब्द आगे (१.२.३) धनकी उस माला या राहके लिये आयेगा जिसे नचिकेताने नहीं लिया। मध्वाचार्य दोनोंको अलग रखते हैं: यहाँ सोनेकी माला, वहाँ भोगकी बेड़ी।",
+    "hi": "यह वर माँगा नहीं गया था। अच्छा शिष्य मिलनेकी खुशीमें यम अपनी ओरसे देते हैं: अग्नि अब उसी बालकके नामसे जाना जायगा। साथमें एक माला भी है। यही “सृङ्का” शब्द आगे (१.२.३) धनकी उस माला या राहके लिये आयेगा जिसे नचिकेताने नहीं लिया। मध्वाचार्य दोनोंको अलग रखते हैं: यहाँ सोनेकी माला, वहाँ भोगकी बेड़ी।",
     "en": "This boon was never asked for. Glad to have found a true pupil, Yama gives it of his own accord: the fire will now be known by the boy's name. A necklace comes with it. The same word, sṛṅkā, returns later (1.2.3) for the chain or path of wealth that Naciketā did not take. Madhva keeps the two apart: here a golden necklace, there the fetters of pleasure.",
     "facts": [
      {
       "fact": "Śaṅkara: Yama, delighted by his fitness as a disciple, grants a fourth boon, the fire’s name, and gives a jewelled garland",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.1.16, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145163.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the word sṛṅkā comes again, of the chain made of wealth that Naciketā did not take",
       "type": "scripture",
       "source": "katha-upanishad 1.2.3",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: there sṛṅkā means the fetters of pleasure, different from the golden chain of 1.1.16",
       "type": "commentary",
       "source": "Madhva's bhāṣya on Kaṭha 1.2.3, tr. Srisa Chandra Vasu: https://www.wisdomlib.org/hinduism/book/kathopanishad-madhva-commentary/d/doc626495.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -331,13 +332,13 @@
       "fact": "Śaṅkara: the verse praises works; instruction comes from mother, father and teacher, or from the Vedas, Smṛtis and good people; realising the fire as one’s own self, by continued meditation and works one reaches the state of Virāj",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.1.17, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145164.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: the epithets show that the Agni of the second boon is Viṣṇu",
       "type": "commentary",
       "source": "Madhva's bhāṣya on Kaṭha 1.1.17, tr. Srisa Chandra Vasu: https://www.wisdomlib.org/hinduism/book/kathopanishad-madhva-commentary/d/doc626494.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -351,7 +352,7 @@
       "fact": "Śaṅkara: he concludes the fruit of this knowledge and rite; the meshes of Death, cast off even before death, are vice, ignorance, desire, hatred and the like",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.1.18, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145165.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -365,13 +366,13 @@
       "fact": "Śaṅkara: the second boon is granted; Yama urges him to ask the third, as he would count himself a debtor while it was ungiven",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.1.19, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145166.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the matter of the first two boons falls short of the knowledge of the Self’s true nature",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.1.20, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145167.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -385,33 +386,33 @@
       "fact": "Śaṅkara: some hold that a Self distinct from body, senses, mind and intellect goes on to another body, others deny it; perception and inference cannot settle it; without the knowledge of the Self, gaining the second boon is not enough",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.1.20, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145167.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: the doubt cannot be whether the soul exists apart from the body, for then the first two boons would make no sense; he asks about the true nature of the highest Self and of release",
       "type": "commentary",
       "source": "Rāmānuja's Śrībhāṣya 1.2.12, tr. G. Thibaut (SBE 48): https://ibiblio.org/sripedia/ebooks/sbe48/sbe48078.htm",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: the wise hold that God controls all souls, bound and free, the ignorant deny his control over the freed",
       "type": "commentary",
       "source": "Madhva's bhāṣya on Kaṭha 1.1.20, tr. Srisa Chandra Vasu: https://www.wisdomlib.org/hinduism/book/kathopanishad-madhva-commentary/d/doc626494.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "1.1.21": [
    {
-    "hi": "यम टालते हैं, पर मना नहीं करते; शंकराचार्यके अनुसार वे परख रहे हैं कि बालक इस ज्ञानका पात्र है या नहीं। डर दिखानेकी जगह वे कठिनाई दिखाते हैं: देवता भी यहाँ उलझे हैं। बात इतनी सूक्ष्म है कि सुनकर भी पकड़में नहीं आती। ‘मुझे मत दबाओ’ — जैसे साहूकार कर्जदारको दबाता है।",
+    "hi": "यम टालते हैं, पर मना नहीं करते; शंकराचार्यके अनुसार वे परख रहे हैं कि बालक इस ज्ञानका पात्र है या नहीं। डर दिखानेकी जगह वे कठिनाई दिखाते हैं: देवता भी यहाँ उलझे हैं। बात इतनी सूक्ष्म है कि सुनकर भी पकड़में नहीं आती। “मुझे मत दबाओ” — जैसे साहूकार कर्जदारको दबाता है।",
     "en": "Yama puts him off but does not refuse; he is testing, says Śaṅkara, whether the boy is fit for this knowledge. Instead of threats he shows him the difficulty: even the gods have been puzzled here. The matter is so fine that people hear it and still cannot hold it. “Do not press me”, he says, as a lender presses the one who owes him.",
     "facts": [
      {
       "fact": "Śaṅkara: Death speaks to test whether he is fit for the knowledge of the Self; it is not easily known even when heard; “press me not” as a creditor presses a debtor",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.1.21, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145168.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -425,7 +426,7 @@
       "fact": "Śaṅkara: since even the learned do not know it, no teacher like Yama could be found; this boon leads to liberation, others have only temporary results",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.1.22, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145169.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -439,19 +440,19 @@
       "fact": "Śaṅkara: Death tempts him again; since all this would be of no use to one short-lived, he adds life as long as he wishes",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.1.23, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145170.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Yama offers kingship on the wide earth and the enjoyment of all desires",
       "type": "scripture",
       "source": "katha-upanishad 1.1.24",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: only one disgusted with the transient results of works is fit for the knowledge of the Self; so Death tempts him with sons and the rest",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.1.20, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145167.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -465,27 +466,28 @@
       "fact": "Śaṅkara: the women are celestial nymphs, not to be had by mortals without the favour of beings like Yama; to ask whether anything survives death is like examining a crow’s teeth",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.1.25, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145172.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: Death’s refusals are a test of fitness",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.1.21, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145168.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "1.1.26": [
    {
-    "hi": "नचिकेता भोगोंको गाली नहीं देता, बस उनका हिसाब करता है। कल ये रहेंगे या नहीं, कौन जाने; और आज भी ये देते कम, लेते अधिक हैं, क्योंकि इन्द्रियोंका तेज इन्हींमें घिस जाता है। लम्बी आयु? शंकराचार्यके अनुसार ब्रह्माजीकी आयु भी अन्तवाली है, फिर मनुष्यकी क्या! वे नचिकेताको गहरी झीलसे मिलाते हैं, जिसे यह सब हिला नहीं पाता।",
-    "en": "Naciketā does not abuse pleasures; he simply does the sum. Who knows if they will be here tomorrow? And even today they take more than they give, for the vigour of the senses is worn away on them. A long life? Even Brahmā's comes to an end, says Śaṅkara, so what of a man's? He likens Naciketā to a deep lake that nothing here can stir.",
+    "hi": "नचिकेता भोगोंको गाली नहीं देता, बस उनका हिसाब करता है। कल ये रहेंगे या नहीं, कौन जाने; और आज भी ये देते कम, लेते अधिक हैं, क्योंकि इन्द्रियोंका तेज इन्हींमें घिस जाता है। लम्बी आयु? शंकराचार्यके अनुसार ब्रह्माजीकी आयु भी अन्तवाली है, फिर मनुष्यकी क्या! वे नचिकेताको विशाल झीलसे मिलाते हैं, जिसे यह सब हिला नहीं पाता।",
+    "en": "Naciketā does not abuse pleasures; he simply does the sum. Who knows if they will be here tomorrow? And even today they take more than they give, for the vigour of the senses is worn away on them. A long life? Even Brahmā's comes to an end, says Śaṅkara, so what of a man's? He likens Naciketā to a great lake that nothing here can stir.",
     "facts": [
      {
-      "fact": "Śaṅkara: Naciketā is unshaken like a deep lake; the pleasures may not last till tomorrow and wear down virtue, strength, intellect and vigour; even Brahmā’s life is short",
+      "fact": "Śaṅkara: Naciketā is unshaken like a large lake; the pleasures may not last till tomorrow and wear down virtue, strength, intellect and vigour; even Brahmā’s life is short",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.1.26, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145173.html",
-      "check": null
+      "check": "corrected",
+      "was": "“a deep lake”; the source has a large lake"
      }
     ]
    }
@@ -499,7 +501,7 @@
       "fact": "Śaṅkara: the gaining of wealth is not seen to satisfy anyone; having met Yama, one could not be poor or short-lived; the only boon to ask is the knowledge of the Self",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.1.27, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145174.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -513,41 +515,41 @@
       "fact": "Śaṅkara: one who has come to the undecaying and knows a higher good to be had from them should not ask for transitory things; everyone wishes to become higher; no one who knows the impermanence of nymphs, music and sport would delight in a long life",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.1.28, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145175.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "1.1.29": [
    {
-    "hi": "बात वहीं लौट आती है जहाँसे चली थी, पर अब नचिकेता परखा जा चुका है। पहली वल्ली एक ‘नहीं’ पर नहीं, एक साफ चुनावपर पूरी होती है: वही प्रश्न, उसके सिवा कुछ नहीं। शंकराचार्यके अनुसार दूसरी कोई चाह उसके मनमें भी नहीं उठती। मध्वाचार्य ‘महान् परलोक’ का अर्थ मुक्ति लेते हैं।",
+    "hi": "बात वहीं लौट आती है जहाँसे चली थी, पर अब नचिकेता परखा जा चुका है। पहली वल्ली एक “नहीं” पर नहीं, एक साफ चुनावपर पूरी होती है: वही प्रश्न, उसके सिवा कुछ नहीं। शंकराचार्यके अनुसार दूसरी कोई चाह उसके मनमें भी नहीं उठती। मध्वाचार्य “महान् परलोक” का अर्थ मुक्ति लेते हैं।",
     "en": "We are back where we began, but by now Naciketā has been tried. The first section ends less with a “no” than with a clear choice: that question and nothing besides. No other wish, says Śaṅkara, arises even in his thoughts. Madhva takes the “great hereafter” to mean liberation.",
     "facts": [
      {
       "fact": "Śaṅkara: rejecting the fleeting offers he asks for the knowledge of the Self first requested; he does not desire a transitory boon even in thought",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.1.29, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145176.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: mahati sāmparāye means the great blessing, release",
       "type": "commentary",
       "source": "Madhva's bhāṣya on Kaṭha 1.1.29, tr. Srisa Chandra Vasu: https://www.wisdomlib.org/hinduism/book/kathopanishad-madhva-commentary/d/doc626494.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "1.2.1": [
    {
-    "hi": "परीक्षा पूरी हुई; अब यम सिखाते हैं, और पहला पाठ चुनावका है। श्रेय वह है जो अन्ततक भला करे; प्रेय वह जो अभी अच्छा लगे। हर मनुष्य इन्हीं दोमेंसे किसी एकके लिये काम करता है, इसलिये दोनोंको ‘बाँधनेवाला’ कहा। शंकराचार्यके अनुसार श्रेय विद्याका रास्ता है और प्रेय अविद्याका; दोनोंपर एक साथ नहीं चला जा सकता। प्रेय चुननेवाला कोई सजा नहीं पाता, वह बस उस लक्ष्यसे चूक जाता है जिसके लिये जीवन था।",
+    "hi": "परीक्षा पूरी हुई; अब यम सिखाते हैं, और पहला पाठ चुनावका है। श्रेय वह है जो अन्ततक भला करे; प्रेय वह जो अभी अच्छा लगे। हर मनुष्य इन्हीं दोमेंसे किसी एकके लिये काम करता है, इसलिये दोनोंको “बाँधनेवाला” कहा। शंकराचार्यके अनुसार श्रेय विद्याका रास्ता है और प्रेय अविद्याका; दोनोंपर एक साथ नहीं चला जा सकता। प्रेय चुननेवाला कोई सजा नहीं पाता, वह बस उस लक्ष्यसे चूक जाता है जिसके लिये जीवन था।",
     "en": "The test is over. Now Yama teaches, and the first lesson is about choosing. Śreya, the good, is what serves us to the very end; preya, the pleasant, is what feels nice now. Everyone works for one of these two, and so both are said to “bind”. The good is the road of knowledge and the pleasant that of ignorance, says Śaṅkara; nobody can walk both at once. Whoever picks the pleasant is not punished. He simply misses the goal for which life was given.",
     "facts": [
      {
       "fact": "Śaṅkara: having found the disciple worthy, Death teaches; both bind people of every caste and stage of life, since all act for prosperity or immortality; the good is of the nature of knowledge, the pleasant of ignorance, and both cannot be pursued together; one who takes the pleasant misses the true end",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.2.1, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145178.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -561,21 +563,21 @@
       "fact": "Śaṅkara: the two approach a person as if mixed, hard for those of poor discernment to tell apart; the wise separates them as the swan (flamingo in the translation) separates milk from water; the other chooses cattle, sons and the like to maintain the body",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.2.2, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145179.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "1.2.3": [
    {
-    "hi": "यम नचिकेताको इसलिये नहीं सराहते कि उसने आँखें फेर लीं, बल्कि इसलिये कि उसने देखकर छोड़ा। ‘विचार करके’ — त्याग यहाँ समझसे निकला है, झिझक या डरसे नहीं। शंकराचार्यके अनुसार उसने भोगोंका दोष देख लिया: वे टिकते नहीं और भीतरसे खोखले हैं। धनकी राहको डूबनेकी जगह कहा गया है, क्योंकि उसपर उतरना आसान है, निकलना कठिन।",
+    "hi": "यम नचिकेताको इसलिये नहीं सराहते कि उसने आँखें फेर लीं, बल्कि इसलिये कि उसने देखकर छोड़ा। “विचार करके” — त्याग यहाँ समझसे निकला है, झिझक या डरसे नहीं। शंकराचार्यके अनुसार उसने भोगोंका दोष देख लिया: वे टिकते नहीं और भीतरसे खोखले हैं। धनकी राहको डूबनेकी जगह कहा गया है, क्योंकि उसपर उतरना आसान है, निकलना कठिन।",
     "en": "Yama praises Naciketā because he looked and then let go, not because he turned his eyes away. “Having considered”: the giving-up here comes from understanding, not from shyness or fear. He had seen what was wrong with those pleasures, says Śaṅkara: they do not last and are hollow within. The way of wealth is called a place where people sink, for it is easy to step into and hard to climb out of.",
     "facts": [
      {
       "fact": "Śaṅkara: he renounced pleasant things after judging them well and seeing their faults, that they are ephemeral and without substance; he did not take the path of wealth in which many come to grief",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.2.3, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145180.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -589,7 +591,7 @@
       "fact": "Śaṅkara: the two are mutually exclusive like light and darkness and lead to bondage or liberation; ignorance has the pleasant for its sphere, knowledge the good; the objects of desire did not divert him, so he is fit for the good",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.2.4, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145181.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -603,27 +605,27 @@
       "fact": "Śaṅkara: they live in ignorance as in thick darkness, bound by a hundred snares of attachment to sons, cattle and the like, thinking themselves wise, and suffer old age, death and disease like the blind led by the blind",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.2.5, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145182.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the same verse, with a small difference of wording",
       "type": "scripture",
       "source": "mundaka-upanishad 1.2.8",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "1.2.6": [
    {
-    "hi": "जो दिखता है, बस वही है — यह मान लेना आसान है, खासकर जब जेब भरी हो। तब आगेका प्रश्न उठता ही नहीं। यम इसे पाप नहीं, बचपना कहते हैं। शंकराचार्यके अनुसार ऐसे मनुष्यकी दुनिया खाने-पीने और भोगतक सिमट जाती है, इसलिये वह बार-बार जन्मता-मरता है। ‘मेरे वशमें’ कहनेवाले स्वयं यम हैं: जो मृत्युके पार कुछ मानता ही नहीं, वह हर बार उन्हींके हाथ आता है।",
+    "hi": "जो दिखता है, बस वही है — यह मान लेना आसान है, खासकर जब जेब भरी हो। तब आगेका प्रश्न उठता ही नहीं। यम इसे पाप नहीं, बचपना कहते हैं। शंकराचार्यके अनुसार ऐसे मनुष्यकी दुनिया खाने-पीने और भोगतक सिमट जाती है, इसलिये वह बार-बार जन्मता-मरता है। “मेरे वशमें” कहनेवाले स्वयं यम हैं: जो मृत्युके पार कुछ मानता ही नहीं, वह हर बार उन्हींके हाथ आता है।",
     "en": "What we can see is all there is: that is easy to believe, above all when the purse is full. Then the further question never arises. Yama calls this childishness rather than sin. Such a person's world, says Śaṅkara, shrinks to food, drink and enjoyment, and so he is born and dies over and over. It is Yama himself who says “under my sway”: whoever admits nothing beyond death comes each time into Death's hands.",
     "facts": [
      {
       "fact": "Śaṅkara: the other world and the means to it stay hidden from one absorbed in sons and cattle and blinded by wealth; he thinks only this visible world of women, food and drink exists, so he is born again and again and comes under Death’s power",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.2.6, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145183.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -637,73 +639,67 @@
       "fact": "Śaṅkara: many hear and do not know the Self because their minds are not purified; the teacher is a wonder, found here and there, and so is the knower taught by a skilled teacher",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.2.7, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145184.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "one sees the Self as a wonder, another speaks of it, another hears of it, and even having heard no one knows it",
       "type": "scripture",
       "source": "bhagavad-gita 2.29",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "1.2.8": [
    {
-    "hi": "आत्मापर बहस बहुत है: है या नहीं, करता है या नहीं। जिसने स्वयं नहीं जाना, वह इस बहसको बस बढ़ाता है। तो कौन बताये? मन्त्र कहता है ‘अनन्य’, और यहीं आचार्य अलग होते हैं। शंकराचार्य: वह गुरु जो ब्रह्मसे अपनेको अलग नहीं देखता; उसके कहनेपर सन्देह मिट जाते हैं। रामानुजाचार्यकी परम्परा: जिसने परमात्माको पा लिया, उससे सुननेपर संसारमें भटकना नहीं रहता। मध्वाचार्य उलटा पढ़ते हैं: जो जीव और भगवान्‌का भेद नहीं देखता, उसके सिखानेसे ज्ञान नहीं होता। केवल तर्क यहाँ नहीं पहुँचता, यह मन्त्र स्वयं कहता है।",
-    "en": "About the Self there is endless argument: does it exist or not, does it act or not? One who has not known it only adds to the argument. Who then should teach? The verse says ananya, “not other”, and here the teachers part. Śaṅkara: a teacher who sees himself as not apart from Brahman; when he speaks, doubts end. Rāmānuja's school: when one who has realised the supreme teaches, the hearer no longer wanders through births. Madhva reads it the other way: from someone who does not see the difference between soul and Lord, no knowledge comes. Bare reasoning does not reach this far; the verse itself says so.",
+    "hi": "आत्मापर बहस बहुत है: है या नहीं, करता है या नहीं। जिसने स्वयं नहीं जाना, वह इस बहसको बस बढ़ाता है। तो कौन बताये? मन्त्र कहता है “अनन्य”, और यहीं आचार्य अलग होते हैं। शंकराचार्य: वह गुरु जो ब्रह्मसे अपनेको अलग नहीं देखता; उसके कहनेपर सन्देह मिट जाते हैं। वे यह अर्थ भी देते हैं कि तब जन्म-जन्ममें भटकना नहीं रहता। मध्वाचार्य उलटा पढ़ते हैं: जो जीव और भगवान्‌का भेद नहीं देखता, उसके सिखानेसे ज्ञान नहीं होता। केवल तर्क यहाँ नहीं पहुँचता, यह मन्त्र स्वयं कहता है।",
+    "en": "About the Self there is endless argument: does it exist or not, does it act or not? One who has not known it only adds to the argument. Who then should teach? The verse says ananya, “not other”, and here the teachers part. Śaṅkara: a teacher who sees himself as not apart from Brahman; when he speaks, doubts end. It can also mean, he adds, that the wandering from birth to birth is over. Madhva reads it the other way: from someone who does not see the difference between soul and Lord, no knowledge comes. Bare reasoning does not reach this far; the verse itself says so.",
     "facts": [
      {
       "fact": "Śaṅkara: disputants argue whether the Self exists, acts, is pure; taught by a teacher who is one with Brahman, the doubts end (he gives further readings: nothing else remains to be known; there is no going into saṃsāra); argument alone never reaches a final answer",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.2.8, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145185.html",
-      "check": null
-     },
-     {
-      "fact": "Rāmānuja’s school: taught by one who has realised Brahman, there is no wandering in saṃsāra (one of several readings)",
-      "type": "commentary",
-      "source": "Translator's note on Kaṭha 1.2.8, Srisa Chandra Vasu: https://www.wisdomlib.org/hinduism/book/kathopanishad-madhva-commentary/d/doc626495.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: ananya is one who does not see that the Lord and the self are separate; teaching by such a one gives no understanding; one who knows the difference can teach",
       "type": "commentary",
       "source": "Madhva's bhāṣya on Kaṭha 1.2.8, tr. Srisa Chandra Vasu: https://www.wisdomlib.org/hinduism/book/kathopanishad-madhva-commentary/d/doc626495.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "1.2.9": [
    {
-    "hi": "तर्क बुरा नहीं, पर वह अपनी ही गढ़ी हुई चीजको सिद्ध करता रहता है; शंकराचार्यके अनुसार शास्त्रसे अनजान तार्किक यही करता है। यह समझ एक जाननेवालेसे दूसरेको मिलती है। यम यहाँ प्रेमसे बोल उठते हैं: ‘प्रियतम’। आम तौरपर शिष्य गुरुको खोजता है; यहाँ गुरु कहता है, हमें तुम-जैसा पूछनेवाला मिलता रहे।",
+    "hi": "तर्क बुरा नहीं, पर वह अपनी ही गढ़ी हुई चीजको सिद्ध करता रहता है; शंकराचार्यके अनुसार शास्त्रसे अनजान तार्किक यही करता है। यह समझ एक जाननेवालेसे दूसरेको मिलती है। यम यहाँ प्रेमसे बोल उठते हैं: “प्रियतम”। आम तौरपर शिष्य गुरुको खोजता है; यहाँ गुरु कहता है, हमें तुम-जैसा पूछनेवाला मिलता रहे।",
     "en": "Reasoning is no evil, but it goes on proving what it has itself put together; that, says Śaṅkara, is what a logician ignorant of scripture does. This understanding passes from one who knows to another. Here Yama's affection breaks through: “dearest”, he says. Usually the pupil searches for a teacher. Here the teacher hopes for more questioners like this one.",
     "facts": [
      {
       "fact": "Śaṅkara: a logician ignorant of the scriptures postulates what his own intellect has made; the knowledge comes when taught by a teacher who knows the scriptures; Death wishes for more pupils like Naciketā",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.2.9, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145186.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "1.2.10": [
    {
-    "hi": "यम अब अपनी कहानी कहते हैं। वे जानते थे कि नाशवान् साधनोंसे अविनाशी नहीं मिलता; फिर भी उन्होंने अग्नि चुना और यह पद पाया। शंकराचार्यके अनुसार यह पद भी बस और चीजोंकी तुलनामें टिकाऊ है। जो स्वयं नचिकेतासे छोटे फलपर रुक गया हो, उसके मुँहसे यह प्रशंसा सच्ची लगती है। मध्वाचार्य ‘अनित्य’ को ‘अ’ (विष्णु) और ‘नित्य’ में बाँटते हैं: वह खजाना नित्य विष्णु ही हैं।",
+    "hi": "यम अब अपनी कहानी कहते हैं। वे जानते थे कि नाशवान् साधनोंसे अविनाशी नहीं मिलता; फिर भी उन्होंने अग्नि चुना और यह पद पाया। शंकराचार्यके अनुसार यह पद भी बस और चीजोंकी तुलनामें टिकाऊ है। जो स्वयं नचिकेतासे छोटे फलपर रुक गया हो, उसके मुँहसे यह प्रशंसा सच्ची लगती है। मध्वाचार्य “अनित्य” को “अ” (विष्णु) और “नित्य” में बाँटते हैं: वह खजाना नित्य विष्णु ही हैं।",
     "en": "Yama now tells his own story. He knew that the imperishable is not won by perishable means; even so he laid the fire and gained this office. That too, says Śaṅkara, is lasting only by comparison with other things. Praise sounds true from one who himself stopped at a smaller fruit than Naciketā seeks. Madhva divides the word anitya, “impermanent”, into a, meaning Viṣṇu, and nitya, “eternal”: the treasure is the eternal Viṣṇu himself.",
     "facts": [
      {
       "fact": "Śaṅkara: the treasure is the fruit of works; the eternal is not reached by the non-eternal; with perishable things he laid the Nāciketa fire and gained the office of Death, eternal only in a relative sense",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.2.10, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145187.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: anitya is read as a (Viṣṇu) + nityam; Yama’s treasure is the eternal Viṣṇu",
       "type": "commentary",
       "source": "Madhva's bhāṣya on Kaṭha 1.2.10, tr. Srisa Chandra Vasu: https://www.wisdomlib.org/hinduism/book/kathopanishad-madhva-commentary/d/doc626495.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -717,65 +713,66 @@
       "fact": "Śaṅkara: the verse describes the place of Hiraṇyagarbha, where all desires end, the furthest state of fearlessness; Naciketā, seeking only the highest, rejected all these enjoyments of saṃsāra",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.2.11, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145188.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: krator ānantyam is the infinity of (the Lord’s) knowledge, which the Vedas cannot fully grasp; the third question concerns the Lord",
       "type": "commentary",
       "source": "Madhva's bhāṣya on Kaṭha 1.2.11, tr. Srisa Chandra Vasu: https://www.wisdomlib.org/hinduism/book/kathopanishad-madhva-commentary/d/doc626495.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "1.2.12": [
    {
-    "hi": "जिसके बारेमें पूछा गया था, उसका पहला परिचय: वह दूर नहीं, बहुत पास है, इसीलिये दिखता नहीं। शंकराचार्यके अनुसार बाहरी विषयोंके विचार उसे ढके रहते हैं; मन उनसे हटकर भीतर टिके, तभी वह मिलता है। और मिलनेपर हर्ष-शोक क्यों छूटते हैं? क्योंकि आत्मामें न कुछ बढ़ता है, न घटता। मध्वाचार्यके अनुसार यह भगवान्‌का वर्णन है, जो मुक्त जीवोंके भीतर भी बसते हैं। रामानुजाचार्य भी इसे परमात्माका, और ध्यान करनेवालेको जीवका वर्णन मानते हैं।",
-    "en": "Here is the first account of the one who was asked about. He is not far off but very near, and that is why he is not seen. Thoughts of outward things keep him covered, says Śaṅkara; only when the mind turns from them and settles within is he found. And why do joy and sorrow then fall away? Because in the Self nothing is ever added and nothing lost. For Madhva this describes the Lord, who dwells even within the liberated souls. Rāmānuja too takes it of the highest Self, with the individual soul as the one who meditates.",
+    "hi": "जिसके बारेमें पूछा गया था, उसका पहला परिचय: वह कहीं दूर नहीं, अपनी ही बुद्धिकी गुफामें है; फिर भी उसे देखना कठिन है। शंकराचार्यके अनुसार बाहरी विषयोंके विचार उसे ढके रहते हैं; मन उनसे हटकर भीतर टिके, तभी वह मिलता है। और मिलनेपर हर्ष-शोक क्यों छूटते हैं? क्योंकि आत्मामें न कुछ बढ़ता है, न घटता। मध्वाचार्यके अनुसार यह भगवान्‌का वर्णन है, जो मुक्त जीवोंके भीतर भी बसते हैं। रामानुजाचार्य भी इसे परमात्माका, और ध्यान करनेवालेको जीवका वर्णन मानते हैं।",
+    "en": "Here is the first account of the one who was asked about. He is not far off but in the cave of our own intellect; even so, he is hard to see. Thoughts of outward things keep him covered, says Śaṅkara; only when the mind turns from them and settles within is he found. And why do joy and sorrow then fall away? Because in the Self nothing is ever added and nothing lost. For Madhva this describes the Lord, who dwells even within the liberated souls. Rāmānuja too takes it of the highest Self, with the individual soul as the one who meditates.",
     "facts": [
      {
       "fact": "Śaṅkara: the Self is very subtle, concealed by the modifications of consciousness caused by worldly objects; with the mind withdrawn from outer objects and fixed on the Self one gives up joy and grief, since the Self has neither increase nor decrease",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.2.12, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145189.html",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary gave nearness as the reason the Self is not seen; Śaṅkara gives its subtlety and the thoughts of outward objects that cover it"
      },
      {
       "fact": "Madhva: gahvareṣṭha: dwelling in the liberated souls",
       "type": "commentary",
       "source": "Madhva's bhāṣya on Kaṭha 1.2.12, tr. Srisa Chandra Vasu: https://www.wisdomlib.org/hinduism/book/kathopanishad-madhva-commentary/d/doc626495.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: in this section the highest Self is the object of meditation and attainment, the individual self the one who meditates and attains",
       "type": "commentary",
       "source": "Rāmānuja's Śrībhāṣya 1.2.12, tr. G. Thibaut (SBE 48): https://ibiblio.org/sripedia/ebooks/sbe48/sbe48078.htm",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: one Kaṭha passage shows the highest Self hidden in the cave",
       "type": "commentary",
       "source": "Rāmānuja's Śrībhāṣya 1.2.11, tr. G. Thibaut (SBE 48): https://ibiblio.org/sripedia/ebooks/sbe48/sbe48077.htm",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "1.2.13": [
    {
-    "hi": "सुनना, पकड़ना, अलग करना, पाना, आनन्दित होना — मन्त्रमें पूरी यात्रा क्रमसे रखी है। ‘अलग करना’ बीचकी सबसे कठिन सीढ़ी है। शंकराचार्यके अनुसार आत्माको शरीरसे अलग पहचानना है; मध्वाचार्यके अनुसार भगवान्‌को जीवसे अलग। अन्तमें यम कहते हैं कि घर खुला है। उनके अनुसार नचिकेता पात्र है; अब बस भीतर आना है।",
+    "hi": "सुनना, पकड़ना, अलग करना, पाना, आनन्दित होना — मन्त्रमें पूरी यात्रा क्रमसे रखी है। “अलग करना” बीचकी सबसे कठिन सीढ़ी है। शंकराचार्यके अनुसार आत्माको शरीरसे अलग पहचानना है; मध्वाचार्यके अनुसार भगवान्‌को जीवसे अलग। अन्तमें यम कहते हैं कि घर खुला है। उनके अनुसार नचिकेता पात्र है; अब बस भीतर आना है।",
     "en": "To hear, to grasp, to draw apart, to attain, to rejoice: the verse sets out the whole journey in order. “Drawing apart” is the hard step in the middle. For Śaṅkara the Self is to be told apart from the body; for Madhva, the Lord from the soul. At the end Yama says that the house stands open. Naciketā is fit, in his eyes; he has only to come in.",
     "facts": [
      {
       "fact": "Śaṅkara: having heard from the teacher and grasped it as his own Self, one separates the Self from the body, attains it and rejoices; the abode of Brahman is open to Naciketā, who is fit for liberation",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.2.13, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145190.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: pravṛhya means distinguishing the Lord from the soul",
       "type": "commentary",
       "source": "Madhva's bhāṣya on Kaṭha 1.2.13, tr. Srisa Chandra Vasu: https://www.wisdomlib.org/hinduism/book/kathopanishad-madhva-commentary/d/doc626495.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -789,65 +786,68 @@
       "fact": "Śaṅkara: dharma is the enjoined acts with their fruits and requisites, adharma the contrary, “made” the effect, “not made” the cause; he asks for what is not conditioned by time and is beyond worldly experience",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.2.14, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145191.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: the question concerns the thing to be effected, the means and the agent, each different from the ordinary",
       "type": "commentary",
       "source": "Rāmānuja's Śrībhāṣya 1.4.6, tr. G. Thibaut (SBE 48): https://ibiblio.org/sripedia/ebooks/sbe48/sbe48148.htm",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "1.2.15": [
    {
-    "hi": "इतनी लम्बी भूमिकाके बाद उत्तर एक अक्षरमें आता है: ॐ। जिसकी ओर वेद, तप और ब्रह्मचर्य, सब इशारा करते हैं, उसीका यह नाम है। जो उत्तम शिष्य नहीं, उनके लिये भी यह हाथ रखनेकी जगह है: शंकराचार्यके अनुसार ॐ ब्रह्मका नाम भी है और उसका प्रतीक भी। रामानुजाचार्यके अनुसार इसी रूपमें ब्रह्मका ध्यान होता है, इसलिये ॐ साधन है। मध्वाचार्यके अनुसार वह अविनाशी ब्रह्म विष्णु हैं। भगवद्गीता इस मन्त्रको लगभग इन्हीं शब्दोंमें दुहराती है।",
-    "en": "After so long a preparation the answer comes in one syllable: Om. It is the name of that to which the Vedas, austerity and the student's disciplined life all point. It gives a hold even to those who are not the ablest pupils: Om, for Śaṅkara, both names Brahman and stands in its place as a symbol. Rāmānuja says Brahman is meditated on in this form, and so Om is a means. For Madhva that imperishable Brahman is Viṣṇu. The Bhagavad Gītā repeats this verse in nearly the same words.",
+    "hi": "इतनी लम्बी भूमिकाके बाद उत्तर एक अक्षरमें आता है: ॐ। जिसकी ओर वेद, तप और ब्रह्मचर्य, सब इशारा करते हैं, उसीका यह नाम है। जो उत्तम शिष्य नहीं, उनके लिये भी यह हाथ रखनेकी जगह है: शंकराचार्यके अनुसार ॐ ब्रह्मका नाम भी है और उसका प्रतीक भी। रामानुजाचार्यके अनुसार ॐ उस लक्ष्यका नाम भी है और उसतक पहुँचनेका साधन भी। मध्वाचार्यके अनुसार वह अविनाशी ब्रह्म विष्णु हैं। इस मन्त्रका दूसरा आधा भाग भगवद्गीतामें लगभग इन्हीं शब्दोंमें फिर आता है।",
+    "en": "After so long a preparation the answer comes in one syllable: Om. It is the name of that to which the Vedas, austerity and the student's disciplined life all point. It gives a hold even to those who are not the ablest pupils: Om, for Śaṅkara, both names Brahman and stands in its place as a symbol. For Rāmānuja the word names the goal and is also the means of reaching it. For Madhva that imperishable Brahman is Viṣṇu. The second half of this verse comes again in the Bhagavad Gītā, almost word for word.",
     "facts": [
      {
       "fact": "Śaṅkara: all the Vedas with one voice declare the goal, all austerities aim at it; it is what the word Om denotes, and Om is its symbol (pratīka)",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.2.15, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145192.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: Om was taught as a support for seekers of lesser and middling understanding",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.2.18, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145195.html",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "Rāmānuja: Om is a means because Brahman is meditated on under that form",
+      "fact": "Rāmānuja: the word Om denotes the object to be reached and is the means of reaching it",
       "type": "commentary",
       "source": "Rāmānuja's Śrībhāṣya 1.4.6, tr. G. Thibaut (SBE 48): https://ibiblio.org/sripedia/ebooks/sbe48/sbe48148.htm",
-      "check": null
+      "check": "corrected",
+      "was": "“Om is a means because Brahman is meditated on under that form”: those are the translator’s words in a footnote, not Rāmānuja’s"
      },
      {
       "fact": "Madhva: the indestructible Brahman is Viṣṇu, the supreme; knowing him gives liberation",
       "type": "commentary",
       "source": "Madhva's bhāṣya on Kaṭha 1.2.15, tr. Srisa Chandra Vasu: https://www.wisdomlib.org/hinduism/book/kathopanishad-madhva-commentary/d/doc626495.html",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "the same goal “desiring which men keep brahmacarya”, declared in brief",
+      "fact": "the second half of the verse (“desiring which men keep brahmacarya, that goal I tell you in brief”) comes again almost unchanged; the first half differs",
       "type": "scripture",
       "source": "bhagavad-gita 8.11",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary said the Gītā repeats the whole verse; only its second half is nearly the same"
      }
     ]
    }
   ],
   "1.2.16": [
    {
-    "hi": "‘जो चाहे, वह मिले’ — यह जादूका वादा नहीं है। शंकराचार्यके अनुसार ॐ दोनोंकी जगह खड़ा है: उस ब्रह्मकी जो रूप और गुणोंमें प्रकट है, और उसकी जो इन सबसे परे है। जो पहलेको चाहता है वह उसतक पहुँचता है; जो दूसरेको चाहता है वह उसे जान लेता है। अक्षर एक है; कहाँतक ले जायगा, यह खोजनेवालेकी चाहपर है।",
-    "en": "“Whatever one wishes is his” is no promise of magic. Om, says Śaṅkara, stands for both: Brahman as manifest with form and qualities, and Brahman beyond all of these. Whoever longs for the first reaches it; whoever longs for the second comes to know it. The syllable is one; how far it carries depends on what the seeker truly wants.",
+    "hi": "“जो चाहे, वह मिले” — यह जादूका वादा नहीं है। शंकराचार्यके अनुसार ॐ दोनोंकी जगह खड़ा है: उस ब्रह्मकी जो प्रकट है, और उस परम ब्रह्मकी जो प्रकट नहीं। जो पहलेको चाहता है वह उसतक पहुँचता है; जो दूसरेको चाहता है वह उसे जान लेता है। अक्षर एक है; कहाँतक ले जायगा, यह खोजनेवालेकी चाहपर है।",
+    "en": "“Whatever one wishes is his” is no promise of magic. Om, says Śaṅkara, stands for both: Brahman as manifest, and the highest Brahman, which is not manifest. Whoever longs for the first reaches it; whoever longs for the second comes to know it. The syllable is one; how far it carries depends on what the seeker truly wants.",
     "facts": [
      {
       "fact": "Śaṅkara: the syllable is both the manifested and the highest Brahman, standing for both; one who meditates on it gets whichever he wishes: the unmanifested is to be known, the manifested to be reached",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.2.16, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145193.html",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary added “with form and qualities”, which Śaṅkara does not say here"
      }
     ]
    }
@@ -861,13 +861,13 @@
       "fact": "Śaṅkara: it is the best of all supports for attaining Brahman, higher and lower, since it leads to both the highest and the manifested Brahman",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.2.17, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145194.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: after Om as a support, this passage sets out directly the true nature of the Self",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.2.18, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145195.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -881,51 +881,51 @@
       "fact": "Śaṅkara: birth and death are denied first so that all change is denied; the Self comes from no cause; it is in the body as space is in a vessel and is not slain when the body is struck",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.2.18, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145195.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: “the knowing Self is not born, it dies not” teaches the nature of the attaining subject, the individual soul",
       "type": "commentary",
       "source": "Rāmānuja's Śrībhāṣya 1.4.6, tr. G. Thibaut (SBE 48): https://ibiblio.org/sripedia/ebooks/sbe48/sbe48148.htm",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: the soul is unborn in its essential nature; the liberated knower is not compelled to take bodies again; only the body dies",
       "type": "commentary",
       "source": "Madhva's bhāṣya on Kaṭha 1.2.18, tr. Srisa Chandra Vasu: https://www.wisdomlib.org/hinduism/book/kathopanishad-madhva-commentary/d/doc626495.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "almost the same verse, spoken to Arjuna",
       "type": "scripture",
       "source": "bhagavad-gita 2.20",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "1.2.19": [
    {
-    "hi": "‘मैंने मारा’, ‘मैं मरा’ — दोनों एक ही भूलसे निकलते हैं: शरीरको ही मैं मान लेना। शंकराचार्यके अनुसार जिसमें कोई बदलाव नहीं हो सकता, वह न मार सकता है, न मर सकता है, जैसे आकाश। यह हिंसाकी छूट नहीं है; इसी वल्लीमें आगे (१.२.२४) साफ कहा है कि बुरे आचरणसे न हटनेवाला आत्माको पा ही नहीं सकता। यहाँ केवल मृत्युका भय जड़से उखाड़ा जा रहा है।",
+    "hi": "“मैंने मारा”, “मैं मरा” — दोनों एक ही भूलसे निकलते हैं: शरीरको ही मैं मान लेना। शंकराचार्यके अनुसार जिसमें कोई बदलाव नहीं हो सकता, वह न मार सकता है, न मर सकता है, जैसे आकाश। यह हिंसाकी छूट नहीं है; इसी वल्लीमें आगे (१.२.२४) साफ कहा है कि बुरे आचरणसे न हटनेवाला आत्माको पा ही नहीं सकता। यहाँ केवल मृत्युका भय जड़से उखाड़ा जा रहा है।",
     "en": "“I killed” and “I am killed” come from one mistake: taking the body to be “I”. What cannot undergo any change, says Śaṅkara, can neither slay nor be slain, just like space. This is no licence to harm. Later in this same section (1.2.24) it is said plainly that whoever has not turned from bad conduct cannot reach the Self at all. Here it is only the fear of death that is being pulled up by the root.",
     "facts": [
      {
       "fact": "Śaṅkara: one who takes the body for the Self and thinks of killing, and one who thinks himself killed, do not know their Self; it can neither slay nor be slain, being incapable of change, like space",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.2.19, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145196.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "one who has not turned away from bad conduct cannot attain the Self",
       "type": "scripture",
       "source": "katha-upanishad 1.2.24",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the same verse in the Gītā",
       "type": "scripture",
       "source": "bhagavad-gita 2.19",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -939,125 +939,107 @@
       "fact": "Śaṅkara: all things small and great exist only through the Self, which is in the heart of every creature from Brahmā to a worm; when the mind turns from outer objects and the mind and senses (dhātu) are composed, one sees its glory and is free from grief",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.2.20, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145197.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: akratu means firm in faith in Viṣṇu; mahimānam ātmanaḥ is the Lord’s superiority to the soul",
       "type": "commentary",
       "source": "Madhva's bhāṣya on Kaṭha 1.2.20, tr. Srisa Chandra Vasu: https://www.wisdomlib.org/hinduism/book/kathopanishad-madhva-commentary/d/doc626495.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "1.2.21": [
    {
-    "hi": "बैठा भी है और दूर भी जाता है: ऐसी उलटी बातें कहकर मन्त्र हमारी कल्पनाको रोकता है। शंकराचार्य इसे जाग्रत् और नींदसे समझाते हैं: मन कहीं दौड़े तो लगता है आत्मा दूर गया; इन्द्रियाँ सो जायँ तो वह मानो सब ओर फैल जाता है; वास्तवमें वह यहीं है। मध्वाचार्यके अनुसार यह भगवान्‌की सामर्थ्य है कि विरोधी बातें उनमें साथ रहती हैं। ‘मेरे सिवा कौन जाने’ में घमण्ड नहीं; यम बता रहे हैं कि इसे जानना कितना कठिन है।",
+    "hi": "बैठा भी है और दूर भी जाता है: ऐसी उलटी बातें कहकर मन्त्र हमारी कल्पनाको रोकता है। शंकराचार्य इसे जाग्रत् और नींदसे समझाते हैं: मन कहीं दौड़े तो लगता है आत्मा दूर गया; इन्द्रियाँ सो जायँ तो वह मानो सब ओर फैल जाता है; वास्तवमें वह यहीं है। मध्वाचार्यके अनुसार यह भगवान्‌की सामर्थ्य है कि विरोधी बातें उनमें साथ रहती हैं। “मेरे सिवा कौन जाने” में घमण्ड नहीं; यम बता रहे हैं कि इसे जानना कितना कठिन है।",
     "en": "It sits, and it travels far: by such contrary words the verse brings our imagination to a halt. Śaṅkara explains it from waking and sleep. When the mind runs off somewhere the Self seems to have gone far; when the senses lie down it seems spread on every side; in truth it is here all along. For Madhva it is the Lord's own power that opposites can live together in him. “Who but I can know him?” is not pride; Yama is saying how hard this is to know.",
     "facts": [
      {
       "fact": "Śaṅkara: when sense activity ceases its knowledge is general and it seems to be everywhere; when knowledge is particular it seems to go far with the mind’s motion, yet it is here; “who else but me” shows how hard it is to know",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.2.21, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145198.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: this shows his lordship; Viṣṇu brings about contrary things by his power",
       "type": "commentary",
       "source": "Madhva's bhāṣya on Kaṭha 1.2.21, tr. Srisa Chandra Vasu: https://www.wisdomlib.org/hinduism/book/kathopanishad-madhva-commentary/d/doc626495.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "1.2.22": [
    {
-    "hi": "शोक तब होता है जब ‘मेरा’ कुछ छिनता है। शरीर टिकनेवाले नहीं; उनमें जो रहता है उसका अपना कोई शरीर नहीं, जैसे आकाशका नहीं। शंकराचार्यके अनुसार ‘वही मैं हूँ’ यह जान लेनेपर शोकका कारण ही नहीं बचता। ‘व्यापक’ इसलिये कहा कि ‘महान्’ से कोई यह न समझे कि वह किसीसे बस कुछ बड़ा है। रामानुजाचार्यके अनुसार यह महान्, व्यापक आत्मा परब्रह्म है।",
+    "hi": "शोक तब होता है जब “मेरा” कुछ छिनता है। शरीर टिकनेवाले नहीं; उनमें जो रहता है उसका अपना कोई शरीर नहीं, जैसे आकाशका नहीं। शंकराचार्यके अनुसार “वही मैं हूँ” यह जान लेनेपर शोकका कारण ही नहीं बचता। “व्यापक” इसलिये कहा कि “महान्” से कोई यह न समझे कि वह किसीसे बस कुछ बड़ा है। रामानुजाचार्यके अनुसार यह महान्, व्यापक आत्मा परब्रह्म है।",
     "en": "Grief comes when something “mine” is taken. Bodies do not last; what lives in them has no body of its own, any more than space has. Whoever knows “I am that”, says Śaṅkara, has nothing left to grieve over. It is called all-pervading so that “great” may not be heard as merely bigger than something else. For Rāmānuja this great, all-pervading Self is the highest Brahman.",
     "facts": [
      {
       "fact": "Śaṅkara: the Self is bodiless like space, in the perishable bodies of gods, ancestors and men; “all-pervading” is added so that “great” is not taken as relative; knowing “I am he” there is no ground for grief",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.2.22, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145199.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: the Self known here as great and omnipresent is the highest Brahman, the subject of the section",
       "type": "commentary",
       "source": "Rāmānuja's Śrībhāṣya 1.2.10, tr. G. Thibaut (SBE 48): https://ibiblio.org/sripedia/ebooks/sbe48/sbe48076.htm",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "1.2.23": [
    {
-    "hi": "पढ़ना, समझना, बार-बार सुनना — इनमेंसे कोई आत्माको खरीद नहीं सकता। फिर वह किसे मिलता है? ‘जिसे वह चुनता है’। शंकराचार्य: जो सब कुछ छोड़कर केवल आत्माको चाहता है, आत्मा उसीके सामने अपना असली रूप खोल देता है। रामानुजाचार्य: चुना वही जाता है जो सबसे प्रिय हो; जिसे भगवान् सबसे प्यारे हैं, वह उन्हें सबसे प्यारा है। इसलिये यह ध्यान भक्ति ही है। मध्वाचार्यकी परम्परामें भी यह भगवान्‌की कृपा है, जो विद्वत्तासे नहीं, भक्तिसे मिलती है।",
-    "en": "Study, cleverness, hearing again and again: none of these can buy the Self. Who then finds it? “The one it chooses.” Śaṅkara: when someone longs for the Self alone and for nothing besides, the Self uncovers its true form to that seeker. Rāmānuja: the chosen is always the dearest; whoever holds the Lord dearest is dearest to him, and so this meditation is nothing other than devotion. In Madhva's tradition too it is the Lord's grace, which comes through devotion and not through scholarship.",
+    "hi": "पढ़ना, समझना, बार-बार सुनना — इनमेंसे कोई आत्माको खरीद नहीं सकता। फिर वह किसे मिलता है? “जिसे वह चुनता है”। शंकराचार्य: जो सब कुछ छोड़कर केवल आत्माको चाहता है, आत्मा उसीके सामने अपना असली रूप खोल देता है। रामानुजाचार्य: चुना वही जाता है जो सबसे प्रिय हो; जिसे भगवान् सबसे प्यारे हैं, वह उन्हें सबसे प्यारा है। इसलिये यह ध्यान भक्ति ही है।",
+    "en": "Study, cleverness, hearing again and again: none of these can buy the Self. Who then finds it? “The one it chooses.” Śaṅkara: when someone longs for the Self alone and for nothing besides, the Self uncovers its true form to that seeker. Rāmānuja: the chosen is always the dearest; whoever holds the Lord dearest is dearest to him, and so this meditation is nothing other than devotion.",
     "facts": [
      {
       "fact": "Śaṅkara: the Self is not gained by studying many Vedas, by a retentive intellect or by much learning; to one who seeks only the Self, free from desire, it reveals its own true nature",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.2.23, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145200.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: the chosen is the most beloved; he to whom the Self is most dear is most dear to the Self; the steady remembrance by which it is gained is bhakti, devotion",
       "type": "commentary",
       "source": "Rāmānuja's Śrībhāṣya 1.1.1 (Small Siddhānta), tr. G. Thibaut (SBE 48): https://ibiblio.org/sripedia/ebooks/sbe48/sbe48006.htm",
-      "check": null
-     },
-     {
-      "fact": "Madhva’s tradition: the grace of the Lord is needed, and it comes through bhakti, not scholarship",
-      "type": "commentary",
-      "source": "Translator's note on Kaṭha 1.2.23, Srisa Chandra Vasu: https://www.wisdomlib.org/hinduism/book/kathopanishad-madhva-commentary/d/doc626495.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "1.2.24": [
    {
-    "hi": "पिछले मन्त्रको सुनकर कोई सोच सकता था कि फिर आचरणका क्या महत्त्व। उत्तर तुरन्त आता है: बुराई न छूटी हो, इन्द्रियाँ बेकाबू हों, मन बिखरा हो, तो ज्ञानकी बातें काम नहीं आतीं। चौथी शर्त बारीक है। शंकराचार्यके अनुसार मन एकाग्र हो, पर एकाग्रताके फलमें अटका हो, तो भी वह शान्त नहीं। कृपा और तैयारी यहाँ साथ-साथ चलती हैं।",
-    "en": "After the last verse someone might wonder whether conduct matters at all. The answer comes at once: while wrongdoing is not given up, the senses run loose and the mind is scattered, talk of knowledge is of no help. The fourth condition is a fine one. Even a collected mind, says Śaṅkara, is not at peace if it is still set on what its collectedness will bring. Grace and preparation go side by side here.",
+    "hi": "पिछले मन्त्रको सुनकर कोई सोच सकता था कि फिर आचरणका क्या महत्त्व। उत्तर तुरन्त आता है: बुराई न छूटी हो, इन्द्रियाँ बेकाबू हों, मन बिखरा हो, तो ज्ञानकी बातें काम नहीं आतीं। चौथी शर्त बारीक है। शंकराचार्यके अनुसार मन एकाग्र हो, पर एकाग्रताके फलमें अटका हो, तो भी वह शान्त नहीं। आत्माकी चाह और जीवनकी तैयारी साथ-साथ चलती हैं।",
+    "en": "After the last verse someone might wonder whether conduct matters at all. The answer comes at once: while wrongdoing is not given up, the senses run loose and the mind is scattered, talk of knowledge is of no help. The fourth condition is a fine one. Even a collected mind, says Śaṅkara, is not at peace if it is still set on what its collectedness will bring. Longing for the Self and making one's life ready go side by side.",
     "facts": [
      {
       "fact": "Śaṅkara: the Self is not attained by one who has not turned from forbidden conduct, whose senses are unrestrained, whose mind is scattered, or whose mind, though concentrated, is set on the fruits of concentration",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.2.24, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145201.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "1.2.25": [
    {
-    "hi": "समाजमें जो सबसे ऊँचे माने जाते थे, ज्ञान और शक्तिके रखवाले, वे उसके लिये भात हैं; और मृत्यु, जिससे सब डरते हैं, साथकी चटनीभर। इस चौंकानेवाले चित्रमें ब्राह्मण और क्षत्रिय सारे जगत्‌की जगह खड़े हैं। शंकराचार्य और रामानुजाचार्य, दोनोंके अनुसार यह खाना भोग नहीं, प्रलयमें सबका परमात्मामें लौट जाना है। मध्वाचार्यकी परम्परामें यहाँ ब्रह्मा और वायुको भोजन, और रुद्रको चटनी समझा गया है। ऐसेको कौन कह सकता है कि वह यहाँ है या वहाँ?",
-    "en": "Those held highest in society, the keepers of learning and of power, are rice to him; and death, which everyone fears, is just the relish beside it. In this startling picture brāhmaṇas and warriors stand for the whole world. Śaṅkara and Rāmānuja agree that this eating is not enjoyment; it is the return of all things into the highest Self at the dissolution. In Madhva's tradition the food is Brahmā and Vāyu, and the relish is Rudra. Of such a one, who can say that he is here or there?",
+    "hi": "समाजमें जो सबसे ऊँचे माने जाते थे, ज्ञान और शक्तिके रखवाले, वे उसके लिये भात हैं; और मृत्यु, जिससे सब डरते हैं, साथकी चटनीभर। इस चौंकानेवाले चित्रमें ब्राह्मण और क्षत्रिय सारे जगत्‌की जगह खड़े हैं। शंकराचार्य और रामानुजाचार्य, दोनोंके अनुसार यह खाना भोग नहीं, प्रलयमें सबका परमात्मामें लौट जाना है। ऐसेको कौन कह सकता है कि वह यहाँ है या वहाँ?",
+    "en": "Those held highest in society, the keepers of learning and of power, are rice to him; and death, which everyone fears, is just the relish beside it. In this startling picture brāhmaṇas and warriors stand for the whole world. Śaṅkara and Rāmānuja agree that this eating is not enjoyment; it is the return of all things into the highest Self at the dissolution. Of such a one, who can say that he is here or there?",
     "facts": [
      {
       "fact": "Śaṅkara: the eater is the highest Self, who reabsorbs all that moves and does not move; brāhmaṇas and kṣatriyas are named as the foremost examples of the whole; death as condiment implies all beings",
       "type": "commentary",
       "source": "Śaṅkara's Brahmasūtra-bhāṣya 1.2.9, tr. G. Thibaut (SBE 34): https://sacred-texts.com/book/vedanta-sutras/i-2-9",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: the eating is the reabsorption of the whole world by the highest Brahman, not the enjoyment of the fruit of works",
       "type": "commentary",
       "source": "Rāmānuja's Śrībhāṣya 1.2.9, tr. G. Thibaut (SBE 48): https://ibiblio.org/sripedia/ebooks/sbe48/sbe48075.htm",
-      "check": null
-     },
-     {
-      "fact": "Madhva: Brahmā and Vāyu are as food to him and Rudra a condiment",
-      "type": "commentary",
-      "source": "translation of the verse following Madhva on Kaṭha 1.2.25, tr. Srisa Chandra Vasu: https://www.wisdomlib.org/hinduism/book/kathopanishad-madhva-commentary/d/doc626495.html",
-      "check": null
-     },
-     {
-      "fact": "Śaṅkara: one without the means described before, of worldly intellect, cannot know where the Self is",
-      "type": "commentary",
-      "source": "Śaṅkara's bhāṣya on Kaṭha 1.2.25, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145202.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -1071,39 +1053,39 @@
       "fact": "Śaṅkara: the two selves lodged in the intellect differ like shadow and light, one within saṃsāra, the other free from it; the passage distinguishes the attainer from the attained",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.3.1, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145204.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: the two are the embodied soul and the highest Self; only the soul drinks, but the highest Self causes it to drink, or the usage is like “the umbrella-bearers”",
       "type": "commentary",
       "source": "Rāmānuja's Śrībhāṣya 1.2.11, tr. G. Thibaut (SBE 48): https://ibiblio.org/sripedia/ebooks/sbe48/sbe48077.htm",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: the two are two aspects of the Lord, Ātmā and Antarātmā; he drinks only the good; he is shade to the virtuous and scorching heat to the sinner",
       "type": "commentary",
       "source": "Madhva's bhāṣya on Kaṭha 1.3.1, tr. Srisa Chandra Vasu: https://www.wisdomlib.org/hinduism/book/kathopanishad-madhva-commentary/d/doc626496.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "1.3.2": [
    {
-    "hi": "नदी पार करनेको पुल चाहिये, और पहुँचनेको किनारा भी। शंकराचार्यके अनुसार दोनों यहाँ हैं: नाचिकेत अग्नि यज्ञ करनेवालोंका पुल है, और अक्षर ब्रह्म उन लोगोंका निर्भय किनारा जो संसारसे पार जाना चाहते हैं। एकको जलाया जा सकता है, दूसरेको जाना जा सकता है; मनुष्यकी पहुँचमें दोनों हैं। मध्वाचार्यके अनुसार ‘सेतु’ का अर्थ आश्रय है: भगवान् अपने भक्तोंके आश्रय हैं।",
+    "hi": "नदी पार करनेको पुल चाहिये, और पहुँचनेको किनारा भी। शंकराचार्यके अनुसार दोनों यहाँ हैं: नाचिकेत अग्नि यज्ञ करनेवालोंका पुल है, और अक्षर ब्रह्म उन लोगोंका निर्भय किनारा जो संसारसे पार जाना चाहते हैं। एकको जलाया जा सकता है, दूसरेको जाना जा सकता है; मनुष्यकी पहुँचमें दोनों हैं। मध्वाचार्यके अनुसार “सेतु” का अर्थ आश्रय है: भगवान् अपने भक्तोंके आश्रय हैं।",
     "en": "To cross a river one needs a bridge, and also a shore to arrive at. Śaṅkara finds both here: the Nāciketa fire is the bridge for those who sacrifice, and the imperishable Brahman is the fearless shore for those who want to pass beyond saṃsāra. The first can be lit, the second can be known; both are within human reach. For Madhva setu means refuge: the Lord is the refuge of his worshippers.",
     "facts": [
      {
       "fact": "Śaṅkara: the Nāciketa fire, a bridge for sacrificers to cross grief, can be lit; the fearless support of those who wish to cross saṃsāra, the immortal Brahman, can be known; both the lower and the higher Brahman are to be known",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.3.2, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145205.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: setu means refuge, not bridge; ījānānām means the worshippers of Viṣṇu",
       "type": "commentary",
       "source": "Madhva's bhāṣya on Kaṭha 1.3.2, tr. Srisa Chandra Vasu: https://www.wisdomlib.org/hinduism/book/kathopanishad-madhva-commentary/d/doc626496.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -1117,7 +1099,7 @@
       "fact": "Śaṅkara: the lord of the chariot is the self bound in saṃsāra, fit for knowledge and works that lead to liberation or to saṃsāra; the intellect is the driver, since nearly all bodily action is directed by it; the senses act when held by the mind, as horses by reins",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.3.3, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145206.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -1131,7 +1113,7 @@
       "fact": "Śaṅkara: the senses draw the body as horses a chariot; the enjoyer is the self joined with body, senses and mind; the pure Self is not the enjoyer, enjoyment coming only from such conditions; only so can the highest place be reached",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.3.4, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145207.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -1145,13 +1127,13 @@
       "fact": "Śaṅkara: the driver, the intellect, does not discriminate what to do and what to leave, the mind is like reins not firmly held, so the senses become uncontrollable like vicious horses",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.3.5, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145208.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: for the knowing driver with a restrained mind the senses can be let go or stopped, like good horses",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.3.6, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145209.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -1165,149 +1147,152 @@
       "fact": "Śaṅkara: the lord of the chariot with such a driver, his mind uncontrolled and therefore always impure, does not reach the goal and enters saṃsāra, births and deaths",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.3.7, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145210.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the one whose discriminating intellect is the driver, mind controlled and always pure, reaches the goal from which he is not born again",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.3.8, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145211.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "1.3.9": [
    {
-    "hi": "रास्तेका अन्त कहाँ है? यहाँ उसका नाम लिया गया: विष्णुका परम पद। शंकराचार्यके अनुसार ‘विष्णु’ का अर्थ सबमें व्यापक परमात्मा, वासुदेव है, और उस पदको पाना संसारके सब बन्धनोंसे छूट जाना है। रामानुजाचार्यके अनुसार यहाँ दो अलग दिखते हैं: चलनेवाला जीव, और वह परमात्मा जिसतक उसे पहुँचना है। रथ, घोड़े, लगाम — सारी तैयारी इसी पहुँचके लिये थी।",
+    "hi": "रास्तेका अन्त कहाँ है? यहाँ उसका नाम लिया गया: विष्णुका परम पद। शंकराचार्यके अनुसार “विष्णु” का अर्थ सबमें व्यापक परमात्मा, वासुदेव है, और उस पदको पाना संसारके सब बन्धनोंसे छूट जाना है। रामानुजाचार्यके अनुसार यहाँ दो अलग दिखते हैं: चलनेवाला जीव, और वह परमात्मा जिसतक उसे पहुँचना है। रथ, घोड़े, लगाम — सारी तैयारी इसी पहुँचके लिये थी।",
     "en": "Where does the road end? Here it is named: the supreme abode of Viṣṇu. For Śaṅkara “Viṣṇu” is the all-pervading highest Self, Vāsudeva, and to reach that abode is to be free of every tie of saṃsāra. Rāmānuja sees two distinct beings here: the soul that travels and the highest Self at whom it must arrive. Chariot, horses and reins were all made ready for this arrival.",
     "facts": [
      {
       "fact": "Śaṅkara: he reaches the end of the road of saṃsāra, freed from all its ties; the highest place of Viṣṇu is the nature of the all-pervading Brahman, the Paramātman called Vāsudeva",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.3.9, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145212.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: the embodied self and the highest Self are shown here as the one who attains and the one to be attained",
       "type": "commentary",
       "source": "Rāmānuja's Śrībhāṣya 1.2.12, tr. G. Thibaut (SBE 48): https://ibiblio.org/sripedia/ebooks/sbe48/sbe48078.htm",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "1.3.10": [
    {
-    "hi": "अब बाहरसे भीतरकी सीढ़ी। हर पायदान पिछलेसे सूक्ष्म है और उसे पकड़े हुए है। रामानुजाचार्य इसे अनुभवसे समझाते हैं: इन्द्रियाँ वशमें हों तो भी विषय सामने आते ही डिग जाती हैं; मन विषयमें लगा हो तो विषय दूर होनेपर भी खींचता है; और निश्चय न हो तो मन भी कुछ नहीं कर पाता। उनके अनुसार ‘महान् आत्मा’ जीव है, जिसके लिये बुद्धि काम करती है। शंकराचार्य इसे हिरण्यगर्भकी बुद्धि भी मानते हैं। मध्वाचार्यके अनुसार यह इन सबपर अधिकार रखनेवाले देवताओंका क्रम है। भगवद्गीता भी ऐसी ही सीढ़ी गिनाती है।",
+    "hi": "अब बाहरसे भीतरकी सीढ़ी। हर पायदान पिछलेसे सूक्ष्म है और उसे पकड़े हुए है। रामानुजाचार्य इसे अनुभवसे समझाते हैं: इन्द्रियाँ वशमें हों तो भी विषय सामने आते ही डिग जाती हैं; मन विषयमें लगा हो तो विषय दूर होनेपर भी खींचता है; और निश्चय न हो तो मन भी कुछ नहीं कर पाता। उनके अनुसार “महान् आत्मा” जीव है, जिसके लिये बुद्धि काम करती है। शंकराचार्य इसे हिरण्यगर्भकी बुद्धि भी मानते हैं। मध्वाचार्यके अनुसार यह इन सबपर अधिकार रखनेवाले देवताओंका क्रम है। भगवद्गीता भी ऐसी ही सीढ़ी गिनाती है।",
     "en": "Now comes a ladder from outside to inside. Each rung is finer than the last and has a hold on it. Rāmānuja explains it from experience: even governed senses waver once their objects stand before them; when the mind leans towards an object, it pulls though it be far away; and without decision the mind itself can do little. For him the “great Self” is the individual soul, whom the intellect serves. Śaṅkara also allows it to be the intellect of Hiraṇyagarbha. For Madhva this is the order of the deities who preside over all these. The Bhagavad Gītā counts out a similar ladder.",
     "facts": [
      {
       "fact": "Śaṅkara: the goal, the inner Self, is reached by going from the gross senses to what is ever subtler and more inward",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.3.10, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145213.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: objects are higher since even controlled senses are hard to master before them; mind, since when it inclines to objects their distance makes little difference; intellect, since without decision the mind has little power; the great Self is the individual soul the intellect serves",
       "type": "commentary",
       "source": "Rāmānuja's Śrībhāṣya 1.4.1, tr. G. Thibaut (SBE 48): https://ibiblio.org/sripedia/ebooks/sbe48/sbe48143.htm",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the great Self is the enjoying self, master of the intellect, or else the intellect of Hiraṇyagarbha",
       "type": "commentary",
       "source": "Śaṅkara's Brahmasūtra-bhāṣya 1.4.1, tr. G. Thibaut (SBE 34): https://sacred-texts.com/book/vedanta-sutras/i-4-1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: the verse gives the gradation of the presiding deities of the senses, objects, mind, intellect and Mahat",
       "type": "commentary",
       "source": "Madhva's bhāṣya on Kaṭha 1.3.10, tr. Srisa Chandra Vasu: https://www.wisdomlib.org/hinduism/book/kathopanishad-madhva-commentary/d/doc626496.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "senses, mind, intellect, and he who is beyond the intellect",
       "type": "scripture",
       "source": "bhagavad-gita 3.42",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "1.3.11": [
    {
-    "hi": "सीढ़ीके ऊपर ‘अव्यक्त’ है, जो अभी प्रकट नहीं। शंकराचार्य इसे जगत्‌की बीज-शक्ति कहते हैं, जो ईश्वरके अधीन है; वे उसे अविद्या और माया भी कहते हैं, एक लम्बी नींद जिसमें जीव अपनेको भूले रहते हैं। रामानुजाचार्यके अनुसार यहाँ अव्यक्त शरीर है, क्योंकि रथके चित्रमें बस उसीका नाम बाकी था। मध्वाचार्यके अनुसार उसकी अधिष्ठात्री श्रीदेवी हैं, और पुरुष विष्णु हैं, जो सब प्रकारसे पूर्ण हैं। सीढ़ी पुरुषपर रुक जाती है। उसके आगे कुछ नहीं, इसलिये खोज भी वहीं विश्राम पाती है।",
-    "en": "Near the top of the ladder stands the avyakta, what is not yet manifest. Śaṅkara calls it the seed-power of the world, dependent on the Lord; he also calls it ignorance and māyā, a long sleep in which souls have forgotten themselves. For Rāmānuja the unmanifest here is the body, the one part of the chariot picture still left unnamed. For Madhva, Śrī presides over it, and the Puruṣa is Viṣṇu, full in every way. At the Puruṣa the ladder stops. Beyond him there is nothing, and so the search too comes to rest there.",
+    "hi": "सीढ़ीके ऊपर “अव्यक्त” है, जो अभी प्रकट नहीं। शंकराचार्य इसे जगत्‌की बीज-शक्ति कहते हैं, जो ईश्वरके अधीन है; वे उसे अविद्या और माया भी कहते हैं, एक लम्बी नींद जिसमें जीव अपनेको भूले रहते हैं। रथके चित्रमें बस शरीरका नाम बाकी था; इसलिये शंकराचार्य और रामानुजाचार्य, दोनों यहाँ अव्यक्तको शरीरकी जगह रखते हैं। मध्वाचार्यके अनुसार उसकी अधिष्ठात्री श्रीदेवी हैं, और पुरुष विष्णु हैं, जो सब प्रकारसे पूर्ण हैं। सीढ़ी पुरुषपर रुक जाती है। उसके आगे कुछ नहीं, इसलिये खोज भी वहीं विश्राम पाती है।",
+    "en": "Near the top of the ladder stands the avyakta, what is not yet manifest. Śaṅkara calls it the seed-power of the world, dependent on the Lord; he also calls it ignorance and māyā, a long sleep in which souls have forgotten themselves. Of the chariot picture only the body was still unnamed, and so both Śaṅkara and Rāmānuja put the unmanifest here in its place. For Madhva, Śrī presides over it, and the Puruṣa is Viṣṇu, full in every way. At the Puruṣa the ladder stops. Beyond him there is nothing, and so the search too comes to rest there.",
     "facts": [
      {
       "fact": "Śaṅkara: the undeveloped is the causal power of the Lord, dependent on him, of the nature of nescience and māyā, a universal sleep in which souls lie unaware of their own character",
       "type": "commentary",
       "source": "Śaṅkara's Brahmasūtra-bhāṣya 1.4.3, tr. G. Thibaut (SBE 34): https://sacred-texts.com/book/vedanta-sutras/i-4-3",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: the Unevolved is the body, the only member of the chariot simile not otherwise named; the Person is the highest, the inner ruler",
       "type": "commentary",
       "source": "Rāmānuja's Śrībhāṣya 1.4.1, tr. G. Thibaut (SBE 48): https://ibiblio.org/sripedia/ebooks/sbe48/sbe48143.htm",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: he too takes the undeveloped as filling the place of the body in the simile, not as the Sāṅkhya pradhāna",
       "type": "commentary",
       "source": "Śaṅkara's Brahmasūtra-bhāṣya 1.4.1, tr. G. Thibaut (SBE 34): https://sacred-texts.com/book/vedanta-sutras/i-4-1",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary gave the reading “body” as Rāmānuja’s alone; Śaṅkara has it as well"
      },
      {
       "fact": "Madhva: Śrī (Ramā) presides over Avyakta; Viṣṇu is called Puruṣa because he is full, and none equals him",
       "type": "commentary",
       "source": "Madhva's bhāṣya on Kaṭha 1.3.11, tr. Srisa Chandra Vasu: https://www.wisdomlib.org/hinduism/book/kathopanishad-madhva-commentary/d/doc626496.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "1.3.12": [
    {
-    "hi": "सबमें है, फिर भी दिखता नहीं; तो क्या कहीं दूर छिपा है? नहीं। शंकराचार्यके अनुसार कमी देखनेवाली बुद्धिमें है, जो अभी साफ नहीं; वे चकित होते हैं कि माया कितनी गहरी है, जीव शरीरको ही ‘मैं’ मानकर घूमता रहता है। बुद्धि एकाग्र होकर सूईकी नोक-जैसी बारीक हो जाय, तो वही आत्मा दीखता है। यहाँ निराशा नहीं, भरोसा है: वह देखा जाता है।",
-    "en": "It is in everyone and yet unseen; is it hidden somewhere far away, then? No. The lack, says Śaṅkara, is in the intellect that looks, which is not yet clean. He marvels at how deep māyā goes, that living beings wander about taking the body to be “I”. Let the intellect be gathered to a point, fine as the tip of a needle, and that same Self is seen. There is no despair here but assurance: it is seen.",
+    "hi": "सबमें है, फिर भी दिखता नहीं; तो क्या कहीं दूर छिपा है? नहीं। शंकराचार्यके अनुसार कमी देखनेवाली बुद्धिमें है, जो अभी साफ नहीं; वे चकित होते हैं कि माया कितनी गहरी है, जीव शरीरको ही “मैं” मानकर घूमता रहता है। बुद्धि एकाग्र होकर बारीक हो जाय, तो वही आत्मा दीखता है। यहाँ निराशा नहीं, भरोसा है: वह देखा जाता है।",
+    "en": "It is in everyone and yet unseen; is it hidden somewhere far away, then? No. The lack, says Śaṅkara, is in the intellect that looks, which is not yet clean. He marvels at how deep māyā goes, that living beings wander about taking the body to be “I”. Let the intellect be gathered to a point and made fine, and that same Self is seen. There is no despair here but assurance: it is seen.",
     "facts": [
      {
       "fact": "Śaṅkara: it is said not to shine because an impure intellect cannot know it; a concentrated and subtle intellect sees it; he marvels how deep māyā is, by which beings, though Brahman, take body and senses for the self",
       "type": "commentary",
-      "source": "Śaṅkara's bhāṣya on Kaṭha 1.3.10–12, printed together on the page of 1.3.10, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145213.html",
-      "check": null
+      "source": "Śaṅkara's bhāṣya on Kaṭha 1.3.12, printed at the end of the page of 1.3.10, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145213.html",
+      "check": "corrected",
+      "was": "the commentary added a needle, which is not in the source; the source line said the page prints 1.3.10–12, but it carries the commentary’s end on 1.3.12 under 1.3.10"
      },
      {
       "fact": "Śaṅkara: the Self hidden in all beings is seen by subtle seers with a sharp and subtle intellect",
       "type": "commentary",
       "source": "Śaṅkara's Brahmasūtra-bhāṣya 1.4.1, tr. G. Thibaut (SBE 34): https://sacred-texts.com/book/vedanta-sutras/i-4-1",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "1.3.13": [
    {
-    "hi": "बारीक बुद्धिसे देखना हो तो करना क्या है? यहाँ तरीका है: बाहरसे भीतर, एक-एक कदम। पहले बोलना और बाकी इन्द्रियाँ चुप होकर मनमें लौटें, फिर मनकी दौड़ निश्चयमें थमे, फिर ‘मैं’ भी बड़ेमें खो जाय, और अन्तमें सब उस शान्त आत्मामें ठहरे। शंकराचार्यके अनुसार वह बुद्धिके हर बदलावका साक्षी है, स्वयं बदलता नहीं। रामानुजाचार्यके अनुसार अन्तिम कदम जीवका अपनेको परब्रह्ममें टिका देना है। मध्वाचार्यके अनुसार यहाँ ध्यान यह करना है कि हर देवता अपनेसे ऊपरवालेके अधीन है, और सब विष्णुके।",
-    "en": "If it is to be seen with a fine intellect, what is one to do? Here is the way, from outside to inside, one step at a time. First speech and the other senses fall silent and go back into the mind; then the mind's running stops in clear decision; then the “I” too is lost in what is larger; and at last all rests in the peaceful Self. That Self, says Śaṅkara, witnesses every change of the intellect and does not itself change. For Rāmānuja the last step is the soul resting itself in the highest Brahman. For Madhva one is to meditate that each deity is ruled by the one above, and all of them by Viṣṇu.",
+    "hi": "बारीक बुद्धिसे देखना हो तो करना क्या है? यहाँ तरीका है: बाहरसे भीतर, एक-एक कदम। पहले बोलना और बाकी इन्द्रियाँ चुप होकर मनमें लौटें, फिर मनकी दौड़ निश्चयमें थमे, फिर निश्चय करनेवाली बुद्धि भी महान् आत्मामें लीन हो, और अन्तमें सब उस शान्त आत्मामें ठहरे। शंकराचार्यके अनुसार वह शान्त आत्मा बुद्धिके हर बदलावका साक्षी है, स्वयं बदलता नहीं। रामानुजाचार्यके अनुसार अन्तिम कदम जीवका अपनेको परब्रह्ममें टिका देना है। मध्वाचार्यके अनुसार यहाँ ध्यान यह करना है कि हर देवता अपनेसे ऊपरवालेके अधीन है, और सब विष्णुके।",
+    "en": "If it is to be seen with a fine intellect, what is one to do? Here is the way, from outside to inside, one step at a time. First speech and the other senses fall silent and go back into the mind; then the mind's running stops in clear decision; then the deciding intellect too sinks into the great Self; and at last all rests in the peaceful Self. That Self, says Śaṅkara, witnesses every change of the intellect and does not itself change. For Rāmānuja the last step is the soul resting itself in the highest Brahman. For Madhva one is to meditate that each deity is ruled by the one above, and all of them by Viṣṇu.",
     "facts": [
      {
       "fact": "Śaṅkara: speech stands for all the senses; they are sunk in the mind, the mind in the intellect, that in the great self (Hiraṇyagarbha), and that in the peaceful Self, unmodified, witness of all modifications of the intellect",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.3.13, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145216.html",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary had the “I” lost in what is larger; the verse and Śaṅkara speak of the intellect sunk in the great Self"
      },
      {
       "fact": "Rāmānuja: the intellect is restrained in the great self, the individual self, and that in the quiet Self, the highest Brahman",
       "type": "commentary",
       "source": "Rāmānuja's Śrībhāṣya 1.4.1, tr. G. Thibaut (SBE 48): https://ibiblio.org/sripedia/ebooks/sbe48/sbe48143.htm",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: it means meditating that the lower is governed by the higher, the deities up to Ramā, and she by Viṣṇu, since men cannot control the deities",
       "type": "commentary",
       "source": "Madhva's bhāṣya on Kaṭha 1.3.13, tr. Srisa Chandra Vasu: https://www.wisdomlib.org/hinduism/book/kathopanishad-madhva-commentary/d/doc626496.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -1321,7 +1306,7 @@
       "fact": "Śaṅkara: beings asleep in beginningless ignorance, the seed of all misery, are told to rise and go to excellent teachers who know the Self; the scripture speaks out of compassion like a mother; the path is hard like a razor’s edge because the thing to be known is very subtle",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.3.14, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145217.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -1335,73 +1320,68 @@
       "fact": "Śaṅkara: removing the qualities one by one from earth to space shows growing subtlety; what has sound and the rest decays, Brahman lacks them and is eternal; knowing it as the Self one is freed from death, that is, ignorance, desire and works",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.3.15, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145218.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: the Lord is beyond Mahat because he is higher than Śrī, who is beyond Mahat",
       "type": "commentary",
       "source": "Madhva's bhāṣya on Kaṭha 1.3.15, tr. Srisa Chandra Vasu: https://www.wisdomlib.org/hinduism/book/kathopanishad-madhva-commentary/d/doc626496.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "1.3.16": [
    {
-    "hi": "पहला अध्याय अपनी ही कथाकी ओर मुड़कर देखता है। इसे सुनना और सुनाना, दोनोंका फल एक कहा गया; ज्ञान पानेवाला उसे आगे भी देता है। शंकराचार्यके अनुसार यह इस विद्याकी स्तुति है। ‘सनातन’ इसलिये कि यह वेदमें कही गयी है, और ‘ब्रह्मलोक’ का अर्थ वे स्वयं ब्रह्म लेते हैं।",
+    "hi": "पहला अध्याय अपनी ही कथाकी ओर मुड़कर देखता है। इसे सुनना और सुनाना, दोनोंका फल एक कहा गया; ज्ञान पानेवाला उसे आगे भी देता है। शंकराचार्यके अनुसार यह इस विद्याकी स्तुति है। “सनातन” इसलिये कि यह वेदमें कही गयी है, और “ब्रह्मलोक” का अर्थ वे स्वयं ब्रह्म लेते हैं।",
     "en": "The first part turns to look back at its own story. Hearing it and telling it are given one and the same fruit; whoever receives knowledge also hands it on. This is praise of the teaching, says Śaṅkara. The story is called eternal because it is told in the Veda, and by “the world of Brahman” he understands Brahman itself.",
     "facts": [
      {
       "fact": "Śaṅkara: the scripture praises this knowledge; the story is ancient as being Vedic; telling means reciting it to brāhmaṇas, hearing means from teachers; the world of Brahman is Brahman itself",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.3.16, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145219.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "1.3.17": [
    {
-    "hi": "श्राद्धमें इसका पाठ क्यों? वह समय पितरोंको याद करनेका है, जब हर घरमें नचिकेताका ही प्रश्न उठता है: जो चले गये, वे कहाँ हैं? शंकराचार्यके अनुसार पवित्र होकर, शब्द और अर्थ दोनोंके साथ इसे सुनानेसे वह श्राद्ध अनन्त फल देता है। ‘परम रहस्य’ का अर्थ छिपाना नहीं; यह वहाँ सुनाया जाय जहाँ लोग इसे आदरसे सुनें।",
+    "hi": "श्राद्धमें इसका पाठ क्यों? वह समय पितरोंको याद करनेका है, जब हर घरमें नचिकेताका ही प्रश्न उठता है: जो चले गये, वे कहाँ हैं? शंकराचार्यके अनुसार पवित्र होकर, शब्द और अर्थ दोनोंके साथ इसे सुनानेसे वह श्राद्ध अनन्त फल देता है। “परम रहस्य” का अर्थ छिपाना नहीं; यह वहाँ सुनाया जाय जहाँ लोग इसे आदरसे सुनें।",
     "en": "Why recite it at a śrāddha? That is when a family remembers its dead, and Naciketā's own question rises in every house: those who have gone, where are they? When someone purified recites it there, both words and meaning, the rite bears endless fruit, says Śaṅkara. “Supreme secret” does not mean that it must be hidden, but that it should be told where people will hear it with reverence.",
     "facts": [
      {
       "fact": "Śaṅkara: one who, being clean, has it recited, text and meaning, in an assembly of brāhmaṇas or at a śrāddha makes that rite bear endless fruit",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 1.3.17, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145220.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Naciketā’s question is about those who have died",
       "type": "scripture",
       "source": "katha-upanishad 1.1.20",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "2.1.1": [
    {
-    "hi": "आत्मा इतना पास है, तो दिखता क्यों नहीं? इसलिये कि हमारे सब झरोखे बाहर खुलते हैं। आँख और कान बने ही बाहरके लिये हैं; यह दोष नहीं, उनका स्वभाव है। शंकराचार्यके अनुसार भीतर देखना नदीकी धारको उलटी ओर मोड़ने-जैसा है, और बाहर-भीतर दोनों ओर एक साथ नहीं देखा जा सकता। इसके लिये एक गहरी चाह चाहिये: अमर होनेकी। मध्वाचार्यके अनुसार स्वयम्भू भगवान् ही बाहर बहती इन्द्रियोंको वशमें करते हैं; भीतर देखनेकी शक्ति भी उनकी देन है।",
-    "en": "If the Self is so near, why do we not see it? Because all our windows open outward. Eye and ear are made for what is outside; that is their nature, not a fault. To look within, says Śaṅkara, is like turning a river's current back, and nobody can look outward and inward at once. It takes a deep longing, the longing to be deathless. In Madhva's reading it is the self-existent Lord who subdues the outgoing senses; the power to look within is also his gift.",
+    "hi": "आत्मा इतना पास है, तो दिखता क्यों नहीं? इसलिये कि हमारे सब झरोखे बाहर खुलते हैं। आँख और कान बने ही बाहरके लिये हैं; यही उनका स्वभाव है। शंकराचार्य इसे आत्माको देखनेमें रुकावट कहते हैं, मानो ईश्वरने इन्द्रियोंको दण्ड दिया हो। उनके अनुसार भीतर देखना नदीकी धारको उलटी ओर मोड़ने-जैसा है, और बाहर-भीतर दोनों ओर एक साथ नहीं देखा जा सकता। इसके लिये एक गहरी चाह चाहिये: अमर होनेकी। मध्वाचार्य मन्त्रकी क्रिया “व्यतृणत्” का अर्थ वशमें करना लेते हैं: बाहर बहती इन्द्रियोंको स्वयम्भू भगवान् ही दबाते हैं।",
+    "en": "If the Self is so near, why do we not see it? Because all our windows open outward. Eye and ear are made for what is outside; that is their nature. Śaṅkara calls it the hindrance to seeing the Self, as if the Lord had passed a sentence on the senses. To look within, he says, is like turning a river's current back, and nobody can look outward and inward at once. It takes a deep longing, the longing to be deathless. Madhva takes the verse's verb, vyatṛṇat, to mean “subdued”: it is the self-existent Lord who brings the outgoing senses low.",
     "facts": [
      {
-      "fact": "Śaṅkara: he explains what hinders the seeing of the Self; the senses by nature go out to their objects; the discerning one turns them back like the current of a river, as one cannot attend to outer objects and see the inner Self at once; he does so desiring immortality",
+      "fact": "Śaṅkara: he explains what hinders the seeing of the Self; the senses by nature go out to their objects, the Lord having damned them; the discerning one turns them back like the current of a river, as one cannot attend to outer objects and see the inner Self at once; he does so desiring immortality",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 2.1.1, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145222.html",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary said the outward turn of the senses is no fault; Śaṅkara calls it the hindrance and says the Lord has damned the senses"
      },
      {
       "fact": "Madhva: vyatṛṇat means subdued, made low, not injured; the Lord subdued the outgoing senses",
       "type": "commentary",
       "source": "Madhva's bhāṣya on Kaṭha 2.1.1, tr. Srisa Chandra Vasu: https://www.wisdomlib.org/hinduism/book/kathopanishad-madhva-commentary/d/doc626497.html",
-      "check": null
-     },
-     {
-      "fact": "Madhva’s tradition: the power to see God within is given by God, who turns the current of the senses inward",
-      "type": "commentary",
-      "source": "Translator's note on Kaṭha 2.1.1 (Mantra 4.1), Srisa Chandra Vasu: https://www.wisdomlib.org/hinduism/book/kathopanishad-madhva-commentary/d/doc626497.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -1415,7 +1395,7 @@
       "fact": "Śaṅkara: ignorance and desire for outer enjoyments hinder the sight of the Self; the snare is the combined force of ignorance, desire and works, bringing a stream of birth, death, old age and sickness; the wise, knowing the sure immortality of the inner Self, do not desire the transient things of saṃsāra",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Kaṭha 2.1.2, tr. S. Sitarama Sastri: https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya/d/doc145223.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -1426,5 +1406,6 @@
   "1.3.6": "the other half of the pair opened at 1.3.5",
   "1.3.8": "the other half of the pair opened at 1.3.7"
  },
- "checked": false
+ "checked": true,
+ "applied": true
 }

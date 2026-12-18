@@ -9,13 +9,13 @@
       "fact": "Hanumān's fist left Meghanāda senseless",
       "type": "scripture",
       "source": "manas sundar.19.cau4",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Hanumān smashed his chariot and kicked him in the chest, and he was carried home stunned",
       "type": "scripture",
       "source": "manas lanka.43.cau2-lanka.43.cau4",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -23,20 +23,6 @@
   "lanka.51.cau4": [
    {
     "key": "garuda-serpents"
-   }
-  ],
-  "lanka.53.cau4": [
-   {
-    "hi": "पुराणोंमें जम्बूद्वीप, जिसमें हमारा भारतवर्ष है, पर्वतोंसे बँटे नौ खण्डोंमें बताया गया है। नौ खण्डोंमें गूँजनेका मतलब है कि शोर सारी धरतीपर फैल गया।",
-    "en": "The Purāṇas divide Jambūdvīpa, the land in which Bhārata lies, into nine regions parted by mountains. A din that fills the nine regions has spread over the whole earth.",
-    "facts": [
-     {
-      "fact": "Jambūdvīpa has nine regions separated by mountain ranges",
-      "type": "scripture",
-      "source": "bhagavata-purana 5.16.6",
-      "check": null
-     }
-    ]
    }
   ],
   "lanka.54.cau1": [
@@ -48,7 +34,7 @@
       "fact": "Palāśa (Butea monosperma) has bright orange-red flowers, mostly February to April, often when nearly leafless",
       "type": "history",
       "source": "https://en.wikipedia.org/wiki/Butea_monosperma",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -67,19 +53,19 @@
       "fact": "At the dissolution fire from the mouth of Saṅkarṣaṇa (Śeṣa) burns the worlds",
       "type": "scripture",
       "source": "bhagavata-purana 3.11.29; 12.4.9-12.4.10",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The verse speaks of Śeṣa at the dissolution",
       "type": "commentary",
       "source": "manas lanka.55.cau1 (Gita Press)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The swoon is the Lord's play",
       "type": "scripture",
       "source": "manas lanka.55.cau2",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -93,19 +79,19 @@
       "fact": "In the Mānas Suṣeṇa is a physician living in Laṅkā",
       "type": "scripture",
       "source": "manas lanka.55.cau4",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "In Vālmīki Suṣeṇa is a monkey chief, father of Tārā, Vāli's wife",
       "type": "scripture",
       "source": "valmiki-ramayana kishkindha.42.2; yuddha.42.26",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "There Suṣeṇa sends Hanumān for the herbs for Lakṣmaṇa",
       "type": "scripture",
       "source": "valmiki-ramayana yuddha.101.31-yuddha.101.33",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -119,19 +105,19 @@
       "fact": "A mountain of herbs in the Himālaya between Ṛṣabha and Kailāsa; mṛtasañjīvanī and viśalyakaraṇī grow there",
       "type": "scripture",
       "source": "valmiki-ramayana yuddha.74.29-yuddha.74.33",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The same herbs are fetched for Lakṣmaṇa",
       "type": "scripture",
       "source": "valmiki-ramayana yuddha.101.31-yuddha.101.33",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Commonly called sañjīvanī",
       "type": "tradition",
       "source": "https://en.wikipedia.org/wiki/Sanjivani_(Hinduism)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -142,16 +128,43 @@
     "en": "Kālanemi was a demon on Rāvaṇa's side, skilled in illusion. Rāvaṇa wants him to hold Hanumān up on the way, so that the herb comes too late. This episode is not in Vālmīki's Rāmāyaṇa; it is in the Adhyātma Rāmāyaṇa.",
     "facts": [
      {
-      "fact": "Kālanemi was set by Rāvaṇa to stop Hanumān; the story is not in Vālmīki but is in the Adhyātma Rāmāyaṇa",
-      "type": "tradition",
-      "source": "https://en.wikipedia.org/wiki/Kalanemi_(Ramayana)",
-      "check": null
+      "fact": "In the Adhyātma Rāmāyaṇa Rāvaṇa goes by night to Kālanemi's house and asks him to delay Hanumān by illusion, in a sage's dress, until the time is past",
+      "type": "scripture",
+      "source": "Adhyātma Rāmāyaṇa, Yuddhakāṇḍa 6.36-6.41, https://sanskritdocuments.org/doc_raama/adhyaatmaRamyuddha.html",
+      "check": "corrected",
+      "was": "the Adhyātma Rāmāyaṇa was cited from Wikipedia; now from its own text"
      },
      {
       "fact": "He works an illusion on the road to delay Hanumān",
       "type": "scripture",
       "source": "manas lanka.56.cau2-lanka.57.cau4",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "The episode is not in Vālmīki's Rāmāyaṇa",
+      "type": "history",
+      "source": "https://en.wikipedia.org/wiki/Kalanemi_(Ramayana); the library's Vālmīki names only the asura Kālanemi slain by Viṣṇu (uttara.6.36)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "lanka.58.cau1": [
+   {
+    "hi": "यह मगरी असलमें एक अप्सरा थी, जो एक मुनिके शापसे मगरी बनी थी। मानस मुनिका नाम नहीं बताता। अध्यात्मरामायणमें भी मुनिका नाम नहीं है, पर अप्सराका नाम धान्यमाली दिया है।",
+    "en": "The crocodile was really an apsaras, a nymph of heaven, whom a sage's curse had turned into a crocodile. The Mānas does not name the sage. Nor does the Adhyātma Rāmāyaṇa, though it gives the nymph's name as Dhānyamālī.",
+    "facts": [
+     {
+      "fact": "She is freed from a great sage's curse and is called an apsaras",
+      "type": "scripture",
+      "source": "manas lanka.57.do57-lanka.58.cau2",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The apsaras is Dhānyamālī, cursed by an unnamed sage",
+      "type": "scripture",
+      "source": "Adhyātma Rāmāyaṇa, Yuddhakāṇḍa 7.22-7.26, https://sanskritdocuments.org/doc_raama/adhyaatmaRamyuddha.html",
+      "check": "confirmed"
      }
     ]
    }
@@ -165,13 +178,13 @@
       "fact": "Gurudakṣiṇā, the teacher's fee, is given when the teaching is complete",
       "type": "tradition",
       "source": "mahabharata 1.137.1-1.137.3 (Droṇa asks his fee once his pupils are trained)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Hanumān offers the fee first, and kills him",
       "type": "scripture",
       "source": "manas lanka.58.cau1-lanka.58.cau3",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -185,19 +198,19 @@
       "fact": "The one oblation was shared out among the three queens, and they conceived",
       "type": "scripture",
       "source": "manas bal.189.cau4-bal.190.cau3",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Lakṣmaṇa is Sumitrā's son",
       "type": "scripture",
       "source": "manas bal.17.cau4",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Vālmīki too has Rāma call Lakṣmaṇa a real brother in this lament",
       "type": "scripture",
       "source": "valmiki-ramayana yuddha.101.15",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -216,13 +229,13 @@
       "fact": "Sumitrā's sons are Lakṣmaṇa and Śatrughna",
       "type": "scripture",
       "source": "valmiki-ramayana bala.18.14",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāma speaks as a mortal man would; he is showing the ways of a man",
       "type": "scripture",
       "source": "manas lanka.61.cau1; lanka.61.cau9",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -236,13 +249,19 @@
       "fact": "Karuṇa, grief, is one of the eight or nine rasas of poetry",
       "type": "language",
       "source": "Monier-Williams and Apte, करुण",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The army was distraught and Hanumān came like vīra rasa amid karuṇa",
       "type": "scripture",
       "source": "manas lanka.61.so61",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "Vīra is the sentiment of heroism",
+      "type": "language",
+      "source": "Apte, वीर",
+      "check": "confirmed"
      }
     ]
    }
@@ -256,13 +275,13 @@
       "fact": "Brahmā had Sarasvatī turn Kumbhakarṇa's mind, and he asked for six months' sleep",
       "type": "scripture",
       "source": "manas bal.177.cau4",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "He drank, slept six months and then woke",
       "type": "scripture",
       "source": "manas bal.180.cau2",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -274,20 +293,21 @@
   ],
   "lanka.65.cau3": [
    {
-    "hi": "आक (मदार) एक जंगली पौधा है। उसका फल बहुत हलका होता है और उसके भीतर रूई-जैसे रोएँवाले बीज होते हैं। हाथीको ऐसे फलकी चोट लगना न लगना बराबर है।",
-    "en": "The arka is a wild shrub. Its fruit is very light, filled with seeds that carry cotton-like hairs. To an elephant, being hit with such a fruit is nothing at all.",
+    "hi": "आक (मदार) एक जंगली पौधा है। उसके फलके भीतर बहुत हलके बीज होते हैं, जिनपर रूई-जैसे रोएँ होते हैं। हाथीको ऐसे फलकी चोट लगना न लगना बराबर है।",
+    "en": "The arka is a wild shrub. Its fruit is a pod full of very light seeds with cotton-like hairs. To an elephant, being hit with such a fruit is nothing at all.",
     "facts": [
      {
       "fact": "The fruit of the arka (Calotropis gigantea) is a pod of small, light seeds with fine woolly hairs",
       "type": "history",
       "source": "https://www.nparks.gov.sg/florafaunaweb/flora/1/7/1774",
-      "check": null
+      "check": "corrected",
+      "was": "the note called the fruit itself very light; the source says it of the seeds"
      },
      {
       "fact": "An elephant is not affected by blows of this fruit",
       "type": "commentary",
       "source": "manas lanka.65.cau3 (Gita Press)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -321,13 +341,13 @@
       "fact": "The Lord gave this demon his own abode",
       "type": "scripture",
       "source": "manas lanka.71.do71",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāvaṇa's light too enters the Lord's face",
       "type": "scripture",
       "source": "manas lanka.103.cau5",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -341,13 +361,13 @@
       "fact": "Asked by Indra, Yayāti said he saw no equal to himself in penance; his merit was spent and he fell",
       "type": "scripture",
       "source": "mahabharata 1.88.1-1.88.6",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Those who proclaim their own merit fall from heaven",
       "type": "scripture",
       "source": "mahabharata 1.90.4",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -361,7 +381,7 @@
       "fact": "At the sacrifice to Maheśvara Meghanāda received boons, a chariot that flies at will and the Tāmasī māyā, which hides his movements",
       "type": "scripture",
       "source": "valmiki-ramayana uttara.25.9-uttara.25.11",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -375,19 +395,19 @@
       "fact": "Maghā is the tenth lunar mansion",
       "type": "language",
       "source": "Monier-Williams and Apte, मघा",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Farmers name the spells of rain by nakshatra; the Maghā rain falls about 17 to 29 August",
       "type": "tradition",
       "source": "https://thebetterindia.com/108306/monsoons-western-ghats-stories-beliefs-rains-nature",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The clouds of Maghā pour in a steady downpour",
       "type": "scripture",
       "source": "manas lanka.73.cau2",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -397,22 +417,24 @@
     "key": "winged-mountains"
    }
   ],
-  "lanka.74.cau5": [
+  "lanka.74.do74क": [
    {
     "hi": "गरुड़जीने साँप खाकर बन्धन तो काट दिया, पर उनके मनमें सन्देह आ गया — जिसका नाम जपकर लोग संसारसे छूटते हैं, उसे एक राक्षसने कैसे बाँध लिया? यही सन्देह उन्हें काकभुशुण्डिजीके पास ले गया (उत्तरकाण्ड, दोहा ५८ से)।",
-    "en": "Garuḍa ate the serpents and freed the Lord, but a doubt entered his mind: how could a demon bind the one whose name frees people from the world? That doubt took him to Kākabhuśuṇḍi, who told him this story (Uttarakāṇḍa, from dohā 58).",
+    "en": "Garuḍa ate the serpents and freed the Lord, but a doubt entered his mind: how could a demon bind the one whose name frees people from the world? That doubt took him to Kākabhuśuṇḍi (Uttarakāṇḍa, from dohā 58).",
     "facts": [
      {
       "fact": "Nārada sent Garuḍa to the Lord bound by Indrajit; once the bonds were cut, doubt seized him",
       "type": "scripture",
-      "source": "manas uttar.58.cau2-uttar.58.do58",
-      "check": null
+      "source": "manas lanka.74.do74क; uttar.58.cau2-uttar.58.do58",
+      "check": "corrected",
+      "was": "stood at lanka.74.cau5, before Garuḍa eats the serpents; the English said more than the Hindi"
      },
      {
       "fact": "This is the account of why Garuḍa went to the crow",
       "type": "scripture",
-      "source": "manas uttar.58.cau1",
-      "check": null
+      "source": "manas uttar.58.cau1; uttar.63.cau1",
+      "check": "corrected",
+      "was": "the source did not name Kākabhuśuṇḍi"
      }
     ]
    }
@@ -426,13 +448,13 @@
       "fact": "Brahmā's word: the enemy who strikes Indrajit before he has propitiated the fire at Nikumbhilā will be his death",
       "type": "scripture",
       "source": "valmiki-ramayana yuddha.85.14-yuddha.85.15",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "If he completes the rite, take us all as killed",
       "type": "scripture",
       "source": "valmiki-ramayana yuddha.85.13",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -446,13 +468,13 @@
       "fact": "One who remembers the Lord at the time of death reaches him",
       "type": "scripture",
       "source": "bhagavad-gita 8.5",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "His mother is called blessed because he died by Lakṣmaṇa's hand remembering the two brothers",
       "type": "commentary",
       "source": "manas lanka.76.do76 (Gita Press)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -462,48 +484,19 @@
     "key": "lakshmana-shesha"
    }
   ],
+  "lanka.79.cau1": [
+   {
+    "key": "fourfold-army"
+   }
+  ],
   "lanka.79.cau3": [
    {
     "key": "earth-bearers"
    }
   ],
-  "lanka.79.cha1": [
-   {
-    "key": "winged-mountains"
-   }
-  ],
   "lanka.80.cau5": [
    {
-    "hi": "यम वे बातें हैं जिनसे मनुष्य खुदको रोकता है, जैसे हिंसा, झूठ और चोरीसे। नियम वे हैं जिन्हें वह रोज निभाता है, जैसे पवित्रता, जप, तप और सन्तोष। भागवतमें दोनों बारह-बारह गिनाये गये हैं।",
-    "en": "The yamas are restraints: keeping oneself from harming, lying, stealing and the like. The niyamas are daily observances, such as purity, repeating the Name, austerity and contentment. The Bhāgavata lists twelve of each.",
-    "facts": [
-     {
-      "fact": "Twelve yamas, among them not harming, truth, not stealing; twelve niyamas, among them purity, japa, austerity, contentment",
-      "type": "scripture",
-      "source": "bhagavata-purana 11.19.35",
-      "check": null
-     }
-    ]
-   }
-  ],
-  "lanka.80.do80क": [
-   {
-    "hi": "विभीषणजी लकड़ी-लोहेके रथकी चिन्ता कर रहे थे; प्रभुने गुणोंका रथ दिखाया। बाहरके हथियार बाहरके शत्रुको ही हराते हैं। जन्म-मरणका चक्कर बड़ा शत्रु है, और उसे शूरता, सत्य, संयम, क्षमा और भजन-जैसे गुण ही जीतते हैं।",
-    "en": "Vibhīṣaṇa was worried about a chariot of wood and iron; the Lord showed him one made of virtues. Outer weapons defeat only an outer enemy. The round of birth and death is the greater foe, and only such virtues as courage, truth, self-restraint, forgiveness and worship overcome it.",
-    "facts": [
-     {
-      "fact": "Vibhīṣaṇa's worry was that Rāma had no chariot or armour",
-      "type": "scripture",
-      "source": "manas lanka.80.cau1-lanka.80.cau2",
-      "check": null
-     },
-     {
-      "fact": "The chariot that brings victory is made of virtues, and conquers worldly existence",
-      "type": "scripture",
-      "source": "manas lanka.80.cau3-lanka.80.do80क",
-      "check": null
-     }
-    ]
+    "key": "yama-niyama"
    }
   ],
   "lanka.81.cha2": [
@@ -515,39 +508,45 @@
       "fact": "Hiraṇyakaśipu tormented Prahlāda for his devotion and was killed by the man-lion",
       "type": "scripture",
       "source": "bhagavata-purana 7.1.40-7.1.42",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Narasiṃha tore him with his claws",
       "type": "scripture",
       "source": "bhagavata-purana 7.8.29",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "He looked like a lion wearing a garland of entrails",
+      "fact": "Prahlāda speaks of the garland of entrails he wears",
       "type": "scripture",
-      "source": "bhagavata-purana 7.8.30",
-      "check": null
+      "source": "bhagavata-purana 7.9.15; 7.8.30",
+      "check": "corrected",
+      "was": "7.8.30 only likens him to a lion garlanded with the entrails of an elephant"
      }
     ]
+   }
+  ],
+  "lanka.83.cha1": [
+   {
+    "key": "lakshmana-shesha"
    }
   ],
   "lanka.85.cau4": [
    {
     "hi": "बगुला पानीमें एक पैरपर आँख गड़ाये चुपचाप खड़ा रहता है, मानो कोई भक्त ध्यानमें हो; पर उसकी नजर मछलीपर होती है। इसलिये दिखावटी भक्तिको बगुला-ध्यान कहते हैं।",
-    "en": "A heron stands silent and still on one leg in the water, like a devotee deep in meditation; but its eye is on the fish. So a show of piety with a selfish aim is called a heron's meditation.",
+    "en": "A heron stands silent and still on one leg in the water, like a devotee deep in meditation; but its eye is on the fish. So a mere show of devotion is called a heron's meditation.",
     "facts": [
      {
       "fact": "The heron stands on one leg as if meditating, to catch fish; hence the name for a sham devotee",
       "type": "language",
       "source": "https://franpritchett.com/00garden/02c/0224/0224_01.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "In Sanskrit too the baka stands for a hypocrite, and bakavrata for hypocrisy",
       "type": "language",
       "source": "Monier-Williams, बक, बकव्रत",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -567,20 +566,22 @@
   ],
   "lanka.88.cau2": [
    {
-    "hi": "पुरानी रीति थी कि मरनेवालेको गंगाजी या किसी पवित्र नदीके किनारे ले जाकर आधा शरीर जलमें रखते थे, ताकि पवित्र जलको छूते हुए प्राण निकलें। इसीको अर्धजल कहते थे।",
-    "en": "By an old custom a dying person was taken to the bank of the Gaṅgā or another holy river and laid with half the body in the water, so that death might come in touch with the sacred stream. This was called ardhajala, half in the water.",
+    "hi": "पुरानी रीति थी कि मरनेवालेको किसी पवित्र नदीके किनारे ले जाकर आधा जलमें, आधा बाहर लिटा देते थे, ताकि पवित्र जलको छूते हुए प्राण निकलें। इसीको अर्धजल कहते थे।",
+    "en": "By an old custom a dying person was taken to the bank of a holy river and laid half in the water and half out, so that death might come in touch with the sacred stream. This was called ardhajala, half in the water.",
     "facts": [
      {
-      "fact": "Ardhajala: those laid half in the water at the time of death",
+      "fact": "The dying were laid half in and half out of the water on the bank of a sacred river, so that they might die washed by it",
       "type": "commentary",
       "source": "manas lanka.88.cau2 (Gita Press)",
-      "check": null
+      "check": "corrected",
+      "was": "the page cited did not describe the half-in-water custom; the Gita Press English meaning of this verse does, of any sacred river"
      },
      {
       "fact": "Bringing the dying to the Gaṅgā's bank to die in touch with its water",
       "type": "tradition",
       "source": "https://en.wikipedia.org/wiki/Antarjali_Jatra",
-      "check": null
+      "check": "corrected",
+      "was": "only the bringing of the dying to the Gaṅgā is on this page, not the half-in-water custom"
      }
     ]
    }
@@ -594,39 +595,40 @@
       "fact": "Yoginīs are attendants of Durgā or Śiva",
       "type": "language",
       "source": "Monier-Williams, योगिनी",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "Kālī was named Cāmuṇḍā for seizing Caṇḍa and Muṇḍa",
+      "fact": "Kālī killed Caṇḍa and Muṇḍa, brought their heads, and was named Cāmuṇḍā for it",
       "type": "scripture",
-      "source": "durga-saptashati 7.27",
-      "check": null
+      "source": "durga-saptashati 7.20-7.27",
+      "check": "corrected",
+      "was": "7.27 says she seized them; the killing is in 7.20-7.21"
      },
      {
       "fact": "She drank Raktabīja's blood in battle",
       "type": "scripture",
       "source": "durga-saptashati 8.53-8.61",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "lanka.89.cau1": [
    {
-    "hi": "मातलि इन्द्रके सारथि हैं। देवताओंका राजा अपना रथ और सारथि दोनों भेज देता है, क्योंकि यह युद्ध देवताओंके लिये भी लड़ा जा रहा है।",
-    "en": "Mātali is Indra's charioteer. The king of the gods sends both his own chariot and its driver, for this battle is being fought for the gods as well.",
+    "hi": "मातलि इन्द्रके सारथि हैं। यह युद्ध देवताओंके लिये भी है, इसलिये इन्द्र रथके साथ अपना सारथि भी भेजते हैं।",
+    "en": "Mātali is Indra's charioteer. This battle is for the gods as well, and so with the chariot Indra sends his own driver.",
     "facts": [
      {
       "fact": "Mātali is Indra's charioteer, sent with the chariot to Rāma",
       "type": "scripture",
       "source": "valmiki-ramayana yuddha.102.6-yuddha.102.13",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The gods too suffer under Rāvaṇa",
       "type": "scripture",
       "source": "manas lanka.86.cau3",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -634,19 +636,19 @@
   "lanka.90.cau2": [
    {
     "hi": "लोकपाल यानी दिशाओं और लोकोंके रक्षक देवता, जैसे इन्द्र, यम, वरुण और कुबेर। रावणने सबको जीतकर अपने वशमें कर लिया था; वे रोज आकर उसके पैरोंमें सिर झुकाते थे (बालकाण्ड, दोहा १८२)।",
-    "en": "The guardians of the worlds are gods such as Indra, Yama, Varuṇa and Kubera, who watch over the quarters. Rāvaṇa had beaten them all and made them serve him; they came daily to bow at his feet (Bālakāṇḍa, dohā 182).",
+    "en": "The guardians of the worlds are the gods who watch over the worlds and their quarters, such as Indra, Yama, Varuṇa and Kubera. Rāvaṇa had beaten them all and made them serve him; they came daily to bow at his feet (Bālakāṇḍa, dohā 182).",
     "facts": [
      {
       "fact": "Rāvaṇa attacked the Sun, Moon, Wind, Varuṇa, Kubera, Agni, Yama and all in authority; they did his bidding and came daily to bow",
       "type": "scripture",
       "source": "manas bal.182.cau5-bal.182.cau7",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Lokapāla: a guardian of the world, such as Indra, Yama, Varuṇa and Kubera",
       "type": "language",
       "source": "Monier-Williams, लोकपाल",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -660,32 +662,27 @@
       "fact": "Virādha met them on the way and was killed",
       "type": "scripture",
       "source": "manas aranya.7.cau3",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śūrpaṇakhā went weeping to Khara and Dūṣaṇa, who came with a host",
       "type": "scripture",
       "source": "manas aranya.18.cau1-aranya.18.cau3",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāma watched from behind a tree and shot Vāli",
       "type": "scripture",
       "source": "manas kishkindha.8.cau4-kishkindha.8.do8",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Vāli himself said: you have killed me like a hunter",
       "type": "scripture",
       "source": "manas kishkindha.9.cau3",
-      "check": null
+      "check": "confirmed"
      }
     ]
-   }
-  ],
-  "lanka.91.cha1": [
-   {
-    "key": "earth-bearers"
    }
   ],
   "lanka.92.cau7": [
@@ -695,14 +692,21 @@
   ],
   "lanka.92.cha1": [
    {
-    "hi": "राहु सूर्य और चन्द्रमाको ग्रसता है, क्योंकि इन्हीं दोनोंने उसे अमृत पीते पहचनवाया था; इसीसे ग्रहण होता है। यहाँ सूर्य मानो उस पुराने वैरका बदला ले रहा है — किरणें यानी बाण, और राहु यानी कटे सिर।",
-    "en": "Rāhu seizes the sun and the moon, for it was they who gave him away when he drank the nectar; that is how eclipses come. Here the sun seems to be paying off the old grudge: the rays are the arrows, and the Rāhus are the severed heads.",
+    "hi": "ग्रहणमें राहु सूर्यको ग्रसता है। यहाँ उलटा हुआ है: मानो सूर्य क्रोधमें आकर राहुओंको ही अपनी किरणोंमें पिरो रहा है। किरणें श्रीरामजीके बाण हैं, और राहु रावणके कटे हुए सिर।",
+    "en": "In an eclipse Rāhu seizes the sun. Here it is the other way round: the sun in anger seems to be stringing Rāhus on its own rays. The rays are Śrī Rāma's arrows, and the Rāhus are Rāvaṇa's severed heads.",
     "facts": [
      {
-      "fact": "The Sun and Moon exposed Rāhu; out of that enmity he attacks them at new and full moon",
+      "fact": "Rāhu attacks the sun and the moon at new and full moon",
       "type": "scripture",
-      "source": "bhagavata-purana 8.9.24-8.9.26",
-      "check": null
+      "source": "bhagavata-purana 8.9.26",
+      "check": "corrected",
+      "was": "the note told again the story of the shared note at lanka.92.cau7"
+     },
+     {
+      "fact": "The arrows through the heads are like the angry sun's rays threading Rāhus",
+      "type": "scripture",
+      "source": "manas lanka.92.cha1",
+      "check": "confirmed"
      }
     ]
    }
@@ -716,35 +720,14 @@
       "fact": "At Vaṭa Sāvitrī married women bathe, take the things for worship and go to a banyan on the new moon of Jyeṣṭha",
       "type": "tradition",
       "source": "https://english.ratopati.com/story/63026/varasait-an-inspiring-festival-for-marital-protection",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "lanka.94.cau3": [
    {
-    "hi": "रावणने शिवजीको प्रसन्न करनेके लिये एक-एक करके अपने नौ सिर काटकर चढ़ा दिये थे। दसवेंकी बारी आनेपर शिवजी प्रकट हुए और सब सिर लौटा दिये। विभीषणजी कहते हैं कि उसी पूजाके फलसे उसके सिर कटकर भी फिर उग आते हैं।",
-    "en": "To please Śiva, Rāvaṇa cut off nine of his heads one by one and offered them. When only the tenth was left, Śiva appeared and gave all the heads back. Vibhīṣaṇa says it is the fruit of that worship that his heads grow again when they are cut off.",
-    "facts": [
-     {
-      "fact": "Rāvaṇa offered nine heads to Śiva; Śiva appeared and restored them",
-      "type": "scripture",
-      "source": "shiva-purana 4.28.7-4.28.10",
-      "check": null
-     },
-     {
-      "fact": "Rāvaṇa himself boasts of offering his heads to Śiva",
-      "type": "scripture",
-      "source": "manas lanka.25.cau1-lanka.25.cau2; lanka.28.do28",
-      "check": null
-     },
-     {
-      "fact": "For each head he has received millions",
-      "type": "scripture",
-      "source": "manas lanka.94.cau3",
-      "check": null
-     }
-    ]
+    "key": "ravana-heads"
    }
   ],
   "lanka.95.cau4": [
@@ -756,27 +739,28 @@
       "fact": "Meru is all of gold",
       "type": "scripture",
       "source": "bhagavata-purana 5.16.7",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Hanumān's body shines like a mountain of gold",
       "type": "scripture",
       "source": "manas sundar.0.shloka3",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "lanka.97.do97": [
    {
-    "hi": "मान्यता है कि दूसरी जगह किया पाप तीर्थमें धुल जाता है, पर तीर्थमें किया पाप वज्रके लेप-सा पक्का हो जाता है। जहाँ पाप मिटता है वहीं पाप करनेपर उसे मिटानेकी जगह नहीं बचती।",
-    "en": "It is held that a sin done elsewhere is washed away at a holy place, but a sin done at the holy place sets hard as diamond. If one sins in the very place where sins are removed, no place is left to remove them.",
+    "hi": "मान्यता है कि दूसरी जगह किया पाप तीर्थमें धुल जाता है, पर तीर्थमें किया पाप वज्रके लेप-सा पक्का हो जाता है।",
+    "en": "It is held that a sin done elsewhere is washed away at a holy place, but a sin done at the holy place itself sets as hard as diamond.",
     "facts": [
      {
       "fact": "Sin done elsewhere goes at a tīrtha; sin done at a tīrtha becomes vajralepa, fixed like adamant",
       "type": "scripture",
       "source": "Varāha Purāṇa, Mathurā-māhātmya 165.57, at https://www.brajrasik.org/articles/6a6f479ebb3371000494f7c0/anyantra-hi-kritam-papan-varahapuran-mathura-mahatm-16557",
-      "check": null
+      "check": "corrected",
+      "was": "the note added a reason (no place is left to remove it) that the source does not give"
      }
     ]
    }
@@ -790,13 +774,13 @@
       "fact": "The demons gained strength from the dusk and rushed out",
       "type": "scripture",
       "source": "manas lanka.46.cau2",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Pradoṣa is the evening, the first part of the night",
       "type": "language",
       "source": "Monier-Williams and Apte, प्रदोष",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -810,13 +794,13 @@
       "fact": "Lotuses close at dusk",
       "type": "scripture",
       "source": "manas bal.333.cau1; bal.358.cau1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The bee held fast in the lotus at night",
       "type": "scripture",
       "source": "manas bal.259.cau1",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -835,13 +819,13 @@
       "fact": "Mārīca became a golden deer and Rāma went after it",
       "type": "scripture",
       "source": "manas aranya.27.cau1-aranya.27.cau8",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Sītā heard the cry of distress, spoke cutting words, and Lakṣmaṇa left; Rāvaṇa came when she was alone",
       "type": "scripture",
       "source": "manas aranya.28.cau1-aranya.28.cau4",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -855,41 +839,20 @@
       "fact": "The moon gives pain to women parted from their loved ones",
       "type": "scripture",
       "source": "manas bal.238.cau1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Sītā called the moon made of fire",
       "type": "scripture",
       "source": "manas sundar.12.cau5",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "lanka.100.cau3": [
    {
-    "hi": "शकुनशास्त्रमें स्त्रीके बायें और पुरुषके दाहिने अंगका फड़कना शुभ माना जाता है। श्रीरामजीके लंकाके लिये चलते समय भी सीताजीके बायें अंग फड़के थे (सुन्दरकाण्ड, दोहा ३५)।",
-    "en": "In the lore of omens, throbbing on the left side is lucky for a woman, and on the right for a man. Sītā's left limbs had throbbed too when Śrī Rāma set out for Laṅkā (Sundarakāṇḍa, dohā 35).",
-    "facts": [
-     {
-      "fact": "Sītā's left limbs throbbed as a good omen",
-      "type": "scripture",
-      "source": "manas sundar.35.cau3; bal.236.so236",
-      "check": null
-     },
-     {
-      "fact": "Her left eye, arm and thigh throbbed, foretelling Rāma",
-      "type": "scripture",
-      "source": "valmiki-ramayana sundara.29.2-sundara.29.4",
-      "check": null
-     },
-     {
-      "fact": "For a man the left side is unlucky: Rāma's left eye throbbed when Sītā was taken",
-      "type": "scripture",
-      "source": "valmiki-ramayana aranya.57.23; aranya.59.4",
-      "check": null
-     }
-    ]
+    "key": "right-side-throb"
    }
   ]
  },
@@ -902,9 +865,10 @@
    "now": "and every arrow came back and slipped into Śrī Rāma's quiver.",
    "new": "Then every arrow came back and slipped into Śrī Rāma's quiver.",
    "why": "line 0 ends with a full stop, so this line cannot begin with a small 'and'; the verse has पुनि, then",
-   "check": null
+   "check": "confirmed"
   }
  ],
  "new_shared": {},
- "checked": false
+ "checked": true,
+ "applied": true
 }
