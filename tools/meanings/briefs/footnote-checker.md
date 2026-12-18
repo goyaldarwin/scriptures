@@ -12,7 +12,7 @@ For every footnote in it that is not a shared key:
 Then: each **shared key** fits its verse (Gaj the elephant, not the word for a yard; Kabir speaking is not a reason to introduce Kabir). Each **meaning fix**: from the Gurmukhi, the Darpan and the Teeka, right and needed: `"check": "confirmed"`, else `"check": "refused"` with the reason. Each **dropped** footnote: was it right to drop? The shared notes' own words and facts are checked by another agent: do not edit `shared.json`; where one does not fit a verse, take the key off that verse and say so, and where one is wrong, say so in the reply.
 **Settled for the whole Granth**, so that every batch does the same:
 - A note on how a spelling is read aloud (two vowel signs on one letter), on grammar, or on a word the tapped word explains, goes.
-- A name of God that the meaning gives as "the Lord" needs no note; one left bare in the meaning (Murari) has its shared note.
+- A plain name of God (Murari, Madho, Madhusudan, Keshav, Narayan, Sridhar, Srirang, Vasudev, Banwari, Pitambar) has no note, bare in the meaning or not: the tapped word explains it. Girdhari, Damodar, Narhari, Saringpani and Bithal have their shared note, for the story or the place behind them.
 - What one commentary alone tells (an occasion, a person) stays only if the line needs it, and names that commentary; where commentaries disagree, both are given, evenly.
 - A hymn that stands twice in the Granth has the same footnotes in both places: the earlier Ang's, when its batch is applied.
 - A heading that names Partal or Kafi has the shared note (`partal`, `kafi`) each time; a run of hymns in Asavari, at its first.

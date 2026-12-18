@@ -201,14 +201,6 @@
     ]
    }
   ],
-  "94.2": [
-   {
-    "key": "madhusudan",
-    "from": [
-     0
-    ]
-   }
-  ],
   "95.1": [
    {
     "key": "narhari",
@@ -244,9 +236,6 @@
    },
    {
     "key": "saringpani"
-   },
-   {
-    "key": "murari"
    }
   ],
   "97.3": [
@@ -476,6 +465,14 @@
     "why": "the meaning already says \"I am a sacrifice\"; the rest is grammar (jeeo, the -ania endings)",
     "en": "Hau vaari jeeo vaari: vaari is to be offered up in sacrifice; jeeo is the word of loving address (71.2), not the soul. In these ashtapadis the lines ending in -ania (vasaavania, suhaavania) mostly name those who do the act; in some lines the form reads as a plain verb.",
     "pa": "ਹਉ ਵਾਰੀ ਜੀਉ ਵਾਰੀ: ਵਾਰੀ, ਕੁਰਬਾਨ; ਜੀਉ ਉਹੀ ਪਿਆਰ ਭਰਿਆ ਸੰਬੋਧਨ (71.2) ਹੈ, ਜਿੰਦ ਨਹੀਂ। ਇਹਨਾਂ ਅਸਟਪਦੀਆਂ ਦੀਆਂ -ਣਿਆ ਉੱਤੇ ਮੁੱਕਦੀਆਂ ਤੁਕਾਂ (ਵਸਾਵਣਿਆ, ਸੁਹਾਵਣਿਆ) ਬਹੁਤੀ ਥਾਂ ਉਹ ਕੰਮ ਕਰਨ ਵਾਲਿਆਂ ਨੂੰ ਦੱਸਦੀਆਂ ਹਨ; ਕਈ ਤੁਕਾਂ ਵਿੱਚ ਇਹ ਰੂਪ ਸਿੱਧੀ ਕਿਰਿਆ ਵਜੋਂ ਪੜ੍ਹਿਆ ਜਾਂਦਾ ਹੈ।"
+   }
+  ],
+  "94.2": [
+   {
+    "from": 0,
+    "why": "a plain name of God, or a term: the tapped word explains it",
+    "en": "Madhusudan (the slayer of the demon Madhu): a name of Vishnu; in Gurbani, a name of God.",
+    "pa": "ਮਧੁਸੂਦਨ (ਮਧੁ ਦੈਂਤ ਨੂੰ ਮਾਰਨ ਵਾਲਾ): ਵਿਸ਼ਨੂੰ ਦਾ ਨਾਂ; ਗੁਰਬਾਣੀ ਵਿੱਚ ਪ੍ਰਭੂ ਦਾ ਨਾਂ।"
    }
   ]
  },

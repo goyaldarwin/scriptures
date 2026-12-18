@@ -28,12 +28,6 @@
     ]
    },
    {
-    "key": "keshav",
-    "from": [
-     0
-    ]
-   },
-   {
     "pa": "ਪਰਮ ਹੰਸ (ਸਭ ਤੋਂ ਉੱਚਾ ਹੰਸ): ਸਭ ਤੋਂ ਉੱਚੇ ਦਰਜੇ ਦਾ ਸਾਧੂ। ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਹੰਸ ਰਲੇ ਹੋਏ ਦੁੱਧ ਅਤੇ ਪਾਣੀ ਨੂੰ ਵੱਖ ਕਰ ਲੈਂਦਾ ਹੈ; ਇਸੇ ਤਰ੍ਹਾਂ ਅਜਿਹਾ ਬੰਦਾ ਚੰਗੇ ਅਤੇ ਮਾੜੇ ਦੀ ਪਛਾਣ ਕਰ ਲੈਂਦਾ ਹੈ।",
     "en": "Param Hans (the highest swan): a holy man of the highest rank. The swan is believed to separate milk from the water mixed in it; in the same way such a person can tell good from bad.",
     "from": [
@@ -454,17 +448,6 @@
       "check": "confirmed"
      }
     ]
-   },
-   {
-    "key": "pitambar",
-    "from": [
-     0
-    ]
-   }
-  ],
-  "528.1": [
-   {
-    "key": "murari"
    }
   ]
  },

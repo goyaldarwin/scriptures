@@ -45,11 +45,6 @@
     "key": "palla"
    }
   ],
-  "533.2": [
-   {
-    "key": "murari"
-   }
-  ],
   "533.4": [
    {
     "key": "unstruck-sound"
@@ -111,14 +106,6 @@
     "key": "robe-of-honour"
    }
   ],
-  "543.1": [
-   {
-    "key": "murari",
-    "from": [
-     0
-    ]
-   }
-  ],
   "544.2": [
    {
     "key": "unstruck-sound"
@@ -147,9 +134,6 @@
    }
   ],
   "547.1": [
-   {
-    "key": "murari"
-   },
    {
     "key": "cowrie"
    }
@@ -281,6 +265,14 @@
     "why": "it explains the closing figures that count the Chhants, not anything the verse says",
     "en": "The closing figures count the Fifth Guru's Chhants in Raag Bihagra: three in Ghar 1 and six in Ghar 2, nine in all.",
     "pa": "ਅਖ਼ੀਰਲੇ ਅੰਕ ਰਾਗ ਬਿਹਾਗੜਾ ਵਿੱਚ ਪੰਜਵੇਂ ਗੁਰੂ ਦੇ ਛੰਤ ਗਿਣਦੇ ਹਨ: ਘਰ ੧ ਦੇ ਤਿੰਨ ਅਤੇ ਘਰ ੨ ਦੇ ਛੇ, ਕੁੱਲ ਨੌਂ।"
+   }
+  ],
+  "543.1": [
+   {
+    "from": 0,
+    "why": "a plain name of God, or a term: the tapped word explains it",
+    "en": "Murari (the foe of the demon Mur): a name of God.",
+    "pa": "ਮੁਰਾਰੀ (ਮੁਰ ਦੈਂਤ ਦਾ ਵੈਰੀ): ਪ੍ਰਭੂ ਦਾ ਇੱਕ ਨਾਂ।"
    }
   ]
  },

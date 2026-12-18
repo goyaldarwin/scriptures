@@ -3488,5 +3488,35 @@
     "check": null
    }
   ]
+ },
+ "chaur": {
+  "pa": "ਚੌਰ: ਹੱਥੀ ਵਿੱਚ ਜੜਿਆ ਯਾਕ (ਪਹਾੜੀ ਗਾਂ) ਦੀ ਪੂਛ ਦੇ ਵਾਲਾਂ ਦਾ ਗੁੱਛਾ। ਨੌਕਰ ਇਸ ਨੂੰ ਰਾਜਿਆਂ ਉੱਤੇ ਝੁਲਾਉਂਦੇ ਸਨ; ਇਹ ਰਾਜੇ ਦੀ ਸ਼ਾਨ ਦੀ ਨਿਸ਼ਾਨੀ ਸੀ। ਅੱਜ ਇਹ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਉੱਤੇ ਝੁਲਾਇਆ ਜਾਂਦਾ ਹੈ।",
+  "en": "Chaur: a whisk made of the hair of a yak's tail set in a handle. Servants waved it over kings, and it was a sign of royalty. Today it is waved over Guru Granth Sahib.",
+  "facts": [
+   {
+    "fact": "the yak's bushy tail used as a whisk, one of the insignia of royalty",
+    "type": "language",
+    "source": "monier-williams, camara; bhagavata-purana 4.4.5, 4.15.15",
+    "check": null
+   },
+   {
+    "fact": "attendants waved it over kings; it is waved over Guru Granth Sahib today",
+    "type": "history",
+    "source": "https://theprint.in/pageturner/excerpt/the-divine-and-royal-past-of-ceremonial-fly-whisks/2631523 ; https://www.basicsofsikhi.com/post/why-is-there-a-chaur-sahib",
+    "check": null
+   }
+  ]
+ },
+ "charan-amrit": {
+  "pa": "ਪੈਰ ਧੋ ਕੇ ਪੀਣਾ: ਉਸ ਸਮੇਂ ਸ਼ਰਧਾ ਨਾਲ ਗੁਰੂ ਦੇ ਪੈਰ ਧੋ ਕੇ ਉਹ ਪਾਣੀ ਪੀਤਾ ਜਾਂਦਾ ਸੀ (ਚਰਨਾਮ੍ਰਿਤ)। ਪਰੰਪਰਾ ਅਨੁਸਾਰ 1699 ਵਿੱਚ ਖ਼ਾਲਸਾ ਬਣਨ ਤੱਕ ਸਿੱਖ ਇਸੇ ਤਰ੍ਹਾਂ ਸਿੱਖੀ ਵਿੱਚ ਆਉਂਦੇ ਸਨ।",
+  "en": "Washing the feet and drinking: in those days people washed the Guru's feet and drank the water in devotion (charanamrit). By tradition this was how Sikhs were initiated until the Khalsa was founded in 1699.",
+  "facts": [
+   {
+    "fact": "charanamrit, water poured over the Guru's toe and drunk, was the initiation from Guru Nanak Dev Ji's time to 1699, when khande di pahul replaced it",
+    "type": "tradition",
+    "source": "https://eos.learnpunjabi.org/PAHUL.html ; https://en.wikipedia.org/wiki/Amrit_Sanskar",
+    "check": null
+   }
+  ]
  }
 }

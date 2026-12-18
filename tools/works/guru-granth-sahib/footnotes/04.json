@@ -283,12 +283,6 @@
    },
    {
     "key": "palla"
-   },
-   {
-    "key": "nine-treasures",
-    "from": [
-     2
-    ]
    }
   ],
   "80.1": [
@@ -605,6 +599,14 @@
     "why": "that each stanza has its own Rahao is seen in the text itself and changes nothing in the sense; what Vanjara means is told in the new note",
     "en": "In this hymn (Vanjara, the merchant) each stanza is followed by its own two-line Rahao (Pause).",
     "pa": "ਇਸ ਸ਼ਬਦ (ਵਣਜਾਰਾ) ਵਿੱਚ ਹਰ ਬੰਦ ਦੇ ਪਿੱਛੋਂ ਉਸ ਦਾ ਆਪਣਾ ਦੋ ਤੁਕਾਂ ਦਾ ਰਹਾਉ ਹੈ।"
+   }
+  ],
+  "79.1": [
+   {
+    "from": 2,
+    "why": "a plain name of God, or a term: the tapped word explains it",
+    "en": "The nine treasures (nau nidh): in Puranic lore, the nine treasures of Kuber, the god of wealth; here, every kind of wealth.",
+    "pa": "ਨੌਂ ਨਿਧੀਆਂ: ਪੁਰਾਣਿਕ ਕਥਾ ਅਨੁਸਾਰ ਧਨ ਦੇ ਦੇਵਤੇ ਕੁਬੇਰ ਦੇ ਨੌਂ ਖ਼ਜ਼ਾਨੇ; ਇੱਥੇ ਹਰ ਤਰ੍ਹਾਂ ਦਾ ਧਨ।"
    }
   ]
  },

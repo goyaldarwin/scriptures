@@ -297,12 +297,6 @@
   ],
   "18.2": [
    {
-    "key": "murari",
-    "from": [
-     0
-    ]
-   },
-   {
     "key": "three-gunas",
     "from": [
      1
@@ -737,6 +731,14 @@
     "why": "the meaning says \"(Maya) cannot be outwitted\"",
     "en": "The first line names no subject; the commentaries read it of Maya, whom no one can deceive, though she deceives others.",
     "pa": "ਪਹਿਲੀ ਤੁਕ ਕਰਤਾ ਦਾ ਨਾਂ ਨਹੀਂ ਲੈਂਦੀ; ਟੀਕਾਕਾਰ ਇਸ ਨੂੰ ਮਾਇਆ ਬਾਰੇ ਪੜ੍ਹਦੇ ਹਨ, ਜੋ ਆਪ ਕਿਸੇ ਤੋਂ ਛਲੀ ਨਹੀਂ ਜਾਂਦੀ ਪਰ ਹੋਰਨਾਂ ਨੂੰ ਛਲ ਲੈਂਦੀ ਹੈ।"
+   }
+  ],
+  "18.2": [
+   {
+    "from": 0,
+    "why": "a plain name of God, or a term: the tapped word explains it",
+    "en": "Kamdhenu (dhenu, cow): the cow of heaven in the Puranas, held to grant whatever is asked of her. Murari (the foe of the demon Mur): a name of God.",
+    "pa": "ਕਾਮਧੇਨ (ਧੇਣੁ, ਗਾਂ): ਪੁਰਾਣਾਂ ਦੀ ਸੁਰਗ ਦੀ ਗਊ, ਜੋ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਹਰ ਮੰਗੀ ਵਸਤ ਦਿੰਦੀ ਹੈ। ਮੁਰਾਰੀ (ਮੁਰ ਦੈਂਤ ਦਾ ਵੈਰੀ): ਪ੍ਰਭੂ ਦਾ ਨਾਂ।"
    }
   ]
  },

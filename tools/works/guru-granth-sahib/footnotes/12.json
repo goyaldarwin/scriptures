@@ -97,9 +97,6 @@
   ],
   "247.1": [
    {
-    "key": "sridhar"
-   },
-   {
     "key": "chatrik"
    },
    {
@@ -137,9 +134,6 @@
       "check": "confirmed"
      }
     ]
-   },
-   {
-    "key": "murari"
    }
   ],
   "248.3": [
@@ -347,19 +341,6 @@
     "key": "brahma"
    }
   ],
-  "259.9": [
-   {
-    "key": "vasudev",
-    "from": [
-     0
-    ]
-   }
-  ],
-  "259.10": [
-   {
-    "key": "vasudev"
-   }
-  ],
   "261.6": [
    {
     "pa": "ਅਖਰ ਦੇ ਦੋ ਮਤਲਬ ਹਨ: ਲਿਖਣ-ਬੋਲਣ ਵਾਲਾ ਅੱਖਰ, ਅਤੇ ਜੋ ਕਦੇ ਨਾਸ ਨਹੀਂ ਹੁੰਦਾ (ਸੰਸਕ੍ਰਿਤ ਅਕਸ਼ਰ)। ਇਸ ਤੋਂ ਪਹਿਲੇ ਸਲੋਕ ਵਿੱਚ ਅਖਰੁ ਪ੍ਰਭੂ ਹੈ, ਜੋ ਕਦੇ ਨਾਸ ਨਹੀਂ ਹੁੰਦਾ; ਇੱਥੇ ਅਖਰ ਉਹ ਅੱਖਰ ਤੇ ਬੋਲ ਹਨ ਜਿਨ੍ਹਾਂ ਨਾਲ ਸਭ ਕੁਝ ਦੱਸਿਆ ਜਾਂਦਾ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ਇੱਥੇ ਅਖਰ ਪ੍ਰਭੂ ਦਾ ਹੁਕਮ ਹੈ।",
@@ -422,6 +403,14 @@
     "why": "only how the word is read aloud; the meaning does not need it",
     "en": "In ਗੋੁਬਿੰਦ the letter ਗ carries two vowel signs (ੋ and ੁ); it is read gubind, to keep the metre of the line.",
     "pa": "ਗੋੁਬਿੰਦ ਦੇ ਗ ਨਾਲ ਦੋ ਲਗਾਂ (ੋ ਅਤੇ ੁ) ਹਨ; ਇੱਥੇ ਤੁਕ ਦੀ ਚਾਲ ਲਈ ਇਸ ਨੂੰ ਗੁਬਿੰਦ ਪੜ੍ਹਿਆ ਜਾਂਦਾ ਹੈ।"
+   }
+  ],
+  "259.9": [
+   {
+    "from": 0,
+    "why": "a plain name of God, or a term: the tapped word explains it",
+    "en": "Vasudev: a name of Krishna, son of Vasudeva; in Gurbani it names God, who dwells in all.",
+    "pa": "ਵਾਸੁਦੇਵ: ਵਸੁਦੇਵ ਦੇ ਪੁੱਤਰ (ਕ੍ਰਿਸ਼ਨ) ਦਾ ਨਾਮ; ਗੁਰਬਾਣੀ ਵਿੱਚ ਇਹ ਸਭ ਥਾਂ ਵੱਸਦੇ ਪਰਮਾਤਮਾ ਦਾ ਨਾਮ ਹੈ।"
    }
   ]
  },

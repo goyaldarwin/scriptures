@@ -418,14 +418,6 @@
      }
     ]
    }
-  ],
-  "569.1": [
-   {
-    "key": "nine-treasures",
-    "from": [
-     0
-    ]
-   }
   ]
  },
  "dropped": {
@@ -435,6 +427,14 @@
     "why": "it explains how our meaning treats the sung word Ram, not something the verse takes for granted; the many other chhants with the same Ram have no such note, and it was dropped at 435.14 for the same reason",
     "en": "Ram at the end of many lines of these Chhants is a sung word of the measure, a calling on the Lord; it is not rendered.",
     "pa": "ਇਹਨਾਂ ਛੰਤਾਂ ਦੀਆਂ ਕਈ ਤੁਕਾਂ ਦੇ ਅਖ਼ੀਰ ਵਿੱਚ ਆਇਆ ਰਾਮ ਗਾਇਨ ਦੀ ਚਾਲ ਦਾ ਸ਼ਬਦ ਹੈ, ਪ੍ਰਭੂ ਨੂੰ ਪੁਕਾਰ; ਅਰਥ ਵਿੱਚ ਇਹ ਵੱਖਰਾ ਨਹੀਂ ਲਿਖਿਆ ਗਿਆ।"
+   }
+  ],
+  "569.1": [
+   {
+    "from": 0,
+    "why": "a plain name of God, or a term: the tapped word explains it",
+    "en": "The nine treasures (nidhis): by tradition, the nine treasures of Kuber, the god of wealth; that is, all the riches of the world.",
+    "pa": "ਨੌਂ ਨਿਧੀਆਂ: ਪਰੰਪਰਾ ਅਨੁਸਾਰ ਧਨ ਦੇ ਦੇਵਤੇ ਕੁਬੇਰ ਦੇ ਨੌਂ ਖ਼ਜ਼ਾਨੇ, ਭਾਵ ਸੰਸਾਰ ਦੇ ਸਾਰੇ ਪਦਾਰਥ।"
    }
   ]
  },

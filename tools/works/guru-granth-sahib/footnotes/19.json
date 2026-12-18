@@ -81,11 +81,6 @@
     "key": "paras"
    }
   ],
-  "428.1": [
-   {
-    "key": "murari"
-   }
-  ],
   "430.2": [
    {
     "pa": "ਜਿਹੜੇ ਪੰਜ ਮਨਾਏ ਅਤੇ ਵਸਾਏ, ਉਹ ਗੁਣ ਹਨ: ਸਤ, ਸੰਤੋਖ, ਦਇਆ, ਧਰਮ ਅਤੇ ਧੀਰਜ। ਜਿਹੜੇ ਪੰਜ ਰੁਸਾਏ ਅਤੇ ਕੱਢੇ, ਉਹ ਵਿਕਾਰ ਹਨ: ਕਾਮ, ਕ੍ਰੋਧ, ਲੋਭ, ਮੋਹ ਅਤੇ ਅਹੰਕਾਰ।",
@@ -127,12 +122,6 @@
   "431.1": [
    {
     "key": "asavari"
-   },
-   {
-    "key": "murari",
-    "from": [
-     0
-    ]
    }
   ],
   "431.2": [
@@ -313,11 +302,6 @@
     ]
    }
   ],
-  "435.7": [
-   {
-    "key": "vasudev"
-   }
-  ],
   "435.14": [
    {
     "key": "seven-pools",
@@ -438,6 +422,14 @@
     "why": "it explains how hymns are counted, not anything the verse says; no reader is lost without it",
     "en": "The closing figures count the Chhants of Raag Asa so far: five by the First Guru and two by the Third, seven in all.",
     "pa": "ਅਖ਼ੀਰਲੇ ਅੰਕ ਹੁਣ ਤਕ ਦੇ ਰਾਗ ਆਸਾ ਦੇ ਛੰਤ ਗਿਣਦੇ ਹਨ: ਪੰਜ ਪਹਿਲੇ ਗੁਰੂ ਦੇ ਅਤੇ ਦੋ ਤੀਜੇ ਗੁਰੂ ਦੇ, ਕੁੱਲ ਸੱਤ।"
+   }
+  ],
+  "431.1": [
+   {
+    "from": 0,
+    "why": "a plain name of God, or a term: the tapped word explains it",
+    "en": "Murari (the foe of the demon Mur): a name of God.",
+    "pa": "ਮੁਰਾਰੀ (ਮੁਰ ਦੈਂਤ ਦਾ ਵੈਰੀ): ਪ੍ਰਭੂ ਦਾ ਇੱਕ ਨਾਂ।"
    }
   ]
  },
