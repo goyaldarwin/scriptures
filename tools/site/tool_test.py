@@ -278,6 +278,14 @@ def fixed_texts():
     check('every key app.js and the template name is in strings.json', named <= set(strs), str(sorted(named - set(strs))[:5]))
     check('every string has Hindi and English', all(v.get('hi') and v.get('en') for v in strs.values()), str([k for k, v in strs.items() if not (v.get('hi') and v.get('en'))][:5]))
 
+def granth_footnotes():
+    """docs/HOW-TO.md, "Write the footnotes of the Granth": the Granth's footnotes are made from tools/works/guru-granth-sahib/footnotes/
+    (each with its facts and sources), never edited in the meanings; every batch there passes its own check."""
+    sys.path.insert(0, os.path.join(REPO, 'tools', 'meanings')); import footnotes as F
+    check('the Granth\'s footnotes are what its footnotes/ folder makes', F.same(), 'run tools/meanings/footnotes.py apply all')
+    bad = [n for n in F.done() if not F.check(n, final=True, quiet=True)]
+    check('every footnote of the Granth has its facts, each with a source and checked', not bad, str(bad))
+
 if __name__ == '__main__':
-    alignment_job(); alignment_job_layout(); sparse_scripts(); meaning_files(); named_numbers(); one_word(); writers_names(); repair_by_rhythm(); voice_gaps(); hear_list(); unsung_untimed(); no_merge_marks(); fixed_texts()
+    granth_footnotes(); alignment_job(); alignment_job_layout(); sparse_scripts(); meaning_files(); named_numbers(); one_word(); writers_names(); repair_by_rhythm(); voice_gaps(); hear_list(); unsung_untimed(); no_merge_marks(); fixed_texts()
     print(f'{"all tool tests passed" if not BAD else str(len(BAD)) + " tool tests FAILED"}'); sys.exit(1 if BAD else 0)

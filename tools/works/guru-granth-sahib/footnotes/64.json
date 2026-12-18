@@ -499,21 +499,26 @@
   ],
   "1411.10": [
    {
-    "pa": "ਇਹ ਸਲੋਕ ਸ਼ੇਖ਼ ਫ਼ਰੀਦ ਜੀ ਦੇ ਉਸ ਸਲੋਕ ਦਾ ਜਵਾਬ ਹੈ, ਜਿਸ ਵਿੱਚ ਉਹ ਆਖਦੇ ਹਨ ਕਿ ਪਿਆਰੇ ਨੂੰ ਮਿਲਣ ਲਈ ਭਾਵੇਂ ਸਰੀਰ ਤਨੂਰ ਵਾਂਗ ਤਪੇ, ਅਤੇ ਪੈਰ ਥੱਕ ਜਾਣ ਤਾਂ ਮੈਂ ਸਿਰ ਭਾਰ ਤੁਰਾਂ। ਦੋਵੇਂ ਸਲੋਕ ਅੰਗ ੧੩੮੪ ਉੱਤੇ ਨਾਲੋ-ਨਾਲ ਹਨ।",
-    "en": "This salok answers one by Sheikh Farid Ji, who says that to meet the Beloved he would let his body burn like an oven, and walk on his head when his feet tired. The two stand side by side on Ang 1384.",
+    "pa": "ਇਹ ਸਲੋਕ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦਾ ਹੈ, ਅਤੇ ਅੰਗ ੧੩੮੪ ਤੇ ਅੰਗ ੧੪੧੧ ਦੋਹਾਂ ਉੱਤੇ ਹੈ। ਅੰਗ ੧੩੮੪ ਉੱਤੇ ਇਹ ਸ਼ੇਖ਼ ਫ਼ਰੀਦ ਜੀ ਦੇ ਉਸ ਸਲੋਕ ਤੋਂ ਬਾਅਦ ਹੈ, ਜਿਸ ਵਿੱਚ ਉਹ ਆਖਦੇ ਹਨ ਕਿ ਪਿਆਰੇ ਨੂੰ ਮਿਲਣ ਲਈ ਮੇਰਾ ਸਰੀਰ ਭਾਵੇਂ ਤਨੂਰ ਵਾਂਗ ਤਪੇ। ਦਰਪਣ ਅਨੁਸਾਰ ਗੁਰੂ ਜੀ ਇਸ ਨੂੰ ਖੋਲ੍ਹ ਕੇ ਸਮਝਾਉਂਦੇ ਹਨ: ਧੂਣੀਆਂ ਨਾਲ ਸਰੀਰ ਤਪਾਉਣ ਦੀ ਲੋੜ ਨਹੀਂ।",
+    "en": "This salok is Guru Nanak Dev Ji's; it stands both at Ang 1384 and at Ang 1411. At Ang 1384 it follows a salok in which Sheikh Farid Ji says: to meet the Beloved, let my body burn like an oven. By the Darpan, the Guru explains this: there is no need to heat the body at ascetics' fires.",
     "facts": [
      {
-      "fact": "the salok answers Farid's, that the body may burn like an oven",
-      "type": "commentary",
-      "source": "Faridkot Teeka, Ang 1411; Darpan, its note on Farid Ji's saloks 119-120",
+      "fact": "the salok is Guru Nanak Dev Ji's and stands in Salok Varan te Vadhik too, with one word different",
+      "type": "scripture",
+      "source": "guru-granth-sahib 1384.9, 1411.10; Darpan, Ang 1384 (note on salok 120)",
       "check": "confirmed"
      },
      {
-      "fact": "Farid Ji would walk on his head if his feet tired; both saloks stand together on Ang 1384",
+      "fact": "just before it Farid Ji says that his body may burn like an oven if he may meet the Beloved",
       "type": "scripture",
-      "source": "guru-granth-sahib 1384.8-1384.9",
-      "check": "corrected",
-      "was": "the footnote left out the walking on the head, which the line about head and feet answers"
+      "source": "guru-granth-sahib 1384.8",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the Guru explains Farid Ji's salok and does not correct an error in it; Farid Ji too has nowhere called for heating the body at fires",
+      "type": "commentary",
+      "source": "Darpan, Ang 1384 (note and meaning of salok 120)",
+      "check": "confirmed"
      }
     ]
    }

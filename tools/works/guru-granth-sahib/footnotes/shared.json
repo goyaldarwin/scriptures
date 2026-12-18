@@ -753,37 +753,6 @@
    }
   ]
  },
- "sixty-eight-tiraths": {
-  "pa": "ਅਠਸਠ ਤੀਰਥ: ਹਿੰਦੂ ਪਰੰਪਰਾ ਦੇ ਅਠਾਹਠ (68) ਪਵਿੱਤਰ ਤੀਰਥ।",
-  "en": "The sixty-eight tiraths: the sixty-eight holy places of pilgrimage of Hindu tradition.",
-  "facts": [
-   {
-    "fact": "sixty-eight holy places",
-    "type": "tradition",
-    "source": "Darpan, Ang 3 (Japji, pauri 10) and Ang 147",
-    "check": "corrected",
-    "was": "the note called them the most holy of all, which no source says"
-   }
-  ]
- },
- "nine-treasures": {
-  "pa": "ਨੌਂ ਨਿਧੀਆਂ: ਪੁਰਾਣਾਂ ਵਿੱਚ ਧਨ ਦੇ ਦੇਵਤੇ ਕੁਬੇਰ ਦੇ ਨੌਂ ਖ਼ਜ਼ਾਨੇ; ਭਾਵ ਦੁਨੀਆ ਦੀ ਸਾਰੀ ਦੌਲਤ।",
-  "en": "The nine treasures: in the Puranas the nine treasures of Kuber, the god of wealth; that is, all the wealth of the world.",
-  "facts": [
-   {
-    "fact": "nine treasures of Kubera",
-    "type": "scripture",
-    "source": "shiva-purana 2.3.15.48; monier-williams, nidhi",
-    "check": "confirmed"
-   },
-   {
-    "fact": "by them is meant all the world's wealth",
-    "type": "commentary",
-    "source": "Darpan, Ang 10 and 80",
-    "check": "confirmed"
-   }
-  ]
- },
  "eighteen-siddhis": {
   "pa": "ਅਠਾਰਾਂ ਸਿੱਧੀਆਂ: ਉਹ ਕਰਾਮਾਤੀ ਤਾਕਤਾਂ ਜੋ ਜੋਗੀ ਹਾਸਲ ਕਰਨੀਆਂ ਚਾਹੁੰਦੇ ਸਨ।",
   "en": "The eighteen siddhis: the miraculous powers that yogis sought to gain.",
@@ -1102,36 +1071,6 @@
    }
   ]
  },
- "murari": {
-  "pa": "ਮੁਰਾਰੀ: ਮੁਰ ਦੈਂਤ ਦਾ ਵੈਰੀ, ਪੁਰਾਣਾਂ ਵਿੱਚ ਵਿਸ਼ਨੂੰ ਅਤੇ ਕ੍ਰਿਸ਼ਨ ਜੀ ਦਾ ਨਾਂ। ਗੁਰਬਾਣੀ ਵਿੱਚ ਇਹ ਇੱਕ ਪ੍ਰਭੂ ਦਾ ਹੀ ਨਾਂ ਹੈ।",
-  "en": "Murari: the foe of the demon Mur, in the Puranas a name of Vishnu and Krishna. In Gurbani it is a name of the one God.",
-  "facts": [
-   {
-    "fact": "Murari is Vishnu, slayer of the demon Mura",
-    "type": "scripture",
-    "source": "bhagavata-purana (tagare) 5.6.13",
-    "check": "confirmed"
-   },
-   {
-    "fact": "Krishna, slayer of the demon Mura",
-    "type": "scripture",
-    "source": "bhagavata-purana (tagare) 10.14.58, 3.3.11",
-    "check": "confirmed"
-   },
-   {
-    "fact": "in Gurbani Murari (ਮੁਰ-ਅਰਿ) is God",
-    "type": "commentary",
-    "source": "Darpan, Ang 29 and Ang 38 (ਮੁਰਾਰਿ)",
-    "check": "confirmed"
-   },
-   {
-    "fact": "Krishna killed the demon Mura (told as a story)",
-    "type": "scripture",
-    "source": "mahabharata (gitapress) 2.38.29d437",
-    "check": "confirmed"
-   }
-  ]
- },
  "robe-of-honour": {
   "pa": "ਸਿਰੋਪਾ (ਸਿਰਪਾਉ): ਉਹ ਕੀਮਤੀ ਪੁਸ਼ਾਕ ਜੋ ਉਸ ਸਮੇਂ ਬਾਦਸ਼ਾਹ ਭਰੇ ਦਰਬਾਰ ਵਿੱਚ ਕਿਸੇ ਦਾ ਮਾਣ ਕਰਨ ਲਈ ਉਸ ਨੂੰ ਦਿੰਦੇ ਸਨ। ਪੈਧਾ: ਜਿਸ ਨੂੰ ਸਿਰੋਪਾ ਮਿਲਿਆ ਹੋਵੇ, ਭਾਵ ਇੱਜ਼ਤ ਨਾਲ।",
   "en": "The robe of honour (siropa, sirpau): a costly robe that kings of that time gave in open court to a person they wished to honour. One who is paidha wears it: he is received with honour.",
@@ -1245,24 +1184,6 @@
     "source": "Shabdarth (SGPC 1936-41), Ang 91, footnote",
     "check": "corrected",
     "was": "\"a vaar\"; the Shabdarth says many vaars, not every one"
-   }
-  ]
- },
- "madhusudan": {
-  "en": "Madhusudan (the slayer of the demon Madhu): in the Puranas a name of Vishnu; in Gurbani a name of God.",
-  "pa": "ਮਧੁਸੂਦਨ (ਮਧੁ ਦੈਂਤ ਨੂੰ ਮਾਰਨ ਵਾਲਾ): ਪੁਰਾਣਾਂ ਵਿੱਚ ਵਿਸ਼ਨੂੰ ਦਾ ਨਾਂ; ਗੁਰਬਾਣੀ ਵਿੱਚ ਪ੍ਰਭੂ ਦਾ ਨਾਂ।",
-  "facts": [
-   {
-    "fact": "destroyer of the demon Madhu, a name of Vishnu",
-    "type": "language",
-    "source": "Monier-Williams, madhu-sUdana",
-    "check": "confirmed"
-   },
-   {
-    "fact": "Vishnu killed the demons Madhu and Kaitabha",
-    "type": "scripture",
-    "source": "bhagavata-purana 7.9.37",
-    "check": "confirmed"
    }
   ]
  },
@@ -2250,24 +2171,6 @@
    }
   ]
  },
- "sridhar": {
-  "pa": "ਸ੍ਰੀਧਰ (ਸ੍ਰੀ, ਭਾਵ ਲੱਛਮੀ, ਨੂੰ ਧਾਰਨ ਵਾਲਾ): ਪੁਰਾਣਾਂ ਵਿੱਚ ਵਿਸ਼ਨੂੰ ਦਾ ਨਾਂ; ਗੁਰਬਾਣੀ ਵਿੱਚ ਪ੍ਰਭੂ ਦਾ ਨਾਂ।",
-  "en": "Sridhar (\"the one who holds Sri\", that is, Lakshmi): in the Puranas a name of Vishnu; in Gurbani a name of God.",
-  "facts": [
-   {
-    "fact": "śrīdhara, 'bearer of fortune', is a name of Vishnu",
-    "type": "language",
-    "source": "Monier-Williams, śrīdhara",
-    "check": "confirmed"
-   },
-   {
-    "fact": "Sridhar is the support of Lakshmi; in the shabad, God",
-    "type": "commentary",
-    "source": "Darpan, Ang 248, word note on \"ਸ੍ਰੀਧਰ\"",
-    "check": "confirmed"
-   }
-  ]
- },
  "nirgun-sargun": {
   "pa": "ਨਿਰਗੁਣ: ਪ੍ਰਭੂ ਆਪਣੇ ਆਪ ਵਿੱਚ, ਜਿਸ ਦਾ ਕੋਈ ਰੂਪ ਨਹੀਂ ਅਤੇ ਜੋ ਮਾਇਆ ਦੇ ਤਿੰਨਾਂ ਗੁਣਾਂ ਤੋਂ ਪਰੇ ਹੈ। ਸਰਗੁਣ: ਉਹੀ ਪ੍ਰਭੂ ਆਪਣੀ ਬਣਾਈ ਦੁਨੀਆ ਵਿੱਚ ਦਿਸਦਾ ਹੋਇਆ।",
   "en": "Nirgun: God as he is in himself, with no form and beyond Maya's three qualities. Sargun: the same God seen in the world he has made.",
@@ -2288,24 +2191,6 @@
     "fact": "how the trap is made and how the parrot is caught by its own grip",
     "type": "commentary",
     "source": "Darpan, Ang 255, word note on \"ਨਲਿਨੀ\"; Santhya, pothi 5, note on \"ਨਲਨੀ\" (Ang 336); Faridkot Teeka, Ang 255",
-    "check": "confirmed"
-   }
-  ]
- },
- "vasudev": {
-  "pa": "ਵਾਸੁਦੇਵ: ਪੁਰਾਣਾਂ ਵਿੱਚ ਵਸੁਦੇਵ ਦੇ ਪੁੱਤਰ ਕ੍ਰਿਸ਼ਨ ਜੀ ਦਾ ਨਾਂ। ਗੁਰਬਾਣੀ ਵਿੱਚ ਇਹ ਪ੍ਰਭੂ ਦਾ ਨਾਂ ਹੈ, ਜੋ ਹਰ ਥਾਂ ਵੱਸਦਾ ਹੈ।",
-  "en": "Vasudev: in the Puranas a name of Krishna, the son of Vasudeva. In Gurbani it is a name of God, who is in every place.",
-  "facts": [
-   {
-    "fact": "vāsudeva is the name of Krishna as Vasudeva's son",
-    "type": "language",
-    "source": "Monier-Williams, vāsudeva",
-    "check": "confirmed"
-   },
-   {
-    "fact": "in Gurbani it means God",
-    "type": "commentary",
-    "source": "Darpan, Ang 259, word note on \"ਵਾਸੁਦੇਵ\"",
     "check": "confirmed"
    }
   ]
@@ -2699,25 +2584,6 @@
    }
   ]
  },
- "srirang": {
-  "pa": "ਸ੍ਰੀਰੰਗ (ਲੱਛਮੀ ਦਾ ਪਤੀ): ਪੁਰਾਣਾਂ ਵਿੱਚ ਵਿਸ਼ਨੂੰ ਦਾ ਨਾਂ; ਗੁਰਬਾਣੀ ਵਿੱਚ ਪ੍ਰਭੂ ਦਾ ਨਾਂ।",
-  "en": "Sri Rang (the husband of Lakshmi): in the Puranas a name of Vishnu; in Gurbani a name of God.",
-  "facts": [
-   {
-    "fact": "Srirang is the husband of Lakshmi; in the shabads, God",
-    "type": "commentary",
-    "source": "Darpan, Ang 359 (ਸ੍ਰੀਰੰਗੁ) and Ang 462",
-    "check": "corrected",
-    "was": "said \"here\", which does not hold for a shared note"
-   },
-   {
-    "fact": "Sri-ranga is a name of Vishnu",
-    "type": "language",
-    "source": "Monier-Williams, śrīraṅga",
-    "check": "confirmed"
-   }
-  ]
- },
  "slanderer": {
   "pa": "ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਨਿੰਦਾ ਕਰਨ ਵਾਲਾ ਦੂਜਿਆਂ ਦੇ ਪਾਪਾਂ ਦੀ ਮੈਲ ਆਪਣੇ ਉੱਤੇ ਲੈ ਲੈਂਦਾ ਹੈ: ਜਿਨ੍ਹਾਂ ਨੂੰ ਉਹ ਨਿੰਦਦਾ ਹੈ ਉਹ ਸਾਫ਼ ਹੋ ਜਾਂਦੇ ਹਨ, ਅਤੇ ਆਪ ਉਹ ਮੈਲਾ ਹੋ ਜਾਂਦਾ ਹੈ।",
   "en": "It is held that a slanderer takes on himself the filth of other people's sins: those he slanders are made clean, and he himself is made dirty.",
@@ -2811,25 +2677,6 @@
     "type": "commentary",
     "source": "Darpan, Ang 408, meaning of the Rahao",
     "check": "confirmed"
-   }
-  ]
- },
- "banwari": {
-  "pa": "ਬਨਵਾਰੀ (ਜੰਗਲੀ ਫੁੱਲਾਂ ਦੀ ਮਾਲਾ ਵਾਲਾ): ਹਿੰਦੂ ਪਰੰਪਰਾ ਵਿੱਚ ਕ੍ਰਿਸ਼ਨ ਜੀ ਦਾ ਨਾਂ। ਗੁਰਬਾਣੀ ਵਿੱਚ ਇਹ ਪ੍ਰਭੂ ਦਾ ਨਾਂ ਹੈ।",
-  "en": "Banwari (he who wears a garland of forest flowers): in Hindu tradition a name of Krishna; in Gurbani a name of God.",
-  "facts": [
-   {
-    "fact": "Banwari, wearer of the forest garland, is a name of Krishna",
-    "type": "language",
-    "source": "Platts, banwārī and ban-mālī; Monier-Williams, vana-mālin",
-    "check": "confirmed"
-   },
-   {
-    "fact": "in Gurbani it is God who is called Banwari",
-    "type": "commentary",
-    "source": "Darpan, Ang 410 and Ang 666 (ਬਨਵਾਰੀ)",
-    "check": "corrected",
-    "was": "said \"here\", which does not hold for a shared note"
    }
   ]
  },
@@ -3119,24 +2966,6 @@
    }
   ]
  },
- "keshav": {
-  "pa": "ਕੇਸ਼ਵ (ਸੋਹਣੇ, ਲੰਮੇ ਕੇਸਾਂ ਵਾਲਾ): ਪੁਰਾਣਾਂ ਵਿੱਚ ਵਿਸ਼ਨੂੰ ਅਤੇ ਕ੍ਰਿਸ਼ਨ ਜੀ ਦਾ ਨਾਂ; ਗੁਰਬਾਣੀ ਵਿੱਚ ਪ੍ਰਭੂ ਦਾ ਨਾਂ।",
-  "en": "Keshav (he of the long, beautiful hair): in the Puranas a name of Vishnu and Krishna; in Gurbani a name of God.",
-  "facts": [
-   {
-    "fact": "keshava: having long or handsome hair; a name of Vishnu or Krishna",
-    "type": "language",
-    "source": "Monier-Williams and Apte, केशव",
-    "check": null
-   },
-   {
-    "fact": "in the shabad Keshav is God, of beautiful long hair",
-    "type": "commentary",
-    "source": "Darpan, Ang 508 (word note on ਕੇਸਵ)",
-    "check": null
-   }
-  ]
- },
  "jootha": {
   "pa": "ਜੂਠਾ: ਜਿਸ ਚੀਜ਼ ਨੂੰ ਕਿਸੇ ਨੇ ਪਹਿਲਾਂ ਹੀ ਮੂੰਹ ਲਾ ਲਿਆ ਜਾਂ ਸੁੰਘ ਲਿਆ ਹੋਵੇ। ਹਿੰਦੂ ਰੀਤ ਵਿੱਚ ਮੂਰਤੀ ਅੱਗੇ ਸੁੱਚੀਆਂ ਚੀਜ਼ਾਂ (ਜਿਨ੍ਹਾਂ ਨੂੰ ਪਹਿਲਾਂ ਕਿਸੇ ਨੇ ਮੂੰਹ ਨਾ ਲਾਇਆ ਹੋਵੇ) ਚੜ੍ਹਾਈਆਂ ਜਾਂਦੀਆਂ ਹਨ।",
   "en": "Jootha: a thing that someone has already put their mouth to, or smelled. By Hindu custom the things offered before an image are to be sucha, that is, such as no one has put their mouth to before.",
@@ -3158,30 +2987,6 @@
     "type": "commentary",
     "source": "Darpan, Ang 525 (ਭਾਵ, after the meaning)",
     "check": "confirmed"
-   }
-  ]
- },
- "pitambar": {
-  "pa": "ਪੀਤੰਬਰ (ਪੀਲੇ ਕੱਪੜਿਆਂ ਵਾਲਾ): ਪੁਰਾਣਾਂ ਵਿੱਚ ਵਿਸ਼ਨੂੰ ਅਤੇ ਕ੍ਰਿਸ਼ਨ ਜੀ ਦਾ ਨਾਂ; ਗੁਰਬਾਣੀ ਵਿੱਚ ਪ੍ਰਭੂ ਦਾ ਨਾਂ।",
-  "en": "Pitambar (he who wears yellow): in the Puranas a name of Vishnu and Krishna; in Gurbani a name of God.",
-  "facts": [
-   {
-    "fact": "pitambara: dressed in yellow; a name of Vishnu-Krishna",
-    "type": "language",
-    "source": "Monier-Williams, पीताम्बर",
-    "check": null
-   },
-   {
-    "fact": "Krishna, and Vishnu, in yellow silk",
-    "type": "scripture",
-    "source": "bhagavata-purana 1.9.30, 3.4.7",
-    "check": null
-   },
-   {
-    "fact": "in Trilochan's shabad Pitambar is God",
-    "type": "commentary",
-    "source": "Darpan, Ang 526 (word note on ਪੀਤੰਬਰੁ)",
-    "check": null
    }
   ]
  },
@@ -3327,30 +3132,6 @@
    }
   ]
  },
- "madho": {
-  "pa": "ਮਾਧੋ, ਮਾਧਵ: ਹਿੰਦੂ ਪਰੰਪਰਾ ਵਿੱਚ ਵਿਸ਼ਨੂੰ ਅਤੇ ਕ੍ਰਿਸ਼ਨ ਜੀ ਦਾ ਨਾਂ। ਗੁਰਬਾਣੀ ਵਿੱਚ ਇਹ ਇੱਕ ਪ੍ਰਭੂ ਦਾ ਨਾਂ ਹੈ।",
-  "en": "Madho, Madhav: in Hindu tradition a name of Vishnu and Krishna. In Gurbani it is a name of the one God.",
-  "facts": [
-   {
-    "fact": "Madhava is a name of Krishna (ma, Lakshmi; dhava, husband)",
-    "type": "language",
-    "source": "apte, mādhava; bhagavata-purana 1.8.4, 10.15.2",
-    "check": null
-   },
-   {
-    "fact": "Madhava named among the names of Vishnu",
-    "type": "scripture",
-    "source": "bhagavata-purana 6.8.21",
-    "check": null
-   },
-   {
-    "fact": "in Gurbani Madho is God",
-    "type": "commentary",
-    "source": "Darpan, Ang 658 (ਅਰਥ, ਹੇ ਮਾਧੋ); Darpan, Ang 657 (ਮਾਧਵੇ)",
-    "check": null
-   }
-  ]
- },
  "raas": {
   "pa": "ਰਾਸ: ਨਾਚ ਅਤੇ ਗੀਤਾਂ ਵਾਲਾ ਨਾਟਕ। ਰਾਸਧਾਰੀਆਂ ਦੀਆਂ ਟੋਲੀਆਂ ਬਜ਼ਾਰਾਂ ਵਿੱਚ ਕ੍ਰਿਸ਼ਨ ਜੀ ਤੇ ਗੋਪੀਆਂ ਦੀਆਂ, ਅਤੇ ਰਾਮ ਜੀ ਤੇ ਸੀਤਾ ਜੀ ਦੀਆਂ ਕਥਾਵਾਂ ਇਸ ਤਰ੍ਹਾਂ ਖੇਡ ਕੇ ਆਪਣੀ ਰੋਟੀ ਕਮਾਉਂਦੀਆਂ ਸਨ।",
   "en": "The raas: a play with dancing and songs. Troupes of players (raasdharis) acted out the stories of Krishna and the gopis, and of Ram and Sita, in the bazaars, and earned their bread by it.",
@@ -3426,30 +3207,6 @@
     "type": "commentary",
     "source": "Darpan, Ang 670 (ਗਿਰਧਾਰੇ)",
     "check": "confirmed"
-   }
-  ]
- },
- "narayan": {
-  "pa": "ਨਾਰਾਇਣ (ਜਿਸ ਦਾ ਵਾਸ ਪਾਣੀਆਂ ਵਿੱਚ ਹੈ): ਪੁਰਾਣਾਂ ਵਿੱਚ ਵਿਸ਼ਨੂੰ ਦਾ ਨਾਂ; ਗੁਰਬਾਣੀ ਵਿੱਚ ਪ੍ਰਭੂ ਦਾ ਨਾਂ।",
-  "en": "Narayan (the one whose dwelling is the waters): in the Puranas a name of Vishnu; in Gurbani a name of God.",
-  "facts": [
-   {
-    "fact": "he is called Narayana because the waters (nara) were his dwelling (ayana)",
-    "type": "scripture",
-    "source": "bhagavata-purana 2.10.11; shiva-purana 5.29.11",
-    "check": null
-   },
-   {
-    "fact": "Narayana is a name of Vishnu",
-    "type": "language",
-    "source": "monier-williams, nārāyaṇa",
-    "check": null
-   },
-   {
-    "fact": "in this shabad Narayan is the one God the devotees rely on",
-    "type": "scripture",
-    "source": "guru-granth-sahib 677.2 (ਪਤਿ ਪਰਮੇਸਰੁ ਗਤਿ ਨਾਰਾਇਣੁ)",
-    "check": null
    }
   ]
  },
@@ -3599,24 +3356,6 @@
    }
   ]
  },
- "syam-sundar": {
-  "pa": "ਸਿਆਮ ਸੁੰਦਰ (ਸੋਹਣਾ, ਸਾਂਵਲੇ ਰੰਗ ਵਾਲਾ): ਹਿੰਦੂ ਪਰੰਪਰਾ ਵਿੱਚ ਕ੍ਰਿਸ਼ਨ ਜੀ ਦਾ ਨਾਂ; ਗੁਰਬਾਣੀ ਵਿੱਚ ਪ੍ਰਭੂ ਦਾ ਨਾਂ।",
-  "en": "Siam Sundar (the beautiful, dark-hued one): in Hindu tradition a name of Krishna; in Gurbani a name of God.",
-  "facts": [
-   {
-    "fact": "Shyamasundara, 'dark and beautiful', is a name of Krishna",
-    "type": "language",
-    "source": "monier-williams, श्यामसुन्दर",
-    "check": null
-   },
-   {
-    "fact": "here it is the beautiful Lord",
-    "type": "commentary",
-    "source": "Darpan, Ang 745 (word note on ਸਿਆਮ ਸੁੰਦਰ)",
-    "check": null
-   }
-  ]
- },
  "ten-avatars": {
   "pa": "ਦਸ ਅਵਤਾਰ: ਹਿੰਦੂ ਪਰੰਪਰਾ ਵਿੱਚ ਵਿਸ਼ਨੂੰ ਦੇ ਉਹ ਦਸ ਰੂਪ ਜਿਨ੍ਹਾਂ ਵਿੱਚ ਉਸ ਦਾ ਦੁਨੀਆ ਵਿੱਚ ਆਉਣਾ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ। ਆਮ ਗਿਣਤੀ ਇਹ ਹੈ: ਮੱਛ, ਕੱਛੂ, ਵਰਾਹ (ਸੂਰ), ਨਰਸਿੰਘ, ਵਾਮਨ, ਪਰਸਰਾਮ, ਰਾਮ, ਕ੍ਰਿਸ਼ਨ, ਬੁੱਧ ਅਤੇ ਕਲਕੀ, ਜਿਸ ਨੇ ਅਜੇ ਆਉਣਾ ਹੈ।",
   "en": "The ten avatars: in Hindu tradition the ten forms in which Vishnu is held to come into the world. The usual list is the fish, the tortoise, Varah (the boar), Narasimha, Vaman, Parashuram, Ram, Krishna, Buddha, and Kalki, who is still to come.",
@@ -3697,36 +3436,6 @@
     "source": "Darpan, Ang 818-819 and 1137",
     "check": "corrected",
     "was": "the shared note did not say that the Darpan names no event; two extra footnotes did"
-   }
-  ]
- },
- "bilaval": {
-  "pa": "ਬਿਲਾਵਲ ਇਸ ਰਾਗ ਦਾ ਨਾਂ ਵੀ ਹੈ, ਅਤੇ ਇਸ ਸ਼ਬਦ ਦਾ ਮਤਲਬ ਖ਼ੁਸ਼ੀ ਵੀ ਹੈ।",
-  "en": "Bilaval is the name of this raag, and the word also means gladness.",
-  "facts": [
-   {
-    "fact": "bilaval means gladness, joy",
-    "type": "commentary",
-    "source": "Darpan, Ang 150 (ਬਿਲਾਵਲੁ: ਖ਼ੁਸ਼ੀ, ਚਾਉ); Faridkot Teeka, Ang 798 (ਆਨੰਦ)",
-    "check": "confirmed"
-   },
-   {
-    "fact": "Bilaval is the name of a raag",
-    "type": "language",
-    "source": "platts, bilāwal",
-    "check": "confirmed"
-   }
-  ]
- },
- "kaaman": {
-  "pa": "ਕਾਮਣ: ਪਤੀ ਦਾ ਮਨ ਮੋਹਣ ਵਾਲੇ ਟੂਣੇ। ਵਿਆਹ ਵਿੱਚ ਜੰਞ ਢੁਕਣ ਵੇਲੇ ਕੁੜੀਆਂ ਜਿਹੜੇ ਗੀਤ ਗਾਉਂਦੀਆਂ ਹਨ, ਉਹਨਾਂ ਨੂੰ ਵੀ ਕਾਮਣ ਆਖਦੇ ਹਨ; ਖ਼ਿਆਲ ਇਹ ਹੈ ਕਿ ਲਾੜਾ ਲਾੜੀ ਦੇ ਆਖੇ ਲੱਗੇਗਾ।",
-  "en": "Kaaman: charms to win a husband's heart. The songs that girls sing when the groom's party arrives at a wedding are also called kaaman; the idea is that they will make the groom do as the bride says.",
-  "facts": [
-   {
-    "fact": "kaaman are charms, and the songs girls sing at the arrival of the groom's party so that he will do as the bride says",
-    "type": "commentary",
-    "source": "Darpan, Ang 836 and Ang 557 (ਕਾਮਣ)",
-    "check": "confirmed"
    }
   ]
  },
@@ -4149,25 +3858,6 @@
     "fact": "the other Balmik was a robber who became exalted by repeating the Name",
     "type": "commentary",
     "source": "Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 458-459 and 119019-119021",
-    "check": "confirmed"
-   }
-  ]
- },
- "bhagat-sadhna": {
-  "pa": "ਸਧਨਾ ਜੀ: ਇੱਕ ਭਗਤ, ਜੋ ਕਸਾਈ ਸਨ; ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਉਹ ਸਿੰਧ ਦੇ ਪਿੰਡ ਸਿਹਵਾਨ ਦੇ ਸਨ। ਉਹਨਾਂ ਦਾ ਇੱਕ ਸ਼ਬਦ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਵਿੱਚ ਹੈ।",
-  "en": "Sadhna: a Bhagat who was a butcher, held to have come from the village of Sehwan in Sindh; one of his hymns is in Guru Granth Sahib.",
-  "facts": [
-   {
-    "fact": "he was a butcher, held to have been born at Sehwan in Sindh",
-    "type": "history",
-    "source": "https://thesikhencyclopedia.com/sadhna ; https://eos.learnpunjabi.org/SADHNA.html (the same article); Darpan, Ang 858 (an account it quotes: born at the village of Sehwan in Sindh, a butcher)",
-    "check": "corrected",
-    "was": "gave Sehwan as settled; the sources say only that he is believed to have been born there"
-   },
-   {
-    "fact": "one of his hymns is in Guru Granth Sahib",
-    "type": "scripture",
-    "source": "guru-granth-sahib 858.3; Darpan, introduction (ਸਧਨਾ ਜੀ -੧)",
     "check": "confirmed"
    }
   ]
