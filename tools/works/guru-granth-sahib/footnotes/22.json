@@ -757,25 +757,6 @@
   ]
  },
  "meaning_fixes": [],
- "new_shared": {
-  "sandalwood": {
-   "pa": "ਚੰਦਨ: ਇੱਕ ਖ਼ੁਸ਼ਬੂਦਾਰ ਰੁੱਖ। ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਉਸ ਦੇ ਨੇੜੇ ਉੱਗੇ ਰੁੱਖਾਂ ਵਿੱਚ ਵੀ ਚੰਦਨ ਦੀ ਖ਼ੁਸ਼ਬੂ ਵੱਸ ਜਾਂਦੀ ਹੈ ਅਤੇ ਉਹ ਵੀ ਚੰਦਨ ਬਣ ਜਾਂਦੇ ਹਨ। ਗੁਰਬਾਣੀ ਵਿੱਚ ਇਹ ਚੰਗੀ ਸੰਗਤ ਦੀ ਮਿਸਾਲ ਹੈ।",
-   "en": "Sandalwood: a sweet-smelling tree. It is believed that its scent settles in the trees growing near it, and that they too become sandalwood. In Gurbani it is a picture of good company.",
-   "facts": [
-    {
-     "fact": "the scent of sandalwood settles in the trees beside it and makes them sandalwood too",
-     "type": "tradition",
-     "source": "Santhya, pothi 6, Ang 486, word note on ਚੰਦਨ; guru-granth-sahib 833.2, 1365.1",
-     "check": null
-    },
-    {
-     "fact": "the castor plant beside sandalwood is like the fallen one who joins the Sat Sangat",
-     "type": "scripture",
-     "source": "guru-granth-sahib 861.1",
-     "check": null
-    }
-   ]
-  }
- },
+ "new_shared": {},
  "checked": false
 }
