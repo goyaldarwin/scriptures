@@ -18,7 +18,7 @@ The folder's format: `tools/works/README.md`.
 - `source/make.py` — `pdf.txt` → `text.txt`: converts the legacy Gurmukhi with the Sukhmani Sahib's converter
   (`tools/works/sukhmani-sahib/source/gurmukhi.py`), one line per pada, the structure checked; topics named by first lines.
 - `source/check.py` — the checks of `reconciliation.md` (structure always; the witnesses when given).
-- `meanings/en/scriptures.json`, `meanings/hi/scriptures.json`, `meanings/pa/scriptures.json` — our English, Hindi and
+- `meanings/en/scriptures.json`, `meanings/pa/scriptures.json` — our English and
   Punjabi meanings, written for this library from the Gurmukhi line by line (`tools/meanings/style.md` §12–13), each with
   notes that explain terms, allusions and readings (the owner asked for meanings that are elaborate as well as accurate).
   They were checked against Prof. Sahib Singh's Darpan and the Faridkot Teeka, and against the translations of Sant Singh

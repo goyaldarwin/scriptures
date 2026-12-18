@@ -380,7 +380,8 @@ async def main():
             check(f'{tag}: the reader header still fits', wide2 <= 0, wide2)
             # English app, Hindi meaning only inside the work: the reader's words are Hindi; back on the work page, English
             await ev("S.settings.ui = 'en'; S.settings.layers.e = false; S.settings.layers.h = true; applyLang(); refreshReader()"); await pg.wait_for_timeout(400)
-            check(f'{tag}: inside the work the words follow the Hindi meaning', await ev("LANG()") == 'hi')
+            # (a work without Hindi, as Gurbani, stays English: a हिं left on in another work means nothing there)
+            check(f'{tag}: inside the work the words follow the Hindi meaning', await ev("LANG() === (capKinds().includes('hi') ? 'hi' : 'en')"))
             await ev("(document.querySelector('#rLayers [data-l=e]') || {click(){ S.settings.layers.e = true; S.settings.ui = 'en'; }}).click()"); await pg.wait_for_timeout(300)   # English meaning on → the app is English, in the work page too
             await ev("show('home')"); await pg.wait_for_timeout(200)
             check(f'{tag}: a meaning chosen inside the work sets the app language (both on → English)', await ev("[S.settings.ui, LANG()]") == ['en', 'en'])
@@ -1342,8 +1343,8 @@ async def main():
         check("a word's sheet: (Sanskrit) beside the word; Word parts, Hindi, English, Root, no Grammar; no Edit meaning", ws[0] in ('(Sanskrit)', '(संस्कृत)') and ws[1] in (['Word parts', 'Hindi', 'English', 'Root'], ['शब्द-खण्ड', 'हिंदी', 'English', 'मूल']) and ws[2] and ws[3], ws)
         # line by line: a source with a piece per verse line shows each piece under its line; a source
         # without pieces, and a verse with no pieces at all, show the meaning whole after the verse
-        lbl = await ev("""(async () => { await openWork('sukhmani-sahib', true); S.settings.layers = {h: true, e: true, w: false}; S.settings.pair = 'hi,en'; S.settings.recite = false; S.settings.lines = true; await loadSources();
-            const i = IT.findIndex(x => x.id === 'a01.p3'), it = IT[i], n = it.v.length;
+        lbl = await ev("""(async () => { await openWork('narayana-upanishad', true); S.settings.fn = false; S.settings.layers = {h: true, e: true, w: false}; S.settings.recite = false; S.settings.lines = true; await loadSources();
+            const i = IT.findIndex(x => x.id === 'k1'), it = IT[i], n = it.v.length;
             const keep = {h: SRC.hi.p, e: SRC.en.p}; SRC.hi.p = {}; SRC.en.p = {};
             SRC.en.p[it.id] = it.v.map((_, k) => k === 1 ? '' : 'EN' + k); SRC.hi.p[it.id] = it.v.map((_, k) => 'HI' + k);
             const d = document.createElement('div'); d.innerHTML = verseHTML(i); const v = d.firstElementChild;
@@ -1355,7 +1356,7 @@ async def main():
             const r3 = [u.querySelectorAll('.vline').length === 0, u.querySelectorAll('.vtext').length === 1];
             SRC.hi.p = {[it.id]: it.v.map((_, k) => 'HI' + k)}; S.settings.lines = false; d.innerHTML = verseHTML(i); const o = d.firstElementChild;
             const r4 = [o.querySelectorAll('.vline').length === 0, o.querySelectorAll('.layer.h').length === 1]; S.settings.lines = true;
-            SRC.hi.p = keep.h; SRC.en.p = keep.e; delete S.settings.pair; return [...r1, ...r2, ...r3, ...r4]; })()""")
+            SRC.hi.p = keep.h; SRC.en.p = keep.e; delete S.settings.fn; return [...r1, ...r2, ...r3, ...r4]; })()""")
         check('meanings line by line (when chosen): each piece under its line; a source without pieces shows whole after the verse; none at all keeps the verse whole; not chosen, the meaning is whole', all(lbl), lbl)
         # line by line looks like pairs: no ॰ between a line and its meaning, a short dash between pairs, the full rule only at the end
         look = await ev("""(async () => { await openWork('sukhmani-sahib', true); S.settings.layers = {h: false, e: true, w: false}; S.settings.recite = false; S.settings.lines = true; delete S.settings.pair; await loadSources(); syncLayers();
@@ -1385,9 +1386,9 @@ async def main():
         # a third meaning language: with a Punjabi source the capsule shows ਪੰ · En (English app) or ਪੰ · हिं
         # (Hindi app), always four places; Punjabi pieces sit under their lines; Sources lists it and "Meanings in the bar";
         # search finds it; recitation mode turns it off too
-        pa = await ev("""(async () => { await openWork('sukhmani-sahib', true); show('home'); const S0 = JSON.stringify(S.settings);
+        pa = await ev("""(async () => { await openWork('narayana-upanishad', true); show('home'); const S0 = JSON.stringify(S.settings);
             S.settings.ui = 'en'; S.settings.layers = {h: false, e: true, w: false, pa: true}; S.settings.recite = false; S.settings.lines = true; delete S.settings.pair;
-            const i = IT.findIndex(x => x.id === 'a01.p3'), it = IT[i], n = it.v.length;
+            const i = IT.findIndex(x => x.id === 'k1'), it = IT[i], n = it.v.length;
             W.sources.pa = [{id: 'pa-test', file: 'meanings/pa-test', title: {hi: 'परीक्षा', en: 'Test'}}];
             SRC.pa = {meta: W.sources.pa[0], id: 'pa-test', m: {[it.id]: ['ਪਰਖ ਅਰਥ ਸਾਰਾ']}, p: {[it.id]: it.v.map((_, k) => 'ਪਰਖ' + k)}}; IDX = null;
             syncLayers(); openReader('k', i); await new Promise(r => setTimeout(r, 400));
@@ -1415,7 +1416,7 @@ async def main():
             S.settings.layers = {h: true, e: false, w: false}; S.settings.recite = false; delete S.settings.fn;
             const i = IT.findIndex(x => x.id === '10.9.14'); openReader('k', i); for (let n = 0; n < 40 && !(SRC.hi && SRC.hi.m['10.9.14']); n++) await new Promise(r => setTimeout(r, 150));
             const at = () => { const d = document.createElement('div'); d.innerHTML = verseHTML(i); return d.firstElementChild; };
-            const fn1 = !!at().querySelector('.layer.h .fn'); S.settings.fn = false; const fn0 = !at().querySelector('.fn'); delete S.settings.fn;
+            const fn1 = !!at().querySelector('.layer.h ~ .layer.fns .fn.h'); S.settings.fn = false; const fn0 = !at().querySelector('.fn'); delete S.settings.fn;
             show('settings'); await new Promise(r => setTimeout(r, 200)); const sw = !!document.querySelector('#setBody #sfn') && !document.querySelector('#setBody [data-src="cm"]');
             W.sources.cm = [{id: 'sa-test', file: 'commentary/sa-test', title: {hi: 'परीक्षा टीका', en: 'Test commentary'}, lang: 'sa'}];
             show('settings'); await new Promise(r => setTimeout(r, 200)); const sel = document.querySelector('#setBody [data-src="cm"]');
@@ -1451,6 +1452,17 @@ async def main():
         every = 'shiv-aarti hanuman-chalisa ramayan-aarti katha-upanishad lavan japji-sahib anand-sahib sa'
         check('old works clear by themselves: only over the limit, the longest unopened first and no more than needed, never the open, recent, downloaded or undated one, never offline; notes and places stay',
               cw['under'] == [[], every] and cw['one'][0] == ['hanuman-chalisa'] and cw['all'] == [['hanuman-chalisa', 'ramayan-aarti', 'japji-sahib'], 'shiv-aarti katha-upanishad lavan anand-sahib sa'] and cw['kept'] and cw['seen'] and cw['off'] == [], cw)
+        # footnotes come after every meaning, their name once, a paragraph each, left-aligned (the owner); and a Punjabi and English work
+        # (Gurbani: no Hindi, the owner) keeps ਪੰ · En and the English app when English is turned off, whatever Hindi was left on elsewhere
+        fo = await ev("""(async () => { await openWork('japji-sahib', true); const S0 = JSON.stringify(S.settings); S.settings.ui = 'en'; S.settings.recite = false; delete S.settings.fn; S.settings.lines = false;
+            S.settings.layers = {h: true, e: true, w: false, pa: true}; await loadSources('meanings'); show('home'); openReader('k', 0); await new Promise(r => setTimeout(r, 500));
+            const v = document.querySelector('#v0'), order = [...v.querySelectorAll('.layer')].map(l => l.className.replace('layer ', '')).slice(0, 3), f = v.querySelector('.fns'), ps = f.querySelectorAll('.fn.pa p').length;
+            const shape = [f.querySelectorAll('.lbl').length, ps === SRC.pa.m.mool[1].length && ps > 1, getComputedStyle(f).textAlign, [...f.querySelectorAll('.fn')].map(x => x.lang).join(' ')];
+            const cap = () => [...document.querySelectorAll('#rLayers button')].slice(0, 2).map(b => b.textContent.trim()).join('·'), kinds = workKinds().join(' '), c1 = cap();
+            [...document.querySelectorAll('#rLayers button')][1].click(); await new Promise(r => setTimeout(r, 200)); const off = [cap(), LANG(), S.settings.ui, layerOn('e')];
+            [...document.querySelectorAll('#rLayers button')][1].click(); const on = layerOn('e'); S.settings = JSON.parse(S0); save(); syncLayers(); applyLang(); show('home'); return {order, shape, kinds, c1, off, on}; })()""")
+        check('footnotes: after every meaning, named once, a paragraph each, left-aligned, in the order of the meanings', fo['order'] == ['x pa', 'e', 'fns'] and fo['shape'] == [1, True, 'left', 'pa en'], fo)
+        check('Gurbani: Punjabi and English only; English turned off and on again from the bar, the app staying English', sorted(fo['kinds'].split()) == ['en', 'pa'] and fo['c1'] == 'ਪੰ·En' and fo['off'] == ['ਪੰ·En', 'en', 'en', False] and fo['on'], fo)
         # a footnote grows and shrinks with A−/A+, a step below its meaning, never larger
         fz = await ev("""(async () => { await openWork('bhagavata-purana', true); show('home'); const S0 = JSON.stringify(S.settings);
             S.settings.layers = {h: true, e: false, w: false}; S.settings.recite = false; delete S.settings.fn; syncLayers();
