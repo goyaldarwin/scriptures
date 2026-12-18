@@ -3995,5 +3995,77 @@
     "check": null
    }
   ]
+ },
+ "guru-to-kabir": {
+  "pa": "ਇਹ ਸਲੋਕ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦਾ ਹੈ, ਪਰ ਇਸ ਵਿੱਚ ਨਾਂ ਕਬੀਰ ਜੀ ਦਾ ਹੈ। ਕਬੀਰ ਜੀ ਦੀ ਗੱਲ ਹੋਰ ਖੋਲ੍ਹਣ ਲਈ ਗੁਰੂ ਜੀ ਨੇ ਕੁਝ ਸਲੋਕ ਉਹਨਾਂ ਨੂੰ ਬੁਲਾ ਕੇ ਲਿਖੇ; ਇਹ ਕਬੀਰ ਜੀ ਦੇ ਸਲੋਕਾਂ ਵਿੱਚ ਵੀ ਦਰਜ ਹਨ (ਅੰਗ ੧੩੭੫-੧੩੭੬)।",
+  "en": "This salok is by Guru Arjan Dev Ji, though the name in it is Kabir Ji's. To open out what Kabir Ji had said, the Guru wrote a few saloks that speak to him; they stand among Kabir Ji's saloks too (Ang 1375–1376).",
+  "facts": [
+   {
+    "fact": "the saloks are Guru Arjan Dev Ji's, written to go with Kabir Ji's own and so with his name; they are nos. 210, 211 and 214 of Kabir Ji's saloks",
+    "type": "commentary",
+    "source": "Darpan, Ang 965 (notes on ਕਬੀਰਾ ਹਮਰਾ ਕੋ ਨਹੀ and on ਕਬੀਰ ਧਰਤੀ ਸਾਧ ਕੀ)",
+    "check": null
+   },
+   {
+    "fact": "they stand again at Ang 1375-1376",
+    "type": "scripture",
+    "source": "guru-granth-sahib 1375.15, 1375.16, 1376.1",
+    "check": null
+   }
+  ]
+ },
+ "guru-to-farid": {
+  "pa": "ਇਹ ਸਲੋਕ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦਾ ਹੈ, ਪਰ ਇਸ ਵਿੱਚ ਨਾਂ ਸੂਫ਼ੀ ਫ਼ਕੀਰ ਸ਼ੇਖ਼ ਫ਼ਰੀਦ ਜੀ ਦਾ ਹੈ। ਗੁਰੂ ਜੀ ਨੇ ਇਹ ਫ਼ਰੀਦ ਜੀ ਦੇ ਸਲੋਕ ਦੇ ਨਾਲ ਲਿਖਿਆ, ਜਿਸ ਵਿੱਚ ਉਹ ਸਾਰੀ ਦੁਨੀਆ ਨੂੰ ਦੁਖੀ ਵੇਖਦੇ ਹਨ; ਇਹ ਉੱਥੇ ਵੀ ਦਰਜ ਹੈ (ਅੰਗ ੧੩੮੨)।",
+  "en": "This salok is by Guru Arjan Dev Ji, though the name in it is that of the Sufi saint Sheikh Farid Ji. The Guru wrote it to go with a salok in which Farid Ji sees the whole world in pain; it stands there too (Ang 1382).",
+  "facts": [
+   {
+    "fact": "both saloks are Guru Arjan Dev Ji's, nos. 82 and 83 of Farid Ji's saloks, written to go with his no. 81, on pain in every house",
+    "type": "commentary",
+    "source": "Darpan, Ang 966 (note on the two saloks)",
+    "check": null
+   },
+   {
+    "fact": "they stand again at Ang 1382, after Farid Ji's salok ਫਰੀਦਾ ਮੈ ਜਾਨਿਆ ਦੁਖੁ ਮੁਝ ਕੂ",
+    "type": "scripture",
+    "source": "guru-granth-sahib 1382.3, 1382.4, 1382.5",
+    "check": null
+   }
+  ]
+ },
+ "basak-churning": {
+  "pa": "ਬਾਸਕ: ਸੱਪਾਂ ਦਾ ਰਾਜਾ, ਜਿਸ ਨੂੰ ਸਮੁੰਦਰ ਰਿੜਕਣ ਵੇਲੇ ਪਹਾੜ ਦੀ ਮਧਾਣੀ ਦੁਆਲੇ ਰੱਸੀ (ਨੇਤ੍ਰੇ) ਵਾਂਗ ਵਲਿਆ ਸੀ। ਦਰਪਣ ਅਨੁਸਾਰ ਇੱਥੇ ਸਮੁੰਦਰ ਗੁਰੂ ਦਾ ਸ਼ਬਦ ਹੈ, ਪਹਾੜ ਉੱਚੀ ਸੁਰਤ, ਸੱਪ ਕਾਬੂ ਕੀਤਾ ਮਨ, ਅਤੇ ਰਤਨ ਰੱਬੀ ਗੁਣ।",
+  "en": "Basak (Vasuki): the king of snakes, wound like a rope round the mountain that was the churning staff when the ocean was churned. By the Darpan, here the ocean is the Guru's Shabad, the mountain a lofty mind, the snake the mind brought under control, and the jewels God's virtues.",
+  "facts": [
+   {
+    "fact": "the mountain was the churning rod and Vasuki, king of snakes, the rope",
+    "type": "scripture",
+    "source": "bhagavata-purana 8.6.23, 8.7.2",
+    "check": null
+   },
+   {
+    "fact": "ocean: the Shabad; mountain: lofty awareness; snake: the mind held in check; jewels: divine virtues",
+    "type": "commentary",
+    "source": "Darpan, Ang 967 (pauri 4) and 968 (pauri 6)",
+    "check": null
+   }
+  ]
+ },
+ "thirty-six-ages": {
+  "pa": "ਛੱਤੀ ਜੁਗ: ਬੇਅੰਤ ਲੰਮਾ ਸਮਾਂ, ਜਦੋਂ ਅਜੇ ਦੁਨੀਆ ਨਹੀਂ ਸੀ ਬਣੀ।",
+  "en": "Thirty-six ages: a way of saying the countless ages before the world was made.",
+  "facts": [
+   {
+    "fact": "thirty-six ages means countless ages, endless time",
+    "type": "commentary",
+    "source": "Darpan, Ang 1061 and 555 (ਜੁਗ ਛਤੀਹ)",
+    "check": null
+   },
+   {
+    "fact": "it is the darkness of the time before the world was made",
+    "type": "commentary",
+    "source": "Darpan on ਛਤੀਹ ਜੁਗ ਗੁਬਾਰੁ ਸਾ (Ang 949)",
+    "check": null
+   }
+  ]
  }
 }

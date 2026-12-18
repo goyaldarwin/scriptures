@@ -519,25 +519,33 @@
   "883.2": [
    {
     "from": 0,
-    "why": "a word the tapped word explains; the meaning already says yogini (ਜੋਗਣ)"
+    "why": "a word the tapped word explains; the meaning already says yogini (ਜੋਗਣ)",
+    "en": "Jogni: a yogini, a woman who practises yoga (jog, union).",
+    "pa": "ਜੋਗਨੀ: ਜੋਗਣ, ਜੋਗ (ਮਿਲਾਪ) ਦੀ ਸਾਧਨਾ ਕਰਨ ਵਾਲੀ ਇਸਤਰੀ।"
    }
   ],
   "890.2": [
    {
     "from": 0,
-    "why": "a note on how a word is read; the meaning already says doors (of the mind)"
+    "why": "a note on how a word is read; the meaning already says doors (of the mind)",
+    "en": "ਕਪਟ here is kapaat, doors, not deceit.",
+    "pa": "ਕਪਟ ਇੱਥੇ ਕਪਾਟ (ਕਿਵਾੜ, ਦਰਵਾਜ਼ੇ) ਹੈ, ਛਲ ਨਹੀਂ।"
    }
   ],
   "891.1": [
    {
     "from": 1,
-    "why": "a note on grammar"
+    "why": "a note on grammar",
+    "en": "ਜਪਲਾ and ਪਰਲਾ are past forms: has repeated, has crossed.",
+    "pa": "ਜਪਲਾ ਅਤੇ ਪਰਲਾ ਭੂਤਕਾਲ ਦੇ ਰੂਪ ਹਨ: ਜਪਿਆ, (ਪਾਰ) ਪਿਆ।"
    }
   ],
   "891.3": [
    {
     "from": 0,
-    "why": "the meaning already names Maya in its first line; the rest is grammar"
+    "why": "the meaning already names Maya in its first line; the rest is grammar",
+    "en": "The one this shabad speaks of (ਓਹ, feminine) is Maya; the shabad does not name her.",
+    "pa": "ਇਸ ਸ਼ਬਦ ਵਿੱਚ ਜਿਸ ਦੀ ਗੱਲ ਹੈ (ਓਹ, ਇਸਤਰੀ ਲਿੰਗ), ਉਹ ਮਾਇਆ ਹੈ; ਸ਼ਬਦ ਉਸ ਦਾ ਨਾਂ ਨਹੀਂ ਲੈਂਦਾ।"
    }
   ],
   "890.3": [
@@ -551,5 +559,6 @@
  },
  "meaning_fixes": [],
  "new_shared": {},
- "checked": true
+ "checked": true,
+ "applied": true
 }

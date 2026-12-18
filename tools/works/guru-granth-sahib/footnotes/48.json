@@ -142,25 +142,6 @@
  },
  "dropped": {},
  "meaning_fixes": [],
- "new_shared": {
-  "thirty-six-ages": {
-   "pa": "ਛੱਤੀ ਜੁਗ: ਬੇਅੰਤ ਲੰਮਾ ਸਮਾਂ, ਜਦੋਂ ਅਜੇ ਦੁਨੀਆ ਨਹੀਂ ਸੀ ਬਣੀ।",
-   "en": "Thirty-six ages: a way of saying the countless ages before the world was made.",
-   "facts": [
-    {
-     "fact": "thirty-six ages means countless ages, endless time",
-     "type": "commentary",
-     "source": "Darpan, Ang 1061 and 555 (ਜੁਗ ਛਤੀਹ)",
-     "check": null
-    },
-    {
-     "fact": "it is the darkness of the time before the world was made",
-     "type": "commentary",
-     "source": "Darpan on ਛਤੀਹ ਜੁਗ ਗੁਬਾਰੁ ਸਾ (Ang 949)",
-     "check": null
-    }
-   ]
-  }
- },
+ "new_shared": {},
  "checked": false
 }
