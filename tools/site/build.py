@@ -28,13 +28,13 @@ FONTS = [('NSDev', nd + 'noto-serif-devanagari-devanagari-400-normal.woff2', 400
          ('Literata', F + '/noto-serif-gurmukhi-gurmukhi-400-normal.woff2', 400, 'normal', GURR), ('Literata', F + '/noto-serif-gurmukhi-gurmukhi-600-normal.woff2', 600, 'normal', GURR),
          # Vedic text (svara marks): Tiro Devanagari Sanskrit draws the svarita ॑ as a clear stroke; Noto's looks like an anusvāra at bold
          ('Vedic', F + '/tiro-devanagari-sanskrit-devanagari-400-normal.woff2', 400, 'normal', None)]
-# Hindi (Devanagari in NSDev, the meanings and the labels) is drawn 20% larger than its size, so it looks as large as the English
-# beside it (the owner: Hindi looked small when switching from English; Noto Serif Devanagari draws smaller than Literata at one
+# Hindi and Punjabi (the meanings and the labels) are drawn 20% larger than their size, so they look as large as the English
+# beside it (the owner: Hindi looked small when switching from English; Noto Serif Devanagari and Gurmukhi, whose letters are one height, draw smaller than Literata at one
 # size). The verses keep their size: they use NSDevV, the same faces unscaled (.vtext). docs/PLAYBOOK.md §7.
 DEV_ADJUST = 120
 FONTS += [('NSDevV',) + f[1:] for f in FONTS if f[0] == 'NSDev']
 def face(fam, url, w, st, ur):
-    adj = f'size-adjust:{DEV_ADJUST}%;' if fam == 'NSDev' and 'devanagari-devanagari' in url else ''
+    adj = f'size-adjust:{DEV_ADJUST}%;' if fam != 'NSDevV' and ('devanagari-devanagari' in url and fam == 'NSDev' or 'gurmukhi-gurmukhi' in url) else ''
     return f"@font-face{{font-family:'{fam}';src:url({url}) format('woff2');font-weight:{w};font-style:{st};font-display:swap;{adj}{('unicode-range:' + ur + ';') if ur else ''}}}"
 tpl = open(os.path.join(HERE, 'index_template.html')).read()
 app = open(os.path.join(HERE, 'app.js')).read()
