@@ -1,0 +1,544 @@
+{
+ "notes": {
+  "2.6.1": [
+   {
+    "hi": "ब्रह्म न दीखता है, न कहा जा सकता है; तो क्यों न कह दें कि वह है ही नहीं? शंकराचार्य इस शंकाको सहज मानते हैं: हम उसीको “है” कहते हैं जो घड़ेकी तरह काममें आये। पर उनके अनुसार ब्रह्मको न माननेवाला स्वयं न होनेके समान है, क्योंकि जीवनका लक्ष्य उससे छूट गया। उत्तर सृष्टिकी कथा देती है: एकने चाहा कि बहुत हो जाऊँ। शंकराचार्यके अनुसार इस चाहके पीछे कोई कमी नहीं; जो नाम-रूप उसीमें छिपे थे, वे प्रकट हुए। उसका “प्रवेश” यह है कि वह हर बुद्धिमें देखने, सुनने और जाननेवालेके रूपमें मिलता है। रामानुजाचार्यके अनुसार परमात्मा चेतन-अचेतन सबमें उनका आत्मा होकर प्रवेश करते हैं, और सब उनका शरीर है। मध्वाचार्यके अनुसार भगवान् विष्णु जगत्‌को चलानेके लिये उसमें आते हैं, और उन्हें ज्ञानी ही पाता है, अज्ञानी नहीं।",
+    "en": "Brahman can be neither seen nor put into words; why not say, then, that it is not there at all? Śaṅkara finds the doubt natural: we say “it is” of what we can use, like a pot. But one who denies Brahman is, for him, as good as not there himself, for the goal of life is lost to him. The story of creation gives the answer: the one wished to become many. Behind this wish, says Śaṅkara, there is no lack; the names and forms hidden in it came to light. Its “entering” means that it is found in every mind as the one who sees, hears and knows. For Rāmānuja the supreme Self enters all, conscious and unconscious, as their Self, and all is his body. For Madhva, Lord Viṣṇu enters the world to govern it, and only those who know him reach him, not the ignorant.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: doubt about Brahman's being arises because it is beyond everyday dealings, while things like pots are called existent as objects of use",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 2.6 (bhashya/taittiriya-upanishad.txt, ## 2.6.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: one who knows Brahman as non-existent is like the non-existent, having no share in the goal of human life",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 2.6 (bhashya/taittiriya-upanishad.txt, ## 2.6.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: Brahman's desires do not drive it and imply nothing unattained; becoming many is the unfolding of the unmanifest names and forms that were in itself",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 2.6 (bhashya/taittiriya-upanishad.txt, ## 2.6.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: its entry is this, that it is perceived within the cave of the intellect as seer, hearer, thinker and knower",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 2.6 (bhashya/taittiriya-upanishad.txt, ## 2.6.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Rāmānuja: Brahman entered both intelligent and non-intelligent beings as their Self; the universe with its souls is the body of Brahman",
+      "type": "commentary",
+      "source": "Rāmānuja's Śrī Bhāṣya on Vedānta Sūtra 1.1.13, Thibaut's translation (SBE 48): https://www.ibiblio.org/sripedia/ebooks/sbe48/sbe48046.htm",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: Viṣṇu entered the world in another form, to govern it; the ignorant do not reach Brahman, all who know do",
+      "type": "commentary",
+      "source": "Madhva's Taittirīya-bhāṣya on 2.6, “ajñā na prāpnuyur brahma”, “niyāmakatayā” (bhashya/taittiriya-upanishad.txt, ## 2.1.1, Setutila edition)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "2.7.1": [
+   {
+    "hi": "स्वाद, संगीत, किसीका साथ — इनके पीछे हम किसे खोजते हैं? उपनिषद् कहती है: रसको। शंकराचार्य उन लोगोंकी ओर दिखाते हैं जिनके पास सुखके बाहरी साधन नहीं, जो कुछ चाहते भी नहीं, फिर भी आनन्दसे भरे हैं; उनका रस ब्रह्म ही है। वह न हो तो कोई साँस भी किसके लिये ले? फिर भयकी बात आती है। भय सदा दूसरेसे होता है। शंकराचार्यके अनुसार जहाँ दूसरा दीखता ही नहीं, वहाँ अभय है; और “ईश्वर अलग, मैं अलग” इतना-सा भेद भी भय ले आता है। रामानुजाचार्य रसवाले वचनमें ही भेद देखते हैं: पानेवाला जीव और पाया गया परमात्मा एक नहीं हो सकते। मध्वाचार्यके अनुसार भय उसे है जो अनेक जीवोंमें बसे भगवान् विष्णुको भी अनेक मान बैठता है; वे एक ही हैं।",
+    "en": "Behind a taste, a song, someone's company, what are we looking for? Rasa, answers the Upaniṣad: the essence, the savour. Śaṅkara points to people who have none of the outward means of pleasure and want nothing, and are yet full of joy; their rasa is Brahman itself. If it were not there, for whose sake would anyone even breathe? Then comes fear. Fear is always of another. Where no other is seen, says Śaṅkara, there is fearlessness; and even so small a gap as “the Lord is one, I am another” lets fear in. Rāmānuja finds a difference in the words about rasa themselves: the soul who gains it and the supreme Self who is gained cannot be one. For Madhva, fear comes to whoever takes Lord Viṣṇu to be many because he dwells in many souls; he is one.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: wise men without outward means of joy, without effort or wish, are seen to be joyful as if they had gained an outward rasa; surely Brahman is their rasa",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 2.7 (bhashya/taittiriya-upanishad.txt, ## 2.7.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: the activity of body and breath is for the sake of that bliss, so Brahman is",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 2.7 (bhashya/taittiriya-upanishad.txt, ## 2.7.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: fear comes from another; when one sees no other one is fearless; the thought “the Lord is other than I” brings fear",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 2.7 (bhashya/taittiriya-upanishad.txt, ## 2.7.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Rāmānuja: to say that one is identical with that by obtaining which he enjoys bliss would be madness; the individual soul is other than the Self of bliss",
+      "type": "commentary",
+      "source": "Rāmānuja's Śrī Bhāṣya on Vedānta Sūtra 1.1.20, Thibaut's translation (SBE 48): https://www.wisdomlib.org/hinduism/book/brahma-sutras-ramanuja/d/doc1083696.html",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: when one makes a difference in the supreme Viṣṇu on account of his being in the souls, great fear comes of it; he stands in all souls, men and gods, one only",
+      "type": "commentary",
+      "source": "Madhva's Taittirīya-bhāṣya on 2.7, “yadaitasmin pare viṣṇāv udaraṃ jīvagatvataḥ bhedaṃ karoti”, and on 2.8, “sa viṣṇuḥ sarvajīveṣu … eka eva” (bhashya/taittiriya-upanishad.txt, ## 2.1.1, Setutila edition)",
+      "check": "corrected",
+      "was": "the English could be read as if his dwelling in the souls were the cause of fear; it is the ground of the false division"
+     }
+    ]
+   }
+  ],
+  "2.8.1": [
+   {
+    "hi": "हवा, सूरज, आग, इन्द्र, यहाँतक कि मृत्यु भी अपने समय और कामसे नहीं चूकते। शंकराचार्य कहते हैं कि इतने बड़े देवता राजाके सेवकोंकी तरह लगे रहते हैं, तो उनपर आज्ञा चलानेवाला कोई है। और जिससे वे डरते हैं, वह आनन्द ही है! मध्वाचार्यके अनुसार वे भगवान् विष्णुकी प्रसन्नताके लिये भी अपना काम करते हैं। फिर वह आनन्द कितना है? बात उस सुखसे शुरू होती है जिसे हम सोच सकते हैं: जवानी, सदाचार, विद्या, बल और धनसे भरी सारी पृथ्वी। शंकराचार्यके अनुसार संसारका सुख भी उसी आनन्दका छोटा अंश है; इसीसे जाने हुए सुखके सहारे अनजानेतक पहुँचा जा सकता है।",
+    "en": "Wind, sun, fire, Indra, even Death never miss their time or their task. Such great gods keep at their work like a king's servants, says Śaṅkara; so there is someone who commands them. And what they fear is bliss itself. For Madhva they also do their work to please Lord Viṣṇu. How great, then, is that bliss? The inquiry begins from a happiness we can imagine: youth, goodness, learning, strength, and the whole earth full of wealth. Worldly happiness too, says Śaṅkara, is a small portion of that same bliss; this is why the joy we know can lead us towards the joy we do not.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: wind and the rest, themselves lords, work unfailingly at laborious tasks like a king's servants, so there is a ruler, Brahman, whom they fear, and it is bliss",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 2.8 (bhashya/taittiriya-upanishad.txt, ## 2.8.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: worldly bliss is a portion of the bliss of Brahman, and through the known bliss that bliss can be followed",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 2.8 (bhashya/taittiriya-upanishad.txt, ## 2.8.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: Vāyu and the other gods, though wise, do their work in fear, for the sake of pleasing Viṣṇu",
+      "type": "commentary",
+      "source": "Madhva's Taittirīya-bhāṣya on 2.8, “viṣṇoḥ prītyartham añjasā” (bhashya/taittiriya-upanishad.txt, ## 2.1.1, Setutila edition)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "2.8.2": [
+   {
+    "hi": "सीढ़ी हर डण्डेपर सौगुनी चढ़ती है: मनुष्य-गन्धर्व, देव-गन्धर्व, पितर, देवता। पर हर डण्डेके पास एक ही व्यक्ति खड़ा मिलता है: वेदको जाननेवाला, जिसे कामना नहीं मारती। वह किसी स्वर्गमें नहीं गया, फिर भी वही आनन्द उसके पास है। शंकराचार्य कहते हैं कि विद्या और निष्पापता तो हर सीढ़ीपर बराबर हैं; कामनासे छूटना जितना बढ़ता है, आनन्द उतना बढ़ता है। यानी अधिक सुखका रास्ता अधिक पाना नहीं, कम चाहना है। मध्वाचार्य इसे मुक्त जीवोंके आनन्दका वर्णन मानते हैं: पूरी तरह कामनासे अछूता तो मुक्त ही होता है, और मुक्तोंके आनन्दमें भी छोटा-बड़ा क्रम है।",
+    "en": "At every rung the ladder climbs a hundredfold: human gandharvas, divine gandharvas, ancestors, gods. Yet beside each rung stands one and the same person: the knower of the Veda whom desire does not strike. He has gone to no heaven, and still that joy is his. Learning and sinlessness are equal on every rung, says Śaṅkara; it is as freedom from desire grows that joy grows. The way to more joy, then, is wanting less, not getting more. Madhva takes all this as the joy of freed souls: only the freed are truly untouched by desire, and even among them joy has its higher and lower degrees.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: learning and sinlessness are the same throughout; freedom from desire is what differs, and by its growth the bliss grows a hundredfold, so it is a means to the highest bliss",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 2.8 (bhashya/taittiriya-upanishad.txt, ## 2.8.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: the bliss of the freed is examined here, since no unfreed person is in the full sense untouched by desire; their bliss is graded",
+      "type": "commentary",
+      "source": "Madhva's Taittirīya-bhāṣya on 2.8, “muktānando mīmāṃsyate”, “nahy amuktasyākāmahatatvaṃ mukhyaṃ bhavati” (bhashya/taittiriya-upanishad.txt, ## 2.1.1, Setutila edition)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "2.8.4": [
+   {
+    "hi": "सीढ़ी ब्रह्मापर आकर रुकती है, जो सारी सृष्टिमें सबसे ऊपर हैं। पर कामनारहित श्रोत्रिय यहाँ भी साथ खड़ा है। शंकराचार्यके अनुसार इतना बड़ा आनन्द भी परम आनन्दके आगे वैसा है जैसे समुद्रके आगे उसकी बूँदें; वहाँ आनन्द और उसे पानेवाला अलग नहीं रहते। रामानुजाचार्य इस सौगुनी गिनतीसे समझते हैं कि इतना आनन्द जीवका अपना नहीं हो सकता, वह परमात्माका है। बृहदारण्यकमें भी याज्ञवल्क्य राजा जनकको आनन्दकी ऐसी ही सीढ़ी दिखाते हैं।",
+    "en": "The ladder stops at Brahmā, the highest in all creation. Yet the knower of the Veda free of desire stands beside him even here. Even so great a joy, says Śaṅkara, is to the supreme bliss as drops are to the sea; there bliss and the one who has it are no longer two. From this hundredfold counting Rāmānuja understands that such bliss cannot be the soul's own; it belongs to the supreme Self. In the Bṛhadāraṇyaka too, Yājñavalkya shows King Janaka a ladder of bliss like this one.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: these blisses are portions of the supreme bliss, like drops parted from the water of the sea; in it bliss and the blissful are not divided",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 2.8 (bhashya/taittiriya-upanishad.txt, ## 2.8.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Rāmānuja: bliss reached by successively multiplying by a hundred cannot belong to the individual soul, so it belongs to Brahman",
+      "type": "commentary",
+      "source": "Rāmānuja's Śrī Bhāṣya on Vedānta Sūtra 1.1.14, Thibaut's translation (SBE 48): https://www.wisdomlib.org/hinduism/book/brahma-sutras-ramanuja/d/doc1083690.html",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Yājñavalkya teaches Janaka a ladder of bliss rising a hundredfold",
+      "type": "scripture",
+      "source": "brihadaranyaka-upanishad 4.3.33",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "2.8.5": [
+   {
+    "hi": "इतना ऊपर नापनेके बाद उपनिषद् एक वाक्यमें सब बराबर कर देती है: जो इस पुरुषमें है और जो सूर्यमें है, वह एक है। शंकराचार्यका उदाहरण है कि घड़ेका आकाश और बाहरका आकाश एक ही है। सूर्य दीखनेवाले जगत्‌में सबसे ऊँचा है; जब वही मनुष्यके भीतर भी है, तो न कोई ऊँचा रहा, न नीचा। फिर पाँचों आवरण लौटते हैं, पर अब उन्हें जानना नहीं, पार करना है। मध्वाचार्यके अनुसार एक ही भगवान् विष्णु मनुष्यों और देवताओं सबमें बसे हैं, और ऐसा जाननेवाला उन्हें उनके पाँचों रूपोंमें पाता है।",
+    "en": "After measuring so high, the Upaniṣad levels everything in one sentence: he who is in this person and he who is in the sun are one. Śaṅkara's example is that the space in a pot and the space outside are one space. The sun is the highest thing in the world we see; when the same one is within a human being, there is no longer any higher or lower. Then the five coverings return, but now they are to be crossed, not only known. For Madhva one Lord Viṣṇu dwells in all, human and divine, and whoever knows this reaches him in his five forms.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: they are one like the space in a pot and space at large; the sun is named, as the highest of the world of duality, to remove higher and lower",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 2.8 (bhashya/taittiriya-upanishad.txt, ## 2.8.2)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: Viṣṇu stands in all souls, men and gods, one only; whoever knows him so reaches the five-formed Viṣṇu",
+      "type": "commentary",
+      "source": "Madhva's Taittirīya-bhāṣya on 2.8, “sa viṣṇuḥ sarvajīveṣu nṛṣu deveṣu ca sthitaḥ” (bhashya/taittiriya-upanishad.txt, ## 2.1.1, Setutila edition)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "2.9.1": [
+   {
+    "hi": "चौथे अनुवाकका मन्त्र लौट आया है, एक शब्द बदलकर। वहाँ था “कभी नहीं डरता”; यहाँ है “किसीसे भी नहीं डरता”। शंकराचार्यके अनुसार वहाँ केवल भयका निषेध था, यहाँ भयके कारणका: दूसरा कोई रहा ही नहीं। फिर भी एक डर भले लोगोंको भी सताता है: मैंने अच्छा क्यों नहीं किया, बुरा क्यों किया? शंकराचार्य कहते हैं कि मृत्यु पास आनेपर यही पछतावा जलाता है। उनके अनुसार जो एक ही आत्मा देखता है, उसके पुण्य और पाप जलानेकी और नया जन्म देनेकी शक्ति खो देते हैं। मध्वाचार्यके अनुसार जो पुरुषोत्तमको वाणी और मनसे परे, अनन्त जानकर मुक्त हुआ, उसे कहींसे भय नहीं रहता।",
+    "en": "The verse of the fourth lesson has come back with one word changed. There it was “one never fears”; here it is “one fears nothing at all”. There, says Śaṅkara, only fear was denied; here the cause of fear is denied, for there is no other left. Yet one fear troubles even good people: why did I not do good, why did I do wrong? This regret burns, he says, as death draws near. For one who sees the one Self, in his view, good and evil deeds lose their power to burn and to bring another birth. For Madhva, whoever has known the Supreme Person as infinite, beyond speech and mind, and is freed, has no fear from any side.",
+    "facts": [
+     {
+      "fact": "The verse “from which words turn back” stands at 2.4.1 with kadācana and at 2.9.1 with kutaścana",
+      "type": "scripture",
+      "source": "taittiriya-upanishad 2.4.1 and 2.9.1",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: there fear alone is denied; here, where the subject is non-duality, the cause of fear is denied",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 2.9 (bhashya/taittiriya-upanishad.txt, ## 2.9.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: the torment “why did I not do good, why did I do evil” comes when death is near",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 2.9 (bhashya/taittiriya-upanishad.txt, ## 2.9.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: merit and sin, seen as the Self, are powerless, do not torment and do not begin another birth",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 2.9 (bhashya/taittiriya-upanishad.txt, ## 2.9.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: for the freed one who knows the Supreme Person, beyond word and mind because infinite, there will be no fear from anywhere",
+      "type": "commentary",
+      "source": "Madhva's Taittirīya-bhāṣya on 2.9, “agocaraṃ vāṅmanasor ānantyāt puruṣottamam” (bhashya/taittiriya-upanishad.txt, ## 2.1.1, Setutila edition)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "3.1.1": [
+   {
+    "hi": "बेटा पूछता है: मुझे ब्रह्म बताइये। पिता सीधा उत्तर नहीं देते। वे कुछ द्वार दिखाते हैं और एक पहचान देते हैं: जिससे सब आते हैं, जिससे जीते हैं, जिसमें लौटते हैं। शंकराचार्य कहते हैं कि पिताकी बात अधूरी थी, और उन्होंने तप करनेको कहा भी नहीं; भृगु स्वयं समझ गये कि अभी कुछ करना बाकी है। रामानुजाचार्यके अनुसार यह पहचान केवल परमात्माकी है; जगत्‌को रचने और चलानेकी शक्ति मुक्त जीवमें भी नहीं। मध्वाचार्यके अनुसार अन्न, प्राण, नेत्र आदि भगवान् विष्णुके ही नाम हैं।",
+    "en": "A son asks: teach me Brahman. The father gives no direct answer. He shows some doors and gives a sign: that from which all come, by which they live, into which they return. The father's words were unfinished, says Śaṅkara, and he did not even tell him to practise austerity; Bhṛgu saw for himself that something was still to be done. For Rāmānuja this sign belongs to the supreme Self alone; not even a freed soul has the power to create and govern the world. For Madhva, food, breath, eye and the rest are names of Lord Viṣṇu himself.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: though austerity had not been taught, Bhṛgu took it up because his father's words left something unsaid",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 3.1 (bhashya/taittiriya-upanishad.txt, ## 3.1.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Rāmānuja: “that from whence these beings are born” defines Brahman; the power of ruling the world belongs to the Supreme Person only, not to the released soul",
+      "type": "commentary",
+      "source": "Rāmānuja's Śrī Bhāṣya on Vedānta Sūtra 1.1.2 and 4.4.17, Thibaut's translation (SBE 48): https://www.ibiblio.org/sripedia/ebooks/sbe48/sbe48035.htm and https://www.ibiblio.org/sripedia/ebooks/sbe48/sbe48568.htm",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: Viṣṇu is called eye because he sees, ear because he hears, speech because he speaks, mind because he thinks; food too is his name",
+      "type": "commentary",
+      "source": "Madhva's Taittirīya-bhāṣya on 3.1, its quotation of the Yajuḥsaṃhitā, “cakṣuḥ sa caṣṭe yad viṣṇuḥ” (bhashya/taittiriya-upanishad.txt, ## 3.1.1, Setutila edition)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "3.2.1": [
+   {
+    "hi": "पहला उत्तर वही है जो सबसे साफ दीखता है: अन्न। वह पिताकी कसौटीपर खरा भी उतरता है। फिर भी भृगु लौट आते हैं। शंकराचार्य कारण बताते हैं: उन्होंने देखा कि अन्न स्वयं भी पैदा होता है; जो पैदा होता है, वह सबका मूल कैसे होगा? पिता न शाबाशी देते हैं, न भूल बताते हैं; बस कहते हैं कि और खोजो। मध्वाचार्यके अनुसार भृगु भगवान् विष्णुके अनेक रूपोंको क्रमसे जान रहे थे, और अन्न उनमें पहला है।",
+    "en": "The first answer is the one most plainly seen: food. It even passes his father's test. Still Bhṛgu comes back. Śaṅkara gives the reason: he saw that food itself is produced; how could something produced be the source of all? The father neither praises him nor points out a mistake; he only says, seek further. For Madhva, Bhṛgu was coming to know the many forms of Lord Viṣṇu in their order, and food is the first of them.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: food fits the definition, yet doubt arose in him because food is seen to have an origin",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 3.2 (bhashya/taittiriya-upanishad.txt, ## 3.2.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: by austerity in the form of dwelling on knowledge, Bhṛgu knew in order Janārdana who has many forms, food and the rest",
+      "type": "commentary",
+      "source": "Madhva's Taittirīya-bhāṣya on 3.1, “kramād bhṛgur vyajānāt tam annādibahurūpiṇam” (bhashya/taittiriya-upanishad.txt, ## 3.1.1, Setutila edition)",
+      "check": "corrected",
+      "was": "the commentary had Madhva say that the answer was not wrong; he says only that Bhṛgu knew the Lord's many forms, food and the rest, in order"
+     }
+    ]
+   }
+  ],
+  "3.3.1": [
+   {
+    "hi": "अब भृगु उसी रास्तेसे भीतर जाते हैं जो दूसरी वल्लीमें दिखाया गया था: अन्नसे प्राण, प्राणसे मन, मनसे विज्ञान। हर उत्तर पहलेसे गहरा है, और हर बार पिताके पास वही प्रार्थना लौटती है: मुझे ब्रह्मका उपदेश दीजिये। शंकराचार्यके अनुसार प्राण आदिमें उन्हें ब्रह्मकी पूरी पहचान नहीं मिली, इसलिये वे धीरे-धीरे और भीतर उतरते गये। खोज इसलिये आगे बढ़ती है कि वे अधूरे उत्तरपर बैठ नहीं जाते। पिता भी हर बार वही कहते हैं: तपसे जानो। उत्तर कोई दूसरा हाथमें नहीं रख सकता।",
+    "en": "Now Bhṛgu goes inward by the same road that the second chapter showed: from food to breath, from breath to mind, from mind to understanding. Each answer is deeper than the last, and each time the same request comes back to his father: teach me Brahman. In breath and the rest, says Śaṅkara, he did not find the sign of Brahman complete, and so little by little he went further in. The search moves on because he does not sit down on a half answer. The father too says the same thing each time: know it by austerity. No one else can put the answer in one's hand.",
+    "facts": [
+     {
+      "fact": "Bhṛgu knows in turn breath, mind and understanding as Brahman, and returns each time to Varuṇa, who answers each time “seek to know Brahman by austerity”",
+      "type": "scripture",
+      "source": "taittiriya-upanishad 3.3.1–3.5.1; the same order at 2.2.1–2.4.1",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: not seeing the definition of Brahman fully in breath and the rest, he entered inward little by little",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 3.6 (bhashya/taittiriya-upanishad.txt, ## 3.6.1)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "3.6.1": [
+   {
+    "hi": "इस बार भृगु पिताके पास नहीं लौटते। कोई प्रश्न बचा नहीं। सब प्राणी आनन्दसे आते हैं, आनन्दसे जीते हैं और आनन्दमें लौटते हैं। शंकराचार्यके अनुसार यह केवल भृगुकी कहानी नहीं: कोई भी इसी तपसे, इसी क्रमसे भीतर जाकर वहीं पहुँच सकता है। फिर फल बड़े घरेलू हैं: अन्न, सन्तान, पशु, कीर्ति। शंकराचार्य इन्हें सामने दीखनेवाला फल कहते हैं; असली फल ब्रह्ममें टिक जाना है। मध्वाचार्यके अनुसार जाननेवाला मुक्त होकर भगवान् विष्णुमें प्रतिष्ठित होता है।",
+    "en": "This time Bhṛgu does not go back to his father. No question is left. All beings come from bliss, live by bliss and return to bliss. This is not Bhṛgu's story alone, says Śaṅkara: anyone can go inward by the same austerity and in the same order, and arrive there. The fruits named next are quite homely: food, children, cattle, fame. Śaṅkara calls these the fruit that can be seen; the real fruit is to stand firm in Brahman. For Madhva the one who knows is freed and stands firm in Lord Viṣṇu.",
+    "facts": [
+     {
+      "fact": "The words of return to Varuṇa, found at 3.2–3.5, are not in 3.6",
+      "type": "scripture",
+      "source": "taittiriya-upanishad 3.2.1–3.6.1",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: any other who by austerity enters inward in this same order and knows bliss as Brahman stands firm in the supreme Brahman; then the visible fruit is told",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 3.6 (bhashya/taittiriya-upanishad.txt, ## 3.6.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: knowing Viṣṇu so, one stands firm in him, being freed",
+      "type": "commentary",
+      "source": "Madhva's Taittirīya-bhāṣya on 3.6, “tasmiṃs tu pratitiṣṭhati” (bhashya/taittiriya-upanishad.txt, ## 3.1.1, Setutila edition)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "3.7.1": [
+   {
+    "hi": "आनन्दकी ऊँचाईसे बात सीधे थालीपर लौट आती है। भृगुका पहला उत्तर फेंका नहीं गया। शंकराचार्य कहते हैं कि अन्न वह द्वार था जिससे ब्रह्म जाना गया, इसलिये उसका आदर गुरुकी तरह करो; उसकी निन्दा न करो। फिर अपना ही शरीर दिखाया जाता है: शरीर प्राणसे टिका है और प्राण शरीरमें। दोनों एक-दूसरेको थामे हैं, इसलिये दोनों अन्न भी हैं और अन्नको खानेवाले भी। कोई केवल लेनेवाला नहीं। मध्वाचार्यके अनुसार “अन्न” भगवान्‌का नाम है, और निन्दा उनकी नहीं करनी है।",
+    "en": "From the height of bliss the talk comes straight back to the plate. Bhṛgu's first answer has not been thrown away. Food was the door through which Brahman was known, says Śaṅkara; so honour it as one honours a teacher, and do not speak ill of it. Then one's own body is shown: the body rests on breath, and breath rests in the body. Each holds up the other, and so each is both food and eater of food. No one is only a taker. For Madhva “food” is a name of the Lord, and it is he who must not be spoken ill of.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: since Brahman was known through food as a door, food is not to be blamed, any more than a teacher",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 3.7 (bhashya/taittiriya-upanishad.txt, ## 3.7.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: body and breath, each resting in the other, are both food and eater of food",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 3.7 (bhashya/taittiriya-upanishad.txt, ## 3.7.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: one should not revile him who is called food",
+      "type": "commentary",
+      "source": "Madhva's Taittirīya-bhāṣya on 3.7, “annākhyaṃ taṃ naiva nindyāt” (bhashya/taittiriya-upanishad.txt, ## 3.1.1, Setutila edition)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "3.8.1": [
+   {
+    "hi": "पहला व्रत था कि अन्नकी निन्दा न करो; दूसरा है कि उसे ठुकराओ मत। शंकराचार्यके अनुसार जो “यह अच्छा, यह बुरा” कहकर अन्नको हटाता नहीं, वही उसका मान रखता है। जोड़ी अब शरीरसे बाहरकी है: जल और ज्योति। जो सहारा अपने शरीर और साँसमें देखा था, वही प्रकृतिमें भी देखना है।",
+    "en": "The first vow was not to speak ill of food; the second is not to push it away. One who does not set food aside, calling this good and that bad, says Śaṅkara, gives it its honour. The pair is now outside the body: water and light. The mutual support seen in one's own body and breath is to be seen in nature too.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: food not avoided through notions of good and bad is praised and made great",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 3.8 (bhashya/taittiriya-upanishad.txt, ## 3.8.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: what was said of food and eater is to be applied in the same way to water and the rest",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 3.8 (bhashya/taittiriya-upanishad.txt, ## 3.8.1)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "3.9.1": [
+   {
+    "hi": "तीसरा व्रत एक कदम और आगे है: अन्न बढ़ाओ। आदर केवल अच्छी बात कहनेसे पूरा नहीं होता; इतना अन्न हो कि दूसरोंको भी मिले। किसके लिये, यह अगला अनुवाक बताता है: द्वारपर आये अतिथिके लिये। तीसरी जोड़ी पृथ्वी और आकाशकी है। इस तरह शरीरसे प्रकृति, और प्रकृतिसे सारा जगत् एक-दूसरेको थामे हुए दीखता है।",
+    "en": "The third vow goes one step further: make food plentiful. Respect is not complete in kind words; there should be enough for others as well. For whom, the next lesson tells: for the guest who comes to the door. The third pair is earth and space. So, from the body to nature and from nature to the whole world, all is seen holding up all.",
+    "facts": [
+     {
+      "fact": "The third vow is to make food plentiful; the pair is earth and space",
+      "type": "scripture",
+      "source": "taittiriya-upanishad 3.9.1",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Much food is to be gained because one who comes for lodging must not be turned away",
+      "type": "scripture",
+      "source": "taittiriya-upanishad 3.10.1, with Śaṅkara's bhāṣya (bhashya/taittiriya-upanishad.txt, ## 3.10.1)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "3.10.1": [
+   {
+    "hi": "अब पता चलता है कि अन्न किसके लिये बढ़ाना था। जो रातको ठहरनेके लिये आये, उसे लौटाना नहीं; और शंकराचार्य कहते हैं कि ठहराया तो खिलाना भी होगा। इसलिये अन्न जुटाकर रखो, ताकि मुँहसे “अन्न तैयार है” निकले, “नहीं है” कभी नहीं। फिर एक सीधा नियम: जैसा दोगे, वैसा पाओगे। आदरसे दिया तो आदरसे मिलेगा, अनादरसे दिया तो वैसे ही। मध्वाचार्यके अनुसार विद्या पानेके लिये आये हुएको मना नहीं करना है, और “बहुत अन्न” भगवान्‌का अधिक-से-अधिक ज्ञान है।",
+    "en": "Now we learn for whom food was to be made plentiful. Whoever comes to stay the night is not to be turned away; and to give lodging, says Śaṅkara, is to give a meal as well. So keep food gathered, that the words on one's lips may be “it is ready”, and never “there is none”. Then comes a simple law: as you give, so you receive. What is given with honour comes back with honour, and what is given with disregard comes back the same way. For Madhva it is the one who comes for knowledge who must not be refused, and the “much food” is as much knowledge of the Lord as one can gain.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: when lodging is given a meal must be given, so one should gather much food; those who have it say “it is ready”, and do not refuse saying “there is none”",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 3.10 (bhashya/taittiriya-upanishad.txt, ## 3.10.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: food comes to the giver as he gave it, with honour, in a middling way, or with disregard",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 3.10 (bhashya/taittiriya-upanishad.txt, ## 3.10.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: one should not say no to one who has come wishing to stay for the sake of knowledge; gaining much food is gaining abundant knowledge of the Lord",
+      "type": "commentary",
+      "source": "Madhva's Taittirīya-bhāṣya on 3.10, “vidyārthe vasatīcchayā āgataṃ neti na brūyāt”, “bahutarāṃ bhagavadvidyāṃ prāpnuyāt” (bhashya/taittiriya-upanishad.txt, ## 3.1.1, Setutila edition)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "3.10.2": [
+   {
+    "hi": "ब्रह्मका ध्यान कहाँ करें? उन्हीं कामोंमें जो दिनभर चलते हैं: बोलना, साँस लेना, हाथका काम, चलना, यहाँतक कि मलत्याग भी। शरीरका कोई काम छोटा या गन्दा कहकर छोड़ा नहीं गया। शंकराचार्य साँसका उदाहरण देते हैं: लगता है कि पाना और बचाना अपने प्राणोंके बलसे होता है, पर वह केवल उससे नहीं, ब्रह्मसे होता है। शरीरके बाद आकाशकी बारी है: वर्षा अन्न देकर तृप्त करती है, तो उस तृप्तिमें भी वही है। मध्वाचार्यके अनुसार हर जगह भगवान् विष्णु हैं, और जो वे वहाँ देते हैं, वही वहाँ उनका नाम है।",
+    "en": "Where should one meditate on Brahman? In the very things that go on all day: speaking, breathing, the work of the hands, walking, even emptying the body. No act of the body is left out as low or unclean. Śaṅkara takes the breath as his example: gaining and keeping seem to come from the strength of one's own breath, yet they come from Brahman, not from that strength alone. After the body comes the sky: rain satisfies by giving food, and in that satisfaction too it is there. For Madhva, Lord Viṣṇu is in each place, and what he gives there is his name there.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: gaining and keeping occur when the breaths are strong, yet they are due to Brahman and not to the breaths alone; so Brahman is to be meditated on in each in that form",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 3.10 (bhashya/taittiriya-upanishad.txt, ## 3.10.2)",
+      "check": "corrected",
+      "was": "the Hindi said that the strength of the breath is from Brahman; Śaṅkara says that the gaining and keeping are"
+     },
+     {
+      "fact": "Śaṅkara: rain is the cause of satisfaction by way of food and so on, and Brahman stands in rain as satisfaction",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 3.10 (bhashya/taittiriya-upanishad.txt, ## 3.10.2)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: Hari in speech is called kṣema because he gives safety, in the hands karma because he does the work, in rain satisfaction because he gives it",
+      "type": "commentary",
+      "source": "Madhva's Taittirīya-bhāṣya on 3.10, “kṣemakṛttvāt kṣemanāmā” (bhashya/taittiriya-upanishad.txt, ## 3.1.1, Setutila edition)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "3.10.3": [
+   {
+    "hi": "तारोंकी ज्योतिके साथ ही उपस्थका नाम भी आता है, बिना किसी संकोचके। उससे सन्तान और आनन्द हैं, और “अमृत” भी: शंकराचार्यके अनुसार इसका आधार यह मान्यता है कि पुत्रके द्वारा मनुष्य अपने ऋणसे छूटता है और अमरताकी ओर बढ़ता है। फिर ध्यान सबको थामनेवाले आकाशतक फैलता है। यहाँसे एक नियम दीखता है: जिस रूपमें उपासना करो, वैसे ही बन जाओ। आधार मानो तो टिकाव मिले, महान् मानो तो महत्ता। शंकराचार्य इसके लिये श्रुतिका ऐसा ही वचन भी रखते हैं।",
+    "en": "Along with the light of the stars the organ of generation is named, with no embarrassment. From it come children and joy, and “immortality” too: behind this, Śaṅkara explains, is the belief that through a son a man is freed from his debt and so comes to immortality. Then the meditation widens to space, which holds everything. A rule now shows itself: as one meditates, so one becomes. Meditate on the support and you gain firmness; on greatness, and you grow great. Śaṅkara supports this with another saying of the Veda to the same effect.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: immortality here is gained through a son, by way of release from debt; joy is happiness; all this is due to the organ of generation, and Brahman is to be meditated on there in that form",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 3.10 (bhashya/taittiriya-upanishad.txt, ## 3.10.3)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: everything rests in space, and that space is Brahman; “as one meditates on him, so one becomes”",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 3.10 (bhashya/taittiriya-upanishad.txt, ## 3.10.3)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "3.10.4": [
+   {
+    "hi": "झुककर उपासना करो, तो चाही हुई वस्तुएँ भी झुककर आती हैं। फिर वह फल आता है जो चौंकाता है: द्वेष करनेवाले चारों ओर मर जाते हैं। उस समय लोग उपासनासे ऐसे फल भी चाहते थे, और उपनिषद् इसे छिपाती नहीं। पर ठीक अगला वचन है: इस पुरुषमें और सूर्यमें जो है, वह एक है। शंकराचार्य यहाँ समझाते हैं कि खाने और खाये जानेका, भोगने और भोगे जानेका सारा खेल बने हुए जगत्‌का है, आत्माका नहीं। जहाँ सबमें एक ही है, वहाँ शत्रु कौन रहा?",
+    "en": "Bow in meditation, and the things one desires come bowing too. Then comes a fruit that startles: those who hate him die on every side. People of that time sought such fruits too from meditation, and the Upaniṣad does not hide it. But the very next words are: he who is in this person and he who is in the sun are one. Here Śaṅkara explains that the whole play of eating and being eaten, of enjoying and being enjoyed, belongs to the world of made things, not to the Self. Where one alone is in all, who is left to be an enemy?",
+    "facts": [
+     {
+      "fact": "Meditating on it as the parimara of Brahman, the rivals who hate him and those not dear to him die around him",
+      "type": "scripture",
+      "source": "taittiriya-upanishad 3.10.4, with Śaṅkara's bhāṣya, “prāṇān jahati” (bhashya/taittiriya-upanishad.txt, ## 3.10.4)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: saṃsāra, made of being food and eater, belongs only to effects and not to the Self, on which it is laid by error; the Self is one",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 3.10 (bhashya/taittiriya-upanishad.txt, ## 3.10.4)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "3.10.5": [
+   {
+    "hi": "दूसरी वल्लीमें यात्रा पाँचवें आवरणतक आकर रुकी थी; यहाँ पता चलता है कि उसके बाद क्या है। जाननेवाला लुप्त नहीं होता। वह सब लोकोंमें घूमता है और गाता है! शंकराचार्यके अनुसार वह सब लोकोंको अपना ही आत्मा देखता हुआ घूमता है, और गाता है लोगोंपर कृपा करके, ताकि वे भी यह एकता जानें। वे “साम” में “सम” सुनते हैं: जो सबमें एक-सा है, वही ब्रह्म। मध्वाचार्यके अनुसार मुक्त होनेपर भी जीव भगवान्‌से अलग रहता है; यह गीत मुक्त ब्रह्माजी गाते हैं।",
+    "en": "In the second chapter the journey stopped at the fifth covering; here we learn what comes after. The one who knows does not vanish. He roams all the worlds, and he sings. He roams them seeing all as his own Self, says Śaṅkara, and he sings out of kindness to people, that they too may know this oneness. In sāman, the chant, he hears sama, “the same”: what is the same in all is Brahman. For Madhva the soul remains distinct from the Lord even when freed; the singer of this song is the freed Brahmā.",
+    "facts": [
+     {
+      "fact": "The five selves are reached at 2.8.5; 3.10.5 adds the roaming and the song",
+      "type": "scripture",
+      "source": "taittiriya-upanishad 2.8.5 and 3.10.5",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: he roams these worlds experiencing them as his Self; he sings to make known the oneness of the Self, for the good of the world; Brahman is sāman because it is the same (sama)",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 3.10 (bhashya/taittiriya-upanishad.txt, ## 3.10.6)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: the difference of the freed soul from the Lord is repeated in this very passage",
+      "type": "commentary",
+      "source": "Madhva's Taittirīya-bhāṣya on 2.1, citing 3.10.5, “muktasyāpi bheda evābhyasyate” (bhashya/taittiriya-upanishad.txt, ## 2.1.1, Setutila edition)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: thus Brahmā, freed, goes about singing always",
+      "type": "commentary",
+      "source": "Madhva's Taittirīya-bhāṣya on 3.10, “iti brahmā gāyamāno muktaś carati sarvadā” (bhashya/taittiriya-upanishad.txt, ## 3.1.1, Setutila edition)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "3.10.6": [
+   {
+    "hi": "प्रार्थनासे शुरू हुई उपनिषद् गीतमें पूरी होती है। जीवनभर हम एक ही ओर खड़े होते हैं: या खानेवाले, या खाये जानेवाले। यहाँ एक ही स्वर दोनों कहता है: मैं अन्न हूँ, मैं अन्नको खानेवाला हूँ, मैं दोनोंको जोड़नेवाला हूँ। शंकराचार्यके अनुसार माँगनेवालेको दिया अन्न नष्ट नहीं होता; जो बिना दिये खाता है, उसे अन्न ही खा जाता है। फिर वे एक शंका उठाते हैं: मुक्त होकर भी अन्न बनना पड़े, तो मुक्तिसे डर लगेगा। उत्तर है कि खाना और खाया जाना व्यवहारकी बात है; जिसके लिये दूसरा रहा ही नहीं, उसे डर किससे? मध्वाचार्यके अनुसार यह ब्रह्माजीका गीत है: मैं सदा भगवान् विष्णुका भोग्य हूँ, और सब जीव मेरे।",
+    "en": "The Upaniṣad that began with a prayer ends in a song. All our lives we stand on one side: either the eater or the eaten. Here one voice says both: I am food, I am the eater of food, I am the one who joins the two. Food given to one who asks is not lost, says Śaṅkara; whoever eats without giving is himself eaten by food. Then he raises a doubt: if even the freed must be food, one might well be afraid of freedom. His answer is that eating and being eaten belong to everyday dealings; for whom there is no second, what is there to fear? For Madhva this is Brahmā's song: I am ever Lord Viṣṇu's to enjoy, and all souls are mine.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: śloka is the union of food and its eater, and the ślokakṛt is the conscious one who makes it",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 3.10.6 (scriptures-data/hinduism/veda/yajurveda/krishna-yajurveda/upanishad/taittiriya-upanishad/printouts/gretil/sa_taittirIyopaniSad-zaMkarabhASya.xml, TaittUBh_3.10.6)",
+      "check": "corrected",
+      "was": "the commentary said “I am the joining of the two”, with no fact; the verse and Śaṅkara say the one who joins"
+     },
+     {
+      "fact": "Śaṅkara: whoever gives food to those who ask for it keeps it undestroyed; the one who eats without giving to those who ask, food eats",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 3.10.6 (scriptures-data/hinduism/veda/yajurveda/krishna-yajurveda/upanishad/taittiriya-upanishad/printouts/gretil/sa_taittirIyopaniSad-zaMkarabhASya.xml, TaittUBh_3.10.6)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: objection, “then I fear freedom, if even the freed is food to be eaten”; answer, food and eater belong to everyday dealing made by ignorance, and for one who has become Brahman there is no second thing to fear",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 3.10.6 (scriptures-data/hinduism/veda/yajurveda/krishna-yajurveda/upanishad/taittiriya-upanishad/printouts/gretil/sa_taittirIyopaniSad-zaMkarabhASya.xml, TaittUBh_3.10.6)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: the freed Brahmā sings “I am always Viṣṇu's food, and all souls are my food, to be enjoyed by me”",
+      "type": "commentary",
+      "source": "Madhva's Taittirīya-bhāṣya on 3.10, “viṣṇor annam ahaṃ sadā mamānnaṃ sarvajīvās tu” (bhashya/taittiriya-upanishad.txt, ## 3.1.1, Setutila edition)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ]
+ },
+ "skip": {
+  "2.8.3": "part of the ladder of bliss opened at 2.8.1 and 2.8.2",
+  "iti.2": "closing words of the chapter",
+  "shanti.3": "the same prayer as shanti.2, opened there",
+  "3.4.1": "the mind as Brahman, part of the run opened at 3.3.1",
+  "3.5.1": "understanding as Brahman, part of the run opened at 3.3.1",
+  "iti.3": "closing words of the chapter"
+ },
+ "checked": true,
+ "applied": true
+}

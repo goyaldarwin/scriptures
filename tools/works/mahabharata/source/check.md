@@ -1,7 +1,7 @@
 # What the checks found
 
 92,804 items: shloka 83,517, dshloka 6,750, iti 2,107, gadya 409, mangalacharan 16, dgadya 5
-69,399 meanings, 2,148 notes, 2,112 topics.
+69,399 meanings, 2,148 footnotes, 2,112 topics.
 
 Counts: dak_bare 6,434, dak_no_note 35, dak_paren 321, daknote_off 2, daknote_ok 460, daknotes 462, extra_unnumbered 56, heads 95, mangala 16, mark_not_in_cover 27, number_fixed 17, number_jumps 1, number_restored 6, para_joined_prev 70, para_runs_on 9,814, repeat_left_out 1, sambandha 215, visarga_colon 11
 

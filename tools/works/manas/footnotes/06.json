@@ -1,0 +1,1130 @@
+{
+ "notes": {
+  "bal.322.cau1": [
+   {
+    "hi": "शतानन्दजी जनकजीके पुरोहित हैं, गौतम मुनि और अहल्याके पुत्र। वसिष्ठजी दशरथजीके कुलके गुरु हैं। दोनों पक्षोंके गुरु मिलकर विवाह करा रहे हैं।",
+    "en": "Śatānanda is Janaka's priest, the son of the sage Gautama and Ahalyā. Vasiṣṭha is the guru of Daśaratha's family. The gurus of the two sides conduct the wedding together.",
+    "facts": [
+     {
+      "fact": "Śatānanda is Janaka's family priest",
+      "type": "scripture",
+      "source": "valmiki-ramayana bala.50.6",
+      "check": "confirmed"
+     },
+     {
+      "fact": "He is the eldest son of Gautama, and Ahalyā is his mother",
+      "type": "scripture",
+      "source": "valmiki-ramayana bala.51.2, bala.51.4-51.6",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The two family gurus carry out the rites",
+      "type": "scripture",
+      "source": "manas bal.323.cau4",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.322.cha1": [
+   {
+    "hi": "मूलमें नवसप्त है, यानी नौ और सात, कुल सोलह। सोलह शृंगार स्त्रीके सजनेकी सोलह बातें हैं, जैसे स्नान, काजल, माथेका तिलक, माला, नूपुर और पान। पुरानी सूचियाँ एक-सी नहीं हैं।",
+    "en": "The verse says nava-sapta, nine and seven: sixteen. The sixteen adornments are the ways a woman dresses for a great day, such as the bath, kohl, the mark on the forehead, a necklace or garland, anklets and betel. The old lists differ.",
+    "facts": [
+     {
+      "fact": "navasapta is nine plus seven, the sixteen adornments",
+      "type": "language",
+      "source": "bal.322.cha1, text line 2; manas/meanings/hi/gitapress.json bal.322.cha1 (सोलहों शृंगार)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "There is no one fixed list; the old lists (Vallabhadeva, Rūpa Gosvāmī, Jāyasī) differ, and include bath, forehead mark, kohl, garland, anklet and betel",
+      "type": "tradition",
+      "source": "https://hi.wikipedia.org/wiki/सोलह_शृंगार",
+      "check": "corrected",
+      "was": "the Hindi said माँग-टीका, an ornament of the parting, for the mark on the forehead; the source was a blog"
+     }
+    ]
+   }
+  ],
+  "bal.323.cha1": [
+   {
+    "hi": "मधुपर्क शहदमें दही, घी-जैसी चीजें मिलाकर बनता है। घर आये आदरणीय अतिथिको, और विवाहमें दूल्हेको, यह स्वागतमें दिया जाता है।",
+    "en": "Madhuparka is honey mixed with such things as curd and ghee. It is offered in welcome to an honoured guest and, at a wedding, to the bridegroom.",
+    "facts": [
+     {
+      "fact": "Madhuparka is a mixture of honey (sometimes equal parts of curds, honey and clarified butter), a respectful offering to a guest or to the bridegroom on his arrival at the house of the bride's father",
+      "type": "language",
+      "source": "Monier-Williams, madhuparka (sanskrit_dict.py look मधुपर्क)",
+      "check": "corrected",
+      "was": "curd, honey and ghee were given as the fixed recipe; the dictionary says only sometimes"
+     }
+    ]
+   }
+  ],
+  "bal.323.cha2": [
+   {
+    "hi": "श्रीरामजीका कुल सूर्यवंश है; उसकी शुरुआत सूर्यदेवसे मानी जाती है। इसलिये कुलकी रीति बताने कुलके पुरखे सूर्यदेव खुद आये हैं।",
+    "en": "Śrī Rāma's family is the Solar line, which traces its descent from the Sun. So the Sun himself, its forefather, has come to tell the family's customs.",
+    "facts": [
+     {
+      "fact": "The line of Ikṣvāku descends from Vivasvān, the Sun, through Manu",
+      "type": "scripture",
+      "source": "valmiki-ramayana bala.70.20-70.21",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śrī Rāma is born in the line of the Sun",
+      "type": "scripture",
+      "source": "manas bal.187.cau1",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.324.cau2": [
+   {
+    "hi": "मैनाजी हिमाचलकी पत्नी और पार्वतीजीकी माता हैं। जैसे उन दोनोंने पार्वतीजीका विवाह शिवजीसे किया था (बालकाण्ड, दोहा १००–१०२), वैसे ही यहाँ सुनयनाजी और जनकजी सीताजीका विवाह करने बैठे हैं।",
+    "en": "Mainā is the wife of Himavān and the mother of Pārvatī. As those two gave Pārvatī to Śiva (Bālakāṇḍa, dohās 100 to 102), so Sunayanā and Janaka now sit to give Sītā in marriage.",
+    "facts": [
+     {
+      "fact": "Mainā is Himavān's wife and Pārvatī's mother",
+      "type": "scripture",
+      "source": "manas bal.98.cau1, bal.99.cau1",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Pārvatī's wedding to Śiva and Mainā's farewell are told there",
+      "type": "scripture",
+      "source": "manas bal.100.cau1-bal.102.cha1",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.324.cha2": [
+   {
+    "key": "ahalya"
+   },
+   {
+    "hi": "चरणकमलका मकरन्द यानी गंगाजी। वे भगवान्‌के चरणोंसे निकलीं और शिवजीने उन्हें सिरपर धारण किया, इसलिये उन्हें पवित्रताकी सीमा कहा गया है।",
+    "en": "The nectar of these lotus feet is the Gaṅgā. She flowed from the Lord's feet and Śiva took her on his head, and so she is called the very limit of purity.",
+    "facts": [
+     {
+      "fact": "The Gaṅgā came forth from the Lord's feet and Śiva bears her on his head",
+      "type": "scripture",
+      "source": "manas bal.211.cha4",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The Gaṅgā is the water that washed the foot of Viṣṇu as Trivikrama",
+      "type": "scripture",
+      "source": "bhagavata-purana 5.17.1, 8.21.4",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.324.cha4": [
+   {
+    "key": "lakshmi-from-ocean"
+   },
+   {
+    "key": "videha"
+   }
+  ],
+  "bal.325.cau5": [
+   {
+    "hi": "यह सिन्दूरदानका चित्र है। साँप श्रीरामजीकी साँवली भुजा है, कमल उनका हाथ, लाल पराग सिन्दूर और चन्द्रमा सीताजीका मुख। माना जाता है कि चन्द्रमामें अमृत है; भुजा मानो उसीके लोभसे मुखकी ओर बढ़ी है।",
+    "en": "This pictures the giving of the sindūra. The serpent is Śrī Rāma's dark arm, the lotus his hand, the red pollen the sindūra, and the moon Sītā's face. The moon is held to contain nectar, and the arm reaches out as if longing for it.",
+    "facts": [
+     {
+      "fact": "Arm = serpent, hand = lotus, sindūra = pollen, Sītā's face = moon",
+      "type": "commentary",
+      "source": "manas/meanings/hi/gitapress.json bal.325.cau5",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The image follows on Śrī Rāma placing sindūra on Sītā's head",
+      "type": "scripture",
+      "source": "manas bal.325.cau4",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The serpent is greedy for the nectar of the moon",
+      "type": "scripture",
+      "source": "bal.325.cau5, text line 1 (लोभ अमी कें)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The moon is held to be a store of nectar",
+      "type": "language",
+      "source": "Monier-Williams, sudhāṃśu (the moon, as the supposed repository of nectar)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.325.cha2": [
+   {
+    "hi": "कुशकेतु यानी कुशध्वज, जनकजीके छोटे भाई। माण्डवी और श्रुतकीर्ति उनकी बेटियाँ हैं, और उर्मिला जनकजीकी बेटी, सीताजीकी छोटी बहन। यहाँ माण्डवीका विवाह भरतजीसे हुआ।",
+    "en": "Kuśaketu is Kuśadhvaja, Janaka's younger brother. Māṇḍavī and Śrutakīrti are his daughters; Ūrmilā is Janaka's own, Sītā's younger sister. Here Māṇḍavī is married to Bharata.",
+    "facts": [
+     {
+      "fact": "Kuśadhvaja is Janaka's younger brother, and his two daughters were asked for Bharata and Śatrughna",
+      "type": "scripture",
+      "source": "valmiki-ramayana bala.71.13-71.20, bala.72.4-72.11",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Janaka's two daughters are Sītā and Ūrmilā",
+      "type": "scripture",
+      "source": "valmiki-ramayana bala.72.6",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Māṇḍavī was given to Bharata and Śrutakīrti to Śatrughna",
+      "type": "scripture",
+      "source": "valmiki-ramayana bala.73.31-73.33",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.325.cha3": [
+   {
+    "hi": "जानकीजीकी छोटी बहन, जिनका विवाह लक्ष्मणजीसे हुआ, उर्मिला हैं।",
+    "en": "Jānakī's younger sister, given here to Lakṣmaṇa, is Ūrmilā.",
+    "facts": [
+     {
+      "fact": "Ūrmilā was asked for and given to Lakṣmaṇa",
+      "type": "scripture",
+      "source": "valmiki-ramayana bala.72.6, bala.73.31",
+      "check": "confirmed"
+     },
+     {
+      "fact": "She is one of the three princesses sent for",
+      "type": "scripture",
+      "source": "manas bal.325.cha2",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.325.cha4": [
+   {
+    "hi": "जीवकी चार अवस्थाएँ हैं: जागना, सपना, गहरी नींद और इन तीनोंसे परे तुरीय। उनके स्वामी विश्व, तैजस, प्राज्ञ और ब्रह्म कहलाते हैं, यानी हर अवस्थामें रहनेवाला वही आत्मा। चार जोड़ियाँ एक मण्डपमें वैसी ही लगती हैं।",
+    "en": "The soul has four states: waking, dream, deep sleep, and turīya, the Fourth, beyond these three. Their lords are called Viśva, Taijasa, Prājña and Brahman: the one Self as it dwells in each. The four couples in one pavilion look like these.",
+    "facts": [
+     {
+      "fact": "Waking, dream, deep sleep and the Fourth; the Self in them is Vaiśvānara, Taijasa, Prājña and the Fourth",
+      "type": "scripture",
+      "source": "mandukya-upanishad m03, m04, m05, m07",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The four lords in this verse are Viśva, Taijasa, Prājña and Brahman",
+      "type": "commentary",
+      "source": "manas/meanings/hi/gitapress.json bal.325.cha4",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.325.do325": [
+   {
+    "hi": "चार फल हैं धर्म, अर्थ, काम और मोक्ष, जिनके लिये मनुष्य जीता है। क्रियाएँ वे साधन हैं जिनसे ये मिलते हैं। चार पुत्र मानो चार फल हैं और चार बहुएँ उनकी क्रियाएँ; दशरथजीको फल और साधन दोनों एक साथ मिल गये।",
+    "en": "The four fruits are dharma, wealth, desire and liberation, the aims of human life; the rites are the means that win them. The four sons are like the fruits and their brides like the means: Daśaratha has gained both together.",
+    "facts": [
+     {
+      "fact": "The four fruits are artha, dharma, kāma and mokṣa, and the kriyās are the acts by which each is gained",
+      "type": "commentary",
+      "source": "manas/meanings/hi/gitapress.json bal.325.do325",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The verse likens the sons with their brides to the four fruits with their kriyās",
+      "type": "scripture",
+      "source": "bal.325.do325, text",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.326.cau3": [
+   {
+    "key": "dikpala"
+   }
+  ],
+  "bal.326.cha4": [
+   {
+    "hi": "कोहबर लड़कीवालोंके घरका सजाया हुआ कमरा है, जहाँ कुलदेवताकी स्थापना होती है। विवाहके बाद स्त्रियाँ दूल्हा-दुलहिनको वहाँ ले जाकर हँसी-खेलकी रीतियाँ कराती हैं। मिथिलामें यह रिवाज आज भी है।",
+    "en": "The kohabar is a decorated room in the bride's house where the family deity is installed. After the wedding the women take the couple there for customs full of fun and laughter. Mithilā keeps the custom to this day.",
+    "facts": [
+     {
+      "fact": "The kohbar is a special chamber in the bride's house where the family deity is installed, with playful rites, in Maithil weddings today",
+      "type": "tradition",
+      "source": "https://english.ratopati.com/story/46637/maithil-marriage-a-streamlined-system",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The kohabar is the place of the family deity",
+      "type": "commentary",
+      "source": "manas/meanings/hi/gitapress.json bal.327.cha2",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The women perform the customs there amid laughter and play",
+      "type": "scripture",
+      "source": "manas bal.327.cha2",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The kohbar room is decorated, with lotus leaves, bamboo shoots and fish",
+      "type": "tradition",
+      "source": "https://mithilalegacy.pages.dev/en/songs",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.329.cau1": [
+   {
+    "hi": "भोजनसे पहले पाँच छोटे कौर शरीरके पाँच प्राणोंको आहुतिकी तरह दिये जाते हैं, प्राणाय स्वाहा आदि कहकर। इस तरह भोजन भी एक छोटा यज्ञ बन जाता है।",
+    "en": "Before a meal five small morsels are offered, as if into a sacred fire, to the five life-breaths of the body, with the words prāṇāya svāhā and the rest. In this way eating too becomes a small sacrifice.",
+    "facts": [
+     {
+      "fact": "The first food is an oblation offered with prāṇāya svāhā, and so on for the other breaths",
+      "type": "scripture",
+      "source": "chandogya-upanishad 5.19.1-5.23.1",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The five morsels of the verse are these five offerings",
+      "type": "commentary",
+      "source": "manas/meanings/hi/gitapress.json bal.329.cau1",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.329.cau3": [
+   {
+    "hi": "विवाहके भोजमें लड़कीवालोंकी स्त्रियाँ बारातियोंके नाम ले-लेकर हँसी-मजाकके गीत गाती हैं, जिन्हें गाली या गारी कहते हैं। कोई इनका बुरा नहीं मानता; यह नये रिश्तेका अपनापन है।",
+    "en": "At the wedding feast the women of the bride's side sing joking songs, called gālī or gārī, that tease the guests by name. No one takes offence: they are a sign of the closeness of the new tie.",
+    "facts": [
+     {
+      "fact": "Gaari songs are sung by women of the bride's side to mock the groom's side, who accept them good-naturedly",
+      "type": "tradition",
+      "source": "https://www.tarshi.net/inplainspeak/subversive-humour-and-socio-sexual-politics-womens-gaari-geet/",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The women of Mithilā sing gārī affectionately to the groom's party during the wedding feast",
+      "type": "tradition",
+      "source": "https://mithilalegacy.pages.dev/en/songs",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Daśaratha laughs with his company on hearing them",
+      "type": "scripture",
+      "source": "manas bal.329.cau4",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The songs take the names of the men and women",
+      "type": "scripture",
+      "source": "manas bal.329.cau3",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.330.do330": [
+   {
+    "hi": "वामदेव और जाबालि राजा दशरथके दरबारके ऋषि हैं; वामदेव, वसिष्ठजीकी तरह, उनके पुरोहित भी हैं। वाल्मीकि वही मुनि हैं जिन्होंने संस्कृतमें रामायण रची।",
+    "en": "Vāmadeva and Jābāli are sages of King Daśaratha's court; Vāmadeva, like Vasiṣṭha, is also his family priest. Vālmīki is the sage who composed the Rāmāyaṇa in Sanskrit.",
+    "facts": [
+     {
+      "fact": "Vasiṣṭha and Vāmadeva were the king's priests; Jābāli was among his counsellors",
+      "type": "scripture",
+      "source": "valmiki-ramayana bala.7.5",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Vālmīki composed the Rāmāyaṇa",
+      "type": "scripture",
+      "source": "valmiki-ramayana bala.2.41-2.42",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.331.cau4": [
+   {
+    "key": "shesha-mouths"
+   }
+  ],
+  "bal.333.cau4": [
+   {
+    "hi": "पुरानी मान्यता है कि हर दिशामें एक विशाल हाथी (दिग्गज) है, जो पहाड़-जैसा बड़ा है और पृथ्वीको सँभाले रहता है। जनकजीके हाथी उनसे भी सुन्दर लगते थे।",
+    "en": "By old belief a great elephant stands in each quarter of the world, huge as a mountain, and holds up the earth. Janaka's elephants looked finer even than these.",
+    "facts": [
+     {
+      "fact": "Elephants huge as mountains guard the quarters and support the earth",
+      "type": "scripture",
+      "source": "valmiki-ramayana bala.40.13-40.22",
+      "check": "corrected",
+      "was": "the Hindi named the Purāṇas, the source is the Vālmīki Rāmāyaṇa"
+     }
+    ]
+   }
+  ],
+  "bal.334.cau4": [
+   {
+    "hi": "यह बेटीको विदा करती माताओंके दुःखकी बात है: जिसे पाला, उसे पराये घर भेजना पड़ता है। पार्वतीजीकी विदाईपर मैनाजीने भी यही कहा था, और कारण भी बताया था: जो पराधीन है, उसे सपनेमें भी सुख नहीं (बालकाण्ड, दोहा १०२)।",
+    "en": "This is the grief of mothers sending away the daughters they have raised. Mainā said the same when Pārvatī left, and gave the reason: one who depends on others has no happiness even in a dream (Bālakāṇḍa, dohā 102).",
+    "facts": [
+     {
+      "fact": "Mainā asked why the Creator made woman, since one who depends on others has no joy even in dream",
+      "type": "scripture",
+      "source": "manas bal.102.cau3",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.335.cau4": [
+   {
+    "key": "serpent-gem"
+   }
+  ],
+  "bal.338.cau3": [
+   {
+    "hi": "जनकजी ऐसे ज्ञानी माने जाते हैं जिन्हें कोई मोह नहीं छूता। उनके ये आँसू ज्ञानकी हार नहीं हैं। चित्रकूटमें सीताजीसे मिलनेपर मानस खुद कहता है कि विदेहकी बुद्धि मोहमें नहीं डूबी, यह सीताजी और श्रीरामजीके प्रेमकी महिमा है (अयोध्याकाण्ड, दोहा २८६)।",
+    "en": "Janaka is known as a sage whom no attachment can touch. These tears are not a failure of his knowledge. When he meets Sītā at Citrakūṭa, the Mānas itself says that his mind is not sunk in delusion: this is the greatness of love for Sītā and Śrī Rāma (Ayodhyākāṇḍa, dohā 286).",
+    "facts": [
+     {
+      "fact": "Janaka's mind is not sunk in delusion; it is the greatness of love for Sītā and Rāma",
+      "type": "scripture",
+      "source": "manas ayodhya.286.cau4",
+      "check": "confirmed"
+     },
+     {
+      "fact": "He was called supremely dispassionate",
+      "type": "scripture",
+      "source": "manas bal.338.cau3",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.338.do338": [
+   {
+    "hi": "सिद्धि गणेशजीकी पत्नी हैं। हर शुभ कामके शुरूमें गणेशजीको याद किया जाता है, ताकि कोई विघ्न न आये।",
+    "en": "Siddhi is the wife of Gaṇeśa. He is remembered at the start of every auspicious act, so that no obstacle may arise.",
+    "facts": [
+     {
+      "fact": "Gaṇeśa's two wives are Siddhi and Buddhi",
+      "type": "scripture",
+      "source": "shiva-purana 2.4.20.14",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The verse means Gaṇeśa with his consort Siddhi",
+      "type": "commentary",
+      "source": "manas/meanings/en/gitapress.json bal.338.do338",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Gaṇeśa is to be worshipped first and is the remover of obstacles",
+      "type": "scripture",
+      "source": "shiva-purana 2.4.18.22-2.4.18.24, 2.4.18.31",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.341.cau2": [
+   {
+    "hi": "मानसका अर्थ मन है, और यह उस झीलका नाम भी है जिसे मानसरोवर कहते हैं। कवि कहते हैं कि हंस वहीं जाते हैं। वैसे ही मुनियों और शिवजीके मनमें श्रीरामजी बसते हैं।",
+    "en": "Mānasa means the mind, and it is also the name of the lake called Mānasarovara. The poets say it is there that the swans go. In the same way Śrī Rāma dwells in the minds of the sages and of Śiva.",
+    "facts": [
+     {
+      "fact": "mānasa: of the mind; also the lake Mānasa, said by poets to be the annual resort of swans",
+      "type": "language",
+      "source": "Apte and Monier-Williams, mānasa (sanskrit_dict.py look मानस)",
+      "check": "corrected",
+      "was": "the note said that the swan never leaves the lake; the dictionary has the lake as the yearly resort of swans"
+     }
+    ]
+   }
+  ],
+  "bal.341.cau3": [
+   {
+    "key": "nirguna-saguna"
+   }
+  ],
+  "bal.341.cau4": [
+   {
+    "hi": "उपनिषद् भी कहता है कि वाणी मनके साथ ब्रह्मतक पहुँचे बिना लौट आती है। जनकजीके लिये वही ब्रह्म आँखोंके सामने खड़ा है।",
+    "en": "The Upaniṣad too says that words, together with the mind, turn back from Brahman without reaching it. For Janaka, that same Brahman is standing before his eyes.",
+    "facts": [
+     {
+      "fact": "Words turn back from it together with the mind, without reaching it",
+      "type": "scripture",
+      "source": "taittiriya-upanishad 2.4.1",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Janaka says that he has come before his eyes",
+      "type": "scripture",
+      "source": "manas bal.341.do341",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "key": "neti-neti"
+   }
+  ],
+  "bal.342.cau1": [
+   {
+    "key": "shesha-mouths"
+   }
+  ],
+  "bal.344.cau3": [
+   {
+    "key": "chauk"
+   }
+  ],
+  "bal.345.do345": [
+   {
+    "key": "four-fruits"
+   }
+  ],
+  "bal.346.cau1": [
+   {
+    "hi": "परछनमें घरकी स्त्रियाँ दूल्हा-दुलहिनको द्वारपर ही उनकी आरती करती हैं और दही, चावल, दूब-जैसी मंगल चीजोंसे उनका स्वागत करती हैं। माना जाता है कि इससे बुराई दूर रहती है।",
+    "en": "In the parichan the women of the house meet the bridal couple at the door, wave lamps before them and welcome them with auspicious things such as curd, rice and dūb grass. It is believed to keep evil away.",
+    "facts": [
+     {
+      "fact": "The mothers perform parichan at the palace gate for the princes and brides, with lamps",
+      "type": "scripture",
+      "source": "manas bal.348.do348, bal.349.cau1",
+      "check": "confirmed"
+     },
+     {
+      "fact": "They gather curd, dūb, unbroken rice and other auspicious things for it",
+      "type": "scripture",
+      "source": "manas bal.346.cau2-bal.346.do346",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Parichhan welcomes and wards off evil, with curd, rice and durva grass",
+      "type": "tradition",
+      "source": "https://mithilalegacy.pages.dev/en/songs",
+      "check": "corrected",
+      "was": "the Hindi said the evil eye; the source says evil"
+     }
+    ]
+   }
+  ],
+  "bal.347.cau2": [
+   {
+    "hi": "इन्द्रका धनुष यानी इन्द्रधनुष। रंग-बिरंगी मणियोंके बंदनवार आकाशमें बने इन्द्रधनुषों-जैसे दिखते हैं।",
+    "en": "Indra's bow is the rainbow. The festoons of many-coloured jewels look like rainbows in the sky.",
+    "facts": [
+     {
+      "fact": "pākaripu, foe of Pāka, is Indra, who slew the asura Pāka",
+      "type": "scripture",
+      "source": "bhagavata-purana 8.11.28",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Indra's bows here are rainbows",
+      "type": "commentary",
+      "source": "manas/meanings/hi/gitapress.json bal.347.cau2",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.347.cau3": [
+   {
+    "hi": "ये चौपाइयाँ अयोध्याके स्वागतको सावनकी बरसात बनाकर दिखाती हैं: धूपका धुआँ बादल है, बंदनवार इन्द्रधनुष और स्त्रियाँ बिजली। माना जाता है कि पपीहा सिर्फ वर्षाकी बूँद पीता है; मेंढक और मोर भी बादल देखकर बोलते हैं। वैसे ही याचक राजाके दानकी आस लगाये हैं।",
+    "en": "These verses picture Ayodhyā's welcome as the rains of Sāvan: the incense smoke is the clouds, the festoons are rainbows, the women lightning. The cātaka is said to drink only raindrops, and frogs and peacocks call when clouds gather. In the same way those who ask for gifts look to the king's bounty.",
+    "facts": [
+     {
+      "fact": "Incense smoke is likened to clouds, festoons to Indra's bows, women to lightning, drums to thunder",
+      "type": "scripture",
+      "source": "manas bal.347.cau1-bal.347.cau3",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The cātaka is true to its vow of taking no water from the ground, and longs only for the rain cloud",
+      "type": "scripture",
+      "source": "manas ayodhya.324.do324 (Gita Press Hindi), ayodhya.128.cau3, ayodhya.205.cau2",
+      "check": "corrected",
+      "was": "the sources given did not say that it drinks nothing but rain"
+     },
+     {
+      "fact": "cātaka and peacock rejoice at the sound of thunder",
+      "type": "scripture",
+      "source": "manas ayodhya.185.cau1",
+      "check": "confirmed"
+     },
+     {
+      "fact": "In the rains frogs call on every side and peacocks dance at the sight of clouds",
+      "type": "scripture",
+      "source": "manas kishkindha.15.cau1, kishkindha.13.do13",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.350.cau4": [
+   {
+    "key": "paras"
+   }
+  ],
+  "bal.354.do354": [
+   {
+    "hi": "एक घड़ी चौबीस मिनटकी होती है। पाँच घड़ी रात बीतना यानी रात होनेके लगभग दो घंटे बाद।",
+    "en": "A ghaṛī is twenty-four minutes. Five ghaṛīs of the night is about two hours after nightfall.",
+    "facts": [
+     {
+      "fact": "ghaṭikā is a measure of time equal to 24 minutes",
+      "type": "language",
+      "source": "Apte and Monier-Williams, ghaṭikā (sanskrit_dict.py look घटिका)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "About two hours of the night had passed",
+      "type": "commentary",
+      "source": "manas/meanings/en/gitapress.json bal.354.do354",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.355.cau3": [
+   {
+    "hi": "केंचुएको यहाँ भूमिनाग, यानी धरतीका नाग, कहा गया है। पृथ्वीको शेषनाग अपने सिरपर उठाते हैं; नाग कहलानेसे ही केंचुआ यह काम नहीं कर सकता। तुलसीदासजी कहते हैं कि जिसे शेष भी न कह सके, उसे कहनेमें मैं वैसा ही छोटा हूँ।",
+    "en": "The verse calls the earthworm bhūmināga, the serpent of the soil. It is the great serpent Śeṣa who bears the earth on his head; a worm cannot do it merely by sharing the name. Tulasīdāsa says he is as small as that before a joy which even Śeṣa could not describe.",
+    "facts": [
+     {
+      "fact": "The earth rests on one of the thousand heads of Ananta (Śeṣa)",
+      "type": "scripture",
+      "source": "bhagavata-purana 5.25.1-5.25.2",
+      "check": "confirmed"
+     },
+     {
+      "fact": "bhūmināga (earth-serpent) here is the earthworm",
+      "type": "commentary",
+      "source": "manas/meanings/hi/gitapress.json bal.355.cau3 (केंचुआ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Even a hundred Śeṣas could not tell it",
+      "type": "scripture",
+      "source": "manas bal.355.cau3",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.356.cau4": [
+   {
+    "hi": "जब विश्वामित्रजी दोनों भाइयोंको अपने यज्ञकी रक्षाके लिये ले जा रहे थे, तब राक्षसी ताड़का गुस्सेमें उनपर झपटी। श्रीरामजीने उसे एक ही बाणसे मार दिया और उसे अपना धाम दिया (बालकाण्ड, दोहा २०९)।",
+    "en": "When Viśvāmitra was taking the two brothers to guard his sacrifice, the demoness Tāṛakā rushed at them in fury. Śrī Rāma killed her with a single arrow and gave her his own abode (Bālakāṇḍa, dohā 209).",
+    "facts": [
+     {
+      "fact": "Tāṛakā rushed at them, and Śrī Rāma took her life with one arrow and gave her his own state",
+      "type": "scripture",
+      "source": "manas bal.209.cau3",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.356.do356": [
+   {
+    "hi": "मारीच और सुबाहु विश्वामित्रजीका यज्ञ बिगाड़ने आये थे। श्रीरामजीने बिना फलके बाणसे मारीचको समुद्रके पार फेंक दिया और सुबाहुको अग्निबाणसे मार डाला (बालकाण्ड, दोहा २१०)। मारीच तब मरा नहीं था; वह आगे सोनेका हिरन बनकर आता है।",
+    "en": "Mārīca and Subāhu came to wreck Viśvāmitra's sacrifice. Śrī Rāma flung Mārīca across the ocean with a headless arrow and killed Subāhu with an arrow of fire (Bālakāṇḍa, dohā 210). Mārīca did not die then: he returns later as the golden deer.",
+    "facts": [
+     {
+      "fact": "Mārīca was thrown a hundred yojanas, beyond the sea, by a headless arrow; Subāhu was slain by a fire arrow",
+      "type": "scripture",
+      "source": "manas bal.210.cau2-bal.210.cau3",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Mārīca later becomes the golden deer",
+      "type": "scripture",
+      "source": "manas aranya.27.cau1",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.357.cau1": [
+   {
+    "hi": "विश्वामित्रजीने श्रीरामजीको ऐसी विद्या दी जिससे भूख-प्यास नहीं लगती और शरीरमें अपार बल और तेज रहता है। उन्होंने अपने सब अस्त्र-शस्त्र भी सौंप दिये (बालकाण्ड, दोहा २०९)।",
+    "en": "Viśvāmitra taught Śrī Rāma a lore that keeps away hunger and thirst and fills the body with matchless strength and radiance. He also gave him all his weapons (Bālakāṇḍa, dohā 209).",
+    "facts": [
+     {
+      "fact": "The sage gave the lore against hunger and thirst, with strength and radiance",
+      "type": "scripture",
+      "source": "manas bal.209.cau4",
+      "check": "confirmed"
+     },
+     {
+      "fact": "He gave over all the weapons",
+      "type": "scripture",
+      "source": "manas bal.209.do209",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.357.cau2": [
+   {
+    "key": "ahalya"
+   }
+  ],
+  "bal.358.cau2": [
+   {
+    "key": "serpent-gem"
+   }
+  ],
+  "bal.359.cau3": [
+   {
+    "hi": "विश्वामित्रजी पहले राजा थे। उन्होंने वसिष्ठजीकी कामधेनु गाय बलसे छीननी चाही और हार गये। तब कठोर तपसे वे ब्रह्मर्षि बने, और अन्तमें दोनोंमें मित्रता हो गयी। यहाँ वही वसिष्ठजी खुशीसे उनके गुण गा रहे हैं।",
+    "en": "Viśvāmitra was once a king. He tried to seize Vasiṣṭha's wish-granting cow by force and was beaten. Then by fierce austerities he became a brahmarṣi, and in the end the two became friends. Here Vasiṣṭha himself gladly sings his praise.",
+    "facts": [
+     {
+      "fact": "Viśvāmitra ruled the earth as a king",
+      "type": "scripture",
+      "source": "valmiki-ramayana bala.51.20",
+      "check": "confirmed"
+     },
+     {
+      "fact": "He tried to take the cow Śabalā by force",
+      "type": "scripture",
+      "source": "valmiki-ramayana bala.53.9, bala.54.1",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Defeated by Vasiṣṭha's staff, he resolved on austerities to gain Brahmanhood",
+      "type": "scripture",
+      "source": "valmiki-ramayana bala.56.23-56.24",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Vasiṣṭha accepted him as a brahmarṣi and made friends with him",
+      "type": "scripture",
+      "source": "valmiki-ramayana bala.65.25-65.27",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.360.cau1": [
+   {
+    "hi": "विवाहसे पहले दूल्हा-दुलहिनकी कलाईपर रक्षाका पवित्र धागा बाँधा जाता है, जिसे कंकण या कंगना कहते हैं। विवाहकी रीतियाँ पूरी होनेपर उसे हँसी-खेलके बीच खोला जाता है।",
+    "en": "Before a wedding a sacred protective thread, the kaṅkaṇa or kaṅganā, is tied on the wrists of bride and bridegroom. When the wedding rites are over it is untied amid games and laughter.",
+    "facts": [
+     {
+      "fact": "The thread is tied on both before the wedding, protects them, and is untied at the groom's house after the rites with games",
+      "type": "tradition",
+      "source": "https://www.tribuneindia.com/news/musings/the-smarter-of-the-two-243171",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The kaṅkaṇa here is the thread tied on the wrist before the wedding for protection",
+      "type": "commentary",
+      "source": "manas/meanings/en/gitapress.json bal.360.cau1",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.361.cau3": [
+   {
+    "key": "shesha-mouths"
+   }
+  ],
+  "ayodhya.0.shloka1": [
+   {
+    "key": "shiva-poison"
+   }
+  ],
+  "ayodhya.1.cau1": [
+   {
+    "key": "fourteen-worlds"
+   }
+  ],
+  "ayodhya.2.cau2": [
+   {
+    "key": "dikpala"
+   }
+  ],
+  "ayodhya.3.do3": [
+   {
+    "hi": "आम तौरपर पहले इच्छा होती है, फिर उसका फल मिलता है। वसिष्ठजी कहते हैं कि राजाके साथ उलटा है: फल पहले तैयार रहता है, इच्छा उसके पीछे आती है।",
+    "en": "Usually a wish comes first and its fruit after. With this king, Vasiṣṭha says, it is the other way round: the fruit is ready before he has even wished for it.",
+    "facts": [
+     {
+      "fact": "The fruit is there before the king's wish; the wish follows the fruit",
+      "type": "commentary",
+      "source": "manas/meanings/hi/gitapress.json ayodhya.3.do3",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.6.cau1": [
+   {
+    "hi": "राज्याभिषेकमें नये राजाको मन्त्रोंके साथ पवित्र जलसे नहलाया जाता है। इसीलिये गंगाजी, दूसरी नदियों और समुद्रोंका जल इकट्ठा किया जाता है।",
+    "en": "At a royal anointing (abhiṣeka) the new king is bathed with holy water to the chanting of mantras. That is why water is gathered from the Gaṅgā, from other rivers and from the seas.",
+    "facts": [
+     {
+      "fact": "abhiṣeka is the consecration of a king by sprinkling water",
+      "type": "language",
+      "source": "Monier-Williams, abhiṣeka (sanskrit_dict.py look अभिषेक)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "For Rāma's consecration water was brought from the Gaṅgā, from other holy rivers and from the seas",
+      "type": "scripture",
+      "source": "valmiki-ramayana ayodhya.14.34, ayodhya.15.5-15.11",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.7.cau2": [
+   {
+    "key": "right-side-throb"
+   }
+  ],
+  "ayodhya.7.cau4": [
+   {
+    "hi": "मान्यता है कि कछुई अंडे किनारेपर देकर पानीमें चली जाती है, पर उसका मन वहीं लगा रहता है, और उसी ध्यानसे अंडे पलते हैं। श्रीरामजी भी दूर ननिहाल गये भरतजीको वैसे ही मनमें रखते हैं।",
+    "en": "It is believed that the tortoise lays her eggs on the bank and goes back into the water, but her mind stays with them, and it is this that makes them grow. In the same way Śrī Rāma keeps Bharata in his heart, though he is far away at his mother's family home.",
+    "facts": [
+     {
+      "fact": "The tortoise lays its eggs on land and brings up its offspring by meditation, from the water",
+      "type": "tradition",
+      "source": "https://vedabase.io/en/library/bg/5/26/ (A. C. Bhaktivedanta Swami, purport); https://www.vaniquotes.org/wiki/An_analogous_example",
+      "check": "corrected",
+      "was": "the page cited gives only the laying on land; the sand was in no source"
+     },
+     {
+      "fact": "Bharata is away at his mother's family home",
+      "type": "scripture",
+      "source": "manas ayodhya.18.cau1",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.8.cau2": [
+   {
+    "key": "chauk"
+   }
+  ],
+  "ayodhya.9.cau2": [
+   {
+    "hi": "सोलह विधियाँ (षोडशोपचार) पूजाकी सोलह सेवाएँ हैं, जैसे बुलाना, आसन देना, पैर धोना, स्नान, वस्त्र, चन्दन, फूल, धूप, दीप और भोजन। इनसे देवताकी पूजा होती है; श्रीरामजीने अपने गुरुका वैसा ही आदर किया।",
+    "en": "The sixteen kinds of worship (ṣoḍaśopacāra) are sixteen acts of service, such as inviting, giving a seat, washing the feet, bathing, clothing, sandal paste, flowers, incense, a lamp and food. A deity is worshipped with them, and Śrī Rāma honours his guru in the same way.",
+    "facts": [
+     {
+      "fact": "The sixteen upacāras are acts of homage",
+      "type": "language",
+      "source": "Monier-Williams, ṣoḍaśopacāra (sanskrit_dict.py look षोडशोपचार)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "One list: invoking, seat, water for the feet, bath, clothing, sandal paste, flowers, incense, light, food and others",
+      "type": "tradition",
+      "source": "https://www.himalayanacademy.com/media/books/home-puja_ei/web/ch24.html",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.10.cau2": [
+   {
+    "hi": "यहाँ संयम यानी अभिषेकसे पहलेका व्रत, जैसे उपवास और हवन। वाल्मीकीय रामायणमें श्रीरामजी और सीताजी उस रात उपवास करते हैं, भगवान् नारायणकी पूजा करते हैं और कुशकी चटाईपर सोते हैं।",
+    "en": "The restraint meant here is the vow before the anointing, such as fasting and the fire offering. In Vālmīki's Rāmāyaṇa Śrī Rāma and Sītā fast that night, worship Lord Nārāyaṇa and sleep on a mat of kuśa grass.",
+    "facts": [
+     {
+      "fact": "The restraint is fasting, homa and the like, done by rule",
+      "type": "commentary",
+      "source": "manas/meanings/hi/gitapress.json ayodhya.10.cau2",
+      "check": "corrected",
+      "was": "the note made a general rule for every prince, which no source gave"
+     },
+     {
+      "fact": "Vasiṣṭha enjoined on Rāma and Sītā a vow of fasting for the night",
+      "type": "scripture",
+      "source": "valmiki-ramayana ayodhya.5.9-5.11",
+      "check": "confirmed"
+     },
+     {
+      "fact": "They worshipped Nārāyaṇa and slept on a mat of kuśa grass",
+      "type": "scripture",
+      "source": "valmiki-ramayana ayodhya.6.1-6.4",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.11.do11": [
+   {
+    "hi": "देवताओंका काम रावणका वध है। उसके अत्याचारसे दुःखी देवताओंको भगवान्‌ने वचन दिया था कि वे मनुष्य बनकर पृथ्वीका भार उतारेंगे (बालकाण्ड, दोहा १८४–१८७)। श्रीरामजी अयोध्यामें राजा बन गये तो यह काम रुक जायगा, देवताओंको यही डर है।",
+    "en": "The gods' purpose is the death of Rāvaṇa. To the gods, crushed by his tyranny, the Lord had promised to be born as a man and lift the earth's burden (Bālakāṇḍa, dohās 184 to 187). They fear that if Śrī Rāma becomes king in Ayodhyā, this work will not be done.",
+    "facts": [
+     {
+      "fact": "Earth and the gods, afraid of Rāvaṇa, turned to the Lord for help",
+      "type": "scripture",
+      "source": "manas bal.184.cau3-bal.184.so184",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The Lord promised to take human form and remove the earth's burden",
+      "type": "scripture",
+      "source": "manas bal.187.cau1-bal.187.cau4",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The gods ask that Rāma leave the kingdom for the forest so that their purpose be served",
+      "type": "scripture",
+      "source": "manas ayodhya.11.do11",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.12.cau4": [
+   {
+    "hi": "कवि काव्य लिखनेसे पहले सरस्वतीजीको याद करते हैं। वनवाससे ही श्रीरामजीकी वह बड़ी कथा बनेगी जिसे कवि गायेंगे, और तब वे सरस्वतीजीको बुलायेंगे। यही सोचकर वे खुश हुईं।",
+    "en": "Poets call on Sarasvatī before they write. From the exile will come the great story of Śrī Rāma that poets will sing, and for it they will seek her. That thought gladdened her.",
+    "facts": [
+     {
+      "fact": "Skilled poets will desire Sarasvatī in order to describe the deeds of Rāma's forest exile",
+      "type": "commentary",
+      "source": "manas/meanings/hi/gitapress.json ayodhya.12.cau4",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Poets invoke Sarasvatī (Vāṇī) before they begin",
+      "type": "scripture",
+      "source": "manas bal.0.shloka1",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.12.do12": [
+   {
+    "hi": "मन्थरा कैकेयीके मायकेकी दासी थी और उनके साथ ही अयोध्या आयी थी।",
+    "en": "Mantharā was a maid from Kaikeyī's parents' house and had lived with her since she came to Ayodhyā.",
+    "facts": [
+     {
+      "fact": "Mantharā was a maidservant of Kaikeyī's parents who had lived with her ever since she came to Ayodhyā",
+      "type": "scripture",
+      "source": "valmiki-ramayana ayodhya.7.1",
+      "check": "corrected",
+      "was": "the note added, without a source, that this is why Kaikeyī speaks so freely"
+     }
+    ]
+   }
+  ],
+  "ayodhya.14.do14": [
+   {
+    "hi": "ये कैकेयीके शब्द हैं, जो वे मुसकुराते हुए कुबड़ी मन्थरासे कह रही हैं। अगली ही चौपाईमें वे कहती हैं कि यह तो मैंने तुझे सीख दी है, मैं तुझसे नाराज नहीं हूँ।",
+    "en": "These are Kaikeyī's words, said with a smile to the hunchbacked Mantharā. In the very next verse she tells her that she was only setting her right and is not angry with her.",
+    "facts": [
+     {
+      "fact": "The speaker is Kaikeyī, who smiles as she says it to Mantharā",
+      "type": "scripture",
+      "source": "manas ayodhya.14.do14",
+      "check": "corrected",
+      "was": "the note also said, without a source, that people of the time held this prejudice"
+     },
+     {
+      "fact": "Mantharā is hunchbacked",
+      "type": "scripture",
+      "source": "manas ayodhya.13.do13",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Kaikeyī goes on to say that she was only correcting her and is not angry",
+      "type": "scripture",
+      "source": "manas ayodhya.15.cau1",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.17.cau1": [
+   {
+    "hi": "माना जाता है कि हिरन मीठे गानेपर मोहित होकर ठहर जाता है, और शिकारी इसी तरह उसे पकड़ता है। कैकेयी भी मीठी लगनेवाली बातोंमें खिंचकर जालमें जा रही हैं।",
+    "en": "Deer are said to be so charmed by sweet singing that they stand still, and hunters catch them in this way. Kaikeyī too is being drawn into a snare by words that please her.",
+    "facts": [
+     {
+      "fact": "A deer is ensnared, beguiled by the hunter's music",
+      "type": "scripture",
+      "source": "bhagavata-purana 11.8.17",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.17.cau2": [
+   {
+    "hi": "साढ़ेसाती शनि ग्रहके साढ़े सात वर्ष हैं। ज्योतिषमें माना जाता है कि शनि जब जन्मकी चन्द्रराशिसे पहलेकी, उसी, और बादकी राशिसे गुजरता है, तो बड़े कष्टका समय होता है। मन्थराको अयोध्याका वही बुरा समय कहा गया है।",
+    "en": "Sāṛhesātī is Saturn's period of seven and a half years. In astrology, while Saturn passes through the sign before one's birth moon sign, that sign itself and the one after, it is held to be a time of great trouble. Mantharā is called that evil time come upon Ayodhyā.",
+    "facts": [
+     {
+      "fact": "Sade-sati lasts about seven and a half years, as Saturn crosses the sign before the Moon sign, the Moon sign and the one after; it is commonly feared",
+      "type": "tradition",
+      "source": "https://en.wikipedia.org/wiki/Sade_Sati",
+      "check": "confirmed"
+     },
+     {
+      "fact": "avadha sāṛhasātī is Mantharā, likened to Saturn's seven and a half years",
+      "type": "commentary",
+      "source": "manas/meanings/hi/gitapress.json ayodhya.17.cau2",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.19.cau4": [
+   {
+    "hi": "रेखा खींचकर कहना यानी पक्की बात कहना। दूधमें मक्खी गिर जाय तो उसे निकालकर फेंक देते हैं; मन्थरा कहती है कि इस घरमें अब कैकेयीकी भी यही दशा होगी।",
+    "en": "To draw a line and speak is to say a thing as certain. A fly that falls into milk is picked out and thrown away; Mantharā says that Kaikeyī will now be treated so in her own house.",
+    "facts": [
+     {
+      "fact": "Drawing a line here means speaking with emphasis, as on oath",
+      "type": "commentary",
+      "source": "manas/meanings/en/gitapress.json ayodhya.19.cau4",
+      "check": "confirmed"
+     },
+     {
+      "fact": "As people take a fly out of milk and throw it away, so she will be put out of the house",
+      "type": "commentary",
+      "source": "manas/meanings/hi/gitapress.json ayodhya.19.cau4",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.19.do19": [
+   {
+    "hi": "कद्रू और विनता बहनें और सौतें थीं। दोनोंने एक घोड़ेकी पूँछके रंगपर बाजी लगायी कि जो हारे, वह दासी बने। कद्रूने छलसे अपने सर्प-पुत्रोंको पूँछमें काले बाल बनकर लिपटा दिया और विनताको दासी बना लिया। मन्थरा इसी सौतिया छलका डर दिखाती है।",
+    "en": "Kadrū and Vinatā were sisters and co-wives. They wagered on the colour of a horse's tail, the loser to be the other's slave. Kadrū cheated: her serpent sons clung to the tail as black hairs, and Vinatā became her slave. With this story of a co-wife's deceit Mantharā frightens Kaikeyī.",
+    "facts": [
+     {
+      "fact": "The two sisters, both co-wives, wagered slavery on the colour of Uccaiḥśravas",
+      "type": "scripture",
+      "source": "mahabharata 1.16.8, 1.20.2-1.20.5, 1.22.7",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Kadrū ordered her serpent sons to become black hairs in the tail, and they did",
+      "type": "scripture",
+      "source": "mahabharata 1.20.8, 1.22.2-1.22.7",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Vinatā lost and was made a slave",
+      "type": "scripture",
+      "source": "mahabharata 1.23.3-1.23.4",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.20.cau2": [
+   {
+    "hi": "बगुला भी हंसकी तरह सफेद होता है, पर वह कपटकी निशानी है, और हंस विवेककी। कैकेयी बाहरी रंग देखकर धोखा खा गयीं और छल करनेवालीको हितैषी मान बैठीं।",
+    "en": "The crane is white like the swan, but it stands for deceit, and the swan for discernment. Kaikeyī was misled by the outward look and took a deceiver for her well-wisher.",
+    "facts": [
+     {
+      "fact": "The crane (baka) is a figure for a hypocrite or cheat",
+      "type": "language",
+      "source": "Monier-Williams, baka (sanskrit_dict.py look बक)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The swan is praised for its power of discernment",
+      "type": "scripture",
+      "source": "manas ayodhya.324.do324",
+      "check": "confirmed"
+     },
+     {
+      "fact": "She took an enemy for a friend",
+      "type": "commentary",
+      "source": "manas/meanings/hi/gitapress.json ayodhya.20.cau2",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.20.cau3": [
+   {
+    "hi": "माना जाता है कि स्त्रीकी बायीं आँख फड़के तो शुभ और दाहिनी फड़के तो अशुभ होता है। शकुन सचमुच आनेवाले दुःखका है, पर कैकेयी उसे मन्थराकी बातका सबूत मान लेती हैं।",
+    "en": "For a woman the throbbing of the left eye is held to be a good sign and of the right eye a bad one. The omen does warn of sorrow to come, but Kaikeyī takes it as proof of what Mantharā says.",
+    "facts": [
+     {
+      "fact": "A woman's left eye throbbing foretells good",
+      "type": "scripture",
+      "source": "valmiki-ramayana sundara.27.50, sundara.29.2",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The right eye throbbing is told with the bad dreams, as a bad sign",
+      "type": "scripture",
+      "source": "manas ayodhya.20.cau3 (text and Gita Press Hindi)",
+      "check": "corrected",
+      "was": "the verse itself was given as its own source, with a verse on good omens"
+     }
+    ]
+   }
+  ],
+  "ayodhya.22.cau3": [
+   {
+    "key": "kaikeyi-boons"
+   }
+  ]
+ },
+ "dropped": {},
+ "meaning_fixes": [
+  {
+   "id": "bal.358.cau1",
+   "lang": "en",
+   "line": 0,
+   "now": "Even in sleep his face looks most lovely, like a lotus folding into sleep at dusk.",
+   "new": "Even in sleep his face looks most lovely, like a red lotus at dusk.",
+   "why": "sonā here describes the lotus: red (Sanskrit śoṇa, red, crimson, Monier-Williams), as both Gita Press meanings read it. As the verb 'to sleep' it does not fit the line's grammar. The Mānas has the same pair at bal.219.cau3, \"सुभग सोन सरसीरुह लोचन\", red lotus eyes; सोना here only lengthens it to rhyme with लोना.",
+   "check": "confirmed"
+  },
+  {
+   "id": "bal.358.cau1",
+   "lang": "hi",
+   "line": 0,
+   "now": "नींदमें भी उनका मुख बहुत ही सलोना लगता है, मानो साँझके समय कमल सो रहा हो।",
+   "new": "नींदमें भी उनका मुख बहुत ही सलोना लगता है, मानो साँझके समयका लाल कमल हो।",
+   "why": "सोना यहाँ कमलका विशेषण है: लाल (संस्कृत शोण)। गीताप्रेसके दोनों अर्थ भी यही लेते हैं; क्रिया सोना वाक्यमें नहीं बैठती। मानसमें ही (bal.219.cau3) “सुभग सोन सरसीरुह लोचन” भी है: लाल कमल; यहाँ लोनाकी तुकमें सोना हुआ।",
+   "check": "confirmed"
+  }
+ ],
+ "new_shared": {},
+ "checked": true,
+ "applied": true
+}

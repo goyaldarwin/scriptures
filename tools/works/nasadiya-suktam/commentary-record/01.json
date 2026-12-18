@@ -1,0 +1,155 @@
+{
+ "notes": {
+  "m01": [
+   {
+    "hi": "कवि उस घड़ीकी ओर देखता है जब “है” और “नहीं है” कहना भी सम्भव न था। सायणाचार्यके अनुसार “असत्” वह है जो खरगोशके सींगकी तरह हो ही नहीं; तब ऐसा कोरा सूनापन भी नहीं था। जगत्‌का मूल कारण था, पर अभी किसी रूपमें खुला नहीं था। दीखनेवाला या न दीखनेवाला, प्रकृति या पुरुष, यह भेद भी नहीं बना था। फिर प्रश्न ही प्रश्न हैं: क्या ढका था, कहाँ, किसके लिये? जब भोगनेवाला कोई जीव ही न था, तो सुख या दुःख किसका होता? सूक्त उत्तरसे नहीं, ईमानदार अचरजसे आरम्भ होता है।",
+    "en": "The poet looks towards a moment when one could not even say “is” or “is not”. “Non-being”, for Sāyaṇa, is what does not exist at all, like the horns of a hare; and even that blankness was not there. The first cause existed, but had not yet opened into any form; the division into seen and unseen, matter and spirit, had not been made. Then come only questions: what was covered, where, and for whom? With no living being to feel anything, whose joy or sorrow could there be? The hymn opens with honest wonder and offers no answer yet.",
+    "facts": [
+     {
+      "fact": "Sāyaṇa: asat is what is without any describable being, like a hare's horn, and that was not (asat śaśaviṣāṇavan nirupākhyaṃ nāsīt); sat and asat are also visible and invisible existence, or prakṛti and puruṣa; the first cause existed before both, undeveloped in its effects",
+      "type": "commentary",
+      "source": "Sāyaṇa on Ṛgveda 10.129.1, quoted in Wilson's notes: https://www.wisdomlib.org/hinduism/book/rig-veda-english-translation/d/doc840079.html ; the same words of his in P. Bora's study: https://www.wisdomlib.org/hinduism/essay/philosophical-hymns-rigveda/d/doc1888988.html",
+      "check": "corrected",
+      "was": "made Sāyaṇa say that asat does not mean sheer nothing; he says it does, and that it was not there"
+     },
+     {
+      "fact": "Sāyaṇa: with no life yet, no one could have experience of enjoyment, pleasure or pain",
+      "type": "commentary",
+      "source": "Sāyaṇa on Ṛgveda 10.129.1, in Wilson's translation: https://www.wisdomlib.org/hinduism/book/rig-veda-english-translation/d/doc840079.html",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "m02": [
+   {
+    "hi": "मृत्यु नहीं थी, और अमरता भी नहीं; क्योंकि जहाँ मरनेवाला कोई नहीं, वहाँ “अमर” कहनेका क्या अर्थ? दिन-रात नहीं, तो समयका कोई नाप भी नहीं। फिर भी सूना नहीं था। “वह एक” था, और बिना हवाके साँस ले रहा था। यानी वह जीवित था, पर किसी दूसरी चीजके सहारे नहीं। जिस “स्वधा” से वह था, उसे सायणाचार्य माया या प्रकृति समझते हैं, वह शक्ति जिससे आगे जगत् निकलेगा। दूसरा कुछ था ही नहीं।",
+    "en": "There was no death, and no deathlessness either; where no one dies, what would “deathless” mean? There was no day or night, so nothing to measure time by. And still it was not empty. “That One” was there, breathing without air: alive, yet leaning on nothing else. The svadhā by which it breathed Sāyaṇa understands as māyā or prakṛti, the power from which the world would later come. Besides that One there was no second thing at all.",
+    "facts": [
+     {
+      "fact": "Sāyaṇa: svadhā is māyā or prakṛti, the source of the world of phenomena; That One breathed together with māyā",
+      "type": "commentary",
+      "source": "Sāyaṇa on Ṛgveda 10.129.2, in Wilson's translation: https://www.wisdomlib.org/hinduism/book/rig-veda-english-translation/d/doc840080.html",
+      "check": "confirmed"
+     },
+     {
+      "fact": "No death, no deathlessness, no sign of night and day; nothing other than That One",
+      "type": "scripture",
+      "source": "nasadiya-suktam m02",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "m03": [
+   {
+    "hi": "अँधेरेमें छिपा अँधेरा: ऐसी अवस्था जिसमें कुछ भी किसी औरसे अलग पहचाना न जाय, जैसे पानीमें पानी। उसी अनजाने फैलावमेंसे एक सत्ता जागी, और जागी “तपस्” के बलसे। यह शरीरको कष्ट देनेवाली तपस्या नहीं है। सायणाचार्यके अनुसार यहाँ तपका अर्थ है रचे जानेवाले जगत्‌का चिन्तन; मुण्डकोपनिषद् भी कहता है कि उस सर्वज्ञका तप ज्ञान ही है। पहले गहरा विचार आया, फिर सृष्टि।",
+    "en": "Darkness hidden in darkness: a state in which nothing could be told from anything else, like water within water. Out of that unmarked expanse one reality awoke, and it awoke by the might of tapas. This is no hardship laid upon a body. Tapas here, says Sāyaṇa, is the pondering of the world that was to be made; the Muṇḍaka Upaniṣad also says that the tapas of the all-knowing one is knowledge itself. Deep thought came first, then creation.",
+    "facts": [
+     {
+      "fact": "Sāyaṇa: tapas is not penance but contemplation of the things to be created",
+      "type": "commentary",
+      "source": "Sāyaṇa on Ṛgveda 10.129.3, in Wilson's translation: https://www.wisdomlib.org/hinduism/book/rig-veda-english-translation/d/doc840081.html",
+      "check": "confirmed"
+     },
+     {
+      "fact": "He who is all-knowing, whose tapas is made of knowledge",
+      "type": "scripture",
+      "source": "mundaka-upanishad 1.1.9",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "m04": [
+   {
+    "hi": "सृष्टिका पहला अंकुर चाह है। सायणाचार्यके अनुसार यह चाह परमेश्वरके मनमें उठी। तैत्तिरीय उपनिषद् भी यही बताता है: उसने चाहा, मैं अनेक हो जाऊँ। दूसरी पंक्ति और भी गहरी है। ऋषियोंने यह रहस्य कहाँ खोजा? आकाशमें नहीं, अपने हृदयमें। वहीं उन्हें वह डोर मिली जो “है” को “नहीं है” से, यानी प्रकट जगत्‌को उसके अप्रकट कारणसे, जोड़ती है।",
+    "en": "The first shoot of creation is desire. It rose, says Sāyaṇa, in the mind of the Supreme Being. The Taittirīya Upaniṣad tells the same: he desired, may I be many. The second line goes deeper still. Where did the seers look for this secret? Not in the sky but in their own hearts. There they found the cord that ties “is” to “is not”, the world we see to its unseen cause.",
+    "facts": [
+     {
+      "fact": "Sāyaṇa: the desire is in the mind of the Supreme Being",
+      "type": "commentary",
+      "source": "Sāyaṇa on Ṛgveda 10.129.4, in Wilson's translation: https://www.wisdomlib.org/hinduism/book/rig-veda-english-translation/d/doc840082.html",
+      "check": "confirmed"
+     },
+     {
+      "fact": "He desired: may I be many, may I be born",
+      "type": "scripture",
+      "source": "taittiriya-upanishad 2.6.1",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The sages, searching in their hearts, found the link of the existent with the non-existent; the non-existent is the undeveloped cause",
+      "type": "commentary",
+      "source": "Sāyaṇa on Ṛgveda 10.129.4, in Wilson's translation: https://www.wisdomlib.org/hinduism/book/rig-veda-english-translation/d/doc840082.html ; for asat as the undeveloped cause, https://www.wisdomlib.org/hinduism/book/rig-veda-english-translation/d/doc840079.html ; Sāyaṇa's words “asati … avyākṛte kāraṇe”: https://www.wisdomlib.org/hinduism/essay/philosophical-hymns-rigveda/d/doc1888988.html",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "m05": [
+   {
+    "hi": "इस मन्त्रकी रस्सी या किरण क्या है, यह सूक्त खुलकर नहीं बताता। सायणाचार्य इसे सूर्यकी किरण मानते हैं: सृष्टि बिजलीकी कौंधकी तरह एक पलमें सब ओर फैल गयी। क्रम था, आकाशसे वायु, वायुसे अग्नि; पर इतना तेज कि कोई कह न सके कि पहले नीचे बना या ऊपर। नीचे और ऊपरको भी वे एक जोड़ी समझते हैं: नीचे भोगकी वस्तु, ऊपर भोगनेवाला। इसी जोड़ीसे जगत् चलता है।",
+    "en": "What this cord or ray is, the hymn does not openly say. Sāyaṇa takes it as a ray like the sun's: creation spread in every direction at once, in a flash like lightning. There was an order, air from space and fire from air, but so quick that no one could tell whether the things below or above came first. “Below” and “above” he also sees as a pair: below, what is enjoyed; above, the one who enjoys. On this pair the world runs.",
+    "facts": [
+     {
+      "fact": "Sāyaṇa: the ray shows the suddenness of creation, like the sun's ray or a lightning flash; there was an order (space from the Self, wind from space, fire from wind) but it could not be made out",
+      "type": "commentary",
+      "source": "Sāyaṇa on Ṛgveda 10.129.5, in Wilson's translation: https://www.wisdomlib.org/hinduism/book/rig-veda-english-translation/d/doc840083.html",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Sāyaṇa: some created things are enjoyers, others to be enjoyed; the food is lower, the eater higher",
+      "type": "commentary",
+      "source": "Sāyaṇa on Ṛgveda 10.129.5, in Wilson's translation: https://www.wisdomlib.org/hinduism/book/rig-veda-english-translation/d/doc840083.html",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "m06": [
+   {
+    "hi": "अब कवि अपने ही कहे हुएपर प्रश्न रखता है। सचमुच कौन जानता है? देवताओंसे पूछें? वे तो स्वयं सृष्टिके बाद हुए; जो घरमें बादमें आया, वह नींव पड़नेकी बात कैसे बताये? सायणाचार्यके अनुसार दो बातें पूछी जा रही हैं: जगत् किस वस्तुसे बना, और किसने बनाया। यह अविश्वास नहीं है। यह उस मनकी सचाई है जो अपनी पहुँचकी सीमा मानता है और झूठा उत्तर नहीं गढ़ता।",
+    "en": "Now the poet questions what he himself has been saying. Who really knows? Ask the gods? They too came after creation; how should a late arrival in the house describe the laying of its foundation? Two things are being asked, says Sāyaṇa: from what stuff the world arose, and by what maker. There is no unbelief in this. It is the truthfulness of a mind that admits where its reach ends and will not invent an answer.",
+    "facts": [
+     {
+      "fact": "Sāyaṇa: the question is from what material cause and from what creative cause it arose",
+      "type": "commentary",
+      "source": "Sāyaṇa on Ṛgveda 10.129.6, in Wilson's translation: https://www.wisdomlib.org/hinduism/book/rig-veda-english-translation/d/doc840084.html",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The gods came after the creation of this world",
+      "type": "scripture",
+      "source": "nasadiya-suktam m06",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "m07": [
+   {
+    "hi": "सूक्त एक “कदाचित्” पर रुक जाता है। सायणाचार्यके पीछे चलनेवाला विल्सनका अंग्रेजी अनुवाद इसे ऐसे पढ़ता है: जिनसे सृष्टि हुई, वे ही इसे थामे हैं, दूसरा कोई नहीं थाम सकता; और परम आकाशमें बैठे वे अध्यक्ष ही इसे जानते हैं। वे न जानें, तो और कोई क्या जानेगा? शब्द अपने-आपमें खुले भी छोड़े गये हैं: शायद वे भी न जानते हों। इतने बड़े प्रश्नके आगे ऋषि अन्तिम शब्द कहनेका दावा नहीं करता। जो सुनता है, उसे भी वह अपने साथ उसी अचरजमें खड़ा कर देता है।",
+    "en": "The hymn comes to rest on a “perhaps”. In H. H. Wilson's English translation, which follows Sāyaṇa, the one from whom creation came is the one who upholds it, and nobody else could; he, its overseer in the highest heaven, knows it, and if he does not, then no one does. The words themselves are also left open: perhaps even he does not know. Before so great a question the seer makes no claim to the last word. He lets the listener stand beside him in the same wonder.",
+    "facts": [
+     {
+      "fact": "Wilson's rendering after Sāyaṇa: he from whom this creation arose may uphold it, no one else can; its superintendent in the highest heaven knows, or if he does not, no one else does",
+      "type": "commentary",
+      "source": "Wilson's translation of Ṛgveda 10.129.7: https://www.wisdomlib.org/hinduism/book/rig-veda-english-translation/d/doc840085.html",
+      "check": "corrected",
+      "was": "the text called this the reading of Sāyaṇa's tradition; the page gives it as Wilson's translation, with no note of Sāyaṇa's on these words"
+     },
+     {
+      "fact": "The verse's last words: or perhaps he does not know",
+      "type": "scripture",
+      "source": "nasadiya-suktam m07",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ]
+ },
+ "skip": {},
+ "checked": true,
+ "applied": true
+}

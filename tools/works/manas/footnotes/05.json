@@ -1,0 +1,972 @@
+{
+ "notes": {
+  "bal.254.cau1": [
+   {
+    "key": "earth-bearers"
+   }
+  ],
+  "bal.255.cau2": [
+   {
+    "key": "chakravaka"
+   }
+  ],
+  "bal.256.cau2": [
+   {
+    "key": "banasura"
+   },
+   {
+    "hi": "मन्दर वह पर्वत है, जिसे मथानी बनाकर देवताओं और असुरोंने समुद्र मथा था। रानीको लगता है कि इस धनुषको उठाना बालक श्रीरामके लिये उतना ही असम्भव है, जितना हंसके बच्चेके लिये वह पर्वत।",
+    "en": "Mandara is the mountain that the gods and asuras used as a churning rod when they churned the ocean. To the queen, young Rāma lifting this bow seems as impossible as a young swan lifting that mountain.",
+    "facts": [
+     {
+      "fact": "The gods and asuras churned the ocean with Mount Mandara as the rod",
+      "type": "scripture",
+      "source": "bhagavata-purana 8.6.23; valmiki-ramayana bala.45.18",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.256.cau4": [
+   {
+    "hi": "कालेय नामके दैत्य समुद्रमें छिपे रहते थे और रातको निकलकर ऋषियोंको मारते थे। देवताओंकी विनतीपर अगस्त्यजीने सारा समुद्र पी लिया, और दैत्य मारे गये। सखी समझा रही है कि तेज देहके छोटे-बड़े होनेसे नहीं नापा जाता।",
+    "en": "Demons called the Kāleyas hid in the ocean and came out at night to kill the sages. At the gods' request Agastya drank up the whole ocean, and the demons were slain. The friend is saying that power is not measured by the size of the body.",
+    "facts": [
+     {
+      "fact": "The Kāleyas hid in the ocean and killed sages by night; only Agastya could dry it",
+      "type": "scripture",
+      "source": "mahabharata 3.103.7-3.103.12",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Agastya drank the ocean",
+      "type": "scripture",
+      "source": "mahabharata 3.105.2-3.105.6",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The gods then slew the Kāleyas",
+      "type": "scripture",
+      "source": "mahabharata 3.105.7-3.105.13; 3.109.21",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The friend says the glorious are not to be counted small",
+      "type": "scripture",
+      "source": "manas bal.256.cau3",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.258.do258": [
+   {
+    "hi": "मछली कामदेवका चिह्न है; वह उसकी ध्वजापर रहती है। यहाँ सीताजीका मुख चन्द्रमा है और ऊपर-नीचे होते उनके दोनों नेत्र उसमें झूलती मछलियाँ।",
+    "en": "The fish is the emblem of Kāmadeva and is shown on his banner. Here Sītā's face is the moon, and her two eyes, moving up and down, are the fish swinging in it.",
+    "facts": [
+     {
+      "fact": "Kāma is fish-bannered",
+      "type": "scripture",
+      "source": "manas bal.84.cau3; Monier-Williams, mīnaketana",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The moon is her face and the two fish her restless eyes",
+      "type": "commentary",
+      "source": "manas bal.258.do258 (the verse: the eyes are the fish, in the moon's orb; Gita Press the same)",
+      "check": "corrected",
+      "was": "cited Gita Press for the face being the moon; its meaning gives only the eyes as the two fish"
+     }
+    ]
+   }
+  ],
+  "bal.259.cau4": [
+   {
+    "hi": "गरुड़जी साँपोंके शत्रु हैं और उन्हें खा जाते हैं, इसलिये छोटा साँप उनके सामने कुछ भी नहीं। श्रीरामजीको वह भारी धनुष उतना ही तुच्छ लगा।",
+    "en": "Garuḍa is the enemy of snakes and devours them, so a little snake is nothing to him. To Śrī Rāma that mighty bow seemed just as slight.",
+    "facts": [
+     {
+      "fact": "Snakes live in fear of Garuḍa, who takes them as his food",
+      "type": "scripture",
+      "source": "bhagavata-purana 10.17.2-10.17.12; 3.19.11",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Garuḍa eats serpents and is their enemy",
+      "type": "scripture",
+      "source": "manas uttar.58.cau3; lanka.74.do74क",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.260.cau1": [
+   {
+    "hi": "मान्यता है कि पृथ्वीको कच्छप, शेषनाग और दिशाओंके हाथी (दिग्गज) सँभाले रहते हैं, और भगवान्‌ने वराह बनकर उसे जलसे उठाया था। लक्ष्मणजी इन सबको सावधान करते हैं, क्योंकि धनुष टूटनेके धक्केसे धरती डोल जायगी।",
+    "en": "The Tortoise, the serpent Śeṣa and the elephants of the quarters are believed to hold up the earth, and the Lord as the Boar once raised it from the waters. Lakṣmaṇa warns them all, because the breaking of the bow will make the earth rock.",
+    "facts": [
+     {
+      "fact": "The elephants of the quarters bear the earth",
+      "type": "scripture",
+      "source": "valmiki-ramayana bala.40.13-bala.40.22",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The Tortoise and Śeṣa uphold the earth",
+      "type": "scripture",
+      "source": "manas bal.20.cau4; mahabharata 1.64.40",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The Lord as the Boar raised the earth on his tusks",
+      "type": "scripture",
+      "source": "bhagavata-purana 3.18.2; 2.7.1",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The earth does sway when the bow breaks",
+      "type": "scripture",
+      "source": "manas bal.261.cha1",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.260.cau3": [
+   {
+    "key": "parashurama"
+   }
+  ],
+  "bal.261.cha1": [
+   {
+    "key": "earth-bearers"
+   }
+  ],
+  "bal.261.so261": [
+   {
+    "hi": "डूबनेवाला समाज वही है, जो दोहा २६० में गिनाया गया: सबका संदेह और अज्ञान, राजाओं और परशुरामजीका गर्व, देवताओंका डर, सीताजीकी चिन्ता, जनकजीका पछतावा और रानियोंका दुःख। ये सब धनुषके न टूटनेपर टिके थे; वह टूटा तो ये भी मिट गये।",
+    "en": "The company that drowned is the one listed at dohā 260: everyone's doubt and ignorance, the pride of the kings and of Paraśurāma, the gods' fear, Sītā's anxiety, Janaka's remorse and the queens' grief. All of these rested on the bow being unbroken; when it broke, they were gone.",
+    "facts": [
+     {
+      "fact": "The list of those who boarded the ship of the bow",
+      "type": "scripture",
+      "source": "manas bal.260.cau2-bal.260.cau4",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The bow broke and that company sank",
+      "type": "commentary",
+      "source": "manas bal.261.so261 (Gita Press)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.262.do262": [
+   {
+    "key": "magadha-suta"
+   },
+   {
+    "key": "nichhavar"
+   }
+  ],
+  "bal.263.cau3": [
+   {
+    "hi": "मान्यता है कि चातक पक्षी केवल बादलकी बूँदें पीता है, और स्वाति नक्षत्रकी बूँदके लिये तरसता रहता है। सीताजीने भी केवल श्रीरामजीको चाहा था; उनकी लंबी आस अब पूरी हुई।",
+    "en": "The cātaka is believed to drink only raindrops, and to pine for those that fall under the star Svāti. Sītā too had longed for Śrī Rāma alone, and now her long wait is over.",
+    "facts": [
+     {
+      "fact": "The cātaka is said to live on raindrops",
+      "type": "tradition",
+      "source": "Monier-Williams, cātaka",
+      "check": "corrected",
+      "was": "also cited a page that speaks only of the bird's love of rain clouds"
+     },
+     {
+      "fact": "It longs for the rain of Svāti",
+      "type": "scripture",
+      "source": "manas ayodhya.52.do52",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Sītā had set her mind on Śrī Rāma",
+      "type": "scripture",
+      "source": "manas bal.259.cau2-bal.259.cau3",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.263.cau4": [
+   {
+    "key": "chakora"
+   }
+  ],
+  "bal.264.cau4": [
+   {
+    "hi": "सीताजीके हाथ कमल हैं, बाँहें उनकी डंडियाँ और श्रीरामजीका मुख चन्द्रमा। कमल दिनमें खिलता है और चन्द्रमाके सामने मुँद जाता है, इसलिये वह डरता हुआ कहा गया; यह सीताजीका संकोच है।",
+    "en": "Sītā's hands are the lotuses, her arms the stalks and Śrī Rāma's face the moon. A day lotus opens in sunlight and closes before the moon, and so it is called timid; this is Sītā's shyness.",
+    "facts": [
+     {
+      "fact": "Her raised hands are the lotuses with stalks",
+      "type": "commentary",
+      "source": "manas bal.264.cau4 (Gita Press)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The lotus shrinks at night, the moon's time",
+      "type": "scripture",
+      "source": "manas bal.238.cau1; bal.333.cau1",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Sītā is shy and overcome by love",
+      "type": "scripture",
+      "source": "manas bal.264.cau2-bal.264.cau3",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.265.do265": [
+   {
+    "hi": "गौतम ऋषिकी पत्नी अहल्या शापसे पत्थर हो गयी थीं। श्रीरामजीके चरण छूते ही वे अपने रूपमें आयीं और वहाँसे पतिलोक चली गयीं (दोहा २१०–२११)। यही याद करके सीताजी चरण नहीं छूतीं, और श्रीरामजी जानते हैं कि इस झिझकके पीछे उनका प्रेम है।",
+    "en": "Ahalyā, wife of the sage Gautama, had been turned to stone by a curse. At the touch of Śrī Rāma's feet she regained her form and went away to her husband's world (dohās 210 and 211). Remembering this, Sītā does not touch his feet, and Śrī Rāma knows that it is love that holds her back.",
+    "facts": [
+     {
+      "fact": "Ahalyā was a stone under a curse",
+      "type": "scripture",
+      "source": "manas bal.210.do210",
+      "check": "confirmed"
+     },
+     {
+      "fact": "At the touch of his feet she appeared, and then left for her husband's world",
+      "type": "scripture",
+      "source": "manas bal.211.cha1-bal.211.cha4",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Remembering what befell Ahalyā, Sītā does not touch his feet, and he knows her love to be beyond this world",
+      "type": "commentary",
+      "source": "manas bal.265.do265",
+      "check": "corrected",
+      "was": "gave as fact that she fears being taken from these feet, a reason the verse does not state and no commentary opened supports"
+     }
+    ]
+   }
+  ],
+  "bal.266.cau4": [
+   {
+    "hi": "मूलमें “नाक पिनाकहि संग सिधाई” है। नाक यानी इज्जत; नाक कटना इज्जत जाना है। “नाक” और “पिनाक” की तुक मिलाकर राजाओंपर ताना कसा गया है कि धनुषके साथ तुम्हारी नाक भी गयी।",
+    "en": "The verse plays on two words, nāka and pināka. Nāka, the nose, means honour in Hindi, where to lose one's nose is to be disgraced. The taunt is that the kings' nose went along with the bow Pināka.",
+    "facts": [
+     {
+      "fact": "नाक here means honour (प्रतिष्ठा)",
+      "type": "commentary",
+      "source": "manas bal.266.cau4 (Gita Press)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Pināka is the bow of Śiva",
+      "type": "language",
+      "source": "Monier-Williams, pināka",
+      "check": "confirmed"
+     },
+     {
+      "fact": "To have the nose cut is to be disgraced",
+      "type": "language",
+      "source": "https://rekhtadictionary.com/meaning-of-naak-katnaa",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.268.cau1": [
+   {
+    "key": "parashurama"
+   }
+  ],
+  "bal.268.do268": [
+   {
+    "hi": "काव्यमें नौ रस माने गये हैं। शान्त रस तपस्वीका है और वीर रस योद्धाका। परशुरामजीमें दोनों साथ दिखते हैं: जटा, भस्म और माला, और साथमें धनुष, बाण और फरसा।",
+    "en": "Poetry speaks of nine rasas, or moods. The peaceful mood belongs to the ascetic and the heroic to the warrior. In Paraśurāma both are seen together: matted hair, ash and rosary, along with bow, arrows and axe.",
+    "facts": [
+     {
+      "fact": "There are nine rasas",
+      "type": "scripture",
+      "source": "manas bal.37.cau5 (with Gita Press's English footnote, which names the nine)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The heroic and the peaceful are among the nine rasas; the verse gives him a peaceful garb and calls him the heroic rasa in a sage's body",
+      "type": "commentary",
+      "source": "manas bal.37.cau5 (Gita Press, English footnote); bal.268.do268",
+      "check": "corrected",
+      "was": "cited bhagavata-purana 10.43.17, a passage about another scene; the Mānas's own list of the nine is nearer"
+     },
+     {
+      "fact": "His matted hair, ash, rosary, bow, arrows and axe",
+      "type": "scripture",
+      "source": "manas bal.268.cau2-bal.268.cau4",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.269.cau1": [
+   {
+    "hi": "बड़ोंको प्रणाम करते समय अपना और पिताका नाम बताना पुरानी रीति है; श्रीरामजीने भी सतीजीको ऐसे ही प्रणाम किया था (दोहा ५३)। यहाँ राजा डरके मारे यह रीति निभा रहे हैं।",
+    "en": "It was an old courtesy to give one's own name and one's father's when bowing to an elder; Śrī Rāma himself greeted Satī in this way (dohā 53). Here the kings do it out of fear.",
+    "facts": [
+     {
+      "fact": "Śrī Rāma bowed to Satī giving his name with his father's",
+      "type": "scripture",
+      "source": "manas bal.53.cau4",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The kings do so in fear",
+      "type": "scripture",
+      "source": "manas bal.269.cau1",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.271.cau2": [
+   {
+    "key": "sahasrabahu"
+   }
+  ],
+  "bal.271.do271": [
+   {
+    "hi": "तीन असुर भाइयोंके तीन नगर त्रिपुर कहलाते थे; शिवजीने उन्हें भस्म किया, इसलिये वे त्रिपुरारि हैं। वाल्मीकि-रामायणमें परशुरामजी बताते हैं कि यह वही धनुष था, जिससे त्रिपुरका नाश हुआ।",
+    "en": "The three cities of three asura brothers were called Tripura. Śiva destroyed them, and so he is Tripurāri, the foe of Tripura. In the Vālmīki Rāmāyaṇa Paraśurāma says that this was the very bow with which Tripura was destroyed.",
+    "facts": [
+     {
+      "fact": "This bow is the one with which Tripura was destroyed",
+      "type": "scripture",
+      "source": "valmiki-ramayana bala.75.12",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Tripura was three cities of three asura brothers, burned by Śiva",
+      "type": "scripture",
+      "source": "shiva-purana 2.5.1.9; 2.5.1.56-2.5.1.60; 2.5.10.27",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.272.cau4": [
+   {
+    "hi": "परशुरामजीने सहस्रबाहुको मारा, तो उसके पुत्रोंने बदलेमें उनके पिता जमदग्निको मार डाला। क्रोधमें परशुरामजीने इक्कीस बार पृथ्वीको क्षत्रिय राजाओंसे खाली किया और फिर उसे दान कर दिया।",
+    "en": "Paraśurāma killed Sahasrabāhu, and in revenge Sahasrabāhu's sons killed his father, Jamadagni. In his anger Paraśurāma rid the earth of Kṣatriya kings twenty-one times, and then gave it away.",
+    "facts": [
+     {
+      "fact": "Paraśurāma killed Kārtavīrya (Sahasrabāhu), and his sons in anger killed Jamadagni",
+      "type": "scripture",
+      "source": "mahabharata 3.116.24-3.116.29; bhagavata-purana 9.16.10-9.16.12",
+      "check": "corrected",
+      "was": "the note left out why the sons killed Jamadagni"
+     },
+     {
+      "fact": "Paraśurāma rid the earth of Kṣatriyas twenty-one times",
+      "type": "scripture",
+      "source": "mahabharata 3.117.9; bhagavata-purana 1.3.20",
+      "check": "confirmed"
+     },
+     {
+      "fact": "He gave the earth to the Brahmins",
+      "type": "scripture",
+      "source": "mahabharata 7.70.20",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.273.cau2": [
+   {
+    "hi": "कुम्हड़ेका नन्हा कच्चा फल बतिया कहलाता है। लोकमें माना जाता है कि उसे तर्जनी (अँगूठेके पासकी) उँगली दिखा दो तो वह मुरझा जाता है। लक्ष्मणजीका ताना है कि हम फरसा देखकर डरनेवाले नहीं।",
+    "en": "The tiny unripe fruit of the gourd is called batiyā. By a folk belief it withers if a forefinger is pointed at it. Lakṣmaṇa's taunt is that they are not the kind to be frightened by the sight of an axe.",
+    "facts": [
+     {
+      "fact": "Batiyā is the small unripe fruit of the gourd, said to die at a pointed forefinger",
+      "type": "commentary",
+      "source": "manas bal.273.cau2 (Gita Press)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "It is said to wither when a forefinger is pointed at it",
+      "type": "tradition",
+      "source": "https://www.sarthaks.com/3208688/",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.275.cau3": [
+   {
+    "key": "parashurama"
+   }
+  ],
+  "bal.275.do275": [
+   {
+    "hi": "कहावत है कि सावनमें अंधे हुएको सब हरा ही सूझता है। परशुरामजी भी हर क्षत्रियको हारनेवाला ही समझते हैं। आगे “खाँड़” में श्लेष है: खाँड़ा (तलवार) और खाँड़ (शक्कर)। ये राजकुमार लोहेकी तलवार हैं, मुँहमें घुल जानेवाली शक्कर नहीं।",
+    "en": "A proverb says that a man who went blind in the rainy month of Sāvan sees only green. So Paraśurāma takes every Kṣatriya for one he can beat. Then comes a pun: khāṇḍa is both a sword and sugar. These princes are an iron blade, not sugar that melts in the mouth.",
+    "facts": [
+     {
+      "fact": "The proverb of the man blinded in Sāvan who sees only green",
+      "type": "tradition",
+      "source": "manas bal.275.do275 (Gita Press, English footnote); https://rekhtadictionary.com/meaning-of-saavan-ke-andhe-ko-har-taraf-sabza-nazar-aataa-hai",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Always victorious, he takes the brothers for ordinary Kṣatriyas; the pun on khāṇḍa, sword and sugar that melts in the mouth",
+      "type": "commentary",
+      "source": "manas bal.275.do275 (Gita Press)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.276.cau1": [
+   {
+    "hi": "यह ताना है। पिताकी आज्ञासे परशुरामजीने अपनी माताका सिर काट दिया था (पिताके वरदानसे वे फिर जी उठीं), और पिताकी हत्याका बदला क्षत्रियोंको मारकर लिया। अब वे गुरु शिवजीका ऋण लक्ष्मणजीको मारकर चुकाना चाहते हैं।",
+    "en": "This is a taunt. At his father's command Paraśurāma had cut off his mother's head (she lived again by his father's boon), and he avenged his father's murder by killing the Kṣatriyas. Now he wants to pay his debt to his guru, Śiva, by killing Lakṣmaṇa.",
+    "facts": [
+     {
+      "fact": "At Jamadagni's command Paraśurāma beheaded his mother, and she was restored by a boon",
+      "type": "scripture",
+      "source": "mahabharata 3.116.14-3.116.18; bhagavata-purana 9.16.5-9.16.8",
+      "check": "confirmed"
+     },
+     {
+      "fact": "He killed the Kṣatriyas to avenge his father and be free of that debt",
+      "type": "scripture",
+      "source": "mahabharata 3.117.6-3.117.9; valmiki-ramayana bala.76.2",
+      "check": "confirmed"
+     },
+     {
+      "fact": "He wishes to clear his debt to his guru by killing Lakṣmaṇa",
+      "type": "scripture",
+      "source": "manas bal.275.cau4",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śiva is his guru",
+      "type": "scripture",
+      "source": "mahabharata 7.132.1",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.281.cau3": [
+   {
+    "hi": "राहु पूर्णिमाके पूरे चन्द्रमाको ही ग्रसता है; इसीको चन्द्रग्रहण मानते हैं। दूजके टेढ़े चाँदपर ग्रहण नहीं लगता। श्रीरामजी सोच रहे हैं कि टेढ़े लक्ष्मणजी बच जाते हैं और सीधे होनेसे क्रोध उनपर आता है।",
+    "en": "Rāhu seizes only the full moon, and this is held to be the lunar eclipse. The crooked crescent is never eclipsed. Śrī Rāma reflects that crooked Lakṣmaṇa escapes, while the anger falls on him because he is straight.",
+    "facts": [
+     {
+      "fact": "Rāhu attacks the moon on the full-moon day",
+      "type": "scripture",
+      "source": "bhagavata-purana 8.9.26",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The fault is Lakṣmaṇa's and the anger falls on Śrī Rāma for his straightness",
+      "type": "scripture",
+      "source": "manas bal.281.cau3",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Rāhu is held to seize the moon and so cause the eclipse",
+      "type": "language",
+      "source": "Monier-Williams, rāhu",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.282.cau4": [
+   {
+    "hi": "“गुण” के दो अर्थ हैं: धनुषकी डोरी और सद्गुण। श्रीरामजीके पास एक डोरी है; ब्राह्मणके नौ गुण गीतामें गिनाये गये हैं: शम, दम, तप, शौच, क्षमा, सरलता, ज्ञान, विज्ञान और आस्तिकता। कुछ लोग इसमें जनेऊके नौ धागे भी देखते हैं।",
+    "en": "Guṇa means both a bowstring and a virtue. Śrī Rāma has one string; a Brahmin has the nine virtues listed in the Gītā: calm, self-restraint, austerity, purity, forbearance, uprightness, knowledge, realised knowledge and faith. Some also see here the nine threads of the sacred thread.",
+    "facts": [
+     {
+      "fact": "guṇa means a bowstring, a thread and a quality",
+      "type": "language",
+      "source": "Monier-Williams, guṇa",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The nine qualities of a Brahmin",
+      "type": "scripture",
+      "source": "bhagavad-gita 18.42",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The verse's nine guṇas are these nine",
+      "type": "commentary",
+      "source": "manas bal.282.cau4 (Gita Press)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The sacred thread has nine strands, which some link with these nine virtues",
+      "type": "tradition",
+      "source": "https://www.outlookindia.com/national/to-unknot-the-yajnopaveeta-news-299612",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.284.cau4": [
+   {
+    "hi": "वाल्मीकि-रामायणके अनुसार विश्वकर्माने दो दिव्य धनुष बनाये थे: एक शिवजीको मिला, जो अभी टूटा, और दूसरा विष्णुजीको, जो परशुरामजीके पूर्वजोंसे उनतक पहुँचा। वहाँ श्रीरामजी जब यह दूसरा धनुष चढ़ा देते हैं, तब परशुरामजी जान जाते हैं कि ये स्वयं विष्णु हैं।",
+    "en": "In the Vālmīki Rāmāyaṇa Viśvakarmā made two divine bows. One went to Śiva, the bow just broken; the other to Viṣṇu, and it came down to Paraśurāma through his forefathers. There, when Śrī Rāma strings this second bow, Paraśurāma knows that he is Viṣṇu himself.",
+    "facts": [
+     {
+      "fact": "Viśvakarmā made two bows, one given to Śiva and one to Viṣṇu",
+      "type": "scripture",
+      "source": "valmiki-ramayana bala.75.11-bala.75.13",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Viṣṇu's bow came to Paraśurāma through his father and grandfather",
+      "type": "scripture",
+      "source": "valmiki-ramayana bala.75.24-bala.75.28",
+      "check": "confirmed"
+     },
+     {
+      "fact": "By the stringing of Viṣṇu's bow Paraśurāma knew Śrī Rāma to be Viṣṇu",
+      "type": "scripture",
+      "source": "valmiki-ramayana bala.76.17 (English 76.17-18)",
+      "check": "corrected",
+      "was": "added that the bow went \"as if it knew its master\", which neither text says"
+     }
+    ]
+   }
+  ],
+  "bal.286.cau2": [
+   {
+    "key": "chakora"
+   }
+  ],
+  "bal.288.cau4": [
+   {
+    "key": "gajamukta-chauk"
+   }
+  ],
+  "bal.289.cau4": [
+   {
+    "key": "fourteen-worlds"
+   },
+   {
+    "key": "tirhut"
+   }
+  ],
+  "bal.289.do289": [
+   {
+    "hi": "सुन्दर स्त्रीके वेशमें बसनेवाली लक्ष्मीजी सीताजी ही हैं। इसीलिये हजार मुखवाले शेषजी और वाणीकी देवी सरस्वती भी इस नगरकी शोभा कहनेमें सकुचाते हैं।",
+    "en": "The Lakṣmī who lives there in the form of a beautiful woman is Sītā herself. That is why even Śeṣa with his thousand mouths, and Sarasvatī, the goddess of speech, shrink from describing the city.",
+    "facts": [
+     {
+      "fact": "Sītā is the primal power from whom countless Lakṣmīs arise, and she came down as Sītā",
+      "type": "scripture",
+      "source": "manas bal.148.cau2; bal.152.cau2",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śeṣa has a thousand mouths",
+      "type": "scripture",
+      "source": "bhagavata-purana 2.7.41",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Sarasvatī is the goddess of speech",
+      "type": "language",
+      "source": "Apte, sarasvatī",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.292.cau4": [
+   {
+    "hi": "बाणासुर राजा बलिका पुत्र था; उसके हजार भुजाएँ थीं। कैलास उठानेवाला रावण है: उसने पर्वतके नीचे भुजाएँ लगाकर उसे हिला दिया था, तब शिवजीने अँगूठेसे पर्वतको दबाया और उसकी भुजाएँ नीचे पिस गयीं। इतने बली भी जिस धनुषसे हारे, उसे श्रीरामजीने तोड़ा।",
+    "en": "Bāṇāsura was a son of King Bali and had a thousand arms. The one who lifted Kailāsa is Rāvaṇa: he thrust his arms under the mountain and shook it, and Śiva pressed it down with his toe and crushed his arms. The bow that defeated even these two, Śrī Rāma broke.",
+    "facts": [
+     {
+      "fact": "Bāṇāsura was Bali's son, with a thousand arms",
+      "type": "scripture",
+      "source": "bhagavata-purana 10.62.2-10.62.4",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Rāvaṇa shook Kailāsa, and Śiva pressed it down with his toe and crushed his arms",
+      "type": "scripture",
+      "source": "valmiki-ramayana uttara.16.25-uttara.16.29",
+      "check": "corrected",
+      "was": "said Śiva broke his pride; the passage says his arms were crushed"
+     },
+     {
+      "fact": "Both turned away from the bow",
+      "type": "scripture",
+      "source": "manas bal.250.cau1; bal.292.cau4",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.293.cau4": [
+   {
+    "hi": "पुरानी रीति है कि कन्याके पक्षके लोग, सेवक भी, वरके घरसे कुछ नहीं लेते, क्योंकि कन्या दानमें दी जाती है। दूत जनकजीके सेवक हैं, इसलिये दशरथजीकी न्योछावर लेना उन्हें अधर्म लगा।",
+    "en": "By old custom the bride's side, even its servants, take nothing from the bridegroom's house, because the bride is given as a gift. The messengers are Janaka's servants, and so to accept Daśaratha's gifts seemed to them against dharma.",
+    "facts": [
+     {
+      "fact": "The bride's people, even servants, accept nothing from the bridegroom's house, since the girl is a sacred gift; the messengers refuse in that feeling",
+      "type": "commentary",
+      "source": "manas bal.293.cau4 (Gita Press, English footnote)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.296.cau2": [
+   {
+    "key": "fourteen-worlds"
+   }
+  ],
+  "bal.299.cau3": [
+   {
+    "hi": "श्यामकर्ण यानी वह घोड़ा जिसके केवल कान काले हों। ऐसे घोड़े बहुत दुर्लभ और अश्वमेध-यज्ञके योग्य माने जाते थे। महाभारतमें ऐसे एक हजार घोड़े राजा गाधिने अपनी पुत्रीके विवाहमें शुल्करूपसे माँगे थे; यहाँ वे अनगिनत हैं।",
+    "en": "A śyāmakarṇa is a horse that is dark only in its ears. Such horses were very rare and held fit for the horse sacrifice. In the Mahābhārata King Gādhi asked a thousand of them as the bride-price for his daughter; here they are beyond counting.",
+    "facts": [
+     {
+      "fact": "śyāmakarṇa: black-eared; a horse suitable for a horse sacrifice",
+      "type": "language",
+      "source": "Monier-Williams, śyāmakarṇa",
+      "check": "confirmed"
+     },
+     {
+      "fact": "A śyāmakarṇa horse was let loose for the aśvamedha",
+      "type": "scripture",
+      "source": "mahabharata 3.129.17",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Ṛcīka gave Gādhi a thousand pale horses with dark ears as the price for his daughter",
+      "type": "scripture",
+      "source": "mahabharata 3.115.23-3.115.29",
+      "check": "confirmed"
+     },
+     {
+      "fact": "They were so rare that Ṛcīka had to ask the god Varuṇa for them",
+      "type": "scripture",
+      "source": "mahabharata 3.115.27",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.303.cau1": [
+   {
+    "key": "journey-omens"
+   }
+  ],
+  "bal.303.cau2": [
+   {
+    "key": "journey-omens"
+   }
+  ],
+  "bal.303.cau3": [
+   {
+    "key": "journey-omens"
+   }
+  ],
+  "bal.303.cau4": [
+   {
+    "key": "journey-omens"
+   },
+   {
+    "hi": "क्षेमकरी सफेद सिरवाली चील है। उसके नामका अर्थ ही है “क्षेम (कुशल) करनेवाली”, इसलिये कहा गया कि वह क्षेमकी बात कह रही है।",
+    "en": "The kṣemakarī is a kite with a white head. Its very name means one who brings kṣema, well-being, and so the verse says that it foretells well-being.",
+    "facts": [
+     {
+      "fact": "The kṣemakarī is the white-headed kite, and it tells of kṣema, well-being",
+      "type": "commentary",
+      "source": "manas bal.303.cau4 (Gita Press)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "kṣemaṃkarī is formed of kṣema, well-being, and kara, making",
+      "type": "language",
+      "source": "Monier-Williams, kṣema; kṣemaṃkara",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.304.cau1": [
+   {
+    "hi": "“सगुन” शब्दमें श्लेष है: शकुन भी और सगुण भी। निर्गुण ब्रह्म वह है जिसमें न गुण हैं, न रूप; वही भक्तोंके प्रेमसे रूप लेकर सगुण होता है। जिसके घर सगुण ब्रह्म ही पुत्र हैं, उसे अच्छे सगुन तो मिलेंगे ही।",
+    "en": "The word saguna is a pun: it means both an omen and saguṇa, having attributes. Brahman without attributes or form (nirguṇa) takes form out of love for the devotee and is then called saguṇa. To one whose own son is the saguṇa Brahman, good omens are bound to come.",
+    "facts": [
+     {
+      "fact": "The line uses सगुन twice, for omens and for Brahman with attributes",
+      "type": "language",
+      "source": "manas bal.304.cau1; Monier-Williams, saguṇa",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The attributeless becomes saguṇa through the devotee's love",
+      "type": "scripture",
+      "source": "manas bal.116.cau1",
+      "check": "corrected",
+      "was": "called nirguṇa only \"without form\"; the verse says without attributes and without form"
+     }
+    ]
+   }
+  ],
+  "bal.306.cau4": [
+   {
+    "key": "eight-siddhis"
+   }
+  ],
+  "bal.309.cau1": [
+   {
+    "key": "four-fruits"
+   }
+  ],
+  "bal.311.cha1": [
+   {
+    "hi": "आँचल पसारकर माँगना बहुत दीन होकर माँगनेका ढंग है। स्त्रियाँ आँचल ऐसे फैलाती हैं, मानो भीख माँग रही हों।",
+    "en": "To hold out the hem of one's garment is a way of asking in great humility. Women spread it out as if they were begging for alms.",
+    "facts": [
+     {
+      "fact": "आँचल पसारना means to ask for something humbly",
+      "type": "language",
+      "source": "https://bharatdiscovery.org/india/आँचल_पसारना",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The women spread the hem as a beggar does asking for alms",
+      "type": "commentary",
+      "source": "manas bal.311.cha1 (Gita Press, English)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.312.cau3": [
+   {
+    "hi": "परम्परामें यह अगहन (मार्गशीर्ष) के शुक्ल पक्षकी पञ्चमी मानी जाती है। वह दिन आज भी विवाह-पञ्चमीके नामसे श्रीसीतारामजीके विवाहका उत्सव है।",
+    "en": "By tradition this was the fifth day of the bright half of Agahan (Mārgaśīrṣa). That day is still kept as Vivāha Pañcamī, the festival of the wedding of Sītā and Śrī Rāma.",
+    "facts": [
+     {
+      "fact": "Vivāha Pañcamī, the fifth of the bright half of Mārgaśīrṣa, marks the wedding of Śrī Rāma and Sītā",
+      "type": "tradition",
+      "source": "https://www.bhaktibharat.com/amp/festival/vivah-panchami",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.312.do312": [
+   {
+    "hi": "गोधूलि सूर्यास्तका समय है, जब चरकर घर लौटती गायोंके खुरोंसे धूल उड़ती है। विवाहके लिये यह समय शुभ माना जाता है।",
+    "en": "Godhūli is the time of sunset, when the hooves of the cows coming home from grazing raise the dust. It is held to be an auspicious time for a wedding.",
+    "facts": [
+     {
+      "fact": "Godhūli is sunset, when returning cows raise dust, and is used as an auspicious time for marriage",
+      "type": "tradition",
+      "source": "https://hindupedia.com/en/Godhuli (for a wedding when no better time is at hand); manas bal.312.do312 (root of every blessing)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.315.cau1": [
+   {
+    "key": "four-fruits"
+   }
+  ],
+  "bal.315.cau3": [
+   {
+    "hi": "मोक्ष चार प्रकारका कहा जाता है: भगवान्‌के लोकमें रहना (सालोक्य), उनके पास रहना (सामीप्य), उनके जैसा रूप पाना (सारूप्य) और उनमें मिल जाना (सायुज्य)। चार पुत्रोंको इन्हीं चारका रूप कहा गया है।",
+    "en": "Liberation is said to be of four kinds: living in the Lord's world (sālokya), being near him (sāmīpya), having a form like his (sārūpya) and merging in him (sāyujya). The four sons are likened to these four.",
+    "facts": [
+     {
+      "fact": "The four liberations meant here",
+      "type": "commentary",
+      "source": "manas bal.315.cau3 (Gita Press)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Sālokya, sāmīpya, sārūpya and sāyujya are among the liberations (with sārṣṭi, five)",
+      "type": "scripture",
+      "source": "bhagavata-purana 3.29.13",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.316.do316": [
+   {
+    "hi": "यहाँ मोर घोड़ा है और बादल उसपर बैठे साँवले श्रीरामजी। उनके गहने तारे हैं और चमकता वस्त्र बिजली। मोर बादल देखकर नाचता है; वैसे ही घोड़ा अपने सवारकी इच्छामें मन लगाये नाचता चल रहा है।",
+    "en": "Here the peacock is the horse, and the cloud is dark Śrī Rāma upon it. His ornaments are the stars and his bright garments the lightning. A peacock dances at the sight of a cloud; so the horse goes dancing, its mind lost in its rider's will.",
+    "facts": [
+     {
+      "fact": "His limbs are dark, his garments put lightning to shame, and he wears many ornaments",
+      "type": "scripture",
+      "source": "manas bal.316.cau1",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Peacocks dance at the sight of clouds",
+      "type": "scripture",
+      "source": "manas kishkindha.13.do13",
+      "check": "corrected",
+      "was": "the source spoke of hearing the clouds; the note speaks of seeing them"
+     },
+     {
+      "fact": "The horse is the peacock, its mind absorbed in the Lord's will",
+      "type": "scripture",
+      "source": "manas bal.316.do316",
+      "check": "corrected",
+      "was": "said the horse danced for joy in its rider; the verse says its mind is absorbed in the Lord's will"
+     }
+    ]
+   }
+  ],
+  "bal.317.cau1": [
+   {
+    "hi": "शिवजीके पाँच मुख हैं और हर मुखमें तीन नेत्र, इसलिये पंद्रह। जितने अधिक नेत्र, श्रीरामजीके दर्शनका उतना ही अधिक सुख।",
+    "en": "Śiva has five faces with three eyes in each, and so fifteen. The more eyes one has, the greater the joy of seeing Śrī Rāma.",
+    "facts": [
+     {
+      "fact": "Śiva has five faces, with three eyes in each",
+      "type": "scripture",
+      "source": "shiva-purana 2.1.9.2; 6.12.16 (fifteen eyes)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The gods count their eyes as gain in seeing Śrī Rāma",
+      "type": "scripture",
+      "source": "manas bal.317.cau1-bal.317.cau3",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.317.cau2": [
+   {
+    "hi": "ब्रह्माजीके चार मुख हैं, इसलिये आठ ही नेत्र। शिवजीके पंद्रह नेत्रोंके सामने उन्हें अपने नेत्र कम लगे।",
+    "en": "Brahmā has four faces, and so only eight eyes. Beside Śiva's fifteen, his own seemed to him too few.",
+    "facts": [
+     {
+      "fact": "Brahmā has four faces",
+      "type": "scripture",
+      "source": "bhagavata-purana 3.8.16",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śiva has fifteen eyes",
+      "type": "scripture",
+      "source": "manas bal.317.cau1",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.317.cau3": [
+   {
+    "hi": "कार्तिकेयजीके छः मुख हैं, इसलिये बारह नेत्र। इन्द्रने छलसे अहल्याके पास जाकर पाप किया था; गौतमजीके शापसे उनके शरीरपर हजार चिह्न बन गये, जो पुराणोंके अनुसार बादमें नेत्र हो गये। वही हजार नेत्र आज श्रीरामजीके दर्शनमें काम आये, इसलिये शाप भी वरदान लगा।",
+    "en": "Kārttikeya has six faces, and so twelve eyes. Indra had sinned by going to Ahalyā in disguise; by Gautama's curse a thousand marks appeared on his body, which in the Purāṇas later became eyes. Today those thousand eyes let him see Śrī Rāma, and so the curse seems a blessing.",
+    "facts": [
+     {
+      "fact": "Kārttikeya has six faces",
+      "type": "scripture",
+      "source": "manas bal.103.cau4",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Indra went to Ahalyā in Gautama's form",
+      "type": "scripture",
+      "source": "valmiki-ramayana bala.48.17-bala.48.19",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Gautama put a thousand marks on Indra's body",
+      "type": "scripture",
+      "source": "mahabharata 13.41.21; Padma Purāṇa, Sṛṣṭi-khaṇḍa 54, https://de.wisdomlib.org/hinduism/book/the-padma-purana/d/doc364177.html",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The marks became a thousand eyes",
+      "type": "scripture",
+      "source": "Padma Purāṇa, Sṛṣṭi-khaṇḍa 54, https://de.wisdomlib.org/hinduism/book/the-padma-purana/d/doc364177.html",
+      "check": "corrected",
+      "was": "rested on a Wikipedia article; now on the Purāṇa itself"
+     },
+     {
+      "fact": "Indra looks at Śrī Rāma with his thousand eyes",
+      "type": "commentary",
+      "source": "manas bal.317.cau3 (Gita Press)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.317.cha1": [
+   {
+    "key": "parichhan"
+   }
+  ],
+  "bal.318.do318": [
+   {
+    "key": "shesha-mouths"
+   }
+  ],
+  "bal.319.cau2": [
+   {
+    "hi": "पंचशब्द यानी पाँच तरहकी मंगल-ध्वनियाँ: तारवाले बाजे, हाथकी ताल, झाँझ, नगारा और तुरही।",
+    "en": "The five kinds of music are five auspicious sounds: stringed instruments, the clapping of hands, cymbals, the kettledrum and the trumpet.",
+    "facts": [
+     {
+      "fact": "The five sounds: strings, tāla (clapping of hands), cymbals, kettledrum and trumpet",
+      "type": "commentary",
+      "source": "manas bal.319.cau2 (Gita Press, Hindi meaning and English footnote)",
+      "check": "corrected",
+      "was": "took tāla as a second kind of cymbal; Gita Press explains it as the clapping of hands"
+     }
+    ]
+   }
+  ],
+  "bal.319.do319": [
+   {
+    "key": "nichhavar"
+   }
+  ],
+  "bal.321.do321": [
+   {
+    "key": "chakora"
+   }
+  ]
+ },
+ "dropped": {},
+ "meaning_fixes": [
+  {
+   "id": "bal.321.do321",
+   "lang": "en",
+   "line": 0,
+   "now": "On the beauty of the moon of Śrī Rāmacandra's face the eyes of all, lovely chakora birds,",
+   "new": "On the beauty of the moon of Śrī Rāmacandra's face the eyes of all, lovely cakora birds,",
+   "why": "The bird is spelled cakora (IAST) in every other verse of the Mānas.",
+   "check": "confirmed"
+  }
+ ],
+ "new_shared": {},
+ "checked": true,
+ "applied": true
+}

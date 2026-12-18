@@ -1,4 +1,4 @@
-<!-- The second step for each batch of the footnotes of Sri Guru Granth Sahib (docs/HOW-TO.md, "Write the footnotes of the Granth"). Paths are relative to the repository root. -->
+<!-- The second step for each batch of the footnotes of Sri Guru Granth Sahib (docs/HOW-TO.md, "Write footnotes or a commentary"). Paths are relative to the repository root. -->
 # Brief for checking the footnotes of a batch of Sri Guru Granth Sahib
 
 You did not write these footnotes. You open the sources and find what is wrong. Read `docs/PLAYBOOK.md` §4, "A context footnote", and `tools/meanings/briefs/footnote-writer.md` (the rules, where the sources are, the form of the file), then the batch, `tools/works/guru-granth-sahib/footnotes/NN.json`.

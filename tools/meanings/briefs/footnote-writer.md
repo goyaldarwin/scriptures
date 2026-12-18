@@ -1,4 +1,4 @@
-<!-- The first step for each batch of the footnotes of Sri Guru Granth Sahib (docs/HOW-TO.md, "Write the footnotes of the Granth"). Paths are relative to the repository root. -->
+<!-- The first step for each batch of the footnotes of Sri Guru Granth Sahib (docs/HOW-TO.md, "Write footnotes or a commentary"). Paths are relative to the repository root. -->
 # Brief for writing the footnotes of a batch of Sri Guru Granth Sahib
 
 The owner, Darwin Goyal: a scripture refers to stories and ideas it assumes we know, but we don't. A footnote gives that missing context, **only where the meaning is not clear without it**. Most shabads need none. Accuracy comes before everything. He is a Punjabi speaker from Punjab and found bookish Punjabi hard: the Punjabi must be the everyday language people speak.

@@ -30,6 +30,7 @@ PARVAS = ['आदिपर्व', 'सभापर्व', 'वनपर्व'
 END = re.compile(r'\s*॥\s*([०-९]+½?)\s*॥\s*$')
 MARK = re.compile(r'॥\s*([^॥]*?)\s*॥\s*$')
 COR = json.load(open(os.path.join(HERE, 'corrections.json'), encoding='utf-8')) if os.path.exists(os.path.join(HERE, 'corrections.json')) else {}
+TITLES_EN = dict(l.rstrip('\n').split('\t') for l in open(os.path.join(HERE, 'titles_en.tsv'), encoding='utf-8') if l.strip())
 UPA_EN = dict(l.rstrip('\n').split('\t') for l in open(os.path.join(HERE, 'upaparva_en.tsv'), encoding='utf-8') if l.strip())
 
 V = '\u093e-\u094c\u0962\u0963'
@@ -183,6 +184,7 @@ def main(out):
                     if A.get('sub'): title = f'({A["sub"]}) {title}'
                     en = UPA_EN[A['upaparva'] or P['name']]
                     en = f'{en} · Adhyay {ai + 1}' if not ex else {'mahima': 'The merit of hearing', 'vidhi': 'How to hear the Mahabharat', 'mahatmya': 'The glory of the Mahabharat'}[ex]
+                    en = TITLES_EN.get(sec, en)
                     topics.append(dict(id=it['id'], hi=re.sub(r'\s+', ' ', title).strip(), en=en))
             if pend:   # a paragraph that runs on, with no paragraph after it in the adhyāya: under the verses before it
                 report.append(f'- {sec}: a Hindi paragraph runs on to the end: {pend["t"][-60:]}'); place(dict(t='', notes=[]))

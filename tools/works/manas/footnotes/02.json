@@ -1,0 +1,925 @@
+{
+ "notes": {
+  "bal.51.cha1": [
+   {
+    "key": "neti-neti"
+   }
+  ],
+  "bal.52.cau3": [
+   {
+    "key": "daksha"
+   }
+  ],
+  "bal.53.do53": [
+   {
+    "hi": "सतीजी सीताजीका रूप बनाकर आयी थीं, पर श्रीरामजीने उन्हें प्रणाम किया और पूछा कि शिवजी कहाँ हैं। बिना कुछ कहे ही उन्होंने बता दिया कि वे उन्हें पहचान गये हैं। यही उनकी बातका छिपा हुआ अर्थ था।",
+    "en": "Satī had come in the form of Sītā, yet Śrī Rāma bowed to her and asked where Śiva was. Without saying it, he let her know that he had recognised her. That was the hidden sense of his words.",
+    "facts": [
+     {
+      "fact": "Satī takes Sītā's form; Śrī Rāma bows and asks where Śiva is",
+      "type": "scripture",
+      "source": "manas bal.52.do52, bal.53.cau4",
+      "check": "confirmed"
+     },
+     {
+      "fact": "In the Śiva Purāṇa too he knows her at once, bows and asks after Śiva",
+      "type": "scripture",
+      "source": "shiva-purana 2.2.24.48-2.2.24.49",
+      "check": "corrected",
+      "was": "the source stopped at 2.2.24.48; the question about Śiva is in 2.2.24.49"
+     }
+    ]
+   }
+  ],
+  "bal.55.cau2": [
+   {
+    "hi": "मानसके अनुसार ब्रह्माण्ड अनगिनत हैं, और हरएकके अपने ब्रह्मा, विष्णु, शिव और देवता हैं। वे सब अलग-अलग दिखते हैं, पर श्रीरामजी हर जगह एक ही हैं। सतीजीके संदेहका यही उत्तर है: जिन्हें वे राजकुमार समझ रही थीं, वे सबके स्वामी हैं।",
+    "en": "In the Mānas the universes are countless, each with its own Brahmā, Viṣṇu, Śiva and gods. These all differ, but Śrī Rāma is the same everywhere. This answers Satī's doubt: the one she took for a mere prince is the Lord of them all.",
+    "facts": [
+     {
+      "fact": "Each world has its own Brahmā, Viṣṇu and Śiva, but Śrī Rāma is nowhere different",
+      "type": "scripture",
+      "source": "manas uttar.81.cau1-uttar.81.do81क",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Many Śivas, Brahmās and Viṣṇus arise from a part of him",
+      "type": "scripture",
+      "source": "manas bal.144.cau3",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Satī had doubted that a king's son could be Brahman",
+      "type": "scripture",
+      "source": "manas bal.50.cau4-bal.50.do50",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.56.cau4": [
+   {
+    "hi": "श्रीरामजी शिवजीके इष्टदेव हैं, इसलिये सीताजी उनके लिये माता हैं। सतीजीने उन्हीं माताका रूप धारण कर लिया था। इसके बाद उन्हें पत्नी मानना शिवजीको अपनी भक्तिके विरुद्ध लगा।",
+    "en": "Śrī Rāma is Śiva's chosen deity, and so Sītā is a mother to him. Satī had put on that mother's form. After this, to treat her as his wife seemed to Śiva to go against his devotion.",
+    "facts": [
+     {
+      "fact": "Śrī Rāma is Śiva's chosen deity",
+      "type": "scripture",
+      "source": "manas bal.51.cau4",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Sītā is the mother of the world",
+      "type": "scripture",
+      "source": "manas bal.246.cau1",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śiva gives Satī up because she took Sītā's form",
+      "type": "scripture",
+      "source": "manas bal.56.cau4-bal.57.cau1, bal.98.cha1",
+      "check": "corrected",
+      "was": "only bal.98.cha1 was cited; his own reason is in bal.56.cau4"
+     }
+    ]
+   }
+  ],
+  "bal.57.cau4": [
+   {
+    "key": "tripura"
+   }
+  ],
+  "bal.57.so57ख": [
+   {
+    "hi": "दूध अपनेमें मिले पानीको भी अपना मोल दे देता है; सच्चा प्रेम भी दूसरेको ऐसे ही अपना लेता है। खटाई पड़ते ही दूध फट जाता है और पानी अलग हो जाता है। सतीजीका एक झूठ वही खटाई बना।",
+    "en": "Milk lends its own worth even to the water mixed in it, and true love takes the other in just so. But once something sour falls in, milk curdles and the water separates. Satī's one untruth was that sourness.",
+    "facts": [
+     {
+      "fact": "Water mixed with milk sells at the price of milk; sourness curdles it and the water separates",
+      "type": "commentary",
+      "source": "manas bal.57.so57ख (Gita Press meaning)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Satī hid the truth from Śiva",
+      "type": "scripture",
+      "source": "manas bal.56.cau1-bal.56.cau3",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.60.cau2": [
+   {
+    "hi": "रिवाजके अनुसार पत्नी पतिकी बायीं ओर बैठती है, पर यहाँ शिवजी सतीजीको सामने आसन देते हैं। वे मनमें व्रत ले चुके हैं कि सतीके इस शरीरमें उनसे मिलन नहीं होगा (दोहा ५७)। पार्वतीके रूपमें लौटनेपर वे उन्हें बायीं ओर बैठाते हैं (दोहा १०७)।",
+    "en": "By custom a wife sits at her husband's left, but here Śiva gives Satī a seat facing him. He has already vowed in his heart that there shall be no union with her while she is in this body (dohā 57). When she returns as Pārvatī, he seats her at his left (dohā 107).",
+    "facts": [
+     {
+      "fact": "A married woman's place is at her husband's left side",
+      "type": "tradition",
+      "source": "https://sanskrit.org/the-north-indian-wedding/",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śiva vowed that there would be no union with Satī in this body",
+      "type": "scripture",
+      "source": "manas bal.57.cau1",
+      "check": "corrected",
+      "was": "the note said the vow was the reason for the seat; no source opened says so, so the two are now only set side by side"
+     },
+     {
+      "fact": "He seats Pārvatī at his left",
+      "type": "scripture",
+      "source": "manas bal.107.cau2",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Here he gives Satī a seat facing him",
+      "type": "scripture",
+      "source": "manas bal.60.cau2",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.60.cau3": [
+   {
+    "key": "daksha"
+   }
+  ],
+  "bal.61.cau1": [
+   {
+    "hi": "ब्रह्माजी और विष्णुजी क्यों नहीं गये? भागवतपुराणके अनुसार वे पहलेसे जानते थे कि इस यज्ञमें क्या होनेवाला है।",
+    "en": "Why did Brahmā and Viṣṇu not go? The Bhāgavata Purāṇa says that they knew beforehand what would happen at this sacrifice.",
+    "facts": [
+     {
+      "fact": "Brahmā and Nārāyaṇa had foreseen what would happen and did not go to Dakṣa's sacrifice",
+      "type": "scripture",
+      "source": "bhagavata-purana 4.6.3",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.62.cau2": [
+   {
+    "hi": "भागवतपुराणमें यह कथा है। दक्ष सभामें आये तो सब खड़े हो गये, पर ब्रह्माजी और शिवजी बैठे रहे। दक्षने माना कि दामादने उनका आदर नहीं किया। उन्होंने सबके सामने शिवजीकी निन्दा की और शाप दिया कि उन्हें यज्ञमें भाग न मिले।",
+    "en": "The Bhāgavata Purāṇa tells the story. When Dakṣa entered the assembly all stood up but Brahmā and Śiva. Dakṣa felt that his son-in-law had shown him no respect. He reviled Śiva before everyone and cursed him to have no share in sacrifices.",
+    "facts": [
+     {
+      "fact": "All rose for Dakṣa except Brahmā and Śiva; Dakṣa took offence, reviled Śiva and cursed him to receive no share in sacrifices",
+      "type": "scripture",
+      "source": "bhagavata-purana 4.2.4-4.2.18",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.63.cau2": [
+   {
+    "hi": "यज्ञमें हर देवताके नामसे आहुति दी जाती है; वही उसका भाग है। सब देवताओंका भाग रखकर केवल शिवजीका न रखना सबके सामने उनका अपमान था।",
+    "en": "In a sacrifice an offering is made in each god's name, and that is his share. To set out shares for all the gods and none for Śiva was to insult him before everyone.",
+    "facts": [
+     {
+      "fact": "At Dakṣa's sacrifice no share was set apart for Rudra, and Satī saw it as an insult to him",
+      "type": "scripture",
+      "source": "bhagavata-purana 4.4.9",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The gods receive their shares in the offerings; Dakṣa had cursed Śiva to have none",
+      "type": "scripture",
+      "source": "bhagavata-purana 4.2.18",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.64.cau4": [
+   {
+    "hi": "योगकी अग्नि बाहरसे जलायी हुई आग नहीं है। भागवतपुराणके अनुसार सतीजी आँखें बंद करके योगमें बैठीं और शिवजीके चरणोंके ध्यानमें डूब गयीं। तब समाधिसे उठी अग्निसे उनका शरीर जल उठा।",
+    "en": "The fire of yoga is not a fire lit from outside. In the Bhāgavata Purāṇa Satī sat in yoga with her eyes closed, absorbed in the thought of Śiva's feet, and her body blazed up with the fire born of that absorption.",
+    "facts": [
+     {
+      "fact": "Satī sat in yoga, meditated on Śiva's feet, and her body blazed with fire produced by samādhi",
+      "type": "scripture",
+      "source": "bhagavata-purana 4.4.24-4.4.27",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.64.do64": [
+   {
+    "hi": "भृगु इस यज्ञके पुरोहितोंमें थे। भागवतपुराणके अनुसार उन्होंने मन्त्र पढ़कर आहुति डाली, तो अग्निकुण्डसे हजारों ऋभु देवता निकल आये और उन्होंने शिवजीके गणोंको भगा दिया।",
+    "en": "Bhṛgu was one of the priests of this sacrifice. In the Bhāgavata Purāṇa he poured an offering with mantras, and thousands of gods called Ṛbhus rose from the fire and drove Śiva's attendants away.",
+    "facts": [
+     {
+      "fact": "Bhṛgu, the adhvaryu priest, made an offering, and the Ṛbhus rose in thousands and scattered Śiva's attendants",
+      "type": "scripture",
+      "source": "bhagavata-purana 4.4.32-4.4.34",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.65.cau1": [
+   {
+    "hi": "शिवजीने गुस्सेमें अपनी एक जटा उखाड़कर पटकी और उससे वीरभद्र प्रकट हुए। जिन्हें शिवजीकी निन्दामें मजा आया था, उन्हें उसीका फल मिला: भागवतपुराणमें भृगुकी दाढ़ी नोची गयी, भगकी आँखें निकलीं और पूषाके दाँत टूटे।",
+    "en": "In his anger Śiva tore out a lock of his matted hair and dashed it down, and from it rose Vīrabhadra. Those who had enjoyed the slander of Śiva paid for it: in the Bhāgavata Purāṇa Bhṛgu lost his beard, Bhaga his eyes and Pūṣan his teeth.",
+    "facts": [
+     {
+      "fact": "Vīrabhadra was born from a lock of hair Śiva dashed on the ground",
+      "type": "scripture",
+      "source": "bhagavata-purana 4.5.2-4.5.4; shiva-purana 2.2.32.20-2.2.32.22",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Bhṛgu's beard, Bhaga's eyes and Pūṣan's teeth were taken because of how each had acted when Śiva was reviled",
+      "type": "scripture",
+      "source": "bhagavata-purana 4.5.19-4.5.21",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.65.cau2": [
+   {
+    "hi": "वीरभद्रने दक्षका सिर काटकर यज्ञकी आगमें डाल दिया। बादमें शिवजीने दया की और बकरेका सिर लगाकर उन्हें जीवित कर दिया (भागवतपुराण)। जो यज्ञ शिवजीको छोड़कर किया गया, वह करनेवालेका ही नाश बन गया।",
+    "en": "Vīrabhadra cut off Dakṣa's head and threw it into the sacrificial fire. Later Śiva took pity, and Dakṣa was brought back to life with the head of a goat (Bhāgavata Purāṇa). The sacrifice that shut Śiva out became the ruin of the man who held it.",
+    "facts": [
+     {
+      "fact": "Vīrabhadra cut off Dakṣa's head and offered it in the fire",
+      "type": "scripture",
+      "source": "bhagavata-purana 4.5.22-4.5.26",
+      "check": "confirmed"
+     },
+     {
+      "fact": "By Śiva's grace Dakṣa was revived with a goat's head",
+      "type": "scripture",
+      "source": "bhagavata-purana 4.7.3-4.7.9",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.65.cau3": [
+   {
+    "key": "himalaya"
+   }
+  ],
+  "bal.67.cau1": [
+   {
+    "hi": "नारदजीकी मुसकानमें एक भेद है। अम्बिकाका अर्थ माता है, और भवानीका अर्थ भव यानी शिवजीकी पत्नी। नाममें ही इशारा है कि यह कन्या कौन है और किसकी है। वर शिवजी हैं, यह वे आगे बता देते हैं (दोहा ६९); यह कन्या जगत्‌की माता है, यह विवाहके समय खोलते हैं (दोहा ९८)।",
+    "en": "There is a secret in Nārada's smile. Ambikā means mother, and Bhavānī means the wife of Bhava, that is, Śiva. The names already hint at who this girl is and whose she is. That the husband is Śiva he tells soon after (dohā 69); that she is the Mother of the world he reveals only at the wedding (dohā 98).",
+    "facts": [
+     {
+      "fact": "Ambikā: mother, a name of Pārvatī; Bhavānī: wife of Bhava (Śiva)",
+      "type": "language",
+      "source": "Monier-Williams, ambikā, bhavānī",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Nārada's words are called deep (gūḍha)",
+      "type": "scripture",
+      "source": "manas bal.67.cau1",
+      "check": "confirmed"
+     },
+     {
+      "fact": "At the wedding he reveals that she is the Mother of the world, Śiva's own",
+      "type": "scripture",
+      "source": "manas bal.98.cau1-bal.98.cha1",
+      "check": "confirmed"
+     },
+     {
+      "fact": "He names Śiva as the husband soon after",
+      "type": "scripture",
+      "source": "manas bal.69.cau2, bal.70.cau3",
+      "check": "corrected",
+      "was": "the note said that he tells openly only at the wedding whom she will marry"
+     }
+    ]
+   }
+  ],
+  "bal.67.cau4": [
+   {
+    "hi": "ये सब “दोष” शिवजीपर सच बैठते हैं और असलमें उनकी महिमा हैं। वे गुणहीन हैं, यानी प्रकृतिके तीनों गुणोंसे परे; मानहीन, यानी अभिमानसे रहित; माता-पिताके बिना, यानी अजन्मा; उदासीन, यानी किसीसे राग-द्वेष नहीं।",
+    "en": "All these “faults” are true of Śiva and are really his greatness. He is without qualities because he is beyond the three guṇas of nature; without honour, for he has no pride; without parents, for he is unborn; indifferent, for he neither clings nor hates.",
+    "facts": [
+     {
+      "fact": "Nārada judges all the faults he named to be in Śiva, where they count as virtues",
+      "type": "scripture",
+      "source": "manas bal.69.cau2; shiva-purana 2.3.8.19",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śiva is unborn, faultless and free of desire",
+      "type": "scripture",
+      "source": "manas bal.90.cau2",
+      "check": "confirmed"
+     },
+     {
+      "fact": "aguna, without qualities or beyond the guṇas; amāna, without honour or without pride",
+      "type": "language",
+      "source": "Monier-Williams, aguṇa; māna (honour; pride) with the negative a-",
+      "check": "confirmed"
+     },
+     {
+      "fact": "udāsīna: indifferent, neither friend nor foe",
+      "type": "language",
+      "source": "Monier-Williams, udāsīna",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.69.cau3": [
+   {
+    "hi": "हरिकी शय्या शेषनाग हैं। सूर्य अपनी किरणोंसे साफ-गंदा सब पानी खींचता है और आग हर चीजको जला देती है, पर दोनों मैले नहीं होते। इसी तरह शिवजीके साँप और भस्म उनके दोष नहीं हैं।",
+    "en": "Hari's bed is the serpent Śeṣa. The sun draws up all water, clean and foul, and fire burns whatever it is given, yet neither is soiled. In the same way Śiva's serpents and ash are no fault in him.",
+    "facts": [
+     {
+      "fact": "Hari lies on the serpent Śeṣa",
+      "type": "scripture",
+      "source": "bhagavata-purana 3.8.10, 3.8.23",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Fire consumes everything and is not tainted; so with the mighty",
+      "type": "scripture",
+      "source": "bhagavata-purana 10.33.30",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The sun, fire and the Gaṅgā are the examples for Śiva",
+      "type": "scripture",
+      "source": "shiva-purana 2.3.8.20",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The sun and fire take in every kind of juice, good and bad, and no one calls them bad",
+      "type": "commentary",
+      "source": "manas bal.69.cau3 (Gita Press meaning)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śiva's inauspicious dress is named among the faults; his ornaments are serpents and ash",
+      "type": "scripture",
+      "source": "manas bal.67.do67, bal.92.cau1",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.69.do69": [
+   {
+    "hi": "भागवतपुराणमें भी यही चेतावनी है: समुद्रका विष शिवजी पी गये, पर कोई और उनकी नकलमें उसे पीये तो मर जायगा। सीख यह है कि बड़ोंकी आज्ञा मानें, उनके हर कामकी नकल न करें।",
+    "en": "The Bhāgavata Purāṇa gives the same warning: Śiva drank the ocean's poison, but anyone else who drank it in imitation would die. The lesson is to follow what the great tell us, not to copy all that they do.",
+    "facts": [
+     {
+      "fact": "One who is not Rudra and foolishly drinks the ocean's poison is destroyed",
+      "type": "scripture",
+      "source": "bhagavata-purana 10.33.31",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The words of the mighty are to be followed; their acts only where they agree with their words",
+      "type": "scripture",
+      "source": "bhagavata-purana 10.33.32",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.70.cau1": [
+   {
+    "hi": "मदिरा गंगाजलसे बनी हो, तब भी मदिरा ही रहती है; वही मदिरा गंगाजीमें मिल जाय तो पवित्र हो जाती है। जीव छोटा है, उसे संगका दोष लग जाता है। ईश्वरमें जो मिले, वह पवित्र हो जाता है।",
+    "en": "Liquor is still liquor even when it is made with Gaṅgā water, but the same liquor poured into the Gaṅgā becomes pure. The soul is small and is tainted by what it mixes with. Whatever joins the Lord is made pure.",
+    "facts": [
+     {
+      "fact": "Liquor made with Gaṅgā water is shunned, but becomes pure in the Gaṅgā; such is the difference between the Lord and the soul",
+      "type": "commentary",
+      "source": "manas bal.70.cau1 (Gita Press meaning)",
+      "check": "corrected",
+      "was": "the note spoke of a little Gaṅgā water put into liquor; the verse says liquor made with Gaṅgā water"
+     },
+     {
+      "fact": "All waters, clean and unclean, flow in the Gaṅgā and she stays pure",
+      "type": "scripture",
+      "source": "manas bal.69.cau4",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.73.cau2": [
+   {
+    "hi": "महाभारतके अनुसार शेषनागने अपने भाइयोंसे अलग होकर केवल वायु पीकर कठोर तप किया। उनके संयमसे प्रसन्न होकर ब्रह्माजीने उन्हें डगमगाती पृथ्वीको सिरपर उठाकर स्थिर रखनेका काम सौंपा।",
+    "en": "In the Mahābhārata the serpent Śeṣa left his brothers and did hard austerity, living on air alone. Pleased with his self-control, Brahmā gave him the task of bearing the unsteady earth on his head and keeping it still.",
+    "facts": [
+     {
+      "fact": "Śeṣa left his mother and brothers and did severe austerity, living on air",
+      "type": "scripture",
+      "source": "mahabharata 1.36.2-1.36.9",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Brahmā, pleased with his restraint, told him to hold the shaking earth steady, and he took it on his head",
+      "type": "scripture",
+      "source": "mahabharata 1.36.18-1.36.22",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.75.cau2": [
+   {
+    "key": "saptarshi"
+   }
+  ],
+  "bal.77.cau4": [
+   {
+    "key": "saptarshi"
+   }
+  ],
+  "bal.78.do78": [
+   {
+    "hi": "यह ताना है: पत्थर जड़ होता है, इसलिये पर्वतकी बेटीकी समझ भी वैसी ही होगी। पार्वतीजी इसी बातको पलट देती हैं: सोना भी पत्थरसे निकलता है, पर जलानेपर भी अपना स्वभाव नहीं छोड़ता (दोहा ८०)।",
+    "en": "This is a taunt: stone is dull, so a mountain's daughter must be dull of mind too. Pārvatī turns it round: gold also comes from stone, and even when burnt it does not give up its nature (dohā 80).",
+    "facts": [
+     {
+      "fact": "Mountains are called dull by nature",
+      "type": "scripture",
+      "source": "manas bal.71.cau3",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Pārvatī answers with gold, which comes of stone and keeps its nature in fire",
+      "type": "scripture",
+      "source": "manas bal.80.cau3",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.79.cau1": [
+   {
+    "hi": "दक्षने सृष्टि बढ़ानेके लिये पहले दस हजार, फिर एक हजार पुत्र पैदा किये; नारदजीके उपदेशसे वे सब विरक्त हो गये और घर नहीं लौटे। राजा चित्रकेतु बेटेकी मौतपर रो रहे थे; नारदजी और अंगिरा ऋषिके समझानेपर उन्होंने घरका मोह छोड़ दिया।",
+    "en": "To people the world Dakṣa had ten thousand sons and then a thousand more; taught by Nārada, they all turned from the world and never came home. King Citraketu was weeping over his dead son when Nārada and the sage Aṅgiras taught him, and he gave up his attachment to home.",
+    "facts": [
+     {
+      "fact": "Nārada taught Dakṣa's ten thousand sons and then a thousand more, and none came back",
+      "type": "scripture",
+      "source": "bhagavata-purana 6.5.1-6.5.33; shiva-purana 2.3.25.32-2.3.25.38",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Citraketu's son was poisoned; Nārada and Aṅgiras came and taught the grieving king, who left the well of household life",
+      "type": "scripture",
+      "source": "bhagavata-purana 6.14.43-6.16.17; shiva-purana 2.3.25.39",
+      "check": "corrected",
+      "was": "the note named Nārada alone; Aṅgiras taught him too"
+     }
+    ]
+   },
+   {
+    "hi": "हिरण्यकशिपुकी पत्नी जब गर्भवती थी, तब नारदजीने उसे अपने आश्रममें रखकर भक्तिका उपदेश दिया। गर्भके बालक प्रह्लादने वह सुना और पिताके विरोधी, श्रीहरिके भक्त बने। ऋषि यहाँ पार्वतीजीको परखनेके लिये उपकारको भी बुराई बनाकर कह रहे हैं।",
+    "en": "When Hiraṇyakaśipu's wife was with child, Nārada kept her in his hermitage and taught her devotion. The unborn Prahlāda heard it and became Hari's devotee against his father's will. To test Pārvatī, the sages make even these good deeds sound like harm.",
+    "facts": [
+     {
+      "fact": "Nārada sheltered Hiraṇyakaśipu's pregnant wife and taught her; the unborn Prahlāda kept the teaching",
+      "type": "scripture",
+      "source": "bhagavata-purana 7.7.7-7.7.16",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The sages name Prahlāda's teaching as the harm done to Hiraṇyakaśipu's house",
+      "type": "scripture",
+      "source": "shiva-purana 2.3.25.40",
+      "check": "corrected",
+      "was": "2.3.25.39 is about Citraketu"
+     },
+     {
+      "fact": "The sages were sent to test Pārvatī's love",
+      "type": "scripture",
+      "source": "manas bal.77.do77",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.79.cau3": [
+   {
+    "hi": "सुननेमें यह निन्दा है, पर इन्हीं शब्दोंमें शिवजीकी महिमा भी छिपी है। निर्गुणका अर्थ तीनों गुणोंसे परे भी है; अकुल, क्योंकि वे अजन्मा हैं; अगेह, क्योंकि वे सब जगह हैं; दिगम्बर यानी दिशाएँ ही जिनके वस्त्र हैं। ऋषि पार्वतीजीका प्रेम परख रहे हैं।",
+    "en": "It sounds like blame, but the same words also hold Śiva's greatness. Without merit (nirguṇa) also means beyond the three guṇas; he has no family because he is unborn, and no house because he is everywhere; naked (digambara) means clothed in the quarters of the sky. The sages are testing Pārvatī's love.",
+    "facts": [
+     {
+      "fact": "digambara, sky-clothed, is a name of Śiva; nirguṇa, without qualities or beyond the guṇas",
+      "type": "language",
+      "source": "Monier-Williams, digambara, nirguṇa",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The so-called faults are virtues in Śiva; Pārvatī answers the sages that he is beyond the guṇas and unborn",
+      "type": "scripture",
+      "source": "manas bal.69.cau2; shiva-purana 2.3.8.19, 2.3.25.63-2.3.25.66",
+      "check": "corrected",
+      "was": "the note said that every word hides praise; the sources say it of the faults as a whole and of some of the words"
+     },
+     {
+      "fact": "The sages were sent to test Pārvatī's love",
+      "type": "scripture",
+      "source": "manas bal.77.do77",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śiva is all-pervading and beyond the guṇas",
+      "type": "scripture",
+      "source": "manas uttar.108.cau1",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.79.cau4": [
+   {
+    "hi": "ऋषि बातको तोड़-मरोड़कर कह रहे हैं, ताकि पार्वतीजीकी परीक्षा हो। शिवजीने सतीजीको मरवाया नहीं था; पिताके यज्ञमें शिवजीका अपमान देखकर उन्होंने खुद शरीर छोड़ा था (दोहा ६४)।",
+    "en": "The sages twist the story to test Pārvatī. Śiva did not bring about Satī's death; when she saw him insulted at her father's sacrifice, she gave up her body of her own will (dohā 64).",
+    "facts": [
+     {
+      "fact": "Satī gave up her own body because Śiva was slandered at her father's sacrifice",
+      "type": "scripture",
+      "source": "manas bal.63.cau2-bal.64.cau4",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The sages were sent to test Pārvatī's love",
+      "type": "scripture",
+      "source": "manas bal.77.do77",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.82.cau4": [
+   {
+    "hi": "शिवपुराणके अनुसार तारकने कठोर तप करके ब्रह्माजीसे वर पाया था कि वह केवल शिवजीके पुत्रके हाथसे मरे। पर सतीजी शरीर छोड़ चुकी थीं और शिवजी समाधिमें थे, इसलिये ऐसा कोई पुत्र था ही नहीं।",
+    "en": "In the Śiva Purāṇa Tāraka had won a boon from Brahmā by hard austerity: he could die only at the hand of Śiva's son. But Satī had given up her body and Śiva sat in samādhi, so there was no such son.",
+    "facts": [
+     {
+      "fact": "Tāraka asked that only a son of Śiva might kill him, and Brahmā granted it",
+      "type": "scripture",
+      "source": "shiva-purana 2.3.15.37-2.3.15.42, 2.3.16.25-2.3.16.26",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Satī was dead and Śiva sat in samādhi",
+      "type": "scripture",
+      "source": "manas bal.83.cau1-bal.83.cau2",
+      "check": "corrected",
+      "was": "the note guessed at what Tāraka must have thought; no source says it"
+     }
+    ]
+   }
+  ],
+  "bal.83.cau4": [
+   {
+    "key": "kamadeva"
+   }
+  ],
+  "bal.84.cau3": [
+   {
+    "key": "kamadeva"
+   }
+  ],
+  "bal.84.cha1": [
+   {
+    "hi": "विवेक यहाँ राजा है; संयम, धीरज और वैराग्य उसके सैनिक हैं। वे ग्रन्थोंकी गुफाओंमें छिप गये, यानी ये गुण बस किताबोंमें लिखे रह गये, लोगोंके आचरणमें नहीं रहे।",
+    "en": "Discernment is a king here, with self-control, fortitude and dispassion for soldiers. They hid in the caves of the scriptures: these virtues stayed written in books, and people no longer lived by them.",
+    "facts": [
+     {
+      "fact": "The virtues are listed as Discernment's army",
+      "type": "scripture",
+      "source": "manas bal.84.cau4",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Hiding in the caves of the scriptures means that the virtues remained only in books and were no longer practised",
+      "type": "commentary",
+      "source": "manas bal.84.cha1 (Gita Press meaning)",
+      "check": "corrected",
+      "was": "the note said they were left in no one's life (those whom Śrī Rāma kept were safe, bal.85.so85) and added a lesson the verse does not draw"
+     }
+    ]
+   }
+  ],
+  "bal.85.cau3": [
+   {
+    "key": "chakravaka"
+   }
+  ],
+  "bal.88.cau1": [
+   {
+    "hi": "कामदेव श्रीकृष्ण और रुक्मिणीके पुत्र प्रद्युम्न बनकर जन्मे। शम्बरासुरने उन्हें बचपनमें ही समुद्रमें फेंक दिया था। एक मछलीके पेटसे वे उसी असुरके रसोईघरमें पहुँचे, जहाँ रति मायावती नामसे उनकी राह देख रही थीं (भागवतपुराण)।",
+    "en": "Kāma was born as Pradyumna, son of Kṛṣṇa and Rukmiṇī. The demon Śambara threw the infant into the sea, but in the belly of a fish he came to that demon's own kitchen, where Rati, under the name Māyāvatī, was waiting for him (Bhāgavata Purāṇa).",
+    "facts": [
+     {
+      "fact": "Kāma, burnt by Rudra, was reborn as Pradyumna, son of Kṛṣṇa and Rukmiṇī",
+      "type": "scripture",
+      "source": "bhagavata-purana 10.55.1-10.55.2",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śambara threw him into the sea; a fish brought him to Śambara's kitchen, where Rati lived as Māyāvatī",
+      "type": "scripture",
+      "source": "bhagavata-purana 10.55.3-10.55.8",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.89.cau4": [
+   {
+    "key": "saptarshi"
+   }
+  ],
+  "bal.92.cau2": [
+   {
+    "key": "shiva-ganga-poison"
+   }
+  ],
+  "bal.92.do92": [
+   {
+    "key": "dikpala"
+   }
+  ],
+  "bal.93.cau2": [
+   {
+    "hi": "गण शिवजीके सेवकोंकी टोली हैं, और भृंगी उनके प्रिय गणोंमेंसे एक हैं। विष्णुजीने हँसीमें कहा था कि बारात दूल्हेके लायक नहीं है; इसलिये शिवजीने अपने गण बुला लिये, ताकि बारात सचमुच दूल्हे-जैसी हो जाय।",
+    "en": "The gaṇas are the host of Śiva's attendants, and Bhṛṅgī is one of those dear to him. Viṣṇu had joked that the procession did not match the bridegroom; so Śiva calls his gaṇas, and now it will match him indeed.",
+    "facts": [
+     {
+      "fact": "Bhṛṅgī is one of Śiva's gaṇas, very dear to him",
+      "type": "scripture",
+      "source": "shiva-purana 2.2.33.34; m.4.43",
+      "check": "corrected",
+      "was": "m.4.45 does not name him; m.4.43 does"
+     },
+     {
+      "fact": "Viṣṇu jokes that the procession does not suit the bridegroom; after the gaṇas come it does",
+      "type": "scripture",
+      "source": "manas bal.93.cau1, bal.94.cau1",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.94.cau2": [
+   {
+    "key": "himalaya"
+   }
+  ],
+  "bal.96.cau2": [
+   {
+    "key": "parichhan"
+   }
+  ],
+  "bal.98.cau2": [
+   {
+    "key": "ardhanarishvara"
+   }
+  ],
+  "bal.100.cha1": [
+   {
+    "key": "shesha-mouths"
+   }
+  ],
+  "bal.100.do100": [
+   {
+    "hi": "गणेशजी तो शिव-पार्वतीके ही पुत्र माने जाते हैं, फिर उनके विवाहमें पूजे कैसे गये? कवि खुद उत्तर देते हैं: देवता अनादि हैं, वे जन्मसे शुरू नहीं होते। हर शुभ काम गणेशजीकी पूजासे शुरू होता है, इसलिये यह विवाह भी।",
+    "en": "Gaṇeśa is known as the son of Śiva and Pārvatī, so how could he be worshipped at their own wedding? The poet answers: the gods have no beginning; they do not start with a birth. Every auspicious rite begins with the worship of Gaṇeśa, and so does this one.",
+    "facts": [
+     {
+      "fact": "The doubt is how Gaṇeśa, their son, could be there before the marriage; the answer is that the gods are without beginning",
+      "type": "commentary",
+      "source": "manas bal.100.do100 (Gita Press meaning)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Traditional Hindu ceremonies begin with the worship of Gaṇeśa",
+      "type": "tradition",
+      "source": "https://sanskrit.org/the-north-indian-wedding/",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.103.cau4": [
+   {
+    "hi": "ये कार्तिकेय (स्कन्द) हैं। वाल्मीकीय रामायणके अनुसार छः कृत्तिकाओंने उन्हें दूध पिलाया; सबका दूध एक साथ पीनेके लिये उनके छः मुख हो गये। वे देवताओंके सेनापति बने। जिस कामके लिये देवता यह विवाह चाहते थे, वह पूरा हुआ।",
+    "en": "This is Kārttikeya (Skanda). In Vālmīki's Rāmāyaṇa the six Kṛttikās nursed him, and he grew six faces to drink from them all at once. He became the general of the gods. The purpose for which the gods had wanted this marriage was fulfilled.",
+    "facts": [
+     {
+      "fact": "The six Kṛttikās nursed him, and he took six faces to drink from all six",
+      "type": "scripture",
+      "source": "valmiki-ramayana bala.37.23-bala.37.30",
+      "check": "corrected",
+      "was": "the six faces are in 37.28-30, beyond the range given"
+     },
+     {
+      "fact": "He was made general of the gods' army",
+      "type": "scripture",
+      "source": "valmiki-ramayana bala.37.30",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Only a son of Śiva could kill Tāraka",
+      "type": "scripture",
+      "source": "manas bal.82.do82",
+      "check": "confirmed"
+     },
+     {
+      "fact": "For this son the gods wanted the marriage",
+      "type": "scripture",
+      "source": "manas bal.83.cau1-bal.83.cau4",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.105.cau2": [
+   {
+    "key": "shesha-mouths"
+   }
+  ],
+  "bal.106.cau4": [
+   {
+    "key": "tripura"
+   }
+  ],
+  "bal.106.do106": [
+   {
+    "key": "shiva-ganga-poison"
+   }
+  ],
+  "bal.107.cau2": [
+   {
+    "hi": "रिवाजके अनुसार पत्नीका स्थान पतिकी बायीं ओर है। सती-रूपमें, जब शिवजी मनमें उनका त्याग कर चुके थे, उन्होंने उन्हें सामने आसन दिया था (दोहा ६०)। अब वे उन्हें आदरसे बायीं ओर बैठाते हैं। यहीं पार्वतीजीको अपना पिछला जन्म याद आता है।",
+    "en": "By custom a wife's place is at her husband's left. When she was Satī, and Śiva had given her up in his heart, he gave her a seat facing him (dohā 60). Now he seats her with honour at his left, and here her former birth comes back to her.",
+    "facts": [
+     {
+      "fact": "A married woman's place is at her husband's left side",
+      "type": "tradition",
+      "source": "https://sanskrit.org/the-north-indian-wedding/",
+      "check": "confirmed"
+     },
+     {
+      "fact": "As Satī she was seated facing him, after his vow",
+      "type": "scripture",
+      "source": "manas bal.57.cau1, bal.60.cau2",
+      "check": "corrected",
+      "was": "the note gave the vow as the reason for the seat and read a meaning into the new one; no source opened says so"
+     },
+     {
+      "fact": "Her former birth comes to her mind as she sits beside him",
+      "type": "scripture",
+      "source": "manas bal.107.cau2",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.108.cau3": [
+   {
+    "key": "shesha-mouths"
+   }
+  ],
+  "bal.110.cau1": [
+   {
+    "hi": "पुराने समयके नियममें स्त्रियोंको वेद सुननेका अधिकार नहीं माना जाता था; पार्वतीजी उसीकी बात कर रही हैं। पर वे खुद बताती हैं कि संतोंकी कसौटी दूसरी है: जाननेकी सच्ची तड़प। शिवजी भी उन्हें नहीं रोकते, उनके प्रश्नको जगत्‌का हित कहते हैं (दोहा ११२)।",
+    "en": "By the rule of old times women were not held entitled to hear the Vedas, and Pārvatī speaks of that. But she herself says that the saints have another test: a real ache to know. Śiva does not refuse her; he says that her question is for the good of the world (dohā 112).",
+    "facts": [
+     {
+      "fact": "The Vedas were held not to be for women's hearing",
+      "type": "scripture",
+      "source": "bhagavata-purana 1.4.25",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Saints do not hide even a deep truth from a seeker in distress",
+      "type": "scripture",
+      "source": "manas bal.110.cau1",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śiva praises her questions as asked for the good of the world",
+      "type": "scripture",
+      "source": "manas bal.112.cau3-bal.112.cau4",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.110.cau2": [
+   {
+    "key": "nirguna-saguna"
+   }
+  ],
+  "bal.110.do110": [
+   {
+    "hi": "वाल्मीकीय रामायणके अन्तमें श्रीरामजी सरयूके तटपर जाते हैं और भाइयोंसहित अपने विष्णु-तेजमें लीन हो जाते हैं। प्रेमसे पीछे आये अयोध्याके लोग भी सरयूमें उतरकर दिव्य लोक पाते हैं। पार्वतीजी उसीके बारेमें पूछ रही हैं।",
+    "en": "At the end of Vālmīki's Rāmāyaṇa Śrī Rāma goes to the bank of the Sarayū and with his brothers enters his own glory as Viṣṇu. The people of Ayodhyā, who followed him out of love, enter the river too and reach a heavenly world. This is what Pārvatī is asking about.",
+    "facts": [
+     {
+      "fact": "Śrī Rāma went to the Sarayū and entered his Vaiṣṇava splendour with his brothers",
+      "type": "scripture",
+      "source": "valmiki-ramayana uttara.109.4; uttara.110.8-uttara.110.12",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Those who followed him entered the Sarayū and reached the heavenly Santānaka worlds",
+      "type": "scripture",
+      "source": "valmiki-ramayana uttara.110.17-uttara.110.26",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.112.cau1": [
+   {
+    "hi": "अँधेरेमें पड़ी रस्सी साँप लगती है और डराती है; पहचानते ही साँप गायब, रस्सी वही रहती है। सपनेका दुःख भी जागनेतक ही सच लगता है। इसी तरह भगवान्‌को न जाननेतक संसार अपने-आपमें सच्चा लगता है; जान लेनेपर वही दिखते हैं।",
+    "en": "A rope in the dark looks like a snake and frightens us; once it is recognised, only the rope is there. A dream's sorrow too seems real until we wake. So the world seems real in itself until the Lord is known; then it is he who is seen.",
+    "facts": [
+     {
+      "fact": "The world is taken for real as a rope is taken for a snake, and the error ends with knowledge",
+      "type": "scripture",
+      "source": "bhagavata-purana 10.14.25; manas bal.0.shloka6",
+      "check": "confirmed"
+     },
+     {
+      "fact": "A dream's pain lasts until one wakes; the world seems real through Śrī Rāma's reality",
+      "type": "scripture",
+      "source": "manas bal.117.cau4-bal.118.cau1",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.113.cau1": [
+   {
+    "hi": "यहाँसे चार चौपाइयोंमें शिवजी एक-एक अंगकी बात करते हैं: कान, आँख, सिर, हृदय, जीभ, छाती। भागवतपुराण (२.३.२०–२४) में भी ऐसी ही बात है। भाव यह है कि शरीर भगवान्‌की सेवामें लगे तभी सार्थक है, नहीं तो कान भी बस एक छेद है।",
+    "en": "From here Śiva takes the body part by part: ears, eyes, head, heart, tongue, breast. The Bhāgavata Purāṇa (2.3.20–24) has a like passage. The sense is that the body has its worth when it serves the Lord; otherwise even an ear is only a hole.",
+    "facts": [
+     {
+      "fact": "The same images: ears like holes, a tongue like a frog's, eyes like those on peacock feathers, a head that is a burden, a living corpse, a heart of stone",
+      "type": "scripture",
+      "source": "bhagavata-purana 2.3.20-2.3.24",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Ears, eyes, head, heart, tongue and breast follow in these verses",
+      "type": "scripture",
+      "source": "manas bal.113.cau1-bal.113.cau4",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.115.cau2": [
+   {
+    "hi": "मुँह देखनेके लिये साफ दर्पण भी चाहिये और आँखें भी। यहाँ दर्पण मन है, जिसपर विषयोंकी काई जमी है। मानस आगे ज्ञान और वैराग्यको आँखें कहता है (उत्तरकाण्ड, दोहा १२०)। जिसके पास दोनों नहीं, उसे श्रीरामजी साधारण मनुष्य ही दिखेंगे।",
+    "en": "To see a face one needs both a clean mirror and eyes. The mirror here is the mind, with the scum of sense-pleasures on it. Later the Mānas calls knowledge and dispassion the eyes (Uttarakāṇḍa, dohā 120). One who has neither will see in Śrī Rāma only an ordinary man.",
+    "facts": [
+     {
+      "fact": "The mirror is the mind, covered with the scum of sense-pleasures",
+      "type": "scripture",
+      "source": "manas bal.115.cau1",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Knowledge and dispassion are the two eyes",
+      "type": "scripture",
+      "source": "manas uttar.120.cau7",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Those who say Śrī Rāma is someone other than Brahman are the ones spoken of",
+      "type": "scripture",
+      "source": "manas bal.114.cau4-bal.115.cau2",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.115.cau3": [
+   {
+    "key": "nirguna-saguna"
+   }
+  ]
+ },
+ "dropped": {},
+ "meaning_fixes": [],
+ "new_shared": {},
+ "checked": true,
+ "applied": true
+}
