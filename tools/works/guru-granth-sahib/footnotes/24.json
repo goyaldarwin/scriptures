@@ -257,67 +257,6 @@
   ]
  },
  "meaning_fixes": [],
- "new_shared": {
-  "four-ashrams": {
-   "pa": "ਚਾਰ ਆਸ਼ਰਮ: ਹਿੰਦੂ ਪਰੰਪਰਾ ਵਿੱਚ ਉਮਰ ਦੇ ਚਾਰ ਹਿੱਸੇ: ਵਿਆਹ ਤੋਂ ਪਹਿਲਾਂ ਪੜ੍ਹਾਈ (ਬ੍ਰਹਮਚਰਜ), ਘਰ-ਪਰਿਵਾਰ (ਗ੍ਰਿਹਸਤ), ਜੰਗਲ ਵਿੱਚ ਰਹਿਣਾ (ਵਾਨਪ੍ਰਸਥ) ਅਤੇ ਸਭ ਕੁਝ ਛੱਡ ਦੇਣਾ (ਸੰਨਿਆਸ)।",
-   "en": "The four ashrams: in Hindu tradition the four stages of life: the unmarried student (brahmcharaj), the householder (grihast), the forest-dweller (vanprasth) and the one who has given up everything (sannyas).",
-   "facts": [
-    {
-     "fact": "the four ashrams are brahmcharaj, grihast, vanprasth and sannyas",
-     "type": "commentary",
-     "source": "Darpan, Ang 535",
-     "check": null
-    },
-    {
-     "fact": "the orders of the celibate, the householder, the forest-dwelling hermit and the sannyasi",
-     "type": "scripture",
-     "source": "bhagavata-purana 11.17.14",
-     "check": null
-    }
-   ]
-  },
-  "fire-in-wood": {
-   "pa": "ਲੱਕੜ ਵਿਚਲੀ ਅੱਗ: ਮੰਨਿਆ ਜਾਂਦਾ ਸੀ ਕਿ ਹਰ ਲੱਕੜ ਵਿੱਚ ਅੱਗ ਲੁਕੀ ਹੋਈ ਹੈ। ਉਸ ਨੂੰ ਬਾਹਰ ਕੱਢਣ ਲਈ ਦੋ ਲੱਕੜਾਂ ਨੂੰ ਆਪਸ ਵਿੱਚ ਜ਼ੋਰ ਨਾਲ ਰਗੜਦੇ ਸਨ।",
-   "en": "Fire in the wood: it was believed that fire lies hidden in all wood. To bring it out, people rubbed two pieces of wood hard together.",
-   "facts": [
-    {
-     "fact": "fire is in every piece of wood but is not had without the right method",
-     "type": "commentary",
-     "source": "Darpan, Ang 535",
-     "check": null
-    },
-    {
-     "fact": "the method is the rubbing of two pieces of wood together",
-     "type": "commentary",
-     "source": "Faridkot Teeka on ਜਿਉ ਬੈਸੰਤਰੁ ਕਾਸਟ ਮਝਾਰਿ (Ang 535)",
-     "check": null
-    },
-    {
-     "fact": "fire exists latent in fuel",
-     "type": "scripture",
-     "source": "bhagavata-purana 10.46.36",
-     "check": null
-    }
-   ]
-  },
-  "hot-pillars": {
-   "pa": "ਤਪਦੇ ਥੰਮ੍ਹ: ਨਰਕ ਦੀ ਇੱਕ ਸਜ਼ਾ। ਭਾਗਵਤ ਪੁਰਾਣ ਵਿੱਚ ਦੱਸਿਆ ਹੈ ਕਿ ਜਿਸ ਔਰਤ ਜਾਂ ਮਰਦ ਨਾਲ ਸੰਬੰਧ ਮਨ੍ਹਾ ਹੋਵੇ, ਉਸ ਨਾਲ ਸੰਬੰਧ ਰੱਖਣ ਵਾਲੇ ਨੂੰ ਜਮਦੂਤ ਲੋਹੇ ਦੀ ਲਾਲ ਤਪਦੀ ਮੂਰਤੀ ਨਾਲ ਜੱਫੀ ਪਵਾਉਂਦੇ ਹਨ।",
-   "en": "The red-hot pillars: a punishment of hell. The Bhagavat Purana says that Jam's messengers make a person who has slept with a woman or man forbidden to them embrace a red-hot iron figure.",
-   "facts": [
-    {
-     "fact": "the servants of Yama make a man or woman guilty of forbidden intercourse embrace a red-hot iron image",
-     "type": "scripture",
-     "source": "bhagavata-purana 5.26.20",
-     "check": null
-    },
-    {
-     "fact": "the red-hot pillars of Gurbani are these figures of iron",
-     "type": "commentary",
-     "source": "Faridkot Teeka on ਤਪਤ ਥੰਮ ਗਲਿ ਲਾਇ (Ang 1001)",
-     "check": null
-    }
-   ]
-  }
- },
+ "new_shared": {},
  "checked": false
 }
