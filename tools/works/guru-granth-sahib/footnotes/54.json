@@ -427,24 +427,9 @@
     "key": "prahlad"
    },
    {
-    "pa": "ਸੰਡਾ ਅਤੇ ਮਰਕਾ (ਅਮਰਕ): ਦੋ ਭਰਾ, ਜੋ ਪ੍ਰਹਿਲਾਦ ਨੂੰ ਪੜ੍ਹਾਉਂਦੇ ਸਨ। ਉਹ ਦੈਂਤਾਂ ਦੇ ਗੁਰੂ ਸ਼ੁਕਰ ਦੇ ਪੁੱਤਰ ਸਨ।",
-    "en": "Sanda and Marka (Amarka): two brothers who taught Prahlad. They were the sons of Shukra, the demons' priest.",
+    "key": "sanda-marka",
     "from": [
      0
-    ],
-    "facts": [
-     {
-      "fact": "Shanda and Amarka, the sons of Shukra, the demons' priest, taught Prahlad and other boys",
-      "type": "scripture",
-      "source": "bhagavata-purana 7.5.1-7.5.2",
-      "check": null
-     },
-     {
-      "fact": "Sanda and Marka are Prahlad's teachers",
-      "type": "commentary",
-      "source": "Darpan, Ang 1194 (the meaning of stanza 2)",
-      "check": null
-     }
     ]
    }
   ],

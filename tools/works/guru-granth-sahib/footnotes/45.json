@@ -74,31 +74,9 @@
   ],
   "986.3": [
    {
-    "pa": "ਗਰੁੜ: ਸੱਪ ਦੇ ਜ਼ਹਿਰ ਤੋਂ ਬਚਾਉਣ ਵਾਲਾ ਮੰਤਰ। ਇਸ ਦਾ ਨਾਂ ਗਰੁੜ ਪੰਛੀ ਤੋਂ ਹੈ, ਜੋ ਪੁਰਾਣਾਂ ਵਿੱਚ ਸੱਪਾਂ ਦਾ ਵੈਰੀ ਹੈ।",
-    "en": "Garur: a charm against snake poison. It is named after Garuda, the bird who in the Puranas is the enemy of snakes.",
+    "key": "garur",
     "from": [
      0
-    ],
-    "facts": [
-     {
-      "fact": "here garur is the garur mantra, a charm held in the mouth",
-      "type": "commentary",
-      "source": "Darpan, Ang 986-987 (ਗਰੁੜ); Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 118072-118075; Shabdarth, sgpc-2009-vol3.txt lines 39735-39736",
-      "check": "corrected",
-      "was": "the footnote also offered a medicine put in the mouth; that is the sense at 171.2, where the garur is rubbed down, and no commentary gives it here"
-     },
-     {
-      "fact": "garuda: a charm or antidote against snake poison",
-      "type": "language",
-      "source": "monier-williams and apte, गारुड",
-      "check": "confirmed"
-     },
-     {
-      "fact": "Garuda is the enemy of the serpents, who were his prey",
-      "type": "scripture",
-      "source": "bhagavata-purana 10.17.1-10.17.4",
-      "check": "confirmed"
-     }
     ]
    },
    {
