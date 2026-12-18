@@ -111,6 +111,8 @@ def add(ns):
         elif gita(s) and '6.24' in have:
             g = re.match(r'6\.(\d+)\.(\d+)$', k); v = G.get(f'{int(g[1]) - 24}.{g[2]}') if g else None
             if v: m[k] = v if isinstance(v, str) else ' '.join(y for y in v if y)
+    for k, v in {'6.34.40d1': '6.34.41', '6.39.2d1': '6.39.1'}.items():   # the book prints the verse a second time, in its notes
+        if v in m: m[k] = m[v]
     order = [x[0] for x in T]; miss = [k for k in order if k not in m]
     D = {'about': ABOUT, 'order': 2, 'numbers': 'verse', **({'partial': True} if miss else {}), 'm': {k: m[k] for k in order if k in m}}
     os.makedirs(os.path.dirname(OUT), exist_ok=True); jsonio.dump_meanings(OUT, D)
