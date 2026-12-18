@@ -9,39 +9,45 @@
       "fact": "Śaṅkara: the Gītā is the gathered essence of the meaning of all the Vedas; its aim is the complete ending of saṃsāra",
       "type": "commentary",
       "source": "Śaṅkara's introduction to his Gītā-bhāṣya: https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the ending of saṃsāra comes only from knowledge of the Self",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 2.10 (the passage before 2.11): https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_2.php",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: on the occasion of urging Pāṇḍu's son to fight, the Lord taught devotion, with knowledge and action",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya, English edited by U.Ve. Sri Rama Ramanuja Achari: https://www.vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf, the introduction before 1.1",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "dhyana.2": [
    {
-    "hi": "दीपकमें तेल बहुत होता है और लौ छोटी-सी; पर उजाला लौ ही देती है, और तेलके बिना लौ टिकती नहीं। महाभारतकी लम्बी कथा वह तेल है, गीताका ज्ञान वह लौ। राज्य, जुआ, अपमान, वनवास और युद्धकी कथा न होती, तो यह उपदेश किस दुःखका उत्तर होता? इसलिये पहला नमस्कार उन व्यासजीको है जिन्होंने दोनोंको साथ रखा।",
+    "hi": "दीपकमें तेल बहुत होता है और लौ छोटी-सी; पर उजाला लौ ही देती है, और तेलके बिना लौ टिकती नहीं। महाभारतकी लम्बी कथा वह तेल है, गीताका ज्ञान वह लौ। राज्य, जुआ, अपमान, वनवास और युद्धकी कथा न होती, तो यह उपदेश किस दुःखका उत्तर होता? इसलिये नमस्कार उन व्यासजीको है जिन्होंने दोनोंको साथ रखा।",
     "en": "A lamp holds much oil and bears a small flame. Only the flame gives light, yet without oil it cannot last. The long story of the Mahābhārata is that oil, and the knowledge in the Gītā is the flame. Without the kingdom, the dice, the insult, the exile and the war, what sorrow would this teaching be answering? So the salutation goes to Vyāsa, who kept the two together.",
     "facts": [
      {
       "fact": "The verse makes the Mahābhārata the oil and knowledge the lamp that Vyāsa lit",
       "type": "scripture",
       "source": "bhagavad-gita dhyana.2",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Vyāsa set the Lord's teaching down in seven hundred verses",
       "type": "commentary",
       "source": "Śaṅkara's introduction to his Gītā-bhāṣya: https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "The dice game, in which Śakuni won by deceit, and the exile that followed, are part of the story that leads to the war",
+      "type": "scripture",
+      "source": "mahabharata 1.2.137–140",
+      "check": "confirmed"
      }
     ]
    }
@@ -55,13 +61,13 @@
       "fact": "Arjuna had long wished to have Kṛṣṇa as his charioteer; Kṛṣṇa agreed",
       "type": "scripture",
       "source": "mahabharata 5.7.37–38",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Pārijāta: one of the five trees of paradise, produced at the churning of the ocean",
       "type": "language",
       "source": "Monier-Williams, pārijāta; the wish-granting sense: the verse, bhagavad-gita dhyana.3",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -75,59 +81,66 @@
       "fact": "Śaṅkara: the Lord, making Arjuna the occasion, taught for the sake of the whole world",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 2.10 (the passage before 2.11): https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_2.php",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The Upaniṣads are the cows, Kṛṣṇa the milker, Arjuna the calf, the wise the drinker, the Gītā the milk",
       "type": "scripture",
       "source": "bhagavad-gita dhyana.4",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "dhyana.5": [
    {
-    "hi": "एक ही श्रीकृष्ण सबको अलग दिखते हैं: वसुदेवके लिये पुत्र, कंस और उसके पहलवान चाणूरके लिये मृत्यु, बन्दी माँके लिये आनन्द। भागवतमें कंसको मारकर वे सबसे पहले माता-पिताकी बेड़ियाँ खोलते हैं और उनके चरणोंमें सिर रखते हैं। अब वही गुरु हैं, केवल अर्जुनके नहीं, सारे जगत्‌के।",
+    "hi": "एक ही श्रीकृष्ण सबको अलग दिखते हैं: वसुदेवके लिये पुत्र, कंस और उसके पहलवान चाणूरके लिये मृत्यु, बन्दी माँके लिये आनन्द। भागवतमें कंसके मारे जानेके बाद वे माता-पिताकी बेड़ियाँ खोलते हैं और उनके चरणोंमें सिर रखते हैं। अब वही गुरु हैं, केवल अर्जुनके नहीं, सारे जगत्‌के।",
     "en": "The same Kṛṣṇa is seen by each in a different way: Vasudeva's son, death to Kaṃsa and his wrestler Cāṇūra, joy to a mother held in chains. In the Bhāgavata, once Kaṃsa is dead, he frees his parents from their fetters and lays his head at their feet. Now he is the teacher, not of Arjuna alone but of the whole world.",
     "facts": [
      {
       "fact": "Kṛṣṇa killed Kaṃsa, then freed his parents from their chains and bowed at their feet",
       "type": "scripture",
       "source": "bhagavata-purana 10.44.37–38, 10.44.50",
-      "check": null
+      "check": "corrected",
+      "was": "the Hindi said he freed his parents first of all; he first consoled the queens and had the funeral rites done (10.44.49)"
      },
      {
       "fact": "Cāṇūra was one of Kaṃsa's wrestlers, killed by Kṛṣṇa at Mathurā",
       "type": "scripture",
       "source": "bhagavata-purana 2.7.35, 12.12.34",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "In the arena at Mathurā Kṛṣṇa appeared to each in a different way: a child to his parents, Death to Kaṃsa, a thunderbolt to the wrestlers",
+      "type": "scripture",
+      "source": "bhagavata-purana 10.43.17",
+      "check": "confirmed"
      }
     ]
    }
   ],
   "dhyana.6": [
    {
-    "hi": "इस नदीमें पाण्डवोंको डुबानेवाले पराये नहीं थे: दादा भीष्म, गुरु द्रोण, मामा शल्य। किनारे ही शत्रुपक्षमें हों तो सहारा कहाँ मिले? जयद्रथको वर था कि वह एक दिन अर्जुनको छोड़ चारों भाइयोंको रोक दे। दुर्योधन भँवर है, जो अपने साथ सबको खींच ले गया। नदी पार हुई, पर अपने बलसे नहीं। जिन केशवने शस्त्र न उठानेकी बात कही थी, वही पार ले गये। केवट लहरोंसे लड़ता नहीं, नाव सँभालता है।",
+    "hi": "इस नदीमें पाण्डवोंको डुबानेवाले पराये नहीं थे: दादा भीष्म, गुरु द्रोण, मामा शल्य। किनारे ही शत्रुपक्षमें हों तो सहारा कहाँ मिले? जयद्रथको वर था कि वह एक दिन अर्जुनको छोड़ चारों भाइयोंको रोक दे। दुर्योधन भँवर है, जो अपने साथ सबको खींच ले गया। नदी पार हुई, पर केवल अपने बलसे नहीं। जिन केशवने शस्त्र न उठानेकी बात कही थी, वही पार ले गये। केवट लहरोंसे लड़ता नहीं, नाव सँभालता है।",
     "en": "Those who could drown the Pāṇḍavas in this river were no strangers: their grandfather Bhīṣma, their teacher Droṇa, their uncle Śalya. When the very banks stand with the enemy, where is one to find support? Jayadratha held a boon that for one day he could hold back all the brothers but Arjuna. Duryodhana is the whirlpool, dragging everyone down with him. The river was crossed, though not by their strength alone. Keśava, who had said he would take up no weapon, brought them over. A boatman does not fight the waves; he steers.",
     "facts": [
      {
       "fact": "Śalya was the Pāṇḍavas' maternal uncle; Duryodhana won him to his side by lavish hospitality on the road",
       "type": "scripture",
       "source": "mahabharata 5.8.7–18; 6.43.83–86",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Jayadratha's boon from Śiva: for one day to hold back the four Pāṇḍavas other than Arjuna",
       "type": "scripture",
       "source": "mahabharata 3.272.29; 7.42.19",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Kṛṣṇa said he would neither fight nor carry a weapon",
       "type": "scripture",
       "source": "mahabharata 5.7.19",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -141,7 +154,7 @@
       "fact": "The Mahābhārata is a lotus: the Gītā's meaning its fragrance, the tales its filaments, the story of Hari what opens it, the good the bees who drink daily",
       "type": "scripture",
       "source": "bhagavad-gita dhyana.7",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -155,7 +168,7 @@
       "fact": "Śrīdhara's opening verse bows to the wondrous Paramānanda Mādhava, who holds in one mouth the skill in explaining of all Śeṣa's mouths",
       "type": "commentary",
       "source": "Śrīdhara's Subodhinī on Gītā 1.1, opening verses, the teacher's own Sanskrit, with the chapter's other Vaiṣṇava commentaries: https://advocatetanmoy.com/bhagabat-gita-vaishnava-commentaries/",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -169,13 +182,13 @@
       "fact": "The same verse stands at the head of the last chapter of the Bhāgavata",
       "type": "scripture",
       "source": "bhagavata-purana 12.13.1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Padapāṭha sets each word of a Vedic text apart in its own form; krama is a related step-by-step recitation",
       "type": "language",
       "source": "Monier-Williams, padapāṭha (cf. krama)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -189,37 +202,37 @@
       "fact": "Baladeva: not calling the Pāṇḍavas his own shows Dhṛtarāṣṭra's hostility to them",
       "type": "commentary",
       "source": "Baladeva's Gītā-bhūṣaṇa on Gītā 1.1, the teacher's own Sanskrit, with the chapter's other Vaiṣṇava commentaries: https://advocatetanmoy.com/bhagabat-gita-vaishnava-commentaries/",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "King Kuru ploughed the field for many years with hard penance, that those who die there should reach the worlds of the good; hence Kurukṣetra",
       "type": "scripture",
       "source": "mahabharata 9.53.2–16",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Viśvanātha: outwardly the king would be glad of a settlement, inwardly he fears it would leave his sons a thorny kingdom; the field's dharma might turn minds",
       "type": "commentary",
       "source": "Viśvanātha's Sārārtha-varṣiṇī on Gītā 1.1, the teacher's own Sanskrit, with the chapter's other Vaiṣṇava commentaries: https://advocatetanmoy.com/bhagabat-gita-vaishnava-commentaries/",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Viśvanātha: in the field of dharma Yudhiṣṭhira is the grain, Kṛṣṇa the farmer, Duryodhana and his side the weeds that look like grain",
       "type": "commentary",
       "source": "Viśvanātha's Sārārtha-varṣiṇī on Gītā 1.1, the teacher's own Sanskrit, with the chapter's other Vaiṣṇava commentaries: https://advocatetanmoy.com/bhagabat-gita-vaishnava-commentaries/",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: Dhṛtarāṣṭra, blind both physically and spiritually, asks Sañjaya about his son's fortunes",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya, English edited by U.Ve. Sri Rama Ramanuja Achari: https://www.vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf, the introduction before 1.1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Sañjaya came from the field with the news of Bhīṣma's fall before telling the story of the battle",
       "type": "scripture",
       "source": "mahabharata 6.13.1–5; 6.14.1",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -233,45 +246,46 @@
       "fact": "Viśvanātha: Duryodhana speaks with fear within",
       "type": "commentary",
       "source": "Viśvanātha's Sārārtha-varṣiṇī on Gītā 1.2, the teacher's own Sanskrit, with the chapter's other Vaiṣṇava commentaries: https://advocatetanmoy.com/bhagabat-gita-vaishnava-commentaries/",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Baladeva: going to the teacher in person, with respect, covers his fear",
       "type": "commentary",
       "source": "Baladeva's Gītā-bhūṣaṇa on Gītā 1.2, the teacher's own Sanskrit, with the chapter's other Vaiṣṇava commentaries: https://advocatetanmoy.com/bhagabat-gita-vaishnava-commentaries/",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "1.3": [
    {
-    "hi": "“आपका शिष्य” कहना प्रशंसा नहीं, चुभन है। धृष्टद्युम्न द्रोणके वधके लिये ही यज्ञकी अग्निसे प्रकट हुआ था। द्रोण यह सोचकर कि होनी टलती नहीं, उसे अपने घर लाये और अस्त्र सिखाये। दुर्योधन उसीको सामने दिखाता है: देखिये, आपने किसे सिखाया! विश्वनाथ और बलदेव इसमें गुरुपर ताना सुनते हैं, जिससे उनका क्रोध जागे। डरा हुआ मन पहले दूसरेकी भूल ढूँढ़ता है।",
-    "en": "“Your disciple” is no praise; it is a sting. Dhṛṣṭadyumna had come out of the sacrificial fire for the very purpose of killing Droṇa. Droṇa, reflecting that what is fated cannot be turned aside, took him into his house and taught him weapons. Now Duryodhana points to him: see whom you trained! Viśvanātha and Baladeva hear a taunt at the teacher here, meant to rouse his anger. A frightened mind looks first for someone else's mistake.",
+    "hi": "“आपका शिष्य” कहना प्रशंसा नहीं, चुभन है। धृष्टद्युम्न द्रोणके वधके लिये ही यज्ञकी अग्निसे प्रकट हुआ था। द्रोण यह सोचकर कि होनी टलती नहीं, उसे अपने घर लाये और अस्त्र सिखाये। दुर्योधन उसीको सामने दिखाता है: देखिये, आपने किसे सिखाया! विश्वनाथ और बलदेव इसमें गुरुपर ताना सुनते हैं; बलदेवके अनुसार यह उनका क्रोध जगानेके लिये है। डरा हुआ मन पहले दूसरेकी भूल ढूँढ़ता है।",
+    "en": "“Your disciple” is no praise; it is a sting. Dhṛṣṭadyumna had come out of the sacrificial fire for the very purpose of killing Droṇa. Droṇa, reflecting that what is fated cannot be turned aside, took him into his house and taught him weapons. Now Duryodhana points to him: see whom you trained! Viśvanātha and Baladeva hear a taunt at the teacher here; for Baladeva it is meant to rouse his anger. A frightened mind looks first for someone else's mistake.",
     "facts": [
      {
       "fact": "Dhṛṣṭadyumna was born from the sacrificial fire, bow in hand, to destroy Droṇa",
       "type": "scripture",
       "source": "mahabharata 1.63.109",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Droṇa, thinking that what is to be cannot be avoided, brought him home and taught him weapons",
       "type": "scripture",
       "source": "mahabharata 1.166.56",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Viśvanātha: Duryodhana hints at Droṇa's want of sense in teaching the one born to kill him",
       "type": "commentary",
       "source": "Viśvanātha's Sārārtha-varṣiṇī on Gītā 1.3, the teacher's own Sanskrit, with the chapter's other Vaiṣṇava commentaries: https://advocatetanmoy.com/bhagabat-gita-vaishnava-commentaries/",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "Baladeva: the words are meant to provoke Droṇa's anger",
+      "fact": "Baladeva: Duryodhana taunts Droṇa for want of sense in teaching his own enemy, and speaks so as to provoke his anger",
       "type": "commentary",
       "source": "Baladeva's Gītā-bhūṣaṇa on Gītā 1.3, the teacher's own Sanskrit, with the chapter's other Vaiṣṇava commentaries: https://advocatetanmoy.com/bhagabat-gita-vaishnava-commentaries/",
-      "check": null
+      "check": "corrected",
+      "was": "the text gave the purpose of rousing anger to Viśvanātha too; only Baladeva says it"
      }
     ]
    }
@@ -284,38 +298,45 @@
      {
       "fact": "Sātyaki (Yuyudhāna) is Arjuna's pupil",
       "type": "scripture",
-      "source": "mahabharata 7.142.54; 7.113.37",
-      "check": null
+      "source": "mahabharata 7.142.54",
+      "check": "corrected",
+      "was": "7.113.37, also cited, does not say it"
      },
      {
       "fact": "The Pāṇḍavas passed their year of hiding in King Virāṭa's palace",
       "type": "scripture",
       "source": "mahabharata 4.71.10",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Drupada obtained Dhṛṣṭadyumna from the fire and Draupadī from the altar",
       "type": "scripture",
       "source": "mahabharata 2.80.43",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Dhṛṣṭaketu, king of Cedi, is the son of Śiśupāla, whom Kṛṣṇa killed with his discus",
       "type": "scripture",
       "source": "mahabharata 5.171.8; 2.45.25",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Purujit, of Kuntibhoja's house, is the Pāṇḍavas' maternal uncle",
       "type": "scripture",
       "source": "mahabharata 5.172.2–5",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śrīdhara: a mahāratha fights ten thousand archers single-handed and is skilled in weapons and their science",
       "type": "commentary",
       "source": "Śrīdhara's Subodhinī on Gītā 1.4–1.6, the teacher's own Sanskrit, with the chapter's other Vaiṣṇava commentaries: https://advocatetanmoy.com/bhagabat-gita-vaishnava-commentaries/",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "Draupadī had five sons, one by each of the Pāṇḍavas; Subhadrā's son is Abhimanyu",
+      "type": "scripture",
+      "source": "mahabharata 1.220.80; 12.1.15",
+      "check": "confirmed"
      }
     ]
    }
@@ -329,7 +350,7 @@
       "fact": "Baladeva: the boast hides fear of the Pāṇḍava army; if love for the Pāṇḍavas keeps Droṇa from fighting, Bhīṣma and the others will still win; it is said to provoke him",
       "type": "commentary",
       "source": "Baladeva's Gītā-bhūṣaṇa on Gītā 1.7, the teacher's own Sanskrit, with the chapter's other Vaiṣṇava commentaries: https://advocatetanmoy.com/bhagabat-gita-vaishnava-commentaries/",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -343,25 +364,32 @@
       "fact": "Bhīṣma and Droṇa each tell Yudhiṣṭhira that they are bound to the Kauravas by wealth; Droṇa will fight for Duryodhana but wish victory to Yudhiṣṭhira",
       "type": "scripture",
       "source": "mahabharata 6.43.41–42, 6.43.56–57",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Karṇa vowed not to fight so long as Bhīṣma lived",
       "type": "scripture",
       "source": "mahabharata 5.156.25",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "Vikarṇa, Dhṛtarāṣṭra's son, asked the assembly to answer Draupadī's question",
+      "fact": "Vikarṇa, Dhṛtarāṣṭra's son, asked the assembly to answer Draupadī's question and then said he did not hold her to have been won",
       "type": "scripture",
-      "source": "mahabharata 2.68.11–12",
-      "check": null
+      "source": "mahabharata 2.68.11–12, 2.68.24",
+      "check": "corrected",
+      "was": "cited only his appeal to the assembly; that he took her side is at 2.68.24"
      },
      {
       "fact": "Śrīdhara: Somadatta's son is Bhūriśravas",
       "type": "commentary",
       "source": "Śrīdhara's Subodhinī on Gītā 1.8, the teacher's own Sanskrit, with the chapter's other Vaiṣṇava commentaries: https://advocatetanmoy.com/bhagabat-gita-vaishnava-commentaries/",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "Kṛpa taught the Kuru princes archery; Aśvatthāman is Droṇa's son",
+      "type": "scripture",
+      "source": "mahabharata 1.128.43; 1.63.109",
+      "check": "confirmed"
      }
     ]
    }
@@ -375,19 +403,19 @@
       "fact": "Śrīdhara: they are resolved to give up life for my purpose",
       "type": "commentary",
       "source": "Śrīdhara's Subodhinī on Gītā 1.9, the teacher's own Sanskrit, with the chapter's other Vaiṣṇava commentaries: https://advocatetanmoy.com/bhagabat-gita-vaishnava-commentaries/",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Viśvanātha: the goddess of speech made Duryodhana say what was true, for the Lord had already slain them (11.33)",
       "type": "commentary",
       "source": "Viśvanātha's Sārārtha-varṣiṇī on Gītā 1.8–1.9, the teacher's own Sanskrit, with the chapter's other Vaiṣṇava commentaries: https://advocatetanmoy.com/bhagabat-gita-vaishnava-commentaries/; bhagavad-gita 11.33",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Arjuna: those for whose sake we wanted the kingdom stand here",
       "type": "scripture",
       "source": "bhagavad-gita 1.33",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -401,51 +429,54 @@
       "fact": "The Pāṇḍavas had seven akṣauhiṇīs, the Kauravas eleven",
       "type": "scripture",
       "source": "mahabharata 5.155.26–27",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "Śrīdhara: ours is unequal to fighting them because Bhīṣma favours both sides, theirs equal to it because Bhīma favours one; Viśvanātha gives the same reason",
+      "fact": "Śrīdhara: ours is unequal to fighting them because Bhīṣma favours both sides, theirs equal to it because Bhīma favours one",
       "type": "commentary",
-      "source": "Śrīdhara's Subodhinī on Gītā 1.10, the teacher's own Sanskrit, with the chapter's other Vaiṣṇava commentaries: https://advocatetanmoy.com/bhagabat-gita-vaishnava-commentaries/; Viśvanātha on the same verse, same page",
-      "check": null
+      "source": "Śrīdhara's Subodhinī on Gītā 1.10, the teacher's own Sanskrit, with the chapter's other Vaiṣṇava commentaries: https://advocatetanmoy.com/bhagabat-gita-vaishnava-commentaries/",
+      "check": "corrected",
+      "was": "said that Viśvanātha gives the same reason; he gives it for Bhīṣma only, and of Bhīma speaks of his dull wit"
      },
      {
       "fact": "Bhīṣma told Duryodhana that he would not kill the sons of Pāṇḍu",
       "type": "scripture",
       "source": "mahabharata 5.156.22",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: Duryodhana tells his teacher that his army may not be enough to defeat the Pāṇḍavas, and is downcast",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya, English edited by U.Ve. Sri Rama Ramanuja Achari: https://www.vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf, the commentary after 1.19",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "Baladeva: our army is immeasurable and led by the subtle-minded Bhīṣma, theirs measured and led by the dull-witted Bhīma; so victory is ours",
+      "fact": "Baladeva: our army is immeasurable and led by the greatly intelligent Bhīṣma, theirs measured and led by the small-minded Bhīma; so victory is ours",
       "type": "commentary",
       "source": "Baladeva's Gītā-bhūṣaṇa on Gītā 1.10, the teacher's own Sanskrit, with the chapter's other Vaiṣṇava commentaries: https://advocatetanmoy.com/bhagabat-gita-vaishnava-commentaries/",
-      "check": null
+      "check": "corrected",
+      "was": "“subtle-minded”; Baladeva says “of great intelligence”"
      }
     ]
    }
   ],
   "1.11": [
    {
-    "hi": "अभी कहा था कि भीष्म सेनाकी रक्षा करते हैं; अब सेनासे कहता है कि भीष्मकी रक्षा करो। जिसके सहारे सब टिका है, उसीके टूटनेका डर है। विश्वनाथके अनुसार लड़ते हुए भीष्मपर पीछेसे वार न हो, क्योंकि सबका जीवन उनके बलपर है। महाभारतमें दुर्योधन दुःशासनको भी यही आज्ञा देता है और कारण बताता है: भीष्म शिखण्डीपर बाण नहीं चलायेंगे।",
-    "en": "A moment ago Bhīṣma was guarding the army; now the army is told to guard Bhīṣma. Everything leans on one man, and so the fear gathers round him. He must not be struck from behind while he fights, Viśvanātha explains, because all their lives rest on his strength. Elsewhere in the Mahābhārata Duryodhana gives Duḥśāsana the same order and tells him why: Bhīṣma will not shoot at Śikhaṇḍin.",
+    "hi": "अभी कहा था कि भीष्म सेनाकी रक्षा करते हैं; अब सेनासे कहता है कि भीष्मकी रक्षा करो। जिसके सहारे सब टिका है, उसीके टूटनेका डर है। विश्वनाथके अनुसार लड़ते हुए भीष्मपर पीछेसे वार न हो, क्योंकि सबका जीवन उनके बलपर है। महाभारतमें दुर्योधन दुःशासनको भी यही आज्ञा देता है और कारण बताता है: भीष्म कह चुके हैं कि वे शिखण्डीको नहीं मारेंगे।",
+    "en": "A moment ago Bhīṣma was guarding the army; now the army is told to guard Bhīṣma. Everything leans on one man, and so the fear gathers round him. He must not be struck from behind while he fights, Viśvanātha explains, because all their lives rest on his strength. Elsewhere in the Mahābhārata Duryodhana gives Duḥśāsana the same order and tells him why: Bhīṣma has said that he will not kill Śikhaṇḍin.",
     "facts": [
      {
       "fact": "Viśvanātha: guard Bhīṣma so that he is not struck from behind while fighting; our life hangs on his strength",
       "type": "commentary",
       "source": "Viśvanātha's Sārārtha-varṣiṇī on Gītā 1.11, the teacher's own Sanskrit, with the chapter's other Vaiṣṇava commentaries: https://advocatetanmoy.com/bhagabat-gita-vaishnava-commentaries/",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Duryodhana tells Duḥśāsana that nothing matters more than guarding Bhīṣma, who will not kill Śikhaṇḍin",
       "type": "scripture",
       "source": "mahabharata 6.15.12–20",
-      "check": null
+      "check": "corrected",
+      "was": "the text said he would not shoot at Śikhaṇḍin; the passage says he will not kill him"
      }
     ]
    }
@@ -459,13 +490,13 @@
       "fact": "Rāmānuja: seeing Duryodhana's loss of heart, Bhīṣma gave a lion's roar and blew his conch to cheer him",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya, English edited by U.Ve. Sri Rama Ramanuja Achari: https://www.vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf, the commentary after 1.19",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Baladeva: without speaking, the conch says that victory and defeat rest with the Lord and that Bhīṣma will give up his body for him",
       "type": "commentary",
       "source": "Baladeva's Gītā-bhūṣaṇa on Gītā 1.12, the teacher's own Sanskrit, with the chapter's other Vaiṣṇava commentaries: https://advocatetanmoy.com/bhagabat-gita-vaishnava-commentaries/",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -479,45 +510,53 @@
       "fact": "After Bhīṣma's conch the instruments of the whole Kaurava army sounded suddenly and together",
       "type": "commentary",
       "source": "Śrīdhara's Subodhinī on Gītā 1.13, the teacher's own Sanskrit, with the chapter's other Vaiṣṇava commentaries: https://advocatetanmoy.com/bhagabat-gita-vaishnava-commentaries/; Baladeva on the same verse, same page",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "1.14": [
    {
-    "hi": "अब पाँच श्लोकोंमें दूसरी ओरका उत्तर है। उधर बाजोंका एक साथ शोर था, किसी शंखका नाम नहीं; इधर हर शंखका अपना नाम है। सबसे पहले सारथि बजाते हैं, जिन्होंने शस्त्र न उठानेका वचन दिया है। पाञ्चजन्य उन्हें पञ्चजन दैत्यको मारकर मिला था; देवदत्तका अर्थ है “देवताओंका दिया”। फिर भीम और बाकी भाई, और वे शिखण्डी और धृष्टद्युम्न भी, जिनके सामने भीष्म और द्रोण गिरेंगे। रथ और श्वेत घोड़े खाण्डव वनके समय मिले दिव्य दान हैं। सञ्जय यह सब उस पिताको सुना रहे हैं जो अपने पुत्रोंकी जीत सुनना चाहता है।",
-    "en": "Five verses now give the answer of the other side. Over there it was one great noise, and no conch had a name; here each has its own. The charioteer is the first to blow, though he has promised to take up no weapon. He won the Pāñcajanya by killing the demon Pañcajana; Devadatta means “given by the gods”. Bhīma and the other brothers follow, and also Śikhaṇḍin and Dhṛṣṭadyumna, before whom Bhīṣma and Droṇa will fall. The chariot and its white horses were divine gifts, received at the time of the Khāṇḍava forest. And Sañjaya is telling all this to a father who hopes to hear that his sons have won.",
+    "hi": "अब पाँच श्लोकोंमें दूसरी ओरका उत्तर है। उधर बाजोंका एक साथ शोर था, किसी शंखका नाम नहीं; इधर पाँचों पाण्डवों और श्रीकृष्णके शंखोंके अपने-अपने नाम हैं। सबसे पहले सारथि बजाते हैं, जिन्होंने शस्त्र न उठानेका वचन दिया है। पाञ्चजन्य उन्हें पञ्चजन दैत्यको मारकर मिला था; देवदत्तका अर्थ है “देवताओंका दिया”। फिर भीम और बाकी भाई, और वे शिखण्डी और धृष्टद्युम्न भी, जिनके सामने भीष्म और द्रोण गिरेंगे। रथ और श्वेत घोड़े खाण्डव वनके समय मिले दिव्य दान हैं। सञ्जय यह सब उस पिताको सुना रहे हैं जो अपने पुत्रोंकी जीत सुनना चाहता है।",
+    "en": "Five verses now give the answer of the other side. Over there it was one great noise, and no conch had a name; here the conches of Kṛṣṇa and the five brothers each have their own. The charioteer is the first to blow, though he has promised to take up no weapon. He won the Pāñcajanya by killing the demon Pañcajana; Devadatta means “given by the gods”. Bhīma and the other brothers follow, and also Śikhaṇḍin and Dhṛṣṭadyumna, before whom Bhīṣma and Droṇa will fall. The chariot and its white horses were divine gifts, received at the time of the Khāṇḍava forest. And Sañjaya is telling all this to a father who hopes to hear that his sons have won.",
     "facts": [
      {
       "fact": "Kṛṣṇa won the Pāñcajanya by killing the demon Pañcajana in the world below",
       "type": "scripture",
       "source": "mahabharata 7.11.20",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Devadatta is so called because the gods gave it to Arjuna",
       "type": "scripture",
       "source": "mahabharata 3.168.86",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Kṛṣṇa said he would neither fight nor bear a weapon",
       "type": "scripture",
       "source": "mahabharata 5.7.19",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "The chariot with the monkey banner and the silver-white horses was brought by Varuṇa",
+      "fact": "The chariot with the monkey banner and the silver-white horses was brought by Varuṇa at Agni's request, for the burning of the Khāṇḍava forest",
       "type": "scripture",
-      "source": "mahabharata 1.224.10–13",
-      "check": null
+      "source": "mahabharata 1.224.4–5, 1.224.10–13",
+      "check": "corrected",
+      "was": "did not give the occasion"
      },
      {
-      "fact": "Bhīṣma fell at Śikhaṇḍin's hands; Dhṛṣṭadyumna was born to destroy Droṇa",
+      "fact": "Bhīṣma fell at Śikhaṇḍin's hands; Dhṛṣṭadyumna killed Droṇa in his chariot",
       "type": "scripture",
-      "source": "mahabharata 6.13.5; 1.63.109",
-      "check": null
+      "source": "mahabharata 6.13.5; 7.192.70",
+      "check": "corrected",
+      "was": "cited only Dhṛṣṭadyumna's birth, not Droṇa's death"
+     },
+     {
+      "fact": "Six conches are named, those of Kṛṣṇa and the five Pāṇḍavas; the others who blow theirs are named, but not their conches",
+      "type": "scripture",
+      "source": "bhagavad-gita 1.15–1.18",
+      "check": "confirmed"
      }
     ]
    }
@@ -531,13 +570,13 @@
       "fact": "Baladeva: the Pāṇḍavas' conches pained the Kauravas as if their hearts were split, while the Kauravas' own tumult had not troubled the Pāṇḍavas",
       "type": "commentary",
       "source": "Baladeva's Gītā-bhūṣaṇa on Gītā 1.19, the teacher's own Sanskrit, with the chapter's other Vaiṣṇava commentaries: https://advocatetanmoy.com/bhagabat-gita-vaishnava-commentaries/",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śrīdhara: the sound raised great terror in Dhṛtarāṣṭra's sons",
       "type": "commentary",
       "source": "Śrīdhara's Subodhinī on Gītā 1.19, the teacher's own Sanskrit, with the chapter's other Vaiṣṇava commentaries: https://advocatetanmoy.com/bhagabat-gita-vaishnava-commentaries/",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -551,19 +590,19 @@
       "fact": "Hanumān promised Bhīma to sit on Arjuna's banner and roar to terrify the enemy",
       "type": "scripture",
       "source": "mahabharata 3.151.15–19; 5.56.9",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Baladeva: the monkey banner shows Arjuna free of fear",
       "type": "commentary",
       "source": "Baladeva's Gītā-bhūṣaṇa on Gītā 1.20, the teacher's own Sanskrit, with the chapter's other Vaiṣṇava commentaries: https://advocatetanmoy.com/bhagabat-gita-vaishnava-commentaries/",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Gāṇḍīva will slip from Arjuna's hand",
       "type": "scripture",
       "source": "bhagavad-gita 1.30",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -577,27 +616,27 @@
       "fact": "Baladeva: Acyuta is he who never falls from his nature, being naturally affectionate to his devotees; he carries out the devotee's word",
       "type": "commentary",
       "source": "Baladeva's Gītā-bhūṣaṇa on Gītā 1.21–1.23, the teacher's own Sanskrit, with the chapter's other Vaiṣṇava commentaries: https://advocatetanmoy.com/bhagabat-gita-vaishnava-commentaries/",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Arjuna asks for the chariot to be placed between the two armies",
       "type": "scripture",
       "source": "bhagavad-gita 1.21",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "1.22": [
    {
-    "hi": "अभी अर्जुन केवल विरोधियोंको देखना चाहते हैं: किनसे लड़ना है, कौन उस दुर्बुद्धि दुर्योधनका भला चाहने आये हैं? उनके मनमें कोई सन्देह नहीं; सही और गलत साफ बँटे हुए हैं। श्रीधरस्वामी भी यही कहते हैं कि उन्हें दुर्योधनका प्रिय करने आये योद्धाओंको देखना है। देखनेकी यही इच्छा सब बदल देगी। दूरसे शत्रु दिखते हैं, पाससे चेहरे।",
+    "hi": "अभी अर्जुन केवल विरोधियोंको देखना चाहते हैं: किनसे लड़ना है, कौन उस दुर्बुद्धि दुर्योधनका प्रिय करने आये हैं? उनके मनमें कोई सन्देह नहीं; सही और गलत साफ बँटे हुए हैं। श्रीधरस्वामी भी यही कहते हैं कि उन्हें दुर्योधनका प्रिय करने आये योद्धाओंको देखना है। देखनेकी यही इच्छा सब बदल देगी। दूरसे शत्रु दिखते हैं, पाससे चेहरे।",
     "en": "For now Arjuna wants only to see his opponents: whom must he fight, and who has come to please that evil-minded Duryodhana? There is no doubt in him; right and wrong lie clearly apart. Śrīdhara too takes him to mean the fighters who came to do Duryodhana a favour. This very wish to look will change everything. From far off one sees enemies; from close by, faces.",
     "facts": [
      {
       "fact": "Śrīdhara: Arjuna wants to see those who have come here ready to fight, wishing to please Duryodhana",
       "type": "commentary",
       "source": "Śrīdhara's Subodhinī on Gītā 1.22–1.23, the teacher's own Sanskrit, with the chapter's other Vaiṣṇava commentaries: https://advocatetanmoy.com/bhagabat-gita-vaishnava-commentaries/",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -611,13 +650,13 @@
       "fact": "Śrīdhara: Guḍākeśa, lord of sleep, is Arjuna who has conquered sleep",
       "type": "commentary",
       "source": "Śrīdhara's Subodhinī on Gītā 1.24 (numbered 1.24–25 on the page), the teacher's own Sanskrit, with the chapter's other Vaiṣṇava commentaries: https://advocatetanmoy.com/bhagabat-gita-vaishnava-commentaries/",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Hṛṣīkeśa: lord of the senses",
       "type": "language",
       "source": "Monier-Williams, hṛṣīkeśa; Viśvanātha's Sārārtha-varṣiṇī on Gītā 1.25 (the controller of all senses), the teacher's own Sanskrit, with the chapter's other Vaiṣṇava commentaries: https://advocatetanmoy.com/bhagabat-gita-vaishnava-commentaries/",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -631,19 +670,19 @@
       "fact": "Arjuna will ask how he can fight Bhīṣma and Droṇa with arrows",
       "type": "scripture",
       "source": "bhagavad-gita 2.4",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Baladeva: Kṛṣṇa, knowing Arjuna's mind, speaks with a touch of raillery",
       "type": "commentary",
       "source": "Baladeva's Gītā-bhūṣaṇa on Gītā 1.25, the teacher's own Sanskrit, with the chapter's other Vaiṣṇava commentaries: https://advocatetanmoy.com/bhagabat-gita-vaishnava-commentaries/",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "These are the first words spoken by Kṛṣṇa in the Gītā",
       "type": "scripture",
       "source": "bhagavad-gita 1.1–1.25",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -657,39 +696,40 @@
       "fact": "Arjuna sees fathers' brothers, grandfathers, teachers, uncles, brothers, sons, grandsons, friends, in both armies",
       "type": "scripture",
       "source": "bhagavad-gita 1.26–1.27; Śrīdhara's Subodhinī on Gītā 1.26–1.27 (numbered 1.26 on the page), the teacher's own Sanskrit, with the chapter's other Vaiṣṇava commentaries: https://advocatetanmoy.com/bhagabat-gita-vaishnava-commentaries/",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "1.28": [
    {
-    "hi": "“कृपा” यहाँ करुणा है, और अर्जुनके हृदयमें वह सच्ची है। पर उसके साथ एक शब्द लगा है: “स्वजन”, मेरे अपने। कल तक जिन्हें दण्ड देना उचित था, आज वे “मेरे” हैं, इसलिये हाथ रुक गया। शंकराचार्य इसी जगह सारे दुःखकी जड़ दिखाते हैं: “मैं इनका हूँ, ये मेरे हैं” — इस भ्रमसे शोक और मोह उठते हैं, और मनुष्य अपना कर्तव्य छोड़ देता है। बलदेव इस करुणाको अर्जुनका स्वभाव मानते हैं, और कहते हैं कि भगवान्‌ने ही उन्हें ऐसे मोड़पर खड़ा किया। धृतराष्ट्रने भी “मेरे” कहा था; वही शब्द यहाँ कोमल होकर लौटा है।",
-    "en": "The word kṛpā here is compassion, and in Arjuna it is real. But another word comes with it: svajana, “my own people”. Yesterday it was right to punish them; today they are “mine”, and so his hand stops. In this passage Śaṅkara shows the root of all sorrow: “I am theirs, they are mine”. Out of that error rise grief and delusion, and a person lets his duty go. Baladeva holds such compassion to be Arjuna's nature, and says that it was the Lord who brought him to this turning. Dhṛtarāṣṭra too had said “mine”; here the same word returns in a gentler form.",
+    "hi": "“कृपा” यहाँ करुणा है, और अर्जुनके हृदयमें वह सच्ची है। पर उसके साथ एक शब्द लगा है: “स्वजन”, मेरे अपने। कल तक जिन्हें दण्ड देना उचित था, आज वे “मेरे” हैं, इसलिये हाथ रुक गया। शंकराचार्य दूसरे अध्यायमें इस पूरे प्रसंगको लेकर दुःखकी जड़ दिखाते हैं: “मैं इनका हूँ, ये मेरे हैं” — इस भ्रमसे शोक और मोह उठते हैं, और मनुष्य अपना कर्तव्य छोड़ देता है। बलदेव इस करुणाको अर्जुनका स्वभाव मानते हैं, और कहते हैं कि भगवान्‌ने ही उन्हें ऐसे मोड़पर खड़ा किया। धृतराष्ट्रने भी “मेरे” कहा था; वही शब्द यहाँ कोमल होकर लौटा है।",
+    "en": "The word kṛpā here is compassion, and in Arjuna it is real. But another word comes with it: svajana, “my own people”. Yesterday it was right to punish them; today they are “mine”, and so his hand stops. Looking back on this whole scene in the second chapter, Śaṅkara finds in it the root of sorrow: “I am theirs, they are mine”. Out of that error rise grief and delusion, and a person lets his duty go. Baladeva holds such compassion to be Arjuna's nature, and says that it was the Lord who brought him to this turning. Dhṛtarāṣṭra too had said “mine”; here the same word returns in a gentler form.",
     "facts": [
      {
       "fact": "Śrīdhara: overwhelmed by great compassion, Arjuna spoke in dejection",
       "type": "commentary",
       "source": "Śrīdhara's Subodhinī on Gītā 1.28 (numbered 1.27 on the page), the teacher's own Sanskrit, with the chapter's other Vaiṣṇava commentaries: https://advocatetanmoy.com/bhagabat-gita-vaishnava-commentaries/",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the passage from 1.2 to 2.9 shows how grief and delusion, the seed of saṃsāra, arise from the erroneous notion “I am theirs, they are mine”, and how by them Arjuna gave up his own duty as a kṣatriya",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 2.10 (the passage before 2.11): https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_2.php",
-      "check": null
+      "check": "corrected",
+      "was": "the text placed his words on this verse; he says them at 2.10, of everything from 1.2 to 2.9"
      },
      {
       "fact": "Baladeva: the compassion was natural to Arjuna; the Lord, wishing to teach, brought about the confusion",
       "type": "commentary",
       "source": "Baladeva's Gītā-bhūṣaṇa on Gītā 1.28 (numbered 1.27 on the page), the teacher's own Sanskrit, with the chapter's other Vaiṣṇava commentaries: https://advocatetanmoy.com/bhagabat-gita-vaishnava-commentaries/",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Dhṛtarāṣṭra calls his sons “mine”",
       "type": "scripture",
       "source": "bhagavad-gita 1.1",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -703,13 +743,13 @@
       "fact": "Baladeva: the loss of Gāṇḍīva shows loss of firmness, the burning of the skin anguish of heart",
       "type": "commentary",
       "source": "Baladeva's Gītā-bhūṣaṇa on Gītā 1.29–1.30 (numbered 1.28–1.29 on the page), the teacher's own Sanskrit, with the chapter's other Vaiṣṇava commentaries: https://advocatetanmoy.com/bhagabat-gita-vaishnava-commentaries/",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Arjuna would rather be killed than kill them",
       "type": "scripture",
       "source": "bhagavad-gita 1.35, 1.46",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -720,22 +760,23 @@
     "en": "Śrīdhara takes nimitta as omens, signs of harm to come. Viśvanātha takes it as “purpose”: what victory was to bring now looks reversed, and only remorse is left. Then comes a great word, śreyas, true good. At present Arjuna says only that he cannot see it. In the second chapter the same word will turn into his question: tell me what is certainly good.",
     "facts": [
      {
-      "fact": "Śrīdhara: adverse signs, birds and the like that announce misfortune",
+      "fact": "Śrīdhara: adverse signs are omens that announce misfortune",
       "type": "commentary",
       "source": "Śrīdhara's Subodhinī on Gītā 1.31 (numbered 1.30 on the page), the teacher's own Sanskrit, with the chapter's other Vaiṣṇava commentaries: https://advocatetanmoy.com/bhagabat-gita-vaishnava-commentaries/",
-      "check": null
+      "check": "corrected",
+      "was": "“birds and the like”; he says only omens that announce misfortune"
      },
      {
       "fact": "Viśvanātha: nimitta here means purpose; victory would bring remorse, not happiness",
       "type": "commentary",
       "source": "Viśvanātha's Sārārtha-varṣiṇī on Gītā 1.31 (numbered 1.30 on the page), the teacher's own Sanskrit, with the chapter's other Vaiṣṇava commentaries: https://advocatetanmoy.com/bhagabat-gita-vaishnava-commentaries/",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Arjuna asks for what is certainly śreyas",
       "type": "scripture",
       "source": "bhagavad-gita 2.7",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -749,13 +790,13 @@
       "fact": "Śaṅkara: his discernment overcome by grief and delusion, Arjuna drew back from battle, his own duty, and chose another's duty, living on alms",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 2.10 (the passage before 2.11): https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_2.php",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Baladeva: Govinda, knower of the workings of the senses, so he knows Arjuna's mind",
       "type": "commentary",
       "source": "Baladeva's Gītā-bhūṣaṇa on Gītā 1.32 (numbered 1.31–1.32 on the page), the teacher's own Sanskrit, with the chapter's other Vaiṣṇava commentaries: https://advocatetanmoy.com/bhagabat-gita-vaishnava-commentaries/",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -769,13 +810,13 @@
       "fact": "Śrīdhara: those for whose sake the kingdom is wanted are here, ready to give up life and wealth; what then is the use of it",
       "type": "commentary",
       "source": "Śrīdhara's Subodhinī on Gītā 1.33–1.34 (numbered 1.32–1.35 on the page), the teacher's own Sanskrit, with the chapter's other Vaiṣṇava commentaries: https://advocatetanmoy.com/bhagabat-gita-vaishnava-commentaries/",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Duryodhana: for my sake they have given up their lives",
       "type": "scripture",
       "source": "bhagavad-gita 1.9",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -789,13 +830,13 @@
       "fact": "Śrīdhara: though they kill me I do not wish to kill them, even for the kingdom of the three worlds, let alone the earth",
       "type": "commentary",
       "source": "Śrīdhara's Subodhinī on Gītā 1.35 (numbered 1.32–1.35 on the page), the teacher's own Sanskrit, with the chapter's other Vaiṣṇava commentaries: https://advocatetanmoy.com/bhagabat-gita-vaishnava-commentaries/",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The Lord will answer that this is a battle in keeping with dharma",
       "type": "scripture",
       "source": "bhagavad-gita 2.31, 2.33",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -809,19 +850,19 @@
       "fact": "Śrīdhara: the rule that an aggressor may be killed belongs to artha-śāstra; dharma-śāstra is stronger, so killing teachers and the rest would be sin",
       "type": "commentary",
       "source": "Śrīdhara's Subodhinī on Gītā 1.36, the teacher's own Sanskrit, with the chapter's other Vaiṣṇava commentaries: https://advocatetanmoy.com/bhagabat-gita-vaishnava-commentaries/",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Kṛṣṇa: by not fighting this battle you will incur sin",
       "type": "scripture",
       "source": "bhagavad-gita 2.33",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Kṛṣṇa to Arjuna, citing Bṛhaspati: even an elder full of virtues, if he comes armed to kill, is an aggressor to be slain",
       "type": "scripture",
       "source": "mahabharata 6.107.100–102",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -835,13 +876,13 @@
       "fact": "Arjuna's reason is that they are his own kinsmen: how could we be happy having killed our own people",
       "type": "scripture",
       "source": "bhagavad-gita 1.37",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "After the war Yudhiṣṭhira says that, having lost Abhimanyu and Draupadī's sons, the victory seems to him like a defeat",
       "type": "scripture",
       "source": "mahabharata 12.1.14–15",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -855,33 +896,34 @@
       "fact": "Śrīdhara: they, their minds spoiled by greed, do not see the fault; we who see it should know to turn away",
       "type": "commentary",
       "source": "Śrīdhara's Subodhinī on Gītā 1.38–1.39 (numbered 1.37–1.38 on the page), the teacher's own Sanskrit, with the chapter's other Vaiṣṇava commentaries: https://advocatetanmoy.com/bhagabat-gita-vaishnava-commentaries/",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Arjuna himself will say that his mind is confused about dharma, and at the end that his delusion is gone",
       "type": "scripture",
       "source": "bhagavad-gita 2.7, 18.73",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "1.40": [
    {
-    "hi": "अर्जुन अब युद्धके बादका समय देखते हैं। कुलधर्म किताबोंमें नहीं, लोगोंमें रहता है: पूजा, अग्निहोत्र, बड़ोंकी सीख, जो पीढ़ी-दर-पीढ़ी हाथसे हाथमें जाती है। श्रीधरस्वामी और बलदेव यही कहते हैं: करनेवाले ही न रहें, तो वह परम्परा टूट जाती है। फिर जो बच्चे बचते हैं, उन्हें रास्ता दिखानेवाला कोई नहीं होता, और अधर्म घर कर लेता है। युद्ध केवल लोगोंको नहीं, उनकी सँभाली हुई चीजोंको भी मारता है।",
-    "en": "Arjuna now looks at the time after the war. The dharma of a family lives in people, not in books: worship, the daily fire-offering, the guidance of elders, handed on from one generation to the next. Śrīdhara and Baladeva say just this: when those who perform them are gone, the tradition breaks. Then the children who are left have no one to show them the way, and wrong makes its home there. War kills more than people; it kills what they were keeping.",
+    "hi": "अर्जुन अब युद्धके बादका समय देखते हैं। कुलधर्म किताबोंमें नहीं, लोगोंमें रहता है: पूजा, अग्निहोत्र, बड़ोंकी सीख, जो पीढ़ी-दर-पीढ़ी हाथसे हाथमें जाती है। श्रीधरस्वामी और बलदेव इसे परम्परासे मिला हुआ कहते हैं; बलदेव कारण भी बताते हैं: करनेवाले ही न रहें, तो वह मिट जाता है। फिर जो बच्चे बचते हैं, उन्हें रास्ता दिखानेवाला कोई नहीं होता, और अधर्म घर कर लेता है। युद्ध केवल लोगोंको नहीं, उनकी सँभाली हुई चीजोंको भी मारता है।",
+    "en": "Arjuna now looks at the time after the war. The dharma of a family lives in people, not in books: worship, the daily fire-offering, the guidance of elders, handed on from one generation to the next. Śrīdhara and Baladeva call it something received by tradition, and Baladeva gives the reason for its loss: those who perform it are gone. Then the children who are left have no one to show them the way, and wrong makes its home there. War kills more than people; it kills what they were keeping.",
     "facts": [
      {
       "fact": "Śrīdhara: the age-old family dharmas are those come down through the generations; adharma then overcomes all that remains of the family",
       "type": "commentary",
       "source": "Śrīdhara's Subodhinī on Gītā 1.40 (numbered 1.39 on the page), the teacher's own Sanskrit, with the chapter's other Vaiṣṇava commentaries: https://advocatetanmoy.com/bhagabat-gita-vaishnava-commentaries/",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "Baladeva: family dharmas such as agnihotra perish when their performers perish; “whole” takes in even the children",
+      "fact": "Baladeva: family dharmas such as agnihotra, received by tradition, perish when their performers perish; “whole” takes in even the children",
       "type": "commentary",
       "source": "Baladeva's Gītā-bhūṣaṇa on Gītā 1.40 (numbered 1.39 on the page), the teacher's own Sanskrit, with the chapter's other Vaiṣṇava commentaries: https://advocatetanmoy.com/bhagabat-gita-vaishnava-commentaries/",
-      "check": null
+      "check": "corrected",
+      "was": "the text gave this reason to Śrīdhara too; only Baladeva says it"
      }
     ]
    }
@@ -895,19 +937,19 @@
       "fact": "Baladeva: the women reason that as their husbands have transgressed dharma, they too may",
       "type": "commentary",
       "source": "Baladeva's Gītā-bhūṣaṇa on Gītā 1.41 (numbered 1.40 on the page), the teacher's own Sanskrit, with the chapter's other Vaiṣṇava commentaries: https://advocatetanmoy.com/bhagabat-gita-vaishnava-commentaries/",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Viśvanātha: it is adharma itself that drives them to it",
       "type": "commentary",
       "source": "Viśvanātha's Sārārtha-varṣiṇī on Gītā 1.41 (numbered 1.40 on the page), the teacher's own Sanskrit, with the chapter's other Vaiṣṇava commentaries: https://advocatetanmoy.com/bhagabat-gita-vaishnava-commentaries/",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The words are Arjuna's, spoken before he asks to be taught",
       "type": "scripture",
       "source": "bhagavad-gita 1.28–1.46, 2.7",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -921,13 +963,13 @@
       "fact": "Śrīdhara: the forefathers of the family-destroyers fall because the offerings of piṇḍa and water have ceased",
       "type": "commentary",
       "source": "Śrīdhara's Subodhinī on Gītā 1.42 (numbered 1.41 on the page), the teacher's own Sanskrit, with the chapter's other Vaiṣṇava commentaries: https://advocatetanmoy.com/bhagabat-gita-vaishnava-commentaries/",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Baladeva: there are no sons or others left to give the offerings",
       "type": "commentary",
       "source": "Baladeva's Gītā-bhūṣaṇa on Gītā 1.42 (numbered 1.41 on the page), the teacher's own Sanskrit, with the chapter's other Vaiṣṇava commentaries: https://advocatetanmoy.com/bhagabat-gita-vaishnava-commentaries/",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -941,19 +983,19 @@
       "fact": "Śrīdhara: we have heard; he quotes that sinners who do not atone or repent go to dreadful hells",
       "type": "commentary",
       "source": "Śrīdhara's Subodhinī on Gītā 1.44 (numbered 1.43 on the page), the teacher's own Sanskrit, with the chapter's other Vaiṣṇava commentaries: https://advocatetanmoy.com/bhagabat-gita-vaishnava-commentaries/",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Baladeva: heard from the teacher's mouth",
       "type": "commentary",
       "source": "Baladeva's Gītā-bhūṣaṇa on Gītā 1.44 (numbered 1.43 on the page), the teacher's own Sanskrit, with the chapter's other Vaiṣṇava commentaries: https://advocatetanmoy.com/bhagabat-gita-vaishnava-commentaries/",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Arjuna asks as a disciple",
       "type": "scripture",
       "source": "bhagavad-gita 2.7",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -967,19 +1009,19 @@
       "fact": "Baladeva: even the resolve to kill kinsmen is a sin",
       "type": "commentary",
       "source": "Baladeva's Gītā-bhūṣaṇa on Gītā 1.45 (numbered 1.44 on the page), the teacher's own Sanskrit, with the chapter's other Vaiṣṇava commentaries: https://advocatetanmoy.com/bhagabat-gita-vaishnava-commentaries/",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śrīdhara: Arjuna laments, in anguish, the resolve to kill his own people",
       "type": "commentary",
       "source": "Śrīdhara's Subodhinī on Gītā 1.45 (numbered 1.44 on the page), the teacher's own Sanskrit, with the chapter's other Vaiṣṇava commentaries: https://advocatetanmoy.com/bhagabat-gita-vaishnava-commentaries/",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Arjuna earlier said the others' minds were overpowered by greed",
       "type": "scripture",
       "source": "bhagavad-gita 1.38",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -993,13 +1035,13 @@
       "fact": "Śrīdhara: to be killed unresisting would be the greater good, since no sin would follow",
       "type": "commentary",
       "source": "Śrīdhara's Subodhinī on Gītā 1.46 (numbered 1.45 on the page), the teacher's own Sanskrit, with the chapter's other Vaiṣṇava commentaries: https://advocatetanmoy.com/bhagabat-gita-vaishnava-commentaries/",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Baladeva: the resolve to kill is expiated by giving up life without resistance",
       "type": "commentary",
       "source": "Baladeva's Gītā-bhūṣaṇa on Gītā 1.46 (numbered 1.45 on the page), the teacher's own Sanskrit, with the chapter's other Vaiṣṇava commentaries: https://advocatetanmoy.com/bhagabat-gita-vaishnava-commentaries/",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -1013,25 +1055,25 @@
       "fact": "Rāmānuja: Arjuna, high-minded, most kind, a friend to his kin, supremely righteous, though he and his brothers had been the target of plots such as the burning of the lac-house, was overcome by love and compassion and by fear over dharma and adharma, and sat down, casting aside bow and arrows",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya, English edited by U.Ve. Sri Rama Ramanuja Achari: https://www.vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf, the commentary after 1.47",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The plot to burn the Pāṇḍavas in the house of lac",
       "type": "scripture",
       "source": "mahabharata 1.2.103; 1.95.71",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Baladeva: the desire to know the Self arises in one who is non-violent and moved by compassion, and this the first chapter shows",
       "type": "commentary",
       "source": "Baladeva's Gītā-bhūṣaṇa on Gītā 1.47 (numbered 1.46 on the page), the teacher's own Sanskrit, with the chapter's other Vaiṣṇava commentaries: https://advocatetanmoy.com/bhagabat-gita-vaishnava-commentaries/",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Arjuna at the end: my delusion is gone; I shall do as you say",
       "type": "scripture",
       "source": "bhagavad-gita 18.73",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -1051,5 +1093,6 @@
   "1.39": "the second half of the question opened at 1.38",
   "1.43": "sums up the argument on family dharma opened at 1.40–1.42"
  },
- "checked": false
+ "checked": true,
+ "applied": true
 }

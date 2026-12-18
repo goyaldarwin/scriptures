@@ -2,14 +2,15 @@
  "notes": {
   "2.1": [
    {
-    "hi": "पिछले अध्यायमें अर्जुन धनुष-बाण रखकर रथमें बैठ गये थे। यहाँ उनकी दशा उनकी आँखोंसे दिखायी गयी है: वे भरी हुई हैं और ठीक-ठीक देख नहीं पा रहीं। उन्हें जिस करुणाने घेरा है वह अपनोंके लिये है। अबतक श्रीकृष्ण चुपचाप सुनते रहे; अब वे बोलते हैं।",
-    "en": "At the end of the last chapter Arjuna laid down his bow and sat in the chariot. Here his state is shown through his eyes: they are full, and can no longer see clearly. The compassion that has seized him is for his own people. Kṛṣṇa has listened in silence until now; here he begins to speak.",
+    "hi": "पिछले अध्यायमें अर्जुन धनुष-बाण रखकर रथमें बैठ गये थे। यहाँ उनकी दशा उनकी आँखोंसे दिखायी गयी है: वे भरी हुई हैं और ठीक-ठीक देख नहीं पा रहीं। उन्हें जिस करुणाने घेरा है वह अपनोंके लिये है। जबतक अर्जुन अपना दुःख कहते रहे, श्रीकृष्ण चुपचाप सुनते रहे; उत्तर अब आरम्भ होता है।",
+    "en": "At the end of the last chapter Arjuna laid down his bow and sat in the chariot. Here his state is shown through his eyes: they are full, and can no longer see clearly. The compassion that has seized him is for his own people. While Arjuna poured out his grief, Kṛṣṇa listened in silence; here his answer begins.",
     "facts": [
      {
-      "fact": "Arjuna, seeing his own people, is filled with compassion; he casts aside bow and arrows and sits down; at 2.1 Madhusūdana speaks to him",
+      "fact": "Arjuna, seeing his own people, is filled with compassion and speaks from 1.28 to 1.46 with no answer from Kṛṣṇa, whose only words before were at 1.25; he casts aside bow and arrows and sits down; at 2.1 Madhusūdana speaks to him",
       "type": "scripture",
-      "source": "bhagavad-gita 1.28, 1.47 and 2.1",
-      "check": null
+      "source": "bhagavad-gita 1.25, 1.28–1.47 and 2.1",
+      "check": "corrected",
+      "was": "the commentary said Kṛṣṇa had been silent until now; he speaks at 1.25"
      }
     ]
    }
@@ -23,27 +24,28 @@
       "fact": "Arjuna argued from sin, family and the rites of the forefathers; the Lord asks where the dejection has come from at such an hour, and calls it ignoble, not leading to heaven, and disgraceful",
       "type": "scripture",
       "source": "bhagavad-gita 1.36–1.46 and 2.2",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "2.3": [
    {
-    "hi": "कठोर शब्द है, और जानबूझकर चुना गया है। “क्लैब्य”का सीधा अर्थ नपुंसकता है; उससे साहसका टूट जाना भी कहा जाता है। योद्धासे योद्धाकी ही भाषामें बात हो रही है। पर उसी साँसमें भरोसा भी है: यह तुम्हें शोभा नहीं देता, यानी यह तुम्हारा असली रूप नहीं। अर्जुनको अपना दुःख महान् और पवित्र लग रहा था; श्रीकृष्ण उसे हृदयकी छोटी-सी दुर्बलता कहते हैं, जिसे झाड़कर उठा जा सकता है।",
-    "en": "The word is harsh, and chosen to be. Klaibya means impotence, and from that a failure of courage; a warrior is being spoken to in a warrior's language. Yet trust comes in the same breath: this does not suit you, so it is not what you really are. Arjuna felt his grief to be something large and holy. Kṛṣṇa calls it a small weakness of the heart, which a man can shake off and stand up.",
+    "hi": "कठोर शब्द है, और जानबूझकर चुना गया है। “क्लैब्य”का सीधा अर्थ नपुंसकता है; उससे साहसका टूट जाना भी कहा जाता है। योद्धासे योद्धाकी ही भाषामें बात हो रही है। पर उसी साँसमें भरोसा भी है: यह तुम्हें शोभा नहीं देता, यानी यह तुम्हारा असली रूप नहीं। अर्जुन अपने दुःखके पक्षमें धर्मकी बड़ी-बड़ी बातें कह चुके थे; श्रीकृष्ण उसे हृदयकी छोटी-सी दुर्बलता कहते हैं, जिसे झाड़कर उठा जा सकता है।",
+    "en": "The word is harsh, and chosen to be. Klaibya means impotence, and from that a failure of courage; a warrior is being spoken to in a warrior's language. Yet trust comes in the same breath: this does not suit you, so it is not what you really are. Arjuna had defended his grief with large arguments about dharma. Kṛṣṇa calls it a small weakness of the heart, which a man can shake off and stand up.",
     "facts": [
      {
       "fact": "klaibya: impotence; also unmanliness, weakness, timidity, cowardice",
       "type": "language",
       "source": "Monier-Williams, under klaibya (tools/meanings/sanskrit_dict.py look क्लैब्य)",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "The Lord says it does not befit Arjuna, calls it a petty weakness of heart, and tells him to cast it off and stand",
+      "fact": "Arjuna argued from dharma and sin; the Lord says this does not befit him, calls it a petty weakness of heart, and tells him to cast it off and stand",
       "type": "scripture",
-      "source": "bhagavad-gita 2.3",
-      "check": null
+      "source": "bhagavad-gita 1.36–1.46 and 2.3",
+      "check": "corrected",
+      "was": "the commentary said Arjuna felt his grief to be large and holy, which no verse says"
      }
     ]
    }
@@ -57,27 +59,34 @@
       "fact": "Arjuna says Bhīṣma and Droṇa deserve worship, not arrows; the Lord later answers from the kṣatriya's own dharma",
       "type": "scripture",
       "source": "bhagavad-gita 2.4, with 1.26 and 2.31",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "2.5": [
    {
-    "hi": "अर्जुन अपने मनमें दो जीवन तौलते हैं। एकमें हाथमें भिक्षापात्र है पर हाथ साफ हैं; दूसरेमें राजसुख है पर हर कौरपर गुरुओंका रक्त लगा है। उनका मन पहलेकी ओर झुकता है। भिक्षापर जीना संन्यासी और ब्रह्मचारीका मार्ग था, क्षत्रियका नहीं। शंकराचार्य आगे यही बताते हैं: शोक और मोहमें पड़कर मनुष्य अपना धर्म छोड़ता है और दूसरेका धर्म उसे अच्छा लगने लगता है।",
-    "en": "Arjuna weighs two lives. In one he holds a begging bowl, but his hands are clean. In the other he has a king's pleasures, with his teachers' blood on every mouthful. His heart leans to the first. Living on alms was the way of the renouncer and the student, not of a warrior. Śaṅkara points to just this a little later: in grief and delusion a man lets go of his own duty, and another's begins to look better to him.",
+    "hi": "अर्जुन अपने मनमें दो जीवन तौलते हैं। एकमें हाथमें भिक्षापात्र है पर हाथ साफ हैं; दूसरेमें राजसुख है पर हर कौरपर गुरुओंका रक्त लगा है। उनका मन पहलेकी ओर झुकता है। भिक्षापर जीना संन्यासी और ब्रह्मचारीका मार्ग था, क्षत्रियका नहीं। शंकराचार्य आगे यही बताते हैं: शोक और मोहमें पड़कर मनुष्य अपना धर्म छोड़ देता है; अर्जुन भी युद्ध छोड़कर भिक्षाके, यानी दूसरेके धर्मकी ओर मुड़ गये।",
+    "en": "Arjuna weighs two lives. In one he holds a begging bowl, but his hands are clean. In the other he has a king's pleasures, with his teachers' blood on every mouthful. His heart leans to the first. Living on alms was the way of the renouncer and the student, not of a warrior. Śaṅkara points to just this a little later: in grief and delusion a man lets go of his own duty, and so Arjuna turned from war to alms, which is another's way.",
     "facts": [
      {
-      "fact": "Śaṅkara: overcome by grief and delusion, Arjuna, though he had of himself set about the kṣatriya's duty of war, turned from it and took to another's way, living on alms",
+      "fact": "Śaṅkara: a mind seized by grief and delusion abandons its own duty and takes to what is forbidden; so Arjuna, though he had of himself set about the kṣatriya's duty of war, turned from it and took to another's way, living on alms",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 2.10–2.11 (the introduction to the teaching) (Sanskrit: https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html; English: https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_2.php)",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary had Śaṅkara say that another's duty begins to look better; he says that one's own is abandoned and that Arjuna took to another's"
      },
      {
       "fact": "It is better to live on alms than to enjoy pleasures smeared with the gurus' blood",
       "type": "scripture",
       "source": "bhagavad-gita 2.5",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "Renouncers who know the Self go about begging alms; a student of the Veda (brahmacārin) begs his food",
+      "type": "scripture",
+      "source": "brihadaranyaka-upanishad 3.5.1; chandogya-upanishad 4.3.5",
+      "check": "confirmed"
      }
     ]
    }
@@ -91,7 +100,7 @@
       "fact": "Arjuna says he does not know whether winning or losing is better, as he would not wish to live after killing those before him; he then asks as a disciple",
       "type": "scripture",
       "source": "bhagavad-gita 2.6–2.7",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -105,39 +114,39 @@
       "fact": "Arjuna says his mind is confused about dharma, asks for what is certainly good, calls himself a disciple and takes refuge; the Lord's teaching begins at 2.11",
       "type": "scripture",
       "source": "bhagavad-gita 2.7 and 2.11",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Arjuna says his delusion is gone and he will do as the Lord says",
       "type": "scripture",
       "source": "bhagavad-gita 18.73",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "śreyas, the good, is one thing and preyas, the pleasant, another",
       "type": "scripture",
       "source": "katha-upanishad 1.2.1–1.2.2",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "2.8": [
    {
-    "hi": "अर्जुन राज्यको ठुकरा नहीं रहे; वे उसका माप ले रहे हैं। मान लो पूरी पृथ्वी मिल जाय, देवताओंका राज्य भी मिल जाय, तब भी यह शोक वहीं रहेगा। यानी जो दुःख भीतर है, वह बाहरकी किसी वस्तुसे नहीं मिटता। इसीलिये श्रीकृष्ण उन्हें नया लाभ नहीं दिखायेंगे; वे शोककी जड़, यानी अपने-आपको न जाननेकी बात उठायेंगे।",
+    "hi": "अर्जुन राज्यको ठुकरा नहीं रहे; वे उसका माप ले रहे हैं। मान लो पूरी पृथ्वी मिल जाय, देवताओंका राज्य भी मिल जाय, तब भी यह शोक वहीं रहेगा। यानी जो दुःख भीतर है, वह बाहरकी किसी वस्तुसे नहीं मिटता। इसीलिये श्रीकृष्ण आरम्भमें उन्हें कोई नया लाभ नहीं दिखायेंगे; वे शोककी जड़, यानी अपने-आपको न जाननेकी बात उठायेंगे।",
     "en": "Arjuna is not scorning a kingdom; he is taking its measure. Suppose the whole earth were his, and lordship over the gods as well: this grief would still be there. A sorrow that lies within is not removed by anything gained outside. That is why Kṛṣṇa will not begin by offering him some better prize. He will go to the root of the grief, which is not knowing who one is.",
     "facts": [
      {
       "fact": "Neither a kingdom on earth nor lordship over the gods would remove the grief; the Lord answers with knowledge of the Self",
       "type": "scripture",
       "source": "bhagavad-gita 2.8 and 2.11–2.30",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: grief and delusion are the seed of worldly existence, and only knowledge of the Self ends them",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 2.10–2.11 (the introduction to the teaching) (Sanskrit: https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html; English: https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_2.php)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -151,79 +160,87 @@
       "fact": "Having asked to be taught, Arjuna says he will not fight and falls silent",
       "type": "scripture",
       "source": "bhagavad-gita 2.7 and 2.9",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "2.10": [
    {
-    "hi": "रोते हुए मित्रके सामने मुस्कान क्यों? रामानुजाचार्य इसे हलके परिहासकी मुस्कान मानते हैं: अर्जुन शरीर और आत्माके भेदपर टिकी धर्मकी बातें भी कर रहे थे और शोकमें डूबे भी थे। जो बात अर्जुनको पहाड़ लगती है, भगवान्‌को उसका हल दीख रहा है। और यह सब दोनों सेनाओंके बीच होता है। यह ज्ञान किसी शान्त आश्रममें नहीं, वहाँ दिया गया जहाँ निर्णय टाला नहीं जा सकता था।",
-    "en": "Why smile at a friend in tears? Rāmānuja takes it as the smile of gentle jest: Arjuna was talking of a dharma that rests on the soul being other than the body, and was drowned in grief all the same. What looks like a mountain to Arjuna, the Lord already sees through. And all this happens between two armies. The teaching is given where a decision cannot be put off, and not in some quiet hermitage.",
+    "hi": "रोते हुए मित्रके सामने मुस्कान क्यों? रामानुजाचार्य इसे परिहासकी मुस्कान मानते हैं: अर्जुन शरीर और आत्माके भेदपर टिकी धर्मकी बातें भी कर रहे थे और शोकमें डूबे भी थे। जो बात अर्जुनको पहाड़ लगती है, भगवान्‌को उसका हल दीख रहा है। और यह सब दोनों सेनाओंके बीच होता है। यह ज्ञान किसी शान्त आश्रममें नहीं, वहाँ दिया गया जहाँ निर्णय टाला नहीं जा सकता था।",
+    "en": "Why smile at a friend in tears? Rāmānuja takes it as a smile of jest: Arjuna was talking of a dharma that rests on the soul being other than the body, and was drowned in grief all the same. What looks like a mountain to Arjuna, the Lord already sees through. And all this happens between two armies. The teaching is given where a decision cannot be put off, and not in some quiet hermitage.",
     "facts": [
      {
       "fact": "Rāmānuja: the Lord speaks as if in jest, seeing Arjuna torn between contradictory ideas, his view of duty resting on the self being distinct from the body",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 2.10, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "check": "corrected",
+      "was": "the jest was called gentle; the translation says “as if in jest”, “by way of ridicule”"
      },
      {
       "fact": "The Lord speaks to Arjuna as he despairs between the two armies",
       "type": "scripture",
       "source": "bhagavad-gita 2.10",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "2.11": [
    {
-    "hi": "उपदेशका पहला वाक्य ही निदान है: बातें ज्ञानीकी, शोक अज्ञानीका। शंकराचार्यके अनुसार भीष्म और द्रोण शोकके योग्य नहीं, क्योंकि उनका आचरण उत्तम है और अपने असली रूपमें वे नित्य हैं। दुःखकी जड़ है “मैं इनका, ये मेरे” वाला भाव, और वह आत्माको जाननेसे ही कटती है; पण्डित वही है जो आत्माको जानता है। रामानुजाचार्यके अनुसार जो शरीर और आत्मा दोनोंका स्वभाव जानता है, उसे किसीके लिये शोकका कारण नहीं मिलता: शरीर नाशवान् ही है और आत्मा मिटता नहीं। यहाँ प्रेम करनेसे नहीं रोका गया; गलत समझसे उपजे शोकसे रोका गया है।",
-    "en": "The first sentence of the teaching is a diagnosis: the words are a wise man's, the grief is not. Bhīṣma and Droṇa need no mourning, says Śaṅkara, for their conduct is good and in their true nature they are eternal. The root of the pain is the feeling “I am theirs, they are mine”, and only knowing the Self cuts it; the wise are those who know the Self. For Rāmānuja, whoever knows what body and soul each are finds no cause to grieve: the body is bound to pass, and the soul does not perish. Love is not forbidden here, only the sorrow that comes of misunderstanding.",
+    "hi": "उपदेशका पहला वाक्य ही निदान है: बातें ज्ञानीकी, शोक अज्ञानीका। शंकराचार्यके अनुसार भीष्म और द्रोण शोकके योग्य नहीं, क्योंकि उनका आचरण उत्तम है और अपने असली रूपमें वे नित्य हैं। दुःखकी जड़ है “मैं इनका, ये मेरे” वाला भाव, और वह आत्माको जाननेसे ही कटती है; पण्डित वही है जो आत्माको जानता है। रामानुजाचार्यके अनुसार जो शरीर और आत्मा दोनोंका स्वभाव जानता है, उसे किसीके लिये शोकका कारण नहीं मिलता: शरीर नाशवान् ही है और आत्मा मिटता नहीं। श्लोक मरे हुओं और जीवितों, दोनोंकी बात करता है: अर्जुन तो उनके लिये रो रहे हैं जो अभी सामने खड़े हैं।",
+    "en": "The first sentence of the teaching is a diagnosis: the words are a wise man's, the grief is not. Bhīṣma and Droṇa need no mourning, says Śaṅkara, for their conduct is good and in their true nature they are eternal. The root of the pain is the feeling “I am theirs, they are mine”, and only knowing the Self cuts it; the wise are those who know the Self. For Rāmānuja, whoever knows what body and soul each are finds no cause to grieve: the body is bound to pass, and the soul does not perish. The verse speaks of the living as well as the dead: Arjuna is weeping for men who still stand before him.",
     "facts": [
      {
       "fact": "Śaṅkara: Bhīṣma, Droṇa and the rest are not to be grieved for, being of good conduct and eternal in their true nature; paṇḍitas are those who know the Self; the grief came from “I am theirs, they are mine”, and knowledge of the Self ends it",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 2.11, with its introduction (Sanskrit: https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html; English: https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_2.php)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: those who know the true nature of body and self grieve neither for bodies nor for selves",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 2.11, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "The wise grieve neither for the dead nor for the living; those for whom Arjuna grieves stand arrayed before him",
+      "type": "scripture",
+      "source": "bhagavad-gita 2.6 and 2.11",
+      "check": "confirmed"
      }
     ]
    }
   ],
   "2.12": [
    {
-    "hi": "मृत्युका डर मानकर चलता है कि हम कभी नहीं थे और कभी नहीं रहेंगे। श्रीकृष्ण यह मान्यता ही हटा देते हैं। पर ये नित्य रहनेवाले “हम सब” कौन हैं? शंकराचार्यके अनुसार आत्मा एक है; “हम” अनेक शरीरोंको देखकर कहा गया, और शरीरोंके आने-जानेसे आत्मा नहीं आता-जाता। रामानुजाचार्यके अनुसार भगवान् स्वयं “मैं”, “तुम” और “ये” अलग-अलग कहते हैं, इसलिये सबके स्वामी ईश्वर और उनके अधीन अनेक जीवोंका भेद सच्चा है। मध्वाचार्यके अनुसार भगवान्‌की नित्यता तो जानी हुई है; यहाँ मुख्य बात यह है कि उनसे भिन्न और उनपर निर्भर जीव भी नित्य हैं। तीनोंमें एक बात समान है: जिनके लिये अर्जुन रो रहे हैं, वे मिटनेवाले नहीं।",
-    "en": "The fear of death assumes that once we were not and one day we shall not be. Kṛṣṇa takes that assumption away. But who are this “we all” who never end? For Śaṅkara the Self is one; “we” is said with the many bodies in view, and their coming and going leaves it untouched. For Rāmānuja the Lord himself says “I”, “you” and “these”, so God, the ruler of all, and the many souls under him are truly different. For Madhva the Lord's eternity is already known; the point is that the souls too, distinct from him and dependent on him, are eternal. All three agree that those for whom Arjuna weeps will not be wiped out.",
+    "hi": "मृत्युका डर मानकर चलता है कि हम कभी नहीं थे और कभी नहीं रहेंगे। श्रीकृष्ण यह मान्यता ही हटा देते हैं। पर ये नित्य रहनेवाले “हम सब” कौन हैं? शंकराचार्यके अनुसार आत्मा एक है; “हम” अनेक शरीरोंको देखकर कहा गया, और शरीरोंके आने-जानेसे आत्मा नहीं आता-जाता। रामानुजाचार्यके अनुसार भगवान् स्वयं “मैं”, “तुम” और “ये” अलग-अलग कहते हैं, इसलिये सबके स्वामी ईश्वर और उनके अधीन अनेक जीवोंका भेद सच्चा है। मध्वाचार्यके अनुसार भगवान्‌की नित्यता तो जानी हुई है; यहाँ मुख्य बात यह है कि अर्जुन और ये राजा भी नित्य हैं। इसी अध्यायकी व्याख्यामें वे आगे कहते हैं कि नित्य होते हुए भी जीव भगवान्‌से भिन्न और उन्हींके अधीन है। तीनोंमें एक बात समान है: जिनके लिये अर्जुन रो रहे हैं, वे मिटनेवाले नहीं।",
+    "en": "The fear of death assumes that once we were not and one day we shall not be. Kṛṣṇa takes that assumption away. But who are this “we all” who never end? For Śaṅkara the Self is one; “we” is said with the many bodies in view, and their coming and going leaves it untouched. For Rāmānuja the Lord himself says “I”, “you” and “these”, so God, the ruler of all, and the many souls under him are truly different. For Madhva the Lord's eternity is already known; the point is that Arjuna and these kings are eternal too. Further on in the same chapter he says that the soul, though eternal, is distinct from the Lord and depends on him. All three agree that those for whom Arjuna weeps will not be wiped out.",
     "facts": [
      {
       "fact": "Śaṅkara: the Self is eternal through past, present and future, though bodies arise and perish; the plural follows the difference of bodies and does not mean a difference of selves",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 2.12 (Sanskrit: https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html; English: https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_2.php)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: the Lord of all has always existed, and so have the selves under his rule; the words “I”, “you”, “these” and “all” show that the difference between the Lord and the selves, and among the selves, is real",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 2.12, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: the Lord's eternity is self-evident, so the verse chiefly shows that Arjuna and the kings too are eternal",
       "type": "commentary",
       "source": "Madhva's commentary on 2.12, English translation (https://www.bhagavad-gita.us/bhagavad-gita-2-12/)",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "Madhva: the jīva and the Lord are both eternal and eternally distinct, the jīva always dependent on him",
+      "fact": "Madhva, further on in chapter 2: the soul and the Lord, though both eternal, are entirely different, the Lord alone being independent and all else subject to him",
       "type": "commentary",
       "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya, the passage on the difference of the Lord and the soul, under chapter 2, English translation (https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_31)",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary gave the distinctness and dependence as his point on this verse; on 2.12 he speaks only of eternity"
      }
     ]
    }
@@ -237,13 +254,13 @@
       "fact": "Śaṅkara: the Self does not perish when childhood ends nor is it born with youth; it is seen to pass unchanged to the next state, and so it comes to another body",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 2.13 (Sanskrit: https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html; English: https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_2.php)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: the eternal selves are bound to bodies by beginningless karma; release comes by doing one's duties without attachment to their fruit",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 2.13, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -257,19 +274,19 @@
       "fact": "Śaṅkara: cold is at times pleasant and at times painful, whereas pleasure and pain are fixed in nature; having a beginning and an end they are impermanent, so bear them without joy or dejection",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 2.14 (Sanskrit: https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html; English: https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_2.php)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: pleasures and pains come and go and are absent in deep sleep, so they do not belong to consciousness itself; they arise when it identifies itself with the body",
       "type": "commentary",
       "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya, on 2.14, English translation (https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_20)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: contacts give pleasure and pain but come and go; a person of courage should endure them while doing his duty",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 2.14, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -283,39 +300,40 @@
       "fact": "Śaṅkara: the wise one, the same in pleasure and pain and unshaken because he sees the eternal Self, becomes fit for immortality, that is, liberation",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 2.15 (Sanskrit: https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html; English: https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_2.php)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: one who regards unavoidable pain like pleasure and does his duty without attachment to the result attains immortality",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 2.15, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "2.16": [
    {
-    "hi": "यही उपदेशकी नींव है: जो सच है, वह मिटता नहीं। पर सत् और असत् किसे कहें, इसपर आचार्य अलग हैं। शंकराचार्य घड़ेको देखते हैं: मिट्टी हटा दो तो घड़ा कहीं नहीं मिलता। हर अनुभवमें वस्तुएँ बदलती हैं, “है” बना रहता है; वही सत् आत्मा है, और बदलते रूप मृगतृष्णाके जलकी तरह केवल दीखते हैं। रामानुजाचार्यके लिये असत्‌का अर्थ झूठा नहीं, नाशवान् है: नष्ट होना शरीरका स्वभाव है, न नष्ट होना आत्माका। मध्वाचार्य पंक्तिको अलग ढंगसे पढ़ते हैं: प्रकृति भी, जिसे यहाँ असत् कहा गया, और सत् ब्रह्म भी, दोनों नित्य हैं। वे एक और अर्थ देते हैं: बुरे कर्मसे सुख नहीं होता, भलेसे दुःख नहीं होता।",
-    "en": "This is the ground of the whole teaching: what is real does not come to an end. The teachers differ on what “real” and “unreal” name here. Śaṅkara looks at a pot: take away the clay and no pot is found. In every experience the things change while “it is” remains; that is the Self, and the changing shapes only appear, like water in a mirage. For Rāmānuja unreal does not mean false but perishable: perishing is the nature of the body, not perishing the nature of the soul. Madhva reads the line another way: nature (prakṛti), called asat here, and Brahman, the real, are both without end. He gives a second sense too: no happiness comes of a bad deed and no sorrow of a good one.",
+    "hi": "यही उपदेशकी नींव है: जो सच है, वह मिटता नहीं। पर सत् और असत् किसे कहें, इसपर आचार्य अलग हैं। शंकराचार्य घड़ेको देखते हैं: मिट्टी हटा दो तो घड़ा कहीं नहीं मिलता। हर अनुभवमें वस्तुएँ बदलती हैं, “है” बना रहता है; वही सत् आत्मा है, और बदलते रूप मृगतृष्णाके जलकी तरह केवल दीखते हैं। रामानुजाचार्यके लिये असत्‌का अर्थ झूठा नहीं, नाशवान् है: नष्ट होना शरीरका स्वभाव है, न नष्ट होना आत्माका। मध्वाचार्य पंक्तिको अलग ढंगसे पढ़ते हैं: प्रकृति भी, जिसे यहाँ असत् कहा गया, और सत् यानी परम सत्य भी, दोनों नित्य हैं। वे एक और अर्थ देते हैं: बुरे कर्मसे सुख नहीं होता, भलेसे दुःख नहीं होता।",
+    "en": "This is the ground of the whole teaching: what is real does not come to an end. The teachers differ on what “real” and “unreal” name here. Śaṅkara looks at a pot: take away the clay and no pot is found. In every experience the things change while “it is” remains; that is the Self, and the changing shapes only appear, like water in a mirage. For Rāmānuja unreal does not mean false but perishable: perishing is the nature of the body, not perishing the nature of the soul. Madhva reads the line another way: nature (prakṛti), called asat here, and the supreme Truth, called sat, are both without end. He gives a second sense too: no happiness comes of a bad deed and no sorrow of a good one.",
     "facts": [
      {
       "fact": "Śaṅkara: a pot is not found apart from clay, so the effect is unreal, appearing falsely like mirage-water; the cognition “it is” stays constant while the cognition of pot and the like varies; the real is the Self",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 2.16 (Sanskrit: https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html; English: https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_2.php)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: the unreal is the body, whose nature is to perish; the real is the self, whose nature is not to perish; the doctrine of the pre-existent effect is not the subject here",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 2.16, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "Madhva: asat is prakṛti and sat is Brahman, and neither is ever destroyed, for the Viṣṇu Purāṇa calls prakṛti, puruṣa and time eternal; also, no happiness comes from unrighteous acts and no unhappiness from righteous ones",
+      "fact": "Madhva: asat is prakṛti and sat is the supreme Truth, and both are eternal, for the Viṣṇu Purāṇa calls prakṛti, puruṣa and time eternal; also, no happiness comes from unrighteous acts and no unhappiness from righteous ones",
       "type": "commentary",
       "source": "Madhva's commentary on 2.16, English translation (https://www.bhagavad-gita.us/bhagavad-gita-2-16/)",
-      "check": null
+      "check": "corrected",
+      "was": "sat was given as Brahman; the translation cited says the Ultimate Truth"
      }
     ]
    }
@@ -329,13 +347,13 @@
       "fact": "Śaṅkara: Brahman pervades all this as space pervades; it has no parts and so no loss; not even God can destroy the Self, for the Self is Brahman",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 2.17 (Sanskrit: https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html; English: https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_2.php)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: the self, subtler than insentient matter, pervades it; destroyers such as weapons and fire act by entering what is grosser than themselves, so they cannot destroy it",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 2.17, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -349,13 +367,13 @@
       "fact": "Śaṅkara: “fight” does not enjoin war: Arjuna was already engaged in it and stopped through grief and delusion, so the Lord only removes the obstacle and restates; the Gītā is for removing grief and delusion",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 2.18 (Sanskrit: https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html; English: https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_2.php)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: the body is a compound and an instrument for experiencing karma, so it ends; the self is not a compound, it is the knower and not an object of measurement, so it is eternal",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 2.18, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -369,25 +387,25 @@
       "fact": "Śaṅkara: the Self, being changeless, is neither agent nor object of the act of killing; those who take it so through the notion of “I” in the body do not know the Self",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 2.19 (Sanskrit: https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html; English: https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_2.php)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: to slay means to separate the self from the body, not to destroy the self; the scriptural prohibitions of injury concern this separation",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 2.19, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: embodied beings are not independent, so they cannot kill of their own initiative, and being eternal they cannot be killed",
       "type": "commentary",
-      "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya, on 2.18–2.22, English translation (https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_45)",
-      "check": null
+      "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya, the passage on the slayer and the slain (2.19), between those on 2.18 and 2.22, English translation (https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_45)",
+      "check": "confirmed"
      },
      {
       "fact": "The same thought in nearly the same words: the one who thinks he kills and the one who thinks himself killed both do not understand; it neither kills nor is killed",
       "type": "scripture",
       "source": "katha-upanishad 1.2.19",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -401,19 +419,19 @@
       "fact": "Śaṅkara: the six changes, birth, existence, growth, transformation, decay and death, are all denied of the Self; purāṇa means new even of old, for having no parts it does not grow",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 2.20 (Sanskrit: https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html; English: https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_2.php)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: birth and death belong to bodies; even the bodies of Brahmā and others arising and perishing at the beginning and end of an age do not touch the self, which is ancient and ever new",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 2.20, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Naciketā asks Yama what there is after death; Yama says the Self is not born and does not die, and is not killed when the body is killed",
       "type": "scripture",
       "source": "katha-upanishad 1.1.20 and 1.2.18",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -427,13 +445,13 @@
       "fact": "Śaṅkara: “how” and “whom” express denial, not a question; for the knower of the changeless Self no action is possible, slaying being only an example, and action is enjoined for the one who does not know",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 2.21 (Sanskrit: https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html; English: https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_2.php)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: one who knows the self to be indestructible cannot think “I slay” or “I cause to be slain”; such remorse comes from ignorance of the self",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 2.21, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -447,19 +465,19 @@
       "fact": "Śaṅkara: like a man changing worn clothes for new, the embodied Self leaves old bodies and takes new ones, itself remaining changeless",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 2.22 (Sanskrit: https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html; English: https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_2.php)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: scripture says those who give up the body in a righteous war gain better bodies, so it is a cause for joy, like putting on new garments",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 2.22, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: the soul's repeated taking and leaving of bodies is what is called birth and death, so it should not cause sorrow",
       "type": "commentary",
       "source": "Madhva's commentary on 2.22, English translation (https://www.bhagavad-gita.org/Gita/verse-02-22.html)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -473,33 +491,34 @@
       "fact": "Śaṅkara: because the Self has no parts, weapons cannot divide it, fire cannot reduce it to ash, water cannot loosen its parts by wetting, and wind cannot destroy it by drying up its moisture",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 2.23 (Sanskrit: https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html; English: https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_2.php)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "2.24": [
    {
-    "hi": "पिछले श्लोकने कहा कि ये उसे नहीं काटते; यह कहता है कि वह कट ही नहीं सकता। शंकराचार्य शब्दोंको कड़ीकी तरह जोड़ते हैं: नित्य है, इसलिये सर्वव्यापी; सर्वव्यापी है, इसलिये खम्भेकी तरह स्थिर; स्थिर है, इसलिये अचल। वे यह भी कहते हैं कि इतनी कठिन बात बार-बार अलग शब्दोंमें कहना दोष नहीं, ताकि वह किसी तरह समझमें उतर जाय। रामानुजाचार्यके लिये “सर्वव्यापी”का अर्थ है कि जीव इतना सूक्ष्म है कि हर वस्तुमें प्रवेश कर सके। मध्वाचार्यके अनुसार सर्वव्यापी तो भगवान् विष्णु हैं; छोटा-सा जीव उन्हींके आश्रयमें टिका हुआ है।",
-    "en": "The last verse said that these do not cut it; this one says that it cannot be cut at all. Śaṅkara links the words like a chain: eternal, therefore all-pervading; all-pervading, therefore steady as a post; steady, therefore unmoving. He adds that to say so hard a thing again and again in different words is no fault, if only it may somehow be understood. For Rāmānuja “all-pervading” means that the soul is fine enough to enter everything. For Madhva it is Lord Viṣṇu who pervades all; the soul, small as an atom, rests established in him.",
+    "hi": "पिछले श्लोकने कहा कि ये उसे नहीं काटते; यह कहता है कि वह कट ही नहीं सकता। शंकराचार्य शब्दोंको कड़ीकी तरह जोड़ते हैं: नित्य है, इसलिये सर्वव्यापी; सर्वव्यापी है, इसलिये खम्भेकी तरह स्थिर; स्थिर है, इसलिये अचल। वे यह भी कहते हैं कि इतनी कठिन बात बार-बार अलग शब्दोंमें कहना दोष नहीं, ताकि वह किसी तरह समझमें उतर जाय। रामानुजाचार्य सत्रहवें श्लोकपर बता चुके हैं कि जीव हर वस्तुसे सूक्ष्म है, इसलिये सबमें व्याप्त हो सकता है। मध्वाचार्यके अनुसार सर्वव्यापी तो भगवान् विष्णु हैं; छोटा-सा जीव उन्हींके आश्रयमें टिका हुआ है।",
+    "en": "The last verse said that these do not cut it; this one says that it cannot be cut at all. Śaṅkara links the words like a chain: eternal, therefore all-pervading; all-pervading, therefore steady as a post; steady, therefore unmoving. He adds that to say so hard a thing again and again in different words is no fault, if only it may somehow be understood. Rāmānuja has explained at verse 17 that the soul is finer than every other thing and so can pervade them all. For Madhva it is Lord Viṣṇu who pervades all; the soul, small as an atom, rests established in him.",
     "facts": [
      {
       "fact": "Śaṅkara: being eternal it is all-pervading, being all-pervading it is fixed like a post, being fixed it is unmoving; the repetition is no fault, since the Self is hard to understand and the Lord speaks of it again and again in other words",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 2.24 (Sanskrit: https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html; English: https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_2.php)",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "Rāmānuja: the self pervades all insentient things because it is subtler than they are, and so cannot be cut or burnt by them",
+      "fact": "Rāmānuja: every substance other than the self is grosser than it and can be pervaded by it; the self pervades everything",
       "type": "commentary",
-      "source": "Rāmānuja's Gītā-bhāṣya on 2.17–2.18 and 2.24–2.25, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "source": "Rāmānuja's Gītā-bhāṣya on 2.17–2.18, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
+      "check": "corrected",
+      "was": "given as his explanation of the word in this verse; the translation has no comment on 2.24, and says it at 2.17 and 2.18"
      },
      {
       "fact": "Madhva: the jīva, like an atom, is firmly established in the all-pervading Viṣṇu; pervading everywhere is primarily the Lord's attribute, not the jīva's",
       "type": "commentary",
       "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya, Tātparya-nirṇaya on 2.24, English translation (https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_44)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -513,13 +532,13 @@
       "fact": "Śaṅkara: the Self is unmanifest because it is no object of the senses, and so unthinkable; it is unchanging, unlike milk that turns to curd, because it has no parts",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 2.25 (Sanskrit: https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html; English: https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_2.php)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: the self is not made manifest by the means of knowledge that show things that can be cut and the like; it is different in kind from them, and so cannot be thought of as having their nature",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 2.25, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -533,7 +552,7 @@
       "fact": "Śaṅkara: the verse grants, for argument, the common view that the Self is born with each body and dies with it; even so grief is out of place, since birth and death are unavoidable",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 2.26 (Sanskrit: https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html; English: https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_2.php)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -546,40 +565,41 @@
      {
       "fact": "Rāmānuja: origination and destruction are successive states of one substance: clay is a lump, a jar, a potsherd, powder; the end of one state is the arising of the next",
       "type": "commentary",
-      "source": "Rāmānuja's Gītā-bhāṣya on 2.26–2.27, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "source": "Rāmānuja's Gītā-bhāṣya on 2.27, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: birth and death cannot be averted, and one should not grieve over what cannot be averted",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 2.27 (Sanskrit: https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html; English: https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_2.php)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "2.28": [
    {
-    "hi": "हम कहानीका केवल बीचका पन्ना देख पाते हैं। प्रियजन हमारे पास आये, उससे पहले वे कहाँ थे, हम नहीं जानते; जाते हैं तो कहाँ, यह भी नहीं। शंकराचार्य यहाँ महाभारतका वचन याद करते हैं: वह अनदेखेसे आया और फिर अनदेखेमें चला गया; न वह तुम्हारा है, न तुम उसके; फिर यह व्यर्थ विलाप कैसा? रामानुजाचार्यके अनुसार दीखना और न दीखना प्राणियोंके स्वभावका ही क्रम है। सम्बन्ध झूठे नहीं कहे गये; वे बीचके भागके हैं, यह कहा गया है।",
-    "en": "We see only the middle page of the story. Where were those we love before they came to us? We do not know, nor where they go. Śaṅkara recalls a saying of the Mahābhārata: from the unseen he came, to the unseen he has gone; he is not yours nor you his, so what is this useless weeping? For Rāmānuja, appearing and passing out of sight is the natural course of beings. Our ties are not called false; they are said to belong to the middle part.",
+    "hi": "हम कहानीका केवल बीचका पन्ना देख पाते हैं। प्रियजन हमारे पास आये, उससे पहले वे कहाँ थे, हम नहीं जानते; जाते हैं तो कहाँ, यह भी नहीं। शंकराचार्य यहाँ महाभारतका वचन याद करते हैं: वह अनदेखेसे आया और फिर अनदेखेमें चला गया; न वह तुम्हारा है, न तुम उसके; फिर यह व्यर्थ विलाप कैसा? रामानुजाचार्यके अनुसार दीखना और न दीखना प्राणियोंके स्वभावका ही क्रम है। जो आरम्भमें छिपा था वही अन्तमें छिप जाता है; इसमें कोई अनहोनी नहीं हुई।",
+    "en": "We see only the middle page of the story. Where were those we love before they came to us? We do not know, nor where they go. Śaṅkara recalls a saying of the Mahābhārata: from the unseen he came, to the unseen he has gone; he is not yours nor you his, so what is this useless weeping? For Rāmānuja, appearing and passing out of sight is the natural course of beings. What was hidden at the start is hidden again at the end, and nothing strange has happened.",
     "facts": [
      {
       "fact": "Śaṅkara: beings such as sons and friends are unmanifest before birth and after death; he quotes the Mahābhārata, “adarśanād āpatitaḥ punaś cādarśanaṃ gataḥ; nāsau tava na tasya tvaṃ vṛthā kā paridevanā”",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 2.28 (Sanskrit: https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html; English: https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_2.php)",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary added that our ties are not called false, against the saying it had just quoted (“he is not yours nor you his”)"
      },
      {
       "fact": "The saying is spoken by a brāhmaṇa to King Senajit, who grieves for his son",
       "type": "scripture",
-      "source": "mahabharata 12.174.17 (in the meaning: he came from an unknown state and has gone to an unknown state)",
-      "check": null
+      "source": "mahabharata 12.174.8–9 and 12.174.17",
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: beings have an unknown beginning, a known middle and an unknown end, and follow their own nature, so there is no cause for grief",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 2.28, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -593,19 +613,19 @@
       "fact": "Śaṅkara: someone sees the Self as a wonder, something never seen before; or, the one who sees, speaks of or hears of it is himself like a wonder, one among many thousands; so the Self is hard to understand",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 2.29 (Sanskrit: https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html; English: https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_2.php)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: among countless beings some rare one who has removed the effects of karma by deep meditation realises the self and speaks of it; even among these, true seeing, speaking and hearing are rare",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 2.29, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Many do not even get to hear of the Self, many hear and do not know; rare is its teacher and rare the one who knows it",
       "type": "scripture",
       "source": "katha-upanishad 1.2.7",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -619,19 +639,19 @@
       "fact": "Rāmānuja: the selves in the bodies of gods, men and down to the immovable things are in their own nature alike and eternal; inequality and perishing belong to bodies, so one should not grieve for any being",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 2.30, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the Self, being without parts and eternal, present in every body, cannot be slain even when the body is slain; so do not grieve for Bhīṣma or any being",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 2.30 (Sanskrit: https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html; English: https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_2.php)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The passage opens and closes with the same conclusion: do not grieve",
       "type": "scripture",
       "source": "bhagavad-gita 2.11 and 2.30",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -645,19 +665,19 @@
       "fact": "Śaṅkara: war is the kṣatriya's own natural duty; not departing from dharma, and serving dharma and the protection of the people through conquest of the earth, it is his highest good",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 2.31 (Sanskrit: https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html; English: https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_2.php)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: the immolation of the animal in the Agnīṣomīya rite is not injury, since the Veda says it leaves an inferior body for a better state, as a surgeon's operation benefits the patient; a righteous war likewise",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 2.31, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Valour, not fleeing from battle and lordliness are among the duties of a kṣatriya born of his nature",
       "type": "scripture",
       "source": "bhagavad-gita 18.43",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -671,19 +691,19 @@
       "fact": "Rāmānuja: only kṣatriyas of merit gain such a war, come unsought, the unobstructed means to unbounded happiness",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 2.32, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: come unsought, such a war is an open door to heaven, and the kṣatriyas who gain it are happy",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 2.32 (Sanskrit: https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html; English: https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_2.php)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Those for whom heaven is the highest goal gain no resolute understanding; when merit is spent they return from heaven",
       "type": "scripture",
       "source": "bhagavad-gita 2.42–2.44 and 9.21",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -697,33 +717,34 @@
       "fact": "Arjuna feared sin in killing; the Lord says that refusing this battle forsakes his own dharma and good name and brings sin; 2.47: let there be no attachment to inaction",
       "type": "scripture",
       "source": "bhagavad-gita 1.36, 1.45, 2.33 and 2.47",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: by not fighting this battle, which is in keeping with dharma, he would lose his own dharma and his fame and incur sin",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 2.33 (Sanskrit: https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html; English: https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_2.php)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "2.34": [
    {
-    "hi": "तीन श्लोकोंतक बात यशकी है। आज यह छोटी बात लग सकती है, पर उस योद्धा-समाजमें नाम ही मनुष्यकी साख था: उसीके भरोसे लोग उसके पीछे खड़े होते थे। देह एक बार मरती है; बदनामी पीढ़ियोंतक चलती है। शंकराचार्यके अनुसार धर्मात्मा और शूरवीरके रूपमें जिसका आदर रहा हो, उसके लिये अपकीर्तिसे मृत्यु अच्छी है। यह लोकव्यवहारका तर्क है, अन्तिम सत्य नहीं; अड़तीसवें श्लोकमें यश और अपयशसे ऊपर उठनेकी बात आयेगी।",
-    "en": "For three verses the talk is of good name. That may seem a small matter today, but among those warriors a man's name was his standing, the thing for which others took their place behind him. A body dies once; disgrace is told for generations. For someone honoured as righteous and brave, says Śaṅkara, death is better than infamy. This is an argument from the ways of the world and not the last truth: verse 38 will ask Arjuna to stand even between gain and loss.",
+    "hi": "तीन श्लोकोंतक बात यशकी है। आज यह छोटी बात लग सकती है, पर श्लोक उस मनुष्यकी बात करता है जिसे सब आदरसे देखते आये हैं। देह एक बार मरती है; बदनामी पीढ़ियोंतक चलती है। शंकराचार्यके अनुसार धर्मात्मा और शूरवीरके रूपमें जिसका आदर रहा हो, उसके लिये अपकीर्तिसे मृत्यु अच्छी है। यह लोकव्यवहारका तर्क है, अन्तिम सत्य नहीं; अड़तीसवाँ श्लोक अर्जुनसे लाभ और हानिमें भी समान रहनेको कहेगा।",
+    "en": "For three verses the talk is of good name. That may seem a small matter today, but the verse speaks of a man whom everyone has looked up to. A body dies once; disgrace is told for generations. For someone honoured as righteous and brave, says Śaṅkara, death is better than infamy. This is an argument from the ways of the world and not the last truth: verse 38 will ask Arjuna to stand even between gain and loss.",
     "facts": [
      {
       "fact": "Śaṅkara: for one honoured for qualities such as righteousness and heroism, death is better than infamy",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 2.34 (Sanskrit: https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html; English: https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_2.php)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Three verses speak of disgrace, being thought afraid and slander; 2.38 asks for evenness in gain and loss, victory and defeat",
       "type": "scripture",
       "source": "bhagavad-gita 2.34–2.36 and 2.38",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary said what a good name did among warriors, with no source, and the Hindi had 2.38 speak of fame and ill fame; it speaks of gain and loss"
      }
     ]
    }
@@ -737,19 +758,19 @@
       "fact": "Rāmānuja: Karṇa, Duryodhana and others, who had esteemed Arjuna as a heroic enemy, would think he withdrew from fear, since brave foes do not turn from battle out of affection for kin",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 2.35, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the warriors will think he withdrew from fear, not compassion; his enemies will revile the strength shown in the battle with the Nivātakavacas and others",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 2.35–2.36 (Sanskrit: https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html; English: https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_2.php)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Arjuna tells how he fought and killed the Nivātakavaca demons",
       "type": "scripture",
       "source": "mahabharata 3.170.1–3.172.18",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -763,13 +784,13 @@
       "fact": "Rāmānuja: a righteous war done without attachment to its fruits becomes the means to the highest good, liberation; so rise, resolved that fighting is the means to the goal",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 2.37, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Arjuna did not know whether winning or losing was better; the Lord says either outcome brings gain",
       "type": "scripture",
       "source": "bhagavad-gita 2.6 and 2.37",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -783,13 +804,13 @@
       "fact": "Śaṅkara: equal in pleasure and pain, that is, without liking and aversion; the advice to fight is incidental, following worldly reasoning, the subject being the vision of the supreme Truth",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 2.38 (Sanskrit: https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html; English: https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_2.php)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: knowing the self to be other than the body, free from desire for heaven and the rest, fight as a duty; so you will not incur sin, that is, continued existence in saṃsāra",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 2.38, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -803,19 +824,19 @@
       "fact": "Śaṅkara: Sāṅkhya is the discernment of the supreme Reality, which directly removes the cause of grief and delusion; yoga is the means to it, action without attachment, giving up the pairs of opposites, for the worship of God",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 2.39 (Sanskrit: https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html; English: https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_2.php)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: Sāṅkhya is the truth of the self known by the intellect; yoga is the disposition with which action is done, based on knowledge of the self and leading to liberation",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 2.39, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: Sāṅkhya means knowledge, and yoga means the means",
       "type": "commentary",
       "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya, on 2.39, English translation (https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_51)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -829,13 +850,13 @@
       "fact": "Śaṅkara: unlike farming, the effort begun is not lost, and unlike medical treatment no harm results; even a little saves from the great fear of saṃsāra, marked by birth and death",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 2.40 (Sanskrit: https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html; English: https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_2.php)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: work without desire, begun and interrupted, is not fruitless and brings no fault, whereas rites done for desired ends do when broken off; even a little protects from the great fear of saṃsāra; it is explained further at 6.40",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 2.40, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -849,13 +870,13 @@
       "fact": "Śaṅkara: the resolute understanding is one because it arises from a right means of knowledge, and it cancels the opposed, many-branched notions",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 2.41 (Sanskrit: https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html; English: https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_2.php)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: all the rites of one who seeks liberation are done for that one end, so the understanding is one; rites for desires, with fruits such as heaven, sons, cattle and food, make understandings endless and many-branched",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 2.41, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -869,39 +890,39 @@
       "fact": "Śaṅkara: their speech is like a tree in flower, pleasant to hear; they delight in the Vedic passages that tell of fruits and means, say there is nothing other than rites for heaven and the like, and so wander in saṃsāra",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 2.42–2.43 (Sanskrit: https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html; English: https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_2.php)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: of little knowledge, attached to heaven and the fruits told in the ritual part of the Veda, they say there is no fruit greater than these",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 2.42–2.44, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: they speak only of flowery heavens and do not treat liberation and nearness to Viṣṇu as the goal, though rites for pleasure lead back to birth and death",
       "type": "commentary",
       "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya, Tātparya-nirṇaya on 2.42–2.44, English translation (https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_58)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "2.44": [
    {
-    "hi": "मन एक समयमें दो स्वामियोंका नहीं हो सकता। जिसे भोग और अधिकार खींच रहे हैं, उसके पास निश्चयके लिये जगह ही नहीं बचती; यह दण्ड नहीं, मनका स्वभाव है। श्लोकका चित्र चोरीका है: वह मीठी वाणी चित्तको हर ले जाती है, और मनुष्यको पता भी नहीं चलता। इकतालीसवें श्लोकमें जिस एक निश्चयकी बात थी, वह इसीलिये नहीं बनता। रामानुजाचार्यके अनुसार जो मोक्ष चाहता है, उसे ऐसी चाहवाले कर्मोंमें मन नहीं लगाना चाहिये।",
-    "en": "A mind cannot belong to two masters at once. When enjoyment and power are pulling at someone, no room is left for resolve; that is simply how the mind is, and no punishment. The picture in the verse is of theft: sweet words carry the mind away, and the person does not even notice. This is why the single resolve spoken of in verse 41 never forms. For Rāmānuja, whoever seeks liberation should not set his heart on rites done for such desires.",
+    "hi": "मन एक समयमें दो स्वामियोंका नहीं हो सकता। जिसे भोग और अधिकार खींच रहे हैं, उसके पास निश्चयके लिये जगह ही नहीं बचती; यह दण्ड नहीं, मनका स्वभाव है। श्लोकका चित्र चोरीका है: वह मीठी वाणी चित्तको हर ले जाती है। इकतालीसवें श्लोकमें जिस एक निश्चयकी बात थी, वह इसीलिये नहीं बनता। रामानुजाचार्यके अनुसार जो मोक्ष चाहता है, उसे ऐसी चाहवाले कर्मोंमें मन नहीं लगाना चाहिये।",
+    "en": "A mind cannot belong to two masters at once. When enjoyment and power are pulling at someone, no room is left for resolve; that is simply how the mind is, and no punishment. The picture in the verse is of theft: sweet words carry the mind away. This is why the single resolve spoken of in verse 41 never forms. For Rāmānuja, whoever seeks liberation should not set his heart on rites done for such desires.",
     "facts": [
      {
       "fact": "Śaṅkara: for those attached to enjoyment and power, whose discernment is covered by that speech, the resolute understanding of Sāṅkhya or of yoga does not arise in the mind",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 2.44 (Sanskrit: https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html; English: https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_2.php)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: for those whose knowledge of the self is carried off by that speech the resolute understanding does not arise in the mind; so a seeker of liberation should not be attached to rites for desired objects",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 2.42–2.44, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -915,19 +936,19 @@
       "fact": "Śaṅkara: the Vedas have for their subject saṃsāra, the product of the three guṇas; be without the three guṇas, that is, without desire; for one intent on gaining and keeping, the good is hard to attain",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 2.45 (Sanskrit: https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html; English: https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_2.php)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: the Vedas, because of their great love, teach what is good to people in whom sattva, rajas or tamas prevails, who would otherwise be lost; let sattva increase in you, and give up gaining and keeping",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 2.45, with the question before it, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: the wise rely on the Vedas, become free of the effects of the guṇas and take refuge in Vāsudeva; not the acquiring or possessing of things is forbidden but the desire for them",
       "type": "commentary",
       "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya, Tātparya-nirṇaya on 2.45, English translation (https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_61)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -941,19 +962,19 @@
       "fact": "Śaṅkara: all the purposes of wells and ponds are included in the flood on every side; so the fruit of all Vedic rites is included in the knowledge of the renouncer who knows the supreme Reality, as Chāndogya 4.1.4 and Gītā 4.33 say; before one is fit for steadfastness in knowledge, action must be done",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 2.46 (Sanskrit: https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html; English: https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_2.php)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "As all the lower throws go to the kṛta, the highest throw at dice, so all the good that people do comes to him",
       "type": "scripture",
       "source": "chandogya-upanishad 4.1.4",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: as a thirsty person takes from a reservoir, full on all sides, only as much water as he needs, so a seeker of liberation takes from the Vedas only what is a means to liberation",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 2.46, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -967,51 +988,51 @@
       "fact": "Śaṅkara: your qualification is for action alone, not for steadfastness in knowledge; one who acts from thirst for the fruit becomes the cause of its production, that is, of birth; and do not be attached to inaction, thinking “why act, if its fruit is not desired?”",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 2.47 (Sanskrit: https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html; English: https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_2.php)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: action done without desire for fruit is worship of the Lord and a means to liberation; even when acting, do not think yourself the agent; agency and fruit belong to the guṇas or to the Lord of all",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 2.47, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: only action is the soul's entitlement, since fruits do not come by one's own effort or desire; so even the wise should not desire the fruit",
       "type": "commentary",
       "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya, Bhāṣya on 2.47, English translation (https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_63)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: you and the other jīvas are entitled to action alone; the fruit is in the Lord's power to give; do not be ruled by desire for it or think yourself the Lord",
       "type": "commentary",
       "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya, Tātparya-nirṇaya on 2.47, English translation (https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_65)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "2.48": [
    {
-    "hi": "योग शब्द सुनकर आसन या ध्यान याद आता है; श्रीकृष्ण यहाँ उसका सीधा अर्थ देते हैं: समता। काम सफल हो या न हो, भीतरका काँटा न डोले। शंकराचार्य इसे और भीतर ले जाते हैं: काम ईश्वरके लिये करो, पर यह चाह भी मत रखो कि “ईश्वर मुझपर प्रसन्न हों।” उनके लिये सबसे बड़ी सिद्धि चित्तकी शुद्धि और उससे उपजा ज्ञान है; उसमें भी समान रहो। रामानुजाचार्यके अनुसार राज्य और बन्धुओंकी आसक्ति छोड़कर, जीत और हारमें मनको टिकाये रखना ही योग है।",
+    "hi": "योग शब्द सुनकर आसन या ध्यान याद आता है; श्रीकृष्ण यहाँ उसका सीधा अर्थ देते हैं: समता। काम सफल हो या न हो, भीतरका काँटा न डोले। शंकराचार्य इसे और भीतर ले जाते हैं: काम ईश्वरके लिये करो, पर यह चाह भी मत रखो कि “ईश्वर मुझपर प्रसन्न हों।” जिस सिद्धिकी वे बात करते हैं, वह शुद्ध चित्त और उससे उपजा ज्ञान है; उसमें भी समान रहो। रामानुजाचार्यके अनुसार राज्य और बन्धुओंकी आसक्ति छोड़कर, जीत और हारमें मनको टिकाये रखना ही योग है।",
     "en": "The word yoga brings postures or meditation to mind. Kṛṣṇa gives it a plain meaning here: evenness. Whether the work succeeds or fails, the needle within does not swing. Śaṅkara takes it further inward: work for God, but give up even the wish “may God be pleased with me”. The success he has in mind is a purified heart and the knowledge that comes of it, and one is to be even about that too. For Rāmānuja yoga is to let go of attachment to kingdom and kin, and hold the mind steady in victory and defeat.",
     "facts": [
      {
       "fact": "Śaṅkara: act for God alone, giving up even the attachment “may God be pleased with me”; success is the attaining of knowledge through purity of mind, failure its opposite; evenness in these is yoga",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 2.48 (Sanskrit: https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html; English: https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_2.php)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: giving up attachment to kingdom, kinsmen and the like, do your acts, being the same in success and failure such as victory; yoga is this evenness, steadiness of mind",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 2.48, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: yoga is giving up attachment to the fruit and being the same in success and failure",
       "type": "commentary",
       "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya, on 2.48, English translation (https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_66)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -1025,25 +1046,25 @@
       "fact": "Śaṅkara: action done for fruit, the cause of birth and death, is far inferior to action done with the understanding of evenness; those moved by fruit are pitiable, as Bṛhadāraṇyaka 3.8.10 says",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 2.49 (Sanskrit: https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html; English: https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_2.php)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Whoever departs from this world without knowing this Imperishable is to be pitied (kṛpaṇa)",
       "type": "scripture",
       "source": "brihadaranyaka-upanishad 3.8.10",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: action with the understanding of evenness removes the suffering of saṃsāra and leads to liberation, while action with desire leads to saṃsāra; to seek refuge in understanding is to abide in it",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 2.49, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: to take refuge in understanding is to know Viṣṇu as the refuge, of the ignorant, the wise and the liberated alike",
       "type": "commentary",
       "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya, Tātparya-nirṇaya on 2.49, English translation (https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_67)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -1057,39 +1078,33 @@
       "fact": "Śaṅkara: skill is the evenness of one who does his own duties with his mind given to God; acts whose nature is to bind give up that nature through it; merit and demerit are shed through purity of mind and knowledge; fruits of action are the desirable and undesirable bodies one gets",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 2.50–2.51 (Sanskrit: https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html; English: https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_2.php)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: one with evenness sheds good and evil karma accumulated from time without beginning, the causes of bondage; this yoga is skill in action, attained only by great ability",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 2.50, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "2.51": [
    {
-    "hi": "यह उस मार्गकी मंजिल है जो उन्तालीसवें श्लोकसे चला। अर्जुनने कहा था कि उनका शोक किसी वस्तुसे नहीं मिट सकता; उत्तर वह पद है जहाँ दुःख है ही नहीं। छोड़ना केवल फलको है, कर्मको नहीं; और उसके साथ जन्मका बन्धन भी खुल जाता है। शंकराचार्यके अनुसार यह विष्णुका परम पद, मोक्ष है, और बन्धन जीते-जी ही छूट जाता है। रामानुजाचार्यके अनुसार इस बुद्धिसे कर्म करके फल छोड़नेवाले फिर जन्म लेनेसे छूट जाते हैं और दुःखसे परेके पदको पाते हैं।",
-    "en": "Here is where the path leads that began at verse 39. Arjuna had said that nothing could drive away his grief; the answer is a state in which there is no sorrow. Only the fruit is given up, not the work, and with it the bondage of birth comes undone. For Śaṅkara this is the supreme state of Viṣṇu, liberation, and the bond is loosed while one is still living. For Rāmānuja those who act with this understanding and let go of the fruit are freed from being born again, and reach the place beyond suffering.",
+    "hi": "यह उस मार्गकी मंजिल है जो उन्तालीसवें श्लोकसे चला। अर्जुनने कहा था कि उनका शोक किसी वस्तुसे नहीं मिट सकता; उत्तर वह पद है जहाँ दुःख है ही नहीं। छोड़ना केवल फलको है, कर्मको नहीं; और उसके साथ जन्मका बन्धन भी खुल जाता है। शंकराचार्यके अनुसार यह विष्णुका परम पद, मोक्ष है, और बन्धन जीते-जी ही छूट जाता है।",
+    "en": "Here is where the path leads that began at verse 39. Arjuna had said that nothing could drive away his grief; the answer is a state in which there is no sorrow. Only the fruit is given up, not the work, and with it the bondage of birth comes undone. For Śaṅkara this is the supreme state of Viṣṇu, liberation, and the bond is loosed while one is still living.",
     "facts": [
      {
       "fact": "Śaṅkara: giving up the fruit born of action, the wise are freed from the bondage of birth even while living, and go to the supreme state of Viṣṇu called liberation, free from all affliction",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 2.51 (Sanskrit: https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html; English: https://bharatadesam.com/spiritual/bhagavad_gita/bhagavad_gita_sankara_bhashya_2.php)",
-      "check": null
-     },
-     {
-      "fact": "Rāmānuja: those who with this understanding do action and give up its fruit are freed from the bondage of birth and go to the state free from suffering",
-      "type": "commentary",
-      "source": "Rāmānuja's Gītā-bhāṣya on 2.51, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Arjuna saw nothing that could remove his grief; the teaching of yoga begins at 2.39; at 2.51 the wise reach the state without sorrow",
       "type": "scripture",
       "source": "bhagavad-gita 2.8, 2.39 and 2.51",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -1100,5 +1115,6 @@
   "2.36": "part of the thought on disgrace opened at 2.34; the enemies' words are taken up at 2.35",
   "2.43": "part of the one sentence 2.42–2.44, opened at 2.42"
  },
- "checked": false
+ "checked": true,
+ "applied": true
 }

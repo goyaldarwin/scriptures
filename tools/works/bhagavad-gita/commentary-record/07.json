@@ -9,13 +9,13 @@
       "fact": "Śaṅkara: those who take refuge in the Lord to be free of old age and death know the supreme Brahman, adhyātma (the reality of the inner self) and the whole of action",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 7.29 (Sanskrit): https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: the verse is about seekers of release from old age and death; Brahman here is the self in its pure, essential state",
       "type": "commentary",
       "source": "Rāmānuja's bhāṣya on Gītā 7.29, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -29,19 +29,19 @@
       "fact": "Those whose minds are steadfast, who know the Lord with adhibhūta, adhidaiva and adhiyajña, know him even at the time of death",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 7.30 (Sanskrit): https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: knowing the Lord as connected with sacrifice concerns all classes of aspirants, for the great sacrifices and the daily and occasional rites must not be abandoned",
       "type": "commentary",
       "source": "Rāmānuja's bhāṣya on Gītā 7.30, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Chapter 8 opens with Arjuna asking what these terms mean",
       "type": "scripture",
       "source": "bhagavad-gita 8.1–8.2",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -55,13 +55,13 @@
       "fact": "Śaṅkara speaks of the settling of the seven questions in this chapter",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 8.28 (Sanskrit): https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "8.3–8.4 answer the first six questions; from 8.5 the chapter speaks of the time of departure",
       "type": "scripture",
       "source": "bhagavad-gita 8.1–8.5",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -75,45 +75,46 @@
       "fact": "Śaṅkara: the imperishable is the supreme Self; its being as the inner self in each body is adhyātma; visarga is the giving of offerings to the gods, from which beings arise in order, beginning with rain",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 8.3 (Sanskrit): https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: the Supreme Immutable is primarily Viṣṇu; the creation of elements and souls is the act of Hari",
       "type": "commentary",
       "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya on 8.3–8.4, English translation: https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_207",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: creation is the product of the Lord's will",
       "type": "commentary",
       "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya on 8.3–8.4, English translation: https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_206",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "8.4": [
    {
-    "hi": "जो बदलता और मिटता है, वह अधिभूत है; शरीर, वस्तुएँ, सारा दिखनेवाला जगत्। पर इसी नाशवान् शरीरमें भगवान् कहते हैं: मैं यहीं हूँ। शंकराचार्य वेदवचन याद दिलाते हैं कि यज्ञ विष्णु है; और यज्ञ शरीरसे ही होता है, इसलिये वे शरीरमें हैं। रामानुजाचार्यके अनुसार इन्द्र आदि जिन देवताओंको आहुति मिलती है, उनमें भी पूज्य वही हैं। मध्वाचार्यके अनुसार वे सब यज्ञोंके भोक्ता हैं, और देहमें भीतर रहकर नियन्त्रण करते हैं।",
-    "en": "All that changes and passes away is adhibhūta: the body, our things, the whole visible world. Yet of this same perishing body the Lord says, “I am here.” Śaṅkara recalls the Vedic saying that sacrifice is Viṣṇu; since sacrifice is done with the body, he is in the body. Rāmānuja says that in Indra and the other gods who receive offerings it is he who is worshipped. For Madhva he is the enjoyer of every sacrifice, who lives within the body and governs it.",
+    "hi": "जो बदलता और मिटता है, वह अधिभूत है; शरीर, वस्तुएँ, सारा दिखनेवाला जगत्। पर इसी नाशवान् शरीरमें भगवान् कहते हैं: मैं यहीं हूँ। शंकराचार्य वेदवचन याद दिलाते हैं कि यज्ञ विष्णु है; और यज्ञ शरीरसे ही होता है, इसलिये वे शरीरमें हैं। रामानुजाचार्यके अनुसार इन्द्र आदि जिन देवताओंको आहुति मिलती है, उनमें भी पूज्य वही हैं। मध्वाचार्यके अनुसार वे सब यज्ञोंके भोक्ता हैं, और अन्तर्यामी होकर हर प्राणीके भीतर बसते हैं।",
+    "en": "All that changes and passes away is adhibhūta: the body, our things, the whole visible world. Yet of this same perishing body the Lord says, “I am here.” Śaṅkara recalls the Vedic saying that sacrifice is Viṣṇu; since sacrifice is done with the body, he is in the body. Rāmānuja says that in Indra and the other gods who receive offerings it is he who is worshipped. For Madhva he is the enjoyer of every sacrifice, who dwells within every creature.",
     "facts": [
      {
       "fact": "Śaṅkara: adhiyajña is Viṣṇu, by the śruti “sacrifice is Viṣṇu”; sacrifice is accomplished by the body, so it rests in the body",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 8.4 (Sanskrit): https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: adhiyajña is the one propitiated in sacrifices; Indra and the rest are his manifestations",
       "type": "commentary",
       "source": "Rāmānuja's bhāṣya on Gītā 8.4, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: he is adhiyajña as enjoyer of all sacrifices, and “in the body” marks him as the indweller of beings",
       "type": "commentary",
       "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya on 8.4, English translation: https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_205",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary said that he governs the body; Madhva says here only that he is the indweller of all creatures"
      }
     ]
    }
@@ -127,13 +128,13 @@
       "fact": "Śaṅkara: “my being” is the Vaiṣṇava reality, the truth of Viṣṇu",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 8.5 (Sanskrit): https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: one who departs remembering the Lord attains his state, in accordance with that remembrance",
       "type": "commentary",
       "source": "Rāmānuja's bhāṣya on Gītā 8.5, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -147,19 +148,19 @@
       "fact": "Rāmānuja: King Bharata became a deer through remembering one at death; the last thought is of what was most often dwelt on in life",
       "type": "commentary",
       "source": "Rāmānuja's bhāṣya on Gītā 8.5–8.6, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: one goes to the state whose constant remembrance has been made a habit",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 8.6 (Sanskrit): https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "Bharata, his heart fixed on the fawn, left this world and was born as a deer",
+      "fact": "Bharata, who had given up his kingdom, his heart fixed on the fawn, left this world and was born as a deer",
       "type": "scripture",
-      "source": "bhagavata-purana 5.8.26–5.8.27",
-      "check": null
+      "source": "bhagavata-purana 5.7.8 and 5.8.26–5.8.27",
+      "check": "confirmed"
      }
     ]
    }
@@ -173,13 +174,13 @@
       "fact": "Śaṅkara: “fight” means do the battle that is your own duty (svadharma)",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 8.7 (Sanskrit): https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: the daily and occasional duties foster the remembrance of the Lord",
       "type": "commentary",
       "source": "Rāmānuja's bhāṣya on Gītā 8.7, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -193,39 +194,40 @@
       "fact": "Śaṅkara: practice is the repetition of the same thought about the Lord, unbroken by any other; divya is the Person in the orb of the sun",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 8.8 (Sanskrit): https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: divyam is luminous and revelling, from the root div; he illumines his creation and its activities",
       "type": "commentary",
       "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya on 8.8, English translation: https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_209",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: this is the meditation for the seeker of aiśvarya, power and prosperity",
       "type": "commentary",
       "source": "Rāmānuja's bhāṣya on Gītā 8.8–8.10, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "8.9": [
    {
-    "hi": "जिसका ध्यान करना है, वह कैसा है? यहाँ उसकी पहचान दी गयी है, और हर शब्द मनको एक नयी ओर ले जाता है: सब जाननेवाला, सबसे पुराना, सबका शासक, अणुसे भी सूक्ष्म, फिर भी सबको सँभालनेवाला। उसका रूप सोचमें नहीं समाता; तब भी वह सूर्य-सा उजला है। शंकराचार्य इस उजालेको नित्य चेतनाका प्रकाश और अँधेरेको अज्ञान कहते हैं। मध्वाचार्यके अनुसार “अन्धकारसे परे” का अर्थ है कि स्थूल देहसे आनेवाला अज्ञान और बन्धन उन्हें छूता नहीं।",
-    "en": "What is the one to be meditated on like? These are his marks, and each word turns the mind a new way: all-knowing, oldest of all, ruler of all, finer than an atom, yet the support of everything. His form will not fit into our thinking; still, he is bright as the sun. For Śaṅkara this brightness is the light of eternal consciousness, and the darkness is ignorance. For Madhva, “beyond darkness” means that the ignorance and limits that come with a gross body do not touch him.",
+    "hi": "जिसका ध्यान करना है, वह कैसा है? यहाँ उसकी पहचान दी गयी है, और हर शब्द मनको एक नयी ओर ले जाता है: सब जाननेवाला, सबसे पुराना, सबका शासक, अणुसे भी सूक्ष्म, फिर भी सबका विधान करनेवाला। उसका रूप सोचमें नहीं समाता; तब भी वह सूर्य-सा उजला है। शंकराचार्य इस उजालेको नित्य चेतनाका प्रकाश और अँधेरेको अज्ञान कहते हैं। मध्वाचार्यके अनुसार “अन्धकारसे परे” का अर्थ है कि स्थूल देहसे आनेवाला अज्ञान और बन्धन उन्हें छूता नहीं।",
+    "en": "What is the one to be meditated on like? These are his marks, and each word turns the mind a new way: all-knowing, oldest of all, ruler of all, finer than an atom, yet the ordainer of all. His form will not fit into our thinking; still, he is bright as the sun. For Śaṅkara this brightness is the light of eternal consciousness, and the darkness is ignorance. For Madhva, “beyond darkness” means that the ignorance and limits that come with a gross body do not touch him.",
     "facts": [
      {
       "fact": "Śaṅkara: kavi is the all-knowing seer; he is sun-coloured as the light of eternal consciousness, beyond the darkness of delusion that is ignorance; he allots to beings the fruits of their acts",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 8.9 (Sanskrit): https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary made dhātā the support of everything; Śaṅkara and our meaning take it as the one who ordains and allots"
      },
      {
       "fact": "Madhva: tamasaḥ parastāt is one beyond the constraints and ignorance caused by the gross body",
       "type": "commentary",
       "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya on 8.9–8.10, English translation: https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_211",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -239,13 +241,13 @@
       "fact": "Śaṅkara: yogabala is the steadiness of mind born of the impressions of samādhi; the mind is first held in the heart, then the breath is raised by the upward channel and set between the brows",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 8.10 (Sanskrit): https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: those without mastery of the breath can still reach liberation through wisdom, devotion and renunciation",
       "type": "commentary",
       "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya on 8.10, English translation: https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_211",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -259,19 +261,19 @@
       "fact": "Yama to Naciketas: the goal all the Vedas declare, desiring which men live as students of Brahman, is Om",
       "type": "scripture",
       "source": "katha-upanishad 1.2.15",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: meditation on Om, as a name or image of Brahman, is meant for those of slow and middling understanding and bears the fruit of liberation in course of time",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 8.11 (Sanskrit): https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: these verses concern the seeker of kaivalya, the attainment of the self",
       "type": "commentary",
       "source": "Rāmānuja's bhāṣya on Gītā 8.11–8.13, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -285,13 +287,13 @@
       "fact": "Śaṅkara: the gates, the means of perception, are closed; the mind is held in the lotus of the heart; the breath is raised by the upward channel to the head",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 8.12 (Sanskrit): https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Of the hundred and one channels of the heart one goes to the crown of the head",
       "type": "scripture",
       "source": "katha-upanishad 2.3.16",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -305,7 +307,7 @@
       "fact": "Śaṅkara: the one syllable Om is the designation of Brahman; “leaving the body” qualifies the departure: it is by leaving the body, not by the self's destruction",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 8.13 (Sanskrit): https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -319,13 +321,13 @@
       "fact": "Śaṅkara: nityaśaḥ means for long, not for six months or a year but all through life without a break",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 8.14 (Sanskrit): https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: the Lord, unable to bear separation from such a devotee, grants him ripeness of devotion and removes the obstacles",
       "type": "commentary",
       "source": "Rāmānuja's bhāṣya on Gītā 8.14, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -339,7 +341,7 @@
       "fact": "Śaṅkara: rebirth is the abode of sorrows and of unstable nature; those who do not attain the Lord come back again",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 8.15 (Sanskrit): https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -353,7 +355,7 @@
       "fact": "Śaṅkara: all the worlds up to Brahmā's are subject to return because they are limited by time",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 8.16–8.17 (Sanskrit): https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -367,19 +369,19 @@
       "fact": "Śaṅkara: the worlds return because Brahmā's day and night are of fixed measure, a thousand yugas each",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 8.17 (Sanskrit): https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "A day of Brahmā is a thousand rounds of the yugas Kṛta, Tretā, Dvāpara and Kali",
       "type": "scripture",
       "source": "bhagavata-purana 12.4.2",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Brahmā's night is as long as his day",
       "type": "scripture",
       "source": "bhagavata-purana 3.11.22",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -393,7 +395,7 @@
       "fact": "Śaṅkara: the avyakta here is the sleeping state of Prajāpati (Brahmā); all manifest things come out of it at his waking and dissolve in it at his sleep",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 8.18 (Sanskrit): https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -407,13 +409,13 @@
       "fact": "Śaṅkara: this is said to avoid the fault of deeds lost and undone deeds bearing fruit, to show the purpose of the scripture on bondage and release, and to produce dispassion; beings are drawn helplessly by the store of karma rooted in ignorance",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 8.19 (Sanskrit): https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: under the force of karma the same multitude comes forth by day and is withdrawn at night",
       "type": "commentary",
       "source": "Rāmānuja's bhāṣya on Gītā 8.19, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -427,13 +429,13 @@
       "fact": "Śaṅkara: the other, eternal unmanifest is the imperishable supreme Brahman, different from the earlier unmanifest, the seed of the multitude of beings",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 8.20 (Sanskrit): https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: the higher unmanifest is the self (puruṣa), the lower is prakṛti",
       "type": "commentary",
       "source": "Rāmānuja's bhāṣya on Gītā 8.20–8.21, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -447,59 +449,60 @@
       "fact": "Śaṅkara: that is the supreme abode of Viṣṇu",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 8.21 (Sanskrit): https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: the Lord's dominion has three spheres, prakṛti, the bound self and the liberated self; dhāma may also mean light, signifying the consciousness of the liberated self",
       "type": "commentary",
       "source": "Rāmānuja's bhāṣya on Gītā 8.20–8.21, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: by the word avyakta in “avyakto'kṣara ity uktaḥ” Viṣṇu himself is meant",
       "type": "commentary",
       "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya on 8.3–8.4 (where 8.21 is cited), English translation: https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_204",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "8.22": [
    {
-    "hi": "इतने ऊँचे वर्णनके बाद मिलनेका रास्ता एक ही शब्दमें है: अनन्य भक्ति। सब प्राणी उनके भीतर हैं और वे सबमें फैले हैं; शंकराचार्य इसे घड़े और आकाशसे समझाते हैं। घड़ा आकाशमें है, और आकाश घड़ेमें भी है। उनके अनुसार यहाँ भक्ति वह ज्ञान है जो अपने आत्माको ही विषय बनाता है। रामानुजाचार्य कहते हैं कि यहाँ बात बदल गयी: पिछले दो श्लोक आत्माको पानेके थे, यह परम पुरुषको पानेका है, जो प्रेमसे ही मिलते हैं।",
-    "en": "After such lofty description, the way to him is given in a few words: devotion to no other. All beings are within him, and he is spread through them all; Śaṅkara explains it by pots and space. The pot stands in space, and space is in the pot too. Devotion here, for him, is the knowledge that has one's own Self as its object. Rāmānuja says the subject has changed: the last two verses were about reaching the self, this one is about reaching the supreme Person, who is won by love alone.",
+    "hi": "इतने ऊँचे वर्णनके बाद मिलनेका रास्ता एक ही शब्दमें है: अनन्य भक्ति। सब प्राणी उनके भीतर हैं और वे सबमें फैले हैं; शंकराचार्य इसे घड़े और आकाशसे समझाते हैं। घड़ा आकाशमें है, और आकाश घड़ेमें भी है। उनके अनुसार यहाँ भक्ति वह ज्ञान है जो अपने आत्माको ही विषय बनाता है। रामानुजाचार्य कहते हैं कि यहाँ बात बदल गयी: पिछले दो श्लोक आत्माको पानेके थे, यह परम पुरुषको पानेका है, जो ज्ञानी भक्तका लक्ष्य है और उससे बिलकुल अलग है।",
+    "en": "After such lofty description, the way to him is given in a few words: devotion to no other. All beings are within him, and he is spread through them all; Śaṅkara explains it by pots and space. The pot stands in space, and space is in the pot too. Devotion here, for him, is the knowledge that has one's own Self as its object. Rāmānuja says the subject has changed: the last two verses were about reaching the self, this one is about reaching the supreme Person, the goal of the devotee who knows him, and quite different from the other.",
     "facts": [
      {
       "fact": "Śaṅkara: bhakti here is of the nature of knowledge, with the Self as its object; all is pervaded by the Person as pots and the like by space; effects abide in their cause",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 8.22 (Sanskrit): https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "Rāmānuja: the goal of the enlightened devotee is wholly different from the self-realisation of 8.20–8.21; the supreme Person is attained by exclusive devotion",
+      "fact": "Rāmānuja: the goal of the enlightened devotee (jñānī) is wholly different from the attainment of the self in 8.20–8.21",
       "type": "commentary",
       "source": "Rāmānuja's bhāṣya on Gītā 8.22, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "corrected",
+      "was": "“won by love alone” was given as his comment; in the translation read it is only the verse’s own words"
      }
     ]
    }
   ],
   "8.23": [
    {
-    "hi": "अब दो रास्तोंकी बात है: एक जिससे जानेवाला लौटता नहीं, दूसरा जिससे लौट आता है। शब्द “काल” है, पर शंकराचार्य और रामानुजाचार्य दोनोंके अनुसार इसका अर्थ घड़ीका समय नहीं, वह मार्ग है जिसपर उन कालोंके देवता ले चलते हैं। शंकराचार्य आमके बागका उदाहरण देते हैं: बागमें और पेड़ भी होते हैं, फिर भी अधिक आमोंके कारण वह आमका बाग कहलाता है। इसलिये रात या दक्षिणायनमें मरनेवालेके लिये डरनेकी बात नहीं।",
-    "en": "Two ways are now spoken of: one from which the traveller does not return, and one from which he does. The word used is “time”, yet for both Śaṅkara and Rāmānuja it means not the hour on a clock but a path, along which the deities of those times lead. Śaṅkara gives the example of a mango grove: other trees grow there too, but it is named after the many mangoes. So there is nothing to fear for one who dies at night or in the sun's southern half-year.",
+    "hi": "अब दो रास्तोंकी बात है: एक जिससे जानेवाला लौटता नहीं, दूसरा जिससे लौट आता है। शब्द “काल” है, पर शंकराचार्य और रामानुजाचार्य दोनोंके अनुसार इसका अर्थ घड़ीका समय नहीं, वह मार्ग है जिसपर उन कालोंके देवता ले चलते हैं। शंकराचार्य आमके बागका उदाहरण देते हैं: बागमें और पेड़ भी होते हैं, फिर भी अधिक आमोंके कारण वह आमका बाग कहलाता है। इस अर्थमें मरनेकी घड़ी मनुष्यका भविष्य तय नहीं करती; बात यह है कि वह किस मार्गका यात्री है।",
+    "en": "Two ways are now spoken of: one from which the traveller does not return, and one from which he does. The word used is “time”, yet for both Śaṅkara and Rāmānuja it means not the hour on a clock but a path, along which the deities of those times lead. Śaṅkara gives the example of a mango grove: other trees grow there too, but it is named after the many mangoes. Read in this way, the hour of death does not settle what becomes of a person; what matters is which path is his.",
     "facts": [
      {
       "fact": "Śaṅkara: the deities of time are meant; fire and light are included under the word “time” as a grove with other trees is called a mango grove",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 8.23–8.24 (Sanskrit): https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: “time” here denotes a path with presiding deities of the divisions of time",
       "type": "commentary",
       "source": "Rāmānuja's bhāṣya on Gītā 8.23, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -513,25 +516,25 @@
       "fact": "Flame, day, waxing fortnight, northern six months, and at last one leads them to Brahman: the path of the gods",
       "type": "scripture",
       "source": "chandogya-upanishad 5.10.1–5.10.2",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: Agni and the rest are the presiding deities",
       "type": "commentary",
       "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya on 8.24, English translation: https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_217",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: for those firm in right knowledge, who are liberated at once, there is no going or coming; their prāṇas merge in Brahman",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 8.24 (Sanskrit): https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: the path of light leads the knowers of Brahman to Brahman, whence there is no return",
       "type": "commentary",
       "source": "Rāmānuja's bhāṣya on Gītā 8.23–8.24, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -539,19 +542,19 @@
   "8.25": [
    {
     "hi": "यह दूसरा रास्ता बुरे लोगोंका नहीं है। छान्दोग्यके अनुसार इससे वे जाते हैं जिन्होंने यज्ञ किये, कुएँ-तालाब बनवाये, दान दिया। उन्हें चन्द्रलोकमें अपने पुण्यका फल मिलता है। पर चन्द्रमाकी ज्योति घटती भी है; पुण्य चुकनेपर वे लौट आते हैं। भला काम व्यर्थ नहीं, पर फलके लिये किया गया काम फलतक ही पहुँचाता है।",
-    "en": "This second road is not for the wicked. By it, says the Chāndogya, go those who performed sacrifices, gave gifts and did works of public good. In the world of the moon they receive the fruit of their merit. But the moon's light wanes, and when the merit is spent they come back. Good work is never wasted; yet work done for its fruit takes us only as far as the fruit.",
+    "en": "This second road is not for the wicked. By it, says the Chāndogya, go those who performed sacrifices, gave gifts, and did works of public good such as digging wells and ponds. In the world of the moon they receive the fruit of their merit. But the moon's light wanes, and when the merit is spent they come back. Good work is never wasted; yet work done for its fruit takes us only as far as the fruit.",
     "facts": [
      {
       "fact": "Those who worship with sacrifices, works of public good and gifts go by smoke and night to the moon, stay until their deeds are spent, and return",
       "type": "scripture",
       "source": "chandogya-upanishad 5.10.3–5.10.5",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the doer of rites enjoys the fruit in the light of the moon and returns when it is exhausted",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 8.25 (Sanskrit): https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -564,8 +567,8 @@
      {
       "fact": "Śaṅkara: the one is bright because it illumines knowledge, the other dark for the lack of it; they are for those qualified for knowledge and action, not for the whole world; they are everlasting because the world is",
       "type": "commentary",
-      "source": "Śaṅkara's bhāṣya on Gītā 8.26 in A. Mahadeva Sastri's translation: https://www.themathesontrust.org/papers/hinduism/Gita_with_Shankaracharya_Commentary.pdf",
-      "check": null
+      "source": "Śaṅkara's bhāṣya on Gītā 8.26 (Sanskrit): https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html",
+      "check": "confirmed"
      }
     ]
    }
@@ -579,45 +582,45 @@
       "fact": "Śaṅkara: the yogī who knows that one leads to saṃsāra and the other to release is not deluded",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 8.27 (Sanskrit): https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: one should reflect on the path every day and be joined to yoga at all times",
       "type": "commentary",
       "source": "Rāmānuja's bhāṣya on Gītā 8.27, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: one who knows this and the means, and acts, never forgets the Lord",
       "type": "commentary",
       "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya on 8.27, English translation: https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_219",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "“At all times remember me”",
       "type": "scripture",
       "source": "bhagavad-gita 8.7",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "8.28": [
    {
-    "hi": "अध्याय वेद, यज्ञ, तप और दानकी निन्दापर नहीं, उनसे आगेकी जगहपर समाप्त होता है। इन सबका पुण्य सच है, पर नपा हुआ है। शंकराचार्यके अनुसार “यह जानकर” का अर्थ है: सात प्रश्नोंके उत्तर समझना और उन्हें जीवनमें उतारना। तब योगी उस स्थानपर पहुँचता है जो सबसे पहले था, सबका कारण, ब्रह्म। रामानुजाचार्य कहते हैं कि उस सुखके आगे बाकी फल तिनके-से लगते हैं।",
-    "en": "The chapter ends not by running down the Vedas, sacrifice, austerity and giving, but at a place beyond them. Their merit is real, but measured. “Having known this”, for Śaṅkara, means understanding the answers to the seven questions and living by them. The yogī then reaches what was there first of all, the cause of everything, Brahman. Beside that joy, says Rāmānuja, every other fruit seems like a straw.",
+    "hi": "अध्याय वेद, यज्ञ, तप और दानकी निन्दापर नहीं, उनसे आगेकी जगहपर समाप्त होता है। इन सबका पुण्य सच है, पर नपा हुआ है। शंकराचार्यके अनुसार “यह जानकर” का अर्थ है: सात प्रश्नोंके उत्तर समझना और उन्हें जीवनमें उतारना। तब योगी उस स्थानपर पहुँचता है जो सबसे पहले था, सबका कारण, ब्रह्म। रामानुजाचार्य कहते हैं कि भगवान्‌की महिमा जाननेके सुखके आगे बाकी सब फल तिनके-से लगते हैं।",
+    "en": "The chapter ends not by running down the Vedas, sacrifice, austerity and giving, but at a place beyond them. Their merit is real, but measured. “Having known this”, for Śaṅkara, means understanding the answers to the seven questions and living by them. The yogī then reaches what was there first of all, the cause of everything, Brahman. Beside the joy of knowing the Lord's greatness, says Rāmānuja, every other fruit seems like a straw.",
     "facts": [
      {
       "fact": "Śaṅkara: “this” is what was said in settling the seven questions, rightly understood and practised; the primal abode is what was in the beginning, the cause, Brahman",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 8.28 (Sanskrit): https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "Rāmānuja: the knower regards all those merits as trifling as straw",
+      "fact": "Rāmānuja: through the joy of knowing the Lord's greatness, the knower regards all those merits as trifling as straw",
       "type": "commentary",
       "source": "Rāmānuja's bhāṣya on Gītā 8.28, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -630,14 +633,14 @@
      {
       "fact": "Śaṅkara: the word “but” marks the superiority of knowledge over meditation; knowledge is the direct means to liberation, after the gradual path of chapter 8",
       "type": "commentary",
-      "source": "Śaṅkara's bhāṣya on Gītā 9.1 in A. Mahadeva Sastri's translation: https://www.themathesontrust.org/papers/hinduism/Gita_with_Shankaracharya_Commentary.pdf",
-      "check": null
+      "source": "Śaṅkara's bhāṣya on Gītā 9.1 (Sanskrit): https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html",
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: the most secret knowledge is upāsana consisting of bhakti",
       "type": "commentary",
       "source": "Rāmānuja's bhāṣya on Gītā 9.1, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -651,39 +654,40 @@
       "fact": "Śaṅkara: it is perceived directly like pleasure and the like; it is easy like the discernment of gems; lest it be thought of small and perishable fruit like other easy acts, it is called imperishable",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 9.2 (Sanskrit): https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: the Lord becomes directly perceivable to one who meditates with bhakti; the practice is pleasant",
       "type": "commentary",
       "source": "Rāmānuja's bhāṣya on Gītā 9.2 with Deśika's Tātparya-candrikā, in A. Narasimhan's English: https://www.sadagopan.org/ebook/pdf/Gita%20Bhashyam%20-%20Chapter%2009.pdf",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: the Lord is realised by direct perception when meditated on with bhakti",
       "type": "commentary",
       "source": "Rāmānuja's bhāṣya on Gītā 9.2, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "9.3": [
    {
-    "hi": "यदि मार्ग इतना सरल है, तो सब लोग इसपर क्यों नहीं चलते? भगवान् एक ही कारण बताते हैं: श्रद्धा नहीं। शंकराचार्यके अनुसार यहाँ वे लोग हैं जो शरीरको ही आत्मा मानकर उसीके सुखमें लगे हैं और इस ज्ञान और उसके फलको नकारते हैं। रामानुजाचार्यको यह आश्चर्य लगता है कि इतनी अनमोल चीज पास होनेपर भी लोग उसे छोड़ दें। दरवाजा खुला है; पर जो उसे दरवाजा ही न माने, वह भीतर नहीं आता।",
-    "en": "If the way is so easy, why does not everyone walk it? The Lord gives a single reason: there is no faith. Śaṅkara has in mind people who take the body for the self, live for its pleasures, and deny this knowledge and its fruit. Rāmānuja finds it strange that anyone should leave aside a thing so precious when it lies so near. The door is open; but one who will not believe that it is a door does not come in.",
+    "hi": "यदि मार्ग इतना सरल है, तो सब लोग इसपर क्यों नहीं चलते? भगवान् एक ही कारण बताते हैं: श्रद्धा नहीं। शंकराचार्यके अनुसार यहाँ वे लोग हैं जो शरीरको ही आत्मा मानकर उसीके सुखमें लगे हैं और इस ज्ञान और उसके फलको नकारते हैं। रामानुजाचार्यको यह आश्चर्य लगता है कि पुराने कर्म लोगोंको इससे कैसे रोक लेते हैं। दरवाजा खुला है; पर जो उसे दरवाजा ही न माने, वह भीतर नहीं आता।",
+    "en": "If the way is so easy, why does not everyone walk it? The Lord gives a single reason: there is no faith. Śaṅkara has in mind people who take the body for the self, live for its pleasures, and deny this knowledge and its fruit. Rāmānuja finds it strange how old karma can hold people back from it. The door is open; but one who will not believe that it is a door does not come in.",
     "facts": [
      {
       "fact": "Śaṅkara: they have no faith in this dharma, the knowledge of the Self, or its fruit; they hold the body alone to be the self and live for its satisfaction",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 9.3 (Sanskrit): https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "Rāmānuja: that people fail to take this up, hindered by past karma, is strange",
+      "fact": "Rāmānuja: people who lack faith in this dharma stay in the round of rebirth; he calls this hindrance of bad karma strange",
       "type": "commentary",
       "source": "Rāmānuja's bhāṣya on Gītā 9.3, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary had him wonder that people leave “a thing so precious when it lies so near”; what he calls strange is the hindrance of bad karma"
      }
     ]
    }
@@ -697,13 +701,13 @@
       "fact": "Śaṅkara: no being without the Self can exist, so all abide in him; what is without contact cannot be contained anywhere, so he is not in them",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 9.4 (Sanskrit): https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: he pervades all as the inner controller, sustaining and ruling; he does not depend on them for his existence",
       "type": "commentary",
       "source": "Rāmānuja's bhāṣya on Gītā 9.4–9.5, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -717,13 +721,13 @@
       "fact": "Śaṅkara: being unattached, he has no real contact; this is his wondrous lordly yoga: he bears beings and yet does not dwell in them",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 9.5 (Sanskrit): https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: he does not support beings as a jug holds water; it is by his will alone, and this is his divine yoga",
       "type": "commentary",
       "source": "Rāmānuja's bhāṣya on Gītā 9.5, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -737,19 +741,19 @@
       "fact": "Śaṅkara: as the wind rests in space, so beings rest in the Lord, all-pervading like space, without contact",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 9.6 (Sanskrit): https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: the wind moving in space without visible support depends on the Lord's will; he cites Bṛhadāraṇyaka 3.8.9 and Taittirīya 2.8.1",
       "type": "commentary",
       "source": "Rāmānuja's bhāṣya on Gītā 9.6, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "From fear of it the wind blows",
       "type": "scripture",
       "source": "taittiriya-upanishad 2.8.1",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -763,39 +767,39 @@
       "fact": "Śaṅkara: the prakṛti of three guṇas, his lower nature, receives all beings at the dissolution, and he brings them forth again as before at creation",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 9.7 (Sanskrit): https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: prakṛti in that state is called Tamas, without distinction of name and form",
       "type": "commentary",
       "source": "Rāmānuja's bhāṣya on Gītā 9.7, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The Lord calls the eightfold prakṛti and the māyā made of guṇas his own",
       "type": "scripture",
       "source": "bhagavad-gita 7.4–7.5, 7.14",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "9.8": [
    {
-    "hi": "एक ही प्रकृति दो तरहसे दिखती है। भगवान्‌के वह वशमें है; प्राणी उसके वशमें हैं। शंकराचार्यके अनुसार प्राणी अज्ञान आदि दोषोंके कारण, अपने स्वभावके वश, लाचार होकर बार-बार निकलते हैं। रामानुजाचार्य चार प्रकारके जीव गिनाते हैं — देवता, मनुष्य, पशु और स्थावर — जो तीन गुणोंके मोहमें बँधे हैं। अन्तर शक्तिका नहीं, केवल यह है कि बागडोर किसके हाथमें है।",
+    "hi": "एक ही प्रकृति दो तरहसे दिखती है। भगवान्‌के वह वशमें है; प्राणी उसके वशमें हैं। शंकराचार्यके अनुसार प्राणी अज्ञान आदि दोषोंके कारण, अपने स्वभावके वश, लाचार होकर बार-बार निकलते हैं। रामानुजाचार्य चार प्रकारके जीव गिनाते हैं — देवता, मनुष्य, पशु और स्थावर — जो तीन गुणोंके मोहमें बँधे हैं। सारी बात यह है कि बागडोर किसके हाथमें है।",
     "en": "The same prakṛti is seen in two ways. It is in the Lord's control; beings are in its control. Beings come forth again and again without any say, Śaṅkara explains, because of ignorance and the other faults, driven by their own nature. Rāmānuja counts four kinds of them, gods, humans, animals and things that do not move, all caught in the delusion of the three guṇas. All depends on whose hands hold the reins.",
     "facts": [
      {
       "fact": "Śaṅkara: beings are not free, made helpless by the faults of ignorance and the rest, under the sway of their nature",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 9.8 (Sanskrit): https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: he sends forth the fourfold aggregate of gods, animals, humans and immobile things, helpless under the three guṇas that delude",
       "type": "commentary",
       "source": "Rāmānuja's bhāṣya on Gītā 9.8, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -809,19 +813,19 @@
       "fact": "Śaṅkara: the absence of the notion of being the doer and of attachment to the fruit is the cause of not being bound; otherwise the fool is bound by acts like a silkworm",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 9.9 (Sanskrit): https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: the inequalities of creation come from the karma of individuals, so he is not cruel or partial; he cites Vedānta-sūtra 2.1.34–35",
       "type": "commentary",
       "source": "Rāmānuja's bhāṣya on Gītā 9.9, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: he appears indifferent, he is not indifferent; elements, action, time and the nature of beings depend on his grace",
       "type": "commentary",
       "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya on 9.9, English translation: https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_223",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -835,25 +839,25 @@
       "fact": "Śaṅkara: he is the overseer as pure witness; all activity of the world is occasioned by its being an object of his seeing; question and answer about the purpose of creation are out of place",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 9.10 (Sanskrit): https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the supreme has no enjoyment and there is no other conscious being as enjoyer, so the question of purpose is improper",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 9.10 in A. Mahadeva Sastri's translation: https://www.themathesontrust.org/papers/hinduism/Gita_with_Shankaracharya_Commentary.pdf",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: prakṛti under his supervision and true will produces the world; he is free of cruelty and partiality",
       "type": "commentary",
       "source": "Rāmānuja's bhāṣya on Gītā 9.10 with Deśika's Tātparya-candrikā, in A. Narasimhan's English: https://www.sadagopan.org/ebook/pdf/Gita%20Bhashyam%20-%20Chapter%2009.pdf",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: differences in creation follow the karma of individual selves",
       "type": "commentary",
       "source": "Rāmānuja's bhāṣya on Gītā 9.9–9.10, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -867,39 +871,39 @@
       "fact": "Rāmānuja: his human form comes of boundless compassion, magnanimity and condescension; the deluded take him for an ordinary man",
       "type": "commentary",
       "source": "Rāmānuja's bhāṣya on Gītā 9.11, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: they do not know his supreme nature, the great Lord of all beings, their own Self",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 9.11 (Sanskrit): https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: there is no difference among the Lord's descents, Boar, Man-lion, Dwarf and the human ones; the same supreme Lord is in all",
       "type": "commentary",
       "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya on 9.11, English translation: https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_225",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "9.12": [
    {
-    "hi": "आशा भी है, मेहनत भी, जानकारी भी — फिर भी सब खाली। क्यों? शंकराचार्यके अनुसार इसलिये कि ये लोग अपने ही आत्मारूप भगवान्‌का अनादर करते हैं। वे राक्षसी स्वभावकी बोली सुनाते हैं: काटो, तोड़ो, पियो, खाओ, दूसरेका धन छीन लो। यहाँ राक्षस और असुर कोई जाति नहीं, मनकी दशा हैं; और यह श्लोक किसी दूसरेपर चिपकानेके लिये नहीं, अपने भीतर देखनेके लिये है। अगला श्लोक दूसरा स्वभाव दिखाता है।",
-    "en": "There is hope, there is effort, there is learning, and yet all of it is empty. Why? Because, says Śaṅkara, such people slight the Lord, who is their own Self. He lets us hear how the demonic nature talks: cut, break, drink, eat, seize what belongs to others. Rākṣasa and asura are not a race here but a state of mind, and the verse is not for pinning on others but for looking within. The next one shows the other nature.",
+    "hi": "आशा भी है, मेहनत भी, जानकारी भी — फिर भी सब खाली। क्यों? शंकराचार्यके अनुसार इसलिये कि ये लोग अपने ही आत्मारूप भगवान्‌का अनादर करते हैं। वे राक्षसी स्वभावकी बोली सुनाते हैं: काटो, तोड़ो, पियो, खाओ, दूसरेका धन छीन लो। यहाँ राक्षस और असुर किसी जातिके नाम नहीं, मनुष्यके एक स्वभावके नाम हैं। अगला श्लोक दूसरा, दैवी स्वभाव दिखाता है।",
+    "en": "There is hope, there is effort, there is learning, and yet all of it is empty. Why? Because, says Śaṅkara, such people slight the Lord, who is their own Self. He lets us hear how the demonic nature talks: cut, break, drink, eat, seize what belongs to others. Rākṣasa and asura are not the names of a race here but of a nature that people can have. The next verse shows the other nature, the divine.",
     "facts": [
      {
       "fact": "Śaṅkara: their hopes, rites and knowledge are vain because they disregard the Lord, their own Self; that nature says: cut, break, drink, eat, seize others' wealth, and holds the body to be the self",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 9.12 (Sanskrit): https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The divine nature is set against it",
       "type": "scripture",
       "source": "bhagavad-gita 9.13",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -913,13 +917,14 @@
       "fact": "Śaṅkara: the divine nature is marked by śama, dama, dayā, śraddhā and the like",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 9.13 (Sanskrit): https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "Rāmānuja: they adore him with a single mind, knowing him as the immutable source of beings",
+      "fact": "Rāmānuja: the great souls have taken refuge in the Lord and meditate on him single-mindedly, as the changeless source of beings",
       "type": "commentary",
-      "source": "Rāmānuja's bhāṣya on Gītā 9.13, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "source": "Rāmānuja's bhāṣya on Gītā 9.13 with Deśika's Tātparya-candrikā, in A. Narasimhan's English: https://www.sadagopan.org/ebook/pdf/Gita%20Bhashyam%20-%20Chapter%2009.pdf",
+      "check": "corrected",
+      "was": "the source given has only the verse here, with no comment of his"
      }
     ]
    }
@@ -933,19 +938,20 @@
       "fact": "Śaṅkara: kīrtana is of the Lord as Brahman; they strive by withdrawal of the senses, śama, dama, compassion and non-injury; they bow to the Self dwelling in the heart",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 9.14 (Sanskrit): https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "Rāmānuja: the devotees glorify him, strive and prostrate out of love, seeking eternal communion with him",
+      "fact": "Rāmānuja: out of excessive love, not by any injunction, they call his names, strive in acts of service and bow low; without his names they cannot sustain themselves even for a moment",
       "type": "commentary",
-      "source": "Rāmānuja's bhāṣya on Gītā 9.13–9.14, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "source": "Rāmānuja's bhāṣya on Gītā 9.14 with Deśika's Tātparya-candrikā, in A. Narasimhan's English: https://www.sadagopan.org/ebook/pdf/Gita%20Bhashyam%20-%20Chapter%2009.pdf",
+      "check": "corrected",
+      "was": "the source given has only the verse here, with no comment of his"
      },
      {
       "fact": "Rāmānuja: his devotees cannot sustain themselves without him or without making their offering",
       "type": "commentary",
       "source": "Rāmānuja's bhāṣya on Gītā 9.22, 9.26, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -959,33 +965,33 @@
       "fact": "Śaṅkara: knowledge of the Lord is itself the sacrifice; some worship in oneness, as the one supreme Brahman; some as Viṣṇu existing distinct as sun, moon and the rest; some as the all-formed",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 9.15 (Sanskrit): https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: they meditate on him as the one whose body is the manifold world of conscious and unconscious things",
       "type": "commentary",
       "source": "Rāmānuja's bhāṣya on Gītā 9.15 with Deśika's Tātparya-candrikā, in A. Narasimhan's English: https://www.sadagopan.org/ebook/pdf/Gita%20Bhashyam%20-%20Chapter%2009.pdf",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "9.16": [
    {
-    "hi": "एक यज्ञमें क्या-क्या होता है? विधि, मन्त्र, घी, आग, और आहुति देनेका काम। भगवान् कहते हैं, यह सब मैं हूँ। तब पूजामें “मैं देता हूँ, वे लेते हैं” की दूरी घट जाती है; जो दिया जा रहा है वह भी उन्हींका है। यहीं बात है कि पिछले श्लोकके अलग-अलग ढंग एक ही भगवान्‌तक कैसे पहुँचते हैं। शंकराचार्य क्रतु और यज्ञमें भेद करते हैं: क्रतु वेदकी श्रौत विधि है, यज्ञ स्मृतिका; रामानुजाचार्य यज्ञको पाँच दैनिक महायज्ञ मानते हैं।",
+    "hi": "एक यज्ञमें क्या-क्या होता है? विधि, मन्त्र, घी, आग, और आहुति देनेका काम। भगवान् कहते हैं, यह सब मैं हूँ। तब पूजामें “मैं देता हूँ, वे लेते हैं” की दूरी घट जाती है; जो दिया जा रहा है वह भी उन्हींका है। इसीसे समझमें आता है कि पिछले श्लोकके अलग-अलग ढंग एक ही भगवान्‌तक कैसे पहुँचते हैं। शंकराचार्य क्रतु और यज्ञमें भेद करते हैं: क्रतु वेदकी श्रौत विधि है, यज्ञ स्मृतिका; रामानुजाचार्य यज्ञको पाँच दैनिक महायज्ञ मानते हैं।",
     "en": "What goes into a sacrifice? The rite, the mantra, the ghee, the fire, and the act of offering. All of these, says the Lord, are me. The gap between “I give” and “he receives” then narrows in worship, for what is given is he as well. This is also why the various ways of the last verse reach one Lord. Śaṅkara distinguishes the first two words: kratu is a rite laid down in the Veda itself, yajña one taught in the Smṛtis; Rāmānuja takes yajña as the five great daily sacrifices.",
     "facts": [
      {
       "fact": "Śaṅkara: kratu is a kind of śrauta rite, yajña is smārta; the act of offering too is he; this answers how, though worshipping in many ways, they worship him alone",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 9.16 (Sanskrit): https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: kratu is Vedic sacrifices such as the Jyotiṣṭoma, yajña the fivefold daily sacrifice",
       "type": "commentary",
       "source": "Rāmānuja's bhāṣya on Gītā 9.16, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -999,13 +1005,13 @@
       "fact": "Śaṅkara: dhātā is the one who ordains for beings the fruits of their acts",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 9.17 (Sanskrit): https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: Om is the seed of the Ṛg, Sāma and Yajur Vedas",
       "type": "commentary",
       "source": "Rāmānuja's bhāṣya on Gītā 9.17, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -1019,27 +1025,28 @@
       "fact": "Śaṅkara: the witness of what beings do and do not do; the refuge who removes the affliction of the distressed; the friend who helps without regard to return; nidhāna, a deposit for enjoyment at a later time; the seed imperishable because it lasts as long as saṃsāra",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 9.18 (Sanskrit): https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "9.19": [
    {
-    "hi": "धूप और बारिश रोजकी बातें हैं; भगवान् कहते हैं, इनमें भी मैं ही काम कर रहा हूँ। फिर वे जोड़ी बनाकर कहते हैं: अमरता भी मैं, मृत्यु भी मैं। जो हमें अच्छा लगे वही उनका हो, ऐसा नहीं। सत् और असत्‌को शंकराचार्य यों समझाते हैं: जो कारणसे जुड़कर प्रकट है वह सत्, और जो उसका उलटा है वह असत्; बिलकुल शून्य यहाँ अर्थ नहीं। रामानुजाचार्यके अनुसार सत् वह है जो अभी है, असत् वह जो बीत चुका या अभी आया नहीं।",
-    "en": "Sunshine and rain are everyday things; in these too, says the Lord, it is I who am at work. Then he speaks in pairs: I am deathlessness, and I am death. It is not that only what pleases us is his. Śaṅkara explains being and non-being in this way: what has appeared, joined to its cause, is being, and its opposite is non-being; sheer nothingness is not meant. For Rāmānuja, being is what exists now, and non-being is what has passed or has not yet come.",
+    "hi": "धूप और बारिश रोजकी बातें हैं; भगवान् कहते हैं, इनमें भी मैं ही काम कर रहा हूँ। फिर वे जोड़ी बनाकर कहते हैं: अमरता भी मैं, मृत्यु भी मैं। जो हमें अच्छा लगे वही उनका हो, ऐसा नहीं। शंकराचार्यके अनुसार सत् वह है जो किसी वस्तुसे जुड़ा हुआ मौजूद है, और असत् उसका उलटा; या फिर सत् कार्य है और असत् उसका कारण। बिलकुल शून्य यहाँ अर्थ नहीं। रामानुजाचार्यके अनुसार सत् वह है जो अभी है, असत् वह जो बीत चुका या अभी आया नहीं।",
+    "en": "Sunshine and rain are everyday things; in these too, says the Lord, it is I who am at work. Then he speaks in pairs: I am deathlessness, and I am death. It is not that only what pleases us is his. For Śaṅkara, being is what is present in its connection with something, and non-being is the opposite; or else being is the effect and non-being its cause. Sheer nothingness is not meant. For Rāmānuja, being is what exists now, and non-being is what has passed or has not yet come.",
     "facts": [
      {
-      "fact": "Śaṅkara: as the sun he heats with some rays and takes up and releases water with others; sat is what exists in relation to its cause, asat the opposite; the Lord is not absolute non-existence",
+      "fact": "Śaṅkara: as the sun he heats with some rays and takes up and releases water with others; sat is what is present in relation to something, asat the opposite, or the two are effect and cause; the Lord is not absolute non-existence",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 9.19 (Sanskrit): https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html",
-      "check": null
+      "check": "corrected",
+      "was": "sat was given as what exists in relation to its cause; the Sanskrit says only “in relation to something”, and offers effect and cause as a second sense"
      },
      {
       "fact": "Rāmānuja: being is what exists at present; non-being is what existed or may exist but does not now",
       "type": "commentary",
       "source": "Rāmānuja's bhāṣya on Gītā 9.19, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -1053,13 +1060,13 @@
       "fact": "Rāmānuja: drinking the soma left from sacrifices to Indra and others they are purified of sins that bar heaven; not knowing that the Lord abides within those gods, they pray for heaven",
       "type": "commentary",
       "source": "Rāmānuja's bhāṣya on Gītā 9.20, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: they worship him in the form of the Vasus and other gods and seek heaven",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 9.20 (Sanskrit): https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -1070,5 +1077,6 @@
   "7.iti": "closing words of the chapter (iti)",
   "8.iti": "closing words of the chapter (iti)"
  },
- "checked": false
+ "checked": true,
+ "applied": true
 }

@@ -9,13 +9,13 @@
       "fact": "Śaṅkara: the glories are endless; what was told is only by way of illustration, and no one can know or state their full extent",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 10.40, tr. A. Mahadeva Sastri: https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Arjuna asked in what things the Lord is to be thought of",
       "type": "scripture",
       "source": "bhagavad-gita 10.17",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -29,13 +29,13 @@
       "fact": "Rāmānuja: sovereignty is the capacity to control others; splendour is beauty or prosperity, and also being engaged in beneficial action; all come from a fraction of the Lord's power to overcome",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 10.41, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: whatever is glorious, prosperous or strong is a part of the Lord's splendour",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 10.41, tr. A. Mahadeva Sastri: https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -49,25 +49,25 @@
       "fact": "Śaṅkara: the Lord sustains the world by one part of himself; he cites the Vedic “all beings form his foot”",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 10.42, tr. A. Mahadeva Sastri: https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "All beings are one quarter of the Person; three quarters are beyond",
       "type": "scripture",
       "source": "purusha-suktam m03",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: quotes Parāśara (Viṣṇu Purāṇa 1.9.53), that the universe rests on a minute fraction of his energy",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 10.42, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Arjuna next asks to see the sovereign form",
       "type": "scripture",
       "source": "bhagavad-gita 11.3",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -81,13 +81,13 @@
       "fact": "Śaṅkara: adhyātma is the discrimination of Self and not-self; the delusion that has gone is non-discrimination",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 11.1, tr. A. Mahadeva Sastri: https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "He has heard of the origin and dissolution of beings and of the Lord's greatness, and then asks to see",
       "type": "scripture",
       "source": "bhagavad-gita 11.2–11.3",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -101,33 +101,35 @@
       "fact": "Śaṅkara: the form is Viṣṇu's, possessed of wisdom, sovereignty, strength, power, prowess and splendour",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 11.3, tr. A. Mahadeva Sastri: https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: Arjuna accepts the teaching and wants to perceive directly the form as ruler, creator, destroyer and supporter",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 11.3, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "11.4": [
    {
-    "hi": "इच्छा तीव्र है, पर माँगमें जोर नहीं। देख पाऊँगा या नहीं, यह अर्जुन कृष्णपर छोड़ देते हैं। योगेश्वर कहकर वे मानते हैं कि असम्भवको सम्भव करनेकी शक्ति देखनेवालेमें नहीं, दिखानेवालेमें है। रामानुजाचार्य “अव्यय” को दिखानेके ढंगसे जोड़ते हैं: अपनेको पूरा दिखाइये, कुछ बचाकर नहीं। शंकराचार्यके लिये यह उस आत्माका विशेषण है जो नष्ट नहीं होता।",
-    "en": "The longing is strong, but there is no insistence. Whether he is able to see, Arjuna leaves to Kṛṣṇa. By calling him Lord of yoga he admits that the power lies with the one who shows, not the one who looks. Rāmānuja ties the word avyaya to the showing: show yourself wholly, with nothing held back. For Śaṅkara it describes the Self that does not perish.",
+    "hi": "इच्छा तीव्र है, पर माँगमें जोर नहीं। देख पाऊँगा या नहीं, यह अर्जुन कृष्णपर छोड़ देते हैं। योगेश्वर कहकर वे मानते हैं कि शक्ति देखनेवालेमें नहीं, दिखानेवालेमें है। रामानुजाचार्य “अव्यय” को दिखानेके ढंगसे जोड़ते हैं: अपनेको पूरा दिखाइये, कुछ बचाकर नहीं। सीधे पढ़ें तो यह शब्द कृष्णके स्वरूपका ही विशेषण है: वह जो नष्ट नहीं होता।",
+    "en": "The longing is strong, but there is no insistence. Whether he is able to see, Arjuna leaves to Kṛṣṇa. By calling him Lord of yoga he admits that the power lies with the one who shows, not the one who looks. Rāmānuja ties the word avyaya to the showing: show yourself wholly, with nothing held back. Read simply, the word describes Kṛṣṇa himself, the one who does not perish.",
     "facts": [
      {
-      "fact": "Rāmānuja: avyayam is an adverb, asking him to reveal everything about himself; “Lord of yoga” points to his knowledge, strength, sovereignty and the rest",
+      "fact": "Rāmānuja: avyayam goes with the showing, “reveal everything about Yourself to me”",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 11.4, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "corrected",
+      "was": "the fact also gave a gloss of “Lord of yoga”, which the commentary does not use"
      },
      {
-      "fact": "Śaṅkara: Arjuna, very anxious to see, asks to be shown the eternal Self",
+      "fact": "Śaṅkara: Arjuna asks because he is so very eager to see",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 11.4, tr. A. Mahadeva Sastri: https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary said that Śaṅkara explains avyaya as the Self that does not perish; he gives no gloss of the word"
      }
     ]
    }
@@ -141,13 +143,13 @@
       "fact": "Arjuna asked for “your form”; he is told to see forms by the hundreds and thousands",
       "type": "scripture",
       "source": "bhagavad-gita 11.3 and 11.5",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: the many special forms show that the manifest forms of the Lord's blissful consciousness are diverse",
       "type": "commentary",
       "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya on 11.5–11.9, English translation: https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_256",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -161,13 +163,13 @@
       "fact": "Śaṅkara: twelve Ādityas, eight Vasus, eleven Rudras, two Aśvins, the Maruts in seven groups",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 11.6, tr. A. Mahadeva Sastri: https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: the gods are named as illustrations of everything seen and everything described in scripture, with marvels never mentioned",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 11.6, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -181,19 +183,19 @@
       "fact": "Śaṅkara: “whatever else” includes the success or defeat about which Arjuna was in doubt",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 11.7, tr. A. Mahadeva Sastri: https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Arjuna had said he did not know who would conquer",
       "type": "scripture",
       "source": "bhagavad-gita 2.6",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: “in my body” shows that the Lord is distinct from Āditya and the others",
       "type": "commentary",
       "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya on 11.5–11.9, English translation: https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_256",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -207,19 +209,13 @@
       "fact": "Arjuna cannot see with his own eye; the Lord gives him a divine eye",
       "type": "scripture",
       "source": "bhagavad-gita 11.8",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: “me” here is the Lord wearing the universal form; the divine eye is given so that his lordly yoga may be seen",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 11.8, tr. A. Mahadeva Sastri: https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
-      "check": null
-     },
-     {
-      "fact": "Rāmānuja: ordinary eyes cannot see him, so divine sight is given",
-      "type": "commentary",
-      "source": "Rāmānuja's Gītā-bhāṣya on 11.8, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -233,13 +229,13 @@
       "fact": "Śaṅkara: the king addressed is Dhṛtarāṣṭra, Hari is Nārāyaṇa, the form is the universal form",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 11.9, tr. A. Mahadeva Sastri: https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: Kṛṣṇa is Nārāyaṇa, the supreme Brahman, come as Arjuna's cousin and charioteer",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 11.9, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -253,13 +249,13 @@
       "fact": "The form has many mouths, eyes and weapons; it is infinite and faces in every direction",
       "type": "scripture",
       "source": "bhagavad-gita 11.10–11.11",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: ananta means not limited by time and space, as the ground of past, present and future; viśvatomukha means facing all directions",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 11.10–11.11, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -273,13 +269,13 @@
       "fact": "Śaṅkara: the thousand suns are only a likeness; the splendour of the universal form excels all else",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 11.12, tr. A. Mahadeva Sastri: https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: a thousand suns risen at once only roughly resemble his radiance, which is infinite",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 11.12, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -293,13 +289,13 @@
       "fact": "Śaṅkara: the world is seen divided into many groups, such as gods, pitṛs and men, in the one body",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 11.13, tr. A. Mahadeva Sastri: https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The Lord had told him to see the whole universe in one place in his body",
       "type": "scripture",
       "source": "bhagavad-gita 11.7",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -313,33 +309,35 @@
       "fact": "Filled with wonder, hair on end, he bows with joined palms",
       "type": "scripture",
       "source": "bhagavad-gita 11.14",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "In the first chapter his hair stood on end and Gāṇḍīva slipped from his hand, from grief at seeing his kinsmen",
       "type": "scripture",
       "source": "bhagavad-gita 1.28–1.30",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "11.15": [
    {
-    "hi": "अब अर्जुन स्वयं बोलते हैं: “मैं देखता हूँ।” सबसे ऊपर कमलपर बैठे ब्रह्माजी हैं और नीचेतक दिव्य सर्प; रचनेवाला भी इसी शरीरमें है और रची हुई सृष्टि भी। रामानुजाचार्य “ईश” शब्दसे शिवजीको लेते हैं, जो ब्रह्माजीके कमलमें विराजते और उनके कहेपर चलते दिखायी देते हैं; शंकराचार्य इसे ब्रह्माजीका ही विशेषण मानते हैं, यानी प्राणियोंके स्वामी।",
-    "en": "Now Arjuna speaks for himself: “I see.” From Brahmā on his lotus down to the divine serpents, the maker and what he made are in the same body. Rāmānuja takes the word īśa as Śiva, seen seated in Brahmā's lotus and following his bidding; Śaṅkara reads it as describing Brahmā himself, the lord of creatures.",
+    "hi": "अब अर्जुन स्वयं बोलते हैं: “मैं देखता हूँ।” सबसे ऊपर कमलपर बैठे ब्रह्माजी हैं और नीचेतक दिव्य सर्प; रचनेवाला भी इसी शरीरमें है और रची हुई सृष्टि भी। “ईश” शब्द किसके लिये है? शंकराचार्यके अनुसार ब्रह्माजीके लिये ही, जो प्राणियोंके स्वामी हैं; उनका आसन पृथ्वीरूपी कमलके बीच मेरु पर्वत है। रामानुजाचार्यके अनुसार शिवजीके लिये, जो कमलपर बैठे ब्रह्माजीमें स्थित हैं, यानी उनके कहेपर चलते हैं।",
+    "en": "Now Arjuna speaks for himself: “I see.” From Brahmā on his lotus down to the divine serpents, the maker and what he made are in the same body. Who is meant by īśa, “lord”? For Śaṅkara, Brahmā himself, the lord of creatures, whose seat is Mount Meru at the centre of the earth, which is the lotus. For Rāmānuja, Śiva, who abides in the lotus-seated Brahmā, that is, follows his bidding.",
     "facts": [
      {
-      "fact": "Rāmānuja: Śiva is seen seated in Brahmā's lotus, following Brahmā's instructions; the serpents are such as Vāsuki and Takṣaka",
+      "fact": "Rāmānuja: īśa is Śiva, who abides in the lotus-seated Brahmā, meaning that he follows Brahmā's instructions",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 11.15, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary seated Śiva in Brahmā's lotus; Rāmānuja has him abide in the lotus-seated Brahmā, meaning that he follows Brahmā's instructions"
      },
      {
-      "fact": "Śaṅkara: the lord seated on the lotus is Brahmā, ruler of creatures",
+      "fact": "Śaṅkara: Brahmā, the four-faced, is the lord of creatures, seated on Meru in the centre of the earth-lotus",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 11.15, tr. A. Mahadeva Sastri: https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
-      "check": null
+      "check": "corrected",
+      "was": "the fact left out what Śaṅkara says of the lotus"
      }
     ]
    }
@@ -353,13 +351,7 @@
       "fact": "Śaṅkara: the middle is what lies between two extremities; none of the three is seen",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 11.16, tr. A. Mahadeva Sastri: https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
-      "check": null
-     },
-     {
-      "fact": "Rāmānuja: the form is infinite on all sides, without end, middle or beginning",
-      "type": "commentary",
-      "source": "Rāmānuja's Gītā-bhāṣya on 11.16, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -373,13 +365,13 @@
       "fact": "Arjuna sees crown, mace and discus in a mass of light hard to look upon, and later asks for the form with these same signs",
       "type": "scripture",
       "source": "bhagavad-gita 11.17 and 11.46",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the form asked for is the form of Viṣṇu",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 11.3, tr. A. Mahadeva Sastri: https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -393,19 +385,13 @@
       "fact": "Śaṅkara: to be known, by seekers of liberation",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 11.18, tr. A. Mahadeva Sastri: https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
-      "check": null
-     },
-     {
-      "fact": "Rāmānuja: he is the Imperishable, the supreme support of the universe and the guardian of dharma",
-      "type": "commentary",
-      "source": "Rāmānuja's Gītā-bhāṣya on 11.18, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Arjuna says “you are … I hold”",
       "type": "scripture",
       "source": "bhagavad-gita 11.18",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -419,7 +405,7 @@
       "fact": "Rāmānuja: the moon is his grace towards devotees, the sun his severity against the asuras; the fire of the mouth is the fire of dissolution",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 11.19, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -433,13 +419,13 @@
       "fact": "Rāmānuja: the beings who had come to see the battle were also given the sight, to show Arjuna the Lord's supreme majesty",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 11.20, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: others saw according to their capacity and were afraid like Arjuna, but with continued receptivity the form brings bliss; the frightful aspect was shown to relieve the earth's burden; those superior to Arjuna were not frightened",
       "type": "commentary",
       "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya on 11.20–11.21, English translation: https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_266",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -453,13 +439,13 @@
       "fact": "Śaṅkara: the hosts of gods are warriors on the field, Vasus and others incarnated as men to lighten the earth's burden; the sages, seeing portents of evil, say “may it be well for the world”",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 11.21, tr. A. Mahadeva Sastri: https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: the liberated enter the Lord; the entry and going forth of liberated gods is according to each one's devotion",
       "type": "commentary",
       "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya on 11.21, English translation: https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_266",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -473,39 +459,39 @@
       "fact": "Rāmānuja: ūṣmapa means the manes; a Taittirīya Brāhmaṇa passage says they receive the hot portions",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 11.22, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the Ūṣmapas are a class of pitṛs; yakṣas such as Kubera, asuras such as Virocana, gandharvas such as Hāhā and Hūhū",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 11.22, tr. A. Mahadeva Sastri: https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "11.23": [
    {
-    "hi": "“लोक काँप रहे हैं, और वैसे ही मैं भी।” अर्जुन पहली बार अपनेको अलग नहीं गिनते। जिसने देवताओंसे अस्त्र पाये और जिसका धनुष प्रसिद्ध है, वह यहाँ काँपते प्राणियोंमेंसे एक है। मुख, भुजाएँ, पेट, दाढ़ें — सब अनेक हैं; जो भरण करता है और जो निगलता है, वह एक ही शरीर है।",
+    "hi": "“लोक काँप रहे हैं, और वैसे ही मैं भी।” अर्जुन पहली बार अपनेको अलग नहीं गिनते। प्रसिद्ध धनुर्धर भी यहाँ काँपते प्राणियोंमेंसे एक है। मुख, भुजाएँ, पेट, दाढ़ें — सब अनेक हैं; जो भरण करता है और जो निगलता है, वह एक ही शरीर है।",
     "en": "“The worlds are terrified, and so am I.” For the first time Arjuna does not count himself apart. The famous bowman is simply one among all the creatures that tremble. Mouths, arms, bellies, tusks are all many; what sustains and what devours is one and the same body.",
     "facts": [
      {
       "fact": "The worlds are terrified, and so is Arjuna",
       "type": "scripture",
       "source": "bhagavad-gita 11.23",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the worlds are all living creatures in the world",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 11.23, tr. A. Mahadeva Sastri: https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The knowable is at once the sustainer of beings and their devourer",
       "type": "scripture",
       "source": "bhagavad-gita 13.17",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -519,19 +505,19 @@
       "fact": "The steady one whom contacts do not distress is fit for immortality",
       "type": "scripture",
       "source": "bhagavad-gita 2.15",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Arjuna finds neither steadiness nor peace",
       "type": "scripture",
       "source": "bhagavad-gita 11.24",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: nabhas is the supreme heaven beyond prakṛti and its three guṇas; touching it means the form is the foundation of prakṛti and the individual selves",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 11.24, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -545,39 +531,40 @@
       "fact": "Śaṅkara: he cannot distinguish east from west; the fires are those that consume the worlds at dissolution",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 11.25, tr. A. Mahadeva Sastri: https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: Kṛṣṇa shows that he is relieving the earth by destroying the asuric men on the field, using Arjuna as his instrument",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 11.25, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "11.26": [
    {
-    "hi": "अबतक दर्शन सबका था; अब उसमें अपने लोगोंके चेहरे पहचाने जाने लगते हैं। शंकराचार्यके अनुसार अर्जुनको शंका थी कि हम जीतेंगे या वे; यहाँ उत्तर बातसे नहीं, दृश्यसे मिलता है। पर उत्तर सीधा नहीं है: मुखोंमें दुर्योधन ही नहीं, धृष्टद्युम्न जैसे अपने पक्षके वीर भी जा रहे हैं। अगले श्लोककी भयानक छवि — दाँतोंके बीच फँसे सिर — जीतका रंग भी उतार देती है। काल किसी पक्षका नहीं होता।",
-    "en": "Till now the vision was of everyone; now the faces in it are ones he knows. Arjuna had doubted whether his side would win or theirs, and Śaṅkara says the answer comes here as a sight and not in words. But it is no simple answer: into the mouths go not only Duryodhana but heroes of his own side like Dhṛṣṭadyumna. The grim picture in the next verse, of heads caught between the teeth, takes the colour out of victory. Time belongs to neither side.",
+    "hi": "अबतक दर्शन सबका था; अब उसमें अपने लोगोंके चेहरे पहचाने जाने लगते हैं। शंकराचार्यके अनुसार अर्जुनको शंका थी कि हम जीतेंगे या वे; उसे मिटानेके लिये भगवान् यहाँ दिखा देते हैं कि जीत पाण्डवोंकी होगी। पर उत्तर सीधा नहीं है: मुखोंमें दुर्योधन ही नहीं, धृष्टद्युम्न जैसे अपने पक्षके वीर भी जा रहे हैं। अगले श्लोककी भयानक छवि — दाँतोंके बीच फँसे सिर — जीतका रंग भी उतार देती है। काल किसी पक्षका नहीं होता।",
+    "en": "Till now the vision was of everyone; now the faces in it are ones he knows. Arjuna had doubted whether his side would win or theirs; to remove that doubt, says Śaṅkara, the Lord lets him see that the Pāṇḍavas will win. But it is no simple answer: into the mouths go not only Duryodhana but heroes of his own side like Dhṛṣṭadyumna. The grim picture in the next verse, of heads caught between the teeth, takes the colour out of victory. Time belongs to neither side.",
     "facts": [
      {
       "fact": "Śaṅkara: the Lord shows that the Pāṇḍavas' victory is certain, answering Arjuna's doubt; the sons of Dhṛtarāṣṭra are such as Duryodhana, the chief warriors on our side such as Dhṛṣṭadyumna",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 11.20–11.26, tr. A. Mahadeva Sastri: https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary gave Śaṅkara the remark that the answer comes as a sight and not in words, which is not his"
      },
      {
       "fact": "Arjuna's doubt: whether we should conquer or they us",
       "type": "scripture",
       "source": "bhagavad-gita 2.6",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Some are seen caught between the teeth with crushed heads",
       "type": "scripture",
       "source": "bhagavad-gita 11.27",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -591,13 +578,7 @@
       "fact": "The heroes enter the mouths as rivers run to the sea, and the worlds as moths fly into a fire to their destruction",
       "type": "scripture",
       "source": "bhagavad-gita 11.28–11.29",
-      "check": null
-     },
-     {
-      "fact": "Śaṅkara: the warriors rush in like rivers flowing to the sea and like moths into a blazing fire",
-      "type": "commentary",
-      "source": "Śaṅkara's bhāṣya on Gītā 11.28–11.29, tr. A. Mahadeva Sastri: https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -611,13 +592,13 @@
       "fact": "Śaṅkara: Viṣṇu means the all-pervading",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 11.30, tr. A. Mahadeva Sastri: https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The flaming mouths devour the worlds while the brilliance fills and scorches the universe",
       "type": "scripture",
       "source": "bhagavad-gita 11.30",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -631,39 +612,40 @@
       "fact": "Madhva: Arjuna did not lack the knowledge, or calling him Viṣṇu would be contradictory; people know others by their attributes without knowing their inherent nature, so he asks for the details",
       "type": "commentary",
       "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya on 11.31, English translation: https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_268",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: Arjuna asks what the Lord, who loves the one who has taken refuge, intends by this terrible form",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 11.31, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "11.32": [
    {
-    "hi": "उत्तर एक शब्दका है: काल। भीष्म, द्रोण और कर्ण अर्जुनके बाणसे नहीं, अपने समयके पूरे होनेसे जायँगे; अर्जुन रथसे उतर जायँ तब भी। रामानुजाचार्यके अनुसार काल वह है जो सबकी आयुका हिसाब रखता है। मध्वाचार्यके अनुसार इस शब्दमें बाँधना, काटना और सब जानना — तीनों हैं; “बढ़ा हुआ” का अर्थ उनके लिये पूर्ण है, क्योंकि भगवान् बढ़ते-घटते नहीं, और “भी” शब्दसे पाण्डव भाई बचे रहते हैं। यह क्रूरताकी घोषणा नहीं, यह उस भ्रमका उत्तर है कि मैं मारूँ तभी वे मरेंगे, न मारूँ तो बच जायँगे।",
-    "en": "The answer is one word: Time. Bhīṣma, Droṇa and Karṇa will go because their time is up, not because of Arjuna's arrows, even if he steps down from the chariot. For Rāmānuja, Time is the reckoner who keeps the count of every life. Madhva hears in the word one who binds, severs and knows all; “grown mighty” means for him complete, since the Lord neither grows nor shrinks, and the word “even” leaves room for the Pāṇḍava brothers to be spared. This is no boast of cruelty. It answers the thought that they die if I strike and live if I do not.",
+    "hi": "उत्तर एक शब्दका है: काल। भीष्म, द्रोण और कर्ण अर्जुनके बाणसे नहीं, अपने समयके पूरे होनेसे जायँगे; अर्जुन रथसे उतर जायँ तब भी। रामानुजाचार्यके अनुसार काल वह है जो सबकी आयुका हिसाब रखता है। मध्वाचार्यके अनुसार इस शब्दमें बाँधना और काटना दोनों हैं; “बढ़ा हुआ” का अर्थ उनके लिये सदासे पूर्ण है, क्योंकि भगवान् बढ़ते नहीं, और “भी” शब्दसे पाण्डव भाई बचे रहते हैं। यह क्रूरताकी घोषणा नहीं, यह उस भ्रमका उत्तर है कि मैं मारूँ तभी वे मरेंगे, न मारूँ तो बच जायँगे।",
+    "en": "The answer is one word: Time. Bhīṣma, Droṇa and Karṇa will go because their time is up, not because of Arjuna's arrows, even if he steps down from the chariot. For Rāmānuja, Time is the reckoner who keeps the count of every life. Madhva hears in the word one who both binds and severs; “grown mighty” means for him complete from the beginning, since the Lord does not grow, and the word “even” leaves room for the Pāṇḍava brothers to be spared. This is no boast of cruelty. It answers the thought that they die if I strike and live if I do not.",
     "facts": [
      {
       "fact": "Śaṅkara: even without Arjuna, Bhīṣma, Droṇa, Karṇa and the others will not survive",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 11.32, tr. A. Mahadeva Sastri: https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: kāla is the reckoner who calculates the end of their lives",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 11.32, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "Madhva: kāla binds, severs and knows all; pravṛddha means complete, for he neither grows nor declines; api excepts the Pāṇḍava brothers",
+      "fact": "Madhva: kāla is from a root meaning to bind and to sever; pravṛddha means complete from the beginning, for the Lord does not grow; api excepts the Pāṇḍava brothers",
       "type": "commentary",
       "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya on 11.32, English translation: https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_269 and https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_270",
-      "check": null
+      "check": "corrected",
+      "was": "the fact and the commentary said that kāla also “knows all” and that the Lord does not decline; the page has only binding and severing, and that he does not grow"
      }
     ]
    }
@@ -677,33 +659,34 @@
       "fact": "Rāmānuja: Arjuna should be the Lord's instrument, like a weapon in his hand",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 11.33, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the enemies are already slain by the Lord; Savyasācin is Arjuna, who could shoot with either hand",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 11.33, tr. A. Mahadeva Sastri: https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "11.34": [
    {
-    "hi": "ये चार नाम यों ही नहीं चुने गये। शंकराचार्य बताते हैं कि अर्जुनका मन इन्हींपर अटकता था। द्रोण उनके धनुर्विद्याके गुरु हैं; भीष्मकी मृत्यु उनकी अपनी इच्छापर है; जयद्रथके पिताका वचन है कि जो उसका सिर धरतीपर गिरायेगा, उसका सिर भी फट जायगा; और कर्णके पास इन्द्रकी दी हुई अमोघ शक्ति है। प्रेम भी रोकता है और डर भी। कृष्ण दोनोंका उत्तर एक साथ देते हैं: ये मेरेद्वारा मारे जा चुके; व्यथित मत हो।",
-    "en": "These four names are not chosen at random. Śaṅkara explains that Arjuna's mind stuck on just these men. Droṇa is his teacher in archery; Bhīṣma dies only when he himself wills it; Jayadratha's father has declared that whoever makes his son's head fall to the ground will have his own head split; Karṇa holds an unfailing weapon given by Indra. Love holds him back, and so does fear. Kṛṣṇa answers both at once: they are already slain by me; do not be distressed.",
+    "hi": "ये चार नाम यों ही नहीं चुने गये। शंकराचार्य बताते हैं कि अर्जुनका मन इन्हींपर अटकता था। द्रोण उनके धनुर्विद्याके गुरु हैं; भीष्मकी मृत्यु उनकी अपनी इच्छापर है; जयद्रथके पिताका वचन है कि जो उसका सिर धरतीपर गिरायेगा, उसका सिर भी गिर जायगा; और कर्णके पास इन्द्रकी दी हुई अमोघ शक्ति है। प्रेम भी रोकता है और डर भी। कृष्ण दोनोंका उत्तर एक साथ देते हैं: ये मेरेद्वारा मारे जा चुके; व्यथित मत हो।",
+    "en": "These four names are not chosen at random. Śaṅkara explains that Arjuna's mind stuck on just these men. Droṇa is his teacher in archery; Bhīṣma dies only when he himself wills it; Jayadratha's father has declared that whoever makes his son's head fall to the ground will have his own head fall too; Karṇa holds an unfailing weapon given by Indra. Love holds him back, and so does fear. Kṛṣṇa answers both at once: they are already slain by me; do not be distressed.",
     "facts": [
      {
       "fact": "Śaṅkara: why Arjuna might hesitate: Droṇa, his teacher in archery; Bhīṣma, whose death was at his own will; Jayadratha, whose father vowed that the one who dropped his son's head would lose his own; Karṇa, with Indra's unerring missile",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 11.34, tr. A. Mahadeva Sastri: https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary had the slayer's head split; in Śaṅkara it too falls (the breaking is in Madhva)"
      },
      {
       "fact": "Madhva: Jayadratha is named because of his father's boon; Karṇa has the power given by Indra",
       "type": "commentary",
       "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya on 11.33–11.34, English translation: https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_270",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -717,33 +700,34 @@
       "fact": "Śaṅkara: fear or affection brings tears and chokes the throat, so speech falters; Sañjaya hoped the king, despairing at the loss of Droṇa and the rest, would make peace, but destiny kept him from listening",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 11.35, tr. A. Mahadeva Sastri: https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "11.36": [
    {
-    "hi": "वही नाम एकको प्रिय है और दूसरेको डराता है। महिमा सुनकर जगत् खुश होता है और राक्षस भागते हैं; अन्तर नाममें नहीं, सुननेवालेमें है। शंकराचार्यके अनुसार भगवान् सबके आत्मा और सबके मित्र हैं, इसलिये उनसे प्रेम होना स्वाभाविक है। मध्वाचार्य हृषीकेश नामसे उन किरणोंको लेते हैं जो सूर्य, चन्द्र और अग्नि बनकर जगत्‌को जगाती और प्रसन्न करती हैं। डरे हुए अर्जुनको अब इस भयमें भी औचित्य दीखता है, इसीलिये वे कहते हैं: यह उचित ही है।",
-    "en": "The same name delights one and frightens another. At the singing of his glory the world is glad and the demons flee; the difference lies in the hearer and not in the name. The Lord is the Self and the friend of all beings, says Śaṅkara, so love for him is natural. Madhva takes the name Hṛṣīkeśa from the rays that, as sun, moon and fire, wake the world and gladden it. Arjuna, still afraid, now sees rightness even in the fear: it is fitting.",
+    "hi": "वही नाम एकको प्रिय है और दूसरेको डराता है। महिमा सुनकर जगत् खुश होता है और राक्षस भागते हैं; अन्तर नाममें नहीं, सुननेवालेमें है। शंकराचार्यके अनुसार भगवान् सबके आत्मा और सबके मित्र हैं, इसलिये उनसे प्रेम होना स्वाभाविक है। मध्वाचार्य हृषीकेश नामसे भगवान्‌की उन किरणोंका अर्थ लेते हैं जो सूर्य, चन्द्र और अग्निके रूपमें जगत्‌को बल देती, बचाती और प्रसन्न करती हैं। डरे हुए अर्जुनको अब इस भयमें भी औचित्य दीखता है, इसीलिये वे कहते हैं: यह उचित ही है।",
+    "en": "The same name delights one and frightens another. At the singing of his glory the world is glad and the demons flee; the difference lies in the hearer and not in the name. The Lord is the Self and the friend of all beings, says Śaṅkara, so love for him is natural. Madhva takes the name Hṛṣīkeśa from the rays of the Lord that, as sun, moon and fire, strengthen the world, guard it and gladden it. Arjuna, still afraid, now sees rightness even in the fear: it is fitting.",
     "facts": [
      {
       "fact": "Śaṅkara: the Lord is rightly the object of delight and love, being the Self and the friend of all beings",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 11.36, tr. A. Mahadeva Sastri: https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "Madhva: he is Hṛṣīkeśa because the sun, moon and fire are his rays, which wake and protect the world and please it",
+      "fact": "Madhva: he is Hṛṣīkeśa because the moon, the sun and fire abide in him as rays that energise and protect the worlds, and by this the world is pleased",
       "type": "commentary",
       "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya on 11.36, English translation: https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_271",
-      "check": null
+      "check": "corrected",
+      "was": "the fact and the commentary said that the rays wake the world; the page says that they energise and protect it"
      },
      {
       "fact": "Rāmānuja: “rightly so”: it is proper that the worlds rejoice, the demons flee and the siddhas bow",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 11.36, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -754,28 +738,28 @@
     "en": "“Is” and “is not”: these two words hold all our thinking. Arjuna says, you are both, and what is beyond both. For Śaṅkara the two are only outer conditions; the Imperishable in truth lies past them, and is the Lord himself. For Rāmānuja the imperishable is the individual soul, “is” and “is not” are prakṛti as effect and as cause, and beyond them is the freed soul; all of these are the Lord's. For Madhva the Lord is higher than both the sat and the asat of the world.",
     "facts": [
      {
-      "fact": "Śaṅkara: sat and asat are the upādhis of the Imperishable, which in truth transcends them and is the Lord himself; Brahmā is Hiraṇyagarbha",
+      "fact": "Śaṅkara: sat and asat are the upādhis of the Imperishable, which in truth transcends them and is the Lord himself",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 11.37, tr. A. Mahadeva Sastri: https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: akṣara is the jīvātman; sat and asat are prakṛti in its states of effect and cause; what is beyond is the liberated self",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 11.37, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: all beings are his modes, so all names refer to him",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 11.40, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: cites the Bhāgavata, that he is superior to both sat and asat in the world",
       "type": "commentary",
       "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya on 11.37, English translation: https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_272",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -789,7 +773,7 @@
       "fact": "Śaṅkara: first God as creator; Puruṣa because he lies in the body; the abode where the universe rests at dissolution; the knower of all that is to be known",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 11.38, tr. A. Mahadeva Sastri: https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -803,19 +787,19 @@
       "fact": "Rāmānuja: all these names refer to him alone",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 11.39, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: vā is strength and aya wisdom, so Vāyu is their union; the moon is his name because he is fully content",
       "type": "commentary",
       "source": "Madhva's Gītā-bhāṣya and Tātparya-nirṇaya on 11.38–11.39, English translation: https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_272",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the repeated salutations show Arjuna's intense devotion",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 11.39, tr. A. Mahadeva Sastri: https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -829,13 +813,13 @@
       "fact": "Śaṅkara: he is present in every quarter; he is all because nothing exists without him",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 11.40, tr. A. Mahadeva Sastri: https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: he pervades all as their Self; all beings, sentient and insentient, are his modes, and all names refer to him",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 11.40, English translation: https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -849,13 +833,13 @@
       "fact": "Arjuna asks forgiveness for calling him Kṛṣṇa, Yādava, friend, and for slights at play, at rest, seated or at meals",
       "type": "scripture",
       "source": "bhagavad-gita 11.41–11.42",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: pramāda is a distracted mind; praṇaya is confidence born of affection; he acted from a mistaken view of the Lord's greatness",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 11.41–11.42, tr. A. Mahadeva Sastri: https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -869,13 +853,13 @@
       "fact": "Śaṅkara: there cannot be two Īśvaras, for their purposes would conflict and the world could not go on as it does",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 11.43, tr. A. Mahadeva Sastri: https://dn790001.ca.archive.org/0/items/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya/Bhagavad-Gita.with.the.Commentary.of.Sri.Shankaracharya_hocr.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "He is called father, object of worship and teacher, and the next verse asks him to bear with Arjuna as a father with his son",
       "type": "scripture",
       "source": "bhagavad-gita 11.43–11.44",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -889,5 +873,6 @@
   "11.29": "the second of the two images, opened at 11.28",
   "11.42": "the same sentence, opened at 11.41"
  },
- "checked": false
+ "checked": true,
+ "applied": true
 }

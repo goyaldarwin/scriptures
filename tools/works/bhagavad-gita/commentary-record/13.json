@@ -9,19 +9,20 @@
       "fact": "Śaṅkara: the three words are names of Brahman, taught so that sacrifice, giving and austerity may be made sound",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 17.23, Sanskrit (https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: Brahman here means the Veda, that is its ritual part; the three words are connected with Vedic rites",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 17.23, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "Madhva: Om, tat and sat are names of the supreme Brahman, Viṣṇu",
+      "fact": "Madhva: Om, tat and sat are names of the supreme Brahman; Viṣṇu is known by this threefold name",
       "type": "commentary",
-      "source": "Madhva's Gītā-bhāṣya and Gītā-tātparya-nirṇaya on 17.23 and 17.27, English translation (https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_352); also page 354",
-      "check": null
+      "source": "Madhva's Gītā-bhāṣya and Gītā-tātparya-nirṇaya on 17.23, English translation (https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_352); for Viṣṇu, https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_354",
+      "check": "corrected",
+      "was": "the page cited for 17.23 says only \"supreme Brahman\"; Viṣṇu is named on page 354"
      }
     ]
    }
@@ -35,13 +36,13 @@
       "fact": "Śaṅkara: therefore those who speak of Brahman always begin the acts enjoined by scripture after uttering Om",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 17.24, Sanskrit (https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: the brahmavādins are those who study and expound the Veda, the three classes; Om stands at the start of Vedic recitation",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 17.23–17.24, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -55,13 +56,13 @@
       "fact": "Madhva: tat is uttered without the thought that the fruits should be mine",
       "type": "commentary",
       "source": "Madhva's Gītā-bhāṣya and Gītā-tātparya-nirṇaya on 17.25, English translation (https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_352)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: acts done without desire for fruit by seekers of liberation are marked by tat, a name of Brahman, because they are the means of attaining Brahman",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 17.25, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -75,13 +76,13 @@
       "fact": "Śaṅkara: sat is used for existence and for good conduct, and for auspicious acts such as marriage",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 17.26, Sanskrit (https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: he is Sat because he is free of defects and completely auspicious",
       "type": "commentary",
       "source": "Madhva's Gītā-bhāṣya and Gītā-tātparya-nirṇaya on 17.23, English translation (https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_352)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -95,39 +96,40 @@
       "fact": "Śaṅkara: even acts of sacrifice, austerity and giving that are imperfect become sound when done with faith and with the threefold name of Brahman",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 17.27, Sanskrit (https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html)",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "Madhva: actions are called sat because they are done with reference to him alone",
+      "fact": "Madhva: actions done remembering him, Viṣṇu, are called sat, and all others asat",
       "type": "commentary",
       "source": "Madhva's Gītā-bhāṣya and Gītā-tātparya-nirṇaya on 17.27, English translation (https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_354)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "17.28": [
    {
-    "hi": "अध्याय श्रद्धाके प्रश्नसे शुरू हुआ था और उसीपर समाप्त होता है। बाहरसे देखें तो आहुति वही, दान वही, तप वही। फिर भी भीतर श्रद्धा न हो तो वह “असत्” है, मानो हुआ ही नहीं। शंकराचार्य कारण देते हैं कि वह भगवान्‌को पानेके मार्गसे बाहर है, और सज्जन भी उसे नहीं सराहते। रामानुजाचार्यके अनुसार शास्त्रमें बताया हुआ कर्म भी श्रद्धाके बिना न मोक्ष देता है, न यहाँका फल।",
-    "en": "The chapter began with a question about faith and ends with faith. From outside the offering, the gift and the austerity look the same. Without faith inside, each is asat, as though it had not been. Śaṅkara gives the reason: it lies outside the path that leads to the Lord, and good people do not value it either. For Rāmānuja even an act that scripture enjoins brings, without faith, neither liberation nor any fruit here.",
+    "hi": "अध्याय श्रद्धाके प्रश्नसे शुरू हुआ था और उसीपर समाप्त होता है। बाहरसे देखें तो आहुति वही, दान वही, तप वही। फिर भी भीतर श्रद्धा न हो तो वह “असत्” है, मानो हुआ ही नहीं। शंकराचार्य कारण देते हैं कि वह भगवान्‌को पानेके मार्गसे बाहर है, और सज्जन भी उसकी निन्दा करते हैं। रामानुजाचार्यके अनुसार शास्त्रमें बताया हुआ कर्म भी श्रद्धाके बिना न मोक्ष देता है, न यहाँका फल।",
+    "en": "The chapter began with a question about faith and ends with faith. From outside the offering, the gift and the austerity look the same. Without faith inside, each is asat, as though it had not been. Śaṅkara gives the reason: it lies outside the path that leads to the Lord, and good people find fault with it. For Rāmānuja even an act that scripture enjoins brings, without faith, neither liberation nor any fruit here.",
     "facts": [
      {
       "fact": "The chapter opens with Arjuna's question about the faith of those who sacrifice",
       "type": "scripture",
       "source": "bhagavad-gita 17.1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: it is asat because it is outside the path that is the means of reaching me; it is also blamed by the good",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 17.28, Sanskrit (https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html)",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary said only that the good do not value it; Śaṅkara says they blame it"
      },
      {
       "fact": "Rāmānuja: even what scripture enjoins is asat without faith; it serves neither liberation nor worldly fruit",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 17.28, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -141,19 +143,19 @@
       "fact": "Arjuna says it would be better to live on alms than to kill his teachers",
       "type": "scripture",
       "source": "bhagavad-gita 2.5",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the words saṃnyāsa and tyāga have been used earlier in many places without their meanings being clearly distinguished, so he asks",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 18.1, Sanskrit (https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: this chapter sums up all that was taught in the earlier ones",
       "type": "commentary",
       "source": "Madhva's Gītā-bhāṣya and Gītā-tātparya-nirṇaya on 18.1, English translation (https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_355)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -167,13 +169,13 @@
       "fact": "Śaṅkara: the one meaning of both words is giving up; they are not different in kind like the words pot and cloth",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 18.2 and 18.4, Sanskrit (https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: the two words are used for one thing",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 18.2 and 18.4, Sanskrit (https://advocatetanmoy.com/bhagavad-gita-ramanuj-bhasyam-chapter-18/)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -187,13 +189,13 @@
       "fact": "Rāmānuja: the first view is that of Kapila's followers and those who accept it",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 18.3, Sanskrit (https://advocatetanmoy.com/bhagavad-gita-ramanuj-bhasyam-chapter-18/)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: these options concern those qualified for action, not those established in knowledge who have risen above action",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 18.3, Sanskrit (https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -207,13 +209,13 @@
       "fact": "Rāmānuja: relinquishment is threefold, of the fruit, of the sense that the act is mine, and of doership",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 18.4, Sanskrit (https://advocatetanmoy.com/bhagavad-gita-ramanuj-bhasyam-chapter-18/)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: relinquishment is threefold by the division of tāmasa and the rest",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 18.4, Sanskrit (https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -227,13 +229,13 @@
       "fact": "Śaṅkara: sacrifice, giving and austerity purify the wise, that is, those who do not seek the fruit",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 18.5, Sanskrit (https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: they destroy the earlier karma that obstructs the completion of meditation",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 18.5, Sanskrit (https://advocatetanmoy.com/bhagavad-gita-ramanuj-bhasyam-chapter-18/)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -247,13 +249,13 @@
       "fact": "Śaṅkara: even these purifying acts, which bind one who is attached and wants the fruit, should be done giving up both",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 18.6, Sanskrit (https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: they are to be done every day until death as worship of the Lord",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 18.6, Sanskrit (https://advocatetanmoy.com/bhagavad-gita-ramanuj-bhasyam-chapter-18/)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -267,13 +269,13 @@
       "fact": "Śaṅkara: what is obligatory must necessarily be done; to hold this and still give it up is contradictory, so it is done from delusion",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 18.7, Sanskrit (https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: the body is maintained by the remains of sacrifice, and such food purifies the mind for knowledge",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 18.7, Sanskrit (https://advocatetanmoy.com/bhagavad-gita-ramanuj-bhasyam-chapter-18/)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -287,33 +289,33 @@
       "fact": "Śaṅkara: one who gives up from fear of bodily strain does not gain the fruit of relinquishment, which is liberation following knowledge",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 18.8, Sanskrit (https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: such giving up does not lead to the rise of knowledge",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 18.8, Sanskrit (https://advocatetanmoy.com/bhagavad-gita-ramanuj-bhasyam-chapter-18/)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "18.9": [
    {
-    "hi": "तीसरा काम छोड़ता ही नहीं, फिर भी सच्चा त्यागी वही है। उसके लिये इतना काफी है कि “यह करना चाहिये”। न “इससे मुझे क्या”, न “यह मेरा”। शंकराचार्यके अनुसार जो नित्य कर्मका भी फल मानकर मनमें उसकी आशा रखता है, उसे यह श्लोक वह आशा भी छोड़नेको कहता है। रामानुजाचार्यके लिये वही कर्म भगवान्‌की पूजा है।",
+    "hi": "तीसरा काम छोड़ता ही नहीं, फिर भी सच्चा त्यागी वही है। उसके लिये इतना काफी है कि “यह करना चाहिये”। न “इससे मुझे क्या”, न “यह मेरा”। शंकराचार्य बताते हैं कि लोग रोजके विहित कर्मसे भी किसी फलकी कल्पना कर लेते हैं, जैसे अपनी शुद्धि; यहाँ वह आशा भी छोड़नी है। रामानुजाचार्यके लिये वही कर्म भगवान्‌की पूजा है।",
     "en": "The third does not drop the work at all, and he is the true relinquisher. “This ought to be done” is reason enough for him, with no “what do I get?” and no “this is mine”. Śaṅkara notes that people imagine some fruit, such as their own purity, even from daily duties; here that hope is to go as well. For Rāmānuja the same work is worship of the Lord.",
     "facts": [
      {
       "fact": "Śaṅkara: the ignorant imagine that obligatory action bears fruit for oneself, such as self-purification; this too is ruled out by 'giving up the fruit'",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 18.9, Sanskrit (https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: the act is done as itself the goal because it is worship of the Lord",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 18.9, Sanskrit (https://advocatetanmoy.com/bhagavad-gita-ramanuj-bhasyam-chapter-18/)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -327,105 +329,121 @@
       "fact": "Rāmānuja: he neither hates nor clings because he is free of possessiveness, of any goal other than Brahman, and of doership",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 18.10, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "Madhva: he does not despise actions merely because they bring misery",
+      "fact": "Madhva: such a person would not despise actions only because they entail misery",
       "type": "commentary",
       "source": "Madhva's Gītā-bhāṣya and Gītā-tātparya-nirṇaya on 18.10, English translation (https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_359)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "18.11": [
    {
-    "hi": "साँस लेना, खाना, हिलना भी काम है। जबतक शरीर है, पूरा छोड़ना सम्भव नहीं; छोड़नेका दावा भी एक काम है। इसलिये रामानुजाचार्य और मध्वाचार्य दोनों यहाँ निर्णय पाते हैं कि सच्चा त्याग कर्मका नहीं, फलका है। शंकराचार्य “देहधारी” का अर्थ करते हैं: जो शरीरको ही “मैं” मानता है। उसके लिये फल छोड़ना ही मार्ग है; जिसने आत्माको जान लिया, वही सब कर्म छोड़ सकता है।",
+    "hi": "साँस लेना, खाना, हिलना भी काम है। जबतक शरीर है, पूरी तरह रुकना किसीके लिये सम्भव नहीं। इसलिये रामानुजाचार्य और मध्वाचार्य दोनों यहाँ निर्णय पाते हैं कि सच्चा त्याग कर्मका नहीं, फलका है। शंकराचार्य “देहधारी” का अर्थ करते हैं: जो शरीरको ही “मैं” मानता है। उसके लिये फल छोड़ना ही मार्ग है; जिसने आत्माको जान लिया, वही सब कर्म छोड़ सकता है।",
     "en": "Breathing, eating and moving are work too. While there is a body, nobody can stop completely. So Rāmānuja and Madhva both find the matter settled here: true renunciation is of the fruit, not of action. Śaṅkara takes “embodied” to mean one who thinks the body is “I”. For him the way is to give up the fruit; only one who has known the Self can lay down all action.",
     "facts": [
      {
       "fact": "Rāmānuja: eating and drinking to keep the body, and the acts tied to them, cannot be avoided, so the relinquisher is one who gives up fruit, doership and the rest",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 18.11, Sanskrit (https://advocatetanmoy.com/bhagavad-gita-ramanuj-bhasyam-chapter-18/)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: the verse makes clear that giving up all action is not the meaning",
       "type": "commentary",
       "source": "Madhva's Gītā-bhāṣya and Gītā-tātparya-nirṇaya on 18.11, English translation (https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_359)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the embodied is one who takes the body as the self; only one who knows the highest truth can renounce action entirely",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 18.11, Sanskrit (https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "18.12": [
    {
-    "hi": "कर्म बीज है; करनेवालेके पास फल लौटकर आता है। शंकराचार्यके अनुसार अनिष्ट फल नरक या पशुयोनि है, इष्ट फल देवलोक, और मिला-जुला फल मनुष्यजन्म। रामानुजाचार्य मिश्र फलमें सन्तान, पशु और अन्न-जैसी चीजें गिनते हैं, जिनमें सुखके साथ कुछ कष्ट भी रहता है। और जिसने “मैंने किया, मुझे मिले” छोड़ दिया? फलको लौटनेके लिये कोई पता ही नहीं मिलता।",
-    "en": "An action is a seed, and its fruit comes back to the doer. In Śaṅkara's reading the undesired fruit is hell or an animal birth, the desired a heaven of the gods, and the mixed a human life. Rāmānuja counts as mixed such things as children, cattle and food, where joy has some trouble in it. And someone who has let go of “I did it, let it be mine”? The fruit finds no address to return to.",
+    "hi": "कर्म बीज है; करनेवालेके पास फल लौटकर आता है। शंकराचार्यके अनुसार अनिष्ट फल नरक या पशुयोनि है, इष्ट फल देवलोक, और मिला-जुला फल मनुष्यजन्म। रामानुजाचार्य मिश्र फलमें सन्तान, पशु और अन्न-जैसी चीजें गिनते हैं, जिनमें सुखके साथ कुछ कष्ट भी रहता है। यह फल संन्यासीतक नहीं पहुँचता। वह कौन है? शंकराचार्यके लिये सच्चा संन्यासी, जो केवल ज्ञानमें स्थित है; रामानुजाचार्यके लिये वह, जिसने “मैं करनेवाला हूँ” और “फल मेरा है”, दोनों छोड़ दिये।",
+    "en": "An action is a seed, and its fruit comes back to the doer. In Śaṅkara's reading the undesired fruit is hell or an animal birth, the desired a heaven of the gods, and the mixed a human life. Rāmānuja counts as mixed such things as children, cattle and food, where joy has some trouble in it. None of this reaches the renouncer. Who is he? For Śaṅkara, the true monk who rests in knowledge alone; for Rāmānuja, one who has let go of both “I am the doer” and “the fruit is mine”.",
     "facts": [
      {
       "fact": "Śaṅkara: undesired is hell and animal births, desired is birth as gods and the like, mixed is human birth",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 18.12, Sanskrit (https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: undesired is hell, desired is heaven, mixed is children, cattle, food and the like; they come to those who hold to doership, mineness and fruit",
       "type": "commentary",
-      "source": "Rāmānuja's Gītā-bhāṣya on 18.12, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "source": "Rāmānuja's Gītā-bhāṣya on 18.12, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf); also https://advocatetanmoy.com/bhagavad-gita-ramanuj-bhasyam-chapter-18/",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: the renouncers here are the true renouncers, wandering monks established in knowledge alone",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 18.12, Sanskrit (https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html)",
+      "check": "corrected",
+      "was": "one view (giving up doership and fruit) was given as the only one"
+     },
+     {
+      "fact": "Rāmānuja: the renouncers here are those who have given up doership and the rest (mineness and fruit)",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 18.12, Sanskrit (https://advocatetanmoy.com/bhagavad-gita-ramanuj-bhasyam-chapter-18/)",
+      "check": "corrected",
+      "was": "the view was stated without his name"
      }
     ]
    }
   ],
   "18.13": [
    {
-    "hi": "अगर कर्म मैंने नहीं किया तो किसने किया? फल छोड़नेकी बात अब यहाँतक पहुँचती है। भगवान् एक कामको खोलकर दिखाते हैं कि उसके पीछे पाँच कारण जुटते हैं। शंकराचार्य यहाँ “सांख्य” का अर्थ वेदान्त करते हैं, जहाँ आत्मज्ञान होते ही कर्म समाप्त हो जाता है। मध्वाचार्य इसे कपिलका वह वैदिक सांख्य मानते हैं जो भगवान्‌को स्वीकार करता है।",
-    "en": "If the act is not simply mine, whose is it? The talk of giving up the fruit now reaches this question. The Lord takes an action apart and shows five causes meeting behind it. Śaṅkara takes Sāṅkhya here as Vedānta, where action ends once the Self is known. For Madhva it is the Vedic Sāṅkhya of Kapila, which accepts the Lord.",
+    "hi": "अगर कर्म मैंने नहीं किया तो किसने किया? फल छोड़नेकी बात अब यहाँतक पहुँचती है। भगवान् एक कामको खोलकर दिखाते हैं कि उसके पीछे पाँच कारण जुटते हैं। शंकराचार्य यहाँ “सांख्य” का अर्थ वेदान्त करते हैं, जहाँ आत्मज्ञान होते ही कर्म समाप्त हो जाता है। मध्वाचार्यके लिये यह वह सांख्य है जिसे भगवान् विष्णुने कपिल ऋषिके रूपमें कहा; वेदको न माननेवाला दूसरा सांख्य नहीं।",
+    "en": "If the act is not simply mine, whose is it? The talk of giving up the fruit now reaches this question. The Lord takes an action apart and shows five causes meeting behind it. Śaṅkara takes Sāṅkhya here as Vedānta, where action ends once the Self is known. For Madhva it is the Sāṅkhya that Viṣṇu himself taught in the form of the sage Kapila, and not the other one, which does not accept the Veda.",
     "facts": [
      {
       "fact": "Śaṅkara: Sāṅkhya here is Vedānta, in which all action ends when knowledge of the Self arises",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 18.13, Sanskrit (https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html)",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "Madhva: the Sāṅkhya meant is the Vedic one taught by Kapila, which affirms the supreme Lord; another, which rejects the Veda, also exists",
+      "fact": "Madhva: the Sāṅkhya meant is the one taught by Viṣṇu in the form of the sage Kapila; there is another which does not accept the authority of the Veda",
       "type": "commentary",
       "source": "Madhva's Gītā-bhāṣya and Gītā-tātparya-nirṇaya on 18.13, English translation (https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_361)",
-      "check": null
+      "check": "corrected",
+      "was": "said that this Sāṅkhya \"accepts the Lord\", which the page does not say"
      }
     ]
    }
   ],
   "18.14": [
    {
-    "hi": "एक दीया जलानेमें भी पाँच बातें लगती हैं: शरीर, करनेवाला, आँख-हाथ, प्राणोंकी हलचल, और एक ऐसा सहारा जो हमारे हाथमें नहीं। आचार्य यहाँ अलग होते हैं। शंकराचार्य: कर्ता वह है जो शरीर-मनसे जुड़कर अपनेको करनेवाला मानता है। रामानुजाचार्य: कर्ता जीव है और पाँचवाँ कारण भीतर बैठे परमात्मा। मध्वाचार्य: कर्ता भगवान् विष्णु हैं, जीव स्वतन्त्र कर्ता नहीं; पाँचवाँ वह है जो दिखायी नहीं देता।",
-    "en": "Even lighting a lamp takes five things: a body, a doer, eyes and hands, the stir of the breath, and some support that is not in our power. Here the teachers part. Śaṅkara: the doer is the one who, joined with body and mind, takes himself to act. Rāmānuja: the doer is the soul, and the fifth cause is the supreme Self seated within. Madhva: the doer is Lord Viṣṇu, the soul not being independent, and the fifth is what cannot be seen.",
+    "hi": "एक दीया जलानेमें भी पाँच बातें लगती हैं: शरीर, करनेवाला, आँख-हाथ, प्राणोंकी हलचल, और एक ऐसा सहारा जो हमारे हाथमें नहीं। आचार्य यहाँ अलग होते हैं। शंकराचार्य: कर्ता वह भोगनेवाला है जो शरीर-मनसे जुड़ा हुआ दीखता है, शुद्ध आत्मा नहीं। रामानुजाचार्य: कर्ता जीव है और पाँचवाँ कारण भीतर बैठे परमात्मा। मध्वाचार्य: कर्ता भगवान् विष्णु हैं, जीव स्वतन्त्र कर्ता नहीं; पाँचवाँ वह है जो दिखायी नहीं देता।",
+    "en": "Even lighting a lamp takes five things: a body, a doer, eyes and hands, the stir of the breath, and some support that is not in our power. Here the teachers part. Śaṅkara: the doer is the enjoyer, the self as it appears when joined with body and mind, not the pure Self. Rāmānuja: the doer is the soul, and the fifth cause is the supreme Self seated within. Madhva: the doer is Lord Viṣṇu, the soul not being independent, and the fifth is what cannot be seen.",
     "facts": [
      {
-      "fact": "Śaṅkara: the doer is the experiencer who bears the character of the limiting adjuncts; the five are conditions, not the Self",
+      "fact": "Śaṅkara: the doer is the enjoyer who bears the character of the limiting adjuncts (body, mind)",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 18.14, Sanskrit (https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html)",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary said he is one who \"takes himself to act\", which is not his gloss here"
      },
      {
       "fact": "Rāmānuja: the doer is the individual self, and the fifth is the supreme Self, the inner ruler, chief among the causes",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 18.14–18.15, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: the doer is Viṣṇu, for the soul is not an independent doer; daiva is the unseen",
       "type": "commentary",
       "source": "Madhva's Gītā-bhāṣya and Gītā-tātparya-nirṇaya on 18.14, English translation (https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_361)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -438,8 +456,8 @@
      {
       "fact": "Rāmānuja: scripture's commands are not pointless, for the self makes the effort by its own will and the Lord permits it; like a stone moved by many, each remains responsible",
       "type": "commentary",
-      "source": "Rāmānuja's Gītā-bhāṣya on 18.14–18.15, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "source": "Rāmānuja's Gītā-bhāṣya on 18.14–18.15, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf); also https://advocatetanmoy.com/bhagavad-gita-ramanuj-bhasyam-chapter-18/",
+      "check": "confirmed"
      }
     ]
    }
@@ -453,19 +471,19 @@
       "fact": "Śaṅkara: the Self is changeless and actionless; one who sees it as the doer is like a man with diseased eyes who sees many moons",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 18.16, Sanskrit (https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: the soul's agency depends on the supreme Self's consent; one who sees the soul alone as the agent does not see truly",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 18.16, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: one who thinks himself the sole doer does not see the truth",
       "type": "commentary",
       "source": "Madhva's Gītā-bhāṣya and Gītā-tātparya-nirṇaya on 18.15–18.17, English translation (https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_362)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -479,33 +497,40 @@
       "fact": "Śaṅkara: 'slays' and 'does not slay' are said from the worldly and from the highest standpoint; the one described has been refined by scripture and teacher and has no thought 'I am the doer'",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 18.17, Sanskrit (https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: even in battle he is not bound, for he reflects that as he is not the agent the result is not his",
       "type": "commentary",
-      "source": "Rāmānuja's Gītā-bhāṣya on 18.17, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "source": "Rāmānuja's Gītā-bhāṣya on 18.17, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf); also https://advocatetanmoy.com/bhagavad-gita-ramanuj-bhasyam-chapter-18/",
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: the one bound by action is he who identifies himself as the doer",
       "type": "commentary",
       "source": "Madhva's Gītā-bhāṣya and Gītā-tātparya-nirṇaya on 18.17, English translation (https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_362)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "18.18": [
    {
-    "hi": "प्यासा आदमी पानी देखता है। पानीका ज्ञान, पानी और देखनेवाला: इन तीनसे इच्छा उठी। फिर हाथ, पीना और पीनेवाला: इन तीनमें काम हुआ। कर्म इसी तरह पहले भीतर उठता है और फिर बाहर उतरता है। शंकराचार्यके अनुसार यह “ज्ञाता” भी शुद्ध आत्मा नहीं; यह वह भोगनेवाला है जिसे अज्ञानने शरीर-मनसे जोड़कर मान लिया है।",
-    "en": "A thirsty man sees water. The knowing, the water and the one who sees: from these three the impulse arose. Then the hand, the drinking and the one who drinks: in these three the act took place. In this way action first rises within and then comes out. For Śaṅkara even this “knower” is not the pure Self; it is the enjoyer whom ignorance imagines by joining the Self to body and mind.",
+    "hi": "प्यासा आदमी पानी देखता है। पानीका ज्ञान, पानी और देखनेवाला: इन तीनसे इच्छा उठी। फिर हाथ, पीना और पीनेवाला: इन तीनमें काम हुआ। कर्म इसी तरह पहले भीतर उठता है और फिर बाहर उतरता है। शंकराचार्यके अनुसार यह “ज्ञाता” भी शुद्ध आत्मा नहीं; यह वह भोगनेवाला है जिसे अज्ञानने शरीर-मनसे जोड़कर मान लिया है। रामानुजाचार्य इस “प्रेरणा” में शास्त्रकी आज्ञा सुनते हैं: करने योग्य कर्मका ज्ञान, वह कर्म, और उसे जाननेवाला।",
+    "en": "A thirsty man sees water. The knowing, the water and the one who sees: from these three the impulse arose. Then the hand, the drinking and the one who drinks: in these three the act took place. In this way action first rises within and then comes out. For Śaṅkara even this “knower” is not the pure Self; it is the enjoyer whom ignorance imagines by joining the Self to body and mind. Rāmānuja hears in this “impulse” the command of scripture: knowing the work to be done, the work itself, and the one who knows it.",
     "facts": [
      {
       "fact": "Śaṅkara: the impulse to act comes from knowledge, its object and the knower; the knower is the enjoyer marked by limiting adjuncts and imagined by ignorance",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 18.18, Sanskrit (https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html)",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "Rāmānuja: knowledge is knowledge of the work to be done, the knowable is that work, the knower the one who understands it; the threefold impulse is the injunction to ritual action",
+      "type": "commentary",
+      "source": "Rāmānuja's Gītā-bhāṣya on 18.18, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf); also https://advocatetanmoy.com/bhagavad-gita-ramanuj-bhasyam-chapter-18/",
+      "check": "corrected",
+      "was": "only Śaṅkara's reading was given"
      }
     ]
    }
@@ -519,33 +544,33 @@
       "fact": "The threefold division runs through knowledge, action, doer, intellect, steadiness and happiness",
       "type": "scripture",
       "source": "bhagavad-gita 18.20–18.39",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: the teaching that enumerates the guṇas is Kapila's; it is an authority on the guṇas though it is opposed on the highest truth, the oneness of Brahman",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 18.19, Sanskrit (https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "18.20": [
    {
-    "hi": "सामने बहुत-से शरीर हैं, पर देखनेवाला कुछ ऐसा भी देखता है जो बँटा नहीं। शंकराचार्यके अनुसार वह एक ही आत्मा है, सब शरीरोंमें वही। रामानुजाचार्यके अनुसार आत्माएँ अनेक हैं, पर सबका स्वरूप एक-सा ज्ञानमय है; ब्राह्मण-क्षत्रिय, गोरा-काला, लम्बा-छोटा भेद शरीरका है, आत्माका नहीं। दोनों ही दृष्टियोंमें ऊपरका भेद मनुष्यको नापनेकी कसौटी नहीं रह जाता।",
-    "en": "Many bodies stand before us, yet there is a way of seeing that meets something undivided. For Śaṅkara it is the one Self, the same in every body. For Rāmānuja the souls are many, but all alike in nature; class, stage of life and looks belong to the body, not to the soul. In either view the outer difference stops being the measure of a person.",
+    "hi": "सामने बहुत-से शरीर हैं, पर देखनेवाला कुछ ऐसा भी देखता है जो बँटा नहीं। शंकराचार्यके अनुसार वह एक ही आत्मा है, सब शरीरोंमें वही। रामानुजाचार्यके अनुसार आत्माएँ अनेक हैं, पर सबका स्वरूप एक-सा ज्ञानमय है; ब्राह्मण या क्षत्रिय, ब्रह्मचारी या गृहस्थ, गोरा या लम्बा, ये भेद शरीरके हैं, आत्माके नहीं। दोनों ही दृष्टियोंमें ऊपरका भेद मनुष्यको नापनेकी कसौटी नहीं रह जाता।",
+    "en": "Many bodies stand before us, yet there is a way of seeing that meets something undivided. For Śaṅkara it is the one Self, the same in every body. For Rāmānuja the souls are many, but all alike of the nature of knowledge; brāhmaṇa or kṣatriya, student or householder, fair or tall, these belong to the body, not to the soul. In either view the outer difference stops being the measure of a person.",
     "facts": [
      {
       "fact": "Śaṅkara: the one changeless Self, not divided from body to body, like space; this is the vision of the non-dual Self",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 18.20, Sanskrit (https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: the self is uniform, of the nature of knowledge, in beings divided by class, stage of life, complexion and size",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 18.20, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf); also https://advocatetanmoy.com/bhagavad-gita-ramanuj-bhasyam-chapter-18/",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -559,13 +584,13 @@
       "fact": "Śaṅkara: it sees distinct selves, different in each body",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 18.21, Sanskrit (https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: it takes the selves to be different because of the differing forms of the bodies",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 18.21, Sanskrit (https://advocatetanmoy.com/bhagavad-gita-ramanuj-bhasyam-chapter-18/)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -579,19 +604,19 @@
       "fact": "Śaṅkara: like the view of certain naked mendicants that the soul is the size of the body, or that the Lord is merely the stone or wood",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 18.22, Sanskrit (https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: clinging to the worship of spirits, with its very small fruit, as if it gave every fruit",
       "type": "commentary",
-      "source": "Rāmānuja's Gītā-bhāṣya on 18.22, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "source": "Rāmānuja's Gītā-bhāṣya on 18.22, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf); also https://advocatetanmoy.com/bhagavad-gita-ramanuj-bhasyam-chapter-18/",
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: views that the soul is not distinct from God are named as examples of this obscuring knowledge",
       "type": "commentary",
       "source": "Madhva's Gītā-bhāṣya and Gītā-tātparya-nirṇaya on 18.20–18.22, English translation (https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_368)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -604,8 +629,8 @@
      {
       "fact": "Rāmānuja: without attraction or aversion means not done from desire for fame or from dislike of ill repute",
       "type": "commentary",
-      "source": "Rāmānuja's Gītā-bhāṣya on 18.23, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "source": "Rāmānuja's Gītā-bhāṣya on 18.23, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf); also https://advocatetanmoy.com/bhagavad-gita-ramanuj-bhasyam-chapter-18/",
+      "check": "confirmed"
      }
     ]
    }
@@ -619,13 +644,13 @@
       "fact": "Rāmānuja: it is done with the conceit that this act of great effort is being done by me alone",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 18.24, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: with ego is said by comparison with a Vedic scholar whom the world calls free of ego though he does not know the Self, not with a knower of truth",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 18.24, Sanskrit (https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -639,7 +664,7 @@
       "fact": "Śaṅkara: anubandha is what follows afterwards, kṣaya the loss of strength or wealth, hiṃsā harm to living beings, pauruṣa one's capacity to complete the act",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 18.25, Sanskrit (https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -653,7 +678,7 @@
       "fact": "Rāmānuja: dhṛti is bearing the unavoidable pain until the act begun is finished; utsāha is an energetic mind",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 18.26, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -667,7 +692,7 @@
       "fact": "Rāmānuja: greedy is one who does not spend what the act requires, harmful one who pains others in getting the act done, given to joy and sorrow at gain or loss as in battle",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 18.27, Sanskrit (https://advocatetanmoy.com/bhagavad-gita-ramanuj-bhasyam-chapter-18/); also https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -681,7 +706,7 @@
       "fact": "Śaṅkara: stabdha is like a stick, bowing to no one; dīrghasūtrī does not do even in a month what should be done today or tomorrow",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 18.28, Sanskrit (https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -695,13 +720,13 @@
       "fact": "Śaṅkara: pravṛtti is the path of action, the cause of bondage; nivṛtti is the path of renunciation, the cause of liberation",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 18.30, Sanskrit (https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: pravṛtti is dharma that leads to prosperity, nivṛtti dharma that leads to liberation",
       "type": "commentary",
-      "source": "Rāmānuja's Gītā-bhāṣya on 18.30, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "source": "Rāmānuja's Gītā-bhāṣya on 18.30, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf); also https://advocatetanmoy.com/bhagavad-gita-ramanuj-bhasyam-chapter-18/",
+      "check": "confirmed"
      }
     ]
    }
@@ -714,28 +739,29 @@
      {
       "fact": "Rāmānuja: it does not know truly what is and is not to be done according to place, time and condition",
       "type": "commentary",
-      "source": "Rāmānuja's Gītā-bhāṣya on 18.31, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "source": "Rāmānuja's Gītā-bhāṣya on 18.31, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf); also https://advocatetanmoy.com/bhagavad-gita-ramanuj-bhasyam-chapter-18/",
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: one who sees dharma sometimes rightly and sometimes wrongly is rājasa",
       "type": "commentary",
       "source": "Madhva's Gītā-bhāṣya and Gītā-tātparya-nirṇaya on 18.31, English translation (https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_371)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "18.32": [
    {
-    "hi": "राजस बुद्धि भटकी थी; यह पूरी उलट गयी है। अँधेरेमें चलनेवाला कमसे कम जानता है कि अँधेरा है। यहाँ गलतको ही सही मान लिया गया, इसलिये सुधारकी इच्छा भी नहीं उठती। मध्वाचार्यके अनुसार धर्मको निरा भ्रम समझ लेना ऐसी ही बुद्धि है।",
-    "en": "The rājasa intellect had strayed; this one is turned right round. A man walking in the dark at least knows that it is dark. Here the wrong is taken for the right, and so even the wish to correct it does not arise. For Madhva, to look on dharma as nothing but delusion is an intellect of this sort.",
+    "hi": "राजस बुद्धि भटकी थी; यह पूरी उलट गयी है। अँधेरेमें चलनेवाला कमसे कम जानता है कि अँधेरा है। यहाँ गलतको ही सही मान लिया गया, इसलिये सुधारकी इच्छा भी नहीं उठती। रामानुजाचार्यके अनुसार ऐसी बुद्धि ऊँचे सत्यको नीचा और नीचेको ऊँचा मान लेती है, और जो है उसे “नहीं है” समझती है।",
+    "en": "The rājasa intellect had strayed; this one is turned right round. A man walking in the dark at least knows that it is dark. Here the wrong is taken for the right, and so even the wish to correct it does not arise. Rāmānuja says such an intellect takes the higher truth for the lower and the lower for the higher, and what is real for the unreal.",
     "facts": [
      {
-      "fact": "Madhva: the one who regards dharma entirely as delusion is tāmasa",
+      "fact": "Rāmānuja: it takes dharma for adharma and the reverse, the real for the unreal, the higher truth for the lower and the lower for the higher",
       "type": "commentary",
-      "source": "Madhva's Gītā-bhāṣya and Gītā-tātparya-nirṇaya on 18.31–18.32, English translation (https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_371)",
-      "check": null
+      "source": "Rāmānuja's Gītā-bhāṣya on 18.32, Sanskrit (https://advocatetanmoy.com/bhagavad-gita-ramanuj-bhasyam-chapter-18/)",
+      "check": "corrected",
+      "was": "Madhva's view stood here from a garbled line of the translation (dharma seen \"entirely as delusion\"); taken out"
      }
     ]
    }
@@ -749,13 +775,13 @@
       "fact": "Śaṅkara: yoga here is samādhi, and the steadiness is constantly joined to it",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 18.33, Sanskrit (https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: yoga is worship of the Lord as the means of liberation",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 18.33, Sanskrit (https://advocatetanmoy.com/bhagavad-gita-ramanuj-bhasyam-chapter-18/)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -769,13 +795,13 @@
       "fact": "Rājasa steadiness holds to dharma, kāma and artha out of desire for their fruit",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 18.34, Sanskrit (https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: dharma, kāma and artha are three of the aims of human life, clung to with desire for fruit",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 18.34, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -789,13 +815,13 @@
       "fact": "The tāmasa steadiness is that by which one does not give up sleep, fear, grief, despondency and arrogance",
       "type": "scripture",
       "source": "bhagavad-gita 18.35",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: mada is thinking much of the enjoyment of sense-objects for oneself, like one intoxicated",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 18.35, Sanskrit (https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -809,7 +835,7 @@
       "fact": "Rāmānuja: by long practice one gradually finds unsurpassed delight in it and is not again overcome by the sorrow of worldly existence",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 18.36, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -823,33 +849,33 @@
       "fact": "Śaṅkara: it is like poison at first because knowledge, dispassion, meditation and samādhi are very toilsome when begun; it is born of the clearness, like that of water, of the intellect",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 18.37, Sanskrit (https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: at first it needs much effort and the self apart from matter is not yet experienced; in the end it is the joy of experiencing the self",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 18.37, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "18.38": [
    {
-    "hi": "पिछले सुखका क्रम यहाँ उलट जाता है। पहला कौर अमृत, और अन्तमें विष। विष विषयमें नहीं, उसपर टिके रहनेमें है। शंकराचार्य गिनाते हैं कि यह सुख धीरे-धीरे मनुष्यका बल, समझ, धन और उत्साह खा जाता है और उसे अधर्मकी ओर खींचता है। रामानुजाचार्य कहते हैं कि भूख मिटी तो वही चीज सुख नहीं देती।",
+    "hi": "पिछले सुखका क्रम यहाँ उलट जाता है। पहला कौर अमृत, और अन्तमें विष। शंकराचार्य गिनाते हैं कि यह सुख धीरे-धीरे मनुष्यका बल, समझ, धन और उत्साह खा जाता है और उसे अधर्मकी ओर खींचता है। रामानुजाचार्य कहते हैं कि भूख मिटी तो वही चीज सुख नहीं देती।",
     "en": "Here the order of the last verse is reversed: nectar at the first mouthful, poison at the end. Śaṅkara says that this pleasure slowly eats away a person's strength, understanding, wealth and energy, and draws him into wrong. Rāmānuja observes that once the hunger is gone the same thing no longer pleases.",
     "facts": [
      {
       "fact": "Śaṅkara: it ends like poison because it causes loss of strength, vigour, understanding, wealth and energy, and leads to adharma and its result",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 18.38, Sanskrit (https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: at the time of enjoyment it is like nectar; when the hunger and the like that made it pleasant have ceased, it is like poison",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 18.38, Sanskrit (https://advocatetanmoy.com/bhagavad-gita-ramanuj-bhasyam-chapter-18/); also https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -863,79 +889,82 @@
       "fact": "Rāmānuja: delusion is not seeing things as they are; sloth is slowness of the senses, heedlessness is inattention to duty, and both dull knowledge",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 18.39, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "18.40": [
    {
-    "hi": "सूची यहाँ बन्द होती है और एक ही वाक्यमें सारा संसार उसके भीतर आ जाता है। देवता भी इससे बाहर नहीं। इसलिये कोई अपने सत्त्वपर फूले नहीं, और कोई अपने तमसे निराश न हो; गुण सबमें मिले-जुले हैं। रामानुजाचार्य इसमें सत्त्वको बढ़ानेकी प्रेरणा देखते हैं। मध्वाचार्य कहते हैं कि जो मुक्त हो चुके, वे पृथ्वीपर दीखते हुए भी इन गुणोंसे नहीं बँधते।",
-    "en": "The list closes, and one sentence brings the whole world inside it. Even the gods are not outside. So no one has cause to be vain of his sattva, or to despair of his tamas; the guṇas are mixed in all. Rāmānuja hears in this a call to make sattva grow. Madhva adds that those already liberated, though seen moving on earth, are not bound by the guṇas.",
+    "hi": "सूची यहाँ बन्द होती है और एक ही वाक्यमें सारा संसार उसके भीतर आ जाता है। देवता भी इससे बाहर नहीं। इसलिये कोई अपने सत्त्वपर फूले नहीं, और कोई अपने तमसे निराश न हो; गुण सबमें मिले-जुले हैं। सुखके भेद गिनाकर रामानुजाचार्य यही सार निकालते हैं कि मोक्ष चाहनेवाला रज और तमको दबाकर सत्त्वको ही अपनाये। मध्वाचार्य कहते हैं कि जो मुक्त हो चुके, वे पृथ्वीपर दीखते हुए भी इन गुणोंसे नहीं बँधते।",
+    "en": "The list closes, and one sentence brings the whole world inside it. Even the gods are not outside. So no one has cause to be vain of his sattva, or to despair of his tamas; the guṇas are mixed in all. From the kinds of happiness just listed Rāmānuja draws this: one who seeks liberation should master rajas and tamas and take up sattva alone. Madhva adds that those already liberated, though seen moving on earth, are not bound by the guṇas.",
     "facts": [
      {
       "fact": "Rāmānuja: the seeker of liberation should overcome rajas and tamas and take up sattva alone",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 18.39, at its close, Sanskrit (https://advocatetanmoy.com/bhagavad-gita-ramanuj-bhasyam-chapter-18/)",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary put this on 18.40 and as \"making sattva grow\"; he says it at the close of 18.39, as taking up sattva alone"
      },
      {
       "fact": "Madhva: the liberated are not bound by the guṇas even while they move in this world",
       "type": "commentary",
       "source": "Madhva's Gītā-bhāṣya and Gītā-tātparya-nirṇaya on 18.40, English translation (https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_374)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "18.41": [
    {
-    "hi": "गुणोंकी बात अब समाजपर लगायी जाती है। उस समय काम चार वर्णोंमें बँटा था और वर्ण प्रायः जन्मसे माना जाता था। श्लोक बँटवारेका आधार स्वभावके गुण बताता है। शंकराचार्यके अनुसार ब्राह्मणमें सत्त्व प्रधान है, क्षत्रियमें सत्त्व-मिला रज, वैश्यमें तम-मिला रज, शूद्रमें रज-मिला तम। स्वभावको शंकराचार्य और रामानुजाचार्य पिछले जन्मोंके कर्म और संस्कारोंसे जोड़ते हैं। मध्वाचार्य कहते हैं कि जिस शूद्रमें ऊँचे गुण हों वह ब्राह्मण माना जाय, और जिस ब्राह्मणमें न हों वह शूद्र।",
-    "en": "The guṇas are now applied to society. In that age work was shared among four varṇas, and varṇa commonly went by birth. The verse names the guṇas of one's nature as the ground of the division. For Śaṅkara sattva leads in the brāhmaṇa, rajas with some sattva in the kṣatriya, rajas with some tamas in the vaiśya, and tamas with some rajas in the śūdra. He and Rāmānuja trace this nature to earlier births. Madhva says that a śūdra with the higher qualities is to be counted a brāhmaṇa, and a brāhmaṇa without them a śūdra.",
+    "hi": "गुणोंकी बात अब समाजपर लगायी जाती है। उस समय काम चार वर्णोंमें बँटा था और वर्ण प्रायः जन्मसे माना जाता था। श्लोक बँटवारेका आधार स्वभावके गुण बताता है। शंकराचार्यके अनुसार ब्राह्मणमें सत्त्व प्रधान है, क्षत्रियमें सत्त्व-मिला रज, वैश्यमें तम-मिला रज, शूद्रमें रज-मिला तम। स्वभावको रामानुजाचार्य पिछले जन्मोंके कर्मसे जोड़ते हैं; शंकराचार्य इसके कई अर्थ देते हैं, जिनमें एक है पिछले जन्मोंके संस्कार। मध्वाचार्य कहते हैं कि जिस शूद्रमें ऊँचे गुण हों वह ब्राह्मण माना जाय, और जिस ब्राह्मणमें न हों वह शूद्र।",
+    "en": "The guṇas are now applied to society. In that age work was shared among four varṇas, and varṇa commonly went by birth. The verse names the guṇas of one's nature as the ground of the division. For Śaṅkara sattva leads in the brāhmaṇa, rajas with some sattva in the kṣatriya, rajas with some tamas in the vaiśya, and tamas with some rajas in the śūdra. Rāmānuja traces this nature to the karma of earlier births; Śaṅkara explains it in several ways, one of them being the impressions left by earlier births. Madhva says that a śūdra with the higher qualities is to be counted a brāhmaṇa, and a brāhmaṇa without them a śūdra.",
     "facts": [
      {
-      "fact": "Śaṅkara: the guṇas predominant in each varṇa, and svabhāva as the impressions of earlier births that become manifest in this one",
+      "fact": "Śaṅkara: the guṇas predominant in each varṇa; svabhāva is the Lord's prakṛti, his māyā of three guṇas, or the impressions of earlier births that become manifest in this one",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 18.41, Sanskrit (https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html)",
-      "check": null
+      "check": "corrected",
+      "was": "the impressions of earlier births were given as his only explanation of svabhāva"
      },
      {
       "fact": "Rāmānuja: svabhāva is past karma, the cause of birth as a brāhmaṇa and so on; scripture assigns the duties according to the guṇas",
       "type": "commentary",
-      "source": "Rāmānuja's Gītā-bhāṣya on 18.41, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "source": "Rāmānuja's Gītā-bhāṣya on 18.41, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf); also https://advocatetanmoy.com/bhagavad-gita-ramanuj-bhasyam-chapter-18/",
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: if there are superior qualities in a śūdra he is known as a brāhmaṇa, and a brāhmaṇa with inferior qualities as a śūdra",
       "type": "commentary",
       "source": "Madhva's Gītā-bhāṣya and Gītā-tātparya-nirṇaya on 18.41–18.44, English translation (https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_378)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: one's natural work (sahaja) is what comes with birth itself",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 18.48, Sanskrit (https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "18.42": [
    {
-    "hi": "यहाँ ब्राह्मणका कोई अधिकार या मान नहीं गिनाया गया; नौ गुण गिनाये गये हैं, और सब अपनेको साधनेके हैं। जिसमें ये नहीं, उसके लिये यह सूची दर्पण है। रामानुजाचार्य आस्तिकताका अर्थ वेदकी सच्चाईपर अडिग विश्वास करते हैं। मध्वाचार्य ध्यान दिलाते हैं कि ये गुण क्षत्रियोंमें भी होते हैं, और कुछ राजाओंमें तो ब्राह्मणोंसे भी अधिक।",
-    "en": "No privilege or honour of the brāhmaṇa is listed here. There are nine qualities, all of them work upon oneself, and for one who lacks them the list is a mirror. Rāmānuja takes āstikya as unshakeable conviction that the Veda is true. Madhva points out that these qualities are found in kṣatriyas also, and in some kings more than in brāhmaṇas.",
+    "hi": "ब्राह्मणके नामपर यहाँ नौ गुण गिनाये गये हैं। इनमें कोई अधिकार या मान नहीं; सब अपने मन, शरीर और समझको साधनेके काम हैं। रामानुजाचार्य आस्तिकताका अर्थ वेदकी सच्चाईपर अडिग विश्वास करते हैं। मध्वाचार्य कहते हैं कि ये गुण कुछ कम मात्रामें क्षत्रियोंमें भी होते हैं, और कुछ राजाओंमें तो ब्राह्मणोंसे भी अधिक।",
+    "en": "Nine things are named as the brāhmaṇa's. None of them is a right or an honour; each is work upon one's own mind, body and understanding. Rāmānuja takes āstikya as unshakeable conviction that the Veda is true. Madhva says they are found in kṣatriyas also, to a lesser extent, and in some kings more than in brāhmaṇas.",
     "facts": [
      {
       "fact": "Rāmānuja: āstikya is firm conviction of the truth of all that the Veda teaches",
       "type": "commentary",
-      "source": "Rāmānuja's Gītā-bhāṣya on 18.42, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "source": "Rāmānuja's Gītā-bhāṣya on 18.42, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf); also https://advocatetanmoy.com/bhagavad-gita-ramanuj-bhasyam-chapter-18/",
+      "check": "confirmed"
      },
      {
       "fact": "Madhva: these are found in kṣatriyas too, to a lesser extent, and in some rulers more than in brāhmaṇas",
       "type": "commentary",
       "source": "Madhva's Gītā-bhāṣya and Gītā-tātparya-nirṇaya on 18.42, English translation (https://en.krishnakosh.org/krishna/Bhagavad_Gita_-Madhvacharya_377)",
-      "check": null
+      "check": "corrected",
+      "was": "the commentary left out \"to a lesser extent\""
      }
     ]
    }
@@ -949,39 +978,40 @@
       "fact": "Arjuna lays down his bow and will not fight",
       "type": "scripture",
       "source": "bhagavad-gita 1.47 and 2.9",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: generosity is giving away even all one's own wealth to others, lordliness the capacity to govern all people",
       "type": "commentary",
-      "source": "Rāmānuja's Gītā-bhāṣya on 18.43, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "source": "Rāmānuja's Gītā-bhāṣya on 18.43, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf); also https://advocatetanmoy.com/bhagavad-gita-ramanuj-bhasyam-chapter-18/",
+      "check": "confirmed"
      }
     ]
    }
   ],
   "18.44": [
    {
-    "hi": "खेत, गाय और व्यापारसे सबका पेट भरता है; सेवासे सबका काम चलता है। उस समयकी व्यवस्थामें शूद्रका काम बाकी तीन वर्णोंकी सेवा था, और रामानुजाचार्य इसे ऐसे ही समझाते हैं। वेद पढ़नेका मार्ग उसके लिये खुला नहीं था। फिर भी श्लोक उसके कामको भी उसी शब्दसे कहता है जिससे औरोंके: स्वभावसे उत्पन्न। और अगला श्लोक बिना भेदके कहता है कि अपने काममें लगा हर मनुष्य सिद्धि पाता है।",
-    "en": "Field, cow and trade feed everyone; service keeps everyone's work going. In the order of that age the śūdra's work was to serve the other three classes, and Rāmānuja explains it so. The study of the Veda was not open to him. Yet the verse uses for his work the same word as for the rest, “born of his nature”. And the next verse says, making no distinction, that every person devoted to his own work attains perfection.",
+    "hi": "खेत, गाय और व्यापारसे सबका पेट भरता है; सेवासे सबका काम चलता है। उस समयकी व्यवस्थामें शूद्रका काम बाकी तीन वर्णोंकी सेवा था, और रामानुजाचार्य इसे ऐसे ही समझाते हैं। शंकराचार्य लिखते हैं कि उसे वेदका अधिकार नहीं था। श्लोक उसके कामको भी उसी शब्दसे कहता है जिससे औरोंके: स्वभावसे उत्पन्न। और अगला श्लोक बिना भेदके कहता है कि अपने काममें लगा हर मनुष्य सिद्धि पाता है।",
+    "en": "Field, cow and trade feed everyone; service keeps everyone's work going. In the order of that age the śūdra's work was to serve the other three classes, and Rāmānuja explains it so. Śaṅkara notes that he had no right to the Veda. The verse uses for his work the same word as for the rest, “born of his nature”. And the next verse says, making no distinction, that every person devoted to his own work attains perfection.",
     "facts": [
      {
       "fact": "Rāmānuja: the work of the śūdra is service of the three other varṇas",
       "type": "commentary",
-      "source": "Rāmānuja's Gītā-bhāṣya on 18.44, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "source": "Rāmānuja's Gītā-bhāṣya on 18.44, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf); also https://advocatetanmoy.com/bhagavad-gita-ramanuj-bhasyam-chapter-18/",
+      "check": "confirmed"
      },
      {
-      "fact": "Rāmānuja: those who study the Veda are the three classes",
+      "fact": "Śaṅkara: śūdras are named apart from the other three because they have one birth only and no right to the Veda",
       "type": "commentary",
-      "source": "Rāmānuja's Gītā-bhāṣya on 17.23–17.24, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "source": "Śaṅkara's bhāṣya on Gītā 18.41, Sanskrit (https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html)",
+      "check": "corrected",
+      "was": "the exclusion from the Veda was only inferred from Rāmānuja on 17.24; Śaṅkara states it"
      },
      {
       "fact": "Every person devoted to his own work attains perfection",
       "type": "scripture",
       "source": "bhagavad-gita 18.45",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -995,13 +1025,13 @@
       "fact": "Śaṅkara: duties of the varṇas, well performed, naturally bring heaven and then a good birth; saṃsiddhi here is fitness for steadiness in knowledge once impurity is gone",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 18.44–18.45, Sanskrit (https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: perfection is the attainment of the supreme state",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 18.45, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -1015,13 +1045,13 @@
       "fact": "Rāmānuja: the Lord, from whom all arises and who pervades all, dwelling as the inner self of Indra and the others, is worshipped by one's own work",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 18.46, Sanskrit (https://advocatetanmoy.com/bhagavad-gita-ramanuj-bhasyam-chapter-18/)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: by worshipping him with one's own duty one gains the perfection that is fitness for steadiness in knowledge",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 18.46, Sanskrit (https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -1035,45 +1065,52 @@
       "fact": "Better one's own dharma, though imperfect, than another's well carried out",
       "type": "scripture",
       "source": "bhagavad-gita 3.35",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Arjuna would rather live on alms",
       "type": "scripture",
       "source": "bhagavad-gita 2.5",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śaṅkara: as a poison-born worm is not harmed by poison, one doing the work set by his nature incurs no sin",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 18.47, Sanskrit (https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: one's own dharma is karma-yoga, easy for one joined to matter; jñāna-yoga needs full control of the senses and is liable to error",
       "type": "commentary",
-      "source": "Rāmānuja's Gītā-bhāṣya on 18.47, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf)",
-      "check": null
+      "source": "Rāmānuja's Gītā-bhāṣya on 18.47, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf); also https://advocatetanmoy.com/bhagavad-gita-ramanuj-bhasyam-chapter-18/",
+      "check": "confirmed"
      }
     ]
    }
   ],
   "18.48": [
    {
-    "hi": "बिलकुल निर्दोष काम मिलेगा, तब करूँगा: इस आशामें मनुष्य कुछ नहीं करता। किसानके हलसे जीव मरते हैं, राजाके दण्डसे किसीको दुःख होता है। धुआँ है, इसलिये कोई आग नहीं छोड़ देता। शंकराचार्यके अनुसार सब कर्म गुणोंसे बने हैं, इसलिये दूसरेका काम लेनेपर भी दोष साथ जायगा; पूरा छूटना आत्मज्ञानसे ही होता है। रामानुजाचार्य कहते हैं कि ज्ञानयोगमें भी कष्ट है, इसलिये सहज कर्मयोग ही न छोड़े।",
-    "en": "“I will act when I find work with no fault in it”: waiting for that, one does nothing. The farmer's plough kills small creatures, the king's justice gives someone pain. Nobody throws away fire because it smokes. For Śaṅkara all action is made of the guṇas, so the fault would follow us into another's work; only knowledge of the Self ends it. Rāmānuja says the yoga of knowledge has its troubles too, so one should not leave the karma-yoga that comes naturally.",
+    "hi": "बिलकुल निर्दोष काम मिलेगा, तब करूँगा: इस आशामें मनुष्य कुछ नहीं करता। किसानके हलसे जीव मरते हैं, राजाके दण्डसे किसीको दुःख होता है। धुआँ है, इसलिये कोई आग नहीं छोड़ देता। “सहज” का अर्थ शंकराचार्य जन्मके साथ ही आया हुआ काम करते हैं। उनके अनुसार सब कर्म गुणोंसे बने हैं, इसलिये दूसरेका काम लेनेपर भी दोष साथ जायगा; पूरा छूटना आत्मज्ञानसे ही होता है। रामानुजाचार्य कहते हैं कि ज्ञानयोगमें भी कष्ट है, इसलिये सहज कर्मयोग ही न छोड़े।",
+    "en": "“I will act when I find work with no fault in it”: waiting for that, one does nothing. The farmer's plough kills small creatures, the king's justice gives someone pain. Nobody throws away fire because it smokes. Śaṅkara takes one's natural work as that which comes with birth itself. For him all action is made of the guṇas, so the fault would follow us into another's work; only knowledge of the Self ends it. Rāmānuja says the yoga of knowledge has its troubles too, so one should not leave the karma-yoga that comes naturally.",
     "facts": [
      {
       "fact": "Śaṅkara: all undertakings are covered by fault because they consist of the three guṇas; taking up another's duty does not free one from fault; action is wholly given up only through knowledge",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 18.48, Sanskrit (https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: even one fit for jñāna-yoga should do karma-yoga, for both have their pain, and karma-yoga is easy and free from error",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 18.48, English translation (https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf); also https://advocatetanmoy.com/bhagavad-gita-ramanuj-bhasyam-chapter-18/",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: sahaja means what has arisen together with birth itself",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Gītā 18.48, Sanskrit (https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html)",
+      "check": "corrected",
+      "was": "his sense of the word, work that comes by birth, was not told"
      }
     ]
    }
@@ -1087,13 +1124,13 @@
       "fact": "Śaṅkara: unattached even to sons and wife; naiṣkarmya-siddhi is abiding as the actionless Self, reached by right vision or by the renunciation of all action that it brings",
       "type": "commentary",
       "source": "Śaṅkara's bhāṣya on Gītā 18.49, Sanskrit (https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāmānuja: renouncing doership by the thought that the supreme Person is the doer, one reaches dhyāna-yoga, in which the activity of the senses has ceased",
       "type": "commentary",
       "source": "Rāmānuja's Gītā-bhāṣya on 18.49, Sanskrit (https://advocatetanmoy.com/bhagavad-gita-ramanuj-bhasyam-chapter-18/); also https://vedanta.org/wp-content/uploads/2024/06/Ramanuja-Gita-commentary-translation.pdf",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -1103,5 +1140,6 @@
   "17.iti": "closing line of the chapter",
   "18.29": "announces the next two threes (intellect and steadiness), opened at 18.30 and 18.33"
  },
- "checked": false
+ "checked": true,
+ "applied": true
 }
