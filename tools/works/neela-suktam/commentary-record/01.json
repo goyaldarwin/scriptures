@@ -1,0 +1,92 @@
+{
+ "notes": {
+  "mangala": [
+   {
+    "hi": "दुर्गासूक्तमें यही पंक्ति दुर्गाके लिये है; यहाँ केवल नाम बदल गया है। शरण लेनेका ढंग एक ही है: मैं अपने बलसे पार नहीं जा सकता, आप ले चलिये। वैष्णव परम्परामें नीला श्री और भूके साथ भगवान् विष्णुकी तीसरी पत्नी हैं। शरणके बाद सूक्त उनसे कुछ माँगता नहीं; पहले यह मान लेता है कि पार लगाना उन्हींका स्वभाव है, और झुक जाता है।",
+    "en": "In the Durgā Sūkta this same line is said to Durgā; here only the name is changed. The way of taking refuge is one: I cannot cross by my own strength, so carry me. In Vaiṣṇava tradition Nīlā is the third consort of Viṣṇu, with Śrī and Bhū. Having taken refuge, the hymn does not begin by asking her for anything; it first owns that to carry across is her very nature, and bows.",
+    "facts": [
+     {
+      "fact": "The line is the Durgā Sūkta's, but for the name",
+      "type": "scripture",
+      "source": "durga-suktam m02",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Nīlā is Viṣṇu's third consort, with Śrī and Bhū; Rāmānuja addresses Nārāyaṇa as the beloved of Śrī and the lord of Bhūmi and Nīlā",
+      "type": "tradition",
+      "source": "Swami Harshananda, Nīlāsūkta (The Concise Encyclopedia of Hinduism), https://hindupedia.com/en/Nil%C4%81sukta; Rāmānuja's Śaraṇāgati-gadya with Periyavāccān Piḷḷai's commentary, https://vishvasa.github.io/purANam_vaiShNavam/kAvyam/gadyam/shrI-vaiShNava-kRtam/rAmAnujaH/periya-vAchchAn-piLLai_en",
+      "check": "corrected",
+      "was": "the commentary also set “prosperity from Śrī, a footing from Bhū” against Nīlā, which no source bears out; the source was only our own introduction"
+     }
+    ]
+   }
+  ],
+  "m01": [
+   {
+    "hi": "तैत्तिरीय संहितामें ये मन्त्र दिशाओंसे राज्यकी रक्षा माँगनेवाले मन्त्रोंके लगभग अन्तमें आते हैं। सब दिशाओंके बाद “ध्रुवा” आती है, यानी अचल दिशा: वह जो ठीक हमारे पैरोंके नीचे है। अथर्ववेद इस दिशाका स्वामी विष्णुको कहता है, और यहाँ उसे “विष्णुपत्नी” कहा गया है। आदमी हर ओर घूम सकता है, पर खड़ा इसी दिशापर होता है। जो सबसे स्थिर है, उसे मन्त्र “अघोरा”, यानी सौम्य भी कहता है: उसका बल डराता नहीं, थामता है। वैष्णव परम्परा इन शब्दोंमें नीला देवीको सुनती है।",
+    "en": "In the Taittirīya Saṃhitā these mantras come near the end of a series that asks the quarters to guard the realm. After all the others comes dhruvā, the steadfast quarter: the one straight beneath our feet. The Atharvaveda gives this quarter to Viṣṇu as its lord, and here it is called “Viṣṇu's consort”. One may turn in every direction, but one stands on this. The steadiest of them is also called aghorā, gentle: her strength does not frighten, it holds one up. Vaiṣṇava tradition hears the goddess Nīlā in these words.",
+    "facts": [
+     {
+      "fact": "The verses of 4.4.12 address the quarters in turn and ask that the kingly power be guarded; the firm quarter, lady of Viṣṇu, the mild, comes near the end",
+      "type": "scripture",
+      "source": "Taittirīya Saṃhitā 4.4.12 (Keith), https://sacred-texts.com/hin/yv/yv04.htm",
+      "check": "corrected",
+      "was": "the commentary put the mantras at the very end of the series; a few short lines follow them. It also said “the gentlest”, where the text says gentle"
+     },
+     {
+      "fact": "Dhruvā diś: the point of the heavens directly under the feet, counted among the quarters",
+      "type": "language",
+      "source": "Monier-Williams, ध्रुव",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The regent of the fixed quarter is Viṣṇu",
+      "type": "scripture",
+      "source": "Atharvaveda 3.27.5 (Griffith), https://sacred-texts.com/hin/av/av03027.htm",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The hymn is on Nīlādevī, the third consort of Viṣṇu, and stands in Taittirīya Saṃhitā 4.4.12",
+      "type": "tradition",
+      "source": "Swami Harshananda, Nīlāsūkta (The Concise Encyclopedia of Hinduism), https://hindupedia.com/en/Nil%C4%81sukta",
+      "check": "corrected",
+      "was": "the source was only our own introduction"
+     }
+    ]
+   }
+  ],
+  "m02": [
+   {
+    "hi": "हवा सबसे चंचल है और खम्भा सबसे अचल; मन्त्र दोनोंको साथ रखता है। बृहस्पति, मातरिश्वा और वायु बहते हुए आते हैं और स्नेहसे बोलते हैं, और उनके बीच वे खड़ी हैं जो द्युलोकको थामे और पृथ्वीको सँभाले हैं। जो सबका भार उठाती है, वही जगत्‌की स्वामिनी है; यहाँ स्वामी होनेका अर्थ दबाना नहीं, थामना है।",
+    "en": "Wind is the most restless of things and a pillar the stillest; the mantra sets the two together. Bṛhaspati, Mātariśvan and Vāyu come blowing with kind words, and among them stands the one who props up heaven and holds the earth. She who carries the weight of all is the sovereign of the world; to rule, here, means to uphold and not to press down.",
+    "facts": [
+     {
+      "fact": "Bṛhaspati, Mātariśvan, Vāyu and the winds are to greet us; Viṣṇu's consort is prop of heaven, support of earth and ruler of this world",
+      "type": "scripture",
+      "source": "neela-suktam m02; Taittirīya Saṃhitā 4.4.12 (Keith), https://sacred-texts.com/hin/yv/yv04.htm",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "gayatri": [
+   {
+    "hi": "गायत्रीके ढाँचेमें तीन कदम हैं: जानना, ध्यान करना, और यह माँगना कि देवी हमें प्रेरित करें। जो ऊपर दिशाओंकी अचल देवी थीं, उनसे अब अपने मनकी दिशा माँगी जाती है।",
+    "en": "The Gāyatrī's frame has three steps: to know, to meditate, and to ask that the goddess impel us. She who was the steadfast one among the quarters is now asked to give our own mind its direction.",
+    "facts": [
+     {
+      "fact": "The frame of the Gāyatrī, said of Nīlā",
+      "type": "scripture",
+      "source": "neela-suktam gayatri, m01",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ]
+ },
+ "skip": {
+  "shanti.end": "the closing peace, said three times; opened at medha-suktam shanti.end"
+ },
+ "checked": true,
+ "applied": true
+}

@@ -1,0 +1,407 @@
+{
+ "notes": {
+  "197.1": [
+   {
+    "key": "grahan",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "198.1": [
+   {
+    "key": "saakat"
+   },
+   {
+    "key": "kamdhen"
+   }
+  ],
+  "199.1": [
+   {
+    "key": "baisno",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "199.2": [
+   {
+    "key": "thagauri"
+   }
+  ],
+  "199.3": [
+   {
+    "pa": "ਪਰੰਪਰਾ ਹੈ ਕਿ ਇਹ ਸ਼ਬਦ ਮੁਗ਼ਲ ਅਫ਼ਸਰ ਸੁਲਹੀ ਖ਼ਾਨ ਬਾਰੇ ਹੈ। ਉਸ ਨੇ ਦਾੜ੍ਹੀ ਉੱਤੇ ਹੱਥ ਫੇਰ ਕੇ ਸਹੁੰ ਖਾਧੀ ਸੀ ਕਿ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਤੋਂ ਗੱਦੀ ਖੋਹ ਕੇ ਉਹਨਾਂ ਦੇ ਵੱਡੇ ਭਰਾ ਪ੍ਰਿਥੀ ਚੰਦ ਨੂੰ ਦੇ ਦੇਵੇਗਾ। ਪਰ ਉਸ ਦਾ ਘੋੜਾ ਇੱਟਾਂ ਦੇ ਬਲਦੇ ਭੱਠੇ ਉੱਤੇ ਜਾ ਚੜ੍ਹਿਆ ਅਤੇ ਉਹ ਸੜ ਕੇ ਮਰ ਗਿਆ।",
+    "en": "By tradition this shabad is about Sulhi Khan, a Mughal officer. He stroked his beard and swore to take the Guru's seat from Guru Arjan Dev Ji and give it to the Guru's elder brother, Prithi Chand. But his horse ran on to a burning brick kiln, and he was burnt to death.",
+    "facts": [
+     {
+      "fact": "the shabad is told of Sulhi, who set out with his hand on his beard, vowing to seat Prithi Chand in place of Guru Arjan Dev Ji",
+      "type": "tradition",
+      "source": "Faridkot Teeka, Ang 199 (before ਗਰੀਬਾ ਉਪਰਿ ਜਿ ਖਿੰਜੈ ਦਾੜੀ); Santhya, pothi 3, Ang 199, shabad 167; Shabdarth (SGPC 2009), vol. 1, Ang 199",
+      "check": "confirmed"
+     },
+     {
+      "fact": "he died when his horse went on to a burning brick kiln at Prithi Chand's village",
+      "type": "tradition",
+      "source": "https://thesikhencyclopedia.com/sulahi-khan ; https://eos.learnpunjabi.org/SULAHI%20KHAN.html ; Santhya, pothi 3, Ang 199; Shabdarth (SGPC 2009), vol. 1, Ang 199 (the brick kiln); Faridkot Teeka, Ang 199 (the kiln at Guru ka Kotha)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Sulhi Khan was a Mughal courtier or officer whom Prithi Chand had befriended to press his claim to the Guruship; his exact post is not known, so the footnote says only \"officer\", under \"by tradition\"",
+      "type": "tradition",
+      "source": "https://thesikhencyclopedia.com/sulahi-khan ; https://www.allaboutsikhs.com/guru-sakhis/the-menace-of-sulahi-khan",
+      "check": "corrected",
+      "was": "his being a Mughal official was recorded as settled history; his exact post is not"
+     }
+    ]
+   }
+  ],
+  "199.4": [
+   {
+    "pa": "ਇਹ ਕਿਹੜੀ ਸ਼ਿਕਾਇਤ ਸੀ, ਇਸ ਬਾਰੇ ਟੀਕਿਆਂ ਦੀ ਇੱਕ ਰਾਇ ਨਹੀਂ। ਕਈ ਕਹਿੰਦੇ ਹਨ ਕਿ ਗੋਇੰਦਵਾਲ ਦੇ ਕੁਝ ਬੰਦਿਆਂ ਨੇ ਇਹ ਅਕਬਰ ਬਾਦਸ਼ਾਹ ਕੋਲ ਗੁਰੂ ਅਮਰਦਾਸ ਜੀ ਦੇ ਵਿਰੁੱਧ ਕੀਤੀ ਸੀ; ਕਈ ਕਹਿੰਦੇ ਹਨ ਕਿ ਇਹ ਅਕਬਰ ਕੋਲ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦੇ ਆਪਣੇ ਵਿਰੁੱਧ ਹੋਈ ਸੀ।",
+    "en": "The commentaries do not agree on which complaint this was. Some say that some men of Goindwal took it to Emperor Akbar against Guru Amar Das Ji; others, that it was made to Akbar against Guru Arjan Dev Ji himself.",
+    "facts": [
+     {
+      "fact": "the mahzar is the false claim of a Marwaha of Goindwal to the offerings at the baoli, made against Guru Amar Das Ji, which Akbar threw out",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 199 (on ਮਹਜਰੁ ਝੂਠਾ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the Santhya tells the same story of the sons of Gonda, the owner of Goindwal, and adds that several scholars take the mahzar as laid before Akbar against Guru Arjan Dev Ji, though history names no particular one; the Shabdarth, that it was sent to Akbar against the Guru and the shabad was spoken on that; the Darpan, only that it was drawn up against us",
+      "type": "commentary",
+      "source": "Santhya, pothi 3, Ang 199, shabad 168; Shabdarth (SGPC 2009), vol. 1, Ang 199 (note on ਮਹਜਰੁ); Darpan, Ang 199",
+      "check": "corrected",
+      "was": "the second reading was given to \"some scholars\" only, from the Santhya; the Shabdarth itself holds it, and the Darpan takes the complaint as made \"against us\""
+     }
+    ]
+   }
+  ],
+  "200.3": [
+   {
+    "pa": "ਸੀਤਲਾ ਚੇਚਕ (ਮਾਤਾ) ਦੀ ਬੀਮਾਰੀ ਹੈ, ਜਿਸ ਨੂੰ ਲੋਕ ਸੀਤਲਾ ਦੇਵੀ ਦਾ ਗੁੱਸਾ ਸਮਝਦੇ ਅਤੇ ਦੇਵੀ ਨੂੰ ਪੂਜਦੇ ਸਨ। ਟੀਕਿਆਂ ਅਨੁਸਾਰ ਇਹ ਸ਼ਬਦ ਉਸ ਵੇਲੇ ਦਾ ਹੈ ਜਦੋਂ ਬਾਲਕ ਹਰਿਗੋਬਿੰਦ ਜੀ (ਬਾਅਦ ਵਿੱਚ ਛੇਵੇਂ ਗੁਰੂ) ਚੇਚਕ ਤੋਂ ਠੀਕ ਹੋਏ ਅਤੇ ਉਹਨਾਂ ਦੀਆਂ ਅੱਖਾਂ ਖੁੱਲ੍ਹੀਆਂ।",
+    "en": "Sitala is smallpox, which people took to be the anger of the goddess Sitala, and so they worshipped her. By the commentaries, this shabad is from the time when the child Hargobind, later the Sixth Guru, recovered from smallpox and his eyes opened again.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Sitala is smallpox, and the goddess held to send it",
+      "type": "language",
+      "source": "Platts, सीतला",
+      "check": "confirmed"
+     },
+     {
+      "fact": "women urged the worship of the goddess Sitala when the child Hargobind had smallpox",
+      "type": "commentary",
+      "source": "Darpan, Ang 200 (note on ਸੀਤਲਾ ਤੇ ਰਖਿਆ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the shabad was spoken when he recovered and his eyes, long shut, opened safely",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 200; Santhya, pothi 3, Ang 200, before shabad 171",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Guru Hargobind had smallpox as a child",
+      "type": "history",
+      "source": "https://eos.learnpunjabi.org/HARGOBIND%20GURU%20(1595-1644).html ; https://www.allaboutsikhs.com/sikh-gurus-their-lives-and-teachings-guru-arjan-dev",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "203.3": [
+   {
+    "pa": "ਰਹੋਆ (ਇੱਕ ਤੋਂ ਵੱਧ: ਰਹੋਏ): ਲੰਮੀ ਹੇਕ ਨਾਲ ਗਾਇਆ ਜਾਣ ਵਾਲਾ ਪੰਜਾਬੀ ਲੋਕ-ਗੀਤ, ਜੋ ਖ਼ਾਸ ਕਰ ਕੇ ਔਰਤਾਂ ਵਿਆਹਾਂ ਵਿੱਚ ਗਾਉਂਦੀਆਂ ਹਨ। ਇਹ ਸ਼ਬਦ ਉਸੇ ਦੀ ਤਰਜ਼ ਉੱਤੇ ਗਾਉਣਾ ਹੈ।",
+    "en": "Rahoa (plural rahoe): a Punjabi folk song sung with a long-drawn call, mostly by women at weddings. This hymn is to be sung to its tune.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "a rahoa is a Punjabi song sung with a long call, especially by women at weddings, and this shabad is to be sung in its ghar",
+      "type": "commentary",
+      "source": "Darpan, Ang 203 (ਪਦਅਰਥ on ਰਹੋਆ); Shabdarth (SGPC 2009), vol. 1, Ang 203",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "key": "sanak",
+    "from": [
+     1
+    ]
+   }
+  ],
+  "205.1": [
+   {
+    "pa": "ਬੀਠਲ (ਵਿੱਠਲ) ਵਿਸ਼ਨੂੰ ਦਾ ਉਹ ਨਾਂ ਹੈ ਜਿਸ ਨਾਲ ਮਹਾਰਾਸ਼ਟਰ ਦੇ ਪੰਢਰਪੁਰ ਵਿੱਚ ਉਸ ਦੀ ਪੂਜਾ ਹੁੰਦੀ ਹੈ। ਰਘੁਰਾਇ ਦਾ ਮਤਲਬ ਹੈ ਰਘੂ ਦੇ ਖ਼ਾਨਦਾਨ ਦਾ ਰਾਜਾ, ਯਾਨੀ ਸ੍ਰੀ ਰਾਮ ਚੰਦਰ। ਇੱਥੇ ਦੋਵੇਂ ਨਾਂ ਇੱਕ ਪ੍ਰਭੂ ਦੇ ਹਨ।",
+    "en": "Bithal (Vitthal) is the name by which Vishnu is worshipped at Pandharpur in Maharashtra. Raghurai means the king of the line of Raghu, that is, Ram. Here both are names of the one God.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Vitthal is a form of Vishnu worshipped at Pandharpur",
+      "type": "history",
+      "source": "https://en.wikipedia.org/wiki/Vithoba ; https://vitthalrukminimandir.org/shrivitthal.php",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Rama is of the line of Raghu",
+      "type": "scripture",
+      "source": "bhagavata-purana 9.10.1-9.10.2",
+      "check": "confirmed"
+     },
+     {
+      "fact": "here Bithal is God, who stands beyond Maya, and the one who hears the prayer is God",
+      "type": "commentary",
+      "source": "Darpan, Ang 205",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "206.2": [
+   {
+    "key": "kasumbha"
+   }
+  ],
+  "207.1": [
+   {
+    "key": "shiv-lord",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "208.1": [
+   {
+    "pa": "ਜੋਗੀ ਕੰਨਾਂ ਵਿੱਚ ਮੁੰਦਰਾਂ ਪਾਉਂਦੇ, ਪਿੰਡੇ ਉੱਤੇ ਸੁਆਹ ਮਲਦੇ, ਸਿੰਙੀ (ਸਿੰਙ ਦਾ ਛੋਟਾ ਵਾਜਾ) ਵਜਾਉਂਦੇ ਅਤੇ ਹੱਥ ਵਿੱਚ ਡੰਡਾ ਰੱਖਦੇ ਹਨ। ਗੁਰੂ ਜੀ ਇਹਨਾਂ ਚੀਜ਼ਾਂ ਦੇ ਨਾਂ ਲੈ ਕੇ ਮਨ ਦਾ ਜੋਗ ਦੱਸਦੇ ਹਨ। ਦਸ ਹਨ ਪੰਜ ਗਿਆਨ-ਇੰਦਰੀਆਂ ਅਤੇ ਕੰਮ ਕਰਨ ਵਾਲੇ ਪੰਜ ਅੰਗ (ਹੱਥ, ਪੈਰ ਆਦਿ)।",
+    "en": "Yogis wear earrings, smear their bodies with ash, blow a singi (a small horn) and carry a staff. The Guru names these things to tell of a yoga of the mind. The ten are the five senses and the five organs that act (hands, feet and the rest).",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the singi is a small horn that yogis blow, and the staff is the yogis' own, each given an inner sense here; the five disciples are the five senses",
+      "type": "commentary",
+      "source": "Darpan, Ang 208; Faridkot Teeka, Ang 208 (the singi and the staff)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the ten are the ten organs brought to obedience",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 208",
+      "check": "confirmed"
+     },
+     {
+      "fact": "five organs of sense and five of action, such as hands and feet",
+      "type": "scripture",
+      "source": "bhagavata-purana 4.29.20; bhagavata-purana 2.5.30-2.5.31",
+      "check": "confirmed"
+     },
+     {
+      "fact": "yogis wear earrings and smear ash",
+      "type": "commentary",
+      "source": "Darpan, Ang 208 (ਮੁੰਦ੍ਰਾ, ਬਿਭੂਤਾ); Darpan, Ang 145",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "key": "unstruck-sound"
+   }
+  ],
+  "208.3": [
+   {
+    "key": "chakor",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "210.3": [
+   {
+    "key": "kalyug"
+   }
+  ],
+  "210.4": [
+   {
+    "pa": "ਦੀਵਾਨ: ਮੁਗ਼ਲਾਂ ਦੇ ਸਮੇਂ ਇਲਾਕੇ ਦਾ ਵੱਡਾ ਹਾਕਮ, ਜੋ ਬਹੁਤ ਨੌਕਰ ਰੱਖਦਾ ਸੀ। ਨੌਕਰਾਂ ਨੂੰ ਤਨਖ਼ਾਹ ਮਿਲਦੀ ਸੀ ਅਤੇ ਚੰਗੇ ਕੰਮ ਬਦਲੇ ਬਖ਼ਸ਼ੀਸ਼ (ਇਨਾਮ) ਵੀ।",
+    "en": "Diwan: in Mughal times a high officer over a district, who kept many servants. They were paid wages, and a reward (bakhshish) besides for good work.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "in Mughal times the officer over an area was called diwan and kept many servants; servants got wages (vajahu) and gifts for good work",
+      "type": "commentary",
+      "source": "Santhya, pothi 3, Ang 210 (notes on ਦੀਬਾਨੁ, ਵਜਹੁ, ਬਖਸੀਸ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "diwan here is the ruler, the support",
+      "type": "commentary",
+      "source": "Darpan, Ang 210",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "211.3": [
+   {
+    "key": "eighty-four-lakh"
+   }
+  ],
+  "211.5": [
+   {
+    "key": "raj-jog",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "212.5": [
+   {
+    "key": "chintamani",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "212.6": [
+   {
+    "key": "elephant-bath",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "213.2": [
+   {
+    "key": "dying-while-living"
+   }
+  ],
+  "214.1": [
+   {
+    "pa": "ਪੋਚਾ: ਸ਼ਰਾਬ ਕੱਢਣ ਵੇਲੇ ਭੱਠੀ ਦੀ ਨਾਲੀ (ਪਾਈਪ) ਉੱਤੇ ਰੱਖਿਆ ਗਿੱਲਾ ਕੱਪੜਾ। ਇਸ ਕਰਕੇ ਨਾਲੀ ਠੰਢੀ ਰਹਿੰਦੀ ਹੈ ਅਤੇ ਅੰਦਰਲੀ ਭਾਫ਼ ਸ਼ਰਾਬ ਬਣ ਕੇ ਚੋਂਦੀ ਹੈ।",
+    "en": "The cooling cloth (pocha): a wet cloth laid on the pipe of the still when liquor is made. It keeps the pipe cool, so that the vapour inside turns to liquor and drips out.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the pocha is the coating put on the still's pipe to cool it",
+      "type": "commentary",
+      "source": "Darpan, Ang 214 (ਪਦਅਰਥ on ਪੋਚਾ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the vapour going through the pipe is cooled with water so that it becomes liquor; this is called pocha",
+      "type": "commentary",
+      "source": "Santhya, pothi 3, Ang 214 (note on ਪੋਚਾ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the pocha is a strip of cloth kept on the still's pipe to cool it",
+      "type": "commentary",
+      "source": "Shabdarth (SGPC 1936-41), Ang 969 (note on ਪੋਚਨਹਾਰੀ); Shabdarth (SGPC 2009), vol. 1, Ang 214 (cold water)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "214.2": [
+   {
+    "pa": "ਸ਼ਿਵ-ਪੁਰੀ, ਬ੍ਰਹਮ-ਪੁਰੀ, ਇੰਦਰ-ਪੁਰੀ: ਸ਼ਿਵ, ਬ੍ਰਹਮਾ ਅਤੇ ਇੰਦਰ ਦੇ ਸੁਰਗ। ਲੋਕ ਹਵਨ, ਜੱਗ ਅਤੇ ਤੀਰਥ-ਯਾਤਰਾ ਇਹਨਾਂ ਸੁਰਗਾਂ ਵਿੱਚ ਪਹੁੰਚਣ ਦੀ ਆਸ ਨਾਲ ਕਰਦੇ ਸਨ।",
+    "en": "The cities of Shiv, Brahma and Indra: the heavens of these three gods. People made fire offerings, sacrifices and pilgrimages in the hope of reaching them.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "people hope to win these cities by fire offerings, sacrifices and pilgrimages",
+      "type": "commentary",
+      "source": "Darpan, Ang 214 (on ਸਿਵ ਪੁਰੀ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the Puranas promise Indra's world for dwelling by holy rivers, Brahma's for austerity, and Shiva's world for hearing his story",
+      "type": "scripture",
+      "source": "shiva-purana 1.12.18; shiva-purana 5.12.43; shiva-purana m.1.15",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "key": "saakat"
+   }
+  ],
+  "216.1": [
+   {
+    "pa": "ਰਾਹ ਵਿੱਚ ਲੁੱਟੇ ਜਾਣਾ: ਫਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਤੇ ਸੰਥਿਆ ਅਨੁਸਾਰ ਇਹ ਇੱਕ ਪੁਰਾਣੇ ਵਿਸ਼ਵਾਸ ਵੱਲ ਇਸ਼ਾਰਾ ਹੈ। ਮਰਨ ਤੋਂ ਬਾਅਦ ਜਮ ਦੇ ਰਾਹ ਵਿੱਚ ਜੀਵ ਨੂੰ ਪਿਆਸ ਲੱਗਦੀ ਹੈ, ਅਤੇ ਜਮਦੂਤ ਪਾਣੀ ਬਦਲੇ ਉਸ ਦੇ ਸਾਰੇ ਪੁੰਨ ਲੈ ਲੈਂਦੇ ਹਨ।",
+    "en": "Robbed on this side: by the Faridkot Teeka and the Santhya, this points to an old belief. After death the soul grows thirsty on Jam's road, and Jam's messengers take all its merit in exchange for water.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "on the road to Jam's city the messengers take all a thirsty soul's merit for a cup of water; this is the robbing",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 216 (on ਇਹਿ ਓਰੈ ਮੂਸੇ); Santhya, pothi 3, Ang 216 (note on ਮੂਸੇ)",
+      "check": "corrected",
+      "was": "the footnote said \"by the commentaries\"; the Darpan and the Shabdarth read only that these deeds do not reach the Lord's court"
+     }
+    ]
+   },
+   {
+    "key": "cowrie",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "218.2": [
+   {
+    "key": "palla"
+   }
+  ],
+  "218.3": [
+   {
+    "key": "palla"
+   }
+  ],
+  "211.2": [
+   {
+    "key": "nirgun-sargun"
+   }
+  ]
+ },
+ "dropped": {
+  "213.3": [
+   {
+    "from": 0,
+    "why": "the meaning already says the staff is the sannyasi's and gives ho as 'O brother'",
+    "en": "The staff-bearers (dandi) are sannyasis who carry a staff. Ho in this hymn is a call (O brother) that also fills out the tune.",
+    "pa": "ਡੰਡਾ ਧਾਰਨ ਵਾਲੇ: ਦੰਡੀ ਸੰਨਿਆਸੀ, ਜੋ ਹੱਥ ਵਿੱਚ ਡੰਡਾ ਰੱਖਦੇ ਹਨ। ਇਸ ਸ਼ਬਦ ਵਿੱਚ ਹੋ ਸੰਬੋਧਨ (ਹੇ ਭਾਈ) ਹੈ, ਜੋ ਸੁਰ ਨੂੰ ਵੀ ਪੂਰਾ ਕਰਦਾ ਹੈ।"
+   }
+  ]
+ },
+ "meaning_fixes": [
+  {
+   "id": "205.3",
+   "lang": "en",
+   "line": 3,
+   "now": "The troublemakers are five, and I am one, and poor; protect (me), O Protector.",
+   "new": "The troublemakers are five (lust and the rest), and I am one, and poor; protect (me), O Protector.",
+   "why": "the English does not say who the five are; the Punjabi meaning (ਕਾਮ ਆਦਿਕ), the Darpan (Ang 206) and the Faridkot Teeka do, as the English of 210.4 does",
+   "check": "confirmed"
+  }
+ ],
+ "new_shared": {},
+ "checked": true,
+ "applied": true
+}

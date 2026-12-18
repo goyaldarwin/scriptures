@@ -1,0 +1,249 @@
+{
+ "notes": {
+  "573.1": [
+   {
+    "key": "chatrik"
+   }
+  ],
+  "575.1": [
+   {
+    "key": "ghorian",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "575.2": [
+   {
+    "key": "ghorian"
+   }
+  ],
+  "576.1": [
+   {
+    "key": "unstruck-sound",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "578.1": [
+   {
+    "key": "unstruck-sound"
+   }
+  ],
+  "578.2": [
+   {
+    "key": "alahniyan",
+    "from": [
+     0
+    ]
+   },
+   {
+    "pa": "ਪਾਈ: ਪਾਣੀ ਦੀ ਘੜੀ ਦਾ ਕਟੋਰਾ, ਜਿਸ ਦੇ ਹੇਠਾਂ ਛੇਕ ਹੁੰਦਾ ਸੀ। ਜਦੋਂ ਇਹ ਭਰ ਕੇ ਡੁੱਬ ਜਾਂਦਾ, ਲੋਕ ਜਾਣ ਲੈਂਦੇ ਕਿ ਸਮਾਂ ਪੂਰਾ ਹੋ ਗਿਆ। ਇੱਥੇ ਮਤਲਬ ਉਮਰ ਪੂਰੀ ਹੋ ਜਾਣਾ ਹੈ।",
+    "en": "The cup (paaee): the bowl of a water-clock, with a hole in the bottom. When it had filled and sunk, people knew the time was up. Here it is the end of a life.",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "paaee is the cup of a water-clock; water comes in through a hole in its bottom till it sinks, and so the time is told",
+      "type": "commentary",
+      "source": "Darpan, Ang 578-579, word note on ਪਾਈ",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the full cup is the measure of a life run out",
+      "type": "commentary",
+      "source": "Darpan, Ang 578-579, ਅਰਥ of stanza 1",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "580.1": [
+   {
+    "key": "four-sources",
+    "from": [
+     0
+    ]
+   },
+   {
+    "pa": "ਨੌਂ ਦਰਵਾਜ਼ੇ: ਸਰੀਰ ਦੇ ਨੌਂ ਛੇਕ, ਯਾਨੀ ਦੋ ਅੱਖਾਂ, ਦੋ ਕੰਨ, ਦੋ ਨਾਸਾਂ, ਮੂੰਹ ਅਤੇ ਹੇਠਲੇ ਦੋ ਰਾਹ।",
+    "en": "The nine doors: the nine openings of the body: two eyes, two ears, two nostrils, the mouth and the two lower openings.",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "the nine doors are the two eyes, two ears, two nostrils, the mouth and the two lower openings",
+      "type": "commentary",
+      "source": "Darpan, Ang 580, word note on ਨਉ ਦਰ",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "pa": "ਸੱਚੇ ਬੋਲ: ਮੁਰਦੇ ਨੂੰ ਸਸਕਾਰ ਲਈ ਲਿਜਾਂਦਿਆਂ ਲੋਕ 'ਰਾਮ ਨਾਮ ਸਤਿ ਹੈ' (ਪ੍ਰਭੂ ਦਾ ਨਾਮ ਸੱਚ ਹੈ) ਬੋਲਦੇ ਜਾਂਦੇ ਹਨ।",
+    "en": "The true words: as the dead are carried to the cremation ground, people call out 'Ram naam sat hai' (the Lord's Name is true).",
+    "from": [
+     2
+    ],
+    "facts": [
+     {
+      "fact": "the true words are the call Ram naam sat hai",
+      "type": "commentary",
+      "source": "Darpan, Ang 580, word note on ਸਚੀ ਬਾਣੀ",
+      "check": "confirmed"
+     },
+     {
+      "fact": "it is called out as the body is carried from the house to the cremation ground",
+      "type": "commentary",
+      "source": "Santhya, pothi 7 (OCR lines 30728-30731, 30871-30874), Ang 580, stanza 6",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "key": "dying-while-living"
+   }
+  ],
+  "581.2": [
+   {
+    "key": "crow-empty-house"
+   },
+   {
+    "pa": "ਸਾਹਾ: ਵਿਆਹ ਲਈ ਪੰਡਿਤ ਦਾ ਕੱਢਿਆ ਦਿਨ, ਜੋ ਅੱਗੇ-ਪਿੱਛੇ ਨਹੀਂ ਹੁੰਦਾ; ਉਸ ਦਿਨ ਕੁੜੀ ਪੇਕਿਆਂ ਦੇ ਘਰੋਂ ਤੁਰ ਜਾਂਦੀ ਹੈ। ਇਸੇ ਤਰ੍ਹਾਂ ਦੁਨੀਆ ਤੋਂ ਜਾਣ ਦਾ ਦਿਨ ਵੀ ਮਿੱਥਿਆ ਹੋਇਆ ਹੈ।",
+    "en": "The written hour (saha): the wedding day fixed by a pandit, which is not moved; on it the girl leaves her parents' home. The day of leaving the world is fixed in the same way.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "saha is the wedding day fixed by a pandit, not moved forward or back, when the girl leaves her parents' home; here the fixed time of death",
+      "type": "commentary",
+      "source": "Darpan, Ang 581-582, word note on ਸਾਹਾ",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the Santhya gives this sense second, after 'the writing of the Shah, God'",
+      "type": "commentary",
+      "source": "Santhya, pothi 7 (OCR lines 31352-31353), Ang 582",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "585.1": [
+   {
+    "key": "vaar",
+    "from": [
+     0
+    ]
+   },
+   {
+    "pa": "ਲਲਾਂ ਅਤੇ ਬਹਲੀਮਾ: ਕਹਿੰਦੇ ਹਨ ਕਿ ਇਹ ਕਾਂਗੜੇ ਦੇ ਦੋ ਰਾਜਪੂਤ ਸਰਦਾਰ ਸਨ। ਸੋਕੇ ਵੇਲੇ ਲਲਾਂ ਨੇ ਫ਼ਸਲ ਦਾ ਛੇਵਾਂ ਹਿੱਸਾ ਦੇਣ ਦਾ ਵਾਅਦਾ ਕਰ ਕੇ ਬਹਲੀਮੇ ਤੋਂ ਪਾਣੀ ਲਿਆ, ਪਰ ਮੁੱਕਰ ਗਿਆ। ਲੜਾਈ ਵਿੱਚ ਬਹਲੀਮਾ ਜਿੱਤਿਆ। ਢਾਡੀ ਇਸ ਦੀ ਵਾਰ ਗਾਉਂਦੇ ਸਨ; ਇਹ ਵਾਰ ਉਸੇ ਸੁਰ ਤੇ ਗਾਉਣੀ ਹੈ।",
+    "en": "Lalan and Behlima: by tradition two Rajput chiefs of Kangra. In a drought Lalan took water from Behlima, promising a sixth of his crop, and then broke his word. They fought, and Behlima won. Bards sang of it in a vaar, and this vaar is sung to the same tune.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "two Rajput chiefs of Kangra; Lalan took water for a sixth of the crop, broke his promise, and Behlima won the fight; bards sang it as a vaar",
+      "type": "tradition",
+      "source": "Darpan, Ang 585, note on the title; Santhya, pothi 7 (OCR lines 32179-32197), quoting Dr Charan Singh's Bani Beura; Shabdarth, Ang 585, footnote",
+      "check": "confirmed"
+     },
+     {
+      "fact": "this vaar is to be sung to that tune",
+      "type": "commentary",
+      "source": "Darpan, Ang 585, note on the title",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "key": "swan"
+   }
+  ],
+  "585.2": [
+   {
+    "key": "swan"
+   },
+   {
+    "key": "heron"
+   }
+  ],
+  "585.3": [
+   {
+    "key": "swan"
+   },
+   {
+    "key": "heron"
+   }
+  ],
+  "588.4": [
+   {
+    "key": "kalyug",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "589.1": [
+   {
+    "pa": "ਮਰਜੀਵੜਾ ਉਸ ਗੋਤਾਖ਼ੋਰ ਨੂੰ ਵੀ ਕਹਿੰਦੇ ਹਨ ਜੋ ਸਮੁੰਦਰ ਵਿੱਚ ਚੁੱਭੀ ਮਾਰ ਕੇ ਮੋਤੀ ਕੱਢ ਲਿਆਉਂਦਾ ਹੈ, ਜਿਵੇਂ ਮਰ ਕੇ ਫਿਰ ਜੀਉਂਦਾ ਹੋਇਆ ਹੋਵੇ।",
+    "en": "Marjeevra (one who dies and lives) is also the word for a diver who plunges into the sea and brings up pearls, as if he had died and come back to life.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "marjeevra is also the diver who brings up pearls from the sea, one who 'dies and lives'",
+      "type": "language",
+      "source": "Santhya, pothi 7 (OCR lines 33232-33243), Ang 589, ਨਿਰੁਕਤ on ਮਰਜੀਵੜੇ; https://rekhtadictionary.com/meaning-of-marjiyaa (a diver, who brings up things lying on the sea bed)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "591.3": [
+   {
+    "key": "prahlad",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "janak",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "basisht",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "593.1": [
+   {
+    "key": "thirty-six-foods"
+   }
+  ]
+ },
+ "dropped": {
+  "581.1": [
+   {
+    "from": 0,
+    "why": "the sung va is a point of grammar and tune, which the meanings do not show; the dirge form is told once, at the head of the run (578.2)",
+    "en": "The -va at the end of lines here is a sung syllable of the dirge's measure; it is not rendered.",
+    "pa": "ਤੁਕਾਂ ਦੇ ਅੰਤ ਦਾ ਵਾ ਅਲਾਹਣੀ ਦੀ ਚਾਲ ਦਾ ਗਾਇਆ ਜਾਣ ਵਾਲਾ ਅੱਖਰ ਹੈ; ਇਸ ਦਾ ਅਰਥ ਨਹੀਂ ਕੀਤਾ ਗਿਆ।"
+   }
+  ]
+ },
+ "meaning_fixes": [],
+ "new_shared": {},
+ "checked": true,
+ "applied": true
+}

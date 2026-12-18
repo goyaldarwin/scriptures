@@ -1,0 +1,691 @@
+{
+ "notes": {
+  "1177.1": [
+   {
+    "key": "basant-hindol"
+   }
+  ],
+  "1177.2": [
+   {
+    "key": "saakat",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1178.1": [
+   {
+    "key": "basant-hindol"
+   }
+  ],
+  "1178.3": [
+   {
+    "key": "narhari",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1179.1": [
+   {
+    "pa": "ਓਡ: ਇੱਥੇ ਉਹ ਬੰਦਾ ਜੋ ਮਿੱਟੀ ਸੁੰਘ ਕੇ ਹੀ ਦੱਸ ਦਿੰਦਾ ਹੈ ਕਿ ਹੇਠਾਂ ਪੁਰਾਣਾ ਖੂਹ ਦੱਬਿਆ ਪਿਆ ਹੈ।",
+    "en": "The Od: here a man who, just by smelling the earth, can tell that an old well lies buried beneath it.",
+    "facts": [
+     {
+      "fact": "the Od (oda) is the sniffer who by smelling the earth tells that an old well is buried under it",
+      "type": "commentary",
+      "source": "Darpan, Ang 1179 (ਓਡਾ—ਸੇਂਘਾ); Faridkot Teeka, Ang 1179 (ਓਡਾ, ਸੂੰਘਾ)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "key": "cowrie"
+   }
+  ],
+  "1180.1": [
+   {
+    "pa": "ਫਾਗ: ਹੋਲੀ, ਬਸੰਤ ਦਾ ਤਿਉਹਾਰ, ਜੋ ਫੱਗਣ ਦੇ ਮਹੀਨੇ ਆਉਂਦਾ ਹੈ। ਲੋਕ ਰਲ ਕੇ ਇੱਕ ਦੂਜੇ ਉੱਤੇ ਰੰਗ ਪਾਉਂਦੇ ਹਨ।",
+    "en": "Phaag: Holi, the spring festival, which falls in the month of Phagun. People get together and throw colour on one another.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "phaag is Holi, the festival of the month of Phagun",
+      "type": "commentary",
+      "source": "Darpan, Ang 1180 (ਫਾਗ); Faridkot Teeka, Ang 1180 (ਬਨੇ ਫਾਗ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "it marks the spring, and people throw coloured powder and water on one another",
+      "type": "history",
+      "source": "https://en.wikipedia.org/wiki/Holi",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "key": "parjat",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1181.2": [
+   {
+    "key": "sheshnag"
+   }
+  ],
+  "1183.3": [
+   {
+    "key": "eight-siddhis",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1184.2": [
+   {
+    "key": "palla"
+   }
+  ],
+  "1185.1": [
+   {
+    "key": "kalyug",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1185.2": [
+   {
+    "key": "basant-hindol"
+   },
+   {
+    "key": "chaupar",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1186.1": [
+   {
+    "key": "kalyug"
+   }
+  ],
+  "1186.3": [
+   {
+    "pa": "ਜੰਗਮ: ਸ਼ਿਵ ਨੂੰ ਮੰਨਣ ਵਾਲੇ ਸਾਧੂ, ਜੋ ਟੱਲੀਆਂ ਵਜਾ ਕੇ ਮੰਗਦੇ ਫਿਰਦੇ ਹਨ। ਸੰਨਿਆਸੀ: ਘਰ-ਬਾਰ ਛੱਡ ਚੁੱਕੇ ਸਾਧੂ।",
+    "en": "Jangams: holy men devoted to Shiva, who go about ringing bells and asking for alms. Sannyasis: holy men who have given up home and family.",
+    "facts": [
+     {
+      "fact": "jangams are holy men who worship Shiva and go from shop to shop ringing bells and asking for alms",
+      "type": "commentary",
+      "source": "Darpan, Ang 1186 (ਜੰਗਮ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the yogis, jangams and sannyasis here are those who have renounced the world; a sannyasi is one who has given up worldly life",
+      "type": "commentary",
+      "source": "Darpan, Ang 1186 (the meaning of stanza 1); monier-williams, saṃnyāsin",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1187.3": [
+   {
+    "key": "elephant-pit"
+   }
+  ],
+  "1189.2": [
+   {
+    "key": "saringpani",
+    "from": [
+     0
+    ]
+   },
+   {
+    "pa": "ਕਈ ਜੋਗੀ ਅਤੇ ਤਿਆਗੀ ਸਾਧੂ ਨੰਗੇ ਰਹਿੰਦੇ, ਪਿੰਡੇ ਉੱਤੇ ਸੁਆਹ ਮਲਦੇ, ਅਤੇ ਮੜ੍ਹੀਆਂ ਤੇ ਮਸਾਣਾਂ ਵਿੱਚ ਜਾ ਕੇ ਰਹਿੰਦੇ ਸਨ।",
+    "en": "Some yogis and ascetics went naked, rubbed ash on their bodies, and went to live among tombs and on cremation grounds.",
+    "facts": [
+     {
+      "fact": "some went naked and rubbed ash on the body, proud of it as a way to union with God",
+      "type": "commentary",
+      "source": "Darpan, Ang 1189 (the meaning of stanzas 1 and 4)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "ascetics lived among tombs and on cremation grounds",
+      "type": "commentary",
+      "source": "Darpan, Ang 467 (ਰਹੈ ਬੇਬਾਣੀ ਮੜੀ ਮਸਾਣੀ) and Ang 730 (ਜੋਗੁ ਨ ਬਾਹਰਿ ਮੜੀ ਮਸਾਣੀ)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "key": "five-vices"
+   }
+  ],
+  "1190.2": [
+   {
+    "pa": "ਕਵਲਾ: ਲੱਛਮੀ, ਪੁਰਾਣਾਂ ਵਿੱਚ ਧਨ ਦੀ ਦੇਵੀ ਅਤੇ ਵਿਸ਼ਨੂੰ ਦੀ ਪਤਨੀ।",
+    "en": "Kavla: Lakshmi, in the Puranas the goddess of wealth and the wife of Vishnu.",
+    "facts": [
+     {
+      "fact": "Kavla is Lakshmi",
+      "type": "commentary",
+      "source": "Darpan, Ang 1190 (ਕਵਲਾ—ਲੱਛਮੀ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Lakshmi is the goddess of fortune and wealth, the wife of Vishnu",
+      "type": "language",
+      "source": "monier-williams, lakṣmī (wealth; the goddess of fortune, wife of Vishnu); bhagavata-purana 8.8.23-8.8.24",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1190.3": [
+   {
+    "key": "basant-hindol"
+   },
+   {
+    "key": "four-sources"
+   },
+   {
+    "pa": "ਨਾਰਦ: ਪੁਰਾਣਾਂ ਦਾ ਇੱਕ ਰਿਸ਼ੀ, ਜੋ ਹਰ ਵੇਲੇ ਘੁੰਮਦਾ ਰਹਿੰਦਾ ਹੈ, ਕਿਤੇ ਟਿਕਦਾ ਨਹੀਂ। ਇਸ ਲਈ ਇੱਥੇ ਉਹ ਮਨ ਹੈ, ਜੋ ਕਦੇ ਨਹੀਂ ਟਿਕਦਾ।",
+    "en": "Narad: a sage of the Puranas who is always wandering and never settles. So here he is the mind, which never stays still.",
+    "facts": [
+     {
+      "fact": "Narad is told that he will wander through the worlds with no resting place",
+      "type": "scripture",
+      "source": "bhagavata-purana 6.5.43",
+      "check": "confirmed"
+     },
+     {
+      "fact": "here Narad is the mind",
+      "type": "commentary",
+      "source": "Darpan, Ang 1190 (ਨਾਰਦੁ—ਮਨ); Faridkot Teeka, Ang 1190, on ਨਾਰਦੁ ਕਰੇ ਖੁਆਰੀ",
+      "check": "corrected",
+      "was": "the second source was the Santhya on another verse (Ang 349-350); the Teeka on this line says it"
+     }
+    ]
+   },
+   {
+    "pa": "ਦਰਪਣ ਅਨੁਸਾਰ ਅੱਲਾ ਵਾਲੀ ਤੁਕ ਤੋਂ ਗੁਰੂ ਜੀ ਆਪਣੇ ਸਮੇਂ ਦੀ ਗੱਲ ਕਰਦੇ ਹਨ, ਜਦੋਂ ਦੇਸ ਵਿੱਚ ਮੁਸਲਮਾਨਾਂ ਦਾ ਰਾਜ ਸੀ; ਸ਼ੇਖ਼ਾਂ ਦੀ ਵਾਰੀ ਦਾ ਮਤਲਬ ਹੈ ਉਹਨਾਂ ਦੇ ਰਾਜ ਦੀ ਵਾਰੀ। ਮੁਸਲਮਾਨ ਨੀਲੇ ਕੱਪੜੇ ਪਾਉਂਦੇ ਸਨ, ਅਤੇ ਲੋਕ ਪਿਤਾ ਦੀ ਥਾਂ ਮੀਆਂ (ਆਦਰ ਵਾਲਾ ਸ਼ਬਦ) ਕਹਿਣ ਲੱਗ ਪਏ ਸਨ।",
+    "en": "From the line on Allah, by the Darpan, the Guru speaks of his own time, when Muslims ruled the land: the turn of the sheikhs is their turn to rule. Muslims wore blue, and people had begun to say mian, a word of respect, in place of the old word for father.",
+    "facts": [
+     {
+      "fact": "the lines from ਆਦਿ ਪੁਰਖ ਕਉ ਅਲਹੁ ਕਹੀਐ are about the time of Muslim rule, when words and customs had changed; the sheikhs' turn is the Muslims' turn to rule",
+      "type": "commentary",
+      "source": "Darpan, Ang 1190-1191 (ਸੇਖਾਂ ਵਾਰੀ, and the meaning of stanzas 5 and 6)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "mian, a respectful form of address, was said in place of pita, father",
+      "type": "commentary",
+      "source": "Darpan, Ang 1191 (ਮੀਆ); platts, miyāṅ (an address expressive of respect; also father)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Muslims wore blue",
+      "type": "commentary",
+      "source": "Darpan, Ang 885 (the meaning of stanza 3); Faridkot Teeka, Ang 885, on ਕੋਈ ਓਢੈ ਨੀਲ",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1191.1": [
+   {
+    "key": "bidar",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "sudama"
+   }
+  ],
+  "1192.1": [
+   {
+    "key": "ajamal",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "balmik"
+   },
+   {
+    "key": "dhru"
+   },
+   {
+    "key": "ganika"
+   },
+   {
+    "key": "gaj"
+   },
+   {
+    "key": "sudama"
+   },
+   {
+    "key": "jara"
+   },
+   {
+    "key": "kubija",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "bidar"
+   },
+   {
+    "key": "prahlad"
+   },
+   {
+    "key": "dropadi"
+   },
+   {
+    "pa": "ਧੰਨਾ ਜੀ ਤੋਂ ਰਵਿਦਾਸ ਜੀ ਤੱਕ ਉਹਨਾਂ ਭਗਤਾਂ ਦੇ ਨਾਂ ਹਨ ਜਿਨ੍ਹਾਂ ਦੀ ਬਾਣੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਵਿੱਚ ਹੈ। ਧੰਨਾ ਜੀ ਜੱਟ ਕਿਸਾਨ ਸਨ, ਸੈਣ ਜੀ ਨਾਈ, ਕਬੀਰ ਜੀ ਜੁਲਾਹੇ, ਨਾਮਦੇਵ ਜੀ ਛੀਂਬੇ, ਅਤੇ ਰਵਿਦਾਸ ਜੀ ਚਮੜੇ ਦਾ ਕੰਮ ਕਰਦੇ ਸਨ। ਤ੍ਰਿਲੋਚਨ ਜੀ ਨਾਮਦੇਵ ਜੀ ਦੇ ਸਮੇਂ ਦੇ ਸਨ, ਅਤੇ ਜੈਦੇਵ ਜੀ ਕਵੀ ਸਨ। ਬੇਣੀ ਜੀ ਦੇ ਜੀਵਨ ਬਾਰੇ ਬਹੁਤ ਘੱਟ ਪਤਾ ਹੈ।",
+    "en": "From Dhanna to Ravidas, the names are of Bhagats whose hymns are in Guru Granth Sahib. Dhanna was a Jatt farmer, Sain a barber, Kabir a weaver and Namdev a cloth printer, and Ravidas worked leather. Trilochan lived in Namdev's time, and Jaidev was a poet. Very little is known of Beni's life.",
+    "facts": [
+     {
+      "fact": "Dhanna was a Jatt, Sain a barber, Kabir a weaver, Ravidas of the leather-working caste",
+      "type": "scripture",
+      "source": "guru-granth-sahib 487.3, 659.2",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Dhanna was a farmer",
+      "type": "history",
+      "source": "https://thesikhencyclopedia.com/dhanna-bhagat ; https://en.wikipedia.org/wiki/Bhagat_Dhanna",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Namdev was a cloth printer by caste",
+      "type": "scripture",
+      "source": "guru-granth-sahib 486.1, 1164.3",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Trilochan and Namdev speak to each other in Kabir's saloks",
+      "type": "scripture",
+      "source": "guru-granth-sahib 1375.17, 1375.18",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Jaidev was a poet, held to have written the Gita Govind",
+      "type": "history",
+      "source": "https://thesikhencyclopedia.com/jaidev-jayadeva ; https://en.wikipedia.org/wiki/Jayadeva",
+      "check": "confirmed"
+     },
+     {
+      "fact": "very little is known of Beni's life; three of his hymns are in the Granth",
+      "type": "history",
+      "source": "https://eos.learnpunjabi.org/BENI%20BHAGAT.html ; https://en.wikipedia.org/wiki/Bhagat_Beni",
+      "check": "confirmed"
+     },
+     {
+      "fact": "all eight have hymns in the Granth",
+      "type": "scripture",
+      "source": "guru-granth-sahib 695.4 (Dhanna), 695.1 (Trilochan), 93.1 (Beni), 526.2 (Jaidev), 695.2 (Sain), 1193.2 (Kabir), 1195.3 (Namdev), 1196.3 (Ravidas)",
+      "check": "corrected",
+      "was": "'From Dhanna on' took in Guru Nanak Dev Ji, named last in the shabad, among the Bhagats"
+     }
+    ]
+   }
+  ],
+  "1192.2": [
+   {
+    "key": "palla"
+   }
+  ],
+  "1193.1": [
+   {
+    "pa": "ਵਾਰ: ਪੰਜਾਬ ਵਿੱਚ ਢਾਡੀ ਸੂਰਮਿਆਂ ਦੀਆਂ ਲੜਾਈਆਂ ਵਾਰਾਂ ਵਿੱਚ ਗਾਉਂਦੇ ਸਨ। ਗੁਰੂ ਸਾਹਿਬਾਨ ਨੇ ਇਸੇ ਰੂਪ ਵਿੱਚ ਪ੍ਰਭੂ ਦੀ ਸਿਫ਼ਤ ਗਾਈ। ਇਹ ਵਾਰ ਬਹੁਤ ਛੋਟੀ ਹੈ: ਸਿਰਫ਼ ਤਿੰਨ ਪਉੜੀਆਂ, ਅਤੇ ਨਾਲ ਕੋਈ ਸਲੋਕ ਨਹੀਂ।",
+    "en": "Vaar: a ballad of heroes and battles, sung in Punjab by bards (dhadhis). The Gurus used the same form to sing God's praise. This vaar is very short: only three stanzas (pauris), with no saloks.",
+    "facts": [
+     {
+      "fact": "vaars were ballads of heroes sung by dhadhis, and the Gurus used the form for God's praise",
+      "type": "history",
+      "source": "https://eos.learnpunjabi.org/VAR.html ; https://en.wikipedia.org/wiki/Dhadi_(music)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Basant ki Vaar has three pauris and no saloks",
+      "type": "scripture",
+      "source": "guru-granth-sahib 1193.1; Darpan, Ang 1193",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "key": "five-vices"
+   }
+  ],
+  "1193.2": [
+   {
+    "key": "kateb",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1193.3": [
+   {
+    "key": "sukdev",
+    "from": [
+     0
+    ]
+   },
+   {
+    "pa": "ਅਕ੍ਰੂਰ: ਕ੍ਰਿਸ਼ਨ ਜੀ ਦਾ ਭਗਤ ਅਤੇ ਰਿਸ਼ਤੇ ਵਿੱਚ ਚਾਚਾ। ਪੁਰਾਣਾਂ ਦੀ ਕਥਾ ਵਿੱਚ ਉਹ ਕ੍ਰਿਸ਼ਨ ਜੀ ਨੂੰ ਮਥੁਰਾ ਲੈ ਕੇ ਆਇਆ ਸੀ। ਹਨੂਮਾਨ: ਰਾਮਾਇਣ ਵਿੱਚ ਰਾਮ ਜੀ ਦਾ ਸੇਵਕ, ਬਹੁਤ ਬਲ ਵਾਲਾ ਬਾਂਦਰ। ਨਾਮਾ: ਭਗਤ ਨਾਮਦੇਵ ਜੀ। ਉਹਨਾਂ ਦੀ ਅਤੇ ਜੈਦੇਵ ਜੀ ਦੀ ਬਾਣੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਵਿੱਚ ਹੈ।",
+    "en": "Akrur: a devotee of Krishna, and an uncle of his. In the Puranas' story he brought Krishna to Mathura. Hanuman: in the Ramayana the mighty monkey who serves Ram. Nama: Bhagat Namdev. His hymns and Jaidev's are in Guru Granth Sahib.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Akrur was a devotee of Krishna, and Krishna would call him uncle",
+      "type": "scripture",
+      "source": "bhagavata-purana 10.38.2, 10.38.21",
+      "check": "confirmed"
+     },
+     {
+      "fact": "he brought Krishna and Balaram to Mathura, sent by Kans",
+      "type": "scripture",
+      "source": "bhagavata-purana 10.36.27-10.36.30, 10.41.6",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Hanuman, the mighty monkey, serves Rama",
+      "type": "scripture",
+      "source": "valmiki-ramayana bala.17.16, yuddha.101.31-yuddha.101.41",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Nama is Namdev",
+      "type": "commentary",
+      "source": "Darpan, Ang 1194 (the meaning of stanza 2)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Namdev's and Jaidev's hymns are in the Granth",
+      "type": "scripture",
+      "source": "guru-granth-sahib 1195.3, 526.2, 1106.1",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "key": "five-vices"
+   }
+  ],
+  "1194.1": [
+   {
+    "pa": "ਇਹ ਸ਼ਬਦ ਬੁਝਾਰਤਾਂ ਵਿੱਚ ਦੱਸਦਾ ਹੈ ਕਿ ਮਾਇਆ ਮਨ ਨੂੰ ਕਿਵੇਂ ਉਲਝਾਉਂਦੀ ਹੈ। ਟੀਕਿਆਂ ਅਨੁਸਾਰ ਵਹੁਟੀ, ਮਾਂ ਅਤੇ ਗਾਂ ਮਾਇਆ ਹੈ, ਅਤੇ ਪੁੱਤਰ ਮਨ ਹੈ, ਜੋ ਮਾਇਆ ਤੋਂ ਜੰਮਿਆ ਤੇ ਫਿਰ ਉਸੇ ਦੇ ਮੋਹ ਵਿੱਚ ਪੈ ਗਿਆ। ਦਰਪਣ ਅਨੁਸਾਰ ਖਸਮ ਵੀ ਮਨ ਹੈ ਅਤੇ ਪਿਉ ਜੀਵ-ਆਤਮਾ ਹੈ; ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਦੋਵੇਂ ਪਰਮਾਤਮਾ ਹਨ।",
+    "en": "This shabad tells in riddles how Maya entangles the mind. By the commentaries, the wife, the mother and the cow are Maya, and the son is the mind, born of Maya and then in love with her. The husband is the mind too and the father the soul, by the Darpan; by the Faridkot Teeka, both are God.",
+    "facts": [
+     {
+      "fact": "the wife, mother and cow are Maya; the son is the mind born of Maya, who then makes her his own (the Teeka calls him the mind, and in the Rahao the soul)",
+      "type": "commentary",
+      "source": "Darpan, Ang 1194 (word notes and the meaning of ਜੋਇ ਖਸਮੁ ਹੈ ਜਾਇਆ); Faridkot Teeka, Ang 1194, on ਜੋਇ ਖਸਮੁ ਹੈ ਜਾਇਆ, ਸੁਤਿ ਮੁਕਲਾਈ and ਬਿਨੁ ਅਸਥਨ ਗਊ",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the husband is the mind and the father the soul",
+      "type": "commentary",
+      "source": "Darpan, Ang 1194 (the meaning of ਜੋਇ ਖਸਮੁ ਹੈ ਜਾਇਆ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the husband and the father are God (Isar), who with Maya brought forth the mind",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 1194, on ਜੋਇ ਖਸਮੁ ਹੈ ਜਾਇਆ",
+      "check": "corrected",
+      "was": "gave the Darpan's reading alone; the Faridkot Teeka differs"
+     },
+     {
+      "fact": "the whole shabad describes the state of one caught in Maya",
+      "type": "commentary",
+      "source": "Darpan, Ang 1194 (the note on ਕਲਿ ਕੋ ਭਾਉ)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "key": "kalyug"
+   }
+  ],
+  "1194.2": [
+   {
+    "key": "prahlad"
+   },
+   {
+    "key": "sanda-marka",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1194.3": [
+   {
+    "key": "sanak",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "sukdev"
+   },
+   {
+    "key": "brahma-lotus"
+   }
+  ],
+  "1194.4": [
+   {
+    "pa": "ਇਹ ਕਾਫ਼ਲਾ ਬੰਦਾ ਆਪ ਹੈ। ਟੀਕਿਆਂ ਅਨੁਸਾਰ ਪੱਚੀ ਬਲਦ ਉਹ ਤੱਤ ਹਨ ਜਿਨ੍ਹਾਂ ਦਾ ਬੰਦਾ ਬਣਿਆ ਮੰਨਿਆ ਜਾਂਦਾ ਸੀ, ਨੌਂ ਡਾਂਗਾਂ ਸਰੀਰ ਦੇ ਦਰਵਾਜ਼ੇ, ਦਸ ਬੋਰੀਆਂ ਇੰਦਰੇ (ਅੱਖਾਂ, ਕੰਨ, ਹੱਥ, ਪੈਰ ਆਦਿ), ਰੱਸੀਆਂ ਨਾੜੀਆਂ, ਮਸੂਲੀਏ ਮਾਇਆ ਦੇ ਤਿੰਨ ਗੁਣ, ਅਤੇ ਪੂੰਜੀ ਸਾਹ ਹਨ। ਮਾਲਕ ਅਤੇ ਪੰਜ ਵਣਜਾਰੇ ਦਰਪਣ ਅਨੁਸਾਰ ਜੀਵ ਅਤੇ ਪੰਜ ਗਿਆਨ-ਇੰਦਰੇ ਹਨ, ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਮਨ ਅਤੇ ਕਾਮ ਆਦਿ ਪੰਜ ਵਿਕਾਰ।",
+    "en": "This caravan is the person himself. By the commentaries, the twenty-five oxen are the elements he was held to be made of, the nine poles the body's openings, the ten sacks its senses and organs, the ropes its channels (nadis), the toll-collectors Maya's three qualities, and the capital the breaths. The master and the five traders are the soul and the five senses by the Darpan, the mind and the five vices by the Faridkot Teeka.",
+    "facts": [
+     {
+      "fact": "the twenty-five oxen are the prakritis, the nine poles the nine openings, the ten sacks the ten indris, the seventy-two ropes the nadis, the toll-collectors the three gunas, the capital the breaths",
+      "type": "commentary",
+      "source": "Darpan, Ang 1194-1195 (word notes and the meaning of ਨਾਇਕੁ ਏਕੁ); Faridkot Teeka, Ang 1194-1195, on ਨਾਇਕੁ ਏਕੁ",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the master is the soul and the five traders the five senses of knowing",
+      "type": "commentary",
+      "source": "Darpan, Ang 1194 (ਨਾਇਕੁ, ਪਾਚ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the master is the mind and the five traders lust and the rest",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 1194, on ਨਾਇਕੁ ਏਕੁ",
+      "check": "corrected",
+      "was": "gave the Darpan's reading alone; the Faridkot Teeka differs"
+     },
+     {
+      "fact": "the twenty-five are the elements counted by the Sankhya school",
+      "type": "commentary",
+      "source": "Darpan, Ang 1161-1162 (the note on ਪਚੀਸ)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1195.1": [
+   {
+    "key": "basant-hindol"
+   },
+   {
+    "key": "chauka"
+   }
+  ],
+  "1195.2": [
+   {
+    "pa": "ਰਾਮਾਨੰਦ ਜੀ: ਵੈਸ਼ਨਵਾਂ (ਵਿਸ਼ਨੂੰ ਨੂੰ ਪੂਜਣ ਵਾਲਿਆਂ) ਦੇ ਇੱਕ ਗੁਰੂ, ਜਿਨ੍ਹਾਂ ਦੀ ਬਹੁਤੀ ਉਮਰ ਬਨਾਰਸ ਵਿੱਚ ਬੀਤੀ। ਪਰੰਪਰਾ ਅਨੁਸਾਰ ਕਬੀਰ ਜੀ ਅਤੇ ਰਵਿਦਾਸ ਜੀ ਉਹਨਾਂ ਦੇ ਚੇਲੇ ਸਨ। ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਵਿੱਚ ਉਹਨਾਂ ਦਾ ਇਹੀ ਇੱਕ ਸ਼ਬਦ ਹੈ।",
+    "en": "Ramanand: a teacher of the Vaishnavs (worshippers of Vishnu), who spent most of his life in Banaras. By tradition Kabir and Ravidas were his disciples. This is his only hymn in Guru Granth Sahib.",
+    "facts": [
+     {
+      "fact": "a Vaishnav teacher who lived mostly at Varanasi",
+      "type": "history",
+      "source": "https://www.thesikhencyclopedia.com/ramananda ; https://en.wikipedia.org/wiki/Ramananda",
+      "check": "confirmed"
+     },
+     {
+      "fact": "by tradition Kabir and Ravidas were among his disciples",
+      "type": "tradition",
+      "source": "https://www.thesikhencyclopedia.com/ramananda ; https://en.wikipedia.org/wiki/Ramananda",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the Granth has one hymn of his, on Ang 1195",
+      "type": "history",
+      "source": "https://www.thesikhencyclopedia.com/ramananda ; Darpan, Ang 1195 (the note under the shabad)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "pa": "ਪਾਣੀ ਅਤੇ ਪੱਥਰ: ਤੀਰਥਾਂ ਦਾ ਪਾਣੀ, ਜਿਸ ਵਿੱਚ ਲੋਕ ਨਹਾਉਂਦੇ ਹਨ, ਅਤੇ ਮੰਦਰਾਂ ਦੀਆਂ ਪੱਥਰ ਦੀਆਂ ਮੂਰਤੀਆਂ।",
+    "en": "Water and stone: the water of the tiraths, where people bathe, and the stone images in the temples.",
+    "facts": [
+     {
+      "fact": "the water is that of the tiraths, the stone the images in the temples",
+      "type": "commentary",
+      "source": "Darpan, Ang 1195 (ਜਲ ਪਖਾਨ, and the meaning of stanza 2)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1195.3": [
+   {
+    "pa": "ਦੋਵੇਂ ਕੁਲਾਂ: ਮਾਂ ਦਾ ਖ਼ਾਨਦਾਨ ਅਤੇ ਪਿਉ ਦਾ ਖ਼ਾਨਦਾਨ, ਯਾਨੀ ਨਾਨਕੇ ਅਤੇ ਦਾਦਕੇ।",
+    "en": "Both his families: his mother's family and his father's.",
+    "facts": [
+     {
+      "fact": "the two families are the mother's and the father's",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 1195, on ਦੋਊ ਕੁਲ ਲਜੈ",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1196.1": [
+   {
+    "key": "bithal",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1196.2": [
+   {
+    "pa": "ਦਰਪਣ ਅਨੁਸਾਰ ਧੋਬਣ ਮੈਲੇ ਕੱਪੜਿਆਂ ਦੀ ਗੱਡੀ ਹੱਕ ਕੇ ਘਾਟ ਉੱਤੇ ਲੈ ਜਾਂਦੀ ਹੈ: ਇਸੇ ਤਰ੍ਹਾਂ ਪ੍ਰੇਮ ਵਾਲਾ ਜੀਵ ਆਪਣੇ ਸੁਸਤ ਸਰੀਰ ਨੂੰ ਸਤਸੰਗ ਵਿੱਚ ਲਿਆਉਂਦਾ ਹੈ, ਜਿੱਥੇ ਧੋਬੀ, ਯਾਨੀ ਗੁਰੂ, ਮਨ ਨੂੰ ਧੋਂਦਾ ਹੈ। ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਗੱਡੀ ਸਰੀਰ ਹੈ, ਜਿਸ ਨੂੰ ਪਿਛਲੇ ਕਰਮਾਂ ਦੀ ਕਿਸਮਤ ਹੱਕਦੀ ਹੈ; ਪ੍ਰੇਮ ਵਾਲਾ ਮਨ ਸਤਸੰਗ ਵਿੱਚ ਮੈਲ ਧੋਣ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਧੋਬੀ ਸੰਤ ਹਨ।",
+    "en": "By the Darpan, a washerman's wife is driving a cart of dirty clothes to the washing place: so the loving soul brings its sluggish body to the Satsang, where the washerman, the Guru, washes the mind. By the Faridkot Teeka, the cart is the body, driven on by the fate of past deeds; the loving mind goes to wash in the Satsang, and the washermen are the Sants.",
+    "facts": [
+     {
+      "fact": "the washerwoman drives a cart of dirty clothes to the ghat; so the loving soul goes to the pool of the Satsang to wash the mind; the cart is also the lazy body, the washerman the Guru",
+      "type": "commentary",
+      "source": "Darpan, Ang 1196 (the note on ਧੂੜਿ ਮਣੀ ਗਾਡੀ and the meaning of stanzas 1 and 2)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the cart is the body made of the elements, driven by prarabdh (the fate of past deeds); the loving understanding goes to wash in the pool of the Satsang; the washerman is the sants",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 1196, on ਸਹਜ ਅਵਲਿ ਧੂੜਿ ਮਣੀ",
+      "check": "corrected",
+      "was": "gave the Darpan's reading alone; the Faridkot Teeka differs"
+     }
+    ]
+   }
+  ],
+  "1196.3": [
+   {
+    "key": "musk-deer"
+   }
+  ],
+  "1196.4": [
+   {
+    "pa": "ਗੱਲ ਕੁੱਤੇ ਨਾਲ ਹੈ, ਪਰ ਇਸ਼ਾਰਾ ਬੰਦੇ ਵੱਲ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ਇਹ ਉਹ ਲਾਲਚੀ ਬੰਦਾ ਹੈ ਜੋ ਆਪਣੀ ਕਮਾਈ ਨਾਲ ਨਹੀਂ ਰੱਜਦਾ ਅਤੇ ਬਿਗਾਨੇ ਮਾਲ ਉੱਤੇ ਅੱਖ ਰੱਖਦਾ ਹੈ; ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਉਹ ਜੋ ਆਪਣੇ ਅੰਦਰ ਵੱਸਦੇ ਪ੍ਰਭੂ ਦੀ ਥਾਂ ਦੇਵੀ-ਦੇਵਤਿਆਂ ਅਤੇ ਸੁਰਗ ਵੱਲ ਝਾਕਦਾ ਹੈ। ਛਿੱਕਾ: ਰੱਸੀਆਂ ਦਾ ਜਾਲ, ਜਿਸ ਵਿੱਚ ਖਾਣ ਦੀਆਂ ਚੀਜ਼ਾਂ ਰੱਖ ਕੇ ਉੱਚੀ ਥਾਂ ਟੰਗ ਦਿੰਦੇ ਸਨ।",
+    "en": "The words are spoken to a dog but meant for a person. By the Darpan, he is the greedy one, who is not content with his own earnings and has his eye on what belongs to others; by the Faridkot Teeka, the one who looks to gods and to heaven, not to God within him. The hanging basket (chhikka): a net of cords in which food was kept, hung up high.",
+    "facts": [
+     {
+      "fact": "the dog stands for a greedy person, not content with his own earnings, who covets others' goods",
+      "type": "commentary",
+      "source": "Darpan, Ang 1196 (the note under the shabad and the meaning of the Rahao)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the outer sense is a dog in Kabir's house; within, a person is told to seek the light in his own body and not to lean on any god or goddess, and the hanging basket he eyes is heaven",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 1196, on ਸੁਰਹ ਕੀ ਜੈਸੀ (the lines before it, ਇਸ ਘਰ ਮਹਿ and ਛੀਕੇ ਪਰ)",
+      "check": "corrected",
+      "was": "gave the Darpan's reading alone; the Faridkot Teeka differs"
+     },
+     {
+      "fact": "the chhikka is a network of cords to hang food or pots in",
+      "type": "language",
+      "source": "platts, chīṅkā (छींका)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ]
+ },
+ "dropped": {
+  "1177.3": [
+   {
+    "from": 0,
+    "why": "a plain name of God takes no footnote (settled for the whole Granth); the tapped word explains it",
+    "en": "Banwari (wearer of the garland of forest flowers, a name of Krishna): in Gurbani, a name of God.",
+    "pa": "ਬਨਵਾਰੀ (ਬਨ ਦੇ ਫੁੱਲਾਂ ਦੀ ਮਾਲਾ ਵਾਲਾ, ਕ੍ਰਿਸ਼ਨ ਦਾ ਇੱਕ ਨਾਂ): ਗੁਰਬਾਣੀ ਵਿੱਚ ਪ੍ਰਭੂ ਦਾ ਨਾਂ।"
+   }
+  ],
+  "1178.1": [
+   {
+    "from": 0,
+    "why": "a plain name of God takes no footnote (settled for the whole Granth); the tapped word explains it",
+    "en": "Madho (maa, Maya or Lakshmi, and dhav, husband): a name of God.",
+    "pa": "ਮਾਧੋ (ਮਾ, ਮਾਇਆ ਜਾਂ ਲਕਸ਼ਮੀ, ਅਤੇ ਧਵ, ਪਤੀ): ਪ੍ਰਭੂ ਦਾ ਨਾਂ।"
+   }
+  ],
+  "1179.1": [
+   {
+    "from": 0,
+    "why": "a plain name of God takes no footnote (settled for the whole Granth); the tapped word explains it",
+    "en": "Madhusudan (the slayer of the demon Madhu): a name of Vishnu; in Gurbani, a name of God.",
+    "pa": "ਮਧੁਸੂਦਨ (ਮਧੁ ਦੈਂਤ ਨੂੰ ਮਾਰਨ ਵਾਲਾ): ਵਿਸ਼ਨੂੰ ਦਾ ਨਾਂ; ਗੁਰਬਾਣੀ ਵਿੱਚ ਪ੍ਰਭੂ ਦਾ ਨਾਂ।"
+   }
+  ],
+  "1197.1": [
+   {
+    "from": 0,
+    "why": "the name of a form; the tapped word gives it (hymns of four stanzas), and it is dropped at 53.1, 660.1 and 696",
+    "en": "Chaupade (chau, four; pad, stanza): hymns of four stanzas.",
+    "pa": "ਚਉਪਦੇ (ਚਉ, ਚਾਰ; ਪਦ, ਬੰਦ): ਚਾਰ ਬੰਦਾਂ ਵਾਲੇ ਸ਼ਬਦ।"
+   }
+  ],
+  "1198.1": [
+   {
+    "from": 0,
+    "why": "the meaning says it ('the sixty-eight places of pilgrimage'); a term whose tapped word meaning is enough (PLAYBOOK §4)",
+    "en": "The sixty-eight places of pilgrimage are the tiraths held most holy in India.",
+    "pa": "ਅਠਾਹਠ ਤੀਰਥ: ਭਾਰਤ ਦੇ ਸਭ ਤੋਂ ਪਵਿੱਤਰ ਮੰਨੇ ਜਾਂਦੇ ਤੀਰਥ।"
+   }
+  ]
+ },
+ "meaning_fixes": [],
+ "new_shared": {},
+ "checked": true,
+ "applied": true
+}

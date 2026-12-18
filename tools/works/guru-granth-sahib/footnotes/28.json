@@ -1,0 +1,324 @@
+{
+ "notes": {
+  "614.4": [
+   {
+    "key": "cowrie"
+   }
+  ],
+  "616.1": [
+   {
+    "key": "chitr-gupt"
+   }
+  ],
+  "617.2": [
+   {
+    "key": "four-padarath",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "618.3": [
+   {
+    "key": "unstruck-sound"
+   }
+  ],
+  "619.1": [
+   {
+    "key": "hargobind-recovery",
+    "from": [
+     0
+    ]
+   },
+   {
+    "pa": "ਦਰਪਣ ਇਸ ਸ਼ਬਦ ਨੂੰ ਹਰ ਉਸ ਬੰਦੇ ਬਾਰੇ ਮੰਨਦਾ ਹੈ ਜੋ ਗੁਰੂ ਦੀ ਸ਼ਰਨ ਆਉਂਦਾ ਹੈ: ਤਾਪ ਉਸ ਦੇ ਦੁੱਖ ਹਨ, ਅਤੇ ਗੁਰੂ ਉਸ ਨੂੰ ਇਉਂ ਬਚਾਉਂਦਾ ਹੈ ਜਿਵੇਂ ਪਿਉ ਆਪਣੇ ਪੁੱਤਰ ਨੂੰ।",
+    "en": "The Darpan takes the shabad to be about anyone who comes to the Guru's refuge: the fever is that person's suffering, and the Guru saves him as a father saves his son.",
+    "facts": [
+     {
+      "fact": "the child is whoever comes to the Guru's refuge, saved as a father protects his son, and the fever is suffering",
+      "type": "commentary",
+      "source": "Darpan, Ang 619 (the meaning of stanza 1, ਤਾਪ (ਦੁੱਖ-ਕਲੇਸ਼))",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "620.2": [
+   {
+    "key": "hargobind-recovery"
+   }
+  ],
+  "620.4": [
+   {
+    "key": "hargobind-recovery"
+   }
+  ],
+  "620.5": [
+   {
+    "key": "hargobind-recovery"
+   }
+  ],
+  "621.2": [
+   {
+    "pa": "ਦਰਪਣ ਅਨੁਸਾਰ ਇਹ ਸ਼ਿਕਾਇਤ ਕਾਮ, ਕ੍ਰੋਧ ਵਰਗੇ ਵਿਕਾਰਾਂ ਦੀ ਹੈ, ਜੋ ਬੰਦੇ ਨੂੰ ਡਰਾਈ ਰੱਖਦੇ ਹਨ। ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਪੈਂਚ ਪੰਡਤ ਹਨ, ਸਰਦਾਰ ਜੋਤਸ਼ੀ ਅਤੇ ਉਮਰਾਵ ਦੇਵਤੇ: ਇਹਨਾਂ ਵਿੱਚੋਂ ਕੋਈ ਉਸ ਦਾ ਸ਼ੱਕ ਦੂਰ ਨਾ ਕਰ ਸਕਿਆ।",
+    "en": "The Darpan takes the complaint to be against lust, anger and the other vices, which keep a person in fear. The Faridkot Teeka takes the headmen as pandits, the chiefs as astrologers and the nobles as gods: none of them could end his doubt.",
+    "facts": [
+     {
+      "fact": "the dispute and the fear come from the enemies lust and the rest",
+      "type": "commentary",
+      "source": "Darpan, Ang 621 (ਮਿਲਿ ਪੰਚਹੁ; ਸਹਸਾ, ਪੂਕਾਰਾ and the meaning of stanza 1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the headmen are pandits, the chiefs astrologers and the nobles gods, who could not remove the seeker's doubt",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 621 (under ਮਿਲਿ ਪੰਚਹੁ, ਸਿਕਦਾਰਹੁ and ਉਮਰਾਵਹੁ)",
+      "check": "corrected",
+      "was": "only the Darpan's reading was given, and the note retold the village-to-king picture, which the meaning already shows"
+     }
+    ]
+   },
+   {
+    "key": "unstruck-sound"
+   }
+  ],
+  "622.2": [
+   {
+    "key": "unstruck-sound"
+   }
+  ],
+  "623.1": [
+   {
+    "key": "ramdas-sarovar",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "624.1": [
+   {
+    "key": "ramdas-sarovar"
+   }
+  ],
+  "624.2": [
+   {
+    "key": "bithal",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "rahao-dooja",
+    "from": [
+     1
+    ]
+   }
+  ],
+  "625.2": [
+   {
+    "pa": "ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਤੇ ਸ਼ਬਦਾਰਥ ਅਨੁਸਾਰ ਇਹ ਅੰਮ੍ਰਿਤਸਰ ਦਾ ਸਰੋਵਰ ਹੈ, ਅਤੇ ਮਾਇਆ ਉਹ ਧਨ ਹੈ ਜੋ ਆਉਂਦਾ ਰਿਹਾ ਅਤੇ ਮੁੱਕਿਆ ਨਹੀਂ। ਦਰਪਣ ਵਿੱਚ ਤਾਲੁ ਦਾ ਅਰਥ ਤਾਲਾ (ਜੰਦਰਾ) ਹੈ: ਨਾਮ ਦਾ ਲੁਕਿਆ ਹੋਇਆ ਖ਼ਜ਼ਾਨਾ, ਜੋ ਬੰਦੇ ਨੂੰ ਗੁਰੂ ਰਾਹੀਂ ਮਿਲਦਾ ਹੈ।",
+    "en": "By the Faridkot Teeka and the Shabdarth this is the pool at Amritsar, and Maya is the wealth that kept coming in and did not run short. The Darpan reads the word taal as a lock: the hidden treasure of the Name, which a person receives through the Guru.",
+    "facts": [
+     {
+      "fact": "taal is the pool of Amritsar, and wealth came from all sides without running out",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 625 (ਕਰਤੈ ਪੁਰਖਿ ਤਾਲੁ ਦਿਵਾਇਆ … ਤੋਟਿ ਨ ਕਤਹੂ ਆਵੈ); Shabdarth (SGPC 2009), vol. 2, Ang 625, note 19 (a pool, and wealth without end)",
+      "check": "corrected",
+      "was": "the pool was given as the Faridkot Teeka's reading alone; the Shabdarth has it too"
+     },
+     {
+      "fact": "taal is a lock, the hidden treasure of the Name, given through the Guru",
+      "type": "commentary",
+      "source": "Darpan, Ang 625 (ਤਾਲੁ—ਤਾਲਾ, ਜੰਦ੍ਰਾ)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "625.3": [
+   {
+    "key": "ramdas-sarovar"
+   }
+  ],
+  "626.4": [
+   {
+    "key": "hargobind-recovery"
+   },
+   {
+    "key": "unstruck-sound"
+   }
+  ],
+  "627.3": [
+   {
+    "key": "hargobind-recovery"
+   }
+  ],
+  "627.4": [
+   {
+    "pa": "ਸੀਤਲਾ ਚੇਚਕ (ਮਾਤਾ) ਦੀ ਬੀਮਾਰੀ ਹੈ, ਜਿਸ ਨੂੰ ਲੋਕ ਸੀਤਲਾ ਦੇਵੀ ਦਾ ਗੁੱਸਾ ਸਮਝਦੇ ਸਨ। ਟੀਕਿਆਂ ਅਨੁਸਾਰ ਇਹ ਸ਼ਬਦ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੇ ਸ਼ੁਕਰਾਨੇ ਵਿੱਚ ਉਚਾਰਿਆ, ਜਦੋਂ ਉਹਨਾਂ ਦੇ ਪੁੱਤਰ, ਬਾਲਕ ਹਰਿਗੋਬਿੰਦ ਜੀ (ਬਾਅਦ ਵਿੱਚ ਛੇਵੇਂ ਗੁਰੂ), ਚੇਚਕ ਤੋਂ ਠੀਕ ਹੋਏ।",
+    "en": "Sitala is smallpox, which people took to be the anger of the goddess Sitala. By the commentaries Guru Arjan Dev Ji spoke this shabad in thanks when his son, the child Hargobind (later the Sixth Guru), recovered from smallpox.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Sitala is smallpox, and the goddess held to send it",
+      "type": "language",
+      "source": "Platts, सीतला",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the shabad was spoken when Hargobind recovered from smallpox",
+      "type": "tradition",
+      "source": "Faridkot Teeka, Ang 627 (before ਸਦਾ ਸਦਾ ਹਰਿ ਜਾਪੇ); Shabdarth (SGPC 2009), vol. 2, Ang 627 (note); Darpan, Ang 627 names the child Hargobind",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "628.2": [
+   {
+    "key": "thagauri"
+   }
+  ],
+  "628.5": [
+   {
+    "key": "unstruck-sound"
+   }
+  ],
+  "629.2": [
+   {
+    "key": "robe-of-honour"
+   }
+  ],
+  "631.1": [
+   {
+    "key": "robe-of-honour"
+   }
+  ],
+  "631.2": [
+   {
+    "key": "robe-of-honour"
+   }
+  ],
+  "632.1": [
+   {
+    "key": "ganika",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "dhru",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "gaj",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "ajamal",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "632.2": [
+   {
+    "key": "kalyug"
+   }
+  ],
+  "634.1": [
+   {
+    "key": "pret"
+   }
+  ],
+  "634.2": [
+   {
+    "pa": "ਕਈ ਜੋਗੀ ਅਤੇ ਤਿਆਗੀ ਸਾਧੂ ਮੜ੍ਹੀਆਂ ਅਤੇ ਮਸਾਣਾਂ ਵਿੱਚ ਜਾ ਕੇ ਰਹਿੰਦੇ ਸਨ। ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਅੰਗ ੭੩੦ ਤੇ ਵੀ ਕਹਿੰਦੇ ਹਨ ਕਿ ਜੋਗ ਉੱਥੇ ਨਹੀਂ ਮਿਲਦਾ।",
+    "en": "Some yogis and ascetics went to live among tombs and on cremation grounds. Guru Nanak Dev Ji says on Ang 730 too that yoga is not found there.",
+    "facts": [
+     {
+      "fact": "ascetics lived among tombs and on cremation grounds",
+      "type": "commentary",
+      "source": "Darpan, Ang 467 (ਰਹੈ ਬੇਬਾਣੀ ਮੜੀ ਮਸਾਣੀ) and Ang 730 (ਜੋਗੁ ਨ ਬਾਹਰਿ ਮੜੀ ਮਸਾਣੀ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Guru Nanak Dev Ji says yoga is not outside at tombs and cremation grounds",
+      "type": "scripture",
+      "source": "guru-granth-sahib, Ang 730 (ਜੋਗੁ ਨ ਬਾਹਰਿ ਮੜੀ ਮਸਾਣੀ); Darpan, Ang 730",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "pa": "ਸੁੰਨ ਸਮਾਧੀ: ਸੁੰਨ ਵਿੱਚ ਟਿਕੀ ਹੋਈ ਸਮਾਧੀ, ਜਿੱਥੇ ਸਭ ਕੁਝ ਸ਼ਾਂਤ ਹੈ ਅਤੇ ਦੁਨੀਆ ਦਾ ਕੋਈ ਖ਼ਿਆਲ ਨਹੀਂ ਉੱਠਦਾ।",
+    "en": "Sunn Samadhi: absorption in Sunn, the stillness where no worldly thought stirs.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Sunn Samadhi is the state where no worldly thought stirs",
+      "type": "commentary",
+      "source": "Darpan, Ang 634 (ਸੁੰਨ—ਜਿਥੇ ਫੁਰਨਿਆਂ ਵਲੋਂ ਸੁੰਝ ਹੈ, ਅਫੁਰ ਅਵਸਥਾ); Faridkot Teeka, Ang 634",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "636.1": [
+   {
+    "key": "neesan"
+   },
+   {
+    "key": "robe-of-honour"
+   }
+  ]
+ },
+ "dropped": {
+  "617.1": [
+   {
+    "from": 0,
+    "why": "a term of form whose word meaning, tapped, is enough; nothing in the sense hangs on it (as with Ashtapadi, 53.1)",
+    "en": "Dupade (du, two; pad, stanza): hymns of two stanzas.",
+    "pa": "ਦੁਪਦੇ (ਦੁ, ਦੋ; ਪਦ, ਬੰਦ): ਦੋ ਬੰਦਾਂ ਵਾਲੇ ਸ਼ਬਦ।"
+   }
+  ],
+  "631.4": [
+   {
+    "from": 0,
+    "why": "the meaning itself now says it: the holy, who are the true tiraths",
+    "en": "Tirath: here the holy, who are themselves the true places of pilgrimage; the like line of the next shabad has gur janu, the Guru, in its place.",
+    "pa": "ਤੀਰਥ: ਇੱਥੇ ਸੰਤ ਜਨ, ਜੋ ਆਪ ਸੱਚੇ ਤੀਰਥ ਹਨ; ਅਗਲੇ ਸ਼ਬਦ ਦੀ ਇਸੇ ਤਰ੍ਹਾਂ ਦੀ ਤੁਕ ਵਿੱਚ ਇਸ ਦੀ ਥਾਂ ਗੁਰ ਜਨੁ ਹੈ।"
+   }
+  ],
+  "634.2": [
+   {
+    "from": 1,
+    "why": "the meaning already gives each ਭਾਈ as O dear one (to God) or O brother, so the reader sees it",
+    "en": "Bhai: in the lines that speak to God as you, it is a loving address to him, O dear one; in the other lines, O brother.",
+    "pa": "ਭਾਈ: ਜਿਨ੍ਹਾਂ ਤੁਕਾਂ ਵਿੱਚ ਪ੍ਰਭੂ ਨੂੰ ਤੂੰ ਕਹਿ ਕੇ ਸੰਬੋਧਨ ਹੈ, ਉੱਥੇ ਇਹ ਪ੍ਰਭੂ ਲਈ ਪਿਆਰ ਭਰਿਆ ਸੰਬੋਧਨ ਹੈ, ਹੇ ਪਿਆਰੇ; ਬਾਕੀ ਤੁਕਾਂ ਵਿੱਚ ਹੇ ਭਾਈ।"
+   }
+  ]
+ },
+ "meaning_fixes": [
+  {
+   "id": "634.1",
+   "lang": "en",
+   "line": 6,
+   "now": "the moment the swan (the soul) left this body, fled from him, crying, pret, pret (a ghost).",
+   "new": "the moment the swan (the soul) left this body, fled from him, crying, pret, pret (he is dead).",
+   "why": "the Darpan glosses ਪ੍ਰੇਤ here as one who has died, and the wife says he is dead, he is dead; a ghost also goes against the verse's own footnote (pret) and against the same word elsewhere (a pret, the dead). The Punjabi keeps ਪ੍ਰੇਤ and needs no change",
+   "check": "confirmed"
+  }
+ ],
+ "new_shared": {},
+ "checked": true,
+ "applied": true
+}

@@ -1,0 +1,381 @@
+{
+ "notes": {
+  "815.3": [
+   {
+    "pa": "ਖੋਤੇ ਦੇ ਪਿਛਲੇ ਪੈਰ ਰੱਸੀ (ਪੈਖੜ) ਨਾਲ ਬੰਨ੍ਹੇ ਜਾਂਦੇ ਹਨ ਤਾਂ ਜੋ ਉਹ ਭੱਜ ਨਾ ਜਾਵੇ। ਦਰਪਣ ਅਤੇ ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਮਨ ਨੂੰ ਵੀ ਮਸਤੀਆਂ ਕਰਨ ਲਈ ਖੁੱਲ੍ਹਾ ਨਹੀਂ ਛੱਡਣਾ ਚਾਹੀਦਾ।",
+    "en": "A donkey's hind legs are tied with a rope (the hobble) so that it does not run off. By the Darpan and the Faridkot Teeka, the mind too should not be left free to run wild.",
+    "facts": [
+     {
+      "fact": "the paikhar is the rope that ties a donkey's hind feet, undone only when it has been loaded; so the mind should be given no chance to run wild",
+      "type": "commentary",
+      "source": "Darpan, Ang 815 (word note on ਪੈਖਰੁ and the meaning of the Rahao)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "such a rope on an animal's hind feet keeps it from running",
+      "type": "commentary",
+      "source": "Darpan, Ang 1189, on ਹਉਮੈ ਪੈਖੜੁ ਤੇਰੇ ਮਨੈ ਮਾਹਿ (word note on ਪੈਖੜੁ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the mind should not be left idle but kept in samadhi or at the discourse and kirtan",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 815 (on ਖਰ ਕਾ ਪੈਖਰੁ)",
+      "check": "corrected",
+      "was": "the fact left out samadhi, which the Teeka names first"
+     }
+    ]
+   },
+   {
+    "key": "five-vices"
+   }
+  ],
+  "816.1": [
+   {
+    "key": "four-sources"
+   }
+  ],
+  "816.2": [
+   {
+    "key": "four-ashrams"
+   }
+  ],
+  "816.3": [
+   {
+    "key": "four-padarath"
+   }
+  ],
+  "817.1": [
+   {
+    "pa": "ਰਾਮਚੰਦ: ਰਾਮਾਇਣ ਦੇ ਰਾਜਾ ਰਾਮ। ਦਰਪਣ ਅਤੇ ਸ਼ਬਦਾਰਥ ਅਨੁਸਾਰ ਉਹਨਾਂ ਦੀ ਸੋਟੀ ਰਾਜ ਦੀ ਨਿਸ਼ਾਨੀ ਸੀ, ਜਿਸ ਦੇ ਡਰ ਨਾਲ ਮਾੜੇ ਬੰਦੇ ਸਿਰ ਨਹੀਂ ਚੁੱਕਦੇ ਸਨ।",
+    "en": "Ramchand: King Ram of the Ramayana. By the Darpan and the Shabdarth, his staff was the sign of his rule, and for fear of it wrongdoers did not raise their heads.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "for fear of Ram's staff no wicked person could raise his head",
+      "type": "commentary",
+      "source": "Darpan, Ang 817 (the meaning of the Rahao)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the staff was Ram's sign of kingship, which kept bad men in fear of punishment",
+      "type": "commentary",
+      "source": "Shabdarth (SGPC 2009), vol. 3, Ang 817, note on ਲਸਟਿਕਾ",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "817.4": [
+   {
+    "pa": "ਰਾਮਦਾਸਪੁਰ: ਗੁਰੂ ਰਾਮਦਾਸ ਜੀ ਦਾ ਵਸਾਇਆ ਸ਼ਹਿਰ, ਜੋ ਹੁਣ ਅੰਮ੍ਰਿਤਸਰ ਹੈ। ਦਰਪਣ ਇਸ ਦਾ ਅਰਥ ਰਾਮ ਦੇ ਦਾਸਾਂ ਦਾ ਸ਼ਹਿਰ, ਭਾਵ ਸਾਧ ਸੰਗਤ, ਕਰਦਾ ਹੈ।",
+    "en": "Ramdaspur: the town that Guru Ram Das Ji founded, now Amritsar. The Darpan takes the word to mean the town of Ram's servants, that is, the Saadh Sangat.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Guru Ram Das founded the town, which was first called Ramdaspur and later Amritsar",
+      "type": "history",
+      "source": "https://en.wikipedia.org/wiki/Amritsar ; https://www.allaboutsikhs.com/amp/tag/amritsar/",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Ramdaspur here is Amritsar",
+      "type": "commentary",
+      "source": "Shabdarth (SGPC 2009), vol. 3, Ang 817, note on ਰਾਮਦਾਸਪੁਰਿ; Faridkot Teeka, Ang 817, which gives the Sat Sangat as a second sense",
+      "check": "corrected",
+      "was": "the source did not say that the Teeka also gives the Sat Sangat"
+     },
+     {
+      "fact": "it is the town of Ram's servants, the Saadh Sangat",
+      "type": "commentary",
+      "source": "Darpan, Ang 817 (word note on ਰਾਮਦਾਸ ਪੁਰਿ)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "pa": "ਰਾਮ ਰਾਜ: ਰਾਮਾਇਣ ਵਿੱਚ ਰਾਜਾ ਰਾਮ ਦਾ ਰਾਜ, ਜਿਸ ਵਿੱਚ ਨਾ ਚੋਰ ਸਨ, ਨਾ ਬੀਮਾਰੀ ਅਤੇ ਨਾ ਕੋਈ ਦੁਖੀ ਸੀ।",
+    "en": "The rule of Ram (Ram raj): in the Ramayana, King Ram's reign, when there were no thieves, no disease and no grief.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "in Ram's reign there was no fear of disease, there were no robbers or thieves, and people were free from disease and grief",
+      "type": "scripture",
+      "source": "valmiki-ramayana yuddha.128.98, yuddha.128.99, yuddha.128.101",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the Guru set up Ram raj in Ramdaspur, Amritsar; the note sets beside it the gentle rule (ਹਲੇਮੀ ਰਾਜੁ) of Ang 74",
+      "type": "commentary",
+      "source": "Shabdarth (SGPC 2009), vol. 3, Ang 817, note on ਰਾਮ ਰਾਜ",
+      "check": "corrected",
+      "was": "'is said to have': the Shabdarth states it. The footnote's 'so a good and happy reign is called Ram raj' had no source and was taken out"
+     }
+    ]
+   }
+  ],
+  "818.5": [
+   {
+    "key": "hargobind-poison"
+   }
+  ],
+  "818.6": [
+   {
+    "key": "hargobind-poison"
+   }
+  ],
+  "819.3": [
+   {
+    "key": "hargobind-recovery"
+   }
+  ],
+  "819.5": [
+   {
+    "pa": "ਰਾਮ ਕਾਰ: ਲੋਕਾਂ ਵਿੱਚ ਸੁਣਾਈ ਜਾਂਦੀ ਰਾਮਾਇਣ ਦੀ ਕਥਾ ਵਿੱਚ ਲਛਮਣ ਸੀਤਾ ਨੂੰ ਜੰਗਲ ਵਿੱਚ ਇਕੱਲੀ ਛੱਡ ਕੇ ਜਾਣ ਲੱਗਾ ਤਾਂ ਉਸ ਦੀ ਰਾਖੀ ਲਈ ਦੁਆਲੇ ਲਕੀਰ ਖਿੱਚ ਗਿਆ। ਜਦੋਂ ਸੀਤਾ ਲਕੀਰ ਤੋਂ ਬਾਹਰ ਆਈ, ਤਦੋਂ ਹੀ ਰਾਵਣ ਉਸ ਨੂੰ ਚੁੱਕ ਕੇ ਲਿਜਾ ਸਕਿਆ।",
+    "en": "The line of Ram (Ram kar): in the popular telling of the Ramayana, when Lakshman had to leave Sita alone in the forest, he drew a line round her to keep her safe. Only when she stepped outside it could Ravan carry her off.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Lakshman drew the Ram kar round Sita before he left her, and Ravan got his chance only when she came out of it",
+      "type": "commentary",
+      "source": "Darpan, Ang 819 (note on ਰਾਮਕਾਰ); Shabdarth (SGPC 2009), vol. 3, Ang 819, note on ਰਾਮ ਕਾਰ",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Ravan is taunted that he could not cross the line Lakshman had drawn",
+      "type": "scripture",
+      "source": "manas lanka.36.cau1. Valmiki's account of Lakshman's leaving (valmiki-ramayana aranya.45.36-45.40) has no line, so the footnote says 'popular telling'",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "820.1": [
+   {
+    "key": "saakat"
+   }
+  ],
+  "821.2": [
+   {
+    "key": "hargobind-recovery"
+   },
+   {
+    "pa": "ਲੋਕ ਮੰਨਦੇ ਸਨ ਕਿ ਚੇਚਕ (ਮਾਤਾ) ਸੀਤਲਾ ਦੇਵੀ ਭੇਜਦੀ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ਵਹਿਮੀ ਲੋਕ ਗੁਰੂ ਜੀ ਨੂੰ ਉਸ ਦੀ ਪੂਜਾ ਕਰਨ ਲਈ ਕਹਿੰਦੇ ਰਹੇ; ਬਾਲਕ ਪੂਜਾ ਤੋਂ ਬਿਨਾਂ ਹੀ ਠੀਕ ਹੋ ਗਿਆ, ਅਤੇ ਇਉਂ ਗੁਰੂ ਜੀ ਦੀ ਲਾਜ ਰਹੀ।",
+    "en": "People believed that the goddess Sitala sent smallpox. By the Darpan, superstitious people kept telling the Guru to worship her; the child got well without it, and so the Guru's honour was kept.",
+    "facts": [
+     {
+      "fact": "God took away the child Hargobind's fever, though superstitious people had kept urging the worship of the goddess Sitala and others; so the Guru's honour was kept, and the child was kept from the worship of others",
+      "type": "commentary",
+      "source": "Darpan, Ang 821 (the meaning of the Rahao)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Sitala is smallpox, and the goddess who sends it",
+      "type": "commentary",
+      "source": "Platts, सीतला; Darpan, Ang 200 (note on ਸੀਤਲਾ ਤੇ ਰਖਿਆ); the footnotes at 200.3 and 627.4",
+      "check": "corrected",
+      "was": "the source named only other footnotes"
+     }
+    ]
+   }
+  ],
+  "821.4": [
+   {
+    "key": "thagauri",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "823.3": [
+   {
+    "pa": "ਸਦਾ ਰਹਿਣ ਵਾਲਾ (ਹੋਵਨੁ) ਪ੍ਰਭੂ ਹੈ, ਅਤੇ ਨਾ ਰਹਿਣ ਵਾਲੀ (ਅਨਹੋਵਨੁ) ਇਹ ਦੁਨੀਆ।",
+    "en": "That which ever is (hovan) is God; that which is not (anhovan) is this passing world.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "hovan is what ever is, God; anhovan is what does not last, the world or Maya. (The Faridkot Teeka alone reads death, which must come, and living on, which will not be; the meaning does not follow it)",
+      "type": "commentary",
+      "source": "Darpan, Ang 823 (word notes); Shabdarth (SGPC 2009), vol. 3, Ang 823, notes on ਹੋਵਨੁ and ਅਨਹੋਵਨੁ; Faridkot Teeka, Ang 823 (on ਹੋਵਨੁ ਕਉਰਾ)",
+      "check": "corrected",
+      "was": "the footnote set the Teeka's reading beside the Darpan's as its equal; the Shabdarth agrees with the Darpan, and the Teeka stands alone"
+     }
+    ]
+   }
+  ],
+  "824.4": [
+   {
+    "key": "damodar"
+   }
+  ],
+  "825.1": [
+   {
+    "key": "sulhi-khan",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "826.5": [
+   {
+    "key": "palla"
+   }
+  ],
+  "827.4": [
+   {
+    "key": "nirgun-sargun",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "828.1": [
+   {
+    "key": "five-vices"
+   }
+  ],
+  "830.1": [
+   {
+    "key": "partal"
+   },
+   {
+    "key": "rahao-dooja",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "830.3": [
+   {
+    "key": "ajamal",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "ganika",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "gaj",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "narad",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "dhru",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "831.1": [
+   {
+    "key": "kalyug"
+   }
+  ],
+  "832.1": [
+   {
+    "key": "three-gunas"
+   },
+   {
+    "pa": "ਮਲੇਛ: ਉੱਚੀਆਂ ਜਾਤਾਂ ਦੇ ਹਿੰਦੂ ਪਰਦੇਸੀਆਂ ਨੂੰ, ਅਤੇ ਜਿਨ੍ਹਾਂ ਨੂੰ ਉਹ ਅਸ਼ੁੱਧ ਸਮਝਦੇ ਸਨ, ਇਹ ਕਹਿੰਦੇ ਸਨ।",
+    "en": "Mlechh: the word that high-caste Hindus used for foreigners and for people they held to be unclean.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "mleccha: a foreigner, a man of an outcast race, one outside the Hindu order; an unclean person or race",
+      "type": "language",
+      "source": "Monier-Williams, म्लेच्छ; Platts, म्लेच्छ ('an unclean person or race')",
+      "check": "corrected",
+      "was": "Monier-Williams does not give 'unclean', and the Darpan at Ang 4 means people of bad mind; Platts, which gives it, added"
+     }
+    ]
+   },
+   {
+    "key": "chandal",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "833.1": [
+   {
+    "key": "tenth-gate"
+   },
+   {
+    "key": "five-vices"
+   },
+   {
+    "key": "fourth-state",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "833.2": [
+   {
+    "key": "sandalwood"
+   },
+   {
+    "key": "prahlad"
+   },
+   {
+    "key": "six-duties",
+    "from": [
+     0
+    ]
+   }
+  ]
+ },
+ "dropped": {
+  "827.1": [
+   {
+    "from": 0,
+    "why": "plain names of God (Madho, Shyam Sundar) take no footnote, settled for the whole Granth; the meaning itself gives 'the beautiful dark one'",
+    "en": "Madho (maa, Maya or Lakshmi, and dhav, husband) and Shyam Sundar (the beautiful dark-hued one) are names of Vishnu and Krishna in the Puranas; in Gurbani they are names of the one God.",
+    "pa": "ਮਾਧੋ (ਮਾ, ਮਾਇਆ ਜਾਂ ਲਕਸ਼ਮੀ, ਅਤੇ ਧਵ, ਪਤੀ) ਅਤੇ ਸਿਆਮ ਸੁੰਦਰ (ਸੋਹਣਾ ਸਾਂਵਲਾ) ਪੁਰਾਣਾਂ ਵਿੱਚ ਵਿਸ਼ਨੂੰ ਅਤੇ ਕ੍ਰਿਸ਼ਨ ਦੇ ਨਾਂ ਹਨ; ਗੁਰਬਾਣੀ ਵਿੱਚ ਇਹ ਇੱਕ ਪਰਮਾਤਮਾ ਦੇ ਨਾਂ ਹਨ।"
+   }
+  ],
+  "829.3": [
+   {
+    "from": 0,
+    "why": "a plain name of God (Keshav) takes no footnote, settled for the whole Granth",
+    "en": "Keshav (of the beautiful hair) is a name of Vishnu and Krishna in the Puranas; in Gurbani it is a name of the one God.",
+    "pa": "ਕੇਸ਼ਵ (ਸੋਹਣੇ ਕੇਸਾਂ ਵਾਲਾ) ਪੁਰਾਣਾਂ ਵਿੱਚ ਵਿਸ਼ਨੂੰ ਅਤੇ ਕ੍ਰਿਸ਼ਨ ਦਾ ਨਾਂ ਹੈ; ਗੁਰਬਾਣੀ ਵਿੱਚ ਇਹ ਇੱਕ ਪਰਮਾਤਮਾ ਦਾ ਨਾਂ ਹੈ।"
+   }
+  ],
+  "831.2": [
+   {
+    "from": 0,
+    "why": "a term whose tapped word meaning (a composition of eight stanzas) is enough, as at 53.1",
+    "en": "Ashtapadi (ashta, eight; pad, stanza): a hymn of about eight stanzas.",
+    "pa": "ਅਸਟਪਦੀ (ਅਸਟ, ਅੱਠ; ਪਦ, ਬੰਦ): ਲਗਭਗ ਅੱਠ ਬੰਦਾਂ ਵਾਲਾ ਸ਼ਬਦ।"
+   }
+  ]
+ },
+ "meaning_fixes": [],
+ "new_shared": {},
+ "checked": true,
+ "applied": true
+}

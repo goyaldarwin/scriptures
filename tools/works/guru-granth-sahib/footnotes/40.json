@@ -1,0 +1,564 @@
+{
+ "notes": {
+  "879.1": [
+   {
+    "key": "saringpani",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "880.1": [
+   {
+    "key": "four-ages",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "dharma-feet",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "881.2": [
+   {
+    "key": "heron"
+   },
+   {
+    "key": "swan"
+   }
+  ],
+  "882.2": [
+   {
+    "key": "thirty-three-crore"
+   }
+  ],
+  "883.1": [
+   {
+    "key": "kalyug"
+   }
+  ],
+  "883.2": [
+   {
+    "key": "shiv-shakti",
+    "from": [
+     1
+    ]
+   },
+   {
+    "pa": "ਦਰਪਣ ਇਸ ਤੁਕ ਦਾ ਅਰਥ ਹੋਰ ਕਰਦਾ ਹੈ: 'ਸਿਵ ਸਕਤੀ' ਕਰਾਮਾਤੀ ਤਾਕਤਾਂ ਹਨ, 'ਜਲੁ' ਤੀਰਥਾਂ ਦਾ ਇਸ਼ਨਾਨ ਅਤੇ 'ਪਵਨਾ' ਜੋਗੀਆਂ ਦਾ ਸਾਹ ਰੋਕਣਾ। ਅਜਿਹੇ ਮਨ ਵਿੱਚ ਇਹਨਾਂ ਲਈ ਕੋਈ ਥਾਂ ਨਹੀਂ।",
+    "en": "The Darpan reads this line in another way: Shiva's Shakti is miraculous powers, the water is bathing at tiraths, and the wind is the yogis' holding of the breath. Such a mind has no room for these.",
+    "facts": [
+     {
+      "fact": "siv sakti is Shiva's power, riddhis and siddhis; jal is bathing at tiraths; pavana is pranayam; none of them can stay in this mind",
+      "type": "commentary",
+      "source": "Darpan, Ang 883 (word notes on ਸਿਵ ਸਕਤੀ, ਜਲੁ, ਪਵਨਾ; the meaning of stanza 3)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the other reading, which the shared note shiv-shakti gives: consciousness and Maya (Shabdarth); God as ruler of the world (Isar) and Maya (Faridkot Teeka)",
+      "type": "commentary",
+      "source": "Shabdarth (SGPC 2009, vol. 3), Ang 883, notes 24-25; Faridkot Teeka, Ang 883, on ਨਹ ਸਿਵ ਸਕਤੀ (faridkot.txt lines 105608-105613)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "883.3": [
+   {
+    "key": "three-gunas"
+   },
+   {
+    "key": "siddhas"
+   }
+  ],
+  "884.1": [
+   {
+    "pa": "ਵੈਰੀ: ਟੀਕਿਆਂ ਅਨੁਸਾਰ ਇੱਥੇ ਵੈਰੀ ਕੋਈ ਬੰਦੇ ਨਹੀਂ, ਸਗੋਂ ਮਨ ਦੇ ਵੈਰੀ ਕਾਮ, ਕ੍ਰੋਧ ਆਦਿ ਹਨ।",
+    "en": "The enemies: by the commentaries these are not people but the enemies within the mind: lust, anger and the rest.",
+    "facts": [
+     {
+      "fact": "the enemies who plunder the world are lust and the other vices",
+      "type": "commentary",
+      "source": "Darpan, Ang 884 (the meaning of stanza 1, ਕਾਮਾਦਿਕ ਸਾਰੇ ਹੀ ਵੈਰੀ); Faridkot Teeka, Ang 884, on ਜਿਨਿ ਬੈਰੀ (faridkot.txt lines 105662-105663)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "884.2": [
+   {
+    "key": "swan"
+   }
+  ],
+  "884.3": [
+   {
+    "pa": "ਦਰਪਣ ਅਨੁਸਾਰ ਇਹ ਮਾਇਆ ਦੇ ਇਸ਼ਾਰਿਆਂ ਉੱਤੇ ਨੱਚਦੇ ਮਨ ਦੀ ਗੱਲ ਹੈ, ਅਤੇ ਮੱਥੇ ਦਾ ਰਬਾਬ (ਤਾਰਾਂ ਵਾਲਾ ਸਾਜ਼) ਮੱਥੇ ਉੱਤੇ ਲਿਖੀ ਕਿਸਮਤ ਹੈ। ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਰਬਾਬ ਬੰਦੇ ਦੇ ਹੰਕਾਰ ਨਾਲ ਕੀਤੇ ਕੰਮ ਹਨ।",
+    "en": "By the Darpan, this is the mind dancing at Maya's bidding, and the rabab (a stringed instrument) on the forehead is the fate written there. By the Faridkot Teeka, the rabab is the deeds a person does in pride.",
+    "facts": [
+     {
+      "fact": "the mind dances at Maya's hands; the rababs are the writ on the forehead",
+      "type": "commentary",
+      "source": "Darpan, Ang 884 (word note on ਮਾਥੈ and the meaning of stanzas 1 and 4)",
+      "check": "corrected",
+      "was": "the note gave the dance of a mind caught in Maya as the reading of the commentaries; only the Darpan names Maya, the Faridkot Teeka speaks of worldly dealings"
+     },
+     {
+      "fact": "deeds done in great pride are the rabab of the manmukh",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 884, on ਕਰ ਕਰਿ ਤਾਲ ਪਖਾਵਜੁ (faridkot.txt lines 105726-105729)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "rabab: a stringed instrument",
+      "type": "language",
+      "source": "platts, rabāb",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "885.1": [
+   {
+    "pa": "ਕੀਰਤਨੀਆ: ਦਰਪਣ ਅਨੁਸਾਰ ਇੱਥੇ ਰਾਸਧਾਰੀਆ, ਜੋ ਰਾਸ (ਨਾਚ ਅਤੇ ਗੀਤਾਂ ਵਾਲਾ ਨਾਟਕ) ਪਾਉਂਦਾ ਹੈ; ਇਸੇ ਲਈ ਅੱਗੇ ਸਾਜ਼ਾਂ, ਨਾਚ ਅਤੇ ਘੁੰਘਰੂਆਂ ਦੀ ਗੱਲ ਹੈ।",
+    "en": "The Kirtan singer (kirtania): by the Darpan, here a player of the raas, a play with dancing and songs; hence the instruments, the dance and the ankle bells that follow.",
+    "facts": [
+     {
+      "fact": "the kirtania is a raasdharia; his instruments, whirl and ankle bells are each given an inner sense",
+      "type": "commentary",
+      "source": "Darpan, Ang 885 (word note on ਕੀਰਤਨੀਆ; the meaning of the Rahao and stanzas 1-3)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the raas is put on by raasdharis with dancing and songs",
+      "type": "commentary",
+      "source": "Darpan, Ang 464-465 (as in the shared note raas)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "pa": "ਨਾਰਦ: ਪੁਰਾਣਾਂ ਦਾ ਰਿਸ਼ੀ ਅਤੇ ਭਗਤ। ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਉਹ ਵੀਣਾ ਵਜਾ ਕੇ ਪ੍ਰਭੂ ਦੇ ਗੁਣ ਗਾਉਂਦਾ ਅਤੇ ਨੱਚਦਾ ਹੈ; ਇਸ ਲਈ ਭਗਤੀ ਦੇ ਨਾਚ ਨੂੰ 'ਨਾਰਦੀ' ਕਿਹਾ ਹੈ।",
+    "en": "Narad: a sage and devotee of the Puranas, held to sing and dance in God's praise to his vina; so the dance of devotion is here called Naradi.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Narada goes about singing of Hari to the vina",
+      "type": "scripture",
+      "source": "bhagavata-purana 1.5.1, 1.6.33",
+      "check": "confirmed"
+     },
+     {
+      "fact": "his devotion is singing and dancing",
+      "type": "commentary",
+      "source": "Santhya, pothi 5, Ang 349-350, on ਨਾਰਦੁ",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Naradi is Narad's kind of dance, the dance of Narad's devotion",
+      "type": "commentary",
+      "source": "Darpan, Ang 885 (word note on ਨਾਰਦੀ; the meaning of stanza 3)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "key": "narhari"
+   }
+  ],
+  "885.2": [
+   {
+    "key": "kateb"
+   },
+   {
+    "pa": "ਟੀਕਿਆਂ ਅਨੁਸਾਰ ਨੀਲੇ ਕੱਪੜੇ ਮੁਸਲਮਾਨ ਪਾਉਂਦੇ ਸਨ, ਅਤੇ ਚਿੱਟੇ ਹਿੰਦੂ।",
+    "en": "By the commentaries, blue was worn by Muslims and white by Hindus.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Muslims wear blue, Hindus white",
+      "type": "commentary",
+      "source": "Darpan, Ang 885 (the meaning of stanza 3); Faridkot Teeka, Ang 885, on ਕੋਈ ਓਢੈ ਨੀਲ (faridkot.txt lines 105840-105842)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "886.1": [
+   {
+    "pa": "ਕਿੰਗਰੀ: ਜੋਗੀਆਂ ਦਾ ਤਾਰ ਵਾਲਾ ਸਾਜ਼, ਜਿਸ ਨਾਲ ਤੂੰਬੇ ਬੱਧੇ ਹੁੰਦੇ ਹਨ। ਦਰਪਣ ਅਨੁਸਾਰ ਇੱਥੇ ਇਹ ਰੱਬ ਦੀ ਉਹ ਰੌ ਹੈ ਜੋ ਹਰ ਦਿਲ ਵਿੱਚ ਅੱਗੇ ਹੀ ਚੱਲ ਰਹੀ ਹੈ।",
+    "en": "Kingri: the yogis' stringed instrument, with gourds tied to it. By the Darpan it is here the current of God's life that already runs in every heart.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the kingri is a veena with gourds tied to its stem",
+      "type": "commentary",
+      "source": "Darpan, Ang 334 (word note on ਤੂੰਬਾ; the meaning)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the yogi is engrossed in playing his own small king",
+      "type": "commentary",
+      "source": "Darpan, Ang 886 (word note on ਮਤਵਾਰੋ; the meaning of the Rahao)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the beautiful kingri is the divine current (ਰੱਬੀ ਰੌ) running in every heart",
+      "type": "commentary",
+      "source": "Darpan, Ang 886 (the meaning of the Rahao)",
+      "check": "corrected",
+      "was": "the note called it divine music (ਰੱਬੀ ਸੁਰ)"
+     }
+    ]
+   },
+   {
+    "pa": "ਪੁਰਾਣਾਂ ਵਿੱਚ ਧਰਮ ਨੂੰ ਬਲਦ ਮੰਨਿਆ ਗਿਆ ਹੈ: ਸਤਜੁਗ ਵਿੱਚ ਉਸ ਦੇ ਚਾਰ ਪੈਰ ਸਨ, ਤ੍ਰੇਤੇ ਵਿੱਚ ਤਿੰਨ, ਦੁਆਪਰ ਵਿੱਚ ਦੋ, ਕਲਜੁਗ ਵਿੱਚ ਇੱਕ। ਤ੍ਰੇਤਾ ਦੂਜਾ ਜੁਗ ਹੈ ਅਤੇ ਦੁਆਪਰ ਤੀਜਾ, ਪਰ ਇੱਥੇ ਇਹਨਾਂ ਨੂੰ ਨਾਂ ਵਿਚਲੀ ਗਿਣਤੀ (ਤਿੰਨ, ਦੋ) ਨਾਲ ਤੀਜਾ ਅਤੇ ਦੂਜਾ ਕਿਹਾ ਹੈ।",
+    "en": "The Puranas picture dharma as a bull with four feet in Satjug, three in Treta, two in Duapar and one in Kalyug. Treta is the second age and Duapar the third, but here they are called third and second from the numbers in their names (three, two).",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "dharma is a bull, and loses one leg in each age after the first",
+      "type": "scripture",
+      "source": "bhagavata-purana 1.17.7, 1.17.12, 1.17.24, 3.11.21",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the lines speak of Satjug, Treta, Duapar and Kalyug and of dharma's legs in each",
+      "type": "commentary",
+      "source": "Darpan, Ang 886 (the meaning of stanza 2); Faridkot Teeka, Ang 886, on ਪ੍ਰਥਮੇ ਵਸਿਆ (faridkot.txt lines 105953-105963)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "treta means a triad and is the second age; dvapara is the age with the number two and is the third",
+      "type": "language",
+      "source": "monier-williams, tretā and dvāpara; apte, tretā",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "key": "rahao-dooja"
+   }
+  ],
+  "886.2": [
+   {
+    "key": "yogi-garb"
+   },
+   {
+    "pa": "ਨਾਥ ਦਾ ਅਰਥ ਹੈ ਮਾਲਕ। ਜੋਗੀਆਂ ਦੇ ਨਾਂਵਾਂ ਨਾਲ ਵੀ ਨਾਥ ਲੱਗਦਾ ਹੈ, ਜਿਵੇਂ ਉਹਨਾਂ ਦੇ ਵੱਡੇ ਗੁਰੂ ਗੋਰਖਨਾਥ ਨਾਲ। ਟੀਕਿਆਂ ਅਨੁਸਾਰ ਇੱਥੇ ਨਾਥ ਅਤੇ ਗੋਰਖ (ਧਰਤੀ ਦਾ ਰਾਖਾ) ਦੋਵੇਂ ਪ੍ਰਭੂ ਲਈ ਆਏ ਹਨ।",
+    "en": "Nath means master. It also stands in the names of yogis, as in that of their great teacher, Gorakhnath. By the commentaries, both Nath and Gorakh (guardian of the earth) here mean God.",
+    "facts": [
+     {
+      "fact": "nath: lord, master; a common affix to the names of ascetics, as Gorakh-nath",
+      "type": "language",
+      "source": "platts, nāth; monier-williams, nātha",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Nath is the Master of the world, and Gorakh the protector of the earth, God",
+      "type": "commentary",
+      "source": "Darpan, Ang 886 (word notes on ਨਾਥੁ and ਗੋਰਖ; the meaning); Faridkot Teeka, Ang 886, on ਜਪਿ ਨਾਥੁ and ਗੁਰ ਗੋਰਖ ਕੀ",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Gorakhnath is the great teacher of the Nath yogis",
+      "type": "tradition",
+      "source": "the shared note gorakh and its sources (Darpan, Ang 163-164)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "key": "rahao-dooja"
+   }
+  ],
+  "887.1": [
+   {
+    "key": "unstruck-sound"
+   }
+  ],
+  "887.3": [
+   {
+    "key": "six-duties",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "three-gunas"
+   }
+  ],
+  "888.1": [
+   {
+    "key": "kalyug"
+   }
+  ],
+  "888.2": [
+   {
+    "key": "kalyug"
+   }
+  ],
+  "888.3": [
+   {
+    "key": "five-sounds",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "unstruck-sound"
+   }
+  ],
+  "889.1": [
+   {
+    "key": "feet-water"
+   }
+  ],
+  "890.2": [
+   {
+    "key": "baikunth"
+   }
+  ],
+  "891.1": [
+   {
+    "pa": "ਬੀਜ ਮੰਤਰ: ਹਿੰਦੂ ਰੀਤ ਵਿੱਚ ਉਹ ਅੱਖਰ ਜਿਸ ਨੂੰ ਕਿਸੇ ਦੇਵਤੇ ਦੇ ਮੰਤਰ ਦੀ ਜੜ੍ਹ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ, ਜਿਵੇਂ ਰੁੱਖ ਦਾ ਬੀਜ। ਦਰਪਣ ਅਨੁਸਾਰ ਇੱਥੇ ਭਾਵ ਹੈ ਸਭ ਤੋਂ ਵੱਡਾ ਮੰਤਰ।",
+    "en": "The seed mantra (beej mantra): in Hindu practice, the syllable held to be the root of a god's mantra, as a seed is of a tree. By the Darpan it here means the greatest of all mantras.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the bija is the mystical syllable that forms the essential part of a deity's mantra",
+      "type": "language",
+      "source": "monier-williams, bīja (on the mystical letter or syllable) and bīja (seed)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "here it is the root mantra, the best of all",
+      "type": "commentary",
+      "source": "Darpan, Ang 891 (word note on ਬੀਜ ਮੰਤ੍ਰੁ)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "892.2": [
+   {
+    "key": "unstruck-sound"
+   }
+  ],
+  "892.3": [
+   {
+    "key": "cowrie"
+   },
+   {
+    "key": "saakat"
+   }
+  ],
+  "894.1": [
+   {
+    "key": "brahma"
+   }
+  ],
+  "896.4": [
+   {
+    "key": "kateb"
+   },
+   {
+    "key": "narhari"
+   }
+  ],
+  "898.2": [
+   {
+    "key": "dharam-raj"
+   }
+  ],
+  "898.3": [
+   {
+    "key": "cowrie"
+   },
+   {
+    "pa": "ਇਹ ਸ਼ਬਦ ਬੁਝਾਰਤਾਂ ਵਿੱਚ ਉਸ ਮਨ ਦੀ ਗੱਲ ਕਰਦਾ ਹੈ ਜੋ ਪ੍ਰਭੂ ਦੀ ਮਿਹਰ ਨਾਲ ਬਦਲ ਗਿਆ। ਟੀਕਿਆਂ ਅਨੁਸਾਰ ਗਾਂ ਇੰਦਰੀਆਂ (ਅੱਖਾਂ, ਕੰਨ ਆਦਿ) ਹਨ, ਹਾਥੀ ਮਨ, ਅਤੇ ਮੱਛੀ ਮੋਹ ਦੇ ਜਾਲ ਵਿੱਚ ਫਸੀ ਜਿੰਦ। ਦਰਪਣ ਅਨੁਸਾਰ ਬੱਕਰੀ ਨਿਮਰਤਾ ਹੈ ਅਤੇ ਕਸਾਈ ਬੇਰਹਿਮ ਮਨ; ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਬੱਕਰੀ ਚੰਗੇ-ਮਾੜੇ ਦੀ ਪਛਾਣ ਹੈ ਅਤੇ ਕਸਾਈ ਕ੍ਰੋਧ।",
+    "en": "This shabad tells in riddles of a mind changed by God's grace. By the commentaries, the cow is the senses (eyes, ears and the rest), the elephant the mind, and the fish the soul caught in the net of attachment. The goat is humility and the butcher the pitiless mind by the Darpan; by the Faridkot Teeka, the goat is the power to tell good from bad, and the butcher anger.",
+    "facts": [
+     {
+      "fact": "the images show the mind changed when God looks on it with grace; the cow is the senses, the elephant the mind, the fish the soul in the net of attachment",
+      "type": "commentary",
+      "source": "Darpan, Ang 898 (word notes; the meaning of stanzas 1-3); Faridkot Teeka, Ang 898 (faridkot.txt lines 107562-107590)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "goat: a humble nature; butcher: the pitiless mind",
+      "type": "commentary",
+      "source": "Darpan, Ang 898 (word notes on ਬਕਰੀ, ਕਸਾਬਿ; the meaning of stanzas 1-2)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "goat: the discerning bent of mind (bibek); butcher: anger",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 898, on ਬਕਰੀ ਕਉ ਹਸਤੀ and ਦੀਸਤ ਮਾਸੁ",
+      "check": "corrected",
+      "was": "the note gave the Darpan's reading alone, where the Faridkot Teeka differs"
+     }
+    ]
+   }
+  ],
+  "898.4": [
+   {
+    "pa": "ਟੀਕਿਆਂ ਅਨੁਸਾਰ ਪੰਜ ਸ਼ੇਰ ਕਾਮ, ਕ੍ਰੋਧ, ਲੋਭ, ਮੋਹ ਅਤੇ ਹੰਕਾਰ ਹਨ; ਦਸ ਬਘਿਆੜੀਆਂ ਸਰੀਰ ਦੀਆਂ ਦਸ ਇੰਦਰੀਆਂ (ਅੱਖਾਂ, ਕੰਨ, ਹੱਥ, ਪੈਰ ਆਦਿ); ਅਤੇ ਤਿੰਨ ਘੁੰਮਣਘੇਰੀਆਂ ਮਾਇਆ ਦੇ ਤਿੰਨ ਗੁਣ (ਰਜੋ, ਸਤੋ, ਤਮੋ)।",
+    "en": "By the commentaries, the five lions are lust, anger, greed, attachment and pride; the ten she-wolves are the body's ten organs (eyes, ears, hands, feet and the rest); and the three whirlpools are Maya's three qualities (rajo, sato, tamo).",
+    "facts": [
+     {
+      "fact": "five lions: lust and the other vices; ten she-wolves: the ten indris; three whirlpools: Maya's three gunas",
+      "type": "commentary",
+      "source": "Darpan, Ang 899 (word notes and the meaning of stanza 1); Faridkot Teeka, Ang 899, on ਪੰਚ ਸਿੰਘ (faridkot.txt lines 107608-107615)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the ten indris are the five senses and the five organs of action, hands and feet among them",
+      "type": "language",
+      "source": "monier-williams, indriya (the five organs of perception and five of action), karmendriya",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the five are lust, anger, greed, attachment and pride; the three qualities are rajo, sato and tamo",
+      "type": "scripture",
+      "source": "guru-granth-sahib 366.1; Darpan, Ang 30 and 33 (as in the shared notes five-vices and three-gunas)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "key": "sumer",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "899.1": [
+   {
+    "key": "cowrie"
+   },
+   {
+    "key": "palla"
+   }
+  ],
+  "900.1": [
+   {
+    "pa": "ਇਹ ਸ਼ਬਦ ਬੁਝਾਰਤਾਂ ਨਾਲ ਪ੍ਰਭੂ ਦੀ ਤਾਕਤ ਦੱਸਦਾ ਹੈ। ਟੀਕਿਆਂ ਅਨੁਸਾਰ ਅੱਗ ਲੱਕੜ ਦੇ ਅੰਦਰ ਹੁੰਦੀ ਹੈ ਪਰ ਉਸ ਨੂੰ ਸਾੜਦੀ ਨਹੀਂ; ਪਾਣੀ ਧਰਤੀ ਦੇ ਚਾਰੇ ਪਾਸੇ ਹੈ ਪਰ ਉਸ ਨੂੰ ਡੋਬਦਾ ਜਾਂ ਗਾਲਦਾ ਨਹੀਂ; ਅਤੇ ਜਿਸ ਦੇ ਪੈਰ ਉੱਪਰ ਤੇ ਸਿਰ ਹੇਠਾਂ ਹੈ, ਉਹ ਰੁੱਖ ਹੈ।",
+    "en": "This shabad tells of God's might in riddles. By the commentaries, fire lies within wood yet does not burn it; water lies all round the earth yet does not drown or dissolve it; and the one with feet above and head below is a tree.",
+    "facts": [
+     {
+      "fact": "fire is in wood and does not burn it; water surrounds the earth and does not drown it (Darpan, Shabdarth) or dissolve it (Faridkot Teeka); feet up and head down is the tree",
+      "type": "commentary",
+      "source": "Darpan, Ang 900 (the meaning of stanza 1); Shabdarth (SGPC 2009, vol. 3), Ang 900; Faridkot Teeka, Ang 900, on ਈਂਧਨ ਤੇ ਬੈਸੰਤਰੁ and ਊਪਰਿ ਚਰਨ (faridkot.txt lines 107735-107744)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "pa": "ਦਰਪਣ ਅਤੇ ਸ਼ਬਦਾਰਥ ਅਨੁਸਾਰ ਘੜਾ ਬੰਦਾ ਹੈ ਅਤੇ ਸਮੁੰਦਰ ਉਸ ਵਿੱਚ ਵੱਸਦਾ ਪ੍ਰਭੂ। ਮੱਖਣ ਵੀ ਪ੍ਰਭੂ ਹੈ, ਜੋ ਪਹਿਲਾਂ ਹੀ ਸੀ; ਦੁੱਧ ਦੁਨੀਆ ਹੈ, ਜੋ ਪਿੱਛੋਂ ਬਣੀ। ਮੈਲ ਮਾਂ ਦਾ ਲਹੂ ਹੈ, ਜੋ ਬੱਚੇ ਲਈ ਚਿੱਟਾ ਦੁੱਧ ਬਣ ਜਾਂਦਾ ਹੈ। ਜੀਵ ਨੂੰ ਠੱਗਣ ਵਾਲੀ ਮਾਇਆ ਹੈ।",
+    "en": "By the Darpan and the Shabdarth, the pitcher is a person and the ocean is God living within. The butter too is God, who was there first; the milk is the world, which came after. The dirt is the mother's blood, which becomes white milk for her child. The cheat who robs the soul is Maya.",
+    "facts": [
+     {
+      "fact": "the pitcher is the small body (Darpan) or the heart (Shabdarth), the ocean God in it; the butter is God, there first, the milk the world made after; the cheat is Maya",
+      "type": "commentary",
+      "source": "Darpan, Ang 900 (word notes on ਸਿੰਧੁ, ਅਣਹੋਂਦੀ, ਠਗਣਹਾਰ; the meaning of stanzas 1-3); Shabdarth (SGPC 2009, vol. 3 and 1936-41), Ang 900",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the dirt is the mother's blood, made into pure white milk",
+      "type": "commentary",
+      "source": "Darpan, Ang 900 (word notes on ਮੈਲੂ, ਸੂਧੁ; the meaning of stanza 2); Shabdarth, Ang 900",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "pa": "ਫ਼ਰੀਦਕੋਟ ਵਾਲਾ ਟੀਕਾ ਹੋਰ ਅਰਥ ਵੀ ਦਿੰਦਾ ਹੈ। ਘੜੇ ਵਿੱਚ ਸਮੁੰਦਰ: ਘੜੇ ਵਿੱਚੋਂ ਜੰਮਿਆ ਰਿਸ਼ੀ ਅਗਸਤ, ਜੋ ਸਮੁੰਦਰ ਪੀ ਗਿਆ ਸੀ। ਜਾਂ ਇਹ ਮਾਂ ਦੇ ਪੇਟ ਵਿਚਲੇ ਬੱਚੇ ਦੀ ਗੱਲ ਹੈ, ਜਿਸ ਦੇ ਪੈਰ ਉੱਪਰ ਹੁੰਦੇ ਹਨ। ਜਾਂ ਉਸ ਮਨ ਦੀ, ਜਿਸ ਵਿੱਚੋਂ ਪ੍ਰਭੂ ਦੀ ਮਿਹਰ ਨਾਲ ਲਾਲਚ ਦੀ ਅੱਗ ਭੱਜ ਗਈ।",
+    "en": "The Faridkot Teeka gives other readings too. The ocean in the pitcher: the sage Agast, born from a pitcher, who drank up the ocean. Or the shabad is about a child in the womb, whose feet are above. Or about a mind from which, by God's grace, the fire of craving has fled.",
+    "facts": [
+     {
+      "fact": "Agast, the pot-born sage, took the ocean into his body: he drank it",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 900, on ਘਟ ਮਹਿ ਸਿੰਧੁ (faridkot.txt lines 107742-107744); the story also in monier-williams, agasti",
+      "check": "confirmed"
+     },
+     {
+      "fact": "a second reading: the child in the womb, whom fire and water do not harm, feet up and head down",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 900 (faridkot.txt lines 107744-107749, 107760-107782)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "a third reading: by God's grace the fire of craving has fled the mind that burnt like fuel",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 900 (faridkot.txt lines 107785-107808)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "900.2": [
+   {
+    "key": "thagauri"
+   }
+  ]
+ },
+ "dropped": {
+  "883.2": [
+   {
+    "from": 0,
+    "why": "a word the tapped word explains; the meaning already says yogini (ਜੋਗਣ)",
+    "en": "Jogni: a yogini, a woman who practises yoga (jog, union).",
+    "pa": "ਜੋਗਨੀ: ਜੋਗਣ, ਜੋਗ (ਮਿਲਾਪ) ਦੀ ਸਾਧਨਾ ਕਰਨ ਵਾਲੀ ਇਸਤਰੀ।"
+   }
+  ],
+  "890.2": [
+   {
+    "from": 0,
+    "why": "a note on how a word is read; the meaning already says doors (of the mind)",
+    "en": "ਕਪਟ here is kapaat, doors, not deceit.",
+    "pa": "ਕਪਟ ਇੱਥੇ ਕਪਾਟ (ਕਿਵਾੜ, ਦਰਵਾਜ਼ੇ) ਹੈ, ਛਲ ਨਹੀਂ।"
+   }
+  ],
+  "891.1": [
+   {
+    "from": 1,
+    "why": "a note on grammar",
+    "en": "ਜਪਲਾ and ਪਰਲਾ are past forms: has repeated, has crossed.",
+    "pa": "ਜਪਲਾ ਅਤੇ ਪਰਲਾ ਭੂਤਕਾਲ ਦੇ ਰੂਪ ਹਨ: ਜਪਿਆ, (ਪਾਰ) ਪਿਆ।"
+   }
+  ],
+  "891.3": [
+   {
+    "from": 0,
+    "why": "the meaning already names Maya in its first line; the rest is grammar",
+    "en": "The one this shabad speaks of (ਓਹ, feminine) is Maya; the shabad does not name her.",
+    "pa": "ਇਸ ਸ਼ਬਦ ਵਿੱਚ ਜਿਸ ਦੀ ਗੱਲ ਹੈ (ਓਹ, ਇਸਤਰੀ ਲਿੰਗ), ਉਹ ਮਾਇਆ ਹੈ; ਸ਼ਬਦ ਉਸ ਦਾ ਨਾਂ ਨਹੀਂ ਲੈਂਦਾ।"
+   }
+  ],
+  "890.3": [
+   {
+    "from": 0,
+    "why": "a plain name of God, or a term: the tapped word explains it",
+    "en": "Riddhi and siddhi: the occult powers yogis seek; riddhi to obtain whatever is wished for, siddhi to work miracles.",
+    "pa": "ਰਿੱਧੀ ਅਤੇ ਸਿੱਧੀ: ਜੋਗੀਆਂ ਦੀਆਂ ਕਰਾਮਾਤੀ ਤਾਕਤਾਂ; ਰਿੱਧੀ ਮਨ-ਚਾਹੇ ਪਦਾਰਥ ਪਾਉਣ ਦੀ, ਸਿੱਧੀ ਕਰਾਮਾਤ ਵਿਖਾਉਣ ਦੀ।"
+   }
+  ]
+ },
+ "meaning_fixes": [],
+ "new_shared": {},
+ "checked": true,
+ "applied": true
+}

@@ -1,0 +1,305 @@
+{
+ "notes": {
+  "442.2": [
+   {
+    "key": "prahlad",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "445.1": [
+   {
+    "key": "four-ages",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "dharma-feet",
+    "from": [
+     0
+    ]
+   },
+   {
+    "pa": "ਗੋਪੀਆਂ ਬ੍ਰਜ ਦੀਆਂ ਗੁਆਲਣਾਂ ਸਨ, ਜੋ ਕ੍ਰਿਸ਼ਨ ਜੀ (ਕਾਨ੍ਹ) ਨੂੰ ਬਹੁਤ ਪਿਆਰ ਕਰਦੀਆਂ ਸਨ। ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਇੱਥੇ ਇਹਨਾਂ ਦੀ ਹੀ ਗੱਲ ਹੈ; ਦਰਪਣ ਅਨੁਸਾਰ ਇੱਥੇ ਗੋਪੀ ਅਤੇ ਕਾਨ੍ਹ ਦਾ ਮਤਲਬ ਸਾਰੀਆਂ ਔਰਤਾਂ ਅਤੇ ਮਰਦ ਹੈ।",
+    "en": "The gopis were the herdswomen of Braj, who loved Krishna (Kaanh) dearly. The Faridkot Teeka takes them to be meant here; by the Darpan, gopi and Kaanh here mean all women and men.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the gopis are the cowherd women of Vraja, known for their devotion to Krishna",
+      "type": "scripture",
+      "source": "bhagavata-purana m.2.18, 10.29.4",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the line speaks of the gopis and Krishna",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 445, on ਹਰਿ ਗੋਪੀ ਕਾਨ੍ਹੁ ਉਪਾਇ (faridkot.txt line 56565)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "gopi and Kaanh here mean women and men",
+      "type": "commentary",
+      "source": "Darpan, Ang 445, word note on ਗੋਪੀ ਕਾਨੑੁ",
+      "check": "corrected",
+      "was": "the footnote gave only the reading as Krishna and the gopis, though the Darpan reads women and men"
+     }
+    ]
+   }
+  ],
+  "451.1": [
+   {
+    "key": "prahlad",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "namdev-temple",
+    "from": [
+     1
+    ]
+   }
+  ],
+  "451.2": [
+   {
+    "key": "chatrik",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "452.1": [
+   {
+    "key": "five-vices"
+   },
+   {
+    "key": "unstruck-sound"
+   }
+  ],
+  "453.2": [
+   {
+    "key": "chatrik",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "454.2": [
+   {
+    "key": "chatrik",
+    "from": [
+     2
+    ]
+   },
+   {
+    "key": "chakvi",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "deer-bell",
+    "from": [
+     1
+    ]
+   }
+  ],
+  "455.2": [
+   {
+    "key": "heavenly-beings"
+   }
+  ],
+  "459.3": [
+   {
+    "key": "harichandauri",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "elephant-pit",
+    "from": [
+     1
+    ]
+   }
+  ],
+  "460.1": [
+   {
+    "key": "dharam-raj"
+   }
+  ],
+  "461.1": [
+   {
+    "key": "harichandauri",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "461.2": [
+   {
+    "key": "deer-bell",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "bee-lotus",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "chatrik",
+    "from": [
+     1
+    ]
+   }
+  ],
+  "462.1": [
+   {
+    "key": "vaar",
+    "from": [
+     0
+    ]
+   },
+   {
+    "pa": "ਇਸ ਵਾਰ ਦੀਆਂ ਪਉੜੀਆਂ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੀਆਂ ਹਨ। ਬਹੁਤੇ ਸਲੋਕ ਵੀ ਉਹਨਾਂ ਦੇ ਹੀ ਹਨ; ਕੁਝ ਸਲੋਕ ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਦੇ ਹਨ, ਜਿਨ੍ਹਾਂ ਉੱਤੇ 'ਮਹਲਾ ੨' ਲਿਖਿਆ ਹੈ।",
+    "en": "The pauris of this vaar are by Guru Nanak Dev Ji. Most of the saloks are his too; some are by Guru Angad Dev Ji, and are marked Mahla 2.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the vaar was first its twenty-four pauris, by the First Guru; the saloks were joined to it by Guru Arjan Dev Ji",
+      "type": "commentary",
+      "source": "Darpan, Ang 462, note on the title",
+      "check": "confirmed"
+     },
+     {
+      "fact": "of the 59 saloks, 44 are the First Guru's and 15 the Second Guru's, headed Mahla 2",
+      "type": "commentary",
+      "source": "Darpan, Ang 462, introduction to the vaar (ਬਣਤਰ); guru-granth-sahib 463.1, 463.6",
+      "check": "corrected",
+      "was": "the footnote said \"a few\" are by Guru Angad Dev Ji; they are 15 of 59"
+     }
+    ]
+   },
+   {
+    "pa": "ਟੁੰਡਾ ਅਸਰਾਜਾ: ਕਹਿੰਦੇ ਹਨ ਕਿ ਅਸਰਾਜ ਇੱਕ ਰਾਜੇ ਦਾ ਪੁੱਤਰ ਸੀ। ਆਪਣੇ ਹੀ ਟੱਬਰ ਦੇ ਵੈਰ ਕਰਕੇ ਉਸ ਦਾ ਹੱਥ ਵੱਢਿਆ ਗਿਆ (ਟੁੰਡਾ: ਜਿਸ ਦਾ ਹੱਥ ਨਾ ਹੋਵੇ), ਪਰ ਪਿੱਛੋਂ ਉਹ ਰਾਜਾ ਬਣਿਆ। ਢਾਡੀ ਉਸ ਦੀ ਵਾਰ ਗਾਉਂਦੇ ਸਨ; ਇੱਥੇ ਉਸੇ ਵਾਰ ਦੀ ਸੁਰ (ਧੁਨੀ) ਦੀ ਗੱਲ ਹੈ।",
+    "en": "Tunda Asraja: by tradition Asraj was a king's son whose hand was cut off through his own family's enmity (tunda: without a hand), and who later became a king. Bards sang a vaar about him; its tune is the one meant here.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Asraj, a king's son, lost his hand, later became a king, and dhadis sang the vaar whose tune is used here",
+      "type": "tradition",
+      "source": "Darpan, Ang 462, ਸਾਖੀ on ਟੁੰਡੇ ਅਸ ਰਾਜੈ ਕੀ ਧੁਨੀ; Faridkot Teeka, Ang 462, on the same (faridkot.txt lines 58315-58333); Santhya, pothi 6, OCR pothi-6.txt lines 19077-19086",
+      "check": "confirmed"
+     },
+     {
+      "fact": "it came about through his own family: a stepmother's false charge (Darpan, Santhya) or two half-brothers' jealousy over the throne (Faridkot Teeka)",
+      "type": "tradition",
+      "source": "the same three passages",
+      "check": "corrected",
+      "was": "the footnote gave only the stepmother's charge; the Faridkot Teeka tells it of his half-brothers"
+     }
+    ]
+   }
+  ],
+  "463.2": [
+   {
+    "pa": "ਬੂਆੜ ਤਿਲ ਅੰਦਰੋਂ ਸੜੇ ਹੁੰਦੇ ਹਨ, ਉਹਨਾਂ ਵਿੱਚ ਦਾਣੇ ਨਹੀਂ ਪੈਂਦੇ। ਵਾਢੀ ਵੇਲੇ ਇਹ ਖੇਤ ਵਿੱਚ ਹੀ ਛੱਡ ਦਿੱਤੇ ਜਾਂਦੇ ਹਨ। ਫਿਰ ਇਹਨਾਂ ਦਾ ਕੋਈ ਮਾਲਕ ਨਹੀਂ ਰਹਿੰਦਾ, ਅਤੇ ਜਿਹੜਾ ਚਾਹੇ ਲੈ ਜਾਂਦਾ ਹੈ: ਦਰਪਣ ਅਨੁਸਾਰ ਇਹੀ ਇਹਨਾਂ ਦੇ 'ਸੌ ਖਸਮ' ਹਨ। ਕਈ ਇੱਥੇ ਇਹ ਅਰਥ ਕਰਦੇ ਹਨ ਕਿ ਇਹਨਾਂ ਦਾ ਕੋਈ ਖਸਮ ਨਹੀਂ।",
+    "en": "Barren sesame (buaar) is blighted inside and gives no seed. At harvest it is left in the field with no owner, and so anyone who likes carries it away: by the Darpan, these are its 'hundred masters'. Others read here that it has no master at all.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "buaar sesame is rotten inside, with ash in the pods in place of seeds",
+      "type": "commentary",
+      "source": "Darpan, Ang 463; Faridkot Teeka, Ang 280 (a sesame plant empty of grain)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "it is left in the emptied field when the crop is gathered",
+      "type": "commentary",
+      "source": "Santhya, pothi 6, OCR pothi-6.txt lines 19128-19134 (Ang 463)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "an abandoned crop has no one owner and the needy carry it away, so it has many masters",
+      "type": "commentary",
+      "source": "Darpan, Ang 463, note (its example is a blighted gram crop)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "sau naah is also read as 'no master'",
+      "type": "commentary",
+      "source": "Santhya, pothi 6, OCR pothi-6.txt lines 19310-19335 (three readings); the Darpan names this reading and rejects it",
+      "check": "corrected",
+      "was": "the footnote said that naah does not mean 'no', as if all agreed"
+     }
+    ]
+   }
+  ],
+  "463.4": [
+   {
+    "pa": "'ਸੱਚਾ' ਇੱਥੇ ਉਹ ਹੈ ਜੋ ਸੱਚਮੁੱਚ ਹੈ। ਕਈ ਮੱਤਾਂ ਵਾਲੇ ਦੁਨੀਆ ਨੂੰ ਨਿਰਾ ਭੁਲੇਖਾ ਮੰਨਦੇ ਸਨ। ਦਰਪਣ ਅਨੁਸਾਰ ਗੁਰੂ ਜੀ ਇੱਥੇ ਦੱਸਦੇ ਹਨ ਕਿ ਪ੍ਰਭੂ ਦੀ ਬਣਾਈ ਦੁਨੀਆ ਅਸਲੀ ਹੈ, ਭਾਵੇਂ ਉਸ ਵਿਚਲੀ ਹਰ ਵੱਖਰੀ ਚੀਜ਼ ਨਾਸ ਹੋ ਜਾਂਦੀ ਹੈ।",
+    "en": "'True' (sacha) here means what really is. Some schools of thought held the world to be a mere illusion. By the Darpan, the Guru says here that God's creation is real, though each single thing in it passes away.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "sach is from satya, 'real, what truly exists'; several schools hold that the world is really nothing; the salok says the creation is no illusion, though single things perish",
+      "type": "commentary",
+      "source": "Darpan, Ang 463, note after the salok (text lines 55271-55279)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "463.7": [
+   {
+    "key": "dharam-raj",
+    "from": [
+     1
+    ]
+   }
+  ]
+ },
+ "dropped": {
+  "452.1": [
+   {
+    "from": 0,
+    "why": "a term whose word meaning, tapped, is enough (PLAYBOOK §4: the nine treasures)",
+    "en": "The nine treasures (nidhis): by tradition, the nine treasures of Kuber, the god of wealth; that is, all the riches of the world.",
+    "pa": "ਨੌਂ ਨਿਧੀਆਂ: ਪਰੰਪਰਾ ਅਨੁਸਾਰ ਧਨ ਦੇ ਦੇਵਤੇ ਕੁਬੇਰ ਦੇ ਨੌਂ ਖ਼ਜ਼ਾਨੇ, ਭਾਵ ਸੰਸਾਰ ਦੇ ਸਾਰੇ ਪਦਾਰਥ।"
+   },
+   {
+    "from": 1,
+    "why": "the meaning says it (the groom's party, the bride's kin), and the tapped word explains janji and manji",
+    "en": "Janji: one of the groom's wedding party (janj); manji: one of the bride's people, the hosts who serve the party.",
+    "pa": "ਜਾਂਞੀ: ਲਾੜੇ ਨਾਲ ਆਈ ਜੰਞ ਦਾ ਮੈਂਬਰ; ਮਾਂਞੀ: ਲਾੜੀ ਦੇ ਘਰ ਵਾਲਿਆਂ ਵਿੱਚੋਂ, ਜੋ ਜੰਞ ਦੀ ਸੇਵਾ ਕਰਦੇ ਹਨ।"
+   }
+  ],
+  "463.7": [
+   {
+    "from": 0,
+    "why": "the meaning says it: \"those foul with sin (jajmale)\"; the rest is the derivation of a word",
+    "en": "Jajmale (from jazam, leprosy): the leprous; here, those foul with evil deeds.",
+    "pa": "ਜਜਮਾਲੇ (ਜਜ਼ਾਮ, ਕੋਹੜ ਤੋਂ): ਕੋਹੜੇ; ਇੱਥੇ ਮੰਦੇ ਕਰਮਾਂ ਨਾਲ ਗੰਦੇ ਹੋਏ ਜੀਵ।"
+   }
+  ]
+ },
+ "meaning_fixes": [],
+ "new_shared": {},
+ "checked": true,
+ "applied": true
+}

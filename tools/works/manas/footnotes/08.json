@@ -1,0 +1,834 @@
+{
+ "notes": {
+  "ayodhya.91.cau3": [
+   {
+    "key": "dasharatha-indra"
+   }
+  ],
+  "ayodhya.93.cau4": [
+   {
+    "key": "neti-neti"
+   }
+  ],
+  "ayodhya.94.cau2": [
+   {
+    "key": "banyan-jata"
+   }
+  ],
+  "ayodhya.95.cau2": [
+   {
+    "hi": "शिबिने शरणमें आये कबूतरको बचानेके लिये बाजको अपना मांस दिया। दधीचिने अपना शरीर छोड़ दिया, ताकि उनकी हड्डियोंसे इन्द्रका वज्र बने। रन्तिदेवने खुद भूखे-प्यासे रहकर अपना भोजन और पानी दूसरोंको दे दिया।",
+    "en": "Śibi gave his own flesh to a hawk to save a dove that had come to him for shelter. Dadhīci gave up his body so that Indra's thunderbolt could be made from his bones. Rantideva, starving himself, gave away his food and water.",
+    "facts": [
+     {
+      "fact": "Śibi gave a hawk his own flesh in place of a dove that had come for refuge",
+      "type": "scripture",
+      "source": "mahabharata 3.197.1-3.197.27",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Dadhīci gave up his body and the thunderbolt was made from his bones",
+      "type": "scripture",
+      "source": "bhagavata-purana 6.10.11-6.10.15",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Rantideva, after forty-eight days without food or water, gave away his food and then his water",
+      "type": "scripture",
+      "source": "bhagavata-purana 9.21.4-9.21.13",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "hi": "हरिश्चन्द्रने विश्वामित्रको दिया वचन निभानेके लिये राज्य दे दिया, फिर अपनी पत्नी, बेटे और खुदको भी बेच दिया। बलिको उनके गुरुने बता दिया था कि माँगनेवाला बौना स्वयं विष्णु है और सब ले लेगा, फिर भी वे अपनी बातसे नहीं हटे।",
+    "en": "To keep his word to Viśvāmitra, Hariścandra gave up his kingdom, then sold his wife, his son and himself. Bali's guru warned him that the dwarf at his door was Viṣṇu and would take everything, yet he did not go back on his promise.",
+    "facts": [
+     {
+      "fact": "Hariścandra gave Viśvāmitra his kingdom and, to pay the fee still due, sold his wife, son and himself",
+      "type": "scripture",
+      "source": "Mārkaṇḍeya Purāṇa 7-8, https://gutenberg.org/cache/epub/7169/pg7169-images.html",
+      "check": "confirmed"
+     },
+     {
+      "fact": "his guru Śukra warned Bali that the dwarf was Viṣṇu and would take all",
+      "type": "scripture",
+      "source": "bhagavata-purana 8.19.30-8.19.34",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Bali still kept his promise",
+      "type": "scripture",
+      "source": "bhagavata-purana 8.20.11-8.20.14",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.96.cau2": [
+   {
+    "hi": "लक्ष्मणजीने क्या कहा, यह मानस नहीं बताता। वाल्मीकिजीकी रामायणमें वे कहते हैं कि रामको वन भेजना अन्याय है, और अब मैं महाराजको पिता नहीं मानता; मेरे पिता राम ही हैं।",
+    "en": "The Mānas does not tell us what Lakṣmaṇa said. In Vālmīki's Rāmāyaṇa he says that it was wrong to exile Rāma, and that he no longer sees a father in the king; Rāma alone is his father.",
+    "facts": [
+     {
+      "fact": "Lakṣmaṇa's angry words, which Sumantra repeats to the king: the exile had no just cause; he sees no father in the king, Rāma is his father",
+      "type": "scripture",
+      "source": "valmiki-ramayana ayodhya.58.26-58.33",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.96.cau4": [
+   {
+    "key": "manu-boon"
+   }
+  ],
+  "ayodhya.98.cau2": [
+   {
+    "key": "dasharatha-indra"
+   },
+   {
+    "key": "fourteen-worlds"
+   }
+  ],
+  "ayodhya.99.cau2": [
+   {
+    "key": "serpent-gem"
+   }
+  ],
+  "ayodhya.100.cau3": [
+   {
+    "hi": "श्रीरामजीके चरण छूते ही शिला बनी अहल्या फिर स्त्री हो गयी थीं (बालकाण्ड, दोहा २१०)। केवट इसी बातको भोला डर बनाकर कहता है; असलमें वह प्रभुके चरण धोनेका मौका चाहता है।",
+    "en": "Ahalyā, whom a curse had turned to stone, became a woman again at the touch of Śrī Rāma's feet (Bālakāṇḍa, dohā 210). The boatman makes an innocent fear of this; what he really wants is the chance to wash those feet.",
+    "facts": [
+     {
+      "fact": "Gautama's wife, a stone by a curse, was restored by the touch of Śrī Rāma's feet",
+      "type": "scripture",
+      "source": "manas bal.210.do210-bal.211.cha1",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the boatman will not ferry him until he has washed his feet, and his words are wrapped in love",
+      "type": "scripture",
+      "source": "manas ayodhya.100.cau4-100.so100",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.101.cau2": [
+   {
+    "key": "vamana"
+   }
+  ],
+  "ayodhya.101.cau3": [
+   {
+    "hi": "गंगाजी वामन भगवान्‌के चरणसे निकली हैं, इसलिये उन चरणोंके नख देखकर वे हर्षित हुईं। पर वही प्रभु एक साधारण मनुष्यकी तरह केवटसे पार उतारनेको कह रहे हैं, यह सुनकर वे चकरा गयीं।",
+    "en": "Gaṅgā first flowed from the Lord's foot, when he came as Vāmana, and so she was glad to see its nails. But to hear that same Lord ask a boatman to take him across, like any ordinary man, bewildered her.",
+    "facts": [
+     {
+      "fact": "the stream of the Gaṅgā came in where the nail of Vāmana's foot broke the shell of the universe, and washed that foot",
+      "type": "scripture",
+      "source": "bhagavata-purana 5.17.1",
+      "check": "confirmed"
+     },
+     {
+      "fact": "her bewilderment is that the Lord himself entreats a boatman",
+      "type": "commentary",
+      "source": "Gita Press, manas ayodhya.101.cau3",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.101.do101": [
+   {
+    "hi": "भगवान्‌के चरण धोया हुआ जल इतना पवित्र माना जाता है कि उससे पितर भी भवसागरसे तर जाते हैं। इसलिये जो केवट प्रभुको नदी पार करानेवाला था, उसने उनसे पहले अपने पितरोंको संसारके पार करा दिया।",
+    "en": "Water that has washed the Lord's feet is held to be so holy that it frees even one's ancestors from the ocean of worldly existence. So before the boatman took the Lord over the river, he had already sent his forefathers over that ocean.",
+    "facts": [
+     {
+      "fact": "by the merit of drinking the foot-water he first took his forefathers across the ocean of worldly existence",
+      "type": "commentary",
+      "source": "Gita Press, manas ayodhya.101.do101",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.103.cau2": [
+   {
+    "hi": "सीताजीने यह बात निभायी: लंकासे लौटते समय उन्होंने यहाँ उतरकर गंगाजीकी पूजा की (लंकाकाण्ड, दोहा १२१)।",
+    "en": "Sītā kept this promise: on the way home from Laṅkā she stopped here and worshipped Gaṅgā (Laṅkākāṇḍa, dohā 121).",
+    "facts": [
+     {
+      "fact": "on the return the aerial car lands on the bank and Sītā worships the Gaṅgā",
+      "type": "scripture",
+      "source": "manas lanka.121.cau4",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.105.cau2": [
+   {
+    "hi": "वेणीमाधव प्रयागके मुख्य देवता हैं: संगमके पास इसी नामसे भगवान् विष्णुकी पूजा होती है।",
+    "en": "Veṇīmādhava is the chief deity of Prayāga: under this name Lord Viṣṇu is worshipped near the confluence.",
+    "facts": [
+     {
+      "fact": "Veṇīmādhava is a form of Viṣṇu and the presiding deity of Prayāga, his temple near the confluence",
+      "type": "tradition",
+      "source": "https://www.tirthayatra.org/veni-madhav-temple/",
+      "check": "confirmed"
+     },
+     {
+      "fact": "pilgrims there worship Veṇīmādhava's feet",
+      "type": "scripture",
+      "source": "manas bal.44.cau3",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "key": "four-fruits"
+   }
+  ],
+  "ayodhya.105.cau4": [
+   {
+    "key": "akshayavat"
+   }
+  ],
+  "ayodhya.106.cau3": [
+   {
+    "key": "triveni"
+   }
+  ],
+  "ayodhya.110.cau4": [
+   {
+    "hi": "यह तपस्वी कौन था, मानस नहीं बताता। “कबि अलखित गति” का एक अर्थ यह भी किया जाता है कि वह खुद एक कवि था, जो अपनी पहचान छिपाये रखना चाहता था।",
+    "en": "The Mānas does not say who this ascetic was. The words “kabi alakhita gati” are also read another way: that he was himself a poet, who wished to keep his identity hidden.",
+    "facts": [
+     {
+      "fact": "the ascetic is not named",
+      "type": "scripture",
+      "source": "manas ayodhya.110.cau4-111.cau3",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the other reading: he was a poet who did not want to make himself known",
+      "type": "commentary",
+      "source": "Gita Press, manas ayodhya.110.cau4",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.111.cau1": [
+   {
+    "key": "paras"
+   }
+  ],
+  "ayodhya.112.cau3": [
+   {
+    "hi": "पुराना विश्वास है कि शरीरकी बनावट और चिह्नोंसे जाना जा सकता है कि कौन राजा बनेगा; यहाँ इसी विद्याको ज्योतिष कहा है। राहियोंने ऐसे ही चिह्न देखे, फिर भी राजकुमार पैदल चल रहे हैं; इसीसे उन्हें यह विद्या झूठी लगती है।",
+    "en": "It was an old belief that the build of the body and the marks on it show who will be a king; that learning is what is called astrology here. The travellers have seen such marks, and yet the princes go on foot; so it seems false to them.",
+    "facts": [
+     {
+      "fact": "bodily marks are read as the marks of an emperor",
+      "type": "scripture",
+      "source": "manas bal.159.cau2",
+      "check": "confirmed"
+     },
+     {
+      "fact": "lotus marks on the feet foretell a queen's consecration beside her lord, and experts read Sītā's marks",
+      "type": "scripture",
+      "source": "valmiki-ramayana yuddha.48.6-48.13",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the astrology meant is the one that reads the features of the body; they find it false because the princes walk",
+      "type": "commentary",
+      "source": "Gita Press (English), manas ayodhya.112.cau3",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.115.cau3": [
+   {
+    "key": "chakora"
+   }
+  ],
+  "ayodhya.116.cau2": [
+   {
+    "hi": "रातमें शिकारी दीपक लेकर जाते थे। उसकी रोशनी देखकर हिरन मोहित-सा खड़ा रह जाता है, भागता नहीं। गाँवके लोग भी इसी तरह देखते रह गये।",
+    "en": "Hunters used to go out at night with a lamp. A deer that sees the light stands as if spellbound and does not run. The villagers too could only stand and look.",
+    "facts": [
+     {
+      "fact": "in a night hunt shown in an Indian painting, lamplight and a bell entrance the deer and draw them to the hunters",
+      "type": "history",
+      "source": "https://hvrd.art/o/215328",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the deer stand still on seeing the lamp",
+      "type": "commentary",
+      "source": "Gita Press, manas ayodhya.116.cau2",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.117.cau2": [
+   {
+    "hi": "एक ओर यह संकोच कि उत्तर न दें तो गाँवकी स्त्रियोंको दुःख होगा; दूसरी ओर अपने पतिके बारेमें कहनेकी लाज। पुराने रिवाजमें पत्नी पतिका नाम नहीं लेती, इसलिये सीताजी देवरका नाम बताती हैं और पतिको इशारेसे।",
+    "en": "If she does not answer, the village women will be hurt; if she does, she must speak of her husband, and she is shy. By old custom a wife does not say her husband's name, so Sītā names his brother and shows her husband by a sign.",
+    "facts": [
+     {
+      "fact": "the two sides: the women's hurt if she is silent, her own modesty if she tells",
+      "type": "commentary",
+      "source": "Gita Press, manas ayodhya.117.cau2",
+      "check": "confirmed"
+     },
+     {
+      "fact": "in rural India a wife avoids saying her husband's name, out of respect",
+      "type": "tradition",
+      "source": "https://www.wgbh.org/news/2017-09-05/why-some-indian-women-are-saying-their-husbands-names-for-the-first-time",
+      "check": "confirmed"
+     },
+     {
+      "fact": "she names Lakṣmaṇa and shows her husband by signs",
+      "type": "scripture",
+      "source": "manas ayodhya.117.cau3-117.cau4",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.117.do117": [
+   {
+    "hi": "पुराणोंकी मान्यता है कि पृथ्वी शेषनागके सिरपर टिकी है और वे उसे सदा सँभाले रहते हैं। इसलिये आशीर्वादका अर्थ है: जबतक यह पृथ्वी है, तबतक।",
+    "en": "In the Purāṇas the earth rests on the head of the serpent Śeṣa, who always holds it steady. So the blessing means: for as long as the earth itself lasts.",
+    "facts": [
+     {
+      "fact": "the earth rests on one of the thousand heads of Śeṣa (Ananta)",
+      "type": "scripture",
+      "source": "bhagavata-purana 5.25.2",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śeṣa holds the earth steady at Brahmā's command",
+      "type": "scripture",
+      "source": "mahabharata 1.36.19-1.36.22",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.119.cau2": [
+   {
+    "hi": "चन्द्रमाको दक्षके शापसे क्षयका रोग लगा, इसलिये वह घटता रहता है, और उसमें दाग भी है। कल्पवृक्ष सब इच्छाएँ पूरी करता है, पर है पेड़ ही; समुद्र इतना बड़ा है, पर खारा। गाँववाले कहते हैं कि विधाताने सबसे अच्छी चीजोंमें भी कोई कमी डाल दी।",
+    "en": "Dakṣa's curse gave the moon a wasting sickness, so it wanes, and it has a stain as well. The wish-granting tree gives everything, yet is only a tree; the ocean is vast, yet salt. The villagers mean that the Creator has put a flaw even in the best of things.",
+    "facts": [
+     {
+      "fact": "Dakṣa cursed the moon with a wasting disease for loving Rohiṇī above his other wives",
+      "type": "scripture",
+      "source": "bhagavata-purana 6.6.23",
+      "check": "confirmed"
+     },
+     {
+      "fact": "he wanes for half the month and grows for half",
+      "type": "scripture",
+      "source": "mahabharata 9.35.76",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the Creator made the moon waning and stained, the wish-granting tree a tree and the ocean salt",
+      "type": "commentary",
+      "source": "Gita Press, manas ayodhya.119.cau2",
+      "check": "corrected",
+      "was": "said that he puts a flaw in every good thing; the verse names only these three"
+     }
+    ]
+   }
+  ],
+  "ayodhya.120.cau2": [
+   {
+    "key": "fourteen-worlds"
+   }
+  ],
+  "ayodhya.121.cau1": [
+   {
+    "key": "chakravaka"
+   }
+  ],
+  "ayodhya.123.cau1": [
+   {
+    "hi": "जीव और ब्रह्मके बीच माया होती है, इसीसे जीव ब्रह्मको सीधे देख नहीं पाता। यहाँ भी आगे श्रीरामजी हैं, पीछे लक्ष्मणजी और बीचमें सीताजी। मानसमें सीताजी भगवान्‌की वह माया हैं, जो उन्हींके इशारेपर जगत् रचती है।",
+    "en": "Māyā stands between the soul and Brahman, and so the soul does not see Brahman directly. Here too Śrī Rāma is in front, Lakṣmaṇa behind and Sītā between. In the Mānas, Sītā is the Lord's own māyā, who makes the world at a sign from him.",
+    "facts": [
+     {
+      "fact": "Sītā between them is like māyā between Brahman and the soul",
+      "type": "scripture",
+      "source": "manas ayodhya.123.cau1",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Jānakī is the Lord's māyā, who creates, sustains and ends the world at his sign",
+      "type": "scripture",
+      "source": "manas ayodhya.126.cha1",
+      "check": "confirmed"
+     },
+     {
+      "fact": "māyā lies between the soul and the Lord so that he is not seen",
+      "type": "scripture",
+      "source": "manas aranya.39.do39क",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.123.cau2": [
+   {
+    "hi": "वसन्त कामदेवका साथी है और रति उसकी पत्नी। रोहिणी चन्द्रमाकी सबसे प्यारी पत्नी है और बुध चन्द्रमाका बेटा। दूसरी उपमामें सीताजीके पीछे चलते लक्ष्मणजी बेटे-जैसे हैं।",
+    "en": "Spring is the companion of Kāma, and Rati is his wife. Rohiṇī is the moon's dearest wife, and Budha (Mercury) is the moon's son. So in the second likeness Lakṣmaṇa, walking behind Sītā, is like a son.",
+    "facts": [
+     {
+      "fact": "Rohiṇī is the wife the moon loved most",
+      "type": "scripture",
+      "source": "mahabharata 9.35.47-9.35.48",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Budha is the moon's son",
+      "type": "scripture",
+      "source": "bhagavata-purana 9.14.13-9.14.14",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Rati is Kāma's wife; Madhu is the spring",
+      "type": "commentary",
+      "source": "Gita Press, manas ayodhya.123.cau2",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the spring goes with Kāma",
+      "type": "scripture",
+      "source": "manas bal.126.cau1",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.123.cau3": [
+   {
+    "hi": "पूज्यके पैरोंके निशानपर पैर रखना अनादर माना जाता है, इसलिये सीताजी सँभलकर चलती हैं। लक्ष्मणजी दोनोंके निशान बचाते हैं और उन्हें अपनी दाहिनी ओर रखते हैं, जैसे परिक्रमामें पूज्यको दाहिने रखा जाता है।",
+    "en": "To step on the footprints of one we revere is held to be disrespect, and so Sītā walks with care. Lakṣmaṇa avoids the prints of both and keeps them on his right, the side on which what is holy is kept when one walks around it.",
+    "facts": [
+     {
+      "fact": "Sītā fears to set her foot on the Lord's prints; Lakṣmaṇa avoids both, to keep due respect",
+      "type": "commentary",
+      "source": "Gita Press, manas ayodhya.123.cau3",
+      "check": "confirmed"
+     },
+     {
+      "fact": "in pradakṣiṇā the revered one is kept on the auspicious right side",
+      "type": "tradition",
+      "source": "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/circumambulation",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.124.cau3": [
+   {
+    "hi": "वाल्मीकिजी वही ऋषि हैं जिन्होंने संस्कृतमें पहली रामायण रची, इसलिये उन्हें आदिकवि कहते हैं। मानस कहता है कि वे रामनामको उलटा जपकर पवित्र हुए थे (बालकाण्ड, दोहा १९)।",
+    "en": "Vālmīki is the sage who composed the first Rāmāyaṇa, in Sanskrit, and so he is called the first poet. The Mānas says that he became pure by repeating the name of Rāma backwards (Bālakāṇḍa, dohā 19).",
+    "facts": [
+     {
+      "fact": "the first poet Vālmīki became pure by repeating the Name reversed",
+      "type": "scripture",
+      "source": "manas bal.19.cau3",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Vālmīki composed the Rāmāyaṇa",
+      "type": "scripture",
+      "source": "manas bal.14.so14घ",
+      "check": "confirmed"
+     },
+     {
+      "fact": "his Rāmāyaṇa is the first poem (ādikāvya)",
+      "type": "scripture",
+      "source": "valmiki-ramayana yuddha.128.107, uttara.98.18",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.126.so126": [
+   {
+    "key": "neti-neti"
+   }
+  ],
+  "ayodhya.127.cau2": [
+   {
+    "hi": "मुण्डक उपनिषद् भी कहता है कि ब्रह्मको जाननेवाला ब्रह्म ही हो जाता है। वाल्मीकिजी इसमें इतना जोड़ते हैं कि यह जानना अपनी कोशिशसे नहीं, भगवान्‌की कृपासे होता है।",
+    "en": "The Muṇḍaka Upaniṣad too says that one who knows Brahman becomes Brahman. Vālmīki adds that this knowing comes not by one's own effort but by the Lord's grace.",
+    "facts": [
+     {
+      "fact": "he who knows Brahman becomes Brahman itself",
+      "type": "scripture",
+      "source": "mundaka-upanishad 3.2.9",
+      "check": "confirmed"
+     },
+     {
+      "fact": "only by his grace do devotees know him",
+      "type": "scripture",
+      "source": "manas ayodhya.127.cau2",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.128.cau3": [
+   {
+    "key": "chataka"
+   }
+  ],
+  "ayodhya.128.do128": [
+   {
+    "hi": "मान्यता है कि हंस मानसरोवरमें रहते हैं और मोती चुगते हैं। इसी तरह भक्तकी जीभ भगवान्‌के यशमेंसे उनके गुण चुनती रहती है।",
+    "en": "Swans are believed to live on the Mānasa lake and to eat pearls. In the same way the devotee's tongue keeps picking out the Lord's virtues from his fame.",
+    "facts": [
+     {
+      "fact": "swans live on the Mānasa lake",
+      "type": "scripture",
+      "source": "manas ayodhya.63.cau3",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the swan is believed to eat pearls",
+      "type": "tradition",
+      "source": "https://www.peopleforanimalsindia.org/articles/detals/126",
+      "check": "corrected",
+      "was": "the note added that swans leave all else and that the tongue speaks of nothing else; no source says it"
+     }
+    ]
+   }
+  ],
+  "ayodhya.129.cau3": [
+   {
+    "hi": "मन्त्रराज यानी मन्त्रोंका राजा, यहाँ रामनामका मन्त्र। मानसके अनुसार शिवजी भी इसी महामन्त्रको जपते हैं (बालकाण्ड, दोहा १९)।",
+    "en": "The king of mantras is here the mantra of Rāma's name. The Mānas says that Śiva himself repeats this great mantra (Bālakāṇḍa, dohā 19).",
+    "facts": [
+     {
+      "fact": "the king of mantras is the name of Rāma",
+      "type": "commentary",
+      "source": "Gita Press, manas ayodhya.129.cau3",
+      "check": "confirmed"
+     },
+     {
+      "fact": "it is the great mantra that Śiva repeats",
+      "type": "scripture",
+      "source": "manas bal.19.cau2",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.132.cau3": [
+   {
+    "hi": "अत्रिमुनिकी पत्नी अनसूयाजी हैं। वाल्मीकिजीकी रामायणके अनुसार एक बार दस सालतक बारिश नहीं हुई और लोग तड़प उठे; तब उन्होंने अपने तपसे फल-मूल उगाये और गंगाकी धारा वहाँ बहा दी।",
+    "en": "Atri's wife is Anasūyā. Vālmīki's Rāmāyaṇa tells that once no rain fell for ten years and the world was parched; then by the power of her austerities she made roots and fruits grow and a stream of the Gaṅgā flow there.",
+    "facts": [
+     {
+      "fact": "in a ten-year drought Anasūyā by her austerity produced roots and fruits and made the Gaṅgā flow by the hermitage",
+      "type": "scripture",
+      "source": "valmiki-ramayana ayodhya.117.9-117.12",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.138.cau4": [
+   {
+    "hi": "विन्ध्य कभी मेरु पर्वतसे होड़ करके इतना ऊँचा बढ़ने लगा था कि सूर्यका रास्ता रुक जाय; अगस्त्य मुनिने उसे रोका। चित्रकूट विन्ध्यका ही हिस्सा है, इसलिये जो बड़ाई तब जोर लगाकर न मिली, वह अब श्रीरामजीके बसनेसे अपने-आप मिल गयी।",
+    "en": "The Vindhya once rose higher and higher to rival Mount Meru and block the sun's path, until the sage Agastya stopped it. Citrakūṭa is part of the Vindhya, so the glory it could not win by force has come by itself, because Śrī Rāma lives there.",
+    "facts": [
+     {
+      "fact": "Vindhya grew to block the sun, which circled Meru and not him, and Agastya stopped him",
+      "type": "scripture",
+      "source": "mahabharata 3.104.2-3.104.15",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Citrakūṭa is in the Vindhya range",
+      "type": "history",
+      "source": "https://chitrakoot.nic.in/?p=27652",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.139.cau3": [
+   {
+    "hi": "क्षीरसागर (दूधका समुद्र) भगवान् विष्णुका धाम है। मानसमें श्रीरामजी वही भगवान् हैं, इसलिये उनका पहला घर क्षीरसागर कहा गया और दूसरा अयोध्या। शेषजीके हजार मुख हैं, फिर भी वे इस वनकी शोभा पूरी नहीं कह सकते।",
+    "en": "The ocean of milk is the abode of Lord Viṣṇu. In the Mānas Śrī Rāma is that same Lord, so it is named as the home he left before Ayodhyā. Śeṣa is the serpent with a thousand mouths, and even he could not tell it all.",
+    "facts": [
+     {
+      "fact": "the gods say the Lord dwells in the ocean of milk",
+      "type": "scripture",
+      "source": "manas bal.185.cau1",
+      "check": "confirmed"
+     },
+     {
+      "fact": "he promises to take birth as a man in the line of the Sun",
+      "type": "scripture",
+      "source": "manas bal.187.cau1",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śeṣa (Ananta) has a thousand heads",
+      "type": "scripture",
+      "source": "bhagavata-purana 5.25.2",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.139.cau4": [
+   {
+    "hi": "समुद्र-मन्थनमें मन्दराचल डूबने लगा, तब भगवान्‌ने विशाल कछुआ बनकर उसे अपनी पीठपर उठा लिया। तुलसीदासजी अपनेको डबरेका छोटा कछुआ कहते हैं: वह काम उनके बसका नहीं।",
+    "en": "When the ocean was churned, Mount Mandara began to sink, and the Lord became a vast tortoise and held it up on his back. Tulasīdāsa calls himself only a little tortoise from a puddle: such a task is beyond him.",
+    "facts": [
+     {
+      "fact": "the Lord took the form of a vast tortoise and bore up Mandara at the churning",
+      "type": "scripture",
+      "source": "bhagavata-purana 8.7.8-8.7.9",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.140.cau1": [
+   {
+    "key": "chakora"
+   }
+  ],
+  "ayodhya.140.cau2": [
+   {
+    "key": "chakravaka"
+   }
+  ],
+  "ayodhya.141.do141": [
+   {
+    "hi": "शची इन्द्रकी पत्नी हैं और जयन्त उनका बेटा। यानी पत्तोंकी कुटियामें भी श्रीरामजी, सीताजी और लक्ष्मणजी ऐसे सुखसे रहते हैं, जैसे स्वर्गमें राजाका परिवार।",
+    "en": "Śacī is Indra's queen and Jayanta their son. Even in a hut of leaves, the three live as happily as the royal family of heaven.",
+    "facts": [
+     {
+      "fact": "Śacī is Indra's wife and Jayanta is his son",
+      "type": "scripture",
+      "source": "valmiki-ramayana uttara.28.7-28.11",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.142.cau1": [
+   {
+    "hi": "विवेकहीन आदमी शरीरको ही “मैं” मानता है, इसलिये दिन-रात उसीकी देखभालमें लगा रहता है। उपमा सिर्फ इस लगनकी है: लक्ष्मणजी वैसी ही लगनसे सेवा करते हैं, पर अपनी नहीं, सीताजी और श्रीरघुवीरकी।",
+    "en": "A man without discernment takes the body to be himself, and so he cares for it day and night. Only that constant care is meant here: Lakṣmaṇa serves with the same care, though not himself but Sītā and Śrī Rāma.",
+    "facts": [
+     {
+      "fact": "the undiscerning man identifies himself with his body and tends it",
+      "type": "commentary",
+      "source": "Gita Press (English), manas ayodhya.142.cau1",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.143.cau4": [
+   {
+    "key": "serpent-gem"
+   }
+  ],
+  "ayodhya.146.do146": [
+   {
+    "hi": "पुराणोंके अनुसार यमदूत पापी जीवको एक अलग शरीरमें डालते हैं, जो नरककी यातना भोगनेके लिये ही मिलता है; उसे यातना-शरीर कहते हैं। सुमन्त्रजीको लगता है कि उन्हें जीते-जी वही शरीर मिल गया है।",
+    "en": "The Purāṇas say that Yama's messengers put a sinner's soul into a separate body, given only to suffer the torments of hell. Sumantra feels that he has been given that body while still alive.",
+    "facts": [
+     {
+      "fact": "Yama's messengers shut the sinful soul in a body made for torment (yātanā-deha)",
+      "type": "scripture",
+      "source": "bhagavata-purana 3.30.20",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the yātanā-śarīra of this verse is the body given to sinful souls to suffer hell; Sumantra means his present body",
+      "type": "commentary",
+      "source": "Gita Press, manas ayodhya.146.do146",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.148.cau2": [
+   {
+    "hi": "पुराणोंमें चन्द्रमाको अमृतमय कहा गया है, जो सब प्राणियोंका पोषण करता है। अमृतके बिना चन्द्रमा फीका और बिना चमकका हो जाय; राजा भी वैसे ही दिखते हैं।",
+    "en": "The Purāṇas speak of the moon as full of nectar, nourishing every living thing. Without it the moon would be pale and without lustre, and so the king looks now.",
+    "facts": [
+     {
+      "fact": "the moon is full of nectar and nourishes all living beings",
+      "type": "scripture",
+      "source": "bhagavata-purana 5.22.10",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the king is pale and lustreless, as the moon without nectar",
+      "type": "commentary",
+      "source": "Gita Press (English), manas ayodhya.148.cau2",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.148.cau3": [
+   {
+    "hi": "राजा ययाति अपने पुण्यसे स्वर्ग पहुँचे थे। वहाँ उन्हें घमंड हुआ और उन्होंने दूसरोंको अपनेसे छोटा समझा, तो उनका पुण्य खत्म हो गया और वे नीचे गिरे। दशरथजी भी इतने ऊँचे सुखसे एकदम धरतीपर आ गिरे हैं।",
+    "en": "King Yayāti had reached heaven by his merit. There he grew proud and looked down on others, so his merit was used up and he fell. Daśaratha too has dropped all at once from great happiness to the bare ground.",
+    "facts": [
+     {
+      "fact": "Yayāti in heaven held others in contempt, his merit was spent and he had to fall",
+      "type": "scripture",
+      "source": "mahabharata 1.88.2-1.88.4",
+      "check": "confirmed"
+     },
+     {
+      "fact": "he fell from his throne in heaven, burning with grief",
+      "type": "scripture",
+      "source": "mahabharata 5.120.14-5.121.4",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.148.cau4": [
+   {
+    "hi": "सम्पाति जटायुके बड़े भाई हैं। जवानीमें वे सूर्यके बहुत पास उड़ गये, उनके पंख जल गये और वे धरतीपर आ गिरे (किष्किन्धाकाण्ड, दोहा २८)।",
+    "en": "Sampāti is the elder brother of the vulture Jaṭāyu. In his youth he flew too close to the sun; his wings were burnt and he fell to the earth (Kiṣkindhākāṇḍa, dohā 28).",
+    "facts": [
+     {
+      "fact": "Sampāti tells how he flew near the sun, his wings burnt, and he fell; his younger brother turned back",
+      "type": "scripture",
+      "source": "manas kishkindha.28.cau1-28.cau2",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.151.cau1": [
+   {
+    "key": "banyan-jata"
+   }
+  ],
+  "ayodhya.153.cau3": [
+   {
+    "key": "manja-froth"
+   }
+  ],
+  "ayodhya.154.cau1": [
+   {
+    "key": "serpent-gem"
+   }
+  ],
+  "ayodhya.155.cau2": [
+   {
+    "hi": "जवानीमें दशरथजीने अँधेरेमें घड़ा भरनेकी आवाज सुनी और हाथी समझकर बाण चला दिया। वह अन्धे माता-पिताका इकलौता बेटा था, जिसे परम्परामें श्रवणकुमार कहते हैं। उसके पिताने शाप दिया कि तुम भी पुत्रके वियोगमें ही मरोगे।",
+    "en": "As a young man Daśaratha heard a pot being filled in the dark, took it for an elephant and shot an arrow. It killed the only son of a blind couple, known in tradition as Śravaṇa Kumāra. The father cursed him: you too will die of grief for your son.",
+    "facts": [
+     {
+      "fact": "he shot at the sound of a pot being filled, thinking it an elephant, and struck a hermit's son",
+      "type": "scripture",
+      "source": "valmiki-ramayana ayodhya.63.20-63.25",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the youth's father, whose only son he was, cursed him to die of grief for his own son",
+      "type": "scripture",
+      "source": "valmiki-ramayana ayodhya.64.52-64.54",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the parents were blind",
+      "type": "scripture",
+      "source": "valmiki-ramayana ayodhya.64.4, 64.18",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the blind ascetic is the father of Śravaṇa Kumāra",
+      "type": "tradition",
+      "source": "Gita Press (Hindi), manas ayodhya.155.cau2",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.155.cau3": [
+   {
+    "key": "manu-boon"
+   }
+  ],
+  "ayodhya.155.cau4": [
+   {
+    "key": "chataka"
+   }
+  ],
+  "ayodhya.157.cau1": [
+   {
+    "hi": "पिताका दाह-संस्कार बेटा करता है, और उस समय कोई बेटा अयोध्यामें नहीं था: श्रीरामजी और लक्ष्मणजी वनमें थे, भरतजी और शत्रुघ्नजी दूर अपने ननिहालमें। इसलिये उनके आनेतक शरीरको तेलमें रखकर बचाया गया।",
+    "en": "A father's last rites are done by his son, and no son was then in Ayodhyā: Śrī Rāma and Lakṣmaṇa were in the forest, Bharata and Śatrughna far away with their mother's family. So the body was kept from decay in oil until they came.",
+    "facts": [
+     {
+      "fact": "the ministers would not cremate the king without a son and kept his body in a trough of oil",
+      "type": "scripture",
+      "source": "valmiki-ramayana ayodhya.66.14-66.15",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Bharata and Śatrughna were at Bharata's uncle's home",
+      "type": "scripture",
+      "source": "valmiki-ramayana ayodhya.68.2",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.159.cau1": [
+   {
+    "hi": "कमल सूरजकी रोशनीमें खिलता है और चाँदनीमें मुरझाकर बंद हो जाता है। इसलिये कैकेयीको सूर्यकुलरूपी कमलके लिये चाँदनी कहा: जो चाँदनी औरोंको भाती है, वही इस कुलको मुरझा देनेवाली हुई।",
+    "en": "The lotus opens in the light of the sun and closes, withered, under the moon. So Kaikeyī is called moonlight to the lotus of the Sun's line: lovely as moonlight is to others, it is this family's blight.",
+    "facts": [
+     {
+      "fact": "the moon is the enemy of the lotus and withers it",
+      "type": "scripture",
+      "source": "manas bal.238.cau1",
+      "check": "confirmed"
+     },
+     {
+      "fact": "lotuses rejoice when the night ends",
+      "type": "scripture",
+      "source": "manas bal.239.cau1",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ]
+ },
+ "dropped": {},
+ "meaning_fixes": [],
+ "new_shared": {},
+ "checked": true,
+ "applied": true
+}

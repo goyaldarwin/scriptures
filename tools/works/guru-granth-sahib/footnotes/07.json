@@ -1,0 +1,988 @@
+{
+ "notes": {
+  "134.2": [
+   {
+    "pa": "ਹਾੜ: ਅੱਧ ਜੂਨ ਤੋਂ ਅੱਧ ਜੁਲਾਈ ਤੱਕ ਦਾ ਮਹੀਨਾ, ਜਦੋਂ ਧੁੱਪ ਨਾਲ ਧਰਤੀ ਤਪਦੀ ਹੈ।",
+    "en": "Asarh: the month from mid-June to mid-July, when the earth burns with heat.",
+    "facts": [
+     {
+      "fact": "Asarh is mid-June to mid-July",
+      "type": "history",
+      "source": "https://en.wikipedia.org/wiki/Punjabi_calendar; platts, āsāṛh (June-July)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Asarh is a burning hot month",
+      "type": "commentary",
+      "source": "Darpan, Ang 134 (ਤਪਦਾ ਹਾੜ)",
+      "check": "corrected",
+      "was": "the note also explained the line, which the meaning already does; brought to the form of the notes at 133.2-134.1"
+     }
+    ]
+   }
+  ],
+  "134.3": [
+   {
+    "pa": "ਸਾਵਣ: ਅੱਧ ਜੁਲਾਈ ਤੋਂ ਅੱਧ ਅਗਸਤ ਤੱਕ ਦਾ ਮਹੀਨਾ, ਜਦੋਂ ਮੀਂਹ ਪੈਂਦੇ ਹਨ ਅਤੇ ਰੁੱਖ-ਬੂਟੇ ਹਰੇ ਹੋ ਜਾਂਦੇ ਹਨ।",
+    "en": "Sawan: the month from mid-July to mid-August, when the rains come and the plants turn green.",
+    "facts": [
+     {
+      "fact": "Sawan is mid-July to mid-August",
+      "type": "history",
+      "source": "https://en.wikipedia.org/wiki/Punjabi_calendar; platts, sāwan (July-August)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "in Sawan the rain turns the plants green",
+      "type": "commentary",
+      "source": "Darpan, Ang 134",
+      "check": "corrected",
+      "was": "the note also explained the line, which the meaning already does; brought to the form of the notes at 133.2-134.1"
+     }
+    ]
+   }
+  ],
+  "134.4": [
+   {
+    "pa": "ਭਾਦੋਂ: ਅੱਧ ਅਗਸਤ ਤੋਂ ਅੱਧ ਸਤੰਬਰ ਤੱਕ ਦਾ ਮਹੀਨਾ, ਜਦੋਂ ਤਿੱਖੀ ਧੁੱਪ ਅਤੇ ਹੁੰਮਸ ਵਿੱਚ ਬੰਦਾ ਘਬਰਾ ਜਾਂਦਾ ਹੈ।",
+    "en": "Bhadon: the month from mid-August to mid-September, when the sharp sun and close, damp air leave people uneasy.",
+    "facts": [
+     {
+      "fact": "Bhadon is mid-August to mid-September",
+      "type": "history",
+      "source": "https://en.wikipedia.org/wiki/Punjabi_calendar; platts, bhādoṅ (mid-August to mid-September)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "in Bhadon the fierce sun and the sultry stillness distress people",
+      "type": "commentary",
+      "source": "Darpan, Ang 134 (ਭਾਦਰੋਂ ਦੇ ਤ੍ਰਾਟਕੇ ਤੇ ਘੁੰਮੇ)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "pa": "ਪ੍ਰੇਤ: ਮਰਿਆ ਹੋਇਆ ਬੰਦਾ। ਜਾਨ ਨਿਕਲਦਿਆਂ ਹੀ ਲੋਕ ਸਰੀਰ ਨੂੰ ਪ੍ਰੇਤ ਆਖਦੇ ਹਨ, ਉਸ ਨੂੰ ਅਸ਼ੁੱਧ ਮੰਨਦੇ ਹਨ ਅਤੇ ਛੇਤੀ ਘਰੋਂ ਬਾਹਰ ਲੈ ਜਾਂਦੇ ਹਨ।",
+    "en": "Pret: one who has died. As soon as life leaves it, people call the body a pret, hold it unclean and carry it out of the house quickly.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the dead body is called pret, held unclean and taken out quickly",
+      "type": "commentary",
+      "source": "Darpan, Ang 134 (ਪ੍ਰੇਤ—ਗੁਜ਼ਰ ਚੁਕਿਆ, ਅਪਵਿਤ੍ਰ)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "134.5": [
+   {
+    "pa": "ਅੱਸੂ: ਅੱਧ ਸਤੰਬਰ ਤੋਂ ਅੱਧ ਅਕਤੂਬਰ ਤੱਕ ਦਾ ਮਹੀਨਾ, ਜਦੋਂ ਗਰਮੀ ਘਟਦੀ ਹੈ ਅਤੇ ਰੁੱਤ ਮਿੱਠੀ ਹੋ ਜਾਂਦੀ ਹੈ।",
+    "en": "Assu: the month from mid-September to mid-October, when the heat eases and the weather turns mild.",
+    "facts": [
+     {
+      "fact": "Assu is mid-September to mid-October",
+      "type": "history",
+      "source": "https://en.wikipedia.org/wiki/Punjabi_calendar; the table there: Assu",
+      "check": "confirmed"
+     },
+     {
+      "fact": "after Bhadon's heat Assu is a mild, pleasant season",
+      "type": "commentary",
+      "source": "Darpan, Ang 135 (ਅੱਸੂ ਦੀ ਮਿੱਠੀ ਮਿੱਠੀ ਰੁੱਤ)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "135.1": [
+   {
+    "pa": "ਕੱਤਕ: ਅੱਧ ਅਕਤੂਬਰ ਤੋਂ ਅੱਧ ਨਵੰਬਰ ਤੱਕ ਦਾ ਮਹੀਨਾ, ਜਦੋਂ ਠੰਢ ਸ਼ੁਰੂ ਹੁੰਦੀ ਹੈ ਅਤੇ ਰੁੱਤ ਸੁਹਾਵਣੀ ਹੁੰਦੀ ਹੈ।",
+    "en": "Katak: the month from mid-October to mid-November, when the cool weather begins and the season is lovely.",
+    "facts": [
+     {
+      "fact": "Katak is mid-October to mid-November",
+      "type": "history",
+      "source": "https://en.wikipedia.org/wiki/Punjabi_calendar; monier-williams, kArttika (October-November)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Katak is a cool and lovely season",
+      "type": "commentary",
+      "source": "Darpan, Ang 135 (ਕੱਤਕ ਦੀ ਠੰਡੀ ਬਹਾਰ; ਸੁਹਾਵਣੀ ਰੁੱਤ)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "135.2": [
+   {
+    "pa": "ਮੱਘਰ: ਅੱਧ ਨਵੰਬਰ ਤੋਂ ਅੱਧ ਦਸੰਬਰ ਤੱਕ ਦਾ ਮਹੀਨਾ, ਜਦੋਂ ਮਿੱਠੀ ਮਿੱਠੀ ਠੰਢ ਹੁੰਦੀ ਹੈ।",
+    "en": "Maghar: the month from mid-November to mid-December, when the cold is still mild.",
+    "facts": [
+     {
+      "fact": "Maghar is mid-November to mid-December",
+      "type": "history",
+      "source": "https://en.wikipedia.org/wiki/Punjabi_calendar; monier-williams, mArgaSIrza (November-December)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Maghar is a month of mild cold",
+      "type": "commentary",
+      "source": "Darpan, Ang 135 (ਮੱਘਰ ਦੇ ਠੰਢੇ-ਮਿੱਠੇ ਮਹੀਨੇ ਵਿਚ)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "135.3": [
+   {
+    "pa": "ਪੋਹ: ਅੱਧ ਦਸੰਬਰ ਤੋਂ ਅੱਧ ਜਨਵਰੀ ਤੱਕ ਦਾ ਮਹੀਨਾ, ਜਦੋਂ ਬਹੁਤ ਠੰਢ ਹੁੰਦੀ ਹੈ ਅਤੇ ਕੱਕਰ ਪੈਂਦਾ ਹੈ।",
+    "en": "Poh: the month from mid-December to mid-January, when it is bitterly cold and there is frost.",
+    "facts": [
+     {
+      "fact": "Poh is mid-December to mid-January",
+      "type": "history",
+      "source": "https://en.wikipedia.org/wiki/Punjabi_calendar; platts, pūs (Dec.-Jan.)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Poh is the month of extreme cold and frost",
+      "type": "commentary",
+      "source": "Santhya, pothi 2, Barah Maha (ਅਤਿ ਠੰਢ ਦਾ ਮਹੀਨਾ ਪੋਹ); Darpan, Ang 135 (ਕੱਕਰ)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "pa": "ਸੋੁਹੰਦਾ ਵਿੱਚ ਸ ਨੂੰ ਦੋ ਮਾਤਰਾ (ੋ ਅਤੇ ੁ) ਲੱਗੀਆਂ ਹਨ; ਇਸ ਨੂੰ ਸੁਹੰਦਾ ਪੜ੍ਹਨਾ ਹੈ।",
+    "en": "In ਸੋੁਹੰਦਾ the letter ਸ carries two vowel signs (ੋ and ੁ); it is read suhanda.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the word is sohanda, read suhanda; both vowel signs are written",
+      "type": "commentary",
+      "source": "Darpan, Ang 135 (ਸੋੁਹੰਦਾ)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "135.4": [
+   {
+    "pa": "ਮਾਘ: ਅੱਧ ਜਨਵਰੀ ਤੋਂ ਅੱਧ ਫ਼ਰਵਰੀ ਤੱਕ ਦਾ ਮਹੀਨਾ। ਇਸ ਦੇ ਪਹਿਲੇ ਦਿਨ, ਮਾਘੀ ਨੂੰ, ਹਿੰਦੂ ਪ੍ਰਯਾਗ (ਇਲਾਹਾਬਾਦ) ਵਰਗੇ ਤੀਰਥਾਂ ਉੱਤੇ ਨ੍ਹਾਉਂਦੇ ਹਨ ਅਤੇ ਇਸ ਨੂੰ ਬਹੁਤ ਪੁੰਨ ਦਾ ਕੰਮ ਮੰਨਦੇ ਹਨ।",
+    "en": "Magh: the month from mid-January to mid-February. On its first day, Maghi, Hindus bathe at tiraths such as Prayag (Allahabad), and the bath is held to bring great merit.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Magh is mid-January to mid-February",
+      "type": "history",
+      "source": "https://en.wikipedia.org/wiki/Punjabi_calendar; platts, māgh (Jan.-Feb.)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "bathing at Prayag on Maghi, the first of Magh, is held to bring great merit",
+      "type": "commentary",
+      "source": "Darpan, Ang 135-136",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Prayag is Allahabad",
+      "type": "language",
+      "source": "monier-williams, prayAga",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "136.1": [
+   {
+    "pa": "ਫੱਗਣ: ਅੱਧ ਫ਼ਰਵਰੀ ਤੋਂ ਅੱਧ ਮਾਰਚ ਤੱਕ ਦਾ ਮਹੀਨਾ, ਜਦੋਂ ਸਿਆਲ ਮੁੱਕਦਾ ਹੈ ਅਤੇ ਲੋਕ ਰੰਗਾਂ ਨਾਲ ਹੋਲੀ ਦੀ ਖ਼ੁਸ਼ੀ ਮਨਾਉਂਦੇ ਹਨ।",
+    "en": "Phagun: the month from mid-February to mid-March, when winter ends and people celebrate Holi with colours and merrymaking.",
+    "facts": [
+     {
+      "fact": "Phagun is mid-February to mid-March",
+      "type": "history",
+      "source": "https://en.wikipedia.org/wiki/Punjabi_calendar; monier-williams, phAlguna (February-March)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "in Phagun, after the hard cold, people celebrate Holi with colours and merrymaking",
+      "type": "commentary",
+      "source": "Darpan, Ang 136 (ਹੋਲੀਆਂ ਦੇ ਰੰਗ-ਤਮਾਸ਼ਿਆਂ)",
+      "check": "corrected",
+      "was": "'colours and songs': the Darpan says colours and shows; the line on the joy of meeting the Lord repeated the meaning"
+     }
+    ]
+   }
+  ],
+  "136.3": [
+   {
+    "pa": "ਦਿਨ ਰੈਣਿ (ਦਿਨ ਅਤੇ ਰਾਤ): ਚਾਰ ਪਉੜੀਆਂ ਦੀ ਇਸ ਬਾਣੀ ਦਾ ਨਾਂ, ਜੋ ਇਸ ਦੀਆਂ ਤੁਕਾਂ ਵਿੱਚ ਆਏ ਇਹਨਾਂ ਹੀ ਸ਼ਬਦਾਂ ਤੋਂ ਹੈ।",
+    "en": "Din Raini (day and night): the title of this bani of four stanzas, taken from the words 'days and nights' in its lines.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Din Raini is a bani of four stanzas between the Barah Maha and the Vaar; the words come in its lines",
+      "type": "scripture",
+      "source": "guru-granth-sahib 136-137 (the heading, the count ॥੪॥੧॥, ਦਿਨ ਸਭ ਰੈਣ)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "key": "peke-sahure"
+   }
+  ],
+  "137.1": [
+   {
+    "key": "vaar"
+   },
+   {
+    "pa": "ਕਿਹਾ ਜਾਂਦਾ ਹੈ ਕਿ ਮਲਕ ਮੁਰੀਦ ਅਤੇ ਚੰਦ੍ਰਹੜਾ ਸੋਹੀਆ ਅਕਬਰ ਦੇ ਦਰਬਾਰ ਦੇ ਦੋ ਸਰਦਾਰ ਸਨ, ਜੋ ਆਪਸ ਵਿੱਚ ਲੜ ਕੇ ਮਾਰੇ ਗਏ। ਲੋਕ ਉਹਨਾਂ ਦੀ ਲੜਾਈ ਦੀ ਵਾਰ ਗਾਉਂਦੇ ਸਨ; ਗੁਰੂ ਜੀ ਦੀ ਇਹ ਵਾਰ ਉਸੇ ਸੁਰ (ਧੁਨੀ) ਉੱਤੇ ਗਾਉਣੀ ਹੈ।",
+    "en": "By tradition Malak Murid and Chandrahara Sohia were two chiefs of Akbar's court who died fighting each other. A vaar was sung of their battle, and the Guru's vaar is to be sung to its tune (dhuni).",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Murid Khan (a Malak) and Chandrahara (a Sohi), chiefs of Akbar's court, fought and were both killed; bards made a vaar of the battle",
+      "type": "tradition",
+      "source": "Darpan, Ang 137; Santhya, pothi 2, Vaar Majh; https://www.thesikhencyclopedia.com/var-majh-ki",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the heading tells that the Vaar of Majh is sung to that tune",
+      "type": "commentary",
+      "source": "Darpan, Ang 137",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "137.2": [
+   {
+    "pa": "ਪੱਤਲ: ਪੱਤਿਆਂ ਦੀ ਥਾਲੀ। ਹਿੰਦੂ ਰੀਤ ਵਿੱਚ ਮਰੇ ਹੋਏ ਦੇ ਸਰਾਧ ਵੇਲੇ ਪੱਤਲਾਂ ਉੱਤੇ ਰੋਟੀ ਰੱਖ ਕੇ ਕਾਂਵਾਂ ਨੂੰ ਸੱਦਦੇ ਹਨ; ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਇਹ ਮਰੇ ਹੋਏ ਨੂੰ ਪਹੁੰਚ ਜਾਂਦੀ ਹੈ।",
+    "en": "The leaf-plate (pattal): in the Hindu rites for the dead (shradh), food is set out on plates of leaves and crows are called to eat it, in the belief that it reaches the one who died.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "after a death food is set on leaf-plates and crows are called, and it does not reach the dead",
+      "type": "commentary",
+      "source": "Darpan, Ang 138 (ਪੱਤਲਾਂ ਉਤੇ ਕਾਂਵਾਂ ਨੂੰ ਹੀ ਸੱਦੀਦਾ ਹੈ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "in shradh crows are fed too, in the belief that the food reaches the dead",
+      "type": "commentary",
+      "source": "Darpan on Kabir's shabad, Ang 332 (ਸਰਾਧ)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "138.5": [
+   {
+    "key": "thagauri"
+   }
+  ],
+  "139.1": [
+   {
+    "pa": "ਅੱਖਾਂ ਤੋਂ ਬਿਨਾਂ ਵੇਖਣ ਵਰਗੀਆਂ ਗੱਲਾਂ ਦਾ ਮਤਲਬ ਹੈ ਅੱਖਾਂ, ਕੰਨਾਂ, ਹੱਥਾਂ-ਪੈਰਾਂ ਨੂੰ ਮਾੜੇ ਪਾਸੇ ਜਾਣ ਤੋਂ ਰੋਕਣਾ, ਤਾਂ ਜੋ ਬੰਦਾ ਦੁਨੀਆ ਵਿੱਚ ਰਹਿੰਦਿਆਂ ਵੀ ਇਸ ਦੇ ਲਾਲਚ ਵੱਲੋਂ ਮਰਿਆ ਰਹੇ।",
+    "en": "To see without eyes and the rest is to keep the senses from being pulled towards wrong, so that one lives in the world but is dead to its pull.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "seeing without eyes: the senses kept back from vice, so that one lives dead to the world",
+      "type": "commentary",
+      "source": "Darpan, Ang 139",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "139.4": [
+   {
+    "key": "sumer",
+    "from": [
+     0
+    ]
+   },
+   {
+    "pa": "ਵੇਦਾਂ ਦੇ ਰੰਗ: ਪੁਰਾਣੀ ਰਵਾਇਤ ਵਿੱਚ ਚਾਰਾਂ ਵੇਦਾਂ ਦਾ ਆਪਣਾ-ਆਪਣਾ ਰੰਗ ਮੰਨਿਆ ਗਿਆ ਹੈ, ਪਰ ਕਿਸ ਦਾ ਕਿਹੜਾ, ਇਸ ਬਾਰੇ ਸਭ ਦੀ ਇੱਕ ਰਾਏ ਨਹੀਂ।",
+    "en": "The Vedas' colours: in old tradition each of the four Vedas has a colour of its own, though not all agree on which is which.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "each of the four Vedas is given a colour; the lists differ",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 139 (Sama white, Rig red, Yajur yellow, Atharva black); Shabdarth, Ang 139, the note, from the Gayatri Tantra and the Charanavyuha (Rig yellow, Yajur red, Atharva dark)",
+      "check": "corrected",
+      "was": "gave the Faridkot Teeka's list as the tradition's; the Shabdarth's sources give Rig yellow and Yajur red"
+     }
+    ]
+   }
+  ],
+  "140.2": [
+   {
+    "key": "three-gunas"
+   }
+  ],
+  "140.3": [
+   {
+    "pa": "ਇਸਲਾਮੀ ਸ਼ਰ੍ਹਾ ਵਿੱਚ ਲਹੂ ਲੱਗਾ ਕੱਪੜਾ ਅਸ਼ੁੱਧ (ਪਲੀਤ) ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ, ਉਸ ਨਾਲ ਨਮਾਜ਼ ਨਹੀਂ ਪੜ੍ਹਦੇ। ਬੰਦਿਆਂ ਦਾ ਲਹੂ ਪੀਣਾ, ਦਰਪਣ ਅਨੁਸਾਰ, ਧੱਕੇ ਨਾਲ ਖੋਹੀ ਹਰਾਮ ਦੀ ਕਮਾਈ ਖਾਣਾ ਹੈ।",
+    "en": "Islamic law holds clothes stained with blood unclean (paleet), not fit for prayer (namaz). Drinking men's blood, by the Darpan, is living on what is taken from others by force.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "blood on the garment makes it paleet, and namaz cannot be said in it",
+      "type": "commentary",
+      "source": "Darpan, Ang 140",
+      "check": "confirmed"
+     },
+     {
+      "fact": "blood is najis and clothing must be clean of it for prayer",
+      "type": "history",
+      "source": "https://muftiwp.gov.my/en/artikel/al-kafi-li-al-fatawi/2496-al-kafi-722-a-small-amount-of-blood-will-invalidate-prayer",
+      "check": "confirmed"
+     },
+     {
+      "fact": "drinking men's blood is eating unlawful earnings taken by force",
+      "type": "commentary",
+      "source": "Darpan, Ang 140 (ਧੱਕਾ ਕਰ ਕੇ ਹਰਾਮ ਦੀ ਕਮਾਈ); the Faridkot Teeka: taking bribes",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "140.5": [
+   {
+    "pa": "ਘੜੀ 24 ਮਿੰਟ ਦੀ ਹੁੰਦੀ ਹੈ ਅਤੇ ਮੁਹੂਰਤ ਦੋ ਘੜੀਆਂ ਦਾ। ਲੋਕ ਕੰਮ ਸ਼ੁਰੂ ਕਰਨ ਲਈ ਚੰਗਾ ਦਿਨ ਅਤੇ ਵੇਲਾ ਕਢਵਾਉਂਦੇ ਸਨ; ਉਸ ਨੂੰ ਵੀ ਮੁਹੂਰਤ ਆਖਦੇ ਹਨ।",
+    "en": "A ghari is 24 minutes and a muhurat two gharis. People had the lucky day and hour worked out before they began a task; that is called a muhurat too.",
+    "facts": [
+     {
+      "fact": "a ghari is 24 minutes",
+      "type": "commentary",
+      "source": "Darpan on Asa di Vaar, Ang 465 (ਘੜੀਆ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "a muhurat is 48 minutes, two gharis",
+      "type": "language",
+      "source": "monier-williams, muhUrta; Darpan, Ang 43 (ਮੁਹਤ—ਦੋ ਘੜੀਆਂ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "lucky times (muhurat) were worked out; the verse speaks of that belief",
+      "type": "commentary",
+      "source": "Darpan, Ang 140 (ਥਿੱਤ ਮੁਹੂਰਤ ਦੇ ਭਰਮ) and Ang 152 (ਸਾਹਾ—ਵਿਆਹ ਵਾਸਤੇ ਸੋਧਿਆ ਹੋਇਆ ਮੁਹੂਰਤ)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "140.6": [
+   {
+    "pa": "ਕਾਬਾ: ਮੱਕੇ ਦੀ ਉਹ ਪਵਿੱਤਰ ਥਾਂ ਜਿਸ ਵੱਲ ਮੂੰਹ ਕਰ ਕੇ ਮੁਸਲਮਾਨ ਨਮਾਜ਼ ਪੜ੍ਹਦੇ ਹਨ। ਪੀਰ: ਰੂਹਾਨੀ ਰਾਹ ਦੱਸਣ ਵਾਲਾ। ਕਲਮਾ: ਇੱਕ ਰੱਬ ਅਤੇ ਉਸ ਦੇ ਪੈਗ਼ੰਬਰ ਉੱਤੇ ਈਮਾਨ ਦਾ ਇਕਰਾਰ। ਨਮਾਜ਼: ਰੋਜ਼ ਦੀ ਬੰਦਗੀ।",
+    "en": "Kaaba: the shrine at Mecca towards which Muslims pray. Pir: a spiritual guide. Kalma: the declaration of faith in one God and his Prophet. Namaz: the daily prayers.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Muslims face the Kaaba at Mecca in prayer; the declaration of faith is of one God and Muhammad his Prophet",
+      "type": "history",
+      "source": "https://www.iis.ac.uk/scholarly-contributions/kaba-or-kaaba/; https://www.sacred-destinations.com/Saudi-Arabia/mecca-kaba",
+      "check": "confirmed"
+     },
+     {
+      "fact": "a pir is a spiritual guide",
+      "type": "language",
+      "source": "platts, pīr (a saint, a spiritual guide)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "namaz is the daily prayer, said five times",
+      "type": "commentary",
+      "source": "Darpan, Ang 141",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "141.1": [
+   {
+    "pa": "ਮੁਸਲਮਾਨ ਲਈ ਸੂਰ ਹਰਾਮ ਹੈ (ਇਸਲਾਮੀ ਸ਼ਰ੍ਹਾ ਵਿੱਚ ਮਨ੍ਹਾ), ਅਤੇ ਹਿੰਦੂ ਲਈ ਗਾਂ ਪਵਿੱਤਰ ਹੈ, ਉਹ ਉਸ ਦਾ ਮਾਸ ਨਹੀਂ ਖਾਂਦਾ।",
+    "en": "Pork is forbidden (haram) to the Muslim by Islamic law, and the cow is sacred to the Hindu, who does not eat beef.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "what is another's is as swine to the Muslim and as the cow to the Hindu",
+      "type": "commentary",
+      "source": "Darpan, Ang 141; Faridkot Teeka, Ang 141",
+      "check": "confirmed"
+     },
+     {
+      "fact": "halal is what the law allows, the opposite of haram",
+      "type": "language",
+      "source": "platts, ḥalāl",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "pa": "ਮੁਸਲਮਾਨ ਮੰਨਦੇ ਹਨ ਕਿ ਕਿਆਮਤ ਦੇ ਦਿਨ ਪੈਗ਼ੰਬਰ ਆਪਣੇ ਮੰਨਣ ਵਾਲਿਆਂ ਲਈ ਰੱਬ ਅੱਗੇ ਸਿਫ਼ਾਰਸ਼ ਕਰੇਗਾ। ਦਰਪਣ ਅਨੁਸਾਰ ਇੱਥੇ ਉਸੇ ਵਿਸ਼ਵਾਸ ਦੀ ਗੱਲ ਹੈ।",
+    "en": "Muslims believe that on the Day of Judgment the Prophet will speak up before God for his followers. By the Darpan, the line refers to that belief.",
+    "facts": [
+     {
+      "fact": "haama bhare is to recommend, speak up for; the Guru uses a Muslim's own belief",
+      "type": "commentary",
+      "source": "Darpan, Ang 141 (ਹਾਮਾ ਭਰੇ—ਸਿਫ਼ਾਰਸ਼ ਕਰਦਾ ਹੈ, and the note there)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Muslims, Sunni and Shia, hold that Muhammad will intercede on the Day of Judgment",
+      "type": "history",
+      "source": "https://en.wikipedia.org/wiki/Shafa%27a; Faridkot Teeka, Ang 140-141 (ਪਯੰਬਰ ਹਮਾਰੀ ਹਾਮੀ ਭਰੇਗਾ)",
+      "check": "corrected",
+      "was": "the Day of Judgment had no source; the rest of the note repeated the line"
+     }
+    ]
+   }
+  ],
+  "141.2": [
+   {
+    "pa": "ਇਸਲਾਮ ਦੀਆਂ ਰੋਜ਼ ਦੀਆਂ ਪੰਜ ਨਮਾਜ਼ਾਂ: ਫ਼ਜਰ (ਸਵੇਰੇ), ਜ਼ੁਹਰ (ਦੁਪਹਿਰ ਢਲੇ), ਅਸਰ (ਸ਼ਾਮ ਤੋਂ ਪਹਿਲਾਂ), ਮਗ਼ਰਿਬ (ਸੂਰਜ ਡੁੱਬਣ ਤੇ) ਅਤੇ ਇਸ਼ਾ (ਰਾਤ ਨੂੰ)। ਗੁਰੂ ਜੀ ਇਹਨਾਂ ਨੂੰ ਆਪਣੇ ਪੰਜ ਨਾਂ ਦਿੰਦੇ ਹਨ।",
+    "en": "The five daily prayers (namaz) of Islam are Fajr at dawn, Zuhr after noon, Asr in the afternoon, Maghrib at sunset and Isha at night. The Guru gives them five names of his own.",
+    "facts": [
+     {
+      "fact": "the names and hours of the five prayers",
+      "type": "history",
+      "source": "https://en.wikishia.net/view/Daily_Prayers; Faridkot Teeka, Ang 141 (each prayer's name and hour)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "truth, lawful earning and the rest are the Guru's own five prayers",
+      "type": "commentary",
+      "source": "Darpan, Ang 141",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "141.4": [
+   {
+    "pa": "ਮਸਕਲ (ਮਿਸਕਲਾ): ਲੋਹੇ ਦਾ ਜੰਗਾਲ ਲਾਹੁਣ ਵਾਲਾ ਸੰਦ। ਦਰਪਣ ਅਨੁਸਾਰ, ਆਪਣਾ ਮਾਲ ਲੋੜਵੰਦਾਂ ਵਿੱਚ ਵੰਡਣ ਨਾਲ ਉਸੇ ਤਰ੍ਹਾਂ ਦੌਲਤ ਦਾ ਹੰਕਾਰ ਲਹਿ ਜਾਂਦਾ ਹੈ।",
+    "en": "The burnisher (maskal, miskala) is a tool that scrapes rust off metal. So, by the Darpan, sharing his wealth with the needy scrapes away a man's pride in it.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the miskala scrapes off rust; giving wealth to the needy takes off the pride of it",
+      "type": "commentary",
+      "source": "Darpan, Ang 141 (ਮਸਕਲ)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "142.1": [
+   {
+    "key": "eighteen-loads",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "142.2": [
+   {
+    "pa": "ਰਾਹੂ ਅਤੇ ਕੇਤੂ: ਜੋਤਸ਼ ਦੇ ਦੋ ਗ੍ਰਹਿ, ਜੋ ਮਾੜੇ ਮੰਨੇ ਜਾਂਦੇ ਹਨ। ਪੁਰਾਣਾਂ ਦੀ ਕਥਾ ਵਿੱਚ ਰਾਹੂ ਇੱਕ ਦੈਂਤ ਹੈ, ਜੋ ਸੂਰਜ ਅਤੇ ਚੰਦ ਨਾਲ ਵੈਰ ਰੱਖਦਾ ਹੈ ਅਤੇ ਉਹਨਾਂ ਉੱਤੇ ਹੱਲਾ ਕਰਦਾ ਹੈ; ਇਸੇ ਨੂੰ ਗ੍ਰਹਿਣ ਮੰਨਿਆ ਗਿਆ ਹੈ।",
+    "en": "Rahu and Ketu: two planets of astrology, held to bring bad luck. In the Puranas' story Rahu is a demon who bears a grudge against the sun and the moon and attacks them; that is held to be the eclipse.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Rahu and Ketu are two ill-omened stars",
+      "type": "commentary",
+      "source": "Darpan, Ang 142 (ਦੋਵੇਂ ਮਨਹੂਸ ਤਾਰੇ ਰਾਹੂ ਤੇ ਕੇਤੂ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the sun and moon gave Rahu, a demon, away when he drank the nectar; he bears them a grudge and attacks them at full and new moon, and people call it an eclipse",
+      "type": "scripture",
+      "source": "bhagavata-purana 8.9.24-8.9.26, 5.24.2-5.24.3",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "142.7": [
+   {
+    "pa": "ਇਹ ਫ਼ੌਜ ਦੇ ਤੁਰਨ ਦੀ ਤਸਵੀਰ ਹੈ: ਨਗਾਰਚੀ ਨਗਾਰਾ ਵਜਾ ਕੇ ਚੱਲਣ ਦਾ ਹੁਕਮ ਦਿੰਦਾ ਹੈ; ਕੋਈ ਕਾਠੀ ਪਾਉਂਦਾ ਹੈ, ਕੋਈ ਸਾਮਾਨ ਬੰਨ੍ਹਦਾ ਹੈ, ਕੋਈ ਘੋੜਾ ਭਜਾ ਕੇ ਨਿਕਲ ਪੈਂਦਾ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ, ਗੁਰੂ ਦਾ ਸੱਦਾ ਸੁਣਨ ਵਾਲੇ ਵੀ ਇਉਂ ਹੀ ਉਸ ਦੇ ਰਾਹ ਤੁਰ ਪੈਂਦੇ ਹਨ।",
+    "en": "The picture is of an army setting out: the drummer beats the order to march, and some saddle up, some load their baggage, some ride off at once. By the Darpan, so do those who hear the Guru's call set out on his path.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the tabalbaaj is the drummer, the Guru; on hearing him some ride, some get ready, some load up, some gallop: they set out on this path",
+      "type": "commentary",
+      "source": "Darpan, Ang 142",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "142.8": [
+   {
+    "pa": "ਚੱਕੀ ਦਾ ਦਰ: ਵਿਚਕਾਰਲਾ ਮੂੰਹ, ਕਿੱਲੀ ਦੇ ਕੋਲ, ਜਿੱਥੋਂ ਦਾਣੇ ਪੈਂਦੇ ਹਨ। ਉੱਥੇ ਟਿਕੇ ਦਾਣੇ ਪਿਸਦੇ ਨਹੀਂ। ਦਰਪਣ ਅਨੁਸਾਰ, ਇਸੇ ਤਰ੍ਹਾਂ ਪ੍ਰਭੂ ਦੇ ਦਰ ਉੱਤੇ ਟਿਕਿਆ ਬੰਦਾ ਦੁਨੀਆ ਦੀਆਂ ਬੁਰਾਈਆਂ ਤੋਂ ਬਚਿਆ ਰਹਿੰਦਾ ਹੈ।",
+    "en": "The door of the mill: the hole in the middle where grain is poured in, beside the pin. Grains that stay there are not ground. By the Darpan, so one who stays at God's door is safe from the world's evils.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "grains at the mill's door, near the pin, escape grinding; so those at the Lord's door escape the world's vices",
+      "type": "commentary",
+      "source": "Darpan, Ang 142 (ਦਰ ਤੇ ਭਾਵ ਕਿੱਲੀ ਦੇ ਨੇੜੇ)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "142.9": [
+   {
+    "pa": "ਦਰਪਣ ਅਨੁਸਾਰ ਇਸ ਦਾ ਮਤਲਬ ਇਹ ਨਹੀਂ ਕਿ ਚੰਗਿਆਂ ਨੂੰ ਦੁੱਖ ਮਿਲਦੇ ਹਨ: ਇਹ ਮਿਠਾਸ ਮਾਇਆ ਦੀ ਹੈ, ਅਤੇ ਜੋ ਇਸ ਨਾਲ ਚਿੰਬੜਦਾ ਹੈ ਉਹ ਗੰਨੇ ਵਾਂਗ ਖ਼ੁਆਰ ਹੁੰਦਾ ਹੈ।",
+    "en": "By the Darpan this does not say that good people must suffer: the sweetness is that of Maya, and whoever clings to it is brought to ruin like the cane.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the sense is not that the good suffer; by the sweetness of Maya one is ruined like the cane",
+      "type": "commentary",
+      "source": "Darpan, Ang 143 (the note after ਮਿਠੈ ਪਤਰੀਐ)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "143.2": [
+   {
+    "pa": "ਕੁਸ਼ਤਾ: ਧਾਤ ਨੂੰ ਅੱਗ ਵਿੱਚ ਫੂਕ ਕੇ ਬਣਾਈ ਸੁਆਹ। ਤੁਕ ਆਖਦੀ ਹੈ ਕਿ ਲੋਹਾ ਇਉਂ ਵੀ ਕਪਾਹ ਵਰਗਾ ਨਰਮ ਨਹੀਂ ਬਣਦਾ।",
+    "en": "Reducing a metal to calx (kushta): burning it in fire until only its ash is left. Even then, says the line, iron does not turn soft like cotton.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "maaran is to make iron into kushta",
+      "type": "commentary",
+      "source": "Darpan, Ang 143 (ਲੋਹੇ ਦਾ ਕੁਸ਼ਤਾ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "kushta is calcined metal, calx",
+      "type": "language",
+      "source": "platts, kushta",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "143.5": [
+   {
+    "pa": "ਇਸ ਸਲੋਕ ਦੀਆਂ ਪਹਿਲੀਆਂ ਦੋ ਤੁਕਾਂ ਫ਼ਾਰਸੀ ਵਿੱਚ ਹਨ। ਪੀਰ ਅਤੇ ਸ਼ੇਖ਼: ਮੁਸਲਮਾਨਾਂ ਦੇ ਧਾਰਮਿਕ ਆਗੂ ਅਤੇ ਫ਼ਕੀਰ।",
+    "en": "The first two lines of this salok are in Persian. Pirs and sheikhs: Muslim holy men and spiritual teachers.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the lines are Persian (ham zer zamin, me ravad, afzun)",
+      "type": "commentary",
+      "source": "Darpan, Ang 143",
+      "check": "confirmed"
+     },
+     {
+      "fact": "pir and mashaikh are Muslim spiritual teachers",
+      "type": "language",
+      "source": "platts, pīr; Darpan, Ang 53 (ਮਸਾਇਕ—ਅਨੇਕਾਂ ਸ਼ੇਖ਼) and Ang 143",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "144.2": [
+   {
+    "key": "seven-continents"
+   }
+  ],
+  "144.10": [
+   {
+    "key": "kateb"
+   }
+  ],
+  "145.3": [
+   {
+    "key": "kalyug"
+   }
+  ],
+  "145.4": [
+   {
+    "key": "kalyug"
+   }
+  ],
+  "145.6": [
+   {
+    "pa": "ਪਹਿਰ ਤਿੰਨ ਘੰਟੇ ਦਾ ਹੁੰਦਾ ਹੈ: ਚਾਰ ਪਹਿਰ ਦਿਨ ਦੇ ਅਤੇ ਚਾਰ ਰਾਤ ਦੇ। 'ਅੱਠੇ ਪਹਿਰ' ਦਾ ਮਤਲਬ ਹੈ ਦਿਨ-ਰਾਤ, ਹਰ ਵੇਲੇ।",
+    "en": "A watch (pahar) is three hours: four watches make the day and four the night. 'All eight watches' means day and night, at every hour.",
+    "facts": [
+     {
+      "fact": "a pahar is an eighth of the day, three hours",
+      "type": "commentary",
+      "source": "Darpan on Asa di Vaar, Ang 465 (ਪਹਰ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the eight are four of the day and four of the night, that is, day and night",
+      "type": "commentary",
+      "source": "Darpan on ਅਠੇ ਪਹਰ, Ang 320 (ਚਾਰ ਪਹਿਰ ਦਿਨ ਤੇ ਚਾਰ ਪਹਿਰ ਰਾਤ)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "146.3": [
+   {
+    "pa": "ਦਿਨ-ਰਾਤ ਦੇ ਅੱਠ ਪਹਿਰ ਸਮੇਂ ਦੇ ਅੱਠ ਹਿੱਸੇ ਹਨ। ਸੰਥਿਆ ਅਨੁਸਾਰ ਸਰੀਰ ਨੂੰ ਨੌਵਾਂ ਹਿੱਸਾ ਇਸ ਲਈ ਕਿਹਾ ਹੈ ਕਿ ਇਹ ਵੀ ਸਮੇਂ ਨਾਲ ਬਣਦਾ ਹੈ; ਪਰ ਇਸ ਦੇ ਅੰਦਰ ਨਾਮ ਹੈ, ਜੋ ਸਮੇਂ ਤੋਂ ਪਾਰ ਲੈ ਜਾਂਦਾ ਹੈ।",
+    "en": "The eight watches (pahars) of day and night are eight parts of time. By the Santhya the body is called the ninth because time shapes it too; but within it is the Name, which takes one beyond time.",
+    "facts": [
+     {
+      "fact": "the body, also made by the movement of time, is called time's ninth part; in it is the Name, which frees one from time",
+      "type": "commentary",
+      "source": "Santhya, pothi 2, Vaar Majh, pauri 18, the note on ਨਾਵਾ ਖੰਡੁ",
+      "check": "corrected",
+      "was": "explained the nine as the Puranas' nine parts of the land (the Darpan's reading), which does not fit the meaning given, 'eight parts (of time)'"
+     }
+    ]
+   }
+  ],
+  "146.4": [
+   {
+    "key": "dharam-raj"
+   }
+  ],
+  "147.8": [
+   {
+    "pa": "ਅੱਕ: ਇੱਕ ਕੌੜਾ ਜੰਗਲੀ ਬੂਟਾ; ਚੰਦਨ ਆਪਣੀ ਖ਼ੁਸ਼ਬੂ ਲਈ ਮਸ਼ਹੂਰ ਹੈ। ਭਾਵ ਮੱਤ ਕਦੇ ਚੰਗੇ ਪਾਸੇ ਬੈਠਦੀ ਹੈ, ਕਦੇ ਮਾੜੇ।",
+    "en": "The swallow-wort (akk) is a bitter wild plant, while sandalwood is prized for its scent. So the mind settles now on the good, now on the bad.",
+    "facts": [
+     {
+      "fact": "the mind, like a bird, is now good, now low; it sits now on the sandal tree, now on the akk",
+      "type": "commentary",
+      "source": "Darpan, Ang 148",
+      "check": "confirmed"
+     },
+     {
+      "fact": "akk is the swallow-wort, Calotropis; it stands among the bitter plants",
+      "type": "language",
+      "source": "platts, āk; Darpan, Ang 147 (ਤੁੰਮੀ ਤੁੰਮਾ … ਅੱਕ: ਕੁੜੱਤਣ)",
+      "check": "corrected",
+      "was": "'of dry land' had no source"
+     },
+     {
+      "fact": "sandalwood is held in high esteem as a perfume",
+      "type": "language",
+      "source": "monier-williams, candana",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "148.1": [
+   {
+    "key": "six-darshans"
+   }
+  ],
+  "148.2": [
+   {
+    "pa": "ਪਿੰਡਾਂ ਦੇ ਮਾਂਦਰੀ ਮੰਤਰ ਪੜ੍ਹ ਕੇ ਅਠੂਹੇਂ (ਬਿੱਛੂ) ਅਤੇ ਸੱਪ ਦੇ ਡੰਗ ਦਾ ਇਲਾਜ ਕਰਦੇ ਸਨ। ਜੋ ਸਿਰਫ਼ ਅਠੂਹਿਆਂ ਦਾ ਮੰਤਰ ਜਾਣਦਾ ਹੈ, ਉਹ ਸੱਪ ਨੂੰ ਨਹੀਂ ਸੰਭਾਲ ਸਕਦਾ।",
+    "en": "Village healers (mandris) treated scorpion stings and snake bites by reciting spells. One who knows only the spell for scorpions cannot handle a snake.",
+    "facts": [
+     {
+      "fact": "a healer of scorpions who lays hands on snakes burns himself",
+      "type": "commentary",
+      "source": "Darpan, Ang 148 (ਅਠੂਹਿਆਂ ਦਾ ਮਾਂਦਰੀ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "mandris treated snake bites and scorpion stings with spells",
+      "type": "history",
+      "source": "https://allaboutsikhs.com/punjab-the-folk-beliefs-sorcery; monier-williams, mantrin",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "148.7": [
+   {
+    "key": "dhadhi"
+   }
+  ],
+  "149.1": [
+   {
+    "pa": "ਜੁੱਤੀਆਂ ਮਾਰਨੀਆਂ: ਸਭ ਦੇ ਸਾਹਮਣੇ ਬੇਇੱਜ਼ਤ ਕਰਨ ਵਾਲੀ ਸਜ਼ਾ।",
+    "en": "To be beaten with shoes was a punishment meant to disgrace a person before all.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the unforgiven are beaten with shoes; one so beaten is disgraced",
+      "type": "commentary",
+      "source": "Darpan, Ang 149 (ਜੁੱਤੀਆਂ ਹੀ ਪੈਂਦੀਆਂ ਹਨ); platts, jūtī (jūtī-ḵẖor, beaten with slippers; disgraced)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "149.7": [
+   {
+    "pa": "ਇਹ ਸਲੋਕ ਉਸ ਸਮੇਂ ਦੇ ਜੈਨੀ ਸਾਧੂਆਂ (ਸਰੇਵੜਿਆਂ) ਦੀ ਰਹਿਣੀ ਬਾਰੇ ਹੈ। ਉਹ ਸਿਰ ਦੇ ਵਾਲ ਪੁਟਵਾਉਂਦੇ ਸਨ। ਨਿੱਕੇ ਤੋਂ ਨਿੱਕਾ ਜੀਵ ਵੀ ਨਾ ਮਰੇ, ਇਸ ਲਈ ਉਹ ਨ੍ਹਾਉਂਦੇ ਨਹੀਂ ਸਨ, ਤਾਜ਼ਾ ਪਾਣੀ ਨਹੀਂ ਪੀਂਦੇ ਸਨ, ਅਤੇ ਚਉਰੀ ਨਾਲ ਰਾਹ ਸਾਫ਼ ਕਰਦੇ ਇੱਕ ਕਤਾਰ ਵਿੱਚ ਤੁਰਦੇ ਸਨ। ਦਰਪਣ ਅਨੁਸਾਰ ਮਲ ਵੀ ਉਹ ਇਸੇ ਲਈ ਫੋਲਦੇ ਸਨ।",
+    "en": "This salok speaks of the way of life of Jain monks of the time (sarevre). They had their hair plucked out. So that not even the smallest living thing should die, they did not bathe or drink fresh water, and walked in single file, sweeping the path with a whisk. By the Darpan, they stirred their excrement for the same reason.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the salok is about the sarevre, Jain teachers; their practices come from the care not to take life",
+      "type": "commentary",
+      "source": "Darpan, Ang 149 (the note before the word meanings); Santhya, pothi 2, Vaar Majh, pauri 26",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Jain monks pluck out their hair, as an austerity",
+      "type": "history",
+      "source": "https://jainsite.com/?p=16909; https://www.jainheritagecentres.com/?p=12",
+      "check": "corrected",
+      "was": "the hair-plucking was also put down to the fear of taking life; Jain sources call it an austerity"
+     },
+     {
+      "fact": "they do not bathe, drink only boiled water and carry a broom to brush small creatures aside, so as not to harm them",
+      "type": "history",
+      "source": "https://herenow4u.net/?id=104975; https://jainsite.com/?p=16909",
+      "check": "corrected",
+      "was": "the two pages first named do not speak of boiled water; another that does is named"
+     }
+    ]
+   },
+   {
+    "key": "pind",
+    "from": [
+     1
+    ]
+   },
+   {
+    "pa": "ਪੱਤਲ, ਕਿਰਿਆ ਅਤੇ ਦੀਵਾ ਵੀ ਮਰੇ ਹੋਏ ਲਈ ਹਿੰਦੂ ਰਸਮਾਂ ਹਨ: ਪੱਤਿਆਂ ਦੀ ਥਾਲੀ ਉੱਤੇ ਦਿੱਤੀ ਰੋਟੀ, ਮਰਨ ਤੋਂ ਬਾਅਦ ਦੀਆਂ ਰਸਮਾਂ, ਅਤੇ ਉਸ ਦੇ ਨਾਂ ਦਾ ਜਗਾਇਆ ਦੀਵਾ।",
+    "en": "Pattal, kiria and the lamp (diva) are also Hindu rites for the dead: food on leaf-plates, the rites done after a death, and a lamp lit in the dead person's name.",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "pind, pattal, kiria and diva are Hindu rites after a death",
+      "type": "commentary",
+      "source": "Darpan, Ang 149; on ਦੀਵਾ and ਪਿੰਡੁ ਪਤਲਿ also Ang 358",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "key": "ocean-churning"
+   }
+  ],
+  "150.5": [
+   {
+    "key": "dhadhi"
+   },
+   {
+    "key": "sudh"
+   }
+  ],
+  "151.1": [
+   {
+    "pa": "ਰਾਗ ਗਉੜੀ ਕਈ ਰੂਪਾਂ ਵਿੱਚ ਗਾਇਆ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਕਈ ਸ਼ਬਦਾਂ ਦਾ ਸਿਰਲੇਖ ਰੂਪ ਵੀ ਦੱਸਦਾ ਹੈ: ਗਉੜੀ ਗੁਆਰੇਰੀ, ਚੇਤੀ, ਬੈਰਾਗਣਿ, ਪੂਰਬੀ, ਦਖਣੀ, ਮਾਝ, ਮਾਲਾ ਅਤੇ ਹੋਰ। ਚਉਪਦੇ: ਚਾਰ ਬੰਦਾਂ ਵਾਲੇ ਸ਼ਬਦ; ਦੁਪਦੇ: ਦੋ ਬੰਦਾਂ ਵਾਲੇ।",
+    "en": "Raag Gauri is sung in several forms, and many hymns' headings name the form: Gauri Guareri, Cheti, Bairagan, Poorbi, Dakhani, Majh, Mala and others. Chaupade are hymns of four stanzas, dupade of two.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "headings name Gauri Guareri, Cheti, Bairagan, Poorbi, Dakhani, Majh, Mala; many say only Gauri",
+      "type": "scripture",
+      "source": "guru-granth-sahib 151-346, the headings",
+      "check": "corrected",
+      "was": "said each hymn's heading names its form; more than a hundred say only Gauri (151.2 and 151.3 among them)"
+     },
+     {
+      "fact": "chaupade have four stanzas, dupade two",
+      "type": "commentary",
+      "source": "Darpan, Ang 96 (ਚਉਪਦੇ—ਚਾਰ ਬੰਦਾਂ ਵਾਲੇ) and Ang 357 (ਦੁਪਦੇ—ਦੋ ਬੰਦਾਂ ਵਾਲੇ)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "pa": "ਇਹ ਸਿੱਕਾ ਬਣਾਉਣ ਦੀ ਤਸਵੀਰ ਹੈ: ਧਾਤ ਨੂੰ ਤਪਾ ਕੇ ਸਾਂਚੇ ਵਿੱਚ ਪਾਉਂਦੇ ਅਤੇ ਹਥੌੜੇ ਦੀ ਸੱਟ ਮਾਰਦੇ ਹਨ। ਸਾਂਚਾ ਅਤੇ ਸੱਟ ਗ਼ਲਤ ਹੋਣ ਤਾਂ ਸਿੱਕਾ ਵੀ ਖੋਟਾ ਬਣਦਾ ਹੈ। ਜਪੁਜੀ ਸਾਹਿਬ ਦੀ 38ਵੀਂ ਪਉੜੀ ਵਿੱਚ ਵੀ ਇਹੀ ਤਸਵੀਰ ਹੈ।",
+    "en": "The picture is of minting a coin: metal is heated, put in a mould and struck with a hammer. If the mould and the blow are wrong, the coin is bad. Pauri 38 of Japji Sahib has the same picture.",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "sacha here is the mould, sat the blow",
+      "type": "commentary",
+      "source": "Darpan, Ang 151 (ਸਚਾ—ਸਾਂਚਾ; ਸਟ—ਸੱਟ, ਚੋਟ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the picture is that of the mint in the Japji's 38th pauri, where the Shabad is struck",
+      "type": "scripture",
+      "source": "guru-granth-sahib 8 (ਘੜੀਐ ਸਬਦੁ ਸਚੀ ਟਕਸਾਲ); Santhya, pothi 3, Ang 151, the note on ਘੜੀਐ",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "152.1": [
+   {
+    "key": "tenth-gate"
+   }
+  ],
+  "152.2": [
+   {
+    "key": "tenth-gate"
+   }
+  ],
+  "152.3": [
+   {
+    "key": "goil"
+   }
+  ]
+ },
+ "dropped": {
+  "136.3": [
+   {
+    "from": 1,
+    "why": "a gloss of the word ਮੰਞੁ; the meaning says it (the refuge of me, the humble one)",
+    "en": "Manj: my, of me (a Lahndi form); manj nimani thaau, the refuge of me, the humble one.",
+    "pa": "ਮੰਞੁ: ਮੇਰਾ, ਮੇਰੇ ਲਈ (ਲਹਿੰਦੀ ਬੋਲੀ ਦਾ ਰੂਪ); ਮੰਞੁ ਨਿਮਾਣੀ ਥਾਉ, ਮੈਂ ਨਿਮਾਣੀ ਦਾ ਆਸਰਾ।"
+   }
+  ],
+  "141.6": [
+   {
+    "from": 0,
+    "why": "a list of word glosses (chief, Arab horse, camel, trappings, screens, red satin, recognised); the meaning says each of them",
+    "en": "Sikdar: a chief; taji: a horse of Arab breed; tukhar: a camel; pakhar: the howdah and trappings of an elephant; saraiche: the screens round a tent; lalti: of red satin; sinakhat (Persian): recognition.",
+    "pa": "ਸਿਕਦਾਰ: ਚੌਧਰੀ; ਤਾਜੀ: ਅਰਬੀ ਨਸਲ ਦਾ ਘੋੜਾ; ਤੁਖਾਰ: ਊਠ; ਪਾਖਰ: ਹਾਥੀ ਦਾ ਹੌਦਾ ਅਤੇ ਝੁੱਲ; ਸਰਾਇਚੇ: ਤੰਬੂ ਦੁਆਲੇ ਦੀਆਂ ਕਨਾਤਾਂ; ਲਾਲਤੀ: ਲਾਲ ਅਤਲਸ ਦੀਆਂ; ਸਿਨਾਖਤੁ (ਫ਼ਾਰਸੀ): ਪਛਾਣ।"
+   }
+  ],
+  "142.4": [
+   {
+    "from": 0,
+    "why": "a list of Persian and Arabic word glosses; the meaning says each of them",
+    "en": "This pauri uses Persian and Arabic words: badfaili (evil deed), gaibaana (in secret), devaana (mad), kufr (falsehood, denial of God), subhaan (glorious, wondrous), deevaan (court).",
+    "pa": "ਇਸ ਪਉੜੀ ਵਿੱਚ ਫ਼ਾਰਸੀ-ਅਰਬੀ ਸ਼ਬਦ ਹਨ: ਬਦਫੈਲੀ (ਮੰਦਾ ਕਰਮ), ਗੈਬਾਨਾ (ਲੁਕ ਕੇ), ਦੇਵਾਨਾ (ਝੱਲਾ), ਕੁਫਰ (ਝੂਠ, ਰੱਬ ਤੋਂ ਮੁਨਕਰ ਹੋਣਾ), ਸੁਬਹਾਨੁ (ਸੋਹਣਾ, ਅਚਰਜ), ਦੀਵਾਨਿ (ਦਰਬਾਰ ਵਿੱਚ)।"
+   }
+  ],
+  "143.6": [
+   {
+    "from": 0,
+    "why": "a list of Persian word glosses; the meaning says each of them",
+    "en": "Asti ek digar kui (Persian): One alone is; who is the other? Ek tui: you alone.",
+    "pa": "ਅਸਤਿ ਏਕ ਦਿਗਰਿ ਕੁਈ (ਫ਼ਾਰਸੀ): ਇੱਕ ਹੀ ਹੈ, ਦੂਜਾ ਕੌਣ ਹੈ? ਏਕ ਤੁਈ: ਇੱਕ ਤੂੰ ਹੀ।"
+   }
+  ],
+  "144.1": [
+   {
+    "from": 0,
+    "why": "a list of Persian word glosses; the meaning says each of them",
+    "en": "Daade dihand (Persian daad dihand): givers of justice.",
+    "pa": "ਦਾਦੇ ਦਿਹੰਦ (ਫ਼ਾਰਸੀ ਦਾਦ ਦਿਹੰਦ): ਨਿਆਂ ਦੇਣ ਵਾਲੇ।"
+   }
+  ],
+  "144.3": [
+   {
+    "from": 0,
+    "why": "a list of Persian word glosses; the meaning says each of them",
+    "en": "Persian words: dast (hand), aa kase (of anyone), hamaa raa (for all), vase (bas, enough).",
+    "pa": "ਫ਼ਾਰਸੀ ਸ਼ਬਦ: ਦਸਤ (ਹੱਥ), ਆ ਕਸੇ (ਕਿਸੇ ਦੇ), ਹਮਾ ਰਾ (ਸਭਨਾਂ ਲਈ), ਵਸੇ (ਬਸ, ਕਾਫ਼ੀ)।"
+   }
+  ],
+  "144.4": [
+   {
+    "from": 0,
+    "why": "a list of Persian word glosses; the meaning says each of them",
+    "en": "Persian words: parandae (birds), giraah (knot), jar (gold, wealth), darakhat (trees), aab (water).",
+    "pa": "ਫ਼ਾਰਸੀ ਸ਼ਬਦ: ਪਰੰਦਏ (ਪੰਛੀ), ਗਿਰਾਹ (ਗੰਢ), ਜਰ (ਸੋਨਾ, ਧਨ), ਦਰਖਤ (ਰੁੱਖ), ਆਬ (ਪਾਣੀ)।"
+   }
+  ],
+  "144.7": [
+   {
+    "from": 0,
+    "why": "word glosses (hawks, a morsel); the meaning says them",
+    "en": "Charg and kuhi: hunting birds of the hawk kind; giraah: a morsel, daily bread.",
+    "pa": "ਚਰਗ ਅਤੇ ਕੁਹੀ: ਬਾਜ਼ ਦੀ ਜਾਤ ਦੇ ਸ਼ਿਕਾਰੀ ਪੰਛੀ; ਗਿਰਾਹ: ਗਰਾਹੀ, ਰੋਜ਼ੀ।"
+   }
+  ],
+  "147.5": [
+   {
+    "from": 0,
+    "why": "a gloss of the word ਹੰਸੁ; the meaning says cruelty",
+    "en": "Hansu here is hinsa, cruelty, not the swan.",
+    "pa": "ਹੰਸੁ ਇੱਥੇ ਹਿੰਸਾ, ਭਾਵ ਬੇਰਹਿਮੀ ਹੈ, ਹੰਸ ਪੰਛੀ ਨਹੀਂ।"
+   }
+  ],
+  "148.4": [
+   {
+    "from": 0,
+    "why": "a grammar gloss of ਸਵਾਰੀਆਸੁ; the meaning says it (she whom he has adorned)",
+    "en": "Savaareeaas: the ending -aas marks the doer as he (God): she whom he has adorned.",
+    "pa": "ਸਵਾਰੀਆਸੁ: ਅੰਤ ਦਾ -ਆਸੁ ਕਰਤਾ ਉਹ (ਪ੍ਰਭੂ) ਦੱਸਦਾ ਹੈ: ਜਿਸ ਨੂੰ ਉਸ ਨੇ ਸੰਵਾਰਿਆ।"
+   }
+  ],
+  "148.6": [
+   {
+    "from": 0,
+    "why": "grammar and word glosses of the first two lines; the meaning says them",
+    "en": "The first two lines are in Sahaskriti, a Sanskrit-coloured idiom: tasi (tasya), of him; janamasi, (his) birth is; jaavatu (yaavat), so long as. Ke means many, for the verb tarahi is plural.",
+    "pa": "ਪਹਿਲੀਆਂ ਦੋ ਤੁਕਾਂ ਸਹਸਕ੍ਰਿਤੀ ਵਿੱਚ ਹਨ, ਸੰਸਕ੍ਰਿਤ-ਰੰਗੀ ਬੋਲੀ: ਤਸਿ (ਤਸ੍ਯ), ਉਸ ਦਾ; ਜਨਮਸਿ, ਜਨਮ ਹੈ; ਜਾਵਤੁ (ਯਾਵਤ), ਜਦ ਤੱਕ। ਕੇ ਦਾ ਅਰਥ ਕਈ ਹੈ, ਕਿਉਂਕਿ ਕਿਰਿਆ ਤਰਹਿ ਬਹੁ-ਵਚਨ ਹੈ।"
+   }
+  ]
+ },
+ "meaning_fixes": [],
+ "new_shared": {},
+ "checked": true,
+ "applied": true
+}

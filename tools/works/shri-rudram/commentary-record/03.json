@@ -1,0 +1,637 @@
+{
+ "notes": {
+  "namakam.a11.m07": [
+   {
+    "hi": "तीर्थ शुद्ध होनेकी जगह है, पर वहाँ भी रुद्र शस्त्र लिये खड़े हैं। कांचीपुरम्की टीकाके अनुसार गंगा आदि नदियोंके तटपर ये रुद्रगण घूमते हैं; किसीको तीर्थका फल मिलने देते हैं, किसीको नहीं। इसलिये घाटतक पहुँच जाना ही काफी नहीं। तीर्थकी भी रखवाली होती है, और फल रखवालेके हाथमें है।",
+    "en": "A holy ford is a place to be made clean, yet here too the Rudras stand armed. These hosts, says the Kanchipuram commentary, walk the banks of the Gaṅgā and other rivers, letting some people have the fruit of the holy place and keeping it from others. So reaching the bank is not enough. The place has its guardians, and the fruit is in their hands.",
+    "facts": [
+     {
+      "fact": "Armed Rudra-hosts move along the banks of rivers such as the Gaṅgā, granting the benefit of the tīrtha to some and withholding it from others",
+      "type": "commentary",
+      "source": "The Kanchipuram commentary (R. Muthukrishna Sastri and S. Srinivasa Sarma, following Sāyaṇa, Bhaṭṭa Bhāskara and Abhinavaśaṅkara; English by P. R. Kannan), anuvāka 11, mantra 9: https://sanskritdocuments.org/sites/prkannan/SRI%20RUDRAM%20(WITH%20CHAMAKAM).pdf",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "namakam.a11.m08": [
+   {
+    "hi": "गिनती यहाँ थक जाती है। पृथ्वी, आकाश, वृक्ष, अन्न, मार्ग और तीर्थके रुद्र गिनाये जा चुके; अब उन्हें भी साथ ले लिया जो गिनतीमें नहीं आये। कोई दिशा ऐसी नहीं जहाँ रुद्र न हों, इसलिये प्रार्थना भी किसीको छोड़ती नहीं।",
+    "en": "Here the counting gives out. The Rudras of earth and sky, trees, food, paths and holy places have been named; now all those left unnamed are taken in as well. No direction is without Rudra, and so the prayer leaves none of them out.",
+    "facts": [
+     {
+      "fact": "The verse gathers all the Rudras named from the start of the anuvāka and the countless others who fill every direction",
+      "type": "commentary",
+      "source": "The Kanchipuram commentary (R. Muthukrishna Sastri and S. Srinivasa Sarma, following Sāyaṇa, Bhaṭṭa Bhāskara and Abhinavaśaṅkara; English by P. R. Kannan), anuvāka 11, mantra 10: https://sanskritdocuments.org/sites/prkannan/SRI%20RUDRAM%20(WITH%20CHAMAKAM).pdf",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Rudras on earth, in the sky, in trees, in food, on paths and at holy places are named before this",
+      "type": "scripture",
+      "source": "shri-rudram namakam.a11.m01–m07",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "namakam.a11.m10": [
+   {
+    "hi": "अब बाणोंका रहस्य खुलता है: वे लोहेके नहीं, अन्न, वायु और वर्षा हैं। जिनसे हम जीते हैं, वही बिगड़ें तो मार डालते हैं। कांचीपुरम्की टीका बताती है कैसे: गलत या अधिक भोजन, या भूख; आँधी और हवासे फैलनेवाले रोग; बाढ़ या सूखा। इसीलिये हाथ जोड़कर हर दिशामें प्रणाम है, जिसमें शरीर, मन और वाणी तीनों झुकते हैं। अन्तमें वैर रुद्रके जबड़ोंमें रख दिया जाता है। मन्त्र दोनों ओरका वैर गिनता है: जो हमसे है, और जो हमारे मनमें है। उसका निपटारा हम अपने हाथमें नहीं रखते।",
+    "en": "Now we learn what the arrows are: food, wind and rain, nothing made of iron. The very things we live by can kill when they go wrong. The Kanchipuram commentary says how: wrong food, too much of it, or hunger; storms and diseases carried by the wind; flood or drought. So joined hands are raised to every side, and body, mind and speech all bow. At the end, enmity is laid in Rudra's jaws. The mantra counts it on both sides: what others hold against us and what we hold in our own hearts. Settling it is no longer kept in our hands.",
+    "facts": [
+     {
+      "fact": "Food is an arrow as unsuitable or excessive food, or hunger; wind as storms and wind-borne disease; rain as excess or failure of rain",
+      "type": "commentary",
+      "source": "The Kanchipuram commentary (R. Muthukrishna Sastri and S. Srinivasa Sarma, following Sāyaṇa, Bhaṭṭa Bhāskara and Abhinavaśaṅkara; English by P. R. Kannan), anuvāka 11, mantra 11: https://sanskritdocuments.org/sites/prkannan/SRI%20RUDRAM%20(WITH%20CHAMAKAM).pdf",
+      "check": "confirmed"
+     },
+     {
+      "fact": "With hands folded to each direction the ten fingers face it; the prostration is with body, mind and speech",
+      "type": "commentary",
+      "source": "The Kanchipuram commentary (R. Muthukrishna Sastri and S. Srinivasa Sarma, following Sāyaṇa, Bhaṭṭa Bhāskara and Abhinavaśaṅkara; English by P. R. Kannan), anuvāka 11, mantra 11: https://sanskritdocuments.org/sites/prkannan/SRI%20RUDRAM%20(WITH%20CHAMAKAM).pdf",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Both the one we hate and the one who hates us are placed in the jaws of the Rudras",
+      "type": "scripture",
+      "source": "shri-rudram namakam.a11.m10",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "namakam.uttara.u1": [
+   {
+    "hi": "पका फल डालको पकड़े नहीं रहता; बिना खींचे छूट जाता है। यही छूटना माँगा गया है। सायणाचार्यके अनुसार मृत्युसे छूटनेका अर्थ जन्म-मरणके चक्रसे छूटना है। वे “सुगन्धि” को फैली हुई कीर्ति बताते हैं: फूले हुए वृक्षकी महक जैसे दूरतक जाती है, वैसे ही भगवान्‌के पुण्यकी। शतपथ ब्राह्मणमें इस मन्त्रको बोलते हुए यजमान रुद्रके यज्ञमें अग्निके चारों ओर घूमते थे। “अमृतसे नहीं” पर दो पाठ हैं: कांचीपुरम्की टीका इसे “मोक्षसे कभी अलग न होऊँ” कहती है; सायणाचार्य इसे “अमृतत्वतक” लेते हैं, यानी देवताओंकी लम्बी आयु या स्वर्गतक।",
+    "en": "A ripe fruit does not cling to the stalk; it comes away without being pulled. That is the freedom asked for. For Sāyaṇa, release from death means release from the round of birth and death. “Fragrant” he takes as fame that spreads: the Lord's goodness reaches far, like the scent of a tree in flower. In the Śatapatha Brāhmaṇa, worshippers at an offering to Rudra spoke this mantra as they walked round the fire. “Not from immortality” is read in two ways. The Kanchipuram commentary hears “may I never be parted from liberation”; Sāyaṇa takes it as “until immortality”, meaning the long life of the gods, or heaven.",
+    "facts": [
+     {
+      "fact": "Sāyaṇa: sugandhi is one whose fame of virtue spreads like the fragrance of a flowering tree; puṣṭivardhana increases nourishment, or enjoyments and wealth; release from death is liberation from the cycle of birth and death; the fruit falls from its stalk of itself when ripe; “amṛtāt” with “mā” is until immortality, the long life of the gods or svarga",
+      "type": "commentary",
+      "source": "Sāyaṇa as given with Wilson's translation, Ṛgveda 7.59.12: https://www.wisdomlib.org/hinduism/book/rig-veda-english-translation/d/doc835080.html",
+      "check": "confirmed"
+     },
+     {
+      "fact": "May we be freed from saṃsāra as a ripe cucumber falls without effort, but never be parted from liberation",
+      "type": "commentary",
+      "source": "The Kanchipuram commentary (R. Muthukrishna Sastri and S. Srinivasa Sarma, following Sāyaṇa, Bhaṭṭa Bhāskara and Abhinavaśaṅkara; English by P. R. Kannan), anuvāka 11, mantra 12: https://sanskritdocuments.org/sites/prkannan/SRI%20RUDRAM%20(WITH%20CHAMAKAM).pdf",
+      "check": "confirmed"
+     },
+     {
+      "fact": "At the Traiyambaka offerings to Rudra the sacrificer and others walk round the altar fire with this verse",
+      "type": "scripture",
+      "source": "Śatapatha Brāhmaṇa 2.6.2.12–15, Eggeling's translation: https://www.sacred-texts.com/hin/sbr/sbe12/sbe1261.htm",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "namakam.uttara.u2": [
+   {
+    "hi": "अभी-अभी रुद्र शस्त्र लिये दिखे थे; अब वे आगकी आँचमें, जलमें, हर पौधेके भीतर हैं। जो सबमें समाया है, उससे भागकर कोई कहाँ जाय? और उसे ढूँढ़ने भी कहीं जाना नहीं पड़ता। कांचीपुरम्की टीका यही निष्कर्ष निकालती है: रुद्र सर्वत्र हैं, इसलिये उनकी पूजासे मनुष्य कहीं भी अच्छी गति पा सकता है।",
+    "en": "A moment ago the Rudras stood before us armed; now Rudra is in the heat of fire, in water, inside every plant. Where could anyone run from the one who is within everything? Nor does anyone have to travel to find him. The Kanchipuram commentary draws just this from it: since Rudra is everywhere, a person who worships him can come to a good state anywhere.",
+    "facts": [
+     {
+      "fact": "Since Rudra pervades everything, one can reach a good state anywhere through his worship",
+      "type": "commentary",
+      "source": "The Kanchipuram commentary (R. Muthukrishna Sastri and S. Srinivasa Sarma, following Sāyaṇa, Bhaṭṭa Bhāskara and Abhinavaśaṅkara; English by P. R. Kannan), anuvāka 11, mantra 13: https://sanskritdocuments.org/sites/prkannan/SRI%20RUDRAM%20(WITH%20CHAMAKAM).pdf",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The verse is in the Taittirīya Saṃhitā's account of the fire-altar, with homage to the Rudra in fire, waters, plants and all beings",
+      "type": "scripture",
+      "source": "Taittirīya Saṃhitā 5.5.9, Keith's translation: https://sacred-texts.com/hin/yv/yv05.htm",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "namakam.uttara.u3": [
+   {
+    "hi": "यह आदेश है: स्तुति करो, पूजो, सेवा करो। कांचीपुरम्की टीका इस मन्त्र (ऋग्वेद ५.४२.११) के तीनों आदेशोंको तीन साधनोंसे जोड़ती है: वाणीसे स्तुति, मनसे पूजा, शरीरसे प्रणाम। उसके अनुसार रुद्रकी औषधि केवल रोगकी नहीं, दरिद्रता और अकाल मृत्युकी भी है, और उनके शस्त्र भक्तोंकी रक्षाके लिये हैं।",
+    "en": "This is a command: praise him, worship him, serve him. The Kanchipuram commentary matches the three parts of this mantra (Ṛgveda 5.42.11) with three means: praise with speech, worship with the mind, bowing with the body. His medicine, it says, is for poverty and early death as well as disease, and he bears his weapons to protect his devotees.",
+    "facts": [
+     {
+      "fact": "The three verbs praise, worship and honour go with speech, mind and body; Rudra is the source of remedies against poverty, disease and early death; he holds his weapons to protect devotees",
+      "type": "commentary",
+      "source": "The Kanchipuram commentary (R. Muthukrishna Sastri and S. Srinivasa Sarma, following Sāyaṇa, Bhaṭṭa Bhāskara and Abhinavaśaṅkara; English by P. R. Kannan), anuvāka 11, mantra 14: https://sanskritdocuments.org/sites/prkannan/SRI%20RUDRAM%20(WITH%20CHAMAKAM).pdf",
+      "check": "confirmed"
+     },
+     {
+      "fact": "u3 and u4 are the two halves of one verse, seer Atri",
+      "type": "scripture",
+      "source": "Ṛgveda 5.42.11: https://www.wisdomlib.org/hinduism/book/rig-veda-english-translation/d/doc833246.html",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "namakam.uttara.u5": [
+   {
+    "hi": "इतनी स्तुतिके बाद भक्त अपने ही हाथको देखता है। वह वही हाथ है, पर अब वह भगवान्‌को छू चुका है। कांचीपुरम्की टीकाके अनुसार अभिषेक और शृंगार करनेवाला हाथ धन्य है और सब रोगोंकी दवा बन जाता है। ऋग्वेदमें यह मन्त्र (१०.६०.१२) उस सूक्तका अन्त है जिसमें सुबन्धुके भाई उसके प्राण लौटा लानेकी प्रार्थना करते हैं। वहाँ भी औषधि प्रार्थनासे भरा हाथ ही है।",
+    "en": "After so much praise, the devotee looks at his own hand. It is the same hand, but it has now touched the Lord. The hand that bathes and adorns him, says the Kanchipuram commentary, is blessed and becomes a medicine for every disease. In the Ṛgveda this mantra (10.60.12) closes a hymn in which Subandhu's brothers pray for his life to come back. There too the medicine is a hand filled with prayer.",
+    "facts": [
+     {
+      "fact": "The hand that touches the Lord's image in abhiṣeka and adornment is fortunate and cures all diseases",
+      "type": "commentary",
+      "source": "The Kanchipuram commentary (R. Muthukrishna Sastri and S. Srinivasa Sarma, following Sāyaṇa, Bhaṭṭa Bhāskara and Abhinavaśaṅkara; English by P. R. Kannan), anuvāka 11, mantra 15: https://sanskritdocuments.org/sites/prkannan/SRI%20RUDRAM%20(WITH%20CHAMAKAM).pdf",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The verse is Ṛgveda 10.60.12, its subject the hand, its seers Bandhu and his brothers, the Gaupāyanas",
+      "type": "scripture",
+      "source": "Ṛgveda 10.60.12: https://www.wisdomlib.org/hinduism/book/rig-veda-english-translation/d/doc839175.html",
+      "check": "confirmed"
+     },
+     {
+      "fact": "In the same hymn Subandhu's brothers pray to Agni to restore him to life",
+      "type": "commentary",
+      "source": "Sāyaṇa as given with Wilson's translation, Ṛgveda 10.60.7: https://www.wisdomlib.org/hinduism/book/rig-veda-english-translation/d/doc839170.html",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "namakam.uttara.u6": [
+   {
+    "hi": "मृत्युके पास एक नहीं, हजारों फन्दे हैं: मरनेके रास्ते गिने नहीं जा सकते। उन्हें काटनेको कोई हथियार नहीं माँगा गया; उपाय यज्ञ है। स्वामी विमलानन्द “माया” का अर्थ यहाँ शक्ति करते हैं: यज्ञकी शक्तिसे फन्दे हट जाते हैं। कांचीपुरम्की टीका इन्हें अकाल मृत्युके साधन मानती है, और उपाय बताती है अच्छे कर्म।",
+    "en": "Death has thousands of nooses, not one: the ways of dying are past counting. No weapon is asked for to cut them; the remedy is the sacrifice. Swami Vimalananda takes “māyā” here to mean power: by the power of the sacrifice the nooses are turned aside. The Kanchipuram commentary sees in them the means of untimely death, and gives good deeds as the remedy.",
+    "facts": [
+     {
+      "fact": "māyā here is śakti, power; by the sacrifice's power the nooses are warded off",
+      "type": "commentary",
+      "source": "Swami Vimalananda's Sanskrit commentary on the Mahānārāyaṇa Upaniṣad, anuvāka 57: https://archive.org/stream/MahaNarayanopanishadSwamiVimalananda/Maha%20Narayanopanishad%20-%20Swami%20Vimalananda_djvu.txt",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The Lord as Death has many instruments of untimely death; the remedy is good deeds",
+      "type": "commentary",
+      "source": "The Kanchipuram commentary (R. Muthukrishna Sastri and S. Srinivasa Sarma, following Sāyaṇa, Bhaṭṭa Bhāskara and Abhinavaśaṅkara; English by P. R. Kannan), anuvāka 11, mantra 16: https://sanskritdocuments.org/sites/prkannan/SRI%20RUDRAM%20(WITH%20CHAMAKAM).pdf",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "namakam.uttara.u7": [
+   {
+    "hi": "जिससे सब बचना चाहते हैं, उसीको आहुति दी जाती है। मृत्यु यहाँ शत्रु नहीं रह जाती; कांचीपुरम्की टीकाके अनुसार यह आहुति मृत्युके रूपमें उन्हीं परमेश्वरको है। जिसके हाथमें फन्दे हैं, प्रणाम भी उसीको है।",
+    "en": "The offering goes to the very one everyone wants to escape. Death is no longer an enemy here: the Kanchipuram commentary says the offering is to the supreme Lord himself in the form of Death. He who holds the nooses is the one who is honoured.",
+    "facts": [
+     {
+      "fact": "The homa is offered to Parameśvara in the form of Death",
+      "type": "commentary",
+      "source": "The Kanchipuram commentary (R. Muthukrishna Sastri and S. Srinivasa Sarma, following Sāyaṇa, Bhaṭṭa Bhāskara and Abhinavaśaṅkara; English by P. R. Kannan), anuvāka 11, mantra 17: https://sanskritdocuments.org/sites/prkannan/SRI%20RUDRAM%20(WITH%20CHAMAKAM).pdf",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "namakam.uttara.u8": [
+   {
+    "hi": "जिन रुद्रको दूर रखनेकी प्रार्थना थी, उन्हें अब भीतर बुलाया जा रहा है। स्वामी विमलानन्द यहाँ रुद्रको हृदयमें रहनेवाला अहंकार कहते हैं, यानी वह “मैं” जिसके वे देवता हैं। वही गाँठ प्राणों और इन्द्रियोंको बिखरने नहीं देती। “अन्तक” का अर्थ वे दुःखोंका अन्त करनेवाला करते हैं। तब भोजन भी साधारण नहीं रहता: वह भीतर बैठे रुद्रका भोग बनता है। जो प्राणोंको थामे है, उसीसे मृत्युसे बचानेकी अन्तिम प्रार्थना है।",
+    "en": "The Rudra whose weapons were to be kept far away is now invited inside. Swami Vimalananda calls Rudra here the ahaṅkāra that lives in the heart, the sense of “I”, over which he presides. That is the knot which keeps the breaths and senses from scattering. “Ender” he takes as the one who ends sorrows. Eating, then, is no longer an ordinary act: the food becomes an offering to Rudra seated within. The last prayer, for protection from death, is made to the one who holds the life-breaths together.",
+    "facts": [
+     {
+      "fact": "Rudra, dwelling in the heart as the ahaṅkāra and presiding over it, is the knot by which the breaths and the senses do not separate; antaka is the ender of sorrows; he is asked to enter the body and to give growth by the food",
+      "type": "commentary",
+      "source": "Swami Vimalananda's Sanskrit commentary on the Mahānārāyaṇa Upaniṣad, anuvāka 74: https://archive.org/stream/MahaNarayanopanishadSwamiVimalananda/Maha%20Narayanopanishad%20-%20Swami%20Vimalananda_djvu.txt",
+      "check": "corrected",
+      "was": "called Rudra “the inner self” in the heart; the source says the ahaṅkāra in the heart, and its presiding deity"
+     },
+     {
+      "fact": "The eleventh anuvāka asks that the Rudras' bows be laid a thousand yojanas away",
+      "type": "scripture",
+      "source": "shri-rudram namakam.a11.m09",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "chamakam.a01.m01": [
+   {
+    "hi": "नमकम्में भक्तने केवल नमस्कार किया; अब वह माँगता है। तैत्तिरीय संहिता कारण बताती है। अग्नि ही रुद्र हैं, और उनके दो रूप हैं, एक भयानक और एक मंगलमय। शतरुद्रियकी आहुति पहले रूपको शान्त करती है; “वसोर्धारा”, यानी धनकी धारा, दूसरेको प्रसन्न करती है। चमकम् उसी धाराके मन्त्र हैं: घी बिना रुके गिरता है और माँगें एकके बाद एक चलती हैं। आरम्भ अग्नि और विष्णुसे है, क्योंकि संहिताके अनुसार यह धारा उन्हीं दोनोंकी है। कांचीपुरम्की टीकाके अनुसार दोनों एक साथ प्रसन्न हों, तभी फल मिलता है।",
+    "en": "In the Namakam the devotee only bowed; now he asks. The Taittirīya Saṃhitā gives the reason. The fire is Rudra, and he has two forms, one terrible and one kindly. The Śatarudriya offering calms the first; the “stream of wealth”, vasor dhārā, gladdens the second. The Chamakam is the mantras of that stream: ghee falls without a break, and the wishes follow one another just so. It opens with Agni and Viṣṇu because, the Saṃhitā says, the stream belongs to both. The Kanchipuram commentary adds that the two must be pleased together for the gifts to come.",
+    "facts": [
+     {
+      "fact": "The fire is Rudra, with a dread and an auspicious body; the Śatarudriya soothes the one, the stream of wealth delights the other; the stream belongs to Agni and Viṣṇu, and the verse to them goes with it",
+      "type": "scripture",
+      "source": "Taittirīya Saṃhitā 5.7.3, Keith's translation: https://sacred-texts.com/hin/yv/yv05.htm",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The stream is offered without a break so that breath and food continue",
+      "type": "scripture",
+      "source": "Taittirīya Saṃhitā 5.4.8, Keith's translation: https://sacred-texts.com/hin/yv/yv05.htm",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Ghee is offered continuously while the mantras from “vājaś ca me” to the eleventh anuvāka are recited; both gods must be equally kind or they do not grant fruits together",
+      "type": "commentary",
+      "source": "The Kanchipuram commentary (R. Muthukrishna Sastri and S. Srinivasa Sarma, following Sāyaṇa, Bhaṭṭa Bhāskara and Abhinavaśaṅkara; English by P. R. Kannan), Chamakam, anuvāka 1: https://sanskritdocuments.org/sites/prkannan/SRI%20RUDRAM%20(WITH%20CHAMAKAM).pdf",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "chamakam.a01.m02": [
+   {
+    "hi": "पहली माँग अन्न है, और उसके साथ उसे पाने और खानेकी अनुमति; भरी थाली भी किस कामकी, यदि खा न सकें? यहाँसे इस अनुवाककी सूची भीतरकी ओर बढ़ती है: काम करनेकी लगन और बुद्धि, सुननेवालोंको भानेवाली वाणी, प्राण, आँख-कान और मन, बल, फिर एक-एक अंग, हड्डी और जोड़। जो आगे कुछ भी माँगेगा, उसके पास पहले भोगनेवाला शरीर तो हो। शतपथ ब्राह्मण कहता है कि यह सब देवताओंने “अपने आत्मासे”, यानी यज्ञसे पाया। इसलिये माँग लेनेकी नहीं, पहले देनेकी है।",
+    "en": "Food is the first wish, and with it the leave to obtain and eat it; what use is a full plate to one who cannot eat? From here the anuvāka's list moves inward: the drive to work and the thought behind it, a voice others like to hear, breath, eye, ear and mind, strength, then each limb, bone and joint. Before anything more can be enjoyed, there must be a body to enjoy it. The gods gained all this, says the Śatapatha Brāhmaṇa, “by our own self”, that is, by the sacrifice. So the asking begins with giving.",
+    "facts": [
+     {
+      "fact": "vāja is food; prasava is permission to obtain and eat it; the later items are the capacity to speak and to listen, breaths, senses, strength, limbs, bones and joints",
+      "type": "commentary",
+      "source": "The Kanchipuram commentary (R. Muthukrishna Sastri and S. Srinivasa Sarma, following Sāyaṇa, Bhaṭṭa Bhāskara and Abhinavaśaṅkara; English by P. R. Kannan), Chamakam, anuvāka 1: https://sanskritdocuments.org/sites/prkannan/SRI%20RUDRAM%20(WITH%20CHAMAKAM).pdf",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The gods asked through whom they would receive their wishes and answered “by our own self”; the sacrifice is the self of the gods and of the sacrificer",
+      "type": "scripture",
+      "source": "Śatapatha Brāhmaṇa 9.3.2.7, Eggeling's translation: https://www.sacred-texts.com/hin/sbr/sbe43/sbe4336.htm",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "chamakam.a01.m15": [
+   {
+    "hi": "बुढ़ापेको लोग टालना चाहते हैं; यहाँ वह माँगा गया है। कांचीपुरम्की टीका इसे बुढ़ापेतक चलनेवाली आयु कहती है। प्रार्थना बीचमें न टूटनेवाले पूरे जीवनकी है, जिसमें बुढ़ापा भी एक देन है।",
+    "en": "People try to put old age off; here it is asked for. The Kanchipuram commentary takes it as a life that lasts until old age. The prayer is for a whole life, not cut short, and in such a life old age too is a gift.",
+    "facts": [
+     {
+      "fact": "āyuḥ and jarā are the span of life and life reaching to old age",
+      "type": "commentary",
+      "source": "The Kanchipuram commentary (R. Muthukrishna Sastri and S. Srinivasa Sarma, following Sāyaṇa, Bhaṭṭa Bhāskara and Abhinavaśaṅkara; English by P. R. Kannan), Chamakam, anuvāka 1: https://sanskritdocuments.org/sites/prkannan/SRI%20RUDRAM%20(WITH%20CHAMAKAM).pdf",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "chamakam.a01.m16": [
+   {
+    "hi": "अंगों और शक्तियोंकी सूचीके बीच “आत्मा” भी माँगा गया है। कांचीपुरम्की टीका यहाँ आत्माका अर्थ परमात्मा करती है, और उसके साथ अच्छा शरीर। यानी भक्त भगवान्‌से केवल वस्तुएँ नहीं, भगवान्‌को भी माँग रहा है; और शरीरको छोड़कर नहीं, उसके साथ।",
+    "en": "In the middle of a list of limbs and powers stands the “self”. The Kanchipuram commentary takes it here as the supreme Self, and beside it a fine body. On this reading the devotee asks God for more than things: he asks for God. And he does so without turning his back on the body.",
+    "facts": [
+     {
+      "fact": "ātmā here is Paramātman; tanū is a fine body",
+      "type": "commentary",
+      "source": "The Kanchipuram commentary (R. Muthukrishna Sastri and S. Srinivasa Sarma, following Sāyaṇa, Bhaṭṭa Bhāskara and Abhinavaśaṅkara; English by P. R. Kannan), Chamakam, anuvāka 1: https://sanskritdocuments.org/sites/prkannan/SRI%20RUDRAM%20(WITH%20CHAMAKAM).pdf",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "chamakam.a02.m01": [
+   {
+    "hi": "शरीर मिल गया; अब समाजमें मनुष्यका स्थान माँगा जाता है: बड़प्पन, सम्मान, बढ़ता घर और वंश, धन, सुगम रास्ते। पर सूची केवल ऊँचे पदपर नहीं रुकती। उसीमें सत्य, श्रद्धा, अच्छे कर्म और ठीक निर्णय भी हैं, और अन्तिम शब्द सद्बुद्धि है। बिना समझके अधिकार किस कामका?",
+    "en": "With a body given, a person's place among others is asked for: eminence, honour, a growing house and family, wealth, easy roads. Yet the list does not stop at high position. Truth, faith, good deeds and sound decisions stand in the same row, and its last word is right judgement. What good is authority without understanding?",
+    "facts": [
+     {
+      "fact": "The anuvāka asks for excellence and lordship, honour, growth of house and lineage, wealth, safe roads, truth, faith, merit and good decisions",
+      "type": "commentary",
+      "source": "The Kanchipuram commentary (R. Muthukrishna Sastri and S. Srinivasa Sarma, following Sāyaṇa, Bhaṭṭa Bhāskara and Abhinavaśaṅkara; English by P. R. Kannan), Chamakam, anuvāka 2: https://sanskritdocuments.org/sites/prkannan/SRI%20RUDRAM%20(WITH%20CHAMAKAM).pdf",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Its last word is sumati",
+      "type": "scripture",
+      "source": "shri-rudram chamakam.a02.m18",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "chamakam.a02.m02": [
+   {
+    "hi": "क्रोध भी वरदान हो सकता है? कांचीपुरम्की टीकाके अनुसार मन्यु मनके भीतरका क्रोध है और भाम बाहर दीखनेवाला। कुछ अवसरोंपर क्रोध जरूरी होता है; माँग ठीक समयपर क्रोध कर सकनेकी है, उसके वशमें हो जानेकी नहीं। उसके साथ ही “अम्भ” माँगा गया है, जिसे टीका ठण्डा, मीठा जल कहती है: आग भी चाहिये और पानी भी। नमकम् भी रुद्रके इसी मन्युको नमस्कार करके शुरू हुआ था।",
+    "en": "Can anger be a blessing? The Kanchipuram commentary explains manyu as anger within the mind and bhāma as anger that shows. Some occasions call for it; the wish is to be able to be angry at the right time, not to be ruled by it. Beside it stands “ambhas”, which the commentary takes as cool, sweet water: one needs the fire and the water too. The Namakam itself began by bowing to this manyu in Rudra.",
+    "facts": [
+     {
+      "fact": "manyu is anger in the mind, bhāma anger shown outwardly; anger is needed on some occasions, and the capacity for it at the right time is asked; ambhas is cool, sweet water",
+      "type": "commentary",
+      "source": "The Kanchipuram commentary (R. Muthukrishna Sastri and S. Srinivasa Sarma, following Sāyaṇa, Bhaṭṭa Bhāskara and Abhinavaśaṅkara; English by P. R. Kannan), Chamakam, anuvāka 2: https://sanskritdocuments.org/sites/prkannan/SRI%20RUDRAM%20(WITH%20CHAMAKAM).pdf",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The Namakam opens with a salutation to Rudra's manyu",
+      "type": "scripture",
+      "source": "shri-rudram namakam.a01.m01",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "chamakam.a02.m07": [
+   {
+    "hi": "धन और बढ़ोतरीके बीच अचानक सत्य और श्रद्धा आ जाते हैं। कांचीपुरम्की टीकाके अनुसार सत्य है सच बोलना, और श्रद्धा है मृत्युके बाद भी लोक होनेका विश्वास। दोनों जुड़े हैं: जो मानता है कि कर्मका फल आगे भी चलता है, वह लाभके लिये झूठ क्यों बोलेगा?",
+    "en": "Between wealth and growth, truth and faith suddenly appear. For the Kanchipuram commentary, truth is speaking truly, and faith is trust that there are worlds after death. The two belong together: why would someone lie for gain, if he believes that what he does goes on with him?",
+    "facts": [
+     {
+      "fact": "satya is speaking the truth; śraddhā is faith in the existence of the worlds after death",
+      "type": "commentary",
+      "source": "The Kanchipuram commentary (R. Muthukrishna Sastri and S. Srinivasa Sarma, following Sāyaṇa, Bhaṭṭa Bhāskara and Abhinavaśaṅkara; English by P. R. Kannan), Chamakam, anuvāka 2: https://sanskritdocuments.org/sites/prkannan/SRI%20RUDRAM%20(WITH%20CHAMAKAM).pdf",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "chamakam.a03.m01": [
+   {
+    "hi": "सुख दो तरहका माँगा गया है: यहाँका और आगेका। कांचीपुरम्की टीका इस अनुवाककी कई जोड़ियोंको ऐसे ही पढ़ती है; परलोकका भला इस लोकके सुखको झूठा नहीं बनाता। बीचमें वे सब सहारे हैं जिनसे सुख टिकता है: मनको शान्ति देनेवाले अपने लोग, संकटमें धीरज, ज्ञान, खेती, नीरोग शरीर, निडरता, अच्छी नींद और अच्छा सबेरा।",
+    "en": "Happiness of two kinds is asked for: here, and in what comes after. The Kanchipuram commentary reads several wishes of this anuvāka in that way; the good of the next world does not make this world's happiness false. Between them come the supports that let happiness last: people who bring peace of mind, firmness in danger, knowledge, farming, health, freedom from fear, good sleep and a good dawn.",
+    "facts": [
+     {
+      "fact": "śam is comfort in this world, mayas in the next; kāma is pleasure in the next world and śreyas what leads to good there; saumanasa is relatives who give peace of mind, dhṛti steadiness in danger",
+      "type": "commentary",
+      "source": "The Kanchipuram commentary (R. Muthukrishna Sastri and S. Srinivasa Sarma, following Sāyaṇa, Bhaṭṭa Bhāskara and Abhinavaśaṅkara; English by P. R. Kannan), Chamakam, anuvāka 3: https://sanskritdocuments.org/sites/prkannan/SRI%20RUDRAM%20(WITH%20CHAMAKAM).pdf",
+      "check": "corrected",
+      "was": "placed priya and anukāma in “this world”, which the source does not say"
+     }
+    ]
+   }
+  ],
+  "chamakam.a03.m06": [
+   {
+    "hi": "वस्तुओंके बीच यहाँ मनुष्य माँगे गये हैं: एक जो राह दिखाये, एक जो सँभाले। कांचीपुरम्की टीका पहलेको आचार्य और दूसरेको पिता-जैसा रक्षक बताती है। इनके बिना मिला हुआ धन भी ठीक काममें कैसे लगेगा?",
+    "en": "Among so many things, here people are asked for: one to show the way and one to keep us safe. The Kanchipuram commentary sees in the first a teacher and in the second a protector, such as a father. Without them, how would even wealth be put to good use?",
+    "facts": [
+     {
+      "fact": "yantā is the teacher who instructs; dhartā is a protector such as the father",
+      "type": "commentary",
+      "source": "The Kanchipuram commentary (R. Muthukrishna Sastri and S. Srinivasa Sarma, following Sāyaṇa, Bhaṭṭa Bhāskara and Abhinavaśaṅkara; English by P. R. Kannan), Chamakam, anuvāka 3: https://sanskritdocuments.org/sites/prkannan/SRI%20RUDRAM%20(WITH%20CHAMAKAM).pdf",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "chamakam.a03.m12": [
+   {
+    "hi": "ऋत और अमृत एक साथ माँगे गये हैं। कांचीपुरम्की टीकाके अनुसार ऋत यज्ञ आदि कर्म हैं और अमृत उनका फल। फल चाहिये, तो उसे लानेवाला कर्म भी चाहिये; भक्त केवल फल नहीं माँगता।",
+    "en": "Ṛta and amṛta are asked for together. In the Kanchipuram commentary, ṛta is sacrifice and other such works, and amṛta is their fruit. Whoever wants the fruit needs the work that brings it; the devotee does not ask for the fruit alone.",
+    "facts": [
+     {
+      "fact": "ṛta is rites such as yajña, amṛta their fruit; ayakṣma and anāmaya are freedom from serious and ordinary disease",
+      "type": "commentary",
+      "source": "The Kanchipuram commentary (R. Muthukrishna Sastri and S. Srinivasa Sarma, following Sāyaṇa, Bhaṭṭa Bhāskara and Abhinavaśaṅkara; English by P. R. Kannan), Chamakam, anuvāka 3: https://sanskritdocuments.org/sites/prkannan/SRI%20RUDRAM%20(WITH%20CHAMAKAM).pdf",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "chamakam.a04.m01": [
+   {
+    "hi": "यह रसोई और खेतका अनुवाक है: दूध, घी, मधु, वर्षा, उपजाऊ भूमि, फिर बारह अनाज नाम लेकर। वेदकी प्रार्थना उड़द और मसूरको भी छोटा नहीं मानती। पर अन्नके साथ पहले ही मीठी वाणी माँग ली गयी है। तैत्तिरीय संहिता कहती है कि इन मन्त्रोंमें अन्न और भूख न लगना इसलिये माँगे जाते हैं कि वे अन्नका ही रूप हैं।",
+    "en": "This is the anuvāka of the kitchen and the field: milk, ghee, honey, rain, good land, then twelve grains, each by name. Vedic prayer does not think black gram or lentils too small to mention. Yet beside food, at the very start, kind speech is asked for. The Taittirīya Saṃhitā says that food and freedom from hunger are prayed for here because they are the very form of food.",
+    "facts": [
+     {
+      "fact": "ūrj is food, sūnṛtā good speech; the grains run from rice to wild rice",
+      "type": "commentary",
+      "source": "The Kanchipuram commentary (R. Muthukrishna Sastri and S. Srinivasa Sarma, following Sāyaṇa, Bhaṭṭa Bhāskara and Abhinavaśaṅkara; English by P. R. Kannan), Chamakam, anuvāka 4: https://sanskritdocuments.org/sites/prkannan/SRI%20RUDRAM%20(WITH%20CHAMAKAM).pdf",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Twelve grains are named: rice, barley, black gram, sesame, green gram, chickpeas, wheat, lentils, millet, fine grain, śyāmāka, wild rice",
+      "type": "scripture",
+      "source": "shri-rudram chamakam.a04.m12–m17",
+      "check": "confirmed"
+     },
+     {
+      "fact": "“Food for me, freedom from hunger for me” is the form of food",
+      "type": "scripture",
+      "source": "Taittirīya Saṃhitā 5.4.8, Keith's translation: https://sacred-texts.com/hin/yv/yv05.htm",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "chamakam.a04.m04": [
+   {
+    "hi": "भोजन माँगा, तो अकेले खानेके लिये नहीं। सग्धि अपनोंके साथ बैठकर खाना है और सपीति साथ पीना। इस प्रार्थनामें साथ बैठनेवाले भी समृद्धिका हिस्सा हैं।",
+    "en": "Food was asked for, but not to be eaten alone. Sagdhi is sitting down to eat with one's own people, and sapīti is drinking together. In this prayer, those who share the meal are part of the plenty.",
+    "facts": [
+     {
+      "fact": "sagdhi is eating with relatives, sapīti drinking together",
+      "type": "commentary",
+      "source": "The Kanchipuram commentary (R. Muthukrishna Sastri and S. Srinivasa Sarma, following Sāyaṇa, Bhaṭṭa Bhāskara and Abhinavaśaṅkara; English by P. R. Kannan), Chamakam, anuvāka 4: https://sanskritdocuments.org/sites/prkannan/SRI%20RUDRAM%20(WITH%20CHAMAKAM).pdf",
+      "check": "confirmed"
+     },
+     {
+      "fact": "sagdhi: a common meal",
+      "type": "language",
+      "source": "Monier-Williams 1899, sa-gdhi (VS., TS.)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "chamakam.a04.m09": [
+   {
+    "hi": "ये शब्द एक सीढ़ी-जैसे हैं: बहुत, और अधिक, पूरा, और अधिक पूरा, फिर कभी न घटनेवाला। कांचीपुरम्की टीका यहाँसे “अक्षिति” तक अनाजकी बढ़तीकी सात अवस्थाएँ देखती है, हर एक पहलीसे ऊँची। माँग एक बार भर जानेकी नहीं, खाली न होनेकी है।",
+    "en": "These words climb like a ladder: much, more, full, fuller, and then what never runs out. From here to “akṣiti” the Kanchipuram commentary sees seven stages in the growth of grain, each higher than the one before. The wish goes beyond being filled once; it is never to be empty.",
+    "facts": [
+     {
+      "fact": "vibhu, prabhu, bahu, bhūyaḥ, pūrṇam, pūrṇataram and akṣiti are seven rising stages of growing grain",
+      "type": "commentary",
+      "source": "The Kanchipuram commentary (R. Muthukrishna Sastri and S. Srinivasa Sarma, following Sāyaṇa, Bhaṭṭa Bhāskara and Abhinavaśaṅkara; English by P. R. Kannan), Chamakam, anuvāka 4: https://sanskritdocuments.org/sites/prkannan/SRI%20RUDRAM%20(WITH%20CHAMAKAM).pdf",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "chamakam.a05.m01": [
+   {
+    "hi": "सबसे साधारण चीजोंसे शुरुआत है: पत्थर और मिट्टी। फिर पर्वत, बालू, वृक्ष, धातुएँ, आग, पानी और जड़ी-बूटियाँ आती हैं; उसके बाद घर, काम करनेकी शक्ति और लक्ष्यतक पहुँचना। जिस धरतीपर हम रोज चलते हैं, उसे भी यहाँ माँगकर लिया जाता है, पहलेसे अपना मानकर नहीं। कांचीपुरम्की टीकाके अनुसार “गिरि” पूजनीय पर्वत हैं और “पर्वत” साधारण पहाड़।",
+    "en": "It starts with the plainest things: stone and clay. Mountains, sand, trees, metals, fire, water and herbs follow, and after them a home, the strength to work, and arrival at one's goal. Even the ground we walk on every day is asked for here, not taken as already ours. For the Kanchipuram commentary, giri means the mountains that are worshipped and parvata the ordinary ones.",
+    "facts": [
+     {
+      "fact": "giri are mountains worthy of worship, parvata ordinary mountains; the list goes on to metals, fire, water, plants, then dwelling, rites, capacity and attainment",
+      "type": "commentary",
+      "source": "The Kanchipuram commentary (R. Muthukrishna Sastri and S. Srinivasa Sarma, following Sāyaṇa, Bhaṭṭa Bhāskara and Abhinavaśaṅkara; English by P. R. Kannan), Chamakam, anuvāka 5: https://sanskritdocuments.org/sites/prkannan/SRI%20RUDRAM%20(WITH%20CHAMAKAM).pdf",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "chamakam.a05.m09": [
+   {
+    "hi": "गाँवके पशु हमारे पालतू हैं; वनके पशु तो नहीं। फिर भी दोनों एक साँसमें माँगे गये हैं, और यहीं “यज्ञसे प्राप्त हों” कहा जाता है। जंगल भी उस सम्पदाका हिस्सा है जो छीनकर नहीं, यज्ञके रास्ते मिलती है।",
+    "en": "Village animals are ours to keep; the animals of the forest are not. Still, both are asked for in one breath, and it is here that the words “through the sacrifice” are spoken. The forest too belongs to the wealth that comes by way of sacrifice, not by grabbing.",
+    "facts": [
+     {
+      "fact": "Domestic and forest animals are asked for together, and the words “yajñena kalpantām” stand with them",
+      "type": "scripture",
+      "source": "shri-rudram chamakam.a05.m09, with The Kanchipuram commentary (R. Muthukrishna Sastri and S. Srinivasa Sarma, following Sāyaṇa, Bhaṭṭa Bhāskara and Abhinavaśaṅkara; English by P. R. Kannan), Chamakam, anuvāka 5: https://sanskritdocuments.org/sites/prkannan/SRI%20RUDRAM%20(WITH%20CHAMAKAM).pdf",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "chamakam.a05.m13": [
+   {
+    "hi": "धरतीकी चीजें गिनकर बात अपने कामपर आती है। कांचीपुरम्की टीका इसे अग्निहोत्र आदि कर्म, उन्हें करनेकी सामर्थ्य और उनका फल बताती है; अगली पंक्तिमें सुख, उसका साधन और उसकी प्राप्ति है। चीजें मिल जाना अन्त नहीं: उनसे कुछ अच्छा करना है, और करनेकी शक्ति भी माँगनी है।",
+    "en": "After the things of the earth, the prayer turns to our own work. The Kanchipuram commentary explains it as rites such as the Agnihotra, the ability to perform them, and their fruit; the next line adds the joys sought, the way to them and their attainment. Having things is not the end. Something good must be done with them, and the strength for that must be asked for too.",
+    "facts": [
+     {
+      "fact": "karma is rites such as Agnihotra, śakti the ability to perform them, artha their benefit; then pleasures, the means to them and their attainment",
+      "type": "commentary",
+      "source": "The Kanchipuram commentary (R. Muthukrishna Sastri and S. Srinivasa Sarma, following Sāyaṇa, Bhaṭṭa Bhāskara and Abhinavaśaṅkara; English by P. R. Kannan), Chamakam, anuvāka 5: https://sanskritdocuments.org/sites/prkannan/SRI%20RUDRAM%20(WITH%20CHAMAKAM).pdf",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "chamakam.a06.m01": [
+   {
+    "hi": "अबतक वस्तुएँ माँगी गयीं; अब देनेवाले स्वयं माँगे जाते हैं। अग्निसे प्रजापतितक हर देवताके साथ इन्द्रका नाम लौटता है, इसलिये ये “अर्धेन्द्र” कहलाते हैं: आधा भाग इन्द्रका। कांचीपुरम्की टीका कारण देती है कि इन्द्रका भोग हर देवताके बराबर है। तैत्तिरीय संहिता कहती है कि इन्द्रका नाम बादमें आनेसे यजमानके ऊपर बल रखा जाता है। शतपथ ब्राह्मणके अनुसार ये मिलकर “सब कुछ” हैं: कोई शक्ति छूटती नहीं।",
+    "en": "So far things were asked for; now it is the givers themselves. From Agni to Prajāpati, Indra's name comes back with every god, and so these are called ardhendra, “half Indra's”. The Kanchipuram commentary gives the reason: Indra's share is equal to that of each. Because Indra is named second, says the Taittirīya Saṃhitā, strength is set at the top. For the Śatapatha Brāhmaṇa, these offerings together are “everything here”: no power is left out.",
+    "facts": [
+     {
+      "fact": "Indra is named with each god because he enjoys a share equal to each",
+      "type": "commentary",
+      "source": "The Kanchipuram commentary (R. Muthukrishna Sastri and S. Srinivasa Sarma, following Sāyaṇa, Bhaṭṭa Bhāskara and Abhinavaśaṅkara; English by P. R. Kannan), Chamakam, anuvāka 6: https://sanskritdocuments.org/sites/prkannan/SRI%20RUDRAM%20(WITH%20CHAMAKAM).pdf",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Indra is half of all and a match for them; being named later, he puts strength at the top",
+      "type": "scripture",
+      "source": "Taittirīya Saṃhitā 5.4.8, Keith's translation: https://sacred-texts.com/hin/yv/yv05.htm",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The ardhendra libations are everything here; the name means half-Indra",
+      "type": "scripture",
+      "source": "Śatapatha Brāhmaṇa 9.3.2.9, Eggeling's translation: https://www.sacred-texts.com/hin/sbr/sbe43/sbe4336.htm",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "chamakam.a06.m17": [
+   {
+    "hi": "दिशाओंमें ऊपरकी दिशा तो आ ही गयी थी; फिर उसे अलग क्यों कहा? कांचीपुरम्की टीकाके अनुसार इसलिये कि वह दूसरी दिशाओंसे अधिक महत्त्वकी है।",
+    "en": "The directions had already been named, and upward is one of them; why name it again? Because, says the Kanchipuram commentary, it matters more than the others.",
+    "facts": [
+     {
+      "fact": "The upward direction is mentioned separately because it is more important than the other directions",
+      "type": "commentary",
+      "source": "The Kanchipuram commentary (R. Muthukrishna Sastri and S. Srinivasa Sarma, following Sāyaṇa, Bhaṭṭa Bhāskara and Abhinavaśaṅkara; English by P. R. Kannan), Chamakam, anuvāka 6: https://sanskritdocuments.org/sites/prkannan/SRI%20RUDRAM%20(WITH%20CHAMAKAM).pdf",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "chamakam.a07.m01": [
+   {
+    "hi": "अब माँगी जानेवाली चीजें घरकी नहीं, यज्ञकी हैं। सोमयागमें देवताओंके लिये सोमके प्याले भरे जाते थे; उन्हें “ग्रह” कहते थे। यह अनुवाक उन्हें एक-एक करके गिनता है। कांचीपुरम्की टीका बताती है कि रश्मि स्वयं प्याला नहीं है; उसका नाम इसलिये आया कि उससे अदाभ्य ग्रह उठाया जाता है। शतपथ ब्राह्मणके अनुसार ये प्याले ही यज्ञ हैं। भक्त अब केवल पाना नहीं, देनेके साधन भी चाहता है।",
+    "en": "What is asked for now belongs to the sacrifice, not the house. At the soma sacrifice, cups of soma were drawn for the gods; these were the grahas, and this anuvāka counts them one by one. The raśmi, the Kanchipuram commentary notes, is not itself a cup; it is named because the adābhya cup is taken up with it. For the Śatapatha Brāhmaṇa, these cups are the sacrifice. The devotee no longer wants only to receive; he asks for the means of giving.",
+    "facts": [
+     {
+      "fact": "aṃśu, adābhya and the rest are the cups called grahas in the soma sacrifice; raśmi is not a graha but is used to take up the adābhya",
+      "type": "commentary",
+      "source": "The Kanchipuram commentary (R. Muthukrishna Sastri and S. Srinivasa Sarma, following Sāyaṇa, Bhaṭṭa Bhāskara and Abhinavaśaṅkara; English by P. R. Kannan), Chamakam, anuvāka 7: https://sanskritdocuments.org/sites/prkannan/SRI%20RUDRAM%20(WITH%20CHAMAKAM).pdf",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The grahas, cups of soma for the deities, are sacrifice",
+      "type": "scripture",
+      "source": "Śatapatha Brāhmaṇa 9.3.2.10, Eggeling's translation: https://www.sacred-texts.com/hin/sbr/sbe43/sbe4336.htm",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ]
+ },
+ "skip": {
+  "namakam.a11.m09": "the refrain of the eleventh anuvāka, opened at namakam.a11.m01",
+  "namakam.uttara.u4": "second half of the verse opened at namakam.uttara.u3",
+  "namakam.uttara.shanti": "closing words; the threefold peace is in the footnote",
+  "chamakam.a01.m03": "part of the list opened at chamakam.a01.m02",
+  "chamakam.a01.m04": "part of the list opened at chamakam.a01.m02",
+  "chamakam.a01.m05": "part of the list opened at chamakam.a01.m02",
+  "chamakam.a01.m06": "part of the list opened at chamakam.a01.m02",
+  "chamakam.a01.m07": "part of the list opened at chamakam.a01.m02",
+  "chamakam.a01.m08": "part of the list opened at chamakam.a01.m02",
+  "chamakam.a01.m09": "part of the list opened at chamakam.a01.m02",
+  "chamakam.a01.m10": "part of the list opened at chamakam.a01.m02",
+  "chamakam.a01.m11": "part of the list opened at chamakam.a01.m02",
+  "chamakam.a01.m12": "part of the list opened at chamakam.a01.m02",
+  "chamakam.a01.m13": "part of the list opened at chamakam.a01.m02",
+  "chamakam.a01.m14": "part of the list opened at chamakam.a01.m02",
+  "chamakam.a01.m17": "part of the list opened at chamakam.a01.m02",
+  "chamakam.a01.m18": "part of the list opened at chamakam.a01.m02",
+  "chamakam.a02.m03": "part of the list opened at chamakam.a02.m01",
+  "chamakam.a02.m04": "part of the list opened at chamakam.a02.m01",
+  "chamakam.a02.m05": "part of the list opened at chamakam.a02.m01",
+  "chamakam.a02.m06": "part of the list opened at chamakam.a02.m01",
+  "chamakam.a02.m08": "part of the list opened at chamakam.a02.m01",
+  "chamakam.a02.m09": "part of the list opened at chamakam.a02.m01",
+  "chamakam.a02.m10": "part of the list opened at chamakam.a02.m01",
+  "chamakam.a02.m11": "part of the list opened at chamakam.a02.m01",
+  "chamakam.a02.m12": "part of the list opened at chamakam.a02.m01",
+  "chamakam.a02.m13": "part of the list opened at chamakam.a02.m01",
+  "chamakam.a02.m14": "part of the list opened at chamakam.a02.m01",
+  "chamakam.a02.m15": "part of the list opened at chamakam.a02.m01",
+  "chamakam.a02.m16": "part of the list opened at chamakam.a02.m01",
+  "chamakam.a02.m17": "part of the list opened at chamakam.a02.m01",
+  "chamakam.a02.m18": "part of the list opened at chamakam.a02.m01",
+  "chamakam.a03.m02": "part of the list opened at chamakam.a03.m01",
+  "chamakam.a03.m03": "part of the list opened at chamakam.a03.m01",
+  "chamakam.a03.m04": "part of the list opened at chamakam.a03.m01",
+  "chamakam.a03.m05": "part of the list opened at chamakam.a03.m01",
+  "chamakam.a03.m07": "part of the list opened at chamakam.a03.m01",
+  "chamakam.a03.m08": "part of the list opened at chamakam.a03.m01",
+  "chamakam.a03.m09": "part of the list opened at chamakam.a03.m01",
+  "chamakam.a03.m10": "part of the list opened at chamakam.a03.m01",
+  "chamakam.a03.m11": "part of the list opened at chamakam.a03.m01",
+  "chamakam.a03.m13": "part of the list opened at chamakam.a03.m01",
+  "chamakam.a03.m14": "part of the list opened at chamakam.a03.m01",
+  "chamakam.a03.m15": "part of the list opened at chamakam.a03.m01",
+  "chamakam.a04.m02": "part of the list opened at chamakam.a04.m01",
+  "chamakam.a04.m03": "part of the list opened at chamakam.a04.m01",
+  "chamakam.a04.m05": "part of the list opened at chamakam.a04.m01",
+  "chamakam.a04.m06": "part of the list opened at chamakam.a04.m01",
+  "chamakam.a04.m07": "part of the list opened at chamakam.a04.m01",
+  "chamakam.a04.m08": "part of the list opened at chamakam.a04.m01",
+  "chamakam.a04.m10": "part of the list opened at chamakam.a04.m01",
+  "chamakam.a04.m11": "part of the list opened at chamakam.a04.m01",
+  "chamakam.a04.m12": "part of the list opened at chamakam.a04.m01",
+  "chamakam.a04.m13": "part of the list opened at chamakam.a04.m01",
+  "chamakam.a04.m14": "part of the list opened at chamakam.a04.m01",
+  "chamakam.a04.m15": "part of the list opened at chamakam.a04.m01",
+  "chamakam.a04.m16": "part of the list opened at chamakam.a04.m01",
+  "chamakam.a04.m17": "part of the list opened at chamakam.a04.m01",
+  "chamakam.a05.m02": "part of the list opened at chamakam.a05.m01",
+  "chamakam.a05.m03": "part of the list opened at chamakam.a05.m01",
+  "chamakam.a05.m04": "part of the list opened at chamakam.a05.m01",
+  "chamakam.a05.m05": "part of the list opened at chamakam.a05.m01",
+  "chamakam.a05.m06": "part of the list opened at chamakam.a05.m01",
+  "chamakam.a05.m07": "part of the list opened at chamakam.a05.m01",
+  "chamakam.a05.m08": "part of the list opened at chamakam.a05.m01",
+  "chamakam.a05.m10": "part of the list opened at chamakam.a05.m01",
+  "chamakam.a05.m11": "part of the list opened at chamakam.a05.m01",
+  "chamakam.a05.m12": "part of the list opened at chamakam.a05.m01",
+  "chamakam.a05.m14": "part of the list opened at chamakam.a05.m01",
+  "chamakam.a06.m02": "part of the list opened at chamakam.a06.m01",
+  "chamakam.a06.m03": "part of the list opened at chamakam.a06.m01",
+  "chamakam.a06.m04": "part of the list opened at chamakam.a06.m01",
+  "chamakam.a06.m05": "part of the list opened at chamakam.a06.m01",
+  "chamakam.a06.m06": "part of the list opened at chamakam.a06.m01",
+  "chamakam.a06.m07": "part of the list opened at chamakam.a06.m01",
+  "chamakam.a06.m08": "part of the list opened at chamakam.a06.m01",
+  "chamakam.a06.m09": "part of the list opened at chamakam.a06.m01",
+  "chamakam.a06.m10": "part of the list opened at chamakam.a06.m01",
+  "chamakam.a06.m11": "part of the list opened at chamakam.a06.m01",
+  "chamakam.a06.m12": "part of the list opened at chamakam.a06.m01",
+  "chamakam.a06.m13": "part of the list opened at chamakam.a06.m01",
+  "chamakam.a06.m14": "part of the list opened at chamakam.a06.m01",
+  "chamakam.a06.m15": "part of the list opened at chamakam.a06.m01",
+  "chamakam.a06.m16": "part of the list opened at chamakam.a06.m01",
+  "chamakam.a06.m18": "part of the list opened at chamakam.a06.m01",
+  "chamakam.a07.m02": "part of the list opened at chamakam.a07.m01",
+  "chamakam.a07.m03": "part of the list opened at chamakam.a07.m01",
+  "chamakam.a07.m04": "part of the list opened at chamakam.a07.m01",
+  "chamakam.a07.m05": "part of the list opened at chamakam.a07.m01"
+ },
+ "checked": true,
+ "applied": true
+}

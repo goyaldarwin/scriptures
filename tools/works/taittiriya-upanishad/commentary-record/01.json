@@ -1,0 +1,781 @@
+{
+ "notes": {
+  "1.1.1": [
+   {
+    "hi": "पाठ आरम्भ होनेसे पहले हर ओरसे मंगल माँगा जाता है। पर नमस्कार वायुको क्यों? ब्रह्म आँखसे नहीं दीखता, पर साँस इसी क्षण अनुभवमें आ रही है; शंकराचार्य कहते हैं कि वह हमारे इतने पास है कि बीचमें कुछ भी नहीं। खोज उसीसे शुरू होती है जो सबसे निकट है। शिष्य अपने लिये सीखनेकी शक्ति माँगता है और गुरुके लिये कहनेकी; अकेले किसीसे यह काम नहीं होता। शंकराचार्यके अनुसार “शान्ति” तीन बार इसलिये है कि तीन तरहके विघ्न शान्त हों: अपने भीतरके, दूसरे प्राणियोंसे आनेवाले और देवताओंकी ओरसे आनेवाले। मध्वाचार्यके अनुसार इन्हीं वचनोंसे भृगुने भगवान् विष्णुकी स्तुति की थी।",
+    "en": "Before the lesson begins, goodwill is asked from every side. But why bow to the wind? Brahman is not seen by the eye, yet the breath can be felt at this very moment; it is so near, says Śaṅkara, that nothing stands between. The search begins with what is closest. The student asks for the power to learn, and for the teacher the power to speak; neither can do this work alone. Peace is said three times, for Śaṅkara, to quiet three kinds of hindrance: those within us, those from other beings and those from the gods. For Madhva, these are the words with which Bhṛgu praised Lord Viṣṇu.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: Vāyu is called the visible Brahman because, compared with the eye and the rest, he is near and without anything between",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 1.1 (bhashya/taittiriya-upanishad.txt, ## 1.1.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: may Brahman protect the student by joining him to knowledge, and the teacher by giving him the power to speak",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 1.1 (bhashya/taittiriya-upanishad.txt, ## 1.1.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: peace is said three times to quiet the hindrances that come from oneself, from beings and from the gods",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 1.1 (bhashya/taittiriya-upanishad.txt, ## 1.1.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: with these very sentences, beginning śaṃ no mitraḥ, Bhṛgu praised Hari",
+      "type": "commentary",
+      "source": "Madhva's Taittirīya-bhāṣya on 1.1, its quotation of the Yajuḥsaṃhitā, “śannomitrādibhir vākyais tair eva harim astuvat” (bhashya/taittiriya-upanishad.txt, ## 1.1.1, Setutila edition)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.2.1": [
+   {
+    "hi": "आगे बहुत बड़ी बातें आनेवाली हैं, पर पाठ शुरू होता है इससे कि शब्द बोला कैसे जाय। वेद मुँहसे कानतक चला है, इसलिये हर ध्वनिकी सँभाल विद्याकी ही सँभाल थी। छहों बातें सीधी-सादी हैं: कौन-सा वर्ण, किस स्वरमें, कितना लम्बा, कितने जोरसे, कितनी समतासे, और एक वर्ण दूसरेसे कैसे मिले। यह अन्तिम बात, मेल, अगले अनुवाकमें ध्यानका द्वार बन जायेगी। मध्वाचार्यके अनुसार इन छहोंमें भगवान् विष्णु ही बसे हैं, और वर्ण आदि उन्हींके नाम हैं।",
+    "en": "Great things are to come, yet the lesson starts with how to say a word. The Veda was handed from mouth to ear, so care for each sound was care for the teaching itself. The six points are quite practical: which sound, at what pitch, how long, with how much force, how evenly, and how one sound meets the next. That last point, the joining, becomes a doorway to meditation in the next lesson. For Madhva, Lord Viṣṇu himself dwells in all six, and “sound”, “accent” and the rest are names of his.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the six are the letters, the accents, the lengths, the effort of utterance, even utterance, and the joining of sounds, that is, saṃhitā",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 1.2 (bhashya/taittiriya-upanishad.txt, ## 1.2.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The next lesson teaches the meditation on saṃhitā, the joining of sounds",
+      "type": "scripture",
+      "source": "taittiriya-upanishad 1.3.1",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The Vedas were learnt by hearing and repeating them from a teacher",
+      "type": "tradition",
+      "source": "taittiriya-upanishad 1.11.1 (the teacher has the pupil learn the Veda) with Śaṅkara's bhāṣya there, “anūcya adhyāpya” (bhashya/taittiriya-upanishad.txt, ## 1.11.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: Viṣṇu's form present in the letters and the rest is known by the names varṇa and so on",
+      "type": "commentary",
+      "source": "Madhva's Taittirīya-bhāṣya on 1.2, “viṣṇor varṇādisaṃsthaṃ ca” (bhashya/taittiriya-upanishad.txt, ## 1.2.1, Setutila edition)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.3.1": [
+   {
+    "hi": "दो वर्ण मिलते हैं तो बीचमें एक मेल बनता है। उपनिषद् कहती है कि यही मेल हर जगह देखो: पृथ्वी और द्युलोक, अग्नि और सूर्य, गुरु और शिष्य, माता और पिता, नीचेका और ऊपरका जबड़ा। हर जोड़ीमें एक मिलनेकी जगह है और एक जोड़नेवाला। शंकराचार्य बताते हैं कि आरम्भ ऐसे क्यों है: जो मन लम्बे समयसे पाठमें डूबा है, उसे एकदम गहरे अर्थमें नहीं उतारा जा सकता; इसलिये पाठकी ही सबसे पासकी चीजसे उसे भीतर ले जाया जाता है। मध्वाचार्यके अनुसार इन पाँचोंमें भगवान् विष्णुके पाँच रूपोंका ध्यान करना है, नारायणसे अनिरुद्धतक।",
+    "en": "When two sounds meet, a joining is made between them. See this joining everywhere, says the Upaniṣad: earth and heaven, fire and sun, teacher and pupil, mother and father, the lower jaw and the upper. Each pair has a place where it meets and something that joins it. Śaṅkara explains why one begins here: a mind long steeped in reciting cannot be taken down all at once into the deeper meaning, so it is led in through what lies closest to the recited text. For Madhva, five forms of Lord Viṣṇu, from Nārāyaṇa to Aniruddha, are to be meditated on in the five.",
+    "facts": [
+     {
+      "fact": "The five joinings are of the worlds, the lights, learning, offspring and the body, each with a prior form, a later form, a junction and a link",
+      "type": "scripture",
+      "source": "taittiriya-upanishad 1.3.1–1.3.4",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: an understanding steeped in the text cannot suddenly be brought down to knowledge of the meaning, so a vision close to the text itself is taught first",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 1.3 (bhashya/taittiriya-upanishad.txt, ## 1.3.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: the forms of Viṣṇu from Nārāyaṇa to Aniruddha are to be meditated on in the five, the worlds and the rest",
+      "type": "commentary",
+      "source": "Madhva's Taittirīya-bhāṣya on 1.2–1.3, “nārāyaṇādirūpāṇi lokādiṣu ca pañcasu” (bhashya/taittiriya-upanishad.txt, ## 1.2.1, Setutila edition)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.3.2": [
+   {
+    "hi": "लोकों और ज्योतियोंसे उतरकर मेल अब पाठशालामें आता है। गुरु और शिष्य दो अलग वर्णोंकी तरह हैं; विद्या वह जगह है जहाँ वे मिलते हैं, और पढ़ाना उन्हें जोड़ता है। तो विद्या किसी एककी जेबमें बन्द चीज नहीं। वह दो लोगोंके बीच जीती है, जब एक कहता है और दूसरा सुनता है। आरम्भमें यश और तेज “हम दोनोंको साथ-साथ” क्यों माँगे गये थे, यह यहाँ समझमें आता है।",
+    "en": "From worlds and lights the joining comes down to the classroom. Teacher and pupil are like two separate sounds; knowledge is the place where they meet, and teaching joins them. Knowledge, then, is not something locked in one person's pocket. It lives between two people, when one speaks and the other listens. Here we see why fame and radiance were asked for at the start for “both of us together”.",
+    "facts": [
+     {
+      "fact": "The teacher is the prior form, the pupil the later form, knowledge the junction, teaching the link",
+      "type": "scripture",
+      "source": "taittiriya-upanishad 1.3.2; Śaṅkara's bhāṣya explains the junction as that in which the two are joined and the link as that by which they are joined (bhashya/taittiriya-upanishad.txt, ## 1.3.1 and ## 1.3.2)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The lesson opens by asking fame and the radiance of sacred learning for teacher and pupil together",
+      "type": "scripture",
+      "source": "taittiriya-upanishad 1.3.1",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.3.4": [
+   {
+    "hi": "अन्तका मेल सबसे पास है: दो जबड़े, जीभ, और उनके बीच जन्म लेती वाणी। जो ढाँचा पृथ्वी और स्वर्गमें है, वही अपने मुँहमें भी है। यहाँ “जानना” एक बार सुन लेना नहीं। शंकराचार्य इसे गुरु या राजाकी लगातार सेवासे समझाते हैं: मन एक ही बातपर बना रहे, बीचमें दूसरा विचार न घुसे। फल भी वैसा ही है। जो मेलका ध्यान करता है, वह स्वयं जुड़ता है — सन्तान, पशु, अन्न, तेज और स्वर्गसे।",
+    "en": "The last joining is the nearest: two jaws, the tongue, and speech born between them. The pattern of earth and heaven is there in one's own mouth. To “know” here is not to hear it once. Śaṅkara explains it by the steady attendance one gives a teacher or a king: the mind stays with one thing, and no other thought slips in. The fruit has the same shape. Whoever meditates on joining is himself joined, with children, cattle, food, radiance and heaven.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: upāsanā is an unbroken flow of one and the same thought, unmixed with others; in common speech one who constantly attends a teacher or a king is said to do upāsanā",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 1.3 (bhashya/taittiriya-upanishad.txt, ## 1.3.2)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "He who knows the great joinings is joined with offspring, cattle, radiance, food and the heavenly world",
+      "type": "scripture",
+      "source": "taittiriya-upanishad 1.3.4",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.4.1": [
+   {
+    "hi": "जो सुना, वही हाथसे निकल जाय तो सुनना किस कामका? इसलिये पहले ऐसी बुद्धि माँगी जाती है जो बातको पकड़ सके; फिर समर्थ शरीर, मीठी वाणी और खूब सुननेवाले कान। शंकराचार्यके अनुसार यह सब इसलिये है कि शरीर और इन्द्रियाँ आत्मज्ञानके योग्य बनें। अन्तमें बड़ा सहज-सा डर बोलता है, भूल जानेका: जो सुना है, उसे बचाये रखिये। शंकराचार्य यह प्रार्थना ॐसे मानते हैं। मध्वाचार्यके अनुसार यह वेदोंके स्वामी भगवान् विष्णुसे है; वे वेदमें बसते हैं, इसीलिये “ब्रह्मके कोश” कहलाते हैं।",
+    "en": "What use is hearing if what was heard slips away? So the student first asks for a mind that can hold it; then for an able body, a sweet tongue and ears that hear much. All this, says Śaṅkara, is so that body and senses may become fit for knowing the Self. At the end a very natural fear speaks, the fear of forgetting: guard what I have heard. Śaṅkara takes the prayer as made to Om. For Madhva it is made to Lord Viṣṇu, master of the Vedas, who is called the “sheath of Brahman” because he dwells in the Veda.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the sense is that the body and senses be fit for Self-knowledge, and wisdom is asked for that same end",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 1.4 (bhashya/taittiriya-upanishad.txt, ## 1.4.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: “guard what I have learnt” asks for the gaining and the not-forgetting of knowledge",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 1.4 (bhashya/taittiriya-upanishad.txt, ## 1.4.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: Om is what is praised and prayed to here",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 1.4 (bhashya/taittiriya-upanishad.txt, ## 1.4.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: the one who takes every form is Hari, lord of the Vedas; Viṣṇu is called brahmakośa because he dwells in the Veda",
+      "type": "commentary",
+      "source": "Madhva's Taittirīya-bhāṣya on 1.4, “chandasām adhipo hariḥ”, “vedāvāsatvato viṣṇur brahmakośa iti smṛtaḥ” (bhashya/taittiriya-upanishad.txt, ## 1.2.1, Setutila edition)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.4.2": [
+   {
+    "hi": "वस्त्र, गौएँ, अन्न, पान — उपनिषद् यह माँगनेमें झिझकती नहीं। पर क्रम देखने योग्य है। शंकराचार्य कहते हैं: पहले बुद्धि, तब धन; क्योंकि बुद्धिहीनके पास आया धन अनर्थ ही करता है। धनका उपयोग भी वे बताते हैं: उससे शुभ कर्म होते हैं, कर्मसे पुराने पाप घटते हैं, और तब ज्ञान चमकता है। इसके बाद गुरुकी असली चाह आती है, और वह सोना नहीं, शिष्य हैं: संयमी और शान्त मनवाले। “स्वाहा” के साथ हर वचन अग्निमें आहुति है। मध्वाचार्यके अनुसार यहाँ गोविन्दसे सनातन श्रीको लानेकी प्रार्थना है।",
+    "en": "Clothes, cows, food and drink: the Upaniṣad is not shy of asking for them. But look at the order. First wisdom, then wealth, says Śaṅkara, for wealth that comes to the unwise only does harm. He also says what it is for: wealth serves good works, works wear away old wrongs, and then knowledge shines out. After this comes what the teacher really longs for, and it is not gold but students, self-controlled and calm of mind. With each “svāhā” the words become an offering in the fire. For Madhva, Govinda is asked here to bring the eternal Śrī.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: prosperity is asked for after wisdom has been given, since for one without wisdom it leads only to harm",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 1.4 (bhashya/taittiriya-upanishad.txt, ## 1.4.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: wealth is for works, works are for wearing away sins already gathered, and when those are gone knowledge shines",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 1.4 (bhashya/taittiriya-upanishad.txt, ## 1.4.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: the word svāhā marks the end of a mantra used for an oblation",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 1.4 (bhashya/taittiriya-upanishad.txt, ## 1.4.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: “bring to me, O Govinda, that eternal Śrī who brings all enjoyments”",
+      "type": "commentary",
+      "source": "Madhva's Taittirīya-bhāṣya on 1.4, “āvahantī ciraṃ …” (bhashya/taittiriya-upanishad.txt, ## 1.2.1, Setutila edition)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.4.3": [
+   {
+    "hi": "यश और धनके बाद चाह और गहरी हो जाती है: मैं आपमें आऊँ, आप मुझमें आइये। पानी अपने-आप ढलानपर बहता है, महीने अपने-आप वर्षमें समा जाते हैं; गुरु चाहता है कि शिष्य भी ऐसे ही सहज आयें। और भगवान्‌को पड़ोसका घर कहा गया है, जहाँ थका हुआ यात्री ठहर जाता है। शंकराचार्यके अनुसार वहाँ सारे पाप और दुःख उतर जाते हैं; वे इस प्रार्थनाका भाव यों बताते हैं कि जैसे पारा लोहेमें रम जाता है, वैसे मुझे अपनेमें रमा लीजिये। मध्वाचार्य “हजार शाखाओं” में भगवान् विष्णुके अनेक रूप देखते हैं।",
+    "en": "After fame and wealth the longing goes deeper: let me enter you, and you enter me. Water needs no pushing to run down a slope, nor the months to pass into the year; the teacher wishes students to come as naturally. And the Lord is called the house next door, where a tired traveller can stop. There, says Śaṅkara, every sin and sorrow is laid down; he gives the sense of the prayer so: fill me with yourself, as mercury fills iron. In the “thousand branches” Madhva sees the many forms of Lord Viṣṇu.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: prativeśa is a house near by where weariness is removed; so the Lord is the place where all sin and sorrow are removed for those devoted to him",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 1.4 (bhashya/taittiriya-upanishad.txt, ## 1.4.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: “make me full of you, your own self, like iron pierced by mercury (rasa)”",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 1.4 (bhashya/taittiriya-upanishad.txt, ## 1.4.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: the Lord is called thousand-branched because he has many forms",
+      "type": "commentary",
+      "source": "Madhva's Taittirīya-bhāṣya on 1.4, “bahurūpatvato vibhuḥ sahasraśākha ity uktaḥ” (bhashya/taittiriya-upanishad.txt, ## 1.2.1, Setutila edition)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.5.1": [
+   {
+    "hi": "तीन पवित्र शब्द पहलेसे प्रसिद्ध थे; चौथा एक ऋषिने देखा। वह क्या जोड़ता है? भूः, भुवः, सुवः पृथ्वी, अन्तरिक्ष और ऊपरके लोकके नाम हैं। महःका अर्थ है महान्, और बाकी सब उसीसे बढ़ते हैं। शंकराचार्य इसे शरीरसे समझाते हैं: जैसे अंग धड़से बढ़ते हैं, वैसे सारे लोक और देवता उस एकके अंग हैं। ऋषिका नाम इसलिये लिया गया कि उनका स्मरण भी इस उपासनाका भाग है। आगे यही ढाँचा ज्योतियों, वेदों और प्राणोंपर लगाया जाता है। मध्वाचार्यके अनुसार चारों शब्द भगवान् विष्णुके चार रूपोंके नाम हैं, और महः वासुदेव हैं।",
+    "en": "Three sacred words were already well known; a seer saw the fourth. What does it add? Bhūḥ, bhuvaḥ and suvaḥ name the earth, the space between and the world above. Mahaḥ means the great, and by it all the rest grow. Śaṅkara explains this from the body: as the limbs grow by the trunk, so all worlds and gods are limbs of that one. The seer is named, he says, because remembering him is also part of this meditation. The same pattern is then laid on the lights, the Vedas and the breaths. For Madhva the four words name four forms of Lord Viṣṇu, and mahaḥ is Vāsudeva.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: mahaḥ is Brahman because Brahman is great; the other utterances, worlds, gods, Vedas and breaths are its limbs, and limbs grow by the self (the trunk)",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 1.5 (bhashya/taittiriya-upanishad.txt, ## 1.5.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: remembering the seer is also a part of the meditation, since he is named in the teaching",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 1.5 (bhashya/taittiriya-upanishad.txt, ## 1.5.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The four utterances are then seen as the lights, the Vedas and the breaths",
+      "type": "scripture",
+      "source": "taittiriya-upanishad 1.5.2–1.5.3",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: the utterances name four forms, Aniruddha (bhūḥ), Pradyumna (bhuvaḥ), Saṅkarṣaṇa (suvaḥ) and Vāsudeva (mahaḥ)",
+      "type": "commentary",
+      "source": "Madhva's Taittirīya-bhāṣya on 1.5, “bhūrādivyāhṛtībhis tu vācyaṃ mūrticatuṣṭayam” (bhashya/taittiriya-upanishad.txt, ## 1.5.1, Setutila edition)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.5.3": [
+   {
+    "hi": "अब वही ढाँचा सबसे पासकी चीजपर आता है: अपनी साँसपर, और उस अन्नपर जिससे वह चलती है। अन्न न मिले तो सब प्राण ढीले पड़ जाते हैं, इसलिये यहाँ “महः” अन्न है। चार शब्द, हर एक चार रूपोंमें: लोक, ज्योति, वेद, प्राण। सारा विश्व एक ही शरीर-सा दीखने लगता है। शंकराचार्यके अनुसार जो इसे जानकर स्वराज्य पाता है, उसे देवता भेंट लाते हैं, क्योंकि वे उसीके अंग हैं। मध्वाचार्य यहाँ भगवान् विष्णुके सोलह रूप गिनते हैं।",
+    "en": "Now the same pattern is laid on what is nearest: one's own breath, and the food that keeps it going. Without food all the breaths fail, so here food is the “great” one. Four words, each in four forms: world, light, Veda, breath. The whole universe begins to look like a single body. To one who knows this and has attained self-rule, says Śaṅkara, the gods bring offerings, being his own limbs. Madhva counts sixteen forms of Lord Viṣṇu here.",
+    "facts": [
+     {
+      "fact": "By food all the breaths grow great; the four utterances are four and four",
+      "type": "scripture",
+      "source": "taittiriya-upanishad 1.5.1–1.5.3",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: all the gods, being limbs, bring offerings to the one who knows so, when he has attained self-rule",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 1.5 (bhashya/taittiriya-upanishad.txt, ## 1.5.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: so he of four forms stands as sixteen-formed",
+      "type": "commentary",
+      "source": "Madhva's Taittirīya-bhāṣya on 1.5, “evaṃ ṣoḍaśarūpo 'sau” (bhashya/taittiriya-upanishad.txt, ## 1.5.1, Setutila edition)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.6.1": [
+   {
+    "hi": "ध्यान कहाँ करें? उपनिषद् पता देती है: अपने ही हृदयके भीतरका छोटा-सा आकाश। इसका अर्थ यह नहीं कि ब्रह्म वहाँ बन्द है। शंकराचार्य शालग्रामका उदाहरण देते हैं: जैसे उस शिलामें भगवान् विष्णुकी उपासना होती है, वैसे हृदय मनको टिकानेका स्थान है। वहाँ उपासना करनेपर ब्रह्म ऐसा साफ अनुभव होता है जैसे हथेलीपर रखा आँवला। उस पुरुषको “मनोमय” कहा, क्योंकि वह मनसे ही मिलता है। और हृदयसे ऊपर एक रास्ता भी जाता है; जो भीतर इतना छोटा लगता था, वहाँसे सब कुछ खुल जाता है।",
+    "en": "Where should one meditate? The Upaniṣad gives an address: the small space within one's own heart. This does not mean that Brahman is shut up there. Śaṅkara gives the example of the śālagrāma stone: as Lord Viṣṇu is worshipped in it, so the heart is a place where the mind can settle. Brahman meditated on there, he says, is met as plainly as a gooseberry on the palm. The person is called “made of mind” because it is through the mind that he is found. And from the heart a way leads upward; what seemed so small within opens out upon everything.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the space of the heart is named as the place for meditating on Brahman and meeting it directly, like the śālagrāma for Viṣṇu",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 1.6 (bhashya/taittiriya-upanishad.txt, ## 1.6.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: meditated on there, it is perceived directly, like a gooseberry in the hand",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 1.6 (bhashya/taittiriya-upanishad.txt, ## 1.6.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: the person is manomaya because he is perceived through the mind (manas, from the root for knowing)",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 1.6 (bhashya/taittiriya-upanishad.txt, ## 1.6.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: the way is told so that the one who knows may attain the state of being the self of all",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 1.6 (bhashya/taittiriya-upanishad.txt, ## 1.6.1)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.6.2": [
+   {
+    "hi": "सिरसे निकलनेवाला यह रास्ता किसी दूरके नगरको नहीं जाता। उपासक अग्नि, वायु, सूर्य और ब्रह्ममें फैल जाता है; जिन्हें बाहर समझता था, वे अपने हो जाते हैं। यही “स्वराज्य” है। शंकराचार्यके अनुसार वह सबका आत्मा हो जाता है, इसलिये सबके मन और सबकी आँखें उसीकी हैं। उस ब्रह्मका शरीर आकाश है, उसका खेल प्राणोंमें है, और उसका मन केवल सुख देता है। फिर भी शंकराचार्य आगे कहते हैं कि इस उपासनासे संसारका बीज पूरी तरह नहीं मिटता; उसके लिये दूसरी वल्ली है। मध्वाचार्यके अनुसार यह उपदेश भगवान् विष्णुने ब्रह्माजीको दिया था।",
+    "en": "The way out through the head leads to no distant city. The one who meditates spreads into fire, air, sun and Brahman; what he took to be outside him becomes his own. This is “self-rule”. He becomes the self of all, says Śaṅkara, and so every mind and every eye is his. The body of that Brahman is space, its play is in the breaths, and its mind gives only joy. Yet this meditation, Śaṅkara says later, does not wholly destroy the seed of worldly existence; for that there is the second chapter. For Madhva, Lord Viṣṇu gave this teaching to Brahmā.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: established in fire as bhūḥ he pervades this world, and so with the rest; being the self of all he has the senses of all creatures",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 1.6 (bhashya/taittiriya-upanishad.txt, ## 1.6.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: space is its body, its play is in the breaths, its mind is bliss and gives only happiness",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 1.6 (bhashya/taittiriya-upanishad.txt, ## 1.6.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: the meditations told so far, with self-rule for their fruit, do not crush the seed of saṃsāra entirely; so the next chapter is begun",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 2.1, opening (bhashya/taittiriya-upanishad.txt, ## 2.1.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: so Viṣṇu spoke formerly to the four-faced one",
+      "type": "commentary",
+      "source": "Madhva's Taittirīya-bhāṣya on 1.6, “prāha viṣṇuś caturmukham” (bhashya/taittiriya-upanishad.txt, ## 1.5.1, Setutila edition)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.7.1": [
+   {
+    "hi": "बाहरका जगत् पाँच-पाँचमें गिना गया, और उसे देखनेवाला भी: पाँच प्राण, पाँच शक्तियाँ, शरीरकी पाँच धातुएँ। गिनती क्यों? क्योंकि जो नाप बाहर है, वही भीतर है, तो दोनों एक-दूसरेके लिये पराये नहीं। वैदिक परम्परामें यज्ञ भी पाँच अंगोंवाला है। इसलिये शंकराचार्य कहते हैं: जो सारे जगत्‌को पाँच-पाँचमें देखता है, उसने जगत्‌को ही यज्ञ बना लिया, और इस यज्ञसे वह प्रजापतिसे एक हो जाता है। मध्वाचार्यके अनुसार भगवान् विष्णु ही अपने पाँच रूपोंसे इन पाँच-पाँचको बल देते हैं।",
+    "en": "The world outside is counted in fives, and so is the one who looks at it: five breaths, five powers, five tissues of the body. Why count? Because the measure without is the measure within, and the two are no strangers. In Vedic tradition the sacrifice too has five parts. So, says Śaṅkara, whoever sees the whole world in fives has made the world itself a sacrifice, and by this sacrifice becomes one with Prajāpati. For Madhva it is Lord Viṣṇu who, by his own five forms, gives strength to these sets of five.",
+    "facts": [
+     {
+      "fact": "The outer fives are worlds, gods and beings; the inner fives are breaths, senses and bodily tissues",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 1.7 (bhashya/taittiriya-upanishad.txt, ## 1.7.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: the sacrifice is fivefold; whoever conceives everything as fivefold conceives it as sacrifice, and by that sacrifice attains Prajāpati",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 1.7 (bhashya/taittiriya-upanishad.txt, ## 1.7.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: Hari himself, in the forms beginning with Nārāyaṇa, strengthens the six sets of five",
+      "type": "commentary",
+      "source": "Madhva's Taittirīya-bhāṣya on 1.7, “pṛthivyādyaṃ pāṅktaṣaṭkaṃ” (bhashya/taittiriya-upanishad.txt, ## 1.5.1, Setutila edition)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.8.1": [
+   {
+    "hi": "ॐ सबसे पहले एक “हाँ” है। कोई कहता है, “मैं यह करूँगा”, और दूसरा कहता है: ॐ। इसी हाँसे साम गाया जाता है, स्तुति पढ़ी जाती है, आहुतिकी अनुमति मिलती है; यज्ञका कोई काम इसके बिना नहीं बढ़ता। शंकराचार्यके अनुसार ॐ एक ध्वनि ही है, पर उसमें ब्रह्मको देखनेपर वह ब्रह्मतक पहुँचा देता है, जैसे प्रतिमा भगवान् विष्णुतक। “ॐ यह सब कुछ है”, क्योंकि छान्दोग्यमें कहा है कि पत्तेकी नसकी तरह वह सारी वाणीमें फैला है। मध्वाचार्यके अनुसार ॐ भगवान् विष्णुका नाम है, जो सबसे ऊँचे और पूर्ण हैं।",
+    "en": "Om is first of all a “yes”. Someone says, “I will do this”, and another answers: Om. With this yes the chants are sung, the praises recited and leave given for the offering; no act of the sacrifice moves without it. Om is only a sound, says Śaṅkara, yet when Brahman is seen in it, it leads to Brahman, as an image does to Lord Viṣṇu. “Om is all this”, for the Chāndogya says that it runs through all speech like the midrib through a leaf. For Madhva, Om is the name of Lord Viṣṇu, the highest and the fullest.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: when one says “I do” or “I shall go”, another assents with Om; with Om the rites are begun",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 1.8 (bhashya/taittiriya-upanishad.txt, ## 1.8.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: Om, though only a sound, is a means of attaining Brahman when meditated on as Brahman, as an image is for Viṣṇu",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 1.8 (bhashya/taittiriya-upanishad.txt, ## 1.8.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "As all leaves are pierced by their midrib, so all speech by Om",
+      "type": "scripture",
+      "source": "chandogya-upanishad 2.23.3; cited in Śaṅkara's bhāṣya on Taittirīya 1.8 (bhashya/taittiriya-upanishad.txt, ## 1.8.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: the Lord Viṣṇu is named Om because his qualities are higher and fuller",
+      "type": "commentary",
+      "source": "Madhva's Taittirīya-bhāṣya on 1.8, “oṃnāmā bhagavān viṣṇur” (bhashya/taittiriya-upanishad.txt, ## 1.8.1, Setutila edition)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.9.1": [
+   {
+    "hi": "ध्यानके बाद रोजका जीवन: सत्य, अग्निहोत्र, अतिथि, घर, सन्तान। बारह बार एक ही टेक लौटती है: साथमें पढ़ो भी, पढ़ाओ भी। शंकराचार्य कारण बताते हैं: अर्थका ज्ञान पढ़नेसे मिलता है और परम कल्याण उस ज्ञानसे; पढ़ानेसे सीखा हुआ भूलता नहीं और धर्म बढ़ता है। उनके अनुसार कर्तव्य यहाँ इसलिये गिनाये गये कि ज्ञानका फल सुनकर कोई कर्मको व्यर्थ न समझ ले। फिर तीन आचार्य एक-एक बात चुनते हैं: सत्य, तप, स्वाध्याय-प्रवचन। अन्तिम वाक्य कहता है कि पढ़ना-पढ़ाना स्वयं तप है। मध्वाचार्य जोड़ते हैं कि अर्थ अपने ही लिये कहना हो, तो मन-ही-मन कहे।",
+    "en": "After meditation comes daily life: truth, the fire offering, guests, home, children. Twelve times one refrain returns: with it, study and teach. Śaṅkara gives the reason: the meaning is known by study, and the highest good rests on that knowing; by teaching, what was learnt is not forgotten and dharma grows. The duties are listed here, he says, so that nobody, hearing of the fruit of knowledge, should think works useless. Then three teachers each choose one thing: truth, austerity, study with teaching. The last line says that to study and teach is itself austerity. When the meaning is for oneself, adds Madhva, it is to be spoken in the mind alone.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: knowledge of the meaning depends on study, and the highest good on knowledge of the meaning; teaching is for not forgetting and for the growth of dharma",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 1.9 (bhashya/taittiriya-upanishad.txt, ## 1.9.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: since self-rule was said to come from knowledge alone, works might seem useless; this lesson shows that they too serve man's goal",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 1.9 (bhashya/taittiriya-upanishad.txt, ## 1.9.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Rāthītara holds truth, Pauruśiṣṭi austerity, Nāka Maudgalya study and teaching, for that is austerity",
+      "type": "scripture",
+      "source": "taittiriya-upanishad 1.9.1",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: if it is for oneself, the meaning is to be spoken in the mind alone",
+      "type": "commentary",
+      "source": "Madhva's Taittirīya-bhāṣya on 1.9, “ātmanaś cen manasaivārthavacanam” (bhashya/taittiriya-upanishad.txt, ## 1.9.1, Setutila edition)",
+      "check": "corrected",
+      "was": "the commentary said “someone who is alone”; Madhva says “if it is for oneself”"
+     }
+    ]
+   }
+  ],
+  "1.10.1": [
+   {
+    "hi": "अचानक मन्त्र “मैं” कहकर बोलने लगता है। यह किसी शरीरकी डींग नहीं। शंकराचार्यके अनुसार यह “मैं” सबके भीतर रहकर सबको चलानेवाला आत्मा है; और संसारको वृक्ष इसलिये कहा कि उसे काटा जा सकता है। यह वचन कर्तव्योंकी सूचीके ठीक बाद आया है। शंकराचार्य इससे समझते हैं कि जो अपने कर्तव्य बिना फल चाहे करता है और ब्रह्मको जानना चाहता है, उसीमें ऐसी दृष्टि जागती है। मध्वाचार्य इसे दूसरी तरह पढ़ते हैं: राजा त्रिशंकु कहते हैं कि मैं संसार-वृक्षको काटनेवाला हूँ; सबसे ऊँचे भगवान् विष्णुने मुझे पवित्र किया; वे सूर्यमें रहते हैं, और उन्हींसे मैं अमर हूँ।",
+    "en": "Suddenly the mantra speaks as “I”. This is no boast about a body. For Śaṅkara the “I” is the Self that lives within all and moves all; and the world is called a tree because it can be cut down. The words come right after the list of duties. Śaṅkara gathers from this that such a vision wakes in one who does his duties without wanting their fruit and longs to know Brahman. Madhva reads it otherwise: King Triśaṅku says, I am the one who cuts the tree of worldly life; Lord Viṣṇu, the most high, has made me pure; he dwells in the sun, and through him I am immortal.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: “I” is the inner ruler, mover of the tree of saṃsāra, whose nature is to be cut down",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 1.10 (bhashya/taittiriya-upanishad.txt, ## 1.10.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: the visions of seers about the Self appear to one engaged in daily duties, without desire, who wants to know the supreme Brahman",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 1.10 (bhashya/taittiriya-upanishad.txt, ## 1.10.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: King Triśaṅku (mānavo nṛpaḥ) says: I am the cutter of the tree of saṃsāra, purified by the most high Hari; Viṣṇu is in the sun, and by him I am immortal",
+      "type": "commentary",
+      "source": "Madhva's Taittirīya-bhāṣya on 1.10, its quotation of the Yajurviveka (bhashya/taittiriya-upanishad.txt, ## 1.10.1, Setutila edition)",
+      "check": "corrected",
+      "was": "“descended from Manu”: mānavo nṛpaḥ can as well mean a human king"
+     }
+    ]
+   }
+  ],
+  "1.11.1": [
+   {
+    "hi": "पढ़ाई पूरी हुई; शिष्य घर लौटनेवाला है। विदाईका उपदेश दो छोटे वाक्योंसे शुरू होता है: सत्य बोलो, धर्मका आचरण करो। फिर बार-बार एक ही चेतावनी: प्रमाद मत करना। झूठ हम सोचकर ही नहीं बोलते, वह असावधानीमें भी निकल जाता है; शंकराचार्य इस शब्दमें यही सुनते हैं कि भूलसे भी असत्य न बोलो। घर-गृहस्थीको छोटा नहीं कहा गया: गुरुको दक्षिणा दो, विवाह करो, वंश चलने दो, अपना कल्याण और समृद्धि भी सँभालो। शंकराचार्यके अनुसार इन कर्तव्योंसे मन शुद्ध होता है, और शुद्ध मनमें आत्मज्ञान सहज जागता है।",
+    "en": "Study is over and the student is about to go home. The farewell begins with two short sentences: speak the truth, practise dharma. Then one warning again and again: do not be careless. We do not lie only on purpose; untruth also slips out when we are not watching, and Śaṅkara hears just this in the word: not even by forgetting should one say what is untrue. Home and family are not called lesser things: give the teacher his gift, marry, let the line go on, look after your own welfare and prosperity. These duties make the mind clean, says Śaṅkara, and in a clean mind knowledge of the Self wakes easily.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: from the word pramāda it follows that untruth is not to be spoken even through forgetting",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 1.11 (bhashya/taittiriya-upanishad.txt, ## 1.11.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: having given the teacher wealth in return for the knowledge, and with his leave, one should take a fitting wife and not break the line of offspring",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 1.11 (bhashya/taittiriya-upanishad.txt, ## 1.11.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: duties refine a person, and in one whose mind is purified knowledge of the Self arises readily",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 1.11 (bhashya/taittiriya-upanishad.txt, ## 1.11.1)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.11.2": [
+   {
+    "hi": "देवताओंको पूजनेवाला शिष्य अब सुनता है कि देवता घरमें भी हैं: माता, पिता, आचार्य, और द्वारपर आया अतिथि। शंकराचार्यके अनुसार इनकी सेवा देवताकी तरह करनी है। फिर गुरु एक दुर्लभ, सच्ची बात कहते हैं: मेरी हर बातकी नकल मत करना। हमारे आचरणमें जो अच्छा है, वही लेना। शंकराचार्य इसे खोल देते हैं: दोषवाला काम आचार्यने किया हो या किसी प्रतिष्ठित व्यक्तिने, तब भी नहीं करना। आदरका अर्थ आँख मूँद लेना नहीं है।",
+    "en": "The student who worships the gods now hears that there are gods at home too: mother, father, teacher, and the guest at the door. They are to be served, says Śaṅkara, as one serves a deity. Then the teacher says something rare and honest: do not copy me in everything. Take only what is good in our conduct. Śaṅkara spells it out: a wrong act is not to be done even if respected people, or the teachers themselves, have done it. Reverence does not mean closing one's eyes.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: mother, father, teacher and guest are to be waited on like deities",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 1.11 (bhashya/taittiriya-upanishad.txt, ## 1.11.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: blameworthy acts are not to be done even when done by respected people; what is contrary is not to be followed even when done by teachers",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 1.11 (bhashya/taittiriya-upanishad.txt, ## 1.11.1)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.11.3": [
+   {
+    "hi": "रूखे मुँहसे दिया हुआ दान लेनेवालेको चुभ सकता है। इसलिये उपनिषद् कितना देना है, यह कम कहती है; कैसे देना है, यह अधिक: श्रद्धासे, लज्जासे, भयसे, मैत्रीसे। जहाँ देनेवालेका घमंड बैठ सकता था, वहाँ विनय रखा गया है। श्रद्धा न हो तो न देना ही कहा गया। इससे पहले अपनेसे श्रेष्ठ लोगोंका आदर है: उन्हें आसन दो, उनकी थकान मिटाओ। उस समयके समाजमें वेदके शिक्षक ब्राह्मण थे, और शंकराचार्य यहाँ यह आदर उन्हींके लिये मानते हैं, क्षत्रिय आदिके लिये नहीं।",
+    "en": "A gift given with a hard face can hurt the one who takes it. So the Upaniṣad says less about how much to give than about how: with faith, with modesty, with fear, with friendliness. Where a giver's pride might have sat, humility is placed. Without faith, it says, do not give. Before this comes respect for those better than ourselves: offer them a seat, ease their weariness. In the society of that time the teachers of the Veda were brāhmaṇas, and Śaṅkara takes this honour as meant for them, not for kṣatriyas and others.",
+    "facts": [
+     {
+      "fact": "Gifts are to be given with faith, according to one's plenty, with modesty, fear and friendliness, and not without faith",
+      "type": "scripture",
+      "source": "taittiriya-upanishad 1.11.3, with Śaṅkara's bhāṣya (bhashya/taittiriya-upanishad.txt, ## 1.11.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: those better than we are in being teachers and the like are brāhmaṇas, not kṣatriyas and others; their weariness is to be removed by giving a seat and so on",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 1.11 (bhashya/taittiriya-upanishad.txt, ## 1.11.1)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.11.4": [
+   {
+    "hi": "कोई उपदेश जीवनकी हर उलझन पहलेसे नहीं बता सकता। सन्देह हो तो क्या करें? मनमानी नहीं; अच्छे लोगोंको देखो। उस समाजमें ऐसे मार्गदर्शक ब्राह्मणोंमें खोजे जाते थे, पर उपनिषद् नामपर नहीं रुकती, गुण गिनाती है: विचारशील, लगनवाले, किसी दूसरेके चलाये न चलनेवाले, कोमल स्वभाववाले और धर्मको चाहनेवाले। फिर वे लोग जिनपर दोष लगाया गया है; शंकराचार्यके अनुसार ऐसा दोष जो अभी सन्देहमें है। उनसे भी वैसा ही व्यवहार करो जैसा ये भले लोग करें। अन्तमें इसे वेदका रहस्य कहा गया। रहस्य कोई छिपा मन्त्र नहीं निकला, जीनेका ढंग निकला।",
+    "en": "No teaching can foresee every tangle of life. What is one to do in doubt? Not as one pleases: look at good people. In that society such guides were sought among brāhmaṇas, yet the Upaniṣad does not stop at the name; it lists the qualities: thoughtful, devoted, not led by others, not harsh, lovers of dharma. Then come those who are accused, which Śaṅkara takes as people charged with a fault that is still in doubt. Treat them too as these good people would. At the end this is called the secret of the Veda. The secret turns out to be a way of living, not a hidden formula.",
+    "facts": [
+     {
+      "fact": "The guides are to be of sound judgement, devoted, not led by others, not harsh, lovers of dharma",
+      "type": "scripture",
+      "source": "taittiriya-upanishad 1.11.4, with Śaṅkara's bhāṣya: able to reflect, not set on by others, of no cruel mind, not struck by desire (bhashya/taittiriya-upanishad.txt, ## 1.11.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: the accused are those whom someone has charged with a fault that is in doubt",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 1.11 (bhashya/taittiriya-upanishad.txt, ## 1.11.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: vedopaniṣat is the secret of the Veda, the meaning of the Veda; all this is to be practised",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 1.11 (bhashya/taittiriya-upanishad.txt, ## 1.11.1)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1.12.1": [
+   {
+    "hi": "पहले अनुवाककी प्रार्थना लौट आयी है, केवल क्रियाएँ बदल गयी हैं। “कहूँगा” अब “कहा” हो गया, “रक्षा करे” अब “रक्षा की”। जो माँगा था, वह मिला; यह कृतज्ञता है। शंकराचार्यके अनुसार अबतक मिली विद्याके विघ्नोंकी शान्तिके लिये यह पाठ है।",
+    "en": "The prayer of the first lesson has come back, and only the verbs have changed. “I shall speak” is now “I have spoken”; “may it protect” is now “it has protected”. What was asked for has been given, and this is thanks. For Śaṅkara it is recited to quiet the hindrances to the knowledge received so far.",
+    "facts": [
+     {
+      "fact": "The prayer of 1.1 is repeated with its verbs in the past",
+      "type": "scripture",
+      "source": "taittiriya-upanishad 1.1.1 and 1.12.1",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: this peace is recited to quiet the hindrances to gaining the knowledge now past",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 1.12 (bhashya/taittiriya-upanishad.txt, ## 1.12.1)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "shanti.2": [
+   {
+    "hi": "यहाँ सब कुछ “हम दोनों” के लिये माँगा गया है: रक्षा, पालन, सामर्थ्य। पढ़ा हुआ “तेजस्वी” हो, यानी शंकराचार्यके अनुसार ऐसा कि उसका अर्थ समझमें आये। सबसे मानवीय वचन अन्तका है: हम एक-दूसरेसे द्वेष न करें। जहाँ लोग साथ सीखते हैं, वहाँ मन दुःख भी सकता है। शंकराचार्य साफ कहते हैं कि भूल शिष्यसे भी हो सकती है और आचार्यसे भी, और उससे मनमें वैर आ सकता है; इसलिये यह बात पहले ही माँग ली जाती है।",
+    "en": "Everything here is asked for “us both”: protection, nourishment, strength. May the study be “full of light”, that is, for Śaṅkara, such that its meaning can be understood. The most human words come last: may we not hate each other. Where people learn together, feelings can be hurt. Śaṅkara says plainly that either the pupil or the teacher may slip, and that ill will can come of it; so this is asked for beforehand.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: tejasvi means well studied, fit for the knowledge of its meaning",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on the peace prayer before Taittirīya 2.1 (scriptures-data/hinduism/veda/yajurveda/krishna-yajurveda/upanishad/taittiriya-upanishad/printouts/gretil/sa_taittirIyopaniSad-zaMkarabhASya.xml, at TaittU_2.1.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: hatred may come, in the course of learning, from a wrong done through carelessness by the pupil or the teacher; this prayer is to quiet it",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on the peace prayer before Taittirīya 2.1 (scriptures-data/hinduism/veda/yajurveda/krishna-yajurveda/upanishad/taittiriya-upanishad/printouts/gretil/sa_taittirIyopaniSad-zaMkarabhASya.xml, at TaittU_2.1.1)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "2.1.1": [
+   {
+    "hi": "पूरी वल्ली पहले वाक्यमें है: ब्रह्मको जाननेवाला परमको पाता है। पर जो सबमें है और अपना ही आत्मा है, उसे “पाना” क्या? शंकराचार्यका उदाहरण है: कोई अपने साथियोंको गिनते हुए स्वयंको भूल जाता है। याद दिलानेपर वह मिल जाता है, जो खोया ही नहीं था। उनके अनुसार ब्रह्म सत्य है, क्योंकि बदलता नहीं; ज्ञान है, इसलिये मिट्टी-सा जड़ नहीं; अनन्त है, क्योंकि देश, काल या कोई दूसरी वस्तु उसकी सीमा नहीं। रामानुजाचार्यके अनुसार ये शब्द उसे जड़ वस्तुओंसे और बँधे तथा मुक्त जीवोंसे अलग बताते हैं। शंकराचार्यके लिये ज्ञानी ब्रह्म होकर सब आनन्द एक साथ पाता है; मध्वाचार्यके लिये ब्रह्मके साथ, अपनी योग्यताके अनुसार। फिर सृष्टि आकाशसे शरीरतक उतरती है, और खोज इसी शरीरसे भीतर मुड़ती है।",
+    "en": "The whole chapter is in its first sentence: the knower of Brahman attains the highest. But how does one “attain” what is in all and is one's own Self? Śaṅkara's example is of someone who counts his companions and forgets himself. Reminded, he finds the missing man, who was never lost. Brahman, he says, is true, for it does not change; knowledge, so not lifeless like clay; infinite, for no place, time or second thing limits it. For Rāmānuja these words set it apart from matter and from souls, bound or freed. For Śaṅkara the knower has every joy at once, as Brahman; for Madhva, together with Brahman, as far as he is fit. Creation then comes down from space to the body, and from this body the search turns inward.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: ch. 2's whole meaning is stated in brief in “the knower of Brahman attains the highest”",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 2.1 (bhashya/taittiriya-upanishad.txt, ## 2.1.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: Brahman is unattained only through ignorance, as a man who completes a count misses himself while attending to the others, and is found when someone reminds him",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 2.1 (bhashya/taittiriya-upanishad.txt, ## 2.1.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: true means not departing from its form; knowledge excludes being a lifeless cause like clay; infinite in space, time and as regards any other thing",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 2.1 (bhashya/taittiriya-upanishad.txt, ## 2.1.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Rāmānuja: “true” marks Brahman off from matter and from souls bound to it, “knowledge” from released souls, whose intelligence was at one time contracted, “infinite” means free of limits of place, time and substance",
+      "type": "commentary",
+      "source": "Rāmānuja's Śrī Bhāṣya on Vedānta Sūtra 1.1.2, Thibaut's translation (SBE 48): https://www.ibiblio.org/sripedia/ebooks/sbe48/sbe48035.htm",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: the knower, being Brahman, enjoys all desires at once in the form of Brahman",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 2.1 (bhashya/taittiriya-upanishad.txt, ## 2.1.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: the knower of Brahman enjoys what befits him, with the supreme Brahman and under his will",
+      "type": "commentary",
+      "source": "Madhva's Taittirīya-bhāṣya on 2.1, “svayogyaṃ brahmavid bhuṅkte” (bhashya/taittiriya-upanishad.txt, ## 2.1.1, Setutila edition)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "2.2.1": [
+   {
+    "hi": "खोज वहाँसे शुरू होती है जिसे कोई नकार नहीं सकता: यह शरीर अन्न है। अन्नसे बना, अन्नसे चला, अन्नमें लौटा। हम सोचते हैं कि हम अन्नको खाते हैं; उपनिषद् जोड़ती है कि अन्न भी हमें खाता है। उसे “औषध” कहा, क्योंकि शंकराचार्यके अनुसार वह शरीरकी भूखकी जलन बुझाता है। पर बात यहीं नहीं रुकती। शरीरके भीतर प्राण भरा है, जैसे चमड़ेकी थैलीमें हवा। शंकराचार्यके लिये आगेके पाँचों आवरण अनाजके छिलकोंकी तरह एक-एक करके हटाये जाते हैं, ताकि भीतरका आत्मा दीखे। मध्वाचार्यके लिये ये आवरण नहीं, भगवान् विष्णुके ही पाँच रूप हैं।",
+    "en": "The search begins with what no one can deny: this body is food. Made of food, kept going by food, gone back to food. We think that we eat food; food also eats us, adds the Upaniṣad. It is called a “remedy” because, says Śaṅkara, it soothes the burning of hunger in the body. But the matter does not rest there. Within the body is breath, filling it as air fills a leather bag. For Śaṅkara the five coverings that follow are taken off one by one, like husks from grain, so that the Self within may be seen. For Madhva they are no coverings but five forms of Lord Viṣṇu himself.",
+    "facts": [
+     {
+      "fact": "Creatures are born of food, live by it and pass into it; it is eaten and it eats beings",
+      "type": "scripture",
+      "source": "taittiriya-upanishad 2.2.1",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: food is the remedy of all because it quiets the burning of the body in all creatures",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 2.2 (bhashya/taittiriya-upanishad.txt, ## 2.2.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: the body is filled by the self of breath as a leather bag by air",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 2.2 (bhashya/taittiriya-upanishad.txt, ## 2.2.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: scripture removes the five sheaths made by ignorance, like husking grain of many husks, to show Brahman, the innermost",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 2.2 (bhashya/taittiriya-upanishad.txt, ## 2.2.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: the five, made of food and the rest, are Aniruddha, Pradyumna, Saṅkarṣaṇa, Vāsudeva and Nārāyaṇa, forms of the one Viṣṇu; there is no proof that they are not Brahman",
+      "type": "commentary",
+      "source": "Madhva's Taittirīya-bhāṣya on 2.1–2.5 (bhashya/taittiriya-upanishad.txt, ## 2.1.1, Setutila edition)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "2.3.1": [
+   {
+    "hi": "मेरा शरीर केवल मेरा है; पर साँस सबकी साझी है। देवता, मनुष्य, पशु — सब उसीसे जीते हैं। इसलिये भीतर जाना सिकुड़ना नहीं है: एक कदम भीतर, और हम सब जीवोंके साथ खड़े हैं। शंकराचार्यके अनुसार जो बाहरके शरीरसे हटकर “मैं सबका जीवन, प्राण हूँ” ऐसा ध्यान करता है, वह समयसे पहले नहीं मरता। प्राणके भीतर मन है, और उसके अंग वेदके मन्त्र हैं। शंकराचार्य इसका कारण बताते हैं: मन्त्र मनकी ही वृत्ति हैं, इसीलिये बिना बोले, मनमें भी उनका जप हो सकता है।",
+    "en": "My body is mine alone, but breath is shared by all. Gods, people and animals all live by it. So to go inward is not to shrink: one step in, and we stand with every living being. Whoever withdraws from the outer body and meditates “I am breath, the life of all”, says Śaṅkara, does not die before his time. Within the breath is the mind, and its limbs are the mantras of the Veda. Śaṅkara gives the reason: mantras are movements of the mind itself, and that is why they can be repeated silently within.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the self made of food is outer and not shared, the self of breath is within and common to all",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 2.3 (bhashya/taittiriya-upanishad.txt, ## 2.3.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: those who meditate “I am breath, the self and life of all beings” do not die an untimely death",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 2.3 (bhashya/taittiriya-upanishad.txt, ## 2.3.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: mantras are movements of the mind, and so mental repetition (mānasa japa) is possible",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 2.3 (bhashya/taittiriya-upanishad.txt, ## 2.3.1)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "2.4.1": [
+   {
+    "hi": "शब्द लौट आते हैं, मन भी लौट आता है; फिर भी मन्त्र निराशापर नहीं, निर्भयतापर समाप्त होता है। यह वचन मनके प्रसंगमें क्यों? शंकराचार्यके अनुसार मन ब्रह्मको जाननेका साधन है, इसलिये यहाँ उसकी स्तुति है। अब एक कदम और भीतर। मन संकल्प-विकल्प करता है; उसके भीतर वह समझ है जो निश्चय करती है। उसके अंग श्रद्धा, ऋत, सत्य और योग हैं। श्रद्धा सिर है, क्योंकि शंकराचार्यके अनुसार निश्चय हो जानेपर पहले श्रद्धा आती है, तब काम। योग धड़ है, क्योंकि मन एकाग्र हो तभी श्रद्धा आदि सच्चाईको पकड़ पाते हैं।",
+    "en": "Words turn back, and the mind turns back too; yet the verse ends in fearlessness, not despair. Why is this said where the mind is the subject? The mind, says Śaṅkara, is a means to knowing Brahman, and so it is praised here. Now one step further in. The mind wavers between this and that; within it is the understanding that decides. Its limbs are faith, the right, truth and yoga. Faith is the head, says Śaṅkara, because once a thing is settled faith comes first and action after. Yoga is the trunk, for only when the mind is collected can faith and the rest lay hold of what is true.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: the verse was cited at the self of mind because the mind is a means of knowing Brahman, and so to praise it",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 2.9 (bhashya/taittiriya-upanishad.txt, ## 2.9.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: mind is the inner instrument that resolves and doubts; understanding is the intellect that decides",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 2.3 and 2.4 (bhashya/taittiriya-upanishad.txt, ## 2.3.1 and ## 2.4.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: in one whose understanding is settled, faith in what is to be done arises first, so it is the head; faith and the rest can grasp truth only in one who is collected (yoga), so that is the trunk",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 2.4 (bhashya/taittiriya-upanishad.txt, ## 2.4.1)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "2.5.1": [
+   {
+    "hi": "यज्ञ हाथोंसे होता दीखता है, पर उसे करनेवाली वह समझ है जो पहले निश्चय करती है। जो अपनेको शरीर नहीं, यह समझ मानता है, वह पाप शरीरमें ही छोड़ देता है। शंकराचार्यके अनुसार सारे पाप “मैं शरीर हूँ” इस अभिमानसे आते हैं; छाता हटा तो छाया भी गयी। इसके भी भीतर आनन्द है। यहाँ आचार्य अलग होते हैं। शंकराचार्यके लिये यह आनन्द कर्म और उपासनाका फल है, इसलिये एक आवरण ही है; ब्रह्म इसका आधार है। रामानुजाचार्य “आनन्दमय” का अर्थ “आनन्दसे भरपूर” करते हैं: विज्ञानमय जीव है, और उसके भीतर स्वयं परमात्मा हैं। मध्वाचार्यके अनुसार भी आनन्दमय ब्रह्म ही हैं, भगवान् नारायण।",
+    "en": "A sacrifice seems to be done by the hands, but what does it is the understanding that first decides. Whoever takes himself to be this understanding, and not the body, leaves his sins behind in the body. All sins, says Śaṅkara, come of the conceit “I am the body”; take away the parasol and its shadow goes too. Within even this is bliss. Here the teachers part. For Śaṅkara this bliss is the fruit of works and meditation, and so it too is a covering; Brahman is its support. Rāmānuja takes ānandamaya as “abounding in bliss”: the self of understanding is the soul, and within it is the supreme Self. For Madhva too, the one made of bliss is Brahman himself, Lord Nārāyaṇa.",
+    "facts": [
+     {
+      "fact": "Śaṅkara: one with understanding performs the sacrifice with faith, so understanding is its doer",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 2.5 (bhashya/taittiriya-upanishad.txt, ## 2.5.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: all sins are caused by taking oneself to be the body; when that cause goes they go, as the shadow when the parasol is gone",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 2.5 (bhashya/taittiriya-upanishad.txt, ## 2.5.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śaṅkara: bliss here is the fruit of knowledge (meditation) and works, and the self made of bliss is its modification, not the supreme Self; Brahman is its tail and support",
+      "type": "commentary",
+      "source": "Śaṅkara's bhāṣya on Taittirīya 2.5 (bhashya/taittiriya-upanishad.txt, ## 2.5.1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Rāmānuja: the self of understanding is the knowing subject, the individual soul; other than it is the inner Self of bliss, the highest Self",
+      "type": "commentary",
+      "source": "Rāmānuja's Śrī Bhāṣya on Vedānta Sūtra 1.1.13, Thibaut's translation (SBE 48): https://www.ibiblio.org/sripedia/ebooks/sbe48/sbe48046.htm",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Rāmānuja: -maya here means abundance, and the abundant bliss belongs to Brahman",
+      "type": "commentary",
+      "source": "Rāmānuja's Śrī Bhāṣya on Vedānta Sūtra 1.1.14, Thibaut's translation (SBE 48): https://www.wisdomlib.org/hinduism/book/brahma-sutras-ramanuja/d/doc1083690.html",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Madhva: the Lord in the form of bliss within is Nārāyaṇa; there is no proof that these selves are not Brahman",
+      "type": "commentary",
+      "source": "Madhva's Taittirīya-bhāṣya on 2.5, “tasminn ānandarūpo 'sau sthito nārāyaṇaḥ sadā” (bhashya/taittiriya-upanishad.txt, ## 2.1.1, Setutila edition)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ]
+ },
+ "skip": {
+  "1.3.3": "part of the five joinings opened at 1.3.1",
+  "1.5.2": "the lights and the Vedas, part of the fourfold pattern opened at 1.5.1 and gathered up at 1.5.3",
+  "iti.1": "closing words of the chapter"
+ },
+ "checked": true,
+ "applied": true
+}

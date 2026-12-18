@@ -1,0 +1,500 @@
+{
+ "notes": {
+  "725.1": [
+   {
+    "key": "robe-of-honour"
+   },
+   {
+    "key": "feet-water"
+   },
+   {
+    "key": "paan",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "726.1": [
+   {
+    "key": "kafi",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "727.2": [
+   {
+    "key": "kateb",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "727.4": [
+   {
+    "pa": "ਦੁਆਰਕਾ: ਗੁਜਰਾਤ ਦੇ ਸਮੁੰਦਰ ਕੰਢੇ ਕ੍ਰਿਸ਼ਨ ਜੀ ਦਾ ਸ਼ਹਿਰ। ਪਰੰਪਰਾ ਅਨੁਸਾਰ ਉੱਥੇ ਇੱਕ ਮੁਗ਼ਲ ਨੇ ਨਾਮਦੇਵ ਜੀ ਨੂੰ ਵਗਾਰ (ਮੁਫ਼ਤ ਦੇ ਕੰਮ) ਲਈ ਫੜ ਲਿਆ, ਅਤੇ ਨਾਮਦੇਵ ਜੀ ਨੇ ਉਸ ਵਿੱਚ ਵੀ ਰੱਬ ਨੂੰ ਵੇਖਿਆ; ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਰੱਬ ਆਪ ਮੁਗ਼ਲ ਬਣ ਕੇ ਆਇਆ ਸੀ। ਦਰਪਣ ਇਸ ਕਹਾਣੀ ਨੂੰ ਨਹੀਂ ਮੰਨਦਾ; ਉਸ ਅਨੁਸਾਰ ਮੁਗ਼ਲ ਵਾਲੀ ਤੁਕ ਦਾ ਭਾਵ ਹੈ ਕਿ ਰੱਬ ਨਾ ਸਿਰਫ਼ ਦੁਆਰਕਾ ਵਿੱਚ ਹੈ, ਨਾ ਸਿਰਫ਼ ਮੱਕੇ ਵਿੱਚ।",
+    "en": "Dwarka: Krishna's city, on the sea coast of Gujarat. By tradition a Mughal there seized Namdev for unpaid work, and Namdev saw God in him too; by the Faridkot Teeka, God himself had come as the Mughal. The Darpan does not accept this story; by it, the line about the Mughal means that God is not only in Dwarka, nor only in Mecca.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Dwarka is Krishna's capital, on the western point of Gujarat, by the sea",
+      "type": "scripture",
+      "source": "bhagavata-purana 1.10.27; monier-williams, द्वारका",
+      "check": "confirmed"
+     },
+     {
+      "fact": "a Mughal seized Namdev at Dwarka for unpaid labour, and Namdev saw God in him too",
+      "type": "tradition",
+      "source": "Shabdarth (SGPC 2009, vol. 2), Ang 727, footnote on the shabad; told also in the Darpan, Ang 727, closing note",
+      "check": "confirmed"
+     },
+     {
+      "fact": "God himself took a Mughal's form and had Namdev carry a foal",
+      "type": "tradition",
+      "source": "Faridkot Teeka, Ang 727 (introduction to the shabad; near Dwarka)",
+      "check": "corrected",
+      "was": "the Faridkot Teeka's telling (God came as the Mughal) stood only in the source, not in the footnote"
+     },
+     {
+      "fact": "the story is not accepted; the line means that God is neither only in Dwarka nor only in Mecca",
+      "type": "commentary",
+      "source": "Darpan, Ang 727 (word note on ਮਗੋਲ, the meaning of stanza 2, and the closing note)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "pa": "ਦਰਪਣ ਅਨੁਸਾਰ ਘੋੜਿਆਂ ਦਾ ਮਾਲਕ ਸੂਰਜ ਦੇਵਤਾ ਹੈ, ਹਾਥੀਆਂ ਦਾ ਮਾਲਕ ਇੰਦਰ, ਅਤੇ ਮਨੁੱਖਾਂ ਦਾ ਰਾਜਾ ਬ੍ਰਹਮਾ।",
+    "en": "By the Darpan the lord of horses is the sun god, the lord of elephants Indra, and the king of men Brahma.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "ਅਸਪਤਿ is the sun god, ਗਜਪਤਿ Indra, ਨਰਹ ਨਰਿੰਦ Brahma",
+      "type": "commentary",
+      "source": "Darpan, Ang 727; Faridkot Teeka, Ang 727 (for the last, Manu or Brahma)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "728.1": [
+   {
+    "pa": "ਇਸ ਸ਼ਬਦ ਵਿੱਚ ਦੋ ਤਸਵੀਰਾਂ ਹਨ। ਪਹਿਲੀ ਮੱਖਣ ਕੱਢਣ ਦੀ: ਭਾਂਡਾ ਧੋ ਕੇ, ਦੁੱਧ ਨੂੰ ਜਾਗ ਲਾ ਕੇ ਜਮਾਉਂਦੇ ਹਨ, ਫਿਰ ਮਧਾਣੀ ਦੁਆਲੇ ਵਲ੍ਹੇਟੀ ਰੱਸੀ (ਨੇਤਰੇ) ਦੀਆਂ ਮੁੱਠੀਆਂ (ਈਟੀਆਂ) ਫੜ ਕੇ ਰਿੜਕਦੇ ਹਨ। ਦੂਜੀ ਮੂਰਤੀ ਦੀ ਪੂਜਾ ਦੀ: ਮੂਰਤੀ ਨੂੰ ਡੱਬੇ (ਸੰਪਟ) ਵਿੱਚ ਰੱਖਦੇ, ਨੁਹਾਉਂਦੇ, ਅਤੇ ਫੁੱਲ ਤੇ ਪੱਤੇ ਚੜ੍ਹਾਉਂਦੇ ਹਨ।",
+    "en": "There are two pictures in this shabad. The first is of making butter: the pot is washed, the milk is set with a starter, and it is churned by pulling the grips of a cord wound round the churning staff. The second is of worshipping an image: it is kept in a casket (sampat), bathed, and offered flowers and leaves.",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "the pot is washed, the milk is set with a starter and churned for butter; the netra is the cord round the churning staff, its eeti are held in the hands",
+      "type": "commentary",
+      "source": "Darpan, Ang 728 (the note before the word notes; word note on ਨੇਤ੍ਰਉ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the thakur's image is kept in a box (sampat), bathed, and offered flowers and leaves",
+      "type": "commentary",
+      "source": "Darpan, Ang 728 (the note before the word notes, and word note on ਸੰਪਟੁ)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "729.1": [
+   {
+    "pa": "ਸਿੰਮਲ: ਇੱਕ ਉੱਚਾ, ਸਿੱਧਾ ਰੁੱਖ, ਜਿਸ ਨੂੰ ਵੱਡੇ ਲਾਲ ਫੁੱਲ ਲੱਗਦੇ ਹਨ। ਪਰ ਇਸ ਦੇ ਫਲ ਵਿੱਚ ਖਾਣ ਵਾਲਾ ਕੁਝ ਨਹੀਂ ਹੁੰਦਾ, ਸਿਰਫ਼ ਰੂੰ ਹੁੰਦੀ ਹੈ।",
+    "en": "The simmal (silk-cotton) tree: tall and straight, with big red flowers. But its pods have nothing to eat in them, only a cotton-like floss.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the simmal is very tall, with bright red flowers; the parrot comes to its fruit and finds nothing but floss",
+      "type": "commentary",
+      "source": "Darpan, Ang 729, and the note on images in its explanation of Farid's saloks (~/.cache/scriptures-dict/darpan.txt, lines 170399-170401)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "it is the silk-cotton tree, straight and tall, with red flowers and pods of cotton-like floss",
+      "type": "history",
+      "source": "https://en.wikipedia.org/wiki/Bombax_ceiba",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "729.2": [
+   {
+    "key": "majith",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "730.2": [
+   {
+    "key": "neesan"
+   }
+  ],
+  "730.3": [
+   {
+    "pa": "ਗੋਦੜੀ (ਖਿੰਥਾ), ਡੰਡਾ, ਪਿੰਡੇ ਉੱਤੇ ਸੁਆਹ, ਕੰਨਾਂ ਦੀਆਂ ਮੁੰਦਰਾਂ, ਮੁੰਨਿਆ ਸਿਰ ਅਤੇ ਸਿੰਙੀ (ਸਿੰਙ ਦਾ ਛੋਟਾ ਵਾਜਾ) ਜੋਗੀਆਂ ਦੇ ਭੇਖ ਦੀਆਂ ਨਿਸ਼ਾਨੀਆਂ ਹਨ। ਬਿਨਾਂ ਵਜਾਏ ਵੱਜਦੀ ਸਿੰਙੀ, ਦਰਪਣ ਅਨੁਸਾਰ, ਸਿਮਰਨ ਨਾਲ ਅੰਦਰ ਬਣਿਆ ਅਨੰਦ ਹੈ।",
+    "en": "The patched coat (khintha), the staff, ash on the body, earrings, a shaven head and the singi (a small horn) are the signs of a yogi's garb. The horn that sounds without being blown is, by the Darpan, the joy that comes within from remembering God.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "patched coat, staff, ash, earrings, shaven head and horn are the yogi's outward garb",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 730 (stanza 1, spoken in answer to the Siddhas); Darpan, Ang 730 (word notes)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the horn sounding without being blown is the joy within one who practises Simran",
+      "type": "commentary",
+      "source": "Darpan, Ang 730 (the meaning of stanza 4)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "pa": "ਇੱਥੇ ਦੋ ਲਫ਼ਜ਼ਾਂ ਦੀ ਖੇਡ ਹੈ: ਅੰਜਨ ਸੁਰਮੇ ਦੀ ਕਾਲਖ ਹੈ, ਇੱਥੇ ਮਾਇਆ ਦੀ ਮੈਲ; ਨਿਰੰਜਨ ਪ੍ਰਭੂ ਦਾ ਨਾਂ ਹੈ, ਮਤਲਬ ਜਿਸ ਨੂੰ ਅੰਜਨ (ਕਾਲਖ) ਨਹੀਂ ਲੱਗਦੀ।",
+    "en": "A play on two words: anjan is the black of kohl, here Maya's stain; Niranjan is a name of God, the one whom no anjan (black) can stain.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "anjan is the black of attachment to Maya; Niranjan the Lord untouched by Maya",
+      "type": "commentary",
+      "source": "Darpan, Ang 730 (word notes on ਅੰਜਨ and ਨਿਰੰਜਨਿ, and the meaning of stanza 1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "niranjan: spotless, pure",
+      "type": "language",
+      "source": "monier-williams, निरञ्जन",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "key": "dying-while-living",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "732.1": [
+   {
+    "key": "kora",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "732.3": [
+   {
+    "key": "kora"
+   }
+  ],
+  "733.2": [
+   {
+    "key": "bidar",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "namdev-temple",
+    "from": [
+     1
+    ]
+   }
+  ],
+  "733.3": [
+   {
+    "pa": "ਚਾਰ ਪੀੜ੍ਹੀਆਂ: ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਤੇ ਸ਼ਬਦਾਰਥ ਅਨੁਸਾਰ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਤੋਂ ਗੁਰੂ ਰਾਮਦਾਸ ਜੀ ਤੱਕ ਚਾਰ ਗੁਰੂ; ਗੁਰਗੱਦੀ ਈਰਖਾ ਨਾਲ ਨਹੀਂ, ਸੇਵਾ ਨਾਲ ਮਿਲੀ। ਦੋਵੇਂ ਇਹ ਸ਼ਬਦ ਗੁਰੂ ਰਾਮਦਾਸ ਜੀ ਦੇ ਵੱਡੇ ਪੁੱਤਰ ਪ੍ਰਿਥੀ ਚੰਦ ਲਈ ਦੱਸਦੇ ਹਨ, ਜੋ ਆਪ ਗੱਦੀ ਚਾਹੁੰਦਾ ਸੀ। ਦਰਪਣ ਅਨੁਸਾਰ 'ਚਾਰ ਪੀੜ੍ਹੀਆਂ' ਦਾ ਮਤਲਬ 'ਕਦੇ ਵੀ' ਹੈ, ਅਤੇ ਇਹ ਗੱਲ ਹਰ ਬੰਦੇ ਲਈ ਹੈ।",
+    "en": "Four generations: by the Faridkot Teeka and the Shabdarth, the four Gurus from Guru Nanak Dev Ji to Guru Ram Das Ji; the Guru's seat came through service, not through envy. Both say the shabad is meant for Guru Ram Das Ji's eldest son, Prithi Chand, who wanted the seat for himself. By the Darpan 'four generations' means 'ever', and this is said of everyone.",
+    "facts": [
+     {
+      "fact": "the four generations are the first four Gurus; envy never won anything, only service did",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 733 (stanza 4: the Guru's seat); Shabdarth (SGPC 2009, vol. 3), Ang 733",
+      "check": "corrected",
+      "was": "given as the only reading, without naming the two commentaries"
+     },
+     {
+      "fact": "ਚਹੁ ਪੀੜੀ means 'ever', and the line is said of any person; no one is named",
+      "type": "commentary",
+      "source": "Darpan, Ang 733 (word note on ਚਹੁ ਪੀੜੀ and the meaning of stanza 4)",
+      "check": "corrected",
+      "was": "the Darpan's other reading was not in the footnote"
+     },
+     {
+      "fact": "the shabad is addressed to Prithi Chand",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 733 (introduction to the shabad); Shabdarth (SGPC 2009, vol. 3), Ang 733, footnote",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Prithi Chand was Guru Ram Das's eldest son and wanted the guruship",
+      "type": "history",
+      "source": "https://en.wikipedia.org/wiki/Prithi_Chand ; https://sikhizm.com/how-guru-ramdas-passed-gurgaddi-to-guru-arjan-dev-ji/",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "735.1": [
+   {
+    "key": "fire-in-wood"
+   },
+   {
+    "pa": "ਬੱਕਰੀ ਅਤੇ ਸ਼ੇਰ: ਟੀਕਿਆਂ ਅਨੁਸਾਰ ਇਹ ਧਰਤੀ ਤੇ ਪਾਣੀ, ਅਤੇ ਲੱਕੜ ਤੇ ਅੱਗ ਹਨ। ਪਾਣੀ ਧਰਤੀ ਨੂੰ ਗਾਲ਼ ਸਕਦਾ ਹੈ ਅਤੇ ਅੱਗ ਲੱਕੜ ਨੂੰ ਸਾੜ ਸਕਦੀ ਹੈ, ਪਰ ਪ੍ਰਭੂ ਨੇ ਇਹਨਾਂ ਵੈਰੀਆਂ ਨੂੰ ਇਕੱਠੇ ਰੱਖਿਆ ਹੋਇਆ ਹੈ।",
+    "en": "The goat and the lion: by the commentaries they are the earth and the water, and the wood and the fire. Water could dissolve the earth, and fire could burn the wood, but God keeps these foes together.",
+    "facts": [
+     {
+      "fact": "earth and wood are like the goat, fire and water like the lion; by God's power the water cannot dissolve the earth, and fire is kept within wood",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 735 (stanza 3)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "opposites such as earth and water, and fire in wood, are kept in one place like a goat and a lion",
+      "type": "commentary",
+      "source": "Shabdarth (SGPC 2009, vol. 3), Ang 735; Darpan, Ang 735",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "pa": "ਪੈਰਾਂ ਹੇਠਲੀ ਧਰਤੀ ਉੱਪਰ ਕਿਵੇਂ ਆਉਂਦੀ ਹੈ: ਦਰਪਣ ਅਨੁਸਾਰ ਮਰਨ ਤੇ ਬੰਦੇ ਦੇ ਉੱਪਰ ਮਿੱਟੀ ਪੈ ਜਾਂਦੀ ਹੈ; ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਧਰਤੀ ਧੂੜ ਬਣ ਕੇ ਸਭ ਦੇ ਸਿਰ ਉੱਤੇ ਆ ਪੈਂਦੀ ਹੈ।",
+    "en": "How the earth under our feet comes up above us: by the Darpan, when a person dies the earth lies over him; by the Faridkot Teeka, the earth turns to dust and settles on everyone's head.",
+    "facts": [
+     {
+      "fact": "at death the earth comes over the person who walked on it",
+      "type": "commentary",
+      "source": "Darpan, Ang 735 (the meaning of stanza 4)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the earth, low under the feet, becomes fine dust and comes on everyone's head",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 735 (stanza 4)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "735.3": [
+   {
+    "key": "brahma-vishnu-shiva"
+   },
+   {
+    "key": "three-gunas",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "737.2": [
+   {
+    "key": "paan"
+   }
+  ],
+  "740.4": [
+   {
+    "key": "feet-water"
+   }
+  ],
+  "741.2": [
+   {
+    "key": "dying-while-living"
+   }
+  ],
+  "742.4": [
+   {
+    "key": "baikunth",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "742.5": [
+   {
+    "key": "palla"
+   }
+  ],
+  "743.3": [
+   {
+    "key": "three-fevers",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "744.3": [
+   {
+    "key": "palla"
+   }
+  ],
+  "745.3": [
+   {
+    "key": "chaur",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "746.1": [
+   {
+    "key": "partal",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "746.2": [
+   {
+    "key": "raas",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "746.3": [
+   {
+    "key": "dharam-raj"
+   }
+  ],
+  "747.2": [
+   {
+    "key": "ten-avatars",
+    "from": [
+     0
+    ]
+   }
+  ]
+ },
+ "dropped": {
+  "727.3": [
+   {
+    "from": 0,
+    "why": "a list of Persian word glosses; the meaning says each of them",
+    "en": "Persian words: khundkar (khudavandgar, the Lord, the Sovereign), maskin (lowly), rahim (merciful), gani (rich, in need of none), dihand (giver), bisiar (very much), digar (other), binan (seeing), bakhsand (forgiving); che (Marathi): of.",
+    "pa": "ਫ਼ਾਰਸੀ ਸ਼ਬਦ: ਖੁੰਦਕਾਰ (ਖ਼ੁਦਾਵੰਦਗਾਰ, ਮਾਲਕ, ਪਾਤਸ਼ਾਹ), ਮਸਕੀਨ (ਨਿਮਾਣਾ), ਰਹੀਮ (ਰਹਿਮ ਕਰਨ ਵਾਲਾ), ਗਨੀ (ਧਨੀ, ਬੇਮੁਥਾਜ), ਦਿਹੰਦ (ਦੇਣ ਵਾਲਾ), ਬਿਸੀਆਰ (ਬਹੁਤ), ਦਿਗਰ (ਦੂਜਾ), ਬੀਨਾਂ (ਵੇਖਣ ਵਾਲਾ), ਬਖਸੰਦ (ਬਖ਼ਸ਼ਣਹਾਰ); ਚੇ (ਮਰਾਠੀ): ਦੇ।"
+   }
+  ],
+  "731.2": [
+   {
+    "from": 0,
+    "why": "a point of form: the ਘਾ added for the rhyme, which changes nothing in the sense",
+    "en": "The ਘਾ at the end of the lines (ਦਲਘਾ, ਸਮਘਾ, ਪਿਰਘਾ …) is added for the rhyme and adds nothing to the sense: ਦਲਘਾ is dal (a host), ਪਿਰਘਾ piaaraa (dear), ਨਿਮਘਾ nimakh (an instant), and so on; in ਮਹਘਾ (costly) the ਘ belongs to the word.",
+    "pa": "ਤੁਕਾਂ ਦੇ ਅਖ਼ੀਰਲੇ ਸ਼ਬਦ ਨਾਲ ਲੱਗਾ ਘਾ (ਦਲਘਾ, ਸਮਘਾ, ਪਿਰਘਾ …) ਤੁਕਾਂਤ ਲਈ ਹੈ ਅਤੇ ਅਰਥ ਵਿੱਚ ਕੁਝ ਨਹੀਂ ਵਧਾਉਂਦਾ: ਦਲਘਾ ਦਲ (ਟੋਲਾ) ਹੈ, ਪਿਰਘਾ ਪਿਆਰਾ, ਨਿਮਘਾ ਨਿਮਖ (ਛਿਨ), ਆਦਿ; ਮਹਘਾ (ਮਹਿੰਗਾ) ਵਿੱਚ ਘ ਸ਼ਬਦ ਦਾ ਆਪਣਾ ਹੈ।"
+   }
+  ],
+  "731.3": [
+   {
+    "from": 0,
+    "why": "a point of spelling: ਙ written for the rhyme, which changes nothing in the sense",
+    "en": "In this hymn ਙ stands for g (and k) to keep the rhyme: ਰੰਙੁ is rang (colour, love), ਅੰਙੁ ang (company, side), ਪੰਙੁ pank (mud).",
+    "pa": "ਇਸ ਸ਼ਬਦ ਵਿੱਚ ਤੁਕਾਂਤ ਲਈ ਙ ਗ (ਅਤੇ ਕ) ਦੀ ਥਾਂ ਹੈ: ਰੰਙੁ ਰੰਗ (ਪ੍ਰੇਮ) ਹੈ, ਅੰਙੁ ਅੰਗ (ਸਾਥ, ਪੱਖ), ਪੰਙੁ ਪੰਕ (ਚਿੱਕੜ)।"
+   }
+  ],
+  "743.1": [
+   {
+    "from": 0,
+    "why": "word glosses; the meaning says 'faith', 'the world' and 'store of faith'",
+    "en": "Deen is faith and duni the world; tosa (Persian) is the provision carried for a journey.",
+    "pa": "ਦੀਨ ਧਰਮ ਹੈ ਅਤੇ ਦੁਨੀ ਦੁਨੀਆ; ਤੋਸਾ (ਫ਼ਾਰਸੀ) ਸਫ਼ਰ ਲਈ ਨਾਲ ਲਿਆ ਖ਼ਰਚ ਅਤੇ ਰਸਦ ਹੈ।"
+   }
+  ],
+  "733.2": [
+   {
+    "from": 2,
+    "why": "a plain name of God, or a term: the tapped word explains it",
+    "en": "The sixty-eight places of pilgrimage are the tiraths held most holy in India.",
+    "pa": "ਅਠਾਹਠ ਤੀਰਥ ਭਾਰਤ ਦੇ ਸਭ ਤੋਂ ਪਵਿੱਤਰ ਮੰਨੇ ਜਾਂਦੇ ਤੀਰਥ ਹਨ।"
+   }
+  ],
+  "743.5": [
+   {
+    "from": 0,
+    "why": "a plain name of God, or a term: the tapped word explains it",
+    "en": "Madhav: husband of Ma (Lakshmi), a name of the Lord. Parcha (Persian) is a piece of cloth; to do a thing shaking out both hands is to do it without a thought for what follows.",
+    "pa": "ਮਾਧਵ: ਮਾ (ਲਕਸ਼ਮੀ) ਦਾ ਪਤੀ, ਪ੍ਰਭੂ ਦਾ ਇੱਕ ਨਾਮ। ਪਾਰਚਾ (ਫ਼ਾਰਸੀ): ਕੱਪੜੇ ਦਾ ਟੁਕੜਾ; ਦੋਵੇਂ ਹੱਥ ਝਾੜ ਕੇ ਕਰਨਾ: ਅੱਗਾ ਪਿੱਛਾ ਸੋਚੇ ਬਿਨਾਂ ਕਰਨਾ।"
+   }
+  ],
+  "745.1": [
+   {
+    "from": 0,
+    "why": "Siam Sundar is a plain name of God: the tapped word explains it, and the meaning says 'the beautiful dark-hued (Lord)'; kirat the meaning says ('past deeds')",
+    "en": "Shyam Sundar, the beautiful dark-hued one, is a name of Krishna, here for the Lord. Kirat is the record of one's past deeds, which keeps the soul wandering through births.",
+    "pa": "ਸਿਆਮ ਸੁੰਦਰ: ਸੋਹਣਾ ਸਾਂਵਲਾ, ਸ੍ਰੀ ਕ੍ਰਿਸ਼ਨ ਦਾ ਨਾਮ, ਇੱਥੇ ਪ੍ਰਭੂ ਲਈ। ਕਿਰਤ: ਪਿਛਲੇ ਕੀਤੇ ਕਰਮਾਂ ਦਾ ਲੇਖਾ, ਜੋ ਜੀਵ ਨੂੰ ਜਨਮਾਂ ਵਿੱਚ ਭਟਕਾਉਂਦਾ ਹੈ।"
+   }
+  ],
+  "728.1": [
+   {
+    "from": 0,
+    "why": "the name of a form; the tapped word gives it (hymns of four stanzas), and it is dropped at 53.1, 660.1 and 696.1 too",
+    "en": "Chaupade (chau, four; pad, stanza): hymns of four stanzas.",
+    "pa": "ਚਉਪਦੇ (ਚਉ, ਚਾਰ; ਪਦ, ਬੰਦ): ਚਾਰ ਬੰਦਾਂ ਵਾਲੇ ਸ਼ਬਦ।"
+   }
+  ],
+  "733.4": [
+   {
+    "from": 0,
+    "why": "the meaning says it: 'the time ripe for sowing' (ਵੱਤਰ ਦੇ ਸਮੇਂ); the tapped word gives the rest",
+    "en": "Vattar (ਵੱਤਰ): the moment when the soil holds just the moisture fit for sowing; the Amrit vela is that moment for sowing the Naam.",
+    "pa": "ਵੱਤਰ: ਉਹ ਸਮਾਂ ਜਦੋਂ ਧਰਤੀ ਵਿੱਚ ਬੀਜਣ ਜੋਗੀ ਸਿੱਲ੍ਹ ਹੁੰਦੀ ਹੈ; ਅੰਮ੍ਰਿਤ ਵੇਲਾ ਨਾਮ ਬੀਜਣ ਦਾ ਵੱਤਰ ਹੈ।"
+   }
+  ]
+ },
+ "meaning_fixes": [
+  {
+   "id": "745.1",
+   "lang": "pa",
+   "line": 10,
+   "now": "ਕਿਸੇ ਨੂੰ ਦੋਸ਼ ਨਹੀਂ ਦਿੱਤਾ ਜਾ ਸਕਦਾ, (ਮੇਰੀ) ਕਿਰਤ (ਹੀ ਮੈਨੂੰ) ਭਟਕਾਉਂਦੀ ਹੈ।",
+   "new": "ਕਿਸੇ ਨੂੰ ਦੋਸ਼ ਨਹੀਂ ਦਿੱਤਾ ਜਾ ਸਕਦਾ, (ਮੇਰੇ ਆਪਣੇ) ਪਿਛਲੇ ਕੀਤੇ ਕਰਮ (ਹੀ ਮੈਨੂੰ) ਭਟਕਾਉਂਦੇ ਹਨ।",
+   "why": "ਕਿਰਤ today means work or labour; here ਕਿਰਤੁ is the gathered record of past deeds (Darpan, Ang 745), as the English meaning already says. With this the old footnote's gloss of kirat is not needed.",
+   "check": "confirmed"
+  },
+  {
+   "id": "727.2",
+   "lang": "pa",
+   "line": 7,
+   "now": "ਸੱਚਾ ਹੱਕ, ਖ਼ਾਲਕ, ਖ਼ਲਕਤ ਦੇ ਵਿੱਚ (ਵੱਸਦਾ) ਹੈ; (ਉਹ) ਸ਼ਿਆਮ ਦੀ ਮੂਰਤੀ ਨਹੀਂ।",
+   "new": "ਸੱਚਾ ਹੱਕ, ਖ਼ਾਲਕ, ਖ਼ਲਕਤ ਦੇ ਵਿੱਚ (ਵੱਸਦਾ) ਹੈ; (ਉਹ) ਸ਼ਿਆਮ (ਕ੍ਰਿਸ਼ਨ ਜੀ) ਦੀ ਮੂਰਤੀ ਨਹੀਂ।",
+   "why": "ਸਿਆਮ ਮੂਰਤਿ is the image of Krishna (Darpan and Shabdarth, Ang 727); the English meaning names him already. With this no footnote is needed.",
+   "check": "confirmed"
+  },
+  {
+   "id": "747.2",
+   "lang": "en",
+   "line": 7,
+   "now": "The ten avatars lived as kings, and Mahadev as an Avadhoot (one who has shaken off the world);",
+   "new": "The ten avatars lived as kings, and Mahadev (Shiva) as an Avadhoot (one who has shaken off the world);",
+   "why": "Mahadev is Shiva (Darpan, Ang 747), as the meaning of 735.3 already gives him. With this no footnote is needed.",
+   "check": "confirmed"
+  },
+  {
+   "id": "747.2",
+   "lang": "pa",
+   "line": 7,
+   "now": "ਦਸ ਅਵਤਾਰ ਰਾਜੇ ਬਣ ਕੇ ਵਿਚਰੇ, ਅਤੇ ਮਹਾਦੇਵ ਅਉਧੂਤ (ਤਿਆਗੀ ਜੋਗੀ) ਬਣ ਕੇ;",
+   "new": "ਦਸ ਅਵਤਾਰ ਰਾਜੇ ਬਣ ਕੇ ਵਿਚਰੇ, ਅਤੇ ਮਹਾਦੇਵ (ਸ਼ਿਵ) ਅਉਧੂਤ (ਤਿਆਗੀ ਜੋਗੀ) ਬਣ ਕੇ;",
+   "why": "the same as the English",
+   "check": "confirmed"
+  }
+ ],
+ "new_shared": {},
+ "checked": true,
+ "applied": true
+}

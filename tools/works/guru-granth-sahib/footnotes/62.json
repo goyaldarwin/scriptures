@@ -1,0 +1,893 @@
+{
+ "notes": {
+  "1351.2": [
+   {
+    "key": "bithal"
+   }
+  ],
+  "1351.3": [
+   {
+    "key": "heron",
+    "from": [
+     0
+    ]
+   },
+   {
+    "pa": "ਇਹ ਵੱਖ-ਵੱਖ ਦੇਵਤਿਆਂ ਦੀ ਪੂਜਾ ਦੇ ਬਾਹਰਲੇ ਨਿਸ਼ਾਨ ਹਨ: ਤੁਲਸੀ ਦੇ ਪੱਤੇ ਅਤੇ ਮਾਲਾ ਵਿਸ਼ਨੂੰ ਦੇ ਭਗਤ ਵਰਤਦੇ ਹਨ, ਰੁਦ੍ਰਾਖ ਦੇ ਮਣਕੇ ਸ਼ਿਵ ਜੀ ਦੇ ਭਗਤ।",
+    "en": "These are outward signs of the worship of different gods: devotees of Vishnu use tulsi leaves and a tulsi rosary, devotees of Shiva rudraksh beads.",
+    "facts": [
+     {
+      "fact": "tulsi (holy basil) is venerated by the Vaishnavas, the worshippers of Vishnu",
+      "type": "language",
+      "source": "monier-williams and apte, तुलसी",
+      "check": "confirmed"
+     },
+     {
+      "fact": "a devotee of Rudra (Shiva) especially should always wear rudraksh; its wearer is dear to Shiva",
+      "type": "scripture",
+      "source": "shiva-purana 1.25.62, 1.25.89-1.25.90",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the leaves on the forehead are tulsi leaves",
+      "type": "commentary",
+      "source": "Darpan, Ang 1351 (ਪਾਤੀ, and the meaning of stanzas 1 and 3)",
+      "check": "corrected",
+      "was": "also: the marks of Ganesh are made on the body; taken out, the meaning says it"
+     }
+    ]
+   }
+  ],
+  "1353.1": [
+   {
+    "pa": "ਸਹਸਕ੍ਰਿਤੀ: ਇਹਨਾਂ ਸਲੋਕਾਂ ਦੀ ਬੋਲੀ ਦਾ ਨਾਂ। ਦਰਪਣ ਅਨੁਸਾਰ ਇਹ ਸੰਸਕ੍ਰਿਤ ਨਹੀਂ, ਪ੍ਰਾਕ੍ਰਿਤ ਹੈ, ਯਾਨੀ ਪੁਰਾਣੇ ਸਮੇਂ ਦੇ ਆਮ ਲੋਕਾਂ ਦੀ ਬੋਲੀ। ਸ਼ਬਦਾਰਥ ਅਨੁਸਾਰ ਇਹ ਗੁਰੂ ਸਾਹਿਬਾਨ ਦੇ ਸਮੇਂ ਦੀ ਇੱਕ ਸਾਂਝੀ ਬੋਲੀ ਸੀ, ਜੋ ਸਾਰੇ ਦੇਸ਼ ਵਿੱਚ ਸਾਧਾਂ ਦੇ ਡੇਰਿਆਂ ਉੱਤੇ ਸਮਝੀ ਜਾਂਦੀ ਸੀ।",
+    "en": "Sahaskriti: the name of the language of these saloks. By the Darpan it is not Sanskrit but Prakrit, the old language of the common people. By the Shabdarth it was a shared language of the Gurus' time, understood at the camps of holy men all over the country.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "sahaskriti is the Prakrit form of the word Sanskrit; these saloks are not Sanskrit but Prakrit",
+      "type": "commentary",
+      "source": "Darpan, the note (ਨੋਟ:- ਸਹਸਕ੍ਰਿਤੀ) before the Salok Sahaskriti M: 5, Ang 1353",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Prakrit is the old speech of the common people, as against Sanskrit",
+      "type": "language",
+      "source": "monier-williams, प्राकृत (n.: any provincial or vernacular dialect cognate with Sanskrit)",
+      "check": "corrected",
+      "was": "the footnote said the language sounds like Sanskrit (no source) and gave the Darpan's account alone"
+     },
+     {
+      "fact": "in the Guru's time a made-up common speech, called Gatha or Sahaskriti, was current beside the provincial languages and understood at the camps of sadhus all over India",
+      "type": "commentary",
+      "source": "Shabdarth (SGPC 1936-41), Ang 1353, note on ਸਹਸਕ੍ਰਿਤੀ (ocr/sgpc-1936-41.txt lines 166867-166879)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "key": "gayatri",
+    "from": [
+     1
+    ]
+   },
+   {
+    "key": "heron",
+    "from": [
+     1
+    ]
+   }
+  ],
+  "1355.4": [
+   {
+    "key": "womb-fire"
+   }
+  ],
+  "1355.5": [
+   {
+    "pa": "ਕੁਝ ਲੋਕ ਪਹਾੜ ਤੋਂ ਛਾਲ ਮਾਰ ਕੇ, ਅੱਗ ਵਿੱਚ ਸੜ ਕੇ ਜਾਂ ਪਾਣੀ ਵਿੱਚ ਰੁੜ੍ਹ ਕੇ ਜਾਨ ਦੇ ਦਿੰਦੇ ਸਨ, ਇਸ ਆਸ ਨਾਲ ਕਿ ਇਉਂ ਦੁੱਖਾਂ ਤੋਂ ਛੁਟਕਾਰਾ ਮਿਲੇਗਾ। ਮਹਾਭਾਰਤ ਵਿੱਚ ਵੀ ਪਹਾੜ ਤੋਂ ਡਿੱਗਣ ਅਤੇ ਅੱਗ ਵਿੱਚ ਵੜਨ ਨੂੰ ਪਾਪ ਲਾਹੁਣ ਵਾਲੀ ਮੌਤ ਕਿਹਾ ਗਿਆ ਹੈ।",
+    "en": "Some people gave up their lives by jumping from a mountain, burning in fire or drowning, in the hope of release from suffering. The Mahabharata too calls falling from a mountain and entering fire a death that takes away sins.",
+    "facts": [
+     {
+      "fact": "falling from a mountain, burning in fire and being carried off by deep water are hard practices meant to escape the pains of attachment and of birth and death",
+      "type": "commentary",
+      "source": "Darpan, Ang 1355 (salok 17, ਅਰਥ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "one who gives up life by falling from a mountain in a waterless land, by entering fire, or by wasting away in the Himalaya is freed from all sins",
+      "type": "scripture",
+      "source": "mahabharata 12.35.17",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1355.9": [
+   {
+    "key": "narhari",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "damodar"
+   }
+  ],
+  "1356.9": [
+   {
+    "key": "mirage"
+   }
+  ],
+  "1356.11": [
+   {
+    "pa": "ਗੋਮੁਖੀ (ਹਸਤ ਊਚ): ਗਾਂ ਦੇ ਮੂੰਹ ਵਰਗੀ ਥੈਲੀ, ਜਿਸ ਵਿੱਚ ਹੱਥ ਪਾ ਕੇ ਮਾਲਾ ਫੇਰੀ ਜਾਂਦੀ ਹੈ। ਇਸ ਨੂੰ ਜ਼ਮੀਨ ਨਾਲ ਨਹੀਂ ਲੱਗਣ ਦਿੰਦੇ, ਛਾਤੀ ਦੇ ਬਰਾਬਰ ਉੱਚਾ ਰੱਖਦੇ ਹਨ; ਇਸੇ ਲਈ ਇਸ ਨੂੰ ਹਸਤ ਊਚ (ਉੱਚਾ ਹੱਥ) ਕਿਹਾ ਹੈ।",
+    "en": "Hasat uch ('the raised hand'): the gomukhi, a bag shaped like a cow's mouth in which the hand tells the rosary. It is kept off the ground and held up at the chest, and so it has this name.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "hasat uch is the gomukhi, a bag shaped like a cow's mouth in which the rosary is told; it may not touch the ground and is held at the chest, hence the name",
+      "type": "commentary",
+      "source": "Darpan, Ang 1356 (salok 32, on ਹਸਤ ਊਚ); Faridkot Teeka, Ang 1356, also reads gomukhi",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1358.1": [
+   {
+    "key": "heavenly-beings",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1358.4": [
+   {
+    "key": "narhari"
+   }
+  ],
+  "1358.6": [
+   {
+    "key": "damodar"
+   }
+  ],
+  "1358.9": [
+   {
+    "key": "fire-in-wood"
+   }
+  ],
+  "1359.4": [
+   {
+    "pa": "ਸੰਖ, ਚੱਕਰ ਅਤੇ ਗਦਾ (ਮੁਗਦਰ ਵਰਗਾ ਹਥਿਆਰ) ਵਿਸ਼ਨੂੰ ਦੀਆਂ ਨਿਸ਼ਾਨੀਆਂ ਹਨ, ਜੋ ਉਸ ਦੀ ਮੂਰਤੀ ਦੇ ਹੱਥਾਂ ਵਿੱਚ ਹੁੰਦੀਆਂ ਹਨ। ਸਾਂਵਲਾ ਰੰਗ ਕ੍ਰਿਸ਼ਨ ਦਾ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ।",
+    "en": "The conch, the discus and the mace are the signs of Vishnu, which his image holds in its hands. The dark hue is held to be that of Krishna.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the conch, discus and mace are held by Vishnu in his hands",
+      "type": "scripture",
+      "source": "bhagavata-purana 8.17.4; Darpan, Ang 1402 (on ਸੰਖ ਚਕ੍ਰ ਗਦਾ ਪਦਮ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "not dark of hue: that is, he is not Krishna, as 'no conch, discus, mace' is that he is not Vishnu",
+      "type": "commentary",
+      "source": "Darpan, Ang 1359 (salok 57, ਅਰਥ)",
+      "check": "corrected",
+      "was": "rested on the dictionary sense of the name Krishna alone"
+     }
+    ]
+   }
+  ],
+  "1359.9": [
+   {
+    "key": "damodar"
+   }
+  ],
+  "1359.11": [
+   {
+    "key": "sumer"
+   }
+  ],
+  "1360.4": [
+   {
+    "pa": "ਗਾਥਾ: ਇੱਕ ਪੁਰਾਣੀ ਬੋਲੀ, ਜਿਸ ਵਿੱਚ ਸੰਸਕ੍ਰਿਤ, ਪਾਲੀ ਅਤੇ ਹੋਰ ਬੋਲੀਆਂ ਦੇ ਸ਼ਬਦ ਰਲੇ ਹੋਏ ਹਨ। ਇਹ ਸਲੋਕ ਇਸੇ ਬੋਲੀ ਵਿੱਚ ਹਨ। ਇਹਨਾਂ ਦੇ ਅੰਦਰ ਗਾਥਾ ਦਾ ਅਰਥ ਸਿਫ਼ਤ-ਸਾਲਾਹ ਹੈ।",
+    "en": "Gatha: an old language in which words of Sanskrit, Pali and other tongues are mixed. These saloks are in that language. Within them, gatha means praise.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "gatha is an old Prakrit language in which Sanskrit, Pali and other words are mixed",
+      "type": "commentary",
+      "source": "Darpan, Ang 1360 (ਗਾਥਾ, the first word note)",
+      "check": "corrected",
+      "was": "also told of the Buddhist books in it; true, but not needed here"
+     },
+     {
+      "fact": "within the verses gatha is praise",
+      "type": "commentary",
+      "source": "Darpan, Ang 1360-1361 (word notes on ਗਾਥਾ in saloks 6, 10 and 18)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1360.8": [
+   {
+    "key": "sandalwood"
+   }
+  ],
+  "1361.11": [
+   {
+    "pa": "ਫੁਨਹੇ: ਉਹ ਛੰਦ ਜਿਸ ਦੇ ਬੰਦਾਂ ਵਿੱਚ ਇੱਕੋ ਸ਼ਬਦ ਮੁੜ ਮੁੜ ਆਉਂਦਾ ਹੈ (ਫੁਨਿ ਦਾ ਅਰਥ ਹੈ ਮੁੜ ਕੇ)। ਇੱਥੇ ਉਹ ਸ਼ਬਦ ਹਰਿਹਾਂ ਹੈ, ਜੋ ਬਹੁਤੇ ਬੰਦਾਂ ਦੀ ਅਖ਼ੀਰਲੀ ਤੁਕ ਦੇ ਸ਼ੁਰੂ ਵਿੱਚ ਆਉਂਦਾ ਹੈ।",
+    "en": "Phunhe: a kind of verse in which one word comes back again and again in the stanzas (phuni means 'again'). Here that word is Harihan, which opens the last line of most of the stanzas.",
+    "from": [
+     0,
+     1
+    ],
+    "facts": [
+     {
+      "fact": "phunhe, from phuni (again), is a chhant in whose stanzas one word returns; here it is Harihan",
+      "type": "commentary",
+      "source": "Darpan, Ang 1361 (the note on ਫੁਨਹੇ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Harihan opens the last line of most of the stanzas, not of the first",
+      "type": "scripture",
+      "source": "guru-granth-sahib 1361.11-1363.8",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1361.13": [
+   {
+    "pa": "ਸੋਲਾਂ ਸ਼ਿੰਗਾਰ: ਔਰਤ ਦਾ ਸਿਰ ਤੋਂ ਪੈਰਾਂ ਤੱਕ ਪੂਰਾ ਸ਼ਿੰਗਾਰ। ਇਸ ਵਿੱਚ ਵਟਣਾ, ਕੰਘੀ, ਸੁਰਮਾ, ਬਿੰਦੀ, ਪਾਨ, ਮਹਿੰਦੀ, ਫੁੱਲ ਅਤੇ ਹੋਰ ਚੀਜ਼ਾਂ ਗਿਣੀਆਂ ਜਾਂਦੀਆਂ ਹਨ।",
+    "en": "The sixteen adornments (solah singar): a woman's complete adornment from head to foot. Among the things counted in it are body paste, comb, kohl, bindi, betel, henna and flowers.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "solah singar is extreme or complete ornamentation; the sixteen include ubtan, anjan, bindi, comb, pan, henna and flowers",
+      "type": "language",
+      "source": "platts, सिंगार (solah siṅgār; ~/.cache/scriptures-dict/platts.txt)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1362.6": [
+   {
+    "pa": "ਰਾਮਦਾਸਪੁਰ: ਗੁਰੂ ਰਾਮਦਾਸ ਜੀ ਦਾ ਵਸਾਇਆ ਸ਼ਹਿਰ, ਜੋ ਹੁਣ ਅੰਮ੍ਰਿਤਸਰ ਹੈ। ਦਰਪਣ ਇਸ ਦਾ ਅਰਥ ਰਾਮ ਦੇ ਦਾਸਾਂ ਦਾ ਸ਼ਹਿਰ, ਭਾਵ ਸਾਧ ਸੰਗਤ, ਕਰਦਾ ਹੈ।",
+    "en": "Ramdaspur: the town that Guru Ram Das Ji founded, now Amritsar. The Darpan takes the word to mean the town of Ram's servants, that is, the Saadh Sangat.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Guru Ram Das founded the town, which was first called Ramdaspur and is now Amritsar",
+      "type": "history",
+      "source": "https://en.wikipedia.org/wiki/Amritsar ; https://www.allaboutsikhs.com/amp/tag/amritsar/ (as confirmed for 817.4)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the stanza praises Amritsar, the town of Guru Ram Das",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 1362 (phunha 10); Shabdarth (SGPC 1936-41), Ang 1362",
+      "check": "confirmed"
+     },
+     {
+      "fact": "it is the town of Ram's servants, the company of the good",
+      "type": "commentary",
+      "source": "Darpan, Ang 1362 (phunha 10)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "key": "ramdas-sarovar",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1362.7": [
+   {
+    "key": "chatrik",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1362.9": [
+   {
+    "key": "palla"
+   }
+  ],
+  "1363.4": [
+   {
+    "key": "harichandauri",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1363.5": [
+   {
+    "key": "harichandauri"
+   }
+  ],
+  "1363.9": [
+   {
+    "pa": "ਚਉਬੋਲੇ: ਇੱਕ ਛੰਦ। ਸ਼ਬਦਾਰਥ ਅਨੁਸਾਰ ਇਸ ਦੇ ਬੋਲ ਬੰਦਿਆਂ ਦੇ ਨਾਂ ਲੈ ਕੇ ਕਹੇ ਗਏ ਹਨ: ਸੰਮਨ, ਜੋ ਸ਼ਾਹਬਾਜ਼ਪੁਰ ਦਾ ਸਿੱਖ ਸੀ, ਉਸ ਦਾ ਪੁੱਤਰ ਮੂਸਨ, ਅਤੇ ਜਮਾਲ। ਦਰਪਣ ਇਹਨਾਂ ਨੂੰ ਕਿਸੇ ਦੇ ਨਾਂ ਨਹੀਂ ਮੰਨਦਾ: ਸੰਮਨ ਖੁੱਲ੍ਹੇ ਦਿਲ ਵਾਲਾ ਦਾਨੀ ਹੈ, ਅਤੇ ਮੂਸਨ ਉਹ ਬੰਦਾ ਜੋ ਅੰਦਰੋਂ ਲੁੱਟਿਆ ਜਾ ਰਿਹਾ ਹੈ।",
+    "en": "Chaubole: a form of verse. By the Shabdarth it is spoken to people by name: Samman, a Sikh of Shahbazpur, his son Moosan, and Jamaal. The Darpan does not take these as names of people: Samman is an open-hearted giver, and Moosan one who is being robbed within.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "chaubole is a verse form whose words are spoken to Samman, Moosan, Jamaal and Patang; Samman was a Sikh of Shahbazpur",
+      "type": "commentary",
+      "source": "Shabdarth (SGPC 1936-41), Ang 1363, notes 35-36, and Ang 1364, note 6 (Moosan, Samman's son); the Faridkot Teeka, Ang 1363, also takes them as father and son, but of Lahore",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Samman, a Sikh of Shahbazpur in the time of Guru Arjan Dev Ji, and Moosan his son; couplets of Chaubole are addressed to them",
+      "type": "history",
+      "source": "https://eos.learnpunjabi.org/SAMMAN%20BHAI.html ; https://www.thesikhencyclopedia.com/famous-sikh-personalities/musan-bhai",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Samman is an open-hearted giver, Moosan one who is being robbed of his inner life, Jamaal tender beauty",
+      "type": "commentary",
+      "source": "Darpan, Ang 1363-1364 (word notes on ਸੰਮਨ, ਮੂਸਨ, ਜਮਾਲ)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "pa": "ਰਾਵਣ: ਰਾਮਾਇਣ ਵਿੱਚ ਲੰਕਾ ਦਾ ਦਸ ਸਿਰਾਂ ਵਾਲਾ ਰਾਜਾ। ਪੁਰਾਣਾਂ ਦੀ ਕਥਾ ਵਿੱਚ ਉਸ ਨੇ ਸ਼ਿਵ ਜੀ ਨੂੰ ਖ਼ੁਸ਼ ਕਰਨ ਲਈ ਆਪਣੇ ਨੌਂ ਸਿਰ ਇੱਕ-ਇੱਕ ਕਰ ਕੇ ਵੱਢ ਕੇ ਚੜ੍ਹਾ ਦਿੱਤੇ; ਦਸਵੇਂ ਦੀ ਵਾਰੀ ਆਈ ਤਾਂ ਸ਼ਿਵ ਜੀ ਖ਼ੁਸ਼ ਹੋ ਗਏ।",
+    "en": "Ravan: in the Ramayana the ten-headed king of Lanka. In the Puranas' story, to please Shiva he cut off nine of his heads one by one and offered them; when only the tenth was left, Shiva was pleased.",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "Ravan was the king of Lanka with ten heads",
+      "type": "scripture",
+      "source": "valmiki-ramayana uttara.10.10-uttara.10.12 (Dashagriva); the shared note ravan",
+      "check": "confirmed"
+     },
+     {
+      "fact": "he cut off nine heads one after another in the worship of Shiva, and Shiva was pleased when one remained",
+      "type": "scripture",
+      "source": "shiva-purana 4.28.7-4.28.10",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the line means that he offered his heads to please Shiva",
+      "type": "commentary",
+      "source": "Darpan and Faridkot Teeka, Ang 1363",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1364.1": [
+   {
+    "key": "sumer",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1364.2": [
+   {
+    "key": "bee-lotus"
+   }
+  ],
+  "1364.11": [
+   {
+    "key": "bhagat-kabir"
+   }
+  ],
+  "1364.14": [
+   {
+    "key": "dying-while-living"
+   }
+  ],
+  "1365.1": [
+   {
+    "key": "sandalwood"
+   }
+  ],
+  "1366.2": [
+   {
+    "pa": "ਕਬੀਰ ਅਰਬੀ ਬੋਲੀ ਦਾ ਸ਼ਬਦ ਹੈ, ਜਿਸ ਦਾ ਅਰਥ ਹੈ ਵੱਡਾ। ਇਸਲਾਮ ਵਿੱਚ ਅਲ-ਕਬੀਰ (ਸਭ ਤੋਂ ਵੱਡਾ) ਰੱਬ ਦਾ ਇੱਕ ਨਾਂ ਹੈ। ਇੱਥੇ ਕਬੀਰ ਜੀ ਦੋਵੇਂ ਅਰਥ ਲੈਂਦੇ ਹਨ।",
+    "en": "Kabir is an Arabic word meaning great. In Islam al-Kabir (the Great) is one of the names of God. Here Kabir plays on both senses.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "kabir: great (Arabic)",
+      "type": "language",
+      "source": "platts, kabīr",
+      "check": "confirmed"
+     },
+     {
+      "fact": "al-Kabir is a name of God",
+      "type": "scripture",
+      "source": "Quran 13:9, 22:62, 31:30",
+      "check": "confirmed"
+     },
+     {
+      "fact": "in the line kabir is God's name, the Great",
+      "type": "commentary",
+      "source": "Darpan, Ang 1366 (salok 31)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1366.4": [
+   {
+    "key": "dying-while-living"
+   }
+  ],
+  "1366.13": [
+   {
+    "pa": "ਪੰਜ ਪੁੱਤਰ: ਕਾਮ, ਕ੍ਰੋਧ, ਲੋਭ, ਮੋਹ ਅਤੇ ਹੰਕਾਰ। ਦਰਪਣ ਅਨੁਸਾਰ ਸਾੜਿਆ ਜਾਣ ਵਾਲਾ ਘਰ ਆਪਣੇ ਸਰੀਰ ਦਾ ਮੋਹ ਹੈ।",
+    "en": "The five sons: lust, anger, greed, attachment and pride. By the Darpan, the house to be burned is attachment to one's own body.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the five sons are lust and the rest; burning the house is burning attachment to the body",
+      "type": "commentary",
+      "source": "Darpan, Ang 1366 (salok 42) and Ang 1368 (salok 83); Faridkot Teeka and Shabdarth, Ang 1366, for the five sons",
+      "check": "corrected",
+      "was": "the house was given as attachment to the body without naming the Darpan, and the sons as Maya's; that is the Darpan's reading, the second not needed"
+     }
+    ]
+   }
+  ],
+  "1366.14": [
+   {
+    "pa": "ਇਹ ਸੱਚਮੁੱਚ ਦੇ ਧੀਆਂ-ਪੁੱਤਰ ਨਹੀਂ। ਦਰਪਣ ਅਨੁਸਾਰ ਪੁੱਤਰ ਕਾਮ, ਕ੍ਰੋਧ ਵਰਗੇ ਵਿਕਾਰ ਹਨ; ਸ਼ਬਦਾਰਥ ਅਨੁਸਾਰ ਪੁੱਤਰ ਮਨ ਹੈ। ਦੋਵੇਂ ਧੀਆਂ ਨੂੰ ਆਸ ਅਤੇ ਤ੍ਰਿਸ਼ਨਾ ਕਹਿੰਦੇ ਹਨ। ਵੇਚਣ ਦਾ ਭਾਵ ਹੈ ਨਾਮ ਲਈ ਇਹਨਾਂ ਨੂੰ ਛੱਡ ਦੇਣਾ।",
+    "en": "These are not real children. By the Darpan the sons are the vices, lust, anger and the rest; by the Shabdarth the son is the mind. Both take the daughters as hope and craving. To sell them is to give them up for the Name.",
+    "facts": [
+     {
+      "fact": "sons: the five vices; daughters: hope, craving, envy and the like; selling is giving them in exchange for the wealth of the Name",
+      "type": "commentary",
+      "source": "Darpan, Ang 1366 (salok 43)",
+      "check": "corrected",
+      "was": "the Darpan's reading was given alone, though the Shabdarth reads the son otherwise"
+     },
+     {
+      "fact": "the son is the mind, and to sell him is to stop following the mind; the daughters, hope and craving, are to be left",
+      "type": "commentary",
+      "source": "Shabdarth (SGPC 1936-41), Ang 1366, notes on salok 43 (ocr lines 168761-168763); the Faridkot Teeka, Ang 1366, also has the son as the mind, given over to the Guru",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1366.15": [
+   {
+    "pa": "ਭਾਵ: ਭੋਗੇ ਹੋਏ ਸੁਆਦਾਂ ਦਾ ਮੁੱਲ ਨਾ ਹੋਣ ਦੇ ਬਰਾਬਰ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ਗੱਲ ਝੂੰਗੇ ਦੀ ਹੈ: ਗਾਹਕ ਹੱਟੀ ਤੋਂ ਸੌਦਾ ਲੈ ਕੇ ਉੱਤੋਂ ਥੋੜ੍ਹਾ ਜਿਹਾ ਗੁੜ ਮੁਫ਼ਤ ਮੰਗ ਲੈਂਦਾ ਹੈ।",
+    "en": "The sense: the pleasures already enjoyed are worth next to nothing. By the Darpan, this is the small extra (jhoonga) that a customer asks for after buying at a shop: a little molasses, free.",
+    "facts": [
+     {
+      "fact": "after buying, a customer asks for a bit of gur as jhoonga; the pleasures enjoyed are worth only so much",
+      "type": "commentary",
+      "source": "Darpan, Ang 1366 (salok 44)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the past pleasures are worth nothing; nothing comes of them",
+      "type": "commentary",
+      "source": "Shabdarth (SGPC 1936-41) and Faridkot Teeka, Ang 1366 (salok 44)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1366.18": [
+   {
+    "key": "yogi-garb",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1366.19": [
+   {
+    "key": "yogi-garb",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1367.8": [
+   {
+    "pa": "ਹਲਦੀ ਅਤੇ ਚੂਨਾ ਰਲਾਓ ਤਾਂ ਨਾ ਪੀਲਾ ਰੰਗ ਰਹਿੰਦਾ ਹੈ ਨਾ ਚਿੱਟਾ; ਦੋਵੇਂ ਮਿਲ ਕੇ ਲਾਲ ਹੋ ਜਾਂਦੇ ਹਨ।",
+    "en": "When turmeric and lime are mixed, neither the yellow nor the white remains; together they turn red.",
+    "facts": [
+     {
+      "fact": "when turmeric and lime meet, the colour of both goes and red is produced",
+      "type": "commentary",
+      "source": "Darpan, Ang 1367 (saloks 56-57)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1368.4": [
+   {
+    "key": "sati",
+    "from": [
+     0
+    ]
+   },
+   {
+    "pa": "ਸਿਧਉਰਾ: ਸੰਧੂਰ ਲੱਗਾ ਨਾਰੀਅਲ। ਪਤੀ ਦੀ ਚਿਖਾ ਉੱਤੇ ਸਤੀ ਹੋਣ ਜਾਂਦੀ ਵਿਧਵਾ ਇਸ ਨੂੰ ਹੱਥ ਵਿੱਚ ਫੜਦੀ ਸੀ; ਇਹ ਨਿਸ਼ਾਨੀ ਸੀ ਕਿ ਉਹ ਮੌਤ ਤੋਂ ਨਹੀਂ ਡਰਦੀ।",
+    "en": "Sidhaura: a coconut smeared with vermilion. A widow going to be burned on her husband's pyre took it in her hand, as a sign that she did not fear death.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the sidhaura is a vermilioned coconut that a woman about to burn with her dead husband took in her hand, a sign that she did not fear death",
+      "type": "commentary",
+      "source": "Darpan, Ang 1368 (salok 71 and its note); Faridkot Teeka, Ang 1368",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1368.10": [
+   {
+    "key": "paras"
+   }
+  ],
+  "1368.11": [
+   {
+    "key": "palla"
+   }
+  ],
+  "1368.13": [
+   {
+    "pa": "ਨੌਬਤ: ਉਹ ਨਗਾਰੇ ਜੋ ਰਾਜਿਆਂ ਅਤੇ ਵੱਡੇ ਲੋਕਾਂ ਦੇ ਦਰਵਾਜ਼ੇ ਉੱਤੇ ਬੰਨ੍ਹੇ ਵੇਲੇ ਵਜਾਏ ਜਾਂਦੇ ਸਨ। ਆਪਣੀ ਨੌਬਤ ਵਜਾਉਣ ਦਾ ਭਾਵ ਹੈ ਆਪਣੀ ਸ਼ਾਨ ਅਤੇ ਮੌਜ ਮਾਣਨੀ।",
+    "en": "The drum (naubat): drums sounded at set hours at the gate of kings and great men. To beat your own drum is to enjoy your own glory and pleasures.",
+    "facts": [
+     {
+      "fact": "naubat: drums sounding at the gate of a great man at certain intervals",
+      "type": "language",
+      "source": "platts, नौबत",
+      "check": "confirmed"
+     },
+     {
+      "fact": "to beat your naubat is to take your pleasure as you like",
+      "type": "commentary",
+      "source": "Darpan, Ang 1368 (salok 80)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1368.16": [
+   {
+    "pa": "ਪੰਜ ਪੁੱਤਰ: ਕਾਮ, ਕ੍ਰੋਧ, ਲੋਭ, ਮੋਹ ਅਤੇ ਹੰਕਾਰ। ਦਰਪਣ ਅਨੁਸਾਰ ਸਾੜਿਆ ਜਾਣ ਵਾਲਾ ਘਰ ਆਪਣੇ ਸਰੀਰ ਦਾ ਮੋਹ ਹੈ।",
+    "en": "The five sons: lust, anger, greed, attachment and pride. By the Darpan, the house to be burned is attachment to one's own body.",
+    "facts": [
+     {
+      "fact": "the five sons are lust and the rest; burning the house is burning attachment to the body",
+      "type": "commentary",
+      "source": "Darpan, Ang 1366 (salok 42) and Ang 1368 (salok 83); Faridkot Teeka and Shabdarth, Ang 1366, for the five sons",
+      "check": "corrected",
+      "was": "the house was given as attachment to the body without naming the Darpan, and the sons as Maya's; that is the Darpan's reading, the second not needed"
+     }
+    ]
+   }
+  ],
+  "1368.18": [
+   {
+    "key": "sati"
+   }
+  ],
+  "1369.5": [
+   {
+    "pa": "ਲੁਹਾਰ ਦਾ ਕੋਲਾ ਬਣਾਉਣ ਲਈ ਲੱਕੜ ਨੂੰ ਮਿੱਟੀ ਹੇਠ ਦੱਬ ਕੇ ਸਾੜਿਆ ਜਾਂਦਾ ਹੈ। ਫਿਰ ਲੁਹਾਰ ਦੀ ਭੱਠੀ ਵਿੱਚ ਉਹ ਦੂਜੀ ਵਾਰ ਸੜਦੀ ਹੈ।",
+    "en": "To make a blacksmith's charcoal, wood is burned buried under earth. Then it burns a second time in his furnace.",
+    "facts": [
+     {
+      "fact": "charcoal for smiths is made by burning wood under earth; the wood burns once then, and again in the smith's furnace",
+      "type": "commentary",
+      "source": "Darpan, Ang 1369 (salok 90, note)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1369.6": [
+   {
+    "pa": "ਇਹ ਬੁਝਾਰਤ ਹੈ, ਅਤੇ ਟੀਕੇ ਛੇਆਂ ਦੀ ਗਿਣਤੀ ਵੱਖ-ਵੱਖ ਕਰਦੇ ਹਨ। ਦਰਪਣ: ਮਨ ਮਰੇ ਤਾਂ ਬਾਕੀ ਪੰਜ ਵੀ ਮਰ ਜਾਂਦੇ ਹਨ। ਪੁਰਖ ਹਨ ਮਨ, ਜਾਤ ਦਾ ਮਾਣ, ਸਰੀਰ ਦਾ ਮੋਹ ਅਤੇ ਮਾੜੀ ਸੰਗਤ; ਨਾਰਾਂ ਤ੍ਰਿਸ਼ਨਾ ਅਤੇ ਨਿੰਦਿਆ। ਫ਼ਰੀਦਕੋਟ ਟੀਕੇ ਦੇ ਇੱਕ ਅਰਥ ਵਿੱਚ ਪੁਰਖ ਮੋਹ, ਵੈਰ, ਸੁਖ ਅਤੇ ਦੁੱਖ ਹਨ; ਨਾਰਾਂ ਆਸ ਅਤੇ ਤ੍ਰਿਸ਼ਨਾ।",
+    "en": "A riddle; the commentaries count the six differently. The Darpan: when the mind dies, the other five die too. The males are the mind, pride of caste, attachment to the body and bad company; the females, craving and slander. In one reading of the Faridkot Teeka the males are attachment, hatred, joy and sorrow; the females, hope and craving.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "one is the mind, and with it dies pride of caste; then attachment to the body and craving; then bad company and slander: four masculine, two feminine",
+      "type": "commentary",
+      "source": "Darpan, Ang 1369 (salok 91)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "raag (attachment) and dvaish (hatred) die, then sukh and dukh, and with these four asa and trisna, the two females; this is the second of two readings",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 1369 (faridkot.txt lines 161955-161958)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1369.19": [
+   {
+    "pa": "ਉਸ ਸਮੇਂ ਕਿਸੇ ਔਰਤ ਦਾ ਸਿਰ ਮੁੰਨ ਦੇਣਾ ਉਸ ਦੀ ਵੱਡੀ ਬੇਇੱਜ਼ਤੀ ਸੀ; ਬਾਬਰ ਦੇ ਹਮਲੇ ਵੇਲੇ ਔਰਤਾਂ ਨਾਲ ਇਹੀ ਹੋਇਆ ਸੀ (ਅੰਗ ੪੧੭)। ਇੱਥੇ ਇਹ ਝੂਠੇ ਗੁਰੂ ਲਈ ਸਖ਼ਤ ਬੋਲ ਹਨ: ਸ਼ਬਦਾਰਥ ਅਨੁਸਾਰ ਭਾਵ ਇਹ ਹੈ ਕਿ ਅਜਿਹੇ ਗੁਰੂ ਦੀ ਲੋੜ ਨਹੀਂ।",
+    "en": "In those days to shave a woman's head was to shame her deeply; it was done to women when Babur attacked (Ang 417). Here these are harsh words for a false guru: by the Shabdarth, the sense is that there is no need of such a guru.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "in Babur's attack women's heads were shorn with scissors and dust thrown on them",
+      "type": "scripture",
+      "source": "guru-granth-sahib 417.1; Darpan, Ang 417",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the sense: there is no need of such a guru",
+      "type": "commentary",
+      "source": "Shabdarth (SGPC 1936-41), Ang 1370, note 1",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1370.3": [
+   {
+    "pa": "ਮਸਾਣ ਜਗਾਉਣਾ: ਵਹਿਮ ਸੀ ਕਿ ਰਾਤ ਨੂੰ ਮੜ੍ਹੀਆਂ ਵਿੱਚ ਜਾ ਕੇ ਮੰਤਰਾਂ ਜਾਂ ਟੂਣੇ ਨਾਲ ਮੁਰਦਿਆਂ ਨੂੰ ਜਗਾਇਆ ਜਾ ਸਕਦਾ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ਬੇਔਲਾਦ ਔਰਤਾਂ ਬੱਚੇ ਦੀ ਆਸ ਵਿੱਚ ਇਹ ਟੂਣਾ ਕਰਦੀਆਂ ਸਨ।",
+    "en": "Rousing the cremation ground (masaan): people superstitiously believed that the dead could be woken there at night by mantras or spells. By the Darpan, childless women did this in the hope of a child.",
+    "facts": [
+     {
+      "fact": "to go to the cremation ground and wake the dead by the power of mantras",
+      "type": "commentary",
+      "source": "Shabdarth (SGPC 1936-41 and 2009), Ang 1370, note on ਜਗਾਵਨ",
+      "check": "confirmed"
+     },
+     {
+      "fact": "a childless woman works a spell by a fresh pyre at night so that a child may be born to her",
+      "type": "commentary",
+      "source": "Darpan, Ang 1370 (salok 107, note); Faridkot Teeka, Ang 1370, says the same: out of desire for sons",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1370.4": [
+   {
+    "pa": "ਅਹੋਈ: ਕੱਤਕ ਦੇ ਮਹੀਨੇ ਦਾ ਵਰਤ, ਜੋ ਮਾਵਾਂ ਆਪਣੇ ਬੱਚਿਆਂ ਦੀ ਸੁੱਖ ਲਈ ਰੱਖਦੀਆਂ ਹਨ। ਦਰਪਣ ਇਸ ਨੂੰ ਸੀਤਲਾ ਦੇਵੀ ਦਾ ਵਰਤ ਦੱਸਦਾ ਹੈ। ਸੀਤਲਾ ਦੀ ਸਵਾਰੀ ਖੋਤਾ ਹੈ; ਇਸੇ ਲਈ ਇੱਥੇ ਖੋਤੀ ਬਣਨ ਦੀ ਗੱਲ ਹੈ।",
+    "en": "Ahoi: a fast in the month of Kattak that mothers keep for the well-being of their children. The Darpan calls it the fast of the goddess Sitala. Sitala rides a donkey, and so the line speaks of becoming one.",
+    "facts": [
+     {
+      "fact": "Ahoi is a fast in Kattak kept by mothers for their children",
+      "type": "tradition",
+      "source": "https://en.wikipedia.org/wiki/Ahoi_Ashtami ; https://www.drikpanchang.com/festivals/ahoi-ashtami/legends/ahoi-ashtami-vrat-katha.html ; Shabdarth (SGPC 1936-41), Ang 1370",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Ahoi is the worship and fast of Sitala in Kattak; Sitala rides a donkey, and she would make her devotee her mount",
+      "type": "commentary",
+      "source": "Darpan, Ang 1370 (salok 108); Faridkot Teeka, Ang 1370",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1370.11": [
+   {
+    "pa": "ਕਮਾਲ: ਰਵਾਇਤ ਅਨੁਸਾਰ ਕਬੀਰ ਜੀ ਦਾ ਪੁੱਤਰ, ਜੋ ਕਿਸੇ ਅਮੀਰ ਦਾ ਦਿੱਤਾ ਧਨ ਘਰ ਲੈ ਆਇਆ ਸੀ। ਦਰਪਣ ਇਸ ਕਹਾਣੀ ਨੂੰ ਨਹੀਂ ਮੰਨਦਾ; ਉਸ ਅਨੁਸਾਰ ਇੱਥੇ ਪੁੱਤਰ ਕਬੀਰ ਜੀ ਦਾ ਆਪਣਾ ਮਨ ਹੈ, ਜੇ ਉਹ ਮਾਇਆ ਦੇ ਮੋਹ ਵਿੱਚ ਪੈ ਜਾਵੇ।",
+    "en": "Kamal: by tradition Kabir's son, who brought home wealth that a rich man had given him. The Darpan does not accept this story; by it, the son here is Kabir's own mind, if it should fall into the love of Maya.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Kamal was Kabir's son; a rich man gave him much wealth, which he brought home",
+      "type": "tradition",
+      "source": "Faridkot Teeka, Ang 1370 (salok 115); Shabdarth (SGPC 1936-41), Ang 1370, the note marked # (Kabir's son, who brought the wealth); https://nvli.in/stories/life-sant-kabir-das (a son, Kamal)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the story is made up; the son is the mind: if it gives up remembrance and takes to the love of Maya, the whole family (the senses) is drowned",
+      "type": "commentary",
+      "source": "Darpan, Ang 1370 (salok 115); the Faridkot Teeka gives the son as the mind as a second sense",
+      "check": "corrected",
+      "was": "the mind 'has fallen' into the love of Maya; the Darpan puts it as an if (ਜੇ ਮੇਰਾ ਮੂਰਖ ਮਨ ...)"
+     }
+    ]
+   }
+  ],
+  "1371.1": [
+   {
+    "pa": "ਕੂੰਜ ਸੈਂਕੜੇ ਕੋਹ ਦੂਰ ਉੱਡ ਜਾਣ ਵਾਲਾ ਪੰਛੀ ਹੈ। ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਉਹ ਬੱਚੇ ਪਿੱਛੇ ਛੱਡ ਆਉਂਦੀ ਹੈ, ਪਰ ਚੋਗਾ ਚੁਗਦਿਆਂ ਵੀ ਉਹਨਾਂ ਨੂੰ ਯਾਦ ਕਰਦੀ ਰਹਿੰਦੀ ਹੈ।",
+    "en": "The kunj (demoiselle crane) is a bird that flies hundreds of kos away. It is believed that she leaves her young behind, but keeps remembering them even as she feeds.",
+    "facts": [
+     {
+      "fact": "cranes migrate far from home, leaving their young behind, and keep their thoughts on them while they feed",
+      "type": "commentary",
+      "source": "Darpan, Japji commentary, Ang 10 (the crane shabad) and the summaries at darpan.txt lines 168114 and 169062; Darpan, Ang 1371 (salok 123)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the demoiselle crane (koonj) is migratory",
+      "type": "history",
+      "source": "https://en.wikipedia.org/wiki/Demoiselle_crane",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1371.2": [
+   {
+    "key": "chatrik"
+   }
+  ],
+  "1371.3": [
+   {
+    "key": "chakvi"
+   }
+  ],
+  "1371.4": [
+   {
+    "pa": "ਸੰਖ ਸਮੁੰਦਰ ਵਿੱਚੋਂ ਮਿਲਦਾ ਹੈ ਅਤੇ ਮੰਦਰਾਂ ਵਿੱਚ ਵਜਾਇਆ ਜਾਂਦਾ ਹੈ। ਸਵੇਰੇ ਵੱਜਦੇ ਸੰਖ ਦੀ ਆਵਾਜ਼ ਨੂੰ ਇੱਥੇ ਸਮੁੰਦਰ ਤੋਂ ਵਿਛੜੇ ਦਾ ਰੋਣਾ ਕਿਹਾ ਹੈ।",
+    "en": "The conch comes from the sea and is blown in temples. Here its sound at dawn is called the weeping of one parted from the sea.",
+    "facts": [
+     {
+      "fact": "a conch shell perforated at one end is blown as a horn",
+      "type": "language",
+      "source": "monier-williams, शङ्ख",
+      "check": "confirmed"
+     },
+     {
+      "fact": "parted from the sea, the conch will cry out in every temple at sunrise; so the soul parted from God suffers",
+      "type": "commentary",
+      "source": "Darpan, Ang 1371 (salok 126); Shabdarth (SGPC 1936-41), Ang 1371",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1372.1": [
+   {
+    "key": "dharam-raj"
+   }
+  ],
+  "1372.4": [
+   {
+    "key": "baisno"
+   }
+  ],
+  "1372.11": [
+   {
+    "pa": "ਜੋਗੀ ਸਾਹ ਦੀਆਂ ਦੋ ਨਾੜੀਆਂ, ਇੜਾ ਅਤੇ ਪਿੰਗਲਾ, ਨੂੰ ਗੰਗਾ ਅਤੇ ਜਮਨਾ ਕਹਿੰਦੇ ਸਨ। ਸ਼ਬਦਾਰਥ ਇਹੀ ਅਰਥ ਕਰਦਾ ਹੈ, ਅਤੇ ਫ਼ਰੀਦਕੋਟ ਟੀਕੇ ਦਾ ਇੱਕ ਅਰਥ ਵੀ ਇਹੀ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ਗੱਲ ਸਾਹ ਰੋਕਣ ਦੀ ਨਹੀਂ, ਸ਼ਾਂਤ ਮਨ ਦੀ ਹੈ: ਜਿੱਥੇ ਦੋ ਦਰਿਆ ਮਿਲਦੇ ਹਨ, ਉੱਥੇ ਪਾਣੀ ਡੂੰਘਾ ਅਤੇ ਟਿਕਿਆ ਹੋਇਆ ਹੁੰਦਾ ਹੈ।",
+    "en": "Yogis called two channels of the breath, Ida and Pingala, the Ganga and the Jamuna. The Shabdarth reads the line so, and the Faridkot Teeka gives it as one sense. By the Darpan the line is not about holding the breath but about a calm mind: where two rivers meet, the water is deep and still.",
+    "facts": [
+     {
+      "fact": "Ganga and Jamuna are Ida and Pingala, with Sukhmana between; one of the senses given",
+      "type": "commentary",
+      "source": "Shabdarth (SGPC 1936-41), Ang 1372, notes 23-25; Faridkot Teeka, Ang 1372 (salok 152; faridkot.txt lines 162369-162376)",
+      "check": "corrected",
+      "was": "only the Faridkot Teeka was named; the Shabdarth reads it so too"
+     },
+     {
+      "fact": "not pranayama; where two rivers meet the water is deep and still, and so is the mind in sahaj",
+      "type": "commentary",
+      "source": "Darpan, Ang 1372 (salok 152, note and word notes)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1373.2": [
+   {
+    "pa": "ਮਾਨਸਰੋਵਰ: ਕੈਲਾਸ਼ ਪਹਾੜ ਕੋਲ ਇੱਕ ਝੀਲ, ਜਿਸ ਨੂੰ ਹਿੰਦੂ ਪਵਿੱਤਰ ਮੰਨਦੇ ਹਨ। ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਉੱਥੇ ਹੰਸ ਰਹਿੰਦੇ ਹਨ ਅਤੇ ਮੋਤੀ ਚੁਗਦੇ ਹਨ। ਦਰਪਣ ਅਤੇ ਫ਼ਰੀਦਕੋਟ ਟੀਕੇ ਅਨੁਸਾਰ ਇੱਥੇ ਇਸ ਦਾ ਭਾਵ ਸਾਧ ਸੰਗਤ ਹੈ।",
+    "en": "Mansarovar: a lake by Mount Kailash that Hindus hold sacred. It is believed that swans live there and feed on pearls. By the Darpan and the Faridkot Teeka, here it stands for the Saadh Sangat.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Manasa is a sacred lake on mount Kailasa",
+      "type": "language",
+      "source": "monier-williams, mānasa (neuter, with saras); valmiki-ramayana bala.24.14 (on Mount Kailasa)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "swans are held to live on it",
+      "type": "tradition",
+      "source": "bhagavata-purana 4.28.54; mahabharata 8.41.22",
+      "check": "confirmed"
+     },
+     {
+      "fact": "swans are held to eat pearls",
+      "type": "commentary",
+      "source": "Darpan, Ang 756-757 (stanza 2) and Ang 352",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Mansarovar here is the satsang",
+      "type": "commentary",
+      "source": "Darpan, Ang 1373 (salok 161, word notes); Faridkot Teeka, Ang 1373 (faridkot.txt line 162443)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1373.10": [
+   {
+    "key": "indra"
+   }
+  ]
+ },
+ "dropped": {
+  "1352.3": [
+   {
+    "from": 0,
+    "why": "a plain name of God; the tapped word explains it",
+    "en": "Murari (the foe of the demon Mur): a name of God.",
+    "pa": "ਮੁਰਾਰੀ (ਮੁਰ ਦੈਂਤ ਦਾ ਵੈਰੀ): ਪ੍ਰਭੂ ਦਾ ਨਾਂ।"
+   }
+  ],
+  "1353.3": [
+   {
+    "from": 0,
+    "why": "the meaning already says 'the way'; a note on a word, and the same salok at 469.6 has none",
+    "en": "Sabadam here is the way, the duty (dharma), laid down for each.",
+    "pa": "ਸਬਦੰ ਇੱਥੇ ਹਰੇਕ ਲਈ ਮਿਥਿਆ ਰਾਹ, ਧਰਮ (ਫ਼ਰਜ਼) ਹੈ।"
+   }
+  ],
+  "1353.4": [
+   {
+    "from": 0,
+    "why": "the meaning already says 'Krishna (the Lord)'; the same salok at 469.7 has none",
+    "en": "Krishna here is a name of the one God.",
+    "pa": "ਕ੍ਰਿਸ਼ਨ ਇੱਥੇ ਇੱਕ ਪਰਮਾਤਮਾ ਦਾ ਨਾਮ ਹੈ।"
+   }
+  ],
+  "1362.11": [
+   {
+    "from": 0,
+    "why": "a plain name of God (Sridhar); the tapped word explains it",
+    "en": "Sridhar (he who holds Sri, Lakshmi): a name of Vishnu; in Gurbani, a name of God.",
+    "pa": "ਸ੍ਰੀਧਰ (ਸ੍ਰੀ ਅਰਥਾਤ ਲੱਛਮੀ ਨੂੰ ਧਾਰਨ ਵਾਲਾ): ਵਿਸ਼ਨੂੰ ਦਾ ਨਾਮ; ਗੁਰਬਾਣੀ ਵਿੱਚ ਪ੍ਰਭੂ ਦਾ ਨਾਮ।"
+   }
+  ]
+ },
+ "meaning_fixes": [],
+ "new_shared": {},
+ "checked": true,
+ "applied": true
+}

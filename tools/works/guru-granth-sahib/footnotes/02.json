@@ -1,0 +1,455 @@
+{
+ "notes": {
+  "29.2": [
+   {
+    "pa": "ਬੈਰਾਗ: ਇੱਥੇ ਪ੍ਰਭੂ ਲਈ ਪਿਆਰ ਅਤੇ ਤਾਂਘ, ਸਿਰਫ਼ ਦੁਨੀਆ ਛੱਡਣਾ ਨਹੀਂ। ਉਦਾਸੀ: ਇੱਥੇ ਮਨ ਦਾ ਉਦਾਸ ਹੋਣਾ ਨਹੀਂ, ਸਗੋਂ ਮਾਇਆ ਨਾਲ ਮੋਹ ਨਾ ਰਹਿਣਾ।",
+    "en": "Bairag: here a loving longing for the Lord, not only renunciation of the world. Udasi: here not sadness, but freedom from attachment to Maya.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "bairag in this shabad is love of the Lord",
+      "type": "commentary",
+      "source": "Darpan, Ang 29 (ਹਰਿ ਬੈਰਾਗੁ; ਬੈਰਾਗਿ)",
+      "check": "corrected",
+      "was": "the footnote said \"in Gurbani often\"; the source speaks of this shabad"
+     },
+     {
+      "fact": "udasi here is detachment (ਉਪਰਾਮਤਾ) from Maya",
+      "type": "commentary",
+      "source": "Darpan, Ang 29 (ਉਦਾਸੀ, and the ਅਰਥ of stanza 1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "in everyday speech udasi is sadness, dejection",
+      "type": "language",
+      "source": "Platts, udāsī, s.f. (platts.txt line 6805)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "pa": "ਲਾਗਿ: ਪਾਹ, ਭਾਵ ਲੂਣ, ਸੋਡੇ ਜਾਂ ਫਟਕੜੀ ਦਾ ਉਹ ਪਾਣੀ ਜੋ ਰੰਗਣ ਤੋਂ ਪਹਿਲਾਂ ਕੱਪੜੇ ਨੂੰ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਜੋ ਰੰਗ ਪੱਕਾ ਚੜ੍ਹੇ। ਇੱਥੇ ਪ੍ਰਭੂ ਦਾ ਡਰ ਉਹ ਪਾਹ ਹੈ।",
+    "en": "Laag: the mordant (salt, soda or alum) that cloth is given before dyeing so that the colour holds fast; here the fear of God is that mordant.",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "laag here is the mordant, and the fear of God is meant by it",
+      "type": "commentary",
+      "source": "Darpan, Ang 29 (ਲਾਗਿ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "cloth takes the mordant before the dye, and without it no fast colour",
+      "type": "commentary",
+      "source": "Darpan, Ang 468 (ਪਾਹ); Ang 426-427 (ਲਾਗਿ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the mordant is salt, soda or alum boiled in water",
+      "type": "commentary",
+      "source": "Darpan, Ang 721-722 (ਪਾਹ, its note)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "30.1": [
+   {
+    "key": "three-gunas"
+   }
+  ],
+  "30.2": [
+   {
+    "key": "three-gunas"
+   },
+   {
+    "key": "fourth-state",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "31.3": [
+   {
+    "key": "eighty-four-lakh"
+   }
+  ],
+  "33.1": [
+   {
+    "pa": "ਪੁੱਠਾ ਤਪ: ਕਈ ਜੋਗੀ ਸਰੀਰ ਨੂੰ ਕਾਬੂ ਕਰਨ ਲਈ ਪੁੱਠੇ ਲਟਕ ਕੇ ਤਪ ਕਰਦੇ ਸਨ।",
+    "en": "Hanging upside down: a hard penance that some yogis did to bring the body under control.",
+    "facts": [
+     {
+      "fact": "urdh tap is penance done hanging upside down, to bring the body under control",
+      "type": "commentary",
+      "source": "Darpan, Ang 33 (ਕਾਂਇਆ, ਸਾਧੈ, ਉਰਧ); Shabdarth, books/shabdarth/ocr/sgpc-2009-vol1.txt line 4317",
+      "check": "confirmed"
+     },
+     {
+      "fact": "some yogis did penance hanging upside down",
+      "type": "commentary",
+      "source": "Darpan, Ang 337 (the note after Gauri Kabir 62)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "key": "dying-while-living",
+    "from": [
+     1
+    ]
+   },
+   {
+    "key": "three-gunas"
+   },
+   {
+    "pa": "ਤ੍ਰਿਕੁਟੀ: ਮੱਥੇ ਦੀ ਤਿਊੜੀ, ਜਿਸ ਵਿੱਚ ਤਿੰਨ ਲਕੀਰਾਂ ਪੈਂਦੀਆਂ ਹਨ; ਇੱਥੇ ਮਾਇਆ ਦੇ ਤਿੰਨ ਗੁਣਾਂ ਦੀ ਪਕੜ। ਚੌਥਾ ਪਦ ਇਹਨਾਂ ਤਿੰਨਾਂ ਤੋਂ ਉੱਪਰਲੀ ਅਵਸਥਾ ਹੈ।",
+    "en": "Trikuti: the three-lined frown on the forehead; here it is the hold of Maya's three qualities. The fourth state is the one above all three.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "trikuti is literally three crooked lines, the frown on the forehead (the Darpan itself takes it here as inner vexation)",
+      "type": "commentary",
+      "source": "Darpan, Ang 33 (ਤ੍ਰਿਕੁਟੀ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "here to be free of the trikuti is to rise above the three qualities, as this stanza itself counts the three qualities first",
+      "type": "commentary",
+      "source": "Santhya, books/santhya/ocr/pothi-1.txt lines 23983-23987 (Ang 33)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the fourth state is the spiritual state above Maya's three qualities",
+      "type": "commentary",
+      "source": "Darpan, Ang 33 (ਚਉਥੈ ਪਦਿ)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "34.1": [
+   {
+    "key": "four-ages"
+   },
+   {
+    "key": "dying-while-living"
+   }
+  ],
+  "34.2": [
+   {
+    "pa": "ਕੂੰਜਾਂ ਦੀ ਡਾਰ ਜਿਸ ਖੇਤ ਵਿੱਚ ਉਤਰੇ, ਫ਼ਸਲ ਉਜਾੜ ਦਿੰਦੀ ਹੈ। ਇੱਥੇ ਖੇਤ ਸਾਡਾ ਜੀਵਨ ਹੈ; ਟੀਕਿਆਂ ਵਿੱਚ ਕੂੰਜ ਦਾ ਅਰਥ ਬੁਢਾਪਾ, ਮੌਤ ਜਾਂ ਤ੍ਰਿਸ਼ਨਾ ਕੀਤਾ ਗਿਆ ਹੈ।",
+    "en": "A flock of cranes ruins the crop of any field it lands in. The field here is our life; the commentaries read the crane as old age, death or craving.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "a flock of cranes landing in a field does much damage",
+      "type": "commentary",
+      "source": "Santhya, books/santhya/ocr/pothi-1.txt lines 24436-24438 (Ang 34)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the crane is old age",
+      "type": "commentary",
+      "source": "Darpan, Ang 34-35 (ਕੂੰਜ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the crane is death, or craving",
+      "type": "commentary",
+      "source": "Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 5794-5798; Santhya, books/santhya/ocr/pothi-1.txt lines 24363-24367, 24426-24427; Shabdarth, books/shabdarth/ocr/sgpc-2009-vol1.txt line 4449 (death)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "35.1": [
+   {
+    "pa": "'ਵੇਲਾ' ਅਤੇ 'ਵਖਤੁ' (ਵਕਤ) ਦੋਹਾਂ ਦਾ ਅਰਥ ਸਮਾਂ ਹੈ। ਵੇਲਾ ਹਿੰਦੂਆਂ ਦੀ ਬੋਲੀ ਦਾ ਸ਼ਬਦ ਸੀ ਅਤੇ ਵਖਤੁ ਮੁਸਲਮਾਨਾਂ ਦੀ ਬੋਲੀ ਦਾ, ਜੋ ਪੰਜ ਨਮਾਜ਼ਾਂ ਦੇ ਸਮਿਆਂ ਲਈ ਵੀ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ। ਫ਼ਰੀਦਕੋਟੀ ਟੀਕੇ ਅਨੁਸਾਰ ਇਹ ਤੁਕ ਦੋਹਾਂ ਨੂੰ ਕਹੀ ਗਈ ਹੈ।",
+    "en": "Vela and vakhat (waqt) both mean time: vela was the Hindus' word, and vakhat the Muslims', used also for the hours of the five daily prayers. The Faridkot Teeka takes the line as spoken to both.",
+    "facts": [
+     {
+      "fact": "vela is the word of Hindi speech and vakhat (waqt) of the Muslims' speech, both for time; the teaching is common to both",
+      "type": "commentary",
+      "source": "Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 5844-5847",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the same is held possible by the Santhya, which adds that vela vakhat can also be simply one idiom for time",
+      "type": "commentary",
+      "source": "Santhya, books/santhya/ocr/pothi-1.txt lines 24604-24606",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the Japji likewise gives vel to the pandits and vakhat to the qazis",
+      "type": "scripture",
+      "source": "japji-sahib, pauri 21: ਵੇਲ ਨ ਪਾਈਆ ਪੰਡਤੀ … ਵਖਤੁ ਨ ਪਾਇਓ ਕਾਦੀਆ; Santhya, books/santhya/ocr/pothi-1.txt line 6975",
+      "check": "confirmed"
+     },
+     {
+      "fact": "vakhat is the word for the times of the five namaz",
+      "type": "scripture",
+      "source": "guru-granth-sahib 141.2: ਪੰਜਿ ਨਿਵਾਜਾ ਵਖਤ ਪੰਜਿ",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "key": "four-ages"
+   }
+  ],
+  "38.2": [
+   {
+    "key": "eighty-four-lakh"
+   }
+  ],
+  "39.2": [
+   {
+    "pa": "ਕੋਰਾ: ਨਵਾਂ, ਅਣਧੋਤਾ ਕੱਪੜਾ। ਰੰਗਣ ਤੋਂ ਪਹਿਲਾਂ ਉਸ ਨੂੰ ਧੋ ਕੇ ਪਾਹ (ਰੰਗ ਪੱਕਾ ਕਰਨ ਵਾਲਾ ਮਸਾਲਾ) ਲਾਇਆ ਜਾਂਦਾ ਹੈ; ਇਸ ਤੋਂ ਬਿਨਾਂ ਕੋਰੇ ਕੱਪੜੇ ਤੇ ਪੱਕਾ ਰੰਗ ਨਹੀਂ ਚੜ੍ਹਦਾ।",
+    "en": "Raw (kora): said of new, unwashed cloth. It is first cleaned and given a mordant to fix the colour; without that, raw cloth takes no fast dye.",
+    "facts": [
+     {
+      "fact": "raw cloth must be cleaned and given the mordant before it takes a fast dye; the raw mind is likened to it",
+      "type": "commentary",
+      "source": "Darpan, Ang 468 (Asa di Var, ਕੋਰੈ, ਪਾਹ, and its note)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "kora is said of the mind here",
+      "type": "commentary",
+      "source": "Darpan, Ang 40 (ਮਨਿ ਕੋਰੈ)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "40.2": [
+   {
+    "key": "paras"
+   }
+  ],
+  "41.3": [
+   {
+    "key": "well-parable"
+   },
+   {
+    "key": "unstruck-sound"
+   }
+  ],
+  "42.2": [
+   {
+    "key": "thirty-three-crore",
+    "from": [
+     0
+    ]
+   },
+   {
+    "pa": "ਸਿੱਧ: ਜੋਗ ਵਿੱਚ ਪੂਰੇ ਹੋਏ ਜੋਗੀ, ਜਿਨ੍ਹਾਂ ਕੋਲ ਕਰਾਮਾਤਾਂ ਮੰਨੀਆਂ ਜਾਂਦੀਆਂ ਸਨ। ਸਾਧਿਕ: ਜੋ ਅਜੇ ਉਸ ਦਰਜੇ ਤੇ ਪਹੁੰਚਣ ਲਈ ਜੋਗ ਦਾ ਅਭਿਆਸ ਕਰ ਰਹੇ ਹਨ।",
+    "en": "Siddhas: yogis who had become perfect in yoga and were held to have miraculous powers. Seekers (saadhik): those still practising to reach that stage.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Siddhas are yogis accomplished in the practices of yoga",
+      "type": "commentary",
+      "source": "Darpan, Ang 103-104 (ਸਿਧ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Siddhas are wonder-working yogis",
+      "type": "commentary",
+      "source": "Darpan, Ang 64 (ਸਿਧ—ਕਰਾਮਾਤੀ ਜੋਗੀ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "saadhiks are those doing the practices",
+      "type": "commentary",
+      "source": "Darpan, Ang 103-104 (ਸਾਧਿਕ)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "43.1": [
+   {
+    "pa": "ਉਜਾੜ: ਇੱਥੇ ਭਾਵ ਮਸਾਣ (ਸ਼ਮਸ਼ਾਨ), ਜਿੱਥੇ ਮਰਨ ਤੋਂ ਬਾਅਦ ਸਰੀਰ ਨੂੰ ਇਕੱਲਾ ਛੱਡ ਆਉਂਦੇ ਹਨ।",
+    "en": "The wilderness: here the cremation ground, where the body is left alone after death.",
+    "facts": [
+     {
+      "fact": "bebaan here means the cremation ground, where the body will be left",
+      "type": "commentary",
+      "source": "Darpan, Ang 43 (ਬੇਬਾਣਿ); Santhya, books/santhya/ocr/pothi-1.txt lines 27281-27287",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "43.2": [
+   {
+    "pa": "ਘੜੀ ਲਗਭਗ ਚੌਵੀ ਮਿੰਟ ਦੀ ਹੁੰਦੀ ਹੈ, ਅਤੇ ਮੁਹਤ ਦੋ ਘੜੀਆਂ ਦਾ।",
+    "en": "A ghari is about twenty-four minutes, and a muhat two gharis.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "a ghari is 24 minutes",
+      "type": "language",
+      "source": "Monier-Williams, ghaṭikā (mw.txt line 235025: 24 minutes)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "a muhat is two gharis",
+      "type": "commentary",
+      "source": "Darpan, Ang 43 (ਮੁਹਤ)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "pa": "ਨਦੀ ਦਾ ਕੰਢਾ: ਉੱਥੇ ਖੜ੍ਹਾ ਰੁੱਖ ਕਿਸੇ ਵੇਲੇ ਵੀ ਰੁੜ੍ਹ ਸਕਦਾ ਹੈ; ਇਵੇਂ ਹੀ ਮੌਤ ਕਿਸੇ ਵੇਲੇ ਵੀ ਆ ਸਕਦੀ ਹੈ।",
+    "en": "The river's bank: a tree standing there may be swept away at any moment; so may death come at any time.",
+    "facts": [
+     {
+      "fact": "the bank is that of the river of death, like a tree on a crumbling river bank",
+      "type": "commentary",
+      "source": "Darpan, Ang 43 (ਅਰਥ of the Rahao)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "pa": "ਖੇਤ ਇਹ ਦੁਨੀਆ ਹੈ ਅਤੇ ਕਿਸਾਨ ਪ੍ਰਭੂ: ਉਸ ਦੇ ਹੁਕਮ ਨਾਲ ਮੌਤ ਬੱਚੇ, ਜਵਾਨ ਅਤੇ ਬੁੱਢੇ, ਸਭ ਨੂੰ ਲੈ ਜਾਂਦੀ ਹੈ।",
+    "en": "In the harvest, the field is the world and the farmer God: at his order death takes the young, the grown and the old alike.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the owner of the field is God; at his order the messengers of death take children, the young and the old",
+      "type": "commentary",
+      "source": "Darpan, Ang 43 (ਅਰਥ, stanza 2)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "pa": "ਪਹਿਰ ਲਗਭਗ ਤਿੰਨ ਘੰਟੇ ਦਾ ਹੁੰਦਾ ਹੈ, ਅਤੇ ਰਾਤ ਦੇ ਚਾਰ ਪਹਿਰ ਹੁੰਦੇ ਹਨ। ਇੱਥੇ ਸਾਰੀ ਉਮਰ ਇੱਕ ਰਾਤ ਹੈ, ਅਤੇ ਦਿਨ ਚੜ੍ਹਨਾ ਮੌਤ।",
+    "en": "A watch (pahar) is about three hours, and a night has four. Here the whole of life is one night, and daybreak is death.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "a pahar is about three hours; four in the day and four in the night",
+      "type": "language",
+      "source": "Monier-Williams, prahara (about 3 hours) and yāma (the 8th part of a day); https://en.wikipedia.org/wiki/Pahar",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the night is life, and the daybreak old age and death",
+      "type": "commentary",
+      "source": "Darpan, Ang 43 (ਅਰਥ, stanza 3)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "45.2": [
+   {
+    "key": "robe-of-honour"
+   }
+  ],
+  "46.1": [
+   {
+    "pa": "ਨਾਮੁ ਦਾਨੁ ਇਸਨਾਨੁ: ਨਾਮ ਜਪਣਾ, ਦੂਜਿਆਂ ਨੂੰ ਦੇਣਾ ਤੇ ਉਹਨਾਂ ਦੀ ਸੇਵਾ ਕਰਨੀ, ਅਤੇ ਸਾਫ਼-ਸੁਥਰਾ ਜੀਵਨ। ਗੁਰਬਾਣੀ ਵਿੱਚ ਇਹ ਤਿੰਨੇ ਅਕਸਰ ਇਕੱਠੇ ਆਉਂਦੇ ਹਨ।",
+    "en": "Naam, daan, isnaan: in Gurbani, meditating on the Naam, giving to and serving others, and clean living (cleansing) often go together.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "daan here is service and isnaan pure conduct",
+      "type": "commentary",
+      "source": "Darpan, Ang 46 (ਦਾਨੁ, ਇਸਨਾਨੁ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the three come together elsewhere too",
+      "type": "scripture",
+      "source": "guru-granth-sahib 73.1: ਨਾਮੁ ਦਾਨੁ ਇਸਨਾਨੁ ਦਿੜਾਇਆ; 418.2: ਨਾਮੁ ਦਾਨੁ ਇਸਨਾਨੁ ਦ੍ਰਿੜੁ",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "48.3": [
+   {
+    "pa": "ਸ਼ਾਸਤਰ: ਹਿੰਦੂ ਧਰਮ ਦੇ ਗ੍ਰੰਥ। ਸਉਣ (ਸ਼ਗਨ): ਲੋਕ ਕੋਈ ਕੰਮ ਸ਼ੁਰੂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਜੋਤਸ਼ੀ ਤੋਂ ਚੰਗਾ ਵੇਲਾ ਪੁੱਛਦੇ ਅਤੇ ਚੰਗੇ ਸ਼ਗਨ ਵੇਖਦੇ ਸਨ।",
+    "en": "The Shastras are the holy books of the Hindus. Saun (shagun) is an omen: before an undertaking people asked an astrologer for a lucky hour and looked for good omens.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "shastra: the books of the Hindu religion",
+      "type": "commentary",
+      "source": "Santhya, books/santhya/ocr/pothi-1.txt line 29165 (Ang 48)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "people ask the astrologer for a lucky hour before good works and then see to good omens",
+      "type": "commentary",
+      "source": "Santhya, books/santhya/ocr/pothi-1.txt lines 29166-29170",
+      "check": "confirmed"
+     },
+     {
+      "fact": "saun is shagun, omen",
+      "type": "commentary",
+      "source": "Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 7754-7756; Santhya, books/santhya/ocr/pothi-1.txt line 29170",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ]
+ },
+ "dropped": {
+  "34.1": [
+   {
+    "from": 0,
+    "why": "the meaning already says \"Spurned by the True Guru\" in both languages; a grammar point, no missing context",
+    "en": "Satguru kiaa: kiaa here is the postposition of, not what; spurned by the True Guru.",
+    "pa": "ਸਤਗੁਰੂ ਕਿਆ: ਇੱਥੇ ਕਿਆ ਦਾ ਅਰਥ ਦੇ (ਸੰਬੰਧਕ) ਹੈ, ਕੀ ਨਹੀਂ; ਸਤਿਗੁਰੂ ਦੇ ਫਿਟਕਾਰੇ ਹੋਏ।"
+   }
+  ],
+  "35.2": [
+   {
+    "from": 0,
+    "why": "the meaning already says \"He has put\" and \"He has removed\"; a grammar point, no missing context",
+    "en": "Paionu, chukaaianu: the ending -onu / -anu marks the doer as he (God): he put, he removed.",
+    "pa": "ਪਾਇਓਨੁ, ਚੁਕਾਈਅਨੁ: ਅੰਤ ਦਾ -ਓਨੁ / -ਅਨੁ ਦੱਸਦਾ ਹੈ ਕਿ ਕਰਨ ਵਾਲਾ ਉਹ (ਪ੍ਰਭੂ) ਹੈ: ਉਸ ਨੇ ਪਾਇਆ, ਉਸ ਨੇ ਦੂਰ ਕੀਤੀ।"
+   }
+  ],
+  "46.2": [
+   {
+    "from": 0,
+    "why": "the meaning already says \"I live by your strength\"; a grammar point, no missing context",
+    "en": "In the third stanza, ਰਹਾਉ is a verb, I remain, I live; it is not the shabad's Rahao (Pause).",
+    "pa": "ਤੀਜੇ ਬੰਦ ਦੀ ਤੁਕ ਵਿੱਚ ਰਹਾਉ ਕਿਰਿਆ ਹੈ: ਮੈਂ ਰਹਿੰਦਾ ਹਾਂ, ਜੀਉਂਦਾ ਹਾਂ; ਇਹ ਸ਼ਬਦ ਦਾ ਰਹਾਉ ਨਹੀਂ।"
+   }
+  ]
+ },
+ "meaning_fixes": [],
+ "new_shared": {},
+ "checked": true,
+ "applied": true
+}

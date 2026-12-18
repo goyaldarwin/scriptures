@@ -1,0 +1,314 @@
+{
+ "notes": {
+  "747.3": [
+   {
+    "key": "kateb"
+   },
+   {
+    "key": "four-varnas"
+   }
+  ],
+  "748.4": [
+   {
+    "key": "chaur"
+   }
+  ],
+  "749.1": [
+   {
+    "key": "baikunth"
+   },
+   {
+    "key": "feet-water"
+   }
+  ],
+  "749.3": [
+   {
+    "key": "five-vices",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "751.1": [
+   {
+    "key": "kasumbha",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "751.2": [
+   {
+    "key": "kafi",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "752.1": [
+   {
+    "key": "saakat"
+   }
+  ],
+  "753.1": [
+   {
+    "key": "cowrie"
+   }
+  ],
+  "754.1": [
+   {
+    "pa": "ਨੌਂ ਖੰਡ: ਪੁਰਾਣਾਂ ਵਿੱਚ ਧਰਤੀ ਦੇ ਨੌਂ ਹਿੱਸੇ ਮੰਨੇ ਗਏ ਹਨ; ਭਾਵ ਸਾਰੀ ਧਰਤੀ।",
+    "en": "The nine regions (nau khand): in the Puranas the earth is divided into nine parts; that is, the whole earth.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the Puranas divide the (inhabited) earth into nine regions (varsha, khand)",
+      "type": "scripture",
+      "source": "bhagavata-purana 5.16.6, 5.17.14, 11.2.19; Darpan's word note on ਨਉ ਖੰਡ as the whole earth (darpan.txt line 25055)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "key": "brahma-vishnu-shiva"
+   }
+  ],
+  "756.1": [
+   {
+    "pa": "ਮਾਨਸਰੋਵਰ: ਕੈਲਾਸ਼ ਪਹਾੜ ਕੋਲ ਇੱਕ ਝੀਲ, ਜਿਸ ਨੂੰ ਹਿੰਦੂ ਪਵਿੱਤਰ ਮੰਨਦੇ ਹਨ। ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਉੱਥੇ ਹੰਸ ਰਹਿੰਦੇ ਹਨ ਅਤੇ ਮੋਤੀ ਚੁਗਦੇ ਹਨ।",
+    "en": "Mansarovar: a lake by Mount Kailash that Hindus hold sacred. It is believed that swans live there and feed on pearls.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Manasa is a sacred lake and place of pilgrimage on mount Kailasa",
+      "type": "language",
+      "source": "monier-williams, mānasa (neuter, with saras); valmiki-ramayana bala.24; mahabharata 12.152.13 (a tirtha)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "swans are held to live on it",
+      "type": "tradition",
+      "source": "bhagavata-purana 4.28.54, 12.12.50; mahabharata 8.41.22; Darpan, Ang 976, word note on ਮਾਨਸਰੋਵਰ",
+      "check": "confirmed"
+     },
+     {
+      "fact": "swans are held to eat pearls; the Darpan reads the Naam here as the pearl the swans find in the Guru's Mansarovar",
+      "type": "commentary",
+      "source": "Darpan, Ang 756-757 (stanza 2) and Ang 352",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "759.1": [
+   {
+    "key": "rahao-dooja",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "760.1": [
+   {
+    "key": "five-vices"
+   }
+  ],
+  "760.2": [
+   {
+    "key": "robe-of-honour"
+   }
+  ],
+  "761.1": [
+   {
+    "key": "kafi"
+   }
+  ],
+  "762.1": [
+   {
+    "pa": "ਕੁਚੱਜੀ: ਜਿਸ ਔਰਤ ਨੂੰ ਕੰਮ-ਕਾਰ ਅਤੇ ਰਹਿਣ-ਸਹਿਣ ਦਾ ਚੱਜ ਨਹੀਂ। ਇੱਥੇ ਪ੍ਰਭੂ ਦੀ ਉਹ ਵਹੁਟੀ (ਜਿੰਦ) ਬੋਲਦੀ ਹੈ ਜਿਸ ਨੇ ਜੀਵਨ ਦਾ ਚੰਗਾ ਚੱਜ ਨਹੀਂ ਸਿੱਖਿਆ। ਅਗਲਾ ਸ਼ਬਦ ਸੁਚੱਜੀ ਬੋਲਦੀ ਹੈ।",
+    "en": "Kuchaji: a woman without skill or good ways. Here the soul-bride who has not learned the right way to live is speaking. In the next hymn the Suchaji, the one with good ways, speaks.",
+    "facts": [
+     {
+      "fact": "kuchaji is one of poor ways, who does not know how to live; the soul-bride speaks",
+      "type": "commentary",
+      "source": "Darpan, Ang 762 (ਕੁਚਜੀ); Faridkot Teeka, Ang 762, heading and first line; guru-granth-sahib 762.2 (the Suchaji follows)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "pa": "ਕੂੰਜਾਂ ਅਤੇ ਬਗਲੇ: ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਕਾਲੇ ਵਾਲ ਚਲੇ ਗਏ ਅਤੇ ਚਿੱਟੇ ਆ ਗਏ, ਭਾਵ ਬੁਢਾਪਾ। ਦਰਪਣ ਅਨੁਸਾਰ ਚੰਗੇ ਗੁਣ ਉੱਡ ਗਏ ਅਤੇ ਪਖੰਡ ਆ ਬੈਠਾ।",
+    "en": "The cranes and the herons: by the Faridkot Teeka, the black hair has gone and the white has come; that is, old age. By the Darpan, the good qualities have flown off and hypocrisy has settled in.",
+    "facts": [
+     {
+      "fact": "cranes leaving = black hair gone, herons = white hair come",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 762 (on ਅੰਬਰਿ ਕੂੰਜਾ); the Shabdarth, Ang 762, note 22 (1936-41 edition), also takes it as old age: the cranes' cry a ringing in the head, the herons white hair",
+      "check": "confirmed"
+     },
+     {
+      "fact": "cranes = good qualities gone far off, herons = hypocrisy",
+      "type": "commentary",
+      "source": "Darpan, Ang 762 (ਕੂੰਜਾ, ਬਗ)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "key": "peke-sahure"
+   }
+  ],
+  "762.2": [
+   {
+    "pa": "ਸੁਚੱਜੀ: ਚੰਗੇ ਚੱਜ ਵਾਲੀ ਔਰਤ। ਇੱਥੇ ਪ੍ਰਭੂ ਦੀ ਉਹ ਵਹੁਟੀ (ਜਿੰਦ) ਬੋਲਦੀ ਹੈ ਜਿਸ ਨੇ ਜੀਵਨ ਦਾ ਚੰਗਾ ਚੱਜ ਸਿੱਖ ਲਿਆ ਹੈ। ਇਸ ਤੋਂ ਪਹਿਲਾ ਸ਼ਬਦ ਕੁਚੱਜੀ, ਬਿਨਾਂ ਚੱਜ ਵਾਲੀ, ਬੋਲਦੀ ਹੈ।",
+    "en": "Suchaji: a woman of good ways. Here the soul-bride who has learned the right way to live is speaking. The hymn before this is spoken by the Kuchaji, the one without good ways.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "suchaji is one who has learned the good way of living; she speaks this hymn",
+      "type": "commentary",
+      "source": "Darpan, Ang 762 (ਸੁਚਜੀ); Faridkot Teeka, Ang 762, heading",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "763.1": [
+   {
+    "pa": "ਗੁਣਵੰਤੀ: ਗੁਣਾਂ ਵਾਲੀ। ਸ਼ਬਦ ਵਿੱਚ ਇੱਕ ਖੋਜੀ ਗੁਰੂ ਦੇ ਸਿੱਖ ਅੱਗੇ ਬੇਨਤੀ ਕਰਦਾ ਹੈ। 'ਇਤੁ ਮਾਰਗਿ' (ਇਸ ਰਾਹ ਤੇ) ਤੋਂ, ਦਰਪਣ ਅਤੇ ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ, ਗੁਰੂ ਦਾ ਸਿੱਖ ਉਸ ਨੂੰ ਜਵਾਬ ਦਿੰਦਾ ਹੈ।",
+    "en": "Gunvanti: the one with virtues. In this hymn a seeker pleads with a Sikh of the Guru. From 'On this path', by the Darpan and the Faridkot Teeka, the Sikh answers him.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "gunvanti means the virtuous one; from ਇਤੁ ਮਾਰਗਿ an answer comes to the seeker",
+      "type": "commentary",
+      "source": "Darpan, Ang 763 (ਗੁਣਵੰਤੀ; 'ਅੱਗੋਂ ਉੱਤਰ ਮਿਲਦਾ ਹੈ'); Faridkot Teeka, Ang 763 (the Gursikh speaks from ਇਤੁ ਮਾਰਗਿ)",
+      "check": "corrected",
+      "was": "the answer was credited to the Darpan alone; the Faridkot Teeka says the same"
+     }
+    ]
+   }
+  ],
+  "763.2": [
+   {
+    "pa": "ਬਲਿ ਰਾਮ ਜੀਉ (ਹੇ ਪ੍ਰਭੂ ਜੀ, ਮੈਂ ਸਦਕੇ ਜਾਂਦਾ ਹਾਂ) ਇਸ ਛੰਤ ਦੀਆਂ ਕਈ ਤੁਕਾਂ ਦੇ ਅਖ਼ੀਰ ਵਿੱਚ ਮੁੜ-ਮੁੜ ਗਾਇਆ ਜਾਂਦਾ ਹੈ। ਅਰਥ ਵਿੱਚ ਇਹ ਹਰ ਵਾਰ ਨਹੀਂ ਲਿਖਿਆ ਗਿਆ।",
+    "en": "Bal Ram Jio (O dear Lord, I am a sacrifice to you) is sung again and again at the end of many lines of this Chhant. The meaning does not repeat it each time.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "ਬਲਿ ਰਾਮ ਜੀਉ ends many lines of the Chhant and means 'O Ram, I am a sacrifice'",
+      "type": "commentary",
+      "source": "guru-granth-sahib 763.2; Darpan, Ang 763 (ਬਲਿ—ਸਦਕੇ, ਰਾਮ—ਹੇ ਰਾਮ)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "pa": "ਇੱਥੇ 'ਬਾਬਾ' (ਪਿਤਾ) ਗੁਰੂ ਹੈ, ਜੋ ਵਹੁਟੀ (ਜਿੰਦ) ਨੂੰ ਪਤੀ-ਪ੍ਰਭੂ ਨਾਲ ਵਿਆਹੁੰਦਾ ਹੈ; ਸਹੁਰਾ ਘਰ ਪ੍ਰਭੂ ਦਾ ਘਰ ਹੈ। ਵਿਆਹ ਤੋਂ ਪਹਿਲਾਂ ਪੰਡਿਤ ਪੱਤਰੀ ਵੇਖ ਕੇ ਚੰਗਾ ਦਿਨ ਅਤੇ ਵੇਲਾ ਕੱਢਦਾ ਸੀ; ਉਸ ਨੂੰ ਸਾਹਾ ਆਖਦੇ ਹਨ।",
+    "en": "The father here is the Guru, who gives the soul-bride in marriage to the Husband, God; the in-laws' home is God's home. Before a wedding a pandit looked in his almanac and worked out a lucky day and hour; this is called the saha.",
+    "facts": [
+     {
+      "fact": "ਬਾਬਾ and ਬਾਬੁਲ are the Guru",
+      "type": "commentary",
+      "source": "Darpan, Ang 763-764 (ਬਾਬਾ—ਹੇ ਗੁਰੂ; ਬਾਬੁਲਿ—ਸਤਿਗੁਰੂ ਨੇ); Faridkot Teeka, Ang 763-764",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the lagan / saha is the auspicious time, worked out by pandits from the patri",
+      "type": "commentary",
+      "source": "guru-granth-sahib, Ang 773 (ਆਇਆ ਲਗਨੁ ਗਣਾਇ … ਪੰਡਿਤ ਪਾਧੇ ਆਣਿ ਪਤੀ); Darpan, Ang 12 and 151 (ਸਾਹਾ), 763 and 773 (ਲਗਨੁ ਗਣਾਇ, ਪਤੀ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the in-laws' home (ਸਾਹੁਰੈ) here is the Husband's home, at God's feet",
+      "type": "commentary",
+      "source": "Darpan, Ang 763 (ਸਾਹੁਰੈ); Faridkot Teeka, Ang 763 (on ਬਾਬਾ ਲਗਨੁ ਗਣਾਇ)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "764.1": [
+   {
+    "key": "five-sounds",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "764.2": [
+   {
+    "key": "neesan"
+   }
+  ],
+  "765.1": [
+   {
+    "key": "five-sounds"
+   },
+   {
+    "pa": "ਪਿੜ: ਕੁਸ਼ਤੀ ਦਾ ਅਖਾੜਾ। ਦਰਪਣ ਅਨੁਸਾਰ ਇੱਥੇ ਕੁਸ਼ਤੀ ਵਿਕਾਰਾਂ (ਕਾਮ, ਕ੍ਰੋਧ ਆਦਿ) ਨਾਲ ਹੈ। ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਆਪਣਾ ਪਿੜ ਬੰਦੇ ਦਾ ਆਪਣਾ ਅਸਲ ਰੂਪ ਹੈ, ਜਿਸ ਵਿੱਚ ਉਸ ਨੇ ਟਿਕੇ ਰਹਿਣਾ ਹੈ।",
+    "en": "The arena (pir): a wrestling ring. By the Darpan, the wrestling here is against the vices (lust, anger and the rest). By the Faridkot Teeka, one's own ground is one's true self, in which one is to stay settled.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "pir is the place where wrestling bouts are held; the bout here is with lust and the other vices",
+      "type": "commentary",
+      "source": "Darpan, Ang 766 (on ਆਪਣਾ ਪਿੜੁ ਮਲੀਐ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "one's own pir is one's own true form (ਅਪਨਾ ਸਰੂਪੁ), in which to be settled",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 766 (on ਆਪਣਾ ਪਿੜੁ ਮਲੀਐ)",
+      "check": "corrected",
+      "was": "the note gave the Darpan's reading alone, where the Teeka reads it otherwise"
+     }
+    ]
+   }
+  ]
+ },
+ "dropped": {
+  "755.1": [
+   {
+    "from": 0,
+    "why": "a note on a word and its grammar (the plural of ਪਲਰ, straw); the meaning already says 'for the price of straw'; that meaning stands: the Shabdarth (Ang 756) and the Faridkot Teeka (faults known as empty and given up) bear it out, and the Darpan itself reads the same phrase so at Ang 303 (ਅਉਗਣ ਵਿਕਣਿ ਪਲਰੀ), though here it takes the word as 'they blossom'",
+    "en": "ਪਲੑਰਨਿ: the plural of ਪਲਰ (Sanskrit palal), straw.",
+    "pa": "ਪਲੑਰਨਿ: ਪਲਰ (ਸੰਸਕ੍ਰਿਤ ਪਲਾਲ), ਪਰਾਲੀ, ਦਾ ਬਹੁ-ਵਚਨ।"
+   }
+  ],
+  "750.2": [
+   {
+    "from": 0,
+    "why": "a plain name of God, or a term: the tapped word explains it",
+    "en": "The nine treasures (nav nidh): in Puranic lore, the nine treasures of Kuber, the god of wealth; here, every kind of wealth.",
+    "pa": "ਨੌਂ ਨਿਧੀਆਂ: ਪੁਰਾਣਿਕ ਕਥਾ ਅਨੁਸਾਰ ਧਨ ਦੇ ਦੇਵਤੇ ਕੁਬੇਰ ਦੇ ਨੌਂ ਖ਼ਜ਼ਾਨੇ; ਇੱਥੇ ਹਰ ਤਰ੍ਹਾਂ ਦਾ ਧਨ।"
+   }
+  ]
+ },
+ "meaning_fixes": [
+  {
+   "id": "765.1",
+   "lang": "en",
+   "line": 8,
+   "now": "I am a sacrifice to my friends and companions, on whom (Maya's) veil has not fallen.",
+   "new": "I am a sacrifice to my friends and companions, on whom (Maya's) veil has not fallen,",
+   "why": "the sentence goes on in the next line, which opens in lower case ('with whom this body is bound up'); the full stop breaks it. The same words at line 13 end their stanza and keep the full stop. The Punjabi needs no change: its next line stands by itself",
+   "check": "confirmed"
+  }
+ ],
+ "new_shared": {},
+ "checked": true,
+ "applied": true
+}

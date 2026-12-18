@@ -278,6 +278,17 @@ def fixed_texts():
     check('every key app.js and the template name is in strings.json', named <= set(strs), str(sorted(named - set(strs))[:5]))
     check('every string has Hindi and English', all(v.get('hi') and v.get('en') for v in strs.values()), str([k for k, v in strs.items() if not (v.get('hi') and v.get('en'))][:5]))
 
+def notes_and_commentaries():
+    """docs/HOW-TO.md, "Write footnotes or a commentary": they are made from the work's footnotes/ or commentary-record/ (each note with
+    its facts and sources), never edited in the meanings or the commentary; every batch there passes its own check."""
+    sys.path.insert(0, os.path.join(REPO, 'tools', 'meanings')); import footnotes as F
+    for d, cm in [('footnotes', False), ('commentary-record', True)]:
+        for p in sorted(glob.glob(os.path.join(REPO, 'tools', 'works', '*', d, 'batches.json'))):
+            w = p.split(os.sep)[-3]; F.use(w, cm)
+            check(f'{w}: its {"commentary is" if cm else "footnotes are"} what {d}/ makes', F.same(), f'run tools/meanings/footnotes.py -w {w} {"-c " if cm else ""}apply all')
+            bad = [n for n in F.done() if not F.check(n, final=True, quiet=True)]
+            check(f'{w}: every note in {d}/ has its facts, each with a source and checked', not bad, str(bad))
+
 if __name__ == '__main__':
-    alignment_job(); alignment_job_layout(); sparse_scripts(); meaning_files(); named_numbers(); one_word(); writers_names(); repair_by_rhythm(); voice_gaps(); hear_list(); unsung_untimed(); no_merge_marks(); fixed_texts()
+    notes_and_commentaries(); alignment_job(); alignment_job_layout(); sparse_scripts(); meaning_files(); named_numbers(); one_word(); writers_names(); repair_by_rhythm(); voice_gaps(); hear_list(); unsung_untimed(); no_merge_marks(); fixed_texts()
     print(f'{"all tool tests passed" if not BAD else str(len(BAD)) + " tool tests FAILED"}'); sys.exit(1 if BAD else 0)

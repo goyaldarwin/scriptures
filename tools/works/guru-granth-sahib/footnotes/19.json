@@ -1,0 +1,450 @@
+{
+ "notes": {
+  "422.2": [
+   {
+    "pa": "ਗੰਗਾ (ਸੁਰਸਰੀ, ਦੇਵਤਿਆਂ ਦੀ ਨਦੀ): ਪੁਰਾਣਾਂ ਦੀ ਕਥਾ ਵਿੱਚ ਇਹ ਵਿਸ਼ਨੂੰ ਦੇ ਚਰਨਾਂ ਵਿੱਚੋਂ ਨਿਕਲਦੀ ਹੈ।",
+    "en": "The Ganga (sursari, the river of the gods): in the Puranas' story it flows from the feet of Vishnu.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Sursari is the Ganga, the river of the gods",
+      "type": "commentary",
+      "source": "Darpan, Ang 422-423 and Ang 1292",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the Ganga flows from the feet of Vishnu",
+      "type": "scripture",
+      "source": "bhagavata-purana 5.17.1, 3.28.22",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "key": "brahma"
+   },
+   {
+    "pa": "ਜੁਗਾਂ ਜੁਗਾਂ ਦੇ ਰਾਜੇ: ਰਾਮ ਜੀ ਅਤੇ ਕ੍ਰਿਸ਼ਨ ਜੀ ਵਰਗੇ, ਜਿਨ੍ਹਾਂ ਨੂੰ ਹਿੰਦੂ ਪਰੰਪਰਾ ਵਿੱਚ ਵਿਸ਼ਨੂੰ ਦੇ ਅਵਤਾਰ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ।",
+    "en": "The kings of age upon age: such as Ram and Krishna, whom Hindu tradition holds to be incarnations of Vishnu.",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "Ram (the king who killed Ravan) and Krishna are counted among Vishnu's incarnations",
+      "type": "scripture",
+      "source": "bhagavata-purana 1.3.22-1.3.23",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the line speaks of kings whom people praise as incarnations",
+      "type": "commentary",
+      "source": "Darpan, Ang 422-423",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "423.2": [
+   {
+    "key": "kalyug"
+   }
+  ],
+  "426.2": [
+   {
+    "pa": "ਸਭਰਾਈ: ਭਾਈ ਵੀਰ ਸਿੰਘ ਦੀ ਸੰਥਿਆ ਅਨੁਸਾਰ ਭਰਾਵਾਂ ਵਾਲੀ; ਜਿਸ ਔਰਤ ਦੇ ਭਰਾ ਹੋਣ, ਉਸ ਦੀ ਇੱਜ਼ਤ ਹੁੰਦੀ ਸੀ ਅਤੇ ਉਸ ਨੂੰ ਭਾਗਾਂ ਵਾਲੀ ਮੰਨਿਆ ਜਾਂਦਾ ਸੀ। ਦਰਪਣ ਇੱਥੇ ਇਸ ਦਾ ਅਰਥ ਪਟਰਾਣੀ (ਸਭ ਤੋਂ ਵੱਡੀ ਰਾਣੀ) ਕਰਦਾ ਹੈ।",
+    "en": "Sabhraaee: by Bhai Vir Singh's Santhya, one with brothers; a woman who had brothers was respected and held to be fortunate. The Darpan takes it here as the chief queen.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "sabhraaee is one with brothers; such a woman is held worthy of respect, and fortunate",
+      "type": "commentary",
+      "source": "Santhya pothi 6 (Bhai Vir Singh), Ang 426; Shabdarth (SGPC 1936-41), Ang 426; Darpan, Ang 97 (with brothers)",
+      "check": "corrected",
+      "was": "given as the one reading; the Darpan on this very line reads it otherwise"
+     },
+     {
+      "fact": "the Darpan reads sabhraaee here as the queen among all, the chief queen",
+      "type": "commentary",
+      "source": "Darpan, Ang 426; the Faridkot Teeka on the same line also: queen among all",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "426.3": [
+   {
+    "key": "paras"
+   }
+  ],
+  "430.2": [
+   {
+    "pa": "ਜਿਹੜੇ ਪੰਜ ਮਨਾਏ ਅਤੇ ਵਸਾਏ, ਉਹ ਗੁਣ ਹਨ: ਸਤ, ਸੰਤੋਖ, ਦਇਆ, ਧਰਮ ਅਤੇ ਧੀਰਜ। ਜਿਹੜੇ ਪੰਜ ਰੁਸਾਏ ਅਤੇ ਕੱਢੇ, ਉਹ ਵਿਕਾਰ ਹਨ: ਕਾਮ, ਕ੍ਰੋਧ, ਲੋਭ, ਮੋਹ ਅਤੇ ਅਹੰਕਾਰ।",
+    "en": "The five won over and settled within are the virtues: truth, contentment, compassion, dharma and patience. The five turned away and driven out are the passions: lust, anger, greed, attachment and pride.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the two fives are these virtues and these passions",
+      "type": "commentary",
+      "source": "Darpan, Ang 430",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "pa": "ਜਜ਼ੀਆ: ਮੁਸਲਮਾਨ ਬਾਦਸ਼ਾਹਾਂ ਦੇ ਰਾਜ ਵਿੱਚ ਉਹ ਟੈਕਸ ਜੋ ਗ਼ੈਰ-ਮੁਸਲਮਾਨਾਂ ਤੋਂ ਲਿਆ ਜਾਂਦਾ ਸੀ। ਦਰਪਣ ਅਨੁਸਾਰ ਇੱਥੇ 'ਛਾਪ' ਮਾਫ਼ੀ ਦੀ ਮੋਹਰ ਹੈ: ਜਿਸ ਕੋਲ ਇਹ ਹੋਵੇ, ਉਸ ਤੋਂ ਕੋਈ ਟੈਕਸ ਨਹੀਂ ਲੈਂਦਾ।",
+    "en": "Jizya: a tax that non-Muslims had to pay under Muslim rulers. By the Darpan the seal here is a stamp of exemption: no one takes a tax from a person who has it.",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "jizya was the tax paid by non-Muslims under Muslim rule",
+      "type": "history",
+      "source": "Darpan, Ang 430; https://www.gktoday.in/abolition-of-jazia-by-akbar ; https://digfir-published.macmillanusa.com/mckayworldunderstanding2e/mckayworldunderstanding2e_ch17_15.html",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the seal is a stamp of exemption",
+      "type": "commentary",
+      "source": "Darpan, Ang 430",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "431.1": [
+   {
+    "key": "asavari"
+   }
+  ],
+  "431.2": [
+   {
+    "pa": "ਬਿਰਹੜੇ: ਬਿਰਹਾ ਦੇ ਗੀਤ, ਭਾਵ ਪ੍ਰੀਤਮ ਤੋਂ ਵਿਛੋੜੇ ਦੇ।",
+    "en": "Birhare: songs of birha, the pain of being parted from the Beloved.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "birhare are songs of birha, words said in separation",
+      "type": "commentary",
+      "source": "Darpan, Ang 431-432; Faridkot Teeka on Ang 431",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "key": "palla"
+   }
+  ],
+  "432.1": [
+   {
+    "pa": "ਪੱਟੀ: ਲੱਕੜ ਦੀ ਫੱਟੀ, ਜਿਸ ਉੱਤੇ ਬੱਚੇ ਅੱਖਰ ਲਿਖਣੇ ਸਿੱਖਦੇ ਹਨ। ਇਸ ਬਾਣੀ ਦੇ 35 ਬੰਦ ਹਨ ਅਤੇ ਹਰ ਬੰਦ ਇੱਕ ਅੱਖਰ ਨਾਲ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ। ਪਰੰਪਰਾ ਅਨੁਸਾਰ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਨੇ ਇਹ ਬਚਪਨ ਵਿੱਚ ਆਪਣੇ ਪਾਂਧੇ (ਅਧਿਆਪਕ) ਨੂੰ ਸੁਣਾਈ ਸੀ।",
+    "en": "Patti: the wooden slate on which children learn to write their letters. This bani has 35 stanzas, and each begins with a letter of the alphabet. By tradition Guru Nanak Dev Ji recited it to his teacher when he was a child at school.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "a patti is the wooden slate on which children learn their letters; the bani has 35 stanzas, each opening with a letter",
+      "type": "commentary",
+      "source": "https://www.thesikhencyclopedia.com/patti ; Darpan, Ang 434 (note after the 35th stanza)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Guru Nanak Dev Ji gave it to his teacher as a child at school",
+      "type": "tradition",
+      "source": "Faridkot Teeka on Ang 432; https://www.thesikhencyclopedia.com/gopal (which calls it a legend)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "432.8": [
+   {
+    "pa": "ਇਹ ਘੁਮਿਆਰ ਦੀ ਮਿਸਾਲ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ਭਾਂਡੇ ਜੀਵ ਹਨ ਅਤੇ ਆਵੀ (ਭਾਂਡੇ ਪਕਾਉਣ ਵਾਲੀ ਭੱਠੀ) ਇਹ ਦੁਨੀਆ; ਭਾਂਡੇ ਆਵੀ ਵਿੱਚ ਪਾਉਣਾ ਅਤੇ ਕੱਢਣਾ ਜੰਮਣਾ-ਮਰਨਾ ਹੈ।",
+    "en": "The picture is of a potter. By the Darpan the pots are living beings and the kiln is this world; putting the pots in and taking them out is birth and death.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "pots are beings, the kiln the world, the putting in and taking out is birth and death",
+      "type": "commentary",
+      "source": "Darpan, Ang 432; the Faridkot Teeka on the same stanza also gives, as one reading, the kiln as the world and birth and death",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "432.10": [
+   {
+    "key": "four-sources"
+   },
+   {
+    "key": "four-ages"
+   }
+  ],
+  "433.2": [
+   {
+    "key": "eighty-four-lakh"
+   }
+  ],
+  "433.17": [
+   {
+    "pa": "ਚੌਪੜ: ਪਾਸਾ ਸੁੱਟ ਕੇ ਖੇਡੀ ਜਾਂਦੀ ਖੇਡ। ਇਸ ਦੇ ਕੱਪੜੇ ਦੇ ਚਾਰ ਪੱਲੇ ਹੁੰਦੇ ਹਨ; ਇੱਥੇ ਉਹ ਚਾਰ ਜੁਗ ਹਨ। ਗੋਟੀਆਂ (ਨਰਦਾਂ) ਸਾਰੇ ਖ਼ਾਨੇ ਘੁੰਮ ਕੇ ਘਰ ਪਹੁੰਚ ਜਾਣ ਤਾਂ ਬਾਜ਼ੀ ਜਿੱਤੀ ਜਾਂਦੀ ਹੈ।",
+    "en": "Chaupar: a board game played by throwing dice. Its cloth board has four arms; here they are the four ages. The game is won when the pieces go all the way round and reach home.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the chaupar cloth has four arms, and here they are the four ages; the pieces are moved by throwing dice",
+      "type": "commentary",
+      "source": "Darpan, Ang 433",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the game is won when the pieces go round and reach home",
+      "type": "history",
+      "source": "Darpan, Ang 359; https://en.wikipedia.org/wiki/Chaupar",
+      "check": "corrected",
+      "was": "it also named an indianculture.gov.in page, which shows no text about the game when opened"
+     }
+    ]
+   }
+  ],
+  "434.2": [
+   {
+    "pa": "ਮੰਮਾ ਅੱਖਰ 'ਮਰਣ' (ਮੌਤ) ਦਾ ਵੀ ਪਹਿਲਾ ਅੱਖਰ ਹੈ ਅਤੇ 'ਮਧੁਸੂਦਨ' ਦਾ ਵੀ, ਜੋ ਪ੍ਰਭੂ ਦਾ ਨਾਂ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ਮੰਮਾ ਭੁੱਲਣ ਦਾ ਭਾਵ ਹੈ ਮੌਤ ਅਤੇ ਪ੍ਰਭੂ, ਦੋਹਾਂ ਨੂੰ ਭੁੱਲ ਜਾਣਾ।",
+    "en": "The letter Mamma (m) begins both maran (death) and Madhusudan, a name of God. By the Darpan, to forget Mamma is to forget them both.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the letter Mamma stands for maran and Madhusudan (God), and he remembered neither",
+      "type": "commentary",
+      "source": "Darpan, Ang 434",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "434.10": [
+   {
+    "pa": "ਪੱਟੀ: ਲੱਕੜ ਦੀ ਫੱਟੀ, ਜਿਸ ਉੱਤੇ ਬੱਚੇ ਅੱਖਰ ਸਿੱਖਦੇ ਹਨ। ਅਯੋ ਅੰਙੈ, ਕਾਖੈ ਘੰਙੈ ਅਤੇ ਰੀਰੀ ਲਲੀ ਉਸ ਦੇ ਅੱਖਰ ਹਨ; ਦਰਪਣ ਅਨੁਸਾਰ ਅ, ੲ, ੳ, ਅੰ; ਕ, ਖ, ਗ, ਘ, ਙ; ਅਤੇ ਹਿੰਦੀ ਦੇ ਰਿ, ਲਿ।",
+    "en": "Patti: the wooden slate on which children learn their letters. Ayo Angai, Kakhai Ghangai and Riri Lali are letters on it; by the Darpan a, i, u, an; k, kh, g, gh, ng; and the Hindi ri and li.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "a patti is the wooden slate on which children learn their letters",
+      "type": "commentary",
+      "source": "https://www.thesikhencyclopedia.com/patti",
+      "check": "confirmed"
+     },
+     {
+      "fact": "which letters these names stand for",
+      "type": "commentary",
+      "source": "Darpan, Ang 434",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "434.12": [
+   {
+    "pa": "ਸਿਧੰਙਾਇਐ: ਅਸੀਸ ਦੇ ਸ਼ਬਦ, ਭਾਵ 'ਤੈਨੂੰ ਇਸ ਪੜ੍ਹਾਈ ਵਿੱਚ ਕਾਮਯਾਬੀ ਮਿਲੇ'। ਪਾਂਧਾ (ਅਧਿਆਪਕ) ਬੱਚੇ ਦੀ ਪੱਟੀ ਉੱਤੇ ਅੱਖਰਾਂ ਤੋਂ ਪਹਿਲਾਂ ਇਹ ਲਿਖਦਾ ਸੀ।",
+    "en": "Sidhan-ngaiai: words of blessing, \"may you succeed in this learning\". The teacher wrote them on a child's slate before the letters.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the teacher writes these words of blessing on the slate first, then the letters; they wish the child success",
+      "type": "commentary",
+      "source": "Darpan, Ang 434",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "435.1": [
+   {
+    "pa": "ਜਜਮਾਨ: ਜਿਸ ਦੇ ਘਰ ਪਰੋਹਤ ਰਸਮਾਂ ਕਰਾਉਂਦਾ ਅਤੇ ਦਾਨ ਲੈਂਦਾ ਹੈ। ਟੀਕਿਆਂ ਅਨੁਸਾਰ ਇਹ ਦਾਨ ਜਜਮਾਨ ਦੀ ਧੀ ਦੇ ਵਿਆਹ ਦਾ ਹੈ, ਜੋ ਪਰੋਹਤ ਦੀ ਆਪਣੀ ਧੀ ਵਰਗੀ ਹੈ: ਦਰਪਣ ਅਨੁਸਾਰ ਇਹ ਜਜਮਾਨ ਤੋਂ ਲਿਆ, ਫ਼ਰੀਦਕੋਟ ਟੀਕੇ ਅਨੁਸਾਰ ਲਾੜੇ ਤੋਂ।",
+    "en": "Patron (jajman): one for whom a priest performs rites, and from whom he takes gifts. The commentaries take this as a gift at the wedding of the patron's daughter, who is as the priest's own: by the Darpan, taken from the patron; by the Faridkot Teeka, from the groom.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the jajman is the patron for whom the priest performs rites and from whom he takes gifts",
+      "type": "commentary",
+      "source": "Darpan, Ang 435",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the gift from the wrong place is one taken at the wedding of the patron's daughter, who is as the priest's own; the Darpan: from the patron; the Faridkot Teeka: from the girl's husband, after the priest has had her given in marriage",
+      "type": "commentary",
+      "source": "Darpan, Ang 435; Faridkot Teeka on Ang 435; also Shabdarth and Santhya pothi 6, Ang 435 (a gift for the wedding)",
+      "check": "corrected",
+      "was": "only the Darpan's reading was given, and the Faridkot Teeka was said to agree; it has the gift come from the groom"
+     }
+    ]
+   }
+  ],
+  "435.14": [
+   {
+    "key": "seven-pools",
+    "from": [
+     1
+    ]
+   }
+  ],
+  "436.1": [
+   {
+    "key": "unstruck-sound"
+   },
+   {
+    "key": "seven-pools"
+   },
+   {
+    "pa": "ਇੱਥੇ ਪੰਜ ਗੁਣ ਇਹ ਹਨ: ਸਤ, ਸੰਤੋਖ, ਦਇਆ, ਧਰਮ ਅਤੇ ਧੀਰਜ।",
+    "en": "The five virtues here are truth, contentment, compassion, dharma and patience.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the five are truth, contentment, compassion, dharma and patience",
+      "type": "commentary",
+      "source": "Darpan, Ang 436-437",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "437.1": [
+   {
+    "pa": "ਸਮੁੰਦਰ ਦੀ ਧੀ: ਧਨ ਦੀ ਦੇਵੀ ਲੱਛਮੀ; ਇੱਥੇ ਭਾਵ ਮਾਇਆ। ਪੁਰਾਣਾਂ ਦੀ ਕਥਾ ਵਿੱਚ ਜਦੋਂ ਦੇਵਤਿਆਂ ਅਤੇ ਦੈਂਤਾਂ ਨੇ ਸਮੁੰਦਰ ਰਿੜਕਿਆ, ਉਹ ਉਸ ਵਿੱਚੋਂ ਨਿਕਲੀ ਸੀ।",
+    "en": "The daughter of the ocean: Lakshmi, the goddess of wealth; here, Maya. In the Puranas' story she came out of the ocean when the gods and the demons churned it.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Lakshmi, the goddess of affluence, came out of the churned ocean",
+      "type": "scripture",
+      "source": "bhagavata-purana 8.7-8.8 (the churning), 8.8.8",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the daughter of the ocean is Lakshmi, that is, Maya",
+      "type": "commentary",
+      "source": "Darpan, Ang 437",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "438.1": [
+   {
+    "key": "swan"
+   },
+   {
+    "key": "heron"
+   }
+  ],
+  "440.1": [
+   {
+    "key": "tenth-gate",
+    "from": [
+     1
+    ]
+   }
+  ],
+  "442.1": [
+   {
+    "key": "unstruck-sound"
+   }
+  ],
+  "424.1": [
+   {
+    "key": "kafi"
+   }
+  ]
+ },
+ "dropped": {
+  "432.7": [
+   {
+    "from": 0,
+    "why": "the meaning already says \"Khundkar (the Lord) is the King of the world\" in both languages; only the words' Persian origin was left, which a tap on the word gives",
+    "en": "Khundkar (Persian khudavandgar): the Lord; Shah Alam: the King of the world.",
+    "pa": "ਖੁੰਦਕਾਰ (ਫ਼ਾਰਸੀ ਖ਼ੁਦਾਵੰਦਗਾਰ): ਮਾਲਕ, ਰੱਬ; ਸਾਹ ਆਲਮ: ਜਹਾਨ ਦਾ ਪਾਤਸ਼ਾਹ।"
+   }
+  ],
+  "435.14": [
+   {
+    "from": 0,
+    "why": "it explains how our meaning treats the sung word Ram, not something the verse takes for granted; no commentary was found that states it, and the many other chhants with the same Ram have no such note",
+    "en": "Ram at the end of many lines of these Chhants is a sung word of the measure, a calling on the Lord; it is not rendered.",
+    "pa": "ਇਹਨਾਂ ਛੰਤਾਂ ਦੀਆਂ ਕਈ ਤੁਕਾਂ ਦੇ ਅਖ਼ੀਰ ਵਿੱਚ ਆਇਆ ਰਾਮ ਗਾਇਨ ਦੀ ਚਾਲ ਦਾ ਸ਼ਬਦ ਹੈ, ਪ੍ਰਭੂ ਨੂੰ ਪੁਕਾਰ; ਅਰਥ ਵਿੱਚ ਇਹ ਵੱਖਰਾ ਨਹੀਂ ਲਿਖਿਆ ਗਿਆ।"
+   }
+  ],
+  "431.2": [
+   {
+    "from": 1,
+    "why": "the meaning already shows it: 'O dear one' where a Sikh is spoken to, 'O Beloved' where God is; it is one commentary's reading, and the line is clear without it",
+    "en": "In the first Birhara, and in the first line of the second, O dear one addresses a dear Sikh; after that, O Beloved addresses God (Bhai Vir Singh's Santhya).",
+    "pa": "ਪਹਿਲੇ ਬਿਰਹੜੇ ਵਿੱਚ, ਅਤੇ ਦੂਜੇ ਦੀ ਪਹਿਲੀ ਤੁਕ ਵਿੱਚ, ਹੇ ਪਿਆਰੇ ਕਿਸੇ ਪਿਆਰੇ ਸਿੱਖ ਨੂੰ ਸੰਬੋਧਨ ਹੈ; ਉਸ ਤੋਂ ਪਿੱਛੋਂ ਪ੍ਰਭੂ ਨੂੰ (ਭਾਈ ਵੀਰ ਸਿੰਘ ਦੀ ਸੰਥਿਆ)।"
+   }
+  ],
+  "434.6": [
+   {
+    "from": 0,
+    "why": "the meaning already says \"Vasudev, the Supreme God\" in both languages",
+    "en": "Vasudev: a name of Krishna, son of Vasudeva; in Gurbani it names God, who dwells in all.",
+    "pa": "ਵਾਸੁਦੇਵ: ਕ੍ਰਿਸ਼ਨ ਜੀ ਦਾ ਇੱਕ ਨਾਂ (ਵਸੁਦੇਵ ਦਾ ਪੁੱਤਰ); ਗੁਰਬਾਣੀ ਵਿੱਚ ਇਹ ਸਭ ਵਿੱਚ ਵੱਸਣ ਵਾਲੇ ਪ੍ਰਭੂ ਦਾ ਨਾਂ ਹੈ।"
+   }
+  ],
+  "440.1": [
+   {
+    "from": 0,
+    "why": "it explains how hymns are counted, not anything the verse says; no reader is lost without it",
+    "en": "The closing figures count the Chhants of Raag Asa so far: five by the First Guru and two by the Third, seven in all.",
+    "pa": "ਅਖ਼ੀਰਲੇ ਅੰਕ ਹੁਣ ਤਕ ਦੇ ਰਾਗ ਆਸਾ ਦੇ ਛੰਤ ਗਿਣਦੇ ਹਨ: ਪੰਜ ਪਹਿਲੇ ਗੁਰੂ ਦੇ ਅਤੇ ਦੋ ਤੀਜੇ ਗੁਰੂ ਦੇ, ਕੁੱਲ ਸੱਤ।"
+   }
+  ],
+  "431.1": [
+   {
+    "from": 0,
+    "why": "a plain name of God, or a term: the tapped word explains it",
+    "en": "Murari (the foe of the demon Mur): a name of God.",
+    "pa": "ਮੁਰਾਰੀ (ਮੁਰ ਦੈਂਤ ਦਾ ਵੈਰੀ): ਪ੍ਰਭੂ ਦਾ ਇੱਕ ਨਾਂ।"
+   }
+  ]
+ },
+ "meaning_fixes": [
+  {
+   "id": "432.8",
+   "lang": "en",
+   "line": 0,
+   "now": "Gaga: (the one who,) by mere talk of Gobind, who has kneaded and worked (the clay of the world), has grown proud,",
+   "new": "Gaga: Gobind has kneaded and worked (the clay of the world); (but the one who) by mere talk of him has grown proud,",
+   "why": "the sentence had two clauses with who run together and could not be followed; the sense is the same (Darpan, Ang 432: he who kneaded ... made the putting in and taking out, for the one who grew proud by mere talk). The checker reworded the second half so that it runs on into line 1, \"for such a one, he (Gobind) who shaped the pots ...\"; the Punjabi line already reads so",
+   "check": "confirmed"
+  }
+ ],
+ "new_shared": {},
+ "checked": true,
+ "applied": true
+}

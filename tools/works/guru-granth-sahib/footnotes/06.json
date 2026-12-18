@@ -1,0 +1,436 @@
+{
+ "notes": {
+  "113.1": [
+   {
+    "key": "three-gunas"
+   },
+   {
+    "key": "fourth-state",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "kachi-pakki",
+    "from": [
+     1
+    ]
+   }
+  ],
+  "114.2": [
+   {
+    "pa": "ਪੁਰਾਣੇ ਸ਼ੀਸ਼ੇ ਕੱਚ ਦੇ ਨਹੀਂ, ਲਿਸ਼ਕਾਈ ਹੋਈ ਧਾਤ ਦੇ ਹੁੰਦੇ ਸਨ। ਉਹਨਾਂ ਨੂੰ ਜੰਗਾਲ ਲੱਗ ਜਾਂਦਾ ਸੀ, ਅਤੇ ਜੰਗਾਲ ਲਾਹੇ ਬਿਨਾਂ ਮੂੰਹ ਨਹੀਂ ਸੀ ਦਿਸਦਾ।",
+    "en": "Older mirrors were not of glass but of polished metal, so they could rust, and the rust had to be rubbed off before a face showed in them.",
+    "facts": [
+     {
+      "fact": "morcha is rust",
+      "type": "commentary",
+      "source": "Darpan, Ang 115 (gloss of ਮੋਰਚਾ); Santhya, pothi 2, Ang 115",
+      "check": "confirmed"
+     },
+     {
+      "fact": "in old times mirrors were polished metal, which rusted; a glass mirror does not",
+      "type": "commentary",
+      "source": "Santhya, pothi 2, Ang 115 (the explanation of ਮਨੁ ਆਰਸੀ)",
+      "check": "corrected",
+      "was": "sourced to the Wikipedia page Bronze mirror and to Sahapedia, which could not be opened, with a claim about the 19th century"
+     }
+    ]
+   },
+   {
+    "key": "unstruck-sound"
+   }
+  ],
+  "116.1": [
+   {
+    "key": "four-sources"
+   }
+  ],
+  "116.2": [
+   {
+    "key": "three-gunas"
+   },
+   {
+    "key": "fourth-state"
+   }
+  ],
+  "117.1": [
+   {
+    "pa": "ਬੇਤਾਲੇ: ਤਾਲ ਤੋਂ ਖੁੰਝੇ ਹੋਏ, ਜਿਵੇਂ ਕੋਈ ਗਾਉਣ ਜਾਂ ਨੱਚਣ ਵਾਲਾ ਤਾਲ ਤੋਂ ਉੱਖੜ ਜਾਵੇ।",
+    "en": "Out of step (betaale): off the beat (taal), like a singer or dancer who has lost it.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "betaale: fallen out of the beat, and so out of the right step of life",
+      "type": "commentary",
+      "source": "Darpan, Ang 117 (gloss of ਬੇਤਾਲੇ); the Faridkot Teeka gives it as its second reading",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "117.2": [
+   {
+    "pa": "ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਨਿੰਦਕ ਜਿਸ ਦੀ ਨਿੰਦਾ ਕਰਦਾ ਹੈ, ਉਸ ਦੇ ਪਾਪ ਆਪਣੇ ਸਿਰ ਲੈ ਲੈਂਦਾ ਹੈ: ਭਾਰ ਦੂਜੇ ਦਾ ਢੋਂਦਾ ਹੈ ਅਤੇ ਮਜ਼ਦੂਰੀ ਕੁਝ ਨਹੀਂ ਮਿਲਦੀ।",
+    "en": "The slanderer is held to take on the sins of those he slanders: so he carries another's load, and is paid nothing for it.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the slanderer takes the load of others' sins on his own head and gets no wages for carrying it",
+      "type": "commentary",
+      "source": "Santhya, pothi 2, Ang 118 (the meaning of ਬਿਨੁ ਮਜੂਰੀ ਭਾਰੁ ਪਹੁਚਾਵਣਿਆ); the porter without hire also in the Darpan, Ang 118",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the slanderer washes off the filth (sins) of others",
+      "type": "scripture",
+      "source": "Guru Granth Sahib, Ang 380 (Asa M5: ਜਨਮ ਜਨਮ ਕੀ ਮਲੁ ਧੋਵੈ ਪਰਾਈ), with the Darpan there",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "pa": "ਵਾਸਨਾ: ਇੱਥੇ ਫੁੱਲ ਦੀ ਖ਼ੁਸ਼ਬੂ; ਇਸੇ ਸ਼ਬਦ ਦਾ ਦੂਜਾ ਅਰਥ ਹੈ ਬੰਦੇ ਦੇ ਮਨ ਦਾ ਝੁਕਾਅ ਜਾਂ ਇੱਛਾ।",
+    "en": "Scent (vaasna): here a flower's fragrance; the same word also means the leaning or desire of a person's mind.",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "here vaasna is the scent God the gardener puts in the flower that is a being",
+      "type": "commentary",
+      "source": "Darpan, Ang 118; Santhya, pothi 2, Ang 118",
+      "check": "confirmed"
+     },
+     {
+      "fact": "vasana is also an inclination or desire of the mind",
+      "type": "language",
+      "source": "Monier-Williams and Apte, वासना",
+      "check": "corrected",
+      "was": "the footnote said the line plays on the two senses, and that the leaning is good or bad; no commentary says so"
+     }
+    ]
+   }
+  ],
+  "121.1": [
+   {
+    "pa": "ਨਾਦ: ਉਹ ਆਵਾਜ਼ ਜੋ ਜੋਗੀ ਆਪਣੀ ਸਿੰਙੀ (ਸਿੰਗ ਦਾ ਵਾਜਾ) ਵਜਾ ਕੇ ਕੱਢਦੇ ਹਨ। ਇੱਥੇ ਸੱਚੇ ਪ੍ਰਭੂ ਦੀ ਸਿਫ਼ਤ ਕਰਨੀ ਹੀ ਉਹ ਨਾਦ ਹੈ।",
+    "en": "Naad: the sound yogis raise by blowing their small horn (singi). Here praising the True One is itself that sound.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "as the yogi sounds his naad, so this person sounds the naad of praise",
+      "type": "commentary",
+      "source": "Darpan, Ang 121",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the yogis' naad is the sound of the singi, a horn",
+      "type": "commentary",
+      "source": "Darpan, Ang 605-606 (gloss of ਨਾਦੁ: the sound of the singi)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "key": "unstruck-sound"
+   },
+   {
+    "key": "chauka"
+   }
+  ],
+  "121.2": [
+   {
+    "pa": "ਦਰਪਣ ਅਤੇ ਸੰਥਿਆ ਅਨੁਸਾਰ ਇਹ ਸ਼ਬਦ ਰਾਸ ਵੱਲ ਇਸ਼ਾਰਾ ਕਰਦਾ ਹੈ: ਰਾਸਧਾਰੀਏ ਪਿੜ ਬੰਨ੍ਹ ਕੇ, ਸਾਜ਼ਾਂ ਅਤੇ ਤਾਲ ਨਾਲ ਨੱਚ ਕੇ ਕ੍ਰਿਸ਼ਨ ਜੀ ਦੀ ਕਹਾਣੀ ਵਿਖਾਉਂਦੇ ਸਨ। ਇਸ ਨੂੰ ਭਗਤੀ ਆਖਿਆ ਜਾਂਦਾ ਸੀ, ਪਰ ਇਹ ਪੈਸੇ ਕਮਾਉਣ ਦਾ ਸਾਧਨ ਬਣ ਗਈ ਸੀ।",
+    "en": "By the Darpan and the Santhya, this shabad has the raas in view: troupes marked out a ring and acted out Krishna's life with dance, beat and instruments. It was called devotion, but had become a way of earning money.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the dance, beat and instruments are those of the raas, danced in a ring to earn money",
+      "type": "commentary",
+      "source": "Darpan, Ang 121-122",
+      "check": "confirmed"
+     },
+     {
+      "fact": "those who played Krishna's life in the raas were called bhagats, and it had become a way of earning",
+      "type": "commentary",
+      "source": "Santhya, pothi 2, Ang 121 (the note that opens Majh M3, Ashtapadi 21)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the raas acts out Krishna's life with dance, song and instruments",
+      "type": "history",
+      "source": "https://disco.teak.fi/asia/raslila-a-devotional-dance-opera/ (opened)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "key": "four-ages"
+   }
+  ],
+  "122.2": [
+   {
+    "key": "crow-empty-house"
+   }
+  ],
+  "124.1": [
+   {
+    "key": "tenth-gate"
+   },
+   {
+    "key": "unstruck-sound"
+   }
+  ],
+  "124.2": [
+   {
+    "key": "four-ages"
+   }
+  ],
+  "127.1": [
+   {
+    "key": "three-gunas"
+   }
+  ],
+  "128.1": [
+   {
+    "key": "three-gunas"
+   }
+  ],
+  "128.2": [
+   {
+    "key": "nihkarmi",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "three-gunas"
+   },
+   {
+    "key": "swan",
+    "from": [
+     1
+    ]
+   }
+  ],
+  "129.1": [
+   {
+    "key": "three-gunas"
+   },
+   {
+    "key": "fourth-state"
+   }
+  ],
+  "130.1": [
+   {
+    "key": "kalyug"
+   },
+   {
+    "key": "four-sources"
+   }
+  ],
+  "131.1": [
+   {
+    "key": "nihkarmi"
+   }
+  ],
+  "132.1": [
+   {
+    "key": "palla"
+   }
+  ],
+  "132.2": [
+   {
+    "pa": "ਮੂਰਾ: ਜਦੋਂ ਵੱਛਾ ਜਾਂ ਕੱਟਾ ਮਰ ਜਾਂਦਾ, ਉਸ ਦੀ ਖੱਲ ਵਿੱਚ ਤੂੜੀ ਭਰ ਕੇ ਗਾਂ ਜਾਂ ਮੱਝ ਦੇ ਅੱਗੇ ਖੜ੍ਹੀ ਕਰ ਦਿੰਦੇ ਸਨ, ਤਾਂ ਜੋ ਉਹ ਦੁੱਧ ਦੇਈ ਜਾਵੇ। ਵੇਖਣ ਨੂੰ ਜਿਊਂਦਾ, ਪਰ ਅਸਲ ਵਿੱਚ ਮਰਿਆ ਹੋਇਆ।",
+    "en": "Stuffed calf (moora): when a calf died, its skin was filled with straw and stood before the cow or buffalo so that she would still give milk. It looks alive but is dead.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "a moora is a dead calf's skin stuffed with grass or straw, alive only to look at",
+      "type": "commentary",
+      "source": "Darpan, Ang 133 (gloss of ਮੂਰਾ: grass and the like); Santhya, pothi 2, Ang 133 (straw)",
+      "check": "corrected",
+      "was": "sourced to the Darpan alone, which says grass, not straw"
+     },
+     {
+      "fact": "it is stood before the buffalo or cow so that she can be milked",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 133; Santhya, pothi 2, Ang 133",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "133.1": [
+   {
+    "pa": "ਬਾਰਹ ਮਾਹਾ (ਬਾਰਾਂ ਮਹੀਨੇ): ਸਾਲ ਦਾ ਗੀਤ, ਜਿਸ ਵਿੱਚ ਹਰ ਮਹੀਨੇ ਦੀ ਰੁੱਤ ਰਾਹੀਂ ਜੀਵ-ਵਹੁਟੀ ਦੀ ਆਪਣੇ ਪਤੀ-ਪ੍ਰਭੂ ਲਈ ਤਾਂਘ ਦੱਸੀ ਹੈ। ਇਹ ਪਹਿਲਾ ਹਿੱਸਾ ਬੇਨਤੀ ਹੈ; ਅੱਗੇ ਮਹੀਨੇ ਚੇਤ ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦੇ ਹਨ।",
+    "en": "Barah Maha (the twelve months): a song of the year, in which each month's season speaks of the soul-bride's longing for her Husband Lord. This first part is the prayer; the months begin next, with Chet.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the first pauri is a prayer, and the months follow from Chet",
+      "type": "scripture",
+      "source": "Guru Granth Sahib, Ang 133",
+      "check": "confirmed"
+     },
+     {
+      "fact": "each month's season is used for the soul-bride parted from or joined to her Husband",
+      "type": "commentary",
+      "source": "Darpan, Ang 133-136; the same of the genre: https://www.sikhiwiki.org/index.php/Baramaha",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "133.2": [
+   {
+    "pa": "ਚੇਤ: ਅੱਧ ਮਾਰਚ ਤੋਂ ਅੱਧ ਅਪ੍ਰੈਲ ਤੱਕ ਦਾ ਮਹੀਨਾ, ਜਦੋਂ ਬਸੰਤ ਦੀ ਰੁੱਤ ਹੁੰਦੀ ਹੈ ਅਤੇ ਫੁੱਲ ਖਿੜਦੇ ਹਨ।",
+    "en": "Chet: the month from mid-March to mid-April, when spring comes and the flowers open.",
+    "facts": [
+     {
+      "fact": "Chet runs from mid-March to mid-April",
+      "type": "history",
+      "source": "https://en.wikipedia.org/wiki/Punjabi_calendar (opened)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "in Chet spring comes and flowers are in bloom everywhere",
+      "type": "commentary",
+      "source": "Darpan, Ang 133 (Chet)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "133.3": [
+   {
+    "pa": "ਵੈਸਾਖ: ਅੱਧ ਅਪ੍ਰੈਲ ਤੋਂ ਅੱਧ ਮਈ ਤੱਕ ਦਾ ਮਹੀਨਾ। ਇਸ ਦਾ ਪਹਿਲਾ ਦਿਨ ਵਿਸਾਖੀ ਹੈ, ਵਾਢੀ ਦਾ ਮੇਲਾ। ਦਰਪਣ ਅਨੁਸਾਰ ਇਹ ਸਭ ਲਈ ਚਾਵਾਂ ਦਾ ਦਿਨ ਹੁੰਦਾ ਹੈ, ਇਸ ਲਈ ਪਤੀ ਤੋਂ ਵਿੱਛੜੀ ਔਰਤ ਲਈ ਧੀਰਜ ਰੱਖਣਾ ਔਖਾ ਹੈ।",
+    "en": "Vaisakh: the month from mid-April to mid-May. Its first day is Vaisakhi, the harvest festival. By the Darpan, it is a day everyone looks forward to, so a wife parted from her husband finds it hard to bear.",
+    "facts": [
+     {
+      "fact": "Vaisakh runs from mid-April to mid-May; its first day, Vaisakhi, is a harvest festival",
+      "type": "history",
+      "source": "https://en.wikipedia.org/wiki/Punjabi_calendar (opened); https://www.freepressjournal.in/lifestyle/what-is-baisakhi-date-history-why-punjabis-celebrate-the-harvest-festival",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Vaisakhi is a day of longings for every woman and man, so how can the parted wife keep heart",
+      "type": "commentary",
+      "source": "Darpan, Ang 133 (Vaisakh)",
+      "check": "corrected",
+      "was": "the Darpan's reason was given as plain fact, not named as its own"
+     }
+    ]
+   }
+  ],
+  "134.1": [
+   {
+    "pa": "ਜੇਠ: ਅੱਧ ਮਈ ਤੋਂ ਅੱਧ ਜੂਨ ਤੱਕ ਦਾ ਮਹੀਨਾ, ਜਦੋਂ ਬਹੁਤ ਗਰਮੀ ਹੁੰਦੀ ਹੈ। ਜੇਠ ਦਾ ਅਰਥ 'ਸਭ ਤੋਂ ਵੱਡਾ' ਵੀ ਹੈ। ਸੰਥਿਆ ਦਾ ਖ਼ਿਆਲ ਹੈ ਕਿ ਇੱਥੇ ਦੋਵੇਂ ਅਰਥ ਹੋ ਸਕਦੇ ਹਨ: ਮਹੀਨਾ, ਅਤੇ ਉਹ ਸਭ ਤੋਂ ਵੱਡਾ ਪ੍ਰਭੂ ਜਿਸ ਅੱਗੇ ਸਭ ਨਿਊਂਦੇ ਹਨ।",
+    "en": "Jeth: the month from mid-May to mid-June, when the heat is fierce. The word also means the eldest, the greatest. The Santhya suggests that both senses may be meant here: the month, and the greatest One, before whom all bow.",
+    "facts": [
+     {
+      "fact": "Jeth runs from mid-May to mid-June, in the hot season",
+      "type": "history",
+      "source": "https://en.wikipedia.org/wiki/Punjabi_calendar (opened); Platts, जेठ (May-June)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "these are the hottest weeks of Punjab's year",
+      "type": "history",
+      "source": "https://www.globalsecurity.org/military/world/india/punjab-climate.htm (opened)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "jeth also means eldest, chief, greatest",
+      "type": "language",
+      "source": "Platts, जेठ and जेठा; Monier-Williams, ज्येष्ठ",
+      "check": "confirmed"
+     },
+     {
+      "fact": "'before whom all bow' makes it likely that jeth is used in two senses, the month and the greatest",
+      "type": "commentary",
+      "source": "Santhya, pothi 2, Ang 134 (the note on ਜਿਸੁ ਅਗੈ ਸਭਿ ਨਿਵੰਨਿ; the Darpan and the Faridkot Teeka do not mention it)",
+      "check": "corrected",
+      "was": "the Santhya's likelihood was given as certain"
+     }
+    ]
+   },
+   {
+    "key": "palla"
+   }
+  ]
+ },
+ "dropped": {
+  "126.2": [
+   {
+    "from": 0,
+    "why": "it only defends the grammar of the reading; the meaning itself already says 'this (soul) reflects on the cave (of the body)'",
+    "en": "Ihu (with -u, masculine) is the soul, not the cave (gufa is feminine): through the Guru's Shabad the soul reflects on the cave of the body.",
+    "pa": "ਇਹੁ (ਔਂਕੜ ਸਮੇਤ, ਪੁਲਿੰਗ) ਜੀਵ ਹੈ, ਗੁਫਾ (ਇਸਤਰੀ-ਲਿੰਗ) ਨਹੀਂ: ਗੁਰੂ ਦੇ ਸ਼ਬਦ ਰਾਹੀਂ ਜੀਵ ਸਰੀਰ-ਗੁਫਾ ਨੂੰ ਵਿਚਾਰਦਾ ਹੈ।"
+   }
+  ]
+ },
+ "meaning_fixes": [
+  {
+   "id": "128.2",
+   "lang": "en",
+   "line": 18,
+   "now": "The manmukh is ever a filthy crane, smeared with the filth of Haumai;",
+   "new": "The manmukh is ever a filthy heron, smeared with the filth of Haumai;",
+   "why": "ਬਗ, ਬਗੁਲਾ is the heron (ਬਗਲਾ), as the other meanings and the shared note say; the crane is ਕੂੰਜ",
+   "check": "confirmed"
+  },
+  {
+   "id": "685.3",
+   "lang": "en",
+   "line": 6,
+   "now": "What does the poor crane gain by bathing in a puddle?",
+   "new": "What does the poor heron gain by bathing in a puddle?",
+   "why": "ਬਗ, ਬਗੁਲਾ is the heron (ਬਗਲਾ), as the other meanings and the shared note say; the crane is ਕੂੰਜ",
+   "check": "confirmed"
+  },
+  {
+   "id": "686.2",
+   "lang": "en",
+   "line": 16,
+   "now": "What one works at by the mind's stubbornness is not counted in the least; like a crane he sits in meditation, but, O brother, he holds on to Maya.",
+   "new": "What one works at by the mind's stubbornness is not counted in the least; like a heron he sits in meditation, but, O brother, he holds on to Maya.",
+   "why": "ਬਗ, ਬਗੁਲਾ is the heron (ਬਗਲਾ), as the other meanings and the shared note say; the crane is ਕੂੰਜ",
+   "check": "confirmed"
+  },
+  {
+   "id": "956.7",
+   "lang": "en",
+   "line": 3,
+   "now": "The crane and the crow do not stay in the lake, however clever they may be;",
+   "new": "The heron and the crow do not stay in the lake, however clever they may be;",
+   "why": "ਬਗ, ਬਗੁਲਾ is the heron (ਬਗਲਾ), as the other meanings and the shared note say; the crane is ਕੂੰਜ",
+   "check": "confirmed"
+  },
+  {
+   "id": "792.4",
+   "lang": "en",
+   "line": 4,
+   "now": "The bumblebees (the black hair) have gone, and cranes (the white hair) have come and settled.",
+   "new": "The bumblebees (the black hair) have gone, and herons (the white hair) have come and settled.",
+   "why": "ਬਗ, ਬਗੁਲਾ is the heron (ਬਗਲਾ), as the other meanings and the shared note say; the crane is ਕੂੰਜ",
+   "check": "confirmed"
+  }
+ ],
+ "new_shared": {},
+ "checked": true,
+ "applied": true
+}

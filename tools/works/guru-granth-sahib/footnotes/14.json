@@ -1,0 +1,990 @@
+{
+ "notes": {
+  "318.1": [
+   {
+    "key": "vaar"
+   },
+   {
+    "pa": "ਰਾਇ ਕਮਾਲਦੀ ਅਤੇ ਮੋਜਦੀ: ਕਹਿੰਦੇ ਹਨ ਕਿ ਕਮਾਲੁੱਦੀਨ ਇੱਕ ਚੌਧਰੀ ਸੀ, ਜਿਸ ਨੇ ਆਪਣੇ ਭਰਾ ਨੂੰ ਜ਼ਹਿਰ ਦੇ ਕੇ ਮਾਰ ਦਿੱਤਾ। ਭਰਾ ਦੇ ਪੁੱਤਰ ਮੌਜੁੱਦੀਨ ਨੇ ਫ਼ੌਜ ਲਿਆ ਕੇ ਲੜਾਈ ਵਿੱਚ ਉਸ ਨੂੰ ਮਾਰਿਆ। ਢਾਡੀ ਇਸ ਦੀ ਵਾਰ ਗਾਉਂਦੇ ਸਨ; ਇਹ ਵਾਰ ਉਸੇ ਸੁਰ ਤੇ ਗਾਉਣੀ ਹੈ।",
+    "en": "Rai Kamaldi and Mojdi: by tradition Kamaluddin was a chief who poisoned his own brother. The brother's son, Maujuddin, came with an army and killed him in battle. Bards sang of it in a vaar, and this vaar is sung to the same tune.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Kamaluddin poisoned his brother Sarang; Sarang's son (Muazuddin, Maujuddin) came with an army and Kamaluddin was killed; dhadhis sang a vaar of it, and this vaar is sung to its tune",
+      "type": "tradition",
+      "source": "Darpan, Ang 318; Faridkot Teeka, Ang 318",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "319.13": [
+   {
+    "pa": "ਇਹ ਸਲੋਕ ਇੱਕ ਮੁਸਲਮਾਨ ਨੂੰ ਉਸ ਦੇ ਆਪਣੇ ਲਫ਼ਜ਼ਾਂ ਵਿੱਚ ਕਿਹਾ ਗਿਆ ਹੈ: ਦੋਜ਼ਕ ਨਰਕ ਹੈ, ਅਤੇ ਰਸੂਲ ਰੱਬ ਦਾ ਪੈਗ਼ੰਬਰ, ਜੋ ਇੱਥੇ ਗੁਰੂ ਦੀ ਥਾਂ ਆਇਆ ਹੈ।",
+    "en": "This salok speaks to a Muslim in his own words: Dozakh is hell, and the Rasul is God's Prophet, who here stands for the Guru.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the salok speaks to a Muslim, so Rasul (the Prophet) is used in place of Guru",
+      "type": "commentary",
+      "source": "Darpan, Ang 319 (ਨੋਟ at ਰਸੂਲਿ)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "321.11": [
+   {
+    "pa": "ਟੀਕਾਕਾਰ ਇੱਥੇ ਮੀਂਹ ਦਾ ਅਰਥ ਨਾਮ ਦਾ ਮੀਂਹ ਕਰਦੇ ਹਨ। ਦਰਪਣ ਅਨੁਸਾਰ ਧਰਤੀ ਬੰਦੇ ਦਾ ਹਿਰਦਾ ਹੈ, ਅਤੇ ਉਸ ਵਿੱਚ ਉੱਗਿਆ ਅੰਨ ਪ੍ਰਭੂ ਦੀ ਸਿਫ਼ਤ।",
+    "en": "The commentaries read the rain here as the rain of the Name. By the Darpan, the earth is the heart, and the grain that grows in it is the praise of God.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the rain is the rain of the Name",
+      "type": "commentary",
+      "source": "Darpan, Ang 321 (ਪਦਅਰਥ); Faridkot Teeka, Ang 321 (faridkot.txt line 41656)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the earth is the heart and the grain the praise of God",
+      "type": "commentary",
+      "source": "Darpan, Ang 321 (ਪਦਅਰਥ)",
+      "check": "corrected",
+      "was": "given as the reading of all the commentaries; in the Faridkot Teeka the earth is the intellect, and the grain the Name and good qualities"
+     }
+    ]
+   }
+  ],
+  "322.1": [
+   {
+    "pa": "ਪ੍ਰਯਾਗ (ਹੁਣ ਪ੍ਰਯਾਗਰਾਜ): ਜਿੱਥੇ ਗੰਗਾ ਅਤੇ ਜਮੁਨਾ ਮਿਲਦੀਆਂ ਹਨ। ਹਿੰਦੂ ਪਰੰਪਰਾ ਵਿੱਚ ਉੱਥੇ ਇਸ਼ਨਾਨ ਕਰਨ ਦਾ ਬਹੁਤ ਵੱਡਾ ਪੁੰਨ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ।",
+    "en": "Prayag (now Prayagraj): the place where the Ganga and the Jamuna meet. To bathe there is held in Hindu tradition to bring very great merit.",
+    "facts": [
+     {
+      "fact": "Prayag is where the Ganga and the Yamuna (and the unseen Saraswati) meet, and bathing there is held to bring great merit",
+      "type": "history",
+      "source": "https://prayagraj.nic.in/?p=2733",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Prayag is named here as a place of pilgrimage",
+      "type": "commentary",
+      "source": "Darpan, Ang 322",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "322.3": [
+   {
+    "pa": "ਇੱਲ: ਦਰਪਣ ਅਨੁਸਾਰ ਇਹ ਪ੍ਰਭੂ ਤੋਂ ਵਿੱਛੜਿਆ ਮਨ ਹੈ, ਜੋ ਹਰ ਪਾਸੇ ਭਟਕਦਾ ਹੈ ਪਰ ਜਾ ਕੇ ਵਿਕਾਰਾਂ ਉੱਤੇ ਹੀ ਬੈਠਦਾ ਹੈ, ਜਿਵੇਂ ਇੱਲ ਮੁਰਦਾਰ ਉੱਤੇ।",
+    "en": "The kite, by the Darpan, is the mind cut off from God: it roams everywhere and yet comes down only on vice, as the kite does on a dead body.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the kite is the mind parted from God, which falls on vices",
+      "type": "commentary",
+      "source": "Darpan, Ang 322",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "322.8": [
+   {
+    "key": "dakhna"
+   }
+  ],
+  "322.9": [
+   {
+    "pa": "ਖੂੰਡੀ: ਹਾਕੀ ਵਰਗੀ ਪੇਂਡੂ ਖੇਡ, ਜੋ ਮੁੜੀ ਹੋਈ ਸੋਟੀ ਅਤੇ ਲੀਰਾਂ ਦੀ ਖਿੱਦੋ ਨਾਲ ਖੇਡਦੇ ਹਨ। ਦਰਪਣ ਅਨੁਸਾਰ ਇਹ ਉਹਨਾਂ ਮਨਮੁਖਾਂ ਦੀ ਗੱਲ ਹੈ, ਜੋ ਗੁਰਮੁਖਾਂ ਦੀ ਨਿਰੀ ਰੀਸ ਕਰਦੇ ਹਨ।",
+    "en": "Khundi: a village game like hockey, played with a curved stick and a rag ball. By the Darpan, the salok is about the self-willed who only copy the Gurmukhs.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "khundi is a village game like hockey",
+      "type": "commentary",
+      "source": "Darpan, note on this salok in the essay at the end of the book (darpan.txt lines 170279-170282)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "it is played with a stick curved at one end and a ball of rags",
+      "type": "history",
+      "source": "https://en.wikipedia.org/wiki/Sports_in_Punjab,_India",
+      "check": "confirmed"
+     },
+     {
+      "fact": "so it is with the manmukhs who copy the gurmukhs",
+      "type": "commentary",
+      "source": "Darpan, Ang 322",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "323.5": [
+   {
+    "pa": "ਜਜਮਾਨ: ਉਹ ਬੰਦਾ ਜਿਸ ਦੇ ਘਰ ਬ੍ਰਾਹਮਣ ਪੂਜਾ-ਪਾਠ ਅਤੇ ਰਸਮਾਂ ਕਰਦਾ ਹੈ, ਅਤੇ ਜੋ ਉਸ ਨੂੰ ਦੱਛਣਾ (ਪੈਸੇ) ਦਿੰਦਾ ਹੈ।",
+    "en": "Jajman: the patron for whom a Brahmin performs the family's rites, and who pays him for them.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "jajman: one who has priests perform a sacrifice and pays for it; a client with a right to a Brahmin's services",
+      "type": "language",
+      "source": "~/.cache/scriptures-dict/platts.txt, jajmān",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the jajman is the giver of dakhna (the priest's fee)",
+      "type": "commentary",
+      "source": "Darpan, Ang 323",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "323.7": [
+   {
+    "key": "bhagat-kabir"
+   },
+   {
+    "key": "saringpani"
+   }
+  ],
+  "324.2": [
+   {
+    "pa": "ਇਹ ਉਸ ਸਮੇਂ ਦੇ ਸਾਧੂਆਂ ਦੇ ਢੰਗ ਹਨ: ਕਈ ਨੰਗੇ ਰਹਿੰਦੇ ਸਨ, ਕਈ ਹਰਨ ਦੀ ਖੱਲ ਪਹਿਨਦੇ ਸਨ, ਜੈਨੀ ਸਾਧੂ ਅਤੇ ਸੰਨਿਆਸੀ ਸਿਰ ਮੁਨਾਉਂਦੇ ਸਨ, ਅਤੇ ਕਈ ਸਾਰੀ ਉਮਰ ਜਤੀ ਰਹਿੰਦੇ (ਵਿਆਹ ਨਹੀਂ ਸਨ ਕਰਾਉਂਦੇ)।",
+    "en": "These were the ways of the holy men of the time: some went naked, some wore a deerskin, Jain monks and sannyasis shaved their heads, and others stayed celibate all their lives.",
+    "facts": [
+     {
+      "fact": "ਚਾਮ is the deerskin (mrigshala); ਬਿੰਦੁ ਰਾਖਿ is lifelong celibacy; going naked and shaving the head are ascetics' ways",
+      "type": "commentary",
+      "source": "Darpan, Ang 324; Faridkot Teeka, Ang 324",
+      "check": "confirmed"
+     },
+     {
+      "fact": "those with shaven heads are the sarevras (Jain monks) and sannyasis",
+      "type": "commentary",
+      "source": "Darpan, Ang 334 (ਪਦਅਰਥ of ਰੁੰਡਿਤ ਮੁੰਡਿਤ); darpan.txt line 18560 (the sarevras are the Jains' gurus)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "324.3": [
+   {
+    "key": "dharam-raj"
+   }
+  ],
+  "324.4": [
+   {
+    "pa": "ਚਤੁਰਭੁਜ (ਚਾਰ ਬਾਹਾਂ ਵਾਲਾ) ਵਿਸ਼ਨੂੰ ਦਾ ਨਾਂ ਹੈ, ਅਤੇ ਰਘੁਰਾਇ (ਰਘੂ ਦੀ ਕੁਲ ਦਾ ਰਾਜਾ) ਰਾਮ ਜੀ ਦਾ। ਕਬੀਰ ਜੀ ਦੋਵੇਂ ਨਾਂ ਇੱਕ ਪ੍ਰਭੂ ਲਈ ਵਰਤਦੇ ਹਨ।",
+    "en": "Chaturbhuj (four-armed) is a name of Vishnu, and Raghurai (king of the line of Raghu) a name of Ram. Kabir uses both for the one God.",
+    "facts": [
+     {
+      "fact": "chaturbhuja, four-armed: Vishnu or Krishna",
+      "type": "language",
+      "source": "sanskrit_dict.py look चतुर्भुज (Monier-Williams)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Raghu was an ancestor of Ram",
+      "type": "language",
+      "source": "sanskrit_dict.py look रघु (Monier-Williams)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "here both mean God",
+      "type": "commentary",
+      "source": "Darpan, Ang 324",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "324.5": [
+   {
+    "pa": "ਪੁਰਾਣੀਆਂ ਹਿੰਦੂ ਕਿਤਾਬਾਂ ਵਿੱਚ ਲਿਖਿਆ ਹੈ ਕਿ ਬ੍ਰਾਹਮਣ ਰੱਬ ਦੇ ਮੂੰਹ ਵਿੱਚੋਂ ਨਿਕਲਿਆ ਅਤੇ ਸ਼ੂਦਰ ਪੈਰਾਂ ਵਿੱਚੋਂ। ਕਬੀਰ ਜੀ ਪੁੱਛਦੇ ਹਨ ਕਿ ਫਿਰ ਬ੍ਰਾਹਮਣ ਬਾਕੀਆਂ ਵਾਂਗ ਹੀ ਕਿਉਂ ਜੰਮਦੇ ਹਨ।",
+    "en": "By the old Hindu books the Brahmin came out of God's mouth and the Shudra from his feet. Kabir asks why Brahmins are then born like everyone else.",
+    "facts": [
+     {
+      "fact": "the Brahmin came from the mouth of the cosmic Person and the Shudra from his feet",
+      "type": "scripture",
+      "source": "bhagavata-purana (tagare) 2.5.37, 11.5.2, 11.17.13",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Kabir asks: how are you Brahmins and we Shudras? why were you not born by another way?",
+      "type": "commentary",
+      "source": "Darpan, Ang 324",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "325.3": [
+   {
+    "key": "baikunth"
+   }
+  ],
+  "325.5": [
+   {
+    "pa": "ਦਰਪਣ ਅਨੁਸਾਰ ਟੁੱਟੀ ਲੱਜ ਸੱਚੀ ਸਮਝ ਦੀ ਘਾਟ ਹੈ। ਜਿਵੇਂ ਲੱਜ ਤੋਂ ਬਿਨਾਂ ਖੂਹੀ ਵਿੱਚੋਂ ਪਾਣੀ ਨਹੀਂ ਨਿਕਲਦਾ, ਤਿਵੇਂ ਸਰੀਰ ਦੇ ਸੁਆਦਾਂ ਵਿੱਚੋਂ ਸੁਖ ਨਹੀਂ ਮਿਲਦਾ।",
+    "en": "By the Darpan, the broken rope is the want of true understanding. As no water comes up from a well without a rope, so no happiness comes from the pleasures of the body.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the broken rope is the lack of knowledge; without a rope no water is drawn, and the effort to draw happiness through the senses is in vain",
+      "type": "commentary",
+      "source": "Darpan, Ang 325 (ਪਦਅਰਥ and ਨੋਟ)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "325.6": [
+   {
+    "key": "saakat"
+   }
+  ],
+  "326.1": [
+   {
+    "pa": "ਦਰਪਣ ਅਨੁਸਾਰ ਸਿਰਫ਼ ਅਖ਼ੀਰਲਾ ਬੰਦ (ਤੁਕ ੯ ਅਤੇ ੧੦) ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦਾ ਹੈ, ਜੋ ਉਹਨਾਂ ਨੇ ਇਹ ਦੱਸਣ ਲਈ ਜੋੜਿਆ ਕਿ ਇਹ ਸਮਝ ਕਿਵੇਂ ਆਉਂਦੀ ਹੈ। ਫ਼ਰੀਦਕੋਟ ਵਾਲਾ ਟੀਕਾ ਸਾਰਾ ਸ਼ਬਦ ਗੁਰੂ ਜੀ ਦਾ ਮੰਨਦਾ ਹੈ।",
+    "en": "By the Darpan, only the last stanza (lines 9 and 10) is Guru Arjan Dev Ji's: he added it to tell how this understanding comes. The Faridkot Teeka takes the whole hymn as the Guru's.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the last stanza is Guru Arjan Dev Ji's, written to tell how the understanding comes",
+      "type": "commentary",
+      "source": "Darpan, Ang 326 (ਨੋਟ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the whole hymn is the Guru's",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 326 (its note under the heading)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "pa": "ਦਰਪਣ ਅਨੁਸਾਰ ਖੋਤਾ ਅਤੇ ਮਸਤਿਆ ਸੰਢਾ ਮੂਰਖ, ਅੜੀਅਲ ਮਨ ਹੈ, ਜੋ ਵਿਕਾਰਾਂ ਨੂੰ ਚਰਦਾ ਹੈ। ਭੇਡ ਅਕਲ ਹੈ ਅਤੇ ਲੇਲਾ ਮਨ: ਅਕਲ ਮਨ ਦੇ ਪਿੱਛੇ ਲੱਗੀ ਫਿਰਦੀ ਹੈ, ਜਦ ਕਿ ਮਨ ਨੂੰ ਅਕਲ ਦੇ ਪਿੱਛੇ ਚੱਲਣਾ ਚਾਹੀਦਾ ਸੀ।",
+    "en": "By the Darpan, the donkey and the maddened buffalo are the foolish, headstrong mind feeding on vices. The ewe is the intellect and the lamb the mind: the intellect runs after the mind, when the mind should follow it.",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "donkey: the foolish mind; green shoots: vices; buffalo: the headstrong mind; lamb: the mind; ewe: the intellect, which follows the mind",
+      "type": "commentary",
+      "source": "Darpan, Ang 326",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "326.2": [
+   {
+    "key": "kashi-maghar",
+    "from": [
+     0
+    ]
+   },
+   {
+    "pa": "ਕਹਿੰਦੇ ਹਨ ਕਿ ਇਸ ਵਹਿਮ ਨੂੰ ਤੋੜਨ ਲਈ ਕਬੀਰ ਜੀ ਬੁਢਾਪੇ ਵਿੱਚ ਕਾਸ਼ੀ ਛੱਡ ਕੇ ਮਗਹਰ ਜਾ ਵੱਸੇ ਅਤੇ ਉੱਥੇ ਹੀ ਚਲਾਣਾ ਕੀਤਾ।",
+    "en": "By tradition Kabir left Kashi in old age, settled in Maghar and died there, to show that this belief was empty.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Kabir left Banaras late in life and settled at Magahar, to remove the belief",
+      "type": "commentary",
+      "source": "Darpan, Ang 326 (ਨੋਟ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "he died at Magahar, to dispel the belief about dying there",
+      "type": "tradition",
+      "source": "https://sknagar.nic.in/?p=20800",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "326.4": [
+   {
+    "key": "three-fevers"
+   },
+   {
+    "key": "dying-while-living"
+   }
+  ],
+  "327.1": [
+   {
+    "key": "sukhmana",
+    "from": [
+     0
+    ]
+   },
+   {
+    "pa": "ਜੋਗੀ ਇੜਾ ਅਤੇ ਪਿੰਗਲਾ ਨੂੰ ਗੰਗਾ ਅਤੇ ਜਮੁਨਾ ਵੀ ਕਹਿੰਦੇ ਹਨ। ਦਰਪਣ ਅਨੁਸਾਰ ਕਬੀਰ ਜੀ ਇੱਥੇ ਜੋਗੀਆਂ ਵਾਲਾ ਅਭਿਆਸ ਨਹੀਂ ਸਿਖਾਉਂਦੇ: ਸਾਹ ਸਾਹ ਨਾਲ ਨਾਮ ਜਪਣਾ ਹੀ ਸੁਖਮਨਾ ਦਾ ਅਭਿਆਸ ਹੈ, ਅਤੇ ਆਪਣੇ ਅੰਦਰ ਪ੍ਰਭੂ ਨਾਲ ਜੁੜਨਾ ਹੀ ਸੰਗਮ ਦਾ ਇਸ਼ਨਾਨ।",
+    "en": "Yogis also call Ida and Pingala the Ganga and the Jamuna. By the Darpan, Kabir is not teaching the yogis' practice here: to repeat the Name with every breath is the practice of Sukhmana, and to be joined to God within is the bathing at the confluence.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "in yoga Ida is called the Ganga and Pingala the Yamuna, and their meeting a triveni",
+      "type": "tradition",
+      "source": "https://chestofbooks.com/new-age/spirituality/tantra/Mahanirvana-Tantra/Nadi.html",
+      "check": "confirmed"
+     },
+     {
+      "fact": "in place of the yogis' practice Kabir teaches the Name with every breath; this is the practice of Sukhmana",
+      "type": "commentary",
+      "source": "Darpan, Ang 327 (ਪਦਅਰਥ and ਅਰਥ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the Ganga and Jamuna of this hymn do not point to Ida and Pingala; the true bathing at the confluence is to be joined to God within",
+      "type": "commentary",
+      "source": "Darpan, Ang 1372, on salok 152 of Kabir (darpan.txt lines 178046-178071)",
+      "check": "corrected",
+      "was": "the footnote read as if Kabir meant the two channels; the Darpan says he does not"
+     }
+    ]
+   }
+  ],
+  "327.2": [
+   {
+    "key": "brahma"
+   }
+  ],
+  "328.2": [
+   {
+    "key": "sati"
+   }
+  ],
+  "328.6": [
+   {
+    "pa": "ਦਰਪਣ ਅਨੁਸਾਰ ਜੋਗੀ ਸ਼ਰਾਬ ਪੀ ਕੇ ਸਮਾਧੀ ਲਾਉਂਦੇ ਸਨ। ਕਬੀਰ ਜੀ ਇਹ ਨਹੀਂ ਮੰਨਦੇ: ਉਹ ਸ਼ਰਾਬ ਕੱਢਣ ਦੀਆਂ ਹੀ ਗੱਲਾਂ (ਭੱਠੀ, ਬਾਲਣ, ਸ਼ਰਾਬ ਵਰਤਾਉਣ ਵਾਲੀ) ਨਾਲ ਨਾਮ ਦੇ ਰਸ ਦੀ ਗੱਲ ਕਰਦੇ ਹਨ।",
+    "en": "By the Darpan, yogis used to drink liquor before sitting in trance. Kabir rejects this: he takes the things of distilling (the still, the firewood, the woman who pours) to speak of the nectar of the Name.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "yogis drank liquor to sit in samadhi, and Kabir rejects it for remembrance of the Name",
+      "type": "commentary",
+      "source": "Darpan, Ang 328 (ਨੋਟ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "gagan is the still, love of the body the firewood, sahaj the kalalan who pours",
+      "type": "commentary",
+      "source": "Darpan, Ang 328",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "329.2": [
+   {
+    "pa": "ਸਿਮ੍ਰਿਤੀਆਂ: ਵੇਦਾਂ ਦੇ ਆਧਾਰ ਤੇ ਬਣੀਆਂ ਹਿੰਦੂ ਨਿਯਮਾਂ ਦੀਆਂ ਕਿਤਾਬਾਂ (ਮਨੂ ਸਿਮ੍ਰਿਤੀ ਆਦਿ)। ਦਰਪਣ ਅਨੁਸਾਰ ਸੰਗਲ ਇਹਨਾਂ ਦੇ ਜਾਤ-ਪਾਤ ਦੇ ਨਿਯਮ ਹਨ, ਅਤੇ ਰੱਸੀ ਇਹਨਾਂ ਦੀਆਂ ਰਸਮਾਂ।",
+    "en": "The Smritis: the Hindu law-books (Manu's and others), based on the Vedas. By the Darpan, the chain is their rules of caste and the rope their rituals.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "smriti: the codes of law of Manu and others",
+      "type": "language",
+      "source": "sanskrit_dict.py look स्मृति (Monier-Williams)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "made on the basis of the Vedas; the chain is varna-ashram and the rope is ritual",
+      "type": "commentary",
+      "source": "Darpan, Ang 329",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "329.3": [
+   {
+    "key": "kateb"
+   }
+  ],
+  "329.4": [
+   {
+    "pa": "ਪੰਜ ਅੰਮ੍ਰਿਤ: ਦੁੱਧ, ਦਹੀਂ, ਘਿਉ, ਖੰਡ ਅਤੇ ਸ਼ਹਿਦ, ਜੋ ਸਭ ਤੋਂ ਵਧੀਆ ਖਾਣੇ ਮੰਨੇ ਜਾਂਦੇ ਹਨ।",
+    "en": "The five ambrosial foods: milk, curd, ghee, sugar and honey, held to be the finest of foods.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the five amrits are milk, curd, ghee, sugar and honey, the finest foods",
+      "type": "commentary",
+      "source": "Darpan, Ang 329 (ਪਦਅਰਥ)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "pa": "ਹਿੰਦੂ ਰੀਤ ਵਿੱਚ ਸਸਕਾਰ ਵੇਲੇ ਪੁੱਤਰ ਜਾਂ ਕੋਈ ਨੇੜੇ ਦਾ ਰਿਸ਼ਤੇਦਾਰ ਪਹਿਲਾਂ ਮਰੇ ਹੋਏ ਦੇ ਮੂੰਹ ਨੂੰ ਅੱਗ ਲਾਉਂਦਾ ਹੈ ਅਤੇ ਫਿਰ ਚਿਖਾ ਬਾਲਦਾ ਹੈ।",
+    "en": "At a Hindu cremation the son, or another near relative, first touches fire to the mouth of the dead and then lights the pyre.",
+    "facts": [
+     {
+      "fact": "the eldest son, or another relative, puts a burning stick to the mouth of the dead and then lights the pyre",
+      "type": "history",
+      "source": "https://factsanddetails.com/world/cat55/sub388/entry-7633.html",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the relatives put the burning brand to the mouth while all look on",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 329 (faridkot.txt line 42808)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "329.5": [
+   {
+    "key": "saringpani"
+   }
+  ],
+  "330.2": [
+   {
+    "key": "sanak"
+   },
+   {
+    "key": "sheshnag"
+   },
+   {
+    "key": "bhagat-jaidev"
+   },
+   {
+    "key": "bhagat-namdev"
+   }
+  ],
+  "331.1": [
+   {
+    "key": "thagauri",
+    "from": [
+     0
+    ]
+   },
+   {
+    "pa": "ਇੱਥੇ ਇਹ ਬੂਟੀ ਦੁਨੀਆ ਦਾ ਮੋਹ ਹੈ, ਜਿਸ ਵਿੱਚ ਫਸ ਕੇ ਲੋਕ ਪ੍ਰਭੂ ਨੂੰ ਭੁੱਲ ਜਾਂਦੇ ਹਨ।",
+    "en": "Here the drug is worldly attachment, caught in which people forget God.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the thug's herb is attachment, given by the Lord; by it people forget him",
+      "type": "commentary",
+      "source": "Darpan, Ang 331",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "331.2": [
+   {
+    "key": "five-vices"
+   }
+  ],
+  "331.3": [
+   {
+    "key": "sutak"
+   }
+  ],
+  "331.4": [
+   {
+    "key": "brahma"
+   }
+  ],
+  "332.1": [
+   {
+    "pa": "ਪੁਰਾਣਾਂ ਦੀ ਕਥਾ ਵਿੱਚ ਰਾਜਾ ਭਗੀਰਥ ਲੰਮਾ ਤਪ ਕਰ ਕੇ ਗੰਗਾ ਨੂੰ ਸੁਰਗ ਤੋਂ ਧਰਤੀ ਉੱਤੇ ਲਿਆਇਆ ਸੀ।",
+    "en": "In the Puranas' story King Bhagirath brought the Ganga down from heaven to the earth, after long austerities.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Bhagirath did severe austerities and brought the Ganga down to the earth",
+      "type": "scripture",
+      "source": "bhagavata-purana (tagare) 9.9.2-9.9.10; valmiki-ramayana bala.42.12, bala.43.15",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "332.2": [
+   {
+    "key": "shradh",
+    "from": [
+     0
+    ]
+   },
+   {
+    "pa": "ਮੰਨਿਆ ਜਾਂਦਾ ਸੀ ਕਿ ਸਰਾਧ ਦੀ ਰੋਟੀ ਮਰੇ ਹੋਏ ਵੱਡਿਆਂ ਨੂੰ ਪਹੁੰਚ ਜਾਂਦੀ ਹੈ। ਬ੍ਰਾਹਮਣਾਂ ਤੋਂ ਬਾਅਦ ਇਹ ਕਾਂਵਾਂ ਅਤੇ ਕੁੱਤਿਆਂ ਨੂੰ ਵੀ ਪਾਈ ਜਾਂਦੀ ਹੈ।",
+    "en": "It was believed that the food of a shradh reaches the family's dead. After the Brahmins, crows and dogs are fed from it too.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the belief is that the food given reaches the forebears; after the Brahmins, crows and dogs are fed from it too",
+      "type": "commentary",
+      "source": "Darpan, Ang 332 (ਪਦਅਰਥ of ਸਿਰਾਧ)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "332.3": [
+   {
+    "key": "dying-while-living"
+   }
+  ],
+  "333.1": [
+   {
+    "key": "six-chakras",
+    "from": [
+     0
+    ]
+   },
+   {
+    "pa": "ਪਲੀਤਾ: ਉਹ ਬੱਤੀ ਜਿਸ ਨੂੰ ਅੱਗ ਲਾ ਕੇ ਬੰਦੂਕ ਚਲਾਉਂਦੇ ਸਨ। ਦਰਪਣ ਅਨੁਸਾਰ ਇੱਥੇ ਇਹ ਪ੍ਰਭੂ ਦੇ ਪਿਆਰ ਦਾ ਪਲੀਤਾ ਹੈ।",
+    "en": "The fuse (palita): the wick that fires a gun. By the Darpan it is here the fuse of love for God.",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "palita: the match or priming of a gun",
+      "type": "language",
+      "source": "~/.cache/scriptures-dict/platts.txt, palītā",
+      "check": "confirmed"
+     },
+     {
+      "fact": "it is the fuse of love",
+      "type": "commentary",
+      "source": "Darpan, Ang 333",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "333.3": [
+   {
+    "pa": "ਦਰਪਣ ਅਨੁਸਾਰ ਔਖੀ ਚੜ੍ਹਾਈ ਪ੍ਰਭੂ ਦਾ ਸਿਮਰਨ ਹੈ। ਜੋ ਬਲਦ ਉਸ ਉੱਤੇ ਥੱਕ ਜਾਂਦਾ ਹੈ ਉਹ ਪਾਪ ਹੈ, ਅਤੇ ਜੋ ਭਾਰ ਉਹ ਸੁੱਟਦਾ ਹੈ ਉਹ ਲਾਲਚ।",
+    "en": "By the Darpan, the steep pass is the remembrance of God. The ox that tires on it is sin, and the load it throws off is craving.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the steep climb is remembrance of God; the tired ox is sin and the load craving",
+      "type": "commentary",
+      "source": "Darpan, Ang 333 (ਅਰਥ)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "333.4": [
+   {
+    "key": "peke-sahure"
+   },
+   {
+    "key": "muklava"
+   },
+   {
+    "pa": "ਦਰਪਣ ਅਨੁਸਾਰ ਖੂਹੀ ਇਹ ਸੋਹਣੀ ਦੁਨੀਆ ਹੈ, ਅਤੇ ਪਾਣੀ ਭਰਨ ਵਾਲੀ ਉਹ ਜੋ ਇਸ ਦੇ ਸੁਖ ਭੋਗਣ ਵਿੱਚ ਲੱਗੀ ਹੈ। ਲੱਜ ਉਸ ਦੀ ਉਮਰ ਹੈ ਅਤੇ ਘੜਾ ਉਸ ਦਾ ਸਰੀਰ।",
+    "en": "By the Darpan, the little well is this beautiful world, and the water-carrier one who is busy with its pleasures. The rope is her life and the pitcher her body.",
+    "facts": [
+     {
+      "fact": "the well is the beautiful world, the rope is life, the pitcher the body, the water-woman one given to pleasures",
+      "type": "commentary",
+      "source": "Darpan, Ang 333",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "334.1": [
+   {
+    "pa": "ਸਰੇਵੜੇ: ਜੈਨੀ ਸਾਧੂ। ਇੱਕੋ ਬੋਲ ਵਾਲੇ ਉਹ ਅਵਧੂਤ ਸਾਧੂ ਹਨ, ਜੋ 'ਅਲੱਖ, ਅਲੱਖ' ਕਹਿੰਦੇ ਹਨ; ਅਲੱਖ ਮਤਲਬ ਜੋ ਦਿਸਦਾ ਨਹੀਂ, ਯਾਨੀ ਰੱਬ।",
+    "en": "The shaven ascetics are Jain monks. Those of the one word are the avadhut ascetics, who call 'Alakh, Alakh': the Unseen, that is, God.",
+    "facts": [
+     {
+      "fact": "ਰੁੰਡਿਤ ਮੁੰਡਿਤ are the sarevras and sannyasis; ਏਕ ਸਬਦੀ the avadhuts who say Alakh, Alakh",
+      "type": "commentary",
+      "source": "Darpan, Ang 334 (ਪਦਅਰਥ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the sarevras are the Jains' monks",
+      "type": "commentary",
+      "source": "darpan.txt line 18560 (ਨੋਟ on ਸਰੇਵੜੇ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "alakshya: invisible",
+      "type": "language",
+      "source": "sanskrit_dict.py look अलक्ष्य (Monier-Williams)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "334.2": [
+   {
+    "key": "sukhmana"
+   }
+  ],
+  "334.3": [
+   {
+    "pa": "ਸਿੰਙੀ: ਉਹ ਸਿੰਗ ਜੋ ਜੋਗੀ ਵਜਾਉਂਦੇ ਹਨ। ਕਿੰਗੁਰੀ: ਉਹਨਾਂ ਦਾ ਤਾਰ ਵਾਲਾ ਸਾਜ਼, ਜਿਸ ਦੀ ਡੰਡੀ ਦੇ ਦੋਹਾਂ ਸਿਰਿਆਂ ਤੇ ਤੂੰਬੇ ਬੱਧੇ ਹੁੰਦੇ ਹਨ।",
+    "en": "Singi: the horn that yogis blow. Kingri: their stringed instrument, with a gourd tied at each end of its stem.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the singi is a horn that yogis blow",
+      "type": "commentary",
+      "source": "Darpan, Ang 334 (ਪਦਅਰਥ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the kingri is a veena; two gourds are tied at the two ends of the stem",
+      "type": "commentary",
+      "source": "Darpan, Ang 334 (ਪਦਅਰਥ of ਤੂੰਬਾ, ਸਾਰਦ; ਅਰਥ)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "335.1": [
+   {
+    "pa": "ਇੱਥੇ ਸਰੀਰ ਖੱਡੀ ਉੱਤੇ ਚੜ੍ਹਿਆ ਕੱਪੜਾ ਹੈ; ਕਬੀਰ ਜੀ ਆਪ ਜੁਲਾਹੇ ਸਨ। ਦਰਪਣ ਅਨੁਸਾਰ ਨੌਂ ਗਜ਼ ਸਰੀਰ ਦੇ ਨੌਂ ਛੇਕ ਹਨ, ਦਸ ਗਜ਼ ਦਸ ਇੰਦਰੇ (ਅੱਖਾਂ, ਕੰਨ, ਹੱਥ, ਪੈਰ ਆਦਿ), ਅਤੇ ਇੱਕੀ ਗਜ਼ ਤੱਤ, ਪ੍ਰਾਣ (ਸਾਹ) ਅਤੇ ਮਨ; ਧਾਗੇ ਨਾੜੀਆਂ ਹਨ ਅਤੇ ਨੌਂ ਟੋਟੇ ਜੋੜ।",
+    "en": "Here the body is cloth on a loom; Kabir himself was a weaver. By the Darpan the nine yards are its nine openings, the ten its ten organs (eyes, ears, hands, feet and so on), and the twenty-one the elements, the breaths and the mind; the threads are its veins and the nine pieces its joints.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "nine openings, ten indriyas, twenty-one (five subtle and five gross elements, ten breaths, the mind), sixty and seventy-two veins, nine joints",
+      "type": "commentary",
+      "source": "Darpan, Ang 335; Faridkot Teeka, Ang 335",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Kabir was a weaver by caste",
+      "type": "scripture",
+      "source": "Guru Granth Sahib 328.5",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the ten organs: five of sense and five of action (hand, foot and others)",
+      "type": "language",
+      "source": "sanskrit_dict.py look कर्मेन्द्रिय (Monier-Williams)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "pa": "ਪਾਣ: ਧਾਗੇ ਪੱਕੇ ਕਰਨ ਲਈ ਲਾਈ ਜਾਂਦੀ ਲੇਵੀ; ਇੱਥੇ ਰੋਜ਼ ਦੀ ਰੋਟੀ। ਕੂੰਡੇ: ਨਲੀਆਂ ਭਿਉਂ ਕੇ ਰੱਖਣ ਵਾਲੇ ਭਾਂਡੇ; ਇੱਥੇ ਦੁਨੀਆ ਦੀਆਂ ਚੀਜ਼ਾਂ। ਖ਼ਾਲੀ ਨਲੀ ਮੁੱਕੇ ਹੋਏ ਸਾਹ ਹਨ (ਦਰਪਣ)।",
+    "en": "Sizing is the paste that strengthens the threads: here, the day's food. The troughs hold the bobbins wet: here, the world's goods. The empty bobbin is the breath run out (the Darpan).",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "sizing: food; troughs: the things of the world; the empty bobbin: the breaths ended",
+      "type": "commentary",
+      "source": "Darpan, Ang 335 (ਪਦਅਰਥ and ਅਰਥ)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "335.2": [
+   {
+    "pa": "ਮੰਨਿਆ ਜਾਂਦਾ ਸੀ ਕਿ ਕਾਸ਼ੀ (ਬਨਾਰਸ) ਵਿੱਚ ਮਰਨ ਵਾਲੇ ਨੂੰ ਸ਼ਿਵ ਜੀ ਆਪ ਰਾਮ ਨਾਮ ਦਾ ਮੰਤਰ ਦਿੰਦੇ ਹਨ, ਅਤੇ ਉਹ ਮੁਕਤ ਹੋ ਜਾਂਦਾ ਹੈ।",
+    "en": "It was believed that Shiva himself gives a person dying in Kashi (Banaras) the saving mantra, the Name of Ram, and that the person is then liberated.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "in Kashi Shiva teaches the great mantra, Ram's name, as the means of liberation, and frees by it those who die there",
+      "type": "scripture",
+      "source": "manas bal.19.cau2, bal.119.cau1",
+      "check": "confirmed"
+     },
+     {
+      "fact": "at death in Kashi one is given the tarak mantra, the Name of Ram, and is freed",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 335 (faridkot.txt lines 43770-43775); Darpan, Ang 335",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "335.3": [
+   {
+    "key": "cowrie"
+   }
+  ],
+  "335.4": [
+   {
+    "key": "monkey-trap",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "nalini",
+    "from": [
+     1
+    ]
+   }
+  ],
+  "336.1": [
+   {
+    "key": "sanak"
+   }
+  ],
+  "336.2": [
+   {
+    "key": "monkey-trap"
+   }
+  ],
+  "337.1": [
+   {
+    "key": "dhru",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "prahlad"
+   },
+   {
+    "key": "saringpani"
+   }
+  ],
+  "337.2": [
+   {
+    "key": "womb-prayer",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "eighty-four-lakh"
+   },
+   {
+    "key": "saringpani"
+   }
+  ],
+  "337.5": [
+   {
+    "pa": "ਪਰਦੇਸ ਗਏ ਪਤੀ ਨੂੰ ਉਡੀਕਦੀ ਔਰਤ ਬਨੇਰੇ ਤੇ ਬੈਠੇ ਕਾਂ ਨੂੰ ਉੱਡਣ ਲਈ ਕਹਿੰਦੀ ਹੈ। ਜੇ ਕਾਂ ਉੱਡ ਜਾਵੇ, ਤਾਂ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਉਹ ਆ ਰਿਹਾ ਹੈ।",
+    "en": "A woman waiting for her husband to come home from far away tells the crow on the roof to fly. If it flies off, that is taken as a sign that he is coming.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the crow on the roof-edge is told to fly; if it flies, the beloved is held to be coming",
+      "type": "commentary",
+      "source": "Darpan, Ang 337 (ਨੋਟ)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "338.1": [
+   {
+    "pa": "ਪੁਰਾਣਾਂ ਦੀ ਕਥਾ ਵਿੱਚ ਗੋਕਲ ਦੀਆਂ ਗੁਆਲਣਾਂ ਕ੍ਰਿਸ਼ਨ ਜੀ ਦੇ ਪਿਆਰ ਵਿੱਚ ਮੋਹੀਆਂ ਗਈਆਂ ਸਨ। ਕਬੀਰ ਜੀ ਉਹਨਾਂ ਦੇ ਪਿਆਰ ਰਾਹੀਂ ਪ੍ਰਭੂ ਲਈ ਆਪਣਾ ਪਿਆਰ ਦੱਸਦੇ ਹਨ।",
+    "en": "In the Puranas' story the milkmaids of Gokul were lost in love for Krishna. Kabir speaks of his own love for God through theirs.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the milkmaids were enchanted by Krishna in Vrindavana",
+      "type": "scripture",
+      "source": "bhagavata-purana (tagare) 10.21.5-10.21.11; Darpan, Ang 338",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Kabir uses the longing of the milkmaids of Gokul for his own love of God",
+      "type": "commentary",
+      "source": "Darpan, Ang 338",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ]
+ },
+ "dropped": {
+  "319.11": [
+   {
+    "from": 0,
+    "why": "a point of grammar; the meaning already says it is Nanak, the Guru, who gives the Name",
+    "en": "Nanaku, with the aunkar, is the subject here: it is Nanak, the Guru, who gives the Name; it is not an address (O Nanak).",
+    "pa": "ਨਾਨਕੁ (ਔਂਕੜ ਸਮੇਤ) ਇੱਥੇ ਕਰਤਾ ਹੈ: ਨਾਮ ਦੇਣ ਵਾਲਾ ਨਾਨਕ, ਗੁਰੂ, ਹੈ; ਇਹ ਸੰਬੋਧਨ (ਹੇ ਨਾਨਕ) ਨਹੀਂ।"
+   }
+  ],
+  "321.1": [
+   {
+    "from": 0,
+    "why": "the meaning already says evil deeds",
+    "en": "Bhaleria here means bad, evil, not good.",
+    "pa": "ਭਲੇਰਿਆ ਦਾ ਅਰਥ ਇੱਥੇ ਭੈੜੇ, ਮੰਦੇ ਹੈ, ਭਲੇ ਨਹੀਂ।"
+   }
+  ],
+  "330.4": [
+   {
+    "from": 0,
+    "why": "the heading's own meaning already says Gauri and Sorath too",
+    "en": "This hymn is to be sung both in Raag Gauri and in Raag Sorath.",
+    "pa": "ਇਹ ਸ਼ਬਦ ਰਾਗ ਗਉੜੀ ਵਿੱਚ ਵੀ ਗਾਉਣਾ ਹੈ ਅਤੇ ਰਾਗ ਸੋਰਠਿ ਵਿੱਚ ਵੀ।"
+   }
+  ],
+  "332.2": [
+   {
+    "from": 1,
+    "why": "the meaning already says the Lord who has no lineage (Akul)",
+    "en": "Akul: without kul (lineage); the Lord, who has no forebears.",
+    "pa": "ਅਕੁਲ: ਜਿਸ ਦੀ ਕੋਈ ਕੁਲ (ਵੰਸ਼) ਨਹੀਂ; ਉਹ ਪ੍ਰਭੂ ਜਿਸ ਦੇ ਕੋਈ ਪਿੱਤਰ ਨਹੀਂ।"
+   }
+  ],
+  "336.2": [
+   {
+    "from": 0,
+    "why": "the meaning already says the body is a house of straw and passing life a fire",
+    "en": "Tin ko mandar: tin is straw or grass; the body is a house of straw, set alight by the fire of passing life.",
+    "pa": "ਤਿਨ ਕੋ ਮੰਦਰੁ: ਤਿਨ (ਤ੍ਰਿਣ) ਘਾਹ-ਕੱਖ ਹੈ; ਸਰੀਰ ਕੱਖਾਂ ਦਾ ਘਰ ਹੈ, ਜਿਸ ਨੂੰ ਬੀਤਦੀ ਉਮਰ ਦੀ ਅੱਗ ਲੱਗੀ ਹੋਈ ਹੈ।"
+   }
+  ],
+  "322.5": [
+   {
+    "from": 0,
+    "why": "a general term (a verse of two lines); the salok itself shows it",
+    "en": "Doha: a couplet, a metre of two lines.",
+    "pa": "ਦੋਹਾ: ਦੋ ਤੁਕਾਂ ਦਾ ਇੱਕ ਛੰਦ।"
+   }
+  ],
+  "326.4": [
+   {
+    "from": 0,
+    "why": "a point of form (three stanzas of four lines), which the hymn itself shows",
+    "en": "Tipade Chartuke: hymns of three stanzas, each of four lines.",
+    "pa": "ਤਿਪਦੇ ਚਾਰਤੁਕੇ: ਤਿੰਨ ਬੰਦਾਂ ਵਾਲੇ ਸ਼ਬਦ, ਹਰ ਬੰਦ ਚਾਰ ਤੁਕਾਂ ਦਾ।"
+   }
+  ],
+  "329.5": [
+   {
+    "from": 0,
+    "why": "the meaning already says: like an actor in his play",
+    "en": "Nat: the player who takes on every part of his show himself.",
+    "pa": "ਨਟ: ਖੇਡ ਵਿਖਾਉਣ ਵਾਲਾ, ਜੋ ਕਈ ਸਾਂਗ ਆਪ ਹੀ ਧਾਰਦਾ ਹੈ।"
+   }
+  ],
+  "330.1": [
+   {
+    "from": 0,
+    "why": "a count of hymns; the heading's own meaning gives it",
+    "en": "Pade: hymns; thirty-five is the count of Kabir's hymns in Gauri Guareri up to here.",
+    "pa": "ਪਦੇ: ਸ਼ਬਦ; ਪੈਂਤੀ ਗਉੜੀ ਗੁਆਰੇਰੀ ਵਿੱਚ ਕਬੀਰ ਜੀ ਦੇ ਹੁਣ ਤਕ ਦੇ ਸ਼ਬਦਾਂ ਦੀ ਗਿਣਤੀ ਹੈ।"
+   }
+  ],
+  "319.9": [
+   {
+    "from": 0,
+    "why": "the meaning already says it: the pods, parted from the plant, burst into a thousand tufts",
+    "en": "The pods of the ak split open when they dry, and scatter in a thousand silky tufts.",
+    "pa": "ਅੱਕ ਦੀਆਂ ਕੱਕੜੀਆਂ ਸੁੱਕ ਕੇ ਪਾਟ ਜਾਂਦੀਆਂ ਹਨ, ਅਤੇ ਉਹਨਾਂ ਵਿੱਚੋਂ ਰੂੰ ਵਰਗੇ ਹਜ਼ਾਰਾਂ ਤੂੰਬੇ ਉੱਡ ਕੇ ਖਿੰਡ ਜਾਂਦੇ ਹਨ।"
+   }
+  ]
+ },
+ "meaning_fixes": [
+  {
+   "id": "326.2",
+   "lang": "en",
+   "line": 6,
+   "now": "(and) at the hour of death he got up and came to Magahar.",
+   "new": "(and) at the hour of death he got up and came to Maghar.",
+   "why": "one spelling for one place: Maghar, as the town is written in English and as the other meanings have it",
+   "check": "confirmed"
+  },
+  {
+   "id": "326.2",
+   "lang": "en",
+   "line": 8,
+   "now": "(yet) when death came, (he became) a dweller of Magahar.",
+   "new": "(yet) when death came, (he became) a dweller of Maghar.",
+   "why": "one spelling for one place: Maghar, as the town is written in English and as the other meanings have it",
+   "check": "confirmed"
+  },
+  {
+   "id": "326.2",
+   "lang": "en",
+   "line": 9,
+   "now": "(But I) have held Kashi and Magahar to be alike;",
+   "new": "(But I) have held Kashi and Maghar to be alike;",
+   "why": "one spelling for one place: Maghar, as the town is written in English and as the other meanings have it",
+   "check": "confirmed"
+  },
+  {
+   "id": "484.5",
+   "lang": "en",
+   "line": 8,
+   "now": "if the Lord's saint dies in Haramb (the barren land of Magahar), he carries all the people across.",
+   "new": "if the Lord's saint dies in Haramb (the barren land of Maghar), he carries all the people across.",
+   "why": "one spelling for one place: Maghar, as the town is written in English and as the other meanings have it",
+   "check": "confirmed"
+  },
+  {
+   "id": "692.2",
+   "lang": "en",
+   "line": 5,
+   "now": "what is Kashi, and what the barren Magahar, if Ram is in the heart?",
+   "new": "what is Kashi, and what the barren Maghar, if Ram is in the heart?",
+   "why": "one spelling for one place: Maghar, as the town is written in English and as the other meanings have it",
+   "check": "confirmed"
+  }
+ ],
+ "new_shared": {},
+ "checked": true,
+ "applied": true
+}

@@ -1,0 +1,1182 @@
+{
+ "notes": {
+  "1373.13": [
+   {
+    "pa": "ਦਰਪਣ ਅਨੁਸਾਰ ਲੱਕੜ ਦੀ ਕੋਠੜੀ ਇਹ ਦੁਨੀਆ ਹੈ, ਅਤੇ ਅੱਗ ਚੀਜ਼ਾਂ ਨੂੰ ਆਪਣੀਆਂ ਬਣਾਉਣ ਦੀ ਭੁੱਖ। ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਕੋਠੜੀ ਸਰੀਰ ਹੈ ਅਤੇ ਅੱਗ ਮੌਤ।",
+    "en": "By the Darpan, the wooden house is this world and the fire is the hunger to make things one's own. By the Faridkot Teeka, the house is the body and the fire is death.",
+    "facts": [
+     {
+      "fact": "the house is the world and the fire the burning that comes of claiming things as one's own",
+      "type": "commentary",
+      "source": "Darpan, Ang 1373 (salok 172)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the house is the body and the fire is death",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 1373 (salok 172)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1374.10": [
+   {
+    "pa": "ਇੱਥੇ ਗੱਲ ਜਾਨਵਰ ਮਾਰਨ ਦੀ ਹੈ। ਇਸਲਾਮੀ ਕਾਨੂੰਨ ਵਿੱਚ ਅੱਲਾਹ ਦਾ ਨਾਂ ਲੈ ਕੇ ਜ਼ਬਾਹ ਕੀਤੇ ਜਾਨਵਰ ਦਾ ਮਾਸ ਹਲਾਲ (ਜਾਇਜ਼) ਹੈ।",
+    "en": "This is about killing animals. In Islamic law the meat of an animal slaughtered in Allah's name is halal, that is, lawful.",
+    "facts": [
+     {
+      "fact": "the salok is about seizing an animal and slaughtering it with bismillah",
+      "type": "commentary",
+      "source": "Darpan, Ang 1374 (salok 187)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "meat slaughtered in Allah's name is lawful",
+      "type": "tradition",
+      "source": "https://en.wikipedia.org/wiki/Dhabihah ; guru-granth-sahib 956.1 (its footnote on halal)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1374.13": [
+   {
+    "key": "raas"
+   }
+  ],
+  "1374.14": [
+   {
+    "pa": "ਦਰਪਣ ਅਨੁਸਾਰ ਇੱਕ ਰਾਮ ਪ੍ਰਭੂ ਹੈ, ਜੋ ਸਾਰਿਆਂ ਵਿੱਚ ਵੱਸਦਾ ਹੈ, ਅਤੇ ਦੂਜਾ ਰਾਜੇ ਦਸ਼ਰਥ ਦਾ ਪੁੱਤਰ ਰਾਮ, ਜੋ ਇੱਕੋ ਸਰੀਰ ਵਿੱਚ ਸੀ। ਫ਼ਰੀਦਕੋਟ ਵਾਲਾ ਟੀਕਾ ਇਹ ਗੱਲ ਬੰਦਿਆਂ ਦੀ ਦੱਸਦਾ ਹੈ: ਤਮਾਸ਼ਾ ਕਰਨ ਵਾਲੇ ਦਾ ਮਨ ਕਈ ਚੀਜ਼ਾਂ ਵਿੱਚ ਖਿੱਲਰਿਆ ਰਹਿੰਦਾ ਹੈ, ਅਤੇ ਸੰਤ ਇੱਕ ਰਾਮ ਵਿੱਚ ਸਮਾ ਜਾਂਦਾ ਹੈ।",
+    "en": "By the Darpan, one Ram is God, who lives in everyone, and the other is Ram, the son of King Dasrath, who was in one body. The Faridkot Teeka takes the line to be about people: the player's mind is scattered among many things, and the sant is merged in the one Ram.",
+    "facts": [
+     {
+      "fact": "the Ram in the many is the all-pervading God; the Ram in one body is the son of Dasrath",
+      "type": "commentary",
+      "source": "Darpan, Ang 1374 (saloks 190-191)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "one who reflects is merged in the one Ram; the mind of the player has gone into many things",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 1374 (salok 191), its first reading",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1375.2": [
+   {
+    "pa": "ਹੱਜ ਵੇਲੇ ਮੁਸਲਮਾਨ ਜਾਨਵਰ ਦੀ ਕੁਰਬਾਨੀ ਦਿੰਦੇ ਹਨ। ਦਰਪਣ ਅਨੁਸਾਰ ਕਬੀਰ ਜੀ ਆਪ ਹੱਜ ਤੇ ਨਹੀਂ ਗਏ ਸਨ; ਦੂਜਿਆਂ ਨੂੰ ਸਮਝਾਉਣ ਲਈ ਉਹ ਆਪਣੇ ਆਪ ਨੂੰ ਹਾਜੀ ਮੰਨ ਕੇ ਗੱਲ ਕਰਦੇ ਹਨ।",
+    "en": "At the Hajj Muslims sacrifice an animal. By the Darpan, Kabir Ji had not gone on the Hajj himself; to make others understand, he speaks as if he were a pilgrim.",
+    "facts": [
+     {
+      "fact": "speaking of oneself as doing a thing is a poet's way of showing others their mistake; Kabir Ji had no need to go on the Hajj",
+      "type": "commentary",
+      "source": "Darpan, Ang 1375 (note on saloks 197-201; darpan.txt lines 178654-178658)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the cow of the line is the animal given in sacrifice in God's name",
+      "type": "commentary",
+      "source": "Darpan, Ang 1375 (note on saloks 197-201)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "animals are sacrificed at the Hajj",
+      "type": "tradition",
+      "source": "https://en.wikipedia.org/wiki/Hajj",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1375.7": [
+   {
+    "key": "six-darshans"
+   },
+   {
+    "key": "siddhas"
+   }
+  ],
+  "1375.14": [
+   {
+    "pa": "ਕਬੀਰ ਜੀ ਦੇ ਸਲੋਕਾਂ ਵਿੱਚ ਇੱਥੇ (ਅੰਗ ੧੩੭੫-੧੩੭੬) ਪੰਜ ਸਲੋਕ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦੇ ਹਨ, ਪਰ ਉਹਨਾਂ ਵਿੱਚ ਨਾਂ ਕਬੀਰ ਜੀ ਦਾ ਹੀ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ਗੁਰੂ ਜੀ ਨੇ ਇਹ ਕਬੀਰ ਜੀ ਦੀ ਗੱਲ ਹੋਰ ਖੋਲ੍ਹਣ ਲਈ ਲਿਖੇ।",
+    "en": "Among Kabir Ji's saloks here (Ang 1375–1376), five are by Guru Arjan Dev Ji, though the name in them is still Kabir Ji's. By the Darpan, the Guru wrote them to carry Kabir Ji's thought further.",
+    "facts": [
+     {
+      "fact": "the five saloks headed with the Fifth Guru's name",
+      "type": "scripture",
+      "source": "guru-granth-sahib 1375.14, 1375.15, 1375.16, 1376.1, 1376.8",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the Guru wrote such saloks to go with Kabir Ji's own and open them further, with his name",
+      "type": "commentary",
+      "source": "Darpan, Ang 965 (note on ਕਬੀਰਾ ਹਮਰਾ ਕੋ ਨਹੀ) and Ang 1376 (notes on saloks 214 and 221)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1375.17": [
+   {
+    "key": "bhagat-namdev",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "bhagat-trilochan"
+   }
+  ],
+  "1376.5": [
+   {
+    "key": "three-and-half-cubits"
+   }
+  ],
+  "1377.10": [
+   {
+    "pa": "ਨਾਮਾ: ਭਗਤ ਨਾਮਦੇਵ ਜੀ। ਦਰਪਣ ਅਨੁਸਾਰ ਇਹ ਸਲੋਕ ਅਤੇ ਅਗਲਾ ਵੀ ਕਬੀਰ ਜੀ ਦੇ ਹੀ ਹਨ; ਇਹਨਾਂ ਵਿੱਚ ਉਹ ਦੱਸਦੇ ਹਨ ਕਿ ਨਾਮਦੇਵ ਜੀ ਅਤੇ ਰਵਿਦਾਸ ਜੀ ਕੀ ਆਖਦੇ ਹਨ।",
+    "en": "Nama: Bhagat Namdev Ji. By the Darpan, this salok and the next are Kabir Ji's too; in them he tells what Namdev Ji and Ravidas Ji say.",
+    "facts": [
+     {
+      "fact": "saloks 241 and 242 are Kabir Ji's own, giving the thought of Namdev and Ravidas, who have no saloks of their own",
+      "type": "commentary",
+      "source": "Darpan, Ang 1377 (note on salok 242)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1377.13": [
+   {
+    "key": "sheikh-farid"
+   },
+   {
+    "pa": "ਪੁਲ-ਸਿਰਾਤ: ਇਸਲਾਮ ਦੇ ਵਿਸ਼ਵਾਸ ਅਨੁਸਾਰ ਦੋਜ਼ਖ਼ ਦੀ ਅੱਗ ਉੱਤੇ ਬਣਿਆ ਪੁਲ, ਵਾਲ ਵਰਗਾ ਬਰੀਕ, ਜਿਸ ਉੱਤੋਂ ਮਰਨ ਤੋਂ ਬਾਅਦ ਹਰ ਕਿਸੇ ਨੇ ਲੰਘਣਾ ਹੈ।",
+    "en": "Pul Sirat: in Islamic belief a bridge over the fire of hell, as thin as a hair, which everyone has to cross after death.",
+    "from": [
+     2
+    ],
+    "facts": [
+     {
+      "fact": "a bridge over hell-fire, thin as a hair, that everyone must cross",
+      "type": "commentary",
+      "source": "Darpan, Ang 793 (ਪੁਰਸਲਾਤ; the fire, the hair, everyone crossing) and Ang 1377",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the crossing is in the hereafter",
+      "type": "tradition",
+      "source": "https://en.wikipedia.org/wiki/As-Sir%C4%81t",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1378.2": [
+   {
+    "pa": "ਤਿਲ: ਲਹਿੰਦੇ ਪੰਜਾਬ ਵਿੱਚ ਵਿਆਹ ਦੀ ਇੱਕ ਰਸਮ ਵਿੱਚ ਲਾੜਾ ਅਤੇ ਵਹੁਟੀ ਤਿਲਾਂ ਦਾ ਬੁੱਕ ਭਰ ਕੇ ਇੱਕ ਦੂਜੇ ਦੇ ਬੁੱਕ ਵਿੱਚ ਪਾਉਂਦੇ ਸਨ। ਇੱਥੇ ਤਿਲ ਜ਼ਿੰਦਗੀ ਦੇ ਸਾਹ ਹਨ।",
+    "en": "Sesame seeds: in a wedding custom of western Punjab the groom and the bride filled their cupped hands with sesame seeds and poured them into each other's. Here the seeds are the breaths of life.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the wedding custom of til-vetre in western Punjab",
+      "type": "commentary",
+      "source": "Darpan, Ang 1378 (Farid, salok 4, note)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the sesame seeds stand for the breaths",
+      "type": "commentary",
+      "source": "Darpan, Ang 1378 (Farid, salok 4)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1378.3": [
+   {
+    "pa": "ਵਿਆਹ ਦੀ ਇੱਕ ਰਸਮ ਸੀ ਕਿ ਕੁੜੀ ਦੀ ਵਿਦਾਈ ਵੇਲੇ ਲਾੜੇ ਅਤੇ ਵਹੁਟੀ ਦੇ ਦੁਪੱਟਿਆਂ ਨੂੰ ਗੰਢ ਦਿੱਤੀ ਜਾਂਦੀ ਸੀ, ਤਾਂ ਕਿ ਉਹਨਾਂ ਦਾ ਪਿਆਰ ਵੀ ਉਸ ਗੰਢ ਵਾਂਗ ਪੱਕਾ ਰਹੇ।",
+    "en": "In a wedding custom, as the bride was leaving her parents' home, the groom's and the bride's scarves were knotted together, so that their love might hold as firmly as the knot.",
+    "facts": [
+     {
+      "fact": "the custom of gandh-chitrava, the knotting of the couple's scarves, to which the salok points",
+      "type": "commentary",
+      "source": "Darpan, Ang 1378 (Farid, note after salok 4)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1378.11": [
+   {
+    "key": "guru-among-farid"
+   }
+  ],
+  "1378.18": [
+   {
+    "pa": "ਕੋਹ: ਪੈਂਡੇ ਦਾ ਪੁਰਾਣਾ ਮਾਪ, ਲਗਭਗ ਦੋ ਮੀਲ।",
+    "en": "A kos is an old measure of distance, about two miles.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "a kos is about two miles",
+      "type": "language",
+      "source": "Platts, kos (platts.txt line 182376)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1379.2": [
+   {
+    "pa": "ਬਿਜੌਰ (ਬਾਜੌੜ): ਸਵਾਤ ਤੋਂ ਪਰੇ ਪਠਾਣਾਂ ਦਾ ਪਹਾੜੀ ਇਲਾਕਾ, ਜੋ ਅੱਜ ਪਾਕਿਸਤਾਨ ਵਿੱਚ ਹੈ।",
+    "en": "Bijaur (Bajaur): a hill region of the Pathans beyond Swat, today in Pakistan.",
+    "facts": [
+     {
+      "fact": "Bijaur is in the Pathan country beyond Malakand and Swat",
+      "type": "commentary",
+      "source": "Darpan, Ang 1379 (Farid, salok 23)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "it is Bajaur, a hilly Pashtun district of Pakistan beside Swat",
+      "type": "history",
+      "source": "https://en.wikipedia.org/wiki/Bajaur_District",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1379.10": [
+   {
+    "key": "peke-sahure",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1379.11": [
+   {
+    "pa": "ਇਹ ਸਲੋਕ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦਾ ਹੈ; ਥੋੜ੍ਹੇ ਜਿਹੇ ਫ਼ਰਕ ਨਾਲ ਇਹ ਅੰਗ ੧੦੮੮ ਉੱਤੇ ਵੀ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ਇਹ ਫ਼ਰੀਦ ਜੀ ਦੇ ਪਿਛਲੇ ਸਲੋਕ ਨੂੰ ਖੋਲ੍ਹਦਾ ਹੈ: ਅਸਲ ਸੁਹਾਗਣ ਕੌਣ ਹੈ।",
+    "en": "This salok is Guru Nanak Dev Ji's; with small differences it stands at Ang 1088 too. By the Darpan, it opens up Farid Ji's salok before it: who the true happy soul-bride is.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the salok is Guru Nanak Dev Ji's and stands in Maru ki Vaar",
+      "type": "scripture",
+      "source": "guru-granth-sahib 1088.8",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the Guru explains Farid Ji's salok 31",
+      "type": "commentary",
+      "source": "Darpan, Ang 1379 (note on salok 32)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1379.18": [
+   {
+    "key": "ghariyal",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1380.3": [
+   {
+    "pa": "ਲੁਹਾਰ ਭੱਠੀ ਦੇ ਕੋਲੇ ਬਣਾਉਣ ਲਈ ਜੰਗਲ ਵਿੱਚੋਂ ਰੁੱਖ ਵੱਢਦਾ ਸੀ। ਦਰਪਣ ਅਨੁਸਾਰ ਘੜੇ ਵਿੱਚ ਉਸ ਦੇ ਸਾਰੇ ਦਿਨ ਦੇ ਪੀਣ ਦਾ ਪਾਣੀ ਹੈ।",
+    "en": "A blacksmith cut down trees in the forest to make charcoal for his forge. By the Darpan, the pitcher holds his drinking water for the whole day.",
+    "facts": [
+     {
+      "fact": "the blacksmith goes to the forest with his axe for charcoal",
+      "type": "commentary",
+      "source": "Darpan, Ang 1380 (Farid, salok 43)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the pitcher is the day's water brought from home by one who works in the forest",
+      "type": "commentary",
+      "source": "Darpan, Ang 1380 (note on salok 43)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1380.9": [
+   {
+    "pa": "ਕਪਾਹ ਵੇਲਣੇ ਵਿੱਚ ਵੇਲੀ ਜਾਂਦੀ ਹੈ, ਤਿਲ ਕੋਹਲੂ ਵਿੱਚ ਅਤੇ ਕਮਾਦ ਵੇਲਣੇ ਵਿੱਚ ਪੀੜਿਆ ਜਾਂਦਾ ਹੈ, ਕਾਗ਼ਜ਼ ਦਾ ਗੁੱਦਾ ਕੁੱਟਿਆ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਹਾਂਡੀ ਤੇ ਕੋਲੇ ਅੱਗ ਵਿੱਚ ਸੜਦੇ ਹਨ।",
+    "en": "Cotton is squeezed through the gin, sesame and sugar-cane are crushed in the press, the pulp for paper is pounded, and the clay pot and the charcoal burn in the fire.",
+    "facts": [
+     {
+      "fact": "cotton is ginned and sesame crushed in the press",
+      "type": "commentary",
+      "source": "Darpan, Ang 1380 (Farid, salok 49); Faridkot Teeka, the same salok",
+      "check": "confirmed"
+     },
+     {
+      "fact": "kunni is the clay pot",
+      "type": "commentary",
+      "source": "Darpan, Ang 1380 (Farid, salok 49, ਕੁੰਨੀ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the clay (kunni) is heated day and night, and the charcoal is burnt a second time",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 1380 (Farid, salok 49)",
+      "check": "corrected",
+      "was": "the fact said the Teeka speaks of the clay pot; it takes kunni as the washerman's clay. The clay pot is the Darpan's reading"
+     },
+     {
+      "fact": "paper was made by beating rags and fibre to a pulp",
+      "type": "history",
+      "source": "https://en.wikipedia.org/wiki/History_of_paper",
+      "check": "confirmed"
+     },
+     {
+      "fact": "sugar-cane is cut and crushed between the rollers",
+      "type": "scripture",
+      "source": "guru-granth-sahib 143 (Ang 142-143, ਵੇਖੁ ਜਿ ਮਿਠਾ ਕਟਿਆ)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1380.10": [
+   {
+    "pa": "ਮੋਢੇ ਉੱਤੇ ਮੁਸੱਲਾ (ਨਮਾਜ਼ ਪੜ੍ਹਨ ਵਾਲੀ ਚਟਾਈ) ਅਤੇ ਗਲ ਵਿੱਚ ਕਾਲੀ ਖ਼ਫ਼ਨੀ (ਚੋਲਾ) ਮੁਸਲਮਾਨ ਫ਼ਕੀਰ ਦਾ ਪਹਿਰਾਵਾ ਸੀ। ਦਿਲ ਦੀ ਛੁਰੀ ਖੋਟ ਹੈ, ਅਤੇ ਮੂੰਹ ਦਾ ਗੁੜ ਮਿੱਠੀਆਂ ਗੱਲਾਂ।",
+    "en": "A prayer mat on the shoulder and a black robe were the dress of a Muslim fakir. The knife in the heart is ill will, and the molasses in the mouth is sweet talk.",
+    "facts": [
+     {
+      "fact": "the mat and the black robe are a fakir's dress worn for show; the mouth speaks sweetly and the heart is false",
+      "type": "commentary",
+      "source": "Darpan, Ang 1380 (Farid, salok 50); Faridkot Teeka, the same salok",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1380.12": [
+   {
+    "pa": "ਇਹ ਸਲੋਕ ਅੰਗ ੯੪੯ ਉੱਤੇ ਵੀ ਹੈ। ਇਸ ਤੋਂ ਪਹਿਲੇ ਸਲੋਕ ਵਿੱਚ ਫ਼ਰੀਦ ਜੀ ਆਖਦੇ ਹਨ ਕਿ ਰੱਬ ਦੇ ਰੰਗ ਵਿੱਚ ਰੰਗੇ ਸਰੀਰ ਵਿੱਚ ਲਹੂ ਨਹੀਂ ਹੁੰਦਾ। ਗੁਰੂ ਜੀ ਸਮਝਾਉਂਦੇ ਹਨ ਕਿ ਉਹ ਲਹੂ ਲੋਭ ਦਾ ਹੈ।",
+    "en": "This salok stands at Ang 949 too. In the salok before it Farid Ji says that a body dyed in God has no blood in it. The Guru explains that the blood he means is greed.",
+    "facts": [
+     {
+      "fact": "the salok also stands at Ang 949",
+      "type": "scripture",
+      "source": "guru-granth-sahib 949.7",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Guru Amar Das Ji spoke it to make Farid Ji's salok 51 clear",
+      "type": "commentary",
+      "source": "Darpan, Ang 1380 (note on salok 52)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1381.3": [
+   {
+    "pa": "ਕਾਲੇ ਕੱਪੜੇ ਉਸ ਵੇਲੇ ਫ਼ਕੀਰਾਂ ਦਾ ਪਹਿਰਾਵਾ ਸਨ; ਇਸੇ ਕਰਕੇ ਲੋਕ ਉਹਨਾਂ ਨੂੰ ਦਰਵੇਸ਼ ਆਖਦੇ ਹਨ।",
+    "en": "Black clothes were the dress of fakirs at that time; that is why people call him a dervish.",
+    "facts": [
+     {
+      "fact": "black clothes are the fakirs' dress",
+      "type": "commentary",
+      "source": "Darpan, Ang 1381 (Farid, salok 61) and Ang 1380 (salok 50, ਸੂਫੁ)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1381.6": [
+   {
+    "key": "swan",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1381.10": [
+   {
+    "key": "azrail",
+    "from": [
+     0
+    ]
+   },
+   {
+    "pa": "ਸੋਹਣੀ ਘੜੀ ਸਰੀਰ ਹੈ, ਅਤੇ ਰੱਸੀ ਸਾਹਾਂ ਦੀ ਲੜੀ। ਦੋਹਾਂ ਦਾ ਟੁੱਟਣਾ ਮੌਤ ਹੈ।",
+    "en": "The lovely pitcher is the body, and the rope is the string of breaths. Their breaking is death.",
+    "facts": [
+     {
+      "fact": "the pitcher is the body and the rope the string of breaths",
+      "type": "commentary",
+      "source": "Darpan, Ang 1381 (Farid, salok 68); Faridkot Teeka, the same salok",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1381.13": [
+   {
+    "pa": "ਵੁਜ਼ੂ (ਉਜੂ): ਨਮਾਜ਼ ਤੋਂ ਪਹਿਲਾਂ ਹੱਥ, ਮੂੰਹ ਅਤੇ ਪੈਰ ਧੋਣੇ।",
+    "en": "Wazu (uju): the washing of the hands, face and feet before the namaz.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "wuzu is the washing of face, hands and feet before prayer",
+      "type": "language",
+      "source": "https://en.wikipedia.org/wiki/Wudu",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1383.7": [
+   {
+    "pa": "ਇਹ ਸਲੋਕ ਫ਼ਰੀਦ ਜੀ ਦੇ ਪਿਛਲੇ ਸਲੋਕ ਬਾਰੇ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ਗੁਰੂ ਜੀ ਇਹ ਭੁਲੇਖਾ ਦੂਰ ਕਰਦੇ ਹਨ ਕਿ ਫ਼ਰੀਦ ਜੀ ਫ਼ਕੀਰਾਂ ਦੇ ਕੱਪੜੇ ਪਾਉਣ ਨੂੰ ਆਖ ਰਹੇ ਹਨ।",
+    "en": "This salok is about Farid Ji's salok before it. By the Darpan, the Guru clears away a mistaken idea, that Farid Ji is telling people to wear a fakir's clothes.",
+    "facts": [
+     {
+      "fact": "Farid Ji is not recommending a fakir's dress; Guru Amar Das Ji wrote no. 104 to go with no. 103 and remove that misunderstanding",
+      "type": "commentary",
+      "source": "Darpan, Ang 1383 (note after salok 106)",
+      "check": "corrected",
+      "was": "the note said only that it explains the salok before, not what it makes clear"
+     }
+    ]
+   }
+  ],
+  "1384.2": [
+   {
+    "pa": "ਇਹ ਸਲੋਕ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦਾ ਹੈ, ਅਤੇ ਅੰਗ ੮੩ ਉੱਤੇ ਵੀ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ਇਹ ਫ਼ਰੀਦ ਜੀ ਦੇ ਪਿਛਲੇ ਸਲੋਕ ਨੂੰ ਖੋਲ੍ਹਦਾ ਹੈ: ਜਾਗਣ ਵਾਲੇ ਨੂੰ ਜੋ ਮਿਲਦਾ ਹੈ ਉਹ ਦਾਤ ਹੈ, ਉਸ ਦਾ ਹੱਕ ਨਹੀਂ।",
+    "en": "This salok is Guru Nanak Dev Ji's, and it stands at Ang 83 too. By the Darpan, it opens up Farid Ji's salok before it: what comes to one who stays awake is a gift, not a right.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the salok stands in Sri Raag ki Vaar",
+      "type": "scripture",
+      "source": "guru-granth-sahib 83.4",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the Guru explains Farid Ji's salok 112: a gift, not a right",
+      "type": "commentary",
+      "source": "Darpan, Ang 1384 (note on salok 113)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1384.9": [
+   {
+    "pa": "ਇਹ ਸਲੋਕ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦਾ ਹੈ, ਅਤੇ ਅੰਗ ੧੩੮੪ ਤੇ ਅੰਗ ੧੪੧੧ ਦੋਹਾਂ ਉੱਤੇ ਹੈ। ਅੰਗ ੧੩੮੪ ਉੱਤੇ ਇਹ ਸ਼ੇਖ਼ ਫ਼ਰੀਦ ਜੀ ਦੇ ਉਸ ਸਲੋਕ ਤੋਂ ਬਾਅਦ ਹੈ, ਜਿਸ ਵਿੱਚ ਉਹ ਆਖਦੇ ਹਨ ਕਿ ਪਿਆਰੇ ਨੂੰ ਮਿਲਣ ਲਈ ਮੇਰਾ ਸਰੀਰ ਭਾਵੇਂ ਤਨੂਰ ਵਾਂਗ ਤਪੇ। ਦਰਪਣ ਅਨੁਸਾਰ ਗੁਰੂ ਜੀ ਇਸ ਨੂੰ ਖੋਲ੍ਹ ਕੇ ਸਮਝਾਉਂਦੇ ਹਨ: ਧੂਣੀਆਂ ਨਾਲ ਸਰੀਰ ਤਪਾਉਣ ਦੀ ਲੋੜ ਨਹੀਂ।",
+    "en": "This salok is Guru Nanak Dev Ji's; it stands both at Ang 1384 and at Ang 1411. At Ang 1384 it follows a salok in which Sheikh Farid Ji says: to meet the Beloved, let my body burn like an oven. By the Darpan, the Guru explains this: there is no need to heat the body at ascetics' fires.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the salok is Guru Nanak Dev Ji's and stands in Salok Varan te Vadhik too, with one word different",
+      "type": "scripture",
+      "source": "guru-granth-sahib 1384.9, 1411.10; Darpan, Ang 1384 (note on salok 120)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "just before it Farid Ji says that his body may burn like an oven if he may meet the Beloved",
+      "type": "scripture",
+      "source": "guru-granth-sahib 1384.8",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the Guru explains Farid Ji's salok and does not correct an error in it; Farid Ji too has nowhere called for heating the body at fires",
+      "type": "commentary",
+      "source": "Darpan, Ang 1384 (note and meaning of salok 120)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1384.10": [
+   {
+    "pa": "ਇਹ ਸਲੋਕ ਗੁਰੂ ਰਾਮਦਾਸ ਜੀ ਦਾ ਹੈ; ਥੋੜ੍ਹੇ ਜਿਹੇ ਫ਼ਰਕ ਨਾਲ ਇਹ ਅੰਗ ੧੩੧੮ ਉੱਤੇ ਵੀ ਹੈ।",
+    "en": "This salok is Guru Ram Das Ji's; with small differences it stands at Ang 1318 too.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the salok is Guru Ram Das Ji's and stands in Kanre ki Vaar, pauri 15",
+      "type": "commentary",
+      "source": "guru-granth-sahib 1318.6; Darpan, Ang 1384 (note on salok 121)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1384.11": [
+   {
+    "pa": "ਇਹ ਸਲੋਕ ਅਤੇ ਅਗਲਾ ਗੁਰੂ ਅਮਰਦਾਸ ਜੀ ਦੇ ਹਨ; ਥੋੜ੍ਹੇ ਜਿਹੇ ਫ਼ਰਕ ਨਾਲ ਇਹ ਅੰਗ ੫੮੫ ਉੱਤੇ ਵੀ ਹਨ।",
+    "en": "This salok and the next are Guru Amar Das Ji's; with small differences they stand at Ang 585 too.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "both saloks are Guru Amar Das Ji's and stand in Vadhans ki Vaar",
+      "type": "scripture",
+      "source": "guru-granth-sahib 585.2, 585.3; Darpan, Ang 1384 (note on salok 122)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "key": "heron"
+   }
+  ],
+  "1384.13": [
+   {
+    "pa": "ਇਹ ਸਲੋਕ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦਾ ਹੈ; ਥੋੜ੍ਹੇ ਜਿਹੇ ਫ਼ਰਕ ਨਾਲ ਇਹ ਅੰਗ ੯੧ ਉੱਤੇ ਵੀ ਹੈ। ਕਾਂ ਮੈਲੇ ਮਨ ਵਾਲੇ ਬੰਦੇ ਦੀ ਨਿਸ਼ਾਨੀ ਹੈ।",
+    "en": "This salok is Guru Nanak Dev Ji's; with small differences it stands at Ang 91 too. The crow stands for a person whose mind is dirty.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the salok is Guru Nanak Dev Ji's and stands in Sri Raag ki Vaar, pauri 20",
+      "type": "scripture",
+      "source": "guru-granth-sahib 91.2; Darpan, Ang 1384 (note on salok 124)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the crow stands for one foul within",
+      "type": "commentary",
+      "source": "Darpan, Ang 91",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1384.14": [
+   {
+    "pa": "ਪੰਛੀ ਜੀਵ ਹੈ, ਸਰੋਵਰ ਇਹ ਦੁਨੀਆ, ਅਤੇ ਪੰਜਾਹ ਫਾਹੀ ਲਾਉਣ ਵਾਲੇ ਕਾਮ ਵਰਗੇ ਵਿਕਾਰ। ਫ਼ਰੀਦਕੋਟ ਵਾਲਾ ਟੀਕਾ ਇੰਦਰੀਆਂ, ਮਨ, ਵਿਕਾਰਾਂ ਅਤੇ ਮਾਇਆ ਦੇ ਤਿੰਨ ਗੁਣਾਂ ਨੂੰ ਮਿਲਾ ਕੇ ਪੂਰੇ ਪੰਜਾਹ ਗਿਣਦਾ ਹੈ।",
+    "en": "The bird is the soul, the lake is this world, and the fifty fowlers are lust and other such vices. The Faridkot Teeka counts out a full fifty, with the senses, the mind, the vices and Maya's three qualities.",
+    "facts": [
+     {
+      "fact": "the bird is the soul, the pool the world, and the fowlers lust and the like",
+      "type": "commentary",
+      "source": "Darpan, Ang 1384 (Farid, salok 125)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the count of fifty: senses and inner faculties, their objects and their gods, the five vices and the three gunas",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 1384 (Farid, salok 125)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1385.1": [
+   {
+    "pa": "ਸਵਈਆ: ਕਵਿਤਾ ਦਾ ਇੱਕ ਛੰਦ; ਇੱਥੇ ਇਸ ਵਿੱਚ ਵਡਿਆਈ ਗਾਈ ਗਈ ਹੈ। ਪਹਿਲੇ ਵੀਹ ਸਵਈਏ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦੇ ਆਪਣੇ ਹਨ, ਅਤੇ ਬਾਕੀ ਭੱਟਾਂ ਦੇ।",
+    "en": "Swayya (plural swayye): a verse form, used here for songs of praise. The first twenty are Guru Arjan Dev Ji's own, and the rest are by the Bhatts.",
+    "facts": [
+     {
+      "fact": "Guru Arjan Dev Ji's swayye are nine and eleven, twenty in all",
+      "type": "commentary",
+      "source": "Darpan, Ang 1389 (note at the end of his swayye)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the swayye of the Bhatts follow, in praise of the Gurus",
+      "type": "scripture",
+      "source": "guru-granth-sahib 1389.3",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the savaiya is a metre of poetry, and these are eulogies",
+      "type": "history",
+      "source": "https://en.wikipedia.org/wiki/Bhattan_De_Savaiye",
+      "check": "corrected",
+      "was": "the note said the word itself means a poem of praise; it is the name of a verse form"
+     }
+    ]
+   }
+  ],
+  "1386.5": [
+   {
+    "key": "sanak",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "sheshnag",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1388.1": [
+   {
+    "key": "chaur",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1389.3": [
+   {
+    "key": "bhatts"
+   }
+  ],
+  "1389.4": [
+   {
+    "key": "bhatt-kal",
+    "from": [
+     1
+    ]
+   },
+   {
+    "key": "raj-jog",
+    "from": [
+     1
+    ]
+   },
+   {
+    "key": "prahlad",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1389.5": [
+   {
+    "pa": "ਜਨਕ: ਸੀਤਾ ਜੀ ਦਾ ਪਿਤਾ, ਇੱਕ ਰਾਜਾ ਜੋ ਰਾਜ ਕਰਦਿਆਂ ਵੀ ਮੋਹ ਵਿੱਚ ਨਹੀਂ ਫਸਿਆ। ਧੋਮ: ਮਹਾਭਾਰਤ ਵਿੱਚ ਪਾਂਡਵਾਂ ਦਾ ਪੁਰੋਹਿਤ। ਧ੍ਰੂ: ਭਗਤ ਰਾਜਕੁਮਾਰ, ਜਿਸ ਨੂੰ ਪੁਰਾਣਾਂ ਦੀ ਕਥਾ ਵਿੱਚ ਧਰੂ ਤਾਰੇ ਦੀ ਅਟੱਲ ਥਾਂ ਮਿਲੀ।",
+    "en": "Janak: Sita's father, a king who stayed unattached even while he ruled. Dhom: in the Mahabharata the Pandavas' priest. Dhru: the boy prince and devotee, who in the Puranas' story was given the unmoving place of the Pole Star.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Janak, king of Mithila and father of Sita, was unattached while ruling",
+      "type": "scripture",
+      "source": "valmiki-ramayana bala.66.14; mahabharata 12.178.1-12.178.2 (as in the shared note janak)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Dhom is the name of a sage; the one of the unmoving realm is the devotee Dhru",
+      "type": "commentary",
+      "source": "Darpan, Ang 1389 (ਧੋਮ; ਅਟਲ ਮੰਡਲਵੈ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Dhaumya became the Pandavas' priest",
+      "type": "scripture",
+      "source": "mahabharata 1.182.6-1.182.7",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Dhru was given the unmoving place round which the stars turn",
+      "type": "scripture",
+      "source": "bhagavata-purana 4.9.20-4.9.21, 4.12.25",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1389.6": [
+   {
+    "pa": "ਪਰਸਰਾਮ: ਰਿਸ਼ੀ ਜਮਦਗਨਿ ਦਾ ਪੁੱਤਰ, ਕੁਹਾੜੇ ਵਾਲਾ ਬ੍ਰਾਹਮਣ ਸੂਰਮਾ। ਰਾਮਾਇਣ ਵਿੱਚ ਉਹ ਰਾਮ ਜੀ ਨੂੰ ਵੰਗਾਰਦਾ ਹੈ, ਅਤੇ ਰਾਮ ਜੀ ਉਸ ਦਾ ਬਲ ਖਿੱਚ ਲੈਂਦੇ ਹਨ।",
+    "en": "Parasram (Parashuram): the son of the sage Jamdagan, a Brahmin warrior with an axe. In the Ramayana he challenges Ram, and Ram takes away his might.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Rama took the weapon from Parashurama's hand and withdrew his energy",
+      "type": "scripture",
+      "source": "valmiki-ramayana bala.75, bala.76.1-bala.76.12",
+      "check": "confirmed"
+     },
+     {
+      "fact": "he is the son of Jamdagan; Ram took the axe in his hand and his might",
+      "type": "commentary",
+      "source": "Darpan, Ang 1389 (ਜਮਦਗਨਿ ਪਰਸਰਾਮੇਸੁਰ)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "pa": "ਕਪਿਲ: ਉਹ ਰਿਸ਼ੀ ਜਿਸ ਨੂੰ ਸਾਂਖ ਫ਼ਲਸਫ਼ੇ ਦਾ ਮੋਢੀ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ। ਊਧੋ, ਅਕ੍ਰੂਰ ਅਤੇ ਬਿਦਰ: ਕ੍ਰਿਸ਼ਨ ਜੀ ਦੇ ਭਗਤ।",
+    "en": "Kapil: the sage held to be the founder of the Sankhya philosophy. Udho, Akrur and Bidar: devotees of Krishna.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Kapila is the founder of the Sankhya doctrine",
+      "type": "scripture",
+      "source": "bhagavata-purana 1.3.10, 6.3.21",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Udho, Akrur and Bidar were devotees of Krishna",
+      "type": "commentary",
+      "source": "Darpan, Ang 1389 (ਉਧੌ, ਅਕ੍ਰੂਰੁ, ਬਿਦਰੁ)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1390.1": [
+   {
+    "key": "six-darshans",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1390.3": [
+   {
+    "key": "bal",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "ugrasain",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1390.4": [
+   {
+    "pa": "ਰਵਿਦਾਸ, ਜੈਦੇਵ, ਤ੍ਰਿਲੋਚਨ, ਨਾਮਾ (ਨਾਮਦੇਵ), ਕਬੀਰ ਅਤੇ ਬੇਣੀ: ਉਹ ਭਗਤ ਜਿਨ੍ਹਾਂ ਦੀ ਬਾਣੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਵਿੱਚ ਹੈ। ਸੁਖਦੇਵ: ਰਿਸ਼ੀ ਵਿਆਸ ਦਾ ਪੁੱਤਰ, ਜਿਸ ਨੇ ਰਾਜੇ ਪਰੀਖਤ ਨੂੰ ਭਾਗਵਤ ਪੁਰਾਣ ਸੁਣਾਇਆ।",
+    "en": "Ravidas, Jaidev, Trilochan, Nama (Namdev), Kabir and Beni: Bhagats whose hymns are in Guru Granth Sahib. Sukhdev: the son of the sage Vyas, who recited the Bhagavat Purana to King Parikhat.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "each of the six has hymns in the Granth",
+      "type": "scripture",
+      "source": "guru-granth-sahib 345.2 (Ravidas), 526.2 (Jaidev), 92.1 (Trilochan), 345.1 (Namdev), 1374.14 (Kabir), 93.1 (Beni)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Sukhdev, the son of Vyas, recited the Bhagavat Purana to King Parikhat",
+      "type": "commentary",
+      "source": "Darpan, Ang 1390 (ਸੁਖਦੇਉ); Shabdarth, Ang 1390 (notes 20-21)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1390.6": [
+   {
+    "key": "naths-siddhas",
+    "from": [
+     0
+    ]
+   },
+   {
+    "pa": "ਮਾਂਧਾਤਾ ਅਤੇ ਪੁਰੂ: ਪੁਰਾਣਾਂ ਦੇ ਰਾਜੇ। ਭਰਥਰੀ: ਗੋਰਖਨਾਥ ਦਾ ਚੇਲਾ ਜੋਗੀ, ਜੋ ਪਰੰਪਰਾ ਅਨੁਸਾਰ ਉੱਜੈਨ ਦਾ ਰਾਜ ਛੱਡ ਕੇ ਆਇਆ ਸੀ। ਦੁਰਬਾਸਾ ਅਤੇ ਅੰਗਰਾ: ਪੁਰਾਣਾਂ ਦੇ ਰਿਸ਼ੀ।",
+    "en": "Mandhata and Puru: kings of the Puranas. Bharthari: a yogi, the disciple of Gorakhnath, who by tradition had given up the throne of Ujjain. Durbasa and Angra: sages of the Puranas.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Mandhata was sole ruler of the whole earth",
+      "type": "scripture",
+      "source": "bhagavata-purana 9.6.34-9.6.37",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Puru was a king, the youngest son of Yayati (the Faridkot Teeka reads King Pururava)",
+      "type": "commentary",
+      "source": "Darpan, Ang 1390 (ਪਰੂਰਉ); Faridkot Teeka, Ang 1390; bhagavata-purana 9.18.45-9.18.46",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Bharthari stays with his guru Gorakh",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 1390 (ਭਰਥਰਿ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "by tradition he gave up the throne of Ujjain",
+      "type": "tradition",
+      "source": "https://en.wikipedia.org/wiki/Bharthari_(king) (as in the shared note bharthari)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Durbasa is a sage, and Angra a sage, a mind-born son of Brahma",
+      "type": "commentary",
+      "source": "Darpan, Ang 1390 (ਦੂਰਬਾ, ਅੰਗਰੈ); bhagavata-purana 4.1.33",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1391.1": [
+   {
+    "pa": "ਲਹਣਾ: ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਦਾ ਪਹਿਲਾ ਨਾਂ, ਗੁਰੂ ਬਣਨ ਤੋਂ ਪਹਿਲਾਂ ਦਾ।",
+    "en": "Lahna: Guru Angad Dev Ji's name before he became Guru.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Lahna (Lehna) was Guru Angad Dev Ji's birth name",
+      "type": "history",
+      "source": "https://en.wikipedia.org/wiki/Guru_Angad ; Darpan, Ang 1391 (ਲਹਣਾ)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "key": "unman",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "seven-continents",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1391.3": [
+   {
+    "key": "janak"
+   },
+   {
+    "pa": "ਤਿੰਨ ਕਿਸਮਾਂ ਦੇ ਜੀਵ: ਮਾਇਆ ਦੇ ਤਿੰਨ ਗੁਣਾਂ (ਰਜੋ, ਤਮੋ, ਸਤੋ) ਵਿੱਚ ਰਹਿੰਦੇ ਜੀਵ, ਭਾਵ ਸਾਰੀ ਦੁਨੀਆ।",
+    "en": "Souls of the three kinds: those living in Maya's three qualities (rajo, tamo and sato), that is, the whole world.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the three kinds are beings living in the three gunas",
+      "type": "commentary",
+      "source": "Darpan, Ang 1391 (ਤ੍ਰਿਬਿਧਿ ਜੀਅ)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1392.5": [
+   {
+    "pa": "ਟਲ: ਭੱਟ ਕਲੵ ਦਾ ਹੀ ਇੱਕ ਹੋਰ ਨਾਂ।",
+    "en": "Tal: another name of the Bhatt Kal.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Kal's other names are Kalsahar and Tal",
+      "type": "commentary",
+      "source": "Darpan, introduction to the swayye of the Bhatts (੧੧ ਭੱਟਾਂ ਦੇ ਨਾਮ)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1392.6": [
+   {
+    "pa": "ਗੰਗਾ ਪੂਰਬ ਵੱਲ ਵਗਦੀ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ਉਸ ਨੂੰ ਪੱਛਮ ਵੱਲ ਮੋੜਨ ਦਾ ਮਤਲਬ ਹੈ ਲੋਕਾਂ ਦੇ ਮਨ ਨੂੰ ਦੁਨੀਆ ਵੱਲੋਂ ਮੋੜ ਦੇਣਾ।",
+    "en": "The Ganga flows east. By the Darpan, turning it west means turning people's minds away from the world.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the Ganga is the bent of people's minds, turned back from the world",
+      "type": "commentary",
+      "source": "Darpan, Ang 1393 (ਉਲਟਿ ਗੰਗ ਪਸ੍ਚਮਿ ਧਰੀਆ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the Ganga flows south-east across the plains to the Bay of Bengal",
+      "type": "history",
+      "source": "https://en.wikipedia.org/wiki/Ganges",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1393.1": [
+   {
+    "pa": "ਜੱਖ ਅਤੇ ਕਿੰਨਰ: ਪੁਰਾਣਾਂ ਵਿੱਚ ਦੇਵਤਿਆਂ ਤੋਂ ਹੇਠਲੇ ਦਰਜੇ ਦੇ ਜੀਵ। ਧ੍ਰੂ ਦਾ ਮੰਡਲ: ਧਰੂ ਤਾਰਾ। ਨਾਰਦ: ਵਿਸ਼ਨੂੰ ਦਾ ਭਗਤ ਰਿਸ਼ੀ। ਪ੍ਰਹਿਲਾਦ: ਦੈਂਤ ਰਾਜੇ ਹਰਣਾਖਸ਼ ਦਾ ਭਗਤ ਪੁੱਤਰ।",
+    "en": "Jakhs (Yakshas) and Kinnars: in the Puranas, beings lesser than the gods. The realm of Dhru: the Pole Star. Narad: a sage, a devotee of Vishnu. Prahlad: the devotee son of the demon king Harnakhash.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "yakshas follow Kubera, and kinnaras are demigods",
+      "type": "scripture",
+      "source": "bhagavata-purana 4.11.24, 4.1.37, 4.1.54 (as in the shared note heavenly-beings)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the realm of Dhru is the stars of the devotee Dhru; he was given the unmoving place round which the stars turn",
+      "type": "commentary",
+      "source": "Darpan, Ang 1393 (ਧ੍ਰੂ ਮੰਡਲ); bhagavata-purana 4.9.20-4.9.21, 4.12.25",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Narada is a sage and devotee of Vishnu",
+      "type": "scripture",
+      "source": "bhagavata-purana 1.6.32-1.6.33",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Prahlad, son of Hiranyakashipu, held to his devotion",
+      "type": "scripture",
+      "source": "bhagavata-purana 7.5.33-7.5.44",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1393.2": [
+   {
+    "key": "naths-siddhas",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "ambrik",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "udho-akrur"
+   }
+  ],
+  "1393.3": [
+   {
+    "pa": "ਗੰਗੇਵ ਪਿਤਾਮਹ: ਭੀਸ਼ਮ, ਗੰਗਾ ਦਾ ਪੁੱਤਰ। ਮਹਾਭਾਰਤ ਵਿੱਚ ਉਹ ਕੌਰਵਾਂ ਅਤੇ ਪਾਂਡਵਾਂ ਦਾ ਵੱਡਾ ਬਜ਼ੁਰਗ (ਪਿਤਾਮਾ) ਹੈ।",
+    "en": "Gangev Pitamah: Bhishma, the son of the Ganga. In the Mahabharata he is the grandsire of the Kauravas and the Pandavas.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Gangev Pitamah is Bhishma, the son of the Ganga",
+      "type": "commentary",
+      "source": "Darpan, Ang 1393 (ਗੰਗੇਵ ਪਿਤਾਮਹ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Bhishma, son of the Ganga, is the grandsire of the house",
+      "type": "scripture",
+      "source": "mahabharata 1.1.95, 1.1.183",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1393.4": [
+   {
+    "pa": "ਭੱਲਾ: ਗੁਰੂ ਅਮਰਦਾਸ ਜੀ ਦਾ ਗੋਤ। ਤੇਜ ਭਾਨ ਜੀ ਉਹਨਾਂ ਦੇ ਪਿਤਾ ਸਨ।",
+    "en": "Bhalla: Guru Amar Das Ji's clan. Tej Bhan Ji was his father.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Guru Amar Das Ji was of the Bhalla clan and the son of Tej Bhan",
+      "type": "commentary",
+      "source": "Darpan, Ang 1393 (ਭਲਉ ਪ੍ਰਸਿਧੁ, ਤੇਜੋ ਤਨੌ)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1394.1": [
+   {
+    "pa": "ਹਥੇਲੀ ਉੱਤੇ ਕੌਲ ਵਰਗੀ ਲਕੀਰ ਨੂੰ ਬਹੁਤ ਸ਼ੁਭ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ, ਵੱਡੀ ਦੌਲਤ ਦੀ ਨਿਸ਼ਾਨੀ। ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਇਸੇ ਕਰਕੇ ਸਿੱਧੀਆਂ (ਕਰਾਮਾਤੀ ਤਾਕਤਾਂ) ਗੁਰੂ ਜੀ ਦੇ ਸਾਹਮਣੇ ਖੜ੍ਹੀਆਂ ਹੁਕਮ ਉਡੀਕਦੀਆਂ ਹਨ।",
+    "en": "A line like a lotus on the palm is held to be very lucky, a sign of great wealth. By the Faridkot Teeka, it is because of it that the siddhis (miraculous powers) stand before the Guru, waiting for his command.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "a lotus-line on the palm is a sign of gaining great wealth",
+      "type": "tradition",
+      "source": "monier-williams, padma-rekhā",
+      "check": "confirmed"
+     },
+     {
+      "fact": "because of the lotus mark the eighteen siddhis stand before the Guru, wanting his command",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 1394 (ਬਾਰਿਜੁ ਕਰਿ ਦਾਹਿਣੈ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the lotus in the right hand is the mark of a lotus",
+      "type": "commentary",
+      "source": "Shabdarth, Ang 1394 (note 1); the Darpan has ਪਦਮ, the lotus",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1394.2": [
+   {
+    "pa": "ਜਾਲਪ (ਇਹ ਆਪਣੇ ਆਪ ਨੂੰ ਜਲੵ ਵੀ ਆਖਦਾ ਹੈ): ਭੱਟਾਂ ਵਿੱਚੋਂ ਇੱਕ।",
+    "en": "Jalap (he also calls himself Jal): one of the Bhatts.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Jalap, whose other name is Jal, is one of the Bhatts",
+      "type": "commentary",
+      "source": "Darpan, introduction to the swayye of the Bhatts (੧੧ ਭੱਟਾਂ ਦੇ ਨਾਮ)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1394.5": [
+   {
+    "pa": "ਰੁਕਮਾਂਗਦ: ਪੁਰਾਣਾਂ ਦਾ ਇੱਕ ਰਾਜਾ, ਵਿਸ਼ਨੂੰ ਦਾ ਭਗਤ। ਦਰਪਣ ਅਨੁਸਾਰ ਉਹ ਰਾਮ ਦਾ ਨਾਮ ਆਪ ਵੀ ਜਪਦਾ ਸੀ ਅਤੇ ਹੋਰਨਾਂ ਨੂੰ ਵੀ ਜਪਣ ਲਈ ਆਖਦਾ ਸੀ।",
+    "en": "Rukmangad: a king of the Puranas, a devotee of Vishnu. By the Darpan, he repeated Ram's Name himself and told others to repeat it.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "in the Narada Purana Rukmangada is a king and a devotee of Vishnu",
+      "type": "tradition",
+      "source": "https://en.wikipedia.org/wiki/Rukmangada ; https://kamakoti.org/kamakoti/details/naradapurana14.html",
+      "check": "confirmed"
+     },
+     {
+      "fact": "he repeated the Name himself and told others to",
+      "type": "commentary",
+      "source": "Darpan, Ang 1394 (meaning of ਰੁਕਮਾਂਗਦ ਕਰਤੂਤਿ)",
+      "check": "corrected",
+      "was": "the note told of his Ekadasi fast, which this line does not speak of; the line speaks of repeating Ram's Name"
+     }
+    ]
+   }
+  ],
+  "1395.1": [
+   {
+    "pa": "ਕੀਰਤ: ਭੱਟਾਂ ਵਿੱਚੋਂ ਇੱਕ।",
+    "en": "Kirat: one of the Bhatts.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Kirat is one of the Bhatts",
+      "type": "commentary",
+      "source": "Darpan, introduction to the swayye of the Bhatts (੧੧ ਭੱਟਾਂ ਦੇ ਨਾਮ)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1376.1": [
+   {
+    "key": "guru-to-kabir"
+   }
+  ],
+  "1375.15": [
+   {
+    "key": "guru-to-kabir"
+   }
+  ]
+ },
+ "dropped": {
+  "1377.13": [
+   {
+    "from": 0,
+    "why": "a list of dialect words, which the tapped word explains; who Sheikh Farid was is told instead (shared note)",
+    "en": "Farid's saloks are in Lahnda (western Punjabi). Among its words that recur in them: ku, kun to; sanda, sandi, keri of; maida mine, taida yours; vanjna to go; theena to become; han I.",
+    "pa": "ਫ਼ਰੀਦ ਜੀ ਦੇ ਸਲੋਕ ਲਹਿੰਦੀ (ਪੱਛਮੀ ਪੰਜਾਬੀ) ਬੋਲੀ ਵਿੱਚ ਹਨ। ਇਸ ਦੇ ਕੁਝ ਸ਼ਬਦ, ਜੋ ਸਲੋਕਾਂ ਵਿੱਚ ਮੁੜ ਮੁੜ ਆਉਂਦੇ ਹਨ: ਕੂ, ਕੂੰ ਨੂੰ; ਸੰਦਾ, ਸੰਦੀ, ਕੇਰੀ ਦਾ, ਦੀ; ਮੈਡਾ ਮੇਰਾ, ਤੈਡਾ ਤੇਰਾ; ਵੰਞਣਾ ਜਾਣਾ; ਥੀਣਾ ਹੋਣਾ; ਹੰ ਮੈਂ।"
+   },
+   {
+    "from": 1,
+    "why": "the meaning says it: the hour of the wedding is fixed beforehand and cannot be put off, the soul is the bride and death the groom",
+    "en": "Saaha: the day fixed for a wedding, when the bride leaves her parents' home and which cannot be put off; here the appointed hour of leaving the world.",
+    "pa": "ਸਾਹਾ: ਵਿਆਹ ਲਈ ਮਿੱਥਿਆ ਦਿਨ, ਜਿਸ ਦਿਨ ਲਾੜੀ ਪੇਕੇ ਘਰੋਂ ਤੁਰਦੀ ਹੈ ਅਤੇ ਜੋ ਟਾਲਿਆ ਨਹੀਂ ਜਾਂਦਾ; ਇੱਥੇ ਜੀਵ ਦੇ ਜਗਤ ਤੋਂ ਤੁਰਨ ਦਾ ਮਿੱਥਿਆ ਵੇਲਾ।"
+   }
+  ],
+  "1385.1": [
+   {
+    "from": 0,
+    "why": "a filler word of the refrain: how a word is used, not context",
+    "en": "Haan ki: a filler word of the refrain of these swayye, left unrendered.",
+    "pa": "ਹਾਂ ਕਿ: ਇਹਨਾਂ ਸਵਈਆਂ ਦੀ ਟੇਕ ਦਾ ਭਰਤੀ ਦਾ ਸ਼ਬਦ, ਜੋ ਅਰਥ ਵਿੱਚ ਨਹੀਂ ਲਿਆ ਗਿਆ।"
+   }
+  ],
+  "1392.3": [
+   {
+    "from": 0,
+    "why": "the meaning says it: the sixty-eight places of pilgrimage",
+    "en": "The sixty-eight places of pilgrimage: the tiraths held most holy in India.",
+    "pa": "ਅਠਾਹਠ ਤੀਰਥ: ਭਾਰਤ ਦੇ ਸਭ ਤੋਂ ਪਵਿੱਤਰ ਮੰਨੇ ਜਾਂਦੇ ਤੀਰਥ।"
+   }
+  ],
+  "1391.5": [
+   {
+    "from": 0,
+    "why": "the meaning says it: Pheru's son, Angad",
+    "en": "Baba Pheru was Guru Angad Dev Ji's father.",
+    "pa": "ਬਾਬਾ ਫੇਰੂ ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਦੇ ਪਿਤਾ ਸਨ।"
+   }
+  ]
+ },
+ "meaning_fixes": [
+  {
+   "id": "1375.7",
+   "lang": "en",
+   "line": 1,
+   "now": "the followers of the six darshanas (the six schools of philosophy) and the eighty-four Siddhas have fallen into doubt (through you).",
+   "new": "the six darshans (the six orders of holy men) and the eighty-four Siddhas have fallen into doubt (through you).",
+   "why": "ਖਟ ਦਰਸਨ beside the eighty-four Siddhas is the six orders of holy men, not the six Shastras: Darpan, Ang 1375 (ਛੇ ਭੇਖ: ਜੋਗੀ, ਜੰਗਮ, ਸਰੇਵੜੇ, ਸੰਨਿਆਸੀ, ਬੋਧੀ, ਬੈਰਾਗੀ); so also at Ang 1390",
+   "check": "confirmed"
+  },
+  {
+   "id": "1375.7",
+   "lang": "pa",
+   "line": 1,
+   "now": "ਛੇ ਦਰਸ਼ਨਾਂ (ਸ਼ਾਸਤਰਾਂ) ਵਾਲੇ ਅਤੇ ਚੌਰਾਸੀ ਸਿੱਧ (ਵੀ ਤੇਰੇ ਕਾਰਨ) ਸੰਸੇ ਵਿੱਚ ਪਏ ਹੋਏ ਹਨ।",
+   "new": "ਛੇ ਦਰਸ਼ਨ (ਸਾਧੂਆਂ ਦੇ ਛੇ ਭੇਖ) ਅਤੇ ਚੌਰਾਸੀ ਸਿੱਧ (ਵੀ ਤੇਰੇ ਕਾਰਨ) ਸੰਸੇ ਵਿੱਚ ਪਏ ਹੋਏ ਹਨ।",
+   "why": "ਖਟ ਦਰਸਨ beside the eighty-four Siddhas is the six orders of holy men, not the six Shastras: Darpan, Ang 1375 (ਛੇ ਭੇਖ: ਜੋਗੀ, ਜੰਗਮ, ਸਰੇਵੜੇ, ਸੰਨਿਆਸੀ, ਬੋਧੀ, ਬੈਰਾਗੀ); so also at Ang 1390",
+   "check": "confirmed"
+  }
+ ],
+ "new_shared": {},
+ "checked": true,
+ "applied": true
+}

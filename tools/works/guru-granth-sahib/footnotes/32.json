@@ -1,0 +1,543 @@
+{
+ "notes": {
+  "703.4": [
+   {
+    "key": "chatrik"
+   }
+  ],
+  "705.1": [
+   {
+    "key": "dharam-raj"
+   }
+  ],
+  "705.2": [
+   {
+    "key": "vaar"
+   }
+  ],
+  "706.3": [
+   {
+    "key": "womb-fire"
+   }
+  ],
+  "706.4": [
+   {
+    "key": "womb-prayer"
+   }
+  ],
+  "706.5": [
+   {
+    "key": "womb-fire"
+   }
+  ],
+  "706.11": [
+   {
+    "key": "pret"
+   }
+  ],
+  "708.2": [
+   {
+    "pa": "ਤੁੰਮਾ: ਇੱਕ ਜੰਗਲੀ ਵੇਲ ਦਾ ਫਲ, ਜੋ ਵੇਖਣ ਨੂੰ ਸੋਹਣਾ ਲੱਗਦਾ ਹੈ ਪਰ ਬਹੁਤ ਕੌੜਾ ਹੁੰਦਾ ਹੈ।",
+    "en": "The tumma (colocynth): the fruit of a wild vine, lovely to look at but very bitter.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the tumma looks lovely but is bitter, and so is worth nothing",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 708 (faridkot.txt lines 85540-85545); Darpan, Ang 403 (darpan.txt line 48202)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "it is the fruit of a wild vine",
+      "type": "history",
+      "source": "https://en.wikipedia.org/wiki/Citrullus_colocynthis (a desert vine, its fruit extremely bitter)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "key": "cowrie",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "708.6": [
+   {
+    "key": "majith",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "708.7": [
+   {
+    "key": "chatrik"
+   },
+   {
+    "key": "deer-bell",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "bee-lotus",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "708.9": [
+   {
+    "key": "chatrik"
+   },
+   {
+    "key": "deer-bell"
+   },
+   {
+    "key": "bee-lotus"
+   }
+  ],
+  "710.9": [
+   {
+    "key": "five-vices",
+    "from": [
+     0
+    ]
+   },
+   {
+    "pa": "ਹਿੰਦੂ ਗ੍ਰੰਥਾਂ ਦੀਆਂ ਕਥਾਵਾਂ: ਦੇਵਤਿਆਂ ਦੇ ਰਾਜੇ ਇੰਦਰ ਨੇ ਗੌਤਮ ਰਿਸ਼ੀ ਦੀ ਪਤਨੀ ਅਹੱਲਿਆ ਨਾਲ ਪਾਪ ਕੀਤਾ, ਅਤੇ ਰਿਸ਼ੀ ਦੇ ਸਰਾਪ ਨਾਲ ਉਸ ਦੇ ਸਰੀਰ ਉੱਤੇ ਹਜ਼ਾਰ ਨਿਸ਼ਾਨ ਪੈ ਗਏ। ਸ਼ਿਵ ਜੀ ਨੇ ਗੁੱਸੇ ਵਿੱਚ ਬ੍ਰਹਮਾ ਦੇਵਤੇ ਦਾ ਪੰਜਵਾਂ ਸਿਰ ਵੱਢ ਦਿੱਤਾ, ਅਤੇ ਉਹ ਸਿਰ ਉਹਨਾਂ ਦੇ ਹੱਥ ਨਾਲ ਚਿੰਬੜ ਗਿਆ।",
+    "en": "Stories from the Hindu scriptures: Indra, the king of the gods, sinned with Ahalya, the wife of the sage Gautam, and by the sage's curse the thousand marks came on his body. Shiva, in anger, cut off the fifth head of the god Brahma, and it stuck to his hand.",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "Indra sinned with Ahalya and Gautam cursed him",
+      "type": "scripture",
+      "source": "valmiki-ramayana bala.48.17-bala.48.33; mahabharata 13.41.21",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the curse put a thousand marks of the female organ on Indra's body",
+      "type": "scripture",
+      "source": "mahabharata 13.34.28, 13.41.21; Darpan, Ang 710 (note on ਸਹਸ ਭਗ ਗਾਂਮੀ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Shiva, angered, cut off Brahma's fifth head, and it would not leave his hand",
+      "type": "scripture",
+      "source": "shiva-purana 3.8.44-3.8.53, 3.9.3, 3.9.56-3.9.58 (by his form Bhairava), 1.8.4; Darpan, Ang 710 (note on ਸੀਸੁ ਧਰਨਿ); Faridkot Teeka, Ang 710 (in anger)",
+      "check": "corrected",
+      "was": "the cause was given as Brahma's desire for his own daughter. The Darpan and the Skanda Purana tell it so; the Shiva Purana gives Brahma's arrogant words. The Bhagavata (3.12.28-3.12.33) and the Shiva Purana (2.2.3.39) tell of the daughter with a rebuke only, no head cut off. The line needs only what all share"
+     }
+    ]
+   }
+  ],
+  "711.3": [
+   {
+    "pa": "ਸੱਪ ਦੀ ਉਮਰ ਭਾਵੇਂ ਲੰਮੀ ਹੋਵੇ, ਪਰ ਜ਼ਹਿਰ ਨਾਲ ਹੀ ਲੰਘਦੀ ਹੈ: ਦਰਪਣ ਅਨੁਸਾਰ ਉਹ ਸਾਰੀ ਉਮਰ ਆਪਣੇ ਅੰਦਰ ਜ਼ਹਿਰ ਬਣਾਉਂਦਾ ਰਹਿੰਦਾ ਹੈ; ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਉਹ ਆਪਣੇ ਜ਼ਹਿਰ ਨਾਲ ਸੜਦਾ ਰਹਿੰਦਾ ਹੈ।",
+    "en": "A snake's life may be long, but it is spent with poison: by the Darpan, all its life it goes on making poison inside itself; by the Faridkot Teeka, it goes on burning with its poison.",
+    "facts": [
+     {
+      "fact": "the snake's life may be long, but it keeps making poison within itself",
+      "type": "commentary",
+      "source": "Darpan, Ang 711 (darpan.txt lines 85825-85827)",
+      "check": "corrected",
+      "was": "the footnote said the snake 'is held to live very long'; the Darpan says only that its life may be long"
+     },
+     {
+      "fact": "it goes on burning with its poison",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 711 (faridkot.txt lines 85942-85946)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "712.1": [
+   {
+    "key": "kasumbha",
+    "from": [
+     1
+    ]
+   }
+  ],
+  "714.3": [
+   {
+    "pa": "ਪਿੱਤ ਅਤੇ ਵਾਈ: ਪੁਰਾਣੀ ਵੈਦਗੀ ਸਰੀਰ ਵਿੱਚ ਤਿੰਨ ਦੋਸ਼ ਗਿਣਦੀ ਹੈ: ਪਿੱਤ (ਗਰਮੀ), ਵਾਈ ਅਤੇ ਬਲਗ਼ਮ। ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਇਹਨਾਂ ਦੇ ਵਿਗੜਨ ਨਾਲ ਬੰਦਾ ਬੀਮਾਰ ਹੁੰਦਾ ਹੈ।",
+    "en": "Bile and wind: old Indian medicine counts three humours in the body: bile (heat), wind and phlegm. When they go wrong, people are held to fall ill.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "bile, wind and phlegm are the three humours, whose disorder is disease",
+      "type": "language",
+      "source": "monier-williams, pitta, doṣa and tridoṣa (citing Suśruta)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "key": "three-fevers",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "717.5": [
+   {
+    "key": "four-padarath",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "kamdhen",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "parjat",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "718.3": [
+   {
+    "key": "ekadasi",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "718.4": [
+   {
+    "key": "three-gunas",
+    "from": [
+     0
+    ]
+   },
+   {
+    "pa": "ਗੋਕਲ: ਉਹ ਪਿੰਡ ਜਿੱਥੇ ਕ੍ਰਿਸ਼ਨ ਜੀ ਪਲੇ; ਸ਼ਿਆਮ (ਸਾਂਵਲਾ) ਉਹਨਾਂ ਦਾ ਨਾਂ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ਸ਼ਬਦ ਇਹ ਕਹਿੰਦਾ ਹੈ: ਜਿਵੇਂ ਹਰ ਚੀਜ਼ ਆਪਣੀ ਥਾਂ ਤੋਂ ਮਿਲਦੀ ਹੈ, ਉਸੇ ਤਰ੍ਹਾਂ ਪ੍ਰਭੂ ਸੰਤਾਂ ਦੇ ਹਿਰਦੇ ਵਿੱਚੋਂ ਮਿਲਦਾ ਹੈ।",
+    "en": "Gokul: the village where Krishna grew up; Shyam (the dark one) is a name of his. By the Darpan, the shabad says: as each thing is found in its own place, so God is found in the hearts of the Sants.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Krishna was brought up in Gokul",
+      "type": "scripture",
+      "source": "bhagavata-purana 10.5.18-10.5.19, 10.8.16, 10.8.21",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Shyam, the dark one, is Krishna",
+      "type": "commentary",
+      "source": "Darpan, Ang 718 (ਗੋਕਲ ਵਿੱਚ ਕ੍ਰਿਸ਼ਨ ਜੀ); bhagavata-purana 10.8.13",
+      "check": "confirmed"
+     },
+     {
+      "fact": "each thing is met with in its own place; the maker of the play is in the Sants' hearts",
+      "type": "commentary",
+      "source": "Darpan, Ang 718 (darpan.txt lines 86610-86635)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "719.1": [
+   {
+    "key": "thirty-three-crore",
+    "from": [
+     2
+    ]
+   },
+   {
+    "key": "heavenly-beings",
+    "from": [
+     2
+    ]
+   }
+  ],
+  "719.3": [
+   {
+    "pa": "ਪੰਜ ਤੱਤ: ਧਰਤੀ, ਪਾਣੀ, ਅੱਗ, ਹਵਾ ਅਤੇ ਆਕਾਸ਼; ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਸਾਰੀ ਦੁਨੀਆ ਇਹਨਾਂ ਤੋਂ ਬਣੀ ਹੈ। ਪੰਜ ਗੁਣ, ਦਰਪਣ ਅਨੁਸਾਰ: ਪਾਣੀ ਵਿੱਚ ਸੁਆਦ, ਅੱਗ ਵਿੱਚ ਰੂਪ, ਧਰਤੀ ਵਿੱਚ ਗੰਧ, ਹਵਾ ਵਿੱਚ ਛੋਹ ਅਤੇ ਆਕਾਸ਼ ਵਿੱਚ ਆਵਾਜ਼।",
+    "en": "The five elements: earth, water, fire, air and ether; the whole world is held to be made of them. The five qualities, by the Darpan: taste in water, form in fire, smell in earth, touch in air and sound in ether.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the five elements and the quality in each",
+      "type": "commentary",
+      "source": "Darpan, Ang 719 (word notes on ਪੰਚ ਤਤੁ and ਪੰਚ ਧਾਤੂ, darpan.txt lines 86680-86681)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the world is made of these five elements",
+      "type": "scripture",
+      "source": "guru-granth-sahib 719.3; Darpan, Ang 719 (ਪੰਜ ਤੱਤਾਂ ਦਾ ਜਗਤ-ਖਿਲਾਰਾ)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "720.2": [
+   {
+    "key": "womb-prayer"
+   }
+  ],
+  "721.1": [
+   {
+    "key": "azrail",
+    "from": [
+     1
+    ]
+   }
+  ],
+  "721.2": [
+   {
+    "pa": "ਜਿਹੜੇ ਲੋਕ ਜਾਤ ਦੀ ਭਿੱਟ ਮੰਨਦੇ ਸਨ, ਉਹ ਵੀ ਘਿਉ, ਰੇਸ਼ਮ, ਕੇਸਰ ਅਤੇ ਕਸਤੂਰੀ ਵਰਗੀਆਂ ਚੀਜ਼ਾਂ ਨੂੰ ਭਿੱਟੀਆਂ ਨਹੀਂ ਸਨ ਮੰਨਦੇ, ਭਾਵੇਂ ਕਿਸੇ ਵੀ ਜਾਤ ਦੇ ਬੰਦੇ ਦਾ ਹੱਥ ਲੱਗਾ ਹੋਵੇ।",
+    "en": "Even people who believed in pollution by touch did not count such things as ghee, silk, saffron and musk as polluted, whatever the caste of the hands that had touched them.",
+    "facts": [
+     {
+      "fact": "no one asks whose hands have touched silk or the ghee vessel; no one holds saffron, flowers, musk or gold to be polluted",
+      "type": "commentary",
+      "source": "Darpan, Ang 721 (ਇਹਨਾਂ ਦੀ ਭਿੱਟ ਕੋਈ ਨਹੀਂ ਮੰਨਦਾ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "they do not become impure by a low-caste person's hand",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 721 (faridkot.txt lines 86918-86932)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "721.3": [
+   {
+    "pa": "ਪਾਹ: ਲੂਣ, ਸੋਡੇ ਜਾਂ ਫਟਕੜੀ ਦਾ ਪਾਣੀ, ਜਿਸ ਵਿੱਚ ਰੰਗਣ ਤੋਂ ਪਹਿਲਾਂ ਕੱਪੜਾ ਡੋਬਿਆ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਜੋ ਰੰਗ ਪੱਕਾ ਚੜ੍ਹੇ।",
+    "en": "The mordant (paah): water with salt, soda or alum, in which cloth is dipped before dyeing so that the colour holds fast.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "cloth is dipped in salt, alum or soda boiled in water before a fast dye is put on it",
+      "type": "commentary",
+      "source": "Darpan, Ang 721-722 (note on ਪਾਹ)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "key": "majith",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "722.2": [
+   {
+    "pa": "ਲਾਲੋ: ਸੈਦਪੁਰ (ਹੁਣ ਐਮਨਾਬਾਦ) ਦਾ ਇੱਕ ਤਰਖਾਣ। ਪਰੰਪਰਾ ਅਨੁਸਾਰ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਉਸ ਦੇ ਘਰ ਠਹਿਰੇ ਸਨ, ਅਤੇ ਇਹ ਸ਼ਬਦ ਉਸੇ ਨੂੰ ਕਿਹਾ ਹੈ।",
+    "en": "Lalo: a carpenter of Saidpur (now Eminabad). By tradition Guru Nanak Dev Ji stayed at his house, and this shabad is spoken to him.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Bhai Lalo was a carpenter of Saidpur with whom Guru Nanak Dev Ji stayed",
+      "type": "tradition",
+      "source": "https://eos.learnpunjabi.org/LALO%20BHAI.html ; https://www.sikhiwiki.org/index.php/Gurdwara_Khuhi_Bhai_Lalo",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the shabad is spoken to Bhai Lalo at Saidpur",
+      "type": "commentary",
+      "source": "Darpan and Faridkot Teeka, Ang 722 (the Encyclopaedia of Sikhism calls it a conjecture, so the footnote says 'by tradition')",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "key": "babur",
+    "from": [
+     0
+    ]
+   },
+   {
+    "pa": "ਅਠੱਤਰ ਅਤੇ ਸਤਾਨਵੇਂ ਸਾਲ ਹਨ, ਜਿਨ੍ਹਾਂ ਦੇ ਦੋ ਅਰਥ ਕੀਤੇ ਜਾਂਦੇ ਹਨ। ਦਰਪਣ ਅਨੁਸਾਰ ਬਿਕ੍ਰਮੀ ਸੰਮਤ ੧੫੭੮ ਅਤੇ ੧੫੯੭ (੧੫੨੧ ਅਤੇ ੧੫੪੦): ਸੂਰਮਾ ਸ਼ੇਰ ਸ਼ਾਹ ਸੂਰੀ ਹੈ, ਜਿਸ ਨੇ ੧੫੪੦ ਵਿੱਚ ਬਾਬਰ ਦੇ ਪੁੱਤਰ ਹਮਾਯੂੰ ਨੂੰ ਕੱਢ ਦਿੱਤਾ। ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਸੰਮਤ ੧੫੭੮ ਅਤੇ ੧੭੯੭ (੧੫੨੧ ਅਤੇ ੧੭੪੦): ਸੂਰਮਾ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਦਾ ਖ਼ਾਲਸਾ ਹੈ।",
+    "en": "Seventy-eight and ninety-seven are years, read in two ways. By the Darpan, 1578 and 1597 Bikrami (1521 and 1540): the man of valour is Sher Shah Suri, who in 1540 drove out Babur's son Humayun. By the Faridkot Teeka, 1578 and 1797 Bikrami (1521 and 1740): the man of valour is the Khalsa of Guru Gobind Singh Ji.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the years are 1578 and 1597 Bikrami (1521 and 1540), and the man of valour is Sher Shah Suri",
+      "type": "commentary",
+      "source": "Darpan, Ang 723 (darpan.txt lines 87000-87010)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Sher Shah Suri defeated Humayun, son of Babur, at Kannauj in May 1540, and Humayun went into exile",
+      "type": "history",
+      "source": "https://en.wikipedia.org/wiki/Humayun ; https://en.wikipedia.org/wiki/Sher_Shah_Suri",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the years are 1578 and 1797 Bikrami (1740, by the same count of 57 years) and the disciple of the man is the Khalsa of Guru Gobind Singh Ji",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 723 (faridkot.txt lines 87111-87124; it also gives a second reading: the man is Guru Tegh Bahadur Ji, his disciple Guru Gobind Singh Ji)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "723.3": [
+   {
+    "key": "azrail"
+   },
+   {
+    "pa": "ਮੁਰਦਾਰ: ਆਪੇ ਮਰੇ ਪਸ਼ੂ ਦਾ ਮਾਸ, ਜੋ ਇਸਲਾਮ ਵਿੱਚ ਹਰਾਮ ਹੈ (ਖਾਣਾ ਮਨ੍ਹਾ ਹੈ)। ਦਰਪਣ ਅਨੁਸਾਰ ਇੱਥੇ ਮੁਰਦਾਰ ਖਾਣ ਦਾ ਮਤਲਬ ਪਰਾਇਆ ਹੱਕ ਖੋਹਣਾ ਹੈ।",
+    "en": "Carrion (murdar): the flesh of an animal that has died of itself, which Islam forbids people to eat. By the Darpan, to eat carrion here is to seize what belongs to others.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "carrion is forbidden food in Islam",
+      "type": "scripture",
+      "source": "Quran 5:3, https://quran.com/5/3; platts, murdār (carrion)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "murdar here is the forbidden, the taking of what is another's due",
+      "type": "commentary",
+      "source": "Darpan, Ang 723 (word note and ਅਰਥ of the Rahao)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "724.2": [
+   {
+    "key": "azrail"
+   }
+  ]
+ },
+ "dropped": {
+  "711.2": [
+   {
+    "from": 0,
+    "why": "the name of a form of hymn (two stanzas): a term whose tapped word meaning is enough, as at 53.1",
+    "en": "Dupade (du, two; pad, stanza): hymns of two stanzas.",
+    "pa": "ਦੁਪਦੇ (ਦੁ, ਦੋ; ਪਦ, ਬੰਦ): ਦੋ ਬੰਦਾਂ ਵਾਲੇ ਸ਼ਬਦ।"
+   }
+  ],
+  "712.1": [
+   {
+    "from": 0,
+    "why": "the name of a form of hymn (four stanzas): a term whose tapped word meaning is enough, as at 53.1",
+    "en": "Chaupade (chau, four; pad, stanza): hymns of four stanzas.",
+    "pa": "ਚਉਪਦੇ (ਚਉ, ਚਾਰ; ਪਦ, ਬੰਦ): ਚਾਰ ਬੰਦਾਂ ਵਾਲੇ ਸ਼ਬਦ।"
+   }
+  ],
+  "719.1": [
+   {
+    "from": 0,
+    "why": "the name of a form of hymn (two stanzas): a term whose tapped word meaning is enough, as at 53.1",
+    "en": "Dupade (du, two; pad, stanza): hymns of two stanzas.",
+    "pa": "ਦੁਪਦੇ (ਦੁ, ਦੋ; ਪਦ, ਬੰਦ): ਦੋ ਬੰਦਾਂ ਵਾਲੇ ਸ਼ਬਦ।"
+   },
+   {
+    "from": 1,
+    "why": "a plain name of God, or a term: the tapped word explains it",
+    "en": "Riddhis and siddhis: wealth and the miraculous powers of yoga.",
+    "pa": "ਰਿੱਧੀਆਂ ਸਿੱਧੀਆਂ: ਧਨ-ਪਦਾਰਥ ਅਤੇ ਜੋਗ ਦੀਆਂ ਕਰਾਮਾਤੀ ਸ਼ਕਤੀਆਂ।"
+   }
+  ],
+  "715.4": [
+   {
+    "from": 0,
+    "why": "a list of word glosses (crazed, fish, the body, the store); the meaning says each of them",
+    "en": "This shabad is in the speech of Rajasthan (Marwari): ri, ro of; thare your; gahilaro crazed; dihar fish; kaithai from where; gaath the body; lahna the share written in one's lot; gaathri the bundle, the store.",
+    "pa": "ਇਹ ਸ਼ਬਦ ਰਾਜਸਥਾਨ ਦੀ (ਮਾਰਵਾੜੀ) ਬੋਲੀ ਵਿੱਚ ਹੈ: ਰੀ, ਰੋ ਦੀ, ਦਾ; ਥਾਰੇ ਤੇਰੇ; ਗਹਿਲੜੋ ਝੱਲਾ; ਡੀਹਰ ਮੱਛੀ; ਕੈਠੈ ਕਿੱਥੋਂ; ਗਾਥੁ ਸਰੀਰ; ਲਹਣਾ ਭਾਗਾਂ ਵਿੱਚ ਲਿਖਿਆ ਹਿੱਸਾ; ਗਾਠੜੀ ਗੰਢ, ਖ਼ਜ਼ਾਨਾ।"
+   }
+  ],
+  "724.2": [
+   {
+    "from": 0,
+    "why": "a list of Persian and Arabic word glosses; the meaning says each of them",
+    "en": "Persian and Arabic words: mustak (longing), din duniya (faith and the world), khalak (creation), pak (pure, untouched), yar (friend), gunah (sins), afu (pardoned), didar (sight), filhal (for the moment).",
+    "pa": "ਫ਼ਾਰਸੀ-ਅਰਬੀ ਸ਼ਬਦ: ਮੁਸਤਾਕੁ (ਤਾਂਘੀ), ਦੀਨ ਦੁਨੀਆ (ਧਰਮ ਅਤੇ ਸੰਸਾਰ), ਖਲਕ (ਖ਼ਲਕਤ), ਪਾਕੁ (ਪਵਿੱਤਰ, ਨਿਰਲੇਪ), ਯਾਰੁ (ਮਿੱਤਰ), ਗੁਨਹ (ਗੁਨਾਹ, ਪਾਪ), ਆਫੂ (ਮਾਫ਼), ਦੀਦਾਰੁ (ਦਰਸ਼ਨ), ਫਿਲਹਾਲ (ਹੁਣ ਲਈ, ਥੋੜ੍ਹ-ਚਿਰਾ)।"
+   }
+  ],
+  "724.3": [
+   {
+    "from": 0,
+    "why": "a list of Persian word glosses; the meaning says each of them",
+    "en": "Persian words: miran (chief), danan (wise), dil soch (purifier of the heart), muhabate (love of you), bandi moch (freer of captives), didane didar (beholding the sight), dastgiri (taking the hand, help), dilavar (brave), khalak (the Creator).",
+    "pa": "ਫ਼ਾਰਸੀ ਸ਼ਬਦ: ਮੀਰਾਂ (ਸਰਦਾਰ), ਦਾਨਾਂ (ਸਿਆਣਾ), ਦਿਲ ਸੋਚ (ਦਿਲ ਨੂੰ ਪਵਿੱਤਰ ਕਰਨ ਵਾਲਾ), ਮੁਹਬਤੇ (ਤੇਰੀ ਮੁਹੱਬਤ), ਬੰਦੀ ਮੋਚ (ਕੈਦ ਤੋਂ ਛੁਡਾਉਣ ਵਾਲਾ), ਦੀਦਨੇ ਦੀਦਾਰ (ਦਰਸ਼ਨ ਕਰਨਾ), ਦਸ੍ਤਗੀਰੀ (ਹੱਥ ਫੜਨਾ, ਸਹਾਇਤਾ), ਦਿਲਾਵਰ (ਸੂਰਮਾ), ਖਾਲਕ (ਰਚਣਹਾਰ)।"
+   }
+  ],
+  "705.1": [
+   {
+    "from": 0,
+    "why": "a plain name of God, or a term: the tapped word explains it",
+    "en": "Sridhar (he who holds Sri, Lakshmi): a name of Vishnu; in Gurbani, a name of God.",
+    "pa": "ਸ੍ਰੀਧਰ (ਸ੍ਰੀ ਅਰਥਾਤ ਲੱਛਮੀ ਨੂੰ ਧਾਰਨ ਵਾਲਾ): ਵਿਸ਼ਨੂੰ ਦਾ ਨਾਮ; ਗੁਰਬਾਣੀ ਵਿੱਚ ਪ੍ਰਭੂ ਦਾ ਨਾਮ।"
+   }
+  ],
+  "722.1": [
+   {
+    "from": 0,
+    "why": "a plain name of God, or a term: the tapped word explains it",
+    "en": "The nine treasures (nidhis): by tradition, the nine treasures of Kuber, the god of wealth; that is, all the riches of the world.",
+    "pa": "ਨੌਂ ਨਿਧੀਆਂ: ਪਰੰਪਰਾ ਅਨੁਸਾਰ ਧਨ ਦੇ ਦੇਵਤੇ ਕੁਬੇਰ ਦੇ ਨੌਂ ਖ਼ਜ਼ਾਨੇ, ਭਾਵ ਸੰਸਾਰ ਦੇ ਸਾਰੇ ਪਦਾਰਥ।"
+   }
+  ],
+  "703.4": [
+   {
+    "from": 0,
+    "why": "the meaning says it: 'O friend, you have enjoyed (union with) the Darling: I ask you, tell me', and '(The happy soul-bride says:)'; the rest was a list of Lahnda word glosses",
+    "en": "In this chhant the soul-bride who seeks the Lord speaks with a friend of the Sangat who has met the Husband. Several words are of the Lahnda (western Punjabi) speech: mu I, me; hik one; dun than; maida my; denhia I would give; dikha I may see; ghidhi took; neesi not.",
+    "pa": "ਇਸ ਛੰਤ ਵਿੱਚ ਪ੍ਰਭੂ ਨੂੰ ਲੱਭਦੀ ਜੀਵ-ਇਸਤਰੀ ਆਪਣੀ ਸਖੀ (ਸਤਸੰਗੀ ਸੱਜਣ) ਨਾਲ ਗੱਲ ਕਰਦੀ ਹੈ, ਜੋ ਪਤੀ ਨੂੰ ਮਿਲ ਚੁੱਕੀ ਹੈ। ਕਈ ਸ਼ਬਦ ਲਹਿੰਦੀ ਬੋਲੀ ਦੇ ਹਨ: ਮੂ ਮੈਂ, ਮੈਨੂੰ; ਹਿਕ ਇੱਕ; ਡੂੰ ਤੋਂ; ਮੈਡਾ ਮੇਰਾ; ਡੇਂਹੀਆ ਦੇ ਦਿਆਂ; ਡਿਖਾ ਵੇਖਾਂ; ਘਿਧੀ ਲੈ ਲਈ; ਨੀਸੀ ਨਹੀਂ।"
+   }
+  ],
+  "705.2": [
+   {
+    "from": 0,
+    "why": "which speech the saloks are in (Sahaskriti), and word glosses; the heading's meaning already says the vaar is Guru Arjan Dev Ji's, with saloks. The Darpan calls all its saloks Sahaskriti, not only the first of each pair",
+    "en": "In this vaar each pauri is preceded by two saloks: the first in Sahaskriti, a Sanskrit-coloured idiom (simrant, they remember; parmesurah, the Supreme God), the second in plainer speech, often Lahnda (habh for sabh, all; vasando, dwelling).",
+    "pa": "ਇਸ ਵਾਰ ਵਿੱਚ ਹਰ ਪਉੜੀ ਤੋਂ ਪਹਿਲਾਂ ਦੋ ਸਲੋਕ ਹਨ: ਪਹਿਲਾ ਸਹਸਕ੍ਰਿਤੀ ਵਿੱਚ, ਜੋ ਸੰਸਕ੍ਰਿਤ-ਰੰਗੀ ਬੋਲੀ ਹੈ (ਸਿਮਰੰਤਿ, ਸਿਮਰਦੇ ਹਨ; ਪਰਮੇਸੁਰਹ, ਪਰਮੇਸਰ), ਦੂਜਾ ਸਾਦੀ ਬੋਲੀ ਵਿੱਚ, ਅਕਸਰ ਲਹਿੰਦੀ ਵਿੱਚ (ਸਭ ਦੀ ਥਾਂ ਹਭ; ਵਸੰਦੋ, ਵੱਸਦਾ)।"
+   }
+  ],
+  "721.1": [
+   {
+    "from": 0,
+    "why": "a list of Persian word glosses; the meaning says each of them. That Persian was the court's language then is not certain: Wikipedia says the Lodis' courts began to use Hindavi",
+    "en": "This shabad is in Persian: yak araj guftam pesi to (I have made one plea before you), dar gos kun (give ear), haka (true), kabir (great), karim (gracious), be-aib (without flaw), parvadgar (the Sustainer), mukame fani (a place that passes away), tahkik (for certain), dani (know), mam sar mui (the hair of my head), giraftah (seized), hechi na (nothing at all), jan pisar padar biradaran (wife, son, father, brothers), kas nes dastangir (there is none to take one's hand), biaftam (I fell), sab roj (night and day), hava (craving), gahe na (never), ahval (state), badbakhat (ill-starred), ham chu (one like me), bakhil (a backbiter), ghafil (heedless), benajar (shameless), bebak (fearless), bugoyad (says), tura (to you), pa khak (the dust of the feet).",
+    "pa": "ਇਹ ਸ਼ਬਦ ਫ਼ਾਰਸੀ ਵਿੱਚ ਹੈ: ਯਕ ਅਰਜ ਗੁਫਤਮ ਪੇਸਿ ਤੋ (ਤੇਰੇ ਅੱਗੇ ਮੈਂ ਇੱਕ ਅਰਜ਼ ਕੀਤੀ ਹੈ), ਦਰ ਗੋਸ ਕੁਨ (ਕੰਨ ਧਰ), ਹਕਾ (ਸੱਚਾ), ਕਬੀਰ (ਵੱਡਾ), ਕਰੀਮ (ਬਖ਼ਸ਼ਣਹਾਰ), ਬੇਐਬ (ਨਿਰਦੋਸ਼), ਪਰਵਦਗਾਰ (ਪਾਲਣਹਾਰ), ਮੁਕਾਮੇ ਫਾਨੀ (ਫ਼ਨਾਹ ਹੋਣ ਵਾਲਾ ਟਿਕਾਣਾ), ਤਹਕੀਕ (ਪੱਕਾ, ਸੱਚ), ਦਾਨੀ (ਜਾਣ), ਮਮ ਸਰ ਮੂਇ (ਮੇਰੇ ਸਿਰ ਦੇ ਵਾਲ), ਗਿਰਫਤਹ (ਫੜੇ ਹੋਏ), ਹੇਚਿ ਨ (ਕੁਝ ਵੀ ਨਹੀਂ), ਜਨ ਪਿਸਰ ਪਦਰ ਬਿਰਾਦਰਾਂ (ਵਹੁਟੀ, ਪੁੱਤਰ, ਪਿਉ, ਭਰਾ), ਕਸ ਨੇਸ ਦਸਤੰਗੀਰ (ਕੋਈ ਹੱਥ ਫੜਨ ਵਾਲਾ ਨਹੀਂ), ਬਿਅਫਤਮ (ਮੈਂ ਡਿੱਗਾ), ਸਬ ਰੋਜ (ਰਾਤ ਦਿਨ), ਹਵਾ (ਹਿਰਸ), ਗਾਹੇ ਨ (ਕਦੇ ਨਹੀਂ), ਅਹਵਾਲ (ਹਾਲ), ਬਦਬਖਤ (ਭੈੜੇ ਭਾਗਾਂ ਵਾਲਾ), ਹਮ ਚੁ (ਮੇਰੇ ਵਰਗਾ), ਬਖੀਲ (ਚੁਗ਼ਲਖ਼ੋਰ), ਗਾਫਿਲ (ਬੇਪਰਵਾਹ), ਬੇਨਜਰ (ਬੇਸ਼ਰਮ), ਬੇਬਾਕ (ਬੇਖ਼ੌਫ਼), ਬੁਗੋਯਦ (ਆਖਦਾ ਹੈ), ਤੁਰਾ (ਤੈਨੂੰ), ਪਾ ਖਾਕ (ਪੈਰਾਂ ਦੀ ਖ਼ਾਕ)।"
+   }
+  ],
+  "721.2": [
+   {
+    "from": 0,
+    "why": "the meaning says it: the bhang, the pouch that holds it, being drunk on it, the begging bowl; no source found that ascetics of the time carried bhang so",
+    "en": "Bhang: cannabis, which some ascetics carry in a pouch for its intoxication; kasa: the begging bowl. The shabad takes these ascetics' things to picture the beggar at the Lord's door.",
+    "pa": "ਭੰਗ: ਜਿਸ ਦਾ ਨਸ਼ਾ ਕਈ ਸਾਧੂ ਗੁੱਥੀ ਵਿੱਚ ਰੱਖ ਕੇ ਲੈਂਦੇ ਹਨ; ਕਾਸਾ: ਮੰਗਣ ਵਾਲਾ ਪਿਆਲਾ। ਇਸ ਸ਼ਬਦ ਵਿੱਚ ਇਹਨਾਂ ਸਾਧੂਆਂ ਦੇ ਸਾਮਾਨ ਦੇ ਨਾਂ ਲੈ ਕੇ ਪ੍ਰਭੂ ਦੇ ਦਰ ਦੇ ਮੰਗਤੇ ਦਾ ਰੂਪ ਦੱਸਿਆ ਹੈ।"
+   }
+  ]
+ },
+ "meaning_fixes": [],
+ "new_shared": {},
+ "checked": true,
+ "applied": true
+}

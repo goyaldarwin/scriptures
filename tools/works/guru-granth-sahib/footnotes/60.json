@@ -1,0 +1,613 @@
+{
+ "notes": {
+  "1308.2": [
+   {
+    "key": "unstruck-sound",
+    "from": [
+     1
+    ]
+   }
+  ],
+  "1308.3": [
+   {
+    "key": "dhru",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "prahlad",
+    "from": [
+     0
+    ]
+   },
+   {
+    "pa": "ਬ੍ਰਹਮਾ ਅਤੇ ਬਿਆਸ: ਪੁਰਾਣਾਂ ਦੀ ਕਥਾ ਵਿੱਚ ਬ੍ਰਹਮਾ ਉਸ ਕੰਵਲ ਵਿੱਚੋਂ ਜੰਮਿਆ ਜੋ ਵਿਸ਼ਨੂੰ ਦੀ ਧੁੰਨੀ ਵਿੱਚੋਂ ਉੱਗਿਆ ਸੀ। ਬਿਆਸ (ਵਿਆਸ) ਉਹ ਰਿਸ਼ੀ ਹੈ ਜਿਸ ਨੇ ਵੇਦਾਂ ਨੂੰ ਤਰਤੀਬ ਦਿੱਤੀ ਮੰਨੀ ਜਾਂਦੀ ਹੈ; ਮਹਾਭਾਰਤ ਦੀ ਕਥਾ ਵਿੱਚ ਉਸ ਦੀ ਮਾਂ ਸਤਿਆਵਤੀ (ਮਛੋਦਰੀ) ਮੱਛੀ ਦੇ ਢਿੱਡ ਵਿੱਚੋਂ ਨਿਕਲੀ ਸੀ।",
+    "en": "Brahma and Vyas: in the Puranas' story Brahma was born from a lotus that grew out of Vishnu's navel. Vyas is the sage held to have put the Vedas in order; in the Mahabharata's story his mother, Satyavati (Machhodari), was found inside a fish.",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "Brahma was born in the lotus that came out of Vishnu's navel",
+      "type": "scripture",
+      "source": "bhagavata-purana 3.8.13-3.8.15",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Vyas divided the Veda into four",
+      "type": "scripture",
+      "source": "bhagavata-purana 1.4.19",
+      "check": "confirmed"
+     },
+     {
+      "fact": "a girl, Satyavati, was taken from the belly of a fish, and she bore Vyas",
+      "type": "scripture",
+      "source": "mahabharata 1.63.61-1.63.67, 1.63.84-1.63.86",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the fish here is Machhodari, whose son Vyas is held to be",
+      "type": "commentary",
+      "source": "Darpan, Ang 1309 (ਮੀਨ); Faridkot Teeka, Ang 1309 (faridkot.txt line 154870)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "pa": "ਸੁਕ (ਸੁਕਦੇਵ) ਬਿਆਸ ਰਿਸ਼ੀ ਦਾ ਪੁੱਤਰ ਅਤੇ ਬ੍ਰਾਹਮਣ ਸੀ; ਰਾਜਾ ਜਨਕ ਖੱਤਰੀ ਸੀ, ਜੋ ਜਾਤ ਬ੍ਰਾਹਮਣ ਤੋਂ ਨੀਵੀਂ ਗਿਣੀ ਜਾਂਦੀ ਸੀ। ਟੀਕਿਆਂ ਅਨੁਸਾਰ ਸੁਕ ਉਸ ਕੋਲ ਸਿੱਖਿਆ ਲੈਣ ਆਇਆ, ਤਾਂ ਉਸ ਨੂੰ ਬਾਹਰ ਖੜ੍ਹਾ ਰੱਖਿਆ ਗਿਆ, ਅਤੇ ਖਾਣਾ ਖਾ ਚੁੱਕੇ ਲੋਕਾਂ ਦੀਆਂ ਜੂਠੀਆਂ ਪੱਤਲਾਂ ਉਸ ਦੇ ਸਿਰ ਉੱਤੇ ਡਿੱਗੀਆਂ। ਨੌਂ ਮੁਨੀ: ਪੁਰਾਣਾਂ ਦੇ ਨੌਂ ਰਿਸ਼ੀ ਭਰਾ, ਜਿਨ੍ਹਾਂ ਅੱਗੇ ਰਾਜੇ ਨਿਮੀ ਨੇ ਸਿਰ ਨਿਵਾਇਆ; ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਉਹਨਾਂ ਦੀ ਧੂੜ ਲੈਣ ਵਾਲਾ ਜਨਕ ਉਹੀ ਹੈ।",
+    "en": "Suk (Shukdev), the son of the sage Vyas, was a Brahmin; King Janak was a Khatri, a caste counted lower. By the commentaries, Suk came to him to be taught and was kept standing outside, and the used leaf-plates of those who had eaten fell on his head. The nine sages: nine brothers in the Puranas, to whom King Nimi bowed; by the Faridkot Teeka, he is the Janak who takes their dust.",
+    "from": [
+     2
+    ],
+    "facts": [
+     {
+      "fact": "Shukdev, a Brahmin, came to King Janak to learn devotion; he was kept standing outside while the meal was served, and the leavings on people's leaf-plates fell on his head",
+      "type": "commentary",
+      "source": "Darpan, Ang 1309 (the meaning of stanza 7)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Janak was a Khatri; he had Shukdev kept outside to test him, and the used leaf-plates were thrown over the wall",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 1309 (faridkot.txt lines 154874-154883)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Shukdev, the son of Vyas, was sent by his father to King Janak to learn",
+      "type": "scripture",
+      "source": "mahabharata 12.325.5-12.325.7, 12.326.10-12.326.11",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the pupil's own caste was the higher and his guru's the lower",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 1309, on ਜਾਤ ਨਜਾਤਿ (faridkot.txt lines 154874-154876)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "nine brothers became sages; King Nimi of Videha rose for them at his sacrifice, worshipped them and bowed low",
+      "type": "scripture",
+      "source": "bhagavata-purana 11.2.20-11.2.27",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the Janak here is Nimi, who rose from the throne and put the dust of the nine sages on his face",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 1309 (faridkot.txt lines 154885-154888)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1309.1": [
+   {
+    "key": "sheshnag",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "bidar",
+    "from": [
+     1
+    ]
+   },
+   {
+    "key": "bhagat-kabir",
+    "from": [
+     2
+    ]
+   }
+  ],
+  "1310.1": [
+   {
+    "key": "kora"
+   },
+   {
+    "key": "three-gunas",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "unstruck-sound"
+   }
+  ],
+  "1310.2": [
+   {
+    "key": "garur",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1311.1": [
+   {
+    "key": "prahlad"
+   },
+   {
+    "key": "ambrik",
+    "from": [
+     0
+    ]
+   },
+   {
+    "pa": "ਨਾਦ: ਉਹ ਆਵਾਜ਼ ਜੋ ਜੋਗੀ ਆਪਣੀ ਸਿੰਙੀ (ਸਿੰਗ ਦਾ ਛੋਟਾ ਵਾਜਾ) ਵਜਾ ਕੇ ਕੱਢਦੇ ਹਨ। ਵੇਦ: ਹਿੰਦੂਆਂ ਦੇ ਚਾਰ ਧਰਮ-ਗ੍ਰੰਥ, ਜੋ ਪੰਡਿਤ ਪੜ੍ਹਦੇ ਹਨ।",
+    "en": "Naad: the sound yogis raise by blowing their small horn (singi). The Veda: the four holy books of the Hindus, which pandits read.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the Naad is the yogis' blowing of the singi; the pandits read the Vedas",
+      "type": "commentary",
+      "source": "Darpan, Ang 1058 (ਨਾਦ; the meaning of stanza 1)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the Vedas are four",
+      "type": "scripture",
+      "source": "bhagavata-purana 1.4.19-1.4.20",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the singi is a small horn that yogis blow",
+      "type": "commentary",
+      "source": "Darpan, glosses of ਸਿੰਙੀ (darpan.txt lines 25063, 87959, 107496)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1312.2": [
+   {
+    "key": "vaar"
+   },
+   {
+    "pa": "ਮੂਸਾ: ਕਹਿੰਦੇ ਹਨ ਕਿ ਉਹ ਇੱਕ ਸੂਰਮਾ ਸੀ, ਜਿਸ ਦੀ ਮੰਗੇਤਰ ਕਿਸੇ ਰਾਜੇ ਨਾਲ ਵਿਆਹੀ ਗਈ। ਮੂਸੇ ਨੇ ਲੜਾਈ ਵਿੱਚ ਰਾਜੇ ਨੂੰ ਫੜ ਲਿਆ, ਪਰ ਫਿਰ ਦੋਹਾਂ ਨੂੰ ਇੱਜ਼ਤ ਨਾਲ ਮੋੜ ਦਿੱਤਾ। ਢਾਡੀ ਇਸ ਦੀ ਵਾਰ ਗਾਉਂਦੇ ਸਨ; ਗੁਰੂ ਜੀ ਦੀ ਇਹ ਵਾਰ ਉਸੇ ਸੁਰ (ਧੁਨੀ) ਉੱਤੇ ਗਾਉਣੀ ਹੈ।",
+    "en": "Musa: by tradition a warrior whose betrothed was married to a king. Musa fought the king and captured him, but then sent the two of them back with honour. Bards sang a vaar about it, and the Guru's vaar is to be sung to its tune (dhuni).",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Musa's betrothed was married to a king; he marched on the king, took them both, then forgave them and sent them back with honour; bards made a vaar of it, and this vaar is sung to its tune (here she is asked, and chooses the king)",
+      "type": "tradition",
+      "source": "Darpan, Ang 1312 (the note on Kanre ki Vaar, darpan.txt lines 163349-163358)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Musa beat and imprisoned the king who had married his betrothed, then gave him the woman and a robe of honour and let him go; bards sang the vaar (here Musa is himself a king, and it is the king he asks, who owns to loving her)",
+      "type": "tradition",
+      "source": "Faridkot Teeka, before Kanre ki Vaar (faridkot.txt lines 155210-155216)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1314.2": [
+   {
+    "key": "kalyug",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1315.2": [
+   {
+    "pa": "ਕਵਲਾ: ਲਕਸ਼ਮੀ, ਪੁਰਾਣਾਂ ਵਿੱਚ ਧਨ ਦੀ ਦੇਵੀ ਅਤੇ ਵਿਸ਼ਨੂੰ ਦੀ ਪਤਨੀ। ਇੱਥੇ ਉਸ ਦਾ ਪਤੀ ਇੱਕ ਪ੍ਰਭੂ ਹੈ, ਜੋ ਸਾਰੀ ਮਾਇਆ ਦਾ ਮਾਲਕ ਹੈ।",
+    "en": "Kavla: Lakshmi, in the Puranas the goddess of wealth and the wife of Vishnu. Here her husband is the one God, the master of all Maya.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Kavla's husband here is Lakshmi's husband, that is, God, master of Maya",
+      "type": "commentary",
+      "source": "Darpan, Ang 1315 (ਕਵਲਾਕੰਤ) and Ang 650 (ਕਵਲਾ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Lakshmi is the goddess of wealth, the wife of Vishnu",
+      "type": "language",
+      "source": "monier-williams, lakṣmī; kamalā; bhagavata-purana 8.8.23-8.8.24",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1315.4": [
+   {
+    "pa": "ਲਕਸ਼ਮੀ: ਪੁਰਾਣਾਂ ਵਿੱਚ ਧਨ ਦੀ ਦੇਵੀ ਅਤੇ ਵਿਸ਼ਨੂੰ ਦੀ ਪਤਨੀ।",
+    "en": "Lakshmi: in the Puranas the goddess of wealth and the wife of Vishnu.",
+    "facts": [
+     {
+      "fact": "Lakshmi is the goddess of wealth, the wife of Vishnu",
+      "type": "language",
+      "source": "monier-williams, lakṣmī; bhagavata-purana 8.8.23-8.8.24",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1315.7": [
+   {
+    "key": "five-sounds",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "unstruck-sound"
+   }
+  ],
+  "1316.2": [
+   {
+    "key": "palla"
+   }
+  ],
+  "1316.6": [
+   {
+    "key": "narhari"
+   }
+  ],
+  "1318.9": [
+   {
+    "key": "bithal",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1319.2": [
+   {
+    "key": "saakat",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "prahlad",
+    "from": [
+     1
+    ]
+   }
+  ],
+  "1320.1": [
+   {
+    "key": "four-padarath",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1321.2": [
+   {
+    "key": "chintamani",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "damodar",
+    "from": [
+     1
+    ]
+   }
+  ],
+  "1321.3": [
+   {
+    "key": "chatrik",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1322.1": [
+   {
+    "key": "siddhas",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "sheshnag",
+    "from": [
+     1
+    ]
+   }
+  ],
+  "1323.3": [
+   {
+    "key": "tenth-gate",
+    "from": [
+     1
+    ]
+   },
+   {
+    "key": "chatrik"
+   }
+  ],
+  "1324.1": [
+   {
+    "key": "paras",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "baikunth",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1324.2": [
+   {
+    "pa": "ਸ਼ਿਵ ਅਤੇ ਸ਼ਕਤੀ: ਸ਼ਕਤੀ ਦੇਵੀ ਹੈ, ਜਿਸ ਨੂੰ ਸ਼ਿਵ ਦੀ ਤਾਕਤ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ। ਇੱਥੇ ਸ਼ਿਵ ਪ੍ਰਭੂ ਹੈ ਅਤੇ ਸ਼ਕਤੀ ਮਾਇਆ। ਪਾਣੀ ਭਰਨਾ ਨੌਕਰਾਣੀ ਦਾ ਕੰਮ ਸੀ: ਮਾਇਆ ਉਸ ਬੰਦੇ ਦੀ ਨੌਕਰਾਣੀ ਬਣ ਜਾਂਦੀ ਹੈ।",
+    "en": "Shiv and Shakti: Shakti is the goddess, held to be Shiv's power. Here Shiv is God and Shakti is Maya. To fetch water was a maidservant's work: Maya becomes that person's maid.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Shiv's light is God's light, Shakti is Maya, and Maya fetching water means that she becomes his maidservant",
+      "type": "commentary",
+      "source": "Darpan, Ang 1324 (ਸਿਵ ਜੋਤਿ; ਸਕਤਿ; the meaning of stanza 3)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Shakti is the power of Shiva, pictured as a goddess",
+      "type": "language",
+      "source": "monier-williams, śakti",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "pa": "ਮੋਮ ਦੇ ਦੰਦਾਂ ਨਾਲ ਲੋਹਾ ਨਹੀਂ ਚੱਬਿਆ ਜਾਂਦਾ: ਸਿੱਧ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਨੂੰ ਪੁੱਛਦੇ ਹਨ ਕਿ ਇਹ ਕਿਵੇਂ ਹੋ ਸਕਦਾ ਹੈ (ਅੰਗ ੯੪੩)। ਦਰਪਣ ਅਨੁਸਾਰ ਇੱਥੇ ਮੋਮ ਦੇ ਦੰਦ ਨਰਮ ਦਿਲ ਹੈ, ਅਤੇ ਲੋਹਾ ਤਕੜੇ ਵਿਕਾਰ; ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਇਹ ਦੰਦ ਮੋਹ ਛੱਡਣਾ ਅਤੇ ਚੰਗੇ-ਮਾੜੇ ਦੀ ਪਛਾਣ ਹਨ, ਅਤੇ ਲੋਹਾ ਦੁਨੀਆ।",
+    "en": "Teeth of wax cannot chew iron: the Siddhas ask Guru Nanak Dev Ji how it could be done (Ang 943). By the Darpan, the wax teeth here are a gentle heart, and the iron is the strong vices; by the Faridkot Teeka, they are gentle detachment and discernment, and the iron is the world.",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "the Siddhas ask how iron can be eaten with teeth of wax",
+      "type": "scripture",
+      "source": "guru-granth-sahib 943.2",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the wax teeth are the heart's gentleness; to chew the iron is to bring the strong vices under control",
+      "type": "commentary",
+      "source": "Darpan, Ang 1324 (ਮੈਨ ਦੰਤ; ਸਾਰੁ ਚਬਿ ਚਬਿ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the wax teeth are gentle detachment and discernment, brought out by the Guru's words; the iron is the world",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 1324, on ਮੈਨਦੰਤ (faridkot.txt lines 156447-156450)",
+      "check": "corrected",
+      "was": "only the Darpan's reading was given, though the Faridkot Teeka reads it differently"
+     }
+    ]
+   },
+   {
+    "key": "himalaya-snow"
+   }
+  ],
+  "1325.1": [
+   {
+    "pa": "ਪਿੱਪਲ ਅਤੇ ਛਿਛਰਾ (ਪਲਾਸ, ਢੱਕ): ਜਦੋਂ ਛਿਛਰੇ ਦੇ ਰੁੱਖ ਵਿੱਚ ਪਿੱਪਲ ਉੱਗ ਪਵੇ, ਤਾਂ ਉਹ ਵਧ ਕੇ ਛਿਛਰੇ ਨੂੰ ਆਪਣੇ ਅੰਦਰ ਲੈ ਲੈਂਦਾ ਹੈ ਅਤੇ ਪਿੱਪਲ ਹੀ ਰਹਿ ਜਾਂਦਾ ਹੈ।",
+    "en": "The pipal and the palas (also called dhak): when a pipal sprouts in a palas tree, it grows until it has taken the palas into itself, and only the pipal is left.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "a pipal that has sprouted in a palas swallows it",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 1325 (faridkot.txt lines 156514-156516)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the pipal takes the chhichhra into itself and makes it like itself",
+      "type": "commentary",
+      "source": "Darpan, Ang 1325 (ਪਲਾਸ; the meaning of stanza 4)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "palas and dhak are the same tree",
+      "type": "language",
+      "source": "platts, palās (syn. ḍhāk)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1325.2": [
+   {
+    "key": "chakvi",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1326.1": [
+   {
+    "key": "narad",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "sheshnag"
+   },
+   {
+    "key": "dharam-raj"
+   }
+  ],
+  "1328.1": [
+   {
+    "key": "brahma"
+   },
+   {
+    "pa": "ਸ਼ੇਰਾਂ ਦਾ ਕਿਲ੍ਹਾ (ਕੋਟ ਪੰਚਾਸਾ): ਦਰਪਣ ਅਨੁਸਾਰ ਪੰਚਾਸ ਦਾ ਮਤਲਬ ਸ਼ੇਰ ਹੈ, ਅਤੇ ਇਹ ਸ਼ੇਰ ਕਾਮ ਵਰਗੇ ਵਿਕਾਰ ਹਨ। ਫ਼ਰੀਦਕੋਟ ਵਾਲਾ ਟੀਕਾ ਇਸ ਦਾ ਅਰਥ 'ਪੰਜਾਹਵਾਂ ਕਰੋੜ' ਕਰਦਾ ਹੈ। ਪੁਰਾਣਾਂ ਵਿੱਚ ਧਰਤੀ ਪੰਜਾਹ ਕਰੋੜ ਜੋਜਨ (ਦੂਰੀ ਦਾ ਪੁਰਾਣਾ ਮਾਪ) ਦੀ ਦੱਸੀ ਗਈ ਹੈ; ਇਸ ਟੀਕੇ ਅਨੁਸਾਰ ਪੰਜਾਹਵਾਂ ਕਰੋੜ ਤਾਂਬੇ ਦੀ ਧਰਤੀ ਹੈ, ਜਿੱਥੇ ਨਾਮ ਨਾ ਜਪਣ ਵਾਲੇ ਸੱਪ ਬਣ ਕੇ ਰਹਿੰਦੇ ਹਨ।",
+    "en": "The fort of the lions (kot panchaasa): by the Darpan, panchaas means a lion, and the lions are lust and the other vices. The Faridkot Teeka reads it as 'the fiftieth crore'. In the Puranas the earth is fifty crore yojans (an old measure of distance); the fiftieth, by this Teeka, is ground of copper, where those who do not repeat the Name live as snakes.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "panchaas is the lion (Sanskrit panchasya); the lions are lust and the rest",
+      "type": "commentary",
+      "source": "Darpan, Ang 1328 (ਕੋਟ ਪੰਚਾਸਾ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Sanskrit panchasya means a lion",
+      "type": "language",
+      "source": "monier-williams, pañcāsya",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the fiftieth crore, ground of copper, where they live in the life of snakes",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 1328 (faridkot.txt lines 156766-156768)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the globe of the earth is fifty crore yojans in extent",
+      "type": "scripture",
+      "source": "bhagavata-purana 5.20.38",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1328.2": [
+   {
+    "key": "shiv-lord",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1328.4": [
+   {
+    "key": "shiv-lord"
+   }
+  ],
+  "1329.1": [
+   {
+    "pa": "ਜਜਮਾਨ: ਉਹ ਬੰਦਾ ਜਿਸ ਦੇ ਘਰ ਬ੍ਰਾਹਮਣ ਪੂਜਾ-ਪਾਠ ਅਤੇ ਰਸਮਾਂ ਕਰਦਾ ਹੈ, ਅਤੇ ਜੋ ਉਸ ਨੂੰ ਦੱਛਣਾ (ਪੈਸੇ) ਦਿੰਦਾ ਹੈ। ਬ੍ਰਾਹਮਣ ਉਸ ਤੋਂ ਚੌਲ, ਕਣਕ, ਦੁੱਧ ਅਤੇ ਘਿਉ ਵੀ ਮੰਗਦਾ ਸੀ।",
+    "en": "Patron (jajman): the one for whom a Brahmin performs the family's rites, and who pays him a fee (dakhina). The Brahmin asked him for rice, wheat, milk and ghee too.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "a jajman has a Brahmin perform sacrifices and the like, and gives him money and goods; dakhina is the offering made to the Brahmin",
+      "type": "commentary",
+      "source": "Darpan, Ang 1329 (ਜਜਮਾਨ; ਦਖਿਣਾ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the Brahmin asks his jajman for rice, wheat, money, milk and ghee",
+      "type": "commentary",
+      "source": "Darpan, Ang 1329 (the meaning of stanza 3)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1329.2": [
+   {
+    "key": "persian-wheel"
+   }
+  ]
+ },
+ "dropped": {
+  "1308.2": [
+   {
+    "from": 0,
+    "why": "Ashtapadi: a term of form whose tapped word meaning is enough; nothing in the sense hangs on it (as at 53.1 and 1153.2)",
+    "en": "Ashtapadi (ashta, eight; pad, stanza): a hymn of about eight stanzas.",
+    "pa": "ਅਸਟਪਦੀ (ਅਸਟ, ਅੱਠ; ਪਦ, ਬੰਦ): ਲਗਭਗ ਅੱਠ ਬੰਦਾਂ ਵਾਲਾ ਸ਼ਬਦ।"
+   }
+  ],
+  "1311.1": [
+   {
+    "from": 1,
+    "why": "it explains how hymns are counted (chhaka, a set of six), not anything the verse says; dropped at 440.1, 541.1, 861.3 and 983.1 too",
+    "en": "Chhaka 1: one set of six; the figure marks the close of these six Ashtapadis of the Fourth Guru.",
+    "pa": "ਛਕਾ ੧: ਛੇ ਦਾ ਇੱਕ ਜੁੱਟ; ਇਹ ਅੰਕ ਦੱਸਦਾ ਹੈ ਕਿ ਇੱਥੇ ਚੌਥੇ ਗੁਰੂ ਜੀ ਦੀਆਂ ਛੇ ਅਸਟਪਦੀਆਂ ਪੂਰੀਆਂ ਹੁੰਦੀਆਂ ਹਨ।"
+   }
+  ],
+  "1313.4": [
+   {
+    "from": 0,
+    "why": "a plain name of God (Rikhikes), with no story the line needs; settled for the whole Granth to have no note, the tapped word explains it",
+    "en": "Rikhikes (Hrishikesha, the lord of the senses): a name of Vishnu; in Gurbani, a name of God.",
+    "pa": "ਰਿਖੀਕੇਸ (ਰਿਖੀਕ, ਇੰਦਰੀਆਂ; ਈਸ਼, ਮਾਲਕ): ਵਿਸ਼ਨੂੰ ਦਾ ਨਾਮ; ਗੁਰਬਾਣੀ ਵਿੱਚ ਪ੍ਰਭੂ ਦਾ ਨਾਮ।"
+   }
+  ],
+  "1319.1": [
+   {
+    "from": 0,
+    "why": "plain names of God (Madho, Madhusudan), settled for the whole Granth to have no note",
+    "en": "Madho (maa, Maya or Lakshmi, and dhav, husband): a name of God. Madhusudan (the slayer of the demon Madhu): a name of Vishnu; in Gurbani, a name of God.",
+    "pa": "ਮਾਧੌ (ਮਾ, ਮਾਇਆ ਜਾਂ ਲਕਸ਼ਮੀ, ਅਤੇ ਧਵ, ਪਤੀ): ਪ੍ਰਭੂ ਦਾ ਨਾਂ। ਮਧੁਸੂਦਨ (ਮਧੁ ਦੈਂਤ ਨੂੰ ਮਾਰਨ ਵਾਲਾ): ਵਿਸ਼ਨੂੰ ਦਾ ਨਾਂ; ਗੁਰਬਾਣੀ ਵਿੱਚ ਪ੍ਰਭੂ ਦਾ ਨਾਂ।"
+   }
+  ],
+  "1321.1": [
+   {
+    "from": 0,
+    "why": "it explains how hymns are counted (chhaka, a set of six), not anything the verse says; dropped at 440.1, 541.1, 861.3 and 983.1 too",
+    "en": "Chhaka 1: the first set of six shabads; the count is written after the shabad's numbers.",
+    "pa": "ਛਕਾ ੧: ਛੇ ਸ਼ਬਦਾਂ ਦਾ ਪਹਿਲਾ ਜੁੱਟ; ਇਹ ਗਿਣਤੀ ਸ਼ਬਦ ਦੇ ਅੰਕਾਂ ਮਗਰੋਂ ਲਿਖੀ ਹੈ।"
+   }
+  ],
+  "1323.3": [
+   {
+    "from": 0,
+    "why": "Ashtapadi: a term of form whose tapped word meaning is enough; nothing in the sense hangs on it (as at 53.1 and 1153.2)",
+    "en": "Ashtapadi (ashta, eight; pad, stanza): a hymn of about eight stanzas.",
+    "pa": "ਅਸਟਪਦੀ (ਅਸਟ, ਅੱਠ; ਪਦ, ਬੰਦ): ਲਗਭਗ ਅੱਠ ਬੰਦਾਂ ਵਾਲਾ ਸ਼ਬਦ।"
+   }
+  ],
+  "1328.4": [
+   {
+    "from": 0,
+    "why": "a plain name of God, or a term: the tapped word explains it",
+    "en": "The sixty-eight places of pilgrimage: the tiraths held most holy in India.",
+    "pa": "ਅਠਾਹਠ ਤੀਰਥ: ਭਾਰਤ ਦੇ ਸਭ ਤੋਂ ਪਵਿੱਤਰ ਮੰਨੇ ਜਾਂਦੇ ਤੀਰਥ।"
+   }
+  ]
+ },
+ "meaning_fixes": [],
+ "new_shared": {},
+ "checked": true,
+ "applied": true
+}

@@ -1,0 +1,492 @@
+{
+ "notes": {
+  "506.2": [
+   {
+    "key": "sanak",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "narad",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "prahlad",
+    "from": [
+     1
+    ]
+   }
+  ],
+  "508.1": [
+   {
+    "key": "narhari",
+    "from": [
+     0
+    ]
+   },
+   {
+    "pa": "ਪਰਮ ਹੰਸ (ਸਭ ਤੋਂ ਉੱਚਾ ਹੰਸ): ਸਭ ਤੋਂ ਉੱਚੇ ਦਰਜੇ ਦਾ ਸਾਧੂ। ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਹੰਸ ਰਲੇ ਹੋਏ ਦੁੱਧ ਅਤੇ ਪਾਣੀ ਨੂੰ ਵੱਖ ਕਰ ਲੈਂਦਾ ਹੈ; ਇਸੇ ਤਰ੍ਹਾਂ ਅਜਿਹਾ ਬੰਦਾ ਚੰਗੇ ਅਤੇ ਮਾੜੇ ਦੀ ਪਛਾਣ ਕਰ ਲੈਂਦਾ ਹੈ।",
+    "en": "Param Hans (the highest swan): a holy man of the highest rank. The swan is believed to separate milk from the water mixed in it; in the same way such a person can tell good from bad.",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "paramahamsa: an ascetic of the highest order",
+      "type": "language",
+      "source": "Monier-Williams, परमहंस",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the swan parts milk from water, and so stands for one who can judge good deeds from bad",
+      "type": "commentary",
+      "source": "Darpan, Ang 508 (word note on ਪਰਮ ਹੰਸਹ ਰੀਤਿ)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "508.2": [
+   {
+    "key": "vaar",
+    "from": [
+     0
+    ]
+   },
+   {
+    "pa": "ਸਿਕੰਦਰ ਅਤੇ ਬਿਰਾਹਿਮ (ਇਬਰਾਹੀਮ): ਕਹਿੰਦੇ ਹਨ ਕਿ ਇਹ ਇੱਕੋ ਖ਼ਾਨਦਾਨ ਦੇ ਦੋ ਸਰਦਾਰ ਸਨ। ਇੱਕ ਨੇ (ਕੋਈ ਇਬਰਾਹੀਮ ਦੱਸਦਾ ਹੈ, ਕੋਈ ਸਿਕੰਦਰ) ਕਿਸੇ ਬ੍ਰਾਹਮਣ ਦੀ ਨਵੀਂ ਵਿਆਹੀ ਵਹੁਟੀ ਉੱਤੇ ਮਾੜੀ ਨਜ਼ਰ ਰੱਖੀ, ਤਾਂ ਦੂਜਾ ਉਸ ਨਾਲ ਲੜਿਆ ਅਤੇ ਜਿੱਤ ਗਿਆ। ਢਾਡੀ ਇਸ ਦੀ ਵਾਰ ਗਾਉਂਦੇ ਸਨ; ਇਹ ਵਾਰ ਉਸੇ ਸੁਰ ਉੱਤੇ ਗਾਉਣੀ ਹੈ।",
+    "en": "Sikandar and Birahim (Ibrahim): by tradition, two chiefs of one family. One of them (some say Ibrahim, some Sikandar) was after a Brahmin's newly married wife; the other fought him and won. Bards sang a vaar about it, and this vaar is to be sung to the same tune.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Sikandar and Ibrahim were of one family and fought over a Brahmin's newly married wife; the wrongdoer lost, and bards made a vaar of it; the sources differ on which of the two was the wrongdoer",
+      "type": "tradition",
+      "source": "Ibrahim the wrongdoer, Sikandar the winner: Darpan, Ang 508; Faridkot Teeka, Ang 508; Shabdarth (SGPC 2009, vol. 2), Ang 508, note 1; https://www.sikhiwiki.org/index.php/GUJARI_KI_VAR_MAHALA_3 . Sikandar the wrongdoer, Ibrahim the winner: Santhya, pothi 7, Ang 508. One family: Darpan, Shabdarth, Santhya",
+      "check": "corrected",
+      "was": "the note did not say that the sources name different wrongdoers"
+     },
+     {
+      "fact": "this vaar is to be sung to that tune",
+      "type": "commentary",
+      "source": "Darpan, Ang 508",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "509.4": [
+   {
+    "key": "brahma-vishnu-shiva"
+   },
+   {
+    "key": "fourth-state",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "510.1": [
+   {
+    "key": "dying-while-living"
+   }
+  ],
+  "510.4": [
+   {
+    "key": "dhadhi",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "511.4": [
+   {
+    "key": "inverted-lotus"
+   }
+  ],
+  "513.2": [
+   {
+    "key": "kalyug"
+   }
+  ],
+  "513.3": [
+   {
+    "key": "three-gunas"
+   },
+   {
+    "pa": "ਜੰਗਮ: ਸ਼ਿਵ ਨੂੰ ਮੰਨਣ ਵਾਲੇ ਸਾਧੂ, ਜੋ ਟੱਲੀਆਂ ਵਜਾ ਕੇ ਮੰਗਦੇ ਫਿਰਦੇ ਹਨ। ਸੰਨਿਆਸੀ: ਘਰ-ਬਾਰ ਛੱਡ ਚੁੱਕੇ ਸਾਧੂ।",
+    "en": "Jangams: holy men devoted to Shiva, who go about ringing bells and asking for alms. Sannyasis: holy men who have given up home and family.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "jangams are worshippers of Shiva who go about begging, ringing bells",
+      "type": "commentary",
+      "source": "Darpan, Ang 149 (word note on ਜੰਗਮ, the shabad ਨਾ ਓਇ ਜੋਗੀ ਨਾ ਓਇ ਜੰਗਮ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Jangama is the name of a Shaiva sect; a sannyasin is one who has given up worldly life",
+      "type": "language",
+      "source": "Monier-Williams, जङ्गम and संन्यासिन्",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "514.2": [
+   {
+    "pa": "ਵਾਹ ਵਾਹ: ਕੋਈ ਬਹੁਤ ਸੋਹਣੀ ਜਾਂ ਹੈਰਾਨ ਕਰਨ ਵਾਲੀ ਚੀਜ਼ ਵੇਖ ਕੇ ਮੂੰਹੋਂ ਨਿਕਲਣ ਵਾਲਾ ਬੋਲ। ਇਹਨਾਂ ਸਲੋਕਾਂ ਵਿੱਚ ਇਹ ਪ੍ਰਭੂ ਦੀ ਸਿਫ਼ਤ ਹੈ।",
+    "en": "Waah Waah: what one cries out on seeing something very beautiful or amazing. In these saloks it is the praise of God.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "waah waah is the praise of God",
+      "type": "commentary",
+      "source": "Darpan, Ang 514 (the meaning of ਵਾਹੁ ਵਾਹੁ ਸਿਫਤਿ ਸਲਾਹ ਹੈ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "in the salok itself waah waah is called praise",
+      "type": "scripture",
+      "source": "guru-granth-sahib 514.2",
+      "check": "confirmed"
+     },
+     {
+      "fact": "wah is an exclamation of admiration and wonder",
+      "type": "language",
+      "source": "Darpan, Ang 514 (word note on ਵਾਹੁ ਵਾਹੁ); Platts, वाह wāh",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "516.2": [
+   {
+    "key": "dhadhi"
+   }
+  ],
+  "516.3": [
+   {
+    "pa": "ਗੂਜਰੀ: ਗੁੱਜਰਾਂ ਦੀ ਔਰਤ। ਗੁੱਜਰ ਡੰਗਰ ਪਾਲਦੇ ਅਤੇ ਦੁੱਧ ਵੇਚਦੇ ਸਨ, ਅਤੇ ਲੋਕ ਉਹਨਾਂ ਦੀ ਜਾਤ ਨੀਵੀਂ ਗਿਣਦੇ ਸਨ। ਟੀਕਿਆਂ ਅਨੁਸਾਰ ਇੱਥੇ ਇਸ਼ਾਰਾ ਗੋਪੀਆਂ ਵੱਲ ਵੀ ਹੈ, ਯਾਨੀ ਗਾਂਵਾਂ ਚਾਰਨ ਵਾਲਿਆਂ ਦੀਆਂ ਔਰਤਾਂ, ਜੋ ਕ੍ਰਿਸ਼ਨ ਜੀ ਨੂੰ ਪਿਆਰ ਕਰਦੀਆਂ ਸਨ।",
+    "en": "Gujri: a woman of the Gujjars, who kept cattle and sold milk, and whose caste people counted low. Commentaries see here a hint at the gopis, the cowherd women who loved Krishna.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the Gujjars kept cattle and sold milk, and their caste was counted low",
+      "type": "commentary",
+      "source": "Santhya, pothi 7, Ang 516 (word note on ਗੂਜਰੀ); Platts, गूजर gūjar",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the line hints at the gopis, of the Gujjar caste, who loved Krishna",
+      "type": "commentary",
+      "source": "Darpan, Ang 516 (word note on ਗੂਜਰੀ ਜਾਤਿ ਗਵਾਰਿ: Krishna and Chandravali, whom its note at Ang 470 calls a gopi); Faridkot Teeka, Ang 516 (its second reading: the gopis); Santhya, pothi 7, Ang 516 (as a possibility: the cowherds of Brindaban)",
+      "check": "corrected",
+      "was": "the note named Chandravali, whom the Darpan alone names and the line does not need"
+     }
+    ]
+   }
+  ],
+  "516.5": [
+   {
+    "pa": "ਅੰਸ-ਅਵਤਾਰ (ਅੰਸ, ਹਿੱਸਾ): ਪੁਰਾਣਾਂ ਵਿੱਚ ਉਹ ਅਵਤਾਰ ਜਿਨ੍ਹਾਂ ਵਿੱਚ ਰੱਬ ਦੀ ਪੂਰੀ ਤਾਕਤ ਨਹੀਂ, ਉਸ ਦਾ ਕੁਝ ਹਿੱਸਾ ਹੀ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ।",
+    "en": "Partial incarnations (ansa avtar; ansa, a part): in the Puranas, incarnations held to have in them not the whole of God's power but only a part of it.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the Purana calls the other incarnations parts and smaller parts of the Supreme Being, and Krishna the Supreme Being himself",
+      "type": "scripture",
+      "source": "bhagavata-purana 1.3.28",
+      "check": "confirmed"
+     },
+     {
+      "fact": "ansa avtar: incarnations that have only some portions of the divine power",
+      "type": "commentary",
+      "source": "Santhya, pothi 7, Ang 516 (word note on ਅੰਸਾ ਅਉਤਾਰੁ); Shabdarth (SGPC 2009, vol. 2), Ang 516, note 30; Darpan, Ang 1235 (word note on ਅੰਸਾ ਅਵਤਾਰ)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "517.1": [
+   {
+    "pa": "ਕਾਲੀ ਘਟਾ ਚੜ੍ਹਦੀ ਵੇਖ ਕੇ ਕਿਸਾਨ ਖੇਤ ਦੀਆਂ ਵੱਟਾਂ ਉੱਚੀਆਂ ਕਰ ਲੈਂਦਾ ਹੈ, ਤਾਂ ਜੋ ਮੀਂਹ ਦਾ ਪਾਣੀ ਖੇਤ ਵਿੱਚੋਂ ਬਾਹਰ ਨਾ ਵਗ ਜਾਵੇ।",
+    "en": "When a farmer sees dark clouds coming up, he raises the banks of earth round his field, so that the rain-water does not run off.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "seeing the dark clouds the farmer raises the banks of his field so that the rain-water does not run out",
+      "type": "commentary",
+      "source": "Darpan, Ang 517, and its list of rain images at the end of the book (the first ਭਾਵ, on ਖੇਤਿ ਮਿਆਲਾ ਉਚੀਆ—ਪੰਨਾ ੫੧੭)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "517.6": [
+   {
+    "key": "sudh",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "517.7": [
+   {
+    "key": "vaar"
+   }
+  ],
+  "518.4": [
+   {
+    "key": "kateb",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "520.10": [
+   {
+    "pa": "ਜੰਬੂਰ: ਚਿਮਟੇ ਵਰਗਾ ਸੰਦ। ਵੈਰੀਆਂ ਨੂੰ ਤਸੀਹੇ ਦੇਣ ਲਈ ਇਸ ਨਾਲ ਜਿਊਂਦੇ ਬੰਦੇ ਦਾ ਮਾਸ ਤੋੜਿਆ ਜਾਂਦਾ ਸੀ।",
+    "en": "Pincers (jambur): a tool like tongs. In torture, the flesh of a living captive was torn off with it.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "jambur: a tongs-like tool with which captured enemies were tortured by tearing off their flesh",
+      "type": "commentary",
+      "source": "Darpan, Ang 520 (word note on ਜੰਬੂਰ)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "521.1": [
+   {
+    "key": "fire-in-wood"
+   }
+  ],
+  "521.4": [
+   {
+    "pa": "ਖੋਜੀ: ਪੈੜ ਪਛਾਣਨ ਵਾਲਾ। ਪਿੰਡ ਵਿੱਚ ਚੋਰੀ ਹੋਣ ਤੇ ਲੋਕ ਖੋਜੀ ਨੂੰ ਸੱਦਦੇ ਸਨ, ਜੋ ਪੈੜ ਤੋਂ ਚੋਰ ਲੱਭ ਲੈਂਦਾ ਸੀ। ਇੱਥੇ ਖੇਤ ਉਜਾੜਨ ਵਾਲੇ ਕਾਮ, ਕ੍ਰੋਧ ਆਦਿ ਹਨ।",
+    "en": "Tracker (khoji): one who reads footprints. When there was a theft in a village, people called a khoji to find the thief by his footprints. Those who laid the field waste here are lust, anger and the other vices.",
+    "facts": [
+     {
+      "fact": "in the villages of Punjab a khoji is called in after a theft and finds the thief by the footprints",
+      "type": "history",
+      "source": "https://www.dawn.com/news/1316668 ; https://www.dawn.com/news/267233",
+      "check": "corrected",
+      "was": "that he follows the prints of the stolen cattle to the thieves: the two reports tell of finding the thief by his footprints"
+     },
+     {
+      "fact": "the field was laid waste by lust and the other vices, and their track was found through the Guru",
+      "type": "commentary",
+      "source": "Darpan, Ang 521; Faridkot Teeka on the same salok",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "522.1": [
+   {
+    "key": "crow-empty-house"
+   }
+  ],
+  "522.3": [
+   {
+    "key": "five-vices"
+   },
+   {
+    "key": "three-gunas"
+   }
+  ],
+  "523.4": [
+   {
+    "key": "saakat"
+   }
+  ],
+  "524.2": [
+   {
+    "key": "crow-empty-house"
+   }
+  ],
+  "524.4": [
+   {
+    "pa": "ਪਾਠ ਦੇ ਸ਼ਬਦ 'ਕਪਿ' ਦਾ ਆਮ ਮਤਲਬ ਬਾਂਦਰ ਹੈ। ਬਹੁਤੇ ਟੀਕਿਆਂ ਵਿੱਚ ਇੱਥੇ ਇਸ ਨੂੰ ਤੇਲੀ ਦਾ ਬਲਦ ਸਮਝਿਆ ਗਿਆ ਹੈ, ਜੋ ਸਾਰੀ ਰਾਤ ਕੋਹਲੂ ਦੁਆਲੇ ਗੇੜੇ ਕੱਢਦਾ ਹੈ ਪਰ ਕਿਤੇ ਨਹੀਂ ਪਹੁੰਚਦਾ; ਕੁਝ ਟੀਕੇ ਬਾਂਦਰ ਵਾਲਾ ਮਤਲਬ ਵੀ ਦਿੰਦੇ ਹਨ।",
+    "en": "The word in the text, kapi, usually means a monkey. Most commentaries take it here as the oil-presser's ox, which walks round the press all night and gets nowhere; some read the monkey as well.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the oil-presser's ox goes round the press all night and its journey never ends",
+      "type": "commentary",
+      "source": "Darpan, Ang 524 (word note on ਤੇਲਕ ਕੇ ਕਪਿ ਜਿਉ); Faridkot Teeka on the same line",
+      "check": "confirmed"
+     },
+     {
+      "fact": "kapi means a monkey, but here it is taken as the oil-presser's ox; some read the monkey too",
+      "type": "commentary",
+      "source": "Shabdarth (SGPC 2009, vol. 2), Ang 524, note 17, and Santhya, pothi 7, Ang 524: the ox; Darpan, Ang 524: both the ox and the monkey; Faridkot Teeka, Ang 524: the ox first, the monkey as a second reading",
+      "check": "corrected",
+      "was": "the note said that the commentaries take it as the ox, though the Darpan and the Faridkot Teeka give the monkey too"
+     }
+    ]
+   }
+  ],
+  "525.2": [
+   {
+    "pa": "ਬੀਠਲ (ਵਿੱਠਲ): ਮਹਾਰਾਸ਼ਟਰ ਦੇ ਪੰਢਰਪੁਰ ਵਿੱਚ ਵਿਸ਼ਨੂੰ ਨੂੰ ਇਸ ਨਾਂ ਨਾਲ ਪੂਜਿਆ ਜਾਂਦਾ ਹੈ। ਨਾਮਦੇਵ ਜੀ ਇਹ ਨਾਂ ਉਸ ਪ੍ਰਭੂ ਲਈ ਵਰਤਦੇ ਹਨ ਜੋ ਹਰ ਥਾਂ ਹੈ।",
+    "en": "Bithal (Vitthal): the name by which Vishnu is worshipped at Pandharpur in Maharashtra. Namdev uses it for the Lord who is everywhere.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Vitthal is a form of Vishnu / Krishna worshipped at Pandharpur, Maharashtra",
+      "type": "history",
+      "source": "https://en.wikipedia.org/wiki/Vithoba ; https://www.universalis.fr/encyclopedie/vithoba/",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Namdev's Bithal is the Lord who pervades all, not an image",
+      "type": "commentary",
+      "source": "Darpan, Ang 525 (the note after the shabad); guru-granth-sahib 525.2",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "key": "three-fevers"
+   }
+  ],
+  "525.3": [
+   {
+    "key": "jootha"
+   },
+   {
+    "pa": "ਮਲਯ: ਦੱਖਣ ਭਾਰਤ ਦੇ ਪਹਾੜ, ਜੋ ਚੰਦਨ ਲਈ ਮਸ਼ਹੂਰ ਹਨ। ਪੁਰਾਣੇ ਸਮੇਂ ਤੋਂ ਕਿਹਾ ਜਾਂਦਾ ਹੈ ਕਿ ਚੰਦਨ ਠੰਢਾ ਹੁੰਦਾ ਹੈ, ਇਸ ਲਈ ਸੱਪ ਉਸ ਦੇ ਬੂਟਿਆਂ ਨੂੰ ਲਿਪਟੇ ਰਹਿੰਦੇ ਹਨ।",
+    "en": "Malaya: hills of South India, famous for sandalwood. It has been said from old times that sandalwood is cool, and so snakes stay coiled round the trees.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Malaya: a mountain range of the Western Ghats, abounding in sandal trees",
+      "type": "language",
+      "source": "Monier-Williams and Apte, मलय",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the wood is cold, and so serpents twine round the trees on the Malaya mountains",
+      "type": "tradition",
+      "source": "Xuanzang, Buddhist Records of the Western World (tr. Beal): https://www.wisdomlib.org/south-asia/book/buddhist-records-of-the-western-world-xuanzang/d/doc220265.html ; Darpan, Ang 525 (snakes cling to the sandal trees)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "key": "ocean-churning",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "525.4": [
+   {
+    "pa": "ਜੈ ਚੰਦ: ਉਹ ਬੰਦਾ ਜਿਸ ਨਾਲ ਤ੍ਰਿਲੋਚਨ ਜੀ ਗੱਲ ਕਰ ਰਹੇ ਹਨ; ਟੀਕਿਆਂ ਵਿੱਚ ਉਸ ਨੂੰ ਪੰਡਿਤ ਦੱਸਿਆ ਗਿਆ ਹੈ। ਗੋਦੜੀ, ਕੰਨਾਂ ਦੀਆਂ ਮੁੰਦਰਾਂ ਅਤੇ ਪਿੰਡੇ ਉੱਤੇ ਮਲੀ ਸੁਆਹ ਜੋਗੀਆਂ ਦੇ ਭੇਖ ਦੀਆਂ ਚੀਜ਼ਾਂ ਹਨ।",
+    "en": "Jai Chand: the man Trilochan is speaking to; commentaries call him a pandit. The patched coat, the earrings and the ashes rubbed on the body belong to a yogi's garb.",
+    "facts": [
+     {
+      "fact": "the shabad is spoken to a man named Jai Chand, a pandit",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 525 (the line before the shabad); Shabdarth (SGPC 2009, vol. 2), Ang 525, note 26; Santhya, pothi 7, Ang 526 (thought to have been a Brahmin); Darpan, Ang 525 (ਹੇ ਜੈ ਚੰਦ, no more)",
+      "check": "corrected",
+      "was": "'he is thought to have been a Brahmin', the Santhya's guess alone; two commentaries call him a pandit"
+     },
+     {
+      "fact": "mundra are the earrings yogis wear; patched coat, earrings and ashes are a yogi's garb",
+      "type": "commentary",
+      "source": "Santhya, pothi 7, Ang 526 (word note on ਮੁੰਦਾ); Faridkot Teeka, Ang 526 (the patched coat and the earrings, the marks of yoga); guru-granth-sahib 155.2 and 359.4",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "526.1": [
+   {
+    "pa": "ਹਿੰਦੂ ਗ੍ਰੰਥਾਂ ਵਿੱਚ, ਜਿਵੇਂ ਗੀਤਾ ਵਿੱਚ, ਮੰਨਿਆ ਗਿਆ ਹੈ ਕਿ ਮਰਨ ਵੇਲੇ ਬੰਦੇ ਦਾ ਧਿਆਨ ਜਿਸ ਚੀਜ਼ ਵਿੱਚ ਹੋਵੇ, ਅਗਲਾ ਜਨਮ ਉਸੇ ਅਨੁਸਾਰ ਮਿਲਦਾ ਹੈ। ਤ੍ਰਿਲੋਚਨ ਜੀ ਇਸੇ ਵਿਸ਼ਵਾਸ ਦੀ ਬੋਲੀ ਵਿੱਚ ਗੱਲ ਕਰਦੇ ਹਨ।",
+    "en": "Hindu scripture, the Gita for one, holds that what a person's mind is on at the moment of death decides the next birth. Trilochan speaks in the language of that belief.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "whatever a person remembers when leaving the body at the end, that he attains",
+      "type": "scripture",
+      "source": "mahabharata 6.32.5-6.32.6 (Bhagavad Gita 8.5-8.6)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "King Bharata died with his mind on a fawn and was born as a deer",
+      "type": "scripture",
+      "source": "bhagavata-purana 5.8.26-5.8.27",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ]
+ },
+ "dropped": {
+  "510.3": [
+   {
+    "from": 0,
+    "why": "the meaning says it in both languages: a snake-charmer, one who takes out the poison; the rest is how the word is derived",
+    "en": "Gararu: one who knows the spell that draws out snake venom, named after Garuda, the bird who is the enemy of snakes.",
+    "pa": "ਗਾਰੜੂ: ਸੱਪ ਦਾ ਜ਼ਹਿਰ ਉਤਾਰਨ ਵਾਲਾ ਮੰਤਰ ਜਾਣਨ ਵਾਲਾ; ਇਹ ਨਾਂ ਸੱਪਾਂ ਦੇ ਵੈਰੀ ਪੰਛੀ ਗਰੁੜ ਤੋਂ ਹੈ।"
+   }
+  ],
+  "512.2": [
+   {
+    "from": 0,
+    "why": "the first line of the meaning says it: one who knows Brahm is the one to be called a Brahmin; the rest is how the word ਬਿੰਦੇ is derived",
+    "en": "Binde: knows (Sanskrit vid, to know); by the word's own sense, a Brahmin is one who knows Brahm.",
+    "pa": "ਬਿੰਦੇ: ਜਾਣਦਾ ਹੈ (ਸੰਸਕ੍ਰਿਤ ਵਿਦ੍, ਜਾਣਨਾ); ਬ੍ਰਾਹਮਣ ਦਾ ਅਰਥ ਹੀ ਬ੍ਰਹਮ ਨੂੰ ਜਾਣਨ ਵਾਲਾ ਹੈ।"
+   }
+  ],
+  "513.5": [
+   {
+    "from": 0,
+    "why": "the meaning says it: the remedy (in Punjabi, the herb) that kills the poison of Maya; the rest explains a word",
+    "en": "Maaran: in the physicians' usage, the herb that kills a poison such as arsenic (reduces it to ash) and makes it harmless.",
+    "pa": "ਮਾਰਣੁ: ਵੈਦਾਂ ਦੀ ਬੋਲੀ ਵਿੱਚ ਉਹ ਬੂਟੀ ਜੋ ਸੰਖੀਏ ਵਰਗੇ ਜ਼ਹਿਰ ਨੂੰ ਮਾਰ ਕੇ (ਕੁਸ਼ਤਾ ਕਰ ਕੇ) ਬੇਅਸਰ ਕਰ ਦਿੰਦੀ ਹੈ।"
+   }
+  ],
+  "526.2": [
+   {
+    "from": 0,
+    "why": "grammar only (the Sanskrit case endings), and the meaning already gives their sense: 'by remembering it', 'what by yoga, what by sacrifices'",
+    "en": "Jaidev writes in a language close to Sanskrit, and its case endings decide the sense: jasamarnen is by remembering it, and jogen, jagen, daanen and tapsaa are by yoga, by sacrifice, by charity, by austerity.",
+    "pa": "ਜੈਦੇਵ ਜੀ ਦੀ ਬੋਲੀ ਸੰਸਕ੍ਰਿਤ ਦੇ ਨੇੜੇ ਹੈ, ਅਤੇ ਇਸ ਦੇ ਕਾਰਕ-ਅੰਤ ਅਰਥ ਤੈਅ ਕਰਦੇ ਹਨ: ਜਸਮਰਣੇਨ ਹੈ ਜਿਸ ਦੇ ਸਿਮਰਨ ਨਾਲ, ਅਤੇ ਜੋਗੇਨ, ਜਗੇਨ, ਦਾਨੇਨ, ਤਪਸਾ ਹਨ ਜੋਗ ਨਾਲ, ਜੱਗ ਨਾਲ, ਦਾਨ ਨਾਲ, ਤਪ ਨਾਲ।"
+   }
+  ]
+ },
+ "meaning_fixes": [],
+ "new_shared": {},
+ "checked": true,
+ "applied": true
+}

@@ -1,0 +1,474 @@
+{
+ "notes": {
+  "shanti.1": [
+   {
+    "hi": "प्रार्थना यज्ञसे चलकर दूरतक फैलती है। पहले यज्ञका मार्ग सुगम हो, फिर उसे करनेवालेका; फिर सब मनुष्योंका भला हो, और अन्तमें हर दोपाये और चौपायेका। जो पाठ करता है, वह केवल अपने लिये नहीं माँगता। आगेका सूक्त सारे जगत्‌को एक ही पुरुषका शरीर कहेगा; उसके पहले सबके सुखकी कामना ठीक ही है।",
+    "en": "The prayer starts at the sacrifice and travels outward. First the rite should find a clear way, then the one who offers it; then well-being is asked for all people, and at last for every creature on two feet or four. The reciter does not ask for himself alone. The hymn that follows will call the whole world the body of one Puruṣa, so it is fitting to begin by wishing everyone in it well.",
+    "facts": [
+     {
+      "fact": "The prayer moves from the sacrifice to its lord, to human beings, to the two-footed and the four-footed",
+      "type": "scripture",
+      "source": "purusha-suktam shanti.1",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The hymn then tells how creatures and worlds come from the one Puruṣa",
+      "type": "scripture",
+      "source": "purusha-suktam m09–m15",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "m01": [
+   {
+    "hi": "हजार सिर गिनतीके लिये नहीं हैं। सायणाचार्यके अनुसार “सहस्र” का अर्थ है अनगिनत: जितने प्राणी हैं, उन सबके सिर, आँखें और पैर उसी एक शरीरके भीतर हैं, इसलिये पुरुषके ही हैं। यानी जो आँख यह पढ़ रही है, वह भी उनकी है। पर पुरुष जगत्‌में समाकर चुक नहीं जाते। “दस अंगुल परे” को सायणाचार्य इशारा मानते हैं: वे पूरे ब्रह्माण्डसे भी बाहरतक हैं। यजुर्वेदके पुराने भाष्यकार भट्टभास्कर इन दस अंगुलोंमें हृदयका छोटा आकाश देखते हैं; पुरुष उतनेमें बँधे नहीं हैं।",
+    "en": "A thousand heads is no head-count. “Thousand”, says Sāyaṇa, means without number: the heads, eyes and feet of all living beings lie within that one body, and so they are his. The eye reading this line is his too. Yet the Puruṣa is not used up in filling the world. Sāyaṇa takes the “ten fingers” as a pointer: he reaches beyond the whole cosmos. Bhaṭṭabhāskara, an old commentator on the Yajurveda, sees in the ten fingers the small space of the heart; the Puruṣa is not confined to it.",
+    "facts": [
+     {
+      "fact": "Sāyaṇa: sahasra stands for the endless; the heads of all living beings fall within his body and so are his; the same for eyes and feet",
+      "type": "commentary",
+      "source": "Sāyaṇa's bhāṣya on Ṛgveda 10.90.1 (Sanskrit): https://sa.wikisource.org/wiki/ऋग्वेदः_सूक्तं_१०.९०",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Sāyaṇa: “ten fingers” is an indication; he pervades beyond the cosmic egg as well",
+      "type": "commentary",
+      "source": "Sāyaṇa's bhāṣya on Ṛgveda 10.90.1 (Sanskrit): https://sa.wikisource.org/wiki/ऋग्वेदः_सूक्तं_१०.९०",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Bhaṭṭabhāskara: the ten-finger measure is the space of the heart; the Puruṣa is not limited to it, he pervades the world and stands beyond",
+      "type": "commentary",
+      "source": "Bhaṭṭabhāskara's bhāṣya on Taittirīya Āraṇyaka 3.12 (verse 1), Mysore edition (1900–02), scanned text: https://archive.org/stream/Taittiriya-Aranyaka/1900_SASTRI_TaittA_djvu.txt",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "m02": [
+   {
+    "hi": "बीता हुआ, आनेवाला और अभीका, सब वे ही हैं। कुछ भी उनसे बाहर छूटा नहीं। फिर अन्नकी बात क्यों? अन्न खाकर ही प्राणी बढ़ते हैं और अपने कर्मोंका फल भोगते हैं। सायणाचार्यके अनुसार पुरुष प्राणियोंके इसी भोगके लिये जगत्‌का रूप धारण करते हैं; यह उनका असली स्वरूप नहीं है। भट्टभास्कर कहते हैं कि अन्नरूपी कारणसे जो कुछ कार्य बनकर निकलता है, पुरुष उस सबके भी स्वामी हैं। जो मरता है और जो अमर है, दोनों उन्हींके हाथमें हैं।",
+    "en": "What was, what will be, what is now: all of it is he, and nothing is left outside. Why then speak of food? By food creatures grow, and live through the fruits of what they have done. For their sake, says Sāyaṇa, the Puruṣa takes on the state of a world; that state is not his real nature. Bhaṭṭabhāskara takes him to be lord also of everything that comes out of food as an effect out of its cause. What dies and what does not die are both in his hands.",
+    "facts": [
+     {
+      "fact": "Sāyaṇa: so that beings may experience the fruits of their actions he accepts the state of the world; this is not his true nature",
+      "type": "commentary",
+      "source": "Sāyaṇa's bhāṣya on Ṛgveda 10.90.2 (Sanskrit): https://sa.wikisource.org/wiki/ऋग्वेदः_सूक्तं_१०.९०",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Bhaṭṭabhāskara: what passes beyond the causal state of food and is born as effect; the Puruṣa is its lord",
+      "type": "commentary",
+      "source": "Bhaṭṭabhāskara's bhāṣya on Taittirīya Āraṇyaka 3.12 (verse 2), Mysore edition (1900–02), scanned text: https://archive.org/stream/Taittiriya-Aranyaka/1900_SASTRI_TaittA_djvu.txt",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "m03": [
+   {
+    "hi": "जो कुछ हमें दीखता है, आकाश और तारोंसमेत, वह उनका एक चौथाई भर है। सायणाचार्य सावधान करते हैं: ब्रह्मको सचमुच नापा नहीं जा सकता। “चौथाई” कहनेका मतलब बस इतना है कि जगत् उसके आगे बहुत छोटा है। तीनों कालोंके प्राणी उनकी महिमा हैं, उनका पूरा स्वरूप नहीं; बाकी स्वरूप अपने ही प्रकाशमें अविनाशी रहता है। गीतामें भगवान् भी यही कहते हैं कि वे अपने एक अंशसे सारे जगत्‌को धारण किये हुए हैं।",
+    "en": "All that we can see, sky and stars included, is only a fourth of him. Sāyaṇa adds a caution: Brahman cannot really be measured, and “a quarter” only says how small the world is beside it. The beings of all three times are his greatness, not the whole of what he is; the rest stays undying in its own light. In the Gītā the Lord says the same of himself: with one portion he holds up this entire world.",
+    "facts": [
+     {
+      "fact": "Sāyaṇa: the world is his power, not his real nature; a quarter is the beings of the three times, the rest is immortal in its own luminous nature; Brahman has no measure, and the quarters only show the world to be small beside it",
+      "type": "commentary",
+      "source": "Sāyaṇa's bhāṣya on Ṛgveda 10.90.3 (Sanskrit): https://sa.wikisource.org/wiki/ऋग्वेदः_सूक्तं_१०.९०",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The Lord holds up the whole world with a single portion of himself",
+      "type": "scripture",
+      "source": "bhagavad-gita 10.42",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "m04": [
+   {
+    "hi": "यहाँ दो बातें साथ चलती हैं। पुरुषका बड़ा भाग संसारसे ऊपर है; सायणाचार्यके अनुसार संसारके गुण-दोष उन्हें छूते नहीं। और एक भाग यहाँ बार-बार आता है: सृष्टि होती है, मिटती है, फिर होती है। वे ही देवता, मनुष्य और पशु बनकर फैलते हैं, और उनमें भी जो खाते नहीं, जैसे पहाड़ और नदियाँ। इसलिये जड़ कही जानेवाली वस्तु भी उनसे खाली नहीं है।",
+    "en": "Two things are held together here. The greater part of the Puruṣa stands above the world, and in Sāyaṇa's reading its good and bad do not touch him. One part comes here again and again, as creation arises, dissolves and arises once more. He spreads out as gods, people and animals, and as what does not eat at all, such as mountains and rivers. So even what we call lifeless is not empty of him.",
+    "facts": [
+     {
+      "fact": "Sāyaṇa: the three-quartered Puruṣa rose above saṃsāra, untouched by its qualities; a quarter comes back into māyā again and again by creation and dissolution, and pervades gods, humans and animals, the conscious and the unconscious",
+      "type": "commentary",
+      "source": "Sāyaṇa's bhāṣya on Ṛgveda 10.90.4 (Sanskrit): https://sa.wikisource.org/wiki/ऋग्वेदः_सूक्तं_१०.९०",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Those that do not eat: mountains and rivers",
+      "type": "commentary",
+      "source": "Sāyaṇa on Ṛgveda 10.90.4, in Wilson's translation: https://www.wisdomlib.org/hinduism/book/rig-veda-english-translation/d/doc839602.html",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "m05": [
+   {
+    "hi": "पहेली-सी लगती है: पुरुषसे विराट् और विराट्से फिर पुरुष? सायणाचार्य इसे यों खोलते हैं। विराट् पूरे ब्रह्माण्डका शरीर है। परम पुरुषने उसे अपनी मायासे रचा, फिर जीव बनकर स्वयं उसीमें प्रवेश किया। रचनेवाले और भीतर बैठनेवाले एक ही हैं। उसके बाद वे देवता, पशु और मनुष्यके रूपोंमें बँटे, और फिर धरती और प्राणियोंके शरीर बने। मन्त्रकी पंक्तिका सीधा चित्र यह भी है कि जन्म लेते ही वे धरतीके आगे-पीछे, दोनों ओर उससे बड़े निकले।",
+    "en": "It sounds like a riddle: Virāj from the Puruṣa, and the Puruṣa again from Virāj? Sāyaṇa opens it this way. Virāj is the body of the whole cosmos. The supreme Puruṣa made it by his own māyā and then entered it himself, as the living self. The maker and the one who dwells inside are the same. He then took the many forms of gods, animals and humans, and after that came the earth and the bodies of creatures. The plain picture in the line is also this: as soon as he was born he outgrew the earth, behind and before.",
+    "facts": [
+     {
+      "fact": "Sāyaṇa: Virāj is the cosmic body; the supreme Self creates it by his māyā and enters it as the jīva; then he became gods, animals, humans and so on, then made the earth, then bodies",
+      "type": "commentary",
+      "source": "Sāyaṇa's bhāṣya on Ṛgveda 10.90.5 (Sanskrit): https://sa.wikisource.org/wiki/ऋग्वेदः_सूक्तं_१०.९०",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Once born he reached beyond the earth, behind and before",
+      "type": "scripture",
+      "source": "purusha-suktam m05",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "m06": [
+   {
+    "hi": "यज्ञमें घी, लकड़ी और आहुति चाहिये। पर अभी जगत् बना ही कहाँ है कि ये चीजें मिलें? सायणाचार्यके अनुसार इसीलिये यह यज्ञ मनमें हुआ: देवताओंने पुरुषको ही आहुति सोचा, और ऋतुओंको घी, समिधा और हवि। भट्टभास्करके अनुसार ये देवता प्रजापतिके प्राण और इन्द्रियाँ हैं, और यज्ञ उनका संकल्प। बात यह है कि संसार किसी बाहरी सामानसे नहीं बना। पुरुषने अपनेको ही दिया, तब सब कुछ हुआ।",
+    "en": "A sacrifice needs ghee, firewood and something to offer. But the world is not made yet; where would these come from? That is why, says Sāyaṇa, the rite took place in the mind: the gods thought of the Puruṣa himself as the offering, and of the seasons as ghee, fuel and oblation. For Bhaṭṭabhāskara these gods are the breaths and senses of Prajāpati, and the sacrifice is their resolve. No outside material went into the world. He gave himself, and everything came to be.",
+    "facts": [
+     {
+      "fact": "Sāyaṇa: as no outer substance had yet arisen, the gods took the Puruṣa in mind as the oblation and performed a mental sacrifice, with the seasons as ghee, fuel and oblation",
+      "type": "commentary",
+      "source": "Sāyaṇa's bhāṣya on Ṛgveda 10.90.6 (Sanskrit): https://sa.wikisource.org/wiki/ऋग्वेदः_सूक्तं_१०.९०",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Bhaṭṭabhāskara: the gods are Prajāpati's breaths and senses, and the sacrifice is one of resolve (saṅkalpa)",
+      "type": "commentary",
+      "source": "Bhaṭṭabhāskara's bhāṣya on Taittirīya Āraṇyaka 3.12 (verse 6), Mysore edition (1900–02), scanned text: https://archive.org/stream/Taittiriya-Aranyaka/1900_SASTRI_TaittA_djvu.txt",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "m07": [
+   {
+    "hi": "वेदीकी आगके चारों ओर कुछ लकड़ियाँ घेरेकी तरह रखी जाती हैं; वे परिधियाँ हैं। समिधा वह लकड़ी है जो जलती है। सायणाचार्यके अनुसार यहाँ सात परिधियाँ गायत्री आदि सात छन्द हैं। इक्कीस समिधाएँ हैं बारह महीने, पाँच ऋतुएँ, तीन लोक और सूर्य। यानी समय और लोक ही इस यज्ञका ईंधन हैं। “पशु” भी कोई जानवर नहीं: मनके इस यज्ञमें पुरुष स्वयं बँधते हैं। जो सबसे बड़े हैं, वे ही अपनेको सौंप देते हैं।",
+    "en": "Around the altar fire some sticks are laid like a fence; these are the enclosing sticks. The fuel-sticks are the ones that burn. Here, says Sāyaṇa, the seven enclosing sticks are the seven metres, Gāyatrī and the rest, and the twenty-one fuel-sticks are the twelve months, five seasons, three worlds and the sun. Time and the worlds themselves feed this fire. Nor is the “victim” any animal: in this sacrifice of the mind it is the Puruṣa who is bound. The greatest of all gives himself up.",
+    "facts": [
+     {
+      "fact": "Sāyaṇa: the seven enclosing sticks are the seven metres, Gāyatrī and the rest (or the sticks of the fire-altars with the sun as seventh); the twenty-one fuel-sticks are twelve months, five seasons, three worlds and the sun; the gods bound the Puruṣa as victim in the mental sacrifice",
+      "type": "commentary",
+      "source": "Sāyaṇa's bhāṣya on Ṛgveda 10.90.15 (Sanskrit): https://sa.wikisource.org/wiki/ऋग्वेदः_सूक्तं_१०.९०",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Bhaṭṭabhāskara counts the fuel-sticks in the same way",
+      "type": "commentary",
+      "source": "Bhaṭṭabhāskara's bhāṣya on Taittirīya Āraṇyaka 3.12 (verse 7), Mysore edition (1900–02), scanned text: https://archive.org/stream/Taittiriya-Aranyaka/1900_SASTRI_TaittA_djvu.txt",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "m08": [
+   {
+    "hi": "जो सबसे पहले जन्मे, उन्हींको आहुतिके लिये पवित्र किया गया। उनके साथ यज्ञ करनेवाले कौन थे? सायणाचार्यके अनुसार साध्य वे देवता हैं जो सृष्टि रचनेके योग्य थे, जैसे प्रजापति; और ऋषि वे जो मन्त्रोंको देखते हैं। भट्टभास्कर इसे भीतरकी ओर मोड़ते हैं: साध्य प्राण हैं, क्योंकि वे काम साधते हैं; ऋषि इन्द्रियाँ हैं, क्योंकि वे देखती हैं। तब यह यज्ञ हर शरीरके भीतरकी बात भी बन जाता है।",
+    "en": "The one born first of all is made holy for the offering. Who were those that sacrificed with him? Sāyaṇa takes the Sādhyas as the gods fit for the work of creation, Prajāpati and others, and the seers as those who see the mantras. Bhaṭṭabhāskara turns it inward: the Sādhyas are the breaths, since they accomplish things, and the seers are the senses, since they see. Read so, the sacrifice also speaks of what goes on inside every body.",
+    "facts": [
+     {
+      "fact": "Sāyaṇa: the Puruṣa was born before all creation; the Sādhyas are gods fit for creation, Prajāpati and others; the ṛṣis joined in the rite",
+      "type": "commentary",
+      "source": "Sāyaṇa's bhāṣya on Ṛgveda 10.90.7 (Sanskrit): https://sa.wikisource.org/wiki/ऋग्वेदः_सूक्तं_१०.९०",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Bhaṭṭabhāskara: the Sādhyas are the breaths, because they accomplish; the ṛṣis are the senses, because they see",
+      "type": "commentary",
+      "source": "Bhaṭṭabhāskara's bhāṣya on Taittirīya Āraṇyaka 3.12 (verses 8 and 18), Mysore edition (1900–02), scanned text: https://archive.org/stream/Taittiriya-Aranyaka/1900_SASTRI_TaittA_djvu.txt",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "m09": [
+   {
+    "hi": "अब यज्ञका फल गिना जाता है, और यह गिनती अगले दो मन्त्रोंतक चलती है। “सर्वहुत” वह यज्ञ है जिसमें सब कुछ होम दिया गया; सायणाचार्यके अनुसार उसमें सबके आत्मा पुरुष ही आहुति बने। उससे दही मिला घी निकला, यानी पोषण; फिर पशु: वनके हिरन, गाँवकी गायें। कुछ भी अलगसे नहीं गढ़ा गया। जो उन्होंने दे दिया, वही लौटकर जीवन बना। इसलिये पशु भी उसी एकके अंश हैं जिससे मनुष्य और देवता हुए।",
+    "en": "Now what came of the sacrifice is counted, and the count runs on through the next two verses. It is the sacrifice “in which all was offered”, and in it, Sāyaṇa explains, the Puruṣa who is the self of all became the offering. From it came ghee mixed with curds, which is nourishment, and then the animals: deer of the forest, cattle of the village. Nothing was made from something separate. What he gave away came back as life. So the animals too are part of the one from whom people and gods arose.",
+    "facts": [
+     {
+      "fact": "Sāyaṇa: sarvahut is the sacrifice in which the Puruṣa, the self of all, is offered; from that mental sacrifice came curd-mixed ghee and the animals, forest ones such as deer and village ones such as cows",
+      "type": "commentary",
+      "source": "Sāyaṇa's bhāṣya on Ṛgveda 10.90.8 (Sanskrit): https://sa.wikisource.org/wiki/ऋग्वेदः_सूक्तं_१०.९०",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The list goes on with the Vedas and metres, then horses, cows, goats and sheep",
+      "type": "scripture",
+      "source": "purusha-suktam m10–m11",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "m10": [
+   {
+    "hi": "पशुओंके बीचमें वेद आ गये। ऋचा, साम और यजुः, और वे छन्द जिनमें वे बँधे हैं, उसी यज्ञसे निकले। इसका भाव यह है कि वेद यहाँ किसी कविकी गढ़ी हुई रचना नहीं हैं; वे सृष्टिके साथ ही, उन्हीं पुरुषसे प्रकट हुए। जिस स्रोतसे दही, घी और पशु मिले, उसीसे वह वाणी भी मिली जो जीवनको उसके मूलतक लौटाती है।",
+    "en": "In the midst of the animals come the Vedas. The Ṛk verses, the Sāman chants, the Yajus, and the metres that carry them all arose from the same sacrifice. The thought is that the Veda is not some poet's invention here; it appeared along with creation, out of the same Puruṣa. The source that gave curds, ghee and cattle gave also the speech that leads life back to its root.",
+    "facts": [
+     {
+      "fact": "The Ṛk, Sāman, metres (Gāyatrī and the rest) and Yajus arose from that same sacrifice",
+      "type": "commentary",
+      "source": "Sāyaṇa's bhāṣya on Ṛgveda 10.90.9 (Sanskrit): https://sa.wikisource.org/wiki/ऋग्वेदः_सूक्तं_१०.९०",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Sāyaṇa: all things come from the Puruṣa, the cause of creation, rather than from any outward rite",
+      "type": "commentary",
+      "source": "Sāyaṇa on Ṛgveda 10.90.9, in Wilson's translation: https://www.wisdomlib.org/hinduism/book/rig-veda-english-translation/d/doc839607.html",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "m12": [
+   {
+    "hi": "अब कवि रुककर प्रश्न करता है। सायणाचार्यके अनुसार यह ब्रह्मकी चर्चा करनेवालोंका प्रश्न है: जब देवताओंने पुरुषको विराट् रूपमें सोचा, तो उन्हें कितने भागोंमें देखा? उनका मुख क्या है, भुजाएँ क्या? प्रश्न शरीरका है, पर पूछा समाज और जगत्‌के बारेमें जा रहा है। उत्तर अगले तीन मन्त्रोंमें आयेगा: पहले मनुष्य, फिर देवता, फिर लोक।",
+    "en": "Here the poet stops and asks. In Sāyaṇa's view this is the question of those who discuss Brahman: when the gods conceived the Puruṣa in his vast form, in how many parts did they see him? What was his mouth, what his arms? The words are about a body, but the question is about society and the world. The answer fills the next three verses: first people, then the gods, then the worlds.",
+    "facts": [
+     {
+      "fact": "Sāyaṇa: the verse is a question raised by those who speak of Brahman, about how the gods conceived the Puruṣa as Virāj",
+      "type": "commentary",
+      "source": "Sāyaṇa's bhāṣya on Ṛgveda 10.90.11 (Sanskrit): https://sa.wikisource.org/wiki/ऋग्वेदः_सूक्तं_१०.९०",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The answers: the four varṇas, the gods, the worlds",
+      "type": "scripture",
+      "source": "purusha-suktam m13–m15",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "m13": [
+   {
+    "hi": "पूरा समाज यहाँ एक ही शरीर है। ब्राह्मण मुख है, क्षत्रिय भुजाएँ, वैश्य जाँघें, और शूद्र चरणोंसे जन्मा। सायणाचार्य और भट्टभास्कर दोनों यही अर्थ लेते हैं कि चारों वर्ण पुरुषके इन अंगोंसे उत्पन्न हुए। इस मन्त्रमें किसीके काम या अधिकारकी बात नहीं है। आगे चलकर मनुस्मृतिने इसी चित्रके आधारपर वर्णोंके काम और ऊँच-नीच बाँधे, और शूद्रका काम सेवा ठहराया। पर मन्त्रमें जो साफ है वह इतना है: चारों उन्हीं एक पुरुषके हैं, और उन्हीं चरणोंसे, जिनसे शूद्र जन्मा, दो मन्त्र आगे पृथ्वी भी जन्म लेती है।",
+    "en": "All of society is one body here. The Brāhmaṇa is the mouth, the Kṣatriya the arms, the Vaiśya the thighs, and the Śūdra is born from the feet. Both Sāyaṇa and Bhaṭṭabhāskara understand that the four varṇas arose from these limbs of the Puruṣa. The verse says nothing of anyone's work or rights. Later the Manusmṛti built on this picture to fix the duties and the rank of each varṇa, and gave the Śūdra the work of service. What the verse itself makes plain is this much: all four belong to the one Puruṣa, and the feet from which the Śūdra is born give birth, two verses on, to the earth.",
+    "facts": [
+     {
+      "fact": "Sāyaṇa: the four varṇas arose from the mouth, arms, thighs and feet",
+      "type": "commentary",
+      "source": "Sāyaṇa's bhāṣya on Ṛgveda 10.90.12 (Sanskrit): https://sa.wikisource.org/wiki/ऋग्वेदः_सूक्तं_१०.९०",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Bhaṭṭabhāskara: they are so conceived because they arose from the mouth and the rest",
+      "type": "commentary",
+      "source": "Bhaṭṭabhāskara's bhāṣya on Taittirīya Āraṇyaka 3.12 (verse 13), Mysore edition (1900–02), scanned text: https://archive.org/stream/Taittiriya-Aranyaka/1900_SASTRI_TaittA_djvu.txt",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The Manusmṛti bases the varṇas' separate duties and the Brāhmaṇa's precedence on this origin, and assigns service to the Śūdra",
+      "type": "history",
+      "source": "Manusmṛti 1.31, 1.87–93 (Bühler): https://www.sacred-texts.com/hin/manu/manu01.htm",
+      "check": "confirmed"
+     },
+     {
+      "fact": "From his feet came the earth",
+      "type": "scripture",
+      "source": "purusha-suktam m15",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "m14": [
+   {
+    "hi": "जो शक्तियाँ हमारे भीतर हैं, वही बाहर बड़ी होकर दीखती हैं। पुरुषके मनसे चन्द्रमा, आँखसे सूर्य, मुखसे इन्द्र और अग्नि, साँससे हवा; और अगले मन्त्रमें नाभिसे अन्तरिक्ष, सिरसे द्युलोक, पैरोंसे धरती, कानसे दिशाएँ। सायणाचार्य कहते हैं कि जैसे घी, पशु और वेद उनसे हुए, वैसे ही ये देवता और लोक भी। तो जगत् कोई पराया ढेर नहीं, एक जीवित शरीर है, और हमारी आँख और साँस उसीके सूर्य और पवनसे मेल खाती हैं।",
+    "en": "The powers that work inside us appear outside, writ large. From the Puruṣa's mind came the moon, from his eye the sun, from his mouth Indra and Agni, from his breath the wind; and in the next verse the mid-air from his navel, the sky from his head, the earth from his feet, the quarters from his ear. Just as ghee, animals and the Vedas came from him, says Sāyaṇa, so did these gods and worlds. The world, then, is no heap of foreign things but one living body, and our own eye and breath answer to its sun and wind.",
+    "facts": [
+     {
+      "fact": "Sāyaṇa: as ghee, cattle, the Vedas and humans arose from him, so did the gods, the moon and the rest; and so too the worlds",
+      "type": "commentary",
+      "source": "Sāyaṇa's bhāṣya on Ṛgveda 10.90.13–14 (Sanskrit): https://sa.wikisource.org/wiki/ऋग्वेदः_सूक्तं_१०.९०",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The sky, earth, mid-air and quarters come from head, feet, navel and ear",
+      "type": "scripture",
+      "source": "purusha-suktam m15",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "m16": [
+   {
+    "hi": "अबतक कथा थी; यहाँ ऋषि स्वयं सामने आकर कहता है, “मैं इन्हें जानता हूँ”। यह सुनी हुई बात नहीं, जाननेवालेकी अपनी गवाही है। भट्टभास्करके अनुसार अन्धकार तीन गुणोंवाली प्रकृति है, और पुरुष उसके पार अपने प्रकाशमें हैं। उन्होंने ही सब रूप अलग किये और उन्हें नाम दिये; उन्हींसे यह नाम-रूपवाला जगत् फैला। हम नामोंमें उलझ जाते हैं। ऋषि उन्हें देखता है जो सब नाम पुकार रहे हैं।",
+    "en": "Until now we heard an account; here the seer steps forward himself and says, “I know him.” This is no hearsay but the word of one who knows. For Bhaṭṭabhāskara the darkness is nature with its three strands, and the Puruṣa stands on the far side of it in his own light. It is he who set the forms apart and gave them names, and so this world of name and form spread out. We get caught among the names. The seer sees the one who is calling them.",
+    "facts": [
+     {
+      "fact": "The verse is spoken in the first person: “I know this great Puruṣa”",
+      "type": "scripture",
+      "source": "purusha-suktam m16",
+      "check": "corrected",
+      "was": "the view was given to Sāyaṇa from a line quoted, with no edition named, on an unsigned web page (ramanuja.org/purusha/sukta-5.html); his bhāṣya on this verse could not be opened, so his name is left out"
+     },
+     {
+      "fact": "Bhaṭṭabhāskara: the darkness is prakṛti of the three guṇas; he stands beyond it; having made the names he is the one by whom name and form were unfolded",
+      "type": "commentary",
+      "source": "Bhaṭṭabhāskara's bhāṣya on Taittirīya Āraṇyaka 3.12 (verse 16), Mysore edition (1900–02), scanned text: https://archive.org/stream/Taittiriya-Aranyaka/1900_SASTRI_TaittA_djvu.txt",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "m17": [
+   {
+    "hi": "यह ज्ञान किसी एककी सूझ नहीं। भट्टभास्करके अनुसार धाता, यानी पितामह ब्रह्माजीने इसे सबसे पहले कहा, और इसे भली भाँति जाननेवाले इन्द्रने भी इसका वर्णन किया। फिर दो बड़ी बातें आती हैं। पहली: जो पुरुषको ऐसे जानता है, वह “यहीं” अमर हो जाता है, इसी लोकमें। दूसरी: दूसरा रास्ता नहीं है। इसका अर्थ औरोंको डराना नहीं है; भट्टभास्कर कहते हैं कि संसारसे छूटकर मोक्षतक जानेका मार्ग यही जानना है। शरीर मरता है; पर जिसने अपनेको उन पुरुषसे अलग नहीं जाना, वह किससे डरे?",
+    "en": "No one person dreamed this knowledge up. In Bhaṭṭabhāskara's account Dhātṛ, the grandfather Brahmā, declared it first, and Indra, who knew it well, proclaimed it too. Two great statements follow. One: whoever knows the Puruṣa in this way becomes immortal “here”, in this very world. The other: there is no second road. This is not said to frighten anyone; to leave saṃsāra behind and reach freedom, says Bhaṭṭabhāskara, this knowing is the way. The body dies; but what should a person fear who no longer finds himself apart from that Puruṣa?",
+    "facts": [
+     {
+      "fact": "Bhaṭṭabhāskara: Dhātṛ is Brahmā the grandfather, who proclaimed the Puruṣa, and Śakra (Indra) proclaimed him too, knowing him fully; the knower becomes immortal in this world; there is no way but this knowledge to leave saṃsāra and reach liberation",
+      "type": "commentary",
+      "source": "Bhaṭṭabhāskara's bhāṣya on Taittirīya Āraṇyaka 3.12 (verse 17), Mysore edition (1900–02), scanned text: https://archive.org/stream/Taittiriya-Aranyaka/1900_SASTRI_TaittA_djvu.txt",
+      "check": "corrected",
+      "was": "said only that Indra came to know him"
+     },
+     {
+      "fact": "Indra knew him in the four quarters",
+      "type": "scripture",
+      "source": "purusha-suktam m17",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "m18": [
+   {
+    "hi": "“यज्ञसे यज्ञका यजन”: आहुति भी पुरुष, और जिनकी पूजा है वे भी पुरुष। सायणाचार्यके अनुसार प्रजापतिके प्राणरूप देवताओंने मनके यज्ञसे प्रजापतिकी ही पूजा की, और पूरे सृष्टि-प्रसंगका यही सार है। उसी दानसे वे पहले धर्म बने, वे नियम जो संसारको थामे रखते हैं। यानी संसारकी जड़में छीनना नहीं, देना है। जो आज उनकी उपासना करते हैं, वे भी वहीं पहुँचते हैं जहाँ पुराने साधक पहुँचे।",
+    "en": "“By the sacrifice they worshipped the Sacrifice”: the offering is the Puruṣa, and the one worshipped is the Puruṣa too. The gods, as Prajāpati's own breaths, honoured Prajāpati with the sacrifice of the mind, says Sāyaṇa, who finds the whole story of creation summed up here. Out of that giving came the first ordinances, the laws that hold the world up. At the root of things, then, lies giving and not grasping. Those who worship him now reach the place that the worshippers of old reached.",
+    "facts": [
+     {
+      "fact": "Sāyaṇa: the verse sums up the account of creation; the gods, Prajāpati's breaths, worshipped Prajāpati by the mental sacrifice; from it came the chief dharmas that uphold the world; the worshippers of Virāj reach the heaven where the earlier worshippers are",
+      "type": "commentary",
+      "source": "Sāyaṇa's bhāṣya on Ṛgveda 10.90.16 (Sanskrit): https://sa.wikisource.org/wiki/ऋग्वेदः_सूक्तं_१०.९०",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Bhaṭṭabhāskara: they sacrificed by the Puruṣa, who is himself the sacrifice",
+      "type": "commentary",
+      "source": "Bhaṭṭabhāskara's bhāṣya on Taittirīya Āraṇyaka 3.12 (verse 18), Mysore edition (1900–02), scanned text: https://archive.org/stream/Taittiriya-Aranyaka/1900_SASTRI_TaittA_djvu.txt",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "m19": [
+   {
+    "hi": "यहाँसे सूक्तका दूसरा भाग, उत्तरनारायण, आरम्भ होता है, और जन्मकी बात फिर एक बार कही जाती है। भट्टभास्करके अनुसार “जल” से पाँचों भूत समझने चाहिये; उनसे और पृथ्वीके रस अन्नसे प्रजापतिका शरीर उठा। त्वष्टा वायु बनकर उसके अंगोंको गढ़ता है। पर इन सब नामोंके पीछे करनेवाले एक ही पुरुष हैं। हमारे शरीर भी जल, मिट्टी और अन्नसे ऐसे ही बनते हैं; जो उन्हें रूप देते हैं, वे वही पुरुष हैं।",
+    "en": "The second part of the hymn, the Uttaranārāyaṇa, begins here, and the birth is told once more. By the “waters”, says Bhaṭṭabhāskara, all five elements are meant; from these, and from food, the earth's essence, rose the body of Prajāpati. Tvaṣṭṛ, in the form of air, shapes its limbs. Yet behind all these names one Puruṣa does the work. Our own bodies come out of water, earth and food in the same way, and the one who gives them shape is he.",
+    "facts": [
+     {
+      "fact": "Bhaṭṭabhāskara: born from the five elements beginning with water, and from the earth's essence and food; Tvaṣṭṛ, as the one who shapes, has the form of Vāyu; the Puruṣa alone does everything",
+      "type": "commentary",
+      "source": "Bhaṭṭabhāskara's bhāṣya on Taittirīya Āraṇyaka 3.13 (verse 1), Mysore edition (1900–02), scanned text: https://archive.org/stream/Taittiriya-Aranyaka/1900_SASTRI_TaittA_djvu.txt",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The second anuvāka of the hymn is called the Uttaranārāyaṇa",
+      "type": "tradition",
+      "source": "tools/works/purusha-suktam/reconciliation.md (Taittirīya Āraṇyaka 3.13)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "m21": [
+   {
+    "hi": "जो कभी जन्मता नहीं, वही अनेक बार जन्मता है। यह कैसे? भट्टभास्करके अनुसार यहाँ प्रजापति जीवात्मा है, जो सब शरीरोंके भीतर चलता है। वह स्वयं जन्म नहीं लेता; तरह-तरहके शरीरोंसे जुड़कर जन्मता हुआ-सा दीखता है। गीतामें भगवान् भी अपनेको अजन्मा कहते हैं और फिर भी प्रकट होते हैं। धीर लोग इस मूलको पहचानते हैं। “मरीचि” को भट्टभास्कर ऋषिका नाम नहीं, किरणें समझते हैं: ज्ञानी किरणोंके घर, सूर्यरूप आत्माको चाहते हैं।",
+    "en": "The one who is never born is born many times over. How? For Bhaṭṭabhāskara, Prajāpati here is the living self, which moves within all bodies. It takes no birth itself; joined to bodies of many kinds, it only seems to be born. In the Gītā too the Lord calls himself unborn and yet appears. The steady and wise recognise this source. Bhaṭṭabhāskara understands marīci as the rays of light, and not as the seer of that name: the knowing ones long for the home of the rays, the Self that is the sun.",
+    "facts": [
+     {
+      "fact": "Bhaṭṭabhāskara: Prajāpati is the living self (jīvātman), moving within all bodies; unborn himself, through connection with bodies of many kinds he is as if variously born; the wise know the cause fully",
+      "type": "commentary",
+      "source": "Bhaṭṭabhāskara's bhāṣya on Taittirīya Āraṇyaka 3.13 (verse 3), Mysore edition (1900–02), scanned text: https://archive.org/stream/Taittiriya-Aranyaka/1900_SASTRI_TaittA_djvu.txt",
+      "check": "corrected",
+      "was": "the living self was called only “the self”"
+     },
+     {
+      "fact": "Bhaṭṭabhāskara: the place of the marīcis is the place of the rays, the Self as the sun",
+      "type": "commentary",
+      "source": "Bhaṭṭabhāskara's bhāṣya on Taittirīya Āraṇyaka 3.13 (verse 3), Mysore edition (1900–02), scanned text: https://archive.org/stream/Taittiriya-Aranyaka/1900_SASTRI_TaittA_djvu.txt",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The Lord, though unborn, comes into being through his own māyā",
+      "type": "scripture",
+      "source": "bhagavad-gita 4.6",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "m22": [
+   {
+    "hi": "जिनकी वन्दना हो रही है, उन्हें हम रोज उगते देखते हैं। भट्टभास्करके अनुसार ये सूर्य हैं, जो देवताओंके लिये तपते हैं। “पुरोहित” का सीधा अर्थ है “आगे रखा हुआ”: वे सबके आगे खड़े हैं और सबसे पहले जन्मे। वे स्वयं ब्रह्मकी सन्तान हैं, परमेश्वरके प्रकाशकी मूर्ति। इसलिये नमस्कार चमकते गोलेको ही नहीं, उस प्रकाशको है जो उसमेंसे दीख रहा है।",
+    "en": "The one being saluted is someone we see rise every day. He is the sun, says Bhaṭṭabhāskara, who burns for the sake of the gods. The word for priest, purohita, means simply “placed in front”: he stands before them all and was born before them all. He is himself the child of Brahman, an image of the supreme Lord's light. So the bow goes beyond the bright disc to the light that shows itself through it.",
+    "facts": [
+     {
+      "fact": "Bhaṭṭabhāskara: the one who shines for the gods is the sun; purohita, standing in front of the gods; born first; brāhmi, offspring of Brahman, an embodiment of the supreme Lord's radiance",
+      "type": "commentary",
+      "source": "Bhaṭṭabhāskara's bhāṣya on Taittirīya Āraṇyaka 3.13 (verse 4), Mysore edition (1900–02), scanned text: https://archive.org/stream/Taittiriya-Aranyaka/1900_SASTRI_TaittA_djvu.txt",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "m23": [
+   {
+    "hi": "देवताओंको वशमें करनेकी बात सुननेमें जादू-जैसी लगती है। भट्टभास्कर इसका सीधा अर्थ देते हैं: यहाँ “देवता” इन्द्रियाँ हैं। जिसने भीतर बैठे उस प्रकाशको जान लिया, उसकी आँख, जीभ और मन उसके वशमें आ जाते हैं। इन्द्रियोंको जीतनेवाला ही मुक्त होता है। साधारणतः इन्द्रियाँ हमें खींचती हैं; ज्ञानके बाद वे सेवक हो जाती हैं। वे दूसरा अर्थ भी बताते हैं कि देवता आदि भी ऐसे ज्ञानीकी बात मानते हैं।",
+    "en": "Having the gods in one's power sounds like magic. Bhaṭṭabhāskara gives it a plain sense: the “gods” here are the senses. When someone comes to know the light seated within, eye, tongue and mind fall under that person's command; one who has mastered the senses is free. As a rule the senses drag us about, and after this knowledge they serve. He also records a second sense, that the gods and other beings too obey such a knower.",
+    "facts": [
+     {
+      "fact": "Bhaṭṭabhāskara: the gods are the senses; they come under the knower's control, and with the senses mastered he is liberated; or else the gods and the rest stand obedient to him",
+      "type": "commentary",
+      "source": "Bhaṭṭabhāskara's bhāṣya on Taittirīya Āraṇyaka 3.13 (verse 5), Mysore edition (1900–02), scanned text: https://archive.org/stream/Taittiriya-Aranyaka/1900_SASTRI_TaittA_djvu.txt",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "m24": [
+   {
+    "hi": "सूक्त एक सीधी बातचीतमें समाप्त होता है। भट्टभास्करके अनुसार यहाँ अपने ही आत्मासे कहा जा रहा है, “हे आत्मन्”। लज्जा और लक्ष्मी उसकी सहचरी हैं, दिन-रात उसकी दोनों बगलें, तारे उसका रूप, और अश्विनीकुमार, जिन्हें वे आकाश और धरती मानते हैं, उसका खुला मुख। जिन्हें पहले मन्त्रमें सारे जगत्‌से बड़ा कहा, उन्हींसे अन्तमें तीन चीजें माँगी जाती हैं। उनके अनुसार पहली “चाही हुई वस्तु” आत्माका ज्ञान है। “वह” को वे आयु, गौ और घोड़े-जैसी चीजोंका संकेत मानते हैं; इसे परलोक भी समझा जाता है। अन्तमें इस लोक और उस लोकका सब कुछ माँग लिया जाता है।",
+    "en": "The hymn ends by speaking to someone face to face. In Bhaṭṭabhāskara's reading it is one's own Self: “O Self”. Modesty and fortune are its companions, day and night its two sides, the stars its form, and the Aśvins, whom he takes as heaven and earth, its open mouth. The one who in the first verse was greater than the world is now asked for three things. The first, “what is desired”, he explains as knowledge of the Self. “That” he takes to point to such things as long life, cattle and horses; it is also understood as the world beyond. Last comes everything, here and hereafter.",
+    "facts": [
+     {
+      "fact": "Bhaṭṭabhāskara: the one addressed is the Self; Hrī is modesty and Lakṣmī is Śrī, companions in dharma; day and night are the flanks; the Aśvins are heaven and earth, as an open mouth",
+      "type": "commentary",
+      "source": "Bhaṭṭabhāskara's bhāṣya on Taittirīya Āraṇyaka 3.13 (verse 6), Mysore edition (1900–02), scanned text: https://archive.org/stream/Taittiriya-Aranyaka/1900_SASTRI_TaittA_djvu.txt",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Bhaṭṭabhāskara: what is desired is awakening to the Self; “that” points to particular things, life, cattle, horses; “everything” is all that is wished for in this world and the next; maniṣāṇa is a request to grant",
+      "type": "commentary",
+      "source": "Bhaṭṭabhāskara's bhāṣya on Taittirīya Āraṇyaka 3.13 (verse 6), Mysore edition (1900–02), scanned text: https://archive.org/stream/Taittiriya-Aranyaka/1900_SASTRI_TaittA_djvu.txt",
+      "check": "corrected",
+      "was": "the text gave him “the world beyond” for “that”; he explains it as life, cattle and horses"
+     },
+     {
+      "fact": "“That yonder” is the world yonder",
+      "type": "scripture",
+      "source": "purusha-suktam m24, our meaning",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ]
+ },
+ "skip": {
+  "m11": "the list of what came from the sacrifice, opened at m09",
+  "m15": "the worlds born from the Puruṣa's limbs, opened with the gods at m14",
+  "m20": "repeats the opening line of m16 and the closing lines of m17, opened there",
+  "shanti.end": "the same prayer as shanti.1, opened there"
+ },
+ "checked": true,
+ "applied": true
+}

@@ -1,0 +1,847 @@
+{
+ "notes": {
+  "1398.3": [
+   {
+    "key": "raj-jog"
+   }
+  ],
+  "1398.4": [
+   {
+    "key": "janak"
+   }
+  ],
+  "1400.1": [
+   {
+    "pa": "ਗੋਬਿੰਦਵਾਲ: ਅੱਜ ਦਾ ਗੋਇੰਦਵਾਲ, ਬਿਆਸ ਦਰਿਆ ਦੇ ਕੰਢੇ ਦਾ ਨਗਰ, ਜੋ ਗੁਰੂ ਅਮਰਦਾਸ ਜੀ ਨੇ ਵਸਾਇਆ।",
+    "en": "Gobindwal: today's Goindwal, the town on the bank of the river Beas that Guru Amar Das Ji founded.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Guru Amar Das Ji founded Goindwal on the bank of the Beas",
+      "type": "history",
+      "source": "https://www.tribuneindia.com/news/punjab/goindwal-sahibs-lasting-impact-on-sikhism ; https://en.wikipedia.org/wiki/Goindwal",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1400.2": [
+   {
+    "key": "paras"
+   }
+  ],
+  "1400.3": [
+   {
+    "key": "prahlad"
+   },
+   {
+    "key": "dropadi",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "sudama",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "ganika",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1401.2": [
+   {
+    "key": "prahlad"
+   },
+   {
+    "key": "narad"
+   },
+   {
+    "key": "sanak"
+   }
+  ],
+  "1401.3": [
+   {
+    "key": "dhru"
+   },
+   {
+    "key": "prahlad"
+   },
+   {
+    "pa": "ਲਹਣਾ: ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਦਾ ਪਹਿਲਾ ਨਾਂ, ਗੁਰੂ ਬਣਨ ਤੋਂ ਪਹਿਲਾਂ ਦਾ। ਭੱਲਾ ਅਤੇ ਸੋਢੀ ਗੋਤ ਹਨ: ਗੁਰੂ ਅਮਰਦਾਸ ਜੀ ਭੱਲੇ ਸਨ ਅਤੇ ਗੁਰੂ ਰਾਮਦਾਸ ਜੀ ਸੋਢੀ।",
+    "en": "Lahna: Guru Angad Dev Ji's name before he became Guru. Bhalla and Sodhi are clans: Guru Amar Das Ji was a Bhalla and Guru Ram Das Ji a Sodhi.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Lahna was Guru Angad Dev Ji's name before he became Guru",
+      "type": "history",
+      "source": "guru-granth-sahib 966.7; Darpan, its note on the Var of Satta and Balwand (Ang 966); https://en.wikipedia.org/wiki/Guru_Angad",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Guru Amar Das Ji was of the Bhalla clan",
+      "type": "history",
+      "source": "https://www.thesikhencyclopedia.com/tej-bhan-baba ; https://en.wikipedia.org/wiki/Guru_Amar_Das",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Guru Ram Das Ji was of the Sodhi clan",
+      "type": "history",
+      "source": "guru-granth-sahib 1401.3; https://en.wikipedia.org/wiki/Guru_Ram_Das",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1401.4": [
+   {
+    "pa": "ਰਾਮ ਜੀ ਰਘੂ ਦੀ ਕੁਲ ਵਿੱਚ ਰਾਜਾ ਦਸਰਥ ਦੇ ਘਰ ਜੰਮੇ ਸਨ। ਭੱਟ ਗੁਰੂ ਜੀ ਨੂੰ ਰਾਮ ਜੀ ਦੇ ਰੂਪ ਵਿੱਚ ਸਲਾਹੁੰਦਾ ਹੈ।",
+    "en": "Ram was born in Raghu's clan, in the house of King Dasrath. The Bhatt praises the Guru in the form of Ram.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Rama was born to King Dasharatha, of Raghu's line",
+      "type": "scripture",
+      "source": "valmiki-ramayana bala.18.11, bala.21.22",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the line speaks of Ram, and through him praises the Guru (the Darpan takes it of Guru Amar Das Ji, the Faridkot Teeka of Guru Ram Das Ji)",
+      "type": "commentary",
+      "source": "Darpan, Ang 1401-1402; Faridkot Teeka, Ang 1401",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1402.3": [
+   {
+    "key": "dhru"
+   },
+   {
+    "pa": "ਕੁੰਡਲੀ (ਕੁੰਡਲਨੀ): ਜੋਗ ਵਿੱਚ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਸਰੀਰ ਦੇ ਹੇਠਲੇ ਸਿਰੇ ਤੇ ਇੱਕ ਸ਼ਕਤੀ ਹੈ, ਜਿਸ ਨੂੰ ਜੋਗੀ ਉੱਪਰ ਚੜ੍ਹਾਉਂਦੇ ਹਨ। ਦਰਪਣ ਅਨੁਸਾਰ ਇੱਥੇ ਇਹ ਮਨ ਦੀ ਗੁੰਝਲ ਹੈ, ਜੋ ਮਾਇਆ ਨਾਲ ਪਈ ਹੋਈ ਹੈ।",
+    "en": "The coil (kundalini): in yoga, a power held to sit at the base of the body, which yogis work to raise. By the Darpan, here it is the knot that ties the mind to Maya.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the kundalini sits at the root of the body and the yogi raises it",
+      "type": "scripture",
+      "source": "shiva-purana 6.6.55",
+      "check": "confirmed"
+     },
+     {
+      "fact": "here it is the mind's entanglement with Maya",
+      "type": "commentary",
+      "source": "Darpan, Ang 1402",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1402.4": [
+   {
+    "pa": "ਇਹਨਾਂ ਤੁਕਾਂ ਵਿੱਚ ਭੱਟ ਗੁਰੂ ਜੀ ਨੂੰ ਕ੍ਰਿਸ਼ਨ ਜੀ ਦੇ ਰੂਪ ਵਿੱਚ ਸਲਾਹੁੰਦਾ ਹੈ। ਜਸੋਦਾ ਉਹ ਮਾਂ ਸੀ ਜਿਸ ਨੇ ਕ੍ਰਿਸ਼ਨ ਜੀ ਨੂੰ ਪਾਲਿਆ। ਲੱਛਮੀ ਧਨ ਦੀ ਦੇਵੀ ਹੈ, ਵਿਸ਼ਨੂੰ ਦੀ ਪਤਨੀ।",
+    "en": "In these lines the Bhatt praises the Guru in the form of Krishna. Jasod (Yashoda) was the mother who brought Krishna up. Lakshmi is the goddess of wealth, Vishnu's wife.",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "Krishna was brought as a newborn to Yashoda, Nanda's wife, who brought him up",
+      "type": "scripture",
+      "source": "bhagavata-purana 10.3.51, 10.45.21",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the line is Yashoda's call to the child, spoken to the Guru",
+      "type": "commentary",
+      "source": "Darpan, Ang 1402",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Lakshmi (Shri), the goddess of fortune, chose Vishnu as her husband",
+      "type": "scripture",
+      "source": "bhagavata-purana 8.8.23-8.8.25",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1402.5": [
+   {
+    "key": "prahlad"
+   },
+   {
+    "pa": "ਸੰਖ, ਚੱਕਰ, ਗਦਾ ਅਤੇ ਕਮਲ ਵਿਸ਼ਨੂੰ ਦੀਆਂ ਨਿਸ਼ਾਨੀਆਂ ਹਨ, ਜੋ ਉਸ ਦੇ ਚਾਰ ਹੱਥਾਂ ਵਿੱਚ ਹੁੰਦੀਆਂ ਹਨ। ਟੀਕਿਆਂ ਅਨੁਸਾਰ ਛਲ ਵਾਲਾ ਭੇਖ ਬੌਣੇ (ਵਾਮਨ) ਦਾ ਹੈ, ਜਿਸ ਨੇ ਤਿੰਨ ਕਦਮ ਧਰਤੀ ਮੰਗ ਕੇ ਰਾਜਾ ਬਲ ਦਾ ਸਾਰਾ ਰਾਜ ਲੈ ਲਿਆ।",
+    "en": "The conch, discus, mace and lotus are Vishnu's signs, held in his four hands. By the commentaries, the guise of guile is the dwarf Vaman, who asked King Bal for three steps of land and took his whole kingdom.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Vishnu holds the conch, discus, mace and lotus in his four hands",
+      "type": "scripture",
+      "source": "bhagavata-purana 10.3.30, 10.39.52",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the guise of guile is the Vaman form",
+      "type": "commentary",
+      "source": "Darpan, Ang 1402; Faridkot Teeka, Ang 1402",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Vishnu came to King Bali as the dwarf Vaman, asked for three paces of land and took all he had",
+      "type": "scripture",
+      "source": "bhagavata-purana 8.18.12, 8.19.16, 8.21.28-8.21.34",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1402.6": [
+   {
+    "pa": "ਪੀਲੇ ਕੱਪੜੇ ਅਤੇ ਮੋਰ ਦੇ ਖੰਭਾਂ ਦਾ ਮੁਕਟ ਕ੍ਰਿਸ਼ਨ ਜੀ ਦੀ ਨਿਸ਼ਾਨੀ ਹਨ, ਅਤੇ ਟੀਕਿਆਂ ਅਨੁਸਾਰ ਪਿਆਰੀ ਰਾਧਾ ਹੈ।",
+    "en": "The yellow clothes and the crown of peacock feathers are the marks of Krishna, and by the commentaries the beloved is Radha.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Krishna wears yellow and a crown of peacock feathers",
+      "type": "scripture",
+      "source": "bhagavata-purana 10.21.5",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the beloved is Radha",
+      "type": "commentary",
+      "source": "Darpan, Ang 1402-1403; Faridkot Teeka, Ang 1402",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1403.1": [
+   {
+    "key": "bal"
+   },
+   {
+    "key": "ten-avatars",
+    "from": [
+     0
+    ]
+   },
+   {
+    "pa": "ਨਿਹਕਲੰਕ: ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਕਲਕੀ ਅਵਤਾਰ; ਦਰਪਣ ਇਸ ਦਾ ਅਰਥ \"ਜਿਸ ਵਿੱਚ ਕੋਈ ਦਾਗ਼ ਨਹੀਂ\" ਕਰਦਾ ਹੈ, ਭਾਵ ਗੁਰੂ ਜੀ। ਸੱਪਾਂ ਦਾ ਰਾਜਾ ਸ਼ੇਸ਼ਨਾਗ ਹੈ। ਜਮੁਨਾ ਕੰਢੇ ਗੇਂਦ ਕ੍ਰਿਸ਼ਨ ਜੀ ਖੇਡੇ ਸਨ। ਗਯੰਦ ਇਹ ਸਵਈਆ ਬੋਲਣ ਵਾਲਾ ਭੱਟ ਹੈ।",
+    "en": "Nihkalank: by the Faridkot Teeka, the avatar Kalki; the Darpan takes it as \"the one without a stain\", the Guru himself. The king of serpents is Sheshnag. It was Krishna who played ball on the bank of the Jamuna. Gayand is the Bhatt who speaks this swayya.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Nihkalank is the avatar to come at Sambhal, with whom the sun, the moon and the gods will march; that avatar is Kalki",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 1403; bhagavata-purana 12.2.18, 1.3.25",
+      "check": "corrected",
+      "was": "the footnote gave only the Faridkot reading, as plain fact"
+     },
+     {
+      "fact": "the Darpan takes the word as 'no stain is in him', said of the Guru",
+      "type": "commentary",
+      "source": "Darpan, Ang 1403",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the thousand-mouthed one is Sheshnag",
+      "type": "commentary",
+      "source": "Darpan, Ang 1403; Faridkot Teeka, Ang 1403",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the ball game by the Jamuna is Krishna's",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 1403",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Gayand is the name of the Bhatt",
+      "type": "commentary",
+      "source": "Darpan, Ang 1403",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1403.3": [
+   {
+    "key": "eighty-four-lakh",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1403.4": [
+   {
+    "key": "chaupar",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1404.3": [
+   {
+    "key": "sun-son"
+   }
+  ],
+  "1404.5": [
+   {
+    "pa": "ਕੈਲਾਸ਼: ਹਿਮਾਲਾ ਦਾ ਪਹਾੜ, ਜਿਸ ਨੂੰ ਸ਼ਿਵ ਦਾ ਘਰ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ।",
+    "en": "Kailash: a mountain in the Himalaya, held to be Shiva's home.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Kailash is the mountain where Shiva lives",
+      "type": "scripture",
+      "source": "bhagavata-purana 4.6.8; Darpan, Ang 1404",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1405.4": [
+   {
+    "pa": "ਨਾਰਦ, ਧ੍ਰੂ, ਪ੍ਰਹਿਲਾਦ, ਸੁਦਾਮਾ ਅਤੇ ਅੰਬਰੀਕ ਪੁਰਾਣਾਂ ਦੀਆਂ ਕਥਾਵਾਂ ਦੇ ਭਗਤ ਹਨ: ਇੱਕ ਰਿਸ਼ੀ, ਦੋ ਬਾਲਕ, ਕ੍ਰਿਸ਼ਨ ਜੀ ਦਾ ਗ਼ਰੀਬ ਮਿੱਤਰ, ਅਤੇ ਇੱਕ ਰਾਜਾ। ਜੈਦੇਵ, ਤ੍ਰਿਲੋਚਨ, ਨਾਮਾ (ਨਾਮਦੇਵ) ਅਤੇ ਕਬੀਰ ਬਾਅਦ ਦੇ ਭਗਤ ਹਨ, ਜਿਨ੍ਹਾਂ ਦੀ ਬਾਣੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਵਿੱਚ ਹੈ।",
+    "en": "Narad, Dhru, Prahlad, Sudama and Ambrik are devotees in the Puranas' stories: a sage, two boys, Krishna's poor friend, and a king. Jaidev, Trilochan, Nama (Namdev) and Kabir are Bhagats of later times, whose hymns are in Guru Granth Sahib.",
+    "facts": [
+     {
+      "fact": "Narad the sage, Dhru and Prahlad the boy devotees, Krishna's poor Brahmin friend, and King Ambarisha",
+      "type": "scripture",
+      "source": "bhagavata-purana 1.6.32-1.6.33, 4.8.63, 7.5.33-7.5.44, 10.81.2-10.81.33, 9.4.13",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the poor friend was named Sudama",
+      "type": "scripture",
+      "source": "guru-granth-sahib 995.1",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Jaidev, Trilochan, Namdev and Kabir have hymns in Guru Granth Sahib",
+      "type": "scripture",
+      "source": "guru-granth-sahib 1106.1, 525.4, 485.1, 654.1 (their headings)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1406.1": [
+   {
+    "pa": "ਮਲਯਾਗਰ: ਦੱਖਣ ਦਾ ਮਲਯ ਪਹਾੜ, ਜੋ ਚੰਦਨ ਦੇ ਖ਼ੁਸ਼ਬੂਦਾਰ ਰੁੱਖਾਂ ਲਈ ਮਸ਼ਹੂਰ ਹੈ।",
+    "en": "Malyagar: the Malaya mountain in the south of India, famed for its sweet-smelling sandalwood trees.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Malaya is a mountain range in the south, rich in sandalwood",
+      "type": "scripture",
+      "source": "monier-williams, मलय; valmiki-ramayana ayodhya.91.24",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "pa": "ਧ੍ਰੂ ਅਤੇ ਪ੍ਰਹਿਲਾਦ: ਪੁਰਾਣਾਂ ਦੀਆਂ ਕਥਾਵਾਂ ਦੇ ਦੋ ਬਾਲਕ ਭਗਤ। ਕਬੀਰ ਅਤੇ ਤਿਲੋਚਨ (ਤ੍ਰਿਲੋਚਨ): ਦੋ ਭਗਤ ਜਿਨ੍ਹਾਂ ਦੀ ਬਾਣੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਵਿੱਚ ਹੈ।",
+    "en": "Dhru and Prahlad: two boy devotees in the Puranas' stories. Kabir and Tilochan (Trilochan): two Bhagats whose hymns are in Guru Granth Sahib.",
+    "facts": [
+     {
+      "fact": "Dhru and Prahlad were devoted to God as boys",
+      "type": "scripture",
+      "source": "bhagavata-purana 4.8.63, 7.5.33-7.5.44",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Kabir and Trilochan have hymns in Guru Granth Sahib",
+      "type": "scripture",
+      "source": "guru-granth-sahib 654.1, 525.4 (their headings)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1406.5": [
+   {
+    "pa": "ਅਗਮ ਅਤੇ ਨਿਗਮ: ਹਿੰਦੂ ਧਰਮ ਦੇ ਗ੍ਰੰਥ, ਸ਼ਾਸਤਰ ਅਤੇ ਵੇਦ।",
+    "en": "Agam and Nigam: the Hindu scriptures, the Shastras and the Vedas.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Agam and Nigam are the Shastras and the Vedas",
+      "type": "commentary",
+      "source": "Darpan, Ang 1406",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1406.6": [
+   {
+    "key": "janak"
+   }
+  ],
+  "1407.2": [
+   {
+    "key": "janak"
+   }
+  ],
+  "1407.6": [
+   {
+    "key": "raj-jog"
+   }
+  ],
+  "1408.2": [
+   {
+    "pa": "ਕਲਸ: ਮੰਦਰ ਜਾਂ ਮਹਿਲ ਦੀ ਚੋਟੀ ਉੱਤੇ ਲੱਗੀ ਸੋਨੇ ਰੰਗੀ ਗਾਗਰ। ਜਨਕ ਪੁਰਾਣੇ ਸਮੇਂ ਦਾ ਰਾਜਾ ਸੀ, ਜੋ ਆਪਣੇ ਗਿਆਨ ਕਰਕੇ ਜਾਣਿਆ ਜਾਂਦਾ ਹੈ; ਇਸ ਲਈ ਦਰਪਣ ਅਨੁਸਾਰ ਜਨਕ ਦਾ ਕਲਸ ਗਿਆਨ ਹੈ।",
+    "en": "The pinnacle (kalas): the golden pot set on the top of a temple or palace. Janak was a king of old, known for his wisdom; so, by the Darpan, Janak's kalas is divine knowledge.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the kalas is the golden pot on top of a temple; Janak's kalas is knowledge",
+      "type": "commentary",
+      "source": "Darpan, Ang 1408",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Janak was a king known for his wisdom",
+      "type": "scripture",
+      "source": "shared note janak; mahabharata 12.178.1-12.178.2",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1408.3": [
+   {
+    "pa": "ਪਾਰਥ (ਪ੍ਰਿਥਾ ਦਾ ਪੁੱਤਰ): ਮਹਾਭਾਰਤ ਦਾ ਵੱਡਾ ਸੂਰਮਾ ਅਰਜੁਨ। ਗੁਰੂ ਜੀ ਦਾ ਨਾਂ ਵੀ ਅਰਜੁਨ (ਅਰਜਨ) ਹੈ।",
+    "en": "Parth (the son of Pritha): Arjun, the great warrior of the Mahabharata. The Guru bears the same name, Arjun (Arjan).",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Parth, the son of Pritha, is Arjun, a great warrior",
+      "type": "scripture",
+      "source": "mahabharata 4.44.5, 4.43.4",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the Guru does not waver, as Arjun did not",
+      "type": "commentary",
+      "source": "Darpan, Ang 1408; Faridkot Teeka on the same line",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1409.5": [
+   {
+    "key": "ramdas-passing"
+   }
+  ],
+  "1410.1": [
+   {
+    "pa": "ਵਾਰਾਂ ਤੇ ਵਧੀਕ: ਵਾਰ ਪਉੜੀਆਂ (ਬੰਦਾਂ) ਵਾਲੀ ਲੰਮੀ ਬਾਣੀ ਹੈ। ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੇ ਗ੍ਰੰਥ ਤਿਆਰ ਕਰਦਿਆਂ ਬਹੁਤ ਸਾਰੇ ਸਲੋਕ ਵਾਰਾਂ ਦੀਆਂ ਪਉੜੀਆਂ ਨਾਲ ਜੋੜ ਦਿੱਤੇ। ਜੋ ਬਚ ਗਏ, ਉਹ ਇੱਥੇ ਅਖ਼ੀਰ ਵਿੱਚ ਇਕੱਠੇ ਰੱਖੇ ਗਏ।",
+    "en": "Beyond the vaars: a vaar is a long composition in stanzas called pauris. When Guru Arjan Dev Ji compiled the Granth he set many saloks with those pauris. The ones left over are gathered here, near its end.",
+    "facts": [
+     {
+      "fact": "Guru Arjan Dev Ji set saloks with the pauris of the vaars and put the remaining ones here",
+      "type": "commentary",
+      "source": "Darpan, its note on Salok Varan te Vadhik; Shabdarth (SGPC 1936-41), Ang 1410, first footnote",
+      "check": "confirmed"
+     },
+     {
+      "fact": "a vaar's stanzas are called pauris",
+      "type": "commentary",
+      "source": "shared note vaar; Darpan, its note on Salok Varan te Vadhik",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1411.2": [
+   {
+    "key": "swan"
+   }
+  ],
+  "1411.7": [
+   {
+    "key": "inverted-lotus"
+   }
+  ],
+  "1411.10": [
+   {
+    "pa": "ਇਹ ਸਲੋਕ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦਾ ਹੈ, ਅਤੇ ਅੰਗ ੧੩੮੪ ਤੇ ਅੰਗ ੧੪੧੧ ਦੋਹਾਂ ਉੱਤੇ ਹੈ। ਅੰਗ ੧੩੮੪ ਉੱਤੇ ਇਹ ਸ਼ੇਖ਼ ਫ਼ਰੀਦ ਜੀ ਦੇ ਉਸ ਸਲੋਕ ਤੋਂ ਬਾਅਦ ਹੈ, ਜਿਸ ਵਿੱਚ ਉਹ ਆਖਦੇ ਹਨ ਕਿ ਪਿਆਰੇ ਨੂੰ ਮਿਲਣ ਲਈ ਮੇਰਾ ਸਰੀਰ ਭਾਵੇਂ ਤਨੂਰ ਵਾਂਗ ਤਪੇ। ਦਰਪਣ ਅਨੁਸਾਰ ਗੁਰੂ ਜੀ ਇਸ ਨੂੰ ਖੋਲ੍ਹ ਕੇ ਸਮਝਾਉਂਦੇ ਹਨ: ਧੂਣੀਆਂ ਨਾਲ ਸਰੀਰ ਤਪਾਉਣ ਦੀ ਲੋੜ ਨਹੀਂ।",
+    "en": "This salok is Guru Nanak Dev Ji's; it stands both at Ang 1384 and at Ang 1411. At Ang 1384 it follows a salok in which Sheikh Farid Ji says: to meet the Beloved, let my body burn like an oven. By the Darpan, the Guru explains this: there is no need to heat the body at ascetics' fires.",
+    "facts": [
+     {
+      "fact": "the salok is Guru Nanak Dev Ji's and stands in Salok Varan te Vadhik too, with one word different",
+      "type": "scripture",
+      "source": "guru-granth-sahib 1384.9, 1411.10; Darpan, Ang 1384 (note on salok 120)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "just before it Farid Ji says that his body may burn like an oven if he may meet the Beloved",
+      "type": "scripture",
+      "source": "guru-granth-sahib 1384.8",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the Guru explains Farid Ji's salok and does not correct an error in it; Farid Ji too has nowhere called for heating the body at fires",
+      "type": "commentary",
+      "source": "Darpan, Ang 1384 (note and meaning of salok 120)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1412.3": [
+   {
+    "pa": "ਮੂਲਾ: ਰਵਾਇਤ ਅਨੁਸਾਰ ਸਿਆਲਕੋਟ ਦਾ ਇੱਕ ਦੁਕਾਨਦਾਰ, ਜੋ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦਾ ਸਾਥੀ ਰਿਹਾ ਸੀ। ਜਦੋਂ ਗੁਰੂ ਜੀ ਉਸ ਨੂੰ ਫਿਰ ਮਿਲਣ ਆਏ, ਤਾਂ ਉਹ ਪਤਨੀ ਦੇ ਕਹਿਣ ਤੇ ਘਰ ਵਿੱਚ ਲੁਕ ਗਿਆ। ਉੱਥੇ ਹੀ ਉਸ ਨੂੰ ਸੱਪ ਲੜ ਗਿਆ ਅਤੇ ਉਹ ਮਰ ਗਿਆ।",
+    "en": "Mula: by tradition a shopkeeper of Sialkot who had been a companion of Guru Nanak Dev Ji. When the Guru came to see him again, he hid in his house at his wife's word. There a snake bit him, and he died.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Mula of Sialkot had travelled with the Guru; later he hid from him at his wife's word, was bitten by a snake and died",
+      "type": "tradition",
+      "source": "Faridkot Teeka, Ang 1412; https://sacred-texts.com/skh/tsr1/tsr113.htm ; https://eos.learnpunjabi.org/SIALKOT%20(32%C2%BA-30'N,%2074%C2%BA-32'N).html ; Shabdarth (SGPC 1936-41), Ang 1412, note 4",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1412.7": [
+   {
+    "key": "ravan",
+    "from": [
+     0
+    ]
+   },
+   {
+    "pa": "ਲਛਮਣ ਰਾਮ ਜੀ ਦਾ ਭਰਾ ਸੀ। ਰਾਮਾਇਣ ਦੇ ਅਖ਼ੀਰਲੇ ਕਾਂਡ ਵਿੱਚ ਰਿਸ਼ੀ ਦੁਰਵਾਸਾ ਸਾਰੇ ਨਗਰ ਨੂੰ ਸਰਾਪ ਦੇਣ ਲੱਗਾ, ਤਾਂ ਸਭ ਨੂੰ ਬਚਾਉਣ ਲਈ ਲਛਮਣ ਨੇ ਆਪਣੀ ਜਾਨ ਦੇ ਦਿੱਤੀ। ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਇਹ ਨਾਰਦ ਦਾ ਸਰਾਪ ਸੀ, ਜਿਸ ਕਰਕੇ ਲਛਮਣ ਲੜਾਈ ਵਿੱਚ ਬੇਹੋਸ਼ ਹੋ ਕੇ ਡਿੱਗਾ।",
+    "en": "Lachhman (Lakshman) was Ram's brother. In the last book of the Ramayana the sage Durvasa was about to curse the whole city, and Lachhman gave his own life to save the rest. By the Faridkot Teeka it was Narad's curse, through which Lachhman fell senseless in the battle.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Durvasa threatened to curse the city; Lakshmana chose to die alone, and gave up his life at the Sarayu",
+      "type": "scripture",
+      "source": "valmiki-ramayana uttara.105.5-uttara.105.9, uttara.106.13-uttara.106.17",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the curse is Narad's, and through it came Ram's sorrows, Lachhman's falling senseless in the battle among them",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 1412",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Lachhman was Ram's brother",
+      "type": "commentary",
+      "source": "Darpan, Ang 1412",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1412.8": [
+   {
+    "pa": "ਹਣਵੰਤਰ (ਹਨੂਮਾਨ): ਰਾਮ ਜੀ ਦਾ ਸੇਵਕ, ਬਾਂਦਰਾਂ ਦੀ ਫ਼ੌਜ ਦਾ ਸੂਰਮਾ। ਰਾਮਾਇਣ ਵਿੱਚ ਉਸ ਨੇ ਲੰਕਾ ਜਾ ਕੇ ਸੀਤਾ ਨੂੰ ਲੱਭਿਆ, ਜਿਸ ਨੂੰ ਰਾਵਣ ਚੁੱਕ ਕੇ ਲੈ ਗਿਆ ਸੀ। ਜਦੋਂ ਰਾਮ ਜੀ ਦਾ ਭਰਾ ਲਛਮਣ ਬਰਛੀ ਨਾਲ ਜ਼ਖ਼ਮੀ ਹੋ ਕੇ ਡਿੱਗਾ, ਤਾਂ ਉਹੀ ਉਸ ਲਈ ਬੂਟੀ ਲਿਆਇਆ।",
+    "en": "Hanvantar (Hanuman): Ram's servant, the hero of the monkey army. In the Ramayana he went to Lanka and found Sita, whom Ravan had carried off. When Ram's brother Lachhman fell wounded by a spear, it was he who brought the healing herb.",
+    "facts": [
+     {
+      "fact": "Hanuman found Sita in Lanka, where Ravana had carried her off",
+      "type": "scripture",
+      "source": "valmiki-ramayana sundara.15.38-sundara.15.54",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Lakshmana fell, struck by Ravana's javelin, and Hanuman brought the mountain with the healing herbs",
+      "type": "scripture",
+      "source": "valmiki-ramayana yuddha.100.36, yuddha.101.33-yuddha.101.43",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1412.9": [
+   {
+    "pa": "ਪਹਿਰ ਲਗਭਗ ਤਿੰਨ ਘੰਟੇ ਹੈ। ਸ਼ਬਦਾਰਥ ਅਨੁਸਾਰ ਇਹ ਉਸ ਕਹਿਰ ਦੀ ਗੱਲ ਹੈ ਜੋ ੧੫੨੪ ਵਿੱਚ ਬਾਬਰ ਦੇ ਹਮਲੇ ਵੇਲੇ ਲਾਹੌਰ ਉੱਤੇ ਹੋਇਆ। ਦਰਪਣ ਅਨੁਸਾਰ ਕਹਿਰ ਇਹ ਸੀ ਕਿ ਉੱਥੇ ਹਰ ਰੋਜ਼ ਸਵਾ ਪਹਿਰ ਦਿਨ ਚੜ੍ਹੇ ਤੱਕ ਮਾਸ ਲਈ ਪਸ਼ੂ ਮਾਰੇ ਜਾਂਦੇ ਸਨ।",
+    "en": "A pahar is about three hours. By the Shabdarth, this is the violence Lahore suffered in Babur's invasion of 1524. By the Darpan, the havoc was the killing of animals for meat, which went on there each day until a pahar and a quarter after sunrise.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "a pahar is about three hours",
+      "type": "language",
+      "source": "monier-williams, प्रहर; shared note eight-watches",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the line points to the violence done to Lahore in Babur's fourth invasion (1524)",
+      "type": "commentary",
+      "source": "Shabdarth (SGPC 1936-41), Ang 1412, note 15 (read on the page: sgpc-1936-41.pdf, p. 2824)",
+      "check": "corrected",
+      "was": "the footnote gave the killing of animals as the only reading; the Shabdarth's was left out"
+     },
+     {
+      "fact": "Babur took Lahore in January 1524 and burned in it",
+      "type": "history",
+      "source": "https://www.dawn.com/news/1450276 (which sets this verse beside it) ; https://www.historyofwar.org/articles/battles_lahore_1524.html",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the havoc is the killing of animals for meat, until a pahar and a quarter of the day (the Faridkot Teeka too speaks of sin in the butchers' quarter)",
+      "type": "commentary",
+      "source": "Darpan, Ang 1412; Faridkot Teeka, Ang 1412",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1412.10": [
+   {
+    "pa": "ਇਹ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੇ ਪਿਛਲੇ ਸਲੋਕ ਨਾਲ ਜੁੜਦਾ ਹੈ, ਜਿਸ ਵਿੱਚ ਲਾਹੌਰ ਨੂੰ ਜ਼ਹਿਰ ਕਿਹਾ ਗਿਆ। ਦਰਪਣ ਅਨੁਸਾਰ ਹੁਣ ਇਹ ਅੰਮ੍ਰਿਤ ਹੈ, ਕਿਉਂਕਿ ਗੁਰੂ ਰਾਮਦਾਸ ਜੀ ਇੱਥੇ ਜੰਮੇ ਸਨ। ਫ਼ਰੀਦਕੋਟ ਵਾਲਾ ਟੀਕਾ ਇੱਥੇ ਅੰਮ੍ਰਿਤਸਰ ਸ਼ਹਿਰ ਦੀ ਗੱਲ ਦੱਸਦਾ ਹੈ, ਜੋ ਲਾਹੌਰ ਦੇ ਨੇੜੇ ਵੱਸਣਾ ਸੀ।",
+    "en": "This goes with Guru Nanak Dev Ji's salok just before, which calls Lahore poison. By the Darpan, it is now Amrit because Guru Ram Das Ji was born there. The Faridkot Teeka sees here the city of Amritsar, which was to be settled near Lahore.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the salok was written with reference to Guru Nanak Dev Ji's, and Lahore is Amrit because Guru Ram Das Ji was born there",
+      "type": "commentary",
+      "source": "Darpan, Ang 1412, and its note on Salok Varan te Vadhik; Shabdarth (SGPC 1936-41), Ang 1412, note 16",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the line speaks of the city of Amritsar, to be settled twenty-five kos east of Lahore",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 1412",
+      "check": "corrected",
+      "was": "only the Darpan's reading was given"
+     },
+     {
+      "fact": "Guru Ram Das Ji was born in Lahore",
+      "type": "history",
+      "source": "https://en.wikipedia.org/wiki/Guru_Ram_Das ; https://www.dawn.com/news/1869434",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1412.11": [
+   {
+    "pa": "ਸੱਤ ਔਰਤਾਂ: ਦਰਪਣ ਅਨੁਸਾਰ ਘਰ ਇਹ ਸਰੀਰ ਹੈ, ਅਤੇ ਇਹ ਉਸ ਦੇ ਅੰਗ ਹਨ (ਅੱਖਾਂ, ਕੰਨ, ਨੱਕ, ਮੂੰਹ ਆਦਿ), ਜੋ ਝੂਠੇ ਸੁਆਦਾਂ ਲਈ ਰੌਲਾ ਪਾਉਂਦੇ ਹਨ। ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਇਹ \"ਸੈਂਕੜੇ\" ਹੈ: ਲਾਹੌਰ ਦੇ ਵਪਾਰੀ ਊਦੋ ਸ਼ਾਹ ਦੇ ਵੱਡੇ ਘਰ ਦੀਆਂ ਬਹੁਤ ਸਾਰੀਆਂ ਔਰਤਾਂ।",
+    "en": "The seven women: by the Darpan, the house is this body and they are its organs (the eyes, ears, nose, mouth and so on), which clamour for false pleasures. By the Faridkot Teeka the word is \"hundreds\": the many women in the great house of Udo Shah, a trader of Lahore.",
+    "facts": [
+     {
+      "fact": "the seven women are the seven organs within the body-house",
+      "type": "commentary",
+      "source": "Darpan, Ang 1412",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the word is hundreds: the many women of the house",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 1412; Shabdarth (SGPC 1936-41), Ang 1412, note 20",
+      "check": "corrected",
+      "was": "the footnote did not say that the Teeka and the Shabdarth read the word as hundreds"
+     },
+     {
+      "fact": "the salok is about the trader Udo Shah of Lahore",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 1412",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1414.4": [
+   {
+    "key": "tenth-gate",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1415.2": [
+   {
+    "key": "garur",
+    "from": [
+     0
+    ]
+   }
+  ]
+ },
+ "dropped": {
+  "1396.3": [
+   {
+    "from": 0,
+    "why": "the meaning says it: Guru Ram Das, son of Thakur Hardas",
+    "en": "Thakur Hardas was Guru Ram Das Ji's father.",
+    "pa": "ਠਾਕੁਰ ਹਰਦਾਸ ਗੁਰੂ ਰਾਮਦਾਸ ਜੀ ਦੇ ਪਿਤਾ ਸਨ।"
+   }
+  ],
+  "1397.2": [
+   {
+    "from": 0,
+    "why": "on how a spelling is read and what one word means; the meaning already gives both",
+    "en": "Kalyuchrai is two words: Kal uchrai, Kal says. Amar here is a command (Persian amr).",
+    "pa": "ਕਲੵੁਚਰੈ ਦੋ ਸ਼ਬਦ ਹਨ: ਕਲੵ ਉਚਰੈ, ਕਲੵ ਆਖਦਾ ਹੈ। ਅਮਰੁ ਇੱਥੇ ਹੁਕਮ ਹੈ (ਫ਼ਾਰਸੀ ਅਮਰ)।"
+   }
+  ],
+  "1398.5": [
+   {
+    "from": 0,
+    "why": "on an unrendered word of respect; the tapped word explains it",
+    "en": "Jiu at the end of these lines is a word of respect, and is left unrendered.",
+    "pa": "ਇਹਨਾਂ ਤੁਕਾਂ ਦੇ ਅਖ਼ੀਰ ਵਿੱਚ ਜੀਉ ਆਦਰ ਦਾ ਸ਼ਬਦ ਹੈ, ਅਤੇ ਅਰਥ ਵਿੱਚ ਨਹੀਂ ਲਿਆ ਗਿਆ।"
+   }
+  ],
+  "1395.5": [
+   {
+    "from": 0,
+    "why": "who the Bhatts were is told once, at the first Swayye (1389.3); the verse itself names the poet",
+    "en": "Bhikha too is one of the Bhatts.",
+    "pa": "ਭਿਖਾ ਵੀ ਇੱਕ ਭੱਟ ਹੈ।"
+   }
+  ],
+  "1396.1": [
+   {
+    "from": 0,
+    "why": "who the Bhatts were is told once, at the first Swayye (1389.3); the verse itself names the poet",
+    "en": "Sal too is one of the Bhatts.",
+    "pa": "ਸਲੵ ਵੀ ਇੱਕ ਭੱਟ ਹੈ।"
+   }
+  ],
+  "1396.2": [
+   {
+    "from": 0,
+    "why": "who the Bhatts were is told once, at the first Swayye (1389.3); the verse itself names the poet",
+    "en": "Bhal too is one of the Bhatts.",
+    "pa": "ਭਲੵ ਵੀ ਇੱਕ ਭੱਟ ਹੈ।"
+   }
+  ],
+  "1398.7": [
+   {
+    "from": 0,
+    "why": "who the Bhatts were is told once, at the first Swayye (1389.3); the verse itself names the poet",
+    "en": "Nal too is one of the Bhatts.",
+    "pa": "ਨਲੵ ਵੀ ਇੱਕ ਭੱਟ ਹੈ।"
+   }
+  ],
+  "1404.1": [
+   {
+    "from": 0,
+    "why": "who the Bhatts were is told once, at the first Swayye (1389.3); the verse itself names the poet",
+    "en": "Mathura too is one of the Bhatts.",
+    "pa": "ਮਥੁਰਾ ਵੀ ਇੱਕ ਭੱਟ ਹੈ।"
+   }
+  ],
+  "1405.5": [
+   {
+    "from": 0,
+    "why": "who the Bhatts were is told once, at the first Swayye (1389.3); the verse itself names the poet",
+    "en": "Bal too is one of the Bhatts.",
+    "pa": "ਬਲੵ ਵੀ ਇੱਕ ਭੱਟ ਹੈ।"
+   }
+  ],
+  "1409.5": [
+   {
+    "from": 0,
+    "why": "who the Bhatts were is told once, at the first Swayye (1389.3); the verse itself names the poet",
+    "en": "Harbans too is one of the Bhatts.",
+    "pa": "ਹਰਿਬੰਸ ਵੀ ਇੱਕ ਭੱਟ ਹੈ।"
+   }
+  ],
+  "1400.2": [
+   {
+    "from": 0,
+    "why": "the meaning says it: the son of the Sun is Jam",
+    "en": "The son of the Sun: in the Puranas, Jam (Dharam Raj) is the son of the Sun.",
+    "pa": "ਸੂਰਜ ਦਾ ਪੁੱਤਰ: ਪੁਰਾਣਾਂ ਅਨੁਸਾਰ ਜਮ (ਧਰਮ ਰਾਜ) ਸੂਰਜ ਦਾ ਪੁੱਤਰ ਹੈ।"
+   }
+  ],
+  "1402.4": [
+   {
+    "from": 0,
+    "why": "the meaning says it: Waheguru, wondrous are you; the tapped word explains the rest",
+    "en": "Vahi, vah: wondrous (a cry of awe and praise); Waheguru is the Wondrous Guru, the Name by which Sikhs remember God.",
+    "pa": "ਵਾਹਿ, ਵਾਹ: ਅਚਰਜ (ਅਸਚਰਜ ਅਤੇ ਉਸਤਤ ਦਾ ਬੋਲ); ਵਾਹਿਗੁਰੂ ਅਚਰਜ ਗੁਰੂ ਹੈ, ਉਹ ਨਾਮ ਜਿਸ ਨਾਲ ਸਿੱਖ ਪਰਮਾਤਮਾ ਨੂੰ ਯਾਦ ਕਰਦੇ ਹਨ।"
+   }
+  ]
+ },
+ "meaning_fixes": [
+  {
+   "id": "1404.5",
+   "lang": "en",
+   "line": 1,
+   "now": "whose praise Biranchi sings with the words of the Vedas; holding to whom, Shiva the sage does not leave Kailash;",
+   "new": "whose praise Biranchi (Brahma) sings with the words of the Vedas; holding to whom, Shiva the sage does not leave Kailash;",
+   "why": "Biranchi (ਬਿਰੰਚਿ) is Brahma (Darpan, Ang 1404), unexplained here; the meaning of 1404.1 already adds it in the same way",
+   "check": "confirmed"
+  },
+  {
+   "id": "1404.5",
+   "lang": "pa",
+   "line": 1,
+   "now": "ਬਿਰੰਚ ਵੇਦ-ਬਾਣੀ ਸਮੇਤ ਜਿਸ ਦੇ ਗੁਣ ਗਾਉਂਦਾ ਹੈ; ਜਿਸ (ਦੇ ਧਿਆਨ) ਨੂੰ ਫੜ ਕੇ ਮੁਨੀ ਸ਼ਿਵ ਕੈਲਾਸ਼ ਨਹੀਂ ਛੱਡਦਾ;",
+   "new": "ਬਿਰੰਚ (ਬ੍ਰਹਮਾ) ਵੇਦ-ਬਾਣੀ ਸਮੇਤ ਜਿਸ ਦੇ ਗੁਣ ਗਾਉਂਦਾ ਹੈ; ਜਿਸ (ਦੇ ਧਿਆਨ) ਨੂੰ ਫੜ ਕੇ ਮੁਨੀ ਸ਼ਿਵ ਕੈਲਾਸ਼ ਨਹੀਂ ਛੱਡਦਾ;",
+   "why": "Biranchi (ਬਿਰੰਚਿ) is Brahma (Darpan, Ang 1404), unexplained here; the meaning of 1404.1 already adds it in the same way",
+   "check": "confirmed"
+  },
+  {
+   "id": "1409.1",
+   "lang": "en",
+   "line": 1,
+   "now": "and Biranchi grew weary pondering the Vedas, never leaving the Lord's repetition for a moment.",
+   "new": "and Biranchi (Brahma) grew weary pondering the Vedas, never leaving the Lord's repetition for a moment.",
+   "why": "Biranchi (ਬਿਰੰਚਿ) is Brahma (Darpan, Ang 1409; Faridkot Teeka, Ang 1409), unexplained here; the meaning of 1404.1 already adds it in the same way",
+   "check": "confirmed"
+  },
+  {
+   "id": "1409.1",
+   "lang": "pa",
+   "line": 1,
+   "now": "ਅਤੇ ਬਿਰੰਚ ਵੇਦਾਂ ਨੂੰ ਵਿਚਾਰਦਾ ਥੱਕ ਗਿਆ, ਉਸ ਨੇ ਇੱਕ ਘੜੀ ਵੀ ਹਰੀ ਦਾ ਜਾਪ ਨਾ ਛੱਡਿਆ।",
+   "new": "ਅਤੇ ਬਿਰੰਚ (ਬ੍ਰਹਮਾ) ਵੇਦਾਂ ਨੂੰ ਵਿਚਾਰਦਾ ਥੱਕ ਗਿਆ, ਉਸ ਨੇ ਇੱਕ ਘੜੀ ਵੀ ਹਰੀ ਦਾ ਜਾਪ ਨਾ ਛੱਡਿਆ।",
+   "why": "Biranchi (ਬਿਰੰਚਿ) is Brahma (Darpan, Ang 1409; Faridkot Teeka, Ang 1409), unexplained here; the meaning of 1404.1 already adds it in the same way",
+   "check": "confirmed"
+  }
+ ],
+ "new_shared": {},
+ "checked": true,
+ "applied": true
+}

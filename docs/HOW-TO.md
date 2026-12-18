@@ -75,6 +75,22 @@ Punjabi and English (`pa-scriptures`, `en-scriptures`; no Hindi), line by line w
 4. **Consistency pass** over the part (`gurbani-consistency.md`), its fixes applied the same way; then the word issues into `library/glossary/pa.json` (as for the Japji's), and the copy check of the whole files: `overlap.py` of `meanings/pa/scriptures.json` and `en/scriptures.json` against each `copied-*.json` of their language, 0 runs of 10+.
 5. Settle every doubt (`docs/PLAYBOOK.md` §2) and empty the doubts file; `python3 tools/works/export.py guru-granth-sahib`, every check of `CLAUDE.md`, then the pull request. The batch folder (it quotes copyrighted translations) goes to `scriptures-data`, `sikhism/gurbani/guru-granth-sahib/meaning-records/scriptures/<part>/`, never here.
 
+## Write footnotes or a commentary
+Our footnotes (Sri Guru Granth Sahib, the Mānas) are written and corrected in the work's `footnotes/`, our commentary (the Upaniṣads, the Vedic hymns, the Bhagavad Gītā) in its `commentary-record/`, each with the facts it states and the source of each fact (`tools/meanings/footnotes.py` says what each file is); the footnotes of the meanings and the files in `commentary/` are made from there. Every command is for the Granth; `-w manas` names another work, `-c` its commentary.
+
+1. `python3 tools/meanings/footnotes.py -w manas status` lists the batches to do; `work NN OUT` writes one out (a work without batches: `split` first).
+2. One agent writes a batch, another, which did not write it, opens every source and checks it; the briefs, in `tools/meanings/briefs/`: `footnote-writer.md` and `footnote-checker.md` (the Granth), `manas-footnote-writer.md` and `manas-footnote-checker.md`, `commentary-writer.md` and `commentary-checker.md`. Each agent writes its own `NN.json` only. Sources: `stories.py` (the library's own texts); for a commentary, `python3 tools/meanings/bhashya.py <scriptures-data checkout>` first.
+3. Once a round of footnote batches is written, the session moves their `new_shared` notes to `shared.json` (one key for one thing), before they are checked, and gives each shared note to one checker.
+4. `apply NN ...` (or `all`), then export the work and every work that takes its verses, and so its footnotes, from it: `python3 tools/works/export.py guru-granth-sahib anand-sahib asa-di-vaar barah-maha-majh bavan-akhri kirtan-sohila lavan salok-mahala-9 shabad-hazare sidh-gosht`; `python3 tools/works/export.py manas sundarkand shri-ramchandra-kripalu`; a work with a commentary, itself. Build, check, commit after each round.
+
+**To correct a footnote or a commentary:** `python3 tools/meanings/footnotes.py -w <work> [-c] find <word>` shows where it is written; change it there (a shared note once, for every verse that uses it), with its fact and source, then `apply` the batch (`apply all` for a shared one) and export.
+
+## Write our English of the Mahābhārata
+Written from the Sanskrit in batches of whole adhyāyas, about 600 verses each (`tools/works/mahabharata/source/english.py`, whose top says what each file is).
+1. `english.py status` lists the batches to do; `work NNN /home/claude/fnwork/mb/NNN.txt` writes one out. The dictionaries first: `python3 tools/meanings/sanskrit_dict.py fetch && python3 tools/meanings/sanskrit_dict.py check`.
+2. One agent writes a batch (`tools/meanings/briefs/mahabharata-writer.md`), another reads it against the verse (`mahabharata-checker.md`); up to twenty side by side, each in its own `NNN.tsv`.
+3. `english.py names` shows a speaker named in two ways: one name, one spelling. Then `english.py add NNN ...` puts the checked batches into `meanings/en/scriptures.json`; export, build, commit after each round. The meaning is `partial` until the last batch is in.
+
 ## Write the Gurbani word meanings (the Granth's words without an entry)
 Punjabi and English only (`docs/PLAYBOOK.md` §5; the owner: no Hindi and no grammar for the Granth): a tapped word of the Granth opens its senses in both.
 0. **Materials:** `python3 tools/meanings/sanskrit_dict.py fetch && python3 tools/meanings/sanskrit_dict.py check`, `python3 tools/meanings/teeka.py fetch <scriptures-data checkout>`, `python3 tools/meanings/platts.py fetch <checkout>`.

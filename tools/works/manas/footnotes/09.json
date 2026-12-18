@@ -1,0 +1,999 @@
+{
+ "notes": {
+  "ayodhya.164.cau4": [
+   {
+    "hi": "केतु यानी पुच्छल तारा अनिष्टकी निशानी माना जाता है। बाँस आपसमें रगड़ खाते हैं तो उन्हींसे निकली आग सारे वनको जला देती है। भरतजीको लगता है कि वे भी अपने ही कुलमें जन्म लेकर उसे जलानेवाली आग बने।",
+    "en": "Ketu, a comet, is held to be a sign of calamity. When bamboos rub together, a fire starts from them that burns down the whole grove. Bharata feels that he too was born into his own family only to be the fire that burns it.",
+    "facts": [
+     {
+      "fact": "A comet is an omen of misfortune",
+      "type": "scripture",
+      "source": "bhagavata-purana 3.17.4; mahabharata 5.37.43",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Fire born of the bamboos' own rubbing burns the bamboo forest, an image for a family destroying itself",
+      "type": "scripture",
+      "source": "bhagavata-purana 3.1.21",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Bharata likens himself to Ketu and to fire in a bamboo forest",
+      "type": "commentary",
+      "source": "manas ayodhya.164.cau4 (Gita Press, hi)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.167.do167": [
+   {
+    "hi": "गीतामें भगवान्‌ने कहा है कि जो जिसकी पूजा करता है, वह उसीको पाता है: भूतोंको पूजनेवाले भूतोंको, और भगवान्‌को पूजनेवाले भगवान्‌को। भरतजी अपने लिये वही भूतोंवाली गति माँग रहे हैं।",
+    "en": "In the Gītā the Lord says that each one reaches what he worships: those who worship spirits go to the spirits, and those who worship the Lord come to him. It is the fate of the spirit-worshippers that Bharata calls down on himself.",
+    "facts": [
+     {
+      "fact": "Worshippers of spirits go to the spirits, worshippers of the Lord to him",
+      "type": "scripture",
+      "source": "bhagavad-gita 9.25",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.168.cau1": [
+   {
+    "hi": "वेद बेचना यानी पैसा लेकर वेद पढ़ाना; शास्त्रोंमें इसे कलियुगका दोष गिना गया है। धर्मको दुहना यानी धर्मको दुधारू गायकी तरह अपनी कमाईका साधन बना लेना।",
+    "en": "To sell the Vedas is to teach them for money, which the scriptures count among the evils of the Kali age. To milk dharma is to treat it like a milch cow, as a means of making a living.",
+    "facts": [
+     {
+      "fact": "Teaching the Veda for money is an evil of the Kali age",
+      "type": "scripture",
+      "source": "bhagavata-purana m.1.36 (Māhātmya); mahabharata 3.190.52",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The verse speaks of milking (duhi) dharma",
+      "type": "commentary",
+      "source": "manas ayodhya.168.cau1 (Gita Press, hi)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.170.cau1": [
+   {
+    "hi": "उस समय पतिकी चितापर पत्नीके जल जानेकी प्रथा भी थी, जिसे सती होना कहते थे। भरतजीने पैर पकड़कर माताओंको इससे रोक लिया, और वे श्रीरामजीको फिर देखनेकी आशामें जीती रहीं।",
+    "en": "There was in those days a custom, called satī, of a wife burning herself on her husband's pyre. By clasping their feet Bharata held the mothers back from it, and they lived on, hoping to see Śrī Rāma again.",
+    "facts": [
+     {
+      "fact": "Bharata kept the mothers from becoming satī",
+      "type": "commentary",
+      "source": "manas ayodhya.170.cau1 (Gita Press, hi)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Wives mounting the husband's pyre is known in the epic: Vasudeva's four wives",
+      "type": "scripture",
+      "source": "mahabharata 16.7.24",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.170.cau3": [
+   {
+    "hi": "तिलांजलि यानी मरे हुए व्यक्तिके लिये अंजलिमें तिल और जल देना। दशगात्रमें दस दिनतक रोज पिण्ड दिया जाता है। गरुड़पुराणके अनुसार इन पिण्डोंसे जीवका नया सूक्ष्म शरीर बनता है, जिससे वह आगे जाता है।",
+    "en": "In the first rite sesame and water are offered from the cupped hands to the dead. In the Daśagātra a ball of food is offered on each of ten days. The Garuḍa Purāṇa says that these offerings build a new subtle body in which the soul goes onward.",
+    "facts": [
+     {
+      "fact": "Bharata gave the sesame-water offering and performed the ten-day rite",
+      "type": "commentary",
+      "source": "manas ayodhya.170.cau3 (Gita Press, hi)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "A ball of food is offered each day for ten days by the son",
+      "type": "scripture",
+      "source": "Garuḍa Purāṇa (Sāroddhāra) ch. 11, tr. Wood and Subrahmanyam, https://sacred-texts.com/hin/gpu/gpu13.htm",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The ten days' balls build the departed a new body, the head on the first day and the other parts after; in it he goes on the journey",
+      "type": "scripture",
+      "source": "Garuḍa Purāṇa (Sāroddhāra) ch. 1, tr. Wood and Subrahmanyam, https://sacred-texts.com/hin/gpu/gpu03.htm",
+      "check": "corrected",
+      "was": "the verse page cited (Preta Kalpa 15.69) gives only the head, not the whole body or the journey"
+     }
+    ]
+   }
+  ],
+  "ayodhya.170.cau4": [
+   {
+    "hi": "घरमें किसीकी मृत्यु होनेपर परिवार दस दिनतक अशुद्ध माना जाता है। ग्यारहवें दिन स्नान और श्राद्धसे शुद्धि होती है। उसके बाद मरे हुएके भलेके लिये ब्राह्मणोंको दान दिया जाता है।",
+    "en": "After a death the family is held to be impure for ten days. On the eleventh day bathing and the śrāddha rite make them pure again. Gifts are then given to Brahmins for the good of the one who has died.",
+    "facts": [
+     {
+      "fact": "After ten days Bharata bathed for purification and did the eleventh-day śrāddha, and the twelfth-day rites",
+      "type": "scripture",
+      "source": "valmiki-ramayana ayodhya.77.1",
+      "check": "confirmed"
+     },
+     {
+      "fact": "He gave Brahmins wealth, cows, vehicles and houses for the king's good in the other world",
+      "type": "scripture",
+      "source": "valmiki-ramayana ayodhya.77.2-77.3",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Near kin are impure for ten days after a death; for the Kali age ten days hold for all classes",
+      "type": "scripture",
+      "source": "Garuḍa Purāṇa (Sāroddhāra) ch. 13, tr. Wood and Subrahmanyam, https://sacred-texts.com/hin/gpu/gpu15.htm",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.172.cau2": [
+   {
+    "hi": "यहाँसे वसिष्ठजी चारों वर्णों और फिर चारों आश्रमों (ब्रह्मचारी, गृहस्थ, संन्यासी, वानप्रस्थ) के लोगोंको गिनाते हैं। बात यह है कि शोक मरनेका नहीं, अपना धर्म छोड़कर जीनेका होना चाहिये। राजा दशरथने अपना धर्म निभाया, इसलिये वे शोकके योग्य नहीं।",
+    "en": "From here Vasiṣṭha goes through the four classes of society and then the four stages of life: student, householder, renunciant and forest hermit. His point is that the thing to grieve over is not death but a life that abandons its own dharma. Daśaratha kept his, so he is not to be mourned.",
+    "facts": [
+     {
+      "fact": "The list runs through Brahmin, king, Vaiśya, Śūdra, then student, householder, ascetic and forest hermit",
+      "type": "scripture",
+      "source": "manas ayodhya.172.cau2-ayodhya.173.cau1",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The king of Kosala is not to be grieved for",
+      "type": "scripture",
+      "source": "manas ayodhya.172.cau1, ayodhya.173.cau3",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.174.cau4": [
+   {
+    "hi": "परशुरामजीने पिता जमदग्निके कहनेपर माता रेणुकाको मार डाला। पिताने खुश होकर वर दिया, तो उन्होंने माताका फिरसे जीवन ही माँगा। शापसे बूढ़े हुए राजा ययातिको उनके सबसे छोटे बेटे पूरुने अपनी जवानी दे दी। वसिष्ठजी समझा रहे हैं कि पिताकी आज्ञा मानकर राज्य लेनेमें भरतजीको भी दोष नहीं लगेगा।",
+    "en": "Paraśurāma killed his mother Reṇukā at the word of his father Jamadagni; when his father, pleased, offered a boon, he asked for her life back. King Yayāti was cursed with old age, and his youngest son Pūru gave him his own youth. Vasiṣṭha means that Bharata too, obeying his father, can take the kingdom without blame.",
+    "facts": [
+     {
+      "fact": "Paraśurāma killed his mother at his father's command, and asked as his boon that she live again",
+      "type": "scripture",
+      "source": "bhagavata-purana 9.16.5-9.16.8",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Her name was Reṇukā, his father Jamadagni",
+      "type": "scripture",
+      "source": "bhagavata-purana 9.15.12-9.15.13",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Yayāti was cursed with old age by Śukrācārya; his youngest son Pūru took it and gave his youth",
+      "type": "scripture",
+      "source": "bhagavata-purana 9.18.36-9.18.45",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.179.do179": [
+   {
+    "hi": "दधीचि ऋषिकी हड्डियोंसे इन्द्रका वज्र बना था, और लोहा पत्थरसे निकलता है। दोनों अपने मूलसे ज्यादा कठोर हैं। भरतजी अपनेको धिक्कारते हुए कहते हैं कि कैकेयीसे जन्मा मैं उनसे भी कठोर हूँ।",
+    "en": "Indra's thunderbolt was made from the bones of the sage Dadhīci, and iron comes out of stone. Each is harder than its source. Bharata is reproaching himself: born of Kaikeyī, he must be harder even than she is.",
+    "facts": [
+     {
+      "fact": "Viśvakarmā made the thunderbolt from Dadhīci's bones",
+      "type": "scripture",
+      "source": "bhagavata-purana 6.10.15",
+      "check": "confirmed"
+     },
+     {
+      "fact": "An effect is harder than its cause; bone and thunderbolt, stone and iron",
+      "type": "commentary",
+      "source": "manas ayodhya.179.do179 (Gita Press, hi)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Bharata speaks of his hard heart and of his body born of Kaikeyī",
+      "type": "scripture",
+      "source": "manas ayodhya.179.cau4, ayodhya.180.cau1",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.180.do180": [
+   {
+    "hi": "भरतजी अपनी हालत बता रहे हैं। पिताकी मृत्यु और श्रीरामजीके वनवासके दुःखसे वे पहले ही टूटे हुए हैं। इसपर उन्हें राज्य देना रोगीको मदिरा पिलाने-जैसा है, जिससे रोग मिटता नहीं, और बढ़ता है।",
+    "en": "Bharata is describing himself. His father's death and Śrī Rāma's exile have already broken him. To give him the kingdom on top of this is like giving wine to the sick man: it does not cure him, it makes him worse.",
+    "facts": [
+     {
+      "fact": "Bharata has just named the exile, his father's death and the offer of the crown",
+      "type": "scripture",
+      "source": "manas ayodhya.180.cau2-ayodhya.180.cau3",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Giving wine to one so afflicted is no cure",
+      "type": "commentary",
+      "source": "manas ayodhya.180.do180 (Gita Press, hi)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.182.cau2": [
+   {
+    "hi": "कीचड़ वहीं होता है जहाँ पानी हो। भरतजीका मतलब है कि सारा अनर्थ उन्हींके नामपर हुआ, इसलिये कलंक भी उन्हींपर लगेगा, और वे उसे सह लेंगे।",
+    "en": "Mud is found only where there is water. Bharata means that all this harm was done in his name, so the stain is bound to fall on him, and he will bear it.",
+    "facts": [
+     {
+      "fact": "Where there is water there is mud in the end; Bharata will hear and bear the blame",
+      "type": "commentary",
+      "source": "manas ayodhya.182.cau2 (Gita Press, hi)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "It all happened because of him",
+      "type": "scripture",
+      "source": "manas ayodhya.182.cau3",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.184.cau1": [
+   {
+    "hi": "पुराने समयमें साँपका जहर मन्त्रसे उतारा जाता था। बीज मन्त्रका वह छोटा-सा अक्षर है जिसमें उसकी शक्ति मानी जाती है। श्रीरामजीसे बिछुड़नेका दुःख वह जहर है, और भरतजीकी वनको चलनेकी बात वह मन्त्र।",
+    "en": "In old times snakebite was treated with mantras. The seed (bīja) is the short syllable in which a mantra's power is held to lie. Here the poison is the grief of parting from Śrī Rāma, and the mantra is Bharata's resolve to go to him.",
+    "facts": [
+     {
+      "fact": "Mantras draw out a serpent's poison",
+      "type": "scripture",
+      "source": "manas bal.32.cau5 (Gita Press, hi)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "bīja: the germ of a magical formula; bījākṣara: the first syllable of a mantra; bījamantra: a mystical syllable of a mantra",
+      "type": "language",
+      "source": "Monier-Williams 1899, bīja, bījākṣara, bījamantra",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The people were burnt by the poison of separation and woke as at a mantra with its seed",
+      "type": "commentary",
+      "source": "manas ayodhya.184.cau1 (Gita Press, hi)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.184.cau4": [
+   {
+    "hi": "माना जाता है कि साँपके सिरपर मणि होती है। वह जहरके साथ रहकर भी जहरीली नहीं होती, उलटे जहर उतार देती है। कैकेयीके बेटे होकर भी भरतजी ऐसे ही निर्मल हैं, और सबका दुःख हर रहे हैं।",
+    "en": "A serpent is believed to carry a gem on its head. Though it lives beside the venom it is never poisoned; it even draws poison out. Bharata is like that gem: born of Kaikeyī, he is untouched by her fault and takes away everyone's sorrow.",
+    "facts": [
+     {
+      "fact": "The gem does not take on the serpent's faults but removes poison",
+      "type": "commentary",
+      "source": "manas ayodhya.184.cau4 (Gita Press, hi)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The serpent's gem keeps its own virtue in bad company",
+      "type": "commentary",
+      "source": "manas bal.3.cau5 (Gita Press, hi)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The people say this in answer to anyone who would suspect Bharata for his mother's sake",
+      "type": "scripture",
+      "source": "manas ayodhya.184.cau3",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.185.cau1": [
+   {
+    "key": "chataka"
+   }
+  ],
+  "ayodhya.187.cau1": [
+   {
+    "key": "chakravaka"
+   }
+  ],
+  "ayodhya.187.cau3": [
+   {
+    "hi": "अरुन्धतीजी वसिष्ठजीकी पत्नी हैं और आदर्श पत्नी मानी जाती हैं। वसिष्ठजी रोज अग्निमें हवन करते हैं, इसलिये यात्रामें भी उसकी सामग्री साथ ले जाते हैं।",
+    "en": "Arundhatī is Vasiṣṭha's wife and is honoured as the model of a faithful wife. Vasiṣṭha makes offerings in the sacred fire every day, so he carries what it needs even on a journey.",
+    "facts": [
+     {
+      "fact": "Arundhatī is Vasiṣṭha's wife",
+      "type": "scripture",
+      "source": "mahabharata 1.173.6",
+      "check": "confirmed"
+     },
+     {
+      "fact": "She is named among the model wives",
+      "type": "scripture",
+      "source": "mahabharata 3.113.23; valmiki-ramayana sundara.24.13",
+      "check": "confirmed"
+     },
+     {
+      "fact": "He took the materials of the agnihotra with him",
+      "type": "commentary",
+      "source": "manas ayodhya.187.cau3 (Gita Press, hi)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The agnihotra is an offering in the sacred fire of constant (nitya) obligation",
+      "type": "language",
+      "source": "Monier-Williams 1899, agnihotra",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.190.cau3": [
+   {
+    "hi": "दोनों हाथोंमें लड्डू यानी हर हालमें लाभ। जीते तो श्रीरामजीके सेवकका यश मिलेगा, और मारे गये तो सदाके लिये उन्हींकी सेवा।",
+    "en": "Sweets in both hands is a saying for gaining either way. If Guha wins, he will have the fame of being Śrī Rāma's servant; if he is killed, he will serve Śrī Rāma for ever.",
+    "facts": [
+     {
+      "fact": "Sweets in both hands: fame if he wins, the Lord's service for ever if he dies",
+      "type": "commentary",
+      "source": "manas ayodhya.190.cau3 (Gita Press, hi)",
+      "check": "corrected",
+      "was": "the note said he would go to the Lord's abode; the source says he gains Śrī Rāma's service for ever"
+     }
+    ]
+   }
+  ],
+  "ayodhya.192.cau2": [
+   {
+    "hi": "छींक आम तौरपर रुकावटका शकुन मानी जाती है, पर लोकमान्यतामें बायीं ओरकी छींक शुभ होती है। शकुन देखनेवालोंने इसे जीतका शकुन समझा; बूढ़ेने इसका ठीक अर्थ बताया कि लड़ाई होगी ही नहीं।",
+    "en": "A sneeze is usually taken as a sign of hindrance, but popular belief holds one on the left to be lucky. The readers of omens took it to promise victory; the old man saw what it truly meant, that there would be no fight at all.",
+    "facts": [
+     {
+      "fact": "A sneeze on the left is held auspicious, on the right or in front inauspicious",
+      "type": "tradition",
+      "source": "https://www.indianetzone.com/omens_related_sneeze_vastu_shastra",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The omen-readers took it to mean victory",
+      "type": "commentary",
+      "source": "manas ayodhya.192.cau2 (Gita Press, hi)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The old man read it as meeting, not fighting",
+      "type": "scripture",
+      "source": "manas ayodhya.192.cau3",
+      "check": "confirmed"
+     },
+     {
+      "fact": "A sneeze before starting work is taken in northern India as a sign of interruption",
+      "type": "tradition",
+      "source": "https://en.wikipedia.org/wiki/Sneeze",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.193.cau3": [
+   {
+    "hi": "बड़ोंको प्रणाम करते समय अपना नाम बतानेकी रीति थी। निषादराज दूरसे ही प्रणाम करते हैं, क्योंकि उस समयका समाज उन्हें नीची जातिका मानकर दूर रखता था।",
+    "en": "It was the custom to say one's own name when bowing to an elder. Guha bows from a distance because the society of his day counted him low-born and kept him apart.",
+    "facts": [
+     {
+      "fact": "One says one's name when bowing to elders",
+      "type": "scripture",
+      "source": "mahabharata 3.159.1; manas bal.269.cau1",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Guha bowed from afar, saying his name",
+      "type": "commentary",
+      "source": "manas ayodhya.193.cau3 (Gita Press, hi)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The world counted him low in every way",
+      "type": "scripture",
+      "source": "manas ayodhya.194.cau2",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.194.cau2": [
+   {
+    "hi": "उस समय कुछ जातियोंको अछूत माना जाता था। उनकी छाया भी पड़ जाय तो लोग पानी छिड़ककर या नहाकर अपनेको शुद्ध करते थे। देवता यह भेद इसलिये याद दिलाते हैं कि भरतजीके प्रेमने उसे एक पलमें मिटा दिया।",
+    "en": "Some castes were treated as untouchable in those days; if even their shadow fell on people, they sprinkled themselves with water or bathed to be pure again. The gods recall this barrier because Bharata's love has swept it away in a moment.",
+    "facts": [
+     {
+      "fact": "Contact even with his shadow was held to call for bathing",
+      "type": "commentary",
+      "source": "manas ayodhya.194.cau2 (Gita Press, hi)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The verse's own word is sprinkling (sīñcā); Bharata embraces him all the same",
+      "type": "scripture",
+      "source": "manas ayodhya.194.cau2",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.194.cau4": [
+   {
+    "hi": "कर्मनाशा बिहार और उत्तर प्रदेशकी सीमापर बहनेवाली नदी है। मान्यता है कि उसमें एक डुबकीसे ही किये हुए पुण्य नष्ट हो जाते हैं; नामका अर्थ भी यही है। पर वही पानी गंगाजीमें मिलकर पवित्र हो जाता है, जैसे श्रीरामजीसे मिलकर निषादराज।",
+    "en": "The Karmanāśā is a river on the border of Bihar and Uttar Pradesh. A single dip in it is believed to wipe out all one's merit, and its name means just that. Yet once it flows into the Gaṅgā the same water is holy, as Guha became holy when Śrī Rāma embraced him.",
+    "facts": [
+     {
+      "fact": "The river forms the Bihar–Uttar Pradesh boundary and is believed to wash away merit",
+      "type": "tradition",
+      "source": "https://sandrp.in/2016/12/28/kirtinasha-to-vidrupa-the-lesser-river-goddesses/",
+      "check": "corrected",
+      "was": "said that touching the water destroys merit; the source says a dip"
+     },
+     {
+      "fact": "Its water, once in the Gaṅgā, is placed on the head by all",
+      "type": "commentary",
+      "source": "manas ayodhya.194.cau4 (Gita Press, hi)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Śrī Rāma embraced Guha and made him a purifier of the world",
+      "type": "scripture",
+      "source": "manas ayodhya.194.cau3",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "key": "valmiki-ulta-nam"
+   }
+  ],
+  "ayodhya.194.do194": [
+   {
+    "hi": "श्वपच चाण्डालोंको कहते थे; शबर, कोल और किरात जंगल-पहाड़के लोग थे, खस उत्तरके, और यवन विदेशी। ऊँचे कहलानेवाले लोग इन सबको अपनेसे बाहर मानते थे। भागवत भी ऐसी ही सूची देकर कहता है कि भगवान्‌के भक्तोंकी शरण लेकर ये सब पवित्र हो जाते हैं।",
+    "en": "Śvapaca was a name for the Caṇḍālas; the Śabaras, Kols and Kirātas were peoples of the forests and hills, the Khasas a people of the north, and the Yavanas foreigners. Those who called themselves high held all of them to be outsiders. The Bhāgavata gives a similar list and says that all of them become pure by taking refuge with the Lord's devotees.",
+    "facts": [
+     {
+      "fact": "śvapaca = Caṇḍāla; śabara and kirāta, mountain and forest tribes; khasa, a people of the north; yavana, a foreigner",
+      "type": "language",
+      "source": "Monier-Williams 1899, śvapaca, śabara, kirāta, khasa, yavana",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The Kols are forest dwellers, named with the Kirātas",
+      "type": "scripture",
+      "source": "manas ayodhya.224.cau2",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Kirātas, Yavanas, Khasas and others are purified by taking refuge with the Lord's devotees",
+      "type": "scripture",
+      "source": "bhagavata-purana 2.4.18",
+      "check": "corrected",
+      "was": "the note said refuge with the Lord; the verse says with his devotees"
+     }
+    ]
+   }
+  ],
+  "ayodhya.197.cau3": [
+   {
+    "hi": "गंगाजीका जल ब्रह्मका ही पिघला हुआ रूप माना जाता है। कथा है कि एक बार भगवान् विष्णु खुद पिघलकर जल हो गये। वह जल ब्रह्माजीके कमण्डलुमें पहुँचा और वही गंगाजी हैं।",
+    "en": "The water of the Gaṅgā is held to be Brahman in liquid form. The story is that Lord Viṣṇu himself once melted into water, which passed into Brahmā's water-pot, and that water is the Gaṅgā.",
+    "facts": [
+     {
+      "fact": "Viṣṇu himself once became liquid, went into Brahmā's kamaṇḍalu and became the Gaṅgā, who is therefore Brahman in liquid form",
+      "type": "commentary",
+      "source": "Gita Press, footnote 3 on mahabharata 6.34.31 (Gītā 10.31)",
+      "check": "corrected",
+      "was": "told of Śiva's song from a blog; the song is left out, as no source a checker can trust bears it out"
+     },
+     {
+      "fact": "The verse calls the water brahmamaya, of the nature of Brahman",
+      "type": "commentary",
+      "source": "manas ayodhya.197.cau3 (Gita Press, hi)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.199.cau2": [
+   {
+    "hi": "ये सोनेके कण सीताजीके गहनों और कपड़ोंसे झड़े थे, जब वे उस रात यहाँ घासपर सोयी थीं। इसीलिये भरतजी इन्हें सीताजीके समान मानकर सिरपर रखते हैं।",
+    "en": "These specks of gold had come off Sītā's jewels and clothes when she slept here on the grass that night. That is why Bharata honours them as he would Sītā herself.",
+    "facts": [
+     {
+      "fact": "The gold specks fell from Sītā's ornaments and clothes",
+      "type": "commentary",
+      "source": "manas ayodhya.199.cau2 (Gita Press, hi)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Bharata infers from the gold on the grass that Sītā slept with her ornaments on",
+      "type": "scripture",
+      "source": "valmiki-ramayana ayodhya.88.14",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.199.cau3": [
+   {
+    "hi": "जनकजी मिथिलाके राजा थे और सारे राजसुखके बीच रहते थे, पर मनसे किसी चीजसे बँधे नहीं थे। महाभारतमें राजा जनक कहते हैं कि सारी मिथिला जल जाय, तो भी मेरा कुछ नहीं जलेगा। इसीलिये भोग और योग दोनों उनकी मुट्ठीमें कहे गये हैं।",
+    "en": "Janaka was king of Mithilā and lived amid every royal comfort, yet his heart was bound to none of it. In the Mahābhārata King Janaka says that if all Mithilā were to burn, nothing of his would be burnt. So both enjoyment and yoga are said to lie in his palm.",
+    "facts": [
+     {
+      "fact": "King Janaka, liberated while living, said that if Mithilā burned nothing of his would burn",
+      "type": "scripture",
+      "source": "mahabharata 12.17.18-12.17.19",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Janaka hid his love for Śrī Rāma in yoga and enjoyment",
+      "type": "scripture",
+      "source": "manas bal.17.cau1",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The kings of Mithilā were free of the pairs of opposites even as householders",
+      "type": "scripture",
+      "source": "bhagavata-purana 9.13.27",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.200.cau4": [
+   {
+    "key": "shesha-mouths"
+   }
+  ],
+  "ayodhya.201.cau1": [
+   {
+    "key": "serpent-gem"
+   }
+  ],
+  "ayodhya.203.cau4": [
+   {
+    "hi": "जिस रास्तेपर स्वामी पैदल गये, उसपर सेवकका पैर रखना भी भरतजीको बेअदबी लगता है। इसलिये वे कहते हैं कि उन्हें तो सिरके बल चलना चाहिये; सवारीपर बैठनेकी तो बात ही नहीं।",
+    "en": "His master went along this road on foot, so to Bharata it seems disrespectful for a servant even to set his feet on it. He ought to go on his head, he says; riding is out of the question.",
+    "facts": [
+     {
+      "fact": "Bharata answers servants who ask him to ride: Śrī Rāma went on foot",
+      "type": "scripture",
+      "source": "manas ayodhya.203.cau3",
+      "check": "confirmed"
+     },
+     {
+      "fact": "It would be fitting for him to go on his head; a servant's duty is the hardest",
+      "type": "commentary",
+      "source": "manas ayodhya.203.cau4 (Gita Press, hi)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.204.cau2": [
+   {
+    "key": "triveni"
+   },
+   {
+    "hi": "उजला पानी गंगाजीका है और साँवला यमुनाजीका। संगमपर दोनों रंग साथ-साथ दिखायी देते हैं।",
+    "en": "The white water is the Gaṅgā's and the dark is the Yamunā's. Where they meet, the two colours can be seen side by side.",
+    "facts": [
+     {
+      "fact": "White and dark are the waters of the Gaṅgā and the Yamunā",
+      "type": "commentary",
+      "source": "manas ayodhya.204.cau2 (Gita Press, hi)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Bharata sees the dark and white waves together",
+      "type": "scripture",
+      "source": "manas ayodhya.204.cau3",
+      "check": "confirmed"
+     },
+     {
+      "fact": "At the Sangam the two rivers meet in two different colours",
+      "type": "tradition",
+      "source": "https://prayagraj.nic.in/places-of-interest/",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.204.cau4": [
+   {
+    "hi": "माँगना क्षत्रियका धर्म नहीं है; वह देता है, हाथ नहीं फैलाता। भरतजी राजकुमार होकर भी श्रीरामजीके प्रेमके लिये यह नियम छोड़कर भिखारी बन जाते हैं।",
+    "en": "A kṣatriya's dharma does not allow begging: he gives, he does not hold out his hand. Bharata is a prince, yet for love of Śrī Rāma he sets this rule aside and becomes a beggar.",
+    "facts": [
+     {
+      "fact": "Begging is not laid down for a kṣatriya",
+      "type": "scripture",
+      "source": "mahabharata 3.33.51; mahabharata 3.154.10; bhagavata-purana 10.58.40",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The dharma Bharata sets aside is the kṣatriya's rule of not asking",
+      "type": "commentary",
+      "source": "manas ayodhya.204.cau4 (Gita Press, hi)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.204.do204": [
+   {
+    "hi": "धर्म, अर्थ, काम और मोक्ष, ये जीवनके चार लक्ष्य माने जाते हैं। तीर्थराज चारों दे सकते हैं, पर भरतजी चारोंको छोड़ देते हैं, मोक्षको भी। उन्हें बार-बार जन्म लेना मंजूर है, बस श्रीरामजीसे प्रेम बना रहे।",
+    "en": "Dharma, wealth, pleasure and liberation are held to be the four aims of life. Prayāga can grant them all, but Bharata passes over all four, even liberation. He is willing to be born again and again, if only his love for Śrī Rāma remains.",
+    "facts": [
+     {
+      "fact": "Bharata refuses wealth, dharma, pleasure and nirvāṇa and asks for love in birth after birth",
+      "type": "scripture",
+      "source": "manas ayodhya.204.do204",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Prayāga, king of holy places, grants every wish",
+      "type": "scripture",
+      "source": "manas ayodhya.204.cau3",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.205.cau2": [
+   {
+    "hi": "चातक केवल बादलसे गिरा पानी पीता है, इसलिये उसीको पुकारता रहता है। बादल चुप रहे या ओले बरसाये, उसकी पुकार नहीं रुकती। भरतजीके लिये सच्चा प्रेम यही है: वह प्रियके बरतावको नहीं देखता, केवल बढ़ता जाता है।",
+    "en": "The cātaka drinks only the water that falls from the clouds, so it keeps calling to them. Whether the cloud is silent or pelts it with hail, the call does not stop. For Bharata this is true love: it does not look at how the beloved behaves, it only goes on growing.",
+    "facts": [
+     {
+      "fact": "The cātaka refuses water lying on the earth",
+      "type": "commentary",
+      "source": "manas ayodhya.324.do324 (Gita Press, hi)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The cātaka's honour lies in its call not lessening, whatever the cloud does",
+      "type": "commentary",
+      "source": "manas ayodhya.205.cau2 (Gita Press, hi)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The cātaka is praised for keeping its vow and its love ever new",
+      "type": "scripture",
+      "source": "manas ayodhya.234.cau2",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.206.do206": [
+   {
+    "hi": "देवता चाहते थे कि श्रीरामजी वन जायँ और राक्षस मारे जायँ। उनके कहनेपर सरस्वतीने दासी मन्थराकी बुद्धि फेर दी, और मन्थराने कैकेयीको बहकाया (अयोध्याकाण्ड, दोहा ११–१२)।",
+    "en": "The gods wanted Śrī Rāma to go to the forest so that the demons would be killed. At their asking Sarasvatī turned the mind of the maid Mantharā, and Mantharā worked on Kaikeyī (Ayodhyākāṇḍa, dohās 11 and 12).",
+    "facts": [
+     {
+      "fact": "The gods begged Sarasvatī to make Śrī Rāma leave the kingdom for the forest",
+      "type": "scripture",
+      "source": "manas ayodhya.11.do11, ayodhya.12.cau4",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Sarasvatī turned Mantharā's mind and went away",
+      "type": "scripture",
+      "source": "manas ayodhya.12.do12",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.209.cau1": [
+   {
+    "hi": "कुमुद यानी कुईं रातको चाँदनीमें खिलती है, और चकोर पक्षी चाँदको एकटक देखता है। श्रीरामजीके भक्त भी भरतजीका यश सुनकर वैसे ही खिल उठते हैं। आकाशका चाँद डूबता और घटता है, पर यह यश न डूबेगा, न घटेगा।",
+    "en": "The kumuda is a water-lily that opens at night in the moonlight, and the cakora is a bird that gazes at the moon without blinking. Śrī Rāma's devotees blossom in the same way when they hear of Bharata. The moon in the sky sets and wanes; this fame will do neither.",
+    "facts": [
+     {
+      "fact": "Moonlight is the special joy of the kumuda and the cakora, an image for the good",
+      "type": "commentary",
+      "source": "manas bal.32.do32ख (Gita Press, hi)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "This moon of fame never sets or wanes",
+      "type": "scripture",
+      "source": "manas ayodhya.209.cau1",
+      "check": "confirmed"
+     },
+     {
+      "fact": "kumuda: the white water-lily; cakora: a partridge fabled to live on moonbeams",
+      "type": "language",
+      "source": "Monier-Williams 1899, kumuda, cakora",
+      "check": "corrected",
+      "was": "called the kumuda a lotus"
+     }
+    ]
+   }
+  ],
+  "ayodhya.209.cau2": [
+   {
+    "hi": "आकाशके चाँदमें तीन कमियाँ हैं: रातमें चकवा अपनी चकवीसे बिछुड़ता है, इसलिये चाँद उसे नहीं भाता; दिनमें सूरजके आगे वह फीका पड़ जाता है; और राहु उसे ग्रसता है, जिसे ग्रहण कहते हैं। भरतजीके यशमें इनमेंसे कोई कमी नहीं।",
+    "en": "The moon in the sky has three failings. The cakravāka is parted from its mate at night, so it has no love for the moon; by day the sun makes it pale; and the demon Rāhu seizes it, which we call an eclipse. Bharata's fame has none of these.",
+    "facts": [
+     {
+      "fact": "The moon wanes, is seized by Rāhu and grieves the cakravāka",
+      "type": "scripture",
+      "source": "manas bal.238.cau1",
+      "check": "confirmed"
+     },
+     {
+      "fact": "By day the moon is without lustre",
+      "type": "scripture",
+      "source": "manas bal.237.do237",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Rāhu attacks the moon and the sun out of enmity, at full and new moon",
+      "type": "scripture",
+      "source": "bhagavata-purana 8.9.25-8.9.26",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.209.cau3": [
+   {
+    "hi": "पुराणोंमें कथा है कि चन्द्रमाने घमंडमें आकर देवताओंके गुरु बृहस्पतिजीकी पत्नी ताराका हरण कर लिया था। उसपर गुरुके अपमानका यह दाग है। भरतजीके यशपर ऐसा कोई दाग नहीं।",
+    "en": "The Purāṇas tell that the Moon, grown proud, carried off Tārā, the wife of Bṛhaspati, the guru of the gods. So he bears the stain of having dishonoured a guru. Bharata's fame has no such stain.",
+    "facts": [
+     {
+      "fact": "The Moon in his pride carried off Bṛhaspati's wife Tārā",
+      "type": "scripture",
+      "source": "bhagavata-purana 9.14.4-9.14.8",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The Mānas names the Moon's wrong to his guru's wife",
+      "type": "scripture",
+      "source": "manas ayodhya.228.do228",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.209.cau4": [
+   {
+    "key": "bhagiratha"
+   }
+  ],
+  "ayodhya.209.do209": [
+   {
+    "hi": "पिछले जन्ममें दशरथजी स्वायम्भुव मनु थे। उन्होंने कठिन तप करके भगवान्‌से उन्हींके समान पुत्र माँगा। भगवान्‌ने कहा कि अपने-जैसा मैं कहाँ ढूँढ़ूँ, मैं खुद ही तुम्हारा पुत्र बनूँगा (बालकाण्ड, दोहा १४९–१५२)।",
+    "en": "In an earlier birth Daśaratha was Svāyambhuva Manu. After hard austerities he asked the Lord for a son like him. The Lord said: Where shall I look for another like myself? I shall come as your son (Bālakāṇḍa, dohās 149 to 152).",
+    "facts": [
+     {
+      "fact": "Svāyambhuva Manu and Śatarūpā did very long austerities",
+      "type": "scripture",
+      "source": "manas bal.142.cau1, bal.144.do144, bal.145.cau1",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Manu asked for a son like the Lord; the Lord promised to be his son himself",
+      "type": "scripture",
+      "source": "manas bal.149.do149, bal.150.cau1",
+      "check": "confirmed"
+     },
+     {
+      "fact": "He would be born in that king's house in a human form",
+      "type": "scripture",
+      "source": "manas bal.151.cau4-bal.152.cau1",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.210.cau1": [
+   {
+    "hi": "चाँदके काले दागको लोग हिरन मानते हैं। साधारण चाँदका वह कलंक है, पर भरतजीके यशरूपी चाँदमें उस हिरनकी जगह श्रीरामजीका प्रेम बसा है। पारस वह पत्थर है जिसके छूनेसे लोहा सोना हो जाता है।",
+    "en": "People see the dark mark on the moon as a deer. On the ordinary moon it is a blemish, but on the moon of Bharata's fame what dwells there in its place is love for Śrī Rāma. The philosopher's stone (pārasa) is the stone whose touch turns iron to gold.",
+    "facts": [
+     {
+      "fact": "The dark mark on the moon looks like a deer",
+      "type": "scripture",
+      "source": "bhagavata-purana 5.8.24",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The moon is called blemished for its dark mark",
+      "type": "commentary",
+      "source": "manas bal.237.do237 (Gita Press, hi)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Pārasa's touch turns iron to gold",
+      "type": "commentary",
+      "source": "manas bal.3.cau5 (Gita Press, hi)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.212.cau2": [
+   {
+    "hi": "यह टोनेका चित्र है: यन्त्र बनाकर मन्त्र पढ़ते हुए जमीनमें गाड़ते हैं, ताकि वहाँके लोग उजड़ जायँ। यहाँ बढ़ई कैकेयीकी कुमति है, बसूला भरतजीके लिये माँगा राज्य, यन्त्र श्रीरामजीका वनवास, और मन्त्र चौदह वर्षकी अवधि।",
+    "en": "The picture is of black magic: a charm is made and buried with a spell, so that those who live there are driven out. Here the carpenter is Kaikeyī's evil design, the adze the kingdom she asked for Bharata, the charm Śrī Rāma's exile, and the spell its term of fourteen years.",
+    "facts": [
+     {
+      "fact": "Carpenter, adze, charm and spell stand for the evil design, Bharata's kingdom, the exile and the fourteen years",
+      "type": "commentary",
+      "source": "manas ayodhya.212.cau2 (Gita Press, hi)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Ayodhyā is laid waste by it and can be peopled again only when Śrī Rāma returns",
+      "type": "scripture",
+      "source": "manas ayodhya.212.cau3",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.213.cau4": [
+   {
+    "key": "ashta-siddhi"
+   }
+  ],
+  "ayodhya.215.do215": [
+   {
+    "hi": "चकवा-चकवी रातको मिलते नहीं, चाहे दोनों एक ही पिंजरेमें बन्द हों। भरतजी भी उस रात सारे सुखोंके बीच रहे, क्योंकि मुनिकी आज्ञा थी, पर मनसे भी उन्हें छुआ नहीं।",
+    "en": "The cakravāka and his mate do not come together at night, even when shut in one cage. Bharata too spent that night among all those delights because the sage had ordered it, but did not touch them even in thought.",
+    "facts": [
+     {
+      "fact": "Even in one cage the birds do not unite at night; so Bharata did not touch the pleasures even in mind",
+      "type": "commentary",
+      "source": "manas ayodhya.215.do215 (Gita Press, hi)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.217.cau4": [
+   {
+    "key": "gods-fear-return"
+   }
+  ],
+  "ayodhya.218.cau1": [
+   {
+    "hi": "इन्द्रके हजार आँखें हैं; मानस इन्हें गौतम ऋषिके शापसे जोड़ता है (बालकाण्ड, दोहा ३१७)। बृहस्पतिजी मुसकराते हैं कि हजार आँखोंवाला भी यह नहीं देख पाया कि भगवान्‌के भक्तपर छल नहीं चलता।",
+    "en": "Indra has a thousand eyes, which the Mānas connects with the curse of the sage Gautama (Bālakāṇḍa, dohā 317). Bṛhaspati smiles because even with a thousand eyes he cannot see that no trick works on the Lord's devotee.",
+    "facts": [
+     {
+      "fact": "Indra gazes with his thousand eyes and counts Gautama's curse a blessing",
+      "type": "commentary",
+      "source": "manas bal.317.cau3 (Gita Press, hi)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Bṛhaspati saw that the thousand-eyed one was without eyes; māyā used on the Lord's servant recoils",
+      "type": "scripture",
+      "source": "manas ayodhya.218.cau1",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.218.cau2": [
+   {
+    "hi": "पहले देवताओंने सरस्वतीसे मन्थराकी बुद्धि फिरवाकर श्रीरामजीको वन भिजवाया था। वह इसलिये चल गया कि श्रीरामजी खुद भी यही चाहते थे। अब भरतजीके साथ छल उनकी इच्छाके विरुद्ध होगा।",
+    "en": "Earlier the gods had Sarasvatī turn Mantharā's mind, and so got Śrī Rāma sent to the forest. That succeeded because it was what Śrī Rāma himself wished. A trick on Bharata now would go against his wish.",
+    "facts": [
+     {
+      "fact": "The gods had Sarasvatī turn Mantharā's mind",
+      "type": "scripture",
+      "source": "manas ayodhya.11.do11-ayodhya.12.do12",
+      "check": "confirmed"
+     },
+     {
+      "fact": "What was done then was done knowing Śrī Rāma's inclination; now it would bring harm",
+      "type": "commentary",
+      "source": "manas ayodhya.218.cau2 (Gita Press, hi)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.218.cau3": [
+   {
+    "key": "ambarisha"
+   }
+  ],
+  "ayodhya.219.cau3": [
+   {
+    "hi": "श्रीरामजी किसीसे पक्षपात नहीं करते; फर्क सामनेवालेके मनमें होता है, और वह वैसा ही पाता है। गीतामें भी भगवान् कहते हैं कि मैं सबमें समान हूँ, पर प्रेम करनेवाले भक्त मुझमें बसते हैं और मैं उनमें। यही प्रेम निराकारको साकार कर देता है।",
+    "en": "Śrī Rāma takes no one's side; the difference lies in the heart of the one before him, who receives accordingly. In the Gītā too the Lord says that he is the same to all, yet his loving devotees live in him and he in them. It is this love that makes the formless take form.",
+    "facts": [
+     {
+      "fact": "The Lord is the same to all beings, but the devoted are in him and he in them",
+      "type": "scripture",
+      "source": "bhagavad-gita 9.29",
+      "check": "confirmed"
+     },
+     {
+      "fact": "He acts evenly or unevenly according to the heart, and became saguṇa for his devotees' love",
+      "type": "commentary",
+      "source": "manas ayodhya.219.cau3 (Gita Press, hi)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.222.cau2": [
+   {
+    "key": "fourfold-army"
+   }
+  ],
+  "ayodhya.223.do223": [
+   {
+    "hi": "सिंहल यानी लंकाद्वीप समुद्रके पार है, इसलिये वहाँके लोगोंका प्रयाग पहुँचना बहुत कठिन था। गाँवके लोगोंको भरतजीका दर्शन ऐसे मिला, मानो इतना दूरका तीर्थ खुद उनके पास आ गया हो।",
+    "en": "Siṃhala is the island of Ceylon, across the sea, so for its people Prayāga was very hard to reach. To the villagers the sight of Bharata was as if so distant a holy place had come to them of itself.",
+    "facts": [
+     {
+      "fact": "siṃhala: the island of Ceylon",
+      "type": "language",
+      "source": "Monier-Williams 1899, siṃhala",
+      "check": "confirmed"
+     },
+     {
+      "fact": "It was as if Prayāga had become easy of access to the people of Siṃhala",
+      "type": "commentary",
+      "source": "manas ayodhya.223.do223 (Gita Press, hi)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "ayodhya.225.cau1": [
+   {
+    "key": "right-side-throb"
+   }
+  ],
+  "ayodhya.225.cau3": [
+   {
+    "hi": "यह चित्रकूटका कामदगिरि है, यानी कामना पूरी करनेवाला पर्वत। श्रद्धालु आज भी इसे श्रीरामजीका निवास मानकर इसपर चढ़ते नहीं, नंगे पैर इसकी परिक्रमा करते हैं।",
+    "en": "This is Kāmadagiri in Citrakūṭa, the hill that grants desires. Pilgrims still hold it to be Śrī Rāma's dwelling; they do not climb it but walk round it barefoot.",
+    "facts": [
+     {
+      "fact": "The hill shown is Kāmadagiri, near the Payasvinī",
+      "type": "commentary",
+      "source": "manas ayodhya.225.cau3 (Gita Press, hi)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Its name means the mountain that fulfils desires; it is held too sacred to climb and is circled barefoot; Śrī Rāma is believed to dwell there for ever",
+      "type": "tradition",
+      "source": "https://www.incredibleindia.gov.in/en/madhya-pradesh/chitrakoot/kamadgiri-mountain",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ]
+ },
+ "dropped": {},
+ "meaning_fixes": [],
+ "new_shared": {},
+ "checked": true,
+ "applied": true
+}

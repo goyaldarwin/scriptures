@@ -1,0 +1,483 @@
+{
+ "notes": {
+  "91.1": [
+   {
+    "pa": "ਕਾਰੀ: ਚੌਂਕੇ (ਰੋਟੀ ਪਕਾਉਣ ਦੀ ਥਾਂ) ਨੂੰ ਸੁੱਚਾ ਰੱਖਣ ਲਈ ਉਸ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਲਕੀਰਾਂ ਖਿੱਚੀਆਂ ਜਾਂਦੀਆਂ ਸਨ। ਉਸ ਸਮੇਂ ਦੇ ਲੋਕ ਇਹਨਾਂ ਚਾਰ ਜਾਤਾਂ ਨੂੰ ਨੀਵੀਆਂ ਸਮਝਦੇ ਸਨ, ਅਤੇ ਮੰਨਦੇ ਸਨ ਕਿ ਇਹਨਾਂ ਦੀ ਔਰਤ ਦੇ ਅੰਦਰ ਆਉਣ ਨਾਲ ਚੌਂਕਾ ਭਿੱਟਿਆ ਜਾਂਦਾ ਹੈ।",
+    "en": "The lines: lines were drawn round the cooking square (chauka) to keep it ritually pure. People of that time thought it defiled if a woman of these four castes, which they held to be low, came into it.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the lines are those drawn to keep the cooking square pure",
+      "type": "commentary",
+      "source": "Darpan, Ang 91",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the four are women of castes then held low, whose coming in from outside was thought to defile the square",
+      "type": "commentary",
+      "source": "Santhya, pothi 2, Ang 91 (note on the salok)",
+      "check": "corrected",
+      "was": "\"touch\"; the source speaks of them coming into the square, and of castes held low"
+     }
+    ]
+   }
+  ],
+  "91.2": [
+   {
+    "pa": "ਹੰਸ ਸਾਫ਼ ਮਨ ਵਾਲੇ ਬੰਦੇ ਦੀ ਨਿਸ਼ਾਨੀ ਹੈ। ਬਗਲਾ ਵੀ ਹੰਸ ਵਾਂਗ ਚਿੱਟਾ ਦਿਸਦਾ ਹੈ, ਪਰ ਮੱਛੀਆਂ ਫੜ ਕੇ ਖਾਂਦਾ ਹੈ; ਉਹ ਪਖੰਡੀ ਦੀ ਨਿਸ਼ਾਨੀ ਹੈ। ਕਾਂ ਮੈਲੇ ਮਨ ਵਾਲੇ ਦੀ ਨਿਸ਼ਾਨੀ ਹੈ।",
+    "en": "The swan stands for a person with a pure mind. The heron looks just as white, but it lives by catching fish; it stands for the hypocrite. The crow stands for one whose mind is dirty.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "swan = the pure-minded, heron = hypocrisy, crow = foul conduct within",
+      "type": "commentary",
+      "source": "Darpan, Ang 91",
+      "check": "confirmed"
+     },
+     {
+      "fact": "herons are white like swans, but sit waiting to catch fish",
+      "type": "commentary",
+      "source": "Darpan, Ang 960 (the heron among swans) and Ang 729 (bagaa bage kapare)",
+      "check": "corrected",
+      "was": "the source named (Ang 729) has the heron swallowing living creatures; the fish are in the Darpan at Ang 960"
+     }
+    ]
+   }
+  ],
+  "91.5": [
+   {
+    "key": "eighteen-siddhis",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "91.6": [
+   {
+    "pa": "ਢਾਡੀ: ਉਹ ਗਵੱਈਆ ਜੋ ਕਿਸੇ ਵੱਡੇ ਬੰਦੇ ਦੇ ਦਰ ਤੇ ਜਾ ਕੇ ਉਸ ਦੀ ਵਡਿਆਈ (ਵਾਰ) ਗਾਉਂਦਾ ਹੈ। ਰਾਜੇ ਜਿਸ ਨੂੰ ਇੱਜ਼ਤ ਦੇਣੀ ਚਾਹੁੰਦੇ ਸਨ, ਉਸ ਨੂੰ ਦਰਬਾਰ ਵਿੱਚ ਸਿਰੋਪਾਓ ਪਹਿਨਾਉਂਦੇ ਸਨ।",
+    "en": "Dhadhi: a singer who goes to a patron's door and sings his praise (a vaar). Kings gave a robe in open court to a person they wished to honour.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "a dhadhi sang praise, blessings and tales of heroes at people's doors",
+      "type": "commentary",
+      "source": "Santhya, pothi 2, Ang 91 (word note on dhadhi)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "painaiaa: the robe of honour given and worn at a royal court",
+      "type": "commentary",
+      "source": "Santhya, pothi 2, Ang 91 (word note on painaiaa)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "key": "sudh",
+    "from": [
+     1
+    ]
+   }
+  ],
+  "91.7": [
+   {
+    "pa": "ਏਕੁ ਸੁਆਨੁ: ਇਹ ਸ਼ਬਦ ਉਸੇ ਘਰ (ਗਾਉਣ ਦੇ ਢੰਗ) ਵਿੱਚ ਗਾਉਣਾ ਹੈ, ਜਿਸ ਵਿੱਚ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦਾ ਸਿਰੀਰਾਗ ਦਾ ਸ਼ਬਦ 'ਏਕੁ ਸੁਆਨੁ ਦੁਇ ਸੁਆਨੀ ਨਾਲਿ' (ਇੱਕ ਕੁੱਤਾ, ਦੋ ਕੁੱਤੀਆਂ) ਗਾਇਆ ਜਾਂਦਾ ਹੈ (ਅੰਗ ੨੪)।",
+    "en": "Ek Suaan: this hymn is to be sung in the same ghar (musical setting) as Guru Nanak Dev Ji's hymn in Sri Raag that begins with these words, \"one dog and two she-dogs\" (Ang 24).",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the heading names the ghar of Guru Nanak's hymn ek suaan dui suaani naal, Ghar 4",
+      "type": "commentary",
+      "source": "Darpan, Ang 92 (note on the heading)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "that hymn stands in Sri Raag and opens with these words",
+      "type": "scripture",
+      "source": "Guru Granth Sahib, Ang 24",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "92.1": [
+   {
+    "pa": "ਬੀਠਲ (ਵਿੱਠਲ): ਮਹਾਰਾਸ਼ਟਰ ਦੇ ਪੰਢਰਪੁਰ ਵਿੱਚ ਵਿਸ਼ਨੂੰ ਨੂੰ ਇਸ ਨਾਂ ਨਾਲ ਪੂਜਿਆ ਜਾਂਦਾ ਹੈ। ਇਸ ਸ਼ਬਦ ਵਿੱਚ ਤ੍ਰਿਲੋਚਨ ਜੀ ਇਹ ਨਾਂ ਹਰ ਥਾਂ ਵੱਸਦੇ ਪ੍ਰਭੂ ਲਈ ਵਰਤਦੇ ਹਨ।",
+    "en": "Bithal (Vitthal): the name by which Vishnu is worshipped at Pandharpur in Maharashtra. In this hymn Trilochan uses it for the Lord who is present everywhere.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Vitthal is a form of Vishnu / Krishna worshipped at Pandharpur, Maharashtra",
+      "type": "history",
+      "source": "https://en.wikipedia.org/wiki/Vithoba ; https://vitthalrukminimandir.org/shrivitthal.php",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Trilochan's Bithal is the Narayan who pervades forest and grass",
+      "type": "commentary",
+      "source": "Darpan, Ang 92 (note after the shabad, on Bithal)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "key": "dharam-raj"
+   }
+  ],
+  "92.2": [
+   {
+    "pa": "ਉਸ ਸਮੇਂ ਕਈ ਜੋਗੀ ਸੁਰਤ ਟਿਕਾਉਣ ਲਈ ਸ਼ਰਾਬ ਪੀਂਦੇ ਸਨ। ਕਬੀਰ ਜੀ ਸ਼ਰਾਬ ਕੱਢਣ ਵਾਲੀ ਭੱਠੀ ਦੀ ਮਿਸਾਲ ਦੇ ਕੇ ਹੋਰ ਹੀ ਨਸ਼ੇ ਦੀ ਗੱਲ ਕਰਦੇ ਹਨ, ਜੋ ਹਰ ਸਾਹ ਨਾਲ ਨਾਮ ਜਪਣ ਤੋਂ ਚੜ੍ਹਦਾ ਹੈ।",
+    "en": "Some yogis of that time drank liquor to fix their minds. Kabir uses the picture of the still in which liquor is made to speak of another intoxication, the one that comes from repeating the Name with every breath.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "yogis drank liquor to join their attention; Kabir speaks of the rapture of remembering God with every breath",
+      "type": "commentary",
+      "source": "Darpan, Ang 92 (closing note)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "bhaathee is the furnace in which liquor is distilled; the two pipes and the vat belong to it",
+      "type": "commentary",
+      "source": "Darpan, Ang 92",
+      "check": "corrected",
+      "was": "the list of what each part stands for repeated the meaning, and called the furnace his mind where our meaning has the Tenth Gate"
+     }
+    ]
+   }
+  ],
+  "93.1": [
+   {
+    "pa": "ਪਹਰੇ: ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੇ ਸਿਰੀਰਾਗ ਦੇ ਸ਼ਬਦ, ਜਿਨ੍ਹਾਂ ਵਿੱਚ ਬੰਦੇ ਦੀ ਉਮਰ ਰਾਤ ਦੇ ਚਾਰ ਪਹਿਰਾਂ ਵਾਂਗ ਦੱਸੀ ਗਈ ਹੈ (ਅੰਗ ੭੪)। ਇਹ ਸ਼ਬਦ ਵੀ ਉਸੇ ਘਰ (ਗਾਉਣ ਦੇ ਢੰਗ) ਵਿੱਚ ਗਾਉਣਾ ਹੈ।",
+    "en": "The Pahare are hymns of Guru Nanak Dev Ji in Sri Raag that tell a person's life as the four watches of one night (Ang 74). This hymn is to be sung in the same ghar (musical setting).",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the heading means the ghar of Guru Nanak's Pahare in Sri Raag, Ghar 1",
+      "type": "commentary",
+      "source": "Darpan, Ang 93 (note on the heading)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the Pahare tell life through the watches of the night",
+      "type": "scripture",
+      "source": "Guru Granth Sahib, Ang 74-76",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "key": "womb-prayer"
+   }
+  ],
+  "94.1": [
+   {
+    "pa": "ਚਉਪਦੇ: ਚਾਰ ਬੰਦਾਂ ਵਾਲੇ ਸ਼ਬਦ (ਚਉ, ਚਾਰ; ਪਦ, ਬੰਦ)।",
+    "en": "Chaupade: hymns of four stanzas (chau, four; pad, stanza).",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "a chaupada is a hymn of four stanzas",
+      "type": "commentary",
+      "source": "Santhya, pothi 2, Ang 96 (three letters and a fourth stanza together made the chaupada)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "95.1": [
+   {
+    "key": "narhari",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "chatrik"
+   }
+  ],
+  "96.2": [
+   {
+    "pa": "ਪਰੰਪਰਾ ਅਨੁਸਾਰ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੂੰ, ਗੁਰੂ ਬਣਨ ਤੋਂ ਪਹਿਲਾਂ, ਇੱਕ ਵਿਆਹ ਲਈ ਲਾਹੌਰ ਭੇਜਿਆ ਗਿਆ ਅਤੇ ਕਿਹਾ ਗਿਆ ਕਿ ਸੱਦੇ ਤੋਂ ਬਿਨਾਂ ਨਾ ਮੁੜਨਾ। ਕਿਹਾ ਜਾਂਦਾ ਹੈ ਕਿ ਪਹਿਲੇ ਤਿੰਨ ਬੰਦ ਉਹਨਾਂ ਦੀਆਂ ਆਪਣੇ ਪਿਤਾ ਗੁਰੂ ਰਾਮਦਾਸ ਜੀ ਨੂੰ ਲਿਖੀਆਂ ਚਿੱਠੀਆਂ ਹਨ, ਅਤੇ ਚੌਥਾ ਮਿਲਣ ਦੀ ਖ਼ੁਸ਼ੀ ਦਾ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ਇਹ ਕਹਾਣੀ ਬਣਾਈ ਹੋਈ ਲੱਗਦੀ ਹੈ।",
+    "en": "By tradition Guru Arjan Dev Ji, before he became Guru, was sent to Lahore for a wedding and told to stay there until called. The first three stanzas are said to be his letters to his father, Guru Ram Das Ji, and the fourth his joy at meeting him. The Darpan thinks the story was made up.",
+    "facts": [
+     {
+      "fact": "the story: sent to Lahore for a wedding, three letters, a fourth stanza on meeting",
+      "type": "tradition",
+      "source": "Santhya, pothi 2, Ang 96 (introduction to the shabad); https://www.sikhiwiki.org/index.php/Shabad_Hazaarae",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the Darpan: the story of the letters appears made up, since the fourth stanza says the Guru brought him to meet the Sant (God), not that God brought him to the Guru",
+      "type": "commentary",
+      "source": "Darpan, Ang 96 (note after the word meanings)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "key": "chatrik"
+   },
+   {
+    "key": "saringpani"
+   }
+  ],
+  "97.3": [
+   {
+    "pa": "ਸਭਰਾਈ (ਭਰਾਵਾਂ ਵਾਲੀ): ਪੰਜਾਬ ਵਿੱਚ ਔਰਤ ਦਾ ਭਰਾਵਾਂ ਵਾਲੀ ਹੋਣਾ ਇੱਜ਼ਤ ਦੀ ਗੱਲ ਮੰਨੀ ਜਾਂਦੀ ਸੀ। ਸਹੁਰੇ ਘਰ ਉਸ ਨੂੰ ਪਤੀ ਦਾ ਮਾਣ ਹੁੰਦਾ ਸੀ, ਅਤੇ ਪੇਕੇ ਘਰ ਭਰਾਵਾਂ ਦਾ।",
+    "en": "Blessed with brothers: in Punjab it was held an honour for a woman to have brothers. Her husband was her pride in her in-laws' house, and her brothers in her parents' house.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "sabhraaee = with brothers",
+      "type": "commentary",
+      "source": "Darpan, Ang 97",
+      "check": "confirmed"
+     },
+     {
+      "fact": "having brothers is counted an honour for a woman in Punjab",
+      "type": "commentary",
+      "source": "Shabdarth (SGPC 2009), vol. 2, note on sabhraaee, Ang 426",
+      "check": "confirmed"
+     },
+     {
+      "fact": "a woman's pride is her husband in the in-laws' house, her brothers in the parents'",
+      "type": "commentary",
+      "source": "Shabdarth (SGPC 1936-41), note on sabhraaee, Ang 722",
+      "check": "corrected",
+      "was": "\"support\"; the Shabdarth says maan, pride"
+     }
+    ]
+   }
+  ],
+  "98.1": [
+   {
+    "key": "six-shastras"
+   },
+   {
+    "pa": "ਨਿਵਲੀ ਕਰਮ: ਹਠ ਜੋਗ ਦੀ ਇੱਕ ਕਸਰਤ, ਜਿਸ ਵਿੱਚ ਢਿੱਡ ਨੂੰ ਘੁਮਾ ਕੇ ਆਂਦਰਾਂ ਸਾਫ਼ ਕੀਤੀਆਂ ਜਾਂਦੀਆਂ ਹਨ। ਚੌਰਾਸੀ ਆਸਣ: ਹਠ ਜੋਗ ਵਿੱਚ ਸਿਖਾਏ ਜਾਂਦੇ ਬੈਠਣ ਦੇ ਚੌਰਾਸੀ ਢੰਗ।",
+    "en": "Nivli: an exercise of hatha yoga in which the muscles of the belly are turned round and round to clean the bowels. The eighty-four postures (asans) are the ways of sitting taught in hatha yoga.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "nivli turns the belly and bowels to clean them",
+      "type": "commentary",
+      "source": "Darpan, Ang 98; Santhya, pothi 2, Ang 98",
+      "check": "confirmed"
+     },
+     {
+      "fact": "eighty-four asanas are taught, nauli among the six cleansing acts",
+      "type": "scripture",
+      "source": "Hatha Yoga Pradipika 1.35, 2.22, 2.33 (https://terebess.hu/english/HathaYogaPradipika1.pdf)",
+      "check": "corrected",
+      "was": "1.33 (the peacock posture) for 1.35"
+     }
+    ]
+   }
+  ],
+  "98.2": [
+   {
+    "pa": "ਮਧੁਸੂਦਨ, ਕ੍ਰਿਸ਼ਨ, ਮੁਰਾਰੀ, ਦਮੋਦਰ ਅਤੇ ਕੇਸ਼ਵ: ਪੁਰਾਣਾਂ ਵਿੱਚ ਇਹ ਵਿਸ਼ਨੂੰ ਅਤੇ ਕ੍ਰਿਸ਼ਨ ਜੀ ਦੇ ਨਾਂ ਹਨ। ਗੁਰਬਾਣੀ ਵਿੱਚ ਇਹ ਸਾਰੇ ਇੱਕੋ ਪ੍ਰਭੂ ਦੇ ਨਾਂ ਹਨ।",
+    "en": "Madhusudan, Krishna, Murari, Damodar and Keshav: in the Puranas these are names of Vishnu and of Krishna. In Gurbani they are all names of the one God.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "madhusudana, murari and keshava are names of Vishnu or Krishna, damodara of Krishna",
+      "type": "language",
+      "source": "Monier-Williams, madhu-sUdana, murAri, keSava, dAmodara",
+      "check": "confirmed"
+     },
+     {
+      "fact": "here Damodar (Krishna) is God",
+      "type": "commentary",
+      "source": "Darpan, Ang 98",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "100.1": [
+   {
+    "key": "thirty-six-foods"
+   }
+  ],
+  "100.3": [
+   {
+    "key": "chatrik"
+   }
+  ],
+  "106.3": [
+   {
+    "pa": "ਹਥੀ (ਤਲੀ): ਮਾਵਾਂ ਘਰ ਵਿੱਚ ਜਵੈਣ, ਸੌਂਫ ਆਦਿ ਦੀ ਫੱਕੀ ਬਣਾ ਕੇ ਰੱਖਦੀਆਂ ਸਨ, ਅਤੇ ਬੱਚੇ ਦੀ ਤਲੀ ਤੇ ਦਵਾਈ ਵਜੋਂ ਦਿੰਦੀਆਂ ਸਨ।",
+    "en": "A palmful: mothers kept a home powder of carom seed, fennel and the like, and put a dose of it on a child's palm as medicine.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "hathi = the palmful of powder mothers give children",
+      "type": "commentary",
+      "source": "Darpan, Ang 106",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "108.1": [
+   {
+    "key": "four-padarath",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "parjat"
+   },
+   {
+    "key": "saringpani"
+   }
+  ],
+  "108.2": [
+   {
+    "key": "palla"
+   }
+  ],
+  "108.3": [
+   {
+    "key": "inverted-lotus",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "109.3": [
+   {
+    "key": "tenth-gate"
+   }
+  ],
+  "110.1": [
+   {
+    "key": "peke-sahure"
+   },
+   {
+    "key": "eighty-four-lakh"
+   }
+  ],
+  "111.1": [
+   {
+    "key": "four-ages"
+   }
+  ],
+  "111.2": [
+   {
+    "key": "majith"
+   },
+   {
+    "key": "eighty-four-lakh"
+   }
+  ],
+  "112.1": [
+   {
+    "pa": "ਇੱਥੇ ਦੋ ਲਫ਼ਜ਼ਾਂ ਦੀ ਖੇਡ ਹੈ: ਅੰਜਨ ਸੁਰਮੇ ਦੀ ਕਾਲਖ ਹੈ, ਇੱਥੇ ਮਾਇਆ ਦੀ ਮੈਲ; ਨਿਰੰਜਨ ਪ੍ਰਭੂ ਦਾ ਨਾਂ ਹੈ, ਮਤਲਬ ਜਿਸ ਨੂੰ ਅੰਜਨ (ਕਾਲਖ) ਨਹੀਂ ਲੱਗਦੀ।",
+    "en": "A play on two words: anjan is the black of kohl, here Maya's stain; Niranjan, the name of God rendered \"the Immaculate\", means the one without anjan.",
+    "facts": [
+     {
+      "fact": "anjan = black, Maya; niranjan = free of Maya's effect",
+      "type": "commentary",
+      "source": "Darpan, Ang 112",
+      "check": "confirmed"
+     },
+     {
+      "fact": "niranjan = nir + anjan, on whom no blackness (Maya) can act",
+      "type": "language",
+      "source": "Darpan, Ang 10 (So Purakh, word note on niranjan) and Ang 108",
+      "check": "corrected",
+      "was": "the place: Ang 2"
+     },
+     {
+      "fact": "anjan is the black pigment or kohl put on the eyes",
+      "type": "language",
+      "source": "Monier-Williams, aYjana",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ]
+ },
+ "dropped": {
+  "102.2": [
+   {
+    "from": 0,
+    "why": "a grammar point only; the meaning already reads the line as plural: those who have known God are untouched in the midst of all",
+    "en": "ਸੇ and ਨਿਰਬਾਣੇ are plural: those who stay untouched in the midst of all are the fortunate ones who have known God.",
+    "pa": "ਸੇ ਅਤੇ ਨਿਰਬਾਣੇ ਬਹੁ-ਵਚਨ ਹਨ: ਸਭ ਦੇ ਵਿਚਕਾਰ ਨਿਰਲੇਪ ਰਹਿਣ ਵਾਲੇ ਉਹ ਭਾਗਾਂ ਵਾਲੇ ਹਨ ਜਿਨ੍ਹਾਂ ਨੇ ਪ੍ਰਭੂ ਨੂੰ ਜਾਣਿਆ ਹੈ।"
+   }
+  ],
+  "102.3": [
+   {
+    "from": 0,
+    "why": "the meaning already says it: the thread and beads of the mala, the knot, and the meru, the head bead set above them all",
+    "en": "The meru is the head bead of a mala (a string of prayer beads), set above the others where the thread is knotted.",
+    "pa": "ਮੇਰੂ ਮਾਲਾ ਦਾ ਸਿਰੇ ਵਾਲਾ ਮਣਕਾ ਹੈ, ਜੋ ਬਾਕੀ ਮਣਕਿਆਂ ਤੋਂ ਉੱਪਰ ਉਸ ਥਾਂ ਹੁੰਦਾ ਹੈ ਜਿੱਥੇ ਧਾਗੇ ਨੂੰ ਗੰਢ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ।"
+   }
+  ],
+  "103.3": [
+   {
+    "from": 0,
+    "why": "the meaning already says it: your arena, the drums of rejoicing, the hard bout won in the arena",
+    "en": "The akhara is the wrestling arena; bikhara (bikham akhara) is the hard bout. Drums of rejoicing sound for the victor.",
+    "pa": "ਅਖਾੜਾ ਘੋਲ ਦਾ ਪਿੜ ਹੈ; ਬਿਖਾੜਾ (ਬਿਖਮ ਅਖਾੜਾ) ਔਖਾ ਘੋਲ। ਜਿੱਤ ਉੱਤੇ ਵਧਾਈ ਦੇ ਢੋਲ ਵੱਜਦੇ ਹਨ।"
+   }
+  ],
+  "104.1": [
+   {
+    "from": 0,
+    "why": "how a word is read aloud, not context: the meaning is plain without it (and some 150 lines of the Granth have such a double vowel sign)",
+    "en": "In ਗੋੁਪਾਲਾ the letter ਗ carries two vowel signs (ੋ and ੁ); it is read gupaalaa, to keep the metre of the line.",
+    "pa": "ਗੋੁਪਾਲਾ ਵਿੱਚ ਅੱਖਰ ਗ ਨਾਲ ਦੋ ਲਗਾਂ (ੋ ਅਤੇ ੁ) ਹਨ; ਤੁਕ ਦੀ ਚਾਲ ਲਈ ਇਹ ਗੁਪਾਲਾ ਪੜ੍ਹਿਆ ਜਾਂਦਾ ਹੈ।"
+   }
+  ],
+  "109.2": [
+   {
+    "from": 0,
+    "why": "the meaning already says \"I am a sacrifice\"; the rest is grammar (jeeo, the -ania endings)",
+    "en": "Hau vaari jeeo vaari: vaari is to be offered up in sacrifice; jeeo is the word of loving address (71.2), not the soul. In these ashtapadis the lines ending in -ania (vasaavania, suhaavania) mostly name those who do the act; in some lines the form reads as a plain verb.",
+    "pa": "ਹਉ ਵਾਰੀ ਜੀਉ ਵਾਰੀ: ਵਾਰੀ, ਕੁਰਬਾਨ; ਜੀਉ ਉਹੀ ਪਿਆਰ ਭਰਿਆ ਸੰਬੋਧਨ (71.2) ਹੈ, ਜਿੰਦ ਨਹੀਂ। ਇਹਨਾਂ ਅਸਟਪਦੀਆਂ ਦੀਆਂ -ਣਿਆ ਉੱਤੇ ਮੁੱਕਦੀਆਂ ਤੁਕਾਂ (ਵਸਾਵਣਿਆ, ਸੁਹਾਵਣਿਆ) ਬਹੁਤੀ ਥਾਂ ਉਹ ਕੰਮ ਕਰਨ ਵਾਲਿਆਂ ਨੂੰ ਦੱਸਦੀਆਂ ਹਨ; ਕਈ ਤੁਕਾਂ ਵਿੱਚ ਇਹ ਰੂਪ ਸਿੱਧੀ ਕਿਰਿਆ ਵਜੋਂ ਪੜ੍ਹਿਆ ਜਾਂਦਾ ਹੈ।"
+   }
+  ],
+  "94.2": [
+   {
+    "from": 0,
+    "why": "a plain name of God, or a term: the tapped word explains it",
+    "en": "Madhusudan (the slayer of the demon Madhu): a name of Vishnu; in Gurbani, a name of God.",
+    "pa": "ਮਧੁਸੂਦਨ (ਮਧੁ ਦੈਂਤ ਨੂੰ ਮਾਰਨ ਵਾਲਾ): ਵਿਸ਼ਨੂੰ ਦਾ ਨਾਂ; ਗੁਰਬਾਣੀ ਵਿੱਚ ਪ੍ਰਭੂ ਦਾ ਨਾਂ।"
+   }
+  ]
+ },
+ "meaning_fixes": [],
+ "new_shared": {},
+ "checked": true,
+ "applied": true
+}

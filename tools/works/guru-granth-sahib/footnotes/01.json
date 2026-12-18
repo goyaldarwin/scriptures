@@ -1,0 +1,759 @@
+{
+ "notes": {
+  "8.1": [
+   {
+    "key": "chitr-gupt",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "siddhas"
+   },
+   {
+    "key": "four-sources",
+    "from": [
+     2
+    ]
+   }
+  ],
+  "9.2": [
+   {
+    "pa": "ਕਮਜਾਤ (ਨੀਵੀਂ ਜਾਤ ਵਾਲਾ) ਅਤੇ ਸਨਾਤ (ਚਾਰ ਜਾਤਾਂ ਤੋਂ ਬਾਹਰ ਗਿਣਿਆ ਜਾਣ ਵਾਲਾ): ਲੋਕ ਇਹ ਲਫ਼ਜ਼ ਜਨਮ ਦੀ ਜਾਤ ਲਈ ਮਿਹਣੇ ਵਜੋਂ ਵਰਤਦੇ ਸਨ। ਗੁਰੂ ਜੀ ਆਖਦੇ ਹਨ ਕਿ ਨੀਵਾਂ ਜਨਮ ਨਾਲ ਨਹੀਂ, ਮਾਲਕ ਨੂੰ ਭੁੱਲਣ ਨਾਲ ਹੋਈਦਾ ਹੈ।",
+    "en": "Kamjaat (low-born) and sanaat (one counted outside the four castes) were words people used as taunts about caste by birth. The Guru says it is not birth that makes one low, but forgetting the Master.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "kamjaat is used as a taunt for low caste",
+      "type": "commentary",
+      "source": "Santhya, pothi 1, on Ang 9, footnote on \"ਕਮਜਾਤਿ\"",
+      "check": "confirmed"
+     },
+     {
+      "fact": "sanaat is one outside the four castes",
+      "type": "commentary",
+      "source": "Santhya, pothi 1, on Ang 24, on \"ਸਨਾਤਿ\"",
+      "check": "confirmed"
+     },
+     {
+      "fact": "here both are said of those who forget the Master",
+      "type": "commentary",
+      "source": "Darpan, Ang 9; Santhya, pothi 1, on Ang 9",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "10.2": [
+   {
+    "pa": "ਕੂੰਜ ਸਰਦੀਆਂ ਵਿੱਚ ਦੂਰ ਉੱਤਰ ਤੋਂ ਉੱਡ ਕੇ ਆਉਂਦੀ ਹੈ। ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਉਹ ਬੱਚੇ ਪਿੱਛੇ ਛੱਡ ਆਉਂਦੀ ਹੈ ਪਰ ਉਹਨਾਂ ਨੂੰ ਹਰ ਵੇਲੇ ਯਾਦ ਰੱਖਦੀ ਹੈ, ਅਤੇ ਇਸੇ ਯਾਦ ਨਾਲ ਉਹ ਪਲਦੇ ਹਨ।",
+    "en": "The crane (koonj) flies down in winter from far in the north. It is believed that she leaves her young behind but keeps them always in mind, and that her remembering is what rears them.",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "the crane leaves her young behind, and her remembering rears them",
+      "type": "commentary",
+      "source": "Santhya, pothi 1, on Ang 10, commentary on the shabad; Darpan, Ang 10",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the demoiselle crane (koonj) breeds in Central Eurasia, as far as Mongolia, and winters in the west of the Indian subcontinent",
+      "type": "history",
+      "source": "https://en.wikipedia.org/wiki/Demoiselle_crane; https://biozoojournals.ro/nwjz/content/v21n2/nwjz_251601_Zulfiqar.pdf (passage through Bhakkar, Punjab, in autumn and spring)",
+      "check": "corrected",
+      "was": "said that the cranes come to Punjab for the winter; the sources show them passing through Punjab"
+     }
+    ]
+   }
+  ],
+  "10.3": [
+   {
+    "key": "simriti-shastra",
+    "from": [
+     4
+    ]
+   },
+   {
+    "key": "six-duties"
+   }
+  ],
+  "12.1": [
+   {
+    "pa": "ਸਰੋਵਰ ਇੱਥੇ ਦੁਨੀਆ ਹੈ, ਅਤੇ ਇਸ ਦੇ ਪਾਣੀ ਦੀ ਥਾਂ ਬਲਦੀ ਅੱਗ ਤ੍ਰਿਸ਼ਨਾ (ਹੋਰ ਹੋਰ ਲੈਣ ਦੀ ਭੁੱਖ) ਹੈ।",
+    "en": "The lake here is the world, and the fire that burns in it in place of water is craving.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the lake is the world; in place of water it holds the fire of craving",
+      "type": "commentary",
+      "source": "Darpan, Ang 12",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "12.3": [
+   {
+    "pa": "ਸੋਹਿਲਾ: ਖ਼ੁਸ਼ੀ ਦਾ ਗੀਤ। ਵਿਆਹ ਤੋਂ ਪਹਿਲਾਂ ਰਾਤ ਨੂੰ ਔਰਤਾਂ ਰਲ ਕੇ ਜੋ ਗੀਤ ਗਾਉਂਦੀਆਂ ਹਨ, ਉਹਨਾਂ ਨੂੰ ਸੋਹਿਲੜੇ ਕਹਿੰਦੇ ਹਨ। ਇਸ ਨਾਂ ਹੇਠ ਪੰਜ ਸ਼ਬਦ ਹਨ, ਜੋ ਰਾਤ ਨੂੰ ਸੌਣ ਵੇਲੇ ਪੜ੍ਹੇ ਜਾਂਦੇ ਹਨ।",
+    "en": "Sohila: a song of joy. The songs that women sing together at night before a wedding are called sohilare. Five shabads stand under this name, and they are read at night before sleep.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the songs women sing at night at a wedding are called sohilare",
+      "type": "commentary",
+      "source": "Darpan, Ang 12, on \"ਸੋਹਿਲਾ\"",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Sohila is a song of joy, read before going to sleep",
+      "type": "commentary",
+      "source": "Santhya, pothi 1, on Ang 12, introduction to Sohila",
+      "check": "confirmed"
+     },
+     {
+      "fact": "its five shabads stand on Ang 12-13",
+      "type": "scripture",
+      "source": "Sri Guru Granth Sahib, Ang 12-13",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "pa": "ਇਹ ਵਿਆਹ ਦੀਆਂ ਰਸਮਾਂ ਹਨ: ਵਿਆਹ ਦਾ ਦਿਨ (ਸਾਹਾ) ਲਿਖ ਕੇ ਮਿੱਥਿਆ ਜਾਂਦਾ ਹੈ, ਸੱਦਾ (ਪਾਹੁਚਾ) ਭੇਜਿਆ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਸਹੇਲੀਆਂ ਕੁੜੀ ਦੇ ਸਿਰ ਵਿੱਚ ਤੇਲ ਪਾ ਕੇ ਅਸੀਸਾਂ ਦਿੰਦੀਆਂ ਹਨ। ਇੱਥੇ ਵਿਆਹ ਮੌਤ ਹੈ, ਜਦੋਂ ਜੀਵ ਆਪਣੇ ਪਤੀ-ਪ੍ਰਭੂ ਕੋਲ ਜਾਂਦਾ ਹੈ।",
+    "en": "These are wedding customs: the day (saaha) is fixed in writing, the invitation (paahucha) is sent out, and the bride's friends pour oil on her hair and give her their blessings. Here the wedding is death, when the soul goes to God, her Husband.",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "saaha is the appointed wedding day; friends pour oil on the bride's head and give blessings; paahucha is the wedding letter or invitation; here the wedding stands for death",
+      "type": "commentary",
+      "source": "Darpan, Ang 12, notes on the Sohila shabad",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the oil and the paahucha are wedding customs",
+      "type": "commentary",
+      "source": "Santhya, pothi 1, on Ang 12",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "12.4": [
+   {
+    "pa": "ਛੇ ਘਰ: ਹਿੰਦੂ ਫ਼ਲਸਫ਼ੇ ਦੇ ਛੇ ਸ਼ਾਸਤਰ। ਹਰ ਇੱਕ ਨਾਲ ਉਸ ਨੂੰ ਬਣਾਉਣ ਵਾਲਾ ਗੁਰੂ: ਸਾਂਖ (ਕਪਿਲ), ਨਿਆਇ (ਗੋਤਮ), ਵੈਸ਼ੇਸ਼ਿਕ (ਕਣਾਦ), ਯੋਗ (ਪਤੰਜਲੀ), ਮੀਮਾਂਸਾ (ਜੈਮਿਨੀ) ਅਤੇ ਵੇਦਾਂਤ (ਵਿਆਸ)।",
+    "en": "The six houses: the six schools of Hindu philosophy, each with the teacher who founded it: Sankhya (Kapila), Nyaya (Gautama), Vaisheshika (Kanada), Yoga (Patanjali), Mimamsa (Jaimini) and Vedanta (Vyasa).",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the six houses and their six makers, named",
+      "type": "commentary",
+      "source": "Darpan, Ang 12, on \"ਛਿਅ ਘਰ\"; Santhya, pothi 1, on Ang 12",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "pa": "ਸਮੇਂ ਦੀ ਪੁਰਾਣੀ ਗਿਣਤੀ, ਛੋਟੇ ਤੋਂ ਵੱਡੇ ਤਕ: ਵਿਸਾ ਅਤੇ ਚਸਾ ਬਹੁਤ ਨਿੱਕੇ ਪਲ ਹਨ; ਘੜੀ ਲਗਭਗ ੨੪ ਮਿੰਟ ਅਤੇ ਪਹਿਰ ਤਿੰਨ ਘੰਟੇ ਦਾ ਹੁੰਦਾ ਹੈ। ਥਿੱਤਾਂ ਚੰਦ ਦੇ ਮਹੀਨੇ ਦੀਆਂ ਤਰੀਕਾਂ ਹਨ।",
+    "en": "The old measures of time, from small to large: the visa and the chasa are tiny moments; a ghari is about 24 minutes and a pahar three hours. The lunar days (thitis) are the dates of the moon's month.",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "the measures in order: 15 visas = 1 chasa; 30 chasas = 1 pal; 60 pals = 1 ghari; 7½ gharis = 1 pahar; 8 pahars = a day and night; 15 thitis",
+      "type": "commentary",
+      "source": "Darpan, Ang 12; Santhya, pothi 1, on Ang 12-13",
+      "check": "corrected",
+      "was": "gave fifteen blinks of the eye to a visa: the commentaries' figure, but by the same table a chasa is under a second, so 225 blinks cannot fit in it"
+     },
+     {
+      "fact": "a pahar is about three hours, so a ghari is about 24 minutes",
+      "type": "commentary",
+      "source": "Santhya, pothi 1, on Ang 12-13, on \"ਪਹਰਾ\" (a pahar: 7½ gharis or three hours)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "13.1": [
+   {
+    "pa": "ਆਰਤੀ: ਮੂਰਤੀ ਅੱਗੇ ਦੀਵਿਆਂ ਵਾਲਾ ਥਾਲ ਘੁਮਾ ਕੇ ਕੀਤੀ ਜਾਂਦੀ ਪੂਜਾ। ਪਰੰਪਰਾ ਅਨੁਸਾਰ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਨੇ ਇਹ ਸ਼ਬਦ ਜਗਨਨਾਥ ਪੁਰੀ ਦੇ ਮੰਦਰ ਦੀ ਆਰਤੀ ਵੇਖ ਕੇ ਉਚਾਰਿਆ: ਸਾਰੀ ਕੁਦਰਤ ਆਪ ਹੀ ਪ੍ਰਭੂ ਦੀ ਆਰਤੀ ਕਰ ਰਹੀ ਹੈ।",
+    "en": "Aarti: worship in which a platter of lamps is waved before an image. By tradition Guru Nanak Dev Ji spoke this shabad on seeing the aarti in the temple at Jagannath Puri: all nature is itself performing God's aarti.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "aarti is worship by turning lamps before an image; the Guru praises nature's own aarti instead",
+      "type": "commentary",
+      "source": "Darpan, Ang 13, note on \"ਆਰਤੀ\"",
+      "check": "confirmed"
+     },
+     {
+      "fact": "spoken at Jagannath Puri, at the time of the temple's aarti, which the Guru did not join",
+      "type": "tradition",
+      "source": "Santhya, pothi 1, on Ang 13, commentary on the shabad; https://www.sikhiwiki.org/index.php/Aarti (from the Sikh chronicles); https://sikhnet.com/node/105321",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "key": "unstruck-sound",
+    "from": [
+     1
+    ]
+   },
+   {
+    "key": "chatrik",
+    "from": [
+     2
+    ]
+   }
+  ],
+  "15.2": [
+   {
+    "pa": "ਚੂਹੜਾ (ਸਫ਼ਾਈ ਕਰਨ ਵਾਲਾ) ਅਤੇ ਚੰਡਾਲ: ਜਾਤ-ਪਾਤ ਮੰਨਣ ਵਾਲੇ ਇਹਨਾਂ ਨੂੰ ਸਭ ਤੋਂ ਨੀਵਾਂ ਗਿਣਦੇ ਸਨ। ਗੁਰੂ ਜੀ ਇਹ ਨਾਂ ਕਿਸੇ ਜਾਤ ਨੂੰ ਨਹੀਂ, ਬੰਦੇ ਦੇ ਆਪਣੇ ਅੰਦਰ ਦੇ ਝੂਠ ਅਤੇ ਕ੍ਰੋਧ ਨੂੰ ਦਿੰਦੇ ਹਨ।",
+    "en": "Chuhra (the sweeper) and chandal: people who kept caste counted them the lowest of all. The Guru gives these names not to any caste but to the falsehood and the anger within oneself.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the dog is greed, the sweeper falsehood, the carrion cheating and the chandal anger, all within me",
+      "type": "commentary",
+      "source": "Darpan, Ang 15; Santhya, pothi 1, on Ang 15",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the chuhra (village sweeper) and the chandal were counted the lowest castes",
+      "type": "language",
+      "source": "Platts, ćūhṛā; Monier-Williams, caṇḍāla",
+      "check": "corrected",
+      "was": "also said that people would not touch them, which none of the sources opened says"
+     }
+    ]
+   }
+  ],
+  "15.3": [
+   {
+    "pa": "ਦੇਸੀ ਸ਼ਰਾਬ ਗੁੜ ਅਤੇ ਰੁੱਖਾਂ ਦੇ ਸੱਕ ਤੋਂ ਬਣਦੀ ਹੈ; ਸੱਚ ਦੀ ਮਸਤੀ ਨੂੰ ਇਹਨਾਂ ਦੀ ਲੋੜ ਨਹੀਂ।",
+    "en": "Country liquor is made from molasses (gur) and tree bark; the wine of truth needs neither.",
+    "facts": [
+     {
+      "fact": "ordinary liquor is made from gur and bark; this wine is made from the Name",
+      "type": "commentary",
+      "source": "Santhya, pothi 1, on Ang 15-16, commentary on the shabad",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "16.2": [
+   {
+    "key": "thirty-six-foods",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "17.1": [
+   {
+    "pa": "ਟਿੱਕਾ: ਮੱਥੇ ਉੱਤੇ ਲਾਇਆ ਧਾਰਮਿਕ ਨਿਸ਼ਾਨ। ਅਠਾਹਠ ਤੀਰਥਾਂ ਦਾ ਟਿੱਕਾ ਹੋਣ ਦਾ ਮਤਲਬ ਹੈ ਕਿ ਨਾਮ ਜਪ ਕੇ ਉਹ ਸਾਰੇ ਤੀਰਥਾਂ ਨਾਲੋਂ ਵੀ ਵੱਧ ਪਵਿੱਤਰ ਹੋ ਗਿਆ ਹੈ।",
+    "en": "The mark (tikka): a sacred mark put on the brow. To bear the mark of the sixty-eight holy places is to have become, through the Name, purer than all of them.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "ṭīkā is a mark made on the forehead, religious or for ornament",
+      "type": "language",
+      "source": "Platts, ṭīkā",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the mark of the sixty-eight tiraths: by repeating the Name he has become purer than the sixty-eight tiraths",
+      "type": "commentary",
+      "source": "Darpan, Ang 17",
+      "check": "corrected",
+      "was": "said: as pure as if he had bathed at every place of pilgrimage"
+     }
+    ]
+   },
+   {
+    "key": "siddhas"
+   }
+  ],
+  "18.2": [
+   {
+    "key": "three-gunas",
+    "from": [
+     1
+    ]
+   }
+  ],
+  "20.1": [
+   {
+    "pa": "ਅੱਗੇ ਜੰਗਲ ਦੀ ਅੱਗ ਮੌਤ ਹੈ, ਜਿਸ ਵਿੱਚ ਬੇਅੰਤ ਜੀਵ ਮਰ ਰਹੇ ਹਨ; ਪਿੱਛੇ ਫੁੱਟਦੇ ਹਰੇ ਬੂਟੇ ਨਵੇਂ ਜੰਮ ਰਹੇ ਬੱਚੇ ਹਨ।",
+    "en": "The forest fire ahead is death, in which countless beings are burning away; the green shoots behind are the young ones being born.",
+    "facts": [
+     {
+      "fact": "the fire is death and the shoots are newborn children",
+      "type": "commentary",
+      "source": "Darpan, Ang 20, on \"ਡਉ ਜਲੈ\"",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the next line, on arising and perishing, shows that birth and death are meant",
+      "type": "commentary",
+      "source": "Santhya, pothi 1, on Ang 20, on \"ਡਉਂ\"",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "20.3": [
+   {
+    "key": "unstruck-sound",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "shiv-shakti",
+    "from": [
+     1
+    ]
+   },
+   {
+    "key": "three-gunas"
+   }
+  ],
+  "21.1": [
+   {
+    "key": "saakat",
+    "from": [
+     1
+    ]
+   }
+  ],
+  "21.2": [
+   {
+    "key": "four-fires",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "22.1": [
+   {
+    "key": "saakat"
+   }
+  ],
+  "22.2": [
+   {
+    "key": "cowrie"
+   }
+  ],
+  "23.1": [
+   {
+    "key": "peke-sahure",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "23.3": [
+   {
+    "key": "saringpani",
+    "from": [
+     0
+    ]
+   },
+   {
+    "pa": "ਸਤਾਈ ਦਿਨ: ਚੰਦ ਇੱਕ ਮਹੀਨੇ ਵਿੱਚ ਸਤਾਈ ਨਛੱਤਰਾਂ (ਤਾਰਿਆਂ ਦੇ ਟੋਲਿਆਂ) ਵਿੱਚੋਂ ਲੰਘਦਾ ਹੈ। ਹਿੰਦੂ ਧਾਰਮਿਕ ਕਿਤਾਬਾਂ ਵਿੱਚ ਹਰ ਨਛੱਤਰ ਲਈ ਵੱਖਰਾ ਦਾਨ ਦੱਸਿਆ ਹੈ; ਗੁਰੂ ਜੀ ਹਰ ਦਿਨ ਨਾਮ ਇਕੱਠਾ ਕਰਨ ਨੂੰ ਆਖਦੇ ਹਨ।",
+    "en": "The twenty-seven days: in a month the moon passes through twenty-seven groups of stars (nakshatras). Hindu books name a different gift to be given under each; the Guru says to gather the Name on every one of the days.",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "a gift is laid down for each nakshatra",
+      "type": "scripture",
+      "source": "mahabharata 13.64.1-13.64.5 and on",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the twenty-seven are the nakshatra days, and the Guru puts the Name in place of the gifts",
+      "type": "commentary",
+      "source": "Santhya, pothi 1, on Ang 23, on \"ਬੀਸ ਸਪਤਾਹਰੋ\"",
+      "check": "confirmed"
+     },
+     {
+      "fact": "27 days, 27 nakshatras",
+      "type": "commentary",
+      "source": "Darpan, Ang 23",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "pa": "ਤਿੰਨ ਵੇਲੇ: ਸਵੇਰ, ਦੁਪਹਿਰ ਅਤੇ ਸ਼ਾਮ, ਜਦੋਂ ਬ੍ਰਾਹਮਣ ਸੰਧਿਆ (ਪਾਠ-ਪੂਜਾ) ਕਰਦੇ ਹਨ। ਪਰ ਦਰਪਣ ਅਨੁਸਾਰ ਇਹ ਉਮਰ ਦੇ ਤਿੰਨ ਹਿੱਸੇ ਹਨ: ਬਚਪਨ, ਜਵਾਨੀ ਅਤੇ ਬੁਢਾਪਾ।",
+    "en": "The three junctures: morning, noon and evening, when Brahmins say their sandhya prayers. The Darpan reads them instead as the three parts of life: childhood, youth and old age.",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "the three are morning, noon and evening, the times of the Brahmin's sandhya",
+      "type": "commentary",
+      "source": "Santhya, pothi 1, on Ang 23, on \"ਤੀਨ ਖੋੜਾ\"",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the three are childhood, youth and old age",
+      "type": "commentary",
+      "source": "Darpan, Ang 23, on \"ਤੀਨਿ ਖੋੜਾ\"",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "pa": "ਦਸ: ਚਾਰ ਵੇਦ ਅਤੇ ਛੇ ਸ਼ਾਸਤਰ। ਅਠਾਰਾਂ: ਅਠਾਰਾਂ ਪੁਰਾਣ।",
+    "en": "The ten: the four Vedas and the six Shastras. The eighteen: the eighteen Puranas.",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "the ten are four Vedas and six Shastras, the eighteen the Puranas",
+      "type": "commentary",
+      "source": "Darpan, Ang 23, on \"ਦਸ\" and \"ਅਠਾਰਮੈ\"; Santhya, pothi 1, on Ang 23; Faridkot Teeka, Ang 23",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "24.1": [
+   {
+    "pa": "ਤੀਹ ਅਤੇ ਪੰਜ: ਰਮਜ਼ਾਨ ਦੇ ਤੀਹ ਰੋਜ਼ੇ ਅਤੇ ਹਰ ਰੋਜ਼ ਦੀਆਂ ਪੰਜ ਨਮਾਜ਼ਾਂ। ਟੀਕਿਆਂ ਅਨੁਸਾਰ ਇਹ ਸ਼ਬਦ ਇੱਕ ਕਾਜ਼ੀ ਜਾਂ ਮੁੱਲਾਂ ਨੂੰ ਆਖਿਆ ਗਿਆ ਹੈ।",
+    "en": "The thirty and the five: the thirty fasts of Ramadan and the five prayers (namaz) of each day. By the commentaries this shabad is spoken to a Qazi or a Mullah.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "thirty fasts (roza), those of Ramadan, and the namaz said five times a day",
+      "type": "commentary",
+      "source": "Darpan, Ang 24; Santhya, pothi 1, on Ang 24, on \"ਤੀਹ\" and \"ਪੰਜ\"; Faridkot Teeka, Ang 24",
+      "check": "confirmed"
+     },
+     {
+      "fact": "addressed to a Qazi (Darpan, Faridkot Teeka) or, it seems, a Mullah (Santhya)",
+      "type": "commentary",
+      "source": "Darpan, Ang 24; Faridkot Teeka, Ang 24; Santhya, pothi 1, on Ang 24, commentary on the shabad",
+      "check": "corrected",
+      "was": "gave only a Qazi as the reading of the commentaries"
+     }
+    ]
+   }
+  ],
+  "24.2": [
+   {
+    "pa": "'ਮਉਲਾ' ਅਰਬੀ ਵਿੱਚ ਮਾਲਕ ਨੂੰ ਕਹਿੰਦੇ ਹਨ, ਅਤੇ 'ਮਉਲਣਾ' ਪੰਜਾਬੀ ਵਿੱਚ ਖਿੜਨ ਨੂੰ। ਗੁਰੂ ਜੀ ਦੋਹਾਂ ਨੂੰ ਜੋੜਦੇ ਹਨ: ਅਸਲੀ ਮਉਲਾ ਉਹ ਹੈ ਜਿਸ ਨੇ ਦੁਨੀਆ ਨੂੰ ਮਉਲਿਆ (ਖਿੜਾਇਆ) ਹੈ।",
+    "en": "A play on words: maula is Arabic for master, and maulna is Punjabi for to bloom. The true Maula is he who has made the world maul, blossom.",
+    "facts": [
+     {
+      "fact": "maula is Arabic for master, also used for God; maulna is the Punjabi verb for sprouting; the Guru joins them",
+      "type": "language",
+      "source": "Santhya, pothi 1, on Ang 24, on \"ਮਉਲਾ\" and \"ਮਉਲਿਆ\"",
+      "check": "confirmed"
+     },
+     {
+      "fact": "maulia: made to bloom",
+      "type": "language",
+      "source": "Darpan, Ang 24",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "pa": "ਪਾਈ: ਪਾਣੀ ਦੀ ਘੜੀ ਦਾ ਕਟੋਰਾ, ਜਿਸ ਦੇ ਹੇਠਾਂ ਛੇਕ ਹੁੰਦਾ ਸੀ। ਜਦੋਂ ਇਹ ਭਰ ਕੇ ਡੁੱਬ ਜਾਂਦਾ, ਲੋਕ ਜਾਣ ਲੈਂਦੇ ਕਿ ਸਮਾਂ ਪੂਰਾ ਹੋ ਗਿਆ। ਇੱਥੇ ਮਤਲਬ ਉਮਰ ਪੂਰੀ ਹੋ ਜਾਣਾ ਹੈ।",
+    "en": "The measure (paaee): the bowl of a water-clock, with a hole in the bottom. When it had filled and sunk, people knew the time was up. Here it is the end of a life.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "paaee is a water-clock bowl with a hole below, which fills, sinks and so marks the time; here the breaths of life",
+      "type": "commentary",
+      "source": "Darpan, Ang 24, on \"ਪਾਈ\"; Santhya, pothi 1, on Ang 24, on \"ਪਾਈ\"",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "24.3": [
+   {
+    "pa": "ਧਾਣਕ: ਸੰਥਿਆ ਅਨੁਸਾਰ ਤੀਰ-ਕਮਾਨ ਨਾਲ ਸ਼ਿਕਾਰ ਕਰ ਕੇ ਗੁਜ਼ਾਰਾ ਕਰਨ ਵਾਲੇ ਲੋਕ; ਦਰਪਣ ਅਨੁਸਾਰ ਸਾਂਹਸੀ, ਥਾਂ ਥਾਂ ਘੁੰਮਣ ਵਾਲਾ ਇੱਕ ਕਬੀਲਾ। ਗੁਰੂ ਜੀ ਇੱਥੇ ਗ਼ਲਤੀਆਂ ਕਰਨ ਵਾਲੇ ਹਰ ਬੰਦੇ ਵੱਲੋਂ ਬੋਲਦੇ ਹਨ। ਦਰਪਣ ਅਨੁਸਾਰ ਕੁੱਤਾ ਲੋਭ ਹੈ, ਅਤੇ ਦੋ ਕੁੱਤੀਆਂ ਆਸਾ ਅਤੇ ਤ੍ਰਿਸ਼ਨਾ।",
+    "en": "Dhaanak: by the Santhya, people who lived by hunting with bow and arrow; by the Darpan, the Sansis, a wandering tribe. The Guru speaks here for every person who does wrong. By the Darpan the dog is greed, and the two she-dogs are hope and craving.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "dhaanak: people who live by hunting with bow and arrow",
+      "type": "language",
+      "source": "Santhya, pothi 1, on Ang 24, on \"ਧਾਣਕ\"",
+      "check": "confirmed"
+     },
+     {
+      "fact": "dhaanak is a Sansi",
+      "type": "commentary",
+      "source": "Darpan, Ang 24, on \"ਧਾਣਕ\"",
+      "check": "corrected",
+      "was": "gave only the hunter, without the Darpan's reading"
+     },
+     {
+      "fact": "the Sansis were a wandering tribe of north-west India, who lived partly by hunting",
+      "type": "history",
+      "source": "https://en.wikipedia.org/wiki/Sansi_people; https://www.thesikhencyclopedia.com/sanhsis",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the dog is greed, the she-dogs hope and craving",
+      "type": "commentary",
+      "source": "Darpan, Ang 24 (the Santhya: hunger and thirst, noting hope and craving as another reading)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the shabad draws the life of an erring being",
+      "type": "commentary",
+      "source": "Santhya, pothi 1, on Ang 24, commentary on the shabad",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "25.3": [
+   {
+    "key": "puranas",
+    "from": [
+     1
+    ]
+   }
+  ],
+  "27.1": [
+   {
+    "key": "eighty-four-lakh",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "paras",
+    "from": [
+     1
+    ]
+   },
+   {
+    "pa": "ਇੱਥੇ ਪਾਰਸ ਗੁਰੂ ਹੈ, ਜੋ ਆਪਣੇ ਨਾਲ ਜੁੜਨ ਵਾਲੇ ਨੂੰ ਸਿਰਫ਼ ਸੋਨਾ ਨਹੀਂ, ਆਪਣੇ ਵਰਗਾ ਪਾਰਸ ਬਣਾ ਦਿੰਦਾ ਹੈ।",
+    "en": "Here the paras is the Guru, who makes the one who meets him not merely gold but a paras like himself.",
+    "facts": [
+     {
+      "fact": "meeting the Guru-paras, one becomes a paras oneself",
+      "type": "commentary",
+      "source": "Darpan, Ang 27",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the stone turns metals to gold by its touch",
+      "type": "tradition",
+      "source": "Darpan, Ang 27, on \"ਪਾਰਸੁ\"",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "27.2": [
+   {
+    "key": "kasumbha",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "28.2": [
+   {
+    "key": "eighty-four-lakh"
+   }
+  ]
+ },
+ "dropped": {
+  "8.1": [
+   {
+    "from": 1,
+    "why": "the meaning says \"the mortal world\" and \"places of pilgrimage\"; the jewels are read simply as jewels by the Darpan, and the fourteen of the ocean are only one reading; the tiraths are a term whose tapped word meaning is enough (PLAYBOOK §4)",
+    "en": "Mach is the mortal world, between heaven and the netherworld. The jewels: by tradition, the fourteen jewels that came out of the ocean when it was churned. The sixty-eight places of pilgrimage are the tiraths held most holy in India.",
+    "pa": "ਮਛੁ ਮਾਤ ਲੋਕ ਹੈ, ਸੁਰਗ ਅਤੇ ਪਾਤਾਲ ਦੇ ਵਿਚਕਾਰ। ਰਤਨ: ਪਰੰਪਰਾ ਅਨੁਸਾਰ ਉਹ ਚੌਦਾਂ ਰਤਨ ਜੋ ਸਮੁੰਦਰ ਰਿੜਕਣ ਤੇ ਨਿਕਲੇ। ਅਠਾਹਠ ਤੀਰਥ ਭਾਰਤ ਦੇ ਸਭ ਤੋਂ ਪਵਿੱਤਰ ਮੰਨੇ ਜਾਂਦੇ ਤੀਰਥ ਹਨ।"
+   }
+  ],
+  "9.1": [
+   {
+    "from": 0,
+    "why": "the meaning says \"the Siddhas, the accomplished ones\" and \"siddhi (accomplishment)\"",
+    "en": "The Siddhas are yogis held to have reached perfection; siddhi is attainment, the miraculous powers among it.",
+    "pa": "ਸਿੱਧ ਉਹ ਜੋਗੀ ਹਨ ਜਿਨ੍ਹਾਂ ਨੂੰ ਪੁੱਗੇ ਹੋਏ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ; ਸਿੱਧੀ ਪ੍ਰਾਪਤੀ ਹੈ, ਜਿਸ ਵਿੱਚ ਕਰਾਮਾਤੀ ਸ਼ਕਤੀਆਂ ਵੀ ਗਿਣੀਆਂ ਜਾਂਦੀਆਂ ਹਨ।"
+   }
+  ],
+  "10.1": [
+   {
+    "from": 0,
+    "why": "the meaning says \"my provision for the road\"; the name of the evening bani is not needed for the line",
+    "en": "Rahraas: the provisions for a journey; for the journey of life, the Lord's praise. The evening bani, Rehras, takes its name from it.",
+    "pa": "ਰਹਰਾਸਿ: ਰਾਹ ਦੀ ਰਾਸ, ਸਫ਼ਰ ਲਈ ਨਾਲ ਲਿਆ ਖ਼ਰਚ; ਜੀਵਨ ਦੇ ਸਫ਼ਰ ਲਈ ਪ੍ਰਭੂ ਦੀ ਕੀਰਤੀ। ਸ਼ਾਮ ਦੀ ਬਾਣੀ ਦਾ ਨਾਂ ਰਹਿਰਾਸ ਇਸੇ ਸ਼ਬਦ ਤੋਂ ਹੈ।"
+   }
+  ],
+  "10.2": [
+   {
+    "from": 0,
+    "why": "the meaning says \"my dear Lord (Madho)\", and the tapped word gives the sense of the name",
+    "en": "Madho (maa, Maya or Lakshmi, and dhav, husband): a name of God.",
+    "pa": "ਮਾਧਉ (ਮਾ, ਮਾਇਆ ਜਾਂ ਲਕਸ਼ਮੀ, ਅਤੇ ਧਵ, ਪਤੀ): ਪ੍ਰਭੂ ਦਾ ਨਾਂ।"
+   },
+   {
+    "from": 2,
+    "why": "terms whose tapped word meaning is enough: treasures, siddhis (miraculous powers) (PLAYBOOK §4)",
+    "en": "The treasures: by tradition, the nine treasures (nidhis). The eighteen siddhis: the miraculous powers of yoga, eight of them (anima, laghima and the rest) the best known.",
+    "pa": "ਖ਼ਜ਼ਾਨੇ: ਪਰੰਪਰਾ ਅਨੁਸਾਰ ਨੌ ਨਿਧੀਆਂ। ਅਠਾਰਾਂ ਸਿੱਧੀਆਂ: ਜੋਗ ਦੀਆਂ ਕਰਾਮਾਤੀ ਸ਼ਕਤੀਆਂ, ਜਿਨ੍ਹਾਂ ਵਿੱਚੋਂ ਅੱਠ (ਅਣਿਮਾ, ਲਘਿਮਾ ਆਦਿ) ਪ੍ਰਸਿੱਧ ਹਨ।"
+   }
+  ],
+  "10.3": [
+   {
+    "from": 0,
+    "why": "a heading taken from the first words; no line needs it",
+    "en": "So Purakh, taken from the opening words of this shabad, is the heading of four shabads, which are read in Rehras, the evening bani.",
+    "pa": "ਸੋ ਪੁਰਖੁ ਇਸ ਸ਼ਬਦ ਦੇ ਪਹਿਲੇ ਸ਼ਬਦਾਂ ਤੋਂ ਲਿਆ ਸਿਰਲੇਖ ਹੈ; ਇਸ ਹੇਠ ਚਾਰ ਸ਼ਬਦ ਹਨ, ਜੋ ਸ਼ਾਮ ਦੀ ਬਾਣੀ ਰਹਿਰਾਸ ਵਿੱਚ ਪੜ੍ਹੇ ਜਾਂਦੇ ਹਨ।"
+   },
+   {
+    "from": 1,
+    "why": "the meaning says \"Niranjan, free of the stain of Maya\"",
+    "en": "Niranjan: nir (without) and anjan (collyrium, black stain); the One on whom the stain of Maya does not fall.",
+    "pa": "ਨਿਰੰਜਨੁ: ਨਿਰ (ਬਿਨਾਂ) ਅਤੇ ਅੰਜਨ (ਸੁਰਮਾ, ਕਾਲਖ); ਜਿਸ ਉੱਤੇ ਮਾਇਆ ਦੀ ਕਾਲਖ ਨਹੀਂ ਲੱਗਦੀ।"
+   },
+   {
+    "from": 2,
+    "why": "ji is everyday speech, and the tapped word gives it",
+    "en": "Ji, in nearly every line of this shabad, is a word of reverence for God.",
+    "pa": "ਜੀ ਇਸ ਸ਼ਬਦ ਦੀ ਲਗਭਗ ਹਰ ਤੁਕ ਵਿੱਚ ਪ੍ਰਭੂ ਲਈ ਆਦਰ ਦਾ ਬੋਲ ਹੈ।"
+   },
+   {
+    "from": 3,
+    "why": "a grammar point that the meaning already carries: \"your servant Nanak is a sacrifice\", \"O servant Nanak\"",
+    "en": "ਜਨੁ ਨਾਨਕੁ (with the aunkar) is the subject: servant Nanak himself is the sacrifice; ਜਨ ਨਾਨਕ (without it) is an address, O servant Nanak, or, with a postposition understood, of servant Nanak.",
+    "pa": "ਜਨੁ ਨਾਨਕੁ (ਔਂਕੜ ਨਾਲ) ਕਰਤਾ ਹੈ: ਦਾਸ ਨਾਨਕ ਆਪ ਕੁਰਬਾਨ ਜਾਂਦਾ ਹੈ; ਜਨ ਨਾਨਕ (ਔਂਕੜ ਤੋਂ ਬਿਨਾਂ) ਸੰਬੋਧਨ ਹੈ, ਹੇ ਦਾਸ ਨਾਨਕ!, ਜਾਂ ਲੁਕਵੇਂ ਸੰਬੰਧਕ ਨਾਲ, ਦਾਸ ਨਾਨਕ ਦਾ।"
+   }
+  ],
+  "11.1": [
+   {
+    "from": 0,
+    "why": "the meaning says \"the abode of truth\"",
+    "en": "Sachiar: sach and alaya (abode), the abode of truth, God who ever abides.",
+    "pa": "ਸਚਿਆਰੁ: ਸਚ ਅਤੇ ਆਲਯ (ਘਰ), ਸੱਚ ਦਾ ਘਰ, ਸਦਾ-ਥਿਰ ਪ੍ਰਭੂ।"
+   },
+   {
+    "from": 1,
+    "why": "the meaning says \"all have meditated on you\"",
+    "en": "ਸਭ ਤੇਰੀ ਤੂੰ ਸਭਨੀ ਧਿਆਇਆ: here ਤੂੰ means you as the object (ਤੈਨੂੰ), and ਸਭਨੀ means by all.",
+    "pa": "ਸਭ ਤੇਰੀ ਤੂੰ ਸਭਨੀ ਧਿਆਇਆ: ਇੱਥੇ ਤੂੰ ਦਾ ਅਰਥ ਤੈਨੂੰ ਹੈ, ਅਤੇ ਸਭਨੀ ਦਾ ਅਰਥ ਸਭਨਾਂ ਨੇ।"
+   },
+   {
+    "from": 2,
+    "why": "the meaning says \"the will that parts\" and \"the will that unites\"",
+    "en": "Vijog and sanjog: the powers of God's will that part beings and bring them together.",
+    "pa": "ਵਿਜੋਗ ਅਤੇ ਸੰਜੋਗ: ਪ੍ਰਭੂ ਦੀ ਰਜ਼ਾ ਦੀਆਂ ਉਹ ਸ਼ਕਤੀਆਂ ਜੋ ਜੀਵਾਂ ਨੂੰ ਵਿਛੋੜਦੀਆਂ ਅਤੇ ਮੇਲਦੀਆਂ ਹਨ।"
+   }
+  ],
+  "12.1": [
+   {
+    "from": 1,
+    "why": "the meaning says \"has come to be\" and \"have drowned\"",
+    "en": "Bhaile and dubiale are past forms of an eastern dialect: has come to be, have drowned.",
+    "pa": "ਭਈਲੇ ਅਤੇ ਡੂਬੀਅਲੇ ਪੂਰਬੀ ਬੋਲੀ ਦੇ ਭੂਤਕਾਲ ਰੂਪ ਹਨ: ਹੋਇਆ ਹੈ, ਡੁੱਬ ਗਏ।"
+   }
+  ],
+  "12.2": [
+   {
+    "from": 0,
+    "why": "the meaning shows the turn to prayer with \"(O Lord,)\"",
+    "en": "The first six lines counsel the soul; in the last four Nanak prays humbly to God on behalf of all beings.",
+    "pa": "ਪਹਿਲੀਆਂ ਛੇ ਤੁਕਾਂ ਜੀਵ ਨੂੰ ਉਪਦੇਸ਼ ਹਨ; ਆਖ਼ਰੀ ਚਾਰ ਤੁਕਾਂ ਵਿੱਚ ਨਾਨਕ ਜੀਵਾਂ ਵੱਲੋਂ ਪ੍ਰਭੂ ਅੱਗੇ ਨਿਮਰ ਬੇਨਤੀ ਕਰਦਾ ਹੈ।"
+   }
+  ],
+  "13.2": [
+   {
+    "from": 0,
+    "why": "a grammar point that the meaning already carries: \"this is a great merit\"",
+    "en": "The ਹੇ that ends every line is not an address (O) but an old form of ਹੈ, is: ਖੰਡਾ ਹੇ, has been broken; ਪੁਨੁ ਵਡਾ ਹੇ, is a great merit.",
+    "pa": "ਹਰ ਤੁਕ ਦੇ ਅੰਤ ਦਾ ਹੇ ਸੰਬੋਧਨ ਨਹੀਂ, ਹੈ ਦਾ ਪੁਰਾਣਾ ਰੂਪ ਹੈ: ਖੰਡਾ ਹੇ, ਤੋੜਿਆ ਗਿਆ ਹੈ; ਪੁਨੁ ਵਡਾ ਹੇ, ਵੱਡਾ ਪੁੰਨ ਹੈ।"
+   }
+  ],
+  "21.1": [
+   {
+    "from": 0,
+    "why": "only how the word is read aloud; the meaning does not need it",
+    "en": "In ਲੋੁਭਾਨੁ the letter ਲ carries two vowel signs (ੋ and ੁ); it is read lubhaan, to keep the metre of the line.",
+    "pa": "ਲੋੁਭਾਨੁ ਦੇ ਲ ਨਾਲ ਦੋ ਲਗਾਂ (ੋ ਅਤੇ ੁ) ਹਨ; ਇੱਥੇ ਤੁਕ ਦੀ ਚਾਲ ਲਈ ਇਸ ਨੂੰ ਲੁਭਾਨੁ ਪੜ੍ਹਿਆ ਜਾਂਦਾ ਹੈ।"
+   }
+  ],
+  "23.2": [
+   {
+    "from": 0,
+    "why": "the meaning has lotus and water-lily, and the tapped word says the water-lily blooms by moonlight",
+    "en": "The kaul (lotus) opens to the sun; the kavia (water-lily) opens to the moon.",
+    "pa": "ਕਉਲੁ ਸੂਰਜ ਦੀ ਰੌਸ਼ਨੀ ਵਿੱਚ ਖਿੜਨ ਵਾਲਾ ਕੌਲ ਫੁੱਲ ਹੈ; ਕਵੀਆ (ਕੰਮੀ) ਚੰਨ ਦੀ ਚਾਨਣੀ ਵਿੱਚ ਖਿੜਨ ਵਾਲਾ ਫੁੱਲ ਹੈ।"
+   }
+  ],
+  "25.3": [
+   {
+    "from": 0,
+    "why": "the meaning says \"(Maya) cannot be outwitted\"",
+    "en": "The first line names no subject; the commentaries read it of Maya, whom no one can deceive, though she deceives others.",
+    "pa": "ਪਹਿਲੀ ਤੁਕ ਕਰਤਾ ਦਾ ਨਾਂ ਨਹੀਂ ਲੈਂਦੀ; ਟੀਕਾਕਾਰ ਇਸ ਨੂੰ ਮਾਇਆ ਬਾਰੇ ਪੜ੍ਹਦੇ ਹਨ, ਜੋ ਆਪ ਕਿਸੇ ਤੋਂ ਛਲੀ ਨਹੀਂ ਜਾਂਦੀ ਪਰ ਹੋਰਨਾਂ ਨੂੰ ਛਲ ਲੈਂਦੀ ਹੈ।"
+   }
+  ],
+  "18.2": [
+   {
+    "from": 0,
+    "why": "a plain name of God, or a term: the tapped word explains it",
+    "en": "Kamdhenu (dhenu, cow): the cow of heaven in the Puranas, held to grant whatever is asked of her. Murari (the foe of the demon Mur): a name of God.",
+    "pa": "ਕਾਮਧੇਨ (ਧੇਣੁ, ਗਾਂ): ਪੁਰਾਣਾਂ ਦੀ ਸੁਰਗ ਦੀ ਗਊ, ਜੋ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਹਰ ਮੰਗੀ ਵਸਤ ਦਿੰਦੀ ਹੈ। ਮੁਰਾਰੀ (ਮੁਰ ਦੈਂਤ ਦਾ ਵੈਰੀ): ਪ੍ਰਭੂ ਦਾ ਨਾਂ।"
+   }
+  ]
+ },
+ "meaning_fixes": [
+  {
+   "id": "24.3",
+   "lang": "en",
+   "line": 15,
+   "now": "very clever (I count myself), and heavy is my load (of sin).",
+   "new": "Very clever (I count myself), and heavy is my load (of sin).",
+   "why": "the line before ends with a full stop, so this one begins with a capital",
+   "check": "confirmed"
+  }
+ ],
+ "new_shared": {},
+ "checked": true,
+ "applied": true
+}

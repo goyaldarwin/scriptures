@@ -1,0 +1,341 @@
+{
+ "notes": {
+  "1007.2": [
+   {
+    "key": "womb-fire"
+   }
+  ],
+  "1007.4": [
+   {
+    "key": "anjuli",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "womb-fire"
+   }
+  ],
+  "1008.2": [
+   {
+    "key": "ajamal"
+   },
+   {
+    "key": "ganika",
+    "from": [
+     0
+    ]
+   },
+   {
+    "pa": "ਪੰਚਾਲੀ: ਦ੍ਰੋਪਤੀ ਦਾ ਦੂਜਾ ਨਾਂ, ਕਿਉਂਕਿ ਉਹ ਪੰਚਾਲ ਦੇਸ ਦੇ ਰਾਜੇ ਦੀ ਧੀ ਸੀ।",
+    "en": "Panchali: another name of Dropadi, because she was the daughter of the king of Panchal.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Panchali is Draupadi, the daughter of the king of the land of Panchal",
+      "type": "commentary",
+      "source": "Darpan, Ang 1008 (word note on ਪੰਚਾਲੀ); Faridkot Teeka, Ang 1008, on the same line (faridkot.txt lines 120363-120365)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "key": "dropadi",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1009.1": [
+   {
+    "pa": "ਦਰਪਣ ਅਤੇ ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਇੱਥੇ ਸੱਪ ਮਨ ਹੈ: ਧਾਰਮਿਕ ਭੇਖ ਪਾਉਣਾ ਉਸ ਨੂੰ ਪਟਾਰੀ ਵਿੱਚ ਬੰਦ ਕਰਨ ਵਰਗਾ ਹੈ, ਉਸ ਦਾ ਜ਼ਹਿਰ ਅੰਦਰ ਹੀ ਰਹਿੰਦਾ ਹੈ। ਜ਼ਹਿਰ ਲਾਹੁਣ ਵਾਲਾ ਮੰਤਰ (ਗਾਰੜ) ਗੁਰੂ ਦਾ ਉਪਦੇਸ਼ ਹੈ।",
+    "en": "The snake here is the mind, by the Darpan and the Faridkot Teeka: to put on religious garb is like shutting it in a basket, for its poison stays inside. The charm (gaarar) that takes the poison away is the Guru's teaching.",
+    "facts": [
+     {
+      "fact": "the snake is the mind, and religious garb, like the basket, leaves its poison within",
+      "type": "commentary",
+      "source": "Darpan, Ang 1009 (the meaning of stanza 4); Faridkot Teeka, Ang 1009, on ਸਪੁ ਪਿੜਾਈ (faridkot.txt lines 120525-120531)",
+      "check": "corrected",
+      "was": "the reading was given to the Darpan alone; the Faridkot Teeka has it too"
+     },
+     {
+      "fact": "gaarar is a charm that takes away snake poison; here it is the Guru's teaching",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 1009, on ਗੁਰਮੁਖਿ ਗਾਰੜੁ (faridkot.txt lines 120535-120537); Darpan, Ang 1009 (word note on ਗਾਰੜੁ; the meaning of stanza 4); apte, गारुड",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1012.1": [
+   {
+    "pa": "ਪਾਟੀ ਹੋਈ ਚਿੱਠੀ: ਭਾਵ ਮੌਤ ਦਾ ਸੱਦਾ। ਮੌਤ ਦੀ ਖ਼ਬਰ ਵਾਲੀ ਚਿੱਠੀ ਦਾ ਇੱਕ ਪਾਸਾ ਥੋੜ੍ਹਾ ਜਿਹਾ ਪਾੜ ਦਿੱਤਾ ਜਾਂਦਾ ਸੀ।",
+    "en": "The torn letter: that is, the summons of death. A letter with news of a death was torn a little at one edge.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "a letter sent with news of a death is torn a little on one side",
+      "type": "commentary",
+      "source": "Darpan, Ang 1012 (word note on ਫਾਟੇ ਚੀਰੈ); so too its word note on ਚੀਰੀ in 417.2",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "key": "paras"
+   }
+  ],
+  "1012.2": [
+   {
+    "key": "dhooni"
+   },
+   {
+    "key": "four-sources"
+   }
+  ],
+  "1013.1": [
+   {
+    "key": "womb-prayer"
+   },
+   {
+    "key": "four-padarath",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "dharam-raj"
+   }
+  ],
+  "1014.1": [
+   {
+    "key": "kafi"
+   }
+  ],
+  "1015.2": [
+   {
+    "key": "chaupar"
+   },
+   {
+    "pa": "ਇੱਕੋ ਨਰਦ: ਦਰਪਣ ਅਨੁਸਾਰ ਮਾਇਆ ਦੀ ਤ੍ਰਿਸ਼ਨਾ, ਜਿਸ ਨਾਲ ਇਹ ਸਾਰੇ ਖੇਡਦੇ ਹਨ। ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਨਰਦਾਂ ਸਾਰੇ ਸਰੀਰ ਹਨ, ਅਤੇ ਉਹਨਾਂ ਸਾਰਿਆਂ ਵਿੱਚ ਇੱਕੋ ਪ੍ਰਭੂ ਵੱਸਦਾ ਹੈ।",
+    "en": "The one piece: by the Darpan, the craving for Maya, with which they all play. By the Faridkot Teeka, the pieces are the bodies, and the one God dwells in them all.",
+    "facts": [
+     {
+      "fact": "the one piece is the craving for Maya",
+      "type": "commentary",
+      "source": "Darpan, Ang 1015 (word note on ਏਕਾ ਸਾਰੀ; the meaning of stanza 4)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the pieces are the bodies, and One alone pervades them",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 1015, on ਹੁਕਮੀ ਬਾਧੇ ਪਾਸੈ ਖੇਲਹਿ",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1016.1": [
+   {
+    "key": "four-ages"
+   }
+  ],
+  "1017.1": [
+   {
+    "key": "eighty-four-lakh"
+   }
+  ],
+  "1017.3": [
+   {
+    "pa": "ਇੱਥੇ ਸੰਤਾਂ ਦਾ ਸੁਭਾਅ ਮਿਸਾਲਾਂ ਨਾਲ ਦੱਸਿਆ ਹੈ: ਰੁੱਖ, ਬੇੜੀ, ਧਰਤੀ, ਅਸਮਾਨ, ਸੂਰਜ, ਹਵਾ ਅਤੇ ਅੱਗ ਵਾਂਗ ਉਹ ਮਿੱਤਰ ਅਤੇ ਵੈਰੀ ਦੋਹਾਂ ਦਾ ਇੱਕੋ ਜਿਹਾ ਭਲਾ ਕਰਦੇ ਹਨ।",
+    "en": "The way of the Sants is shown here by examples: like the tree, the boat, the earth, the sky, the sun, the wind and the fire, they do good to friend and foe alike.",
+    "facts": [
+     {
+      "fact": "the hymn describes the Sants' forbearance and even regard for all by examples",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 1017-1018 (introduction to the shabad and stanzas 1 to 7, faridkot.txt lines 121403-121465)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the examples are the tree, the boat, the earth, the sky, the sun, the wind and the fire",
+      "type": "commentary",
+      "source": "Faridkot Teeka, the same lines; Darpan, Ang 1017-1018 (the meanings of stanzas 1 to 7)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "1019.1": [
+   {
+    "key": "feet-water"
+   }
+  ],
+  "1019.2": [
+   {
+    "key": "anjuli"
+   }
+  ],
+  "1019.3": [
+   {
+    "key": "azrail"
+   }
+  ],
+  "1020.1": [
+   {
+    "key": "solhe",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "four-sources"
+   }
+  ],
+  "1021.1": [
+   {
+    "key": "five-vices"
+   },
+   {
+    "key": "kateb"
+   },
+   {
+    "pa": "ਇਹ ਹਿੰਦੂਆਂ ਦੇ ਤੀਰਥ ਹਨ: ਬਿੰਦ੍ਰਾਬਨ ਅਤੇ ਦੁਆਰਕਾ ਕ੍ਰਿਸ਼ਨ ਜੀ ਦੇ ਹਨ, ਅਤੇ ਹਿਮਾਲਿਆ ਵਿੱਚ ਕੇਦਾਰ ਸ਼ਿਵ ਦਾ। ਕਾਸੀ ਬਨਾਰਸ ਹੈ, ਅਤੇ ਕਾਂਚੀ ਦੱਖਣ ਭਾਰਤ ਵਿੱਚ ਹੈ। ਗੰਗਾ ਸਾਗਰ ਉਹ ਥਾਂ ਹੈ ਜਿੱਥੇ ਗੰਗਾ ਸਮੁੰਦਰ ਵਿੱਚ ਪੈਂਦੀ ਹੈ।",
+    "en": "These are Hindu places of pilgrimage: Brindaban and Dwarka are Krishna's, and Kedar in the Himalaya is Shiva's. Kashi is Banaras, and Kanchi is in South India. Ganga Sagar is where the Ganga flows into the sea.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Kel is Brindaban, the place of Krishna's play; Ganga Sagar is where the Ganga falls into the sea; Kanti is Kanchi (Kanjivaram), one of the seven holy cities",
+      "type": "commentary",
+      "source": "Darpan, Ang 1022 (word notes on ਕੇਲ, ਕਾਂਤੀ, ਗੰਗਾ ਸਾਗਰੁ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Kedar is a place of Shiva in the Himalaya",
+      "type": "scripture",
+      "source": "shiva-purana 3.42.3, 4.19.7; Darpan, Ang 654 (ਕੇਦਾਰਾ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Kanchi is in the south: Balarama comes to it with the Kaveri and Srirangam",
+      "type": "scripture",
+      "source": "bhagavata-purana 10.79.14; monier-williams, काञ्ची (near Madras)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Dwarka is Krishna's city",
+      "type": "language",
+      "source": "monier-williams, द्वारका",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Kashi is Banaras",
+      "type": "language",
+      "source": "monier-williams, काशी",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "key": "beni",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1022.1": [
+   {
+    "key": "five-vices"
+   },
+   {
+    "key": "goil",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "three-gunas"
+   }
+  ],
+  "1023.1": [
+   {
+    "key": "four-ages",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "dharma-feet",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1024.1": [
+   {
+    "key": "robe-of-honour"
+   },
+   {
+    "key": "unstruck-sound"
+   },
+   {
+    "key": "dhooni"
+   }
+  ],
+  "1025.1": [
+   {
+    "pa": "ਅੱਗ ਦੀ ਨਦੀ: ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਇਹ ਵੈਤਰਨੀ ਹੈ, ਉਹ ਨਦੀ ਜੋ ਪੁਰਾਣਾਂ ਵਿੱਚ ਨਰਕ ਦੇ ਦੁਆਲੇ ਵਗਦੀ ਹੈ ਅਤੇ ਜਿਸ ਵਿੱਚ ਪਾਪੀ ਮਰਨ ਤੋਂ ਬਾਅਦ ਡਿੱਗਦੇ ਹਨ। ਦਰਪਣ ਅਨੁਸਾਰ ਇਹ ਨਿੰਦਾ, ਈਰਖਾ, ਕਾਮ ਅਤੇ ਕ੍ਰੋਧ ਦੀ ਅੱਗ ਹੈ; ਜੋ ਬੰਦਾ ਇਹਨਾਂ ਵਿੱਚ ਫਸਿਆ ਹੈ, ਉਹ ਇਸੇ ਜ਼ਿੰਦਗੀ ਵਿੱਚ ਇਸ ਅੱਗ ਵਿੱਚ ਸੜਦਾ ਹੈ।",
+    "en": "The river of fire: by the Faridkot Teeka it is the Vaitarani, the river that in the Puranas flows round hell and into which sinners fall after death. By the Darpan it is the fire of slander, envy, lust and anger, in which a person caught up in them burns in this very life.",
+    "facts": [
+     {
+      "fact": "the river ahead is the Vaitarani, on Jam's road",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 1026, on ਆਗੈ ਬਿਮਲ ਨਦੀ (faridkot.txt lines 122402-122414)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the Vaitarani is the moat of hell, into which wrongdoers fall after death",
+      "type": "scripture",
+      "source": "bhagavata-purana 5.26.22",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the river of fire is a life spent in slander, envy, lust and anger",
+      "type": "commentary",
+      "source": "Darpan, Ang 1026 (the meaning of stanza 9)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ]
+ },
+ "dropped": {},
+ "meaning_fixes": [
+  {
+   "id": "1020.1",
+   "lang": "en",
+   "line": 48,
+   "now": "whatever is seen merges in you.",
+   "new": "Whatever is seen merges in you.",
+   "why": "a new sentence: the line before ends with a full stop",
+   "check": "confirmed"
+  },
+  {
+   "id": "1021.1",
+   "lang": "en",
+   "line": 15,
+   "now": "(he himself is) the one of fearsome form, with wild and dreadful matted hair; (yet) he has no form or outline at all.",
+   "new": "(He himself is) the one of fearsome form, with wild and dreadful matted hair; (yet) he has no form or outline at all.",
+   "why": "a new sentence: the line before ends with a full stop",
+   "check": "confirmed"
+  }
+ ],
+ "new_shared": {},
+ "checked": true,
+ "applied": true
+}

@@ -1,0 +1,553 @@
+{
+ "notes": {
+  "153.2": [
+   {
+    "key": "inverted-lotus"
+   },
+   {
+    "key": "tenth-gate"
+   }
+  ],
+  "154.3": [
+   {
+    "pa": "ਤਿੰਨ ਅਵਸਥਾਵਾਂ: ਵੇਦਾਂਤ (ਹਿੰਦੂ ਫ਼ਲਸਫ਼ੇ) ਵਿੱਚ ਜਾਗਣਾ, ਸੁਪਨਾ ਅਤੇ ਗੂੜ੍ਹੀ ਨੀਂਦ। ਚੌਥੀ ਅਵਸਥਾ (ਤੁਰੀਆ) ਇਹਨਾਂ ਤਿੰਨਾਂ ਤੋਂ ਉੱਪਰ ਹੈ, ਜਿੱਥੇ ਜਿੰਦ ਪ੍ਰਭੂ ਨਾਲ ਇੱਕ ਹੋ ਜਾਂਦੀ ਹੈ।",
+    "en": "The three states: in the Vedanta (Hindu philosophy), waking, dreaming and deep sleep. The fourth state (turiya) is above these three: there the soul is one with God.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the three states are waking, dream and deep sleep, and Brahman is the fourth beyond them",
+      "type": "scripture",
+      "source": "bhagavata-purana 11.28.20, 11.3.35",
+      "check": "confirmed"
+     },
+     {
+      "fact": "turiya: the state in which the soul and God become one",
+      "type": "commentary",
+      "source": "Darpan, Ang 154; Santhya, Ang 154 (pothi 3)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "turiya, the fourth state, in which the soul is one with Brahman, is a term of the Vedanta",
+      "type": "language",
+      "source": "Apte and Monier-Williams, turīya",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "key": "four-padarath"
+   }
+  ],
+  "154.4": [
+   {
+    "pa": "ਸੋਨੇ ਦੀ ਲੰਕਾ: ਰਾਮਾਇਣ ਵਿੱਚ ਰਾਜੇ ਰਾਵਣ ਦੀ ਨਗਰੀ, ਜਿਸ ਦੇ ਦਰਵਾਜ਼ੇ ਤੇ ਕੋਟ ਸੋਨੇ ਦੇ ਸਨ। ਰਾਵਣ ਮਾਰਿਆ ਗਿਆ ਅਤੇ ਸੋਨਾ ਉਸ ਦੇ ਨਾਲ ਨਾ ਗਿਆ।",
+    "en": "Lanka of gold: in the Ramayana the city of King Ravan, with gates and walls of gold. Ravan was killed, and the gold did not go with him.",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "Lanka, Ravan's city, had golden gates and walls",
+      "type": "scripture",
+      "source": "valmiki-ramayana sundara.3.12, uttara.3.29",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Ravan was killed by Ram",
+      "type": "scripture",
+      "source": "valmiki-ramayana yuddha.108",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the line means the golden city did not go with Ravan",
+      "type": "commentary",
+      "source": "Santhya, Ang 155 (pothi 3)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "155.2": [
+   {
+    "pa": "ਰਾਵਲ: ਜੋਗੀਆਂ ਦੇ ਬਾਰਾਂ ਪੰਥਾਂ ਵਿੱਚੋਂ ਇੱਕ ਪੰਥ ਦਾ ਜੋਗੀ। ਇੱਥੇ ਜੋਗੀਆਂ ਦੇ ਭੇਖ ਦੀਆਂ ਚੀਜ਼ਾਂ ਗਿਣੀਆਂ ਹਨ: ਕੰਨਾਂ ਵਿੱਚ ਮੁੰਦਰਾਂ, ਟਾਕੀਆਂ ਵਾਲੀ ਗੋਦੜੀ (ਖਿੰਥਾ), ਹੱਥ ਵਿੱਚ ਡੰਡਾ, ਅਤੇ ਖਾਣ ਲਈ ਕੰਦ-ਮੂਲ (ਜੜ੍ਹਾਂ)।",
+    "en": "Raval: a yogi, of one of the twelve orders of yogis. The yogi's outward signs are named here: earrings (mundra), a patched coat (khintha), a staff (danda), and roots and tubers (kand mool) for food.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Raval is one of the twelve orders (panths) of yogis",
+      "type": "commentary",
+      "source": "Darpan, Ang 1332 (note on ਬਾਰਹ ਮਹਿ ਰਾਵਲ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the shabad is spoken to a yogi and names earrings, patched coat, staff, and roots for food",
+      "type": "commentary",
+      "source": "Darpan, Ang 155-156",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "pa": "ਲੋਕ ਗੰਗਾ ਵਰਗੇ ਤੀਰਥਾਂ ਉੱਤੇ ਜਾ ਕੇ ਸਿਰ ਮੁਨਾਉਂਦੇ ਸਨ, ਅਤੇ ਜੋਗੀ ਉੱਥੇ ਸਿਰ ਮੁਨਾ ਕੇ ਗੁਰੂ ਧਾਰਦੇ ਸਨ। ਗੁਰੂ ਜੀ ਕਹਿੰਦੇ ਹਨ ਕਿ ਸਾਡੀ ਗੰਗਾ ਤਾਂ ਗੁਰੂ ਹੀ ਹੈ।",
+    "en": "People had their heads shaved at holy places such as the Ganga, and yogis took a guru there with the shaving of the head. The Guru answers that for us the Guru himself is the Ganga.",
+    "facts": [
+     {
+      "fact": "the yogis shaved their heads on the bank of the Ganga and took a guru there; for us the Guru is the Ganga",
+      "type": "commentary",
+      "source": "Darpan, Ang 156",
+      "check": "confirmed"
+     },
+     {
+      "fact": "many people had their heads shaved at the Ganga and other tiraths",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 155",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "pa": "ਖਿੰਥਾਤਾ, ਪਾਵਸਿਤਾ ਵਰਗੇ ਸ਼ਬਦਾਂ ਦੇ ਅੰਤ ਵਿੱਚ 'ਤਾ' ਸਿਰਫ਼ ਗਾਉਣ ਦੀ ਲੈਅ ਪੂਰੀ ਕਰਨ ਲਈ ਹੈ; ਇਸ ਦਾ ਕੋਈ ਅਰਥ ਨਹੀਂ।",
+    "en": "The ਤਾ at the end of ਖਿੰਥਾਤਾ, ਪਾਵਸਿਤਾ and the rest only fills out the tune; it adds nothing to the sense.",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "the final ta of each line is a filler of the recitation",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 155 (end of the second stanza)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "khinthata is khintha, pavasita is pavasi",
+      "type": "commentary",
+      "source": "Darpan, Ang 155 (word notes)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "156.1": [
+   {
+    "key": "well-parable"
+   }
+  ],
+  "156.3": [
+   {
+    "key": "cowrie"
+   }
+  ],
+  "157.2": [
+   {
+    "pa": "ਸੋਹਿਲਾ: ਖ਼ੁਸ਼ੀ ਦਾ ਗੀਤ। ਵਿਆਹ ਤੋਂ ਪਹਿਲਾਂ ਰਾਤ ਨੂੰ ਔਰਤਾਂ ਰਲ ਕੇ ਜੋ ਗੀਤ ਗਾਉਂਦੀਆਂ ਹਨ, ਉਹਨਾਂ ਨੂੰ ਸੋਹਿਲੜੇ ਕਹਿੰਦੇ ਹਨ।",
+    "en": "Sohila: a song of joy. The songs that women sing together at night before a wedding are called sohilare.",
+    "facts": [
+     {
+      "fact": "the songs women sing together at night in the days of a girl's wedding are called sohilare",
+      "type": "commentary",
+      "source": "Darpan, Ang 12 and Ang 157 (notes on ਸੋਹਿਲਾ and after the word meanings)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "pa": "ਇਹ ਵਿਆਹ ਦੀਆਂ ਰਸਮਾਂ ਹਨ: ਵਿਆਹ ਦਾ ਦਿਨ (ਸਾਹਾ) ਲਿਖ ਕੇ ਮਿੱਥਿਆ ਜਾਂਦਾ ਹੈ, ਸੱਦਾ (ਪਾਹੁਚਾ) ਭੇਜਿਆ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਸਹੇਲੀਆਂ ਕੁੜੀ ਦੇ ਸਿਰ ਵਿੱਚ ਤੇਲ ਪਾ ਕੇ ਅਸੀਸਾਂ ਦਿੰਦੀਆਂ ਹਨ। ਇੱਥੇ ਵਿਆਹ ਮੌਤ ਹੈ, ਜਦੋਂ ਜੀਵ ਆਪਣੇ ਪਤੀ-ਪ੍ਰਭੂ ਕੋਲ ਜਾਂਦਾ ਹੈ।",
+    "en": "These are wedding customs: the day (saaha) is fixed in writing, the invitation (paahucha) is sent out, and the bride's friends pour oil on her hair and give her their blessings. Here the wedding is death, when the soul goes to God, her Husband.",
+    "facts": [
+     {
+      "fact": "friends and aunts put oil in the bride's hair some days before the wedding and give her blessings",
+      "type": "commentary",
+      "source": "Darpan, Ang 12 and Ang 157 (notes on ਪਾਵਹੁ ਤੇਲੁ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "saaha is the fixed wedding day; paahucha is the invitation, the wedding letter",
+      "type": "commentary",
+      "source": "Darpan, Ang 12 and Ang 157 (notes on ਸਾਹਾ and ਪਾਹੁਚਾ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the wedding stands for death, when the soul leaves this world for God, its Husband",
+      "type": "commentary",
+      "source": "Darpan, Ang 12 (note after the word meanings)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "158.2": [
+   {
+    "key": "four-ages"
+   }
+  ],
+  "159.2": [
+   {
+    "key": "four-ages"
+   }
+  ],
+  "160.3": [
+   {
+    "key": "kalyug"
+   },
+   {
+    "pa": "ਚੰਡਾਲ: ਉਹ ਜਾਤ ਜਿਸ ਨੂੰ ਜਾਤ-ਪਾਤ ਮੰਨਣ ਵਾਲੇ ਸਭ ਤੋਂ ਨੀਵੀਂ ਆਖਦੇ ਸਨ। ਦਰਪਣ ਅਨੁਸਾਰ ਇੱਥੇ ਚੰਡਾਲ ਮੰਦੇ ਕੰਮ ਕਰਨ ਵਾਲਾ ਬੰਦਾ ਹੈ ਅਤੇ ਉਸ ਦਾ ਘਰ ਉਸ ਦਾ ਦਿਲ; ਜਿੱਥੇ ਮੰਦੇ ਕੰਮ ਹਨ, ਕਲਜੁਗ ਉੱਥੇ ਜੰਮਦਾ ਹੈ।",
+    "en": "Chandal: a caste that people who kept caste called the lowest of all. By the Darpan, the chandal here is anyone who does evil, and his house is his heart: where there is evil-doing, there Kalyug is born.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "chandal: the caste held the lowest",
+      "type": "language",
+      "source": "Monier-Williams, caṇḍāla; Platts, ćanḍāl",
+      "check": "confirmed"
+     },
+     {
+      "fact": "chandal here is the evildoer, and his house his heart",
+      "type": "commentary",
+      "source": "Darpan, Ang 160 (word notes)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "161.3": [
+   {
+    "key": "four-ages"
+   },
+   {
+    "key": "unstruck-sound"
+   }
+  ],
+  "162.2": [
+   {
+    "pa": "ਮਿਸਾਲ: ਧਰਤੀ ਦੇ ਅੰਦਰ ਦਾ ਪਾਣੀ ਅਤੇ ਬੱਦਲਾਂ ਵਿੱਚੋਂ ਵਰ੍ਹਦਾ ਪਾਣੀ ਇੱਕੋ ਪਾਣੀ ਹੈ; ਇਸੇ ਤਰ੍ਹਾਂ ਸਾਰੇ ਰੂਪਾਂ ਵਿੱਚ ਇੱਕੋ ਪ੍ਰਭੂ ਹੈ।",
+    "en": "The image: the water hidden in the earth and the water the clouds rain down are one water; in the same way all forms are the one Lord's.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the water in the earth and in the clouds is one water; so every being is of the one God",
+      "type": "commentary",
+      "source": "Darpan, Ang 162",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "162.3": [
+   {
+    "key": "eighty-four-lakh"
+   }
+  ],
+  "163.2": [
+   {
+    "key": "gorakh",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "four-varnas",
+    "from": [
+     1
+    ]
+   }
+  ],
+  "164.2": [
+   {
+    "key": "chatrik"
+   }
+  ],
+  "164.3": [
+   {
+    "key": "chakvi"
+   }
+  ],
+  "165.1": [
+   {
+    "pa": "ਬਲਭਦ੍ਰ (ਬਲਰਾਮ) ਕ੍ਰਿਸ਼ਨ ਜੀ ਦੇ ਵੱਡੇ ਭਰਾ ਸਨ। ਪੁਰਾਣਾਂ ਦੀ ਕਥਾ ਵਿੱਚ ਦੋਵੇਂ ਭਰਾ ਰਿਸ਼ੀ ਸੰਦੀਪਨ ਕੋਲ ਪੜ੍ਹਨ ਗਏ ਅਤੇ ਉਸ ਨੂੰ ਗੁਰੂ ਮੰਨ ਕੇ ਉਸ ਦੀ ਸੇਵਾ ਕੀਤੀ।",
+    "en": "Balbhadra (Balram) was Krishna's elder brother. In the Puranas' story both brothers went to study with the sage Sandipani and served him as their guru.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Krishna and his brother Balram lived with the teacher Sandipani and served him with devotion",
+      "type": "scripture",
+      "source": "bhagavata-purana 10.45.31-10.45.34",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Balbhadra (Balarama) was Krishna's elder brother",
+      "type": "scripture",
+      "source": "bhagavata-purana 10.2.8-10.2.13",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "165.2": [
+   {
+    "key": "chatrik"
+   }
+  ],
+  "165.4": [
+   {
+    "pa": "ਇੱਕੀ ਕੁਲਾਂ: ਸੱਤ ਦਾਦਕਿਆਂ ਦੀਆਂ, ਸੱਤ ਨਾਨਕਿਆਂ ਦੀਆਂ ਅਤੇ ਸੱਤ ਸਹੁਰਿਆਂ ਦੀਆਂ; ਭਾਵ ਸਾਰੇ ਸਾਕ-ਸੰਬੰਧੀ।",
+    "en": "Twenty-one family lines (ikih kul): seven on the father's side, seven on the mother's and seven of the in-laws; that is, all one's kin.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the twenty-one kuls are seven of the father's family, seven of the mother's and seven of the in-laws",
+      "type": "commentary",
+      "source": "Santhya, Ang 165 (pothi 3, word note ਇਕੀਹ ਕੁਲੀ); Shabdarth (SGPC 2009, vol. 1), Ang 165 (note), which adds that these are all the kin around him",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "pa": "ਘਾਸੀ: ਘਾਹ ਵੱਢ ਕੇ ਵੇਚਣ ਵਾਲਾ। ਪ੍ਰਭੂ ਆਪਣੇ ਗ਼ੁਲਾਮ ਨੂੰ ਤਖ਼ਤ ਉੱਤੇ ਬਿਠਾਵੇ ਜਾਂ ਘਾਹ ਵੱਢਣ ਲਾਵੇ, ਉਹ ਪ੍ਰਭੂ ਦਾ ਗ਼ੁਲਾਮ ਹੀ ਰਹਿੰਦਾ ਹੈ ਅਤੇ ਉਸੇ ਦਾ ਨਾਮ ਜਪਦਾ ਹੈ।",
+    "en": "Grass-cutter (ghasi): a man who cut grass and sold it. Whether the Lord seats his slave on a throne or sets him to cutting grass, he is still the Lord's slave and repeats his Name.",
+    "facts": [
+     {
+      "fact": "ghasi: a grass-cutter, a seller of grass",
+      "type": "language",
+      "source": "Platts, ghasiyārā; Darpan, Ang 166 (word note ਘਾਸੀ)",
+      "check": "corrected",
+      "was": "called him 'a poor man', which no source says"
+     },
+     {
+      "fact": "on a throne or cutting grass, he is the Lord's slave still and says the Lord's Name",
+      "type": "commentary",
+      "source": "Santhya, Ang 166 (pothi 3, word note ਕਢਾਈ); Shabdarth, Ang 166 (note)",
+      "check": "corrected",
+      "was": "left out that the slave still says the Name, which is what the line says of the grass-cutter"
+     }
+    ]
+   }
+  ],
+  "168.1": [
+   {
+    "pa": "ਇਹ ਪੰਛੀ ਕੂੰਜ ਹੈ, ਜੋ ਸੈਂਕੜੇ ਕੋਹ ਦੂਰ ਉੱਡ ਜਾਂਦੀ ਹੈ। ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਕੂੰਜ ਬੱਚੇ ਪਿੱਛੇ ਛੱਡ ਆਉਂਦੀ ਹੈ ਪਰ ਉਹਨਾਂ ਨੂੰ ਹਰ ਵੇਲੇ ਯਾਦ ਰੱਖਦੀ ਹੈ।",
+    "en": "This bird is the crane (koonj), which flies hundreds of kos away. It is believed that she leaves her young behind but keeps them always in mind.",
+    "facts": [
+     {
+      "fact": "the white-winged bird of this line is the koonj",
+      "type": "commentary",
+      "source": "Darpan, Ang 168; Faridkot Teeka, Ang 168; Santhya, Ang 168",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the koonj flies hundreds of kos, leaves its young behind and remembers them",
+      "type": "commentary",
+      "source": "guru-granth-sahib 10.2, with the Darpan, Ang 10",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "168.3": [
+   {
+    "key": "vichola",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "169.3": [
+   {
+    "key": "saakat"
+   }
+  ],
+  "170.1": [
+   {
+    "pa": "ਚੰਦਨ ਦੀ ਲੱਕੜ ਨੂੰ ਸਿਲ ਉੱਤੇ ਘਸਾਇਆ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਉਸ ਵਿੱਚੋਂ ਖ਼ੁਸ਼ਬੂ ਨਿਕਲਦੀ ਹੈ; ਇਸੇ ਤਰ੍ਹਾਂ ਪ੍ਰਭੂ ਦਾ ਜਸ ਵਾਰ ਵਾਰ ਕਰਨਾ ਹੈ।",
+    "en": "Sandalwood is rubbed on a stone, and the rubbing brings out its scent; so the Lord's praise is to be said over and over.",
+    "facts": [
+     {
+      "fact": "sandalwood gives its scent when it is rubbed on a stone",
+      "type": "commentary",
+      "source": "Darpan, Ang 170",
+      "check": "confirmed"
+     },
+     {
+      "fact": "to rub the Lord's praise is to utter it again and again",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 170",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "170.3": [
+   {
+    "pa": "ਪੁਰਾਣੇ ਸਮੇਂ ਮਾਲਕ ਆਪਣੇ ਗ਼ੁਲਾਮ ਦੇ ਮੱਥੇ ਉੱਤੇ ਤੱਤੇ ਲੋਹੇ ਨਾਲ ਆਪਣਾ ਨਿਸ਼ਾਨ ਦਾਗ਼ ਦਿੰਦੇ ਸਨ, ਤਾਂ ਜੋ ਸਭ ਨੂੰ ਪਤਾ ਲੱਗੇ ਕਿ ਉਹ ਕਿਸ ਦਾ ਹੈ।",
+    "en": "In old times masters burned their mark on a slave's forehead with a hot iron, so that all could see whose he was.",
+    "facts": [
+     {
+      "fact": "slaves used to be marked on the forehead with the owner's name by a hot iron",
+      "type": "commentary",
+      "source": "Santhya, Ang 171 (pothi 3, word note ਦਾਗ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the mark here is the mark of slavery to the Guru",
+      "type": "commentary",
+      "source": "Darpan, Ang 171",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "171.2": [
+   {
+    "pa": "ਗਰੁੜ: ਸੱਪ ਦਾ ਜ਼ਹਿਰ ਲਾਹੁਣ ਵਾਲੀ ਦਵਾਈ, ਜੋ ਘਸਾ ਕੇ ਮੂੰਹ ਵਿੱਚ ਪਾਈ ਜਾਂਦੀ ਸੀ। ਇਸ ਦਾ ਨਾਂ ਗਰੁੜ ਪੰਛੀ ਤੋਂ ਹੈ, ਜੋ ਪੁਰਾਣਾਂ ਵਿੱਚ ਸੱਪਾਂ ਦਾ ਵੈਰੀ ਹੈ।",
+    "en": "Garur: a medicine against snake poison, rubbed down and put in the mouth. It is named after Garuda, the bird who in the Puranas is the enemy of snakes.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "garur: a medicine that removes snake poison, rubbed and taken in the mouth",
+      "type": "commentary",
+      "source": "Darpan, Ang 171 (word notes); Santhya, Ang 171 (pothi 3: a remedy, not the charm, because it is rubbed)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "gāruḍa, from Garuda: an antidote or charm against snake poison",
+      "type": "language",
+      "source": "Monier-Williams and Apte, gāruḍa",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Garuda is the enemy of the serpents",
+      "type": "scripture",
+      "source": "bhagavata-purana 10.17.3-10.17.12",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "171.3": [
+   {
+    "key": "saakat"
+   }
+  ],
+  "172.2": [
+   {
+    "key": "unstruck-sound"
+   }
+  ],
+  "172.3": [
+   {
+    "pa": "ਸਾਵਣ (ਅੱਧ ਜੁਲਾਈ ਤੋਂ ਅੱਧ ਅਗਸਤ) ਮੀਂਹ ਦਾ ਮਹੀਨਾ ਹੈ; ਕਾਲੇ ਬੱਦਲ ਵੇਖ ਕੇ ਮੋਰ ਖ਼ੁਸ਼ੀ ਵਿੱਚ ਬੋਲਦਾ ਹੈ।",
+    "en": "Sawan (mid-July to mid-August) is the month of the monsoon rains, when the peacock cries out with joy at the sight of the clouds.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Sawan: the fourth Hindu month, July-August, the month of rains",
+      "type": "language",
+      "source": "Platts, sāwan",
+      "check": "confirmed"
+     },
+     {
+      "fact": "peacocks rejoice when the rain clouds come",
+      "type": "scripture",
+      "source": "bhagavata-purana 10.20.20",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "173.1": [
+   {
+    "pa": "ਕਾਮਣ: ਟੂਣੇ, ਜਿਨ੍ਹਾਂ ਨਾਲ ਮੰਨਿਆ ਜਾਂਦਾ ਸੀ ਕਿ ਔਰਤ ਆਪਣੇ ਪਤੀ ਨੂੰ ਵੱਸ ਵਿੱਚ ਕਰ ਲੈਂਦੀ ਹੈ।",
+    "en": "Kaaman: the charms by which, it was believed, a woman could win her husband over.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "kaaman here means charms, spells",
+      "type": "commentary",
+      "source": "Darpan, Ang 173 (word notes)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "they were believed to bring the husband under the wife's sway",
+      "type": "commentary",
+      "source": "Darpan, Ang 557 (note on ਕਾਮਣ)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "key": "vichola"
+   }
+  ],
+  "173.2": [
+   {
+    "key": "vichola"
+   }
+  ]
+ },
+ "dropped": {
+  "154.4": [
+   {
+    "from": 0,
+    "why": "the meaning already names who is spoken to and who speaks, line by line: (O body,), (O soul,), (The body says:)",
+    "en": "In this shabad the soul speaks, now to the body (kaaia), now to itself (jeearre); in the second Rahao the body speaks.",
+    "pa": "ਇਸ ਸ਼ਬਦ ਵਿੱਚ ਜੀਵਾਤਮਾ ਕਦੇ ਕਾਇਆ ਨੂੰ ਅਤੇ ਕਦੇ ਆਪਣੇ ਆਪ (ਜੀਅੜੇ) ਨੂੰ ਸੰਬੋਧਨ ਕਰਦਾ ਹੈ; ਦੂਜੇ ਰਹਾਉ ਵਿੱਚ ਕਾਇਆ ਬੋਲਦੀ ਹੈ।"
+   }
+  ],
+  "164.2": [
+   {
+    "from": 0,
+    "why": "both meanings already give preet as delight (ਖ਼ੁਸ਼ੀ) in every line",
+    "en": "Preet in this hymn and the next is the delight love takes in what it loves (Sanskrit priti: pleasure, joy, affection).",
+    "pa": "ਪ੍ਰੀਤਿ ਇਸ ਸ਼ਬਦ ਵਿੱਚ ਅਤੇ ਅਗਲੇ ਵਿੱਚ ਉਹ ਖ਼ੁਸ਼ੀ ਹੈ ਜੋ ਪਿਆਰ ਨੂੰ ਆਪਣੇ ਪਿਆਰੇ ਤੋਂ ਮਿਲਦੀ ਹੈ (ਸੰਸਕ੍ਰਿਤ ਪ੍ਰੀਤਿ: ਪ੍ਰਸੰਨਤਾ, ਅਨੰਦ, ਪਿਆਰ)।"
+   }
+  ],
+  "167.1": [
+   {
+    "from": 0,
+    "why": "the meaning already gives matu its sense: in the hope that",
+    "en": "Mat here means perhaps, in the hope that; it is not mat(i), the intellect.",
+    "pa": "ਮਤੁ ਇੱਥੇ ਸ਼ਾਇਦ ਹੈ, ਇਸ ਆਸ ਨਾਲ ਕਿ; ਇਹ ਮਤਿ (ਬੁੱਧੀ) ਨਹੀਂ।"
+   }
+  ]
+ },
+ "meaning_fixes": [
+  {
+   "id": "165.4",
+   "lang": "en",
+   "line": 8,
+   "now": "the Lord's servant is guardian and support to twenty-one generations; he sets the whole world free.",
+   "new": "the Lord's servant is guardian and support to twenty-one family lines; he sets the whole world free.",
+   "why": "kul is a family line, not a generation: the Santhya and the Shabdarth (Ang 165) count seven of the father's side, seven of the mother's and seven of the in-laws; the Darpan keeps ਇੱਕੀ ਕੁਲਾਂ, as does our Punjabi meaning. 'Family lines', not 'lines of his family', since seven are the in-laws'",
+   "check": "confirmed"
+  },
+  {
+   "id": "166.1",
+   "lang": "en",
+   "line": 9,
+   "now": "The shopkeeper sits in his shop and plies his trade, hoarding poison;",
+   "new": "The shopkeeper sits in his shop and plies his trade, hoarding the poison (of Maya);",
+   "why": "read alone, the line says the shopkeeper deals in poison; ਬਿਖੁ here is Maya, wealth that is poison (Darpan, Ang 166: ਮਾਇਆ-ਜ਼ਹਰ; Shabdarth, Ang 166: ਵਿਹੁ ਰੂਪ ਮਾਇਆ; the Faridkot Teeka: wealth), and our Punjabi meaning already says (ਮਾਇਆ ਦਾ) ਜ਼ਹਿਰ",
+   "check": "confirmed"
+  }
+ ],
+ "new_shared": {},
+ "checked": true,
+ "applied": true
+}

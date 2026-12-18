@@ -1,0 +1,799 @@
+{
+ "notes": {
+  "lanka.102.cau5": [
+   {
+    "hi": "सूर्यग्रहण केवल अमावस्याको लगता है; वही उसका पर्व है। किसी और दिन ग्रहण लगना यहाँ रावणके अन्तसे पहलेके अपशकुनोंमेंसे एक है।",
+    "en": "A solar eclipse comes only on the new-moon day. One on any other day is among the ill omens here that come before Rāvaṇa's end.",
+    "facts": [
+     {
+      "fact": "The sun is eclipsed on the new-moon day",
+      "type": "scripture",
+      "source": "mahabharata 14.39.15",
+      "check": "confirmed"
+     },
+     {
+      "fact": "These are told as omens just before Rāvaṇa's death",
+      "type": "scripture",
+      "source": "manas lanka.102.cau4-lanka.102.cha1",
+      "check": "corrected",
+      "was": "the note called them signs of nature's order breaking down, which no source says"
+     }
+    ]
+   }
+  ],
+  "lanka.103.cau5": [
+   {
+    "hi": "तेजका समा जाना बताता है कि रावणका जीव प्रभुमें मिल गया। उसने पहले ही सोच लिया था कि यदि ये भगवान् हैं, तो इन्हींके बाणसे प्राण छोड़कर तर जाऊँगा (अरण्यकाण्ड, दोहा २३)।",
+    "en": "The light passing into the Lord shows that Rāvaṇa's soul was joined to him. He had resolved long before: if this is God, I will die by his arrow and be saved (Araṇyakāṇḍa, dohā 23).",
+    "facts": [
+     {
+      "fact": "Rāvaṇa resolves to fight, die by the Lord's arrow and cross over",
+      "type": "scripture",
+      "source": "manas aranya.23.cau2",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Rāvaṇa is given the Lord's own abode, a state sages do not reach",
+      "type": "scripture",
+      "source": "manas lanka.104.cha1; lanka.114.cau5",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The radiance is Rāvaṇa's soul",
+      "type": "commentary",
+      "source": "manas gitapress en lanka.103.cau5",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "lanka.104.cau3": [
+   {
+    "key": "earth-bearers"
+   }
+  ],
+  "lanka.104.cau4": [
+   {
+    "hi": "रावणने यमलोक जाकर यमराजसे युद्ध किया था। यमराज कालदण्ड चलाने ही वाले थे कि ब्रह्माजीने अपने वरदानकी लाज रखनेके लिये उन्हें रोक दिया। यमराज हट गये और रावणने इसे अपनी जीत मान लिया।",
+    "en": "Rāvaṇa had gone to Yama's world and fought him. Yama was about to strike with the rod of death when Brahmā stopped him, to keep the boon he had given Rāvaṇa. Yama withdrew, and Rāvaṇa counted it a victory.",
+    "facts": [
+     {
+      "fact": "Yama raises the rod of death and Brahmā asks him to hold it back for the sake of his boon",
+      "type": "scripture",
+      "source": "valmiki-ramayana uttara.22.36-uttara.22.46",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Yama withdraws and Rāvaṇa proclaims his victory",
+      "type": "scripture",
+      "source": "valmiki-ramayana uttara.22.47-uttara.22.50",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "lanka.105.do105": [
+   {
+    "hi": "मरे हुए अपने जनके लिये अंजलिमें पानी और तिल लेकर छोड़ना अन्तिम संस्कारका हिस्सा है। इसे तिलांजलि कहते हैं; माना जाता है कि इससे उसकी प्यास बुझती है।",
+    "en": "Pouring out water and sesame from the joined palms for a dead relative is part of the last rites. It is called tilāñjali, and is believed to quench the thirst of the departed.",
+    "facts": [
+     {
+      "fact": "Water, with sesame in some sources, is poured from the joined hands to quench the thirst of the dead",
+      "type": "tradition",
+      "source": "https://vishvasa.github.io/AgamaH/AryaH/hinduism/sAmya-vaiShamye/articles/lochtefeld_hinduism-encyclopedia/entries/T/Tarpana",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The family, women too, offer water to the dead Pāṇḍu",
+      "type": "scripture",
+      "source": "mahabharata 1.126.28-1.126.29",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "lanka.106.cau2": [
+   {
+    "hi": "कैकेयीजीके वरदानके अनुसार श्रीरामजीको चौदह वर्ष वनमें रहना था, किसी गाँव या नगरमें नहीं। वह समय अभी पूरा नहीं हुआ है, इसलिये जीती हुई लंकामें भी वे पैर नहीं रखते।",
+    "en": "By the boon given to Kaikeyī, Śrī Rāma was to live in the forest for fourteen years and not in any village or town. That time is not yet over, so he will not set foot even in Laṅkā, which he has won.",
+    "facts": [
+     {
+      "fact": "Kaikeyī's boon: Rāma is to live in the forest for fourteen years",
+      "type": "scripture",
+      "source": "manas ayodhya.29.cau2",
+      "check": "confirmed"
+     },
+     {
+      "fact": "For fourteen years he is to live in the forest; staying in a village is not proper",
+      "type": "scripture",
+      "source": "manas ayodhya.88.do88",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The term still has a day left when he reaches Ayodhyā",
+      "type": "scripture",
+      "source": "manas uttar.0.dou1",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "lanka.107.do107": [
+   {
+    "key": "lakshmana-shesha"
+   }
+  ],
+  "lanka.108.cau7": [
+   {
+    "key": "chhaya-sita"
+   }
+  ],
+  "lanka.109.cau4": [
+   {
+    "hi": "चन्दन ठंडक देता है। सीताजीकी प्रार्थना है कि उनका मन सच्चा हो, तो जलानेवाली आग भी उन्हें चन्दन-जैसी ठंडी लगे।",
+    "en": "Sandalwood is cooling. Sītā prays that, if her heart is true, the burning fire may feel as cool to her as sandalwood.",
+    "facts": [
+     {
+      "fact": "The flames were cool to her like sandal-paste",
+      "type": "commentary",
+      "source": "manas gitapress en lanka.109.cha1",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The wind that has touched sandalwood is cool",
+      "type": "scripture",
+      "source": "valmiki-ramayana kishkindha.1.17",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "lanka.109.cha1": [
+   {
+    "key": "chhaya-sita"
+   }
+  ],
+  "lanka.109.cha2": [
+   {
+    "key": "lakshmi-from-ocean"
+   }
+  ],
+  "lanka.110.cau1": [
+   {
+    "hi": "मातलि इन्द्रके सारथि हैं। श्रीरामजीको रावणसे पैदल लड़ते देखकर इन्द्रने अपना रथ उन्हींके हाथ भेजा था (दोहा ८९)। अब युद्ध पूरा हुआ, इसलिये वे रथ लेकर लौट रहे हैं।",
+    "en": "Mātali is Indra's charioteer. When Indra saw Śrī Rāma fighting Rāvaṇa on foot, he had sent his own chariot with him (dohā 89). The war is over now, and so he takes it back.",
+    "facts": [
+     {
+      "fact": "Indra sends his chariot and Mātali brings it",
+      "type": "scripture",
+      "source": "manas lanka.89.cau1",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Mātali is the charioteer of Indra",
+      "type": "scripture",
+      "source": "valmiki-ramayana yuddha.102.6-yuddha.102.9",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "lanka.110.cau4": [
+   {
+    "hi": "मत्स्यने प्रलयमें राजा सत्यव्रत और सप्तर्षियोंकी नाव खींची, कच्छपने पीठपर मन्दराचल उठाया, वराहने डूबी पृथ्वीको निकाला, नृसिंहने हिरण्यकशिपुको मारा, वामनने बलिसे तीनों लोक लिये और परशुरामने अत्याचारी क्षत्रियोंका नाश किया।",
+    "en": "The Fish drew the boat of King Satyavrata and the seven sages through the flood; the Tortoise held Mount Mandara on his back; the Boar raised the sunken earth; the Man-Lion slew Hiraṇyakaśipu; the Dwarf took the three worlds from Bali; Paraśurāma destroyed the tyrant warrior kings.",
+    "facts": [
+     {
+      "fact": "The Fish draws the boat of Satyavrata and the seven sages",
+      "type": "scripture",
+      "source": "bhagavata-purana 8.24.33-8.24.45",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The Tortoise bears Mandara on his back",
+      "type": "scripture",
+      "source": "bhagavata-purana 8.7.8-8.7.10",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The Boar lifts the earth out of the water",
+      "type": "scripture",
+      "source": "bhagavata-purana 3.13.32",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The Man-Lion tears Hiraṇyakaśipu apart",
+      "type": "scripture",
+      "source": "bhagavata-purana 7.8.29",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The Dwarf covers the three worlds in two steps",
+      "type": "scripture",
+      "source": "bhagavata-purana 8.21.29",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Paraśurāma rids the earth of tyrant kṣatriyas",
+      "type": "scripture",
+      "source": "bhagavata-purana 9.16.19",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "lanka.111.cau3": [
+   {
+    "key": "earth-burden"
+   }
+  ],
+  "lanka.111.cau4": [
+   {
+    "key": "khara-dushana"
+   }
+  ],
+  "lanka.111.cau8": [
+   {
+    "hi": "धूप सूर्यसे अलग नहीं, फिर भी धूप ही सूर्य नहीं है। इसी तरह संसारका हर रूप प्रभुसे ही है, पर प्रभु संसार बनकर चुक नहीं जाते; वे उससे परे भी वैसे-के-वैसे रहते हैं।",
+    "en": "Sunlight is not separate from the sun, and yet the light alone is not the sun. In the same way every form in the world comes from the Lord, but he is not used up in becoming it; he remains beyond it, unchanged.",
+    "facts": [
+     {
+      "fact": "As the sun and its light are both different and not different, so is the Lord from the world",
+      "type": "commentary",
+      "source": "manas gitapress hi lanka.111.cau8",
+      "check": "confirmed"
+     },
+     {
+      "fact": "He is all forms and yet has not become all things",
+      "type": "scripture",
+      "source": "manas lanka.111.cau8",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "lanka.112.cau1": [
+   {
+    "hi": "दशरथजीने श्रीरामजीके वन जानेपर उनके विरहमें, राम-राम कहते हुए, प्राण छोड़ दिये थे (अयोध्याकाण्ड, दोहा १५५)। वे अब देवलोकसे पुत्रको देखने आये हैं।",
+    "en": "Daśaratha had died of grief when Śrī Rāma went to the forest, with the name Rāma on his lips (Ayodhyākāṇḍa, dohā 155). He comes now from the world of the gods to see his son.",
+    "facts": [
+     {
+      "fact": "He dies saying Rāma, Rāma, and goes to the world of the gods",
+      "type": "scripture",
+      "source": "manas ayodhya.155.do155",
+      "check": "confirmed"
+     },
+     {
+      "fact": "He goes back to the abode of the gods",
+      "type": "scripture",
+      "source": "manas lanka.112.cau4",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "lanka.112.cau3": [
+   {
+    "hi": "पिछले जन्ममें दशरथजी मनु थे। उन्होंने वर माँगा था कि प्रभुके चरणोंमें उनका प्रेम पुत्रके नाते ही रहे, चाहे कोई उन्हें मूर्ख कहे (बालकाण्ड, दोहा १५१)। इसीलिये उन्होंने प्रभुमें मिल जाना नहीं, उनसे प्रेम करते रहना चाहा।",
+    "en": "In an earlier birth Daśaratha was Manu. He had asked to love the Lord always as a father loves his son, even if people called him a fool (Bālakāṇḍa, dohā 151). So he wished not to merge in the Lord, but to go on loving him.",
+    "facts": [
+     {
+      "fact": "Manu asks that his love for the Lord be that for a son, though he be called a fool",
+      "type": "scripture",
+      "source": "manas bal.151.cau3",
+      "check": "confirmed"
+     },
+     {
+      "fact": "He will be king of Avadha and the Lord his son",
+      "type": "scripture",
+      "source": "manas bal.151.so151",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The liberation he did not take is kaivalya",
+      "type": "commentary",
+      "source": "manas gitapress hi lanka.112.cau3",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "lanka.113.cha7": [
+   {
+    "key": "nirguna-saguna"
+   }
+  ],
+  "lanka.114.cau4": [
+   {
+    "hi": "युद्धमें राक्षसोंका ध्यान हर घड़ी श्रीरामजीपर ही था, चाहे वैरसे। गीता कहती है कि मरते समय मन जिसमें लगा हो, मनुष्य उसीको पाता है (८।६)। इसीलिये वे मुक्त हुए और अमृतसे फिर नहीं जीये।",
+    "en": "In the battle the demons thought of Śrī Rāma every moment, though as an enemy. The Gītā says that a person reaches whatever the mind is fixed on at death (8.6). So they were set free, and the nectar did not bring them back.",
+    "facts": [
+     {
+      "fact": "One attains whatever one remembers at the time of death",
+      "type": "scripture",
+      "source": "bhagavad-gita 8.5-8.6",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The demons do not revive because their minds had taken Rāma's form and they were freed",
+      "type": "scripture",
+      "source": "manas lanka.114.cau3-lanka.114.cau4",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "lanka.114.do114ख": [
+   {
+    "key": "tripura"
+   }
+  ],
+  "lanka.115.cau3": [
+   {
+    "hi": "देवताओं और असुरोंने मन्दराचलको मथानी बनाकर समुद्र मथा था। यहाँ संसार वह समुद्र है और प्रभु उसे मथ डालनेवाले मन्दराचल, जो भक्तको उसके पार उतारते हैं।",
+    "en": "The gods and the asuras churned the ocean with Mount Mandara as the churning rod. Here worldly existence is that ocean, and the Lord is the Mandara that churns it and carries his devotee across.",
+    "facts": [
+     {
+      "fact": "The ocean is churned with Mandara",
+      "type": "scripture",
+      "source": "bhagavata-purana 8.7.8-8.7.10",
+      "check": "confirmed"
+     },
+     {
+      "fact": "He is Mandara for churning the ocean of existence, and is asked to carry the devotee across it",
+      "type": "commentary",
+      "source": "manas gitapress hi lanka.115.cau3",
+      "check": "corrected",
+      "was": "the note said he does not let his devotee drown; the verse asks him to carry the devotee across"
+     },
+     {
+      "fact": "The same image: Mandara to churn the ocean of the world",
+      "type": "scripture",
+      "source": "manas aranya.4.cha2",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "lanka.116.do116ग": [
+   {
+    "hi": "चित्रकूटसे लौटते समय भरतजीने कहा था कि चौदह वर्ष पूरे होनेपर पहले ही दिन आपके दर्शन न हुए, तो मैं आगमें प्रवेश कर जाऊँगा। यह बात वाल्मीकीय रामायणमें आती है।",
+    "en": "When he left Citrakūṭa, Bharata had said that if he did not see Śrī Rāma on the very first day after the fourteen years, he would enter the fire. This is told in Vālmīki's Rāmāyaṇa.",
+    "facts": [
+     {
+      "fact": "Bharata vows to enter fire if he does not see Rāma on the first day after the fourteenth year",
+      "type": "scripture",
+      "source": "valmiki-ramayana ayodhya.112.28",
+      "check": "confirmed"
+     },
+     {
+      "fact": "In the Mānas too Bharata holds that to live past the term would be base",
+      "type": "scripture",
+      "source": "manas uttar.1.cau4",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "lanka.117.cau2": [
+   {
+    "key": "pushpaka"
+   }
+  ],
+  "lanka.117.do117क": [
+   {
+    "key": "neti-neti"
+   }
+  ],
+  "lanka.119.cau5": [
+   {
+    "key": "indrajit"
+   }
+  ],
+  "lanka.119.do119क": [
+   {
+    "hi": "यही रामेश्वर है, जो आज तमिलनाडुमें समुद्रके बीच एक द्वीपपर है। वहाँका शिवलिंग बारह ज्योतिर्लिंगोंमें गिना जाता है। सेतु बाँधते समय इसकी स्थापनाकी कथा इसी काण्डके दोहा २ में है।",
+    "en": "This is Rāmeśvara, today on an island off the coast of Tamil Nadu. Its Śiva-liṅga is counted among the twelve Jyotirliṅgas. How it was installed when the bridge was built is told in dohā 2 of this kāṇḍa.",
+    "facts": [
+     {
+      "fact": "Śrī Rāma installs the liṅga, called Rāmeśvara, at the bridge",
+      "type": "scripture",
+      "source": "manas lanka.2.cau2-lanka.3.cau1",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The temple is on Rameswaram island, Tamil Nadu, one of the twelve Jyotirliṅgas, its liṅga held to be installed by Rāma",
+      "type": "tradition",
+      "source": "https://en.wikipedia.org/wiki/Ramanathaswamy_Temple",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "lanka.120.cau4": [
+   {
+    "key": "triveni"
+   }
+  ],
+  "lanka.120.cau5": [
+   {
+    "key": "three-afflictions"
+   }
+  ],
+  "lanka.121.cau4": [
+   {
+    "hi": "वन जाते समय सीताजीने गंगाजीसे माँगा था कि मैं पति और देवरके साथ सकुशल लौटूँ और आकर आपकी पूजा करूँ (अयोध्याकाण्ड, दोहा १०३)। वे अब वही मन्नत पूरी कर रही हैं।",
+    "en": "On the way to the forest Sītā had prayed to the Gaṅgā that she might return safely with her husband and his brother and worship her (Ayodhyākāṇḍa, dohā 103). She is now keeping that promise.",
+    "facts": [
+     {
+      "fact": "Sītā asks to return safely with her husband and brother-in-law and worship the Gaṅgā",
+      "type": "scripture",
+      "source": "manas ayodhya.103.cau1-ayodhya.103.cau2",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The Gaṅgā blesses her that it will be so",
+      "type": "scripture",
+      "source": "manas ayodhya.103.do103",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "lanka.121.cha2": [
+   {
+    "hi": "उस समयके समाजमें निषादको इतना नीचा माना जाता था कि लोग उसकी छाया छू जानेपर भी पानी छिड़कते थे (अयोध्याकाण्ड, दोहा १९४)। प्रभुने उसे सगे भाईकी तरह गले लगाया; उनके यहाँ प्रेम देखा जाता है, जाति नहीं।",
+    "en": "Society then held the Niṣādas so low that people sprinkled themselves with water if even the shadow of one touched them (Ayodhyākāṇḍa, dohā 194). The Lord embraced him like his own brother: what he looks at is love, not caste.",
+    "facts": [
+     {
+      "fact": "One whose very shadow was thought to call for sprinkling with water is embraced",
+      "type": "scripture",
+      "source": "manas ayodhya.194.cau2",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Seeing his great love the Lord holds him to his heart as he would Bharata",
+      "type": "scripture",
+      "source": "manas lanka.121.cau6-lanka.121.cha2",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "uttar.0.shloka1": [
+   {
+    "key": "bhrigu-footprint"
+   }
+  ],
+  "uttar.0.shloka3": [
+   {
+    "key": "kama-burned"
+   }
+  ],
+  "uttar.0.dou1": [
+   {
+    "hi": "यह श्रीरामजीके चौदह वर्षके वनवासकी अवधि है। इसी दिनकी आशापर अयोध्याके लोगोंने अपने प्राण रोक रखे थे।",
+    "en": "The term is the fourteen years of Śrī Rāma's exile in the forest. It was the hope of this day that had kept the people of Ayodhyā alive.",
+    "facts": [
+     {
+      "fact": "He is to return after fourteen years in the forest",
+      "type": "scripture",
+      "source": "manas ayodhya.53.do53",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The people keep their lives in the hope of the term's end",
+      "type": "scripture",
+      "source": "manas ayodhya.86.cau4",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "uttar.0.dou4": [
+   {
+    "key": "right-side-throb"
+   }
+  ],
+  "uttar.3.cau1": [
+   {
+    "hi": "भरतजी इन चौदह वर्षोंमें महलमें नहीं रहे। वे नगरके बाहर नन्दिग्राममें पत्तोंकी कुटिया बनाकर मुनियोंकी तरह रहे, और श्रीरामजीकी पादुकाओंसे आज्ञा लेकर राज चलाते थे।",
+    "en": "Bharata had not lived in the palace during these fourteen years. He stayed outside the city at Nandigrāma, in a hut of leaves, like a hermit, and ruled by taking leave of Śrī Rāma's sandals.",
+    "facts": [
+     {
+      "fact": "Bharata lives as an ascetic in a leaf hut at Nandigrāma with leave from the sandals",
+      "type": "scripture",
+      "source": "manas ayodhya.324.cau1-ayodhya.324.cau2; ayodhya.325.do325",
+      "check": "corrected",
+      "was": "the source did not reach the verse on taking leave of the sandals"
+     },
+     {
+      "fact": "He says he will wait outside the city, the rule resting on the sandals",
+      "type": "scripture",
+      "source": "valmiki-ramayana ayodhya.112.28",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "uttar.4.do4ख": [
+   {
+    "key": "pushpaka"
+   }
+  ],
+  "uttar.6.cau1": [
+   {
+    "hi": "शत्रुघ्नजी लक्ष्मणजीके सगे भाई हैं, दोनों सुमित्राजीके पुत्र हैं। पर वे बचपनसे भरतजीके साथ और उनकी सेवामें रहे, इसलिये यहाँ उन्हें भरतजीका छोटा भाई कहा गया है।",
+    "en": "The younger brother is Śatrughna. He is Lakṣmaṇa's own brother, for both are Sumitrā's sons, but from childhood he had stayed with Bharata and served him, and so he is called Bharata's younger brother here.",
+    "facts": [
+     {
+      "fact": "Bharata and Śatrughna were bound in love like master and servant",
+      "type": "scripture",
+      "source": "manas bal.198.cau2",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Lakṣmaṇa and Śatrughna were real brothers, but Śatrughna preferred to live with Bharata",
+      "type": "commentary",
+      "source": "manas gitapress en uttar.6.cau1, footnote",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "uttar.7.cau3": [
+   {
+    "key": "nichhavar"
+   }
+  ],
+  "uttar.9.cau2": [
+   {
+    "key": "gajamukta-chauk"
+   }
+  ],
+  "uttar.11.cau3": [
+   {
+    "key": "shesha-mouths"
+   }
+  ],
+  "uttar.13.cha2": [
+   {
+    "key": "three-afflictions"
+   }
+  ],
+  "uttar.13.cha4": [
+   {
+    "key": "ahalya"
+   },
+   {
+    "key": "ganga-from-foot"
+   },
+   {
+    "hi": "भगवान्‌के तलवोंमें ध्वजा, वज्र, अंकुश और कमलकी रेखाएँ मानी जाती हैं। भागवतमें गोपियाँ इन्हीं चिह्नोंसे श्रीकृष्णके चरण पहचानती हैं।",
+    "en": "The soles of the Lord's feet are held to bear the lines of a banner, a thunderbolt, a goad and a lotus. In the Bhāgavata the gopīs know Śrī Kṛṣṇa's footprints by these marks.",
+    "facts": [
+     {
+      "fact": "The gopīs recognise Kṛṣṇa's footprints by the marks of flag, lotus, vajra, goad and barley",
+      "type": "scripture",
+      "source": "bhagavata-purana 10.30.25",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The marks are on Śrī Rāma's feet too",
+      "type": "scripture",
+      "source": "manas bal.199.cau2; uttar.13.cha4",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "uttar.13.cha5": [
+   {
+    "hi": "एक प्रचलित टीकामें चार छालें जाग्रत्, स्वप्न, सुषुप्ति और तुरीय अवस्थाएँ हैं, छः तने जन्म-मृत्यु आदि छः दशाएँ, पचीस डालियाँ सृष्टिके तत्त्व, दो फल दुःख और सुख, और बेल माया। यह संसार प्रभुका ही रूप है, इसलिये वेद इसे प्रणाम करते हैं।",
+    "en": "In a well-known commentary the four barks are waking, dream, deep sleep and the fourth state; the six trunks, the stages from birth to death; the branches, the elements of creation; the fruits, sorrow and joy; the creeper, māyā. The world is the Lord's own form, and so the Vedas bow to it.",
+    "facts": [
+     {
+      "fact": "What each part of the tree stands for",
+      "type": "commentary",
+      "source": "manas gitapress en uttar.13.cha5, footnote",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The bow is to the Lord who has taken the form of the tree of the world",
+      "type": "commentary",
+      "source": "manas gitapress hi uttar.13.cha5",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The same image of the world as a tree with two fruits, joy and sorrow, and six natures",
+      "type": "scripture",
+      "source": "bhagavata-purana 10.2.27",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "uttar.18.cau1": [
+   {
+    "hi": "मरते समय बालिने अंगदकी बाँह श्रीरामजीके हाथमें देकर कहा था कि इसे अपना दास बना लीजिये (किष्किन्धाकाण्ड, दोहा १०)। अंगद उसी वचनकी याद दिला रहे हैं।",
+    "en": "As he died, Vāli had put Aṅgada's arm in Śrī Rāma's hand and asked him to make the boy his servant (Kiṣkindhākāṇḍa, dohā 10). Aṅgada is reminding him of that.",
+    "facts": [
+     {
+      "fact": "Vāli asks the Lord to take Aṅgada by the arm and make him his servant",
+      "type": "scripture",
+      "source": "manas kishkindha.10.cha2",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "uttar.21.cau2": [
+   {
+    "key": "dharma-four-feet"
+   }
+  ],
+  "uttar.22.cau1": [
+   {
+    "key": "seven-seas"
+   }
+  ],
+  "uttar.22.do22": [
+   {
+    "hi": "राजनीतिके चार उपाय हैं: साम (समझाना), दान, दण्ड (सजा) और भेद (फूट डालना)। दण्डका अर्थ संन्यासीकी लाठी भी है, और भेदका नृत्यके अलग-अलग प्रकार भी। रामराज्यमें न अपराधी थे, न शत्रु, इसलिये दोनों शब्द बस इन्हीं अर्थोंमें बचे।",
+    "en": "Statecraft has four means: persuasion, gifts, punishment (daṇḍa) and sowing division (bheda). But daṇḍa is also an ascetic's staff, and bheda the varieties of a dance. In Rāma's kingdom there were no criminals and no enemies, so only these other meanings were left.",
+    "facts": [
+     {
+      "fact": "Sāma, dāna, bheda and daṇḍa are the four means of a king",
+      "type": "scripture",
+      "source": "mahabharata 2.5.62",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The pun: the ascetic's staff and the variety of music and dance",
+      "type": "commentary",
+      "source": "manas gitapress en uttar.22.do22, footnote",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "uttar.23.cau3": [
+   {
+    "hi": "चार युगोंमें सत्ययुग (कृतयुग) सबसे अच्छा माना जाता है, जब धर्म पूरा था। त्रेतामें धर्म एक चौथाई घट जाता है; पर रामराज्यमें त्रेता होते हुए भी सत्ययुग-जैसा समय लौट आया।",
+    "en": "Of the four ages the Kṛta or Satya age is held to be the best, when dharma was whole. In the Tretā age a quarter of it is lost; yet under Śrī Rāma, though it was the Tretā, the days of the Satya age came back.",
+    "facts": [
+     {
+      "fact": "In the Satya age dharma has all four feet",
+      "type": "scripture",
+      "source": "bhagavata-purana 12.3.18",
+      "check": "confirmed"
+     },
+     {
+      "fact": "In the Tretā age a quarter of dharma is lost",
+      "type": "scripture",
+      "source": "bhagavata-purana 12.3.20",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "uttar.24.cau1": [
+   {
+    "key": "ashvamedha"
+   }
+  ],
+  "uttar.25.cau3": [
+   {
+    "hi": "वाल्मीकीय रामायणमें लव और कुश वाल्मीकि मुनिके आश्रममें जन्मे थे, जब सीताजी अयोध्या छोड़कर वहाँ रह रही थीं। तुलसीदासजी वह कथा नहीं कहते, केवल दोनों पुत्रोंका जन्म बताते हैं।",
+    "en": "In Vālmīki's Rāmāyaṇa Lava and Kuśa are born in the sage Vālmīki's hermitage, where Sītā was living after she had been sent away from Ayodhyā. Tulasīdāsa does not tell that story; he speaks only of the birth of the two sons.",
+    "facts": [
+     {
+      "fact": "Sītā is left near Vālmīki's hermitage by Śrī Rāma's order",
+      "type": "scripture",
+      "source": "valmiki-ramayana uttara.45.19; uttara.49.1",
+      "check": "confirmed"
+     },
+     {
+      "fact": "She gives birth to two sons there and Vālmīki protects them with kuśa and lava",
+      "type": "scripture",
+      "source": "valmiki-ramayana uttara.66.1-uttara.66.6",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The Mānas tells only of the birth",
+      "type": "scripture",
+      "source": "manas uttar.25.cau3",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "uttar.25.cau4": [
+   {
+    "hi": "वाल्मीकीय रामायणमें इनके नाम हैं: भरतजीके तक्ष और पुष्कल, लक्ष्मणजीके अंगद और चन्द्रकेतु, शत्रुघ्नजीके सुबाहु और शत्रुघाती। यह अंगद बालिपुत्र अंगदसे अलग है।",
+    "en": "Vālmīki's Rāmāyaṇa names them: Takṣa and Puṣkala, sons of Bharata; Aṅgada and Candraketu, sons of Lakṣmaṇa; Subāhu and Śatrughātin, sons of Śatrughna. This Aṅgada is not Vāli's son.",
+    "facts": [
+     {
+      "fact": "Takṣa and Puṣkala are made kings by Bharata",
+      "type": "scripture",
+      "source": "valmiki-ramayana uttara.101.11",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Aṅgada and Candraketu are Lakṣmaṇa's sons",
+      "type": "scripture",
+      "source": "valmiki-ramayana uttara.102.2",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Subāhu and Śatrughātin are Śatrughna's sons",
+      "type": "scripture",
+      "source": "valmiki-ramayana uttara.108.10",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "uttar.26.do26": [
+   {
+    "key": "shesha-mouths"
+   }
+  ],
+  "uttar.27.cau1": [
+   {
+    "key": "sanakadi"
+   }
+  ],
+  "uttar.27.cau3": [
+   {
+    "hi": "नवग्रह हैं सूर्य, चन्द्रमा, मंगल, बुध, बृहस्पति, शुक्र, शनि, राहु और केतु; हर एकका अपना रंग माना जाता है। रंग-बिरंगे कँगूरे उन्हींकी सेना-जैसे लगते हैं, और अयोध्या इन्द्रकी नगरी अमरावती-जैसी।",
+    "en": "The nine planets are the Sun, Moon, Mars, Mercury, Jupiter, Venus, Saturn, Rāhu and Ketu, each thought to have its own colour. The many-coloured battlements look like an army of them, and Ayodhyā like Amarāvatī, the city of Indra.",
+    "facts": [
+     {
+      "fact": "Each of the nine planets has its own colour",
+      "type": "tradition",
+      "source": "https://sanskritimagazine.com/?p=42232",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The battlements of the wall are of many colours",
+      "type": "scripture",
+      "source": "manas uttar.27.cau2",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Amarāvatī is the city of Indra",
+      "type": "scripture",
+      "source": "manas bal.178.cau4",
+      "check": "corrected",
+      "was": "source was mahabharata 1.100.45, a passage in which the city is named only in passing"
+     }
+    ]
+   }
+  ]
+ },
+ "dropped": {},
+ "meaning_fixes": [
+  {
+   "id": "lanka.110.cau6",
+   "lang": "en",
+   "line": 0,
+   "now": "We gods, though highly qualified, were bent on self-interest and forgot devotion to the Lord.",
+   "new": "We gods, though well fitted for the highest state, were bent on self-interest and forgot devotion to the Lord.",
+   "why": "'highly qualified' does not say for what; अधिकारी here is one fit for the highest good (Gita Press's English: 'for the highest state')",
+   "check": "confirmed"
+  },
+  {
+   "id": "lanka.110.cau6",
+   "lang": "hi",
+   "line": 0,
+   "now": "हम देवता ऊँचे अधिकारवाले हैं, फिर भी अपने स्वार्थमें डूबकर हमने प्रभुकी भक्ति बिसरा दी।",
+   "new": "हम देवता परमगतिके उत्तम अधिकारी हैं, फिर भी अपने स्वार्थमें डूबकर हमने प्रभुकी भक्ति बिसरा दी।",
+   "why": "ऊँचे अधिकारवाले reads as 'of high office'; the sense is fit for the highest good",
+   "check": "confirmed"
+  }
+ ],
+ "new_shared": {},
+ "checked": true,
+ "applied": true
+}

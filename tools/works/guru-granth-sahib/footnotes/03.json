@@ -1,0 +1,366 @@
+{
+ "notes": {
+  "50.2": [
+   {
+    "key": "goil",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "eighty-four-lakh"
+   }
+  ],
+  "50.3": [
+   {
+    "key": "muklava",
+    "from": [
+     1
+    ]
+   }
+  ],
+  "52.2": [
+   {
+    "key": "parjat",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "53.1": [
+   {
+    "pa": "ਸਾਲਕ: ਸੂਫ਼ੀ ਰਾਹ ਤੇ ਤੁਰਨ ਵਾਲਾ। ਮਸ਼ਾਇਖ਼: ਵੱਡੇ ਸ਼ੇਖ਼। ਦਰੂਦ: ਨਮਾਜ਼ ਤੋਂ ਬਾਅਦ ਪੜ੍ਹੀ ਜਾਂਦੀ ਦੁਆ, ਸਿਫ਼ਤ ਅਤੇ ਬਰਕਤ ਦੀ।",
+    "en": "Salik: one who walks the Sufi path. Mashaikh: the elder shaikhs. Darood: a prayer of praise and blessing, said after the namaz.",
+    "from": [
+     2
+    ],
+    "facts": [
+     {
+      "fact": "salik is a follower of the Sufi path (the Darpan and the Santhya take it as one who shows the way)",
+      "type": "history",
+      "source": "https://en.wikipedia.org/wiki/Salik",
+      "check": "confirmed"
+     },
+     {
+      "fact": "mashaikh is the plural of shaikh: elders, holy persons",
+      "type": "language",
+      "source": "Platts, mashāʼiḵẖ; Santhya, pothi 2, Ang 53 (ਸੇਖ ਮਸਾਇਕ)",
+      "check": "corrected",
+      "was": "the Darpan has only 'many shaikhs'; the verse's list also has prophets, qazis and mullas, so 'These are Muslim holy men' is taken out"
+     },
+     {
+      "fact": "darood is the prayer after the namaz",
+      "type": "commentary",
+      "source": "Darpan, Ang 53 (ਦਰੂਦ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "durud: benediction, blessing, praise",
+      "type": "language",
+      "source": "Platts, durūd",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "53.2": [
+   {
+    "pa": "ਸੂਹਾ (ਲਾਲ) ਵੇਸ ਸੁਹਾਗਣ ਦੀ ਨਿਸ਼ਾਨੀ ਹੈ। ਇੱਥੇ ਉਹ ਪਿਆਰ ਤੋਂ ਬਿਨਾਂ, ਸਿਰਫ਼ ਵਿਖਾਵੇ ਲਈ ਪਾਇਆ ਹੋਇਆ ਹੈ, ਇਸ ਲਈ ਉਸ ਨੂੰ ਐਬ ਕਿਹਾ ਹੈ।",
+    "en": "Bright red clothes are the sign of a wife whose husband is living. Here they are worn only for show, without love, and so they are called a vice.",
+    "facts": [
+     {
+      "fact": "the red dress is the sign of suhag, but it is of no use to those who come to have their love counted",
+      "type": "commentary",
+      "source": "Santhya, pothi 2, Ang 54 (ਸੂਹਾ ਵੇਸ ਜੋ ਸੁਹਾਗ ਦਾ ਚਿੰਨ੍ਹ ਹੈ; ਸੂਹਾ: suhagans wear it)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "ganat is show; sooha is deep red",
+      "type": "commentary",
+      "source": "Darpan, Ang 54 (ਗਣਤ, ਸੂਹਾ)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "key": "tenth-gate",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "55.2": [
+   {
+    "key": "peke-sahure"
+   }
+  ],
+  "57.1": [
+   {
+    "key": "brahma",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "vyas",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "59.1": [
+   {
+    "key": "brahma"
+   },
+   {
+    "key": "narad",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "vyas"
+   }
+  ],
+  "59.2": [
+   {
+    "key": "chatrik",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "chakvi",
+    "from": [
+     0
+    ]
+   },
+   {
+    "pa": "ਸੋਹੰ ਸੰਸਕ੍ਰਿਤ ਦਾ ਲਫ਼ਜ਼ ਹੈ: 'ਉਹ ਮੈਂ ਹਾਂ'। ਦਰਪਣ ਅਨੁਸਾਰ ਇੱਥੇ ਇਸ ਦਾ ਭਾਵ ਇਹ ਪਛਾਣ ਹੈ ਕਿ ਮੇਰਾ ਸੁਭਾਅ ਪ੍ਰਭੂ ਦੇ ਸੁਭਾਅ ਨਾਲ ਮਿਲ ਗਿਆ ਹੈ ਜਾਂ ਨਹੀਂ।",
+    "en": "Sohang is Sanskrit for 'he am I'. By the Darpan, it is here the knowledge of whether one's own nature has become one with God's.",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "soham means 'he am I'",
+      "type": "language",
+      "source": "Darpan, Ang 60 (ਸੋਹੰ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the line is about recognising whether one's own nature has joined with God's",
+      "type": "commentary",
+      "source": "Darpan, Ang 60 (ਸੋਹੰ ਆਪੁ ਪਛਾਣੀਐ)",
+      "check": "corrected",
+      "was": "the footnote said 'one's own self is of the same light as God' as a fact; the Darpan does not speak of light here, and its own reading is now named"
+     }
+    ]
+   }
+  ],
+  "61.1": [
+   {
+    "key": "thagauri",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "62.1": [
+   {
+    "key": "karvat",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "himalaya-snow",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "63.1": [
+   {
+    "pa": "ਪੇਕਾ ਘਰ ਇਹ ਦੁਨੀਆ ਹੈ। ਦਰਪਣ ਅਨੁਸਾਰ ਪਹਾੜ ਰੂਹਾਨੀ ਜ਼ਿੰਦਗੀ ਦੀ ਔਖੀ ਚੜ੍ਹਾਈ ਹੈ, ਅਤੇ ਜੀਵ-ਵਹੁਟੀ ਡਰਦੀ ਹੈ ਕਿ ਉਸ ਤੋਂ ਦੁਨੀਆ ਦਾ ਮੋਹ ਛੱਡਿਆ ਨਹੀਂ ਜਾਣਾ।",
+    "en": "The parents' home is this world. By the Darpan, the mountain is the steep climb to a spiritual life, and the soul-bride is afraid she can never give up her love of the world.",
+    "facts": [
+     {
+      "fact": "the parents' home is this world",
+      "type": "commentary",
+      "source": "Darpan, Ang 50 (ਪੇਈਅੜੈ—ਪੇਕੇ ਘਰ ਵਿਚ, ਇਸ ਲੋਕ ਵਿਚ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "to reach the height of spiritual life is like climbing a high fearful mountain; the soul-bride caught in love of her parents' home is afraid that love of the world cannot be put away",
+      "type": "commentary",
+      "source": "Darpan, Ang 63 (ਡੂੰਗਰੁ ਦੇਖਿ ਡਰਾਵਣੋ)",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "64.1": [
+   {
+    "pa": "ਮੁਕਾਮ ਦਾ ਅਰਥ ਹੈ ਪੱਕਾ ਟਿਕਾਣਾ। ਮੁੱਲਾਂ ਜਾਂ ਫ਼ਕੀਰ ਦੇ ਡੇਰੇ (ਤਕੀਏ) ਨੂੰ ਵੀ ਮੁਕਾਮ ਕਹਿੰਦੇ ਹਨ। ਇਸ ਸ਼ਬਦ ਵਿੱਚ ਇਹ ਦੋਵੇਂ ਅਰਥ ਹਨ।",
+    "en": "Mukaam means a lasting home. The place where a mulla or a fakir stays (his takia) is called a mukaam too. This hymn uses the word in both senses.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "mukaam is a lasting abode (ਮੁਕਾਮੁ), and in the mulla's line a takia (ਮੁਕਾਮਿ)",
+      "type": "commentary",
+      "source": "Darpan, Ang 64 (ਮੁਕਾਮੁ, ਮੁਕਾਮਿ)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "takya: the abode of a fakir",
+      "type": "language",
+      "source": "Platts, takya",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "key": "siddhas"
+   }
+  ],
+  "66.1": [
+   {
+    "pa": "ਪੰਛੀ ਜੀਵ ਹੈ, ਰੁੱਖ ਸਰੀਰ ਹੈ, ਅਤੇ ਸੱਚ ਦਾ ਚੋਗਾ ਪ੍ਰਭੂ ਦਾ ਨਾਮ ਹੈ। ਅੱਗੇ ਜਾ ਕੇ ਬੰਦਾ ਆਪ ਰੁੱਖ ਹੈ।",
+    "en": "The bird is the soul, the tree is the body, and the food it pecks is the Lord's Name. Further on, the person is the tree.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the bird is the living being, the tree the body, the feed the Name",
+      "type": "commentary",
+      "source": "Darpan, Ang 66 (ਪੰਖੀ ਬਿਰਖਿ ਸੁਹਾਵੜਾ); Faridkot Teeka on the same line",
+      "check": "confirmed"
+     },
+     {
+      "fact": "then the Gurmukh is a green tree, the manmukhs dried trees without fruit or shade",
+      "type": "commentary",
+      "source": "Darpan, Ang 66 (stanzas 3 and 4)",
+      "check": "confirmed"
+     }
+    ]
+   },
+   {
+    "key": "three-gunas"
+   }
+  ],
+  "66.2": [
+   {
+    "key": "siddhas"
+   }
+  ],
+  "67.1": [
+   {
+    "key": "bhagat-namdev",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "bhagat-kabir",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "prahlad",
+    "from": [
+     1
+    ]
+   },
+   {
+    "key": "six-darshans",
+    "from": [
+     2
+    ]
+   },
+   {
+    "key": "eighty-four-lakh"
+   }
+  ],
+  "68.1": [
+   {
+    "key": "three-gunas"
+   },
+   {
+    "key": "fourth-state"
+   }
+  ],
+  "69.1": [
+   {
+    "key": "dying-while-living"
+   },
+   {
+    "key": "eighty-four-lakh"
+   }
+  ]
+ },
+ "dropped": {
+  "49.2": [
+   {
+    "from": 0,
+    "why": "the meaning says it: 'the healing regimen against (the disease of) birth and death'; the tapped word gives the rest",
+    "en": "ਪਥੁ (Sanskrit pathya) is the diet a physician prescribes for an illness; here the Naam is that regimen for the disease of birth and death.",
+    "pa": "ਪਥੁ (ਸੰਸਕ੍ਰਿਤ ਪਥ੍ਯ) ਉਹ ਪਰਹੇਜ਼ ਵਾਲੀ ਖ਼ੁਰਾਕ ਹੈ ਜੋ ਵੈਦ ਰੋਗੀ ਨੂੰ ਦੱਸਦਾ ਹੈ; ਇੱਥੇ ਨਾਮ ਜਨਮ-ਮਰਨ ਦੇ ਰੋਗ ਦਾ ਪਰਹੇਜ਼ ਹੈ।"
+   }
+  ],
+  "50.3": [
+   {
+    "from": 0,
+    "why": "the meaning names each one: 'O body, the bride', 'companion (the soul)', 'O soul-bride'",
+    "en": "In the first two stanzas the body is the bride and the soul her companion and husband; from the third, the soul is the bride and God the Husband.",
+    "pa": "ਪਹਿਲੇ ਦੋ ਬੰਦਾਂ ਵਿੱਚ ਦੇਹ ਇਸਤਰੀ ਹੈ ਅਤੇ ਜੀਵਾਤਮਾ ਉਸ ਦਾ ਸਾਥੀ, ਪਤੀ; ਤੀਜੇ ਬੰਦ ਤੋਂ ਜੀਵ-ਇਸਤਰੀ ਹੈ ਅਤੇ ਪ੍ਰਭੂ ਪਤੀ।"
+   }
+  ],
+  "53.1": [
+   {
+    "from": 0,
+    "why": "a term whose tapped word meaning (a composition of eight stanzas) is enough, like the other names of forms",
+    "en": "Ashtapadi (ashta, eight; pad, stanza): a hymn of about eight stanzas.",
+    "pa": "ਅਸਟਪਦੀ (ਅਸਟ, ਅੱਠ; ਪਦ, ਬੰਦ): ਲਗਭਗ ਅੱਠ ਬੰਦਾਂ ਵਾਲਾ ਸ਼ਬਦ।"
+   },
+   {
+    "from": 1,
+    "why": "the meaning says glory and the Sustainer, and the tapped words give the rest",
+    "en": "Here ਨਾਈ is the Arabic sana, glory or praise (not ਨਾਉ, the Name); parvardigar (Persian) is the Sustainer.",
+    "pa": "ਨਾਈ ਇੱਥੇ ਅਰਬੀ ਸਨਾ ਹੈ, ਵਡਿਆਈ ਜਾਂ ਸਿਫ਼ਤ (ਨਾਉ, ਨਾਮ ਨਹੀਂ); ਪਰਵਦਿਗਾਰ (ਫ਼ਾਰਸੀ) ਪਾਲਣ ਵਾਲਾ ਹੈ।"
+   }
+  ],
+  "54.1": [
+   {
+    "from": 0,
+    "why": "the meaning says '(fast) colour of madder' and the tapped word tells of the root and its fast red dye; the line is of God, not of a lasting love",
+    "en": "Majith (madder): a plant whose red dye never fades; in Gurbani, the image of lasting love.",
+    "pa": "ਮਜੀਠ ਇੱਕ ਬੂਟਾ ਹੈ ਜਿਸ ਦਾ ਲਾਲ ਰੰਗ ਕਦੇ ਨਹੀਂ ਉਤਰਦਾ; ਗੁਰਬਾਣੀ ਵਿੱਚ ਇਹ ਪੱਕੇ ਪ੍ਰੇਮ ਦਾ ਨਿਸ਼ਾਨ ਹੈ।"
+   }
+  ],
+  "58.1": [
+   {
+    "from": 0,
+    "why": "a note on reading a spelling, not context for the verse; the same double vowel stands unexplained elsewhere (ਜੋੁਲਾਹਾ, 67.1)",
+    "en": "In ਤੋੁਲਾਇਸੀ the letter ਤ carries two vowel signs (ੋ and ੁ); it is read tulaaisee, to keep the metre of the line.",
+    "pa": "ਤੋੁਲਾਇਸੀ ਵਿੱਚ ਅੱਖਰ ਤ ਨਾਲ ਦੋ ਲਗਾਂ (ੋ ਅਤੇ ੁ) ਹਨ; ਛੰਦ ਦੀ ਚਾਲ ਲਈ ਇਸ ਨੂੰ ਤੁਲਾਇਸੀ ਪੜ੍ਹੀਦਾ ਹੈ।"
+   }
+  ],
+  "61.1": [
+   {
+    "from": 1,
+    "why": "the meaning says it: the body of eight metals, the King's coin, minted in the Shabad, assayed, taken into the treasury",
+    "en": "Ashtadhatu: an alloy of eight metals; here the human body is the King's (God's) coin, minted in the Shabad, assayed, and taken into his treasury.",
+    "pa": "ਅਸਟ ਧਾਤੁ ਅੱਠ ਧਾਤਾਂ ਦਾ ਮਿਸ਼ਰਣ ਹੈ; ਇੱਥੇ ਮਨੁੱਖੀ ਸਰੀਰ ਪਾਤਸ਼ਾਹ (ਪ੍ਰਭੂ) ਦਾ ਸਿੱਕਾ ਹੈ, ਜੋ ਸ਼ਬਦ ਦੀ ਟਕਸਾਲ ਵਿੱਚ ਘੜਿਆ ਜਾਂਦਾ ਹੈ ਅਤੇ ਪਰਖ ਕੇ ਖ਼ਜ਼ਾਨੇ ਵਿੱਚ ਪਾਇਆ ਜਾਂਦਾ ਹੈ।"
+   }
+  ]
+ },
+ "meaning_fixes": [],
+ "new_shared": {},
+ "checked": true,
+ "applied": true
+}
