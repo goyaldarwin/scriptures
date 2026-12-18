@@ -1,0 +1,603 @@
+{
+ "notes": {
+  "985.1": [
+   {
+    "key": "five-sounds",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "narhari"
+   }
+  ],
+  "985.2": [
+   {
+    "key": "kasumbha",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "dharam-raj",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "985.4": [
+   {
+    "pa": "ਮਕਰ: ਮਾਘ ਦੀ ਸੰਗਰਾਂਦ (ਅੱਧ ਜਨਵਰੀ), ਜਦੋਂ ਸੂਰਜ ਮਕਰ ਰਾਸ਼ੀ ਵਿੱਚ ਜਾਂਦਾ ਹੈ। ਪ੍ਰਯਾਗ (ਇਲਾਹਾਬਾਦ) ਵਿੱਚ ਗੰਗਾ ਤੇ ਜਮਨਾ ਮਿਲਦੀਆਂ ਹਨ। ਹਿੰਦੂ ਰੀਤ ਵਿੱਚ ਇਸ ਦਿਨ ਉੱਥੇ ਨ੍ਹਾਉਣਾ ਅਤੇ ਦਾਨ ਕਰਨਾ ਬਹੁਤ ਪੁੰਨ ਦਾ ਕੰਮ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ।",
+    "en": "Makar: the first of Magh (mid-January), when the sun enters Capricorn. At Prayag (Allahabad) the Ganga and the Jamuna meet. In Hindu custom, to bathe there and give alms on that day is held to bring great merit.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Makar is the first of Magh, when the sun enters Capricorn",
+      "type": "commentary",
+      "source": "Darpan, Ang 986 (ਮਕਰ)",
+      "check": null
+     },
+     {
+      "fact": "alms were given at Prayag at that time (the whole month of Magh, by the Faridkot Teeka)",
+      "type": "commentary",
+      "source": "Darpan, Ang 986; Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 117961-117963",
+      "check": null
+     },
+     {
+      "fact": "the bath at Prayag on that day is held to bring great merit",
+      "type": "commentary",
+      "source": "Darpan, Ang 135-136 (as at 135.4)",
+      "check": null
+     },
+     {
+      "fact": "Magh begins in mid-January",
+      "type": "history",
+      "source": "https://en.wikipedia.org/wiki/Punjabi_calendar (as at 135.4)",
+      "check": null
+     },
+     {
+      "fact": "the Ganga and the Jamuna meet at Prayag, which is Allahabad",
+      "type": "language",
+      "source": "monier-williams, prayAga; Darpan, ~/.cache/scriptures-dict/darpan.txt line 107019",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "karvat",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "986.3": [
+   {
+    "pa": "ਗਰੁੜ: ਸੱਪ ਦੇ ਜ਼ਹਿਰ ਦਾ ਇਲਾਜ। ਇਸ ਦਾ ਨਾਂ ਗਰੁੜ ਪੰਛੀ ਤੋਂ ਹੈ, ਜੋ ਪੁਰਾਣਾਂ ਵਿੱਚ ਸੱਪਾਂ ਦਾ ਵੈਰੀ ਹੈ। ਇਹ ਮੂੰਹ ਵਿੱਚ ਪਾਉਣ ਵਾਲੀ ਦਵਾਈ ਵੀ ਸੀ ਅਤੇ ਮੂੰਹੋਂ ਪੜ੍ਹਿਆ ਜਾਣ ਵਾਲਾ ਮੰਤਰ ਵੀ; ਦਰਪਣ ਇੱਥੇ ਮੰਤਰ ਦੱਸਦਾ ਹੈ।",
+    "en": "Garur: a cure for snake poison, named after Garuda, the bird who in the Puranas is the enemy of snakes. It could be a medicine put in the mouth or a charm spoken with it; the Darpan takes it here as the charm.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "here garur is the garur mantra, a charm held in the mouth",
+      "type": "commentary",
+      "source": "Darpan, Ang 986-987 (ਗਰੁੜ); Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 118072-118075",
+      "check": null
+     },
+     {
+      "fact": "garur is also a medicine, rubbed down and put in the mouth",
+      "type": "commentary",
+      "source": "Darpan, Ang 171 (word notes), as at 171.2",
+      "check": null
+     },
+     {
+      "fact": "garuda: a charm or antidote against snake poison",
+      "type": "language",
+      "source": "monier-williams and apte, गारुड",
+      "check": null
+     },
+     {
+      "fact": "Garuda is the enemy of the serpents, who were his prey",
+      "type": "scripture",
+      "source": "bhagavata-purana 10.17.1-10.17.4",
+      "check": null
+     }
+    ]
+   },
+   {
+    "pa": "ਆਂਡਾ: ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਕੂੰਜ ਆਪਣੇ ਆਂਡੇ ਪਿੱਛੇ ਛੱਡ ਕੇ ਦੂਰ ਉੱਡ ਜਾਂਦੀ ਹੈ, ਪਰ ਉਹਨਾਂ ਨੂੰ ਹਰ ਵੇਲੇ ਚੇਤੇ ਰੱਖਦੀ ਹੈ, ਅਤੇ ਇਹੀ ਯਾਦ ਉਹਨਾਂ ਨੂੰ ਬਚਾਈ ਰੱਖਦੀ ਹੈ।",
+    "en": "The egg: it is believed that the crane flies far away and leaves her eggs behind, but keeps them always in mind, and that her remembering is what keeps them safe.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the crane's eggs, kept in her mind, do not spoil; her remembering is their help",
+      "type": "commentary",
+      "source": "Darpan, Ang 986-987; Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 118079-118082",
+      "check": null
+     },
+     {
+      "fact": "the crane flies far off and leaves her young behind",
+      "type": "commentary",
+      "source": "Darpan, Ang 10; Santhya, pothi 1, on Ang 10 (as at 10.2)",
+      "check": null
+     }
+    ]
+   },
+   {
+    "pa": "ਚੱਕੀ: ਜਿਹੜੇ ਦਾਣੇ ਵਿਚਕਾਰਲੀ ਕਿੱਲੀ ਦੇ ਨਾਲ ਟਿਕੇ ਰਹਿਣ, ਉਹ ਪੁੜਾਂ ਹੇਠ ਆ ਕੇ ਪਿਸਦੇ ਨਹੀਂ।",
+    "en": "The millstone: grains that stay close to the pin in the middle do not go under the stones, and so are not ground.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "grains that stay by the pin of the mill are saved from grinding",
+      "type": "commentary",
+      "source": "Darpan, Ang 986-987 (ਚਕੀ ਦਰਾਹਿ); Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 118079-118082",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "988.3": [
+   {
+    "pa": "ਇਹ ਕ੍ਰਿਸ਼ਨ ਜੀ ਦਾ ਬਚਪਨ ਹੈ, ਜਿਵੇਂ ਪੁਰਾਣ ਦੱਸਦੇ ਹਨ। ਉਹ ਦੇਵਕੀ ਦੀ ਕੁੱਖੋਂ ਜੰਮੇ, ਗਊਆਂ ਚਾਰਨ ਵਾਲਿਆਂ ਵਿੱਚ ਪਲੇ, ਅਤੇ ਬਿੰਦ੍ਰਾਬਨ ਦੇ ਜੰਗਲਾਂ ਵਿੱਚ ਗਊਆਂ ਚਾਰਦੇ ਤੇ ਬੰਸਰੀ ਵਜਾਉਂਦੇ ਸਨ। ਕਵਲਾ: ਧਨ ਦੀ ਦੇਵੀ ਲਕਸ਼ਮੀ। ਨਾਮਦੇਵ ਜੀ ਇਸ ਰੂਪ ਵਿੱਚ ਪ੍ਰਭੂ ਨੂੰ ਸਲਾਹੁੰਦੇ ਹਨ।",
+    "en": "This is Krishna's boyhood, as the Puranas tell it. Born to Devki, he grew up among cowherds, and in the forests of Brindaban he grazed the cows and played his flute. Kavla is Lakshmi, the goddess of wealth. Namdev praises God in this form.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Krishna was born to Devaki and carried to the cowherds' settlement, to Nanda and Yashoda",
+      "type": "scripture",
+      "source": "bhagavata-purana 10.3.8, 10.3.51-10.3.52",
+      "check": null
+     },
+     {
+      "fact": "he grazed the cows and played his flute in the forests of Vrindavan",
+      "type": "scripture",
+      "source": "bhagavata-purana 10.15.1-10.15.2, 10.21.2",
+      "check": null
+     },
+     {
+      "fact": "Kavla's husband: Kamala is Lakshmi",
+      "type": "commentary",
+      "source": "Darpan, Ang 988 (ਕਵਲਾਪਤੀ)",
+      "check": null
+     },
+     {
+      "fact": "Namdev praises God, his Master, in the form of Krishna; he is not worshipping an image",
+      "type": "commentary",
+      "source": "Darpan, Ang 988 (ਅਰਥ and note)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "988.4": [
+   {
+    "key": "bithal",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "gaj",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "dropadi",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "ahalya",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "990.2": [
+   {
+    "pa": "ਕੰਮੀ (ਕੁਮੁਦਨੀ) ਪਾਣੀ ਵਿੱਚ ਉੱਗਣ ਵਾਲਾ ਫੁੱਲ ਹੈ, ਜੋ ਰਾਤ ਨੂੰ ਚੰਦ ਦੀ ਚਾਨਣੀ ਵਿੱਚ ਖਿੜਦਾ ਹੈ। ਚਿੱਚੜ (ਪਿਸਨ) ਥਣ ਨੂੰ ਚੰਬੜਿਆ ਰਹਿੰਦਾ ਹੈ, ਪਰ ਦੁੱਧ ਨਹੀਂ, ਲਹੂ ਪੀਂਦਾ ਹੈ।",
+    "en": "This water-lily (kumudni) opens at night, in the light of the moon. The tick (pisan) clings to the udder, but drinks the blood and not the milk.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the kumudni opens in moonlight, as the lotus does in sunlight",
+      "type": "commentary",
+      "source": "Darpan, Ang 990 (ਕੁਮੁਦਨੀ)",
+      "check": null
+     },
+     {
+      "fact": "the moon is the friend of the lilies, which open at the touch of his rays",
+      "type": "scripture",
+      "source": "bhagavata-purana 10.29.3",
+      "check": null
+     },
+     {
+      "fact": "pisan is the tick, which lives at the udder and sucks blood, not milk (the Faridkot Teeka also gives the sense 'slanderer')",
+      "type": "commentary",
+      "source": "Darpan, Ang 990 (ਪਿਸਨ); Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 118453-118457",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "991.2": [
+   {
+    "pa": "ਸਿੱਖ ਪਰੰਪਰਾ ਅਨੁਸਾਰ, ਸੁਲਤਾਨਪੁਰ ਵਿੱਚ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਤਿੰਨ ਦਿਨ ਵੇਈਂ ਨਦੀ ਤੋਂ ਮੁੜੇ ਨਹੀਂ। ਜਦੋਂ ਉਹ ਮੁੜੇ ਤਾਂ ਪ੍ਰਭੂ ਦੇ ਪਿਆਰ ਵਿੱਚ ਮਸਤ ਸਨ। ਲੋਕਾਂ ਨੇ ਕਿਹਾ ਕਿ ਇਹਨਾਂ ਨੂੰ ਭੂਤ ਚੰਬੜ ਗਿਆ ਹੈ। ਇਹ ਸ਼ਬਦ ਉਹਨਾਂ ਦਾ ਜਵਾਬ ਹੈ।",
+    "en": "By Sikh tradition, at Sultanpur Guru Nanak Dev Ji went to the river Bein and did not come back for three days. He returned lost in the love of God, and people said that a ghost had taken hold of him. This shabad is his answer.",
+    "facts": [
+     {
+      "fact": "at Sultanpur people thought him possessed, and he answered with this shabad",
+      "type": "commentary",
+      "source": "Faridkot Teeka, introduction to ਕੋਈ ਆਖੈ ਭੂਤਨਾ, ~/.cache/scriptures-dict/faridkot.txt lines 118551-118553 and 118560-118562 (it has him answer the qazi sent by Daulat Khan)",
+      "check": null
+     },
+     {
+      "fact": "he was thought drowned in the river, came back after three days, was held to be possessed, and answered with this shabad (there to a mulla called to drive the spirit out)",
+      "type": "tradition",
+      "source": "https://sacred-texts.com/skh/tsr1/tsr106.htm (Macauliffe, The Sikh Religion, vol. 1, pp. 33-37); https://www.sikhiwiki.org/index.php/Three_Days_in_the_River",
+      "check": null
+     },
+     {
+      "fact": "people called him mad because he lived in the love of God, against the ways of the world",
+      "type": "commentary",
+      "source": "Shabdarth, sgpc-2009-vol3.txt, Ang 991, opening note on the shabad",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "991.4": [
+   {
+    "pa": "ਗੁਰੂ ਜੀ ਇੱਥੇ ਜੋਗੀ ਨਾਲ ਉਸ ਦੀ ਆਪਣੀ ਬੋਲੀ ਵਿੱਚ ਗੱਲ ਕਰਦੇ ਹਨ। ਜੋਗੀ ਸੱਜੀ ਨਾਸ ਦੇ ਸਾਹ ਨੂੰ ਸੂਰਜ ਅਤੇ ਖੱਬੀ ਨਾਸ ਦੇ ਸਾਹ ਨੂੰ ਚੰਦ ਆਖਦੇ ਹਨ। ਦਰਪਣ ਅਨੁਸਾਰ ਗੁਰੂ ਜੀ ਦਾ ਮਤਲਬ ਹੈ: ਅੰਦਰ ਦੀ ਤਪਸ਼ ਸੁਕਾ, ਸ਼ਾਂਤੀ ਵਧਾ, ਅਤੇ ਹਰ ਸਾਹ ਨਾਲ ਨਾਮ ਜਪ।",
+    "en": "The Guru speaks to a yogi here in the yogi's own terms. Yogis call the breath of the right nostril the sun, and that of the left the moon. By the Darpan the Guru means: dry up the heat within, let peace grow, and repeat the Name with every breath.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the shabad is spoken to a yogi who practises breath control",
+      "type": "commentary",
+      "source": "Darpan, Ang 991-992 (ਅਰਥ); Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 118609-118610",
+      "check": null
+     },
+     {
+      "fact": "the sun is the right nostril (Pingala), the moon the left (Ida)",
+      "type": "commentary",
+      "source": "Darpan, Ang 991-992 (ਸੂਰ, ਸੋਮ)",
+      "check": null
+     },
+     {
+      "fact": "the sense: put away the hot, dark nature, strengthen the peaceful one, and repeat the Name with every breath",
+      "type": "commentary",
+      "source": "Darpan, Ang 991-992 (ਅਰਥ, stanza 1)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "992.2": [
+   {
+    "key": "gorakh",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "995.1": [
+   {
+    "pa": "ਸੁਕ (ਸੁਕਦੇਵ): ਰਿਸ਼ੀ ਵਿਆਸ ਦਾ ਪੁੱਤਰ। ਮਹਾਭਾਰਤ ਵਿੱਚ ਪਿਉ ਨੇ ਉਸ ਨੂੰ ਰਾਜੇ ਜਨਕ ਕੋਲ ਭੇਜਿਆ, ਤਾਂ ਜੋ ਉਹ ਉਸ ਤੋਂ ਮੁਕਤੀ ਦਾ ਰਾਹ ਸਿੱਖੇ।",
+    "en": "Suk (Sukdev): the son of the sage Vyas. In the Mahabharata his father sent him to King Janak, to learn from him the way to liberation.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Suk is Sukdev, son of Vyas",
+      "type": "commentary",
+      "source": "Darpan, Ang 995 (ਸੁਕ)",
+      "check": null
+     },
+     {
+      "fact": "Vyasa sent his son Shuka to King Janaka of Mithila to learn the essence of the teaching on liberation",
+      "type": "scripture",
+      "source": "mahabharata 12.325.6-12.325.11, 12.326.11",
+      "check": null
+     },
+     {
+      "fact": "Sukdev took Janak as his guru",
+      "type": "commentary",
+      "source": "Faridkot Teeka on ਜਪਿਓ ਨਾਮੁ ਸੁਕ ਜਨਕ, Ang 995",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "janak"
+   },
+   {
+    "key": "sudama",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "dhru"
+   },
+   {
+    "key": "prahlad"
+   },
+   {
+    "key": "bidar"
+   },
+   {
+    "pa": "ਇਹ ਸਾਰੇ ਭਗਤ ਹਨ, ਜਿਨ੍ਹਾਂ ਦੀ ਬਾਣੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਵਿੱਚ ਹੈ: ਨਾਮਾ (ਨਾਮਦੇਵ ਜੀ) ਛੀਂਬੇ (ਕੱਪੜਾ ਛਾਪਣ ਵਾਲੇ) ਸਨ, ਜੈਦੇਵ ਜੀ ਕਵੀ, ਕਬੀਰ ਜੀ ਜੁਲਾਹੇ ਅਤੇ ਰਵਿਦਾਸ ਜੀ ਚਮੜੇ ਦਾ ਕੰਮ ਕਰਨ ਵਾਲੇ। ਤ੍ਰਿਲੋਚਨ ਜੀ ਨਾਮਦੇਵ ਜੀ ਦੇ ਸਮੇਂ ਦੇ ਸਨ।",
+    "en": "All five are Bhagats whose hymns are in Guru Granth Sahib: Nama (Namdev) was a cloth printer, Jaidev a poet, Kabir a weaver and Ravidas a leather worker. Trilochan lived in Namdev's time.",
+    "facts": [
+     {
+      "fact": "hymns of all five are in the Granth",
+      "type": "scripture",
+      "source": "guru-granth-sahib 486.1 (Namdev), 526.2 (Jaidev), 482.3 (Kabir), 92.1 (Trilochan), 486.2 (Ravidas)",
+      "check": null
+     },
+     {
+      "fact": "Namdev a cloth printer, Kabir a weaver, Ravidas of the leather-working caste",
+      "type": "scripture",
+      "source": "guru-granth-sahib 486.1, 328.5, 1293.1",
+      "check": null
+     },
+     {
+      "fact": "Jaidev was a poet",
+      "type": "tradition",
+      "source": "https://thesikhencyclopedia.com/jaidev-jayadeva ; https://en.wikipedia.org/wiki/Jayadeva (as in the shared note bhagat-jaidev)",
+      "check": null
+     },
+     {
+      "fact": "Trilochan was of Namdev's time",
+      "type": "scripture",
+      "source": "guru-granth-sahib 1375.17, 1375.18",
+      "check": null
+     },
+     {
+      "fact": "the Chamar of this line is Ravidas",
+      "type": "commentary",
+      "source": "Darpan, Ang 995 (ਚਮਰੇ)",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "ajamal",
+    "from": [
+     1
+    ]
+   },
+   {
+    "key": "ugrasain",
+    "from": [
+     1
+    ]
+   }
+  ],
+  "995.2": [
+   {
+    "key": "bhagat-dhanna",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "balmik",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "998.1": [
+   {
+    "key": "puranas"
+   }
+  ],
+  "998.2": [
+   {
+    "key": "indra"
+   },
+   {
+    "key": "eighty-four-lakh"
+   },
+   {
+    "key": "three-gunas"
+   }
+  ],
+  "999.1": [
+   {
+    "key": "dhru",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "ajamal"
+   },
+   {
+    "key": "balmik"
+   },
+   {
+    "key": "jara"
+   },
+   {
+    "key": "gaj",
+    "from": [
+     1
+    ]
+   },
+   {
+    "key": "prahlad",
+    "from": [
+     1
+    ]
+   },
+   {
+    "key": "bidar",
+    "from": [
+     1
+    ]
+   }
+  ],
+  "1000.3": [
+   {
+    "pa": "ਗਿੱਦੜ: ਦਰਪਣ ਅਨੁਸਾਰ ਪ੍ਰਭੂ ਸ਼ੇਰ ਹੈ, ਜਿਸ ਅੱਗੇ ਵਿਚਾਰਾ ਗਿੱਦੜ ਟਿਕ ਨਹੀਂ ਸਕਦਾ। ਫ਼ਰੀਦਕੋਟ ਵਾਲਾ ਟੀਕਾ ਗਿੱਦੜ ਨੂੰ ਆਲਸ ਅਤੇ ਸ਼ੇਰ ਨੂੰ ਉੱਦਮ ਦੱਸਦਾ ਹੈ।",
+    "en": "The jackal: by the Darpan, God is the lion before whom the poor jackal cannot stay. The Faridkot Teeka takes the jackal as laziness and the lion as effort.",
+    "facts": [
+     {
+      "fact": "God is the lion who drives out the jackal",
+      "type": "commentary",
+      "source": "Darpan, Ang 1000 (ਸਿਆਲ, and ਅਰਥ stanza 2)",
+      "check": null
+     },
+     {
+      "fact": "the jackal is laziness; take the shelter of the lion, effort",
+      "type": "commentary",
+      "source": "Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 119536-119539",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "three-gunas"
+   }
+  ],
+  "1001.2": [
+   {
+    "key": "four-varnas"
+   }
+  ],
+  "1001.3": [
+   {
+    "key": "hot-pillars",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "rahao-dooja"
+   }
+  ],
+  "1002.1": [
+   {
+    "key": "unstruck-sound",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "tenth-gate",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1002.3": [
+   {
+    "pa": "ਕੋਤਵਾਲ: ਸ਼ਹਿਰ ਦੀ ਰਾਖੀ ਕਰਨ ਵਾਲਾ ਅਫ਼ਸਰ, ਅੱਜ ਦੇ ਥਾਣੇਦਾਰ ਵਰਗਾ। ਇੱਥੇ ਬੰਦਾ ਕੈਦੀ ਹੈ, ਵਿਕਾਰ ਉਸ ਦੇ ਪਹਿਰੇਦਾਰ ਹਨ, ਅਤੇ ਕੋਤਵਾਲ ਜਮ ਹੈ।",
+    "en": "Kotwal: the officer who guarded a town, like a police chief today. In this picture a person is a prisoner, the vices are the guards, and the kotwal is Jam (Death).",
+    "facts": [
+     {
+      "fact": "a kotwal is the guardian of a town",
+      "type": "commentary",
+      "source": "Darpan, ~/.cache/scriptures-dict/darpan.txt lines 121667 and 160991 (ਕੋਤਵਾਲ, ਸ਼ਹਿਰ ਦਾ ਰਾਖਾ)",
+      "check": null
+     },
+     {
+      "fact": "here the kotwal is Jam",
+      "type": "commentary",
+      "source": "Darpan, Ang 1002 (ਕੋਟਵਾਰ); Shabdarth, sgpc-2009-vol3.txt line 41620; the Faridkot Teeka, Dharam Raj",
+      "check": null
+     },
+     {
+      "fact": "the watchers are lust, anger and the other vices (the Darpan's word note: Jam's messengers)",
+      "type": "commentary",
+      "source": "Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 119762-119764",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "1002.4": [
+   {
+    "key": "raas",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "six-duties",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "rahao-dooja"
+   }
+  ],
+  "1003.2": [
+   {
+    "key": "four-sources",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "three-gunas"
+   }
+  ],
+  "1004.1": [
+   {
+    "key": "three-gunas"
+   }
+  ],
+  "1004.2": [
+   {
+    "key": "cowrie"
+   },
+   {
+    "key": "thagauri"
+   }
+  ]
+ },
+ "dropped": {
+  "988.1": [
+   {
+    "from": 0,
+    "why": "Murari is a plain name of God; the tapped word explains it (settled for the whole Granth)"
+   }
+  ],
+  "990.3": [
+   {
+    "from": 0,
+    "why": "the meaning says 'the sixty-eight places of pilgrimage'; a term whose tapped word meaning is enough (PLAYBOOK §4), as at 597.2"
+   }
+  ],
+  "993.2": [
+   {
+    "from": 0,
+    "why": "it explains a word (ਤਾਸੁ ਤਾਸੁ), and the meaning already gives its sense: 'cries: save me, save me'"
+   }
+  ]
+ },
+ "meaning_fixes": [],
+ "new_shared": {},
+ "checked": false
+}

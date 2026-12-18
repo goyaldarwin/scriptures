@@ -1,0 +1,166 @@
+{
+ "notes": {
+  "1047.1": [
+   {
+    "key": "paras"
+   }
+  ],
+  "1048.1": [
+   {
+    "key": "chauka",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "1049.1": [
+   {
+    "key": "indra"
+   },
+   {
+    "key": "brahma-vishnu-shiva"
+   },
+   {
+    "key": "three-gunas"
+   }
+  ],
+  "1051.1": [
+   {
+    "key": "brahma-vishnu-shiva"
+   },
+   {
+    "pa": "ਮੂਲ (ਜੜ੍ਹ) ਪ੍ਰਭੂ ਹੈ, ਜਿਸ ਤੋਂ ਸਾਰੀ ਦੁਨੀਆ ਬਣੀ। ਡਾਲੀਆਂ, ਦਰਪਣ ਅਨੁਸਾਰ, ਮਾਇਆ ਦੀਆਂ ਚੀਜ਼ਾਂ ਹਨ; ਫ਼ਰੀਦਕੋਟ ਟੀਕੇ ਅਨੁਸਾਰ, ਦੇਵਤੇ, ਜਿਨ੍ਹਾਂ ਨੂੰ ਲੋਕ ਪ੍ਰਭੂ ਦੀ ਥਾਂ ਪੂਜਦੇ ਹਨ।",
+    "en": "The root is God, from whom the whole world came. The branches are, by the Darpan, the things of Maya; by the Faridkot Teeka, the gods, whom people worship in God's place.",
+    "facts": [
+     {
+      "fact": "the root is God, the maker of the world; the branches are the things of Maya",
+      "type": "commentary",
+      "source": "Darpan, Ang 1051 (ਮੂਲਿ, ਡਾਲੀ)",
+      "check": null
+     },
+     {
+      "fact": "the root is God; those on the branches are those who worship the gods",
+      "type": "commentary",
+      "source": "Faridkot Teeka on ਡਾਲੀ ਲਾਗੇ ਤਿਨੀ ਜਨਮੁ ਗਵਾਇਆ (Ang 1051)",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "majith"
+   }
+  ],
+  "1052.1": [
+   {
+    "key": "solhe"
+   },
+   {
+    "key": "simriti-shastra"
+   }
+  ],
+  "1053.1": [
+   {
+    "key": "brahma-vishnu-shiva"
+   }
+  ],
+  "1055.1": [
+   {
+    "pa": "ਦੈਂਤ: ਦਰਪਣ ਅਨੁਸਾਰ ਇੱਥੇ ਭਾਵ ਬੰਦੇ ਦੇ ਅੰਦਰਲੇ ਵਿਕਾਰ ਹਨ: ਕਾਮ, ਕ੍ਰੋਧ ਅਤੇ ਬਾਕੀ।",
+    "en": "The demons: by the Darpan, these are the vices within a person: lust, anger and the rest.",
+    "facts": [
+     {
+      "fact": "the demons here are lust and the other vices within a person",
+      "type": "commentary",
+      "source": "Darpan, Ang 1055-1056 (ਅਸੁਰ ਸੰਘਾਰਣੁ)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "1056.1": [
+   {
+    "key": "shiv-shakti"
+   }
+  ],
+  "1057.1": [
+   {
+    "key": "five-sounds"
+   }
+  ],
+  "1058.1": [
+   {
+    "pa": "ਨਾਦ: ਉਹ ਆਵਾਜ਼ ਜੋ ਜੋਗੀ ਆਪਣੀ ਸਿੰਙੀ (ਸਿੰਙ ਦਾ ਛੋਟਾ ਵਾਜਾ) ਵਜਾ ਕੇ ਕੱਢਦੇ ਹਨ। ਵੇਦ: ਹਿੰਦੂਆਂ ਦੇ ਚਾਰ ਪੁਰਾਣੇ ਧਰਮ-ਗ੍ਰੰਥ, ਜੋ ਪੰਡਿਤ ਪੜ੍ਹਦੇ ਹਨ।",
+    "en": "Naad: the sound yogis raise by blowing their small horn (singi). The Veda: the four ancient holy books of the Hindus, which pandits read.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the Naad is the yogis' blowing of the singi; the pandits read the Vedas",
+      "type": "commentary",
+      "source": "Darpan, Ang 1058 (ਨਾਦ; ਅਰਥ of stanza 1)",
+      "check": null
+     },
+     {
+      "fact": "the Vedas are four",
+      "type": "scripture",
+      "source": "bhagavata-purana 1.4.19-1.4.20; guru-granth-sahib 1066.1",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "1060.1": [
+   {
+    "key": "eighty-four-lakh"
+   },
+   {
+    "key": "simriti-shastra"
+   }
+  ],
+  "1061.1": [
+   {
+    "key": "thirty-six-ages"
+   }
+  ],
+  "1062.1": [
+   {
+    "key": "fourteen-worlds"
+   }
+  ],
+  "1066.1": [
+   {
+    "key": "three-gunas"
+   },
+   {
+    "key": "brahma"
+   },
+   {
+    "key": "kasumbha"
+   }
+  ]
+ },
+ "dropped": {},
+ "meaning_fixes": [],
+ "new_shared": {
+  "thirty-six-ages": {
+   "pa": "ਛੱਤੀ ਜੁਗ: ਬੇਅੰਤ ਲੰਮਾ ਸਮਾਂ, ਜਦੋਂ ਅਜੇ ਦੁਨੀਆ ਨਹੀਂ ਸੀ ਬਣੀ।",
+   "en": "Thirty-six ages: a way of saying the countless ages before the world was made.",
+   "facts": [
+    {
+     "fact": "thirty-six ages means countless ages, endless time",
+     "type": "commentary",
+     "source": "Darpan, Ang 1061 and 555 (ਜੁਗ ਛਤੀਹ)",
+     "check": null
+    },
+    {
+     "fact": "it is the darkness of the time before the world was made",
+     "type": "commentary",
+     "source": "Darpan on ਛਤੀਹ ਜੁਗ ਗੁਬਾਰੁ ਸਾ (Ang 949)",
+     "check": null
+    }
+   ]
+  }
+ },
+ "checked": false
+}

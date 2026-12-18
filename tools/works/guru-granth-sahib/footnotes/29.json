@@ -28,24 +28,9 @@
   ],
   "641.1": [
    {
-    "pa": "ਨਿਵਲੀ: ਹਠ ਜੋਗ ਦੀ ਇੱਕ ਕਸਰਤ, ਜਿਸ ਵਿੱਚ ਢਿੱਡ ਨੂੰ ਘੁਮਾ ਕੇ ਆਂਦਰਾਂ ਸਾਫ਼ ਕੀਤੀਆਂ ਜਾਂਦੀਆਂ ਹਨ। ਭੁਅੰਗਮ: ਮਤਲਬ ਸੱਪ; ਦਰਪਣ ਅਨੁਸਾਰ ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਦੇ ਨਾਲ ਸੱਪਣੀ ਵਰਗੀ ਨਾੜੀ (ਕੁੰਡਲਨੀ), ਜਿਸ ਰਾਹੀਂ ਜੋਗੀ ਸਾਹ ਉੱਪਰ ਚੜ੍ਹਾਉਂਦੇ ਹਨ।",
-    "en": "Nivli: an exercise of hatha yoga in which the belly is rolled round to clean the bowels. Bhuangam means snake: by the Darpan, the snake-like channel (kundalini) along the spine, up which yogis draw the breath.",
+    "key": "nivli-bhuangam",
     "from": [
      0
-    ],
-    "facts": [
-     {
-      "fact": "nivli turns the bowels round to clean them",
-      "type": "commentary",
-      "source": "Darpan, Ang 641 (ਨਿਵਲਿ)",
-      "check": "confirmed"
-     },
-     {
-      "fact": "bhuangam is the snake-shaped kundalini channel along the spine, by which the breath is raised",
-      "type": "commentary",
-      "source": "Darpan, Ang 641 (ਭੁਅੰਗਮ)",
-      "check": "confirmed"
-     }
     ]
    },
    {

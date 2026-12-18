@@ -3793,13 +3793,13 @@
     "fact": "dharma appears as a bull left with one leg",
     "type": "scripture",
     "source": "bhagavata-purana 1.17.7, 1.17.12, 1.17.24",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "whole on four legs in the first age, dharma loses one leg in each age after",
     "type": "scripture",
     "source": "bhagavata-purana 3.11.21",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -3878,13 +3878,13 @@
     "fact": "the eight miraculous powers: anima, mahima, laghima, garima, prapti, prakamya, ishita, vashita; to make the body big, small or heavy, to get what one wishes, to bring all under control",
     "type": "commentary",
     "source": "Darpan, Ang 941 (pauri 31)",
-    "check": null
+    "check": "confirmed"
    },
    {
-    "fact": "eight of the yogis' powers: to become atomic, weightless or huge, and to enjoy or rule at will",
+    "fact": "eight chief powers of the yogi, among them to become as small as an atom, to be light enough to rise, to become huge, and to rule or enjoy at will",
     "type": "scripture",
     "source": "bhagavata-purana 11.15.3-11.15.5",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -3896,13 +3896,13 @@
     "fact": "the yogis have twelve orders and the sannyasis ten, named here",
     "type": "commentary",
     "source": "Darpan, Ang 941-942 (pauri 34)",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "sannyasis are of ten orders",
     "type": "commentary",
     "source": "Faridkot Teeka on ਬਾਰਹ ਮਹਿ ਜੋਗੀ ਭਰਮਾਏ, Ang 941",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -3944,6 +3944,54 @@
     "fact": "Nath yogis wear large earrings in split ears, cut at initiation, and are called split-eared (kanphata)",
     "type": "history",
     "source": "https://publishing.cdlib.org/ucpressebooks/public/book/a-carnival-of-parting-the-tales-of-king-bharthari-and-king-gopi-chand-as-sung-and-told-by-madhu-natisar-nath-of-ghatiyali-rajasthan.html ; https://www.allaboutsikhs.com/natha-siddha-tradition-and-sri-guru-granth-sahib-dr-jodh-singh",
+    "check": null
+   }
+  ]
+ },
+ "anjuli": {
+  "pa": "ਅੰਜੁਲੀ: ਦੋਵੇਂ ਹੱਥ ਜੋੜ ਕੇ ਬਣਾਇਆ ਬੁੱਕ, ਜੋ ਕੁਝ ਮੰਗਣ ਜਾਂ ਅਰਦਾਸ ਕਰਨ ਲਈ ਅੱਡਿਆ ਜਾਂਦਾ ਹੈ। ਰਾਗ ਮਾਰੂ ਵਿੱਚ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦੇ ਕੁਝ ਸ਼ਬਦਾਂ ਦਾ ਇਹ ਨਾਂ ਹੈ; ਭਾਵ, ਇਹ ਅਰਦਾਸਾਂ ਹਨ।",
+  "en": "Anjuli: the two hands joined into a hollow and held out to ask for something or to pray. It is the name of a few hymns of Guru Arjan Dev Ji in Raag Maru; that is, they are prayers.",
+  "facts": [
+   {
+    "fact": "anjuli is the hollow of the two hands held out to ask, and so a prayer",
+    "type": "commentary",
+    "source": "Darpan, Ang 1007 (note on ਅੰਜੁਲੀ); monier-williams, अञ्जलि",
+    "check": null
+   },
+   {
+    "fact": "the name stands over hymns of Guru Arjan Dev Ji in Raag Maru, which are prayers (ਅਰਜ਼ੋਈਆਂ)",
+    "type": "commentary",
+    "source": "guru-granth-sahib 1007.4, 1019.2 (headings); Darpan, Ang 1020 (closing note on the numbers)",
+    "check": null
+   }
+  ]
+ },
+ "solhe": {
+  "pa": "ਸੋਲਹੇ: ਸੋਲਾਂ ਬੰਦਾਂ ਵਾਲੇ ਸ਼ਬਦ (ਕਈਆਂ ਵਿੱਚ ਬੰਦ ਘੱਟ ਜਾਂ ਵੱਧ ਵੀ ਹਨ)। ਇਹ ਸਿਰਫ਼ ਰਾਗ ਮਾਰੂ ਵਿੱਚ ਹਨ, ਅਤੇ ਇਹਨਾਂ ਵਿੱਚ ਰਹਾਉ ਦੀ ਤੁਕ ਨਹੀਂ ਹੁੰਦੀ।",
+  "en": "Solhe: hymns of sixteen stanzas (some have a few more or fewer). They are found only in Raag Maru, and have no Rahao line.",
+  "facts": [
+   {
+    "fact": "solhe are hymns of sixteen stanzas, some with more or fewer, only in Raag Maru, without a Rahao",
+    "type": "commentary",
+    "source": "Darpan, Ang 1020 (note on ਸੋਲਹੇ)",
+    "check": null
+   }
+  ]
+ },
+ "dhooni": {
+  "pa": "ਧੂਣੀਆਂ: ਕਈ ਸਾਧੂ ਅੱਗ ਬਾਲ ਕੇ ਉਸ ਕੋਲ ਬੈਠਦੇ ਸਨ ਅਤੇ ਸੇਕ ਨਾਲ ਸਰੀਰ ਨੂੰ ਕਸ਼ਟ ਦਿੰਦੇ ਸਨ। ਉਹ ਇਸ ਨੂੰ ਤਪ ਮੰਨਦੇ ਸਨ। ਪੁਰਾਣਾਂ ਵਿੱਚ ਵੀ ਗਰਮੀਆਂ ਵਿੱਚ ਪੰਜ ਅੱਗਾਂ ਦੇ ਵਿਚਕਾਰ ਤਪ ਕਰਨ ਦੀ ਗੱਲ ਆਉਂਦੀ ਹੈ।",
+  "en": "The fires (dhooni): some holy men lit fires and sat by them, putting the body through the heat as a penance. The Puranas too tell of penance done amid five fires in summer.",
+  "facts": [
+   {
+    "fact": "renouncers light smoking fires and put their bodies through hardship by them as penance",
+    "type": "commentary",
+    "source": "Darpan, Ang 1012-1013 (ਧੂਣੀਆਂ, stanza 3) and Ang 1025 (the meaning of stanza 14)",
+    "check": null
+   },
+   {
+    "fact": "penance amid five fires in summer",
+    "type": "scripture",
+    "source": "shiva-purana 4.28.5, 4.28.40",
     "check": null
    }
   ]

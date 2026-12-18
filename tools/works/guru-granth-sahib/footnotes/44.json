@@ -50,11 +50,6 @@
     "key": "vichola"
    }
   ],
-  "964.7": [
-   {
-    "key": "chaur"
-   }
-  ],
   "965.5": [
    {
     "key": "guru-to-kabir"
@@ -385,7 +380,7 @@
      {
       "fact": "dagh: a brand burnt on with a hot iron",
       "type": "language",
-      "source": "platts, dāg̠",
+      "source": "platts, dāg̠ (P داغ: a mark burnt in, brand)",
       "check": null
      }
     ]
@@ -399,8 +394,8 @@
     ]
    },
    {
-    "pa": "ਚੌਦੇਂ ਅਤੇ ਮੱਸਿਆ: ਚੰਦ ਦੇ ਹਨੇਰੇ ਪੱਖ ਦੇ ਅਖ਼ੀਰਲੇ ਦੋ ਦਿਨ। ਲੋਕ ਇਹਨਾਂ ਨੂੰ ਪਵਿੱਤਰ ਮੰਨ ਕੇ ਬ੍ਰਾਹਮਣਾਂ ਨੂੰ ਦਾਨ ਦਿੰਦੇ ਸਨ।",
-    "en": "The fourteenth day and the night of no moon: the last two days of the moon's dark half. People held them holy and gave gifts to Brahmins.",
+    "pa": "ਚੌਦੇਂ: ਚੰਦ ਦੇ ਪੱਖ ਦਾ ਚੌਦਵਾਂ ਦਿਨ; ਮੱਸਿਆ: ਉਹ ਰਾਤ ਜਦੋਂ ਚੰਦ ਨਹੀਂ ਦਿਸਦਾ। ਲੋਕ ਇਹਨਾਂ ਨੂੰ ਪਵਿੱਤਰ ਮੰਨ ਕੇ ਬ੍ਰਾਹਮਣਾਂ ਨੂੰ ਦਾਨ ਦਿੰਦੇ ਸਨ।",
+    "en": "The fourteenth day of the moon's fortnight, and the night when no moon is seen. People held them holy and gave gifts to Brahmins.",
     "from": [
      0
     ],
@@ -412,7 +407,7 @@
       "check": null
      },
      {
-      "fact": "amavasya is the night of no moon, the fifteenth of the dark half; chaturdashi the fourteenth",
+      "fact": "amavasya is the night when the moon is not seen; chaturdashi the fourteenth day of a lunar fortnight",
       "type": "language",
       "source": "monier-williams, amāvāsyā and caturdaśī",
       "check": null
@@ -526,8 +521,8 @@
   ],
   "973.1": [
    {
-    "pa": "ਤੁਲਸੀ ਦੀ ਮਾਲਾ: ਤੁਲਸੀ ਦੇ ਬੂਟੇ ਦੀ ਲੱਕੜ ਦੇ ਮਣਕਿਆਂ ਦੀ ਮਾਲਾ, ਜੋ ਵਿਸ਼ਨੂੰ ਦੇ ਭਗਤ (ਵੈਸ਼ਨਵ) ਪਾਉਂਦੇ ਹਨ।",
-    "en": "The rosary of tulsi: a string of beads made from the wood of the tulsi (holy basil) plant, worn by Vaishnavs, the devotees of Vishnu.",
+    "pa": "ਤੁਲਸੀ ਦੀ ਮਾਲਾ: ਤੁਲਸੀ ਦੇ ਮਣਕਿਆਂ ਦੀ ਮਾਲਾ, ਜੋ ਵਿਸ਼ਨੂੰ ਦੇ ਭਗਤ (ਵੈਸ਼ਨਵ) ਪਾਉਂਦੇ ਹਨ। ਹਿੰਦੂ ਤੁਲਸੀ ਦੇ ਬੂਟੇ ਨੂੰ ਪਵਿੱਤਰ ਮੰਨਦੇ ਹਨ।",
+    "en": "The rosary of tulsi: a string of tulsi (holy basil) beads, worn by Vaishnavs, the devotees of Vishnu. Hindus hold the tulsi plant sacred.",
     "from": [
      0
     ],
@@ -585,7 +580,7 @@
      {
       "fact": "Rama is the son of King Dasharatha",
       "type": "scripture",
-      "source": "valmiki-ramayana bala.18",
+      "source": "valmiki-ramayana bala.18.11, bala.18.13-bala.18.16, bala.18.22",
       "check": null
      },
      {
@@ -635,9 +630,6 @@
   ],
   "975.3": [
    {
-    "key": "sandalwood"
-   },
-   {
     "key": "prahlad",
     "from": [
      0
@@ -678,9 +670,6 @@
     "from": [
      0
     ]
-   },
-   {
-    "key": "vichola"
    }
   ],
   "980.2": [

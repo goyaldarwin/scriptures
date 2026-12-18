@@ -364,55 +364,6 @@
    "check": null
   }
  ],
- "new_shared": {
-  "anjuli": {
-   "pa": "ਅੰਜੁਲੀ: ਦੋਵੇਂ ਹੱਥ ਜੋੜ ਕੇ ਬਣਾਇਆ ਬੁੱਕ, ਜੋ ਕੁਝ ਮੰਗਣ ਜਾਂ ਅਰਦਾਸ ਕਰਨ ਲਈ ਅੱਡਿਆ ਜਾਂਦਾ ਹੈ। ਰਾਗ ਮਾਰੂ ਵਿੱਚ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦੇ ਕੁਝ ਸ਼ਬਦਾਂ ਦਾ ਇਹ ਨਾਂ ਹੈ; ਭਾਵ, ਇਹ ਅਰਦਾਸਾਂ ਹਨ।",
-   "en": "Anjuli: the two hands joined into a hollow and held out to ask for something or to pray. It is the name of a few hymns of Guru Arjan Dev Ji in Raag Maru; that is, they are prayers.",
-   "facts": [
-    {
-     "fact": "anjuli is the hollow of the two hands held out to ask, and so a prayer",
-     "type": "commentary",
-     "source": "Darpan, Ang 1007 (note on ਅੰਜੁਲੀ); monier-williams, अञ्जलि",
-     "check": null
-    },
-    {
-     "fact": "the name stands over hymns of Guru Arjan Dev Ji in Raag Maru, which are prayers (ਅਰਜ਼ੋਈਆਂ)",
-     "type": "commentary",
-     "source": "guru-granth-sahib 1007.4, 1019.2 (headings); Darpan, Ang 1020 (closing note on the numbers)",
-     "check": null
-    }
-   ]
-  },
-  "solhe": {
-   "pa": "ਸੋਲਹੇ: ਸੋਲਾਂ ਬੰਦਾਂ ਵਾਲੇ ਸ਼ਬਦ (ਕਈਆਂ ਵਿੱਚ ਬੰਦ ਘੱਟ ਜਾਂ ਵੱਧ ਵੀ ਹਨ)। ਇਹ ਸਿਰਫ਼ ਰਾਗ ਮਾਰੂ ਵਿੱਚ ਹਨ, ਅਤੇ ਇਹਨਾਂ ਵਿੱਚ ਰਹਾਉ ਦੀ ਤੁਕ ਨਹੀਂ ਹੁੰਦੀ।",
-   "en": "Solhe: hymns of sixteen stanzas (some have a few more or fewer). They are found only in Raag Maru, and have no Rahao line.",
-   "facts": [
-    {
-     "fact": "solhe are hymns of sixteen stanzas, some with more or fewer, only in Raag Maru, without a Rahao",
-     "type": "commentary",
-     "source": "Darpan, Ang 1020 (note on ਸੋਲਹੇ)",
-     "check": null
-    }
-   ]
-  },
-  "dhooni": {
-   "pa": "ਧੂਣੀਆਂ: ਕਈ ਸਾਧੂ ਅੱਗ ਬਾਲ ਕੇ ਉਸ ਕੋਲ ਬੈਠਦੇ ਸਨ ਅਤੇ ਸੇਕ ਨਾਲ ਸਰੀਰ ਨੂੰ ਕਸ਼ਟ ਦਿੰਦੇ ਸਨ। ਉਹ ਇਸ ਨੂੰ ਤਪ ਮੰਨਦੇ ਸਨ। ਪੁਰਾਣਾਂ ਵਿੱਚ ਵੀ ਗਰਮੀਆਂ ਵਿੱਚ ਪੰਜ ਅੱਗਾਂ ਦੇ ਵਿਚਕਾਰ ਤਪ ਕਰਨ ਦੀ ਗੱਲ ਆਉਂਦੀ ਹੈ।",
-   "en": "The fires (dhooni): some holy men lit fires and sat by them, putting the body through the heat as a penance. The Puranas too tell of penance done amid five fires in summer.",
-   "facts": [
-    {
-     "fact": "renouncers light smoking fires and put their bodies through hardship by them as penance",
-     "type": "commentary",
-     "source": "Darpan, Ang 1012-1013 (ਧੂਣੀਆਂ, stanza 3) and Ang 1025 (the meaning of stanza 14)",
-     "check": null
-    },
-    {
-     "fact": "penance amid five fires in summer",
-     "type": "scripture",
-     "source": "shiva-purana 4.28.5, 4.28.40",
-     "check": null
-    }
-   ]
-  }
- },
+ "new_shared": {},
  "checked": false
 }

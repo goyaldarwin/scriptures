@@ -11,56 +11,60 @@
      {
       "fact": "Sadu here is the call from God that came to Guru Amar Das Ji",
       "type": "commentary",
-      "source": "Darpan, Ang 923 (word-meanings of the first stanza)",
-      "check": null
+      "source": "Darpan, Ang 923 (word-meanings of the first stanza); Shabdarth (SGPC 2009, vol. 3), note on the heading, Ang 923",
+      "check": "confirmed"
      },
      {
-      "fact": "Baba Sundar Ji, who wrote it, was Guru Amar Das Ji's great-grandson",
+      "fact": "it tells of Guru Amar Das Ji's last hours",
+      "type": "scripture",
+      "source": "guru-granth-sahib 923.1; Shabdarth, same note",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Baba Sundar Ji, who wrote it, was Guru Amar Das Ji's great-grandson (son of Anand, son of Mohri)",
       "type": "history",
-      "source": "Darpan, Ang 923 (introduction to Sadu); https://www.sikhiwiki.org/index.php/Baba_Sundar ; https://en.wikipedia.org/wiki/Baba_Sunder",
-      "check": null
+      "source": "Darpan, Ang 923 (introduction to Sadu); Shabdarth, same note; https://www.sikhiwiki.org/index.php/Baba_Sundar",
+      "check": "confirmed"
      },
      {
       "fact": "he names himself in the last stanza",
       "type": "scripture",
       "source": "guru-granth-sahib 923.1, last line",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
    {
-    "key": "pind"
-   },
-   {
-    "pa": "ਮੌਤ ਤੋਂ ਬਾਅਦ ਦੀਆਂ ਹਿੰਦੂ ਰਸਮਾਂ: ਪੱਤਿਆਂ ਦੀ ਥਾਲੀ (ਪੱਤਲ) ਉੱਤੇ ਪਿੰਡ ਰੱਖਣੇ, ਮਰਨ ਵਾਲੇ ਦੇ ਰਾਹ ਵਿੱਚ ਚਾਨਣ ਲਈ ਦੀਵਾ ਜਗਾਉਣਾ, ਕਿਰਿਆ ਕਰਾਉਣੀ ਅਤੇ ਫੁੱਲ (ਹੱਡੀਆਂ) ਗੰਗਾ ਵਿੱਚ ਪਾਉਣੇ। ਹਰੀ ਦਾ ਸਰੋਵਰ ਦਰਪਣ ਅਨੁਸਾਰ ਸਤਸੰਗ ਹੈ, ਜਿਸ ਤੋਂ ਗੁਰੂ ਜੀ ਇਹ ਸਭ ਰਸਮਾਂ ਵਾਰ ਦਿੰਦੇ ਹਨ; ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਗੰਗਾ।",
-    "en": "Hindu rites after a death: the pind is set on a plate of leaves, a lamp is lit to light the dead person's way, the last rites (kiriya) are performed, and the bones (phul) are put into the Ganga. The Lord's pool is, by the Darpan, the Sangat, for whose sake the Guru gives up all these rites; by the Faridkot Teeka, the Ganga.",
+    "pa": "ਮੌਤ ਤੋਂ ਬਾਅਦ ਦੀਆਂ ਹਿੰਦੂ ਰਸਮਾਂ: ਮਰਨ ਵਾਲੇ ਲਈ ਆਟੇ ਦੇ ਪੇੜੇ (ਪਿੰਡ) ਪੱਤਿਆਂ ਦੀ ਥਾਲੀ (ਪੱਤਲ) ਉੱਤੇ ਰੱਖਣੇ, ਉਸ ਦੇ ਰਾਹ ਵਿੱਚ ਚਾਨਣ ਲਈ ਦੀਵਾ ਜਗਾਉਣਾ, ਤੇਰ੍ਹਵੇਂ ਦਿਨ ਦੀ ਕਿਰਿਆ, ਅਤੇ ਹੱਡੀਆਂ (ਫੁੱਲ) ਗੰਗਾ ਵਿੱਚ ਪਾਉਣੀਆਂ। ਦਰਪਣ ਅਨੁਸਾਰ ਹਰੀ ਦਾ ਸਰੋਵਰ ਸਤਸੰਗ ਹੈ, ਅਤੇ ਗੁਰੂ ਜੀ ਇਹ ਸਭ ਰਸਮਾਂ ਉਸ ਤੋਂ ਵਾਰ ਦਿੰਦੇ ਹਨ; ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਉਹ ਗੰਗਾ ਹੈ, ਜਿਸ ਵਿੱਚ ਇਹ ਪਾਏ ਜਾਣ।",
+    "en": "Hindu rites after a death: balls of flour (pind) set for the dead person on a plate of leaves, a lamp lit to light the way, the kiriya on the thirteenth day, and the bones (phul) put into the Ganga. By the Darpan the Lord's pool is the Sangat, for whose sake the Guru gives up all these rites; by the Faridkot Teeka it is the Ganga, into which they are to be put.",
     "from": [
      1
     ],
     "facts": [
      {
-      "fact": "a lamp is kept burning after a death to light the way",
+      "fact": "a lamp is lit at a death to light the way of the soul",
       "type": "commentary",
-      "source": "Darpan, Ang 923 (introduction to Sadu, on the Garur Purana)",
-      "check": null
+      "source": "Darpan, Ang 923 (introduction to Sadu, on the Hindu last rites and the Garur Purana)",
+      "check": "confirmed"
      },
      {
-      "fact": "the pind is set on a leaf-plate, the kiriya is performed, the bones are taken to the Ganga",
+      "fact": "balls of flour are offered on leaf-plates, the kiriya is performed on the thirteenth day, the bones are put into the Ganga",
       "type": "commentary",
-      "source": "Darpan, Ang 358 (Asa, Guru Nanak Dev Ji) and Ang 923 (introduction to Sadu)",
-      "check": null
+      "source": "Darpan, Ang 923 (introduction to Sadu, on the Hindu last rites)",
+      "check": "corrected",
+      "was": "the note did not say what the pind is (a second, shared note stood beside it) nor the day of the kiriya"
      },
      {
       "fact": "the Lord's pool is the satsang, for which the Guru gives up these rites",
       "type": "commentary",
-      "source": "Darpan, Ang 923, fifth stanza",
-      "check": null
+      "source": "Darpan, Ang 923, fifth stanza (notes and meaning)",
+      "check": "confirmed"
      },
      {
-      "fact": "the Lord's pool is the Ganga",
+      "fact": "the Lord's pool is the Ganga, into which these are to be put",
       "type": "commentary",
       "source": "Faridkot Teeka on ਪਿੰਡੁ ਪਤਲਿ ਕਿਰਿਆ ਦੀਵਾ ਫੁਲ, Ang 923",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -72,13 +76,13 @@
       "fact": "Guru Ram Das Ji, a Sodhi, was Guru Amar Das Ji's son-in-law and was chosen over his sons",
       "type": "history",
       "source": "https://en.wikipedia.org/wiki/Guru_Ram_Das ; https://www.sikhiwiki.org/index.php/Bhai_Mohri ; guru-granth-sahib 923.1 (Sodhi)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Mohri was the younger son and accepted the choice without objection",
       "type": "history",
-      "source": "https://www.sikhiwiki.org/index.php/Bhai_Mohri ; https://en.wikipedia.org/wiki/Baba_Sunder ; Darpan, Ang 924 (sixth stanza)",
-      "check": null
+      "source": "https://www.sikhiwiki.org/index.php/Bhai_Mohri ; https://en.wikipedia.org/wiki/Baba_Sunder (younger son); Darpan, Ang 924 (sixth stanza)",
+      "check": "confirmed"
      }
     ]
    }
@@ -121,7 +125,7 @@
       "fact": "six chhants name the six seasons, two months to each, from Chet-Vaisakh to Magh-Phagun",
       "type": "scripture",
       "source": "guru-granth-sahib 927.7, 928.3, 928.6, 928.9, 929.2, 929.5",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -134,14 +138,14 @@
      {
       "fact": "spoken to a pandit at the Oankar temple of Shiva on the Narmada",
       "type": "commentary",
-      "source": "Darpan, Ang 930 (note on ਓਨਮ, first stanza); Faridkot Teeka, opening of Oankar, Ang 929",
-      "check": null
+      "source": "Darpan, Ang 930 (note on ਓਨਮ, first stanza) and its life of the Guru (first udasi, 6); Faridkot Teeka, opening of Oankar, Ang 929",
+      "check": "confirmed"
      },
      {
       "fact": "people there worshipped the image of Shiva as Oankar, and the Guru corrects this",
       "type": "commentary",
       "source": "Darpan, Ang 930 (note on ਓਨਮ, and the sense of the first stanza)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -149,7 +153,7 @@
     "key": "brahma"
    },
    {
-    "pa": "ਓਨਮ: 'ਓਅੰ ਨਮਹ' (ਓਅੰ ਨੂੰ ਨਮਸਕਾਰ)। ਪਾਂਧੇ (ਅਧਿਆਪਕ) ਬੱਚਿਆਂ ਨੂੰ ਪੜ੍ਹਾਉਣ ਵੇਲੇ ਉਹਨਾਂ ਦੀ ਪੱਟੀ (ਫੱਟੀ) ਉੱਤੇ ਇਹ ਲਿਖਦੇ ਸਨ। ਅੱਗੇ ਬਹੁਤ ਪਉੜੀਆਂ ਵੀ ਪੱਟੀ ਵਾਂਗ ਵਰਣਮਾਲਾ ਦੇ ਇੱਕ ਇੱਕ ਅੱਖਰ ਨਾਲ ਸ਼ੁਰੂ ਹੁੰਦੀਆਂ ਹਨ: ਸਸਾ, ਧਧਾ ਆਦਿ।",
+    "pa": "ਓਨਮ: 'ਓਅੰ ਨਮਹ' (ਓਅੰ ਨੂੰ ਨਮਸਕਾਰ)। ਪਾਂਧੇ (ਅਧਿਆਪਕ) ਬੱਚਿਆਂ ਨੂੰ ਪੜ੍ਹਾਉਣ ਵੇਲੇ ਉਹਨਾਂ ਦੀ ਪੱਟੀ (ਫੱਟੀ) ਉੱਤੇ ਇਹ ਲਿਖਦੇ ਸਨ। ਅੱਗੇ ਬਹੁਤ ਪਉੜੀਆਂ ਵੀ ਪੱਟੀ ਵਾਂਗ ਇੱਕ ਇੱਕ ਅੱਖਰ ਨਾਲ ਸ਼ੁਰੂ ਹੁੰਦੀਆਂ ਹਨ: ਸਸਾ, ਧਧਾ ਆਦਿ।",
     "en": "Onam: 'Om namah' (salutation to Om), which teachers wrote on children's slates when they taught them. Many of the pauris that follow also open, as on a slate, with a letter of the alphabet: Sassa, Dhadha and so on.",
     "from": [
      0
@@ -159,13 +163,13 @@
       "fact": "Onam is Om namah, salutation to Om, which teachers wrote on the pupils' slates",
       "type": "commentary",
       "source": "Darpan, Ang 930 (note on ਓਨਮ, first stanza)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the pauris go by the letters of the slate",
       "type": "commentary",
       "source": "Darpan, Ang 932 (note at pauri 18: the consonants of the patti begin here); guru-granth-sahib 930.2, 930.3, 936.5",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -180,39 +184,23 @@
     "key": "thagauri"
    }
   ],
-  "932.1": [
-   {
-    "pa": "ਸੁਹਾਗਾ: ਇੱਕ ਖਾਰ, ਜੋ ਸੁਨਿਆਰ ਕੁਠਾਲੀ ਵਿੱਚ ਪਾਉਂਦਾ ਹੈ ਤਾਂ ਕਿ ਸੋਨਾ ਪਿਘਲ ਜਾਵੇ। ਕਸਵੱਟੀ: ਉਹ ਪੱਥਰ ਜਿਸ ਉੱਤੇ ਸੋਨਾ ਰਗੜ ਕੇ ਵੇਖਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਖਰਾ ਹੈ ਜਾਂ ਖੋਟਾ।",
-    "en": "Borax: a salt that a goldsmith puts in the crucible to make the gold melt. The touchstone: a stone on which gold is rubbed to see whether it is true or false.",
-    "from": [
-     0
-    ],
-    "facts": [
-     {
-      "fact": "borax put in the crucible softens the gold",
-      "type": "commentary",
-      "source": "Darpan, Ang 932 (pauri 18); platts, सुहागा (borax)",
-      "check": null
-     },
-     {
-      "fact": "gold is rubbed on the touchstone to test it",
-      "type": "language",
-      "source": "Darpan, word-meaning of ਕਸਵਟੀ, Ang 797 (under ਸਰਾਫੁ); platts, कसौटी",
-      "check": null
-     }
-    ]
-   }
-  ],
   "935.3": [
    {
-    "pa": "ਦਰਪਣ ਅਨੁਸਾਰ ਭੈਣ ਇਹ ਸਰੀਰ ਹੈ ਅਤੇ ਵੀਰ ਜਿੰਦ ਹੈ। ਮੌਤ ਆਉਣ ਤੇ ਜਿੰਦ ਆਪਣੇ ਘਰ ਤੁਰ ਜਾਂਦੀ ਹੈ, ਅਤੇ ਸਰੀਰ ਪਿੱਛੇ ਰਹਿ ਕੇ ਸੜ ਜਾਂਦਾ ਹੈ।",
-    "en": "By the Darpan the sister is the body and the brother is the soul. When death comes the soul goes off to its own home, and the body is left behind and is burnt.",
+    "pa": "ਦਰਪਣ ਅਨੁਸਾਰ ਭੈਣ ਸਰੀਰ ਹੈ ਅਤੇ ਵੀਰ ਜਿੰਦ ਹੈ: ਮੌਤ ਵੇਲੇ ਜਿੰਦ ਆਪਣੇ ਘਰ ਤੁਰ ਜਾਂਦੀ ਹੈ ਅਤੇ ਸਰੀਰ ਸੜ ਜਾਂਦਾ ਹੈ। ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਭੈਣ ਮਨੁੱਖ ਦੀ ਬੁੱਧੀ ਹੈ ਅਤੇ ਵੀਰ ਦੁਨੀਆ ਦੀਆਂ ਚੀਜ਼ਾਂ ਹਨ: ਉਹ ਹੋਰਾਂ ਕੋਲ ਚਲੀਆਂ ਜਾਂਦੀਆਂ ਹਨ ਤਾਂ ਬੁੱਧੀ ਦੁੱਖ ਵਿੱਚ ਸੜਦੀ ਹੈ।",
+    "en": "By the Darpan the sister is the body and the brother is the soul: at death the soul goes off to its own home and the body is burnt. By the Faridkot Teeka the sister is a person's mind (buddhi) and the brothers are the goods of the world: when they pass to others, it burns with grief.",
     "facts": [
      {
       "fact": "the sister is the body, the brother the soul, parted at death",
       "type": "commentary",
       "source": "Darpan, Ang 935 (pauri 40)",
-      "check": null
+      "check": "corrected",
+      "was": "only the Darpan's reading was given, though the Faridkot Teeka reads the line otherwise"
+     },
+     {
+      "fact": "the sister is the intellect that craves worldly goods, the brothers are the goods, which go away to others",
+      "type": "commentary",
+      "source": "Faridkot Teeka on ਬੀਰਾ ਬੀਰਾ ਕਰਿ ਰਹੀ, Ang 935",
+      "check": "confirmed"
      }
     ]
    },
@@ -227,49 +215,69 @@
   ],
   "936.3": [
    {
-    "pa": "ਦਰਪਣ ਅਨੁਸਾਰ ਦੁਨੀਆ ਜੰਗ ਦਾ ਮੈਦਾਨ ਹੈ ਅਤੇ ਸਿਪਾਹੀ ਇੱਥੇ ਆਏ ਜੀਵ ਹਨ, ਜੋ ਆਪਣੀ ਰੋਜ਼ੀ (ਤਨਖ਼ਾਹ) ਲਿਖਾ ਕੇ ਆਏ ਹਨ। ਕਿਲ੍ਹਾ ਸਰੀਰ ਹੈ, ਬਾਦਸ਼ਾਹ ਪ੍ਰਭੂ, ਅਤੇ ਲੜਾਈ ਕਾਮ, ਕ੍ਰੋਧ ਵਰਗੇ ਵਿਕਾਰਾਂ ਨਾਲ ਹੈ।",
-    "en": "By the Darpan the world is a battlefield, and the soldiers are the people who have come into it, with their daily bread (their pay) already written down. The fort is the body, the King is God, and the fight is against lust, anger and the other vices.",
+    "pa": "ਦਰਪਣ ਅਤੇ ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਸਿਪਾਹੀ ਦੁਨੀਆ ਵਿੱਚ ਭੇਜੇ ਹੋਏ ਜੀਵ ਹਨ, ਕਿਲ੍ਹਾ ਸਰੀਰ ਹੈ ਅਤੇ ਪਾਤਸ਼ਾਹ ਪ੍ਰਭੂ। ਲਿਖੀ ਹੋਈ ਤਨਖ਼ਾਹ ਦਰਪਣ ਅਨੁਸਾਰ ਜੀਵ ਦੀ ਰੋਜ਼ੀ ਹੈ, ਅਤੇ ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਉਸ ਦੇ ਦੁੱਖ-ਸੁੱਖ।",
+    "en": "By the Darpan and the Faridkot Teeka the soldiers are the people sent into the world, the fort is the body, and the King is God. The pay already written down is, by the Darpan, each one's daily bread; by the Faridkot Teeka, each one's pains and joys.",
     "facts": [
      {
-      "fact": "the soldiers are beings come into the battlefield of the world with their sustenance written, the fort the body, the King God, the enemy the vices",
+      "fact": "the soldiers are beings come into the world, the fort the body, the King God",
+      "type": "commentary",
+      "source": "Darpan, Ang 936 (pauri 45); Faridkot Teeka on ਲਸਕਰੀਆ ਘਰ ਸੰਮਲੇ and ਗੜਿ ਦੋਹੀ, Ang 936",
+      "check": "corrected",
+      "was": "given as the Darpan's alone; both commentaries say it"
+     },
+     {
+      "fact": "the pay written down is their sustenance",
       "type": "commentary",
       "source": "Darpan, Ang 936 (pauri 45)",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "the pay written down is the pain and joy each is to undergo",
+      "type": "commentary",
+      "source": "Faridkot Teeka on ਲਸਕਰੀਆ ਘਰ ਸੰਮਲੇ, Ang 936",
+      "check": "confirmed"
      }
     ]
    }
   ],
   "936.5": [
    {
-    "pa": "ਗਾਰੁੜ: ਸੱਪ ਦਾ ਜ਼ਹਿਰ ਲਾਹੁਣ ਵਾਲਾ ਮੰਤਰ। ਇਸ ਦਾ ਨਾਂ ਗਰੁੜ ਪੰਛੀ ਤੋਂ ਹੈ, ਜੋ ਪੁਰਾਣਾਂ ਵਿੱਚ ਸੱਪਾਂ ਦਾ ਵੈਰੀ ਹੈ। ਇੱਥੇ ਸੱਪ ਮਨ ਹੈ (ਦਰਪਣ) ਜਾਂ ਕਾਮ ਵਰਗੇ ਵਿਕਾਰ (ਫ਼ਰੀਦਕੋਟ ਵਾਲਾ ਟੀਕਾ)।",
-    "en": "Garur: a charm to draw out a snake's poison. It is named after Garuda, the bird who in the Puranas is the enemy of snakes. Here the snake is the mind (the Darpan) or lust and the other vices (the Faridkot Teeka).",
+    "pa": "ਗਾਰੁੜ: ਸੱਪ ਦਾ ਜ਼ਹਿਰ ਲਾਹੁਣ ਵਾਲਾ ਮੰਤਰ। ਇਸ ਦਾ ਨਾਂ ਗਰੁੜ ਪੰਛੀ ਤੋਂ ਹੈ, ਜੋ ਪੁਰਾਣਾਂ ਵਿੱਚ ਸੱਪਾਂ ਦਾ ਵੈਰੀ ਹੈ। ਇੱਥੇ ਮੰਤਰ ਗੁਰੂ ਦਾ ਉਪਦੇਸ਼ ਹੈ, ਅਤੇ ਸੱਪ ਮਨ ਹੈ (ਦਰਪਣ) ਜਾਂ ਕਾਮ ਵਰਗੇ ਵਿਕਾਰ (ਫ਼ਰੀਦਕੋਟ ਵਾਲਾ ਟੀਕਾ)।",
+    "en": "Garur: a charm to draw out a snake's poison. It is named after Garuda, the bird who in the Puranas is the enemy of snakes. Here the charm is the Guru's teaching, and the snake is the mind (the Darpan) or lust and the other vices (the Faridkot Teeka).",
     "from": [
      0
     ],
     "facts": [
      {
-      "fact": "garud is a charm against snake poison",
+      "fact": "garud is a charm against snake poison, from Garuda",
       "type": "language",
       "source": "apte, गारुड",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "Garuda is the enemy of the serpent race",
-      "type": "language",
-      "source": "monier-williams, गरुड; bhagavata-purana 10.17.1",
-      "check": null
+      "fact": "Garuda is the enemy of the serpent race; serpents are his prey",
+      "type": "scripture",
+      "source": "monier-williams, गरुड; bhagavata-purana 10.17.3-10.17.8",
+      "check": "corrected",
+      "was": "the source given, 10.17.1, only asks the question; the story is in 10.17.3-10.17.8"
+     },
+     {
+      "fact": "the charm is the Guru's teaching",
+      "type": "commentary",
+      "source": "Darpan, Ang 936 (pauri 47); Faridkot Teeka on ੜਾੜੈ ਗਾਰੁੜੁ, Ang 936",
+      "check": "confirmed"
      },
      {
       "fact": "the snake is the mind",
       "type": "commentary",
       "source": "Darpan, Ang 936 (pauri 47)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the snakes are lust and the other vices",
       "type": "commentary",
       "source": "Faridkot Teeka on ੜਾੜੈ ਗਾਰੁੜੁ, Ang 936",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -279,8 +287,8 @@
     "key": "siddhas"
    },
    {
-    "pa": "ਸਿਧ ਗੋਸਟਿ: ਸਿੱਧਾਂ ਨਾਲ ਗੱਲਬਾਤ, ਜਿਸ ਵਿੱਚ ਸਿੱਧ ਪੁੱਛਦੇ ਹਨ ਅਤੇ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਜਵਾਬ ਦਿੰਦੇ ਹਨ। ਦਰਪਣ ਅਨੁਸਾਰ ਇਹ ਗੱਲਬਾਤ ਬਟਾਲੇ ਦੇ ਨੇੜੇ ਅੱਚਲ ਵਿਖੇ ਸ਼ਿਵਰਾਤ ਦੇ ਮੇਲੇ ਤੇ ਹੋਈ, ਜਿੱਥੇ ਜੋਗੀ ਇਕੱਠੇ ਹੁੰਦੇ ਸਨ।",
-    "en": "Sidh Gosht: the talk with the Siddhas, in which they ask and Guru Nanak Dev Ji answers. By the Darpan it took place at Achal, near Batala, at the Shivratri fair, where yogis used to gather.",
+    "pa": "ਸਿਧ ਗੋਸਟਿ: ਸਿੱਧਾਂ ਨਾਲ ਗੱਲਬਾਤ, ਜਿਸ ਵਿੱਚ ਸਿੱਧ ਪੁੱਛਦੇ ਹਨ ਅਤੇ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਜਵਾਬ ਦਿੰਦੇ ਹਨ। ਦਰਪਣ ਅਤੇ ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਇਹ ਬਟਾਲੇ ਦੇ ਨੇੜੇ ਅੱਚਲ ਵਿਖੇ ਸ਼ਿਵਰਾਤ ਦੇ ਮੇਲੇ ਤੇ ਹੋਈ, ਜਿੱਥੇ ਜੋਗੀ ਇਕੱਠੇ ਹੁੰਦੇ ਸਨ।",
+    "en": "Sidh Gosht: the talk with the Siddhas, in which they ask and Guru Nanak Dev Ji answers. By the Darpan and the Faridkot Teeka it took place at Achal, near Batala, at the Shivratri fair, where yogis used to gather.",
     "from": [
      0
     ],
@@ -289,36 +297,14 @@
       "fact": "a dialogue in which the Siddhas ask and Guru Nanak Dev Ji answers",
       "type": "commentary",
       "source": "Darpan, introduction to Sidh Gosht, Ang 938; https://www.thesikhencyclopedia.com/sidh-gosti",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "held at Achal near Batala at the Shivratri fair, where yogis gathered",
       "type": "commentary",
-      "source": "Darpan, introduction to Sidh Gosht, Ang 938, and note at pauri 17, Ang 939",
-      "check": null
-     }
-    ]
-   }
-  ],
-  "938.6": [
-   {
-    "pa": "ਚਰਪਟ: ਇੱਕ ਨਾਥ ਜੋਗੀ। ਇਸ ਨਾਂ ਦਾ ਮਸ਼ਹੂਰ ਜੋਗੀ ਦਸਵੀਂ ਸਦੀ ਵਿੱਚ ਹੋਇਆ ਸੀ; ਦਰਪਣ ਅਨੁਸਾਰ ਇਹ ਉਸੇ ਨਾਂ ਦਾ ਇੱਕ ਹੋਰ ਜੋਗੀ ਹੈ, ਜੋ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੇ ਵੇਲੇ ਸੀ।",
-    "en": "Charpat: a Nath yogi. The famous yogi of this name lived in the tenth century; by the Darpan this is another of the same name, who lived in Guru Nanak Dev Ji's time.",
-    "from": [
-     0
-    ],
-    "facts": [
-     {
-      "fact": "Charpat was a yogi of the Nath tradition",
-      "type": "history",
-      "source": "https://www.thesikhencyclopedia.com/sidh-gosti",
-      "check": null
-     },
-     {
-      "fact": "the first Charpat lived in the tenth century, and this is a yogi of Guru Nanak Dev Ji's time with his name",
-      "type": "commentary",
-      "source": "Darpan, introduction to Sidh Gosht, Ang 938",
-      "check": null
+      "source": "Darpan, introduction to Sidh Gosht, Ang 938, and note at pauri 17, Ang 939; Faridkot Teeka, opening of Sidh Gosht, Ang 938 (the Shabdarth, Ang 938: the gist of the talks at Achal and at Gorakh Hatri)",
+      "check": "corrected",
+      "was": "given as the Darpan's alone; the Faridkot Teeka says the same"
      }
     ]
    }
@@ -333,8 +319,8 @@
     "key": "six-darshans"
    },
    {
-    "pa": "ਗੋਰਖਨਾਥ ਨੂੰ ਮੰਨਣ ਵਾਲੇ ਜੋਗੀ ਬਾਰਾਂ ਪੰਥਾਂ ਵਿੱਚ ਵੰਡੇ ਹੋਏ ਸਨ। ਦਰਪਣ ਅਨੁਸਾਰ ਜੋਗੀ ਇੱਥੇ ਗੁਰੂ ਜੀ ਨੂੰ ਆਪਣੇ 'ਆਈ ਪੰਥ' ਵਿੱਚ ਆਉਣ ਲਈ ਕਹਿੰਦਾ ਹੈ। ਮੁੰਦਰਾਂ, ਝੋਲੀ ਅਤੇ ਗੋਦੜੀ ਜੋਗੀਆਂ ਦਾ ਭੇਖ ਹੈ।",
-    "en": "The yogis who followed Gorakhnath were divided into twelve orders. By the Darpan the yogi here asks the Guru to join his own, the Aai order. The earrings, the bag and the patched coat are a yogi's garb.",
+    "pa": "ਗੋਰਖਨਾਥ ਨੂੰ ਮੰਨਣ ਵਾਲੇ ਜੋਗੀ ਬਾਰਾਂ ਪੰਥਾਂ ਵਿੱਚ ਵੰਡੇ ਹੋਏ ਸਨ। ਦਰਪਣ ਅਤੇ ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਜੋਗੀ ਇੱਥੇ ਗੁਰੂ ਜੀ ਨੂੰ ਆਪਣੇ 'ਆਈ ਪੰਥ' ਵਿੱਚ ਆਉਣ ਲਈ ਕਹਿੰਦਾ ਹੈ।",
+    "en": "The yogis who followed Gorakhnath were divided into twelve orders. By the Darpan and the Faridkot Teeka the yogi here asks the Guru to join his own, the Aai order.",
     "from": [
      0
     ],
@@ -342,54 +328,56 @@
      {
       "fact": "the yogis have twelve orders, and the one meant is the Aai Panth",
       "type": "commentary",
-      "source": "Darpan, Ang 939 (pauri 9); Faridkot Teeka on the same line",
-      "check": null
+      "source": "Darpan, Ang 939 (pauri 9); Faridkot Teeka on ਬਾਰਹ ਅੰਤਰਿ ਏਕੁ ਸਰੇਵਹੁ, Ang 939",
+      "check": "corrected",
+      "was": "given as the Darpan's alone; both commentaries say it"
      },
      {
       "fact": "the speaker, Loharipa, is Gorakhnath's follower",
       "type": "scripture",
       "source": "guru-granth-sahib 938.9; Darpan, Ang 939 (pauri 7)",
-      "check": null
-     },
-     {
-      "fact": "earrings, bag and patched coat are the yogi's garb",
-      "type": "commentary",
-      "source": "Darpan, Ang 939 (pauri 9)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "939.10": [
    {
-    "pa": "ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਕਈ ਸਾਲ ਘਰੋਂ ਦੂਰ ਲੰਮੇ ਸਫ਼ਰਾਂ (ਉਦਾਸੀਆਂ) ਤੇ ਰਹੇ। ਦਰਪਣ ਅਨੁਸਾਰ ਸਿੱਧ ਉਦੋਂ ਸੁਮੇਰ ਪਰਬਤ ਤੇ ਉਹਨਾਂ ਨੂੰ ਉਦਾਸੀ ਬਾਣੇ ਵਿੱਚ ਮਿਲੇ ਸਨ। ਹੁਣ ਗੁਰੂ ਜੀ ਕਰਤਾਰਪੁਰ ਵਿੱਚ ਘਰ-ਬਾਰ ਵਾਲੇ ਬਣ ਕੇ ਰਹਿੰਦੇ ਸਨ।",
-    "en": "Guru Nanak Dev Ji was away from home for many years on long journeys (udasis). By the Darpan the Siddhas had met him then on Mount Sumer, in a renunciant's dress. By now he was living at Kartarpur as a householder.",
+    "pa": "ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਕਈ ਸਾਲ ਘਰੋਂ ਦੂਰ ਲੰਮੇ ਸਫ਼ਰਾਂ (ਉਦਾਸੀਆਂ) ਤੇ ਰਹੇ। ਦਰਪਣ ਅਨੁਸਾਰ ਸਿੱਧ ਇੱਥੇ ਉਸ ਵੇਲੇ ਦੇ ਸਾਧੂਆਂ ਵਾਲੇ ਬਾਣੇ ਬਾਰੇ ਪੁੱਛਦੇ ਹਨ; ਇਸ ਗੱਲਬਾਤ ਵੇਲੇ ਗੁਰੂ ਜੀ ਕਰਤਾਰਪੁਰ ਵਿੱਚ ਘਰ-ਬਾਰ ਵਾਲੇ ਬਣ ਕੇ ਰਹਿੰਦੇ ਸਨ।",
+    "en": "Guru Nanak Dev Ji was away from home for many years on long journeys (udasis). By the Darpan the Siddhas ask here about the renunciant's dress he wore in those days; by the time of this talk he was living at Kartarpur as a householder.",
     "facts": [
      {
-      "fact": "the Siddhas had met the Guru on Sumer in the dress of an udasi, and at this meeting he was dressed as a householder, come from Kartarpur",
+      "fact": "the question points to the udasi's dress in which the Siddhas had met the Guru earlier; at this meeting he was dressed as a householder, come from Kartarpur",
       "type": "commentary",
       "source": "Darpan, Ang 939 (note at pauri 17)",
-      "check": null
+      "check": "corrected",
+      "was": "the note told of the earlier meeting on Mount Sumer, which the line does not need, and did not say that the question is about that time"
      },
      {
-      "fact": "the Guru made long journeys, then settled at Kartarpur",
+      "fact": "the Guru made long journeys (1507-1521), then settled at Kartarpur",
       "type": "history",
-      "source": "Darpan, introduction to Sidh Gosht, Ang 938; https://www.thesikhencyclopedia.com/sidh-gosti",
-      "check": null
+      "source": "Darpan, introduction to Sidh Gosht, Ang 938, and its life of the Guru (the udasis); https://www.thesikhencyclopedia.com/sidh-gosti",
+      "check": "confirmed"
      }
     ]
    }
   ],
   "939.12": [
    {
-    "pa": "ਦੰਦਾਂ ਤੋਂ ਬਿਨਾਂ ਲੋਹਾ ਖਾਣਾ: ਬਹੁਤ ਔਖੇ ਕੰਮ ਦੀ ਮਿਸਾਲ। ਦਰਪਣ ਅਨੁਸਾਰ ਇੱਥੇ ਉਹ ਔਖਾ ਕੰਮ ਮਾਇਆ ਦੇ ਅਸਰ ਤੋਂ ਬਚਣਾ ਹੈ।",
-    "en": "To eat iron without teeth: a picture of a task that is very hard. By the Darpan that hard task is to escape the hold of Maya.",
+    "pa": "ਦੰਦਾਂ ਤੋਂ ਬਿਨਾਂ ਲੋਹਾ ਚੱਬਣਾ: ਬਹੁਤ ਔਖੇ ਕੰਮ ਦੀ ਮਿਸਾਲ। ਦਰਪਣ ਅਨੁਸਾਰ ਉਹ ਔਖਾ ਕੰਮ ਮਾਇਆ ਦੇ ਅਸਰ ਤੋਂ ਬਚਣਾ ਹੈ। ਅਗਲੀ ਪਉੜੀ ਵਿੱਚ ਗੁਰੂ ਜੀ ਜਵਾਬ ਦਿੰਦੇ ਹਨ: ਮਾਇਆ ਦੇ ਤਿੰਨ ਗੁਣ ਮਿਟਾਇਆਂ ਇਹ ਲੋਹਾ ਖਾਧਾ ਜਾਂਦਾ ਹੈ।",
+    "en": "To chew iron without teeth: a picture of a task that is very hard. By the Darpan that task is to escape the hold of Maya. The Guru answers in the next pauri: this iron is eaten by erasing Maya's three qualities.",
     "facts": [
      {
       "fact": "chewing iron without teeth is likened to escaping Maya's influence",
       "type": "commentary",
       "source": "Darpan, Ang 939-940 (pauris 19 and 20)",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "the answer: erasing the three qualities, the iron is eaten",
+      "type": "scripture",
+      "source": "guru-granth-sahib 940.1; Faridkot Teeka on ਤ੍ਰੈ ਗੁਣ ਮੇਟੇ ਖਾਈਐ ਸਾਰੁ, Ang 940",
+      "check": "confirmed"
      }
     ]
    }
@@ -406,8 +394,8 @@
   ],
   "941.1": [
    {
-    "pa": "ਕਈ ਲੋਕ ਭੂਤਾਂ-ਪ੍ਰੇਤਾਂ ਨੂੰ ਵੱਸ ਵਿੱਚ ਕਰਨ ਅਤੇ ਜਾਦੂ ਵਾਲੀਆਂ ਤਾਕਤਾਂ ਪਾਉਣ ਲਈ ਮਸਾਣਾਂ ਵਿੱਚ ਬੈਠ ਕੇ ਮੰਤਰ ਪੜ੍ਹਦੇ ਸਨ।",
-    "en": "Some people sat on cremation grounds and chanted mantras, to bring spirits under their control and gain magical powers.",
+    "pa": "ਕਈ ਲੋਕ ਭੂਤਾਂ-ਪ੍ਰੇਤਾਂ ਨੂੰ ਆਪਣੇ ਵੱਸ ਵਿੱਚ ਕਰਨ ਲਈ ਮਸਾਣਾਂ ਵਿੱਚ ਬੈਠ ਕੇ ਮੰਤਰ ਪੜ੍ਹਦੇ ਸਨ।",
+    "en": "Some people sat on cremation grounds and chanted mantras, to bring spirits under their control.",
     "from": [
      0
     ],
@@ -416,28 +404,16 @@
       "fact": "magical rites were done on burning-grounds to gain control over evil spirits",
       "type": "language",
       "source": "monier-williams, श्मशानसाधन",
-      "check": null
+      "check": "corrected",
+      "was": "\"and gain magical powers\" had no source"
      },
      {
       "fact": "the line speaks of those who sit on cremation grounds repeating mantras",
       "type": "commentary",
       "source": "Faridkot Teeka on ਮੰਤ੍ਰਿ ਮਸਾਣਿ, Ang 941; Darpan, Ang 941 (pauri 26)",
-      "check": null
+      "check": "confirmed"
      }
     ]
-   }
-  ],
-  "941.6": [
-   {
-    "key": "eight-siddhis",
-    "from": [
-     0
-    ]
-   }
-  ],
-  "941.9": [
-   {
-    "key": "twelve-ten-orders"
    }
   ],
   "942.6": [
@@ -448,8 +424,8 @@
     "key": "ram-bridge"
    },
    {
-    "pa": "ਬਭੀਖਣ: ਰਾਵਣ ਦਾ ਭਰਾ, ਜੋ ਰਾਮ ਜੀ ਨਾਲ ਆ ਰਲਿਆ। ਤੁਲਸੀਦਾਸ ਦੀ ਰਾਮਾਇਣ ਵਿੱਚ ਉਸ ਨੇ ਰਾਮ ਜੀ ਨੂੰ ਭੇਤ ਦੱਸਿਆ ਕਿ ਰਾਵਣ ਦੀ ਧੁੰਨੀ ਵਿੱਚ ਅੰਮ੍ਰਿਤ ਹੈ ਅਤੇ ਉਹ ਉਸੇ ਕਰਕੇ ਨਹੀਂ ਮਰਦਾ।",
-    "en": "Babhikhan (Vibhishan): Ravan's brother, who came over to Ram's side. In the Ramayana of Tulsidas he told Ram the secret that there was nectar in Ravan's navel, and that this kept him from dying.",
+    "pa": "ਬਭੀਖਣ: ਰਾਵਣ ਦਾ ਭਰਾ, ਜਿਸ ਨੇ ਰਾਮ ਜੀ ਨਾਲ ਰਲ ਕੇ ਉਹਨਾਂ ਨੂੰ ਰਾਵਣ ਦੇ ਭੇਤ ਦੱਸੇ। ਤੁਲਸੀਦਾਸ ਦੀ ਰਾਮਾਇਣ ਵਿੱਚ, ਜੋ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਤੋਂ ਬਾਅਦ ਲਿਖੀ ਗਈ, ਭੇਤ ਇਹ ਹੈ ਕਿ ਰਾਵਣ ਧੁੰਨੀ ਵਿਚਲੇ ਅੰਮ੍ਰਿਤ ਕਰਕੇ ਨਹੀਂ ਮਰਦਾ। ਇੱਥੇ ਰਾਵਣ ਮਨ ਹੈ (ਦਰਪਣ) ਜਾਂ ਹੰਕਾਰ (ਫ਼ਰੀਦਕੋਟ ਵਾਲਾ ਟੀਕਾ)।",
+    "en": "Babhikhan (Vibhishan): Ravan's brother, who joined Ram and told him Ravan's secrets. In the Ramayana of Tulsidas, written after Guru Nanak Dev Ji's time, the secret is that nectar in Ravan's navel keeps him from dying. Here Ravan stands for the mind (the Darpan) or pride (the Faridkot Teeka).",
     "from": [
      0
     ],
@@ -457,20 +433,40 @@
      {
       "fact": "Vibhishan, Ravan's brother, came over to Ram",
       "type": "scripture",
-      "source": "valmiki-ramayana yuddha.19.25-yuddha.19.26, yuddha.89.2",
-      "check": null
-     },
-     {
-      "fact": "he told Ram that the nectar in Ravan's navel kept him alive",
-      "type": "scripture",
-      "source": "manas lanka.102.cau3",
-      "check": null
+      "source": "valmiki-ramayana yuddha.17.1, yuddha.19.25-yuddha.19.26",
+      "check": "corrected",
+      "was": "the source given, yuddha.89.2, shows him only in the later battle"
      },
      {
       "fact": "Babhikhan is the brother who told Ram the secrets",
       "type": "commentary",
       "source": "Darpan, Ang 942 (pauri 40)",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "he told Ram that the nectar in Ravan's navel kept him alive",
+      "type": "scripture",
+      "source": "manas lanka.102.cau2-lanka.102.cau3",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Tulsidas began his Ramayana in Samvat 1631 (1574), after Guru Nanak Dev Ji's passing (1539)",
+      "type": "history",
+      "source": "manas bal.34.cau2; Darpan, introduction to Sidh Gosht, Ang 938 (September 1539)",
+      "check": "corrected",
+      "was": "the note did not say that this telling is later than the Guru's bani"
+     },
+     {
+      "fact": "Ravan here is the mind",
+      "type": "commentary",
+      "source": "Darpan, Ang 942 (pauri 40)",
+      "check": "confirmed"
+     },
+     {
+      "fact": "Ravan here is pride",
+      "type": "commentary",
+      "source": "Faridkot Teeka on ਰਾਮਚੰਦਿ ਮਾਰਿਓ ਅਹਿ ਰਾਵਣੁ, Ang 942; Shabdarth, note 22, Ang 942",
+      "check": "confirmed"
      }
     ]
    }
@@ -483,10 +479,22 @@
     "why": "a note on a sung word of the measure, not on the sense; such notes go (footnote-checker.md, Settled)"
    }
   ],
+  "932.1": [
+   {
+    "from": 0,
+    "why": "the meaning says it: borax melts the gold, the touchstone and the fire try it, the assayer judges it; the tapped word gives borax and touchstone"
+   }
+  ],
   "933.1": [
    {
     "from": 0,
     "why": "the meaning already gives both senses ('surely', 'the One Lord'); the rest is how the word is made"
+   }
+  ],
+  "938.6": [
+   {
+    "from": 0,
+    "why": "the meaning shows him as one of the Siddhas who ask, and the tapped word says a Siddha yogi; that he is a later namesake of the famous Charpat is the Darpan's alone, and the line does not need it"
    }
   ],
   "939.4": [
@@ -494,9 +502,15 @@
     "from": 0,
     "why": "the meaning says it: the grass mat, the loincloth"
    }
+  ],
+  "941.6": [
+   {
+    "from": 0,
+    "why": "the tapped word gives siddhis: miraculous powers; the list of the eight adds nothing the line needs, and the eight siddhis have no note at 203.2, 297.3, 298.4, 717.5 and 839.10"
+   }
   ]
  },
  "meaning_fixes": [],
  "new_shared": {},
- "checked": false
+ "checked": true
 }

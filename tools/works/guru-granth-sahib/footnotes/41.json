@@ -300,19 +300,25 @@
   "916.1": [
    {
     "from": 0,
-    "why": "the meaning says it (\"my trading venture\", \"profit\"), and ਖੇਪ is explained by the tapped word"
+    "why": "the meaning says it (\"my trading venture\", \"profit\"), and ਖੇਪ is explained by the tapped word",
+    "en": "Khep: a merchant's consignment of goods, taken out to trade.",
+    "pa": "ਖੇਪ: ਵਪਾਰੀ ਦਾ ਮਾਲ, ਜੋ ਉਹ ਵਣਜ ਲਈ ਲੈ ਕੇ ਤੁਰਦਾ ਹੈ।"
    }
   ],
   "912.1": [
    {
     "from": 1,
-    "why": "the meaning says it is a tilak put on the brow; where the clay comes from is not needed for the line, and the shabad has three other notes"
+    "why": "the meaning says it is a tilak put on the brow; where the clay comes from is not needed for the line, and the shabad has three other notes",
+    "en": "Gopi chandan: the yellow clay of a pool at Dwarka, with which Vaishnavs mark the tilak on the brow.",
+    "pa": "ਗੋਪੀ ਚੰਦਨ: ਦੁਆਰਕਾ ਦੇ ਇੱਕ ਤਲਾਬ ਦੀ ਪੀਲੀ ਮਿੱਟੀ, ਜਿਸ ਦਾ ਤਿਲਕ ਵੈਸ਼ਨਵ ਮੱਥੇ ਉੱਤੇ ਲਾਉਂਦੇ ਹਨ।"
    }
   ],
   "919.7": [
    {
     "from": 0,
-    "why": "the meaning glosses both words (\"sanmukh, facing the Guru\"; 920.1 \"turns away from the Guru (vemukh)\"), and the pauri itself tells who is sanmukh"
+    "why": "the meaning glosses both words (\"sanmukh, facing the Guru\"; 920.1 \"turns away from the Guru (vemukh)\"), and the pauri itself tells who is sanmukh",
+    "en": "Sanmukh: one who can face the Guru, with nothing to hide; vemukh (the next pauri): one who has turned his face away from him.",
+    "pa": "ਸਨਮੁਖ: ਜੋ ਗੁਰੂ ਦੇ ਸਾਹਮਣੇ ਮੂੰਹ ਕਰ ਸਕੇ, ਜਿਸ ਦੇ ਅੰਦਰ ਲੁਕਾਉਣ ਨੂੰ ਕੁਝ ਨਹੀਂ; ਬੇਮੁਖ (ਅਗਲੀ ਪਉੜੀ): ਜਿਸ ਨੇ ਗੁਰੂ ਵੱਲੋਂ ਮੂੰਹ ਮੋੜ ਲਿਆ ਹੈ।"
    }
   ]
  },
@@ -337,5 +343,6 @@
   }
  ],
  "new_shared": {},
- "checked": true
+ "checked": true,
+ "applied": true
 }
