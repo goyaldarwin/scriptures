@@ -283,7 +283,9 @@
   "755.1": [
    {
     "from": 0,
-    "why": "a note on a word and its grammar (the plural of ਪਲਰ, straw); the meaning already says 'for the price of straw'; that meaning stands: the Shabdarth (Ang 756) and the Faridkot Teeka (faults known as empty and given up) bear it out, and the Darpan itself reads the same phrase so at Ang 303 (ਅਉਗਣ ਵਿਕਣਿ ਪਲਰੀ), though here it takes the word as 'they blossom'"
+    "why": "a note on a word and its grammar (the plural of ਪਲਰ, straw); the meaning already says 'for the price of straw'; that meaning stands: the Shabdarth (Ang 756) and the Faridkot Teeka (faults known as empty and given up) bear it out, and the Darpan itself reads the same phrase so at Ang 303 (ਅਉਗਣ ਵਿਕਣਿ ਪਲਰੀ), though here it takes the word as 'they blossom'",
+    "en": "ਪਲੑਰਨਿ: the plural of ਪਲਰ (Sanskrit palal), straw.",
+    "pa": "ਪਲੑਰਨਿ: ਪਲਰ (ਸੰਸਕ੍ਰਿਤ ਪਲਾਲ), ਪਰਾਲੀ, ਦਾ ਬਹੁ-ਵਚਨ।"
    }
   ],
   "750.2": [
@@ -307,5 +309,6 @@
   }
  ],
  "new_shared": {},
- "checked": true
+ "checked": true,
+ "applied": true
 }
