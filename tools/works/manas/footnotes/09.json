@@ -546,7 +546,7 @@
   ],
   "ayodhya.201.cau1": [
    {
-    "key": "serpent_gem"
+    "key": "serpent-gem"
    }
   ],
   "ayodhya.203.cau4": [
@@ -902,7 +902,7 @@
   ],
   "ayodhya.218.cau3": [
    {
-    "key": "ambarisha-durvasa"
+    "key": "ambarisha"
    }
   ],
   "ayodhya.219.cau3": [
@@ -993,103 +993,6 @@
  },
  "dropped": {},
  "meaning_fixes": [],
- "new_shared": {
-  "valmiki-ulta-nam": {
-   "hi": "परम्परा बताती है कि वाल्मीकिजी पहले राहगीरोंको लूटते थे। सप्तर्षियोंने उन्हें रामनाम जपनेको कहा, पर उनके मुँहसे ‘राम’ न निकला। तब उन्होंने उलटा ‘मरा, मरा’ जपा, जो जपते-जपते ‘राम, राम’ बन जाता है, और वे महान् ऋषि हो गये।",
-   "en": "Tradition says that Vālmīki once robbed travellers. The seven sages told him to repeat Rāma's name, but he could not bring himself to say it. So he said it backwards, marā, marā, which turns into Rāma, Rāma as it is repeated, and he became a great seer.",
-   "facts": [
-    {
-     "fact": "Vālmīki, once a robber, was told by seven sages to chant the name reversed, and became a saint",
-     "type": "tradition",
-     "source": "https://www.hindu-blog.com/2013/04/story-of-mara-and-sage-valmiki-chanting.html",
-     "check": null
-    },
-    {
-     "fact": "He was purified by repeating the reversed name (marā, marā)",
-     "type": "commentary",
-     "source": "manas bal.19.cau3 (Gita Press, hi)",
-     "check": null
-    }
-   ]
-  },
-  "bhagiratha": {
-   "hi": "राजा सगरके पुत्र कपिल मुनिका अपमान करके भस्म हो गये थे, और केवल गंगाजल ही उन्हें तार सकता था। उनके वंशज भगीरथ श्रीरामजीके ही कुलके राजा थे। उन्होंने कठिन तप करके गंगाजीको स्वर्गसे धरतीपर उतारा।",
-   "en": "The sons of King Sagara were burnt to ashes for insulting the sage Kapila, and only the water of the Gaṅgā could save them. Their descendant Bhagīratha, a king of Śrī Rāma's own line, brought her down from heaven to earth by hard austerities.",
-   "facts": [
-    {
-     "fact": "Sagara's sons insulted Kapila and were burnt to ashes",
-     "type": "scripture",
-     "source": "bhagavata-purana 9.8.12",
-     "check": null
-    },
-    {
-     "fact": "Only the Gaṅgā's water could save them",
-     "type": "scripture",
-     "source": "bhagavata-purana 9.8.29",
-     "check": null
-    },
-    {
-     "fact": "Bhagīratha, son of Dilīpa, won the Gaṅgā by austerity and led her to the ashes",
-     "type": "scripture",
-     "source": "bhagavata-purana 9.9.2-9.9.12",
-     "check": null
-    },
-    {
-     "fact": "Bhagīratha is an ancestor of Daśaratha and Śrī Rāma",
-     "type": "scripture",
-     "source": "valmiki-ramayana bala.70.38-bala.70.43",
-     "check": null
-    }
-   ]
-  },
-  "ashta-siddhi": {
-   "hi": "सिद्धियाँ योगसे मिलनेवाली आठ अलौकिक शक्तियाँ हैं, जैसे बहुत छोटा हो जाना (अणिमा), बहुत बड़ा हो जाना (महिमा) या मनचाही वस्तु पा लेना। ऋद्धि यानी हर तरहकी समृद्धि। यहाँ ये सेविकाएँ बनकर सामने आती हैं।",
-   "en": "The Siddhis are the eight extraordinary powers that come through yoga, such as becoming very small (aṇimā) or very large (mahimā), or obtaining whatever one wishes. The Riddhis are every kind of prosperity. Here they appear in person, as servants.",
-   "facts": [
-    {
-     "fact": "The eight siddhis, beginning with aṇimā, mahimā and laghimā",
-     "type": "scripture",
-     "source": "bhagavata-purana 11.15.4-11.15.5; mahabharata 13.145.64d1264",
-     "check": null
-    },
-    {
-     "fact": "The Riddhis and Siddhis came and asked for orders",
-     "type": "scripture",
-     "source": "manas ayodhya.213.cau4",
-     "check": null
-    }
-   ]
-  },
-  "ambarisha-durvasa": {
-   "hi": "दुर्वासा ऋषिने गुस्सेमें आकर विष्णुभक्त राजा अम्बरीषको मारनेके लिये एक कृत्या (मारनेवाली शक्ति) पैदा की। भगवान्‌के चक्रने उसे जला दिया और दुर्वासाके पीछे पड़ गया। भगवान्‌ने भी कहा कि मैं भक्तोंके अधीन हूँ; आखिर अम्बरीषसे ही माफी माँगनेपर वे बचे।",
-   "en": "In a fit of anger the sage Durvāsā created a killing spirit to destroy King Ambarīṣa, a devotee of Viṣṇu. The Lord's discus burnt it up and then pursued Durvāsā. Even the Lord told him: I am in my devotees' hands. He was saved only when he begged Ambarīṣa himself for pardon.",
-   "facts": [
-    {
-     "fact": "Durvāsā, enraged, made a kṛtyā to kill Ambarīṣa",
-     "type": "scripture",
-     "source": "bhagavata-purana 9.4.43-9.4.46",
-     "check": null
-    },
-    {
-     "fact": "The discus burnt it and chased Durvāsā",
-     "type": "scripture",
-     "source": "bhagavata-purana 9.4.48-9.4.49",
-     "check": null
-    },
-    {
-     "fact": "The Lord said he is subject to his devotees and sent him to Ambarīṣa",
-     "type": "scripture",
-     "source": "bhagavata-purana 9.4.63-9.4.71",
-     "check": null
-    },
-    {
-     "fact": "Durvāsā clasped the king's feet, and at the king's prayer the discus grew calm",
-     "type": "scripture",
-     "source": "bhagavata-purana 9.5.1-9.5.12",
-     "check": null
-    }
-   ]
-  }
- },
+ "new_shared": {},
  "checked": false
 }

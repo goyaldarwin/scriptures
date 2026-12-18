@@ -41,7 +41,7 @@
   ],
   "bal.186.cha4": [
    {
-    "key": "samudra-manthan"
+    "key": "ocean-churning"
    }
   ],
   "bal.187.cau2": [
@@ -364,7 +364,7 @@
   ],
   "bal.203.cau4": [
    {
-    "key": "neti"
+    "key": "neti-neti"
    }
   ],
   "bal.204.cau2": [
@@ -601,7 +601,7 @@
   ],
   "bal.216.cau1": [
    {
-    "key": "neti"
+    "key": "neti-neti"
    }
   ],
   "bal.216.cau2": [
@@ -995,7 +995,7 @@
   ],
   "bal.247.cau4": [
    {
-    "key": "samudra-manthan"
+    "key": "ocean-churning"
    }
   ],
   "bal.250.cau1": [
@@ -1069,229 +1069,6 @@
    "check": null
   }
  ],
- "new_shared": {
-  "samudra-manthan": {
-   "hi": "अमृत पानेके लिये देवताओं और असुरोंने मिलकर क्षीरसागरको मथा। मन्दराचल मथानी बना और वासुकि नाग रस्सी। पर्वत डूबने लगा, तो भगवान्‌ने कच्छप बनकर उसे अपनी पीठपर उठा लिया।",
-   "en": "To win the nectar, the gods and the asuras together churned the Ocean of Milk. Mount Mandara was the churning rod and the serpent Vāsuki the rope. When the mountain began to sink, the Lord became a tortoise and held it up on his back.",
-   "facts": [
-    {
-     "fact": "Gods and asuras churned the ocean of milk for nectar, with Vāsuki as the rope and Mandara as the rod",
-     "type": "scripture",
-     "source": "valmiki-ramayana bala.45.17-45.18",
-     "check": null
-    },
-    {
-     "fact": "The mountain sank, and the Lord became a tortoise and bore it on his back",
-     "type": "scripture",
-     "source": "bhagavata-purana 8.7.6-8.7.9",
-     "check": null
-    }
-   ]
-  },
-  "rahu": {
-   "hi": "राहु एक असुर था, जिसने देवताओंकी पंक्तिमें छिपकर अमृत पी लिया। सूर्य और चन्द्रमाने उसे पहचनवा दिया, तो भगवान्‌ने उसका सिर काट दिया। वह अमर सिर उसी वैरसे पूर्णिमा और अमावस्याको उन्हें पकड़ता है; इसीको ग्रहण कहते हैं।",
-   "en": "Rāhu was an asura who slipped in among the gods and drank the nectar. The sun and the moon gave him away, and the Lord cut off his head. For that old grudge the deathless head still seizes them at full moon and new moon; this is what is called an eclipse.",
-   "facts": [
-    {
-     "fact": "Rāhu, disguised among the gods, drank nectar; the sun and moon exposed him; Hari cut off his head, which became immortal and attacks them at new and full moon",
-     "type": "scripture",
-     "source": "bhagavata-purana 8.9.24-8.9.26",
-     "check": null
-    }
-   ]
-  },
-  "vishvamitra": {
-   "hi": "विश्वामित्रजी राजा गाधिके पुत्र थे और पहले खुद राजा थे। वसिष्ठजीके ब्रह्मबलसे हारकर उन्होंने राज्य छोड़ा और बहुत लंबे तपसे ब्रह्मर्षि (सबसे ऊँचे ऋषि) बने। दिव्य अस्त्रोंका ज्ञान उनके पास राजा रहनेके समयसे था।",
-   "en": "Viśvāmitra was the son of King Gādhi and was once a king himself. Defeated by the spiritual power of Vasiṣṭha, he left his kingdom and by very long austerities became a brahmarṣi, a seer of the highest rank. His knowledge of divine weapons went back to his days as a king.",
-   "facts": [
-    {
-     "fact": "Viśvāmitra was the son of Gādhi and ruled as a king",
-     "type": "scripture",
-     "source": "valmiki-ramayana bala.51.17-51.20",
-     "check": null
-    },
-    {
-     "fact": "Defeated by Vasiṣṭha's brahmanical power, he took to austerity to become a Brahmin",
-     "type": "scripture",
-     "source": "valmiki-ramayana bala.56.21-56.24",
-     "check": null
-    },
-    {
-     "fact": "He was recognised as a brahmarṣi",
-     "type": "scripture",
-     "source": "valmiki-ramayana bala.65.20-65.28",
-     "check": null
-    },
-    {
-     "fact": "He received the missiles from Śiva while he ruled a kingdom",
-     "type": "scripture",
-     "source": "valmiki-ramayana bala.21.13",
-     "check": null
-    }
-   ]
-  },
-  "kakabhushundi": {
-   "hi": "काकभुशुण्डिजी कौएके शरीरमें रहनेवाले महान् रामभक्त हैं, जिन्होंने गरुड़जीको रामकथा सुनायी। वे कहते हैं कि जब-जब श्रीरामजी अवतार लेते हैं, वे अयोध्या जाकर पाँच वर्षतक उनकी बाललीला देखते हैं (उत्तरकाण्ड, दोहा ७५)।",
-   "en": "Kākabhuśuṇḍi is a great devotee of Śrī Rāma who lives in the body of a crow and told his story to Garuḍa. He says that whenever Śrī Rāma is born, he goes to Ayodhyā and watches his childhood play for five years (Uttarakāṇḍa, dohā 75).",
-   "facts": [
-    {
-     "fact": "He has a crow's body and narrated the story to Garuḍa",
-     "type": "scripture",
-     "source": "manas uttar.54.do54, uttar.62.cau1-cau2, uttar.112.do112क, uttar.114.cau8",
-     "check": null
-    },
-    {
-     "fact": "At each birth of Rāma he goes to Ayodhyā, sees the birth festival and stays five years",
-     "type": "scripture",
-     "source": "manas uttar.75.cau1-cau2",
-     "check": null
-    }
-   ]
-  },
-  "magadha-suta": {
-   "hi": "सूत, मागध और बंदीजन राजदरबारके गायक थे। वे राजाके वंश, उसके पूर्वजों और उसकी वीरताका यश गाते थे।",
-   "en": "Sūtas, Māgadhas and bards were the singers of a royal court. They sang the fame of the king's line, his forefathers and his brave deeds.",
-   "facts": [
-    {
-     "fact": "sūta: a royal herald or bard who proclaimed the heroic actions of the king and his ancestors; māgadha: a king's professional bard, named together with sūta and bandin",
-     "type": "language",
-     "source": "Monier-Williams, s.v. sūta (3), māgadha, vandin",
-     "check": null
-    }
-   ]
-  },
-  "shiva-bow": {
-   "hi": "यह शिवजीका धनुष था, जिसे देवताओंने जनकजीके पूर्वज देवरातके पास धरोहर रखा था। सीताजी जनकजीको यज्ञकी भूमि जोतते समय मिली थीं। जनकजीका प्रण था कि जो वीर इस धनुषको तोड़ेगा, सीताजीका विवाह उसीसे होगा।",
-   "en": "This was Śiva's own bow, which the gods had left in trust with Devarāta, a forefather of Janaka. Janaka had found Sītā in the earth while ploughing the ground for a sacrifice. He vowed that she would marry only the hero who broke this bow.",
-   "facts": [
-    {
-     "fact": "Śiva's bow was left in trust with Janaka's forefather Devarāta",
-     "type": "scripture",
-     "source": "valmiki-ramayana bala.66.8-66.14",
-     "check": null
-    },
-    {
-     "fact": "Sītā appeared from the furrow as Janaka ploughed the sacrificial ground",
-     "type": "scripture",
-     "source": "valmiki-ramayana bala.66.14",
-     "check": null
-    },
-    {
-     "fact": "Janaka's vow in the Mānas: whoever breaks the bow wins Sītā",
-     "type": "scripture",
-     "source": "manas bal.250.cau2",
-     "check": null
-    }
-   ]
-  },
-  "videha-nimi": {
-   "hi": "जनकजीके वंशके पूर्वज राजा निमि थे। वसिष्ठजीके शापसे उनका शरीर छूट गया, और उन्होंने फिर शरीर लेना नहीं चाहा। तब देवताओंने उन्हें सब प्राणियोंकी पलकोंमें बसा दिया। बिना देहके उन्हीं राजासे यह वंश विदेह कहलाया।",
-   "en": "King Nimi was the forefather of Janaka's line. He lost his body through a curse of Vasiṣṭha and did not wish to take one again, so the gods gave him a home in the eyelids of all living beings. From that bodiless king the line is called Videha, without a body.",
-   "facts": [
-    {
-     "fact": "Vasiṣṭha cursed Nimi, whose body fell; he refused to return to a body",
-     "type": "scripture",
-     "source": "bhagavata-purana 9.13.3-9.13.10",
-     "check": null
-    },
-    {
-     "fact": "The gods let him live in the eyes of beings; he is seen in the opening and closing of the eyelids",
-     "type": "scripture",
-     "source": "bhagavata-purana 9.13.11; valmiki-ramayana uttara.57.14-57.16",
-     "check": null
-    },
-    {
-     "fact": "His son, born of the bodiless king, was called Janaka and Vaideha",
-     "type": "scripture",
-     "source": "bhagavata-purana 9.13.12-9.13.13",
-     "check": null
-    }
-   ]
-  },
-  "gajamukta": {
-   "hi": "पुराना विश्वास है कि हाथीके मस्तकमें मोती होता है। उसीको गजमुक्ता कहते हैं; वह बहुत दुर्लभ और कीमती माना जाता था।",
-   "en": "It is an old belief that a pearl forms in an elephant's forehead. It is called gajamuktā, and was held to be very rare and precious.",
-   "facts": [
-    {
-     "fact": "gajamuktā: a pearl supposed to be found in the projections of an elephant's forehead",
-     "type": "language",
-     "source": "Monier-Williams, s.v. gajamuktā",
-     "check": null
-    },
-    {
-     "fact": "The Mānas itself speaks of the pearl of the elephant's head",
-     "type": "scripture",
-     "source": "manas bal.11.cau1",
-     "check": null
-    }
-   ]
-  },
-  "pahar": {
-   "hi": "पहर समयकी पुरानी नाप है। दिनके चार पहर होते हैं और रातके चार; एक पहर लगभग तीन घंटेका होता है।",
-   "en": "A watch (pahar) is an old measure of time. The day has four and the night has four; each is about three hours.",
-   "facts": [
-    {
-     "fact": "The day has four praharas from sunrise and the night four from sunset, each about three hours",
-     "type": "history",
-     "source": "https://en.wikipedia.org/wiki/Prahara",
-     "check": null
-    }
-   ]
-  },
-  "bhagiratha": {
-   "hi": "कपिलमुनिके तेजसे राजा सगरके साठ हजार पुत्र भस्म हो गये थे। उनके वंशज भगीरथके तपसे गंगाजी पृथ्वीपर उतरीं, और उनके जलके स्पर्शसे उन सबका उद्धार हुआ। सगर और भगीरथ श्रीरामजीके ही पूर्वज थे।",
-   "en": "King Sagara's sixty thousand sons had been burned to ashes by the power of the sage Kapila. Through the austerities of their descendant Bhagīratha the Gaṅgā came down to the earth, and the touch of her water freed them all. Sagara and Bhagīratha were Śrī Rāma's own forefathers.",
-   "facts": [
-    {
-     "fact": "Sagara's sixty thousand sons rushed at Kapila, who reduced them to ashes",
-     "type": "scripture",
-     "source": "valmiki-ramayana bala.40.23-40.30",
-     "check": null
-    },
-    {
-     "fact": "Bhagīratha's austerities brought the Gaṅgā down, and Śiva received her on his head",
-     "type": "scripture",
-     "source": "valmiki-ramayana bala.42.12-42.24; bala.43.1-43.10",
-     "check": null
-    },
-    {
-     "fact": "Washed by the Gaṅgā, Sagara's sons went to heaven",
-     "type": "scripture",
-     "source": "valmiki-ramayana bala.44.1-44.3",
-     "check": null
-    },
-    {
-     "fact": "They were of the Ikṣvāku line of Ayodhyā",
-     "type": "scripture",
-     "source": "valmiki-ramayana bala.38.2; bala.42.20",
-     "check": null
-    }
-   ]
-  },
-  "svayamvara": {
-   "hi": "स्वयंवर वह सभा थी, जिसमें राजकुमारी आये हुए राजाओंमेंसे अपना पति चुनती थी। कभी-कभी उसमें वीरताकी शर्त भी होती थी, और शर्त पूरी करनेवालेसे ही विवाह होता था। सीताजीके स्वयंवरमें शर्त शिवजीका धनुष तोड़नेकी थी।",
-   "en": "A svayaṃvara was an assembly at which a princess chose her husband from among the kings who had come. Sometimes a test of valour was set, and she married the one who passed it. At Sītā's svayaṃvara the test was to break Śiva's bow.",
-   "facts": [
-    {
-     "fact": "svayaṃvara: the choosing of a husband by a princess at a public assembly of suitors",
-     "type": "language",
-     "source": "Monier-Williams, s.v. svayaṃvara",
-     "check": null
-    },
-    {
-     "fact": "At Draupadī's svayaṃvara a test of archery was set",
-     "type": "scripture",
-     "source": "mahabharata 1.184.34-1.184.36",
-     "check": null
-    },
-    {
-     "fact": "Sītā's test was breaking the bow",
-     "type": "scripture",
-     "source": "manas bal.250.cau2",
-     "check": null
-    }
-   ]
-  }
- },
+ "new_shared": {},
  "checked": false
 }

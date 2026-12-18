@@ -593,12 +593,12 @@
   ],
   "aranya.41.cau3": [
    {
-    "key": "narada-curse"
+    "key": "narada-moha"
    }
   ],
   "aranya.43.cau2": [
    {
-    "key": "narada-curse"
+    "key": "narada-moha"
    }
   ],
   "aranya.44.cau1": [
@@ -699,7 +699,7 @@
   ],
   "kishkindha.0.sou2": [
    {
-    "key": "halahala"
+    "key": "shiva-poison"
    }
   ],
   "kishkindha.1.cau5": [
@@ -998,175 +998,6 @@
  },
  "dropped": {},
  "meaning_fixes": [],
- "new_shared": {
-  "bhringa-wasp": {
-   "hi": "पुरानी मान्यता है कि भृंगी (एक तरहकी ततैया) कीड़ेको पकड़कर अपने बिलमें बंद कर देती है, और वह कीड़ा डरके मारे उसीका ध्यान करते-करते भृंगी बन जाता है। जिसका ध्यान लगातार बना रहे, मन वैसा ही हो जाता है।",
-   "en": "It is an old belief that the bhṛṅga wasp shuts a grub up in its nest, and the grub, thinking of nothing but the wasp in its fear, turns into a wasp itself. The mind becomes like whatever it dwells on without a break.",
-   "facts": [
-    {
-     "fact": "A worm shut in by a wasp broods on it in fear and takes on its form",
-     "type": "scripture",
-     "source": "bhagavata-purana 7.1.27, 11.9.23",
-     "check": null
-    },
-    {
-     "fact": "So those who think of the Lord constantly, even in enmity, reach him",
-     "type": "scripture",
-     "source": "bhagavata-purana 7.1.28",
-     "check": null
-    }
-   ]
-  },
-  "mainaka": {
-   "hi": "मैनाक एक पर्वत है। कथा है कि पहले पर्वतोंके पंख होते थे और वे उड़ते थे। इन्द्रने वज्रसे उनके पंख काट डाले, पर मैनाकको पवनदेवने समुद्रमें छिपाकर बचा लिया।",
-   "en": "Maināka is a mountain. Mountains once had wings, the story goes, and flew about. Indra cut off their wings with his thunderbolt, but the Wind god saved Maināka by hiding him in the sea.",
-   "facts": [
-    {
-     "fact": "Mountains had wings and Indra cut them off with his thunderbolt",
-     "type": "scripture",
-     "source": "valmiki-ramayana sundara.1.122-sundara.1.124",
-     "check": null
-    },
-    {
-     "fact": "The Wind god threw Maināka into the sea and so his wings were saved",
-     "type": "scripture",
-     "source": "valmiki-ramayana sundara.1.125-sundara.1.126",
-     "check": null
-    }
-   ]
-  },
-  "narada-curse": {
-   "hi": "नारदजी एक राजकुमारीसे विवाह करना चाहते थे और उन्होंने भगवान्‌से सुन्दर रूप माँगा। भगवान्‌ने उनका मुँह बंदरका-सा कर दिया। क्रोधमें नारदजीने शाप दिया कि आप मनुष्य बनेंगे, स्त्रीके वियोगमें दुःखी होंगे और वानर आपकी मदद करेंगे (बालकाण्ड, दोहा १३०–१३७)।",
-   "en": "Nārada wanted to marry a princess and asked the Lord for a handsome form. The Lord gave him a monkey's face. In his anger Nārada cursed him to become a man, to suffer parted from his wife, and to have monkeys for his helpers (Bālakāṇḍa, dohās 130 to 137).",
-   "facts": [
-    {
-     "fact": "Nārada wanted the princess and prayed to the Lord for beauty",
-     "type": "scripture",
-     "source": "manas bal.131.cau1-bal.132.cau4",
-     "check": null
-    },
-    {
-     "fact": "He was given a monkey's face, which only the princess saw",
-     "type": "scripture",
-     "source": "manas bal.133.cau4, bal.134.cau4",
-     "check": null
-    },
-    {
-     "fact": "The curse: to take human form, be helped by monkeys and suffer separation from his wife",
-     "type": "scripture",
-     "source": "manas bal.137.cau3-bal.137.cau4",
-     "check": null
-    }
-   ]
-  },
-  "kashi-name": {
-   "hi": "मान्यता है कि काशीमें मरनेवाले हर प्राणीको स्वयं शिवजी राम-नामका उपदेश देते हैं और उसीसे वह मुक्त हो जाता है। मानसमें यह बात बालकाण्डमें कही गयी है (दोहा १९ और ४६)।",
-   "en": "It is believed that Śiva himself teaches the name of Rāma to every being that dies in Kāśī, and that by it they are set free. The Mānas says so in the Bālakāṇḍa (dohās 19 and 46).",
-   "facts": [
-    {
-     "fact": "Śiva teaches the Rāma mantra in Kāśī as the means of liberation",
-     "type": "scripture",
-     "source": "manas bal.19.cau2",
-     "check": null
-    },
-    {
-     "fact": "Beings who die in Kāśī reach the supreme state, by the glory of the name Rāma that Śiva teaches",
-     "type": "scripture",
-     "source": "manas bal.46.cau2-bal.46.cau3",
-     "check": null
-    }
-   ]
-  },
-  "halahala": {
-   "hi": "देवता और असुर अमृतके लिये क्षीरसागर मथ रहे थे, तब पहले हालाहल विष निकला, जो तीनों लोकोंको जलाने लगा। सबको बचानेके लिये शिवजी उसे पी गये। विषसे उनका गला नीला पड़ गया, इसीलिये वे नीलकण्ठ कहलाते हैं।",
-   "en": "When the gods and asuras churned the Ocean of Milk for nectar, the poison Halāhala came out first and began to burn the three worlds. To save everyone Śiva drank it. It turned his throat blue, and so he is called Nīlakaṇṭha, the blue-throated one.",
-   "facts": [
-    {
-     "fact": "Halāhala rose first from the churned ocean and burned the three worlds",
-     "type": "scripture",
-     "source": "bhagavata-purana 8.7.18-8.7.21",
-     "check": null
-    },
-    {
-     "fact": "Śiva drank it out of compassion for all beings and his throat turned blue",
-     "type": "scripture",
-     "source": "bhagavata-purana 8.7.36-8.7.43",
-     "check": null
-    },
-    {
-     "fact": "From then he is known as Nīlakaṇṭha",
-     "type": "scripture",
-     "source": "mahabharata 1.18.43",
-     "check": null
-    }
-   ]
-  },
-  "nara-narayana": {
-   "hi": "नर और नारायण भगवान् विष्णुके अवतार हैं। दोनों ऋषिके रूपमें साथ रहते हैं और लोगोंके कल्याणके लिये बदरिकाश्रममें तपस्या करते हैं।",
-   "en": "Nara and Nārāyaṇa are an incarnation of Viṣṇu as two sages who are always together. They practise austerities at Badarikāśrama for the good of the world.",
-   "facts": [
-    {
-     "fact": "Nārāyaṇa and Nara are an incarnation of the Lord, famed for austerity",
-     "type": "scripture",
-     "source": "bhagavata-purana 2.7.6; mahabharata 12.334.9",
-     "check": null
-    },
-    {
-     "fact": "They practise austerities at Badarī for the good of the world",
-     "type": "scripture",
-     "source": "bhagavata-purana 3.4.22; mahabharata 12.334.10",
-     "check": null
-    }
-   ]
-  },
-  "dundubhi-curse": {
-   "hi": "बालिने भैंसेके रूपवाले असुर दुन्दुभिको मारकर उसकी लाश दूर फेंक दी थी। उसके खूनकी बूँदें मतंग मुनिके आश्रममें गिरीं। मुनिने शाप दिया कि बालि वहाँ पैर रखेगा तो मर जायेगा। इसलिये सुग्रीव ऋष्यमूक पर्वतपर सुरक्षित थे।",
-   "en": "Vāli killed the asura Dundubhi, who had the form of a buffalo, and flung the carcass far away. Drops of its blood fell on the hermitage of the sage Mataṅga, who laid a curse that Vāli would die if he set foot there. So Sugrīva was safe on Mount Ṛṣyamūka.",
-   "facts": [
-    {
-     "fact": "Vāli killed Dundubhi, who had a buffalo's form, and hurled the body away",
-     "type": "scripture",
-     "source": "valmiki-ramayana kishkindha.11.7, kishkindha.11.39-kishkindha.11.47",
-     "check": null
-    },
-    {
-     "fact": "Blood fell on Mataṅga's hermitage and he cursed Vāli to die if he entered",
-     "type": "scripture",
-     "source": "valmiki-ramayana kishkindha.11.48-kishkindha.11.53",
-     "check": null
-    },
-    {
-     "fact": "So Vāli did not come near Ṛṣyamūka and Sugrīva lived there",
-     "type": "scripture",
-     "source": "valmiki-ramayana kishkindha.11.64-kishkindha.11.65",
-     "check": null
-    }
-   ]
-  },
-  "yoga-fire": {
-   "hi": "योगाग्नि वह आग है जिसे योगी योगके बलसे अपने ही शरीरके भीतर जगाता है। उससे वह अपनी इच्छासे देह छोड़ देता है। सतीजी और शरभंग मुनिने भी इसी तरह देह छोड़ी थी।",
-   "en": "The fire of yoga is a fire that a yogi wakes within his own body by the power of yoga, to leave the body by his own will. Satī and the sage Śarabhaṅga left theirs in the same way.",
-   "facts": [
-    {
-     "fact": "It is a fire yogis produce within the body",
-     "type": "commentary",
-     "source": "manas aranya.9.cau1 (Gita Press English edition, footnote)",
-     "check": null
-    },
-    {
-     "fact": "Satī burned her body in the fire of yoga",
-     "type": "scripture",
-     "source": "manas bal.64.cau4",
-     "check": null
-    },
-    {
-     "fact": "Śarabhaṅga burnt his body in the fire of yoga",
-     "type": "scripture",
-     "source": "manas aranya.9.cau1",
-     "check": null
-    }
-   ]
-  }
- },
+ "new_shared": {},
  "checked": false
 }

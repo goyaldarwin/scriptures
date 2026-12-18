@@ -2,7 +2,7 @@
  "notes": {
   "ayodhya.225.do225": [
    {
-    "key": "shesha_mouths"
+    "key": "shesha-mouths"
    }
   ],
   "ayodhya.226.cau1": [
@@ -58,7 +58,7 @@
   ],
   "ayodhya.227.cau1": [
    {
-    "key": "chaturangini"
+    "key": "fourfold-army"
    }
   ],
   "ayodhya.228.do228": [
@@ -147,12 +147,12 @@
   ],
   "ayodhya.232.cau1": [
    {
-    "key": "agastya_ocean"
+    "key": "agastya-ocean"
    }
   ],
   "ayodhya.232.cau3": [
    {
-    "key": "hamsa_milk"
+    "key": "swan-milk"
    }
   ],
   "ayodhya.234.cau2": [
@@ -218,7 +218,7 @@
     "key": "iti"
    },
    {
-    "key": "trividh_tap"
+    "key": "three-afflictions"
    }
   ],
   "ayodhya.235.cau4": [
@@ -243,7 +243,7 @@
   ],
   "ayodhya.236.cau2": [
    {
-    "key": "chaturangini"
+    "key": "fourfold-army"
    }
   ],
   "ayodhya.238.cau4": [
@@ -308,7 +308,7 @@
   ],
   "ayodhya.241.cau4": [
    {
-    "key": "gods_fear_return"
+    "key": "gods-fear-return"
    }
   ],
   "ayodhya.243.cau3": [
@@ -439,10 +439,10 @@
   ],
   "ayodhya.249.cau3": [
    {
-    "key": "trividh_bayar"
+    "key": "trividh-bayar"
    },
    {
-    "key": "trividh_tap"
+    "key": "three-afflictions"
    }
   ],
   "ayodhya.251.cha1": [
@@ -550,7 +550,7 @@
   ],
   "ayodhya.265.cau1": [
    {
-    "key": "gods_fear_return"
+    "key": "gods-fear-return"
    }
   ],
   "ayodhya.265.cau2": [
@@ -560,7 +560,7 @@
   ],
   "ayodhya.265.cau3": [
    {
-    "key": "prahlada_narasimha"
+    "key": "prahlada"
    }
   ],
   "ayodhya.267.cau2": [
@@ -590,7 +590,7 @@
   ],
   "ayodhya.271.cau2": [
    {
-    "key": "snake_gem"
+    "key": "serpent-gem"
    }
   ],
   "ayodhya.271.do271": [
@@ -620,7 +620,7 @@
   ],
   "ayodhya.272.do272": [
    {
-    "key": "gods_fear_return"
+    "key": "gods-fear-return"
    }
   ],
   "ayodhya.273.cau2": [
@@ -785,7 +785,7 @@
   ],
   "ayodhya.279.cau2": [
    {
-    "key": "trividh_bayar"
+    "key": "trividh-bayar"
    }
   ],
   "ayodhya.281.cau4": [
@@ -1046,235 +1046,6 @@
    "check": null
   }
  ],
- "new_shared": {
-  "shesha_mouths": {
-   "hi": "शेषजी हजार मुखोंवाले नागराज हैं, जो भगवान्‌के गुण गाते रहते हैं। जब कहना हो कि किसी बातका पूरा वर्णन हो ही नहीं सकता, तब कवि कहते हैं कि हजार मुखवाले शेषजी भी उसे नहीं कह सकते।",
-   "en": "Śeṣa is the king of serpents, whose thousand mouths keep singing the Lord's virtues. When poets mean that a thing can never be fully told, they say that even Śeṣa with his thousand mouths could not tell it.",
-   "facts": [
-    {
-     "fact": "Śeṣa has a thousand mouths and sings the Lord's virtues without reaching their end",
-     "type": "scripture",
-     "source": "bhagavata-purana 2.7.41",
-     "check": null
-    },
-    {
-     "fact": "The Mānas says of other things too that Śeṣa with his thousand mouths could not describe them",
-     "type": "scripture",
-     "source": "manas bal.331.cau4; ayodhya.139.cau3",
-     "check": null
-    }
-   ]
-  },
-  "kos": {
-   "hi": "कोस दूरीकी पुरानी नाप है। एक कोस लगभग तीन किलोमीटरका होता है।",
-   "en": "A kos is an old measure of distance. One kos is about three kilometres.",
-   "facts": [
-    {
-     "fact": "A krośa (kos) is 4,000 or, by another count, 8,000 hastas, that is about 1.8 or 3.6 km; two kos are four miles in Gita Press's English",
-     "type": "language",
-     "source": "Monier-Williams, krośa; Gita Press, Mānas ayodhya.226.cau1 (English)",
-     "check": null
-    }
-   ]
-  },
-  "chaturangini": {
-   "hi": "चतुरंगिणी सेनाके चार अंग होते हैं: हाथी, घोड़े, रथ और पैदल सिपाही।",
-   "en": "An army of four arms has elephants, horses, chariots and foot soldiers.",
-   "facts": [
-    {
-     "fact": "The four arms of an army are elephants, chariots, cavalry and infantry",
-     "type": "scripture",
-     "source": "bhagavata-purana 9.15.30; Gita Press, Mānas ayodhya.227.cau1 (English)",
-     "check": null
-    }
-   ]
-  },
-  "agastya_ocean": {
-   "hi": "अगस्त्य मुनि घड़ेसे जन्मे माने जाते हैं। समुद्रमें छिपे असुरोंको मारनेमें देवताओंकी मदद करनेके लिये वे पूरा समुद्र पी गये थे।",
-   "en": "The sage Agastya is said to have been born from a pot. To help the gods kill the demons hiding in the ocean, he drank the whole of it.",
-   "facts": [
-    {
-     "fact": "Agastya is called pot-born",
-     "type": "scripture",
-     "source": "mahabharata 12.342.51; manas ayodhya.232.cau1 (घटजोनी)",
-     "check": null
-    },
-    {
-     "fact": "At the gods' request he drank up the ocean so that the demons hidden in it could be killed",
-     "type": "scripture",
-     "source": "mahabharata 3.103.7-3.105.6",
-     "check": null
-    }
-   ]
-  },
-  "hamsa_milk": {
-   "hi": "माना जाता है कि हंस दूध और पानी मिले हों, तो दूध पी लेता है और पानी छोड़ देता है। इसलिये वह भले और बुरेको अलग पहचाननेवाले संतोंका चिह्न है।",
-   "en": "It is believed that when milk and water are mixed, the swan drinks the milk and leaves the water. So it stands for the saints, who can tell good from evil.",
-   "facts": [
-    {
-     "fact": "The swan takes the milk and leaves the water",
-     "type": "scripture",
-     "source": "mahabharata 1.74.91; Monier-Williams, haṃsa",
-     "check": null
-    },
-    {
-     "fact": "Saints are like swans, taking the milk of virtue and leaving the water of fault",
-     "type": "scripture",
-     "source": "manas bal.6.do6",
-     "check": null
-    }
-   ]
-  },
-  "iti": {
-   "hi": "खेती और प्रजापर आनेवाली बड़ी विपत्तियोंको ईति कहते हैं। ये छः गिनी जाती हैं: बहुत ज्यादा वर्षा, सूखा, टिड्डियाँ, चूहे, तोते और पासके राजाकी चढ़ाई।",
-   "en": "Īti is the name for the great calamities that fall on crops and people. Six are counted: too much rain, drought, locusts, rats, parrots and attack by a neighbouring king.",
-   "facts": [
-    {
-     "fact": "The six ītis are excessive rain, drought, locusts, rats, parrots and neighbouring (invading) kings",
-     "type": "language",
-     "source": "Apte, īti; https://list.indology.info/pipermail/indology/2020-October/053469.html",
-     "check": null
-    }
-   ]
-  },
-  "trividh_tap": {
-   "hi": "तीन ताप तीन तरहके दुःख हैं: अपने शरीरसे होनेवाले, देवताओं या भाग्यसे आनेवाले, और दूसरे प्राणियोंसे मिलनेवाले।",
-   "en": "The three afflictions are three kinds of suffering: that which comes from one's own body, from the gods or fate, and from other creatures.",
-   "facts": [
-    {
-     "fact": "The three are दैहिक, दैविक and भौतिक",
-     "type": "scripture",
-     "source": "manas uttar.21.cau1",
-     "check": null
-    }
-   ]
-  },
-  "trividh_bayar": {
-   "hi": "तीन प्रकारकी हवाका अर्थ है ऐसी हवा जिसमें तीन गुण एक साथ हों: वह ठंडी हो, धीमी हो और सुगन्धित हो।",
-   "en": "The breeze of three kinds means one breeze with three qualities together: it is cool, gentle and fragrant.",
-   "facts": [
-    {
-     "fact": "The breeze is cool, gentle and fragrant",
-     "type": "scripture",
-     "source": "manas aranya.40.cau4; bal.86.cha1",
-     "check": null
-    }
-   ]
-  },
-  "gods_fear_return": {
-   "hi": "देवताओंको डर है कि श्रीरामजी भरतजीके प्रेमके वश होकर अयोध्या लौट जायँगे। तब राक्षसोंका नाश नहीं होगा, जिसके लिये देवताओंने उन्हें वन भिजवाया था (दोहा ११)।",
-   "en": "The gods fear that Śrī Rāma, won over by Bharata's love, will go back to Ayodhyā. Then the demons will not be destroyed, and it was for this that the gods had him sent to the forest (dohā 11).",
-   "facts": [
-    {
-     "fact": "The gods begged Sarasvatī to bring about the exile so that their purpose would be served",
-     "type": "scripture",
-     "source": "manas ayodhya.11.cau3-ayodhya.12.cau3",
-     "check": null
-    },
-    {
-     "fact": "Indra fears that the meeting with Bharata will undo what was achieved",
-     "type": "scripture",
-     "source": "manas ayodhya.217.cau4-ayodhya.217.do217; ayodhya.265.cau1",
-     "check": null
-    },
-    {
-     "fact": "Their purpose is the killing of Rāvaṇa and his demons, for which the Lord promised to be born",
-     "type": "scripture",
-     "source": "manas bal.187.cau1-bal.187.cau4",
-     "check": null
-    }
-   ]
-  },
-  "ambarisha": {
-   "hi": "भक्त राजा अम्बरीषपर दुर्वासा मुनिने बिना अपराधके क्रोध किया, तो भगवान्‌का चक्र मुनिके पीछे पड़ गया। भगवान्‌ने भी कहा कि मैं अपने भक्तोंके अधीन हूँ, और मुनिको राजासे ही क्षमा माँगनी पड़ी।",
-   "en": "The sage Durvāsā raged at the devoted king Ambarīṣa, who had done no wrong, and the Lord's discus went after the sage. Even the Lord told him: I am ruled by my devotees. He had to ask the king himself for pardon.",
-   "facts": [
-    {
-     "fact": "Durvāsā, angry that the king had sipped water before feeding him, made a demon to kill him; the discus burnt it and pursued the sage",
-     "type": "scripture",
-     "source": "bhagavata-purana 9.4.36-9.4.51",
-     "check": null
-    },
-    {
-     "fact": "Viṣṇu told him that he is under the control of his devotees and sent him to Ambarīṣa",
-     "type": "scripture",
-     "source": "bhagavata-purana 9.4.63-9.4.71",
-     "check": null
-    },
-    {
-     "fact": "Durvāsā touched the king's feet, and the king's prayer stilled the discus",
-     "type": "scripture",
-     "source": "bhagavata-purana 9.5.1-9.5.12",
-     "check": null
-    }
-   ]
-  },
-  "prahlada_narasimha": {
-   "hi": "हिरण्यकशिपुने बहुत समयतक देवताओंको सताया। जब वह अपने भक्त पुत्र प्रह्लादको मारने चला, तब भगवान् नृसिंहरूपमें खंभेसे प्रकट हुए और उसे मार डाला।",
-   "en": "Hiraṇyakaśipu tormented the gods for a long time. When he went to kill his own son Prahlāda, a devotee, the Lord came out of a pillar as Narasiṃha, the man-lion, and slew him.",
-   "facts": [
-    {
-     "fact": "Hiraṇyakaśipu's long rule drove the gods to seek the Lord's shelter",
-     "type": "scripture",
-     "source": "bhagavata-purana 7.4.18-7.4.26",
-     "check": null
-    },
-    {
-     "fact": "The Lord appeared from the pillar as man-lion to prove his devotee's word true, and killed the demon",
-     "type": "scripture",
-     "source": "bhagavata-purana 7.8.12-7.8.31",
-     "check": null
-    }
-   ]
-  },
-  "videha": {
-   "hi": "‘विदेह’ जनकजीके देश और वंशका नाम है। इसका दूसरा अर्थ है ‘बिना देहका’, यानी ऐसा ज्ञानी जिसे देहके सुख-दुःख न छूते हों। जनकजी ऐसे ही ज्ञानी माने जाते थे।",
-   "en": "Videha is the name of Janaka's country and line. It also means 'without a body': a wise man whom the body's joys and pains do not touch. Janaka was held to be such a man.",
-   "facts": [
-    {
-     "fact": "Janaka is called Vaideha, king of Videha; the line's founder was so named because he was born of a lifeless body",
-     "type": "scripture",
-     "source": "bhagavata-purana 9.13.13; brihadaranyaka-upanishad 3.1.1",
-     "check": null
-    },
-    {
-     "fact": "Videha is played on as one without pride in the body, whom grief should not touch",
-     "type": "commentary",
-     "source": "Gita Press, Mānas ayodhya.271.cau1",
-     "check": null
-    }
-   ]
-  },
-  "snake_gem": {
-   "hi": "माना जाता है कि कुछ साँपोंके सिरमें मणि होती है, जो उन्हें प्राणोंसे प्यारी होती है। वह खो जाय, तो साँप व्याकुल हो जाता है।",
-   "en": "It is believed that some snakes carry a jewel in the head, dearer to them than life. If it is lost, the snake is beside itself.",
-   "facts": [
-    {
-     "fact": "The gem is in the snake's head",
-     "type": "scripture",
-     "source": "manas bal.11.cau1",
-     "check": null
-    },
-    {
-     "fact": "A snake without its gem is wretched and cannot live",
-     "type": "scripture",
-     "source": "manas bal.151.cau3; ayodhya.33.cau1; ayodhya.143.cau4",
-     "check": null
-    }
-   ]
-  },
-  "tirhut": {
-   "hi": "तिरहुत मिथिलाका दूसरा नाम है। जनकजीका यह राज्य आजके उत्तरी बिहार और उससे लगे नेपालमें था।",
-   "en": "Tirhut is another name for Mithilā. This kingdom of Janaka's lay in what is now northern Bihar and the part of Nepal beside it.",
-   "facts": [
-    {
-     "fact": "Tirhut, from Tīrabhukti, is a name of the Mithilā region in Bihar and Nepal",
-     "type": "history",
-     "source": "Monier-Williams, tīrabhukti; https://en.wikipedia.org/wiki/History_of_the_Mithila_region",
-     "check": null
-    }
-   ]
-  }
- },
+ "new_shared": {},
  "checked": false
 }

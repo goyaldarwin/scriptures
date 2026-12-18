@@ -22,12 +22,12 @@
   ],
   "ayodhya.25.cau1": [
    {
-    "key": "dasharatha_indra"
+    "key": "dasharatha-indra"
    }
   ],
   "ayodhya.25.cau2": [
    {
-    "key": "kama_flower_arrows"
+    "key": "kamadeva"
    }
   ],
   "ayodhya.26.cau2": [
@@ -51,7 +51,7 @@
   ],
   "ayodhya.27.do27": [
    {
-    "key": "two_boons"
+    "key": "kaikeyi-boons"
    }
   ],
   "ayodhya.28.cau4": [
@@ -113,7 +113,7 @@
   ],
   "ayodhya.33.cau1": [
    {
-    "key": "manu_boon"
+    "key": "manu-boon"
    }
   ],
   "ayodhya.36.cau1": [
@@ -189,7 +189,7 @@
   ],
   "ayodhya.40.cau1": [
    {
-    "key": "serpent_gem"
+    "key": "serpent-gem"
    }
   ],
   "ayodhya.43.cau4": [
@@ -226,7 +226,7 @@
   ],
   "ayodhya.44.cau2": [
    {
-    "key": "serpent_gem"
+    "key": "serpent-gem"
    }
   ],
   "ayodhya.46.do46": [
@@ -381,7 +381,7 @@
   ],
   "ayodhya.54.cau2": [
    {
-    "key": "manja_froth"
+    "key": "manja-froth"
    }
   ],
   "ayodhya.55.cau1": [
@@ -531,7 +531,7 @@
   ],
   "ayodhya.64.cau2": [
    {
-    "key": "sita_from_earth"
+    "key": "sita-birth"
    }
   ],
   "ayodhya.66.cau2": [
@@ -709,7 +709,7 @@
   ],
   "ayodhya.87.cau3": [
    {
-    "key": "bhagiratha_ganga"
+    "key": "bhagiratha"
    }
   ],
   "ayodhya.88.cau1": [
@@ -775,139 +775,6 @@
    "check": null
   }
  ],
- "new_shared": {
-  "two_boons": {
-   "hi": "देवताओं और असुरोंके युद्धमें राजा दशरथ घायल होकर बेसुध हो गये थे। कैकेयी उन्हें रणभूमिसे बाहर ले गयी और उनकी जान बचायी। राजाने खुश होकर उसे दो वर दिये, जो उसने बादमें माँगनेके लिये रख छोड़े थे (वाल्मीकि-रामायण)।",
-   "en": "In a war between the gods and the asuras King Daśaratha was wounded and lost consciousness. Kaikeyī took him off the battlefield and saved his life. In his joy the king gave her two boons, which she put by to ask for later (Vālmīki Rāmāyaṇa).",
-   "facts": [
-    {
-     "fact": "Daśaratha was wounded and fainted in the war of the gods and asuras; Kaikeyī took him away and saved him",
-     "type": "scripture",
-     "source": "valmiki-ramayana ayodhya.9.11-9.16",
-     "check": null
-    },
-    {
-     "fact": "he gave her two boons, and she said she would ask when she wished",
-     "type": "scripture",
-     "source": "valmiki-ramayana ayodhya.9.18",
-     "check": null
-    },
-    {
-     "fact": "the Mānas too says the two boons lay in the king's keeping",
-     "type": "scripture",
-     "source": "manas ayodhya.22.cau3",
-     "check": null
-    }
-   ]
-  },
-  "kama_flower_arrows": {
-   "hi": "कामदेवका धनुष भी फूलोंका है और बाण भी, फिर भी उसने सारे लोकोंको वशमें कर रखा है। रति उसकी पत्नी है, इसलिये वह रतिका स्वामी कहलाता है।",
-   "en": "Kāmadeva's bow is made of flowers, and so are his arrows, yet with them he holds all the worlds in his power. Rati is his wife, and so he is called Rati's lord.",
-   "facts": [
-    {
-     "fact": "Kāma with a bow and arrows of flowers has brought all the worlds under his sway",
-     "type": "scripture",
-     "source": "manas bal.257.cau1",
-     "check": null
-    },
-    {
-     "fact": "Rati is Kāma's wife",
-     "type": "scripture",
-     "source": "manas bal.87.cha1",
-     "check": null
-    }
-   ]
-  },
-  "suryavamsha": {
-   "hi": "रघुकुल सूर्यवंश है। सूर्यके पुत्र मनु थे, मनुके पुत्र इक्ष्वाकु अयोध्याके पहले राजा हुए, और उन्हींके वंशमें रघु और दशरथजी हुए। इसलिये सूर्य इस कुलके सबसे बड़े पुरखे हैं।",
-   "en": "The line of Raghu is the line of the Sun. Manu was the Sun's son, Manu's son Ikṣvāku was the first king of Ayodhyā, and Raghu and Daśaratha were born in his line. So the Sun is the eldest forefather of this family.",
-   "facts": [
-    {
-     "fact": "Vivasvān (the Sun) had a son Manu, and Manu a son Ikṣvāku",
-     "type": "scripture",
-     "source": "valmiki-ramayana ayodhya.110.6",
-     "check": null
-    },
-    {
-     "fact": "Ikṣvāku was the first king of Ayodhyā; the line runs through Raghu to Daśaratha",
-     "type": "scripture",
-     "source": "valmiki-ramayana bala.70.21-70.43",
-     "check": null
-    },
-    {
-     "fact": "guru here means the elder, the root ancestor",
-     "type": "commentary",
-     "source": "manas (Gita Press meaning) ayodhya.37.cau2",
-     "check": null
-    }
-   ]
-  },
-  "rahu": {
-   "hi": "राहु वह असुर है जिसने छलसे अमृत पी लिया था। भगवान्‌ने उसका सिर काट दिया, पर अमृतके कारण सिर अमर रहा। वही बदला लेनेके लिये चन्द्रमा और सूर्यपर झपटता है; ग्रहणको इसीसे समझाया जाता है।",
-   "en": "Rāhu is the asura who drank the nectar of the gods by trickery. The Lord cut off his head, but the nectar had made the head immortal. In revenge it falls on the moon and the sun, and this is how eclipses are explained.",
-   "facts": [
-    {
-     "fact": "Rāhu disguised himself as a god and drank nectar; the Lord cut off his head",
-     "type": "scripture",
-     "source": "bhagavata-purana 8.9.24-8.9.25",
-     "check": null
-    },
-    {
-     "fact": "his head became immortal and in enmity attacks the moon and sun at full and new moon",
-     "type": "scripture",
-     "source": "bhagavata-purana 8.9.26",
-     "check": null
-    }
-   ]
-  },
-  "sita_from_earth": {
-   "hi": "राजा जनक यज्ञकी भूमि तैयार करनेके लिये हल चला रहे थे, तब धरतीमेंसे एक कन्या निकली। हलकी लकीरको सीता कहते हैं, इसलिये उसका नाम सीता पड़ा। वे पृथ्वीकी पुत्री हैं और जनकजीने उन्हें पाला।",
-   "en": "King Janaka was ploughing the ground for a sacrifice when a baby girl appeared from the earth. A furrow is called sītā, and so she was named Sītā. She is the Earth's daughter, and Janaka brought her up.",
-   "facts": [
-    {
-     "fact": "while Janaka ploughed the sacrificial ground a girl rose from the furrow and was named Sītā after it; he raised her",
-     "type": "scripture",
-     "source": "valmiki-ramayana bala.66.14",
-     "check": null
-    },
-    {
-     "fact": "Sītā came up out of the earth at the plough's tip",
-     "type": "scripture",
-     "source": "valmiki-ramayana sundara.16.16",
-     "check": null
-    }
-   ]
-  },
-  "bhagiratha_ganga": {
-   "hi": "गंगाजीको धरतीपर श्रीरामजीके ही पूर्वज राजा भगीरथ लाये थे। उनके पुरखे, राजा सगरके पुत्र, भस्म हो गये थे। उनके उद्धारके लिये भगीरथने बड़ी तपस्या की, और शिवजीने उतरती गंगाको अपनी जटाओंमें सँभाला।",
-   "en": "It was Śrī Rāma's own forefather, King Bhagīratha, who brought the Gaṅgā down to earth. His ancestors, the sons of King Sagara, had been burnt to ashes. To save them he did great austerities, and Śiva caught the falling river in his matted hair.",
-   "facts": [
-    {
-     "fact": "Bhagīratha brought the Gaṅgā down; he is of the same line as Daśaratha",
-     "type": "scripture",
-     "source": "manas ayodhya.209.cau4; valmiki-ramayana bala.70.21-70.43",
-     "check": null
-    },
-    {
-     "fact": "Bhagīratha's austerities, and Śiva agreeing to bear the river",
-     "type": "scripture",
-     "source": "bhagavata-purana 9.9.2-9.9.9",
-     "check": null
-    },
-    {
-     "fact": "the river came down through Śiva's matted hair by Bhagīratha's austerity",
-     "type": "scripture",
-     "source": "valmiki-ramayana ayodhya.50.26",
-     "check": null
-    },
-    {
-     "fact": "by it Sagara's sons, his ancestors, were saved",
-     "type": "scripture",
-     "source": "valmiki-ramayana bala.43.41-44.18; bhagavata-purana 9.9.12",
-     "check": null
-    }
-   ]
-  }
- },
+ "new_shared": {},
  "checked": false
 }

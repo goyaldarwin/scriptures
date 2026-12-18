@@ -48,7 +48,7 @@
   ],
   "ayodhya.294.cau3": [
    {
-    "key": "manja"
+    "key": "manja-froth"
    }
   ],
   "ayodhya.295.cau1": [
@@ -158,7 +158,7 @@
   ],
   "ayodhya.306.cau1": [
    {
-    "key": "shesha"
+    "key": "shesha-mouths"
    }
   ],
   "ayodhya.306.cau2": [
@@ -257,7 +257,7 @@
   ],
   "ayodhya.314.cau4": [
    {
-    "key": "hamsa-milk"
+    "key": "swan-milk"
    }
   ],
   "ayodhya.316.cau1": [
@@ -478,7 +478,7 @@
   ],
   "ayodhya.325.cau4": [
    {
-    "key": "shesha"
+    "key": "shesha-mouths"
    }
   ],
   "ayodhya.326.cha1": [
@@ -528,7 +528,7 @@
   ],
   "aranya.2.cau2": [
    {
-    "key": "durvasa-ambarisha"
+    "key": "ambarisha"
    }
   ],
   "aranya.2.cau7": [
@@ -547,7 +547,7 @@
   ],
   "aranya.4.cha2": [
    {
-    "key": "samudra-manthan"
+    "key": "ocean-churning"
    }
   ],
   "aranya.4.cha6": [
@@ -733,7 +733,7 @@
   ],
   "aranya.10.cau10": [
    {
-    "key": "serpent-jewel"
+    "key": "serpent-gem"
    }
   ],
   "aranya.10.cau12": [
@@ -966,517 +966,6 @@
    "check": null
   }
  ],
- "new_shared": {
-  "manja": {
-   "hi": "माना जाता है कि पहली वर्षाका नया पानी और उसका फेन (माँजा) लगनेसे मछलियाँ छटपटाने लगती हैं।",
-   "en": "It is believed that fish writhe in distress when the fresh water and foam of the first rains, called māñjā, reaches them.",
-   "facts": [
-    {
-     "fact": "The foam or water of the first rains (māñjā) makes fish frantic",
-     "type": "scripture",
-     "source": "manas ayodhya.54.cau2; ayodhya.153.cau3 (Gita Press Hindi)",
-     "check": null
-    }
-   ]
-  },
-  "indra-eyes": {
-   "hi": "इन्द्रने गौतम मुनिकी पत्नी अहल्यासे छल किया था। मुनिके शापसे उनके शरीरपर हजार चिह्न हो गये, जो बादमें हजार आँखें बन गये।",
-   "en": "Indra once deceived Ahalyā, the wife of the sage Gautama. The sage's curse covered his body with a thousand marks, which later became a thousand eyes.",
-   "facts": [
-    {
-     "fact": "Gautama marked Indra's whole body (a thousand marks) because of Ahalyā",
-     "type": "scripture",
-     "source": "mahabharata 13.41.21; 13.153.6",
-     "check": null
-    },
-    {
-     "fact": "The marks became a thousand eyes",
-     "type": "scripture",
-     "source": "Padma Purāṇa, Sṛṣṭi-khaṇḍa 54, https://de.wisdomlib.org/hinduism/book/the-padma-purana/d/doc364177.html",
-     "check": null
-    },
-    {
-     "fact": "The Mānas joins Indra's thousand eyes with Gautama's curse",
-     "type": "scripture",
-     "source": "manas bal.317.cau3 (Gita Press Hindi)",
-     "check": null
-    }
-   ]
-  },
-  "chakravaka": {
-   "hi": "माना जाता है कि चकवा और चकवी दिनमें साथ रहते हैं, पर रात होते ही बिछुड़ जाते हैं और सबेरेतक एक-दूसरेके लिये तड़पते हैं।",
-   "en": "The cakravāka and his mate are believed to stay together by day, but to be parted every nightfall and to pine for each other until morning.",
-   "facts": [
-    {
-     "fact": "Cakravāka couples are supposed to be separated and to mourn during the night",
-     "type": "tradition",
-     "source": "Monier-Williams 1899, cakravāka",
-     "check": null
-    },
-    {
-     "fact": "The Mānas uses the belief",
-     "type": "scripture",
-     "source": "manas ayodhya.86.do86; ayodhya.215.do215",
-     "check": null
-    }
-   ]
-  },
-  "vindhya": {
-   "hi": "विन्ध्य पर्वत गुस्सेमें इतना बढ़ने लगा कि सूर्य और चन्द्रमाका रास्ता रुक जाय। अगस्त्य मुनिने उससे कहा कि मेरे दक्षिणसे लौटनेतक बढ़ना मत। वे फिर कभी नहीं लौटे, और विन्ध्य आजतक वैसे ही रुका है।",
-   "en": "In anger the Vindhya mountain began to grow until it would block the path of the sun and the moon. The sage Agastya asked it to wait until he came back from the south. He never came back, and the mountain waits still.",
-   "facts": [
-    {
-     "fact": "Vindhya, angry with the sun, grew to block the path of sun and moon",
-     "type": "scripture",
-     "source": "mahabharata 3.104.2-3.104.10",
-     "check": null
-    },
-    {
-     "fact": "Agastya asked it to wait till he returned from the south, and never returned; it does not grow",
-     "type": "scripture",
-     "source": "mahabharata 3.104.11-3.104.15",
-     "check": null
-    }
-   ]
-  },
-  "varaha": {
-   "hi": "पृथ्वी जलमें डूबकर रसातलमें चली गयी थी। भगवान्‌ने वराह (सूअर) का रूप लिया, उसे अपनी दाढ़ोंपर उठाकर बाहर निकाला, और रास्ता रोकनेवाले दैत्य हिरण्याक्षको मार डाला।",
-   "en": "The earth had sunk beneath the waters to the world below. The Lord took the form of a boar, Varāha, raised her on his tusks, and killed the demon Hiraṇyākṣa who tried to stop him.",
-   "facts": [
-    {
-     "fact": "The earth lay submerged, in Rasātala",
-     "type": "scripture",
-     "source": "bhagavata-purana 3.13.16; 3.13.30",
-     "check": null
-    },
-    {
-     "fact": "The Boar lifted her on his tusks and killed Hiraṇyākṣa, who attacked him on the way",
-     "type": "scripture",
-     "source": "bhagavata-purana 3.13.32; 3.18.1-3.18.4; 3.19.31",
-     "check": null
-    }
-   ]
-  },
-  "chakora": {
-   "hi": "चकोर तीतर-जैसा एक पक्षी है। माना जाता है कि वह चन्द्रमासे प्रेम करता है, उसे एकटक देखता रहता है और उसकी किरणें पीकर जीता है।",
-   "en": "The cakora is a bird of the partridge kind. It is believed to be in love with the moon, to gaze at it without blinking, and to live by drinking its beams.",
-   "facts": [
-    {
-     "fact": "The cakora is a partridge fabled to live on moonbeams",
-     "type": "tradition",
-     "source": "Monier-Williams 1899, cakora",
-     "check": null
-    },
-    {
-     "fact": "It drinks the moon's rays and gazes at the moon spellbound",
-     "type": "scripture",
-     "source": "manas bal.47.cau4; bal.207.cau3; bal.232.cau3",
-     "check": null
-    }
-   ]
-  },
-  "hamsa-milk": {
-   "hi": "माना जाता है कि दूध और पानी मिला दिये जायँ, तो हंस दूध पी लेता है और पानी छोड़ देता है। इसलिये वह भले और बुरेको अलग पहचाननेवाले विवेकका चिह्न है।",
-   "en": "It is believed that when milk and water are mixed, the swan drinks the milk and leaves the water. So it stands for the discernment that can tell good from bad.",
-   "facts": [
-    {
-     "fact": "The swan takes the milk and leaves the water; so the saints take virtue and leave fault",
-     "type": "scripture",
-     "source": "manas bal.6.do6; ayodhya.232.cau3",
-     "check": null
-    }
-   ]
-  },
-  "shesha": {
-   "hi": "शेषजी हजार सिरोंवाले नागराज हैं, जिन्होंने पूरी पृथ्वीको अपने सिरपर उठा रखा है। वे हजार मुखोंसे भगवान्‌के गुण गाते रहते हैं, फिर भी उनका अन्त नहीं पाते।",
-   "en": "Śeṣa is the king of serpents, who has a thousand heads and holds up the whole earth. With his thousand mouths he sings the Lord's virtues without ceasing, and still has not come to the end of them.",
-   "facts": [
-    {
-     "fact": "Śeṣa (Ananta) has a thousand heads and bears the earth on one of them",
-     "type": "scripture",
-     "source": "bhagavata-purana 5.25.1-5.25.2; 5.17.21",
-     "check": null
-    },
-    {
-     "fact": "With a thousand mouths he sings the Lord's virtues and has not reached their end",
-     "type": "scripture",
-     "source": "bhagavata-purana 2.7.41",
-     "check": null
-    }
-   ]
-  },
-  "lotus-leaf": {
-   "hi": "कमलका पत्ता पानीमें ही रहता है, पर पानी उसपर टिकता नहीं। इसी तरह ज्ञानी संसारमें रहकर भी उससे चिपकता नहीं।",
-   "en": "A lotus leaf lives in the water, yet the water does not cling to it. In the same way the wise live in the world without being attached to it.",
-   "facts": [
-    {
-     "fact": "One who acts without attachment is untouched by sin, as a lotus leaf by water",
-     "type": "scripture",
-     "source": "bhagavad-gita 5.10",
-     "check": null
-    }
-   ]
-  },
-  "trina-todna": {
-   "hi": "‘तिनका तोड़ना’ पुराना मुहावरा है। इसका अर्थ है किसीसे नाता हमेशाके लिये तोड़ लेना। तिनका एक बार टूटा तो फिर जुड़ता नहीं।",
-   "en": "To snap a straw is an old idiom for ending a tie for good. Once a straw is broken, it cannot be joined again.",
-   "facts": [
-    {
-     "fact": "tinkā toṛnā: to have no more tie with someone, to separate completely",
-     "type": "language",
-     "source": "https://www.rekhtadictionary.com/meaning-of-tinkaa-todnaa?lang=hi",
-     "check": null
-    },
-    {
-     "fact": "Gita Press takes it as a firm resolve to give up",
-     "type": "commentary",
-     "source": "manas ayodhya.324.cau3; aranya.17.cau9 (Gita Press Hindi)",
-     "check": null
-    }
-   ]
-  },
-  "yama-niyama": {
-   "hi": "योगसूत्रके अनुसार यम पाँच हैं: अहिंसा, सत्य, चोरी न करना, ब्रह्मचर्य और संग्रह न करना। नियम भी पाँच हैं: पवित्रता, सन्तोष, तप, स्वाध्याय और ईश्वरकी शरण।",
-   "en": "In the Yogasūtra the yamas are five: not harming, truth, not stealing, continence and not hoarding. The niyamas are also five: purity, contentment, austerity, study of scripture and surrender to God.",
-   "facts": [
-    {
-     "fact": "The five yamas: ahiṃsā, satya, asteya, brahmacarya, aparigraha",
-     "type": "scripture",
-     "source": "Yogasūtra 2.30, https://www.wisdomlib.org/hinduism/book/yoga-sutras-with-commentaries/d/doc1216681.html",
-     "check": null
-    },
-    {
-     "fact": "The five niyamas: śauca, santoṣa, tapas, svādhyāya, īśvara-praṇidhāna",
-     "type": "scripture",
-     "source": "Yogasūtra 2.32, https://integralyogamagazine.org/patanjalis-words-the-niyamas/",
-     "check": null
-    }
-   ]
-  },
-  "durvasa-ambarisha": {
-   "hi": "दुर्वासा ऋषिने भगवान्‌के भक्त राजा अम्बरीषपर गुस्सा करके उन्हें मारना चाहा। तब भगवान्‌का सुदर्शन चक्र उन्हींके पीछे लग गया। वे ब्रह्माजी और शिवजीतक गये, पर किसीने शरण नहीं दी। आखिर अम्बरीषसे ही क्षमा माँगकर बचे।",
-   "en": "The sage Durvāsā, angry with King Ambarīṣa, a devotee of the Lord, tried to kill him. The Lord's discus then chased Durvāsā himself. He ran even to Brahmā and Śiva, but no one could shelter him; he was saved only by asking Ambarīṣa's pardon.",
-   "facts": [
-    {
-     "fact": "Durvāsā in anger made a fiery being to kill Ambarīṣa; the discus burnt it and chased him",
-     "type": "scripture",
-     "source": "bhagavata-purana 9.4.43-9.4.51",
-     "check": null
-    },
-    {
-     "fact": "Brahmā, Śiva and Viṣṇu did not shelter him; he was sent to Ambarīṣa",
-     "type": "scripture",
-     "source": "bhagavata-purana 9.4.52-9.4.71",
-     "check": null
-    },
-    {
-     "fact": "He clasped Ambarīṣa's feet, and the king prayed to the discus for him",
-     "type": "scripture",
-     "source": "bhagavata-purana 9.5.1-9.5.3",
-     "check": null
-    }
-   ]
-  },
-  "samudra-manthan": {
-   "hi": "देवताओं और दैत्योंने अमृतके लिये क्षीरसागर मथा। मन्दराचल पर्वत उनकी मथानी था, वासुकि नाग रस्सी। पर्वत डूबने लगा, तो भगवान्‌ने कछुआ बनकर उसे अपनी पीठपर उठा लिया।",
-   "en": "The gods and the demons churned the Ocean of Milk to win nectar. Mount Mandara was their churning rod and the serpent Vāsuki the rope. When the mountain began to sink, the Lord became a tortoise and held it up on his back.",
-   "facts": [
-    {
-     "fact": "Mandara was the rod and Vāsuki the rope in churning the sea of milk for nectar",
-     "type": "scripture",
-     "source": "bhagavata-purana 8.6.23 (verses 22-23)",
-     "check": null
-    },
-    {
-     "fact": "The mountain sank; the Lord as a tortoise raised it",
-     "type": "scripture",
-     "source": "bhagavata-purana 8.7.6-8.7.8; 1.3.16",
-     "check": null
-    }
-   ]
-  },
-  "upendra": {
-   "hi": "कश्यप और अदितिके पुत्रोंमें इन्द्र भी हैं। भगवान् विष्णुने वामन बनकर उसी घरमें सबसे छोटे भाईके रूपमें जन्म लिया, इसलिये उनका एक नाम उपेन्द्र है, यानी इन्द्रके छोटे भाई।",
-   "en": "Indra is one of the sons of Kaśyapa and Aditi. As Vāmana, the dwarf, Lord Viṣṇu was born in the same family as the youngest brother, and so one of his names is Upendra, Indra's younger brother.",
-   "facts": [
-    {
-     "fact": "Viṣṇu was born of Kaśyapa and Aditi as Vāmana, younger brother of the Ādityas",
-     "type": "scripture",
-     "source": "bhagavata-purana 8.13.6; 10.3.42",
-     "check": null
-    },
-    {
-     "fact": "He was named Upendra",
-     "type": "scripture",
-     "source": "bhagavata-purana 8.23.22-8.23.23; 10.3.42",
-     "check": null
-    },
-    {
-     "fact": "Upendra means younger brother of Indra",
-     "type": "language",
-     "source": "Monier-Williams 1899, upendra",
-     "check": null
-    }
-   ]
-  },
-  "turiya": {
-   "hi": "मनकी तीन अवस्थाएँ हम सब जानते हैं: जागना, सपना देखना और गहरी नींद। इन तीनोंके पीछे जो चेतना सदा एक-सी रहती है, उसे तुरीय यानी चौथी कहते हैं। वही आत्मा है, वही ब्रह्म है।",
-   "en": "We all know three states: waking, dreaming and deep sleep. The awareness that stays the same behind all three is called turīya, the Fourth. It is the Self, and it is Brahman.",
-   "facts": [
-    {
-     "fact": "Waking, dream and deep sleep are the first three quarters; the fourth (turīya) is the Self, to be known",
-     "type": "scripture",
-     "source": "mandukya-upanishad m02-m07; m12",
-     "check": null
-    }
-   ]
-  },
-  "sita-birth": {
-   "hi": "राजा जनक यज्ञके लिये भूमि जोत रहे थे, तब हलकी रेखासे एक कन्या निकली। हलकी रेखाको ‘सीता’ कहते हैं, इसीसे उनका यह नाम पड़ा। इसलिये वे पृथ्वीकी पुत्री कही जाती हैं।",
-   "en": "King Janaka was ploughing the ground for a sacrifice when a baby girl came up from the furrow. A furrow is called sītā, and that became her name. So she is known as the daughter of the Earth.",
-   "facts": [
-    {
-     "fact": "Sītā arose from the furrow as Janaka ploughed the sacrificial ground, and was named for it",
-     "type": "scripture",
-     "source": "valmiki-ramayana bala.66.14; uttara.17.44",
-     "check": null
-    }
-   ]
-  },
-  "anasuya": {
-   "hi": "अनसूयाजी अत्रि मुनिकी पत्नी हैं और पतिव्रता स्त्रियोंमें सबसे ऊपर गिनी जाती हैं। अपने तपके बलसे वे गंगाजीकी एक धारा चित्रकूट ले आयीं, जो मन्दाकिनी कहलाती है। दत्तात्रेय, दुर्वासा और चन्द्रमा उनके पुत्र हैं।",
-   "en": "Anasūyā, the wife of the sage Atri, is honoured among the greatest of faithful wives. By the power of her austerity she brought a stream of the Gaṅgā to Citrakūṭa, the river Mandākinī. Dattātreya, Durvāsā and the Moon are her sons.",
-   "facts": [
-    {
-     "fact": "Atri's wife brought the Mandākinī, a stream of the Gaṅgā, by her austerity",
-     "type": "scripture",
-     "source": "manas ayodhya.132.cau3; valmiki-ramayana ayodhya.117.12",
-     "check": null
-    },
-    {
-     "fact": "Her sons are Datta, Durvāsas and the Moon",
-     "type": "scripture",
-     "source": "bhagavata-purana 4.1.15; shiva-purana 5.2.19",
-     "check": null
-    },
-    {
-     "fact": "She is praised as a faithful wife",
-     "type": "scripture",
-     "source": "shiva-purana 5.2.19; 4.3.28",
-     "check": null
-    }
-   ]
-  },
-  "tulasi-story": {
-   "hi": "तुलसी शंखचूड़ दैत्यकी पतिव्रता पत्नी थीं। शिवपुराणमें कथा है कि पतिके मारे जानेके बाद वे शिवजीके वरसे तुलसीका पौधा बनीं और सदाके लिये श्रीहरिके पास रहने लगीं। इसीलिये श्रीहरिकी पूजामें तुलसी चढ़ती है।",
-   "en": "Tulasī was the faithful wife of the demon Śaṅkhacūḍa. The Śiva Purāṇa tells that after he was killed she became, by Śiva's boon, the tulasī plant, and lives for ever near Śrī Hari. That is why tulasī is offered in his worship.",
-   "facts": [
-    {
-     "fact": "Tulasī was the chaste wife of Śaṅkhacūḍa",
-     "type": "scripture",
-     "source": "shiva-purana 2.5.41.36",
-     "check": null
-    },
-    {
-     "fact": "By Śiva's boon she became the tulasī plant, chief in the worship of the gods, ever near Hari",
-     "type": "scripture",
-     "source": "shiva-purana 2.5.41.43-2.5.41.47",
-     "check": null
-    }
-   ]
-  },
-  "sanakadi": {
-   "hi": "सनक, सनन्दन, सनातन और सनत्कुमार ब्रह्माजीके मनसे जन्मे चार पुत्र हैं। वे सबसे पुराने ऋषियोंमें हैं, पर सदा पाँच-छः बरसके बालक-जैसे दिखते हैं और सदा ब्रह्मके आनन्दमें रहते हैं।",
-   "en": "Sanaka, Sanandana, Sanātana and Sanatkumāra are four sons born of Brahmā's mind. They are among the most ancient of sages, yet always look like children of five or six, and live always in the joy of Brahman.",
-   "facts": [
-    {
-     "fact": "Brahmā created Sanaka, Sanandana, Sanātana and Sanatkumāra, lifelong celibates",
-     "type": "scripture",
-     "source": "bhagavata-purana 3.12.4",
-     "check": null
-    },
-    {
-     "fact": "Mind-born sons of Brahmā, the eldest of all, they look like children of five or six",
-     "type": "scripture",
-     "source": "bhagavata-purana 7.1.35-7.1.36",
-     "check": null
-    },
-    {
-     "fact": "They are always absorbed in the bliss of Brahman and look like children",
-     "type": "scripture",
-     "source": "manas uttar.32.cau2",
-     "check": null
-    }
-   ]
-  },
-  "nirguna-saguna": {
-   "hi": "निर्गुण यानी वह ब्रह्म जिसका न रूप है, न कोई गुण। सगुण यानी वही भगवान् रूप और गुणोंके साथ। मानस कहता है कि दोनोंमें भेद नहीं: जैसे पानी जमकर ओला बनता है, वैसे ही निर्गुण भक्तके प्रेमसे सगुण हो जाता है।",
-   "en": "Nirguṇa is Brahman without form or attributes; saguṇa is the same Lord with form and attributes. The Mānas says the two are not different: as water freezes into hail, the nirguṇa becomes saguṇa out of love for the devotee.",
-   "facts": [
-    {
-     "fact": "There is no difference between saguṇa and nirguṇa; the formless becomes saguṇa through the devotee's love",
-     "type": "scripture",
-     "source": "manas bal.116.cau1",
-     "check": null
-    },
-    {
-     "fact": "As water and hail are not different",
-     "type": "scripture",
-     "source": "manas bal.116.cau2",
-     "check": null
-    }
-   ]
-  },
-  "serpent-jewel": {
-   "hi": "माना जाता है कि कुछ बड़े साँपोंके सिरपर मणि होती है, जो उन्हें प्राणोंसे भी प्यारी है। वह छिन जाय, तो साँप तड़पने लगता है।",
-   "en": "Some great serpents are believed to carry a jewel on the head, dearer to them than life. If it is lost, the serpent writhes in anguish.",
-   "facts": [
-    {
-     "fact": "The gem is on the serpent's head",
-     "type": "scripture",
-     "source": "manas bal.11.cau1",
-     "check": null
-    },
-    {
-     "fact": "A serpent cannot live, or lives in misery, without its gem",
-     "type": "scripture",
-     "source": "manas bal.151.cau3; ayodhya.33.cau1; ayodhya.40.cau1",
-     "check": null
-    }
-   ]
-  },
-  "agastya-birth": {
-   "hi": "अगस्त्यजीको कुम्भज यानी घड़ेसे जन्मा कहते हैं। मित्र और वरुण देवताओंका तेज एक घड़ेमें रखा गया था, उसीसे वे प्रकट हुए।",
-   "en": "Agastya is called Kumbhaja, born of a pot. The seed of the gods Mitra and Varuṇa was placed in a pot, and he came forth from it.",
-   "facts": [
-    {
-     "fact": "Agastya was born from the pitcher that held the lustre of Mitra and Varuṇa",
-     "type": "scripture",
-     "source": "valmiki-ramayana uttara.57.4-uttara.57.6",
-     "check": null
-    }
-   ]
-  },
-  "dandaka": {
-   "hi": "यहाँ कभी राजा दण्डका राज्य था। उसने शुक्राचार्यकी बेटी अरजापर अत्याचार किया। शुक्राचार्यके शापसे सात दिनमें सारा राज्य धूलकी वर्षासे नष्ट होकर सूना वन बन गया। वही दण्डकवन है। गीताप्रेसकी टीका यहाँ गौतम मुनिका शाप मानती है।",
-   "en": "This was once the kingdom of a king named Daṇḍa. He violated Arajā, the daughter of the sage Śukra, and by Śukra's curse a rain of dust destroyed the whole kingdom in seven days. It became the desolate Daṇḍaka forest. The Gita Press commentary takes the curse to be the sage Gautama's.",
-   "facts": [
-    {
-     "fact": "King Daṇḍa violated Arajā, daughter of Śukra (Bhārgava)",
-     "type": "scripture",
-     "source": "valmiki-ramayana uttara.80.3-uttara.80.16; uttara.81.1",
-     "check": null
-    },
-    {
-     "fact": "By his curse a rain of dust destroyed the kingdom in seven days; it became the Daṇḍaka forest",
-     "type": "scripture",
-     "source": "valmiki-ramayana uttara.81.7-uttara.81.19",
-     "check": null
-    },
-    {
-     "fact": "Gita Press reads the sage as Gautama",
-     "type": "commentary",
-     "source": "manas aranya.13.cau8 (Gita Press Hindi)",
-     "check": null
-    }
-   ]
-  },
-  "panchavati": {
-   "hi": "पंचवटीका अर्थ है पाँच वट (बरगद) के पेड़ोंका स्थान। परम्परासे यह महाराष्ट्रके नासिक नगरमें गोदावरीके किनारे मानी जाती है।",
-   "en": "Pañcavaṭī means the place of five banyan trees. By tradition it is on the bank of the Godāvarī, in the city of Nashik in Maharashtra.",
-   "facts": [
-    {
-     "fact": "Panchvati is on the left bank of the Godavari in Nashik city; panch is five, vati banyan",
-     "type": "tradition",
-     "source": "https://nashik.gov.in/tourist-place/panchvati/",
-     "check": null
-    }
-   ]
-  },
-  "jatayu": {
-   "hi": "जटायु सूर्यके सारथि अरुणके पुत्र और सम्पातीके छोटे भाई हैं। वे राजा दशरथके मित्र थे, इसलिये श्रीरामजी उनका बहुत आदर करते हैं।",
-   "en": "Jaṭāyu is the son of Aruṇa, who drives the sun's chariot, and the younger brother of Sampāti. He was a friend of King Daśaratha, and so Śrī Rāma holds him in great honour.",
-   "facts": [
-    {
-     "fact": "Jaṭāyu is the son of Aruṇa; Sampāti is his elder brother",
-     "type": "scripture",
-     "source": "valmiki-ramayana aranya.14.33",
-     "check": null
-    },
-    {
-     "fact": "He was Daśaratha's friend, and Rāma honoured him for it",
-     "type": "scripture",
-     "source": "valmiki-ramayana aranya.14.3-aranya.14.4; aranya.14.35",
-     "check": null
-    },
-    {
-     "fact": "Aruṇa is the charioteer of the sun",
-     "type": "scripture",
-     "source": "bhagavata-purana 5.21.15-5.21.16",
-     "check": null
-    }
-   ]
-  },
-  "navadha-bhakti": {
-   "hi": "भागवतमें प्रह्लाद नौ भक्तियाँ गिनाते हैं: भगवान्‌की कथा सुनना, गुण गाना, स्मरण, चरणोंकी सेवा, पूजा, वन्दना, दास बनना, मित्र मानना और खुदको सौंप देना।",
-   "en": "In the Bhāgavata Prahlāda counts nine forms of devotion: hearing of the Lord, singing of him, remembering him, serving his feet, worship, bowing to him, being his servant, being his friend, and giving oneself to him wholly.",
-   "facts": [
-    {
-     "fact": "Prahlāda's nine: śravaṇa, kīrtana, smaraṇa, pāda-sevana, arcana, vandana, dāsya, sakhya, ātma-nivedana",
-     "type": "scripture",
-     "source": "bhagavata-purana 7.5.23-7.5.24",
-     "check": null
-    }
-   ]
-  },
-  "winged-mountains": {
-   "hi": "कथा है कि सत्ययुगमें पर्वतोंके पंख होते थे और वे उड़ते फिरते थे। उनके गिरनेके डरसे सब घबराये रहते थे, इसलिये इन्द्रने वज्रसे उनके पंख काट दिये।",
-   "en": "It is told that in the Satya age the mountains had wings and flew about. Everyone lived in fear of their falling, and so Indra cut off their wings with his thunderbolt.",
-   "facts": [
-    {
-     "fact": "Mountains had wings in the Kṛta age; gods and sages feared their fall; Indra cut the wings off",
-     "type": "scripture",
-     "source": "valmiki-ramayana sundara.1.122-sundara.1.124",
-     "check": null
-    }
-   ]
-  },
-  "khara-dushana": {
-   "hi": "खर और दूषण शूर्पणखाके भाई हैं। रावणने उन्हें चौदह हजार राक्षसोंके साथ दण्डकवनमें रखा था, और शूर्पणखा भी वहीं रहती थी।",
-   "en": "Khara and Dūṣaṇa are brothers of Śūrpaṇakhā. Rāvaṇa had stationed them in the Daṇḍaka forest with fourteen thousand demons, and Śūrpaṇakhā lived there with them.",
-   "facts": [
-    {
-     "fact": "Khara and Dūṣaṇa are Śūrpaṇakhā's brothers",
-     "type": "scripture",
-     "source": "valmiki-ramayana aranya.17.23; manas aranya.18.cau1",
-     "check": null
-    },
-    {
-     "fact": "Rāvaṇa put Khara over fourteen thousand demons in Daṇḍaka, Dūṣaṇa his general, and sent Śūrpaṇakhā to live with him",
-     "type": "scripture",
-     "source": "valmiki-ramayana uttara.24.42 (Gita Press Hindi)",
-     "check": null
-    }
-   ]
-  },
-  "suryakanta": {
-   "hi": "सूर्यकान्त मणि एक स्फटिक है। माना जाता है कि सूर्यकी किरणें पड़ते ही वह तपकर आग निकालने लगती है। यहाँ वही मणि सूर्यको देखते ही पिघलती कही गयी है।",
-   "en": "The sunstone, sūryakānta, is a crystal believed to grow hot and give out fire when the sun's rays touch it. Here the same stone is said to melt at the sight of the sun.",
-   "facts": [
-    {
-     "fact": "The sun-crystal is supposed to give out heat when exposed to the sun",
-     "type": "tradition",
-     "source": "Monier-Williams 1899, sūryakānta",
-     "check": null
-    },
-    {
-     "fact": "Fire comes from the sūryakānta gem in contact with the sun",
-     "type": "scripture",
-     "source": "shiva-purana 5.19.31",
-     "check": null
-    }
-   ]
-  }
- },
+ "new_shared": {},
  "checked": false
 }

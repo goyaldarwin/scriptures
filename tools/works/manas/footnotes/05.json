@@ -713,12 +713,12 @@
   ],
   "bal.306.cau4": [
    {
-    "key": "siddhis"
+    "key": "eight-siddhis"
    }
   ],
   "bal.309.cau1": [
    {
-    "key": "four-aims"
+    "key": "four-fruits"
    }
   ],
   "bal.312.cau3": [
@@ -751,7 +751,7 @@
   ],
   "bal.315.cau1": [
    {
-    "key": "four-aims"
+    "key": "four-fruits"
    }
   ],
   "bal.315.cau3": [
@@ -915,133 +915,6 @@
    "check": null
   }
  ],
- "new_shared": {
-  "parashurama": {
-   "hi": "परशुरामजी भृगुवंशी जमदग्नि ऋषिके पुत्र और भगवान्‌ विष्णुके अवतार माने जाते हैं। वे फरसा रखते हैं और क्षत्रिय राजाओंके शत्रु रहे। शिवजी उनके गुरु हैं, इसलिये शिवजीका धनुष टूटना उन्हें गुरुका अपमान लगा।",
-   "en": "Paraśurāma, son of the sage Jamadagni of Bhṛgu's line, is held to be an incarnation of Viṣṇu. He carries an axe and was the enemy of the Kṣatriya kings. Śiva is his guru, and so he took the breaking of Śiva's bow as an insult to his guru.",
-   "facts": [
-    {
-     "fact": "Paraśurāma was the youngest son of Jamadagni",
-     "type": "scripture",
-     "source": "bhagavata-purana 9.15.13",
-     "check": null
-    },
-    {
-     "fact": "He is an incarnation of the Lord who destroyed the Kṣatriyas",
-     "type": "scripture",
-     "source": "bhagavata-purana 1.3.20; 2.7.22",
-     "check": null
-    },
-    {
-     "fact": "He is a disciple of Śiva",
-     "type": "scripture",
-     "source": "mahabharata 7.132.1",
-     "check": null
-    },
-    {
-     "fact": "He calls the breaker of the bow an enemy of his guru",
-     "type": "scripture",
-     "source": "manas bal.275.cau3",
-     "check": null
-    }
-   ]
-  },
-  "banasura": {
-   "hi": "बाणासुर राजा बलिका पुत्र और शिवजीका भक्त था; उसके हजार भुजाएँ थीं। वह और रावण, दोनों महाबली, जनकजीके यहाँ शिवजीका धनुष देखकर ही चुपचाप लौट गये थे (बालकाण्ड, दोहा २५०)।",
-   "en": "Bāṇāsura, a son of King Bali and a devotee of Śiva, had a thousand arms. He and Rāvaṇa, mighty as both were, took one look at Śiva's bow at Janaka's court and quietly went away (Bālakāṇḍa, dohā 250).",
-   "facts": [
-    {
-     "fact": "Bāṇāsura was Bali's eldest son, devoted to Śiva, with a thousand arms",
-     "type": "scripture",
-     "source": "bhagavata-purana 10.62.2-10.62.4",
-     "check": null
-    },
-    {
-     "fact": "Rāvaṇa and Bāṇa slipped away on seeing the bow",
-     "type": "scripture",
-     "source": "manas bal.250.cau1",
-     "check": null
-    }
-   ]
-  },
-  "sahasrabahu": {
-   "hi": "सहस्रबाहु (कार्तवीर्य अर्जुन) हजार भुजाओंवाला राजा था। वह परशुरामजीके पिता जमदग्निके आश्रमसे उनकी कामधेनु जबरन ले गया। परशुरामजीने उसकी भुजाएँ काट दीं और उसे मार डाला।",
-   "en": "Sahasrabāhu (Kārtavīrya Arjuna) was a king with a thousand arms. He took the wish-granting cow by force from the hermitage of Jamadagni, Paraśurāma's father. Paraśurāma cut off his arms and killed him.",
-   "facts": [
-    {
-     "fact": "Sahasrabāhu had Jamadagni's wish-granting cow carried off by force",
-     "type": "scripture",
-     "source": "bhagavata-purana 9.15.23-9.15.26",
-     "check": null
-    },
-    {
-     "fact": "Paraśurāma cut off his thousand arms and killed him",
-     "type": "scripture",
-     "source": "mahabharata 3.116.24-3.116.25; bhagavata-purana 9.15.34-9.15.36",
-     "check": null
-    }
-   ]
-  },
-  "fourteen-worlds": {
-   "hi": "पुराणोंमें ब्रह्माण्डके चौदह लोक बताये गये हैं: सात ऊपर, भूलोकसे सत्यलोकतक, और सात नीचे, अतलसे पातालतक। चौदहों भुवन यानी सारी सृष्टि।",
-   "en": "The Purāṇas count fourteen worlds in the universe: seven above, from the earth up to Satyaloka, and seven below, from Atala down to Pātāla. The fourteen worlds mean the whole of creation.",
-   "facts": [
-    {
-     "fact": "Seven worlds from Bhū to Satya and seven from Atala to Pātāla",
-     "type": "scripture",
-     "source": "bhagavata-purana 2.5.36-2.5.41",
-     "check": null
-    }
-   ]
-  },
-  "four-aims": {
-   "hi": "जीवनके चार फल या पुरुषार्थ हैं: धर्म, अर्थ (धन), काम (सुखकी चाह) और मोक्ष।",
-   "en": "The four aims or fruits of life are dharma, artha (wealth), kāma (the fulfilment of desire) and mokṣa (liberation).",
-   "facts": [
-    {
-     "fact": "The four are dharma, artha, kāma and mokṣa",
-     "type": "commentary",
-     "source": "manas bal.309.cau1 and bal.315.cau1 (Gita Press); bhagavata-purana 10.2.27",
-     "check": null
-    }
-   ]
-  },
-  "journey-omens": {
-   "hi": "पुराने विश्वासमें यात्रापर निकलते समय कुछ चीजोंका दिखना शुभ शकुन है। बालकाण्डके दोहा ३०३ की चार चौपाइयोंमें ऐसे ही शकुन गिनाये हैं: बायीं ओर नीलकण्ठ और श्यामा, दाहिनी ओर कौआ और हिरन, और नेवला, लोमड़ी, दूध पिलाती गाय, दही, मछली और विद्वान् ब्राह्मण।",
-   "en": "In the old belief certain sights are good omens for one setting out on a journey. The four caupāīs of dohā 303 in the Bālakāṇḍa list them: a blue jay and a śyāmā bird on the left, a crow and deer on the right, and a mongoose, a fox, a cow suckling her calf, curd, fish and learned Brahmins.",
-   "facts": [
-    {
-     "fact": "The omens listed, called givers of good fortune",
-     "type": "scripture",
-     "source": "manas bal.303.cau1-bal.303.do303",
-     "check": null
-    },
-    {
-     "fact": "A blue jay, a married woman, a cow and curd are held good omens for a journey",
-     "type": "tradition",
-     "source": "https://www.tripoto.com/trip/7-602575c74d3df",
-     "check": null
-    }
-   ]
-  },
-  "siddhis": {
-   "hi": "सिद्धियाँ योगसे मिलनेवाली आठ अलौकिक शक्तियाँ हैं, जैसे अणिमा (बहुत छोटा हो जाना), महिमा (बहुत बड़ा हो जाना) और प्राप्ति (चाही वस्तु पा लेना)। योगी इन्हें कठिन साधनासे पाते हैं; यहाँ वे सीताजीके बुलाते ही सेवामें आ जाती हैं।",
-   "en": "The siddhis are eight extraordinary powers gained through yoga, such as aṇimā (becoming minute), mahimā (becoming vast) and prāpti (obtaining whatever one wishes). Yogis win them by hard practice; here they come to serve as soon as Sītā calls.",
-   "facts": [
-    {
-     "fact": "The eight siddhis, among them aṇimā, mahimā and prāpti, sought through yoga",
-     "type": "scripture",
-     "source": "mahabharata 13.145.64d1264; bhagavata-purana 11.15.3-11.15.5",
-     "check": null
-    },
-    {
-     "fact": "At Sītā's call the siddhis came to serve",
-     "type": "scripture",
-     "source": "manas bal.306.cau4-bal.306.do306",
-     "check": null
-    }
-   ]
-  }
- },
+ "new_shared": {},
  "checked": false
 }

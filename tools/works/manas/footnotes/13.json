@@ -643,7 +643,7 @@
   ],
   "sundar.35.cau2": [
    {
-    "key": "pankh-vale-parvat"
+    "key": "winged-mountains"
    }
   ],
   "sundar.35.cau3": [
@@ -940,79 +940,6 @@
    "check": null
   }
  ],
- "new_shared": {
-  "moksha-prakar": {
-   "hi": "मोक्ष कई प्रकारका कहा गया है: भगवान्‌के लोकमें रहना, उनके जैसा ऐश्वर्य पाना, उनके पास रहना, उनके जैसा रूप पाना और उनमें मिल जाना। प्रेमी भक्त इनमेंसे कुछ नहीं लेते; उन्हें केवल भगवान्‌की सेवा चाहिये।",
-   "en": "Liberation is said to be of several kinds: living in the Lord's world, having majesty like his, being near him, having a form like his, and merging in him. Loving devotees take none of these; they want only to serve him.",
-   "facts": [
-    {
-     "fact": "The kinds of liberation are sālokya, sārṣṭi, sāmīpya, sārūpya and ekatva; devotees do not accept them without the Lord's service",
-     "type": "scripture",
-     "source": "bhagavata-purana 3.29.13",
-     "check": null
-    },
-    {
-     "fact": "Worshippers of the Lord with form do not take liberation",
-     "type": "scripture",
-     "source": "manas lanka.112.cau4",
-     "check": null
-    }
-   ]
-  },
-  "pankh-vale-parvat": {
-   "hi": "पुराने समयमें पर्वतोंके पंख होते थे और वे उड़ते फिरते थे। उनके गिरनेके डरसे सब काँपते थे, इसलिये इन्द्रने वज्रसे उनके पंख काट दिये।",
-   "en": "Long ago the mountains had wings and flew about. Everyone was terrified that they would fall, so Indra cut off their wings with his thunderbolt.",
-   "facts": [
-    {
-     "fact": "In the Satyayuga mountains had wings; gods and sages feared their falling; Indra cut the wings with his thunderbolt",
-     "type": "scripture",
-     "source": "valmiki-ramayana sundara.1.122-124",
-     "check": null
-    }
-   ]
-  },
-  "badavanal": {
-   "hi": "बड़वानल समुद्रके भीतर जलनेवाली आग है, जो उसका पानी पीती रहती है। महाभारतमें यह और्व ऋषिका क्रोध है, जिसे उन्होंने लोकोंको बचानेके लिये समुद्रमें छोड़ दिया।",
-   "en": "Baṛavānala is the fire that burns under the ocean and keeps drinking its water. In the Mahābhārata it is the wrath of the sage Aurva, which he cast into the sea to spare the worlds.",
-   "facts": [
-    {
-     "fact": "Aurva cast the fire of his wrath into the ocean at his forefathers' word so that the worlds might be spared; mare-headed, it drinks the sea",
-     "type": "scripture",
-     "source": "mahabharata 1.179.17-1.179.22",
-     "check": null
-    }
-   ]
-  },
-  "pulastya": {
-   "hi": "पुलस्त्य ऋषि ब्रह्माजीके पुत्र और रावणके दादा थे। उनके पुत्र विश्रवा मुनि रावण और विभीषणके पिता थे।",
-   "en": "The sage Pulastya was a son of Brahmā and the grandfather of Rāvaṇa. His son, the sage Viśravā, was the father of Rāvaṇa and Vibhīṣaṇa.",
-   "facts": [
-    {
-     "fact": "Pulastya is a son of Brahmā",
-     "type": "scripture",
-     "source": "valmiki-ramayana uttara.2.4",
-     "check": null
-    },
-    {
-     "fact": "Viśravā is Pulastya's son",
-     "type": "scripture",
-     "source": "valmiki-ramayana uttara.3.1",
-     "check": null
-    },
-    {
-     "fact": "Viśravā is the father of Kaikasī's sons, Rāvaṇa and Vibhīṣaṇa among them",
-     "type": "scripture",
-     "source": "valmiki-ramayana uttara.9.20-35",
-     "check": null
-    },
-    {
-     "fact": "Rāvaṇa is Pulastya's grandson",
-     "type": "scripture",
-     "source": "manas lanka.20.cau2",
-     "check": null
-    }
-   ]
-  }
- },
+ "new_shared": {},
  "checked": false
 }

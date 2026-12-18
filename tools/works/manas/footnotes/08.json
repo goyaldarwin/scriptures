@@ -2,17 +2,17 @@
  "notes": {
   "ayodhya.91.cau3": [
    {
-    "key": "dasharatha_indra"
+    "key": "dasharatha-indra"
    }
   ],
   "ayodhya.93.cau4": [
    {
-    "key": "neti"
+    "key": "neti-neti"
    }
   ],
   "ayodhya.94.cau2": [
    {
-    "key": "banyan_jata"
+    "key": "banyan-jata"
    }
   ],
   "ayodhya.95.cau2": [
@@ -81,17 +81,17 @@
   ],
   "ayodhya.96.cau4": [
    {
-    "key": "manu_boon"
+    "key": "manu-boon"
    }
   ],
   "ayodhya.98.cau2": [
    {
-    "key": "dasharatha_indra"
+    "key": "dasharatha-indra"
    }
   ],
   "ayodhya.99.cau2": [
    {
-    "key": "serpent_gem"
+    "key": "serpent-gem"
    }
   ],
   "ayodhya.100.cau3": [
@@ -116,7 +116,7 @@
   ],
   "ayodhya.101.cau2": [
    {
-    "key": "vamana_three_steps"
+    "key": "vamana"
    }
   ],
   "ayodhya.101.cau3": [
@@ -305,7 +305,7 @@
   ],
   "ayodhya.117.do117": [
    {
-    "key": "shesha_earth"
+    "key": "earth-bearers"
    }
   ],
   "ayodhya.119.cau2": [
@@ -433,7 +433,7 @@
   ],
   "ayodhya.126.so126": [
    {
-    "key": "neti"
+    "key": "neti-neti"
    }
   ],
   "ayodhya.127.cau2": [
@@ -615,7 +615,7 @@
   ],
   "ayodhya.143.cau4": [
    {
-    "key": "serpent_gem"
+    "key": "serpent-gem"
    }
   ],
   "ayodhya.148.cau3": [
@@ -654,17 +654,17 @@
   ],
   "ayodhya.151.cau1": [
    {
-    "key": "banyan_jata"
+    "key": "banyan-jata"
    }
   ],
   "ayodhya.153.cau3": [
    {
-    "key": "manja_froth"
+    "key": "manja-froth"
    }
   ],
   "ayodhya.154.cau1": [
    {
-    "key": "serpent_gem"
+    "key": "serpent-gem"
    }
   ],
   "ayodhya.155.cau2": [
@@ -695,7 +695,7 @@
   ],
   "ayodhya.155.cau3": [
    {
-    "key": "manu_boon"
+    "key": "manu-boon"
    }
   ],
   "ayodhya.155.cau4": [
@@ -746,235 +746,6 @@
  },
  "dropped": {},
  "meaning_fixes": [],
- "new_shared": {
-  "dasharatha_indra": {
-   "hi": "राजा दशरथ देवताओं और असुरोंके युद्धमें इन्द्रकी मदद करने गये थे। इसीलिये इन्द्र उन्हें अपना मित्र मानते हैं।",
-   "en": "King Daśaratha had gone to help Indra in a war between the gods and the asuras. That is why Indra holds him as a friend.",
-   "facts": [
-    {
-     "fact": "Daśaratha went to help Indra in the war of the gods and asuras and fought there",
-     "type": "scripture",
-     "source": "valmiki-ramayana ayodhya.9.11-9.15",
-     "check": null
-    },
-    {
-     "fact": "the Mānas calls him Indra's friend",
-     "type": "scripture",
-     "source": "manas ayodhya.91.cau3",
-     "check": null
-    }
-   ]
-  },
-  "neti": {
-   "hi": "“नेति” यानी “यह नहीं”। उपनिषद् ब्रह्मको इसी तरह बताता है, क्योंकि मन और वाणी जो भी पकड़ें, वह उससे परे है।",
-   "en": "“Neti” means “not this”. The Upaniṣad speaks of Brahman in this way, because he is beyond anything that mind or speech can grasp.",
-   "facts": [
-    {
-     "fact": "the Upaniṣad teaches Brahman by neti neti, not thus, not thus",
-     "type": "scripture",
-     "source": "brihadaranyaka-upanishad 2.3.6",
-     "check": null
-    },
-    {
-     "fact": "his true being is out of the reach of speech and mind",
-     "type": "scripture",
-     "source": "manas ayodhya.126.so126",
-     "check": null
-    }
-   ]
-  },
-  "banyan_jata": {
-   "hi": "वनमें रहनेवाले तपस्वी जटा रखते हैं। बरगदका दूध चिपचिपा होता है, उसे बालोंमें लगानेसे जटा बन जाती है। जटा बनाना इस बातकी निशानी है कि अब राजकुमार वनवासीका जीवन शुरू कर रहे हैं।",
-   "en": "Ascetics of the forest wear their hair matted, and the sticky sap of the banyan binds it. By matting his hair the prince shows that his life as a forest dweller has begun.",
-   "facts": [
-    {
-     "fact": "Śrī Rāma has banyan sap brought and makes matted locks with it for himself and Lakṣmaṇa, the mark of an ascetic",
-     "type": "scripture",
-     "source": "valmiki-ramayana ayodhya.52.68-52.71",
-     "check": null
-    }
-   ]
-  },
-  "serpent_gem": {
-   "hi": "पुरानी मान्यता है कि कुछ साँपोंके सिरपर मणि होती है, और वह मणि छिन जाय तो साँप तड़पता है, जी नहीं पाता।",
-   "en": "An old belief says that some serpents carry a gem on the head, and that a serpent robbed of its gem writhes in pain and cannot live.",
-   "facts": [
-    {
-     "fact": "the gem is on the serpent's head",
-     "type": "scripture",
-     "source": "manas bal.11.cau1",
-     "check": null
-    },
-    {
-     "fact": "a snake cannot live without its gem",
-     "type": "scripture",
-     "source": "manas bal.151.cau3",
-     "check": null
-    },
-    {
-     "fact": "without its gem it suffers",
-     "type": "scripture",
-     "source": "manas ayodhya.40.cau1",
-     "check": null
-    }
-   ]
-  },
-  "vamana_three_steps": {
-   "hi": "भगवान् विष्णु वामन (बौने ब्रह्मचारी) बनकर राजा बलिके यज्ञमें गये और तीन पग धरती माँगी। फिर वे इतने बड़े हो गये कि दो ही पगमें तीनों लोक नाप लिये, और तीसरे पगके लिये जगह न बची।",
-   "en": "Lord Viṣṇu went to King Bali's sacrifice as Vāmana, a dwarf student, and asked for three steps of land. Then he grew so vast that two steps covered the three worlds, and no room was left for the third.",
-   "facts": [
-    {
-     "fact": "Viṣṇu came as the dwarf Vāmana to Bali's sacrifice and asked for three steps of land",
-     "type": "scripture",
-     "source": "bhagavata-purana 8.13.14, 8.19.30-8.19.34",
-     "check": null
-    },
-    {
-     "fact": "two steps covered the three worlds and the third remained",
-     "type": "scripture",
-     "source": "bhagavata-purana 8.21.29",
-     "check": null
-    }
-   ]
-  },
-  "akshayavat": {
-   "hi": "प्रयागमें संगमके पास एक बरगद है, जिसे अक्षयवट कहते हैं, यानी जिसका कभी नाश न हो। परम्परा कहती है कि प्रलयमें सारी धरती डूब जानेपर भी वह बचा रहता है।",
-   "en": "Near the confluence at Prayāga stands a banyan called Akṣayavaṭa, the one that never perishes. Tradition says it remains even when the flood at the end of an age has drowned the whole earth.",
-   "facts": [
-    {
-     "fact": "pilgrims at Prayāga touch the undying banyan",
-     "type": "scripture",
-     "source": "manas bal.44.cau3",
-     "check": null
-    },
-    {
-     "fact": "the banyan is at Prayāga, and alone stayed above the water in the flood of pralaya",
-     "type": "tradition",
-     "source": "https://en.wikipedia.org/wiki/Akshayavata",
-     "check": null
-    }
-   ]
-  },
-  "chakora": {
-   "hi": "माना जाता है कि चकोर पक्षी चन्द्रमाको एकटक देखता रहता है और उसकी किरणें पीकर जीता है। इसलिये वह ऐसे प्रेमीकी मिसाल है, जिसकी आँखें अपने प्रियसे हटती ही नहीं।",
-   "en": "The cakora, a kind of partridge, is said to gaze at the moon without blinking and to live by drinking its beams. So it stands for a lover whose eyes never leave the beloved.",
-   "facts": [
-    {
-     "fact": "the cakora is held to drink moonbeams",
-     "type": "tradition",
-     "source": "https://www.wisdomlib.org/hinduism/essay/kavyamimamsa-of-rajasekhara-study/d/doc628359.html",
-     "check": null
-    },
-    {
-     "fact": "the cakora is a partridge said to feed on the moon's beams",
-     "type": "tradition",
-     "source": "https://en.wikipedia.org/wiki/Chakora_(mythology)",
-     "check": null
-    },
-    {
-     "fact": "saints like cakoras drink the moonbeams of Rāma's story",
-     "type": "scripture",
-     "source": "manas bal.47.cau4",
-     "check": null
-    }
-   ]
-  },
-  "chakravaka": {
-   "hi": "मान्यता है कि चकवा और चकवी दिनभर साथ रहते हैं, पर रात होते ही बिछुड़ जाते हैं। इसलिये साँझ उनके लिये दुःख लाती है और दिन सुख।",
-   "en": "The cakravāka birds, it is believed, spend the day with their mates but are parted every night. So dusk brings them sorrow, and daylight joy.",
-   "facts": [
-    {
-     "fact": "cakravāka pairs suffer separation at night",
-     "type": "tradition",
-     "source": "https://www.wisdomlib.org/hinduism/essay/kavyamimamsa-of-rajasekhara-study/d/doc628359.html",
-     "check": null
-    },
-    {
-     "fact": "the pair wait in distress for morning",
-     "type": "scripture",
-     "source": "manas ayodhya.187.cau1",
-     "check": null
-    },
-    {
-     "fact": "the moon brings the cakravāka sorrow",
-     "type": "scripture",
-     "source": "manas bal.238.cau1",
-     "check": null
-    }
-   ]
-  },
-  "chataka": {
-   "hi": "माना जाता है कि चातक (पपीहा) कितना भी प्यासा हो, नदी या तालाबका पानी नहीं पीता; वह सिर्फ बादलसे गिरती बूँदकी राह देखता है। इसलिये वह ऐसे प्रेमकी मिसाल है, जो एकको छोड़कर किसी औरसे कुछ नहीं चाहता।",
-   "en": "The cātaka, however thirsty, is said never to drink from a river or a pond; it waits only for the drops that fall from a cloud. So it stands for a love that wants nothing from anyone but the one it loves.",
-   "facts": [
-    {
-     "fact": "the cātaka drinks only falling rain, never water from the ground",
-     "type": "tradition",
-     "source": "https://arunachalagrace.blogspot.com/search/label/hamsa",
-     "check": null
-    },
-    {
-     "fact": "it scorns rivers, oceans and lakes",
-     "type": "scripture",
-     "source": "manas ayodhya.128.cau4",
-     "check": null
-    },
-    {
-     "fact": "its constancy to the cloud is praised",
-     "type": "scripture",
-     "source": "manas ayodhya.205.cau2",
-     "check": null
-    }
-   ]
-  },
-  "shesha_earth": {
-   "hi": "पुराणोंके अनुसार धरती हजार सिरवाले नाग शेषजीके एक सिरपर टिकी है।",
-   "en": "According to the Purāṇas, the earth rests on one head of Śeṣa, the serpent with a thousand heads.",
-   "facts": [
-    {
-     "fact": "the thousand-headed Ananta (Śeṣa) holds the whole earth on one head",
-     "type": "scripture",
-     "source": "bhagavata-purana 5.25.2",
-     "check": null
-    }
-   ]
-  },
-  "manu_boon": {
-   "hi": "पिछले जन्ममें दशरथजी मनु थे। तब उन्होंने भगवान्‌से उन्हें पुत्ररूपमें माँगते हुए यह वर भी माँगा था कि मेरा जीवन आपके बिना वैसे ही न रहे, जैसे पानीके बिना मछलीका (बालकाण्ड, दोहा १५१)।",
-   "en": "In an earlier birth Daśaratha was Manu. When he asked for the Lord as his son, he also asked that he should not be able to live without him, as a fish cannot without water (Bālakāṇḍa, dohā 151).",
-   "facts": [
-    {
-     "fact": "Manu asks that his life depend on the Lord as a fish's on water, and the Lord grants it",
-     "type": "scripture",
-     "source": "manas bal.151.cau3-151.cau4",
-     "check": null
-    },
-    {
-     "fact": "the Lord tells him he will be king of Avadh and have the Lord as his son",
-     "type": "scripture",
-     "source": "manas bal.151.so151",
-     "check": null
-    }
-   ]
-  },
-  "manja_froth": {
-   "hi": "मान्यता है कि पहली बरसातके पानीका फेन (माँजा) मछलीको लग जाय तो वह बेसुध होकर तड़पती है।",
-   "en": "It is believed that the froth on the water of the first rains is like poison to a fish: once it takes it in, the fish reels and writhes.",
-   "facts": [
-    {
-     "fact": "a fish reels when it has eaten the froth of the first rains",
-     "type": "scripture",
-     "source": "manas ayodhya.54.cau2",
-     "check": null
-    },
-    {
-     "fact": "mājā is the early rain water that affects the fish",
-     "type": "commentary",
-     "source": "Gita Press, manas ayodhya.153.cau3",
-     "check": null
-    }
-   ]
-  }
- },
+ "new_shared": {},
  "checked": false
 }

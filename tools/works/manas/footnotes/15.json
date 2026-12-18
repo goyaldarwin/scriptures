@@ -204,7 +204,7 @@
   ],
   "lanka.61.cau5": [
    {
-    "key": "serpent_gem"
+    "key": "serpent-gem"
    }
   ],
   "lanka.61.cau7": [
@@ -304,12 +304,12 @@
   ],
   "lanka.70.cau6": [
    {
-    "key": "pankh-vale-parvat"
+    "key": "winged-mountains"
    }
   ],
   "lanka.71.cau3": [
    {
-    "key": "serpent_gem"
+    "key": "serpent-gem"
    }
   ],
   "lanka.71.cau4": [
@@ -394,7 +394,7 @@
   ],
   "lanka.73.cau4": [
    {
-    "key": "pankh-vale-parvat"
+    "key": "winged-mountains"
    }
   ],
   "lanka.74.cau5": [
@@ -469,7 +469,7 @@
   ],
   "lanka.79.cha1": [
    {
-    "key": "pankh-vale-parvat"
+    "key": "winged-mountains"
    }
   ],
   "lanka.80.cau5": [
@@ -690,7 +690,7 @@
   ],
   "lanka.92.cau7": [
    {
-    "key": "rahu-ketu"
+    "key": "rahu"
    }
   ],
   "lanka.92.cha1": [
@@ -905,91 +905,6 @@
    "check": null
   }
  ],
- "new_shared": {
-  "sharnga": {
-   "hi": "शार्ङ्ग भगवान् विष्णुके धनुषका नाम है। श्रीरामजीके हाथमें यही धनुष बताकर मानस याद दिलाता है कि वे स्वयं विष्णु हैं।",
-   "en": "Śārṅga is the name of Viṣṇu's bow. By placing it in Śrī Rāma's hand, the Mānas reminds us that he is Viṣṇu himself.",
-   "facts": [
-    {
-     "fact": "Śārṅga is Viṣṇu's bow",
-     "type": "scripture",
-     "source": "valmiki-ramayana uttara.7.7; uttara.7.19",
-     "check": null
-    },
-    {
-     "fact": "Rāma is addressed as Viṣṇu, the wielder of the Śārṅga bow",
-     "type": "scripture",
-     "source": "valmiki-ramayana yuddha.117.15",
-     "check": null
-    }
-   ]
-  },
-  "rahu-ketu": {
-   "hi": "राहु असुरने देवताओंका वेष बनाकर अमृत पी लिया था, इसलिये भगवान्‌ने चक्रसे उसका सिर काट दिया। सिर अमर रहकर राहु ग्रह बना; परम्परामें धड़को केतु कहते हैं।",
-   "en": "The asura Rāhu disguised himself as a god and drank the nectar, so the Lord cut off his head with the discus. The head, now deathless, became the planet Rāhu; by tradition the trunk is called Ketu.",
-   "facts": [
-    {
-     "fact": "Rāhu sat among the gods in disguise and drank nectar; Hari cut off his head with the discus",
-     "type": "scripture",
-     "source": "bhagavata-purana 8.9.24-8.9.25",
-     "check": null
-    },
-    {
-     "fact": "The head became immortal and was made a planet",
-     "type": "scripture",
-     "source": "bhagavata-purana 8.9.26",
-     "check": null
-    },
-    {
-     "fact": "The trunk is called Ketu",
-     "type": "tradition",
-     "source": "https://en.wikipedia.org/wiki/Rahu",
-     "check": null
-    }
-   ]
-  },
-  "garuda-serpents": {
-   "hi": "गरुड़ पक्षियोंके राजा और भगवान् विष्णुके वाहन हैं। साँप उनका भोजन हैं, इसलिये कोई भी साँप उनके सामने टिक नहीं सकता।",
-   "en": "Garuḍa is the king of birds and carries Viṣṇu. Serpents are his food, so no serpent can stand before him.",
-   "facts": [
-    {
-     "fact": "Garuḍa is king of birds and Viṣṇu's carrier; serpents fled at the sight of him",
-     "type": "scripture",
-     "source": "valmiki-ramayana yuddha.50.36-yuddha.50.37",
-     "check": null
-    },
-    {
-     "fact": "He devours serpents",
-     "type": "scripture",
-     "source": "manas lanka.74.do74क; uttar.58.cau3",
-     "check": null
-    }
-   ]
-  },
-  "trijata": {
-   "hi": "त्रिजटा अशोकवाटिकामें सीताजीपर पहरा देनेवाली राक्षसियोंमेंसे थी, पर श्रीरामजीकी भक्त थी। उसने सपनेमें लंकाका नाश देखा और बाकी राक्षसियोंको सीताजीकी सेवा करनेको कहा। सीताजी उसे माता कहती हैं (सुन्दरकाण्ड, दोहा ११-१२)।",
-   "en": "Trijaṭā was one of the demonesses set to guard Sītā in the Aśoka grove, but she was devoted to Śrī Rāma. She saw the fall of Laṅkā in a dream and told the others to serve Sītā, who calls her Mother (Sundarakāṇḍa, dohās 11-12).",
-   "facts": [
-    {
-     "fact": "Trijaṭā loved Śrī Rāma's feet, told the demonesses her dream and bade them serve Sītā",
-     "type": "scripture",
-     "source": "manas sundar.11.cau1",
-     "check": null
-    },
-    {
-     "fact": "The dream foretold the fall of Laṅkā",
-     "type": "scripture",
-     "source": "manas sundar.11.cau2-sundar.11.cau4",
-     "check": null
-    },
-    {
-     "fact": "Sītā calls her Mother",
-     "type": "scripture",
-     "source": "manas sundar.12.cau1",
-     "check": null
-    }
-   ]
-  }
- },
+ "new_shared": {},
  "checked": false
 }

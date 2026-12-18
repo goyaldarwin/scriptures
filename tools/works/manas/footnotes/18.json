@@ -2,7 +2,7 @@
  "notes": {
   "uttar.92.cau4": [
    {
-    "key": "shesha_earth"
+    "key": "earth-bearers"
    }
   ],
   "uttar.93.cau2": [
@@ -372,7 +372,7 @@
   ],
   "uttar.108.cau4": [
    {
-    "key": "nilakantha"
+    "key": "shiva-poison"
    }
   ],
   "uttar.108.cau5": [
@@ -968,7 +968,7 @@
   ],
   "uttar.120.do120क": [
    {
-    "key": "samudra-manthan"
+    "key": "ocean-churning"
    }
   ],
   "uttar.121.cau6": [
@@ -1252,175 +1252,6 @@
    "check": null
   }
  ],
- "new_shared": {
-  "turiya": {
-   "hi": "जागना, सपना और गहरी नींद — ये तीन अवस्थाएँ सबकी बदलती रहती हैं। जो इन तीनोंको देखता है और खुद नहीं बदलता, उस शुद्ध चेतनाको उपनिषद् तुरीय, यानी चौथा, कहता है।",
-   "en": "Waking, dream and deep sleep are three states that come and go in everyone. The pure awareness that witnesses all three and does not itself change is what the Upaniṣad calls turīya, the fourth.",
-   "facts": [
-    {
-     "fact": "Waking, dream and deep sleep are the first three quarters of the Self",
-     "type": "scripture",
-     "source": "mandukya-upanishad m03-m05",
-     "check": null
-    },
-    {
-     "fact": "The fourth is the one awareness in which the world comes to rest; that is the Self",
-     "type": "scripture",
-     "source": "mandukya-upanishad m07",
-     "check": null
-    }
-   ]
-  },
-  "shiva-ganga": {
-   "hi": "भगीरथकी तपस्यासे गंगाजी धरतीपर आनेको राजी हुईं, पर उनके वेगको धरती सह नहीं सकती थी। इसलिये शिवजीने उन्हें अपने सिरपर धारण कर लिया।",
-   "en": "Won by Bhagīratha's austerities, the Gaṅgā agreed to come down to the earth, but the earth could not have borne her force. So Śiva received her on his own head.",
-   "facts": [
-    {
-     "fact": "Bhagīratha's austerities won the Gaṅgā; she said the earth would not bear her force",
-     "type": "scripture",
-     "source": "bhagavata-purana 9.9.2-9.9.4",
-     "check": null
-    },
-    {
-     "fact": "Śiva, pleased by Bhagīratha, bore her on his head",
-     "type": "scripture",
-     "source": "bhagavata-purana 9.9.7-9.9.9",
-     "check": null
-    }
-   ]
-  },
-  "nilakantha": {
-   "hi": "समुद्रमन्थनसे सबसे पहले हालाहल विष निकला, जिससे सब प्राणी घबरा गये। उन्हें बचानेके लिये शिवजी उसे पी गये। उससे उनका गला नीला पड़ गया, इसलिये वे नीलकण्ठ कहलाते हैं।",
-   "en": "When the ocean was churned, the poison Hālāhala came out first, and every creature was in terror. To save them Śiva drank it. It turned his throat blue, and so he is called Nīlakaṇṭha, the blue-throated.",
-   "facts": [
-    {
-     "fact": "Hālāhala came out of the churned ocean and the frightened creatures went to Śiva",
-     "type": "scripture",
-     "source": "bhagavata-purana 8.7.18-8.7.19",
-     "check": null
-    },
-    {
-     "fact": "Śiva drank it out of compassion to protect them",
-     "type": "scripture",
-     "source": "bhagavata-purana 8.7.37-8.7.42",
-     "check": null
-    },
-    {
-     "fact": "It turned his throat blue, and became his ornament",
-     "type": "scripture",
-     "source": "bhagavata-purana 8.7.43",
-     "check": null
-    }
-   ]
-  },
-  "eshana": {
-   "hi": "एषणा यानी गहरी चाह। उपनिषद् तीन एषणाएँ गिनाता है: सन्तानकी, धनकी और लोकोंकी, जिसमें इस लोकका मान-यश भी आ जाता है।",
-   "en": "An eṣaṇā is a deep craving. The Upaniṣad counts three: for sons, for wealth and for worlds, which takes in honour and fame in this one.",
-   "facts": [
-    {
-     "fact": "The three desires are for sons, for wealth and for worlds",
-     "type": "scripture",
-     "source": "brihadaranyaka-upanishad 3.5.1",
-     "check": null
-    },
-    {
-     "fact": "In the Mānas the third is read as the desire for honour or fame",
-     "type": "commentary",
-     "source": "manas uttar.110.cau7, Gita Press Hindi and English",
-     "check": null
-    }
-   ]
-  },
-  "paras": {
-   "hi": "माना जाता है कि पारस वह मणि है जिसके छूनेसे लोहा सोना हो जाता है। जिसके पास पारस हो, उसे धनकी कमी कभी नहीं हो सकती।",
-   "en": "The pārasa, or philosopher's stone, is believed to turn iron to gold by its touch. Whoever owns it can never be short of wealth.",
-   "facts": [
-    {
-     "fact": "Base metal becomes gold at the touch of the pārasa",
-     "type": "scripture",
-     "source": "manas bal.3.cau5",
-     "check": null
-    },
-    {
-     "fact": "sparśamaṇi: a stone supposed to turn everything it touches to gold",
-     "type": "language",
-     "source": "Monier-Williams, sparSa-maRi",
-     "check": null
-    }
-   ]
-  },
-  "raurava": {
-   "hi": "रौरव एक नरकका नाम है। भागवतके अनुसार जिन जीवोंको किसीने यहाँ सताया, वे वहाँ साँपसे भी क्रूर रुरु नामक प्राणी बनकर उसे वैसे ही सताते हैं।",
-   "en": "Raurava is the name of a hell. The Bhāgavata says that the creatures a man has hurt here become rurus there, beings crueller than snakes, and hurt him in the same way.",
-   "facts": [
-    {
-     "fact": "In Raurava the creatures a man tormented become rurus, crueller than snakes, and torment him; hence the name",
-     "type": "scripture",
-     "source": "bhagavata-purana 5.26.10-5.26.11 (Hindi)",
-     "check": null
-    }
-   ]
-  },
-  "three-gunas": {
-   "hi": "प्रकृतिके तीन गुण माने गये हैं: सत्त्व (प्रकाश और शान्ति), रज (दौड़-धूप और चाह) और तम (आलस्य और अज्ञान)। हर मनमें ये तीनों रहते हैं, कभी एक बढ़ता है, कभी दूसरा।",
-   "en": "Nature is said to have three strands, the guṇas: sattva (light and calm), rajas (restless action and desire) and tamas (dullness and ignorance). All three are in every mind, now one stronger, now another.",
-   "facts": [
-    {
-     "fact": "Sattva, rajas and tamas are the guṇas born of prakṛti that bind the soul in the body",
-     "type": "scripture",
-     "source": "bhagavad-gita 14.5-14.8",
-     "check": null
-    },
-    {
-     "fact": "All three are in every being, and each rises above the others in turn",
-     "type": "scripture",
-     "source": "bhagavad-gita 14.10; bhagavata-purana 12.3.26",
-     "check": null
-    }
-   ]
-  },
-  "samudra-manthan": {
-   "hi": "देवताओं और असुरोंने अमृत पानेके लिये क्षीरसागरको मथा था। मन्दर पर्वत मथानी बना और वासुकि नाग रस्सी। अन्तमें अमृत निकला, जो देवताओंको मिला।",
-   "en": "To win the nectar of immortality, the gods and the asuras churned the Ocean of Milk, with Mount Mandara as the churning-stick and the serpent Vāsuki as the rope. At last the nectar came out, and the gods received it.",
-   "facts": [
-    {
-     "fact": "Mandara was the churning-rod and Vāsuki the rope, for the sake of nectar",
-     "type": "scripture",
-     "source": "bhagavata-purana 8.6.21-8.6.23, 8.7.1-8.7.5",
-     "check": null
-    },
-    {
-     "fact": "The gods, not the asuras, obtained the nectar",
-     "type": "scripture",
-     "source": "bhagavata-purana 8.9.21, 8.9.28",
-     "check": null
-    }
-   ]
-  },
-  "shukadeva": {
-   "hi": "शुकदेवजी व्यासजीके पुत्र और जन्मसे ही विरक्त ज्ञानी थे। फिर भी भगवान्‌के गुणोंने उनका मन खींच लिया, और उन्होंने भागवतकी कथा कही।",
-   "en": "Śuka, the son of Vyāsa, was a knower of Brahman with no tie to the world. Yet the Lord's virtues drew his heart, and it was he who told the Bhāgavata.",
-   "facts": [
-    {
-     "fact": "Śuka learnt the Bhāgavata from his father Vyāsa, and tells it",
-     "type": "scripture",
-     "source": "bhagavata-purana 2.1.8",
-     "check": null
-    },
-    {
-     "fact": "His mind was drawn by the virtues of Hari",
-     "type": "scripture",
-     "source": "bhagavata-purana 1.7.11",
-     "check": null
-    },
-    {
-     "fact": "He went forth as a renunciant, free of ties, while Vyāsa called after him",
-     "type": "scripture",
-     "source": "bhagavata-purana 1.2.2",
-     "check": null
-    }
-   ]
-  }
- },
+ "new_shared": {},
  "checked": false
 }

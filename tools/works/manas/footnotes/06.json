@@ -228,7 +228,7 @@
   ],
   "bal.326.cau3": [
    {
-    "key": "lokapala"
+    "key": "dikpala"
    }
   ],
   "bal.326.cha4": [
@@ -353,7 +353,7 @@
   ],
   "bal.335.cau4": [
    {
-    "key": "serpent_gem"
+    "key": "serpent-gem"
    }
   ],
   "bal.338.cau3": [
@@ -630,7 +630,7 @@
   ],
   "bal.358.cau2": [
    {
-    "key": "serpent_gem"
+    "key": "serpent-gem"
    }
   ],
   "bal.359.cau3": [
@@ -712,7 +712,7 @@
   ],
   "ayodhya.2.cau2": [
    {
-    "key": "lokapala"
+    "key": "dikpala"
    }
   ],
   "ayodhya.3.do3": [
@@ -1058,79 +1058,6 @@
    "check": null
   }
  ],
- "new_shared": {
-  "lokapala": {
-   "hi": "लोकपाल दिशाओंकी रक्षा करनेवाले देवता हैं। इनमें मुख्य हैं इन्द्र, यम, वरुण और कुबेर।",
-   "en": "The guardians of the worlds (lokapālas) are the gods who protect the quarters. Chief among them are Indra, Yama, Varuṇa and Kubera.",
-   "facts": [
-    {
-     "fact": "Yama, Varuṇa and Kubera, headed by Indra, are guardians of the spheres",
-     "type": "scripture",
-     "source": "valmiki-ramayana ayodhya.91.13",
-     "check": null
-    },
-    {
-     "fact": "lokapāla: guardian of a quarter of the world",
-     "type": "language",
-     "source": "Monier-Williams, lokapāla (sanskrit_dict.py look लोकपाल)",
-     "check": null
-    }
-   ]
-  },
-  "fourteen-worlds": {
-   "hi": "पुराणोंके अनुसार चौदह भुवन हैं: पृथ्वी और उसके ऊपरके लोक मिलाकर सात, और पृथ्वीके नीचे अतलसे पातालतक सात।",
-   "en": "In the Purāṇas there are fourteen worlds: seven counting the earth and the heavens above it, and seven below the earth, from Atala down to Pātāla.",
-   "facts": [
-    {
-     "fact": "There are seven worlds above, beginning with Bhūr, and seven below, from Atala to Pātāla",
-     "type": "scripture",
-     "source": "bhagavata-purana 2.5.36-2.5.41, 5.24.7",
-     "check": null
-    }
-   ]
-  },
-  "four-fruits": {
-   "hi": "चार पदार्थ या चार फल हैं: धर्म, अर्थ (धन), काम (सुखकी इच्छा) और मोक्ष। इन्हें मनुष्यके जीवनके चार लक्ष्य माना जाता है।",
-   "en": "The four fruits are dharma, wealth (artha), desire (kāma) and liberation (mokṣa). They are held to be the four aims of human life.",
-   "facts": [
-    {
-     "fact": "The four fruits are artha, dharma, kāma and mokṣa",
-     "type": "commentary",
-     "source": "manas/meanings/hi/gitapress.json bal.325.do325",
-     "check": null
-    }
-   ]
-  },
-  "chauk": {
-   "hi": "चौक पूरना यानी शुभ अवसरपर आँगन या द्वारकी जमीनपर आटे, चावल या रंगसे मंगल-आकृतियाँ बनाना। यहाँ उत्सवकी तैयारीमें यही हो रहा है।",
-   "en": "To fill a cauk is to draw auspicious designs on the ground of a courtyard or doorway with flour, rice or colours on a happy occasion. Here it is part of preparing for the festival.",
-   "facts": [
-    {
-     "fact": "In Uttar Pradesh chowk-poorana is floor art made with flour and rice for religious and social occasions",
-     "type": "tradition",
-     "source": "https://en.wikipedia.org/wiki/Chowk_poorana",
-     "check": null
-    }
-   ]
-  },
-  "kaikeyi-boons": {
-   "hi": "देवताओं और असुरोंके एक युद्धमें राजा दशरथ घायल होकर बेहोश हो गये थे। कैकेयीने उन्हें रणसे बाहर ले जाकर बचाया। राजाने खुश होकर दो वर दिये, और कैकेयीने कहा कि जब चाहूँगी तब माँग लूँगी।",
-   "en": "In a war between the gods and the asuras King Daśaratha was wounded and fell unconscious, and Kaikeyī saved him by carrying him from the field. Pleased, he gave her two boons, and she said she would claim them when she wished.",
-   "facts": [
-    {
-     "fact": "Kaikeyī removed the unconscious, wounded Daśaratha from the battle and saved him",
-     "type": "scripture",
-     "source": "valmiki-ramayana ayodhya.9.12-9.16",
-     "check": null
-    },
-    {
-     "fact": "He offered her two boons, and she said she would claim them when she wished",
-     "type": "scripture",
-     "source": "valmiki-ramayana ayodhya.9.18",
-     "check": null
-    }
-   ]
-  }
- },
+ "new_shared": {},
  "checked": false
 }

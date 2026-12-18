@@ -2,7 +2,7 @@
  "notes": {
   "bal.51.cha1": [
    {
-    "key": "neti"
+    "key": "neti-neti"
    }
   ],
   "bal.52.cau3": [
@@ -399,7 +399,7 @@
   ],
   "bal.73.cau2": [
    {
-    "key": "shesha_earth"
+    "key": "earth-bearers"
    }
   ],
   "bal.75.cau2": [
@@ -604,7 +604,7 @@
   ],
   "bal.92.cau2": [
    {
-    "key": "shiva_ganga_poison"
+    "key": "shiva-ganga-poison"
    }
   ],
   "bal.92.do92": [
@@ -710,7 +710,7 @@
   ],
   "bal.106.do106": [
    {
-    "key": "shiva_ganga_poison"
+    "key": "shiva-ganga-poison"
    }
   ],
   "bal.107.cau2": [
@@ -863,169 +863,6 @@
  },
  "dropped": {},
  "meaning_fixes": [],
- "new_shared": {
-  "daksha": {
-   "hi": "दक्ष ब्रह्माजीके पुत्र और सतीजीके पिता हैं। वे प्रजापति हैं, यानी उनमेंसे एक जिनसे सृष्टि आगे बढ़ी। वे शिवजीसे वैर रखते थे, और आगे उसी वैरके कारण सतीजी अपना शरीर छोड़ती हैं (बालकाण्ड, दोहा ६०–६५)।",
-   "en": "Dakṣa is a son of Brahmā and the father of Satī. He is a Prajāpati, one of those from whom the creation spread. He bore Śiva ill will, and because of it Satī later gives up her body (Bālakāṇḍa, dohās 60 to 65).",
-   "facts": [
-    {
-     "fact": "Dakṣa is a son of Brahmā",
-     "type": "scripture",
-     "source": "bhagavata-purana 3.12.23-3.12.24; 4.1.47",
-     "check": null
-    },
-    {
-     "fact": "Dakṣa gave one of his daughters, Satī, to Śiva",
-     "type": "scripture",
-     "source": "bhagavata-purana 4.1.47-4.1.48",
-     "check": null
-    },
-    {
-     "fact": "A Prajāpati is a lord of creatures, a progenitor",
-     "type": "language",
-     "source": "Monier-Williams, prajāpati",
-     "check": null
-    },
-    {
-     "fact": "His enmity to Śiva led to Satī's death",
-     "type": "scripture",
-     "source": "manas bal.62.cau1-bal.64.cau4",
-     "check": null
-    }
-   ]
-  },
-  "saptarshi": {
-   "hi": "सप्तर्षि सात महान् ऋषि हैं, जो आकाशमें उत्तर दिशाके सात तारोंके रूपमें माने जाते हैं। हर मन्वन्तरमें इनके नाम बदलते हैं; आजके मन्वन्तरमें ये वसिष्ठ, विश्वामित्र, अत्रि, गौतम, कश्यप, जमदग्नि और भरद्वाज हैं।",
-   "en": "The Saptarṣis are seven great sages, identified with the seven stars of the Great Bear in the northern sky. Their names change with each age of a Manu; in the present one they are Vasiṣṭha, Viśvāmitra, Atri, Gautama, Kaśyapa, Jamadagni and Bharadvāja.",
-   "facts": [
-    {
-     "fact": "The seven sages of the present manvantara",
-     "type": "scripture",
-     "source": "bhagavata-purana 8.13.5; shiva-purana 5.34.38",
-     "check": null
-    },
-    {
-     "fact": "Each manvantara has its own seven sages",
-     "type": "scripture",
-     "source": "shiva-purana 5.34.30, 5.34.63, 5.34.68",
-     "check": null
-    },
-    {
-     "fact": "They are identified with the seven stars of the Great Bear (Big Dipper)",
-     "type": "tradition",
-     "source": "https://en.wikipedia.org/wiki/Saptarshi",
-     "check": null
-    }
-   ]
-  },
-  "himalaya": {
-   "hi": "यहाँ हिमालय केवल पहाड़ नहीं, पर्वतोंके राजा भी हैं; उनकी पत्नी मैना हैं। पुराणोंमें पहाड़ोंका एक रूप अचल होता है और एक दिव्य रूप, जिससे वे चलते-फिरते और बोलते हैं।",
-   "en": "Here Himālaya is not only a mountain but the king of the mountains, and Mainā is his wife. In the Purāṇas mountains have one form that stands still, and a divine form in which they walk and speak.",
-   "facts": [
-    {
-     "fact": "Himālaya has an unmoving form and can take a divine one",
-     "type": "scripture",
-     "source": "shiva-purana 2.3.31.3-2.3.31.4",
-     "check": null
-    },
-    {
-     "fact": "The mountains came to Pārvatī's wedding in divine forms, with wives and sons",
-     "type": "scripture",
-     "source": "shiva-purana 2.3.37.21-2.3.37.35",
-     "check": null
-    },
-    {
-     "fact": "Mainā (Menā) is Himālaya's wife",
-     "type": "scripture",
-     "source": "shiva-purana 2.3.1.5; manas bal.68.cau2",
-     "check": null
-    }
-   ]
-  },
-  "kamadeva": {
-   "hi": "कामदेव प्रेम और इच्छाके देवता हैं; रति उनकी पत्नी हैं। उनका धनुष फूलोंका है और उनके पाँच बाण भी फूलोंके हैं। उनकी ध्वजापर मछली बनी है, इसलिये उन्हें मीनकेतु या झषकेतु कहते हैं।",
-   "en": "Kāma is the god of love and desire, and Rati is his wife. His bow is of flowers, and so are his five arrows. His banner bears a fish, and so he is called Mīnaketu or Jhaṣaketu, the fish-bannered.",
-   "facts": [
-    {
-     "fact": "Kāma has a flower bow, five arrows of flowers and a banner marked with a fish",
-     "type": "scripture",
-     "source": "shiva-purana 2.2.2.24-2.2.2.29",
-     "check": null
-    },
-    {
-     "fact": "Rati is Kāma's wife",
-     "type": "scripture",
-     "source": "bhagavata-purana 10.55.7; manas bal.87.cha1",
-     "check": null
-    }
-   ]
-  },
-  "dikpala": {
-   "hi": "दिक्पाल आठ दिशाओंके रक्षक देवता हैं: पूर्वके इन्द्र, दक्षिणके यम, पश्चिमके वरुण, उत्तरके कुबेर, और बीचके कोनोंके अग्नि, निर्ऋति, वायु और ईशान।",
-   "en": "The Dikpālas are the gods who guard the eight quarters: Indra the east, Yama the south, Varuṇa the west and Kubera the north, with Agni, Nirṛti, Vāyu and Īśāna at the corners between.",
-   "facts": [
-    {
-     "fact": "The eight gods and their quarters",
-     "type": "scripture",
-     "source": "shiva-purana 7.2.25.6-7.2.25.7",
-     "check": null
-    }
-   ]
-  },
-  "shiva_ganga_poison": {
-   "hi": "गंगाजी जब आकाशसे धरतीपर उतरीं, तब उनका वेग शिवजीने अपनी जटामें रोका; इसलिये वे उनके सिरपर हैं। समुद्र-मन्थनसे निकला विष शिवजीने सबको बचानेके लिये पी लिया; उसीसे उनका कण्ठ नीला है।",
-   "en": "When the Gaṅgā came down from the sky to the earth, Śiva caught her force in his matted hair; that is why she is on his head. The poison that rose when the ocean was churned he drank to save all beings, and it turned his throat blue.",
-   "facts": [
-    {
-     "fact": "Gaṅgā fell on Śiva's head and was held in his matted hair",
-     "type": "scripture",
-     "source": "valmiki-ramayana bala.43.6-bala.43.9",
-     "check": null
-    },
-    {
-     "fact": "Śiva drank the poison of the churned ocean out of compassion, and his throat turned blue",
-     "type": "scripture",
-     "source": "bhagavata-purana 8.7.36-8.7.43",
-     "check": null
-    }
-   ]
-  },
-  "parichhan": {
-   "hi": "परछन विवाहका एक रिवाज है। बारात द्वारपर आती है, तो कन्या-पक्षकी स्त्रियाँ दूल्हेका स्वागत करती हैं और उसकी आरती उतारती हैं, ताकि कोई बुरी छाया उसे न लगे।",
-   "en": "Parachan is a wedding custom. When the procession reaches the door, the women of the bride's family welcome the bridegroom and wave a lamp before him, so that no evil may touch him.",
-   "facts": [
-    {
-     "fact": "The women of the bride's side perform the bridegroom's āratī at the door when the procession arrives; the lamp is moved to drive away evil spirits",
-     "type": "tradition",
-     "source": "https://rekhtadictionary.com/meaning-of-parachhnaa?lang=hi",
-     "check": null
-    },
-    {
-     "fact": "Menā came to the door with the other women and a lamp for Śiva's āratī",
-     "type": "scripture",
-     "source": "shiva-purana 2.3.46.3, 2.3.46.16",
-     "check": null
-    }
-   ]
-  },
-  "ardhanarishvara": {
-   "hi": "शिवजीका एक रूप अर्धनारीश्वर है, जिसमें आधा शरीर शिवजीका और आधा पार्वतीजीका है। यह रूप बताता है कि शिव और उनकी शक्ति कभी अलग नहीं होते।",
-   "en": "One form of Śiva is Ardhanārīśvara, in which half the body is Śiva's and half is Pārvatī's. It shows that Śiva and his Śakti, his power, are never apart.",
-   "facts": [
-    {
-     "fact": "Śiva took a form half woman and half man, entering his own Śakti",
-     "type": "scripture",
-     "source": "shiva-purana 3.3.2-3.3.8, 3.3.30",
-     "check": null
-    },
-    {
-     "fact": "Nārada foretells that with Himālaya's daughter Śiva will be Ardhanārīśvara",
-     "type": "scripture",
-     "source": "shiva-purana 2.3.8.29",
-     "check": null
-    }
-   ]
-  }
- },
+ "new_shared": {},
  "checked": false
 }

@@ -110,7 +110,7 @@
   ],
   "bal.119.cau1": [
    {
-    "key": "kashi-ramnam"
+    "key": "kashi-name"
    }
   ],
   "bal.119.cau2": [
@@ -379,7 +379,7 @@
   ],
   "bal.136.cau4": [
    {
-    "key": "samudra-manthan"
+    "key": "ocean-churning"
    }
   ],
   "bal.136.do136": [
@@ -795,7 +795,7 @@
   ],
   "bal.154.cau2": [
    {
-    "key": "chaturangini"
+    "key": "fourfold-army"
    }
   ],
   "bal.154.cau4": [
@@ -823,7 +823,7 @@
     ]
    },
    {
-    "key": "rahu-ketu"
+    "key": "rahu"
    }
   ],
   "bal.159.cau4": [
@@ -853,7 +853,7 @@
   ],
   "bal.164.cau4": [
    {
-    "key": "char-padarath"
+    "key": "four-fruits"
    }
   ],
   "bal.166.cau1": [
@@ -1029,7 +1029,7 @@
   ],
   "bal.179.do179": [
    {
-    "key": "kailasa-lift"
+    "key": "ravana-kailasa"
    }
   ],
   "bal.181.cau4": [
@@ -1039,7 +1039,7 @@
   ],
   "bal.182.cau4": [
    {
-    "key": "dikpal"
+    "key": "dikpala"
    }
   ],
   "bal.183.cau1": [
@@ -1050,253 +1050,6 @@
  },
  "dropped": {},
  "meaning_fixes": [],
- "new_shared": {
-  "kashi-ramnam": {
-   "hi": "मान्यता है कि काशीमें मरनेवालेको शिवजी खुद रामनाम सुनाते हैं, और उसीसे उसकी मुक्ति होती है। इसीलिये लोग अपने अन्तिम दिन काशीमें बिताना चाहते हैं।",
-   "en": "It is held that Śiva himself gives the name of Rāma to anyone who dies in Kāśī, and that this sets the person free. That is why people wish to spend their last days there.",
-   "facts": [
-    {
-     "fact": "Śiva teaches the name of Rāma in Kāśī, and it brings liberation there",
-     "type": "scripture",
-     "source": "manas bal.19.cau2; bal.46.cau3",
-     "check": null
-    },
-    {
-     "fact": "People wish to spend their last days in Kāśī because of this belief",
-     "type": "tradition",
-     "source": "custom that follows from the belief in manas bal.46.cau3",
-     "check": null
-    }
-   ]
-  },
-  "kakabhushundi": {
-   "hi": "काकभुशुण्डिजी कौएके शरीरमें रहनेवाले बड़े रामभक्त हैं। वे नील पर्वतपर पक्षियोंको रामकथा सुनाते हैं; वहीं गरुड़जीने उनसे यह कथा सुनी। उनकी कहानी उत्तरकाण्डमें है (दोहा ६२ से आगे)।",
-   "en": "Kākabhuśuṇḍi is a great devotee of Śrī Rāma who lives in the body of a crow. On a blue mountain he tells the story of Rāma to the birds, and there Garuḍa heard it from him. His own story is in the Uttarakāṇḍa (from dohā 62).",
-   "facts": [
-    {
-     "fact": "Kākabhuśuṇḍi lives on a blue mountain in the north and tells Rāma's story to the birds",
-     "type": "scripture",
-     "source": "manas uttar.62.cau1-uttar.62.cau2",
-     "check": null
-    },
-    {
-     "fact": "Garuḍa went to him and asked to hear the story",
-     "type": "scripture",
-     "source": "manas uttar.63.cau1-uttar.64.cau2",
-     "check": null
-    },
-    {
-     "fact": "He has the body of a crow",
-     "type": "scripture",
-     "source": "manas uttar.112.cau8; uttar.114.cau8",
-     "check": null
-    }
-   ]
-  },
-  "jaya-vijaya": {
-   "hi": "जय और विजय वैकुण्ठके द्वारपाल थे। उन्होंने सनक आदि चार मुनियोंको बालक समझकर भीतर जानेसे रोक दिया। मुनियोंके शापसे उन्हें वैकुण्ठ छोड़कर तीन बार असुर-योनिमें जन्म लेना पड़ा।",
-   "en": "Jaya and Vijaya kept the gate of Vaikuṇṭha. Taking Sanaka and his three brother sages for children, they stopped them from going in. By the sages' curse they had to leave Vaikuṇṭha and be born three times among demonic beings.",
-   "facts": [
-    {
-     "fact": "Jaya and Vijaya, Viṣṇu's door-keepers, stopped Sanaka and his brothers, taking them for children",
-     "type": "scripture",
-     "source": "bhagavata-purana 7.1.35-7.1.36; 3.15.30-3.16.2",
-     "check": null
-    },
-    {
-     "fact": "The sages cursed them to demonic birth, to return after three births",
-     "type": "scripture",
-     "source": "bhagavata-purana 7.1.37-7.1.38",
-     "check": null
-    }
-   ]
-  },
-  "yojana": {
-   "hi": "योजन दूरीकी पुरानी माप है। एक योजन चार कोसका, यानी लगभग नौ मीलका माना जाता है; कुछ हिसाबोंमें यह इससे कम है।",
-   "en": "A yojana is an old measure of distance. It is usually taken as four kos, about nine miles; some reckonings make it shorter.",
-   "facts": [
-    {
-     "fact": "A yojana is four krośas or about nine miles; other reckonings make it 4 or 5, or 2½, miles",
-     "type": "language",
-     "source": "Monier-Williams 1899, yojana",
-     "check": null
-    }
-   ]
-  },
-  "pahar": {
-   "hi": "पहर लगभग तीन घंटेका समय है। दिन-रातमें आठ पहर होते हैं: चार दिनके, जो सूर्योदयसे गिने जाते हैं, और चार रातके।",
-   "en": "A watch (pahar) is about three hours. There are eight in a day and night: four of the day, counted from sunrise, and four of the night.",
-   "facts": [
-    {
-     "fact": "A yāma is a watch of three hours, the eighth part of a day",
-     "type": "language",
-     "source": "Monier-Williams 1899, yāma",
-     "check": null
-    },
-    {
-     "fact": "Four praharas of the day are counted from sunrise and four of the night from sunset",
-     "type": "tradition",
-     "source": "https://en.wikipedia.org/wiki/Prahara",
-     "check": null
-    }
-   ]
-  },
-  "dvadashakshara": {
-   "hi": "बारह अक्षरोंका यह मन्त्र है: ॐ नमो भगवते वासुदेवाय। अर्थ है: भगवान् वासुदेवको नमस्कार। भागवतमें नारदजीने बालक ध्रुवको यही मन्त्र दिया था।",
-   "en": "The mantra of twelve syllables is oṃ namo bhagavate vāsudevāya, \"salutation to the Lord Vāsudeva\". In the Bhāgavata, Nārada gave this same mantra to the boy Dhruva.",
-   "facts": [
-    {
-     "fact": "The twelve-syllable mantra is oṃ namo bhagavate vāsudevāya",
-     "type": "scripture",
-     "source": "bhagavata-purana 6.8.7",
-     "check": null
-    },
-    {
-     "fact": "Nārada gave Dhruva this mantra",
-     "type": "scripture",
-     "source": "bhagavata-purana 4.8.54",
-     "check": null
-    }
-   ]
-  },
-  "char-padarath": {
-   "hi": "चार पदार्थ जीवनके चार लक्ष्य हैं: धर्म, अर्थ (धन), काम (सुख) और मोक्ष। ये चारों मिल जायँ, तो मनुष्यको और कुछ पाना नहीं रहता।",
-   "en": "The four fruits are the four aims of life: dharma, wealth (artha), pleasure (kāma) and liberation (mokṣa). Someone who has all four has nothing left to gain.",
-   "facts": [
-    {
-     "fact": "The four aims of human life are dharma, artha, kāma and mokṣa",
-     "type": "scripture",
-     "source": "bhagavata-purana 9.9.28",
-     "check": null
-    }
-   ]
-  },
-  "tarpan": {
-   "hi": "मरे हुए पितरोंको उनके वंशज जल चढ़ाते हैं; इसे तर्पण या जलांजलि कहते हैं। मान्यता है कि इसके बिना पितरोंकी दुर्गति होती है। इसलिये जल देनेवाला कोई न रहे, यह वंश मिट जानेका सबसे कड़ा शाप है।",
-   "en": "Descendants offer water to their dead forefathers, a rite called tarpaṇa. It is held that without it the forefathers fall into a wretched state. So to be left with no one to give water is the harshest way of saying that a line will end.",
-   "facts": [
-    {
-     "fact": "Forefathers deprived of the offerings of food and water fall",
-     "type": "scripture",
-     "source": "mahabharata 6.25.42 (Bhagavad Gītā 1.42)",
-     "check": null
-    },
-    {
-     "fact": "Tarpaṇa of the forefathers is done with water",
-     "type": "scripture",
-     "source": "mahabharata 13.92.2; 13.92.16",
-     "check": null
-    }
-   ]
-  },
-  "dikpal": {
-   "hi": "दिक्पाल आठ दिशाओंके रक्षक देवता हैं: इन्द्र, अग्नि, यम, निर्ऋति, वरुण, वायु, कुबेर और ईशान (शिवका एक रूप)। हर एकका अपना लोक है।",
-   "en": "The guardians of the quarters are the gods who protect the eight directions: Indra, Agni, Yama, Nirṛti, Varuṇa, Vāyu, Kubera and Īśāna (a form of Śiva). Each has a realm of his own.",
-   "facts": [
-    {
-     "fact": "The eight guardians are Indra, Agni, Yama, Nirṛti, Varuṇa, Vāyu, Kubera and Īśāna",
-     "type": "tradition",
-     "source": "https://www.exoticindiaart.com/article/ashtadikpalakas/",
-     "check": null
-    },
-    {
-     "fact": "The guardians have realms of their own",
-     "type": "scripture",
-     "source": "manas bal.182.cau4",
-     "check": null
-    }
-   ]
-  },
-  "kailasa-lift": {
-   "hi": "वाल्मीकि-रामायणमें रावण शिवजीके रहते कैलासको उठाने लगा, तो शिवजीने पैरके अँगूठेसे पर्वत दबा दिया और उसकी भुजाएँ नीचे दब गयीं। वह पीड़ासे चीखा और बहुत समयतक स्तुति करनेपर ही छूटा।",
-   "en": "In Vālmīki's Rāmāyaṇa, when Rāvaṇa began to lift Kailāsa with Śiva upon it, Śiva pressed the mountain down with his toe and pinned his arms beneath it. He cried out in pain and was freed only after praising Śiva for a very long time.",
-   "facts": [
-    {
-     "fact": "Rāvaṇa tried to lift the mountain and Śiva pressed it down with his toe, trapping his arms",
-     "type": "scripture",
-     "source": "valmiki-ramayana uttara.16.25-uttara.16.28",
-     "check": null
-    },
-    {
-     "fact": "He cried out, praised Śiva for a thousand years and was released",
-     "type": "scripture",
-     "source": "valmiki-ramayana uttara.16.29-uttara.16.37",
-     "check": null
-    }
-   ]
-  },
-  "yajna-bhag": {
-   "hi": "यज्ञमें अग्निमें डाली आहुति देवताओंका भोजन मानी जाती है। उससे देवता पुष्ट होते हैं, और बदलेमें मनुष्योंको उनकी जरूरतकी चीजें देते हैं। यज्ञ रुक जाय, तो देवता भूखे और कमजोर हो जाते हैं।",
-   "en": "What is offered into the fire at a sacrifice is held to be the food of the gods. It nourishes them, and in return they give people what they need. If sacrifices stop, the gods grow hungry and weak.",
-   "facts": [
-    {
-     "fact": "Sacrifice nourishes the gods and they in turn give what is desired",
-     "type": "scripture",
-     "source": "bhagavad-gita 3.11-3.12",
-     "check": null
-    },
-    {
-     "fact": "Without sacrifices the gods grow weak with hunger",
-     "type": "scripture",
-     "source": "manas bal.181.cau4-bal.181.do181",
-     "check": null
-    }
-   ]
-  },
-  "chaturangini": {
-   "hi": "चतुरंगिणी यानी चार अंगोंवाली सेना: हाथी, घोड़े, रथ और पैदल सिपाही। पुराने समयमें पूरी सेना इसीको कहते थे।",
-   "en": "A fourfold army has four parts: elephants, horses, chariots and foot-soldiers. In old times this was what a complete army meant.",
-   "facts": [
-    {
-     "fact": "The fourfold army has elephants, horses, chariots and foot-soldiers",
-     "type": "scripture",
-     "source": "mahabharata 6.75.14",
-     "check": null
-    }
-   ]
-  },
-  "six-tastes": {
-   "hi": "छः रस हैं: मीठा, खट्टा, नमकीन, कड़वा, तीखा और कसैला। भोजनके चार प्रकार हैं: चबाकर खानेका (भक्ष्य), बिना चबाये खानेका (भोज्य), चाटनेका (लेह्य) और चूसनेका (चोष्य)। यानी भोजमें कुछ भी छूटा नहीं था।",
-   "en": "The six tastes are sweet, sour, salty, bitter, pungent and astringent. The four kinds of food are what is chewed, what is eaten without chewing, what is licked and what is sucked. In short, nothing was missing from the feast.",
-   "facts": [
-    {
-     "fact": "The six tastes are sweet, salty, bitter, astringent, sour and pungent",
-     "type": "scripture",
-     "source": "mahabharata 12.184.31",
-     "check": null
-    },
-    {
-     "fact": "The four kinds of food are bhakṣya, bhojya, lehya and coṣya",
-     "type": "scripture",
-     "source": "bhagavata-purana 10.23.20",
-     "check": null
-    },
-    {
-     "fact": "bhakṣya needs chewing, bhojya is eaten without chewing, lehya is licked, coṣya is sucked",
-     "type": "language",
-     "source": "Monier-Williams 1899, bhakṣya, bhojya, lehya, coṣya",
-     "check": null
-    }
-   ]
-  },
-  "samudra-manthan": {
-   "hi": "देवताओं और असुरोंने अमृत पानेके लिये मिलकर क्षीरसागरको मथा। पहले उससे भयंकर विष निकला, जिससे सारे प्राणी संकटमें पड़ गये। सबको बचानेके लिये शिवजीने उसे पी लिया और उनका गला नीला हो गया।",
-   "en": "To gain the nectar of immortality, the gods and the asuras together churned the Ocean of Milk. First a terrible poison came out and put all beings in danger. To save them Śiva drank it, and his throat turned blue.",
-   "facts": [
-    {
-     "fact": "The poison from the churning threatened all beings and Śiva drank it out of compassion",
-     "type": "scripture",
-     "source": "bhagavata-purana 8.7.36-8.7.42",
-     "check": null
-    },
-    {
-     "fact": "His throat turned blue",
-     "type": "scripture",
-     "source": "bhagavata-purana 8.7.43",
-     "check": null
-    }
-   ]
-  }
- },
+ "new_shared": {},
  "checked": false
 }
