@@ -21,29 +21,30 @@
   ],
   "902.3": [
    {
-    "pa": "ਹਿੰਦੂ ਪਰੰਪਰਾ ਵਿੱਚ ਚਾਰ ਜੁਗਾਂ ਵਿੱਚੋਂ ਹਰੇਕ ਨਾਲ ਇੱਕ ਵੇਦ ਜੋੜਿਆ ਜਾਂਦਾ ਹੈ। ਅਥਰਬਣ ਵੇਦ, ਜਿਸ ਵਿੱਚ ਜਾਦੂ-ਮੰਤਰ ਬਹੁਤ ਹਨ, ਕਲਜੁਗ ਦਾ ਵੇਦ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ। ਕਲਜੁਗ ਆਖ਼ਰੀ ਅਤੇ ਸਭ ਤੋਂ ਮਾੜਾ ਜੁਗ ਹੈ।",
-    "en": "Hindu tradition matches each of the four ages with one of the four Vedas. The Atharva Veda, with its many spells and charms, is held to be the Veda of Kalyug, the last and worst of the ages.",
+    "pa": "ਪੁਰਾਣੀ ਪਰੰਪਰਾ ਵਿੱਚ ਚਾਰ ਜੁਗਾਂ ਵਿੱਚੋਂ ਹਰੇਕ ਨਾਲ ਇੱਕ ਵੇਦ ਜੋੜਿਆ ਜਾਂਦਾ ਹੈ। ਅਥਰਬਣ ਵੇਦ, ਜਿਸ ਵਿੱਚ ਜਾਦੂ-ਮੰਤਰ ਬਹੁਤ ਹਨ, ਕਲਜੁਗ ਦਾ ਵੇਦ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ। ਕਲਜੁਗ ਆਖ਼ਰੀ ਅਤੇ ਸਭ ਤੋਂ ਮਾੜਾ ਜੁਗ ਹੈ।",
+    "en": "An old tradition matches each of the four ages with one of the four Vedas. The Atharva Veda, with its many spells and charms, is held to be the Veda of Kalyug, the last and worst of the ages.",
     "from": [
      0
     ],
     "facts": [
      {
-      "fact": "each age is matched with a Veda: Sam with one age, Rig with Treta, Yajur with Duapar, Atharva with Kalyug",
+      "fact": "each age is matched with a Veda: Sam with Satjug, Rig with Treta, Yajur with Duapar, Atharva with Kalyug",
       "type": "scripture",
-      "source": "guru-granth-sahib 470.2 (ਕਲਿ ਮਹਿ ਬੇਦੁ ਅਥਰਬਣੁ ਹੂਆ); Darpan, Ang 470",
-      "check": null
+      "source": "guru-granth-sahib 470.2 (ਕਲਿ ਮਹਿ ਬੇਦੁ ਅਥਰਬਣੁ ਹੂਆ); Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 59376-59405",
+      "check": "corrected",
+      "was": "\"Hindu tradition\": the sources opened are the Guru's salok and a Sikh commentary; the Darpan, Ang 470, holds that the salok itself does not tie a Veda to an age"
      },
      {
       "fact": "the Atharva Veda consists chiefly of formulas and spells",
       "type": "language",
-      "source": "monier-williams, atharvan; Darpan, Ang 903",
-      "check": null
+      "source": "monier-williams, atharvan; Darpan, Ang 903 (ਬਾਣੀ ਬ੍ਰਹਮਾ ਬੇਦੁ ਅਥਰਬਣੁ)",
+      "check": "confirmed"
      },
      {
       "fact": "Kalyug is the last and worst of the four ages",
       "type": "scripture",
-      "source": "bhagavata-purana 12.2.29-12.2.39, 12.3.24-12.3.30",
-      "check": null
+      "source": "bhagavata-purana 12.2.39, 12.3.18-12.3.30",
+      "check": "confirmed"
      }
     ]
    },
@@ -70,30 +71,10 @@
     "key": "unstruck-sound"
    }
   ],
-  "904.1": [
-   {
-    "pa": "ਸਾਹਾ: ਉਹ ਸ਼ੁਭ ਦਿਨ ਜੋ ਪੰਡਿਤ ਜੋਤਸ਼ ਦੇ ਹਿਸਾਬ ਨਾਲ ਕੱਢਦਾ ਹੈ, ਖ਼ਾਸ ਕਰ ਕੇ ਵਿਆਹ ਲਈ।",
-    "en": "Saha: the lucky day that a pandit works out by astrology, above all for a wedding.",
-    "facts": [
-     {
-      "fact": "saha is an auspicious day, a good muhurat, reckoned by the pandit",
-      "type": "commentary",
-      "source": "Darpan, Ang 904 (ਸਾਹਾ)",
-      "check": null
-     },
-     {
-      "fact": "it is the day worked out and fixed for a wedding",
-      "type": "commentary",
-      "source": "Darpan, Ang 12 and 152 (ਸਾਹਾ)",
-      "check": null
-     }
-    ]
-   }
-  ],
   "905.1": [
    {
-    "pa": "ਨਿਉਲੀ: ਹਠ ਜੋਗ ਦੀ ਇੱਕ ਕਸਰਤ, ਜਿਸ ਵਿੱਚ ਢਿੱਡ ਨੂੰ ਘੁਮਾ ਕੇ ਆਂਦਰਾਂ ਸਾਫ਼ ਕੀਤੀਆਂ ਜਾਂਦੀਆਂ ਹਨ। ਇੱਥੇ ਛੇ ਕਰਮ, ਦਰਪਣ ਅਨੁਸਾਰ, ਹਠ ਜੋਗ ਦੀਆਂ ਛੇ ਕਿਰਿਆਵਾਂ ਹਨ: ਧੋਤੀ, ਨੇਤੀ, ਨਿਉਲੀ, ਬਸਤੀ, ਤ੍ਰਾਟਕ ਅਤੇ ਕਪਾਲਭਾਤੀ। ਇਹ ਢਿੱਡ, ਨੱਕ, ਆਂਦਰਾਂ ਆਦਿ ਸਾਫ਼ ਕਰਨ ਲਈ ਹਨ।",
-    "en": "Niuli: an exercise of hatha yoga in which the belly is rolled round to clean the bowels. The six rites here are, by the Darpan, six practices of hatha yoga: dhoti, neti, niuli, basti, tratak and kapalbhati. They are meant to clean the stomach, the nose, the bowels and so on.",
+    "pa": "ਨਿਉਲੀ: ਹਠ ਜੋਗ ਦੀ ਇੱਕ ਕਸਰਤ, ਜਿਸ ਵਿੱਚ ਢਿੱਡ ਨੂੰ ਘੁਮਾ ਕੇ ਆਂਦਰਾਂ ਸਾਫ਼ ਕੀਤੀਆਂ ਜਾਂਦੀਆਂ ਹਨ। ਛੇ ਕਰਮ: ਦਰਪਣ ਅਨੁਸਾਰ ਹਠ ਜੋਗ ਦੇ ਛੇ ਕੰਮ, ਜਿਵੇਂ ਕੱਪੜੇ ਦੀ ਲੀਰ ਨਿਗਲ ਕੇ ਪੇਟ ਅਤੇ ਡੋਰੀ ਲੰਘਾ ਕੇ ਨੱਕ ਸਾਫ਼ ਕਰਨਾ; ਫ਼ਰੀਦਕੋਟੀ ਟੀਕੇ ਅਨੁਸਾਰ ਪੂਜਾ-ਪਾਠ ਦੇ ਕੰਮ, ਜਿਵੇਂ ਜਪ, ਹਵਨ ਅਤੇ ਇਸ਼ਨਾਨ।",
+    "en": "Niuli: an exercise of hatha yoga in which the belly is rolled round to clean the bowels. The six rites: by the Darpan, six practices of hatha yoga, such as cleaning the stomach with a swallowed strip of cloth and the nose with a cord; by the Faridkot Teeka, acts of worship, such as chanting, the fire offering and bathing.",
     "from": [
      0
     ],
@@ -102,19 +83,21 @@
       "fact": "niuli turns the bowels round to keep the belly clean",
       "type": "commentary",
       "source": "Darpan, Ang 905 (ਨਿਉਲੀ ਕਰਮ)",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "the six rites here are dhoti, neti, niuli, basti, tratak and kapalbhati, of hatha yoga; dhoti cleans the stomach, neti the nose, basti the bowels",
+      "fact": "the six rites here are dhoti, neti, niuli, basti, tratak and kapalbhati, of hatha yoga; in dhoti a strip of cloth is swallowed into the stomach and drawn out, in neti a cotton cord is passed through the nose",
       "type": "commentary",
       "source": "Darpan, Ang 905 (ਖਟੁ ਕਰਮ)",
-      "check": null
+      "check": "corrected",
+      "was": "all six were said to be meant for cleaning; the Darpan describes tratak as fixing the gaze and kapalbhati as fast breathing"
      },
      {
-      "fact": "the Faridkot Teeka reads them instead as acts of worship (japa, fire offering, bathing and others), so the Darpan is named",
+      "fact": "the Faridkot Teeka reads the rites as acts of worship: japa, fire offering, sandhya, bathing, worship of the gods, honouring guests",
       "type": "commentary",
       "source": "Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 108391-108398",
-      "check": null
+      "check": "corrected",
+      "was": "the second reading stood only in the facts, not in the footnote"
      }
     ]
    }
@@ -143,14 +126,15 @@
      {
       "fact": "the sun is the breath-channel of the right nostril, the moon that of the left",
       "type": "commentary",
-      "source": "Darpan, Ang 969 (ਰਵਿ, ਸਸਿ)",
-      "check": null
+      "source": "Darpan, Ang 969 (ਰਵਿ, ਸਸਿ); Darpan, Ang 907 (ਸਸਿ: ਖੱਬੀ ਸੁਰ)",
+      "check": "confirmed",
+      "note": "the Darpan calls the right channel Ida on Ang 907 and Pingla on Ang 969, so the footnote leaves both names out; the sun is the right and the moon the left in both"
      },
      {
       "fact": "here the sun-breath and the moon-breath are the gourds of the kingri",
       "type": "commentary",
       "source": "Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 108688-108693; Darpan, Ang 907-908 (ਰਵਿ, ਸਸਿ, ਲਉਕਾ)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -202,27 +186,6 @@
     ]
    },
    {
-    "pa": "ਗੋਪੀ ਚੰਦਨ: ਦੁਆਰਕਾ ਨੇੜੇ ਦੇ ਇੱਕ ਤਲਾਬ ਦੀ ਪੀਲੀ ਮਿੱਟੀ। ਵਿਸ਼ਨੂੰ ਅਤੇ ਕ੍ਰਿਸ਼ਨ ਜੀ ਦੇ ਭਗਤ (ਵੈਸ਼ਨਵ) ਇਸ ਦਾ ਤਿਲਕ ਲਾਉਂਦੇ ਹਨ।",
-    "en": "Gopi chandan: yellow clay from a pool near Dwarka. Vaishnavs, the devotees of Vishnu and Krishna, mark their foreheads with it.",
-    "from": [
-     1
-    ],
-    "facts": [
-     {
-      "fact": "gopi chandan is the yellow clay of a pool at Dwarka",
-      "type": "commentary",
-      "source": "Darpan, Ang 913 (ਗੋਪੀ ਚੰਦਨ)",
-      "check": null
-     },
-     {
-      "fact": "the pool is Gopi Talav near Dwarka, and Vaishnavs mark the forehead with its clay",
-      "type": "tradition",
-      "source": "https://www.tirthayatra.org/gopi-talab-dwarka/ ; https://www.hindu-blog.com/2016/12/gopi-talav-in-dwarka.html?hl=en",
-      "check": null
-     }
-    ]
-   },
-   {
     "key": "six-duties"
    }
   ],
@@ -258,30 +221,6 @@
   ],
   "917.1": [
    {
-    "pa": "ਅਨੰਦੁ: ਗੁਰੂ ਅਮਰਦਾਸ ਜੀ ਦੀ ਚਾਲੀ ਪਉੜੀਆਂ ਦੀ ਬਾਣੀ, ਜਿਸ ਨੂੰ ਅਨੰਦ ਸਾਹਿਬ ਕਹਿੰਦੇ ਹਨ। ਇਸ ਦੀਆਂ ਪਹਿਲੀਆਂ ਪੰਜ ਪਉੜੀਆਂ ਅਤੇ ਆਖ਼ਰੀ ਪਉੜੀ ਦੀਵਾਨ, ਵਿਆਹ ਅਤੇ ਹੋਰ ਸਿੱਖ ਸਮਾਗਮਾਂ ਦੇ ਅਖ਼ੀਰ ਵਿੱਚ ਪੜ੍ਹੀਆਂ ਜਾਂ ਗਾਈਆਂ ਜਾਂਦੀਆਂ ਹਨ।",
-    "en": "Anand: Guru Amar Das Ji's bani of forty stanzas, known as Anand Sahib. Its first five stanzas and the last are read or sung at the end of Sikh services, weddings and other ceremonies.",
-    "facts": [
-     {
-      "fact": "the Anand is by the Third Guru and has forty stanzas, Ang 917-922",
-      "type": "scripture",
-      "source": "guru-granth-sahib 917.1-922.6",
-      "check": null
-     },
-     {
-      "fact": "in shortened form it is recited at the end of all congregational services and at weddings and other ceremonies",
-      "type": "history",
-      "source": "https://eos.learnpunjabi.org/ANANDU.html ; https://www.sikhiwiki.org/index.php/Anand_Bani",
-      "check": null
-     },
-     {
-      "fact": "the short form is the first five stanzas and the fortieth",
-      "type": "history",
-      "source": "https://www.sikhiwiki.org/index.php/Anand_Bani ; https://sikhnet.com/node/72593 ; https://en.wikipedia.org/wiki/Anand_Sahib",
-      "check": null
-     }
-    ]
-   },
-   {
     "key": "raag-family",
     "from": [
      0
@@ -301,29 +240,6 @@
     "key": "thagauri",
     "from": [
      0
-    ]
-   }
-  ],
-  "919.7": [
-   {
-    "pa": "ਸਨਮੁਖ: ਜੋ ਗੁਰੂ ਨਾਲ ਅੱਖ ਮਿਲਾ ਸਕੇ, ਕਿਉਂਕਿ ਉਸ ਦੇ ਮਨ ਵਿੱਚ ਕੋਈ ਲੁਕਵੀਂ ਖੋਟ ਨਹੀਂ। ਇਸ ਦਾ ਉਲਟ ਬੇਮੁਖ ਹੈ (ਅਗਲੀ ਪਉੜੀ): ਜਿਸ ਨੇ ਗੁਰੂ ਤੋਂ ਮੂੰਹ ਮੋੜ ਲਿਆ ਹੈ।",
-    "en": "Sanmukh: one who can look the Guru in the face, with no falsehood hidden in the mind. The opposite is vemukh (the next pauri): one who has turned his face away from the Guru.",
-    "from": [
-     0
-    ],
-    "facts": [
-     {
-      "fact": "sanmukh: able to hold up one's face before the Guru, not having to lower the eyes for a hidden fault",
-      "type": "commentary",
-      "source": "Darpan, Ang 919-920 (ਸਨਮੁਖੁ)",
-      "check": null
-     },
-     {
-      "fact": "vemukh: one who has turned his face the other way",
-      "type": "commentary",
-      "source": "Darpan, Ang 920 (ਵੇਮੁਖੁ)",
-      "check": null
-     }
     ]
    }
   ],
@@ -386,9 +302,40 @@
     "from": 0,
     "why": "the meaning says it (\"my trading venture\", \"profit\"), and ਖੇਪ is explained by the tapped word"
    }
+  ],
+  "912.1": [
+   {
+    "from": 1,
+    "why": "the meaning says it is a tilak put on the brow; where the clay comes from is not needed for the line, and the shabad has three other notes"
+   }
+  ],
+  "919.7": [
+   {
+    "from": 0,
+    "why": "the meaning glosses both words (\"sanmukh, facing the Guru\"; 920.1 \"turns away from the Guru (vemukh)\"), and the pauri itself tells who is sanmukh"
+   }
   ]
  },
- "meaning_fixes": [],
+ "meaning_fixes": [
+  {
+   "id": "909.1",
+   "lang": "en",
+   "line": 12,
+   "now": "One who sits on his seat in the city of Shiv attains yoga through the Guru's Shabad.",
+   "new": "One who sits on his seat in the city of Shiv (the Lord) attains yoga through the Guru's Shabad.",
+   "why": "ਸਿਵ here is God, as at 907.2, where the meaning already says so; bare, a reader takes it for the god Shiva's city. Darpan, Ang 909: ਸਿਵ ਨਗਰੀ ਮਹਿ—ਪਰਮਾਤਮਾ ਦੇ ਸ਼ਹਰ ਵਿਚ. Proposed and checked by the checker",
+   "check": "confirmed"
+  },
+  {
+   "id": "909.1",
+   "lang": "pa",
+   "line": 12,
+   "now": "ਜੋ ਸ਼ਿਵ ਦੀ ਨਗਰੀ ਵਿੱਚ ਆਸਣ ਉੱਤੇ ਬੈਠਦਾ ਹੈ, ਉਹ ਗੁਰੂ ਦੇ ਸ਼ਬਦ ਰਾਹੀਂ ਜੋਗ ਪਾ ਲੈਂਦਾ ਹੈ।",
+   "new": "ਜੋ ਸ਼ਿਵ (ਪ੍ਰਭੂ) ਦੀ ਨਗਰੀ ਵਿੱਚ ਆਸਣ ਉੱਤੇ ਬੈਠਦਾ ਹੈ, ਉਹ ਗੁਰੂ ਦੇ ਸ਼ਬਦ ਰਾਹੀਂ ਜੋਗ ਪਾ ਲੈਂਦਾ ਹੈ।",
+   "why": "ਸਿਵ here is God, as at 907.2, where the meaning already says so; bare, a reader takes it for the god Shiva's city. Darpan, Ang 909: ਸਿਵ ਨਗਰੀ ਮਹਿ—ਪਰਮਾਤਮਾ ਦੇ ਸ਼ਹਰ ਵਿਚ. Proposed and checked by the checker",
+   "check": "confirmed"
+  }
+ ],
  "new_shared": {},
- "checked": false
+ "checked": true
 }

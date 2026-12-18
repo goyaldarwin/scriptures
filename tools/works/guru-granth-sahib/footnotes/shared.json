@@ -3768,20 +3768,20 @@
   ]
  },
  "azrail": {
-  "pa": "ਅਜ਼ਰਾਈਲ: ਇਸਲਾਮ ਵਿੱਚ ਮੌਤ ਦਾ ਫ਼ਰਿਸ਼ਤਾ, ਜੋ ਬੰਦੇ ਦੀ ਜਾਨ ਕੱਢ ਕੇ ਲੈ ਜਾਂਦਾ ਹੈ।",
+  "pa": "ਅਜ਼ਰਾਈਲ: ਇਸਲਾਮ ਦੀ ਪਰੰਪਰਾ ਵਿੱਚ ਮੌਤ ਦਾ ਫ਼ਰਿਸ਼ਤਾ, ਜੋ ਬੰਦੇ ਦੀ ਜਾਨ ਕੱਢ ਕੇ ਲੈ ਜਾਂਦਾ ਹੈ।",
   "en": "Azrail (Azrael): in Islamic tradition the angel of death, who takes the soul out of the body.",
   "facts": [
    {
     "fact": "Azrail is the angel of death",
     "type": "commentary",
     "source": "Darpan, Ang 721 and 723 (word notes on ਅਜਰਾਈਲ); https://en.wikipedia.org/wiki/Azrael",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "he takes out the life",
     "type": "commentary",
     "source": "Faridkot Teeka, Ang 315 (faridkot.txt lines 40864-40866); https://en.wikipedia.org/wiki/Azrael",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -3804,26 +3804,27 @@
   ]
  },
  "kingri": {
-  "pa": "ਕਿੰਗੁਰੀ: ਜੋਗੀਆਂ ਦਾ ਤਾਰ ਵਾਲਾ ਛੋਟਾ ਸਾਜ, ਜਿਸ ਦੀ ਡੰਡੀ ਨਾਲ ਤੂੰਬੇ ਲੱਗੇ ਹੁੰਦੇ ਹਨ। ਜੋਗੀ ਇਸ ਨੂੰ ਵਜਾਉਂਦੇ ਹੋਏ ਘਰ ਘਰ ਮੰਗਣ ਜਾਂਦੇ ਸਨ।",
-  "en": "Kingri: the yogis' small stringed instrument, with gourds fixed to its neck. Yogis played it as they went begging from door to door.",
+  "pa": "ਕਿੰਗੁਰੀ: ਜੋਗੀਆਂ ਦਾ ਤਾਰ ਵਾਲਾ ਛੋਟਾ ਸਾਜ਼, ਜਿਸ ਦੀ ਡੰਡੀ ਨਾਲ ਤੂੰਬੇ ਲੱਗੇ ਹੁੰਦੇ ਹਨ। ਜੋਗੀ ਇਸ ਨੂੰ ਵਜਾਉਂਦੇ ਹੋਏ ਮੰਗਣ ਜਾਂਦੇ ਸਨ।",
+  "en": "Kingri: the yogis' small stringed instrument, with gourds fixed to its neck. Yogis played it as they went begging.",
   "facts": [
    {
     "fact": "a small kind of stringed instrument (king, veena) of the yogis",
     "type": "commentary",
     "source": "Darpan, Ang 908 and 970 (ਕਿੰਗੁਰੀ)",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "it has a neck (dandi), two gourds and a string",
     "type": "commentary",
     "source": "guru-granth-sahib 908.1 and 907.2; Darpan, Ang 908",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "yogis play it while begging",
     "type": "commentary",
     "source": "Faridkot Teeka on Ang 62 (ਘਟਿ ਘਟਿ ਵਾਜੈ ਕਿੰਗੁਰੀ), ~/.cache/scriptures-dict/faridkot.txt lines 9672-9674",
-    "check": null
+    "check": "corrected",
+    "was": "\"from door to door\": the Teeka says only that yogis play it while begging"
    }
   ]
  },
@@ -3835,19 +3836,19 @@
     "fact": "Nath yogis wear large earrings in split ears",
     "type": "history",
     "source": "Darpan, introduction to Sidh Gosht, Ang 938 (ਕੰਨ-ਪਾਟੇ); https://mahavidya.ca/2019/12/28/the-kanphata-yogis/",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "the patched coat, the ash, the staff, the bowl and the bag are a yogi's things",
     "type": "scripture",
-    "source": "guru-granth-sahib 908.1; Darpan, Ang 908",
-    "check": null
+    "source": "guru-granth-sahib 908.1; Darpan, Ang 908 and 970 (ਝੋਲੀ, ਖੱਪਰ, ਗੋਦੜੀ, ਸੁਆਹ)",
+    "check": "confirmed"
    },
    {
     "fact": "the singi is a small horn that a yogi blows",
     "type": "commentary",
     "source": "Darpan, Ang 908 (ਸਿੰਙੀ)",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -3859,13 +3860,13 @@
     "fact": "nivli turns the bowels round to clean them",
     "type": "commentary",
     "source": "Darpan, Ang 641 (ਨਿਵਲਿ)",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "bhuangam is the snake-shaped kundalini channel along the spine, by which the breath is raised",
     "type": "commentary",
     "source": "Darpan, Ang 641 (ਭੁਅੰਗਮ); Darpan, Ang 912 (ਭੁਇਅੰਗਮ)",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -3901,6 +3902,48 @@
     "fact": "sannyasis are of ten orders",
     "type": "commentary",
     "source": "Faridkot Teeka on ਬਾਰਹ ਮਹਿ ਜੋਗੀ ਭਰਮਾਏ, Ang 941",
+    "check": null
+   }
+  ]
+ },
+ "moon-sun": {
+  "pa": "ਚੰਦ ਅਤੇ ਸੂਰਜ: ਜੋਗੀਆਂ ਦੀ ਬੋਲੀ ਦੇ ਸ਼ਬਦ। ਦਰਪਣ ਅਤੇ ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਇੱਥੇ ਚੰਦ ਮਨ ਦੀ ਠੰਢ ਤੇ ਸ਼ਾਂਤੀ ਹੈ, ਅਤੇ ਸੂਰਜ ਗਿਆਨ। ਚੰਦ ਦੇ ਘਰ ਸੂਰਜ ਆ ਵੱਸੇ, ਭਾਵ ਸ਼ਾਂਤ ਮਨ ਵਿੱਚ ਗਿਆਨ ਦਾ ਚਾਨਣ ਹੋ ਜਾਵੇ।",
+  "en": "The moon and the sun: words from the yogis' speech. By the Darpan and the Faridkot Teeka, the moon here is the coolness and peace of the mind, and the sun is knowledge. The sun comes into the moon's house when knowledge dawns in a mind at peace.",
+  "facts": [
+   {
+    "fact": "the moon is peace, the sun knowledge; the sun in the moon's house is knowledge rising in a heart at peace",
+    "type": "commentary",
+    "source": "Darpan, Ang 943 (pauris 48-49); Faridkot Teeka, Ang 943 and 945",
+    "check": null
+   },
+   {
+    "fact": "moon and sun are terms of the yogis",
+    "type": "commentary",
+    "source": "Shabdarth (SGPC 1936-41), Ang 943, note on the pauri (ਜੋਗੀਆਂ ਦੇ ਇਸਤਲਾਹੀ ਸ਼ਬਦ)",
+    "check": null
+   }
+  ]
+ },
+ "navel-lotus": {
+  "pa": "ਨਾਭੀ (ਧੁੰਨੀ): ਜੋਗੀ ਮੰਨਦੇ ਸਨ ਕਿ ਸਾਹ ਧੁੰਨੀ ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ ਅਤੇ ਉਸੇ ਦੇ ਆਸਰੇ ਟਿਕਿਆ ਹੈ। ਧੁੰਨੀ ਦੀ ਥਾਂ ਨੂੰ ਉਹ ਨਾਭੀ-ਕਮਲ ਆਖਦੇ ਸਨ।",
+  "en": "The navel: the yogis held that the breath starts from the navel and rests on it as its support. They called that place the navel-lotus.",
+  "facts": [
+   {
+    "fact": "the breath begins at the navel, and the navel-chakra is its pillar",
+    "type": "commentary",
+    "source": "Darpan, Ang 945 (ਨਾਭਿ ਪਵਨੁ; ਨਾਭਿ ਕਮਲ)",
+    "check": null
+   }
+  ]
+ },
+ "yogi-earrings": {
+  "pa": "ਮੁੰਦਰਾਂ: ਨਾਥ ਜੋਗੀ ਆਪਣੇ ਪੰਥ ਵਿੱਚ ਆਉਣ ਵੇਲੇ ਕੰਨ ਪੜਵਾ ਕੇ ਉਹਨਾਂ ਵਿੱਚ ਵੱਡੀਆਂ ਮੁੰਦਰਾਂ ਪਾਉਂਦੇ ਹਨ। ਇਸ ਲਈ ਉਹਨਾਂ ਨੂੰ ਕੰਨ-ਪਾਟੇ ਵੀ ਆਖਦੇ ਹਨ।",
+  "en": "The yogis' earrings (mundra): when a Nath yogi joins his order, his ears are split and large rings are put in them. So these yogis are also called kan-pate, 'split-eared'.",
+  "facts": [
+   {
+    "fact": "Nath yogis wear large earrings in split ears, cut at initiation, and are called split-eared (kanphata)",
+    "type": "history",
+    "source": "https://publishing.cdlib.org/ucpressebooks/public/book/a-carnival-of-parting-the-tales-of-king-bharthari-and-king-gopi-chand-as-sung-and-told-by-madhu-natisar-nath-of-ghatiyali-rajasthan.html ; https://www.allaboutsikhs.com/natha-siddha-tradition-and-sri-guru-granth-sahib-dr-jodh-singh",
     "check": null
    }
   ]

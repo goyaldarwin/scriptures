@@ -10,8 +10,8 @@
   ],
   "856.1": [
    {
-    "pa": "ਕਬੀਰ ਜੀ ਜੁਲਾਹੇ ਸਨ। ਪਹਿਲੇ ਦੋ ਬੰਦਾਂ ਅਤੇ ਰਹਾਉ ਵਿੱਚ ਉਹ ਆਪਣੀ ਮਾਂ ਦਾ ਗਿਲਾ ਦੱਸਦੇ ਹਨ, ਜੋ ਉਹ ਆਪਣੀਆਂ ਜਿਠਾਣੀਆਂ ਅਤੇ ਦਿਰਾਣੀਆਂ ਕੋਲ ਕਰਦੀ ਹੈ; ਪਿਛਲੇ ਦੋ ਬੰਦਾਂ ਵਿੱਚ ਉਸ ਦਾ ਜਵਾਬ ਦਿੰਦੇ ਹਨ।",
-    "en": "Kabir was a weaver. In the first two stanzas and the Rahao he tells of his mother's complaint to her sisters-in-law; in the last two he answers it.",
+    "pa": "ਕਬੀਰ ਜੀ ਜੁਲਾਹੇ ਸਨ। ਪਹਿਲੇ ਦੋ ਬੰਦਾਂ ਅਤੇ ਰਹਾਉ ਵਿੱਚ ਉਹ ਆਪਣੀ ਮਾਂ ਦਾ ਗਿਲਾ ਦੱਸਦੇ ਹਨ, ਜੋ ਉਹ ਆਪਣੀਆਂ ਜਿਠਾਣੀਆਂ ਅਤੇ ਦਿਰਾਣੀਆਂ ਕੋਲ ਕਰਦੀ ਹੈ; ਪਿਛਲੇ ਦੋ ਬੰਦਾਂ ਵਿੱਚ ਉਸ ਦਾ ਜਵਾਬ ਦਿੰਦੇ ਹਨ। ਦਰਪਣ ਅਨੁਸਾਰ ਪਹਿਲੀ ਤੁਕ ਵਿੱਚ 'ਕੋਰੀ' ਜੁਲਾਹਾ (ਕਬੀਰ ਜੀ ਆਪ) ਹੈ, 'ਕੋਰੀ (ਨਵੀਂ) ਗਾਗਰ' ਨਹੀਂ: ਉਹ ਇੰਨੇ ਗ਼ਰੀਬ ਸਨ ਕਿ ਰੋਜ਼ ਨਵਾਂ ਘੜਾ ਨਹੀਂ ਸਨ ਲਿਆ ਸਕਦੇ।",
+    "en": "Kabir was a weaver. In the first two stanzas and the Rahao he tells of his mother's complaint to her sisters-in-law; in the last two he answers it. By the Darpan, kori in the first line is the weaver himself, not a 'fresh' pitcher: he was too poor to bring a new one every day.",
     "from": [
      0
     ],
@@ -39,6 +39,12 @@
       "fact": "Kabir was a weaver",
       "type": "scripture",
       "source": "guru-granth-sahib 328.5, 482.3",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the Darpan reads ਕੋਰੀ as weaver: Kabir could not have bought a new pitcher every day; the Faridkot Teeka keeps ਕੋਰੀ ਗਾਗਰ together",
+      "type": "commentary",
+      "source": "Darpan, Ang 856 (word note on ਕੋਰੀ); Faridkot Teeka, Ang 856",
       "check": "confirmed"
      }
     ]
@@ -777,43 +783,57 @@
   "861.3": [
    {
     "from": 0,
-    "why": "it explains how hymns are counted (chhaka, a set of six), not anything the verse says; no reader is lost without it (dropped at 440.1 and 541.1 for the same reason)"
+    "why": "it explains how hymns are counted (chhaka, a set of six), not anything the verse says; no reader is lost without it (dropped at 440.1 and 541.1 for the same reason)",
+    "en": "Chhaka 1: the first set of six shabads; the count is written after the shabad's numbers.",
+    "pa": "ਛਕਾ ੧: ਛੇ ਸ਼ਬਦਾਂ ਦਾ ਪਹਿਲਾ ਜੁੱਟ; ਇਹ ਗਿਣਤੀ ਸ਼ਬਦ ਦੇ ਅੰਕਾਂ ਮਗਰੋਂ ਲਿਖੀ ਹੈ।"
    }
   ],
   "873.1": [
    {
     "from": 0,
-    "why": "it explains a word (anaad, grain), which the meaning gives as grain and the tapped word explains"
+    "why": "it explains a word (anaad, grain), which the meaning gives as grain and the tapped word explains",
+    "en": "Anaad: ann-aad, grain (as the Rahao line says, ann).",
+    "pa": "ਅਨਾਦਿ: ਅੰਨ-ਆਦਿ, ਅਨਾਜ (ਜਿਵੇਂ ਰਹਾਉ ਦੀ ਤੁਕ ਅੰਨ ਆਖਦੀ ਹੈ)।"
    }
   ],
   "875.2": [
    {
     "from": 0,
-    "why": "it explains the closing figures that count the shabads of the Raag, not anything the verse says (as at 440.1, 547.2 and 772.1)"
+    "why": "it explains the closing figures that count the shabads of the Raag, not anything the verse says (as at 440.1, 547.2 and 772.1)",
+    "en": "Jor (the total): the closing figures 11, 7 and 2 are the counts of the shabads of Kabir, Namdev and Ravidas in Raag Gond, and 49 that of all the shabads of Raag Gond.",
+    "pa": "ਜੋੜੁ (ਕੁੱਲ ਜੋੜ): ਅੰਤਲੇ ਅੰਕ ੧੧, ੭ ਅਤੇ ੨ ਰਾਗ ਗੋਂਡ ਵਿੱਚ ਕਬੀਰ ਜੀ, ਨਾਮਦੇਵ ਜੀ ਅਤੇ ਰਵਿਦਾਸ ਜੀ ਦੇ ਸ਼ਬਦਾਂ ਦੀ ਗਿਣਤੀ ਹਨ, ਅਤੇ ੪੯ ਰਾਗ ਗੋਂਡ ਦੇ ਸਾਰੇ ਸ਼ਬਦਾਂ ਦੀ।"
    }
   ],
   "878.2": [
    {
     "from": 1,
-    "why": "it explains a turn of phrase (vadda hona, of a lamp); the meaning already says that the lamp does not go out"
+    "why": "it explains a turn of phrase (vadda hona, of a lamp); the meaning already says that the lamp does not go out",
+    "en": "Vadda hona, to become great, is the Punjabi way of saying that a lamp goes out.",
+    "pa": "ਦੀਵੇ ਦੇ ਬੁੱਝਣ ਨੂੰ ਪੰਜਾਬੀ ਵਿੱਚ ਦੀਵਾ ਵੱਡਾ ਹੋਣਾ ਆਖਦੇ ਹਨ।"
    }
   ],
   "861.1": [
    {
     "from": 0,
-    "why": "the meaning already says it: \"the fleeting colour of the safflower\""
+    "why": "the meaning already says it: \"the fleeting colour of the safflower\"",
+    "en": "Kasumbh, the safflower, gives a bright dye that soon fades.",
+    "pa": "ਕਸੁੰਭਾ ਇੱਕ ਫੁੱਲ ਹੈ ਜਿਸ ਦਾ ਰੰਗ ਸ਼ੋਖ਼ ਹੁੰਦਾ ਹੈ ਪਰ ਛੇਤੀ ਉੱਡ ਜਾਂਦਾ ਹੈ।"
    }
   ],
   "865.2": [
    {
     "from": 1,
-    "why": "a general term: the meaning says \"the three qualities (of Maya)\", and the tapped word explains them"
+    "why": "a general term: the meaning says \"the three qualities (of Maya)\", and the tapped word explains them",
+    "en": "The three qualities (gunas) of Maya: rajas, sattva and tamas, under which all deeds are done.",
+    "pa": "ਤਿੰਨ ਗੁਣ: ਮਾਇਆ ਦੇ ਰਜੋ, ਸਤੋ ਅਤੇ ਤਮੋ ਗੁਣ, ਜਿਨ੍ਹਾਂ ਦੇ ਅਧੀਨ ਸਾਰੇ ਕਰਮ ਹੁੰਦੇ ਹਨ।"
    }
   ],
   "859.1": [
    {
     "from": 0,
-    "why": "it explains a word of the heading that counts stanzas, not anything the hymn says; the tapped word is enough"
+    "why": "it explains a word of the heading that counts stanzas, not anything the hymn says; the tapped word is enough",
+    "en": "Chaupade (chau, four; pad, stanza): hymns of four stanzas.",
+    "pa": "ਚਉਪਦੇ (ਚਉ, ਚਾਰ; ਪਦ, ਬੰਦ): ਚਾਰ ਬੰਦਾਂ ਵਾਲੇ ਸ਼ਬਦ।"
    }
   ]
  },
@@ -838,5 +858,6 @@
   }
  ],
  "new_shared": {},
- "checked": true
+ "checked": true,
+ "applied": true
 }
