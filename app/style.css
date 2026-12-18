@@ -113,6 +113,7 @@ body.timing .verse.tohear{box-shadow:inset 3px 0 0 var(--saffron)}.thear{margin:
 .half{display:inline-block}
 .w{border-radius:4px;cursor:pointer}
 .w:active,.w.sel{background:var(--saffron-soft)}
+.qw{color:var(--ink);cursor:pointer}.qw:active{background:var(--saffron-soft);border-radius:4px}   /* a word of the verse in a footnote */
 .bk{font:inherit;color:var(--indigo);padding:6px 0;margin:-6px 0;text-align:left}.bk svg{width:.95em;height:.95em;vertical-align:-.1em;margin-right:3px;stroke:currentColor;fill:none;stroke-width:2;stroke-linejoin:round}.bk:active{background:var(--saffron-soft);border-radius:4px}   /* a book a note names: a small book before its name */
 .mw{cursor:pointer;text-decoration:underline dotted color-mix(in srgb,currentColor 45%,transparent);text-decoration-thickness:1px;text-underline-offset:.22em;border-radius:4px}.mw:active,.mw.sel{background:var(--saffron-soft)}   /* a hard word of a meaning: tap for its meaning */
 .tr .dd{font-family:'NSDev',var(--lat);font-style:normal;white-space:nowrap}

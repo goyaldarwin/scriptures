@@ -699,7 +699,33 @@ function mean(kind, i){
 const layerOn = l => !!S.settings.layers[l];
 // footnotes: on unless turned off (☰ › More settings › Footnotes, shown for a work that has any)
 const fnOn = () => S.settings.fn !== false;
-const fnHTML = (f, lang) => f.map(x => '<p>' + bookHTML(esc(x).replace(/\n/g, '<br>'), lang) + '</p>').join('');
+const fnHTML = (f, lang, i) => f.map(x => '<p>' + bookHTML(quoteHTML(x, lang, i).replace(/\n/g, '<br>'), lang) + '</p>').join('');
+// the verse's own words in a footnote are dark in its grey, and a tap gives the meaning the same word gives in the verse (the owner's choice
+// on the canvas). Only words really quoted are marked, not every small word the verse happens to have too: those the note explains (what stands
+// before its colon, before “means” or “ਦਾ ਅਰਥ”), those in quotation marks or brackets, two or more together as in the verse, and a Gurbani
+// spelling today's Punjabi does not have (ਨੀਸਾਣੁ, ਕਰਮਿ). An English note writes them in Roman letters: they are matched by the verse's own
+// transliteration, its marks and the silent a left out
+const QROM = s => s.toLowerCase().normalize('NFC').replace(/[ṁṃñṅṇ]/g, 'n').replace(/[śṣ]/g, 'sh').normalize('NFD').replace(/[\u0300-\u036f’'ʼ]/g, '').replace(/ee/g, 'i').replace(/oo/g, 'u').replace(/aa/g, 'a').replace(/chh?/g, 'c').replace(/w/g, 'v').replace(/m(?=[pb])/g, 'n').replace(/^(..+)a$/, '$1');
+const QSTOP = {pa: 'ਦਾ ਦੇ ਦੀ ਦੀਆਂ ਨੂੰ ਅਤੇ ਤੇ ਵਿੱਚ ਵਿਚ ਉਸ ਇਸ ਹੈ ਹਨ ਜੋ ਇਹ ਉਹ ਕਿ ਨਾਲ ਤੋਂ ਨੇ ਕੇ ਕੀ ਕਾ ਜਾਂ ਨਾ ਸੋ ਹੀ ਵੀ ਭੀ ਪਰ ਹੋ ਕਰ ਇਕ ਇੱਕ ਦੋ ਜੇ ਜਿਸ ਕੋ ਸਭ ਹੇ ਆਪ ਜੀ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਕੁਝ ਕੋਈ ਕਈ ਹੋਰ ਮੈਂ ਤੂੰ ਨਹੀਂ ਫਿਰ ਤਾਂ ਲਈ ਵਾਲਾ ਵਾਲੇ ਵਾਲੀ ਚਾਰ ਪੰਜ ਛੇ ਨੌ ਦਸ ਤਿੰਨ ਸੱਤ ਅੱਠ', hi: 'का के की को में से है हैं और जो यह वह कि ने पर या न सो ही भी हो कर एक दो यदि जिस सब हे इस उस तो जी कोई कुछ मैं तू नहीं फिर चार पाँच छह नौ दस तीन सात आठ बड़ा बड़ी बड़े अपने अपना अपनी', en: 'a an the is are in of on or to so no not he his her him she it its this that these those as at be by do go if me my we us man men sun son one two ten and all for but who have has had here there then than them they our you your out up had too use sat pal pun par hand bad sad mat pat pot put set kill till mar hue die lie tan pan bin bar car far dear are were was will shall can may from with into guru gurus nanak ji dev hindu hindus urdu hindi punjabi yogi yogis rishi rishis love name rain day raw such'};
+const QSTOPS = {}; for (const k in QSTOP) QSTOPS[k] = new Set(QSTOP[k].split(' '));
+let QW = {w: null, m: {}};
+function verseWords(i){ if (QW.w !== W) QW = {w: W, m: {}}; if (QW.m[i]) return QW.m[i];
+  const it = IT[i], own = [], rom = []; (it.v || []).forEach((l, y) => { const a = l.split(/\s+/).map(cleanWord).filter(x => /\p{L}/u.test(x)), b = ((it.t || [])[y] || '').split(/\s+/).map(x => QROM(x.replace(/[^\p{L}\p{M}]/gu, ''))).filter(x => x); own.push(a); rom.push(a.length === b.length ? a.map((x, k) => [b[k], x]) : []); });
+  return QW.m[i] = {own, rom}; }
+function quoteHTML(x, lang, i){
+  const html = esc(x); if (i == null || !IT[i] || !QSTOP[lang]) return html; const q = verseWords(i), en = lang === 'en', lines = en ? q.rom : q.own.map(l => l.map(w => [w, w])); const V = new Map(); lines.forEach(l => l.forEach(([k, w]) => { if (k && !V.has(k)) V.set(k, w); })); if (en) lines.forEach(l => l.forEach(([k, w]) => { const s = k.replace(/[ui]$/, ''); if (s !== k && s.length > 2 && !V.has(s)) V.set(s, w); }));   // a Gurbani word's light last vowel is often left out: Kaal, Surat
+  const same = (a, b) => a === b || (en && a && a === b.replace(/[ui]$/, ''));
+  if (!V.size) return html;
+  const T = [...x.matchAll(/[\p{L}\p{M}\u200c\u200d]+(?:’[\p{L}\p{M}]+)*/gu)].map(m => ({a: m.index, b: m.index + m[0].length, t: m[0]})), SUF = lang === 'hi' ? /(का|के|की|को|में|से|ने|पर)$/ : null;
+  T.forEach(t => { let k = en ? QROM(t.t) : cleanWord(t.t); t.k = V.has(k) ? k : null; if (!t.k && SUF){ const c = k.replace(SUF, ''); if (c !== k && c.length > 1 && V.has(c)){ t.k = c; t.b -= k.length - c.length; t.suf = k.slice(c.length); } } t.stop = QSTOPS[lang].has(en ? t.t.toLowerCase() : t.k); t.on = false; });
+  const on = (a, b, all) => T.forEach(t => { if (t.k && t.a >= a && t.b <= b && (all || !t.stop)) t.on = true; });
+  for (const m of x.matchAll(lang === 'hi' ? /‘([^’]{1,60})’|“([^”]{1,60})”/g : /‘([^’]{1,60})’|“([^”]{1,60})”|\(([^()]{1,60})\)/g)){ const a = m.index, b = a + m[0].length, t = T.filter(t => t.a >= a && t.b <= b); if (t.length && t.every(t => t.k)) on(a, b, false); }   // in quotation marks or brackets, if all of it is the verse's
+  let p = 0; for (const s of x.match(/[^।;.]+(?:[।;.](?!\s)[^।;.]*)*[।;.]?/g) || []){ const at0 = x.indexOf(s, p), at = at0 + s.length - s.trimStart().length; p = at0 + s.length; const h = s.trimStart().match(en ? /^((?:\S+ ){0,7}?\S+?)(?=:)|^((?:\S+ ){0,3}?\S+)(?= (?:is|are|means|mean) )/ : /^([^:]{1,60}?)(?::| —)/); if (h) on(at, at + (h[1] || h[2]).length, false); }   // what the note explains
+  T.forEach((t, n) => { const r = x.slice(t.b, t.b + 12); if (t.k && (lang === 'pa' ? /^ ਦਾ (ਅਰਥ|ਮਤਲਬ|ਭਾਵ)/.test(r) || (/[ੁਿ]$/.test(t.k) && t.k !== 'ਕਿ') : lang === 'hi' ? /^(का| का) अर्थ/.test(r) : !t.stop && (/^ means?\b/.test(r) || /^.{3,}[ui]$/.test(t.k)))) t.on = true; });
+  for (let n = 0; n < T.length; n++) for (const l of lines) for (let k = 0; k < l.length; k++){ let c = 0; while (T[n + c] && l[k + c] && T[n + c].k && same(T[n + c].k, l[k + c][0]) && (!c || /^ +$/.test(x.slice(T[n + c - 1].b, T[n + c].a)))) c++; if (c > 1 && T.slice(n, n + c).filter(t => !t.stop).length > (c > 2 ? 0 : 1)) T.slice(n, n + c).forEach(t => { t.on = true; }); }   // together, as in the verse
+  let out = '', e = 0; T.filter(t => t.on).forEach(t => { const w = V.get(t.k), g = lookup(w, IT[i].l || W.lang); if (!g || g.none) return; out += esc(x.slice(e, t.a)) + '<span class="qw" data-w="' + esc(w) + '">' + esc(x.slice(t.a, t.b)) + '</span>'; e = t.b; });
+  return out + esc(x.slice(e));
+}
 // the books our notes and commentaries name (library/books.json: the Darpan, the Faridkot Teeka …): a small book before the name;
 // a tap says what the book is, who wrote it and when, in the language of the note
 let BOOKS = {};
@@ -797,14 +823,14 @@ function verseHTML(i){
   // the footnotes: after every meaning, under their name once, each a paragraph, in the order of the meanings (the owner: they never stand between
   // two meanings, and read as a commentary does)
   const fns = fnOn() ? on.filter(k => (MS[k].f || []).length) : [];
-  if (fns.length) h += '<div class="layer fns"><span class="lbl">' + ST('common_footnote') + '</span>' + fns.map(k => '<div class="fn ' + LCLS(k) + '" lang="' + k + '">' + fnHTML(MS[k].f, k) + '</div>').join('') + '</div>';
+  if (fns.length) h += '<div class="layer fns"><span class="lbl">' + ST('common_footnote') + '</span>' + fns.map(k => '<div class="fn ' + LCLS(k) + '" lang="' + k + '">' + fnHTML(MS[k].f, k, i) + '</div>').join('') + '</div>';
   // the commentaries turned on, after the footnotes, each under its name (in two languages, the name once, over the first) and in its own
   // language's letters; one is simply shown, two or more are rows that open and close
   const cms = cmOn().map(s => [s, cmShown(s, id)]).filter(x => x[1].length), rows = cmOn().length > 1;
   cms.forEach(([s, cs]) => { const k = esc(cmName(s)), open = !rows || cmOpen(s);
     if (rows) h += '<button class="cmh" data-a="cmf" data-k="' + k + '" aria-expanded="' + open + '"><span>' + esc(cmTitle(s)) + '</span><svg class="chev"><use href="#i-chev"/></svg></button>';
     cs.forEach((c, n) => { const cm = c.m[id]; h += '<div class="layer cm' + (rows ? ' cmb' : '') + (c.meta.lang === 'en' ? ' lat' : '') + '"' + (rows ? ' data-k="' + k + '"' : '') + (open ? '' : ' hidden') + ' lang="' + esc(c.meta.lang) + '">' +
-      (n || rows ? '' : '<span class="lbl">' + esc(cmTitle(s)) + '</span>') + bookHTML(cmBody(i, c), c.meta.lang) + (cm[1] && fnOn() ? '<div class="fn">' + fnHTML(cm[1], c.meta.lang) + '</div>' : '') + '</div>'; }); });
+      (n || rows ? '' : '<span class="lbl">' + esc(cmTitle(s)) + '</span>') + bookHTML(cmBody(i, c), c.meta.lang) + (cm[1] && fnOn() ? '<div class="fn">' + fnHTML(cm[1], c.meta.lang, i) + '</div>' : '') + '</div>'; }); });
   for (const p of SHOWN()) (p.notes[KEY(id)] || []).forEach((n, k) => { h += '<div class="note"><div class="who">' + new Date(n.ts).toLocaleDateString(LANG() === 'en' ? 'en-IN' : 'hi-IN') + (p.id === me.id ? '<button data-a="enote" data-k="' + k + '">' + ST('reader_verse_note_edit') + '</button>' : '') + '</div>' + esc(n.t).replace(/\n/g, '<br>') + '</div>'; });
   return h + '</div>';
 }
@@ -1168,6 +1194,7 @@ function readerTap(ev){
   const nx = ev.target.closest('[data-next]'); if (nx){ openReader(R.org, +nx.dataset.next); return; }
   const af = ev.target.closest('[data-after]'); if (af){ openPage(af.dataset.after); return; }
   const mw = ev.target.closest('.mw'); if (mw){ mw.classList.add('sel'); wordSheet(mw.dataset.mw, null, mw.dataset.ml); return; }   // a hard word of a meaning
+  const qw = ev.target.closest('.qw'); if (qw){ const it = IT[+qw.closest('.verse').dataset.i]; wordSheet(qw.dataset.w, null, it.l || W.lang); return; }
   const bk = ev.target.closest('.bk'); if (bk){ bookSheet(bk.dataset.bk, bk.dataset.ml); return; }
   const v = ev.target.closest('.verse'), i = v ? +v.dataset.i : null;
   const a = ev.target.closest('[data-a]');

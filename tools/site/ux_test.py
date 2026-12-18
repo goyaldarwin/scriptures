@@ -1460,6 +1460,17 @@ async def main():
             const y = c().getBoundingClientRect().top; S.settings.layers.e = true; refreshReader(); await wait(200); out.push(Math.round(Math.abs(c().getBoundingClientRect().top - y)));
             S.settings = JSON.parse(S0); applyTheme(); S.src[W.id] = JSON.parse(C0); save(); await loadSources('meanings'); syncLayers(); show('home'); return out; })()""")
         check('A+ / A− and a meaning switched on keep the words being read where they are, inside a long commentary too', max(kp) <= 2, kp)
+        # the verse's own words in a footnote (the owner): dark in its grey, not bold; a tap opens the word's meaning as in the verse; small words
+        # the verse merely has too are left alone; an English note's Roman spelling is matched
+        qw = await ev("""(async () => { await openWork('japji-sahib', true); show('home'); const S0 = JSON.stringify(S.settings), wait = n => new Promise(r => setTimeout(r, n)), n = IT.findIndex(x => x.id === 'p34');
+            S.settings.ui = 'en'; S.settings.fn = true; S.settings.recite = false; S.settings.layers = {h: false, e: true, w: false, pa: true}; await loadSources('meanings'); openReader('k', n); await wait(400);
+            const el = document.querySelector('#v' + n), t = l => [...el.querySelectorAll('.fn[lang="' + l + '"] .qw')].map(q => q.textContent), q = [...el.querySelectorAll('.fn[lang="pa"] .qw')].find(q => q.textContent === 'ਨੀਸਾਣੁ'), c = getComputedStyle(q);
+            const look = [c.color === getComputedStyle(el.querySelector('.vtext')).color, c.color !== getComputedStyle(q.parentElement).color, c.fontWeight === getComputedStyle(q.parentElement).fontWeight];
+            q.click(); await wait(250); const a = $('#sheetBody').innerText; closeSheet(); await wait(250); const w = [...el.querySelectorAll('.vtext .w')].find(x => x.textContent.startsWith('ਨੀਸਾਣੁ')); w.click(); await wait(250); const b = $('#sheetBody').innerText; closeSheet();
+            const plain = quoteHTML('ਪ੍ਰਭੂ ਦੇ ਦਰ ਉੱਤੇ ਧਰਮ ਕਮਾਉਣਾ ਹੈ।', 'pa', n).includes('qw');
+            S.settings = JSON.parse(S0); save(); await loadSources('meanings'); syncLayers(); show('home'); return {pa: t('pa'), en: t('en'), look, same: a === b && a.length > 20, plain}; })()""")
+        check('the verse\'s own words in a footnote are dark, not bold, and open the same meaning as in the verse; other words are plain',
+              {'ਪੰਚ', 'ਪਰਵਾਣੁ', 'ਨਦਰੀ', 'ਕਰਮਿ', 'ਨੀਸਾਣੁ'} <= set(qw['pa']) and {'Panch', 'Paravanu', 'Nadari', 'karami', 'Nisanu'} <= set(qw['en']) and all(qw['look']) and qw['same'] and not qw['plain'], qw)
         # a book named in a footnote or a commentary (the Darpan, the Faridkot Teeka …): a small book before its name; a tap says what it is, in
         # the note's language; every name our Gurbani notes use is one the list knows (docs/PLAYBOOK.md §4)
         bk = await ev("""(async () => { await openWork('japji-sahib', true); show('home'); const S0 = JSON.stringify(S.settings), C0 = JSON.stringify(S.src[W.id] || {}), wait = n => new Promise(r => setTimeout(r, n));
