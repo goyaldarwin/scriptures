@@ -1460,6 +1460,15 @@ async def main():
             const y = c().getBoundingClientRect().top; S.settings.layers.e = true; refreshReader(); await wait(200); out.push(Math.round(Math.abs(c().getBoundingClientRect().top - y)));
             S.settings = JSON.parse(S0); applyTheme(); S.src[W.id] = JSON.parse(C0); save(); await loadSources('meanings'); syncLayers(); show('home'); return out; })()""")
         check('A+ / A− and a meaning switched on keep the words being read where they are, inside a long commentary too', max(kp) <= 2, kp)
+        # a book named in a footnote or a commentary (the Darpan, the Faridkot Teeka …): a small book before its name; a tap says what it is, in
+        # the note's language; every name our Gurbani notes use is one the list knows (docs/PLAYBOOK.md §4)
+        bk = await ev("""(async () => { await openWork('japji-sahib', true); show('home'); const S0 = JSON.stringify(S.settings), C0 = JSON.stringify(S.src[W.id] || {}), wait = n => new Promise(r => setTimeout(r, n));
+            S.settings.fn = true; S.settings.recite = false; S.settings.layers = {h: false, e: true, w: false, pa: true}; S.src[W.id] = {cm: ['pa-scriptures']}; await loadSources('meanings'); openReader('k', IT.findIndex(x => x.id === 'p34')); await wait(400);
+            const el = document.querySelector('#v' + IT.findIndex(x => x.id === 'p34')), out = {names: [...el.querySelectorAll('.bk')].map(b => b.dataset.bk + ' ' + b.dataset.ml).sort().join(', '), pic: !!el.querySelector('.bk svg use[href="#i-book"]'), sheet: []};
+            for (const l of ['pa', 'en']){ el.querySelector('.bk[data-bk="darpan"][data-ml="' + l + '"]').click(); await wait(250); out.sheet.push($('#sheetBody').innerText); closeSheet(); await wait(250); }
+            S.settings = JSON.parse(S0); S.src[W.id] = JSON.parse(C0); save(); await loadSources('meanings'); syncLayers(); show('home'); return out; })()""")
+        check('a book named in a note: a small book before its name, and a tap says what it is, who wrote it and when, in the note\'s language',
+              all(x in bk['names'] for x in ('darpan pa', 'darpan en', 'faridkot pa', 'faridkot en', 'shabdarth pa')) and bk['pic'] and 'ਸਾਹਿਬ ਸਿੰਘ' in bk['sheet'][0] and 'Sahib Singh' in bk['sheet'][1] and all('1962' in x for x in bk['sheet']), bk)
         # old works clear by themselves (docs/PLAYBOOK.md §10): over the limit, the one unopened the longest first, and no more than
         # needed; never the open one, one opened lately, one downloaded, or one with no date yet; never offline; nothing else goes
         cw = await ev("""(async () => { await openWork('shiv-aarti', true); const S0 = JSON.stringify(S.w), D0 = JSON.stringify(DEVS), day = 864e5, now = Date.now();
@@ -1815,15 +1824,17 @@ async def main():
         # ⓘ About this work: under the title, with the work's language and length
         ab = await ev("(async () => { await openWork('ramraksha', true); show('home'); $('#hAbout').click(); await new Promise(r => setTimeout(r, 300)); const t = $('#sheetBody').innerText; closeSheet(); return t; })()")
         check('About this work shows the language and length', ('Sanskrit' in ab or 'संस्कृत' in ab) and ('verses' in ab or 'पद' in ab), ab[:120])
-        # a word's meaning only in the languages the work has meanings in (the owner): Kirtan Sohila (Punjabi and English) shows no Hindi row; Japji Sahib (with Hindi) does
-        wl = await ev("""(async () => { const r = []; for (const id of ['kirtan-sohila', 'japji-sahib']){ await openWork(id, true); openReader('k', 1); await new Promise(r => setTimeout(r, 500));
+        # a word's meaning only in the languages the work has meanings in (the owner): Kirtan Sohila (Punjabi and English) shows no Hindi row; the Hanuman Chalisa does
+        wl = await ev("""(async () => { const r = []; for (const id of ['kirtan-sohila', 'hanuman-chalisa']){ await openWork(id, true); await loadSources(); openReader('k', 1); await new Promise(r => setTimeout(r, 500));
             const w = [...IT[1].v.join(' ').split(/\\s+/)].find(x => { const g = lookup(x, W.lang); return g && !g.none && g.hi; }); if (!w){ r.push(null); continue; } wordSheet(w, null, W.lang); await new Promise(r => setTimeout(r, 200));
             r.push([...document.querySelectorAll('#sheetBody dl.kv dt')].map(d => d.textContent).some(t => t === 'Hindi' || t === 'हिंदी')); closeSheet(); } return r; })()""")
-        check('a word\'s meaning shows only the languages the work has meanings in: no Hindi in Kirtan Sohila, Hindi in Japji Sahib', wl == [False, True], wl)
+        check('a word\'s meaning shows only the languages the work has meanings in: no Hindi in Kirtan Sohila, Hindi in the Hanuman Chalisa', wl == [False, True], wl)
         # Hindi looks as large as English (the owner): the Devanagari of NSDev is drawn 20% larger; the verses use NSDevV, unscaled
         hs2 = await ev("""(async () => { await openWork('sannyasa-suktam', true); openReader('k', 0); await new Promise(r => setTimeout(r, 500));
             const f = [...document.fonts].filter(x => x.family.replace(/['"]/g, '') === 'NSDev' && x.unicodeRange.includes('U+900')).map(x => x.sizeAdjust);
-            return [f.length > 0 && f.every(a => a === '120%'), getComputedStyle(document.querySelector('#rBody .vtext')).fontFamily.replace(/['"]/g, '').split(',')[0].trim()]; })()""")
+            const g = [...document.fonts].filter(x => x.family.replace(/['"]/g, '') === 'NSDevR' && x.unicodeRange.includes('U+900')).map(x => x.sizeAdjust), fam = q => { const e = document.querySelector(q); return e ? getComputedStyle(e).fontFamily.replace(/['"]/g, '').split(',')[0].trim() : ''; };
+            return [f.length > 0 && f.every(a => a === '120%'), fam('#rBody .vtext'), g.length > 0 && g.every(a => a === '110%'), fam('#pages'), fam('#sheet'), fam('body')]; })()""")
+        check('beside a verse Hindi and Punjabi are drawn 10% larger (NSDevR, 110%), everywhere else 20% (NSDev)', hs2[2] and hs2[3] == 'NSDevR' and hs2[4] == hs2[5] == 'NSDev', hs2)
         check('Hindi drawn 20% larger (NSDev Devanagari size-adjust 120%); the verse keeps its size (Vedic or NSDevV first)', hs2[0] and hs2[1] in ('Vedic', 'NSDevV'), hs2)
         # a screen reader's labels follow the interface language (the owner: one interface language at a time): none in
         # Devanagari with the interface in English (the headers, the player, the reader and its verse buttons), the header's in Hindi in Hindi

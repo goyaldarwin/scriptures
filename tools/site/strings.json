@@ -556,7 +556,7 @@
   "settings_privacy": {"hi": "गोपनीयता", "en": "Privacy", "used": ["settings"]},
   "settings_reading_accent_mark": {"hi": "स्वर-चिह्न", "en": "Accent marks", "used": ["settings_reading"]},
   "settings_reading_accent_mark_hint": {"hi": "वैदिक स्वर: उदात्त, अनुदात्त, स्वरित", "en": "Vedic svaras: udātta, anudātta, svarita", "used": ["settings_reading"]},
-  "settings_reading_footnote_hint": {"hi": "कौन, क्या और कौन-सी कथा, अर्थोंके बाद", "en": "Who, what and which story, after the meanings", "used": ["settings_reading"]},
+  "settings_reading_footnote_hint": {"hi": "सन्दर्भ और अधिक जानकारी", "en": "More context and details", "used": ["settings_reading"]},
   "settings_reading_meaning_per_line": {"hi": "हर पंक्तिका अर्थ", "en": "Meaning per line", "used": ["settings_reading"]},
   "settings_reading_meaning_per_line_note": {"hi": "पदके अंतमें नहीं, हर पंक्तिके नीचे", "en": "Under each line, not after the verse", "used": ["settings_reading"]},
   "settings_reading_pair": {"hi": "बारमें अर्थ", "en": "Meanings in the bar", "used": ["settings_reading"]},

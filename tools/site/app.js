@@ -637,6 +637,7 @@ function cmFold(btn){ const k = btn.dataset.k, s = cmOn().find(x => cmName(x) ==
 let PREAU = null;   // the recording fetched alongside the work (openWork), taken by loadSources if it is still the one chosen
 async function loadSources(only){
   if (!Object.keys(LANGS).length) LANGS = await getJSON('glossary/languages');   // the meaning languages are listed there
+  if (!BOOKS.books && (W.sources || {}).pa) try { BOOKS = await getJSON('books'); } catch (e) {}
   // a work loaded by part starts each meaning source empty; loadPart fills in each part it opens
   const get = async c => c.personal ? (PERS.src[c.id] ? {meta: c, id: c.id, title: c.title, m: PERS.src[c.id].m, p: PERS.src[c.id].p || {}} : null) : BYPART() ? {meta: c, id: c.id, title: c.title, m: {}, p: {}, got: new Set()} : Object.assign({meta: c}, await getJSON(W.path + '/' + c.file));
   if (only !== 'meanings'){ const c = srcChoice('au'), pre = PREAU; PREAU = null; SRC.au = null;
@@ -698,7 +699,17 @@ function mean(kind, i){
 const layerOn = l => !!S.settings.layers[l];
 // footnotes: on unless turned off (☰ › More settings › Footnotes, shown for a work that has any)
 const fnOn = () => S.settings.fn !== false;
-const fnHTML = f => f.map(x => '<p>' + esc(x).replace(/\n/g, '<br>') + '</p>').join('');
+const fnHTML = (f, lang) => f.map(x => '<p>' + bookHTML(esc(x).replace(/\n/g, '<br>'), lang) + '</p>').join('');
+// the books our notes and commentaries name (library/books.json: the Darpan, the Faridkot Teeka …): a small book before the name;
+// a tap says what the book is, who wrote it and when, in the language of the note
+let BOOKS = {};
+function bookHTML(html, lang){
+  const l = Object.entries(BOOKS.books || {}).filter(([, b]) => b.match[lang]); if (!l.length || !W || !(W.sources || {}).pa) return html;
+  const re = new RegExp(l.map(([, b]) => '(' + b.match[lang] + ')').join('|'), 'g');
+  return html.replace(re, (m, ...g) => '<button class="bk" data-bk="' + l[g.slice(0, l.length).findIndex(x => x)][0] + '" data-ml="' + lang + '"><svg><use href="#i-book"/></svg>' + m + '</button>');
+}
+function bookSheet(id, lang){ const b = (BOOKS.books || {})[id], L = (BOOKS.labels || {})[lang]; if (!b || !L) return;
+  openSheet('<div class="bksh ' + (lang === 'en' ? 'lat' : 'gur') + '" lang="' + lang + '"><div class="shead"><h2>' + esc(b.title[lang]) + '</h2></div><p>' + esc(b.about[lang]) + '</p><dl class="kv"><dt>' + L.by + '</dt><dd>' + esc(b.by[lang]) + '</dd><dt>' + L.when + '</dt><dd>' + esc(b.when[lang]) + '</dd></dl></div>'); }
 const hasNotes = () => !!W && Object.values(W.sources || {}).some(l => l.some(s => s.footnotes));
 // a meaning given line by line ("p"; work.json → sources → lines): only then has "Meaning per line" anything to do
 const hasLines = () => !!W && Object.entries(W.sources || {}).some(([k, l]) => k !== 'cm' && l.some(s => s.lines));   // a commentary line by line is always shown so
@@ -786,14 +797,14 @@ function verseHTML(i){
   // the footnotes: after every meaning, under their name once, each a paragraph, in the order of the meanings (the owner: they never stand between
   // two meanings, and read as a commentary does)
   const fns = fnOn() ? on.filter(k => (MS[k].f || []).length) : [];
-  if (fns.length) h += '<div class="layer fns"><span class="lbl">' + ST('common_footnote') + '</span>' + fns.map(k => '<div class="fn ' + LCLS(k) + '" lang="' + k + '">' + fnHTML(MS[k].f) + '</div>').join('') + '</div>';
+  if (fns.length) h += '<div class="layer fns"><span class="lbl">' + ST('common_footnote') + '</span>' + fns.map(k => '<div class="fn ' + LCLS(k) + '" lang="' + k + '">' + fnHTML(MS[k].f, k) + '</div>').join('') + '</div>';
   // the commentaries turned on, after the footnotes, each under its name (in two languages, the name once, over the first) and in its own
   // language's letters; one is simply shown, two or more are rows that open and close
   const cms = cmOn().map(s => [s, cmShown(s, id)]).filter(x => x[1].length), rows = cmOn().length > 1;
   cms.forEach(([s, cs]) => { const k = esc(cmName(s)), open = !rows || cmOpen(s);
     if (rows) h += '<button class="cmh" data-a="cmf" data-k="' + k + '" aria-expanded="' + open + '"><span>' + esc(cmTitle(s)) + '</span><svg class="chev"><use href="#i-chev"/></svg></button>';
     cs.forEach((c, n) => { const cm = c.m[id]; h += '<div class="layer cm' + (rows ? ' cmb' : '') + (c.meta.lang === 'en' ? ' lat' : '') + '"' + (rows ? ' data-k="' + k + '"' : '') + (open ? '' : ' hidden') + ' lang="' + esc(c.meta.lang) + '">' +
-      (n || rows ? '' : '<span class="lbl">' + esc(cmTitle(s)) + '</span>') + cmBody(i, c) + (cm[1] && fnOn() ? '<div class="fn">' + fnHTML(cm[1]) + '</div>' : '') + '</div>'; }); });
+      (n || rows ? '' : '<span class="lbl">' + esc(cmTitle(s)) + '</span>') + bookHTML(cmBody(i, c), c.meta.lang) + (cm[1] && fnOn() ? '<div class="fn">' + fnHTML(cm[1], c.meta.lang) + '</div>' : '') + '</div>'; }); });
   for (const p of SHOWN()) (p.notes[KEY(id)] || []).forEach((n, k) => { h += '<div class="note"><div class="who">' + new Date(n.ts).toLocaleDateString(LANG() === 'en' ? 'en-IN' : 'hi-IN') + (p.id === me.id ? '<button data-a="enote" data-k="' + k + '">' + ST('reader_verse_note_edit') + '</button>' : '') + '</div>' + esc(n.t).replace(/\n/g, '<br>') + '</div>'; });
   return h + '</div>';
 }
@@ -1157,6 +1168,7 @@ function readerTap(ev){
   const nx = ev.target.closest('[data-next]'); if (nx){ openReader(R.org, +nx.dataset.next); return; }
   const af = ev.target.closest('[data-after]'); if (af){ openPage(af.dataset.after); return; }
   const mw = ev.target.closest('.mw'); if (mw){ mw.classList.add('sel'); wordSheet(mw.dataset.mw, null, mw.dataset.ml); return; }   // a hard word of a meaning
+  const bk = ev.target.closest('.bk'); if (bk){ bookSheet(bk.dataset.bk, bk.dataset.ml); return; }
   const v = ev.target.closest('.verse'), i = v ? +v.dataset.i : null;
   const a = ev.target.closest('[data-a]');
   if (a){

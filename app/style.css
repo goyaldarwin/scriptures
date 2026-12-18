@@ -24,6 +24,7 @@
 [hidden]{display:none!important}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;background:var(--bg);color:var(--ink)}
+#pages{--dev:'NSDevR','Noto Serif Devanagari','Nirmala UI','Mangal',serif;--lat:'NSDevR','Literata','TrLat','Georgia',serif;font-family:var(--dev)}   /* beside a verse: 10% larger, not 20% (build.py, READ_ADJUST) */
 body{font-family:var(--dev);font-size:16px;line-height:1.6;min-height:100vh;overscroll-behavior-y:contain}
 button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
 input,textarea,select{font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:10px 12px;width:100%}
@@ -83,7 +84,7 @@ html,body{overflow-x:clip}
 #rBody{padding-bottom:110px}
 .sechead{margin:14px 0 2px;text-align:center;color:var(--muted);font-size:13.5px}
 .topic-h{margin:20px 0 2px;text-align:center}
-.topic-h b{display:inline-block;font-size:calc(var(--verse-size) * .86);color:var(--indigo);border-bottom:2px solid var(--saffron);padding:0 6px 2px}
+.topic-h b{display:inline-block;font-family:'NSDevV',var(--lat);font-size:calc(var(--verse-size) * .86);color:var(--indigo);border-bottom:2px solid var(--saffron);padding:0 6px 2px}
 .topic-h .lat{display:block;font-size:calc(var(--verse-size) * .62);color:var(--muted);margin-top:4px}
 .verse{padding:12px 0 8px;border-bottom:1px solid var(--rule);scroll-margin-top:72px}
 .topic-h{scroll-margin-top:72px}
@@ -112,6 +113,7 @@ body.timing .verse.tohear{box-shadow:inset 3px 0 0 var(--saffron)}.thear{margin:
 .half{display:inline-block}
 .w{border-radius:4px;cursor:pointer}
 .w:active,.w.sel{background:var(--saffron-soft)}
+.bk{font:inherit;color:var(--indigo);padding:6px 0;margin:-6px 0;text-align:left}.bk svg{width:.95em;height:.95em;vertical-align:-.1em;margin-right:3px;stroke:currentColor;fill:none;stroke-width:2;stroke-linejoin:round}.bk:active{background:var(--saffron-soft);border-radius:4px}   /* a book a note names: a small book before its name */
 .mw{cursor:pointer;text-decoration:underline dotted color-mix(in srgb,currentColor 45%,transparent);text-decoration-thickness:1px;text-underline-offset:.22em;border-radius:4px}.mw:active,.mw.sel{background:var(--saffron-soft)}   /* a hard word of a meaning: tap for its meaning */
 .tr .dd{font-family:'NSDev',var(--lat);font-style:normal;white-space:nowrap}
 .tr{font-family:'TrLat','NSDev',var(--lat);font-style:italic;font-size:calc(var(--mean-size) * .85);color:var(--muted);text-align:center;margin-top:4px;line-height:1.5}
