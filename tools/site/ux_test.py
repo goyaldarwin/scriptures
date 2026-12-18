@@ -1437,6 +1437,20 @@ async def main():
             const r = {menu, old, en: at(false, true), hi: at(true, false), both: at(true, true), none: at(false, false)};
             S.settings = JSON.parse(S0); S.src[W.id] = JSON.parse(C0); save(); await loadSources('meanings'); show('home'); return r; })()""")
         check('commentary in two languages: one line in Sources; shown in the languages lit in the capsule, its name once', len(cl['menu']) == 2 and cl['old'] == ['hi-scriptures'] * 2 and [cl['en'], cl['hi'], cl['both'], cl['none']] == ['en*', 'hi*', 'hi* en', ''], cl)
+        # old works clear by themselves (docs/PLAYBOOK.md §10): over the limit, the one unopened the longest first, and no more than
+        # needed; never the open one, one opened lately, one downloaded, or one with no date yet; never offline; nothing else goes
+        cw = await ev("""(async () => { await openWork('shiv-aarti', true); const S0 = JSON.stringify(S.w), D0 = JSON.stringify(DEVS), day = 864e5, now = Date.now();
+            await caches.delete('lib-v1'); const c = await caches.open('lib-v1'), ids = ['shiv-aarti', 'hanuman-chalisa', 'ramayan-aarti', 'katha-upanishad', 'lavan', 'japji-sahib', 'anand-sahib'];
+            const fill = async () => { for (const id of ids) await c.put('library/' + findWork(id).path + '/work.json', new Response('x'.repeat(10000))); await c.put('library/glossary/sa.json', new Response('x'.repeat(10000))); };
+            const left = async () => { const k = (await c.keys()).map(q => q.url); return ids.filter(id => k.some(u => u.includes(findWork(id).path + '/'))).concat(k.some(u => u.includes('glossary/sa')) ? ['sa'] : []).join(' '); };
+            const days = {'shiv-aarti': 90, 'hanuman-chalisa': 60, 'ramayan-aarti': 50, 'katha-upanishad': 10, 'lavan': 80, 'japji-sahib': 40}; ids.forEach(id => { delete S.w[id]; if (days[id]) S.w[id] = {at: now - days[id] * day, keep: 1}; }); DEVS.dl = {lavan: {b: 1, at: 1}}; DEVS.seen = {};
+            await fill(); const under = [await clearOldWorks(1e12), await left()];
+            const one = [await clearOldWorks(60000), await left()]; await fill(); const all = [await clearOldWorks(5000), await left()], kept = S.w['hanuman-chalisa'].keep, seen = !!DEVS.seen['anand-sahib'];
+            await fill(); Object.defineProperty(navigator, 'onLine', {value: false, configurable: true}); const off = await clearOldWorks(5000); delete navigator.onLine;
+            S.w = JSON.parse(S0); for (const k in DEVS) delete DEVS[k]; Object.assign(DEVS, JSON.parse(D0)); devSave(); save(); await caches.delete('lib-v1'); show('home'); return {under, one, all, kept, seen, off}; })()""")
+        every = 'shiv-aarti hanuman-chalisa ramayan-aarti katha-upanishad lavan japji-sahib anand-sahib sa'
+        check('old works clear by themselves: only over the limit, the longest unopened first and no more than needed, never the open, recent, downloaded or undated one, never offline; notes and places stay',
+              cw['under'] == [[], every] and cw['one'][0] == ['hanuman-chalisa'] and cw['all'] == [['hanuman-chalisa', 'ramayan-aarti', 'japji-sahib'], 'shiv-aarti katha-upanishad lavan anand-sahib sa'] and cw['kept'] and cw['seen'] and cw['off'] == [], cw)
         # a footnote grows and shrinks with A−/A+, a step below its meaning, never larger
         fz = await ev("""(async () => { await openWork('bhagavata-purana', true); show('home'); const S0 = JSON.stringify(S.settings);
             S.settings.layers = {h: true, e: false, w: false}; S.settings.recite = false; delete S.settings.fn; syncLayers();

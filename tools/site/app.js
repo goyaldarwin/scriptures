@@ -276,6 +276,34 @@ async function removeDownload(id){
   if (m && m.works[id]) try { const c = await caches.open('lib-v1'); await Promise.all(m.works[id][1].map(f => c.delete('library/' + f + '.json'))); } catch (e) {}
   renderDownloads();
 }
+/* A work opened once stays on the phone for reading offline (the service worker's LIB cache). So that this never fills a phone, works
+   are cleared by themselves, on the website and in both apps (docs/PLAYBOOK.md §10, the owner's rules): only when the works saved take
+   more than SAVED_MAX; the one unopened the longest first, until they fit; never the open work, one opened in the last SAVED_DAYS
+   days, or one the reader downloaded; only online, so nothing goes that cannot come back at once. Only library files go: bookmarks,
+   notes, the reading place and settings are kept elsewhere and never touched. Opened again, a work is fetched as the first time. */
+const SAVED_MAX = 150e6, SAVED_DAYS = 30;
+async function clearOldWorks(max = SAVED_MAX){
+  try {
+    if (navigator.onLine === false || !window.caches) return [];
+    const est = navigator.storage && navigator.storage.estimate ? await navigator.storage.estimate() : {};
+    if (est.usage != null && est.usage <= max) return [];   // everything the app keeps is under the limit: nothing to measure
+    const at = []; (function walk(ns){ (ns || []).forEach(n => { if (n.work && n.path) at.push([n.path + '/', n.work]); walk(n.children); }); })(LIB); at.sort((a, b) => b[0].length - a[0].length);
+    const c = await caches.open('lib-v1'), K = {}, now = Date.now(); let total = 0;
+    for (const q of await c.keys()){
+      const p = decodeURIComponent(new URL(q.url).pathname).split('/library/')[1] || '', w = at.find(x => p.startsWith(x[0])); if (!w) continue;   // the dictionaries and the shelf are every work's
+      const r = await c.match(q), n = r ? (await r.blob()).size : 0, k = K[w[1]] = K[w[1]] || {n: 0, q: []}; k.n += n; k.q.push(q); total += n; }
+    if (total <= max) return [];
+    const seen = DEVS.seen = DEVS.seen || {}; for (const id in seen) if (!K[id]) delete seen[id];
+    for (const id in K) if (!(S.w[id] || {}).at && !seen[id]) seen[id] = now;   // saved, and nothing says when it was opened: its days count from now
+    devSave();
+    const last = id => Math.max((S.w[id] || {}).at || 0, seen[id] || 0);
+    const old = Object.keys(K).filter(id => !(W && W.id === id) && !DEVS.dl[id] && !DLBUSY[id] && now - last(id) > SAVED_DAYS * 864e5).sort((a, b) => last(a) - last(b));
+    if (!old.length || !await fetch('library/.ping?' + now, {cache: 'no-store'}).then(() => true, () => false)) return [];   // really online, as openWork asks
+    const gone = [];
+    for (const id of old){ if (total <= max) break; if (W && W.id === id) continue; for (const q of K[id].q) await c.delete(q); total -= K[id].n; delete seen[id]; gone.push(id); }
+    devSave(); return gone;
+  } catch (e) { return []; }
+}
 async function renderDownloads(){
   const m = await dlMap(), body = $('#dlBody'); if (!body) return;
   const title = id => { const n = findWork(id); return n ? TT(n.title) : id; };
@@ -2190,7 +2218,7 @@ async function openWork(id, noShow){
       await loadSources('au'); await persJoin();
       wReady = false; const w = W;
       WREADY = Promise.all([loadSources('meanings'), loadGlossaries()]).then(() => { if (W !== w) return; if (BYPART()){ const l = WS().last; loadPart(l && IT[l.i] ? IT[l.i].p : 0); } })   // the part “Continue” opens
-        .finally(() => { if (W === w) wReady = true; });
+        .finally(() => { if (W === w) wReady = true; setTimeout(() => clearOldWorks(), 8000); });   // once the work is in, old ones make room if need be
     }
     if (S.work !== id && rem().on && rem().opens === 'left'){ S.work = id; remSend(); }   // the reminder names the work last read
     S.work = id; WS().at = Date.now(); save();   // when it was last used: the shelf lists recent works first
