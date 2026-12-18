@@ -208,8 +208,8 @@
      },
      {
       "fact": "madder's root gives a red dye",
-      "type": "language",
-      "source": "monier-williams, mañjiṣṭhā",
+      "type": "history",
+      "source": "https://en.wikipedia.org/wiki/Rubia_cordifolia ; monier-williams, mañjiṣṭhā (Indian madder)",
       "check": null
      }
     ]
@@ -301,7 +301,7 @@
      {
       "fact": "others too read hasan as a (dry) well",
       "type": "commentary",
-      "source": "Shabdarth, books/shabdarth/ocr/sgpc-2009-vol2.txt lines 45188-45198 (note 22); Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 78611-78619",
+      "source": "Shabdarth, books/shabdarth/ocr/sgpc-2009-vol2.txt lines 45200-45209 (note 22); Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 78611-78619",
       "check": null
      }
     ]
@@ -685,7 +685,13 @@
     {
      "fact": "Madhava is a name of Krishna (ma, Lakshmi; dhava, husband)",
      "type": "language",
-     "source": "apte, mādhava",
+     "source": "apte, mādhava; bhagavata-purana 1.8.4, 10.15.2",
+     "check": null
+    },
+    {
+     "fact": "Madhava named among the names of Vishnu",
+     "type": "scripture",
+     "source": "bhagavata-purana 6.8.21",
      "check": null
     },
     {

@@ -249,11 +249,14 @@
   "581.1": [
    {
     "from": 0,
-    "why": "the sung va is a point of grammar and tune, which the meanings do not show; the dirge form is told once, at the head of the run (578.2)"
+    "why": "the sung va is a point of grammar and tune, which the meanings do not show; the dirge form is told once, at the head of the run (578.2)",
+    "en": "The -va at the end of lines here is a sung syllable of the dirge's measure; it is not rendered.",
+    "pa": "ਤੁਕਾਂ ਦੇ ਅੰਤ ਦਾ ਵਾ ਅਲਾਹਣੀ ਦੀ ਚਾਲ ਦਾ ਗਾਇਆ ਜਾਣ ਵਾਲਾ ਅੱਖਰ ਹੈ; ਇਸ ਦਾ ਅਰਥ ਨਹੀਂ ਕੀਤਾ ਗਿਆ।"
    }
   ]
  },
  "meaning_fixes": [],
  "new_shared": {},
- "checked": true
+ "checked": true,
+ "applied": true
 }
