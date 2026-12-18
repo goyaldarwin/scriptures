@@ -9,19 +9,19 @@
       "fact": "Sattva, rajas and tamas are the guṇas born of nature which bind the embodied one",
       "type": "scripture",
       "source": "bhagavad-gita 14.5",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Brahman is nirguṇa and yet the experiencer of the guṇas",
       "type": "scripture",
       "source": "bhagavad-gita 13.15",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The one without attributes takes on attributes for love of the devotee",
       "type": "scripture",
       "source": "manas bal.116.cau1",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -35,21 +35,7 @@
       "fact": "There is no night of delusion in Rāma and so no dawn of knowledge; knowledge and ignorance belong to the soul",
       "type": "scripture",
       "source": "manas bal.116.cau3-bal.116.cau4",
-      "check": null
-     }
-    ]
-   }
-  ],
-  "bal.117.cau2": [
-   {
-    "hi": "आँख दबानेसे दो चन्द्रमा दिखते हैं, पर आकाशमें चन्द्रमा एक ही रहता है। धुआँ और धूल छा जायँ, तो भी आकाश मैला नहीं होता। वैसे ही मोह देखनेवालेकी नजरमें है; श्रीरामजीको वह छूता भी नहीं।",
-    "en": "Press your eye and you see two moons, yet there is still only one in the sky. Smoke and dust may spread, but the sky itself is not soiled. In the same way the delusion is in the eye of the one who looks; it does not touch Śrī Rāma.",
-    "facts": [
-     {
-      "fact": "The ignorant lay their own error on the Lord",
-      "type": "scripture",
-      "source": "manas bal.117.cau1-bal.117.cau2",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -63,13 +49,13 @@
       "fact": "The objects are lit by the senses, the senses by their gods, the gods by the soul, and all by Rāma",
       "type": "commentary",
       "source": "manas bal.117.cau3 (Gita Press)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The Sun became sight and entered the eyes",
       "type": "scripture",
       "source": "aitareya-upanishad 1.2.4",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -83,13 +69,13 @@
       "fact": "Through Rāma's reality inert māyā appears real, and the world rests on Hari",
       "type": "scripture",
       "source": "manas bal.117.cau4; bal.118.cau1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The three times are past, present and future",
       "type": "language",
       "source": "Monier-Williams 1899, trikāla",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -103,7 +89,7 @@
       "fact": "The Śvetāśvatara Upaniṣad 3.19 describes the Puruṣa as without foot or hand yet swift and grasping, seeing without eyes, hearing without ears",
       "type": "scripture",
       "source": "https://www.hinduismtoday.com/philosophy-and-scripture/from-the-upanishads-dwelling-in-the-heart-of-all/ (Śvetāśvatara Upaniṣad 3.19)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -122,7 +108,7 @@
       "fact": "The Lord's name uttered helplessly when falling, slipping, in pain or sneezing frees from all sins",
       "type": "scripture",
       "source": "bhagavata-purana 12.12.46; 6.2.15",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -146,19 +132,19 @@
       "fact": "Hiraṇyākṣa challenged the Boar who was raising the earth, and was killed",
       "type": "scripture",
       "source": "bhagavata-purana 3.18.2-3.18.3; 3.19.26",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Hiraṇyakaśipu tortured his son Prahlāda for his devotion",
       "type": "scripture",
       "source": "bhagavata-purana 7.1.41",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The Lord appeared from the pillar, neither wholly lion nor wholly man, and killed Hiraṇyakaśipu",
       "type": "scripture",
       "source": "bhagavata-purana 7.8.18; 7.8.31",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -172,39 +158,39 @@
       "fact": "The door-keepers were born as Hiraṇyakaśipu and Hiraṇyākṣa, as Rāvaṇa and Kumbhakarṇa, and as Śiśupāla and Dantavaktra",
       "type": "scripture",
       "source": "bhagavata-purana 7.1.39-7.1.45",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Freed from the curse, they returned to Hari as his attendants",
       "type": "scripture",
       "source": "bhagavata-purana 7.1.45-7.1.46",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "bal.123.cau2": [
    {
-    "hi": "कश्यप ऋषि और अदिति देवताओंके माता-पिता हैं। भगवान् पहले वामन बनकर भी उन्हींके घर आये थे। मानस आगे बताता है कि उनके बड़े तपसे प्रसन्न होकर भगवान्‌ने उन्हें यह वर दिया था (दोहा १८७)।",
-    "en": "The sage Kaśyapa and Aditi are the parents of the gods. The Lord had once before been born to them, as Vāmana. The Mānas says later that he granted them this boon for their great austerity (dohā 187).",
+    "hi": "कश्यप ऋषि और अदिति देवताओंके माता-पिता हैं। भगवान् वामन बनकर भी उन्हींके घर आये थे। मानस आगे बताता है कि उनके बड़े तपपर भगवान्‌ने उन्हें वर दिया था, और वही दशरथ और कौसल्या हुए (दोहा १८७)।",
+    "en": "The sage Kaśyapa and Aditi are the parents of the gods. As Vāmana too the Lord was born to them. The Mānas says later that he gave them a boon for their great austerity, and that they became Daśaratha and Kausalyā (dohā 187).",
     "facts": [
      {
       "fact": "Aditi and Kaśyapa are the parents of the gods",
       "type": "scripture",
       "source": "valmiki-ramayana uttara.11.16",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The Lord was born to them as Vāmana",
       "type": "scripture",
       "source": "bhagavata-purana 8.13.6; 8.18.12",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "He had given them a boon for their great austerity, and they became Daśaratha and Kausalyā",
       "type": "scripture",
       "source": "manas bal.187.cau2",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -221,33 +207,40 @@
       "fact": "Jalandhara could not be killed unless his wife's vow of fidelity was broken",
       "type": "scripture",
       "source": "shiva-purana 2.5.22.51",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "His wife was Vṛndā",
       "type": "scripture",
       "source": "shiva-purana 2.5.23.4",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "bal.123.do123": [
    {
-    "hi": "शिवपुराणमें विष्णु जलन्धरका रूप धरकर वृन्दाके साथ रहे। सच जाननेपर वृन्दाने शाप दिया कि राक्षस तुम्हारी पत्नीको भी छलसे हर लेंगे और तुम वानरोंकी मदद लेकर वनमें भटकोगे। सीताहरणसे यह शाप पूरा हुआ।",
-    "en": "In the Śiva Purāṇa, Viṣṇu lived with Vṛndā in the form of Jalandhara. When she found out, she cursed him: demons would carry off his wife too, and he would wander in the forest with monkeys to help him. The abduction of Sītā fulfilled this curse.",
+    "hi": "शिवपुराणमें विष्णु जलन्धरका रूप धरकर वृन्दाके साथ रहे। सच जाननेपर वृन्दाने शाप दिया कि राक्षस तुम्हारी पत्नीको हर लेंगे और तुम वानरोंकी मदद लेकर वनमें भटकोगे। भगवान्‌ने यह शाप मान लिया; रामकथामें यही होता है।",
+    "en": "In the Śiva Purāṇa, Viṣṇu lived with Vṛndā in the form of Jalandhara. When she found out, she cursed him: demons would carry off his wife, and he would wander in the forest with monkeys to help him. The Lord accepted the curse, and in Śrī Rāma's story this is what happens.",
     "facts": [
      {
       "fact": "Vṛndā lived with one she took for her revived husband and found he was Viṣṇu",
       "type": "scripture",
       "source": "shiva-purana 2.5.23.36-2.5.23.41",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "She cursed him that demons would carry off his wife and he would wander in the forest with monkeys as helpers",
       "type": "scripture",
       "source": "shiva-purana 2.5.23.44-2.5.23.45",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "Hari accepted her curse as binding, and Jalandhara became Rāvaṇa, whom Rāma slew",
+      "type": "scripture",
+      "source": "manas bal.124.cau1",
+      "check": "corrected",
+      "was": "the note said “carry off by trick” (Hindi only) and gave no source for the curse coming true"
      }
     ]
    }
@@ -261,53 +254,40 @@
       "fact": "Nārada turned Dakṣa's sons to the path of renunciation",
       "type": "scripture",
       "source": "bhagavata-purana 6.5.36-6.5.37",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Dakṣa cursed him to wander through the worlds without a resting place",
       "type": "scripture",
       "source": "bhagavata-purana 6.5.43",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The curse that loses its hold here is Dakṣa's",
       "type": "commentary",
       "source": "manas bal.125.cau2 (Gita Press)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "bal.125.cau4": [
    {
-    "hi": "कड़े तपके फलसे इन्द्रका पद भी माँगा जा सकता है, इसलिये इन्द्र हर बड़े तपस्वीसे डरते हैं। नारदजीको स्वर्ग चाहिये ही नहीं था। जिसका मन भोगमें अटका हो, उसे लगता है कि सब उसीकी चीज छीनने आये हैं।",
-    "en": "The reward of severe austerity can be Indra's own throne, so Indra fears every great ascetic. Nārada did not want heaven at all. One whose mind is stuck on pleasures thinks that everyone has come to take them from him.",
+    "hi": "इन्द्रको डर है कि नारदजी तपके बलसे उनका राज्य ही न ले लें। शिवपुराणमें वे कहते हैं: कहीं ये ब्रह्माजीसे मेरा राज्य न माँग लें।",
+    "en": "Indra is afraid that by the power of his austerity Nārada may take his very kingdom. In the Śiva Purāṇa he says so: he may ask Brahmā for my kingdom.",
     "facts": [
      {
-      "fact": "Indra feared that Nārada would ask Brahmā for his kingdom as the fruit of austerity",
+      "fact": "Indra fears that Nārada will ask Brahmā for his kingdom, and sends Kāma to break his austerity",
       "type": "scripture",
-      "source": "shiva-purana 2.1.2.8; 2.1.2.13",
-      "check": null
-     }
-    ]
-   }
-  ],
-  "bal.129.cau1": [
-   {
-    "hi": "सुननेमें यह तारीफ है, पर इसमें चेतावनी छिपी है: मोह उसीको होता है जिसमें ज्ञान-वैराग्य न हो। नारदजी केवल तारीफ सुनते हैं। थोड़ी ही देरमें वे राजकुमारीको देखकर वैराग्य भूल जाते हैं।",
-    "en": "It sounds like praise, but a warning is hidden in it: delusion comes to one who lacks knowledge and dispassion. Nārada hears only the praise. Before long, at the sight of a princess, he forgets his dispassion.",
-    "facts": [
-     {
-      "fact": "Nārada answers with pride",
-      "type": "scripture",
-      "source": "manas bal.129.cau2",
-      "check": null
+      "source": "shiva-purana 2.1.2.13",
+      "check": "corrected",
+      "was": "source gave 2.1.2.8 too, which only says he called Kāma; the claims that Indra fears every ascetic and that Nārada did not want heaven had no source and are gone"
      },
      {
-      "fact": "On seeing the princess he forgot his dispassion",
-      "type": "scripture",
-      "source": "manas bal.131.cau1",
-      "check": null
+      "fact": "To live in my city means to have the rule of it",
+      "type": "commentary",
+      "source": "manas bal.125.cau4 (Gita Press)",
+      "check": "confirmed"
      }
     ]
    }
@@ -319,60 +299,21 @@
   ],
   "bal.131.cau1": [
    {
-    "hi": "पुराने समयमें शरीरके चिह्न और हाथकी रेखाएँ देखकर भाग्य बताया जाता था। नारदजी इसके जानकार माने जाते थे; पार्वतीजीका भविष्य भी उन्होंने ऐसे ही बताया था (दोहा ६७)। इसीलिये राजा उनसे पूछता है।",
-    "en": "In old times people read a person's fortune from marks on the body and lines on the hand. Nārada was known for this skill; he had foretold Pārvatī's future in the same way (dohā 67). That is why the king asks him.",
+    "hi": "पुराने समयमें शरीरके चिह्न और हाथकी रेखाएँ देखकर भाग्य बताया जाता था। पार्वतीजीका भविष्य भी नारदजीने ऐसे ही बताया था (दोहा ६७)।",
+    "en": "In old times people read a person's fortune from marks on the body and lines on the hand. Nārada had foretold Pārvatī's future in the same way (dohā 67).",
     "facts": [
      {
       "fact": "Nārada examines a child's marks and hand to tell his fortune",
       "type": "scripture",
       "source": "shiva-purana 3.14.42-3.14.47",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "Nārada tells Pārvatī's future from her marks",
+      "fact": "Nārada tells Pārvatī's future from her marks and the line on her hand",
       "type": "scripture",
-      "source": "manas bal.67.cau1-bal.67.cau2",
-      "check": null
-     }
-    ]
-   }
-  ],
-  "bal.131.cau2": [
-   {
-    "hi": "अमर, अजेय और सारे जगत्‌का पूज्य: ये लक्षण तो भगवान्‌के ही हैं। लक्षण कह रहे थे कि इसका पति वही होगा जो पहलेसे ऐसा है। मोहमें नारदजीने उलटा समझा कि जो इसे ब्याह ले, वह ऐसा बन जायगा।",
-    "en": "Immortal, unconquerable, served by all the world: these are marks of the Lord himself. They meant that her husband would be the one who is already so. In his delusion Nārada read it the other way, that whoever married her would become so.",
-    "facts": [
-     {
-      "fact": "Her husband will be the lord of all, unconquered, best of the gods",
-      "type": "scripture",
-      "source": "shiva-purana 2.1.3.18",
-      "check": null
-     },
-     {
-      "fact": "She is Hari's own māyā, and the Lord weds her",
-      "type": "scripture",
-      "source": "manas bal.130.cau3; bal.135.cau2",
-      "check": null
-     }
-    ]
-   }
-  ],
-  "bal.134.cau2": [
-   {
-    "hi": "नारदजीने भगवान्‌से “आपका रूप”, यानी हरिका रूप माँगा था (दोहा १३२)। हरि भगवान्‌का भी नाम है और वानरका भी। भगवान्‌ने वचन झूठा नहीं किया: मुख हरिका ही दिया, पर वानरवाला।",
-    "en": "Nārada had asked the Lord for \"your own form\", the form of Hari (dohā 132). Hari is a name of the Lord and also a word for a monkey. The Lord did not break his word: he gave him the face of a hari, but the monkey kind.",
-    "facts": [
-     {
-      "fact": "Nārada asked for the Lord's own form",
-      "type": "scripture",
-      "source": "manas bal.132.cau3",
-      "check": null
-     },
-     {
-      "fact": "Viṣṇu gave him the face of a hari, a monkey",
-      "type": "scripture",
-      "source": "shiva-purana 2.1.3.32",
-      "check": null
+      "source": "manas bal.67.cau4-bal.67.do67",
+      "check": "corrected",
+      "was": "source gave bal.67.cau1-cau2, which do not mention the hand"
      }
     ]
    }
@@ -391,45 +332,47 @@
       "fact": "The asuras took Vāruṇī",
       "type": "scripture",
       "source": "bhagavata-purana 8.8.30",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The Kaustubha gem went to Viṣṇu",
       "type": "scripture",
       "source": "bhagavata-purana 8.8.5",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Lakṣmī chose Viṣṇu as her husband",
       "type": "scripture",
       "source": "bhagavata-purana 8.8.23-8.8.24",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śiva chose to drink the poison out of compassion",
       "type": "scripture",
-      "source": "bhagavata-purana 8.7.36-8.7.42",
-      "check": null
+      "source": "bhagavata-purana 8.7.36-8.7.41",
+      "check": "corrected",
+      "was": "source ran to 8.7.42, which has no meaning of its own"
      }
     ]
    }
   ],
   "bal.137.cau3": [
    {
-    "hi": "बायना वह मिठाई है जो ब्याह या त्योहारपर दूसरोंके घर भेजी जाती है, और वहाँसे भी वैसी ही मिठाई लौटकर आती है। नारदजी ताना मार रहे हैं: इस बार ऐसेको छेड़ा है, जो बदला चुकाये बिना नहीं रहेगा।",
-    "en": "Bāyana is the sweets sent to other homes at a wedding or festival, and the like comes back in return. Nārada is taunting him: this time you have provoked someone who will not fail to pay you back.",
+    "hi": "बायना वह मिठाई है जो ब्याह-जैसे उत्सवोंपर लोगोंके घर भेजी जाती है। “ठीक घर बायना दिया” एक ताना है: इस बार ऐसे जबरदस्तको छेड़ा है जो बदला लेकर रहेगा।",
+    "en": "Bāyana is the sweets sent to people's homes at celebrations such as weddings. To have \"sent your gift to the right house\" is a taunt: this time you have provoked someone strong enough to pay you back.",
     "facts": [
      {
       "fact": "vāyana is a present of sweetmeats prepared on festive occasions such as marriages",
       "type": "language",
       "source": "Monier-Williams 1899, vāyana; https://www.rekhtadictionary.com/meaning-of-baayanaa?lang=hi",
-      "check": null
+      "check": "corrected",
+      "was": "the note also said the like comes back in return; neither source says so"
      },
      {
       "fact": "The phrase means he has provoked someone strong enough to pay him back",
       "type": "commentary",
       "source": "manas bal.137.cau3 (Gita Press)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -443,67 +386,60 @@
       "fact": "The Lord had deceived Nārada in a king's body",
       "type": "scripture",
       "source": "manas bal.135.cau2",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Seeing Rāma in separation, Nārada thinks that he suffers because he accepted his curse",
       "type": "scripture",
       "source": "manas aranya.41.cau3",
-      "check": null
-     }
-    ]
-   }
-  ],
-  "bal.138.cau3": [
-   {
-    "hi": "शंकर-शतनाम शिवजीके सौ नामोंका स्तोत्र है। अपने अपराधकी शान्तिके लिये विष्णु शिवजीका नाम जपवाते हैं: मानस बार-बार दिखाता है कि हरि और हर एक-दूसरेके प्रिय हैं, और एकका अनादर करके दूसरेकी भक्ति नहीं मिलती।",
-    "en": "The hundred names of Śaṅkara are a hymn of Śiva's names. For an offence against himself, Viṣṇu prescribes the names of Śiva: the Mānas shows again and again that Hari and Hara are dear to each other, and that no one gains devotion to one by slighting the other.",
-    "facts": [
-     {
-      "fact": "Viṣṇu tells Nārada to recite the hymn of Śiva's hundred names to destroy his sins",
-      "type": "scripture",
-      "source": "shiva-purana 2.1.4.39",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "One without Śiva's grace does not attain devotion to Hari",
+      "fact": "The monkey army gathers to serve Rāma",
       "type": "scripture",
-      "source": "manas bal.138.cau4",
-      "check": null
+      "source": "manas kishkindha.22.cau1",
+      "check": "confirmed"
      }
     ]
    }
   ],
   "bal.139.cau4": [
    {
-    "hi": "यही दोनों शिवगण उस कल्पमें रावण और कुम्भकर्ण हुए। नारदजीका शाप इस तरह वरदान बन गया: राक्षस-जन्ममें भी उन्हें भगवान्‌के हाथसे मृत्यु और उससे मुक्ति मिली।",
-    "en": "In that kalpa these two gaṇas became Rāvaṇa and Kumbhakarṇa. So Nārada's curse turned into a blessing: even in a demon's birth they were to die at the Lord's hands and be set free.",
+    "hi": "शिवपुराणमें नारदजी इन गणोंसे कहते हैं कि तुम मुनिके पुत्र और राक्षसोंके राजा होगे और विष्णुके हाथों मरोगे। यानी इस कल्पके रावण और कुम्भकर्ण यही दोनों हैं।",
+    "en": "In the Śiva Purāṇa Nārada tells these gaṇas that they will be a sage's sons and lords of the demons, and will die at Viṣṇu's hands. So the Rāvaṇa and Kumbhakarṇa of this kalpa are these two.",
     "facts": [
      {
-      "fact": "The two became demons, to conquer the world and die at Hari's hands when he became a man, and this was the cause of Rāma's birth in one kalpa",
+      "fact": "Nārada tells the two they will be born of a sage, rule the Rākṣasas and die at Viṣṇu's hands",
+      "type": "scripture",
+      "source": "shiva-purana 2.1.5.13-2.1.5.14",
+      "check": "confirmed"
+     },
+     {
+      "fact": "The two became demons, to conquer the world and die at Hari's hands when he became a man; this was the cause of Rāma's birth in one kalpa",
       "type": "scripture",
       "source": "manas bal.139.cau3-bal.139.do139",
-      "check": null
+      "check": "corrected",
+      "was": "the source does not name them Rāvaṇa and Kumbhakarṇa; that follows from it and the Śiva Purāṇa together, and the note now says how"
      }
     ]
    }
   ],
   "bal.140.cau2": [
    {
-    "hi": "हर कल्पमें श्रीरामजी आते हैं, पर कारण बदल जाता है। इसीलिये रावण कभी शापित द्वारपाल है, कभी जलन्धर, कभी शिवजीका गण, और आगे राजा प्रतापभानु। कथाओंमें फर्क दिखे, तो समझदार उसे विरोध नहीं मानते।",
-    "en": "Śrī Rāma comes in every kalpa, but the cause changes. So Rāvaṇa is at one time a cursed door-keeper, at another Jalandhara, at another Śiva's gaṇa, and further on King Pratāpabhānu. When the stories differ, the wise do not take it as a contradiction.",
+    "hi": "हर कल्पमें श्रीरामजी आते हैं, पर कारण बदल जाता है। इसीलिये रावण कभी शापित द्वारपाल है, कभी जलन्धर, कभी शिवजीका गण, और आगे राजा प्रतापभानु।",
+    "en": "Śrī Rāma comes in every kalpa, but the cause changes. So Rāvaṇa is at one time a cursed door-keeper, at another Jalandhara, at another Śiva's gaṇa, and further on King Pratāpabhānu.",
     "facts": [
      {
       "fact": "The Lord comes down in every kalpa",
       "type": "scripture",
       "source": "manas bal.140.cau1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāvaṇa was a door-keeper, Jalandhara, a gaṇa of Śiva and Pratāpabhānu in different tellings",
       "type": "scripture",
       "source": "manas bal.122.do122; bal.124.cau1; bal.139.cau4; bal.176.cau1",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -517,59 +453,51 @@
       "fact": "Satī doubted Rāma, tested him in Sītā's form and was shaken by the vision he showed her",
       "type": "scripture",
       "source": "manas bal.48.cau1-bal.55.do55",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "bal.142.cau1": [
    {
-    "hi": "स्वायम्भुव मनु ब्रह्माजीके शरीरसे प्रकट हुए पहले मनु और पहले राजा हैं; शतरूपा उनकी रानी। मनुष्य उन्हींकी सन्तान माने जाते हैं। ब्रह्माके हर दिनमें चौदह मनु होते हैं, और ये उनमें पहले हैं।",
-    "en": "Svāyambhuva Manu, who came forth from the body of Brahmā, is the first Manu and the first king; Śatarūpā is his queen. Human beings are held to be their descendants. Each day of Brahmā has fourteen Manus, and he is the first of them.",
+    "hi": "स्वायम्भुव मनु ब्रह्माजीके शरीरसे प्रकट हुए; शतरूपा उनकी रानी थीं। संसार उन्हींकी सन्तानसे भरा। ब्रह्माजीके हर दिनमें चौदह मनु होते हैं, और ये उनमें पहले हैं।",
+    "en": "Svāyambhuva Manu came forth from the body of Brahmā, and Śatarūpā was his queen. Their descendants filled the world. Each day of Brahmā has fourteen Manus, and he is the first of them.",
     "facts": [
      {
       "fact": "From Brahmā's body came Svāyambhuva Manu, the sovereign, and Śatarūpā, his queen, and the world was filled with their descendants",
       "type": "scripture",
       "source": "bhagavata-purana 3.12.52-3.12.56",
-      "check": null
+      "check": "corrected",
+      "was": "the note called him the first king; the source calls him a sovereign"
      },
      {
       "fact": "There are fourteen Manus in a kalpa, which is a day of Brahmā",
       "type": "scripture",
       "source": "bhagavata-purana 12.4.2",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Svāyambhuva is the first of the fourteen",
       "type": "scripture",
       "source": "bhagavata-purana 8.1.1-8.1.4",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "bal.142.cau2": [
    {
-    "hi": "ध्रुवजी पाँच बरसकी उम्रमें सौतेली माँकी कड़वी बातसे दुःखी होकर वनमें गये और तप करके अटल ध्रुवलोक पाया। प्रियव्रतने सूर्य-जैसे रथपर पृथ्वीकी परिक्रमा की; उसके पहियोंकी लीकोंसे सात समुद्र बने।",
-    "en": "At the age of five Dhruva, hurt by his stepmother's bitter words, went to the forest, and by austerity won the fixed world of the pole star. Priyavrata circled the earth in a chariot bright as the sun, and the ruts of its wheels became the seven seas.",
+    "key": "dhruva"
+   },
+   {
+    "hi": "प्रियव्रतने सूर्य-जैसे चमकते रथपर पृथ्वीकी सात परिक्रमाएँ कीं; उसके पहियोंकी लीकोंसे सात समुद्र बने।",
+    "en": "Priyavrata circled the earth seven times in a chariot bright as the sun, and the ruts of its wheels became the seven seas.",
     "facts": [
      {
-      "fact": "Dhruva left for the forest at five, hurt by his stepmother's words, and won the Lord",
+      "fact": "Priyavrata circled the earth seven times in a chariot of light, like a second sun; the ruts of its wheels became the seven seas",
       "type": "scripture",
-      "source": "bhagavata-purana 4.12.42",
-      "check": null
-     },
-     {
-      "fact": "The Lord gave him the world that stays fixed while the stars circle it",
-      "type": "scripture",
-      "source": "bhagavata-purana 4.9.20-4.9.21",
-      "check": null
-     },
-     {
-      "fact": "The ruts of Priyavrata's chariot wheels became the seven seas",
-      "type": "scripture",
-      "source": "bhagavata-purana 5.1.30-5.1.31",
-      "check": null
+      "source": "bhagavata-purana 5.1.30-5.1.31 (Hindi)",
+      "check": "confirmed"
      }
     ]
    }
@@ -583,39 +511,40 @@
       "fact": "The twenty-four principles are the five elements, five subtle elements, ten senses and the fourfold inner organ",
       "type": "scripture",
       "source": "bhagavata-purana 3.26.11-3.26.14",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Kapila taught his mother Devahūti, and she attained the Lord",
       "type": "scripture",
       "source": "bhagavata-purana 3.33.1; 3.33.30",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Sāṅkhya distinguishes prakṛti and puruṣa",
       "type": "scripture",
       "source": "bhagavata-purana 3.26.1-3.26.10",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "bal.143.cau1": [
    {
-    "hi": "नैमिषारण्य (नीमसार) उत्तर प्रदेशके सीतापुर जिलेमें गोमतीके किनारे है। शिवपुराण कहता है कि ब्रह्माजीने एक चक्र छोड़ा और जहाँ उसकी नेमि (घेरा) टूटकर गिरी, वही वन तपके लिये सबसे अच्छा माना गया। नाम उसी नेमिसे है।",
-    "en": "Naimiṣāraṇya (Nimsar) is on the Gomatī in the Sitapur district of Uttar Pradesh. The Śiva Purāṇa says that Brahmā sent out a wheel, and the forest where its rim (nemi) broke and fell was held to be the best place for austerity. The name comes from that rim.",
+    "hi": "नैमिषारण्य (नीमसार) उत्तर प्रदेशके सीतापुर जिलेमें गोमतीके किनारे है। शिवपुराण कहता है कि ब्रह्माजीने एक चक्र छोड़ा, और जिस वनमें उसकी नेमि (घेरा) टूटकर गिरी वही तपके लिये शुभ माना गया। नाम उसी नेमिसे है।",
+    "en": "Naimiṣāraṇya (Nimsar) is on the Gomatī in the Sitapur district of Uttar Pradesh. The Śiva Purāṇa says that Brahmā sent out a wheel, and the forest where its rim (nemi) broke and fell was held to be blessed for austerity. The name comes from that rim.",
     "facts": [
      {
       "fact": "Naimiṣāraṇya is on the Gomti in Sitapur district",
       "type": "history",
       "source": "https://sitapur.nic.in/gallery/naimisharanay/",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Brahmā sent out a wheel; where its rim broke was the place for austerity, and so it is called Naimiṣāraṇya",
       "type": "scripture",
-      "source": "shiva-purana 7.1.3.54; 7.1.3.57",
-      "check": null
+      "source": "shiva-purana 7.1.3.53-7.1.3.57",
+      "check": "corrected",
+      "was": "“best place” for austerity; the source says auspicious"
      }
     ]
    }
@@ -630,26 +559,6 @@
     "key": "neti-neti"
    }
   ],
-  "bal.145.cau2": [
-   {
-    "hi": "सामने खुद ब्रह्मा, विष्णु और शिव वर देनेको खड़े थे, फिर भी दोनों नहीं डिगे। वे उन परम प्रभुके दर्शन चाहते थे जिनके अंशसे ये तीनों प्रकट होते हैं (दोहा १४४)। सच्ची लगनको उससे कम कुछ नहीं भाता।",
-    "en": "Brahmā, Viṣṇu and Śiva themselves stood there offering boons, and still the two did not waver. They longed to see the supreme Lord from a part of whom these three come forth (dohā 144). True longing is not content with anything less.",
-    "facts": [
-     {
-      "fact": "They longed to see the supreme Lord from whose part Śiva, Brahmā and Viṣṇu arise",
-      "type": "scripture",
-      "source": "manas bal.144.cau2-bal.144.cau3",
-      "check": null
-     },
-     {
-      "fact": "Brahmā, Hari and Hara came many times to offer boons",
-      "type": "scripture",
-      "source": "manas bal.145.cau1",
-      "check": null
-     }
-    ]
-   }
-  ],
   "bal.146.cau3": [
    {
     "key": "kakabhushundi"
@@ -657,46 +566,27 @@
   ],
   "bal.147.cau3": [
    {
-    "hi": "श्रीवत्स भगवान् विष्णुकी छातीपर बालोंका एक सुनहरा घुमावदार चिह्न है; उसीसे वे पहचाने जाते हैं। मकर एक समुद्री जीव है, जिसकी आकृतिके कुण्डल वे पहनते हैं। ये चिह्न बताते हैं कि सामने स्वयं भगवान् हैं।",
-    "en": "The Śrīvatsa is a golden curl of hair on Viṣṇu's chest, a mark by which he is known. A makara is a sea creature, and he wears earrings of its shape. These signs tell us that it is the Lord himself who stands there.",
+    "hi": "श्रीवत्स भगवान् विष्णुकी छातीपर बालोंका घुमावदार चिह्न है, जिससे वे पहचाने जाते हैं। मकर एक समुद्री जीव है; उनके कुण्डल उसीके आकारके हैं।",
+    "en": "The Śrīvatsa is a curl of hair on Viṣṇu's chest, a mark by which he is known. A makara is a sea creature, and his earrings have its shape.",
     "facts": [
      {
       "fact": "Śrīvatsa is a particular mark or curl of hair on the breast of Viṣṇu",
       "type": "language",
       "source": "Monier-Williams 1899, śrīvatsa",
-      "check": null
+      "check": "corrected",
+      "was": "the note called the mark golden; Monier-Williams says it is said to be white"
      },
      {
-      "fact": "The Śrīvatsa is a golden line on his chest",
+      "fact": "Viṣṇu bears the Śrīvatsa mark on his chest",
       "type": "scripture",
       "source": "bhagavata-purana 2.2.10; 3.8.28",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "A makara is a kind of sea-monster",
+      "fact": "A makara is a kind of sea-monster; also an earring of its shape",
       "type": "language",
       "source": "Monier-Williams 1899, makara",
-      "check": null
-     }
-    ]
-   }
-  ],
-  "bal.151.cau2": [
-   {
-    "hi": "शतरूपा आगे कौसल्या बनीं और यह वर तब काम आया। श्रीरामजीने उन्हें अपने रोम-रोममें करोड़ों ब्रह्माण्ड दिखाये (दोहा २०१–२०२), ताकि पुत्रके लाड़में भी वे जानती रहें कि यह बालक स्वयं भगवान् है।",
-    "en": "Śatarūpā later became Kausalyā, and then this boon bore fruit. Śrī Rāma showed her countless universes in every pore of his body (dohās 201–202), so that even while she doted on her son she would know that this child is the Lord himself.",
-    "facts": [
-     {
-      "fact": "Rāma showed his mother his wondrous form with millions of universes in every pore",
-      "type": "scripture",
-      "source": "manas bal.201.do201-bal.202.cau3",
-      "check": null
-     },
-     {
-      "fact": "Manu and Śatarūpā are to be king and queen of Avadh, with the Lord as their son",
-      "type": "scripture",
-      "source": "manas bal.151.so151",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -710,39 +600,39 @@
       "fact": "The snake's gem is on its head",
       "type": "tradition",
       "source": "manas bal.11.cau1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Daśaratha uses the same two images of himself: a fish without water, a snake without its gem",
       "type": "scripture",
       "source": "manas ayodhya.33.cau1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Daśaratha died of separation from Rāma",
       "type": "scripture",
       "source": "manas ayodhya.155.do155",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "bal.151.so151": [
    {
-    "hi": "यही मनु आगे अवधके राजा दशरथ हुए और शतरूपा कौसल्या। दूसरे कल्पकी कथामें दशरथ और कौसल्या कश्यप और अदिति थे (दोहा १२३); हर कल्पमें माता-पिता बदल सकते हैं।",
-    "en": "This same Manu later became Daśaratha, king of Avadh, and Śatarūpā became Kausalyā. In the story of another kalpa, Daśaratha and Kausalyā had been Kaśyapa and Aditi (dohā 123); the parents may differ from kalpa to kalpa.",
+    "hi": "यही मनु आगे अवधके राजा दशरथ हुए और शतरूपा कौसल्या। दूसरे कल्पकी कथामें दशरथ और कौसल्या पहले कश्यप और अदिति थे (दोहा १२३)।",
+    "en": "This same Manu later became Daśaratha, king of Avadh, and Śatarūpā became Kausalyā. In the story of another kalpa, Daśaratha and Kausalyā had been Kaśyapa and Aditi (dohā 123).",
     "facts": [
      {
       "fact": "Manu is to be king of Avadh with the Lord as his son",
       "type": "scripture",
       "source": "manas bal.151.so151",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "In one kalpa Kaśyapa and Aditi became Daśaratha and Kausalyā",
       "type": "scripture",
       "source": "manas bal.123.cau2",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -756,39 +646,33 @@
       "fact": "The Lord promises to be born with his portions in the solar line",
       "type": "scripture",
       "source": "manas bal.187.cau1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Viṣṇu divided himself in four as the four sons of Daśaratha",
       "type": "scripture",
       "source": "valmiki-ramayana bala.15.32; bala.18.13-bala.18.14",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "bal.154.cau1": [
    {
-    "hi": "शुक्राचार्य असुरोंके गुरु और नीतिके बड़े आचार्य थे। किसी मन्त्रीको उनके समान कहना उसकी सूझ-बूझकी सबसे बड़ी तारीफ है। यही धर्मरुचि आगे विभीषण होता है (दोहा १७६)।",
-    "en": "Śukra was the guru of the asuras and a great master of statecraft. To call a minister his equal is the highest praise of his judgement. This same Dharmaruci later becomes Vibhīṣaṇa (dohā 176).",
+    "hi": "शुक्राचार्य असुरोंके गुरु और नीतिके बड़े आचार्य थे। किसी मन्त्रीको उनके समान कहना उसकी नीतिकी बड़ी तारीफ है।",
+    "en": "Śukra was the guru of the asuras and a great master of statecraft. To call a minister his equal is high praise of his judgement.",
     "facts": [
      {
       "fact": "Śukrācārya is the guru of the asuras",
       "type": "scripture",
       "source": "mahabharata 1.81.9",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "Dharmaruci became Vibhīṣaṇa",
+      "fact": "Śukra is the measure of skill in policy: Bhīṣma is praised as his equal in it",
       "type": "scripture",
-      "source": "manas bal.176.cau2-bal.176.cau3",
-      "check": null
-     },
-     {
-      "fact": "Śukra is an authority on policy",
-      "type": "scripture",
-      "source": "mahabharata 5.156.11 (a wise general is praised as Śukra's equal in policy)",
-      "check": null
+      "source": "mahabharata 5.156.11",
+      "check": "confirmed"
      }
     ]
    }
@@ -805,25 +689,25 @@
   ],
   "bal.156.cau3": [
    {
-    "hi": "सूअरका काला शरीर राहु है, और मुँहसे बाहर निकले उसके सफेद, मुड़े हुए दाँत चन्द्रमा। दाँत मुँहमें समाते नहीं, इसलिये कवि कहता है कि राहुने चन्द्रमाको पकड़ तो लिया, पर न निगल पाता है, न छोड़ता है।",
-    "en": "The boar's dark body is Rāhu, and the white curved tusks that stick out of its mouth are the moon. The tusks do not fit inside, so the poet says that Rāhu has seized the moon but can neither swallow it nor let it go.",
+    "key": "rahu"
+   },
+   {
+    "hi": "यहाँ सूअरका शरीर राहु है और मुँहसे बाहर निकले उसके सफेद, मुड़े हुए दाँत चन्द्रमा।",
+    "en": "Here the boar's body is Rāhu, and the curved white tusks that stick out of its mouth are the moon.",
     "facts": [
      {
       "fact": "The image describes the beauty of the boar's tusks",
       "type": "scripture",
       "source": "manas bal.156.cau4",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "It is because of the tusks that the boar looks like Rāhu holding the moon",
       "type": "commentary",
       "source": "manas bal.156.cau3 (Gita Press)",
-      "check": null
+      "check": "confirmed"
      }
     ]
-   },
-   {
-    "key": "rahu"
    }
   ],
   "bal.159.cau4": [
@@ -833,20 +717,20 @@
   ],
   "bal.162.cau3": [
    {
-    "hi": "बगुला पानीके किनारे चुपचाप खड़ा रहता है, जैसे ध्यानमें हो; असलमें वह मछलीकी ताकमें होता है। इसीलिये ढोंगी साधुको बगुला-भगत कहते हैं। यह तपस्वी भी राजाको फँसानेके लिये ही साधु बना है।",
-    "en": "A heron stands silent at the water's edge as if in meditation, while in truth it is watching for fish. So a sham holy man is called a \"heron devotee\". This ascetic too is playing the saint only to trap the king.",
+    "hi": "बगुला पानीके किनारे चुपचाप बैठा रहता है, जैसे ध्यानमें हो; असलमें वह मछलीकी ताकमें होता है। इसीलिये ढोंगीकी तुलना बगुलेसे की जाती है।",
+    "en": "A heron sits silent at the water's edge as if in meditation, while in truth it is watching for fish. That is why a hypocrite is compared to a heron.",
     "facts": [
      {
       "fact": "The heron sits by the water as if meditating, for the sake of fish",
       "type": "scripture",
       "source": "mahabharata 3.32.7",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "A hypocrite is compared to a heron",
       "type": "language",
       "source": "Monier-Williams 1899, baka",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -858,42 +742,21 @@
   ],
   "bal.166.cau1": [
    {
-    "hi": "दो लोगोंकी बात चार कानोंतक रहती है; छठा कान यानी तीसरा आदमी। पुरानी नीति है कि छः कानोंमें गयी सलाह गुप्त नहीं रहती। यहाँ यह चाल है: राजा किसीसे पूछ न ले, नहीं तो कपट खुल जायगा।",
-    "en": "What two people say stays within four ears; the sixth ear means a third person. It is an old maxim of policy that counsel heard by six ears is no longer secret. Here it is a ruse: if the king asked anyone, the fraud would be exposed.",
+    "hi": "दो लोगोंकी बात चार कानोंतक रहती है; छठा कान यानी तीसरा आदमी। पुरानी नीति है कि छः कानोंमें गयी सलाह गुप्त नहीं रहती।",
+    "en": "What two people say stays within four ears; the sixth ear means a third person. It is an old maxim of policy that counsel heard by six ears is no longer secret.",
     "facts": [
      {
       "fact": "Secret counsel stays secret within four ears and is out once it reaches six",
       "type": "scripture",
       "source": "mahabharata 2.5.30",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "bal.170.do170": [
    {
-    "hi": "राहु देवता बनकर अमृत पीने बैठा, तो सूर्य और चन्द्रमाने उसे पहचनवा दिया। भगवान्‌ने उसका सिर काट दिया, पर अमृत छूनेसे सिर अमर रहा। उसी वैरसे वह दोनोंको ग्रसता है; ग्रहण इसीको मानते हैं। अधमरा छोड़ा शत्रु भी ऐसे ही लौटता है।",
-    "en": "Rāhu sat among the gods to drink the nectar, and the Sun and Moon gave him away. The Lord cut off his head, but the nectar had made it immortal. Out of that enmity he seizes them both, and this is held to be the eclipse. So too an enemy left half alive comes back.",
-    "facts": [
-     {
-      "fact": "Rāhu drank nectar disguised as a god, the Moon and Sun exposed him, and the Lord cut off his head, which stayed immortal",
-      "type": "scripture",
-      "source": "bhagavata-purana 8.9.24-8.9.26",
-      "check": null
-     },
-     {
-      "fact": "He attacks the Moon and the Sun out of that enmity at full and new moon",
-      "type": "scripture",
-      "source": "bhagavata-purana 8.9.26",
-      "check": null
-     },
-     {
-      "fact": "This is the eclipse",
-      "type": "tradition",
-      "source": "traditional explanation of bhagavata-purana 8.9.26",
-      "check": null
-     }
-    ]
+    "key": "rahu"
    }
   ],
   "bal.172.cau3": [
@@ -913,20 +776,20 @@
   ],
   "bal.175.cau1": [
    {
-    "hi": "हंस यहाँ उस ऊँचे पदका चिह्न है, जिसके योग्य राजाके पुण्य थे, और कौआ उस राक्षस-जन्मका, जो उसे मिला। राजाका दोष नहीं था, इसलिये लोग विधाताको दोष देते हैं।",
-    "en": "The swan stands for the high state that the king's good deeds deserved, and the crow for the demon's birth he was given. The fault was not his, and so the people blame fate.",
+    "hi": "हंस यानी वह ऊँचा जन्म, जिसके योग्य राजाके पुण्य थे; कौआ यानी राक्षसका जन्म, जो उसे मिला।",
+    "en": "The swan is the high birth that the king's good deeds deserved; the crow is the demon's birth he was given.",
     "facts": [
      {
-      "fact": "The king had done no wrong, yet was cursed to become a demon",
-      "type": "scripture",
-      "source": "manas bal.173.do173; bal.174.cau3; bal.174.do174",
-      "check": null
+      "fact": "The swan is the god he should have become by his merit, the crow the demon he was made",
+      "type": "commentary",
+      "source": "manas bal.175.cau1 (Gita Press)",
+      "check": "confirmed"
      },
      {
       "fact": "He had performed every sacrifice and offered all to Vāsudeva",
       "type": "scripture",
       "source": "manas bal.155.do155-bal.156.cau1",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -940,13 +803,13 @@
       "fact": "Puṣpotkaṭā bore Rāvaṇa and Kumbhakarṇa, Mālinī bore Vibhīṣaṇa",
       "type": "scripture",
       "source": "mahabharata 3.275.7-3.275.8",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "In Vālmīki, Vibhīṣaṇa is the last son of Kaikasī, after Rāvaṇa, Kumbhakarṇa and Śūrpaṇakhā",
       "type": "scripture",
       "source": "valmiki-ramayana uttara.9.34-uttara.9.35",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -965,13 +828,33 @@
       "fact": "Rāvaṇa said he counted men and other creatures as straw and had no fear of them",
       "type": "scripture",
       "source": "valmiki-ramayana uttara.10.19-uttara.10.20",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāma slew Rāvaṇa with an army of monkeys",
       "type": "scripture",
-      "source": "manas lanka.103.cau1",
-      "check": null
+      "source": "manas kishkindha.22.cau1; lanka.103.cau1-lanka.103.cau2",
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.177.cau4": [
+   {
+    "hi": "सरस्वतीजी वाणीकी देवी हैं। वाल्मीकि-रामायणमें वे ब्रह्माजीके कहनेपर कुम्भकर्णके मुँहमें बैठ जाती हैं और वह नींद माँग लेता है; बादमें वह पछताता है कि मेरे मुँहसे यह बात कैसे निकली।",
+    "en": "Sarasvatī is the goddess of speech. In Vālmīki's Rāmāyaṇa, at Brahmā's word she enters Kumbhakarṇa's mouth and he asks for sleep; afterwards he wonders in sorrow how such words came from his lips.",
+    "facts": [
+     {
+      "fact": "Brahmā has Sarasvatī, goddess of speech, become the speech in Kumbhakarṇa's mouth, and he asks for sleep",
+      "type": "scripture",
+      "source": "valmiki-ramayana uttara.10.40-uttara.10.45",
+      "check": "confirmed"
+     },
+     {
+      "fact": "When she leaves him he grieves and wonders how such words came from his lips",
+      "type": "scripture",
+      "source": "valmiki-ramayana uttara.10.47-uttara.10.48",
+      "check": "confirmed"
      }
     ]
    }
@@ -985,19 +868,19 @@
       "fact": "Maya calls himself the Viśvakarmā of the dānavas, and built the Pāṇḍavas' hall",
       "type": "scripture",
       "source": "mahabharata 2.1.6; 2.1.18",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "He is the supreme teacher of those who wield māyā",
       "type": "scripture",
       "source": "bhagavata-purana 5.24.28",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Mandodarī was born to him of the apsaras Hemā",
       "type": "scripture",
       "source": "valmiki-ramayana uttara.12.9-uttara.12.10",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -1010,14 +893,15 @@
      {
       "fact": "The demons left Laṅkā for Pātāla, unable to face Viṣṇu, and Kubera made it his home",
       "type": "scripture",
-      "source": "valmiki-ramayana uttara.8.22; uttara.8.29",
-      "check": null
+      "source": "valmiki-ramayana uttara.3.29-uttara.3.30; uttara.8.22; uttara.8.29",
+      "check": "confirmed"
      },
      {
-      "fact": "Kubera is the son of Viśravas by Bharadvāja's daughter, and Rāvaṇa's brother",
+      "fact": "Kubera is the son of Viśravā by Bharadvāja's daughter, lord of wealth, and Rāvaṇa's half-brother",
       "type": "scripture",
-      "source": "valmiki-ramayana uttara.3.6; uttara.11.28; yuddha.121.10",
-      "check": null
+      "source": "valmiki-ramayana uttara.3.3-uttara.3.8; uttara.11.27",
+      "check": "corrected",
+      "was": "sources uttara.3.6 and 11.28 did not bear it out"
      }
     ]
    }
@@ -1051,5 +935,5 @@
  "dropped": {},
  "meaning_fixes": [],
  "new_shared": {},
- "checked": false
+ "checked": true
 }

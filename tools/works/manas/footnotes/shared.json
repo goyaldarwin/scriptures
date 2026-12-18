@@ -19,13 +19,13 @@
     "fact": "Agastya is called pot-born",
     "type": "scripture",
     "source": "mahabharata 12.342.51; manas ayodhya.232.cau1 (घटजोनी)",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "At the gods' request he drank up the ocean so that the demons hidden in it could be killed",
     "type": "scripture",
     "source": "mahabharata 3.103.7-3.105.6",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -37,13 +37,13 @@
     "fact": "Gautama's wife, turned to stone by a curse, longs for the dust of his feet",
     "type": "scripture",
     "source": "manas bal.210.do210",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "At the touch of his feet she appears in her own form",
     "type": "scripture",
     "source": "manas bal.211.cha1",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -55,13 +55,13 @@
     "fact": "pilgrims at Prayāga touch the undying banyan",
     "type": "scripture",
     "source": "manas bal.44.cau3",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "the banyan is at Prayāga, and alone stayed above the water in the flood of pralaya",
     "type": "tradition",
     "source": "https://en.wikipedia.org/wiki/Akshayavata",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -73,25 +73,25 @@
     "fact": "Durvāsā, enraged, made a kṛtyā to kill Ambarīṣa",
     "type": "scripture",
     "source": "bhagavata-purana 9.4.43-9.4.46",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "The discus burnt it and chased Durvāsā",
     "type": "scripture",
     "source": "bhagavata-purana 9.4.48-9.4.49",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "The Lord said he is subject to his devotees and sent him to Ambarīṣa",
     "type": "scripture",
     "source": "bhagavata-purana 9.4.63-9.4.71",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "Durvāsā clasped the king's feet, and at the king's prayer the discus grew calm",
     "type": "scripture",
     "source": "bhagavata-purana 9.5.1-9.5.12",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -127,13 +127,19 @@
     "fact": "Śiva took a form half woman and half man, entering his own Śakti",
     "type": "scripture",
     "source": "shiva-purana 3.3.2-3.3.8, 3.3.30",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "Nārada foretells that with Himālaya's daughter Śiva will be Ardhanārīśvara",
     "type": "scripture",
     "source": "shiva-purana 2.3.8.29",
-    "check": null
+    "check": "confirmed"
+   },
+   {
+    "fact": "The Śakti dwells always as half of Śiva's body",
+    "type": "scripture",
+    "source": "manas bal.98.cau2",
+    "check": "confirmed"
    }
   ]
  },
@@ -145,13 +151,19 @@
     "fact": "The eight siddhis, beginning with aṇimā, mahimā and laghimā",
     "type": "scripture",
     "source": "bhagavata-purana 11.15.4-11.15.5; mahabharata 13.145.64d1264",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "The Riddhis and Siddhis came and asked for orders",
     "type": "scripture",
     "source": "manas ayodhya.213.cau4",
-    "check": null
+    "check": "confirmed"
+   },
+   {
+    "fact": "ṛddhi: prosperity, wealth, abundance",
+    "type": "language",
+    "source": "Monier-Williams 1899, ṛddhi",
+    "check": "confirmed"
    }
   ]
  },
@@ -211,25 +223,26 @@
     "fact": "Bāṇāsura was Bali's eldest son, devoted to Śiva, with a thousand arms",
     "type": "scripture",
     "source": "bhagavata-purana 10.62.2-10.62.4",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "Rāvaṇa and Bāṇa slipped away on seeing the bow",
     "type": "scripture",
     "source": "manas bal.250.cau1",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
  "banyan-jata": {
-  "hi": "वनमें रहनेवाले तपस्वी जटा रखते हैं। बरगदका दूध चिपचिपा होता है, उसे बालोंमें लगानेसे जटा बन जाती है। जटा बनाना इस बातकी निशानी है कि अब राजकुमार वनवासीका जीवन शुरू कर रहे हैं।",
-  "en": "Ascetics of the forest wear their hair matted, and the sticky sap of the banyan binds it. By matting his hair the prince shows that his life as a forest dweller has begun.",
+  "hi": "वनमें रहनेवाले तपस्वी जटा रखते हैं। बरगदका दूध बालोंमें लगानेसे वे जुड़कर जटा बन जाते हैं। जटा बनाना इस बातकी निशानी है कि अब राजकुमार वनवासीका जीवन शुरू कर रहे हैं।",
+  "en": "Ascetics of the forest wear their hair matted, and the milky sap of the banyan binds it into locks. By matting his hair the prince shows that his life as a forest dweller has begun.",
   "facts": [
    {
     "fact": "Śrī Rāma has banyan sap brought and makes matted locks with it for himself and Lakṣmaṇa, the mark of an ascetic",
     "type": "scripture",
     "source": "valmiki-ramayana ayodhya.52.68-52.71",
-    "check": null
+    "check": "corrected",
+    "was": "called the sap sticky, which the source does not say"
    }
   ]
  },
@@ -241,25 +254,31 @@
     "fact": "Sagara's sixty thousand sons rushed at Kapila, who reduced them to ashes",
     "type": "scripture",
     "source": "valmiki-ramayana bala.40.23-40.30",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "Bhagīratha's austerities brought the Gaṅgā down, and Śiva received her on his head",
     "type": "scripture",
     "source": "valmiki-ramayana bala.42.12-42.24; bala.43.1-43.10",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "Washed by the Gaṅgā, Sagara's sons went to heaven",
     "type": "scripture",
     "source": "valmiki-ramayana bala.44.1-44.3",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "They were of the Ikṣvāku line of Ayodhyā",
     "type": "scripture",
     "source": "valmiki-ramayana bala.38.2; bala.42.20",
-    "check": null
+    "check": "confirmed"
+   },
+   {
+    "fact": "Sagara and Bhagīratha stand in Rāma's own line",
+    "type": "scripture",
+    "source": "valmiki-ramayana bala.70.37-70.43",
+    "check": "confirmed"
    }
   ]
  },
@@ -271,7 +290,7 @@
     "fact": "Bhṛgu, testing the gods, kicks Viṣṇu's chest; Viṣṇu soothes his feet and bears the mark",
     "type": "scripture",
     "source": "bhagavata-purana 10.89.1-10.89.12",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -301,19 +320,25 @@
     "fact": "the cakora is held to drink moonbeams",
     "type": "tradition",
     "source": "https://www.wisdomlib.org/hinduism/essay/kavyamimamsa-of-rajasekhara-study/d/doc628359.html",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "the cakora is a partridge said to feed on the moon's beams",
     "type": "tradition",
     "source": "https://en.wikipedia.org/wiki/Chakora_(mythology)",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "saints like cakoras drink the moonbeams of Rāma's story",
     "type": "scripture",
     "source": "manas bal.47.cau4",
-    "check": null
+    "check": "confirmed"
+   },
+   {
+    "fact": "it gazes at the moon with unwinking eyes; so the eyes of one who loves are likened to it",
+    "type": "scripture",
+    "source": "manas bal.230.cau2, bal.232.cau3, ayodhya.303.do303",
+    "check": "confirmed"
    }
   ]
  },
@@ -325,19 +350,19 @@
     "fact": "cakravāka pairs suffer separation at night",
     "type": "tradition",
     "source": "https://www.wisdomlib.org/hinduism/essay/kavyamimamsa-of-rajasekhara-study/d/doc628359.html",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "the pair wait in distress for morning",
     "type": "scripture",
     "source": "manas ayodhya.187.cau1",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "the moon brings the cakravāka sorrow",
     "type": "scripture",
     "source": "manas bal.238.cau1",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -346,22 +371,23 @@
   "en": "The cātaka, however thirsty, is said never to drink from a river or a pond; it waits only for the drops that fall from a cloud. So it stands for a love that wants nothing from anyone but the one it loves.",
   "facts": [
    {
-    "fact": "the cātaka drinks only falling rain, never water from the ground",
+    "fact": "the cātaka is said to live on rain-drops",
     "type": "tradition",
-    "source": "https://arunachalagrace.blogspot.com/search/label/hamsa",
-    "check": null
+    "source": "Monier-Williams, cātaka; https://www.wisdomlib.org/hinduism/essay/kavyamimamsa-of-rajasekhara-study/d/doc628359.html",
+    "check": "corrected",
+    "was": "the source was a blog"
    },
    {
     "fact": "it scorns rivers, oceans and lakes",
     "type": "scripture",
     "source": "manas ayodhya.128.cau4",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "its constancy to the cloud is praised",
     "type": "scripture",
     "source": "manas ayodhya.205.cau2",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -373,25 +399,26 @@
     "fact": "the four ages in order",
     "type": "commentary",
     "source": "Gita Press, Śrī Rāmacaritamānasa (manas/meanings/en/gitapress.json), footnote to bal.27.cau1",
-    "check": null
+    "check": "confirmed"
    },
    {
-    "fact": "dharma loses its feet age by age, one left in Kali",
+    "fact": "dharma loses its feet age by age, one left in Kali; Kali is the present age",
     "type": "scripture",
     "source": "bhagavata-purana 1.17.24-1.17.25",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
  "chauk": {
-  "hi": "चौक पूरना यानी शुभ अवसरपर आँगन या द्वारकी जमीनपर आटे, चावल या रंगसे मंगल-आकृतियाँ बनाना। यहाँ उत्सवकी तैयारीमें यही हो रहा है।",
-  "en": "To fill a cauk is to draw auspicious designs on the ground of a courtyard or doorway with flour, rice or colours on a happy occasion. Here it is part of preparing for the festival.",
+  "hi": "चौक पूरना यानी शुभ अवसरपर फर्श या आँगनमें आटे, चावल या रंगसे मंगल-आकृतियाँ बनाना। यहाँ उत्सवकी तैयारीमें यही हो रहा है।",
+  "en": "To fill a cauk is to draw auspicious designs on a floor or in a courtyard with flour, rice or colours on a happy occasion. Here it is part of preparing for the festival.",
   "facts": [
    {
-    "fact": "In Uttar Pradesh chowk-poorana is floor art made with flour and rice for religious and social occasions",
+    "fact": "Chowk-poorana is folk art: designs made with flour, rice and colours on floors and in courtyards at weddings and festivals, in Uttar Pradesh and elsewhere",
     "type": "tradition",
     "source": "https://en.wikipedia.org/wiki/Chowk_poorana",
-    "check": null
+    "check": "corrected",
+    "was": "the doorway: the page says its sources disagree about thresholds"
    }
   ]
  },
@@ -427,25 +454,25 @@
     "fact": "Dakṣa is a son of Brahmā",
     "type": "scripture",
     "source": "bhagavata-purana 3.12.23-3.12.24; 4.1.47",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "Dakṣa gave one of his daughters, Satī, to Śiva",
     "type": "scripture",
     "source": "bhagavata-purana 4.1.47-4.1.48",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "A Prajāpati is a lord of creatures, a progenitor",
     "type": "language",
     "source": "Monier-Williams, prajāpati",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "His enmity to Śiva led to Satī's death",
     "type": "scripture",
     "source": "manas bal.62.cau1-bal.64.cau4",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -457,19 +484,19 @@
     "fact": "Dakṣa invites all but Śiva, with whom he is displeased",
     "type": "scripture",
     "source": "manas bal.60.do60-bal.62.cau2",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "Satī sees no share for Śiva, cannot bear the insult and gives up her body",
     "type": "scripture",
     "source": "manas bal.63.cau2-bal.64.do64",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "Satī of the earlier birth is Pārvatī",
     "type": "scripture",
     "source": "manas uttar.56.cau1",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -498,20 +525,21 @@
   ]
  },
  "dasharatha-indra": {
-  "hi": "राजा दशरथ देवताओं और असुरोंके युद्धमें इन्द्रकी मदद करने गये थे। इसीलिये इन्द्र उन्हें अपना मित्र मानते हैं।",
-  "en": "King Daśaratha had gone to help Indra in a war between the gods and the asuras. That is why Indra holds him as a friend.",
+  "hi": "राजा दशरथ देवताओं और असुरोंके युद्धमें इन्द्रकी मदद करने गये थे। मानस उन्हें इन्द्रका सखा कहता है।",
+  "en": "King Daśaratha had gone to help Indra in a war between the gods and the asuras. The Mānas calls him Indra's friend.",
   "facts": [
    {
     "fact": "Daśaratha went to help Indra in the war of the gods and asuras and fought there",
     "type": "scripture",
     "source": "valmiki-ramayana ayodhya.9.11-9.15",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "the Mānas calls him Indra's friend",
     "type": "scripture",
     "source": "manas ayodhya.91.cau3",
-    "check": null
+    "check": "corrected",
+    "was": "the footnote said the friendship came from that war; no source says so"
    }
   ]
  },
@@ -540,26 +568,33 @@
   ]
  },
  "dhruva": {
-  "hi": "बालक ध्रुव पिताकी गोदमें बैठना चाहते थे; सौतेली माता सुरुचिने कटु वचन कहकर रोक दिया। दुखी होकर वे वनमें गये और तपसे वह अचल स्थान पाया जो ध्रुवतारा कहलाता है।",
+  "hi": "बालक ध्रुव पिताकी गोदमें बैठना चाहते थे; सौतेली माता सुरुचिने कटु वचन कहकर रोक दिया। दुःखी होकर वे वनमें गये और तपसे वह अचल स्थान पाया जो ध्रुवतारा कहलाता है।",
   "en": "The boy Dhruva wanted to sit on his father's lap, and his stepmother Suruci turned him away with cruel words. In his hurt he went to the forest, and by his austerity won the unmoving place known as the Pole Star.",
   "facts": [
    {
     "fact": "Dhruva was turned from his father's lap by Suruci's harsh words",
     "type": "scripture",
     "source": "bhagavata-purana 4.8.9-4.8.14",
-    "check": null
+    "check": "confirmed"
    },
    {
-    "fact": "he won the unmoving place",
+    "fact": "he won the lasting place round which all the stars turn",
     "type": "scripture",
-    "source": "bhagavata-purana 4.9.25",
-    "check": null
+    "source": "bhagavata-purana 4.9.20-4.9.21, 4.9.25; manas bal.26.cau3",
+    "check": "corrected",
+    "was": "the source given (4.9.25) does not say that the stars turn round it"
    },
    {
     "fact": "dhruva is the pole star",
     "type": "language",
     "source": "Monier-Williams, dhruva",
-    "check": null
+    "check": "confirmed"
+   },
+   {
+    "fact": "he went to the forest and practised austerity",
+    "type": "scripture",
+    "source": "bhagavata-purana 4.8.71-4.8.79",
+    "check": "confirmed"
    }
   ]
  },
@@ -570,8 +605,9 @@
    {
     "fact": "The eight gods and their quarters",
     "type": "scripture",
-    "source": "shiva-purana 7.2.25.6-7.2.25.7",
-    "check": null
+    "source": "shiva-purana 7.2.25.6-7.2.25.8",
+    "check": "corrected",
+    "was": "Vāyu (Māruta) in the northwest is in 7.2.25.8"
    }
   ]
  },
@@ -607,13 +643,13 @@
     "fact": "The twelve-syllable mantra is oṃ namo bhagavate vāsudevāya",
     "type": "scripture",
     "source": "bhagavata-purana 6.8.7",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "Nārada gave Dhruva this mantra",
     "type": "scripture",
     "source": "bhagavata-purana 4.8.54",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -625,25 +661,26 @@
     "fact": "Śeṣa carries the earth at Brahmā's command",
     "type": "scripture",
     "source": "mahabharata 1.36.19-1.36.22",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "The elephants of the quarters, the tortoise and Śeṣa hold the earth",
     "type": "scripture",
     "source": "manas bal.260.cau1",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "An elephant stands in each quarter and bears the earth",
     "type": "scripture",
-    "source": "valmiki-ramayana bala.40.13-bala.40.20",
-    "check": null
+    "source": "valmiki-ramayana bala.40.13-bala.40.22",
+    "check": "corrected",
+    "was": "the northern elephant is in 40.22"
    },
    {
     "fact": "Śeṣa, tiring under the load, bites on the tortoise's hard back",
     "type": "scripture",
     "source": "manas sundar.35.cha2",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -672,14 +709,20 @@
    {
     "fact": "There are eight chief siddhis, among them aṇimā, mahimā, laghimā, prāpti and vaśitā",
     "type": "scripture",
-    "source": "bhagavata-purana 11.15.4-11.15.5",
-    "check": null
+    "source": "bhagavata-purana 11.15.4-11.15.5; Gita Press, Śrī Rāmacaritamānasa (manas/meanings/en/gitapress.json), footnote to bal.22.cau2",
+    "check": "confirmed"
    },
    {
     "fact": "aṇimā, mahimā and laghimā are the powers of the body: smallness, greatness, lightness",
     "type": "scripture",
     "source": "bhagavata-purana 11.15.4 (tagare)",
-    "check": null
+    "check": "confirmed"
+   },
+   {
+    "fact": "prāpti is the power of obtaining everything, vaśitā that of subduing all to one's will",
+    "type": "language",
+    "source": "Monier-Williams, prāpti, vaśitā",
+    "check": "confirmed"
    }
   ]
  },
@@ -768,8 +811,14 @@
    {
     "fact": "The four fruits are artha, dharma, kāma and mokṣa",
     "type": "commentary",
-    "source": "manas/meanings/hi/gitapress.json bal.325.do325",
-    "check": null
+    "source": "manas bal.325.do325 (Gita Press)",
+    "check": "confirmed"
+   },
+   {
+    "fact": "They are the four aims of human life",
+    "type": "language",
+    "source": "Monier-Williams 1899, puruṣārtha",
+    "check": "confirmed"
    }
   ]
  },
@@ -799,31 +848,32 @@
     "fact": "Beings are of four kinds: born of the womb, the egg, sweat and the sprout",
     "type": "scripture",
     "source": "bhagavata-purana 2.10.40",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "The four origins and eighty-four lakh species go together in the Mānas",
     "type": "scripture",
     "source": "manas bal.8.cau1",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "Examples of each kind: beasts and men; birds and snakes; lice and other insects; plants",
     "type": "scripture",
     "source": "Manusmṛti 1.43-1.46 (Bühler), https://www.hinduwebsite.com/sacredscripts/Hinduism/dharma/manusmriti_1.asp",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
  "fourfold-army": {
-  "hi": "चतुरंगिणी यानी चार अंगोंवाली सेना: हाथी, घोड़े, रथ और पैदल सिपाही। पुराने समयमें पूरी सेना इसीको कहते थे।",
-  "en": "A fourfold army has four parts: elephants, horses, chariots and foot-soldiers. In old times this was what a complete army meant.",
+  "hi": "चतुरंगिणी यानी चार अंगोंवाली सेना: हाथी, घोड़े, रथ और पैदल सिपाही।",
+  "en": "A fourfold army has four parts: elephants, horses, chariots and foot-soldiers.",
   "facts": [
    {
     "fact": "The fourfold army has elephants, horses, chariots and foot-soldiers",
     "type": "scripture",
     "source": "mahabharata 6.75.14",
-    "check": null
+    "check": "corrected",
+    "was": "the note also said this was what a complete army meant; no source"
    }
   ]
  },
@@ -835,43 +885,46 @@
     "fact": "Seven worlds from Bhū to Satya and seven from Atala to Pātāla",
     "type": "scripture",
     "source": "bhagavata-purana 2.5.36-2.5.41",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
  "gajamukta": {
-  "hi": "पुराना विश्वास है कि हाथीके मस्तकमें मोती होता है। उसीको गजमुक्ता कहते हैं; वह बहुत दुर्लभ और कीमती माना जाता था।",
-  "en": "It is an old belief that a pearl forms in an elephant's forehead. It is called gajamuktā, and was held to be very rare and precious.",
+  "hi": "पुराना विश्वास है कि हाथीके मस्तकमें मोती होता है। उसीको गजमुक्ता कहते हैं। मानस उसे राजाके मुकुटमें सजने योग्य रत्नोंमें गिनता है (बालकाण्ड, दोहा ११)।",
+  "en": "It is an old belief that a pearl forms in an elephant's forehead. It is called gajamuktā. The Mānas counts it among the jewels fit for a king's crown (Bālakāṇḍa, dohā 11).",
   "facts": [
    {
     "fact": "gajamuktā: a pearl supposed to be found in the projections of an elephant's forehead",
     "type": "language",
     "source": "Monier-Williams, s.v. gajamuktā",
-    "check": null
+    "check": "confirmed"
    },
    {
-    "fact": "The Mānas itself speaks of the pearl of the elephant's head",
+    "fact": "The pearl of the elephant's head, like the gem and the ruby, finds its beauty on a king's crown",
     "type": "scripture",
     "source": "manas bal.11.cau1",
-    "check": null
+    "check": "corrected",
+    "was": "“very rare and precious” had no source"
    }
   ]
  },
  "gajamukta-chauk": {
-  "hi": "चौक आँगन या द्वारपर बनायी जानेवाली मंगल-आकृति है, जिसे आम तौरपर आटे या रंगसे पूरते हैं। यहाँ वह गजमुक्तासे बनी है, उस दुर्लभ मोतीसे जो हाथीसे मिलता माना जाता था।",
-  "en": "A cauk is an auspicious design drawn in a courtyard or at a door, usually with flour or colours. Here it is made of gajamuktā, the rare pearls once believed to come from elephants.",
+  "hi": "चौक आँगन या द्वारपर बनायी जानेवाली मंगल-आकृति है, जिसे आम तौरपर आटे या रंगसे पूरते हैं। यहाँ वह गजमुक्तासे बनी है, उस अनमोल मोतीसे जो हाथीसे मिलता माना जाता था।",
+  "en": "A cauk is an auspicious design drawn in a courtyard or at a door, usually with flour or colours. Here it is made of gajamuktā, the priceless pearls once believed to come from elephants.",
   "facts": [
    {
     "fact": "The Bṛhat Saṃhitā, ch. 81, counts pearls born of elephants as priceless and fit for kings",
     "type": "tradition",
     "source": "https://www.wisdomlib.org/hinduism/book/brihat-samhita/d/doc229344.html",
-    "check": null
+    "check": "corrected",
+    "was": "the note called the pearls rare; the source calls them beyond price"
    },
    {
-    "fact": "Cauks are filled in for an auspicious day, with elephant-pearls in the place of the usual powder",
+    "fact": "Cauks are drawn in courtyards and on thresholds with flour and colours on happy occasions; here they are made of elephant-pearls",
     "type": "tradition",
-    "source": "manas bal.288.cau4",
-    "check": null
+    "source": "https://en.wikipedia.org/wiki/Chowk_poorana; manas bal.288.cau4",
+    "check": "corrected",
+    "was": "the usual powder was cited to the Mānas verse, which does not mention it"
    }
   ]
  },
@@ -883,13 +936,13 @@
     "fact": "Viṣṇu's toenail breaks the shell of the universe and the stream that washes his foot comes down",
     "type": "scripture",
     "source": "bhagavata-purana 5.17.1",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "The water that washed his foot became the Gaṅgā",
     "type": "scripture",
     "source": "bhagavata-purana 8.21.4",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -961,19 +1014,19 @@
     "fact": "Himālaya has an unmoving form and can take a divine one",
     "type": "scripture",
     "source": "shiva-purana 2.3.31.3-2.3.31.4",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "The mountains came to Pārvatī's wedding in divine forms, with wives and sons",
     "type": "scripture",
     "source": "shiva-purana 2.3.37.21-2.3.37.35",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "Mainā (Menā) is Himālaya's wife",
     "type": "scripture",
     "source": "shiva-purana 2.3.1.5; manas bal.68.cau2",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -1008,14 +1061,14 @@
    {
     "fact": "Meghanāda binds Indra by māyā and takes him to Laṅkā",
     "type": "scripture",
-    "source": "valmiki-ramayana uttara.29.28-uttara.30.1",
-    "check": null
+    "source": "valmiki-ramayana uttara.29.28-uttara.29.29; uttara.29.41",
+    "check": "confirmed"
    },
    {
     "fact": "Brahmā names him Indrajit",
     "type": "scripture",
     "source": "valmiki-ramayana uttara.30.5",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -1056,20 +1109,21 @@
   ]
  },
  "jaya-vijaya": {
-  "hi": "जय और विजय वैकुण्ठके द्वारपाल थे। उन्होंने सनक आदि चार मुनियोंको बालक समझकर भीतर जानेसे रोक दिया। मुनियोंके शापसे उन्हें वैकुण्ठ छोड़कर तीन बार असुर-योनिमें जन्म लेना पड़ा।",
-  "en": "Jaya and Vijaya kept the gate of Vaikuṇṭha. Taking Sanaka and his three brother sages for children, they stopped them from going in. By the sages' curse they had to leave Vaikuṇṭha and be born three times among demonic beings.",
+  "hi": "जय और विजय वैकुण्ठके द्वारपाल थे। उन्होंने सनक आदि चार मुनियोंको बालक समझकर भीतर जानेसे रोक दिया। मुनियोंके शापसे उन्हें असुर होकर गिरना पड़ा; तीन जन्मोंके बाद ही वे वैकुण्ठ लौट सकते थे।",
+  "en": "Jaya and Vijaya kept the gate of Vaikuṇṭha. Taking Sanaka and his three brother sages for children, they stopped them from going in. By the sages' curse they fell and became asuras, and could return to Vaikuṇṭha only after three births.",
   "facts": [
    {
     "fact": "Jaya and Vijaya, Viṣṇu's door-keepers, stopped Sanaka and his brothers, taking them for children",
     "type": "scripture",
-    "source": "bhagavata-purana 7.1.35-7.1.36; 3.15.30-3.16.2",
-    "check": null
+    "source": "bhagavata-purana 7.1.35-7.1.36; 3.15.30; 3.16.2",
+    "check": "confirmed"
    },
    {
     "fact": "The sages cursed them to demonic birth, to return after three births",
     "type": "scripture",
     "source": "bhagavata-purana 7.1.37-7.1.38",
-    "check": null
+    "check": "corrected",
+    "was": "the note said all three births were among demonic beings; in the third they were kṣatriyas (7.1.45)"
    }
   ]
  },
@@ -1098,20 +1152,20 @@
   ]
  },
  "journey-omens": {
-  "hi": "पुराने विश्वासमें यात्रापर निकलते समय कुछ चीजोंका दिखना शुभ शकुन है। बालकाण्डके दोहा ३०३ की चार चौपाइयोंमें ऐसे ही शकुन गिनाये हैं: बायीं ओर नीलकण्ठ और श्यामा, दाहिनी ओर कौआ और हिरन, और नेवला, लोमड़ी, दूध पिलाती गाय, दही, मछली और विद्वान् ब्राह्मण।",
-  "en": "In the old belief certain sights are good omens for one setting out on a journey. The four caupāīs of dohā 303 in the Bālakāṇḍa list them: a blue jay and a śyāmā bird on the left, a crow and deer on the right, and a mongoose, a fox, a cow suckling her calf, curd, fish and learned Brahmins.",
+  "hi": "पुराने विश्वासमें यात्रापर निकलते समय कुछ चीजोंका दिखना शुभ शकुन है। बालकाण्डके दोहा ३०३ की चार चौपाइयोंमें ऐसे ही शकुन गिनाये हैं: बायीं ओर नीलकण्ठ और श्यामा, दाहिनी ओर कौआ और हिरन, और नेवला, घड़ा और बालक लिये स्त्री, लोमड़ी, दूध पिलाती गाय, दही, मछली और विद्वान् ब्राह्मण।",
+  "en": "In the old belief certain sights are good omens for one setting out on a journey. The four caupāīs of dohā 303 in the Bālakāṇḍa list them: a blue jay and a śyāmā bird on the left, a crow and deer on the right, and a mongoose, a woman with a pitcher and a child, a fox, a cow suckling her calf, curd, fish and learned Brahmins.",
   "facts": [
    {
     "fact": "The omens listed, called givers of good fortune",
     "type": "scripture",
     "source": "manas bal.303.cau1-bal.303.do303",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "A blue jay, a married woman, a cow and curd are held good omens for a journey",
     "type": "tradition",
     "source": "https://www.tripoto.com/trip/7-602575c74d3df",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -1123,43 +1177,43 @@
     "fact": "Daśaratha was wounded and fainted in the war of the gods and asuras; Kaikeyī took him away and saved him",
     "type": "scripture",
     "source": "valmiki-ramayana ayodhya.9.11-9.16",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "he gave her two boons, and she said she would ask when she wished",
     "type": "scripture",
     "source": "valmiki-ramayana ayodhya.9.18",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "the Mānas too says the two boons lay in the king's keeping",
     "type": "scripture",
     "source": "manas ayodhya.22.cau3",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
  "kakabhushundi": {
-  "hi": "काकभुशुण्डिजी कौएके शरीरमें रहनेवाले बड़े रामभक्त हैं। वे नील पर्वतपर पक्षियोंको रामकथा सुनाते हैं; वहीं गरुड़जीने उनसे यह कथा सुनी। उनकी कहानी उत्तरकाण्डमें है (दोहा ६२ से आगे)।",
-  "en": "Kākabhuśuṇḍi is a great devotee of Śrī Rāma who lives in the body of a crow. On a blue mountain he tells the story of Rāma to the birds, and there Garuḍa heard it from him. His own story is in the Uttarakāṇḍa (from dohā 62).",
+  "hi": "काकभुशुण्डिजी कौएके शरीरमें रहनेवाले बड़े रामभक्त हैं। वे नील पर्वतपर पक्षियोंको रामकथा सुनाते हैं; वहीं गरुड़जीने उनसे यह कथा सुनी। उनका वर्णन उत्तरकाण्डमें है (दोहा ६२ से आगे)।",
+  "en": "Kākabhuśuṇḍi is a great devotee of Śrī Rāma who lives in the body of a crow. On a blue mountain he tells the story of Rāma to the birds, and there Garuḍa heard it from him. The Uttarakāṇḍa tells of him (from dohā 62).",
   "facts": [
    {
     "fact": "Kākabhuśuṇḍi lives on a blue mountain in the north and tells Rāma's story to the birds",
     "type": "scripture",
     "source": "manas uttar.62.cau1-uttar.62.cau2",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "Garuḍa went to him and asked to hear the story",
     "type": "scripture",
     "source": "manas uttar.63.cau1-uttar.64.cau2",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "He has the body of a crow",
     "type": "scripture",
     "source": "manas uttar.112.cau8; uttar.114.cau8",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -1195,7 +1249,7 @@
     "fact": "A thousand rounds of the four ages are one day of Brahmā, called a kalpa",
     "type": "scripture",
     "source": "bhagavata-purana 12.4.2",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -1225,13 +1279,19 @@
     "fact": "Kāma has a flower bow, five arrows of flowers and a banner marked with a fish",
     "type": "scripture",
     "source": "shiva-purana 2.2.2.24-2.2.2.29",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "Rati is Kāma's wife",
     "type": "scripture",
     "source": "bhagavata-purana 10.55.7; manas bal.87.cha1",
-    "check": null
+    "check": "confirmed"
+   },
+   {
+    "fact": "Mīnaketu and Jhaṣaketu, fish-bannered, are names of Kāma",
+    "type": "language",
+    "source": "Monier-Williams, mīnaketu; manas bal.83.cau4",
+    "check": "confirmed"
    }
   ]
  },
@@ -1243,13 +1303,13 @@
     "fact": "Śiva teaches the Rāma mantra in Kāśī as the means of liberation",
     "type": "scripture",
     "source": "manas bal.19.cau2",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "Beings who die in Kāśī reach the supreme state, by the glory of the name Rāma that Śiva teaches",
     "type": "scripture",
     "source": "manas bal.46.cau2-bal.46.cau3",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -1261,13 +1321,19 @@
     "fact": "Khara and Dūṣaṇa attack to avenge Śūrpaṇakhā and are slain with their army",
     "type": "scripture",
     "source": "manas aranya.18.cau1-aranya.20.do20क",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "They were fourteen thousand and Śrī Rāma was alone",
     "type": "scripture",
     "source": "manas aranya.20.cha4",
-    "check": null
+    "check": "confirmed"
+   },
+   {
+    "fact": "Śūrpaṇakhā, her nose and ears cut off, calls them her brothers",
+    "type": "scripture",
+    "source": "manas aranya.18.cau1",
+    "check": "confirmed"
    }
   ]
  },
@@ -1309,13 +1375,13 @@
     "fact": "Lakṣmī appears from the churned ocean",
     "type": "scripture",
     "source": "bhagavata-purana 8.8.8",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "She chooses Viṣṇu and garlands him",
     "type": "scripture",
     "source": "bhagavata-purana 8.8.23-8.8.24",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -1363,7 +1429,7 @@
     "fact": "sūta: a royal herald or bard who proclaimed the heroic actions of the king and his ancestors; māgadha: a king's professional bard, named together with sūta and bandin",
     "type": "language",
     "source": "Monier-Williams, s.v. sūta (3), māgadha, vandin",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -1387,19 +1453,20 @@
  },
  "manja-froth": {
   "hi": "मान्यता है कि पहली बरसातके पानीका फेन (माँजा) मछलीको लग जाय तो वह बेसुध होकर तड़पती है।",
-  "en": "It is believed that the froth on the water of the first rains is like poison to a fish: once it takes it in, the fish reels and writhes.",
+  "en": "It is believed that when the froth on the water of the first rains gets to a fish, the fish loses its senses and writhes.",
   "facts": [
    {
     "fact": "a fish reels when it has eaten the froth of the first rains",
     "type": "scripture",
     "source": "manas ayodhya.54.cau2",
-    "check": null
+    "check": "corrected",
+    "was": "the English called the froth a poison; the sources say only that the fish is stupefied"
    },
    {
     "fact": "mājā is the early rain water that affects the fish",
     "type": "commentary",
     "source": "Gita Press, manas ayodhya.153.cau3",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -1411,13 +1478,13 @@
     "fact": "Manu asks that his life depend on the Lord as a fish's on water, and the Lord grants it",
     "type": "scripture",
     "source": "manas bal.151.cau3-151.cau4",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "the Lord tells him he will be king of Avadh and have the Lord as his son",
     "type": "scripture",
     "source": "manas bal.151.so151",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -1471,13 +1538,13 @@
     "fact": "Nārāyaṇa and Nara are an incarnation of the Lord, famed for austerity",
     "type": "scripture",
     "source": "bhagavata-purana 2.7.6; mahabharata 12.334.9",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "They practise austerities at Badarī for the good of the world",
     "type": "scripture",
     "source": "bhagavata-purana 3.4.22; mahabharata 12.334.10",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -1531,7 +1598,7 @@
     "fact": "the nine rasas",
     "type": "commentary",
     "source": "Gita Press, Śrī Rāmacaritamānasa (manas/meanings/en/gitapress.json), footnote to bal.37.cau5",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -1543,7 +1610,7 @@
     "fact": "Neti neti is the teaching about Brahman, and there is no better way to point to it",
     "type": "scripture",
     "source": "brihadaranyaka-upanishad 2.3.6",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -1567,13 +1634,13 @@
     "fact": "There is no difference between saguṇa and nirguṇa; the formless takes form through the devotee's love",
     "type": "scripture",
     "source": "manas bal.116.cau1",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "The likeness of water, ice and hail",
     "type": "scripture",
     "source": "manas bal.116.cau2",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -1585,13 +1652,13 @@
     "fact": "Mandara was the rod and Vāsuki the rope in churning the sea of milk for nectar",
     "type": "scripture",
     "source": "bhagavata-purana 8.6.23 (verses 22-23)",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "The mountain sank; the Lord as a tortoise raised it",
     "type": "scripture",
     "source": "bhagavata-purana 8.7.6-8.7.8; 1.3.16",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -1603,7 +1670,13 @@
     "fact": "The day has four praharas from sunrise and the night four from sunset, each about three hours",
     "type": "history",
     "source": "https://en.wikipedia.org/wiki/Prahara",
-    "check": null
+    "check": "confirmed"
+   },
+   {
+    "fact": "A prahara is the eighth part of a day, about three hours",
+    "type": "language",
+    "source": "Monier-Williams 1899, prahara",
+    "check": "confirmed"
    }
   ]
  },
@@ -1645,25 +1718,25 @@
     "fact": "Paraśurāma was the youngest son of Jamadagni",
     "type": "scripture",
     "source": "bhagavata-purana 9.15.13",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "He is an incarnation of the Lord who destroyed the Kṣatriyas",
     "type": "scripture",
     "source": "bhagavata-purana 1.3.20; 2.7.22",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "He is a disciple of Śiva",
     "type": "scripture",
     "source": "mahabharata 7.132.1",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "He calls the breaker of the bow an enemy of his guru",
     "type": "scripture",
     "source": "manas bal.275.cau3",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -1675,13 +1748,14 @@
     "fact": "The women of the bride's side perform the bridegroom's āratī at the door when the procession arrives; the lamp is moved to drive away evil spirits",
     "type": "tradition",
     "source": "https://rekhtadictionary.com/meaning-of-parachhnaa?lang=hi",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "Menā came to the door with the other women and a lamp for Śiva's āratī",
     "type": "scripture",
-    "source": "shiva-purana 2.3.46.3, 2.3.46.16",
-    "check": null
+    "source": "shiva-purana 2.3.46.3, 2.3.46.13",
+    "check": "corrected",
+    "was": "the āratī is done in 2.3.46.13, not 2.3.46.16"
    }
   ]
  },
@@ -1692,14 +1766,21 @@
    {
     "fact": "Hiraṇyakaśipu tried to kill Prahlāda with elephants, poison and by throwing him from mountains",
     "type": "scripture",
-    "source": "bhagavata-purana 7.5.44",
-    "check": null
+    "source": "bhagavata-purana 7.5.43-7.5.44 (hi)",
+    "check": "corrected",
+    "was": "the source given was 7.5.44 alone; elephants, poison and the mountain are in 7.5.43"
    },
    {
     "fact": "the Lord appeared as the Man-Lion and slew him",
     "type": "scripture",
     "source": "bhagavata-purana 7.8.18-7.8.30",
-    "check": null
+    "check": "confirmed"
+   },
+   {
+    "fact": "he chanted the Name and the Lord protected him",
+    "type": "scripture",
+    "source": "manas bal.26.cau2, bal.27.do27",
+    "check": "confirmed"
    }
   ]
  },
@@ -1711,25 +1792,25 @@
     "fact": "Pulastya is a son of Brahmā",
     "type": "scripture",
     "source": "valmiki-ramayana uttara.2.4",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "Viśravā is Pulastya's son",
     "type": "scripture",
     "source": "valmiki-ramayana uttara.3.1",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "Viśravā is the father of Kaikasī's sons, Rāvaṇa and Vibhīṣaṇa among them",
     "type": "scripture",
-    "source": "valmiki-ramayana uttara.9.20-35",
-    "check": null
+    "source": "valmiki-ramayana uttara.9.26-uttara.9.35",
+    "check": "confirmed"
    },
    {
     "fact": "Rāvaṇa is Pulastya's grandson",
     "type": "scripture",
     "source": "manas lanka.20.cau2",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -1741,13 +1822,13 @@
     "fact": "Puṣpaka belonged to Kubera, the elder brother; Rāvaṇa took it in battle; it moves at will",
     "type": "scripture",
     "source": "valmiki-ramayana yuddha.121.10",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "Rāvaṇa attacks Kubera and wins the Puṣpaka",
     "type": "scripture",
     "source": "manas bal.179.cau4",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -1759,7 +1840,13 @@
     "fact": "Rāhu, disguised among the gods, drank nectar; the sun and moon exposed him; Hari cut off his head, which became immortal and attacks them at new and full moon",
     "type": "scripture",
     "source": "bhagavata-purana 8.9.24-8.9.26",
-    "check": null
+    "check": "confirmed"
+   },
+   {
+    "fact": "Rāhu's seizing of the sun and moon is what is held to cause eclipses",
+    "type": "language",
+    "source": "Monier-Williams 1899, rāhu",
+    "check": "confirmed"
    }
   ]
  },
@@ -1800,32 +1887,32 @@
   ]
  },
  "ravana-kailasa": {
-  "hi": "रावणने कैलासको हाथोंपर उठा लिया था। तब शिवजीने पैरके अँगूठेसे पर्वतको दबाया और रावणकी भुजाएँ नीचे पिस गयीं; बहुत समयतक स्तुति करनेपर ही वह छूटा। अपनी बड़ाईमें वह यह हिस्सा नहीं बताता।",
-  "en": "Rāvaṇa had once lifted Kailāsa on his hands. Śiva pressed the mountain down with his toe and Rāvaṇa's arms were crushed beneath it; only after long praise of Śiva was he freed. In his boasting he leaves this part out.",
+  "hi": "रावणने कैलासको हाथोंपर उठा लिया था। तब शिवजीने पैरके अँगूठेसे पर्वतको दबाया और रावणकी भुजाएँ नीचे पिस गयीं; बहुत समयतक स्तुति करनेपर ही वह छूटा। इस बलकी डींग मारते समय वह यह हिस्सा नहीं बताता।",
+  "en": "Rāvaṇa had once lifted Kailāsa on his hands. Śiva pressed the mountain down with his toe and Rāvaṇa's arms were crushed beneath it; only after long praise of Śiva was he freed. When he boasts of this feat, he leaves that part out.",
   "facts": [
    {
     "fact": "Rāvaṇa put his arms under the mountain and lifted it",
     "type": "scripture",
     "source": "valmiki-ramayana uttara.16.25",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "Śiva pressed it with his great toe and crushed Rāvaṇa's arms",
     "type": "scripture",
-    "source": "valmiki-ramayana uttara.16.27-16.29",
-    "check": null
+    "source": "valmiki-ramayana uttara.16.27-uttara.16.29",
+    "check": "confirmed"
    },
    {
     "fact": "He praised Śiva for a thousand years and was released",
     "type": "scripture",
-    "source": "valmiki-ramayana uttara.16.34-16.37",
-    "check": null
+    "source": "valmiki-ramayana uttara.16.34-uttara.16.37",
+    "check": "confirmed"
    },
    {
     "fact": "The Mānas passages where he boasts of Kailāsa do not mention the crushing",
     "type": "scripture",
-    "source": "manas lanka.22.do22ख, lanka.25.cau1, lanka.28.cau4",
-    "check": null
+    "source": "manas lanka.22.do22ख; lanka.25.cau1; lanka.28.cau4",
+    "check": "confirmed"
    }
   ]
  },
@@ -1834,16 +1921,17 @@
   "en": "It is an old belief that a throbbing on the right side of a man's body, or on the left side of a woman's, foretells something good.",
   "facts": [
    {
-    "fact": "Śrī Rāma takes the throbbing of his right eye as a sign of success",
+    "fact": "Śrī Rāma takes the throbbing of his right eye, and of his right arm, as a sign of victory",
     "type": "scripture",
-    "source": "valmiki-ramayana yuddha.4.7; aranya.24.7",
-    "check": null
+    "source": "valmiki-ramayana yuddha.4.7; aranya.24.7-24.8",
+    "check": "corrected",
+    "was": "the fact named only the right eye; aranya.24.7 is the right arm"
    },
    {
     "fact": "Sītā's left side throbs as a good omen",
     "type": "scripture",
     "source": "manas bal.236.so236; sundar.35.cau3",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -1855,13 +1943,13 @@
     "fact": "Sahasrabāhu had Jamadagni's wish-granting cow carried off by force",
     "type": "scripture",
     "source": "bhagavata-purana 9.15.23-9.15.26",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "Paraśurāma cut off his thousand arms and killed him",
     "type": "scripture",
     "source": "mahabharata 3.116.24-3.116.25; bhagavata-purana 9.15.34-9.15.36",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -1896,20 +1984,22 @@
    {
     "fact": "The seven sages of the present manvantara",
     "type": "scripture",
-    "source": "bhagavata-purana 8.13.5; shiva-purana 5.34.38",
-    "check": null
+    "source": "bhagavata-purana 8.13.5; shiva-purana 5.34.34",
+    "check": "corrected",
+    "was": "5.34.38 speaks of a future age"
    },
    {
     "fact": "Each manvantara has its own seven sages",
     "type": "scripture",
-    "source": "shiva-purana 5.34.30, 5.34.63, 5.34.68",
-    "check": null
+    "source": "shiva-purana 5.34.9-5.34.10, 5.34.24, 5.34.28-5.34.29, 5.34.67-5.34.68",
+    "check": "corrected",
+    "was": "5.34.30 and 5.34.63 do not name the sages"
    },
    {
     "fact": "They are identified with the seven stars of the Great Bear (Big Dipper)",
     "type": "tradition",
     "source": "https://en.wikipedia.org/wiki/Saptarshi",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -1939,31 +2029,31 @@
     "fact": "the gem is on the serpent's head",
     "type": "scripture",
     "source": "manas bal.11.cau1",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "a snake cannot live without its gem",
     "type": "scripture",
     "source": "manas bal.151.cau3",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "without its gem it suffers",
     "type": "scripture",
     "source": "manas ayodhya.40.cau1",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
  "seven-seas": {
-  "hi": "पुराणोंके अनुसार पृथ्वीपर सात द्वीप हैं, और हर द्वीपको एक समुद्र घेरे है: खारे पानी, गन्नेके रस, मदिरा, घी, दूध, मट्ठे और मीठे पानीका। सातों समुद्र यानी सारी पृथ्वी।",
-  "en": "In the Purāṇas the earth has seven continents, each ringed by a sea: of salt water, sugarcane juice, wine, ghee, milk, buttermilk and fresh water. The seven seas mean the whole earth.",
+  "hi": "पुराणोंके अनुसार पृथ्वीपर सात द्वीप हैं, और हर द्वीपको एक समुद्र घेरे है: खारे पानी, गन्नेके रस, मदिरा, घी, दूध, मट्ठे और मीठे पानीका। सातों द्वीप या सातों समुद्र यानी सारी पृथ्वी।",
+  "en": "In the Purāṇas the earth has seven continents, each ringed by a sea: of salt water, sugarcane juice, wine, ghee, milk, buttermilk and fresh water. The seven continents, or the seven seas, mean the whole earth.",
   "facts": [
    {
     "fact": "The seven continents and the seven seas around them",
     "type": "scripture",
     "source": "bhagavata-purana 5.1.32-5.1.33",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -1993,13 +2083,13 @@
     "fact": "Śeṣa has a thousand mouths and sings the Lord's virtues without reaching their end",
     "type": "scripture",
     "source": "bhagavata-purana 2.7.41",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "The Mānas says of other things too that Śeṣa with his thousand mouths could not describe them",
     "type": "scripture",
     "source": "manas bal.331.cau4; ayodhya.139.cau3",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -2011,19 +2101,19 @@
     "fact": "Śiva's bow was left in trust with Janaka's forefather Devarāta",
     "type": "scripture",
     "source": "valmiki-ramayana bala.66.8-66.14",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "Sītā appeared from the furrow as Janaka ploughed the sacrificial ground",
     "type": "scripture",
     "source": "valmiki-ramayana bala.66.14",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "Janaka's vow in the Mānas: whoever breaks the bow wins Sītā",
     "type": "scripture",
     "source": "manas bal.250.cau2",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -2052,14 +2142,15 @@
    {
     "fact": "Gaṅgā fell on Śiva's head and was held in his matted hair",
     "type": "scripture",
-    "source": "valmiki-ramayana bala.43.6-bala.43.9",
-    "check": null
+    "source": "valmiki-ramayana bala.43.3-bala.43.9",
+    "check": "corrected",
+    "was": "the descent begins before 43.6"
    },
    {
     "fact": "Śiva drank the poison of the churned ocean out of compassion, and his throat turned blue",
     "type": "scripture",
     "source": "bhagavata-purana 8.7.36-8.7.43",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -2095,19 +2186,19 @@
     "fact": "Śuka, the son of Vyāsa, told the Bhāgavata to Parīkṣit",
     "type": "scripture",
     "source": "bhagavata-purana 1.19.40",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "Sanaka, Sanandana, Sanātana and Sanatkumāra are sons of Brahmā, vowed to celibacy",
     "type": "scripture",
-    "source": "bhagavata-purana 3.12.4-3.12.5",
-    "check": null
+    "source": "bhagavata-purana 3.12.3-3.12.5 (made from his mind)",
+    "check": "confirmed"
    },
    {
     "fact": "they look like children of five or six years",
     "type": "scripture",
     "source": "bhagavata-purana 7.1.36; manas uttar.32.cau2",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -2160,38 +2251,38 @@
    {
     "fact": "while Janaka ploughed the sacrificial ground a girl rose from the furrow and was named Sītā after it; he raised her",
     "type": "scripture",
-    "source": "valmiki-ramayana bala.66.14",
-    "check": null
+    "source": "valmiki-ramayana bala.66.12-66.14",
+    "check": "confirmed"
    },
    {
     "fact": "Sītā came up out of the earth at the plough's tip",
     "type": "scripture",
     "source": "valmiki-ramayana sundara.16.16",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
  "six-tastes": {
-  "hi": "छः रस हैं: मीठा, खट्टा, नमकीन, कड़वा, तीखा और कसैला। भोजनके चार प्रकार हैं: चबाकर खानेका (भक्ष्य), बिना चबाये खानेका (भोज्य), चाटनेका (लेह्य) और चूसनेका (चोष्य)। यानी भोजमें कुछ भी छूटा नहीं था।",
-  "en": "The six tastes are sweet, sour, salty, bitter, pungent and astringent. The four kinds of food are what is chewed, what is eaten without chewing, what is licked and what is sucked. In short, nothing was missing from the feast.",
+  "hi": "छः रस हैं: मीठा, खट्टा, नमकीन, कड़वा, तीखा और कसैला। भोजनके चार प्रकार हैं: चबाकर खानेका (भक्ष्य), बिना चबाये खानेका (भोज्य), चाटनेका (लेह्य) और चूसनेका (चोष्य)।",
+  "en": "The six tastes are sweet, sour, salty, bitter, pungent and astringent. The four kinds of food are what is chewed, what is eaten without chewing, what is licked and what is sucked.",
   "facts": [
    {
     "fact": "The six tastes are sweet, salty, bitter, astringent, sour and pungent",
     "type": "scripture",
     "source": "mahabharata 12.184.31",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "The four kinds of food are bhakṣya, bhojya, lehya and coṣya",
     "type": "scripture",
-    "source": "bhagavata-purana 10.23.20",
-    "check": null
+    "source": "mahabharata 12.47.73; bhagavata-purana 4.19.9 (Hindi)",
+    "check": "confirmed"
    },
    {
     "fact": "bhakṣya needs chewing, bhojya is eaten without chewing, lehya is licked, coṣya is sucked",
     "type": "language",
     "source": "Monier-Williams 1899, bhakṣya, bhojya, lehya, coṣya",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -2232,20 +2323,20 @@
    {
     "fact": "Vivasvān (the Sun) had a son Manu, and Manu a son Ikṣvāku",
     "type": "scripture",
-    "source": "valmiki-ramayana ayodhya.110.6",
-    "check": null
+    "source": "valmiki-ramayana ayodhya.110.6, bala.70.20-70.21",
+    "check": "confirmed"
    },
    {
     "fact": "Ikṣvāku was the first king of Ayodhyā; the line runs through Raghu to Daśaratha",
     "type": "scripture",
     "source": "valmiki-ramayana bala.70.21-70.43",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "guru here means the elder, the root ancestor",
     "type": "commentary",
     "source": "manas (Gita Press meaning) ayodhya.37.cau2",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -2257,13 +2348,13 @@
     "fact": "Svāti is the asterism favourable to the forming of pearls in the shell",
     "type": "commentary",
     "source": "Gita Press, Śrī Rāmacaritamānasa (manas/meanings/en/gitapress.json), meaning of bal.11.cau4",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "pearls come above all from oyster shells",
     "type": "language",
     "source": "Apte, muktā",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -2275,19 +2366,19 @@
     "fact": "svayaṃvara: the choosing of a husband by a princess at a public assembly of suitors",
     "type": "language",
     "source": "Monier-Williams, s.v. svayaṃvara",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "At Draupadī's svayaṃvara a test of archery was set",
     "type": "scripture",
     "source": "mahabharata 1.184.34-1.184.36",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "Sītā's test was breaking the bow",
     "type": "scripture",
     "source": "manas bal.250.cau2",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -2299,25 +2390,26 @@
     "fact": "The swan takes the milk and leaves the water; so the saints take virtue and leave fault",
     "type": "scripture",
     "source": "manas bal.6.do6; ayodhya.232.cau3",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
  "tarpan": {
-  "hi": "मरे हुए पितरोंको उनके वंशज जल चढ़ाते हैं; इसे तर्पण या जलांजलि कहते हैं। मान्यता है कि इसके बिना पितरोंकी दुर्गति होती है। इसलिये जल देनेवाला कोई न रहे, यह वंश मिट जानेका सबसे कड़ा शाप है।",
-  "en": "Descendants offer water to their dead forefathers, a rite called tarpaṇa. It is held that without it the forefathers fall into a wretched state. So to be left with no one to give water is the harshest way of saying that a line will end.",
+  "hi": "मरे हुए पितरोंको उनके वंशज जल चढ़ाते हैं; इसे तर्पण या जलांजलि कहते हैं। मान्यता है कि इसके बिना पितरोंकी दुर्गति होती है। “जल देनेवाला कोई न रहे” यानी पूरा वंश मिट जाय।",
+  "en": "Descendants offer water to their dead forefathers, a rite called tarpaṇa. It is held that without it the forefathers fall into a wretched state. To have no one left to offer water means that the whole line is wiped out.",
   "facts": [
    {
     "fact": "Forefathers deprived of the offerings of food and water fall",
     "type": "scripture",
     "source": "mahabharata 6.25.42 (Bhagavad Gītā 1.42)",
-    "check": null
+    "check": "corrected",
+    "was": "the note called it the harshest of curses; no source"
    },
    {
     "fact": "Tarpaṇa of the forefathers is done with water",
     "type": "scripture",
     "source": "mahabharata 13.92.2; 13.92.16",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -2329,19 +2421,19 @@
     "fact": "Suffering is of three kinds, ādhyātmika, ādhidaivika and ādhibhautika",
     "type": "scripture",
     "source": "bhagavata-purana 4.29.32",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "The three are named as of the body, of the gods and of other beings",
     "type": "scripture",
     "source": "manas uttar.21.cau1",
-    "check": null
+    "check": "confirmed"
    },
    {
-    "fact": "The senses: of oneself; from the gods or fate; from living beings",
+    "fact": "The senses: of oneself; from the gods or fate; from living beings; ādhidaivika includes what comes of the atmosphere, ādhyātmika what comes of body and mind",
     "type": "language",
     "source": "sanskrit_dict.py look AdhyAtmika, AdhidEvika, ADiBOtika",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -2425,13 +2517,13 @@
     "fact": "Maya builds cities of gold, silver and iron for the three brothers",
     "type": "scripture",
     "source": "shiva-purana 2.5.1.59",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "Śiva's arrow burns the three asuras and their cities",
     "type": "scripture",
     "source": "shiva-purana 2.5.10.27-2.5.10.29",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -2443,7 +2535,13 @@
     "fact": "The Gaṅgā and Yamunā meet at the Sangam, and the unseen Sarasvatī is believed to run underground and join them",
     "type": "tradition",
     "source": "https://prayagraj.nic.in/places-of-interest/",
-    "check": null
+    "check": "confirmed"
+   },
+   {
+    "fact": "triveṇī: the meeting of the Gaṅgā, the Yamunā and the underground Sarasvatī; veṇī: a braid, a stream",
+    "type": "language",
+    "source": "Monier-Williams 1899, triveṇī, veṇī",
+    "check": "confirmed"
    }
   ]
  },
@@ -2544,20 +2642,21 @@
   ]
  },
  "valmiki-ulta-nam": {
-  "hi": "परम्परा बताती है कि वाल्मीकिजी पहले राहगीरोंको लूटते थे। सप्तर्षियोंने उन्हें रामनाम जपनेको कहा, पर उनके मुँहसे ‘राम’ न निकला। तब उन्होंने उलटा ‘मरा, मरा’ जपा, जो जपते-जपते ‘राम, राम’ बन जाता है, और वे महान् ऋषि हो गये।",
-  "en": "Tradition says that Vālmīki once robbed travellers. The seven sages told him to repeat Rāma's name, but he could not bring himself to say it. So he said it backwards, marā, marā, which turns into Rāma, Rāma as it is repeated, and he became a great seer.",
+  "hi": "अध्यात्मरामायणमें कथा है कि वाल्मीकिजी पहले राहगीरोंको लूटते थे। सात मुनियोंने उन्हें रामनामके अक्षर उलटकर “मरा” जपनेको कहा। “मरा, मरा” जपते-जपते “राम, राम” बन जाता है, और इसी जपसे वे महान् ऋषि हो गये।",
+  "en": "The Adhyātma Rāmāyaṇa tells that Vālmīki once robbed travellers. Seven sages told him to repeat Rāma's name with its syllables reversed, as marā. Said over and over, marā, marā turns into Rāma, Rāma, and by this repetition he became a great seer.",
   "facts": [
    {
-    "fact": "Vālmīki, once a robber, was told by seven sages to chant the name reversed, and became a saint",
-    "type": "tradition",
-    "source": "https://www.hindu-blog.com/2013/04/story-of-mara-and-sage-valmiki-chanting.html",
-    "check": null
+    "fact": "Vālmīki lived as a thief and tried to rob seven sages; they told him to repeat the Name reversed, marā; by it he became a great seer",
+    "type": "scripture",
+    "source": "Adhyātma Rāmāyaṇa, Ayodhyākāṇḍa 6.64-6.88 (the Name reversed: 6.80), https://sanskritdocuments.org/doc_raama/adhyaatmaRamAyo.html",
+    "check": "corrected",
+    "was": "a blog, which added that he could not bring himself to say Rāma; in the scripture the sages themselves give him the reversed Name"
    },
    {
     "fact": "He was purified by repeating the reversed name (marā, marā)",
     "type": "commentary",
     "source": "manas bal.19.cau3 (Gita Press, hi)",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -2569,19 +2668,19 @@
     "fact": "Vāmana asked Bali for three paces of land",
     "type": "scripture",
     "source": "bhagavata-purana 8.19.16",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "Two steps covered the whole world, and Bali was bound",
     "type": "scripture",
     "source": "bhagavata-purana 8.21.26-8.21.29",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "The Lord sent him to live and rule in Sutala, one of the lower worlds",
     "type": "scripture",
     "source": "bhagavata-purana 8.22.32-8.22.33, 5.24.18",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -2629,19 +2728,19 @@
     "fact": "Vasiṣṭha cursed Nimi, whose body fell; he refused to return to a body",
     "type": "scripture",
     "source": "bhagavata-purana 9.13.3-9.13.10",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "The gods let him live in the eyes of beings; he is seen in the opening and closing of the eyelids",
     "type": "scripture",
     "source": "bhagavata-purana 9.13.11; valmiki-ramayana uttara.57.14-57.16",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "His son, born of the bodiless king, was called Janaka and Vaideha",
     "type": "scripture",
     "source": "bhagavata-purana 9.13.12-9.13.13",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -2664,32 +2763,39 @@
   ]
  },
  "vishvamitra": {
-  "hi": "विश्वामित्रजी राजा गाधिके पुत्र थे और पहले खुद राजा थे। वसिष्ठजीके ब्रह्मबलसे हारकर उन्होंने राज्य छोड़ा और बहुत लंबे तपसे ब्रह्मर्षि (सबसे ऊँचे ऋषि) बने। दिव्य अस्त्रोंका ज्ञान उनके पास राजा रहनेके समयसे था।",
-  "en": "Viśvāmitra was the son of King Gādhi and was once a king himself. Defeated by the spiritual power of Vasiṣṭha, he left his kingdom and by very long austerities became a brahmarṣi, a seer of the highest rank. His knowledge of divine weapons went back to his days as a king.",
+  "hi": "विश्वामित्रजी राजा गाधिके पुत्र थे और पहले खुद राजा थे। वसिष्ठजीके ब्रह्मबलसे हारकर उन्होंने राज्य छोड़ा और बहुत लंबे तपसे ब्रह्मर्षि (सबसे ऊँचे ऋषि) बने। शिवजीने उन्हें सब दिव्य अस्त्रोंका ज्ञान दिया था।",
+  "en": "Viśvāmitra was the son of King Gādhi and was once a king himself. Defeated by the spiritual power of Vasiṣṭha, he left his kingdom and by very long austerities became a brahmarṣi, a seer of the highest rank. Śiva had given him the knowledge of all the divine weapons.",
   "facts": [
    {
     "fact": "Viśvāmitra was the son of Gādhi and ruled as a king",
     "type": "scripture",
     "source": "valmiki-ramayana bala.51.17-51.20",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "Defeated by Vasiṣṭha's brahmanical power, he took to austerity to become a Brahmin",
     "type": "scripture",
     "source": "valmiki-ramayana bala.56.21-56.24",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "He was recognised as a brahmarṣi",
     "type": "scripture",
     "source": "valmiki-ramayana bala.65.20-65.28",
-    "check": null
+    "check": "confirmed"
    },
    {
-    "fact": "He received the missiles from Śiva while he ruled a kingdom",
+    "fact": "Śiva gave him the missiles",
     "type": "scripture",
-    "source": "valmiki-ramayana bala.21.13",
-    "check": null
+    "source": "valmiki-ramayana bala.21.13; bala.55.12-55.18",
+    "check": "corrected",
+    "was": "“from his days as a king”: so bala.21.13, but bala.55 places it after he had left his kingdom"
+   },
+   {
+    "fact": "He left the kingdom to his son and went to the forest",
+    "type": "scripture",
+    "source": "valmiki-ramayana bala.55.11",
+    "check": "confirmed"
    }
   ]
  },
@@ -2724,20 +2830,21 @@
   ]
  },
  "yajna-bhag": {
-  "hi": "यज्ञमें अग्निमें डाली आहुति देवताओंका भोजन मानी जाती है। उससे देवता पुष्ट होते हैं, और बदलेमें मनुष्योंको उनकी जरूरतकी चीजें देते हैं। यज्ञ रुक जाय, तो देवता भूखे और कमजोर हो जाते हैं।",
-  "en": "What is offered into the fire at a sacrifice is held to be the food of the gods. It nourishes them, and in return they give people what they need. If sacrifices stop, the gods grow hungry and weak.",
+  "hi": "यज्ञमें अग्निमें डाली आहुति देवताओंका भोजन मानी जाती है। उससे देवता पुष्ट होते हैं, और बदलेमें मनुष्योंको मनचाही चीजें देते हैं। यज्ञ रुक जाय, तो देवता भूखे और कमजोर हो जाते हैं।",
+  "en": "What is offered into the fire at a sacrifice is held to be the food of the gods. It nourishes them, and in return they give people what they wish for. If sacrifices stop, the gods grow hungry and weak.",
   "facts": [
    {
     "fact": "Sacrifice nourishes the gods and they in turn give what is desired",
     "type": "scripture",
     "source": "bhagavad-gita 3.11-3.12",
-    "check": null
+    "check": "corrected",
+    "was": "the note said what people need; the verse says what they wish for"
    },
    {
     "fact": "Without sacrifices the gods grow weak with hunger",
     "type": "scripture",
     "source": "manas bal.181.cau4-bal.181.do181",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -2749,13 +2856,13 @@
     "fact": "The five yamas: ahiṃsā, satya, asteya, brahmacarya, aparigraha",
     "type": "scripture",
     "source": "Yogasūtra 2.30, https://www.wisdomlib.org/hinduism/book/yoga-sutras-with-commentaries/d/doc1216681.html",
-    "check": null
+    "check": "confirmed"
    },
    {
     "fact": "The five niyamas: śauca, santoṣa, tapas, svādhyāya, īśvara-praṇidhāna",
     "type": "scripture",
     "source": "Yogasūtra 2.32, https://integralyogamagazine.org/patanjalis-words-the-niyamas/",
-    "check": null
+    "check": "confirmed"
    }
   ]
  },
@@ -2791,7 +2898,7 @@
     "fact": "A yojana is four krośas or about nine miles; other reckonings make it 4 or 5, or 2½, miles",
     "type": "language",
     "source": "Monier-Williams 1899, yojana",
-    "check": null
+    "check": "confirmed"
    }
   ]
  }

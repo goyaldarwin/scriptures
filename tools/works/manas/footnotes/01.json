@@ -12,7 +12,7 @@
       "fact": "the crescent moon is on Śiva's head",
       "type": "scripture",
       "source": "manas bal.92.cau2; shiva-purana (hi) 1.17.42, 1.20.52",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -29,15 +29,15 @@
       "fact": "a rope mistaken for a snake is the image for the world taken as real through the Lord's being",
       "type": "scripture",
       "source": "manas bal.0.shloka6 (रज्जौ यथाहेर्भ्रमः); bal.112.cau1",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "bal.0.so4": [
    {
-    "hi": "कामदेवने शिवजीका ध्यान तोड़नेका प्रयत्न किया था; शिवजीने तीसरा नेत्र खोलकर उसे भस्म कर दिया। यह कथा आगे बालकाण्डके दोहे ८३ से ८७ में आती है।",
-    "en": "Kāma, the god of desire, tried to break Śiva's meditation, and Śiva opened his third eye and burned him to ash. The story is told later in this kāṇḍa, dohās 83 to 87.",
+    "hi": "कामदेवने बाण चलाकर शिवजीकी समाधि तोड़ दी थी; शिवजीने तीसरा नेत्र खोलकर उसे भस्म कर दिया। यह कथा आगे बालकाण्डके दोहे ८३ से ८७ में आती है।",
+    "en": "Kāma, the god of desire, shot his arrows and broke Śiva's meditation, and Śiva opened his third eye and burned him to ash. The story is told later in this kāṇḍa, dohās 83 to 87.",
     "from": [
      0
     ],
@@ -46,36 +46,38 @@
       "fact": "Kāma broke Śiva's meditation; Śiva opened the third eye and burned him to ash",
       "type": "scripture",
       "source": "manas bal.87.cau2-87.cau3",
-      "check": null
+      "check": "corrected",
+      "was": "the note said only that he tried to break it"
      },
      {
       "fact": "the story runs from dohā 83 to 87",
       "type": "scripture",
       "source": "manas bal.83.do83-87.cau4",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "bal.0.so5": [
    {
-    "hi": "मूलका शब्द नररूप हरि है। परम्परामें इसमें तुलसीदासजीके गुरु नरहरिदासजीके नामका संकेत माना जाता है।",
-    "en": "The verse's words are nararūpa hari, Hari in human form. Tradition hears in them the name of Tulasīdāsa's own guru, Naraharidāsa.",
+    "hi": "परम्पराके अनुसार तुलसीदासजीके गुरुका नाम नरहरिदास था। मूलके शब्द “नररूप हरि”, यानी मनुष्यरूपमें हरि, उस नामसे मिलते-जुलते हैं।",
+    "en": "By tradition Tulasīdāsa's guru was named Naraharidāsa. The verse's words nararūpa hari, Hari in human form, sound close to that name.",
     "from": [
      0
     ],
     "facts": [
      {
-      "fact": "the words are nararūpa hari",
+      "fact": "the words are nararūpa hari, close in sound to Narahari",
       "type": "scripture",
       "source": "manas bal.0.so5",
-      "check": null
+      "check": "corrected",
+      "was": "said that tradition hears the guru's name in these words; no source opened says so"
      },
      {
       "fact": "Tulasīdāsa's guru was Naraharidāsa",
       "type": "tradition",
-      "source": "https://en.wikipedia.org/wiki/Tulsidas",
-      "check": null
+      "source": "https://en.wikipedia.org/wiki/Tulsidas; https://www.wehd.com/bios/Tulasidasa.html",
+      "check": "confirmed"
      }
     ]
    }
@@ -92,7 +94,7 @@
       "fact": "nīrasa, viśada and guṇamaya are each to be read in two senses",
       "type": "commentary",
       "source": "Gita Press, Śrī Rāmacaritamānasa (manas/meanings/en/gitapress.json), footnote to bal.2.cau3",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -108,14 +110,14 @@
      {
       "fact": "the Gaṅgā, the Yamunā and the unseen Sarasvatī meet at Prayāga",
       "type": "tradition",
-      "source": "https://en.wikipedia.org/wiki/Triveni_Sangam; https://prayagraj.nic.in/?p=2733; Monier-Williams, triveṇī",
-      "check": null
+      "source": "https://en.wikipedia.org/wiki/Triveni_Sangam; Monier-Williams, triveṇī",
+      "check": "confirmed"
      },
      {
       "fact": "the verses match the company of saints with Prayāga part by part",
       "type": "scripture",
       "source": "manas bal.2.cau4-2.do2",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -130,8 +132,8 @@
   ],
   "bal.3.cau2": [
    {
-    "hi": "तीनोंने सत्संगसे ऊँचा पद पाया। वाल्मीकिजी परम्पराके अनुसार पहले लुटेरे थे और ऋषियोंके संगसे बदल गये। नारदजी भागवतपुराणके अनुसार पूर्वजन्ममें दासीपुत्र थे और संतोंकी सेवासे भक्त बने। अगस्त्यजीका जन्म घड़ेसे हुआ था।",
-    "en": "All three rose high through good company. Vālmīki, by tradition, was once a robber whom meeting sages changed. Nārada, in the Bhāgavata Purāṇa, was a maidservant's son in an earlier life and became a devotee by serving holy men. Agastya was born from a pot.",
+    "hi": "तीनोंने सत्संगसे ऊँचा पद पाया। वाल्मीकिजी परम्पराके अनुसार पहले लुटेरे थे और ऋषियोंके संगसे बदल गये। नारदजी भागवतपुराणके अनुसार पूर्वजन्ममें दासीपुत्र थे और संतोंकी सेवासे भक्त बने। अगस्त्यजी घड़ेसे जन्मे थे, और उसी घड़ेसे वसिष्ठजी भी।",
+    "en": "All three rose high through good company. Vālmīki, by tradition, was once a robber whom meeting sages changed. Nārada, in the Bhāgavata Purāṇa, was a maidservant's son in an earlier life and became a devotee by serving holy men. Agastya was born from a pot, and the sage Vasiṣṭha from the same one.",
     "from": [
      0
     ],
@@ -140,19 +142,26 @@
       "fact": "Vālmīki was a robber, changed by the seven sages",
       "type": "tradition",
       "source": "Gita Press, Śrī Rāmacaritamānasa (manas/meanings/en/gitapress.json), footnote to bal.3.cau2; https://en.wikipedia.org/wiki/Valmiki (Skanda Purāṇa, Nāgara Khaṇḍa)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Nārada in an earlier birth was a maidservant's son and became a devotee by serving holy men",
       "type": "scripture",
       "source": "bhagavata-purana 1.5.23-1.5.31",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "Agastya was born from a pitcher",
+      "fact": "Agastya was born from a pitcher, and Vasiṣṭha from the same one",
       "type": "scripture",
-      "source": "valmiki-ramayana uttara.57.5; bhagavata-purana 6.18.6",
-      "check": null
+      "source": "valmiki-ramayana uttara.57.4-57.7; bhagavata-purana 6.18.6",
+      "check": "corrected",
+      "was": "did not say what good company Agastya had"
+     },
+     {
+      "fact": "their birth together is the good company meant for Agastya",
+      "type": "commentary",
+      "source": "Gita Press, Śrī Rāmacaritamānasa (manas/meanings/en/gitapress.json), footnote to bal.3.cau2",
+      "check": "confirmed"
      }
     ]
    }
@@ -169,13 +178,13 @@
       "fact": "a serpent has a gem in its head",
       "type": "tradition",
       "source": "manas bal.11.cau1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the gem does not take on the serpent's evil, and it takes away poison",
       "type": "scripture",
       "source": "manas ayodhya.184.cau4",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -192,19 +201,19 @@
       "fact": "Rāhu attacks the moon on the full-moon day",
       "type": "scripture",
       "source": "bhagavata-purana 8.9.26",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Kārtavīrya Arjuna's men took Jamadagni's wish-granting cow by force at his command",
       "type": "scripture",
       "source": "bhagavata-purana 9.15.23-9.15.26",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "he had a thousand arms",
       "type": "scripture",
       "source": "bhagavata-purana 9.15.17-9.15.19; the name Sahasrabāhu in the verse",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -221,25 +230,25 @@
       "fact": "Yama rides a buffalo",
       "type": "language",
       "source": "Monier-Williams, mahiṣavāhana",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Kubera is the god of riches",
       "type": "language",
       "source": "Monier-Williams, kubera",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "a comet is an evil omen",
       "type": "scripture",
       "source": "mahabharata 6.3.13",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Kumbhakarṇa slept six months, and the three worlds feared his waking",
       "type": "scripture",
       "source": "manas bal.180.cau2; bal.177.cau4",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -256,7 +265,7 @@
       "fact": "Śeṣa has a thousand mouths and sings the Lord's virtues",
       "type": "scripture",
       "source": "bhagavata-purana 2.7.41",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -273,7 +282,7 @@
       "fact": "Pṛthu asked for ten thousand ears to hear the Lord's glory",
       "type": "scripture",
       "source": "bhagavata-purana 4.20.24",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -287,29 +296,50 @@
       "fact": "Indra has a thousand eyes",
       "type": "scripture",
       "source": "mahabharata 1.210.27, 1.32.8; valmiki-ramayana bala.48.17",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Indra cherishes the thunderbolt as the wicked man does harsh speech",
       "type": "commentary",
       "source": "Gita Press, Śrī Rāmacaritamānasa (manas/meanings/en/gitapress.json), meaning of bal.4.cau6",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "bal.5.cau3": [
    {
-    "key": "ocean-churning",
+    "hi": "देवताओं और दैत्योंने अमृतके लिये क्षीरसागर मथा, तो उसी एक समुद्रसे अमृत भी निकला और मदिरा भी। इसीलिये यहाँ दोनोंका पिता एक कहा गया है।",
+    "en": "When the gods and the demons churned the Ocean of Milk for nectar, that one ocean gave both the nectar and the wine. That is why the two are said here to have one father.",
     "from": [
      0
+    ],
+    "facts": [
+     {
+      "fact": "the gods and demons churned the ocean of milk for nectar",
+      "type": "scripture",
+      "source": "bhagavata-purana 8.6.23 (verses 22-23), 8.8.31",
+      "check": "confirmed"
+     },
+     {
+      "fact": "wine and nectar both came out of it",
+      "type": "scripture",
+      "source": "bhagavata-purana 8.8.30, 8.8.34; mahabharata 1.18.35",
+      "check": "confirmed"
+     },
+     {
+      "fact": "this is the point of the verse",
+      "type": "commentary",
+      "source": "Gita Press, Śrīrāmacaritamānasa (manas/meanings/hi/gitapress.json), meaning of bal.5.cau3",
+      "check": "confirmed"
+     }
     ]
    }
   ],
   "bal.5.cau4": [
    {
     "hi": "कर्मनाशा बिहार और उत्तर प्रदेशकी सीमापर बहनेवाली नदी है; लोक-विश्वास है कि उसके जलके स्पर्शसे पुण्य नष्ट हो जाते हैं।",
-    "en": "The Karmanāśā ('destroyer of merit') is a river on the border of Bihar and Uttar Pradesh; by popular belief the touch of its water wipes out one's merit.",
+    "en": "The Karmanāśā (“destroyer of merit”) is a river on the border of Bihar and Uttar Pradesh; by popular belief the touch of its water wipes out one's merit.",
     "from": [
      0
     ],
@@ -318,13 +348,13 @@
       "fact": "Karmanāśā means destroyer of merit; the river is on the border of Bihar and Uttar Pradesh",
       "type": "history",
       "source": "https://en.wikipedia.org/wiki/Karmanasa_River",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "its touch is believed to destroy merit",
       "type": "tradition",
       "source": "https://www.patrika.com/religion-news/story-of-karmanasa-river-up-bihar-4766439/; Gita Press, Śrī Rāmacaritamānasa (manas/meanings/en/gitapress.json), footnote to bal.6.cau5",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -341,31 +371,31 @@
       "fact": "to die in Kāśī brings liberation",
       "type": "scripture",
       "source": "manas bal.46.cau2",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Magadha was held an unholy land",
       "type": "commentary",
       "source": "Gita Press, Śrī Rāmacaritamānasa (manas/meanings/en/gitapress.json), meaning of bal.6.cau5 (\"the accursed land\"); bhagavata-purana 7.10.19 (Kīkaṭa, the country of Bihar: Apte, kīkaṭa)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Magadha is south Bihar, about Patna and Gaya",
       "type": "history",
       "source": "https://en.wikipedia.org/wiki/Magadha",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Marwar is desert, Malwa rich soil",
       "type": "history",
-      "source": "https://en.wikipedia.org/wiki/Marwar; Gita Press, Śrī Rāmacaritamānasa (manas/meanings/en/gitapress.json), meaning of bal.6.cau5",
-      "check": null
+      "source": "https://en.wikipedia.org/wiki/Marwar; Gita Press, Śrī Rāmacaritamānasa (manas/meanings/en/gitapress.json), meaning of bal.6.cau5; https://en.wikipedia.org/wiki/Malwa (black soil)",
+      "check": "confirmed"
      },
      {
       "fact": "the Karmanāśā destroys merit",
       "type": "tradition",
       "source": "Gita Press, Śrī Rāmacaritamānasa (manas/meanings/en/gitapress.json), footnote to bal.6.cau5",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -390,19 +420,39 @@
       "fact": "Kālanemi sat disguised as a sage to stop Hanumān, who found him out",
       "type": "scripture",
       "source": "manas lanka.57.cau1-58.cau3",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāvaṇa came to Sītā as an ascetic",
       "type": "scripture",
       "source": "manas aranya.28.cau4-28.do28",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāhu sat among the gods disguised as one and was pointed out",
       "type": "scripture",
       "source": "bhagavata-purana 8.9.24-8.9.26",
-      "check": null
+      "check": "confirmed"
+     }
+    ]
+   }
+  ],
+  "bal.7.cau4": [
+   {
+    "hi": "जाम्बवान्‌जी भालू हैं और हनुमान्‌जी वानर। उनका बाहरी रूप पशुका है, पर भीतरसे वे साधु हैं, इसलिये संसार उनका आदर करता है।",
+    "en": "Jāmbavān is a bear and Hanumān a monkey. Outwardly they have the form of animals, but within they are saintly, and so the world honours them.",
+    "facts": [
+     {
+      "fact": "Jāmbavān is king of the bears, Hanumān a monkey; they found Śrī Rāma in lowly bodies",
+      "type": "scripture",
+      "source": "manas bal.18.cau1, lanka.57.cau4",
+      "check": "confirmed"
+     },
+     {
+      "fact": "the good are honoured even in an unsightly form, as these two are",
+      "type": "scripture",
+      "source": "manas bal.7.cau4",
+      "check": "confirmed"
      }
     ]
    }
@@ -416,13 +466,13 @@
       "fact": "śuklapakṣa is the fifteen days of the moon's increase, kṛṣṇapakṣa those of its waning",
       "type": "language",
       "source": "Monier-Williams, śuklapakṣa, kṛṣṇapakṣa",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the moonlight is equal in both; one feeds the moon, the other wastes it",
       "type": "commentary",
       "source": "Gita Press, Śrī Rāmacaritamānasa (manas/meanings/en/gitapress.json), meaning of bal.7.do7ख",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -439,19 +489,19 @@
       "fact": "dānavas are a class of demons, often identified with the asuras",
       "type": "language",
       "source": "Monier-Williams, dānava",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "nāgas are semi-divine beings like serpents; gandharvas celestial singers",
       "type": "commentary",
       "source": "Gita Press, Śrī Rāmacaritamānasa (manas/meanings/en/gitapress.json), footnote to bal.7.do7घ",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "kinnaras are heavenly musicians, half man and half horse",
       "type": "tradition",
       "source": "https://en.wikipedia.org/wiki/Kinnara; Gita Press, Śrī Rāmacaritamānasa (manas/meanings/en/gitapress.json), footnote to bal.7.do7घ (horse's head)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -479,8 +529,8 @@
   ],
   "bal.10.do10क": [
    {
-    "hi": "मान्यता है कि मलय पर्वतपर चन्दनके पास उगे साधारण वृक्ष भी उसकी गन्धसे चन्दन-जैसे हो जाते हैं।",
-    "en": "It is believed that on Mount Malaya even common trees growing near the sandalwood take on its fragrance and become like sandal.",
+    "hi": "मान्यता है कि मलय पर्वतपर, जहाँ चन्दन होता है, साधारण लकड़ी भी उस पर्वतके संगसे चन्दन बन जाती है।",
+    "en": "It is believed that on Mount Malaya, the home of sandalwood, even common wood turns to sandal through its contact with the mountain.",
     "from": [
      0
     ],
@@ -489,13 +539,14 @@
       "fact": "all wood on Malaya becomes sandal by its contact",
       "type": "commentary",
       "source": "Gita Press, Śrī Rāmacaritamānasa (manas/meanings/en/gitapress.json), meaning of bal.10.do10क",
-      "check": null
+      "check": "corrected",
+      "was": "said the trees take on the fragrance of sandal growing near; the source says the wood becomes sandal by contact with the mountain"
      },
      {
       "fact": "Malaya is the range rich in sandal trees",
       "type": "language",
       "source": "Monier-Williams, malaya",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -512,13 +563,13 @@
       "fact": "gem on the serpent's head, ruby on the mountain, pearl on the elephant's head",
       "type": "commentary",
       "source": "Gita Press, Śrī Rāmacaritamānasa (manas/meanings/en/gitapress.json), meaning of bal.11.cau1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "gajamuktā is the pearl supposed to be found in an elephant's forehead",
       "type": "language",
       "source": "Monier-Williams, gajamuktā",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -542,7 +593,7 @@
   "bal.14.so14घ": [
    {
     "hi": "खर और दूषण रावणके भाई थे, जिन्हें श्रीरामजीने दण्डकवनमें मारा। कवि उनके नामोंके अर्थसे खेलता है: खर = कठोर, दूषण = दोष।",
-    "en": "Khara and Dūṣaṇa were brothers of Rāvaṇa whom Śrī Rāma slew in the Daṇḍaka forest. The poet plays on the meanings of their names.",
+    "en": "Khara and Dūṣaṇa were brothers of Rāvaṇa whom Śrī Rāma slew in the Daṇḍaka forest. The poet plays on the meanings of their names: khara, harsh; dūṣaṇa, a fault.",
     "from": [
      0
     ],
@@ -551,19 +602,19 @@
       "fact": "Khara and Dūṣaṇa were brothers of Śūrpaṇakhā and Rāvaṇa",
       "type": "scripture",
       "source": "valmiki-ramayana aranya.17.23; sundara.31.16 (half-brothers)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śrī Rāma killed them in the Daṇḍaka forest",
       "type": "scripture",
       "source": "manas aranya.18.cau1-21.cau1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "khara is harsh, dūṣaṇa a fault: a pun",
       "type": "commentary",
       "source": "Gita Press, Śrī Rāmacaritamānasa (manas/meanings/en/gitapress.json), footnote to bal.14.so14घ",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -580,13 +631,13 @@
       "fact": "nectar, the moon and the wish-granting cow came from the churning",
       "type": "scripture",
       "source": "bhagavata-purana 8.8.1, 8.8.34; mahabharata 1.18.34-1.18.37",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "so did poison and wine",
       "type": "scripture",
       "source": "bhagavata-purana 8.8.1, 8.8.30",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -603,19 +654,19 @@
       "fact": "Śiva and Pārvatī made the Śābara spells, whose letters yield no sense, yet they work",
       "type": "scripture",
       "source": "manas bal.15.cau3",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "they are in the speech of uncultured folk, not Sanskrit",
       "type": "commentary",
       "source": "Gita Press, Śrī Rāmacaritamānasa (manas/meanings/en/gitapress.json), meaning of bal.15.cau3",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the poet hopes for Śiva's same favour on his verse in the common tongue",
       "type": "scripture",
       "source": "manas bal.15.cau4-15.do15",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -632,35 +683,41 @@
       "fact": "citizens talked of Sītā's having been in Rāvaṇa's house",
       "type": "scripture",
       "source": "valmiki-ramayana uttara.43.13-43.20",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "because of it Śrī Rāma sent her to the forest",
       "type": "scripture",
       "source": "valmiki-ramayana uttara.45.19-45.25, uttara.47.18; Gita Press, Śrī Rāmacaritamānasa (manas/meanings/en/gitapress.json), meaning of bal.16.cau2",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "the Mānas tells of the reign and of the birth of Lava and Kuśa, with no banishment",
+      "type": "scripture",
+      "source": "manas uttar.24.cau3-25.cau4",
+      "check": "confirmed"
      }
     ]
    }
   ],
   "bal.16.so16": [
    {
-    "hi": "श्रीरामजीके वन जानेपर राजा दशरथने उनके विरहमें \"राम, राम\" कहते हुए प्राण छोड़ दिये। यह प्रसंग अयोध्याकाण्डके दोहा १५५ में है।",
-    "en": "When Śrī Rāma had gone to the forest, King Daśaratha, unable to bear the separation, died saying \"Rāma, Rāma\". This is told in the Ayodhyākāṇḍa, dohā 155.",
+    "hi": "श्रीरामजीके वन जानेपर राजा दशरथने उनके विरहमें “राम, राम” कहते हुए प्राण छोड़ दिये। यह प्रसंग अयोध्याकाण्डके दोहा १५५ में है।",
+    "en": "When Śrī Rāma had gone to the forest, King Daśaratha, unable to bear the separation, died saying “Rāma, Rāma”. This is told in the Ayodhyākāṇḍa, dohā 155.",
     "facts": [
      {
       "fact": "Daśaratha died saying Rāma, Rāma, in separation from him",
       "type": "scripture",
       "source": "manas ayodhya.155.do155",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "bal.17.cau1": [
    {
-    "hi": "विदेह ('देहके भानसे परे') जनकजीके कुलकी उपाधि है। वे राजा होकर भी भीतरसे विरक्त ज्ञानी थे; इसीलिये उनका योग राजभोगमें छिपा कहा गया है।",
-    "en": "Videha, 'beyond the body', is the title of Janaka's line. He was a king and yet inwardly a detached sage; that is why his yoga is said to be hidden among royal enjoyments.",
+    "hi": "विदेह (“देहके भानसे परे”) जनकजीके कुलकी उपाधि है। वे योगी ज्ञानी भी थे और राजसी भोगोंके बीच रहनेवाले राजा भी। लोग उनमें यही दो बातें देखते थे; श्रीरामजीके प्रति उनका प्रेम इनके पीछे छिपा था।",
+    "en": "Videha, “beyond the body”, is the title of Janaka's line. He was a yogi and a knower, and also a king living among royal enjoyments. People saw these two things in him; his love for Śrī Rāma lay hidden behind them.",
     "from": [
      0
     ],
@@ -669,19 +726,20 @@
       "fact": "videha means bodiless, and is a name of the kings of that country, above all Janaka",
       "type": "language",
       "source": "Monier-Williams, videha",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Janaka's forefather was called Videha, and Janaka",
       "type": "scripture",
       "source": "valmiki-ramayana uttara.57.20",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "he hid his yoga in royal enjoyments",
+      "fact": "he hid his love for Śrī Rāma in yoga and enjoyment, and it came out when he saw him",
       "type": "scripture",
-      "source": "manas bal.17.cau1",
-      "check": null
+      "source": "manas bal.17.cau1; Gita Press, Śrīrāmacaritamānasa (manas/meanings/hi/gitapress.json), meaning of bal.17.cau1",
+      "check": "corrected",
+      "was": "said that his yoga was hidden among royal enjoyments; what is hidden is his love for Śrī Rāma"
      }
     ]
    }
@@ -706,7 +764,7 @@
       "fact": "ra, a, ma are the seeds of fire, sun and moon",
       "type": "commentary",
       "source": "Gita Press, Śrī Rāmacaritamānasa (manas/meanings/en/gitapress.json), meaning of bal.19.cau1 and footnote",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -723,26 +781,26 @@
       "fact": "Śiva speaks the name Rāma in the ear of those dying in Kāśī and they are freed",
       "type": "tradition",
       "source": "Gita Press, Śrī Rāmacaritamānasa (manas/meanings/en/gitapress.json), footnote to bal.19.cau2",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Gaṇeśa went round the written name Rāma and was first in the gods' race round the world",
       "type": "tradition",
       "source": "Gita Press, Śrī Rāmacaritamānasa (manas/meanings/en/gitapress.json), footnote to bal.19.cau2",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "in the Śiva Purāṇa he goes round his parents",
       "type": "scripture",
       "source": "shiva-purana (hi) 2.4.19.23-2.4.19.38",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "bal.19.cau3": [
    {
-    "hi": "परम्पराके अनुसार लुटेरे वाल्मीकि 'राम' नहीं बोल सके, तो ऋषियोंने उन्हें 'मरा मरा' जपनेको कहा, जो दोहरानेपर 'राम राम' बन जाता है। पार्वतीजी भोजनसे पहले विष्णुसहस्रनामका पाठ करती थीं; शिवजीने बताया कि एक राम नाम उन हजार नामोंके समान है।",
+    "hi": "परम्पराके अनुसार लुटेरे वाल्मीकि “राम” नहीं बोल सके, तो ऋषियोंने उन्हें “मरा मरा” जपनेको कहा, जो दोहरानेपर “राम राम” बन जाता है। पार्वतीजी भोजनसे पहले विष्णुसहस्रनामका पाठ करती थीं; शिवजीने बताया कि एक राम नाम उन हजार नामोंके समान है।",
     "en": "By tradition Vālmīki, then a robber, could not say Rāma, so the sages had him repeat marā, marā, which as it goes round becomes Rāma, Rāma. Pārvatī used to recite the thousand names of Viṣṇu before eating; Śiva told her that the one name Rāma equals them all.",
     "from": [
      0
@@ -752,13 +810,13 @@
       "fact": "the robber Vālmīki could not say Rāma and repeated it reversed, marā",
       "type": "tradition",
       "source": "Gita Press, Śrī Rāmacaritamānasa (manas/meanings/en/gitapress.json), footnote to bal.19.cau3; https://www.hindu-blog.com/2013/04/story-of-mara-and-sage-valmiki-chanting.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Pārvatī recited the thousand names before eating; Śiva said one Rāma equals them",
       "type": "tradition",
       "source": "Gita Press, Śrī Rāmacaritamānasa (manas/meanings/en/gitapress.json), footnote to bal.19.cau3 (naming the Padma Purāṇa); https://www.bhaktibharat.com/amp/mantra/shri-ram-ram-raameti-rame-raame-manorame",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -775,19 +833,19 @@
       "fact": "Śiva made Pārvatī half of his own body",
       "type": "commentary",
       "source": "Gita Press, Śrī Rāmacaritamānasa (manas/meanings/en/gitapress.json), meaning of bal.19.cau4",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Ardhanārīśvara is that form",
       "type": "scripture",
       "source": "shiva-purana (hi) 2.1.15.56, 2.3.8.29",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śiva drank the Kālakūṭa from the churned ocean out of compassion for all beings",
       "type": "scripture",
       "source": "bhagavata-purana 8.7.37-8.7.43, 8.8.1",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -804,13 +862,13 @@
       "fact": "Śrāvaṇa and Bhādrapada are the rainy season",
       "type": "history",
       "source": "https://en.wikipedia.org/wiki/Ritu_(season); Gita Press, Śrī Rāmacaritamānasa (manas/meanings/en/gitapress.json), footnote to bal.42.cau2",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the rice lives by these rains",
       "type": "scripture",
       "source": "manas bal.19.do19",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -835,19 +893,19 @@
       "fact": "Śeṣa holds the earth on his head",
       "type": "scripture",
       "source": "bhagavata-purana 5.25.2; mahabharata 3.189.13",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the Tortoise too is called on to hold the earth",
       "type": "scripture",
       "source": "manas bal.260.cau1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Yaśodā brought up Kṛṣṇa and Balarāma",
       "type": "scripture",
       "source": "bhagavata-purana 10.11.20",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -864,7 +922,7 @@
       "fact": "ra before a consonant is written above it as a curve, m as a dot; umbrella and crest-jewel",
       "type": "commentary",
       "source": "Gita Press, Śrī Rāmacaritamānasa (manas/meanings/en/gitapress.json), footnote to bal.20.do20",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -878,13 +936,13 @@
       "fact": "upādhi is that which defines a thing more closely, an attribute",
       "type": "language",
       "source": "Monier-Williams, upādhi",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "name and form are two attributes of God",
       "type": "commentary",
       "source": "Gita Press, Śrī Rāmacaritamānasa (manas/meanings/en/gitapress.json), meaning of bal.21.cau1",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -903,13 +961,13 @@
       "fact": "the mouth is the doorway and the tongue its threshold, for light inside and outside",
       "type": "commentary",
       "source": "Gita Press, Śrī Rāmacaritamānasa (manas/meanings/en/gitapress.json), meaning of bal.21.do21",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "a jewel shines day and night without lamp, ghee or wick, and the wind cannot put it out",
       "type": "scripture",
       "source": "manas uttar.120.cau1-120.cau2 (of the jewel of devotion)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -923,19 +981,19 @@
       "fact": "all sleep and dream in the night of delusion; in the night of the world the yogīs wake",
       "type": "scripture",
       "source": "manas ayodhya.93.cau1-93.cau2",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the speaker is Lakṣmaṇa, to Guha",
       "type": "scripture",
       "source": "manas ayodhya.92.cau2-94.cau1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the same teaching in the Gītā",
       "type": "scripture",
       "source": "bhagavad-gita 2.69",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -960,7 +1018,7 @@
       "fact": "the four kinds of devotees",
       "type": "scripture",
       "source": "bhagavad-gita 7.16",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -974,13 +1032,13 @@
       "fact": "fire latent in wood is brought out by friction",
       "type": "scripture",
       "source": "bhagavata-purana 5.18.36",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the hidden and the visible fire stand for nirguṇa and saguṇa",
       "type": "commentary",
       "source": "Gita Press, Śrī Rāmacaritamānasa (manas/meanings/en/gitapress.json), meaning of bal.23.cau3",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -997,19 +1055,19 @@
       "fact": "Ahalyā, Gautama's wife, was a stone by a curse and was restored by the dust of Śrī Rāma's feet",
       "type": "scripture",
       "source": "manas bal.210.cau6-211.cha1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Tāṭakā was killed on the way with one arrow",
       "type": "scripture",
       "source": "manas bal.209.cau3",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "her son Mārīca and his band broke up the sages' sacrifices",
       "type": "scripture",
       "source": "manas bal.210.cau2-210.cau3; valmiki-ramayana bala.25.9",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -1026,19 +1084,19 @@
       "fact": "whoever broke Śiva's bow was to wed Sītā",
       "type": "scripture",
       "source": "manas bal.250.cau2",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Janaka promised Sītā to the one who strings it",
       "type": "scripture",
       "source": "valmiki-ramayana bala.66.26",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śrī Rāma broke it",
       "type": "scripture",
       "source": "manas bal.261.cau4",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -1055,13 +1113,13 @@
       "fact": "Śukrācārya's curse laid waste Daṇḍa's kingdom",
       "type": "scripture",
       "source": "valmiki-ramayana uttara.81.2-81.20",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śrī Rāma's coming restored it",
       "type": "commentary",
       "source": "Gita Press, Śrī Rāmacaritamānasa (manas/meanings/en/gitapress.json), footnote to bal.24.do24",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -1078,25 +1136,25 @@
       "fact": "Śrī Rāma ate with love the roots and fruit Śabarī gave",
       "type": "scripture",
       "source": "manas aranya.34.do34",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śabarī is a woman of the Śabara forest tribe",
       "type": "language",
       "source": "Monier-Williams, śabarī; manas aranya.35.cau1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Jaṭāyu was struck down by Rāvaṇa trying to save Sītā",
       "type": "scripture",
       "source": "manas aranya.29.cau4-31.cau1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śrī Rāma performed his last rites with his own hands",
       "type": "scripture",
       "source": "manas aranya.32.do32",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -1113,19 +1171,19 @@
       "fact": "Vāli beat Sugrīva and took all he had",
       "type": "scripture",
       "source": "manas kishkindha.6.cau5-6.cau6",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāvaṇa kicked Vibhīṣaṇa and told him to go",
       "type": "scripture",
       "source": "manas sundar.41.cau3",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "both were made kings",
       "type": "scripture",
       "source": "manas kishkindha.11.do11; sundar.49.do49क",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -1142,13 +1200,13 @@
       "fact": "the first Rāmāyaṇa had a hundred crore verses",
       "type": "tradition",
       "source": "Gita Press, Śrī Rāmacaritamānasa (manas/meanings/en/gitapress.json), footnote to bal.25.do25",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "out of it Śiva chose the name Rāma for himself",
       "type": "scripture",
       "source": "manas bal.25.do25",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -1162,7 +1220,7 @@
       "fact": "ash, snakes and a garland of skulls; the dress is inauspicious, yet he is the abode of good",
       "type": "scripture",
       "source": "manas bal.92.cau1-92.cau2",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -1185,7 +1243,7 @@
   ],
   "bal.26.cau4": [
    {
-    "hi": "अजामिल: धर्मसे गिरा ब्राह्मण, जिसने मरते समय अपने पुत्र 'नारायण' को पुकारा और उसी नामसे यमदूतोंसे छूट गया। गजेन्द्र: ग्राहकी पकड़में आया हाथी, जिसने हारकर भगवान्‌को पुकारा। गणिका: परम्पराके अनुसार वह वेश्या, जो तोतेको राम नाम पढ़ाते-पढ़ाते तर गयी।",
+    "hi": "अजामिल: धर्मसे गिरा ब्राह्मण, जिसने मरते समय अपने पुत्र “नारायण” को पुकारा और उसी नामसे यमदूतोंसे छूट गया। गजेन्द्र: ग्राहकी पकड़में आया हाथी, जिसने हारकर भगवान्‌को पुकारा। गणिका: परम्पराके अनुसार वह वेश्या, जो तोतेको राम नाम पढ़ाते-पढ़ाते तर गयी।",
     "en": "Ajāmila: a fallen Brahmin who, dying, called out to his son Nārāyaṇa, and by that name was saved from Yama's messengers. Gajendra: an elephant seized by a crocodile, who called on the Lord when his own strength failed. The courtesan: by tradition, one who was saved through teaching her parrot to say Rāma.",
     "from": [
      0
@@ -1195,19 +1253,19 @@
       "fact": "Ajāmila, dying, called his son Nārāyaṇa and was saved from Yama's messengers",
       "type": "scripture",
       "source": "bhagavata-purana 6.1.21-6.1.32",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Gajendra, seized by a crocodile, called on the Lord when his strength failed",
       "type": "scripture",
       "source": "bhagavata-purana 8.2.27-8.3.33",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the courtesan was saved through teaching a parrot to say Rāma",
       "type": "tradition",
       "source": "Darpan, Ang 830, 1008 and 1192 (~/.cache/scriptures-dict/darpan.txt, lines 101783, 107150, 126157)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -1232,7 +1290,7 @@
       "fact": "Kālanemi, as a sage, tried to delay Hanumān, sent for the herb, and was killed",
       "type": "scripture",
       "source": "manas lanka.55.do55-58.cau3",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -1249,13 +1307,13 @@
       "fact": "Hiraṇyakaśipu tormented Prahlāda",
       "type": "scripture",
       "source": "bhagavata-purana 7.5.44",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the Lord came out of a pillar, neither man nor beast, and slew him",
       "type": "scripture",
       "source": "bhagavata-purana 7.8.16-7.8.30",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -1272,7 +1330,7 @@
       "fact": "the monkeys Nala and Nīla built the bridge and the stones floated",
       "type": "scripture",
       "source": "manas lanka.3.cau4, lanka.3.do3",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -1289,19 +1347,19 @@
       "fact": "Vāli had taken Sugrīva's wife",
       "type": "scripture",
       "source": "manas kishkindha.6.cau6, 9.cau4",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śrī Rāma shot him from behind a tree",
       "type": "scripture",
       "source": "manas kishkindha.8.cau4-8.do8",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Sugrīva took Tārā after Vāli's death",
       "type": "commentary",
       "source": "Gita Press, Śrī Rāmacaritamānasa (manas/meanings/en/gitapress.json), footnote to bal.29.cau3",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -1318,7 +1376,7 @@
       "fact": "Vibhīṣaṇa took Mandodarī after Rāvaṇa's death",
       "type": "tradition",
       "source": "Gita Press, Śrī Rāmacaritamānasa (manas/meanings/en/gitapress.json), footnote to bal.29.cau3; https://en.wikipedia.org/wiki/Mandodari",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -1335,19 +1393,19 @@
       "fact": "Yājñavalkya teaches Brahman at Janaka's court",
       "type": "scripture",
       "source": "brihadaranyaka-upanishad 3.1.2, 4.1.1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Bharadvāja lived at Prayāga",
       "type": "scripture",
       "source": "manas bal.44.cau1; valmiki-ramayana ayodhya.54.5",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the dialogue begins at dohā 44",
       "type": "scripture",
       "source": "manas bal.44.cau1-47.cau1",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -1369,13 +1427,13 @@
       "fact": "a myrobalan in the hand is a saying for what is quite clear to the eyes",
       "type": "language",
       "source": "Monier-Williams, karatalāmalaka",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "they know the three times as directly as that",
       "type": "commentary",
       "source": "Gita Press, Śrīrāmacaritamānasa (manas/meanings/hi/gitapress.json), meaning of bal.30.cau4",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -1392,13 +1450,13 @@
       "fact": "the name is linked with the Boar incarnation",
       "type": "commentary",
       "source": "Gita Press, Śrī Rāmacaritamānasa (manas/meanings/en/gitapress.json), footnote to bal.30.do30क",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "it is usually identified with Soron, once on the Gaṅgā's bank",
       "type": "history",
-      "source": "https://en.wikipedia.org/wiki/Soron; https://en.wikipedia.org/wiki/Tulsidas; https://bharatdiscovery.org/india/%E0%A4%B8%E0%A5%8B%E0%A4%B0%E0%A5%8B",
-      "check": null
+      "source": "https://en.wikipedia.org/wiki/Soron; https://en.wikipedia.org/wiki/Tulsidas",
+      "check": "confirmed"
      }
     ]
    }
@@ -1415,15 +1473,20 @@
       "fact": "the peacock eats snakes",
       "type": "language",
       "source": "Monier-Williams, bhujaṃgabhuj",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "araṇi is the wood rubbed to kindle the sacrificial fire",
       "type": "language",
       "source": "Monier-Williams, araṇi; Gita Press, Śrī Rāmacaritamānasa (manas/meanings/en/gitapress.json), footnote to bal.31.cau3",
-      "check": null
+      "check": "confirmed"
      }
     ]
+   }
+  ],
+  "bal.31.cau5": [
+   {
+    "key": "lakshmi-from-ocean"
    }
   ],
   "bal.31.cau6": [
@@ -1438,19 +1501,19 @@
       "fact": "the Yamunā is the younger sister of Yama",
       "type": "scripture",
       "source": "bhagavata-purana 10.3.50",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "she drives off Yama's messengers",
       "type": "commentary",
       "source": "Gita Press, Śrī Rāmacaritamānasa (manas/meanings/en/gitapress.json), meaning of bal.31.cau6",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "to die in Kāśī brings the supreme state",
       "type": "scripture",
       "source": "manas bal.46.cau2",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -1467,13 +1530,13 @@
       "fact": "the Narmadā is dear to Śiva",
       "type": "scripture",
       "source": "manas bal.31.cau7; Gita Press, Śrī Rāmacaritamānasa (manas/meanings/en/gitapress.json), meaning of bal.31.cau7",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "smooth stones from her bed are worshipped as Śiva's liṅga",
       "type": "history",
       "source": "https://en.wikipedia.org/wiki/Banalinga; shiva-purana (hi) 7.2.32.65",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -1490,7 +1553,7 @@
       "fact": "Śrī Rāma stayed at Citrakūṭa early in the exile, by the Mandākinī",
       "type": "scripture",
       "source": "valmiki-ramayana bala.1.34, ayodhya.56.35, ayodhya.95.12-95.15",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -1507,7 +1570,7 @@
       "fact": "the Aśvins are the twin physicians of the gods",
       "type": "scripture",
       "source": "shiva-purana (en) 5.35.35",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -1529,13 +1592,13 @@
       "fact": "what the Creator has written on the forehead no god, demon or man can efface; Nārada says it to Himavān",
       "type": "scripture",
       "source": "manas bal.68.do68",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the virtues of Śrī Rāma efface it",
       "type": "scripture",
       "source": "manas bal.32.cau5",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -1552,13 +1615,13 @@
       "fact": "the water-lily opens in moonlight and the cakora feeds on moonbeams",
       "type": "commentary",
       "source": "Gita Press, Śrī Rāmacaritamānasa (manas/meanings/en/gitapress.json), footnote to bal.32.do32ख",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "cakora, fabled to live on moonbeams",
       "type": "language",
       "source": "Monier-Williams, cakora",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -1572,13 +1635,13 @@
       "fact": "a day of Brahmā is a thousand ages",
       "type": "scripture",
       "source": "bhagavad-gita 8.17; Gita Press, Śrī Rāmacaritamānasa (manas/meanings/en/gitapress.json), footnote to bal.27.cau1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the Lord descends in every kalpa, and sages sing each story; the wise do not wonder",
       "type": "scripture",
       "source": "manas bal.140.cau1-140.cau2",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -1595,20 +1658,20 @@
       "fact": "Saṃvat 1631 is 1574 CE",
       "type": "history",
       "source": "https://en.wikipedia.org/wiki/Ramcharitmanas",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Akbar reigned 1556-1605",
       "type": "history",
       "source": "https://en.wikipedia.org/wiki/Akbar",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "bal.34.cau3": [
    {
-    "hi": "यह श्रीरामनवमी है, चैत्रके शुक्लपक्षकी नवमी, जो श्रीरामजीका जन्मदिन है।",
+    "hi": "यह श्रीरामनवमी है, चैत्र (मार्च-अप्रैल) के शुक्लपक्षकी नवमी, जो श्रीरामजीका जन्मदिन है।",
     "en": "This is Rāmanavamī, the ninth day of the bright half of Caitra (March–April), Śrī Rāma's birthday.",
     "from": [
      0
@@ -1618,13 +1681,13 @@
       "fact": "the ninth of the bright half of Caitra is Śrī Rāma's birthday",
       "type": "scripture",
       "source": "manas bal.191.cau1; https://en.wikipedia.org/wiki/Tulsidas",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Caitra is about March-April",
       "type": "commentary",
       "source": "Gita Press, Śrī Rāmacaritamānasa (manas/meanings/en/gitapress.json), footnote to bal.42.cau2",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -1638,19 +1701,19 @@
       "fact": "Brahmā made the lake on Kailāsa with his mind; hence its name; the Sarayū flows from it",
       "type": "scripture",
       "source": "valmiki-ramayana bala.24.14",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "mānasa also means the mind",
       "type": "commentary",
       "source": "Gita Press, Śrī Rāmacaritamānasa (manas/meanings/en/gitapress.json), footnote to bal.35.cau6",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the likeness runs through these verses",
       "type": "scripture",
       "source": "manas bal.36.cau1-43.do43क",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -1664,7 +1727,7 @@
       "fact": "the three errors, sorrows and indigences",
       "type": "commentary",
       "source": "Gita Press, Śrī Rāmacaritamānasa (manas/meanings/en/gitapress.json), footnote to bal.35.cau5",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -1681,13 +1744,13 @@
       "fact": "Śiva and Pārvatī, Kākabhuśuṇḍi and Garuḍa, Yājñavalkya and Bharadvāja",
       "type": "scripture",
       "source": "manas bal.30.cau1-30.cau3, bal.47.do47, bal.120.so120ख",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Tulasīdāsa tells it to the good",
       "type": "scripture",
       "source": "manas bal.35.cau7",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -1704,7 +1767,7 @@
       "fact": "the seven books",
       "type": "scripture",
       "source": "manas: its seven kāṇḍas, bal to uttar",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -1745,7 +1808,7 @@
       "fact": "the Sarayū flows from the Mānasa lake",
       "type": "scripture",
       "source": "valmiki-ramayana bala.24.14",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -1762,13 +1825,13 @@
       "fact": "liberated, seekers of liberation, worldly",
       "type": "commentary",
       "source": "Gita Press, Śrī Rāmacaritamānasa (manas/meanings/en/gitapress.json), footnote to bal.39.do39",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the liberated, the dispassionate and the worldly hear the story",
       "type": "scripture",
       "source": "manas uttar.15.cau3",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -1785,13 +1848,13 @@
       "fact": "the Sarayū (Ghaghara) joins the Gaṅgā in Bihar, near Chhapra",
       "type": "history",
       "source": "https://en.wikipedia.org/wiki/Ghaghara",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the Son joins it in Bihar, near Patna",
       "type": "history",
       "source": "https://en.wikipedia.org/wiki/Son_River",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -1799,7 +1862,7 @@
   "bal.41.cau2": [
    {
     "hi": "परशुरामजी भृगुवंशी ऋषि और शिवजीके भक्त हैं। शिवजीका धनुष टूटा सुनकर वे क्रोधमें आये; श्रीरामजीने विनम्र वचनोंसे उन्हें शान्त किया।",
-    "en": "Paraśurāma, a warrior sage of Bhṛgu's line, was a devotee of Śiva. He came in fury when Śiva's bow was broken, and Śrī Rāma calmed him with humble words.",
+    "en": "Paraśurāma, a sage of Bhṛgu's line, was a devotee of Śiva. He came in fury when Śiva's bow was broken, and Śrī Rāma calmed him with humble words.",
     "from": [
      0
     ],
@@ -1808,19 +1871,19 @@
       "fact": "Paraśurāma, of Bhṛgu's line, came on hearing Śiva's bow was broken",
       "type": "scripture",
       "source": "manas bal.268.cau1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "he wears Śiva's marks and calls the breaker an enemy of Śiva",
       "type": "scripture",
       "source": "manas bal.268.cau2, bal.281.cau2",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "he was calmed and praised Śrī Rāma",
       "type": "scripture",
       "source": "manas bal.284.cau1-285.cau4",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -1837,13 +1900,13 @@
       "fact": "Kaikeyī asked the throne for Bharata and fourteen years in the forest for Śrī Rāma",
       "type": "scripture",
       "source": "manas ayodhya.29.cau1-29.cau2",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "it was the eve of the coronation",
       "type": "scripture",
       "source": "manas ayodhya.11.cau1-29.cau2",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -1860,7 +1923,13 @@
       "fact": "Bharata put the sandals on the throne and lived as an ascetic at Nandigrāma",
       "type": "scripture",
       "source": "manas ayodhya.323.do323-324.cau1",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "Bharata would not take the kingdom",
+      "type": "scripture",
+      "source": "manas ayodhya.177.do177-178.cau2",
+      "check": "confirmed"
      }
     ]
    }
@@ -1874,13 +1943,13 @@
       "fact": "six seasons of two months each",
       "type": "history",
       "source": "https://en.wikipedia.org/wiki/Ritu_(season); Gita Press, Śrī Rāmacaritamānasa (manas/meanings/en/gitapress.json), footnote to bal.42.cau2",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the story's parts are matched to the seasons",
       "type": "scripture",
       "source": "manas bal.42.cau1-42.cau3",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -1894,13 +1963,13 @@
       "fact": "Makara Saṅkrānti marks the sun's entry into Capricorn, on 14 or 15 January",
       "type": "history",
       "source": "https://en.wikipedia.org/wiki/Makar_Sankranti",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the yearly Māgha Melā at Prayāga",
       "type": "history",
       "source": "https://en.wikipedia.org/wiki/Makar_Sankranti; https://en.wikipedia.org/wiki/Magh_Mela",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -1914,13 +1983,13 @@
       "fact": "he is the presiding deity of Prayāga",
       "type": "commentary",
       "source": "Gita Press, Śrī Rāmacaritamānasa (manas/meanings/en/gitapress.json), meaning of bal.44.cau3",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Mādhava is a name of Viṣṇu",
       "type": "language",
       "source": "Apte and Monier-Williams, mādhava",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -1942,19 +2011,19 @@
       "fact": "Mahiṣa defeated the gods and drove them from heaven",
       "type": "scripture",
       "source": "durga-saptashati 2.2-2.7",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the Goddess cut off his head",
       "type": "scripture",
       "source": "durga-saptashati 3.40-3.42",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "mahiṣa is a buffalo",
       "type": "language",
       "source": "Monier-Williams, mahiṣa",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -1978,13 +2047,13 @@
       "fact": "Rāvaṇa asked to die at no one's hands save monkeys and men, and it was granted",
       "type": "scripture",
       "source": "manas bal.177.cau2-177.cau3",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the Lord wants to make Brahmā's word true",
       "type": "scripture",
       "source": "manas bal.49.cau1",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -1998,13 +2067,13 @@
       "fact": "Mārīca is the son of Tāṭakā",
       "type": "scripture",
       "source": "valmiki-ramayana bala.25.9",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "he became a golden deer and led Śrī Rāma far away; Rāvaṇa carried Sītā off",
       "type": "scripture",
       "source": "manas aranya.24.cau3-28.do28",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -2013,5 +2082,5 @@
  "dropped": {},
  "meaning_fixes": [],
  "new_shared": {},
- "checked": false
+ "checked": true
 }

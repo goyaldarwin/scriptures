@@ -3,19 +3,19 @@
   "ayodhya.22.do22": [
    {
     "hi": "कोपभवन महलका वह कमरा था जहाँ रूठी हुई रानी जाकर पड़ रहती थी। रानीका वहाँ जाना ही राजाको बता देता था कि वह नाराज है और उसे मनाना होगा।",
-    "en": "The kopabhavana was a room in the palace where a queen went to lie when she was offended. Her going there was enough to tell the king that she was angry and had to be won over.",
+    "en": "The sulking-chamber (kopabhavana) was a room in the palace where a queen went to lie when she was offended. Her going there was enough to tell the king that she was angry and had to be won over.",
     "facts": [
      {
       "fact": "Mantharā tells Kaikeyī to put on soiled clothes, enter the kopabhavana and lie on the bare floor as if angry",
       "type": "scripture",
       "source": "valmiki-ramayana ayodhya.9.22",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the king is alarmed merely at hearing that she is in the kopabhavana",
       "type": "scripture",
       "source": "manas ayodhya.25.cau1",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -44,7 +44,7 @@
       "fact": "the thief's wife does not weep openly lest the secret come out; the teacher is Mantharā",
       "type": "commentary",
       "source": "manas (Gita Press meaning) ayodhya.27.cau3 (hi, en)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -63,19 +63,19 @@
       "fact": "a hood over the eyes keeps a hunting hawk calm",
       "type": "history",
       "source": "https://www.themodernapprentice.com/hoods.htm",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "kulaha is the cap over the hawk's eyes, opened to let it loose",
       "type": "commentary",
-      "source": "manas (Gita Press meaning) ayodhya.28.cau4 (hi)",
-      "check": null
+      "source": "manas (Gita Press meaning) ayodhya.28.cau4 (hi, and the footnote in en)",
+      "check": "confirmed"
      },
      {
       "fact": "the next verse has her about to loose the hawk of her words",
       "type": "scripture",
       "source": "manas ayodhya.28.do28",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -94,19 +94,19 @@
       "fact": "Śibi cut his own flesh for the hawk to save the dove",
       "type": "scripture",
       "source": "mahabharata 3.197.1-3.197.27",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Dadhīci gave up his body, and the thunderbolt was made from his bones",
       "type": "scripture",
       "source": "bhagavata-purana 6.10.7-6.10.15",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Bali would not go back on his promise of three steps and lost everything",
       "type": "scripture",
-      "source": "bhagavata-purana 8.19.16-8.22.3",
-      "check": null
+      "source": "bhagavata-purana 8.19.16-8.22.3; manas (Gita Press footnote) ayodhya.30.cau4 (en)",
+      "check": "confirmed"
      }
     ]
    }
@@ -125,19 +125,20 @@
       "fact": "the dying king remembers the blind ascetic's curse and tells Kausalyā",
       "type": "scripture",
       "source": "manas ayodhya.155.cau2",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "he shot by sound before dawn and hit the ascetic's son",
+      "fact": "still a prince and unmarried, he shot by sound in the dark and hit the ascetic's son",
       "type": "scripture",
-      "source": "valmiki-ramayana ayodhya.63.20-63.51",
-      "check": null
+      "source": "valmiki-ramayana ayodhya.63.11-63.52",
+      "check": "corrected",
+      "was": "the fact did not cover his youth; the passage that gives it is 63.11 and 63.14"
      },
      {
       "fact": "the father's curse: you too will die of grief for a son",
       "type": "scripture",
       "source": "valmiki-ramayana ayodhya.64.54-64.58",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -151,13 +152,20 @@
       "fact": "nahārū is tāṃt, gut or sinew; she is killing a cow for it and will repent",
       "type": "commentary",
       "source": "manas (Gita Press meaning) ayodhya.36.cau4 (hi, en)",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "the Mānas sets the killer of a cow at the far end from the good, as Magadha from Kāśī",
+      "fact": "the Mānas names the Brahmin and the killer of a cow as opposites",
       "type": "scripture",
       "source": "manas bal.6.cau4",
-      "check": null
+      "check": "corrected",
+      "was": "said the pair was set against the good “as Magadha from Kāśī”; the verse pairs the cow-killer with the Brahmin"
+     },
+     {
+      "fact": "whoever kills a cow sinks in hell for as many years as the cow has hairs",
+      "type": "scripture",
+      "source": "mahabharata 13.74.4",
+      "check": "confirmed"
      }
     ]
    }
@@ -171,13 +179,13 @@
       "fact": "masān jagānā: difficult, frightful rites in a cremation ground to tame evil spirits",
       "type": "language",
       "source": "https://www.wisdomlib.org/definition/masan",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "she is silent, as if sitting in the cremation ground to master a spell over ghosts",
       "type": "commentary",
       "source": "manas (Gita Press meaning) ayodhya.36.do36 (hi)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -201,25 +209,25 @@
       "fact": "later texts call Kīkaṭa, that is Magadha, an unholy land that holds a few holy places, Gayā and Rājagṛha among them",
       "type": "history",
       "source": "https://jainqq.org/pagetext/Political_History_Of_Ancient_India/032292/141 (Raychaudhuri, Political History of Ancient India, p. 112, citing the Bṛhaddharma Purāṇa)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the Mānas itself pairs Kāśī and Magadha as opposites",
       "type": "scripture",
       "source": "manas bal.6.cau4",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Magadha here is south Bihar",
       "type": "commentary",
       "source": "manas (Gita Press meaning) ayodhya.43.cau4 (en)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Gayā is a place of piṇḍadāna for forefathers",
       "type": "tradition",
       "source": "https://en.wikipedia.org/wiki/Gaya,_India",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -238,35 +246,20 @@
       "fact": "the nine rasas include vīra, hāsya and karuṇa",
       "type": "tradition",
       "source": "https://www.wisdomlib.org/hinduism/essay/vishnudharmottara-purana-art-and-architecture/d/doc1143474.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "an army of karuṇa rasa has come down on Avadh with drums",
       "type": "commentary",
       "source": "manas (Gita Press meaning) ayodhya.46.do46 (hi)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "ayodhya.47.cau2": [
    {
-    "hi": "बाँसके वनमें आग बाहरसे नहीं आती; बाँस आपसमें रगड़ खाते हैं और उसी आगसे सारा वन जल जाता है। कैकेयी भी इसी कुलकी है, और रघुकुलका नाश उसीके भीतरसे उठा।",
-    "en": "The fire in a bamboo forest does not come from outside: the bamboos rub against one another, and the spark burns down the whole forest. Kaikeyī too is of this family, and the ruin of Raghu's line has risen from within it.",
-    "facts": [
-     {
-      "fact": "a bamboo forest burns to ashes in the fire born of its own rubbing, an image for a family destroying itself",
-      "type": "scripture",
-      "source": "bhagavata-purana 3.1.21, 3.4.2",
-      "check": null
-     },
-     {
-      "fact": "the Mānas uses the same image for one born to ruin his own line",
-      "type": "scripture",
-      "source": "manas ayodhya.164.cau4, lanka.21.cau3",
-      "check": null
-     }
-    ]
+    "key": "bamboo-fire"
    }
   ],
   "ayodhya.48.cau3": [
@@ -278,31 +271,32 @@
       "fact": "Śibi gave his flesh for the dove",
       "type": "scripture",
       "source": "mahabharata 3.197.1-3.197.27",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Dadhīci's bones became the thunderbolt",
       "type": "scripture",
       "source": "bhagavata-purana 6.10.7-6.10.15",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Hariścandra gave Viśvāmitra his kingdom and sold his wife, son and himself to pay him",
       "type": "tradition",
-      "source": "https://vishvasa.github.io/AgamaH/AryaH/hinduism/sAmya-vaiShamye/articles/lochtefeld_hinduism-encyclopedia/entries/H/Harishchandra",
-      "check": null
+      "source": "manas (Gita Press footnote) ayodhya.48.cau3 (en); Monier-Williams, हरिश्चन्द्र (from the Mārkaṇḍeya Purāṇa)",
+      "check": "corrected",
+      "was": "rested on an encyclopedia alone"
      },
      {
       "fact": "Viśvāmitra was pleased to see Hariścandra firm in truth with his wife",
       "type": "scripture",
       "source": "bhagavata-purana 9.7.26",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the wise do not blame the king, knowing the bounds of dharma",
       "type": "scripture",
       "source": "manas ayodhya.48.cau2",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -316,19 +310,19 @@
       "fact": "the cātaka drinks only the rain that falls under Svāti",
       "type": "tradition",
       "source": "https://www.patrika.com/hot-on-web/do-you-know-which-bird-drinks-only-rain-water-7332784/",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the thirsting cātakas want the rain of Svāti in autumn",
       "type": "commentary",
       "source": "manas (Gita Press meaning) ayodhya.52.do52",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the Mānas uses the same belief of Sītā's joy",
       "type": "scripture",
       "source": "manas bal.263.cau3",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -342,13 +336,13 @@
       "fact": "the Lord promised the gods to take away the whole burden of the earth",
       "type": "scripture",
       "source": "manas bal.187.cau4",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "in the forest he vows to clear the earth of demons",
       "type": "scripture",
       "source": "manas aranya.9.do9",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -362,19 +356,19 @@
       "fact": "in the rains the javāsā is left without leaves",
       "type": "scripture",
       "source": "manas kishkindha.15.cau2",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Kausalyā withered as the javāsā does when rain falls on it",
       "type": "commentary",
       "source": "manas (Gita Press meaning) ayodhya.54.cau1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "javāsā (yavāsaka) is the shrub Alhagi maurorum",
       "type": "language",
       "source": "tools/meanings/sanskrit_dict.py look यवासक (Monier-Williams)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -397,46 +391,46 @@
      {
       "fact": "the saying that a snake with a musk-shrew goes blind or leprous whether it swallows it or spits it out",
       "type": "tradition",
-      "source": "https://www.rekhtadictionary.com/meaning-of-ugle-to-andhaa-khaae-to-kodhii?lang=hi",
-      "check": null
+      "source": "https://www.rekhtadictionary.com/meaning-of-ugle-to-andhaa-khaae-to-kodhii?lang=hi; manas (Gita Press footnote) ayodhya.55.cau2 (en), where it seizes it by mistake",
+      "check": "confirmed"
      },
      {
       "fact": "to keep him breaks dharma, to let him go is a great loss",
       "type": "scripture",
       "source": "manas ayodhya.55.cau2-55.cau3",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "ayodhya.56.cau1": [
    {
-    "hi": "मनुस्मृति माताको पितासे हजार गुना बढ़कर मानती है, इसलिये माता पिताकी आज्ञा रोक सकती है। पर दूसरी पंक्तिकी माता कैकेयी है। कौसल्याजी उसे भी श्रीरामजीकी माता मानती हैं, इसलिये उसकी बात नहीं काटतीं।",
-    "en": "The laws of Manu hold a mother to be a thousand times greater than a father, so a mother may stop what a father commands. But the mother in the second line is Kaikeyī. Kausalyā counts her too as Śrī Rāma's mother, and so does not overrule her.",
+    "hi": "मनुस्मृति माताको पितासे हजार गुना बढ़कर मानती है, इसीसे कौसल्याजी कहती हैं कि केवल पिताकी आज्ञा हो, तो मत जाओ। पर दूसरी पंक्तिकी माता कैकेयी है। कौसल्याजी उसे भी श्रीरामजीकी माता मानती हैं, इसलिये उसकी बात नहीं काटतीं।",
+    "en": "The laws of Manu hold a mother to be a thousand times greater than a father, so Kausalyā says that if the command is his father's alone, he should not go. But the mother in the second line is Kaikeyī. Kausalyā counts her too as Śrī Rāma's mother, and so does not overrule her.",
     "facts": [
      {
       "fact": "the mother is a thousand times more venerable than the father",
       "type": "scripture",
       "source": "Manusmṛti 2.145, https://hindubooks.org/scriptures/manusmriti/ch2/ch2_141_150.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "a mother's dignity is above all",
       "type": "scripture",
       "source": "mahabharata 13.105.16",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śrī Rāma has the consent of Kaikeyī, whom he calls mother",
       "type": "scripture",
       "source": "manas ayodhya.41.do41",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Kausalyā holds Rāma and Bharata equally as her sons",
       "type": "scripture",
       "source": "manas ayodhya.55.cau3",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -450,13 +444,13 @@
       "fact": "by the custom of the ancient royal sages an old king gives the people into his sons' care and lives in the forest",
       "type": "scripture",
       "source": "valmiki-ramayana ayodhya.23.26",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "forest life is right for a king at the end, but his age makes her grieve",
       "type": "commentary",
       "source": "manas (Gita Press meaning) ayodhya.56.cau2",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -470,13 +464,13 @@
       "fact": "the question is whether body and life go with him or life alone",
       "type": "commentary",
       "source": "manas (Gita Press meaning) ayodhya.58.cau2",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "she tells him that her life will not last if he leaves her in Ayodhyā",
       "type": "scripture",
       "source": "manas ayodhya.66.do66",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -495,31 +489,31 @@
       "fact": "Gālava is the example of one who came to grief by obstinacy",
       "type": "scripture",
       "source": "mahabharata 5.106.6-5.106.7",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "told again and again to go, he kept asking what fee to give, and Viśvāmitra in anger asked for 800 white horses, each with one dark ear",
       "type": "scripture",
       "source": "mahabharata 5.106.21-5.106.27",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "he went from king to king to find the horses",
       "type": "scripture",
       "source": "mahabharata 5.114.15-5.119.23",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Nahuṣa, in Indra's place, made the sages carry his litter",
       "type": "scripture",
       "source": "mahabharata 5.15.20-5.15.22",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "he kicked Agastya and was cursed to become a great snake",
       "type": "scripture",
       "source": "mahabharata 5.17.12-5.17.17, 3.181.36-3.181.38",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -548,19 +542,19 @@
       "fact": "gods and asuras churned the ocean with Mandara as the churning-rod",
       "type": "scripture",
       "source": "mahabharata 1.18.15",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Meru is the king of mountains and all of gold",
       "type": "scripture",
       "source": "bhagavata-purana 5.16.7",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "he has just said that such teaching is for the steadfast who bear the yoke of dharma",
       "type": "scripture",
       "source": "manas ayodhya.72.cau1",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -574,19 +568,19 @@
       "fact": "the rule of the Vedas: the doer gets the fruit",
       "type": "scripture",
       "source": "manas ayodhya.77.cau4",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "here the opposite is happening",
       "type": "commentary",
       "source": "manas (Gita Press meaning) ayodhya.77.do77 (hi, en)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the boons were asked by Kaikeyī and promised by the king",
       "type": "scripture",
       "source": "manas ayodhya.28.cau1-29.cau2",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -605,59 +599,61 @@
       "fact": "the gods' joy was that the demons would now be destroyed, their grief was for the people of Ayodhyā",
       "type": "commentary",
       "source": "manas (Gita Press meaning) ayodhya.81.cau2 (hi)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the gods had wanted Rāma to go to the forest so that their purpose might be done",
       "type": "scripture",
       "source": "manas ayodhya.11.do11",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "ayodhya.84.do84": [
    {
-    "hi": "तमसा अयोध्याके पास बहनेवाली नदी है, जिसे आज टोंस भी कहते हैं। यह अम्बेडकरनगर और आजमगढ़से होकर आगे गंगामें मिलती है।",
-    "en": "The Tamasā is a river near Ayodhyā, today also called the Tons. It flows on through Ambedkar Nagar and Azamgarh and at last joins the Gaṅgā.",
+    "hi": "तमसा अयोध्याके पास बहनेवाली नदी है, जिसे आज टोंस भी कहते हैं। यह आजमगढ़से होकर बलियाके पास गंगामें मिलती है।",
+    "en": "The Tamasā is a river near Ayodhyā, today also called the Tons. It flows through Azamgarh and joins the Gaṅgā near Ballia.",
     "facts": [
      {
-      "fact": "the Tamsa flows through the Faizabad (Ayodhya), Ambedkar Nagar, Azamgarh, Mau and Ballia districts to the Ganges; Rāma's first night was on its bank",
+      "fact": "the Tamsa flows through the Faizabad (Ayodhya), Azamgarh, Mau and Ballia districts and joins the Ganges near Ballia; Rāma's first night was on its bank",
       "type": "history",
       "source": "https://blog.mygov.in/?p=207003",
-      "check": null
+      "check": "corrected",
+      "was": "gave Ambedkar Nagar as downstream of Ayodhya; the page has the river rise there"
      },
      {
       "fact": "the river is today known as Tons",
       "type": "history",
       "source": "https://www.hindu-blog.com/2016/02/tamasa-river-in-hinduism.html",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāma's first halt was on the Tamasā",
       "type": "scripture",
-      "source": "valmiki-ramayana ayodhya.45.32-46.16",
-      "check": null
+      "source": "valmiki-ramayana ayodhya.45.32-46.17",
+      "check": "confirmed"
      }
     ]
    }
   ],
   "ayodhya.85.cau3": [
    {
-    "hi": "देवता चाहते थे कि श्रीरामजी वन जायँ, क्योंकि राक्षसोंका नाश वहीं होना था। इसीलिये उन्होंने सरस्वतीजीसे मन्थराकी बुद्धि भी पलटवायी थी (दोहा ११–१२)। यहाँ वे लोगोंको गहरी नींदमें रखते हैं, जिससे कोई उन्हें लौटा न सके।",
-    "en": "The gods wanted Śrī Rāma to go to the forest, for it was there that the demons would be destroyed. For this they had also had Sarasvatī turn Mantharā's mind (dohās 11 and 12). Here they keep the people in a deep sleep, so that no one can turn him back.",
+    "hi": "देवता चाहते थे कि श्रीरामजी वन जायँ, क्योंकि राक्षसोंका नाश वहीं होना था। इसीलिये उन्होंने सरस्वतीजीसे मन्थराकी बुद्धि भी पलटवायी थी (दोहा ११–१२)। यहाँ भी उन्हींकी माया सोये हुए लोगोंकी बुद्धिको और ढक देती है।",
+    "en": "The gods wanted Śrī Rāma to go to the forest, for it was there that the demons would be destroyed. For this they had also had Sarasvatī turn Mantharā's mind (dohās 11 and 12). Here too it is their māyā that clouds the minds of the sleeping people still more.",
     "facts": [
      {
       "fact": "the gods begged Sarasvatī to make Rāma leave the kingdom for the forest, and she turned Mantharā's mind",
       "type": "scripture",
       "source": "manas ayodhya.11.do11-12.do12",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the gods' māyā also clouded the sleeping people's minds",
       "type": "commentary",
       "source": "manas (Gita Press meaning) ayodhya.85.cau3",
-      "check": null
+      "check": "corrected",
+      "was": "the footnote went further: that the gods kept the people asleep so that no one could turn Rāma back; no source says so"
      }
     ]
    }
@@ -671,13 +667,13 @@
       "fact": "they praise the fish, which dies as soon as it is taken out of water",
       "type": "commentary",
       "source": "manas (Gita Press meaning) ayodhya.86.cau3 (en)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the fish that cannot live without water is the Mānas's image of such love",
       "type": "scripture",
       "source": "manas bal.151.cau3",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -696,13 +692,13 @@
       "fact": "Shringverpur, about 45 km from Prayagraj on the Ganga; capital of the Niṣāda king; believed named after Shringi Rishi",
       "type": "history",
       "source": "https://prayagraj.nic.in/places-of-interest/",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Guha, of Niṣāda birth, ruled at Śṛṅgaverapura",
       "type": "scripture",
       "source": "valmiki-ramayana ayodhya.50.33",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -721,25 +717,25 @@
       "fact": "Guha, a Niṣāda by birth, was king there and Rāma's friend, dear as life",
       "type": "scripture",
       "source": "valmiki-ramayana ayodhya.50.33",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "his people had boats on the river and ferried travellers",
       "type": "scripture",
       "source": "valmiki-ramayana ayodhya.52.6-52.7, 84.7",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the world counted him low, yet Rāma took him to his heart",
       "type": "scripture",
       "source": "manas ayodhya.194.cau2-194.cau3",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāma calls him friend",
       "type": "scripture",
       "source": "manas ayodhya.88.cau4",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -754,7 +750,7 @@
    "now": "he on the strength of whose arms the king of the gods has his dwelling, and on whose looks all kings wait,",
    "new": "He on the strength of whose arms the king of the gods has his dwelling, and on whose looks all kings wait,",
    "why": "a new sentence after a full stop begins with a capital",
-   "check": null
+   "check": "confirmed"
   },
   {
    "id": "ayodhya.56.do56",
@@ -763,7 +759,7 @@
    "now": "Thinking this over, I will not insist and make a show of false love.",
    "new": "Thinking this over, I will not insist and make a show of false love;",
    "why": "the sentence goes on with “but” in the next line",
-   "check": null
+   "check": "confirmed"
   },
   {
    "id": "ayodhya.60.cau1",
@@ -772,9 +768,18 @@
    "now": "For the forest Brahmā made the daughters of the Kol and Kirāta peoples, who know nothing of worldly pleasures;",
    "new": "For the forest Brahmā made the daughters of the Kol and Kirāta peoples, who know nothing of worldly pleasures.",
    "why": "the next line begins a new sentence",
-   "check": null
+   "check": "confirmed"
+  },
+  {
+   "id": "ayodhya.55.cau2",
+   "lang": "en",
+   "line": 0,
+   "now": "Duty and love together hemmed in her mind; she was in the plight of a snake that has seized a muskrat.",
+   "new": "Duty and love together hemmed in her mind; she was in the plight of a snake that has seized a musk-shrew.",
+   "why": "छछूँदर is the musk-shrew, which the older dictionaries call musk-rat; the muskrat is a different animal, of North America",
+   "check": "confirmed"
   }
  ],
  "new_shared": {},
- "checked": false
+ "checked": true
 }

@@ -9,19 +9,19 @@
       "fact": "A comet is an omen of misfortune",
       "type": "scripture",
       "source": "bhagavata-purana 3.17.4; mahabharata 5.37.43",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Fire born of the bamboos' own rubbing burns the bamboo forest, an image for a family destroying itself",
       "type": "scripture",
       "source": "bhagavata-purana 3.1.21",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Bharata likens himself to Ketu and to fire in a bamboo forest",
       "type": "commentary",
       "source": "manas ayodhya.164.cau4 (Gita Press, hi)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -35,7 +35,7 @@
       "fact": "Worshippers of spirits go to the spirits, worshippers of the Lord to him",
       "type": "scripture",
       "source": "bhagavad-gita 9.25",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -49,13 +49,13 @@
       "fact": "Teaching the Veda for money is an evil of the Kali age",
       "type": "scripture",
       "source": "bhagavata-purana m.1.36 (Māhātmya); mahabharata 3.190.52",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The verse speaks of milking (duhi) dharma",
       "type": "commentary",
       "source": "manas ayodhya.168.cau1 (Gita Press, hi)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -63,19 +63,19 @@
   "ayodhya.170.cau1": [
    {
     "hi": "उस समय पतिकी चितापर पत्नीके जल जानेकी प्रथा भी थी, जिसे सती होना कहते थे। भरतजीने पैर पकड़कर माताओंको इससे रोक लिया, और वे श्रीरामजीको फिर देखनेकी आशामें जीती रहीं।",
-    "en": "There was a custom, called satī, of a wife burning herself on her husband's pyre. By clasping their feet Bharata held the mothers back from it, and they lived on, hoping to see Śrī Rāma again.",
+    "en": "There was in those days a custom, called satī, of a wife burning herself on her husband's pyre. By clasping their feet Bharata held the mothers back from it, and they lived on, hoping to see Śrī Rāma again.",
     "facts": [
      {
       "fact": "Bharata kept the mothers from becoming satī",
       "type": "commentary",
       "source": "manas ayodhya.170.cau1 (Gita Press, hi)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Wives mounting the husband's pyre is known in the epic: Vasudeva's four wives",
       "type": "scripture",
       "source": "mahabharata 16.7.24",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -89,19 +89,20 @@
       "fact": "Bharata gave the sesame-water offering and performed the ten-day rite",
       "type": "commentary",
       "source": "manas ayodhya.170.cau3 (Gita Press, hi)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "A ball of food is offered each day for ten days by the son",
       "type": "scripture",
       "source": "Garuḍa Purāṇa (Sāroddhāra) ch. 11, tr. Wood and Subrahmanyam, https://sacred-texts.com/hin/gpu/gpu13.htm",
-      "check": null
+      "check": "confirmed"
      },
      {
-      "fact": "After the body is burned a new body arises; the first day's ball forms its head, the later ones the rest",
+      "fact": "The ten days' balls build the departed a new body, the head on the first day and the other parts after; in it he goes on the journey",
       "type": "scripture",
-      "source": "Garuḍa Purāṇa, Preta Kalpa 15.69, https://vedapath.app/id/garuda-purana/preta-kalpa/15/69",
-      "check": null
+      "source": "Garuḍa Purāṇa (Sāroddhāra) ch. 1, tr. Wood and Subrahmanyam, https://sacred-texts.com/hin/gpu/gpu03.htm",
+      "check": "corrected",
+      "was": "the verse page cited (Preta Kalpa 15.69) gives only the head, not the whole body or the journey"
      }
     ]
    }
@@ -115,13 +116,19 @@
       "fact": "After ten days Bharata bathed for purification and did the eleventh-day śrāddha, and the twelfth-day rites",
       "type": "scripture",
       "source": "valmiki-ramayana ayodhya.77.1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "He gave Brahmins wealth, cows, vehicles and houses for the king's good in the other world",
       "type": "scripture",
       "source": "valmiki-ramayana ayodhya.77.2-77.3",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "Near kin are impure for ten days after a death; for the Kali age ten days hold for all classes",
+      "type": "scripture",
+      "source": "Garuḍa Purāṇa (Sāroddhāra) ch. 13, tr. Wood and Subrahmanyam, https://sacred-texts.com/hin/gpu/gpu15.htm",
+      "check": "confirmed"
      }
     ]
    }
@@ -135,13 +142,13 @@
       "fact": "The list runs through Brahmin, king, Vaiśya, Śūdra, then student, householder, ascetic and forest hermit",
       "type": "scripture",
       "source": "manas ayodhya.172.cau2-ayodhya.173.cau1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The king of Kosala is not to be grieved for",
       "type": "scripture",
       "source": "manas ayodhya.172.cau1, ayodhya.173.cau3",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -155,19 +162,19 @@
       "fact": "Paraśurāma killed his mother at his father's command, and asked as his boon that she live again",
       "type": "scripture",
       "source": "bhagavata-purana 9.16.5-9.16.8",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Her name was Reṇukā, his father Jamadagni",
       "type": "scripture",
       "source": "bhagavata-purana 9.15.12-9.15.13",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Yayāti was cursed with old age by Śukrācārya; his youngest son Pūru took it and gave his youth",
       "type": "scripture",
       "source": "bhagavata-purana 9.18.36-9.18.45",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -181,19 +188,19 @@
       "fact": "Viśvakarmā made the thunderbolt from Dadhīci's bones",
       "type": "scripture",
       "source": "bhagavata-purana 6.10.15",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "An effect is harder than its cause; bone and thunderbolt, stone and iron",
       "type": "commentary",
       "source": "manas ayodhya.179.do179 (Gita Press, hi)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Bharata speaks of his hard heart and of his body born of Kaikeyī",
       "type": "scripture",
       "source": "manas ayodhya.179.cau4, ayodhya.180.cau1",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -207,13 +214,13 @@
       "fact": "Bharata has just named the exile, his father's death and the offer of the crown",
       "type": "scripture",
       "source": "manas ayodhya.180.cau2-ayodhya.180.cau3",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Giving wine to one so afflicted is no cure",
       "type": "commentary",
       "source": "manas ayodhya.180.do180 (Gita Press, hi)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -227,13 +234,13 @@
       "fact": "Where there is water there is mud in the end; Bharata will hear and bear the blame",
       "type": "commentary",
       "source": "manas ayodhya.182.cau2 (Gita Press, hi)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "It all happened because of him",
       "type": "scripture",
       "source": "manas ayodhya.182.cau3",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -247,19 +254,19 @@
       "fact": "Mantras draw out a serpent's poison",
       "type": "scripture",
       "source": "manas bal.32.cau5 (Gita Press, hi)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "bīja: the germ of a magical formula; bījākṣara: the first syllable of a mantra; bījamantra: a mystical syllable of a mantra",
       "type": "language",
       "source": "Monier-Williams 1899, bīja, bījākṣara, bījamantra",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The people were burnt by the poison of separation and woke as at a mantra with its seed",
       "type": "commentary",
       "source": "manas ayodhya.184.cau1 (Gita Press, hi)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -273,19 +280,19 @@
       "fact": "The gem does not take on the serpent's faults but removes poison",
       "type": "commentary",
       "source": "manas ayodhya.184.cau4 (Gita Press, hi)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The serpent's gem keeps its own virtue in bad company",
       "type": "commentary",
       "source": "manas bal.3.cau5 (Gita Press, hi)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The people say this in answer to anyone who would suspect Bharata for his mother's sake",
       "type": "scripture",
       "source": "manas ayodhya.184.cau3",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -309,39 +316,40 @@
       "fact": "Arundhatī is Vasiṣṭha's wife",
       "type": "scripture",
       "source": "mahabharata 1.173.6",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "She is named among the model wives",
       "type": "scripture",
       "source": "mahabharata 3.113.23; valmiki-ramayana sundara.24.13",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "He took the materials of the agnihotra with him",
       "type": "commentary",
       "source": "manas ayodhya.187.cau3 (Gita Press, hi)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The agnihotra is an offering in the sacred fire of constant (nitya) obligation",
       "type": "language",
       "source": "Monier-Williams 1899, agnihotra",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "ayodhya.190.cau3": [
    {
-    "hi": "दोनों हाथोंमें लड्डू यानी हर हालमें लाभ। जीते तो श्रीरामजीके सेवकका यश मिलेगा, और मारे गये तो श्रीरामजीके काम आकर भगवान्‌का धाम।",
-    "en": "Sweets in both hands is a saying for gaining either way. If Guha wins, he will have the fame of being Śrī Rāma's servant; if he is killed, he will have died in Śrī Rāma's service and will go to the Lord.",
+    "hi": "दोनों हाथोंमें लड्डू यानी हर हालमें लाभ। जीते तो श्रीरामजीके सेवकका यश मिलेगा, और मारे गये तो सदाके लिये उन्हींकी सेवा।",
+    "en": "Sweets in both hands is a saying for gaining either way. If Guha wins, he will have the fame of being Śrī Rāma's servant; if he is killed, he will serve Śrī Rāma for ever.",
     "facts": [
      {
       "fact": "Sweets in both hands: fame if he wins, the Lord's service for ever if he dies",
       "type": "commentary",
       "source": "manas ayodhya.190.cau3 (Gita Press, hi)",
-      "check": null
+      "check": "corrected",
+      "was": "the note said he would go to the Lord's abode; the source says he gains Śrī Rāma's service for ever"
      }
     ]
    }
@@ -355,19 +363,25 @@
       "fact": "A sneeze on the left is held auspicious, on the right or in front inauspicious",
       "type": "tradition",
       "source": "https://www.indianetzone.com/omens_related_sneeze_vastu_shastra",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The omen-readers took it to mean victory",
       "type": "commentary",
       "source": "manas ayodhya.192.cau2 (Gita Press, hi)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The old man read it as meeting, not fighting",
       "type": "scripture",
       "source": "manas ayodhya.192.cau3",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "A sneeze before starting work is taken in northern India as a sign of interruption",
+      "type": "tradition",
+      "source": "https://en.wikipedia.org/wiki/Sneeze",
+      "check": "confirmed"
      }
     ]
    }
@@ -381,19 +395,19 @@
       "fact": "One says one's name when bowing to elders",
       "type": "scripture",
       "source": "mahabharata 3.159.1; manas bal.269.cau1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Guha bowed from afar, saying his name",
       "type": "commentary",
       "source": "manas ayodhya.193.cau3 (Gita Press, hi)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The world counted him low in every way",
       "type": "scripture",
       "source": "manas ayodhya.194.cau2",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -407,39 +421,40 @@
       "fact": "Contact even with his shadow was held to call for bathing",
       "type": "commentary",
       "source": "manas ayodhya.194.cau2 (Gita Press, hi)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The verse's own word is sprinkling (sīñcā); Bharata embraces him all the same",
       "type": "scripture",
       "source": "manas ayodhya.194.cau2",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "ayodhya.194.cau4": [
    {
-    "hi": "कर्मनाशा बिहार और उत्तर प्रदेशकी सीमापर बहनेवाली नदी है। मान्यता है कि उसका पानी छूनेसे किये हुए पुण्य नष्ट हो जाते हैं; नामका अर्थ भी यही है। पर वही पानी गंगाजीमें मिलकर पवित्र हो जाता है, जैसे श्रीरामजीसे मिलकर निषादराज।",
-    "en": "The Karmanāśā is a river on the border of Bihar and Uttar Pradesh. Its water is believed to wipe out the merit of whoever touches it, and its name means just that. Yet once it flows into the Gaṅgā the same water is holy, as Guha became holy when Śrī Rāma embraced him.",
+    "hi": "कर्मनाशा बिहार और उत्तर प्रदेशकी सीमापर बहनेवाली नदी है। मान्यता है कि उसमें एक डुबकीसे ही किये हुए पुण्य नष्ट हो जाते हैं; नामका अर्थ भी यही है। पर वही पानी गंगाजीमें मिलकर पवित्र हो जाता है, जैसे श्रीरामजीसे मिलकर निषादराज।",
+    "en": "The Karmanāśā is a river on the border of Bihar and Uttar Pradesh. A single dip in it is believed to wipe out all one's merit, and its name means just that. Yet once it flows into the Gaṅgā the same water is holy, as Guha became holy when Śrī Rāma embraced him.",
     "facts": [
      {
       "fact": "The river forms the Bihar–Uttar Pradesh boundary and is believed to wash away merit",
       "type": "tradition",
       "source": "https://sandrp.in/2016/12/28/kirtinasha-to-vidrupa-the-lesser-river-goddesses/",
-      "check": null
+      "check": "corrected",
+      "was": "said that touching the water destroys merit; the source says a dip"
      },
      {
       "fact": "Its water, once in the Gaṅgā, is placed on the head by all",
       "type": "commentary",
       "source": "manas ayodhya.194.cau4 (Gita Press, hi)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Śrī Rāma embraced Guha and made him a purifier of the world",
       "type": "scripture",
       "source": "manas ayodhya.194.cau3",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -449,46 +464,48 @@
   ],
   "ayodhya.194.do194": [
    {
-    "hi": "श्वपच चाण्डालोंको कहते थे; शबर, कोल और किरात जंगल-पहाड़के लोग थे, खस उत्तरके, और यवन विदेशी। ऊँचे कहलानेवाले लोग इन सबको अपनेसे बाहर मानते थे। भागवत भी ऐसी ही सूची देकर कहता है कि भगवान्‌की शरणमें सब पवित्र हैं।",
-    "en": "Śvapaca was a name for the Caṇḍālas; the Śabaras, Kols and Kirātas were peoples of the forests and hills, the Khasas a people of the north, and the Yavanas foreigners. Those who called themselves high held all of them to be outsiders. The Bhāgavata gives a similar list and says that in the Lord's refuge all are pure.",
+    "hi": "श्वपच चाण्डालोंको कहते थे; शबर, कोल और किरात जंगल-पहाड़के लोग थे, खस उत्तरके, और यवन विदेशी। ऊँचे कहलानेवाले लोग इन सबको अपनेसे बाहर मानते थे। भागवत भी ऐसी ही सूची देकर कहता है कि भगवान्‌के भक्तोंकी शरण लेकर ये सब पवित्र हो जाते हैं।",
+    "en": "Śvapaca was a name for the Caṇḍālas; the Śabaras, Kols and Kirātas were peoples of the forests and hills, the Khasas a people of the north, and the Yavanas foreigners. Those who called themselves high held all of them to be outsiders. The Bhāgavata gives a similar list and says that all of them become pure by taking refuge with the Lord's devotees.",
     "facts": [
      {
       "fact": "śvapaca = Caṇḍāla; śabara and kirāta, mountain and forest tribes; khasa, a people of the north; yavana, a foreigner",
       "type": "language",
       "source": "Monier-Williams 1899, śvapaca, śabara, kirāta, khasa, yavana",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The Kols are forest dwellers, named with the Kirātas",
       "type": "scripture",
       "source": "manas ayodhya.224.cau2",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Kirātas, Yavanas, Khasas and others are purified by taking refuge with the Lord's devotees",
       "type": "scripture",
       "source": "bhagavata-purana 2.4.18",
-      "check": null
+      "check": "corrected",
+      "was": "the note said refuge with the Lord; the verse says with his devotees"
      }
     ]
    }
   ],
   "ayodhya.197.cau3": [
    {
-    "hi": "गंगाजीका जल ब्रह्मका ही पिघला हुआ रूप माना जाता है। एक कथा है कि शिवजीका गाना सुनकर भगवान् विष्णु प्रेमसे पिघलकर जल हो गये, और वही जल गंगाजी हैं।",
-    "en": "The water of the Gaṅgā is held to be Brahman in liquid form. One story says that when Śiva sang, Lord Viṣṇu melted with love and became water, and that water is the Gaṅgā.",
+    "hi": "गंगाजीका जल ब्रह्मका ही पिघला हुआ रूप माना जाता है। कथा है कि एक बार भगवान् विष्णु खुद पिघलकर जल हो गये। वह जल ब्रह्माजीके कमण्डलुमें पहुँचा और वही गंगाजी हैं।",
+    "en": "The water of the Gaṅgā is held to be Brahman in liquid form. The story is that Lord Viṣṇu himself once melted into water, which passed into Brahmā's water-pot, and that water is the Gaṅgā.",
     "facts": [
      {
-      "fact": "Viṣṇu melted at Śiva's song and became the Gaṅgā",
-      "type": "tradition",
-      "source": "https://www.hindu-blog.com/2026/08/ganga-sacred-river-born-from-melting-of.html",
-      "check": null
+      "fact": "Viṣṇu himself once became liquid, went into Brahmā's kamaṇḍalu and became the Gaṅgā, who is therefore Brahman in liquid form",
+      "type": "commentary",
+      "source": "Gita Press, footnote 3 on mahabharata 6.34.31 (Gītā 10.31)",
+      "check": "corrected",
+      "was": "told of Śiva's song from a blog; the song is left out, as no source a checker can trust bears it out"
      },
      {
       "fact": "The verse calls the water brahmamaya, of the nature of Brahman",
       "type": "commentary",
       "source": "manas ayodhya.197.cau3 (Gita Press, hi)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -502,39 +519,39 @@
       "fact": "The gold specks fell from Sītā's ornaments and clothes",
       "type": "commentary",
       "source": "manas ayodhya.199.cau2 (Gita Press, hi)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Bharata infers from the gold on the grass that Sītā slept with her ornaments on",
       "type": "scripture",
       "source": "valmiki-ramayana ayodhya.88.14",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "ayodhya.199.cau3": [
    {
-    "hi": "जनकजी मिथिलाके राजा थे और सारे राजसुखके बीच रहते थे, पर मनसे किसी चीजसे बँधे नहीं थे। महाभारतमें वे कहते हैं कि सारी मिथिला जल जाय, तो भी मेरा कुछ नहीं जलेगा। इसीलिये भोग और योग दोनों उनकी मुट्ठीमें कहे गये हैं।",
-    "en": "Janaka was king of Mithilā and lived amid every royal comfort, yet his heart was bound to none of it. In the Mahābhārata he says that if all Mithilā were to burn, nothing of his would be burnt. So both enjoyment and yoga are said to lie in his palm.",
+    "hi": "जनकजी मिथिलाके राजा थे और सारे राजसुखके बीच रहते थे, पर मनसे किसी चीजसे बँधे नहीं थे। महाभारतमें राजा जनक कहते हैं कि सारी मिथिला जल जाय, तो भी मेरा कुछ नहीं जलेगा। इसीलिये भोग और योग दोनों उनकी मुट्ठीमें कहे गये हैं।",
+    "en": "Janaka was king of Mithilā and lived amid every royal comfort, yet his heart was bound to none of it. In the Mahābhārata King Janaka says that if all Mithilā were to burn, nothing of his would be burnt. So both enjoyment and yoga are said to lie in his palm.",
     "facts": [
      {
       "fact": "King Janaka, liberated while living, said that if Mithilā burned nothing of his would burn",
       "type": "scripture",
       "source": "mahabharata 12.17.18-12.17.19",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Janaka hid his love for Śrī Rāma in yoga and enjoyment",
       "type": "scripture",
       "source": "manas bal.17.cau1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The kings of Mithilā were free of the pairs of opposites even as householders",
       "type": "scripture",
       "source": "bhagavata-purana 9.13.27",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -558,13 +575,13 @@
       "fact": "Bharata answers servants who ask him to ride: Śrī Rāma went on foot",
       "type": "scripture",
       "source": "manas ayodhya.203.cau3",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "It would be fitting for him to go on his head; a servant's duty is the hardest",
       "type": "commentary",
       "source": "manas ayodhya.203.cau4 (Gita Press, hi)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -581,13 +598,19 @@
       "fact": "White and dark are the waters of the Gaṅgā and the Yamunā",
       "type": "commentary",
       "source": "manas ayodhya.204.cau2 (Gita Press, hi)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Bharata sees the dark and white waves together",
       "type": "scripture",
       "source": "manas ayodhya.204.cau3",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "At the Sangam the two rivers meet in two different colours",
+      "type": "tradition",
+      "source": "https://prayagraj.nic.in/places-of-interest/",
+      "check": "confirmed"
      }
     ]
    }
@@ -601,13 +624,13 @@
       "fact": "Begging is not laid down for a kṣatriya",
       "type": "scripture",
       "source": "mahabharata 3.33.51; mahabharata 3.154.10; bhagavata-purana 10.58.40",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The dharma Bharata sets aside is the kṣatriya's rule of not asking",
       "type": "commentary",
       "source": "manas ayodhya.204.cau4 (Gita Press, hi)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -621,13 +644,13 @@
       "fact": "Bharata refuses wealth, dharma, pleasure and nirvāṇa and asks for love in birth after birth",
       "type": "scripture",
       "source": "manas ayodhya.204.do204",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Prayāga, king of holy places, grants every wish",
       "type": "scripture",
       "source": "manas ayodhya.204.cau3",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -641,19 +664,19 @@
       "fact": "The cātaka refuses water lying on the earth",
       "type": "commentary",
       "source": "manas ayodhya.324.do324 (Gita Press, hi)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The cātaka's honour lies in its call not lessening, whatever the cloud does",
       "type": "commentary",
       "source": "manas ayodhya.205.cau2 (Gita Press, hi)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The cātaka is praised for keeping its vow and its love ever new",
       "type": "scripture",
       "source": "manas ayodhya.234.cau2",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -667,33 +690,40 @@
       "fact": "The gods begged Sarasvatī to make Śrī Rāma leave the kingdom for the forest",
       "type": "scripture",
       "source": "manas ayodhya.11.do11, ayodhya.12.cau4",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Sarasvatī turned Mantharā's mind and went away",
       "type": "scripture",
       "source": "manas ayodhya.12.do12",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "ayodhya.209.cau1": [
    {
-    "hi": "कुमुद रातको चाँदनीमें खिलनेवाला कमल है, और चकोर चाँदको एकटक देखनेवाला पक्षी। श्रीरामजीके भक्त भी भरतजीका यश सुनकर वैसे ही खिल उठते हैं। आकाशका चाँद डूबता और घटता है, पर यह यश न डूबेगा, न घटेगा।",
-    "en": "The kumuda is a lotus that opens at night in the moonlight, and the cakora is a bird that gazes at the moon without blinking. Śrī Rāma's devotees blossom in the same way when they hear of Bharata. The moon in the sky sets and wanes; this fame will do neither.",
+    "hi": "कुमुद यानी कुईं रातको चाँदनीमें खिलती है, और चकोर पक्षी चाँदको एकटक देखता है। श्रीरामजीके भक्त भी भरतजीका यश सुनकर वैसे ही खिल उठते हैं। आकाशका चाँद डूबता और घटता है, पर यह यश न डूबेगा, न घटेगा।",
+    "en": "The kumuda is a water-lily that opens at night in the moonlight, and the cakora is a bird that gazes at the moon without blinking. Śrī Rāma's devotees blossom in the same way when they hear of Bharata. The moon in the sky sets and wanes; this fame will do neither.",
     "facts": [
      {
       "fact": "Moonlight is the special joy of the kumuda and the cakora, an image for the good",
       "type": "commentary",
       "source": "manas bal.32.do32ख (Gita Press, hi)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "This moon of fame never sets or wanes",
       "type": "scripture",
       "source": "manas ayodhya.209.cau1",
-      "check": null
+      "check": "confirmed"
+     },
+     {
+      "fact": "kumuda: the white water-lily; cakora: a partridge fabled to live on moonbeams",
+      "type": "language",
+      "source": "Monier-Williams 1899, kumuda, cakora",
+      "check": "corrected",
+      "was": "called the kumuda a lotus"
      }
     ]
    }
@@ -707,19 +737,19 @@
       "fact": "The moon wanes, is seized by Rāhu and grieves the cakravāka",
       "type": "scripture",
       "source": "manas bal.238.cau1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "By day the moon is without lustre",
       "type": "scripture",
       "source": "manas bal.237.do237",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Rāhu attacks the moon and the sun out of enmity, at full and new moon",
       "type": "scripture",
       "source": "bhagavata-purana 8.9.25-8.9.26",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -733,13 +763,13 @@
       "fact": "The Moon in his pride carried off Bṛhaspati's wife Tārā",
       "type": "scripture",
       "source": "bhagavata-purana 9.14.4-9.14.8",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The Mānas names the Moon's wrong to his guru's wife",
       "type": "scripture",
       "source": "manas ayodhya.228.do228",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -758,19 +788,19 @@
       "fact": "Svāyambhuva Manu and Śatarūpā did very long austerities",
       "type": "scripture",
       "source": "manas bal.142.cau1, bal.144.do144, bal.145.cau1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Manu asked for a son like the Lord; the Lord promised to be his son himself",
       "type": "scripture",
       "source": "manas bal.149.do149, bal.150.cau1",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "He would be born in that king's house in a human form",
       "type": "scripture",
       "source": "manas bal.151.cau4-bal.152.cau1",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -784,19 +814,19 @@
       "fact": "The dark mark on the moon looks like a deer",
       "type": "scripture",
       "source": "bhagavata-purana 5.8.24",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "The moon is called blemished for its dark mark",
       "type": "commentary",
       "source": "manas bal.237.do237 (Gita Press, hi)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Pārasa's touch turns iron to gold",
       "type": "commentary",
       "source": "manas bal.3.cau5 (Gita Press, hi)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -810,13 +840,13 @@
       "fact": "Carpenter, adze, charm and spell stand for the evil design, Bharata's kingdom, the exile and the fourteen years",
       "type": "commentary",
       "source": "manas ayodhya.212.cau2 (Gita Press, hi)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Ayodhyā is laid waste by it and can be peopled again only when Śrī Rāma returns",
       "type": "scripture",
       "source": "manas ayodhya.212.cau3",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -835,29 +865,14 @@
       "fact": "Even in one cage the birds do not unite at night; so Bharata did not touch the pleasures even in mind",
       "type": "commentary",
       "source": "manas ayodhya.215.do215 (Gita Press, hi)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "ayodhya.217.cau4": [
    {
-    "hi": "इन्द्रको डर है कि भरतजीका प्रेम देखकर श्रीरामजी अयोध्या लौट जायँगे। तब रावण नहीं मारा जायगा, और देवताओंने उन्हें वन भेजनेके लिये जो किया था, वह सब बेकार हो जायगा।",
-    "en": "Indra fears that Śrī Rāma, seeing Bharata's love, will go back to Ayodhyā. Then Rāvaṇa will not be killed, and all that the gods did to send him to the forest will have been for nothing.",
-    "facts": [
-     {
-      "fact": "Indra fears Śrī Rāma will return for love of Bharata and the work achieved be spoilt",
-      "type": "commentary",
-      "source": "manas ayodhya.217.cau4 (Gita Press, hi)",
-      "check": null
-     },
-     {
-      "fact": "The gods had Śrī Rāma sent to the forest so that the demons would be slain",
-      "type": "scripture",
-      "source": "manas ayodhya.11.do11, ayodhya.12.cau4 (Gita Press, hi)",
-      "check": null
-     }
-    ]
+    "key": "gods-fear-return"
    }
   ],
   "ayodhya.218.cau1": [
@@ -869,13 +884,13 @@
       "fact": "Indra gazes with his thousand eyes and counts Gautama's curse a blessing",
       "type": "commentary",
       "source": "manas bal.317.cau3 (Gita Press, hi)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Bṛhaspati saw that the thousand-eyed one was without eyes; māyā used on the Lord's servant recoils",
       "type": "scripture",
       "source": "manas ayodhya.218.cau1",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -889,13 +904,13 @@
       "fact": "The gods had Sarasvatī turn Mantharā's mind",
       "type": "scripture",
       "source": "manas ayodhya.11.do11-ayodhya.12.do12",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "What was done then was done knowing Śrī Rāma's inclination; now it would bring harm",
       "type": "commentary",
       "source": "manas ayodhya.218.cau2 (Gita Press, hi)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -914,35 +929,20 @@
       "fact": "The Lord is the same to all beings, but the devoted are in him and he in them",
       "type": "scripture",
       "source": "bhagavad-gita 9.29",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "He acts evenly or unevenly according to the heart, and became saguṇa for his devotees' love",
       "type": "commentary",
       "source": "manas ayodhya.219.cau3 (Gita Press, hi)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "ayodhya.222.cau2": [
    {
-    "hi": "चतुरंगिणी यानी चार अंगोंवाली सेना: हाथी, रथ, घोड़े और पैदल। श्रीरामजी इस रास्तेसे बिना किसी सेनाके गये थे, इसलिये उस स्त्रीको शंका होती है।",
-    "en": "An army of four arms has elephants, chariots, horsemen and foot soldiers. Śrī Rāma had passed this way with no army at all, and so the woman has her doubt.",
-    "facts": [
-     {
-      "fact": "caturaṅga: an army of elephants, chariots, cavalry and infantry",
-      "type": "language",
-      "source": "Monier-Williams 1899, caturaṅga",
-      "check": null
-     },
-     {
-      "fact": "The differences she notes are the dress, Sītā's absence, the army and the sad faces",
-      "type": "scripture",
-      "source": "manas ayodhya.222.cau2",
-      "check": null
-     }
-    ]
+    "key": "fourfold-army"
    }
   ],
   "ayodhya.223.do223": [
@@ -954,13 +954,13 @@
       "fact": "siṃhala: the island of Ceylon",
       "type": "language",
       "source": "Monier-Williams 1899, siṃhala",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "It was as if Prayāga had become easy of access to the people of Siṃhala",
       "type": "commentary",
       "source": "manas ayodhya.223.do223 (Gita Press, hi)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -979,13 +979,13 @@
       "fact": "The hill shown is Kāmadagiri, near the Payasvinī",
       "type": "commentary",
       "source": "manas ayodhya.225.cau3 (Gita Press, hi)",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Its name means the mountain that fulfils desires; it is held too sacred to climb and is circled barefoot; Śrī Rāma is believed to dwell there for ever",
       "type": "tradition",
       "source": "https://www.incredibleindia.gov.in/en/madhya-pradesh/chitrakoot/kamadgiri-mountain",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -994,5 +994,5 @@
  "dropped": {},
  "meaning_fixes": [],
  "new_shared": {},
- "checked": false
+ "checked": true
 }
