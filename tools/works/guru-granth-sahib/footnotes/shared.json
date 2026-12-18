@@ -3650,5 +3650,29 @@
     "check": null
    }
   ]
+ },
+ "hargobind-poison": {
+  "pa": "ਪਰੰਪਰਾ ਹੈ ਕਿ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦੇ ਵੱਡੇ ਭਰਾ ਪ੍ਰਿਥੀ ਚੰਦ ਨੇ ਇੱਕ ਬ੍ਰਾਹਮਣ ਹੱਥੋਂ ਗੁਰੂ ਜੀ ਦੇ ਪੁੱਤਰ, ਬਾਲਕ ਹਰਿਗੋਬਿੰਦ ਜੀ (ਬਾਅਦ ਵਿੱਚ ਛੇਵੇਂ ਗੁਰੂ), ਨੂੰ ਦਹੀਂ ਵਿੱਚ ਜ਼ਹਿਰ ਦੇਣਾ ਚਾਹਿਆ, ਪਰ ਬਾਲਕ ਬਚ ਗਿਆ। ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਤੇ ਸ਼ਬਦਾਰਥ ਅਨੁਸਾਰ ਇਹ ਸ਼ਬਦ ਉਸ ਵੇਲੇ ਦਾ ਹੈ।",
+  "en": "By tradition Prithi Chand, the elder brother of Guru Arjan Dev Ji, had a Brahmin try to poison the Guru's son, the child Hargobind (later the Sixth Guru), with curd, but the child was saved. By the Faridkot Teeka and the Shabdarth, this shabad is from that time.",
+  "facts": [
+   {
+    "fact": "Prithi Chand had a Brahmin give the child Hargobind poison, the child was saved, and 818.5 and 818.6 (with some others) were spoken in thanks",
+    "type": "commentary",
+    "source": "Faridkot Teeka, Ang 818 (before ਅਰਦਾਸਿ ਸੁਣੀ and before ਮੀਤ ਹਮਾਰੇ ਸਾਜਨਾ); Shabdarth (SGPC 2009), vol. 3, Ang 818, note under the page, which points also to Ang 1137 (ਲੇਪੁ ਨ ਲਾਗੋ)",
+    "check": null
+   },
+   {
+    "fact": "the poison was put in curd",
+    "type": "tradition",
+    "source": "Faridkot Teeka, Ang 1137 (before ਲੇਪੁ ਨ ਲਾਗੋ); https://en.wikipedia.org/wiki/Guru_Hargobind (the Brahmin, sent by Prithi Chand, with poisoned curd)",
+    "check": null
+   },
+   {
+    "fact": "Prithi Chand's attempts on the child's life, poisoned food among them, failed",
+    "type": "tradition",
+    "source": "https://sikhnet.com/node/65395 ; https://en.wikipedia.org/wiki/Guru_Hargobind ; Darpan, Ang 1137 (the Brahmin and the child Hargobind)",
+    "check": null
+   }
+  ]
  }
 }
