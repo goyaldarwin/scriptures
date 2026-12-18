@@ -8,11 +8,6 @@
     ]
    }
   ],
-  "771.1": [
-   {
-    "key": "murari"
-   }
-  ],
   "772.1": [
    {
     "key": "unstruck-sound"
@@ -124,11 +119,6 @@
   "778.1": [
    {
     "key": "unstruck-sound"
-   }
-  ],
-  "780.1": [
-   {
-    "key": "murari"
    }
   ],
   "780.2": [
@@ -316,59 +306,12 @@
   ],
   "788.4": [
    {
-    "pa": "ਪਾਨ ਦਾ ਬੀੜਾ: ਮਸਾਲੇ ਪਾ ਕੇ ਲਪੇਟਿਆ ਪਾਨ ਦਾ ਪੱਤਾ। ਵਿਆਹੀ ਔਰਤ ਪਤੀ ਲਈ ਸੁਰਮੇ, ਫੁੱਲਾਂ ਤੇ ਗਹਿਣਿਆਂ ਨਾਲ ਸ਼ਿੰਗਾਰ ਕਰਦੀ ਤਾਂ ਪਾਨ ਵੀ ਚੱਬਦੀ ਸੀ।",
-    "en": "Betel (paan): a leaf chewed with spices. A wife who adorned herself for her husband with kohl, flowers and ornaments chewed paan too.",
-    "facts": [
-     {
-      "fact": "ਤਬੋਲ / ਤੰਬੋਲ is paan; a wife's adornment is of kohl, flowers and paan",
-      "type": "commentary",
-      "source": "Darpan, Ang 788 (word note on ਤਬੋਲ, and the meaning of ਕਾਜਲ ਫੂਲ ਤੰਬੋਲ ਰਸੁ)",
-      "check": null
-     },
-     {
-      "fact": "a folded paan is named with ornaments among the adornments for the Husband",
-      "type": "commentary",
-      "source": "Darpan, Ang 400 (ਤੰਬੋਲਾ)",
-      "check": null
-     },
-     {
-      "fact": "betel: an aromatic leaf chewed with areca-nut, catechu and spices",
-      "type": "language",
-      "source": "Monier-Williams, ताम्बूल",
-      "check": null
-     }
-    ]
+    "key": "paan"
    }
   ],
   "788.5": [
    {
-    "pa": "ਪਾਨ ਦਾ ਬੀੜਾ: ਮਸਾਲੇ ਪਾ ਕੇ ਲਪੇਟਿਆ ਪਾਨ ਦਾ ਪੱਤਾ। ਵਿਆਹੀ ਔਰਤ ਪਤੀ ਲਈ ਸੁਰਮੇ, ਫੁੱਲਾਂ ਤੇ ਗਹਿਣਿਆਂ ਨਾਲ ਸ਼ਿੰਗਾਰ ਕਰਦੀ ਤਾਂ ਪਾਨ ਵੀ ਚੱਬਦੀ ਸੀ।",
-    "en": "Betel (paan): a leaf chewed with spices. A wife who adorned herself for her husband with kohl, flowers and ornaments chewed paan too.",
-    "facts": [
-     {
-      "fact": "ਤਬੋਲ / ਤੰਬੋਲ is paan; a wife's adornment is of kohl, flowers and paan",
-      "type": "commentary",
-      "source": "Darpan, Ang 788 (word note on ਤਬੋਲ, and the meaning of ਕਾਜਲ ਫੂਲ ਤੰਬੋਲ ਰਸੁ)",
-      "check": null
-     },
-     {
-      "fact": "a folded paan is named with ornaments among the adornments for the Husband",
-      "type": "commentary",
-      "source": "Darpan, Ang 400 (ਤੰਬੋਲਾ)",
-      "check": null
-     },
-     {
-      "fact": "betel: an aromatic leaf chewed with areca-nut, catechu and spices",
-      "type": "language",
-      "source": "Monier-Williams, ताम्बूल",
-      "check": null
-     }
-    ]
-   }
-  ],
-  "788.7": [
-   {
-    "key": "murari"
+    "key": "paan"
    }
   ],
   "788.9": [
@@ -503,31 +446,6 @@
   ]
  },
  "meaning_fixes": [],
- "new_shared": {
-  "suha": {
-   "pa": "ਸੂਹਾ: ਕਸੁੰਭੇ ਦੇ ਫੁੱਲ ਦਾ ਸ਼ੋਖ਼ ਲਾਲ ਰੰਗ, ਜੋ ਛੇਤੀ ਲਹਿ ਜਾਂਦਾ ਹੈ। ਸੂਹੀ ਦੀ ਵਾਰ ਵਿੱਚ ਸੂਹੇ ਵੇਸ ਵਾਲੀ ਉਹ ਜਿੰਦ ਹੈ ਜੋ ਮਾਇਆ ਦੇ ਥੋੜ੍ਹੇ ਦਿਨਾਂ ਦੇ ਸੁਖ ਵਿੱਚ ਖੁੱਭੀ ਹੋਈ ਹੈ। ਪੱਕਾ ਲਾਲ ਰੰਗ ਮਜੀਠ ਦਾ ਹੈ; ਉਹ ਪ੍ਰਭੂ ਦਾ ਪਿਆਰ ਹੈ।",
-   "en": "Bright red (suha): the showy red of the safflower, which soon fades. In the Vaar of Suhi the bride dressed in it is a soul taken up with the short-lived pleasures of Maya. The red that lasts is that of madder (majith), which is the love of God.",
-   "facts": [
-    {
-     "fact": "suha is the showy red of the safflower (kasumbha), and the bride in it is lost in the world's fine things",
-     "type": "commentary",
-     "source": "Darpan, Ang 785 (ਸੂਹਾ—ਚੁਹਚੁਹਾ ਰੰਗ ਜਿਵੇਂ ਕਸੁੰਭੇ ਦਾ) and the meaning of the first salok",
-     "check": null
-    },
-    {
-     "fact": "it soon fades",
-     "type": "scripture",
-     "source": "guru-granth-sahib 786.3 (ਇਸੁ ਲਹਦੇ ਬਿਲਮ ਨ ਹੋਵਈ); Darpan, Ang 786",
-     "check": null
-    },
-    {
-     "fact": "the lasting colour is madder's, that of the Name and of God's praise",
-     "type": "commentary",
-     "source": "Darpan, Ang 786 (on 786.2 and 786.6)",
-     "check": null
-    }
-   ]
-  }
- },
+ "new_shared": {},
  "checked": false
 }

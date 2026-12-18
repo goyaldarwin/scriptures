@@ -261,12 +261,6 @@
     "from": [
      1
     ]
-   },
-   {
-    "key": "sixty-eight-tiraths",
-    "from": [
-     2
-    ]
    }
   ],
   "733.3": [
@@ -384,9 +378,6 @@
   ],
   "737.2": [
    {
-    "key": "murari"
-   },
-   {
     "key": "paan"
    }
   ],
@@ -398,14 +389,6 @@
   "741.2": [
    {
     "key": "dying-while-living"
-   },
-   {
-    "key": "murari"
-   }
-  ],
-  "742.2": [
-   {
-    "key": "murari"
    }
   ],
   "742.4": [
@@ -418,9 +401,6 @@
   ],
   "742.5": [
    {
-    "key": "murari"
-   },
-   {
     "key": "palla"
    }
   ],
@@ -432,30 +412,9 @@
     ]
    }
   ],
-  "743.5": [
-   {
-    "key": "madho",
-    "from": [
-     0
-    ]
-   }
-  ],
-  "744.1": [
-   {
-    "key": "narayan"
-   }
-  ],
   "744.3": [
    {
     "key": "palla"
-   }
-  ],
-  "745.1": [
-   {
-    "key": "syam-sundar",
-    "from": [
-     0
-    ]
    }
   ],
   "745.3": [
@@ -559,6 +518,30 @@
     "from": 0,
     "why": "word glosses; the meaning says 'faith', 'the world' and 'store of faith'"
    }
+  ],
+  "733.2": [
+   {
+    "from": 2,
+    "why": "a plain name of God, or a term: the tapped word explains it",
+    "en": "The sixty-eight places of pilgrimage are the tiraths held most holy in India.",
+    "pa": "ਅਠਾਹਠ ਤੀਰਥ ਭਾਰਤ ਦੇ ਸਭ ਤੋਂ ਪਵਿੱਤਰ ਮੰਨੇ ਜਾਂਦੇ ਤੀਰਥ ਹਨ।"
+   }
+  ],
+  "743.5": [
+   {
+    "from": 0,
+    "why": "a plain name of God, or a term: the tapped word explains it",
+    "en": "Madhav: husband of Ma (Lakshmi), a name of the Lord. Parcha (Persian) is a piece of cloth; to do a thing shaking out both hands is to do it without a thought for what follows.",
+    "pa": "ਮਾਧਵ: ਮਾ (ਲਕਸ਼ਮੀ) ਦਾ ਪਤੀ, ਪ੍ਰਭੂ ਦਾ ਇੱਕ ਨਾਮ। ਪਾਰਚਾ (ਫ਼ਾਰਸੀ): ਕੱਪੜੇ ਦਾ ਟੁਕੜਾ; ਦੋਵੇਂ ਹੱਥ ਝਾੜ ਕੇ ਕਰਨਾ: ਅੱਗਾ ਪਿੱਛਾ ਸੋਚੇ ਬਿਨਾਂ ਕਰਨਾ।"
+   }
+  ],
+  "745.1": [
+   {
+    "from": 0,
+    "why": "a plain name of God, or a term: the tapped word explains it",
+    "en": "Shyam Sundar, the beautiful dark-hued one, is a name of Krishna, here for the Lord. Kirat is the record of one's past deeds, which keeps the soul wandering through births.",
+    "pa": "ਸਿਆਮ ਸੁੰਦਰ: ਸੋਹਣਾ ਸਾਂਵਲਾ, ਸ੍ਰੀ ਕ੍ਰਿਸ਼ਨ ਦਾ ਨਾਮ, ਇੱਥੇ ਪ੍ਰਭੂ ਲਈ। ਕਿਰਤ: ਪਿਛਲੇ ਕੀਤੇ ਕਰਮਾਂ ਦਾ ਲੇਖਾ, ਜੋ ਜੀਵ ਨੂੰ ਜਨਮਾਂ ਵਿੱਚ ਭਟਕਾਉਂਦਾ ਹੈ।"
+   }
   ]
  },
  "meaning_fixes": [
@@ -572,115 +555,6 @@
    "check": null
   }
  ],
- "new_shared": {
-  "feet-water": {
-   "pa": "ਚਰਨ ਧੋ ਕੇ ਪੀਣਾ: ਉਸ ਸਮੇਂ ਲੋਕ ਗੁਰੂ ਜਾਂ ਕਿਸੇ ਮਹਾਂਪੁਰਖ ਦੇ ਪੈਰ ਧੋ ਕੇ ਉਹ ਪਾਣੀ (ਚਰਨਾਮ੍ਰਿਤ) ਪੀਂਦੇ ਜਾਂ ਸਿਰ ਉੱਤੇ ਲਾਉਂਦੇ ਸਨ। ਇਹ ਡੂੰਘੀ ਸ਼ਰਧਾ ਅਤੇ ਨਿਮਰਤਾ ਦੀ ਨਿਸ਼ਾਨੀ ਸੀ।",
-   "en": "To wash the feet and drink the water: in those days people washed the feet of a guru or a holy person and drank that water (charnamrit) or put it on their heads. It was a sign of deep reverence and humility.",
-   "facts": [
-    {
-     "fact": "charanamrit is the water in which the feet of a spiritual guide have been washed",
-     "type": "language",
-     "source": "monier-williams, चरणामृत",
-     "check": null
-    },
-    {
-     "fact": "the water from washing honoured feet was put on the head",
-     "type": "scripture",
-     "source": "bhagavata-purana 8.20.18, 10.48.16, 10.85.36",
-     "check": null
-    },
-    {
-     "fact": "water poured over the Guru's toe was drunk by those who became his Sikhs, until 1699",
-     "type": "history",
-     "source": "https://eos.learnpunjabi.org/PAHUL.html ; https://en.wikipedia.org/wiki/Amrit_Sanskar",
-     "check": null
-    }
-   ]
-  },
-  "paan": {
-   "pa": "ਪਾਨ: ਸੁਪਾਰੀ ਅਤੇ ਮਸਾਲੇ ਪਾ ਕੇ ਲਪੇਟਿਆ ਪੱਤਾ (ਬੀੜਾ), ਜਿਸ ਨੂੰ ਚੱਬਦੇ ਹਨ। ਵਿਆਹੀ ਔਰਤ ਪਤੀ ਲਈ ਸੁਰਮੇ ਅਤੇ ਗਹਿਣਿਆਂ ਨਾਲ ਸ਼ਿੰਗਾਰ ਕਰਦੀ ਤਾਂ ਪਾਨ ਵੀ ਚੱਬਦੀ ਸੀ।",
-   "en": "Betel (paan): a leaf folded round areca nut and spices, and chewed. A wife who adorned herself for her husband with kohl and ornaments chewed paan too.",
-   "facts": [
-    {
-     "fact": "betel is an aromatic leaf chewed with areca nut, catechu and spices",
-     "type": "language",
-     "source": "monier-williams, ताम्बूल",
-     "check": null
-    },
-    {
-     "fact": "paan is counted with kohl, bangles and ornaments in a wife's adornment for her husband",
-     "type": "scripture",
-     "source": "guru-granth-sahib 737.2 (ਅੰਮ੍ਰਿਤ ਨਾਮੁ ਤੰਬੋਲੁ ਮੁਖਿ ਖਾਇਆ); Ang 788 (ਕਾਜਲ ਫੂਲ ਤੰਬੋਲ ਰਸੁ)",
-     "check": null
-    },
-    {
-     "fact": "the beeri are rolled betel leaves",
-     "type": "commentary",
-     "source": "Darpan, Ang 726 (word note on ਬੀੜੀਆ)",
-     "check": null
-    }
-   ]
-  },
-  "kora": {
-   "pa": "ਕੋਰਾ: ਨਵਾਂ, ਅਣਧੋਤਾ ਕੱਪੜਾ। ਰੰਗਣ ਤੋਂ ਪਹਿਲਾਂ ਉਸ ਨੂੰ ਧੋ ਕੇ ਪਾਹ (ਰੰਗ ਪੱਕਾ ਕਰਨ ਵਾਲਾ ਮਸਾਲਾ) ਲਾਇਆ ਜਾਂਦਾ ਹੈ; ਇਸ ਤੋਂ ਬਿਨਾਂ ਕੋਰੇ ਕੱਪੜੇ ਤੇ ਪੱਕਾ ਰੰਗ ਨਹੀਂ ਚੜ੍ਹਦਾ।",
-   "en": "Raw cloth (kora): new, unwashed cloth. Before dyeing it is washed and given a mordant (paah) to fix the colour; without that, no fast dye takes on it.",
-   "facts": [
-    {
-     "fact": "raw cloth must be cleaned and given the mordant before it takes a fast dye",
-     "type": "commentary",
-     "source": "Darpan, Ang 468 (ਕੋਰੈ, ਪਾਹ, and its note)",
-     "check": null
-    },
-    {
-     "fact": "as dye never takes on raw cloth, so there is no devotion without the Guru",
-     "type": "commentary",
-     "source": "Darpan, Ang 732; Faridkot Teeka, Ang 732",
-     "check": null
-    }
-   ]
-  },
-  "syam-sundar": {
-   "pa": "ਸਿਆਮ ਸੁੰਦਰ (ਸੋਹਣਾ, ਸਾਂਵਲੇ ਰੰਗ ਵਾਲਾ): ਹਿੰਦੂ ਪਰੰਪਰਾ ਵਿੱਚ ਕ੍ਰਿਸ਼ਨ ਜੀ ਦਾ ਨਾਂ; ਗੁਰਬਾਣੀ ਵਿੱਚ ਪ੍ਰਭੂ ਦਾ ਨਾਂ।",
-   "en": "Siam Sundar (the beautiful, dark-hued one): in Hindu tradition a name of Krishna; in Gurbani a name of God.",
-   "facts": [
-    {
-     "fact": "Shyamasundara, 'dark and beautiful', is a name of Krishna",
-     "type": "language",
-     "source": "monier-williams, श्यामसुन्दर",
-     "check": null
-    },
-    {
-     "fact": "here it is the beautiful Lord",
-     "type": "commentary",
-     "source": "Darpan, Ang 745 (word note on ਸਿਆਮ ਸੁੰਦਰ)",
-     "check": null
-    }
-   ]
-  },
-  "ten-avatars": {
-   "pa": "ਦਸ ਅਵਤਾਰ: ਹਿੰਦੂ ਪਰੰਪਰਾ ਵਿੱਚ ਵਿਸ਼ਨੂੰ ਦੇ ਦਸ ਰੂਪ, ਜਿਨ੍ਹਾਂ ਵਿੱਚ ਉਹ ਦੁਨੀਆ ਵਿੱਚ ਆਇਆ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ: ਮੱਛ, ਕੱਛੂ, ਸੂਰ, ਨਰਸਿੰਘ, ਵਾਮਨ, ਪਰਸਰਾਮ, ਰਾਮ, ਕ੍ਰਿਸ਼ਨ, ਬੁੱਧ ਅਤੇ ਕਲਕੀ, ਜਿਸ ਨੇ ਅਜੇ ਆਉਣਾ ਹੈ।",
-   "en": "The ten avatars: in Hindu tradition ten forms in which Vishnu is held to come into the world: the fish, the tortoise, the boar, Narasimha, Vaman, Parashuram, Ram, Krishna, Buddha, and Kalki, who is still to come.",
-   "facts": [
-    {
-     "fact": "the ten are Machh, Kachh, Varah, Narsingh, Vaman, Paras Ram, Ram Chandar, Krishna, Buddha and Kalki",
-     "type": "commentary",
-     "source": "Darpan, Ang 747 (word note on ਦਸ ਅਉਤਾਰ)",
-     "check": null
-    },
-    {
-     "fact": "this is the common list, though lists vary; Kalki is yet to come",
-     "type": "history",
-     "source": "https://en.wikipedia.org/wiki/Dashavatara",
-     "check": null
-    },
-    {
-     "fact": "these forms are told of among Vishnu's incarnations",
-     "type": "scripture",
-     "source": "bhagavata-purana 1.3.15-1.3.25",
-     "check": null
-    }
-   ]
-  }
- },
+ "new_shared": {},
  "checked": false
 }

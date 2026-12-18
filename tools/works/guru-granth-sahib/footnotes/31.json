@@ -19,11 +19,6 @@
     "key": "saakat"
    }
   ],
-  "681.4": [
-   {
-    "key": "murari"
-   }
-  ],
   "682.3": [
    {
     "key": "baikunth",
@@ -200,9 +195,6 @@
   "691.1": [
    {
     "key": "palla"
-   },
-   {
-    "key": "banwari"
    }
   ],
   "691.2": [
@@ -372,9 +364,6 @@
     "key": "aarti"
    },
    {
-    "key": "murari"
-   },
-   {
     "key": "eighteen-loads",
     "from": [
      0
@@ -536,14 +525,6 @@
     ]
    }
   ],
-  "698.2": [
-   {
-    "key": "madhusudan",
-    "from": [
-     1
-    ]
-   }
-  ],
   "698.3": [
    {
     "pa": "ਘੁੰਮਰ: ਔਰਤਾਂ ਦਾ ਨਾਚ, ਜਿਸ ਵਿੱਚ ਉਹ ਘੇਰਾ ਬਣਾ ਕੇ ਘੁੰਮ-ਘੁੰਮ ਕੇ ਨੱਚਦੀਆਂ ਹਨ।",
@@ -565,11 +546,6 @@
       "check": "confirmed"
      }
     ]
-   }
-  ],
-  "699.3": [
-   {
-    "key": "madhusudan"
    }
   ],
   "700.1": [
@@ -646,105 +622,146 @@
   "682.4": [
    {
     "from": 0,
-    "why": "a list of word glosses; the meaning says each of them (the state of well-being; from the middle to the end, always)"
+    "why": "a list of word glosses; the meaning says each of them (the state of well-being; from the middle to the end, always)",
+    "en": "Svasti: well-being; bivastha: state. Madhyant (madhya, middle; ant, end): from the middle to the end, that is, always.",
+    "pa": "ਸ੍ਵਸਤਿ: ਸੁਖ, ਕਲਿਆਣ; ਬਿਵਸਥਾ: ਅਵਸਥਾ। ਮਧੵੰਤ (ਮੱਧ, ਵਿਚਕਾਰ; ਅੰਤ): ਵਿਚਕਾਰ ਤੋਂ ਅੰਤ ਤਕ, ਭਾਵ ਸਦਾ।"
    }
   ],
   "685.3": [
    {
     "from": 0,
-    "why": "a name of a form whose tapped word meaning is enough; no line needs it (dropped at 53.1 too)"
+    "why": "a name of a form whose tapped word meaning is enough; no line needs it (dropped at 53.1 too)",
+    "en": "Ashtapadi (ashta, eight; pad, stanza): a hymn of about eight stanzas.",
+    "pa": "ਅਸਟਪਦੀ (ਅਸਟ, ਅੱਠ; ਪਦ, ਬੰਦ): ਲਗਭਗ ਅੱਠ ਬੰਦਾਂ ਵਾਲਾ ਸ਼ਬਦ।"
    }
   ],
   "687.1": [
    {
     "from": 0,
-    "why": "a name of a form whose tapped word meaning is enough; no line needs it (dropped at 53.1 too)"
+    "why": "a name of a form whose tapped word meaning is enough; no line needs it (dropped at 53.1 too)",
+    "en": "Chhant: a song of longer stanzas.",
+    "pa": "ਛੰਤ: ਲੰਮੇ ਬੰਦਾਂ ਵਾਲਾ ਗੀਤ।"
    }
   ],
   "688.1": [
    {
     "from": 0,
-    "why": "jeeo is a plain word of address with no story or custom behind it; the meaning is whole without it (dropped at 71.2 too)"
+    "why": "jeeo is a plain word of address with no story or custom behind it; the meaning is whole without it (dropped at 71.2 too)",
+    "en": "Many lines of these Chhants close with ਜੀਉ (jeeo), a word of loving address that rounds off the line; it adds nothing to the sense.",
+    "pa": "ਇਹਨਾਂ ਛੰਤਾਂ ਦੀਆਂ ਕਈ ਤੁਕਾਂ ਦੇ ਅੰਤ ਵਿੱਚ ਆਇਆ ਜੀਉ ਪਿਆਰ-ਭਰਿਆ ਸੰਬੋਧਨ ਹੈ ਜੋ ਤੁਕ ਨੂੰ ਪੂਰਾ ਕਰਦਾ ਹੈ; ਇਸ ਨਾਲ ਅਰਥ ਵਿੱਚ ਕੁਝ ਨਹੀਂ ਵਧਦਾ।"
    }
   ],
   "689.1": [
    {
     "from": 1,
-    "why": "a grammar point; the meaning already says who is dear to whom"
+    "why": "a grammar point; the meaning already says who is dear to whom",
+    "en": "Pir dhan bhavai ta pir bhavai nari: pir with aunkar (ਪਿਰੁ) is the subject, the Husband who is dear to the bride; pir without it (ਪਿਰ) means to the Husband.",
+    "pa": "ਪਿਰੁ ਧਨ ਭਾਵੈ ਤਾ ਪਿਰ ਭਾਵੈ ਨਾਰੀ: ਔਂਕੜ ਵਾਲਾ ਪਿਰੁ ਵਾਕ ਦਾ ਕਰਤਾ ਹੈ (ਪਤੀ ਇਸਤਰੀ ਨੂੰ ਭਾਉਂਦਾ ਹੈ), ਔਂਕੜ ਤੋਂ ਬਿਨਾਂ ਪਿਰ ਦਾ ਅਰਥ ਹੈ ਪਤੀ ਨੂੰ।"
    }
   ],
   "693.3": [
    {
     "from": 0,
-    "why": "a list of word glosses; the meaning says each of them (of the white lotuses, the Purakh became manifest, Maya, the pots, the Master, the house)"
+    "why": "a list of word glosses; the meaning says each of them (of the white lotuses, the Purakh became manifest, Maya, the pots, the Master, the house)",
+    "en": "In this shabad Namdev uses Marathi and Sanskrit words: che (of), pundarak (the white lotus), krisna (the Lord who draws all), pursabira (the Purakh became manifest), pursadamra (from the Purakh, Maya), pindhi (the pots of a Persian wheel), naiya (the leader, the Lord), ala (the house, the world's snare).",
+    "pa": "ਇਸ ਸ਼ਬਦ ਵਿੱਚ ਨਾਮਦੇਵ ਜੀ ਮਰਾਠੀ ਅਤੇ ਸੰਸਕ੍ਰਿਤ ਦੇ ਸ਼ਬਦ ਵਰਤਦੇ ਹਨ: ਚੇ (ਦੇ), ਪੁੰਡਰਕ (ਚਿੱਟਾ ਕੌਲ), ਕ੍ਰਿਸ੍ਨਾ (ਸਭ ਨੂੰ ਖਿੱਚਣ ਵਾਲਾ ਪ੍ਰਭੂ), ਪੁਰਸਾਬਿਰਾ (ਪੁਰਖ ਪ੍ਰਗਟ ਹੋਇਆ), ਪੁਰਸਾਦਮਰਾ (ਪੁਰਖ ਤੋਂ ਮਾਇਆ), ਪਿੰਧੀ (ਹਲਟ ਦੀਆਂ ਟਿੰਡਾਂ), ਨਈਆ (ਨਾਇਕ, ਪ੍ਰਭੂ), ਆਲਾ (ਘਰ, ਜਗਤ ਦਾ ਜੰਜਾਲ)।"
    }
   ],
   "695.1": [
    {
     "from": 1,
-    "why": "a grammar point; the meaning already gives the address: O brother, O dear one"
+    "why": "a grammar point; the meaning already gives the address: O brother, O dear one",
+    "en": "Re (masculine) and ri (feminine) are words of address.",
+    "pa": "ਰੇ (ਪੁਲਿੰਗ) ਅਤੇ ਰੀ (ਇਸਤਰੀ-ਲਿੰਗ) ਸੰਬੋਧਨ ਹਨ।"
    }
   ],
   "695.4": [
    {
     "from": 0,
-    "why": "the meaning already says 'a needy one' and 'a field ploughed seven times'; the rest is the derivation of a word"
+    "why": "the meaning already says 'a needy one' and 'a field ploughed seven times'; the rest is the derivation of a word",
+    "en": "Aarta (Sanskrit arta): afflicted, in need; it is not aarti. Sat si: (a field) ploughed seven times.",
+    "pa": "ਆਰਤਾ (ਸੰਸਕ੍ਰਿਤ ਆਰਤ): ਦੁਖੀ, ਲੋੜਵੰਦ; ਇਹ ਆਰਤੀ ਨਹੀਂ। ਸਤ ਸੀ: ਸੱਤ ਵਾਰ ਹਲ ਨਾਲ ਵਾਹੀ ਹੋਈ (ਪੈਲੀ)।"
    }
   ],
   "696.1": [
    {
     "from": 0,
-    "why": "a name of a form whose tapped word meaning is enough; no line needs it (dropped at 53.1 too)"
+    "why": "a name of a form whose tapped word meaning is enough; no line needs it (dropped at 53.1 too)",
+    "en": "Chaupade (chau, four; pad, stanza): hymns of four stanzas.",
+    "pa": "ਚਉਪਦੇ (ਚਉ, ਚਾਰ; ਪਦ, ਬੰਦ): ਚਾਰ ਬੰਦਾਂ ਵਾਲੇ ਸ਼ਬਦ।"
    }
   ],
   "697.1": [
    {
     "from": 0,
-    "why": "only how the word is read; the meaning already says the doors (of the mind)"
+    "why": "only how the word is read; the meaning already says the doors (of the mind)",
+    "en": "Kapat here is kapaat, doors or shutters (the Darpan, the Faridkot Teeka), not kapat, deceit.",
+    "pa": "ਕਪਟ ਇੱਥੇ ਕਪਾਟ ਹੈ, ਕਿਵਾੜ (ਦਰਪਣ, ਫ਼ਰੀਦਕੋਟ ਵਾਲਾ ਟੀਕਾ); ਛਲ ਦੇ ਅਰਥ ਵਿੱਚ ਨਹੀਂ।"
    }
   ],
   "698.2": [
    {
     "from": 0,
-    "why": "it explains how our meaning treats the sung word Ram, not something the verse takes for granted (dropped at 435.14 and 537.3 too)"
+    "why": "it explains how our meaning treats the sung word Ram, not something the verse takes for granted (dropped at 435.14 and 537.3 too)",
+    "en": "Ram at the end of many lines of these shabads is a sung word of the measure, a calling on the Lord; it is not rendered.",
+    "pa": "ਇਹਨਾਂ ਸ਼ਬਦਾਂ ਦੀਆਂ ਕਈ ਤੁਕਾਂ ਦੇ ਅਖ਼ੀਰ ਵਿੱਚ ਆਇਆ ਰਾਮ ਗਾਇਨ ਦੀ ਚਾਲ ਦਾ ਸ਼ਬਦ ਹੈ, ਪ੍ਰਭੂ ਨੂੰ ਪੁਕਾਰ; ਅਰਥ ਵਿੱਚ ਇਹ ਵੱਖਰਾ ਨਹੀਂ ਲਿਖਿਆ ਗਿਆ।"
+   },
+   {
+    "from": 1,
+    "why": "a plain name of God, or a term: the tapped word explains it",
+    "en": "Madhusudan (the slayer of the demon Madhu): a name of Vishnu; in Gurbani, a name of God. Madho (maa, Maya or Lakshmi, and dhav, husband): a name of God.",
+    "pa": "ਮਧੁਸੂਦਨ (ਮਧੁ ਦੈਂਤ ਨੂੰ ਮਾਰਨ ਵਾਲਾ): ਵਿਸ਼ਨੂੰ ਦਾ ਨਾਂ; ਗੁਰਬਾਣੀ ਵਿੱਚ ਪ੍ਰਭੂ ਦਾ ਨਾਂ। ਮਾਧੋ (ਮਾ, ਮਾਇਆ ਜਾਂ ਲਕਸ਼ਮੀ, ਅਤੇ ਧਵ, ਪਤੀ): ਪ੍ਰਭੂ ਦਾ ਨਾਂ।"
    }
   ],
   "698.3": [
    {
     "from": 1,
-    "why": "only how the word is read and what it means; the meaning says 'eager delight'"
+    "why": "only how the word is read and what it means; the meaning says 'eager delight'",
+    "en": "Umaha (spelt ਓੁਮਾਹਾ, read umaha): eager delight, joyful longing; most stanzas of these shabads end on it.",
+    "pa": "ਓੁਮਾਹਾ (ਉਮਾਹਾ ਪੜ੍ਹਿਆ ਜਾਂਦਾ ਹੈ): ਚਾਅ, ਉਮਾਹ; ਇਹਨਾਂ ਸ਼ਬਦਾਂ ਦੇ ਬਹੁਤੇ ਬੰਦ ਇਸੇ ਸ਼ਬਦ ਉੱਤੇ ਮੁੱਕਦੇ ਹਨ।"
    }
   ],
   "700.2": [
    {
     "from": 0,
-    "why": "a name of a form whose tapped word meaning is enough; no line needs it (dropped at 53.1 too)"
+    "why": "a name of a form whose tapped word meaning is enough; no line needs it (dropped at 53.1 too)",
+    "en": "Dupade (du, two; pad, stanza): hymns of two stanzas.",
+    "pa": "ਦੁਪਦੇ (ਦੁ, ਦੋ; ਪਦ, ਬੰਦ): ਦੋ ਬੰਦਾਂ ਵਾਲੇ ਸ਼ਬਦ।"
    },
    {
     "from": 1,
-    "why": "the meaning already says 'happy soul-brides', and the lines show they are the ones who know the Beloved"
+    "why": "the meaning already says 'happy soul-brides', and the lines show they are the ones who know the Beloved",
+    "en": "Suhagan (the happy soul-bride): one whose Husband, the Lord, is with her; here, those who have already met God.",
+    "pa": "ਸੁਹਾਗਣ: ਉਹ ਜੀਵ-ਇਸਤਰੀ ਜਿਸ ਦਾ ਪਤੀ-ਪ੍ਰਭੂ ਉਸ ਦੇ ਨਾਲ ਹੈ; ਇੱਥੇ ਪ੍ਰਭੂ ਨੂੰ ਮਿਲ ਚੁੱਕੇ ਗੁਰਮੁਖ।"
    }
   ],
   "693.1": [
    {
     "from": 0,
-    "why": "the meaning already says each: the ten (senses), the five (passions), the seventy-two (thousand channels of the body)"
+    "why": "the meaning already says each: the ten (senses), the five (passions), the seventy-two (thousand channels of the body)",
+    "en": "The ten: the ten senses, of perception and of action; the five: lust, anger, greed, attachment and pride. Satar doi (seventy and two): by yogic lore, the seventy-two thousand channels (nadis) of the body.",
+    "pa": "ਦਸ: ਗਿਆਨ ਅਤੇ ਕਰਮ ਦੀਆਂ ਦਸ ਇੰਦਰੀਆਂ; ਪੰਜ: ਕਾਮ, ਕ੍ਰੋਧ, ਲੋਭ, ਮੋਹ ਅਤੇ ਹੰਕਾਰ। ਸਤਰਿ ਦੋਇ (ਸੱਤਰ ਅਤੇ ਦੋ): ਜੋਗ ਮਤ ਅਨੁਸਾਰ ਸਰੀਰ ਦੀਆਂ ਬਹੱਤਰ ਹਜ਼ਾਰ ਨਾੜੀਆਂ।"
    }
   ],
   "694.4": [
    {
     "from": 1,
-    "why": "a list of terms the tapped words explain; the meaning gives the Puranas, the places of pilgrimage, the sources of life and the food offered"
+    "why": "a list of terms the tapped words explain; the meaning gives the Puranas, the places of pilgrimage, the sources of life and the food offered",
+    "en": "Das atha (ten and eight): the eighteen Puranas; athsathe: the sixty-eight places of pilgrimage, the tiraths held most holy in India; the four sources of life (khaani): birth from the egg, from the womb, from sweat and from the earth. Bhog: the food set before the deity in worship.",
+    "pa": "ਦਸ ਅਠਾ (ਦਸ ਅਤੇ ਅੱਠ): ਅਠਾਰਾਂ ਪੁਰਾਣ; ਅਠਸਠੇ: ਅਠਾਹਠ ਤੀਰਥ, ਭਾਰਤ ਦੇ ਸਭ ਤੋਂ ਪਵਿੱਤਰ ਮੰਨੇ ਜਾਂਦੇ ਤੀਰਥ; ਚਾਰੇ ਖਾਣੀਆਂ: ਆਂਡੇ ਤੋਂ, ਜਿਓਰ ਤੋਂ, ਮੁੜ੍ਹਕੇ ਤੋਂ ਅਤੇ ਧਰਤੀ ਤੋਂ ਜਨਮ। ਭੋਗ: ਪੂਜਾ ਵਿੱਚ ਇਸ਼ਟ ਅੱਗੇ ਰੱਖਿਆ ਭੋਜਨ।"
    }
   ],
   "698.1": [
    {
     "from": 0,
-    "why": "the meaning already says it: 'the Saakats (those who have turned from God)'"
+    "why": "the meaning already says it: 'the Saakats (those who have turned from God)'",
+    "en": "Saakat (Sanskrit shakta): a worshipper of Shakti (Maya); in Gurbani, one cut off from God and lost in Maya.",
+    "pa": "ਸਾਕਤ: ਸ਼ਕਤੀ (ਮਾਇਆ) ਦਾ ਉਪਾਸਕ; ਗੁਰਬਾਣੀ ਵਿੱਚ ਪ੍ਰਭੂ ਤੋਂ ਟੁੱਟਿਆ, ਮਾਇਆ ਵਿੱਚ ਗ਼ਲਤਾਨ ਮਨੁੱਖ।"
    }
   ]
  },
  "meaning_fixes": [],
  "new_shared": {},
- "checked": true
+ "checked": true,
+ "applied": true
 }

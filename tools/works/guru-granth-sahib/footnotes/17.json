@@ -384,30 +384,9 @@
     ]
    },
    {
-    "pa": "ਪਾਨ ਦਾ ਬੀੜਾ: ਮਸਾਲੇ ਪਾ ਕੇ ਲਪੇਟਿਆ ਪਾਨ ਦਾ ਪੱਤਾ। ਵਿਆਹੀ ਔਰਤ ਪਤੀ ਲਈ ਸੁਰਮੇ, ਫੁੱਲਾਂ ਤੇ ਗਹਿਣਿਆਂ ਨਾਲ ਸ਼ਿੰਗਾਰ ਕਰਦੀ ਤਾਂ ਪਾਨ ਵੀ ਚੱਬਦੀ ਸੀ।",
-    "en": "Betel (paan): a leaf chewed with spices. A wife who adorned herself for her husband with kohl, flowers and ornaments chewed paan too.",
+    "key": "paan",
     "from": [
      0
-    ],
-    "facts": [
-     {
-      "fact": "ਤੰਬੋਲਾ is a folded paan; it is named here among the adornments for the Husband",
-      "type": "commentary",
-      "source": "Darpan, Ang 400 (word note on ਤੰਬੋਲਾ, and the meaning of stanza 2)",
-      "check": "confirmed"
-     },
-     {
-      "fact": "paan is counted with kohl, flowers, bangles and ornaments in a wife's adornment for her husband",
-      "type": "scripture",
-      "source": "Guru Granth Sahib, Ang 788 (ਕਾਜਲ ਫੂਲ ਤੰਬੋਲ ਰਸੁ ਲੇ ਧਨ ਕੀਆ ਸੀਗਾਰੁ) and Ang 737 (ਅੰਮ੍ਰਿਤ ਨਾਮੁ ਤੰਬੋਲੁ ਮੁਖਿ ਖਾਇਆ)",
-      "check": "confirmed"
-     },
-     {
-      "fact": "betel: an aromatic leaf chewed with areca-nut, catechu and spices",
-      "type": "language",
-      "source": "Monier-Williams, ताम्बूल",
-      "check": "confirmed"
-     }
     ]
    }
   ],
