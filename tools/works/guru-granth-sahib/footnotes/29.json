@@ -659,49 +659,6 @@
    "check": null
   }
  ],
- "new_shared": {
-  "alakh": {
-   "pa": "ਅਲੱਖ: ਭਾਵ ਉਹ ਪ੍ਰਭੂ ਜੋ ਦਿਸਦਾ ਨਹੀਂ। ਜੋਗੀ ਘਰ-ਘਰ ਮੰਗਣ ਵੇਲੇ ਅਤੇ ਇੱਕ ਦੂਜੇ ਨੂੰ ਮਿਲਣ ਵੇਲੇ 'ਅਲੱਖ' ਦੀ ਆਵਾਜ਼ ਦਿੰਦੇ ਸਨ।",
-   "en": "Alakh: 'the unseen', that is, God who cannot be seen. Yogis called out 'Alakh' when they went begging from door to door, and as a greeting to one another.",
-   "facts": [
-    {
-     "fact": "the sabadi are the yogis who say Alakh",
-     "type": "commentary",
-     "source": "Darpan, Ang 654 (ਸਬਦੀ); Darpan and Shabdarth, Ang 71",
-     "check": null
-    },
-    {
-     "fact": "alakh means unseen, is a greeting among Jogis, and alakh jagana is to ask alms in God's name",
-     "type": "language",
-     "source": "platts, alakh",
-     "check": null
-    }
-   ]
-  },
-  "madho": {
-   "pa": "ਮਾਧੋ, ਮਾਧਵ: ਹਿੰਦੂ ਪਰੰਪਰਾ ਵਿੱਚ ਵਿਸ਼ਨੂੰ ਅਤੇ ਕ੍ਰਿਸ਼ਨ ਜੀ ਦਾ ਨਾਂ। ਗੁਰਬਾਣੀ ਵਿੱਚ ਇਹ ਇੱਕ ਪ੍ਰਭੂ ਦਾ ਨਾਂ ਹੈ।",
-   "en": "Madho, Madhav: in Hindu tradition a name of Vishnu and Krishna. In Gurbani it is a name of the one God.",
-   "facts": [
-    {
-     "fact": "Madhava is a name of Krishna (ma, Lakshmi; dhava, husband)",
-     "type": "language",
-     "source": "apte, mādhava; bhagavata-purana 1.8.4, 10.15.2",
-     "check": null
-    },
-    {
-     "fact": "Madhava named among the names of Vishnu",
-     "type": "scripture",
-     "source": "bhagavata-purana 6.8.21",
-     "check": null
-    },
-    {
-     "fact": "in Gurbani Madho is God",
-     "type": "commentary",
-     "source": "Darpan, Ang 658 (ਅਰਥ, ਹੇ ਮਾਧੋ); Darpan, Ang 657 (ਮਾਧਵੇ)",
-     "check": null
-    }
-   ]
-  }
- },
+ "new_shared": {},
  "checked": false
 }
