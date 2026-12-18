@@ -30,7 +30,7 @@ FONTS = [('NSDev', nd + 'noto-serif-devanagari-devanagari-400-normal.woff2', 400
          ('Vedic', F + '/tiro-devanagari-sanskrit-devanagari-400-normal.woff2', 400, 'normal', None)]
 # Hindi and Punjabi (the meanings and the labels) are drawn 20% larger than their size, so they look as large as the English
 # beside it (the owner: Hindi looked small when switching from English; Noto Serif Devanagari and Gurmukhi, whose letters are one height, draw smaller than Literata at one
-# size). Beside a verse they are 10% larger (NSDevR, #pages), so that the verse leads; the verses and the section headings keep their
+# size). Beside a verse they are 10% larger (NSDevR, #pages), so that the verse leads; the verses and the topics keep their
 # size (NSDevV, the same faces unscaled). docs/PLAYBOOK.md §7.
 DEV_ADJUST, READ_ADJUST = 120, 110
 FONTS += [(v,) + f[1:] for v in ('NSDevV', 'NSDevR') for f in FONTS if f[0] == 'NSDev']
