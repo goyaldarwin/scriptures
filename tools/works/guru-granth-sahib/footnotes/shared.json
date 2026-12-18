@@ -3326,5 +3326,41 @@
     "check": null
    }
   ]
+ },
+ "raas": {
+  "pa": "ਰਾਸ: ਨਾਚ ਅਤੇ ਗੀਤਾਂ ਵਾਲਾ ਨਾਟਕ। ਰਾਸਧਾਰੀਆਂ ਦੀਆਂ ਟੋਲੀਆਂ ਬਜ਼ਾਰਾਂ ਵਿੱਚ ਕ੍ਰਿਸ਼ਨ ਜੀ ਤੇ ਗੋਪੀਆਂ ਦੀਆਂ, ਅਤੇ ਰਾਮ ਜੀ ਤੇ ਸੀਤਾ ਜੀ ਦੀਆਂ ਕਥਾਵਾਂ ਇਸ ਤਰ੍ਹਾਂ ਖੇਡ ਕੇ ਆਪਣੀ ਰੋਟੀ ਕਮਾਉਂਦੀਆਂ ਸਨ।",
+  "en": "The raas: a play with dancing and songs. Troupes of players (raasdharis) acted out the stories of Krishna and the gopis, and of Ram and Sita, in the bazaars, and earned their bread by it.",
+  "facts": [
+   {
+    "fact": "the bajaaris are raasdharis, who put on raas in the bazaars in the guise of kings and queens",
+    "type": "commentary",
+    "source": "Darpan, Ang 464",
+    "check": null
+   },
+   {
+    "fact": "they dance for their bread, and sing in the guise of the gopis, Kaanh, Sita and Ram",
+    "type": "scripture",
+    "source": "guru-granth-sahib 465.3; Darpan, Ang 465",
+    "check": null
+   }
+  ]
+ },
+ "gayatri": {
+  "pa": "ਗਾਇਤ੍ਰੀ: ਰਿਗਵੇਦ ਦਾ ਤਿੰਨ ਹਿੱਸਿਆਂ ਵਾਲਾ ਮੰਤਰ, ਜਿਸ ਨੂੰ ਹਿੰਦੂ ਬਹੁਤ ਪਵਿੱਤਰ ਮੰਨਦੇ ਹਨ। ਬ੍ਰਾਹਮਣ ਇਸ ਨੂੰ ਰੋਜ਼ ਦੀ ਪੂਜਾ ਵੇਲੇ ਪੜ੍ਹਦਾ ਹੈ।",
+  "en": "The Gayatri: a verse of the Rig Veda in three parts, which Hindus hold very sacred. A Brahmin recites it in his daily prayers.",
+  "facts": [
+   {
+    "fact": "the Gayatri is a verse of the Rig Veda (3.62.10), recited by every Brahmin at his sandhya",
+    "type": "commentary",
+    "source": "Darpan, Ang 470",
+    "check": null
+   },
+   {
+    "fact": "it has three parts (tripada), and is held very sacred",
+    "type": "language",
+    "source": "monier-williams, gāyatrī and tripadā; Darpan, Ang 470",
+    "check": null
+   }
+  ]
  }
 }

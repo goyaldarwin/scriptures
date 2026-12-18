@@ -1,0 +1,746 @@
+{
+ "notes": {
+  "658.3": [
+   {
+    "pa": "ਸੁਰਤਰ: ਪੁਰਾਣਾਂ ਵਿੱਚ ਸੁਰਗ ਦੇ ਪੰਜ ਰੁੱਖ, ਜੋ ਹਰ ਇੱਛਾ ਪੂਰੀ ਕਰਦੇ ਮੰਨੇ ਜਾਂਦੇ ਹਨ।",
+    "en": "Surtar: in the Puranas the five trees of heaven, held to grant every wish.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "surtar are the trees of heaven, five in number (Mandar, Parijat, Santan, Kalp and Harichandan)",
+      "type": "commentary",
+      "source": "Darpan, Ang 658 (ਸੁਰਤਰ)",
+      "check": null
+     },
+     {
+      "fact": "the Parijata, a tree of heaven, grants what is asked",
+      "type": "scripture",
+      "source": "bhagavata-purana 8.8.6",
+      "check": null
+     },
+     {
+      "fact": "surtar is the tree that gives every fruit asked of it",
+      "type": "commentary",
+      "source": "Shabdarth, books/shabdarth/ocr/sgpc-2009-vol2.txt, Ang 658, note 16",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "chintamani",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "kamdhen",
+    "from": [
+     0
+    ]
+   },
+   {
+    "pa": "ਚੌਂਤੀ ਅੱਖਰ: ਵਰਣਮਾਲਾ ਦੇ ਅੱਖਰ; ਭਾਵ ਉਹ ਸਭ ਕੁਝ ਜੋ ਸ਼ਬਦਾਂ ਵਿੱਚ ਲਿਖਿਆ ਜਾ ਸਕਦਾ ਹੈ।",
+    "en": "The thirty-four letters: the letters of the alphabet; that is, all that can be written in words.",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "the thirty-four are the letters of the alphabet (four, then the twenty-five from ਕ to ਮ, then five), and stand for mere words",
+      "type": "commentary",
+      "source": "Darpan, Ang 658 (ਚਉਤੀਸ ਅਖਰ); Shabdarth, books/shabdarth/ocr/sgpc-2009-vol2.txt, Ang 658, note 19",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "vyas"
+   }
+  ],
+  "658.4": [
+   {
+    "key": "chakor",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "madho"
+   }
+  ],
+  "659.1": [
+   {
+    "key": "three-and-half-cubits"
+   },
+   {
+    "pa": "ਰਾਜਾ ਰਾਮ ਚੰਦ: ਇੱਥੇ ਗੱਲ ਰਾਮਾਇਣ ਦੇ ਰਾਮ ਚੰਦਰ ਜੀ ਦੀ ਨਹੀਂ। ਰਵਿਦਾਸ ਜੀ ਇੱਕ ਪ੍ਰਭੂ ਨੂੰ ਹੀ ਪਾਤਸ਼ਾਹ, ਰਾਮ ਅਤੇ ਚੰਦ ਕਹਿ ਕੇ ਬੁਲਾਉਂਦੇ ਹਨ।",
+    "en": "Raja Ram Chand: this is not Ramchandra of the Ramayana. Ravidas calls on the one God as King, Ram and Moon.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the words name the one God, not the avatar; the Darpan answers those who read Ravidas as a worshipper of Ramchandra",
+      "type": "commentary",
+      "source": "Darpan, Ang 659; and its essay answering this reading (darpan.txt lines 61385-61392, 61485-61500)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "659.2": [
+   {
+    "pa": "ਰਵਿਦਾਸ ਜੀ ਬਨਾਰਸ ਦੇ ਚਮਾਰ ਸਨ, ਜਿਨ੍ਹਾਂ ਦੀ ਜਾਤ ਦਾ ਕੰਮ ਜੁੱਤੀਆਂ ਗੰਢਣਾ ਸੀ। ਦਰਪਣ ਅਨੁਸਾਰ ਇੱਥੇ ਜੁੱਤੀ ਸਰੀਰ ਹੈ: ਲੋਕ ਦਿਨ ਰਾਤ ਇਸੇ ਨੂੰ ਪਾਲਣ-ਸਾਂਭਣ ਵਿੱਚ ਲੱਗੇ ਰਹਿੰਦੇ ਹਨ, ਪਰ ਰਵਿਦਾਸ ਜੀ ਨੇ ਇਸ ਦਾ ਮੋਹ ਛੱਡ ਦਿੱਤਾ ਹੈ।",
+    "en": "Ravidas was a Chamar of Banaras, a caste whose work was mending shoes. By the Darpan the shoe here is the body: people are busy day and night patching it up, but Ravidas has let go of his attachment to it.",
+    "facts": [
+     {
+      "fact": "Ravidas was of Banaras, of the leather-working caste",
+      "type": "scripture",
+      "source": "guru-granth-sahib 1293.1; Darpan, Ang 659 (note)",
+      "check": null
+     },
+     {
+      "fact": "the shoe is the body, and mending it is the care people give it day and night; Ravidas has given that up",
+      "type": "commentary",
+      "source": "Darpan, Ang 659; the Faridkot Teeka on the same shabad also reads it of attachment to the body",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "659.3": [
+   {
+    "key": "banwari",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "660.1": [
+   {
+    "pa": "ਚਉਪਦੇ: ਚਾਰ ਬੰਦਾਂ ਵਾਲੇ ਸ਼ਬਦ (ਚਉ, ਚਾਰ; ਪਦ, ਬੰਦ)।",
+    "en": "Chaupade: hymns of four stanzas (chau, four; pad, stanza).",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "a chaupada is a hymn of four stanzas",
+      "type": "commentary",
+      "source": "Santhya, pothi 2, Ang 96 (as at 94.1)",
+      "check": null
+     }
+    ]
+   },
+   {
+    "pa": "ਰਹਾਉ ਸ਼ਬਦ ਦੀ ਉਹ ਤੁਕ ਹੈ ਜੋ ਗਾਉਣ ਵੇਲੇ ਮੁੜ ਮੁੜ ਦੁਹਰਾਈ ਜਾਂਦੀ ਹੈ। ਆਮ ਤੌਰ ਤੇ ਇੱਕ ਸ਼ਬਦ ਵਿੱਚ ਇੱਕ ਹੀ ਰਹਾਉ ਹੁੰਦਾ ਹੈ; ਇਸ ਸ਼ਬਦ ਵਿੱਚ ਚਾਰੇ ਬੰਦਾਂ ਨਾਲ ਆਪੋ-ਆਪਣਾ ਰਹਾਉ ਹੈ।",
+    "en": "The Rahao is the line of a shabad that is sung again and again as its refrain. A shabad usually has one; here each of the four stanzas has a Rahao of its own.",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "each of the four stanzas is followed by its own Rahao",
+      "type": "scripture",
+      "source": "guru-granth-sahib 660.1 (the Gurmukhi text: ਰਹਾਉ stands four times)",
+      "check": null
+     },
+     {
+      "fact": "the Rahao is the refrain, and a shabad usually has one",
+      "type": "commentary",
+      "source": "the shared note rahao-dooja and its sources",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "660.2": [
+   {
+    "key": "dying-while-living",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "661.2": [
+   {
+    "pa": "ਦੁਬਿਧਾ: ਮਨ ਦਾ ਦੋ ਪਾਸੇ ਵੰਡਿਆ ਹੋਣਾ: ਮੇਰ-ਤੇਰ, ਅਤੇ ਪ੍ਰਭੂ ਨੂੰ ਛੱਡ ਕੇ ਕਿਸੇ ਹੋਰ ਦਾ ਆਸਰਾ ਤੱਕਣਾ।",
+    "en": "Duality (dubidha): a mind pulled two ways, caught in mine and yours, and looking to something other than God for support.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "dubidha is mine and yours",
+      "type": "commentary",
+      "source": "Darpan, Ang 661 (ਦੁਬਿਧਾ—ਮੇਰ-ਤੇਰ)",
+      "check": null
+     },
+     {
+      "fact": "dubidha is looking to some support other than God",
+      "type": "commentary",
+      "source": "Darpan, Ang 243 (as at 237.2)",
+      "check": null
+     }
+    ]
+   },
+   {
+    "pa": "ਸਤਿਗੁਰੂ ਦੀ ਮੂਰਤ: ਕੋਈ ਤਸਵੀਰ ਜਾਂ ਬੁੱਤ ਨਹੀਂ। ਦਰਪਣ ਅਨੁਸਾਰ ਗੁਰੂ ਦਾ ਅਸਲ ਰੂਪ ਉਸ ਦੀ ਬਾਣੀ, ਉਸ ਦਾ ਸ਼ਬਦ, ਹੈ।",
+    "en": "The True Guru's form (moorat): not a picture or an image. By the Darpan the Guru's true form is his Bani, his Word.",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "the form of the True Guru is his spiritual form, his Bani",
+      "type": "commentary",
+      "source": "Darpan, Ang 661 (ਸਤਿਗੁਰ ਕੀ ਮੂਰਤਿ)",
+      "check": null
+     },
+     {
+      "fact": "gur moorat is the Guru's Word (Bhai Gurdas: ਗੁਰ ਮੂਰਤਿ ਗੁਰ ਸਬਦੁ ਹੈ)",
+      "type": "commentary",
+      "source": "Darpan, darpan.txt lines 23196 and 158119",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "661.3": [
+   {
+    "key": "womb-fire"
+   }
+  ],
+  "662.2": [
+   {
+    "pa": "ਤਿੰਨੇ ਲੇਖ: ਦਰਪਣ ਅਨੁਸਾਰ ਉਹਨਾਂ ਕੰਮਾਂ ਦੇ ਲੇਖ ਜੋ ਬੰਦਾ ਮਾਇਆ ਦੇ ਤਿੰਨ ਗੁਣਾਂ ਦੇ ਅਸਰ ਹੇਠ ਕਰਦਾ ਹੈ: ਰਜੋ (ਲਾਲਚ ਤੇ ਦੌੜ-ਭੱਜ), ਤਮੋ (ਆਲਸ ਤੇ ਅਗਿਆਨ) ਅਤੇ ਸਤੋ (ਨੇਕੀ ਤੇ ਸ਼ਾਂਤੀ)।",
+    "en": "The three writs: by the Darpan, the records of what a person does under Maya's three qualities: rajo (craving and restless activity), tamo (sloth and ignorance) and sato (goodness and calm).",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "the three writs are the marks left by deeds done under rajo, tamo and sato",
+      "type": "commentary",
+      "source": "Darpan, Ang 662 (ਤੀਨੇ ਲੇਖ)",
+      "check": null
+     },
+     {
+      "fact": "what the three qualities are",
+      "type": "scripture",
+      "source": "bhagavata-purana 11.25.2-11.25.4 (as in the shared note three-gunas)",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "qazi",
+    "from": [
+     1
+    ]
+   }
+  ],
+  "662.3": [
+   {
+    "pa": "ਪਰੰਪਰਾ ਅਨੁਸਾਰ ਇਹ ਸ਼ਬਦ ਇੱਕ ਬ੍ਰਾਹਮਣ ਨੂੰ ਕਿਹਾ ਗਿਆ। ਉਹ ਅੱਖਾਂ ਮੀਟ ਕੇ ਕਹਿੰਦਾ ਸੀ ਕਿ ਮੈਨੂੰ ਤਿੰਨੇ ਲੋਕ ਦਿਸਦੇ ਹਨ। ਉਸ ਦਾ ਪੂਜਾ ਦਾ ਸਾਮਾਨ ਚੁੱਕ ਕੇ ਉਸ ਦੇ ਪਿੱਛੇ ਰੱਖ ਦਿੱਤਾ ਗਿਆ, ਤਾਂ ਉਸ ਨੂੰ ਲੱਭਾ ਹੀ ਨਹੀਂ।",
+    "en": "By tradition this shabad was spoken to a Brahmin who sat with his eyes shut and said he could see the three worlds. The things he used for worship were moved behind his back, and he could not find them.",
+    "facts": [
+     {
+      "fact": "a Brahmin claimed that with his eyes shut he knew the three worlds; his worship things were put behind him and he could not find them",
+      "type": "tradition",
+      "source": "Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 80473-80490 (before the shabad); Shabdarth, books/shabdarth/ocr/sgpc-2009-vol2.txt lines 47313-47317 (Ang 662); also told, with his collecting bowl, at https://www.sikhiwiki.org/index.php/Guru_Nanak_Dev_And_Kaljug_Pandit (the tellings differ on the place, so none is named)",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "kalyug",
+    "from": [
+     0
+    ]
+   },
+   {
+    "pa": "ਪਦਮ ਆਸਣ: ਜੋਗੀਆਂ ਦੇ ਬੈਠਣ ਦਾ ਇੱਕ ਢੰਗ: ਚੌਂਕੜੀ ਮਾਰ ਕੇ ਹਰ ਪੈਰ ਦੂਜੇ ਪੱਟ ਉੱਤੇ ਰੱਖਣਾ। ਪਦਮ ਦਾ ਅਰਥ ਕਮਲ ਹੈ।",
+    "en": "The lotus posture (padam asan): a way yogis sit, cross-legged with each foot upon the opposite thigh.",
+    "from": [
+     1
+    ],
+    "facts": [
+     {
+      "fact": "padam asan is sitting cross-legged with the left foot on the right thigh and the right foot on the left",
+      "type": "commentary",
+      "source": "Darpan, Ang 662-663 (ਪਦਮੁ)",
+      "check": null
+     }
+    ]
+   },
+   {
+    "pa": "ਮਲੇਛ: ਉਹ ਸ਼ਬਦ ਜੋ ਉੱਚੀਆਂ ਜਾਤਾਂ ਦੇ ਹਿੰਦੂ ਪਰਦੇਸੀਆਂ ਲਈ ਵਰਤਦੇ ਸਨ, ਇੱਥੇ ਉਸ ਸਮੇਂ ਦੇ ਮੁਸਲਮਾਨ ਹਾਕਮਾਂ ਲਈ; ਉਹਨਾਂ ਦੀ ਬੋਲੀ ਫ਼ਾਰਸੀ ਸੀ। ਵਰਨ: ਹਿੰਦੂ ਸਮਾਜ ਦੇ ਚਾਰ ਹਿੱਸੇ: ਬ੍ਰਾਹਮਣ, ਖੱਤਰੀ, ਵੈਸ਼ ਅਤੇ ਸ਼ੂਦਰ। ਦੇਸ ਦੀ ਰਾਖੀ ਖੱਤਰੀਆਂ ਦਾ ਕੰਮ ਸੀ।",
+    "en": "Mlechh: the word high-caste Hindus used for foreigners, here for the Muslim rulers of the time, whose language was Persian. Varna: the four orders of Hindu society: Brahmin, Kshatriya, Vaish and Shudra. To guard the land was the Kshatriyas' work.",
+    "from": [
+     2
+    ],
+    "facts": [
+     {
+      "fact": "the language of those whom they themselves called mlechh",
+      "type": "commentary",
+      "source": "Darpan, Ang 663 (ਮਲੇਛ ਭਾਖਿਆ)",
+      "check": null
+     },
+     {
+      "fact": "that language is Persian, of the Muslims under whose rule they had come; guarding the land was the Kshatriyas' duty",
+      "type": "commentary",
+      "source": "Shabdarth, books/shabdarth/ocr/sgpc-1936-41.txt, Ang 663, note 2; Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt on ਮਲੇਛ ਭਾਖਿਆ (Persian and the like)",
+      "check": null
+     },
+     {
+      "fact": "the four varnas, and the Kshatriya's work of protecting",
+      "type": "scripture",
+      "source": "bhagavata-purana 7.11.14-7.11.15 (as in the shared note four-varnas)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "663.1": [
+   {
+    "pa": "ਆਰਤੀ: ਮੂਰਤੀ ਅੱਗੇ ਦੀਵਿਆਂ ਵਾਲਾ ਥਾਲ ਘੁਮਾ ਕੇ ਕੀਤੀ ਜਾਂਦੀ ਪੂਜਾ। ਪਰੰਪਰਾ ਅਨੁਸਾਰ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਨੇ ਇਹ ਸ਼ਬਦ ਜਗਨਨਾਥ ਪੁਰੀ ਦੇ ਮੰਦਰ ਦੀ ਆਰਤੀ ਵੇਖ ਕੇ ਉਚਾਰਿਆ: ਸਾਰੀ ਕੁਦਰਤ ਆਪ ਹੀ ਪ੍ਰਭੂ ਦੀ ਆਰਤੀ ਕਰ ਰਹੀ ਹੈ।",
+    "en": "Aarti: worship in which a platter of lamps is waved before an image. By tradition Guru Nanak Dev Ji spoke this shabad on seeing the aarti in the temple at Jagannath Puri: all nature is itself performing God's aarti.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "aarti is worship by turning lamps before an image; the Guru praises nature's own aarti instead",
+      "type": "commentary",
+      "source": "Darpan, Ang 13, note on \"ਆਰਤੀ\"",
+      "check": null
+     },
+     {
+      "fact": "spoken at Jagannath Puri, at the time of the temple's aarti, which the Guru did not join",
+      "type": "tradition",
+      "source": "Santhya, pothi 1, on Ang 13, commentary on the shabad; https://www.sikhiwiki.org/index.php/Aarti (from the Sikh chronicles); https://sikhnet.com/node/105321",
+      "check": null
+     },
+     {
+      "fact": "the same shabad as 13.1, in the same words; said at Jagannath when the Guru did not stand for the aarti",
+      "type": "tradition",
+      "source": "Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt before Ang 663, Dhanasari Aarti",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "unstruck-sound",
+    "from": [
+     1
+    ]
+   },
+   {
+    "key": "chatrik",
+    "from": [
+     2
+    ]
+   }
+  ],
+  "665.3": [
+   {
+    "pa": "ਬੈਰਾਗ: ਗੁਰਬਾਣੀ ਵਿੱਚ ਕਈ ਥਾਂ ਪ੍ਰਭੂ ਲਈ ਪਿਆਰ ਅਤੇ ਤਾਂਘ, ਸਿਰਫ਼ ਦੁਨੀਆ ਛੱਡਣਾ ਨਹੀਂ।",
+    "en": "Bairag: in Gurbani often a loving longing for the Lord, not only renunciation of the world.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "bairag is here a state in which one is day and night dyed in the True One",
+      "type": "commentary",
+      "source": "Darpan, Ang 665 (ਬੈਰਾਗਿ)",
+      "check": null
+     },
+     {
+      "fact": "bairag as a loving longing for the Lord",
+      "type": "commentary",
+      "source": "the sources at 29.2 (footnotes/02.json)",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "four-ages",
+    "from": [
+     1
+    ]
+   },
+   {
+    "key": "siddhas",
+    "from": [
+     1
+    ]
+   }
+  ],
+  "666.3": [
+   {
+    "key": "banwari",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "667.3": [
+   {
+    "key": "palla"
+   }
+  ],
+  "668.1": [
+   {
+    "key": "chatrik"
+   }
+  ],
+  "668.2": [
+   {
+    "key": "kalyug"
+   },
+   {
+    "key": "chitr-gupt",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "668.3": [
+   {
+    "key": "paras",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "sandalwood",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "murari",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "six-shastras",
+    "from": [
+     1
+    ]
+   }
+  ],
+  "669.2": [
+   {
+    "key": "siddhas"
+   },
+   {
+    "pa": "ਬੁੱਧ: ਗੌਤਮ ਬੁੱਧ ਵਰਗੇ ਗਿਆਨਵਾਨ।",
+    "en": "The Buddhas: the enlightened, like Gautam Buddha.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "budh: the wise, like Gautam Buddha",
+      "type": "commentary",
+      "source": "Darpan, Ang 669 (ਬੁਧ)",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "thirty-three-crore",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "670.2": [
+   {
+    "key": "girdhari",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "670.3": [
+   {
+    "key": "bee-lotus"
+   },
+   {
+    "key": "elephant-pit",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "deer-bell",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "671.3": [
+   {
+    "key": "unstruck-sound"
+   }
+  ],
+  "673.1": [
+   {
+    "key": "saakat",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "harichandauri",
+    "from": [
+     1
+    ]
+   },
+   {
+    "key": "thagauri"
+   }
+  ],
+  "673.3": [
+   {
+    "key": "three-gunas"
+   },
+   {
+    "key": "thagauri"
+   }
+  ],
+  "674.1": [
+   {
+    "pa": "ਪੁੱਠਾ ਤਪ: ਕਈ ਜੋਗੀ ਸਰੀਰ ਨੂੰ ਕਾਬੂ ਕਰਨ ਲਈ ਪੁੱਠੇ ਲਟਕ ਕੇ ਤਪ ਕਰਦੇ ਸਨ।",
+    "en": "Hanging upside down: a hard penance that some yogis did to bring the body under control.",
+    "facts": [
+     {
+      "fact": "urdh taap is penance done upside down, on the head",
+      "type": "commentary",
+      "source": "Darpan, Ang 674 (ਉਰਧ ਤਾਪ)",
+      "check": null
+     },
+     {
+      "fact": "some yogis did penance hanging upside down, to bring the body under control",
+      "type": "commentary",
+      "source": "Darpan, Ang 33 and Ang 337 (as at 33.1)",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "tenth-gate"
+   }
+  ],
+  "675.1": [
+   {
+    "pa": "ਕੇਤੁ: ਝੰਡਾ। ਬੋਦੀ ਵਾਲੇ ਤਾਰੇ ਨੂੰ ਵੀ ਕੇਤੁ ਕਹਿੰਦੇ ਹਨ, ਜਿਸ ਦਾ ਦਿਸਣਾ ਮਾੜਾ ਮੰਨਿਆ ਜਾਂਦਾ ਸੀ।",
+    "en": "Ketu: a banner. It is also a comet, and to see one was held to be a bad omen.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "ketu is a banner, and the tailed star that is held ill-omened",
+      "type": "commentary",
+      "source": "Darpan, Ang 675 (ਕੇਤੁ)",
+      "check": null
+     },
+     {
+      "fact": "ketu: a flag, a banner; also a comet",
+      "type": "language",
+      "source": "monier-williams, ketu",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "677.1": [
+   {
+    "key": "palla"
+   }
+  ],
+  "677.2": [
+   {
+    "key": "narayan",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "678.1": [
+   {
+    "pa": "ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਵੱਡੇ ਭਰਾ ਪ੍ਰਿਥੀ ਚੰਦ ਦੇ ਵੈਰ ਕਰਕੇ ਵਡਾਲੀ ਪਿੰਡ ਜਾ ਰਹੇ ਸਨ; ਖ਼ਤਰਾ ਟਲਿਆ ਤਾਂ ਇਸ ਸ਼ਬਦ ਨਾਲ ਆਪਣੇ ਪੁੱਤਰ ਹਰਿਗੋਬਿੰਦ ਜੀ ਨੂੰ ਅੰਮ੍ਰਿਤਸਰ ਘਰ ਬੁਲਾਇਆ। ਦਰਪਣ ਅਨੁਸਾਰ ਗੱਲ ਮਨ ਨੂੰ ਕਹੀ ਗਈ ਹੈ, ਅਤੇ ਘਰ ਹਿਰਦਾ ਹੈ।",
+    "en": "By the Faridkot Teeka, Guru Arjan Dev Ji had gone to live in the village of Wadali because of his elder brother Prithi Chand's enmity; when the danger passed, he called his son Hargobind home to Amritsar with this shabad. By the Darpan it is spoken to the mind, and home is the heart.",
+    "facts": [
+     {
+      "fact": "spoken to call Hargobind home to Amritsar from Wadali, where the Guru had gone because of Prithi Chand and Sulhi's coming",
+      "type": "commentary",
+      "source": "Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt lines 82140-82149 (before the shabad)",
+      "check": null
+     },
+     {
+      "fact": "the Guru lived at Wadali because of Prithi Chand's hostility, and Hargobind was born there (1595)",
+      "type": "history",
+      "source": "https://www.tribuneindia.com/news/amritsar/village-that-cradled-guru-hargobinds-light ; https://sikhnet.com/node/92704",
+      "check": null
+     },
+     {
+      "fact": "it is spoken to the soul, the friend is the mind, and home is the heart",
+      "type": "commentary",
+      "source": "Darpan, Ang 678 (ਤੁਮ, ਘਰਿ, ਮੇਰੇ ਮੀਤ)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "678.3": [
+   {
+    "key": "palla"
+   }
+  ],
+  "679.2": [
+   {
+    "pa": "ਦੁਪਦੇ: ਦੋ ਬੰਦਾਂ ਵਾਲੇ ਸ਼ਬਦ (ਦੁ, ਦੋ; ਪਦ, ਬੰਦ)।",
+    "en": "Dupade: hymns of two stanzas (du, two; pad, stanza).",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "a dupada is a hymn of two stanzas, as the shabads of this heading are",
+      "type": "scripture",
+      "source": "guru-granth-sahib 679.2-680.4 (two numbered stanzas each)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "679.3": [
+   {
+    "pa": "ਰਿੱਧੀਆਂ-ਸਿੱਧੀਆਂ: ਕਰਾਮਾਤੀ ਤਾਕਤਾਂ, ਜੋ ਜੋਗੀ ਤਪ ਅਤੇ ਜੋਗ ਨਾਲ ਹਾਸਲ ਕਰਨੀਆਂ ਚਾਹੁੰਦੇ ਸਨ। ਨੌਂ ਨਿਧੀਆਂ: ਧਨ ਦੇ ਦੇਵਤੇ ਕੁਬੇਰ ਦੇ ਨੌਂ ਖ਼ਜ਼ਾਨੇ; ਭਾਵ ਦੁਨੀਆ ਦੀ ਸਾਰੀ ਦੌਲਤ।",
+    "en": "Riddhis and siddhis: the miraculous powers that yogis sought to gain by penance and yoga. The nine treasures: those of Kuber, the god of wealth; that is, all the wealth of the world.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "riddhi and siddhi are miraculous powers; the nine treasures are all the treasures of the earth",
+      "type": "commentary",
+      "source": "Darpan, Ang 679 (ਨਵ ਨਿਧਿ, ਰਿਧਿ ਸਿਧਿ)",
+      "check": null
+     },
+     {
+      "fact": "siddhis come to a yogi by his practice",
+      "type": "scripture",
+      "source": "bhagavata-purana 11.15.1-11.15.8",
+      "check": null
+     },
+     {
+      "fact": "the nine treasures are Kuber's",
+      "type": "commentary",
+      "source": "Darpan, Ang 658 (ਨਵ ਨਿਧਿ); monier-williams, nidhi",
+      "check": null
+     }
+    ]
+   }
+  ]
+ },
+ "dropped": {
+  "664.1": [
+   {
+    "from": 0,
+    "why": "a term of the Gurus' teaching whose word meaning, tapped, is enough (the brief names Naam, Maya and Hukam; Haumai is of the same kind), and the verse turns on nothing more"
+   }
+  ],
+  "662.3": [
+   {
+    "from": 3,
+    "why": "the meaning says it: 'the eight (works of grammar)'; which eight they are is not needed for the line"
+   }
+  ],
+  "668.2": [
+   {
+    "from": 1,
+    "why": "the meaning says it in both languages: 'the moon of Shiv, the auspicious One'"
+   }
+  ]
+ },
+ "meaning_fixes": [],
+ "new_shared": {
+  "three-and-half-cubits": {
+   "pa": "ਸਾਢੇ ਤਿੰਨ ਹੱਥ: ਇੱਕ ਹੱਥ ਕੂਹਣੀ ਤੋਂ ਉਂਗਲਾਂ ਦੇ ਸਿਰੇ ਤੱਕ ਦੀ ਲੰਬਾਈ ਹੈ। ਬੰਦੇ ਦਾ ਸਰੀਰ ਲਗਭਗ ਸਾਢੇ ਤਿੰਨ ਹੱਥ ਹੁੰਦਾ ਹੈ; ਲੇਟਣ ਲਈ ਉਸ ਨੂੰ ਇੰਨੀ ਹੀ ਥਾਂ ਚਾਹੀਦੀ ਹੈ।",
+   "en": "Three and a half cubits: a cubit is the length from the elbow to the fingertips. A person's body is about three and a half cubits long, and that is all the ground it needs to lie on.",
+   "facts": [
+    {
+     "fact": "the body is three and a half cubits, and fits in that much ground",
+     "type": "commentary",
+     "source": "Faridkot Teeka, ~/.cache/scriptures-dict/faridkot.txt line 80017-80020 (Ang 659), and on Ang 1376, salok 218",
+     "check": null
+    },
+    {
+     "fact": "a person takes up at most three and a half cubits when he sleeps",
+     "type": "commentary",
+     "source": "Darpan, Ang 659 (ਅਰਥ, stanza 2)",
+     "check": null
+    },
+    {
+     "fact": "hath, the cubit: from the elbow to the tip of the middle finger",
+     "type": "language",
+     "source": "monier-williams, hasta",
+     "check": null
+    }
+   ]
+  },
+  "girdhari": {
+   "pa": "ਗਿਰਧਾਰੀ (ਪਹਾੜ ਚੁੱਕਣ ਵਾਲਾ): ਕ੍ਰਿਸ਼ਨ ਜੀ ਦਾ ਨਾਂ। ਪੁਰਾਣਾਂ ਦੀ ਕਥਾ ਵਿੱਚ ਉਹਨਾਂ ਨੇ ਇੰਦਰ ਦੇ ਵਰ੍ਹਾਏ ਮੀਂਹ ਤੋਂ ਲੋਕਾਂ ਨੂੰ ਬਚਾਉਣ ਲਈ ਗੋਵਰਧਨ ਪਹਾੜ ਇੱਕ ਹੱਥ ਤੇ ਚੁੱਕ ਲਿਆ ਸੀ। ਗੁਰਬਾਣੀ ਵਿੱਚ ਇਹ ਪ੍ਰਭੂ ਦਾ ਨਾਂ ਹੈ।",
+   "en": "Girdhari (the one who lifts the mountain): a name of Krishna. In the Puranas' story he held up Mount Govardhan on one hand to shelter the people from the rain that Indra sent down. In Gurbani it is a name of God.",
+   "facts": [
+    {
+     "fact": "Krishna lifted Mount Govardhan with one hand to shelter the people from Indra's rain",
+     "type": "scripture",
+     "source": "bhagavata-purana 10.25.1-10.25.23",
+     "check": null
+    },
+    {
+     "fact": "in Gurbani Girdhari is God",
+     "type": "commentary",
+     "source": "Darpan, Ang 670 (ਗਿਰਧਾਰੇ)",
+     "check": null
+    }
+   ]
+  },
+  "narayan": {
+   "pa": "ਨਾਰਾਇਣ (ਜਿਸ ਦਾ ਵਾਸ ਪਾਣੀਆਂ ਵਿੱਚ ਹੈ): ਪੁਰਾਣਾਂ ਵਿੱਚ ਵਿਸ਼ਨੂੰ ਦਾ ਨਾਂ; ਗੁਰਬਾਣੀ ਵਿੱਚ ਪ੍ਰਭੂ ਦਾ ਨਾਂ।",
+   "en": "Narayan (the one whose dwelling is the waters): in the Puranas a name of Vishnu; in Gurbani a name of God.",
+   "facts": [
+    {
+     "fact": "he is called Narayana because the waters (nara) were his dwelling (ayana)",
+     "type": "scripture",
+     "source": "bhagavata-purana 2.10.11; shiva-purana 5.29.11",
+     "check": null
+    },
+    {
+     "fact": "Narayana is a name of Vishnu",
+     "type": "language",
+     "source": "monier-williams, nārāyaṇa",
+     "check": null
+    },
+    {
+     "fact": "in this shabad Narayan is the one God the devotees rely on",
+     "type": "scripture",
+     "source": "guru-granth-sahib 677.2 (ਪਤਿ ਪਰਮੇਸਰੁ ਗਤਿ ਨਾਰਾਇਣੁ)",
+     "check": null
+    }
+   ]
+  }
+ },
+ "checked": false
+}

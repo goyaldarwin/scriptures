@@ -63,7 +63,7 @@
      {
       "fact": "a kos is about two miles",
       "type": "language",
-      "source": "platts, kos",
+      "source": "platts, karoh (about two miles, varying by region)",
       "check": null
      }
     ]
@@ -97,7 +97,7 @@
      {
       "fact": "a ghari is 24 minutes, a pahar three hours",
       "type": "language",
-      "source": "platts, ghaṛī and pahar; monier-williams, ghaṭī",
+      "source": "platts, pahar (eight gharis, or three hours); monier-williams, ghaṭikā (24 minutes)",
       "check": null
      },
      {
@@ -167,9 +167,6 @@
   ],
   "467.1": [
    {
-    "key": "four-sources"
-   },
-   {
     "key": "janeu"
    }
   ],
@@ -197,11 +194,8 @@
   ],
   "468.5": [
    {
-    "key": "kalyug"
-   },
-   {
-    "pa": "ਲਲਾਰੀ ਦਾ ਕੰਮ: ਕੋਰੇ ਕੱਪੜੇ ਨੂੰ ਪਹਿਲਾਂ ਗਰਮ ਭੱਠੀ (ਖੁੰਬ) ਉੱਤੇ ਭਾਫ਼ ਦੇ ਕੇ ਸਾਫ਼ ਕਰਦੇ ਹਨ। ਫਿਰ ਫਟਕੜੀ ਵਰਗੀ ਚੀਜ਼ ਦੀ ਪਾਹ (ਲਾਗ) ਦਿੰਦੇ ਹਨ, ਤਾਂ ਜੋ ਰੰਗ ਪੱਕਾ ਚੜ੍ਹੇ। ਰੰਗ ਉਸ ਤੋਂ ਬਾਅਦ ਚੜ੍ਹਾਉਂਦੇ ਹਨ।",
-    "en": "The dyer's work: new cloth is first steamed clean in a hot vat (khumb). Then it is treated with a mordant (paah), such as alum, so that the colour holds. Only after that is it dyed.",
+    "pa": "ਲਲਾਰੀ ਦਾ ਕੰਮ: ਕੋਰੇ ਕੱਪੜੇ ਨੂੰ ਪਹਿਲਾਂ ਵੱਡੇ ਮੱਟ (ਖੁੰਬ) ਵਿੱਚ ਪਾ ਕੇ ਧੋਂਦੇ ਹਨ। ਫਿਰ ਫਟਕੜੀ ਵਰਗੀ ਚੀਜ਼ ਦੀ ਪਾਹ (ਲਾਗ) ਦਿੰਦੇ ਹਨ, ਤਾਂ ਜੋ ਰੰਗ ਪੱਕਾ ਚੜ੍ਹੇ। ਰੰਗ ਉਸ ਤੋਂ ਬਾਅਦ ਚੜ੍ਹਾਉਂਦੇ ਹਨ।",
+    "en": "The dyer's work: new cloth is first washed clean in a big vat (khumb). Then it is treated with a mordant (paah), such as alum, so that the colour holds. Only after that is it dyed.",
     "from": [
      0
     ],
@@ -213,9 +207,15 @@
       "check": null
      },
      {
-      "fact": "khumb is the washerman's or dyer's steaming vat; a mordant fixes the dye (alum is one)",
+      "fact": "khumb is a large vat",
       "type": "language",
-      "source": "platts, pāh and khumb; https://en.wikipedia.org/wiki/Mordant",
+      "source": "https://rekhtadictionary.com/meaning-of-khumb",
+      "check": null
+     },
+     {
+      "fact": "a mordant makes the dye hold, and alum is one",
+      "type": "history",
+      "source": "https://en.wikipedia.org/wiki/Mordant",
       "check": null
      }
     ]
@@ -223,8 +223,8 @@
   ],
   "469.4": [
    {
-    "pa": "ਇਹ ਰਹਾਉ ਦੀ ਤੁਕ ਹੈ, ਜੋ ਗਾਉਂਦਿਆਂ ਮੁੜ ਮੁੜ ਗਾਈ ਜਾਂਦੀ ਹੈ। ਰਹਾਉ ਸ਼ਬਦਾਂ ਵਿੱਚ ਹੁੰਦਾ ਹੈ; ਸਲੋਕ ਵਿੱਚ ਕਦੇ ਹੀ ਹੁੰਦਾ ਹੈ, ਪਰ ਇਸ ਸਲੋਕ ਦੇ ਵਿਚਕਾਰ ਹੈ।",
-    "en": "This line is a Rahao, the line that is sung again and again as a refrain. Shabads have one; a salok hardly ever does, but this one has it in its middle.",
+    "pa": "ਇਹ ਰਹਾਉ ਦੀ ਤੁਕ ਹੈ, ਜੋ ਗਾਉਂਦਿਆਂ ਮੁੜ ਮੁੜ ਗਾਈ ਜਾਂਦੀ ਹੈ। ਇਹ ਤੁਕ ਸ਼ਬਦਾਂ ਵਿੱਚ ਹੁੰਦੀ ਹੈ; ਇਸ ਸਲੋਕ ਦੇ ਵਿਚਕਾਰ ਵੀ ਹੈ।",
+    "en": "This line is a Rahao, the line that is sung again and again as a refrain. Shabads have such a line; this salok has one too, in its middle.",
     "from": [
      0
     ],
@@ -346,21 +346,6 @@
     "from": [
      0
     ]
-   },
-   {
-    "pa": "ਸੰਧਿਆ: ਉਹ ਪਾਠ ਜੋ ਬ੍ਰਾਹਮਣ ਸਵੇਰੇ, ਦੁਪਹਿਰੇ ਅਤੇ ਸ਼ਾਮ ਨੂੰ ਕਰਦਾ ਹੈ।",
-    "en": "Sandhya: the prayers a Brahmin says at dawn, noon and dusk.",
-    "from": [
-     0
-    ],
-    "facts": [
-     {
-      "fact": "sandhya is the Brahmin's worship at dawn, noon and dusk",
-      "type": "language",
-      "source": "monier-williams, saṃdhyā",
-      "check": null
-     }
-    ]
    }
   ],
   "471.1": [
@@ -469,9 +454,6 @@
       "check": null
      }
     ]
-   },
-   {
-    "key": "kateb"
    }
   ],
   "471.7": [
@@ -599,7 +581,7 @@
      {
       "fact": "bhand in common speech is a jester",
       "type": "language",
-      "source": "platts, bhāṇḍ",
+      "source": "platts, bhāṅḍ",
       "check": null
      }
     ]
@@ -832,7 +814,7 @@
      {
       "fact": "Sharada is Saraswati, the goddess of learning",
       "type": "language",
-      "source": "monier-williams, śāradā and sarasvatī",
+      "source": "monier-williams, śāradā (a name of Sarasvatī) and śrī-pañcamī (Sarasvatī, goddess of learning)",
       "check": null
      },
      {
@@ -852,8 +834,8 @@
   ],
   "479.1": [
    {
-    "pa": "ਲਾਪਸੀ: ਆਟੇ, ਘਿਉ ਅਤੇ ਖੰਡ ਦਾ ਪਤਲਾ ਕੜਾਹ। ਕਸਾਰ: ਘਿਉ ਵਿੱਚ ਭੁੰਨਿਆ ਆਟਾ, ਖੰਡ ਰਲਾ ਕੇ (ਪੰਜੀਰੀ)। ਮੂਰਤੀ ਅੱਗੇ ਰੱਖਿਆ ਖਾਣਾ ਬਾਅਦ ਵਿੱਚ ਪੁਜਾਰੀ ਖਾਂਦਾ ਹੈ।",
-    "en": "Lapsi is a thin sweet pudding of flour, ghee and sugar; kasar is flour roasted in ghee with sugar. Food set before an idol is afterwards eaten by the priest.",
+    "pa": "ਲਾਪਸੀ: ਪਤਲਾ ਕੜਾਹ। ਕਸਾਰ: ਪੰਜੀਰੀ, ਘਿਉ ਵਿੱਚ ਭੁੰਨਿਆ ਆਟਾ ਖੰਡ ਰਲਾ ਕੇ। ਮੂਰਤੀ ਅੱਗੇ ਰੱਖਿਆ ਖਾਣਾ ਬਾਅਦ ਵਿੱਚ ਪੁਜਾਰੀ ਖਾਂਦਾ ਹੈ।",
+    "en": "Lapsi is a thin, sweet flour pudding (karah); kasar is flour roasted in ghee with sugar (panjiri). Food set before an idol is afterwards eaten by the priest.",
     "from": [
      0
     ],
@@ -865,9 +847,9 @@
       "check": null
      },
      {
-      "fact": "lapsi and kasar are made of flour, ghee and sugar",
+      "fact": "kasar is a sweet of flour, ghee and sugar",
       "type": "language",
-      "source": "platts, lapsī and kasār",
+      "source": "platts, kasār and panjīrī",
       "check": null
      }
     ]
@@ -890,7 +872,7 @@
      {
       "fact": "roza is the fast, namaz the prayer, kalma the creed, musalla the prayer mat",
       "type": "language",
-      "source": "platts, roza, namāz, kalima and muṣallā",
+      "source": "platts, roza, namāz, kalma and muṣallā",
       "check": null
      },
      {
@@ -931,8 +913,8 @@
   ],
   "480.2": [
    {
-    "pa": "ਜੋਗੀ ਕਹਿੰਦੇ ਹਨ ਕਿ ਡੂੰਘੀ ਸਮਾਧੀ ਵਿੱਚ ਗਗਨ (ਸਿਰ ਦੀ ਟੀਸੀ) ਵਿੱਚੋਂ ਅੰਮ੍ਰਿਤ ਚੋਂਦਾ ਹੈ ਅਤੇ ਅੰਦਰ ਨਾਦ ਸੁਣਦਾ ਹੈ। ਸੰਥਿਆ ਅਨੁਸਾਰ ਦਸ ਬੰਦ ਉਹ ਦਸ ਪ੍ਰਾਣ (ਸਾਹ) ਹਨ ਜਿਨ੍ਹਾਂ ਨਾਲ ਸਰੀਰ ਬੱਝਾ ਰਹਿੰਦਾ ਹੈ।",
-    "en": "Yogis say that in deep meditation nectar drips from the Gagan (the crown of the head) and a sound (nad) is heard within. The ten fastenings, by the Santhya, are the ten breaths of life that hold the body together.",
+    "pa": "ਜੋਗੀ ਕਹਿੰਦੇ ਹਨ ਕਿ ਡੂੰਘੀ ਸਮਾਧੀ ਵਿੱਚ ਗਗਨ (ਸਿਰ ਵਿਚਲੇ ਦਸਮ ਦੁਆਰ) ਵਿੱਚੋਂ ਅੰਮ੍ਰਿਤ ਚੋਂਦਾ ਹੈ ਅਤੇ ਅੰਦਰ ਨਾਦ ਸੁਣਦਾ ਹੈ। ਸੰਥਿਆ ਅਨੁਸਾਰ ਦਸ ਬੰਦ ਉਹ ਦਸ ਪ੍ਰਾਣ (ਸਾਹ) ਹਨ ਜਿਨ੍ਹਾਂ ਨਾਲ ਸਰੀਰ ਬੱਝਾ ਰਹਿੰਦਾ ਹੈ।",
+    "en": "Yogis say that in deep meditation nectar drips from the Gagan (the Tenth Gate, in the head) and a sound (nad) is heard within. The ten fastenings, by the Santhya, are the ten breaths of life that hold the body together.",
     "from": [
      0
     ],
@@ -1333,43 +1315,6 @@
   ]
  },
  "meaning_fixes": [],
- "new_shared": {
-  "raas": {
-   "pa": "ਰਾਸ: ਨਾਚ ਅਤੇ ਗੀਤਾਂ ਵਾਲਾ ਨਾਟਕ। ਰਾਸਧਾਰੀਆਂ ਦੀਆਂ ਟੋਲੀਆਂ ਬਜ਼ਾਰਾਂ ਵਿੱਚ ਕ੍ਰਿਸ਼ਨ ਜੀ ਤੇ ਗੋਪੀਆਂ ਦੀਆਂ, ਅਤੇ ਰਾਮ ਜੀ ਤੇ ਸੀਤਾ ਜੀ ਦੀਆਂ ਕਥਾਵਾਂ ਇਸ ਤਰ੍ਹਾਂ ਖੇਡ ਕੇ ਆਪਣੀ ਰੋਟੀ ਕਮਾਉਂਦੀਆਂ ਸਨ।",
-   "en": "The raas: a play with dancing and songs. Troupes of players (raasdharis) acted out the stories of Krishna and the gopis, and of Ram and Sita, in the bazaars, and earned their bread by it.",
-   "facts": [
-    {
-     "fact": "the bajaaris are raasdharis, who put on raas in the bazaars in the guise of kings and queens",
-     "type": "commentary",
-     "source": "Darpan, Ang 464",
-     "check": null
-    },
-    {
-     "fact": "they dance for their bread, and sing in the guise of the gopis, Kaanh, Sita and Ram",
-     "type": "scripture",
-     "source": "guru-granth-sahib 465.3; Darpan, Ang 465",
-     "check": null
-    }
-   ]
-  },
-  "gayatri": {
-   "pa": "ਗਾਇਤ੍ਰੀ: ਰਿਗਵੇਦ ਦਾ ਤਿੰਨ ਹਿੱਸਿਆਂ ਵਾਲਾ ਮੰਤਰ, ਜਿਸ ਨੂੰ ਹਿੰਦੂ ਬਹੁਤ ਪਵਿੱਤਰ ਮੰਨਦੇ ਹਨ। ਬ੍ਰਾਹਮਣ ਇਸ ਨੂੰ ਰੋਜ਼ ਦੀ ਪੂਜਾ ਵੇਲੇ ਪੜ੍ਹਦਾ ਹੈ।",
-   "en": "The Gayatri: a verse of the Rig Veda in three parts, which Hindus hold very sacred. A Brahmin recites it in his daily prayers.",
-   "facts": [
-    {
-     "fact": "the Gayatri is a verse of the Rig Veda (3.62.10), recited by every Brahmin at his sandhya",
-     "type": "commentary",
-     "source": "Darpan, Ang 470",
-     "check": null
-    },
-    {
-     "fact": "it has three parts (tripada), and is held very sacred",
-     "type": "language",
-     "source": "monier-williams, gāyatrī and tripadā; Darpan, Ang 470",
-     "check": null
-    }
-   ]
-  }
- },
+ "new_shared": {},
  "checked": false
 }

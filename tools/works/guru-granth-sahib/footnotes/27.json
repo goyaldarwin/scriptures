@@ -8,32 +8,6 @@
     ]
    }
   ],
-  "595.2": [
-   {
-    "pa": "ਪਰੰਪਰਾ ਅਨੁਸਾਰ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਨੇ ਇਹ ਸ਼ਬਦ ਆਪਣੇ ਪਿਤਾ ਕਾਲੂ ਜੀ ਨੂੰ ਕਿਹਾ ਸੀ। ਉਹ ਚਾਹੁੰਦੇ ਸਨ ਕਿ ਪੁੱਤਰ ਖੇਤੀ ਕਰੇ, ਜਾਂ ਹੱਟੀ ਪਾਵੇ, ਜਾਂ ਘੋੜਿਆਂ ਦਾ ਵਪਾਰ ਕਰੇ, ਜਾਂ ਨੌਕਰੀ ਕਰੇ। ਚਾਰ ਬੰਦ ਇਹਨਾਂ ਚਾਰ ਕੰਮਾਂ ਦਾ ਜਵਾਬ ਹਨ।",
-    "en": "By tradition Guru Nanak Dev Ji said this shabad to his father, Kalu Ji, who wanted him to farm, or keep a shop, or trade in horses, or take a job. The four stanzas answer these four kinds of work in turn.",
-    "facts": [
-     {
-      "fact": "the shabad is told as Guru Nanak's answers to his father Kalu, who urged farming, then a shop, then horse trading",
-      "type": "tradition",
-      "source": "Faridkot Teeka, Ang 595 (its introductions to the stanzas of ਮਨੁ ਹਾਲੀ ਕਿਰਸਾਣੀ)",
-      "check": null
-     },
-     {
-      "fact": "the Puratan Janamsakhi (story 6) tells it with the four: farming, a shop, horses, government service, a stanza in answer to each",
-      "type": "tradition",
-      "source": "https://srec.gurmat.info/srecpublications/aboutcompilationofsrigurugranthsahib/chapter3 ; https://www.hinduwebsite.com/sacredscripts/sikhscripts/sikhrel/lifeofnanak.asp (Macauliffe, the same four in the same order)",
-      "check": null
-     },
-     {
-      "fact": "the stanzas take farming, the shop, trade with horses and service in turn",
-      "type": "scripture",
-      "source": "guru-granth-sahib 595.2",
-      "check": null
-     }
-    ]
-   }
-  ],
   "596.1": [
    {
     "pa": "ਚਉਤੁਕੇ: ਉਹ ਸ਼ਬਦ ਜਿਨ੍ਹਾਂ ਦੇ ਹਰ ਬੰਦ ਵਿੱਚ ਚਾਰ ਤੁਕਾਂ (ਲਾਈਨਾਂ) ਹਨ।",
@@ -46,15 +20,15 @@
       "fact": "every stanza of a chautuka has four tuks",
       "type": "commentary",
       "source": "Darpan, Ang 596 (the note after the word meanings)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
   ],
   "596.2": [
    {
-    "pa": "ਦੁਤੁਕੇ: ਉਹ ਸ਼ਬਦ ਜਿਨ੍ਹਾਂ ਦੇ ਹਰ ਬੰਦ ਵਿੱਚ ਦੋ-ਦੋ ਤੁਕਾਂ ਹਨ (ਹਰ ਤੁਕ ਦੇ ਦੋ ਹਿੱਸੇ)।",
-    "en": "Dutuke: hymns whose every stanza has two tuks (each in two halves).",
+    "pa": "ਦੁਤੁਕੇ: ਉਹ ਸ਼ਬਦ ਜਿਨ੍ਹਾਂ ਦੇ ਹਰ ਬੰਦ ਵਿੱਚ ਦੋ ਤੁਕਾਂ (ਲਾਈਨਾਂ) ਹਨ।",
+    "en": "Dutuke: hymns whose every stanza has two tuks (lines).",
     "from": [
      0
     ],
@@ -63,55 +37,12 @@
       "fact": "dutuke: all the stanzas have two tuks each",
       "type": "commentary",
       "source": "Darpan, Ang 596, on ਦੁਤੁਕੇ",
-      "check": null
-     },
-     {
-      "fact": "each tuk is in two halves",
-      "type": "scripture",
-      "source": "guru-granth-sahib 596.2",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
    {
     "key": "four-sources"
-   }
-  ],
-  "597.2": [
-   {
-    "key": "sixty-eight-tiraths",
-    "from": [
-     0
-    ]
-   }
-  ],
-  "598.3": [
-   {
-    "pa": "ਸੋਹੰ: 'ਉਹ ਮੈਂ ਹਾਂ'। ਜੋ ਬੰਦਾ ਪ੍ਰਭੂ ਵਿੱਚ ਲੀਨ ਹੋ ਗਿਆ, ਉਸ ਨੂੰ ਸਮਝ ਆ ਜਾਂਦੀ ਹੈ ਕਿ ਮੇਰੀ ਆਤਮਾ ਪ੍ਰਭੂ ਤੋਂ ਵੱਖਰੀ ਨਹੀਂ। ਇਹ ਅਰਥ ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਦਾ ਹੈ; ਦਰਪਣ ਇੱਥੇ ਸੋਹੰ ਦਾ ਅਰਥ 'ਸੋਭ ਰਹੀ ਹੈ' ਕਰਦਾ ਹੈ।",
-    "en": "Sohang: 'he am I'. One who has merged in God comes to know that the soul is not apart from him. This is the Faridkot Teeka's reading; the Darpan takes the word here to mean 'is shining in beauty'.",
-    "from": [
-     0
-    ],
-    "facts": [
-     {
-      "fact": "soham means 'he am I'",
-      "type": "language",
-      "source": "Darpan, Ang 60, on ਸੋਹੰ",
-      "check": null
-     },
-     {
-      "fact": "here it is read as: he is I and I am he, with no difference between",
-      "type": "commentary",
-      "source": "Faridkot Teeka, Ang 599, on ਤਤੁ ਨਿਰੰਜਨੁ ਜੋਤਿ ਸਬਾਈ ਸੋਹੰ ਭੇਦੁ ਨ ਕੋਈ",
-      "check": null
-     },
-     {
-      "fact": "the Darpan reads ਸੋਹੰ here as ਸੋਹੈ, is adorning / looks beautiful",
-      "type": "commentary",
-      "source": "Darpan, Ang 599, on ਸੋਹੰ",
-      "check": null
-     }
-    ]
    }
   ],
   "601.2": [
@@ -164,19 +95,19 @@
       "fact": "sandhya is the worship of morning, noon and evening; tarpan is offering water to the forefathers and the gods",
       "type": "commentary",
       "source": "Darpan, Ang 603, on ਸੰਧਿਆ and ਤਰਪਣੁ",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "the Gayatri is the verse Rig Veda 3.62.10",
       "type": "language",
       "source": "monier-williams, gāyatrī and sāvitrī",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "every Brahmin recites the Gayatri morning and evening",
       "type": "commentary",
-      "source": "Darpan, Ang 1133, on ਗਾਇਤ੍ਰੀ (the shabad that has ਤਰਪਣੁ)",
-      "check": null
+      "source": "Darpan, Ang 1133, on ਗਾਇਤ੍ਰੀ (the shabad that has ਤਰਪਣੁ); monier-williams, gāyatrī",
+      "check": "confirmed"
      }
     ]
    }
@@ -201,8 +132,8 @@
   ],
   "605.2": [
    {
-    "pa": "ਟਾਂਕ: ਚਾਰ ਮਾਸੇ ਦਾ ਇੱਕ ਨਿੱਕਾ ਜਿਹਾ ਵੱਟਾ। ਭਾਵ ਪ੍ਰਭੂ ਲਈ ਸਾਰੀ ਧਰਤੀ ਨੂੰ ਤੋਲਣਾ ਵੀ ਬਹੁਤ ਸੌਖਾ ਹੈ।",
-    "en": "Tank: a tiny weight of four mashas. That is, for God even weighing the whole earth is an easy thing.",
+    "pa": "ਟਾਂਕ: ਚਾਰ ਮਾਸੇ ਦਾ ਨਿੱਕਾ ਜਿਹਾ ਵੱਟਾ। ਭਾਵ, ਪ੍ਰਭੂ ਦੇ ਤੋਲ ਵਿੱਚ ਸਾਰੀ ਧਰਤੀ ਵੀ ਬਹੁਤ ਨਿੱਕੀ ਹੈ।",
+    "en": "Tank: a tiny old weight of four mashas. That is, in God's scales even the whole earth is a very small thing.",
     "from": [
      0
     ],
@@ -210,32 +141,40 @@
      {
       "fact": "a tank is a weight of four mashas",
       "type": "commentary",
-      "source": "Darpan, Ang 605-606, on ਟੰਕੁ; Santhya, pothi 7, on the same stanza",
-      "check": null
+      "source": "Darpan, Ang 605-606, on ਟੰਕੁ; Santhya, pothi 7, Ang 605 (ਨਿਰੁਕਤ on ਟੰਕੁ); platts, ṭank and ṭāṅk",
+      "check": "confirmed"
      },
      {
-      "fact": "the image shows how slight and easy the work is for God",
+      "fact": "the sense of weighing the earth so is that by God's measures it is very small",
       "type": "commentary",
-      "source": "Darpan, Ang 605-606 (the meaning of the first stanza)",
-      "check": null
+      "source": "Shabdarth (SGPC 1936-41 and 2009, vol. 2), Ang 605, on ਪਿਛੈ ਟੰਕੁ ਚੜਾਇਆ",
+      "check": "corrected",
+      "was": "gave only the Darpan's sense, that the work is easy for God; the Shabdarth's fits the image of the scales, as the old footnote had it"
      }
     ]
    },
    {
-    "pa": "ਸ਼ੇਰ ਅਤੇ ਬੱਕਰੀ: ਟੀਕਿਆਂ ਅਨੁਸਾਰ ਸ਼ੇਰ ਪਾਣੀ ਹੈ ਅਤੇ ਬੱਕਰੀ ਧਰਤੀ। ਪਾਣੀ ਧਰਤੀ ਨੂੰ ਰੋੜ੍ਹ ਸਕਦਾ ਹੈ, ਪਰ ਪ੍ਰਭੂ ਦੇ ਹੁਕਮ ਵਿੱਚ ਬੱਝਾ ਹੋਇਆ ਰੋੜ੍ਹਦਾ ਨਹੀਂ।",
-    "en": "The lion and the goat: by the commentaries the lion is the water and the goat is the earth. The water could wash the earth away, but God's Hukam holds it back.",
+    "pa": "ਸ਼ੇਰ ਅਤੇ ਬੱਕਰੀ: ਇੱਕ ਦੂਜੇ ਦੇ ਵੈਰੀ, ਜਿਵੇਂ ਪਾਣੀ ਅਤੇ ਧਰਤੀ। ਪਾਣੀ ਧਰਤੀ ਨੂੰ ਰੋੜ੍ਹ ਸਕਦਾ ਹੈ, ਪਰ ਟੀਕਿਆਂ ਅਨੁਸਾਰ ਪ੍ਰਭੂ ਨੇ ਦੋਹਾਂ ਨੂੰ ਇਕੱਠੇ ਰੱਖਿਆ ਹੋਇਆ ਹੈ ਅਤੇ ਪਾਣੀ ਉਸ ਦੇ ਡਰ ਵਿੱਚ ਰਹਿੰਦਾ ਹੈ।",
+    "en": "The lion and the goat: natural foes, like the water and the earth. The water could wash the earth away, but by the commentaries God keeps the two together, and the water stays in fear of him.",
     "facts": [
      {
-      "fact": "the goat is the earth and the lion the water",
+      "fact": "the goat is the earth and the lion the water, foes whom God keeps bound together",
       "type": "commentary",
-      "source": "Faridkot Teeka, Ang 605, on ਬੰਨਿ ਬਕਰੀ ਸੀਹੁ ਹਢਾਇਆ",
-      "check": null
+      "source": "Faridkot Teeka, Ang 605, on ਜਲੁ ਮਾਟੀ ਬੰਧਿ ਰਖਾਇਆ and ਬੰਨਿ ਬਕਰੀ ਸੀਹੁ ਹਢਾਇਆ",
+      "check": "confirmed"
      },
      {
-      "fact": "water cannot wash the earth away, for God has put his fear in it, as if a goat led a lion about",
+      "fact": "things opposed to each other, such as water and earth, are kept together so that neither harms the other, like a lion and a goat tied together",
+      "type": "commentary",
+      "source": "Santhya, pothi 7, Ang 605 (second stanza); Shabdarth, Ang 606, on ਬੰਨਿ ਬਕਰੀ",
+      "check": "corrected",
+      "was": "the footnote said that all the commentaries make the lion the water and the goat the earth; only the Faridkot Teeka says it in so many words"
+     },
+     {
+      "fact": "the water cannot wash the earth away, for God has put his fear in it",
       "type": "commentary",
       "source": "Darpan, Ang 605-606 (the meaning of the second stanza)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -249,16 +188,22 @@
     ],
     "facts": [
      {
+      "fact": "as a child he was taken to the cowherds' settlement (Vraja) and lived there",
+      "type": "scripture",
+      "source": "bhagavata-purana 10.1.9-10.1.10, 10.11.37",
+      "check": "confirmed"
+     },
+     {
       "fact": "Krishna grazed cows in the forest with the cowherds and played the flute",
       "type": "scripture",
-      "source": "bhagavata-purana 10.15.1-10.15.2, 10.21.2",
-      "check": null
+      "source": "bhagavata-purana 10.15.1-10.15.2, 10.21.1-10.21.2",
+      "check": "confirmed"
      },
      {
       "fact": "the gopis are the cowherds' women, Kanh is Krishna",
       "type": "commentary",
       "source": "Darpan, Ang 606, on ਗੋਪੀ and ਕਾਨੁ",
-      "check": null
+      "check": "confirmed"
      }
     ]
    },
@@ -270,34 +215,34 @@
     ],
     "facts": [
      {
-      "fact": "the elephant Kuvalayapida stood at the entrance of the arena and was driven at Krishna, who killed it",
+      "fact": "Kans had the elephant Kuvalayapida posted at the entrance of the arena to kill Krishna; Krishna killed it",
       "type": "scripture",
-      "source": "bhagavata-purana 10.43.2-10.43.14",
-      "check": null
+      "source": "bhagavata-purana 10.36.25, 10.43.2-10.43.14",
+      "check": "confirmed"
      },
      {
       "fact": "it was sent by Kans to kill Krishna",
       "type": "commentary",
       "source": "Darpan, Ang 606, on ਕੁਵਲੀਆਪੀੜੁ",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Krishna killed Chandur, the wrestler",
       "type": "scripture",
       "source": "bhagavata-purana 10.44.23; Darpan, Ang 606, on ਚੰਡੂਰੁ",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Kans sent Keshi to kill Krishna, and Krishna killed him",
       "type": "scripture",
       "source": "bhagavata-purana 10.36.20, 10.37.7-10.37.8",
-      "check": null
+      "check": "confirmed"
      },
      {
       "fact": "Krishna killed Kans, his mother's brother",
       "type": "scripture",
       "source": "bhagavata-purana 10.1.10, 10.44.37",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -324,7 +269,7 @@
       "fact": "tituke: stanzas of three tuks each",
       "type": "commentary",
       "source": "Darpan, Ang 608 (the note on ਤਿਤੁਕੇ)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -341,7 +286,7 @@
       "fact": "the body has three ends: it is floated away in water, or eaten by dogs and the like, or burnt to ash",
       "type": "commentary",
       "source": "Faridkot Teeka, Ang 609, on ਤੀਨਿ ਸੰਙਿਆ ਕਰਿ ਦੇਹੀ ਕੀਨੀ (its first reading)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -358,7 +303,7 @@
       "fact": "a seeker asks and a Gurmukh answers, from the third stanza on",
       "type": "commentary",
       "source": "Darpan, Ang 611-612 (the note ਜ਼ਰੂਰੀ ਨੋਟ, and the note before the third stanza)",
-      "check": null
+      "check": "confirmed"
      }
     ]
    }
@@ -414,9 +359,21 @@
     "from": 1,
     "why": "a point of reading and grammar; the meaning already says 'your gifts that satisfy me'"
    }
+  ],
+  "597.2": [
+   {
+    "from": 0,
+    "why": "the meaning says it: 'the sixty-eight places of pilgrimage'; a term whose tapped word meaning is enough (PLAYBOOK §4), as at 8.1 and 347.1"
+   }
+  ],
+  "598.3": [
+   {
+    "from": 0,
+    "why": "the meaning says it in both languages: 'Sohang (he am I); there is no division (between him and the soul)'. The Faridkot Teeka and the Santhya read the word so; the Darpan alone reads it as ਸੋਹੈ, 'is shining'"
+   }
   ]
  },
  "meaning_fixes": [],
  "new_shared": {},
- "checked": false
+ "checked": true
 }
