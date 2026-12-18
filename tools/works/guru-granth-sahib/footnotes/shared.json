@@ -1133,8 +1133,8 @@
   ]
  },
  "robe-of-honour": {
-  "pa": "ਪੈਧਾ: ਸਿਰੋਪਾ ਪਹਿਨ ਕੇ, ਇੱਜ਼ਤ ਨਾਲ। ਉਸ ਸਮੇਂ ਬਾਦਸ਼ਾਹ ਭਰੇ ਦਰਬਾਰ ਵਿੱਚ ਕਿਸੇ ਦਾ ਮਾਣ ਕਰਨ ਲਈ ਉਸ ਨੂੰ ਕੀਮਤੀ ਪੁਸ਼ਾਕ (ਸਿਰੋਪਾ) ਦਿੰਦੇ ਸਨ।",
-  "en": "Robed in honour (paidha): wearing a siropa, with honour. Kings of that time gave a costly robe (siropa) in open court to a person they wished to honour.",
+  "pa": "ਸਿਰੋਪਾ (ਸਿਰਪਾਉ): ਉਹ ਕੀਮਤੀ ਪੁਸ਼ਾਕ ਜੋ ਉਸ ਸਮੇਂ ਬਾਦਸ਼ਾਹ ਭਰੇ ਦਰਬਾਰ ਵਿੱਚ ਕਿਸੇ ਦਾ ਮਾਣ ਕਰਨ ਲਈ ਉਸ ਨੂੰ ਦਿੰਦੇ ਸਨ। ਪੈਧਾ: ਜਿਸ ਨੂੰ ਸਿਰੋਪਾ ਮਿਲਿਆ ਹੋਵੇ, ਭਾਵ ਇੱਜ਼ਤ ਨਾਲ।",
+  "en": "The robe of honour (siropa, sirpau): a costly robe that kings of that time gave in open court to a person they wished to honour. One who is paidha wears it: he is received with honour.",
   "facts": [
    {
     "fact": "paidha means having received a siropa, with honour",
@@ -1153,6 +1153,12 @@
     "type": "history",
     "source": "https://www.thesikhencyclopedia.com/siropa ; https://eos.learnpunjabi.org/SIROPA.html",
     "check": "confirmed"
+   },
+   {
+    "fact": "the Guru or God clothes the servant in a sirpau, that is, gives him honour",
+    "type": "commentary",
+    "source": "Darpan, Ang 629 (ਪਹਿਰਾਇਆ—ਸਰੋਪਾ ਦਿੱਤਾ) and 631",
+    "check": null
    }
   ]
  },
@@ -3197,6 +3203,84 @@
     "fact": "laahan is molasses, kikar bark and water put in a pot to ferment, from which liquor is then distilled",
     "type": "commentary",
     "source": "Santhya, pothi 7, Ang 553 (ਨਿਰੁਕਤ on ਲਾਹਣਿ); Darpan, Ang 553 (ਲਾਹਣਿ)",
+    "check": null
+   }
+  ]
+ },
+ "hargobind-recovery": {
+  "pa": "ਪਰੰਪਰਾ ਅਨੁਸਾਰ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੇ ਇਹ ਸ਼ਬਦ ਸ਼ੁਕਰਾਨੇ ਵਿੱਚ ਉਚਾਰਿਆ, ਜਦੋਂ ਉਹਨਾਂ ਦੇ ਪੁੱਤਰ, ਬਾਲਕ ਹਰਿਗੋਬਿੰਦ ਜੀ (ਬਾਅਦ ਵਿੱਚ ਛੇਵੇਂ ਗੁਰੂ), ਬੀਮਾਰੀ ਤੋਂ ਠੀਕ ਹੋਏ।",
+  "en": "By tradition Guru Arjan Dev Ji spoke this shabad in thanks when his son, the child Hargobind (later the Sixth Guru), got well after an illness.",
+  "facts": [
+   {
+    "fact": "the Guru spoke several shabads in Raag Sorath when the fever of the child Hargobind went down (619.1, 620.2-620.5, 622.3, 626.4) and when his troubles passed (627.3)",
+    "type": "tradition",
+    "source": "Faridkot Teeka, Ang 619 (before ਸੂਖ ਮੰਗਲ ਕਲਿਆਣ), 620 (ਤਾਪੁ ਗਵਾਇਆ), 622 (before ਠਾਢਿ ਪਾਈ ਕਰਤਾਰੇ), 626 (two shabads, before ਗੁਰ ਅਪੁਨੇ ਬਲਿਹਾਰੀ), 627 (before ਪਾਰਬ੍ਰਹਮਿ ਸਾਜਿ ਸਵਾਰਿਆ)",
+    "check": null
+   },
+   {
+    "fact": "from Ang 619 eleven shabads were spoken in thanks for his recovery, and others after them",
+    "type": "tradition",
+    "source": "Shabdarth (SGPC 2009), vol. 2, Ang 619 (note) and Ang 625 (note on the thirty shabads)",
+    "check": null
+   },
+   {
+    "fact": "Hargobind, the son of Guru Arjan Dev Ji, became the Sixth Guru",
+    "type": "history",
+    "source": "https://eos.learnpunjabi.org/HARGOBIND%20GURU%20(1595-1644).html ; https://sgpc.net/?p=310",
+    "check": null
+   }
+  ]
+ },
+ "ramdas-sarovar": {
+  "pa": "ਰਾਮਦਾਸ ਸਰੋਵਰ: ਅੰਮ੍ਰਿਤਸਰ ਦਾ ਪਵਿੱਤਰ ਸਰੋਵਰ। ਇਸ ਦੀ ਖੁਦਾਈ ਗੁਰੂ ਰਾਮਦਾਸ ਜੀ ਨੇ ਸ਼ੁਰੂ ਕਰਾਈ ਅਤੇ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੇ ਇਸ ਨੂੰ ਪੂਰਾ ਕੀਤਾ। ਦਰਪਣ ਇਸ ਦਾ ਅਰਥ ਕਰਦਾ ਹੈ ਰਾਮ ਦੇ ਦਾਸਾਂ ਦਾ ਸਰੋਵਰ, ਯਾਨੀ ਸਾਧ ਸੰਗਤ।",
+  "en": "The pool of Ramdas (Ramdas Sarovar): the sacred pool at Amritsar. Guru Ram Das Ji began digging it and Guru Arjan Dev Ji completed it. The Darpan takes the words to mean the pool of Ram's servants, that is, the Saadh Sangat.",
+  "facts": [
+   {
+    "fact": "the shabad praises the pool of Guru Ram Das Ji at Amritsar",
+    "type": "commentary",
+    "source": "Faridkot Teeka, Ang 623 (ਸੰਤਹੁ ਰਾਮਦਾਸ ਸਰੋਵਰੁ ਨੀਕਾ)",
+    "check": null
+   },
+   {
+    "fact": "Guru Ram Das Ji began the digging in 1577 and Guru Arjan Dev Ji completed the pool",
+    "type": "history",
+    "source": "https://www.allaboutsikhs.com/amp/tag/amritsar/ ; https://www.indiawaterportal.org/agriculture/farm/amritsar-pond-nectar ; https://sgpc.net/?p=599 (begun in 1577; ready by 1581, renovated by Guru Arjan Dev Ji)",
+    "check": null
+   },
+   {
+    "fact": "it is read as the pool of Ram's servants, the Saadh Sangat",
+    "type": "commentary",
+    "source": "Darpan, Ang 623, 624 and 625 (ਰਾਮਦਾਸ ਸਰੋਵਰ)",
+    "check": null
+   }
+  ]
+ },
+ "bithal": {
+  "pa": "ਬੀਠਲ (ਵਿੱਠਲ): ਮਹਾਰਾਸ਼ਟਰ ਦੇ ਪੰਢਰਪੁਰ ਵਿੱਚ ਵਿਸ਼ਨੂੰ ਨੂੰ ਇਸ ਨਾਂ ਨਾਲ ਪੂਜਿਆ ਜਾਂਦਾ ਹੈ; ਗੁਰਬਾਣੀ ਵਿੱਚ ਇਹ ਪ੍ਰਭੂ ਦਾ ਨਾਂ ਹੈ।",
+  "en": "Bithal (Vitthal): the name by which Vishnu is worshipped at Pandharpur in Maharashtra; in Gurbani a name of God.",
+  "facts": [
+   {
+    "fact": "Vitthal is a form of Vishnu worshipped at Pandharpur",
+    "type": "history",
+    "source": "https://en.wikipedia.org/wiki/Vithoba ; https://vitthalrukminimandir.org/shrivitthal.php (as in batches 05 and 10, 92.1 and 205.1)",
+    "check": null
+   },
+   {
+    "fact": "in Gurbani Bithal is God",
+    "type": "commentary",
+    "source": "Darpan, Ang 205 and 624",
+    "check": null
+   }
+  ]
+ },
+ "pret": {
+  "pa": "ਪ੍ਰੇਤ: ਮਰਿਆ ਹੋਇਆ ਬੰਦਾ। ਜਾਨ ਨਿਕਲਦਿਆਂ ਹੀ ਲੋਕ ਸਰੀਰ ਨੂੰ ਪ੍ਰੇਤ ਆਖਦੇ ਹਨ, ਉਸ ਨੂੰ ਅਸ਼ੁੱਧ ਮੰਨਦੇ ਹਨ ਅਤੇ ਛੇਤੀ ਘਰੋਂ ਬਾਹਰ ਲੈ ਜਾਂਦੇ ਹਨ।",
+  "en": "Pret: one who has died. As soon as life leaves it, people call the body a pret, hold it unclean and carry it out of the house quickly.",
+  "facts": [
+   {
+    "fact": "the dead body is called pret, held unclean and taken out quickly",
+    "type": "commentary",
+    "source": "Darpan, Ang 134 (ਪ੍ਰੇਤ—ਗੁਜ਼ਰ ਚੁਕਿਆ, ਅਪਵਿਤ੍ਰ) and Ang 634 (ਪ੍ਰੇਤ—ਗੁਜ਼ਰ ਚੁਕਾ, ਮਰ ਚੁਕਾ); the note of 134.4",
     "check": null
    }
   ]

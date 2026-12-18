@@ -1,0 +1,336 @@
+{
+ "notes": {
+  "614.4": [
+   {
+    "key": "cowrie"
+   }
+  ],
+  "616.1": [
+   {
+    "key": "chitr-gupt"
+   }
+  ],
+  "617.2": [
+   {
+    "key": "four-padarath",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "nine-treasures",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "618.3": [
+   {
+    "key": "unstruck-sound"
+   }
+  ],
+  "619.1": [
+   {
+    "key": "hargobind-recovery",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "620.2": [
+   {
+    "key": "hargobind-recovery"
+   }
+  ],
+  "620.3": [
+   {
+    "key": "hargobind-recovery"
+   }
+  ],
+  "620.4": [
+   {
+    "key": "hargobind-recovery"
+   }
+  ],
+  "620.5": [
+   {
+    "key": "hargobind-recovery"
+   }
+  ],
+  "621.2": [
+   {
+    "pa": "ਦਰਪਣ ਅਨੁਸਾਰ ਇਹ ਝਗੜਾ ਕਾਮ, ਕ੍ਰੋਧ ਵਰਗੇ ਵਿਕਾਰਾਂ ਨਾਲ ਹੈ, ਜੋ ਬੰਦੇ ਨੂੰ ਡਰਾਉਂਦੇ ਹਨ। ਮਿਸਾਲ ਇਹ ਹੈ ਕਿ ਕੋਈ ਆਪਣੀ ਸ਼ਿਕਾਇਤ ਲੈ ਕੇ ਪਹਿਲਾਂ ਪਿੰਡ ਦੇ ਪੈਂਚਾਂ ਕੋਲ ਜਾਂਦਾ ਹੈ, ਫਿਰ ਸਰਦਾਰਾਂ ਕੋਲ, ਫਿਰ ਸਰਕਾਰੀ ਹਾਕਮਾਂ ਕੋਲ; ਫ਼ੈਸਲਾ ਰਾਜਾ ਹੀ ਕਰਦਾ ਹੈ।",
+    "en": "By the Darpan, the dispute is with lust, anger and the other vices, which keep a person in fear. The picture is of someone who takes his complaint to the village headmen, then to the chiefs, then to the government officers, and only the king settles it.",
+    "facts": [
+     {
+      "fact": "the dispute and the fear come from the enemies lust and the rest",
+      "type": "commentary",
+      "source": "Darpan, Ang 621 (ਮਿਲਿ ਪੰਚਹੁ; ਸਹਸਾ, ਪੂਕਾਰਾ and the meaning of stanza 1)",
+      "check": null
+     },
+     {
+      "fact": "panch are the headmen of the town, sikdar the chiefs, umrao the government officers, and the King is God",
+      "type": "commentary",
+      "source": "Darpan, Ang 621 (the word meanings of stanza 1)",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "unstruck-sound"
+   }
+  ],
+  "622.1": [
+   {
+    "key": "murari"
+   }
+  ],
+  "622.2": [
+   {
+    "key": "unstruck-sound"
+   }
+  ],
+  "622.3": [
+   {
+    "key": "hargobind-recovery"
+   }
+  ],
+  "623.1": [
+   {
+    "key": "ramdas-sarovar",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "624.1": [
+   {
+    "key": "ramdas-sarovar"
+   }
+  ],
+  "624.2": [
+   {
+    "key": "bithal",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "rahao-dooja",
+    "from": [
+     1
+    ]
+   }
+  ],
+  "625.2": [
+   {
+    "pa": "ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ ਇਹ ਅੰਮ੍ਰਿਤਸਰ ਦਾ ਸਰੋਵਰ ਹੈ, ਅਤੇ ਮਾਇਆ ਉਹ ਧਨ ਹੈ ਜੋ ਬਿਨਾਂ ਮੁੱਕਿਆਂ ਆਉਂਦਾ ਰਿਹਾ। ਦਰਪਣ ਵਿੱਚ ਤਾਲੁ ਦਾ ਅਰਥ ਤਾਲਾ ਹੈ: ਤਾਲੇ ਅੰਦਰ ਲੁਕਿਆ ਨਾਮ ਦਾ ਖ਼ਜ਼ਾਨਾ, ਜੋ ਗੁਰੂ ਤੋਂ ਮਿਲਦਾ ਹੈ।",
+    "en": "By the Faridkot Teeka this is the pool at Amritsar, and Maya is the wealth that kept coming in and did not run short. The Darpan reads the word taal as a lock: the hidden treasure of the Name, which the Guru gives.",
+    "facts": [
+     {
+      "fact": "taal is the pool of Amritsar, and wealth came from all sides without running out",
+      "type": "commentary",
+      "source": "Faridkot Teeka, Ang 625 (ਕਰਤੈ ਪੁਰਖਿ ਤਾਲੁ ਦਿਵਾਇਆ … ਤੋਟਿ ਨ ਕਤਹੂ ਆਵੈ)",
+      "check": null
+     },
+     {
+      "fact": "taal is a lock, the hidden treasure of the Name, given through the Guru",
+      "type": "commentary",
+      "source": "Darpan, Ang 625 (ਤਾਲੁ—ਤਾਲਾ, ਜੰਦ੍ਰਾ)",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "625.3": [
+   {
+    "key": "ramdas-sarovar"
+   }
+  ],
+  "626.4": [
+   {
+    "key": "hargobind-recovery"
+   },
+   {
+    "key": "unstruck-sound"
+   }
+  ],
+  "627.3": [
+   {
+    "key": "hargobind-recovery"
+   }
+  ],
+  "627.4": [
+   {
+    "pa": "ਸੀਤਲਾ ਚੇਚਕ (ਮਾਤਾ) ਦੀ ਬੀਮਾਰੀ ਹੈ, ਜਿਸ ਨੂੰ ਲੋਕ ਸੀਤਲਾ ਦੇਵੀ ਦਾ ਗੁੱਸਾ ਸਮਝਦੇ ਸਨ। ਟੀਕਿਆਂ ਅਨੁਸਾਰ ਇਹ ਸ਼ਬਦ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੇ ਸ਼ੁਕਰਾਨੇ ਵਿੱਚ ਉਚਾਰਿਆ, ਜਦੋਂ ਉਹਨਾਂ ਦੇ ਪੁੱਤਰ, ਬਾਲਕ ਹਰਿਗੋਬਿੰਦ ਜੀ (ਬਾਅਦ ਵਿੱਚ ਛੇਵੇਂ ਗੁਰੂ), ਚੇਚਕ ਤੋਂ ਠੀਕ ਹੋਏ।",
+    "en": "Sitala is smallpox, which people took to be the anger of the goddess Sitala. By the commentaries Guru Arjan Dev Ji spoke this shabad in thanks when his son, the child Hargobind (later the Sixth Guru), recovered from smallpox.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Sitala is smallpox, and the goddess held to send it",
+      "type": "language",
+      "source": "Platts, सीतला",
+      "check": null
+     },
+     {
+      "fact": "the shabad was spoken when Hargobind recovered from smallpox",
+      "type": "tradition",
+      "source": "Faridkot Teeka, Ang 627 (before ਸਦਾ ਸਦਾ ਹਰਿ ਜਾਪੇ); Shabdarth (SGPC 2009), vol. 2, Ang 627 (note); Darpan, Ang 627 names the child Hargobind",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "628.2": [
+   {
+    "key": "thagauri"
+   }
+  ],
+  "628.3": [
+   {
+    "pa": "ਫ਼ਰੀਦਕੋਟ ਵਾਲੇ ਟੀਕੇ ਅਨੁਸਾਰ, ਜਦੋਂ ਸੁਲਹੀ ਖ਼ਾਨ ਚੜ੍ਹਾਈ ਕਰ ਕੇ ਆ ਰਿਹਾ ਸੀ, ਸਿੱਖਾਂ ਨੇ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੂੰ ਕਿਹਾ ਕਿ ਤੁਸੀਂ ਵੀ ਹਥਿਆਰ ਅਤੇ ਧਨ ਕੋਲ ਰੱਖੋ। ਗੁਰੂ ਜੀ ਨੇ ਇਸ ਸ਼ਬਦ ਨਾਲ ਜਵਾਬ ਦਿੱਤਾ।",
+    "en": "By the Faridkot Teeka, when Sulhi Khan was coming to attack, the Sikhs asked Guru Arjan Dev Ji to keep weapons and money by him too. This shabad was his answer.",
+    "facts": [
+     {
+      "fact": "the Sikhs asked the Guru to keep weapons and wealth when Sulhi was coming, and he answered with this shabad",
+      "type": "tradition",
+      "source": "Faridkot Teeka, Ang 628 (the introduction before ਗਰੀਬੀ ਗਦਾ ਹਮਾਰੀ)",
+      "check": null
+     }
+    ]
+   },
+   {
+    "key": "sulhi-khan"
+   }
+  ],
+  "628.5": [
+   {
+    "key": "unstruck-sound"
+   }
+  ],
+  "629.2": [
+   {
+    "key": "robe-of-honour"
+   }
+  ],
+  "631.1": [
+   {
+    "key": "robe-of-honour"
+   }
+  ],
+  "631.2": [
+   {
+    "key": "robe-of-honour"
+   }
+  ],
+  "632.1": [
+   {
+    "key": "ganika",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "dhru",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "gaj",
+    "from": [
+     0
+    ]
+   },
+   {
+    "key": "ajamal",
+    "from": [
+     0
+    ]
+   }
+  ],
+  "632.2": [
+   {
+    "key": "kalyug"
+   }
+  ],
+  "633.1": [
+   {
+    "key": "murari"
+   }
+  ],
+  "634.1": [
+   {
+    "key": "pret"
+   }
+  ],
+  "634.2": [
+   {
+    "pa": "ਕਈ ਜੋਗੀ ਅਤੇ ਤਿਆਗੀ ਸਾਧੂ ਮੜ੍ਹੀਆਂ ਅਤੇ ਮਸਾਣਾਂ (ਸ਼ਮਸ਼ਾਨ) ਵਿੱਚ ਜਾ ਕੇ ਰਹਿੰਦੇ ਸਨ। ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਅੰਗ ੭੩੦ ਤੇ ਵੀ ਕਹਿੰਦੇ ਹਨ ਕਿ ਜੋਗ ਮੜ੍ਹੀਆਂ-ਮਸਾਣਾਂ ਵਿੱਚ ਨਹੀਂ ਮਿਲਦਾ।",
+    "en": "Some yogis and ascetics went to live among tombs and on cremation grounds. Guru Nanak Dev Ji says on Ang 730 too that yoga is not found there.",
+    "facts": [
+     {
+      "fact": "ascetics lived among tombs and on cremation grounds",
+      "type": "commentary",
+      "source": "Darpan, Ang 467 (ਰਹੈ ਬੇਬਾਣੀ ਮੜੀ ਮਸਾਣੀ)",
+      "check": null
+     },
+     {
+      "fact": "Guru Nanak Dev Ji says yoga is not outside at tombs and cremation grounds",
+      "type": "scripture",
+      "source": "guru-granth-sahib, Ang 730 (ਜੋਗੁ ਨ ਬਾਹਰਿ ਮੜੀ ਮਸਾਣੀ); Darpan, Ang 730",
+      "check": null
+     }
+    ]
+   },
+   {
+    "pa": "ਸੁੰਨ ਸਮਾਧਿ: ਉਹ ਸਮਾਧੀ ਜਿਸ ਵਿੱਚ ਸਭ ਕੁਝ ਸ਼ਾਂਤ ਹੈ ਅਤੇ ਦੁਨੀਆ ਦਾ ਕੋਈ ਖ਼ਿਆਲ ਨਹੀਂ ਉੱਠਦਾ।",
+    "en": "Sunn Samadhi: absorption in Sunn, the stillness where no worldly thought stirs.",
+    "from": [
+     0
+    ],
+    "facts": [
+     {
+      "fact": "Sunn Samadhi is the state where no worldly thought stirs",
+      "type": "commentary",
+      "source": "Darpan, Ang 634 (ਸੁੰਨ—ਜਿਥੇ ਫੁਰਨਿਆਂ ਵਲੋਂ ਸੁੰਝ ਹੈ, ਅਫੁਰ ਅਵਸਥਾ); Faridkot Teeka, Ang 634",
+      "check": null
+     }
+    ]
+   }
+  ],
+  "636.1": [
+   {
+    "key": "neesan"
+   },
+   {
+    "key": "robe-of-honour"
+   }
+  ]
+ },
+ "dropped": {
+  "617.1": [
+   {
+    "from": 0,
+    "why": "a term of form whose word meaning, tapped, is enough; nothing in the sense hangs on it (as with Ashtapadi, 53.1)"
+   }
+  ],
+  "631.4": [
+   {
+    "from": 0,
+    "why": "the meaning itself now says it: the holy, who are the true tiraths"
+   }
+  ],
+  "634.2": [
+   {
+    "from": 1,
+    "why": "the meaning already gives each ਭਾਈ as O dear one (to God) or O brother, so the reader sees it"
+   }
+  ]
+ },
+ "meaning_fixes": [],
+ "new_shared": {},
+ "checked": false
+}
