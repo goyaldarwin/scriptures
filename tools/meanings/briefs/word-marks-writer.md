@@ -16,4 +16,8 @@ You get a batch from `tools/meanings/word_marks.py prepare`: each verse, our che
 - **The root shown is that meaning's own.** Where the batch gives a root that belongs to another meaning of the word (बंदि "captivity" with the root वंदना करना), say it in your report.
 - If our meaning of the line itself looks wrong to you, mark what our meaning says and tell the session; do not settle it in the marks.
 
-Report: the places you were unsure of, each with your reason in one line.
+Beside the marks write two more files:
+- `batch-NN.unsure.json`: `["<work>/<verse> <word>", …]`, every place a careful second reader should look at: where two meanings were close, where you gave two numbers, where our meaning leaves the word out. The second reader reads these in every batch, and every place in one batch of four; so be honest rather than brief.
+- `batch-NN.report.md`: for the dictionary reader, only what you met in this batch: the same meaning under two numbers; two meanings under one number; wordings whose languages disagree or that are too narrow; roots shown with a meaning they do not belong to; lines whose meaning looks wrong. One line each, with the word, its language and number.
+
+Final message: one line, with how many places are marked, written out and unsure.
