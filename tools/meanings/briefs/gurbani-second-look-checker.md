@@ -14,6 +14,8 @@ Read first: `docs/MEANINGS.md` whole; `tools/meanings/briefs/gurbani-second-look
 
 Write `batch-NN.review.jsonl` in the batch folder (nothing else; no git), one object per real problem: `{"id", "lang": "pa"|"en", "line": <0-based line of the verse>, "kind": "error"|"omission"|"addition"|"unclear"|"language"|"copy", "problem": "<briefly>", "fix": "<the whole corrected piece>"}`; for a summary `{"id", "lang": "summary", "problem", "fix": {"pa": "…", "en": "…"}}` (both empty removes it). An empty file if nothing. A right line is not changed for taste.
 
+A reading of ours that goes against every commentator is put back to theirs, however good its grammar, and noted for the owner to choose: a new reading of Gurbani is his to take, not ours.
+
 Where the commentaries differ in a way the owner should know, a line in `batch-NN.owner.txt`: id, line, our reading, the other and whose it is. With your fixes on a scratch copy, the check must give 0 failures.
 
 Reply in under 30 words: verses checked, fixes written.

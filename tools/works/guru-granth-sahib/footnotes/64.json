@@ -384,23 +384,6 @@
     ]
    }
   ],
-  "1406.5": [
-   {
-    "pa": "ਅਗਮ ਅਤੇ ਨਿਗਮ: ਹਿੰਦੂ ਧਰਮ ਦੇ ਗ੍ਰੰਥ, ਸ਼ਾਸਤਰ ਅਤੇ ਵੇਦ।",
-    "en": "Agam and Nigam: the Hindu scriptures, the Shastras and the Vedas.",
-    "from": [
-     0
-    ],
-    "facts": [
-     {
-      "fact": "Agam and Nigam are the Shastras and the Vedas",
-      "type": "commentary",
-      "source": "Darpan, Ang 1406",
-      "check": "confirmed"
-     }
-    ]
-   }
-  ],
   "1406.6": [
    {
     "key": "janak"
@@ -800,6 +783,14 @@
     "why": "the meaning says it: Waheguru, wondrous are you; the tapped word explains the rest",
     "en": "Vahi, vah: wondrous (a cry of awe and praise); Waheguru is the Wondrous Guru, the Name by which Sikhs remember God.",
     "pa": "ਵਾਹਿ, ਵਾਹ: ਅਚਰਜ (ਅਸਚਰਜ ਅਤੇ ਉਸਤਤ ਦਾ ਬੋਲ); ਵਾਹਿਗੁਰੂ ਅਚਰਜ ਗੁਰੂ ਹੈ, ਉਹ ਨਾਮ ਜਿਸ ਨਾਲ ਸਿੱਖ ਪਰਮਾਤਮਾ ਨੂੰ ਯਾਦ ਕਰਦੇ ਹਨ।"
+   }
+  ],
+  "1406.5": [
+   {
+    "from": 0,
+    "why": "Agam and Nigam are no longer in our line, which now says 'the Shastras and the Vedas' itself",
+    "en": "Agam and Nigam: the Hindu scriptures, the Shastras and the Vedas.",
+    "pa": "ਅਗਮ ਅਤੇ ਨਿਗਮ: ਹਿੰਦੂ ਧਰਮ ਦੇ ਗ੍ਰੰਥ, ਸ਼ਾਸਤਰ ਅਤੇ ਵੇਦ।"
    }
   ]
  },
