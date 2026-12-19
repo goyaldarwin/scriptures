@@ -105,8 +105,9 @@ def unsure(a):
         if v in data and k in data[v][3]: rows.setdefault(v, []).append((k, data[v][3][k])); marks.setdefault(v, {})[k] = J(b + '.marks.json')[v][k]
     batches = [[]]; n = 0
     for v, P in rows.items():
-        if n + len(P) > 350: batches.append([]); n = 0
-        batches[-1].append((*data[v][:3], P, data[v][4])); n += len(P)
+        z = len(''.join(data[v][2]['v']) + ''.join(data[v][4].values())) + 150 * len(P)   # by length: one place can carry a long verse
+        if n + z > 60000: batches.append([]); n = 0
+        batches[-1].append((*data[v][:3], P, data[v][4])); n += z
     write(a.udir, batches)
     for n, B in enumerate(batches, 1): put(f'{a.udir}/batch-{n:02d}.marks.json', {f"{wid}/{x['id']}": marks[f"{wid}/{x['id']}"] for wid, _, x, P, _ in B})
     print(len(batches), 'batches,', sum(len(m) for m in marks.values()), 'places')
