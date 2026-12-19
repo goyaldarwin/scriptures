@@ -2,7 +2,7 @@
 every shabad read again for hard words, lines whose link is not plain and images not seen; only the weak ones rewritten; each
 shabad's summary written. The batches live in a folder outside the repository (the published translations in them are copyright).
 
-  prepare DIR FIRST LAST --db DATABASE [--lines 400] [--from NN]   batches NN… of the verses FIRST..LAST: batch-NN.ids, batch-NN.md (each
+  prepare DIR FIRST LAST --db DATABASE [--lines 400] [--from NN] [--done FILE …]   batches NN… of the verses FIRST..LAST: batch-NN.ids, batch-NN.md (each
                         verse with our present meaning, line by line, its footnotes, and where the same shabad stands again), and
                         refs.json (the published translations by verse)
   refs DIR ID           the published translations of a verse, line by line: to check a reading, never to copy
@@ -51,9 +51,10 @@ def prepare(a):
         m = re.match(r'copied-(pa|en)-(.+)\.json', os.path.basename(f))
         for k, t in load(f)['m'].items(): refs.setdefault(k, {})[f'{m[2]}.{m[1]}'] = t
     rp = a.dir + '/refs.json'; old = load(rp) if os.path.exists(rp) else {}; old.update(refs); json.dump(old, open(rp, 'w'), ensure_ascii=False)
+    done = {k for f in a.done or [] for k in load(f)}
     O = ours(); IT = [x for x in items()]; ids = [x['id'] for x in IT]; later = {b: a1 for a1, b, _ in twins()}; tw = {}
     for b, a1 in later.items(): tw.setdefault(a1, []).append(b)
-    take = [x for x in IT[ids.index(a.first):ids.index(a.last) + 1] if x['id'] in O['pa']['m'] and x['id'] not in later]   # a shabad that stood before takes its lines from there (twins)
+    take = [x for x in IT[ids.index(a.first):ids.index(a.last) + 1] if x['id'] in O['pa']['m'] and x['id'] not in later and x['id'] not in done]   # a shabad that stood before takes its lines from there (twins)
     total = sum(len(x['v']) for x in take); n = max(1, round(total / a.lines)); size = total / n; cur, acc, out = [], 0, []
     for x in take:
         cur.append(x); acc += len(x['v'])
@@ -132,7 +133,7 @@ def same(a):
 
 if __name__ == '__main__':
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); sub = ap.add_subparsers(dest='do', required=True)
-    p = sub.add_parser('prepare'); p.add_argument('dir'); p.add_argument('first'); p.add_argument('last'); p.add_argument('--db', required=True); p.add_argument('--lines', type=int, default=400); p.add_argument('--from', dest='start', type=int, default=1)
+    p = sub.add_parser('prepare'); p.add_argument('dir'); p.add_argument('first'); p.add_argument('last'); p.add_argument('--db', required=True); p.add_argument('--lines', type=int, default=400); p.add_argument('--from', dest='start', type=int, default=1); p.add_argument('--done', nargs='*', help='changes.json files of batches already done: their verses are left out')
     p = sub.add_parser('refs'); p.add_argument('dir'); p.add_argument('id')
     p = sub.add_parser('check'); p.add_argument('dir'); p.add_argument('nn')
     p = sub.add_parser('fill'); p.add_argument('dir'); sub.add_parser('twins')
