@@ -9,6 +9,8 @@ shabad's summary written. The batches live in a folder outside the repository (t
   check DIR NN          the writer's batch-NN.changes.json and batch-NN.summary.json: form, hard words left, runs shared with a translation
   fill DIR              writes batch-NN.pa.json / .en.json for apply_batches.py: the changed verses new, the others as they are
   twins                 a shabad that stands twice takes, at its later places, the lines and the summary of its first (titles their own)
+
+Each but twins takes --work japji-sahib or --work sukhmani-sahib for a bani that the Granth takes whole, with its meaning, from its own work.
 """
 import argparse, glob, json, os, re, subprocess, sys
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -21,6 +23,7 @@ SRC = {'sahib-singh': ('pa', 'Darpan'), 'faridkot': ('pa', 'Faridkot'), 'manmoha
 HARD = 'ਸ਼ੂਮ ਇਸਤਰੀ ਮਨੋਰਥ ਅਡੰਬਰ ਵਿਅਰਥ ਕਸ਼ਟ ਕਲੇਸ਼ ਪ੍ਰਾਣੀ ਵਰਖਾ ਉਪਰੰਤ ਸੁਗੰਧ ਉਪਜ ਸਮੂਹ ਬਿਰਤੀ ਵਗਾਰ ਨਾਸ਼ਵੰਤ ਅਪਹੁੰਚ ਸਦਾ-ਥਿਰ ਨਿਰਲੇਪ ਸੱਖਣਾ ਗ੍ਰਸ ਖੁਆਰ ਆਤਮਕ ਵਿਆਪਕ ਦ੍ਰਿੜ੍ਹ ਉੱਦਮ ਪ੍ਰਵਿਰਤ ਸੰਤਾਪ ਬਿਧੀ ਜੁਗਤੀ ਅਨੁਸਾਰੀ'.split()
 
 def load(p): return json.load(open(p, encoding='utf-8'))
+def use(work): global W; W = os.path.join(REPO, 'tools', 'works', work)
 def items(): return load(os.path.join(REPO, 'library', load(os.path.join(W, 'work.json'))['path'], 'work.json'))['items']
 def ours(): return {lg: load(os.path.join(W, 'meanings', lg, 'scriptures.json')) for lg in LG}
 def pieces(t): return t if isinstance(t, list) else [t]
@@ -42,17 +45,35 @@ def twins():
             for l in set(mine.values()): at.setdefault(l, []).append(x['id'])
     return out
 
+def bani_refs(db):
+    """{verse: {source: [its translations]}} for a bani of its own work: its lines are found in the Granth's by their letters, in order."""
+    sys.path.insert(0, os.path.join(REPO, 'tools', 'works', 'guru-granth-sahib', 'source')); import shabados, gurbani_prepare as G
+    rows = [l for l in (r.rstrip('\n').split('\t') for r in open(shabados.EXTRACT, encoding='utf-8') if not r.startswith('#'))]
+    L = [(r[3], key(shabados.line(r[7]))) for r in rows if len(r) > 7 and r[3] and r[7]]; text = ''.join(k for _, k in L); at = {}; n = 0
+    for i, k in L:
+        for c in range(n, n + len(k)): at[c] = i
+        n += len(k)
+    TR = {f: shabados.translations(db, s) for s, (f, _) in G.SOURCES.items()}; out = {}; pos = 0; lost = []
+    for x in items():
+        k = ''.join(key(l) for l in x['v']); s = text.find(k, pos)
+        if s < 0 or not k: lost.append(x['id']); continue
+        pos = s + len(k); ids = list(dict.fromkeys(at[c] for c in range(s, pos)))
+        out[x['id']] = {f[3:] + '.' + f[:2]: [(T.get(i) or ('', ''))[0] or '' for i in ids] for f, T in TR.items()}
+    if lost: print('no translations found for', lost)
+    return out
+
 def prepare(a):
     import sqlite3
-    sys.argv = ['gurbani_prepare.py', a.dir + '/.raw', a.first, a.last, '--db', a.db, '--lines', '100000']
-    import gurbani_prepare; gurbani_prepare.main()
-    refs = {}
+    if a.work == 'guru-granth-sahib':
+        sys.argv = ['gurbani_prepare.py', a.dir + '/.raw', a.first, a.last, '--db', a.db, '--lines', '100000']
+        import gurbani_prepare; gurbani_prepare.main()
+    refs = {} if a.work == 'guru-granth-sahib' else bani_refs(a.db)
     for f in glob.glob(a.dir + '/.raw/copied-*.json'):
         m = re.match(r'copied-(pa|en)-(.+)\.json', os.path.basename(f))
         for k, t in load(f)['m'].items(): refs.setdefault(k, {})[f'{m[2]}.{m[1]}'] = t
     rp = a.dir + '/refs.json'; old = load(rp) if os.path.exists(rp) else {}; old.update(refs); json.dump(old, open(rp, 'w'), ensure_ascii=False)
     done = {k for f in a.done or [] for k in load(f)}
-    O = ours(); IT = [x for x in items()]; ids = [x['id'] for x in IT]; later = {b: a1 for a1, b, _ in twins()}; tw = {}
+    O = ours(); IT = [x for x in items()]; ids = [x['id'] for x in IT]; later = {b: a1 for a1, b, _ in twins()} if a.work == 'guru-granth-sahib' else {}; tw = {}
     for b, a1 in later.items(): tw.setdefault(a1, []).append(b)
     take = [x for x in IT[ids.index(a.first):ids.index(a.last) + 1] if x['id'] in O['pa']['m'] and x['id'] not in later and x['id'] not in done]   # a shabad that stood before takes its lines from there (twins)
     total = sum(len(x['v']) for x in take); n = max(1, round(total / a.lines)); size = total / n; cur, acc, out = [], 0, []
@@ -89,6 +110,7 @@ def check(a):
             n = overlap_run(a1, b1)
             if n >= 10: bad.append(f'{i} {lg}: {n} words in a row shared with {k}')
             elif n >= 8: look.append(f'{i} {lg}: {n} words in a row shared with {k}')
+            elif overlap_run(' '.join(c.get(lg) or []), b1) >= 10: look.append(f'{i} {lg}: 10 words in a row shared with {k} where the kept lines are counted too (the export stops on it when the library carries {k})')
     for i, s in S.items():
         if i not in ids: bad.append(f'summary {i}: not in this batch')
         elif not (s.get('pa', '').strip() and s.get('en', '').strip()): bad.append(f'summary {i}: both languages, or none')
@@ -137,6 +159,7 @@ if __name__ == '__main__':
     p = sub.add_parser('refs'); p.add_argument('dir'); p.add_argument('id')
     p = sub.add_parser('check'); p.add_argument('dir'); p.add_argument('nn')
     p = sub.add_parser('fill'); p.add_argument('dir'); sub.add_parser('twins')
-    a = ap.parse_args()
+    for p in sub.choices.values(): p.add_argument('--work', default='guru-granth-sahib')
+    a = ap.parse_args(); use(a.work if a.do != 'twins' else 'guru-granth-sahib')
     if a.do == 'check': sys.exit(0 if check(a) else 1)
     {'prepare': prepare, 'refs': refs, 'fill': fill, 'twins': same}[a.do](a)

@@ -79,6 +79,7 @@ Punjabi and English (`pa-scriptures`, `en-scriptures`; no Hindi), line by line w
 Every shabad read again by `docs/MEANINGS.md`; the weak ones rewritten in both languages, each shabad's summary written. `DIR` is a folder outside the repository (it holds published translations); `T` is `tools/meanings/gurbani_second_look.py`.
 
 1. `python3 T prepare DIR <first id> <last id> --db <database.sqlite> --lines 400 --from <NN>` (the database: step 0 of the section above; `teeka.py fetch` too).
+   The Japji Sahib and the Sukhmani Sahib are works of their own: add `--work japji-sahib` (or `sukhmani-sahib`) to each step of `T` but `twins`, and to `apply_batches.py`; a footnote that opens with words of its line follows the new line.
 2. Ten batches or so side by side: one agent writes (`briefs/gurbani-second-look-writer.md`), another checks (`gurbani-second-look-checker.md`), each told the folder and its batch. `python3 T check DIR NN`: 0 failures.
 3. `python3 T fill DIR`, then `python3 tools/meanings/apply_batches.py DIR --work guru-granth-sahib --langs pa,en --steps review`, then `python3 T twins`.
 4. Read a few shabads of each batch yourself. Export the Granth and the banis that take from it (next section, step 4), build, check, commit; one pull request per round.
