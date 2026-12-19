@@ -10,8 +10,9 @@ A batch has been written, reviewed and copy-audited. A piece changed by a later 
 
 ## What to check
 1. **Every piece the review or the audit changed**, against its line and its shabad: subject, object, speaker, addressee, mood, number, every word accounted for, nothing added. Fix any that drifted.
-2. **Every verse once more, as a whole:** does the meaning carry the Rahao's thought and the speaker through? Is every line's grammar right (endings, number, person, mood, negation)? For every word whose sense is not certain, and every word of `batch-NN.words.jsonl` or the review's "word" lines: the Darpan's and the Faridkot Teeka's glosses (`teeka.py look`), the Santhya and the Shabdarth (`grep -n` in the checkout), the dictionaries. Fix a piece only where the Gurmukhi, its grammar and the materials show it is wrong, not for taste.
-3. Keep the line division, the style sheet, and the copy rule (`overlap.py` on a scratch copy with your fixes, against each `copied-*.json` of its language: 0 runs of 10+).
+2. **Every link and every summary:** a word that joins two lines (like, but, for, in the same way) must be the shabad's own link; a summary must stand on its lines. Take out what does not.
+3. **Every verse once more, as a whole:** does the meaning carry the Rahao's thought and the speaker through? Is every line's grammar right (endings, number, person, mood, negation)? For every word whose sense is not certain, and every word of `batch-NN.words.jsonl` or the review's "word" lines: the Darpan's and the Faridkot Teeka's glosses (`teeka.py look`), the Santhya and the Shabdarth (`grep -n` in the checkout), the dictionaries. Fix a piece only where the Gurmukhi, its grammar and the materials show it is wrong, not for taste.
+4. Keep the line division, the style sheet, and the copy rule (`overlap.py` on a scratch copy with your fixes, against each `copied-*.json` of its language: 0 runs of 10+).
 
 ## Output
 `batch-NN.dict.jsonl` in the batch folder, one JSON object per line:

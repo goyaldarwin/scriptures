@@ -75,6 +75,14 @@ Punjabi and English (`pa-scriptures`, `en-scriptures`; no Hindi), line by line w
 4. **Consistency pass** over the part (`gurbani-consistency.md`), its fixes applied the same way; then the word issues into `library/glossary/pa.json` (as for the Japji's), and the copy check of the whole files: `overlap.py` of `meanings/pa/scriptures.json` and `en/scriptures.json` against each `copied-*.json` of their language, 0 runs of 10+.
 5. Settle every doubt (`docs/PLAYBOOK.md` §2) and empty the doubts file; `python3 tools/works/export.py guru-granth-sahib`, every check of `CLAUDE.md`, then the pull request. The batch folder (it quotes copyrighted translations) goes to `scriptures-data`, `sikhism/gurbani/guru-granth-sahib/meaning-records/scriptures/<part>/`, never here.
 
+## Second look at our meanings (Sri Guru Granth Sahib)
+Every shabad read again by `docs/MEANINGS.md`; the weak ones rewritten in both languages, each shabad's summary written. `DIR` is a folder outside the repository (it holds published translations); `T` is `tools/meanings/gurbani_second_look.py`.
+
+1. `python3 T prepare DIR <first id> <last id> --db <database.sqlite> --lines 400 --from <NN>` (the database: step 0 of the section above; `teeka.py fetch` too).
+2. Ten batches or so side by side: one agent writes (`briefs/gurbani-second-look-writer.md`), another checks (`gurbani-second-look-checker.md`), each told the folder and its batch. `python3 T check DIR NN`: 0 failures.
+3. `python3 T fill DIR`, then `python3 tools/meanings/apply_batches.py DIR --work guru-granth-sahib --langs pa,en --steps review`, then `python3 T twins`.
+4. Read a few shabads of each batch yourself. Export the Granth and the banis that take from it (next section, step 4), build, check, commit; one pull request per round.
+
 ## Write footnotes or a commentary
 Our footnotes (Sri Guru Granth Sahib, the Japji Sahib, the Sukhmani Sahib, the Mānas) are written and corrected in the work's `footnotes/`, our commentary (the Upaniṣads, the Vedic hymns, the Bhagavad Gītā, the Japji Sahib) in its `commentary-record/`, each with the facts it states and the source of each fact (`tools/meanings/footnotes.py` says what each file is); the footnotes of the meanings and the files in `commentary/` are made from there. Every command is for the Granth; `-w manas` names another work, `-c` its commentary.
 

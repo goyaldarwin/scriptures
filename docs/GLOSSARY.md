@@ -36,6 +36,7 @@ Nothing is called a title.
 | Use | what one source does in one work: what it provides, its role, and whether it is shown in the app |
 | Independent | two sources are independent when neither is made from the other and they are not made from one common copy. Two pages of one website are not independent; a website that does not say where its text comes from is not independent until shown otherwise |
 | Meaning | a rendering of a verse in a language the reader reads |
+| Summary (ਭਾਵ) | what a whole shabad says, in one to three sentences of ours, kept apart from its meaning |
 | Commentary | an explanation of a verse by a guru or ācārya |
 | Footnote | a remark that comes with a meaning or a commentary |
 | Note | only the reader's own note, kept on their device |

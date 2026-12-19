@@ -10,10 +10,11 @@ For every batch-NN.ids in BATCH_DIR: takes the writer's batch-NN.hi.json / .en.j
 this order, the fixes of batch-NN.review.jsonl (the reviewer), batch-NN.audit.jsonl (the copy audit) and
 batch-NN.dict.jsonl (the accuracy and dictionary check): lines with lang "hi", "en" or "topic" and a non-empty "fix";
 a later step's fix wins. Footnotes (batch-NN.notes.json, as the writer's brief names it, {id: {"hi": [..], "en": [..]}}, and checkers' lines with lang
-"note" whose fix is that object) replace the verse's footnotes in both languages. Each step named in --steps must have its file (empty when it found nothing). A meaning is a string or, line by line, a list with one piece per verse line; a fix with
+"note" whose fix is that object) replace the verse's footnotes in both languages; a batch with neither leaves the footnotes as they are. Each step named in --steps must have its file (empty when it found nothing). A meaning is a string or, line by line, a list with one piece per verse line; a fix with
 "line" (0-based) replaces that one piece. Checks that each batch covers exactly its ids, both languages, no empty value and no
 verse number. Writes into the work's folder, in its reading order:
   meanings/hi/scriptures.json, meanings/en/scriptures.json   our meanings (other entries and the settings are kept)
+  summary/<lang>/scriptures.json                             the summaries, where the batch has batch-NN.summary.json
   topics.json                                                our topic titles {first verse id: {hi, en}}
 Appends the writers' doubts (with the checkers' comments and doubts) to --doubts, and gathers every word-meaning issue
 (writer's .words.jsonl and the checkers' "word" lines) into BATCH_DIR/words-to-settle.jsonl for the dictionary step.
@@ -23,6 +24,8 @@ import argparse, glob, json, os, re, sys
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, os.path.join(REPO, 'tools')); import jsonio
 NUM = re.compile(r'(?:।।|॥)\s*[०-९0-9]|\(\d+\)\s*$')
+
+ABOUT_SUMMARY = 'What a whole shabad says, in one to three sentences of ours, apart from its meaning (docs/MEANINGS.md, "The summary"). Kept here; the app does not show it and the library does not carry it.'
 
 def jl(p): return [json.loads(l) for l in open(p, encoding='utf-8') if l.strip()] if os.path.exists(p) else []
 
@@ -68,6 +71,8 @@ def main():
     mine = lambda lg: os.path.join(folder, 'meanings', lg, 'scriptures.json')
     F = {lg: json.load(open(mine(lg), encoding='utf-8')) for lg in LG}
     D = {lg: F[lg].setdefault('m', {}) for lg in LG}
+    spath = lambda lg: os.path.join(folder, 'summary', lg, 'scriptures.json')
+    SM = {lg: json.load(open(spath(lg), encoding='utf-8')) if os.path.exists(spath(lg)) else {'about': ABOUT_SUMMARY, 'm': {}} for lg in LG}
     tp = os.path.join(folder, 'topics.json')
     T = json.load(open(tp, encoding='utf-8')) if os.path.exists(tp) else {}
     doubts, words, fixed = [], [], {**{lg: 0 for lg in LG}, 'topic': 0}
@@ -77,6 +82,7 @@ def main():
         top = json.load(open(f'{b}.topics.json', encoding='utf-8')) if os.path.exists(f'{b}.topics.json') else {}
         nf = next((f for f in (f'{b}.notes.json', f'{b}.footnotes.json') if os.path.exists(f)), None)
         notes = json.load(open(nf, encoding='utf-8')) if nf else {}   # {id: {pa|hi: [..], en: [..]}}
+        has_summ = os.path.exists(f'{b}.summary.json'); summ = json.load(open(f'{b}.summary.json', encoding='utf-8')) if has_summ else {}
         for s in steps:
             assert os.path.exists(f'{b}.{s}.jsonl'), f'{b}: no {s} step yet ({b}.{s}.jsonl)'
         rev = [r for s in ('review', 'audit', 'dict') for r in jl(f'{b}.{s}.jsonl')]
@@ -99,6 +105,9 @@ def main():
             elif r.get('lang') == 'note' and isinstance(r.get('fix'), dict):   # a verse's footnotes, both languages, whole
                 assert r['id'] in ids, f"{b}: note fix for unknown id {r['id']}"
                 notes[r['id']] = r['fix']; fixed['note'] = fixed.get('note', 0) + 1
+            elif r.get('lang') == 'summary' and isinstance(r.get('fix'), dict):   # a shabad's summary, every language; empty to remove it
+                assert r['id'] in ids, f"{b}: summary fix for unknown id {r['id']}"
+                summ[r['id']] = r['fix']; fixed['summary'] = fixed.get('summary', 0) + 1
             elif r.get('lang') == 'word':
                 words.append({'source': 'review', 'batch': os.path.basename(b), **r})
             elif r.get('lang') == 'doubt' and r.get('issue'):   # a doubt raised by a checker
@@ -120,13 +129,19 @@ def main():
                     assert [not p.strip() for p in h] == [not p.strip() for p in e], f'{b}: {i}: every language must cut at the same lines'
             D[lg].update(M[lg])
             N = F[lg].setdefault('footnotes', {})
-            for i in ids:   # the batch's footnotes replace the verse's earlier ones; a verse with none has none
+            for i in ids if nf or fixed.get('note') else []:   # the batch's footnotes replace the verse's earlier ones; a verse with none has none
                 fs = [x.strip() for x in ((notes.get(i) or {}).get(lg) or []) if x and x.strip()]
                 assert not any(NUM.search(x) for x in fs), f'{b}.{lg}: verse number in a footnote of {i}'
                 if fs: N[i] = fs
                 else: N.pop(i, None)
             assert all(len({bool((notes.get(i) or {}).get(x)) for x in LG}) == 1 for i in ids), f'{b}: a footnote in one language only'
         T.update(top)
+        for i in ids:   # the shabad's summary, every language, or none
+            s = {lg: (summ.get(i) or {}).get(lg, '').strip() for lg in LG}
+            assert len({bool(x) for x in s.values()}) == 1, f'{b}: the summary of {i} in one language only'
+            for lg in LG:
+                if has_summ and s[lg]: SM[lg].setdefault('m', {})[i] = s[lg]
+                elif has_summ: SM[lg].get('m', {}).pop(i, None)
         doubts += [dict(d, batch=os.path.basename(b)) for d in jl(f'{b}.doubts.jsonl')]
         words += [{'source': 'writer', 'batch': os.path.basename(b), **w} for w in jl(f'{b}.words.jsonl')]
     for lg in LG:
@@ -134,6 +149,9 @@ def main():
         if F[lg].get('footnotes'): F[lg]['footnotes'] = {i: F[lg]['footnotes'][i] for i in order if i in F[lg]['footnotes']}
         else: F[lg].pop('footnotes', None)
         jsonio.dump_meanings(mine(lg), F[lg])
+    for lg in LG:
+        if SM[lg].get('m'):
+            SM[lg]['m'] = {i: SM[lg]['m'][i] for i in order if i in SM[lg]['m']}; os.makedirs(os.path.dirname(spath(lg)), exist_ok=True); jsonio.dump_meanings(spath(lg), SM[lg])
     T = {i: T[i] for i in order if i in T}
     if T or os.path.exists(tp): dump_map(tp, T)   # a work with no titles of ours gets no topics.json
     if a.doubts:
