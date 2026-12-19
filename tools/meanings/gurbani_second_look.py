@@ -24,14 +24,23 @@ def load(p): return json.load(open(p, encoding='utf-8'))
 def items(): return load(os.path.join(REPO, 'library', load(os.path.join(W, 'work.json'))['path'], 'work.json'))['items']
 def ours(): return {lg: load(os.path.join(W, 'meanings', lg, 'scriptures.json')) for lg in LG}
 def pieces(t): return t if isinstance(t, list) else [t]
-def body(x):   # the lines without titles and numbers: the same shabad at two places has the same body
-    tl = set(x.get('tl') or []); return tuple(re.sub(r'[॥।੦-੯0-9\s]+', ' ', l).strip() for k, l in enumerate(x['v']) if k not in tl and 'ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ' not in l and 'ਮਹਲਾ' not in l and l.strip())
+def key(l):   # a verse line without its vowel signs, numbers and Rahao: spellings differ from one place of the Granth to another
+    l = re.sub(r'ਰਹਾਉ( ਦੂਜਾ)?|[॥।੦-੯0-9]', ' ', l); return re.sub(r'[\u0A01-\u0A03\u0A3C-\u0A4D\u0A51\u0A70\u0A71\u0A75\s]+', '', l)
+def keys(x):   # {line number: key} of the lines that are the shabad's own (titles left out)
+    tl = set(x.get('tl') or []); return {k: key(l) for k, l in enumerate(x['v']) if k not in tl and 'ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ' not in l and 'ਮਹਲਾ' not in l and len(key(l)) > 5}
 def twins():
-    by = {}
-    for x in items():
-        b = body(x)
-        if len(b) > 1: by.setdefault(b, []).append(x)
-    return [v for v in by.values() if len(v) > 1]
+    """[[verse at its first place, the same verse at a later one, [(line there, line here)…]]…]: nine lines in ten the same."""
+    IT = items(); K = {x['id']: keys(x) for x in IT}; at = {}; out = []
+    for x in IT:
+        mine = K[x['id']]; hits = {}
+        for l in mine.values():
+            for i in at.get(l, ()): hits[i] = hits.get(i, 0) + 1
+        best = max(hits, key=hits.get, default=None)
+        if best and len(mine) > 1 and hits[best] >= .85 * max(len(mine), len(K[best])):
+            rev = {l: k for k, l in reversed(K[best].items())}; out.append([best, x['id'], [(rev[l], k) for k, l in mine.items() if l in rev]])
+        else:
+            for l in set(mine.values()): at.setdefault(l, []).append(x['id'])
+    return out
 
 def prepare(a):
     import sqlite3
@@ -42,8 +51,9 @@ def prepare(a):
         m = re.match(r'copied-(pa|en)-(.+)\.json', os.path.basename(f))
         for k, t in load(f)['m'].items(): refs.setdefault(k, {})[f'{m[2]}.{m[1]}'] = t
     rp = a.dir + '/refs.json'; old = load(rp) if os.path.exists(rp) else {}; old.update(refs); json.dump(old, open(rp, 'w'), ensure_ascii=False)
-    O = ours(); IT = [x for x in items()]; ids = [x['id'] for x in IT]; take = [x for x in IT[ids.index(a.first):ids.index(a.last) + 1] if x['id'] in O['pa']['m']]
-    tw = {x['id']: [y['id'] for y in v if y is not x] for v in twins() for x in v}
+    O = ours(); IT = [x for x in items()]; ids = [x['id'] for x in IT]; later = {b: a1 for a1, b, _ in twins()}; tw = {}
+    for b, a1 in later.items(): tw.setdefault(a1, []).append(b)
+    take = [x for x in IT[ids.index(a.first):ids.index(a.last) + 1] if x['id'] in O['pa']['m'] and x['id'] not in later]   # a shabad that stood before takes its lines from there (twins)
     total = sum(len(x['v']) for x in take); n = max(1, round(total / a.lines)); size = total / n; cur, acc, out = [], 0, []
     for x in take:
         cur.append(x); acc += len(x['v'])
@@ -73,8 +83,8 @@ def check(a):
                 if bool(n.strip()) != bool(o.strip()): bad.append(f'{i} {lg} line {j}: empty where the present meaning is not, or the other way')
                 if re.search('[॥\u0900-\u0963]|[\\[\\]]', n): bad.append(f'{i} {lg} line {j}: a verse number, Devanagari or a square bracket')
                 if lg == 'pa' and re.search('[‘’“”"]', n): bad.append(f'{i} pa line {j}: a quotation mark')
-        for k, t in R.get(i, {}).items():
-            lg = k.split('.')[-1]; a1, b1 = ' '.join(c.get(lg) or []), ' '.join(pieces(t))
+        for k, t in R.get(i, {}).items():   # (title lines, ours and settled, are not counted)
+            lg = k.split('.')[-1]; now = pieces(O[lg]['m'][i]); a1, b1 = ' '.join(x for x, y in zip(c.get(lg) or [], now) if x != y), ' '.join(pieces(t))
             n = overlap_run(a1, b1)
             if n >= 10: bad.append(f'{i} {lg}: {n} words in a row shared with {k}')
             elif n >= 8: look.append(f'{i} {lg}: {n} words in a row shared with {k}')
@@ -104,18 +114,17 @@ def fill(a):
     print('filled')
 
 def same(a):
-    O = ours(); sp = lambda lg: os.path.join(W, 'summary', lg, 'scriptures.json'); S = {lg: load(sp(lg)) for lg in LG}; n = 0
-    for v in twins():
-        A = v[0]; ia = [k for k, l in enumerate(A['v']) if body({'v': [l], 'tl': []}) and k not in (A.get('tl') or [])]
-        for B in v[1:]:
-            if A['id'] not in O['pa']['m'] or B['id'] not in O['pa']['m']: continue
-            ib = [k for k, l in enumerate(B['v']) if body({'v': [l], 'tl': []}) and k not in (B.get('tl') or [])]
-            if len(ia) != len(ib): continue
-            for lg in LG:
-                s, t = O[lg]['m'][A['id']], list(O[lg]['m'][B['id']])
-                for x, y in zip(ia, ib): t[y] = s[x]
-                if t != O[lg]['m'][B['id']]: O[lg]['m'][B['id']] = t; n += 1
-                if A['id'] in S[lg]['m']: S[lg]['m'][B['id']] = S[lg]['m'][A['id']]
+    O = ours(); sp = lambda lg: os.path.join(W, 'summary', lg, 'scriptures.json'); S = {lg: load(sp(lg)) for lg in LG}; n = 0; missed = []
+    for A, B, pairs in twins():
+        if B not in O['pa']['m']: continue
+        if A not in O['pa']['m'] or any(len(O[lg]['m'][A]) <= x for lg in LG for x, _ in pairs): missed.append((A, B)); continue
+        for lg in LG:
+            s, t = O[lg]['m'][A], list(O[lg]['m'][B])
+            for x, y in pairs:
+                if s[x].strip() and t[y].strip(): t[y] = s[x]
+            if t != O[lg]['m'][B]: O[lg]['m'][B] = t; n += 1
+            if A in S[lg]['m']: S[lg]['m'][B] = S[lg]['m'][A]
+    if missed: print('their first place has no meaning of the Granth (see to these by hand):', missed)
     order = [x['id'] for x in items()]
     for lg in LG:
         S[lg]['m'] = {i: S[lg]['m'][i] for i in order if i in S[lg]['m']}; jsonio.dump_meanings(os.path.join(W, 'meanings', lg, 'scriptures.json'), O[lg]); jsonio.dump_meanings(sp(lg), S[lg])

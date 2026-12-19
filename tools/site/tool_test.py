@@ -278,6 +278,15 @@ def fixed_texts():
     check('every key app.js and the template name is in strings.json', named <= set(strs), str(sorted(named - set(strs))[:5]))
     check('every string has Hindi, English and Punjabi', all(v.get('hi') and v.get('en') and v.get('pa') for v in strs.values()), str([k for k, v in strs.items() if not (v.get('hi') and v.get('en') and v.get('pa'))][:5]))
 
+def summaries():
+    """docs/MEANINGS.md, "The summary": summary/<lang>/scriptures.json holds one for a verse of the work, in every language or in none."""
+    for p in sorted(glob.glob(os.path.join(REPO, 'tools', 'works', '*', 'summary'))):
+        w = os.path.basename(os.path.dirname(p)); S = {os.path.basename(os.path.dirname(f)): json.load(open(f, encoding='utf-8'))['m'] for f in glob.glob(os.path.join(p, '*', 'scriptures.json'))}
+        ids = set.union(*map(set, S.values())); path = json.load(open(os.path.join(REPO, 'tools', 'works', w, 'work.json'), encoding='utf-8'))['path']
+        known = {x['id'] for x in json.load(open(os.path.join(REPO, 'library', path, 'work.json'), encoding='utf-8'))['items']}
+        bad = [i for i in ids if i not in known or any(not m.get(i, '').strip() for m in S.values())]
+        check(f'{w}: every summary is of a verse of the work and in every language', not bad, str(bad[:5]))
+
 def notes_and_commentaries():
     """docs/HOW-TO.md, "Write footnotes or a commentary": they are made from the work's footnotes/ or commentary-record/ (each note with
     its facts and sources), never edited in the meanings or the commentary; every batch there passes its own check."""
@@ -290,5 +299,5 @@ def notes_and_commentaries():
             check(f'{w}: every note in {d}/ has its facts, each with a source and checked', not bad, str(bad))
 
 if __name__ == '__main__':
-    notes_and_commentaries(); alignment_job(); alignment_job_layout(); sparse_scripts(); meaning_files(); named_numbers(); one_word(); writers_names(); repair_by_rhythm(); voice_gaps(); hear_list(); unsung_untimed(); no_merge_marks(); fixed_texts()
+    notes_and_commentaries(); summaries(); alignment_job(); alignment_job_layout(); sparse_scripts(); meaning_files(); named_numbers(); one_word(); writers_names(); repair_by_rhythm(); voice_gaps(); hear_list(); unsung_untimed(); no_merge_marks(); fixed_texts()
     print(f'{"all tool tests passed" if not BAD else str(len(BAD)) + " tool tests FAILED"}'); sys.exit(1 if BAD else 0)
