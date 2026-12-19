@@ -960,11 +960,13 @@ function topVisibleItem(){
   const vs = $$('#rBody .verse'); for (const v of vs){ if (v.getBoundingClientRect().bottom > 80) return +v.dataset.i; } return R.a;
 }
 function curSection(i){ const t = topicOf(i); return t && t.i <= R.b && t.end >= R.a ? t : null; }
+// where you are, on one line: a name too long for its place is drawn smaller (to 80%), and only then ends in …
+function fitWhere(){ const e = $('#rMid .ml > span'); if (!e) return; e.style.fontSize = ''; const k = e.clientWidth / e.scrollWidth; if (k < 1) e.style.fontSize = (Math.max(.8, Math.floor(k * 98) / 100) * 15) + 'px'; }
 function updateHeader(){
   if (!IT.length) return; const i = topVisibleItem(), t = topicOf(i);
   const s = curSection(i), where = R.org === 'k' ? (PARTS.length > 1 ? KNAME(R.n) : '') : RNAME(), topic = s ? TNAME(s) : '';
   const pg = pageAtTop(i);   // a work whose pages begin inside verses (the Angs): the page of the line at the top
-  $('#rMid').innerHTML = '<span class="ml">' + (pg != null ? SECW() + ' ' + DEV(pg) : s ? spanLabel(Math.max(s.i, R.a), Math.min(s.end, R.b)) : spanLabel(R.a, R.b)) + ' ▾</span><small>' + esc(where || TT(W.title)) + '</small>'; navSibs();   // only the part (or reading day): a small footer; the topic heads the page
+  $('#rMid').innerHTML = '<span class="ml"><span>' + (pg != null ? SECW() + ' ' + DEV(pg) : s ? spanLabel(Math.max(s.i, R.a), Math.min(s.end, R.b)) : spanLabel(R.a, R.b)) + '</span> ▾</span><small>' + esc(where || TT(W.title)) + '</small>'; navSibs(); fitWhere();   // only the part (or reading day): a small footer; the topic heads the page
 }
 let scT;
 // a timer set while reading acts only if the reader is still open on the same work and reading (Back, then another work
@@ -1117,7 +1119,8 @@ function sibs(){ const g = RG(), here = topVisibleItem();
   const P = PLAN[R.org]; if (!P) return [null, null];
   const to = n => n < 1 || n > P.n ? null : {name: VN(n), i: dayRange(R.org, n)[0]};
   return [to(R.n - 1), to(R.n + 1)]; }
-function navSibs(){ const [a, b] = sibs(), set = (el, x, svg, first) => { el.hidden = !x; el.innerHTML = x ? (first ? svg : '') + '<span>' + esc(x.name) + '</span>' + (first ? '' : svg) : '';
+function navSibs(){ const [a, b] = sibs(); $('#rMid').parentNode.classList.toggle('solo', !a && !b);   // a work in one part: no room kept for a part before or after
+  const set = (el, x, svg, first) => { el.hidden = !x; el.innerHTML = x ? (first ? svg : '') + '<span>' + esc(x.name) + '</span>' + (first ? '' : svg) : '';
     el.setAttribute('aria-label', x ? x.name : ''); el.onclick = x ? () => openReader(R.org, x.i) : null; };
   set($('#rPrev'), a, '<svg aria-hidden="true"><use href="#i-back"/></svg>', true); set($('#rNext'), b, '<svg aria-hidden="true"><use href="#i-fwd"/></svg>', false); }
 // a stretch's sections as rows {i, end, name, t}: its topics, else its named sections; in a group's reading (a writer) only
