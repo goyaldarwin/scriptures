@@ -18,6 +18,7 @@ and the checks below run on the parts joined (a verse's words on its own part's 
 import glob, json, os, re, sys, unicodedata
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'text')); import standard, cite
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); import jsonio
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'meanings')); import examples   # the Gurbani dictionary's example lines
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'settings')); import settings   # a shelf's rules: tools/settings/shelves/
 
 class LibraryError(Exception): pass
@@ -68,8 +69,14 @@ CONTEXT = re.compile(r'\(here\b[^)]*\)|(?<!के )\((?:यहाँ|यही�
 THIS = re.compile(r'[एे]त[तदम]|इदं|इदम|इमं|इमम|अयं|अयम')   # a word that says "this" itself (स्तोत्रमेतत्पठेद्भक्त्या: "this hymn")
 def _texts(v):
     """Every sense of a dictionary entry: its meanings, grammar and its parts' meanings."""
-    out = [v[f] for f in ('hi', 'en', 'pa', 'g') if isinstance(v.get(f), str)]
+    out = [s[f] for s in [v] + v.get('senses', []) for f in ('hi', 'en', 'pa', 'g') if isinstance(s.get(f), str)]
     return out + [s for part in v.get('p') or [] for s in (part if isinstance(part, list) else [part]) if isinstance(s, str)]
+
+def _says(v):
+    """An entry says what its word means: every meaning has hi or en; several are numbered, each number once (docs/LIBRARY.md §5)."""
+    S = v.get('senses') if isinstance(v, dict) else None
+    if S is None: return isinstance(v, dict) and ('hi' in v or 'en' in v)
+    return len(S) > 1 and not {'hi', 'en', 'pa'} & set(v) and len({s.get('id') for s in S}) == len(S) and all(isinstance(s.get('id'), int) and s['id'] > 0 and ('hi' in s or 'en' in s) for s in S)
 
 NAMES = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'text', 'names.json'), encoding='utf-8'))
 _FOLDED = {}
@@ -103,6 +110,46 @@ def check_words(lib, name, w, LANGS, G, clean, seen=None):
                 k = clean(t)
                 if k and not any(k in WG.get(c, {}) or k in G.get(c, {}) or standard.fold(k) in _folded(WG, c) or standard.fold(k) in _folded(G, c) for c in chain): miss.setdefault(lg, set()).add(k)
     _need(not miss, f"{name}: words without a meaning: " + '; '.join(f"{lg}: {' '.join(sorted(ws)[:12])}{' …' if len(ws) > 12 else ''} ({len(ws)})" for lg, ws in miss.items()))
+
+def entry_of(w, x, LANGS, G, WG):
+    """word → its entry as the app finds it for verse x (tools/site/app.js lookup: the word or its fold, each language in
+    turn, the work's own first), or None."""
+    def look(k):
+        for c in [x.get('l', w['lang'])] + LANGS[x.get('l', w['lang'])].get('fallback', []):
+            for D in (WG.get(c, {}), G.get(c, {})):
+                if k in D: return D[k]
+            for D in (WG, G):
+                if standard.fold(k) in _folded(D, c): return next(v for q, v in D[c].items() if standard.fold(q) == standard.fold(k))
+        return None
+    return look
+
+def check_marks(lib, name, w, LANGS, G, clean):
+    """The marks of which meaning a word has in a verse (senses.json, docs/LIBRARY.md §5): each names a verse, a word that
+    verse has (its second time "word@2") and meanings its entry has. Returns (marked, places with several meanings)."""
+    one, d = os.path.join(lib, name, 'senses.json'), os.path.join(lib, name, 'senses'); bypart = w.get('load') == 'parts'
+    _need(not os.path.exists(one if bypart else d), f"{name}: the marks of a work loaded by part are senses/<part>.json, of any other senses.json")
+    files = [one] if os.path.exists(one) else [os.path.join(d, f'{k}.json') for k in range(len(w['partitions'][0]['list']))] if os.path.isdir(d) else []
+    if not files: return None
+    M = {}
+    for k, f in enumerate(files):
+        _need(os.path.exists(f), f"{name}: senses/{k}.json is missing"); m = json.load(open(f, encoding='utf-8')); M.update(m)
+        if bypart: _need(all(x['p'] == k for x in w['items'] if x['id'] in m), f"{name}/senses/{k}.json holds a verse of another part")
+    own = jsonio.read_work_glossary(os.path.join(lib, name))
+    _need(not set(M) - {x['id'] for x in w['items']}, f"{name}: marks of verses the work has not: {sorted(set(M) - {x['id'] for x in w['items']})[:5]}")
+    done = total = 0; memo = {}
+    for x in w['items']:
+        look = entry_of(w, x, LANGS, G, own); count = {}; m = dict(M.get(x['id'], {}))
+        for k in (clean(t) for l in x['v'] for t in l.split()):
+            if not k: continue
+            count[k] = count.get(k, 0) + 1; key = (x.get('l'), k)
+            if key not in memo: memo[key] = {s['id'] for s in jsonio.senses(look(k) or {})}
+            if len(memo[key]) > 1: total += 1; done += f'{k}@{count[k]}' in m or k in m
+        for k, v in m.items():
+            q, _, n = k.partition('@'); V = v if isinstance(v, list) else [v]
+            _need(q in count and (not n or n.isdigit() and 2 <= int(n) <= count[q]), f"{name}: {x['id']}: {k!r} is marked, but the verse has no such word (its text changed: mark it again)")
+            _need(len(memo[(x.get('l'), q)]) > 1, f"{name}: {x['id']}: {q} has one meaning: it needs no mark")
+            _need(V and len(set(V)) == len(V) and set(V) <= memo[(x.get('l'), q)] and (len(V) > 1) == isinstance(v, list), f"{name}: {x['id']}: {q} is marked {v}, but its meanings are {sorted(memo[(x.get('l'), q)])}")
+    return done, total
 
 def check_hard(LANGS, seen):
     """Every hard entry (docs/LIBRARY.md §5) is underlined by a word of our meanings, or is a word of a verse whose lookup
@@ -190,7 +237,7 @@ def check_work(lib, leaf, LANGS):
     for f in ([wg] if os.path.exists(wg) else []) + gfiles:
         for lg, words in json.load(open(f)).items():
             _need(lg in LANGS, f"{os.path.relpath(f, lib)}: unknown language {lg!r}")
-            for k, v in words.items(): _need(isinstance(v, dict) and ('hi' in v or 'en' in v), f"{os.path.relpath(f, lib)}: {lg}:{k} needs hi/en")
+            for k, v in words.items(): _need(_says(v) and jsonio.numbered(v) == v, f"{os.path.relpath(f, lib)}: {lg}:{k} needs hi/en, its several meanings numbered (tools/jsonio.py dump_glossary)")
     # "sections": a label for each section id ({hi, en}: सर्ग १ / Sarga 1), shown in the footer, the section picker and the home list
     SEC = w.get('sections')
     if SEC is not None:
@@ -331,11 +378,14 @@ def check_work(lib, leaf, LANGS):
     # the meaning and recording names in Sources are labels too: plain spelling
     marked = sorted({x['title']['en'] for lst in src.values() for x in lst if isinstance(x.get('title'), dict) and re.search('[\u0100-\u024f\u1e00-\u1eff]', x['title'].get('en') or '')})
     _need(not marked, f"{name}: source names are in plain spelling, not IAST: {marked[:3]}")
+    has_s = os.path.exists(os.path.join(lib, path, 'senses.json')) or os.path.isdir(os.path.join(lib, path, 'senses'))   # and its marks (senses.json) the same way
     has_g = os.path.exists(wg) or bool(gfiles)   # the app fetches <work>/glossary.json (or glossary/<part>.json) only when the work says it has one
-    if w.get('sources') != src or bool(w.get('glossary')) != has_g:
+    if w.get('sources') != src or bool(w.get('glossary')) != has_g or bool(w.get('senses')) != has_s:
         w['sources'] = src
         if has_g: w['glossary'] = True
         else: w.pop('glossary', None)
+        if has_s: w['senses'] = True
+        else: w.pop('senses', None)
         json.dump(w, open(wp, 'w'), ensure_ascii=False, separators=(',', ':'))
     return w['id'], {k: [x['id'] for x in v] for k, v in src.items()}
 
@@ -474,21 +524,21 @@ def prepare(lib):
         if code == 'languages': continue
         _need(code in LANGS, f"glossary/{code}.json: {code!r} is not in languages.json")
         for k, v in json.load(open(f)).items():
-            _need(isinstance(v, dict) and ('hi' in v or 'en' in v), f"glossary/{code}.json: {k!r} needs hi/en")
+            _need(_says(v) and jsonio.numbered(v) == v, f"glossary/{code}.json: {k!r} needs hi/en, its several meanings numbered (tools/jsonio.py dump_glossary)")
             # a hard word of our meanings (tappable in the Hindi or English meaning): both senses, simply put
-            _need(v.get('hard', True) is True and (not v.get('hard') or (v.get('hi') and v.get('en'))), f"glossary/{code}.json: {k!r}: \"hard\" is true, with hi and en")
+            _need(v.get('hard', True) is True and (not v.get('hard') or all(s.get('hi') and s.get('en') for s in jsonio.senses(v))), f"glossary/{code}.json: {k!r}: \"hard\" is true, with hi and en")
             # English is written in IAST: the anusvāra is ṃ, so the key is the word as our English meaning spells it
-            if code == 'en': _need('ṁ' not in k + str(v.get('en', '')), f"glossary/en.json: {k!r} writes ṁ; IAST's anusvāra is ṃ")
+            if code == 'en': _need('ṁ' not in k + ''.join(s.get('en', '') for s in jsonio.senses(v)), f"glossary/en.json: {k!r} writes ṁ; IAST's anusvāra is ṃ")
             # a shared entry opens in every work: it gives the word's general senses and names the work a sense belongs
             # to, never "here" or "this āratī" (docs/PLAYBOOK.md §5); a word that itself says "this" (एतत्, इदम्) may
             _need(not any(DOUBT.search(x) for x in _texts(v)), f"glossary/{code}.json: {k!r} keeps a doubt in its sense: settle it")
             bad = [s for s in _texts(v) if CONTEXT.search(s)] if not THIS.search(k) else []
             _need(not bad, f"glossary/{code}.json: {k!r} speaks of one context ({(bad or [''])[0][:80]!r}): name the work, or move the sense to that work's glossary/")
-            # the Gurbani dictionary: every entry has its Punjabi sense, the same senses as hi and en in the same order (docs/HOW-TO.md)
             # the Gurbani dictionary: pa and en always, the same senses in the same order; hi too once written (the owner:
             # the Granth's words Punjabi and English first, Hindi, grammar and root in a later pass, docs/PLAYBOOK.md §5)
-            if code == 'pa': _need(isinstance(v.get('pa'), str) and v['pa'] and isinstance(v.get('en'), str) and v['en'] and len({len(str(v[f]).split(' / ')) for f in ('pa', 'en', 'hi') if f in v}) == 1, f"glossary/pa.json: {k!r} needs pa and en (and hi, where it has one) with the same number of senses (\" / \" between)")
+            if code == 'pa': _need(all(s.get('pa') and s.get('en') and len(jsonio.several(s['pa'])) == len(jsonio.several(s['en'])) == 1 for s in jsonio.senses(v)) and len({'hi' in s for s in jsonio.senses(v)}) == 1, f"glossary/pa.json: {k!r} needs pa and en (and hi, where it has one) for each of its meanings")
     G = {os.path.basename(f)[:-5]: json.load(open(f, encoding='utf-8')) for f in glob.glob(os.path.join(lib, 'glossary', '*.json')) if not f.endswith('languages.json')}
+    bad = examples.problems(G['pa']); _need(not bad, '; '.join(bad))
     clean = word_rule()
     shelf = json.load(open(os.path.join(lib, 'index.json')))
     # the app shows no tradition; a genre's "shelf" shows it inside another tradition's genre of that id
@@ -524,12 +574,14 @@ def prepare(lib):
         _need(leaf['work'] not in works, f"shelf: work id {leaf['work']!r} is used twice")
         _need(folders.get(leaf['work']) == leaf['path'], f"shelf: work {leaf['work']!r} needs its folder tools/works/{leaf['work']}/ with path {leaf['path']!r} in work.json")
         wid, src = check_work(lib, leaf, LANGS); works[wid] = src
-        check_words(lib, leaf['path'], json.load(open(os.path.join(lib, leaf['path'], 'work.json'), encoding='utf-8')), LANGS, G, clean, seen)
+        w = json.load(open(os.path.join(lib, leaf['path'], 'work.json'), encoding='utf-8'))
+        check_words(lib, leaf['path'], w, LANGS, G, clean, seen); check_marks(lib, leaf['path'], w, LANGS, G, clean)
     # a work exported but not on the shelf yet (a branch's new work) is held to the same checks, so it goes on the shelf clean
     for d, path in sorted(folders.items()):
         if d in works or not os.path.exists(os.path.join(lib, path, 'work.json')): continue
         leaf = {'id': d, 'work': d, 'path': path}; check_work(lib, leaf, LANGS)
-        check_words(lib, path, json.load(open(os.path.join(lib, path, 'work.json'), encoding='utf-8')), LANGS, G, clean, seen)
+        w = json.load(open(os.path.join(lib, path, 'work.json'), encoding='utf-8'))
+        check_words(lib, path, w, LANGS, G, clean, seen); check_marks(lib, path, w, LANGS, G, clean)
     check_hard(LANGS, seen)
     # store apps (library/apps.json): each app's shelves must exist on the shelf
     ap = os.path.join(lib, 'apps.json')

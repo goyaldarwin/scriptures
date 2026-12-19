@@ -1,7 +1,17 @@
 {
  "अम्भो": {
-  "hi": "‘अम्भः’ लोक — द्युलोकसे ऊपरका, (द्युलोकके) आश्रयवाला जलमय लोक / जल",
-  "en": "the world called Ambhas, beyond heaven and resting on it, holding the waters / water",
+  "senses": [
+   {
+    "id": 1,
+    "hi": "‘अम्भः’ लोक — द्युलोकसे ऊपरका, (द्युलोकके) आश्रयवाला जलमय लोक",
+    "en": "the world called Ambhas, beyond heaven and resting on it, holding the waters"
+   },
+   {
+    "id": 2,
+    "hi": "जल",
+    "en": "water"
+   }
+  ],
   "r": "अम्भस्",
   "g": "प्रथमा/द्वितीया एकवचन (अम्भः, संधिमें अम्भो)"
  },
@@ -40,20 +50,50 @@
   ]
  },
  "मरीचयः": {
-  "hi": "किरणें / ‘मरीचि’ लोक (अन्तरिक्ष)",
-  "en": "rays / the world called Marīci (the mid-air)",
+  "senses": [
+   {
+    "id": 1,
+    "hi": "किरणें",
+    "en": "rays"
+   },
+   {
+    "id": 2,
+    "hi": "‘मरीचि’ लोक (अन्तरिक्ष)",
+    "en": "the world called Marīci (the mid-air)"
+   }
+  ],
   "r": "मरीचि",
   "g": "प्रथमा बहुवचन"
  },
  "मरो": {
-  "hi": "‘मर’ लोक, मृत्युलोक (पृथ्वी) / मृत्यु",
-  "en": "the world called Mara, the world of death (the earth) / death",
+  "senses": [
+   {
+    "id": 1,
+    "hi": "‘मर’ लोक, मृत्युलोक (पृथ्वी)",
+    "en": "the world called Mara, the world of death (the earth)"
+   },
+   {
+    "id": 2,
+    "hi": "मृत्यु",
+    "en": "death"
+   }
+  ],
   "r": "मर",
   "g": "प्रथमा एकवचन (मरः, संधिमें मरो)"
  },
  "आपः": {
-  "hi": "जल, जलके देवता / ‘आपः’ लोक (पृथ्वीके नीचेका जललोक)",
-  "en": "the waters, the deity of the waters / the world called Āpaḥ (the waters below the earth)",
+  "senses": [
+   {
+    "id": 1,
+    "hi": "जल, जलके देवता",
+    "en": "the waters, the deity of the waters"
+   },
+   {
+    "id": 2,
+    "hi": "‘आपः’ लोक (पृथ्वीके नीचेका जललोक)",
+    "en": "the world called Āpaḥ (the waters below the earth)"
+   }
+  ],
   "r": "अप्",
   "g": "प्रथमा बहुवचन (स्त्रीलिंग)"
  },
@@ -109,8 +149,18 @@
   ]
  },
  "जूतिः": {
-  "hi": "वेग, प्रेरणा / मनकी आतुरता (रोग आदिसे होनेवाला दुःख)",
-  "en": "impulse, urge / distress of the mind (from illness and the like)",
+  "senses": [
+   {
+    "id": 1,
+    "hi": "वेग, प्रेरणा",
+    "en": "impulse, urge"
+   },
+   {
+    "id": 2,
+    "hi": "मनकी आतुरता (रोग आदिसे होनेवाला दुःख)",
+    "en": "distress of the mind (from illness and the like)"
+   }
+  ],
   "r": "जूति",
   "g": "प्रथमा एकवचन"
  }

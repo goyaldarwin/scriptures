@@ -40,6 +40,7 @@ Nothing is called a title.
 | Commentary | an explanation of a verse by a guru or ācārya |
 | Footnote | a remark that comes with a meaning or a commentary |
 | Note | only the reader's own note, kept on their device |
+| Mark | which of a word's numbered meanings it has at one place of a verse (`senses.json`); a place without one is not marked yet |
 
 ## Languages
 

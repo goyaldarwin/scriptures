@@ -42,10 +42,10 @@ def main():
     LANGS = json.load(open(os.path.join(lib, 'glossary', 'languages.json'), encoding='utf-8'))
     G = {}
     def gloss(lg):
-        if lg not in G: G[lg] = json.load(open(os.path.join(lib, 'glossary', lg + '.json'), encoding='utf-8'))
+        if lg not in G: G[lg] = jsonio.read_glossary(os.path.join(lib, 'glossary', lg + '.json'))
         return G[lg]
     sys.path.insert(0, os.path.join(REPO, 'tools')); import jsonio
-    OWN = jsonio.read_work_glossary(os.path.join(lib, path))   # the work's own senses (glossary.json, or one file per part)
+    OWN = {lg: {k: jsonio.joined(e) for k, e in D.items()} for lg, D in jsonio.read_work_glossary(os.path.join(lib, path)).items()}   # the work's own senses (glossary.json, or one file per part)
     mine = lambda lg: os.path.join(folder, 'meanings', lg, 'scriptures.json')   # our own meanings (tools/works/README.md)
     ours = {lg: json.load(open(mine(lg), encoding='utf-8')).get('m', {}) if os.path.exists(mine(lg)) else {} for lg in ('hi', 'en')}
 

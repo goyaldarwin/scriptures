@@ -1,7 +1,17 @@
 {
  "vaiśvadeva": {
-  "hi": "यहाँ, वैश्वदेव, तैत्तिरीय संहिताका चौथा काण्ड / सब देवताओंको अर्पित सोमका पात्र",
-  "en": "here, the Vaiśvadeva, the fourth kāṇḍa (book) of the Taittirīya Saṃhitā / a soma cup offered to all the gods",
+  "senses": [
+   {
+    "id": 1,
+    "hi": "यहाँ, वैश्वदेव, तैत्तिरीय संहिताका चौथा काण्ड",
+    "en": "here, the Vaiśvadeva, the fourth kāṇḍa (book) of the Taittirīya Saṃhitā"
+   },
+   {
+    "id": 2,
+    "hi": "सब देवताओंको अर्पित सोमका पात्र",
+    "en": "a soma cup offered to all the gods"
+   }
+  ],
   "hard": true
  },
  "adhipati": {
@@ -40,8 +50,18 @@
   "hard": true
  },
  "droṇa": {
-  "hi": "काठका पात्र / यहाँ, द्रोणकलश, सोमका बड़ा काठका पात्र",
-  "en": "a wooden vessel / here, in droṇa-kalaśa, the large wooden vessel for the soma",
+  "senses": [
+   {
+    "id": 1,
+    "hi": "काठका पात्र",
+    "en": "a wooden vessel"
+   },
+   {
+    "id": 2,
+    "hi": "यहाँ, द्रोणकलश, सोमका बड़ा काठका पात्र",
+    "en": "here, in droṇa-kalaśa, the large wooden vessel for the soma"
+   }
+  ],
   "hard": true
  },
  "gharma": {

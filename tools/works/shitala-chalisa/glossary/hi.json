@@ -30,8 +30,18 @@
   "hard": true
  },
  "वैशाख": {
-  "hi": "(‘वैशाख-सुनन्दन’) वैशाखनन्दन, गधेका एक नाम / वैशाख मास (अप्रैल–मई)",
-  "en": "(‘vaiśākha-sunandana’) Vaiśākhanandana, a name for the donkey / the month Vaiśākha (April–May)",
+  "senses": [
+   {
+    "id": 1,
+    "hi": "(‘वैशाख-सुनन्दन’) वैशाखनन्दन, गधेका एक नाम",
+    "en": "(‘vaiśākha-sunandana’) Vaiśākhanandana, a name for the donkey"
+   },
+   {
+    "id": 2,
+    "hi": "वैशाख मास (अप्रैल–मई)",
+    "en": "the month Vaiśākha (April–May)"
+   }
+  ],
   "g": "संज्ञा",
   "hard": true
  },

@@ -20,8 +20,18 @@
   "hard": true
  },
  "gopati": {
-  "hi": "गोपति, गौओंके स्वामी / पृथ्वीके स्वामी (गो: पृथ्वी)",
-  "en": "Gopati, lord of the cows / lord of the earth (go: the earth)",
+  "senses": [
+   {
+    "id": 1,
+    "hi": "गोपति, गौओंके स्वामी",
+    "en": "Gopati, lord of the cows"
+   },
+   {
+    "id": 2,
+    "hi": "पृथ्वीके स्वामी (गो: पृथ्वी)",
+    "en": "lord of the earth (go: the earth)"
+   }
+  ],
   "hard": true
  },
  "guha": {
@@ -55,8 +65,23 @@
   "hard": true
  },
  "madhu": {
-  "hi": "मधु, एक दैत्य, जिसे विष्णुने मारा (मधुसूदन) / मधु, शहद; मधुर (स्तोत्र १८) / मधु, यदुवंशके पूर्वज राजा (माधव, स्तोत्र ७८)",
-  "en": "Madhu, the demon slain by Viṣṇu (Madhusūdana) / honey, sweet (stotra 18) / Madhu, the Yādava forefather (Mādhava, stotra 78)",
+  "senses": [
+   {
+    "id": 1,
+    "hi": "मधु, एक दैत्य, जिसे विष्णुने मारा (मधुसूदन)",
+    "en": "Madhu, the demon slain by Viṣṇu (Madhusūdana)"
+   },
+   {
+    "id": 2,
+    "hi": "मधु, शहद; मधुर (स्तोत्र १८)",
+    "en": "honey, sweet (stotra 18)"
+   },
+   {
+    "id": 3,
+    "hi": "मधु, यदुवंशके पूर्वज राजा (माधव, स्तोत्र ७८)",
+    "en": "Madhu, the Yādava forefather (Mādhava, stotra 78)"
+   }
+  ],
   "hard": true
  },
  "manu": {
@@ -100,8 +125,18 @@
   "hard": true
  },
  "soma": {
-  "hi": "सोम, यज्ञमें अर्पित लताका रस / चन्द्रमा",
-  "en": "soma, the sacred plant and its juice offered in sacrifice / Soma, the moon",
+  "senses": [
+   {
+    "id": 1,
+    "hi": "सोम, यज्ञमें अर्पित लताका रस",
+    "en": "soma, the sacred plant and its juice offered in sacrifice"
+   },
+   {
+    "id": 2,
+    "hi": "चन्द्रमा",
+    "en": "Soma, the moon"
+   }
+  ],
   "hard": true
  },
  "suṣeṇa": {
@@ -125,13 +160,33 @@
   "hard": true
  },
  "vāsudeva": {
-  "hi": "वासुदेव, वसुदेवके पुत्र श्रीकृष्ण / सबमें बसनेवाले और सबको ढकनेवाले देव",
-  "en": "Vāsudeva, Kṛṣṇa, son of Vasudeva / the god who dwells in all and covers all",
+  "senses": [
+   {
+    "id": 1,
+    "hi": "वासुदेव, वसुदेवके पुत्र श्रीकृष्ण",
+    "en": "Vāsudeva, Kṛṣṇa, son of Vasudeva"
+   },
+   {
+    "id": 2,
+    "hi": "सबमें बसनेवाले और सबको ढकनेवाले देव",
+    "en": "the god who dwells in all and covers all"
+   }
+  ],
   "hard": true
  },
  "āśrama": {
-  "hi": "आश्रम, संसारमें भटकनेवालोंका विश्रामस्थल / जीवनकी अवस्था",
-  "en": "Āśrama, the resting place of those who wander in the world / a stage of life",
+  "senses": [
+   {
+    "id": 1,
+    "hi": "आश्रम, संसारमें भटकनेवालोंका विश्रामस्थल",
+    "en": "Āśrama, the resting place of those who wander in the world"
+   },
+   {
+    "id": 2,
+    "hi": "जीवनकी अवस्था",
+    "en": "a stage of life"
+   }
+  ],
   "hard": true
  },
  "śatrughna": {
