@@ -11,7 +11,7 @@
         mark, its line and our meaning: for the dictionary reader (briefs/word-marks-dictionary.md).
     python3 tools/meanings/word_marks.py revise OUT_DIR FILE.jsonl
         The dictionary reader's changes, one word a line: {"lang", "w", "senses": [the whole list, {"id", "hi", "en", "pa", "r",
-        "g"}], "merged": {"old number": number}, "marks": {"<work>/<verse>": {"<word or word@2>": number}}, "why"}. Writes the
+        "g"}], "work": the work whose own sense it is (none: the shared dictionary), "merged": {"old number": number}, "marks": {"<work>/<verse>": {"<word or word@2>": number}}, "why"}. Writes the
         shared dictionary, the batches' marks and the marks of works already done; refused where a number is dropped without
         "merged", a written-out meaning has no number at the end, or a mark names no meaning.
     python3 tools/meanings/word_marks.py again OUT_DIR
@@ -92,7 +92,7 @@ def source(wid, i, k):
     return memo[key]
 
 def index(out_dir):
-    """(language, key) of a shared entry → every place it is shown at: (file that holds the mark, verse as that file names it,
+    """(language, key, the work whose own sense it is or '') of an entry → every place it is shown at: (file that holds the mark, verse as that file names it,
     the word's name there)."""
     X = collections.defaultdict(list)
     for f in sorted(glob.glob(f'{out_dir}/batch-*.marks.json')) + sorted(glob.glob(f'{R}/tools/works/*/senses.json')):
@@ -100,7 +100,7 @@ def index(out_dir):
             wid, i = v.split('/', 1) if '/batch-' in f else (os.path.basename(os.path.dirname(f)), v)
             for k in m:
                 at = source(wid, i, k)
-                if at and not at[2]: X[at[:2]].append((f, v, k))
+                if at: X[(*at[:2], wid if at[2] else '')].append((f, v, k))
     return X
 
 def sites(out_dir, word):
@@ -116,7 +116,11 @@ def show(a):
         for lg in ('awa', 'hi', 'sa', 'pa', 'mr', 'bra'):
             e = J(f'{R}/library/glossary/{lg}.json').get(word)
             if e: print(f'{lg}:', json.dumps(e, ensure_ascii=False))
-        for f, v, k, s in sites(a.out, word):
+        S = list(sites(a.out, word)); n = collections.Counter()
+        if len(S) > 60: print(f'({len(S)} places: up to 12 of each mark)')
+        for f, v, k, s in S:
+            n[str(s)] += 1
+            if len(S) > 60 and n[str(s)] > 12 and not isinstance(s, str): continue
             wid, i = v.split('/', 1) if '/batch-' in f else (os.path.basename(os.path.dirname(f)), v)
             if wid not in CACHE:
                 path = J(f'{R}/tools/works/{wid}/work.json')['path']; CACHE[wid] = ({x['id']: x for x in J(f'{R}/library/{path}/work.json')['items']}, [jsonio.read_meanings(p)['m'] for p in sorted(glob.glob(f'{R}/library/{path}/meanings/*-scriptures.json'))])
@@ -128,16 +132,16 @@ def revise(a):
     D, files, bad = {}, {}, []; X = index(a.out)
     rows = [json.loads(l) for l in open(a.file, encoding='utf-8') if l.strip()]
     for r in rows:
-        lg, w = r['lang'], r['w']
-        if lg not in D: D[lg] = J(f'{R}/library/glossary/{lg}.json')
-        if w not in D[lg]: bad.append(f'{lg} {w}: not in the dictionary'); continue
-        old = D[lg][w]; S = r['senses']; merged = {int(k): int(v) for k, v in r.get('merged', {}).items()}; now = {s['id'] for s in S}
+        w, own = r['w'], r.get('work', ''); lg = r['lang']; d = f'{R}/tools/works/{own}/glossary/{lg}.json' if own else f'{R}/library/glossary/{lg}.json'
+        if d not in D: D[d] = J(d)
+        if w not in D[d]: bad.append(f'{lg} {w}: not in the dictionary'); continue
+        old = D[d][w]; S = r['senses']; merged = {int(k): int(v) for k, v in r.get('merged', {}).items()}; now = {s['id'] for s in S}
         lost = {s['id'] for s in jsonio.senses(old)} - now - set(merged)
         if lost or set(merged) & now or set(merged.values()) - now or len(now) != len(S): bad.append(f'{lg} {w}: numbers {sorted(lost)} dropped, or merged wrongly'); continue
         keep = {k: v for k, v in old.items() if k in ('p', 'hard')}; S = [{k: s[k] for k in ('id', *jsonio.SENSE) if s.get(k)} for s in S]
-        D[lg][w] = {'senses': S, **keep} if len(S) > 1 else {**{k: v for k, v in S[0].items() if k != 'id'}, **keep}
+        D[d][w] = {'senses': S, **keep} if len(S) > 1 else {**{k: v for k, v in S[0].items() if k != 'id'}, **keep}
         want = {(v, k): s for v, m in r.get('marks', {}).items() for k, s in m.items()}
-        for f, v, k in X[(lg, w)]:
+        for f, v, k in X[(lg, w, own)]:
             name = v if '/batch-' in f else os.path.basename(os.path.dirname(f)) + '/' + v
             n = want.pop((name, k), None); cur = files[f] if f in files else files.setdefault(f, J(f)); s = cur[v][k]
             if n is None: n = s if isinstance(s, str) else [merged.get(x, x) for x in s] if isinstance(s, list) else merged.get(s, s)
@@ -147,7 +151,9 @@ def revise(a):
             if len(S) == 1: del cur[v][k]
         bad += [f'{lg} {w}: {v} {k} is not a place' for v, k in want]
     if bad: sys.exit('\n'.join(bad))
-    for lg, d in D.items(): jsonio.dump_glossary(f'{R}/library/glossary/{lg}.json', d)
+    for d, E in D.items():
+        if open(d, encoding='utf-8').read(3) == '{\n ': json.dump(E, open(d, 'w', encoding='utf-8'), ensure_ascii=False, indent=1); open(d, 'a').write('\n')   # a work's own list, in its own layout
+        else: jsonio.dump_glossary(d, E)
     for f, m in files.items(): put(f, m)
     print(len(rows), 'words revised'); left = [f'{v} {k}: {s}' for f in glob.glob(f'{a.out}/batch-*.marks.json') for v, m in J(f).items() for k, s in m.items() if isinstance(s, str)]; print(len(left), 'places still without a number'); print('\n'.join(left))
 
