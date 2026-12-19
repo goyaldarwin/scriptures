@@ -10,12 +10,13 @@
  },
  "window": 6,
  "fill": 0,
- "placement": "anchors",
- "status": "review",
- "status_reason": {
-  "en": "starts from the transcript and MMS; not yet set by ear"
- },
+ "status": "published",
  "unsung": [
   "sh13a"
- ]
+ ],
+ "placement": "anchors",
+ "alignment": "none",
+ "alignment_reason": {
+  "en": "each pair of lines is sung twice and MMS takes the second singing; every start is set from 5-s windows (repair.md)"
+ }
 }
