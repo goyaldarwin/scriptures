@@ -43,7 +43,7 @@ def audio(wid, path):
     for f in sorted(glob.glob(os.path.join(LIB, path, 'audio', '*.json'))):
         a = j(f); d = os.path.join(WORKS, wid, 'audio', a['id']); src = j(os.path.join(d, 'source.json')) if os.path.exists(os.path.join(d, 'source.json')) else {}
         ready = [f for f in glob.glob(os.path.join(d, 'alignment', '*.json')) if not f.endswith('windows.json')]
-        how = 'taken from ' + src['take'] if src.get('take') else 'confirmed by the owner, no alignment: ' + src.get('alignment_reason', {}).get('en', '') if src.get('alignment') == 'none' else 'MMS' if os.path.exists(os.path.join(d, 'alignment.json')) else 'transcript; MMS run, not yet used: alignment/score.md' if ready else 'transcript'
+        how = 'taken from ' + src['take'] if src.get('take') else 'no alignment: ' + src.get('alignment_reason', {}).get('en', '') if src.get('alignment') == 'none' else 'MMS' if os.path.exists(os.path.join(d, 'alignment.json')) else 'transcript; MMS run, not yet used: alignment/score.md' if ready else 'transcript'
         own = len(a.get('confirmed') or [])
         out.append(f"{a['id']} ({how}{f', {own} confirmed' if own else ''}{', draft' if a.get('status') == 'draft' else ''}{', review' if src.get('status') == 'review' else ''})")
     return out
