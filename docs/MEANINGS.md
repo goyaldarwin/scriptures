@@ -6,11 +6,11 @@ Four things stand under a verse, each with its own work to do. This page says wh
 | | What it answers | Length | Where |
 |---|---|---|---|
 | **Meaning** | What does the verse say? | a line for each line | every verse |
-| **Bhav** (ਭਾਵ) | What is the whole shabad telling me? | one to three short sentences | a shabad of Sri Guru Granth Sahib, after its meaning, under its own name |
+| **Summary** (ਭਾਵ) | What is the whole shabad telling me? | one to three short sentences | a shabad of Sri Guru Granth Sahib; written and kept, not shown in the app |
 | **Footnote** | What does the verse take for granted that I do not know? (a person, a story, a custom, a belief, an event, a pun) | one to three short sentences | only where the meaning is not clear without it |
 | **Commentary** | What is the thought inside it, and how have the teachers read it? | 35 to 170 words | the Upaniṣads, the Vedic hymns, the Bhagavad Gītā, the Japji Sahib |
 
-A thing is said in one of them only: what the meaning says, the footnote does not repeat; what the footnote tells, the bhav does not retell. The reader can always tell the verse's words from ours: **the meaning holds only what the verse says or plainly implies; everything we draw from it stands apart, under the name Bhav, Footnotes or Commentary.**
+A thing is said in one of them only: what the meaning says, the footnote does not repeat; what the footnote tells, the summary does not retell. The reader can always tell the verse's words from ours: **the meaning holds only what the verse says or plainly implies; everything we draw from it stands apart, under its own name.**
 
 ## Rules all four share
 1. **Accuracy first.** From the original verse, its grammar, the dictionaries and its context; the commentaries are read to check, and a fact is never written from memory.
@@ -26,17 +26,18 @@ Why these rules: an exact meaning can still be a poor one. "ਸ਼ੂਮ ਨੇ 
 
 1. **Start from the Rahao** (ਰਹਾਉ): it holds the shabad's thought, and the other lines unfold it. In one sentence, for yourself, say what the shabad says; then write each line so that it does its part in that.
 2. **Show how the lines join.** Where a line is an example, a comparison, a reason, a contrast or an answer, the sentence says so: ਉਹ ਉਸ ਕੰਜੂਸ ਵਰਗਾ ਹੈ ਜਿਸ ਨੇ…, ਪਰ…, ਕਿਉਂਕਿ…, ਇਸੇ ਤਰ੍ਹਾਂ… / "He is like the miser who…", "but", "for", "in the same way". The link must be the shabad's own.
-3. **Let an image be seen.** A picture whose sense is lost today is said so that it is seen: ਤੁਹ ਛੜਨਾ is beating husks with no grain in them. What the picture stands for goes into the line only where the verse makes it plain; else into the bhav.
+3. **Let an image be seen.** A picture whose sense is lost today is said so that it is seen: ਤੁਹ ਛੜਨਾ is beating husks with no grain in them. What the picture stands for goes into the line only where the verse makes it plain; else into the summary.
 4. **Who speaks, to whom, about whom** is in the sentence, once, where it changes: the mind, God, a yogi, Maya spoken of as a woman.
 5. **Whole sentences, few brackets.** A word the line implies is written into the sentence. Brackets are for a term's short gloss, seldom.
 6. **Every word of the verse is in the meaning,** in the verse's order, one piece per line, and a piece reads as a sentence under its line.
 7. **Everyday words** (rule 2 above; the list for Punjabi: `tools/meanings/style.md` §13).
 
-## The bhav
+## The summary
+In Sri Guru Granth Sahib only: a shabad is a whole, and its thought can be said in a sentence; a story or a single śloka does not need it. It is kept in the work's `summary/<lang>/scriptures.json` (`{"about", "m": {verse id: text}}`), as footnotes and commentary have their own place (the owner: create it and store it; where and how to show it is for him to decide).
 1. One to three short sentences after a shabad: the thought of the Rahao, and what the pictures or the turns of the shabad have in common.
 2. **Only what this shabad says,** in plain words. It must stand on named lines of the shabad. No moral of ours, nothing from another shabad, no "the Guru teaches us that".
-3. It does not say the meaning again. If the meaning already says it all, there is no bhav.
-4. Where a reader could take a line wrongly, the bhav says what is meant (Ang 871: the woman is Maya, no woman is spoken of; Ang 196: pain is not praised).
+3. It does not say the meaning again. If the meaning already says it all, there is no summary.
+4. Where a reader could take a line wrongly, the summary says what is meant (Ang 871: the woman is Maya, no woman is spoken of; Ang 196: pain is not praised).
 5. Where the commentaries draw the thought differently, it keeps to what they share.
 
 ## Footnotes
@@ -50,7 +51,8 @@ Each step is one agent's, with its own brief in `tools/meanings/briefs/`; a late
 
 | | 1. Write | 2. Read and correct | 3. Copy audit | 4. Accuracy | 5. One voice |
 |---|---|---|---|---|---|
-| Meaning and bhav, Sri Guru Granth Sahib | `gurbani-writer.md` | `gurbani-reviewer.md` | `gurbani-copy-auditor.md` | `gurbani-accuracy-checker.md` | `gurbani-consistency.md` |
+| Meaning and summary, Sri Guru Granth Sahib | `gurbani-writer.md` | `gurbani-reviewer.md` | `gurbani-copy-auditor.md` | `gurbani-accuracy-checker.md` | `gurbani-consistency.md` |
+| Second look and summary, Sri Guru Granth Sahib | `gurbani-second-look-writer.md` | `gurbani-second-look-checker.md` | in steps 1 and 2 | in step 2 | `gurbani-consistency.md` |
 | Meaning, the Mānas | `manas-writer.md` | `manas-reviewer.md` | `manas-copy-auditor.md` | `manas-accuracy-checker.md` | `manas-consistency.md` |
 | Meaning, Sanskrit works | `sanskrit-writer.md` | `sanskrit-reviewer.md` | `sanskrit-copy-auditor.md` | `sanskrit-accuracy-checker.md` | `sanskrit-consistency.md` |
 | Footnotes, Gurbani | `footnote-writer.md` | `footnote-checker.md` | | in step 2: every source opened | |

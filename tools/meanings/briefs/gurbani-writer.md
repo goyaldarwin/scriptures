@@ -6,7 +6,7 @@ You are writing the Punjabi and English meanings, line by line, of a batch of sh
 **Before anything else:** `python3 tools/meanings/sanskrit_dict.py fetch && python3 tools/meanings/sanskrit_dict.py check` and `python3 tools/meanings/teeka.py fetch <scriptures-data checkout>` (the session names the checkout). If either fails, stop and report it.
 
 ## Read first (binding)
-0. `docs/MEANINGS.md`: what a meaning and a bhav are for, and their rules. **The fault to avoid: a line correct word for word that a Punjabi speaker must read twice.**
+0. `docs/MEANINGS.md`: what a meaning and a summary are for, and their rules. **The fault to avoid: a line correct word for word that a Punjabi speaker must read twice.**
 1. `tools/meanings/style.md`: §1, §2, **§12 (Gurbani)**, **§13 (Punjabi)**, §5 (English), §9.
 2. The voice to match, owner-approved: our Japji Sahib and Sukhmani Sahib meanings, `tools/works/japji-sahib/meanings/{pa,en}/scriptures.json` and `tools/works/sukhmani-sahib/meanings/{pa,en}/scriptures.json` (read several items in each), and the Granth's meanings already written (`tools/works/guru-granth-sahib/meanings/{pa,en}/scriptures.json`, if present): render a title, a refrain or a term as they already do.
 3. Your batch file `batch-NN.md`: the verses just before (context), then each verse with its id, type, writer and Ang, its lines numbered from 0 with their transliteration, and our Punjabi word meanings where we have them (often few: they are aids, not authority).
@@ -23,7 +23,7 @@ You are writing the Punjabi and English meanings, line by line, of a batch of sh
 2. **Then the words and their grammar.** Gurbani's endings decide the sense: aunkar ੁ on a masculine noun marks it singular (subject or object); sihari ਿ a locative, instrumental, a conjunct participle or a feminine; a verb's person, number and mood (ਕਰੇ, ਕਰਹਿ, ਕਰਿ; a command stays a command, a statement a statement); a negation kept. Look up every word you are not certain of (the materials above), the Darpan's ਪਦਅਰਥ for its grammar.
 3. **Draft the Punjabi and the English, one reading,** from the Gurmukhi (the Punjabi is never translated from your English). Then read the commentaries and the refs line by line to check your reading. Where a commentary reads a line otherwise, take the reading the grammar and the context bear out (the sense belongs to no one; their wording does), and record a genuine difference in your doubts file with your decision. A doubt is decided by you, never left in the meaning.
 4. **Read the Punjabi aloud, without the Gurmukhi beside it,** as someone in a village in Punjab who reads no commentaries. Every word known? Plain how each line follows from the last? Every picture seen? Change what is not. Then the English the same way, as someone who knows nothing of India. Then back to the Gurmukhi: every word of the line still there, nothing gained that it does not say.
-5. **The bhav** (`docs/MEANINGS.md`, "The bhav"): one to three short sentences on the whole shabad, Punjabi and English saying the same, or none where the meaning says it all.
+5. **The summary** (`docs/MEANINGS.md`, "The summary"): one to three short sentences on the whole shabad, Punjabi and English saying the same, or none where the meaning says it all.
 6. **Notes, few** (the owner: lines and few notes): only where a reader needs one to understand the line: a term whose Gurbani sense is not the everyday one (ਹੁਕਮੁ, ਸਬਦੁ, ਹਉਮੈ, ਸਹਜੁ, ਤੁਰੀਆ), an allusion (Dhru, Prahlad, Ajamal, the 68 tirathas, Dharam Rai and Chitr-Gupt, a story of the Puranas), a custom or belief of the time (sutak, the sacred thread, the pinds), an event behind the shabad (Babur's invasions), or a grammar point that decides the sense (`docs/PLAYBOOK.md` §4, "A context footnote"). One to three short sentences each, Punjabi and English saying the same. No sermon, no summary of what the lines already say, no conclusion the verse does not draw; a story of when a shabad was spoken only where the line needs it, and called tradition. A person, story or custom is explained, in the same words, at each shabad that needs it, since readers open single shabads; a term is not.
 
 ## Rules (style.md §12, §13, and these)
@@ -45,7 +45,7 @@ Your wording is your own. Check it: `python3 tools/meanings/overlap.py OUT/batch
 ## Output (in the batch folder; NN = your batch number)
 - `batch-NN.pa.json` and `batch-NN.en.json`: `{"<id>": ["<piece for line 0>", …]}` — exactly the ids of `batch-NN.ids`, in order; each list exactly as long as the verse's lines. UTF-8, `ensure_ascii=False`.
 - `batch-NN.notes.json` (may be `{}`): `{"<id>": {"pa": ["…"], "en": ["…"]}}`.
-- `batch-NN.bhav.json`: `{"<id>": {"pa": "…", "en": "…"}}`, only the shabads that have one.
+- `batch-NN.summary.json`: `{"<id>": {"pa": "…", "en": "…"}}`, only the shabads that have one.
 - `batch-NN.refrains.json`: `{"<Gurmukhi line or phrase>": {"pa": …, "en": …}}` (may be `{}`).
 - `batch-NN.doubts.jsonl` (may be empty): `{"id", "line", "issue", "our reading", "alternatives", "decided because"}`.
 - `batch-NN.words.jsonl` (may be empty): `{"id", "word", "current", "suggested": {"pa", "en"}, "reason"}` — a word meaning of `pa.json` that is wrong or lacks this line's sense.
