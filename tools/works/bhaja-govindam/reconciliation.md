@@ -37,6 +37,14 @@ Kept as printed: the line ends where two pādas are printed on one line by sandh
 यावद्वित्तोपार्जनसक्तस्तावन्निजपरिवारो रक्तः), so those verses have three lines; नित्यानित्य विवेकविचारम् (30) with its
 space; बिभ्यति (6), a plural form used of the wife, as the tradition reads it.
 
+## The recording by Madhvi Madhukar Jha
+`audio/madhvi-madhukar-jha/` (YouTube `yAoD5iNDu1A`), from its transcript. It does not change the text. Where it differs:
+- **Order:** 13अ is sung before 13; it has no time.
+- **32, 33** are sung after 31; they stay out of the text, and the track ends before them.
+- **Readings** (the printout's own variants, above): verse 7 परे ब्रह्मणि ("परे ब्रम्हानी"), verse 11 हित्वा ("हेद्वा"), verse 17
+  मुक्तिं न भजति ("मुखतिम नवजधे"), verse 26 भावय कोऽहम् ("तु रावबे…", as heard). The text keeps परमे, बुद्ध्वा, भजति न मुक्तिं and
+  पश्यति सोऽहम्.
+
 ## Divisions
 The topics follow the printout's introduction: verse 1, the refrain; 2–13, the Dvādaśa-mañjarikā; 14–27, the
 Caturdaśa-mañjarikā, which it ascribes verse by verse to fourteen disciples; 28–31, the closing verses (the printout

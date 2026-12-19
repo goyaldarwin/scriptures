@@ -1,0 +1,22 @@
+{
+ "id": "madhvi-madhukar-jha",
+ "work": "hinduism/stotra/shankaracharya/bhaja-govindam",
+ "type": "youtube",
+ "lang": "sa",
+ "order": 2,
+ "title": {
+  "hi": "माधवी मधुकर झा",
+  "en": "Madhvi Madhukar Jha"
+ },
+ "window": 6,
+ "fill": 0,
+ "status": "published",
+ "unsung": [
+  "sh13a"
+ ],
+ "placement": "anchors",
+ "alignment": "none",
+ "alignment_reason": {
+  "en": "each pair of lines is sung twice and MMS takes the second singing; every start is set from 5-s windows (repair.md)"
+ }
+}
