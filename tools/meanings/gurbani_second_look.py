@@ -110,6 +110,7 @@ def check(a):
             n = overlap_run(a1, b1)
             if n >= 10: bad.append(f'{i} {lg}: {n} words in a row shared with {k}')
             elif n >= 8: look.append(f'{i} {lg}: {n} words in a row shared with {k}')
+            elif overlap_run(' '.join(c.get(lg) or []), b1) >= 10: look.append(f'{i} {lg}: 10 words in a row shared with {k} where the kept lines are counted too (the export stops on it when the library carries {k})')
     for i, s in S.items():
         if i not in ids: bad.append(f'summary {i}: not in this batch')
         elif not (s.get('pa', '').strip() and s.get('en', '').strip()): bad.append(f'summary {i}: both languages, or none')
