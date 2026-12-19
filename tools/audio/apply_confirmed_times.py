@@ -1,4 +1,4 @@
-"""Apply audio starts the owner confirmed in the app (☰ › More settings › Audio timing › Send to the library).
+"""Apply audio starts the owner confirmed in the app (☰ › More settings › Audio timing › Publish).
 
 Usage:  python3 tools/audio/apply_confirmed_times.py <file with the GitHub issue body>
 The body carries one JSON block: {"path": "<library path of the work>", "source": "<audio source id>",

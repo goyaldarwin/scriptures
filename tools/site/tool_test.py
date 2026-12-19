@@ -11,6 +11,7 @@
 - A verse a recording does not sing (source.json "unsung") has no start in its published timings.
 - The app's fixed words are only in tools/site/strings.json: app.js has no T('…', '…') of two literals, the template no
   data-en, and every key either names is in the file.
+- Every document of docs/ has its place in the owners' table of docs/START-HERE.md, and every file the main documents name exists.
 """
 import ast, contextlib, glob, io, json, os, re, shutil, subprocess, sys, tempfile, tokenize
 HERE = os.path.dirname(os.path.abspath(__file__)); REPO = os.path.dirname(os.path.dirname(HERE))
@@ -298,6 +299,18 @@ def notes_and_commentaries():
             bad = [n for n in F.done() if not F.check(n, final=True, quiet=True)]
             check(f'{w}: every note in {d}/ has its facts, each with a source and checked', not bad, str(bad))
 
+def one_owner():
+    """docs/START-HERE.md says which document owns what (docs/PLAYBOOK.md §10): none is left out, and no pointer leads nowhere."""
+    table = open(os.path.join(REPO, 'docs', 'START-HERE.md'), encoding='utf-8').read().split('## Two repositories')[0]
+    names = [f'docs/{x}' + ('/' if os.path.isdir(os.path.join(REPO, 'docs', x)) else '') for x in sorted(os.listdir(os.path.join(REPO, 'docs')))]
+    lost = [n for n in names if f'`{n}`' not in table and n not in ('docs/START-HERE.md', 'docs/store/')]   # docs/store/: the listings, docs/APPS.md
+    check('every document has its place in the owners\' table', not lost, ', '.join(lost))
+    gone = []
+    for p in ['README.md', 'CLAUDE.md'] + [f'docs/{x}.md' for x in ('START-HERE', 'MEANINGS', 'PLAYBOOK', 'HOW-TO', 'LIBRARY', 'GLOSSARY', 'ROADMAP', 'APPS')] + ['tools/meanings/style.md', 'tools/audio/README.md', 'tools/README.md']:
+        for m in re.findall(r'`((?:docs|tools)/[\w./-]+\.(?:md|py|json|js))`', open(os.path.join(REPO, p), encoding='utf-8').read()):
+            if not os.path.exists(os.path.join(REPO, m)) and not m.startswith('docs/reviews/dictionary-doubts') and m != 'tools/site/breaking.json': gone.append(f'{p}: {m}')   # files that are there only while they hold something
+    check('every file the documents name exists', not gone, '; '.join(gone[:5]))
+
 if __name__ == '__main__':
-    notes_and_commentaries(); summaries(); alignment_job(); alignment_job_layout(); sparse_scripts(); meaning_files(); named_numbers(); one_word(); writers_names(); repair_by_rhythm(); voice_gaps(); hear_list(); unsung_untimed(); no_merge_marks(); fixed_texts()
+    notes_and_commentaries(); summaries(); alignment_job(); alignment_job_layout(); sparse_scripts(); meaning_files(); named_numbers(); one_word(); writers_names(); repair_by_rhythm(); voice_gaps(); hear_list(); unsung_untimed(); no_merge_marks(); fixed_texts(); one_owner()
     print(f'{"all tool tests passed" if not BAD else str(len(BAD)) + " tool tests FAILED"}'); sys.exit(1 if BAD else 0)

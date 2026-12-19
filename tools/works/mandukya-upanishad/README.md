@@ -24,3 +24,6 @@ The readers' introduction (`intro` in `library/index.json`, shown in ⓘ About t
 - Wikipedia, "Mandukya Upanishad" (https://en.wikipedia.org/wiki/Mandukya_Upanishad): Atharvaveda, twelve prose verses, the shortest, Om and the four states, Gaudapada's Karika, Shankara, the Muktika.
 - shlokam.org, "Mandukya Upanishad" (https://shlokam.org/text/mandukya-upanishad.htm): twelve verses, Gaudapada and Shankara as the foundation of Advaita.
 - The text itself and our meanings.
+
+## Permissions
+The text is in the public domain. It follows the owner's printout of sanskritdocuments.org; every choice is in `reconciliation.md`. The meanings are our own. Audio: SMVedroad (`mZTo8OEhRpc`).

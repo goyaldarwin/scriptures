@@ -1,6 +1,6 @@
 # Audio sources
 
-The website plays recordings from YouTube and highlights each verse as it is recited, so a reader can listen hands-free. An audio source therefore needs only the video ids and the time each verse starts. No audio is stored in the repository. To add a reciter, follow `docs/HOW-TO.md` → "Add a new audio source". The state of each work's recordings is in `docs/START-HERE.md`.
+The website plays recordings from YouTube and highlights each verse as it is recited, so a reader can listen hands-free. An audio source therefore needs only the video ids and the time each verse starts. No audio is stored in the repository. To add a reciter, follow `docs/HOW-TO.md` → "Add a new audio source". Each work's recordings are in `docs/WORKS.md`, what is left to hear in `docs/PENDING.md`.
 
 ## How the timings are made
 
@@ -21,7 +21,7 @@ The method as a whole (rough placement, exact starts, ends, finding and fixing e
 3. **`make_timings.py`**: takes each verse's first matched time, drops matches that go backwards, and fills short gaps (≤ 8 verses, or `source.json` → `fill`) by text length.
    - The first verses of a day are back-filled to the day's start.
    - Each recording's alignment is cached as `placement/<video id>.json`. Delete the cache to realign.
-   - `alignment.json` (starts from a forced aligner run on the known text, its lean against the owner's starts removed; how they were made and scored in `alignment.md`) replaces the transcript's matches where it has a start. The Mānas uses Meta's MMS aligner: on the owner's 637 starts confirmed it is within 1 s on 78% and more than 3 s off on 5%, against 46% and 34% for the transcript match (`tools/works/manas/audio/kamlesh-upadhyay/alignment.md`).
+   - `alignment.json` (starts from a forced aligner run on the known text, its lean against the owner's starts removed; how they were made and scored in `alignment.md`) replaces the transcript's matches where it has a start.
    - `repair.json` (hand-checked starts, with the evidence in `repair.md`) wins over the automatic match and the aligner; `confirmed.json` (times the owner confirmed in the app) wins over both. `confirmed-alignment-lines.json` (the lines of long verses he confirmed) wins over MMS's line times (`METHOD.md`, step 6). `to-hear.json` (`{why, ids}`) lists starts in doubt (e.g. where the aligner is unsure); they join the app's to-hear list (Next ▸) until the owner sets them, and no time changes.
    - Around the owner's times, `ordering_forward_only.py` places the other verses again so that starts never go backwards. The app applies the same rule (`buildAudio` in `tools/site/app.js`), and `tools/site/ux_test.py` checks that both agree.
    - With `"estimate": true` and no transcript, the verses are spread over the recording by text length, as a starting point for confirming times.

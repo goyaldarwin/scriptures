@@ -25,3 +25,6 @@ One part. Items `sh1`–`sh13`, `sh13a`, `sh14`–`sh31` (type `shloka`), each i
 The readers' introduction (`intro` in `library/index.json`, shown in ⓘ About this work) states only what these support:
 - The owner's printout of sanskritdocuments.org, भज गोविन्दम् (scriptures-data …/bhaja-govindam/printouts/sanskritdocuments/bhajagovindam.pdf): the author, the name Moha Mudgar, the Kashi story, the Dwadasha- and Chaturdasha-manjarika and their attribution (with its own caution), 31 verses.
 - The text itself: verse 1 (our meaning, paraphrased in the quotation).
+
+## Permissions
+(Ādi Śaṅkarācārya). The text is in the public domain. It follows the owner's printout of sanskritdocuments.org (*भज गोविन्दम्*), checked against the recording; every choice is in `reconciliation.md`. Our own Hindi and English meanings are the default. The second English source is copied from that printout (same terms as above); it is included for personal study, and permission has not been requested. Audio: Chinmaya Mission Boston (`xrNOEva86pA`), Madhvi Madhukar Jha (`yAoD5iNDu1A`).

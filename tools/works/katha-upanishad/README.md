@@ -33,3 +33,6 @@ Rebuild: `python3 tools/works/katha-upanishad/source/settle.py && python3 tools/
 The readers' introduction (`intro` in `library/index.json`, shown in ⓘ About this work) states only what these support:
 - The owner's book: Swami Gurubhaktananda, Katha Upanishad — A Leap into the Beyond (with Shankara's bhashya), scriptures-data …/katha-upanishad/books/sandeepany/: the story of Nachiketa, the three boons, preyas and shreyas, the structure.
 - The text itself and our valli titles (the chariot and "arise, awake" in 1.3).
+
+## Permissions
+The text is in the public domain. It is taken from the IAST of the owner's book, Swami Gurubhaktananda, *Katha Upanishad — A Leap into the Beyond* (The Sandeepany Experience), and checked against shlokam.org; every choice is in `reconciliation.md`. The meanings are our own; the book's prose is not included. Audio: SMVedroad (`NQhdLn7FHwA`).
