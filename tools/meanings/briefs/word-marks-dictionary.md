@@ -13,4 +13,4 @@ For each word: `python3 tools/meanings/word_marks.py show OUT_DIR <word> …` pr
 - **Roots:** when you write a word's list, give `r` (and `g`, where it is there) to each meaning that has it, its own and only where you are sure; leave it out otherwise.
 - Every written-out meaning ends with a number. A proposal you do not agree with gets the number you think right, with the reason in `why`.
 
-Change nothing in the repository yourself. Report: words changed, anything left for the session, and every meaning of a line you think is wrong.
+A meaning only one work has in its own list (`"work": "<work>"`) is changed there. Change nothing in the repository yourself. Report: words changed, anything left for the session, and every meaning of a line you think is wrong.
