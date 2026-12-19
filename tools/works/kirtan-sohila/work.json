@@ -3,19 +3,23 @@
  "path": "sikhism/gurbani/kirtan-sohila",
  "title": {
   "hi": "कीर्तन सोहिला",
-  "en": "Kirtan Sohila"
+  "en": "Kirtan Sohila",
+  "pa": "ਕੀਰਤਨ ਸੋਹਿਲਾ"
  },
  "by": {
   "hi": "गुरु नानक देव जी, गुरु रामदास जी, गुरु अर्जन देव जी",
-  "en": "Guru Nanak Dev Ji, Guru Ram Das Ji, Guru Arjan Dev Ji"
+  "en": "Guru Nanak Dev Ji, Guru Ram Das Ji, Guru Arjan Dev Ji",
+  "pa": "ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ, ਗੁਰੂ ਰਾਮਦਾਸ ਜੀ, ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ"
  },
  "edition": {
   "hi": "श्री गुरु ग्रन्थ साहिब, अंग १२–१३ · शबद ओएस डेटाबेस",
-  "en": "Sri Guru Granth Sahib, Ang 12–13 · Shabad OS database"
+  "en": "Sri Guru Granth Sahib, Ang 12–13 · Shabad OS database",
+  "pa": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ, ਅੰਗ 12–13 · Shabad OS ਡਾਟਾਬੇਸ"
  },
  "from": {
   "hi": "श्री गुरु ग्रन्थ साहिब, अंग १२–१३",
-  "en": "Sri Guru Granth Sahib, Ang 12–13"
+  "en": "Sri Guru Granth Sahib, Ang 12–13",
+  "pa": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ, ਅੰਗ 12–13"
  },
  "cite": {
   "by": [

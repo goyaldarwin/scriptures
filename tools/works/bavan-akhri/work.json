@@ -3,19 +3,23 @@
  "path": "sikhism/gurbani/guru-arjan-dev/bavan-akhri",
  "title": {
   "hi": "बावन अखरी",
-  "en": "Bavan Akhri"
+  "en": "Bavan Akhri",
+  "pa": "ਬਾਵਨ ਅਖਰੀ"
  },
  "by": {
   "hi": "गुरु अर्जन देव जी",
-  "en": "Guru Arjan Dev Ji"
+  "en": "Guru Arjan Dev Ji",
+  "pa": "ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ"
  },
  "edition": {
   "hi": "श्री गुरु ग्रन्थ साहिब, अंग २५०–२६२ · शबद ओएस डेटाबेस",
-  "en": "Sri Guru Granth Sahib, Ang 250–262 · Shabad OS database"
+  "en": "Sri Guru Granth Sahib, Ang 250–262 · Shabad OS database",
+  "pa": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ, ਅੰਗ 250–262 · Shabad OS ਡਾਟਾਬੇਸ"
  },
  "from": {
   "hi": "श्री गुरु ग्रन्थ साहिब, अंग २५०–२६२",
-  "en": "Sri Guru Granth Sahib, Ang 250–262"
+  "en": "Sri Guru Granth Sahib, Ang 250–262",
+  "pa": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ, ਅੰਗ 250–262"
  },
  "cite": {
   "by": [

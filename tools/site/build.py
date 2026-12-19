@@ -77,7 +77,7 @@ def _strings_problems():
         if v.get('parent') and v['parent'] not in PLACES: bad.append(f'place "{p}": its parent "{v["parent"]}" is not a place')
     for k, v in STRS.items():
         if not re.fullmatch(r'[a-z]+(_[a-z0-9]+)*', k): bad.append(f'"{k}": a key is lower-case whole words joined by _')
-        for l in ('hi', 'en'):
+        for l in ('hi', 'en', 'pa'):   # the app speaks all three (docs/PLAYBOOK.md §7)
             if not isinstance(v.get(l), str) or not v[l]: bad.append(f'"{k}": it has no {l}')
         used = v.get('used') or []
         if not used: bad.append(f'"{k}": "used" names no place')
@@ -86,6 +86,9 @@ def _strings_problems():
         if not any(k.startswith(u + '_') for u in used + ['common']): bad.append(f'"{k}": its key begins with none of its places ({", ".join(used)}) nor common_')
         if isinstance(v.get('hi'), str) and isinstance(v.get('en'), str) and sorted(re.findall(r'\{(\w+)\}', v['hi'])) != sorted(re.findall(r'\{(\w+)\}', v['en'])):
             bad.append(f'"{k}": its Hindi and English have different {{slots}}')
+        if isinstance(v.get('pa'), str) and isinstance(v.get('en'), str) and (sorted(re.findall(r'\{(\w+)\}', v['pa'])) != sorted(re.findall(r'\{(\w+)\}', v['en'])) or [v['pa'][:1] == ' ', v['pa'][-1:] == ' '] != [v['en'][:1] == ' ', v['en'][-1:] == ' ']):
+            bad.append(f'"{k}": its Punjabi has other {{slots}} than the English, or not its spaces at the ends')
+        if isinstance(v.get('pa'), str) and k != 'header_language_hindi' and re.search('[\u0900-\u0963]', v['pa'].replace('हिं', '')): bad.append(f'"{k}": its Punjabi holds Devanagari letters')
     allowed = [set(a['keys']) for a in STRINGS.get('allow_same_en', []) if a.get('why')]
     by_en, by_both = {}, {}
     for k, v in STRS.items():
@@ -119,7 +122,7 @@ def _strings_problems():
 _bad = _strings_problems()
 if _bad: sys.exit('STRINGS PROBLEM (tools/site/strings.json, docs/PLAYBOOK.md §7):\n  ' + '\n  '.join(_bad[:40]) + (f'\n  … and {len(_bad) - 40} more' if len(_bad) > 40 else ''))
 if app.count("'%STRINGS%'") != 1: sys.exit('APP PROBLEM: tools/site/app.js must hold the placeholder \'%STRINGS%\' once')
-app = app.replace("'%STRINGS%'", json.dumps({k: {'hi': v['hi'], 'en': v['en']} for k, v in sorted(STRS.items())}, ensure_ascii=False, separators=(',', ':')))
+app = app.replace("'%STRINGS%'", json.dumps({k: {'hi': v['hi'], 'en': v['en'], 'pa': v['pa']} for k, v in sorted(STRS.items())}, ensure_ascii=False, separators=(',', ':')))
 # docs/GLOSSARY.md › The app's places: made from strings.json › places, between its markers; never edited by hand
 _GL = os.path.join(ROOT, 'docs', 'GLOSSARY.md'); _gl = open(_GL, encoding='utf-8').read()
 _A, _Z = '<!-- places: made by tools/site/build.py from tools/site/strings.json; do not edit -->', '<!-- /places -->'

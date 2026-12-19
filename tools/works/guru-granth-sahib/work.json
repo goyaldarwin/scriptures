@@ -3,15 +3,18 @@
  "path": "sikhism/gurbani/guru-granth-sahib",
  "title": {
   "hi": "श्री गुरु ग्रन्थ साहिब",
-  "en": "Sri Guru Granth Sahib"
+  "en": "Sri Guru Granth Sahib",
+  "pa": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ"
  },
  "by": {
   "hi": "छह गुरु साहिबान, भगत और भट्ट",
-  "en": "Six Sikh Gurus, Bhagats and Bhatts"
+  "en": "Six Sikh Gurus, Bhagats and Bhatts",
+  "pa": "ਛੇ ਗੁਰੂ ਸਾਹਿਬਾਨ, ਭਗਤ ਅਤੇ ਭੱਟ"
  },
  "edition": {
   "hi": "१,४३० अंग · शबद ओएस डेटाबेस",
-  "en": "1,430 Angs · Shabad OS database"
+  "en": "1,430 Angs · Shabad OS database",
+  "pa": "1,430 ਅੰਗ · Shabad OS ਡਾਟਾਬੇਸ"
  },
  "load": "parts",
  "include": [

@@ -24,7 +24,7 @@
 [hidden]{display:none!important}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;background:var(--bg);color:var(--ink)}
-#pages{--dev:'NSDevR','Noto Serif Devanagari','Nirmala UI','Mangal',serif;--lat:'NSDevR','Literata','TrLat','Georgia',serif;font-family:var(--dev)}   /* beside a verse: 10% larger, not 20% (build.py, READ_ADJUST) */
+#pages,#sheetBody.beside{--dev:'NSDevR','Noto Serif Devanagari','Nirmala UI','Mangal',serif;--lat:'NSDevR','Literata','TrLat','Georgia',serif;font-family:var(--dev)}   /* beside a verse: 10% larger, not 20% (build.py, READ_ADJUST) */
 body{font-family:var(--dev);font-size:16px;line-height:1.6;min-height:100vh;overscroll-behavior-y:contain}
 button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
 input,textarea,select{font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:10px 12px;width:100%}
@@ -120,7 +120,7 @@ body.timing .verse.tohear{box-shadow:inset 3px 0 0 var(--saffron)}.thear{margin:
 .tr{font-family:'TrLat','NSDev',var(--lat);font-style:italic;font-size:calc(var(--mean-size) * .85);color:var(--muted);text-align:center;margin-top:4px;line-height:1.5}
 .lyr{display:flex;border:1px solid var(--rule);border-radius:16px;overflow:hidden;flex:none}
 .lyr button{padding:0 9px;min-height:32px;font-size:15px;color:var(--muted)}
-.lyr button+button{border-left:1px solid var(--rule)}
+.lyr button:not([hidden])~button{border-left:1px solid var(--rule)}
 .lyr button.on{background:var(--indigo-soft);color:var(--indigo);font-weight:700}.lyr .lrec svg{width:19px;height:19px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linejoin:round;display:block}
 .vend{position:absolute;right:-25px;bottom:0;height:calc(var(--verse-size) * 1.6);display:flex;align-items:center;line-height:1}
 .vsp{display:inline-block;width:64px}
@@ -389,6 +389,7 @@ input[type=checkbox],input[type=radio],input[type=range]{accent-color:var(--indi
 .bar .hback.off{visibility:hidden}
 .bar .wrap{gap:4px}
 @media (max-width:400px){.bar .sz button{padding:0 8px}.bar .lyr button{padding:0 6px}.bar .ib{width:36px}.bar .libbtn{font-size:14px;padding:6px 2px}}
+@media (max-width:370px){.bar .sz button{padding:0 6px}.bar .lyr button{padding:0 5px}.bar .ib{width:34px}}
 .crumbrow{flex:1;min-width:0;display:flex;gap:2px;align-items:center;overflow-x:auto;white-space:nowrap;font-size:14.5px;scrollbar-width:none}.crumbrow::-webkit-scrollbar{display:none}.crumbrow .ib{padding:0;color:var(--indigo)}.sw .shn{font-weight:600;color:var(--indigo)}.sw .shn.dev{font-family:var(--dev)}.crumbrow button{color:var(--indigo);padding:2px 2px}.crumbrow .sep{color:var(--muted)}.crumbrow .cur{color:var(--ink,inherit);font-weight:700}
 .zoomable{zoom:var(--ui-zoom,1)}
 .bar .ib svg{stroke:var(--indigo)}

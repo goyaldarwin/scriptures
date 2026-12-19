@@ -3,19 +3,23 @@
  "path": "sikhism/gurbani/guru-tegh-bahadur/salok-mahala-9",
  "title": {
   "hi": "सलोक महला ९",
-  "en": "Salok Mahala 9"
+  "en": "Salok Mahala 9",
+  "pa": "ਸਲੋਕ ਮਹਲਾ ੯"
  },
  "by": {
   "hi": "गुरु तेग़ बहादुर जी",
-  "en": "Guru Tegh Bahadur Ji"
+  "en": "Guru Tegh Bahadur Ji",
+  "pa": "ਗੁਰੂ ਤੇਗ਼ ਬਹਾਦਰ ਜੀ"
  },
  "edition": {
   "hi": "श्री गुरु ग्रन्थ साहिब, अंग १४२६–१४२९ · शबद ओएस डेटाबेस",
-  "en": "Sri Guru Granth Sahib, Ang 1426–1429 · Shabad OS database"
+  "en": "Sri Guru Granth Sahib, Ang 1426–1429 · Shabad OS database",
+  "pa": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ, ਅੰਗ 1426–1429 · Shabad OS ਡਾਟਾਬੇਸ"
  },
  "from": {
   "hi": "श्री गुरु ग्रन्थ साहिब, अंग १४२६–१४२९",
-  "en": "Sri Guru Granth Sahib, Ang 1426–1429"
+  "en": "Sri Guru Granth Sahib, Ang 1426–1429",
+  "pa": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ, ਅੰਗ 1426–1429"
  },
  "cite": {
   "by": [

@@ -150,7 +150,8 @@ def check_work(lib, leaf, LANGS):
     if RULES.get('verse_has_no_comma'):
         bad = [x['id'] for x in items if any(',' in l for l in x['v'])]
         _need(not bad, f"{name}: an āratī's verse has no comma (a pause is a space): {bad[:5]}")
-    _need('title' not in leaf or leaf['title'] == w.get('title'), f"{name}: the shelf title {leaf.get('title')} ≠ work.json title {w.get('title')}")
+    own = w.get('title') or {}   # the shelf's title is in Punjabi too; the work's own file where the work itself is (Gurbani)
+    _need('title' not in leaf or {k: v for k, v in leaf['title'].items() if k != 'pa' or 'pa' in own} == own, f"{name}: the shelf title {leaf.get('title')} ≠ work.json title {w.get('title')}")
     # English titles and labels are in plain, common Indian English (Shri Ram, Sundarkand, Hanuman Chalisa); the marks of IAST
     # belong in the transliteration and the meanings (docs/PLAYBOOK.md)
     MARK = re.compile('[À-ÖØ-öø-ɏḀ-ỿ]')
@@ -396,7 +397,7 @@ def check_gurbani(g, GURUS):   # GURUS: the Gurus' ids in their order (the shelf
     def bani(w, by=None):
         M = json.load(open(os.path.join(WORKS, w['work'], 'work.json'), encoding='utf-8'))
         _need(not os.path.isdir(os.path.join(WORKS, w['work'], 'meanings', 'hi')), f"tools/works/{w['work']}/meanings/hi: Gurbani's meanings are Punjabi and English, no Hindi (the owner; docs/PLAYBOOK.md §4)")
-        if by: _need({k: M['by'].get(k) for k in ('hi', 'en')} == by, f"tools/works/{w['work']}/work.json: a bani on a Guru's shelf is by that Guru ({by['en']!r}), not {M['by'].get('en')!r}")
+        if by: _need({k: M['by'].get(k) for k in by} == by, f"tools/works/{w['work']}/work.json: a bani on a Guru's shelf is by that Guru ({by['en']!r}), not {M['by'].get('en')!r}")
         else: _need(', ' in M['by']['en'], f"tools/works/{w['work']}/work.json: a bani beside Sri Guru Granth Sahib is one of several Gurus, its by naming them; one Guru's bani goes on his shelf ({M['by']['en']!r})")
         a, b = angs(w); r = (a, b) if a != b else (a,)
         want = {'hi': 'श्री गुरु ग्रन्थ साहिब, अंग ' + '–'.join(map(dev, r)), 'en': 'Sri Guru Granth Sahib, Ang ' + '–'.join(map(str, r))}
@@ -499,6 +500,15 @@ def prepare(lib):
             for n in g.get('children', []):
                 _need('shelf' not in n, f"shelf: only a genre has shelf ({t['id']}/{g['id']}/{n['id']})")
     check_classes(shelf)
+    # the app speaks Punjabi too (docs/PLAYBOOK.md §7): every name and line on the shelf is written in hi, en and pa, with no Devanagari in
+    # the Punjabi; a Gurbani work's own page as well (its edition and its introduction)
+    def three(n, gur):
+        gur = gur or n['id'] == 'gurbani'
+        for f in ('title', 'by', 'desc') + (('edition',) if gur else ()):
+            v = n.get(f); _need(not isinstance(v, dict) or (v.get('pa') and not re.search('[\u0900-\u0963]', v['pa'])), f"shelf: {n['id']}: {f} needs its Punjabi (\"pa\"), in Gurmukhi")
+        if gur and n.get('intro'): _need(len(n['intro'].get('pa') or []) == len(n['intro']['en']), f"shelf: {n['id']}: the introduction needs its Punjabi (\"pa\"), paragraph by paragraph")
+        for c in n.get('children', []): three(c, gur)
+    for t in shelf: three(t, False)
     folders = check_folders()
     # one word for one thing (docs/PLAYBOOK.md §7): a verse type has the same name and short tag in every work that declares it
     TY, TYP = {}, {}

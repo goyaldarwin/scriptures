@@ -28,6 +28,7 @@ sys.path.insert(0, os.path.join(REPO, 'tools', 'text')); import standard, cite
 OUR_TITLE = {'hi': {'hi': 'भावार्थ — शास्त्र', 'en': 'Hindi meaning — Scriptures'},
              'en': {'hi': 'अंग्रेज़ी अर्थ — शास्त्र', 'en': 'English meaning — Scriptures'},
              'pa': {'hi': 'पंजाबी अर्थ — शास्त्र', 'en': 'Punjabi meaning — Scriptures'}}
+OUR_PA = {'cm': 'ਵਿਆਖਿਆ — ਧਰਮ ਗ੍ਰੰਥ', 'pa': 'ਪੰਜਾਬੀ ਅਰਥ — ਧਰਮ ਗ੍ਰੰਥ', 'en': 'ਅੰਗਰੇਜ਼ੀ ਅਰਥ — ਧਰਮ ਗ੍ਰੰਥ', 'hi': 'ਹਿੰਦੀ ਅਰਥ — ਧਰਮ ਗ੍ਰੰਥ'}
 BUILD_ONLY = {'path', 'include', 'topics'}   # manifest keys that steer the export and are not copied into work.json
 
 class WorkError(Exception): pass
@@ -239,6 +240,7 @@ def export(wid, lib):
                 m[i] = [t] + ([D['footnotes'][i]] if i in D.get('footnotes', {}) else [])
                 if pcs: p[i] = pcs
             title = D.get('title') or (OUR_TITLE.get(lg) if src == 'scriptures' and not CM else None)
+            if title and WP.startswith('sikhism/') and src == 'scriptures': title = dict(title, pa=OUR_PA['cm' if CM else lg])   # Gurbani's own pages are in Punjabi too
             if not title:   # a source with no entries of its own: the same source of the work its verses come from
                 title = next((tf[sid]['title'] for tf in taken_from.values() if sid in tf), None)
             if not m and not mine and taken:   # a source of taken verses whose work has none for them yet (the Granth's Ramkali):

@@ -3,19 +3,23 @@
  "path": "sikhism/gurbani/guru-ram-das/lavan",
  "title": {
   "hi": "लावां",
-  "en": "Lavan"
+  "en": "Lavan",
+  "pa": "ਲਾਵਾਂ"
  },
  "by": {
   "hi": "गुरु रामदास जी",
-  "en": "Guru Ram Das Ji"
+  "en": "Guru Ram Das Ji",
+  "pa": "ਗੁਰੂ ਰਾਮਦਾਸ ਜੀ"
  },
  "edition": {
   "hi": "श्री गुरु ग्रन्थ साहिब, अंग ७७३–७७४ · शबद ओएस डेटाबेस",
-  "en": "Sri Guru Granth Sahib, Ang 773–774 · Shabad OS database"
+  "en": "Sri Guru Granth Sahib, Ang 773–774 · Shabad OS database",
+  "pa": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ, ਅੰਗ 773–774 · Shabad OS ਡਾਟਾਬੇਸ"
  },
  "from": {
   "hi": "श्री गुरु ग्रन्थ साहिब, अंग ७७३–७७४",
-  "en": "Sri Guru Granth Sahib, Ang 773–774"
+  "en": "Sri Guru Granth Sahib, Ang 773–774",
+  "pa": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ, ਅੰਗ 773–774"
  },
  "cite": {
   "by": [

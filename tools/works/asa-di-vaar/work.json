@@ -3,19 +3,23 @@
  "path": "sikhism/gurbani/guru-nanak-dev/asa-di-vaar",
  "title": {
   "hi": "आसा दी वार",
-  "en": "Asa Di Vaar"
+  "en": "Asa Di Vaar",
+  "pa": "ਆਸਾ ਦੀ ਵਾਰ"
  },
  "by": {
   "hi": "गुरु नानक देव जी",
-  "en": "Guru Nanak Dev Ji"
+  "en": "Guru Nanak Dev Ji",
+  "pa": "ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ"
  },
  "edition": {
   "hi": "श्री गुरु ग्रन्थ साहिब, अंग ४६२–४७५ · शबद ओएस डेटाबेस",
-  "en": "Sri Guru Granth Sahib, Ang 462–475 · Shabad OS database"
+  "en": "Sri Guru Granth Sahib, Ang 462–475 · Shabad OS database",
+  "pa": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ, ਅੰਗ 462–475 · Shabad OS ਡਾਟਾਬੇਸ"
  },
  "from": {
   "hi": "श्री गुरु ग्रन्थ साहिब, अंग ४६२–४७५",
-  "en": "Sri Guru Granth Sahib, Ang 462–475"
+  "en": "Sri Guru Granth Sahib, Ang 462–475",
+  "pa": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ, ਅੰਗ 462–475"
  },
  "cite": {
   "by": [

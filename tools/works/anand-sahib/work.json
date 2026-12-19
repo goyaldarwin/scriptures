@@ -3,19 +3,23 @@
  "path": "sikhism/gurbani/guru-amar-das/anand-sahib",
  "title": {
   "hi": "अनंद साहिब",
-  "en": "Anand Sahib"
+  "en": "Anand Sahib",
+  "pa": "ਅਨੰਦ ਸਾਹਿਬ"
  },
  "by": {
   "hi": "गुरु अमरदास जी",
-  "en": "Guru Amar Das Ji"
+  "en": "Guru Amar Das Ji",
+  "pa": "ਗੁਰੂ ਅਮਰਦਾਸ ਜੀ"
  },
  "edition": {
   "hi": "श्री गुरु ग्रन्थ साहिब, अंग ९१७–९२२ · शबद ओएस डेटाबेस",
-  "en": "Sri Guru Granth Sahib, Ang 917–922 · Shabad OS database"
+  "en": "Sri Guru Granth Sahib, Ang 917–922 · Shabad OS database",
+  "pa": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ, ਅੰਗ 917–922 · Shabad OS ਡਾਟਾਬੇਸ"
  },
  "from": {
   "hi": "श्री गुरु ग्रन्थ साहिब, अंग ९१७–९२२",
-  "en": "Sri Guru Granth Sahib, Ang 917–922"
+  "en": "Sri Guru Granth Sahib, Ang 917–922",
+  "pa": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ, ਅੰਗ 917–922"
  },
  "cite": {
   "by": [

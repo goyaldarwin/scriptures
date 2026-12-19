@@ -3,19 +3,23 @@
  "path": "sikhism/gurbani/guru-arjan-dev/shabad-hazare",
  "title": {
   "hi": "शबद हज़ारे",
-  "en": "Shabad Hazare"
+  "en": "Shabad Hazare",
+  "pa": "ਸ਼ਬਦ ਹਜ਼ਾਰੇ"
  },
  "by": {
   "hi": "गुरु अर्जन देव जी",
-  "en": "Guru Arjan Dev Ji"
+  "en": "Guru Arjan Dev Ji",
+  "pa": "ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ"
  },
  "edition": {
   "hi": "श्री गुरु ग्रन्थ साहिब, अंग ९६–९७ · शबद ओएस डेटाबेस",
-  "en": "Sri Guru Granth Sahib, Ang 96–97 · Shabad OS database"
+  "en": "Sri Guru Granth Sahib, Ang 96–97 · Shabad OS database",
+  "pa": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ, ਅੰਗ 96–97 · Shabad OS ਡਾਟਾਬੇਸ"
  },
  "from": {
   "hi": "श्री गुरु ग्रन्थ साहिब, अंग ९६–९७",
-  "en": "Sri Guru Granth Sahib, Ang 96–97"
+  "en": "Sri Guru Granth Sahib, Ang 96–97",
+  "pa": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ, ਅੰਗ 96–97"
  },
  "cite": {
   "by": [

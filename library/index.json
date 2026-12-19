@@ -3,32 +3,37 @@
   "id": "hinduism",
   "title": {
    "hi": "हिन्दू धर्म",
-   "en": "Hinduism"
+   "en": "Hinduism",
+   "pa": "ਹਿੰਦੂ ਧਰਮ"
   },
   "desc": {
    "hi": "सनातन धर्म",
-   "en": "Sanatan Dharma"
+   "en": "Sanatan Dharma",
+   "pa": "ਸਨਾਤਨ ਧਰਮ"
   },
   "children": [
    {
     "id": "veda",
     "title": {
      "hi": "वेद",
-     "en": "Vedas"
+     "en": "Vedas",
+     "pa": "ਵੇਦ"
     },
     "children": [
      {
       "id": "rigveda",
       "title": {
        "hi": "ऋग्वेद",
-       "en": "Rigveda"
+       "en": "Rigveda",
+       "pa": "ਰਿਗਵੇਦ"
       },
       "children": [
        {
         "id": "samhita",
         "title": {
          "hi": "संहिता",
-         "en": "Samhita"
+         "en": "Samhita",
+         "pa": "ਸੰਹਿਤਾ"
         },
         "children": [
          {
@@ -37,11 +42,13 @@
           "path": "hinduism/veda/rigveda/samhita/shri-suktam",
           "title": {
            "hi": "श्रीसूक्तम्",
-           "en": "Shri Suktam"
+           "en": "Shri Suktam",
+           "pa": "ਸ੍ਰੀ ਸੂਕਤਮ"
           },
           "by": {
            "hi": "ऋग्वेद, खिल २.६",
-           "en": "Rigveda, khila 2.6"
+           "en": "Rigveda, khila 2.6",
+           "pa": "ਰਿਗਵੇਦ, ਖਿਲ 2.6"
           },
           "edition": {
            "hi": "श्लोकम् (shlokam.org)",
@@ -49,7 +56,8 @@
           },
           "desc": {
            "hi": "लक्ष्मीका आवाहन · १५ मन्त्र · फलश्रुति · लक्ष्मीकी स्तुति",
-           "en": "Calling Lakshmi · 15 mantras · Phalashruti · verses in praise of Lakshmi"
+           "en": "Calling Lakshmi · 15 mantras · Phalashruti · verses in praise of Lakshmi",
+           "pa": "ਲਕਸ਼ਮੀ ਨੂੰ ਸੱਦਾ · 15 ਮੰਤਰ · ਪਾਠ ਦਾ ਫਲ · ਲਕਸ਼ਮੀ ਦੀ ਉਸਤਤ"
           },
           "salute": "॥ ॐ श्री परमात्मने नमः ॥",
           "intro": {
@@ -69,11 +77,13 @@
           "path": "hinduism/veda/rigveda/samhita/nasadiya-suktam",
           "title": {
            "hi": "नासदीयसूक्तम्",
-           "en": "Nasadiya Suktam"
+           "en": "Nasadiya Suktam",
+           "pa": "ਨਾਸਦੀਯ ਸੂਕਤਮ"
           },
           "by": {
            "hi": "ऋग्वेद, मण्डल १०, सूक्त १२९",
-           "en": "Rigveda, mandala 10, sukta 129"
+           "en": "Rigveda, mandala 10, sukta 129",
+           "pa": "ਰਿਗਵੇਦ, ਮੰਡਲ 10, ਸੂਕਤ 129"
           },
           "edition": {
            "hi": "sanskritdocuments.org",
@@ -81,7 +91,8 @@
           },
           "desc": {
            "hi": "सृष्टिसे पहले क्या था · ७ मन्त्र",
-           "en": "What was before creation · 7 mantras"
+           "en": "What was before creation · 7 mantras",
+           "pa": "ਸ੍ਰਿਸ਼ਟੀ ਤੋਂ ਪਹਿਲਾਂ ਕੀ ਸੀ · 7 ਮੰਤਰ"
           },
           "intro": {
            "hi": [
@@ -101,11 +112,13 @@
           "path": "hinduism/veda/rigveda/samhita/samana-suktam",
           "title": {
            "hi": "समानसूक्तम्",
-           "en": "Samana Suktam"
+           "en": "Samana Suktam",
+           "pa": "ਸਮਾਨ ਸੂਕਤਮ"
           },
           "by": {
            "hi": "ऋग्वेद, मण्डल १०, सूक्त १९१",
-           "en": "Rigveda, mandala 10, sukta 191"
+           "en": "Rigveda, mandala 10, sukta 191",
+           "pa": "ਰਿਗਵੇਦ, ਮੰਡਲ 10, ਸੂਕਤ 191"
           },
           "edition": {
            "hi": "sanskritdocuments.org",
@@ -113,7 +126,8 @@
           },
           "desc": {
            "hi": "एकता और सद्भाव · ४ मन्त्र",
-           "en": "Unity and harmony · 4 mantras"
+           "en": "Unity and harmony · 4 mantras",
+           "pa": "ਏਕਤਾ ਅਤੇ ਮੇਲ-ਮਿਲਾਪ · 4 ਮੰਤਰ"
           },
           "intro": {
            "hi": [
@@ -133,7 +147,8 @@
         "id": "upanishad",
         "title": {
          "hi": "उपनिषद्",
-         "en": "Upanishads"
+         "en": "Upanishads",
+         "pa": "ਉਪਨਿਸ਼ਦ"
         },
         "children": [
          {
@@ -142,11 +157,13 @@
           "path": "hinduism/veda/rigveda/upanishad/aitareya-upanishad",
           "title": {
            "hi": "ऐतरेयोपनिषद्",
-           "en": "Aitareya Upanishad"
+           "en": "Aitareya Upanishad",
+           "pa": "ਐਤਰੇਯ ਉਪਨਿਸ਼ਦ"
           },
           "by": {
            "hi": "ऋग्वेद, ऐतरेय आरण्यक",
-           "en": "Rigveda, Aitareya Aranyaka"
+           "en": "Rigveda, Aitareya Aranyaka",
+           "pa": "ਰਿਗਵੇਦ, ਐਤਰੇਯ ਆਰਣਯਕ"
           },
           "edition": {
            "hi": "सन्दीपनी (स्वामी गुरुभक्तानन्द); sanskritdocuments.org",
@@ -154,7 +171,8 @@
           },
           "desc": {
            "hi": "सृष्टि, तीन जन्म और प्रज्ञान · ३ अध्याय · ५ खण्ड · ३३ मन्त्र",
-           "en": "Creation, the three births and consciousness · 3 adhyays · 5 khands · 33 mantras"
+           "en": "Creation, the three births and consciousness · 3 adhyays · 5 khands · 33 mantras",
+           "pa": "ਸ੍ਰਿਸ਼ਟੀ, ਤਿੰਨ ਜਨਮ ਅਤੇ ਚੇਤਨਾ · 3 ਅਧਿਆਇ · 5 ਖੰਡ · 33 ਮੰਤਰ"
           },
           "salute": "॥ ॐ श्री परमात्मने नमः ॥",
           "intro": {
@@ -176,21 +194,24 @@
       "id": "yajurveda",
       "title": {
        "hi": "यजुर्वेद",
-       "en": "Yajurveda"
+       "en": "Yajurveda",
+       "pa": "ਯਜੁਰਵੇਦ"
       },
       "children": [
        {
         "id": "krishna-yajurveda",
         "title": {
          "hi": "कृष्ण यजुर्वेद",
-         "en": "Krishna Yajurveda"
+         "en": "Krishna Yajurveda",
+         "pa": "ਕ੍ਰਿਸ਼ਨ ਯਜੁਰਵੇਦ"
         },
         "children": [
          {
           "id": "samhita",
           "title": {
            "hi": "संहिता",
-           "en": "Samhita"
+           "en": "Samhita",
+           "pa": "ਸੰਹਿਤਾ"
           },
           "children": [
            {
@@ -199,11 +220,13 @@
             "path": "hinduism/veda/yajurveda/krishna-yajurveda/samhita/shri-rudram",
             "title": {
              "hi": "श्रीरुद्रम्",
-             "en": "Shri Rudram"
+             "en": "Shri Rudram",
+             "pa": "ਸ੍ਰੀ ਰੁਦਰਮ"
             },
             "by": {
              "hi": "कृष्ण यजुर्वेद, तैत्तिरीय संहिता",
-             "en": "Krishna Yajurveda, Taittiriya Samhita"
+             "en": "Krishna Yajurveda, Taittiriya Samhita",
+             "pa": "ਕ੍ਰਿਸ਼ਨ ਯਜੁਰਵੇਦ, ਤੈਤਿਰੀਯ ਸੰਹਿਤਾ"
             },
             "edition": {
              "hi": "श्लोकम् (shlokam.org)",
@@ -211,7 +234,8 @@
             },
             "desc": {
              "hi": "नमकम् और चमकम् · ११ + ११ अनुवाक",
-             "en": "Namakam and Chamakam · 11 + 11 anuvakas"
+             "en": "Namakam and Chamakam · 11 + 11 anuvakas",
+             "pa": "ਨਮਕਮ ਅਤੇ ਚਮਕਮ · 11 + 11 ਅਨੁਵਾਕ"
             },
             "salute": "॥ ॐ श्री परमात्मने नमः ॥",
             "intro": {
@@ -231,11 +255,13 @@
             "path": "hinduism/veda/yajurveda/krishna-yajurveda/samhita/bhu-suktam",
             "title": {
              "hi": "भूसूक्तम्",
-             "en": "Bhu Suktam"
+             "en": "Bhu Suktam",
+             "pa": "ਭੂ ਸੂਕਤਮ"
             },
             "by": {
              "hi": "कृष्ण यजुर्वेद, तैत्तिरीय संहिता १.५.३",
-             "en": "Krishna Yajurveda, Taittiriya Samhita 1.5.3"
+             "en": "Krishna Yajurveda, Taittiriya Samhita 1.5.3",
+             "pa": "ਕ੍ਰਿਸ਼ਨ ਯਜੁਰਵੇਦ, ਤੈਤਿਰੀਯ ਸੰਹਿਤਾ 1.5.3"
             },
             "edition": {
              "hi": "विकिस्रोत (sa.wikisource.org)",
@@ -243,7 +269,8 @@
             },
             "desc": {
              "hi": "भूमि, अदिति और अग्नि · ७ मन्त्र",
-             "en": "Earth, Aditi and the fire · 7 mantras"
+             "en": "Earth, Aditi and the fire · 7 mantras",
+             "pa": "ਧਰਤੀ, ਅਦਿਤੀ ਅਤੇ ਅਗਨੀ · 7 ਮੰਤਰ"
             },
             "salute": "॥ ॐ श्री परमात्मने नमः ॥",
             "intro": {
@@ -263,11 +290,13 @@
             "path": "hinduism/veda/yajurveda/krishna-yajurveda/samhita/neela-suktam",
             "title": {
              "hi": "नीलासूक्तम्",
-             "en": "Neela Suktam"
+             "en": "Neela Suktam",
+             "pa": "ਨੀਲਾ ਸੂਕਤਮ"
             },
             "by": {
              "hi": "कृष्ण यजुर्वेद, तैत्तिरीय संहिता ४.४.१२",
-             "en": "Krishna Yajurveda, Taittiriya Samhita 4.4.12"
+             "en": "Krishna Yajurveda, Taittiriya Samhita 4.4.12",
+             "pa": "ਕ੍ਰਿਸ਼ਨ ਯਜੁਰਵੇਦ, ਤੈਤਿਰੀਯ ਸੰਹਿਤਾ 4.4.12"
             },
             "edition": {
              "hi": "श्लोकम् (shlokam.org)",
@@ -275,7 +304,8 @@
             },
             "desc": {
              "hi": "विष्णुपत्नी नीळा देवी · २ मन्त्र · नीळा गायत्री",
-             "en": "Neela Devi, Vishnu’s consort · 2 mantras · Neela Gayatri"
+             "en": "Neela Devi, Vishnu’s consort · 2 mantras · Neela Gayatri",
+             "pa": "ਵਿਸ਼ਨੂੰ ਦੀ ਪਤਨੀ ਨੀਲਾ ਦੇਵੀ · 2 ਮੰਤਰ · ਨੀਲਾ ਗਾਇਤਰੀ"
             },
             "salute": "॥ ॐ श्री परमात्मने नमः ॥",
             "intro": {
@@ -295,7 +325,8 @@
           "id": "aranyaka",
           "title": {
            "hi": "आरण्यक",
-           "en": "Aranyaka"
+           "en": "Aranyaka",
+           "pa": "ਆਰਣਯਕ"
           },
           "children": [
            {
@@ -304,11 +335,13 @@
             "path": "hinduism/veda/yajurveda/krishna-yajurveda/aranyaka/purusha-suktam",
             "title": {
              "hi": "पुरुषसूक्तम्",
-             "en": "Purusha Suktam"
+             "en": "Purusha Suktam",
+             "pa": "ਪੁਰਸ਼ ਸੂਕਤਮ"
             },
             "by": {
              "hi": "कृष्ण यजुर्वेद, तैत्तिरीय आरण्यक ३.१२–१३",
-             "en": "Krishna Yajurveda, Taittiriya Aranyaka 3.12–13"
+             "en": "Krishna Yajurveda, Taittiriya Aranyaka 3.12–13",
+             "pa": "ਕ੍ਰਿਸ਼ਨ ਯਜੁਰਵੇਦ, ਤੈਤਿਰੀਯ ਆਰਣਯਕ 3.12–13"
             },
             "edition": {
              "hi": "श्लोकम् (shlokam.org)",
@@ -316,7 +349,8 @@
             },
             "desc": {
              "hi": "विराट् पुरुष · १८ मन्त्र और उत्तरनारायण (६) · शान्तिपाठ",
-             "en": "The cosmic Person · 18 mantras and the Uttara Narayana (6) · Shanti Paath"
+             "en": "The cosmic Person · 18 mantras and the Uttara Narayana (6) · Shanti Paath",
+             "pa": "ਵਿਰਾਟ ਪੁਰਸ਼ · 18 ਮੰਤਰ ਅਤੇ ਉੱਤਰਨਾਰਾਇਣ (6) · ਸ਼ਾਂਤੀ ਪਾਠ"
             },
             "salute": "॥ ॐ श्री परमात्मने नमः ॥",
             "intro": {
@@ -336,11 +370,13 @@
             "path": "hinduism/veda/yajurveda/krishna-yajurveda/aranyaka/narayana-suktam",
             "title": {
              "hi": "नारायणसूक्तम्",
-             "en": "Narayana Suktam"
+             "en": "Narayana Suktam",
+             "pa": "ਨਾਰਾਇਣ ਸੂਕਤਮ"
             },
             "by": {
              "hi": "कृष्ण यजुर्वेद, तैत्तिरीय आरण्यक, प्रपाठक १० (महानारायण)",
-             "en": "Krishna Yajurveda, Taittiriya Aranyaka, prapathaka 10 (Mahanarayana)"
+             "en": "Krishna Yajurveda, Taittiriya Aranyaka, prapathaka 10 (Mahanarayana)",
+             "pa": "ਕ੍ਰਿਸ਼ਨ ਯਜੁਰਵੇਦ, ਤੈਤਿਰੀਯ ਆਰਣਯਕ, ਪ੍ਰਪਾਠਕ 10 (ਮਹਾਨਾਰਾਇਣ)"
             },
             "edition": {
              "hi": "श्लोकम् (shlokam.org)",
@@ -348,7 +384,8 @@
             },
             "desc": {
              "hi": "शान्तिपाठ · १४ मन्त्र · नारायण गायत्री",
-             "en": "Shanti Paath · 14 mantras · Narayana Gayatri"
+             "en": "Shanti Paath · 14 mantras · Narayana Gayatri",
+             "pa": "ਸ਼ਾਂਤੀ ਪਾਠ · 14 ਮੰਤਰ · ਨਾਰਾਇਣ ਗਾਇਤਰੀ"
             },
             "salute": "॥ ॐ श्री परमात्मने नमः ॥",
             "intro": {
@@ -368,11 +405,13 @@
             "path": "hinduism/veda/yajurveda/krishna-yajurveda/aranyaka/durga-suktam",
             "title": {
              "hi": "दुर्गासूक्तम्",
-             "en": "Durga Suktam"
+             "en": "Durga Suktam",
+             "pa": "ਦੁਰਗਾ ਸੂਕਤਮ"
             },
             "by": {
              "hi": "कृष्ण यजुर्वेद, तैत्तिरीय आरण्यक, प्रपाठक १० (महानारायण)",
-             "en": "Krishna Yajurveda, Taittiriya Aranyaka, prapathaka 10 (Mahanarayana)"
+             "en": "Krishna Yajurveda, Taittiriya Aranyaka, prapathaka 10 (Mahanarayana)",
+             "pa": "ਕ੍ਰਿਸ਼ਨ ਯਜੁਰਵੇਦ, ਤੈਤਿਰੀਯ ਆਰਣਯਕ, ਪ੍ਰਪਾਠਕ 10 (ਮਹਾਨਾਰਾਇਣ)"
             },
             "edition": {
              "hi": "श्लोकम् (shlokam.org)",
@@ -380,7 +419,8 @@
             },
             "desc": {
              "hi": "अग्नि और दुर्गा · ७ मन्त्र · दुर्गा गायत्री",
-             "en": "Agni and Durga · 7 mantras · Durga Gayatri"
+             "en": "Agni and Durga · 7 mantras · Durga Gayatri",
+             "pa": "ਅਗਨੀ ਅਤੇ ਦੁਰਗਾ · 7 ਮੰਤਰ · ਦੁਰਗਾ ਗਾਇਤਰੀ"
             },
             "salute": "॥ ॐ श्री परमात्मने नमः ॥",
             "intro": {
@@ -400,11 +440,13 @@
             "path": "hinduism/veda/yajurveda/krishna-yajurveda/aranyaka/medha-suktam",
             "title": {
              "hi": "मेधासूक्तम्",
-             "en": "Medha Suktam"
+             "en": "Medha Suktam",
+             "pa": "ਮੇਧਾ ਸੂਕਤਮ"
             },
             "by": {
              "hi": "कृष्ण यजुर्वेद, तैत्तिरीय आरण्यक, प्रपाठक १० (महानारायण)",
-             "en": "Krishna Yajurveda, Taittiriya Aranyaka, prapathaka 10 (Mahanarayana)"
+             "en": "Krishna Yajurveda, Taittiriya Aranyaka, prapathaka 10 (Mahanarayana)",
+             "pa": "ਕ੍ਰਿਸ਼ਨ ਯਜੁਰਵੇਦ, ਤੈਤਿਰੀਯ ਆਰਣਯਕ, ਪ੍ਰਪਾਠਕ 10 (ਮਹਾਨਾਰਾਇਣ)"
             },
             "edition": {
              "hi": "श्लोकम् (shlokam.org)",
@@ -412,7 +454,8 @@
             },
             "desc": {
              "hi": "मेधा, बुद्धि और स्मृतिके लिये प्रार्थना · ५ मन्त्र · हंस गायत्री",
-             "en": "A prayer for medha, intelligence and memory · 5 mantras · Hamsa Gayatri"
+             "en": "A prayer for medha, intelligence and memory · 5 mantras · Hamsa Gayatri",
+             "pa": "ਸੂਝ, ਬੁੱਧੀ ਅਤੇ ਯਾਦ ਸ਼ਕਤੀ ਲਈ ਪ੍ਰਾਰਥਨਾ · 5 ਮੰਤਰ · ਹੰਸ ਗਾਇਤਰੀ"
             },
             "intro": {
              "hi": [
@@ -432,11 +475,13 @@
             "path": "hinduism/veda/yajurveda/krishna-yajurveda/aranyaka/sannyasa-suktam",
             "title": {
              "hi": "संन्याससूक्तम्",
-             "en": "Sannyasa Suktam"
+             "en": "Sannyasa Suktam",
+             "pa": "ਸੰਨਿਆਸ ਸੂਕਤਮ"
             },
             "by": {
              "hi": "कृष्ण यजुर्वेद, तैत्तिरीय आरण्यक, प्रपाठक १० (महानारायण)",
-             "en": "Krishna Yajurveda, Taittiriya Aranyaka, prapathaka 10 (Mahanarayana)"
+             "en": "Krishna Yajurveda, Taittiriya Aranyaka, prapathaka 10 (Mahanarayana)",
+             "pa": "ਕ੍ਰਿਸ਼ਨ ਯਜੁਰਵੇਦ, ਤੈਤਿਰੀਯ ਆਰਣਯਕ, ਪ੍ਰਪਾਠਕ 10 (ਮਹਾਨਾਰਾਇਣ)"
             },
             "edition": {
              "hi": "श्लोकम् (shlokam.org)",
@@ -444,7 +489,8 @@
             },
             "desc": {
              "hi": "त्याग, ज्ञान और मोक्ष · ४ मन्त्र",
-             "en": "Renunciation, knowledge and liberation · 4 mantras"
+             "en": "Renunciation, knowledge and liberation · 4 mantras",
+             "pa": "ਤਿਆਗ, ਗਿਆਨ ਅਤੇ ਮੁਕਤੀ · 4 ਮੰਤਰ"
             },
             "intro": {
              "hi": [
@@ -464,7 +510,8 @@
           "id": "upanishad",
           "title": {
            "hi": "उपनिषद्",
-           "en": "Upanishads"
+           "en": "Upanishads",
+           "pa": "ਉਪਨਿਸ਼ਦ"
           },
           "children": [
            {
@@ -473,11 +520,13 @@
             "path": "hinduism/veda/yajurveda/krishna-yajurveda/upanishad/katha-upanishad",
             "title": {
              "hi": "कठोपनिषद्",
-             "en": "Katha Upanishad"
+             "en": "Katha Upanishad",
+             "pa": "ਕਠ ਉਪਨਿਸ਼ਦ"
             },
             "by": {
              "hi": "कृष्ण यजुर्वेद, कठ शाखा",
-             "en": "Krishna Yajurveda, Katha shakha"
+             "en": "Krishna Yajurveda, Katha shakha",
+             "pa": "ਕ੍ਰਿਸ਼ਨ ਯਜੁਰਵੇਦ, ਕਠ ਸ਼ਾਖਾ"
             },
             "edition": {
              "hi": "सन्दीपनी (स्वामी गुरुभक्तानन्द); shlokam.org",
@@ -485,7 +534,8 @@
             },
             "desc": {
              "hi": "नचिकेता और यम का संवाद · २ अध्याय · ६ वल्ली · ११९ मन्त्र",
-             "en": "Nachiketa and Yama · 2 adhyays · 6 vallis · 119 mantras"
+             "en": "Nachiketa and Yama · 2 adhyays · 6 vallis · 119 mantras",
+             "pa": "ਨਚਿਕੇਤਾ ਅਤੇ ਯਮ ਦੀ ਗੱਲਬਾਤ · 2 ਅਧਿਆਇ · 6 ਵੱਲੀ · 119 ਮੰਤਰ"
             },
             "salute": "॥ ॐ श्री परमात्मने नमः ॥",
             "intro": {
@@ -505,11 +555,13 @@
             "path": "hinduism/veda/yajurveda/krishna-yajurveda/upanishad/taittiriya-upanishad",
             "title": {
              "hi": "तैत्तिरीयोपनिषद्",
-             "en": "Taittiriya Upanishad"
+             "en": "Taittiriya Upanishad",
+             "pa": "ਤੈਤਿਰੀਯ ਉਪਨਿਸ਼ਦ"
             },
             "by": {
              "hi": "कृष्ण यजुर्वेद, तैत्तिरीय आरण्यक",
-             "en": "Krishna Yajurveda, Taittiriya Aranyaka"
+             "en": "Krishna Yajurveda, Taittiriya Aranyaka",
+             "pa": "ਕ੍ਰਿਸ਼ਨ ਯਜੁਰਵੇਦ, ਤੈਤਿਰੀਯ ਆਰਣਯਕ"
             },
             "edition": {
              "hi": "श्लोकम् (shlokam.org)",
@@ -517,7 +569,8 @@
             },
             "desc": {
              "hi": "शिक्षा, पञ्चकोश और भृगुकी ब्रह्मजिज्ञासा · ३ वल्ली · ३१ अनुवाक",
-             "en": "Shiksha, the five sheaths and Bhrigu's search for Brahman · 3 vallis · 31 anuvakas"
+             "en": "Shiksha, the five sheaths and Bhrigu's search for Brahman · 3 vallis · 31 anuvakas",
+             "pa": "ਸਿੱਖਿਆ, ਪੰਜ ਕੋਸ਼ ਅਤੇ ਭ੍ਰਿਗੁ ਦੀ ਬ੍ਰਹਮ ਦੀ ਖੋਜ · 3 ਵੱਲੀ · 31 ਅਨੁਵਾਕ"
             },
             "salute": "॥ ॐ श्री परमात्मने नमः ॥",
             "intro": {
@@ -537,11 +590,13 @@
             "path": "hinduism/veda/yajurveda/krishna-yajurveda/upanishad/narayana-upanishad",
             "title": {
              "hi": "नारायणोपनिषद्",
-             "en": "Narayana Upanishad"
+             "en": "Narayana Upanishad",
+             "pa": "ਨਾਰਾਇਣ ਉਪਨਿਸ਼ਦ"
             },
             "by": {
              "hi": "कृष्ण यजुर्वेद",
-             "en": "Krishna Yajurveda"
+             "en": "Krishna Yajurveda",
+             "pa": "ਕ੍ਰਿਸ਼ਨ ਯਜੁਰਵੇਦ"
             },
             "edition": {
              "hi": "वैदिक विज्ञानम् (vignanam.org); sanskritdocuments.org",
@@ -549,7 +604,8 @@
             },
             "desc": {
              "hi": "नारायण ही सब कुछ · ४ खण्ड · फलश्रुति",
-             "en": "Narayana is all · 4 khandas · Phalashruti"
+             "en": "Narayana is all · 4 khandas · Phalashruti",
+             "pa": "ਨਾਰਾਇਣ ਹੀ ਸਭ ਕੁਝ · 4 ਖੰਡ · ਪਾਠ ਦਾ ਫਲ"
             },
             "intro": {
              "hi": [
@@ -571,14 +627,16 @@
         "id": "shukla-yajurveda",
         "title": {
          "hi": "शुक्ल यजुर्वेद",
-         "en": "Shukla Yajurveda"
+         "en": "Shukla Yajurveda",
+         "pa": "ਸ਼ੁਕਲ ਯਜੁਰਵੇਦ"
         },
         "children": [
          {
           "id": "upanishad",
           "title": {
            "hi": "उपनिषद्",
-           "en": "Upanishads"
+           "en": "Upanishads",
+           "pa": "ਉਪਨਿਸ਼ਦ"
           },
           "children": [
            {
@@ -587,11 +645,13 @@
             "path": "hinduism/veda/yajurveda/shukla-yajurveda/upanishad/isha-upanishad",
             "title": {
              "hi": "ईशावास्योपनिषद्",
-             "en": "Ishavasya Upanishad"
+             "en": "Ishavasya Upanishad",
+             "pa": "ਈਸ਼ਾਵਾਸਯ ਉਪਨਿਸ਼ਦ"
             },
             "by": {
              "hi": "शुक्ल यजुर्वेद, काण्व संहिता — अध्याय ४०",
-             "en": "Shukla Yajurveda, Kanva Samhita — chapter 40"
+             "en": "Shukla Yajurveda, Kanva Samhita — chapter 40",
+             "pa": "ਸ਼ੁਕਲ ਯਜੁਰਵੇਦ, ਕਾਣਵ ਸੰਹਿਤਾ — ਅਧਿਆਇ 40"
             },
             "edition": {
              "hi": "shlokam.org",
@@ -599,7 +659,8 @@
             },
             "desc": {
              "hi": "शान्तिपाठ · १८ मन्त्र",
-             "en": "Shanti Paath · 18 mantras"
+             "en": "Shanti Paath · 18 mantras",
+             "pa": "ਸ਼ਾਂਤੀ ਪਾਠ · 18 ਮੰਤਰ"
             },
             "salute": "॥ ॐ श्री परमात्मने नमः ॥",
             "intro": {
@@ -619,11 +680,13 @@
             "path": "hinduism/veda/yajurveda/shukla-yajurveda/upanishad/brihadaranyaka-upanishad",
             "title": {
              "hi": "बृहदारण्यकोपनिषद्",
-             "en": "Brihadaranyaka Upanishad"
+             "en": "Brihadaranyaka Upanishad",
+             "pa": "ਬ੍ਰਿਹਦਾਰਣਯਕ ਉਪਨਿਸ਼ਦ"
             },
             "by": {
              "hi": "शुक्ल यजुर्वेद, काण्व पाठ",
-             "en": "Shukla Yajurveda, Kanva recension"
+             "en": "Shukla Yajurveda, Kanva recension",
+             "pa": "ਸ਼ੁਕਲ ਯਜੁਰਵੇਦ, ਕਾਣਵ ਪਾਠ"
             },
             "edition": {
              "hi": "sanskritdocuments.org",
@@ -631,7 +694,8 @@
             },
             "desc": {
              "hi": "याज्ञवल्क्य, मैत्रेयी और जनक · ६ अध्याय · ४७ ब्राह्मण · ४३५ मन्त्र",
-             "en": "Yajnavalkya, Maitreyi and Janaka · 6 adhyays · 47 brahmanas · 435 mantras"
+             "en": "Yajnavalkya, Maitreyi and Janaka · 6 adhyays · 47 brahmanas · 435 mantras",
+             "pa": "ਯਾਗਯਵਲਕਯ, ਮੈਤ੍ਰੇਯੀ ਅਤੇ ਜਨਕ · 6 ਅਧਿਆਇ · 47 ਬ੍ਰਾਹਮਣ · 435 ਮੰਤਰ"
             },
             "salute": "॥ ॐ श्री परमात्मने नमः ॥",
             "intro": {
@@ -655,14 +719,16 @@
       "id": "samaveda",
       "title": {
        "hi": "सामवेद",
-       "en": "Samaveda"
+       "en": "Samaveda",
+       "pa": "ਸਾਮਵੇਦ"
       },
       "children": [
        {
         "id": "upanishad",
         "title": {
          "hi": "उपनिषद्",
-         "en": "Upanishads"
+         "en": "Upanishads",
+         "pa": "ਉਪਨਿਸ਼ਦ"
         },
         "children": [
          {
@@ -671,11 +737,13 @@
           "path": "hinduism/veda/samaveda/upanishad/chandogya-upanishad",
           "title": {
            "hi": "छान्दोग्योपनिषद्",
-           "en": "Chandogya Upanishad"
+           "en": "Chandogya Upanishad",
+           "pa": "ਛਾਂਦੋਗਯ ਉਪਨਿਸ਼ਦ"
           },
           "by": {
            "hi": "सामवेद, कौथुम शाखा",
-           "en": "Samaveda, Kauthuma shakha"
+           "en": "Samaveda, Kauthuma shakha",
+           "pa": "ਸਾਮਵੇਦ, ਕੌਥੁਮ ਸ਼ਾਖਾ"
           },
           "edition": {
            "hi": "shlokam.org",
@@ -683,7 +751,8 @@
           },
           "desc": {
            "hi": "ॐ, उद्गीथ और तत्त्वमसि · ८ अध्याय · १५४ खण्ड · ६२९ मन्त्र",
-           "en": "Om, the Udgitha and tat tvam asi · 8 adhyays · 154 khands · 629 mantras"
+           "en": "Om, the Udgitha and tat tvam asi · 8 adhyays · 154 khands · 629 mantras",
+           "pa": "ਓਮ, ਉਦਗੀਥ ਅਤੇ ਤਤ ਤਵਮ ਅਸਿ · 8 ਅਧਿਆਇ · 154 ਖੰਡ · 629 ਮੰਤਰ"
           },
           "salute": "॥ ॐ श्री परमात्मने नमः ॥",
           "intro": {
@@ -703,11 +772,13 @@
           "path": "hinduism/veda/samaveda/upanishad/kena-upanishad",
           "title": {
            "hi": "केनोपनिषद्",
-           "en": "Kena Upanishad"
+           "en": "Kena Upanishad",
+           "pa": "ਕੇਨ ਉਪਨਿਸ਼ਦ"
           },
           "by": {
            "hi": "सामवेद, तलवकार शाखा",
-           "en": "Samaveda, Talavakara shakha"
+           "en": "Samaveda, Talavakara shakha",
+           "pa": "ਸਾਮਵੇਦ, ਤਲਵਕਾਰ ਸ਼ਾਖਾ"
           },
           "edition": {
            "hi": "सन्दीपनी (स्वामी गुरुभक्तानन्द); upanishads.org.in",
@@ -715,7 +786,8 @@
           },
           "desc": {
            "hi": "मन, इन्द्रियोंको कौन चलाता है; यक्ष और उमा · ४ खण्ड · ३४ मन्त्र",
-           "en": "Who moves the mind and senses; the yaksha and Uma · 4 khands · 34 mantras"
+           "en": "Who moves the mind and senses; the yaksha and Uma · 4 khands · 34 mantras",
+           "pa": "ਮਨ ਅਤੇ ਇੰਦਰੀਆਂ ਨੂੰ ਕੌਣ ਚਲਾਉਂਦਾ ਹੈ; ਯਕਸ਼ ਅਤੇ ਉਮਾ · 4 ਖੰਡ · 34 ਮੰਤਰ"
           },
           "salute": "॥ ॐ श्री परमात्मने नमः ॥",
           "intro": {
@@ -737,14 +809,16 @@
       "id": "atharvaveda",
       "title": {
        "hi": "अथर्ववेद",
-       "en": "Atharvaveda"
+       "en": "Atharvaveda",
+       "pa": "ਅਥਰਵਵੇਦ"
       },
       "children": [
        {
         "id": "upanishad",
         "title": {
          "hi": "उपनिषद्",
-         "en": "Upanishads"
+         "en": "Upanishads",
+         "pa": "ਉਪਨਿਸ਼ਦ"
         },
         "children": [
          {
@@ -753,11 +827,13 @@
           "path": "hinduism/veda/atharvaveda/upanishad/prashna-upanishad",
           "title": {
            "hi": "प्रश्नोपनिषद्",
-           "en": "Prashna Upanishad"
+           "en": "Prashna Upanishad",
+           "pa": "ਪ੍ਰਸ਼ਨ ਉਪਨਿਸ਼ਦ"
           },
           "by": {
            "hi": "अथर्ववेद",
-           "en": "Atharvaveda"
+           "en": "Atharvaveda",
+           "pa": "ਅਥਰਵਵੇਦ"
           },
           "edition": {
            "hi": "shlokam.org",
@@ -765,7 +841,8 @@
           },
           "desc": {
            "hi": "छह जिज्ञासुओंके छह प्रश्न और पिप्पलादके उत्तर · ६ प्रश्न · ६७ मन्त्र",
-           "en": "Six seekers' six questions and Pippalada's answers · 6 prashnas · 67 mantras"
+           "en": "Six seekers' six questions and Pippalada's answers · 6 prashnas · 67 mantras",
+           "pa": "ਛੇ ਜਣਿਆਂ ਦੇ ਛੇ ਸਵਾਲ ਅਤੇ ਪਿੱਪਲਾਦ ਦੇ ਜਵਾਬ · 6 ਪ੍ਰਸ਼ਨ · 67 ਮੰਤਰ"
           },
           "salute": "॥ ॐ श्री परमात्मने नमः ॥",
           "intro": {
@@ -785,11 +862,13 @@
           "path": "hinduism/veda/atharvaveda/upanishad/mundaka-upanishad",
           "title": {
            "hi": "मुण्डकोपनिषद्",
-           "en": "Mundaka Upanishad"
+           "en": "Mundaka Upanishad",
+           "pa": "ਮੁੰਡਕ ਉਪਨਿਸ਼ਦ"
           },
           "by": {
            "hi": "अथर्ववेद",
-           "en": "Atharvaveda"
+           "en": "Atharvaveda",
+           "pa": "ਅਥਰਵਵੇਦ"
           },
           "edition": {
            "hi": "shlokam.org",
@@ -797,7 +876,8 @@
           },
           "desc": {
            "hi": "परा और अपरा विद्या · ३ मुण्डक · ६ खण्ड · ६४ मन्त्र",
-           "en": "The higher and the lower knowledge · 3 mundakas · 6 khandas · 64 mantras"
+           "en": "The higher and the lower knowledge · 3 mundakas · 6 khandas · 64 mantras",
+           "pa": "ਪਰਾ ਅਤੇ ਅਪਰਾ ਵਿੱਦਿਆ · 3 ਮੁੰਡਕ · 6 ਖੰਡ · 64 ਮੰਤਰ"
           },
           "salute": "॥ ॐ श्री परमात्मने नमः ॥",
           "intro": {
@@ -817,11 +897,13 @@
           "path": "hinduism/veda/atharvaveda/upanishad/mandukya-upanishad",
           "title": {
            "hi": "माण्डूक्योपनिषद्",
-           "en": "Mandukya Upanishad"
+           "en": "Mandukya Upanishad",
+           "pa": "ਮਾਂਡੂਕਯ ਉਪਨਿਸ਼ਦ"
           },
           "by": {
            "hi": "अथर्ववेद",
-           "en": "Atharvaveda"
+           "en": "Atharvaveda",
+           "pa": "ਅਥਰਵਵੇਦ"
           },
           "edition": {
            "hi": "sanskritdocuments.org",
@@ -829,7 +911,8 @@
           },
           "desc": {
            "hi": "शान्तिपाठ · १२ मन्त्र",
-           "en": "Shanti Paath · 12 mantras"
+           "en": "Shanti Paath · 12 mantras",
+           "pa": "ਸ਼ਾਂਤੀ ਪਾਠ · 12 ਮੰਤਰ"
           },
           "salute": "॥ ॐ श्री परमात्मने नमः ॥",
           "intro": {
@@ -853,18 +936,21 @@
     "id": "itihasa",
     "title": {
      "hi": "इतिहास",
-     "en": "Itihasa"
+     "en": "Itihasa",
+     "pa": "ਇਤਿਹਾਸ"
     },
     "desc": {
      "hi": "रामायण और महाभारत",
-     "en": "Ramayan and Mahabharat"
+     "en": "Ramayan and Mahabharat",
+     "pa": "ਰਾਮਾਇਣ ਅਤੇ ਮਹਾਂਭਾਰਤ"
     },
     "children": [
      {
       "id": "ramayan",
       "title": {
        "hi": "रामायण",
-       "en": "Ramayan"
+       "en": "Ramayan",
+       "pa": "ਰਾਮਾਇਣ"
       },
       "children": [
        {
@@ -873,11 +959,13 @@
         "path": "hinduism/itihasa/ramayan/ramcharitmanas",
         "title": {
          "hi": "श्रीरामचरितमानस",
-         "en": "Shri Ramcharitmanas"
+         "en": "Shri Ramcharitmanas",
+         "pa": "ਸ੍ਰੀ ਰਾਮਚਰਿਤਮਾਨਸ"
         },
         "by": {
          "hi": "गोस्वामी तुलसीदास",
-         "en": "Goswami Tulsidas"
+         "en": "Goswami Tulsidas",
+         "pa": "ਗੋਸਵਾਮੀ ਤੁਲਸੀਦਾਸ"
         },
         "edition": {
          "hi": "गीताप्रेस, गोरखपुर",
@@ -885,7 +973,8 @@
         },
         "desc": {
          "hi": "७ काण्ड · मासपारायण · नवाह्नपारायण",
-         "en": "7 Kands · 30-day and 9-day parayan"
+         "en": "7 Kands · 30-day and 9-day parayan",
+         "pa": "7 ਕਾਂਡ · 30 ਦਿਨਾਂ ਦਾ ਪਾਰਾਇਣ · 9 ਦਿਨਾਂ ਦਾ ਪਾਰਾਇਣ"
         },
         "salute": "॥ जय श्रीराम ॥",
         "intro": {
@@ -907,11 +996,13 @@
         "path": "hinduism/itihasa/ramayan/ramayana",
         "title": {
          "hi": "श्रीमद्वाल्मीकीय रामायण",
-         "en": "Shrimad Valmiki Ramayan"
+         "en": "Shrimad Valmiki Ramayan",
+         "pa": "ਸ੍ਰੀਮਦ ਵਾਲਮੀਕਿ ਰਾਮਾਇਣ"
         },
         "by": {
          "hi": "महर्षि वाल्मीकि",
-         "en": "Maharshi Valmiki"
+         "en": "Maharshi Valmiki",
+         "pa": "ਮਹਾਰਿਸ਼ੀ ਵਾਲਮੀਕਿ"
         },
         "edition": {
          "hi": "गीताप्रेस, गोरखपुर",
@@ -919,7 +1010,8 @@
         },
         "desc": {
          "hi": "७ काण्ड · २३,७०१ श्लोक",
-         "en": "7 Kands · 23,701 shlokas"
+         "en": "7 Kands · 23,701 shlokas",
+         "pa": "7 ਕਾਂਡ · 23,701 ਸ਼ਲੋਕ"
         },
         "intro": {
          "hi": [
@@ -940,11 +1032,13 @@
         "path": "hinduism/itihasa/ramayan/sundarkand",
         "title": {
          "hi": "सुन्दरकाण्ड",
-         "en": "Sundarkand"
+         "en": "Sundarkand",
+         "pa": "ਸੁੰਦਰਕਾਂਡ"
         },
         "by": {
          "hi": "गोस्वामी तुलसीदास",
-         "en": "Goswami Tulsidas"
+         "en": "Goswami Tulsidas",
+         "pa": "ਗੋਸਵਾਮੀ ਤੁਲਸੀਦਾਸ"
         },
         "edition": {
          "hi": "गीताप्रेस, गोरखपुर",
@@ -952,7 +1046,8 @@
         },
         "desc": {
          "hi": "सुन्दरकाण्ड · हनुमानचालीसा · आरती",
-         "en": "Sundarkand · Hanuman Chalisa · Aarti"
+         "en": "Sundarkand · Hanuman Chalisa · Aarti",
+         "pa": "ਸੁੰਦਰਕਾਂਡ · ਹਨੂੰਮਾਨ ਚਾਲੀਸਾ · ਆਰਤੀ"
         },
         "salute": "॥ जय बजरंगबली ॥",
         "intro": {
@@ -972,7 +1067,8 @@
       "id": "mahabharat",
       "title": {
        "hi": "महाभारत",
-       "en": "Mahabharat"
+       "en": "Mahabharat",
+       "pa": "ਮਹਾਂਭਾਰਤ"
       },
       "children": [
        {
@@ -981,11 +1077,13 @@
         "path": "hinduism/itihasa/mahabharat/mahabharata",
         "title": {
          "hi": "महाभारत",
-         "en": "Mahabharat"
+         "en": "Mahabharat",
+         "pa": "ਮਹਾਂਭਾਰਤ"
         },
         "by": {
          "hi": "महर्षि वेदव्यास",
-         "en": "Maharshi Ved Vyas"
+         "en": "Maharshi Ved Vyas",
+         "pa": "ਮਹਾਰਿਸ਼ੀ ਵੇਦ ਵਿਆਸ"
         },
         "edition": {
          "hi": "गीताप्रेस, गोरखपुर",
@@ -993,7 +1091,8 @@
         },
         "desc": {
          "hi": "१८ पर्व · २,१०७ अध्याय",
-         "en": "18 Parvs · 2,107 Adhyays"
+         "en": "18 Parvs · 2,107 Adhyays",
+         "pa": "18 ਪਰਵ · 2,107 ਅਧਿਆਇ"
         },
         "intro": {
          "hi": [
@@ -1014,11 +1113,13 @@
         "path": "hinduism/itihasa/mahabharat/bhagavad-gita",
         "title": {
          "hi": "श्रीमद्भगवद्गीता",
-         "en": "Shrimad Bhagavad Gita"
+         "en": "Shrimad Bhagavad Gita",
+         "pa": "ਸ੍ਰੀਮਦ ਭਗਵਦ ਗੀਤਾ"
         },
         "by": {
          "hi": "महर्षि वेदव्यास",
-         "en": "Maharshi Ved Vyas"
+         "en": "Maharshi Ved Vyas",
+         "pa": "ਮਹਾਰਿਸ਼ੀ ਵੇਦ ਵਿਆਸ"
         },
         "edition": {
          "hi": "sanskritdocuments.org का पाठ",
@@ -1026,7 +1127,8 @@
         },
         "desc": {
          "hi": "महाभारतके भीष्मपर्वमें श्रीकृष्ण और अर्जुनका संवाद, अठारह अध्यायोंमें",
-         "en": "The dialogue of Shri Krishna and Arjun in the Mahabharat's Bhishma Parv, in eighteen adhyays"
+         "en": "The dialogue of Shri Krishna and Arjun in the Mahabharat's Bhishma Parv, in eighteen adhyays",
+         "pa": "ਮਹਾਂਭਾਰਤ ਦੇ ਭੀਸ਼ਮ ਪਰਵ ਵਿੱਚ ਸ੍ਰੀ ਕ੍ਰਿਸ਼ਨ ਅਤੇ ਅਰਜੁਨ ਦੀ ਗੱਲਬਾਤ, ਅਠਾਰਾਂ ਅਧਿਆਵਾਂ ਵਿੱਚ"
         },
         "intro": {
          "hi": [
@@ -1049,22 +1151,26 @@
     "id": "purana",
     "title": {
      "hi": "पुराण",
-     "en": "Puranas"
+     "en": "Puranas",
+     "pa": "ਪੁਰਾਣ"
     },
     "desc": {
      "hi": "महापुराण और उपपुराण",
-     "en": "Mahapuranas and Upapuranas"
+     "en": "Mahapuranas and Upapuranas",
+     "pa": "ਮਹਾਂਪੁਰਾਣ ਅਤੇ ਉਪਪੁਰਾਣ"
     },
     "children": [
      {
       "id": "mahapurana",
       "title": {
        "hi": "महापुराण",
-       "en": "Mahapuranas"
+       "en": "Mahapuranas",
+       "pa": "ਮਹਾਂਪੁਰਾਣ"
       },
       "desc": {
        "hi": "अठारह महापुराण",
-       "en": "The eighteen Mahapuranas"
+       "en": "The eighteen Mahapuranas",
+       "pa": "ਅਠਾਰਾਂ ਮਹਾਂਪੁਰਾਣ"
       },
       "children": [
        {
@@ -1073,11 +1179,13 @@
         "path": "hinduism/purana/mahapurana/bhagavata",
         "title": {
          "hi": "श्रीमद्भागवतमहापुराण",
-         "en": "Shrimad Bhagavat Mahapuran"
+         "en": "Shrimad Bhagavat Mahapuran",
+         "pa": "ਸ੍ਰੀਮਦ ਭਾਗਵਤ ਮਹਾਂਪੁਰਾਣ"
         },
         "by": {
          "hi": "महर्षि वेदव्यास",
-         "en": "Maharshi Ved Vyas"
+         "en": "Maharshi Ved Vyas",
+         "pa": "ਮਹਾਰਿਸ਼ੀ ਵੇਦ ਵਿਆਸ"
         },
         "edition": {
          "hi": "गीताप्रेस, गोरखपुर",
@@ -1085,7 +1193,8 @@
         },
         "desc": {
          "hi": "माहात्म्य और १२ स्कन्ध · ३३५ अध्याय",
-         "en": "Mahatmya and 12 Skandhs · 335 Adhyays"
+         "en": "Mahatmya and 12 Skandhs · 335 Adhyays",
+         "pa": "ਮਹਾਤਮ ਅਤੇ 12 ਸਕੰਧ · 335 ਅਧਿਆਇ"
         },
         "salute": "॥ ॐ नमो भगवते वासुदेवाय ॥",
         "intro": {
@@ -1107,11 +1216,13 @@
         "path": "hinduism/purana/mahapurana/shiva",
         "title": {
          "hi": "श्रीशिवमहापुराण",
-         "en": "Shri Shiv Mahapuran"
+         "en": "Shri Shiv Mahapuran",
+         "pa": "ਸ੍ਰੀ ਸ਼ਿਵ ਮਹਾਂਪੁਰਾਣ"
         },
         "by": {
          "hi": "महर्षि वेदव्यास",
-         "en": "Maharshi Ved Vyas"
+         "en": "Maharshi Ved Vyas",
+         "pa": "ਮਹਾਰਿਸ਼ੀ ਵੇਦ ਵਿਆਸ"
         },
         "edition": {
          "hi": "गीताप्रेस, गोरखपुर",
@@ -1119,7 +1230,8 @@
         },
         "desc": {
          "hi": "माहात्म्य और ७ संहिताएँ · ४५७ अध्याय",
-         "en": "Mahatmya and 7 Samhitas · 457 Adhyays"
+         "en": "Mahatmya and 7 Samhitas · 457 Adhyays",
+         "pa": "ਮਹਾਤਮ ਅਤੇ 7 ਸੰਹਿਤਾਵਾਂ · 457 ਅਧਿਆਇ"
         },
         "salute": "॥ ॐ नमः शिवाय ॥",
         "intro": {
@@ -1143,18 +1255,21 @@
     "id": "stotra",
     "title": {
      "hi": "स्तोत्र",
-     "en": "Stotras"
+     "en": "Stotras",
+     "pa": "ਸਤੋਤਰ"
     },
     "desc": {
      "hi": "आचार्यों और ऋषियोंकी स्तुतियाँ",
-     "en": "Hymns of the rishis and acharyas"
+     "en": "Hymns of the rishis and acharyas",
+     "pa": "ਰਿਸ਼ੀਆਂ ਅਤੇ ਆਚਾਰੀਆਂ ਦੀ ਕੀਤੀ ਉਸਤਤ"
     },
     "children": [
      {
       "id": "budha-kaushik",
       "title": {
        "hi": "बुधकौशिक ऋषि",
-       "en": "Budha Kaushik Rishi"
+       "en": "Budha Kaushik Rishi",
+       "pa": "ਬੁਧਕੌਸ਼ਿਕ ਰਿਸ਼ੀ"
       },
       "children": [
        {
@@ -1163,11 +1278,13 @@
         "path": "hinduism/stotra/budha-kaushik/ramraksha",
         "title": {
          "hi": "श्रीरामरक्षास्तोत्रम्",
-         "en": "Shri Ram Raksha Stotram"
+         "en": "Shri Ram Raksha Stotram",
+         "pa": "ਸ੍ਰੀ ਰਾਮ ਰੱਖਿਆ ਸਤੋਤਰ"
         },
         "by": {
          "hi": "बुधकौशिक ऋषि",
-         "en": "Budha Kaushik Rishi"
+         "en": "Budha Kaushik Rishi",
+         "pa": "ਬੁਧਕੌਸ਼ਿਕ ਰਿਸ਼ੀ"
         },
         "edition": {
          "hi": "वन्दे गुरु परम्पराम्",
@@ -1175,7 +1292,8 @@
         },
         "desc": {
          "hi": "विनियोग · ध्यान · ३८ श्लोक",
-         "en": "Viniyoga · Dhyan · 38 shlokas"
+         "en": "Viniyoga · Dhyan · 38 shlokas",
+         "pa": "ਵਿਨਿਯੋਗ · ਧਿਆਨ · 38 ਸ਼ਲੋਕ"
         },
         "intro": {
          "hi": [
@@ -1194,7 +1312,8 @@
       "id": "shankaracharya",
       "title": {
        "hi": "आदि शंकराचार्य",
-       "en": "Adi Shankaracharya"
+       "en": "Adi Shankaracharya",
+       "pa": "ਆਦਿ ਸ਼ੰਕਰਾਚਾਰੀਆ"
       },
       "children": [
        {
@@ -1203,11 +1322,13 @@
         "path": "hinduism/stotra/shankaracharya/bilvashtakam",
         "title": {
          "hi": "बिल्वाष्टकम्",
-         "en": "Bilvashtakam"
+         "en": "Bilvashtakam",
+         "pa": "ਬਿਲਵਾਸ਼ਟਕਮ"
         },
         "by": {
          "hi": "आदि शंकराचार्य",
-         "en": "Adi Shankaracharya"
+         "en": "Adi Shankaracharya",
+         "pa": "ਆਦਿ ਸ਼ੰਕਰਾਚਾਰੀਆ"
         },
         "edition": {
          "hi": "साउंड्स ऑफ़ ईशा; sanskritdocuments.org",
@@ -1215,7 +1336,8 @@
         },
         "desc": {
          "hi": "बिल्वपत्रकी महिमा · ९ श्लोक · फलश्रुति",
-         "en": "The glory of the bilva leaf · 9 shlokas · phalashruti"
+         "en": "The glory of the bilva leaf · 9 shlokas · phalashruti",
+         "pa": "ਬਿਲ ਪੱਤਰ ਦੀ ਮਹਿਮਾ · 9 ਸ਼ਲੋਕ · ਪਾਠ ਦਾ ਫਲ"
         },
         "salute": "॥ ॐ नमः शिवाय ॥",
         "intro": {
@@ -1235,11 +1357,13 @@
         "path": "hinduism/stotra/shankaracharya/bhaja-govindam",
         "title": {
          "hi": "भज गोविन्दम्",
-         "en": "Bhaja Govindam"
+         "en": "Bhaja Govindam",
+         "pa": "ਭਜ ਗੋਵਿੰਦਮ"
         },
         "by": {
          "hi": "आदि शंकराचार्य",
-         "en": "Adi Shankaracharya"
+         "en": "Adi Shankaracharya",
+         "pa": "ਆਦਿ ਸ਼ੰਕਰਾਚਾਰੀਆ"
         },
         "edition": {
          "hi": "sanskritdocuments.org",
@@ -1247,7 +1371,8 @@
         },
         "desc": {
          "hi": "मोहमुद्गर · ३१ श्लोक",
-         "en": "Moha-mudgara · 31 shlokas"
+         "en": "Moha-mudgara · 31 shlokas",
+         "pa": "ਮੋਹਮੁਦਗਰ · 31 ਸ਼ਲੋਕ"
         },
         "salute": "॥ ॐ नमो भगवते वासुदेवाय ॥",
         "intro": {
@@ -1267,7 +1392,8 @@
       "id": "valmiki",
       "title": {
        "hi": "महर्षि वाल्मीकि",
-       "en": "Maharshi Valmiki"
+       "en": "Maharshi Valmiki",
+       "pa": "ਮਹਾਰਿਸ਼ੀ ਵਾਲਮੀਕਿ"
       },
       "children": [
        {
@@ -1276,11 +1402,13 @@
         "path": "hinduism/stotra/valmiki/aditya-hridayam",
         "title": {
          "hi": "आदित्यहृदयम्",
-         "en": "Aditya Hridayam"
+         "en": "Aditya Hridayam",
+         "pa": "ਆਦਿਤਯ ਹ੍ਰਿਦਯਮ"
         },
         "by": {
          "hi": "महर्षि वाल्मीकि",
-         "en": "Maharshi Valmiki"
+         "en": "Maharshi Valmiki",
+         "pa": "ਮਹਾਰਿਸ਼ੀ ਵਾਲਮੀਕਿ"
         },
         "edition": {
          "hi": "sanskritdocuments.org",
@@ -1288,7 +1416,8 @@
         },
         "desc": {
          "hi": "विनियोग · न्यास · ३१ श्लोक",
-         "en": "Viniyoga · Nyas · 31 shlokas"
+         "en": "Viniyoga · Nyas · 31 shlokas",
+         "pa": "ਵਿਨਿਯੋਗ · ਨਿਆਸ · 31 ਸ਼ਲੋਕ"
         },
         "intro": {
          "hi": [
@@ -1310,7 +1439,8 @@
       "id": "vyasa",
       "title": {
        "hi": "महर्षि वेदव्यास",
-       "en": "Maharshi Ved Vyas"
+       "en": "Maharshi Ved Vyas",
+       "pa": "ਮਹਾਰਿਸ਼ੀ ਵੇਦ ਵਿਆਸ"
       },
       "children": [
        {
@@ -1319,11 +1449,13 @@
         "path": "hinduism/stotra/vyasa/durga-saptashati",
         "title": {
          "hi": "श्रीदुर्गासप्तशती",
-         "en": "Shri Durga Saptashati"
+         "en": "Shri Durga Saptashati",
+         "pa": "ਸ੍ਰੀ ਦੁਰਗਾ ਸਪਤਸ਼ਤੀ"
         },
         "by": {
          "hi": "महर्षि वेदव्यास",
-         "en": "Maharshi Ved Vyas"
+         "en": "Maharshi Ved Vyas",
+         "pa": "ਮਹਾਰਿਸ਼ੀ ਵੇਦ ਵਿਆਸ"
         },
         "edition": {
          "hi": "sanskritdocuments.org का पाठ",
@@ -1331,7 +1463,8 @@
         },
         "desc": {
          "hi": "देवीमाहात्म्य: १३ अध्याय, ७०० मन्त्र · कवच, अर्गला, कीलक",
-         "en": "Devi Mahatmya: 13 adhyays, 700 mantras · Kavach, Argala, Kilak"
+         "en": "Devi Mahatmya: 13 adhyays, 700 mantras · Kavach, Argala, Kilak",
+         "pa": "ਦੇਵੀ ਮਹਾਤਮ: 13 ਅਧਿਆਇ, 700 ਮੰਤਰ · ਕਵਚ, ਅਰਗਲਾ, ਕੀਲਕ"
         },
         "salute": "॥ श्रीदुर्गायै नमः ॥",
         "intro": {
@@ -1355,18 +1488,21 @@
     "id": "namavali",
     "title": {
      "hi": "नामावली",
-     "en": "Namavali"
+     "en": "Namavali",
+     "pa": "ਨਾਮਾਵਲੀ"
     },
     "desc": {
      "hi": "भगवान्‌के नाम",
-     "en": "The names of the Lord"
+     "en": "The names of the Lord",
+     "pa": "ਭਗਵਾਨ ਦੇ ਨਾਂ"
     },
     "children": [
      {
       "id": "vishnu",
       "title": {
        "hi": "श्री विष्णु",
-       "en": "Shri Vishnu"
+       "en": "Shri Vishnu",
+       "pa": "ਸ੍ਰੀ ਵਿਸ਼ਨੂੰ"
       },
       "children": [
        {
@@ -1375,11 +1511,13 @@
         "path": "hinduism/namavali/vishnu/vishnu-sahasranama",
         "title": {
          "hi": "श्रीविष्णुसहस्रनामस्तोत्रम्",
-         "en": "Shri Vishnu Sahasranamam"
+         "en": "Shri Vishnu Sahasranamam",
+         "pa": "ਸ੍ਰੀ ਵਿਸ਼ਨੂੰ ਸਹਸ੍ਰਨਾਮ ਸਤੋਤਰ"
         },
         "by": {
          "hi": "महर्षि वेदव्यास (महाभारत, अनुशासन पर्व)",
-         "en": "Maharshi Ved Vyas (Mahabharata, Anushasan Parva)"
+         "en": "Maharshi Ved Vyas (Mahabharata, Anushasan Parva)",
+         "pa": "ਮਹਾਰਿਸ਼ੀ ਵੇਦ ਵਿਆਸ (ਮਹਾਂਭਾਰਤ, ਅਨੁਸ਼ਾਸਨ ਪਰਵ)"
         },
         "edition": {
          "hi": "vishnusahasranamam.in",
@@ -1387,7 +1525,8 @@
         },
         "desc": {
          "hi": "विष्णुके सहस्र नाम",
-         "en": "The thousand names of Vishnu"
+         "en": "The thousand names of Vishnu",
+         "pa": "ਵਿਸ਼ਨੂੰ ਦੇ ਹਜ਼ਾਰ ਨਾਂ"
         },
         "intro": {
          "hi": [
@@ -1408,7 +1547,8 @@
       "id": "sathya-sai",
       "title": {
        "hi": "सत्य साईबाबा",
-       "en": "Sathya Sai Baba"
+       "en": "Sathya Sai Baba",
+       "pa": "ਸੱਤਿਆ ਸਾਈਂ ਬਾਬਾ"
       },
       "children": [
        {
@@ -1417,15 +1557,18 @@
         "path": "hinduism/namavali/sathya-sai/sathya-sai-ashtottara",
         "title": {
          "hi": "श्री सत्यसाई अष्टोत्तर शतनामावलि",
-         "en": "Shri Sathya Sai Ashtottara Shatanamavali"
+         "en": "Shri Sathya Sai Ashtottara Shatanamavali",
+         "pa": "ਸ੍ਰੀ ਸੱਤਿਆ ਸਾਈਂ ਅਸ਼ਟੋਤਰ ਸ਼ਤਨਾਮਾਵਲੀ"
         },
         "by": {
          "hi": "भगवान श्री सत्य साई बाबा",
-         "en": "Bhagwan Shri Sathya Sai Baba"
+         "en": "Bhagwan Shri Sathya Sai Baba",
+         "pa": "ਭਗਵਾਨ ਸ੍ਰੀ ਸੱਤਿਆ ਸਾਈਂ ਬਾਬਾ"
         },
         "desc": {
          "hi": "श्री सत्य साई बाबाके १०८ नाम",
-         "en": "The 108 names of Shri Sathya Sai Baba"
+         "en": "The 108 names of Shri Sathya Sai Baba",
+         "pa": "ਸ੍ਰੀ ਸੱਤਿਆ ਸਾਈਂ ਬਾਬਾ ਦੇ 108 ਨਾਂ"
         },
         "intro": {
          "hi": [
@@ -1446,18 +1589,21 @@
     "id": "chalisa",
     "title": {
      "hi": "चालीसा",
-     "en": "Chalisa"
+     "en": "Chalisa",
+     "pa": "ਚਾਲੀਸਾ"
     },
     "desc": {
      "hi": "चालीसा संग्रह",
-     "en": "Chalisas"
+     "en": "Chalisas",
+     "pa": "ਚਾਲੀਸੇ"
     },
     "children": [
      {
       "id": "ganesha",
       "title": {
        "hi": "श्री गणेश",
-       "en": "Shri Ganesh"
+       "en": "Shri Ganesh",
+       "pa": "ਸ੍ਰੀ ਗਣੇਸ਼"
       },
       "children": [
        {
@@ -1466,11 +1612,13 @@
         "path": "hinduism/chalisa/ganesha/ganesha-chalisa",
         "title": {
          "hi": "श्री गणेश चालीसा",
-         "en": "Shri Ganesh Chalisa"
+         "en": "Shri Ganesh Chalisa",
+         "pa": "ਸ੍ਰੀ ਗਣੇਸ਼ ਚਾਲੀਸਾ"
         },
         "desc": {
          "hi": "जय गणपति सदगुण सदन",
-         "en": "Jai Ganapati Sadgun Sadan"
+         "en": "Jai Ganapati Sadgun Sadan",
+         "pa": "ਜੈ ਗਣਪਤਿ ਸਦਗੁਣ ਸਦਨ"
         },
         "intro": {
          "hi": [
@@ -1491,11 +1639,13 @@
         "path": "hinduism/chalisa/ganesha/mangalmay-ganesha-chalisa",
         "title": {
          "hi": "मंगलमय गणेश चालीसा",
-         "en": "Mangalmay Ganesh Chalisa"
+         "en": "Mangalmay Ganesh Chalisa",
+         "pa": "ਮੰਗਲਮਈ ਗਣੇਸ਼ ਚਾਲੀਸਾ"
         },
         "desc": {
          "hi": "मंगलमय मंगल करन करिवर वदन विशाल",
-         "en": "Mangalmay Mangal Karan Karivar Vadan Vishal"
+         "en": "Mangalmay Mangal Karan Karivar Vadan Vishal",
+         "pa": "ਮੰਗਲਮਈ ਮੰਗਲ ਕਰਨ ਕਰਿਵਰ ਵਦਨ ਵਿਸ਼ਾਲ"
         },
         "intro": {
          "hi": [
@@ -1516,7 +1666,8 @@
       "id": "rama",
       "title": {
        "hi": "श्री राम",
-       "en": "Shri Ram"
+       "en": "Shri Ram",
+       "pa": "ਸ੍ਰੀ ਰਾਮ"
       },
       "children": [
        {
@@ -1525,11 +1676,13 @@
         "path": "hinduism/chalisa/rama/ram-chalisa",
         "title": {
          "hi": "श्री राम चालीसा",
-         "en": "Shri Ram Chalisa"
+         "en": "Shri Ram Chalisa",
+         "pa": "ਸ੍ਰੀ ਰਾਮ ਚਾਲੀਸਾ"
         },
         "desc": {
          "hi": "श्री रघुवीर भक्त हितकारी",
-         "en": "Shri Ram Chalisa"
+         "en": "Shri Ram Chalisa",
+         "pa": "ਸ੍ਰੀ ਰਘੁਵੀਰ ਭਕਤ ਹਿਤਕਾਰੀ"
         },
         "intro": {
          "hi": [
@@ -1550,7 +1703,8 @@
       "id": "hanuman",
       "title": {
        "hi": "श्री हनुमान",
-       "en": "Shri Hanuman"
+       "en": "Shri Hanuman",
+       "pa": "ਸ੍ਰੀ ਹਨੂੰਮਾਨ"
       },
       "children": [
        {
@@ -1559,11 +1713,13 @@
         "path": "hinduism/chalisa/hanuman/hanuman-chalisa",
         "title": {
          "hi": "श्री हनुमान चालीसा",
-         "en": "Shri Hanuman Chalisa"
+         "en": "Shri Hanuman Chalisa",
+         "pa": "ਸ੍ਰੀ ਹਨੂੰਮਾਨ ਚਾਲੀਸਾ"
         },
         "desc": {
          "hi": "श्रीगुरु चरन सरोज रज",
-         "en": "Shri Hanuman Chalisa"
+         "en": "Shri Hanuman Chalisa",
+         "pa": "ਸ੍ਰੀ ਗੁਰੂ ਚਰਨ ਸਰੋਜ ਰਜ"
         },
         "intro": {
          "hi": [
@@ -1584,11 +1740,13 @@
         "path": "hinduism/chalisa/hanuman/bajrang-baan",
         "title": {
          "hi": "बजरंग बाण",
-         "en": "Bajrang Baan"
+         "en": "Bajrang Baan",
+         "pa": "ਬਜਰੰਗ ਬਾਣ"
         },
         "desc": {
          "hi": "निश्चय प्रेम प्रतीति ते विनय करें सनमान",
-         "en": "Bajrang Baan"
+         "en": "Bajrang Baan",
+         "pa": "ਨਿਸ਼ਚੈ ਪ੍ਰੇਮ ਪ੍ਰਤੀਤਿ ਤੇ ਵਿਨੈ ਕਰੇਂ ਸਨਮਾਨ"
         },
         "intro": {
          "hi": [
@@ -1609,11 +1767,13 @@
         "path": "hinduism/chalisa/hanuman/balaji-chalisa",
         "title": {
          "hi": "श्री बालाजी चालीसा",
-         "en": "Shri Balaji Chalisa"
+         "en": "Shri Balaji Chalisa",
+         "pa": "ਸ੍ਰੀ ਬਾਲਾਜੀ ਚਾਲੀਸਾ"
         },
         "desc": {
          "hi": "श्री गुरु चरण चितलाय के धरें ध्यान हनुमान",
-         "en": "Shri Balaji Chalisa"
+         "en": "Shri Balaji Chalisa",
+         "pa": "ਸ੍ਰੀ ਗੁਰੂ ਚਰਣ ਚਿਤ ਲਾਇ ਕੇ ਧਰੇਂ ਧਿਆਨ ਹਨੂੰਮਾਨ"
         },
         "intro": {
          "hi": [
@@ -1634,7 +1794,8 @@
       "id": "shiva",
       "title": {
        "hi": "श्री शिव",
-       "en": "Shri Shiv"
+       "en": "Shri Shiv",
+       "pa": "ਸ੍ਰੀ ਸ਼ਿਵ"
       },
       "children": [
        {
@@ -1643,11 +1804,13 @@
         "path": "hinduism/chalisa/shiva/shiv-chalisa",
         "title": {
          "hi": "श्री शिव चालीसा",
-         "en": "Shri Shiv Chalisa"
+         "en": "Shri Shiv Chalisa",
+         "pa": "ਸ੍ਰੀ ਸ਼ਿਵ ਚਾਲੀਸਾ"
         },
         "desc": {
          "hi": "जय गणेश गिरिजा सुवन मंगल मूल सुजान",
-         "en": "Shri Shiv Chalisa"
+         "en": "Shri Shiv Chalisa",
+         "pa": "ਜੈ ਗਣੇਸ਼ ਗਿਰਿਜਾ ਸੁਵਨ ਮੰਗਲ ਮੂਲ ਸੁਜਾਨ"
         },
         "intro": {
          "hi": [
@@ -1668,7 +1831,8 @@
       "id": "vishnu",
       "title": {
        "hi": "श्री विष्णु",
-       "en": "Shri Vishnu"
+       "en": "Shri Vishnu",
+       "pa": "ਸ੍ਰੀ ਵਿਸ਼ਨੂੰ"
       },
       "children": [
        {
@@ -1677,11 +1841,13 @@
         "path": "hinduism/chalisa/vishnu/vishnu-chalisa",
         "title": {
          "hi": "श्री विष्णु चालीसा",
-         "en": "Shri Vishnu Chalisa"
+         "en": "Shri Vishnu Chalisa",
+         "pa": "ਸ੍ਰੀ ਵਿਸ਼ਨੂੰ ਚਾਲੀਸਾ"
         },
         "desc": {
          "hi": "विष्णु सुनिए विनय सेवक की चितलाय",
-         "en": "Shri Vishnu Chalisa"
+         "en": "Shri Vishnu Chalisa",
+         "pa": "ਵਿਸ਼ਨੂੰ ਸੁਨਿਏ ਵਿਨੈ ਸੇਵਕ ਕੀ ਚਿਤ ਲਾਇ"
         },
         "intro": {
          "hi": [
@@ -1702,7 +1868,8 @@
       "id": "krishna",
       "title": {
        "hi": "श्री कृष्ण",
-       "en": "Shri Krishna"
+       "en": "Shri Krishna",
+       "pa": "ਸ੍ਰੀ ਕ੍ਰਿਸ਼ਨ"
       },
       "children": [
        {
@@ -1711,11 +1878,13 @@
         "path": "hinduism/chalisa/krishna/giriraj-chalisa",
         "title": {
          "hi": "श्री गिरिराज चालीसा",
-         "en": "Shri Giriraj Chalisa"
+         "en": "Shri Giriraj Chalisa",
+         "pa": "ਸ੍ਰੀ ਗਿਰਿਰਾਜ ਚਾਲੀਸਾ"
         },
         "desc": {
          "hi": "बन्दहुँ वीणा वादिनी धरि गणपति को ध्यान",
-         "en": "Shri Giriraj Chalisa"
+         "en": "Shri Giriraj Chalisa",
+         "pa": "ਬੰਦਹੁੰ ਵੀਣਾ ਵਾਦਿਨੀ ਧਰਿ ਗਣਪਤਿ ਕੋ ਧਿਆਨ"
         },
         "intro": {
          "hi": [
@@ -1734,11 +1903,13 @@
         "path": "hinduism/chalisa/krishna/gopal-chalisa",
         "title": {
          "hi": "श्री गोपाल चालीसा",
-         "en": "Shri Gopal Chalisa"
+         "en": "Shri Gopal Chalisa",
+         "pa": "ਸ੍ਰੀ ਗੋਪਾਲ ਚਾਲੀਸਾ"
         },
         "desc": {
          "hi": "श्री राधापद कमल रज सिर धरि यमुना कूल",
-         "en": "Shri Gopal Chalisa"
+         "en": "Shri Gopal Chalisa",
+         "pa": "ਸ੍ਰੀ ਰਾਧਾਪਦ ਕਮਲ ਰਜ ਸਿਰ ਧਰਿ ਯਮੁਨਾ ਕੂਲ"
         },
         "intro": {
          "hi": [
@@ -1759,11 +1930,13 @@
         "path": "hinduism/chalisa/krishna/krishna-chalisa",
         "title": {
          "hi": "श्री कृष्ण चालीसा",
-         "en": "Shri Krishna Chalisa"
+         "en": "Shri Krishna Chalisa",
+         "pa": "ਸ੍ਰੀ ਕ੍ਰਿਸ਼ਨ ਚਾਲੀਸਾ"
         },
         "desc": {
          "hi": "बंशी शोभित कर मधुर नील जलद तन श्याम",
-         "en": "Shri Krishna Chalisa"
+         "en": "Shri Krishna Chalisa",
+         "pa": "ਬੰਸ਼ੀ ਸ਼ੋਭਿਤ ਕਰ ਮਧੁਰ ਨੀਲ ਜਲਦ ਤਨ ਸ਼ਿਆਮ"
         },
         "intro": {
          "hi": [
@@ -1784,7 +1957,8 @@
       "id": "radha",
       "title": {
        "hi": "श्री राधा (राधारानी)",
-       "en": "Shri Radha (Radha Rani)"
+       "en": "Shri Radha (Radha Rani)",
+       "pa": "ਸ੍ਰੀ ਰਾਧਾ (ਰਾਧਾ ਰਾਣੀ)"
       },
       "children": [
        {
@@ -1793,11 +1967,13 @@
         "path": "hinduism/chalisa/radha/radha-chalisa",
         "title": {
          "hi": "श्री राधा चालीसा",
-         "en": "Shri Radha Chalisa"
+         "en": "Shri Radha Chalisa",
+         "pa": "ਸ੍ਰੀ ਰਾਧਾ ਚਾਲੀਸਾ"
         },
         "desc": {
          "hi": "श्री राधे वृषभानुजा भक्तनि प्राणाधार",
-         "en": "Shri Radha Chalisa"
+         "en": "Shri Radha Chalisa",
+         "pa": "ਸ੍ਰੀ ਰਾਧੇ ਵ੍ਰਿਸ਼ਭਾਨੁਜਾ ਭਕਤਨਿ ਪ੍ਰਾਣਾਧਾਰ"
         },
         "intro": {
          "hi": [
@@ -1818,7 +1994,8 @@
       "id": "narasimha",
       "title": {
        "hi": "श्री नरसिंह",
-       "en": "Shri Narasimha"
+       "en": "Shri Narasimha",
+       "pa": "ਸ੍ਰੀ ਨਰਸਿੰਘ"
       },
       "children": [
        {
@@ -1827,11 +2004,13 @@
         "path": "hinduism/chalisa/narasimha/narasimha-chalisa",
         "title": {
          "hi": "श्री नरसिंह चालीसा",
-         "en": "Shri Narasimha Chalisa"
+         "en": "Shri Narasimha Chalisa",
+         "pa": "ਸ੍ਰੀ ਨਰਸਿੰਘ ਚਾਲੀਸਾ"
         },
         "desc": {
          "hi": "मास वैशाख कृतिका युत हरण मही को भार",
-         "en": "Shri Narasimha Chalisa"
+         "en": "Shri Narasimha Chalisa",
+         "pa": "ਮਾਸ ਵੈਸ਼ਾਖ ਕ੍ਰਿਤਿਕਾ ਯੁਤ ਹਰਣ ਮਹੀ ਕੋ ਭਾਰ"
         },
         "intro": {
          "hi": [
@@ -1852,7 +2031,8 @@
       "id": "parashurama",
       "title": {
        "hi": "श्री परशुराम",
-       "en": "Shri Parshuram"
+       "en": "Shri Parshuram",
+       "pa": "ਸ੍ਰੀ ਪਰਸ਼ੂਰਾਮ"
       },
       "children": [
        {
@@ -1861,11 +2041,13 @@
         "path": "hinduism/chalisa/parashurama/parashurama-chalisa",
         "title": {
          "hi": "श्री परशुराम चालीसा",
-         "en": "Shri Parshuram Chalisa"
+         "en": "Shri Parshuram Chalisa",
+         "pa": "ਸ੍ਰੀ ਪਰਸ਼ੂਰਾਮ ਚਾਲੀਸਾ"
         },
         "desc": {
          "hi": "श्री गुरु चरण सरोज छवि निज मन मन्दिर धारि",
-         "en": "Shri Parshuram Chalisa"
+         "en": "Shri Parshuram Chalisa",
+         "pa": "ਸ੍ਰੀ ਗੁਰੂ ਚਰਣ ਸਰੋਜ ਛਵਿ ਨਿਜ ਮਨ ਮੰਦਿਰ ਧਾਰਿ"
         },
         "intro": {
          "hi": [
@@ -1886,7 +2068,8 @@
       "id": "brahma",
       "title": {
        "hi": "ब्रह्माजी",
-       "en": "Brahma Ji"
+       "en": "Brahma Ji",
+       "pa": "ਬ੍ਰਹਮਾ ਜੀ"
       },
       "children": [
        {
@@ -1895,11 +2078,13 @@
         "path": "hinduism/chalisa/brahma/brahma-chalisa",
         "title": {
          "hi": "श्री ब्रह्मा चालीसा",
-         "en": "Shri Brahma Chalisa"
+         "en": "Shri Brahma Chalisa",
+         "pa": "ਸ੍ਰੀ ਬ੍ਰਹਮਾ ਚਾਲੀਸਾ"
         },
         "desc": {
          "hi": "जय ब्रह्मा जय स्वयम्भू चतुरानन सुखमूल",
-         "en": "Shri Brahma Chalisa"
+         "en": "Shri Brahma Chalisa",
+         "pa": "ਜੈ ਬ੍ਰਹਮਾ ਜੈ ਸਵੈਂਭੂ ਚਤੁਰਾਨਨ ਸੁਖਮੂਲ"
         },
         "intro": {
          "hi": [
@@ -1920,7 +2105,8 @@
       "id": "surya",
       "title": {
        "hi": "सूर्यदेव",
-       "en": "Surya Dev"
+       "en": "Surya Dev",
+       "pa": "ਸੂਰਜ ਦੇਵ"
       },
       "children": [
        {
@@ -1929,11 +2115,13 @@
         "path": "hinduism/chalisa/surya/surya-chalisa",
         "title": {
          "hi": "श्री सूर्य चालीसा",
-         "en": "Shri Surya Chalisa"
+         "en": "Shri Surya Chalisa",
+         "pa": "ਸ੍ਰੀ ਸੂਰਜ ਚਾਲੀਸਾ"
         },
         "desc": {
          "hi": "कनक बदन कुण्डल मकर मुक्ता माला अङ्ग",
-         "en": "Shri Surya Chalisa"
+         "en": "Shri Surya Chalisa",
+         "pa": "ਕਨਕ ਬਦਨ ਕੁੰਡਲ ਮਕਰ ਮੁਕਤਾ ਮਾਲਾ ਅੰਗ"
         },
         "intro": {
          "hi": [
@@ -1954,7 +2142,8 @@
       "id": "shani",
       "title": {
        "hi": "शनिदेव",
-       "en": "Shani Dev"
+       "en": "Shani Dev",
+       "pa": "ਸ਼ਨੀ ਦੇਵ"
       },
       "children": [
        {
@@ -1963,11 +2152,13 @@
         "path": "hinduism/chalisa/shani/shani-chalisa",
         "title": {
          "hi": "श्री शनि चालीसा",
-         "en": "Shri Shani Chalisa"
+         "en": "Shri Shani Chalisa",
+         "pa": "ਸ੍ਰੀ ਸ਼ਨੀ ਚਾਲੀਸਾ"
         },
         "desc": {
          "hi": "जय गणेश गिरिजा सुवन मंगल करण कृपाल",
-         "en": "Shri Shani Chalisa"
+         "en": "Shri Shani Chalisa",
+         "pa": "ਜੈ ਗਣੇਸ਼ ਗਿਰਿਜਾ ਸੁਵਨ ਮੰਗਲ ਕਰਣ ਕ੍ਰਿਪਾਲ"
         },
         "intro": {
          "hi": [
@@ -1988,11 +2179,13 @@
         "path": "hinduism/chalisa/shani/shanishchar-chalisa",
         "title": {
          "hi": "श्री शनिश्चर चालीसा",
-         "en": "Shri Shanishchar Chalisa"
+         "en": "Shri Shanishchar Chalisa",
+         "pa": "ਸ੍ਰੀ ਸ਼ਨਿਸ਼ਚਰ ਚਾਲੀਸਾ"
         },
         "desc": {
          "hi": "श्री शनिश्चर देवजी सुनहु श्रवण मम् टेर",
-         "en": "Shri Shani Chalisa"
+         "en": "Shri Shani Chalisa",
+         "pa": "ਸ੍ਰੀ ਸ਼ਨਿਸ਼ਚਰ ਦੇਵ ਜੀ ਸੁਨਹੁ ਸ਼੍ਰਵਣ ਮਮ ਟੇਰ"
         },
         "intro": {
          "hi": [
@@ -2013,7 +2206,8 @@
       "id": "navagraha",
       "title": {
        "hi": "नवग्रह देवता",
-       "en": "Navagraha Devta"
+       "en": "Navagraha Devta",
+       "pa": "ਨਵਗ੍ਰਹਿ ਦੇਵਤਾ"
       },
       "children": [
        {
@@ -2022,11 +2216,13 @@
         "path": "hinduism/chalisa/navagraha/navagraha-chalisa",
         "title": {
          "hi": "श्री नवग्रह चालीसा",
-         "en": "Shri Navagraha Chalisa"
+         "en": "Shri Navagraha Chalisa",
+         "pa": "ਸ੍ਰੀ ਨਵਗ੍ਰਹਿ ਚਾਲੀਸਾ"
         },
         "desc": {
          "hi": "श्री गणपति गुरुपद कमल प्रेम सहित सिरनाय",
-         "en": "Shri Navagraha Chalisa"
+         "en": "Shri Navagraha Chalisa",
+         "pa": "ਸ੍ਰੀ ਗਣਪਤਿ ਗੁਰੂ ਪਦ ਕਮਲ ਪ੍ਰੇਮ ਸਹਿਤ ਸਿਰ ਨਾਇ"
         },
         "intro": {
          "hi": [
@@ -2045,7 +2241,8 @@
       "id": "bhairava",
       "title": {
        "hi": "भैरव बाबा",
-       "en": "Bhairav Baba"
+       "en": "Bhairav Baba",
+       "pa": "ਭੈਰਵ ਬਾਬਾ"
       },
       "children": [
        {
@@ -2054,11 +2251,13 @@
         "path": "hinduism/chalisa/bhairava/batuk-bhairav-chalisa",
         "title": {
          "hi": "श्री बटुक भैरव चालीसा",
-         "en": "Shri Batuk Bhairav Chalisa"
+         "en": "Shri Batuk Bhairav Chalisa",
+         "pa": "ਸ੍ਰੀ ਬਟੁਕ ਭੈਰਵ ਚਾਲੀਸਾ"
         },
         "desc": {
          "hi": "विश्वनाथ को सुमिर मन धर गणेश का ध्यान",
-         "en": "Shri Batuk Bhairav Chalisa"
+         "en": "Shri Batuk Bhairav Chalisa",
+         "pa": "ਵਿਸ਼ਵਨਾਥ ਕੋ ਸੁਮਿਰ ਮਨ ਧਰ ਗਣੇਸ਼ ਕਾ ਧਿਆਨ"
         },
         "intro": {
          "hi": [
@@ -2079,11 +2278,13 @@
         "path": "hinduism/chalisa/bhairava/bhairav-chalisa",
         "title": {
          "hi": "श्री भैरव चालीसा",
-         "en": "Shri Bhairav Chalisa"
+         "en": "Shri Bhairav Chalisa",
+         "pa": "ਸ੍ਰੀ ਭੈਰਵ ਚਾਲੀਸਾ"
         },
         "desc": {
          "hi": "श्री भैरव संकट हरन मंगल करन कृपालु",
-         "en": "Shri Bhairav Chalisa"
+         "en": "Shri Bhairav Chalisa",
+         "pa": "ਸ੍ਰੀ ਭੈਰਵ ਸੰਕਟ ਹਰਨ ਮੰਗਲ ਕਰਨ ਕ੍ਰਿਪਾਲੂ"
         },
         "intro": {
          "hi": [
@@ -2102,7 +2303,8 @@
       "id": "kubera",
       "title": {
        "hi": "कुबेरदेव",
-       "en": "Kuber Dev"
+       "en": "Kuber Dev",
+       "pa": "ਕੁਬੇਰ ਦੇਵ"
       },
       "children": [
        {
@@ -2111,11 +2313,13 @@
         "path": "hinduism/chalisa/kubera/kuber-chalisa",
         "title": {
          "hi": "श्री कुबेर चालीसा",
-         "en": "Shri Kuber Chalisa"
+         "en": "Shri Kuber Chalisa",
+         "pa": "ਸ੍ਰੀ ਕੁਬੇਰ ਚਾਲੀਸਾ"
         },
         "desc": {
          "hi": "जैसे अटल हिमालय और जैसे अडिग सुमेर",
-         "en": "Shri Kuber Chalisa"
+         "en": "Shri Kuber Chalisa",
+         "pa": "ਜੈਸੇ ਅਟਲ ਹਿਮਾਲਿਆ ਔਰ ਜੈਸੇ ਅਡਿਗ ਸੁਮੇਰ"
         },
         "intro": {
          "hi": [
@@ -2136,7 +2340,8 @@
       "id": "vishwakarma",
       "title": {
        "hi": "भगवान विश्वकर्मा",
-       "en": "Bhagwan Vishwakarma"
+       "en": "Bhagwan Vishwakarma",
+       "pa": "ਭਗਵਾਨ ਵਿਸ਼ਵਕਰਮਾ"
       },
       "children": [
        {
@@ -2145,11 +2350,13 @@
         "path": "hinduism/chalisa/vishwakarma/vishwakarma-chalisa",
         "title": {
          "hi": "श्री विश्वकर्मा चालीसा",
-         "en": "Shri Vishwakarma Chalisa"
+         "en": "Shri Vishwakarma Chalisa",
+         "pa": "ਸ੍ਰੀ ਵਿਸ਼ਵਕਰਮਾ ਚਾਲੀਸਾ"
         },
         "desc": {
          "hi": "विनय करौं कर जोड़कर मन वचन कर्म संभारि",
-         "en": "Shri Vishwakarma Chalisa"
+         "en": "Shri Vishwakarma Chalisa",
+         "pa": "ਵਿਨੈ ਕਰੌਂ ਕਰ ਜੋੜਕਰ ਮਨ ਵਚਨ ਕਰਮ ਸੰਭਾਰਿ"
         },
         "intro": {
          "hi": [
@@ -2168,7 +2375,8 @@
       "id": "durga",
       "title": {
        "hi": "दुर्गा माता",
-       "en": "Durga Mata"
+       "en": "Durga Mata",
+       "pa": "ਦੁਰਗਾ ਮਾਤਾ"
       },
       "children": [
        {
@@ -2177,11 +2385,13 @@
         "path": "hinduism/chalisa/durga/durga-chalisa",
         "title": {
          "hi": "श्री दुर्गा चालीसा",
-         "en": "Shri Durga Chalisa"
+         "en": "Shri Durga Chalisa",
+         "pa": "ਸ੍ਰੀ ਦੁਰਗਾ ਚਾਲੀਸਾ"
         },
         "desc": {
          "hi": "नमो नमो दुर्गे सुख करनी",
-         "en": "Shri Durga Chalisa"
+         "en": "Shri Durga Chalisa",
+         "pa": "ਨਮੋ ਨਮੋ ਦੁਰਗੇ ਸੁਖ ਕਰਨੀ"
         },
         "intro": {
          "hi": [
@@ -2202,7 +2412,8 @@
       "id": "vaishno-devi",
       "title": {
        "hi": "वैष्णो माता",
-       "en": "Vaishno Mata"
+       "en": "Vaishno Mata",
+       "pa": "ਵੈਸ਼ਨੋ ਮਾਤਾ"
       },
       "children": [
        {
@@ -2211,11 +2422,13 @@
         "path": "hinduism/chalisa/vaishno-devi/vaishno-devi-chalisa",
         "title": {
          "hi": "श्री वैष्णो देवी चालीसा",
-         "en": "Shri Vaishno Devi Chalisa"
+         "en": "Shri Vaishno Devi Chalisa",
+         "pa": "ਸ੍ਰੀ ਵੈਸ਼ਨੋ ਦੇਵੀ ਚਾਲੀਸਾ"
         },
         "desc": {
          "hi": "गरुड़ वाहिनी वैष्णवी त्रिकूटा पर्वत धाम",
-         "en": "Shri Vaishno Devi Chalisa"
+         "en": "Shri Vaishno Devi Chalisa",
+         "pa": "ਗਰੁੜ ਵਾਹਿਨੀ ਵੈਸ਼ਨਵੀ ਤ੍ਰਿਕੂਟਾ ਪਰਵਤ ਧਾਮ"
         },
         "intro": {
          "hi": [
@@ -2236,7 +2449,8 @@
       "id": "vindhyeshwari",
       "title": {
        "hi": "विन्ध्येश्वरी माता",
-       "en": "Vindhyeshwari Mata"
+       "en": "Vindhyeshwari Mata",
+       "pa": "ਵਿੰਧਿਏਸ਼ਵਰੀ ਮਾਤਾ"
       },
       "children": [
        {
@@ -2245,11 +2459,13 @@
         "path": "hinduism/chalisa/vindhyeshwari/vindhyeshwari-chalisa",
         "title": {
          "hi": "श्री विन्ध्येश्वरी चालीसा",
-         "en": "Shri Vindhyeshwari Chalisa"
+         "en": "Shri Vindhyeshwari Chalisa",
+         "pa": "ਸ੍ਰੀ ਵਿੰਧਿਏਸ਼ਵਰੀ ਚਾਲੀਸਾ"
         },
         "desc": {
          "hi": "नमो नमो विन्ध्येश्वरी नमो नमो जगदम्ब",
-         "en": "Shri Vindhyeshwari Chalisa"
+         "en": "Shri Vindhyeshwari Chalisa",
+         "pa": "ਨਮੋ ਨਮੋ ਵਿੰਧਿਏਸ਼ਵਰੀ ਨਮੋ ਨਮੋ ਜਗਦੰਬ"
         },
         "intro": {
          "hi": [
@@ -2268,7 +2484,8 @@
       "id": "kali",
       "title": {
        "hi": "काली माता",
-       "en": "Kali Mata"
+       "en": "Kali Mata",
+       "pa": "ਕਾਲੀ ਮਾਤਾ"
       },
       "children": [
        {
@@ -2277,11 +2494,13 @@
         "path": "hinduism/chalisa/kali/kali-chalisa",
         "title": {
          "hi": "श्री काली चालीसा",
-         "en": "Shri Kali Chalisa"
+         "en": "Shri Kali Chalisa",
+         "pa": "ਸ੍ਰੀ ਕਾਲੀ ਚਾਲੀਸਾ"
         },
         "desc": {
          "hi": "जय काली जगदम्ब जय हरनि ओघ अघ पुंज",
-         "en": "Shri Kali Chalisa"
+         "en": "Shri Kali Chalisa",
+         "pa": "ਜੈ ਕਾਲੀ ਜਗਦੰਬ ਜੈ ਹਰਨਿ ਓਘ ਅਘ ਪੁੰਜ"
         },
         "intro": {
          "hi": [
@@ -2302,11 +2521,13 @@
         "path": "hinduism/chalisa/kali/mahakali-chalisa",
         "title": {
          "hi": "श्री महाकाली चालीसा",
-         "en": "Shri Mahakali Chalisa"
+         "en": "Shri Mahakali Chalisa",
+         "pa": "ਸ੍ਰੀ ਮਹਾਕਾਲੀ ਚਾਲੀਸਾ"
         },
         "desc": {
          "hi": "जय जय सीताराम के मध्यवासिनी अम्ब",
-         "en": "Shri Mahakali Chalisa"
+         "en": "Shri Mahakali Chalisa",
+         "pa": "ਜੈ ਜੈ ਸੀਤਾਰਾਮ ਕੇ ਮੱਧਵਾਸਿਨੀ ਅੰਬ"
         },
         "intro": {
          "hi": [
@@ -2327,7 +2548,8 @@
       "id": "lakshmi",
       "title": {
        "hi": "लक्ष्मी माता",
-       "en": "Lakshmi Mata"
+       "en": "Lakshmi Mata",
+       "pa": "ਲਕਸ਼ਮੀ ਮਾਤਾ"
       },
       "children": [
        {
@@ -2336,11 +2558,13 @@
         "path": "hinduism/chalisa/lakshmi/lakshmi-chalisa",
         "title": {
          "hi": "श्री लक्ष्मी चालीसा",
-         "en": "Shri Lakshmi Chalisa"
+         "en": "Shri Lakshmi Chalisa",
+         "pa": "ਸ੍ਰੀ ਲਕਸ਼ਮੀ ਚਾਲੀਸਾ"
         },
         "desc": {
          "hi": "मातु लक्ष्मी करि कृपा करो हृदय में वास",
-         "en": "Shri Lakshmi Chalisa"
+         "en": "Shri Lakshmi Chalisa",
+         "pa": "ਮਾਤੁ ਲਕਸ਼ਮੀ ਕਰਿ ਕ੍ਰਿਪਾ ਕਰੋ ਹ੍ਰਿਦੈ ਮੇਂ ਵਾਸ"
         },
         "intro": {
          "hi": [
@@ -2359,11 +2583,13 @@
         "path": "hinduism/chalisa/lakshmi/mahalakshmi-chalisa",
         "title": {
          "hi": "श्री महालक्ष्मी चालीसा",
-         "en": "Shri Mahalakshmi Chalisa"
+         "en": "Shri Mahalakshmi Chalisa",
+         "pa": "ਸ੍ਰੀ ਮਹਾਲਕਸ਼ਮੀ ਚਾਲੀਸਾ"
         },
         "desc": {
          "hi": "जय जय श्री महालक्ष्मी करूँ मात तव ध्यान",
-         "en": "Shri Mahalakshmi Chalisa"
+         "en": "Shri Mahalakshmi Chalisa",
+         "pa": "ਜੈ ਜੈ ਸ੍ਰੀ ਮਹਾਲਕਸ਼ਮੀ ਕਰੂੰ ਮਾਤ ਤਵ ਧਿਆਨ"
         },
         "intro": {
          "hi": [
@@ -2384,7 +2610,8 @@
       "id": "saraswati",
       "title": {
        "hi": "सरस्वती माता",
-       "en": "Saraswati Mata"
+       "en": "Saraswati Mata",
+       "pa": "ਸਰਸਵਤੀ ਮਾਤਾ"
       },
       "children": [
        {
@@ -2393,11 +2620,13 @@
         "path": "hinduism/chalisa/saraswati/saraswati-chalisa",
         "title": {
          "hi": "श्री सरस्वती चालीसा",
-         "en": "Shri Saraswati Chalisa"
+         "en": "Shri Saraswati Chalisa",
+         "pa": "ਸ੍ਰੀ ਸਰਸਵਤੀ ਚਾਲੀਸਾ"
         },
         "desc": {
          "hi": "जनक जननि पद कमल रज निज मस्तक पर धारि",
-         "en": "Shri Saraswati Chalisa"
+         "en": "Shri Saraswati Chalisa",
+         "pa": "ਜਨਕ ਜਨਨਿ ਪਦ ਕਮਲ ਰਜ ਨਿਜ ਮਸਤਕ ਪਰ ਧਾਰਿ"
         },
         "intro": {
          "hi": [
@@ -2418,7 +2647,8 @@
       "id": "gayatri",
       "title": {
        "hi": "गायत्री माता",
-       "en": "Gayatri Mata"
+       "en": "Gayatri Mata",
+       "pa": "ਗਾਇਤਰੀ ਮਾਤਾ"
       },
       "children": [
        {
@@ -2427,11 +2657,13 @@
         "path": "hinduism/chalisa/gayatri/gayatri-chalisa",
         "title": {
          "hi": "श्री गायत्री चालीसा",
-         "en": "Shri Gayatri Chalisa"
+         "en": "Shri Gayatri Chalisa",
+         "pa": "ਸ੍ਰੀ ਗਾਇਤਰੀ ਚਾਲੀਸਾ"
         },
         "desc": {
          "hi": "ह्रीं श्रीं क्लीं मेधा प्रभा जीवन ज्योति प्रचंड",
-         "en": "Shri Gayatri Chalisa"
+         "en": "Shri Gayatri Chalisa",
+         "pa": "ਹ੍ਰੀਂ ਸ੍ਰੀਂ ਕਲੀਂ ਮੇਧਾ ਪ੍ਰਭਾ ਜੀਵਨ ਜੋਤੀ ਪ੍ਰਚੰਡ"
         },
         "intro": {
          "hi": [
@@ -2452,7 +2684,8 @@
       "id": "parvati",
       "title": {
        "hi": "पार्वती माता",
-       "en": "Parvati Mata"
+       "en": "Parvati Mata",
+       "pa": "ਪਾਰਵਤੀ ਮਾਤਾ"
       },
       "children": [
        {
@@ -2461,11 +2694,13 @@
         "path": "hinduism/chalisa/parvati/parvati-chalisa",
         "title": {
          "hi": "श्री पार्वती चालीसा",
-         "en": "Shri Parvati Chalisa"
+         "en": "Shri Parvati Chalisa",
+         "pa": "ਸ੍ਰੀ ਪਾਰਵਤੀ ਚਾਲੀਸਾ"
         },
         "desc": {
          "hi": "जय गिरी तनये दक्षजे शंभु प्रिये गुणखानि",
-         "en": "Shri Parvati Chalisa"
+         "en": "Shri Parvati Chalisa",
+         "pa": "ਜੈ ਗਿਰੀ ਤਨਯੇ ਦਕਸ਼ਜੇ ਸ਼ੰਭੁ ਪ੍ਰਿਯੇ ਗੁਣਖਾਨਿ"
         },
         "intro": {
          "hi": [
@@ -2486,7 +2721,8 @@
       "id": "lalita",
       "title": {
        "hi": "ललिता माता",
-       "en": "Lalita Mata"
+       "en": "Lalita Mata",
+       "pa": "ਲਲਿਤਾ ਮਾਤਾ"
       },
       "children": [
        {
@@ -2495,11 +2731,13 @@
         "path": "hinduism/chalisa/lalita/lalita-chalisa",
         "title": {
          "hi": "श्री ललिता चालीसा",
-         "en": "Shri Lalita Chalisa"
+         "en": "Shri Lalita Chalisa",
+         "pa": "ਸ੍ਰੀ ਲਲਿਤਾ ਚਾਲੀਸਾ"
         },
         "desc": {
          "hi": "जयति जयति जय ललिते माता",
-         "en": "Shri Lalita Chalisa"
+         "en": "Shri Lalita Chalisa",
+         "pa": "ਜਯਤਿ ਜਯਤਿ ਜੈ ਲਲਿਤੇ ਮਾਤਾ"
         },
         "intro": {
          "hi": [
@@ -2518,7 +2756,8 @@
       "id": "annapurna",
       "title": {
        "hi": "अन्नपूर्णा माता",
-       "en": "Annapurna Mata"
+       "en": "Annapurna Mata",
+       "pa": "ਅੰਨਪੂਰਣਾ ਮਾਤਾ"
       },
       "children": [
        {
@@ -2527,11 +2766,13 @@
         "path": "hinduism/chalisa/annapurna/annapurna-chalisa",
         "title": {
          "hi": "श्री अन्नपूर्णा चालीसा",
-         "en": "Shri Annapurna Chalisa"
+         "en": "Shri Annapurna Chalisa",
+         "pa": "ਸ੍ਰੀ ਅੰਨਪੂਰਣਾ ਚਾਲੀਸਾ"
         },
         "desc": {
          "hi": "विश्वेश्वर-पदपदम की रज-निज शीश-लगाय",
-         "en": "Shri Annapurna Chalisa"
+         "en": "Shri Annapurna Chalisa",
+         "pa": "ਵਿਸ਼ਵੇਸ਼ਵਰ-ਪਦਪਦਮ ਕੀ ਰਜ-ਨਿਜ ਸ਼ੀਸ਼-ਲਗਾਇ"
         },
         "intro": {
          "hi": [
@@ -2552,7 +2793,8 @@
       "id": "bagalamukhi",
       "title": {
        "hi": "बगलामुखी माता",
-       "en": "Baglamukhi Mata"
+       "en": "Baglamukhi Mata",
+       "pa": "ਬਗਲਾਮੁਖੀ ਮਾਤਾ"
       },
       "children": [
        {
@@ -2561,11 +2803,13 @@
         "path": "hinduism/chalisa/bagalamukhi/bagalamukhi-chalisa",
         "title": {
          "hi": "श्री बगलामुखी चालीसा",
-         "en": "Shri Baglamukhi Chalisa"
+         "en": "Shri Baglamukhi Chalisa",
+         "pa": "ਸ੍ਰੀ ਬਗਲਾਮੁਖੀ ਚਾਲੀਸਾ"
         },
         "desc": {
          "hi": "सिर नवाइ बगलामुखी लिखूँ चालीसा आज",
-         "en": "Shri Baglamukhi Chalisa"
+         "en": "Shri Baglamukhi Chalisa",
+         "pa": "ਸਿਰ ਨਵਾਇ ਬਗਲਾਮੁਖੀ ਲਿਖੂੰ ਚਾਲੀਸਾ ਆਜ"
         },
         "intro": {
          "hi": [
@@ -2584,7 +2828,8 @@
       "id": "sharda",
       "title": {
        "hi": "शारदा माता",
-       "en": "Sharda Mata"
+       "en": "Sharda Mata",
+       "pa": "ਸ਼ਾਰਦਾ ਮਾਤਾ"
       },
       "children": [
        {
@@ -2593,11 +2838,13 @@
         "path": "hinduism/chalisa/sharda/sharda-chalisa",
         "title": {
          "hi": "श्री शारदा चालीसा",
-         "en": "Shri Sharda Chalisa"
+         "en": "Shri Sharda Chalisa",
+         "pa": "ਸ੍ਰੀ ਸ਼ਾਰਦਾ ਚਾਲੀਸਾ"
         },
         "desc": {
          "hi": "मूर्ति स्वयंभू शारदा मैहर आन विराज",
-         "en": "Shri Sharda Chalisa"
+         "en": "Shri Sharda Chalisa",
+         "pa": "ਮੂਰਤਿ ਸਵੈਂਭੂ ਸ਼ਾਰਦਾ ਮੈਹਰ ਆਨ ਵਿਰਾਜ"
         },
         "intro": {
          "hi": [
@@ -2618,7 +2865,8 @@
       "id": "shakambhari",
       "title": {
        "hi": "शाकम्भरी माता",
-       "en": "Shakambhari Mata"
+       "en": "Shakambhari Mata",
+       "pa": "ਸ਼ਾਕੰਭਰੀ ਮਾਤਾ"
       },
       "children": [
        {
@@ -2627,11 +2875,13 @@
         "path": "hinduism/chalisa/shakambhari/shakambhari-chalisa",
         "title": {
          "hi": "श्री शाकम्भरी चालीसा",
-         "en": "Shri Shakambhari Chalisa"
+         "en": "Shri Shakambhari Chalisa",
+         "pa": "ਸ੍ਰੀ ਸ਼ਾਕੰਭਰੀ ਚਾਲੀਸਾ"
         },
         "desc": {
          "hi": "बन्दउ माँ शाकम्भरी चरणगुरू का धरकर ध्यान",
-         "en": "Shri Shakambhari Chalisa"
+         "en": "Shri Shakambhari Chalisa",
+         "pa": "ਬੰਦਉ ਮਾਂ ਸ਼ਾਕੰਭਰੀ ਚਰਣਗੁਰੂ ਕਾ ਧਰਕਰ ਧਿਆਨ"
         },
         "intro": {
          "hi": [
@@ -2652,7 +2902,8 @@
       "id": "santoshi",
       "title": {
        "hi": "संतोषी माता",
-       "en": "Santoshi Mata"
+       "en": "Santoshi Mata",
+       "pa": "ਸੰਤੋਸ਼ੀ ਮਾਤਾ"
       },
       "children": [
        {
@@ -2661,11 +2912,13 @@
         "path": "hinduism/chalisa/santoshi/santoshi-chalisa",
         "title": {
          "hi": "श्री संतोषी चालीसा",
-         "en": "Shri Santoshi Chalisa"
+         "en": "Shri Santoshi Chalisa",
+         "pa": "ਸ੍ਰੀ ਸੰਤੋਸ਼ੀ ਚਾਲੀਸਾ"
         },
         "desc": {
          "hi": "श्री गणपति पद नाय सिर धरि हिय शारदा ध्यान",
-         "en": "Shri Santoshi Chalisa"
+         "en": "Shri Santoshi Chalisa",
+         "pa": "ਸ੍ਰੀ ਗਣਪਤਿ ਪਦ ਨਾਇ ਸਿਰ ਧਰਿ ਹਿਯ ਸ਼ਾਰਦਾ ਧਿਆਨ"
         },
         "intro": {
          "hi": [
@@ -2684,7 +2937,8 @@
       "id": "shitala",
       "title": {
        "hi": "शीतला माता",
-       "en": "Shitala Mata"
+       "en": "Shitala Mata",
+       "pa": "ਸ਼ੀਤਲਾ ਮਾਤਾ"
       },
       "children": [
        {
@@ -2693,11 +2947,13 @@
         "path": "hinduism/chalisa/shitala/shitala-chalisa",
         "title": {
          "hi": "श्री शीतला चालीसा",
-         "en": "Shri Shitala Chalisa"
+         "en": "Shri Shitala Chalisa",
+         "pa": "ਸ੍ਰੀ ਸ਼ੀਤਲਾ ਚਾਲੀਸਾ"
         },
         "desc": {
          "hi": "जय-जय माता शीतला तुमहिं धरै जो ध्यान",
-         "en": "Shri Shitala Chalisa"
+         "en": "Shri Shitala Chalisa",
+         "pa": "ਜੈ-ਜੈ ਮਾਤਾ ਸ਼ੀਤਲਾ ਤੁਮਹਿੰ ਧਰੈ ਜੋ ਧਿਆਨ"
         },
         "intro": {
          "hi": [
@@ -2718,7 +2974,8 @@
       "id": "tulsi",
       "title": {
        "hi": "तुलसी माता",
-       "en": "Tulsi Mata"
+       "en": "Tulsi Mata",
+       "pa": "ਤੁਲਸੀ ਮਾਤਾ"
       },
       "children": [
        {
@@ -2727,11 +2984,13 @@
         "path": "hinduism/chalisa/tulsi/tulsi-chalisa",
         "title": {
          "hi": "श्री तुलसी चालीसा",
-         "en": "Shri Tulsi Chalisa"
+         "en": "Shri Tulsi Chalisa",
+         "pa": "ਸ੍ਰੀ ਤੁਲਸੀ ਚਾਲੀਸਾ"
         },
         "desc": {
          "hi": "जय जय तुलसी भगवती सत्यवती सुखदानी",
-         "en": "Shri Tulsi Chalisa"
+         "en": "Shri Tulsi Chalisa",
+         "pa": "ਜੈ ਜੈ ਤੁਲਸੀ ਭਗਵਤੀ ਸੱਤਿਆਵਤੀ ਸੁਖਦਾਨੀ"
         },
         "intro": {
          "hi": [
@@ -2752,7 +3011,8 @@
       "id": "ganga",
       "title": {
        "hi": "गंगा माता",
-       "en": "Ganga Mata"
+       "en": "Ganga Mata",
+       "pa": "ਗੰਗਾ ਮਾਤਾ"
       },
       "children": [
        {
@@ -2761,11 +3021,13 @@
         "path": "hinduism/chalisa/ganga/ganga-chalisa",
         "title": {
          "hi": "श्री गंगा चालीसा",
-         "en": "Shri Ganga Chalisa"
+         "en": "Shri Ganga Chalisa",
+         "pa": "ਸ੍ਰੀ ਗੰਗਾ ਚਾਲੀਸਾ"
         },
         "desc": {
          "hi": "जय जय जय जग पावनी जयति देवसरि गंग",
-         "en": "Shri Ganga Chalisa"
+         "en": "Shri Ganga Chalisa",
+         "pa": "ਜੈ ਜੈ ਜੈ ਜਗ ਪਾਵਨੀ ਜਯਤਿ ਦੇਵਸਰਿ ਗੰਗ"
         },
         "intro": {
          "hi": [
@@ -2786,7 +3048,8 @@
       "id": "narmada",
       "title": {
        "hi": "नर्मदा माता",
-       "en": "Narmada Mata"
+       "en": "Narmada Mata",
+       "pa": "ਨਰਮਦਾ ਮਾਤਾ"
       },
       "children": [
        {
@@ -2795,11 +3058,13 @@
         "path": "hinduism/chalisa/narmada/narmada-chalisa",
         "title": {
          "hi": "श्री नर्मदा चालीसा",
-         "en": "Shri Narmada Chalisa"
+         "en": "Shri Narmada Chalisa",
+         "pa": "ਸ੍ਰੀ ਨਰਮਦਾ ਚਾਲੀਸਾ"
         },
         "desc": {
          "hi": "देवि पूजिता नर्मदा महिमा बड़ी अपार",
-         "en": "Shri Narmada Chalisa"
+         "en": "Shri Narmada Chalisa",
+         "pa": "ਦੇਵਿ ਪੂਜਿਤਾ ਨਰਮਦਾ ਮਹਿਮਾ ਬੜੀ ਅਪਾਰ"
         },
         "intro": {
          "hi": [
@@ -2818,7 +3083,8 @@
       "id": "gita",
       "title": {
        "hi": "श्री गीता",
-       "en": "Shri Gita"
+       "en": "Shri Gita",
+       "pa": "ਸ੍ਰੀ ਗੀਤਾ"
       },
       "children": [
        {
@@ -2827,11 +3093,13 @@
         "path": "hinduism/chalisa/gita/gita-chalisa",
         "title": {
          "hi": "श्री गीता चालीसा",
-         "en": "Shri Gita Chalisa"
+         "en": "Shri Gita Chalisa",
+         "pa": "ਸ੍ਰੀ ਗੀਤਾ ਚਾਲੀਸਾ"
         },
         "desc": {
          "hi": "प्रथमहिं गुरुको शीश नवाऊँ",
-         "en": "Shri Gita Chalisa"
+         "en": "Shri Gita Chalisa",
+         "pa": "ਪ੍ਰਥਮਹਿੰ ਗੁਰੂ ਕੋ ਸ਼ੀਸ਼ ਨਵਾਊਂ"
         },
         "intro": {
          "hi": [
@@ -2850,7 +3118,8 @@
       "id": "pitar",
       "title": {
        "hi": "पितर देवता",
-       "en": "Pitar Devta"
+       "en": "Pitar Devta",
+       "pa": "ਪਿਤਰ ਦੇਵਤਾ"
       },
       "children": [
        {
@@ -2859,11 +3128,13 @@
         "path": "hinduism/chalisa/pitar/pitar-chalisa",
         "title": {
          "hi": "श्री पितर चालीसा",
-         "en": "Shri Pitar Chalisa"
+         "en": "Shri Pitar Chalisa",
+         "pa": "ਸ੍ਰੀ ਪਿਤਰ ਚਾਲੀਸਾ"
         },
         "desc": {
          "hi": "हे पितरेश्वर आपको दे दियो आशीर्वाद",
-         "en": "Shri Pitar Chalisa"
+         "en": "Shri Pitar Chalisa",
+         "pa": "ਹੇ ਪਿਤਰੇਸ਼ਵਰ ਆਪਕੋ ਦੇ ਦਿਯੋ ਆਸ਼ੀਰਵਾਦ"
         },
         "intro": {
          "hi": [
@@ -2884,7 +3155,8 @@
       "id": "shirdi-sai",
       "title": {
        "hi": "साईबाबा",
-       "en": "Sai Baba"
+       "en": "Sai Baba",
+       "pa": "ਸਾਈਂ ਬਾਬਾ"
       },
       "children": [
        {
@@ -2893,11 +3165,13 @@
         "path": "hinduism/chalisa/shirdi-sai/sai-chalisa",
         "title": {
          "hi": "श्री साई चालीसा",
-         "en": "Shri Sai Chalisa"
+         "en": "Shri Sai Chalisa",
+         "pa": "ਸ੍ਰੀ ਸਾਈਂ ਚਾਲੀਸਾ"
         },
         "desc": {
          "hi": "पहले साई के चरणों में अपना शीश नमाऊँ मैं",
-         "en": "Shri Sai Chalisa"
+         "en": "Shri Sai Chalisa",
+         "pa": "ਪਹਲੇ ਸਾਈਂ ਕੇ ਚਰਣੋਂ ਮੇਂ ਅਪਨਾ ਸ਼ੀਸ਼ ਨਮਾਊਂ ਮੈਂ"
         },
         "intro": {
          "hi": [
@@ -2918,7 +3192,8 @@
       "id": "khatu-shyam",
       "title": {
        "hi": "श्री खाटू श्याम",
-       "en": "Shri Khatu Shyam"
+       "en": "Shri Khatu Shyam",
+       "pa": "ਸ੍ਰੀ ਖਾਟੂ ਸ਼ਿਆਮ"
       },
       "children": [
        {
@@ -2927,11 +3202,13 @@
         "path": "hinduism/chalisa/khatu-shyam/khatu-shyam-chalisa",
         "title": {
          "hi": "श्री श्याम चालीसा",
-         "en": "Shri Shyam Chalisa"
+         "en": "Shri Shyam Chalisa",
+         "pa": "ਸ੍ਰੀ ਸ਼ਿਆਮ ਚਾਲੀਸਾ"
         },
         "desc": {
          "hi": "श्री गुरु चरण ध्यान धर सुमिरि सच्चिदानन्द",
-         "en": "Shri Shyam Chalisa"
+         "en": "Shri Shyam Chalisa",
+         "pa": "ਸ੍ਰੀ ਗੁਰੂ ਚਰਣ ਧਿਆਨ ਧਰ ਸੁਮਿਰਿ ਸੱਚਿਦਾਨੰਦ"
         },
         "intro": {
          "hi": [
@@ -2952,7 +3229,8 @@
       "id": "ramdev",
       "title": {
        "hi": "बाबा रामदेव",
-       "en": "Baba Ramdev"
+       "en": "Baba Ramdev",
+       "pa": "ਬਾਬਾ ਰਾਮਦੇਵ"
       },
       "children": [
        {
@@ -2961,11 +3239,13 @@
         "path": "hinduism/chalisa/ramdev/ramdev-chalisa",
         "title": {
          "hi": "श्री रामदेव चालीसा",
-         "en": "Shri Ramdev Chalisa"
+         "en": "Shri Ramdev Chalisa",
+         "pa": "ਸ੍ਰੀ ਰਾਮਦੇਵ ਚਾਲੀਸਾ"
         },
         "desc": {
          "hi": "श्री गुरु पद नमन करि गिरा गनेश मनाय",
-         "en": "Shri Ramdev Chalisa"
+         "en": "Shri Ramdev Chalisa",
+         "pa": "ਸ੍ਰੀ ਗੁਰੂ ਪਦ ਨਮਨ ਕਰਿ ਗਿਰਾ ਗਨੇਸ਼ ਮਨਾਇ"
         },
         "intro": {
          "hi": [
@@ -2986,7 +3266,8 @@
       "id": "gorakhnath",
       "title": {
        "hi": "गुरु गोरखनाथ",
-       "en": "Guru Gorakhnath"
+       "en": "Guru Gorakhnath",
+       "pa": "ਗੁਰੂ ਗੋਰਖਨਾਥ"
       },
       "children": [
        {
@@ -2995,11 +3276,13 @@
         "path": "hinduism/chalisa/gorakhnath/gorakhnath-chalisa",
         "title": {
          "hi": "श्री गोरख चालीसा",
-         "en": "Shri Gorakh Chalisa"
+         "en": "Shri Gorakh Chalisa",
+         "pa": "ਸ੍ਰੀ ਗੋਰਖ ਚਾਲੀਸਾ"
         },
         "desc": {
          "hi": "गणपति गिरजा पुत्र को सुमिरूँ बारम्बार",
-         "en": "Shri Gorakh Chalisa"
+         "en": "Shri Gorakh Chalisa",
+         "pa": "ਗਣਪਤਿ ਗਿਰਜਾ ਪੁੱਤਰ ਕੋ ਸੁਮਿਰੂੰ ਬਾਰੰਬਾਰ"
         },
         "intro": {
          "hi": [
@@ -3018,7 +3301,8 @@
       "id": "jaharveer",
       "title": {
        "hi": "जाहरवीर गोगाजी",
-       "en": "Jaharveer Goga Ji"
+       "en": "Jaharveer Goga Ji",
+       "pa": "ਜਾਹਰਵੀਰ ਗੋਗਾ ਜੀ"
       },
       "children": [
        {
@@ -3027,11 +3311,13 @@
         "path": "hinduism/chalisa/jaharveer/jaharveer-chalisa",
         "title": {
          "hi": "श्री जाहरवीर चालीसा",
-         "en": "Shri Jaharveer Chalisa"
+         "en": "Shri Jaharveer Chalisa",
+         "pa": "ਸ੍ਰੀ ਜਾਹਰਵੀਰ ਚਾਲੀਸਾ"
         },
         "desc": {
          "hi": "सुवन केहरी जेवर सुत महाबली रनधीर",
-         "en": "Shri Jaharveer Chalisa"
+         "en": "Shri Jaharveer Chalisa",
+         "pa": "ਸੁਵਨ ਕੇਹਰੀ ਜੇਵਰ ਸੁਤ ਮਹਾਬਲੀ ਰਨਧੀਰ"
         },
         "intro": {
          "hi": [
@@ -3052,7 +3338,8 @@
       "id": "pretraj",
       "title": {
        "hi": "प्रेतराज सरकार",
-       "en": "Pretraj Sarkar"
+       "en": "Pretraj Sarkar",
+       "pa": "ਪ੍ਰੇਤਰਾਜ ਸਰਕਾਰ"
       },
       "children": [
        {
@@ -3061,11 +3348,13 @@
         "path": "hinduism/chalisa/pretraj/pretraj-chalisa",
         "title": {
          "hi": "श्री प्रेतराज चालीसा",
-         "en": "Shri Pretraj Chalisa"
+         "en": "Shri Pretraj Chalisa",
+         "pa": "ਸ੍ਰੀ ਪ੍ਰੇਤਰਾਜ ਚਾਲੀਸਾ"
         },
         "desc": {
          "hi": "गणपति की कर वंदना गुरू चरनन चितलाय",
-         "en": "Shri Pretraj Chalisa"
+         "en": "Shri Pretraj Chalisa",
+         "pa": "ਗਣਪਤਿ ਕੀ ਕਰ ਵੰਦਨਾ ਗੁਰੂ ਚਰਨਨ ਚਿਤ ਲਾਇ"
         },
         "intro": {
          "hi": [
@@ -3084,7 +3373,8 @@
       "id": "baba-gangaram",
       "title": {
        "hi": "बाबा गंगाराम",
-       "en": "Baba Gangaram"
+       "en": "Baba Gangaram",
+       "pa": "ਬਾਬਾ ਗੰਗਾਰਾਮ"
       },
       "children": [
        {
@@ -3093,11 +3383,13 @@
         "path": "hinduism/chalisa/baba-gangaram/baba-gangaram-chalisa",
         "title": {
          "hi": "श्री बाबा गंगाराम चालीसा",
-         "en": "Shri Baba Gangaram Chalisa"
+         "en": "Shri Baba Gangaram Chalisa",
+         "pa": "ਸ੍ਰੀ ਬਾਬਾ ਗੰਗਾਰਾਮ ਚਾਲੀਸਾ"
         },
         "desc": {
          "hi": "अलख निरंजन आप हैं निरगुण सगुण हमेश",
-         "en": "Shri Baba Gangaram Chalisa"
+         "en": "Shri Baba Gangaram Chalisa",
+         "pa": "ਅਲਖ ਨਿਰੰਜਨ ਆਪ ਹੈਂ ਨਿਰਗੁਣ ਸਗੁਣ ਹਮੇਸ਼"
         },
         "intro": {
          "hi": [
@@ -3118,7 +3410,8 @@
       "id": "rani-sati",
       "title": {
        "hi": "राणी सती (दादीजी)",
-       "en": "Rani Sati (Dadi Ji)"
+       "en": "Rani Sati (Dadi Ji)",
+       "pa": "ਰਾਣੀ ਸਤੀ (ਦਾਦੀ ਜੀ)"
       },
       "children": [
        {
@@ -3127,11 +3420,13 @@
         "path": "hinduism/chalisa/rani-sati/rani-sati-chalisa",
         "title": {
          "hi": "श्री राणी सती चालीसा",
-         "en": "Shri Rani Sati Chalisa"
+         "en": "Shri Rani Sati Chalisa",
+         "pa": "ਸ੍ਰੀ ਰਾਣੀ ਸਤੀ ਚਾਲੀਸਾ"
         },
         "desc": {
          "hi": "श्री गुरु पद पंकज नमन दूषित भाव सुधार",
-         "en": "Shri Rani Sati Chalisa"
+         "en": "Shri Rani Sati Chalisa",
+         "pa": "ਸ੍ਰੀ ਗੁਰੂ ਪਦ ਪੰਕਜ ਨਮਨ ਦੂਸ਼ਿਤ ਭਾਵ ਸੁਧਾਰ"
         },
         "intro": {
          "hi": [
@@ -3152,7 +3447,8 @@
       "id": "ravidas",
       "title": {
        "hi": "गुरु रविदास",
-       "en": "Guru Ravidas"
+       "en": "Guru Ravidas",
+       "pa": "ਗੁਰੂ ਰਵਿਦਾਸ"
       },
       "children": [
        {
@@ -3161,11 +3457,13 @@
         "path": "hinduism/chalisa/ravidas/ravidas-chalisa",
         "title": {
          "hi": "श्री रविदास चालीसा",
-         "en": "Shri Ravidas Chalisa"
+         "en": "Shri Ravidas Chalisa",
+         "pa": "ਸ੍ਰੀ ਰਵਿਦਾਸ ਚਾਲੀਸਾ"
         },
         "desc": {
          "hi": "बन्दौं वीणा पाणि को देहु आय मोहिं ज्ञान",
-         "en": "Shri Ravidas Chalisa"
+         "en": "Shri Ravidas Chalisa",
+         "pa": "ਬੰਦੌਂ ਵੀਣਾ ਪਾਣਿ ਕੋ ਦੇਹੁ ਆਇ ਮੋਹਿੰ ਗਿਆਨ"
         },
         "intro": {
          "hi": [
@@ -3186,7 +3484,8 @@
       "id": "mahavir",
       "title": {
        "hi": "भगवान महावीर",
-       "en": "Bhagwan Mahavir"
+       "en": "Bhagwan Mahavir",
+       "pa": "ਭਗਵਾਨ ਮਹਾਵੀਰ"
       },
       "children": [
        {
@@ -3195,11 +3494,13 @@
         "path": "hinduism/chalisa/mahavir/mahavir-chalisa",
         "title": {
          "hi": "श्री महावीर चालीसा",
-         "en": "Shri Mahavir Chalisa"
+         "en": "Shri Mahavir Chalisa",
+         "pa": "ਸ੍ਰੀ ਮਹਾਵੀਰ ਚਾਲੀਸਾ"
         },
         "desc": {
          "hi": "शीश नवा अरिहन्त को सिद्धन करूँ प्रणाम",
-         "en": "Shri Mahavir Chalisa"
+         "en": "Shri Mahavir Chalisa",
+         "pa": "ਸ਼ੀਸ਼ ਨਵਾ ਅਰਿਹੰਤ ਕੋ ਸਿੱਧਨ ਕਰੂੰ ਪ੍ਰਣਾਮ"
         },
         "intro": {
          "hi": [
@@ -3222,18 +3523,21 @@
     "id": "aarti",
     "title": {
      "hi": "आरती",
-     "en": "Aarti"
+     "en": "Aarti",
+     "pa": "ਆਰਤੀ"
     },
     "desc": {
      "hi": "आरतियाँ",
-     "en": "Aartis"
+     "en": "Aartis",
+     "pa": "ਆਰਤੀਆਂ"
     },
     "children": [
      {
       "id": "ganesha",
       "title": {
        "hi": "श्री गणेश",
-       "en": "Shri Ganesh"
+       "en": "Shri Ganesh",
+       "pa": "ਸ੍ਰੀ ਗਣੇਸ਼"
       },
       "children": [
        {
@@ -3242,11 +3546,13 @@
         "path": "hinduism/aarti/ganesha/ganesh-aarti",
         "title": {
          "hi": "जय गणेश जय गणेश जय गणेश देवा",
-         "en": "Jai Ganesh Jai Ganesh Jai Ganesh Deva"
+         "en": "Jai Ganesh Jai Ganesh Jai Ganesh Deva",
+         "pa": "ਜੈ ਗਣੇਸ਼ ਜੈ ਗਣੇਸ਼ ਜੈ ਗਣੇਸ਼ ਦੇਵਾ"
         },
         "desc": {
          "hi": "आरती श्री गणेशजीकी",
-         "en": "The aarti of Shri Ganesh"
+         "en": "The aarti of Shri Ganesh",
+         "pa": "ਆਰਤੀ ਸ੍ਰੀ ਗਣੇਸ਼ ਜੀ ਦੀ"
         },
         "intro": {
          "hi": [
@@ -3265,11 +3571,13 @@
         "path": "hinduism/aarti/ganesha/gajvadan-vinayak-aarti",
         "title": {
          "hi": "आरती गजबदन विनायक की",
-         "en": "Aarti Gajbadan Vinayak Ki"
+         "en": "Aarti Gajbadan Vinayak Ki",
+         "pa": "ਆਰਤੀ ਗਜਬਦਨ ਵਿਨਾਇਕ ਕੀ"
         },
         "desc": {
          "en": "The aarti of Shri Ganesh",
-         "hi": "श्री गणेशकी आरती"
+         "hi": "श्री गणेशकी आरती",
+         "pa": "ਸ੍ਰੀ ਗਣੇਸ਼ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -3288,11 +3596,13 @@
         "path": "hinduism/aarti/ganesha/ganpati-seva-aarti",
         "title": {
          "hi": "गणपति की सेवा मंगल मेवा",
-         "en": "Ganpati Ki Seva Mangal Meva"
+         "en": "Ganpati Ki Seva Mangal Meva",
+         "pa": "ਗਣਪਤਿ ਕੀ ਸੇਵਾ ਮੰਗਲ ਮੇਵਾ"
         },
         "desc": {
          "en": "The aarti of Shri Ganesh",
-         "hi": "श्री गणेशकी आरती"
+         "hi": "श्री गणेशकी आरती",
+         "pa": "ਸ੍ਰੀ ਗਣੇਸ਼ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -3311,11 +3621,13 @@
       "id": "rama",
       "title": {
        "hi": "श्री राम",
-       "en": "Shri Ram"
+       "en": "Shri Ram",
+       "pa": "ਸ੍ਰੀ ਰਾਮ"
       },
       "desc": {
        "hi": "श्रीरामचन्द्र कृपालु · आरती कीजे श्री रामलला की",
-       "en": "Shri Ramchandra Kripalu · Aarti Kije Shri Ramlala Ki"
+       "en": "Shri Ramchandra Kripalu · Aarti Kije Shri Ramlala Ki",
+       "pa": "ਸ੍ਰੀ ਰਾਮਚੰਦਰ ਕ੍ਰਿਪਾਲੂ · ਆਰਤੀ ਕੀਜੇ ਸ੍ਰੀ ਰਾਮਲਲਾ ਕੀ"
       },
       "children": [
        {
@@ -3324,11 +3636,13 @@
         "path": "hinduism/aarti/rama/shri-ramchandra-kripalu",
         "title": {
          "hi": "श्रीरामचन्द्र कृपालु",
-         "en": "Shri Ramchandra Kripalu"
+         "en": "Shri Ramchandra Kripalu",
+         "pa": "ਸ੍ਰੀ ਰਾਮਚੰਦਰ ਕ੍ਰਿਪਾਲੂ"
         },
         "desc": {
          "hi": "गोस्वामी तुलसीदास · श्रीराम-स्तुति",
-         "en": "Goswami Tulsidas · Shri Ram Stuti"
+         "en": "Goswami Tulsidas · Shri Ram Stuti",
+         "pa": "ਗੋਸਵਾਮੀ ਤੁਲਸੀਦਾਸ · ਸ੍ਰੀ ਰਾਮ ਦੀ ਉਸਤਤ"
         },
         "salute": "॥ जय श्रीराम ॥",
         "intro": {
@@ -3348,11 +3662,13 @@
         "path": "hinduism/aarti/rama/ramlala-aarti",
         "title": {
          "hi": "आरती कीजे श्री रामलला की",
-         "en": "Aarti Kije Shri Ramlala Ki"
+         "en": "Aarti Kije Shri Ramlala Ki",
+         "pa": "ਆਰਤੀ ਕੀਜੇ ਸ੍ਰੀ ਰਾਮਲਲਾ ਕੀ"
         },
         "desc": {
          "hi": "रघुनंदन सम्पूर्ण कला की",
-         "en": "Raghunandan sampurna kala ki"
+         "en": "Raghunandan sampurna kala ki",
+         "pa": "ਰਘੁਨੰਦਨ ਸੰਪੂਰਨ ਕਲਾ ਕੀ"
         },
         "salute": "॥ जय श्रीराम ॥",
         "intro": {
@@ -3372,11 +3688,13 @@
         "path": "hinduism/aarti/rama/janakinath-aarti",
         "title": {
          "hi": "जय जानकीनाथा जय श्रीरघुनाथा",
-         "en": "Jai Janakinatha Jai Shri Raghunatha"
+         "en": "Jai Janakinatha Jai Shri Raghunatha",
+         "pa": "ਜੈ ਜਾਨਕੀਨਾਥਾ ਜੈ ਸ੍ਰੀ ਰਘੁਨਾਥਾ"
         },
         "desc": {
          "en": "The aarti of Shri Ram",
-         "hi": "श्री रामकी आरती"
+         "hi": "श्री रामकी आरती",
+         "pa": "ਸ੍ਰੀ ਰਾਮ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -3395,11 +3713,13 @@
         "path": "hinduism/aarti/rama/raghuvar-aarti",
         "title": {
          "hi": "आरती कीजै श्री रघुवर जी की",
-         "en": "Aarti Kijai Shri Raghuvar Ji Ki"
+         "en": "Aarti Kijai Shri Raghuvar Ji Ki",
+         "pa": "ਆਰਤੀ ਕੀਜੈ ਸ੍ਰੀ ਰਘੁਵਰ ਜੀ ਕੀ"
         },
         "desc": {
          "en": "The aarti of Shri Ram",
-         "hi": "श्री रामकी आरती"
+         "hi": "श्री रामकी आरती",
+         "pa": "ਸ੍ਰੀ ਰਾਮ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -3418,11 +3738,13 @@
         "path": "hinduism/aarti/rama/ram-raghupati-aarti",
         "title": {
          "hi": "बन्दौं रघुपति करुना निधान",
-         "en": "Bandaun Raghupati Karuna Nidhan"
+         "en": "Bandaun Raghupati Karuna Nidhan",
+         "pa": "ਬੰਦੌਂ ਰਘੁਪਤਿ ਕਰੁਨਾ ਨਿਧਾਨ"
         },
         "desc": {
          "en": "The aarti of Shri Ram",
-         "hi": "श्री रामकी आरती"
+         "hi": "श्री रामकी आरती",
+         "pa": "ਸ੍ਰੀ ਰਾਮ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -3441,11 +3763,13 @@
         "path": "hinduism/aarti/rama/ram-raghuvir-aarti",
         "title": {
          "hi": "ऐसी आरती राम रघुबीर की करहि मन",
-         "en": "Aisi Aarti Ram Raghubir Ki Karahi Man"
+         "en": "Aisi Aarti Ram Raghubir Ki Karahi Man",
+         "pa": "ਐਸੀ ਆਰਤੀ ਰਾਮ ਰਘੁਬੀਰ ਕੀ ਕਰਹਿ ਮਨ"
         },
         "desc": {
          "en": "The aarti of Shri Ram",
-         "hi": "श्री रामकी आरती"
+         "hi": "श्री रामकी आरती",
+         "pa": "ਸ੍ਰੀ ਰਾਮ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -3464,11 +3788,13 @@
         "path": "hinduism/aarti/rama/ramayan-aarti",
         "title": {
          "hi": "आरति श्रीरामायनजी की",
-         "en": "Aarti Shri Ramayanji Ki"
+         "en": "Aarti Shri Ramayanji Ki",
+         "pa": "ਆਰਤਿ ਸ੍ਰੀ ਰਾਮਾਇਣ ਜੀ ਕੀ"
         },
         "desc": {
          "hi": "श्रीरामचरितमानसकी आरती",
-         "en": "The aarti of the Shri Ramcharitmanas"
+         "en": "The aarti of the Shri Ramcharitmanas",
+         "pa": "ਸ੍ਰੀ ਰਾਮਚਰਿਤਮਾਨਸ ਦੀ ਆਰਤੀ"
         },
         "salute": "॥ जय श्रीराम ॥",
         "intro": {
@@ -3488,11 +3814,13 @@
         "path": "hinduism/aarti/rama/sitaram-aarti",
         "title": {
          "hi": "गाओ गाओ री प्रियाप्रीतम की आरती गाओ",
-         "en": "Gao Gao Ri Priyapritam Ki Aarti Gao"
+         "en": "Gao Gao Ri Priyapritam Ki Aarti Gao",
+         "pa": "ਗਾਓ ਗਾਓ ਰੀ ਪ੍ਰਿਯਾ ਪ੍ਰੀਤਮ ਕੀ ਆਰਤੀ ਗਾਓ"
         },
         "desc": {
          "hi": "श्रीसीतारामकी आरती",
-         "en": "The aarti of Shri Sitaram"
+         "en": "The aarti of Shri Sitaram",
+         "pa": "ਸ੍ਰੀ ਸੀਤਾਰਾਮ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -3511,7 +3839,8 @@
       "id": "sita",
       "title": {
        "hi": "सीता माता",
-       "en": "Sita Mata"
+       "en": "Sita Mata",
+       "pa": "ਸੀਤਾ ਮਾਤਾ"
       },
       "children": [
        {
@@ -3520,11 +3849,13 @@
         "path": "hinduism/aarti/sita/janaki-aarti",
         "title": {
          "hi": "आरती कीजै श्रीजनक लली की",
-         "en": "Aarti Kijai Shri Janak Lali Ki"
+         "en": "Aarti Kijai Shri Janak Lali Ki",
+         "pa": "ਆਰਤੀ ਕੀਜੈ ਸ੍ਰੀ ਜਨਕ ਲਲੀ ਕੀ"
         },
         "desc": {
          "en": "The aarti of Sita Mata",
-         "hi": "सीता माताकी आरती"
+         "hi": "सीता माताकी आरती",
+         "pa": "ਸੀਤਾ ਮਾਤਾ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -3543,11 +3874,13 @@
         "path": "hinduism/aarti/sita/sita-aarti",
         "title": {
          "hi": "आरती श्री जनक दुलारी की",
-         "en": "Aarti Shri Janak Dulari Ki"
+         "en": "Aarti Shri Janak Dulari Ki",
+         "pa": "ਆਰਤੀ ਸ੍ਰੀ ਜਨਕ ਦੁਲਾਰੀ ਕੀ"
         },
         "desc": {
          "en": "The aarti of Sita Mata",
-         "hi": "सीता माताकी आरती"
+         "hi": "सीता माताकी आरती",
+         "pa": "ਸੀਤਾ ਮਾਤਾ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -3566,11 +3899,13 @@
       "id": "hanuman",
       "title": {
        "hi": "श्री हनुमान",
-       "en": "Shri Hanuman"
+       "en": "Shri Hanuman",
+       "pa": "ਸ੍ਰੀ ਹਨੂੰਮਾਨ"
       },
       "desc": {
        "hi": "आरती कीजै हनुमान लला की",
-       "en": "Aarti Kijai Hanuman Lala Ki"
+       "en": "Aarti Kijai Hanuman Lala Ki",
+       "pa": "ਆਰਤੀ ਕੀਜੈ ਹਨੂੰਮਾਨ ਲਲਾ ਕੀ"
       },
       "children": [
        {
@@ -3579,11 +3914,13 @@
         "path": "hinduism/aarti/hanuman/hanuman-aarti",
         "title": {
          "hi": "आरती कीजै हनुमान लला की",
-         "en": "Aarti Kijai Hanuman Lala Ki"
+         "en": "Aarti Kijai Hanuman Lala Ki",
+         "pa": "ਆਰਤੀ ਕੀਜੈ ਹਨੂੰਮਾਨ ਲਲਾ ਕੀ"
         },
         "desc": {
          "en": "The aarti of Shri Hanuman",
-         "hi": "श्री हनुमानकी आरती"
+         "hi": "श्री हनुमानकी आरती",
+         "pa": "ਸ੍ਰੀ ਹਨੂੰਮਾਨ ਦੀ ਆਰਤੀ"
         },
         "salute": "॥ जय बजरंगबली ॥",
         "intro": {
@@ -3603,11 +3940,13 @@
         "path": "hinduism/aarti/hanuman/balaji-aarti",
         "title": {
          "hi": "ॐ जय हनुमत वीरा",
-         "en": "Om Jai Hanumat Veera"
+         "en": "Om Jai Hanumat Veera",
+         "pa": "ਓਮ ਜੈ ਹਨੁਮਤ ਵੀਰਾ"
         },
         "desc": {
          "en": "The aarti of Shri Hanuman",
-         "hi": "श्री हनुमानकी आरती"
+         "hi": "श्री हनुमानकी आरती",
+         "pa": "ਸ੍ਰੀ ਹਨੂੰਮਾਨ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -3626,11 +3965,13 @@
         "path": "hinduism/aarti/hanuman/mangal-murti-hanuman-aarti",
         "title": {
          "hi": "मंगल मूरति जय जय हनुमन्ता",
-         "en": "Mangal Murti Jai Jai Hanumanta"
+         "en": "Mangal Murti Jai Jai Hanumanta",
+         "pa": "ਮੰਗਲ ਮੂਰਤਿ ਜੈ ਜੈ ਹਨੁਮੰਤਾ"
         },
         "desc": {
          "en": "The aarti of Shri Hanuman",
-         "hi": "श्री हनुमानकी आरती"
+         "hi": "श्री हनुमानकी आरती",
+         "pa": "ਸ੍ਰੀ ਹਨੂੰਮਾਨ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -3649,11 +3990,13 @@
         "path": "hinduism/aarti/hanuman/pavansut-hanuman-aarti",
         "title": {
          "hi": "जयति मंगलागार",
-         "en": "Jayati Mangalagar"
+         "en": "Jayati Mangalagar",
+         "pa": "ਜਯਤਿ ਮੰਗਲਾਗਾਰ"
         },
         "desc": {
          "en": "The aarti of Shri Hanuman",
-         "hi": "श्री हनुमानकी आरती"
+         "hi": "श्री हनुमानकी आरती",
+         "pa": "ਸ੍ਰੀ ਹਨੂੰਮਾਨ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -3672,11 +4015,13 @@
       "id": "shiva",
       "title": {
        "hi": "श्री शिव",
-       "en": "Shri Shiv"
+       "en": "Shri Shiv",
+       "pa": "ਸ੍ਰੀ ਸ਼ਿਵ"
       },
       "desc": {
        "hi": "ॐ जय शिव ओंकारा",
-       "en": "Om Jai Shiv Omkara"
+       "en": "Om Jai Shiv Omkara",
+       "pa": "ਓਮ ਜੈ ਸ਼ਿਵ ਓਂਕਾਰਾ"
       },
       "children": [
        {
@@ -3685,11 +4030,13 @@
         "path": "hinduism/aarti/shiva/shiv-aarti",
         "title": {
          "hi": "ॐ जय शिव ओंकारा",
-         "en": "Om Jai Shiv Omkara"
+         "en": "Om Jai Shiv Omkara",
+         "pa": "ਓਮ ਜੈ ਸ਼ਿਵ ਓਂਕਾਰਾ"
         },
         "desc": {
          "hi": "आरती श्रीशिवजीकी",
-         "en": "The aarti of Shri Shiv"
+         "en": "The aarti of Shri Shiv",
+         "pa": "ਆਰਤੀ ਸ੍ਰੀ ਸ਼ਿਵ ਜੀ ਦੀ"
         },
         "salute": "॥ ॐ नमः शिवाय ॥",
         "intro": {
@@ -3709,11 +4056,13 @@
         "path": "hinduism/aarti/shiva/gangadhar-aarti",
         "title": {
          "hi": "ॐ जय गङ्गाधर",
-         "en": "Om Jai Gangadhar"
+         "en": "Om Jai Gangadhar",
+         "pa": "ਓਮ ਜੈ ਗੰਗਾਧਰ"
         },
         "desc": {
          "en": "The aarti of Shri Shiv",
-         "hi": "श्री शिवकी आरती"
+         "hi": "श्री शिवकी आरती",
+         "pa": "ਸ੍ਰੀ ਸ਼ਿਵ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -3732,11 +4081,13 @@
         "path": "hinduism/aarti/shiva/har-har-mahadev-aarti",
         "title": {
          "hi": "हर हर हर महादेव",
-         "en": "Har Har Har Mahadev"
+         "en": "Har Har Har Mahadev",
+         "pa": "ਹਰ ਹਰ ਹਰ ਮਹਾਦੇਵ"
         },
         "desc": {
          "en": "The aarti of Shri Shiv",
-         "hi": "श्री शिवकी आरती"
+         "hi": "श्री शिवकी आरती",
+         "pa": "ਸ੍ਰੀ ਸ਼ਿਵ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -3755,11 +4106,13 @@
         "path": "hinduism/aarti/shiva/kailashvasi-aarti",
         "title": {
          "hi": "शीश गंग अर्धन्ग पार्वती",
-         "en": "Shish Gang Ardhang Parvati"
+         "en": "Shish Gang Ardhang Parvati",
+         "pa": "ਸ਼ੀਸ਼ ਗੰਗ ਅਰਧੰਗ ਪਾਰਵਤੀ"
         },
         "desc": {
          "en": "The aarti of Shri Shiv",
-         "hi": "श्री शिवकी आरती"
+         "hi": "श्री शिवकी आरती",
+         "pa": "ਸ੍ਰੀ ਸ਼ਿਵ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -3778,11 +4131,13 @@
         "path": "hinduism/aarti/shiva/shankar-aarti",
         "title": {
          "hi": "जयति जयति जग-निवास",
-         "en": "Jayati Jayati Jag Nivas"
+         "en": "Jayati Jayati Jag Nivas",
+         "pa": "ਜਯਤਿ ਜਯਤਿ ਜਗ-ਨਿਵਾਸ"
         },
         "desc": {
          "en": "The aarti of Shri Shiv",
-         "hi": "श्री शिवकी आरती"
+         "hi": "श्री शिवकी आरती",
+         "pa": "ਸ੍ਰੀ ਸ਼ਿਵ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -3801,11 +4156,13 @@
       "id": "vishnu",
       "title": {
        "hi": "श्री विष्णु",
-       "en": "Shri Vishnu"
+       "en": "Shri Vishnu",
+       "pa": "ਸ੍ਰੀ ਵਿਸ਼ਨੂੰ"
       },
       "desc": {
        "hi": "ॐ जय जगदीश हरे",
-       "en": "Om Jai Jagdish Hare"
+       "en": "Om Jai Jagdish Hare",
+       "pa": "ਓਮ ਜੈ ਜਗਦੀਸ਼ ਹਰੇ"
       },
       "children": [
        {
@@ -3814,11 +4171,13 @@
         "path": "hinduism/aarti/vishnu/jagdish-aarti",
         "title": {
          "hi": "ॐ जय जगदीश हरे",
-         "en": "Om Jai Jagdish Hare"
+         "en": "Om Jai Jagdish Hare",
+         "pa": "ਓਮ ਜੈ ਜਗਦੀਸ਼ ਹਰੇ"
         },
         "desc": {
          "hi": "आरती श्रीजगदीशजीकी",
-         "en": "The aarti of Shri Jagdish"
+         "en": "The aarti of Shri Jagdish",
+         "pa": "ਆਰਤੀ ਸ੍ਰੀ ਜਗਦੀਸ਼ ਜੀ ਦੀ"
         },
         "salute": "॥ ॐ नमो भगवते वासुदेवाय ॥",
         "intro": {
@@ -3838,11 +4197,13 @@
         "path": "hinduism/aarti/vishnu/badrinath-aarti",
         "title": {
          "hi": "जय जय श्री बदरीनाथ",
-         "en": "Jai Jai Shri Badrinath"
+         "en": "Jai Jai Shri Badrinath",
+         "pa": "ਜੈ ਜੈ ਸ੍ਰੀ ਬਦਰੀਨਾਥ"
         },
         "desc": {
          "en": "The aarti of Shri Vishnu",
-         "hi": "श्री विष्णुकी आरती"
+         "hi": "श्री विष्णुकी आरती",
+         "pa": "ਸ੍ਰੀ ਵਿਸ਼ਨੂੰ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -3861,11 +4222,13 @@
         "path": "hinduism/aarti/vishnu/ekadashi-aarti",
         "title": {
          "hi": "ॐ जय एकादशी",
-         "en": "Om Jai Ekadashi"
+         "en": "Om Jai Ekadashi",
+         "pa": "ਓਮ ਜੈ ਏਕਾਦਸ਼ੀ"
         },
         "desc": {
          "en": "The aarti of Ekadashi Mata",
-         "hi": "एकादशी माताकी आरती"
+         "hi": "एकादशी माताकी आरती",
+         "pa": "ਏਕਾਦਸ਼ੀ ਮਾਤਾ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -3884,11 +4247,13 @@
         "path": "hinduism/aarti/vishnu/lakshmi-narayan-aarti",
         "title": {
          "hi": "जय लक्ष्मी-विष्णो",
-         "en": "Jai Lakshmi-Vishno"
+         "en": "Jai Lakshmi-Vishno",
+         "pa": "ਜੈ ਲਕਸ਼ਮੀ-ਵਿਸ਼ਨੋ"
         },
         "desc": {
          "hi": "श्रीलक्ष्मीनारायणकी आरती",
-         "en": "The aarti of Shri Lakshmi Narayan"
+         "en": "The aarti of Shri Lakshmi Narayan",
+         "pa": "ਸ੍ਰੀ ਲਕਸ਼ਮੀਨਾਰਾਇਣ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -3907,11 +4272,13 @@
         "path": "hinduism/aarti/vishnu/purushottam-aarti",
         "title": {
          "hi": "जय पुरुषोत्तम देवा",
-         "en": "Jai Purushottam Deva"
+         "en": "Jai Purushottam Deva",
+         "pa": "ਜੈ ਪੁਰਸ਼ੋਤਮ ਦੇਵਾ"
         },
         "desc": {
          "en": "The aarti of Shri Vishnu",
-         "hi": "श्री विष्णुकी आरती"
+         "hi": "श्री विष्णुकी आरती",
+         "pa": "ਸ੍ਰੀ ਵਿਸ਼ਨੂੰ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -3930,11 +4297,13 @@
         "path": "hinduism/aarti/vishnu/satyanarayan-aarti",
         "title": {
          "hi": "जय लक्ष्मी रमणा",
-         "en": "Jai Lakshmi Ramana"
+         "en": "Jai Lakshmi Ramana",
+         "pa": "ਜੈ ਲਕਸ਼ਮੀ ਰਮਣਾ"
         },
         "desc": {
          "en": "The aarti of Shri Vishnu",
-         "hi": "श्री विष्णुकी आरती"
+         "hi": "श्री विष्णुकी आरती",
+         "pa": "ਸ੍ਰੀ ਵਿਸ਼ਨੂੰ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -3953,7 +4322,8 @@
       "id": "krishna",
       "title": {
        "hi": "श्री कृष्ण",
-       "en": "Shri Krishna"
+       "en": "Shri Krishna",
+       "pa": "ਸ੍ਰੀ ਕ੍ਰਿਸ਼ਨ"
       },
       "children": [
        {
@@ -3962,11 +4332,13 @@
         "path": "hinduism/aarti/krishna/banke-bihari-aarti",
         "title": {
          "hi": "श्री बाँकेबिहारी तेरी आरती गाऊँ",
-         "en": "Shri Banke Bihari Teri Aarti Gaun"
+         "en": "Shri Banke Bihari Teri Aarti Gaun",
+         "pa": "ਸ੍ਰੀ ਬਾਂਕੇ ਬਿਹਾਰੀ ਤੇਰੀ ਆਰਤੀ ਗਾਊਂ"
         },
         "desc": {
          "en": "The aarti of Shri Krishna",
-         "hi": "श्री कृष्णकी आरती"
+         "hi": "श्री कृष्णकी आरती",
+         "pa": "ਸ੍ਰੀ ਕ੍ਰਿਸ਼ਨ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -3985,11 +4357,13 @@
         "path": "hinduism/aarti/krishna/giridhari-aarti",
         "title": {
          "hi": "जय जय गिरिधारी प्रभु",
-         "en": "Jai Jai Giridhari Prabhu"
+         "en": "Jai Jai Giridhari Prabhu",
+         "pa": "ਜੈ ਜੈ ਗਿਰਿਧਾਰੀ ਪ੍ਰਭੂ"
         },
         "desc": {
          "en": "The aarti of Shri Krishna",
-         "hi": "श्री कृष्णकी आरती"
+         "hi": "श्री कृष्णकी आरती",
+         "pa": "ਸ੍ਰੀ ਕ੍ਰਿਸ਼ਨ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -4008,11 +4382,13 @@
         "path": "hinduism/aarti/krishna/giriraj-aarti",
         "title": {
          "hi": "ॐ जय जय जय गिरिराज",
-         "en": "Om Jai Jai Jai Giriraj"
+         "en": "Om Jai Jai Jai Giriraj",
+         "pa": "ਓਮ ਜੈ ਜੈ ਜੈ ਗਿਰਿਰਾਜ"
         },
         "desc": {
          "en": "The aarti of Shri Krishna",
-         "hi": "श्री कृष्णकी आरती"
+         "hi": "श्री कृष्णकी आरती",
+         "pa": "ਸ੍ਰੀ ਕ੍ਰਿਸ਼ਨ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -4031,11 +4407,13 @@
         "path": "hinduism/aarti/krishna/govardhan-aarti",
         "title": {
          "hi": "श्री गोवर्धन महाराज",
-         "en": "Shri Govardhan Maharaj"
+         "en": "Shri Govardhan Maharaj",
+         "pa": "ਸ੍ਰੀ ਗੋਵਰਧਨ ਮਹਾਰਾਜ"
         },
         "desc": {
          "en": "The aarti of Shri Krishna",
-         "hi": "श्री कृष्णकी आरती"
+         "hi": "श्री कृष्णकी आरती",
+         "pa": "ਸ੍ਰੀ ਕ੍ਰਿਸ਼ਨ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -4054,11 +4432,13 @@
         "path": "hinduism/aarti/krishna/krishna-kanhaiya-aarti",
         "title": {
          "hi": "आरती श्रीकृष्ण कन्हैया की",
-         "en": "Aarti Shri Krishna Kanhaiya Ki"
+         "en": "Aarti Shri Krishna Kanhaiya Ki",
+         "pa": "ਆਰਤੀ ਸ੍ਰੀ ਕ੍ਰਿਸ਼ਨ ਕਨ੍ਹਈਆ ਕੀ"
         },
         "desc": {
          "en": "The aarti of Shri Krishna",
-         "hi": "श्री कृष्णकी आरती"
+         "hi": "श्री कृष्णकी आरती",
+         "pa": "ਸ੍ਰੀ ਕ੍ਰਿਸ਼ਨ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -4077,11 +4457,13 @@
         "path": "hinduism/aarti/krishna/kunj-bihari-aarti",
         "title": {
          "hi": "आरती कुंजबिहारी की",
-         "en": "Aarti Kunj Bihari Ki"
+         "en": "Aarti Kunj Bihari Ki",
+         "pa": "ਆਰਤੀ ਕੁੰਜ ਬਿਹਾਰੀ ਕੀ"
         },
         "desc": {
          "en": "The aarti of Shri Krishna",
-         "hi": "श्री कृष्णकी आरती"
+         "hi": "श्री कृष्णकी आरती",
+         "pa": "ਸ੍ਰੀ ਕ੍ਰਿਸ਼ਨ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -4100,11 +4482,13 @@
         "path": "hinduism/aarti/krishna/natvar-aarti",
         "title": {
          "hi": "आरती कीजै श्रीनटवर जी की",
-         "en": "Aarti Kijai Shri Natvar Ji Ki"
+         "en": "Aarti Kijai Shri Natvar Ji Ki",
+         "pa": "ਆਰਤੀ ਕੀਜੈ ਸ੍ਰੀ ਨਟਵਰ ਜੀ ਕੀ"
         },
         "desc": {
          "en": "The aarti of Shri Krishna",
-         "hi": "श्री कृष्णकी आरती"
+         "hi": "श्री कृष्णकी आरती",
+         "pa": "ਸ੍ਰੀ ਕ੍ਰਿਸ਼ਨ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -4123,11 +4507,13 @@
         "path": "hinduism/aarti/krishna/yashoda-lala-aarti",
         "title": {
          "hi": "आरति करत यसोदा प्रमुदित",
-         "en": "Aarti Karat Yasoda Pramudit"
+         "en": "Aarti Karat Yasoda Pramudit",
+         "pa": "ਆਰਤਿ ਕਰਤ ਯਸੋਦਾ ਪ੍ਰਮੁਦਿਤ"
         },
         "desc": {
          "en": "The aarti of Shri Krishna",
-         "hi": "श्री कृष्णकी आरती"
+         "hi": "श्री कृष्णकी आरती",
+         "pa": "ਸ੍ਰੀ ਕ੍ਰਿਸ਼ਨ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -4146,11 +4532,13 @@
         "path": "hinduism/aarti/krishna/yugal-kishor-aarti",
         "title": {
          "hi": "आरती जुगल किशोर की कीजै",
-         "en": "Aarti Jugal Kishor Ki Kijai"
+         "en": "Aarti Jugal Kishor Ki Kijai",
+         "pa": "ਆਰਤੀ ਜੁਗਲ ਕਿਸ਼ੋਰ ਕੀ ਕੀਜੈ"
         },
         "desc": {
          "en": "The aarti of Shri Krishna",
-         "hi": "श्री कृष्णकी आरती"
+         "hi": "श्री कृष्णकी आरती",
+         "pa": "ਸ੍ਰੀ ਕ੍ਰਿਸ਼ਨ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -4169,7 +4557,8 @@
       "id": "radha",
       "title": {
        "hi": "श्री राधा (राधारानी)",
-       "en": "Shri Radha (Radha Rani)"
+       "en": "Shri Radha (Radha Rani)",
+       "pa": "ਸ੍ਰੀ ਰਾਧਾ (ਰਾਧਾ ਰਾਣੀ)"
       },
       "children": [
        {
@@ -4178,11 +4567,13 @@
         "path": "hinduism/aarti/radha/vrishbhanu-lali-aarti",
         "title": {
          "hi": "आरति श्रीवृषभानुलली की",
-         "en": "Aarti Shri Vrishbhanu Lali Ki"
+         "en": "Aarti Shri Vrishbhanu Lali Ki",
+         "pa": "ਆਰਤਿ ਸ੍ਰੀ ਵ੍ਰਿਸ਼ਭਾਨੁਲਲੀ ਕੀ"
         },
         "desc": {
          "en": "The aarti of Shri Radha (Radha Rani)",
-         "hi": "श्री राधा (राधारानी)की आरती"
+         "hi": "श्री राधा (राधारानी)की आरती",
+         "pa": "ਸ੍ਰੀ ਰਾਧਾ (ਰਾਧਾ ਰਾਣੀ) ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -4201,11 +4592,13 @@
         "path": "hinduism/aarti/radha/vrishbhanu-suta-aarti",
         "title": {
          "hi": "आरती श्री वृषभानुसुता की",
-         "en": "Aarti Shri Vrishbhanu Suta Ki"
+         "en": "Aarti Shri Vrishbhanu Suta Ki",
+         "pa": "ਆਰਤੀ ਸ੍ਰੀ ਵ੍ਰਿਸ਼ਭਾਨੁਸੁਤਾ ਕੀ"
         },
         "desc": {
          "en": "The aarti of Shri Radha (Radha Rani)",
-         "hi": "श्री राधा (राधारानी)की आरती"
+         "hi": "श्री राधा (राधारानी)की आरती",
+         "pa": "ਸ੍ਰੀ ਰਾਧਾ (ਰਾਧਾ ਰਾਣੀ) ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -4224,7 +4617,8 @@
       "id": "narasimha",
       "title": {
        "hi": "श्री नरसिंह",
-       "en": "Shri Narasimha"
+       "en": "Shri Narasimha",
+       "pa": "ਸ੍ਰੀ ਨਰਸਿੰਘ"
       },
       "children": [
        {
@@ -4233,11 +4627,13 @@
         "path": "hinduism/aarti/narasimha/narsingh-aarti",
         "title": {
          "hi": "ॐ जय नरसिंह हरे",
-         "en": "Om Jai Narsingh Hare"
+         "en": "Om Jai Narsingh Hare",
+         "pa": "ਓਮ ਜੈ ਨਰਸਿੰਘ ਹਰੇ"
         },
         "desc": {
          "en": "The aarti of Shri Narasimha",
-         "hi": "श्री नरसिंहकी आरती"
+         "hi": "श्री नरसिंहकी आरती",
+         "pa": "ਸ੍ਰੀ ਨਰਸਿੰਘ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -4256,11 +4652,13 @@
         "path": "hinduism/aarti/narasimha/narsingh-kunwar-aarti",
         "title": {
          "hi": "आरती कीजै नरसिंह कुँवर की",
-         "en": "Aarti Kijai Narsingh Kunwar Ki"
+         "en": "Aarti Kijai Narsingh Kunwar Ki",
+         "pa": "ਆਰਤੀ ਕੀਜੈ ਨਰਸਿੰਘ ਕੁੰਵਰ ਕੀ"
         },
         "desc": {
          "en": "The aarti of Shri Narasimha",
-         "hi": "श्री नरसिंहकी आरती"
+         "hi": "श्री नरसिंहकी आरती",
+         "pa": "ਸ੍ਰੀ ਨਰਸਿੰਘ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -4279,7 +4677,8 @@
       "id": "parashurama",
       "title": {
        "hi": "श्री परशुराम",
-       "en": "Shri Parshuram"
+       "en": "Shri Parshuram",
+       "pa": "ਸ੍ਰੀ ਪਰਸ਼ੂਰਾਮ"
       },
       "children": [
        {
@@ -4288,11 +4687,13 @@
         "path": "hinduism/aarti/parashurama/parashuram-aarti",
         "title": {
          "hi": "ॐ जय परशुधारी",
-         "en": "Om Jai Parshudhari"
+         "en": "Om Jai Parshudhari",
+         "pa": "ਓਮ ਜੈ ਪਰਸ਼ੂਧਾਰੀ"
         },
         "desc": {
          "en": "The aarti of Shri Parshuram",
-         "hi": "श्री परशुरामकी आरती"
+         "hi": "श्री परशुरामकी आरती",
+         "pa": "ਸ੍ਰੀ ਪਰਸ਼ੂਰਾਮ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -4311,7 +4712,8 @@
       "id": "brahma",
       "title": {
        "hi": "ब्रह्माजी",
-       "en": "Brahma Ji"
+       "en": "Brahma Ji",
+       "pa": "ਬ੍ਰਹਮਾ ਜੀ"
       },
       "children": [
        {
@@ -4320,11 +4722,13 @@
         "path": "hinduism/aarti/brahma/brahma-aarti",
         "title": {
          "hi": "पितु मातु सहायक स्वामी सखा",
-         "en": "Pitu Matu Sahayak Swami Sakha"
+         "en": "Pitu Matu Sahayak Swami Sakha",
+         "pa": "ਪਿਤੁ ਮਾਤੁ ਸਹਾਇਕ ਸਵਾਮੀ ਸਖਾ"
         },
         "desc": {
          "en": "The aarti of Brahma Ji",
-         "hi": "ब्रह्माजीकी आरती"
+         "hi": "ब्रह्माजीकी आरती",
+         "pa": "ਬ੍ਰਹਮਾ ਜੀ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -4343,7 +4747,8 @@
       "id": "surya",
       "title": {
        "hi": "सूर्यदेव",
-       "en": "Surya Dev"
+       "en": "Surya Dev",
+       "pa": "ਸੂਰਜ ਦੇਵ"
       },
       "children": [
        {
@@ -4352,11 +4757,13 @@
         "path": "hinduism/aarti/surya/surya-aarti",
         "title": {
          "hi": "जय कश्यप-नन्दन",
-         "en": "Jai Kashyap Nandan"
+         "en": "Jai Kashyap Nandan",
+         "pa": "ਜੈ ਕਸ਼ਯਪ-ਨੰਦਨ"
         },
         "desc": {
          "en": "The aarti of Surya Dev",
-         "hi": "सूर्यदेवकी आरती"
+         "hi": "सूर्यदेवकी आरती",
+         "pa": "ਸੂਰਜ ਦੇਵ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -4375,7 +4782,8 @@
       "id": "shani",
       "title": {
        "hi": "शनिदेव",
-       "en": "Shani Dev"
+       "en": "Shani Dev",
+       "pa": "ਸ਼ਨੀ ਦੇਵ"
       },
       "children": [
        {
@@ -4384,11 +4792,13 @@
         "path": "hinduism/aarti/shani/jai-shani-deva-aarti",
         "title": {
          "hi": "जय शनि देवा",
-         "en": "Jai Shani Deva"
+         "en": "Jai Shani Deva",
+         "pa": "ਜੈ ਸ਼ਨੀ ਦੇਵਾ"
         },
         "desc": {
          "en": "The aarti of Shani Dev",
-         "hi": "शनिदेवकी आरती"
+         "hi": "शनिदेवकी आरती",
+         "pa": "ਸ਼ਨੀ ਦੇਵ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -4407,11 +4817,13 @@
         "path": "hinduism/aarti/shani/shanidev-aarti",
         "title": {
          "hi": "जय जय श्री शनि देव",
-         "en": "Jai Jai Shri Shani Dev"
+         "en": "Jai Jai Shri Shani Dev",
+         "pa": "ਜੈ ਜੈ ਸ੍ਰੀ ਸ਼ਨੀ ਦੇਵ"
         },
         "desc": {
          "en": "The aarti of Shani Dev",
-         "hi": "शनिदेवकी आरती"
+         "hi": "शनिदेवकी आरती",
+         "pa": "ਸ਼ਨੀ ਦੇਵ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -4430,7 +4842,8 @@
       "id": "brihaspati",
       "title": {
        "hi": "बृहस्पतिदेव",
-       "en": "Brihaspati Dev"
+       "en": "Brihaspati Dev",
+       "pa": "ਬ੍ਰਹਸਪਤੀ ਦੇਵ"
       },
       "children": [
        {
@@ -4439,11 +4852,13 @@
         "path": "hinduism/aarti/brihaspati/brihaspati-aarti",
         "title": {
          "hi": "ॐ जय बृहस्पति देवा",
-         "en": "Om Jai Brihaspati Deva"
+         "en": "Om Jai Brihaspati Deva",
+         "pa": "ਓਮ ਜੈ ਬ੍ਰਹਸਪਤੀ ਦੇਵਾ"
         },
         "desc": {
          "en": "The aarti of Brihaspati Dev",
-         "hi": "बृहस्पतिदेवकी आरती"
+         "hi": "बृहस्पतिदेवकी आरती",
+         "pa": "ਬ੍ਰਹਸਪਤੀ ਦੇਵ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -4462,7 +4877,8 @@
       "id": "bhairava",
       "title": {
        "hi": "भैरव बाबा",
-       "en": "Bhairav Baba"
+       "en": "Bhairav Baba",
+       "pa": "ਭੈਰਵ ਬਾਬਾ"
       },
       "children": [
        {
@@ -4471,11 +4887,13 @@
         "path": "hinduism/aarti/bhairava/batuk-bhairav-aarti",
         "title": {
          "hi": "जय भैरव देवा",
-         "en": "Jai Bhairav Deva"
+         "en": "Jai Bhairav Deva",
+         "pa": "ਜੈ ਭੈਰਵ ਦੇਵਾ"
         },
         "desc": {
          "en": "The aarti of Bhairav Baba",
-         "hi": "भैरव बाबाकी आरती"
+         "hi": "भैरव बाबाकी आरती",
+         "pa": "ਭੈਰਵ ਬਾਬਾ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -4494,11 +4912,13 @@
         "path": "hinduism/aarti/bhairava/bhairav-aarti",
         "title": {
          "hi": "सुनो जी भैरव लाड़िले",
-         "en": "Suno Ji Bhairav Ladile"
+         "en": "Suno Ji Bhairav Ladile",
+         "pa": "ਸੁਨੋ ਜੀ ਭੈਰਵ ਲਾੜਿਲੇ"
         },
         "desc": {
          "en": "The aarti of Bhairav Baba",
-         "hi": "भैरव बाबाकी आरती"
+         "hi": "भैरव बाबाकी आरती",
+         "pa": "ਭੈਰਵ ਬਾਬਾ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -4517,7 +4937,8 @@
       "id": "kubera",
       "title": {
        "hi": "कुबेरदेव",
-       "en": "Kuber Dev"
+       "en": "Kuber Dev",
+       "pa": "ਕੁਬੇਰ ਦੇਵ"
       },
       "children": [
        {
@@ -4526,11 +4947,13 @@
         "path": "hinduism/aarti/kubera/kuber-aarti",
         "title": {
          "hi": "ॐ जै यक्ष कुबेर हरे",
-         "en": "Om Jai Yaksha Kuber Hare"
+         "en": "Om Jai Yaksha Kuber Hare",
+         "pa": "ਓਮ ਜੈ ਯਕਸ਼ ਕੁਬੇਰ ਹਰੇ"
         },
         "desc": {
          "en": "The aarti of Kuber Dev",
-         "hi": "कुबेरदेवकी आरती"
+         "hi": "कुबेरदेवकी आरती",
+         "pa": "ਕੁਬੇਰ ਦੇਵ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -4549,7 +4972,8 @@
       "id": "vishwakarma",
       "title": {
        "hi": "भगवान विश्वकर्मा",
-       "en": "Bhagwan Vishwakarma"
+       "en": "Bhagwan Vishwakarma",
+       "pa": "ਭਗਵਾਨ ਵਿਸ਼ਵਕਰਮਾ"
       },
       "children": [
        {
@@ -4558,11 +4982,13 @@
         "path": "hinduism/aarti/vishwakarma/vishwakarma-aarti",
         "title": {
          "hi": "प्रभु श्री विश्वकर्मा घर आवो",
-         "en": "Prabhu Shri Vishwakarma Ghar Aavo"
+         "en": "Prabhu Shri Vishwakarma Ghar Aavo",
+         "pa": "ਪ੍ਰਭੂ ਸ੍ਰੀ ਵਿਸ਼ਵਕਰਮਾ ਘਰ ਆਵੋ"
         },
         "desc": {
          "en": "The aarti of Bhagwan Vishwakarma",
-         "hi": "भगवान विश्वकर्माकी आरती"
+         "hi": "भगवान विश्वकर्माकी आरती",
+         "pa": "ਭਗਵਾਨ ਵਿਸ਼ਵਕਰਮਾ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -4581,7 +5007,8 @@
       "id": "chitragupta",
       "title": {
        "hi": "चित्रगुप्तजी",
-       "en": "Chitragupta Ji"
+       "en": "Chitragupta Ji",
+       "pa": "ਚਿੱਤਰਗੁਪਤ ਜੀ"
       },
       "children": [
        {
@@ -4590,11 +5017,13 @@
         "path": "hinduism/aarti/chitragupta/chitragupta-aarti",
         "title": {
          "hi": "ॐ जय चित्रगुप्त हरे",
-         "en": "Om Jai Chitragupt Hare"
+         "en": "Om Jai Chitragupt Hare",
+         "pa": "ਓਮ ਜੈ ਚਿੱਤਰਗੁਪਤ ਹਰੇ"
         },
         "desc": {
          "en": "The aarti of Chitragupta Ji",
-         "hi": "चित्रगुप्तजीकी आरती"
+         "hi": "चित्रगुप्तजीकी आरती",
+         "pa": "ਚਿੱਤਰਗੁਪਤ ਜੀ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -4613,7 +5042,8 @@
       "id": "dhanvantari",
       "title": {
        "hi": "श्री धन्वन्तरि",
-       "en": "Shri Dhanvantari"
+       "en": "Shri Dhanvantari",
+       "pa": "ਸ੍ਰੀ ਧਨਵੰਤਰੀ"
       },
       "children": [
        {
@@ -4622,11 +5052,13 @@
         "path": "hinduism/aarti/dhanvantari/dhanvantari-aarti",
         "title": {
          "hi": "जय धन्वन्तरि देवा",
-         "en": "Jai Dhanvantari Deva"
+         "en": "Jai Dhanvantari Deva",
+         "pa": "ਜੈ ਧਨਵੰਤਰੀ ਦੇਵਾ"
         },
         "desc": {
          "en": "The aarti of Shri Dhanvantari",
-         "hi": "श्री धन्वन्तरिकी आरती"
+         "hi": "श्री धन्वन्तरिकी आरती",
+         "pa": "ਸ੍ਰੀ ਧਨਵੰਤਰੀ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -4645,7 +5077,8 @@
       "id": "durga",
       "title": {
        "hi": "दुर्गा माता",
-       "en": "Durga Mata"
+       "en": "Durga Mata",
+       "pa": "ਦੁਰਗਾ ਮਾਤਾ"
       },
       "children": [
        {
@@ -4654,11 +5087,13 @@
         "path": "hinduism/aarti/durga/ambe-aarti",
         "title": {
          "hi": "जय अम्बे गौरी",
-         "en": "Jai Ambe Gauri"
+         "en": "Jai Ambe Gauri",
+         "pa": "ਜੈ ਅੰਬੇ ਗੌਰੀ"
         },
         "desc": {
          "en": "The aarti of Durga Mata",
-         "hi": "दुर्गा माताकी आरती"
+         "hi": "दुर्गा माताकी आरती",
+         "pa": "ਦੁਰਗਾ ਮਾਤਾ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -4677,11 +5112,13 @@
         "path": "hinduism/aarti/durga/brahmacharini-aarti",
         "title": {
          "hi": "जय अम्बे ब्रह्मचारिणी माता",
-         "en": "Jai Ambe Brahmacharini Mata"
+         "en": "Jai Ambe Brahmacharini Mata",
+         "pa": "ਜੈ ਅੰਬੇ ਬ੍ਰਹਮਚਾਰਿਣੀ ਮਾਤਾ"
         },
         "desc": {
          "en": "The aarti of Durga Mata",
-         "hi": "दुर्गा माताकी आरती"
+         "hi": "दुर्गा माताकी आरती",
+         "pa": "ਦੁਰਗਾ ਮਾਤਾ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -4700,11 +5137,13 @@
         "path": "hinduism/aarti/durga/chandraghanta-aarti",
         "title": {
          "hi": "जय माँ चन्द्रघण्टा सुख धाम",
-         "en": "Jai Maa Chandraghanta Sukh Dham"
+         "en": "Jai Maa Chandraghanta Sukh Dham",
+         "pa": "ਜੈ ਮਾਂ ਚੰਦਰਘੰਟਾ ਸੁਖ ਧਾਮ"
         },
         "desc": {
          "en": "The aarti of Durga Mata",
-         "hi": "दुर्गा माताकी आरती"
+         "hi": "दुर्गा माताकी आरती",
+         "pa": "ਦੁਰਗਾ ਮਾਤਾ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -4723,11 +5162,13 @@
         "path": "hinduism/aarti/durga/durga-aarti",
         "title": {
          "hi": "अम्बे तू है जगदम्बे काली",
-         "en": "Ambe Tu Hai Jagdambe Kali"
+         "en": "Ambe Tu Hai Jagdambe Kali",
+         "pa": "ਅੰਬੇ ਤੂ ਹੈ ਜਗਦੰਬੇ ਕਾਲੀ"
         },
         "desc": {
          "en": "The aarti of Durga Mata",
-         "hi": "दुर्गा माताकी आरती"
+         "hi": "दुर्गा माताकी आरती",
+         "pa": "ਦੁਰਗਾ ਮਾਤਾ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -4746,11 +5187,13 @@
         "path": "hinduism/aarti/durga/jagjanani-aarti",
         "title": {
          "hi": "जगजननी जय जय",
-         "en": "Jagjanani Jai Jai"
+         "en": "Jagjanani Jai Jai",
+         "pa": "ਜਗਜਨਨੀ ਜੈ ਜੈ"
         },
         "desc": {
          "en": "The aarti of Durga Mata",
-         "hi": "दुर्गा माताकी आरती"
+         "hi": "दुर्गा माताकी आरती",
+         "pa": "ਦੁਰਗਾ ਮਾਤਾ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -4769,11 +5212,13 @@
         "path": "hinduism/aarti/durga/kalaratri-aarti",
         "title": {
          "hi": "कालरात्रि जय जय महाकाली",
-         "en": "Kalaratri Jai Jai Mahakali"
+         "en": "Kalaratri Jai Jai Mahakali",
+         "pa": "ਕਾਲਰਾਤਰੀ ਜੈ ਜੈ ਮਹਾਕਾਲੀ"
         },
         "desc": {
          "en": "The aarti of Durga Mata",
-         "hi": "दुर्गा माताकी आरती"
+         "hi": "दुर्गा माताकी आरती",
+         "pa": "ਦੁਰਗਾ ਮਾਤਾ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -4792,11 +5237,13 @@
         "path": "hinduism/aarti/durga/katyayani-aarti",
         "title": {
          "hi": "जय जय अम्बे जय कात्यायनी",
-         "en": "Jai Jai Ambe Jai Katyayani"
+         "en": "Jai Jai Ambe Jai Katyayani",
+         "pa": "ਜੈ ਜੈ ਅੰਬੇ ਜੈ ਕਾਤਿਆਇਨੀ"
         },
         "desc": {
          "en": "The aarti of Durga Mata",
-         "hi": "दुर्गा माताकी आरती"
+         "hi": "दुर्गा माताकी आरती",
+         "pa": "ਦੁਰਗਾ ਮਾਤਾ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -4815,11 +5262,13 @@
         "path": "hinduism/aarti/durga/kushmanda-aarti",
         "title": {
          "hi": "कूष्माण्डा जय जग सुखदानी",
-         "en": "Kushmanda Jai Jag Sukhdani"
+         "en": "Kushmanda Jai Jag Sukhdani",
+         "pa": "ਕੂਸ਼ਮਾਂਡਾ ਜੈ ਜਗ ਸੁਖਦਾਨੀ"
         },
         "desc": {
          "en": "The aarti of Durga Mata",
-         "hi": "दुर्गा माताकी आरती"
+         "hi": "दुर्गा माताकी आरती",
+         "pa": "ਦੁਰਗਾ ਮਾਤਾ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -4838,11 +5287,13 @@
         "path": "hinduism/aarti/durga/mahagauri-aarti",
         "title": {
          "hi": "जय महागौरी जगत की माया",
-         "en": "Jai Mahagauri Jagat Ki Maya"
+         "en": "Jai Mahagauri Jagat Ki Maya",
+         "pa": "ਜੈ ਮਹਾਗੌਰੀ ਜਗਤ ਕੀ ਮਾਯਾ"
         },
         "desc": {
          "en": "The aarti of Durga Mata",
-         "hi": "दुर्गा माताकी आरती"
+         "hi": "दुर्गा माताकी आरती",
+         "pa": "ਦੁਰਗਾ ਮਾਤਾ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -4861,11 +5312,13 @@
         "path": "hinduism/aarti/durga/shailputri-aarti",
         "title": {
          "hi": "शैलपुत्री माँ बैल असवार",
-         "en": "Shailputri Maa Bail Asvar"
+         "en": "Shailputri Maa Bail Asvar",
+         "pa": "ਸ਼ੈਲਪੁੱਤਰੀ ਮਾਂ ਬੈਲ ਅਸਵਾਰ"
         },
         "desc": {
          "en": "The aarti of Durga Mata",
-         "hi": "दुर्गा माताकी आरती"
+         "hi": "दुर्गा माताकी आरती",
+         "pa": "ਦੁਰਗਾ ਮਾਤਾ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -4884,11 +5337,13 @@
         "path": "hinduism/aarti/durga/siddhidatri-aarti",
         "title": {
          "hi": "जय सिद्धिदात्री माँ तू सिद्धि की दाता",
-         "en": "Jai Siddhidatri Maa Tu Siddhi Ki Data"
+         "en": "Jai Siddhidatri Maa Tu Siddhi Ki Data",
+         "pa": "ਜੈ ਸਿੱਧੀਦਾਤਰੀ ਮਾਂ ਤੂ ਸਿੱਧੀ ਕੀ ਦਾਤਾ"
         },
         "desc": {
          "en": "The aarti of Durga Mata",
-         "hi": "दुर्गा माताकी आरती"
+         "hi": "दुर्गा माताकी आरती",
+         "pa": "ਦੁਰਗਾ ਮਾਤਾ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -4907,11 +5362,13 @@
         "path": "hinduism/aarti/durga/skandamata-aarti",
         "title": {
          "hi": "जय तेरी हो स्कन्द माता",
-         "en": "Jai Teri Ho Skand Mata"
+         "en": "Jai Teri Ho Skand Mata",
+         "pa": "ਜੈ ਤੇਰੀ ਹੋ ਸਕੰਦ ਮਾਤਾ"
         },
         "desc": {
          "en": "The aarti of Durga Mata",
-         "hi": "दुर्गा माताकी आरती"
+         "hi": "दुर्गा माताकी आरती",
+         "pa": "ਦੁਰਗਾ ਮਾਤਾ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -4930,7 +5387,8 @@
       "id": "vaishno-devi",
       "title": {
        "hi": "वैष्णो माता",
-       "en": "Vaishno Mata"
+       "en": "Vaishno Mata",
+       "pa": "ਵੈਸ਼ਨੋ ਮਾਤਾ"
       },
       "children": [
        {
@@ -4939,11 +5397,13 @@
         "path": "hinduism/aarti/vaishno-devi/vaishno-devi-aarti",
         "title": {
          "hi": "जय वैष्णवी माता",
-         "en": "Jai Vaishnavi Mata"
+         "en": "Jai Vaishnavi Mata",
+         "pa": "ਜੈ ਵੈਸ਼ਨਵੀ ਮਾਤਾ"
         },
         "desc": {
          "en": "The aarti of Vaishno Mata",
-         "hi": "वैष्णो माताकी आरती"
+         "hi": "वैष्णो माताकी आरती",
+         "pa": "ਵੈਸ਼ਨੋ ਮਾਤਾ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -4962,7 +5422,8 @@
       "id": "vindhyeshwari",
       "title": {
        "hi": "विन्ध्येश्वरी माता",
-       "en": "Vindhyeshwari Mata"
+       "en": "Vindhyeshwari Mata",
+       "pa": "ਵਿੰਧਿਏਸ਼ਵਰੀ ਮਾਤਾ"
       },
       "children": [
        {
@@ -4971,11 +5432,13 @@
         "path": "hinduism/aarti/vindhyeshwari/vindhyeshwari-aarti",
         "title": {
          "hi": "सुन मेरी देवी पर्वतवासिनि",
-         "en": "Sun Meri Devi Parvatvasini"
+         "en": "Sun Meri Devi Parvatvasini",
+         "pa": "ਸੁਨ ਮੇਰੀ ਦੇਵੀ ਪਰਵਤ ਵਾਸਿਨੀ"
         },
         "desc": {
          "en": "The aarti of Vindhyeshwari Mata",
-         "hi": "विन्ध्येश्वरी माताकी आरती"
+         "hi": "विन्ध्येश्वरी माताकी आरती",
+         "pa": "ਵਿੰਧਿਏਸ਼ਵਰੀ ਮਾਤਾ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -4994,7 +5457,8 @@
       "id": "kali",
       "title": {
        "hi": "काली माता",
-       "en": "Kali Mata"
+       "en": "Kali Mata",
+       "pa": "ਕਾਲੀ ਮਾਤਾ"
       },
       "children": [
        {
@@ -5003,11 +5467,13 @@
         "path": "hinduism/aarti/kali/mahakali-aarti",
         "title": {
          "hi": "मंगल की सेवा सुन मेरी देवा",
-         "en": "Mangal Ki Seva Sun Meri Deva"
+         "en": "Mangal Ki Seva Sun Meri Deva",
+         "pa": "ਮੰਗਲ ਕੀ ਸੇਵਾ ਸੁਨ ਮੇਰੀ ਦੇਵਾ"
         },
         "desc": {
          "en": "The aarti of Kali Mata",
-         "hi": "काली माताकी आरती"
+         "hi": "काली माताकी आरती",
+         "pa": "ਕਾਲੀ ਮਾਤਾ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -5026,7 +5492,8 @@
       "id": "lakshmi",
       "title": {
        "hi": "लक्ष्मी माता",
-       "en": "Lakshmi Mata"
+       "en": "Lakshmi Mata",
+       "pa": "ਲਕਸ਼ਮੀ ਮਾਤਾ"
       },
       "children": [
        {
@@ -5035,11 +5502,13 @@
         "path": "hinduism/aarti/lakshmi/lakshmi-aarti",
         "title": {
          "hi": "ॐ जय लक्ष्मी माता",
-         "en": "Om Jai Lakshmi Mata"
+         "en": "Om Jai Lakshmi Mata",
+         "pa": "ਓਮ ਜੈ ਲਕਸ਼ਮੀ ਮਾਤਾ"
         },
         "desc": {
          "en": "The aarti of Lakshmi Mata",
-         "hi": "लक्ष्मी माताकी आरती"
+         "hi": "लक्ष्मी माताकी आरती",
+         "pa": "ਲਕਸ਼ਮੀ ਮਾਤਾ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -5058,7 +5527,8 @@
       "id": "saraswati",
       "title": {
        "hi": "सरस्वती माता",
-       "en": "Saraswati Mata"
+       "en": "Saraswati Mata",
+       "pa": "ਸਰਸਵਤੀ ਮਾਤਾ"
       },
       "children": [
        {
@@ -5067,11 +5537,13 @@
         "path": "hinduism/aarti/saraswati/saraswati-aarti",
         "title": {
          "hi": "जय सरस्वती माता",
-         "en": "Jai Saraswati Mata"
+         "en": "Jai Saraswati Mata",
+         "pa": "ਜੈ ਸਰਸਵਤੀ ਮਾਤਾ"
         },
         "desc": {
          "en": "The aarti of Saraswati Mata",
-         "hi": "सरस्वती माताकी आरती"
+         "hi": "सरस्वती माताकी आरती",
+         "pa": "ਸਰਸਵਤੀ ਮਾਤਾ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -5090,7 +5562,8 @@
       "id": "gayatri",
       "title": {
        "hi": "गायत्री माता",
-       "en": "Gayatri Mata"
+       "en": "Gayatri Mata",
+       "pa": "ਗਾਇਤਰੀ ਮਾਤਾ"
       },
       "children": [
        {
@@ -5099,11 +5572,13 @@
         "path": "hinduism/aarti/gayatri/gayatri-aarti",
         "title": {
          "hi": "जयति जय गायत्री माता",
-         "en": "Jayati Jai Gayatri Mata"
+         "en": "Jayati Jai Gayatri Mata",
+         "pa": "ਜਯਤਿ ਜੈ ਗਾਇਤਰੀ ਮਾਤਾ"
         },
         "desc": {
          "en": "The aarti of Gayatri Mata",
-         "hi": "गायत्री माताकी आरती"
+         "hi": "गायत्री माताकी आरती",
+         "pa": "ਗਾਇਤਰੀ ਮਾਤਾ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -5122,7 +5597,8 @@
       "id": "parvati",
       "title": {
        "hi": "पार्वती माता",
-       "en": "Parvati Mata"
+       "en": "Parvati Mata",
+       "pa": "ਪਾਰਵਤੀ ਮਾਤਾ"
       },
       "children": [
        {
@@ -5131,11 +5607,13 @@
         "path": "hinduism/aarti/parvati/parvati-aarti",
         "title": {
          "hi": "जय पार्वती माता",
-         "en": "Jai Parvati Mata"
+         "en": "Jai Parvati Mata",
+         "pa": "ਜੈ ਪਾਰਵਤੀ ਮਾਤਾ"
         },
         "desc": {
          "en": "The aarti of Parvati Mata",
-         "hi": "पार्वती माताकी आरती"
+         "hi": "पार्वती माताकी आरती",
+         "pa": "ਪਾਰਵਤੀ ਮਾਤਾ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -5154,7 +5632,8 @@
       "id": "lalita",
       "title": {
        "hi": "ललिता माता",
-       "en": "Lalita Mata"
+       "en": "Lalita Mata",
+       "pa": "ਲਲਿਤਾ ਮਾਤਾ"
       },
       "children": [
        {
@@ -5163,11 +5642,13 @@
         "path": "hinduism/aarti/lalita/lalita-aarti",
         "title": {
          "hi": "जय शरणं वरणं नमो नमः",
-         "en": "Jai Sharanam Varanam Namo Namah"
+         "en": "Jai Sharanam Varanam Namo Namah",
+         "pa": "ਜੈ ਸ਼ਰਣੰ ਵਰਣੰ ਨਮੋ ਨਮਃ"
         },
         "desc": {
          "en": "The aarti of Lalita Mata",
-         "hi": "ललिता माताकी आरती"
+         "hi": "ललिता माताकी आरती",
+         "pa": "ਲਲਿਤਾ ਮਾਤਾ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -5186,7 +5667,8 @@
       "id": "annapurna",
       "title": {
        "hi": "अन्नपूर्णा माता",
-       "en": "Annapurna Mata"
+       "en": "Annapurna Mata",
+       "pa": "ਅੰਨਪੂਰਣਾ ਮਾਤਾ"
       },
       "children": [
        {
@@ -5195,11 +5677,13 @@
         "path": "hinduism/aarti/annapurna/annapurna-aarti",
         "title": {
          "hi": "बारम्बार प्रणाम मैया बारम्बार प्रणाम",
-         "en": "Barambar Pranam Maiya Barambar Pranam"
+         "en": "Barambar Pranam Maiya Barambar Pranam",
+         "pa": "ਬਾਰੰਬਾਰ ਪ੍ਰਣਾਮ ਮਈਆ ਬਾਰੰਬਾਰ ਪ੍ਰਣਾਮ"
         },
         "desc": {
          "en": "The aarti of Annapurna Mata",
-         "hi": "अन्नपूर्णा माताकी आरती"
+         "hi": "अन्नपूर्णा माताकी आरती",
+         "pa": "ਅੰਨਪੂਰਣਾ ਮਾਤਾ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -5218,7 +5702,8 @@
       "id": "bagalamukhi",
       "title": {
        "hi": "बगलामुखी माता",
-       "en": "Baglamukhi Mata"
+       "en": "Baglamukhi Mata",
+       "pa": "ਬਗਲਾਮੁਖੀ ਮਾਤਾ"
       },
       "children": [
        {
@@ -5227,11 +5712,13 @@
         "path": "hinduism/aarti/bagalamukhi/bagalamukhi-aarti",
         "title": {
          "hi": "जय जय श्री बगलामुखी माता",
-         "en": "Jai Jai Shri Baglamukhi Mata"
+         "en": "Jai Jai Shri Baglamukhi Mata",
+         "pa": "ਜੈ ਜੈ ਸ੍ਰੀ ਬਗਲਾਮੁਖੀ ਮਾਤਾ"
         },
         "desc": {
          "en": "The aarti of Baglamukhi Mata",
-         "hi": "बगलामुखी माताकी आरती"
+         "hi": "बगलामुखी माताकी आरती",
+         "pa": "ਬਗਲਾਮੁਖੀ ਮਾਤਾ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -5250,7 +5737,8 @@
       "id": "sharda",
       "title": {
        "hi": "शारदा माता",
-       "en": "Sharda Mata"
+       "en": "Sharda Mata",
+       "pa": "ਸ਼ਾਰਦਾ ਮਾਤਾ"
       },
       "children": [
        {
@@ -5259,11 +5747,13 @@
         "path": "hinduism/aarti/sharda/sharda-aarti",
         "title": {
          "hi": "मैया शारदा तोरे दरबार आरती नित गाऊँ",
-         "en": "Maiya Sharda Tore Darbar Aarti Nit Gaun"
+         "en": "Maiya Sharda Tore Darbar Aarti Nit Gaun",
+         "pa": "ਮਈਆ ਸ਼ਾਰਦਾ ਤੋਰੇ ਦਰਬਾਰ ਆਰਤੀ ਨਿਤ ਗਾਊਂ"
         },
         "desc": {
          "en": "The aarti of Sharda Mata",
-         "hi": "शारदा माताकी आरती"
+         "hi": "शारदा माताकी आरती",
+         "pa": "ਸ਼ਾਰਦਾ ਮਾਤਾ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -5282,7 +5772,8 @@
       "id": "shakambhari",
       "title": {
        "hi": "शाकम्भरी माता",
-       "en": "Shakambhari Mata"
+       "en": "Shakambhari Mata",
+       "pa": "ਸ਼ਾਕੰਭਰੀ ਮਾਤਾ"
       },
       "children": [
        {
@@ -5291,11 +5782,13 @@
         "path": "hinduism/aarti/shakambhari/shakambhari-aarti",
         "title": {
          "hi": "हरि ॐ श्री शाकम्भर अम्बा जी की आरती कीजो",
-         "en": "Hari Om Shri Shakambhar Amba Ji Ki Aarti Kijo"
+         "en": "Hari Om Shri Shakambhar Amba Ji Ki Aarti Kijo",
+         "pa": "ਹਰਿ ਓਮ ਸ੍ਰੀ ਸ਼ਾਕੰਭਰ ਅੰਬਾ ਜੀ ਕੀ ਆਰਤੀ ਕੀਜੋ"
         },
         "desc": {
          "en": "The aarti of Shakambhari Mata",
-         "hi": "शाकम्भरी माताकी आरती"
+         "hi": "शाकम्भरी माताकी आरती",
+         "pa": "ਸ਼ਾਕੰਭਰੀ ਮਾਤਾ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -5314,7 +5807,8 @@
       "id": "santoshi",
       "title": {
        "hi": "संतोषी माता",
-       "en": "Santoshi Mata"
+       "en": "Santoshi Mata",
+       "pa": "ਸੰਤੋਸ਼ੀ ਮਾਤਾ"
       },
       "children": [
        {
@@ -5323,11 +5817,13 @@
         "path": "hinduism/aarti/santoshi/santoshi-aarti",
         "title": {
          "hi": "जय संतोषी माता",
-         "en": "Jai Santoshi Mata"
+         "en": "Jai Santoshi Mata",
+         "pa": "ਜੈ ਸੰਤੋਸ਼ੀ ਮਾਤਾ"
         },
         "desc": {
          "en": "The aarti of Santoshi Mata",
-         "hi": "संतोषी माताकी आरती"
+         "hi": "संतोषी माताकी आरती",
+         "pa": "ਸੰਤੋਸ਼ੀ ਮਾਤਾ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -5346,7 +5842,8 @@
       "id": "shitala",
       "title": {
        "hi": "शीतला माता",
-       "en": "Shitala Mata"
+       "en": "Shitala Mata",
+       "pa": "ਸ਼ੀਤਲਾ ਮਾਤਾ"
       },
       "children": [
        {
@@ -5355,11 +5852,13 @@
         "path": "hinduism/aarti/shitala/shitala-aarti",
         "title": {
          "hi": "जय शीतला माता",
-         "en": "Jai Shitala Mata"
+         "en": "Jai Shitala Mata",
+         "pa": "ਜੈ ਸ਼ੀਤਲਾ ਮਾਤਾ"
         },
         "desc": {
          "en": "The aarti of Shitala Mata",
-         "hi": "शीतला माताकी आरती"
+         "hi": "शीतला माताकी आरती",
+         "pa": "ਸ਼ੀਤਲਾ ਮਾਤਾ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -5378,7 +5877,8 @@
       "id": "ahoi",
       "title": {
        "hi": "अहोई माता",
-       "en": "Ahoi Mata"
+       "en": "Ahoi Mata",
+       "pa": "ਅਹੋਈ ਮਾਤਾ"
       },
       "children": [
        {
@@ -5387,11 +5887,13 @@
         "path": "hinduism/aarti/ahoi/ahoi-aarti",
         "title": {
          "hi": "जय अहोई माता",
-         "en": "Jai Ahoi Mata"
+         "en": "Jai Ahoi Mata",
+         "pa": "ਜੈ ਅਹੋਈ ਮਾਤਾ"
         },
         "desc": {
          "en": "The aarti of Ahoi Mata",
-         "hi": "अहोई माताकी आरती"
+         "hi": "अहोई माताकी आरती",
+         "pa": "ਅਹੋਈ ਮਾਤਾ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -5410,7 +5912,8 @@
       "id": "tulsi",
       "title": {
        "hi": "तुलसी माता",
-       "en": "Tulsi Mata"
+       "en": "Tulsi Mata",
+       "pa": "ਤੁਲਸੀ ਮਾਤਾ"
       },
       "children": [
        {
@@ -5419,11 +5922,13 @@
         "path": "hinduism/aarti/tulsi/tulsi-aarti",
         "title": {
          "hi": "जय जय तुलसी माता",
-         "en": "Jai Jai Tulsi Mata"
+         "en": "Jai Jai Tulsi Mata",
+         "pa": "ਜੈ ਜੈ ਤੁਲਸੀ ਮਾਤਾ"
         },
         "desc": {
          "en": "The aarti of Tulsi Mata",
-         "hi": "तुलसी माताकी आरती"
+         "hi": "तुलसी माताकी आरती",
+         "pa": "ਤੁਲਸੀ ਮਾਤਾ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -5442,7 +5947,8 @@
       "id": "gau-mata",
       "title": {
        "hi": "गौ माता",
-       "en": "Gau Mata"
+       "en": "Gau Mata",
+       "pa": "ਗਊ ਮਾਤਾ"
       },
       "children": [
        {
@@ -5451,11 +5957,13 @@
         "path": "hinduism/aarti/gau-mata/gau-mata-aarti",
         "title": {
          "hi": "आरती श्री गैया मैया की",
-         "en": "Aarti Shri Gaiya Maiya Ki"
+         "en": "Aarti Shri Gaiya Maiya Ki",
+         "pa": "ਆਰਤੀ ਸ੍ਰੀ ਗਈਆ ਮਈਆ ਕੀ"
         },
         "desc": {
          "en": "The aarti of Gau Mata",
-         "hi": "गौ माताकी आरती"
+         "hi": "गौ माताकी आरती",
+         "pa": "ਗਊ ਮਾਤਾ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -5474,11 +5982,13 @@
       "id": "ganga",
       "title": {
        "hi": "गंगा माता",
-       "en": "Ganga Mata"
+       "en": "Ganga Mata",
+       "pa": "ਗੰਗਾ ਮਾਤਾ"
       },
       "desc": {
        "hi": "ॐ जय गंगे माता",
-       "en": "Om Jai Gange Mata"
+       "en": "Om Jai Gange Mata",
+       "pa": "ਓਮ ਜੈ ਗੰਗੇ ਮਾਤਾ"
       },
       "children": [
        {
@@ -5487,11 +5997,13 @@
         "path": "hinduism/aarti/ganga/ganga-aarti",
         "title": {
          "hi": "ॐ जय गंगे माता",
-         "en": "Om Jai Gange Mata"
+         "en": "Om Jai Gange Mata",
+         "pa": "ਓਮ ਜੈ ਗੰਗੇ ਮਾਤਾ"
         },
         "desc": {
          "en": "The aarti of Ganga Mata",
-         "hi": "गंगा माताकी आरती"
+         "hi": "गंगा माताकी आरती",
+         "pa": "ਗੰਗਾ ਮਾਤਾ ਦੀ ਆਰਤੀ"
         },
         "salute": "॥ हर हर गंगे ॥",
         "intro": {
@@ -5511,11 +6023,13 @@
         "path": "hinduism/aarti/ganga/bhagirath-nandini-aarti",
         "title": {
          "hi": "जय जय भगीरथनन्दिनि",
-         "en": "Jai Jai Bhagirath Nandini"
+         "en": "Jai Jai Bhagirath Nandini",
+         "pa": "ਜੈ ਜੈ ਭਗੀਰਥ ਨੰਦਿਨੀ"
         },
         "desc": {
          "en": "The aarti of Ganga Mata",
-         "hi": "गंगा माताकी आरती"
+         "hi": "गंगा माताकी आरती",
+         "pa": "ਗੰਗਾ ਮਾਤਾ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -5534,7 +6048,8 @@
       "id": "yamuna",
       "title": {
        "hi": "यमुना माता",
-       "en": "Yamuna Mata"
+       "en": "Yamuna Mata",
+       "pa": "ਯਮੁਨਾ ਮਾਤਾ"
       },
       "children": [
        {
@@ -5543,11 +6058,13 @@
         "path": "hinduism/aarti/yamuna/yamuna-aarti",
         "title": {
          "hi": "ॐ जय यमुना माता",
-         "en": "Om Jai Yamuna Mata"
+         "en": "Om Jai Yamuna Mata",
+         "pa": "ਓਮ ਜੈ ਯਮੁਨਾ ਮਾਤਾ"
         },
         "desc": {
          "en": "The aarti of Yamuna Mata",
-         "hi": "यमुना माताकी आरती"
+         "hi": "यमुना माताकी आरती",
+         "pa": "ਯਮੁਨਾ ਮਾਤਾ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -5566,7 +6083,8 @@
       "id": "narmada",
       "title": {
        "hi": "नर्मदा माता",
-       "en": "Narmada Mata"
+       "en": "Narmada Mata",
+       "pa": "ਨਰਮਦਾ ਮਾਤਾ"
       },
       "children": [
        {
@@ -5575,11 +6093,13 @@
         "path": "hinduism/aarti/narmada/narmada-aarti",
         "title": {
          "hi": "ॐ जय जगदानन्दी",
-         "en": "Om Jai Jagadanandi"
+         "en": "Om Jai Jagadanandi",
+         "pa": "ਓਮ ਜੈ ਜਗਦਾਨੰਦੀ"
         },
         "desc": {
          "en": "The aarti of Narmada Mata",
-         "hi": "नर्मदा माताकी आरती"
+         "hi": "नर्मदा माताकी आरती",
+         "pa": "ਨਰਮਦਾ ਮਾਤਾ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -5598,7 +6118,8 @@
       "id": "gita",
       "title": {
        "hi": "श्री गीता",
-       "en": "Shri Gita"
+       "en": "Shri Gita",
+       "pa": "ਸ੍ਰੀ ਗੀਤਾ"
       },
       "children": [
        {
@@ -5607,11 +6128,13 @@
         "path": "hinduism/aarti/gita/gita-aarti",
         "title": {
          "hi": "जय भगवद् गीते",
-         "en": "Jai Bhagavad Gite"
+         "en": "Jai Bhagavad Gite",
+         "pa": "ਜੈ ਭਗਵਦ ਗੀਤੇ"
         },
         "desc": {
          "en": "The aarti of Shri Gita",
-         "hi": "श्री गीताकी आरती"
+         "hi": "श्री गीताकी आरती",
+         "pa": "ਸ੍ਰੀ ਗੀਤਾ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -5630,7 +6153,8 @@
       "id": "pitar",
       "title": {
        "hi": "पितर देवता",
-       "en": "Pitar Devta"
+       "en": "Pitar Devta",
+       "pa": "ਪਿਤਰ ਦੇਵਤਾ"
       },
       "children": [
        {
@@ -5639,11 +6163,13 @@
         "path": "hinduism/aarti/pitar/pitar-aarti",
         "title": {
          "hi": "जय जय पितरजी महाराज",
-         "en": "Jai Jai Pitarji Maharaj"
+         "en": "Jai Jai Pitarji Maharaj",
+         "pa": "ਜੈ ਜੈ ਪਿਤਰ ਜੀ ਮਹਾਰਾਜ"
         },
         "desc": {
          "en": "The aarti of Pitar Devta",
-         "hi": "पितर देवताकी आरती"
+         "hi": "पितर देवताकी आरती",
+         "pa": "ਪਿਤਰ ਦੇਵਤਾ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -5662,11 +6188,13 @@
       "id": "shirdi-sai",
       "title": {
        "hi": "साईबाबा",
-       "en": "Sai Baba"
+       "en": "Sai Baba",
+       "pa": "ਸਾਈਂ ਬਾਬਾ"
       },
       "desc": {
        "hi": "धूप आरती",
-       "en": "Dhoop Aarti"
+       "en": "Dhoop Aarti",
+       "pa": "ਧੂਪ ਆਰਤੀ"
       },
       "children": [
        {
@@ -5675,11 +6203,13 @@
         "path": "hinduism/aarti/shirdi-sai/dhoop-aarti",
         "title": {
          "hi": "धूप आरती",
-         "en": "Dhoop Aarti"
+         "en": "Dhoop Aarti",
+         "pa": "ਧੂਪ ਆਰਤੀ"
         },
         "by": {
          "hi": "श्री साईबाबा, शिर्डी",
-         "en": "Shri Sai Baba of Shirdi"
+         "en": "Shri Sai Baba of Shirdi",
+         "pa": "ਸ੍ਰੀ ਸਾਈਂ ਬਾਬਾ, ਸ਼ਿਰਡੀ"
         },
         "edition": {
          "hi": "शिर्डीकी सायंकालीन आरती",
@@ -5687,7 +6217,8 @@
         },
         "desc": {
          "hi": "सायंकालीन आरती · मराठी, संस्कृत, हिन्दी",
-         "en": "Evening aarti · Marathi, Sanskrit, Hindi"
+         "en": "Evening aarti · Marathi, Sanskrit, Hindi",
+         "pa": "ਸ਼ਾਮ ਦੀ ਆਰਤੀ · ਮਰਾਠੀ, ਸੰਸਕ੍ਰਿਤ, ਹਿੰਦੀ"
         },
         "salute": "॥ ॐ श्री साई राम ॥",
         "intro": {
@@ -5707,11 +6238,13 @@
         "path": "hinduism/aarti/shirdi-sai/sai-guruvar-aarti",
         "title": {
          "hi": "आरती श्री साई गुरुवर की",
-         "en": "Aarti Shri Sai Guruvar Ki"
+         "en": "Aarti Shri Sai Guruvar Ki",
+         "pa": "ਆਰਤੀ ਸ੍ਰੀ ਸਾਈਂ ਗੁਰੂਵਰ ਕੀ"
         },
         "desc": {
          "en": "The aarti of Sai Baba",
-         "hi": "साईबाबाकी आरती"
+         "hi": "साईबाबाकी आरती",
+         "pa": "ਸਾਈਂ ਬਾਬਾ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -5730,7 +6263,8 @@
       "id": "khatu-shyam",
       "title": {
        "hi": "श्री खाटू श्याम",
-       "en": "Shri Khatu Shyam"
+       "en": "Shri Khatu Shyam",
+       "pa": "ਸ੍ਰੀ ਖਾਟੂ ਸ਼ਿਆਮ"
       },
       "children": [
        {
@@ -5739,11 +6273,13 @@
         "path": "hinduism/aarti/khatu-shyam/khatu-shyam-aarti",
         "title": {
          "hi": "ॐ जय श्रीश्याम हरे",
-         "en": "Om Jai Shri Shyam Hare"
+         "en": "Om Jai Shri Shyam Hare",
+         "pa": "ਓਮ ਜੈ ਸ੍ਰੀ ਸ਼ਿਆਮ ਹਰੇ"
         },
         "desc": {
          "en": "The aarti of Shri Khatu Shyam",
-         "hi": "श्री खाटू श्यामकी आरती"
+         "hi": "श्री खाटू श्यामकी आरती",
+         "pa": "ਸ੍ਰੀ ਖਾਟੂ ਸ਼ਿਆਮ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -5762,7 +6298,8 @@
       "id": "ramdev",
       "title": {
        "hi": "बाबा रामदेव",
-       "en": "Baba Ramdev"
+       "en": "Baba Ramdev",
+       "pa": "ਬਾਬਾ ਰਾਮਦੇਵ"
       },
       "children": [
        {
@@ -5771,11 +6308,13 @@
         "path": "hinduism/aarti/ramdev/ramdev-aarti",
         "title": {
          "hi": "ॐ जय श्री रामादे",
-         "en": "Om Jai Shri Ramade"
+         "en": "Om Jai Shri Ramade",
+         "pa": "ਓਮ ਜੈ ਸ੍ਰੀ ਰਾਮਾਦੇ"
         },
         "desc": {
          "en": "The aarti of Baba Ramdev",
-         "hi": "बाबा रामदेवकी आरती"
+         "hi": "बाबा रामदेवकी आरती",
+         "pa": "ਬਾਬਾ ਰਾਮਦੇਵ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -5794,7 +6333,8 @@
       "id": "gorakhnath",
       "title": {
        "hi": "गुरु गोरखनाथ",
-       "en": "Guru Gorakhnath"
+       "en": "Guru Gorakhnath",
+       "pa": "ਗੁਰੂ ਗੋਰਖਨਾਥ"
       },
       "children": [
        {
@@ -5803,11 +6343,13 @@
         "path": "hinduism/aarti/gorakhnath/gorakhnath-aarti",
         "title": {
          "hi": "जय गोरख देवा",
-         "en": "Jai Gorakh Deva"
+         "en": "Jai Gorakh Deva",
+         "pa": "ਜੈ ਗੋਰਖ ਦੇਵਾ"
         },
         "desc": {
          "en": "The aarti of Guru Gorakhnath",
-         "hi": "गुरु गोरखनाथकी आरती"
+         "hi": "गुरु गोरखनाथकी आरती",
+         "pa": "ਗੁਰੂ ਗੋਰਖਨਾਥ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -5826,7 +6368,8 @@
       "id": "jaharveer",
       "title": {
        "hi": "जाहरवीर गोगाजी",
-       "en": "Jaharveer Goga Ji"
+       "en": "Jaharveer Goga Ji",
+       "pa": "ਜਾਹਰਵੀਰ ਗੋਗਾ ਜੀ"
       },
       "children": [
        {
@@ -5835,11 +6378,13 @@
         "path": "hinduism/aarti/jaharveer/jaharveer-aarti",
         "title": {
          "hi": "जय जय जाहरवीर हरे",
-         "en": "Jai Jai Jaharveer Hare"
+         "en": "Jai Jai Jaharveer Hare",
+         "pa": "ਜੈ ਜੈ ਜਾਹਰਵੀਰ ਹਰੇ"
         },
         "desc": {
          "en": "The aarti of Jaharveer Goga Ji",
-         "hi": "जाहरवीर गोगाजीकी आरती"
+         "hi": "जाहरवीर गोगाजीकी आरती",
+         "pa": "ਜਾਹਰਵੀਰ ਗੋਗਾ ਜੀ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -5858,7 +6403,8 @@
       "id": "pretraj",
       "title": {
        "hi": "प्रेतराज सरकार",
-       "en": "Pretraj Sarkar"
+       "en": "Pretraj Sarkar",
+       "pa": "ਪ੍ਰੇਤਰਾਜ ਸਰਕਾਰ"
       },
       "children": [
        {
@@ -5867,11 +6413,13 @@
         "path": "hinduism/aarti/pretraj/pretraj-aarti",
         "title": {
          "hi": "आरती प्रेतराज की कीजै",
-         "en": "Aarti Pretraj Ki Kijai"
+         "en": "Aarti Pretraj Ki Kijai",
+         "pa": "ਆਰਤੀ ਪ੍ਰੇਤਰਾਜ ਕੀ ਕੀਜੈ"
         },
         "desc": {
          "en": "The aarti of Pretraj Sarkar",
-         "hi": "प्रेतराज सरकारकी आरती"
+         "hi": "प्रेतराज सरकारकी आरती",
+         "pa": "ਪ੍ਰੇਤਰਾਜ ਸਰਕਾਰ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -5890,7 +6438,8 @@
       "id": "baba-gangaram",
       "title": {
        "hi": "बाबा गंगाराम",
-       "en": "Baba Gangaram"
+       "en": "Baba Gangaram",
+       "pa": "ਬਾਬਾ ਗੰਗਾਰਾਮ"
       },
       "children": [
        {
@@ -5899,11 +6448,13 @@
         "path": "hinduism/aarti/baba-gangaram/baba-gangaram-aarti",
         "title": {
          "hi": "जय हो गंगाराम बाबा",
-         "en": "Jai Ho Gangaram Baba"
+         "en": "Jai Ho Gangaram Baba",
+         "pa": "ਜੈ ਹੋ ਗੰਗਾਰਾਮ ਬਾਬਾ"
         },
         "desc": {
          "en": "The aarti of Baba Gangaram",
-         "hi": "बाबा गंगारामकी आरती"
+         "hi": "बाबा गंगारामकी आरती",
+         "pa": "ਬਾਬਾ ਗੰਗਾਰਾਮ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -5922,7 +6473,8 @@
       "id": "rani-sati",
       "title": {
        "hi": "राणी सती (दादीजी)",
-       "en": "Rani Sati (Dadi Ji)"
+       "en": "Rani Sati (Dadi Ji)",
+       "pa": "ਰਾਣੀ ਸਤੀ (ਦਾਦੀ ਜੀ)"
       },
       "children": [
        {
@@ -5931,11 +6483,13 @@
         "path": "hinduism/aarti/rani-sati/rani-sati-aarti",
         "title": {
          "hi": "जय श्री राणी सती मैया",
-         "en": "Jai Shri Rani Sati Maiya"
+         "en": "Jai Shri Rani Sati Maiya",
+         "pa": "ਜੈ ਸ੍ਰੀ ਰਾਣੀ ਸਤੀ ਮਈਆ"
         },
         "desc": {
          "en": "The aarti of Rani Sati (Dadi Ji)",
-         "hi": "राणी सती (दादीजी)की आरती"
+         "hi": "राणी सती (दादीजी)की आरती",
+         "pa": "ਰਾਣੀ ਸਤੀ (ਦਾਦੀ ਜੀ) ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -5954,7 +6508,8 @@
       "id": "ravidas",
       "title": {
        "hi": "गुरु रविदास",
-       "en": "Guru Ravidas"
+       "en": "Guru Ravidas",
+       "pa": "ਗੁਰੂ ਰਵਿਦਾਸ"
       },
       "children": [
        {
@@ -5963,11 +6518,13 @@
         "path": "hinduism/aarti/ravidas/ravidas-aarti",
         "title": {
          "hi": "नामु तेरो आरती मजनु मुरारे",
-         "en": "Namu Tero Aarti Majanu Murare"
+         "en": "Namu Tero Aarti Majanu Murare",
+         "pa": "ਨਾਮੁ ਤੇਰੋ ਆਰਤੀ ਮਜਨੁ ਮੁਰਾਰੇ"
         },
         "desc": {
          "en": "The aarti of Guru Ravidas",
-         "hi": "गुरु रविदासकी आरती"
+         "hi": "गुरु रविदासकी आरती",
+         "pa": "ਗੁਰੂ ਰਵਿਦਾਸ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -5986,7 +6543,8 @@
       "id": "mahavir",
       "title": {
        "hi": "भगवान महावीर",
-       "en": "Bhagwan Mahavir"
+       "en": "Bhagwan Mahavir",
+       "pa": "ਭਗਵਾਨ ਮਹਾਵੀਰ"
       },
       "children": [
        {
@@ -5995,11 +6553,13 @@
         "path": "hinduism/aarti/mahavir/mahavir-aarti",
         "title": {
          "hi": "जय महावीर प्रभो",
-         "en": "Jai Mahavir Prabho"
+         "en": "Jai Mahavir Prabho",
+         "pa": "ਜੈ ਮਹਾਵੀਰ ਪ੍ਰਭੋ"
         },
         "desc": {
          "en": "The aarti of Bhagwan Mahavir",
-         "hi": "भगवान महावीरकी आरती"
+         "hi": "भगवान महावीरकी आरती",
+         "pa": "ਭਗਵਾਨ ਮਹਾਵੀਰ ਦੀ ਆਰਤੀ"
         },
         "intro": {
          "hi": [
@@ -6022,22 +6582,26 @@
   "id": "sikhism",
   "title": {
    "hi": "सिख धर्म",
-   "en": "Sikhism"
+   "en": "Sikhism",
+   "pa": "ਸਿੱਖ ਧਰਮ"
   },
   "desc": {
    "hi": "ਸਿੱਖ ਧਰਮ",
-   "en": "ਸਿੱਖ ਧਰਮ"
+   "en": "ਸਿੱਖ ਧਰਮ",
+   "pa": "ਸਿੱਖ ਧਰਮ"
   },
   "children": [
    {
     "id": "gurbani",
     "title": {
      "hi": "गुरबाणी",
-     "en": "Gurbani"
+     "en": "Gurbani",
+     "pa": "ਗੁਰਬਾਣੀ"
     },
     "desc": {
      "hi": "गुरुओंकी वाणी",
-     "en": "The Gurus' hymns"
+     "en": "The Gurus' hymns",
+     "pa": "ਗੁਰੂ ਸਾਹਿਬਾਨ ਦੀ ਬਾਣੀ"
     },
     "children": [
      {
@@ -6046,19 +6610,23 @@
       "path": "sikhism/gurbani/guru-granth-sahib",
       "title": {
        "hi": "श्री गुरु ग्रन्थ साहिब",
-       "en": "Sri Guru Granth Sahib"
+       "en": "Sri Guru Granth Sahib",
+       "pa": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ"
       },
       "by": {
        "hi": "छह गुरु साहिबान, भगत और भट्ट",
-       "en": "Six Sikh Gurus, Bhagats and Bhatts"
+       "en": "Six Sikh Gurus, Bhagats and Bhatts",
+       "pa": "ਛੇ ਗੁਰੂ ਸਾਹਿਬਾਨ, ਭਗਤ ਅਤੇ ਭੱਟ"
       },
       "edition": {
        "hi": "१,४३० अंग · शबद ओएस डेटाबेस",
-       "en": "1,430 Angs · Shabad OS database"
+       "en": "1,430 Angs · Shabad OS database",
+       "pa": "1,430 ਅੰਗ · Shabad OS ਡਾਟਾਬੇਸ"
       },
       "desc": {
        "hi": "५१ भाग · १,४३० अंग",
-       "en": "51 parts · 1,430 Angs"
+       "en": "51 parts · 1,430 Angs",
+       "pa": "51 ਭਾਗ · 1,430 ਅੰਗ"
       },
       "salute": "ੴ",
       "intro": {
@@ -6071,6 +6639,11 @@
         "श्री गुरु ग्रन्थ साहिब सिख धर्मका केन्द्रीय धर्मग्रन्थ है। सिख इसे दस देहधारी गुरुओंकी परम्परामें अन्तिम, सर्वोच्च और शाश्वत गुरु मानते हैं: गुरु गोबिन्द सिंहजीने १७०८ में इस ग्रन्थको अपना उत्तराधिकारी ठहराया।",
         "इसका पहला रूप, आदि ग्रन्थ, गुरु अर्जन देवजीने संकलित किया — भाई गुरदासजी इसके लेखक थे — और यह १६०४ में पूरा हुआ, जब इसे पहली बार हरिमन्दिर साहिब (स्वर्ण मन्दिर) में स्थापित किया गया। गुरु गोबिन्द सिंहजीने इसमें गुरु तेग़ बहादुरजीकी बाणी जोड़कर इसका अन्तिम रूप, दमदमी बीड़, बनाया। इसकी बाणी मुख्यतः छह सिख गुरुओंकी है — गुरु नानक, गुरु अंगद, गुरु अमरदास, गुरु रामदास, गुरु अर्जन और गुरु तेग़ बहादुर — और साथ ही भक्ति आन्दोलनके सन्तों, दो मुसलमान सन्त-कवियों और भट्टोंकी। यह गुरमुखी लिपिमें, कई भाषाओंमें है, जिनमें पंजाबी, लहंदा और प्रादेशिक प्राकृत हैं।",
         "इसके १,४३० पृष्ठ अंग कहलाते हैं। इसका आरम्भ मूल मंत्र, जपुजी, सो दरु और सोहिलासे होता है; अधिकांश बाणी उन ३१ रागोंके अनुसार रखी गई है जिनमें वह गाई जाती है, हर रागमें गुरुओंके क्रमसे, फिर भगतोंकी बाणी; और अन्तमें मुंदावणी और रागमाला हैं। हर गुरुद्वारेमें यही केन्द्र है, ऊँचे तख़्तपर विराजमान; ग्रन्थी इसका पाठ करते हैं, और सिख इसके सामने सिर ढककर और जूते उतारकर आते हैं।"
+       ],
+       "pa": [
+        "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਸਿੱਖ ਧਰਮ ਦਾ ਮੁੱਖ ਧਰਮ ਗ੍ਰੰਥ ਹੈ। ਸਿੱਖ ਇਸਨੂੰ ਦਸ ਦੇਹਧਾਰੀ ਗੁਰੂ ਸਾਹਿਬਾਨ ਤੋਂ ਬਾਅਦ ਆਖ਼ਰੀ, ਸਭ ਤੋਂ ਉੱਚਾ ਅਤੇ ਸਦਾ ਰਹਿਣ ਵਾਲਾ ਗੁਰੂ ਮੰਨਦੇ ਹਨ: 1708 ਵਿੱਚ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਨੇ ਗੁਰਗੱਦੀ ਇਸ ਗ੍ਰੰਥ ਨੂੰ ਸੌਂਪੀ।",
+        "ਇਸਦਾ ਪਹਿਲਾ ਰੂਪ, ਆਦਿ ਗ੍ਰੰਥ, ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੇ ਤਿਆਰ ਕਰਵਾਇਆ ਅਤੇ ਭਾਈ ਗੁਰਦਾਸ ਜੀ ਨੇ ਲਿਖਿਆ। ਇਹ 1604 ਵਿੱਚ ਪੂਰਾ ਹੋਇਆ ਅਤੇ ਪਹਿਲੀ ਵਾਰ ਹਰਿਮੰਦਰ ਸਾਹਿਬ ਵਿੱਚ ਪ੍ਰਕਾਸ਼ ਕੀਤਾ ਗਿਆ। ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਨੇ ਇਸ ਵਿੱਚ ਗੁਰੂ ਤੇਗ਼ ਬਹਾਦਰ ਜੀ ਦੀ ਬਾਣੀ ਜੋੜ ਕੇ ਆਖ਼ਰੀ ਰੂਪ, ਦਮਦਮੀ ਬੀੜ, ਤਿਆਰ ਕਰਵਾਇਆ। ਇਸ ਵਿੱਚ ਮੁੱਖ ਤੌਰ ’ਤੇ ਛੇ ਗੁਰੂ ਸਾਹਿਬਾਨ ਦੀ ਬਾਣੀ ਹੈ — ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ, ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ, ਗੁਰੂ ਅਮਰਦਾਸ ਜੀ, ਗੁਰੂ ਰਾਮਦਾਸ ਜੀ, ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਅਤੇ ਗੁਰੂ ਤੇਗ਼ ਬਹਾਦਰ ਜੀ। ਨਾਲ ਹੀ ਭਗਤੀ ਲਹਿਰ ਦੇ ਭਗਤਾਂ, ਦੋ ਮੁਸਲਮਾਨ ਸੰਤ-ਕਵੀਆਂ ਅਤੇ ਭੱਟਾਂ ਦੀ ਬਾਣੀ ਵੀ ਹੈ। ਇਹ ਗੁਰਮੁਖੀ ਲਿਪੀ ਵਿੱਚ ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਕਈ ਭਾਸ਼ਾਵਾਂ ਹਨ, ਜਿਵੇਂ ਪੰਜਾਬੀ, ਲਹਿੰਦੀ ਅਤੇ ਵੱਖ-ਵੱਖ ਇਲਾਕਿਆਂ ਦੀਆਂ ਪ੍ਰਾਕ੍ਰਿਤਾਂ।",
+        "ਇਸਦੇ 1,430 ਪੰਨਿਆਂ ਨੂੰ ਅੰਗ ਕਿਹਾ ਜਾਂਦਾ ਹੈ। ਸ਼ੁਰੂ ਵਿੱਚ ਮੂਲ ਮੰਤਰ, ਜਪੁਜੀ, ਸੋ ਦਰੁ ਅਤੇ ਸੋਹਿਲਾ ਹਨ। ਬਹੁਤੀ ਬਾਣੀ ਉਹਨਾਂ 31 ਰਾਗਾਂ ਅਨੁਸਾਰ ਰੱਖੀ ਗਈ ਹੈ ਜਿਨ੍ਹਾਂ ਵਿੱਚ ਇਹ ਗਾਈ ਜਾਂਦੀ ਹੈ: ਹਰ ਰਾਗ ਵਿੱਚ ਪਹਿਲਾਂ ਗੁਰੂ ਸਾਹਿਬਾਨ ਦੀ ਬਾਣੀ ਉਹਨਾਂ ਦੀ ਤਰਤੀਬ ਨਾਲ, ਫਿਰ ਭਗਤਾਂ ਦੀ। ਅੰਤ ਵਿੱਚ ਮੁੰਦਾਵਣੀ ਅਤੇ ਰਾਗਮਾਲਾ ਹਨ। ਹਰ ਗੁਰਦੁਆਰੇ ਵਿੱਚ ਸਭ ਕੁਝ ਇਸੇ ਦੇ ਦੁਆਲੇ ਹੁੰਦਾ ਹੈ: ਇਹ ਉੱਚੇ ਤਖ਼ਤ ’ਤੇ ਬਿਰਾਜਮਾਨ ਹੁੰਦਾ ਹੈ, ਗ੍ਰੰਥੀ ਇਸਦਾ ਪਾਠ ਕਰਦੇ ਹਨ, ਅਤੇ ਸਿੱਖ ਇਸਦੀ ਹਜ਼ੂਰੀ ਵਿੱਚ ਸਿਰ ਢੱਕ ਕੇ ਅਤੇ ਜੁੱਤੀ ਲਾਹ ਕੇ ਆਉਂਦੇ ਹਨ।"
        ]
       }
      },
@@ -6080,19 +6653,23 @@
       "path": "sikhism/gurbani/kirtan-sohila",
       "title": {
        "hi": "कीर्तन सोहिला",
-       "en": "Kirtan Sohila"
+       "en": "Kirtan Sohila",
+       "pa": "ਕੀਰਤਨ ਸੋਹਿਲਾ"
       },
       "by": {
        "hi": "गुरु नानक देव जी, गुरु रामदास जी, गुरु अर्जन देव जी",
-       "en": "Guru Nanak Dev Ji, Guru Ram Das Ji, Guru Arjan Dev Ji"
+       "en": "Guru Nanak Dev Ji, Guru Ram Das Ji, Guru Arjan Dev Ji",
+       "pa": "ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ, ਗੁਰੂ ਰਾਮਦਾਸ ਜੀ, ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ"
       },
       "edition": {
        "hi": "श्री गुरु ग्रन्थ साहिब, अंग १२–१३ · शबद ओएस डेटाबेस",
-       "en": "Sri Guru Granth Sahib, Ang 12–13 · Shabad OS database"
+       "en": "Sri Guru Granth Sahib, Ang 12–13 · Shabad OS database",
+       "pa": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ, ਅੰਗ 12–13 · Shabad OS ਡਾਟਾਬੇਸ"
       },
       "desc": {
        "hi": "ਕੀਰਤਨ ਸੋਹਿਲਾ · ५ शबद",
-       "en": "ਕੀਰਤਨ ਸੋਹਿਲਾ · 5 Shabads"
+       "en": "ਕੀਰਤਨ ਸੋਹਿਲਾ · 5 Shabads",
+       "pa": "5 ਸ਼ਬਦ"
       },
       "salute": "ੴ",
       "intro": {
@@ -6103,6 +6680,10 @@
        "en": [
         "Kirtan Sohila is the Sikhs' night prayer, recited before sleep. It stands at Ang 12–13 of Sri Guru Granth Sahib, at the close of its opening prayers, under the heading Sohila. Its name is usually taken to mean a song of praise.",
         "It has five shabads by three Gurus: the first three by Guru Nanak Dev Ji, in Raag Gauri Deepaki, Raag Asa and Raag Dhanasari; the fourth by Guru Ram Das Ji and the fifth by Guru Arjan Dev Ji, both in Raag Gauri Purbi. In gurdwaras it is recited at night as Sri Guru Granth Sahib is closed, and it is also recited at a cremation, after the pyre is lit; its first shabad speaks of the summons that comes to every house."
+       ],
+       "pa": [
+        "ਕੀਰਤਨ ਸੋਹਿਲਾ ਸਿੱਖਾਂ ਦੀ ਰਾਤ ਦੀ ਬਾਣੀ ਹੈ, ਜੋ ਸੌਣ ਤੋਂ ਪਹਿਲਾਂ ਪੜ੍ਹੀ ਜਾਂਦੀ ਹੈ। ਇਹ ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਦੇ ਅੰਗ 12–13 ’ਤੇ, ਸ਼ੁਰੂ ਦੀਆਂ ਨਿੱਤ ਪੜ੍ਹੀਆਂ ਜਾਣ ਵਾਲੀਆਂ ਬਾਣੀਆਂ ਦੇ ਅੰਤ ਵਿੱਚ, ‘ਸੋਹਿਲਾ’ ਸਿਰਲੇਖ ਹੇਠ ਹੈ। ਇਸਦੇ ਨਾਂ ਦਾ ਅਰਥ ਆਮ ਤੌਰ ’ਤੇ ਸਿਫ਼ਤ ਦਾ ਗੀਤ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ।",
+        "ਇਸ ਵਿੱਚ ਤਿੰਨ ਗੁਰੂ ਸਾਹਿਬਾਨ ਦੇ ਪੰਜ ਸ਼ਬਦ ਹਨ: ਪਹਿਲੇ ਤਿੰਨ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੇ, ਰਾਗ ਗਉੜੀ ਦੀਪਕੀ, ਰਾਗ ਆਸਾ ਅਤੇ ਰਾਗ ਧਨਾਸਰੀ ਵਿੱਚ; ਚੌਥਾ ਗੁਰੂ ਰਾਮਦਾਸ ਜੀ ਦਾ ਅਤੇ ਪੰਜਵਾਂ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦਾ, ਦੋਵੇਂ ਰਾਗ ਗਉੜੀ ਪੂਰਬੀ ਵਿੱਚ। ਗੁਰਦੁਆਰਿਆਂ ਵਿੱਚ ਇਹ ਰਾਤ ਨੂੰ ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਦੇ ਸੁਖਆਸਣ ਵੇਲੇ ਪੜ੍ਹਿਆ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਅੰਤਿਮ ਸੰਸਕਾਰ ਵੇਲੇ, ਚਿਖਾ ਨੂੰ ਅੱਗ ਦੇਣ ਤੋਂ ਬਾਅਦ, ਵੀ। ਇਸਦਾ ਪਹਿਲਾ ਸ਼ਬਦ ਉਸ ਸੱਦੇ ਦੀ ਗੱਲ ਕਰਦਾ ਹੈ ਜੋ ਹਰ ਘਰ ਵਿੱਚ ਆਉਂਦਾ ਹੈ।"
        ]
       }
      },
@@ -6110,11 +6691,13 @@
       "id": "guru-nanak-dev",
       "title": {
        "hi": "गुरु नानक देव जी",
-       "en": "Guru Nanak Dev Ji"
+       "en": "Guru Nanak Dev Ji",
+       "pa": "ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ"
       },
       "desc": {
        "hi": "ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ · पहले गुरु",
-       "en": "ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ · the first Guru"
+       "en": "ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ · the first Guru",
+       "pa": "ਪਹਿਲੇ ਗੁਰੂ"
       },
       "children": [
        {
@@ -6123,19 +6706,23 @@
         "path": "sikhism/gurbani/guru-nanak-dev/japji-sahib",
         "title": {
          "hi": "जपुजी साहिब",
-         "en": "Japji Sahib"
+         "en": "Japji Sahib",
+         "pa": "ਜਪੁਜੀ ਸਾਹਿਬ"
         },
         "by": {
          "hi": "गुरु नानक देव जी",
-         "en": "Guru Nanak Dev Ji"
+         "en": "Guru Nanak Dev Ji",
+         "pa": "ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ"
         },
         "edition": {
          "hi": "श्री गुरु ग्रन्थ साहिब, अंग १–८",
-         "en": "Sri Guru Granth Sahib, Ang 1–8"
+         "en": "Sri Guru Granth Sahib, Ang 1–8",
+         "pa": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ, ਅੰਗ 1–8"
         },
         "desc": {
          "hi": "ਜਪੁਜੀ ਸਾਹਿਬ · मूल मंत्र और ३८ पउड़ियाँ",
-         "en": "ਜਪੁਜੀ ਸਾਹਿਬ · Mool Mantar and 38 Pauris"
+         "en": "ਜਪੁਜੀ ਸਾਹਿਬ · Mool Mantar and 38 Pauris",
+         "pa": "ਮੂਲ ਮੰਤਰ ਅਤੇ 38 ਪਉੜੀਆਂ"
         },
         "salute": "ੴ",
         "intro": {
@@ -6148,6 +6735,11 @@
           "Japji Sahib is the bani of Guru Nanak Dev Ji with which Sri Guru Granth Sahib opens (Ang 1–8). Its original name is Jap, from the Sanskrit japa, to recite and remember; Ji and Sahib are marks of respect. It is called the essence of Sikhism, and the whole of the Guru Granth Sahib is regarded as its unfolding.",
           "It begins with the Mool Mantar; then come a salok, 38 pauris in different metres, and a closing salok ascribed to Guru Angad Dev Ji. Its subject is true worship and the nature of God: bathing at holy places, silence or wealth cannot make the mind pure or content; life's rise and fall is within God's Hukam; listening to the Name (Suniai) and accepting it (Mannai) set one free; God is formless and no description of him is ever complete; and at the end comes the journey through the five realms of Dharam, Gian, Saram, Karam and Sach.",
           "It is the first bani of Nitnem, the Sikhs' daily prayers, recited each morning for one's own meditation. It is also recited in gurdwaras morning and evening, at the Khalsa initiation (Amrit Sanchar) and at cremation."
+         ],
+         "pa": [
+          "ਜਪੁਜੀ ਸਾਹਿਬ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੀ ਬਾਣੀ ਹੈ, ਜਿਸ ਨਾਲ ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ (ਅੰਗ 1–8)। ਇਸਦਾ ਅਸਲ ਨਾਂ ‘ਜਪੁ’ ਹੈ, ਸੰਸਕ੍ਰਿਤ ਦੇ ‘ਜਪ’ ਤੋਂ: ਜਪਣਾ, ਯਾਦ ਕਰਨਾ। ‘ਜੀ’ ਅਤੇ ‘ਸਾਹਿਬ’ ਸਤਿਕਾਰ ਦੇ ਸ਼ਬਦ ਹਨ। ਇਸਨੂੰ ਸਿੱਖੀ ਦਾ ਨਿਚੋੜ ਕਿਹਾ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਸਾਰੇ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਨੂੰ ਇਸੇ ਦਾ ਵਿਸਥਾਰ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ।",
+          "ਇਹ ਮੂਲ ਮੰਤਰ ਨਾਲ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ; ਫਿਰ ਇੱਕ ਸਲੋਕ, ਵੱਖ-ਵੱਖ ਛੰਦਾਂ ਵਿੱਚ 38 ਪਉੜੀਆਂ, ਅਤੇ ਅੰਤ ਵਿੱਚ ਇੱਕ ਸਲੋਕ, ਜੋ ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਦਾ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ। ਇਹ ਸੱਚੀ ਭਗਤੀ ਅਤੇ ਰੱਬ ਦੇ ਸਰੂਪ ਬਾਰੇ ਹੈ। ਤੀਰਥਾਂ ਦਾ ਇਸ਼ਨਾਨ, ਚੁੱਪ ਜਾਂ ਧਨ ਮਨ ਨੂੰ ਨਾ ਪਵਿੱਤਰ ਕਰਦੇ ਹਨ ਨਾ ਰਜਾਉਂਦੇ ਹਨ। ਜ਼ਿੰਦਗੀ ਦਾ ਉਤਰਾਅ-ਚੜ੍ਹਾਅ ਰੱਬ ਦੇ ਹੁਕਮ ਵਿੱਚ ਹੈ। ਨਾਮ ਨੂੰ ਸੁਣਨਾ (ਸੁਣਿਐ) ਅਤੇ ਮੰਨਣਾ (ਮੰਨੈ) ਮੁਕਤ ਕਰਦਾ ਹੈ। ਰੱਬ ਨਿਰੰਕਾਰ ਹੈ, ਅਤੇ ਉਸਦਾ ਕੋਈ ਬਿਆਨ ਕਦੇ ਪੂਰਾ ਨਹੀਂ ਹੁੰਦਾ। ਅੰਤ ਵਿੱਚ ਪੰਜ ਖੰਡਾਂ ਦਾ ਸਫ਼ਰ ਹੈ: ਧਰਮ, ਗਿਆਨ, ਸਰਮ, ਕਰਮ ਅਤੇ ਸੱਚ।",
+          "ਇਹ ਨਿਤਨੇਮ ਦੀ ਪਹਿਲੀ ਬਾਣੀ ਹੈ, ਜੋ ਹਰ ਰੋਜ਼ ਸਵੇਰੇ ਆਪ ਧਿਆਨ ਨਾਲ ਪੜ੍ਹੀ ਜਾਂਦੀ ਹੈ। ਇਸਦਾ ਪਾਠ ਗੁਰਦੁਆਰਿਆਂ ਵਿੱਚ ਸਵੇਰੇ-ਸ਼ਾਮ, ਅੰਮ੍ਰਿਤ ਸੰਚਾਰ ਵੇਲੇ ਅਤੇ ਅੰਤਿਮ ਸੰਸਕਾਰ ਵੇਲੇ ਵੀ ਹੁੰਦਾ ਹੈ।"
          ]
         }
        },
@@ -6157,19 +6749,23 @@
         "path": "sikhism/gurbani/guru-nanak-dev/asa-di-vaar",
         "title": {
          "hi": "आसा दी वार",
-         "en": "Asa Di Vaar"
+         "en": "Asa Di Vaar",
+         "pa": "ਆਸਾ ਦੀ ਵਾਰ"
         },
         "by": {
          "hi": "गुरु नानक देव जी",
-         "en": "Guru Nanak Dev Ji"
+         "en": "Guru Nanak Dev Ji",
+         "pa": "ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ"
         },
         "edition": {
          "hi": "श्री गुरु ग्रन्थ साहिब, अंग ४६२–४७५ · शबद ओएस डेटाबेस",
-         "en": "Sri Guru Granth Sahib, Ang 462–475 · Shabad OS database"
+         "en": "Sri Guru Granth Sahib, Ang 462–475 · Shabad OS database",
+         "pa": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ, ਅੰਗ 462–475 · Shabad OS ਡਾਟਾਬੇਸ"
         },
         "desc": {
          "hi": "ਆਸਾ ਦੀ ਵਾਰ · २४ पउड़ियाँ, सलोकोंके साथ",
-         "en": "ਆਸਾ ਦੀ ਵਾਰ · 24 Pauris with Saloks"
+         "en": "ਆਸਾ ਦੀ ਵਾਰ · 24 Pauris with Saloks",
+         "pa": "24 ਪਉੜੀਆਂ, ਸਲੋਕਾਂ ਸਮੇਤ"
         },
         "salute": "ੴ",
         "intro": {
@@ -6180,6 +6776,10 @@
          "en": [
           "Asa Di Vaar is Guru Nanak Dev Ji's vaar in Raag Asa, at Ang 462–475 of Sri Guru Granth Sahib; the Granth's index names it Asa ki Var. A vaar is a ballad of pauris; here 24 pauris of Guru Nanak Dev Ji each come with saloks, most of them his and some of Guru Angad Dev Ji, set with the pauris when Guru Arjan Dev Ji compiled the Granth. Its heading says it is to be sung to the tune of the ballad of Tunda As Raja.",
           "It does not tell a story: it praises the Creator and his creation, and describes how the Guru makes a human being godly, warning against hollow rituals, ego and falsehood. It is sung by kirtan singers in gurdwaras in the early morning, a custom traced back to Guru Nanak Dev Ji's own time."
+         ],
+         "pa": [
+          "ਆਸਾ ਦੀ ਵਾਰ ਰਾਗ ਆਸਾ ਵਿੱਚ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੀ ਵਾਰ ਹੈ, ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਦੇ ਅੰਗ 462–475 ’ਤੇ; ਗ੍ਰੰਥ ਦੇ ਤਤਕਰੇ ਵਿੱਚ ਇਸਦਾ ਨਾਂ ‘ਆਸਾ ਕੀ ਵਾਰ’ ਹੈ। ਵਾਰ ਪਉੜੀਆਂ ਵਿੱਚ ਲਿਖਿਆ ਲੰਮਾ ਗੀਤ ਹੁੰਦਾ ਹੈ। ਇਸ ਵਿੱਚ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੀਆਂ 24 ਪਉੜੀਆਂ ਹਨ ਅਤੇ ਹਰ ਪਉੜੀ ਨਾਲ ਸਲੋਕ ਹਨ: ਬਹੁਤੇ ਉਹਨਾਂ ਦੇ ਆਪਣੇ ਅਤੇ ਕੁਝ ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਦੇ, ਜੋ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੇ ਗ੍ਰੰਥ ਤਿਆਰ ਕਰਨ ਵੇਲੇ ਪਉੜੀਆਂ ਨਾਲ ਰੱਖੇ। ਇਸਦੇ ਸਿਰਲੇਖ ਵਿੱਚ ਲਿਖਿਆ ਹੈ ਕਿ ਇਸਨੂੰ ਟੁੰਡੇ ਅਸ ਰਾਜੇ ਦੀ ਵਾਰ ਦੀ ਧੁਨ ’ਤੇ ਗਾਇਆ ਜਾਵੇ।",
+          "ਇਹ ਕੋਈ ਕਹਾਣੀ ਨਹੀਂ ਸੁਣਾਉਂਦੀ: ਇਹ ਕਰਤਾਰ ਅਤੇ ਉਸਦੀ ਰਚਨਾ ਦੀ ਸਿਫ਼ਤ ਕਰਦੀ ਹੈ ਅਤੇ ਦੱਸਦੀ ਹੈ ਕਿ ਗੁਰੂ ਮਨੁੱਖ ਨੂੰ ਦੇਵਤਾ ਕਿਵੇਂ ਬਣਾ ਦਿੰਦਾ ਹੈ। ਇਹ ਖੋਖਲੀਆਂ ਰਸਮਾਂ, ਹਉਮੈ ਅਤੇ ਝੂਠ ਤੋਂ ਸਾਵਧਾਨ ਕਰਦੀ ਹੈ। ਗੁਰਦੁਆਰਿਆਂ ਵਿੱਚ ਰਾਗੀ ਇਸਨੂੰ ਅੰਮ੍ਰਿਤ ਵੇਲੇ ਗਾਉਂਦੇ ਹਨ, ਅਤੇ ਇਹ ਰੀਤ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੇ ਸਮੇਂ ਤੋਂ ਚੱਲੀ ਆਉਂਦੀ ਮੰਨੀ ਜਾਂਦੀ ਹੈ।"
          ]
         }
        },
@@ -6189,19 +6789,23 @@
         "path": "sikhism/gurbani/guru-nanak-dev/sidh-gosht",
         "title": {
          "hi": "सिध गोसटि",
-         "en": "Sidh Gosht"
+         "en": "Sidh Gosht",
+         "pa": "ਸਿਧ ਗੋਸਟਿ"
         },
         "by": {
          "hi": "गुरु नानक देव जी",
-         "en": "Guru Nanak Dev Ji"
+         "en": "Guru Nanak Dev Ji",
+         "pa": "ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ"
         },
         "edition": {
          "hi": "श्री गुरु ग्रन्थ साहिब, अंग ९३८–९४६ · शबद ओएस डेटाबेस",
-         "en": "Sri Guru Granth Sahib, Ang 938–946 · Shabad OS database"
+         "en": "Sri Guru Granth Sahib, Ang 938–946 · Shabad OS database",
+         "pa": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ, ਅੰਗ 938–946 · Shabad OS ਡਾਟਾਬੇਸ"
         },
         "desc": {
          "hi": "ਸਿਧ ਗੋਸਟਿ · ७३ पउड़ियाँ",
-         "en": "ਸਿਧ ਗੋਸਟਿ · 73 Pauris"
+         "en": "ਸਿਧ ਗੋਸਟਿ · 73 Pauris",
+         "pa": "73 ਪਉੜੀਆਂ"
         },
         "salute": "ੴ",
         "intro": {
@@ -6212,6 +6816,10 @@
          "en": [
           "Sidh Gosht, \"the discourse with the Siddhas\", is a bani of Guru Nanak Dev Ji in Raag Ramkali, at Ang 938–946 of Sri Guru Granth Sahib. Its 73 pauris record his dialogue with the Siddhas, the Nath yogis who sought liberation and powers through hatha yoga and renouncing the world; tradition places one of these meetings at Achal Batala.",
           "The Siddhas ask the questions and Guru Nanak Dev Ji answers: who he is and what path he follows, where the mind dwells, what the void (sunn) and the Word (Shabad) are. Against withdrawal into the wilds, pilgrimage and austerities he sets the Guru's Word, remembrance of the Name, and living detached within the world."
+         ],
+         "pa": [
+          "ਸਿਧ ਗੋਸਟਿ, ‘ਸਿੱਧਾਂ ਨਾਲ ਗੱਲਬਾਤ’, ਰਾਗ ਰਾਮਕਲੀ ਵਿੱਚ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੀ ਬਾਣੀ ਹੈ, ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਦੇ ਅੰਗ 938–946 ’ਤੇ। ਇਸਦੀਆਂ 73 ਪਉੜੀਆਂ ਵਿੱਚ ਸਿੱਧਾਂ ਨਾਲ ਉਹਨਾਂ ਦੀ ਗੱਲਬਾਤ ਹੈ। ਸਿੱਧ ਨਾਥ ਜੋਗੀ ਸਨ, ਜੋ ਸੰਸਾਰ ਛੱਡ ਕੇ ਹਠ ਜੋਗ ਨਾਲ ਮੁਕਤੀ ਅਤੇ ਸਿੱਧੀਆਂ ਲੱਭਦੇ ਸਨ। ਪਰੰਪਰਾ ਅਨੁਸਾਰ ਇਹਨਾਂ ਵਿੱਚੋਂ ਇੱਕ ਮੁਲਾਕਾਤ ਅਚਲ ਬਟਾਲੇ ਵਿੱਚ ਹੋਈ।",
+          "ਸਵਾਲ ਸਿੱਧ ਪੁੱਛਦੇ ਹਨ ਅਤੇ ਜਵਾਬ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦਿੰਦੇ ਹਨ: ਉਹ ਕੌਣ ਹਨ ਅਤੇ ਕਿਸ ਰਾਹ ’ਤੇ ਚੱਲਦੇ ਹਨ, ਮਨ ਕਿੱਥੇ ਵੱਸਦਾ ਹੈ, ਸੁੰਨ ਕੀ ਹੈ ਅਤੇ ਸ਼ਬਦ ਕੀ ਹੈ। ਜੰਗਲਾਂ ਵਿੱਚ ਜਾ ਬੈਠਣ, ਤੀਰਥਾਂ ਅਤੇ ਤਪ ਦੀ ਥਾਂ ਉਹ ਗੁਰੂ ਦਾ ਸ਼ਬਦ, ਨਾਮ ਸਿਮਰਨ ਅਤੇ ਸੰਸਾਰ ਵਿੱਚ ਰਹਿੰਦਿਆਂ ਨਿਰਲੇਪ ਜੀਵਨ ਦੱਸਦੇ ਹਨ।"
          ]
         }
        }
@@ -6221,11 +6829,13 @@
       "id": "guru-amar-das",
       "title": {
        "hi": "गुरु अमरदास जी",
-       "en": "Guru Amar Das Ji"
+       "en": "Guru Amar Das Ji",
+       "pa": "ਗੁਰੂ ਅਮਰਦਾਸ ਜੀ"
       },
       "desc": {
        "hi": "ਗੁਰੂ ਅਮਰਦਾਸ ਜੀ · तीसरे गुरु",
-       "en": "ਗੁਰੂ ਅਮਰਦਾਸ ਜੀ · the third Guru"
+       "en": "ਗੁਰੂ ਅਮਰਦਾਸ ਜੀ · the third Guru",
+       "pa": "ਤੀਜੇ ਗੁਰੂ"
       },
       "children": [
        {
@@ -6234,19 +6844,23 @@
         "path": "sikhism/gurbani/guru-amar-das/anand-sahib",
         "title": {
          "hi": "अनंद साहिब",
-         "en": "Anand Sahib"
+         "en": "Anand Sahib",
+         "pa": "ਅਨੰਦ ਸਾਹਿਬ"
         },
         "by": {
          "hi": "गुरु अमरदास जी",
-         "en": "Guru Amar Das Ji"
+         "en": "Guru Amar Das Ji",
+         "pa": "ਗੁਰੂ ਅਮਰਦਾਸ ਜੀ"
         },
         "edition": {
          "hi": "श्री गुरु ग्रन्थ साहिब, अंग ९१७–९२२ · शबद ओएस डेटाबेस",
-         "en": "Sri Guru Granth Sahib, Ang 917–922 · Shabad OS database"
+         "en": "Sri Guru Granth Sahib, Ang 917–922 · Shabad OS database",
+         "pa": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ, ਅੰਗ 917–922 · Shabad OS ਡਾਟਾਬੇਸ"
         },
         "desc": {
          "hi": "ਅਨੰਦ ਸਾਹਿਬ · ४० पउड़ियाँ",
-         "en": "ਅਨੰਦ ਸਾਹਿਬ · 40 Pauris"
+         "en": "ਅਨੰਦ ਸਾਹਿਬ · 40 Pauris",
+         "pa": "40 ਪਉੜੀਆਂ"
         },
         "salute": "ੴ",
         "intro": {
@@ -6257,6 +6871,10 @@
          "en": [
           "Anand Sahib, \"the song of bliss\", is a bani of Guru Amar Das Ji, the third Guru, in Raag Ramkali, at Ang 917–922 of Sri Guru Granth Sahib. It has 40 pauris; nearly every one closes with \"Kahai Nanak\" (says Nanak). It sings of anand, the bliss of meeting the True Guru, and of the Guru's Word that brings it.",
           "It is one of the Nitnem banis, the daily prayers, and one of the five banis recited when Amrit is prepared for the Khalsa initiation. A shorter form, the first five pauris and the last, closes Rehras Sahib and is recited at the end of almost every Sikh ceremony, before the Ardas."
+         ],
+         "pa": [
+          "ਅਨੰਦ ਸਾਹਿਬ, ‘ਅਨੰਦ ਦਾ ਗੀਤ’, ਰਾਗ ਰਾਮਕਲੀ ਵਿੱਚ ਤੀਜੇ ਗੁਰੂ, ਗੁਰੂ ਅਮਰਦਾਸ ਜੀ ਦੀ ਬਾਣੀ ਹੈ, ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਦੇ ਅੰਗ 917–922 ’ਤੇ। ਇਸ ਵਿੱਚ 40 ਪਉੜੀਆਂ ਹਨ; ਲਗਭਗ ਹਰ ਪਉੜੀ ‘ਕਹੈ ਨਾਨਕੁ’ (ਨਾਨਕ ਆਖਦਾ ਹੈ) ਨਾਲ ਪੂਰੀ ਹੁੰਦੀ ਹੈ। ਇਹ ਉਸ ਅਨੰਦ ਦਾ ਗੀਤ ਹੈ ਜੋ ਸੱਚੇ ਗੁਰੂ ਨੂੰ ਮਿਲ ਕੇ ਮਿਲਦਾ ਹੈ, ਅਤੇ ਗੁਰੂ ਦੇ ਸ਼ਬਦ ਦਾ, ਜੋ ਇਹ ਅਨੰਦ ਦਿੰਦਾ ਹੈ।",
+          "ਇਹ ਨਿਤਨੇਮ ਦੀਆਂ ਬਾਣੀਆਂ ਵਿੱਚੋਂ ਹੈ, ਅਤੇ ਉਹਨਾਂ ਪੰਜ ਬਾਣੀਆਂ ਵਿੱਚੋਂ ਵੀ ਜੋ ਅੰਮ੍ਰਿਤ ਸੰਚਾਰ ਲਈ ਅੰਮ੍ਰਿਤ ਤਿਆਰ ਕਰਨ ਵੇਲੇ ਪੜ੍ਹੀਆਂ ਜਾਂਦੀਆਂ ਹਨ। ਇਸਦਾ ਛੋਟਾ ਰੂਪ, ਪਹਿਲੀਆਂ ਪੰਜ ਪਉੜੀਆਂ ਅਤੇ ਆਖ਼ਰੀ ਪਉੜੀ, ਰਹਿਰਾਸ ਸਾਹਿਬ ਦੇ ਅੰਤ ਵਿੱਚ ਆਉਂਦਾ ਹੈ ਅਤੇ ਲਗਭਗ ਹਰ ਸਿੱਖ ਸਮਾਗਮ ਦੇ ਅੰਤ ਵਿੱਚ, ਅਰਦਾਸ ਤੋਂ ਪਹਿਲਾਂ, ਪੜ੍ਹਿਆ ਜਾਂਦਾ ਹੈ।"
          ]
         }
        }
@@ -6266,11 +6884,13 @@
       "id": "guru-ram-das",
       "title": {
        "hi": "गुरु रामदास जी",
-       "en": "Guru Ram Das Ji"
+       "en": "Guru Ram Das Ji",
+       "pa": "ਗੁਰੂ ਰਾਮਦਾਸ ਜੀ"
       },
       "desc": {
        "hi": "ਗੁਰੂ ਰਾਮਦਾਸ ਜੀ · चौथे गुरु",
-       "en": "ਗੁਰੂ ਰਾਮਦਾਸ ਜੀ · the fourth Guru"
+       "en": "ਗੁਰੂ ਰਾਮਦਾਸ ਜੀ · the fourth Guru",
+       "pa": "ਚੌਥੇ ਗੁਰੂ"
       },
       "children": [
        {
@@ -6279,19 +6899,23 @@
         "path": "sikhism/gurbani/guru-ram-das/lavan",
         "title": {
          "hi": "लावां",
-         "en": "Lavan"
+         "en": "Lavan",
+         "pa": "ਲਾਵਾਂ"
         },
         "by": {
          "hi": "गुरु रामदास जी",
-         "en": "Guru Ram Das Ji"
+         "en": "Guru Ram Das Ji",
+         "pa": "ਗੁਰੂ ਰਾਮਦਾਸ ਜੀ"
         },
         "edition": {
          "hi": "श्री गुरु ग्रन्थ साहिब, अंग ७७३–७७४ · शबद ओएस डेटाबेस",
-         "en": "Sri Guru Granth Sahib, Ang 773–774 · Shabad OS database"
+         "en": "Sri Guru Granth Sahib, Ang 773–774 · Shabad OS database",
+         "pa": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ, ਅੰਗ 773–774 · Shabad OS ਡਾਟਾਬੇਸ"
         },
         "desc": {
          "hi": "ਲਾਵਾਂ · ४ लावां",
-         "en": "ਲਾਵਾਂ · 4 Lavan"
+         "en": "ਲਾਵਾਂ · 4 Lavan",
+         "pa": "4 ਲਾਵਾਂ"
         },
         "salute": "ੴ",
         "intro": {
@@ -6302,6 +6926,10 @@
          "en": [
           "Lavan is a shabad of Guru Ram Das Ji, the fourth Guru, in Raag Suhi, at Ang 773–774 of Sri Guru Granth Sahib. It has four stanzas, the four laavan or rounds, each naming its round: the first, the second, the third and the fourth.",
           "It is the heart of the Anand Karaj, the Sikh wedding: each laav is read and then sung, and as it is sung the couple walk around Sri Guru Granth Sahib. The rounds describe the soul's journey towards God, from taking up a life of dharma and the Name to the peace of union with the Lord."
+         ],
+         "pa": [
+          "ਲਾਵਾਂ ਰਾਗ ਸੂਹੀ ਵਿੱਚ ਚੌਥੇ ਗੁਰੂ, ਗੁਰੂ ਰਾਮਦਾਸ ਜੀ ਦਾ ਸ਼ਬਦ ਹੈ, ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਦੇ ਅੰਗ 773–774 ’ਤੇ। ਇਸਦੇ ਚਾਰ ਪਦੇ ਹਨ, ਚਾਰ ਲਾਵਾਂ ਜਾਂ ਫੇਰੇ, ਅਤੇ ਹਰ ਪਦਾ ਆਪਣੀ ਲਾਵ ਦਾ ਨਾਂ ਲੈਂਦਾ ਹੈ: ਪਹਿਲੀ, ਦੂਜੀ, ਤੀਜੀ ਅਤੇ ਚੌਥੀ।",
+          "ਇਹ ਸਿੱਖ ਵਿਆਹ, ਅਨੰਦ ਕਾਰਜ, ਦਾ ਮੂਲ ਹਿੱਸਾ ਹੈ: ਹਰ ਲਾਵ ਪਹਿਲਾਂ ਪੜ੍ਹੀ ਜਾਂਦੀ ਹੈ, ਫਿਰ ਗਾਈ ਜਾਂਦੀ ਹੈ, ਅਤੇ ਗਾਉਣ ਵੇਲੇ ਲਾੜਾ-ਲਾੜੀ ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਦੀ ਪਰਿਕਰਮਾ ਕਰਦੇ ਹਨ। ਲਾਵਾਂ ਆਤਮਾ ਦੇ ਪਰਮਾਤਮਾ ਵੱਲ ਸਫ਼ਰ ਨੂੰ ਬਿਆਨ ਕਰਦੀਆਂ ਹਨ: ਧਰਮ ਅਤੇ ਨਾਮ ਦਾ ਜੀਵਨ ਸ਼ੁਰੂ ਕਰਨ ਤੋਂ ਲੈ ਕੇ ਪ੍ਰਭੂ ਨਾਲ ਮੇਲ ਦੀ ਸ਼ਾਂਤੀ ਤੱਕ।"
          ]
         }
        }
@@ -6311,11 +6939,13 @@
       "id": "guru-arjan-dev",
       "title": {
        "hi": "गुरु अर्जन देव जी",
-       "en": "Guru Arjan Dev Ji"
+       "en": "Guru Arjan Dev Ji",
+       "pa": "ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ"
       },
       "desc": {
        "hi": "ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ · पाँचवें गुरु",
-       "en": "ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ · the fifth Guru"
+       "en": "ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ · the fifth Guru",
+       "pa": "ਪੰਜਵੇਂ ਗੁਰੂ"
       },
       "children": [
        {
@@ -6324,19 +6954,23 @@
         "path": "sikhism/gurbani/guru-arjan-dev/shabad-hazare",
         "title": {
          "hi": "शबद हज़ारे",
-         "en": "Shabad Hazare"
+         "en": "Shabad Hazare",
+         "pa": "ਸ਼ਬਦ ਹਜ਼ਾਰੇ"
         },
         "by": {
          "hi": "गुरु अर्जन देव जी",
-         "en": "Guru Arjan Dev Ji"
+         "en": "Guru Arjan Dev Ji",
+         "pa": "ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ"
         },
         "edition": {
          "hi": "श्री गुरु ग्रन्थ साहिब, अंग ९६–९७ · शबद ओएस डेटाबेस",
-         "en": "Sri Guru Granth Sahib, Ang 96–97 · Shabad OS database"
+         "en": "Sri Guru Granth Sahib, Ang 96–97 · Shabad OS database",
+         "pa": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ, ਅੰਗ 96–97 · Shabad OS ਡਾਟਾਬੇਸ"
         },
         "desc": {
          "hi": "ਸ਼ਬਦ ਹਜ਼ਾਰੇ · राग माझका एक शबद",
-         "en": "ਸ਼ਬਦ ਹਜ਼ਾਰੇ · a shabad in Raag Majh"
+         "en": "ਸ਼ਬਦ ਹਜ਼ਾਰੇ · a shabad in Raag Majh",
+         "pa": "ਰਾਗ ਮਾਝ ਦਾ ਇੱਕ ਸ਼ਬਦ"
         },
         "salute": "ੴ",
         "intro": {
@@ -6347,6 +6981,10 @@
          "en": [
           "Shabad Hazare is a shabad of Guru Arjan Dev Ji in Raag Majh, at Ang 96–97 of Sri Guru Granth Sahib: four stanzas, each followed by its own refrain (rahao), of longing for the sight of the Guru, as the chatrik bird longs for rain.",
           "Tradition tells that Guru Arjan Dev Ji, sent to Lahore for a family wedding, wrote its stanzas as letters to his father, Guru Ram Das Ji, and that the fourth was added when they met again; Guru Ram Das Ji then named him his successor. It is not the same as Shabad Hazare Patshahi 10 of Guru Gobind Singh Ji, in the Dasam Granth."
+         ],
+         "pa": [
+          "ਸ਼ਬਦ ਹਜ਼ਾਰੇ ਰਾਗ ਮਾਝ ਵਿੱਚ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦਾ ਸ਼ਬਦ ਹੈ, ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਦੇ ਅੰਗ 96–97 ’ਤੇ: ਚਾਰ ਪਦੇ, ਹਰ ਇੱਕ ਨਾਲ ਆਪਣਾ ਰਹਾਉ। ਇਸ ਵਿੱਚ ਗੁਰੂ ਦੇ ਦਰਸ਼ਨ ਦੀ ਉਹੋ ਜਿਹੀ ਤਾਂਘ ਹੈ ਜਿਹੋ ਜਿਹੀ ਚਾਤ੍ਰਿਕ ਪੰਛੀ ਨੂੰ ਮੀਂਹ ਦੀ ਹੁੰਦੀ ਹੈ।",
+          "ਪਰੰਪਰਾ ਦੱਸਦੀ ਹੈ ਕਿ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੂੰ ਪਰਿਵਾਰ ਦੇ ਇੱਕ ਵਿਆਹ ਲਈ ਲਾਹੌਰ ਭੇਜਿਆ ਗਿਆ ਸੀ, ਅਤੇ ਉੱਥੋਂ ਉਹਨਾਂ ਨੇ ਇਹ ਪਦੇ ਚਿੱਠੀਆਂ ਵਜੋਂ ਆਪਣੇ ਪਿਤਾ, ਗੁਰੂ ਰਾਮਦਾਸ ਜੀ, ਨੂੰ ਲਿਖੇ। ਚੌਥਾ ਪਦਾ ਦੁਬਾਰਾ ਮਿਲਣ ’ਤੇ ਜੋੜਿਆ ਗਿਆ, ਅਤੇ ਫਿਰ ਗੁਰੂ ਰਾਮਦਾਸ ਜੀ ਨੇ ਉਹਨਾਂ ਨੂੰ ਗੁਰਗੱਦੀ ਸੌਂਪੀ। ਇਹ ਦਸਮ ਗ੍ਰੰਥ ਵਿੱਚ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਦੇ ‘ਸ਼ਬਦ ਹਜ਼ਾਰੇ ਪਾਤਸ਼ਾਹੀ ੧੦’ ਤੋਂ ਵੱਖਰਾ ਹੈ।"
          ]
         }
        },
@@ -6356,19 +6994,23 @@
         "path": "sikhism/gurbani/guru-arjan-dev/barah-maha-majh",
         "title": {
          "hi": "बारह माहा मांझ",
-         "en": "Barah Maha Majh"
+         "en": "Barah Maha Majh",
+         "pa": "ਬਾਰਹ ਮਾਹਾ ਮਾਂਝ"
         },
         "by": {
          "hi": "गुरु अर्जन देव जी",
-         "en": "Guru Arjan Dev Ji"
+         "en": "Guru Arjan Dev Ji",
+         "pa": "ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ"
         },
         "edition": {
          "hi": "श्री गुरु ग्रन्थ साहिब, अंग १३३–१३६ · शबद ओएस डेटाबेस",
-         "en": "Sri Guru Granth Sahib, Ang 133–136 · Shabad OS database"
+         "en": "Sri Guru Granth Sahib, Ang 133–136 · Shabad OS database",
+         "pa": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ, ਅੰਗ 133–136 · Shabad OS ਡਾਟਾਬੇਸ"
         },
         "desc": {
          "hi": "ਬਾਰਹ ਮਾਹਾ ਮਾਂਝ · १४ पद",
-         "en": "ਬਾਰਹ ਮਾਹਾ ਮਾਂਝ · 14 Stanzas"
+         "en": "ਬਾਰਹ ਮਾਹਾ ਮਾਂਝ · 14 Stanzas",
+         "pa": "14 ਪਦੇ"
         },
         "salute": "ੴ",
         "intro": {
@@ -6379,6 +7021,10 @@
          "en": [
           "Barah Maha Majh, \"the twelve months\", is a bani of Guru Arjan Dev Ji in Raag Majh, at Ang 133–136 of Sri Guru Granth Sahib. It has 14 stanzas: an opening one, one for each month of the Indian year from Chet to Phagun, and a closing one.",
           "In the old form of the twelve-month poem, each month mirrors the longing of a bride parted from her husband; here the bride is the soul, parted from God by her own deeds, and each month is a chance to meet him through the Name and the company of the holy. It is recited in gurdwaras and at home on the first day of each month. Guru Nanak Dev Ji's Barah Maha in Raag Tukhari is another bani."
+         ],
+         "pa": [
+          "ਬਾਰਹ ਮਾਹਾ ਮਾਂਝ, ‘ਬਾਰਾਂ ਮਹੀਨੇ’, ਰਾਗ ਮਾਝ ਵਿੱਚ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦੀ ਬਾਣੀ ਹੈ, ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਦੇ ਅੰਗ 133–136 ’ਤੇ। ਇਸਦੇ 14 ਪਦੇ ਹਨ: ਇੱਕ ਸ਼ੁਰੂ ਦਾ, ਚੇਤ ਤੋਂ ਫੱਗਣ ਤੱਕ ਦੇਸੀ ਸਾਲ ਦੇ ਹਰ ਮਹੀਨੇ ਲਈ ਇੱਕ-ਇੱਕ, ਅਤੇ ਇੱਕ ਅੰਤ ਦਾ।",
+          "ਬਾਰਾਂ ਮਾਹ ਦੀ ਪੁਰਾਣੀ ਕਵਿਤਾ ਵਿੱਚ ਹਰ ਮਹੀਨਾ ਪਤੀ ਤੋਂ ਵਿਛੜੀ ਵਹੁਟੀ ਦੀ ਤਾਂਘ ਦਿਖਾਉਂਦਾ ਹੈ। ਇੱਥੇ ਵਹੁਟੀ ਜੀਵ-ਆਤਮਾ ਹੈ, ਜੋ ਆਪਣੇ ਕਰਮਾਂ ਕਰਕੇ ਰੱਬ ਤੋਂ ਵਿਛੜੀ ਹੈ, ਅਤੇ ਹਰ ਮਹੀਨਾ ਨਾਮ ਅਤੇ ਸਾਧ ਸੰਗਤ ਰਾਹੀਂ ਉਸਨੂੰ ਮਿਲਣ ਦਾ ਮੌਕਾ ਹੈ। ਇਹ ਗੁਰਦੁਆਰਿਆਂ ਅਤੇ ਘਰਾਂ ਵਿੱਚ ਹਰ ਮਹੀਨੇ ਦੀ ਸੰਗਰਾਂਦ ਨੂੰ ਪੜ੍ਹੀ ਜਾਂਦੀ ਹੈ। ਰਾਗ ਤੁਖਾਰੀ ਵਿੱਚ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦਾ ਬਾਰਹ ਮਾਹਾ ਵੱਖਰੀ ਬਾਣੀ ਹੈ।"
          ]
         }
        },
@@ -6388,19 +7034,23 @@
         "path": "sikhism/gurbani/guru-arjan-dev/bavan-akhri",
         "title": {
          "hi": "बावन अखरी",
-         "en": "Bavan Akhri"
+         "en": "Bavan Akhri",
+         "pa": "ਬਾਵਨ ਅਖਰੀ"
         },
         "by": {
          "hi": "गुरु अर्जन देव जी",
-         "en": "Guru Arjan Dev Ji"
+         "en": "Guru Arjan Dev Ji",
+         "pa": "ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ"
         },
         "edition": {
          "hi": "श्री गुरु ग्रन्थ साहिब, अंग २५०–२६२ · शबद ओएस डेटाबेस",
-         "en": "Sri Guru Granth Sahib, Ang 250–262 · Shabad OS database"
+         "en": "Sri Guru Granth Sahib, Ang 250–262 · Shabad OS database",
+         "pa": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ, ਅੰਗ 250–262 · Shabad OS ਡਾਟਾਬੇਸ"
         },
         "desc": {
          "hi": "ਬਾਵਨ ਅਖਰੀ · ५५ पउड़ियाँ, सलोकोंके साथ",
-         "en": "ਬਾਵਨ ਅਖਰੀ · 55 Pauris with Saloks"
+         "en": "ਬਾਵਨ ਅਖਰੀ · 55 Pauris with Saloks",
+         "pa": "55 ਪਉੜੀਆਂ, ਸਲੋਕਾਂ ਸਮੇਤ"
         },
         "salute": "ੴ",
         "intro": {
@@ -6411,6 +7061,10 @@
          "en": [
           "Bavan Akhri, \"the fifty-two letters\", is a bani of Guru Arjan Dev Ji in Raag Gauri, at Ang 250–262 of Sri Guru Granth Sahib. It is an acrostic: most of its 55 pauris, each with a salok before it, open with a letter of the alphabet. The form is named after the 52 letters of the Devanagari alphabet, though this bani keeps to neither their number nor their order.",
           "It opens with a salok in praise of the Guru (\"Gurdev mata, Gurdev pita\": the Guru is mother, the Guru is father), and the same salok closes it, with the note that it is to be read at the beginning and at the end. Bhagat Kabir Ji's Bavan Akhri, also in Raag Gauri, is another bani."
+         ],
+         "pa": [
+          "ਬਾਵਨ ਅਖਰੀ, ‘ਬਵੰਜਾ ਅੱਖਰ’, ਰਾਗ ਗਉੜੀ ਵਿੱਚ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦੀ ਬਾਣੀ ਹੈ, ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਦੇ ਅੰਗ 250–262 ’ਤੇ। ਇਸ ਵਿੱਚ 55 ਪਉੜੀਆਂ ਹਨ ਅਤੇ ਹਰ ਪਉੜੀ ਤੋਂ ਪਹਿਲਾਂ ਇੱਕ ਸਲੋਕ ਹੈ। ਬਹੁਤੀਆਂ ਪਉੜੀਆਂ ਵਰਣਮਾਲਾ ਦੇ ਕਿਸੇ ਅੱਖਰ ਨਾਲ ਸ਼ੁਰੂ ਹੁੰਦੀਆਂ ਹਨ। ਇਸ ਤਰ੍ਹਾਂ ਦੀ ਰਚਨਾ ਦਾ ਨਾਂ ਦੇਵਨਾਗਰੀ ਦੇ 52 ਅੱਖਰਾਂ ਤੋਂ ਪਿਆ, ਪਰ ਇਸ ਬਾਣੀ ਵਿੱਚ ਨਾ ਅੱਖਰਾਂ ਦੀ ਗਿਣਤੀ ਉਹੀ ਹੈ ਅਤੇ ਨਾ ਤਰਤੀਬ।",
+          "ਇਹ ਗੁਰੂ ਦੀ ਸਿਫ਼ਤ ਦੇ ਸਲੋਕ ‘ਗੁਰਦੇਵ ਮਾਤਾ ਗੁਰਦੇਵ ਪਿਤਾ’ (ਗੁਰੂ ਮਾਂ ਹੈ, ਗੁਰੂ ਪਿਤਾ ਹੈ) ਨਾਲ ਸ਼ੁਰੂ ਹੁੰਦੀ ਹੈ ਅਤੇ ਇਸੇ ਸਲੋਕ ਨਾਲ ਪੂਰੀ ਹੁੰਦੀ ਹੈ; ਨਾਲ ਲਿਖਿਆ ਹੈ ਕਿ ਇਸਨੂੰ ਸ਼ੁਰੂ ਅਤੇ ਅੰਤ ਦੋਵੇਂ ਥਾਂ ਪੜ੍ਹਨਾ ਹੈ। ਰਾਗ ਗਉੜੀ ਵਿੱਚ ਹੀ ਭਗਤ ਕਬੀਰ ਜੀ ਦੀ ਬਾਵਨ ਅਖਰੀ ਵੱਖਰੀ ਬਾਣੀ ਹੈ।"
          ]
         }
        },
@@ -6420,19 +7074,23 @@
         "path": "sikhism/gurbani/guru-arjan-dev/sukhmani-sahib",
         "title": {
          "hi": "सुखमनी साहिब",
-         "en": "Sukhmani Sahib"
+         "en": "Sukhmani Sahib",
+         "pa": "ਸੁਖਮਨੀ ਸਾਹਿਬ"
         },
         "by": {
          "hi": "गुरु अर्जन देव जी",
-         "en": "Guru Arjan Dev Ji"
+         "en": "Guru Arjan Dev Ji",
+         "pa": "ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ"
         },
         "edition": {
          "hi": "श्री गुरु ग्रन्थ साहिब, अंग २६२–२९६",
-         "en": "Sri Guru Granth Sahib, Ang 262–296"
+         "en": "Sri Guru Granth Sahib, Ang 262–296",
+         "pa": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ, ਅੰਗ 262–296"
         },
         "desc": {
          "hi": "ਸੁਖਮਨੀ ਸਾਹਿਬ · २४ अष्टपदियाँ",
-         "en": "ਸੁਖਮਨੀ ਸਾਹਿਬ · 24 Ashtapadis"
+         "en": "ਸੁਖਮਨੀ ਸਾਹਿਬ · 24 Ashtapadis",
+         "pa": "24 ਅਸਟਪਦੀਆਂ"
         },
         "salute": "ੴ",
         "intro": {
@@ -6443,6 +7101,10 @@
          "en": [
           "Sukhmani Sahib, \"the jewel of peace\", is a bani of Guru Arjan Dev Ji, the fifth Guru, composed around 1602 at Ramsar in Amritsar. It is in Raag Gauri and stands at Ang 262 to 296 of Sri Guru Granth Sahib, where it is titled Gauri Sukhmani.",
           "It has 24 ashtapadis, each opened by a salok and made of eight stanzas. Its theme is the peace that comes from Naam Simran, remembering God's Name: the greatness of the Name, the company of the holy (Sadh Sangat), the true devotee, the restless mind, the folly of slander, and the One Lord who is both with and beyond form. Sikhs recite it daily, alone or together, at home and in the gurdwara; a full reading takes about an hour to an hour and a half."
+         ],
+         "pa": [
+          "ਸੁਖਮਨੀ ਸਾਹਿਬ, ‘ਸੁਖਾਂ ਦੀ ਮਣੀ’, ਪੰਜਵੇਂ ਗੁਰੂ, ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦੀ ਬਾਣੀ ਹੈ, ਜੋ ਉਹਨਾਂ ਨੇ ਲਗਭਗ 1602 ਵਿੱਚ ਅੰਮ੍ਰਿਤਸਰ ਦੇ ਰਾਮਸਰ ਵਿਖੇ ਰਚੀ। ਇਹ ਰਾਗ ਗਉੜੀ ਵਿੱਚ ਹੈ, ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਦੇ ਅੰਗ 262 ਤੋਂ 296 ਤੱਕ, ਜਿੱਥੇ ਇਸਦਾ ਸਿਰਲੇਖ ‘ਗਉੜੀ ਸੁਖਮਨੀ’ ਹੈ।",
+          "ਇਸ ਵਿੱਚ 24 ਅਸਟਪਦੀਆਂ ਹਨ; ਹਰ ਇੱਕ ਸਲੋਕ ਨਾਲ ਸ਼ੁਰੂ ਹੁੰਦੀ ਹੈ ਅਤੇ ਉਸ ਵਿੱਚ ਅੱਠ ਪਦੇ ਹਨ। ਇਸਦਾ ਵਿਸ਼ਾ ਉਹ ਸੁਖ ਹੈ ਜੋ ਨਾਮ ਸਿਮਰਨ ਨਾਲ ਮਿਲਦਾ ਹੈ: ਨਾਮ ਦੀ ਵਡਿਆਈ, ਸਾਧ ਸੰਗਤ, ਸੱਚਾ ਭਗਤ, ਭਟਕਦਾ ਮਨ, ਨਿੰਦਾ ਦੀ ਮੂਰਖਤਾ, ਅਤੇ ਇੱਕੋ ਪ੍ਰਭੂ, ਜੋ ਸਰਗੁਣ ਵੀ ਹੈ ਅਤੇ ਨਿਰਗੁਣ ਵੀ। ਸਿੱਖ ਇਸਨੂੰ ਹਰ ਰੋਜ਼ ਇਕੱਲੇ ਜਾਂ ਰਲ ਕੇ, ਘਰ ਵਿੱਚ ਅਤੇ ਗੁਰਦੁਆਰੇ ਵਿੱਚ ਪੜ੍ਹਦੇ ਹਨ; ਪੂਰੇ ਪਾਠ ਨੂੰ ਲਗਭਗ ਇੱਕ ਤੋਂ ਡੇਢ ਘੰਟਾ ਲੱਗਦਾ ਹੈ।"
          ]
         }
        }
@@ -6452,11 +7114,13 @@
       "id": "guru-tegh-bahadur",
       "title": {
        "hi": "गुरु तेग़ बहादुर जी",
-       "en": "Guru Tegh Bahadur Ji"
+       "en": "Guru Tegh Bahadur Ji",
+       "pa": "ਗੁਰੂ ਤੇਗ਼ ਬਹਾਦਰ ਜੀ"
       },
       "desc": {
        "hi": "ਗੁਰੂ ਤੇਗ਼ ਬਹਾਦਰ ਜੀ · नौवें गुरु",
-       "en": "ਗੁਰੂ ਤੇਗ਼ ਬਹਾਦਰ ਜੀ · the ninth Guru"
+       "en": "ਗੁਰੂ ਤੇਗ਼ ਬਹਾਦਰ ਜੀ · the ninth Guru",
+       "pa": "ਨੌਵੇਂ ਗੁਰੂ"
       },
       "children": [
        {
@@ -6465,19 +7129,23 @@
         "path": "sikhism/gurbani/guru-tegh-bahadur/salok-mahala-9",
         "title": {
          "hi": "सलोक महला ९",
-         "en": "Salok Mahala 9"
+         "en": "Salok Mahala 9",
+         "pa": "ਸਲੋਕ ਮਹਲਾ ੯"
         },
         "by": {
          "hi": "गुरु तेग़ बहादुर जी",
-         "en": "Guru Tegh Bahadur Ji"
+         "en": "Guru Tegh Bahadur Ji",
+         "pa": "ਗੁਰੂ ਤੇਗ਼ ਬਹਾਦਰ ਜੀ"
         },
         "edition": {
          "hi": "श्री गुरु ग्रन्थ साहिब, अंग १४२६–१४२९ · शबद ओएस डेटाबेस",
-         "en": "Sri Guru Granth Sahib, Ang 1426–1429 · Shabad OS database"
+         "en": "Sri Guru Granth Sahib, Ang 1426–1429 · Shabad OS database",
+         "pa": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ, ਅੰਗ 1426–1429 · Shabad OS ਡਾਟਾਬੇਸ"
         },
         "desc": {
          "hi": "ਸਲੋਕ ਮਹਲਾ ੯ · ५७ सलोक",
-         "en": "ਸਲੋਕ ਮਹਲਾ ੯ · 57 Saloks"
+         "en": "ਸਲੋਕ ਮਹਲਾ ੯ · 57 Saloks",
+         "pa": "57 ਸਲੋਕ"
         },
         "salute": "ੴ",
         "intro": {
@@ -6488,6 +7156,10 @@
          "en": [
           "Salok Mahala 9 are the 57 saloks of Guru Tegh Bahadur Ji, the ninth Guru, at Ang 1426–1429 of Sri Guru Granth Sahib, near its close, before Guru Arjan Dev Ji's Mundavani. Guru Gobind Singh Ji added them to the Granth; it is commonly believed that they were composed in Delhi, before Guru Tegh Bahadur Ji's martyrdom.",
           "Each salok is a couplet. They speak of the passing of all worldly things and relations, of the fear and attachment that bind the mind, and of the remembrance of the Name that frees it. They are read at the bhog, the conclusion of a complete reading of Sri Guru Granth Sahib."
+         ],
+         "pa": [
+          "ਸਲੋਕ ਮਹਲਾ ੯ ਨੌਵੇਂ ਗੁਰੂ, ਗੁਰੂ ਤੇਗ਼ ਬਹਾਦਰ ਜੀ ਦੇ 57 ਸਲੋਕ ਹਨ, ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਦੇ ਅੰਗ 1426–1429 ’ਤੇ, ਲਗਭਗ ਅੰਤ ਵਿੱਚ, ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦੀ ਮੁੰਦਾਵਣੀ ਤੋਂ ਪਹਿਲਾਂ। ਇਹ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਨੇ ਗ੍ਰੰਥ ਵਿੱਚ ਜੋੜੇ; ਆਮ ਤੌਰ ’ਤੇ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਇਹ ਗੁਰੂ ਤੇਗ਼ ਬਹਾਦਰ ਜੀ ਨੇ ਆਪਣੀ ਸ਼ਹੀਦੀ ਤੋਂ ਪਹਿਲਾਂ ਦਿੱਲੀ ਵਿੱਚ ਰਚੇ।",
+          "ਹਰ ਸਲੋਕ ਦੋ ਤੁਕਾਂ ਦਾ ਹੈ। ਇਹ ਦੱਸਦੇ ਹਨ ਕਿ ਸੰਸਾਰ ਦੀਆਂ ਸਾਰੀਆਂ ਚੀਜ਼ਾਂ ਅਤੇ ਰਿਸ਼ਤੇ ਨਾਸਵਾਨ ਹਨ, ਡਰ ਅਤੇ ਮੋਹ ਮਨ ਨੂੰ ਬੰਨ੍ਹਦੇ ਹਨ, ਅਤੇ ਨਾਮ ਦਾ ਸਿਮਰਨ ਇਸਨੂੰ ਮੁਕਤ ਕਰਦਾ ਹੈ। ਇਹ ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਦੇ ਸੰਪੂਰਨ ਪਾਠ ਦੇ ਭੋਗ ’ਤੇ ਪੜ੍ਹੇ ਜਾਂਦੇ ਹਨ।"
          ]
         }
        }

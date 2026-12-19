@@ -48,7 +48,8 @@ Nothing is called a title.
 | Script | the letters a verse is shown in |
 | Meaning language | the language a meaning is written in |
 | Default meaning languages | the meaning languages a work shows first, in order (Punjabi then English for Gurbani, Hindi then English for the rest) |
-| Reader's languages | the ordered list of languages a reader knows |
+| Reader's languages | the ordered list of languages a reader chose, the last chosen first |
+| App language | the language of the app's own words on a page: Punjabi, Hindi or English, the first of the reader's languages the page has |
 
 ## Audio
 
