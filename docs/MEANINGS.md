@@ -20,6 +20,7 @@ A thing is said in one of them only: what the meaning says, the footnote does no
 5. **The languages say the same,** each in its own natural way; neither is translated from the other.
 6. **Written by one, checked by another** who did not write it and opens the sources.
 7. No sermon, no praise of the text, no doctrine of another school read into it; every community spoken of with respect.
+- **A reading that no teacher gives is not ours to make.** Where our reading of the grammar goes against every commentary, the line says what they say, and the other is put before the owner: people live by these words, and a new sense is his to take.
 
 ## The meaning
 Why these rules: an exact meaning can still be a poor one. "ਸ਼ੂਮ ਨੇ ਦੌੜ ਦੌੜ ਕੇ ਮਿਹਨਤ ਕੀਤੀ" (Ang 712) is correct word for word, yet the owner, a Punjabi speaker, had to ask what ਸ਼ੂਮ is, and nothing told him that the miser, the woman and the labourer are three pictures of one person, the one in the Rahao line.
