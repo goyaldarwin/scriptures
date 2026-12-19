@@ -7,8 +7,8 @@ Shelf: हिन्दू धर्म › स्तोत्र › आदि �
 - **Meanings:** ours (`meanings/hi/scriptures.json`, `meanings/en/scriptures.json`), line by line, shown first. Copied: the printout's English (`meanings/en/sanskritdocuments.json`).
 - **Word meanings:** written for this library, in `library/glossary/sa.json`.
 - **Recordings:** two, each with its speech-quality copy in scriptures-data.
-  - `chinmaya-mission-boston` (the default): Chinmaya Mission Boston, "Bhaja Govindam full, Verses 1 to 31" (YouTube `xrNOEva86pA`), in `audio/chinmaya-mission-boston/`; the speech-quality copy is in scriptures-data at `hinduism/stotra/shankaracharya/bhaja-govindam/audio/chinmaya-mission-boston/xrNOEva86pA.opus`. Live; hand-checked starts in `repair.md`.
-  - `madhvi-madhukar-jha`: Madhvi Madhukar Jha, "Bhaj Govindam" (YouTube `yAoD5iNDu1A`), in `audio/madhvi-madhukar-jha/`;
+  - `chinmaya-mission-boston`: Chinmaya Mission Boston, "Bhaja Govindam full, Verses 1 to 31" (YouTube `xrNOEva86pA`), in `audio/chinmaya-mission-boston/`; the speech-quality copy is in scriptures-data at `hinduism/stotra/shankaracharya/bhaja-govindam/audio/chinmaya-mission-boston/xrNOEva86pA.opus`. Live; hand-checked starts in `repair.md`.
+  - `madhvi-madhukar-jha` (the default, the owner's choice): Madhvi Madhukar Jha, "Bhaj Govindam" (YouTube `yAoD5iNDu1A`), in `audio/madhvi-madhukar-jha/`;
     the copy is at `hinduism/stotra/shankaracharya/bhaja-govindam/audio/madhvi-madhukar-jha/yAoD5iNDu1A.opus`. Every start
     set from 5-s windows (`repair.md`); the track ends after verse 31, before the two verses the text leaves out.
 
@@ -19,7 +19,7 @@ The folder's format: `tools/works/README.md`.
 ## Structure
 - **Hierarchy:** one part › each śloka its own section › the śloka.
 - **Numbering:** a śloka's `n` is its printed number (॥१॥, ॥१३अ॥), and it is cited by it (Shloka 13अ; search finds it as 13a).
-One part. Items `sh1`–`sh13`, `sh13a`, `sh14`–`sh31` (type `shloka`), each its own section; 13a has no time: the first recording does not sing it, the second sings it before 13. Topics: the refrain (1), the Dvādaśa-mañjarikā (2–13), the Caturdaśa-mañjarikā (14–27), the closing verses (28–31). Item ids are permanent.
+One part. Items `sh1`–`sh13`, `sh13a`, `sh14`–`sh31` (type `shloka`), each its own section; 13a has no time: Chinmaya Mission Boston does not sing it, Madhvi Madhukar Jha sings it before 13. Topics: the refrain (1), the Dvādaśa-mañjarikā (2–13), the Caturdaśa-mañjarikā (14–27), the closing verses (28–31). Item ids are permanent.
 
 ## Introduction
 The readers' introduction (`intro` in `library/index.json`, shown in ⓘ About this work) states only what these support:
