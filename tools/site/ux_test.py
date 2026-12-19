@@ -1623,6 +1623,13 @@ async def main():
                     one: one[0] === z && one[2], oneBack: oneBack[0] === x && oneBack[2], last}; })()""")
         check("Sri Guru Granth Sahib, a writer's reading: ⏭ ⏮ go to the writer's next and previous verse, into another recording and back; after a single verse each plays one verse; at the last verse ⏭ stays",
               not gs.get('none') and all(gs.values()), gs)
+        # the footer keeps one height on a narrow phone (360 px), however long the name of where you are; in a work of one part it has the whole width
+        await pg.set_viewport_size({'width': 360, 'height': 780})
+        fh = await ev("""(async () => { const o = []; for (const [w, id] of [['narayana-suktam', 'shanti.1'], ['narayana-suktam', 'shanti.end'], ['shri-rudram', null], ['katha-upanishad', null], ['manas', 'ayodhya.222.do222'], ['bhagavad-gita', null]]){
+              await openWork(w, true); show('home'); openReader('k', id ? ID[id] : IT.length - 1); await new Promise(r => setTimeout(r, 300)); updateHeader(); const e = $('#rMid .ml > span');
+              o.push([w, e.textContent, Math.round(document.querySelector('#reader .navbar').getBoundingClientRect().height), e.scrollWidth <= e.clientWidth + 1]); } return o; })()""")
+        await pg.set_viewport_size({'width': 390, 'height': 844})
+        check('the reader footer keeps one height at 360 px, its name whole on one line', len({x[2] for x in fh}) == 1 and all(x[3] for x in fh), fh)
         # the footer's list in the Granth: the raag's shabads, plainly; the box finds an Ang and a line in it, a line opening there
         go = await ev("""(async () => { await openWork('guru-granth-sahib', true); show('home'); openReader('k', ID['917.2']); await new Promise(r => setTimeout(r, 500));
             const names = [document.querySelector('#rPrev span').textContent, document.querySelector('#rNext span').textContent];
@@ -1676,6 +1683,13 @@ async def main():
             return {f, p, m, rows, src, sc, still: b.every(x => JSON.stringify(x) === JSON.stringify(a)), a, b}; })()""")
         check("the Narayana Suktam's opening is named Purusha Suktam, never Mantra 17 before Mantra 1; Sources does not name the work; a drawer's header stays as it scrolls",
               nks['f'].startswith('Purusha Suktam') and nks['p'].endswith('Purusha Suktam · Mantra') and '17' not in nks['m'] and nks['rows'][1:3] == ['Purusha Suktam', 'Mantra 1–6'] and not nks['src'] and nks['sc'] > 100 and nks['still'], nks)
+        # no text shows in the hairline between a drawer's handle and its header, on a phone whose pixels are not whole to a point (2.8125, where it showed)
+        c3 = await b.new_context(viewport={'width': 360, 'height': 780}, device_scale_factor=2.8125, is_mobile=True, has_touch=True); p3 = await c3.new_page(); await p3.add_init_script('window.__SALUTE_MS = 0')
+        await p3.goto(url); await p3.wait_for_function("typeof aboutWork === 'function' && LIB.length > 0"); await p3.evaluate("(async () => { closeTour(); aboutWork('guru-granth-sahib'); await new Promise(r => setTimeout(r, 600)); })()")
+        y0 = await p3.evaluate("document.querySelector('#sheet .grab').getBoundingClientRect().bottom"); strip = set()
+        for k in range(45):
+            await p3.evaluate(f"$('#sheet').scrollTop = {k * 4.7}"); strip.add(await p3.screenshot(clip={'x': 16, 'y': y0 - 4, 'width': 200, 'height': 8}))
+        await c3.close(); check("a drawer's text never shows between its handle and its header as it scrolls", len(strip) == 1, len(strip))
         # the progress bar runs over the reading being heard (the owner), however the recording is cut: Salok Mahala 9, a video of
         # its own, once over its 57 saloks (not per salok); the Gita's one video starts again at 0% at each chapter; the Manas's
         # Bal Kand, six videos, once over all six; a day of a parayan (Navah day 7: four kandas; Masa day 1: inside Bal Kand) once
