@@ -1342,6 +1342,14 @@ async def main():
             const r = [b.querySelector('h2 .wlang') && b.querySelector('h2 .wlang').textContent, $$('#sheetBody .kv dt').map(d => d.textContent), !b.querySelector('#gEdit'), !b.querySelector('p.small.muted:not(:has(b))')];
             closeSheet(); return r; })()""")
         check("a word's sheet: (Sanskrit) beside the word; Word parts, Hindi, English, Root, no Grammar; no Edit meaning", ws[0] in ('(Sanskrit)', '(संस्कृत)') and ws[1] in (['Word parts', 'Hindi', 'English', 'Root'], ['शब्द-खण्ड', 'हिंदी', 'English', 'मूल']) and ws[2] and ws[3], ws)
+        # a word of several meanings shows only the one it has there (docs/LIBRARY.md §5 marks); no example line of the Gurbani dictionary
+        mk = await ev("""(async () => { await openWork('hanuman-chalisa'); const i = ID['chalisa.cau38']; openReader('k', i); await new Promise(r => setTimeout(r, 900));
+            const tap = async (j, w, n) => { const a = [...document.querySelectorAll('#v' + j + ' .vtext .w')].filter(x => cleanWord(x.textContent) === w)[n || 0]; if (!a) return null; a.click(); await new Promise(r => setTimeout(r, 300)); const t = [...document.querySelectorAll('#sheetBody dl.kv dd')].map(d => d.textContent); closeSheet(); await new Promise(r => setTimeout(r, 200)); return t; };
+            const D = GL.awa['सत'].senses, one = await tap(i, 'सत'), list = wbHTML(['सत'], 'awa', i), un = lookup('सत', 'awa').hi;
+            MARKS['chalisa.cau9'] = {'धरि': 1, 'धरि@2': 2}; const k = ID['chalisa.cau9'], DH = GL.awa['धरि'].senses; openReader('k', k); await new Promise(r => setTimeout(r, 900));
+            const two = [await tap(k, 'धरि', 0), await tap(k, 'धरि', 1)], both = lookup('धरि', 'awa', k).hi;
+            return [one[0] === D[1].hi && one[1] === D[1].en, list.includes(D[1].hi) && !list.includes(D[2].hi), un === D.map(s => s.hi).join(' / '), two[0][0] === DH[0].hi && two[1][0] === DH[1].hi, both === DH[0].hi + ' / ' + DH[1].hi, one, two]; })()""")
+        check("a word shows only the meaning it has in its verse: सत 'hundred' in the Chālīsā, in its sheet and the word list; a word said twice, each its own; one not marked, all", all(mk[:5]), mk)
         # line by line: a source with a piece per verse line shows each piece under its line; a source
         # without pieces, and a verse with no pieces at all, show the meaning whole after the verse
         lbl = await ev("""(async () => { await openWork('narayana-upanishad', true); S.settings.fn = false; S.settings.layers = {h: true, e: true, w: false}; S.settings.recite = false; S.settings.lines = true; await loadSources();

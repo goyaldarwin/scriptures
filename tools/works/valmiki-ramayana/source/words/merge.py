@@ -13,7 +13,7 @@ ROOT = os.path.abspath(os.path.join(HERE, '..', '..', '..', '..', '..'))
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 import jsonio
 G = os.path.join(HERE, '..', '..', 'glossary', 'sa.json')
-gl = json.load(open(G)) if os.path.exists(G) else {}
+gl = jsonio.read_glossary(G) if os.path.exists(G) else {}
 bad, added = [], 0
 SRC = os.path.join(HERE, 'src.json')
 src = json.load(open(SRC)) if os.path.exists(SRC) else {}

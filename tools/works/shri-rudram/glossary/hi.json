@@ -96,9 +96,19 @@
   "g": "संज्ञा"
  },
  "गणपति": {
+  "senses": [
+   {
+    "id": 1,
+    "hi": "यहाँ, आरम्भमें गणोंके स्वामी ब्रह्मणस्पति (बृहस्पति)",
+    "en": "here, at the opening, the lord of the hosts, Brahmaṇaspati (Bṛhaspati)"
+   },
+   {
+    "id": 2,
+    "hi": "गणों (दलों)के नायक",
+    "en": "leaders of hosts (troops)"
+   }
+  ],
   "hard": true,
-  "hi": "यहाँ, आरम्भमें गणोंके स्वामी ब्रह्मणस्पति (बृहस्पति) / गणों (दलों)के नायक",
-  "en": "here, at the opening, the lord of the hosts, Brahmaṇaspati (Bṛhaspati) / leaders of hosts (troops)",
   "g": "संज्ञा"
  }
 }

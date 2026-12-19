@@ -1,7 +1,17 @@
 {
  "त्वष्टा": {
-  "hi": "त्वष्टा, बारह आदित्योंमें एक, यहाँ सूर्यदेवका एक नाम / देवताओंके शिल्पी",
-  "en": "Tvaṣṭā, one of the twelve Ādityas, here a name of the Sun / the craftsman of the gods",
+  "senses": [
+   {
+    "id": 1,
+    "hi": "त्वष्टा, बारह आदित्योंमें एक, यहाँ सूर्यदेवका एक नाम",
+    "en": "Tvaṣṭā, one of the twelve Ādityas, here a name of the Sun"
+   },
+   {
+    "id": 2,
+    "hi": "देवताओंके शिल्पी",
+    "en": "the craftsman of the gods"
+   }
+  ],
   "g": "संज्ञा (व्यक्तिवाचक)",
   "hard": true
  },

@@ -1,7 +1,17 @@
 {
  "भुवन": {
-  "hi": "लोक, संसार / भुवन, विश्वकर्माके पिता (भुवन पुत्र: भौवन विश्वकर्मा)",
-  "en": "world, realm (of the fourteen worlds) / Bhuvana, Viśvakarmā's father (bhuvana putra: Viśvakarmā Bhauvana)",
+  "senses": [
+   {
+    "id": 1,
+    "hi": "लोक, संसार",
+    "en": "world, realm (of the fourteen worlds)"
+   },
+   {
+    "id": 2,
+    "hi": "भुवन, विश्वकर्माके पिता (भुवन पुत्र: भौवन विश्वकर्मा)",
+    "en": "Bhuvana, Viśvakarmā's father (bhuvana putra: Viśvakarmā Bhauvana)"
+   }
+  ],
   "g": "संज्ञा",
   "hard": true
  },

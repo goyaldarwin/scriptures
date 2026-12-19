@@ -6,8 +6,18 @@
   "hard": true
  },
  "कपि": {
-  "hi": "सूर्य (किरणोंसे जल पीनेवाले) / बन्दर",
-  "en": "the sun (who drinks up the waters with his rays) / a monkey",
+  "senses": [
+   {
+    "id": 1,
+    "hi": "सूर्य (किरणोंसे जल पीनेवाले)",
+    "en": "the sun (who drinks up the waters with his rays)"
+   },
+   {
+    "id": 2,
+    "hi": "बन्दर",
+    "en": "a monkey"
+   }
+  ],
   "g": "संज्ञा",
   "hard": true
  },
@@ -18,14 +28,34 @@
   "hard": true
  },
  "कुमुद": {
-  "hi": "पृथ्वीको आनन्दित करनेवाले (कु: पृथ्वी) — विष्णुका नाम / कुमुदिनी",
-  "en": "Kumuda, who gladdens the earth (ku: the earth): a name of Viṣṇu / the white water-lily",
+  "senses": [
+   {
+    "id": 1,
+    "hi": "पृथ्वीको आनन्दित करनेवाले (कु: पृथ्वी) — विष्णुका नाम",
+    "en": "Kumuda, who gladdens the earth (ku: the earth): a name of Viṣṇu"
+   },
+   {
+    "id": 2,
+    "hi": "कुमुदिनी",
+    "en": "the white water-lily"
+   }
+  ],
   "g": "संज्ञा",
   "hard": true
  },
  "कोश": {
-  "hi": "आवरण, म्यान (अन्नमय आदि पाँच कोश) / भण्डार, खज़ाना",
-  "en": "a sheath, covering (the five sheaths of the self) / a store, treasury",
+  "senses": [
+   {
+    "id": 1,
+    "hi": "आवरण, म्यान (अन्नमय आदि पाँच कोश)",
+    "en": "a sheath, covering (the five sheaths of the self)"
+   },
+   {
+    "id": 2,
+    "hi": "भण्डार, खज़ाना",
+    "en": "a store, treasury"
+   }
+  ],
   "g": "संज्ञा",
   "hard": true
  },
@@ -36,8 +66,18 @@
   "hard": true
  },
  "गोपति": {
-  "hi": "गौओंके स्वामी / पृथ्वीके स्वामी (गो: पृथ्वी)",
-  "en": "lord of the cows / lord of the earth (go: the earth)",
+  "senses": [
+   {
+    "id": 1,
+    "hi": "गौओंके स्वामी",
+    "en": "lord of the cows"
+   },
+   {
+    "id": 2,
+    "hi": "पृथ्वीके स्वामी (गो: पृथ्वी)",
+    "en": "lord of the earth (go: the earth)"
+   }
+  ],
   "g": "संज्ञा (व्यक्तिवाचक)",
   "hard": true
  },
@@ -66,8 +106,18 @@
   "hard": true
  },
  "निमिष": {
-  "hi": "योगनिद्रामें आँखें मूँदे हुए — विष्णुका नाम / पलक झपकनेभरका समय",
-  "en": "Nimiṣa, whose eyes are closed in yogic sleep: a name of Viṣṇu / the blink of an eye",
+  "senses": [
+   {
+    "id": 1,
+    "hi": "योगनिद्रामें आँखें मूँदे हुए — विष्णुका नाम",
+    "en": "Nimiṣa, whose eyes are closed in yogic sleep: a name of Viṣṇu"
+   },
+   {
+    "id": 2,
+    "hi": "पलक झपकनेभरका समय",
+    "en": "the blink of an eye"
+   }
+  ],
   "g": "संज्ञा",
   "hard": true
  },
@@ -126,8 +176,18 @@
   "hard": true
  },
  "विश्वकर्मा": {
-  "hi": "विश्वके रचयिता — विष्णुका नाम / देवताओंके शिल्पी",
-  "en": "Viśvakarmā, the maker of the universe: a name of Viṣṇu / the craftsman of the gods",
+  "senses": [
+   {
+    "id": 1,
+    "hi": "विश्वके रचयिता — विष्णुका नाम",
+    "en": "Viśvakarmā, the maker of the universe: a name of Viṣṇu"
+   },
+   {
+    "id": 2,
+    "hi": "देवताओंके शिल्पी",
+    "en": "the craftsman of the gods"
+   }
+  ],
   "g": "संज्ञा (व्यक्तिवाचक)",
   "hard": true
  },
@@ -162,14 +222,34 @@
   "hard": true
  },
  "सोम": {
-  "hi": "चन्द्रमा / सोमलता और उसका रस, जो यज्ञमें चढ़ाया जाता है",
-  "en": "the moon / soma, the sacred plant and its juice offered in sacrifice",
+  "senses": [
+   {
+    "id": 1,
+    "hi": "चन्द्रमा",
+    "en": "the moon"
+   },
+   {
+    "id": 2,
+    "hi": "सोमलता और उसका रस, जो यज्ञमें चढ़ाया जाता है",
+    "en": "soma, the sacred plant and its juice offered in sacrifice"
+   }
+  ],
   "g": "संज्ञा",
   "hard": true
  },
  "स्कन्द": {
-  "hi": "अमृतरूपसे बहनेवाले — विष्णुका नाम / कार्तिकेय",
-  "en": "Skanda, he who flows forth as nectar: a name of Viṣṇu / Kārttikeya",
+  "senses": [
+   {
+    "id": 1,
+    "hi": "अमृतरूपसे बहनेवाले — विष्णुका नाम",
+    "en": "Skanda, he who flows forth as nectar: a name of Viṣṇu"
+   },
+   {
+    "id": 2,
+    "hi": "कार्तिकेय",
+    "en": "Kārttikeya"
+   }
+  ],
   "g": "संज्ञा (व्यक्तिवाचक)",
   "hard": true
  },

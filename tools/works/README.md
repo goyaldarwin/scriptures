@@ -22,6 +22,7 @@ python3 tools/site/build.py
 | `meanings/<lang>/<source>.json` | one meaning source in one language (below) | |
 | `commentary/<lang>/<source>.json` | one commentary, in the meaning format (below) | |
 | `glossary/<lang>.json` | the work's own sense of a word whose shared entry (`library/glossary/<lang>.json`) carries another text's sense; for a big work loaded by part, also every word the shared dictionary lacks (loaded by part) | |
+| `senses.json` | the marks: which of a word's several meanings it has in each verse the work writes, one verse per line (`docs/LIBRARY.md` §5; `tools/meanings/word_marks.py`) | |
 | `audio/<source>/` | one recording source (`tools/audio/README.md`) | |
 | `topics.json` | our own topic titles `{first verse id: {hi, en}}`, for works that take this work's verses and show ours (`"topics": "ours"`) | |
 | `source/` | the scripts and data that make `text.txt` (or a copied meaning) from the owner's sources, and their checks | |

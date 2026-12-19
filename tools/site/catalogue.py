@@ -125,7 +125,7 @@ def pending():
         g = os.path.join(LIB, leaf['path'], 'glossary.json')
         if os.path.exists(g):
             G = j(g); ents = [e for lg in G.values() if isinstance(lg, dict) for e in lg.values() if isinstance(e, dict)]
-            if len(ents) >= 100 and sum(1 for e in ents if not e.get("g")) > len(ents) / 2: todo.append('word meanings: root and grammar to write'); note('root and grammar to write')
+            if len(ents) >= 100 and sum(1 for e in ents if not e.get("g") and not any("g" in s for s in e.get("senses", []))) > len(ents) / 2: todo.append('word meanings: root and grammar to write'); note('root and grammar to write')
         au = audio(wid, leaf['path'])
         if not au: todo.append('no recording'); note('no recording')
         else:

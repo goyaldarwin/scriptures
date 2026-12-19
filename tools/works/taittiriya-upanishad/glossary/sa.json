@@ -36,8 +36,18 @@
   ]
  },
  "साम": {
-  "hi": "साम (गान) / सम उच्चारण (न बहुत शीघ्र, न बहुत धीमा; शिक्षाका एक अंग)",
-  "en": "the Sāman chant / even utterance (neither too fast nor too slow; a part of śīkṣā)",
+  "senses": [
+   {
+    "id": 1,
+    "hi": "साम (गान)",
+    "en": "the Sāman chant"
+   },
+   {
+    "id": 2,
+    "hi": "सम उच्चारण (न बहुत शीघ्र, न बहुत धीमा; शिक्षाका एक अंग)",
+    "en": "even utterance (neither too fast nor too slow; a part of śīkṣā)"
+   }
+  ],
   "r": "सामन्",
   "g": "प्रथमा/द्वितीया एकवचन"
  }

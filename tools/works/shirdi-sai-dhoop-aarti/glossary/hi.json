@@ -1,7 +1,17 @@
 {
  "माधव": {
-  "hi": "श्रीकृष्ण (भगवान् विष्णु)का एक नाम / यहाँ आरतीके कवि माधव अडकर भी, जो अपनेको चातक कहते हैं",
-  "en": "Mādhava, a name of Kṛṣṇa (Viṣṇu) / here also the poet of the āratī, Mādhava Aḍakara, who calls himself the cātaka",
+  "senses": [
+   {
+    "id": 1,
+    "hi": "श्रीकृष्ण (भगवान् विष्णु)का एक नाम",
+    "en": "Mādhava, a name of Kṛṣṇa (Viṣṇu)"
+   },
+   {
+    "id": 2,
+    "hi": "यहाँ आरतीके कवि माधव अडकर भी, जो अपनेको चातक कहते हैं",
+    "en": "here also the poet of the āratī, Mādhava Aḍakara, who calls himself the cātaka"
+   }
+  ],
   "g": "संज्ञा (व्यक्तिवाचक)",
   "hard": true
  },

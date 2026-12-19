@@ -372,7 +372,9 @@ document.addEventListener('visibilitychange', () => { if (document.visibilitySta
 
 /* ---------------- word meanings: one dictionary per language (library/glossary/<lang>.json) ----------------
    A word is looked up in the language of the verse it is in, then in that language's fallbacks
-   (languages.json). A work may refine a sense in <work>/glossary.json; a reader's own meaning wins. */
+   (languages.json). A work may refine a sense in <work>/glossary.json; a reader's own meaning wins.
+   A word with several meanings has them numbered ("senses"); the work's marks (<work>/senses.json: verse → word → number) say
+   which the word has in that verse, and only that one is shown (the owner). A word not marked yet shows them all. */
 const PUNCT = /[\s।॥|,.;:!?\-—‘’“”'"()\[\]०-९੦-੯0-9]/g;   // Devanagari and Gurmukhi digits are verse numbers, not words
 const SVARA = /[\u0951-\u0954\u1CD0-\u1CFF\uA8E0-\uA8F1]/g;   // Vedic accent marks: shown in the text, ignored when looking a word up
 function cleanWord(w){ return w.replace(PUNCT, '').replace(SVARA, '').normalize('NFC'); }   // PUNCT takes spaces too: ॥ is kept with its word by a no-break space
@@ -382,7 +384,8 @@ async function loadGlossaries(){
   if (!Object.keys(LANGS).length) LANGS = await getJSON('glossary/languages');
   const need = new Set(['hi', 'en']); [W.lang].concat(IT.map(x => x.l).filter(Boolean)).forEach(l => langChain(l).forEach(c => need.add(c)));   // hi, en: the hard words of the meanings
   await Promise.all([...need].filter(c => !GL[c]).map(async c => { try { GL[c] = await getJSON('glossary/' + c); } catch (e) { GL[c] = {}; } }));
-  WG = {}; if (W.glossary && !BYPART()){ try { WG = await getJSON(W.path + '/glossary'); } catch (e) {} }   // a work loaded by part: glossary/<part> (loadPart)
+  WG = {}; if (W.glossary && !BYPART()){ try { WG = await getJSON(W.path + '/glossary'); } catch (e) {} }
+  MARKS = {}; if (W.senses && !BYPART()){ try { MARKS = await getJSON(W.path + '/senses'); } catch (e) {} }   // a work loaded by part: glossary/<part> (loadPart)
 }
 // a word's lookup form (fold() in tools/text/standard.py): a class nasal before its stop, ꣳ (also as typed, ग्ं) and a
 // word-final म् are ं, so गङ्गा finds गंगा and इदम् finds इदं
@@ -392,15 +395,28 @@ function dictEntry(lang, w){
   const e = (WG[lang] && WG[lang][w]) || (GL[lang] && GL[lang][w]); if (e) return e;
   const f = fold(w); return (foldIndex(WG[lang]) || {})[f] || (foldIndex(GL[lang]) || {})[f] || null;
 }
-function lookup(w, lang){
-  w = cleanWord(w); if (!w) return null; lang = lang || W.lang;
+// the numbers marked for word w of verse i: its n-th time there (a word said twice may mean two things), or every time (n not given)
+let MARKS = {};
+function marked(i, w, n){
+  const m = i != null && IT[i] && MARKS[IT[i].id]; if (!m) return null; const a = k => [].concat(m[k] || []);
+  if (n) return a(w + '@' + n).concat(m[w + '@' + n] ? [] : a(w));
+  return m[w] ? Object.keys(m).filter(k => k === w || k.startsWith(w + '@')).flatMap(a) : null;   // a word whose first time is not marked shows them all
+}
+function inVerse(e, ids){
+  if (!e || !e.senses) return e; const S = ids && ids.length ? e.senses.filter(s => ids.includes(s.id)) : e.senses, o = Object.assign({}, e); delete o.senses;
+  for (const k of ['hi', 'en', 'pa', 'g', 'r']) if (S.length && S.every(s => s[k])) o[k] = S.map(s => s[k]).join(' / ');
+  if (S.length < e.senses.length && (e.r || '').includes(' / ')) delete o.r;   // roots of several meanings, not told apart: none is said of one
+  return o;
+}
+function lookup(w, lang, i, n){
+  w = cleanWord(w); if (!w) return null; lang = lang || W.lang; const ids = marked(i, w, n);
   const chain = langChain(lang);
   for (const c of chain){
-    for (const p of SHOWN()) if (p.gloss[c + ':' + w]) return Object.assign({w, lang: c, mine: p.name}, dictEntry(c, w) || {}, p.gloss[c + ':' + w]);
-    const e = dictEntry(c, w); if (e) return Object.assign({w, lang: c}, e);
+    for (const p of SHOWN()) if (p.gloss[c + ':' + w]) return Object.assign({w, lang: c, mine: p.name}, inVerse(dictEntry(c, w), ids) || {}, p.gloss[c + ':' + w]);
+    const e = inVerse(dictEntry(c, w), ids); if (e) return Object.assign({w, lang: c}, e);
   }
   for (const c of chain){ const L = LANGS[c] || {};
-    for (const sfx of L.suffixes || []){ if (w.length > sfx.length + 1 && w.endsWith(sfx)){ const b = w.slice(0, -sfx.length); for (const st of L.stems || ['']){ const e = dictEntry(c, b + st); if (e) return Object.assign({w, lang: c, possible: b + st}, e); } } } }
+    for (const sfx of L.suffixes || []){ if (w.length > sfx.length + 1 && w.endsWith(sfx)){ const b = w.slice(0, -sfx.length); for (const st of L.stems || ['']){ const e = inVerse(dictEntry(c, b + st)); if (e) return Object.assign({w, lang: c, possible: b + st}, e); } } } }
   return {w, lang, none: true};
 }
 function wordsHTML(line){
@@ -440,8 +456,8 @@ function hardWords(html, lang){   // html is already escaped; only whole words o
   return html.split(/(<[^>]*>|&[a-z#0-9]+;)/).map((s, k) => k % 2 ? s : s.replace(re, w => { const key = hardKey(w, lang); return key ? '<span class="mw" data-mw="' + esc(key) + '" data-ml="' + lang + '">' + w + '</span>' : w; })).join('');
 }
 function wordList(lines){ const seen = new Set(), out = []; lines.forEach(l => l.split(/\s+/).forEach(t => { const w = cleanWord(t); if (w && !seen.has(w)){ seen.add(w); out.push(w); } })); return out; }
-function wbHTML(lines, lang){
-  return '<div class="wb">' + wordList(lines).map(w => { const g = lookup(w, lang); if (!g || g.none) return ''; const m = (g.pa && layerOn('pa') ? '<span class="gur">' + esc(g.pa) + '</span> · ' : '') + esc(g.hi || '') + (g.en ? ' <span class="en">' + (g.hi ? '· ' : '') + esc(g.en) + '</span>' : '') + (g.possible ? ' <span class="q">(' + esc(g.possible) + ')</span>' : ''); return '<span class="ww w" data-w="' + esc(w) + '">' + esc(w) + '</span><span class="wm">' + m + '</span>'; }).join('') + '</div>';
+function wbHTML(lines, lang, i){
+  return '<div class="wb">' + wordList(lines).map(w => { const g = lookup(w, lang, i); if (!g || g.none) return ''; const m = (g.pa && layerOn('pa') ? '<span class="gur">' + esc(g.pa) + '</span> · ' : '') + esc(g.hi || '') + (g.en ? ' <span class="en">' + (g.hi ? '· ' : '') + esc(g.en) + '</span>' : '') + (g.possible ? ' <span class="q">(' + esc(g.possible) + ')</span>' : ''); return '<span class="ww w" data-w="' + esc(w) + '">' + esc(w) + '</span><span class="wm">' + m + '</span>'; }).join('') + '</div>';
 }
 // Editing a meaning (glossEdit, editSheet) stays in the code, but no button offers it (the owner: no one edits, and taking
 // readers' edits into the library is cumbersome); a reader's earlier edits still show and can still be removed
@@ -450,8 +466,8 @@ const EDITS = false;
 // Punjabi, Hindi, English), and last, for the advanced reader, its root. The grammar (g) stays in the data and the checks,
 // but the sheet does not show it (the owner)
 const GRAMMAR = false;
-function wordSheet(raw, alt, lang){
-  const w = cleanWord(raw); if (!w) return; const g = (alt && alt[w]) || lookup(raw, lang);
+function wordSheet(raw, alt, lang, i, n){
+  const w = cleanWord(raw); if (!w) return; const g = (alt && alt[w]) || lookup(raw, lang, i, n);
   const ln = g && !g.none && g.lang && LANGS[g.lang] ? ' <span class="wlang">(' + esc(TT(LANGS[g.lang].name).replace(/ \(.*\)$/, '')) + ')</span>' : '';
   let h = '<div class="shead"><h2>' + esc(w) + ln + '</h2></div>';   // the word and its language stay on top, the details scroll (the owner)
   if (g && !g.none){
@@ -469,7 +485,7 @@ function wordSheet(raw, alt, lang){
   openSheet(h, true); if ($('#gEdit')) $('#gEdit').onclick = () => glossEdit(w, lang || W.lang);
 }
 function glossEdit(w, lang){
-  const me = ME(), key = lang + ':' + w, cur = me.gloss[key] || {}, base = dictEntry(lang, w) || {};
+  const me = ME(), key = lang + ':' + w, cur = me.gloss[key] || {}, base = inVerse(dictEntry(lang, w)) || {};
   openSheet('<h2>' + ST('word_edit_title') + esc(w) + '</h2><div class="field"><label>' + ST('common_hindi_meaning') + '</label><input id="gh" value="' + esc(cur.hi || base.hi || '') + '"></div><div class="field"><label>' + ST('common_english_meaning') + '</label><input id="ge" class="lat" value="' + esc(cur.en || base.en || '') + '"></div><p class="small muted">' + ST('word_saved_as', {name: esc(me.name)}) + '</p><div class="acts"><button class="btn" id="gSave">' + ST('common_save') + '</button>' + (me.gloss[key] ? '<button class="btn ghost" id="gDel">' + ST('word_remove_my_meaning') + '</button>' : '') + '</div>');
   $('#gSave').onclick = () => { me.gloss[key] = {hi: $('#gh').value.trim(), en: $('#ge').value.trim()}; save(); closeSheet(); toast(ST('word_meaning_saved')); refreshReader(); };
   if ($('#gDel')) $('#gDel').onclick = () => { delete me.gloss[key]; save(); closeSheet(); refreshReader(); };
@@ -670,23 +686,24 @@ async function loadSources(only){
   syncLayers();
 }
 /* A big work is loaded by part (work.json "load": "parts"): each meaning source is meanings/<source>/<part>.json and its own
-   word senses glossary/<part>.json. A part is fetched when a verse of it is shown (pageHTML) or touched (a word, ⋮, copy,
+   word senses glossary/<part>.json, its marks senses/<part>.json. A part is fetched when a verse of it is shown (pageHTML) or touched (a word, ⋮, copy,
    a correction), and kept in memory; search fetches every part, one at a time. The service worker keeps each part fetched,
    so a part opened once is readable offline. Other works load whole, as before. */
 const BYPART = () => !!W && W.load === 'parts';
-let PWANT = new Set(), PLOAD = {}, WGOT = new Set(), SLOADING = false, SFAIL = 0;   // the parts opened in this work; the loads under way; the parts of WG in
-function partReset(){ PWANT = new Set(); PLOAD = {}; WGOT = new Set(); }
+let PWANT = new Set(), PLOAD = {}, WGOT = new Set(), MGOT = new Set(), SLOADING = false, SFAIL = 0;   // the parts opened in this work; the loads under way; the parts of WG and MARKS in
+function partReset(){ PWANT = new Set(); PLOAD = {}; WGOT = new Set(); MGOT = new Set(); }
 function partObjs(){ return MK().flatMap(k => [SRC[k]].concat(ALT[k] || [])).concat(SRC.cm || []).filter(Boolean); }
-function partReady(k){ return !BYPART() || k == null || (partObjs().every(o => !o.got || o.got.has(k)) && (!W.glossary || WGOT.has(k))); }
+function partReady(k){ return !BYPART() || k == null || (partObjs().every(o => !o.got || o.got.has(k)) && (!W.glossary || WGOT.has(k)) && (!W.senses || MGOT.has(k))); }
 // resolves true when something new came in (then the page is drawn again); false when nothing was needed or nothing could be fetched
 function loadPart(k){
   if (partReady(k)) return Promise.resolve(false);
   if (PLOAD[k]) return PLOAD[k];
-  const w = W, objs = partObjs().filter(o => o.got && !o.got.has(k)), gl = W.glossary && !WGOT.has(k), get = f => getJSON(W.path + '/' + f).catch(() => null);
-  return PLOAD[k] = Promise.all([Promise.all(objs.map(o => get(o.meta.file + '/' + k))), gl ? get('glossary/' + k) : null]).then(([ms, g]) => {
+  const w = W, objs = partObjs().filter(o => o.got && !o.got.has(k)), gl = W.glossary && !WGOT.has(k), mk = W.senses && !MGOT.has(k), get = f => getJSON(W.path + '/' + f).catch(() => null);
+  return PLOAD[k] = Promise.all([Promise.all(objs.map(o => get(o.meta.file + '/' + k))), gl ? get('glossary/' + k) : null, mk ? get('senses/' + k) : null]).then(([ms, g, sm]) => {
     if (W !== w) return false; delete PLOAD[k]; let got = false;
     objs.forEach((o, n) => { const x = ms[n]; if (!x) return; Object.assign(o.m, x.m || {}); if (x.p) Object.assign(o.p, x.p); o.got.add(k); got = true; });
-    if (g){ for (const lg in g) WG[lg] = Object.assign({}, WG[lg] || {}, g[lg]); WGOT.add(k); got = true; }   // a new object: its fold index is made again
+    if (g){ for (const lg in g) WG[lg] = Object.assign({}, WG[lg] || {}, g[lg]); WGOT.add(k); got = true; }
+    if (sm){ Object.assign(MARKS, sm); MGOT.add(k); got = true; }   // a new object: its fold index is made again
     if (got){ PWANT.add(k); if (!IDX || IDX.w !== idxKey()) IDX = null; else IT.forEach((it, i) => { if (it.p === k) idxMean(IDX[i], it); }); }   // the search list: this part's meanings join it, the verses stay as they are
     return got;
   });
@@ -835,7 +852,7 @@ function verseHTML(i){
     if (S.settings.tr && it.t && it.t.length) h += '<div class="tr">' + it.t.map(trl).join('') + '</div>';
   }
   h += whole(false);
-  if (layerOn('w')) h += '<div class="layer wl">' + wbHTML(vv.v, langOf(i)) + '</div>';
+  if (layerOn('w')) h += '<div class="layer wl">' + wbHTML(vv.v, langOf(i), i) + '</div>';
   h += whole(true);
   // the footnotes: after every meaning, under their name once, each a paragraph, in the order of the meanings (the owner: they never stand between
   // two meanings, and read as a commentary does)
@@ -1211,7 +1228,7 @@ function readerTap(ev){
   const nx = ev.target.closest('[data-next]'); if (nx){ openReader(R.org, +nx.dataset.next); return; }
   const af = ev.target.closest('[data-after]'); if (af){ openPage(af.dataset.after); return; }
   const mw = ev.target.closest('.mw'); if (mw){ mw.classList.add('sel'); wordSheet(mw.dataset.mw, null, mw.dataset.ml); return; }   // a hard word of a meaning
-  const qw = ev.target.closest('.qw'); if (qw){ const it = IT[+qw.closest('.verse').dataset.i]; wordSheet(qw.dataset.w, null, it.l || W.lang); return; }
+  const qw = ev.target.closest('.qw'); if (qw){ const it = IT[+qw.closest('.verse').dataset.i]; wordSheet(qw.dataset.w, null, it.l || W.lang, +qw.closest('.verse').dataset.i); return; }
   const bk = ev.target.closest('.bk'); if (bk){ bookSheet(bk.dataset.bk, bk.dataset.ml); return; }
   const v = ev.target.closest('.verse'), i = v ? +v.dataset.i : null;
   const a = ev.target.closest('[data-a]');
@@ -1242,7 +1259,9 @@ function readerTap(ev){
     else if (act === 'done'){ const o = a.dataset.o, n = +a.dataset.n, d = DONE(ME(), o); if (d[n]) delete d[n]; else d[n] = Date.now(); save(); const box = a.closest('.pause'); const tmp = document.createElement('div'); tmp.innerHTML = pauseHTML(+a.dataset.i); const nb = Array.from(tmp.children).find(x => x.dataset.pause === o + n); if (box && nb) box.replaceWith(nb); if (d[n]) toast(VN(n, o) + ST('common_complete_suffix')); }
     return;
   }
-  const w = ev.target.closest('.w'); if (w){ w.classList.add('sel'); const vb = w.closest('.verse'); wordSheet(w.dataset.w || w.textContent, null, vb ? langOf(+vb.dataset.i) : W.lang); }
+  const w = ev.target.closest('.w'); if (w){ w.classList.add('sel');
+    const n = v && !w.dataset.w ? [...v.querySelectorAll('.vtext .w')].filter(x => cleanWord(x.textContent) === cleanWord(w.textContent)).indexOf(w) + 1 : 0;   // which time in the verse (a word of the word list: every time)
+    wordSheet(w.dataset.w || w.textContent, null, v ? langOf(i) : W.lang, i, n || null); }
 }
 function noteSheet(i, k){
   const me = ME(), key = KEY(IT[i].id), arr = me.notes[key] || [], cur = k != null ? arr[k] : null;

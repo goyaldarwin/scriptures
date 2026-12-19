@@ -347,9 +347,19 @@
   ]
  },
  "द": {
-  "en": "the syllable ‘da’ — be self-controlled, give, be compassionate (Prajāpati's teaching to the gods, men and asuras) / the ‘da’ of the word hṛdaya (dā, to give)",
+  "senses": [
+   {
+    "id": 1,
+    "hi": "‘द’ अक्षर — दमन करो, दो, दया करो (देवों, मनुष्यों और असुरोंको प्रजापतिका उपदेश)",
+    "en": "the syllable ‘da’ — be self-controlled, give, be compassionate (Prajāpati's teaching to the gods, men and asuras)"
+   },
+   {
+    "id": 2,
+    "hi": "हृदय शब्दका ‘द’ (दा, देना)",
+    "en": "the ‘da’ of the word hṛdaya (dā, to give)"
+   }
+  ],
   "g": "अक्षर",
-  "hi": "‘द’ अक्षर — दमन करो, दो, दया करो (देवों, मनुष्यों और असुरोंको प्रजापतिका उपदेश) / हृदय शब्दका ‘द’ (दा, देना)",
   "r": "दम् / दा / दय्"
  },
  "नाम्नातिग्राहेण": {
@@ -368,15 +378,35 @@
   ]
  },
  "बाल्यं": {
-  "en": "the state of a child / the strength of knowledge (in Śaṅkara: bālya = strength)",
+  "senses": [
+   {
+    "id": 1,
+    "hi": "बालकका भाव",
+    "en": "the state of a child"
+   },
+   {
+    "id": 2,
+    "hi": "ज्ञानका बल (शांकरभाष्यमें बाल्य = बल)",
+    "en": "the strength of knowledge (in Śaṅkara: bālya = strength)"
+   }
+  ],
   "g": "द्वितीया एकवचन",
-  "hi": "बालकका भाव / ज्ञानका बल (शांकरभाष्यमें बाल्य = बल)",
   "r": "बाल्य"
  },
  "बाल्येन": {
-  "en": "in the state of a child / by the strength of knowledge (in Śaṅkara: bālya = strength)",
+  "senses": [
+   {
+    "id": 1,
+    "hi": "बालकके भावसे",
+    "en": "in the state of a child"
+   },
+   {
+    "id": 2,
+    "hi": "ज्ञानके बलसे (शांकरभाष्यमें बाल्य = बल)",
+    "en": "by the strength of knowledge (in Śaṅkara: bālya = strength)"
+   }
+  ],
   "g": "तृतीया एकवचन",
-  "hi": "बालकके भावसे / ज्ञानके बलसे (शांकरभाष्यमें बाल्य = बल)",
   "r": "बाल्य"
  },
  "यमित्येकमक्षरमेति": {

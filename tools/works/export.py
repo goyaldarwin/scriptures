@@ -8,14 +8,15 @@ Writes   library/<path>/work.json                 the manifest's fields, the ver
          library/<path>/meanings/<lang>-<src>.json one per meaning source (meanings/<lang>/<src>.json)
          library/<path>/commentary/<lang>-<src>.json one per commentary (commentary/<lang>/<src>.json), in the same format
          library/<path>/glossary.json             the work's own senses of words (glossary/<lang>.json), if any
+         library/<path>/senses.json               which of a word's meanings each verse has (senses.json), if marked
 A work with "load": "parts" (a big work, read one part at a time) has each meaning source as a header
-meanings/<lang>-<src>.json plus meanings/<lang>-<src>/<part index>.json (a commentary the same, under commentary/), and its own senses as glossary/<part index>.json
+meanings/<lang>-<src>.json plus meanings/<lang>-<src>/<part index>.json (a commentary the same, under commentary/), and its own senses as glossary/<part index>.json (its marks as senses/<part index>.json)
 (docs/LIBRARY.md §3, §5), so a phone fetches only the parts it opens.
 The recordings' timings (library/<path>/audio/<src>.json) are made by tools/audio/make_timings.py.
 Every file goes through the writing standard (tools/jsonio.py → tools/text/standard.py). It stops on anything wrong:
 an unknown verse, type, part or work; a verse without lines; a meaning for a verse the work does not have; our own
 meanings missing a verse (unless the source is `partial`) or sharing a run of 10+ words with a copied source.
-`sources` (and `glossary` in work.json) are added by tools/site/build.py.
+`sources` (and `glossary` and `senses` in work.json) are added by tools/site/build.py.
 """
 import glob, json, os, re, shutil, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); REPO = os.path.dirname(os.path.dirname(HERE))
@@ -289,11 +290,12 @@ def export(wid, lib):
             for k in range(NP): psaid[k][lg] = heard(json.dumps([{i: v for i, v in m_.items() if i in BYID and BYID[i]['p'] == k} for m_ in ms], ensure_ascii=False))
     for lg, D in senses.items():   # a word as the app looks it up (standard.fold: गङ्गा and गंगा are one word)
         # a work published before its word meanings are complete ("words": "partial") may give a sense in English only
-        has = (lambda v: v.get('hi') or v.get('en')) if M.get('words') == 'partial' else (lambda v: v.get('hi') and v.get('en'))
+        says = (lambda v: v.get('hi') or v.get('en')) if M.get('words') == 'partial' else (lambda v: v.get('hi') and v.get('en')); has = lambda v: all(says(s) for s in jsonio.senses(v))
         bad = [k for k, v in D.items() if not (k in said[lg] if v.get('hard') else standard.fold(k) in words.get(lg, ())) or not has(v)]
         need(not bad, f'{wid}/glossary/{lg}.json: senses of words not in any {lg} verse (or, if hard, in its {lg} meanings), or without hi and en (en alone in a work with "words": "partial"): {bad[:5]}')
         shared = json.load(open(os.path.join(REPO, 'library', 'glossary', f'{lg}.json'), encoding='utf-8')) if os.path.exists(os.path.join(REPO, 'library', 'glossary', f'{lg}.json')) else {}
-        same = [k for k, v in D.items() if k in shared and shared[k].get('hi') == v.get('hi') and shared[k].get('en') == v.get('en')]
+        said_ = lambda v: [(s.get('hi'), s.get('en')) for s in jsonio.senses(v)]
+        same = [k for k, v in D.items() if k in shared and said_(shared[k]) == said_(v)]
         need(not same, f'{wid}/glossary/{lg}.json: these senses say what the shared dictionary (library/glossary/{lg}.json) already says; a work\'s own sense is only for a different one: {same[:5]}')
     gl, gd = os.path.join(lib.out, WP, 'glossary.json'), os.path.join(lib.out, WP, 'glossary')
     if os.path.exists(gl): os.remove(gl)
@@ -303,6 +305,23 @@ def export(wid, lib):
             lib.dump(f'{WP}/glossary/{k}.json', {lg: P for lg, D in senses.items()
                 for P in [{w: v for w, v in D.items() if (w in psaid[k].get(lg, ()) if v.get('hard') else standard.fold(w) in pwords[k].get(lg, ()))}] if P})
     elif senses: lib.dump(WP + '/glossary.json', senses)
+
+    # ---- which meaning a word has in a verse: senses.json ({verse: {word: the meaning's number, or the numbers}}) ----
+    mp = os.path.join(HERE, wid, 'senses.json'); marks = json.load(open(mp, encoding='utf-8')) if os.path.exists(mp) else {}
+    bad = [i for i in marks if i not in BYID or i in taken]; need(not bad, f'{wid}/senses.json: marks of verses this work does not write itself: {bad[:5]}')
+    for s in set(taken.values()):   # a taken verse brings its marks, but for a word either work has a sense of its own for
+        d = os.path.join(lib.out, lib.path(s)); T = jsonio.read_marks(d)
+        own_ = {standard.fold(w) for D in [*jsonio.read_work_glossary(d).values(), *senses.values()] for w in D} if T else set()
+        for i in taken:
+            m = T.get(AS.get(i, (i, 0))[0], {}) if taken[i] == s else {}
+            if m: marks[i] = {k: v for k, v in m.items() if standard.fold(k.split('@')[0]) not in own_}
+    marks = {i: m for i, m in marks.items() if m}
+    sl, sd = os.path.join(lib.out, WP, 'senses.json'), os.path.join(lib.out, WP, 'senses')
+    if os.path.exists(sl): os.remove(sl)
+    if os.path.isdir(sd): shutil.rmtree(sd)
+    if marks and BYPART:
+        for k in range(NP): lib.dump(f'{WP}/senses/{k}.json', {x['id']: marks[x['id']] for x in items if x['p'] == k and x['id'] in marks})
+    elif marks: lib.dump(WP + '/senses.json', {x['id']: marks[x['id']] for x in items if x['id'] in marks})
 
     print(f'{wid}: {len(items)} verses ({len(taken)} taken), {len(topics)} topics, {nsrc["meanings"]} meaning sources' + (f', {nsrc["commentary"]} commentaries' if nsrc['commentary'] else ''))
 

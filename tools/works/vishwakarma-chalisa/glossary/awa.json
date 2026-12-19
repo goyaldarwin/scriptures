@@ -1,7 +1,17 @@
 {
  "है": {
-  "hi": "है / (सुनि है, गुनि है: सुनिहै, गुनिहै — सुनेगा, विचार करेगा; भविष्यका अंश)",
-  "en": "is / (suni hai, guni hai: sunihai, gunihai, will hear, will ponder: the future ending)",
+  "senses": [
+   {
+    "id": 1,
+    "hi": "है",
+    "en": "is"
+   },
+   {
+    "id": 2,
+    "hi": "(सुनि है, गुनि है: सुनिहै, गुनिहै — सुनेगा, विचार करेगा; भविष्यका अंश)",
+    "en": "(suni hai, guni hai: sunihai, gunihai, will hear, will ponder: the future ending)"
+   }
+  ],
   "r": "होना"
  }
 }

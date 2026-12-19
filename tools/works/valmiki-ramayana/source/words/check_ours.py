@@ -14,8 +14,9 @@ import json, os, re, sys, collections
 HERE = os.path.dirname(os.path.abspath(__file__)); REPO = os.path.abspath(os.path.join(HERE, '../../../../..'))
 sys.path.insert(0, os.path.join(REPO, 'tools', 'meanings'))
 import sanskrit_dict as sd
+sys.path.insert(0, os.path.join(REPO, 'tools')); import jsonio
 
-GL = json.load(open(os.path.join(HERE, '../../glossary/sa.json'), encoding='utf-8'))
+GL = jsonio.read_glossary(os.path.join(HERE, '../../glossary/sa.json'))
 SRC = json.load(open(os.path.join(HERE, 'src.json'), encoding='utf-8'))
 OURS = [k for k, v in SRC.items() if 'ours' in v and k in GL]
 MW, AP = sd.index('mw'), sd.index('ap90')

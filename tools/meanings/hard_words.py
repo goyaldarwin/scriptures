@@ -118,7 +118,7 @@ def apply(files):
             if 'drop' in r or 'skip' in e: n['left out'] += 1; continue
             e = dict(e, **r.get('fix', {})); k = e['w']
             if e.get('keep'):
-                if k in shared[lang] and shared[lang][k].get('hi') and shared[lang][k].get('en'): shared[lang][k]['hard'] = True; n['kept'] += 1
+                if k in shared[lang] and all(s.get('hi') and s.get('en') for s in jsonio.senses(shared[lang][k])): shared[lang][k]['hard'] = True; n['kept'] += 1
                 continue
             entry = {x: e[x] for x in ('hi', 'en', 'g') if e.get(x)}; entry['hard'] = True
             if e.get('work'):
@@ -128,7 +128,7 @@ def apply(files):
             elif k in shared[lang]: n['already there'] += 1
             else: shared[lang][k] = entry; n['new'] += 1
     for l, D in shared.items(): jsonio.dump_glossary(os.path.join(ROOT, 'library/glossary', l + '.json'), D)
-    for p, D in own.items(): os.makedirs(os.path.dirname(p), exist_ok=True); json.dump(D, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1); open(p, 'a').write('\n')
+    for p, D in own.items(): os.makedirs(os.path.dirname(p), exist_ok=True); json.dump({k: jsonio.numbered(e) for k, e in D.items()}, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1); open(p, 'a').write('\n')
     print(dict(n))
 
 def reached():

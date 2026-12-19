@@ -18,8 +18,18 @@
   "hard": true
  },
  "भुज": {
-  "hi": "भुजा / (संवत्‌की अंक-गणनामें) दो",
-  "en": "arm / (in the chronogram of the year) two",
+  "senses": [
+   {
+    "id": 1,
+    "hi": "भुजा",
+    "en": "arm"
+   },
+   {
+    "id": 2,
+    "hi": "(संवत्‌की अंक-गणनामें) दो",
+    "en": "(in the chronogram of the year) two"
+   }
+  ],
   "g": "संज्ञा",
   "hard": true
  }

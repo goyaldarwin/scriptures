@@ -10,8 +10,18 @@
   "hard": true
  },
  "siddhi": {
-  "hi": "सिद्धि, योगसे प्राप्त अलौकिक शक्ति / सिद्धि, इस चालीसाके कवि",
-  "en": "a supernatural power gained by yoga / Siddhi, the poet of this Chālīsā",
+  "senses": [
+   {
+    "id": 1,
+    "hi": "सिद्धि, योगसे प्राप्त अलौकिक शक्ति",
+    "en": "a supernatural power gained by yoga"
+   },
+   {
+    "id": 2,
+    "hi": "सिद्धि, इस चालीसाके कवि",
+    "en": "Siddhi, the poet of this Chālīsā"
+   }
+  ],
   "hard": true
  },
  "sundarī": {

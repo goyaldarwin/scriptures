@@ -18,7 +18,7 @@ from another work after that work's), then compares both folders file by file. I
   - a work that takes verses or timings from another (the Sundarakāṇḍa, the Hanumān āratī) cannot drift from it;
   - a recording's timings cannot lag behind its text (the starts not confirmed are spread by the length of each verse,
     so a changed verse moves them).
-`sources` and `glossary` in work.json are written by build.py, not the exporters (and checked by it), so they are left
+`sources`, `glossary` and `senses` in work.json are written by build.py, not the exporters (and checked by it), so they are left
 out of the comparison.
 
 What is skipped, and why it is safe: a pass records, per work, a hash of everything its export reads (its folder, the
@@ -40,7 +40,7 @@ GENERATORS = [('manas', ['make_appdata.py', 'make.py']), ('ramayan-aarti', ['mak
               ('katha-upanishad', ['settle.py']), ('shri-rudram', ['settle.py']), ('purusha-suktam', ['settle.py']), ('narayana-suktam', ['settle.py']), ('shri-suktam', ['settle.py']), ('bhu-suktam', ['settle.py']), ('neela-suktam', ['settle.py']), ('durga-suktam', ['settle.py']), ('taittiriya-upanishad', ['settle.py']), ('prashna-upanishad', ['settle.py']), ('chandogya-upanishad', ['settle.py']), ('aitareya-upanishad', ['settle.py']), ('kena-upanishad', ['settle.py']), ('mundaka-upanishad', ['settle.py']), ('brihadaranyaka-upanishad', ['settle.py']),
               ('guru-granth-sahib', ['make.py'])]
 BY_HAND = ['index.json', 'removed.json', 'apps.json', 'books.json', 'glossary', 'links.json']   # library/ files no generator makes (links.json: build.py's copy of tools/works/links-global.json)
-GENERATED_KEYS = ('sources', 'glossary')   # work.json keys build.py writes
+GENERATED_KEYS = ('sources', 'glossary', 'senses')   # work.json keys build.py writes
 # files under tools/ that no export, generator or timing reads: a change to them never changes library/
 NOT_INPUT = ('tools/site/app.js', 'tools/site/index_template.html', 'tools/site/privacy.html', 'tools/site/ux_test.py',
              'tools/site/smoke_test.py', 'tools/site/check.py', 'tools/site/history_check.py', 'tools/site/regen_check.py',
