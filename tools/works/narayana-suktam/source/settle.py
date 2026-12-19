@@ -24,7 +24,8 @@ FIX = [
     ('15', 'ऋतग्ं स॒त्य', 'ऋ॒तग्ं स॒त्य'),          # ऋतम् (ṛtám): the anudātta on ऋ, dropped (the accented witness: ऋ॒तꣳ)
 ]
 # the recording sings Puruṣa Sūkta mantra 17 (धाता पुरस्ताद्…) before the sūkta (its transcript): taken from there
-OPENING = ['@topic आरम्भ: धाता पुरस्तात् | Opening: Dhata purastat', '[take purusha-suktam m17]']
+# in a section named by that text (work.json → sections), without its number there (17), which this sukta does not count
+OPENING = ['@section purusha-suktam', '@topic पुरुषसूक्तसे आरम्भ: धाता पुरस्तात् | Opening from the Purusha Suktam: Dhata purastat', '[take purusha-suktam m17 unnumbered]']
 
 def item(id_, s, y, n, v):
     return {'id': id_, 'p': 0, 's': s, 'y': y, 'n': n, 'v': v}
@@ -44,6 +45,6 @@ if __name__ == '__main__':
         'Nārāyaṇa Sūkta (Taittirīya Āraṇyaka, prapāṭhaka 10), shlokam.org. Made by source/settle.py from the page',
         '(scriptures-data); do not edit here. Every correction and choice: reconciliation.md.'])
     t = open(os.path.join(HERE, '..', 'text.txt'), encoding='utf-8').read().split('\n')
-    k = t.index('@section sukta') + 1
+    k = t.index('@section sukta')
     open(os.path.join(HERE, '..', 'text.txt'), 'w', encoding='utf-8').write('\n'.join(t[:k] + OPENING + t[k:]))
     print(len(I), 'items and the opening')

@@ -19,7 +19,7 @@ DEVR = 'U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+25CC,U+A830-A839,U+A
 GURR = 'U+0A00-0A7F,U+200C-200D,U+25CC'   # Gurmukhi (Gurbani)
 LX = 'U+0100-024F,U+1E00-1EFF,U+0300-036F'
 FONTS = [('NSDev', nd + 'noto-serif-devanagari-devanagari-400-normal.woff2', 400, 'normal', DEVR), ('NSDev', nd + 'noto-serif-devanagari-devanagari-600-normal.woff2', 600, 'normal', DEVR), ('NSDev', nd + 'noto-serif-devanagari-devanagari-700-normal.woff2', 700, 'normal', DEVR),
-         ('NSDev', lt + 'literata-latin-400-normal.woff2', 400, 'normal', 'U+0000-00FF,U+2000-206F'), ('NSDev', lt + 'literata-latin-600-normal.woff2', 700, 'normal', 'U+0000-00FF,U+2000-206F'),
+         ('NSDev', lt + 'literata-latin-400-normal.woff2', 400, 'normal', 'U+0000-00FF,U+2000-206F'), ('NSDev', lt + 'literata-latin-600-normal.woff2', 600, 'normal', 'U+0000-00FF,U+2000-206F'), ('NSDev', lt + 'literata-latin-600-normal.woff2', 700, 'normal', 'U+0000-00FF,U+2000-206F'),
          ('Literata', lt + 'literata-latin-400-normal.woff2', 400, 'normal', None), ('Literata', lt + 'literata-latin-ext-400-normal.woff2', 400, 'normal', LX),
          ('Literata', lt + 'literata-latin-400-italic.woff2', 400, 'italic', None), ('Literata', lt + 'literata-latin-ext-400-italic.woff2', 400, 'italic', LX),
          ('TrLat', F + '/gentium-tr-italic.woff2', 400, 'italic', None), ('TrLat', F + '/gentium-tr-regular.woff2', 400, 'normal', None),
@@ -28,14 +28,15 @@ FONTS = [('NSDev', nd + 'noto-serif-devanagari-devanagari-400-normal.woff2', 400
          ('Literata', F + '/noto-serif-gurmukhi-gurmukhi-400-normal.woff2', 400, 'normal', GURR), ('Literata', F + '/noto-serif-gurmukhi-gurmukhi-600-normal.woff2', 600, 'normal', GURR),
          # Vedic text (svara marks): Tiro Devanagari Sanskrit draws the svarita ॑ as a clear stroke; Noto's looks like an anusvāra at bold
          ('Vedic', F + '/tiro-devanagari-sanskrit-devanagari-400-normal.woff2', 400, 'normal', None)]
-# Hindi and Punjabi (the meanings and the labels) are drawn 20% larger than their size, so they look as large as the English
-# beside it (the owner: Hindi looked small when switching from English; Noto Serif Devanagari and Gurmukhi, whose letters are one height, draw smaller than Literata at one
-# size). Beside a verse they are 10% larger (NSDevR, #pages), so that the verse leads; the verses and the topics keep their
-# size (NSDevV, the same faces unscaled). docs/PLAYBOOK.md §7.
-DEV_ADJUST, READ_ADJUST = 120, 110
-FONTS += [(v,) + f[1:] for v in ('NSDevV', 'NSDevR') for f in FONTS if f[0] == 'NSDev']
+# Hindi and Punjabi (the meanings, the labels, every sheet) are drawn larger than their size so that they look as large as
+# the English beside them: Hindi 10%, its letters then as tall as an English capital; Punjabi 5%, its letters being as tall as
+# Hindi's but wider (the same titles run 8% longer), so that the two look one size. One size everywhere; only the verses and the
+# topics keep their own (NSDevV, the same faces unscaled). docs/PLAYBOOK.md §7.
+DEV_ADJUST, GUR_ADJUST = 110, 105
+FONTS += [('NSDevV',) + f[1:] for f in FONTS if f[0] == 'NSDev']
 def face(fam, url, w, st, ur):
-    adj = f'size-adjust:{READ_ADJUST if fam == "NSDevR" else DEV_ADJUST}%;' if fam != 'NSDevV' and ('devanagari-devanagari' in url and fam in ('NSDev', 'NSDevR') or 'gurmukhi-gurmukhi' in url) else ''
+    size = None if fam == 'NSDevV' else DEV_ADJUST if 'devanagari-devanagari' in url and fam == 'NSDev' else GUR_ADJUST if 'gurmukhi-gurmukhi' in url else None
+    adj = f'size-adjust:{size}%;' if size else ''
     return f"@font-face{{font-family:'{fam}';src:url({url}) format('woff2');font-weight:{w};font-style:{st};font-display:swap;{adj}{('unicode-range:' + ur + ';') if ur else ''}}}"
 tpl = open(os.path.join(HERE, 'index_template.html')).read()
 app = open(os.path.join(HERE, 'app.js')).read()

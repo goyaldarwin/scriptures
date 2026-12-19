@@ -25,9 +25,9 @@ The folder's format: `tools/works/README.md`.
 Rebuild: `python3 tools/works/narayana-suktam/source/settle.py && python3 tools/works/export.py narayana-suktam && python3 tools/site/build.py`.
 
 ## Structure
-- **Hierarchy:** one part (the sūkta) › three sections (`shanti`: the opening śānti pāṭha; `sukta`: the opening taken from the Puruṣa Sūkta and mantras 1–14; `end`: the Gāyatrī and the closing śānti) › items.
+- **Hierarchy:** one part (the sūkta) › four sections (`shanti`: the opening śānti pāṭha; `purusha-suktam`: the opening taken from the Puruṣa Sūkta, named "Purusha Suktam"; `sukta`: mantras 1–14; `end`: the Gāyatrī and the closing śānti) › items.
 - **Numbering:** the page prints no numbers; mantras are numbered 1–14 in the page's order (its blocks 2–15), each cited by its own number (Mantra 7). The śānti pāṭhas and the Gāyatrī have none.
-- **Items:** `shanti.1` (type `shanti`), `m01`–`m14` (type `mantra`, one per page block of two lines), `gayatri` (type `gayatri`, ॐ नारायणाय विद्महे…), `shanti.end` (type `shanti`). 17 items of its own, and Puruṣa Sūkta `m17` taken before `m01` (`[take purusha-suktam m17]`: it keeps its id and its citation there, Mantra 17 of the Puruṣa Sūkta). Ids are permanent.
+- **Items:** `shanti.1` (type `shanti`), `m01`–`m14` (type `mantra`, one per page block of two lines), `gayatri` (type `gayatri`, ॐ नारायणाय विद्महे…), `shanti.end` (type `shanti`). 17 items of its own, and Puruṣa Sūkta `m17` taken before `m01` (`[take purusha-suktam m17 unnumbered]`: it keeps its id; its number there, 17, is not shown, since this sūkta does not count it). Ids are permanent.
 - **Types** (`work.json` → `types`): śānti mantra (शा॰ / Shan.), mantra (मं॰ / Man.), Gāyatrī mantra (गा॰ / Gay.).
-- **Topics** (ours): Shanti Paath; Opening: Dhata purastat; Narayana, all that is and beyond all (1); the flame in the lotus of the heart (7); Narayana Gayatri and shanti.
+- **Topics** (ours): Shanti Paath; Opening from the Purusha Suktam: Dhata purastat; Narayana, all that is and beyond all (1); the flame in the lotus of the heart (7); Narayana Gayatri and shanti.
 - **Reading plans:** none.

@@ -24,11 +24,11 @@
 - **The Taittirīya recitation spellings:** -स्स, -न्न / -म्म / -ङ्क (the nasal joined to the next word with a hyphen), ग्ं, the ँ in विँ॒श्व… and व्याँ॒प्य, -ऽ for the avagraha (स॑मु॒द्रे-ऽन्तं॑, सो-ऽग्र॑भु॒क्).
 - **Valid words, kept as printed:** व्य॒वस्थि॑तः after वह्नि॑शिखा (mantra 11), as Sanskrit Wikisource's accented Taittirīya Āraṇyaka also reads it; the page's line ends (। inside a mantra, ॥ where the page puts it).
 - **ओम् ॥ before mantra 1:** printed on the page as the start of the sūkta; kept.
-- **The order:** the śānti pāṭha, the sūkta, the Gāyatrī and the closing śānti, as the page gives them. The recording does not sing the śānti pāṭha (it stays, untimed) and opens with Puruṣa Sūkta mantra 17, धाता पुरस्ताद्यमुदाजहार…, which the reciters say before the Nārāyaṇa Sūkta: it is taken from the Puruṣa Sūkta (`[take purusha-suktam m17]`, its words and witness there), before mantra 1, under our topic "Opening".
+- **The order:** the śānti pāṭha, the sūkta, the Gāyatrī and the closing śānti, as the page gives them. The recording does not sing the śānti pāṭha (it stays, untimed) and opens with Puruṣa Sūkta mantra 17, धाता पुरस्ताद्यमुदाजहार…, which the reciters say before the Nārāyaṇa Sūkta: it is taken from the Puruṣa Sūkta (`[take purusha-suktam m17 unnumbered]`, its words and witness there), before mantra 1, in a section named by that text (`work.json` → `sections`: "Purusha Suktam") under our topic "Opening from the Purusha Suktam", and without its number there: a 17 before mantra 1 confused the reader.
 
 ## Structure (not on the page as such)
 - **Numbering.** The page's Devanagari has no verse numbers; its blocks are numbered 1–17 in the HTML (`data-verse`). Block 1 is the śānti pāṭha, blocks 2–15 are mantras 1–14 (one block of two lines each, as the page divides them), block 16 the Gāyatrī, block 17 the closing śānti.
-- **Sections:** `shanti` (block 1), `sukta` (the taken opening and mantras 1–14), `end` (Gāyatrī, closing śānti).
+- **Sections:** `shanti` (block 1), `purusha-suktam` (the taken opening), `sukta` (mantras 1–14), `end` (Gāyatrī, closing śānti).
 - **The closing ॐ शान्तिः शान्तिः शान्तिः** is an item of its own (type `shanti`), as the page gives it a block of its own; it is not a repeat of the opening सह नाववतु.
 
 ## Witnesses (`source/check.py`)

@@ -34,7 +34,6 @@
 [hidden]{display:none!important}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;background:var(--bg);color:var(--ink)}
-#pages,#sheetBody.beside{--dev:'NSDevR','Noto Serif Devanagari','Nirmala UI','Mangal',serif;--lat:'NSDevR','Literata','TrLat','Georgia',serif;font-family:var(--dev)}   /* beside a verse: 10% larger, not 20% (build.py, READ_ADJUST) */
 body{font-family:var(--dev);font-size:16px;line-height:1.6;min-height:100vh;overscroll-behavior-y:contain}
 button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
 input,textarea,select{font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:10px 12px;width:100%}
@@ -240,7 +239,7 @@ body.playing #rBody{padding-bottom:150px}
 .hintro:empty{display:none}
 #home .habout{display:block;margin:2px 0 0 auto;font-size:14px;font-weight:600;color:var(--indigo)}.hsubrow{margin:6px 0 0;color:var(--muted);font-size:14px}.habout svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}   /* ⓘ About this work, under the title: what the work is, before reading it */
 .about p{line-height:1.6;margin:0 0 10px}.about dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:12px 0 4px;font-size:15px}.about dt{color:var(--muted)}.about dd{margin:0}
-.sheet .shead{position:sticky;top:-8px;z-index:2;background:var(--sheet);margin:-8px 0 14px;padding:8px 0 12px;border-bottom:1px solid var(--rule)}
+.sheet .shead{position:sticky;top:27px;z-index:2;background:var(--sheet);box-shadow:-8px 0 0 var(--sheet),8px 0 0 var(--sheet);margin:0 0 14px;padding:0 0 12px;border-bottom:1px solid var(--rule)}
 .sheet .shead h2{margin:0}
 .about .abrow{display:flex;align-items:center;gap:8px}
 .about .abrow h2{flex:1;min-width:0;margin:0}
@@ -262,7 +261,6 @@ body.playing #rBody{padding-bottom:150px}
 .lcard{border:1px solid var(--rule);border-radius:18px;background:var(--surface);padding:2px 16px;margin:0 0 12px}
 .lch{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:10px;row-gap:2px;width:100%;padding:12px 0 8px;text-align:left}
 .lch .lhi{font-family:var(--dev);font-size:21px;font-weight:600;color:var(--indigo)}
-.lch .len{font-size:16px;font-weight:600;color:var(--ink)}
 .lchw{display:flex;align-items:center}
 .lchw .lch{width:auto}
 .lall{margin-left:auto;font-size:14px;color:var(--indigo);padding:12px 0 8px 8px;white-space:nowrap}
@@ -310,11 +308,12 @@ body.recite .chips,body.recite .layer,body.recite .note,body.recite .tr{display:
 .ta-lit{width:78%;padding:10px;border-radius:12px;background:var(--saffron-soft);box-shadow:inset 3px 0 0 var(--saffron);display:flex;flex-direction:column;gap:7px;align-items:center}
 .ta-play{width:46px;height:46px;border-radius:50%;background:var(--indigo);display:flex;align-items:center;justify-content:center}.ta-play svg{stroke:none;fill:#fff;width:22px;height:22px}
 .ta-row{display:flex;align-items:center;gap:10px;background:var(--surface);border-radius:12px;padding:8px 12px;width:82%;text-align:left;font-size:14px}.ta-row b{color:var(--indigo)}
-.sheet{position:fixed;left:0;right:0;bottom:0;z-index:41;background:var(--sheet);border-radius:20px 20px 0 0;max-height:80vh;max-height:80dvh;overflow:auto;overscroll-behavior:contain;transform:translateY(105%);transition:transform .22s ease;padding:8px 0 calc(72px + env(safe-area-inset-bottom))}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:41;background:var(--sheet);border-radius:20px 20px 0 0;max-height:80vh;max-height:80dvh;overflow:auto;overscroll-behavior:contain;transform:translateY(105%);transition:transform .22s ease;padding:0 0 calc(72px + env(safe-area-inset-bottom))}
 .sheet{visibility:hidden}.sheet.on{transform:none;visibility:visible}
 input[type=checkbox],input[type=radio],input[type=range]{accent-color:var(--indigo)}
 @media (prefers-reduced-motion:reduce){.sheet{transition:none}}
-.sheet .grab{width:42px;height:5px;border-radius:4px;background:var(--rule);margin:4px auto 10px;cursor:pointer;position:relative}.grab::after{content:'';position:absolute;left:-40px;right:-40px;top:-14px;bottom:-14px}
+/* the handle stays too, so a drawer's header under it (.shead, top: the handle's height) does not move as the text scrolls */
+.sheet .grab{position:sticky;top:0;z-index:3;height:27px;background:var(--sheet);pointer-events:none}.grab::before{content:'';position:absolute;left:50%;top:12px;width:42px;height:5px;margin-left:-21px;border-radius:4px;background:var(--rule)}.grab::after{content:'';position:absolute;left:50%;width:122px;margin-left:-61px;top:0;height:31px;cursor:pointer;pointer-events:auto}
 .sheet h2{font-size:20px;margin:0 0 4px}
 .sheet .wrap > *+*{margin-top:12px}
 .sheet .acts{display:flex;gap:10px;flex-wrap:wrap}
@@ -337,7 +336,6 @@ input[type=checkbox],input[type=radio],input[type=range]{accent-color:var(--indi
 .remopen{display:flex;border:1px solid var(--rule);border-radius:999px;overflow:hidden;margin:8px 0 0}.remopen button{flex:1;min-height:40px;font-weight:600;font-size:14px;color:var(--muted)}.remopen button[aria-pressed=true]{background:var(--indigo-soft);color:var(--indigo)}.remsub{font-size:16px;margin:12px 0 0}
 /* ☰ › Downloads (the iPhone app) */
 .dlnote{font-size:14px;color:var(--muted);text-align:center;margin:0 0 14px}#dlBody h2 .cnt{color:var(--muted);font-weight:400;font-size:17px}.dlrow{gap:10px;min-height:58px}.dlw{flex:1;min-width:0;padding:8px 0}.dlw small{display:block;font-size:13px;color:var(--muted);margin-top:2px}.dlok{width:22px;height:22px;stroke:var(--ok,#1F6B3A);fill:none;stroke-width:2}.dlbar{width:80px;height:6px;border-radius:3px;background:var(--rule);overflow:hidden}.dlbar span{display:block;height:6px;background:var(--indigo)}.dlget{padding:6px 14px;font-size:14px;border-radius:999px}
-.page .srcof{margin:-4px 0 8px;color:var(--muted);font-size:14px}   /* the work whose sources these are, under "Sources" */
 .field{margin:14px 0}.cmsw{margin:14px 0}.cmsw h3{font-size:14px;font-weight:400;color:var(--muted);margin:0}
 .field label{display:block;font-size:14px;color:var(--muted);margin-bottom:6px}
 .sw{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--rule);font-size:16px}
