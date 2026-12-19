@@ -8,9 +8,10 @@
 ॐ स॒ह ना॑ववतु । स॒ह नौ॑ भुनक्तु । स॒ह वी॒र्य॑-ङ्करवावहै ।
 ते॒ज॒स्विना॒वधी॑तमस्तु॒ मा वि॑द्विषा॒वहै᳚ ॥
 ॐ शान्ति॒-श्शान्ति॒-श्शान्तिः॑ ॥
+@section purusha-suktam
+@topic पुरुषसूक्तसे आरम्भ: धाता पुरस्तात् | Opening from the Purusha Suktam: Dhata purastat
+[take purusha-suktam m17 unnumbered]
 @section sukta
-@topic आरम्भ: धाता पुरस्तात् | Opening: Dhata purastat
-[take purusha-suktam m17]
 @topic नारायण ही सब कुछ, सबसे परे | Narayana, all that is and beyond all
 [m01 mantra 1]
 ओम् ॥ स॒ह॒स्र॒शीर्॑ष-न्दे॒वं॒ वि॒श्वाक्षं॑-विँ॒श्वश॑म्भुवम् ।

@@ -253,6 +253,12 @@ def check_work(lib, leaf, LANGS):
     _need(len(ID) == len(ids), f"{name}: item ids are not unique")
     raw = open(wp, encoding='utf-8').read(); _need(raw == unicodedata.normalize('NFC', raw), f"{name}: work.json is not in Unicode NFC (export it through the standard)")
     bad = cite.check(w); _need(not bad, f"{name}: verse numbers (work.json → cite, tools/text/cite.py): " + '; '.join(bad[:5]))
+    # a verse's number never goes back within one section (PLAYBOOK §3): a verse said from another text is taken
+    # without its number there (the Nārāyaṇa Sūkta's opening, the Puruṣa Sūkta's mantra 17)
+    last = {}
+    for x in items:
+        if x['c'].isdigit():
+            k = (x['p'], x['s'], x['y']); _need(int(x['c']) >= last.get(k, 0), f"{name}: {x['id']}: its number {x['c']} comes after {last.get(k)} in one section (a verse said from another text: take it unnumbered, tools/works/README.md)"); last[k] = int(x['c'])
     # the writing standard (tools/text/standard.py, PLAYBOOK §3): every verse and transliteration is what it makes
     std = standard.apply(json.loads(json.dumps(items)), w['lang'], standard.yajur(path))
     bad = [a['id'] for a, b in zip(items, std) if a['v'] != b['v'] or a.get('t') != b.get('t')]

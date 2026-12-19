@@ -72,6 +72,8 @@ def type_name(w): w['types']['pad'].pop('name')
 def topic_twice(w): w['topics'] = [w['topics'][0], dict(w['topics'][0])]
 # rules an aarti cannot break: each is proved on a work of the kind the rule is about
 def script(w): w['items'][2]['l'] = 'hi'                        # a Gurmukhi verse catalogued as Hindi
+def numbers_back(w):                                             # the Purusha Suktam's mantra 17 in the hymn's own section, before its mantra 1
+    next(x for x in w['items'] if x['id'] == 'm17').update(s='sukta', n='17', c='17'); w.pop('sections')
 def section(w): w['sections']['no-such-section'] = {'hi': 'सर्ग', 'en': 'Sarga'}
 def accents_shown(w): w['items'][1]['t'][0] = w['items'][1]['t'][0].replace('\u0320', '').replace('\u030d', '')   # the svaras left out of the transliteration
 def bracket(w): line(w, lambda s: '(' + s)
@@ -96,6 +98,7 @@ OTHER_WORK_PROOFS = [   # (the rule, the work it is proved on, how it is broken)
     ('a section has its label in both languages', 'valmiki-ramayana', section_label),
     ("a verse prints the number its place in the work gives it", 'bhagavad-gita', number),
     ("a verse is written in its language's script", 'japji-sahib', script),
+    ("a verse's number never goes back within one section", 'narayana-suktam', numbers_back),
     ('a section label names a section the work has', 'valmiki-ramayana', section),
     ("a Vedic verse's accents are shown in its transliteration", 'purusha-suktam', accents_shown)]
 def recording(wid, sid): return json.load(open(os.path.join(REPO, 'tools', 'works', wid, 'audio', sid, 'source.json'), encoding='utf-8'))

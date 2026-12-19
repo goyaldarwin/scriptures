@@ -50,7 +50,7 @@ def manifest(wid):
     return settings.work(m)[0]   # with what its shelf and the common layer set (tools/settings/)
 
 # ---- text.txt ----
-from textfile import HEAD, TAKE, renumber   # the format of text.txt
+from textfile import HEAD, TAKE, renumber, unnumber   # the format of text.txt
 sys.path.insert(0, os.path.join(HERE, '..', 'settings')); import settings
 
 def takes(wid):
@@ -72,7 +72,7 @@ def read_text(wid, M, lib):
     """text.txt → (items, topics, taken {item id: source work})"""
     keys = [p.get('key') for p in M['partitions'][0]['list']]
     part, sec, lang, topic, title = 0, None, M['lang'], None, None
-    items, topics, taken = [], [], {}; lib.as_ = AS = {}   # AS: a verse taken under this work's own number → its id in its own work
+    items, topics, taken = [], [], {}; lib.un_ = set(); lib.as_ = AS = {}   # un_: the verses taken without their number;  AS: a verse taken under this work's own number → its id in its own work
     def add_topic(iid):
         nonlocal topic
         if topic: topics.append({'id': iid, **topic}); topic = None
@@ -105,10 +105,14 @@ def read_text(wid, M, lib):
                     it = {a_: v for a_, v in x.items() if a_ not in ('p', 's', 'l', 't', 'c', 'vt')}; it.update(id=f"{m.group('as')}.{k}", n=str(k), p=part, s=sec, v=renumber(x['v'], k - int(x['n'])))
                     items.append(it); taken[it['id']] = m.group('w'); AS[it['id']] = (x['id'], k - int(x['n']))
                 add_topic(f"{m.group('as')}.1"); continue
+            need(not m.group('un') or not m.group('b'), f'{where}: "unnumbered" is for a single verse')
             for x in run:
                 it = {k: v for k, v in x.items() if k not in ('p', 'l', 't')}   # it keeps its citation c: its number is its place in its own work
                 it['p'] = part
                 if not m.group('b') and sec: it['s'] = sec   # a single verse joins this text's section; a run keeps its own
+                if m.group('un'):
+                    need(x['n'] and not re.search(r'॥[^॥]*[०-९੦-੯][^॥]*॥', ' '.join(x['v'])), f'{where}: {x["id"]} has no number to leave out, or prints it in the verse')
+                    it['n'] = it['c'] = ''; lib.un_.add(it['id'])
                 if x.get('l', S['lang']) != M['lang']: it['l'] = x.get('l', S['lang'])
                 items.append(it); taken[it['id']] = m.group('w')
             own_first = topic is not None; add_topic(run[0]['id'])
@@ -231,6 +235,7 @@ def export(wid, lib):
                     if S and j in S['m']:
                         m[i] = [renumber(S['m'][j][0], by)] + S['m'][j][1:]
                         if j in S.get('p', {}): p[i] = renumber(S['p'][j], by)
+                        if i in lib.un_ and not CM: m[i][0] = unnumber(m[i][0]); p.update({i: unnumber(p[i])} if i in p else {})
                     continue
                 if i not in mine: continue
                 v = mine[i]

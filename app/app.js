@@ -229,7 +229,7 @@ async function restore(st){
   if (v === 'search') setScope(st.scope === 'lib' || !W ? 'lib' : 'text');   // Back to a search: the same kind of search, the query kept
   show(v, false, st.from);   // the page it was opened from too: More settings reopened by Back stays the library's or the work's
   if (v !== 'reader' && st.y > 0) requestAnimationFrame(() => window.scrollTo(0, st.y));   // Back to a list: where it was left
-  if (v === 'reader'){ const r = st.r, i = r && W && ID[r.id]; if (i != null && isOrg(r.org)) openReader(r.org, i); else reopenReader(); }   // the reader's own place: a plan day stays that day
+  if (v === 'reader'){ const r = st.r, i = r && W && ID[r.id]; if (i != null && isOrg(r.org)) openReader(r.org, i, false, 0, r.page); else reopenReader(); }   // the reader's own place: a plan day stays that day
 }
 function back(){ history.back(); }
 // Back with a drawer open closes the drawer and stays on the page (its entry is put back)
@@ -237,7 +237,7 @@ window.addEventListener('popstate', e => { if ($('#sheet').classList.contains('o
 function onView(id){ if (PL.on) pSub(); backPill();   /* “Back to …” belongs to the reader of the work open: drawn again (or hidden) on every screen */ if (id === 'library') renderLibrary(); if (id === 'home') renderHome(); if (id === 'bookmarks') renderBookmarks(); if (id === 'settings'){ SETSEC = 'dr'; renderSettings(); } if (id === 'downloads') renderDownloads(); if (id === 'vidhi') renderVidhi(); wake(id === 'reader'); if (id === 'search') setTimeout(() => $('#q').focus(), 50); }
 $$('[data-back]').forEach(b => b.onclick = back);
 $$('[data-go]').forEach(b => b.onclick = () => show(b.dataset.go));
-function openSheet(html, beside){ $('#sheetBody').innerHTML = html; $('#sheetBody').classList.toggle('beside', !!beside);   // beside: Punjabi or Hindi read next to English, drawn as beside a verse (10%)
+function openSheet(html){ $('#sheetBody').innerHTML = html;
   $$('#sheetBody [data-tour]').forEach(b => b.onclick = () => { closeSheet(); startTour(); }); $('#sheet').classList.add('on'); $('#scrim').classList.add('on'); $('#sheet').scrollTop = 0; }
 // the drawer closes by dragging it down (from its handle, or anywhere once it is scrolled to the top), as its handle suggests
 (function(){ const sh = $('#sheet'); let y0 = null, dy = 0;
@@ -482,7 +482,7 @@ function wordSheet(raw, alt, lang, i, n){
   }
   else h += '<p class="small muted">' + ST('word_no_meaning') + '</p>';
   if (EDITS) h += '<div class="acts"><button class="btn small ghost" id="gEdit">' + (g && !g.none ? ST('word_edit_meaning') : ST('word_add_meaning')) + '</button></div>';
-  openSheet(h, true); if ($('#gEdit')) $('#gEdit').onclick = () => glossEdit(w, lang || W.lang);
+  openSheet(h); if ($('#gEdit')) $('#gEdit').onclick = () => glossEdit(w, lang || W.lang);
 }
 function glossEdit(w, lang){
   const me = ME(), key = lang + ':' + w, cur = me.gloss[key] || {}, base = inVerse(dictEntry(lang, w)) || {};
@@ -511,6 +511,12 @@ function atPage(i){
   const v = W.partitions.find(x => Array.isArray(x.at)); if (!v) return 0;
   let lo = 0, hi = v.at.length - 1, r = 0; while (lo <= hi){ const m = (lo + hi) >> 1; if ((ID[v.at[m]] ?? Infinity) <= i){ r = m + 1; lo = m + 1; } else hi = m - 1; }
   return r;
+}
+// the stretch of numbered page n (an Ang): from line x of verse a to before line y of verse b (a page begins and ends inside verses)
+function pageSpan(n){
+  const v = GROUPINGS.find(x => x.at && x.line); if (!v || !(n >= 1 && n <= v.at.length)) return null;
+  const a = ID[v.at[n - 1]], z = n < v.at.length ? ID[v.at[n]] : IT.length, y = n < v.at.length ? v.line[n] : 0; if (a == null || z == null) return null;
+  return y > 0 ? {a, x: v.line[n - 1], b: z, y} : {a, x: v.line[n - 1], b: z - 1, y: IT[z - 1].v.length};
 }
 function pageAtTop(i){
   const L = pageLines().get(i); if (!pageLines().size) return null;
@@ -769,7 +775,7 @@ function bookHTML(html, lang){
   return html.replace(re, (m, ...g) => '<button class="bk" data-bk="' + l[g.slice(0, l.length).findIndex(x => x)][0] + '" data-ml="' + lang + '"><svg><use href="#i-book"/></svg>' + m + '</button>');
 }
 function bookSheet(id, lang){ const b = (BOOKS.books || {})[id], L = (BOOKS.labels || {})[lang]; if (!b || !L) return;
-  openSheet('<div class="bksh ' + (lang === 'en' ? 'lat' : 'gur') + '" lang="' + lang + '"><div class="shead"><h2>' + esc(b.title[lang]) + '</h2></div><p>' + esc(b.about[lang]) + '</p><dl class="kv"><dt>' + L.by + '</dt><dd>' + esc(b.by[lang]) + '</dd><dt>' + L.when + '</dt><dd>' + esc(b.when[lang]) + '</dd></dl></div>', true); }
+  openSheet('<div class="bksh ' + (lang === 'en' ? 'lat' : 'gur') + '" lang="' + lang + '"><div class="shead"><h2>' + esc(b.title[lang]) + '</h2></div><p>' + esc(b.about[lang]) + '</p><dl class="kv"><dt>' + L.by + '</dt><dd>' + esc(b.by[lang]) + '</dd><dt>' + L.when + '</dt><dd>' + esc(b.when[lang]) + '</dd></dl></div>'); }
 const hasNotes = () => !!W && Object.values(W.sources || {}).some(l => l.some(s => s.footnotes));
 // a meaning given line by line ("p"; work.json → sources → lines): only then has "Meaning per line" anything to do
 const hasLines = () => !!W && Object.entries(W.sources || {}).some(([k, l]) => k !== 'cm' && l.some(s => s.lines));   // a commentary line by line is always shown so
@@ -967,7 +973,7 @@ const readingNow = () => [W, R.org, R.a, R.b].join('|');
 const stillReading = (w, r) => W === w && readingNow() === r && $('#reader').classList.contains('on');
 window.addEventListener('scroll', () => { if (!$('#reader').classList.contains('on')) return; ensure(); clearTimeout(scT); const w = W, r = readingNow(); scT = setTimeout(() => { if (stillReading(w, r)) { updateHeader(); savePos(); } }, 200); }, {passive: true});
 function savePos(i){ if (i == null) i = topVisibleItem(); const ws = WS(); ws.pos[R.org] = i; ws.last = {org: R.org, i, id: IT[i].id}; save();
-  R.at = {org: R.org, id: IT[i].id}; if (CURVIEW === 'reader' && history.state && history.state.v === 'reader') history.replaceState(snap('reader'), ''); }   // Back and a refresh return here
+  R.at = {org: R.org, id: IT[i].id, page: R.page || undefined}; if (CURVIEW === 'reader' && history.state && history.state.v === 'reader') history.replaceState(snap('reader'), ''); }   // Back and a refresh return here
 /* ---------------- the reading anchor: Resume and “Back to” ----------------
    Where you were reading, not merely where the screen is. Each second while the reader is open and seen, the verse at the top
    of the screen is looked at. Calm movement (under half a screen in a second) is reading: after 3 calm seconds the anchor
@@ -1065,20 +1071,21 @@ function fixLast(){
   if (IT[l.i]) l.id = IT[l.i].id; else ws.last = null;
   for (const o in ws.pos) ws.pos[o] += sh(ws.pos[o]);
 }
-function openReader(org, i, flash, line){
-  if (!wReady){ whenReady().then(() => openReader(org, i, flash, line)); return; }   // the meanings are still on their way (openWork)
+function openReader(org, i, flash, line, page){   // page: opened as a numbered page (an Ang), so a search from here looks in that page first (readerRanges)
+  if (!wReady){ whenReady().then(() => openReader(org, i, flash, line, page)); return; }   // the meanings are still on their way (openWork)
   if (!S.hinted && !TOUR){ S.hinted = 1; save(); setTimeout(() => toast(ST('reader_word_hint')), 900); }
   if (!isOrg(org)) org = 'k';
   const g0 = GROUP[org]; if (g0 && !g0.set.has(i)){ const f = gFirst(g0, i, IT.length - 1); i = f >= 0 ? f : g0.list[g0.list.length - 1]; }
-  R.org = org; [R.a, R.b, R.n] = rangeFor(org, i);
+  R.org = org; R.page = !!page; [R.a, R.b, R.n] = rangeFor(org, i);
   if (!$('#reader').classList.contains('on')) show('reader');
   renderAround(i); if (flash){ const el = document.getElementById('v' + i); if (el) el.classList.add('flash'); }
   if (line > 0){ scrollToLine(i, line); updateHeader(); }   // a page that begins inside the verse: at its first line
   savePos(i); anchorJump(i); setTimeout(backPill, 80);
 }
 function reopenReader(){ fixLast(); const l = WS().last; if (l && IT[l.i]) openReader(l.org, l.i); else show('home', false); }
-function jumpTo(i){
-  if (i < R.a || i > R.b || (RG() && !RG().set.has(i))){ openReader(R.org, i); return; }
+function jumpTo(i, page){
+  if (i < R.a || i > R.b || (RG() && !RG().set.has(i))){ openReader(R.org, i, false, 0, page); return; }
+  R.page = !!page;
   const pg = itemPage[i];
   if (pg >= R.pf && pg <= R.pt) scrollToItem(i, false); else renderAround(i);
   const w = W, r = readingNow(); setTimeout(() => { if (stillReading(w, r)) { updateHeader(); savePos(i); anchorJump(i); backPill(); } }, 60);
@@ -1126,9 +1133,9 @@ function partRows(A, B, name, g){
 function sectionSheet(){
   const ti = topVisibleItem(), cur = curSection(ti), g = RG(), [A, B] = g ? [PARTS[IT[ti].p].a, PARTS[IT[ti].p].b] : [R.a, R.b];
   const rows = partRows(A, B, R.org === 'k' || g ? KNAME(g ? IT[ti].p : R.n) : VN(R.n), g), on = r => cur && r.t === cur || r.t && r.t.sec && ti >= r.i && ti <= r.end;
-  const row = (r, ln) => '<button data-to="' + r.i + '"' + (ln ? ' data-ln="' + ln + '"' : '') + ' class="' + (on(r) ? 'on' : '') + '"><span class="sr">' + esc(r.label || spanLabel(r.i, r.end)) + '</span><span class="sn">' + esc(r.name) + '</span></button>';
+  const row = (r, ln) => '<button data-to="' + r.i + '"' + (ln ? ' data-ln="' + ln + '"' : '') + (r.label ? '' : ' data-sec') + ' class="' + (on(r) ? 'on' : '') + '"><span class="sr">' + esc(r.label || spanLabel(r.i, r.end)) + '</span><span class="sn">' + esc(r.name) + '</span></button>';
   openSheet('<label class="goq"><svg aria-hidden="true"><use href="#i-search"/></svg><input id="goQ" type="search" enterkeyhint="search" autocomplete="off" placeholder="' + esc(W.cite && W.cite.sec || GROUPINGS.some(v => v.at) ? ST('reader_section_ang_hint') : ST('reader_section_hint')) + '" aria-label="' + esc(ST('reader_section_find')) + '"></label><div class="secs" id="goList">' + rows.map(r => row(r)).join('') + '</div>');
-  const wire = () => $$('#goList [data-to]').forEach(b => b.onclick = () => { closeSheet(); const ln = +(b.dataset.ln || 0); if (ln) openReader(R.org, +b.dataset.to, true, ln); else jumpTo(+b.dataset.to); });
+  const wire = () => $$('#goList [data-to]').forEach(b => b.onclick = () => { closeSheet(); const ln = +(b.dataset.ln || 0); if (ln) openReader(R.org, +b.dataset.to, true, ln); else jumpTo(+b.dataset.to, 'sec' in b.dataset && pageLines().size > 0); });   // a section in a work with numbered pages is listed by its page (Ang 1350)
   // what the box finds, in what is open only: the sections whose label or name holds it (an Ang or a number is in the label),
   // then its lines that hold it, each opening at its line
   $('#goQ').oninput = () => { const q = $('#goQ').value.trim(), latin = /[a-zA-Z]/.test(q), f = x => latin ? normL(x || '') : normD(x || ''), nq = f(q);
@@ -2153,11 +2160,10 @@ function renderLibrary(){
   // alert); a long press on the row opens About too
   const wrow = (w, big) => '<div class="lrow' + (big ? ' big' : '') + '"><button class="lw1" data-open-work="' + esc(w.work) + '">' + esc(TT(w.title)) + '</button>' +
     '<button class="lbk" data-about="' + esc(w.work) + '" aria-label="' + ST('library_work_row_about') + '"><svg><use href="#i-book"/></svg></button></div>';
-  // the library: one card per genre (the owner: the medium look), its name in Hindi (and in English when the app is in English),
+  // the library: one card per genre (the owner: the medium look), its name in the language chosen only,
   // "All N ›", and its first three works, the ones used most recently on this phone first; the name or "All N" opens the shelf
   const shelfCard = c => { const ws = recent(worksIn(c));
-    return '<li class="lcli"><div class="lcard"><div class="lchw"><button class="lch" data-node="' + esc(c.id) + '"><span class="lhi">' + esc(LANG() === 'pa' ? TT(c.title) : c.title.hi) + '</span>' +
-      (LANG() !== 'en' ? '' : '<span class="len">' + esc(c.title.en) + '</span>') + '</button>' +
+    return '<li class="lcli"><div class="lcard"><div class="lchw"><button class="lch" data-node="' + esc(c.id) + '"><span class="lhi">' + esc(TT(c.title)) + '</span></button>' +
       '<button class="lall" data-node="' + esc(c.id) + '">' + ST('library_all') + DEV(ws.length) + ' ›</button></div>' +
       ws.slice(0, 3).map(w => wrow(w)).join('') + '</div></li>'; };
   // a shelf's page: every shelf of works is a title (its name and how many) over a card of its works; a shelf that holds
@@ -2182,7 +2188,7 @@ function renderLibrary(){
       '<li class="lcli"><div class="lindex">' + kids.map(c => [c, sortName(TT(c.title))]).sort((x, y) => x[1].localeCompare(y[1], LANG())).map(([c]) =>
         '<button data-node="' + esc(c.id) + '"><span>' + esc(TT(c.title)) + '</span><span class="cnt">' + DEV(worksIn(c).length) + '</span></button>').join('') + '</div></li>';
   };
-  const sub = $('#libSub'); sub.textContent = libPath.length ? (LANG() !== 'en' ? '' : node.title.hi + ' · ') + works(worksIn(node).length) : '';   // in Hindi no English name (one interface language at a time); in English the Hindi name
+  const sub = $('#libSub'); sub.textContent = libPath.length ? works(worksIn(node).length) : '';   // the count alone: the name is the title (one interface language at a time)
   $('#libList').innerHTML = !libPath.length ? kids.filter(c => !shelfHidden(c.id)).map(shelfCard).join('') : isIndex ? index(node) :
     kids.every(c => c.work) ? group(node, '', null) :
     kids.map(c => holdsShelves(c) ? section(c, c.id) : c.work ? group(c, c.id, mixed ? (c.by || c.title) : null) : group(c, c.id, c.title)).join('');
@@ -2246,11 +2252,16 @@ function libSearch(q){
 // one search page for the whole app: opened from the library it finds works and shelves; from a work, its verses
 let SCOPE = 'text';
 // Searched from the reader, a work's search looks only in what the reader shows: its part (Bal Kand) or its day (Vishram 3),
-// or in a work read as one part, the section on screen (Namaskarashtak); a chip widens it to the whole work. From the
-// work's home it searches the whole work, as it always has.
-let SIN = null, SALL = false;
+// or in a work read as one part, the section on screen (Namaskarashtak); a chip widens it to the whole work. In a work with
+// numbered pages the page the footer names (Ang 1350) is a chip too, before the part's, and is the one chosen where the reader
+// was opened as a page (R.page). From the work's home it searches the whole work. SINS: the chips; SIN: the one chosen
+let SINS = [], SIN = null, SALL = false;
+function readerRanges(){
+  const n = pageAtTop(topVisibleItem()), s = n ? pageSpan(n) : null, p = readerRange();
+  return [s && Object.assign(s, {page: true, set: RG() ? RG().set : null, name: SECW() + ' ' + DEV(n)}), p].filter(Boolean);
+}
 function readerRange(){
-  if (RG()) return {set: RG().set, name: RNAME()};
+  if (RG()) return {a: 0, b: IT.length - 1, set: RG().set, name: RNAME()};
   if (R.a > 0 || R.b < IT.length - 1) return {a: R.a, b: R.b, name: R.org === 'k' ? KNAME(R.n) : VN(R.n)};
   const t = TOPICS.length > 1 && curSection(topVisibleItem()); return t ? {a: t.i, b: t.end, name: TT(t)} : null;
 }
@@ -2259,16 +2270,19 @@ function renderSIn(){ const el = $('#sIn');
     let n = {children: LIB}; LSIN.forEach(id => n = (n.children || []).find(x => x.id === id) || n);
     el.innerHTML = '<button class="chip' + (LALL ? '' : ' on') + '" data-in="part">' + esc(TT(n.title)) + '</button><button class="chip' + (LALL ? ' on' : '') + '" data-in="all">' + ST('search_library_whole') + '</button>';
     $$('#sIn .chip').forEach(c => c.onclick = () => { LALL = c.dataset.in === 'all'; renderSIn(); const q = $('#q').value; if (q.trim()) libSearch(q); }); return; }
-  el.hidden = !SIN; if (el.hidden) return;
-  el.innerHTML = '<button class="chip' + (SALL ? '' : ' on') + '" data-in="part">' + esc(SIN.name) + '</button><button class="chip' + (SALL ? ' on' : '') + '" data-in="all">' + ST('search_work_whole') + '</button>';
-  $$('#sIn .chip').forEach(c => c.onclick = () => { SALL = c.dataset.in === 'all'; renderSIn(); if ($('#q').value.trim()) runSearch(); }); }
-const inSearch = i => !SIN || SALL || (SIN.set ? SIN.set.has(i) : i >= SIN.a && i <= SIN.b);
+  el.hidden = !SINS.length; if (el.hidden) return;
+  el.innerHTML = SINS.map((s, n) => '<button class="chip' + (!SALL && s === SIN ? ' on' : '') + '" data-in="' + n + '">' + esc(s.name) + '</button>').join('') + '<button class="chip' + (SALL ? ' on' : '') + '" data-in="all">' + ST('search_work_whole') + '</button>';
+  $$('#sIn .chip').forEach(c => c.onclick = () => { SALL = c.dataset.in === 'all'; if (!SALL) SIN = SINS[+c.dataset.in]; renderSIn(); if ($('#q').value.trim()) runSearch(); }); }
+const inSearch = i => !SIN || SALL || (i >= SIN.a && i <= SIN.b && (!SIN.set || SIN.set.has(i)));
+// the lines of verse i that are in the page searched, [from, to), where the page begins or ends inside it; else null (all of them)
+const pageCut = i => { if (!SIN || SALL || !SIN.page || (i !== SIN.a && i !== SIN.b)) return null;
+  const x = i === SIN.a ? SIN.x : 0, y = i === SIN.b ? SIN.y : IT[i].v.length; return x > 0 || y < IT[i].v.length ? [x, y] : null; };
 function setScope(scope){ SCOPE = scope; const lib = scope === 'lib'; $('#scope').hidden = lib;
   $$('#scope .chip').forEach(c => { const l = c.dataset.scope; if (!['v', 'n'].includes(l)) c.hidden = !workKinds().includes({h: 'hi', e: 'en'}[l] || l); });   // a meaning's chip only where the work has that meaning (Gurbani has no Hindi)
   $('#q').placeholder = lib ? ST('search_library_placeholder') : ST('search_work_placeholder'); }
 function openSearch(scope, stay, fromReader){   // stay: only reset the page (the box was cleared), without another history entry
   setScope(scope); const lib = scope === 'lib';
-  if (!stay){ SIN = fromReader && !lib ? readerRange() : null; SALL = false; LSIN = lib && libPath.length ? libPath.slice() : null; LALL = false; } renderSIn();
+  if (!stay){ SINS = fromReader && !lib ? readerRanges() : []; SIN = (R.page ? SINS[0] : SINS.find(s => !s.page) || SINS[0]) || null; SALL = false; LSIN = lib && libPath.length ? libPath.slice() : null; LALL = false; } renderSIn();
   $('#q').value = '';
   $('#sRes').innerHTML = '<div class="empty">' + (lib ? ST('search_library_hint') : ST('search_work_hint')) + '</div>';
   if (!stay) show('search');
@@ -2437,7 +2451,7 @@ function renderHome(){
   $$('#orgList [data-group]').forEach(b => b.onclick = () => { const G = GROUP[b.dataset.group]; openReader(G.key, G.list[0]); });
   $$('#orgList [data-hund]').forEach(b => b.onclick = () => { const a = +b.dataset.hund, o = S.settings.atOpen = S.settings.atOpen || {}; if (o[W.id] === a) delete o[W.id]; else o[W.id] = a; save(); renderHome();
     const at = $('#orgList .angs'); if (at) at.scrollIntoView({block: 'nearest'}); });
-  $$('#orgList [data-at]').forEach(b => b.onclick = () => openReader('k', +b.dataset.at, true, +b.dataset.ln));   // an Ang opens in its part, at its first line (inside a verse that began on the page before)
+  $$('#orgList [data-at]').forEach(b => b.onclick = () => openReader('k', +b.dataset.at, true, +b.dataset.ln, true));   // an Ang opens in its part, at its first line (inside a verse that began on the page before)
   // a page that is also a work of its own (the Mānas's āratī, with its meanings and recording: vidhi.open) opens that work's reading
   $$('#orgList [data-page]').forEach(b => b.onclick = () => openPage(b.dataset.page));
   $$('#orgList [data-ppg]').forEach(b => b.onclick = ev => { ev.stopPropagation(); openPage(b.dataset.ppg, true); });
@@ -2547,23 +2561,26 @@ const LATF = {'क': 'k', 'ख': 'k', 'ग': 'g', 'घ': 'g', 'ङ': 'n', 'च':
   'त': 't', 'थ': 't', 'द': 'd', 'ध': 'd', 'प': 'p', 'फ': 'p', 'ब': 'b', 'भ': 'b', 'म': 'm', 'य': 'y', 'र': 'r', 'ल': 'l', 'स': 's', 'ह': 'h', 'अ': 'a', 'इ': 'i', 'उ': 'u', 'ॴ': ''};
 const flLat = fd => [...fd].map(c => LATF[c] != null ? LATF[c] : c).join('');
 // one search scope per meaning language (h, e, and the code of any other: pa); Latin script is searched as Latin
-const idxMean = (r, it) => { const h = SRC.hi && SRC.hi.m[it.id], e = SRC.en && SRC.en.m[it.id]; r.h = fD(h ? h[0] : '').join(' '); r.e = normL(e ? e[0] : '');
-  MK().forEach(k => { if (k !== 'hi' && k !== 'en'){ const x = SRC[k] && SRC[k].m[it.id]; r[k] = fD(x ? x[0] : '').join(' '); } }); return r; };
-function buildIdx(){ FOLDPA = W.lang === 'pa'; IDX = IT.map((it, i) => { const vw = fD(it.v.join(' ')), tw = fL((it.t || []).join(' ')), r = {vw, v: vw.join(''), tw, t: tw.join(''), ts: tw.map(w => w.replace(FOLDPA ? /[aiu]/g : /a/g, '')), sk: skel(tw), skl: (it.t || []).map(l => skel(fL(l))), fd: it.v.map(flLine)}; r.fl = r.fd.map(flLat); return idxMean(r, it); }); IDX.w = idxKey(); }
+// cut: only these lines of the verse, [from, to) (pageCut), where the meaning is given line by line
+const meanText = (k, id, cut) => { const s = SRC[k], m = s && s.m[id], p = cut && m && s.p && s.p[id]; return !m ? '' : Array.isArray(p) ? p.slice(cut[0], cut[1]).filter(Boolean).join(' ') : m[0]; };
+const idxMean = (r, it, cut) => { r.h = fD(meanText('hi', it.id, cut)).join(' '); r.e = normL(meanText('en', it.id, cut));
+  MK().forEach(k => { if (k !== 'hi' && k !== 'en') r[k] = fD(meanText(k, it.id, cut)).join(' '); }); return r; };
+const idxOf = (it, cut) => { const c = l => cut ? (l || []).slice(cut[0], cut[1]) : l || [], V = c(it.v), L = c(it.t), vw = fD(V.join(' ')), tw = fL(L.join(' ')), r = {vw, v: vw.join(''), tw, t: tw.join(''), ts: tw.map(w => w.replace(FOLDPA ? /[aiu]/g : /a/g, '')), sk: skel(tw), skl: L.map(l => skel(fL(l))), fd: V.map(flLine)}; r.fl = r.fd.map(flLat); return idxMean(r, it, cut); };
+function buildIdx(){ FOLDPA = W.lang === 'pa'; IDX = IT.map(it => idxOf(it)); IDX.w = idxKey(); }
 const scopes = new Set(['v', 'h', 'e', 'n', 'pa']);
 $$('#scope .chip').forEach(c => c.onclick = () => { const s = c.dataset.scope; if (scopes.has(s)) scopes.delete(s); else scopes.add(s); c.classList.toggle('on'); runSearch(); });
 let sT; $('#q').addEventListener('input', () => { clearTimeout(sT); sT = setTimeout(runSearch, 250); });
 // a verse found by its sound (ਹਰ ਹਰ ਨਾਮ for ਹਰਿ ਹਰਿ ਨਾਮੁ): its lines from the one holding most of the words typed
 // the line it is found at (a result opens there: the owner, a long shabad is hard to search by eye): the line typed as it
 // is, else, in Roman letters, the line (with the next) whose consonants hold it, else the line holding most of its words
-function bestLine(i, q, latin){ const qs = latin ? fL(q) : fD(q), v = IT[i].v, t = IT[i].t || [], nq = latin ? '' : normD(q);
-  if (nq){ const n = v.findIndex(l => normD(l).includes(nq)); if (n >= 0) return n; }
-  if (latin){ const qk = skel(qs), sl = IDX[i].skl, kk = Math.floor(qk.length / 5); if (qk.length >= 5) for (let n = 0; n < sl.length; n++) if (near(qk, sl[n] + (sl[n + 1] || ''), kk) <= kk && near(qk.slice(0, 4), sl[n], 0) === 0) return n; }
-  let best = 0, bs = -1; v.forEach((l, n) => { const sc = wordsIn(qs, latin ? fL(t[n] || '') : fD(l)); if (sc > bs){ bs = sc; best = n; } }); return best; }
+function bestLine(i, q, latin){ const qs = latin ? fL(q) : fD(q), v = IT[i].v, t = IT[i].t || [], nq = latin ? '' : normD(q), [A, B] = pageCut(i) || [0, v.length];   // within the page searched
+  if (nq){ const n = v.findIndex((l, n) => n >= A && n < B && normD(l).includes(nq)); if (n >= 0) return n; }
+  if (latin){ const qk = skel(qs), sl = IDX[i].skl, kk = Math.floor(qk.length / 5); if (qk.length >= 5) for (let n = A; n < sl.length && n < B; n++) if (near(qk, sl[n] + (n + 1 < B && sl[n + 1] || ''), kk) <= kk && near(qk.slice(0, 4), sl[n], 0) === 0) return n; }
+  let best = A, bs = -1; v.forEach((l, n) => { if (n < A || n >= B) return; const sc = wordsIn(qs, latin ? fL(t[n] || '') : fD(l)); if (sc > bs){ bs = sc; best = n; } }); return best; }
 function bestLines(i, q, latin){ return IT[i].v.slice(bestLine(i, q, latin)).join(' । '); }
 // the line of a meaning given line by line that holds what was typed (else 0: the verse's first line)
-function meanLine(i, kind, q){ const m = kind && mean(kind, i), nq = /[a-zA-Z]/.test(q) ? normL(q) : normD(q); if (!m || !Array.isArray(m.p)) return 0;
-  const n = m.p.findIndex(x => (/[a-zA-Z]/.test(q) ? normL(x || '') : normD(x || '')).includes(nq)); return n > 0 ? n : 0; }
+function meanLine(i, kind, q){ const m = kind && mean(kind, i), nq = /[a-zA-Z]/.test(q) ? normL(q) : normD(q); const [A, B] = pageCut(i) || [0, Infinity]; if (!m || !Array.isArray(m.p)) return A;
+  const n = m.p.findIndex((x, n) => n >= A && n < B && (/[a-zA-Z]/.test(q) ? normL(x || '') : normD(x || '')).includes(nq)); return n > A ? n : A; }
 // a result's preview, from the line found, with every word that answers what was typed in saffron (the owner: to find at a
 // glance the words typed): a word typed whole or begun, a letter off, its short vowels spelt otherwise, or words typed apart
 // that the text joins (pavan tanay, पवनतनय); typed in Roman letters, the verse's word whose Roman is so (by the verse's own
@@ -2589,6 +2606,14 @@ function snip(text, q, latin, cx){ cx = cx || {}; const src = text; const low = 
       vw.forEach((t, j) => rom.push(vw.length === tw.length ? tw[j] : null)); });
     const qs = fL(q); let w = 0; keys = toks.map((t, n) => n % 2 && isWord(t) ? wordHit(rom[w++], qs) : false); }
   else { const qs = fD(q); keys = toks.map((t, n) => n % 2 && wordHit(fD(t)[0], qs)); }
+  // a meaning's preview shows the words found (the owner: it began at the meaning's start, the words typed further on): where
+  // most of the different words lit stand within a preview's length, the first such place; where no word is lit (what was typed
+  // is only the beginning or the inside of a longer word), that word is lit
+  if (cx.mean){ const w0 = latin ? normL(q).split(/[^a-z0-9']+/).filter(Boolean)[0] : fD(q)[0], sound = t => latin ? normL(t) : fD(t).join('');
+    if (w0 && !keys.some(Boolean)){ const at = f => toks.findIndex((t, n) => n % 2 && f(sound(t))), n0 = at(t => t.startsWith(w0)), n1 = n0 >= 0 ? n0 : at(t => t.includes(w0)); if (n1 >= 0) keys[n1] = true; }
+    let o = 0, best = 0; const L = []; toks.forEach((t, n) => { if (keys[n]) L.push([o, sound(t)]); o += t.length; });
+    L.forEach(([s], j) => { const c = new Set(L.slice(j).filter(x => x[0] < s + 100).map(x => x[1])).size; if (c > best){ best = c; p = s; } });
+    if (best){ a = p < 60 ? 0 : src.indexOf(' ', p - 40) + 1; if (a > p) a = p; b = Math.min(src.length, a + 160); } }
   // the words in view, each marked or not; the cut falls between words
   let out = '', pos = 0; toks.forEach((t, n) => { const e = pos + t.length, from = Math.max(a, pos), to = Math.min(b, e); pos = e; if (to <= from) return;
     const part = esc(t.slice(from - (e - t.length), to - (e - t.length))); out += keys[n] ? '<mark>' + part + '</mark>' : part; });
@@ -2615,7 +2640,7 @@ function numQuery(q){
   return {c: m[2] + m[3], base: m[2], ty, word: !!word};
 }
 function numHits(Q, hits){
-  const v = i => (IT[i].v || []).map(l => l.trim()).join(' '), add = i => hits.push([hits.length, i, ST('search_work_verse'), v(i), false]);
+  const v = i => (IT[i].v || []).map(l => l.trim()).join(' '), add = i => hits.push([hits.length, i, ST('search_work_verse'), v(i), false]); let pl = null;   // pl: a page's number: the line its first verse is opened at
   const all = IT.map((it, i) => i).filter(i => vNum(CIT(IT[i]))), K = {}; all.forEach(i => { K[i] = CKEY(CIT(IT[i])); });
   const find = ty => { const ok = i => !ty || ty.includes(IT[i].y);
     // the number itself, and where only digits were typed its lettered forms too (3 → 3क, 3ख); 13a → 13अ
@@ -2630,11 +2655,11 @@ function numHits(Q, hits){
   if (bare && Q.c !== Q.base){ const ex = all.filter(i => K[i] === Q.c); if (ex.length) got = ex; }
   const atV = GROUPINGS.find(v => v.at && W.cite && W.cite.sec && TT(v.name) === TT(W.cite.sec));
   if (bare && atV && !Q.base.includes('.') && Q.c === Q.base && +Q.base >= 1 && +Q.base <= atV.at.length){
-    const first = ID[atV.at[+Q.base - 1]]; got = [first].concat(IT.map((x, i) => i).filter(i => i !== first && SNUM(IT[i].s) === Q.base)); }
+    const first = ID[atV.at[+Q.base - 1]]; pl = (atV.line || [])[+Q.base - 1] || 0; got = [first].concat(IT.map((x, i) => i).filter(i => i !== first && SNUM(IT[i].s) === Q.base)); }
   // a work counted by sections with no verse cited alone (the Valmiki: Sarga 15): a bare number opens that section in each part
   if (!got.length && bare && !Q.ty.length){ const seen = new Set(); got = inSec.filter(i => SNUM(IT[i].s) === Q.base && !seen.has(IT[i].p) && seen.add(IT[i].p)); }
   if (!got.length && bare) got = find(null);
-  got.forEach(add);
+  got.forEach(add); if (pl != null && hits.length){ hits.page = true; hits[0].ln = pl; }
 }
 function runSearch(){
   if (SCOPE === 'lib'){ const q = $('#q').value; if (q.trim()) libSearch(q); else openSearch('lib', true); return; }
@@ -2651,13 +2676,15 @@ function runSearch(){
   const flq0 = !num && scopes.has('v') ? flQuery(q, latin) : '';
   // English: the words that carry the meaning, as singulars; all of them, or most where three or more were typed
   const ewAll = latin ? nq.split(/[^a-z']+/).filter(Boolean) : [], ew0 = ewAll.filter(w => !ESTOP.has(w)), ew = (ew0.length ? ew0 : ewAll).map(estem), eNeed = ew.length >= 3 ? ew.length - Math.max(1, Math.floor(ew.length / 3)) : ew.length;
+  const eStart = new RegExp('(^|[^a-z0-9])' + nq.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
   const eHas = (t, n) => ew.filter(w => t.includes(w)).length >= n;
   const meanK = MK().filter(k => k !== 'hi' && k !== 'en' && scopes.has(k)), hits = [];
-  // a meaning holding what was typed: as it stands (how 0), every word (1), or most of them (2)
-  const mean = (x, how) => { const qm = qs.join(' '); if (!latin){ const ok = t => how === 0 ? t.includes(qm) : how === 1 ? allIn(qs, t.split(' ')) : wordsIn(qs, t.split(' ')) >= need;
-      if (scopes.has('h') && x.h && ok(x.h)) return ['h', ST('common_hindi_meaning'), SRC.hi.m[IT[x.i].id][0], false];
-      for (const m of meanK) if (x[m] && ok(x[m])) return [m, LBM(m), SRC[m].m[IT[x.i].id][0], false]; }
-    else if (scopes.has('e') && x.e && (how === 0 ? x.e.includes(nq) : how === 1 ? eHas(x.e, ew.length) : ew.length >= 3 && eHas(x.e, eNeed))) return ['e', ST('common_english_meaning'), SRC.en.m[IT[x.i].id][0], true];
+  // a meaning holding what was typed: as it stands from the start of a word (how 0), every word (1), most of them (2), or
+  // only inside another word (3: मन in कामना, art in earth)
+  const mean = (x, how) => { const qm = qs.join(' '); if (!latin){ const ok = t => how === 0 ? (' ' + t).includes(' ' + qm) : how === 3 ? t.includes(qm) : how === 1 ? allIn(qs, t.split(' ')) : wordsIn(qs, t.split(' ')) >= need;
+      if (scopes.has('h') && x.h && ok(x.h)) return ['h', ST('common_hindi_meaning'), meanText('hi', IT[x.i].id, pageCut(x.i)), false];
+      for (const m of meanK) if (x[m] && ok(x[m])) return [m, LBM(m), meanText(m, IT[x.i].id, pageCut(x.i)), false]; }
+    else if (scopes.has('e') && x.e && (how === 0 ? eStart.test(x.e) : how === 3 ? x.e.includes(nq) : how === 1 ? eHas(x.e, ew.length) : ew.length >= 3 && eHas(x.e, eNeed))) return ['e', ST('common_english_meaning'), meanText('en', IT[x.i].id, pageCut(x.i)), true];
     return null; };
   FOLDPA = W.lang === 'pa';
   // What was typed comes first, in this order: the verse holding it as it stands, whole words before a word begun (0–0.2);
@@ -2669,7 +2696,7 @@ function runSearch(){
   const add = (r, i, lab, text, lat, t) => { const h = [r, i, lab, text, lat]; h.t = t; hits.push(h); };
   if (num){ numHits(num, hits); hits.forEach(h => h.t = true); }   // a number: the doha of that number (or a chaupai under it), not the digits in the text
   else if (qj) for (let i = 0; i < IT.length; i++){
-    const x = IDX[i]; x.i = i; const vt = latin ? x.t : x.v, vw = latin ? x.tw : x.vw, V = scopes.has('v') && vt;
+    const cut = pageCut(i), x = cut ? idxOf(IT[i], cut) : IDX[i]; x.i = i; const vt = latin ? x.t : x.v, vw = latin ? x.tw : x.vw, V = scopes.has('v') && vt;
     const d = V ? near(qj, vt, k) : k + 1, al = d === 0 ? aligned(vw, vt, qj) : 0, sc = V && qs.length > 1 ? wordsIn(qs, vw) : 1;
     // the short vowels spellings drop or add are what was typed too, with them left out of both: in Roman letters the a a
     // compound keeps between its words (pavanatanaya for pavan tanay); in Devanagari and Gurmukhi a short i or u inside a word
@@ -2690,7 +2717,8 @@ function runSearch(){
     // near spellings: a near match that holds few of the words typed is chance; the closer and the more words, the higher
     if (V && d <= k && (qs.length < 2 || sc >= qs.length / 2)){ add(4 + d - sc / 100, i, ST('search_work_verse'), IT[i].v.join(' । '), false, false); continue; }
     const sw = qs.length >= 2 && scopes.has('v') && vw.length ? wordsIn(qs, vw) : 0; if (sw && sw >= need - .25){ add(4 + k + 3 - sw / 100, i, ST('search_work_verse'), IT[i].v.join(' । '), false, false); continue; }
-    m = (qs.length >= 2 || ew.length >= 3) && mean(x, 2); if (m) add(4 + k + 4, i, m[1], m[2], m[3], false);
+    m = (qs.length >= 2 || ew.length >= 3) && mean(x, 2); if (m){ add(4 + k + 4, i, m[1], m[2], m[3], false); continue; }
+    m = mean(x, 3); if (m) add(4 + k + 5, i, m[1], m[2], m[3], false);
   }
   // first letters (one word of three or more letters, or letters with spaces between, without vowel signs): a line beginning
   // with them comes first in Gurbani, where they are the usual way to look a line up, and elsewhere after the verses holding
@@ -2698,31 +2726,31 @@ function runSearch(){
   // six letters or more may be one letter off (ਸਤਿਗੁਰੂ typed sg, a word missed): a line beginning so, after the exact ones; a verse
   // already found another way is found here instead when this puts it higher. First letters are typed on purpose: never near
   const flq = flq0, fk = flq.length >= 6 ? 1 : 0;
-  if (flq){ const seen = new Map(hits.map((h, n) => [h[1], n])); for (let i = 0; i < IT.length; i++){ const ls = latin ? IDX[i].fl : IDX[i].fd; let at = -1, k0 = -1;
+  if (flq){ const seen = new Map(hits.map((h, n) => [h[1], n])); for (let i = 0; i < IT.length; i++){ const cut = pageCut(i), ls = (l => cut ? l.slice(cut[0], cut[1]) : l)(latin ? IDX[i].fl : IDX[i].fd); let at = -1, k0 = -1;
     for (let n = 0; n < ls.length; n++){ const p = ls[n].indexOf(flq); if (p === 0){ at = n; k0 = 0; break; } if (p > 0 && at < 0) at = n; }
     if (at < 0 && fk) for (let n = 0; n < ls.length; n++){ const t = ls[n] + (ls[n + 1] || ''); if (t[0] === flq[0] && near(flq, t.slice(0, flq.length + fk), fk) <= fk){ at = n; k0 = 1; break; } }
-    if (at < 0) continue;
+    if (at < 0) continue; if (cut) at += cut[0];
     const r = k0 === 0 ? (FOLDPA && flq.length >= 4 ? -2 : .5) : k0 === 1 ? (FOLDPA ? -1 : .7) : 1.5, h = [r, i, ST('search_work_first_letter'), IT[i].v.slice(at, at + 2).join(' । '), false, at]; h.t = true;
     if (!seen.has(i)) hits.push(h); else if (hits[seen.get(i)][0] > r) hits[seen.get(i)] = h; } }
   const kept = hits.filter(h => inSearch(h[1])); kept.sort((a, b) => a[0] - b[0] || a[1] - b[1]);
   const MKIND = {[ST('common_hindi_meaning')]: 'hi', [ST('common_english_meaning')]: 'en'}; MK().forEach(m => { if (m !== 'hi' && m !== 'en') MKIND[LBM(m)] = m; });
   // every verse shown from the line found, in whatever script it was typed (the owner: a long shabad is hard to search by eye)
-  const row = r => r[1] === ST('search_work_verse') ? ((ln => [r[0], r[1], sv(IT[r[0]].v.slice(ln).join(' । ')), r[3], ln])(bestLine(r[0], q, latin)))
+  const row = r => r[1] === ST('search_work_verse') ? ((ln => [r[0], r[1], sv(IT[r[0]].v.slice(ln).join(' । ')), r[3], ln])(r.ln != null ? r.ln : bestLine(r[0], q, latin)))
     : r[4] != null ? r : [r[0], r[1], r[2], r[3], meanLine(r[0], MKIND[r[1]], q)];
   const typed = kept.filter(h => h.t), nearH = typed.length ? kept.filter(h => !h.t) : [];
-  const res = (typed.length ? typed : kept).slice(0, 300).map(h => row(h.slice(1))), resN = nearH.slice(0, 300).map(h => row(h.slice(1)));
+  const res = (typed.length ? typed : kept).slice(0, 300).map(h => row(Object.assign(h.slice(1), {ln: h.ln}))), resN = nearH.slice(0, 300).map(h => row(h.slice(1)));
   if (scopes.has('n')) for (const p of SHOWN()) for (const k in p.notes){ if (!k.startsWith(W.id + ':')) continue; const i = ID[k.slice(W.id.length + 1)]; if (i == null || !inSearch(i)) continue; p.notes[k].forEach(n => { if ((latin ? normL(n.t) : normD(n.t)).includes(nq)) res.push([i, ST('search_work_note'), n.t, latin, 0]); }); }
   const note = loading ? '<p class="small muted sload">' + ST('search_work_loading') + '</p>' : '';
   // the parts and the groups (the Granth's raags and writers) named by what was typed open from the top of the results
   const jumps = num || SIN && !SALL ? [] : nameHits(q, latin), jl = jumps.map(j => '<button class="jmp" data-jump="' + j.key + '"><div class="where">' + esc(j.kind) + '</div><div class="snip"><b>' + esc(j.name) + '</b> ›</div></button>').join('');
-  const rowH = r => '<button class="res" data-i="' + r[0] + '" data-ln="' + (r[4] || 0) + '"><div class="where">' + esc(itemLabel(r[0])) + (r[1] === ST('search_work_verse') ? '' : ' · ' + esc(r[1])) + '</div><div class="snip' + (r[3] ? ' lat' : '') + '">' + snip(r[2], q, r[3], {i: r[0], ln: r[4] || 0, fl: r[1] === ST('search_work_first_letter') ? flq0 : '', lat: latin}) + '</div></button>';
+  const rowH = r => '<button class="res" data-i="' + r[0] + '" data-ln="' + (r[4] || 0) + '"><div class="where">' + esc(itemLabel(r[0])) + (r[1] === ST('search_work_verse') ? '' : ' · ' + esc(r[1])) + '</div><div class="snip' + (r[3] ? ' lat' : '') + '">' + snip(r[2], q, r[3], {i: r[0], ln: r[4] || 0, fl: r[1] === ST('search_work_first_letter') ? flq0 : '', lat: latin, mean: !!MKIND[r[1]]}) + '</div></button>';
   // the near spellings, when what was typed is found too: one row at the end that opens them in place
   const nearRow = resN.length ? '<button class="nearmore" id="nearMore">' + DEV(resN.length) + (resN.length >= 300 ? '+' : '') + ST('search_work_near_suffix') + ' ›</button><div id="nearList" hidden></div>' : '';
   const list = jl + (res.length ? '<p class="small muted">' + DEV(res.length) + (res.length >= 300 ? '+' : '') + ST('search_work_result_suffix') + '</p>' + res.map(rowH).join('') + nearRow : jl ? '' : '<div class="empty">' + ST('search_work_nothing_found') + '</div>');
   // a part's meanings arriving while the same results show: only the note changes, so a result being tapped stays in place
   if (box._list === list && box._first && box.contains(box._first)){ const n = box.querySelector('.sload'); if (loading && !n) box.insertAdjacentHTML('afterbegin', note); else if (!loading && n) n.remove(); return; }
   box.innerHTML = note + list; box._list = list; box._first = box.querySelector('.res, .empty');
-  const wireRes = () => $$('#sRes .res[data-i]').forEach(b => b.onclick = () => openReader(readOrg(), +b.dataset.i, true, +b.dataset.ln));   // at the line found (the owner)
+  const wireRes = () => $$('#sRes .res[data-i]').forEach(b => b.onclick = () => openReader(readOrg(), +b.dataset.i, true, +b.dataset.ln, !!hits.page || !!SIN && !SALL && !!SIN.page));   // at the line found (the owner); found by a page's number, or in a page, it is that page that is read
   wireRes(); const nm = $('#nearMore'); if (nm) nm.onclick = () => { const l = $('#nearList'); l.innerHTML = resN.map(rowH).join(''); l.hidden = false; nm.remove(); wireRes(); };
   $$('#sRes [data-jump]').forEach(b => b.onclick = () => { const k = b.dataset.jump; if (GROUP[k]) openReader(k, GROUP[k].list[0]); else openReader('k', PARTS[+k.slice(5)].a); });
 }
@@ -2859,7 +2887,7 @@ function renderSettings(){   // the "More settings" page: the rare things only �
   const sr = W ? MK().map(k => pick(k, LBM(k))).join('') + pairPick() + cmRows + pick('au', ST('common_recording'), true) +
       Object.values(W.sources || {}).flat().filter(o => o.personal).map(o => '<div class="acts"><button class="btn ghost" data-prm="' + esc(o.id) + '">' + ST('settings_source_remove') + esc(TT(o.title)) + '</button></div>').join('') : '';
   let h = '<h2>' + ST('settings_reading_title') + '</h2>' + rd +
-    (sr ? '<h2>' + ST('settings_source_title') + '</h2><p class="srcof">' + esc(TT(W.title)) + '</p>' + sr : '') +
+    (sr ? '<h2>' + ST('settings_source_title') + '</h2>' + sr : '') +
     timingHTML() +
     '<h2>' + ST('settings_help') + '</h2><div class="acts"><a class="btn ghost" href="privacy.html" target="_blank" rel="noopener">' + ST('settings_privacy') + '</a><button class="btn ghost" id="sContact">' + ST('contact_title') + '</button></div>' +
     '<div style="height:50px"></div>';

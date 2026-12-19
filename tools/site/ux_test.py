@@ -1590,7 +1590,7 @@ async def main():
             const G = RG(), only = () => [...document.querySelectorAll('#rBody .verse')].every(v => G.set.has(+v.dataset.i)), o1 = only();
             for (let n = 0; n < 6; n++){ window.scrollTo(0, document.body.scrollHeight); ensure(); await new Promise(r => setTimeout(r, 100)); }
             const o2 = only(), shown = document.querySelectorAll('#rBody .verse').length;
-            openSearch('text', false, true); const chip = document.querySelector('#sIn .chip').textContent;
+            openSearch('text', false, true); const chip = document.querySelector('#sIn .chip.on').textContent;
             show('home'); WS().org = 'ang'; S.settings.atOpen = {}; renderHome(); document.querySelector('[data-hund="601"]').click();
             [...document.querySelectorAll('#orgList [data-at]')][7].click(); await new Promise(r => setTimeout(r, 400));
             const ang = [R.org, !!document.getElementById('v' + ID['607.3'])]; WS().org = 'k'; S.settings.atOpen = {}; save();
@@ -1641,6 +1641,41 @@ async def main():
             updateHeader(); const f109 = $('#rMid .ml').textContent; WS().org = 'k'; S.settings.atOpen = {}; save();
             return {txt: p && p.textContent, top, f110, f109}; })()""")
         check('Sri Guru Granth Sahib: an Ang that begins inside a verse opens at its first line, and the footer names the page of the line at the top', ap['txt'] and ap['txt'].startswith('ਸੇਵਾ ਸੁਰਤਿ') and ap['top'] is not None and 0 <= ap['top'] <= 30 and ap['f110'].startswith('Ang 110') and ap['f109'].startswith('Ang 109'), ap)
+        # an Ang found by its number opens at its own first line (the footer names it), and the search from there looks in that Ang only, its
+        # lines of a shabad that begins or ends on another Ang too; the raag and the whole work are a chip away; a raag opened is searched as a raag
+        an = await ev("""(async () => { const z = ms => new Promise(r => setTimeout(r, ms)), chips = () => $$('#sIn .chip').map(c => c.textContent + (c.classList.contains('on') ? '*' : ''));
+            const go = async q => { $('#q').value = q; runSearch(); await z(80); const nm = $('#nearMore'); if (nm) nm.click(); return $$('#sRes .res').map(b => [+b.dataset.i, +b.dataset.ln]); };
+            await openWork('guru-granth-sahib', true); await Promise.all([1349, 1350].map(n => loadPart(IT[ID[n + '.1']].p))); const foot = [];
+            for (const n of [1350, 110, 14]){ show('home'); $('#hSearch').click(); await go('Ang ' + n); $('#sRes .res').click(); await z(300); foot.push($('#rMid .ml').textContent.replace(' ▾', '')); }
+            show('home'); $('#hSearch').click(); await go('1350'); $('#sRes .res').click(); await z(300); $('#rSearch').click(); const c1 = chips();
+            const s = pageSpan(1350), inside = h => h.length > 0 && h.every(([i, l]) => (i > s.a || i === s.a && l >= s.x) && (i < s.b || i === s.b && l < s.y));
+            const own = await go(IT[s.a].v[s.x]), other = await go(IT[s.a].v[1]), many = inside(await go('ਹਰਿ')), mean = inside(await go('Lord')), fl = await go(flLine(IT[s.b].v[s.y]).slice(0, 5));
+            $$('#sIn .chip')[1].click(); await z(80); const raag = (await go(IT[s.a].v[1])).some(([i]) => i === s.a), c2 = chips();
+            $$('#sIn .chip')[0].click(); await z(80); await go('ਬੇਦ'); $('#sRes .res').click(); await z(300); $('#rSearch').click(); const c3 = chips();
+            history.back(); await z(500); $('#rSearch').click(); const c4 = chips();
+            show('home'); openReader('k', PARTS[IT[s.a].p].a); await z(300); $('#rSearch').click(); const c5 = chips();
+            show('home'); openReader('k', PARTS[IT[s.a].p].a); await z(300); sectionSheet(); $('#goQ').value = '1350'; $('#goQ').oninput(); $('#goList [data-to]').click(); await z(300); $('#rSearch').click(); const c6 = chips();
+            return {foot, c1, own: own.some(([i, l]) => i === s.a && l === s.x), other: other.every(([i, l]) => i !== s.a || l >= s.x), many, mean, fl: !fl.length || inside(fl), raag, c2, c3, c4, c5, c6}; })()""")
+        angc = ['Ang 1350*', 'Raag Prabhati', 'Whole work']
+        check('an Ang found by its number opens at its own line; search from an Ang looks in that Ang, a chip widens it to the raag; a raag opened is searched as the raag',
+              an['foot'] == ['Ang 1350', 'Ang 110', 'Ang 14'] and all(an[k] for k in ('own', 'other', 'many', 'mean', 'fl', 'raag')) and an['c1'] == an['c3'] == an['c4'] == an['c6'] == angc and an['c2'] == ['Ang 1350', 'Raag Prabhati*', 'Whole work'] and an['c5'][1:] == ['Raag Prabhati*', 'Whole work'], an)
+        # a meaning found shows the words typed in its preview; one holding them only inside another word (art in earth) is a near spelling, after the rest
+        mpv = await ev("""(async () => { const z = ms => new Promise(r => setTimeout(r, ms)), o = {};
+            await openWork('bhagavad-gita', true); show('home');
+            for (const q of ['art', 'मन', 'desire', 'कर्म', 'lord of the senses']){ $('#hSearch').click(); $('#q').value = q; runSearch(); await z(80);
+              const M = $$('#sRes .res').filter(b => /meaning/.test(b.querySelector('.where').textContent)); o[q] = {n: M.length, unlit: M.filter(b => !b.querySelector('mark')).length, inside: M.some(b => /^(Pārtha|earth|heart|कामना)/.test((b.querySelector('mark') || {}).textContent || '')), near: !!$('#nearMore')}; show('home'); }
+            return o; })()""")
+        check('a meaning found shows the words typed, lit; words holding them only inside (earth for art) fold into the near spellings',
+              all(v['unlit'] == 0 and not v['inside'] for v in mpv.values()) and mpv['desire']['n'] > 20 and mpv['मन']['near'], mpv)
+        # a verse said from another text (the Purusha Suktam's mantra 17, sung before the Narayana Suktam) is named by that text in the
+        # footer, the list and its place; Sources does not name the work; a drawer's header and handle stay while its text scrolls
+        nks = await ev("""(async () => { const z = ms => new Promise(r => setTimeout(r, ms)); await openWork('narayana-suktam', true); show('home'); openReader('k', ID.m17); await z(300);
+            const f = $('#rMid .ml').textContent, p = itemLabel(ID.m17), m = document.getElementById('v' + ID.m17).textContent + SRC.hi.m.m17[0].replace(/[०-९]/g, c => '०१२३४५६७८९'.indexOf(c)); sectionSheet(); await z(300); const rows = $$('#goList .sr').map(x => x.textContent); closeSheet(); await z(300);
+            await openWork('japji-sahib', true); show('home'); show('settings'); const src = !!document.querySelector('#setBody .srcof'); show('home'); aboutWork('guru-granth-sahib'); await z(400);
+            const at = () => ['.grab', '.shead', '#abShare'].map(s => Math.round(document.querySelector('#sheet ' + s).getBoundingClientRect().top)), a = at(), b = [4, 13, 120].map(y => { $('#sheet').scrollTop = y; return at(); }), sc = $('#sheet').scrollTop; closeSheet(); await z(300);
+            return {f, p, m, rows, src, sc, still: b.every(x => JSON.stringify(x) === JSON.stringify(a)), a, b}; })()""")
+        check("the Narayana Suktam's opening is named Purusha Suktam, never Mantra 17 before Mantra 1; Sources does not name the work; a drawer's header stays as it scrolls",
+              nks['f'].startswith('Purusha Suktam') and nks['p'].endswith('Purusha Suktam · Mantra') and '17' not in nks['m'] and nks['rows'][1:3] == ['Purusha Suktam', 'Mantra 1–6'] and not nks['src'] and nks['sc'] > 100 and nks['still'], nks)
         # the progress bar runs over the reading being heard (the owner), however the recording is cut: Salok Mahala 9, a video of
         # its own, once over its 57 saloks (not per salok); the Gita's one video starts again at 0% at each chapter; the Manas's
         # Bal Kand, six videos, once over all six; a day of a parayan (Navah day 7: four kandas; Masa day 1: inside Bal Kand) once
@@ -1869,13 +1904,16 @@ async def main():
             const w = [...IT[1].v.join(' ').split(/\\s+/)].find(x => { const g = lookup(x, W.lang); return g && !g.none && g.hi; }); if (!w){ r.push(null); continue; } wordSheet(w, null, W.lang); await new Promise(r => setTimeout(r, 200));
             r.push([...document.querySelectorAll('#sheetBody dl.kv dt')].map(d => d.textContent).some(t => t === 'Hindi' || t === 'हिंदी')); closeSheet(); } return r; })()""")
         check('a word\'s meaning shows only the languages the work has meanings in: no Hindi in Kirtan Sohila, Hindi in the Hanuman Chalisa', wl == [False, True], wl)
-        # Hindi looks as large as English (the owner): the Devanagari of NSDev is drawn 20% larger; the verses use NSDevV, unscaled
+        # Hindi and Punjabi look as large as English, and as each other, on every page alike (the owner): the Devanagari is drawn 10%
+        # larger, the wider Gurmukhi 5%, in one family (NSDev); the verses use NSDevV, unscaled
         hs2 = await ev("""(async () => { await openWork('sannyasa-suktam', true); openReader('k', 0); await new Promise(r => setTimeout(r, 500));
-            const f = [...document.fonts].filter(x => x.family.replace(/['"]/g, '') === 'NSDev' && x.unicodeRange.includes('U+900')).map(x => x.sizeAdjust);
-            const g = [...document.fonts].filter(x => x.family.replace(/['"]/g, '') === 'NSDevR' && x.unicodeRange.includes('U+900')).map(x => x.sizeAdjust), fam = q => { const e = document.querySelector(q); return e ? getComputedStyle(e).fontFamily.replace(/['"]/g, '').split(',')[0].trim() : ''; };
-            const sheets = fam('#sheet'); wordSheet(document.querySelector('#rBody .vtext .w').textContent); const ws = fam('#sheetBody'); closeSheet(); return [f.length > 0 && f.every(a => a === '120%'), fam('#rBody .vtext'), g.length > 0 && g.every(a => a === '110%'), fam('#pages'), sheets, fam('body'), ws]; })()""")
-        check('beside a verse Hindi and Punjabi are drawn 10% larger (NSDevR, 110%), and on a tapped word\'s sheet, everywhere else 20% (NSDev)', hs2[2] and hs2[3] == 'NSDevR' and hs2[4] == hs2[5] == 'NSDev' and hs2[6] == 'NSDevR', hs2)
-        check('Hindi drawn 20% larger (NSDev Devanagari size-adjust 120%); the verse keeps its size (Vedic or NSDevV first)', hs2[0] and hs2[1] in ('Vedic', 'NSDevV'), hs2)
+            const adj = u => [...new Set([...document.fonts].filter(x => ['NSDev', 'Literata'].includes(x.family.replace(/['"]/g, '')) && x.unicodeRange.includes(u)).map(x => x.sizeAdjust))], fam = q => { const e = document.querySelector(q); return e ? getComputedStyle(e).fontFamily.replace(/['"]/g, '').split(',')[0].trim() : ''; };
+            const sheets = fam('#sheet'); wordSheet(document.querySelector('#rBody .vtext .w').textContent); const ws = fam('#sheetBody'); closeSheet(); return [adj('U+900'), adj('U+A00'), fam('#rBody .vtext'), [...new Set([fam('#pages'), sheets, fam('body'), ws])], [...document.fonts].filter(x => x.family.replace(/['"]/g, '') === 'NSDev' && /^U\\+0+-/i.test(x.unicodeRange)).map(x => x.weight).sort()]; })()""")
+        check('Hindi is drawn 10% larger and Punjabi 5%, the same on every page and sheet (NSDev, whose English has each weight used, never a font of the phone); the verse keeps its size (Vedic or NSDevV first)', hs2[0] == ['110%'] and hs2[1] == ['105%'] and hs2[2] in ('Vedic', 'NSDevV') and hs2[3] == ['NSDev'] and hs2[4] == ['400', '600', '700'], hs2)
+        # a shelf is named in the language chosen only, in one colour (the owner): no Hindi beside the English
+        sn = await ev("""(async () => { const r = []; libPath = []; show('library'); for (const l of ['en', 'hi', 'pa']){ chooseLang(l); applyLang(); libPath = []; renderLibrary(); const b = [...document.querySelectorAll('#libList .lch')], c = new Set(b.flatMap(x => [...x.children].map(y => getComputedStyle(y).color)));
+            const t = b.map(x => x.textContent).join(' '); libPath = ['itihasa']; renderLibrary(); r.push([t, c.size, document.querySelector('#libSub').textContent]); } libPath = []; chooseLang('en'); applyLang(); renderLibrary(); return r; })()""")
+        check('a shelf is named in the language chosen only, in one colour', not re.search('[\u0900-\u0A7F]', sn[0][0] + sn[0][2]) and 'Vedas' in sn[0][0] and not re.search('[A-Za-z\u0A00-\u0A7F]', sn[1][0]) and not re.search('[A-Za-z\u0900-\u0963]', sn[2][0]) and all(x[1] == 1 for x in sn), sn)
         # a screen reader's labels follow the interface language (the owner: one interface language at a time): none in
         # Devanagari with the interface in English (the headers, the player, the reader and its verse buttons), the header's in Hindi in Hindi
         al = await ev("""(async () => { const ui = S.settings.ui, L = Object.assign({}, S.settings.layers), dev = s => /[ऀ-ॿ]/.test(s || '');

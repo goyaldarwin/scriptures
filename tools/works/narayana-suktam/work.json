@@ -32,6 +32,12 @@
    ]
   }
  ],
+ "sections": {
+  "purusha-suktam": {
+   "hi": "पुरुषसूक्तम्",
+   "en": "Purusha Suktam"
+  }
+ },
  "types": {
   "shanti": {
    "name": {
