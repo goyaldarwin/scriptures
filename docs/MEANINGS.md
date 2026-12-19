@@ -1,0 +1,60 @@
+# What we write under a verse, how, and with which prompt
+
+Four things stand under a verse, each with its own work to do. This page says what each is for, the rules all four share, the rules of each, and the process and the prompt (the brief) that makes it. The finer rules of language are in `tools/meanings/style.md`; the owner's decisions with their reasons in `docs/PLAYBOOK.md` §4; the commands in `docs/HOW-TO.md`.
+
+## The four
+| | What it answers | Length | Where |
+|---|---|---|---|
+| **Meaning** | What does the verse say? | a line for each line | every verse |
+| **Bhav** (ਭਾਵ) | What is the whole shabad telling me? | one to three short sentences | a shabad of Sri Guru Granth Sahib, after its meaning, under its own name |
+| **Footnote** | What does the verse take for granted that I do not know? (a person, a story, a custom, a belief, an event, a pun) | one to three short sentences | only where the meaning is not clear without it |
+| **Commentary** | What is the thought inside it, and how have the teachers read it? | 35 to 170 words | the Upaniṣads, the Vedic hymns, the Bhagavad Gītā, the Japji Sahib |
+
+A thing is said in one of them only: what the meaning says, the footnote does not repeat; what the footnote tells, the bhav does not retell. The reader can always tell the verse's words from ours: **the meaning holds only what the verse says or plainly implies; everything we draw from it stands apart, under the name Bhav, Footnotes or Commentary.**
+
+## Rules all four share
+1. **Accuracy first.** From the original verse, its grammar, the dictionaries and its context; the commentaries are read to check, and a fact is never written from memory.
+2. **Everyday language.** The words a person uses at home today, in short sentences. The test: a reader of fifteen who has never opened a commentary follows it at first reading. The commentaries' own vocabulary is the usual way bookish words come in; their sense is taken, not their words. What a commentary adds in brackets is its own, not the verse's: it does not slip into the line as if the verse said it. A hard word stands only when it is the verse's own or a term the tradition lives by (ਨਾਮ, ਹੁਕਮ, ਸਾਧ ਸੰਗਤ), and is made plain where it stands.
+3. **Context.** Read the whole shabad, hymn or episode before writing a line of it.
+4. **Our own wording,** and every reading, fact and source on record, so that any line can be opened again.
+5. **The languages say the same,** each in its own natural way; neither is translated from the other.
+6. **Written by one, checked by another** who did not write it and opens the sources.
+7. No sermon, no praise of the text, no doctrine of another school read into it; every community spoken of with respect.
+
+## The meaning
+Why these rules: an exact meaning can still be a poor one. "ਸ਼ੂਮ ਨੇ ਦੌੜ ਦੌੜ ਕੇ ਮਿਹਨਤ ਕੀਤੀ" (Ang 712) is correct word for word, yet the owner, a Punjabi speaker, had to ask what ਸ਼ੂਮ is, and nothing told him that the miser, the woman and the labourer are three pictures of one person, the one in the Rahao line.
+
+1. **Start from the Rahao** (ਰਹਾਉ): it holds the shabad's thought, and the other lines unfold it. In one sentence, for yourself, say what the shabad says; then write each line so that it does its part in that.
+2. **Show how the lines join.** Where a line is an example, a comparison, a reason, a contrast or an answer, the sentence says so: ਉਹ ਉਸ ਕੰਜੂਸ ਵਰਗਾ ਹੈ ਜਿਸ ਨੇ…, ਪਰ…, ਕਿਉਂਕਿ…, ਇਸੇ ਤਰ੍ਹਾਂ… / "He is like the miser who…", "but", "for", "in the same way". The link must be the shabad's own.
+3. **Let an image be seen.** A picture whose sense is lost today is said so that it is seen: ਤੁਹ ਛੜਨਾ is beating husks with no grain in them. What the picture stands for goes into the line only where the verse makes it plain; else into the bhav.
+4. **Who speaks, to whom, about whom** is in the sentence, once, where it changes: the mind, God, a yogi, Maya spoken of as a woman.
+5. **Whole sentences, few brackets.** A word the line implies is written into the sentence. Brackets are for a term's short gloss, seldom.
+6. **Every word of the verse is in the meaning,** in the verse's order, one piece per line, and a piece reads as a sentence under its line.
+7. **Everyday words** (rule 2 above; the list for Punjabi: `tools/meanings/style.md` §13).
+
+## The bhav
+1. One to three short sentences after a shabad: the thought of the Rahao, and what the pictures or the turns of the shabad have in common.
+2. **Only what this shabad says,** in plain words. It must stand on named lines of the shabad. No moral of ours, nothing from another shabad, no "the Guru teaches us that".
+3. It does not say the meaning again. If the meaning already says it all, there is no bhav.
+4. Where a reader could take a line wrongly, the bhav says what is meant (Ang 871: the woman is Maya, no woman is spoken of; Ang 196: pain is not praised).
+5. Where the commentaries draw the thought differently, it keeps to what they share.
+
+## Footnotes
+Only for what the verse takes for granted: who, what, which story, which custom, when. Each fact with its source, opened and read. The same story in the same words at every verse that needs it. Not a word's sense (a tap gives it), not grammar, not what the meaning says. In full: `docs/PLAYBOOK.md` §4, "A context footnote".
+
+## Commentary
+Opens the thought of a verse for someone who has never read philosophy: begin with the thought, open the image, say how the verse follows from the one before, name each teacher whose view it is, evenly. As long as the verse needs, never filled. In full: `docs/PLAYBOOK.md` §4, "Our own commentary".
+
+## The process and the prompts
+Each step is one agent's, with its own brief in `tools/meanings/briefs/`; a later step's fix wins. The commands: `docs/HOW-TO.md`, the sections named "Write our own meanings…" and "Write footnotes or a commentary".
+
+| | 1. Write | 2. Read and correct | 3. Copy audit | 4. Accuracy | 5. One voice |
+|---|---|---|---|---|---|
+| Meaning and bhav, Sri Guru Granth Sahib | `gurbani-writer.md` | `gurbani-reviewer.md` | `gurbani-copy-auditor.md` | `gurbani-accuracy-checker.md` | `gurbani-consistency.md` |
+| Meaning, the Mānas | `manas-writer.md` | `manas-reviewer.md` | `manas-copy-auditor.md` | `manas-accuracy-checker.md` | `manas-consistency.md` |
+| Meaning, Sanskrit works | `sanskrit-writer.md` | `sanskrit-reviewer.md` | `sanskrit-copy-auditor.md` | `sanskrit-accuracy-checker.md` | `sanskrit-consistency.md` |
+| Footnotes, Gurbani | `footnote-writer.md` | `footnote-checker.md` | | in step 2: every source opened | |
+| Footnotes, the Mānas | `manas-footnote-writer.md` | `manas-footnote-checker.md` | | in step 2 | |
+| Commentary | `commentary-writer.md` | `commentary-checker.md` | | in step 2 | |
+
+**When the owner finds a fault in one verse,** ask which rule let it through. Correct the verse, then the rule here and the brief, then look for the same fault in the rest.
