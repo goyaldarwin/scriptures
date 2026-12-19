@@ -2,7 +2,7 @@
 
 Each procedure ends with the same three steps: **build, test, publish**.
 ```bash
-python3 tools/site/check.py        # every check below, side by side (about 25 minutes on 2 cores: tools/site/README.md); --fast: the first three only (about 4 minutes)
+python3 tools/site/check.py        # every check below, side by side (how long: tools/site/README.md); --fast: the first three only
   # tools/site/build.py          registers sources, checks the library, builds the site
   # tools/site/regen_check.py    the text generators make the committed texts; library/ is exactly what the exporters and make_timings.py make
   # tools/site/history_check.py  no work or verse id that readers' data points at has disappeared
@@ -22,7 +22,7 @@ If `build.py` prints `LIBRARY PROBLEM: …`, fix what it names. It never builds 
 1. Choose the source's name: the publisher or translator, e.g. `swami-ramsukhdas` or `griffith`; its library id is `<lang>-<name>`.
 2. Write `tools/works/<work>/meanings/<lang>/<name>.json` (`tools/works/README.md` → meanings): `title` (bilingual), `order`, `"copied": true`, `m` {verse id: meaning, or a list of one piece per line}, and `footnotes` for footnotes. Match by the verse ids in `text.txt`, and check the verse text where possible, not by position alone. Copy the source's meanings faithfully (`docs/LIBRARY.md` §3). When a script makes the file from a book, keep the script and its intermediate files in `tools/works/<work>/source/` so it can be redone.
 3. Export the work and build. The source appears under ☰ › More settings › Sources. The default stays as it was unless the new file has a lower `order`.
-4. Note the edition and the permission status in the root `README.md` under "Sources and permissions".
+4. Record the edition and the permission status in the work's `README.md`.
 
 ## Add a commentary
 
@@ -31,7 +31,7 @@ A commentary explains the verse (a guru's or ācārya's ṭīkā, a bhāṣya); 
 2. Name it after its author or publisher (`shridhara`, `ramsukhdas`); its library id is `<lang>-<name>`, in the language it is written in (`sa` for a Sanskrit ṭīkā).
 3. Write `tools/works/<work>/commentary/<lang>/<name>.json` in the meaning format (`tools/works/README.md` → commentary): `title` (bilingual), `order`, `"copied": true`, `m` {verse id: the commentary on it}, `footnotes` for its footnotes. A commentary on several verses sits under the last of them. Make it with a script in `tools/works/<work>/source/` when it comes from a book, and record every choice in `reconciliation.md`.
 4. Export the work and build. ☰ › More settings › Sources then shows its switch under "Commentary" for this work (off by default).
-5. Record the edition and permission status in the work's `README.md` under "Sources and permissions".
+5. Record the edition and permission status in the work's `README.md` as for a meaning.
 
 Our own meanings (`meanings/<lang>/scriptures.json`) follow `tools/meanings/style.md`; `tools/meanings/prepare.py --work <work>` makes the batches to write, `apply_batches.py --work <work>` merges them, and the export checks them against the copied sources (`overlap.py`).
 
@@ -98,6 +98,7 @@ Our footnotes (Sri Guru Granth Sahib, the Japji Sahib, the Sukhmani Sahib, the M
 Written from the Sanskrit in batches of whole adhyāyas, about 600 verses each (`tools/works/mahabharata/source/english.py`, whose top says what each file is).
 1. `english.py status` lists the batches to do; `work NNN /home/claude/fnwork/mb/NNN.txt` writes one out. The dictionaries first: `python3 tools/meanings/sanskrit_dict.py fetch && python3 tools/meanings/sanskrit_dict.py check`.
 2. One agent writes a batch (`tools/meanings/briefs/mahabharata-writer.md`), another reads it against the verse (`mahabharata-checker.md`); up to twenty side by side, each in its own `NNN.tsv`.
+   A print slip in the Sanskrit is judged by its own brief, `mahabharata-misprints.md`.
 3. `english.py names` shows a speaker named in two ways: one name, one spelling. Then `english.py add NNN ...` puts the checked batches into `meanings/en/scriptures.json`; export, build, commit after each round. The meaning is `partial` until the last batch is in.
 
 ## Write the Gurbani word meanings (the Granth's words without an entry)

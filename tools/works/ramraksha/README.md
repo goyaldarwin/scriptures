@@ -17,3 +17,6 @@ Verse types: मन्त्र (`mantra`), विनियोग (`viniyoga`), 
 The readers' introduction (`intro` in `library/index.json`, shown in ⓘ About this work) states only what these support:
 - The text itself: the viniyoga, the dhyan (verse 2) and verse 15 (our text, checked against the Vande Guru Paramparaam recording).
 - shlokam.org, "Sri Rama Raksha Stotram" (https://shlokam.org/ramarakshastotram/): its structure, the name Ram Kavach, its use as a protective prayer.
+
+## Permissions
+The text is in the public domain. Its text and transliteration follow the on-screen text of the Vande Guru Paramparaam video "Sri Rama Raksha Stotram" (YouTube `ZIDdE4SZAuw`, Kuldeep M. Pai). Our own Hindi and English meanings are the default. The second sources are the video's English meaning and the Hindi meaning from the web page "श्री राम रक्षा स्तोत्र हिंदी में अर्थ सहित" on स्तुति चालीसा संग्रह (Shiv, 12 April 2020); both are included for personal study, and permission from their publishers has not been requested. Audio: the same video.

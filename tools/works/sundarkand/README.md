@@ -37,3 +37,6 @@ Readers' bookmarks, notes and progress are stored per work id, so those made in 
 The readers' introduction (`intro` in `library/index.json`, shown in ⓘ About this work) states only what these support:
 - The text itself (the Gita Press Mānas) and our topic titles for its story.
 - tools/works/sundarkand/README.md: how the work is put together (opening prayers, the Kishkindha lead-in, Chalisa and aarti), as recited in Pt. Ashwin Kumar Pathak's recording.
+
+## Permissions
+(a work of its own). Its text is generated from the Rāmacaritamānasa. Our own Hindi and English meanings are the default. Gita Press's meanings, generated from the Mānas (credited the same way), are the second source under ☰ › More settings › Sources. The Śrī Hanumān Chālīsā (Tulasīdāsa) and the āratī "आरती कीजै हनुमान लला की" are traditional texts in the public domain; their wording was settled from bhaktibharat.com, Kavita Kosh and Bharatkosh (`reconciliation.md`). Audio: Pt. Ashwin Kumar Pathak.

@@ -23,3 +23,6 @@ Verse ids look like `bal.86.cau4`: kāṇḍa, dohā section, type, number. Vers
 The readers' introduction (`intro` in `library/index.json`, shown in ⓘ About this work) states only what these support:
 - The text itself: Bal Kand 34, the date and place it was begun (our text, from the Gita Press edition).
 - Wikipedia, "Ramcharitmanas" (https://en.wikipedia.org/wiki/Ramcharitmanas): Awadhi, structure and metres, the three dialogues, its relation to Valmiki, Ramlila and the parayans, UNESCO 2024.
+
+## Permissions
+The verse text is in the public domain. The Hindi bhāvārtha (Hanumānprasād Poddār) and the English translation are © Gita Press, Gorakhpur, and are shown credited to Gita Press. Our own Hindi and English meanings, with footnotes, cover every verse and are the default; Gita Press's are the second source. Audio: Pt. Kamlesh Upadhyay "Haripuri".

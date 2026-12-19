@@ -2,61 +2,93 @@
 
 Everything used to make `library/` and the website. Run all commands from the repository root. Procedures are in `docs/HOW-TO.md`.
 
-```
-tools/
-  site/                          the app (shared by every work)
-    app.js                         all behaviour → app/app.js
-    index_template.html            layout + styles → index.html, app/style.css
-    library.py                     registers each work's sources and checks the whole library
-    build.py                       runs library.py and catalogue.py, then builds the website and dist/
-    catalogue.py                   docs/WORKS.md: every work's structure, numbering, sources and recordings, made from the library
-    privacy.html                   the privacy policy → privacy.html
-    check.py                       every check before a commit, side by side (build, then regen, history, smoke, UX in shards)
-    regen_check.py                 the text generators make the committed texts; library/ is exactly what export.py and make_timings.py make
-                                   (only the works changed since its last pass here; --full: every work, as the CI)
-    history_check.py               no work or verse id that readers' data points at has disappeared
-    smoke_test.py, ux_test.py      every work in a browser; navigation and reading at phone size
-    fixtures/                      data only the tests use (its README)
-  group/                         the group paath relay, a Cloudflare Worker (group/README.md): one phone plays, the others follow
-  share/                         the shared links' preview service, a Cloudflare Worker (share/README.md): the verse in the chat's card, then the library
-    worker.js, wrangler.toml       the relay and its settings (deployed by the group workflow, not by build.py)
-    test.mjs                       its protocol test, against wrangler dev
-    simulate.py                    real use with seven devices through the real relay, 14 scenarios (README)
-  audio/                         audio sources (shared by every work; see audio/README.md)
-    transcription_whisper.py                  recordings → transcripts (Whisper speech recognition)
-    transcription_whisper_onnx.py             the same with a Whisper model from GitHub, when the usual model can't be downloaded
-    sync_transcripts.py            copies transcripts made in the cloud (private repo) into tools/works/…/transcripts/
-    placement_transcript_match.py                       matches transcript lines to verses
-    make_timings.py                transcripts → library/<path>/audio/<id>.json
-    ordering_forward_only.py                       the order rule for times confirmed (the same rule as the app's)
-    apply_confirmed_times.py          a "Timing:" issue from the app → the source's confirmed.json (run by the timing workflow)
-  meanings/                      our own meanings (style.md)
-    prepare.py, apply_batches.py   batches of verses for writers and reviewers → a work's meanings/<lang>/scriptures.json
-    gurbani_prepare.py             batches of Sri Guru Granth Sahib with the published translations line by line (scratch, private)
-    overlap.py                     no sentence copied from a copyrighted meaning
-    platts.py                      look a Hindi, Awadhi or Braj word up in Platts (read from the private copy in scriptures-data)
-    teeka.py                       search Prof. Sahib Singh's Darpan and the Faridkot Teeka for a Gurbani word (private copies, converted to Unicode)
-    pa_words_new.py, pa_words_new_apply.py  the Granth's words without an entry: batches for writer and reviewer, then into glossary/pa.json
-    word_marks.py                  which of a word's meanings each verse has: batches for writer and second reader, then into a work's senses.json
-    examples.py, pa-examples.json  the lines each Gurbani word meaning was read in, kept out of the dictionary
-    hard_words.py                  the hard words of our meanings: candidates for a writer, apply written entries, report what the app underlines
-    versenum.py                    the verse number at the end of each of our meanings
-    sanskrit_dict.py               Monier-Williams and Apte look-ups
-  store/                         the store apps (docs/APPS.md): icons, screenshots, listing check
-  fonts/                         Noto Serif Devanagari and Gurmukhi, Tiro Devanagari Sanskrit (svaras), Literata, Gentium Book Plus (the transliteration's letters only, `subset_gentium.py`; OFL, `gentium-LICENSE.txt`)
-  jsonio.py                      writes library files: shared ones one entry per line; a work's through the standard
-  text/standard.py               the writing standard for verses (PLAYBOOK §3): ॥, Pāṇini's spelling for Sanskrit, ISO 15919
-  text/cite.py                   a verse's number as cited (work.json → cite): the one source of every number the app shows or finds
-  text/names.json                a name's one spelling and its variants, on the shelves where it holds (checked by site/library.py)
-  sweep/inventory.py             the sweep's inventory (docs/SWEEP.md, step 0.4): every work, its sources here and in scriptures-data
-  works/                         one folder per work, named by its id; the format: works/README.md
-    export.py                      every work folder → library/<path>/ (work.json, meanings/, glossary.json, links/)
-    links.py                       each work's register of link numbers (<work>/links.json), the permanent numbers shared links use
-    textfile.py                    the format of text.txt; source scripts write it with textfile.write
-    <work>/                        work.json, text.txt, README.md, reconciliation.md, meanings/<lang>/<source>.json,
-                                   glossary/<lang>.json (the work's own senses), audio/<source>/, source/ (scripts that
-                                   make the text from the owner's books and pages, and their checks)
-```
+What is not a script:
+
+| | |
+|---|---|
+| `site/app.js`, `site/index_template.html`, `site/strings.json`, `site/privacy.html` | the app's behaviour, its layout and styles, its words, the privacy policy (→ `app/`, `index.html`, `privacy.html`) |
+| `site/fixtures/` | data only the tests use (its README) |
+| `group/` | the group paath relay, a Cloudflare Worker (its README): `worker.js`, `wrangler.toml`, `test.mjs` (its protocol test) |
+| `share/` | the shared links' preview service, a Cloudflare Worker (its README) |
+| `meanings/style.md`, `meanings/briefs/`, `meanings/LINES-BRIEF.md`, `meanings/pa-examples.json` | how our meanings are written, the brief of each step, the lines each Gurbani word meaning was read in |
+| `settings/` | the settings in three layers and their schema (its README) |
+| `fonts/` | Noto Serif Devanagari and Gurmukhi, Tiro Devanagari Sanskrit (svaras), Literata, Gentium Book Plus (the transliteration's letters only; OFL, `gentium-LICENSE.txt`) |
+| `text/names.json` | a name's one spelling and its variants, on the shelves where it holds |
+| `works/` | one folder per work, named by its id (`works/README.md`) |
+
+## Every script
+The first words of each script's own description; the rest, with its commands, is at the top of the script.
+
+<!-- scripts: made by tools/site/catalogue.py from the scripts; do not edit -->
+| Script | What it does |
+|---|---|
+| `audio/alignment_merge.py` | MMS's starts and ends (alignment_mms.py) → alignment.json and to-hear.json for make_timings.py (tools/audio/METHOD.md, steps 2–4) |
+| `audio/alignment_mms.py` | Exact verse starts and ends with Meta's MMS forced aligner (tools/audio/METHOD.md, steps 2–3), one recording at a time |
+| `audio/alignment_mms_repeat_search.py` | Every singing of every line, from MMS's emissions (tools/audio/METHOD.md, "Line by line: kirtan") |
+| `audio/alignment_report.py` | Write a recording's alignment.md from its files: how its MMS starts were made, how many it takes, what is listed to hear, and how good they are on the owner's confirmed starts (tools/audio/alignment_score.py, where he has set some) |
+| `audio/alignment_results.py` | The results an `alignment` job leaves behind (tools/audio/METHOD.md, "Where it runs"), for its commit step |
+| `audio/alignment_score.py` | Score MMS's starts and the transcript's on the owner's confirmed starts, before a recording switches to MMS (tools/audio/METHOD.md, "Before a new recording uses steps 2–5") |
+| `audio/alignment_windows.py` | Windows for Meta's MMS forced aligner (tools/audio/METHOD.md, step 2), from a recording's rough starts (step 1) |
+| `audio/apply_confirmed_times.py` | Apply audio starts the owner confirmed in the app (☰ › More settings › Audio timing › Publish) |
+| `audio/hear_list.py` | The owner's checklist: at most 30 starts to hear in a work, chosen for what his ear teaches the stages |
+| `audio/make_timings.py` | Make an audio source: transcripts → library/<work>/audio/<id>.json (verse start times) |
+| `audio/measure_starts.py` | How far the aligned starts stand from the owner's confirmed times, and whether a rule would find the wrong ones (tools/audio/METHOD.md, "Repair by rhythm") |
+| `audio/measure_voice.py` | Where the owner's confirmed starts sit against where the voice stops and starts (tools/audio/METHOD.md, "The voice") |
+| `audio/ordering_forward_only.py` | The order rule for audio timings — the same rule as the app (tools/site/app.js, buildAudio), kept in one place so the app and make_timings.py can be checked against each other (tools/site/ux_test.py does so on every build) |
+| `audio/placement_transcript_match.py` | Match a transcript (speech recognised as Hindi text, with times) to the verses of a work |
+| `audio/repair_clip_check.py` | Where does a line begin? Hear a stretch of a recording in 5-s windows one second apart |
+| `audio/repair_rhythm.py` | Repair by rhythm (tools/audio/METHOD.md, "Repair by rhythm"): the pace of nearby verses proposes where an unsure start should be, and the aligner looks again in that small window; a start is moved only where the audio confirms it |
+| `audio/sync_transcripts.py` | Copy finished transcripts from the private repo (written there by its cloud workflow) into this repo |
+| `audio/transcription_whisper.py` | Transcribe the recordings of an audio source with Whisper (speech → text with times) |
+| `audio/transcription_whisper_onnx.py` | Transcribe one recording with Whisper small (ONNX export from github.com/k2-fsa/sherpa-onnx, release "asr-models", sherpa-onnx-whisper-small.tar.bz2) into the transcript format that tools/audio/placement_transcript_match.py reads: one JSON line per segment {"s", "e", "t"} |
+| `audio/voice_mms.py` | Where the voice stops and starts (tools/audio/METHOD.md, "The voice"): the stretches of a recording where MMS hears no speech sound (a pause, a breath, music between verses), one recording at a time |
+| `fonts/subset_gentium.py` | The transliteration's font: Gentium Book Plus 6.200 (SIL, OFL: gentium-LICENSE.txt), cut down to the letters the library's transliterations use, so the reader downloads ~25 KB, not 1 MB |
+| `group/simulate.py` | Group paath: a simulation of real use, against the real relay (wrangler dev, tools/group/worker.js) and the built site |
+| `jsonio.py` | How shared library files are written, so that sessions working in parallel merge cleanly |
+| `meanings/apply_batches.py` | Merge written and checked batches (tools/meanings/prepare.py → writer → reviewer → copy audit → accuracy check, docs/HOW-TO.md) into a work's meaning files |
+| `meanings/bhashya.py` | The traditional commentaries on the Upaniṣads, verse by verse, from the IIT Kanpur printouts in scriptures-data, for writing and checking our commentary: one file a work in ~/.cache/scriptures-dict/bhashya/ (outside the repository, always: read there, never copied) |
+| `meanings/examples.py` | The example lines of the Gurbani dictionary (library/glossary/pa.json), kept apart from its meanings |
+| `meanings/footnotes.py` | Our footnotes and our commentaries, with the facts each one states and where each fact comes from |
+| `meanings/gurbani_prepare.py` | Prepare batches of Sri Guru Granth Sahib for writing our own Punjabi and English meanings (docs/HOW-TO.md, "Write our own meanings for Sri Guru Granth Sahib"; tools/meanings/style.md §12, §13; the briefs tools/meanings/briefs/gurbani-*.md) |
+| `meanings/gurbani_second_look.py` | The second look at our meanings of Sri Guru Granth Sahib (docs/MEANINGS.md; docs/HOW-TO.md, "Second look at our meanings"): every shabad read again for hard words, lines whose link is not plain and images not seen; only the weak ones rewritten; each shabad's summary written |
+| `meanings/hard_words.py` | The hard words of our meanings: list the candidates, and check the entries (docs/LIBRARY.md §5, "hard": true) |
+| `meanings/overlap.py` | Overlap check: is our meaning of a verse its own wording, or does it reuse a copyrighted source's? |
+| `meanings/pa_words_new.py` | Batches of the Gurbani words that have no entry yet in library/glossary/pa.json (docs/HOW-TO.md, "Write the Gurbani word meanings"): every word of the work's verses that the build's own look-up does not find (tools/site/library.py check_words: the app's cleanWord, then the word or its fold), in the order the Granth first uses it |
+| `meanings/pa_words_new_apply.py` | Adds the reviewed batches of new Gurbani word meanings (tools/meanings/pa_words_new.py, the briefs pa-words-new-writer.md and pa-words-new-reviewer.md) to library/glossary/pa.json: the writer's entry, with the reviewer's line for the word winning |
+| `meanings/pa_words_prepare.py` | Batches for the Punjabi senses of library/glossary/pa.json: each word with its entry, lines where it occurs (Sukhmani, Japji, then the Granth) and the Darpan/Faridkot ਪਦਅਰਥ glosses of it |
+| `meanings/platts.py` | Look a Hindi, Awadhi or Braj word up in Platts, A Dictionary of Urdū, Classical Hindī and English (1884), the main dictionary for those languages (tools/meanings/style.md §11) |
+| `meanings/prepare.py` | Prepare batches of verses for writing our own meanings (tools/meanings/style.md) |
+| `meanings/sanskrit_dict.py` | Look up Sanskrit words in Monier-Williams (1899) and Apte (1890), from the Cologne Digital Sanskrit Lexicon |
+| `meanings/stories.py` | Find a story in the library's own texts, to check a fact of a footnote or a commentary |
+| `meanings/teeka.py` | Search the two Gurbani commentaries in the private scriptures-data repository (tools/meanings/style.md §11, §12): Prof |
+| `meanings/versenum.py` | The verse number at the end of our own meanings |
+| `meanings/word_marks.py` | Which of a word's meanings each verse has: the marks (tools/works/<work>/senses.json, docs/LIBRARY.md §5; docs/HOW-TO.md, "Mark which meaning a word has in each verse") |
+| `settings/prove.py` | Proof that a check holds a rule: break the rule on purpose, in memory, and see the check refuse it |
+| `settings/settings.py` | The settings of a work, from three layers (tools/settings/README.md) |
+| `site/build.py` | Build the website and the single-file versions |
+| `site/catalogue.py` | What the build writes into the documents: docs/WORKS.md, docs/PENDING.md (what each work still lacks) and the script list of tools/README.md |
+| `site/check.py` | Every check before a commit, in one command, side by side: the build first, then the regeneration check, the history check, the proofs (tools/settings/prove.py), the tests of the tools (tool_test.py), the smoke test and the UX test (in shards) at once |
+| `site/history_check.py` | Readers keep bookmarks, notes, progress and saved places by work id and verse id, and audio times point at verse ids: an id that disappears silently loses them |
+| `site/library.py` | Register sources and check the library before every build (called by build.py) |
+| `site/published.py` | Check the site GitHub Pages publishes (_config.yml): every file the app reads is there, byte for byte, and nothing we only work with (tools, sources, notes); and say how big it is |
+| `site/regen_check.py` | Prove that library/ is exactly what the generators make |
+| `site/smoke_test.py` | Smoke test before every push: the site starts, every work opens, the reader shows verses, no script errors, and the app looks words up by the same rule as tools/text/standard.py |
+| `site/split_fixture.py` | A work loaded by part, for the tests (smoke_test.py, ux_test.py) |
+| `site/tool_test.py` | Tests of the tools themselves: each holds a way a tool once failed, so that it cannot fail that way unseen |
+| `site/ux_test.py` | End-to-end test of navigation and the reading experience, at phone size, for every work on the shelf |
+| `store/check_listing.py` | Checks a store listing file against its store's limits: Google Play (docs/store/*-listing.md: name 30, short 80, full description 4000) and the App Store (docs/store/*-appstore.md: name and subtitle 30, promotional text 170, keywords 100 with no spaces and no word of the name or subtitle, description 4000) |
+| `store/make_icons.py` | App icons from one design (indigo square, saffron ॐ in Noto Serif Devanagari bold), drawn in a browser so the glyph is the same on every device |
+| `store/screenshots.py` | Store screenshots, made from the real app (the site in this repository) with a caption above each |
+| `sweep/inventory.py` | Sweep inventory: every work on the shelf and in tools/works, with its sources, and what is missing where |
+| `text/cite.py` | A verse's number as it is cited: one rule per work, the one source of every number the app shows or finds |
+| `text/standard.py` | The library's writing standard for verses, in one place (docs/PLAYBOOK.md §3 "How verses are written") |
+| `works/export.py` | One exporter for every work: tools/works/<work>/ → library/<path>/. The folder's format is in tools/works/README.md |
+| `works/links.py` | A work's link numbers: the permanent numbers a shared link names a verse, a section or a part by (docs/LIBRARY.md §6, docs/PLAYBOOK.md §6, "A shared link") |
+| `works/shlokam.py` | Helpers for works whose text is a shlokam.org page saved as HTML (the six Sūktas: tools/works/*-suktam/source/) |
+| `works/sukta_witness.py` | Compares a Sūkta's text.txt with its independent witnesses (tools/works/*-suktam/source/check.py), shared by the six Sūktas because their texts and witnesses are alike: Vedic recitation texts in Devanagari, the base with svaras and the Taittirīya reciters' spellings, the witnesses with or without svaras |
+| `works/svara_overlay.py` | Svaras from an accented printout onto a settled text that has none, shared by the works whose text came without them (the Taittirīya and Aitareya Upaniṣads, the Śrī Sūkta) |
+| `works/textfile.py` | The verse text of a work, tools/works/<work>/text.txt: one format for every work (tools/works/README.md) |
+<!-- /scripts -->
 
 ## Rebuild everything
 ```bash

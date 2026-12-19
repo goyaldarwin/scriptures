@@ -61,3 +61,6 @@ Gurmukhi, made by the writing standard (`tools/text/standard.py`); the PDF's own
 The readers' introduction (`intro` in `library/index.json`, shown in About this work) states only what these support:
 - Wikipedia, "Sukhmani Sahib" (https://en.wikipedia.org/wiki/Sukhmani_Sahib): Guru Arjan, about 1602, Ramsar, Amritsar; Raag Gauri; Ang 262–296; 24 ashtapadis with saloks and eight padas; the name; themes; daily recitation of 60–90 minutes.
 - The text itself and our meanings.
+
+## Permissions
+(Guru Arjan Dev Ji, Sri Guru Granth Sahib, Ang 262–296). The Gurbani is in the public domain. The text and the English translation come from the owner's PDF "Sukhmani Sahib with phonetic transliteration & English translation, Gurmukhi" (K. Thind, 2003); its Gurmukhi, typed in a legacy font encoding, was converted to Unicode and checked as described in `reconciliation.md`. Our own Punjabi and English meanings are the default. The second English source is © its translator, Dr. Sant Singh Khalsa, and is included for personal study; permission has not been requested. Audio: Parminder Singh, its starts from the transcript and MMS, heard through and published by the owner.

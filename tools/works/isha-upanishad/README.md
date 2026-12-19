@@ -24,3 +24,6 @@ One part (the Upaniṣad). Items: `shanti.1` (type `shanti`) and `m01`–`m18` (
 The readers' introduction (`intro` in `library/index.json`, shown in ⓘ About this work) states only what these support:
 - The owner's printout of shlokam.org, Isha Upanishad (scriptures-data …/isha-upanishad/printouts/shlokam/isha-upanishad.pdf): chapter 40 of the Shukla Yajurveda, the name, first of the 108, one of Shankara's ten, 18 verses (Kanva), karma and jnana held together.
 - The text itself and our meanings (verses 1–2, the golden vessel in verse 15).
+
+## Permissions
+(Śukla Yajurveda, Kāṇva Saṃhitā 40). The text is in the public domain. It follows the owner's printout of shlokam.org ("Isha Upanishad", https://shlokam.org/text/isha-upanishad.htm), checked against the standard Kāṇva text with sanskritdocuments.org as a second witness; every correction is in `reconciliation.md`. The meanings are our own; nothing is copied from shlokam.org's translation or commentary. Audio: SMVedroad (`mzczDkOtk0k`).

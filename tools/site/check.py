@@ -3,7 +3,7 @@ check, the proofs (tools/settings/prove.py), the tests of the tools (tool_test.p
 shards) at once. Each check is the same script the CI runs; this only runs
 them together and gates on their exit codes.
 
-    python3 tools/site/check.py              everything (about 30 minutes on a 2-core machine)
+    python3 tools/site/check.py              everything (how long each takes: tools/site/README.md)
     python3 tools/site/check.py --fast       the build, regen_check, history_check, the proofs and the tool tests only (data
                                              changes: a few minutes once regen_check has passed here and only some works changed);
                                              the browser tests still run in CI on the pull request
@@ -11,8 +11,8 @@ them together and gates on their exit codes.
                                              per-work checks for these works only (a change to their data, not the app)
     python3 tools/site/check.py --quick      an app change while working: the build, regen_check, history_check, the
                                              smoke test, and one UX run of every check of the whole app with the per-work
-                                             checks of a sample of works (QUICK: one of each shape) instead of all of them
-                                             (about 15 minutes against about 28: the app-wide checks alone take 11); the full run, in CI, before merging
+                                             checks of a sample of works (QUICK: one of each shape) instead of all of them;
+                                             the full run, in CI, before merging
     python3 tools/site/check.py --browser    the smoke test and the UX test only (the CI runs the others as steps of their own)
     python3 tools/site/check.py --shards 6   more UX shards (default 4: shard 0 runs the checks of the whole app, the
                                              others share the per-work checks)
