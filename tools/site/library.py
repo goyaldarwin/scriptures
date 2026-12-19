@@ -401,7 +401,7 @@ FOLDER_FILES = ['work.json', 'text.txt', 'README.md', 'reconciliation.md']   # e
 
 def check_folders():
     """Every work folder in tools/works has the files every work has, and its manifest names it. Returns {id: path}."""
-    out = {}
+    out, partial = {}, {}
     for d in sorted(os.listdir(WORKS)):
         f = os.path.join(WORKS, d)
         if not os.path.isfile(os.path.join(f, 'work.json')): continue
@@ -412,6 +412,8 @@ def check_folders():
         rd = open(os.path.join(f, 'README.md'), encoding='utf-8').read()
         _need(re.search(r'^## Structure$', rd, re.M) and '**Hierarchy:**' in rd and '**Numbering:**' in rd,
               f"tools/works/{d}/README.md: needs a '## Structure' section with its **Hierarchy:** (part › section › verse) and **Numbering:** (how a verse is cited)")
+        # what a README says of the work's state is what its data is: partial word meanings only where they are partial
+        _need(('`"words": "partial"`' in rd) == (m.get('words') == 'partial'), f"tools/works/{d}/README.md: says `\"words\": \"partial\"` exactly when work.json does")
         # a start set by hand is checked in 5-s windows and its evidence written down (docs/PLAYBOOK.md §8): every verse of a
         # recording's repair.json is named, by its id, in the repair.md beside it
         for fx in glob.glob(os.path.join(f, 'audio', '*', 'repair.json')):
@@ -420,7 +422,11 @@ def check_folders():
             _need(not bad, f"{os.path.relpath(fx, WORKS)}: hand starts without their evidence in repair.md (name each verse by its id beside the windows it was read from): {bad[:6]}")
         # a recording's settings are the ones tools/settings/schema.json declares, each choice one of its values (a status of the glossary's five)
         for fs in sorted(glob.glob(os.path.join(f, 'audio', '*', 'source.json'))): _recording(json.load(open(fs, encoding='utf-8')), os.path.relpath(fs, os.path.dirname(WORKS)))
-        out[d] = m['path']
+        partial[m['path'].split('/', 1)[1]] = m.get('words') == 'partial'; out[d] = m['path']
+    # the status table of docs/START-HERE.md the same, for a work with a row of its own
+    for row in open(os.path.join(os.path.dirname(os.path.dirname(WORKS)), 'docs', 'START-HERE.md'), encoding='utf-8'):
+        k = re.match(r'\| [^|]*\(`([^`]+)`\) \|', row)
+        if k and k[1] in partial: _need(('`"words": "partial"`' in row) == partial[k[1]], f"docs/START-HERE.md, the row of {k[1]}: says `\"words\": \"partial\"` exactly when its work.json does")
     return out
 
 # The owner's decisions on the shelf (docs/PLAYBOOK.md §6), held here so a new work keeps them:

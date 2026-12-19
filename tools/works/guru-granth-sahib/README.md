@@ -2,8 +2,13 @@
 
 Shelf: सिख धर्म › गुरबाणी › श्री गुरु ग्रन्थ साहिब (`library/sikhism/gurbani/guru-granth-sahib/`, work id
 `guru-granth-sahib`, language `pa`, Gurmukhi script). The whole Granth, 1,430 Angs, in its 51 parts; the Japji Sahib and
-the Sukhmani Sahib are taken from their works. Loaded by part (`"load": "parts"`); word meanings are not written yet
-(`"words": "partial"`). Meanings: ours in Punjabi and English (`meanings/pa/scriptures.json`, `meanings/en/scriptures.json`), written part by part (`docs/PLAYBOOK.md` §4; `docs/HOW-TO.md`); the copied Santhya and Shabdarth to come as second Punjabi meanings (`docs/ROADMAP.md`, item 0).
+the Sukhmani Sahib are taken from their works. Loaded by part (`"load": "parts"`).
+
+- **Meanings:** ours in Punjabi and English, every verse, line by line (`meanings/pa/scriptures.json`, `meanings/en/scriptures.json`; `docs/MEANINGS.md`, `docs/HOW-TO.md`); the copied Santhya and Shabdarth to come as second Punjabi meanings (`docs/ROADMAP.md`, item 0).
+- **Footnotes:** ours, written and corrected in `footnotes/`, each with its facts and their sources, the notes many verses share in `footnotes/shared.json`; those in `meanings/` are made from there (`docs/HOW-TO.md`, "Write footnotes or a commentary").
+- **Summaries** (ਭਾਵ): `summary/pa/scriptures.json`, `summary/en/scriptures.json`, kept and not shown in the app.
+- **Word meanings:** every word, Punjabi and English, in `library/glossary/pa.json`.
+- **Recordings:** `audio/sehaj-path-kirtan/` (the default), `audio/pishora-singh/`, and `audio/shabad-guru/` (Kirtan), kept and not offered to the reader (`"status": "hidden"`).
 
 ## Sources and permissions
 
