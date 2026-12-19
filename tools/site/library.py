@@ -111,17 +111,24 @@ def check_words(lib, name, w, LANGS, G, clean, seen=None):
                 if k and not any(k in WG.get(c, {}) or k in G.get(c, {}) or standard.fold(k) in _folded(WG, c) or standard.fold(k) in _folded(G, c) for c in chain): miss.setdefault(lg, set()).add(k)
     _need(not miss, f"{name}: words without a meaning: " + '; '.join(f"{lg}: {' '.join(sorted(ws)[:12])}{' …' if len(ws) > 12 else ''} ({len(ws)})" for lg, ws in miss.items()))
 
-def entry_of(w, x, LANGS, G, WG):
-    """word → its entry as the app finds it for verse x (tools/site/app.js lookup: the word or its fold, each language in
-    turn, the work's own first), or None."""
+def found_in(w, x, LANGS, G, WG):
+    """word → (language, key, whether it is the work's own) of its entry as the app finds it for verse x (tools/site/app.js
+    lookup: the word or its fold, each language in turn, the work's own first), or None."""
     def look(k):
         for c in [x.get('l', w['lang'])] + LANGS[x.get('l', w['lang'])].get('fallback', []):
-            for D in (WG.get(c, {}), G.get(c, {})):
-                if k in D: return D[k]
             for D in (WG, G):
-                if standard.fold(k) in _folded(D, c): return next(v for q, v in D[c].items() if standard.fold(q) == standard.fold(k))
+                if k in D.get(c, {}): return c, k, D is WG
+            for D in (WG, G):
+                if standard.fold(k) in _folded(D, c): return c, next(q for q in D[c] if standard.fold(q) == standard.fold(k)), D is WG
         return None
     return look
+
+def entry_of(w, x, LANGS, G, WG):
+    """word → its entry for verse x (found_in), or None."""
+    look = found_in(w, x, LANGS, G, WG)
+    def entry(k):
+        at = look(k); return at and (WG if at[2] else G)[at[0]][at[1]]
+    return entry
 
 def check_marks(lib, name, w, LANGS, G, clean):
     """The marks of which meaning a word has in a verse (senses.json, docs/LIBRARY.md §5): each names a verse, a word that
