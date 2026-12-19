@@ -5,6 +5,7 @@ Each file lists readings our meanings or word meanings take where a question is 
 | File | What |
 |---|---|
 | `dictionary-doubts.jsonl` (none open now) | word meanings whose sense is not settled (`library/glossary/<lang>.json`): `{k, lang, why}` |
+| `word-marks-lines.md` | lines whose meaning a reader doubted while marking the words: our two languages take a word differently, or the word is left out |
 | `sweep/` | the sweep of every work, the app and both repositories (`docs/SWEEP.md`): where it stands, its inventory, the lessons and each work's audit |
 | `chalisa-aarti-namavali-audit.md` | the audit of every work and recording of the Chālīsā, Āratī and Nāmāvalī shelves: per work, what was read, each finding and what became of it, and each recording's checks (not doubts: everything in it is settled) |
 

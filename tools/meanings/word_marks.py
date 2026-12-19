@@ -250,10 +250,14 @@ def apply(a):
     if bad: sys.exit('\n'.join(bad))
     print(n, 'places marked'); print('\n'.join(['No meaning fits (add it to the dictionary, then mark it):'] + none) if none else 'every place has its meaning')
 
+def marked(wid):
+    """(places marked, places) of a work; docs/PENDING.md lists what is left (tools/site/catalogue.py)."""
+    path, w, L, G, own, mp, M = load(wid); M = {**jsonio.read_marks(f'{R}/library/{path}'), **M}; P = [(x['id'], k) for x, p in places(w, L, G, own) for k, _ in p]
+    return sum(is_marked(M.get(i, {}), k) for i, k in P), len(P)
+
 def count(a):
-    for wid in a.works or sorted(os.path.basename(os.path.dirname(f)) for f in glob.glob(f'{R}/tools/works/*/senses.json')):
-        path, w, L, G, own, mp, M = load(wid); M = {**jsonio.read_marks(f'{R}/library/{path}'), **M}; P = [(x['id'], k) for x, p in places(w, L, G, own) for k, _ in p]
-        print(f'{wid}: {sum(is_marked(M.get(i, {}), k) for i, k in P)} of {len(P)} places marked')
+    for wid in a.works or sorted(os.path.basename(os.path.dirname(f)) for f in glob.glob(f'{R}/tools/works/*/work.json')):   # every work, one without a mark too
+        print('{}: {} of {} places marked'.format(wid, *marked(wid)))
 
 ap = argparse.ArgumentParser(); sp = ap.add_subparsers(dest='cmd', required=True)
 p = sp.add_parser('prepare'); p.add_argument('out'); p.add_argument('works', nargs='+'); p.add_argument('--places', type=int, default=350); p.add_argument('--from', dest='first'); p.add_argument('--to', dest='last')
