@@ -1,4 +1,5 @@
-"""docs/WORKS.md: every work, by tradition and genre, with its structure, numbering, sources and recordings, in one table.
+"""What the build writes into the documents: docs/WORKS.md, docs/PENDING.md (what each work still lacks) and the script list of
+tools/README.md. docs/WORKS.md: every work, by tradition and genre, with its structure, numbering, sources and recordings, in one table.
 
     python3 tools/site/catalogue.py        (build.py runs it; the CI fails when the committed file differs)
 
@@ -7,7 +8,7 @@ timed), so it always says what the library is: never edit docs/WORKS.md by hand.
 the same in every work (a meaning not given line by line, word meanings still partial, a recording not yet timed by the
 forced aligner), so the gaps are seen where the works are.
 """
-import glob, json, os, re, sys
+import ast, glob, json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(os.path.dirname(HERE))
 LIB = os.path.join(ROOT, 'library'); WORKS = os.path.join(ROOT, 'tools', 'works')
 OUT = os.path.join(ROOT, 'docs', 'WORKS.md')
@@ -179,4 +180,19 @@ def pending():
     if not os.path.exists(PENDING) or open(PENDING, encoding='utf-8').read() != text:
         open(PENDING, 'w', encoding='utf-8').write(text)
 
-if __name__ == '__main__': main(); pending(); print('docs/WORKS.md and docs/PENDING.md written')
+def scripts():
+    """tools/README.md, "Every script": each shared script with the first words of its own description, between the markers."""
+    p = os.path.join(ROOT, 'tools', 'README.md'); text = open(p, encoding='utf-8').read(); rows = []
+    for f in sorted(glob.glob(os.path.join(ROOT, 'tools', '**', '*.py'), recursive=True)):
+        name = os.path.relpath(f, os.path.join(ROOT, 'tools')).replace(os.sep, '/')
+        if name.startswith('works/') and name.count('/') > 1: continue   # a work's own scripts: its README
+        m = re.match(r'\s*(?:#[^\n]*\n\s*)*[rR]?"""(.*?)"""', open(f, encoding='utf-8').read(), re.S); P = [' '.join(x.split()) for x in (m[1] if m else '').split('\n\n')]
+        d = next((x for x in P if x and not x.startswith('python3 ')), '')
+        if not d: sys.exit(f'APP PROBLEM: tools/{name} does not say at its top what it does (tools/README.md lists it)')
+        d = re.split(r'(?<=[a-z)\]"`”])\. (?=\S)|\.$', d)[0].rstrip(':'); rows.append(f"| `{name}` | {d.replace('|', '/')} |")
+    a, z = '<!-- scripts: made by tools/site/catalogue.py from the scripts; do not edit -->', '<!-- /scripts -->'
+    if a not in text or z not in text: sys.exit('APP PROBLEM: tools/README.md lacks the markers of "Every script"')
+    new = text[:text.index(a) + len(a)] + '\n| Script | What it does |\n|---|---|\n' + '\n'.join(rows) + '\n' + text[text.index(z):]
+    if new != text: open(p, 'w', encoding='utf-8').write(new)
+
+if __name__ == '__main__': main(); pending(); scripts(); print('docs/WORKS.md, docs/PENDING.md and the script list of tools/README.md written')

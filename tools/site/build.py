@@ -49,7 +49,7 @@ for f in glob.glob(os.path.join(ROOT, 'library', 'glossary', '*.json')):
 try: WORKS = prepare(os.path.join(ROOT, 'library'))
 except LibraryError as e: sys.exit('LIBRARY PROBLEM: ' + str(e))
 print('works', WORKS)
-import catalogue; catalogue.main(); catalogue.pending()   # docs/WORKS.md: every work's structure, numbering, sources and recordings; docs/PENDING.md: what each still lacks
+import catalogue; catalogue.main(); catalogue.pending(); catalogue.scripts()   # docs/WORKS.md: every work's structure, numbering, sources and recordings; docs/PENDING.md: what each still lacks; tools/README.md: every script
 jsonio.dump_shelf(os.path.join(ROOT, 'library', 'index.json'), json.load(open(os.path.join(ROOT, 'library', 'index.json'))))
 # the library-wide link numbers (tools/works/links.py): the runs of each work's numbers, one small file for the app and the preview service
 with open(os.path.join(ROOT, 'library', 'links.json'), 'w', encoding='utf-8') as _f: json.dump(json.load(open(os.path.join(ROOT, 'tools', 'works', 'links-global.json'), encoding='utf-8')), _f, ensure_ascii=False, separators=(',', ':'))

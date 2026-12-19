@@ -16,7 +16,7 @@ the Sukhmani Sahib are taken from their works. Loaded by part (`"load": "parts"`
   whose Sri Guru Granth Sahib is typed from the SGPC's 1,430-Ang edition. The Gurbani in it is marked public domain
   (Creative Commons Public Domain Mark 1.0); what the Shabad OS team made or arranged (its typing, line division,
   translations it compiled) is under Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0). Credited here, in the
-  root `README.md` and in the app's edition line; the files made from it here are shared under the same licence.
+  root `README.md` (the licence asks for it) and in the app's edition line; the files made from it here are shared under the same licence.
 - **Witnesses of the text** (scratch copies made by `tools/meanings/teeka.py fetch` from the owner's PDFs in the private
   `scriptures-data`, `reference/pa/commentaries/`, never committed): the Gurbani printed in Prof. Sahib Singh's Sri Guru
   Granth Darpan and in the Faridkot Teeka. `source/check.py` compares them word by word (`reconciliation.md`).

@@ -22,3 +22,6 @@ One part. Items `sh1`–`sh7`, `kashi`, `sh8` (type `shloka`), `phala` (`phalash
 The readers' introduction (`intro` in `library/index.json`, shown in ⓘ About this work) states only what these support:
 - The owner's printout: N. Balasubramanian, सार्थ बिल्वाष्टकम्, sanskritdocuments.org (scriptures-data …/bilvashtakam/printouts/sanskritdocuments/bilva8mean.pdf): the leaf offered in threes, identified with the Lord; chanted in puja during archana; the closing verse on the benefit.
 - The text itself: the threes named in its verses, the Kashi verse and the phalashruti (our text and meanings).
+
+## Permissions
+A traditional stotra, in the public domain. The text is the owner's pasted text (the words of the Sounds of Isha recording), checked against the owner's printout of sanskritdocuments.org, N. Balasubramanian's *सार्थ बिल्वाष्टकम्*; every choice is in `reconciliation.md`. Our own Hindi and English meanings are the default. The second English source is copied from that printout ("Meaning of the verse", N. Balasubramanian; the site says its texts are for personal study and research, not to be reposted for promotion or commercial use without permission); it is included for personal study, and permission has not been requested. Audio: Sounds of Isha (`6rJExE8HGVg`).

@@ -44,3 +44,6 @@ Rebuild: `python3 tools/works/shri-rudram/source/settle.py && python3 tools/work
 The readers' introduction (`intro` in `library/index.json`, shown in ⓘ About this work) states only what these support:
 - The owner's printouts of shlokam.org, Rudram Namakam and Rudram Chamakam (scriptures-data …/shri-rudram/printouts/shlokam/): Taittiriya Samhita, eleven anuvakas each, "namah" and "cha me", recited together and central to Rudra Abhishekam.
 - The text itself and our anuvaka titles (the Panchakshari in anuvaka 8).
+
+## Permissions
+(Namakam and Chamakam, Taittirīya Saṃhitā 4.5 and 4.7). The Vedic text is in the public domain. Its Devanagari, with svaras, follows the owner's printouts of shlokam.org's pages "Rudram Namakam" and "Rudram Chamakam" (shlokam.org/shloka/rudram-namakam.htm, rudram-chamakam.htm). The text-layer repairs and two typo fixes are in `reconciliation.md`. The meanings are our own; shlokam.org's English is not included. The transliteration is made from the Devanagari. Audio: the Sri Sathya Sai Official channel's YouTube recordings (`GbQM33333xs` Namakam, `0Gap1jjn2EM` Chamakam), confirmed by the owner.

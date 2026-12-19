@@ -25,3 +25,6 @@ Audio (Pramod Medhi):
 The readers' introduction (`intro` in `library/index.json`, shown in ⓘ About this work) states only what these support:
 - Shri Saibaba Sansthan Trust, Shirdi (https://sai.org.in/sites/default/files/2011e-pages-21-37.pdf): Madhavrao Adkar composed Aarti Saibaba at Shirdi in 1903–04; Baba's blessing.
 - The text itself: the sections and the signatures (Madhav, Ganu, Nama, Balkrishna Vishwanath Deo), our text from the owner's two printouts (tools/works/shirdi-sai-dhoop-aarti/reconciliation.md).
+
+## Permissions
+The verse text (Mādhava Aḍakara, Dāsagaṇu, Saint Nāmadeva, Mohinīrāja, Upāsanī Mahārāja, B. V. Deva, Vedic and traditional prayers) was settled by comparing two web printouts supplied by the owner (missionkuldevi.in and shirdisaibabakripa.org); see `reconciliation.md`. Our own Hindi and English meanings are the default and cover all 64 verses. The second English source is copied from the shirdisaibabakripa.org printout ("Shirdi Sai Baba Evening (Dhoop) Arati", by Manisha Rautela Bisht; the site states a Creative Commons Attribution-Noncommercial-No Derivative Works 2.5 licence) for every verse it translates, with only typos fixed. It is included for personal study, and permission has not been requested. The Śrī Guru-prasāda-yācanā-daśaka (B. V. Deva) is included at the owner's request. Audio: Pramod Medhi.

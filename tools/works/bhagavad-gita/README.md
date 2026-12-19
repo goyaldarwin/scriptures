@@ -22,7 +22,7 @@ Shelf: हिन्दू धर्म › इतिहास › महाभ�
 - **Word meanings** (`glossary/sa.json`, the work's own; Hindi and English): the drafts' word-by-word glosses, lined up with the words as the verse prints them and gathered per word by `source/words.py`; a word the shared dictionary has is left to it (four of its entries gained the Gītā's sense: देव, का, श्रेयो, तमः). The speakers' lines and the colophons have our own entries (`source/words_ours.json`). Each word's root and grammar (`source/words_grammar.json`) were decided one by one against its verse: a parser (vidyut) proposed the root, case or tense, and each proposal was checked and corrected by hand.
 
 ## Sources and permissions
-The Sanskrit text is public domain (sanskritdocuments.org: for personal study and research). Besant (1922) and Telang (1882) are public domain. The Bhaktivedanta Book Trust's book is the owner's copy, used only to check facts; nothing of it is published. No permission has been requested from sanskritdocuments.org.
+The Sanskrit text is public domain (sanskritdocuments.org: for personal study and research). Besant (1922) and Telang (1882) are public domain. The Bhaktivedanta Book Trust's book is the owner's copy, used only to check facts; nothing of it is published. Gita Press's Hindi is © Gita Press, Gorakhpur, shown credited to it. No permission has been requested from sanskritdocuments.org or Gita Press.
 
 ## Structure
 - **Hierarchy:** the Gītā Dhyānam (part and section `dhyana`, marked ॐ, nine verses of type `dhyana`, cited "Dhyan N"), then eighteen parts, the adhyāyas (keys `1` … `18`, each marked with its number in the list of parts and named by its yoga) › one section each, the adhyāya (`1` … `18`, labelled "Adhyay N" / "अध्याय N" in `work.json` → `sections`) › ślokas.
