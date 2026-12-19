@@ -37,9 +37,10 @@ Nothing is called a title.
 | Independent | two sources are independent when neither is made from the other and they are not made from one common copy. Two pages of one website are not independent; a website that does not say where its text comes from is not independent until shown otherwise |
 | Meaning | a rendering of a verse in a language the reader reads |
 | Summary (ਭਾਵ) | what a whole shabad says, in one to three sentences of ours, kept apart from its meaning |
-| Commentary | an explanation of a verse by a guru or ācārya |
+| Commentary | an explanation of a verse's thought, by a guru or ācārya, or ours, which names whose view each is |
 | Footnote | a remark that comes with a meaning or a commentary |
 | Note | only the reader's own note, kept on their device |
+| Word meaning | what a word of a verse means, opened by a tap; the dictionary keeps every meaning a word has, numbered |
 | Mark | which of a word's numbered meanings it has at one place of a verse (`senses.json`); a place without one is not marked yet |
 
 ## Languages

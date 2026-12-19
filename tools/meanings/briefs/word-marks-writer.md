@@ -12,6 +12,7 @@ You get a batch from `tools/meanings/word_marks.py prepare`: each verse, our che
 - **Our checked meaning of the line decides**, read with the verse itself and, where the line is short, its neighbours in the work. A dictionary's first meaning is not a default: look at each place on its own, and at a word's second time in the verse (`word@2`) on its own too.
 - **One number almost always.** Two (`[1, 2]`) only where the line truly carries both (a pun, a teacher's double reading our footnote gives), or where it is genuinely open between them. Never two because you did not decide.
 - Where two entries say the same thing in different grammar (O Damodar / Damodar), the one that fits the line's grammar.
+- **A formula that comes again** (a chapter's closing इति, ਪਰਮ ਗਤਿ) and the forms of one word (पुरुष, पुरुषः, पुरुषो) have the same meaning wherever the sense is the same: look back at what you chose before.
 - **No meaning fits:** in place of the number write the meaning it has here, in the dictionary's languages (`"<word>": "सँवारा = accomplished"`). Do not take the nearest one. Say the same when a listed meaning is right but worded wrongly or too narrowly.
 - **The root shown is that meaning's own.** Where the batch gives a root that belongs to another meaning of the word (बंदि "captivity" with the root वंदना करना), say it in your report.
 - If our meaning of the line itself looks wrong to you, mark what our meaning says and tell the session; do not settle it in the marks.

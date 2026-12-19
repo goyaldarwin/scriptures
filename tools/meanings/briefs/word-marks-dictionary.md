@@ -10,6 +10,7 @@ For each word: `python3 tools/meanings/word_marks.py show OUT_DIR <word> …` pr
 - **Two meanings under one number** ("of; anyone") become two: the old number keeps the one most of its places have, the other gets a new number, and every place of it is given its number again in `marks`, the ones already marked included.
 - **Same meaning, other grammar:** do not add a meaning for a tense, gender or number a reader would not notice; word the existing one to cover it ("strike, strikes; strike!"). Add one where the sense itself differs.
 - A general dictionary: no "here", no one work's context; a name ("Siddhi, consort of Gaṇeśa") says whose. Hindi, Punjabi and English say the same thing. Gurbani entries: Punjabi and English always, Hindi only if every meaning of the word has it. Plain words (`docs/PLAYBOOK.md` §4–5); Sanskrit words checked (`tools/meanings/sanskrit_dict.py look`).
+- **A word's forms together:** look up its other forms (पुरुष, पुरुषः, पुरुषो; होय, होई) and word the same meaning the same way in each.
 - **Roots:** when you write a word's list, give `r` (and `g`, where it is there) to each meaning that has it, its own and only where you are sure; leave it out otherwise.
 - Every written-out meaning ends with a number. A proposal you do not agree with gets the number you think right, with the reason in `why`.
 

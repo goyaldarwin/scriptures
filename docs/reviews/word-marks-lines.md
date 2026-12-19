@@ -4,10 +4,7 @@ Each is marked as our meaning stands. A line settled in its meaning or text leav
 
 ## sukhmani-sahib
 
-- None clearly wrong. To look at: a06.p6 ਹਸਤ ਕਰ ਚਲਹਿ, where ਹਸਤ and ਕਰ are both marked "hands"; our "move and do their work" may instead read ਕਰ as "do".
-
-## sukhmani-sahib
-
+- a06.p6 ਹਸਤ ਕਰ ਚਲਹਿ, where ਹਸਤ and ਕਰ are both marked "hands"; our "move and do their work" may instead read ਕਰ as "do".
 - a10.p4 ਸਭ ਤੇ ਨੇਰੈ: our meaning is "near to all"; the word ਤੇ is "from, than" ("nearest of all"). Marked 1.
 - a09.p5 ਸਰਬ ਕੋ ਗਿਆਨੁ: our meaning is "for everyone"; the word ਕੋ is "of". Marked 3.
 - a10.p5 ਭਾਣਾ: our Punjabi has the noun (ਉਸ ਦਾ ਭਾਣਾ ਹੈ), our English the verb ("he wills"). Marked 1, the verb.
@@ -34,7 +31,7 @@ Each is marked as our meaning stands. A line settled in its meaning or text leav
 
 ## parashurama-chalisa, parvati-chalisa, pitar-chalisa, pretraj-chalisa
 
-- None. parvati cau3: our meaning has no word of its own for हित (रक्षा लय हित, "for protection and dissolution"); marked 3.
+- parvati cau3: our meaning has no word of its own for हित (रक्षा लय हित, "for protection and dissolution"); marked 3.
 
 ## pretraj-chalisa, radha-chalisa, ram-chalisa, ramayan-aarti, ramdev-chalisa
 
@@ -96,9 +93,6 @@ Each is marked as our meaning stands. A line settled in its meaning or text leav
 - 2.5: our meaning leaves out हि (for).
 - 4.7, 6.4: our meaning leaves out हि; marked "indeed".
 - 3.22: मे is मेरा in our Hindi and "for me" in our English.
-
-## bhagavad-gita
-
 - 11.37 ते: "they" and "to you" are both open, and our meaning has both words; marked [1, 2].
 - 13.17 च: our Hindi has "होकर भी" (yet), which no number of च has; marked 1.
 - 14.27 अमृतस्याव्ययस्य: our Hindi may be read as two things, "अमृत और अविनाशी ब्रह्म"; the English is clear.
@@ -122,35 +116,9 @@ Each is marked as our meaning stands. A line settled in its meaning or text leav
 
 - 1.12.3 तद्ध: not in our meaning; marked "then, that".
 - 2.13.1 सह (the second): our meaning says only "lies turned towards the woman"; marked "together".
-
-## chandogya-upanishad
-
-- दक्षिणा [1]: the Hindi "दक्षिण दिशावाली" is right, the English "southward" is not; needs "the south, southern" (3.15.2, 4.5.2).
-- भूतं: "what exists, what has come to be" is missing (3.15.4); [1] is only the past, [2] only a creature.
-- किं: "why" is missing (3.16.7, 4.10.3).
-- बभूव [1]: the English "has been, is" lacks "became" (3.17.6).
-- देवं: the plain "the god, a god" is missing; Sūrya is meant (3.17.7), neither the Self nor God.
-- ते [4]: says feminine only; ते is also the neuter dual (ते आण्डकपाले, 3.19.1). Its Hindi "उन दोनोंको" is only the accusative; the nominative "वे दोनों" is missing.
-- प्रति: "at, at the time of" is missing (3.19.3, twice).
-- समं: "equal to" is missing (4.1.2, the light equal to the sky).
-- परः: "the other (one)" is missing (4.1.3 the other swan, 4.2.3 Raikva).
-- प्रजाः: "people" is missing (4.1.4, 4.1.6); [2] is a king's subjects.
-- कः [3]: gives Ka only as a name of Viṣṇu; "Ka, Prajāpati" is missing (4.3.6).
-- मे: "to me" (मुझे) is missing beside "for me" (4.5.2, 4.6.3, 4.7.3, 4.8.3), and "by me" (श्रुतं मे, 4.9.3).
-- यो [2] "this": taken for यो नु कथम् (4.1.3, 4.1.5), where our line has "this Raikva"; strictly it is the relative "who, the one who".
-- देव [2]: "the shining god" for a plain "one god" (4.3.6). Marked 2.
-
-## chandogya-upanishad
-
 - 5.2.6 स हि ज्येष्ठः: our meaning leaves हि out; 1 (ही = indeed) is marked.
 - 5.1.6 and 5.1.7 प्राणा(ः): our Hindi explains इन्द्रियाँ, our English "the powers of life in the body"; 2 (इन्द्रियाँ (प्राण)) is marked, and 4 in 5.1.15, where the word is named as a word.
-
-## chandogya-upanishad
-
 - 7.3.1 मनो ह्यात्मा मनो हि लोको मनो हि ब्रह्म: the Hindi reads हि as ही, the English opens with "For"; the two languages differ. Marked [1] "indeed" in all three places, with the Hindi.
-
-## chandogya-upanishad
-
 - 7.10.1: व्याधीयन्ते is "दुःखी होते हैं" in our Hindi and "fall sick" in our English.
 - 7.11.1: वा (वै) in वर्षिष्यति वा, twice, is left out of our meaning ("it will rain").
 - 7.14.1: स्मरः is taken as the one who remembers, while the verse before it and the same line's स्मरात् have memory.
@@ -164,9 +132,6 @@ Each is marked as our meaning stands. A line settled in its meaning or text leav
 
 - 2.43: our meaning takes परिवारितः as the name of an asura, carrying the sentence on to वृतो in 2.44; the other reading is "surrounded", of Bāṣkala. Marked as our meaning has it.
 - 3.19 (third च), 5.82 (first च), 5.99 च: our meaning leaves the word untranslated.
-
-## durga-saptashati
-
 - 11.27: "पापेभ्यो नः सुतानिव": the second नः is not in our meaning (a repeated "us", or "our" with सुतान्). Marked 1.
 - 11.7: our meaning leaves वा out.
 - 12.12: our meaning leaves च (या च वार्षिकी) out.
@@ -201,9 +166,5 @@ Each is marked as our meaning stands. A line settled in its meaning or text leav
 - 32.cau1, बूझिअ: our meaning ("can calamity come") leaves the word out.
 - 35.cau4, पारा: our "to the end" / पूरा also carries पार (1); marked 2, "could".
 - 26.cau1, कोटि: the Hindi says करोड़ों, the English "countless".
-
-## manas
-
 - sundar.55.do55: Hindi "करोड़ों कालों", English "ten million Deaths": कोटि is loose in one, exact in the other.
 - sundar.58.do58: Hindi "करोड़ों उपाय", English "endless care": the same (marked 2, countless).
-

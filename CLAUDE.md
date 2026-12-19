@@ -2,7 +2,7 @@
 
 Live site: https://scriptures.craadle.org/ (published from `main`). Owner: Darwin Goyal (`goyaldarwin`).
 
-**Read first:** `docs/GLOSSARY.md` (one word for one thing), `docs/START-HERE.md` (the documents, the repositories, the status of each work), `docs/PLAYBOOK.md` (every rule and preference), `docs/HOW-TO.md` (procedures), `docs/LIBRARY.md` (data format).
+**Read first:** `docs/GLOSSARY.md` (one word for one thing), `docs/START-HERE.md` (the documents, the repositories, the status of each work), `docs/PLAYBOOK.md` (every rule and preference), `docs/MEANINGS.md` (meaning, summary, footnote, commentary, word meaning: what each is for, its rules, process and briefs), `docs/HOW-TO.md` (procedures), `docs/LIBRARY.md` (data format).
 
 Non-negotiables:
 - Accuracy above all, then unambiguity, clarity, consistency, structure; never traded for distance from a copyrighted translation. Never write a scripture text from memory; texts come from the owner's sources (or web sources the owner allows), with every choice in the work's `reconciliation.md`.

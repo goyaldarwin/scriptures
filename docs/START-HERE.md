@@ -4,7 +4,7 @@ This repository holds everything about the scriptures library: the website, the 
 
 ## Prompt to paste in a new session
 
-> Clone github.com/goyaldarwin/scriptures and read `CLAUDE.md`, `docs/START-HERE.md`, `docs/PLAYBOOK.md`, `docs/HOW-TO.md` and `docs/LIBRARY.md` before doing anything. Then: **[the task]**. Follow the playbook. Each work's source of truth is the source I gave for it (see its README). Test at phone size (390×844) with screenshots. Commit and push when done, and tell me in plain words what changed.
+> Clone github.com/goyaldarwin/scriptures and read `CLAUDE.md`, `docs/GLOSSARY.md`, `docs/START-HERE.md`, `docs/PLAYBOOK.md`, `docs/MEANINGS.md`, `docs/HOW-TO.md` and `docs/LIBRARY.md` before doing anything. Then: **[the task]**. Follow the playbook. Each work's source of truth is the source I gave for it (see its README). Test at phone size (390×844) with screenshots. Commit and push when done, and tell me in plain words what changed.
 
 ## The documents
 
@@ -15,17 +15,17 @@ This repository holds everything about the scriptures library: the website, the 
 | `docs/START-HERE.md` | this page: the repositories, how the pieces fit, the status of each work, what is open |
 | `docs/PLAYBOOK.md` | every rule and preference of the owner, by topic |
 | `docs/HOW-TO.md` | step-by-step procedures: add a work, a meaning source, a commentary, a recording; fix a text; change the app |
-| `docs/MEANINGS.md` | what we write under a verse (meaning, summary, footnote, commentary): what each is for, its rules, its process and its prompts |
+| `docs/MEANINGS.md` | what we write under a verse (meaning, summary, footnote, commentary, word meaning): what each is for, its rules, its process and its prompts |
 | `docs/LIBRARY.md` | the data format (`library/`), field by field |
 | `docs/WORKS.md` | every work side by side (made by the build, never edited): its levels, verse types, how a verse is cited, its meanings and recordings, and what is not yet the same in every work |
-| `docs/PENDING.md` | what each work still lacks (made by the build, never edited): meanings, line by line, word meanings, recordings, starts to hear, introductions, topic titles; and who does each kind, so work can be picked up as time and Claude's bandwidth allow |
+| `docs/PENDING.md` | what each work still lacks (made by the build, never edited): meanings, line by line, word meanings, words to mark with the meaning they have in the verse, recordings, starts to hear, introductions, topic titles; and who does each kind, so work can be picked up as time and Claude's bandwidth allow |
 | `docs/ROADMAP.md` | work not done yet |
 | `docs/SWEEP.md` | the prompt for a full correctness and consistency audit of every work, the app and both repositories ("Run docs/SWEEP.md") |
 | `docs/APPS.md` | the store apps |
 | `docs/reviews/` | readings a session still has to settle, and the audits |
 | `tools/meanings/style.md` | how our meanings are written (§1 first: from the verse, its word meanings, the dictionaries and its context in the work and the nearby verses; accuracy never traded away) |
 | `tools/meanings/LINES-BRIEF.md` | the brief for dividing an existing meaning into one piece per verse line |
-| `tools/meanings/briefs/` | the brief for each step of writing our meanings (the Mānas, the Sanskrit works, Sri Guru Granth Sahib): writer, reviewer, copy auditor, accuracy checker, consistency pass (`docs/HOW-TO.md`) |
+| `tools/meanings/briefs/` | the brief for each step of writing our meanings and their footnotes, commentary and word meanings (the Mānas, the Sanskrit works, Sri Guru Granth Sahib, the Mahābhārata): writer, reviewer, copy auditor, accuracy checker, consistency pass (`docs/HOW-TO.md`) |
 | `tools/README.md` | every script, folder by folder, and how to rebuild everything |
 | `tools/audio/README.md` | the audio sources: how a recording is transcribed, aligned and timed |
 | `tools/group/README.md` | the group paath relay (one phone plays, the others follow): what it does and how to deploy it on Cloudflare |
@@ -93,7 +93,8 @@ library/ ─ tools/site/build.py (checks everything first) ─► index.html, ap
 | Mahābhārata (`itihasa/mahabharat/mahabharata`) | Gita Press (codes 32–37), the owner's six e-books, 18 parvas, 2,107 adhyāyas: 83,928 numbered verses and 6,738 of the dākṣiṇātya reading the book prints among them, read from the e-books' Unicode text (no OCR); the book's slips put right by its own numbers and Hindi, every place in `source/check.md`; compared line by line with three other editions, every slip of the typing corrected in `source/corrections.json`; meanings loaded by part | Gita Press Hindi with the book's notes, copied; ours in English, every verse and every adhyāya's title (`source/english.py`; the readings chosen in `source/readings_en.tsv`); no word meanings yet (`"words": "partial"`) | none yet |
 
 ## For a session to settle (PLAYBOOK §2: decide, never leave doubts for the owner)
-- Nothing open. A new work's or kāṇḍa's doubts go to `docs/reviews/` and are settled before its pull request is merged.
+- `docs/reviews/word-marks-lines.md`: lines whose two languages take a word differently, or leave it out, found while marking the words.
+- A new work's or kāṇḍa's doubts go to `docs/reviews/` and are settled before its pull request is merged.
 
 ## To build next
 - **Line times for every recording timed verse by verse** (the owner's choice: the code is in, the run waits): run the `alignment` workflow again on each such recording, its old `alignment/<video id>.json` removed first on the run's branch (a result on file is reused, never searched again), one run at a time so CI and the owner's timing sends are never queued behind it; then `alignment_merge.py` and `make_timings.py` for it and the works that take it (`tools/audio/METHOD.md`, step 2, "Each line's time is kept too"). The Granth's paath (Bhai Pishora Singh) first: its long shabads scroll most.

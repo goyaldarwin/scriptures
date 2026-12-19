@@ -1,8 +1,8 @@
 # What we write under a verse, how, and with which prompt
 
-Four things stand under a verse, each with its own work to do. This page says what each is for, the rules all four share, the rules of each, and the process and the prompt (the brief) that makes it. The finer rules of language are in `tools/meanings/style.md`; the owner's decisions with their reasons in `docs/PLAYBOOK.md` §4; the commands in `docs/HOW-TO.md`.
+Four things stand under a verse, each with its own work to do, and each of its words opens its meaning at a tap. This page says what each is for, the rules all share, the rules of each, and the process and the prompt (the brief) that makes it. The finer rules of language are in `tools/meanings/style.md`; the owner's decisions with their reasons in `docs/PLAYBOOK.md` §4; the commands in `docs/HOW-TO.md`.
 
-## The four
+## The four, and the word
 | | What it answers | Length | Where |
 |---|---|---|---|
 | **Meaning** | What does the verse say? | a line for each line | every verse |
@@ -10,9 +10,11 @@ Four things stand under a verse, each with its own work to do. This page says wh
 | **Footnote** | What does the verse take for granted that I do not know? (a person, a story, a custom, a belief, an event, a pun) | one to three short sentences | only where the meaning is not clear without it |
 | **Commentary** | What is the thought inside it, and how have the teachers read it? | 35 to 170 words | the Upaniṣads, the Vedic hymns, the Bhagavad Gītā, the Japji Sahib |
 
+| **Word meaning** | What does this word mean, here? | a few words | every word, at a tap |
+
 A thing is said in one of them only: what the meaning says, the footnote does not repeat; what the footnote tells, the summary does not retell. The reader can always tell the verse's words from ours: **the meaning holds only what the verse says or plainly implies; everything we draw from it stands apart, under its own name.**
 
-## Rules all four share
+## Rules all share
 1. **Accuracy first.** From the original verse, its grammar, the dictionaries and its context; the commentaries are read to check, and a fact is never written from memory.
 2. **Everyday language.** The words a person uses at home today, in short sentences. The test: a reader of fifteen who has never opened a commentary follows it at first reading. The commentaries' own vocabulary is the usual way bookish words come in; their sense is taken, not their words. What a commentary adds in brackets is its own, not the verse's: it does not slip into the line as if the verse said it. A hard word stands only when it is the verse's own or a term the tradition lives by (ਨਾਮ, ਹੁਕਮ, ਸਾਧ ਸੰਗਤ), and is made plain where it stands.
 3. **Context.** Read the whole shabad, hymn or episode before writing a line of it.
@@ -47,8 +49,25 @@ Only for what the verse takes for granted: who, what, which story, which custom,
 ## Commentary
 Opens the thought of a verse for someone who has never read philosophy: begin with the thought, open the image, say how the verse follows from the one before, name each teacher whose view it is, evenly. As long as the verse needs, never filled. In full: `docs/PLAYBOOK.md` §4, "Our own commentary".
 
+## Word meanings
+The dictionary keeps every meaning a word has; the verse decides which one is shown (`docs/PLAYBOOK.md` §5).
+1. **Our checked meaning of the line decides,** so a work's words are marked only once its meanings are written and reviewed. The commonest meaning is never a default.
+2. **The small words matter as much as the great ones:** of, to, from, who, "indeed" are where one spelling has the most meanings (ते, को, कर, ਤੇ, ਕਰ), and where a reader loses the line.
+3. **A word that fits no meaning is the dictionary's fault, not the line's.** The nearest meaning is never taken: the missing one is added. Settling the dictionary corrects far more than reading the marks again does, so it comes before the second reading.
+4. **One word, its forms read together:** पुरुष, पुरुषः and पुरुषो are three entries of one word; their meanings are worded alike and their marks agree. A formula that comes again (इति closing a chapter, ਪਰਮ ਗਤਿ) has the same meaning wherever it comes; batches are read by different readers, so this is looked at across them at the end.
+5. **A name is not its word:** शिव may be the god or "auspicious", सिद्धि a power, a consort of Gaṇeśa or the poet. Our meaning of the line says which.
+6. **Where our meaning leaves the word out, or its two languages take it differently,** the mark follows what our meaning says, and the line goes on the list of lines to look at (`docs/reviews/word-marks-lines.md`). Reading every word this closely is also the best test our meanings get.
+
 ## The process and the prompts
-Each step is one agent's, with its own brief in `tools/meanings/briefs/`; a later step's fix wins. The commands: `docs/HOW-TO.md`, the sections named "Write our own meanings…" and "Write footnotes or a commentary".
+**How a round is run,** whatever is being written:
+- **A sample first:** a few verses of each kind go to the owner before the whole work; his corrections become rules here and in the brief, and only then does the round start.
+- **Batches side by side,** each agent writing a file of its own and nothing in the repository; what batches share (a note told at many verses, a dictionary entry, a name's spelling) is settled once, by the session or by one agent, between the writing and the checking.
+- **The checker chooses before looking:** the writer's answer is covered, the verse read, then the two compared. A checker who starts from the writer's answer agrees with it.
+- **A report is true of the batch as it was written:** after the shared things are settled, an older report may name what is already put right; each finding is looked up again before it is applied.
+- **A second reading goes where it changes something:** every place where the first round shows many corrections (meanings, footnotes, commentary: always); for marks, one batch in four whole and the places the writer was unsure of. A writer is asked for his doubts, and honest ones are worth more than few.
+- **The round ends whole:** a part or a work is finished, checked and published before the next begins, and the owner is told what it cost, so that he can choose the next.
+
+Each step is one agent's, with its own brief in `tools/meanings/briefs/`; a later step's fix wins. The commands: `docs/HOW-TO.md`, the sections named "Write our own meanings…", "Write footnotes or a commentary", "Write the Gurbani word meanings" and "Mark which meaning a word has in each verse".
 
 | | 1. Write | 2. Read and correct | 3. Copy audit | 4. Accuracy | 5. One voice |
 |---|---|---|---|---|---|
@@ -59,5 +78,7 @@ Each step is one agent's, with its own brief in `tools/meanings/briefs/`; a late
 | Footnotes, Gurbani | `footnote-writer.md` | `footnote-checker.md` | | in step 2: every source opened | |
 | Footnotes, the Mānas | `manas-footnote-writer.md` | `manas-footnote-checker.md` | | in step 2 | |
 | Commentary | `commentary-writer.md` | `commentary-checker.md` | | in step 2 | |
+| Word meanings, Sri Guru Granth Sahib | `pa-words-new-writer.md` | `pa-words-new-reviewer.md` | | in step 2 | |
+| Which meaning a word has in each verse | `word-marks-writer.md`, then the dictionary: `word-marks-dictionary.md` | `word-marks-checker.md` | | in step 2 | the session: forms and formulas across the batches |
 
 **When the owner finds a fault in one verse,** ask which rule let it through. Correct the verse, then the rule here and the brief, then look for the same fault in the rest.
