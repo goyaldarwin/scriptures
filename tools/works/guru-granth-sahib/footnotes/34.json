@@ -199,21 +199,6 @@
   ],
   "763.2": [
    {
-    "pa": "ਬਲਿ ਰਾਮ ਜੀਉ (ਹੇ ਪ੍ਰਭੂ ਜੀ, ਮੈਂ ਸਦਕੇ ਜਾਂਦਾ ਹਾਂ) ਇਸ ਛੰਤ ਦੀਆਂ ਕਈ ਤੁਕਾਂ ਦੇ ਅਖ਼ੀਰ ਵਿੱਚ ਮੁੜ-ਮੁੜ ਗਾਇਆ ਜਾਂਦਾ ਹੈ। ਅਰਥ ਵਿੱਚ ਇਹ ਹਰ ਵਾਰ ਨਹੀਂ ਲਿਖਿਆ ਗਿਆ।",
-    "en": "Bal Ram Jio (O dear Lord, I am a sacrifice to you) is sung again and again at the end of many lines of this Chhant. The meaning does not repeat it each time.",
-    "from": [
-     0
-    ],
-    "facts": [
-     {
-      "fact": "ਬਲਿ ਰਾਮ ਜੀਉ ends many lines of the Chhant and means 'O Ram, I am a sacrifice'",
-      "type": "commentary",
-      "source": "guru-granth-sahib 763.2; Darpan, Ang 763 (ਬਲਿ—ਸਦਕੇ, ਰਾਮ—ਹੇ ਰਾਮ)",
-      "check": "confirmed"
-     }
-    ]
-   },
-   {
     "pa": "ਇੱਥੇ 'ਬਾਬਾ' (ਪਿਤਾ) ਗੁਰੂ ਹੈ, ਜੋ ਵਹੁਟੀ (ਜਿੰਦ) ਨੂੰ ਪਤੀ-ਪ੍ਰਭੂ ਨਾਲ ਵਿਆਹੁੰਦਾ ਹੈ; ਸਹੁਰਾ ਘਰ ਪ੍ਰਭੂ ਦਾ ਘਰ ਹੈ। ਵਿਆਹ ਤੋਂ ਪਹਿਲਾਂ ਪੰਡਿਤ ਪੱਤਰੀ ਵੇਖ ਕੇ ਚੰਗਾ ਦਿਨ ਅਤੇ ਵੇਲਾ ਕੱਢਦਾ ਸੀ; ਉਸ ਨੂੰ ਸਾਹਾ ਆਖਦੇ ਹਨ।",
     "en": "The father here is the Guru, who gives the soul-bride in marriage to the Husband, God; the in-laws' home is God's home. Before a wedding a pandit looked in his almanac and worked out a lucky day and hour; this is called the saha.",
     "facts": [
@@ -294,6 +279,14 @@
     "why": "a plain name of God, or a term: the tapped word explains it",
     "en": "The nine treasures (nav nidh): in Puranic lore, the nine treasures of Kuber, the god of wealth; here, every kind of wealth.",
     "pa": "ਨੌਂ ਨਿਧੀਆਂ: ਪੁਰਾਣਿਕ ਕਥਾ ਅਨੁਸਾਰ ਧਨ ਦੇ ਦੇਵਤੇ ਕੁਬੇਰ ਦੇ ਨੌਂ ਖ਼ਜ਼ਾਨੇ; ਇੱਥੇ ਹਰ ਤਰ੍ਹਾਂ ਦਾ ਧਨ।"
+   }
+  ],
+  "763.2": [
+   {
+    "from": 0,
+    "why": "the meaning itself says it, in every line that has the refrain: 'O Lord, I am a sacrifice to you'",
+    "en": "Bal Ram Jio (O dear Lord, I am a sacrifice to you) is sung again and again at the end of many lines of this Chhant. The meaning does not repeat it each time.",
+    "pa": "ਬਲਿ ਰਾਮ ਜੀਉ (ਹੇ ਪ੍ਰਭੂ ਜੀ, ਮੈਂ ਸਦਕੇ ਜਾਂਦਾ ਹਾਂ) ਇਸ ਛੰਤ ਦੀਆਂ ਕਈ ਤੁਕਾਂ ਦੇ ਅਖ਼ੀਰ ਵਿੱਚ ਮੁੜ-ਮੁੜ ਗਾਇਆ ਜਾਂਦਾ ਹੈ। ਅਰਥ ਵਿੱਚ ਇਹ ਹਰ ਵਾਰ ਨਹੀਂ ਲਿਖਿਆ ਗਿਆ।"
    }
   ]
  },
