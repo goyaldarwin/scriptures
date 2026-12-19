@@ -1,0 +1,18 @@
+{
+ "id": "madhvi-madhukar-jha",
+ "work": "hinduism/stotra/shankaracharya/bhaja-govindam",
+ "type": "youtube",
+ "lang": "sa",
+ "order": 2,
+ "title": {
+  "hi": "माधवी मधुकर झा",
+  "en": "Madhvi Madhukar Jha"
+ },
+ "window": 6,
+ "fill": 0,
+ "placement": "anchors",
+ "status": "review",
+ "status_reason": {
+  "en": "starts from the transcript and MMS; not yet set by ear"
+ }
+}
