@@ -1,0 +1,22 @@
+{
+"_about": "Books named in our footnotes and commentaries: the reader puts a small book before the name, and a tap says what the book is (app.js, bookHTML and bookSheet). match: the name as our text writes it, in each language (a regular expression); title, about, by, when: what the sheet says, in the language of the note tapped. Facts from: sikhiwiki.org (Faridkot Tika; Professor Sahib Singh), en.wikipedia.org/wiki/Steek_(Sikh_literature), sikhresearchjournal.org (the Shabdarth, mainly Teja Singh's).",
+"labels": {"pa": {"by": "ਲੇਖਕ", "when": "ਕਦੋਂ"}, "en": {"by": "By", "when": "When"}},
+"books": {
+"darpan": {"match": {"pa": "ਦਰਪਣ", "en": "Darpan"},
+ "title": {"pa": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਦਰਪਣ", "en": "Sri Guru Granth Sahib Darpan"},
+ "about": {"pa": "ਸਾਰੇ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਦੀ ਪੰਜਾਬੀ ਵਿੱਚ ਵਿਆਖਿਆ: ਔਖੇ ਸ਼ਬਦਾਂ ਦੇ ਅਰਥ ਅਤੇ ਹਰ ਸ਼ਬਦ ਦਾ ਪੂਰਾ ਅਰਥ, ਗੁਰਬਾਣੀ ਦੀ ਵਿਆਕਰਣ ਅਨੁਸਾਰ।", "en": "An explanation of the whole Guru Granth Sahib in Punjabi: the meanings of the hard words, then of each shabad, by the grammar of Gurbani."},
+ "by": {"pa": "ਪ੍ਰੋ. ਸਾਹਿਬ ਸਿੰਘ", "en": "Prof. Sahib Singh"}, "when": {"pa": "1962–64, 10 ਪੋਥੀਆਂ", "en": "1962–64, 10 volumes"}},
+"faridkot": {"match": {"pa": "(?:ਫ਼|ਫ਼|ਫ)ਰੀਦਕੋਟ(?: ਵਾਲ[ਾੇ])? ਟੀਕ[ਾੇ]", "en": "Faridkot Teeka"},
+ "title": {"pa": "ਫ਼ਰੀਦਕੋਟ ਵਾਲਾ ਟੀਕਾ", "en": "Faridkot Teeka"},
+ "about": {"pa": "ਸਾਰੇ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਦਾ ਪਹਿਲਾ ਪੂਰਾ ਟੀਕਾ। ਇਹ ਫ਼ਰੀਦਕੋਟ ਰਿਆਸਤ ਦੇ ਰਾਜਾ ਬਿਕਰਮ ਸਿੰਘ ਨੇ ਤਿਆਰ ਕਰਵਾਇਆ, ਇਸ ਲਈ ਇਸਦਾ ਇਹ ਨਾਂ ਹੈ।", "en": "The first full commentary on the whole Guru Granth Sahib. Raja Bikram Singh, ruler of Faridkot, had it made, and so its name."},
+ "by": {"pa": "ਗਿਆਨੀ ਬਦਨ ਸਿੰਘ; ਫਿਰ ਸਿੱਖ ਵਿਦਵਾਨਾਂ ਦੀ ਸਭਾ ਨੇ ਸੋਧਿਆ", "en": "Giani Badan Singh; then revised by a group of Sikh scholars"}, "when": {"pa": "ਪਹਿਲਾ ਖਰੜਾ 1883 ਤੱਕ; 1905 ਤੋਂ ਛਪਿਆ, 4 ਪੋਥੀਆਂ", "en": "First draft by 1883; printed from 1905, 4 volumes"}},
+"shabdarth": {"match": {"pa": "ਸ਼ਬਦਾਰਥ", "en": "Shabdarth"},
+ "title": {"pa": "ਸ਼ਬਦਾਰਥ ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ", "en": "Shabdarth Sri Guru Granth Sahib Ji"},
+ "about": {"pa": "ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਦੀ ਬਾਣੀ ਦੇ ਨਾਲ ਔਖੇ ਸ਼ਬਦਾਂ ਦੇ ਅਰਥ ਅਤੇ ਛੋਟੀਆਂ ਟਿੱਪਣੀਆਂ, ਪੰਜਾਬੀ ਵਿੱਚ।", "en": "The text of the Guru Granth Sahib with the meanings of its hard words and short notes beside it, in Punjabi."},
+ "by": {"pa": "ਮੁੱਖ ਤੌਰ ’ਤੇ ਪ੍ਰੋ. ਤੇਜਾ ਸਿੰਘ", "en": "Mainly Prof. Teja Singh"}, "when": {"pa": "1936–41, 4 ਪੋਥੀਆਂ", "en": "1936–41, 4 volumes"}},
+"santhya": {"match": {"pa": "ਸੰਥਿਆ", "en": "Santhya"},
+ "title": {"pa": "ਸੰਥਿਆ ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ", "en": "Santhya Sri Guru Granth Sahib"},
+ "about": {"pa": "ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਦੀ ਪੰਜਾਬੀ ਵਿੱਚ ਵਿਆਖਿਆ। ਇਹ ਪੂਰੀ ਨਹੀਂ ਹੋ ਸਕੀ: ਗ੍ਰੰਥ ਦੇ ਪਹਿਲੇ ਹਿੱਸੇ ਤੱਕ ਹੀ ਹੈ।", "en": "A commentary on the Guru Granth Sahib in Punjabi. It was never finished: it covers the first part of the Granth only."},
+ "by": {"pa": "ਭਾਈ ਵੀਰ ਸਿੰਘ", "en": "Bhai Vir Singh"}, "when": {"pa": "1958–62, 7 ਪੋਥੀਆਂ", "en": "1958–62, 7 volumes"}}
+}
+}

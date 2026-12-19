@@ -30,7 +30,7 @@ A commentary explains the verse (a guru's or ācārya's ṭīkā, a bhāṣya); 
 1. Keep the owner's copy in `scriptures-data` at the work's path, under `books/<publisher>/` or `printouts/<site>/`, with its `.meta.json`.
 2. Name it after its author or publisher (`shridhara`, `ramsukhdas`); its library id is `<lang>-<name>`, in the language it is written in (`sa` for a Sanskrit ṭīkā).
 3. Write `tools/works/<work>/commentary/<lang>/<name>.json` in the meaning format (`tools/works/README.md` → commentary): `title` (bilingual), `order`, `"copied": true`, `m` {verse id: the commentary on it}, `footnotes` for its footnotes. A commentary on several verses sits under the last of them. Make it with a script in `tools/works/<work>/source/` when it comes from a book, and record every choice in `reconciliation.md`.
-4. Export the work and build. ☰ › More settings › Sources then shows "Commentary" for this work (Off by default).
+4. Export the work and build. ☰ › More settings › Sources then shows its switch under "Commentary" for this work (off by default).
 5. Record the edition and permission status in the work's `README.md` under "Sources and permissions".
 
 Our own meanings (`meanings/<lang>/scriptures.json`) follow `tools/meanings/style.md`; `tools/meanings/prepare.py --work <work>` makes the batches to write, `apply_batches.py --work <work>` merges them, and the export checks them against the copied sources (`overlap.py`).

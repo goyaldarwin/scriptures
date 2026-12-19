@@ -609,29 +609,46 @@ async function persRemove(id){ if (!W) return; try { await persTx('readwrite', s
 
 /* ---------------- sources: meanings, commentaries and audio ---------------- */
 function srcList(kind){ return ((W.sources || {})[kind] || []).filter(s => s.status !== 'draft' || S.timing.on); }   // a draft recording is heard only while reviewing timings
-// a commentary ("cm") is off until the reader picks one (☰ › More settings › Sources › Commentary); the other kinds start on their first source
+// the commentaries ("cm") are chosen apart (cmOn below); the other kinds start on their first source
 // a single recording is never Off: its menu is not offered, so Off could not be undone
-function srcChoice(kind){ const list = srcList(kind); const sel = ((S.src[W.id] || {})[kind]); if ((sel === 'off' && !(kind === 'au' && list.length < 2)) || (kind === 'cm' && !sel)) return null; return (list.find(s => s.id === sel) || list[0] || null); }
+function srcChoice(kind){ const list = srcList(kind); const sel = ((S.src[W.id] || {})[kind]); if (sel === 'off' && !(kind === 'au' && list.length < 2)) return null; return (list.find(s => s.id === sel) || list[0] || null); }
 // one commentary written in two languages or more (hi-scriptures, en-scriptures) is one choice, and the reader shows it in
 // the languages lit in the capsule (the owner: the language is the capsule's to choose); a commentary in one language shows in it
 const cmName = s => s.personal ? s.id : s.id.slice(s.id.indexOf('-') + 1);
 const cmSet = s => srcList('cm').filter(o => cmName(o) === cmName(s));
+// the commentaries turned on (☰ › More settings › Sources, a switch each; all off at first), each by its first source, in the work's
+// order; kept in S.src[work].cm as source ids in the order they were turned on (an older file has one id, or 'off')
+const cmIds = () => { const x = (S.src[W.id] || {}).cm; return Array.isArray(x) ? x : x && x !== 'off' ? [x] : []; };
+const cmAll = () => srcList('cm').filter(s => cmSet(s)[0] === s);
+const cmIs = s => cmIds().some(id => cmSet(s).some(o => o.id === id));
+const cmOn = () => cmAll().filter(cmIs);
+const cmTitle = s => TT(s.title).replace(/ \([^()]*\)$/, '');   // its language is said beside its switch, not in its name
+function cmSwitch(s, on){ const c = S.src[W.id] = S.src[W.id] || {}, l = cmIds().filter(id => !cmSet(s).some(o => o.id === id)); if (on) l.push(s.id);
+  if (l.length) c.cm = l; else delete c.cm; if (c.cmo) delete c.cmo[cmName(s)]; save(); }
+// with two or more on, each is a row under the verse with its name, opened and closed by a tap (the owner); what is open is kept for the
+// whole work, so it is opened once, not at every verse. Until tapped, the first one turned on is open and the others closed
+const cmOpen = s => { const o = ((S.src[W.id] || {}).cmo || {})[cmName(s)], f = cmIds()[0]; return o != null ? o : cmSet(s).some(x => x.id === f); };
+function cmFold(btn){ const k = btn.dataset.k, s = cmOn().find(x => cmName(x) === k); if (!s) return; const open = !cmOpen(s), c = S.src[W.id], y = btn.getBoundingClientRect().top;
+  (c.cmo = c.cmo || {})[k] = open; save();
+  $$('#reader .cmh').forEach(b => { if (b.dataset.k === k) b.setAttribute('aria-expanded', open); }); $$('#reader .cmb').forEach(d => { if (d.dataset.k === k) d.hidden = !open; });
+  window.scrollBy(0, btn.getBoundingClientRect().top - y); }   // the same row in every verse above opened too: the row tapped stays under the finger
 // only: 'au' the recording alone (all the work's page needs), 'meanings' the meaning sources alone; nothing: both. The
 // sources are fetched together, not one after another; ALT keeps each kind's sources in their listed order.
 let PREAU = null;   // the recording fetched alongside the work (openWork), taken by loadSources if it is still the one chosen
 async function loadSources(only){
   if (!Object.keys(LANGS).length) LANGS = await getJSON('glossary/languages');   // the meaning languages are listed there
+  if (!BOOKS.books && (W.sources || {}).pa) try { BOOKS = await getJSON('books'); } catch (e) {}
   // a work loaded by part starts each meaning source empty; loadPart fills in each part it opens
   const get = async c => c.personal ? (PERS.src[c.id] ? {meta: c, id: c.id, title: c.title, m: PERS.src[c.id].m, p: PERS.src[c.id].p || {}} : null) : BYPART() ? {meta: c, id: c.id, title: c.title, m: {}, p: {}, got: new Set()} : Object.assign({meta: c}, await getJSON(W.path + '/' + c.file));
   if (only !== 'meanings'){ const c = srcChoice('au'), pre = PREAU; PREAU = null; SRC.au = null;
     if (c){ try { SRC.au = Object.assign({meta: c}, (pre && pre.file === c.file && await pre.got) || await getJSON(W.path + '/' + c.file)); WS().au = c.file; } catch (e) {} } buildAudio(); }
   if (only === 'au') return;
-  await Promise.all(MK().concat('cm').map(async kind => { const c = srcChoice(kind); SRC[kind] = null; if (c){ try { SRC[kind] = await get(c); } catch (e) {} } }));
+  await Promise.all(MK().map(async kind => { const c = srcChoice(kind); SRC[kind] = null; if (c){ try { SRC[kind] = await get(c); } catch (e) {} } }));
   // the other meaning sources of a kind fill in verses the chosen one doesn't cover (e.g. a stotra appended to a kāṇḍa)
   await Promise.all(MK().map(async kind => { const c = SRC[kind] && SRC[kind].meta;
     const got = await Promise.all(((W.sources || {})[kind] || []).filter(s => c && s.id !== c.id).map(s => get(s).catch(() => null)));
     ALT[kind] = got.filter(Boolean); }));
-  const cc = SRC.cm && SRC.cm.meta; ALT.cm = cc ? (await Promise.all(cmSet(cc).filter(s => s.id !== cc.id).map(s => get(s).catch(() => null)))).filter(Boolean) : [];   // the chosen commentary in its other languages
+  SRC.cm = (await Promise.all(cmOn().flatMap(cmSet).map(s => get(s).catch(() => null)))).filter(Boolean);   // each commentary on, in all its languages
   for (let n = 0; n < 2 && BYPART(); n++) await Promise.all([...PWANT].map(loadPart));   // the parts already open, from the sources now chosen
   syncLayers();
 }
@@ -642,7 +659,7 @@ async function loadSources(only){
 const BYPART = () => !!W && W.load === 'parts';
 let PWANT = new Set(), PLOAD = {}, WGOT = new Set(), SLOADING = false, SFAIL = 0;   // the parts opened in this work; the loads under way; the parts of WG in
 function partReset(){ PWANT = new Set(); PLOAD = {}; WGOT = new Set(); }
-function partObjs(){ return MK().flatMap(k => [SRC[k]].concat(ALT[k] || [])).concat(SRC.cm, ALT.cm || []).filter(Boolean); }
+function partObjs(){ return MK().flatMap(k => [SRC[k]].concat(ALT[k] || [])).concat(SRC.cm || []).filter(Boolean); }
 function partReady(k){ return !BYPART() || k == null || (partObjs().every(o => !o.got || o.got.has(k)) && (!W.glossary || WGOT.has(k))); }
 // resolves true when something new came in (then the page is drawn again); false when nothing was needed or nothing could be fetched
 function loadPart(k){
@@ -682,13 +699,48 @@ function mean(kind, i){
 const layerOn = l => !!S.settings.layers[l];
 // footnotes: on unless turned off (☰ › More settings › Footnotes, shown for a work that has any)
 const fnOn = () => S.settings.fn !== false;
-const fnHTML = f => f.map(x => '<p>' + esc(x).replace(/\n/g, '<br>') + '</p>').join('');
+const fnHTML = (f, lang, i) => f.map(x => '<p>' + bookHTML(quoteHTML(x, lang, i).replace(/\n/g, '<br>'), lang) + '</p>').join('');
+// the verse's own words in a footnote are dark in its grey, and a tap gives the meaning the same word gives in the verse (the owner's choice
+// on the canvas). Only words really quoted are marked, not every small word the verse happens to have too: those the note explains (what stands
+// before its colon, before “means” or “ਦਾ ਅਰਥ”), those in quotation marks or brackets, two or more together as in the verse, and a Gurbani
+// spelling today's Punjabi does not have (ਨੀਸਾਣੁ, ਕਰਮਿ). An English note writes them in Roman letters: they are matched by the verse's own
+// transliteration, its marks and the silent a left out
+const QROM = s => s.toLowerCase().normalize('NFC').replace(/[ṁṃñṅṇ]/g, 'n').replace(/[śṣ]/g, 'sh').normalize('NFD').replace(/[\u0300-\u036f’'ʼ]/g, '').replace(/ee/g, 'i').replace(/oo/g, 'u').replace(/aa/g, 'a').replace(/chh?/g, 'c').replace(/w/g, 'v').replace(/m(?=[pb])/g, 'n').replace(/^(..+)a$/, '$1');
+const QSTOP = {pa: 'ਦਾ ਦੇ ਦੀ ਦੀਆਂ ਨੂੰ ਅਤੇ ਤੇ ਵਿੱਚ ਵਿਚ ਉਸ ਇਸ ਹੈ ਹਨ ਜੋ ਇਹ ਉਹ ਕਿ ਨਾਲ ਤੋਂ ਨੇ ਕੇ ਕੀ ਕਾ ਜਾਂ ਨਾ ਸੋ ਹੀ ਵੀ ਭੀ ਪਰ ਹੋ ਕਰ ਇਕ ਇੱਕ ਦੋ ਜੇ ਜਿਸ ਕੋ ਸਭ ਹੇ ਆਪ ਜੀ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਕੁਝ ਕੋਈ ਕਈ ਹੋਰ ਮੈਂ ਤੂੰ ਨਹੀਂ ਫਿਰ ਤਾਂ ਲਈ ਵਾਲਾ ਵਾਲੇ ਵਾਲੀ ਚਾਰ ਪੰਜ ਛੇ ਨੌ ਦਸ ਤਿੰਨ ਸੱਤ ਅੱਠ', hi: 'का के की को में से है हैं और जो यह वह कि ने पर या न सो ही भी हो कर एक दो यदि जिस सब हे इस उस तो जी कोई कुछ मैं तू नहीं फिर चार पाँच छह नौ दस तीन सात आठ बड़ा बड़ी बड़े अपने अपना अपनी', en: 'a an the is are in of on or to so no not he his her him she it its this that these those as at be by do go if me my we us man men sun son one two ten and all for but who have has had here there then than them they our you your out up had too use sat pal pun par hand bad sad mat pat pot put set kill till mar hue die lie tan pan bin bar car far dear are were was will shall can may from with into guru gurus nanak ji dev hindu hindus urdu hindi punjabi yogi yogis rishi rishis love name rain day raw such'};
+const QSTOPS = {}; for (const k in QSTOP) QSTOPS[k] = new Set(QSTOP[k].split(' '));
+let QW = {w: null, m: {}};
+function verseWords(i){ if (QW.w !== W) QW = {w: W, m: {}}; if (QW.m[i]) return QW.m[i];
+  const it = IT[i], own = [], rom = []; (it.v || []).forEach((l, y) => { const a = l.split(/\s+/).map(cleanWord).filter(x => /\p{L}/u.test(x)), b = ((it.t || [])[y] || '').split(/\s+/).map(x => QROM(x.replace(/[^\p{L}\p{M}]/gu, ''))).filter(x => x); own.push(a); rom.push(a.length === b.length ? a.map((x, k) => [b[k], x]) : []); });
+  return QW.m[i] = {own, rom}; }
+function quoteHTML(x, lang, i){
+  const html = esc(x); if (i == null || !IT[i] || !QSTOP[lang]) return html; const q = verseWords(i), en = lang === 'en', lines = en ? q.rom : q.own.map(l => l.map(w => [w, w])); const V = new Map(); lines.forEach(l => l.forEach(([k, w]) => { if (k && !V.has(k)) V.set(k, w); })); if (en) lines.forEach(l => l.forEach(([k, w]) => { const s = k.replace(/[ui]$/, ''); if (s !== k && s.length > 2 && !V.has(s)) V.set(s, w); }));   // a Gurbani word's light last vowel is often left out: Kaal, Surat
+  const same = (a, b) => a === b || (en && a && a === b.replace(/[ui]$/, ''));
+  if (!V.size) return html;
+  const T = [...x.matchAll(/[\p{L}\p{M}\u200c\u200d]+(?:’[\p{L}\p{M}]+)*/gu)].map(m => ({a: m.index, b: m.index + m[0].length, t: m[0]})), SUF = lang === 'hi' ? /(का|के|की|को|में|से|ने|पर)$/ : null;
+  T.forEach(t => { let k = en ? QROM(t.t) : cleanWord(t.t); t.k = V.has(k) ? k : null; if (!t.k && SUF){ const c = k.replace(SUF, ''); if (c !== k && c.length > 1 && V.has(c)){ t.k = c; t.b -= k.length - c.length; t.suf = k.slice(c.length); } } t.stop = QSTOPS[lang].has(en ? t.t.toLowerCase() : t.k); t.on = false; });
+  const on = (a, b, all) => T.forEach(t => { if (t.k && t.a >= a && t.b <= b && (all || !t.stop)) t.on = true; });
+  for (const m of x.matchAll(lang === 'hi' ? /‘([^’]{1,60})’|“([^”]{1,60})”/g : /‘([^’]{1,60})’|“([^”]{1,60})”|\(([^()]{1,60})\)/g)){ const a = m.index, b = a + m[0].length, t = T.filter(t => t.a >= a && t.b <= b); if (t.length && t.every(t => t.k)) on(a, b, false); }   // in quotation marks or brackets, if all of it is the verse's
+  let p = 0; for (const s of x.match(/[^।;.]+(?:[।;.](?!\s)[^।;.]*)*[।;.]?/g) || []){ const at0 = x.indexOf(s, p), at = at0 + s.length - s.trimStart().length; p = at0 + s.length; const h = s.trimStart().match(en ? /^((?:\S+ ){0,7}?\S+?)(?=:)|^((?:\S+ ){0,3}?\S+)(?= (?:is|are|means|mean) )/ : /^([^:]{1,60}?)(?::| —)/); if (h) on(at, at + (h[1] || h[2]).length, false); }   // what the note explains
+  T.forEach((t, n) => { const r = x.slice(t.b, t.b + 12); if (t.k && (lang === 'pa' ? /^ ਦਾ (ਅਰਥ|ਮਤਲਬ|ਭਾਵ)/.test(r) || (/[ੁਿ]$/.test(t.k) && t.k !== 'ਕਿ') : lang === 'hi' ? /^(का| का) अर्थ/.test(r) : !t.stop && (/^ means?\b/.test(r) || /^.{3,}[ui]$/.test(t.k)))) t.on = true; });
+  for (let n = 0; n < T.length; n++) for (const l of lines) for (let k = 0; k < l.length; k++){ let c = 0; while (T[n + c] && l[k + c] && T[n + c].k && same(T[n + c].k, l[k + c][0]) && (!c || /^ +$/.test(x.slice(T[n + c - 1].b, T[n + c].a)))) c++; if (c > 1 && T.slice(n, n + c).filter(t => !t.stop).length > (c > 2 ? 0 : 1)) T.slice(n, n + c).forEach(t => { t.on = true; }); }   // together, as in the verse
+  let out = '', e = 0; T.filter(t => t.on).forEach(t => { const w = V.get(t.k), g = lookup(w, IT[i].l || W.lang); if (!g || g.none) return; out += esc(x.slice(e, t.a)) + '<span class="qw" data-w="' + esc(w) + '">' + esc(x.slice(t.a, t.b)) + '</span>'; e = t.b; });
+  return out + esc(x.slice(e));
+}
+// the books our notes and commentaries name (library/books.json: the Darpan, the Faridkot Teeka …): a small book before the name;
+// a tap says what the book is, who wrote it and when, in the language of the note
+let BOOKS = {};
+function bookHTML(html, lang){
+  const l = Object.entries(BOOKS.books || {}).filter(([, b]) => b.match[lang]); if (!l.length || !W || !(W.sources || {}).pa) return html;
+  const re = new RegExp(l.map(([, b]) => '(' + b.match[lang] + ')').join('|'), 'g');
+  return html.replace(re, (m, ...g) => '<button class="bk" data-bk="' + l[g.slice(0, l.length).findIndex(x => x)][0] + '" data-ml="' + lang + '"><svg><use href="#i-book"/></svg>' + m + '</button>');
+}
+function bookSheet(id, lang){ const b = (BOOKS.books || {})[id], L = (BOOKS.labels || {})[lang]; if (!b || !L) return;
+  openSheet('<div class="bksh ' + (lang === 'en' ? 'lat' : 'gur') + '" lang="' + lang + '"><div class="shead"><h2>' + esc(b.title[lang]) + '</h2></div><p>' + esc(b.about[lang]) + '</p><dl class="kv"><dt>' + L.by + '</dt><dd>' + esc(b.by[lang]) + '</dd><dt>' + L.when + '</dt><dd>' + esc(b.when[lang]) + '</dd></dl></div>'); }
 const hasNotes = () => !!W && Object.values(W.sources || {}).some(l => l.some(s => s.footnotes));
 // a meaning given line by line ("p"; work.json → sources → lines): only then has "Meaning per line" anything to do
 const hasLines = () => !!W && Object.entries(W.sources || {}).some(([k, l]) => k !== 'cm' && l.some(s => s.lines));   // a commentary line by line is always shown so
-// the chosen commentary as it is shown: itself, or in each language lit in the capsule where it is written in more than one
-function cmShown(){ const c = SRC.cm; if (!c) return []; const set = cmSet(c.meta); if (set.length < 2) return [c];
-  return set.map(s => [c].concat(ALT.cm || []).find(o => o.id === s.id)).filter(o => o && layerOn(LK(o.meta.lang))); }
+// a commentary as it is shown on a verse: itself, or in each language lit in the capsule where it is written in more than one
+function cmShown(s, id){ const set = cmSet(s); return set.filter(o => set.length < 2 || layerOn(LK(o.lang))).map(o => (SRC.cm || []).find(c => c.id === o.id)).filter(c => c && c.m[id]); }
 // a commentary written line by line (its "p": one piece per verse line, as the Faridkot Teeka) shows each line's piece as
 // its own paragraph, and a paragraph break inside a piece as a line break; any other, its text whole
 function cmBody(i, c){ const cm = c.m[IT[i].id], pc = c.p && c.p[IT[i].id], br = x => esc(x).replace(/\n/g, '<br>'); return pc ? pc.filter(x => x).map(br).join('<br>') : br(cm[0]); }
@@ -771,10 +823,14 @@ function verseHTML(i){
   // the footnotes: after every meaning, under their name once, each a paragraph, in the order of the meanings (the owner: they never stand between
   // two meanings, and read as a commentary does)
   const fns = fnOn() ? on.filter(k => (MS[k].f || []).length) : [];
-  if (fns.length) h += '<div class="layer fns"><span class="lbl">' + ST('common_footnote') + '</span>' + fns.map(k => '<div class="fn ' + LCLS(k) + '" lang="' + k + '">' + fnHTML(MS[k].f) + '</div>').join('') + '</div>';
-  // the commentary, when one is chosen: after the meanings, under its name, in its own language's letters
-  // (in two languages, the name once, over the first)
-  cmShown().filter(c => c.m[IT[i].id]).forEach((c, n) => { const cm = c.m[IT[i].id]; h += '<div class="layer cm' + (c.meta.lang === 'en' ? ' lat' : '') + '" lang="' + esc(c.meta.lang) + '">' + (n ? '' : '<span class="lbl">' + esc(TT(c.meta.title)) + '</span>') + cmBody(i, c) + (cm[1] && fnOn() ? '<div class="fn">' + fnHTML(cm[1]) + '</div>' : '') + '</div>'; });
+  if (fns.length) h += '<div class="layer fns"><span class="lbl">' + ST('common_footnote') + '</span>' + fns.map(k => '<div class="fn ' + LCLS(k) + '" lang="' + k + '">' + fnHTML(MS[k].f, k, i) + '</div>').join('') + '</div>';
+  // the commentaries turned on, after the footnotes, each under its name (in two languages, the name once, over the first) and in its own
+  // language's letters; one is simply shown, two or more are rows that open and close
+  const cms = cmOn().map(s => [s, cmShown(s, id)]).filter(x => x[1].length), rows = cmOn().length > 1;
+  cms.forEach(([s, cs]) => { const k = esc(cmName(s)), open = !rows || cmOpen(s);
+    if (rows) h += '<button class="cmh" data-a="cmf" data-k="' + k + '" aria-expanded="' + open + '"><span>' + esc(cmTitle(s)) + '</span><svg class="chev"><use href="#i-chev"/></svg></button>';
+    cs.forEach((c, n) => { const cm = c.m[id]; h += '<div class="layer cm' + (rows ? ' cmb' : '') + (c.meta.lang === 'en' ? ' lat' : '') + '"' + (rows ? ' data-k="' + k + '"' : '') + (open ? '' : ' hidden') + ' lang="' + esc(c.meta.lang) + '">' +
+      (n || rows ? '' : '<span class="lbl">' + esc(cmTitle(s)) + '</span>') + bookHTML(cmBody(i, c), c.meta.lang) + (cm[1] && fnOn() ? '<div class="fn">' + fnHTML(cm[1], c.meta.lang, i) + '</div>' : '') + '</div>'; }); });
   for (const p of SHOWN()) (p.notes[KEY(id)] || []).forEach((n, k) => { h += '<div class="note"><div class="who">' + new Date(n.ts).toLocaleDateString(LANG() === 'en' ? 'en-IN' : 'hi-IN') + (p.id === me.id ? '<button data-a="enote" data-k="' + k + '">' + ST('reader_verse_note_edit') + '</button>' : '') + '</div>' + esc(n.t).replace(/\n/g, '<br>') + '</div>'; });
   return h + '</div>';
 }
@@ -997,11 +1053,14 @@ function refreshReader(){
   if (!$('#reader').classList.contains('on')) return;
   // keep the line at the top where it is, not only its verse: meanings that arrive with a part (needPart) grow the lines above it
   const bar = $('#reader .bar').getBoundingClientRect().bottom, top = [...document.querySelectorAll('#pages .verse .vtext p')].find(p => p.getBoundingClientRect().top >= bar - 2);
+  // inside a long meaning, footnote or commentary: that one stays where it is, if the new page still has it
+  const ly = [...document.querySelectorAll('#pages .verse > .layer')].find(p => p.getBoundingClientRect().bottom > bar + 40), lk = ly && ly.getBoundingClientRect().top < bar - 2 && [ly.closest('.verse').id, ly.className, ly.lang, ly.dataset.k || ''], ly0 = lk && ly.getBoundingClientRect().top;
   const tv = top && top.closest('.verse'), i = tv ? +tv.dataset.i : topVisibleItem(), k = tv ? [...tv.querySelectorAll('.vtext p')].indexOf(top) : -1;
   const at = () => (k >= 0 && lineEl(i, k)) || document.getElementById('v' + i), off = document.getElementById('v' + i) ? at().getBoundingClientRect().top : 80;
   const pf = R.pf, pt = R.pt; let h = ''; for (let p = pf; p <= pt; p++) h += pageHTML(p);
   $('#pages').innerHTML = h; $('#endB').innerHTML = endHTML();
-  if (document.getElementById('v' + i)) window.scrollBy(0, at().getBoundingClientRect().top - off);
+  const same = lk && document.getElementById(lk[0]) && [...document.querySelectorAll('#' + lk[0] + ' > .layer')].find(p => p.className === lk[1] && p.lang === lk[2] && (p.dataset.k || '') === lk[3]);
+  if (same) window.scrollBy(0, same.getBoundingClientRect().top - ly0); else if (document.getElementById('v' + i)) window.scrollBy(0, at().getBoundingClientRect().top - off);
   if (PL.on && PL.cur >= 0){ const c = document.getElementById('v' + PL.cur); if (c) c.classList.add('now'); }
   markNear();
   updateHeader();
@@ -1109,9 +1168,19 @@ async function shareApp(){
   try { if (navigator.share){ await navigator.share({title: ST('common_app_name'), text}); return; } } catch (e) { if (e && e.name === 'AbortError') return; }
   try { await navigator.clipboard.writeText(text); toast(ST('common_copied')); } catch (e) { toast(link); }
 }
+// the words at the top of the reader's page (a text node and a place in it), so that a change of letter size can keep them there: a verse
+// with its footnotes and commentary is longer than the screen, so keeping only its verse would throw the reader back to its start
+function topWords(){ const b = $('#reader .bar').getBoundingClientRect().bottom;
+  for (let y = b + 6; y < innerHeight - 60; y += 12) for (const x of [.5, .3, .7]){
+    let n, o; if (document.caretPositionFromPoint){ const c = document.caretPositionFromPoint(innerWidth * x, y); n = c && c.offsetNode; o = c && c.offset; } else { const c = document.caretRangeFromPoint(innerWidth * x, y); n = c && c.startContainer; o = c && c.startOffset; }
+    if (!n || n.nodeType !== 3 || !n.data.trim() || !n.parentElement.closest('#pages')) continue;
+    const r = document.createRange(), k = Math.min(o, n.data.length - 1), top = () => { r.setStart(n, k); r.setEnd(n, k + 1); return r.getBoundingClientRect().top; };
+    if (top() >= b - 2 && Math.abs(top() - y) < 60) return top; }
+  return null; }
 function setSize(d){
-  const i = topVisibleItem(); S.settings.size = Math.max(16, Math.min(34, S.settings.size + d)); applyTheme(); save();
-  if ($('#reader').classList.contains('on') && i != null) scrollToItem(i);
+  const on = $('#reader').classList.contains('on'), top = on ? topWords() : null, y = top && top(), i = on && !top ? topVisibleItem() : null;
+  S.settings.size = Math.max(16, Math.min(34, S.settings.size + d)); applyTheme(); save();
+  if (top) window.scrollBy(0, top() - y); else if (i != null) scrollToItem(i);
   toast(ST('header_letter_size') + ' ' + DEV(S.settings.size));
 }
 $$('.szm').forEach(b => b.onclick = () => setSize(-2)); $$('.szp').forEach(b => b.onclick = () => setSize(2));
@@ -1125,6 +1194,8 @@ function readerTap(ev){
   const nx = ev.target.closest('[data-next]'); if (nx){ openReader(R.org, +nx.dataset.next); return; }
   const af = ev.target.closest('[data-after]'); if (af){ openPage(af.dataset.after); return; }
   const mw = ev.target.closest('.mw'); if (mw){ mw.classList.add('sel'); wordSheet(mw.dataset.mw, null, mw.dataset.ml); return; }   // a hard word of a meaning
+  const qw = ev.target.closest('.qw'); if (qw){ const it = IT[+qw.closest('.verse').dataset.i]; wordSheet(qw.dataset.w, null, it.l || W.lang); return; }
+  const bk = ev.target.closest('.bk'); if (bk){ bookSheet(bk.dataset.bk, bk.dataset.ml); return; }
   const v = ev.target.closest('.verse'), i = v ? +v.dataset.i : null;
   const a = ev.target.closest('[data-a]');
   if (a){
@@ -1149,6 +1220,7 @@ function readerTap(ev){
     else if (act === 'tnone'){ setTime(i, 2, null); rerenderItem(i); }
     else if (act === 'bm'){ const me = ME(), k = KEY(IT[i].id); const had = !!me.bm[k]; if (had) delete me.bm[k]; else { me.bm[k] = Date.now(); if (TOUR) TOUR.bmAdded = true; } save(); rerenderItem(i); toast(!had ? ST('reader_verse_bookmark_added') : ST('common_bookmark_removed')); }
     else if (act === 'enote') noteSheet(i, +a.dataset.k);
+    else if (act === 'cmf') cmFold(a);
     else if (act === 'menu') itemMenu(i);
     else if (act === 'done'){ const o = a.dataset.o, n = +a.dataset.n, d = DONE(ME(), o); if (d[n]) delete d[n]; else d[n] = Date.now(); save(); const box = a.closest('.pause'); const tmp = document.createElement('div'); tmp.innerHTML = pauseHTML(+a.dataset.i); const nb = Array.from(tmp.children).find(x => x.dataset.pause === o + n); if (box && nb) box.replaceWith(nb); if (d[n]) toast(VN(n, o) + ST('common_complete_suffix')); }
     return;
@@ -2739,12 +2811,15 @@ function renderSettings(){   // the "More settings" page: the rare things only �
   if (!W || FROMV === 'library') return renderLibSettings();
   const cur = S.src[W ? W.id : ''] || {};
   // a source is offered only where there is a choice (the owner: a menu with one answer only clutters): two sources or
-  // more, or a single commentary with Off (Off is its default, so turning it on is the choice); a single recording is not
+  // more; a single recording is not
   // offered (the owner: Off alone is no choice for audio), two or more come with Off
-  const pick = (kind, label, off) => { const list = (W ? srcList(kind) : []).filter(s => kind !== 'cm' || cmSet(s)[0] === s); if (list.length + (off && kind !== 'au' ? 1 : 0) < 2) return ''; const now = kind === 'cm' && srcChoice('cm'), sel = now ? cmSet(now)[0].id : cur[kind] || (kind === 'cm' ? 'off' : list[0].id); return '<div class="field"><label>' + label + '</label><select data-src="' + kind + '">' + list.map(s => '<option value="' + s.id + '"' + (sel === s.id ? ' selected' : '') + '>' + esc(TT(s.title)) + (s.draft ? ST('settings_source_draft_suffix') : '') + '</option>').join('') + (off ? '<option value="off"' + (sel === 'off' ? ' selected' : '') + '>' + ST('common_off') + '</option>' : '') + '</select></div>'; };
+  const pick = (kind, label, off) => { const list = W ? srcList(kind) : []; if (list.length < 2) return ''; const sel = cur[kind] || list[0].id; return '<div class="field"><label>' + label + '</label><select data-src="' + kind + '">' + list.map(s => '<option value="' + s.id + '"' + (sel === s.id ? ' selected' : '') + '>' + esc(TT(s.title)) + (s.draft ? ST('settings_source_draft_suffix') : '') + '</option>').join('') + (off ? '<option value="off"' + (sel === 'off' ? ' selected' : '') + '>' + ST('common_off') + '</option>' : '') + '</select></div>'; };
   // Reading: Transliteration (the owner: kept, people may find it useful) and the switches this work has
   const rd = sw('str', ST('settings_reading_transliteration'), ST('settings_reading_transliteration_hint'), S.settings.tr) + (hasSvara() ? sw('ssv', ST('settings_reading_accent_mark'), ST('settings_reading_accent_mark_hint'), svOn()) : '') + (hasLines() ? sw('slines', ST('settings_reading_meaning_per_line'), ST('settings_reading_meaning_per_line_note'), S.settings.lines) : '') + (hasNotes() ? sw('sfn', ST('common_footnote'), ST('settings_reading_footnote_hint'), fnOn()) : '');
-  const sr = W ? MK().map(k => pick(k, LBM(k))).join('') + pairPick() + pick('cm', ST('settings_source_commentary'), true) + pick('au', ST('common_recording'), true) +
+  // the commentaries: a switch each, with the languages it is written in
+  const lname = k => TT(((LANGS[k] || {}).meaning || {}).name || (LANGS[k] || {}).name || {hi: k, en: k}), cl = W ? cmAll() : [];
+  const cmRows = cl.length ? '<div class="cmsw"><h3>' + ST('settings_source_commentary') + '</h3>' + cl.map((s, n) => sw('scm' + n, esc(cmTitle(s).replace(/^.+ — /, '')), esc(cmSet(s).map(o => lname(o.lang)).join(' · ')), cmIs(s))).join('') + '</div>' : '';
+  const sr = W ? MK().map(k => pick(k, LBM(k))).join('') + pairPick() + cmRows + pick('au', ST('common_recording'), true) +
       Object.values(W.sources || {}).flat().filter(o => o.personal).map(o => '<div class="acts"><button class="btn ghost" data-prm="' + esc(o.id) + '">' + ST('settings_source_remove') + esc(TT(o.title)) + '</button></div>').join('') : '';
   let h = '<h2>' + ST('settings_reading_title') + '</h2>' + rd +
     (sr ? '<h2>' + ST('settings_source_title') + '</h2><p class="srcof">' + esc(TT(W.title)) + '</p>' + sr : '') +
@@ -2756,6 +2831,7 @@ function renderSettings(){   // the "More settings" page: the rare things only �
   if ($('#ssv')) $('#ssv').onchange = e => { S.settings.svara = e.target.checked; save(); };
   if ($('#slines')) $('#slines').onchange = e => { S.settings.lines = e.target.checked; save(); };
   if ($('#sfn')) $('#sfn').onchange = e => { S.settings.fn = e.target.checked; save(); };
+  cl.forEach((s, n) => { $('#scm' + n).onchange = async e => { cmSwitch(s, e.target.checked); await loadSources('meanings'); }; });
   bindTiming();
   if ($('#sPair')) $('#sPair').onchange = e => { S.settings.pair = e.target.value; save(); syncLayers(); toast(ST('settings_reading_pair_changed')); };
   $$('[data-prm]').forEach(b => b.onclick = () => askYes(ST('settings_source_remove_question'), ST('common_yes_remove'), async () => { await persRemove(b.dataset.prm); renderSettings(); }));

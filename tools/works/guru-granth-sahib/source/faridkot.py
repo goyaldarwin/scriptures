@@ -49,7 +49,7 @@ def source(entries):
         m[vid] = pieces if len(pieces) > 1 else pieces[0]
         ns = [n for _, t in lines if t for n in notes_of(json.loads(t[1] or '{}').get('reference'))]
         if ns: notes[vid] = ns
-    return {'about': ABOUT, 'title': TITLE, 'order': 1, 'copied': True, 'm': m, 'footnotes': notes}
+    return {'about': ABOUT, 'title': TITLE, 'order': 3, 'copied': True, 'm': m, 'footnotes': notes}
 
 
 def write(work, obj):

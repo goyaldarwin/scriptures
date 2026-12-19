@@ -24,6 +24,7 @@
 [hidden]{display:none!important}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;background:var(--bg);color:var(--ink)}
+#pages{--dev:'NSDevR','Noto Serif Devanagari','Nirmala UI','Mangal',serif;--lat:'NSDevR','Literata','TrLat','Georgia',serif;font-family:var(--dev)}   /* beside a verse: 10% larger, not 20% (build.py, READ_ADJUST) */
 body{font-family:var(--dev);font-size:16px;line-height:1.6;min-height:100vh;overscroll-behavior-y:contain}
 button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
 input,textarea,select{font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:10px 12px;width:100%}
@@ -83,7 +84,7 @@ html,body{overflow-x:clip}
 #rBody{padding-bottom:110px}
 .sechead{margin:14px 0 2px;text-align:center;color:var(--muted);font-size:13.5px}
 .topic-h{margin:20px 0 2px;text-align:center}
-.topic-h b{display:inline-block;font-size:calc(var(--verse-size) * .86);color:var(--indigo);border-bottom:2px solid var(--saffron);padding:0 6px 2px}
+.topic-h b{display:inline-block;font-family:'NSDevV',var(--lat);font-size:calc(var(--verse-size) * .86);color:var(--indigo);border-bottom:2px solid var(--saffron);padding:0 6px 2px}
 .topic-h .lat{display:block;font-size:calc(var(--verse-size) * .62);color:var(--muted);margin-top:4px}
 .verse{padding:12px 0 8px;border-bottom:1px solid var(--rule);scroll-margin-top:72px}
 .topic-h{scroll-margin-top:72px}
@@ -112,6 +113,8 @@ body.timing .verse.tohear{box-shadow:inset 3px 0 0 var(--saffron)}.thear{margin:
 .half{display:inline-block}
 .w{border-radius:4px;cursor:pointer}
 .w:active,.w.sel{background:var(--saffron-soft)}
+.qw{color:var(--ink);cursor:pointer}.qw:active{background:var(--saffron-soft);border-radius:4px}   /* a word of the verse in a footnote */
+.bk{font:inherit;color:var(--indigo);padding:6px 0;margin:-6px 0;text-align:left}.bk svg{width:.95em;height:.95em;vertical-align:-.1em;margin-right:3px;stroke:currentColor;fill:none;stroke-width:2;stroke-linejoin:round}.bk:active{background:var(--saffron-soft);border-radius:4px}   /* a book a note names: a small book before its name */
 .mw{cursor:pointer;text-decoration:underline dotted color-mix(in srgb,currentColor 45%,transparent);text-decoration-thickness:1px;text-underline-offset:.22em;border-radius:4px}.mw:active,.mw.sel{background:var(--saffron-soft)}   /* a hard word of a meaning: tap for its meaning */
 .tr .dd{font-family:'NSDev',var(--lat);font-style:normal;white-space:nowrap}
 .tr{font-family:'TrLat','NSDev',var(--lat);font-style:italic;font-size:calc(var(--mean-size) * .85);color:var(--muted);text-align:center;margin-top:4px;line-height:1.5}
@@ -164,7 +167,10 @@ body.timing .verse.tohear{box-shadow:inset 3px 0 0 var(--saffron)}.thear{margin:
 .verse > .layer.fns::before{content:none!important}
 .layer.fns .lbl + .fn{margin-top:0}
 .verse > .layer.cm{text-align:left;font-size:calc(var(--mean-size) - 1.5px);border-top:1px solid var(--line, rgba(0,0,0,.12));padding-top:8px;margin-top:10px}   /* a commentary: after the meanings, under its name */
-.verse > .layer.cm::before{content:none}
+.verse > .layer.cm.cm::before{content:none}
+.cmh{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;min-height:46px;margin-top:10px;border-top:1px solid var(--line, rgba(0,0,0,.12));text-align:left;color:var(--indigo);font-size:calc(var(--mean-size) - 1.5px);font-weight:600}   /* two commentaries or more: each a row with its name */
+.cmh .chev{flex:none;width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transform:rotate(90deg)}.cmh[aria-expanded=true] .chev{transform:rotate(-90deg)}
+.cmh + .cmh,.cmb + .cmh{margin-top:0}.verse > .layer.cm.cmb{border-top:none;padding-top:0;margin-top:0}.verse > .layer.cm.cmb + .layer.cmb:not([hidden]){margin-top:14px}.cmb:has(+ .cmh){margin-bottom:14px}.cmb[hidden]{display:none}
 .verse > .layer.cm + .layer.cm{border-top:none;padding-top:0;margin-top:14px}   /* the same commentary in the second language */
 .layer.cm.lat{font-family:var(--lat)}
 .wb{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:15px}
@@ -322,7 +328,7 @@ input[type=checkbox],input[type=radio],input[type=range]{accent-color:var(--indi
 /* ☰ › Downloads (the iPhone app) */
 .dlnote{font-size:14px;color:var(--muted);text-align:center;margin:0 0 14px}#dlBody h2 .cnt{color:var(--muted);font-weight:400;font-size:17px}.dlrow{gap:10px;min-height:58px}.dlw{flex:1;min-width:0;padding:8px 0}.dlw small{display:block;font-size:13px;color:var(--muted);margin-top:2px}.dlok{width:22px;height:22px;stroke:var(--ok,#1F6B3A);fill:none;stroke-width:2}.dlbar{width:80px;height:6px;border-radius:3px;background:var(--rule);overflow:hidden}.dlbar span{display:block;height:6px;background:var(--indigo)}.dlget{padding:6px 14px;font-size:14px;border-radius:999px}
 .page .srcof{margin:-4px 0 8px;color:var(--muted);font-size:14px}   /* the work whose sources these are, under "Sources" */
-.field{margin:14px 0}
+.field{margin:14px 0}.cmsw{margin:14px 0}.cmsw h3{font-size:14px;font-weight:400;color:var(--muted);margin:0}
 .field label{display:block;font-size:14px;color:var(--muted);margin-bottom:6px}
 .sw{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--rule);font-size:16px}
 .sw small{display:block;color:var(--muted);font-size:13px}
