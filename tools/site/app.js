@@ -192,9 +192,9 @@ let toastT;
 // a toast with one action (e.g. “Continue ▶” after a verse has been played); it stays a little longer and can be tapped
 function toastAct(msg, label, fn){ const t = $('#toast'); t.innerHTML = esc(msg) + ' <button class="tact">' + esc(label) + '</button>'; t.classList.add('on', 'act'); t.querySelector('.tact').onclick = () => { t.classList.remove('on', 'act'); fn(); }; clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('on', 'act'), 8000); }
 // The two capsules (docs/PLAYBOOK.md §7): the dark one (toast) answers a tap — what was just done, or why it could not be —
-// and goes by itself; the white one is the reading speaking: where playing ended or the reader is (Finished · ▶ Play on,
+// and goes by itself; the white one is the reading speaking: where playing ended or the reader is (Finished · Play on ▶,
 // Recitation complete, Tour complete, ↑ Go to …, ↓ Back to …), with a way on where there is one.
-// a message in the white capsule of "Finished · ▶ Play on", without a button
+// a message in the white capsule of "Finished · Play on ▶", without a button
 function toastLight(msg, ms){ const t = $('#toast'); t.textContent = msg; t.classList.add('on', 'act'); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('on', 'act'), ms || 4000); }
 function toast(msg){ $('#toast').classList.remove('act'); const t = $('#toast'); t.textContent = msg; t.classList.add('on'); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('on'), 2600); }
 function applyLang(){ applyLang.l = LANG(); document.documentElement.lang = LANG(); if (NATIVE && applyLang.ui !== S.settings.ui){ applyLang.ui = S.settings.ui; nativeSend({type: 'widget', lang: langOrder().find(l => l !== 'pa')}); }   // the iPhone widget follows हिं · En
@@ -1223,7 +1223,7 @@ function topWords(){ const b = $('#reader .bar').getBoundingClientRect().bottom;
   return null; }
 function setSize(d){
   const on = $('#reader').classList.contains('on'), top = on ? topWords() : null, y = top && top(), i = on && !top ? topVisibleItem() : null;
-  S.settings.size = Math.max(16, Math.min(34, S.settings.size + d)); applyTheme(); save();
+  S.settings.size = Math.max(16, Math.min(34, S.settings.size + d)); applyTheme(); save(); fitPlace();
   if (top) window.scrollBy(0, top() - y); else if (i != null) scrollToItem(i);
   toast(ST('header_letter_size') + ' ' + DEV(S.settings.size));
 }
@@ -1383,7 +1383,7 @@ function queueAdd(a, b, name){
   toastLight(ST('player_queue_added', {name, n: PL.q.length}));
 }
 function qNext(){ while (PL.q.length){ const x = PL.q.shift(); if (playRange('k', x.a, x.b, true)) return true; } return false; }
-// opening a link: the verse lit, the section at its first verse, the part at its start with "▶ Play <part>"
+// opening a link: the verse lit, the section at its first verse, the part at its start with "Play ▶"
 async function openLink(l){
   const m = /^([vsp])([0-9]+)$/.exec(l || ''); if (!m) return false;
   let L; try { L = await linkIndex(); } catch (e) { return false; }
@@ -1393,7 +1393,7 @@ async function openLink(l){
   else { const e = L.p[n]; if (e) i = IT.findIndex(x => x.p === e[0]); }
   if (i == null || i < 0) return false;   // a verse no longer in the work: the work's own page
   openReader('k', i, m[1] === 'v');
-  if (m[1] === 'p' && hasAu(i)){ const p = IT[i].p; let b = i; while (b + 1 < IT.length && IT[b + 1].p === p) b++; setTimeout(() => toastAct(KNAME(p), '▶ ' + ST('common_play'), () => playRange('k', i, b)), 600); }
+  if (m[1] === 'p' && hasAu(i)){ const p = IT[i].p; let b = i; while (b + 1 < IT.length && IT[b + 1].p === p) b++; setTimeout(() => toastAct(KNAME(p), ST('common_play') + ' ▶', () => playRange('k', i, b)), 600); }
   return true;
 }
 // "Get the app": a phone with Android that came by a link, on the website (not in the app); ✕ hides it for good
@@ -1829,7 +1829,7 @@ function tick(anchor){
     stopAudio(); const nx = whole ? null : GROUP[PL.org] ? nextAu(last + 1, IT.length - 1, PL.org) : firstAu(last + 1, Math.min(IT.length - 1, last + 80));
     if (TOUR && TOUR.waiting) return;   // the tour's verse has been heard: the tour finishes (no "Play on")
     const P = PLAN[R.org], af = P && R.n === P.n && last === P.ends[P.n - 1] && (P.after || [])[0];
-    if (nx == null && af && PAGEWORK(af)) toastAct(msg, '▶ ' + pageTitle(af), () => openPage(af, true));
+    if (nx == null && af && PAGEWORK(af)) toastAct(msg, pageTitle(af) + ' ▶', () => openPage(af, true));
     else if (nx == null) toastLight(msg); else toastAct(msg, ST('player_play_on'), () => { if (!$('#reader').classList.contains('on')) openReader(R.org, nx); qClear(); playFrom(nx); });
     return;
   }
@@ -2398,6 +2398,13 @@ function verseCount(a, b, k){
   for (let i = a; i <= b; i++){ const y = IT[i].y === 'dhyana' ? 'shloka' : IT[i].y; if (!y || NOCOUNT.has(y)) continue; c.set(y, (c.get(y) || 0) + 1); }
   return [...c].map(([y, n]) => { const nm = TYPEN[y] || [ST('work_part_row_verse'), 'Verse']; return /\(/.test(nm[1]) ? word([ST('work_part_row_verse'), 'Verse'], n) : word(nm, n); }).join(' · ');
 }
+// Resume's place on one line (the owner: in English it took two, and both buttons grew), drawn a little smaller when nearly
+// there; with large letters, where it cannot be, on two whole lines, the part and then the verse: never cut to "R…"
+function fitPlace(){ const e = $('#cGo small'); if (!e || !e.clientWidth || !e.querySelector('.sp')) return; e.style.fontSize = ''; e.classList.remove('two');
+  const b = e.parentNode, cs = getComputedStyle(b), room = b.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight), need = [...e.children].reduce((n, x) => n + x.offsetWidth, 0) + 1, k = room / need;
+  if (k < .88) e.classList.add('two'); else if (k < 1) e.style.fontSize = Math.floor(125 * k) / 10 + 'px'; }
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitPlace);
+window.addEventListener('resize', fitPlace);
 function renderHome(){
   if (!W) return;
   $('#hTitle').textContent = TT(W.title); fitTitle(); $('#hSub').textContent = [TT(W.by), TT(W.from)].filter(Boolean).join(' · ');   // the author and, where there is one, the parent text — never the publisher or source
@@ -2407,8 +2414,8 @@ function renderHome(){
   $('#hPlayT').textContent = fa != null ? durLabel(spanSecs(0, IT.length - 1)) : '';   // the whole recording's time, under it
   fixLast(); const L = WS().last, A = anchorOf() || (L && IT[L.i] ? {org: L.org, i: L.i} : null);
   // Resume: where you were reading (the reading anchor), named inside it in the player's short form, as large as Play all
-  const shortAt = i => [placeOf(i), playLabel(i)].filter(Boolean).join(' · ');
-  $('#contCard').innerHTML = A ? '<button class="btn ghost cont" id="cGo"><span>' + ST('work_page_resume') + ' ›</span><small>' + esc(shortAt(A.i)) + '</small></button>' : '';
+  const shortAt = i => { const p = placeOf(i), v = playLabel(i); return p && v ? '<span>' + esc(p) + '</span><span class="sp"> · </span><span>' + esc(v) + '</span>' : '<span>' + esc(p || v) + '</span>'; };
+  $('#contCard').innerHTML = A ? '<button class="btn ghost cont" id="cGo"><span>' + '<span>' + ST('work_page_resume') + '</span><svg aria-hidden="true"><use href="#i-resume"/></svg></span><small>' + shortAt(A.i) + '</small></button>' : ''; fitPlace();
   if ($('#cGo')) $('#cGo').onclick = () => { AN.going = true; openReader(A.org, A.i, true); };
   const org = homeOrg();
   $('#orgSeg').innerHTML = '<button data-org="k">' + esc(TT(BOOK().name)) + '</button>' + PLANS.map(p => '<button data-org="' + p.id + '">' + esc(TT(p.name)) + '</button>').join('') + GROUPINGS.map(v => '<button data-org="' + v.id + '">' + esc(TT(v.name)) + '</button>').join('');
