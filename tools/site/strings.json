@@ -431,7 +431,7 @@
   "player_group_path_go_to_verse": {"hi": " · पदपर जाएँ ›", "en": " · Go to verse ›", "pa": " · ਪਦ ’ਤੇ ਜਾਓ ›", "used": ["player"]},
   "player_next_verse": {"hi": "अगला पद", "en": "Next verse", "pa": "ਅਗਲਾ ਪਦ", "used": ["player"]},
   "player_part_skipped": {"hi": "अगले भागकी रिकॉर्डिंग नहीं — उसके बादका चल रहा है", "en": "Next part has no recording — playing the one after", "pa": "ਅਗਲੇ ਭਾਗ ਦੀ ਰਿਕਾਰਡਿੰਗ ਨਹੀਂ ਹੈ — ਉਸ ਤੋਂ ਬਾਅਦ ਵਾਲਾ ਚੱਲ ਰਿਹਾ ਹੈ", "used": ["player"]},
-  "player_play_on": {"hi": "▶ आगे सुनें", "en": "▶ Play on", "pa": "▶ ਅੱਗੇ ਸੁਣੋ", "used": ["player"]},
+  "player_play_on": {"hi": "आगे सुनें ▶", "en": "Play on ▶", "pa": "ਅੱਗੇ ਸੁਣੋ ▶", "used": ["player"]},
   "player_play_pause": {"hi": "सुनें या रोकें", "en": "Play or pause", "pa": "ਸੁਣੋ ਜਾਂ ਰੋਕੋ", "used": ["player"]},
   "player_previous_verse": {"hi": "पिछला पद", "en": "Previous verse", "pa": "ਪਿਛਲਾ ਪਦ", "used": ["player"]},
   "player_queue_added": {"hi": "{name} कतारमें जुड़ा · आगे {n}", "en": "{name} added to queue · {n} up next", "pa": "{name} ਨੂੰ ਕਤਾਰ ਵਿੱਚ ਜੋੜਿਆ · ਅੱਗੇ {n}", "used": ["player_queue"]},

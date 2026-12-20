@@ -1623,6 +1623,14 @@ async def main():
                     one: one[0] === z && one[2], oneBack: oneBack[0] === x && oneBack[2], last}; })()""")
         check("Sri Guru Granth Sahib, a writer's reading: ⏭ ⏮ go to the writer's next and previous verse, into another recording and back; after a single verse each plays one verse; at the last verse ⏭ stays",
               not gs.get('none') and all(gs.values()), gs)
+        # Resume and Play all are as low in every language on a narrow phone, the place whole to its number, the sign after the words
+        await pg.set_viewport_size({'width': 360, 'height': 780})
+        rp = await ev("""(async () => { const o = [], z = ms => new Promise(r => setTimeout(r, ms)); for (const [w, id] of [['guru-granth-sahib', '1260.1'], ['guru-granth-sahib', '1352.4'], ['manas', 'kishkindha.10.cha1'], ['valmiki-ramayana', null]]){
+              await openWork(w, true); show('home'); openReader('k', id && ID[id] != null ? ID[id] : 900); await z(200); setAnchor('k', id && ID[id] != null ? ID[id] : 900); for (const l of (workLangs().includes('pa') ? ['pa', 'en'] : ['hi', 'en'])){ chooseLang(l); applyLang(); show('home'); await z(150);
+                const s = document.querySelector('#cGo small'), r = s.getBoundingClientRect(), b = [...document.querySelectorAll('.heroacts .btn')].map(x => Math.round(x.getBoundingClientRect().height)), k = document.querySelector('#hPlayAll > span');
+                o.push([w, l, s.textContent, b, s.classList.contains('two') ? r.height > 24 : r.height < 24, [...s.children].every(x => x.scrollWidth <= x.clientWidth + 1 || !x.offsetWidth), k.lastElementChild.tagName.toLowerCase() === 'svg' && !!document.querySelector('#cGo > span > svg:last-child use[href="#i-resume"]')]); } } return o; })()""")
+        await pg.set_viewport_size({'width': 390, 'height': 844})
+        check('Resume and Play all keep one height in every language at 360 px, the place on one line, or the part and the verse on two, never cut; the play sign after the words', all(x[3][0] == x[3][1] and x[4] and x[5] and x[6] for x in rp) and len({x[3][0] for x in rp[:2]}) == 1, rp)
         # the footer keeps one height on a narrow phone (360 px), however long the name of where you are; in a work of one part it has the whole width
         await pg.set_viewport_size({'width': 360, 'height': 780})
         fh = await ev("""(async () => { const o = []; for (const [w, id] of [['narayana-suktam', 'shanti.1'], ['narayana-suktam', 'shanti.end'], ['shri-rudram', null], ['katha-upanishad', null], ['manas', 'ayodhya.222.do222'], ['bhagavad-gita', null]]){
@@ -2043,7 +2051,7 @@ async def main():
               openReader('k', PARTS[0].b); await new Promise(r => setTimeout(r, 300)); const e = document.querySelector('#reader .endb');
               out.push([!!(e && e.querySelector('[data-next]')), !!(e && e.querySelector('.ndur') && /▶ \\d/.test(e.querySelector('.ndur').textContent))]); } return out; })()""")
         check('the next part\'s button shows its listening time in every work, as a plan\'s next day does', nd == [[True, True], [True, True]], nd)
-        # the two capsules: the dark one answers a tap and has no button; an ending (Recitation complete) is in the white one, as "Finished · ▶ Play on" is
+        # the two capsules: the dark one answers a tap and has no button; an ending (Recitation complete) is in the white one, as "Finished · Play on ▶" is
         cap = await ev("""(() => { toast('x'); const dark = !$('#toast').classList.contains('act') && !$('#toast').querySelector('button'); $('#toast').classList.remove('on');
               toastLight('y'); const white = $('#toast').classList.contains('act'); $('#toast').classList.remove('on', 'act');
               const src = onEnded.toString() + tick.toString(); return [dark, white, /toastLight\\(msg\\)/.test(src)]; })()""")
