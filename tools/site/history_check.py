@@ -10,11 +10,16 @@ request, or the previous main) and fails when
   - a shared link's number has gone or names something else: each work's register of link numbers,
     tools/works/<work>/links.json (tools/works/links.py), only grows; an entry keeps its place, a verse's following it
     only through work.json → renamed.
+  - a word's numbered meaning says what another number of the word said: the marks of the verses
+    (tools/works/<work>/senses.json) name a meaning by its number, so two meanings that change numbers would turn every
+    mark on them into the other. Better wording, a new number and two joined into one pass (word_marks.py revise moves
+    the marks, and library.py refuses a mark whose number is gone).
 
     python3 tools/site/history_check.py <git ref or commit>      (default: origin/main)
 """
-import json, os, subprocess, sys
+import json, os, re, subprocess, sys
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+sys.path.insert(0, os.path.join(REPO, 'tools')); import jsonio
 
 def git_json(ref, path):
     r = subprocess.run(['git', 'show', f'{ref}:{path}'], cwd=REPO, capture_output=True, text=True)
@@ -24,6 +29,12 @@ def works(shelf):
     for n in shelf:
         if 'work' in n: yield n
         else: yield from works(n.get('children', []))
+
+def said(t): return {w for l in ('hi', 'en', 'pa') for w in re.findall(r'\w[\w\u0900-\u0A7F]*', str(t.get(l) or '').lower()) if len(w) > 1}
+def moved(old, new):
+    """The numbers of a word whose meaning is now worded as another of its numbers was, and no longer as its own."""
+    O = {t['id']: said(t) for t in jsonio.senses(old)}; N = {t['id']: said(t) for t in jsonio.senses(new)}
+    return [i for i in O if i in N and O[i] and not O[i] & N[i] and any(N[i] & (O[j] - O[i]) for j in O if j != i)]
 
 def main():
     ref = sys.argv[1] if len(sys.argv) > 1 and sys.argv[1] else 'origin/main'
@@ -46,6 +57,12 @@ def main():
         # a reader's chosen reading plan, and a writer's or a bani's reading he has open, are kept by the partition's id
         gone = sorted(q['id'] for q in a.get('partitions', []) if q['id'] not in {x['id'] for x in b.get('partitions', [])} and q['id'] not in (dropped.get(wid) or []))
         if gone: bad.append(f"{wid}: the partitions {gone} are gone (a reading plan or a grouping readers have chosen; list them in library/removed.json → partitions if that is meant)")
+    for f in sorted(os.listdir(os.path.join(REPO, 'library', 'glossary'))):
+        lg = f[:-5]; a = git_json(ref, f'library/glossary/{f}') if lg != 'languages' else None
+        if a is None: continue
+        b = json.load(open(os.path.join(REPO, 'library', 'glossary', f), encoding='utf-8'))
+        off = [f'{k} {m}' for k, e in a.items() if k in b for m in [moved(e, b[k])] if m]
+        if off: bad.append(f'glossary/{f}: {len(off)} words have a number that now says what another number said, e.g. {off[:6]} (the marks name it: tools/meanings/briefs/word-marks-dictionary.md)')
     # the link numbers of shared links (tools/works/links.py): a published number keeps naming the same verse, section, part
     for wid in sorted(new_w):
         a = git_json(ref, f'tools/works/{wid}/links.json')

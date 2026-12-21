@@ -91,8 +91,11 @@ def number(w):
         for k, l in enumerate(x['v']):
             m = re.search(r'॥\s*([०-९]+)\s*॥', l)
             if m: x['v'][k] = l.replace(m.group(1), '९९९'); return
+def broken_line(w):   # a chaupai's last word on a line of its own, as a page's edge leaves it
+    x = next(x for x in w['items'] if x['y'] == 'cau'); a, b = x['v'][-1].rsplit(' ', 2)[0], ' '.join(x['v'][-1].rsplit(' ', 2)[1:]); x['v'][-1:] = [a, b]
 OTHER_WORK_PROOFS = [   # (the rule, the work it is proved on, how it is broken)
     ("a reading plan's days end in reading order", 'durga-saptashati', plan_order),
+    ('a chaupai is one or two lines, each closed by its danda', 'shiv-chalisa', broken_line),
     ('a reading plan has an end for each of its days', 'durga-saptashati', plan_days),
     ('a reading plan has its name, its long name and its unit in both languages', 'durga-saptashati', plan_name),
     ('a section has its label in both languages', 'valmiki-ramayana', section_label),

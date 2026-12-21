@@ -45,6 +45,7 @@ The first words of each script's own description; the rest, with its commands, i
 | `fonts/subset_gentium.py` | The transliteration's font: Gentium Book Plus 6.200 (SIL, OFL: gentium-LICENSE.txt), cut down to the letters the library's transliterations use, so the reader downloads ~25 KB, not 1 MB |
 | `group/simulate.py` | Group paath: a simulation of real use, against the real relay (wrangler dev, tools/group/worker.js) and the built site |
 | `jsonio.py` | How shared library files are written, so that sessions working in parallel merge cleanly |
+| `meanings/accuracy.py` | How accurate our meanings are: a blind sample of every work, read by someone who has not seen them (docs/HOW-TO.md, "Measure the accuracy of our meanings") |
 | `meanings/apply_batches.py` | Merge written and checked batches (tools/meanings/prepare.py → writer → reviewer → copy audit → accuracy check, docs/HOW-TO.md) into a work's meaning files |
 | `meanings/bhashya.py` | The traditional commentaries on the Upaniṣads, verse by verse, from the IIT Kanpur printouts in scriptures-data, for writing and checking our commentary: one file a work in ~/.cache/scriptures-dict/bhashya/ (outside the repository, always: read there, never copied) |
 | `meanings/examples.py` | The example lines of the Gurbani dictionary (library/glossary/pa.json), kept apart from its meanings |
