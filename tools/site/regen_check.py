@@ -38,6 +38,7 @@ sys.path.insert(0, os.path.join(REPO, 'tools', 'settings')); from settings impor
 # the scripts that make a work's text.txt (and its other source files) from data in its source/ folder, in the order they run
 GENERATORS = [('manas', ['make_appdata.py', 'make.py']), ('ramayan-aarti', ['make.py']), ('ramraksha', ['make.py']), ('sukhmani-sahib', ['make.py']),
               ('katha-upanishad', ['settle.py']), ('shri-rudram', ['settle.py']), ('purusha-suktam', ['settle.py']), ('narayana-suktam', ['settle.py']), ('shri-suktam', ['settle.py']), ('bhu-suktam', ['settle.py']), ('neela-suktam', ['settle.py']), ('durga-suktam', ['settle.py']), ('taittiriya-upanishad', ['settle.py']), ('prashna-upanishad', ['settle.py']), ('chandogya-upanishad', ['settle.py']), ('aitareya-upanishad', ['settle.py']), ('kena-upanishad', ['settle.py']), ('mundaka-upanishad', ['settle.py']), ('brihadaranyaka-upanishad', ['settle.py']),
+              ('japji-sahib', ['make.py']), ('medha-suktam', ['settle.py']), ('narayana-upanishad', ['settle.py']), ('nasadiya-suktam', ['settle.py']), ('samana-suktam', ['settle.py']), ('sannyasa-suktam', ['settle.py']),
               ('guru-granth-sahib', ['make.py'])]
 BY_HAND = ['index.json', 'removed.json', 'apps.json', 'books.json', 'glossary', 'links.json']   # library/ files no generator makes (links.json: build.py's copy of tools/works/links-global.json)
 GENERATED_KEYS = ('sources', 'glossary', 'senses')   # work.json keys build.py writes

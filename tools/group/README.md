@@ -42,7 +42,7 @@ devices in one session, every message delivered, the slowest in 39 ms.
 
 | What | Where |
 |---|---|
-| Cloudflare account | Darwingoyal007@gmail.com's Account, **Workers Free plan** (no charge: past a free daily limit, requests fail until 00:00 UTC; nothing is billed) |
+| Cloudflare account | the owner's, **Workers Free plan** (no charge: past a free daily limit, requests fail until 00:00 UTC; nothing is billed) |
 | The Worker | **scriptures-group** (Workers & Pages), its Durable Object class `Session` (SQLite) |
 | Its addresses | **`wss://group.craadle.org`** (the custom domain, Production; the app uses it: `apps/app.json` → `group`), and `https://scriptures-group.darwingoyal007.workers.dev` (Cloudflare's own; Preview addresses off) |
 | The check | https://group.craadle.org/ shows "Scriptures group paath relay" |

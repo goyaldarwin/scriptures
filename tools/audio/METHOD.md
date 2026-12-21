@@ -6,8 +6,7 @@ The method for every recording. What each step uses, what is built and what is s
 
 ## Why: a verse's end is the next verse's start
 
-The app lights a verse until the next one starts, unless the verse has a set end. Machine timings set no ends, so a
-verse that overruns into the next is the next verse's start being late. On the owner's 450 Mānas ends confirmed, the
+The app lights a verse until the next one starts (`docs/PLAYBOOK.md` §8), so a verse that overruns into the next is the next verse's start being late. On the owner's 450 Mānas ends confirmed, the
 next verse started:
 
 | Next verse starts… | the owner's own start | Whisper's | MMS's |
@@ -50,7 +49,7 @@ through the refrain because it has no end.
      the reciter's pace over the verses around it, is less than half or more than double (an overrun shows as one verse
      too long and the next too short);
    - it starts before the verse before it starts or ends;
-   - a listener has marked it "Review audio timing".
+   - an admin has flagged it (⚑).
 5. **Fix them** (to build), in order, each only if the one before fails:
    1. align again just the stretch between the nearest trusted starts on each side (the owner's, or MMS's unflagged);
    2. move the start to the nearest onset of singing within ±1.5 s;

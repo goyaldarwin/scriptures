@@ -7,7 +7,7 @@
   The numbers below are named there too: `verse_score_min`, `disagreement_s`, `pace_factor`, `line_score_min`.
 - A verse MMS scores below `verse_score_min` keeps the transcript's start (it is left out of alignment.json).
 - A verse's end is kept (alignment.json value [start, end]) when MMS heard it end; make_timings.py uses it only where the next
-  verse starts more than 1.5 s later (a refrain, music, a pause), so the light leaves the verse when the reciting does.
+  verse starts more than 1.5 s later (a refrain, music, a pause), so a verse played alone stops when its words end; the light stays until the next verse starts.
 - to-hear.json lists, for the owner's confirmation, every verse the checks of step 4 flag (none for a source the owner has heard through
   and published, source.json "status": "confirmed"):
     low score   MMS scored it below `verse_score_min`;

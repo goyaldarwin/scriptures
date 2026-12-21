@@ -102,7 +102,7 @@ async def main():
         await F[0].wait_for_function("GP.role === 'follow' && PL.on && PL.cur >= 0", timeout=30000)
         check('1: F1 joins by the link, opens the Mānas in the leader\'s plan and day', await F[0].evaluate("W.id === 'manas' && R.org === 'M' && R.n === 1"), await F[0].evaluate("[W.id, R.org, R.n]"))
         # F2: Hindi phone on the library types the code in ☰ › Group paath
-        await boot(F[1]); await F[1].evaluate('mainMenu()'); await F[1].click('[data-m="group"]'); await F[1].click('#gpGoJoin'); await F[1].fill('#gpIn', code[:3] + ' ' + code[3:]); await F[1].dispatch_event('#gpIn', 'input'); await F[1].click('#gpJoin')
+        await boot(F[1]); await F[1].evaluate('mainMenu()'); await F[1].click('[data-m="group"]'); await F[1].fill('#gpIn', code[:3] + ' ' + code[3:]); await F[1].dispatch_event('#gpIn', 'input'); await F[1].click('#gpJoin')
         await F[1].wait_for_function("GP.role === 'follow' && PL.on && PL.cur >= 0", timeout=30000)
         check('1: F2 (Hindi) joins by typing the code with a space, from the library', await F[1].evaluate("W.id === 'manas' && S.settings.ui === 'hi'"), await F[1].evaluate("[W.id, S.settings.ui, LANG()]"))
         # F4: reading the Gita when it joins: switches to the Mānas
