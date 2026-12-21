@@ -2,6 +2,27 @@
 
 The owner's priorities, in order: **accuracy**, then unambiguity, clarity, consistency and structure. This page lists what protects them and what should come next. When an item is done, take it out of the list; what it became is in the document that owns it (`docs/START-HERE.md`).
 
+## The order of work (the owner)
+The works on the shelf are brought to one standard before new works join them: accuracy measured, every word marked, our own meanings everywhere, the rules, standards and prompts refined on the way. Then new works, then languages.
+
+| | Work | Size | Needs first |
+|---|---|---|---|
+| 1 | **Accuracy measured:** a blind sample of every work with our meanings, its error rate recorded, the weakest works repaired first (`docs/HOW-TO.md`, "Measure the accuracy of our meanings") | every work | |
+| 2 | **Words marked with the meaning they have:** the Mānas, Sri Guru Granth Sahib, then the Mahābhārata | `docs/PENDING.md` | |
+| 3 | **The rules by task** (`docs/playbook/`): each rule a check can hold is held by one, and the written rule shrinks to a line | | |
+| 4 | **Our meanings, Hindi and English:** the Vālmīki Rāmāyaṇa | 23,701 verses | a sample the owner approves |
+| 5 | **Our meanings, Hindi and English:** the Śrīmad Bhāgavata, whose only English is Tagare's (Motilal Banarsidass), shown without permission | 14,945 verses | a sample |
+| 6 | **Our Hindi, and the English drafts reviewed:** the Śiva Purāṇa | 25,140 verses | a sample |
+| 7 | **Our Hindi:** the Mahābhārata | 92,789 verses | a sample |
+| 8 | **The words of 4 to 6 marked** | `docs/PENDING.md` | their meanings |
+
+**New works, once these are done** (the owner chooses which and when):
+- **Gurbani shelf.** The text of all of it is in the Shabad OS database held in `scriptures-data`. The Nitnem first: Jaap Sahib, Tav-Prasad Savaiye, Benti Chaupai Sahib, Rehras Sahib (two thirds of its lines are the Granth's, taken from it); then Ardas, Akal Ustat, Chandi di Vaar, Shabad Hazare Patshahi 10, Zafarnama, the Vaaran of Bhai Gurdas Ji, Bhai Nand Lal Ji. The whole Dasam Granth waits for the owner's decision and a scholar's advice: its authorship is disputed.
+- **Upaniṣads.** The ten principal ones are on the shelf. Next: Śvetāśvatara, Kauṣītaki, Maitrāyaṇī, Kaivalya.
+- **The other Mahāpurāṇas,** one at a time, Viṣṇu and Mārkaṇḍeya first. Each starts only with a complete base text, a second independent text and a print to check against; free e-texts of several are partial and some prints abridged. The owner settles which list of eighteen (Śiva or Vāyu; Śrīmad or Devī Bhāgavata). All of them would take the site past its 700 MB limit (`docs/playbook/10-engineering.md`), so where the largest live is settled before them.
+
+**Languages, after that:** the verse in the reader's own script first (item 14 below); then Telugu as a pilot of a small core (the menus, the Gītā, the Viṣṇu Sahasranāma, the Durgā Saptaśatī, the Hanumān Chālīsā, the main stotras), Bengali and Tamil if it is used. By the 2011 census about 68% of India's Hindus and Sikhs speak Hindi, Punjabi or English, 74% with Telugu, 80% with Bengali, 85% with Tamil: a high estimate, of speaking and not of reading. Each language needs a native reader who approves it, and the choice is checked against the Play Console's installs by country and language.
+
 ## Foundations (the owner's decisions, to build in this order)
 1. **The playbook sorted against the three layers** (`tools/settings/`): each written rule marked as held by a check, to be held by a setting and a check, or a matter of judgment; a rule leaves `docs/PLAYBOOK.md` only when its check is shown to the owner to hold it. A recording's settings (`source.json`: its host, `fill`, `window`) join the layers, the usual value on the shelf and an exception with its reason.
 2. **Source records:** for every source a record of what it is (medium, title, creators by role, publisher, edition, languages, rights, its relation to other sources), a record for each copy held in `scriptures-data`, and a record for each use in a work (what it provides, base or verification, shown or not). Every field a value from a fixed list, a plain fact, or a text tagged with its language. The permissions page and each work's sources are then made from them.
@@ -24,7 +45,7 @@ The owner's priorities, in order: **accuracy**, then unambiguity, clarity, consi
 7. **Player buttons for timing** (offered to the owner): "End" and "Next starts" beside play/pause, so marking needs no scrolling.
 8. **The apps** (`docs/APPS.md`): the content-rights decision; Android is on Play. The iPhone app is built: the company's Apple enrollment, then TestFlight and review.
 9. **What a shared link shows** (the owner will revisit it): the card image and the text of a shared verse or part, including whether a Gurbani link gets its own ੴ card image.
-10. **Words marked with their meaning in the six largest works** (the owner: later): the Granth (the nine banis taken from it first: about 6,000 places, marked in the Granth's own file), the Mānas beyond the Sundarakāṇḍa, the Mahābhārata, the Śiva Purāṇa; the Vālmīki Rāmāyaṇa and the Bhāgavata wait for our own reviewed meanings, which decide the marks. The way the other works were marked costs about 1% of the owner's usage for 4,000 places, so the Granth alone (about 176,000) needs a cheaper way first: reading word by word instead of verse by verse, one word's places together. It is tried on the Japji and Sukhmani Sahib, whose marks are checked, and used only where it agrees with them as well as a second reader does.
+10. **Words marked with their meaning in the largest works:** "The order of work" above.
 11. **Line times for every recording timed verse by verse** (the owner's choice: the code is in, the run waits): run the `alignment` workflow again on each such recording, its old `alignment/<video id>.json` removed first on the run's branch (a result on file is reused, never searched again), one run at a time so CI and the owner's timing sends are never queued behind it; then `alignment_merge.py` and `make_timings.py` for it and the works that take it (`tools/audio/METHOD.md`, step 2, "Each line's time is kept too"). The Granth's paath (Bhai Pishora Singh) first: its long shabads scroll most.
 12. The timing method's fixes (`tools/audio/METHOD.md`, step 5: re-align between trusted neighbours, snap to the onset, spread and list); steps 2–4 run in the public `alignment` workflow.
 13. **On hold by the owner's choice:** a dictionary for every word of the meanings, Hindi and English (open dictionaries such as WordNet, Wiktionary and Shabdanjali, trimmed at build time to each work's words, our contextual senses always first); and a way to support the work (a payment link on the website; the Play app may not link to donations, since Craadle is not a tax-exempt organisation).

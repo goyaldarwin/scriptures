@@ -305,8 +305,10 @@ def one_owner():
     names = [f'docs/{x}' + ('/' if os.path.isdir(os.path.join(REPO, 'docs', x)) else '') for x in sorted(os.listdir(os.path.join(REPO, 'docs')))]
     lost = [n for n in names if f'`{n}`' not in table and n not in ('docs/START-HERE.md', 'docs/store/')]   # docs/store/: the listings, docs/APPS.md
     check('every document has its place in the owners\' table', not lost, ', '.join(lost))
+    pb = open(os.path.join(REPO, 'docs', 'PLAYBOOK.md'), encoding='utf-8').read(); files = sorted(os.listdir(os.path.join(REPO, 'docs', 'playbook')))
+    lost = [f for f in files if f'`docs/playbook/{f}`' not in pb]; check("every section of the playbook is named on docs/PLAYBOOK.md", not lost, ', '.join(lost))
     gone = []
-    for p in ['README.md', 'CLAUDE.md'] + [f'docs/{x}.md' for x in ('START-HERE', 'MEANINGS', 'PLAYBOOK', 'HOW-TO', 'LIBRARY', 'GLOSSARY', 'ROADMAP', 'APPS')] + ['tools/meanings/style.md', 'tools/audio/README.md', 'tools/README.md']:
+    for p in ['README.md', 'CLAUDE.md'] + [f'docs/{x}.md' for x in ('START-HERE', 'MEANINGS', 'PLAYBOOK', 'HOW-TO', 'LIBRARY', 'GLOSSARY', 'ROADMAP', 'APPS')] + [f'docs/playbook/{f}' for f in files] + ['tools/meanings/style.md', 'tools/audio/README.md', 'tools/README.md']:
         for m in re.findall(r'`((?:docs|tools)/[\w./-]+\.(?:md|py|json|js))`', open(os.path.join(REPO, p), encoding='utf-8').read()):
             if not os.path.exists(os.path.join(REPO, m)) and not m.startswith('docs/reviews/dictionary-doubts') and m != 'tools/site/breaking.json': gone.append(f'{p}: {m}')   # files that are there only while they hold something
     check('every file the documents name exists', not gone, '; '.join(gone[:5]))

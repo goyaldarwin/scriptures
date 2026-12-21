@@ -38,7 +38,7 @@ through the refrain because it has no end.
    as published (its start may be the owner's or a fix), its first line at the verse's start (`"once": true`: each line
    sung once, in order). A tall verse's page then follows its lines by where they are sung, not by their length; a line
    without a time is placed by length between the timed ones, and the verse's end closes the last. A recording gets them
-   when it is aligned again (`docs/START-HERE.md`, To build next).
+   when it is aligned again (`docs/ROADMAP.md`, "Line times for every recording timed verse by verse").
    Mānas, on the owner's 637 starts: within 1 s 78% (Whisper alone 46%), more than 3 s off 5% (34%).
 3. **Ends: from MMS** (built: `alignment_mms.py` saves each verse's end, `alignment_merge.py` passes it on, `make_timings.py` applies
    the rule). MMS knows where each line's last syllable ends. A verse's end is
