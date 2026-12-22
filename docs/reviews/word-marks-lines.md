@@ -264,13 +264,13 @@ The reading of the text, to be seen on the book's page (the witnesses are the tw
 - yuddha.120.18 किं त्वेतत्: both witnesses have किं न्वेतत्, "what can this be?". किं is marked 3.
 - uttara.13.37 मन्यते: it has no subject as printed; the translations read "in the belief that".
 - uttara.19.11 निर्जितं: "conquered", where both translations have "gathered".
-- uttara.50.13 राज्ञा वो व्याहृतं: both translations need वोऽव्याहृतं, "left unspoken to you". वो is marked "to you".
+- uttara.50.13 राज्ञा वो व्याहृतं: both translations need वोऽव्याहृतं, "left unspoken to you".
 
 The sense, where the two translations differ:
-- ayodhya.12.86 यदि मे राघवः कुर्यात्: मे may go with "do for me" or with "my Rāghava". Marked 4.
+- ayodhya.12.86 यदि मे राघवः कुर्यात्: the first मे goes with चोदितः, "commanded by me", or with राघवः, "my Rāghava". Marked 4, "by me".
 - kishkindha.58.30 येन: Rāvaṇa in the English ("by whom"), the deed that made the vultures flesh-eaters in the Hindi. Marked 1, which serves both.
 - sundara.38.65 कौशिकीम्: Indra's Lakṣmī in the Hindi, the goddess Earth in the English; the dictionaries know neither. The entry names both.
-- uttara.78.28 त्रिदिवं सुखम्: "happily", or "the happy heaven" as the Hindi has it.
+- uttara.78.28 त्रिदिवं सुखम्: "happily", or "the happy heaven" as the Hindi has it. Marked 2, "happily".
 
 The copied translations:
 - Hindi: सकूँरुगा, सकूँरुगी, सकूँरु for सकूँगा, सकूँगी, सकूँ (62 verses, printed so in the owner's e-book) and फेंरुक- for फेंक- (87 verses, the page not looked at); the same stray रु after ँ or ें elsewhere (bala.14.6, ayodhya.82.27, sundara.1.74 and others).
