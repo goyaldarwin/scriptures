@@ -170,6 +170,7 @@ Met while the words of the closing lines and the speakers' lines were written; t
 - 2.5.54.iti: ours "the battle of Bāṇāsura with Rudra, Kṛṣṇa and others"; Rudra fights for Bāṇa (2.5.54.9-11): "of Bāṇāsura, Rudra, Kṛṣṇa and others".
 - 6.23.iti …शिष्यवर्ग…: ours "the line of disciples, Vyāsa and the others"; "the groups of disciples of Vyāsa and the others" (6.23.28-32).
 - 7.1.16.iti देवीशक्त्युद्भवो: ours "the emergence of the Devī, the Śakti"; "the arising of the Goddess's Śakti" (7.1.16.27-28).
+- 6.11.iti वामदेवब्रह्मवर्णनं: ours has Brahman described to Vāmadeva; in the adhyāya he himself speaks of it (6.11.22-33, 47-51), and Skanda's teaching begins with 6.12: "by Vāmadeva".
 - 5.9.iti, 5.10.iti नरकगति: ours "the passage to hell"; both adhyāyas tell the torments inside: "the state in hell".
 - 5.40.iti श्राद्धकल्पे, 5.42.iti पितृकल्पे: ours "in the section on …"; कल्प is the rule of a rite: "in the Śrāddhakalpa", "in the Pitṛkalpa".
 - 4.29.iti दारुकावन: ours "the Dāruka forest"; the forest of the rākṣasī Dārukā (4.29.5, 23).
