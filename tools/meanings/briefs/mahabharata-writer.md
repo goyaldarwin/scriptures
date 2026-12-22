@@ -1,4 +1,4 @@
-<!-- The first step for each batch of our English of the Mahābhārata (docs/HOW-TO.md, "Write our English of the Mahābhārata"). Paths are relative to the repository root. -->
+<!-- The first step for each batch of our English of the Mahābhārata (docs/HOW-TO.md, "Write our English of a large Sanskrit work"). Paths are relative to the repository root. -->
 # Brief for writing the English of a batch of the Mahābhārata
 
 The library has the whole Mahābhārata in Sanskrit with Gita Press's Hindi, and no English. You write ours, one verse at a time, for Darwin Goyal's free scripture app. **Accuracy comes first, then consistency, then a plain sentence that reads well.**
@@ -25,4 +25,4 @@ Read first: `tools/meanings/style.md` §1, §2, §5. Your batch is `/home/claude
 ## Write
 Only `tools/works/mahabharata/source/english/NNN.tsv`, as plain text (a heredoc with 'E' quoting keeps the apostrophes), appended adhyāya by adhyāya, about 60–80 verses at a time, so that nothing is lost; keep no other copies. Real doubts of sense (few) go to `/home/claude/fnwork/mb/NNN.doubts`. Nothing else in the repository; no git; no other agents.
 
-Then `python3 tools/works/mahabharata/source/english.py check NNN` until 0 failures; look at what "look" lists. Do not write the word `checked`: that is the second reader's. Reply in under 60 words: verses written, doubts.
+Then `python3 tools/meanings/english.py mahabharata check NNN` until 0 failures; look at what "look" lists. Do not write the word `checked`: that is the second reader's. Reply in under 60 words: verses written, doubts.

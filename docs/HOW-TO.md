@@ -94,12 +94,12 @@ Our footnotes (Sri Guru Granth Sahib, the Japji Sahib, the Sukhmani Sahib, the M
 
 **To correct a footnote or a commentary:** `python3 tools/meanings/footnotes.py -w <work> [-c] find <word>` shows where it is written; change it there (a shared note once, for every verse that uses it), with its fact and source, then `apply` the batch (`apply all` for a shared one) and export.
 
-## Write our English of the Mahābhārata
-Written from the Sanskrit in batches of whole adhyāyas, about 600 verses each (`tools/works/mahabharata/source/english.py`, whose top says what each file is).
-1. `english.py status` lists the batches to do; `work NNN /home/claude/fnwork/mb/NNN.txt` writes one out. The dictionaries first: `python3 tools/meanings/sanskrit_dict.py fetch && python3 tools/meanings/sanskrit_dict.py check`.
-2. One agent writes a batch (`tools/meanings/briefs/mahabharata-writer.md`), another reads it against the verse (`mahabharata-checker.md`); up to twenty side by side, each in its own `NNN.tsv`.
-   A print slip in the Sanskrit is judged by its own brief, `mahabharata-misprints.md`.
-3. `english.py names` shows a speaker named in two ways: one name, one spelling. Then `english.py add NNN ...` puts the checked batches into `meanings/en/scriptures.json`; export, build, commit after each round. The meaning is `partial` until the last batch is in.
+## Write our English of a large Sanskrit work
+The Mahābhārata's and the Śrīmad Bhāgavata's: written from the Sanskrit, with Gita Press's Hindi as the guide, in batches of whole adhyāyas, 300 to 600 verses each (`tools/meanings/english.py WORK …`, whose top says what each file is; a new work gets its line in `WORKS` and its own two briefs).
+1. `english.py WORK split` once; `status` lists the batches to do; `work NNN <scratch folder>/NNN.txt` writes one out. The dictionaries first: `python3 tools/meanings/sanskrit_dict.py fetch && python3 tools/meanings/sanskrit_dict.py check`.
+2. One agent writes a batch (`tools/meanings/briefs/mahabharata-writer.md`, `bhagavata-writer.md`), another reads it against the verse (`…-checker.md`); up to twenty side by side, each in its own `NNN.tsv`.
+   A print slip in the Sanskrit is judged by its own brief, `mahabharata-misprints.md`, before it goes into the work's `source/corrections.json`. Names settled across the batches stand in one list that every writer and checker reads.
+3. `english.py WORK names` shows a speaker named in two ways: one name, one spelling. Then `add NNN ...` puts the checked batches into `meanings/en/scriptures.json`; the readings chosen where a verse can be read two ways go into `source/readings_en.tsv`. Beside a copied English, `overlap.py` finds the runs of ten words to word anew; export, build, commit after each round. The meaning is `partial` until the last batch is in; then a fresh sample measures it ("Measure the accuracy of our meanings").
 
 ## Write the Gurbani word meanings (the Granth's words without an entry)
 Punjabi and English only (`docs/PLAYBOOK.md` §5; the owner: no Hindi and no grammar for the Granth): a tapped word of the Granth opens its senses in both.
@@ -122,7 +122,7 @@ A tapped word shows only the meaning it has there (`docs/PLAYBOOK.md` §5). The 
 
 **A new meaning of a word:** add it to the entry's `senses` with the next number, or, where the word had one, write both joined by " / " in each language and the build numbers them. Never change what a number means: verses are marked with it. A word that had one meaning and now has two is unmarked everywhere until its places are marked. A verse whose meaning we correct has its marks read again; a word the verse no longer has stops the build.
 
-**Entries of one meaning are checked too,** or a word whose entry misses a sense shows a wrong meaning that no mark can mend. For the words that come most often, a reader a file sees each entry beside a spread of its places in every work and says: right, to be worded wider, or two meanings to be numbered (measured on the 2,379 commonest Sanskrit entries of the shared dictionary: 821 worded better, 296 numbered). The numbered ones' places are then marked as above. A shared entry with fewer than 8 places has not been read this way.
+**Entries of one meaning are checked too,** or a word whose entry misses a sense shows a wrong meaning that no mark can mend. For the words that come most often, a reader a file sees each entry beside a spread of its places in every work and says: right, to be worded wider, or two meanings to be numbered (measured on the shared Sanskrit dictionary: of the 2,379 commonest entries 821 were worded better and 296 numbered, of the 3,401 less common ones about 790 and 357). The numbered ones' places are then marked as above. Every shared Sanskrit entry of one meaning that the four large works use has been read this way.
 
 **A work's own word list gathered from the glosses of single verses** ("spoke | said | told") is read word by word first, each word given one good entry, the shared dictionary's where that serves, and numbers only where a reader needs them; a mark means nothing while the numbers differ only in wording.
 

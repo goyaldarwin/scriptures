@@ -48,6 +48,7 @@ The first words of each script's own description; the rest, with its commands, i
 | `meanings/accuracy.py` | How accurate our meanings are: a blind sample of every work, read by someone who has not seen them (docs/HOW-TO.md, "Measure the accuracy of our meanings") |
 | `meanings/apply_batches.py` | Merge written and checked batches (tools/meanings/prepare.py → writer → reviewer → copy audit → accuracy check, docs/HOW-TO.md) into a work's meaning files |
 | `meanings/bhashya.py` | The traditional commentaries on the Upaniṣads, verse by verse, from the IIT Kanpur printouts in scriptures-data, for writing and checking our commentary: one file a work in ~/.cache/scriptures-dict/bhashya/ (outside the repository, always: read there, never copied) |
+| `meanings/english.py` | Our English of a large Sanskrit work (meanings/en/scriptures.json), written from the verse in batches of whole adhyāyas |
 | `meanings/examples.py` | The example lines of the Gurbani dictionary (library/glossary/pa.json), kept apart from its meanings |
 | `meanings/footnotes.py` | Our footnotes and our commentaries, with the facts each one states and where each fact comes from |
 | `meanings/gurbani_prepare.py` | Prepare batches of Sri Guru Granth Sahib for writing our own Punjabi and English meanings (docs/HOW-TO.md, "Write our own meanings for Sri Guru Granth Sahib"; tools/meanings/style.md §12, §13; the briefs tools/meanings/briefs/gurbani-*.md) |
