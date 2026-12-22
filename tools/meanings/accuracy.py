@@ -130,7 +130,10 @@ def score(a):
     if planted: n = sum(found.values()); print(f"planted: {n} read, found {found['wrong']} as wrong, {found['weak']} as weak, {found['right']} passed over"); out['planted'] = dict(found)
     left = [k for k in key if k not in got]
     if left: print(len(left), 'verses not read yet')
-    if a.json: dump(a.json, {**(J(a.json) if os.path.exists(a.json) else {}), side: out})
+    if a.json:   # a round of some works takes the place of their rows alone; "all" is counted again
+        old = J(a.json) if os.path.exists(a.json) else {}; out.pop('all', None); rows = {**{w: r for w, r in old.get(side, {}).items() if w != 'all'}, **out}
+        real = [r for w, r in rows.items() if w != 'planted']; n, bad = sum(r['read'] for r in real), sum(r['wrong'] for r in real); lo, hi = span(bad, n)
+        dump(a.json, {**old, side: {'all': {'read': n, 'wrong': bad, 'weak': sum(r['weak'] for r in real), 'wrong_from': round(lo, 4), 'wrong_to': round(hi, 4)}, **rows}})
 
 ap = argparse.ArgumentParser(); sp = ap.add_subparsers(dest='cmd', required=True)
 p = sp.add_parser('sample'); p.add_argument('out'); p.add_argument('--seed', type=int, default=1); p.add_argument('--works')

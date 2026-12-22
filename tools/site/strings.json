@@ -263,7 +263,7 @@
   }
  },
  "strings": {
-  "about_edition": {"hi": "संस्करण", "en": "Edition", "pa": "ਮੂਲ ਪਾਠ", "used": ["about"]},
+  "about_edition": {"hi": "संस्करण", "en": "Edition", "pa": "ਸੰਸਕਰਣ", "used": ["about"]},
   "about_language": {"hi": "भाषा", "en": "Language", "pa": "ਭਾਸ਼ਾ", "used": ["about"]},
   "about_length": {"hi": "विस्तार", "en": "Length", "pa": "ਲੰਬਾਈ", "used": ["about"]},
   "bookmarks_bookmark_title": {"hi": "बुकमार्क ", "en": "Bookmarks ", "pa": "ਬੁੱਕਮਾਰਕ ", "used": ["bookmarks"]},
@@ -417,7 +417,7 @@
   "menu_dark_theme": {"hi": "गहरा रंग", "en": "Dark theme", "pa": "ਗੂੜ੍ਹਾ ਰੰਗ", "used": ["menu"]},
   "menu_group_path_leading": {"hi": "चला रहे हैं · ", "en": "Leading · ", "pa": "ਚਲਾ ਰਹੇ ਹੋ · ", "used": ["menu"]},
   "menu_share_app": {"hi": "ऐप साझा करें", "en": "Share the app", "pa": "ਐਪ ਸਾਂਝੀ ਕਰੋ", "used": ["menu"]},
-  "menu_share_app_text": {"hi": "शास्त्र — पढ़ें, अर्थ समझें और पाठ सुनें। निःशुल्क, बिना विज्ञापन।", "en": "Scriptures — read, understand and listen. Free, no ads.", "pa": "ਧਰਮ ਗ੍ਰੰਥ — ਪੜ੍ਹੋ, ਸਮਝੋ ਅਤੇ ਸੁਣੋ। ਮੁਫ਼ਤ, ਇਸ਼ਤਿਹਾਰਾਂ ਤੋਂ ਬਿਨਾਂ।", "used": ["menu"]},
+  "menu_share_app_text": {"hi": "शास्त्र — पढ़ें, अर्थ समझें और पाठ सुनें। निःशुल्क, बिना विज्ञापन।", "en": "Scriptures — read, understand and play the recordings. Free, no ads.", "pa": "ਧਰਮ ਗ੍ਰੰਥ — ਪੜ੍ਹੋ, ਸਮਝੋ ਅਤੇ ਸੁਣੋ। ਮੁਫ਼ਤ, ਇਸ਼ਤਿਹਾਰਾਂ ਤੋਂ ਬਿਨਾਂ।", "used": ["menu"]},
   "menu_tour": {"hi": "परिचय लें", "en": "Take the tour", "pa": "ਐਪ ਨਾਲ ਜਾਣ-ਪਛਾਣ", "used": ["menu"]},
   "offline_load_failed": {"hi": "डेटा नहीं खुल सका। इंटरनेट जाँचकर फिर कोशिश करें।", "en": "Could not load the data. Check the internet and try again.", "pa": "ਡਾਟਾ ਨਹੀਂ ਖੁੱਲ੍ਹ ਸਕਿਆ। ਇੰਟਰਨੈੱਟ ਦੇਖ ਕੇ ਫਿਰ ਕੋਸ਼ਿਸ਼ ਕਰੋ।", "used": ["offline"]},
   "offline_work_not_kept": {"hi": "इंटरनेट नहीं है — यह ग्रन्थ इस डिवाइसपर पहले खोला नहीं गया", "en": "No internet — this work has not been opened on this device yet", "pa": "ਇੰਟਰਨੈੱਟ ਨਹੀਂ ਹੈ — ਇਹ ਰਚਨਾ ਇਸ ਡਿਵਾਈਸ ’ਤੇ ਪਹਿਲਾਂ ਨਹੀਂ ਖੋਲ੍ਹੀ ਗਈ", "used": ["offline"]},

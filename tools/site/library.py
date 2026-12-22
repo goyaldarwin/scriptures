@@ -62,6 +62,9 @@ def word_rule():
     return lambda t: unicodedata.normalize('NFC', S.sub('', P.sub('', t)))
 
 # a doubt is settled and recorded in the work's reconciliation.md, never left in the data (docs/PLAYBOOK.md §2)
+# a class of beings with a capital inside a sentence, and a varṇa without one
+CLASSES = re.compile(r"(?<=[a-zāīūṛṃṇṣśṭḍñṅ,;] )(?:Gaṇa|Asura|Daitya|Dānava|Rākṣasa|Rākṣasī|Yakṣa|Gandharva|Siddha|Nāga|Vidyādhara|Kinnara|Piśāca|Guhyaka|Cāraṇa|Pramatha|Vetāla|Yoginī)s\b|(?<=[a-z,;] )Apsarases\b")
+VARNAS = re.compile(r'\b(?:brahmin|brāhmaṇa|kṣatriya|vaiśya|śūdra)s?\b')
 DOUBT = re.compile(r'\b(?:text|reading|sense) (?:is )?(?:uncertain|unclear|doubtful)\b|\b(?:uncertain|unclear) reading\b|\b(?:prob\.|probably|likely) for\b|\btext reads\b|\(\?\)|\?\?|पाठ (?:अनिश्चित|संदिग्ध)|अर्थ (?:अनिश्चित|स्पष्ट नहीं)'
                    r'|\bTODO\b|\bFIXME\b|\bre-?gloss|\(record\b|\bplaceholder\b', re.I)   # and a helper's note or instruction
 CONTEXT = re.compile(r'\(here\b[^)]*\)|(?<!के )\((?:यहाँ|यहीं)[ )]|\bhere (?:held|as an?|the poet|for)\b|\bthis (?:āratī|aarti|pada|poem|chālīsā|chalisa|stotra|hymn|work|verse|line)\b'
@@ -202,6 +205,10 @@ def check_work(lib, leaf, LANGS):
     ours = en + [(i, str(v)) for f in glob.glob(os.path.join(lib, path, 'meanings', '*-scriptures*.json')) + glob.glob(os.path.join(lib, path, 'meanings', '*-scriptures', '*.json')) if '/en-scriptures' not in f for i, v in json.load(open(f, encoding='utf-8')).get('m', {}).items()]
     bad = [i for i, t in ours if DOUBT.search(t)]
     _need(not bad, f"{name}: our meaning keeps a doubt (\"reading uncertain\", \"(?)\"): settle it and record it in reconciliation.md: {bad[:5]}")
+    seen_ = {f: open(f, encoding='utf-8').read() for d in ('commentary', 'meanings') for f in glob.glob(os.path.join(lib, path, d, '*-scriptures*.json')) + glob.glob(os.path.join(lib, path, d, '*-scriptures', '*.json'))}
+    seen_['topics, labels'] = json.dumps({k: v for k, v in w.items() if k != 'items'}, ensure_ascii=False); seen_['shelf entry (desc, intro)'] = json.dumps(leaf, ensure_ascii=False)
+    bad = [f'{os.path.relpath(f, lib) if os.sep in f else f}: {m.group(0)}' for f, t in seen_.items() for m in [DOUBT.search(t)] if m]
+    _need(not bad, f"{name}: a doubt is left where the reader sees it (a commentary, a footnote, a topic, the introduction): settle it (reconciliation.md): {bad[:5]}")
     for g in glob.glob(os.path.join(lib, path, 'glossary.json')) + glob.glob(os.path.join(lib, path, 'glossary', '*.json')):
         bad = sorted({k for D in json.load(open(g, encoding='utf-8')).values() for k, v in D.items() if any(DOUBT.search(x) for x in _texts(v))})
         _need(not bad, f"{name}: {os.path.relpath(g, lib)} keeps a doubt in a sense: settle it (the work's reconciliation.md): {bad[:5]}")
@@ -209,6 +216,11 @@ def check_work(lib, leaf, LANGS):
     _need(not bad, f"{name}: our English meaning writes ṃ for the anusvāra, never ṁ: {bad[:5]}")
     bad = [i for i, t in en if re.search(r'\bOṃ\b', t)]   # the syllable is the English word Om; a lowercase IAST mantra keeps oṃ
     _need(not bad, f"{name}: our English meaning writes the syllable Om, never Oṃ: {bad[:5]}")
+    if not path.startswith('sikhism/'):   # one dress for common nouns and varṇas (style.md §5); in Gurbani the Siddhas are the yogis so called
+        com = en + [(i, str(v)) for f in glob.glob(os.path.join(lib, path, 'commentary', 'en-scriptures*.json')) + glob.glob(os.path.join(lib, path, 'commentary', 'en-scriptures', '*.json')) for i, v in json.load(open(f, encoding='utf-8')).get('m', {}).items()]
+        bad = [i for i, t in com if CLASSES.search(t) or VARNAS.search(t)]
+        _need(not bad, f"{name}: our English writes classes of beings in lower case (gaṇas, asuras, nāgas) and the varṇas Brahmin, Kṣatriya, Vaiśya, Śūdra (tools/meanings/style.md §5): {bad[:5]}")
+    check_counts(leaf, w)
     RULES = settings.rules(settings.shelf_of(path))
     if RULES.get('verse_has_no_comma'):
         bad = [x['id'] for x in items if any(',' in l for l in x['v'])]
@@ -451,6 +463,7 @@ def check_folders():
 # - a Chalisa titled "Shri <name> Chalisa", in separate words in both languages;
 # - prasangs (topicWord) only in a story work: the Itihasa and the Puranas.
 GENRES = settings.LIBRARY['genres']
+DEITIES = json.load(open(os.path.join(os.path.dirname(settings.__file__), 'deities.json'), encoding='utf-8'))['deities']   # each deity's name with its salutation, once for every shelf
 SAL_EN = re.compile(r'^(Shri |Bhagwan |Baba |Guru )|( Mata| Devi| Dev| Devta| Baba| Ji| Sarkar)( \(.+\))?$|^Rani Sati \(Dadi Ji\)$')
 SAL_HI = re.compile(r'^(श्री |भगवान |बाबा |गुरु )|( माता| देवी|देव| देवता| बाबा|बाबा|जी| सरकार)( \(.+\))?$|^राणी सती \(दादीजी\)$')
 # The Gurbani shelf (docs/PLAYBOOK.md §6, "The Gurbani shelf"): Sri Guru Granth Sahib and the banis of several Gurus first,
@@ -472,11 +485,17 @@ def check_gurbani(g, GURUS):   # GURUS: the Gurus' ids in their order (the shelf
         _need(all(x['id'] in ID for x in it), f"tools/works/{w['work']}: a bani of the Gurbani shelf is Sri Guru Granth Sahib's, taken from it by id: {[x['id'] for x in it if x['id'] not in ID][:3]}")
         a, b = ID[it[0]['id']], ID[it[-1]['id']]
         return (max(k for k in range(len(AT)) if AT[k] < a or (AT[k] == a and V['line'][k] == 0)) + 1, max(k for k in range(len(AT)) if AT[k] <= b) + 1)
+    def credits(M, wid):
+        ed = M.get('edition') or {}
+        _need('Shabad OS' in ed.get('en', '') and 'Shabad OS' in ed.get('pa', '') and 'शबद ओएस' in ed.get('hi', ''), f"tools/works/{wid}/work.json: the edition credits Shabad OS in each language, as its licence asks (docs/playbook/6-library.md): {ed}")
+    credits(json.load(open(os.path.join(WORKS, 'guru-granth-sahib', 'work.json'), encoding='utf-8')), 'guru-granth-sahib')
     def bani(w, by=None):
         M = json.load(open(os.path.join(WORKS, w['work'], 'work.json'), encoding='utf-8'))
         _need(not os.path.isdir(os.path.join(WORKS, w['work'], 'meanings', 'hi')), f"tools/works/{w['work']}/meanings/hi: Gurbani's meanings are Punjabi and English, no Hindi (the owner; docs/PLAYBOOK.md §4)")
         if by: _need({k: M['by'].get(k) for k in by} == by, f"tools/works/{w['work']}/work.json: a bani on a Guru's shelf is by that Guru ({by['en']!r}), not {M['by'].get('en')!r}")
         else: _need(', ' in M['by']['en'], f"tools/works/{w['work']}/work.json: a bani beside Sri Guru Granth Sahib is one of several Gurus, its by naming them; one Guru's bani goes on his shelf ({M['by']['en']!r})")
+        # Shabad OS's licence asks for its credit: a bani taken from the Granth has the Granth's text, which is its database's
+        if '[take guru-granth-sahib ' in open(os.path.join(WORKS, w['work'], 'text.txt'), encoding='utf-8').read(): credits(M, w['work'])
         a, b = angs(w); r = (a, b) if a != b else (a,)
         want = {'hi': 'श्री गुरु ग्रन्थ साहिब, अंग ' + '–'.join(map(dev, r)), 'en': 'Sri Guru Granth Sahib, Ang ' + '–'.join(map(str, r))}
         _need({k: (M.get('from') or {}).get(k) for k in ('hi', 'en')} == want, f"tools/works/{w['work']}/work.json: from names the Angs its verses span, {want['en']!r}, not {(M.get('from') or {}).get('en')!r}")
@@ -495,6 +514,16 @@ def check_gurbani(g, GURUS):   # GURUS: the Gurus' ids in their order (the shelf
         first = [bani(w, c['title']) for w in c['children']]
         _need(first == sorted(first), f"shelf: gurbani/{c['id']}: a Guru's banis go in the Granth's order: {[w['work'] for w in c['children']]}")
 
+COUNTED = {'mantra': 'mantra', 'shloka': 'shloka', 'pauri': 'pauri', 'shabad': 'shabad', 'name': 'nama', 'chaupai': 'cau', 'doha': 'do'}   # a count's word in a work's line -> the type it counts
+COUNTS_AS_SAID = {   # a number the tradition says, or a part of the work that the line names apart: read by hand
+    'purusha-suktam': 18, 'narayana-suktam': 14, 'durga-saptashati': 700}
+def check_counts(leaf, w):
+    """A work's own line of counts ("15 mantras", "23,701 shlokas") against its verses."""
+    for n, k in re.findall(r'(\d[\d,]*) (\w+?)s?\b', (leaf.get('desc') or {}).get('en', '')):
+        t = COUNTED.get(k.lower()); n = int(n.replace(',', ''))
+        if not t or COUNTS_AS_SAID.get(leaf['work']) == n: continue
+        mine = [x for x in w['items'] if x['y'] == t]; numbered = {(x['s'], re.sub(r'\D', '', x.get('n') or x['id'].split('.')[-1])) for x in mine}; ones = {re.sub(r'\D', '', x.get('n') or x['id'].split('.')[-1]) for x in mine}
+        _need(n in (len(mine), len(numbered), len(ones)), f"shelf: {leaf['work']}: its line says {n:,} {k}s, and it has {len(mine):,} (desc in library/index.json)")
 def check_classes(shelf):
     def leaves(n):
         if n.get('work'): yield n
@@ -523,6 +552,7 @@ def check_genres(trad, GENRES):
         for d in (G[gid].get('children', []) if R.get('deity_named_with_salutation') else []):
             if d.get('work'): continue
             t = d['title']
+            _need(t == DEITIES.get(d['id']), f"shelf: {gid}/{d['id']}: a deity has one name with its salutation on every shelf, that of tools/settings/deities.json ({DEITIES.get(d['id'])}), not {t}")
             _need(SAL_EN.search(t['en']) and SAL_HI.search(t['hi']), f"shelf: {gid}/{d['id']}: a deity is named with its salutation (Shri Ganesh, Durga Mata, Shani Dev, Bhairav Baba …; docs/PLAYBOOK.md §6), not {t['en']!r} / {t['hi']!r}")
             for w in works_of(d):
                 b = (wj(w).get('by') or {}).get('en', '')
