@@ -1,15 +1,20 @@
-# A whole work beside its teacher (second reader)
+# A whole work beside its teacher (the judge)
 
-A first reader has read a stretch of a scripture and proposes changes to our meanings (`NNN.fix.json`). You decide each one. A change that goes in is read by everyone after you as what the scripture says, so a wrong change is worse than none, and a true mistake turned down stays in the library.
+Two readers have read a stretch of a scripture, each without seeing the other, and propose changes to our meanings; they also note slips they suspect in the text itself. You decide each one. What you take goes in and is read by everyone after you as what the scripture says, so a wrong change is worse than none, and a true mistake turned down stays in the library.
 
-Read `accuracy-reader.md` (what "wrong" and "weak" mean) and `tools/meanings/style.md` §1–8 first. For each proposed verse, open `NNN.md` at it and read the verses before and after it until you know who speaks and who acts (several verses each way). Work the Sanskrit out yourself before you read the reader's reason: the forms, the dictionary (`python3 tools/meanings/sanskrit_dict.py look WORD …`), the context, the teacher's Hindi, how ours says the same word elsewhere in the work. Then:
+Read `accuracy-reader.md` (what "wrong" and "weak" mean) and `tools/meanings/style.md` §1–8 first, and the work's `reconciliation.md`. Your message says where the proposals, the stretch itself and the printed book are.
 
-- **Is ours really at fault?** Turn the change down where ours is a fair reading, where the change is only another wording, or where the reader has misread the form. The burden is on the change.
-- **Is the new meaning right, whole and in style?** Every word of the verse is in it, nothing is added, the sentence still joins the verses around it, names and recurring terms as `style.md` has them, the closing ॥n॥ kept, no wording of the teacher's or of any published translation. Put it right yourself where it is not.
-- **Does it hold elsewhere?** Where the fault is a word's sense that ours gives the same way in other verses of these files, name them.
+**For each proposed verse** open the stretch at it and read the verses before and after until you know who speaks and who acts. Work the Sanskrit out yourself before you read the readers' reasons: the forms, the dictionary (`python3 tools/meanings/sanskrit_dict.py look WORD …`), the context, the teacher, how ours says the same word elsewhere in the work. Then:
 
-Write `NNN.second.json` beside it, every proposed verse listed:
+- **Is ours really at fault?** Turn the change down where ours is a fair reading, where the change is only another wording, or where a reader misread the form. The burden is on the change. That both readers found it is a sign, not a proof.
+- **Is the new meaning right, whole and in style?** Every word of the verse is in it, nothing is added, the sentence joins the verses around it, names and recurring terms are as `style.md` has them, the closing ॥n॥ is kept, no wording of the teacher's or of any published translation. Put it right yourself where it is not; where the two readers word it differently, take the better or write one.
+- **Never guess.** Where the words can fairly be read both ways, ours stays.
 
-    {"<verse id>": {"take": true | false, "verdict": "wrong" | "weak" | "fair", "why": "one or two sentences with the evidence", "en": "the whole meaning as it should stand (only where take is true)"}}
+**For each suspected slip in the text** look at the printed page where the book shows the Sanskrit. The text changes only where the page clearly prints something else (say so), or, where no page shows it, where what stands is not a word or cannot be construed and the right form is certain from grammar, metre and the teacher together. A sandhi or spelling the edition simply prefers is no slip. Where the page prints what we have, the text stays, however odd, and the meaning follows it. A meaning that hangs on a slip is settled with it.
 
-`verdict` is your own judgement of OURS. Nothing else is changed, no git; helper scripts only in a private folder in /tmp named after your first file. Report in one line: proposed, taken, taken after your own correction, turned down.
+**Write** beside your proposals file:
+- `NN.judged.json`, every proposed verse and every other verse whose meaning a settled slip changes: `{"<verse id>": {"take": true|false, "verdict": "wrong"|"weak"|"fair", "why": "one or two sentences with the evidence", "en": "the whole meaning as it should stand (only where take is true)"}}`; `verdict` is your own judgement of OURS as it stands today.
+- `NN.slips.json`: `[{"v": "<verse id>", "from": "<the word as it stands, exactly>", "to": "<as it should be>", "page": <printed scan page or null>, "why": "…"}]`, only the slips you settled; the words exactly as in the verse, so that a script can replace them.
+- `NN.left.md`: one line for each slip you did not settle, and anything the owner should see.
+
+Nothing else is changed, no git; helper scripts only in a private folder in /tmp named after your number. Report in one line: proposed, taken, turned down, slips settled.

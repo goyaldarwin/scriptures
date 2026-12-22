@@ -194,7 +194,17 @@ Each is marked as our meaning stands. A line settled in its meaning or text leav
 - 22.2 ਪੁਰਖੁ is left out of both our meanings.
 - 91.6, 150.5, 317.6, 323.6: the closing ਸੁਧੁ is left out of our meaning; one decision for all.
 
-**Words that hold two meanings in one entry**, to be numbered once the whole Granth is marked, then their places marked: ਕਰਿ, ਸਾਚਾ, ਨਦਰਿ, ਦੂਜਾ, ਸਾਚੁ, ਆਖਿ, ਅੰਧ, ਲੋਕ, ਬੁਝੈ, ਭੇਦੁ, ਬੰਧ.
+**Words that hold two meanings in one entry**, to be numbered once the whole Granth is marked, then their places marked: ਕਰਿ, ਸਾਚਾ, ਨਦਰਿ, ਦੂਜਾ, ਸਾਚੁ, ਆਖਿ, ਅੰਧ, ਲੋਕ, ਬੁਝੈ, ਭੇਦੁ, ਬੰਧ, ਫਿਰਹਿ, ਬੋਲਹਿ, ਨਿਮਖ, ਕਬਹੂੰ, ਕਬਹੂ, ਭਜੁ, ਭਰਮ, ਵੇਖੈ, ਭਰਿ, ਪਦਾਰਥ; and the four together, or not at all, ਰਹਿਆ, ਰਹੀ, ਰਹੇ, ਰਹਿਓ ("keeps on" beside "is left").
+
+## guru-granth-sahib, Angs 347 to 580
+
+- 470.2 ਰਾਮ (for the owner): the Darpan and the Faridkot Teeka read Ram as the name worshipped in the Treta age (the Darpan: Sri Ram Chandar), in a slok that names the Master in each age; ours has "Ram is present everywhere", with a footnote on the names and the ages.
+- 537.1 ਇਕ ਤਰੀਆ: both commentaries read one word, ਇਕਤਰੀਆ, "gathered" under the tree; our text prints two and ours is "beneath one tree".
+- 477.1 ਕਕਰੀਆ ਬਰੇ: both commentaries have bitter akk pods turned to ripe mangoes; ours, "fritters of ice", follows the printed words. Worth a footnote.
+- 461.2 ਪ੍ਰੇਮ ਪਾਗੈ: "at the feet" in the Darpan, "steeped in love" in the Faridkot Teeka and ours.
+- 446.1, 473.3 ਭਾਗਾ ਰਤੀ ਚਾਰਿ: four rattis of fortune (the jewel) in the Darpan, a glow on the face in ours; ਰਤੀ [3] stands on these two lines alone.
+- 353.1 ਬਿਖੁ ਵਤ, 477.1 ਲੂਕੀ, 525.3 ਬਾਸਾ, 537.2 ਚਿਤੁ ਲਾਇਓ: each has a sense in the dictionary that stands on our reading of this line alone.
+- One phrase in two wordings, by our meanings: ਅਨਿਕ ਰੰਗ ਮਾਇਆ ਕੇ (390.3, 499.2), ਗਤਿ ਮਿਤਿ (392.3, 518.1), ਅਕਲ ਕਲਾ (414.2, 469.5), ਗੁਣੀ ਗਹੀਰੁ (412.2, 516.3), ਜਨ ਸੋਹਣੇ (514.3, 515.3), ਸੁਰਿ ਨਰ (425.1, 453.1), ਕਰਣ ਕਾਰਣ (380.2, 413.1, 501.1).
 
 ## manas, words marked across the whole work
 
