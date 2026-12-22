@@ -48,7 +48,7 @@ Columns: the work and its permanent id · its shelf path (tradition first, the s
 
 | Work | Path | Languages | Levels | Verse types | Cited as | Meanings | Line by line | Word meanings | Recordings |
 |---|---|---|---|---|---|---|---|---|---|
-| Shrimad Bhagavat Mahapuran (`bhagavata-purana`) | `hinduism/purana/mahapurana/bhagavata` | Sanskrit | 13 skandh › 341 sections › 14945 verses | Shloka (`mshloka`), Closing words (iti) (`iti`), Shloka (`shloka`), Prose (`gadya`) | part.adhyay.verse; mshloka by adhyay.verse (`1.1.1`) | hi: hi-gitapress; en: en-tagare | — | partial | sanskrit-parayan (MMS, 163 confirmed) |
+| Shrimad Bhagavat Mahapuran (`bhagavata-purana`) | `hinduism/purana/mahapurana/bhagavata` | Sanskrit | 13 skandh › 341 sections › 14945 verses | Shloka (`mshloka`), Closing words (iti) (`iti`), Shloka (`shloka`), Prose (`gadya`) | part.adhyay.verse; mshloka by adhyay.verse (`1.1.1`) | hi: hi-gitapress; en: en-scriptures, en-tagare | no | partial | sanskrit-parayan (MMS, 163 confirmed) |
 | Shri Shiv Mahapuran (`shiva-purana`) | `hinduism/purana/mahapurana/shiva` | Sanskrit | 13 samhita › 464 sections › 25141 verses | Shloka (`mshloka`), Closing words (iti) (`iti`), Shloka (`shloka`), Prose (`gadya`) | part.adhyay.verse; mshloka by adhyay.verse (`1.1.1`) | hi: hi-gitapress; en: en-scriptures | no | partial | none |
 
 ### Stotras (`hinduism/stotra`)
@@ -253,7 +253,7 @@ Columns: the work and its permanent id · its shelf path (tradition first, the s
 
 ## Not yet the same in every work
 
-- **Our meanings not yet line by line** ("Meaning per line" shows only where they are): `shiva-purana`.
+- **Our meanings not yet line by line** ("Meaning per line" shows only where they are): `bhagavata-purana`, `shiva-purana`.
 - **Word meanings still partial** (`"words": "partial"`): `mahabharata`, `bhagavata-purana`, `shiva-purana`.
 - **Recordings timed from the transcript alone, not yet by MMS** (`tools/audio/METHOD.md`, step 2): none.
 - **Works without a recording**: `mahabharata`, `shiva-purana`, `mangalmay-ganesha-chalisa`, `kali-chalisa`, `mahakali-chalisa`, `bagalamukhi-chalisa`, `shakambhari-chalisa`, `ramdev-chalisa`, `baba-gangaram-chalisa`, `ravidas-chalisa`, `sitaram-aarti`, `pavansut-hanuman-aarti`, `har-har-mahadev-aarti`, `badrinath-aarti`, `giriraj-aarti`, `yugal-kishor-aarti`, `vrishbhanu-lali-aarti`, `jai-shani-deva-aarti`, `brahmacharini-aarti`, `gayatri-aarti`, `sharda-aarti`, `ramdev-aarti`, `pretraj-aarti`, `baba-gangaram-aarti`, `mahavir-aarti`.

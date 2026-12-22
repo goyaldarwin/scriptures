@@ -1,11 +1,11 @@
 {
  "blind": {
   "all": {
-   "read": 2200,
+   "read": 2383,
    "wrong": 1,
-   "weak": 33,
+   "weak": 36,
    "wrong_from": 0.0001,
-   "wrong_to": 0.0026
+   "wrong_to": 0.0024
   },
   "ramdev-chalisa": {
    "read": 10,
@@ -1333,15 +1333,22 @@
   "planted": {
    "wrong": 58,
    "weak": 2
+  },
+  "bhagavata-purana": {
+   "read": 183,
+   "wrong": 0,
+   "weak": 3,
+   "wrong_from": 0,
+   "wrong_to": 0.0206
   }
  },
  "teachers": {
   "all": {
-   "read": 1380,
+   "read": 1680,
    "wrong": 4,
-   "weak": 25,
-   "wrong_from": 0.0011,
-   "wrong_to": 0.0074
+   "weak": 29,
+   "wrong_from": 0.0009,
+   "wrong_to": 0.0061
   },
   "shiva-purana": {
    "read": 300,
@@ -1391,6 +1398,13 @@
    "weak": 1,
    "wrong_from": 0,
    "wrong_to": 0.0876
+  },
+  "bhagavata-purana": {
+   "read": 300,
+   "wrong": 0,
+   "weak": 4,
+   "wrong_from": 0,
+   "wrong_to": 0.0126
   }
  },
  "whole": {
