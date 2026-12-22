@@ -8,7 +8,7 @@ The works on the shelf are brought to one standard before new works join them: a
 | | Work | Size | Needs first |
 |---|---|---|---|
 | 1 | **The Śiva Purāṇa's English read whole beside its Hindi teacher** (`tools/meanings/briefs/accuracy-teachers.md`): the one work whose sample found more than 1% wrong (`docs/reviews/accuracy.json`); then the Mahābhārata's, whose sample found 0.6% | 25,140 and 92,789 verses | |
-| 2 | **Words marked with the meaning they have:** Sri Guru Granth Sahib from Ang 581 (`word_marks.py prepare --from 581.1`, in parts of under 100 batches), then the Mahābhārata | `docs/PENDING.md` | |
+| 2 | **Words marked with the meaning they have:** Sri Guru Granth Sahib from Ang 801 (`word_marks.py prepare --from 801.1`, in parts of under 100 batches), then the Mahābhārata | `docs/PENDING.md` | |
 | 3 | **The rules by task** (`docs/playbook/`): each rule a check can hold is held by one, and the written rule shrinks to a line | `docs/reviews/rules-to-hold.md` | |
 | 4 | **Our meanings, Hindi and English:** the Vālmīki Rāmāyaṇa | 23,701 verses | a sample the owner approves |
 | 5 | **Our meanings, Hindi and English:** the Śrīmad Bhāgavata, whose only English is Tagare's (Motilal Banarsidass), shown without permission | 14,945 verses | a sample |

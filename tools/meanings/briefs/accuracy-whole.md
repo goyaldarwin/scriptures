@@ -4,7 +4,7 @@ You read a stretch of a scripture in its own order: every verse, OURS (a draft w
 
 Before you start, read `accuracy-reader.md` (what "wrong" and "weak" mean), `tools/meanings/style.md` §1–8, and the work's `reconciliation.md` where it settles a reading.
 
-**How to read.** Open each file whole and read it as the story or teaching it is: who is speaking, to whom, who acts, what has just happened. A teacher's paragraph often covers several verses and stands with the first of them. For each verse:
+**How to read.** Open each file whole and read it as the story or teaching it is: who is speaking, to whom, who acts, what has just happened. A teacher's paragraph often covers several verses; it stands with one of them, the last as a rule, its verse mark (॥ ७-९ ॥) telling which. For each verse:
 1. Work the Sanskrit out yourself first: the verb and its subject, the case of each noun, what each participle and pronoun belongs to, the number (one, two, many), voice and tense, every न and मा, who is addressed.
 2. Read ours. Does it say the same happens, to the same people, for the same reason? Does it follow from the verse before and lead to the next?
 3. Read the teacher's, where there is one, and look at each difference. He may be wrong, and he adds explanations of his own; ours leaves those out on purpose. Settle it from the words: `python3 tools/meanings/sanskrit_dict.py look WORD …` (Monier-Williams and Apte), the grammar, the verses around.

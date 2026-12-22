@@ -16,7 +16,7 @@
         spot; a teacher does not share it. OUT_DIR is another folder than the sample's, outside the repository.
     python3 tools/meanings/accuracy.py whole OUT_DIR WORK [--size 60]
         A whole work read beside its teachers, in reading order (OUT_DIR/NNN.md, about SIZE verses each, no chapter's last few
-        verses cut off): where a teacher gives one passage for several verses, it stands with the first of them.
+        verses cut off): where a teacher gives one passage for several verses, it stands with one of them, the first or the last (the last in the Gita Press's works).
     python3 tools/meanings/accuracy.py score OUT_DIR [--json FILE]
         From NN.read.json, and where a judge has read a finding NN.judged.json: per work and in all, verses read, wrong,
         weak, the 95% range of the share wrong, and the share of planted mistakes found; or, of a teachers' folder, the same

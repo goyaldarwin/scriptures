@@ -206,6 +206,15 @@ Each is marked as our meaning stands. A line settled in its meaning or text leav
 - 353.1 ਬਿਖੁ ਵਤ, 477.1 ਲੂਕੀ, 525.3 ਬਾਸਾ, 537.2 ਚਿਤੁ ਲਾਇਓ: each has a sense in the dictionary that stands on our reading of this line alone.
 - One phrase in two wordings, by our meanings: ਅਨਿਕ ਰੰਗ ਮਾਇਆ ਕੇ (390.3, 499.2), ਗਤਿ ਮਿਤਿ (392.3, 518.1), ਅਕਲ ਕਲਾ (414.2, 469.5), ਗੁਣੀ ਗਹੀਰੁ (412.2, 516.3), ਜਨ ਸੋਹਣੇ (514.3, 515.3), ਸੁਰਿ ਨਰ (425.1, 453.1), ਕਰਣ ਕਾਰਣ (380.2, 413.1, 501.1).
 
+## guru-granth-sahib, Angs 581 to 800
+
+- 634.2 ਤੁਝਹਿ ਬੁਝਾਈ: both commentaries have "you gave understanding"; ours, "you put it out", follows ਜਲਿ ਬੂਝੀ beside it and ਤ੍ਰਿਸਨਾ ਨਾਮਿ ਬੁਝਾਈ in the same shabad. Worth a footnote.
+- 674.3 ਗ੍ਰਿਹਿ ਨ ਮੰਝਾਰਿ: the Darpan reads one word, "in many births"; ours, with the Faridkot Teeka, "did not reach home". Worth a footnote.
+- 756.1 ਅਚਿੰਤੁ: both commentaries have "of itself, without our thinking"; ours is "the carefree Lord" here, at 114.2 and at 186.3, but "before we think of it" at 518.2. One reading for all.
+- 746.1, 827.4 ਨਿਰਗੁਨ beside ਸਰਗੁਨ: ours "without form", the Darpan "beyond the three qualities". One gloss for both.
+- ਕਰਮ ਬਿਧਾਤਾ: ours is "who shapes each of us by our deeds" (438.1, 510.7, 567.1, 582.1, 583.1) and "who writes our destinies" (111.1, 159.2, 771.1). One wording would settle the marks too.
+- ਸਚੁ, "truth" or "the ever-abiding Name": ours has both; one rule for the Granth.
+
 ## manas, words marked across the whole work
 
 - बिधि, about 42 lines: our Hindi has विधाता, our English "fate" in some and "the Creator" in others of the same kind.
