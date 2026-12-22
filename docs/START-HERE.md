@@ -63,5 +63,11 @@ library/ ─ tools/site/build.py (checks everything first) ─► index.html, ap
 - **Twelve lines of Gurbani that teachers read in more than one way** (the doc "Gurbani: twelve lines for you to choose", https://claude.ai/artifact/A9cfC9c7m5eoWGNESHDg2b: each line, both readings, who gives each, and his thoughts under it; read it again before acting). He has answered three, not yet applied: Ang 1350 (ਜੋਤਿ ਸਰੂਪ ਅਨਾਹਤ ਲਾਗੀ) stays; Ang 1091 (ਕਉਣੁ ਰਹਸੀ ਨਾਨਕਾ) becomes "who will remain", its second half reworked and shown to him first; Ang 1332 (ਗੁਰਮੁਖਿ ਵਿਰਲਾ ਕੋਈ ਬੂਝੈ) becomes the other reading. The other nine wait.
 - **Where and how the app shows a shabad's summary** (`docs/MEANINGS.md`, "The summary").
 - **The second look's records:** the branch `second-look` of `scriptures-data`, to merge on his word.
+- **Five questions the audit of the rules raised:**
+  - The Mānas shows the Gita Press's topic titles, 212 of 217, though our own are written and our meanings are its default: ours instead?
+  - The Viṣṇu Sahasranāma and the Āditya Hṛdayam are typed apart from the Mahābhārata and the Vālmīki Rāmāyaṇa: take their verses from the epics, or keep them apart, as recited?
+  - The Sukhmani Sahib takes none of the Granth's recordings, as every other bani does: should it?
+  - In the copy of the app that runs inside claude.ai, `cloudPush()` keeps a reader's notes and places in that artifact's own database: does "personal data stays on the phone" allow it?
+  - Resume names one place; the playbook also asks for the one before it: which?
 - **Draft recordings and starts to hear:** `docs/PENDING.md`, each with its reason.
 - Private copies that would complete `scriptures-data` (nothing depends on them; only the owner has them, from earlier chats): the Gaṅgā āratī screenshot, the jansatta.com printout of Śrī Rāmacandra Kṛpālu, the Māṇḍūkya's sanskritdocuments.org and freepressjournal.in printouts.
