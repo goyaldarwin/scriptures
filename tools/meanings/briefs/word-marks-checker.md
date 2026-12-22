@@ -11,4 +11,6 @@ You did not write the marks. Read `tools/meanings/briefs/word-marks-writer.md` (
 
 Write `batch-NN.review.json`, the same form, **only the places you change** (`{}` when all are right). Never edit the writer's file or the dictionary.
 
+Then run `python3 tools/meanings/word_marks.py check <the batch folder> NN` until it says 0 failures.
+
 Report: how many places you read, each change with its reason in one line, the dictionary wordings to correct, and the places still open.
