@@ -8,13 +8,10 @@ The works on the shelf are brought to one standard before new works join them: a
 | | Work | Size | Needs first |
 |---|---|---|---|
 | 1 | **What only a printed page can settle** in the Mahābhārata and the Śiva Purāṇa (`docs/reviews/mahabharata-lines.md`, `shiva-purana-lines.md`): scans named in each `reconciliation.md` | a few verses each | |
-| 2 | **Words marked with the meaning they have:** the Śrīmad Bhāgavata and the Rāmāyaṇa, after our meanings (4, 5); the shared entries of one meaning with fewer than 8 places read as the common ones were (`docs/HOW-TO.md`, "Mark which meaning a word has") | `docs/PENDING.md` | |
+| 2 | **Words marked with the meaning they have:** the Vālmīki Rāmāyaṇa; the Śrīmad Bhāgavata once our English is in (4) | `docs/PENDING.md` | |
 | 3 | **The rules by task** (`docs/playbook/`): each rule a check can hold is held by one, and the written rule shrinks to a line | `docs/reviews/rules-to-hold.md` | |
-| 4 | **Our meanings, Hindi and English:** the Vālmīki Rāmāyaṇa | 23,701 verses | a sample the owner approves |
-| 5 | **Our meanings, Hindi and English:** the Śrīmad Bhāgavata, whose only English is Tagare's (Motilal Banarsidass), shown without permission | 14,945 verses | a sample |
-| 6 | **Our Hindi, and the English drafts reviewed:** the Śiva Purāṇa | 25,140 verses | a sample |
-| 7 | **Our Hindi:** the Mahābhārata | 92,789 verses | a sample |
-| 8 | **The words of 4 and 5 marked** | `docs/PENDING.md` | their meanings |
+| 4 | **Our English of the Śrīmad Bhāgavata** (`docs/HOW-TO.md`, "Write our English of a large Sanskrit work"): the default, before Tagare's, which is shown without permission | 14,945 verses | |
+| 5 | **Word meanings where they are partial:** the Śrīmad Bhāgavata (none of its own yet), the Mahābhārata, and the Śiva Purāṇa's Hindi, root and grammar | `docs/PENDING.md` | |
 
 **New works, once these are done** (the owner chooses which and when):
 - **Gurbani shelf.** The text of all of it is in the Shabad OS database held in `scriptures-data`. The Nitnem first: Jaap Sahib, Tav-Prasad Savaiye, Benti Chaupai Sahib, Rehras Sahib (two thirds of its lines are the Granth's, taken from it); then Ardas, Akal Ustat, Chandi di Vaar, Shabad Hazare Patshahi 10, Zafarnama, the Vaaran of Bhai Gurdas Ji, Bhai Nand Lal Ji. The whole Dasam Granth waits for the owner's decision and a scholar's advice: its authorship is disputed.
@@ -33,8 +30,6 @@ The works on the shelf are brought to one standard before new works join them: a
 7. **Languages:** (the app speaks Punjabi, Hindi and English, each page in the first it has of the reader's order.) Next: each work's default meaning languages as a setting; the order choosing the script too; every text tagged with its language and no language special in the data.
 
 ## Next (highest value first)
-0. **Sri Guru Granth Sahib: the copied Punjabi meanings,** after ours (the owner's choice): Bhai Vir Singh's Santhya (`meanings/pa/santhya.json`, Ang 1 to about 607, `order` 2), batch by batch from Ang 1, then the Shabdarth (`meanings/pa/shabdarth.json`, SGPC 1936–41, mainly Teja Singh, `order` 3: its line meanings line by line, its padarth word meanings as notes). The sources are in `scriptures-data` at `sikhism/gurbani/guru-granth-sahib/books/`, each with its OCR.
-   - **Accuracy of the OCR (the owner's choice, "two-witness check"):** the 1936–41 print's OCR is compared word by word with the 2009–12 reprint's; every disagreement is settled on the page image of the 1936–41 print (the 1939 volume a third witness where it covers the page); the Santhya's doubtful words are read on its page images (pothi 6 has a second scan). A batch goes live when it is settled; the rest stays out (`partial`).
 1. **Our own words for the rest of the Rāmacaritamānasa.** Ours cover every verse and every topic title; Gita Press is still the only text of its pārāyaṇa vidhi prose (the mantras stay). Write it as the meanings were: from the original, never from the translation (`tools/meanings/style.md`), checked by `overlap.py`.
    - **Our commentary on the Gītā:** Madhva is named on the Gītā only where his text could be read; more of him when the owner provides a copy.
 2. **Two more checks on the private repo.** Every file's checksum against its `.meta.json` (`original` / `derived` `sha256`; it needs the whole repository, so a run by hand, estimated first in Actions minutes: `docs/PLAYBOOK.md` §10), and every public `recordings.json` → `data` there (a recording the owner confirms himself, `source.json` → `"alignment": "none"`, may have none there).

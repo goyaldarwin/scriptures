@@ -62,6 +62,9 @@ for pi,sk in enumerate(book):
                 lines=[l.replace(old,new) for l in lines]
             add(dict(id=vid,p=pi,s=sec,y=('gadya' if v['kind']=='g' else ty),n=str(v['n']),v=lines))
         col=' '.join(a['col']); col=re.sub(r'\s*॥\s*([०-९]+)\s*॥\s*$',r' ॥\1॥',col)
+        for old,new,why in COR.get(f"{sec}.iti",[]):
+            assert old in col,(sec,old)
+            col=col.replace(old,new)
         add(dict(id=f"{sec}.iti",p=pi,s=sec,y='iti',n='',v=[col]))
         ends[sec]=f"{sec}.iti"
         # meanings: each chunk under the last verse it covers
@@ -74,6 +77,11 @@ for pi,sk in enumerate(book):
                 n=int(tid.rsplit('.',1)[1]); tid=next(f"{sec}.{c['b']}" for c in a['mchunks'] if c['a']<=n<=c['b'])
             notes.setdefault(tid,[]).append(ch+' '+txt)
 ids=[x['id'] for x in items]; IDS=set(ids)
+for k in COR:   # "hi:<verse>": a correction of the Hindi under that verse
+    if k.startswith('hi:'):
+        for old,new,why in COR[k]:
+            assert old in mean[k[3:]],(k,old)
+            mean[k[3:]]=mean[k[3:]].replace(old,new)
 assert not [k for k in notes if k not in mean]
 bad=[k for k in mean if k not in IDS]; assert not bad,bad[:5]
 textfile.write(os.path.join(OUT,'text.txt'),items,topics,part_keys,'sa',[

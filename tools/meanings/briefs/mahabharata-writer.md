@@ -25,4 +25,4 @@ Read first: `tools/meanings/style.md` §1, §2, §5. Your batch is `/home/claude
 ## Write
 Only `tools/works/mahabharata/source/english/NNN.tsv`, as plain text (a heredoc with 'E' quoting keeps the apostrophes), appended adhyāya by adhyāya, about 60–80 verses at a time, so that nothing is lost; keep no other copies. Real doubts of sense (few) go to `/home/claude/fnwork/mb/NNN.doubts`. Nothing else in the repository; no git; no other agents.
 
-Then `python3 tools/works/mahabharata/source/english.py check NNN` until 0 failures; look at what "look" lists. Do not write the word `checked`: that is the second reader's. Reply in under 60 words: verses written, doubts.
+Then `python3 tools/meanings/english.py mahabharata check NNN` until 0 failures; look at what "look" lists. Do not write the word `checked`: that is the second reader's. Reply in under 60 words: verses written, doubts.

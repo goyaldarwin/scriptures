@@ -1,26 +1,34 @@
-"""Our English of the Mahābhārata (meanings/en/scriptures.json), written from the Sanskrit in batches of whole adhyāyas.
+"""Our English of a large Sanskrit work (meanings/en/scriptures.json), written from the verse in batches of whole adhyāyas.
 
-    python3 tools/works/mahabharata/source/english.py split [N]        source/english/batches.json: about N verses a batch (once)
-    python3 tools/works/mahabharata/source/english.py work NNN OUT     batch NNN to read: each verse's Sanskrit, and Gita Press's Hindi where it stands
-    python3 tools/works/mahabharata/source/english.py check NNN        the form of source/english/NNN.tsv
-    python3 tools/works/mahabharata/source/english.py side NNN OUT     the batch with its English beside it, for the checker
-    python3 tools/works/mahabharata/source/english.py add NNN ...      checked batches into meanings/en/scriptures.json; their tsv goes
-    python3 tools/works/mahabharata/source/english.py status | names
+    python3 tools/meanings/english.py WORK split [N]        source/english/batches.json: about N verses a batch (once)
+    python3 tools/meanings/english.py WORK work NNN OUT     batch NNN to read: each verse's Sanskrit, and Gita Press's Hindi where it stands
+    python3 tools/meanings/english.py WORK check NNN        the form of source/english/NNN.tsv
+    python3 tools/meanings/english.py WORK side NNN OUT     the batch with its English beside it, for the checker
+    python3 tools/meanings/english.py WORK add NNN ...      checked batches into meanings/en/scriptures.json; their tsv goes
+    python3 tools/meanings/english.py WORK status | names
 
-NNN.tsv: one verse a line, "id<TAB>English"; "@1.2<TAB>a plain English title" for each adhyāya (kept in source/titles_en.tsv);
-"checked" alone on the last line once the second reader is done. The closing words (iti) are not written by hand: `add` makes them; the
-Bhagavad Gītā's verses (6.25–6.42) are taken from that work with its English.
+NNN.tsv: one verse a line, "id<TAB>English"; "checked" alone on the last line once the second reader is done. What differs
+between the works is in WORKS below: verses taken from another work, the closing words made in one pattern (else each is
+written like a verse), and whether the batch writes the adhyāyas' plain English titles ("@1.2<TAB>title", kept in
+source/titles_en.tsv).
 """
 import collections, json, os, re, sys, unicodedata
-HERE = os.path.dirname(os.path.abspath(__file__)); W = os.path.dirname(HERE); REPO = os.path.dirname(os.path.dirname(os.path.dirname(W)))
+REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, os.path.join(REPO, 'tools')); import jsonio
-E = os.path.join(HERE, 'english'); OUT = os.path.join(W, 'meanings', 'en', 'scriptures.json')
 SAID = re.compile(r'(उवाच|वाच|ऊचुः|ूचुः|ऊचतुः|ूचतुः)$')
-ABOUT = ("English meaning written for this library (en-scriptures): from each verse of the Gita Press text, with Gita Press's Hindi as the guide to the traditional "
-         "sense and Monier-Williams and Apte for the words, then read against the verse by a second reader (source/english.py); the Bhagavad Gītā's verses come with "
-         "this library's meanings of that work; the closing words are made in one pattern.")
+WRITTEN = ("English meaning written for this library (en-scriptures): from each verse of the Gita Press text, with Gita Press's Hindi as the guide to the traditional "
+           "sense and Monier-Williams and Apte for the words, then read against the verse by a second reader (tools/meanings/english.py)")
 PARVA = ('Ādi Sabhā Vana Virāṭa Udyoga Bhīṣma Droṇa Karṇa Śalya Sauptika Strī Śānti Anuśāsana Āśvamedhika Āśramavāsika Mausala Mahāprasthānika Svargārohaṇa').split()
-
+def gita(sec): p, _, a = sec.partition('.'); return p == '6' and a.isdigit() and 25 <= int(a) <= 42
+def ordinal(n):
+    n = int(n); return f'{n}{"th" if 10 <= n % 100 <= 20 else {1: "st", 2: "nd", 3: "rd"}.get(n % 10, "th")}'
+def parva_end(s):
+    a = s.split('.'); return f'Thus ends the {ordinal(a[1])} adhyāya of the {PARVA[int(a[0]) - 1]}-parva in the revered Mahābhārata.' if a[1].isdigit() else 'Thus it ends.'
+WORKS = {
+    'mahabharata': {'titles': True, 'closing': parva_end, 'taken': gita, 'order': 2,
+                    'about': WRITTEN + "; the Bhagavad Gītā's verses come with this library's meanings of that work; the closing words are made in one pattern."},
+    'bhagavata-purana': {'titles': False, 'closing': None, 'taken': lambda s: False, 'order': 1, 'about': WRITTEN + '.'},
+}
 def text():
     """[(id, type, section, [lines])] in order, and {section: Hindi title}."""
     out, titles, sec, top = [], {}, None, None
@@ -35,8 +43,7 @@ def text():
     return out, titles
 def hindi(): return json.load(open(os.path.join(W, 'meanings', 'hi', 'gitapress.json'), encoding='utf-8'))['m']
 def batches(): return json.load(open(os.path.join(E, 'batches.json'), encoding='utf-8'))
-def gita(sec): p, _, a = sec.partition('.'); return p == '6' and a.isdigit() and 25 <= int(a) <= 42
-def byhand(x): return x[1] != 'iti' and not gita(x[2])
+def byhand(x): return not (x[1] == 'iti' and S['closing']) and not S['taken'](x[2])
 def tsv(n): return os.path.join(E, f'{int(n):03d}.tsv')
 
 def split(size=600):
@@ -51,7 +58,7 @@ def split(size=600):
     json.dump({f'{i + 1:03d}': b for i, b in enumerate(out)}, open(os.path.join(E, 'batches.json'), 'w'), indent=0); print(len(out), 'batches')
 
 def of(n):
-    T, titles = text(); S = set(batches()[f'{int(n):03d}']); return [x for x in T if x[2] in S and byhand(x)], titles, T
+    T, titles = text(); B = set(batches()[f'{int(n):03d}']); return [x for x in T if x[2] in B and byhand(x)], titles, T
 def read(n):
     d, t, ck = {}, {}, False
     for l in open(tsv(n), encoding='utf-8'):
@@ -77,7 +84,7 @@ def work(n, out, side=False):
 def check(n, quiet=False):
     X, _, _ = of(n); d, t, ck = read(n); bad, look = [], []
     ids = [x[0] for x in X]; bad += [f'{k}: missing' for k in ids if not d.get(k)] + [f'{k}: not in this batch' for k in d if k not in set(ids)]
-    bad += [f'@{s}: no title' for s in batches()[f'{int(n):03d}'] if not t.get(s)]
+    if S['titles']: bad += [f'@{s}: no title' for s in batches()[f'{int(n):03d}'] if not t.get(s)]
     for x in X:
         v = d.get(x[0], '')
         if not v: continue
@@ -95,8 +102,6 @@ def check(n, quiet=False):
         print(f'{int(n):03d}: {len(d)} of {len(ids)} verses, {len(bad)} failures{", checked" if ck else ""}')
     return not bad and ck if quiet else not bad
 
-def ordinal(n):
-    n = int(n); return f'{n}{"th" if 10 <= n % 100 <= 20 else {1: "st", 2: "nd", 3: "rd"}.get(n % 10, "th")}'
 def add(ns):
     T, _ = text(); D = json.load(open(OUT, encoding='utf-8')) if os.path.exists(OUT) else {'m': {}}; m = D['m']; p = os.path.join(HERE, 'titles_en.tsv')
     tt = dict(l.rstrip('\n').split('\t', 1) for l in open(p, encoding='utf-8')) if os.path.exists(p) else {}
@@ -105,12 +110,12 @@ def add(ns):
         d, t, _ = read(n); m.update(d); tt.update(t)
     have = {x[2] for x in T if x[0] in m}
     for k, ty, s, ls in T:
-        if ty == 'iti' and (s in have or gita(s) and '6.24' in have):
-            a = s.split('.'); m[k] = f'Thus ends the {ordinal(a[1])} adhyāya of the {PARVA[int(a[0]) - 1]}-parva in the revered Mahābhārata.' if a[1].isdigit() else 'Thus it ends.'
+        if S['closing'] and ty == 'iti' and (s in have or S['taken'](s)): m[k] = S['closing'](s)
     order = [x[0] for x in T]; miss = [k for k in order if k not in m]
-    D = {'about': ABOUT, 'order': 2, 'numbers': 'verse', **({'partial': True} if miss else {}), 'm': {k: m[k] for k in order if k in m}}
+    D = {'about': S['about'], 'order': S['order'], 'numbers': 'verse', **({'partial': True} if miss else {}), 'm': {k: m[k] for k in order if k in m}}
     os.makedirs(os.path.dirname(OUT), exist_ok=True); jsonio.dump_meanings(OUT, D)
-    secs = list(dict.fromkeys(x[2] for x in T)); open(p, 'w', encoding='utf-8').write(''.join(f'{s}\t{tt[s]}\n' for s in secs if s in tt))
+    secs = list(dict.fromkeys(x[2] for x in T))
+    if S['titles']: open(p, 'w', encoding='utf-8').write(''.join(f'{s}\t{tt[s]}\n' for s in secs if s in tt))
     for n in ns: os.remove(tsv(n))
     print(f'{len(D["m"])} of {len(order)} verses have our English')
 
@@ -135,7 +140,10 @@ def names():
         if len(v) > 1: print(k, dict(v))
 
 if __name__ == '__main__':
-    a = sys.argv[1:]; c = a[0] if a else ''
+    a = sys.argv[1:]
+    if not a or a[0] not in WORKS: raise SystemExit(__doc__ + '\nWORK: ' + ', '.join(WORKS))
+    S = WORKS[a[0]]; W = os.path.join(REPO, 'tools', 'works', a[0]); HERE = os.path.join(W, 'source'); a = a[1:]; c = a[0] if a else ''
+    E = os.path.join(HERE, 'english'); OUT = os.path.join(W, 'meanings', 'en', 'scriptures.json')
     if c == 'split': split(*map(int, a[1:2]))
     elif c == 'work': work(a[1], a[2])
     elif c == 'side': work(a[1], a[2], True)
