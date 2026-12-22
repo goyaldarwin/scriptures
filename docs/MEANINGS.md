@@ -79,6 +79,7 @@ Each step is one agent's, with its own brief in `tools/meanings/briefs/`; a late
 | Footnotes, the Mānas | `manas-footnote-writer.md` | `manas-footnote-checker.md` | | in step 2 | |
 | Commentary | `commentary-writer.md` | `commentary-checker.md` | | in step 2 | |
 | Word meanings, Sri Guru Granth Sahib | `pa-words-new-writer.md` | `pa-words-new-reviewer.md` | | in step 2 | |
+| The accuracy sample | | `accuracy-reader.md`, blind; `accuracy-teachers.md`, beside the human teachers | | `accuracy-judge.md` | |
 | Which meaning a word has in each verse | `word-marks-writer.md`, then the dictionary: `word-marks-dictionary.md` | `word-marks-checker.md` | | in step 2 | the session: forms and formulas across the batches |
 
 **When the owner finds a fault in one verse,** ask which rule let it through. Correct the verse, then the rule here and the brief, then look for the same fault in the rest.

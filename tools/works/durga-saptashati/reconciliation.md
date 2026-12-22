@@ -150,7 +150,8 @@ Our meanings give the plain reading of the words as the recitation tradition tak
 | 6.24 | अथ: or else | two alternatives |
 | 7.17 | Caṇḍa with the arrows, Muṇḍa with the discuses | the recitation tradition; Caṇḍa has just rushed at her |
 | 8.4, 8.5 | weapons raised; of boundless valour | the only senses Monier-Williams and Apte give; कोटिवीर्याणि agrees with कुलानि |
-| 8.10, 8.32, 8.39, 8.54, 8.56 | as the words stand | the grammar of each line |
+| 8.10, 8.39, 8.54, 8.56 | as the words stand | the grammar of each line |
+| 8.32 | तस्याग्रतः: in front of the Devī | she is the subject of 8.31 and the passage names no single male; तस्याः + अग्रतः is so joined in epic and purāṇic verse |
 | 9.26, 9.30 | a thunderclap's crash, no owner named; the lord of the dānavas left unnamed | the verse names neither |
 | 10.23 | प्रथमं: a combat never seen before | Apte prathama 'matchless' |
 | 10.32 | शान्ताः अग्नयः: the fires that had gone out blazed up | Gita Press's reading; Monier-Williams śānta 'extinguished' |

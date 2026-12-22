@@ -4,7 +4,7 @@ This repository holds everything about the scriptures library: the website, the 
 
 ## Prompt to paste in a new session
 
-> Clone github.com/goyaldarwin/scriptures and read `CLAUDE.md`, `docs/GLOSSARY.md`, `docs/START-HERE.md`, `docs/PLAYBOOK.md`, `docs/MEANINGS.md`, `docs/HOW-TO.md` and `docs/LIBRARY.md` before doing anything. Then: **[the task]**. Follow the playbook. Each work's source of truth is the source I gave for it (see its README). Test at phone size (390×844) with screenshots. Commit and push when done, and tell me in plain words what changed.
+> Clone github.com/goyaldarwin/scriptures and read `CLAUDE.md`, `docs/START-HERE.md`, `docs/GLOSSARY.md` and `docs/PLAYBOOK.md`, then what the playbook's table "What to read for a task" names for this task. The task: **[the task]**. Follow the playbook. Each work's source of truth is the source I gave for it (see its README). Test at phone size (390×844) with screenshots. Commit and push when done, and tell me in plain words what changed.
 
 ## The documents: each detail has one owner
 
@@ -15,7 +15,8 @@ A detail is written in the document that owns it, and everywhere else is a point
 | what must never be broken, in brief | `CLAUDE.md` |
 | what a word means in this project | `docs/GLOSSARY.md` |
 | which document owns what, the two repositories, what waits for the owner | this page |
-| a decision of the owner, and its reason | `docs/PLAYBOOK.md` |
+| which rules a task needs; the principles; how to work with the owner | `docs/PLAYBOOK.md` |
+| a decision of the owner, and its reason | its section in `docs/playbook/` (§1 in `docs/PLAYBOOK.md`) |
 | what each text under a verse is for, its rules, how a round is run, which brief does each step | `docs/MEANINGS.md` |
 | how our meanings are worded, language by language | `tools/meanings/style.md` |
 | what one reader or writer does, step by step | its brief in `tools/meanings/briefs/` |
