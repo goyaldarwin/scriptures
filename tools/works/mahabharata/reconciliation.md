@@ -42,5 +42,10 @@ The base is the owner's Gita Press e-books (codes 32–37). Every change below i
 
 ## English
 - **Ours, from the verse.** Gita Press's Hindi helps with the sense, but where it explains, softens or differs, the English keeps the plain Sanskrit. Every place where a choice was made is in `source/readings_en.tsv` (verse, what ours says, what Gita Press or the dictionaries say).
+- **A descendant is named as he stands in the line.** पार्षत is Dhṛṣṭadyumna, the grandson of Pṛṣata (his father Drupada is the son: Ādi 165), and only of Drupada "the son"; कौशिक (Viśvāmitra), भार्गव (Paraśurāma, Jamadagni, Ṛcīka), गौतम (Kṛpa) and पौलस्त्य (the rākṣasas) are "descendant" or "grandson", never "son", unless the verse itself says so (भृगुसुत). कार्ष्णि is Abhimanyu, the son of Arjuna.
+- **सत्यविक्रम, सत्यपराक्रम** is "of true valour" throughout: valour that is real and does not fail (Monier-Williams), as our Viṣṇu Sahasranāma has it. Only where the verse plays on सत्य (Anuśāsana 75.32) does "truth" stand.
+- **A plural hundred is hundreds:** अश्वमेधशतैः "with hundreds of horse sacrifices", beside the singular शतेन, "a hundred", which the same passages set against it (Droṇa 63.1).
+- **कच्चित् … न** asks in hope of a no: "I trust you never …", not "Do you not …?" (Sabhā 5).
+- **One name, one spelling:** the form that prevails here, and between two equal ones the dictionaries' and that of our other works (Pāñcāla, Kārttikeya, Cāṇḍāla, Jalasandha).
 - **The Gītā's verses** are the library's one Gītā's (`README.md`, Structure), so seven words there are that text's valid readings where Gita Press prints another: 1.19 अभ्यनुनादयन् (व्यनुनादयन्), 2.64 विमुक्तैः (वियुक्तैः), 8.7 असंशयः (असंशयम्), 13.21 कार्यकारण (कार्यकरण), 14.23 इत्येवं (इत्येव), 18.25 अनपेक्ष्य (अनवेक्ष्य), 18.68 य इदं (य इमं); and 13.1, Arjuna's question, which Gita Press's Mahābhārata does not number, is left out here.
 - **A verse the book prints twice** (Bhīṣma 39.1, again among the notes after 39.2) stands once.

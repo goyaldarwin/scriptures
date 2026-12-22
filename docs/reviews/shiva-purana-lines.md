@@ -54,7 +54,7 @@ Points met when our English was read whole beside the Gita Press's Hindi, by two
 - 2.1.17.40: the page (287) prints मम मातुः as we have it: "my mother's", "for my mother" (ours) or, with the teacher, the son's own mother's. Open; ours stays.
 - 2.1.12.8: "by Viṣṇu and by me" is as possible as ours, "together with me"; ours stays.
 - 2.2.3.65: the page (318) prints काममक्षयं; the verse has no word for the curse, and ours leaves अक्षयम् out. Whether it belongs to Kāma or to an unspoken curse (so the teacher) is not settled.
-- 2.2.6.52: the page (333) prints भविष्यति where the copy has भविष्यसि; the second person fits the verse (त्यज, 53) and the teacher, so the copy's form is left. The sense is the same.
+- 2.2.6.52: the page (333) prints भविष्यति and the text follows it (the polite third person, भवती understood); the teacher has "you will become", and so has ours.
 - 2.2.6.58: the page (333) prints खं च दृष्ट्वा लभेत्पुनः with no subject named; ours supplies the Moon, the teacher Sandhyā. Left.
 - 2.2.16.41: यदासक्तः can be यदा आसक्तः (ours) or यदा असक्तः (the teacher). Left.
 - 2.2.18.4: सत्या भक्त्या can be his devotion to Satī (ours) or hers (the teacher). Left.
@@ -104,7 +104,6 @@ Points met when our English was read whole beside the Gita Press's Hindi, by two
 - 2.3.50.34: ours renders the one बोधयित्वा twice (persuading Menā, and coaxing Satī); the teacher takes it of Menā only. No reader proposed a change.
 - 2.4.3.27 गृहात्: page 747 prints the same; the text stays.
 - 2.4.4.10 सभयं नाप तत्क्षिप्रं: page 749 prints the same; the first half is obscure, and ours and the teacher differ. Ours stays.
-- 2.4.4.21 रते तु तिष्ठतो: page 750 prints the same; the text stays. But the book has no speaker line above this verse, where our text repeats ब्रह्मोवाच from verse 20: a line to remove, not a word to replace, so it is left for the owner. If it goes, the opening "Brahmā said:" of the meaning still names the speaker rightly.
 - 2.4.4.31 पुत्रक (for पुत्रकः): page 751 prints the same; the text stays.
 - 2.4.4.37 वज्रद्रंष्ट्रं (for वज्रदंष्ट्रं): page 752 prints the same; the text stays, ours names him rightly.
 - 2.4.5.61 विरेचे (for विरचे or विरेजे): page 759 prints the same; the text stays.
@@ -359,3 +358,14 @@ Points met when our English was read whole beside the Gita Press's Hindi, by two
 - 7.2.40.30: याथात्म्यवेदनं: very likely याथात्म्यावेदनं, "their not knowing its true nature", as the teacher has it; ours supplies "their wish for"; to be seen in a printed Sanskrit text.
 - 7.2.40.44 मां मूढमिव (the teacher मूढ इव) and 7.2.40.49 विश्वयोगिना (the teacher विश्वयोनिना): both can be construed; left.
 - 7.2.41.28: प्राकारैरभिकृत्यानां is obscure; the teacher has Nandin remind the Lord of needful tasks; ours stays.
+
+## Misprints the book and the copy share
+Plainly slips, but printed so; the text stays by the rule in `reconciliation.md`. If the owner allows it, they are put right together:
+- 1.17.117 तत परं (ततः परं); 1.18.40 लिङ्गमुत्तम् (लिङ्गमुत्तमम्); 1.20.37 कुयाद् (कुर्याद्); 2.2.25.65 वह्वीः (बह्वीः); 2.2.26.25 निर्भत्सितः (निर्भर्त्सितः); 2.2.40.4 विषेशेण (विशेषेण); 2.2.40.8 न्यवदेयम् (न्यवेदयम्); 2.3.4.15 दुखं (दुःखं); 2.3.53.29 रुदोद (रुरोद); 2.5.16.7 उप्रेन्द्र (उपेन्द्र); 2.5.38.31 समुत्तस्थो (समुत्तस्थौ).
+- 2.4.15.16: the page prints its first line twice, the second time a syllable short, and so do we.
+- 2.5.39, closing words: the page has एकोनत्रिंशो (29th) for the 39th adhyāya.
+
+## The page followed against the book's own Hindi
+- 1.24.18 शर्वविद्विषाम् (haters of Śiva; the Hindi: of all); 1.16.56 भोगवृद्धिः (enjoyments; the Hindi: things to enjoy); 2.2.11.24 भवस्य हरमोहिनी (the copy's भवस्व is one stroke away); 2.5.7.6 श्रेष्ठं पुत्रं (the best of sons; the Hindi: best among those who have sons); 2.4.8.39 (the Hindi: having tormented).
+- 2.1.7.52 भवान् … अर्हसि: अर्हति is the stricter grammar.
+- 2.2.13.17 इत्यवोचंस्तम् is "they spoke to him" by its form; the Hindi and ours have Nārada speaking to them.
