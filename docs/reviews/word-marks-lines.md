@@ -168,3 +168,25 @@ Each is marked as our meaning stands. A line settled in its meaning or text leav
 - 26.cau1, कोटि: the Hindi says करोड़ों, the English "countless".
 - sundar.55.do55: Hindi "करोड़ों कालों", English "ten million Deaths": कोटि is loose in one, exact in the other.
 - sundar.58.do58: Hindi "करोड़ों उपाय", English "endless care": the same (marked 2, countless).
+
+## guru-granth-sahib, Angs 1 to 150
+
+- 23.3 ਤੀਨਿ ਖੋੜਾ: ours is the three junctures of the day; the Darpan has the three ages of life, which our footnote gives beside it.
+- 49.2, 51.1, 148.6 ਕਰਣ ਕਾਰਣ: one phrase (56 lines in the Granth) rendered in three or four ways; one rendering is a decision for the whole work.
+- 57.1 ਬਾਣੀ ਬ੍ਰਹਮ ਬਿਆਸੁ: ours is the words of Brahma and Vyas; the Darpan has the bani of God set against Vyas.
+- 59.1 ਭੈ ਕਾ ਬੋਹਿਥਾ: ours is the ship over the ocean of fear; the Darpan, the ship that saves from fears.
+- 77.1 ਜੁਗ ਅੰਤਰਿ: ours is "in this age"; the Darpan, "in the world".
+- 84.8 ਫਲੁ ਜੀਅ ਕਾ: ours is the fruit of what each being has done; the Darpan, the fruit of life.
+- 88.2 ਮੁਖਿ ਗੁਰਮੁਖਿ: ours is "the foremost of the Gurmukhs"; the Darpan has the same words elsewhere as "from the Guru's mouth".
+- 116.2, 117.1 ਗੁਰਮੁਖਿ: ours adds a verb, "the Gurmukh knows, sees"; the Darpan has "through the Guru".
+- 128.2 ਗੁਰਮੁਖਿ ਹੋਈ: ours is "through the Guru"; the words read "having become Gurmukhs", as at 122.1 and 126.1.
+- 129.2 ਗੁਰਮੁਖਿ ਅਲਖੁ ਲਖਾਵਣਿਆ: our Punjabi has the Guru give the understanding, our English has us come to know through him.
+- 150.4 ਅਖਰ ਨਾਨਕ ਅਖਿਓ ਆਪਿ: ours is that the Word was spoken; the Darpan holds that ਅਖਿਓ cannot mean "spoke".
+
+## manas, words marked across the whole work
+
+- बिधि, about 42 lines: our Hindi has विधाता, our English "fate" in some and "the Creator" in others of the same kind.
+- सुजान: our Hindi keeps the word, our English says "all-knowing" or "all-wise" (bal.336.cha1, ayodhya.64.do64, ayodhya.237.do237, ayodhya.304.cau2, lanka.12.do12ख).
+- ayodhya.147.do147 तेहि: our Hindi has the palace seem fearful to the queens (उन्हें), our English to the minister ("to him"); the Gita Press's two languages differ in the same way.
+- नौमि (uttar.0.shloka1, uttar.0.shloka3, aranya.11.cau2, cau4, cau6, aranya.32.cha1, cha2): ours is "I bow"; the verb is नु, to praise (Apte).
+- uttar.105.cau1 दीन मलीन: our Hindi has मलिन, our English "dejected"; the same pair is "unclean" in lanka.116.cau2.

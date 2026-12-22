@@ -305,7 +305,7 @@ def numbers_keep_their_meaning():
     old = {'senses': [{'id': 1, 'hi': 'हाथ', 'en': 'hand'}, {'id': 2, 'hi': 'किरण', 'en': 'ray'}]}
     swapped = {'senses': [{'id': 1, 'hi': 'किरण', 'en': 'ray'}, {'id': 2, 'hi': 'हाथ', 'en': 'hand'}]}
     reworded = {'senses': [{'id': 1, 'hi': 'हाथ, भुजा', 'en': 'hand, arm'}, {'id': 2, 'hi': 'किरण', 'en': 'ray of light'}, {'id': 3, 'hi': 'का', 'en': 'of'}]}
-    joined = {'senses': [{'id': 1, 'hi': 'हाथ', 'en': 'hand'}]}
+    joined = {'hi': 'किरण', 'en': 'ray'}
     check('two meanings that change numbers are refused', h.moved(old, swapped) == [1, 2])
     check('a meaning worded better, a new one and two joined pass', h.moved(old, reworded) == h.moved(old, joined) == [])
 

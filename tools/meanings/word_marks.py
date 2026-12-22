@@ -13,25 +13,31 @@
         The dictionary reader's changes, one word a line: {"lang", "w", "senses": [the whole list, {"id", "hi", "en", "pa", "r",
         "g"}], "work": the work whose own sense it is (none: the shared dictionary), "merged": {"old number": number}, "marks": {"<work>/<verse>": {"<word or word@2>": number}}, "why"}. Writes the
         shared dictionary, the batches' marks and the marks of works already done; refused where a number is dropped without
-        "merged", a written-out meaning has no number at the end, or a mark names no meaning.
+        "merged", a written-out meaning has no number at the end, or a mark names no meaning. --dry: checks only, writes nothing.
     python3 tools/meanings/word_marks.py again OUT_DIR
         Writes the batches again with the dictionary as it now is, for the second reader.
-    python3 tools/meanings/word_marks.py unsure OUT_DIR U_DIR
+    python3 tools/meanings/word_marks.py unsure OUT_DIR U_DIR [--only LIST.json]
         For the lighter second reading: one batch in four is read whole (04, 08, …); the places the writers were unsure of in
         the others, and those the dictionary reader gave another number, go to U_DIR as batches of their own.
     python3 tools/meanings/word_marks.py join OUT_DIR U_DIR      the reviews of U_DIR into the reviews of those batches
+    python3 tools/meanings/word_marks.py phrases OUT_DIR [FILES]
+        The same two words together, marked differently in different places, side by side (each batch's reader saw only his
+        own): OUT_DIR/phrases/NN.md, as many files as asked (6), for a reader (briefs/word-marks-phrases.md).
     python3 tools/meanings/word_marks.py apply OUT_DIR [batch numbers…]
         batch-NN.marks.json (the writer's: {"<work>/<verse>": {"<word as the batch names it>": number, [numbers], or
         "the meaning it has here" where no meaning fits}}) with batch-NN.review.json (the second reader's, the same form,
         only the places they change; theirs wins). Refused: a batch without its review, a place missing, a number the word
         has not. The places no meaning fits are listed and left unmarked: the meaning is added to the dictionary, then the
         number put in the review.
+    python3 tools/meanings/word_marks.py check OUT_DIR NN…     a batch's marks, unsure list and review as far as they are written: every
+        place there, no other, every number one the word has. Changes nothing.
     python3 tools/meanings/word_marks.py count [work…]     how many places are marked
 """
-import argparse, collections, glob, json, os, sys
+import argparse, collections, glob, json, os, re, sys
 R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path[:0] = [os.path.join(R, 'tools'), os.path.join(R, 'tools', 'site'), os.path.join(R, 'tools', 'works')]
-import jsonio, library, textfile
+sys.path.insert(0, os.path.join(R, 'tools', 'meanings'))
+import examples, jsonio, library, textfile
 J = lambda p: json.load(open(p, encoding='utf-8'))
 
 DICT = {}
@@ -95,7 +101,7 @@ def unsure(a):
     for f in sorted(glob.glob(f'{a.out}/batch-*.places.json')):
         b = f[:-len('.places.json')]
         if int(b[-2:]) % 4 == 0: continue
-        U = {tuple(x.split(' ', 1)) for x in J(b + '.unsure.json')} | ({tuple(x) for x in J(f'{a.out}/renumbered.json')} if os.path.exists(f'{a.out}/renumbered.json') else set())
+        U = {tuple(x) for x in J(a.only)} if a.only else {tuple(x.split(' ', 1)) for x in J(b + '.unsure.json')} | ({tuple(x) for x in J(f'{a.out}/renumbered.json')} if os.path.exists(f'{a.out}/renumbered.json') else set())
         pick += [(b, v, k) for v, k in J(f) if (v, k) in U]
     for wid in dict.fromkeys(v.split('/')[0] for _, v, _ in pick):
         path, w, L, G, own, mp, M = load(wid); ours = {lg: jsonio.read_meanings(f)['m'] for lg in ('pa', 'hi', 'en') for f in [f'{R}/library/{path}/meanings/{lg}-scriptures.json'] if os.path.exists(f)}
@@ -112,6 +118,36 @@ def unsure(a):
     for n, B in enumerate(batches, 1): put(f'{a.udir}/batch-{n:02d}.marks.json', {f"{wid}/{x['id']}": marks[f"{wid}/{x['id']}"] for wid, _, x, P, _ in B})
     print(len(batches), 'batches,', sum(len(m) for m in marks.values()), 'places')
 
+def phrases(a):
+    marks, text, en, D = {}, {}, {}, {}
+    for f in sorted(glob.glob(f'{a.out}/batch-*.marks.json')):
+        r = f[:-len('marks.json')] + 'review.json'; r = J(r) if os.path.exists(r) else {}
+        for v, m in J(f).items(): marks.setdefault(v, {}).update({**m, **r.get(v, {})})
+    for wid in dict.fromkeys(v.split('/')[0] for v in marks):
+        path, w, L, G, own, mp, M = load(wid); m = jsonio.read_meanings(f'{R}/library/{path}/meanings/en-scriptures.json')['m']; D[wid] = (L, G, own)
+        for x in w['items']: text[f"{wid}/{x['id']}"] = ' / '.join(x['v']); en[f"{wid}/{x['id']}"] = (m.get(x['id']) or [''])[0]
+    P = collections.defaultdict(lambda: collections.defaultdict(lambda: collections.defaultdict(list)))
+    for v, m in marks.items():
+        t = [z for z in re.split(r'[\s।॥,;:!?‘’“”\-–—()०-९੦-੯]+', text.get(v, '')) if z]; seen = collections.Counter()
+        for i, z in enumerate(t):
+            seen[z] += 1; n = m.get(z if seen[z] == 1 else f'{z}@{seen[z]}', m.get(z))
+            if n is None: continue
+            for ph in ([f'{t[i - 1]} {z}'] if i else []) + ([f'{z} {t[i + 1]}'] if i + 1 < len(t) else []): P[z][ph][str(n)].append(v)
+    out = []
+    for z in sorted(P):
+        g = {ph: d for ph, d in P[z].items() if len(d) > 1}
+        if not g: continue
+        v0 = next(iter(next(iter(g.values())).values()))[0]; at = source(*v0.split('/', 1), z); e = (D[v0.split('/')[0]][2].get(z) or shared(at[0]).get(at[1])) if at else {}
+        T = f'# {z}\n' + '; '.join(f"[{x['id']}] " + ' / '.join(x[l] for l in ('hi', 'pa', 'en') if x.get(l)) for x in jsonio.senses(e or {})) + '\n'
+        for ph, d in g.items():
+            T += f'## {ph}\n' + ''.join(f'- marked {n}: {v}: {text[v]} | {en[v][:330]}\n' for n, vs in d.items() for v in vs[:6]) + ''.join(f'- marked {n}: and {len(vs) - 6} more\n' for n, vs in d.items() if len(vs) > 6)
+        out.append(T)
+    os.makedirs(f'{a.out}/phrases', exist_ok=True); size = sum(map(len, out)) / a.files; k, n, cur = 1, 0, []
+    for T in out + [None]:
+        if T is None or n > size: open(f'{a.out}/phrases/{k:02d}.md', 'w', encoding='utf-8').write(''.join(cur)); k += 1; n, cur = 0, []
+        if T: cur.append(T); n += len(T)
+    print(sum(T.count('\n## ') for T in out), 'phrases of', len(out), 'words in', k - 1, 'files')
+
 def join(a):
     V = {}
     for f in glob.glob(f'{a.udir}/batch-*.review.json'):
@@ -119,7 +155,7 @@ def join(a):
     for f in sorted(glob.glob(f'{a.out}/batch-*.places.json')):
         b = f[:-len('.places.json')]
         if int(b[-2:]) % 4 == 0: continue
-        r = {}
+        r = J(b + '.review.json') if os.path.exists(b + '.review.json') else {}   # an earlier round's changes stay
         for v, k in J(f):
             if k in V.get(v, {}): r.setdefault(v, {})[k] = V[v][k]
         put(b + '.review.json', r)
@@ -173,7 +209,7 @@ def show(a):
 CACHE = {}
 
 def revise(a):
-    D, files, bad = {}, {}, []; X = index(a.out)
+    D, files, bad = {}, {}, []; X = index(a.out); EX = examples.load(); had = json.dumps(EX); rn = f'{a.out}/renumbered.json'; again_ = {tuple(x) for x in J(rn)} if os.path.exists(rn) else set()
     rows = [json.loads(l) for l in open(a.file, encoding='utf-8') if l.strip()]
     for r in rows:
         w, own = r['w'], r.get('work', ''); lg = r['lang']; d = f'{R}/tools/works/{own}/glossary/{lg}.json' if own else f'{R}/library/glossary/{lg}.json'
@@ -184,21 +220,30 @@ def revise(a):
         if lost or set(merged) & now or set(merged.values()) - now or len(now) != len(S): bad.append(f'{lg} {w}: numbers {sorted(lost)} dropped, or merged wrongly'); continue
         keep = {k: v for k, v in old.items() if k in ('p', 'hard')}; S = [{k: s[k] for k in ('id', *jsonio.SENSE) if s.get(k)} for s in S]
         D[d][w] = {'senses': S, **keep} if len(S) > 1 else {**{k: v for k, v in S[0].items() if k != 'id'}, **keep}
-        want = {(v, k): s for v, m in r.get('marks', {}).items() for k, s in m.items()}
+        if lg == 'pa' and not own and merged and w in EX:   # its example lines (pa-examples.json) go with the number they were written for
+            for x, y in merged.items():
+                e = EX[w].pop(str(x), None)
+                if e: t = EX[w].setdefault(str(y), {}); t.update({l: '; '.join(z for z in (t.get(l), e.get(l)) if z) for l in ('en', 'pa') if e.get(l) or t.get(l)})
+            EX[w] = dict(sorted(EX[w].items(), key=lambda z: int(z[0])))
+        want = {(v, k): s for v, m in r.get('marks', {}).items() for k, s in m.items()}; met = set()
         for f, v, k in X[(lg, w, own)]:
             name = v if '/batch-' in f else os.path.basename(os.path.dirname(f)) + '/' + v
-            n = want.pop((name, k), None); cur = files[f] if f in files else files.setdefault(f, J(f)); s = cur[v][k]
+            n = want.get((name, k)); met.add((name, k)); cur = files[f] if f in files else files.setdefault(f, J(f)); s = cur[v][k]
             if n is None: n = s if isinstance(s, str) else [merged.get(x, x) for x in s] if isinstance(s, list) else merged.get(s, s)
             if isinstance(n, list): n = sorted(set(n)); n = n[0] if len(n) == 1 else n
             if isinstance(n, str) or not set(n if isinstance(n, list) else [n]) <= now: bad.append(f'{lg} {w}: {name} {k} is still {n!r}')
+            if n != cur[v][k] and '/batch-' in f: again_.add((v, k))   # the second reader reads it (unsure)
             cur[v][k] = n
             if len(S) == 1: del cur[v][k]
-        bad += [f'{lg} {w}: {v} {k} is not a place' for v, k in want]
+        bad += [f'{lg} {w}: {v} {k} is not a place' for v, k in set(want) - met]
     if bad: sys.exit('\n'.join(bad))
+    if a.dry: print(len(rows), 'words would be revised, nothing refused'); return
     for d, E in D.items():
         if open(d, encoding='utf-8').read(3) == '{\n ': json.dump(E, open(d, 'w', encoding='utf-8'), ensure_ascii=False, indent=1); open(d, 'a').write('\n')   # a work's own list, in its own layout
         else: jsonio.dump_glossary(d, E)
     for f, m in files.items(): put(f, m)
+    if json.dumps(EX) != had: examples.dump(EX)
+    json.dump(sorted(again_), open(rn, 'w', encoding='utf-8'), ensure_ascii=False)
     print(len(rows), 'words revised'); left = [f'{v} {k}: {s}' for f in glob.glob(f'{a.out}/batch-*.marks.json') for v, m in J(f).items() for k, s in m.items() if isinstance(s, str)]; print(len(left), 'places still without a number'); print('\n'.join(left))
 
 def prepare(a):
@@ -250,6 +295,25 @@ def apply(a):
     if bad: sys.exit('\n'.join(bad))
     print(n, 'places marked'); print('\n'.join(['No meaning fits (add it to the dictionary, then mark it):'] + none) if none else 'every place has its meaning')
 
+def check(a):
+    bad = []; has = {}
+    for n in a.batches:
+        b = f'{a.out}/batch-{n}'; want = {tuple(p) for p in J(b + '.places.json')}
+        for wid in {v.split('/')[0] for v, _ in want}:
+            if wid not in has: path, w, L, G, own, mp, M = load(wid); has[wid] = {(f"{wid}/{x['id']}", k): {s['id'] for s in S} for x, P in places(w, L, G, own) for k, S in P}
+        for e in ('.marks.json', '.review.json'):
+            if not os.path.exists(b + e):
+                if e == '.marks.json': bad.append(f'{n}: no marks file')
+                continue
+            g = {(v, k): s for v, m in J(b + e).items() for k, s in m.items()}
+            if e == '.marks.json': bad += [f'{n}: {v} {k} is not marked' for v, k in sorted(want - set(g))]
+            bad += [f'{n}{e}: {v} {k} is not a place of the batch' for v, k in sorted(set(g) - want)]
+            for (v, k), s in g.items():
+                S = s if isinstance(s, list) else [s]
+                if (v, k) in want and not isinstance(s, str) and (not S or not set(S) <= has[v.split('/')[0]].get((v, k), set())): bad.append(f'{n}{e}: {v} {k}: {s} is not among its meanings')
+        if os.path.exists(b + '.unsure.json'): bad += [f'{n}: unsure "{x}" is not a place of the batch' for x in J(b + '.unsure.json') if tuple(x.split(' ', 1)) not in want]
+    print('\n'.join(bad[:60])); print(len(bad), 'failures'); sys.exit(bool(bad))
+
 def marked(wid):
     """(places marked, places) of a work; docs/PENDING.md lists what is left (tools/site/catalogue.py)."""
     path, w, L, G, own, mp, M = load(wid); M = {**jsonio.read_marks(f'{R}/library/{path}'), **M}; P = [(x['id'], k) for x, p in places(w, L, G, own) for k, _ in p]
@@ -261,5 +325,5 @@ def count(a):
 
 ap = argparse.ArgumentParser(); sp = ap.add_subparsers(dest='cmd', required=True)
 p = sp.add_parser('prepare'); p.add_argument('out'); p.add_argument('works', nargs='+'); p.add_argument('--places', type=int, default=350); p.add_argument('--from', dest='first'); p.add_argument('--to', dest='last')
-p = sp.add_parser('apply'); p.add_argument('out'); p.add_argument('batches', nargs='*'); p = sp.add_parser('unsure'); p.add_argument('out'); p.add_argument('udir'); p = sp.add_parser('join'); p.add_argument('out'); p.add_argument('udir'); p = sp.add_parser('show'); p.add_argument('out'); p.add_argument('words', nargs='+'); p = sp.add_parser('revise'); p.add_argument('out'); p.add_argument('file'); p = sp.add_parser('again'); p.add_argument('out'); p = sp.add_parser('count'); p.add_argument('works', nargs='*')
-if __name__ == '__main__': a = ap.parse_args(); {'prepare': prepare, 'show': show, 'unsure': unsure, 'join': join, 'revise': revise, 'again': again, 'apply': apply, 'count': count}[a.cmd](a)
+p = sp.add_parser('apply'); p.add_argument('out'); p.add_argument('batches', nargs='*'); p = sp.add_parser('check'); p.add_argument('out'); p.add_argument('batches', nargs='+'); p = sp.add_parser('unsure'); p.add_argument('out'); p.add_argument('udir'); p.add_argument('--only', help='a list [[verse, word], …] to read instead'); p = sp.add_parser('join'); p.add_argument('out'); p.add_argument('udir'); p = sp.add_parser('show'); p.add_argument('out'); p.add_argument('words', nargs='+'); p = sp.add_parser('revise'); p.add_argument('out'); p.add_argument('file'); p.add_argument('--dry', action='store_true'); p = sp.add_parser('phrases'); p.add_argument('out'); p.add_argument('files', nargs='?', type=int, default=6); p = sp.add_parser('again'); p.add_argument('out'); p = sp.add_parser('count'); p.add_argument('works', nargs='*')
+if __name__ == '__main__': a = ap.parse_args(); {'prepare': prepare, 'show': show, 'phrases': phrases, 'unsure': unsure, 'join': join, 'check': check, 'revise': revise, 'again': again, 'apply': apply, 'count': count}[a.cmd](a)

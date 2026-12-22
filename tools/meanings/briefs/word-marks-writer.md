@@ -1,6 +1,15 @@
 # Marking which meaning a word has in its line (writer)
 
-A reader taps a word and wants what it means **there**, nothing else. The dictionary keeps every meaning of a word, numbered; you say which number fits each place. Choose each one yourself: no script, no rule that fills in a word everywhere. Read `docs/PLAYBOOK.md` §5 first.
+A reader taps a word and wants what it means **there**, nothing else. The dictionary keeps every meaning of a word, numbered; you say which number fits each place. Choose each one yourself: no script, no rule that fills in a word everywhere. Read `docs/playbook/5-word-meanings.md` first.
+
+**Whom this is for.** People open these verses to pray and to understand, many of them for the first time without a teacher beside them. They tap a word because they trust that what opens is true. A wrong sense there is not a slip in a table: it is a wrong teaching, given in the scripture's own name, and the reader has no way to know. So each place is read, understood, and only then numbered. Going slowly is right; a place you could not settle, honestly listed, is worth more than one settled by guess.
+
+**Read the verse before the words.** For each verse, in this order: the verse itself, aloud in your mind; our meaning of it in both languages; what the verse says as a whole, who speaks, to whom; then each word in it, asking which piece of our meaning that word carries. Where a verse leans on its neighbours, open them (the work's `text.txt` and `meanings/` in `tools/works/<work>/`).
+
+**How each work speaks:**
+- **The Rāmacaritamānasa** (Awadhi; its ślokas Sanskrit). Speech runs over many verses: know whose it is. One form serves many uses, and grammar decides: जाई "goes", "having gone", or helping another verb; करि "having done", "of" or "elephant"; सो "that", "he", "so"; कर "hand", "of", "do"; बिधि "Brahmā", "way" or "rule". राम is the Lord unless the verse plainly names another. A word joined to another by rhyme or metre (बिचारा, सुहाई) may be lengthened: look for the plain word under it. An image keeps its own sense: in a simile a river's धारा is a stream, though devotion is meant.
+- **Sri Guru Granth Sahib** (Sant Bhasha: Punjabi, Braj, Sanskrit, Persian). The last vowel sign is grammar and usually decides: ਸਬਦੁ the subject or object, ਸਬਦਿ "by, in the Word", ਸਬਦ "of the Word, words"; ਕਰਿ "having done", ਕਰੇ "does", ਕਰਉ "I do"; ਮਨੁ "the mind", ਮਨਿ "in the mind", ਮਨ "O mind, of the mind". Begin from the ਰਹਾਉ line, which holds the shabad's thought. ਤੇ is "from, than", "by means of" or "they, those"; ਕੋ, ਕਉ, ਕੈ, ਕੀ carry the line. ਨਾਨਕ, ਗੁਰੁ, ਹਰਿ, ਰਾਮ name what our meaning of the line says they name: ਰਾਮ in Gurbani is the one formless Lord. Read no other school's doctrine into a word.
+- **The Mahābhārata** (Sanskrit; meanings of ours in English). Case, number and person decide first, then the sense; epithets (भारत, पार्थ, कौन्तेय) belong to whoever is addressed there.
 
 You get a batch from `tools/meanings/word_marks.py prepare`: each verse, our checked meaning of it, then each word with several meanings and its numbered list. A word's meanings are given in full the first time a batch has it, then in English alone. Write `batch-NN.marks.json` beside it, every place of every verse, one verse per line:
 
@@ -20,5 +29,7 @@ You get a batch from `tools/meanings/word_marks.py prepare`: each verse, our che
 Beside the marks write two more files:
 - `batch-NN.unsure.json`: `["<work>/<verse> <word>", …]`, every place a careful second reader should look at: where two meanings were close, where you gave two numbers, where our meaning leaves the word out. The second reader reads these in every batch, and every place in one batch of four; so be honest rather than brief.
 - `batch-NN.report.md`: for the dictionary reader, only what you met in this batch: the same meaning under two numbers; two meanings under one number; wordings whose languages disagree or that are too narrow; roots shown with a meaning they do not belong to; lines whose meaning looks wrong. One line each, with the word, its language and number.
+
+Save the marks as you go, every thirty verses or so, always as whole valid JSON, so that nothing is lost. At the end run `python3 tools/meanings/word_marks.py check <the batch folder> NN` until it says 0 failures: it finds a place left out, a word or verse misspelt, a number the word has not.
 
 Final message: one line, with how many places are marked, written out and unsure.

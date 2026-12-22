@@ -11,7 +11,7 @@ cannot afford mistakes". Accuracy first.
 
 ## Read first (binding)
 1. `tools/meanings/style.md` §11 (word meanings), §12 (Gurbani English), §13 (Punjabi).
-2. `docs/LIBRARY.md` §5 (the entry format) and `docs/PLAYBOOK.md` §5.
+2. `docs/LIBRARY.md` §5 (the entry format) and `docs/playbook/5-word-meanings.md`.
 3. The voice to match: 30 entries of `library/glossary/pa.json` (their `en` and `pa`), e.g. `python3 -c "import json,itertools;[print(k,v.get('en'),'|',v.get('pa')) for k,v in itertools.islice(json.load(open('library/glossary/pa.json')).items(),0,3000,100)]"`.
 
 ## The batch file (`batch-NNN.md`)
