@@ -2212,6 +2212,7 @@ async def main():
         await split_work(b, SHOTS)
         await group_paath(b, url, SHOTS)
         await work_switch(b, url)
+        await new_reader(b, url)
         await iphone_app(b, url)
         if NSHARD > 1 or SAMPLE is not None:   # shard 0's share of the works (or --sample's), as in the CI's order, after every check of the whole app (those change the reader's settings), as a reader who has seen the tour
             await pg.goto(url); await pg.wait_for_timeout(2500)
@@ -2237,6 +2238,8 @@ async def group_paath(b, url, shots):
     priv = re.sub(r'<style>.*?</style>', '', open(os.path.join(here, 'privacy.html'), encoding='utf-8').read(), flags=re.S)
     bad = [x for x in said if re.search(r'(?<!i)[Pp]hone|फ़ोन|फोन|ਫ਼ੋਨ|ਫੋਨ', x)] + (['privacy.html'] if re.search(r'(?<!i)[Pp]hone|फ़ोन|फोन', priv) else [])   # iPhone is a name (the iPhone app), not a phone
     check('words: every text says device / डिवाइस, never phone / फ़ोन', len(said) > 500 and not bad, bad[:5])
+    NEVER = r'छुएँ|छूकर|लाइब्रेरी|पद्य|मूल पाठ|रचना|अंश(?![\u0900-\u097f])|अनुवाद|मोबाइल|ਛੂਹ|ਛੋਹ|ਅਨੁਵਾਦ|ਮੂਲ ਪਾਠ|ਮੋਬਾਈਲ|\\b(?:translation|composition|listen|touch|click|stanza of)'   # the words the table replaces (docs/playbook/7-app.md): work, meaning, play, tap, part, library, edition
+    bad = [x for x in said if re.search(NEVER, x, re.I)]; check('words: every text uses the one word the playbook gives a thing, never its other names', not bad, bad[:5])
     emo = [x for x in said if re.search('[\U0001F300-\U0001FAFF]', x)]
     check('words: no emoji in any text (docs/PLAYBOOK.md §6)', not emo, emo[:5])
     sess = {'lead': None, 'follow': [], 'state': None, 'live': False, 'm': 'room', 'key': None, 'code': None}; held = {}   # held: codes other leaders hold
@@ -2348,12 +2351,19 @@ async def group_paath(b, url, shots):
     await lead_menu()
     check('group paath: once someone has joined, the code has no pencil and the button says Disconnect followers', not await L.query_selector('#gpOwnCode') and 'Disconnect followers' in await L.inner_text('#gpEnd'))
     await L.evaluate('closeSheet()')
+    own = "[S.settings.ui, S.settings.size, S.settings.theme, S.settings.layers.h, S.settings.layers.e, S.settings.layers.w].join()"
+    await F.evaluate("S.settings.size = 25; S.settings.theme = 'dark'; S.settings.layers = {h: true, e: true, w: true, pa: true}; save(); applyTheme(); syncLayers(); refreshReader()"); mine0 = await F.evaluate(own)
+    await L.evaluate("setRate(1.25)")
+    try: await F.wait_for_function("GP.base && GP.base.r === 1.25", timeout=5000)
+    except Exception: pass
+    check('group paath: the leader leads the speed too', await F.evaluate("GP.base.r") == 1.25, await F.evaluate("GP.base.r")); await L.evaluate("setRate(1)")
     a = await L.evaluate("AUT[PL.t].map(x => [x[0], x[1]])"); i, t = a[len(a) // 2]
     await L.evaluate(f"stepVerse(0); seekGuard({t + 0.5}); ytPost('seekTo', [{t + 0.5}, true])")
     try: await F.wait_for_function(f"PL.cur === {i}", timeout=5000)
     except Exception: pass
     check('group paath: the leader moves on, the follower lights the same verse', await F.evaluate('PL.cur') == i, f"{await F.evaluate('PL.cur')} want {i}")
     check('group paath: the follower\'s bar has only the verse, "Following" and ✕', await F.evaluate("document.querySelector('#player').classList.contains('follow') && !document.querySelector('#pPlay').offsetParent") and 'Following' in await F.inner_text('#pTrack'))
+    check("group paath: a follower keeps its own meanings, size, language and theme", await F.evaluate(own) == mine0, [mine0, await F.evaluate(own)])
     await shot(F, 'follower')
     await L.evaluate("ytPost('pauseVideo')"); await F.wait_for_function("ytInfo.st === 2", timeout=5000)
     t1 = await F.evaluate('ytInfo.t'); await F.wait_for_timeout(800); t2 = await F.evaluate('ytInfo.t')
@@ -2441,7 +2451,7 @@ async def group_paath(b, url, shots):
     await F.evaluate("localStorage.setItem(GPK, JSON.stringify({role: 'lead', code: '123456', key: 'k'.repeat(32), m: 'room', at: Date.now(), prev: {}, joined: false}))")
     await F.reload(); await F.wait_for_function("typeof LIB !== 'undefined' && !!LIB"); await F.wait_for_timeout(500)
     check('group paath: a sitting no one joined is not brought back when the app opens', await F.evaluate("GP.role === null"))
-    await F.evaluate("closeTour(true); gpSheet()"); await F.wait_for_timeout(200)
+    await F.evaluate("S.settings.tour = 1; save(); closeTour(true); gpSheet()"); await F.wait_for_timeout(200)
     check('group paath: Join shows the box (the last code already in it) and Join under it', await F.evaluate("document.querySelector('#gpIn').value") == code[:3] + ' ' + code[3:] and bool(await F.query_selector('#gpJoin')))
     await F.fill('#gpIn', '12'); await F.dispatch_event('#gpIn', 'input')
     check('group paath: Join waits for all 6 digits', await F.evaluate("document.querySelector('#gpJoin').disabled"))
@@ -2496,6 +2506,33 @@ async def work_switch(b, url):
       window.ytPost = () => {}; await openWork('bhaja-govindam'); await whenReady(); openReader('k', firstAu(0, IT.length - 1)); playFrom(firstAu(0, IT.length - 1)); })()""")
     await pg.wait_for_function("PL.on"); await pg.evaluate("openWork('shiv-aarti')"); await pg.wait_for_function("W && W.id === 'shiv-aarti' && !!SRC.au", timeout=15000); await pg.wait_for_timeout(700)
     check('opening another work while a recording plays stops it, with no script error', await pg.evaluate("!PL.on && !document.querySelector('#rBody .verse.now')") and not errs, '; '.join(errs[:2]))
+    await c.close()
+
+async def new_reader(b, url):
+    """A device that has never opened the app, set to a dark theme and to Hindi: it opens light, in English with the English
+    meaning (docs/PLAYBOOK.md §6–7); speed and Repeat are named on the player's small line, in every language; and a note
+    and a bookmark stay on the device: every request made while they are saved is recorded, and none carries them."""
+    c = await b.new_context(viewport={'width': 390, 'height': 844}, is_mobile=True, has_touch=True, color_scheme='dark', locale='hi-IN'); pg = await c.new_page(); errs = []; asked = []
+    pg.on('pageerror', lambda e: None if YT_ERR(e) else errs.append(str(e))); await pg.add_init_script('window.__SALUTE_MS = 0')
+    await pg.goto(url); await pg.wait_for_function("typeof LIB !== 'undefined' && !!LIB && LIB.length > 0")
+    n = await pg.evaluate("[S.settings.theme, document.documentElement.getAttribute('data-theme'), S.settings.ui, S.settings.layers.h, S.settings.layers.e, S.settings.layers.w, S.settings.tr]")
+    check('a new reader: the light theme (even on a device set to dark), English, the English meaning alone', n[0] == 'light' and n[1] != 'dark' and n[2:] == ['en', False, True, False, False], n)
+    line = await pg.evaluate("""(async () => { S.settings.tour = 1; save(); closeTour(); window.ytLoad = () => { ytOK = true; ytInfo.st = 1; ytInfo.at = performance.now(); }; window.ytPost = () => {};
+      await openWork('ramraksha'); await whenReady(); openReader('k', 0); playFrom(firstAu(0, IT.length - 1)); show('library'); const r = [];
+      for (const l of ['en', 'hi', 'pa']){ S.settings.ui = l; applyLang(); setRate(1); PL.loop = false; pSub(); const plain = $('#pTrack').textContent; setRate(0.75); PL.loop = true; pSub(); const t = $('#pTrack').textContent;
+        r.push([l, !plain.includes('×'), t.includes(ST('player_speed_button') + ' 0.75×'), t.includes(ST('player_repeat')), t]); }
+      S.settings.ui = 'en'; applyLang(); setRate(1); PL.loop = false; stopAudio(); show('home'); openReader('k', 0); return r; })()""")
+    check('player: a speed other than 1× and Repeat are named on the small line, in every language', all(x[1] and x[2] and x[3] for x in line) and len({x[4] for x in line}) == 3, line)
+    await pg.wait_for_timeout(800); secret = 'zqxnote 4417'
+    c.on('request', lambda r: asked.append((r.method, r.url, r.post_data or '')))
+    kept = await pg.evaluate("""async t => { const i = R.a + 1; noteSheet(i, null); await new Promise(r => setTimeout(r, 400)); $('#nt').value = t; $('#nSave').click();
+      const v = document.getElementById('v' + i).querySelector('[data-a=bm]'); v.click(); await new Promise(r => setTimeout(r, 300)); show('bookmarks'); await new Promise(r => setTimeout(r, 2500));
+      const me = ME(), k = KEY(IT[i].id); return [(me.notes[k] || []).some(n => n.t === t), !!me.bm[k]]; }""", secret)
+    from urllib.parse import unquote_plus, urlparse
+    here = urlparse(url).netloc; out = [r for r in asked if urlparse(r[1]).netloc != here and not re.search(r'(^|\.)(youtube|youtube-nocookie|ytimg|google|gstatic|googlevideo|doubleclick)\.', urlparse(r[1]).netloc)]
+    told = [r for r in asked if secret in unquote_plus(r[1]) or secret in r[2] or r[0] != 'GET' and urlparse(r[1]).netloc == here]
+    check('what leaves the device: a note and a bookmark are kept on it, and no request made while they are saved carries them', kept == [True, True] and not out and not told, [kept, out[:3], told[:3]])
+    check('a new reader: no script error', not errs, '; '.join(errs[:2]))
     await c.close()
 
 async def iphone_app(b, url):

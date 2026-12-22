@@ -156,3 +156,6 @@ Points met when our English was read whole beside the Gita Press's Hindi and the
 
 - 1.24.18 शर्वविद्विषाम् (haters of Śiva; the Hindi: of all); 1.16.56 भोगवृद्धिः (enjoyments; the Hindi: things to enjoy); 2.2.11.24 भवस्य हरमोहिनी (the copy's भवस्व is one stroke away); 2.5.7.6 श्रेष्ठं पुत्रं (the best of sons; the Hindi: best among those who have sons); 2.4.8.39 (the Hindi: having tormented).
 - 2.1.7.52 भवान् … अर्हसि: अर्हति is the stricter grammar.
+- 2.3.25.5 सूतिः: of the family of सूतिकृत् above; ours "whose sports are fine", the Hindi "creator" (जगत्स्रष्टा).
+- 2.5.33.26 चतुःषष्ट्या सहस्रशः: the teacher counts sixty-four thousand crores here and sixty-four thousand in 2.3.40.23, the same line; ours has sixty-four thousand in both, as the words give no crores.
+- 7.2.38.66 एतत्पद्मं कन्दस्य मूलतः: whether "this lotus" is the sixteen-petalled one just named or the next, of twelve (the teacher); ours leaves it as the verse does, and the nominative has no construction in 67.
