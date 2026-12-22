@@ -32,6 +32,7 @@
     python3 tools/meanings/word_marks.py check OUT_DIR NN…     a batch's marks, unsure list and review as far as they are written: every
         place there, no other, every number one the word has. Changes nothing.
     python3 tools/meanings/word_marks.py count [work…]     how many places are marked
+    python3 tools/meanings/word_marks.py read WORK FIRST LAST     those verses with their meanings, to see a verse in its place
 """
 import argparse, collections, glob, json, os, re, sys
 R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -53,6 +54,24 @@ def load(wid):
     own = jsonio.read_work_glossary(f'{lib}/{path}'); mp = f'{R}/tools/works/{wid}/senses.json'
     return path, w, L, G, own, mp, J(mp) if os.path.exists(mp) else {}
 
+COPIED = {}   # the works read by a copied meaning
+def meanings_of(wid, path, w):
+    """{language: {verse: its meaning}}: ours; in a work with none of ours, the copied ones (the Vālmīki Rāmāyaṇa's Gita Press),
+    whose paragraph for several verses sits under the last of them ("॥१९-२२॥") and is given to each verse before it that has none."""
+    d = f'{R}/library/{path}/meanings'; ours = {lg: jsonio.read_meanings(f)['m'] for lg in ('pa', 'hi', 'en') for f in [f'{d}/{lg}-scriptures.json'] if os.path.exists(f)}
+    out = {lg: {i: t[0] for i, t in m.items() if t} for lg, m in ours.items()}
+    if out: return out
+    COPIED[wid] = 1
+    for f in sorted(glob.glob(f'{d}/*.json')):
+        lg = os.path.basename(f).split('-')[0]
+        if lg not in ('pa', 'hi', 'en') or lg in out: continue
+        m = jsonio.read_meanings(f)['m']; T = out[lg] = {}; nxt = None
+        for x in reversed(w['items']):
+            t = (m.get(x['id']) or [''])[0]; at = (x['p'], x['id'].rsplit('.', 1)[0])
+            if t: nxt = (t, at)
+            if nxt and nxt[1] == at: T[x['id']] = nxt[0]
+    return out
+
 def places(w, L, G, own):
     """(verse, [(word's name in the marks, its meanings)]) for every verse with a word of several meanings."""
     clean = library.word_rule(); memo = {}
@@ -69,10 +88,10 @@ def is_marked(m, k): return k in m or k.split('@')[0] in m
 
 def write(out_dir, batches):
     for b, B in enumerate(batches, 1):
-        out = [f'# Batch {b:02d} of {len(batches):02d}: {sum(len(e[3]) for e in B)} places', '']; full = set(); at = None
+        out = [f'# Batch {b:02d} of {len(batches):02d}: {sum(len(e[3]) for e in B)} places', '']; full = set(); at = None; last = {}
         for wid, title, x, P, ms in B:
             if wid != at: out += [f'# {title} ({wid})', '']; at = wid
-            out += [f"## {wid}/{x['id']}"] + [f'    {l}' for l in x['v']] + [f'- {lg}: {m}' for lg, m in ms.items()]
+            out += [f"## {wid}/{x['id']}"] + [f'    {l}' for l in x['v']] + [f'- {lg}: ' + ('(the paragraph above covers this verse too)' if wid in COPIED and last.get(lg) == m else m) for lg, m in ms.items()]; last = ms
             for k, S in P:
                 key = (k.split('@')[0], json.dumps(S, ensure_ascii=False)); again = key in full; full.add(key)
                 out.append(f'- **{k}** ' + ' · '.join(f"[{s['id']}] " + (s.get('en') or s.get('hi')) if again else f"[{s['id']}] " + ' = '.join(s[l] for l in (('pa', 'en') if 'pa' in s else ('hi', 'en')) if s.get(l)) + (f" (root {s['r']})" if s.get('r') else '') for s in S))
@@ -83,8 +102,8 @@ def write(out_dir, batches):
 def again(a):
     had = [J(f) for f in sorted(glob.glob(f'{a.out}/batch-*.places.json'))]; data = {}
     for wid in {v.split('/')[0] for B in had for v, _ in B}:
-        path, w, L, G, own, mp, M = load(wid); ours = {lg: jsonio.read_meanings(f)['m'] for lg in ('pa', 'hi', 'en') for f in [f'{R}/library/{path}/meanings/{lg}-scriptures.json'] if os.path.exists(f)}
-        for x, P in places(w, L, G, own): data[f"{wid}/{x['id']}"] = (wid, w['title'].get('en'), x, dict(P), {lg: m[x['id']][0] for lg, m in ours.items() if m.get(x['id'])})
+        path, w, L, G, own, mp, M = load(wid); ours = meanings_of(wid, path, w)
+        for x, P in places(w, L, G, own): data[f"{wid}/{x['id']}"] = (wid, w['title'].get('en'), x, dict(P), {lg: m[x['id']] for lg, m in ours.items() if m.get(x['id'])})
     batches = []
     for B in had:
         rows = collections.OrderedDict()
@@ -104,8 +123,8 @@ def unsure(a):
         U = {tuple(x) for x in J(a.only)} if a.only else {tuple(x.split(' ', 1)) for x in J(b + '.unsure.json')} | ({tuple(x) for x in J(f'{a.out}/renumbered.json')} if os.path.exists(f'{a.out}/renumbered.json') else set())
         pick += [(b, v, k) for v, k in J(f) if (v, k) in U]
     for wid in dict.fromkeys(v.split('/')[0] for _, v, _ in pick):
-        path, w, L, G, own, mp, M = load(wid); ours = {lg: jsonio.read_meanings(f)['m'] for lg in ('pa', 'hi', 'en') for f in [f'{R}/library/{path}/meanings/{lg}-scriptures.json'] if os.path.exists(f)}
-        for x, P in places(w, L, G, own): data[f"{wid}/{x['id']}"] = (wid, w['title'].get('en'), x, dict(P), {lg: m[x['id']][0] for lg, m in ours.items() if m.get(x['id'])})
+        path, w, L, G, own, mp, M = load(wid); ours = meanings_of(wid, path, w)
+        for x, P in places(w, L, G, own): data[f"{wid}/{x['id']}"] = (wid, w['title'].get('en'), x, dict(P), {lg: m[x['id']] for lg, m in ours.items() if m.get(x['id'])})
     rows = collections.OrderedDict(); marks = {}
     for b, v, k in pick:
         if v in data and k in data[v][3]: rows.setdefault(v, []).append((k, data[v][3][k])); marks.setdefault(v, {})[k] = J(b + '.marks.json')[v][k]
@@ -124,8 +143,8 @@ def phrases(a):
         r = f[:-len('marks.json')] + 'review.json'; r = J(r) if os.path.exists(r) else {}
         for v, m in J(f).items(): marks.setdefault(v, {}).update({**m, **r.get(v, {})})
     for wid in dict.fromkeys(v.split('/')[0] for v in marks):
-        path, w, L, G, own, mp, M = load(wid); m = jsonio.read_meanings(f'{R}/library/{path}/meanings/en-scriptures.json')['m']; D[wid] = (L, G, own)
-        for x in w['items']: text[f"{wid}/{x['id']}"] = ' / '.join(x['v']); en[f"{wid}/{x['id']}"] = (m.get(x['id']) or [''])[0]
+        path, w, L, G, own, mp, M = load(wid); m = meanings_of(wid, path, w).get('en', {}); D[wid] = (L, G, own)
+        for x in w['items']: text[f"{wid}/{x['id']}"] = ' / '.join(x['v']); en[f"{wid}/{x['id']}"] = m.get(x['id'], '')
     P = collections.defaultdict(lambda: collections.defaultdict(lambda: collections.defaultdict(list)))
     for v, m in marks.items():
         t = [z for z in re.split(r'[\s।॥,;:!?‘’“”\-–—()०-९੦-੯]+', text.get(v, '')) if z]; seen = collections.Counter()
@@ -203,9 +222,9 @@ def show(a):
             if len(S) > 60 and n[str(s)] > 12 and not isinstance(s, str): continue
             wid, i = v.split('/', 1) if '/batch-' in f else (os.path.basename(os.path.dirname(f)), v)
             if wid not in CACHE:
-                path = J(f'{R}/tools/works/{wid}/work.json')['path']; CACHE[wid] = ({x['id']: x for x in J(f'{R}/library/{path}/work.json')['items']}, [jsonio.read_meanings(p)['m'] for p in sorted(glob.glob(f'{R}/library/{path}/meanings/*-scriptures.json'))])
+                path = J(f'{R}/tools/works/{wid}/work.json')['path']; lw = J(f'{R}/library/{path}/work.json'); CACHE[wid] = ({x['id']: x for x in lw['items']}, list(meanings_of(wid, path, lw).values()))
             I, T = CACHE[wid]; line = [l for l in I[i]['v'] if word in map(library.word_rule(), l.split())]
-            print(f'- {wid}/{i} ({(source(wid, i, k) or ["?"])[0]}) {k} = {json.dumps(s, ensure_ascii=False)} | ' + ' '.join(line) + ' | ' + ' | '.join(m[i][0][:300] for m in T if m.get(i)))
+            print(f'- {wid}/{i} ({(source(wid, i, k) or ["?"])[0]}) {k} = {json.dumps(s, ensure_ascii=False)} | ' + ' '.join(line) + ' | ' + ' | '.join(m[i][:300] for m in T if m.get(i)))
 CACHE = {}
 
 def revise(a):
@@ -249,10 +268,7 @@ def revise(a):
 def prepare(a):
     os.makedirs(a.out, exist_ok=True); same = {}; batches = [[]]; n = 0
     for wid in a.works:
-        path, w, L, G, own, mp, M = load(wid); ours = {}; seen = {}
-        for lg in ('pa', 'hi', 'en'):
-            f = f'{R}/library/{path}/meanings/{lg}-scriptures.json'
-            if os.path.exists(f): ours[lg] = jsonio.read_meanings(f)['m']
+        path, w, L, G, own, mp, M = load(wid); ours = meanings_of(wid, path, w); seen = {}
         mine = {x['id'] for x in textfile.read(f'{R}/tools/works/{wid}/text.txt')}
         ids = [x['id'] for x in w['items']]; left = [i for i in ids if i not in mine]
         if left: print(f'{wid}: {len(left)} verses are taken from another work and are marked there')
@@ -264,7 +280,7 @@ def prepare(a):
             if key in seen: same.setdefault(seen[key], []).append(x['id']); continue
             seen[key] = f"{wid}/{x['id']}"
             if n + len(P) > a.places and batches[-1]: batches.append([]); n = 0
-            batches[-1].append((wid, w['title'].get('en'), x, P, {lg: m[x['id']][0] for lg, m in ours.items() if m.get(x['id'])})); n += len(P)
+            batches[-1].append((wid, w['title'].get('en'), x, P, {lg: m[x['id']] for lg, m in ours.items() if m.get(x['id'])})); n += len(P)
     write(a.out, batches)
     json.dump(same, open(f'{a.out}/same.json', 'w', encoding='utf-8'), ensure_ascii=False)
     print(len([b for b in batches if b]), 'batches,', sum(len(e[3]) for B in batches for e in B), 'places;', sum(map(len, same.values())), 'verses repeat another and are marked with it')
@@ -314,6 +330,14 @@ def check(a):
         if os.path.exists(b + '.unsure.json'): bad += [f'{n}: unsure "{x}" is not a place of the batch' for x in J(b + '.unsure.json') if tuple(x.split(' ', 1)) not in want]
     print('\n'.join(bad[:60])); print(len(bad), 'failures'); sys.exit(bool(bad))
 
+def read(a):
+    path, w, *_ = load(a.work); M = meanings_of(a.work, path, w); ids = [x['id'] for x in w['items']]; last = {}
+    for x in w['items'][ids.index(a.first):ids.index(a.last) + 1]:
+        print(x['id'] + ': ' + ' / '.join(x['v']))
+        for lg, m in M.items():
+            t = m.get(x['id'])
+            if t and last.get(lg) != t: print(f'    {lg}: {t}'); last[lg] = t
+
 def marked(wid):
     """(places marked, places) of a work; docs/PENDING.md lists what is left (tools/site/catalogue.py)."""
     path, w, L, G, own, mp, M = load(wid); T = jsonio.read_marks(f'{R}/library/{path}'); M = {i: {**T.get(i, {}), **M.get(i, {})} for i in {*T, *M}}; P = [(x['id'], k) for x, p in places(w, L, G, own) for k, _ in p]
@@ -325,5 +349,5 @@ def count(a):
 
 ap = argparse.ArgumentParser(); sp = ap.add_subparsers(dest='cmd', required=True)
 p = sp.add_parser('prepare'); p.add_argument('out'); p.add_argument('works', nargs='+'); p.add_argument('--places', type=int, default=350); p.add_argument('--from', dest='first'); p.add_argument('--to', dest='last')
-p = sp.add_parser('apply'); p.add_argument('out'); p.add_argument('batches', nargs='*'); p = sp.add_parser('check'); p.add_argument('out'); p.add_argument('batches', nargs='+'); p = sp.add_parser('unsure'); p.add_argument('out'); p.add_argument('udir'); p.add_argument('--only', help='a list [[verse, word], …] to read instead'); p = sp.add_parser('join'); p.add_argument('out'); p.add_argument('udir'); p = sp.add_parser('show'); p.add_argument('out'); p.add_argument('words', nargs='+'); p = sp.add_parser('revise'); p.add_argument('out'); p.add_argument('file'); p.add_argument('--dry', action='store_true'); p = sp.add_parser('phrases'); p.add_argument('out'); p.add_argument('files', nargs='?', type=int, default=6); p = sp.add_parser('again'); p.add_argument('out'); p = sp.add_parser('count'); p.add_argument('works', nargs='*')
-if __name__ == '__main__': a = ap.parse_args(); {'prepare': prepare, 'show': show, 'phrases': phrases, 'unsure': unsure, 'join': join, 'check': check, 'revise': revise, 'again': again, 'apply': apply, 'count': count}[a.cmd](a)
+p = sp.add_parser('apply'); p.add_argument('out'); p.add_argument('batches', nargs='*'); p = sp.add_parser('check'); p.add_argument('out'); p.add_argument('batches', nargs='+'); p = sp.add_parser('unsure'); p.add_argument('out'); p.add_argument('udir'); p.add_argument('--only', help='a list [[verse, word], …] to read instead'); p = sp.add_parser('join'); p.add_argument('out'); p.add_argument('udir'); p = sp.add_parser('show'); p.add_argument('out'); p.add_argument('words', nargs='+'); p = sp.add_parser('revise'); p.add_argument('out'); p.add_argument('file'); p.add_argument('--dry', action='store_true'); p = sp.add_parser('phrases'); p.add_argument('out'); p.add_argument('files', nargs='?', type=int, default=6); p = sp.add_parser('read'); p.add_argument('work'); p.add_argument('first'); p.add_argument('last'); p = sp.add_parser('again'); p.add_argument('out'); p = sp.add_parser('count'); p.add_argument('works', nargs='*')
+if __name__ == '__main__': a = ap.parse_args(); {'prepare': prepare, 'show': show, 'phrases': phrases, 'unsure': unsure, 'join': join, 'check': check, 'revise': revise, 'again': again, 'apply': apply, 'count': count, 'read': read}[a.cmd](a)
