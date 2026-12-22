@@ -30,6 +30,7 @@ PARVAS = ['आदिपर्व', 'सभापर्व', 'वनपर्व'
 END = re.compile(r'\s*॥\s*([०-९]+½?)\s*॥\s*$')
 MARK = re.compile(r'॥\s*([^॥]*?)\s*॥\s*$')
 COR = json.load(open(os.path.join(HERE, 'corrections.json'), encoding='utf-8')) if os.path.exists(os.path.join(HERE, 'corrections.json')) else {}
+HI = json.load(open(os.path.join(HERE, 'corrections_hi.json'), encoding='utf-8'))   # slips of the e-book's typing in the Hindi: {verse id: [[as printed, as it should be, why]]}
 TITLES_EN = dict(l.rstrip('\n').split('\t') for l in open(os.path.join(HERE, 'titles_en.tsv'), encoding='utf-8') if l.strip())
 UPA_EN = dict(l.rstrip('\n').split('\t') for l in open(os.path.join(HERE, 'upaparva_en.tsv'), encoding='utf-8') if l.strip())
 
@@ -213,6 +214,10 @@ def main(out):
                 stats['verses_without_meaning'] += len(cover)
                 for c in cover: report.append(f'- {c["id"]}: no Hindi after it')
             for c in sec_items: c.pop('_notes', None)
+            if not A['iti'] and sec_items and '॥ इति श्रीमहाभारते' in (last := mean.get(sec_items[-1]['id']) or ''):
+                # Udyoga 95: the e-book runs the closing words into the last verse's Hindi
+                cut = last.index('॥ इति श्रीमहाभारते') + 1
+                mean[sec_items[-1]['id']] = last[:cut]; A['iti'] = dict(t=last[cut:].strip()); stats['iti_from_hindi'] += 1
             if A['iti']:
                 col = fmt(A['iti']['t']); iid = f'{sec}.iti'
                 for old, new, why in COR.get(iid, []):
@@ -256,6 +261,10 @@ def main(out):
     textfile.write(os.path.join(out, 'text.txt'), items, topics, part_keys, 'sa', [
         'Mahābhārata: made by source/make_text.py from the owner\'s Gita Press e-books (codes 32–37, read by source/epub.py);',
         'change it there, not here. Every correction and choice: reconciliation.md.'])
+    for k, fixes in HI.items():
+        for old, new, why in fixes:
+            t = json.dumps(mean[k], ensure_ascii=False); assert old in t, (k, old)
+            mean[k] = json.loads(t.replace(old, new))
     M = {"about": "Gita Press, Mahābhārata with simple Hindi translation (codes 32–37), read from the e-books' Unicode text (source/epub.py); each paragraph sits under the last verse its mark names, a paragraph printed before its verse has ended (॥ ८½ ॥) joined to the next, every mark kept as printed; the book's notes under the meaning that carries their mark",
          "title": {"hi": "गीताप्रेस — हिंदी अर्थ", "en": "Gita Press — Hindi meaning"}, "order": 1, "copied": True,
          "m": {k: mean[k] for k in ids if k in mean}, "footnotes": {k: notes[k] for k in ids if k in notes}}

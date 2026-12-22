@@ -7,14 +7,14 @@ The works on the shelf are brought to one standard before new works join them: a
 
 | | Work | Size | Needs first |
 |---|---|---|---|
-| 1 | **The Mahābhārata's doubted words read on the printed page** (`docs/reviews/mahabharata-lines.md`): scans named in its `reconciliation.md` | about 70 verses | |
-| 2 | **Words marked with the meaning they have:** the Mahābhārata, then the Śrīmad Bhāgavata, the Śiva Purāṇa and the Rāmāyaṇa | `docs/PENDING.md` | |
+| 1 | **What only a printed page can settle** in the Mahābhārata and the Śiva Purāṇa (`docs/reviews/mahabharata-lines.md`, `shiva-purana-lines.md`): scans named in each `reconciliation.md` | a few verses each | |
+| 2 | **Words marked with the meaning they have:** the Śrīmad Bhāgavata and the Rāmāyaṇa, after our meanings (4, 5); the shared entries of one meaning with fewer than 8 places read as the common ones were (`docs/HOW-TO.md`, "Mark which meaning a word has") | `docs/PENDING.md` | |
 | 3 | **The rules by task** (`docs/playbook/`): each rule a check can hold is held by one, and the written rule shrinks to a line | `docs/reviews/rules-to-hold.md` | |
 | 4 | **Our meanings, Hindi and English:** the Vālmīki Rāmāyaṇa | 23,701 verses | a sample the owner approves |
 | 5 | **Our meanings, Hindi and English:** the Śrīmad Bhāgavata, whose only English is Tagare's (Motilal Banarsidass), shown without permission | 14,945 verses | a sample |
 | 6 | **Our Hindi, and the English drafts reviewed:** the Śiva Purāṇa | 25,140 verses | a sample |
 | 7 | **Our Hindi:** the Mahābhārata | 92,789 verses | a sample |
-| 8 | **The words of 4 to 6 marked** | `docs/PENDING.md` | their meanings |
+| 8 | **The words of 4 and 5 marked** | `docs/PENDING.md` | their meanings |
 
 **New works, once these are done** (the owner chooses which and when):
 - **Gurbani shelf.** The text of all of it is in the Shabad OS database held in `scriptures-data`. The Nitnem first: Jaap Sahib, Tav-Prasad Savaiye, Benti Chaupai Sahib, Rehras Sahib (two thirds of its lines are the Granth's, taken from it); then Ardas, Akal Ustat, Chandi di Vaar, Shabad Hazare Patshahi 10, Zafarnama, the Vaaran of Bhai Gurdas Ji, Bhai Nand Lal Ji. The whole Dasam Granth waits for the owner's decision and a scholar's advice: its authorship is disputed.

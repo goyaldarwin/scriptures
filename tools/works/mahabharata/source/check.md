@@ -1,9 +1,9 @@
 # What the checks found
 
-92,107 items: shloka 82,817, dshloka 6,734, iti 2,107, gadya 411, take 18, mangalacharan 16, dgadya 4
-68,731 meanings, 607 footnotes, 2,112 topics.
+92,108 items: shloka 82,817, dshloka 6,734, iti 2,108, gadya 411, take 18, mangalacharan 16, dgadya 4
+68,732 meanings, 607 footnotes, 2,112 topics.
 
-Counts: dak_bare 6,419, dak_no_note 20, dak_paren 320, daknote_off 2, daknote_ok 460, daknotes 462, extra_unnumbered 56, gita_repeat 1, heads 95, mangala 16, mark_not_in_cover 27, number_fixed 17, number_jumps 1, number_restored 6, para_joined_prev 67, para_runs_on 9,814, repeat_left_out 1, sambandha 215, typing_mended 92, verse_joined 15, visarga_colon 11
+Counts: dak_bare 6,419, dak_no_note 20, dak_paren 320, daknote_off 2, daknote_ok 460, daknotes 462, extra_unnumbered 56, gita_repeat 1, heads 95, iti_from_hindi 1, mangala 16, mark_not_in_cover 27, number_fixed 17, number_jumps 1, number_restored 6, para_joined_prev 67, para_runs_on 9,814, repeat_left_out 1, sambandha 215, typing_mended 92, verse_joined 15, visarga_colon 11
 
 ## Places to read
 
@@ -53,7 +53,6 @@ Counts: dak_bare 6,419, dak_no_note 20, dak_paren 320, daknote_off 2, daknote_ok
 - 5.63.5: “:” for the visarga ः
 - 5.95: the closing words number it None
 - 5.95.63: its Hindi ends ॥ १५ ॥
-- 5.95: no closing words
 - 6.29.25: “:” for the visarga ः
 - 6.30: the closing words number it 6
 - 6.39: 2.0 dākṣiṇātya lines, and the book prints no count

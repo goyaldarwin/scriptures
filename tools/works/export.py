@@ -313,13 +313,15 @@ def export(wid, lib):
 
     # ---- which meaning a word has in a verse: senses.json ({verse: {word: the meaning's number, or the numbers}}) ----
     mp = os.path.join(HERE, wid, 'senses.json'); marks = json.load(open(mp, encoding='utf-8')) if os.path.exists(mp) else {}
-    bad = [i for i in marks if i not in BYID or i in taken]; need(not bad, f'{wid}/senses.json: marks of verses this work does not write itself: {bad[:5]}')
-    for s in set(taken.values()):   # a taken verse brings its marks, but for a word either work has a sense of its own for
+    bad = [i for i in marks if i not in BYID]; need(not bad, f'{wid}/senses.json: marks of verses this work does not have: {bad[:5]}')
+    for s in set(taken.values()):   # a taken verse brings its marks, but for a word either work has a sense of its own for: that word this work marks itself
         d = os.path.join(lib.out, lib.path(s)); T = jsonio.read_marks(d)
-        own_ = {standard.fold(w) for D in [*jsonio.read_work_glossary(d).values(), *senses.values()] for w in D} if T else set()
+        own_ = {standard.fold(w) for D in [*jsonio.read_work_glossary(d).values(), *senses.values()] for w in D}
         for i in taken:
-            m = T.get(AS.get(i, (i, 0))[0], {}) if taken[i] == s else {}
-            if m: marks[i] = {k: v for k, v in m.items() if standard.fold(k.split('@')[0]) not in own_}
+            if taken[i] != s: continue
+            m, mine = T.get(AS.get(i, (i, 0))[0], {}), marks.get(i, {})
+            bad = [k for k in mine if standard.fold(k.split('@')[0]) not in own_]; need(not bad, f'{wid}/senses.json: {i} is taken from {s}, which marks these words: {bad[:5]}')
+            if m or mine: marks[i] = {**{k: v for k, v in m.items() if standard.fold(k.split('@')[0]) not in own_}, **mine}
     marks = {i: m for i, m in marks.items() if m}
     sl, sd = os.path.join(lib.out, WP, 'senses.json'), os.path.join(lib.out, WP, 'senses')
     if os.path.exists(sl): os.remove(sl)
