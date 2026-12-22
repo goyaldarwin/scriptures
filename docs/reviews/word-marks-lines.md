@@ -194,8 +194,6 @@ Each is marked as our meaning stands. A line settled in its meaning or text leav
 - 22.2 ਪੁਰਖੁ is left out of both our meanings.
 - 91.6, 150.5, 317.6, 323.6: the closing ਸੁਧੁ is left out of our meaning; one decision for all.
 
-**Words that hold two meanings in one entry**, to be numbered once the whole Granth is marked, then their places marked: ਕਰਿ, ਸਾਚਾ, ਨਦਰਿ, ਦੂਜਾ, ਸਾਚੁ, ਆਖਿ, ਅੰਧ, ਲੋਕ, ਬੁਝੈ, ਭੇਦੁ, ਬੰਧ, ਕੋਇ, ਕੋਈ, ਕੋਊ ("everyone" with ਸਭੁ), ਜਾਵੇ, ਦੀਨੀ, ਦੀਨੋ, ਥਾਨਿ, ਪਰੈ, ਪਰੇ, ਪਵੈ, ਪਇਆ, ਪਾਇਓ, ਫਿਰਹਿ, ਬੋਲਹਿ, ਨਿਮਖ, ਕਬਹੂੰ, ਕਬਹੂ, ਭਜੁ, ਭਰਮ, ਵੇਖੈ, ਭਰਿ, ਪਦਾਰਥ, ਕਰੈ, ਸਬਦੁ (the Guru's Word, and a word, a message, his Hukam, a sound), ਊਚ, ਜਪੈ, ਡੋਲੈ, ਤਿਨਾ; and the four together, or not at all, ਰਹਿਆ, ਰਹੀ, ਰਹੇ, ਰਹਿਓ ("keeps on" beside "is left").
-
 ## guru-granth-sahib, Angs 347 to 580
 
 - 470.2 ਰਾਮ (for the owner): the Darpan and the Faridkot Teeka read Ram as the name worshipped in the Treta age (the Darpan: Sri Ram Chandar), in a slok that names the Master in each age; ours has "Ram is present everywhere", with a footnote on the names and the ages.
@@ -213,7 +211,6 @@ Each is marked as our meaning stands. A line settled in its meaning or text leav
 - 756.1 ਅਚਿੰਤੁ: both commentaries have "of itself, without our thinking"; ours is "the carefree Lord" here, at 114.2 and at 186.3, but "before we think of it" at 518.2. One reading for all.
 - 746.1, 827.4 ਨਿਰਗੁਨ beside ਸਰਗੁਨ: ours "without form", the Darpan "beyond the three qualities". One gloss for both.
 - ਕਰਮ ਬਿਧਾਤਾ: ours is "who shapes each of us by our deeds" (438.1, 510.7, 567.1, 582.1, 583.1) and "who writes our destinies" (111.1, 159.2, 771.1). One wording would settle the marks too.
-- ਸਚੁ, "truth" or "the ever-abiding Name": ours has both; one rule for the Granth.
 
 ## guru-granth-sahib, Angs 801 to 1030
 
@@ -235,6 +232,16 @@ Each is marked as our meaning stands. A line settled in its meaning or text leav
 - ਅਕਥ ਕਹਾਣੀ: the story "that cannot be told" (1055.1, 1188.1, 1199.3, 1234.1) and "of the One who cannot be told" (1166.1, 1219.5).
 - ਗੁਰਮੁਖਿ in one phrase as "the Gurmukh" and as "through the Guru" (ਗੁਰਮੁਖਿ ਏਕੋ ਜਾਤਾ, ਗੁਰਮੁਖਿ ਵਿਰਲੈ, ਗੁਰਮੁਖਿ ਮੰਨਿ ਵਸਾਈ), as our meanings of the lines have it.
 - ਸੇ ਜਨ, ਤਿਨ ਜਨ: "those servants" in some lines and "those" in others.
+
+## guru-granth-sahib, the entries that held two meanings
+
+- ਅੰਧ ਕੂਪ: "dark well" in some lines of ours, "blind well" in others.
+- ਇਤ ਊਤ with ਡੋਲੈ: "neither here nor hereafter" at 837.1, "this way or that" at 848.1, 1121.5 and 1227.2.
+- 425.1, 106.3 "the Hukam of the One", 948.2 "his one Hukam": one phrase.
+- 1418.1 ਕਰਾਂ ਉਪਰਿ: ours is "at every moment"; no number of ਉਪਰਿ says it.
+- 1272.5, 1186.5 ਏਕ ਰੰਗਿ and 216.2 ਏਕ ਰੂਪ: "one" and "of the One" in our two languages.
+- 1130.1 ਏਕ, 251.8 ਆਪਨ, 604.3 ਆਪੇ, 951.5 ਕੋਇ, 1083.1 and 1084.1 ਕਰਿ: left out of our meaning; the sense stands.
+- ਕਾਮਣੀ has one entry (the soul as the bride) beside ਕਾਮਣਿ, which has two: its places are to be read.
 
 ## manas, words marked across the whole work
 

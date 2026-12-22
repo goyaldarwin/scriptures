@@ -8,7 +8,7 @@ The works on the shelf are brought to one standard before new works join them: a
 | | Work | Size | Needs first |
 |---|---|---|---|
 | 1 | **The Mahābhārata's doubted words read on the printed page** (`docs/reviews/mahabharata-lines.md`): scans named in its `reconciliation.md` | about 70 verses | |
-| 2 | **Words marked with the meaning they have:** the entries of Sri Guru Granth Sahib that hold two meanings, numbered and their places marked (the list in `docs/reviews/word-marks-lines.md`), then the Mahābhārata | `docs/PENDING.md` | |
+| 2 | **Words marked with the meaning they have:** the Mahābhārata, then the Śrīmad Bhāgavata, the Śiva Purāṇa and the Rāmāyaṇa | `docs/PENDING.md` | |
 | 3 | **The rules by task** (`docs/playbook/`): each rule a check can hold is held by one, and the written rule shrinks to a line | `docs/reviews/rules-to-hold.md` | |
 | 4 | **Our meanings, Hindi and English:** the Vālmīki Rāmāyaṇa | 23,701 verses | a sample the owner approves |
 | 5 | **Our meanings, Hindi and English:** the Śrīmad Bhāgavata, whose only English is Tagare's (Motilal Banarsidass), shown without permission | 14,945 verses | a sample |
