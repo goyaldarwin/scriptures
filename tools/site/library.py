@@ -168,12 +168,21 @@ def check_hard(LANGS, seen):
     for lang, dead in hard_words.unreached(verse).items():
         _need(not dead, f"glossary/{lang}.json (or a work's glossary/{lang}.json): hard entries no word of our meanings reaches and no verse has: {dead[:8]}: the meaning spells the word otherwise (fix the key), or no longer has it (remove the entry)")
 
+def unheard(confirmed, s):
+    """The verses whose confirmed start (confirmed.json: {video: {verse: start or [start, end]}}) is not the published one."""
+    at = lambda k: (s['tracks'][s['at'][k][0]]['yt'], s['at'][k][1]) if k in s['at'] else (None, 0)
+    return [k for yt, m in confirmed.items() for k, v in m.items() if not k.endswith('.end')
+            and not (at(k)[0] == yt and abs(at(k)[1] - (v[0] if isinstance(v, list) else v)) < .02)]
+
 def check_work(lib, leaf, LANGS):
     path = leaf.get('path'); wp = os.path.join(lib, path or '', 'work.json')
     _need(path and os.path.exists(wp), f"shelf: {leaf['id']} → path {path!r} has no work.json")
     w = json.load(open(wp)); name = path
     _need(w.get('id') == leaf['work'], f"{name}: work.json id {w.get('id')!r} ≠ shelf work {leaf['work']!r}")
     items = w['items']; ids = [x['id'] for x in items]; ID = set(ids)
+    # a chaupai is at most two lines, each ending in its danda: a line that ends without one was broken in two by a print or a page
+    bad = [x['id'] for x in items if x['y'] == 'cau' and (len(x['v']) > 2 or any(l.rstrip()[-1:] not in ('।', '॥') for l in x['v']))]
+    _need(not bad, f"{name}: a chaupai is one or two lines, each closed by its danda: {bad[:5]}")
     # an āratī's verse has no comma (its printed sources' commas are not kept: a pause within a line is a space, the owner)
     # a name's one spelling (tools/text/names.json): in the verses, titles, labels, the shelf entry and our meanings
     for N in NAMES['names']:
@@ -382,6 +391,10 @@ def check_work(lib, leaf, LANGS):
         _need(not out, f"{where}: verses timed outside their recording's first..last (the player would loop on them): {out[:5]}")
         _need(all(k in s['at'] for k in s.get('to_hear', [])), f"{where}: to_hear lists verses without a time")
         _need(all(k in s['at'] for k in s.get('filled', [])), f"{where}: filled lists verses without a time")
+        # the owner's times are published exactly as sent (tools/audio/METHOD.md: his times always win)
+        cf = os.path.join(WORKS, w['id'], 'audio', sid, 'confirmed.json')
+        if os.path.exists(cf):
+            bad = unheard(json.load(open(cf)), s); _need(not bad, f"{where}: {len(bad)} starts the owner confirmed are not published as he sent them: {bad[:4]}")
         if s.get('status') == 'hidden': continue   # kept in the library, not offered to the reader (source.json "status": "hidden")
         src['au'].append({'id': sid, 'file': 'audio/' + sid, 'title': s['title'], 'order': s.get('order', 100), 'status': s.get('status', 'published')})
     for k in src:

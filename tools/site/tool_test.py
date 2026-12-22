@@ -299,18 +299,46 @@ def notes_and_commentaries():
             bad = [n for n in F.done() if not F.check(n, final=True, quiet=True)]
             check(f'{w}: every note in {d}/ has its facts, each with a source and checked', not bad, str(bad))
 
+def numbers_keep_their_meaning():
+    """docs/PLAYBOOK.md §5: a meaning is numbered once and for all; the marks name it (history_check.py → moved)."""
+    import history_check as h
+    old = {'senses': [{'id': 1, 'hi': 'हाथ', 'en': 'hand'}, {'id': 2, 'hi': 'किरण', 'en': 'ray'}]}
+    swapped = {'senses': [{'id': 1, 'hi': 'किरण', 'en': 'ray'}, {'id': 2, 'hi': 'हाथ', 'en': 'hand'}]}
+    reworded = {'senses': [{'id': 1, 'hi': 'हाथ, भुजा', 'en': 'hand, arm'}, {'id': 2, 'hi': 'किरण', 'en': 'ray of light'}, {'id': 3, 'hi': 'का', 'en': 'of'}]}
+    joined = {'senses': [{'id': 1, 'hi': 'हाथ', 'en': 'hand'}]}
+    check('two meanings that change numbers are refused', h.moved(old, swapped) == [1, 2])
+    check('a meaning worded better, a new one and two joined pass', h.moved(old, reworded) == h.moved(old, joined) == [])
+
+def owners_times_published():
+    """tools/audio/METHOD.md: the owner's times win; library.py refuses a published start that is not his."""
+    import library
+    s = {'tracks': [{'yt': 'a'}, {'yt': 'b'}], 'at': {'1': [0, 5.0], '2': [1, 7.5, 9]}}
+    check('confirmed starts published as sent pass', library.unheard({'a': {'1': 5.0}, 'b': {'2': [7.5, 9], '2.end': 9}}, s) == [])
+    check('a confirmed start that moved, went to another video or is missing is refused', library.unheard({'a': {'1': 5.4, '2': 7.5, '3': 1}}, s) == ['1', '2', '3'])
+
+def workflows():
+    """docs/PLAYBOOK.md §8, §10: long runs leave room for the other jobs, and the relay is tested before it is deployed."""
+    import re
+    for f in sorted(glob.glob(os.path.join(REPO, '.github', 'workflows', '*.yml'))):
+        t = open(f, encoding='utf-8').read()
+        if re.search(r'^\s+matrix:', t, re.M): check(f'{os.path.basename(f)}: its parallel jobs are capped at 14', all(int(n) <= 14 for n in re.findall(r'max-parallel: *(\d+)', t)) and len(re.findall(r'max-parallel:', t)) == len(re.findall(r'^\s+matrix:', t, re.M)))
+    g = open(os.path.join(REPO, '.github', 'workflows', 'group.yml'), encoding='utf-8').read()
+    check('the relay is tested before it is deployed', 0 < g.find('node tools/group/test.mjs') < g.find('wrangler@4 deploy'))
+
 def one_owner():
     """docs/START-HERE.md says which document owns what (docs/PLAYBOOK.md §10): none is left out, and no pointer leads nowhere."""
     table = open(os.path.join(REPO, 'docs', 'START-HERE.md'), encoding='utf-8').read().split('## Two repositories')[0]
     names = [f'docs/{x}' + ('/' if os.path.isdir(os.path.join(REPO, 'docs', x)) else '') for x in sorted(os.listdir(os.path.join(REPO, 'docs')))]
     lost = [n for n in names if f'`{n}`' not in table and n not in ('docs/START-HERE.md', 'docs/store/')]   # docs/store/: the listings, docs/APPS.md
     check('every document has its place in the owners\' table', not lost, ', '.join(lost))
+    pb = open(os.path.join(REPO, 'docs', 'PLAYBOOK.md'), encoding='utf-8').read(); files = sorted(os.listdir(os.path.join(REPO, 'docs', 'playbook')))
+    lost = [f for f in files if f'`docs/playbook/{f}`' not in pb]; check("every section of the playbook is named on docs/PLAYBOOK.md", not lost, ', '.join(lost))
     gone = []
-    for p in ['README.md', 'CLAUDE.md'] + [f'docs/{x}.md' for x in ('START-HERE', 'MEANINGS', 'PLAYBOOK', 'HOW-TO', 'LIBRARY', 'GLOSSARY', 'ROADMAP', 'APPS')] + ['tools/meanings/style.md', 'tools/audio/README.md', 'tools/README.md']:
+    for p in ['README.md', 'CLAUDE.md'] + [f'docs/{x}.md' for x in ('START-HERE', 'MEANINGS', 'PLAYBOOK', 'HOW-TO', 'LIBRARY', 'GLOSSARY', 'ROADMAP', 'APPS')] + [f'docs/playbook/{f}' for f in files] + ['tools/meanings/style.md', 'tools/audio/README.md', 'tools/README.md']:
         for m in re.findall(r'`((?:docs|tools)/[\w./-]+\.(?:md|py|json|js))`', open(os.path.join(REPO, p), encoding='utf-8').read()):
             if not os.path.exists(os.path.join(REPO, m)) and not m.startswith('docs/reviews/dictionary-doubts') and m != 'tools/site/breaking.json': gone.append(f'{p}: {m}')   # files that are there only while they hold something
     check('every file the documents name exists', not gone, '; '.join(gone[:5]))
 
 if __name__ == '__main__':
-    notes_and_commentaries(); summaries(); alignment_job(); alignment_job_layout(); sparse_scripts(); meaning_files(); named_numbers(); one_word(); writers_names(); repair_by_rhythm(); voice_gaps(); hear_list(); unsung_untimed(); no_merge_marks(); fixed_texts(); one_owner()
+    notes_and_commentaries(); summaries(); alignment_job(); alignment_job_layout(); sparse_scripts(); meaning_files(); named_numbers(); one_word(); writers_names(); repair_by_rhythm(); voice_gaps(); hear_list(); unsung_untimed(); no_merge_marks(); fixed_texts(); numbers_keep_their_meaning(); owners_times_published(); workflows(); one_owner()
     print(f'{"all tool tests passed" if not BAD else str(len(BAD)) + " tool tests FAILED"}'); sys.exit(1 if BAD else 0)

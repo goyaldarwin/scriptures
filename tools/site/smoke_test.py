@@ -53,17 +53,22 @@ async def main():
             await pg.evaluate("history.back()"); await pg.wait_for_function("!document.querySelector('#reader').classList.contains('on')", timeout=10000)
         # a work loaded by part, in this release and in the previous one
         tmp = tempfile.mkdtemp(); lib, path = split_fixture.make(tmp); srv2 = split_fixture.serve(lib, path); url2 = f'http://127.0.0.1:{srv2.server_address[1]}/'
-        old = subprocess.run(['git', 'show', 'origin/main:app/app.js'], cwd=ROOT, capture_output=True, text=True)   # the built app, as phones have it (it carries its strings, STR)
+        # the previous release: on a pull request main as it stands; on main itself the commit before the push (check.yml: PREVIOUS)
+        prev = os.environ.get('PREVIOUS') or 'origin/main'
+        old = subprocess.run(['git', 'show', f'{prev}:app/app.js'], cwd=ROOT, capture_output=True, text=True)   # the built app, as phones have it (it carries its strings, STR)
         # a phone with the previous release cached has its page too (index.html is in the service worker's core): the previous
         # app.js runs with the previous page, never with this one's elements
-        oldp = subprocess.run(['git', 'show', 'origin/main:index.html'], cwd=ROOT, capture_output=True, text=True)
+        oldp = subprocess.run(['git', 'show', f'{prev}:index.html'], cwd=ROOT, capture_output=True, text=True)
         for label, js in (('this release', None), ('the previous release', old.stdout if old.returncode == 0 else None)):
             # a release the owner declares breaking names the one app.js it breaks with (tools/site/breaking.json: its SHA-256 and why);
             # only that app is let off, so the next release is held to this one again without anyone switching anything back
             bk = os.path.join(ROOT, 'tools', 'site', 'breaking.json')
             if label != 'this release' and js is not None and os.path.exists(bk) and json.load(open(bk, encoding='utf-8'))['previous_app_sha256'] == hashlib.sha256(js.encode('utf-8')).hexdigest():
                 print('split work, previous release: this release is declared breaking with it (tools/site/breaking.json); skipped'); continue
-            if label != 'this release' and js is None: print('split work, previous release: origin/main is not here; skipped'); continue
+            if label != 'this release' and js is None:
+                if os.environ.get('CI'): print(f'FAIL split work, previous release: {prev} is not here, so a phone with the previous release was not tested'); ok = False
+                else: print(f'split work, previous release: {prev} is not here; skipped')
+                continue
             cx = await b.new_context(viewport={'width': 390, 'height': 844}); sp = await cx.new_page(); e2 = []
             sp.on('pageerror', lambda e: e2.append(str(e))); await sp.add_init_script('window.__SALUTE_MS = 0')
             if js is not None:

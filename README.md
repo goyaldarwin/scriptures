@@ -25,7 +25,8 @@ apps/                                the Android app (docs/APPS.md)
 docs/
   START-HERE.md                      resume the project in a new session: which document owns what, the two repositories
   GLOSSARY.md                        one word for one thing
-  PLAYBOOK.md                        the owner's preferences and rules
+  PLAYBOOK.md                        the principles, and which rules a task needs
+  playbook/                          the owner's preferences and rules, a file a section
   MEANINGS.md                        what we write under a verse: rules, process and briefs
   HOW-TO.md                          add a work, a meaning source or a reciter; fix text; change the app
   LIBRARY.md                         the data format and its rules

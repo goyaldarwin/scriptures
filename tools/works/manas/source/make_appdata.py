@@ -68,7 +68,7 @@ for r in er:
 FX=json.load(open('text_fixes.json')); nf=0
 for d in out:
     for a,b in FX.get(d['id'],[]):
-        nv=[l.replace(a,b) for l in d['v']]
+        nv='\n'.join(d['v']).replace(a,b).split('\n')   # a line the print broke in two is joined by a fix too
         if nv==d['v']: print('FIX NOT APPLIED',d['id'],a)
         else: nf+=1
         d['v']=nv
