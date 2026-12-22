@@ -57,6 +57,7 @@ library/ ─ tools/site/build.py (checks everything first) ─► index.html, ap
 
 ## For a session to settle (PLAYBOOK §2: decide, never leave doubts for the owner)
 - `docs/reviews/word-marks-lines.md`: lines whose two languages take a word differently, or leave it out, found while marking the words.
+- `docs/reviews/shiva-purana-lines.md`: points the readers of the whole Śiva Purāṇa left open.
 - A new work's or kāṇḍa's doubts go to `docs/reviews/` and are settled before its pull request is merged.
 
 ## Waiting for the owner
