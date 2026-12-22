@@ -1,0 +1,1396 @@
+{
+ "blind": {
+  "all": {
+   "read": 2188,
+   "wrong": 2,
+   "weak": 31,
+   "wrong_from": 0.0003,
+   "wrong_to": 0.0033
+  },
+  "ramdev-chalisa": {
+   "read": 10,
+   "wrong": 1,
+   "weak": 6,
+   "wrong_from": 0.0179,
+   "wrong_to": 0.4042
+  },
+  "shiva-purana": {
+   "read": 226,
+   "wrong": 1,
+   "weak": 4,
+   "wrong_from": 0.0008,
+   "wrong_to": 0.0246
+  },
+  "aditya-hridayam": {
+   "read": 8,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3244
+  },
+  "ahoi-aarti": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "aitareya-upanishad": {
+   "read": 9,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.2992
+  },
+  "ambe-aarti": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "annapurna-aarti": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "annapurna-chalisa": {
+   "read": 10,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.2775
+  },
+  "baba-gangaram-aarti": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "baba-gangaram-chalisa": {
+   "read": 10,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.2775
+  },
+  "badrinath-aarti": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "bagalamukhi-aarti": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "bagalamukhi-chalisa": {
+   "read": 10,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.2775
+  },
+  "bajrang-baan": {
+   "read": 8,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3244
+  },
+  "balaji-aarti": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "balaji-chalisa": {
+   "read": 10,
+   "wrong": 0,
+   "weak": 1,
+   "wrong_from": 0,
+   "wrong_to": 0.2775
+  },
+  "banke-bihari-aarti": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "batuk-bhairav-aarti": {
+   "read": 5,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.4345
+  },
+  "batuk-bhairav-chalisa": {
+   "read": 10,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.2775
+  },
+  "bhagavad-gita": {
+   "read": 39,
+   "wrong": 0,
+   "weak": 2,
+   "wrong_from": 0,
+   "wrong_to": 0.0897
+  },
+  "bhagirath-nandini-aarti": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "bhairav-aarti": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "bhairav-chalisa": {
+   "read": 9,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.2992
+  },
+  "bhaja-govindam": {
+   "read": 7,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3543
+  },
+  "bhu-suktam": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "bilvashtakam": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "brahma-aarti": {
+   "read": 5,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.4345
+  },
+  "brahma-chalisa": {
+   "read": 11,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0.0,
+   "wrong_to": 0.2588
+  },
+  "brahmacharini-aarti": {
+   "read": 5,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.4345
+  },
+  "brihadaranyaka-upanishad": {
+   "read": 30,
+   "wrong": 0,
+   "weak": 1,
+   "wrong_from": 0,
+   "wrong_to": 0.1135
+  },
+  "brihaspati-aarti": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "chandogya-upanishad": {
+   "read": 37,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.0941
+  },
+  "chandraghanta-aarti": {
+   "read": 5,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.4345
+  },
+  "chitragupta-aarti": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "dhanvantari-aarti": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "durga-aarti": {
+   "read": 4,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.4899
+  },
+  "durga-chalisa": {
+   "read": 9,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.2992
+  },
+  "durga-saptashati": {
+   "read": 43,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.082
+  },
+  "durga-suktam": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "ekadashi-aarti": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "gajvadan-vinayak-aarti": {
+   "read": 4,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.4899
+  },
+  "ganesh-aarti": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "ganesha-chalisa": {
+   "read": 10,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.2775
+  },
+  "ganga-aarti": {
+   "read": 5,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.4345
+  },
+  "ganga-chalisa": {
+   "read": 10,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.2775
+  },
+  "gangadhar-aarti": {
+   "read": 5,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.4345
+  },
+  "ganpati-seva-aarti": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "gau-mata-aarti": {
+   "read": 5,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.4345
+  },
+  "gayatri-aarti": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "gayatri-chalisa": {
+   "read": 10,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.2775
+  },
+  "giridhari-aarti": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "giriraj-aarti": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "giriraj-chalisa": {
+   "read": 10,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.2775
+  },
+  "gita-aarti": {
+   "read": 5,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.4345
+  },
+  "gita-chalisa": {
+   "read": 9,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.2992
+  },
+  "gopal-chalisa": {
+   "read": 10,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.2775
+  },
+  "gorakhnath-aarti": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "gorakhnath-chalisa": {
+   "read": 10,
+   "wrong": 0,
+   "weak": 1,
+   "wrong_from": 0,
+   "wrong_to": 0.2775
+  },
+  "govardhan-aarti": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "guru-granth-sahib": {
+   "read": 110,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.0337
+  },
+  "har-har-mahadev-aarti": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "isha-upanishad": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "jagdish-aarti": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "jagjanani-aarti": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "jaharveer-aarti": {
+   "read": 5,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.4345
+  },
+  "jaharveer-chalisa": {
+   "read": 11,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0.0,
+   "wrong_to": 0.2588
+  },
+  "jai-shani-deva-aarti": {
+   "read": 4,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.4899
+  },
+  "janaki-aarti": {
+   "read": 4,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.4899
+  },
+  "janakinath-aarti": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "japji-sahib": {
+   "read": 10,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.2775
+  },
+  "kailashvasi-aarti": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "kalaratri-aarti": {
+   "read": 5,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.4345
+  },
+  "kali-chalisa": {
+   "read": 11,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0.0,
+   "wrong_to": 0.2588
+  },
+  "katha-upanishad": {
+   "read": 16,
+   "wrong": 0,
+   "weak": 1,
+   "wrong_from": 0,
+   "wrong_to": 0.1936
+  },
+  "katyayani-aarti": {
+   "read": 4,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.4899
+  },
+  "kena-upanishad": {
+   "read": 9,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.2992
+  },
+  "khatu-shyam-aarti": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 1,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "khatu-shyam-chalisa": {
+   "read": 10,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.2775
+  },
+  "krishna-chalisa": {
+   "read": 10,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.2775
+  },
+  "krishna-kanhaiya-aarti": {
+   "read": 5,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.4345
+  },
+  "kuber-aarti": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "kuber-chalisa": {
+   "read": 10,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.2775
+  },
+  "kunj-bihari-aarti": {
+   "read": 5,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.4345
+  },
+  "kushmanda-aarti": {
+   "read": 5,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.4345
+  },
+  "lakshmi-aarti": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "lakshmi-chalisa": {
+   "read": 10,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.2775
+  },
+  "lakshmi-narayan-aarti": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "lalita-aarti": {
+   "read": 5,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.4345
+  },
+  "lalita-chalisa": {
+   "read": 10,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.2775
+  },
+  "mahabharata": {
+   "read": 227,
+   "wrong": 0,
+   "weak": 6,
+   "wrong_from": 0,
+   "wrong_to": 0.0166
+  },
+  "mahagauri-aarti": {
+   "read": 5,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.4345
+  },
+  "mahakali-aarti": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "mahakali-chalisa": {
+   "read": 10,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.2775
+  },
+  "mahalakshmi-chalisa": {
+   "read": 10,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.2775
+  },
+  "mahavir-aarti": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "mahavir-chalisa": {
+   "read": 8,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3244
+  },
+  "manas": {
+   "read": 114,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.0326
+  },
+  "mandukya-upanishad": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "mangal-murti-hanuman-aarti": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 1,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "mangalmay-ganesha-chalisa": {
+   "read": 10,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.2775
+  },
+  "medha-suktam": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 1,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "mundaka-upanishad": {
+   "read": 12,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.2425
+  },
+  "narasimha-chalisa": {
+   "read": 10,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.2775
+  },
+  "narayana-suktam": {
+   "read": 5,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.4345
+  },
+  "narayana-upanishad": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "narmada-aarti": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "narmada-chalisa": {
+   "read": 10,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.2775
+  },
+  "narsingh-aarti": {
+   "read": 4,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.4899
+  },
+  "narsingh-kunwar-aarti": {
+   "read": 4,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.4899
+  },
+  "nasadiya-suktam": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 1,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "natvar-aarti": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "navagraha-chalisa": {
+   "read": 10,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.2775
+  },
+  "neela-suktam": {
+   "read": 5,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.4345
+  },
+  "parashuram-aarti": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "parashurama-chalisa": {
+   "read": 10,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.2775
+  },
+  "parvati-aarti": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "parvati-chalisa": {
+   "read": 10,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.2775
+  },
+  "pavansut-hanuman-aarti": {
+   "read": 5,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.4345
+  },
+  "pitar-aarti": {
+   "read": 5,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.4345
+  },
+  "pitar-chalisa": {
+   "read": 10,
+   "wrong": 0,
+   "weak": 1,
+   "wrong_from": 0,
+   "wrong_to": 0.2775
+  },
+  "prashna-upanishad": {
+   "read": 13,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.2281
+  },
+  "pretraj-aarti": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "pretraj-chalisa": {
+   "read": 10,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.2775
+  },
+  "purusha-suktam": {
+   "read": 8,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3244
+  },
+  "purushottam-aarti": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "radha-chalisa": {
+   "read": 10,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.2775
+  },
+  "raghuvar-aarti": {
+   "read": 5,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.4345
+  },
+  "ram-chalisa": {
+   "read": 10,
+   "wrong": 0,
+   "weak": 1,
+   "wrong_from": 0,
+   "wrong_to": 0.2775
+  },
+  "ram-raghupati-aarti": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "ram-raghuvir-aarti": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "ramayan-aarti": {
+   "read": 5,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.4345
+  },
+  "ramdev-aarti": {
+   "read": 5,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.4345
+  },
+  "ramlala-aarti": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 1,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "ramraksha": {
+   "read": 9,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.2992
+  },
+  "rani-sati-aarti": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "rani-sati-chalisa": {
+   "read": 10,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.2775
+  },
+  "ravidas-aarti": {
+   "read": 5,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.4345
+  },
+  "ravidas-chalisa": {
+   "read": 10,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.2775
+  },
+  "sai-chalisa": {
+   "read": 15,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.2039
+  },
+  "sai-guruvar-aarti": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "samana-suktam": {
+   "read": 4,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.4899
+  },
+  "sannyasa-suktam": {
+   "read": 4,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.4899
+  },
+  "santoshi-aarti": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "santoshi-chalisa": {
+   "read": 10,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.2775
+  },
+  "saraswati-aarti": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "saraswati-chalisa": {
+   "read": 10,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.2775
+  },
+  "sathya-sai-ashtottara": {
+   "read": 16,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.1936
+  },
+  "satyanarayan-aarti": {
+   "read": 5,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.4345
+  },
+  "shailputri-aarti": {
+   "read": 5,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.4345
+  },
+  "shakambhari-aarti": {
+   "read": 5,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.4345
+  },
+  "shakambhari-chalisa": {
+   "read": 11,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0.0,
+   "wrong_to": 0.2588
+  },
+  "shani-chalisa": {
+   "read": 9,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.2992
+  },
+  "shanidev-aarti": {
+   "read": 5,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.4345
+  },
+  "shanishchar-chalisa": {
+   "read": 10,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.2775
+  },
+  "shankar-aarti": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "sharda-aarti": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "sharda-chalisa": {
+   "read": 10,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.2775
+  },
+  "shirdi-sai-dhoop-aarti": {
+   "read": 12,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.2425
+  },
+  "shitala-aarti": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "shitala-chalisa": {
+   "read": 10,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.2775
+  },
+  "shiv-aarti": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "shiv-chalisa": {
+   "read": 10,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.2775
+  },
+  "shri-ramchandra-kripalu": {
+   "read": 4,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.4899
+  },
+  "shri-rudram": {
+   "read": 28,
+   "wrong": 0,
+   "weak": 2,
+   "wrong_from": 0,
+   "wrong_to": 0.1206
+  },
+  "shri-suktam": {
+   "read": 9,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.2992
+  },
+  "siddhidatri-aarti": {
+   "read": 5,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.4345
+  },
+  "sita-aarti": {
+   "read": 3,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.5615
+  },
+  "sitaram-aarti": {
+   "read": 5,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.4345
+  },
+  "skandamata-aarti": {
+   "read": 5,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.4345
+  },
+  "sukhmani-sahib": {
+   "read": 21,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.1546
+  },
+  "sundarkand": {
+   "read": 11,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0.0,
+   "wrong_to": 0.2588
+  },
+  "surya-aarti": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "surya-chalisa": {
+   "read": 10,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.2775
+  },
+  "taittiriya-upanishad": {
+   "read": 10,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.2775
+  },
+  "tulsi-aarti": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "tulsi-chalisa": {
+   "read": 10,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.2775
+  },
+  "vaishno-devi-aarti": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "vaishno-devi-chalisa": {
+   "read": 10,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.2775
+  },
+  "vindhyeshwari-aarti": {
+   "read": 5,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.4345
+  },
+  "vindhyeshwari-chalisa": {
+   "read": 9,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.2992
+  },
+  "vishnu-chalisa": {
+   "read": 10,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.2775
+  },
+  "vishnu-sahasranama": {
+   "read": 20,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.1611
+  },
+  "vishwakarma-aarti": {
+   "read": 4,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.4899
+  },
+  "vishwakarma-chalisa": {
+   "read": 10,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.2775
+  },
+  "vrishbhanu-lali-aarti": {
+   "read": 5,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.4345
+  },
+  "vrishbhanu-suta-aarti": {
+   "read": 5,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.4345
+  },
+  "yamuna-aarti": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "yashoda-lala-aarti": {
+   "read": 4,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.4899
+  },
+  "yugal-kishor-aarti": {
+   "read": 6,
+   "wrong": 0,
+   "weak": 0,
+   "wrong_from": 0,
+   "wrong_to": 0.3903
+  },
+  "planted": {
+   "wrong": 58,
+   "weak": 2
+  }
+ },
+ "teachers": {
+  "all": {
+   "read": 1430,
+   "wrong": 13,
+   "weak": 29,
+   "wrong_from": 0.0053,
+   "wrong_to": 0.0155
+  },
+  "shiva-purana": {
+   "read": 350,
+   "wrong": 10,
+   "weak": 11,
+   "wrong_from": 0.0156,
+   "wrong_to": 0.0518
+  },
+  "mahabharata": {
+   "read": 350,
+   "wrong": 2,
+   "weak": 6,
+   "wrong_from": 0.0016,
+   "wrong_to": 0.0206
+  },
+  "guru-granth-sahib": {
+   "read": 250,
+   "wrong": 1,
+   "weak": 4,
+   "wrong_from": 0.0007,
+   "wrong_to": 0.0223
+  },
+  "manas": {
+   "read": 200,
+   "wrong": 0,
+   "weak": 4,
+   "wrong_from": 0,
+   "wrong_to": 0.0188
+  },
+  "bhagavad-gita": {
+   "read": 120,
+   "wrong": 0,
+   "weak": 2,
+   "wrong_from": 0,
+   "wrong_to": 0.031
+  },
+  "durga-saptashati": {
+   "read": 120,
+   "wrong": 0,
+   "weak": 1,
+   "wrong_from": 0,
+   "wrong_to": 0.031
+  },
+  "sukhmani-sahib": {
+   "read": 40,
+   "wrong": 0,
+   "weak": 1,
+   "wrong_from": 0,
+   "wrong_to": 0.0876
+  }
+ }
+}

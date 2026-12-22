@@ -127,8 +127,9 @@ Every meaning went through several readers, but only a sample read blind says ho
 1. The dictionaries and commentaries: step 0 of the sections above. `accuracy.py sample OUT --seed N` (a new seed for a new round): more verses from a bigger work, at least six from each.
 2. **Mistakes put in on purpose:** one agent writes about sixty, of every kind the reader's brief calls wrong, some plain and some fine, into a plants file, and `accuracy.py plant` puts them in. No reader is told which.
 3. A reader for each batch (`tools/meanings/briefs/accuracy-reader.md`), then for its findings a judge who is another agent (`accuracy-judge.md`).
-4. `accuracy.py score OUT --json docs/reviews/accuracy.json`: the share wrong in each work with its 95% range, and the share of planted mistakes found, by which the real number is higher. A small work's sample says little by itself: read its shelf together.
-5. **Repair:** the session reads every judged "wrong" itself and corrects it (`docs/MEANINGS.md`, "When the owner finds a fault in one verse": the verse, then the rule and the brief, then the same fault elsewhere). A work whose range reaches past 3% wrong is read whole again, the highest first.
+4. **Beside the teachers:** `accuracy.py teachers OUT2 --works <work>:<verses>,…` for every work that carries a human teacher's meaning, a reader a file (`accuracy-teachers.md`). It finds more than the blind reading, because readers of one kind pass over the same mistake; where the two disagree, believe this one.
+5. `accuracy.py score OUT --json docs/reviews/accuracy.json`, and the same for `OUT2`: the share wrong in each work with its 95% range, and the share of planted mistakes found, by which the real number is higher. A small work's sample says little by itself: read its shelf together.
+6. **Repair:** the session reads every judged "wrong" itself and corrects it (`docs/MEANINGS.md`, "When the owner finds a fault in one verse": the verse, then the rule and the brief, then the same fault elsewhere). A work whose range reaches past 3% wrong is read whole again, the highest first.
 
 ## Add the Punjabi sense to the Gurbani word meanings (`library/glossary/pa.json`)
 Every entry has `pa` beside `hi` and `en`, for each of its meanings. The batches show and take the meanings joined by " / ", in the same order in each language. For new words:

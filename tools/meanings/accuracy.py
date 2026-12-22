@@ -9,9 +9,15 @@
     python3 tools/meanings/accuracy.py plant OUT_DIR PLANTS.json
         Mistakes put in on purpose, {"NN/k": {"<lang>": "the meaning, made wrong", "what": "…"}}, written into the ours
         files: how many of them the readers find says how many real mistakes they pass over. Kept in OUT_DIR/planted.json.
+    python3 tools/meanings/accuracy.py teachers OUT_DIR --works manas:200,shiva-purana:350 [--seed 1] [--data CHECKOUT]
+        The other way round: verses of ours beside those of the human teachers the library carries (the copied meanings, the
+        Faridkot Teeka, and the Darpan from a scriptures-data checkout), OUT_DIR/NNN.md, for a reader who works out every
+        difference from the words (briefs/accuracy-teachers.md) into NNN.found.json. Readers of one kind can share a blind
+        spot; a teacher does not share it. OUT_DIR is another folder than the sample's, outside the repository.
     python3 tools/meanings/accuracy.py score OUT_DIR [--json FILE]
         From NN.read.json, and where a judge has read a finding NN.judged.json: per work and in all, verses read, wrong,
-        weak, the 95% range of the share wrong, and the share of planted mistakes found.
+        weak, the 95% range of the share wrong, and the share of planted mistakes found; or, of a teachers' folder, the same
+        from NNN.found.json. In FILE each kind keeps its own part, "blind" and "teachers".
 
 NN.read.json, one entry a verse: {"k": {"mine": "the reader's own reading, written before ours was opened", "verdict":
 "right" | "weak" | "wrong", "lang": ["hi", "en"], "why": "…", "should": "…"}}. NN.judged.json: {"k": {"verdict": …, "why": …}}.
@@ -48,6 +54,24 @@ def sample(a):
     dump(f'{a.out}/key.json', key); c = collections.Counter(v[0] for v in key.values())
     print(len(rows), 'verses of', len(c), 'works,', (len(rows) + SIZE - 1) // SIZE, 'batches; most:', c.most_common(6))
 
+def teachers(a):
+    os.makedirs(a.out, exist_ok=True); rnd = random.Random(a.seed); key, n = {}, 0
+    darpan = next((d['m'] for f in glob.glob(f'{a.data}/sikhism/gurbani/guru-granth-sahib/personal/*/*.json') for d in [J(f)] if d.get('kind') == 'scriptures-source'), {}) if a.data else {}
+    for part in a.works.split(','):
+        wid, many = part.split(':'); w, ours, can = work(wid); I = w['items']; path = J(f'{R}/tools/works/{wid}/work.json')['path']
+        T = {os.path.basename(p)[:-5]: jsonio.read_meanings(p)['m'] for p in sorted(glob.glob(f'{R}/library/{path}/meanings/*.json') + glob.glob(f'{R}/library/{path}/commentary/pa-faridkot.json')) if not p.endswith('-scriptures.json')}
+        if wid == 'guru-granth-sahib' and darpan: T['pa-darpan'] = darpan
+        can = [k for k in can if any((t.get(I[k]['id']) or [''])[0] for t in T.values())]
+        pick = sorted(rnd.sample(can, min(int(many), len(can)))); size = SIZE if max((len(I[k]['v']) for k in pick), default=0) < 12 else SIZE // 3   # a shabad is long
+        for b in range(0, len(pick), size):
+            n += 1; L = [f"# {n:03d}: {w['title']['en']} ({wid})", '']
+            for j, k in enumerate(pick[b:b + size], 1):
+                x = I[k]; key[f'{n:03d}/{j}'] = [wid, x['id']]
+                L += [f"## {j} · {x['id']}"] + ['    ' + l for l in x['v']] + [f'- OURS {lg}: {m[x["id"]][0]}' for lg, m in ours.items() if m.get(x['id'])] + [f'- TEACHER {t}: {m[x["id"]][0]}' for t, m in T.items() if (m.get(x['id']) or [''])[0]] + ['']
+            open(f'{a.out}/{n:03d}.md', 'w', encoding='utf-8').write('\n'.join(L))
+        print(wid, len(pick), 'verses beside', ', '.join(T))
+    dump(f'{a.out}/key.json', key); print(len(key), 'verses,', n, 'files')
+
 def plant(a):
     P = J(a.file); key = J(f'{a.out}/key.json')
     for at, p in P.items():
@@ -69,6 +93,11 @@ def score(a):
     for e in ('read', 'judged'):
         for f in sorted(glob.glob(f'{a.out}/*.{e}.json')):
             for k, r in J(f).items(): got.setdefault(f"{os.path.basename(f).split('.')[0]}/{k}", {}).update(r)
+    side = 'blind'
+    for f in sorted(glob.glob(f'{a.out}/*.found.json')):   # beside the teachers: a verse without a line has no difference
+        side = 'teachers'; n = os.path.basename(f)[:3]; F = J(f)
+        for at in key:
+            if at.startswith(n + '/'): v = (F.get(at.split('/')[1]) or {}).get('verdict', 'right'); got[at] = {'verdict': v[5:] if v.startswith('ours ') else 'right'}
     T = collections.defaultdict(collections.Counter); found = collections.Counter()
     for at, r in got.items():
         if at in planted: found[r['verdict']] += 1; continue   # not our meaning, so not counted for the work
@@ -80,9 +109,10 @@ def score(a):
     if planted: n = sum(found.values()); print(f"planted: {n} read, found {found['wrong']} as wrong, {found['weak']} as weak, {found['right']} passed over"); out['planted'] = dict(found)
     left = [k for k in key if k not in got]
     if left: print(len(left), 'verses not read yet')
-    if a.json: dump(a.json, out)
+    if a.json: dump(a.json, {**(J(a.json) if os.path.exists(a.json) else {}), side: out})
 
 ap = argparse.ArgumentParser(); sp = ap.add_subparsers(dest='cmd', required=True)
 p = sp.add_parser('sample'); p.add_argument('out'); p.add_argument('--seed', type=int, default=1); p.add_argument('--works')
+p = sp.add_parser('teachers'); p.add_argument('out'); p.add_argument('--works', required=True); p.add_argument('--seed', type=int, default=1); p.add_argument('--data')
 p = sp.add_parser('plant'); p.add_argument('out'); p.add_argument('file'); p = sp.add_parser('score'); p.add_argument('out'); p.add_argument('--json')
-if __name__ == '__main__': a = ap.parse_args(); {'sample': sample, 'plant': plant, 'score': score}[a.cmd](a)
+if __name__ == '__main__': a = ap.parse_args(); {'sample': sample, 'teachers': teachers, 'plant': plant, 'score': score}[a.cmd](a)
