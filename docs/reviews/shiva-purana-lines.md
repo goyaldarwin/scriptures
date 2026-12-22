@@ -164,7 +164,8 @@ Points met when our English was read whole beside the Gita Press's Hindi and the
 
 Met while the words of the closing lines and the speakers' lines were written; two readers agree on each. The words' entries say what the Sanskrit has; our English of these lines is still to be corrected to it.
 
-- 5.20.iti मनुविशेषकथनं: ours "the particular account of Manu"; the adhyāya names no Manu, and मनु is "mantra" (Monier-Williams): "the account of a special mantra".
+- 5.20.iti मनुविशेषकथनं: ours "the particular account of Manu"; the adhyāya names no Manu. **Open between two readings:** "the account of a special mantra" (मनु is "mantra" in Monier-Williams and elsewhere in this work, 5.20.50-53 praise the two syllables Śiva, and J. L. Shastri's title has it so; the word's entry says this), or "the excellence of man" (5.20.28-38 praise human birth, as the book's own heading does; no verse of the adhyāya has the word mantra).
+- 2.3.42.iti देवगिरिमिलाप: ours "the mountain"; the gods meet all the mountains of Himālaya's company (2.3.42.5-7). 2.1.15.iti रुद्रावतार: ours "Rudra's avatāra"; Śiva's incarnation as Rudra (2.1.15.55-57).
 - 2.3.14.32 हरिदुःखदम्: ours "distress to Hari"; Vajrāṅga's quarrel is with Indra (2.3.14.19-23, 34; the book's Hindi): "to Indra".
 - 2.5.35.iti शिवदूतसंवादो: ours "the dialogue of Śiva's messenger"; the messenger is Śaṅkhacūḍa's (2.5.35.1, 11): "of Śiva and the messenger".
 - 2.5.54.iti: ours "the battle of Bāṇāsura with Rudra, Kṛṣṇa and others"; Rudra fights for Bāṇa (2.5.54.9-11): "of Bāṇāsura, Rudra, Kṛṣṇa and others".

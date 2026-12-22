@@ -158,7 +158,7 @@ def phrases(a):
     for z in sorted(P):
         g = {ph: d for ph, d in P[z].items() if len(d) > 1}
         if not g: continue
-        v0 = next(iter(next(iter(g.values())).values()))[0]; at = source(*v0.split('/', 1), z); e = (D[v0.split('/')[0]][2].get(z) or shared(at[0]).get(at[1])) if at else {}
+        v0 = next(iter(next(iter(g.values())).values()))[0]; at = source(*v0.split('/', 1), z); e = (D[v0.split('/')[0]][2].get(at[0], {}) if at[2] else shared(at[0])).get(at[1]) if at else {}
         T = f'# {z}\n' + '; '.join(f"[{x['id']}] " + ' / '.join(x[l] for l in ('hi', 'pa', 'en') if x.get(l)) for x in jsonio.senses(e or {})) + '\n'
         for ph, d in g.items():
             T += f'## {ph}\n' + ''.join(f'- marked {n}: {v}: {text[v]} | {en[v][:330]}\n' for n, vs in d.items() for v in vs[:6]) + ''.join(f'- marked {n}: and {len(vs) - 6} more\n' for n, vs in d.items() if len(vs) > 6)
