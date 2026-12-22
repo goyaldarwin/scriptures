@@ -481,6 +481,12 @@ def check_gurbani(g, GURUS):   # GURUS: the Gurus' ids in their order (the shelf
         want = {'hi': 'श्री गुरु ग्रन्थ साहिब, अंग ' + '–'.join(map(dev, r)), 'en': 'Sri Guru Granth Sahib, Ang ' + '–'.join(map(str, r))}
         _need({k: (M.get('from') or {}).get(k) for k in ('hi', 'en')} == want, f"tools/works/{w['work']}/work.json: from names the Angs its verses span, {want['en']!r}, not {(M.get('from') or {}).get('en')!r}")
         return a
+    # a bani takes every recording of the Granth that sings any of its verses (docs/playbook/8-audio.md)
+    AUD = {os.path.basename(f)[:-5]: set(json.load(open(f, encoding='utf-8'))['at']) for f in glob.glob(os.path.join(lib, works[0]['path'], 'audio', '*.json'))}
+    for w in works[1:] + [x for c in kids[len(works):] for x in c['children']]:
+        mine = {x['id'] for x in json.load(open(os.path.join(lib, w['path'], 'work.json'), encoding='utf-8'))['items']}
+        gone = [s for s, at in sorted(AUD.items()) if at & mine and not os.path.exists(os.path.join(WORKS, w['work'], 'audio', s, 'source.json'))]
+        _need(not gone, f"tools/works/{w['work']}/audio/: the Granth's recordings {gone} sing its verses, and it does not take them (source.json: \"take\": \"guru-granth-sahib\")")
     for w in works[1:]: bani(w)
     for c in kids[len(works):]:
         _need(re.fullmatch(r'Guru \S.* Ji', c['title']['en']) and re.fullmatch(r'गुरु \S.* जी', c['title']['hi']), f"shelf: gurbani/{c['id']}: a Guru is named “Guru <name> Ji” / “गुरु <नाम> जी”, not {c['title']['en']!r} / {c['title']['hi']!r}")
