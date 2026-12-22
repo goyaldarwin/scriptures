@@ -24,7 +24,8 @@ What this script does, in order (each step is listed in reconciliation.md):
  10. a verse's first half-śloka (16 syllables) that lacks its । gets it, as the book prints every half-śloka;
  10. corrections.json → "insert": a verse the copy drops, from the witness reconciliation.md names, after the verse keyed;
  11. corrections.json → "words": a word or two put right inside a verse of text.txt ({verse id: [{from, to, page, why}]};
-     "page" is the scan page that prints it, null where the owner's scans have no Sanskrit).
+     "page" is the scan page that prints it, null where the owner's scans have no Sanskrit);
+ 12. corrections.json → "apart": a word whose closing visarga the copy runs into the next word, parted wherever it stands.
 """
 import json, re, sys, os, unicodedata
 from collections import Counter
@@ -173,6 +174,13 @@ def main(src, work):
             t = '\n'.join(x['v'])
             if t.count(w['from']) != 1: problems.append(f"{x['id']}: {w['from']} stands {t.count(w['from'])} times"); continue
             x['v'] = t.replace(w['from'], w['to']).split('\n'); log['word put right'] += 1
+    AP, used_ap = C['apart']['map'], set()
+    for x in items:
+        for i, l in enumerate(x['v']):
+            ws = l.split(' ')
+            used_ap |= set(ws) & set(AP)
+            if set(ws) & set(AP): x['v'][i] = ' '.join(AP.get(w, w) for w in ws); log['words run together, parted'] += 1
+    problems += [f'{w}: a word to part, in no verse' for w in AP if w not in used_ap]
     problems += [f'{v}: a correction for no verse' for v in C['words']]
     if problems:
         print('\n'.join(problems)); raise SystemExit(f'{len(problems)} problems')
