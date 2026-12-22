@@ -4,7 +4,9 @@ work's missing word meanings"; briefs/sa-words-new-writer.md, sa-words-new-revie
     python3 tools/meanings/sa_words_new.py check DIR NN [NN…]     each batch's entries, the reviewer's changes laid over the
         writer's: every word of batch-NN.keys.json once, its fields there and of one shape, and its parts giving back the word
     python3 tools/meanings/sa_words_new.py apply DIR WORK         every batch, refused without its review: a word another work's
-        verses have too goes to the shared dictionary, any other to the work's own; a word that has an entry is never replaced
+        verses have too goes to the shared dictionary, any other to the work's own; a word that has an entry is never replaced.
+        The one-voice reader's files, where the folder has them: join.json (his whole entries, which win), place.json
+        ({"<word>": "shared" or "own"}: an entry that names a person of this work alone stays in its own list)
 """
 import glob, json, os, re, sys
 R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -63,10 +65,12 @@ def apply(d, work):
     if bad: sys.exit('\n'.join(bad))
     sp, op = f'{R}/library/glossary/sa.json', f'{R}/tools/works/{work}/glossary/sa.json'; S, O = J(sp), J(op); other = elsewhere(work); to = [0, 0]
     has = {standard.fold(k) for D in (S, O) for k in D}
+    said = {f: J(f'{d}/{f}.json') if os.path.exists(f'{d}/{f}.json') else {} for f in ('join', 'place')}; place = {standard.fold(k): v for k, v in said['place'].items()}
     for n in nums:
         for k, e in merged(d, n)[1].items():
+            e = said['join'].get(k, e)
             if standard.fold(k) in has: print('has an entry already, left as it is:', k); continue
-            e = {x: e[x] for x in ('senses', 'hi', 'en', 'r', 'g', 'p') if x in e}; q = standard.fold(k) in other
+            e = {x: e[x] for x in ('senses', 'hi', 'en', 'r', 'g', 'p') if x in e}; q = place.get(standard.fold(k), 'shared' if standard.fold(k) in other else 'own') == 'shared'
             (S if q else O)[k] = e; to[q] += 1
     jsonio.dump_glossary(sp, S); jsonio.dump_glossary(op, O); print(to[1], 'words into the shared dictionary,', to[0], 'into the work’s own')
 

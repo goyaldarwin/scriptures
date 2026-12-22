@@ -26,6 +26,8 @@ A reader taps a word of a verse and sees nothing. You write the entry of each wo
 - X उवाच joined: "X said" = "X ने कहा"; ऊचतुः "the two said", ऊचुः "they said".
 - …कथनं "the account of …" = "…का कथन"; माहात्म्य "greatness" = "माहात्म्य"; महिमन् "glory" = "महिमा"; चरित, चरित्र "story" = "चरित्र"; लीला "play" = "लीला"; विहार "sport" = "विहार"; संवाद "the dialogue of X and Y" = "X और Y का संवाद". Members stand in the word's own order (शिवाशिव: Śivā and Śiva), whatever order our meaning of the verse has.
 - नाम before अध्यायः: `r` "नामन् + …", as in the shared entry नाम.
+- स्तुति "praise", स्तोत्र "hymn"; प्रादुर्भाव "manifestation"; a person's उपदेश "instruction"; अवतार "the incarnation as X"; विधान "procedure" of a worship or a vow, "rite" of an initiation; देवी "the Goddess"; ब्रह्माण्ड "the cosmic egg (the universe)"; सद्गति "a blessed destiny".
+- The grammar notes: "(मुनयः; विसर्गका लोप)", "(संवादः; विसर्गका ओ)", a pair or another compound inside "(भीतर द्वन्द्व: विष्णु और दधीच)". A postposition after a bracket is joined to it: "(हिमालय)का".
 - The kind of compound is written "षष्ठी तत्पुरुष समास", then case and number: "षष्ठी तत्पुरुष समास, प्रथमा, एकवचन".
 
 **Write** `batch-NN.json` beside the batch: `{"<word exactly as in keys>": {"hi", "en", "r", "g", "p"?}, …}`, every word of the keys, in their order, once; save as you go. Then `batch-NN.report.md`: one line each: sister entries you think wrong, a verse whose meaning or text looks wrong, "Open". Edit nothing in the repository. At the end run `python3 tools/meanings/sa_words_new.py check <the batch folder> NN` until it says 0 failures.

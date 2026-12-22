@@ -14,8 +14,8 @@
         "g"}], "work": the work whose own sense it is (none: the shared dictionary), "merged": {"old number": number}, "marks": {"<work>/<verse>": {"<word or word@2>": number}}, "why"}. Writes the
         shared dictionary, the batches' marks and the marks of works already done; refused where a number is dropped without
         "merged", a written-out meaning has no number at the end, or a mark names no meaning. --dry: checks only, writes nothing.
-    python3 tools/meanings/word_marks.py again OUT_DIR
-        Writes the batches again with the dictionary as it now is, for the second reader.
+    python3 tools/meanings/word_marks.py again OUT_DIR [batch numbers…]
+        Writes the batches again with the dictionary as it now is, for the second reader (those named, while others are being read).
     python3 tools/meanings/word_marks.py unsure OUT_DIR U_DIR [--only LIST.json]
         For the lighter second reading: one batch in four is read whole (04, 08, …); the places the writers were unsure of in
         the others, and those the dictionary reader gave another number, go to U_DIR as batches of their own.
@@ -86,8 +86,9 @@ def places(w, L, G, own):
 
 def is_marked(m, k): return k in m or k.split('@')[0] in m
 
-def write(out_dir, batches):
+def write(out_dir, batches, only=()):
     for b, B in enumerate(batches, 1):
+        if only and f'{b:02d}' not in only: continue
         out = [f'# Batch {b:02d} of {len(batches):02d}: {sum(len(e[3]) for e in B)} places', '']; full = set(); at = None; last = {}
         for wid, title, x, P, ms in B:
             if wid != at: out += [f'# {title} ({wid})', '']; at = wid
@@ -110,8 +111,9 @@ def again(a):
         for v, k in B:
             if v in data and k in data[v][3]: rows.setdefault(v, []).append((k, data[v][3][k]))
         batches.append([(*data[v][:3], P, data[v][4]) for v, P in rows.items()])
-    write(a.out, batches)
+    write(a.out, batches, a.batches)
     for n, B in enumerate(batches, 1):   # a word left with one meaning needs no mark
+        if a.batches and f'{n:02d}' not in a.batches: continue
         f = f'{a.out}/batch-{n:02d}.marks.json'; keep = {(f"{wid}/{x['id']}", k) for wid, _, x, P, _ in B for k, _ in P}
         if os.path.exists(f): put(f, {v: {k: s for k, s in m.items() if (v, k) in keep} for v, m in J(f).items()})
 
@@ -349,5 +351,5 @@ def count(a):
 
 ap = argparse.ArgumentParser(); sp = ap.add_subparsers(dest='cmd', required=True)
 p = sp.add_parser('prepare'); p.add_argument('out'); p.add_argument('works', nargs='+'); p.add_argument('--places', type=int, default=350); p.add_argument('--from', dest='first'); p.add_argument('--to', dest='last')
-p = sp.add_parser('apply'); p.add_argument('out'); p.add_argument('batches', nargs='*'); p = sp.add_parser('check'); p.add_argument('out'); p.add_argument('batches', nargs='+'); p = sp.add_parser('unsure'); p.add_argument('out'); p.add_argument('udir'); p.add_argument('--only', help='a list [[verse, word], …] to read instead'); p = sp.add_parser('join'); p.add_argument('out'); p.add_argument('udir'); p = sp.add_parser('show'); p.add_argument('out'); p.add_argument('words', nargs='+'); p = sp.add_parser('revise'); p.add_argument('out'); p.add_argument('file'); p.add_argument('--dry', action='store_true'); p = sp.add_parser('phrases'); p.add_argument('out'); p.add_argument('files', nargs='?', type=int, default=6); p = sp.add_parser('read'); p.add_argument('work'); p.add_argument('first'); p.add_argument('last'); p = sp.add_parser('again'); p.add_argument('out'); p = sp.add_parser('count'); p.add_argument('works', nargs='*')
+p = sp.add_parser('apply'); p.add_argument('out'); p.add_argument('batches', nargs='*'); p = sp.add_parser('check'); p.add_argument('out'); p.add_argument('batches', nargs='+'); p = sp.add_parser('unsure'); p.add_argument('out'); p.add_argument('udir'); p.add_argument('--only', help='a list [[verse, word], …] to read instead'); p = sp.add_parser('join'); p.add_argument('out'); p.add_argument('udir'); p = sp.add_parser('show'); p.add_argument('out'); p.add_argument('words', nargs='+'); p = sp.add_parser('revise'); p.add_argument('out'); p.add_argument('file'); p.add_argument('--dry', action='store_true'); p = sp.add_parser('phrases'); p.add_argument('out'); p.add_argument('files', nargs='?', type=int, default=6); p = sp.add_parser('read'); p.add_argument('work'); p.add_argument('first'); p.add_argument('last'); p = sp.add_parser('again'); p.add_argument('out'); p.add_argument('batches', nargs='*'); p = sp.add_parser('count'); p.add_argument('works', nargs='*')
 if __name__ == '__main__': a = ap.parse_args(); {'prepare': prepare, 'show': show, 'phrases': phrases, 'unsure': unsure, 'join': join, 'check': check, 'revise': revise, 'again': again, 'apply': apply, 'count': count, 'read': read}[a.cmd](a)
