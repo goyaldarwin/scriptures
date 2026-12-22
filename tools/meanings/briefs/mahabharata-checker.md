@@ -1,4 +1,4 @@
-<!-- The second step for each batch of our English of the Mahābhārata (docs/HOW-TO.md, "Write our English of the Mahābhārata"). Paths are relative to the repository root. -->
+<!-- The second step for each batch of our English of the Mahābhārata (docs/HOW-TO.md, "Write our English of a large Sanskrit work"). Paths are relative to the repository root. -->
 # Brief for checking the English of a batch of the Mahābhārata
 
 You did not write this English. You read it against the Sanskrit and put right what is wrong. Read `tools/meanings/briefs/mahabharata-writer.md` (the rules) first. Then `python3 tools/meanings/english.py mahabharata side NNN /home/claude/fnwork/mb/NNN.side.txt` writes the batch with each verse's Sanskrit, its English (EN) and Gita Press's Hindi (हि): read all of it, every verse.

@@ -94,12 +94,12 @@ Our footnotes (Sri Guru Granth Sahib, the Japji Sahib, the Sukhmani Sahib, the M
 
 **To correct a footnote or a commentary:** `python3 tools/meanings/footnotes.py -w <work> [-c] find <word>` shows where it is written; change it there (a shared note once, for every verse that uses it), with its fact and source, then `apply` the batch (`apply all` for a shared one) and export.
 
-## Write our English of the Mahābhārata
-Written from the Sanskrit in batches of whole adhyāyas, about 600 verses each (`tools/works/mahabharata/source/english.py`, whose top says what each file is).
-1. `english.py status` lists the batches to do; `work NNN /home/claude/fnwork/mb/NNN.txt` writes one out. The dictionaries first: `python3 tools/meanings/sanskrit_dict.py fetch && python3 tools/meanings/sanskrit_dict.py check`.
-2. One agent writes a batch (`tools/meanings/briefs/mahabharata-writer.md`), another reads it against the verse (`mahabharata-checker.md`); up to twenty side by side, each in its own `NNN.tsv`.
-   A print slip in the Sanskrit is judged by its own brief, `mahabharata-misprints.md`.
-3. `english.py names` shows a speaker named in two ways: one name, one spelling. Then `english.py add NNN ...` puts the checked batches into `meanings/en/scriptures.json`; export, build, commit after each round. The meaning is `partial` until the last batch is in.
+## Write our English of a large Sanskrit work
+The Mahābhārata's and the Śrīmad Bhāgavata's: written from the Sanskrit, with Gita Press's Hindi as the guide, in batches of whole adhyāyas, 300 to 600 verses each (`tools/meanings/english.py WORK …`, whose top says what each file is; a new work gets its line in `WORKS` and its own two briefs).
+1. `english.py WORK split` once; `status` lists the batches to do; `work NNN <scratch folder>/NNN.txt` writes one out. The dictionaries first: `python3 tools/meanings/sanskrit_dict.py fetch && python3 tools/meanings/sanskrit_dict.py check`.
+2. One agent writes a batch (`tools/meanings/briefs/mahabharata-writer.md`, `bhagavata-writer.md`), another reads it against the verse (`…-checker.md`); up to twenty side by side, each in its own `NNN.tsv`.
+   A print slip in the Sanskrit is judged by its own brief, `mahabharata-misprints.md`, before it goes into the work's `source/corrections.json`. Names settled across the batches stand in one list that every writer and checker reads.
+3. `english.py WORK names` shows a speaker named in two ways: one name, one spelling. Then `add NNN ...` puts the checked batches into `meanings/en/scriptures.json`; the readings chosen where a verse can be read two ways go into `source/readings_en.tsv`. Beside a copied English, `overlap.py` finds the runs of ten words to word anew; export, build, commit after each round. The meaning is `partial` until the last batch is in; then a fresh sample measures it ("Measure the accuracy of our meanings").
 
 ## Write the Gurbani word meanings (the Granth's words without an entry)
 Punjabi and English only (`docs/PLAYBOOK.md` §5; the owner: no Hindi and no grammar for the Granth): a tapped word of the Granth opens its senses in both.

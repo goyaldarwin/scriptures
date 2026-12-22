@@ -1,4 +1,4 @@
-<!-- The first step for each batch of our English of the Mahābhārata (docs/HOW-TO.md, "Write our English of the Mahābhārata"). Paths are relative to the repository root. -->
+<!-- The first step for each batch of our English of the Mahābhārata (docs/HOW-TO.md, "Write our English of a large Sanskrit work"). Paths are relative to the repository root. -->
 # Brief for writing the English of a batch of the Mahābhārata
 
 The library has the whole Mahābhārata in Sanskrit with Gita Press's Hindi, and no English. You write ours, one verse at a time, for Darwin Goyal's free scripture app. **Accuracy comes first, then consistency, then a plain sentence that reads well.**

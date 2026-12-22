@@ -43,7 +43,13 @@ The e-book's text often writes a conjunct ending in द्ध, द्भ, द्
 | 5.3.10 | हृार्हत्तम | ह्यर्हत्तम | a broken ह्य (हि अर्हत्तम) |
 | 6.6.43, 11.11.40 | जहााास, नोपयुञ्ज्याान्… | जहास, नोपयुञ्ज्यान्… | a vowel sign printed two or three times |
 
-Left as printed, for want of a witness: 4.28.47 आत्मानं शोचती दीनबन्धुं विक्लवाश्रुभिः (a syllable short; दीनमबन्धुं would fill it).
+### Print slips
+335 slips of the e-book, in 324 verses, are put right in `source/corrections.json`, each with its reason: found while our English was written and read, and judged by the rule of `docs/playbook/3-texts.md` (what stands is not a word, cannot be construed or breaks the metre by a wrong sign, and one right form is certain by grammar, metre, the same words elsewhere or the Hindi). The form was looked up in other editions online where one could be reached (sanskritdocuments.org, geocities.ws/bhagavatam, vedabase.io, wisdomlib.org; the reason names it). Many are of one kind: साहस्रयां for साहस्र्यां in the closing words, a candrabindu on the wrong letter (त्रील्लोँकान् for त्रीँल्लोकान्).
+- 4.28.47 दीनबन्धुं is a syllable short; दीनमबन्धुं fills it, and geocities.ws/bhagavatam prints it.
+- 5.1.39 opens with the line तस्य ह वा एते श्लोकाः—, which the e-book's flow puts at the head of the Hindi of 5.1.38.
+- A line a syllable short because the book prints a conjunct whole (दर्शित, वर्ष, स्पर्श, हर्ष, यर्हि; some thirty lines) stays as printed: the reciter supplies the vowel, and the book writes it once only (12.9.14 वरषद्भिः).
+
+What looked wrong and stays as printed is in `docs/reviews/bhagavata-lines.md`.
 
 ## Hindi meanings
 Each Hindi paragraph ends with the mark of the verse (or verses) it explains; it is placed under the last verse its mark names, the mark kept as printed (॥ ३२-३३ ॥ under 33). Misprinted marks, read by the sequence around them:
