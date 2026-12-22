@@ -183,6 +183,19 @@ Each is marked as our meaning stands. A line settled in its meaning or text leav
 - 129.2 ਗੁਰਮੁਖਿ ਅਲਖੁ ਲਖਾਵਣਿਆ: our Punjabi has the Guru give the understanding, our English has us come to know through him.
 - 150.4 ਅਖਰ ਨਾਨਕ ਅਖਿਓ ਆਪਿ: ours is that the Word was spoken; the Darpan holds that ਅਖਿਓ cannot mean "spoke".
 
+## guru-granth-sahib, Angs 151 to 346
+
+- 196.2 ਬਿਖੈ ਰਾਜ ਤੇ ਅੰਧੁਲਾ ਭਾਰੀ: the Darpan reads the blind man the opposite way from ours.
+- 256.4 ਢਾਹਨ ਲਾਗੇ: the Darpan reads it the opposite way; the Faridkot Teeka agrees with ours.
+- 298.8 ਲੀਨੇ: whether it goes with ਸੰਤੋਖੁ or with ਜਪਿ.
+- 308.4 ਦਰਸਨੁ ਨਾ ਕਰਹੁ: the form is a command to many; ours makes it a prayer.
+- 316.5 ਓਇ ਲੋਚਨਿ ਓਨਾ ਗੁਣਾ ਨੋ, 172.3 ਕਰੰਮਾ, 332.3, 315.5, 163.2: a marker doubted our reading.
+- 334.2 ਗਗਨੁ, 337.2 ਜਾਤ ਨ ਜਾਨੀ, 338.3 ਜਰੇ ਮਰੇ, 339.2 ਹਰਿ ("the Lord" in ours, "taking away" in the Darpan): the Darpan reads otherwise.
+- 22.2 ਪੁਰਖੁ is left out of both our meanings.
+- 91.6, 150.5, 317.6, 323.6: the closing ਸੁਧੁ is left out of our meaning; one decision for all.
+
+**Words that hold two meanings in one entry**, to be numbered once the whole Granth is marked, then their places marked: ਕਰਿ, ਸਾਚਾ, ਨਦਰਿ, ਦੂਜਾ, ਸਾਚੁ, ਆਖਿ, ਅੰਧ, ਲੋਕ, ਬੁਝੈ, ਭੇਦੁ, ਬੰਧ.
+
 ## manas, words marked across the whole work
 
 - बिधि, about 42 lines: our Hindi has विधाता, our English "fate" in some and "the Creator" in others of the same kind.
