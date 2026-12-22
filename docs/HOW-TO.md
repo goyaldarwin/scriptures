@@ -114,7 +114,7 @@ Every word a reader can tap opens its meaning, a speaker's line and an adhyāya'
 0. **Materials:** `python3 tools/meanings/sanskrit_dict.py fetch && python3 tools/meanings/sanskrit_dict.py check`; the work exported.
 1. **Batches:** `python3 tools/works/shiva-purana/source/words.py --batches <scratch folder>`: each word without an entry, by the app's own look-up, with up to four of its verses, our English and the book's Hindi there.
 2. **For every batch, each step by its own agent:** writer (`tools/meanings/briefs/sa-words-new-writer.md`) → `batch-NN.json`; second reader, every word (`sa-words-new-reviewer.md`) → `batch-NN.review.json`, whose entry wins. `python3 tools/meanings/sa_words_new.py check <scratch folder> NN`: 0 failures.
-3. **Across the batches** one reader puts the sister forms, the formulas and the names side by side, one wording for one sense (`join.json`, whole entries), and says of each word another work has too whether its entry is general or names a person of this work alone (`place.json`: "shared", "own").
+3. **Across the batches** one reader puts the sister forms, the formulas and the names side by side, one wording for one sense (`join.json`, whole entries), and says of each word another work has too whether its entry is general or names a person of this work alone (`place.json`: "shared", "own"). A word a finished work already has in its own list stays "own" too: the export refuses the same sense in both places.
 4. `python3 tools/meanings/sa_words_new.py apply <scratch folder> <work>`: a word another work's verses have too goes to the shared dictionary, any other to the work's own list; no entry is ever replaced. Then `words.py` says 0, export, check.
 
 ## Mark which meaning a word has in each verse

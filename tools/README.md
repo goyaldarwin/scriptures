@@ -60,6 +60,7 @@ The first words of each script's own description; the rest, with its commands, i
 | `meanings/pa_words_prepare.py` | Batches for the Punjabi senses of library/glossary/pa.json: each word with its entry, lines where it occurs (Sukhmani, Japji, then the Granth) and the Darpan/Faridkot ਪਦਅਰਥ glosses of it |
 | `meanings/platts.py` | Look a Hindi, Awadhi or Braj word up in Platts, A Dictionary of Urdū, Classical Hindī and English (1884), the main dictionary for those languages (tools/meanings/style.md §11) |
 | `meanings/prepare.py` | Prepare batches of verses for writing our own meanings (tools/meanings/style.md) |
+| `meanings/sa_words_new.py` | A Sanskrit work's missing word meanings: check the batches written, and put them in (docs/HOW-TO.md, "Write a Sanskrit work's missing word meanings"; briefs/sa-words-new-writer.md, sa-words-new-reviewer.md) |
 | `meanings/sanskrit_dict.py` | Look up Sanskrit words in Monier-Williams (1899) and Apte (1890), from the Cologne Digital Sanskrit Lexicon |
 | `meanings/stories.py` | Find a story in the library's own texts, to check a fact of a footnote or a commentary |
 | `meanings/teeka.py` | Search the two Gurbani commentaries in the private scriptures-data repository (tools/meanings/style.md §11, §12): Prof |
