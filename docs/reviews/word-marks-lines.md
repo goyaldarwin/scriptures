@@ -250,3 +250,30 @@ Each is marked as our meaning stands. A line settled in its meaning or text leav
 - ayodhya.147.do147 तेहि: our Hindi has the palace seem fearful to the queens (उन्हें), our English to the minister ("to him"); the Gita Press's two languages differ in the same way.
 - नौमि (uttar.0.shloka1, uttar.0.shloka3, aranya.11.cau2, cau4, cau6, aranya.32.cha1, cha2): ours is "I bow"; the verb is नु, to praise (Apte).
 - uttar.105.cau1 दीन मलीन: our Hindi has मलिन, our English "dejected"; the same pair is "unclean" in lanka.116.cau2.
+
+## valmiki-ramayana
+
+The reading of the text, to be seen on the book's page (the witnesses are the two of `reconciliation.md`; the marks follow our text as printed):
+- sundara.5.19 भर्तुः परा: both witnesses have प्रिया, "dear to their husbands".
+- sundara.15.29 नीलकण्ठीं: IIT Kanpur has नीलकेशीं, "dark-haired", which the Hindi gives; the English gives ours.
+- sundara.53.15 बध्नन्तु मे: the witnesses have बद्धस्य मे and बन्धैः; मे has no clear place in ours. Marked 2, "me", as both translations have it.
+- yuddha.16.19 भ्रान्तोऽसि मे: both witnesses have भ्राताऽसि मे, "you are my brother"; मे would then be 1. Marked 4.
+- yuddha.27.15 य एनम्: both witnesses have यं त्वेनम्, "at whom all gaze", which both translations give. Marked 1 as printed.
+- yuddha.49.28 परं मम: both witnesses have the address परन्तप; both translations follow ours.
+- yuddha.112.25 कुशलं: both witnesses have कुशलिनं. Marked 4, "well".
+- yuddha.120.18 किं त्वेतत्: both witnesses have किं न्वेतत्, "what can this be?". किं is marked 3.
+- uttara.13.37 मन्यते: it has no subject as printed; the translations read "in the belief that".
+- uttara.19.11 निर्जितं: "conquered", where both translations have "gathered".
+- uttara.50.13 राज्ञा वो व्याहृतं: both translations need वोऽव्याहृतं, "left unspoken to you".
+
+The sense, where the two translations differ:
+- ayodhya.12.86 यदि मे राघवः कुर्यात्: the first मे goes with चोदितः, "commanded by me", or with राघवः, "my Rāghava". Marked 4, "by me".
+- kishkindha.58.30 येन: Rāvaṇa in the English ("by whom"), the deed that made the vultures flesh-eaters in the Hindi. Marked 1, which serves both.
+- sundara.38.65 कौशिकीम्: Indra's Lakṣmī in the Hindi, the goddess Earth in the English; the dictionaries know neither. The entry names both.
+- uttara.78.28 त्रिदिवं सुखम्: "happily", or "the happy heaven" as the Hindi has it. Marked 2, "happily".
+
+The copied translations:
+- Hindi: सकूँरुगा, सकूँरुगी, सकूँरु for सकूँगा, सकूँगी, सकूँ (62 verses, printed so in the owner's e-book) and फेंरुक- for फेंक- (87 verses, the page not looked at); the same stray रु after ँ or ें elsewhere (bala.14.6, ayodhya.82.27, sundara.1.74 and others).
+- ayodhya.25.42 to 25.44: the Hindi paragraphs stand one verse out.
+- uttara.15.1 to 15.5: the English shown is that of verse 6; these verses have none of their own.
+- English: "etrapped" (aranya.53.25), "ornments" (55.30), "transgrassion" (55.35), "ladies" for "ladles" (56.18), "Thereatened" (56.36), "Jahaka" (58.5), "expirity" (58.7).

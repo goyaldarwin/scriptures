@@ -1,5 +1,12 @@
 [
  {
+  "id": "bala.1.39",
+  "from": "ते तु भरते",
+  "to": "गते तु भरते",
+  "reason": "The first letter ग is dropped in print: the pāda has seven syllables, and भरते, a locative absolute, wants its participle गते (the book's own English: “When Bharata, however, had left”).",
+  "check": "IIT Kanpur and valmikiramayan.net both read गते तु भरते श्रीमान्; the page (p. 62) prints ते."
+ },
+ {
   "id": "bala.2.10",
   "from": "पुमासं",
   "to": "पुमांसं",
@@ -502,5 +509,355 @@
   "to": "निरुच्छ्वासमपोथयन्",
   "reason": "निरुछ्वास is no word; breathless is निरुच्छ्वास (निर् + उत् + श्वास), the च् printed short. Uttara is not in the witnesses; the word settles it.",
   "check": "Found by the check of our word meanings (source/words/check_ours.py): the word meaning had already taken the corrected form."
+ },
+ {
+  "id": "bala.11.6",
+  "from": "विचिन्त्यच",
+  "to": "विचिन्त्य च",
+  "reason": "Two words, the absolutive विचिन्त्य (“having reflected”) and च; the space was dropped in print. (Seen while reading 11.7; no reader had named it.)",
+  "check": "IIT Kanpur विचिन्त्य च; valmikiramayan.net विचिंत्य च."
+ },
+ {
+  "id": "bala.11.7",
+  "from": "प्रतिगृह्यं",
+  "to": "प्रतिगृह्य",
+  "reason": "तं विप्रं needs a verb to govern it, the absolutive प्रतिगृह्य (“having received that Brāhmaṇa”), as both translations have it; “to be received” leaves the line without a construction. The anusvāra is an extra sign; the book prints प्रतिगृह्य everywhere else.",
+  "check": "IIT Kanpur and the critical text (wisdomlib.org, 1.10.7) प्रतिगृह्य च तं विप्रं; valmikiramayan.net has the same slip as the book. Metre 8 + 8 either way."
+ },
+ {
+  "id": "bala.45.18",
+  "from": "कृत्वाच",
+  "to": "कृत्वा च",
+  "reason": "Two words, कृत्वा and च; the space was dropped in print. (Found with 11.6; no reader had named it.)",
+  "check": "IIT Kanpur and valmikiramayan.net both कृत्वा च वासुकिम्."
+ },
+ {
+  "id": "bala.52.20",
+  "from": "एवमुक्त स्तथा",
+  "to": "एवमुक्तस्तथा",
+  "reason": "A word wrongly split: the स् is the visarga of एवमुक्तः before तथा, and स्तथा is no word.",
+  "check": "valmikiramayan.net एवम् उक्तः तथा; IIT Kanpur has another reading, एवमुक्तो महातेजा."
+ },
+ {
+  "id": "ayodhya.4.27",
+  "from": "किं नु",
+  "to": "किं तु",
+  "reason": "The line states (इति मे मतम्, “so I hold”) and answers कामं खलु of the verse before (“granted that … yet”), which wants किं तु; किं नु is a question word (Monier-Williams), and is so used elsewhere in this book. Both of its translations have “nonetheless”, तथापि; न is printed for त.",
+  "check": "IIT Kanpur and valmikiramayan.net both किन्तु; so the critical text (sanskritdocuments.org, 2.4.27) किं तु. The book’s own spelling is किं तु (13 other places). Metre unchanged."
+ },
+ {
+  "id": "ayodhya.18.14",
+  "from": "मातृणां",
+  "to": "मातॄणां",
+  "reason": "No form: the plural has the long ॄ, as the book prints it everywhere else (ayodhya.22.8, 104.20). A fault of the print.",
+  "check": "valmikiramayan.net garbles the sign (मात्ऱ्ऱ्णाम्); IIT Kanpur मात्रूणां, its spelling of ॄ."
+ },
+ {
+  "id": "ayodhya.64.25",
+  "from": "ह्यकुशलं",
+  "to": "ह्यद्य कुलं",
+  "reason": "कुतो भवान् (“how much less you”) needs a being in the nominative before it that would be no more; “there would be no misfortune, how much less you” gives no sense. Both of the book’s translations have the race (कुल) of the Raghus perishing: अद्य कुलं, run together in print into अकुशलं.",
+  "check": "IIT Kanpur अपि ह्यद्य कुलं न स्याद्; valmikiramayan.net अपि हि अद्य कुलम्; the critical text (sanskritdocuments.org, 2.58.21) अपि ह्यद्य कुलं … राघवाणां कुतो भवान्. Eight syllables either way."
+ },
+ {
+  "id": "ayodhya.64.33",
+  "from": "पुत्रशोकभर्यादितम्",
+  "to": "पुत्रशोकभयार्दितम्",
+  "reason": "भर्यादित is no word; the reph stands one syllable early. भय + अर्दितम्, “tormented by grief and fear”, is what both translations have.",
+  "check": "IIT Kanpur पुत्र शोकभयार्दितम्; valmikiramayan.net शोक भय अर्दितम्."
+ },
+ {
+  "id": "ayodhya.64.41",
+  "from": "संग्रामेष्वनिर्वितनः",
+  "to": "संग्रामेष्वनिवर्तिनः",
+  "reason": "निर्वितन is no word; the signs of अनिवर्तिनः (“never turning back”) are misplaced: the ि and the reph belong to र्ति.",
+  "check": "IIT Kanpur and valmikiramayan.net (their 2.64.42) both सङ्ग्रामेष्वनिवर्तिनः."
+ },
+ {
+  "id": "ayodhya.65.6",
+  "from": "व्याहृताःपुण्यशब्दाश्च",
+  "to": "व्याहृताः पुण्यशब्दाश्च",
+  "reason": "Two nominatives, no compound (a compound would not keep the ending -आः); the space between the words was dropped in print.",
+  "check": "Both witnesses print व्याहृताः पुण्य… as two words."
+ },
+ {
+  "id": "ayodhya.69.21",
+  "from": "तुद्",
+  "to": "तद्",
+  "reason": "तुद् is no word here; भयं महत् wants the pronoun तत् (तद् before हृदयात्), with an extra ु in print.",
+  "check": "IIT Kanpur महत्तद्धृदयान्नयाति; valmikiramayan.net महत् तद् हृदयान्. Twelve syllables kept."
+ },
+ {
+  "id": "ayodhya.70.30",
+  "from": "सिऽद्ध",
+  "to": "सिद्ध",
+  "reason": "An avagraha cannot stand inside सिद्ध; it is an extra sign.",
+  "check": "IIT Kanpur सिद्ध इवेन्द्रलोकात्."
+ },
+ {
+  "id": "ayodhya.85.13",
+  "from": "र्कीतिर्लोकाननु",
+  "to": "कीर्तिर्लोकाननु",
+  "reason": "र्कीति is no word; the reph of कीर्तिः (fame) stands one syllable early.",
+  "check": "IIT Kanpur and valmikiramayan.net both कीर्तिर्लोकान्."
+ },
+ {
+  "id": "ayodhya.104.8",
+  "from": "दर्दश",
+  "to": "ददर्श",
+  "reason": "दर्दश is no form; the perfect “saw” is ददर्श, the reph printed one syllable early.",
+  "check": "valmikiramayan.net (2.104.8) and IIT Kanpur (its 2.103.8) both सा ददर्श महीतले."
+ },
+ {
+  "id": "ayodhya.105.38",
+  "from": "शोचितुमर्हसि",
+  "to": "शोचितुमर्हति",
+  "reason": "The subject is नैवंविधः कश्चित् … प्राज्ञः, “no wise man of this kind”, a third person, and nothing in the line is a “you” (त्वद्विधो मद्विधश्च are nominatives beside it); the second person is a slip from the common formula … अर्हसि. Both translations have the third person.",
+  "check": "IIT Kanpur and valmikiramayan.net both अर्हति. Metre unchanged."
+ },
+ {
+  "id": "ayodhya.115.8",
+  "from": "मातृः",
+  "to": "मातॄः",
+  "reason": "No form: the plural has the long ॄ, as the book prints it everywhere else (ayodhya.22.8, 104.20). A fault of the print.",
+  "check": "valmikiramayan.net मातृऋः, a garbled long ॄ; IIT Kanpur मातृ़."
+ },
+ {
+  "id": "aranya.65.58",
+  "from": "किं नरा",
+  "to": "किंनरा",
+  "reason": "A word wrongly split: किं and नराः give no sense in a list of beings beside मनुष्याः; it is the Kinnaras, as both translations have, and the book prints किंनर- as one word everywhere else.",
+  "check": "IIT Kanpur and valmikiramayan.net both किन्नरा वा मनुष्या वा."
+ },
+ {
+  "id": "aranya.71.5",
+  "from": "राक्षसा भुजविक्रमः",
+  "to": "राक्षसो भुजविक्रमः",
+  "reason": "राक्षसा can only be the plural, but अयं महाकायो … भुजविक्रमः and the verb इच्छति are singular: राक्षसः, राक्षसो before भ. The ो lost its upper stroke in print.",
+  "check": "IIT Kanpur and valmikiramayan.net both राक्षसो. Metre unchanged."
+ },
+ {
+  "id": "aranya.74.33",
+  "from": "यत् स्वप्नं",
+  "to": "यत् स्वप्ने",
+  "reason": "लभते has its object in यत् … वित्तं, and the accusative स्वप्नं (masculine) agrees with neither; the sense is “the wealth he gains in a dream”, स्वप्ने, as both translations have, answered by प्रबुद्धः, “awake”. An anusvāra is printed for े.",
+  "check": "IIT Kanpur, valmikiramayan.net and the critical text (sanskritdocuments.org, 3.69.25) all स्वप्ने. Metre unchanged."
+ },
+ {
+  "id": "kishkindha.1.25",
+  "from": "प्रमुदिताः",
+  "to": "प्रमुदिता",
+  "reason": "The subject मम प्रिया and the verb प्रत्यनन्दत are singular, and the line has nothing plural for प्रमुदिताः to go with; the visarga is an extra sign. Both translations have her “overjoyed”.",
+  "check": "valmikiramayan.net प्रमुदिता; IIT Kanpur has the same slip as the book. Metre unchanged."
+ },
+ {
+  "id": "kishkindha.8.8",
+  "from": "आढ्योवापि",
+  "to": "आढ्यो वापि",
+  "reason": "Two words, आढ्यः (“rich”) and वापि, answering दरिद्रो वा; the space was dropped in print.",
+  "check": "IIT Kanpur आढ्यो वापि; valmikiramayan.net आढ्यो वा अपि."
+ },
+ {
+  "id": "kishkindha.9.20",
+  "from": "तत् त्वं",
+  "to": "तत्त्वं",
+  "reason": "A word wrongly split: a nominative त्वं (“you”) has no verb in the line, whose subject is what the ministers heard; it is तत्त्वं, “the truth” I was hiding, as both translations have.",
+  "check": "IIT Kanpur, valmikiramayan.net and the critical text (sanskritdocuments.org, 4.9.20) all तत्त्वं."
+ },
+ {
+  "id": "kishkindha.13.1",
+  "from": "सह सुग्रीवो",
+  "to": "सहसुग्रीवो",
+  "reason": "A compound wrongly split: सह has no instrumental, and the verb जगाम is singular with लक्ष्मणाग्रजः; it is सहसुग्रीवः, “with Sugrīva beside him”. The book itself joins such compounds as a rule (सहलक्ष्मणः, nearly fifty times).",
+  "check": "IIT Kanpur and the critical text (sanskritdocuments.org, 4.13.1) सहसुग्रीवो; valmikiramayan.net, which divides every compound, does not decide."
+ },
+ {
+  "id": "kishkindha.43.50",
+  "from": "सह योषितः",
+  "to": "सहयोषितः",
+  "reason": "The same split as at 13.1: सह has no instrumental, and योषितः by itself would be a second subject, against सर्वे (masculine); it is the compound सहयोषितः, “with their women”, as both translations have it.",
+  "check": "IIT Kanpur (its 4.43.52) सहयोषितः. valmikiramayan.net, which divides every compound, and the critical text (sanskritdocuments.org, 4.42.50) print it apart."
+ },
+ {
+  "id": "sundara.26.31",
+  "from": "वर्तमानां यां",
+  "to": "वर्तमानां हि",
+  "reason": "मां is already the object, and a relative यां has neither a verb nor an antecedent of its own here; the particle is हि, as in the same phrase at 26.20 on the same page, जानीयाद् वर्तमानां हि राघवः. The book’s राक्षसस्य (“of the ogre”) is sound and stays.",
+  "check": "IIT Kanpur, valmikiramayan.net (both 5.26.33) and the critical text (sanskritdocuments.org, 5.24.31) all वर्तमानां हि, with रावणस्य after it. Metre unchanged."
+ },
+ {
+  "id": "sundara.46.12",
+  "from": "सह सुग्रीवो",
+  "to": "सहसुग्रीवो",
+  "reason": "The same compound as at kishkindha.13.1, wrongly split: सह has no instrumental; “Vālī with Sugrīva”, as the English has it.",
+  "check": "IIT Kanpur सहसुग्रीवो. valmikiramayan.net, which divides every compound, and the critical text (sanskritdocuments.org, 5.44.10) print it apart."
+ },
+ {
+  "id": "sundara.51.6",
+  "from": "सह भ्राता",
+  "to": "सह भ्रात्रा",
+  "reason": "सह with लक्ष्मणेन wants the instrumental भ्रात्रा, “with his brother Lakṣmaṇa”, as both translations have and as the book prints in the same line at sundara.27.19 and 27.21; the nominative भ्राता has nothing to go with. The conjunct त्र lost its र. (Found while comparing सह; no reader had named it.)",
+  "check": "IIT Kanpur and valmikiramayan.net both लक्ष्मणेन सह भ्रात्रा. Metre unchanged."
+ },
+ {
+  "id": "sundara.67.4",
+  "from": "व्यथा",
+  "to": "व्यथाम्",
+  "reason": "जनयति (“causes”) needs an object, and its subject is पक्षी स; the nominative व्यथा cannot stand. The final म् was dropped in print.",
+  "check": "IIT Kanpur, valmikiramayan.net and the critical text (sanskritdocuments.org, 5.65.4) all जनयति व्यथाम्. Metre unchanged."
+ },
+ {
+  "id": "sundara.68.6",
+  "from": "दुखाद्",
+  "to": "दुःखाद्",
+  "reason": "दुख is no Sanskrit word; the visarga of दुःख was dropped in print. The book has दुःख everywhere else, twice more in this line.",
+  "check": "IIT Kanpur दुःखाद्दुःखपराभूतां; valmikiramayan.net दुह्खात्."
+ },
+ {
+  "id": "yuddha.5.14",
+  "from": "कदा न खलु",
+  "to": "कदा नु खलु",
+  "reason": "“When indeed” is कदा नु खलु, the phrase of verse 20 of this same sarga (and of yuddha.5.12 and ayodhya.114.25); with न the wish would be denied (“when will they not”). Both of the book’s translations ask “when”, with no “not”; the ु was dropped in print.",
+  "check": "IIT Kanpur and valmikiramayan.net both कदा नु खलु. Metre unchanged."
+ },
+ {
+  "id": "yuddha.7.15",
+  "from": "लोकस्तत्र",
+  "to": "लोकास्तत्र",
+  "reason": "ते सर्वे … सुतोषिताः is plural and the noun it agrees with must be लोकाः (“all those people”, as both translations have it); the singular लोकः agrees with nothing. An ा was dropped.",
+  "check": "IIT Kanpur and valmikiramayan.net (their 6.7.17 and 6.7.15) both लोकास्तत्र."
+ },
+ {
+  "id": "yuddha.16.8",
+  "from": "कुकष्टं",
+  "to": "सुकष्टं",
+  "reason": "कुकष्ट is no word of Monier-Williams or Apte, and कु- belittles where the sense wants the highest degree; both translations have “the most formidable”, अधिक कष्टदायक, which is सुकष्टं (Monier-Williams: very painful); क printed for स.",
+  "check": "IIT Kanpur and valmikiramayan.net both सुकष्टं; so the critical text (sanskritdocuments.org, 6.10.8)."
+ },
+ {
+  "id": "yuddha.16.8",
+  "from": "विहितं च नः",
+  "to": "विदितं च नः",
+  "reason": "The elephants say what they know: the danger from one’s own kind “is known to us”, as both translations of the book have it (known, जान पड़ता है); विहितं, “arranged”, is not what either renders and gives no fit sense with नः. ह is printed for द (the same slip of विहितं was mended at yuddha.90.56).",
+  "check": "IIT Kanpur and valmikiramayan.net both विदितं (IIT Kanpur विदितंचन); so the critical text (sanskritdocuments.org, 6.10.8)."
+ },
+ {
+  "id": "yuddha.42.28",
+  "from": "भीमदर्शना",
+  "to": "भीमदर्शनः",
+  "reason": "The word describes गवाक्षः beside गोलाङ्गूलो महाकायो, and the feminine भीमदर्शना agrees with nothing; at the end of the half-verse the nominative is भीमदर्शनः. An ा printed for the visarga.",
+  "check": "IIT Kanpur गवाक्षोभीमदर्शनः; valmikiramayan.net does not have the half-verse at its 6.42.28."
+ },
+ {
+  "id": "yuddha.48.16",
+  "from": "प्रत्यपद्यत",
+  "to": "प्रत्यपद्यताम्",
+  "reason": "The subject of both translations is राघवौ, the two brothers, who had received the missiles; a dual wants the dual verb प्रत्यपद्यताम्, and the singular breaks the agreement (as अभ्यषिञ्चत was mended at kishkindha.26.36). To save the singular one would have to make the missile the subject, which neither translation does.",
+  "check": "valmikiramayan.net राघवौ प्रत्यपद्यताम्; IIT Kanpur प्रत्यपद्यताम् (it drops राघवौ); so the critical text (sanskritdocuments.org, 6.38.16). Eight syllables either way."
+ },
+ {
+  "id": "yuddha.80.32",
+  "from": "निपतिताञ्छ्रितान्",
+  "to": "निपतिताञ्छितान्",
+  "reason": "श्रितान् (“resorted to, clinging”) gives no sense of arrows already said to be falling; both translations have “sharp”, तीखे, which is शितान्, in sandhi ञ्छितान् (as the book prints प्रहरणाञ्छितधारान् in the Uttarakāṇḍa). An extra र.",
+  "check": "IIT Kanpur निपतितान् शितान्, valmikiramayan.net निपतिताञ्शितान्; so the critical text (sanskritdocuments.org, 6.67.31). Metre unchanged."
+ },
+ {
+  "id": "yuddha.83.36",
+  "from": "स चबुद्धिमान्",
+  "to": "स च बुद्धिमान्",
+  "reason": "Two words, as in the first quarter, स च विक्रान्तो; the space was dropped in print.",
+  "check": "IIT Kanpur and valmikiramayan.net both स च बुद्धिमान्."
+ },
+ {
+  "id": "yuddha.87.30",
+  "from": "सर्वायुधसायकव्यम्",
+  "to": "सर्वायुधसायकव्ययम्",
+  "reason": "-व्यम् is no word, and the pāda has 11 syllables among pādas of 12; “spend all your weapons and arrows” (both translations; व्यय) is -व्ययम्. A य dropped.",
+  "check": "IIT Kanpur (6.87.30) and valmikiramayan.net both -सायकव्ययम्. Twelve syllables restored."
+ },
+ {
+  "id": "uttara.7.40",
+  "from": "पराङ्मुखो",
+  "to": "पराङ्मुखे",
+  "reason": "A locative absolute (“when the god had been made to turn away”): पराङ्मुखे must agree with कृते देवे, and -मुखो before क is no sandhi of any case. े printed ो. Both translations have it so.",
+  "check": "Uttara is not in the witnesses; the critical text (sanskritdocuments.org, 7.7, the same half-verse), and enjoylearningsanskrit.com 7.7.36, both पराङ्मुखे कृते देवे मालिना गरुडेन वै."
+ },
+ {
+  "id": "uttara.9.12",
+  "from": "तादृशोऽयं",
+  "to": "यादृशोऽयं",
+  "reason": "-समः before त must be -समस्; the printed -समो is right only before a soft sound, as य. ईदृशाः … यादृशः, “such sons as this lord of riches is”, is also what the translations have (जैसे ये धनेश्वर कुबेर हैं; “equal to the lord of riches”). त printed for य.",
+  "check": "Uttara is not in the witnesses; the critical text (sanskritdocuments.org, 7.9.9) and de.wisdomlib.org 9.9 both यादृशोऽयं धनेश्वरः (with भास्करसमा before it, of the sons; the book’s singular, of Kubera, is sound and stays)."
+ },
+ {
+  "id": "uttara.11.25",
+  "from": "प्रीतिधर्मश्चैवानुपालितः",
+  "to": "प्रीतिर्धर्मश्चैवानुपालितः",
+  "reason": "कृता (feminine) wants प्रीतिः, and धर्मः … अनुपालितः is a second statement: “I would have been pleased, and the right kept”, as both translations have it. The compound leaves कृता without a noun; the reph was dropped.",
+  "check": "Uttara is not in the witnesses; the critical text (sanskritdocuments.org, 7.11.23) and de.wisdomlib.org 11.23 both प्रीतिर्धर्मश्चैवानुपालितः."
+ },
+ {
+  "id": "uttara.23.52",
+  "from": "तव यथा वीर",
+  "to": "तव वृथा वीर",
+  "reason": "यथा has nothing to join; “what use to you, to toil in vain” is वृथा, which both translations have (in vain, व्यर्थ). य printed for वृ.",
+  "check": "Uttara is not in the witnesses; the critical text (sanskritdocuments.org, 7.23.44) तत्किं तव वृथा वीर. Its परिश्राम्य is only another spelling and is not taken."
+ },
+ {
+  "id": "uttara.33.23",
+  "from": "चकार सर्वां",
+  "to": "चचार सर्वां",
+  "reason": "“He made the whole earth” is no sense; both translations have “ranged over”, विचरने, which is चचार. The चकार that ends the pāda before was printed again.",
+  "check": "Uttara is not in the witnesses; the critical text (sanskritdocuments.org, 7.33.23) चचार सर्वां पृथिवीं च दर्पात्. Metre unchanged. (Only the second चकार; the first, कदनं चकार, stays.)"
+ },
+ {
+  "id": "uttara.39.3",
+  "from": "राम रावणं",
+  "to": "रामरावणं",
+  "reason": "A word wrongly split: राम alone has no case here (nobody addresses Rāma), and both translations have the pair, “Śrī Rāma and Rāvaṇa”; the neuter pair रामरावणं agrees with स्थितम्. The book prints रामरावण- as one word everywhere else.",
+  "check": "Uttara is not in the witnesses; the grammar and both translations settle it. The critical text (sanskritdocuments.org, 7.38.3) has another reading, न नाम रावणं."
+ },
+ {
+  "id": "uttara.50.13",
+  "from": "वो व्याहृतं",
+  "to": "वोऽव्याहृतं",
+  "reason": "As printed the king has told them the word, against the verse itself (न वक्तव्यम्, and दुर्वासा यदुवाच) and against both translations, where it was kept from them (“was not to be disclosed”, मनाही कर दी थी): अव्याहृतं, “left untold to you by the king”. The avagraha was dropped.",
+  "check": "Uttara is not in the witnesses; the critical text (sanskritdocuments.org, 7.49.12) and de.wisdomlib.org 49.12 both राज्ञा वोऽव्याहृतं वाक्यं. Metre unchanged."
+ },
+ {
+  "id": "uttara.72.9",
+  "from": "सा पुरा",
+  "to": "सा पुरी",
+  "reason": "सा and दिव्यसंकाशा want a feminine noun, and पुरा, “formerly”, leaves them without one; the Hindi has वह पुरी, the English “that holy country”, and verse 14 says तां पुरीं दिव्यसंकाशां. ा printed for ी.",
+  "check": "Uttara is not in the witnesses; the critical text (sanskritdocuments.org, 7.62.9) सा पुरी दिव्यसङ्काशा. (शुभे, with वर्षे, is sound and stays.)"
+ },
+ {
+  "id": "uttara.90.23",
+  "from": "भर्तृन्",
+  "to": "भर्तॄन्",
+  "reason": "No form: the accusative plural is भर्तॄन् (“obtain husbands”, both translations), and the book prints it long elsewhere (uttara.24.12). Unlike the places above, this is a fault of the print.",
+  "check": "Uttara is not in the witnesses; the critical text (sanskritdocuments.org, 7.79.23) भर्तॄन्समुपलप्स्यथ."
+ },
+ {
+  "id": "uttara.93.24",
+  "from": "मातृस्तथा",
+  "to": "मातॄस्तथा",
+  "reason": "No form: with मम … सर्वाः, an object of कृत्वा in verse 25, the accusative plural is मातॄः (“all my mothers”, both translations), which the book prints long elsewhere (yuddha.120.21, 127.51). A fault of the print.",
+  "check": "Uttara is not in the witnesses; the grammar and both translations settle it. The critical text (sanskritdocuments.org, 7.82.18) has another reading, मातरश्चैव मे सर्वाः."
+ },
+ {
+  "id": "uttara.101.16",
+  "from": "त्रिदेवे",
+  "to": "त्रिदिवे",
+  "reason": "त्रिदेव is no headword of Monier-Williams or Apte and “in the three gods” gives no sense; heaven is त्रिदिव, as both translations have it (heaven, साकेतधाम) and as स्वर्गे of the next verse says. ि printed as े.",
+  "check": "Uttara is not in the witnesses; the critical text (sanskritdocuments.org, 7.89.12) त्रिदिवे पर्यवस्थिता."
+ },
+ {
+  "id": "uttara.107.6",
+  "from": "क्षणे गां सौमित्रे",
+  "to": "क्षणे मां सौमित्रे",
+  "reason": "“If you do not announce the earth” is no sense; the line takes up the one before it, अस्मिन् क्षणे मां सौमित्रे … प्रतिवेदय, and both translations have the announcing of Durvāsā himself (“if you do not do so”, मेरे आगमनका समाचार). ग printed for म.",
+  "check": "Uttara is not in the witnesses, and the critical text (sanskritdocuments.org, 7.95.6) has not this line; the verse’s own first line and both translations settle it."
  }
 ]

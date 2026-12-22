@@ -159,3 +159,21 @@ Points met when our English was read whole beside the Gita Press's Hindi and the
 - 2.3.25.5 सूतिः: of the family of सूतिकृत् above; ours "whose sports are fine", the Hindi "creator" (जगत्स्रष्टा).
 - 2.5.33.26 चतुःषष्ट्या सहस्रशः: the teacher counts sixty-four thousand crores here and sixty-four thousand in 2.3.40.23, the same line; ours has sixty-four thousand in both, as the words give no crores.
 - 7.2.38.66 एतत्पद्मं कन्दस्य मूलतः: whether "this lotus" is the sixteen-petalled one just named or the next, of twelve (the teacher); ours leaves it as the verse does, and the nominative has no construction in 67.
+
+## Our English against the words' own meanings
+
+Met while the words of the closing lines and the speakers' lines were written; two readers agree on each. The words' entries say what the Sanskrit has; our English of these lines is still to be corrected to it.
+
+- 5.20.iti मनुविशेषकथनं: ours "the particular account of Manu"; the adhyāya names no Manu. **Open between two readings:** "the account of a special mantra" (मनु is "mantra" in Monier-Williams and elsewhere in this work, 5.20.50-53 praise the two syllables Śiva, and J. L. Shastri's title has it so; the word's entry says this), or "the excellence of man" (5.20.28-38 praise human birth, as the book's own heading does; no verse of the adhyāya has the word mantra).
+- 2.3.42.iti देवगिरिमिलाप: ours "the mountain"; the gods meet all the mountains of Himālaya's company (2.3.42.5-7). 2.1.15.iti रुद्रावतार: ours "Rudra's avatāra"; Śiva's incarnation as Rudra (2.1.15.55-57).
+- 2.3.14.32 हरिदुःखदम्: ours "distress to Hari"; Vajrāṅga's quarrel is with Indra (2.3.14.19-23, 34; the book's Hindi): "to Indra".
+- 2.5.35.iti शिवदूतसंवादो: ours "the dialogue of Śiva's messenger"; the messenger is Śaṅkhacūḍa's (2.5.35.1, 11): "of Śiva and the messenger".
+- 2.5.54.iti: ours "the battle of Bāṇāsura with Rudra, Kṛṣṇa and others"; Rudra fights for Bāṇa (2.5.54.9-11): "of Bāṇāsura, Rudra, Kṛṣṇa and others".
+- 6.23.iti …शिष्यवर्ग…: ours "the line of disciples, Vyāsa and the others"; "the groups of disciples of Vyāsa and the others" (6.23.28-32).
+- 7.1.16.iti देवीशक्त्युद्भवो: ours "the emergence of the Devī, the Śakti"; "the arising of the Goddess's Śakti" (7.1.16.27-28).
+- 6.11.iti वामदेवब्रह्मवर्णनं: ours has Brahman described to Vāmadeva; in the adhyāya he himself speaks of it (6.11.22-33, 47-51), and Skanda's teaching begins with 6.12: "by Vāmadeva".
+- 5.9.iti, 5.10.iti नरकगति: ours "the passage to hell"; both adhyāyas tell the torments inside: "the state in hell".
+- 5.40.iti श्राद्धकल्पे, 5.42.iti पितृकल्पे: ours "in the section on …"; कल्प is the rule of a rite: "in the Śrāddhakalpa", "in the Pitṛkalpa".
+- 4.29.iti दारुकावन: ours "the Dāruka forest"; the forest of the rākṣasī Dārukā (4.29.5, 23).
+- 5.45.iti, 5.46.iti, 5.50.iti: ours "the incarnation of Mahākālikā, of Mahālakṣmī, of Śatākṣī"; the one Goddess comes as these: "as".
+- 3.26.20, 3.26.28 वैश्यनाथ "the merchant lord", 3.29.31, 3.29.50 कृष्णदर्शन "the dark-looking man": the names of these incarnations (3.26.1, 3.29.1), Vaiśyanātha and Kṛṣṇadarśana. 3.24.38 सुवर्चोवाच "she said": "Suvarcā said". 2.3.12.4 हिमगिरि "Himavat": "Himagiri".

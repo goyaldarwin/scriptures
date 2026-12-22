@@ -8,7 +8,7 @@ The works on the shelf are brought to one standard before new works join them: a
 | | Work | Size | Needs first |
 |---|---|---|---|
 | 1 | **What only a printed page can settle** in the Mahābhārata and the Śiva Purāṇa (`docs/reviews/mahabharata-lines.md`, `shiva-purana-lines.md`): scans named in each `reconciliation.md` | a few verses each | |
-| 2 | **Words marked with the meaning they have:** the Vālmīki Rāmāyaṇa and the Śrīmad Bhāgavata | `docs/PENDING.md` | |
+| 2 | **Words marked with the meaning they have:** the Śrīmad Bhāgavata | `docs/PENDING.md` | |
 | 3 | **The rules by task** (`docs/playbook/`): each rule a check can hold is held by one, and the written rule shrinks to a line | `docs/reviews/rules-to-hold.md` | |
 | 4 | **Word meanings where they are partial:** the Śrīmad Bhāgavata (none of its own yet), the Mahābhārata, and the Śiva Purāṇa's Hindi, root and grammar | `docs/PENDING.md` | |
 
