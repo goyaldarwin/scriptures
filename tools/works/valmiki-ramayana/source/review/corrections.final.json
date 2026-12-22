@@ -1,5 +1,12 @@
 [
  {
+  "id": "bala.1.39",
+  "from": "ते तु भरते",
+  "to": "गते तु भरते",
+  "reason": "The first letter ग is dropped in print: the pāda has seven syllables, and भरते, a locative absolute, wants its participle गते (the book's own English: “When Bharata, however, had left”).",
+  "check": "IIT Kanpur and valmikiramayan.net both read गते तु भरते श्रीमान्; the page (p. 62) prints ते."
+ },
+ {
   "id": "bala.2.10",
   "from": "पुमासं",
   "to": "पुमांसं",

@@ -24,6 +24,9 @@ A reader taps a word of a verse and sees nothing. You write the entry of each wo
 - …वर्णनं: "the description of …" = "…का वर्णन"; its case by the sentence (वर्णनं नाम … अध्यायः: प्रथमा, एकवचन).
 - a saṃhitā or khaṇḍa in the locative: "in the Rudra-saṃhitā" = "रुद्रसंहितामें"; its ordinal: "in the second" = "दूसरीमें" (of a saṃhitā), "दूसरेमें" (of a khaṇḍa).
 - X उवाच joined: "X said" = "X ने कहा"; ऊचतुः "the two said", ऊचुः "they said".
+- …कथनं "the account of …" = "…का कथन"; माहात्म्य "greatness" = "माहात्म्य"; महिमन् "glory" = "महिमा"; चरित, चरित्र "story" = "चरित्र"; लीला "play" = "लीला"; विहार "sport" = "विहार"; संवाद "the dialogue of X and Y" = "X और Y का संवाद". Members stand in the word's own order (शिवाशिव: Śivā and Śiva), whatever order our meaning of the verse has.
+- नाम before अध्यायः: `r` "नामन् + …", as in the shared entry नाम.
+- The kind of compound is written "षष्ठी तत्पुरुष समास", then case and number: "षष्ठी तत्पुरुष समास, प्रथमा, एकवचन".
 
 **Write** `batch-NN.json` beside the batch: `{"<word exactly as in keys>": {"hi", "en", "r", "g", "p"?}, …}`, every word of the keys, in their order, once; save as you go. Then `batch-NN.report.md`: one line each: sister entries you think wrong, a verse whose meaning or text looks wrong, "Open". Edit nothing in the repository. At the end run `python3 tools/meanings/sa_words_new.py check <the batch folder> NN` until it says 0 failures.
 

@@ -16,6 +16,10 @@ A reader taps a word and wants what it means **there**, nothing else. The dictio
   - सा, तेन, येन, यत्, किं, नाम, पुरा, परं, सर्वं, नित्यं, भव: ask what the word agrees with; if nothing, it is the adverb or particle. सह is "with" when an instrumental goes with it.
   - राम and its forms are Daśaratha's son, but for Paraśurāma (Bāla 74–76 and where he is named) and never by habit there: both Rāmas stand in those sargas. हरि is a monkey, Viṣṇu, Indra or a lion: the line says which. A name in a list of kings, sages or monkeys is that person.
   - महाबलम्, राक्षसं, वरं, दक्षिणां, युक्तं, कृतं: an adjective with its noun, or the noun itself.
+  - **Settled uses, the same number wherever they come:** भद्रं ते is "to you" [5]; तथैव च "and" [1]; शृणु मे वचनम् "my" [1]; विदितं ते "to you" [5]; नाम नामतः "by name" [2]; किम् with कार्यम् or an instrumental "what use, what need" [5]; काले काले [1].
+  - A locative or genitive absolute (हते रामे, गते काले, मे कृषतः, तेषां संवदताम्) takes the word's plain locative or genitive number; that its wording names only "in Rāma" is not a missing meaning.
+  - Two sister forms may number the same meanings differently (गतिः and गतिं, वरं and वरम्, रामः and रामो): read the list the batch gives for that very form, never the number you remember.
+  - A verse that is a syllable short, or a word that cannot be construed, is a report line under "Text": the page and the witnesses (`tools/works/valmiki-ramayana/source/witness/`) settle it.
   - A doubt about a common word: `word_marks.py show` prints how the finished works marked it; the same use has the same number here.
 
 You get a batch from `tools/meanings/word_marks.py prepare`: each verse, our checked meaning of it, then each word with several meanings and its numbered list. A word's meanings are given in full the first time a batch has it, then in English alone. Write `batch-NN.marks.json` beside it, every place of every verse, one verse per line:

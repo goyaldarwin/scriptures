@@ -25,9 +25,10 @@ The owner's Gita Press *Śrīmad Vālmīki-Rāmāyaṇa, with Sanskrit text and 
 ### A verse the book does not print
 - **sundara.1.154**: the book prints its English ("At the command of Śrī Rāma, I am going to seek her presence as his messenger …") but not its Sanskrit. Filled from IIT Kanpur (its 5.1.155): तस्याः सकाशं दूतोऽहं गमिष्ये रामशासनात्। कर्तुमर्हसि रामस्य साह्यं विषयवासिनि॥ — its रामशासनात् is the English's "at the command"; valmikiramayan.net has रामकारणात्.
 
-### Readings corrected against the witnesses (72)
+### Readings corrected against the witnesses (73)
 | Verse | Gita Press | Text | Why |
 |---|---|---|---|
+| bala.1.39 | ते तु भरते | गते तु भरते | The first letter ग was dropped: the pāda is a syllable short, and the locative absolute भरते wants गते (“when Bharata had left”, the book's English). |
 | bala.2.10 | पुमासं | पुमांसं | पुमासं is not a form; the accusative of पुंस् is पुमांसम्, with the anusvāra dropped in print. |
 | bala.3.26 | अङ्गलीयकदानं | अङ्गुलीयकदानं | अङ्गलीयक is not a word; the ु of अङ्गुलीयक (ring), which Gita Press prints elsewhere, was dropped. |
 | bala.5.8 | मुक्तपुष्पावकीेर्णेन | मुक्तपुष्पावकीर्णेन | The stray े on की is an extra sign that makes a non-word. |
