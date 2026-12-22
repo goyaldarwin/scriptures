@@ -194,7 +194,7 @@ Each is marked as our meaning stands. A line settled in its meaning or text leav
 - 22.2 ਪੁਰਖੁ is left out of both our meanings.
 - 91.6, 150.5, 317.6, 323.6: the closing ਸੁਧੁ is left out of our meaning; one decision for all.
 
-**Words that hold two meanings in one entry**, to be numbered once the whole Granth is marked, then their places marked: ਕਰਿ, ਸਾਚਾ, ਨਦਰਿ, ਦੂਜਾ, ਸਾਚੁ, ਆਖਿ, ਅੰਧ, ਲੋਕ, ਬੁਝੈ, ਭੇਦੁ, ਬੰਧ, ਫਿਰਹਿ, ਬੋਲਹਿ, ਨਿਮਖ, ਕਬਹੂੰ, ਕਬਹੂ, ਭਜੁ, ਭਰਮ, ਵੇਖੈ, ਭਰਿ, ਪਦਾਰਥ; and the four together, or not at all, ਰਹਿਆ, ਰਹੀ, ਰਹੇ, ਰਹਿਓ ("keeps on" beside "is left").
+**Words that hold two meanings in one entry**, to be numbered once the whole Granth is marked, then their places marked: ਕਰਿ, ਸਾਚਾ, ਨਦਰਿ, ਦੂਜਾ, ਸਾਚੁ, ਆਖਿ, ਅੰਧ, ਲੋਕ, ਬੁਝੈ, ਭੇਦੁ, ਬੰਧ, ਕੋਇ, ਕੋਈ, ਕੋਊ ("everyone" with ਸਭੁ), ਜਾਵੇ, ਦੀਨੀ, ਦੀਨੋ, ਥਾਨਿ, ਪਰੈ, ਪਰੇ, ਪਵੈ, ਪਇਆ, ਪਾਇਓ, ਫਿਰਹਿ, ਬੋਲਹਿ, ਨਿਮਖ, ਕਬਹੂੰ, ਕਬਹੂ, ਭਜੁ, ਭਰਮ, ਵੇਖੈ, ਭਰਿ, ਪਦਾਰਥ; and the four together, or not at all, ਰਹਿਆ, ਰਹੀ, ਰਹੇ, ਰਹਿਓ ("keeps on" beside "is left").
 
 ## guru-granth-sahib, Angs 347 to 580
 
@@ -214,6 +214,14 @@ Each is marked as our meaning stands. A line settled in its meaning or text leav
 - 746.1, 827.4 ਨਿਰਗੁਨ beside ਸਰਗੁਨ: ours "without form", the Darpan "beyond the three qualities". One gloss for both.
 - ਕਰਮ ਬਿਧਾਤਾ: ours is "who shapes each of us by our deeds" (438.1, 510.7, 567.1, 582.1, 583.1) and "who writes our destinies" (111.1, 159.2, 771.1). One wording would settle the marks too.
 - ਸਚੁ, "truth" or "the ever-abiding Name": ours has both; one rule for the Granth.
+
+## guru-granth-sahib, Angs 801 to 1030
+
+- 902.3 ਲਹਿਆ: the Darpan has "gone from people's minds", which suits the marks of Kalyug listed there; ours, with the Faridkot Teeka, "found". Worth a footnote.
+- ਸਹਜੇ, ਸਹਜ ਭਾਇ, ਸਹਜਿ ਸੁਭਾਇ: our English keeps "Sahaj" where our Punjabi says ਸਹਿਜੇ ਹੀ ("with ease"): 29.1, 30.2, 31.1, 31.3, 57.1, 57.2, 469.2, 483.4, 515.2, 607.2, 1123.3, 1174.1, 1174.2, 1249.2.
+- ਕਰਮਾ on the forehead: "grace" in ours at 252.3, 809.3, 964.10, 1139.2 and 1164.5, "good fortune" at 680.2, as both commentaries have it.
+- ਗੁਣੀ ਗਹੀਰ and ਰਿਧਿ ਸਿਧਿ: worded in several ways; one wording would settle the marks too.
+- 1088.9, 1239.1 ਕੀਤਾ ਕਿਆ ਸਾਲਾਹੀਐ: "what praise" in our Punjabi, "why praise" in our English; to be as at 766.1.
 
 ## manas, words marked across the whole work
 
