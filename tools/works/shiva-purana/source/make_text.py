@@ -22,7 +22,9 @@ What this script does, in order (each step is listed in reconciliation.md):
   8. zero-width joiners (श‍ृ for शृ, a web font's workaround) are removed; corrections.json → "lines" fixes the rest;
   9. each adhyāya's title from topics.json (ours: written from the adhyāya's own title);
  10. a verse's first half-śloka (16 syllables) that lacks its । gets it, as the book prints every half-śloka;
- 10. corrections.json → "insert": a verse the copy drops, from the witness reconciliation.md names, after the verse keyed.
+ 10. corrections.json → "insert": a verse the copy drops, from the witness reconciliation.md names, after the verse keyed;
+ 11. corrections.json → "words": a word or two put right inside a verse of text.txt ({verse id: [{from, to, page, why}]};
+     "page" is the scan page that prints it, null where the owner's scans have no Sanskrit).
 """
 import json, re, sys, os, unicodedata
 from collections import Counter
@@ -166,6 +168,12 @@ def main(src, work):
                 items.append({'id': f'{sec}.iti', 'p': part, 's': sec, 'y': 'iti', 'n': '', 'v': [t]}); keymap[f'{sec}.iti'] = [f'{ref}#colophon']
             else:
                 raise SystemExit(f'{ref}: no closing words')
+    for x in items:
+        for w in C['words'].pop(x['id'], []):
+            t = '\n'.join(x['v'])
+            if t.count(w['from']) != 1: problems.append(f"{x['id']}: {w['from']} stands {t.count(w['from'])} times"); continue
+            x['v'] = t.replace(w['from'], w['to']).split('\n'); log['word put right'] += 1
+    problems += [f'{v}: a correction for no verse' for v in C['words']]
     if problems:
         print('\n'.join(problems)); raise SystemExit(f'{len(problems)} problems')
     used = {k for sect in ('lines', 'speaker', 'drop', 'unnumbered', 'number', 'opening', 'type', 'insert') for k in C[sect]}

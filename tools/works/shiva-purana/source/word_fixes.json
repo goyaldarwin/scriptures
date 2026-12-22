@@ -204,6 +204,586 @@
   "वेदेभ्यो": {
    "en": "from the Vedas",
    "why": "2.3.28.24, the text corrected to the book (scan p. 613); the book's Hindi: वेद एवं देवतासे विमुख"
+  },
+  "द्विजैर्मुनिनायक": {
+   "en": "by the twice-born; O leader of sages",
+   "why": "6.15.48, dvijaiḥ, by the twice-born"
+  },
+  "अभक्तानां": {
+   "en": "of those without devotion",
+   "why": "7.2.25.64, note taken out"
+  },
+  "व्योमकेशस्तवं": {
+   "en": "the hymn to Vyomakeśa",
+   "why": "7.1.33.57, the name in full"
+  },
+  "मेखलामध्यतः": {
+   "en": "from the middle of the girdle (mekhalā)",
+   "why": "7.2.27.8, note taken out"
+  },
+  "ऊषापुत्रस्य": {
+   "en": "of Ūṣā's son",
+   "why": "2.5.56.17, Ūṣā, with long ū, as in our meaning"
+  },
+  "बाद्याश्च": {
+   "en": "beginning with ba; and",
+   "why": "7.2.38.69, ba, as in our meaning"
+  },
+  "तदंशस्य": {
+   "en": "of [Sugrīva,] born of his (the Sun's) portion",
+   "why": "3.20.12, doubt taken out"
+  },
+  "व्यज्ञापयन्मुनीन्": {
+   "en": "made known, presented; the sages",
+   "why": "7.2.41.35, note taken out"
+  },
+  "तत्त्वेष्वपि": {
+   "en": "among the tattvas; also",
+   "why": "7.2.35.23, tattveṣu, not teṣu"
+  },
+  "कामानामपि": {
+   "en": "of desires; even",
+   "why": "5.24.32, kāmānām, of desires"
+  },
+  "प्रमथैर्भीमविक्रान्तैः": {
+   "en": "by the Pramathas; of terrible valour",
+   "why": "2.5.47.21, pramathaiḥ, Śiva's gaṇas"
+  },
+  "पुण्यापुण्यात्मकं": {
+   "en": "consisting of merit and demerit (puṇya-apuṇya)",
+   "why": "7.2.10.41, note taken out"
+  },
+  "श्रौतैः": {
+   "en": "Vedic, from the Śruti",
+   "why": "7.2.8.24, note taken out"
+  },
+  "क्रमोऽविवक्षितो": {
+   "en": "sequence; not intended",
+   "why": "7.2.7.22, kramaḥ avivakṣitaḥ, the negative was missing"
+  },
+  "येऽविचिन्त्य": {
+   "en": "those who; without considering",
+   "why": "7.2.10.64, ye avicintya, the negative was missing"
+  },
+  "जज्ञेऽभिमानिनः": {
+   "en": "was born; of him who has the sense of self",
+   "why": "7.1.10.23, jajñe, was born (not 'with the sacrifice')"
+  },
+  "योजयेत्परमे": {
+   "en": "should join; to the supreme",
+   "why": "7.2.18.48, yojayet, should join"
+  },
+  "स्तब्धप्रभञ्जनविवर्द्धितसर्वजन्तोः": {
+   "en": "of [you], the wind that shatters (prabhañjana) what is rigid (stabdha), by whom all creatures (sarva-jantu) are made to thrive (vivardhita)",
+   "why": "2.5.50.26, sense as in our meaning"
+  },
+  "तद्गणान्": {
+   "en": "his; Gaṇas (attendants)",
+   "why": "2.5.47.26, tad-gaṇān"
+  },
+  "पदमुच्चरन्": {
+   "en": "the word; uttering",
+   "why": "6.13.68, note taken out"
+  },
+  "यत्तत्त्वमहो": {
+   "en": "what; reality; oh!",
+   "why": "2.1.6.50, yat tattvam aho (not 'of yours')"
+  },
+  "गोप्तान्ते": {
+   "en": "protector; at the end",
+   "why": "7.1.6.14, goptā ante"
+  },
+  "सोद्घातैरनिरुद्धैरथापि": {
+   "en": "with the upward impulse (udghāta); unrestrained; or; also",
+   "why": "7.1.32.46, aniruddhaiḥ, unrestrained"
+  },
+  "विंशतिग्रामके": {
+   "en": "in the village named Viṃśati",
+   "why": "4.5.36, a name, as in our meaning"
+  },
+  "सम्पन्नौ": {
+   "en": "the two became, attained to",
+   "why": "5.44.81, note taken out"
+  },
+  "सङ्ग्रहस्त्वेष": {
+   "en": "a compendium; indeed; this",
+   "why": "7.2.11.46, saṅgrahaḥ tu eṣaḥ"
+  },
+  "अतीतब्रह्मणां": {
+   "en": "of past Brahmās",
+   "why": "3.9.33, one compound"
+  },
+  "भाग्योदयादत्र": {
+   "en": "through the rising of fortune; here",
+   "why": "2.3.11.21, atra, here"
+  },
+  "विप्रपत्न्यास्तु": {
+   "en": "of the brahmin's wife; and",
+   "why": "3.31.64, genitive with paśyantyāḥ; note taken out"
+  },
+  "शक्तित्रयोत्थानं": {
+   "en": "the arising of the three powers (śakti)",
+   "why": "7.2.4.35, śakti was missing"
+  },
+  "अप्यस्य": {
+   "en": "also; his",
+   "why": "2.5.40.12, api asya"
+  },
+  "घस्रेऽपि": {
+   "en": "on the day; also",
+   "why": "2.3.53.20, locative"
+  },
+  "तद्रन्ध्राद्विस्फुलिङ्गवत्": {
+   "en": "from its aperture; like a spark",
+   "why": "7.2.27.16, note taken out"
+  },
+  "सम्बभूवुर्गतप्राणा": {
+   "en": "became; lifeless, their life-breath gone",
+   "why": "3.23.6, note taken out"
+  },
+  "कनिष्ठाऽक्षरिणी": {
+   "en": "the little finger; not letting [the merit] leak away (a-kṣariṇī)",
+   "why": "7.2.14.42, akṣariṇī, the negative was missing"
+  },
+  "तस्मान्मुक्त्यै": {
+   "en": "therefore; for liberation",
+   "why": "7.2.22.50, muktyai, dative"
+  },
+  "पुत्राश्चाधर्मलक्षणाः": {
+   "en": "sons; and; bearing the marks of adharma",
+   "why": "7.1.17.16, adharma, now printed in full"
+  },
+  "विहतं": {
+   "en": "struck down, destroyed",
+   "why": "2.3.44.6, vihatam, as in our meaning"
+  },
+  "सप्तमस्यान्तरे": {
+   "en": "of the seventh; in the period (manvantara)",
+   "why": "7.2.9.6, antare"
+  },
+  "तत्पुत्रञ्च": {
+   "en": "their son; and",
+   "why": "2.1.1.4, note taken out"
+  },
+  "मायेयं": {
+   "en": "pertaining to Māyā",
+   "why": "7.2.30.75, note taken out"
+  },
+  "शक्त्यात्मनैव": {
+   "en": "by Śakti as its very self; indeed",
+   "why": "7.2.4.28, note taken out"
+  },
+  "मातॄर्दक्षिणदिग्दले": {
+   "en": "the Mothers; on the petal of the southern quarter",
+   "why": "7.2.30.17, note taken out"
+  },
+  "ऊँकारादनु": {
+   "en": "from the syllable oṃ; after",
+   "why": "7.2.17.20, the two parts told apart"
+  },
+  "धर्मान्नानाविधान्भ्रात्रा": {
+   "en": "righteous acts; of various kinds; by [your] brother",
+   "why": "3.41.58, note taken out"
+  },
+  "कुमारमुखतो": {
+   "en": "from the mouth of Kumāra",
+   "why": "7.1.34.9, no Umā in the word"
+  },
+  "अञ्जनाद्रिप्रतीकाशमघोरं": {
+   "en": "resembling a mountain of collyrium (añjana-adri); Aghora",
+   "why": "7.2.31.33, adri, mountain (not ādi)"
+  },
+  "सर्वशक्तिनिबर्हणम्": {
+   "en": "destroying every power (sarva-śakti)",
+   "why": "7.1.21.3, sarva, every (not Śarva)"
+  },
+  "वाक्यतः": {
+   "en": "according to the statement",
+   "why": "6.13.33, vākyataḥ (not 'restrained in speech')"
+  },
+  "दुःसहदानवः": {
+   "en": "the unbearable, irresistible demon",
+   "why": "2.5.57.41, one compound; note taken out"
+  },
+  "भार्यायामर्चिषि": {
+   "en": "in [his] wife; in Arcis",
+   "why": "5.32.12, note taken out"
+  },
+  "मूर्तिर्महादेव्या": {
+   "en": "an image; of the great goddess",
+   "why": "5.51.41, note taken out"
+  },
+  "सुप्तः": {
+   "en": "asleep",
+   "why": "7.2.14.67, note taken out"
+  },
+  "शिखामूर्त्ती": {
+   "en": "the two topknot-forms",
+   "why": "7.2.31.43, śikhā, topknot"
+  },
+  "तत्तदाहुर्महाभागास्तयोस्तेजोविजृम्भितम्": {
+   "en": "each of these; [they] declare; the illustrious ones; of those two; the unfolding of splendour",
+   "why": "7.2.4.68, tat tat āhuḥ, made plain"
+  },
+  "अनिदम्प्रथमं": {
+   "en": "without a first beginning",
+   "why": "7.1.31.93, an-idam-prathama, one word"
+  },
+  "कालीपितः": {
+   "en": "O father of Kālī",
+   "why": "2.3.47.14, pitaḥ, vocative of pitṛ (not pati)"
+  },
+  "अविद्यमाने": {
+   "en": "not being available, when there was none",
+   "why": "5.38.9, note taken out"
+  },
+  "शिवाशक्तिप्रवर्द्धितः": {
+   "en": "strengthened by Śivā's power (śakti)",
+   "why": "2.4.16.19, Śivā, the Goddess, his mother"
+  },
+  "तमभिषेचयेत्": {
+   "en": "him; should bathe, consecrate",
+   "why": "7.2.20.8, tam, the disciple; note taken out"
+  },
+  "केचिदुत्तानपादका": {
+   "en": "some; with their feet turned upward",
+   "why": "5.7.31, uttāna-pādaka"
+  },
+  "चतुष्कलमनुत्तमम्": {
+   "en": "having four kalās; unsurpassed",
+   "why": "2.1.8.44, catuṣ-kala"
+  },
+  "दंष्ट्राङ्कुरेणोद्धरतः": {
+   "en": "with the tip of his tusk; of him lifting up",
+   "why": "2.5.42.47, note taken out"
+  },
+  "तन्मन्त्रान्": {
+   "en": "those mantras",
+   "why": "6.13.45, note taken out"
+  },
+  "भुक्तभोगां": {
+   "en": "whose enjoyments have been enjoyed",
+   "why": "7.1.6.29, no 'but' in the word"
+  },
+  "इन्द्रजिच्चेन्द्रसेनानीस्तारकासुरजित्तथा": {
+   "en": "conqueror of Indra; and; commander of Indra's army; conqueror of the asura Tāraka; likewise",
+   "why": "7.2.31.72, ca indrasenānīḥ (not candra)"
+  },
+  "साऽपरा": {
+   "en": "it, she; the lower",
+   "why": "7.2.4.75, note taken out"
+  },
+  "प्रमाणमत्र": {
+   "en": "the proof; here, on this matter",
+   "why": "7.1.31.2, note taken out"
+  },
+  "शैलान्तःपुरचारिकाः": {
+   "en": "attendants (cārikā) of the mountain's inner apartments (śaila-antaḥpura)",
+   "why": "2.3.46.23, one compound"
+  },
+  "कथयामासुर्यथावदनुपूर्वशः": {
+   "en": "narrated; accurately; in due order",
+   "why": "5.46.4, note taken out"
+  },
+  "ज्ञानक्रियाचिकीर्षाभिस्तिसृभिः": {
+   "en": "by knowledge, action and will (cikīrṣā, the desire to act); by three",
+   "why": "7.2.4.31, one compound"
+  },
+  "षष्ट्यासुराणां": {
+   "en": "with sixty [thousand]; of asuras",
+   "why": "5.47.48, ṣaṣṭyā, with sixty"
+  },
+  "सर्वविद्यानामित्याद्याः": {
+   "en": "of all knowledges; thus; beginning with",
+   "why": "6.3.19, ādyāḥ, beginning with"
+  },
+  "सर्वमान्यस्य": {
+   "en": "of him who is honoured by all",
+   "why": "3.31.36, sarva-mānyasya"
+  },
+  "कालादयस्तत्र": {
+   "en": "Kāla and the others; there",
+   "why": "6.15.36, kāla-ādayaḥ, not 'arising'"
+  },
+  "स्वतेजः": {
+   "en": "one's own vital energy",
+   "why": "2.5.42.36, tejas, as in our meaning"
+  },
+  "मूर्तिषु": {
+   "en": "among bodies, forms",
+   "why": "7.1.12.66, mūrtiṣu (not muktiṣu)"
+  },
+  "तापयंस्तान्": {
+   "en": "tormenting; them",
+   "why": "7.1.26.9, tāpayan (not tarpayan)"
+  },
+  "कर्मभिर्घोरैर्दुष्कर्मबलदर्पिणः": {
+   "en": "by deeds; terrible; arrogant (darpin) with the power (bala) of misdeeds (duṣkarma)",
+   "why": "5.8.4, instrumental"
+  },
+  "सर्वतश्चक्रवर्तिनः": {
+   "en": "all around; the sovereigns (cakravartins)",
+   "why": "7.2.30.10, note taken out"
+  },
+  "सर्वदास्माभिर्वन्द्यो": {
+   "en": "always; by us; to be worshipped",
+   "why": "2.5.6.11, asmābhiḥ (not ātmabhiḥ)"
+  },
+  "दिग्वधूमुखवाससः": {
+   "en": "veils (vāsas) over the faces (mukha) of the maidens of the quarters (dig-vadhū)",
+   "why": "3.14.8, sense as in our meaning"
+  },
+  "गुहमूर्ध्नि": {
+   "en": "over the head of Guha",
+   "why": "2.4.12.17, note taken out"
+  },
+  "विपद्येत": {
+   "en": "should perish, perishes",
+   "why": "7.2.39.33, singular"
+  },
+  "समुत्पथप्रस्थितमप्रधृष्यो": {
+   "en": "that had set out on a wrong path; unassailable",
+   "why": "7.1.22.72, no 'he' in the word"
+  },
+  "खसृमः": {
+   "en": "Khasṛma",
+   "why": "5.41.11, the name as printed"
+  },
+  "समयाद्धंसमारुह्य": {
+   "en": "departed; [his] swan; having mounted",
+   "why": "3.14.26, sam-ayāt haṃsam āruhya; note taken out"
+  },
+  "वल्लीभिर्बद्ध्वा": {
+   "en": "with creepers; having tied",
+   "why": "3.39.27, no 'and' in the word"
+  },
+  "केसरजालस्य": {
+   "en": "of the cluster of filaments (kesara-jāla)",
+   "why": "7.2.33.10, genitive, no asya"
+  },
+  "हृदाद्यस्त्रान्तमेव": {
+   "en": "beginning with Hṛd (the heart) and ending with Astra; indeed",
+   "why": "7.2.25.3, hṛd-ādi (not Rudra)"
+  },
+  "सम्प्रोक्षयेत्पद्ममस्त्रेणाग्नेयगोचरम्": {
+   "en": "should sprinkle; the lotus; with the astra mantra; in the south-east (Agni's quarter)",
+   "why": "6.6.10, āgneya-gocaram"
+  },
+  "कुर्यात्पूर्णावसानकम्": {
+   "en": "should perform; ending with the full oblation (pūrṇā)",
+   "why": "7.2.20.5, pūrṇā (not pūrva)"
+  },
+  "पात्यसुरान्": {
+   "en": "protects; the asuras",
+   "why": "7.2.2.27, pāti; note taken out"
+  },
+  "भावपूर्वकम्": {
+   "en": "preceded by heartfelt feeling (bhāva)",
+   "why": "7.2.10.58, note taken out"
+  },
+  "श्रद्धालुभिर्भूयः": {
+   "en": "by the faithful; repeatedly",
+   "why": "5.42.34, instrumental"
+  },
+  "सन्तप्तक्षीरमुत्तमम्": {
+   "en": "who had hot milk; excellent",
+   "why": "7.1.34.11, santapta, hot (not santṛpta)"
+  },
+  "प्रजपेत्प्रीत्या": {
+   "en": "should recite; with devotion",
+   "why": "6.13.45, note taken out"
+  },
+  "शाययेत्तां": {
+   "en": "one should lay; it (the image)",
+   "why": "7.2.36.46, tām, singular"
+  },
+  "शूद्राणामन्त्यजातीनां": {
+   "en": "of śūdras; of low-born castes (antya-jāti)",
+   "why": "7.2.15.63, doubt taken out"
+  },
+  "दद्यात्पशुसन्ततिः": {
+   "en": "should give [it] (with the na before: should not); offspring who are paśus (uninitiated)",
+   "why": "7.2.39.60, na dadyāt, the na printed before it"
+  },
+  "विघसाख्यमेव": {
+   "en": "named Vighasa; indeed",
+   "why": "2.5.45.45, the name as printed"
+  },
+  "भूवृद्ध्या": {
+   "en": "through the increase of the world (bhū)",
+   "why": "1.18.74, bhū, the world (not ash)"
+  },
+  "पुरैश्च": {
+   "en": "with cities; and",
+   "why": "7.1.12.72, puraiḥ (not paraiḥ)"
+  },
+  "क्षेत्रपालाष्टभैरवाः": {
+   "en": "O Kṣetrapālas and eight Bhairavas",
+   "why": "2.5.33.2, note taken out"
+  },
+  "सन्तोषिताहिकुलसर्वग": {
+   "en": "O you who gladden the race of serpents (ahi-kula); O all-pervading one",
+   "why": "2.5.50.26, ahi-kula was missing"
+  },
+  "राधशुक्लतृतीयायां": {
+   "en": "on the bright third of Rādha (Vaiśākha)",
+   "why": "2.2.15.21, Rādha is Vaiśākha"
+  },
+  "सुरभिर्महिषांस्तथा": {
+   "en": "Surabhi; buffaloes; likewise",
+   "why": "5.32.50, notes taken out"
+  },
+  "नारदाद्यानृषीन्सर्वान्स": {
+   "en": "Nārada and the others; sages; all; he",
+   "why": "2.4.18.19, object of the verb"
+  },
+  "पार्थिवस्थाने": {
+   "en": "at the place of the earthen [liṅga]",
+   "why": "4.16.36, note taken out"
+  },
+  "शरण्येश्वरविश्रुतम्": {
+   "en": "renowned as Śaraṇyeśvara",
+   "why": "4.1.41, one compound"
+  },
+  "भूमिशुद्धिं": {
+   "en": "purification of the ground",
+   "why": "2.3.22.38, note taken out"
+  },
+  "स्नापयेद्विधिना": {
+   "en": "he should bathe; duly, by rule",
+   "why": "2.1.11.52, snāpayet (not sthāpayet)"
+  },
+  "आज्ञैकसारमैश्वर्यमाज्ञा": {
+   "en": "having command as its sole essence (ājñā-eka-sāra); sovereignty, lordship; the Command",
+   "why": "7.1.28.2, the last part was missing"
+  },
+  "शृतम्": {
+   "en": "boiled",
+   "why": "7.1.34.27, note taken out"
+  },
+  "ममेशानसुत": {
+   "en": "my; O son of Īśāna (Śiva)",
+   "why": "2.4.6.19, mama īśāna-suta"
+  },
+  "कुतस्तेऽद्य": {
+   "en": "how, whence; your; today",
+   "why": "3.23.18, kutaḥ te adya"
+  },
+  "सर्वमन्वन्तरानुकीर्तनं": {
+   "en": "the recounting of all the manvantaras",
+   "why": "5.34.iti, colophon"
+  },
+  "तृणान्येव": {
+   "en": "grass; only, indeed",
+   "why": "5.35.12, tṛṇāni eva"
+  },
+  "ज्योतिर्लिङ्गतदुपलिङ्गमाहात्म्यवर्णनं": {
+   "en": "the description of the greatness of the jyotirliṅgas and their upaliṅgas",
+   "why": "4.1.iti, colophon"
+  },
+  "तैश्चैवाभिवृतः": {
+   "en": "by them; and; indeed; surrounded",
+   "why": "2.5.33.47, taiḥ ca eva abhivṛtaḥ"
+  },
+  "स्यान्नह्युपायतः": {
+   "en": "would become; not indeed; by any means",
+   "why": "5.23.12, syāt nahi upāyataḥ"
+  },
+  "सैवोग्रतारिका": {
+   "en": "she; herself; Ugratārikā",
+   "why": "5.47.15, sā eva ugratārikā"
+  },
+  "अन्धकगणजीवनप्राप्तिवर्णनं": {
+   "en": "the description of Andhaka's gaining life as a gaṇa",
+   "why": "2.5.49.iti, colophon"
+  },
+  "साध्यस्तु": {
+   "en": "yet to be accomplished (sādhya); but",
+   "why": "7.2.14.69, sādhyaḥ tu"
+  },
+  "भर्तुरिदमाह": {
+   "en": "of [her] husband; this; said",
+   "why": "6.2.20, bhartuḥ idam āha"
+  },
+  "भानोश्चिद्रूपाऽभिन्नैवेति": {
+   "en": "of the sun; of the nature of consciousness; not distinct; indeed; thus",
+   "why": "7.1.29.34, bhānoḥ cid-rūpā abhinnā eva iti"
+  },
+  "षट्त्रिंशन्": {
+   "en": "thirty-six",
+   "why": "7.2.37.29, numeral"
+  },
+  "खसृमश्चैव": {
+   "en": "Khasṛma; and; also",
+   "why": "5.41.15, khasṛmaḥ ca eva"
+  },
+  "बौद्धो": {
+   "en": "of the intellect (buddhi)",
+   "why": "7.2.6.1, bauddhaḥ"
+  },
+  "यद्यवश्यं": {
+   "en": "if; necessarily",
+   "why": "5.41.17, yadi avaśyam"
+  },
+  "संन्यस्तमित्यतो": {
+   "en": "'renounced' (saṃnyastam); thus; after that",
+   "why": "6.13.70, saṃnyastam iti ataḥ"
+  },
+  "योगश्चैषां": {
+   "en": "combination; and; of these",
+   "why": "7.2.7.14, yogaḥ ca eṣām"
+  },
+  "वासोऽन्यद्": {
+   "en": "cloth, garment; another",
+   "why": "7.2.21.31, vāsaḥ anyat"
+  },
+  "गन्तुमेवाहमुद्युक्तः": {
+   "en": "to go; indeed; I; ready, prepared",
+   "why": "2.2.35.48, gantum eva aham udyuktaḥ"
+  },
+  "समनन्तरमेव": {
+   "en": "immediately afterwards; indeed",
+   "why": "5.42.33, samanantaram eva"
+  },
+  "घुश्मेशज्योतिर्लिङ्गोत्पत्तिमाहात्म्यवर्णनं": {
+   "en": "the description of the glory of the origin of the Ghuśmeśa jyotirliṅga",
+   "why": "4.33.iti, colophon"
+  },
+  "चैत्यन्ते": {
+   "en": "and; goes (with the vi before it: withdraws); at the end",
+   "why": "7.1.6.27, vi ca eti ante"
+  },
+  "मिश्रश्चाक्षरश्चामृतोऽव्ययः": {
+   "en": "mixed; and; imperishable; and; immortal; undecaying",
+   "why": "7.2.6.15, miśraḥ ca akṣaraḥ ca amṛtaḥ avyayaḥ"
+  },
+  "सम्भवेदिह": {
+   "en": "would arise; here",
+   "why": "5.22.19, sambhavet iha"
+  },
+  "तामद्भुतामन्तर्मुमोदातीव": {
+   "en": "her; wondrous; within; rejoiced; exceedingly",
+   "why": "2.3.11.2, tām adbhutām antaḥ mumoda atīva"
+  },
+  "सोऽन्धकं": {
+   "en": "he; to Andhaka",
+   "why": "2.5.47.33, saḥ andhakam"
+  },
+  "मनुदृष्टं": {
+   "en": "seen by Manu",
+   "why": "2.1.11.26, manu-dṛṣṭam"
+  },
+  "तच्छिश्नं": {
+   "en": "that; organ (penis)",
+   "why": "2.3.49.8, tat śiśnam"
+  },
+  "तेऽप्यकृत्रिमभावाश्चेच्छिवे": {
+   "en": "they; too; of unfeigned devotion; if; to Śiva",
+   "why": "7.2.15.64, te api akṛtrima-bhāvāḥ cet śive"
+  },
+  "इत्यूषावचनं": {
+   "en": "thus; Ūṣā's words",
+   "why": "2.5.52.35, iti ūṣā-vacanam"
   }
  },
  "own": [

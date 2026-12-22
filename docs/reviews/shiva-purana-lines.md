@@ -1,0 +1,361 @@
+# Śrī Śivamahāpurāṇa: what the readers left open
+
+Points met when our English was read whole beside the Gita Press's Hindi, by two readers apart and a judge. Text and meaning stand as they are; a point settled leaves this list, and its reason goes into the work's `reconciliation.md`.
+
+## For the owner
+
+- **2.2.23.14 स दासोऽहं**: the page prints it so, and ours is "I am his servant". The Hindi divides the same letters सदा सोऽहं, "he is always I myself", which suits the verse better.
+- **2.2.25.52 स हि प्रभुः**: the page prints it so (he told the separation plainly); verses 56 and 59 and the Hindi say he told no one (न हि).
+- **7.1.8.31**: the Hindi has a closing verse that our text does not (a salutation to Śaṅkara, whose command the world obeys): very likely a verse is missing from the copy, to be looked for in another.
+- **6.13.49**: the instruction for the second pāda is very likely भुवरोम् (so the Hindi, and 51), but the exact words are not certain. It is a rite.
+- **सूतिकृत्, सूतिकर, महोतिकृत् and their kin** (47 verses), Śiva's epithet: ours is "performer of fine sports" (सु + ऊति, play: Monier-Williams; 3.34.20 and 3.34.37 use ऊति so). The Hindi has "creator" at 2.2.16.1, 2.3.25.7 and 2.3.26.1, and "protector" at 2.2.26.11.
+- **2.4.1.39 निषेक**: "conception" in ours, as at 2.3.51.27, not "destiny".
+- **One word in several dresses** throughout the English: brahmin, Brahmin, brāhmaṇa, Brāhmaṇa; gaṇa, asura, daitya, rākṣasa with a small letter and a capital. One choice for the whole work.
+
+## Verse by verse
+
+- 1.11.59 द्वाहं: page 85 prints द्वाहं too, so the text stays; but the book's own Hindi has दाह (cremation) and द्वाह is not in the dictionary (two days is द्व्यह), so the book itself very likely misprints दाहं. If the owner allows it: "The cremation, the tenth-day rite, …".
+- m.3.41 कथा समाप्तौ: page 24 prints it as two words, as we have it; the sense is the compound कथासमाप्तौ; the text stays.
+- m.3.52 मां महापापे: page 25 prints the same; the text stays, and ours ("me, a great sinner") is right.
+- m.7.50 अस्पष्टरूपं: page 44 prints the same; the text and ours stay, though the teacher's Hindi reads अस्पृष्ट (never touched).
+- 1.3.3 पुराणप्रवणं: page 55 prints the same; the text stays. Ours, "excellent among Purāṇas", gives the teacher's प्रवर; प्रवण by itself is "inclined, disposed to". No reader proposed a change.
+- 1.9.42 अभ्यर्यं: page 74 prints the same (for अभ्यर्च्यं, to be worshipped, a slip of the book); the text stays, ours is right.
+- 1.12.8 शतनदीतीरे: page 87 prints the same; ours follows it.
+- 1.7.11: ours opens with "...he, the partless one"; now that 1.7.10 ends with a comma, the "..." should go.
+- 1.14.27: वारादीनां फलं विदुः is hard but stands in the text; ours keeps to the words, left.
+- 1.15.52: the page (109) prints माषादीनां च मुद्गानां as we have it; the Hindi's "covered" fruits rest on another word. Text and meaning stay.
+- 1.16.51-57: the teacher takes कृत्तिका- with the weekdays as the asterism, ours as the month; the row begins with the Sundays of Kārtika (1.16.49), so ours stays. If the owner prefers the asterism, all the weekdays (51, 53-57) change together.
+- 1.16.109: the page (120) prints पुरुषैश्चापि; the text stays. Ours has "natural and personal" here and "material … of the Puruṣa" for the like pair in 1.17.75-76; the two might be made to agree.
+- 1.16.80-81: महापूर्ण is glossed "great complete" and "great full measure"; one gloss would be better.
+- 1.16.50 and 1.14.44: ब्रह्मप्रतिष्ठा is an image of Brahmā in one and the installing of brāhmaṇas in the other; the words allow each, left.
+- 1.17.37: the page (126) prints राजपितृणां with the short ṛ; the text stays.
+- 1.18.40: the page (140) prints लिङ्गमुत्तम्, a syllable short of उत्तमम्; the text stays.
+- 1.18.134: the page (147) prints तेऽशून्ये with the avagraha, "in what is not empty"; ours reads ते शून्ये, "what is not filled by you". The teacher passes over the words; not settled, left.
+- 1.18.152: the page (149) prints जनितानिव, which agrees with nothing in the verse; text and meaning stay.
+- 1.19.16: the page (151) prints प्रकृत्य, and 1.21.4 (page 161) अकृत्वा in the same śloka; both stay as printed.
+- 1.19.20: दशैकादशकं यावत् (page 151) names no unit; ours supplies days, the teacher years. Open.
+- 1.22.18: the page (167) prints त्रिःपिबेत् closed up, as we have it; it stays.
+- 1.23.38: the page (172) prints संसारमघोरमपि; the sense wanted, and given by ours and the teacher, is घोर. The text stays.
+- 1.24.47: the page (178) prints निस्तारवानास्थितं; the teacher has no deliverance from that hell, ours "even if he stands on the path of deliverance". Not settled, left.
+- 1.24.91: the page (182) prints नभस्तत्त्वं, though its Hindi has the sky and the sattva quality and nine deities are promised (1.24.88), which wants नभस्सत्त्वं. By the rule the text and ours stay; worth the owner's look.
+- 1.25.52: the page (189) prints ज्ञात्वा ज्ञात्वा; the teacher reads ज्ञात्वाज्ञात्वा, "knowing or not knowing". The text and ours stay.
+- 2.1.1.9: the page (196) prints सर्वज्ञो प्राप्तोऽसि; the text stays.
+- 2.1.3.48: the page (207) prints त्रस्तासीन्मनेप्सितम्, a syllable short, as we have it; the text stays.
+- 2.1.4.61: the page (214) prints भस्मपूताङ्गो before शि; the text stays.
+- 2.1.6.10: the page (220) prints नोपचयोऽपि च a second time. The sense wanted, and given by ours and the teacher, is अपचय, decrease; the text stays.
+- 2.1.6.36: the page (222) prints both सुखम्, with no negative; the text stays and the meaning now follows it.
+- 2.1.7.24: the page (226) prints निद्राविक्लिन्न नीरजामललोचनः with the space, as we have it; it stays.
+- 2.1.8.46: the page (234) prints लेहितम्, which gives no sense here; ours has "red", from लोहितम्, and the teacher passes over it. The text and ours stay; worth the owner's look.
+- 2.1.11.51: the page (249) prints आचनीयं, a syllable short of आचमनीयं, which ours gives; the text stays.
+- 2.1.14.80: the page (273) prints यक्षराजो, in the dictionary only Kubera; the disease (यक्ष्मन्) rests on गच्छेत्, the ailments around and the teacher. The text stays, the meaning is changed.
+- 2.1.15.38: बुद्धिपूर्वः is so printed (page 278); from memory, other Purāṇas have अबुद्धिपूर्व, unintended, in the like passage (not checked). The text stays.
+- 2.1.15.40: the page (278) prints ज्ञात्वा साधकम् with a space and no avagraha; the meaning reads ज्ञात्वा + असाधकम्, the same letters. The text stays as printed.
+- 2.1.17.8: the page (285) prints अष्टौ विद्यां, a plural number beside a singular; the text stays.
+- 2.1.17.40: the page (287) prints मम मातुः as we have it: "my mother's", "for my mother" (ours) or, with the teacher, the son's own mother's. Open; ours stays.
+- 2.1.12.8: "by Viṣṇu and by me" is as possible as ours, "together with me"; ours stays.
+- 2.2.3.65: the page (318) prints काममक्षयं; the verse has no word for the curse, and ours leaves अक्षयम् out. Whether it belongs to Kāma or to an unspoken curse (so the teacher) is not settled.
+- 2.2.6.52: the page (333) prints भविष्यति where the copy has भविष्यसि; the second person fits the verse (त्यज, 53) and the teacher, so the copy's form is left. The sense is the same.
+- 2.2.6.58: the page (333) prints खं च दृष्ट्वा लभेत्पुनः with no subject named; ours supplies the Moon, the teacher Sandhyā. Left.
+- 2.2.16.41: यदासक्तः can be यदा आसक्तः (ours) or यदा असक्तः (the teacher). Left.
+- 2.2.18.4: सत्या भक्त्या can be his devotion to Satī (ours) or hers (the teacher). Left.
+- 2.2.20.18: the page (397) prints परदारकृतात्त्यागान्मुक्तिं; ours supplies "the sin", which the verse does not name. Text and meaning stay.
+- 2.2.20.43: the page (399) prints उवाच, though no speech follows and the teacher has him seated there (उवास). Text and ours stay.
+- 2.2.20.51: स्वधाम प्राप can be Dakṣa's return (ours) or Śambhu's (the teacher). Left.
+- 2.2.21.38: the page (404) prints प्रमत्वानीक्ष्यतेक्षाश्च सलिलीहृदयाः, which cannot be construed; ours and the teacher both guess. Left.
+- 2.2.21.41: the page (404) prints शान्तिमाप तया विना without a "not"; the sense needs one, and ours and the teacher supply it. The text stays.
+- 2.2.22.10: the page (406) prints वलयो दृश्यन्ते करभाश्रिताः; obscure. Left.
+- 2.2.22.17: the page (406) prints हर्षं गच्छन्ति with no subject; ours supplies the swans, the teacher the peacock and the sāraṅga. Left.
+- 2.2.22.42: the page (409) prints वर्जयन्तं स्वसम्भवम्, which gives no clear sense; the teacher passes over it. Left.
+- 2.2.23.18: whether the prescribed devotion is the lower (ours) or higher with the natural (the teacher) is not settled by the words. Left.
+- 2.2.23.28: the page (414) repeats the second half of verse 27, as we have it. The text stays.
+- 2.2.24.39: the page (419) prints शेषेशो, "lord Śeṣa"; "a portion" in ours follows the teacher (शेषांशः). Left.
+- 2.2.25.25: the page (423) prints मम बाहुर्मदीयस्त्वं; the teacher's "left arm" is not in the text. Text and ours stay.
+- 2.2.25.65: the page (426) prints वह्वीर् as we have it, for बह्वीर् (so verse 59). The text stays.
+- 2.2.26.50: the page (431) prints एवं स प्रबोधितस्तेन, a syllable too many for the metre; the copy's एवं प्रबोधितस्तेन is left.
+- 2.2.26.54: the page (431) prints इत्युक्तो दक्षदुर्बुद्धिः शम्भुना; ours has Śambhu addressing Dakṣa, the teacher Dakṣa's wickedness as told. Left.
+- 2.2.15.25: the teacher's Hindi has the fourteenth for कृष्णत्रयोदश्यां, the thirteenth, which the page (369) prints; ours is not touched by it.
+- 2.2.38.60 and 62: the page (482) prints करोति … स सुरस्य मे and सर्वयज्ञो न भूयते as we have them; करोमि … ससुरस्य मे and सर्वयत्नेन भूपते would read more easily, but the teacher's Hindi renders the printed words in 62. The meanings follow the print.
+- 2.2.40.28: the page (490) prints स्थान, where the Bhāgavata's like line (4.6.22) has सत्याः स्नान; the meaning now follows the print.
+- 2.2.40.12: कृतागसि is taken, as before, as "one who has been wronged"; the teacher takes it as a mighty one who has himself done wrong. Both can be read.
+- 2.3.5.47: the page (523) prints क्रुद्धे वेदनाज्ञं without the avagraha; the text stays, and the meaning reads अवेदनाज्ञम्.
+- 2.2.28.3, 2.2.28.41, 2.2.30.11, 2.2.35.49, 2.3.3.23, 2.3.4.6, 2.3.6.12: the pages print these odd readings as we have them.
+- 2.2.36.24 न स्वकर्तुः (p. 467), 2.2.36.38 सितैः (p. 468), 2.2.41.10 without a न (p. 492), 2.2.42.1 सदैव (p. 496), 2.3.14.16 तत्पूर्वं (p. 553): printed so; text and meaning stay.
+- 2.2.37.18: the page (472) prints बुभुक्षुः सुरपुङ्गवान्; the teacher has the kṣetrapālas eat the gods, ours has them hungry. Not settled, left.
+- 2.2.36.56: the page (470) prints पुनरावृत्तिं, which ours follows; the teacher reads "no return". Text and meaning stay.
+- 2.2.35.21: the teacher takes ब्रह्मणः as the god Brahmā, ours as Brahman; the form is the same for both, so ours stays. Worth the owner's look.
+- 2.3.10.18 उत्थाप्य, 2.3.11.21 अत्र and the space at 2.2.36.38 were seen on pages opened for other words. The pages were not compared whole, so more of the kind may remain.
+- 2.3.15.34 कृतस्त्वञ्जलयो: page 558 prints the same; the sense is कृतस्वञ्जलयः, "with palms well joined"; the text stays.
+- 2.3.19.49 दुखं: page 575 prints the same, without the visarga; the text stays, the sense is दुःखं.
+- 2.3.23.35 कुद्धाद्: page 590 prints the same; plainly the book's misprint for क्रुद्धाद् (क्रुद्धं in verse 36); the text stays, ours ("the angry one") is right. The owner may wish to allow it.
+- 2.3.45.25 वह्व्यः: page 689 prints the same, for बह्व्यः (many); the text stays, ours is right.
+- 2.3.22.24 संवदे: page 583 prints the same. Ours gives it as her own words, "I declare"; the teacher's Hindi has that she found no peace without worshipping Śiva. The text and ours stay.
+- 2.3.24.69 गौतमक्लेशकर्ता: page 597 prints कर्ता. The verses around tell of distress removed, so हर्ता is thinkable, but the book's own Hindi also has कर्ता; the meaning now follows it.
+- 2.3.28.2 यदि त्वयोदितं: page 611 prints the same; the teacher's Hindi reads as if it were विदितं (if you knew him); the text and ours stay.
+- 2.3.33.35, 2.3.33.36 ब्राह्मसम्पद्, ब्राह्मवस्तुषु: page 635 prints ब्राह्म in both, so the text stays. Ours, "external", is the sense of बाह्य; ब्राह्म is "of Brahmā", which the teacher explains as रजोगुणी, worldly. No reader proposed a change of this word, and the point is the same (he has no wish for worldly wealth); if it is to follow the print, "worldly" in both verses would do.
+- 2.3.36.21 शैलश्मश्रूणि: page 648 prints one word; the teacher's Hindi has Himālaya smear his own beard, as if शैलः. Ours now leaves the doer unnamed.
+- 2.3.39.25 तद् हूत्यात्: page 659 prints the same; the teacher's Hindi has the work of a messenger (तद्दूत्यात्), very likely what was meant; the text and ours stay.
+- 2.3.44.54 हरिर्ब्रह्मादिसेवितः: page 683 prints the same; the teacher reads हरिब्रह्मादि- (served by Viṣṇu, Brahmā and others); the text and ours stay.
+- 2.3.47.9 विवर्णितम्: page 694 prints it, and ours leaves it out ("various gifts were given to the brahmins"). The teacher has "beyond description"; the word by itself does not plainly say so. No reader proposed a change.
+- 2.3.39.5: ours "to them the messengers" lacks a comma after "them"; the sense is right.
+- 2.3.42.12 and 2.3.42.15–16 disagree in the Sanskrit itself on who stands to the right and left (Viṣṇu, Brahmā); ours follows each verse.
+- 2.3.18.38 वस्त्रान्तरे: "within her garment" or "at her upper garment"; not settled, ours stays.
+- 2.3.49.14 यतोऽव्ययः स नैतानि: page 703 prints the same; the text stays.
+- 2.3.50.11 रम्यो सर्वा…, 2.3.50.19 कामनीचित्त…, 2.3.50.21 षोडशारं: pages 707 and 708 print the same; the text stays.
+- 2.3.50.34: ours renders the one बोधयित्वा twice (persuading Menā, and coaxing Satī); the teacher takes it of Menā only. No reader proposed a change.
+- 2.4.3.27 गृहात्: page 747 prints the same; the text stays.
+- 2.4.4.10 सभयं नाप तत्क्षिप्रं: page 749 prints the same; the first half is obscure, and ours and the teacher differ. Ours stays.
+- 2.4.4.21 रते तु तिष्ठतो: page 750 prints the same; the text stays. But the book has no speaker line above this verse, where our text repeats ब्रह्मोवाच from verse 20: a line to remove, not a word to replace, so it is left for the owner. If it goes, the opening "Brahmā said:" of the meaning still names the speaker rightly.
+- 2.4.4.31 पुत्रक (for पुत्रकः): page 751 prints the same; the text stays.
+- 2.4.4.37 वज्रद्रंष्ट्रं (for वज्रदंष्ट्रं): page 752 prints the same; the text stays, ours names him rightly.
+- 2.4.5.61 विरेचे (for विरचे or विरेजे): page 759 prints the same; the text stays.
+- 2.4.6.29 बभ्राम श्रम एवाशु: page 763 prints the same, so ours ("merely wearied") stays; but the book's own Hindi has "without resting", as if the text were बभ्रामाश्रम एवाशु, so the book very likely misprints it. If the owner allows it: "roamed the entire universe unwearied and quickly came back to that place".
+- 2.4.7.2 कुर्वतो, 2.4.8.3 नागाश्च (for नागाच्च), 2.4.10.13 सान्त्वयन्: pages 763, 767 and 777 print the same; the text stays, the meanings are right.
+- 2.4.12.25 कृत्वा मूर्ध्नि: page 784 prints the same; कृत्वा has no object, ours supplies her hand, the teacher has her smell his head (as if घ्रात्वा). Both stay possible.
+- 2.4.15.16: page 797 also prints the line केषाञ्चिज्जानुनी … twice; the text stays.
+- 2.4.1.39 and 2.3.51.27: the refrain निषेकः केन वार्यते is "destiny" in the one and "conception" in the other; one wording should serve both.
+- 2.4.9.52: "vigourous" in ours should be "vigorous".
+- 2.5.19.38 प्रभुं च: page 900 prints the same, so the text and ours stay; but the verse then has no verb, nothing else calls Rāhu a lord, and the book's own Hindi has छोड़ दो (release), so the book very likely misprints प्रमुञ्च. If the owner allows it: "Mahādeva said: Release this Brāhmaṇa messenger named Rāhu, who has sought refuge; …".
+- 2.5.23.12 दृष्ट्वा दशनभासुरौ: page 916 prints the same; the Hindi (tusks and teeth) rests on दंष्ट्रादशनभासुरौ. Text and ours stay.
+- 2.5.18.1 भर्त्र्यभावात्: page 893 prints the same; the Hindi reads भर्तृभावात् (being under his lordship). The meaning now follows the text.
+- 2.5.21.18 तोत्रेणैव: page 908 prints the same (तोत्रेणेव would be the plain comparison); the text stays.
+- 2.5.19.39 इत्युक्तौ, सगणः: page 900 prints the same, for इत्युक्तो, स गणः; the text stays, ours gives the right sense.
+- 2.4.19.11 संस्पृहौ: page 815 prints the same, for सस्पृहौ; the text stays, ours is right.
+- 2.5.16.7 उप्रेन्द्राख्याय: page 886 prints the same, a slip of the book for उपेन्द्राख्याय; the text stays, ours is right.
+- 2.5.20.49 मृतसञ्जीवनी बलात्: page 905 prints two words; 2.5.20.50 व्याकुलितांस्तांस्तु: the same page prints it so. Both stay.
+- 2.5.20.26 तद् गृहं: page 904 prints two words; it stays.
+- 2.5.22.13 निपातिता: page 912 prints it without the visarga; it stays.
+- 2.5.22.49 सुशिक्षयन्: page 915 prints the masculine; it stays.
+- 2.5.24.5 प्रचिच्छेदशरैः: page 920 prints it closed up; it stays. 2.5.24.21 कृश्यमाणो: page 922 prints the same, for कृष्यमाणो; it stays.
+- 2.5.1.49 लीलाभ्र (page 826) and 2.5.1.51 कुहेलया (page 827) are printed as we have them; the Hindi has नीले बादल for the first, and the second is in neither dictionary. Text and ours stay.
+- 2.5.10.27 विमलापहः (page 864), 2.5.11.18 तदाप्यपुरुषाय (page 867), 2.5.13.32 त्वमेवासि (page 875), 2.5.9.43 परमलापहम् (page 862): printed as we have them; text and ours stay.
+- 2.5.1.39: the two readers differ; the change follows the grammar of गत and the teacher. Worth the owner's look.
+- 2.5.26.22 पाहि: या हि would give the relative that ताम् wants (the teacher: जो परा शक्ति), but page 930 prints पाहि; text and meaning stay.
+- 2.5.26.60 विप्रानां: page 933 prints it so (for विप्राणां); stays.
+- 2.5.30.28 सन्नाथान्: page 947 prints it; the teacher's "helpless" follows another reading; both stay.
+- 2.5.32.35 इत्युक्त्वा: page 955 prints it, though it was Śaṅkhacūḍa who spoke last; ours ("Thus addressed") gives the sense; both stay.
+- 2.5.33.16 महाकालशतेन: page 956 prints it as one word; 2.3.40.13 has महाकालः शतेन; stays, read in that sense.
+- 2.5.36.18 काल्याः सुतेन च: page 965 prints it; the teacher ("with Kālī and his son") reads काल्या; ours follows the text.
+- 2.5.38.23: page 972 prints the text as we have it; the teacher has the Goddess break the demon's missiles; ours follows the text.
+- 2.5.41.39 कृपणवत्सलाम्: page 983 prints it; stays.
+- 2.5.42.36: with the printed स्वतेजः the last pāda is still elliptical; "otherwise" in the new meaning is supplied from the context, as the teacher does.
+- 2.5.45.13 पुनर्वरं: page 1006 prints it, though वनं is what the teacher translates; stays.
+- 2.5.45.45 गिरिशं: page 1009 prints गिरीशं, which breaks the metre; ours stays.
+- 2.5.47.15 नो: page 1017 prints it; "not" (ours) and the teacher's "today we are being defeated" are both possible; stays.
+- 2.5.25.8, 2.5.29.18, 2.5.41.3, 2.5.43.19, 2.5.45.12, 2.5.46.23: noted by the readers as open to two readings; ours stays.
+- 2.5.48.7 दैत्यांस्तु हुण्डहुण्डादीन्: page 1022 prints the same space, so the text stays; the letters read दैत्यांस्तुहुण्डहुण्डादीन् (तुहुण्डहुण्डादिक in 2.5.47.43), and the meaning follows that. The space could be closed if the owner allows it.
+- 2.5.49.33 मा … अन्वगाः: page 1028 prints the same (second person, though Vīraka is the subject); text and ours stay.
+- 2.5.51.33 पुष्पके सरधूसराः: page 1036 prints the same space; it is plainly पुष्पकेसरधूसराः, as ours reads it.
+- 2.5.51.35 दृष्टः: page 1037 prints the same; the text stays, and ours ("touched") is put right to "beheld".
+- 2.5.51.46 गौरि रूपेण: page 1037 prints the same; ours and the teacher read गौरीरूपेण.
+- 2.5.52.32 साऽभवत्: page 1042 prints the same, without a predicate; ours fills it with "became composed", which the verse does not say. The teacher has only that she began to recall her past acts. No reader proposed a change.
+- 2.5.53.17 अपराजितम्: page 1045 prints the same; the sense ours gives needs अपराजितः.
+- 2.5.54.23 प्रत्यक्षैः: page 1050 prints the same; ours reads it as प्रत्यस्त्रैः (counter-weapons).
+- 2.5.55.15 अमरारिः ("foe of the gods") of Kṛṣṇa: page 1055 prints the same; the teacher has "foe of the great Daityas" (असुरारिः). Ours leaves the word out; for the owner to settle.
+- 2.5.55.30 शम्भुः शासनात्: page 1056 prints the same; ours and the teacher read शम्भोः शासनात्.
+- 2.5.56.12 वारीश्च: page 1058 prints the same; ours and the teacher read चारीः, dance steps.
+- 2.5.57.40 विद्युताः and 2.5.57.61 पुण्यगन्धनिधेस्ततः: pages 1063 and 1064 print the same; the text stays.
+- 3.1.46 रसस्य (again in 3.1.47): no page has the Sanskrit; the teacher has रस in both, so the text stays.
+- 3.2.8 भूपवृन्दस्य: the same line in the Vāyavīya-saṃhitā has भूतवृन्दस्य भेदिका, and the teacher reads the great elements; very likely भूतवृन्दस्य, "it divides the host of the elements". भूप is a word and construes, so it is not changed without a page.
+- 3.3.22 ईशेनैकेन: the same line in 7.1.16.20 has अंशेनैकेन ("with one part"), which fits the teacher better; it construes as it stands, so it is not changed without a page.
+- 3.3 closing words: तृतीयायां रुद्रसंहितायां should be शतरुद्रसंहितायां, the name of the third saṃhitā; no page to show it. Ours follows the text.
+- 3.5.11 अत्रिर्दवशदश्चैव: the teacher's names are अत्रि, वशद; ours has Davaśada. A name, not certain.
+- 3.7.17 सुन्दरीः, 3.7.19 शिवपृष्ठतमम्: odd, no page; the text and ours stay.
+- 3.8.22 संस्मरतो (for संस्मरन्तः) and 3.8.30 यूयं भाषन्ते (for भाषध्वे): irregular, no page; ours follows the sense.
+- 3.8.64 पुरीमेषां: एष or एनाम् would both serve, so it is left; ours stays.
+- 3.9.24 अद्भुतोतिः: अद्भुत + ऊति can stand (compare नानोतिकारकः in 3.4.39). 3.9.32 तदा कृते: construes; left.
+- 3.10.11 विधात्रा व: च or वै, both fit; the meaning is the same.
+- 3.10.16 हरिर्वैरी: हरिवैरी or हरेर्वैरी; both give ours, enemy of Hari.
+- 3.11.2 प्राह: ours "declared to be", the teacher "said to him"; the speech comes only in 12.
+- 3.11.38, 3.11.49, 3.11.50, 3.12.6: obscure lines where ours and the teacher part ways.
+- 3.12.16 तं वृषभं विवेश: ours supplies the sky, the teacher has Śiva mount the bull; the line looks damaged.
+- 3.12.30 सुरान्देवामहर्षींश्च: देवो महर्षींश्च or देवान्महर्षींश्च.
+- 3.14.13 सुमानियः: not a word; सुमानिन्यः is likely, सुवासिन्यः possible.
+- 3.15.10 जारितौ: जारित, worn out, can stand; ज्वरितौ or जर्जरितौ possible.
+- 3.20.3 वसेद्गुणः: its sense is settled in reconciliation.md; लसद्गुणः is likely.
+- 3.22.27 ईश्वराजविमोहिताः: ours reads ईश्वराज्ञा, the teacher the Lord's māyā (ईश्वर-अजा).
+- 3.22.47 कम्पयन्तो: nominative for the accusative कम्पयतो; loose grammar, the sense is plain.
+- 3.23.25 सन्तानादित्यसंस्थानात्: obscure; ours and the teacher differ.
+- 3.26.37 निविश्ये: not a regular form; the teacher reads "I shall enter the fire", ours "sitting down" (निविश्य).
+- 3.27.25 धर्मो क्षताच्च: sandhi only (धर्मः).
+- 3.27.28 अपरक्षणात्: अपरिरक्षणात् would be too long; the sense is plain.
+- 3.29.36 परे तस्येच्छया विभोः: obscure; ours and the teacher differ.
+- 3.31.56 तत्पिता: the teacher has "his son" (तत्पुत्रो), which suits the story better; ours follows the text. Worth another edition's reading.
+- 3.32.43 शङ्करवल्लभम्: the same line at 7.1.35.33 has वल्लभः (Nandī); no page, the text stays and the meaning follows it.
+- 3.32.61: the line is damaged beside 7.1.35.49 (क्षीरं स्वादु करे दधत्); no page, the text stays. 3.32.62 तुष्टं: तुष्टिं at 7.1.35.50; left.
+- 3.37.41 पितर्यपरते: very likely पितर्युपरते ("when their father had died", as ours and the teacher read); अपरत is a word, so it is not changed without a page.
+- 3.37.63 उपेन्द्रविद्याम्: the verses around and the teacher have Indra's lore, but इन्द्रविद्याम् would leave the line a syllable short; text and ours stay.
+- 3.38.47 न च: ours "for the kingdom and not for liberation", the teacher "neither … nor"; left.
+- 3.41.37 दशदोष: must mean ten-armed (दोस् / दोषा, arm), as ours has it; the right form is not certain.
+- 3.41.56 त्वं भविष्यति: for भविष्यसि; irregular, no page; ours follows the sense.
+- 3.42.47 आविर्भूतः य लिङ्गस्तु: य cannot stand so; perhaps स लिङ्गस्तु, not certain. The sense is not touched.
+- 4.3.19 प्रतिप्रक्रमणम्: "the return circuit" (ours) or "at each circuit" (both readers and the teacher); ours stays.
+- 4.3.35 मद्भजनप्रीता: the teacher reads as if तद्भजन; no page, and मद् stands within Gaṅgā's words.
+- 4.6.6 कूपैः: "with his elbows" needs कूर्पैः or कूर्परैः; the right form is not certain. 4.6.43 कीलेन: the teacher has the elbow; the text stays.
+- 4.6.18 विजानासि: the teacher reads विजानामि ("I know"), which verse 20 favours; it construes, so it is left.
+- 4.10.29 निर्भद्रम्: not in the dictionaries; "release" by the teacher; the right form is not certain.
+- 4.12.40 निरक्षरः: the dictionaries give only "not knowing letters"; ours "beyond all words", the teacher "wholly imperishable". No printed Sanskrit; text and meaning stay.
+- 4.13.45 सर्षीणां: ऋषीणाम् or महर्षीणाम् would be expected with सन्निधौ, but which is not certain; text stays, the sense is the same.
+- 4.17.72 चन्द्रसेनं श्रीकरं च: two accusatives with no verb; a word may be lost or altered. Text stays; the meaning follows the teacher and no longer supplies "having blessed".
+- 4.20.4 महोवीर्यो: very likely महावीर्यो (18 times elsewhere in the work), but महस् + वीर्य can be construed, so the text stays; the sense is the same.
+- 4.21.52 अयोध्यालोकदुःखदः: ours "the people of Ayodhyā", the teacher "weak people without valour"; no printed Sanskrit, both stay.
+- 4.25.23 तारणं: neither "driving out" (ours) nor "deceiving" (the teacher) is in the dictionaries; perhaps a slip, the right word not certain; both stay.
+- 4.26.25, not proposed as a change: ours leaves out the speaker line सूत उवाच; "Sūta said:" should open it, as in 4.28.73 and 4.33.43.
+- 4.35.77 व्यालकल्पो: the teacher's name is व्यालाकल्पः, "adorned with serpents"; what stands is a word ("serpent-like") and no page shows the Sanskrit, so text and meaning stay.
+- 4.35.97 दम्भो लोभो: the teacher reads अलोभः (दम्भोऽलोभो, "free of greed"); what stands construes ("greed"), so both stay. A printed Sanskrit page would settle it.
+- 4.35.104 लोककल्याणकर्ता: the teacher's name is लोकलावण्यकर्ता, "giver of beauty to the world"; what stands is sound, so both stay.
+- 4.35.132, the teacher's Hindi: the number ९५५ should be ९९५ (it stands before ९९६).
+- 4.38.11 त्याज्यंऽह्निभोजनम्: an avagraha after an anusvāra; त्याज्यमह्नि° would make the pāda nine syllables, so the right form is not certain; the sense is the same.
+- 4.38.24 साति कीर्तिता: only the word division (सातिकीर्तिता); सा अति कीर्तिता can stand, the sense is the same.
+- 4.40.61, the teacher's Hindi: "आज इस प्रकार में" should probably be "मेरा" (मम); not checked on the page.
+- 4.43.32: the second line does not say "never to return to a body", as ours has it; the teacher: so that one knows oneself apart from the body. The line is hard as it stands, and no change was proposed.
+- 4.43.33 सदाशिवो विलीयेत: a locative (सदाशिवे) would be expected, as ours and the teacher read it; not certain, the text stays.
+- 5.1.53 यावत्संयाम्यते ततः: obscure; ours "as long as it is sustained", the teacher "until this kalpa ends"; stays.
+- 5.1.60 तै जातान्: not sound (तैर्जातान् or ते जातान्), but which is not certain; the text stays.
+- 5.3.2 कुरुते श्रमे: आश्रमे is meant (ours, the teacher, 5.1.54), but how the edition writes the elision is not certain; the text stays.
+- 5.3.35 भद्रं तु: the teacher "may it be well with me"; ours has only "rather"; no change was proposed.
+- 5.3.60 मूलग्राहेण विश्वस्य: obscure; the teacher "after his brother had seized all he had"; ours stays, but needs a comma before "Śiva" ("the root of the universe, Śiva").
+- 5.3.61 अधर्म्यं धर्ममलभत्: अधर्म्यम् is "unrighteous", not "untouched by adharma"; the teacher makes it the cause of the curse. A word may be wrong; the right one is not certain.
+- 5.3.76 सस्मरन्: not a word, for संस्मरन् or स स्मरन्; which is not certain, the sense is the same.
+- 5.5.15 विक्रीडन्ति: settled in reconciliation.md; stays.
+- 5.5.33, English, typing only: "meat -eating" should be "meat-eating".
+- 5.6.30 प्रव्रज्यावासिताः: very possibly प्रव्रज्यावसिताः, "those fallen away from the renunciation they entered" (Yājñavalkya), which suits the line before it; the teacher reads "who, having taken saṃnyāsa, live in the house"; no page shows the Sanskrit, so text and meaning stay.
+- 5.8.32 मेघो: the teacher has मेष (the ram), which suits वृष beside it; मेघ is a word, so text and meaning stay.
+- 5.8.44 रौरवाय प्रबोध्यन्ते: obscure; the teacher "for giving pain to beings"; stays.
+- 5.9.2 धास्यन्ति: the sense is "are smelted" (the teacher तपायी जाती हैं), but ध्मास्यन्ति, धम्यन्ते and ध्मायन्ते are all possible; no printed Sanskrit; text and meaning stay.
+- 5.9.4 दोम्यन्तः: not a word; दोल्यन्तः or दोलन्तः (swinging) is meant, which is not certain; text stays, the meaning is right.
+- 5.11.44 पानानि: drinks that "proclaim themselves" is odd; यानानि, vehicles, may be meant, and the teacher has waterfalls; text and meaning stay.
+- 5.12.8 मित्र: ours reads a friend, the teacher the Sun ("honoured in the Sun's world"); both are fair, ours stays.
+- 5.14.7: ten great gifts are counted and nine named, in the text and the teacher alike.
+- 5.14.32 दिव्यं तिष्ठेत्: दिवि may be meant (the teacher स्वर्गलोकमें); it can be construed and scans, so it stays.
+- 5.15.33 समवाप्नोति: singular beside instrumentals; the passive is meant; text stays, the meaning is right.
+- 5.16.4 प्रायः: ours a hell's name, Prāya; it may be only "mostly", and the teacher leaves it out; stays.
+- 5.16.11: the teacher renders वेद- where the text has देव- (reviler and seller of the Vedas), and "one who speaks ill" for पश्चाद्भोक्ता; the text can be construed and stays.
+- 5.16.18 क्षुरभ्रकाः: not a word; ours reads औरभ्रिकाः (keepers of rams), the teacher from क्षुर, a knife; not certain, stays.
+- 5.17.41 नापत्त्यो: नापत्तयो is the usual form, but it would make the pāda nine syllables; stays.
+- 5.18.1 संसृतिः: ours "progeny" and the teacher "creation" suit सन्ततिः better; stays.
+- 5.18.20: three lines only; a pāda is lost before विहृत्य. 5.18.24 सत्तमः may be सप्तमः, the seventh; it can be construed and stays.
+- 5.20.26 आदर्शवत् and अरं गच्छेति are obscure; ours stays.
+- 5.20.28 भ्रमेण त: तु or च is meant, not certain which; text stays, the meaning is not touched.
+- 5.20 closing words, मनुविशेषकथनं: the adhyāya speaks of human birth, not of Manu; perhaps a slip for मनुष्य-; stays.
+- 5.21.2 स्थितिमधःस्थानात्: ours asks how they rise from a lower station (supplying "higher"), the teacher why they fall from their station; verse 3 favours the teacher, 9-12 allow ours; stays.
+- 5.21.12 जायते यज्ञैः: the teacher renders यजते, "worships with sacrifices"; the text can be construed and stays.
+- 5.21.22 विमृदन् for विमृद्नन्; 5.21.38 प्रीत्याः for प्रीत्या: no change of sense; stay.
+- 5.21.23 दत्त्वा: no object; हत्वा, "having slain the foe who faces him", may be meant; ours supplies "his life"; stays.
+- 5.23.53 त्यागी: does not fit; ours reads त्यागः, perhaps रागः is meant; the teacher paraphrases; stays.
+- 5.23.64 असक्तत्वात्: अशक्तत्वात् (incapacity) is meant, as ours and the teacher read it, but असक्त is a word; text stays.
+- 5.25.53 सप्तदशे: seventeen days come again in 64 with another span; seven days may be meant (the list runs six, …, eight, nine), but the teacher too has seventeen; stays.
+- 5.25.66, 5.25.70: the flows of nineteen to twenty-two days, and the figure for the ten-day life (perhaps twenty-nine days), are not stated; lines or a figure may be lost; stay.
+- 5.34.72 भौमस्य: very likely भौत्यस्य (the fourteenth Manu, just described in 66–71; the teacher: भौत्य मनु), but भौम is a word and construes, so text and ours stay. If the owner allows it: "When the reign of Bhautya is complete, …".
+- 5.37.49 यदोत्कटात्: very likely मदोत्कटात् (the teacher: मदकी अधिकता), after बलात्, कामात्, मोहात्, संहर्षात्; it construes with "when", so it stays.
+- 5.34.78 सुरश्रेष्ठ ("O best of gods", said to a sage; the teacher reads it of Hari, सुरश्रेष्ठं) and 5.34.77 सदादित्यगणैः (सहादित्यगणैः): both construe; they stay.
+- 5.30.46 मुनीश्वरः, 5.36.3 मुनिपुङ्गवः: nominatives where ours and the teacher have an address; 5.37.11 राजर्षिः, nominative, where ours gives the royal sage to the king. Text and ours stay.
+- 5.37.48 कृतोद्वाहः (कृतोद्वाहा of the bride would be plainer), 5.31.36 रुद्रश्च कोटिशः (रुद्राश्च expected), 5.34.71 भौत्यस्त्वेते (भौत्यस्यैते expected), 5.32.12 देवर्षे (the teacher: देवर्षेः): not certain; they stay.
+- 5.38.11 तं मांसं: मांस is neuter, so तन्मांसं is expected, but the right words are not certain; it stays. 5.38.28 परीक्षितोवाच: पारीक्षित उवाच would be regular; it stays, ours has the right sense.
+- 5.40.34 पर्यक्षं: in neither dictionary; the teacher and ours read a couch (पर्यङ्कं), but it may be a form of the verb "to see"; it stays.
+- 5.27.8 पृथवीं is in Monier-Williams, 5.37.32 कधि too (the ocean); 5.28.10 is settled in reconciliation.md. All stay.
+- 5.36.53 वृषघ्न and 5.36.59 पृषध्र are one man; 5.39.13 सर्वकर्मा and सर्वशर्मणः one king; 5.34.16–17 names nine sons for ten; 5.31.37–38 names twelve Rudras for eleven. In the text itself; ours follows each verse.
+- 5.38.23 has Bāhu himself protected at Aurva's hermitage, 5.38.32–35 have him die in the forest and his wife sheltered there; each meaning follows its verse.
+- 5.34.15 स्वारोचिषेंऽतरे: the anusvāra and avagraha are misplaced (स्वारोचिषेऽन्तरे); the copy does this at two other places in the work, best settled together.
+- 5.36.19: both readers named Ikṣvāku as the one who divides the earth, as the teacher does in brackets; the verse names no one, so ours now says it was divided.
+- 5.39.38: मित्रचित्तस्य is to be divided मित्रचित् तस्य; the word meanings should follow.
+- 5.41.15 नैति: very likely नेति ("no": the two begged for her and were refused, as the teacher has it), but नैति can be construed; the text and our reading stay, only the name is put right.
+- 5.42.4 अनूहः beside 5.42.9 अणुहात्: the teacher's own Hindi prints "अनूह (अणुह)" in 4, so the book has both; ours follows each verse.
+- 5.42.11, 13, 25, 29 पञ्चाल, पाञ्चाल, पाञ्चाल्य: one minister, three forms; ours follows each verse.
+- 5.42.13: as the words stand, Pañcāla and Puṇḍarīka themselves go to the forest, yet they are at court in 25–29; the teacher sends their father. The text and ours stay.
+- 5.44.7 महाभागे दृश्यन्ती: ours reads ऽदृश्यन्ती (the known name of Parāśara's mother), the teacher दृश्यन्ती; the text stays without the avagraha.
+- 5.46.44–45: with 44 put right (the asura becomes enraged), "He too" in 45 (सोऽपि) stands literally but reads a little oddly; the Durgā-saptaśatī, retold here, has the Goddess angry first. Kalyan prints no Sanskrit and its Hindi has the asura.
+- 5.47.27 साक्षरा मालिकोपेता: perhaps साक्षरमालिकोपेता (सा अक्षरमालिकोपेता, she with a rosary of letters); the sense is the same; not settled.
+- 5.48.11 अशुक्लशैला एव: इव is likely (the teacher समान), but एव can be construed as an identification; the text stays.
+- 5.48.24 बहुमन्तुसंस्तुतः: "praised by many counsellors" (the teacher: sages) is as possible as our "laden with faults … praised"; ours stays.
+- 5.49.2 नित्या नन्दमयी: the teacher reads नित्यानन्दमयी; both words stand as they are (नन्द, joy), so the text and ours stay.
+- 5.50.44 भवत्यां मयि: भवतां is thinkable (the teacher आपलोगोंकी), but the locative can be construed; the text stays.
+- 5.51.46 वामायां is वा + अमायाम्, regular sandhi; no slip.
+- 6.5.8 वनभिद्: perhaps बलभिद् (Indra), as ours takes it; the teacher passes over the word; not settled.
+- 6.16.20 अवकाशोऽत्रन विद्यते: the teacher says the opposite (अवकाश तो है ही), which suits "here too" in 21 better; the word that stood there cannot be recovered. The text stays and ours follows न.
+- 6.7.70 चण्डवच्चामरं हस्तं: very likely दण्डवच्चापरं हस्तं (the other hand straight as a staff), as the same half-verse stands in 7.2; but the teacher read a chowrie (चामरदण्ड). The text and ours stay.
+- 6.6.60 दृष्ट्यादिकं: very likely ऋष्यादिकं (61-62 give the seer, metre and deity), but the teacher has ध्यान आदि, which is दृष्टि. The text and ours stay.
+- 6.10.10 ह्यस्तौ नत्वा: ह्यस्तौन्नत्वा (praised) as ours takes it, or हस्तौ नत्वा as the teacher (हाथ जोड़कर); not settled.
+- 6.16.36: the second pāda is two syllables short; the teacher's सदा ही suggests a lost सदा, but the word is only a guess.
+- 6.6.58 अमृतं सृतिधारया (perhaps अमृतस्रुतिधारया), 6.6.59 विमृश्यात्तां (perhaps विमृश्यान्तश्च, which ours reads with its "inner"), 6.6.74 प्राणे (perhaps घ्राणे, which ours reads with its "nose"; the teacher has प्राण): not settled.
+- 6.9.2 आद्यन्तपञ्चकं (perhaps आद्यं तु पञ्चकं, the sense ours and the teacher give): not settled.
+- 6.12.38 देवक्षेत्रमनुष्यजाः (perhaps देवक्षत्र…) and the second देवश्राद्धे (perhaps दिव्यश्राद्धे): the teacher has देवश्राद्ध twice and no kṣatriyas; the text stays.
+- 6.12.69, 78 क्षमापय where क्षमापय्य is expected, twice alike; 6.12.73 मार्ज्जयन्ताः (the mantra's मार्जयन्ताम्, as ours gives it; the teacher only मार्जन): not settled, the sense is not in doubt.
+- 6.13.31 निपत्याधस्तात्: the teacher has नियति, so नियत्यधस्तात् or नियत्याधस्तात्; which is not certain. Ours stays.
+- 6.13.36 विविद्यैति, कर्षोत्कायेति: the Vedic mantras are probably विविट्ट्यै and कषोत्काय, but the teacher has the text's words.
+- 6.13.68 क्रमाद्भूयात्: probably क्रमाद्ब्रूयात् (he should say); not settled. 6.13.72 यत्रोत्पाट्य: not settled.
+- 6.14.18 प्रणवे नव वेष्टयेत्: settled in reconciliation.md; the teacher has no "nine". Stays.
+- 6.15.3 पुरुषानन्तरूपत्वात् (perhaps पुरुषाननरूपत्वात्) and 6.15.21 वामदेवचक्रात्मा (perhaps …वक्त्रात्मा): the teacher reads as the text or cannot decide it. 6.15.45 महत् agrees with आवृतम्; stays. 6.8.22: the seed syllables are obscure; ours stays.
+- 6.18.47 (outside this stretch) still has "O Brahman" for a disciple; elsewhere in this saṃhitā it is "O brahmin".
+- 6.17.41 छिन्द्यसमनया: damaged; a first person छिन्द्याम् is meant (the teacher काट दूँगा), but the rest of the word cannot be restored with certainty. The meaning is put right, the text left.
+- 6.16.76 न प्रभो: ours reads न प्रभोः, "not for the Lord", which the magician of 77 supports; the teacher takes it as an address. Left.
+- 6.19.11 अयथाविदिताशब्दो: -विदितात् शब्दः or a compound; the sense is sure, the form not. Left.
+- 6.19.10 अविदितादपि beside अविदितादधि in 6.19.0: can be construed. Left.
+- 6.19.34 अस्त्रम्: the teacher has the conch worshipped and wrapped in cloth; which word is lost cannot be told. Left.
+- 6.19.44 पञ्चास्यके रूपे: perhaps the Virūpākṣa-pañcāśikā; the teacher follows the text as it stands. Left.
+- 6.21.58 ब्रह्मजज्ञानं, 6.21.59 मानोमहान्तम्: mantra openings written as one word (ब्रह्म जज्ञानं, मा नो महान्तम्); spacing only. Left.
+- 7.1.2.13 देवा देवर्षि…: perhaps देवदेवर्षि… (the teacher), but it can be construed. Left.
+- 7.1.3.10 कालात्प्रमुक्तानि: the Upaniṣad has कालात्मयुक्तानि; the text can be construed. Left.
+- 7.1.4.2 महर्षिणाम्: for महर्षीणाम्, but the short vowel suits the metre. Left.
+- 7.1.5.28 शिवसमो भवेत्: the pāda is two syllables short; the lost word is not known (perhaps पुमान्). Left.
+- 7.1.5.31 विद्याकलो: vidyā and kalā are both meant (the teacher), the form is irregular. Left.
+- 7.1.6.4 and 7.1.9.10 तत्कर्तृकं स्वयं दृष्टं: a negative or a question is needed and ours supplies it; where a न was lost cannot be told. Left.
+- 7.1.6.72 आत्माश्रमोचित: perhaps अत्याश्रमोचित; ours and the teacher already give the highest stage of life. Left.
+- 7.1.12.12 शक्त्या: the usual four have अशक्ति, but the teacher too has शक्ति. Left.
+- 7.1.23.22 चन्द्रोऽगदो … मिहिरजाजलिः (for the owner): almost certainly चन्द्राङ्गदो … मिहिरजाजले, Candrāṅgada, who drowned in the Yamunā and was restored, husband of the Sīmantinī of the next verse (2.5.25.18, 3.27.64). But the teacher translates the words as they stand (the Moon cured; one Mihirajājali), so the book must print them; text and ours stay.
+- 7.1.31.9 शिवाज्ञाननिवर्तनात् … अज्ञानाधिष्ठितम् (for the owner): the teacher reads Śiva's command, not ignorance ("they are not outside Śiva's command; nothing here is ungoverned by it"), which suits 5–6: probably शिवाज्ञानतिवर्तनात् and आज्ञानधिष्ठितम्. (शिवाज्ञानिवर्तनात्, which a reader proposed, is a syllable short.) The text can be construed and the exact form is not certain; left.
+- 7.1.29.8 सा विभागस्वरूपैव: the teacher divides सा अविभाग°, "undivided in her own nature", and 7.1.29.19 has अविभक्ता; both divisions are sound, so ours stays.
+- 7.1.31.78 वाय्वाद्यैः: the teacher वाम आदि (वामाद्यैः), likely; the text can be construed and stays.
+- 7.1.32.8 स चायं परमो धर्मः: the teacher takes the lower dharma, perhaps स चायमपरो धर्मः; the text and ours stay.
+- 7.1.33.53 सव्यजनं: the teacher सव्यञ्जनं (with side-dishes), likely beside साज्यम्; "with a fan" can be construed; left.
+- 7.1.30.43 त्रिपुरद्विषः: त्रिपुरद्विषा would agree with देवेन, but the genitive can go with पुत्रम्; left, the sense is the same.
+- 7.1.21.36 शरेणार्धेन वक्रेण: probably शरेणार्धेन्दुवक्त्रेण, a crescent-headed arrow; the teacher passes over it; left (ours already says half-moon).
+- 7.1.31.34 निगृह्याति: no slip: निगृह्य + अति (शिक्षयेत्); the teacher दण्ड देकर उसे अधिक शिक्षित.
+- 7.1.33.66 °पतितोदक्याः सूतकान्त्यज°: the feminine accusative plural stands by itself; no slip.
+- 7.1.24.54 पुरा twice, 7.1.20.7 ग्रस्ताः, 7.1.26.7 पशौ … क्व च, 7.1.28.7 विक्रान्तम् (the teacher आहुति), 7.1.32.30 °गुणैकधन (the teacher घन): each can be construed; text and ours stay.
+- 7.1.17.50 भवाङ्गाश्लेषपावनीम्, 7.1.26.14 परमा शक्तिः, 7.1.26.25–27, 7.1.29.11 पर्याप्ताः, 7.1.30.19 बहुशः, 7.1.32.48 वदनम्, 7.1.33.51 पतङ्गाः: readers' doubts about ours without a proposal; ours left as it is.
+- 7.2.14.59 सदाचारादविच्युतः: the teacher has "even when fallen" (सदाचारसे कभी भ्रष्ट हो जानेपर भी), which would be सदाचारादपि च्युतः and suits "therefore adopt faith"; what stands can be construed and wisdomlib.org has it too, so the text stays and the meaning now follows it. The one place here worth a look in a printed Sanskrit edition.
+- 7.1.35.50: the giver is not named; the masculine सन्तुष्टमानसः shuts out the teacher's Pārvatī; it could be Śiva (ours) or the Ocean of Milk. Ours stays.
+- 7.2.3.14 तन्निरतां: the teacher reads तन्निरताः (those devoted to him know …); what stands can be construed.
+- 7.2.4.66 सर्वस्य वल्लभा: probably शर्वस्य (the teacher शिववल्लभा); "beloved of all" can stand.
+- 7.2.5.16 व्यक्तिर्व्यावृत्तिरूपं तं …: hard to construe, the right form not certain.
+- 7.2.5.24: its first half repeats 7.2.5.28 word for word, where the teacher has तुरीयरूप; the true words are not known.
+- 7.2.7.16 प्रपश्यन् with a plural subject: probably प्रापश्यन्, or an augmentless past; ours reads "they saw".
+- 7.2.7.20 सह तथा शक्त्या: probably तया, as ours reads ("that Śakti"); तथा can stand.
+- 7.2.8.10 जायमानं in the first half agrees with the father; the teacher and ours take it of Brahmā (जायमानो). Not proposed; ours stays.
+- 7.2.8.36 श्रुतिमुखान्: probably श्रुतिसुखान् (the teacher श्रवणसुखद, pleasing to the ear); "the mouth of the Veda" can stand.
+- 7.2.9.19–20: the verses name 104 disciples, 7.2.9.21 counts 112. The teacher adds eight in brackets (छगल, कुम्भकर्ण, कुम्भ, प्रबाहुक, उलूक, विद्युत्, शम्बूक, आश्वलायन): a śloka is missing in our text.
+- 7.2.10.17 श्रद्धा हेतुः: as one word, the cause of faith (ours, and verse 18); as two, faith is the cause of one's dharma (the teacher). Ours stays.
+- 7.2.11.37: the first word स has nothing to agree with; the right form is not certain.
+- 7.2.14.22 सफलीकृतविग्रहः: probably सकलीकृत (the teacher सकलीकरण); what stands has a sense, and wisdomlib.org has it too.
+- 7.2.15.70 गुरुभिर्न नियोजिता and 7.2.15.72 न प्रभिद्यते: the teacher reads both without the न; ours follows the text.
+- 7.2.16.56 पूर्णमेव प्रसाधितम्: the teacher reads पूर्वमेव (prepared beforehand); ours follows the text.
+- 7.2.17.18 शिवानलैः: probably शिवानले (one fire; the teacher शिवाग्निमें, the locative everywhere else), but the instrumental can be construed; ours already says "in the Śiva-fire".
+- 7.2.17.26 सूत्रं सूत्रेण संयोज्य: the suṣumṇā thread (ours), "a thread" (the teacher) or the Sūtra mantra (as 7.2.17.23); the verse does not settle it.
+- 7.2.17.27 मूलत्रयमयम्: probably मलत्रयमयम् (three impurities), but the teacher's Hindi prints मूलत्रयमय, so the book has it; ours, "the three root impurities", has the sense.
+- 7.2.18.22 कुर्यान्निवृत्तः सन्धानं प्रतिष्ठां कलया सह: the sense and 26 ask for निवृत्तेः and प्रतिष्ठाकलया; the teacher's निवृत्त पुरुष shows that the book has निवृत्तः. The text stays; ours gives the sense the rite needs (Nivṛtti joined with the Pratiṣṭhā kalā).
+- 7.2.19.10: the teacher says mantra-practice is अत्यन्त कर्तव्य for the seeker of liberation; the verse says नात्यन्तं करणीयम्, and ours is right.
+- 7.2.20.20: the Śiva-pitcher and the fire may be dismissed (the teacher) or worshipped (ours); both can be construed.
+- 7.2.21.20 अर्घमादाय देहस्थं: the sense is अघम्, the sin in the body, cast out black on a stone, and ours has it; but the teacher follows अर्घ, so the book has it. The text stays.
+- 7.2.23.5 आराधनादिकैर्युक्तः: perhaps आधारादिकैर्युक्तम् (a seat furnished with the support and the rest); the teacher passes over it; the text stays and the meaning follows it.
+- 7.2.24.18 हरिवक्त्रम् (lion- or monkey-faced), 7.2.24.28 कर्णिकापरवैराग्यम्, 7.2.25.14 मथितं दधि, 7.2.27.10 मृण्मयम्, 7.2.27.19 घृते, 7.2.27.31 अक्षप्रमाणतः, 7.2.27.48 शिवाग्निरुचिनाम, 7.2.30.42 प्राक्पश्चात्, 7.2.30.68 रौद्रम्: open in the words; ours stays.
+- 7.2.29.3: a slip of English in ours, not proposed as a change: "There is rite whose fruit is in this world" should read "There is some rite whose fruit is in this world".
+- 7.2.29.31 पुरुषाख्यं: probably पुरुषास्यं (the teacher: मुख), but it can be construed; ours already has the face.
+- 7.2.30.14–15: the eleventh form is कपर्दीश in 14 and कपालीश in 15; the teacher notes both, and ours follows each verse.
+- 7.2.30.21 शिवपदार्चिताम् is passive in form; ours and the teacher both take it as "who worships Śiva's feet"; left.
+- 7.2.31.44: the page prints वर्मणा; the dual वर्मणी of our text is right and stays.
+- 7.2.31.110 साधारणः पुरः, 117 शिवप्रकृतिपादकाः, 155 समकाङ्क्षितम्, 161 मासाश्च: the page prints what we have (pp. 591, 592, 594, 595); the text stays.
+- 7.2.31.154: the page prints विनिर्वृत्ताधिकाराः (p. 594), "whose offices are completed"; ours, विनिवृत्ताधिकाराः, "whose offices have ceased", is the usual term and comes to the same sense; left.
+- 7.2.31.175: वर्तन्तां मन्त्रं is hard; the teacher supplies "repeat the mantra"; ours stays.
+- 7.2.32.13: विलिखेत्कमले भद्रे: the teacher has a lotus drawn on a bhadrāsana; ours reads "an auspicious lotus"; the right form is not certain.
+- 7.2.32.26: पूर्णानि: the teacher reads चूर्णानि (powders); the text can be construed; left.
+- 7.2.34.13: शिवः साम्बो … समर्चयेत्: nominative where शिवं साम्बं is needed; the sense is clear; left. 7.2.34.32 र्न्नि is an allowed doubling.
+- 7.2.35.15: the Sāman's ten meanings need a world; the verse leaves it unnamed and the teacher supplies heaven; ours joins "in the three worlds" to dissolution and stays.
+- 7.2.35.25: न पराच्च सदाशिवात्: settled in reconciliation.md (not beyond Sadāśiva); stays.
+- 7.2.36.34: प्रागुदक्प्रवरां: a feminine beside लिङ्गम्, perhaps °प्रवणां or °प्रवणं; not certain.
+- 7.2.37.65: बध्यते: the teacher reads बुध्यते ("nor does he understand anything"), which fits better; बध्यते can be construed, so the text and ours stay.
+- 7.2.37.67: अभ्यसतश्चारं: चारं is odd (perhaps वारं, "again and again"); not certain.
+- 7.2.38.56: नातिष्ठेच्छ्लिष्टलोचनः: the teacher has lips and eyes not too tightly closed; the text can be construed; left.
+- 7.2.39.10: देव्याः शान्त्यादयः: very likely दिव्याः ("the divine states"), as the teacher has it; देव्याः can be construed; left for a printed Sanskrit text.
+- 7.2.40.30: याथात्म्यवेदनं: very likely याथात्म्यावेदनं, "their not knowing its true nature", as the teacher has it; ours supplies "their wish for"; to be seen in a printed Sanskrit text.
+- 7.2.40.44 मां मूढमिव (the teacher मूढ इव) and 7.2.40.49 विश्वयोगिना (the teacher विश्वयोनिना): both can be construed; left.
+- 7.2.41.28: प्राकारैरभिकृत्यानां is obscure; the teacher has Nandin remind the Lord of needful tasks; ours stays.

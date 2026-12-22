@@ -7,7 +7,8 @@ The works on the shelf are brought to one standard before new works join them: a
 
 | | Work | Size | Needs first |
 |---|---|---|---|
-| 1 | **The Śiva Purāṇa's English read whole beside its Hindi teacher** (`tools/meanings/briefs/accuracy-teachers.md`): the one work whose sample found more than 1% wrong (`docs/reviews/accuracy.json`); then the Mahābhārata's, whose sample found 0.6% | 25,140 and 92,789 verses | |
+| 1 | **The Mahābhārata's English read whole beside its Hindi teacher** (`docs/HOW-TO.md`, "Measure the accuracy of our meanings", step 7): its sample found 0.6% wrong (`docs/reviews/accuracy.json`) | 92,789 verses | |
+| | **The Śiva Purāṇa's Sanskrit proofread against the page**, the Māhātmya to the end of the Rudra-saṃhitā (scan code 2223): only the pages a reader doubted were opened, and they showed 244 slips of the copy; the open points in `docs/reviews/shiva-purana-lines.md` | about 1,060 pages | |
 | 2 | **Words marked with the meaning they have:** Sri Guru Granth Sahib from Ang 1031 (`word_marks.py prepare --from 1031.1`, in parts of under 100 batches), then the Mahābhārata | `docs/PENDING.md` | |
 | 3 | **The rules by task** (`docs/playbook/`): each rule a check can hold is held by one, and the written rule shrinks to a line | `docs/reviews/rules-to-hold.md` | |
 | 4 | **Our meanings, Hindi and English:** the Vālmīki Rāmāyaṇa | 23,701 verses | a sample the owner approves |
