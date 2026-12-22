@@ -1,6 +1,6 @@
 # The dictionary behind the marks (dictionary reader)
 
-The writers have marked a round of batches. Where no meaning of a word fitted, they wrote the meaning out; they also reported two meanings kept under one number, the same meaning kept twice, wordings whose languages disagree, and roots shown with the wrong meaning. You settle these in the dictionary, so each place can have its number. Read `docs/PLAYBOOK.md` §5, `docs/LIBRARY.md` §5 and `tools/meanings/briefs/word-marks-writer.md`.
+The writers have marked a round of batches. Where no meaning of a word fitted, they wrote the meaning out; they also reported two meanings kept under one number, the same meaning kept twice, wordings whose languages disagree, and roots shown with the wrong meaning. You settle these in the dictionary, so each place can have its number. Read `docs/playbook/5-word-meanings.md`, `docs/LIBRARY.md` §5 and `tools/meanings/briefs/word-marks-writer.md`.
 
 For each word: `python3 tools/meanings/word_marks.py show OUT_DIR <word> …` prints its entry and every place it is marked, with our meaning. Then write one line in your changes file:
 

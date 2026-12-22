@@ -1,6 +1,6 @@
 # Marking which meaning a word has in its line (writer)
 
-A reader taps a word and wants what it means **there**, nothing else. The dictionary keeps every meaning of a word, numbered; you say which number fits each place. Choose each one yourself: no script, no rule that fills in a word everywhere. Read `docs/PLAYBOOK.md` §5 first.
+A reader taps a word and wants what it means **there**, nothing else. The dictionary keeps every meaning of a word, numbered; you say which number fits each place. Choose each one yourself: no script, no rule that fills in a word everywhere. Read `docs/playbook/5-word-meanings.md` first.
 
 **Whom this is for.** People open these verses to pray and to understand, many of them for the first time without a teacher beside them. They tap a word because they trust that what opens is true. A wrong sense there is not a slip in a table: it is a wrong teaching, given in the scripture's own name, and the reader has no way to know. So each place is read, understood, and only then numbered. Going slowly is right; a place you could not settle, honestly listed, is worth more than one settled by guess.
 

@@ -34,6 +34,7 @@ def said(t): return {w for l in ('hi', 'en', 'pa') for w in re.findall(r'\w[\w\u
 def moved(old, new):
     """The numbers of a word whose meaning is now worded as another of its numbers was, and no longer as its own."""
     O = {t['id']: said(t) for t in jsonio.senses(old)}; N = {t['id']: said(t) for t in jsonio.senses(new)}
+    if len(N) == 1: return []   # joined into one meaning, which has no number and no marks
     return [i for i in O if i in N and O[i] and not O[i] & N[i] and any(N[i] & (O[j] - O[i]) for j in O if j != i)]
 
 def main():

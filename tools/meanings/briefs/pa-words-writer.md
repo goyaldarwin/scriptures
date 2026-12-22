@@ -2,7 +2,7 @@
 
 You add the `pa` (Punjabi) sense to each word of one batch of our Gurbani word meanings. Each entry already has `hi`
 and `en`; the app shows `pa` beside them on the word sheet and in the word list while the ਪੰ switch is on
-(`docs/PLAYBOOK.md` §5).
+(`docs/playbook/5-word-meanings.md`).
 
 Read first: `tools/meanings/style.md` §11 (word meanings) and §13 (Punjabi), `docs/LIBRARY.md` §5 (the entry format).
 
