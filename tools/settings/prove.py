@@ -23,11 +23,13 @@ def deity(s): next(x for x in genre(s, 'aarti')['children'] if not x.get('work')
 def chalisa(s): next(w for w in works(genre(s, 'chalisa')) if w['title']['en'].endswith('Chalisa'))['title'] = {'hi': 'शिवचालीसा', 'en': 'Shiv Chalisa'}
 def stotra(s): genre(s, 'stotra')['children'][0]['title']['en'] = 'Someone Else'
 def gurbani(s): next(works(tradition(s, 'sikhism')))['salute'] = 'ॐ'
+def deity_other(s): next(x for x in genre(s, 'chalisa')['children'] if x['id'] == 'shani')['title']['en'] = 'Shri Shani'
 def writer(s): next(x for x in tradition(s, 'sikhism')['children'][0]['children'] if x['id'] == 'guru-amar-das')['title']['hi'] = 'गुरु अमर दास जी'
 
 SHELF_PROOFS = [   # (the rule, how it is broken)
     ("the genres follow the tradition's order", genres),
     ('a deity is named with its salutation', deity),
+    ('a deity has one name with its salutation on every shelf', deity_other),
     ('a chalisa is titled Shri <name> Chalisa, in separate words', chalisa),
     ("the stotras stand on their author's shelf", stotra),
     ('every Gurbani work opens with ੴ', gurbani),
@@ -51,7 +53,9 @@ def check_broken(brk, leaf=LEAF):
     with tempfile.TemporaryDirectory() as tmp:
         os.symlink(os.path.join(REPO, 'library', 'glossary'), os.path.join(tmp, 'glossary'))
         shutil.copytree(os.path.join(REPO, 'library', leaf['path']), os.path.join(tmp, leaf['path']))
-        wp = os.path.join(tmp, leaf['path'], 'work.json'); w = json.load(open(wp, encoding='utf-8')); brk(w)
+        wp = os.path.join(tmp, leaf['path'], 'work.json'); w = json.load(open(wp, encoding='utf-8')); files = brk(w) or {}   # brk may return {another file of the work: how it is broken}
+        for rel, f in files.items():
+            q = os.path.join(tmp, leaf['path'], rel); d = json.load(open(q, encoding='utf-8')); f(d); json.dump(d, open(q, 'w', encoding='utf-8'), ensure_ascii=False)
         json.dump(w, open(wp, 'w', encoding='utf-8'), ensure_ascii=False)
         return refused(library.check_work, tmp, leaf, LANGS)
 def line(w, f): w['items'][1]['v'][0] = f(w['items'][1]['v'][0])
@@ -104,6 +108,12 @@ OTHER_WORK_PROOFS = [   # (the rule, the work it is proved on, how it is broken)
     ("a verse's number never goes back within one section", 'narayana-suktam', numbers_back),
     ('a section label names a section the work has', 'valmiki-ramayana', section),
     ("a Vedic verse's accents are shown in its transliteration", 'purusha-suktam', accents_shown)]
+def first(m, text):   # the first meaning of a file made to say this
+    k = next(iter(m)); m[k] = [text] + list(m[k][1:])
+def doubt(w): w['topics'][0]['hi'] += ' (पाठ अनिश्चित)'
+def doubt_footnote(w): return {'meanings/en-scriptures.json': lambda d: d['m'].__setitem__('aarti.pad1', [d['m']['aarti.pad1'][0], ['The reading is uncertain.']])}
+def class_capital(w): return {'meanings/en-scriptures.json': lambda d: first(d['m'], 'The gods and the Gandharvas sing of you.')}
+def varna(w): return {'meanings/en-scriptures.json': lambda d: first(d['m'], 'The brahmins praise you.')}
 def recording(wid, sid): return json.load(open(os.path.join(REPO, 'tools', 'works', wid, 'audio', sid, 'source.json'), encoding='utf-8'))
 REC = recording('ganesh-aarti', 'anuradha-paudwal')
 def audio_number():
@@ -111,6 +121,9 @@ def audio_number():
     settings.AUDIO['a_number_without_a_name'] = 1.5
     try: return refused(settings.check_layers)
     finally: del settings.AUDIO['a_number_without_a_name']
+def count_line():
+    """A work's line of counts that says another number than its verses."""
+    leaf = leaf_of('isha-upanishad'); leaf['desc'] = dict(leaf['desc'], en=leaf['desc']['en'].replace('18 mantras', '19 mantras')); return check_broken(lambda w: None, leaf)
 RECORDING_PROOFS = [   # (the rule, a recording's settings that break it)
     ("a recording's status is one of the glossary's five", dict(REC, status='publshed')),
     ('every setting of a recording is declared in the schema', dict(REC, to_check_only='x')),
@@ -134,6 +147,10 @@ WORK_FILE_PROOFS = [
     ('a verse type has its name in both languages', type_name),
     ('a bracket or a quotation mark closes in its verse', bracket),
     ('a verse is written by the text standard, no letter broken', standard),
+    ('no doubt note is left in a topic', doubt),
+    ('no doubt note is left in a footnote', doubt_footnote),
+    ('classes of beings are in lower case in our English', class_capital),
+    ('the varṇas have a capital in our English', varna),
     ("a work's id is the one its shelf gives it", work_id),
     ('a work is loaded whole or by its parts, nothing else', load)]
 
@@ -164,5 +181,7 @@ if __name__ == '__main__':
         print(('held    ' if r else 'NOT HELD') + ' | ' + rule + (' | ' + r[:110] if r else '')); bad += not r
     r = audio_number(); rule = 'a number of audio timing has its name in the schema'
     print(('held    ' if r else 'NOT HELD') + ' | ' + rule + (' | ' + r[:110] if r else '')); bad += not r
-    n = len(SHELF_PROOFS) + len(WORK_PROOFS) + len(WORK_FILE_PROOFS) + len(OTHER_WORK_PROOFS) + len(RECORDING_PROOFS) + 1
+    r = count_line(); rule = "a work's line of counts agrees with its verses"
+    print(('held    ' if r else 'NOT HELD') + ' | ' + rule + (' | ' + r[:110] if r else '')); bad += not r
+    n = len(SHELF_PROOFS) + len(WORK_PROOFS) + len(WORK_FILE_PROOFS) + len(OTHER_WORK_PROOFS) + len(RECORDING_PROOFS) + 2
     print(f'{n - bad} of {n} rules proved held'); sys.exit(1 if bad else 0)
