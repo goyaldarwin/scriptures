@@ -3,7 +3,7 @@
 Inputs: book.json (parse.py), the decided corrections (corrections.final.json). Every change is listed in
 reconciliation.md; this script is the only place they are applied.
 """
-import json, re, sys, collections
+import json, os, re, sys, collections
 sys.path.insert(0, __file__.rsplit('/', 1)[0])
 import english
 
@@ -22,6 +22,10 @@ INSERT = {('sundara', 1, 153): ['तस्याः सकाशं दूतो
 # Printing slips found by the decoder's well-formedness check, confirmed on the page image.
 PRINT_FIX = [('bala', 'मुक्तपुष्पावकीेर्णेन', 'मुक्तपुष्पावकीर्णेन'), ('bala', 'जगााम', 'जगाम'),
              ('yuddha', 'भु्ङ्क्ते', 'भुङ्क्ते')]
+
+# What our decoding got wrong and the page prints right, each seen on its page ({"id": the verse as text.txt names it, "from", "to"}):
+# a false space after the wide ङ् or inside a conjunct, ॄ (which the font makes of two ृ, and dedupe() reads as one), a broken line.
+DECODING = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'review', 'decoding_slips.json'), encoding='utf-8'))
 
 def sarga_key(kanda, i, s):
     """the sarga's id: its number, or p1/p2 for the later additions (प्रक्षिप्त), counted in the kāṇḍa"""
@@ -69,6 +73,8 @@ def settle(book, corrections):
                 for kk, a, b in PRINT_FIX:
                     if kk == kd and a in text:
                         text = text.replace(a, b); log.append(f'{vid}: {a} → {b} (print slip)')
+                for c in DECODING:
+                    if c['id'] == vid and c['from'] in text: text = text.replace(c['from'], c['to']); log.append(f"{vid}: {c['from']} → {c['to']} (our decoding)")
                 for c in corr.get(f"{kd}.{pos}.{v['n']}", []):   # review ids count sargas by position (a later addition included)
                     c['real_id'] = vid
                     if c['from'] not in text and c['to'] in text:

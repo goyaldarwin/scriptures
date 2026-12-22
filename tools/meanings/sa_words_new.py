@@ -30,7 +30,7 @@ def faults(d, n):
     out += [f'{n}: {k}: the review names a word the batch has not' for k in rev if k not in keys]
     for k, e in E.items():
         S = jsonio.senses(e); say = lambda m: out.append(f'{n}: {k}: {m}')
-        if set(e) - {'hi', 'en', 'r', 'g', 'p', 'senses'}: say(f'fields {sorted(set(e))}')
+        if set(e) - {'hi', 'en', 'r', 'g', 'p', 'senses', 'src'}: say(f'fields {sorted(set(e))}')
         for s in S:
             for f in ('hi', 'en', 'r', 'g'):
                 if not isinstance(s.get(f), str) or not s[f].strip(): say(f'no {f}')
@@ -63,16 +63,19 @@ def apply(d, work):
     nums = [os.path.basename(f)[6:-10] for f in sorted(glob.glob(f'{d}/batch-*.keys.json'))]
     bad = [f'{n}: not written or not reviewed' for n in nums if not (os.path.exists(f'{d}/batch-{n}.json') and os.path.exists(f'{d}/batch-{n}.review.json'))] or [x for n in nums for x in faults(d, n)]
     if bad: sys.exit('\n'.join(bad))
-    sp, op = f'{R}/library/glossary/sa.json', f'{R}/tools/works/{work}/glossary/sa.json'; S, O = J(sp), J(op); other = elsewhere(work); to = [0, 0]
+    sp, op = f'{R}/library/glossary/sa.json', f'{R}/tools/works/{work}/glossary/sa.json'; S, O = J(sp), J(op); other = elsewhere(work); to = [0, 0]; src = {}
     has = {standard.fold(k) for D in (S, O) for k in D}
     said = {f: J(f'{d}/{f}.json') if os.path.exists(f'{d}/{f}.json') else {} for f in ('join', 'place')}; place = {standard.fold(k): v for k, v in said['place'].items()}
     for n in nums:
         for k, e in merged(d, n)[1].items():
-            e = said['join'].get(k, e)
+            e = e0 = said['join'].get(k, e)
             if standard.fold(k) in has: print('has an entry already, left as it is:', k); continue
             e = {x: e[x] for x in ('senses', 'hi', 'en', 'r', 'g', 'p') if x in e}; q = place.get(standard.fold(k), 'shared' if standard.fold(k) in other else 'own') == 'shared'
             (S if q else O)[k] = e; to[q] += 1
-    jsonio.dump_glossary(sp, S); jsonio.dump_glossary(op, O); print(to[1], 'words into the shared dictionary,', to[0], 'into the work’s own')
+            if e0.get('src'): src[k] = e0['src']   # the Vālmīki Rāmāyaṇa: where the English comes from
+    jsonio.dump_glossary(sp, S); jsonio.dump_glossary(op, O)
+    if src: f = f'{R}/tools/works/{work}/source/words/src.json'; jsonio.dump_glossary(f, dict(sorted({**J(f), **src}.items())))
+    print(to[1], 'words into the shared dictionary,', to[0], 'into the work’s own')
 
 if __name__ == '__main__':
     if len(sys.argv) > 3 and sys.argv[1] == 'check': b = [x for n in sys.argv[3:] for x in faults(sys.argv[2], n)]; print('\n'.join(b[:60])); print(len(b), 'failures'); sys.exit(bool(b))
