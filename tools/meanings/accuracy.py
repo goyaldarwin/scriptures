@@ -14,6 +14,9 @@
         Faridkot Teeka, and the Darpan from a scriptures-data checkout), OUT_DIR/NNN.md, for a reader who works out every
         difference from the words (briefs/accuracy-teachers.md) into NNN.found.json. Readers of one kind can share a blind
         spot; a teacher does not share it. OUT_DIR is another folder than the sample's, outside the repository.
+    python3 tools/meanings/accuracy.py whole OUT_DIR WORK [--size 60]
+        A whole work read beside its teachers, in reading order (OUT_DIR/NNN.md, about SIZE verses each, no chapter's last few
+        verses cut off): where a teacher gives one passage for several verses, it stands with the first of them.
     python3 tools/meanings/accuracy.py score OUT_DIR [--json FILE]
         From NN.read.json, and where a judge has read a finding NN.judged.json: per work and in all, verses read, wrong,
         weak, the 95% range of the share wrong, and the share of planted mistakes found; or, of a teachers' folder, the same
@@ -72,6 +75,24 @@ def teachers(a):
         print(wid, len(pick), 'verses beside', ', '.join(T))
     dump(f'{a.out}/key.json', key); print(len(key), 'verses,', n, 'files')
 
+def whole(a):
+    os.makedirs(a.out, exist_ok=True); w, ours, can = work(a.work); I = w['items']; path = J(f'{R}/tools/works/{a.work}/work.json')['path']; mine = set(can)
+    T = {os.path.basename(p)[:-5]: jsonio.read_meanings(p)['m'] for p in sorted(glob.glob(f'{R}/library/{path}/meanings/*.json')) if not p.endswith('-scriptures.json')}
+    B, cur = [], []
+    for k, x in enumerate(I):
+        if k not in mine: continue
+        same = cur and (I[cur[-1]]['p'], I[cur[-1]].get('s')) == (x['p'], x.get('s'))
+        left = sum(1 for q in range(k, min(k + 13, len(I))) if (I[q]['p'], I[q].get('s')) == (x['p'], x.get('s')))
+        if len(cur) >= a.size and (not same or left > 12) and any((t.get(x['id']) or [''])[0] for t in T.values()): B.append(cur); cur = []
+        cur.append(k)
+    if cur: B.append(cur)
+    for n, b in enumerate(B, 1):
+        L = [f"# {n:03d}: {w['title']['en']}, {I[b[0]]['id']} to {I[b[-1]]['id']}", '']
+        for k in b:
+            x = I[k]; L += [f"## {x['id']}"] + ['    ' + l for l in x['v']] + [f'- OURS {lg}: {m[x["id"]][0]}' for lg, m in ours.items() if m.get(x['id'])] + [f'- TEACHER {t}: {m[x["id"]][0]}' for t, m in T.items() if (m.get(x['id']) or [''])[0]]
+        open(f'{a.out}/{n:03d}.md', 'w', encoding='utf-8').write('\n'.join(L) + '\n')
+    print(sum(map(len, B)), 'verses,', len(B), 'files, beside', ', '.join(T))
+
 def plant(a):
     P = J(a.file); key = J(f'{a.out}/key.json')
     for at, p in P.items():
@@ -114,5 +135,6 @@ def score(a):
 ap = argparse.ArgumentParser(); sp = ap.add_subparsers(dest='cmd', required=True)
 p = sp.add_parser('sample'); p.add_argument('out'); p.add_argument('--seed', type=int, default=1); p.add_argument('--works')
 p = sp.add_parser('teachers'); p.add_argument('out'); p.add_argument('--works', required=True); p.add_argument('--seed', type=int, default=1); p.add_argument('--data')
+p = sp.add_parser('whole'); p.add_argument('out'); p.add_argument('work'); p.add_argument('--size', type=int, default=60)
 p = sp.add_parser('plant'); p.add_argument('out'); p.add_argument('file'); p = sp.add_parser('score'); p.add_argument('out'); p.add_argument('--json')
-if __name__ == '__main__': a = ap.parse_args(); {'sample': sample, 'teachers': teachers, 'plant': plant, 'score': score}[a.cmd](a)
+if __name__ == '__main__': a = ap.parse_args(); {'sample': sample, 'teachers': teachers, 'whole': whole, 'plant': plant, 'score': score}[a.cmd](a)
