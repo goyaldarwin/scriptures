@@ -1403,6 +1403,18 @@
    "wrong_found_by_second": 331,
    "wrong_found_by_both": 273,
    "state": "all put right"
+  },
+  "mahabharata": {
+   "read": 92089,
+   "read_by_two": 2689,
+   "proposed": 158,
+   "wrong": 106,
+   "weak": 287,
+   "wrong_found_by_first": 6,
+   "wrong_found_by_second": 7,
+   "wrong_found_by_both": 5,
+   "found_by_search": "of the 106, 65 were found by searching the whole work for a kind of mistake a reader had met (kinship, plural hundreds, who is addressed)",
+   "state": "all put right"
   }
  }
 }
