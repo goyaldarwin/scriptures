@@ -36,7 +36,6 @@
 
 ## Open (next sessions)
 
-- **A5, the Śiva Purāṇa's words that keep their own gloss** (`word_fixes.json` → `own`, 616): with the 25 shared entries made general, the rest of those shared entries are to be read against the Śiva Purāṇa's verses before it takes them (its own glosses are English only; the shared entries give Hindi, root and grammar too).
 
 - **A6, language of the Chālīsās** (measured: looked up as Hindi, 4,579 of their words would have no entry, being in `awa.json` only). All 55 Chālīsās are `awa`; most are modern Hindi verse, not Awadhi (the Sai Chālīsā's README says so: "Hindi verse, catalogued `awa`, as the shelf's other chālīsās"), while the 96 Āratīs are `hi`. Each Chālīsā's language is to be read and set, and its words that only `awa.json` has moved to `hi.json` (Platts and the Śabdasāgara), with a check; the Hanumān Chālīsā is Awadhi.
 - **A5, inflected forms with one reading.** बिभ्यति shows the class: a shared Sanskrit entry written for the first small work that used an inflected form, now opening in the epics with the wrong person or number. Every shared `sa.json` entry that the Rāmāyaṇa, Mahābhārata, Bhāgavata or Śiva Purāṇa also reach is to be read against its verses there.

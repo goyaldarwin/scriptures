@@ -316,7 +316,7 @@ def check(a):
 
 def marked(wid):
     """(places marked, places) of a work; docs/PENDING.md lists what is left (tools/site/catalogue.py)."""
-    path, w, L, G, own, mp, M = load(wid); M = {**jsonio.read_marks(f'{R}/library/{path}'), **M}; P = [(x['id'], k) for x, p in places(w, L, G, own) for k, _ in p]
+    path, w, L, G, own, mp, M = load(wid); T = jsonio.read_marks(f'{R}/library/{path}'); M = {i: {**T.get(i, {}), **M.get(i, {})} for i in {*T, *M}}; P = [(x['id'], k) for x, p in places(w, L, G, own) for k, _ in p]
     return sum(is_marked(M.get(i, {}), k) for i, k in P), len(P)
 
 def count(a):

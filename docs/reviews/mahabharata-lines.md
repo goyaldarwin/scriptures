@@ -1,161 +1,23 @@
-# The Mahābhārata: what the readers left open
+# The Mahābhārata: what is still open
 
-Points met when our English was read whole beside the Gita Press's Hindi. Text and meaning stand as they are; a point settled leaves this list, and its reason goes into the work's `reconciliation.md` or `source/readings_en.tsv`. Most hang on the printed book (codes 32–37), whose scans `reconciliation.md` names; `source/witness.py show ID` lays three other editions beside a verse.
+Points met when our English was read whole beside the Gita Press's Hindi, each looked at again in three other editions (`source/witness.py show ID`) and the dictionaries. A point settled leaves this list: its reason is in `source/corrections.json`, `source/corrections_hi.json` or `source/readings_en.tsv`. What remains hangs on the printed book (codes 32–37), whose scans `reconciliation.md` names. Text and meaning stand as they are until then.
 
-## For the whole work
+## The Sanskrit
 
-- **पार्षत, सत्यविक्रम and names** are settled across the work (`reconciliation.md`, "English"). Still in two forms: Magadhas / Māgadhas (20 each), Śruti / śruti, Sāman / sāman, Svāhā / svāhā, Sairandhrī / sairandhrī; and names the text itself writes two ways (Dadhīca / Dadhīci, Kahoḍa / Kahola, Dantavakra / Dantavaktra, Kālakhañja / Kālakañja, Suvarṇaṣṭhīvin / Svarṇaṣṭhīvin).
-- **12.158.4 and 12.163 परासुता**: "subjection to others" in one chapter, "murderous intent" in the other; the dictionaries settle neither.
-- **Ādi 1.195 रथोपस्थे तिष्ठता**: by the words, "standing on the platform of his chariot"; ours has "stood by his chariot", as in Droṇa 99 he fights from the ground.
+- 12.219.7 ज्योतिषो: does not construe, and water is missing from the elements. The Calcutta text prints the same; the Kumbakonam edition lacks the half; the critical edition words the whole line otherwise. Ours supplies water, as the teacher does.
+- 12.318.78 अवरः ("the lower"): so in the Calcutta text and the critical edition, परमः in the Kumbakonam; ours and the teacher say "the supreme one", a sense the dictionaries do not give अवर.
+- 14.87.8 संश्लिष्टम्: so in the Calcutta text, अनिष्टम् in the Kumbakonam and the critical edition; ours and the teacher have the sense of अनिष्टम् ("amiss").
+- 14.92.53d41 स्थित्युत्पत्त्यव्यय-: so in the Kumbakonam; ours and the teacher ("passing away") need व्यय or अप्यय, and both fit the metre.
+- 3.113.7 भवतः श्रमाय: श्रम is a good word (toil, austerity), and two editions print it; ours, "to your hermitage", follows the teacher and the critical edition's भवतोऽऽश्रमाय.
 
-## Verse by verse
+## Another edition's word is likelier, ours can stand
 
-- 1.42.16 परिश्रान्तो: "worn out"; our meaning now follows it. The teacher's Hindi (he had rested) fits परिविश्रान्तो (without च). If the page has that, correct the text and keep the former meaning, "when he had rested".
-- 1.101.11 राजा (with Bhīṣma, who is not king): perhaps राजन्, as ours reads it ("O king").
-- 1.127.55 निःसङ्गो: a good word ("unattached"); ours and the teacher read निःसञ्ज्ञो ("senseless").
-- 1.158.5 भारत: an address that does not fit the daughter's words to her Brahmin father; ours keeps it.
-- 1.166.56d10 भीष्मेण … कृतवान्: the active verb has no subject of its own beside Bhīṣma's instrumental.
-- 1.169.11 प्राप्नुवन्तो: nominative, taken with the men blamed (प्राप्नुवतो) by ours and the teacher.
-- 1.191.12 विषण्णां: "dejected"; ours and the teacher read "lying there" (निषण्णां).
-- 2.11.42 पृथ्वी: a good word, the quarter a syllable short; perhaps पृथिवी, with the same sense.
-- 2.24.50d3 पीतं: ours translates it as it stands ("drunk in"); the teacher has "spread".
-- 2.38.29d127 तदेवं: ours and the teacher's "as before" suit तथैव.
-- 2.38.29d220 विवस्वते: Vivasvat, the sun; ours ("Vivasvān's son") and the teacher (Yama) read वैवस्वते.
-- 2.64.3 भर्तृघ्नं त्वां न हि पापीय आहुः: ours gives the sense of भर्तृघ्नत्वान्न; the words as they stand are nearer the teacher ("they do not call you, the slayer of your master, sinful"). If the page prints त्वां, the meaning should follow it.
-- 3.31.37 कृताशाः: ours and the teacher follow कृत्ताशाः ("who have cut off hope"); the word as it stands can be construed.
-- 3.50.11 सहितो मृगाणां: singular beside चक्रुः; probably सहिता.
-- 3.78.31 पुरं ... उपशोभिताम्: the genders differ; पुरीं or उपशोभितम्, the sense is the same.
-- 3.82.31 प्रजायते with the plural स्नाताः: may be epic; the sense is the same.
-- 3.149.23 (and 3.173.51-57, 3.178.1): the daṇḍa after the first half-verse is missing.
-- 3.170.24: the second quarter repeats the last quarter of 3.170.23; perhaps a copying slip.
-- 3.228.7 समभाषयन्: who asks "What shall I do?", Skanda (ours) or the maidens (the teacher), hangs on this form.
-- 3.263.41 निःश्वसन्तो: the accusative निःश्वसतो is expected; may be epic. Ours has the sense.
-- 3.300.28 मद्विधस्य यशस्यं: ours and the teacher follow मद्विधस्यायशस्यं, almost certainly right, but the words as they stand can be construed.
-- 4.20.29 कर्तव्ये सति: ours and the teacher follow मर्तव्ये.
-- 4.56.19 विप्रेक्ष्यमाणो: ours and the teacher follow विप्रेक्षमाणो.
-- 5.55.57 प्रयुतं ("a million"): the teacher has ten thousand, अयुतं.
-- 5.71.3 मुञ्चन्तं: ours and the teacher follow मुष्णन्तं.
-- 5.135.5 सर्वावस्था: ours has "every undertaking" (सर्वारम्भाः); the word as it stands is "every condition".
-- 5.136.8 कृत्वा सौम्यम्: ours and the teacher ("as if fierce") follow असौम्यम्; if the page has सौम्यम् without a lost अ, ours must change.
-- 5.160.67 यद् ब्रवीमि: ours follows ब्रवीषि, as 5.160.58 prints.
-- 3.128.14d1, 5.96.27d1, 5.130.23d1-d8: half-verses and verses that stand away from their speaker; their place hangs on the page. 5.95 has no Sanskrit closing words.
-- 6.2.21 विवर्णाः: the teacher's तिरंगे fits त्रिवर्णाः; विवर्ण is a word ("discoloured"). Ours, "of changing hue", is neither sense: settle it with the page.
-- 6.51.17 मारिषः: nominative where the address मारिष is usual (6.56.5); it can be construed, and the teacher reads it so.
-- 6.56.3 भरद्वाजः: the father's name for Droṇa (भारद्वाजः); a good word, and ours reads the son.
-- 6.64.11 यत्राशोक: the charioteer is Viśoka (teacher, ours); अशोक can stand as an address.
-- 6.78.24 तेन चाकम्पत्: the sense and the teacher need a न (न चाकम्पत्, already in source/readings_en.tsv), but the line can be construed and the exact form of the correction is not certain.
-- 6.93.iti ॥१३॥ for ॥९३॥: kept as printed by reconciliation.md, "Verse numbers".
-- 7.23.37 रुक्मपीठावकीर्णाः: if the page has पृष्ठ, "golden backs" returns; the meaning now follows पीठ.
-- 7.36.31 द्वित्रिवेणून्: the compounds around it begin with वि-, and वित्रिवेणून् ("without their three-part frames") may be meant.
-- 7.45.25 प्रेषितानि: neuter beside प्राणाः; it can be taken with शरीराणि, so it stands. Sense unchanged.
-- 7.54.47 वाऽऽवृतिं: the metre and the teacher's आवागमन ask for वाऽऽवृत्तिं (ours reads it so), but आवृति is a word ("covering").
-- 7.55.28 समारब्धारिचकीर्षितुम्: चकीर्षितुम् is no form, but the right one is open (समारब्धारिचिकीर्षितुम् or समारब्धाश्चिकीर्षितुम्).
-- 7.67.16 मासं: मांसं ("meat") may be meant.
-- 7.73.49 तदग्र्यं: ours and the teacher ("or goes beyond it") read तदग्रं; if तदग्र्यं is printed, those words of ours have nothing behind them.
-- 7.80.58 व्याधायानपराजिते: अपराजिताय is expected.
-- 5.192.56 calls Kubera "the son of Pulastya" (पौलस्त्य); elsewhere ours has "descendant of Pulastya".
-- 8.77.4: the danda after नेमिखुरस्वनैश्च (end of the first half) is missing.
-- 8.68.26: भविष्यः or अभविष्यः (conditional).
-- 8.79.31: भारत, said to Karṇa; the teacher translates as if भारतम् (Arjuna).
-- 8.88.8: अभिसर्तव्यम् or अपसर्तव्यम् (the teacher: none must flee).
-- 9.9.7: प्रययुः; the teacher translates as a causative (they sent the one to Yama).
-- 12.9.35: बध्यते or वध्यते; ours and the teacher read "is killed".
-- 12.15.51: मस्तकम् or नस्तकम् (piercing the nose).
-- 12.88.9: न भविष्यन्ति दुर्दमाः; the teacher says the opposite.
-- 12.103.22: न च प्राप्ते or न चाप्राप्ते; ours reads the second.
-- 12.108.22: अनृतं or अमृतं सम्प्रयच्छन्; "holding back" is not the usual sense of the verb.
-- 12.112.9: चचार श्रान्तहृदयो or चचाराश्रान्तहृदयो (the teacher: never weary); if the second, ours should read "unwearied at heart".
-- 12.118.5: प्राकृतो राज्ञा; निकृतो or प्रकृतो would fit "humbled by the king" better.
-- 12.118.20: न निर्द्वन्द्वो; ours and the teacher render the opposite.
-- 12.120.42: पाल्यते वर्धमानम्; the teacher translates "strength being lost".
-- 12.191.11: a negative may have dropped out of वानप्रस्थानां च द्रव्योपस्कारः (the teacher: forbidden).
-- 18.2.29: a neuter निवर्तितव्यं on the page would bring the old meaning back.
-- 12.219.7: ज्योतिषो does not construe and water is missing; the right wording is not certain. Ours supplies water (readings_en.tsv).
-- 12.279.20: अदृष्टवान् ("have not seen") where the sense needs दृष्टवान्, but that leaves the line a syllable short; not settled.
-- 12.281.38: एनं twice in the line; what should stand for the first is not certain.
-- 12.318.21, 12.318.78, 12.279.15, 13.105.13, 13.93.8, 13.93.134, 13.59.28, 14.27.18, 14.80.12, 14.88.15, 14.92.20, 14.92.53d648: the words can stand; only the page could show another reading.
-- 13.10.1: राजर्षेर्दोषः can be construed; the vocative राजर्षे would be easier. Page.
-- 13.92.18: अधिरोहिताः goes with the forefathers as printed; ours gives the boat to the man crossing. Page.
-- 13.96.22d19-d20, 13.97.6, 13.148.54 (पुण्ये without a noun), 14.87.8 (संश्लिष्टम्): hard as they stand, and the right word is not certain. Page.
-- 13.98.34: प्रोक्षिताऽभ्युक्षिताः: the avagraha marks a joined a, as the edition often does; a spelling, stays.
-- 13.101.5: सोममुध्वंसयामास is सोममुद्ध्वंसयामास with the doubled letter written once; a spelling. Page.
-- 13.124.32: तथा साधून् read as तथासाधून् (bad men) is a recorded reading (readings_en.tsv); the words as printed also construe. Page.
-- 13.145.64d1089: त्वया is odd in Nārada's mouth (तया?); it can stand. Page.
-- 14.34.9: सर्वान्ननार्थयुक्तान् is a slip, for सर्वान्नानार्थ- (ours) or सर्वाननर्थ- (the teacher); not certain which. Page.
-- 14.86.12: तदा ज्ञातुम् is likely तदाज्ञातुम् or तज्ज्ञातुम्; not certain which. Page.
-- 14.92.53d41: अव्यय cannot mean "passing away" as ours and the teacher have it; अप्यय or व्यय fits, and both fit the metre. Page.
-- 14.92.53d74: दुष्कृतम् stands (readings_en.tsv); the teacher's दुष्कर fits दुष्करम्. Page.
-- 14.92.53d244: गतिम् with ईरयेत् where गिरम् is expected; ours follows गतिम्. If the page has गिरम् the meaning changes ("nor speak a dry word"). Page.
+The text stays, and our meaning says what it says: 1.191.12 विषण्णां (others निषण्णां), 3.300.28 यशस्यं (अयशस्यं), 6.2.21 विवर्णाः (त्रिवर्णाः), 12.112.9 श्रान्तहृदयो (अश्रान्तहृदयो), 14.92.53d244 गतिम् (गिरम्).
 
-## Slips in the copy of the Gita Press's Hindi
+## The Gita Press's Hindi
 
-The word as it stands → the word meant; for the day its copied text is proofread.
-
-- 2.80.6: व्याकुलचित → व्याकुलचित्त
-- 2.81.24: सूवना → सूचना
-- 2.81.39: the magazine editor's announcement runs on after the meaning
-- 3.1.25: रंग → संग
-- 3.30.1: नमस्कार हैं → है, and a word seems lost
-- 3.72.40: युत्ह → युक्त
-- 3.73.35: वार्ष्पेयने → वार्ष्णेयने
-- 3.76.19: शापग्निसे → शापाग्निसे
-- 3.81.9: सहर्षे → महर्षे
-- 3.81.21: धनुर्धारियोंमें for धर्मभृताम्
-- 3.82.69: सतर → सागर
-- 3.82.85: सहस्र for शतसहस्र
-- 3.84.22: जार → जाय
-- 3.84.113: अश्वमेध for वाजपेय
-- 3.88.25: ॥५४॥ → ॥२५॥
-- 3.96.iti: ॥१६॥ → ॥९६॥
-- 3.128.9: दाहिनी → बायीं
-- 3.137.1-2: ॥१२॥ → ॥१-२॥
-- 3.141.iti: इकलीसवाँ → इकतालीसवाँ
-- 3.143.1-2: अग्रगणय → अग्रगण्य
-- 3.146.39-40: व्याप्त → व्याघ्र
-- 3.146.68-70: आय → आये
-- 3.146.77-78: उनक → उनके
-- 3.154.1-2: a word (साथ) seems lost after भाइयोंके
-- 3.155.16: the quotation closes too early
-- 3.178.1: ते → तो, थ → था, हुअ → हुआ
-- 3.183.82: शुक्ताजातीय → शुक्लजातीय
-- 3.183.89: शुत्रुसूदन → शत्रुसूदन
-- 3.187.7: सहर्षे → महर्षे
-- 3.207.49: ख्माति → ख्याति
-- 3.207.56: मुत्ह → मुक्त
-- 3.207.67: सयंमका → संयमका
-- 3.208.16-17: अन्तके → अन्नके
-- 3.209.46: धनका → धर्मका
-- 3.214.7: उस → उन
-- 3.217.4: शंकरने → शंकरसे
-- 3.223.14: सरिता → गिरता
-- 3.224.34: विचार → विकार
-- 3.224.36: स्वर्गकी → स्वर्णकी
-- 3.226.2: इन्होंनें → द्वन्द्वोंमें
-- 3.226.8: रंगसे → गर्भसे or संगसे
-- 3.227.5-6: धुनष → धनुष
-- 3.229.24: सयम → समय
-- 3.229.37: सुनका → शत्रुओंका
-- 3.229.50: पष्ठी → षष्ठी
-- 3.277.13: ॥७१½॥ → ॥७½॥
-- 3.277.29: बुनर्धर → धनुर्धर
-- 3.283.49: ॥५९॥ → ॥४९॥
-- 5.8.2: आधी for one and a half
-- 5.33.21: ॥२२॥ → ॥२१॥
-- 5.39.47: चित्र → चित्त
-- 5.39.56: से → ये
-- 5.42.14: भागोंमें → भोगोंमें
-- 5.42.46: बहाज्ञानमयी → ब्रह्मज्ञानमयी
-- 5.73.11-13: a word is lost after सबके
-- 5.90.38: बताऔ → बताओ
-- 5.94.4: युता → युक्त
-- 5.95.63: the closing words run into the verse, ॥१५॥ → ॥९५॥
-- 5.177.10: शास्त्र → शाल्व
-- 5.177.26: संजयकी → सृंजयकी
-- 5.181.10: जमदग्निनन्दम → जमदग्निनन्दन
-- 5.186.34: सतरगामिनी → सागरगामिनी
-- 5.191.9: आस्मभ → आरम्भ
-- 6.25.iti यणेशास्त्ररूप (योगशास्त्ररूप); 6.53.41 जागत्का (जगत्का); 6.59.93, 7.90.18, 7.108.8 चोरसे (जोरसे); 6.95.34, 7.92.11 झलकी (जलकी); 6.97.9 सूत्रपुत्र (सूतपुत्र); 6.99.12 य थास्थान (यथास्थान); 6.104.16 श्हवीर (शूरवीर)
-- 7.57.6 एक लाख (दस लाख, as in 7.57.1); 7.59.7 उके (उनके); 7.89.21 धनुषको out of place; 7.95.13 हुर्ह (हुई); 7.98.33, 7.175.66 भे (थे); 7.98.55 से (ये); 7.100.22d1 चम्भासुर (जम्भासुर); 7.102.17 जन्मका (जम्भका); 7.103.41 निर्मल (निर्बल); 7.104.15 मेरी (भेरी); 7.107.39 तितत-बितर (तितर-बितर); 7.119.51 हाथों (एड़ों?)
-- 7.143.43d5 एसी (ऐसी); 7.173.52 प्रतिष्ठके (प्रतिष्ठाके); 7.184.21 वेसुध (बेसुध); 7.190.31 पचास (पाँच सौ); 8.18.13 हाथको (हाथीको); 8.48.18 चित्रसेन (सत्यसेन); 8.48.48 तीन (तीस)
-- Verse marks: 6.100.47 ॥१७॥ (॥४७॥); 6.106.75-76 the second ॥७४½॥ (॥७५½॥); 7.103.23 ॥२३ ई॥ (॥२३½॥); 7.160.58 ॥४८½॥ (॥५८½॥); 7.175 ॥५३½॥ (॥५६½॥)
-- Only the verses, where the readers met a slip of typing: 12.256.18, 12.257.10, 12.266.70, 12.312.7, 12.312.9-10, 12.336.3, 13.67.9, 13.83.28, 13.86.3, 13.90.21, 13.91.30, 13.91.34, 13.96.22d43, 13.97.18, 13.100.36, 13.120.8, 13.128.2, 13.129.1, 13.130.22, 13.136.17, 13.147.28, 14.55.19, 14.59.15d3, 14.59.20, 14.60.2, 14.70.8, 14.75.18, 14.75.19, 14.76.1, 14.77.9, 14.78.44, 14.84.6, 14.84.10, 14.89.26, 14.91.18, 14.91.25, 15.39.1, 16.3.14, 16.3.42, 16.6.27, 16.7.54, 16.7.72, 17.1.23, 18.3.23, 18.5.4, 18.vidhi.43, 18.vidhi.iti.
+- 3.30.1: a word is lost in भार वहन करनेमें भी आपका विचार दिखायी देता है (the verse: अन्यथा मतिः, "your mind is otherwise").
+- 3.224.34 विचार: perhaps विकार (the verse: क्षुभितः).
+- 3.226.8 पत्नियोंके रंगसे: गर्भसे or संगसे; the verse has neither.
+- 3.229.37 सुनका संहार: the verse has शत्रूणां.
+- 5.73.13: a word is lost after सबके.
