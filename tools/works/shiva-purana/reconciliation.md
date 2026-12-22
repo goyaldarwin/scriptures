@@ -45,6 +45,11 @@ The base is the owner's copy of sanskritdocuments.org's text, which follows Gita
 | 4.17.26 | बहुश; | बहुशः | a semicolon typed for the visarga |
 | 6.14.18 | … प्रणवे नव वेष्टयेत् । त-व | … प्रणवे नव वेष्टयेत् । | "त-व" is an editor's mark of the copy, not text; प्रणवे नव is wisdomlib.org's reading too (6.14.18) |
 
+## Words put right inside a verse
+729 words in 691 verses, each in `source/corrections.json` → `words` with what the copy has, what stands here, the scan page and the reason. They were found when the whole work was read beside the book's Hindi, verse by verse.
+- **244 on the printed page.** From the Māhātmya to the end of the Rudra-saṃhitā the owner's scan (code 2223) prints the Sanskrit: the copy is changed only where the page clearly prints something else. Where the page prints what the copy has, the text stays, however odd, and our meaning follows it. A few in the Kailāsa- and Vāyavīya-saṃhitā are on the Kalyan pages that carry Sanskrit (6.19's great sayings, the hymn of 7.2.31).
+- **485 without a page.** From 3.1 on the owner's scan has only the Hindi. The copy is changed only where what stands is not a word or cannot be construed, and grammar, metre and the book's Hindi together leave one right form (mostly a dropped or doubled sign: म्रुताः, मृताः). A form that can be construed stays.
+- **Not every page was read for its Sanskrit**, only those where a reader suspected a slip, so more slips may stand. What is open is in `docs/reviews/shiva-purana-lines.md`.
 
 ## Hindi meaning
 Read from the owner's scans of Gita Press code 2223 (the Māhātmya to 2.5.59) and Kalyan 2018 (3.1 to 7.2.41) as `source/hindi/README.md` describes; each flagged word as the readers found it on the page is in `source/hindi/<book>.read.json`, each word the readers' whole lines set right in `<book>.lines.json`, each Kalyan paragraph proofread whole in `kalyan-2018.proof.json`, and each paragraph read on the page by hand in `source/hindi/corrections.json`.

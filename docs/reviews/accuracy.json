@@ -1392,5 +1392,17 @@
    "wrong_from": 0,
    "wrong_to": 0.0876
   }
+ },
+ "whole": {
+  "shiva-purana": {
+   "read": 25140,
+   "proposed": 880,
+   "wrong": 409,
+   "weak": 480,
+   "wrong_found_by_first": 316,
+   "wrong_found_by_second": 331,
+   "wrong_found_by_both": 273,
+   "state": "all put right"
+  }
  }
 }
