@@ -1,9 +1,9 @@
 // Protocol test of the group paath relay (worker.js), against `wrangler dev` with short timers (tools/group/README.md, "Test it here"):
 //   npx wrangler dev --port 8787 --var SESSION_IDLE_MS:3000 --var CODE_TTL_MS:6000   (in tools/group/), then: node tools/group/test.mjs
 import {execSync} from 'node:child_process';
-const status = c => execSync("curl -s -o /dev/null -w '%{http_code}' -H 'Upgrade: websocket' -H 'Origin: https://evil.example' http://127.0.0.1:8787/s/" + c).toString();
+const status = (c, o) => execSync("curl -s -o /dev/null -w '%{http_code}' -H 'Upgrade: websocket'" + (o ? " -H 'Origin: " + o + "'" : "") + " http://127.0.0.1:8787/s/" + c).toString();
 const B = 'ws://127.0.0.1:8787/s/';
-const open = (u) => new Promise((res, rej) => { const w = new WebSocket(u); w.msgs = []; w.closed = null; w.onmessage = e => w.msgs.push(e.data === 'pong' ? 'pong' : JSON.parse(e.data)); w.onclose = e => w.closed = e.code; w.onopen = () => res(w); w.onerror = rej; });
+const open = (u) => new Promise((res, rej) => { const w = new WebSocket(u, {headers: {Origin: 'https://scriptures.craadle.org'}}); w.msgs = []; w.closed = null; w.onmessage = e => w.msgs.push(e.data === 'pong' ? 'pong' : JSON.parse(e.data)); w.onclose = e => w.closed = e.code; w.onopen = () => res(w); w.onerror = rej; });
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const ok = (c, m) => { if (!c) { console.log('FAIL', m); process.exitCode = 1; } else console.log('ok  ', m); };
 const types = w => w.msgs.map(x => x === 'pong' ? 'pong' : x.type).join(',');
@@ -73,5 +73,6 @@ W.close(4101);
 const c3 = rnd(); const L7 = await lead(c3, mkKey()); await sleep(200); const F8 = await open(B + c3 + '?role=follow'); await sleep(200);
 ok(F8.msgs[0]?.type === 'mode' && F8.msgs[0].m === 'room', 'a leader that does not say (an older app): room');
 L7.close(4101); F3.close(); F4.close();
-ok(+status(code) === 403, 'other origins refused');
+ok(+status(code, 'https://evil.example') === 403, 'other origins refused');
+ok(+status(code, '') === 403, 'missing origin refused');
 process.exit();

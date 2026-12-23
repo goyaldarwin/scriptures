@@ -32,7 +32,7 @@ export default {
     if (!m) return new Response('Not found\n', {status: 404});
     const origin = req.headers.get('Origin');
     const allowed = (env.ORIGINS || '').split(',').map(s => s.trim()).filter(Boolean);
-    if (origin && allowed.length && !allowed.includes(origin)) return new Response('Forbidden\n', {status: 403});
+    if (allowed.length && (!origin || !allowed.includes(origin))) return new Response('Forbidden\n', {status: 403});
     if (req.headers.get('Upgrade') !== 'websocket') return new Response('Expected a WebSocket\n', {status: 426});
     return env.SESSION.get(env.SESSION.idFromName(m[1])).fetch(req);
   }

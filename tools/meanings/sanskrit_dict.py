@@ -48,7 +48,12 @@ def fetch():
     os.makedirs(CACHE, exist_ok=True)
     for d in DICTS:
         p = os.path.join(CACHE, d + '.txt')
-        if not os.path.exists(p): urllib.request.urlretrieve(URL.format(d), p); print('fetched', d)
+        if not os.path.exists(p):
+            tmp = p + '.tmp'
+            with urllib.request.urlopen(URL.format(d), timeout=60) as r, open(tmp, 'wb') as f:
+                while chunk := r.read(1 << 16): f.write(chunk)
+            os.replace(tmp, p)
+            print('fetched', d)
 
 _IDX = {}
 def index(d):

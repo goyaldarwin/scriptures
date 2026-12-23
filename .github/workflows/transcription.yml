@@ -24,7 +24,7 @@ on:
         description: "branch of scriptures-data that holds the recordings (empty: its default branch)"
         default: ""
 permissions:
-  contents: write
+  contents: read
 jobs:
   plan:
     runs-on: ubuntu-latest
@@ -32,11 +32,13 @@ jobs:
       ids: ${{ steps.m.outputs.ids }}
     steps:
       - id: m
-        run: python3 -c "import json,os; ids=[x.strip() for x in os.environ['IDS'].split(',') if x.strip()]; assert 0 < len(ids) <= 256, len(ids); print('ids='+json.dumps(ids))" >> "$GITHUB_OUTPUT"
+        run: python3 -c "import json,os,re; ids=[x.strip() for x in os.environ['IDS'].split(',') if x.strip()]; assert 0 < len(ids) <= 256 and all(re.fullmatch(r'[A-Za-z0-9_-]{4,32}', i) for i in ids), ids; print('ids='+json.dumps(ids))" >> "$GITHUB_OUTPUT"
         env:
           IDS: ${{ inputs.ids }}
   transcribe:
     needs: plan
+    permissions:
+      contents: write
     runs-on: ubuntu-latest
     timeout-minutes: 350
     strategy:
@@ -74,7 +76,9 @@ jobs:
           sparse-checkout: ${{ steps.rec.outputs.data }}
           sparse-checkout-cone-mode: false
           persist-credentials: false
-      - run: mkdir -p "pub/$(dirname '${{ inputs.source }}')" && cp -r "src/${{ inputs.source }}" "pub/${{ inputs.source }}"
+      - env:
+          SOURCE: ${{ inputs.source }}
+        run: mkdir -p "pub/$(dirname "$SOURCE")" && cp -r "src/$SOURCE" "pub/$SOURCE"
       - name: ffmpeg (a static build from GitHub; apt only if that fails, since an apt mirror sometimes hangs)
         run: |
           if curl -fsSL --retry 3 -m 300 https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz | tar xJ -C "$RUNNER_TEMP"; then
@@ -88,13 +92,18 @@ jobs:
           WHISPER_MODEL: small
           THREADS: "4"
           ONLY: ${{ matrix.id }}
-        run: python3 tools/audio/transcription_whisper.py "${{ inputs.source }}"
+          SOURCE: ${{ inputs.source }}
+        run: python3 tools/audio/transcription_whisper.py "$SOURCE"
       - name: commit the transcript to ${{ inputs.ref }}
         if: always()
+        env:
+          SOURCE: ${{ inputs.source }}
+          VID: ${{ matrix.id }}
+          REF: ${{ inputs.ref }}
         run: |
           rm -rf data
-          ls pub/${{ inputs.source }}/transcripts/${{ matrix.id }}.jsonl* || exit 0
-          mkdir -p "src/${{ inputs.source }}/transcripts" && cp pub/${{ inputs.source }}/transcripts/${{ matrix.id }}.jsonl* "src/${{ inputs.source }}/transcripts/"
+          ls "pub/$SOURCE/transcripts/$VID.jsonl"* || exit 0
+          mkdir -p "src/$SOURCE/transcripts" && cp "pub/$SOURCE/transcripts/$VID.jsonl"* "src/$SOURCE/transcripts/"
           cd src && git config user.name "transcription workflow" && git config user.email "actions@users.noreply.github.com"
-          git add -A "${{ inputs.source }}/transcripts" && git commit -q -m "Transcript ${{ matrix.id }} (${{ inputs.source }})" || exit 0
-          for i in $(seq 1 15); do git pull -q --rebase origin "${{ inputs.ref }}" && git push -q origin "HEAD:${{ inputs.ref }}" && exit 0; sleep $((RANDOM % 40 + 5)); done; exit 1
+          git add -A -- "$SOURCE/transcripts" && git commit -q -m "Transcript $VID ($SOURCE)" || exit 0
+          for i in $(seq 1 15); do git pull -q --rebase origin "$REF" && git push -q origin "HEAD:$REF" && exit 0; git rebase --abort 2>/dev/null || true; sleep $((RANDOM % 40 + 5)); done; exit 1

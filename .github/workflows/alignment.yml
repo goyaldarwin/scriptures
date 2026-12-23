@@ -38,7 +38,7 @@ on:
         description: "recordings aligned one after another in each job"
         default: "1"
 permissions:
-  contents: write
+  contents: read
 env:
   STAGE: ${{ inputs.stage }}
 jobs:
@@ -48,12 +48,14 @@ jobs:
       ids: ${{ steps.m.outputs.ids }}
     steps:
       - id: m
-        run: python3 -c "import json,os; ids=[x.strip() for x in os.environ['IDS'].split(',') if x.strip()]; n=max(1,int(os.environ['PER'])); g=[' '.join(ids[k:k+n]) for k in range(0,len(ids),n)]; assert 0 < len(g) <= 256, len(g); print('ids='+json.dumps(g))" >> "$GITHUB_OUTPUT"
+        run: python3 -c "import json,os,re; ids=[x.strip() for x in os.environ['IDS'].split(',') if x.strip()]; assert all(re.fullmatch(r'[A-Za-z0-9_-]{4,32}', i) for i in ids), ids; n=max(1,int(os.environ['PER'])); g=[' '.join(ids[k:k+n]) for k in range(0,len(ids),n)]; assert 0 < len(g) <= 256, len(g); print('ids='+json.dumps(g))" >> "$GITHUB_OUTPUT"
         env:
           IDS: ${{ inputs.ids }}
           PER: ${{ inputs.per_job }}
   align:
     needs: plan
+    permissions:
+      contents: write
     runs-on: ubuntu-latest
     timeout-minutes: 350
     strategy:
@@ -75,7 +77,9 @@ jobs:
           path: src
           sparse-checkout: ${{ inputs.source }}
       - name: the work's lines, beside the source folder (the aligner reads them from the same branch as the windows)
-        run: git -C src sparse-checkout add "$(python3 pub/tools/audio/alignment_results.py --work-folder "src/${{ inputs.source }}")"
+        env:
+          SOURCE: ${{ inputs.source }}
+        run: git -C src sparse-checkout add "$(python3 pub/tools/audio/alignment_results.py --work-folder "src/$SOURCE")"
       - name: the recordings' paths in scriptures-data
         id: rec
         env:
@@ -126,20 +130,26 @@ jobs:
           DATA_DIR: ${{ github.workspace }}/data
           THREADS: "4"
           VIDS: ${{ matrix.id }}
+          SOURCE: ${{ inputs.source }}
         # stage "voice": where the voice stops and starts, over each whole recording (voice_mms.py), instead of the windows
         run: |
           script=alignment_mms.py; [ "$STAGE" = voice ] && script=voice_mms.py
-          for v in $VIDS; do ONLY=$v python3 pub/tools/audio/$script "src/${{ inputs.source }}" || exit 1; done
+          for v in $VIDS; do ONLY="$v" python3 "pub/tools/audio/$script" "src/$SOURCE" || exit 1; done
       - name: commit the result to ${{ inputs.ref }}
         if: always()
+        env:
+          SOURCE: ${{ inputs.source }}
+          VIDS: ${{ matrix.id }}
+          REF: ${{ inputs.ref }}
         run: |
           rm -rf data
           cd src && git config user.name "alignment workflow" && git config user.email "actions@users.noreply.github.com"
           # every result there is is saved first; the job fails after, if a recording left none (tools/audio/alignment_results.py)
-          python3 ../pub/tools/audio/alignment_results.py "${{ inputs.source }}" ${{ matrix.id }} > /tmp/results.txt; missing=$?
+          missing=0; read -ra vid_arr <<< "$VIDS"
+          python3 ../pub/tools/audio/alignment_results.py "$SOURCE" "${vid_arr[@]}" > /tmp/results.txt || missing=$?
           xargs -r -d '\n' git add < /tmp/results.txt
-          if git commit -q -m "MMS starts ${{ matrix.id }} (${{ inputs.source }})"; then
-            pushed=1; for i in $(seq 1 15); do git pull -q --rebase origin "${{ inputs.ref }}" && git push -q origin "HEAD:${{ inputs.ref }}" && pushed=0 && break; sleep $((RANDOM % 40 + 5)); done
+          if git commit -q -m "MMS starts $VIDS ($SOURCE)"; then
+            pushed=1; for i in $(seq 1 15); do git pull -q --rebase origin "$REF" && git push -q origin "HEAD:$REF" && pushed=0 && break; git rebase --abort 2>/dev/null || true; sleep $((RANDOM % 40 + 5)); done
             [ $pushed = 0 ] || exit 1
           fi
           exit $missing
