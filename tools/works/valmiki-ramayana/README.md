@@ -36,6 +36,7 @@ python3 $S/build_lines.py $S <spans> <lines>          # every line decoded, well
 python3 $S/parse.py <lines> <book>                    # kāṇḍa → sarga → verses and English paragraphs
 python3 $S/run_wit.py $S <book> <iitk scrape> <diffs> iitk   # and the same for valmikiramayan.net (vr)
 python3 $S/settle.py <book> $S/review/corrections.final.json <verses> <english>   # the settled verses and the copied English
+python3 $S/copied_slips.py                           # the misprints of the copied Hindi, English and Hindi titles, mended
 python3 $S/make_text.py <book>                       # text.txt: the settled verses, the sarga titles (Hindi: source/topics_hi.json; English: the book's heading in plain spelling, plain_en.py)
 ```
 `make_text.py` writes `text.txt`; a change to the text goes in the scripts (a correction in `review/corrections.final.json`, a slip of our decoding in `review/decoding_slips.json`, a print slip in `settle.py`), never in `text.txt` alone. The first steps read the owner's PDF from `scriptures-data`, so `regen_check.py` cannot run them: after changing any of these scripts, run the steps above and diff `text.txt`. The Hindi sarga titles (`source/topics_hi.json`) are the Hindi edition's, decoded by `hindi/decode.py`; the steps that took them from its pages are not kept, so that file is their source.
