@@ -7,7 +7,7 @@ the Sukhmani Sahib are taken from their works. Loaded by part (`"load": "parts"`
 - **Meanings:** ours in Punjabi and English, every verse, line by line (`meanings/pa/scriptures.json`, `meanings/en/scriptures.json`; `docs/MEANINGS.md`, `docs/HOW-TO.md`); the copied Santhya and Shabdarth to come as second Punjabi meanings (`docs/ROADMAP.md`, item 0).
 - **Footnotes:** ours, written and corrected in `footnotes/`, each with its facts and their sources, the notes many verses share in `footnotes/shared.json`; those in `meanings/` are made from there (`docs/HOW-TO.md`, "Write footnotes or a commentary").
 - **Summaries** (ਭਾਵ): `summary/pa/scriptures.json`, `summary/en/scriptures.json`, kept and not shown in the app.
-- **Word meanings:** every word, Punjabi and English, in `library/glossary/pa.json`.
+- **Word meanings:** every word, Punjabi and English, in `tools/glossary/pa.json`.
 - **Recordings:** `audio/sehaj-path-kirtan/` (the default), `audio/pishora-singh/`, and `audio/shabad-guru/` (Kirtan), kept and not offered to the reader (`"status": "hidden"`).
 
 ## Sources and permissions

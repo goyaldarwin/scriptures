@@ -31,7 +31,7 @@ Sri Sathya Sai Official's chant (`audio/sri-sathya-sai/`) sings the opening mant
 - **Svaras:** wherever the Āraṇyaka spells a word as we do, its svaras are ours.
 
 ## Word meanings
-Every word has an entry in the shared dictionary (`library/glossary/sa.json`), checked in Monier-Williams and Apte. No commentary is at hand, so where a reading is open the dictionaries and the grammar decide, and no sense is put to any commentator. A word the recitation joins with a hyphen (the Taittirīya way) is one key, its words in `p`.
+Every word has an entry in the shared dictionary (`tools/glossary/sa.json`), checked in Monier-Williams and Apte. No commentary is at hand, so where a reading is open the dictionaries and the grammar decide, and no sense is put to any commentator. A word the recitation joins with a hyphen (the Taittirīya way) is one key, its words in `p`.
 
 ## Meanings
 `meanings/hi/scriptures.json` and `meanings/en/scriptures.json` rest on the mantra's words, their grammar and Monier-Williams and Apte; no reading is put to any commentator. Where the words allow more than one reading:

@@ -8,7 +8,7 @@ The download lives outside the repository (CACHE below), so every new machine or
 run `fetch` (or `check`) before any meaning is written, reviewed or applied. `look` downloads them itself when missing;
 `prepare.py` and `apply_batches.py` refuse to run without them.
 
-Used to check our word meanings (library/glossary/sa.json, and Sanskrit-derived Awadhi words) and our meanings of
+Used to check our word meanings (tools/glossary/sa.json, and Sanskrit-derived Awadhi words) and our meanings of
 Sanskrit verses: tools/meanings/style.md §11. The data comes from the lexicon's own repository on GitHub
 (github.com/sanskrit-lexicon/csl-orig) and is kept outside the repository (CACHE below); take the facts from it
 (sense, grammar), never its sentences.

@@ -50,7 +50,7 @@ def main():
             for w in g['list']:
                 for i in w['items']: writer.setdefault(i, w['en'])
     sys.path.insert(0, os.path.join(REPO, 'tools')); import jsonio
-    PA = jsonio.read_glossary(os.path.join(REPO, 'library', 'glossary', 'pa.json'))
+    PA = jsonio.read_glossary(os.path.join(REPO, 'tools', 'glossary', 'pa.json'))
 
     # each own verse's lines → the database's line ids (as source/faridkot.py does)
     U = shabados.units(shabados.EXTRACT); V = [x for x in make.verses(U) if 'take' not in x]

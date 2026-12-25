@@ -58,12 +58,13 @@ def main():
         # a reader's chosen reading plan, and a writer's or a bani's reading he has open, are kept by the partition's id
         gone = sorted(q['id'] for q in a.get('partitions', []) if q['id'] not in {x['id'] for x in b.get('partitions', [])} and q['id'] not in (dropped.get(wid) or []))
         if gone: bad.append(f"{wid}: the partitions {gone} are gone (a reading plan or a grouping readers have chosen; list them in library/removed.json → partitions if that is meant)")
-    for f in sorted(os.listdir(os.path.join(REPO, 'library', 'glossary'))):
-        lg = f[:-5]; a = git_json(ref, f'library/glossary/{f}') if lg != 'languages' else None
+    for f in sorted(os.listdir(os.path.join(REPO, 'tools', 'glossary'))):   # the one dictionary of each language (docs/LIBRARY.md §5)
+        a = git_json(ref, f'tools/glossary/{f}')
+        if a is None: a = git_json(ref, f'library/glossary/{f}')   # a ref from before the dictionaries left library/
         if a is None: continue
-        b = json.load(open(os.path.join(REPO, 'library', 'glossary', f), encoding='utf-8'))
+        b = json.load(open(os.path.join(REPO, 'tools', 'glossary', f), encoding='utf-8'))
         off = [f'{k} {m}' for k, e in a.items() if k in b for m in [moved(e, b[k])] if m]
-        if off: bad.append(f'glossary/{f}: {len(off)} words have a number that now says what another number said, e.g. {off[:6]} (the marks name it: tools/meanings/briefs/word-marks-dictionary.md)')
+        if off: bad.append(f'tools/glossary/{f}: {len(off)} words have a number that now says what another number said, e.g. {off[:6]} (the marks name it: tools/meanings/briefs/word-marks-dictionary.md)')
     # the link numbers of shared links (tools/works/links.py): a published number keeps naming the same verse, section, part
     for wid in sorted(new_w):
         a = git_json(ref, f'tools/works/{wid}/links.json')

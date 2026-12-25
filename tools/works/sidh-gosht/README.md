@@ -13,7 +13,7 @@ the next export (`docs/PLAYBOOK.md` §3, "A verse that belongs to a bigger work 
 - **Commentary:** `commentary/pa/faridkot.json` takes the Granth's Faridkot Teeka.
 - **Recordings:** Sehaj Path Kirtan (the default, as in the Granth); Bhai Pishora Singh Ji (Sahaj Paath); Kirtan (Shabad Guru and the others), kept and not offered to the reader, as in the Granth; each `audio/<source>/source.json` takes the Granth's timings (`"take"`), so a start confirmed on
   the Granth's recording reaches this work (`tools/audio/apply_confirmed_times.py` makes the works that take it again).
-- **Word meanings:** every word, from `library/glossary/pa.json`, as the Granth's.
+- **Word meanings:** every word, from `tools/glossary/pa.json`, as the Granth's.
 - **Introduction:** `intro` in `library/index.json`, from the verses and the web sources below, each sentence checked by a
   separate check against the verses and online (`docs/PLAYBOOK.md` §6, "About a work").
 

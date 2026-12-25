@@ -5,7 +5,7 @@ Shelf: हिन्दू धर्म › स्तोत्र › आदि �
 ## Sources
 - **Text:** the owner's pasted text, the words of the Sounds of Isha recording (`source/owner-text.txt`), checked against the owner's printout of sanskritdocuments.org, N. Balasubramanian, *सार्थ बिल्वाष्टकम्* (<https://sanskritdocuments.org/doc_shiva/bilva8mean.html>; private copy in scriptures-data at `hinduism/stotra/shankaracharya/bilvashtakam/printouts/sanskritdocuments/bilva8mean.pdf`). Every choice is in `reconciliation.md`.
 - **Meanings:** ours (`meanings/hi/scriptures.json`, `meanings/en/scriptures.json`), line by line, shown first. Copied: the printout's English meaning (`meanings/en/sanskritdocuments.json`, N. Balasubramanian).
-- **Word meanings:** written for this library, in `library/glossary/sa.json`.
+- **Word meanings:** written for this library, in `tools/glossary/sa.json`.
 - **Recording:** Sounds of Isha, "Bilvashtakam | Trigun | Shiva | Mantra" (YouTube `6rJExE8HGVg`), in `audio/sounds-of-isha/`; the speech-quality copy is in scriptures-data at `hinduism/stotra/shankaracharya/bilvashtakam/audio/sounds-of-isha/6rJExE8HGVg.opus`.
 
 ## Files

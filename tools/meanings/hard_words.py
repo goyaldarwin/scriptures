@@ -4,10 +4,10 @@
       Every word of our own Hindi and English meanings (tools/works/*/meanings/{hi,en}/scriptures.json), grouped under its
       plain form the way the app finds it (a joined Hindi ending, an English plural or tense: tools/site/app.js hardForms),
       with how often it is used, the works it is in and two places it is used. Words that already have a hard entry
-      (library/glossary/hi.json, en.json, or the work's own glossary/<lang>.json) are left out. Writes
+      (tools/glossary/hi.json, en.json, or the work's own glossary/<lang>.json) are left out. Writes
       OUT_DIR/<lang>-NN.json, N words a file, most-used first, for a writer to choose the hard ones from.
   python3 tools/meanings/hard_words.py apply BATCH.out.json [...]
-      Puts written entries into the dictionaries, each marked "hard": true: a new word into library/glossary/<lang>.json,
+      Puts written entries into the dictionaries, each marked "hard": true: a new word into tools/glossary/<lang>.json,
       a sense only one work gives ("work") into tools/works/<work>/glossary/<lang>.json; "keep" marks an existing Hindi entry
       hard; "skip" is left out. A reviewer's BATCH.review.json beside it ({"w", "fix": {...}} or {"w", "drop": why}) is
       applied first. An existing shared entry is never overwritten.
@@ -76,7 +76,7 @@ def hard_keys():
     """lang → set of keys with a hard entry: the shared dictionaries and every work's own glossary."""
     H = defaultdict(set)
     for lang in WORD:
-        p = os.path.join(ROOT, 'library/glossary', lang + '.json')
+        p = os.path.join(ROOT, 'tools/glossary', lang + '.json')
         if os.path.exists(p): H[lang] |= {k for k, v in json.load(open(p, encoding='utf-8')).items() if v.get('hard')}
         for f in glob.glob(os.path.join(ROOT, 'tools/works/*/glossary', lang + '.json')):
             H[lang] |= {k for k, v in json.load(open(f, encoding='utf-8')).items() if v.get('hard')}
@@ -108,7 +108,7 @@ def candidates(out, batch):
 
 def apply(files):
     sys.path.insert(0, os.path.join(ROOT, 'tools')); import jsonio
-    shared = {l: json.load(open(os.path.join(ROOT, 'library/glossary', l + '.json'), encoding='utf-8')) if os.path.exists(os.path.join(ROOT, 'library/glossary', l + '.json')) else {} for l in WORD}
+    shared = {l: json.load(open(os.path.join(ROOT, 'tools/glossary', l + '.json'), encoding='utf-8')) if os.path.exists(os.path.join(ROOT, 'tools/glossary', l + '.json')) else {} for l in WORD}
     own = {}; n = Counter()
     for f in files:
         lang = os.path.basename(f)[:2]; rows = json.load(open(f, encoding='utf-8'))
@@ -127,7 +127,7 @@ def apply(files):
                 if k not in D: D[k] = entry; n['work'] += 1
             elif k in shared[lang]: n['already there'] += 1
             else: shared[lang][k] = entry; n['new'] += 1
-    for l, D in shared.items(): jsonio.dump_glossary(os.path.join(ROOT, 'library/glossary', l + '.json'), D)
+    for l, D in shared.items(): jsonio.dump_glossary(os.path.join(ROOT, 'tools/glossary', l + '.json'), D)
     for p, D in own.items(): os.makedirs(os.path.dirname(p), exist_ok=True); json.dump({k: jsonio.numbered(e) for k, e in D.items()}, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1); open(p, 'a').write('\n')
     print(dict(n))
 
@@ -137,7 +137,7 @@ def reached():
     hit = Counter(); via = defaultdict(Counter); D = {}; memo = {}
     def ent(work, lang):   # the work's own glossary first, then the shared dictionary, as the app looks a word up
         if (work, lang) not in D:
-            wp = os.path.join(ROOT, 'tools/works', work, 'glossary', lang + '.json'); sp = os.path.join(ROOT, 'library/glossary', lang + '.json')
+            wp = os.path.join(ROOT, 'tools/works', work, 'glossary', lang + '.json'); sp = os.path.join(ROOT, 'tools/glossary', lang + '.json')
             if lang not in D: D[lang] = json.load(open(sp, encoding='utf-8')) if os.path.exists(sp) else {}
             W = json.load(open(wp, encoding='utf-8')) if os.path.exists(wp) else {}
             D[(work, lang)] = (bool(W), lambda k, W=W, S=D[lang]: W.get(k, S.get(k)))

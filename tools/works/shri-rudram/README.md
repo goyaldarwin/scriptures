@@ -10,7 +10,7 @@ Shelf: हिन्दू धर्म › वेद › यजुर्वे�
   - the traditional understanding (Sāyaṇa and Bhaṭṭa Bhāskara as commonly summarised, Rudra–Śiva, the Pañcākṣarī in the 8th anuvāka, and the Chamakam as the prayer for every blessing through the yajña).
 
   Longer context is in the footnotes. The page's English is not in this repository. Its Chamakam English is a summary per anuvāka.
-- **Word meanings.** Also written for this library, informed by the page's glosses: 950 Sanskrit words, in `library/glossary/sa.json`. Glossary keys have no svaras, because the app ignores svara marks when it looks a word up. Five words whose shared entry carries another text's sense (तम्, कृष्ण, भव, न, पतये) have this work's sense in `glossary/sa.json`.
+- **Word meanings.** Also written for this library, informed by the page's glosses: 950 Sanskrit words, in `tools/glossary/sa.json`. Glossary keys have no svaras, because the app ignores svara marks when it looks a word up. Five words whose shared entry carries another text's sense (तम्, कृष्ण, भव, न, पतये) have this work's sense in `glossary/sa.json`.
 
 ## Files
 The folder's format: `tools/works/README.md`.

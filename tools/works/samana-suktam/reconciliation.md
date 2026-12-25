@@ -23,7 +23,7 @@ Sri Sathya Sai Official's chant (`audio/sri-sathya-sai/`) sings the four ṛks a
 - **Sanskrit Wikisource**, Ṛgveda 10.191 (user-contributed; Sāyaṇa's text): independent of sanskritdocuments.org's encoding (Sunder Hattangadi's).
 
 ## Word meanings
-Every word has an entry in the shared dictionary (`library/glossary/sa.json`), checked in Monier-Williams and Apte.
+Every word has an entry in the shared dictionary (`tools/glossary/sa.json`), checked in Monier-Williams and Apte.
 
 ## Meanings
 `meanings/hi/scriptures.json` and `meanings/en/scriptures.json` rest on the ṛk's words, their grammar and Monier-Williams and Apte; no reading is put to any commentator. Where the words allow more than one reading:

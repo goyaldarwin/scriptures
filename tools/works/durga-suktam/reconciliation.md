@@ -34,7 +34,7 @@
 - **Not compared:** the closing words इति दुर्गा सूक्तम् and the śānti (no witness has them as such).
 
 ## Word meanings
-Every word has an entry in the shared dictionary (`library/glossary/sa.json`), checked in Monier-Williams and Apte. Sāyaṇa's commentary is not at hand here, so where a reading is open the dictionaries and the grammar decide, and no sense is put to any commentator. A word the recitation joins with a hyphen (the Taittirīya way) is one key, its words in `p`.
+Every word has an entry in the shared dictionary (`tools/glossary/sa.json`), checked in Monier-Williams and Apte. Sāyaṇa's commentary is not at hand here, so where a reading is open the dictionaries and the grammar decide, and no sense is put to any commentator. A word the recitation joins with a hyphen (the Taittirīya way) is one key, its words in `p`.
 - **सुतरसि** (2): सु + तरसि (√तॄ, 2 sg.), "you carry (us) well across"; **तरसे**: dative of तरस्, Apte's adjective "swift, energetic" first, then the noun "ferry" (Monier-Williams).
 - **क्षामत्** (in क्षामद्देवो, 5): Monier-Williams' क्षाम, "burning to ashes".
 - **प्रत्नोषि** (6): प्रत्नः असि, "you are ancient".

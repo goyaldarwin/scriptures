@@ -5,7 +5,7 @@ Shelf: हिन्दू धर्म › Āratī › Shirdi Sāī Bābā › D
 - `text.txt`: the verse text, section by section, with each verse's type and language (`mr` Marathi, `sa` Sanskrit, `hi` Hindi). `reconciliation.md` records how it is settled from the two source printouts.
 - `meanings/hi/scriptures.json`, `meanings/en/scriptures.json`: ours, one meaning per verse, written for this library: the only Hindi source (the printouts have no Hindi meaning) and the default English; both cover all 64 verses.
 - `meanings/en/shirdisaibabakripa.json`: the English meaning copied from the shirdisaibabakripa.org printout (dhoop.pdf), for 62 of the 64 verses (not the two closing jayaghoṣas, `prarthana.jay2` and `jay3`), still selectable (`order: 2`). How its paragraphs map to our verses and every typo fixed are in `reconciliation.md`.
-- `glossary/mr.json`: the work's own senses of Marathi words whose shared entry carries another text's sense; every other word is in `library/glossary/<lang>.json`, by the language of the verse it is in (Marathi and Hindi fall back to Sanskrit).
+- `glossary/mr.json`: the work's own senses of Marathi words whose shared entry carries another text's sense; every other word is in `tools/glossary/<lang>.json`, by the language of the verse it is in (Marathi and Hindi fall back to Sanskrit).
 
 The folder's format: `tools/works/README.md`.
 

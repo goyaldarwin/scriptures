@@ -34,7 +34,7 @@ Sri Sathya Sai Official's chant (`audio/sri-sathya-sai/`) sings the śānti, the
 - The owner's Roman-script copy of the base (vignanam.org's English page) is the same site's text and is not counted as another witness.
 
 ## Word meanings
-Every word has an entry in the shared dictionary (`library/glossary/sa.json`), checked in Monier-Williams and Apte.
+Every word has an entry in the shared dictionary (`tools/glossary/sa.json`), checked in Monier-Williams and Apte.
 
 ## Meanings
 `meanings/hi/scriptures.json` and `meanings/en/scriptures.json` rest on the words, their grammar and Monier-Williams and Apte; no reading is put to any commentator. Where the words allow more than one reading:

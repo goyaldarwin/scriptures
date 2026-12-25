@@ -48,23 +48,24 @@ The first words of each script's own description; the rest, with its commands, i
 | `meanings/accuracy.py` | How accurate our meanings are: a blind sample of every work, read by someone who has not seen them (docs/HOW-TO.md, "Measure the accuracy of our meanings") |
 | `meanings/apply_batches.py` | Merge written and checked batches (tools/meanings/prepare.py → writer → reviewer → copy audit → accuracy check, docs/HOW-TO.md) into a work's meaning files |
 | `meanings/bhashya.py` | The traditional commentaries on the Upaniṣads, verse by verse, from the IIT Kanpur printouts in scriptures-data, for writing and checking our commentary: one file a work in ~/.cache/scriptures-dict/bhashya/ (outside the repository, always: read there, never copied) |
+| `meanings/dictionary.py` | The one dictionary of each language (tools/glossary/<lang>.json) and what the app is given of it (docs/LIBRARY.md §5) |
 | `meanings/english.py` | Our English of a large Sanskrit work (meanings/en/scriptures.json), written from the verse in batches of whole adhyāyas |
-| `meanings/examples.py` | The example lines of the Gurbani dictionary (library/glossary/pa.json), kept apart from its meanings |
+| `meanings/examples.py` | The example lines of the Gurbani dictionary (tools/glossary/pa.json), kept apart from its meanings |
 | `meanings/footnotes.py` | Our footnotes and our commentaries, with the facts each one states and where each fact comes from |
 | `meanings/gurbani_prepare.py` | Prepare batches of Sri Guru Granth Sahib for writing our own Punjabi and English meanings (docs/HOW-TO.md, "Write our own meanings for Sri Guru Granth Sahib"; tools/meanings/style.md §12, §13; the briefs tools/meanings/briefs/gurbani-*.md) |
 | `meanings/gurbani_second_look.py` | The second look at our meanings of Sri Guru Granth Sahib (docs/MEANINGS.md; docs/HOW-TO.md, "Second look at our meanings"): every shabad read again for hard words, lines whose link is not plain and images not seen; only the weak ones rewritten; each shabad's summary written |
 | `meanings/hard_words.py` | The hard words of our meanings: list the candidates, and check the entries (docs/LIBRARY.md §5, "hard": true) |
 | `meanings/overlap.py` | Overlap check: is our meaning of a verse its own wording, or does it reuse a copyrighted source's? |
-| `meanings/pa_words_new.py` | Batches of the Gurbani words that have no entry yet in library/glossary/pa.json (docs/HOW-TO.md, "Write the Gurbani word meanings"): every word of the work's verses that the build's own look-up does not find (tools/site/library.py check_words: the app's cleanWord, then the word or its fold), in the order the Granth first uses it |
-| `meanings/pa_words_new_apply.py` | Adds the reviewed batches of new Gurbani word meanings (tools/meanings/pa_words_new.py, the briefs pa-words-new-writer.md and pa-words-new-reviewer.md) to library/glossary/pa.json: the writer's entry, with the reviewer's line for the word winning |
-| `meanings/pa_words_prepare.py` | Batches for the Punjabi senses of library/glossary/pa.json: each word with its entry, lines where it occurs (Sukhmani, Japji, then the Granth) and the Darpan/Faridkot ਪਦਅਰਥ glosses of it |
+| `meanings/pa_words_new.py` | Batches of the Gurbani words that have no entry yet in tools/glossary/pa.json (docs/HOW-TO.md, "Write the Gurbani word meanings"): every word of the work's verses that the build's own look-up does not find (tools/site/library.py check_words: the app's cleanWord, then the word or its fold), in the order the Granth first uses it |
+| `meanings/pa_words_new_apply.py` | Adds the reviewed batches of new Gurbani word meanings (tools/meanings/pa_words_new.py, the briefs pa-words-new-writer.md and pa-words-new-reviewer.md) to tools/glossary/pa.json: the writer's entry, with the reviewer's line for the word winning |
+| `meanings/pa_words_prepare.py` | Batches for the Punjabi senses of tools/glossary/pa.json: each word with its entry, lines where it occurs (Sukhmani, Japji, then the Granth) and the Darpan/Faridkot ਪਦਅਰਥ glosses of it |
 | `meanings/platts.py` | Look a Hindi, Awadhi or Braj word up in Platts, A Dictionary of Urdū, Classical Hindī and English (1884), the main dictionary for those languages (tools/meanings/style.md §11) |
 | `meanings/prepare.py` | Prepare batches of verses for writing our own meanings (tools/meanings/style.md) |
-| `meanings/sa_words_new.py` | A Sanskrit work's missing word meanings: check the batches written, and put them in (docs/HOW-TO.md, "Write a Sanskrit work's missing word meanings"; briefs/sa-words-new-writer.md, sa-words-new-reviewer.md) |
 | `meanings/sanskrit_dict.py` | Look up Sanskrit words in Monier-Williams (1899) and Apte (1890), from the Cologne Digital Sanskrit Lexicon |
 | `meanings/stories.py` | Find a story in the library's own texts, to check a fact of a footnote or a commentary |
 | `meanings/teeka.py` | Search the two Gurbani commentaries in the private scriptures-data repository (tools/meanings/style.md §11, §12): Prof |
 | `meanings/versenum.py` | The verse number at the end of our own meanings |
+| `meanings/witness.py` | Two machine witnesses for a Sanskrit word's division, stem, root and grammar, beside Monier-Williams and Apte (tools/meanings/sanskrit_dict.py), for the writers and second readers of the dictionary (docs/HOW-TO.md, "Write the one Sanskrit dictionary") |
 | `meanings/word_marks.py` | Which of a word's meanings each verse has: the marks (tools/works/<work>/senses.json, docs/LIBRARY.md §5; docs/HOW-TO.md, "Mark which meaning a word has in each verse") |
 | `settings/prove.py` | Proof that a check holds a rule: break the rule on purpose, in memory, and see the check refuse it |
 | `settings/settings.py` | The settings of a work, from three layers (tools/settings/README.md) |

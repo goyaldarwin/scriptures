@@ -1,4 +1,4 @@
-"""The example lines of the Gurbani dictionary (library/glossary/pa.json), kept apart from its meanings.
+"""The example lines of the Gurbani dictionary (tools/glossary/pa.json), kept apart from its meanings.
 
 A writer proves a meaning with the lines it was read in, in brackets after it: "envy (ਕਾਮ ਕ੍ਰੋਧ … ਮਤਸਰ: lust, anger … and
 envy)", "ਈਰਖਾ (ਕਾਮ ਕ੍ਰੋਧ … ਮਤਸਰ — …)". The reader sees the meaning alone, so the lines go to

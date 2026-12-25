@@ -6,6 +6,11 @@ This repository holds everything about the scriptures library: the website, the 
 
 > Clone github.com/goyaldarwin/scriptures and read `CLAUDE.md`, `docs/START-HERE.md`, `docs/GLOSSARY.md` and `docs/PLAYBOOK.md`, then what the playbook's table "What to read for a task" names for this task. The task: **[the task]**. Follow the playbook. Each work's source of truth is the source I gave for it (see its README). Test at phone size (390×844) with screenshots. Commit and push when done, and tell me in plain words what changed.
 
+## The dictionary's sessions
+Twenty-five scheduled sessions write the one Sanskrit dictionary and then the marks, each on its own slot (`docs/HOW-TO.md`, "Run the dictionary's sessions"). Each runs this prompt, with its slot in place of KK:
+
+> Work in goyaldarwin/scriptures, with goyaldarwin/scriptures-data. Read CLAUDE.md and what it names, then in full: docs/playbook/5-word-meanings.md, docs/MEANINGS.md ("Word meanings"), docs/LIBRARY.md §5, tools/meanings/style.md §4–§6 and §11, and in docs/HOW-TO.md "Write the one Sanskrit dictionary", "Run the dictionary's sessions" and "Mark which meaning a word has in each verse", with the briefs they name. You are the session of slot KK: follow "Run the dictionary's sessions" step by step. Do not wait for the owner: decide open points from the rules, the finished work and the records, write the reason, carry on. The owner has given his permission to merge and publish once all checks pass. Accuracy, depth and consistency come above speed and usage: every word from the verses where it stands, never from memory; checked in Monier-Williams and Apte and the witnesses; in the context and philosophy of the scriptures and of the work. One agent writes and another reads each word blind; up to twenty agents side by side.
+
 ## The documents: each detail has one owner
 
 A detail is written in the document that owns it, and everywhere else is a pointer to it. Where two disagree, the owner is right, and the other is corrected to a pointer.
@@ -18,6 +23,7 @@ A detail is written in the document that owns it, and everywhere else is a point
 | which rules a task needs; the principles; how to work with the owner | `docs/PLAYBOOK.md` |
 | a decision of the owner, and its reason | its section in `docs/playbook/` (§1 in `docs/PLAYBOOK.md`) |
 | what each text under a verse is for, its rules, how a round is run, which brief does each step | `docs/MEANINGS.md` |
+| what a word means, in every work | its language's one dictionary, `tools/glossary/<lang>.json` (the marks of each work's verses say which meaning a verse has) |
 | how our meanings are worded, language by language | `tools/meanings/style.md` |
 | what one reader or writer does, step by step | its brief in `tools/meanings/briefs/` |
 | which commands to run, in what order | `docs/HOW-TO.md` |
@@ -51,7 +57,7 @@ recordings ─ transcription ─► tools/works/<work>/audio/<source>/transcript
 library/ ─ tools/site/build.py (checks everything first) ─► index.html, app/, sw.js, manifest.json  +  dist/ (offline file)
 ```
 
-- The verse and its number are the core of each work. Meanings (Hindi, English, Punjabi), commentaries (off until the reader turns them on) and recordings are selectable sources, footnotes coming with their meaning; word meanings are one dictionary per language (`library/glossary/<lang>.json`), each verse looked up in its own language.
+- The verse and its number are the core of each work. Meanings (Hindi, English, Punjabi), commentaries (off until the reader turns them on) and recordings are selectable sources, footnotes coming with their meaning; word meanings are one dictionary per language (`tools/glossary/<lang>.json`), each verse looked up in its own language.
 - The app is the same for every work: the library, the work's home (parts, plans, ▶), and a continuous reader. Bookmarks, notes, progress and hands-free playing are built in; readers' data stays on their phone.
 - The working rules (branches, tests, merging, the environment) are in `docs/PLAYBOOK.md` §10.
 
