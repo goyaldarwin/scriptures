@@ -527,6 +527,42 @@ def apply(d, nums=None):
     if changed: subprocess.run([sys.executable, os.path.join(ROOT, 'tools', 'works', 'export.py')] + changed, check=True)
     if gained: print(len(gained), 'words now have meanings to mark in some work:', ' '.join(gained[:30]))
 
+def deliver_one(out, wid, path, lib=os.path.join(ROOT, 'library')):
+    """What the app is given for one work exported into `out` (a test's copy loaded by part, tools/site/split_fixture.py),
+    beside the shared files of `lib` as the build made them."""
+    LANGS = J(os.path.join(lib, 'glossary', 'languages.json')); clean = word_rule(); D = masters(); O = own_lists().get(wid, {})
+    meaning = {c for c, L in LANGS.items() if L.get('meaning')}
+    shared = {c: set(J(f)) for c in D for f in [os.path.join(lib, 'glossary', c + '.json')] if os.path.exists(f)}
+    R = {c: Reach(D.get(c, {}), LANGS[c]) for c in LANGS}; w = J(os.path.join(out, path, 'work.json')); byp = w.get('load') == 'parts'
+    need, V = {}, {}
+    for x in w['items']:
+        lg = x.get('l', w['lang']); k = x['p'] if byp else None
+        S = need.setdefault(k, {}); Vp = V.setdefault(k, {}).setdefault(lg, set())
+        for line in x['v']:
+            for t in line.split():
+                q = clean(t)
+                if not q: continue
+                Vp.add(standard.fold(q))
+                for c in [lg] + LANGS[lg].get('fallback', []): S.setdefault(c, set()).update(R[c].keys(q))
+    MW = meaning_words(out, path, w)
+    if not byp:
+        if O: jsonio.dump_library(out, f'{path}/glossary.json', O)
+        return
+    files = []
+    for k in range(len(w['partitions'][0]['list'])):
+        P = {}; nd = need.get(k, {}); folded = V.get(k, {}); seen_ = {lg: P_.get(k, set()) for lg, P_ in MW.items()}
+        for lg, Ol in O.items():
+            E = {q: v for q, v in Ol.items() if (q in seen_.get(lg, ()) if v.get('hard') else standard.fold(q) in folded.get(lg, ()))}
+            if E: P[lg] = E
+        for c, Dc in D.items():
+            if c in meaning: continue
+            K = nd.get(c, set()) - shared.get(c, set())
+            E = {q: v for q, v in Dc.items() if q in K and q not in P.get(c, {})} if K else {}
+            if E: P.setdefault(c, {}).update(E)
+        files.append(P)
+    if any(files):
+        for k, P in enumerate(files): jsonio.dump_library(out, f'{path}/glossary/{k}.json', P)
+
 if __name__ == '__main__':
     a = sys.argv[1:]
     g = lambda f, d=None: a[a.index(f) + 1] if f in a else d

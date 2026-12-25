@@ -29,6 +29,8 @@ def make(tmp):
     r = subprocess.run([sys.executable, os.path.join(works, 'export.py'), '--out', lib, WORK], capture_output=True, text=True)
     if r.returncode: raise SystemExit('split fixture: export failed\n' + r.stdout + r.stderr)
     path = M['path']
+    sys.path.insert(0, os.path.join(ROOT, 'tools', 'meanings')); import dictionary   # its word senses by part, as the build cuts them
+    dictionary.deliver_one(lib, WORK, path)
     for f in glob.glob(os.path.join(ROOT, 'library', path, 'audio', '*.json')):   # its recordings, as published
         os.makedirs(os.path.join(lib, path, 'audio'), exist_ok=True); shutil.copy(f, os.path.join(lib, path, 'audio'))
     sys.path.insert(0, HERE); import library   # registers the sources and checks it, as the build does
