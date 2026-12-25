@@ -520,6 +520,11 @@ def apply(d, nums=None):
             jsonio.dump_marks(f, {i: m for i, m in M.items() if m}, order_)
     write_back(D, OWN, src)
     print(done, 'words written into tools/glossary/sa.json')
+    # the works whose marks changed are exported again, so library/ holds them (what the app is given of the
+    # dictionary is cut by the build)
+    import subprocess
+    changed = sorted(plan)
+    if changed: subprocess.run([sys.executable, os.path.join(ROOT, 'tools', 'works', 'export.py')] + changed, check=True)
     if gained: print(len(gained), 'words now have meanings to mark in some work:', ' '.join(gained[:30]))
 
 if __name__ == '__main__':
