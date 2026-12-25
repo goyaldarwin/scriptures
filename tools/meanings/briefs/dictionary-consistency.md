@@ -28,7 +28,9 @@ with its batch number), which the session makes for you.
 Do not reopen a reading the second reader settled from the verse unless the verses, read again, show it wrong; say why
 where you do.
 
-**Write** `join.json` in the folder: `{"<word>": {the whole entry as it should stand}, …}`, only the words you change, and
+**Write** `join.json` in the folder: `{"<word>": {the whole entry as it should stand}, …}`, only the words you change
+(and `join.maps.json`, `{"<word>": {"<label>": {…}}}`, the whole map of a word whose numbers you change or whose map a
+reader left out, as the writer's brief asks for maps), and
 `join.md`: one line for each, with its reason; then "Open" (word, both readings, why), "Our meaning to look at" (verse, what
 it says, what the line should say) and "Outside the round" (word, what it should say, why). Edit nothing in the
 repository. Run `python3 tools/meanings/dictionary.py check <folder> NNN` for every batch with your join laid over it.

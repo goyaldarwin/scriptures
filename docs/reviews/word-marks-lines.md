@@ -272,6 +272,8 @@ The sense, where the two translations differ:
 - sundara.38.65 कौशिकीम्: Indra's Lakṣmī in the Hindi, the goddess Earth in the English; the dictionaries know neither. The entry names both.
 - uttara.78.28 त्रिदिवं सुखम्: "happily", or "the happy heaven" as the Hindi has it. Marked 2, "happily".
 
+- ayodhya.37.26 अन्तपालाः: "the frontier guards" (Monier-Williams, anta-pāla), not "the guards of the inner apartments" as both copied translations have it; the dictionary gives the frontier guards.
+
 The copied translations, words that look misprinted and whose right form is not certain (left as printed):
 - Hindi: उधित (aranya.9.15), धूम्रप (aranya.35.33), होश-हवाश (ayodhya.103.43, uttara.22.11), चवँर (ayodhya.16.10 and others), झारियों (kishkindha.1.26), कोरसहित (sundara.1.51), जोर-जोरको (kishkindha.46.13), तखने (yuddha.48.10), मसनँद (yuddha.11.17), संशुद्धाते (note of ayodhya.1.26), वधाईके (uttara.1.36).
 - English: "Anuhṛada" (sundara.36.33), "The feminine bea She" and "chesters" (uttara.88.6), "(Campā Campaka)" (uttara.42.3), "foresetting" (uttara.100.18), "langering" (uttara.46.23), "langouring" (uttara.48.24), "LXLV" (note of bala.32.4), "minā" (sundara.13.15), "the streams of Rāvaṇa’s" (yuddha.99.16), "Rājas" (sundara.55.16), "unwarying" (uttara.36.40), "Vidiśa" (uttara.108.10), "Vāṇa" (uttara.22.28); ayodhya.56.25, where the words "that he never altered his statement" have run into "Look sharp!".

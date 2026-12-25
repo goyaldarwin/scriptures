@@ -409,7 +409,8 @@ def written(d, n):
     E = {k: {x: y for x, y in v.items() if x != 'why'} for k, v in {**e, **r, **{k: v for k, v in j.items() if k in e}}.items()}
     mp = J(b + '.maps.json') if os.path.exists(b + '.maps.json') else {}
     rm = J(b + '.review.maps.json') if os.path.exists(b + '.review.maps.json') else {}
-    return e, r, E, {**mp, **rm}
+    jm = J(os.path.join(d, 'join.maps.json')) if os.path.exists(os.path.join(d, 'join.maps.json')) else {}   # the one-voice reader's, for the words of this batch
+    return e, r, E, {**mp, **rm, **{k: v for k, v in jm.items() if k in e}}
 
 def faults(d, n, W=None, src=None):
     keys = J(os.path.join(d, f'batch-{n}.keys.json')); first, rev, E, maps = written(d, n); out = []
@@ -449,7 +450,7 @@ def faults(d, n, W=None, src=None):
                 bad = [i for i in C if str(i) not in M and i not in M]
                 if bad: say(k, f'{lab}: the map leaves out the marked numbers {bad}')
     for k, Mk in maps.items():
-        if k not in keys: out.append(f'{n}: {k}: a map for a word the batch has not'); continue
+        if k not in keys: continue   # join.maps.json holds the maps of every batch of the round
         new = {s['id'] for s in jsonio.senses(E.get(k, {}))}
         for w, M in Mk.items():
             if W is not None and k in W and (w not in W[k]['v'] or w == 'dictionary'): say(k, f'a map for "{w}", which is not a label of this word\'s entries (or is the dictionary\'s, whose numbers stay)')

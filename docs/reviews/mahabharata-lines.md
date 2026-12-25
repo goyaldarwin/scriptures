@@ -21,3 +21,12 @@ The text stays, and our meaning says what it says: 1.191.12 विषण्ण�
 - 3.226.8 पत्नियोंके रंगसे: गर्भसे or संगसे; the verse has neither.
 - 3.229.37 सुनका संहार: the verse has शत्रूणां.
 - 5.73.13: a word is lost after सबके.
+
+## Found while the one dictionary was written
+
+The dictionary's entries follow the verse; each line below is a meaning (or a printed reading) to read again, settled by this work's own sessions (`docs/HOW-TO.md`, "Write the one Sanskrit dictionary", step 4).
+
+- 14.92.53d1100: our English has "The limbs, the four Vedas…"; it should be "the (six) Vedāṅgas, the four Vedas…", as our Hindi (छः अंग) has it and the count of fourteen branches of learning needs.
+- 11.16.22 हस्तकेयूरैः: one ornament, "keyūras on their arms" (one षष्ठी तत्पुरुष), as our Hindi (अंगदों, केयूरों) has it; our English has three.
+- 6.90.43 अन्तरं: our English "found no opening against him" and our Hindi "कोई विशेषता न ला सके" take the word differently; the Hindi should follow the English.
+- 15.37.43: the Hindi shown is the paragraph of verses 33½–37½ and does not reach this verse; it may be placed under the wrong verse.
