@@ -5,6 +5,11 @@
     python3 tools/works/shiva-purana/source/words.py --batches OUT [--size 130]
         the words with no entry, to write (tools/meanings/briefs/sa-words-new-writer.md): OUT/batch-NN.md, each word with up to
         four of its places, our English and the book's Hindi there, and OUT/batch-NN.keys.json, the words alone
+    python3 tools/works/shiva-purana/source/words.py --fill OUT --part P [--size 130]
+        the entries that have English only and whose first place is in part P (the saṃhitās one at a time: mahatmya, 1,
+        2.1 … 2.5, 3, 4, 5, 6, 7.1, 7.2), in the dictionary's order, each with its entry as it stands and up to four of its
+        places, to be given their Hindi, root, grammar and parts (docs/HOW-TO.md, "Write the Hindi, root and grammar of a
+        work's English-only word list"); with no --part, how many are left in each part
 
 Every word a reader can tap needs an entry: the speakers' lines (विष्णुरुवाच) and the closing words of an adhyāya too.
 
@@ -65,6 +70,36 @@ def batches(out, size):
         json.dump(words[b:b + size], open(os.path.join(out, f'batch-{n}.keys.json'), 'w', encoding='utf-8'), ensure_ascii=False)
     print(len(words), 'words in', -(-len(words) // size), 'batches')
 
+PARTS = ['mahatmya', '1', '2.1', '2.2', '2.3', '2.4', '2.5', '3', '4', '5', '6', '7.1', '7.2']
+
+def fill(out, part, size):
+    G = json.load(open(os.path.join(HERE, '..', 'glossary', 'sa.json'), encoding='utf-8'))
+    bare = {}   # a lookup form, and every English-only entry under it (अहं and अहम् are looked up alike)
+    for k, e in G.items():
+        if not any('hi' in s for s in jsonio.senses(e)): bare.setdefault(standard.fold(k), []).append(k)
+    at = {}
+    for x in textfile.read(os.path.join(HERE, '..', 'text.txt')):
+        for t in dict.fromkeys(tokens(x['v'])):
+            for k in bare.get(standard.fold(t), []): at.setdefault(k, []).append(x)
+    if not part:
+        n = {p: sum(X[0]['part'] == p for X in at.values()) for p in PARTS}; print(sum(n.values()), 'entries with English only:', ', '.join(f'{p} {c}' for p, c in n.items())); return
+    path = os.path.join(ROOT, 'library', json.load(open(os.path.join(HERE, '..', 'work.json'), encoding='utf-8'))['path'])
+    M = {n: jsonio.read_meanings(os.path.join(path, 'meanings', f))['m'] for n, f in (('en', 'en-scriptures.json'), ('hi', 'hi-gitapress.json'))}
+    words = sorted((k for k, X in at.items() if X[0]['part'] == part), key=lambda k: (standard.fold(k), k)); os.makedirs(out, exist_ok=True)
+    for b in range(0, len(words), size):
+        L, n = [], f'{b // size + 1:02d}'
+        for k in words[b:b + size]:
+            X = at[k]; L += [f'## {k} ({len(X)})', '- entry: ' + json.dumps(G[k], ensure_ascii=False)]
+            for x in (X if len(X) <= 4 else [X[0], X[len(X) // 3], X[2 * len(X) // 3], X[-1]]):
+                L += [f"- {x['id']}: " + ' / '.join(x['v'])] + [f"    {c}: {m[x['id']][0]}" for c, m in M.items() if m.get(x['id'])]
+            if len(X) > 4: L.append('- also: ' + ' '.join(x['id'] for x in X[:60]))
+            L.append('')
+        open(os.path.join(out, f'batch-{n}.md'), 'w', encoding='utf-8').write('\n'.join(L))
+        json.dump(words[b:b + size], open(os.path.join(out, f'batch-{n}.keys.json'), 'w', encoding='utf-8'), ensure_ascii=False)
+    print(len(words), 'entries in', -(-len(words) // size), 'batches')
+
 if __name__ == '__main__':
-    if '--batches' in sys.argv: a = sys.argv; batches(a[a.index('--batches') + 1], int(a[a.index('--size') + 1]) if '--size' in a else 130)
+    a = sys.argv
+    if '--fill' in a: fill(a[a.index('--fill') + 1], a[a.index('--part') + 1] if '--part' in a else None, int(a[a.index('--size') + 1]) if '--size' in a else 130)
+    elif '--batches' in sys.argv: a = sys.argv; batches(a[a.index('--batches') + 1], int(a[a.index('--size') + 1]) if '--size' in a else 130)
     else: main('--drop' in sys.argv)

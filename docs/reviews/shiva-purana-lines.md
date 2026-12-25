@@ -159,3 +159,17 @@ Points met when our English was read whole beside the Gita Press's Hindi and the
 - 2.3.25.5 सूतिः: of the family of सूतिकृत् above; ours "whose sports are fine", the Hindi "creator" (जगत्स्रष्टा).
 - 2.5.33.26 चतुःषष्ट्या सहस्रशः: the teacher counts sixty-four thousand crores here and sixty-four thousand in 2.3.40.23, the same line; ours has sixty-four thousand in both, as the words give no crores.
 - 7.2.38.66 एतत्पद्मं कन्दस्य मूलतः: whether "this lotus" is the sixteen-petalled one just named or the next, of twelve (the teacher); ours leaves it as the verse does, and the nominative has no construction in 67.
+
+## Our English to read again, found while the word meanings were written
+
+The word entries follow the verse; where our English of the line says otherwise, the line is to be read again and corrected in `meanings/en/scriptures.json` (the word list's sessions write only the words).
+
+- m.3.52 महापापे: a locative, "in great sin"; ours reads "me, a great sinner", which the grammar does not allow.
+- m.4.28 अहं जाता: ours has "have become detached" with no subject; the verse's अहं is "I".
+- m.6.20 व्युत्क्रमः पादयोः: the crossing of the feet, sitting cross-legged (the Hindi's पालथी लगाकर, Shastri); ours has "the reverse arrangement of the two".
+- 1.22.6 पावनं: "pure" (marked 2); ours has "purifying".
+- 2.4.19.24–25 आसने: "on the seat", one seat (2.4.19.25 अस्थातामासने is a singular, as the Hindi has it); ours has "two seats".
+- 2.4.6.16 क्वापि: ours has "devotion done anywhere, however little"; the Hindi reads "I have never done even a little devotion". The mark follows ours.
+- 2.5.40.37 सर्वं निर्विघ्नमाप कम्: ours has "happy" (कम्, happiness, marked so: both halves have आप with an object); the Hindi has जल, water, which would need आप to mean "became".
+- 5.16.4 प्रायो: in a list of hells; ours has "Prāya (a hell)", as the word list does. The parallel lists (Viṣṇu Purāṇa 2.6.4, the Skanda Purāṇa, vedapath.app) read पापो, Pāpa; Gita Press's Sanskrit (wisdomlib) prints प्रायो and its Hindi passes over it. A point for the printed page.
+- 7.2.36.13 सूत्रं: ours has "a line" (on the liṅga); Shastri reads "threads", vedapath.app "the guiding cord". The entry keeps "a line" with ours.

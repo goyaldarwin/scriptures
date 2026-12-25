@@ -11,6 +11,7 @@ For **every** word, before you look at the entry: read its verse, divide the wor
 - **Sister forms:** `grep` the stem in `library/glossary/sa.json` and `tools/works/*/glossary/sa.json`, and the same formula across the other batches of the folder: one wording for one sense.
 - **A name** says who, and truly: check it in the work's own verses (`grep` in `text.txt` and `meanings/`).
 - **Numbers** only where a reader would be misled without them.
+- **A batch of English-only entries** (`- entry:` beside each word): the English given was the owner's gloss, read once; you read it again against every place, as you read the rest. A number it had is kept with its meaning; one added is needed.
 - **The writer's report:** settle each open point if you can; two reliable sources online where the books do not settle it.
 
 **Write** `batch-NN.review.json`: `{"<word>": {the whole corrected entry, with "why": "<the evidence, in one line>"}, …}`, only the words you change; `{}` if all are right. Then `batch-NN.review.md`: what stays open, sister entries that are wrong (word, file, what it should say, why). Edit neither the writer's file nor the repository. Run `python3 tools/meanings/sa_words_new.py check <the batch folder> NN` until it says 0 failures.
