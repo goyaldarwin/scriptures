@@ -39,7 +39,7 @@
 - **The witness's one slip:** mantra 17, तमेवं विद्वानमृतं इह भवति, where its own mantra 20 and the page read अमृत इह (अमृतः इह): the page stays.
 
 ## Word meanings
-Every word has an entry in the shared dictionary (`library/glossary/sa.json`), checked in Monier-Williams and Apte. Sāyaṇa's commentary is not at hand here, so where a reading is open the dictionaries and the grammar decide, and no sense is put to any commentator. A word the recitation joins with a hyphen (the Taittirīya way) is one key, its words in `p`.
+Every word has an entry in the shared dictionary (`tools/glossary/sa.json`), checked in Monier-Williams and Apte. Sāyaṇa's commentary is not at hand here, so where a reading is open the dictionaries and the grammar decide, and no sense is put to any commentator. A word the recitation joins with a hyphen (the Taittirīya way) is one key, its words in `p`.
 - **मनिषाण** (mantra 24, three times): in neither dictionary. मे + इषाण, the -आण imperative of √इष् (as गृभाण), "wish (it) for me", by the Vājasaneyī Saṃhitā's parallel (31.22, म इषाण).
 - **यस्त्वैवम्** (23): यः त्वा एवम्, "who (knows) you thus"; तु एवम् would be त्वेवम्.
 - **पुरः** (5): both readings, the adverb "before" and पुर् "cities, bodies" (acc. pl.), the adverb first.

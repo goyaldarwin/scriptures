@@ -37,7 +37,7 @@ Sri Sathya Sai Official's chant (`audio/sri-sathya-sai/`) opens with ॐ before 
 - Every difference is listed in `source/check.py` (`EXPECTED`) and decided above.
 
 ## Word meanings
-Every word has an entry in the shared dictionary (`library/glossary/sa.json`), checked in Monier-Williams and Apte.
+Every word has an entry in the shared dictionary (`tools/glossary/sa.json`), checked in Monier-Williams and Apte.
 
 ## Meanings
 `meanings/hi/scriptures.json` and `meanings/en/scriptures.json` rest on the mantra's words, their grammar and Monier-Williams and Apte; no reading is put to any commentator. Where the words allow more than one reading:

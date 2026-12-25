@@ -13,7 +13,7 @@ The folder's format: `tools/works/README.md`.
 - `text.txt`: the settled text, in Devanagari; the export writes it by the library's standard and makes the transliteration (PLAYBOOK §3).
 - `source/check.py <printout.pdf>`: compares `text.txt` with the printout's transliteration (only the corrections in `reconciliation.md` may differ). Run it after any change to the text.
 - `meanings/hi/scriptures.json`, `meanings/en/scriptures.json`: our meanings, with footnotes (`notes`).
-- `glossary/sa.json`: two words whose shared sense doesn't fit here (कृतं “what has been done”, देव “O god”); every other word is in `library/glossary/sa.json`.
+- `glossary/sa.json`: two words whose shared sense doesn't fit here (कृतं “what has been done”, देव “O god”); every other word is in `tools/glossary/sa.json`.
 
 ## Structure
 - **Hierarchy:** one part › each verse its own section › the verse.

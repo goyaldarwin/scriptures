@@ -4,7 +4,8 @@ Each file lists readings our meanings or word meanings take where a question is 
 
 | File | What |
 |---|---|
-| `dictionary-doubts.jsonl` (none open now) | word meanings whose sense is not settled (`library/glossary/<lang>.json`): `{k, lang, why}` |
+| `dictionary-doubts.jsonl` (none open now) | word meanings whose sense is not settled (`tools/glossary/<lang>.json`): `{k, lang, why}` |
+| `dictionary-notes/<slot>.md` | the dictionary's sessions (`docs/HOW-TO.md`, "Run the dictionary's sessions"): each slot's notes for the others ("For slot NN": a word of that slot to read again, what it should say, why), "For the briefs" (what slot 0 should change in a brief, and why) and "Where the slot stands"; a note is removed once settled |
 | `word-marks-lines.md` | lines whose meaning a reader doubted while marking the words: our two languages take a word differently, or the word is left out |
 | `accuracy.json` | how many of our meanings a sample found wrong or weak, per work: `blind` (read without seeing ours) `teachers` (beside the human teachers) and `whole` (a whole work beside its teacher, by two readers and a judge); the wrong and weak ones it found are put right (`docs/HOW-TO.md`, "Measure the accuracy of our meanings") |
 | `bhagavata-lines.md` | places of the Bhāgavata's Sanskrit that looked like misprints and stay as printed, with the reason |

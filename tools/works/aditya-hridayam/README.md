@@ -14,7 +14,7 @@ southern recension). Recited as a stotra: the viniyoga, three nyāsas, the 31 ś
   The closing words are the Gita Press book's colophon of the sarga, which the recording sings. Every choice is in
   `reconciliation.md`; `source/compare.py` prints every difference from the printout and the Gita Press sarga.
 - **Meanings:** ours (`meanings/hi/scriptures.json`, `meanings/en/scriptures.json`), line by line, shown first.
-- **Word meanings:** written for this library, in `library/glossary/sa.json`; the 19 words that another work's own dictionary
+- **Word meanings:** written for this library, in `tools/glossary/sa.json`; the 19 words that another work's own dictionary
   already gives with the same sense (the Gītā's, the Durgā Saptaśatī's, the Vālmīki Rāmāyaṇa's) are in this work's
   `glossary/sa.json`, since the shared dictionary may not repeat a work's sense.
 - **Recordings:** the owner's three, each with its speech-quality copy in scriptures-data under

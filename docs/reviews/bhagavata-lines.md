@@ -33,3 +33,9 @@ The word entries follow the verse; where a line below says otherwise, it is to b
 - 10.27.23: ours has "the lord of the Dāśārhas" where the verse has दाशार्ह, "the Dāśārha" (Kṛṣṇa).
 - 10.34.28 त्वरितं: ours reads it with the departing one ("as he hurried away"); the Hindi and Tagare read the adverb "quickly". The entry has both.
 - 10.82.4: ours has "the Lord Rāma" where 10.82.3 and the Hindi make him Paraśurāma.
+
+## Found while the one dictionary was written
+
+The dictionary's entries follow the verse; each line below is a meaning (or a printed reading) to read again, settled by this work's own sessions (`docs/HOW-TO.md`, "Write the one Sanskrit dictionary", step 4).
+
+- 7.9.18 अञ्चस्तितर्म्यनुगृणन्: the text prints अञ्च-, where the reading our meaning follows ("easily") is अञ्जस्; a point for the printed page.

@@ -21,4 +21,4 @@ PDFs (not in the repository): `HINDI_PDF=…/hindi.pdf ENGLISH_PDF=…/english.p
 
 Text corrections go in `text_fixes.json`, each with its witness in `../reconciliation.md`. Then run `python3 make_appdata.py` and `python3 make.py` here (it writes `../text.txt`, `../book.json` and the Gita Press meanings), then, from the repository's root, `python3 tools/works/export.py`. Do not hand-edit `app_data.json`.
 
-`gloss_final.json` is the Mānas's word list as it entered `library/glossary/`. Correct word meanings in `library/glossary/<lang>.json`.
+`gloss_final.json` is the Mānas's word list as it entered `tools/glossary/`. Correct word meanings in `tools/glossary/<lang>.json`.

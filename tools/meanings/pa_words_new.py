@@ -1,6 +1,6 @@
 """python3 tools/meanings/pa_words_new.py OUT_DIR [--size 125] [--work guru-granth-sahib]   (after tools/meanings/teeka.py fetch)
 
-Batches of the Gurbani words that have no entry yet in library/glossary/pa.json (docs/HOW-TO.md, "Write the Gurbani word
+Batches of the Gurbani words that have no entry yet in tools/glossary/pa.json (docs/HOW-TO.md, "Write the Gurbani word
 meanings"): every word of the work's verses that the build's own look-up does not find (tools/site/library.py
 check_words: the app's cleanWord, then the word or its fold), in the order the Granth first uses it. Each word comes with
 how often it occurs, up to five of its lines spread over the Granth (the verse id, the line, and our Punjabi and English
@@ -18,7 +18,7 @@ ap = argparse.ArgumentParser(); ap.add_argument('out'); ap.add_argument('--size'
 ap.add_argument('--work', default='guru-granth-sahib'); a = ap.parse_args()
 
 clean = library.word_rule()
-G = json.load(open(f'{R}/library/glossary/pa.json', encoding='utf-8'))
+G = json.load(open(f'{R}/tools/glossary/pa.json', encoding='utf-8'))
 FOLD = {standard.fold(k) for k in G}
 W = json.load(open(f'{R}/tools/works/{a.work}/work.json', encoding='utf-8'))
 lib = json.load(open(f'{R}/library/{W["path"]}/work.json', encoding='utf-8'))

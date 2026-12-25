@@ -152,18 +152,23 @@ on that phone only (`docs/PLAYBOOK.md` §6). A line break (`\n`) in a meaning sh
 - `confirmed-alignment-lines.json` (`{video: {verse: [[line, start, end or null], …]}}`) holds the lines of long verses the owner confirmed in the app (`docs/PLAYBOOK.md` §8), each a singing; written by `apply_confirmed_times.py` from the issue's `"lines"` (a verse's list replaces the one before, `[]` removes it), never by hand.
 - `repair.json` = `{video id: {item id: seconds}}`: hand-checked starts for lines the speech recogniser missed. They win over the automatic match. Put the evidence for each fix (the transcript segment, or what is heard) in `repair.md`.
 
-## 5. Word meanings: `library/glossary/`
+## 5. Word meanings: `tools/glossary/`, and what the app is given
 
-Each language has its own dictionary, because the same spelling can mean different things in different languages. For example, या is "who (fem.)" in Sanskrit but "this" in Awadhi, and परे is "in the other (world)" in Sanskrit but "fell" in Awadhi.
+Each language has one dictionary, because the same spelling can mean different things in different languages. For example, या is "who (fem.)" in Sanskrit but "this" in Awadhi, and परे is "in the other (world)" in Sanskrit but "fell" in Awadhi. A dictionary is the only place a word's meanings are written (`docs/playbook/5-word-meanings.md`).
 
 ```
-library/glossary/
-  languages.json   every language used by any verse
-  sa.json          Sanskrit
-  awa.json         Awadhi
+tools/glossary/          the dictionaries: written by hand and by the passes, never published whole
+  sa.json                Sanskrit
+  awa.json               Awadhi
   mr.json Marathi · hi.json Hindi · bra.json Braj · pa.json Punjabi (Gurmukhi script; Gurbani)
-  en.json          English: only the hard words of our English meanings
+  en.json                English: only the hard words of our English meanings
+library/glossary/        what the app is given (made by tools/meanings/dictionary.py deliver, which build.py runs; never edited)
+  languages.json         every language used by any verse (written by hand)
+  <lang>.json            a meaning language (hi, en, pa) whole; any other, the entries the works not loaded by part reach
+library/<path>/glossary/<part>.json   a work loaded by part: the entries its part's verses reach that library/glossary/ does not hold
 ```
+
+A word reaches the entry the app would find for it: the word, the words that fold alike, and for a language with suffixes the stems they leave, in each language of its fallback chain; so a lookup in what the app is given equals a lookup in the whole dictionary (`dictionary.py`, whose top gives the reasons). A work's own list (`tools/works/<work>/glossary/<lang>.json`) that has not been folded in yet is given first in the work's file (`library/<path>/glossary.json`, or its part files), as the app looks there first.
 
 `languages.json`:
 ```json
@@ -193,19 +198,19 @@ Each meaning has its own `hi`, `en`, `pa`, and `g` and `r` where they differ; a 
 1. The verse's language comes from the item's `l`, otherwise the work's `lang`.
 2. For that language, then each fallback in turn, the app checks:
    - the reader's own meaning, saved on their device as `<lang>:<word>`;
-   - the work's own sense, from `<work>/glossary.json` if it has one;
-   - the shared dictionary for that language.
+   - the work's file (`<work>/glossary.json`, or its part's `glossary/<part>.json`), if it has one;
+   - `glossary/<lang>.json`.
 3. If nothing matches exactly, it tries the suffix rules of each language in the chain.
 4. Of an entry with several meanings, only those the verse's mark names; all of them, joined by " / ", where the place is not marked.
 The word sheet shows which language's meaning it is showing, in brackets beside the word.
 
-**A work's own senses** (optional), `library/<path>/glossary.json`: `{"sa": {"word": {…}}, "awa": {…}}`, made from the work's `tools/works/<work>/glossary/<lang>.json`. Use it when a word means something particular in one work. Never use it for a general correction; that belongs in the shared dictionary. A work loaded by part has `glossary/<part index>.json` instead, one per part, in the same form: each holds the senses of the words of that part's verses and the hard words of that part's meanings (a word in two parts is in both), so the app has a verse's senses once its part is in, and `library.py` checks each verse's words against its own part's file (`tools/jsonio.py` → `read_work_glossary` reads them whole).
+**A work's own list** (`tools/works/<work>/glossary/<lang>.json`), being folded into the one dictionary (`docs/HOW-TO.md`, "Write the one Sanskrit dictionary"): it may only hold senses the work's verses (or, for a hard word, its meanings) use and that the dictionary does not already say (`dictionary.py deliver` refuses any other). What the app is given of it is in the work's file, first.
 
 **Which meaning a word has in a verse** (the marks), `library/<path>/senses.json`: `{"<verse id>": {"सत": 2, "ते": [1, 2], "धरि@2": 1}}`, made from the work's `tools/works/<work>/senses.json`. A number is the meaning shown; a list, all of them (the line carries both). `word@2` is the word's second time in the verse, where it means something else than the first. The word is written as the app reads it from the verse (without punctuation or svaras). A word with one meaning has no mark; a word of several without one is not marked yet. A taken verse brings its marks from the work that writes it, but for a word that work has a sense of its own for: such a word the taking work marks itself, if its entry there has several meanings (the Gītā's verses in the Mahābhārata). A work loaded by part has `senses/<part index>.json`, one per part. `library.py` checks that every mark names a verse, a word that verse has and meanings its entry has. How they are made: `docs/HOW-TO.md`, "Mark which meaning a word has in each verse".
 
 **The Gurbani dictionary's example lines**, `tools/meanings/pa-examples.json`: `{"ਮਤਸਰ": {"1": {"en": "ਕਾਮ … ਮਤਸਰ: …", "pa": "…"}}}`, the lines each meaning was read in, by the meaning's number. They are our evidence, never in an entry and never loaded by the app (`tools/meanings/examples.py`).
 
-**Maintenance:** the files in `glossary/` are the master copies, so correct a word there directly. A work's exporter files each new word by the language of the verses it occurs in, and only adds words that aren't there yet. A word that occurs in two languages is added to both, so check that each sense fits its language.
+**Maintenance:** correct a word in `tools/glossary/<lang>.json` directly. A word that occurs in two languages has an entry in each, so check that each sense fits its language.
 
 ## 6. Link numbers: `library/<path>/links/`
 A shared link (`?w=<work>&l=v<n>`, `s<n>` or `p<n>`; through the preview service `<share>/<work>/v<n>`, `tools/share/`)

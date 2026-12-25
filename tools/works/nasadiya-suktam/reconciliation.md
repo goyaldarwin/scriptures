@@ -20,7 +20,7 @@ Sri Sathya Sai Official's chant (`audio/sri-sathya-sai/`) sings the seven ṛks 
 - **The owner's second PDF** ("Nāsadīya Sūkta", no site named): its English is Basham's and its order the page's; its Devanagari text layer is broken. Kept in scriptures-data, not counted as an independent witness.
 
 ## Word meanings
-Every word has an entry in the shared dictionary (`library/glossary/sa.json`), checked in Monier-Williams and Apte.
+Every word has an entry in the shared dictionary (`tools/glossary/sa.json`), checked in Monier-Williams and Apte.
 
 ## Meanings
 `meanings/hi/scriptures.json` and `meanings/en/scriptures.json` rest on the ṛk's words, their grammar and Monier-Williams and Apte; no reading is put to any commentator. Where the words allow more than one reading:

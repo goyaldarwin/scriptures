@@ -375,7 +375,7 @@ document.addEventListener('visibilitychange', () => { if (document.visibilitySta
    (languages.json). A work may refine a sense in <work>/glossary.json; a reader's own meaning wins.
    A word with several meanings has them numbered ("senses"); the work's marks (<work>/senses.json: verse → word → number) say
    which the word has in that verse, and only that one is shown (the owner). A word not marked yet shows them all. */
-const PUNCT = /[\s।॥|,.;:!?\-—‘’“”'"()\[\]०-९੦-੯0-9]/g;   // Devanagari and Gurmukhi digits are verse numbers, not words
+const PUNCT = /[\s।॥|,.;:!?\-—‘’“”'"()\[\]०-९੦-੯0-9½¼¾]/g;   // Devanagari and Gurmukhi digits (and a half, ½, as in ॥१६½॥) are verse numbers, not words
 const SVARA = /[\u0951-\u0954\u1CD0-\u1CFF\uA8E0-\uA8F1]/g;   // Vedic accent marks: shown in the text, ignored when looking a word up
 function cleanWord(w){ return w.replace(PUNCT, '').replace(SVARA, '').normalize('NFC'); }   // PUNCT takes spaces too: ॥ is kept with its word by a no-break space
 function langOf(i){ return (i != null && IT[i] && IT[i].l) || W.lang; }

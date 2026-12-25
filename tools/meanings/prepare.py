@@ -17,7 +17,7 @@ import argparse, json, os, re, sys, unicodedata
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-PUNCT = re.compile(r"[।॥|,.;:!?\-—‘’“”'\"()\[\]०-९੦-੯0-9]")   # the app's rule (tools/site/app.js): Devanagari and Gurmukhi digits are verse numbers
+PUNCT = re.compile(r"[।॥|,.;:!?\-—‘’“”'\"()\[\]०-९੦-੯0-9½¼¾]")   # the app's rule (tools/site/app.js): Devanagari and Gurmukhi digits are verse numbers
 
 def fold(w):
     """The app's spelling fold (tools/site/app.js `fold`): a nasal before a stop and a word-final म् are ं, so श्रोत्रम् finds श्रोत्रं."""

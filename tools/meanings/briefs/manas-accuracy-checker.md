@@ -16,7 +16,7 @@ A batch has been written, reviewed and copy-audited. A piece reworded to avoid a
 ## Output
 `batch-NN.dict.jsonl` in the batch folder, one JSON object per line:
 - `{"id", "lang": "hi"|"en", "kind": "dict", "problem", "line", "fix"}` — `fix` is the complete corrected piece for that line;
-- `{"id", "lang": "word", "word", "current", "suggested": {"hi", "en"}, "reason"}` — a word meaning in `library/glossary` to correct or add a sense to (old senses stay: other verses use them);
+- `{"id", "lang": "word", "word", "current", "suggested": {"hi", "en"}, "reason"}` — a word meaning in `tools/glossary` to correct or add a sense to (old senses stay: other verses use them);
 - `{"id", "lang": "doubt", "issue", "our reading", "alternatives"}` — where the dictionaries leave a real doubt.
 An empty file if nothing. Do not edit the repository.
 

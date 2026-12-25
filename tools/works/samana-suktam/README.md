@@ -8,7 +8,7 @@ Shelf: हिन्दू धर्म › वेद › ऋग्वेद › 
 - **Text (source of truth).** sanskritdocuments.org's संज्ञानसूक्त (doc_veda/sangyaanasuukta.html, encoded by Sunder Hattangadi): the owner's saved copy in scriptures-data at `hinduism/veda/rigveda/samhita/samana-suktam/printouts/sanskritdocuments/sangyaanasuukta.pdf`, and the page's text as served beside it (`sangyaanasuukta.txt`, its SHA-256 in its `.meta.json`), read by `source/extract.py` into `source/samana-suktam_raw.json` (the ṛks only). The Devanagari, with its svaras, follows the page exactly.
 - **Witness.** Sanskrit Wikisource's Ṛgveda 10.191, in scriptures-data at `…/samana-suktam/printouts/wikisource/`; every word and every svara is checked against it (`source/check.py`).
 - **Recording.** Sri Sathya Sai Official, YouTube `5sH1sOAqaBY` (92.4 s), "Samana Suktam | समान सूक्तम् | With Lyrics | Vedic Chants for Universal Harmony & Peace". `audio/sri-sathya-sai/`; the private speech-quality copy is in scriptures-data at `…/samana-suktam/audio/sri-sathya-sai/5sH1sOAqaBY.opus`. It sings the four ṛks and ॐ शान्तिः शान्तिः शान्तिः; the śānti is taken from the Medhā Sūkta (`[take medha-suktam shanti.end]`).
-- **Word meanings:** every word, in the shared dictionary (`library/glossary/sa.json`).
+- **Word meanings:** every word, in the shared dictionary (`tools/glossary/sa.json`).
 - **Meanings.** Written for this library (`meanings/hi/scriptures.json`, `meanings/en/scriptures.json`), line by line, from the ṛk's words, their grammar and Monier-Williams and Apte; no reading is put to any commentator. No published English is among the owner's copies, so there was none to check against. The taken śānti keeps the Medhā Sūkta's meaning.
 
 ## Files

@@ -173,3 +173,11 @@ The word entries follow the verse; where our English of the line says otherwise,
 - 2.5.40.37 सर्वं निर्विघ्नमाप कम्: ours has "happy" (कम्, happiness, marked so: both halves have आप with an object); the Hindi has जल, water, which would need आप to mean "became".
 - 5.16.4 प्रायो: in a list of hells; ours has "Prāya (a hell)", as the word list does. The parallel lists (Viṣṇu Purāṇa 2.6.4, the Skanda Purāṇa, vedapath.app) read पापो, Pāpa; Gita Press's Sanskrit (wisdomlib) prints प्रायो and its Hindi passes over it. A point for the printed page.
 - 7.2.36.13 सूत्रं: ours has "a line" (on the liṅga); Shastri reads "threads", vedapath.app "the guiding cord". The entry keeps "a line" with ours.
+
+## Found while the one dictionary was written
+
+The dictionary's entries follow the verse; each line below is a meaning (or a printed reading) to read again, settled by this work's own sessions (`docs/HOW-TO.md`, "Write the one Sanskrit dictionary", step 4).
+
+- 2.5.52.58 वेत्रजर्जरपाणिभिः: our English "cane staffs in hand" leaves out जर्जर: "with canes in their aged hands" (the aged guards of the inner apartments).
+- 6.6.51: the hand-claps drive away the obstacles in general, those in mid-air are driven off by a look (अन्तरिक्षगतान् दृष्ट्वा), those in heaven by a gaze (विलोक्य दिवि संस्थितान्); our English gives the claps to those in mid-air and adds "on the ground".
+- 7.1.31.77 अङ्गुष्ठमात्रपर्यन्तैः: our English ("down to the one of thumb-size") and our Hindi (all are thumb-sized) read it differently; they should agree.

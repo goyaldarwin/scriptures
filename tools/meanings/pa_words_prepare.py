@@ -1,11 +1,11 @@
 """python3 tools/meanings/pa_words_prepare.py OUT_DIR  (after tools/meanings/teeka.py fetch)
 
-Batches for the Punjabi senses of library/glossary/pa.json: each word with its entry, lines where it occurs
+Batches for the Punjabi senses of tools/glossary/pa.json: each word with its entry, lines where it occurs
 (Sukhmani, Japji, then the Granth) and the Darpan/Faridkot ਪਦਅਰਥ glosses of it."""
 import json, re, os, sys, unicodedata
 R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0,f'{R}/tools'); from jsonio import read_glossary
-G=read_glossary(f'{R}/library/glossary/pa.json')
+G=read_glossary(f'{R}/tools/glossary/pa.json')
 lines=[]
 for w in ('sukhmani-sahib','japji-sahib','guru-granth-sahib'):
     cur=None
