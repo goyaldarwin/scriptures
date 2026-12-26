@@ -30,6 +30,18 @@ The dictionary's entries follow the verse; each line below is a meaning (or a pr
 - 11.16.22 हस्तकेयूरैः: one ornament, "keyūras on their arms" (one षष्ठी तत्पुरुष), as our Hindi (अंगदों, केयूरों) has it; our English has three.
 - 6.90.43 अन्तरं: our English "found no opening against him" and our Hindi "कोई विशेषता न ला सके" take the word differently; the Hindi should follow the English.
 - 15.37.43: the Hindi shown is the paragraph of verses 33½–37½ and does not reach this verse; it may be placed under the wrong verse.
+
+## Met while writing the dictionary
+
+Lines a dictionary reader found doubtful while reading a word in its verse: the verse, what it says, what it should say. The work's own sessions settle each.
+
+- 3.9.21 (तेऽपि मन्दाः सुदुःखिताः): ours says "simple"; it should say "luckless": "they too are luckless and deeply sorrowing" (मन्दाः 4, MW "unhappy, miserable").
+- 3.7.3 (एष प्रत्यागतो मन्त्रो): ours and Gita Press render "counsellor" (मन्त्री); the text prints मन्त्रो. Check the text against the owner's copy; if it stands, ours should say "Dhṛtarāṣṭra's counsel (Vidura) has come back". Marked मन्त्रः 2.
+- 4.16.2 (मणिरत्नं च शोभनम्): ours "fine gems and jewels"; the singular with शोभनम् should read "and a fine jewel".
+- 7.62.13 (अददद् रोहितान् मत्स्यान् … हैरण्यान्): ours "rohita fish made of gold" stands: हैरण्यान्, जनोत्सेधान्, आयतान् all agree with the masculine मत्स्यान् (golden fish a man's height, a hundred yojanas long); Gita Press's lands Rohitaka and Matsya would need other forms. No change; मत्स्यान् is "fish".
+- 12.221.2 (व्रतलुब्धा) against 13.93.2 (व्रतलुप्ता), the same line: check the edition's reading.
+- 5.94.53: the Hindi shown is the whole paragraph from 44½ on; check its alignment.
+- 5.124.56 (मद् द्वितीयं): a compound printed as two words (मद्द्वितीयं); check against the source.
 - 9.12.27: our English has a stray "and he" ("Bhīmasena, mace in hand, and he challenged the lord of the Madras"); it should be "Bhīmasena, mace in hand, challenged the lord of the Madras."
 - 15.32.14 समुपेता: our English "with those the kings were seen as they came" reads the word as "come"; it is "furnished with" (each king seen with the dress, banner and mount he had), as its mark (2) now has it: "the kings were seen furnished with those".
 - 12.250.19 सर्वभूतेभ्यो विशिष्टं: our English "hold this dharma to be distinguished for all beings" does not render the ablative of comparison; it should be "hold this one to be superior to all beings".
