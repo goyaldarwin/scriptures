@@ -182,6 +182,11 @@ The dictionary's entries follow the verse; each line below is a meaning (or a pr
 - 6.6.51: the hand-claps drive away the obstacles in general, those in mid-air are driven off by a look (अन्तरिक्षगतान् दृष्ट्वा), those in heaven by a gaze (विलोक्य दिवि संस्थितान्); our English gives the claps to those in mid-air and adds "on the ground".
 - 7.1.31.77 अङ्गुष्ठमात्रपर्यन्तैः: our English ("down to the one of thumb-size") and our Hindi (all are thumb-sized) read it differently; they should agree.
 
+- 2.2.42.41 स्वकृतेन महार्हेण: our English "pleased by his own most worthy deed" is right (as Bhāgavata 4.7.15); our Hindi, when written, follows it, not the Gita Press's "पूजासे".
+- 5.46.49 बबन्ध महिषं: our English "bound the buffalo" should be "bound Mahiṣa", the asura the verse names; the mark of महिषं then moves to 2.
+- 2.5.41.3 मातुश्च जगतां हरेः: our English makes मातुः an epithet of Hari, the Gita Press reads Pārvatī, the Mother of the worlds; the word means "of the mother" either way.
+- 7.1.31.68 शान्ते माहेश्वरे ततः: likely माहेश्वराः, as every class of 7.1.31.68–69 is a nominative plural and our English reads "the Māheśvaras".
+- 7.1.35.57 मुक्त्वा प्रसन्नात्मा: six syllables; the same verse at 3.32.67 reads एवमुक्त्वा प्रसन्नात्मा. The place of मुक्त्वा stays unmarked until it is settled.
 ## Met while writing the dictionary
 
 Lines a dictionary reader found doubtful while reading a word in its verse: the verse, what it says, what it should say. The work's own sessions settle each.

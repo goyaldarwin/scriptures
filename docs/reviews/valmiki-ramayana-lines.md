@@ -13,6 +13,11 @@ Lines a reader found doubtful while reading a word in its verse: the verse, what
 - yuddha.69.16 (Gita Press English): glosses मत्त as "Mahodara", but Nīla kills Mahodara at 70.31–32 and the Matta Ṛṣabha kills (70.51–66) is another; it should say only "Matta, Rāvaṇa's brother".
 - uttara.95.3 (मद् वचो): a compound printed as two words (मद्वचः); check against the source.
 - uttara.5.8 (त्रयो मन्त्रा इवात्युग्राः): mapped to मन्त्रा 1 (the mantras); Gita Press reads the three Vedas or the three powers of a king; sense 1 holds for the three Vedas: the marker confirms it.
+- ayodhya.112.31 मातृरभिवाद्य: the text prints मातृः; the accusative plural and the metre need मातॄरभिवाद्य. The entry states the printed form.
+- ayodhya.84.17, 91.21, 91.52, 96.1 and aranya.43.31 मांसं and its forms: the Gita Press's "fruit pulp", "deer-skin"; the verses and the entries read flesh, meat.
+- bala.18.15 मीनलग्ने: the Gita Press's English "the Sun had entered Pisces"; it is "with Pisces as the ascendant (lagna)".
+- aranya.52.7 मुञ्च मुञ्च: the Gita Press's English puts "Save, save me, O trees!" in Rāvaṇa's mouth; it is "let go, let go" (of the trees Sītā clings to).
+- ayodhya.25.15 मासाः: the Gita Press's English "the intercalary months"; it is "the months".
 - aranya.35.14 सुपणैः: the text prints सुपणैः; it should read सुपर्णैः (the Suparṇas; Gita Press's English and Hindi both read सुपर्ण; no note in reconciliation.md).
 - ayodhya.13.24 ताम्राश्रुकलस्य: our English says his eyes "were wet with tears"; अश्रुकल is "choked, inarticulate with tears" (Monier-Williams kala after aśru, bāṣpa).
 - bala.33.13 तस्यास्तुटोऽभवद्: the text prints तुटो; it should read तुष्टो ("the teacher was pleased with her"; Gita Press's English and Hindi translate तुष्टः).

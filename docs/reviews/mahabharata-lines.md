@@ -30,6 +30,10 @@ The dictionary's entries follow the verse; each line below is a meaning (or a pr
 - 11.16.22 हस्तकेयूरैः: one ornament, "keyūras on their arms" (one षष्ठी तत्पुरुष), as our Hindi (अंगदों, केयूरों) has it; our English has three.
 - 6.90.43 अन्तरं: our English "found no opening against him" and our Hindi "कोई विशेषता न ला सके" take the word differently; the Hindi should follow the English.
 - 15.37.43: the Hindi shown is the paragraph of verses 33½–37½ and does not reach this verse; it may be placed under the wrong verse.
+- 6.73.11 महाव्रतम्: our English "wishing to keep his great vow"; it should be "wishing to protect the one of great vows (Bhīṣma)", the adjective, as at 6.115.25 and 7.3.7.
+- 3.287.12: our English leaves out महावेगं रुक्मपुङ्खं महाशरम्, the object of प्राहिणोत् in the next verse: "a great arrow, gold-feathered and of great speed".
+- 1.199.9 अश्वत्थाम्ना मातुलेन कर्णेन च कृपेण च: our English reads as if Aśvatthāman were the maternal uncle; it should be "with Aśvatthāman, with his maternal uncle (Śakuni), with Karṇa and Kṛpa".
+- 12.51.6 मार्गा: the Gita Press's Hindi "सातों लोकोंको" should be the seven courses of the winds.
 
 ## Met while writing the dictionary
 
