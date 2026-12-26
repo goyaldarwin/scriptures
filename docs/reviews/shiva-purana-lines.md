@@ -188,3 +188,5 @@ Lines a dictionary reader found doubtful while reading a word in its verse: the 
 
 - 7.2.20.29 (मन्त्रमूलं): ours joins it to the Śākta saṃskāra, Gita Press to the Śāmbhava ("मन्त्रमूलक शाम्भव-संस्कारको"); both adjectives stand in the accusative beside मत्वा: read again against the Vāyavīya's account of the initiations. The word meaning ("rooted in mantra") holds either way.
 - 2.5.15.31 (मद् द्विषः): a compound printed as two words (मद्द्विषः); check against the source.
+- 4.40.18 शरः: a nominative with no verb of its own beside बाणं … सन्दधे; our English ("fitted an arrow") construes बाणं alone. The printed word (शरम्, or another word) is a point for the printed page.
+- 2.5.10.2 शीर्षं स्थानकम्: our English has "the foremost stance, the most wondrous pratyālīḍha posture"; Gita Press's Hindi (under 2.5.10.4) reads "रथके शीर्ष स्थानपर", Monier-Williams gives शीर्ष "top, fore-part, front", and प्रत्यालीढं is a posture of its own: "taking his stand at the head of the chariot, … in the most wondrous pratyālīḍha posture".
