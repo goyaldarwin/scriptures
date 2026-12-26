@@ -39,3 +39,4 @@ The word entries follow the verse; where a line below says otherwise, it is to b
 The dictionary's entries follow the verse; each line below is a meaning (or a printed reading) to read again, settled by this work's own sessions (`docs/HOW-TO.md`, "Write the one Sanskrit dictionary", step 4).
 
 - 7.9.18 अञ्चस्तितर्म्यनुगृणन्: the text prints अञ्च-, where the reading our meaning follows ("easily") is अञ्जस्; a point for the printed page.
+- 3.20.36 नैकत्र ते जयति शालिनि पादपद्मं: our English "your lotus feet do not rest in one place" gives जयति a sense no dictionary has; the commentators read "shines, is glorious" ("your lotus feet do not shine in one place alone"). The place of जयति is marked once the meaning is settled.
