@@ -46,3 +46,11 @@ Lines a dictionary reader found doubtful while reading a word in its verse: the 
 - 6.14.68 शान्तनवं तातं: our English says "Śāntanu's son, my father"; it should say "Śāntanu's son, my revered elder" (Bhīṣma is Dhṛtarāṣṭra's father's brother; तात the elder addressed as a father; Gita Press "मेरे ताऊ").
 - 6.42.32 तमसावृता: the Gītā's 18.32, the same English "enveloped in darkness" beside the Hindi "तमोगुणसे"; it should say "enveloped in tamas".
 - 8.82.12 ज्यया समाहत्य तले: our English says Arjuna "struck his palm hard with the bowstring" (तले a locative); it should say he struck his two palm-guards with the bowstring (समाहत्य wants an object; तले dual accusative, as at 4.45.25; Monier-Williams tala = talatra).
+- 7.200.27: our English "If it is called back it will turn upon its user" should be settled with आवृतं as the dictionary gives it ("if it is used again, turned back"; the other reading, "warded off", is आ-वृ).
+- 3.65.59: our English leaves out आश्वासयन्ती भर्तारम्: "comforting my husband, I too went to the forest".
+- 5.160.14: सुराध्वज is one word, a tavern's flag ("raised high like the flag of a tavern"); our English reads सुरा ध्वज as "O gods".
+- 6.8.12 ज्योतिर्भूत इवावृतः: आवृतः is passive, "as if enveloped"; our English has "seems to cover everything".
+- 1.8.7 उत्सृज्: "brought forth and left" (1.8.8–9 show the child left there); our English has only "brought forth".
+- 7.144.5: our English writes "Āyu" for Purūravas's son; the dictionary writes "Āyus" (आयुः 3): one name, one spelling.
+- 13.19.95 आस्यतां ("be still"): the mark should be 2; 4.6.6 आमन्त्र्य … देवीं: the mark should be 3.
+- 12.166.74: our English writes "Āyu"; the dictionary writes the name "Āyus" (आयुः 3).
