@@ -42,3 +42,10 @@ Lines a dictionary reader found doubtful while reading a word in its verse: the 
 - 12.221.2 (व्रतलुब्धा) against 13.93.2 (व्रतलुप्ता), the same line: check the edition's reading.
 - 5.94.53: the Hindi shown is the whole paragraph from 44½ on; check its alignment.
 - 5.124.56 (मद् द्वितीयं): a compound printed as two words (मद्द्वितीयं); check against the source.
+- 5.182.12: prints "ततोऽपश्यं पतितो राजसिंहं", and our English takes it as an address to Duryodhana ("O lion among kings"); the accusative राजसिंहं cannot be an address, so either the text should read राजसिंह (the metre allows it) or our meaning should take राजसिंहं as the object of अपश्यम्.
+- 7.153–7.174, closing words: our English ("Thus ends the 167th adhyāya of the Droṇa-parva in the revered Mahābhārata") leaves out the sub-parva (घटोत्कचवधपर्वणि), रात्रियुद्धे and the adhyāya's topic; the closing words are one sentence and should be rendered whole.
+- 12.165.12: prints "खलात् क्षेत्रात् तथा रामाद्", but its sense (our English, Gita Press: "from the threshing floor, the field or the garden") is तथा + आरामात्; the text should print तथाऽऽरामाद्.
+- 13.61.25: prints "न रुदन्ती धनं हरेत्", but our meaning ("nor take the wealth of a weeping woman") needs रुदन्तीधनं or रुदन्त्याः; check the text against the source.
+- 2.38.29d701: our English "The tree whose refuge was Indra, guarded by great Indra" should read "Indradvīpa, guarded by great Indra, Maghavat himself": इन्द्रद्वीप is a land.
+- 7.88.3: our English "the fierce hour had come" should read "the hour called Raudra had come" (the first muhūrta of the day, at dawn), as our 1.153.22 reads the same रौद्रे मुहूर्ते.
+- 12.130.6: our English "understanding comes from (scriptural) words" should be read again: with the comparative अणीयान्, वचनाद् is likelier "than words" ("dharma is subtler than words, and so is the understanding of it").

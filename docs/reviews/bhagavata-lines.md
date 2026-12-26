@@ -46,3 +46,9 @@ Lines a dictionary reader found doubtful while reading a word in its verse: the 
 
 - 4.21.24 (प्रजानां शमलं भुङ्क्ते): ours "feeds on his people's sin"; it should say "takes on, has to bear his people's sin" (भुङ्क्ते 1; Gita Press "पापका ही भागी होता है").
 - 6.5.16 (मत्तस्य): ours "if one is swept away and does not know her" leaves मत्तस्य half rendered; it should say "of one maddened (drunk) with her".
+
+## Our meaning to read again
+
+Lines whose meaning a reader of the one dictionary doubted, each with what it should say, for the work's own sessions.
+
+- 6.4.26: our English reads नामरूपरूपस्य as "of that which gives shape to name and form"; Gita Press and Tagare read "which makes out (cognises) the world of names and forms". To be read again.
