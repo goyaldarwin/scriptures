@@ -39,3 +39,4 @@ The word entries follow the verse; where a line below says otherwise, it is to b
 The dictionary's entries follow the verse; each line below is a meaning (or a printed reading) to read again, settled by this work's own sessions (`docs/HOW-TO.md`, "Write the one Sanskrit dictionary", step 4).
 
 - 7.9.18 अञ्चस्तितर्म्यनुगृणन्: the text prints अञ्च-, where the reading our meaning follows ("easily") is अञ्जस्; a point for the printed page.
+- 8.10.57: our English has "Mālin and Sumālin"; it should be "Mālī and Sumālī", as every other place and entry names them.
