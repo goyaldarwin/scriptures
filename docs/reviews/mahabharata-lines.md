@@ -46,3 +46,7 @@ Lines a dictionary reader found doubtful while reading a word in its verse: the 
 - 6.14.68 शान्तनवं तातं: our English says "Śāntanu's son, my father"; it should say "Śāntanu's son, my revered elder" (Bhīṣma is Dhṛtarāṣṭra's father's brother; तात the elder addressed as a father; Gita Press "मेरे ताऊ").
 - 6.42.32 तमसावृता: the Gītā's 18.32, the same English "enveloped in darkness" beside the Hindi "तमोगुणसे"; it should say "enveloped in tamas".
 - 8.82.12 ज्यया समाहत्य तले: our English says Arjuna "struck his palm hard with the bowstring" (तले a locative); it should say he struck his two palm-guards with the bowstring (समाहत्य wants an object; तले dual accusative, as at 4.45.25; Monier-Williams tala = talatra).
+- 3.157.39 देवेन: our English "by fate" reads दैवेन; the text has देवेन, "by the god".
+- 9.25.44 द्रक्ष्यध्वं: a future, "you will see (whether he lives)"; our English should give the future.
+- 13.89.4 धनकामो: our English should say that one who desires wealth performs the śrāddha under Punarvasu.
+- 3.142.1 द्रष्टारः and 2.38.29d522 धनुः शतपरीणाहा: the printed text to be checked against the book (the second perhaps one compound).

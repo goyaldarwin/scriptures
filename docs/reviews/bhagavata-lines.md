@@ -46,3 +46,4 @@ Lines a dictionary reader found doubtful while reading a word in its verse: the 
 
 - 4.21.24 (प्रजानां शमलं भुङ्क्ते): ours "feeds on his people's sin"; it should say "takes on, has to bear his people's sin" (भुङ्क्ते 1; Gita Press "पापका ही भागी होता है").
 - 6.5.16 (मत्तस्य): ours "if one is swept away and does not know her" leaves मत्तस्य half rendered; it should say "of one maddened (drunk) with her".
+- 11.5.34 धर्मिष्ठ: our English takes it as an address; the hiatus in धर्मिष्ठ आर्यवचसा is a nominative that lost its visarga (a vocative would join), so "you who, most firm in dharma, went to the forest at the noble one's word".

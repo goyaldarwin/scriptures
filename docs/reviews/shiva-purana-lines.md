@@ -188,3 +188,5 @@ Lines a dictionary reader found doubtful while reading a word in its verse: the 
 
 - 7.2.20.29 (मन्त्रमूलं): ours joins it to the Śākta saṃskāra, Gita Press to the Śāmbhava ("मन्त्रमूलक शाम्भव-संस्कारको"); both adjectives stand in the accusative beside मत्वा: read again against the Vāyavīya's account of the initiations. The word meaning ("rooted in mantra") holds either way.
 - 2.5.15.31 (मद् द्विषः): a compound printed as two words (मद्द्विषः); check against the source.
+- 2.5.33.20 देवेशः: a roll of Śiva's gaṇa chiefs; our English takes देवेशः as an epithet of Nīla ("a lord among gods"); it should read "Nīla, Deveśa and likewise Pūrṇabhadra, with ninety crores each" (Gita Press so), and the place then marked देवेशः 2. The parallel roll 2.1.20.21 (देवेशं) to be read again beside it.
+- 5.20.34 धर्ममूलं: our English "rooted in dharma" should be "the root of dharma" (5.20.33 calls the human state the root of the four aims; 34 ends "guard the root"); the mark of धर्ममूलं then goes from 2 to 1.
