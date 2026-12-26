@@ -46,3 +46,4 @@ Lines a dictionary reader found doubtful while reading a word in its verse: the 
 
 - 4.21.24 (प्रजानां शमलं भुङ्क्ते): ours "feeds on his people's sin"; it should say "takes on, has to bear his people's sin" (भुङ्क्ते 1; Gita Press "पापका ही भागी होता है").
 - 6.5.16 (मत्तस्य): ours "if one is swept away and does not know her" leaves मत्तस्य half rendered; it should say "of one maddened (drunk) with her".
+- 3.20.36 नैकत्र ते जयति शालिनि पादपद्मं: our English "your lotus feet do not rest in one place" gives जयति a sense no dictionary has; the commentators read "shines, is glorious" ("your lotus feet do not shine in one place alone"). The place of जयति is marked once the meaning is settled.

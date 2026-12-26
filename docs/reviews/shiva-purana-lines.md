@@ -188,3 +188,5 @@ Lines a dictionary reader found doubtful while reading a word in its verse: the 
 
 - 7.2.20.29 (मन्त्रमूलं): ours joins it to the Śākta saṃskāra, Gita Press to the Śāmbhava ("मन्त्रमूलक शाम्भव-संस्कारको"); both adjectives stand in the accusative beside मत्वा: read again against the Vāyavīya's account of the initiations. The word meaning ("rooted in mantra") holds either way.
 - 2.5.15.31 (मद् द्विषः): a compound printed as two words (मद्द्विषः); check against the source.
+- 3.1.36 ("Jaṭī, Muṇḍī, Śikhaṇḍin and Ardhamuṇḍa") and 3.5.23 ("Jaṭī Mālī"): the names in -in in one form, Jaṭin, Muṇḍin, Śikhaṇḍin, Mālin, as the dictionary writes Jaṭin.
+- 2.5.42.46 शिरो ज्वलन्तं: a masculine participle with the neuter शिरः: an ārṣa usage, or the text should read ज्वलत्; to be looked at in the book.

@@ -46,3 +46,6 @@ Lines a dictionary reader found doubtful while reading a word in its verse: the 
 - 6.14.68 शान्तनवं तातं: our English says "Śāntanu's son, my father"; it should say "Śāntanu's son, my revered elder" (Bhīṣma is Dhṛtarāṣṭra's father's brother; तात the elder addressed as a father; Gita Press "मेरे ताऊ").
 - 6.42.32 तमसावृता: the Gītā's 18.32, the same English "enveloped in darkness" beside the Hindi "तमोगुणसे"; it should say "enveloped in tamas".
 - 8.82.12 ज्यया समाहत्य तले: our English says Arjuna "struck his palm hard with the bowstring" (तले a locative); it should say he struck his two palm-guards with the bowstring (समाहत्य wants an object; तले dual accusative, as at 4.45.25; Monier-Williams tala = talatra).
+- 1.56.12 जुहाव: our English "called into the fire the serpent Takṣaka" reads ह्वे; the verse reads हु, as Gita Press's Hindi and the next verse's हूयमाने show: "offered into the fire the serpent Takṣaka".
+- 3.192.56 जीवमानः: our English "the best among the living" takes it as a genitive plural; it is nominative: "by that he becomes the best while he lives".
+- 3.274.2, 3.282.50, 3.282.53, 1.66.70, 7.59.5d1: our English writes "Jaṭāyus"; the dictionary and the Rāmāyaṇa's meanings write "Jaṭāyu": one name, one spelling.
