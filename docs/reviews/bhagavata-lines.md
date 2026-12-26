@@ -46,3 +46,17 @@ Lines a dictionary reader found doubtful while reading a word in its verse: the 
 
 - 4.21.24 (प्रजानां शमलं भुङ्क्ते): ours "feeds on his people's sin"; it should say "takes on, has to bear his people's sin" (भुङ्क्ते 1; Gita Press "पापका ही भागी होता है").
 - 6.5.16 (मत्तस्य): ours "if one is swept away and does not know her" leaves मत्तस्य half rendered; it should say "of one maddened (drunk) with her".
+- 8.16.18 (कस्तामाह स्मयन्निव): our English has "said to her, as if in wonder". स्मि is "to smile", so it should read "said to her, as though smiling".
+- 5.20.28, 11.28.23 (स्फुटम्): 2. 3.22.22, 10.43.34: 1.
+- 3.22.13, 4.21.7, 10.74.53 (स्फीत-): 2.
+- 7.11.7 (स्मृतं च तद्विदाम्): स्मृतम् 3, the tradition.
+- 4.21.33, 7.15.67, 11.25.10 (स्वकर्मभिः): 2.
+- 10.90.15 (स्वपिति जगति): finite, "the Lord sleeps", mark 1.
+- 2.5.14, 2.10.12, 10.63.26, 11.10.34 (स्वभावो): 2. 8.23.8, 10.16.56: 1.
+- 6.4.23, 8.3.3 (स्वयम्भुवम्, स्वयम्भुवे): 2.
+- 1.1.4 (सत्रं स्वर्गाय लोकाय): Gita Press's Hindi has "भगवत्प्राप्तिकी इच्छासे". The verse has "for the heavenly world", as our English has it; स्वर्गाय 1.
+- 8.22.33 (स्वर्गिभिः): 1.
+- 5.5.7, 6.18.25, 6.18.40, 7.13.27, 10.23.40, 10.85.16, 11.14.10, 11.21.25 (स्वार्थ-): 2.
+- 10.38.38, 10.82.17 (स्वागतं): 2, a safe arrival asked after.
+- 3.24.20 (हंसो हंसेन यानेन): open: 2, Haṃsa the Supreme (entry), or 1, the play "a swan riding a swan". Our English gives "Brahmā" and leaves the word out.
+- 10.1.35 (हन्तुं): Kaṃsa with a sword, "to kill", 1.

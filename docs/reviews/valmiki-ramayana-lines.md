@@ -24,3 +24,62 @@ Lines a reader found doubtful while reading a word in its verse: the verse, what
 - uttara.81.12 सोऽऽश्रमावसथो: the text prints two avagrahas (सः + आश्रम…), as at uttara.36.36, with no note in reconciliation.md; to be checked against the book and noted.
 - uttara.78.23 तारणार्थं: our English says "accept this ornament for wearing"; it should say "for my deliverance" (Gita Press's Hindi "मेरा उद्धार करनेके लिये"; तारणे, तारणाय in 78.25–26).
 - yuddha.4.54 तारकामये: our English says the battle "which brought destruction to the demon Tāraka (at the hands of Kārtikeya)"; it should be the war of the gods and the asuras over Tārā, Bṛhaspati's wife (Monier-Williams tārakā-maya; Harivaṃśa; Bhāgavata 9.14; Gita Press's Hindi "तारकामय संग्राम" is neutral).
+- aranya.3.17: Gita Press's English and Hindi leave out स्पर्शात्. It should read "from the touch (of the arrows)", and its mark is स्पर्शात् 1.
+- kishkindha.54.18: Gita Press's Hindi gives two readings of स्पन्दमानात्. It should read "terribly afraid even of a quivering blade of grass", the ablative of what is feared.
+- ayodhya.111.23 (मां च स्पृश तथोदकम्): one verb takes both "me" and "the water". Mark स्पृश [1, 2].
+- ayodhya.52.21 (सूतं स्पृष्ट्वोदकं शुचिम्): Gita Press makes the charioteer sip the water. The क्त्वा's agent should be Rāma, the subject of उवाच. Read it again against the text when the Rāmāyaṇa's own meanings are written.
+- sundara.3.10 (स्फाटिकान्तरपांसुभिः): Gita Press's "free from dust" reads an अ- that is not printed. It should read "strewn within with crystal dust".
+- yuddha.74.53 (स्फीताञ्जनांस्तानपि): Gita Press has "territories". The verse has जनान्, "peoples".
+- yuddha.50.63 (स्फोट्य): Gita Press has "brandishing (the trees)". It should read "having slapped (their arms) in challenge".
+- ayodhya.1.3 (स्मरतां): the Corpus reads it as a लोट्. The past narration needs "the two remembered" (epic लङ्), mark स्मरतां 3.
+- kishkindha.55.7 (स्मृतिभिन्ने): Gita Press's English has "who has cast to the winds all moral codes". After 55.5 it should read "whose memory has failed (who forgets the good done to him)".
+- sundara.15.33 (स्मृतीमिव): open: "like a faded memory" (the entry) or "like a Smṛti text of doubtful meaning" (Gita Press). A commentary (Govindarāja, Tilaka) should settle it.
+- ayodhya.25.10 is स्मृतिश्च 2 and yuddha.50.40 is 1.
+- kishkindha.1.82: स्यन्दन- is the syandana tree, mark 2.
+- uttara.93.15 is स्यान्न 2, and the other places are 1.
+- aranya.30.7 (स्रस्तन्यस्तभुजद्वयः): Gita Press's "both arms severed" says more than the word. It should read "his two arms gone slack and flung down".
+- ayodhya.3.18–19 (स्युर्माल्ययोग्याः): the copied gloss has "persons to hold garlands". It should read "(deities) fit to be worshipped with garlands".
+- yuddha.73.24, yuddha.80.7 (स्रुवं): these are in a list of nominatives, so स्रुवं is प्रथमा there.
+- aranya.33.19 (स्रजो वा मृदिता): this is a nominative.
+- sundara.48.12 (स्वकर्मसाम्याद्धि): open: "because the foe's deeds match one's own" (entry, Gita Press Hindi) or "by one's own effort" (Gita Press English).
+- bala.29.7 (स्वकार्यमभिपद्यताम्): open: passive "let our purpose be accomplished" (entry) or honorific active "let (you) take up our purpose".
+- uttara.108.27 (लङ्कास्थः स्वं धरिष्यसि): mark स्वं 3, "yourself"; the other places are 1.
+- yuddha.18.11 (स्वकान्): mark 2, one's own people.
+- ayodhya.1.24 (स्वदोषपरदोषवित्): Gita Press has "the faults of his own people". The compound says his own faults.
+- sundara.21.3 (स्वजने): the copied gloss has "in your own wives". The word is "one's own people".
+- ayodhya.72.3 (स्वगृहं): Gita Press has "his mother's apartments". The word is "his own home".
+- bala.32.21 (स्वधर्मेण): open: 2, "by one's own inclination" (entry), or 1, "(forsaking) one's own dharma".
+- yuddha.67.111 (स्वबलेन प्रमाथिना): open: 1 "with my own crushing army" (Gita Press English) or 2 "with my own crushing strength" (Gita Press Hindi). The marker decides.
+- uttara.8.20 (स्वबलेन): mark 1.
+- sundara.10.19 (स्वनुलिप्तौ): accusative dual, the object of ददर्श in 10.15.
+- sundara.5.13 (स्वपन्त्यः): a nominative form standing as an object (आर्ष).
+- sundara.54.42 (स्वयम्भुरोषोपहतामिवावनिम्): Gita Press's English has "the self-born Lord Śiva", its Hindi Brahmā. The entry follows Brahmā. Open until a commentary settles it.
+- ayodhya.21.5 (स्वमित्रोऽपि): सु + अमित्र, "an outright enemy".
+- ayodhya.105.45, yuddha.64.6 (स्वभावेन): 1.
+- bala.26.19 (स्वमायया): 2.
+- aranya.57.5 (स्वरमालक्ष्य): "having marked (and copied) my voice", as aranya.59.12 shows.
+- kishkindha.31.5 (स्ववेक्षितं): Gita Press's Hindi makes Lakṣmaṇa the one who had not thought it through. The verse has Rāma's well-considered words.
+- ayodhya.109.35 (द्विजाः स्वस्ति कृतं हुतं च): mark स्वस्ति 1.
+- ayodhya.25.30 (स्वस्तिवाच्यं): a neuter noun, "the benediction (svastivācana)", not a gerund.
+- ayodhya.80.5 (ते स्ववारं समास्थाय): open: "their own band of workers" (entry, Gita Press) or "their own proper place" (Monier-Williams cites this verse). A commentary should settle it before it is marked.
+- uttara.110.5 (स्वर्गिभिः): the dwellers of heaven are the righteous, not only the gods.
+- sundara.42.38 (स्वामिसन्देशनिःशङ्कास्ततस्ते): open: "made fearless by their master's command" (entry) or "rid of doubt by his naming his master" (Gita Press).
+- sundara.35.63 (स्वामिसन्देशान्निराशानां): Gita Press has "lost hope of carrying out the master's behest". The entry reads the ablative as the cause, "because of the master's command".
+- ayodhya.118.9 (वाक्यैः स्वैर्धर्मचारिणि): open: स्वैः "by my own people" (entry, Gita Press Hindi) or "by (your) own words" (Gita Press English).
+- bala.1.40 and the other narrative ह: Gita Press's English has "they say". ह is the particle, which often only stresses.
+- sundara.58.76 (हन्तुमारब्धः): open: "to kill" (entry) or "to strike" (हन्तुं 3; Rāvaṇa raises his fist).
+- kishkindha.58.4 (उपयातौ स्वो): mark स्वो 2. yuddha.90.5 (स्वो वा परो वा): mark 1.
+- uttara.86.16 (हन्तारो ब्राह्मणान्): हन्तारो 1, the agent noun.
+- the places of हन्तेदानीं: the own list's "what joy" fits neither. Mantharā's is a call to attention and Sītā's a cry of grief.
+- yuddha.123.1, yuddha.127.39 (हंसयुक्तं): mark 2, bearing the figure of swans. uttara.77.11: mark 1, drawn by swans.
+- yuddha.38.4 (हता भार्या): Gita Press has "borne away", which needs हृता. Check the print against the book. Leave it unmarked until then.
+- ayodhya.56.23 (हत्वाऽऽनय), ayodhya.56.26, aranya.68.32 (हत्वा): Gita Press reads these as digging out a bulb or roots. They are "having killed", and the marks follow that.
+- yuddha.67.12 (हतसारथिम्): it qualifies the neuter आयोधनम्, an आर्ष form.
+- yuddha.56.8 (हनुमाञ्ज्ञातीनुपतस्थे): Gita Press has Hanumān approach Akampana. The verse has him come up to his kinsmen (ज्ञातीन्).
+- kishkindha.44.17 (हरिवर): Gita Press's English has "possessing the might of the foremost of lions". The address is "O best of monkeys".
+- kishkindha.64.13, yuddha.1.3, sundara.63.20, 64.33 (हनूमतः) are ablatives; yuddha.46.19 is a genitive.
+- kishkindha.40.48 (हयमुखं): a neuter tatpuruṣa, "the horse's mouth".
+- aranya.26.1, aranya.34.8 (हन्यमानं): mark 1. uttara.27.33, yuddha.54.11: mark 3. yuddha.54.12 (हन्यमानान्): mark 3.
+- bala.16.32 (हरिः): Gita Press's English has "even as Indra". It is Hari, Viṣṇu, worshipped by सुरेन्द्र, as the mark 1 says.
+- sundara.46.40 (हयैर्नागैस्तुरङ्गैश्च): Gita Press's Hindi drops one of the two words for horse. Both should stand, the second as "swift steeds".
+- sundara.1.4 (उरसा पादपान् हरन्): mark हरन् 1 ("sweeping the trees away") or 2 ("destroying"; Gita Press "pulverizing"). The marker chooses.
