@@ -188,3 +188,5 @@ Lines a dictionary reader found doubtful while reading a word in its verse: the 
 
 - 7.2.20.29 (मन्त्रमूलं): ours joins it to the Śākta saṃskāra, Gita Press to the Śāmbhava ("मन्त्रमूलक शाम्भव-संस्कारको"); both adjectives stand in the accusative beside मत्वा: read again against the Vāyavīya's account of the initiations. The word meaning ("rooted in mantra") holds either way.
 - 2.5.15.31 (मद् द्विषः): a compound printed as two words (मद्द्विषः); check against the source.
+- 5.12.45 सर्वतश्च विमुञ्चति: our English "is freed on every side"; सर्वतः is the ablative वि-मुच् takes: "is freed from everything". The Hindi should be read the same way.
+- 6.12.91 सम्मितं: our English "then sammitam" leaves the word alone; it closes the opening words of Piṅgala's Chandaḥśāstra begun in 6.12.90 (मयरसतजभनलगसम्मितम्, "measured by ma ya ra sa ta ja bha na la ga"), so the line should show the Chandas by its opening, as it shows the Jyotiṣa and the Nirukta.
