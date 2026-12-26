@@ -25,7 +25,7 @@ The folder's format: `tools/works/README.md`.
 - `meanings/en/scriptures.json`, `meanings/pa/scriptures.json` — our English and
   Punjabi meanings of every verse, written for this library from the Gurmukhi (`tools/meanings/style.md` §12–13); ours
   are the default, and the export checks that our English shares no run of 10+ words with the PDF's.
-- The meanings of all 2,536 Gurmukhi words of the text, written for this library, are in `library/glossary/pa.json`.
+- The meanings of all 2,536 Gurmukhi words of the text, written for this library, are in `tools/glossary/pa.json`.
 - **Footnotes** are ours, written and corrected in `footnotes/`, each with its facts and their sources, checked by a second reader (`docs/HOW-TO.md`, "Write footnotes or a commentary"); the footnotes in `meanings/` are made from there.
 - `commentary/pa/faridkot.json` — the Faridkot Teeka, line by line, as typed in the Shabad OS database (CC BY-SA 4.0), made by
   `tools/works/guru-granth-sahib/source/faridkot.py` (its choices: `tools/works/guru-granth-sahib/reconciliation.md` §5).

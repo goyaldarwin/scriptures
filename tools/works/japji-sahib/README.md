@@ -28,7 +28,7 @@ The folder's format: `tools/works/README.md`.
 - **Our commentary** (`commentary/pa/scriptures.json`, `commentary/en/scriptures.json`; the owner asked for it on this bani alone, in Punjabi and English): made from `commentary-record/`, each fact with its source (the Darpan, the Faridkot Teeka, the Shabdarth, the Granth), checked by a second reader; the five khands (pauris 34–37) are told as one journey.
 - `commentary/pa/faridkot.json` — the Faridkot Teeka, line by line, as typed in the Shabad OS database (CC BY-SA 4.0), made by
   `tools/works/guru-granth-sahib/source/faridkot.py` (its choices: `tools/works/guru-granth-sahib/reconciliation.md` §5).
-- The meanings of the Japji's Gurmukhi words are in `library/glossary/pa.json`.
+- The meanings of the Japji's Gurmukhi words are in `tools/glossary/pa.json`.
 - `audio/sehaj-path-kirtan/`, `audio/pishora-singh/`, `audio/shabad-guru/` — Sri Guru Granth Sahib's recordings of Ang 1–8, their timings taken from the Granth's (`source.json` → `"take"`, `docs/PLAYBOOK.md` §8, "A recording of a bani taken from the Granth"): Sehaj Path Kirtan is the default, as in the Granth; a start confirmed on the Granth's recording, or sent from this work's page, is the Granth's and reaches this work (`tools/audio/apply_confirmed_times.py`).
 - `audio/nirvair-khalsa-jatha-uk/` — this work's own recording (YouTube `wbuM4eyIBDM`, 16 minutes), live for review (`source.json` → `review`): sung with a harmonium between lines; its starts are from MMS (`alignment.md`), seven hand-checked (`repair.md`), and the owner's confirmed starts (`confirmed.json`) win.
 

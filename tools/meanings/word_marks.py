@@ -43,7 +43,7 @@ J = lambda p: json.load(open(p, encoding='utf-8'))
 
 DICT = {}
 def shared(c):   # read once, for every work
-    p = f'{R}/library/glossary/{c}.json'
+    p = f'{R}/tools/glossary/{c}.json'
     if c not in DICT: DICT[c] = J(p) if os.path.exists(p) else {}
     return DICT[c]
 
@@ -51,7 +51,7 @@ def load(wid):
     path = J(f'{R}/tools/works/{wid}/work.json')['path']; lib = f'{R}/library'; w = J(f'{lib}/{path}/work.json')
     L = J(f'{lib}/glossary/languages.json'); need = {c for x in w['items'] for l in [x.get('l', w['lang'])] for c in [l] + L[l].get('fallback', [])}
     G = {c: shared(c) for c in need}
-    own = jsonio.read_work_glossary(f'{lib}/{path}'); mp = f'{R}/tools/works/{wid}/senses.json'
+    own = {os.path.basename(f)[:-5]: J(f) for f in glob.glob(f'{R}/tools/works/{wid}/glossary/*.json')}; mp = f'{R}/tools/works/{wid}/senses.json'   # the work's own list, not what the app is given
     return path, w, L, G, own, mp, J(mp) if os.path.exists(mp) else {}
 
 COPIED = {}   # the works read by a copied meaning
@@ -215,7 +215,7 @@ def show(a):
     for word in a.words:
         print(f'## {word}')
         for lg in ('awa', 'hi', 'sa', 'pa', 'mr', 'bra'):
-            e = J(f'{R}/library/glossary/{lg}.json').get(word)
+            e = J(f'{R}/tools/glossary/{lg}.json').get(word)
             if e: print(f'{lg}:', json.dumps(e, ensure_ascii=False))
         S = list(sites(a.out, word)); n = collections.Counter()
         if len(S) > 60: print(f'({len(S)} places: up to 12 of each mark)')
@@ -233,7 +233,7 @@ def revise(a):
     D, files, bad = {}, {}, []; X = index(a.out); EX = examples.load(); had = json.dumps(EX); rn = f'{a.out}/renumbered.json'; again_ = {tuple(x) for x in J(rn)} if os.path.exists(rn) else set()
     rows = [json.loads(l) for l in open(a.file, encoding='utf-8') if l.strip()]
     for r in rows:
-        w, own = r['w'], r.get('work', ''); lg = r['lang']; d = f'{R}/tools/works/{own}/glossary/{lg}.json' if own else f'{R}/library/glossary/{lg}.json'
+        w, own = r['w'], r.get('work', ''); lg = r['lang']; d = f'{R}/tools/works/{own}/glossary/{lg}.json' if own else f'{R}/tools/glossary/{lg}.json'
         if d not in D: D[d] = J(d)
         if w not in D[d]: bad.append(f'{lg} {w}: not in the dictionary'); continue
         old = D[d][w]; S = r['senses']; merged = {int(k): int(v) for k, v in r.get('merged', {}).items()}; now = {s['id'] for s in S}

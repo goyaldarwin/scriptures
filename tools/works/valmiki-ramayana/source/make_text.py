@@ -10,7 +10,7 @@ Needs the book read by the first steps (README, "How it is made"):
 import json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-import english, settle, plain_en
+import copied_slips, english, settle, plain_en
 
 HEAD = ['# Śrīmad Vālmīki Rāmāyaṇa: 23,701 verses. Made by source/make_text.py from the owner\'s Gita Press book (read from its',
         '# text layer, no OCR); change it there, not here. Every correction and choice: reconciliation.md. Topics: the sarga',
@@ -35,11 +35,12 @@ def main():
     corrections = json.load(open(os.path.join(HERE, 'review', 'corrections.final.json'), encoding='utf-8'))
     items, _ = settle.settle(book, corrections)
     hi = json.load(open(os.path.join(HERE, 'topics_hi.json'), encoding='utf-8'))
+    slips = json.load(open(os.path.join(HERE, 'review', 'copied_slips.json'), encoding='utf-8'))['en']
     en = {}
     for k in book:
         for s in k['sargas']:
             sec = f"{k['kanda']}.{s['_key']}"
-            en[sec] = EN_TITLE.get(sec) or plain_en.plain(english_title(s))
+            en[sec] = EN_TITLE.get(sec) or plain_en.plain(copied_slips.mend('en', {0: english_title(s)}, {}, dict(slips, places=[]))[0][0])
     assert set(hi) == set(en), set(hi) ^ set(en)
     out, part, sec = list(HEAD) + [''], None, None
     for it in items:

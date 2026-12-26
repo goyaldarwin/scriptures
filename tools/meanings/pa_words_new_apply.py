@@ -1,7 +1,7 @@
 """python3 tools/meanings/pa_words_new_apply.py DIR [batch numbers…]
 
 Adds the reviewed batches of new Gurbani word meanings (tools/meanings/pa_words_new.py, the briefs
-pa-words-new-writer.md and pa-words-new-reviewer.md) to library/glossary/pa.json: the writer's entry, with the
+pa-words-new-writer.md and pa-words-new-reviewer.md) to tools/glossary/pa.json: the writer's entry, with the
 reviewer's line for the word winning. A batch without its review is refused, as is an entry whose en and pa do not list
 the same number of senses, that is not Gurmukhi / Latin or NFC, or that holds doubt wording. Only new words are added:
 an entry the dictionary already has is never overwritten (a correction is made there directly). Words still marked
@@ -18,7 +18,7 @@ from library import DOUBT, CONTEXT
 
 D = sys.argv[1]; want = set(sys.argv[2:])
 LINES = [' '.join(re.sub(r'[॥।][੦-੯0-9॥।]*', ' ', l.split(' | ')[-1]).split()) for l in open(f'{R}/tools/works/guru-granth-sahib/text.txt', encoding='utf-8') if re.search('[਀-੿]', l)]
-P = f'{R}/library/glossary/pa.json'; G = json.load(open(P, encoding='utf-8'))
+P = f'{R}/tools/glossary/pa.json'; G = json.load(open(P, encoding='utf-8'))
 added, mk, bad = 0, [], []; NEW = {}
 for f in sorted(glob.glob(f'{D}/batch-[0-9][0-9][0-9].json')):
     n = os.path.basename(f)[6:9]
@@ -58,4 +58,4 @@ EX = examples.load(); G.update(examples.take(NEW, EX)); examples.dump(EX)
 dump_glossary(P, G)
 with open(f'{D}/mk.jsonl', 'a', encoding='utf-8') as o:
     for m in mk: o.write(json.dumps(m, ensure_ascii=False) + '\n')
-print(f'{added} words added to library/glossary/pa.json; {len(mk)} marked for the Mahan Kosh ({D}/mk.jsonl)')
+print(f'{added} words added to tools/glossary/pa.json; {len(mk)} marked for the Mahan Kosh ({D}/mk.jsonl)')

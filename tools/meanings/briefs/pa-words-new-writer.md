@@ -1,5 +1,5 @@
 <!-- The first step for each batch of new Gurbani word meanings (docs/HOW-TO.md, "Write the Gurbani word meanings"). Paths are relative to the repository root. -->
-# Brief: write the word meanings of a batch of Gurbani words (`library/glossary/pa.json`)
+# Brief: write the word meanings of a batch of Gurbani words (`tools/glossary/pa.json`)
 
 You write the word meaning of each word of one batch: the words of Sri Guru Granth Sahib that have no entry yet, so a
 reader who taps one sees nothing. The owner's order for these: **Punjabi and English only** (`pa`, `en`): no Hindi and
@@ -12,7 +12,7 @@ cannot afford mistakes". Accuracy first.
 ## Read first (binding)
 1. `tools/meanings/style.md` §11 (word meanings), §12 (Gurbani English), §13 (Punjabi).
 2. `docs/LIBRARY.md` §5 (the entry format) and `docs/playbook/5-word-meanings.md`.
-3. The voice to match: 30 entries of `library/glossary/pa.json` (their `en` and `pa`), e.g. `python3 -c "import json,itertools;[print(k,v.get('en'),'|',v.get('pa')) for k,v in itertools.islice(json.load(open('library/glossary/pa.json')).items(),0,3000,100)]"`.
+3. The voice to match: 30 entries of `tools/glossary/pa.json` (their `en` and `pa`), e.g. `python3 -c "import json,itertools;[print(k,v.get('en'),'|',v.get('pa')) for k,v in itertools.islice(json.load(open('tools/glossary/pa.json')).items(),0,3000,100)]"`.
 
 ## The batch file (`batch-NNN.md`)
 For each word: how often the Granth uses it, up to five of its lines spread over the Granth (verse id · line index, the

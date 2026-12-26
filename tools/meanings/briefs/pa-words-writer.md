@@ -1,4 +1,4 @@
-# Brief: the Punjabi sense of a batch of Gurbani word meanings (`library/glossary/pa.json`)
+# Brief: the Punjabi sense of a batch of Gurbani word meanings (`tools/glossary/pa.json`)
 
 You add the `pa` (Punjabi) sense to each word of one batch of our Gurbani word meanings. Each entry already has `hi`
 and `en`; the app shows `pa` beside them on the word sheet and in the word list while the ਪੰ switch is on

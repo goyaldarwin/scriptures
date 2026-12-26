@@ -8,9 +8,10 @@ tools/works/<work>/source/ that write its text.txt, book.json or copied meanings
 file it writes differs from the committed one: a text edited by hand would be undone by the next run of its generator; and
 runs tools/audio/alignment_merge.py on each recording with MMS's raw results (alignment/), which must give its alignment.json and to-hear.json.
 Then makes the works again in an empty folder that holds only what is edited by hand (index.json, removed.json,
-apps.json, books.json and glossary/): each work with tools/works/export.py (works that take nothing from each other side by side,
+apps.json, books.json and glossary/languages.json): each work with tools/works/export.py (works that take nothing from each other side by side,
 one process each), then each recording's timings with tools/audio/make_timings.py (a recording that takes its timings
-from another work after that work's), then compares both folders file by file. It fails on any difference, so:
+from another work after that work's), then what the app is given of the dictionaries (tools/meanings/dictionary.py
+deliver), then compares both folders file by file. It fails on any difference, so:
   - a hand edit to a generated file (it would be undone by the next regeneration) is caught;
   - a generator changed without regenerating its output is caught;
   - a file whose work, meaning source or recording is gone (an orphan) is caught, a part file of a work loaded by part too,
@@ -40,7 +41,7 @@ GENERATORS = [('manas', ['make_appdata.py', 'make.py']), ('ramayan-aarti', ['mak
               ('katha-upanishad', ['settle.py']), ('shri-rudram', ['settle.py']), ('purusha-suktam', ['settle.py']), ('narayana-suktam', ['settle.py']), ('shri-suktam', ['settle.py']), ('bhu-suktam', ['settle.py']), ('neela-suktam', ['settle.py']), ('durga-suktam', ['settle.py']), ('taittiriya-upanishad', ['settle.py']), ('prashna-upanishad', ['settle.py']), ('chandogya-upanishad', ['settle.py']), ('aitareya-upanishad', ['settle.py']), ('kena-upanishad', ['settle.py']), ('mundaka-upanishad', ['settle.py']), ('brihadaranyaka-upanishad', ['settle.py']),
               ('japji-sahib', ['make.py']), ('medha-suktam', ['settle.py']), ('narayana-upanishad', ['settle.py']), ('nasadiya-suktam', ['settle.py']), ('samana-suktam', ['settle.py']), ('sannyasa-suktam', ['settle.py']),
               ('guru-granth-sahib', ['make.py'])]
-BY_HAND = ['index.json', 'removed.json', 'apps.json', 'books.json', 'glossary', 'links.json']   # library/ files no generator makes (links.json: build.py's copy of tools/works/links-global.json)
+BY_HAND = ['index.json', 'removed.json', 'apps.json', 'books.json', 'glossary/languages.json', 'links.json']   # library/ files no generator makes (links.json: build.py's copy of tools/works/links-global.json)
 GENERATED_KEYS = ('sources', 'glossary', 'senses')   # work.json keys build.py writes
 # files under tools/ that no export, generator or timing reads: a change to them never changes library/
 NOT_INPUT = ('tools/site/app.js', 'tools/site/index_template.html', 'tools/site/privacy.html', 'tools/site/ux_test.py',
@@ -177,7 +178,7 @@ def main(argv):
     # every folder of library/ that holds a work.json is a work's (an orphan work is never skipped)
     found = {os.path.relpath(os.path.dirname(f), lib).replace(os.sep, '/') for f in glob.glob(os.path.join(lib, '**', 'work.json'), recursive=True)}
     orphan = sorted(found - set(path.values()))
-    roots = [f + ('/' if os.path.isdir(os.path.join(lib, f)) else '') for f in BY_HAND] + [p + '/' for p in path.values()]
+    roots = [f + ('/' if os.path.isdir(os.path.join(lib, f)) else '') for f in BY_HAND] + [p + '/' for p in path.values()] + ['glossary/']   # glossary/: cut from the dictionaries (tools/meanings/dictionary.py)
     orphan += sorted(k for k in files(lib) if not any(k.replace(os.sep, '/') == r or k.replace(os.sep, '/').startswith(r) for r in roots if r.endswith('/') or k == r))
     if orphan: fail('FAIL: library/ holds works no folder in tools/works makes (remove them, or add the work):', orphan)
     shared = digest(shared_inputs())
@@ -199,6 +200,7 @@ def main(argv):
     with tempfile.TemporaryDirectory() as tmp:
         out = os.path.join(tmp, 'library'); os.makedirs(out)
         for f in BY_HAND:
+            os.makedirs(os.path.dirname(os.path.join(out, f)), exist_ok=True)
             (shutil.copytree if os.path.isdir(os.path.join(lib, f)) else shutil.copy)(os.path.join(lib, f), os.path.join(out, f))
         for w in sorted(need - dirty):   # a clean work another one takes from: as committed (it passed)
             shutil.copytree(os.path.join(lib, path[w]), os.path.join(out, path[w]))
@@ -215,7 +217,12 @@ def main(argv):
             with ThreadPoolExecutor(os.cpu_count() or 2) as ex:
                 errs = [e for e in ex.map(lambda s: run([os.path.join(REPO, 'tools', 'audio', 'make_timings.py'), os.path.dirname(s)], env), batch) if e]
             if errs: print(errs[0]); sys.exit(1)
-        diff = []
+        # what the app is given of the dictionaries: the shared files and each work's (tools/meanings/dictionary.py)
+        e = run([os.path.join(REPO, 'tools', 'meanings', 'dictionary.py'), 'deliver', '--lib', lib, '--out', out])
+        if e: print(e); sys.exit(1)
+        A, B = files(os.path.join(lib, 'glossary')), files(os.path.join(out, 'glossary'))
+        diff = [f'only in library/: glossary/{k}' for k in sorted(set(A) - set(B))] + [f'not in library/: glossary/{k}' for k in sorted(set(B) - set(A))] \
+             + [f'differs: glossary/{k}' for k in sorted(set(A) & set(B)) if not same(A[k], B[k])]
         for w in sorted(dirty):
             A, B = files(os.path.join(lib, path[w])), files(os.path.join(out, path[w]))
             p = path[w] + '/'

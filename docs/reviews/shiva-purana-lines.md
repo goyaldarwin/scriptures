@@ -160,20 +160,24 @@ Points met when our English was read whole beside the Gita Press's Hindi and the
 - 2.5.33.26 चतुःषष्ट्या सहस्रशः: the teacher counts sixty-four thousand crores here and sixty-four thousand in 2.3.40.23, the same line; ours has sixty-four thousand in both, as the words give no crores.
 - 7.2.38.66 एतत्पद्मं कन्दस्य मूलतः: whether "this lotus" is the sixteen-petalled one just named or the next, of twelve (the teacher); ours leaves it as the verse does, and the nominative has no construction in 67.
 
-## Our English against the words' own meanings
+## Our English to read again, found while the word meanings were written
 
-Met while the words of the closing lines and the speakers' lines were written; two readers agree on each. The words' entries say what the Sanskrit has; our English of these lines is still to be corrected to it.
+The word entries follow the verse; where our English of the line says otherwise, the line is to be read again and corrected in `meanings/en/scriptures.json` (the word list's sessions write only the words).
 
-- 5.20.iti मनुविशेषकथनं: ours "the particular account of Manu"; the adhyāya names no Manu. **Open between two readings:** "the account of a special mantra" (मनु is "mantra" in Monier-Williams and elsewhere in this work, 5.20.50-53 praise the two syllables Śiva, and J. L. Shastri's title has it so; the word's entry says this), or "the excellence of man" (5.20.28-38 praise human birth, as the book's own heading does; no verse of the adhyāya has the word mantra).
-- 2.3.42.iti देवगिरिमिलाप: ours "the mountain"; the gods meet all the mountains of Himālaya's company (2.3.42.5-7). 2.1.15.iti रुद्रावतार: ours "Rudra's avatāra"; Śiva's incarnation as Rudra (2.1.15.55-57).
-- 2.3.14.32 हरिदुःखदम्: ours "distress to Hari"; Vajrāṅga's quarrel is with Indra (2.3.14.19-23, 34; the book's Hindi): "to Indra".
-- 2.5.35.iti शिवदूतसंवादो: ours "the dialogue of Śiva's messenger"; the messenger is Śaṅkhacūḍa's (2.5.35.1, 11): "of Śiva and the messenger".
-- 2.5.54.iti: ours "the battle of Bāṇāsura with Rudra, Kṛṣṇa and others"; Rudra fights for Bāṇa (2.5.54.9-11): "of Bāṇāsura, Rudra, Kṛṣṇa and others".
-- 6.23.iti …शिष्यवर्ग…: ours "the line of disciples, Vyāsa and the others"; "the groups of disciples of Vyāsa and the others" (6.23.28-32).
-- 7.1.16.iti देवीशक्त्युद्भवो: ours "the emergence of the Devī, the Śakti"; "the arising of the Goddess's Śakti" (7.1.16.27-28).
-- 6.11.iti वामदेवब्रह्मवर्णनं: ours has Brahman described to Vāmadeva; in the adhyāya he himself speaks of it (6.11.22-33, 47-51), and Skanda's teaching begins with 6.12: "by Vāmadeva".
-- 5.9.iti, 5.10.iti नरकगति: ours "the passage to hell"; both adhyāyas tell the torments inside: "the state in hell".
-- 5.40.iti श्राद्धकल्पे, 5.42.iti पितृकल्पे: ours "in the section on …"; कल्प is the rule of a rite: "in the Śrāddhakalpa", "in the Pitṛkalpa".
-- 4.29.iti दारुकावन: ours "the Dāruka forest"; the forest of the rākṣasī Dārukā (4.29.5, 23).
-- 5.45.iti, 5.46.iti, 5.50.iti: ours "the incarnation of Mahākālikā, of Mahālakṣmī, of Śatākṣī"; the one Goddess comes as these: "as".
-- 3.26.20, 3.26.28 वैश्यनाथ "the merchant lord", 3.29.31, 3.29.50 कृष्णदर्शन "the dark-looking man": the names of these incarnations (3.26.1, 3.29.1), Vaiśyanātha and Kṛṣṇadarśana. 3.24.38 सुवर्चोवाच "she said": "Suvarcā said". 2.3.12.4 हिमगिरि "Himavat": "Himagiri".
+- m.3.52 महापापे: a locative, "in great sin"; ours reads "me, a great sinner", which the grammar does not allow.
+- m.4.28 अहं जाता: ours has "have become detached" with no subject; the verse's अहं is "I".
+- m.6.20 व्युत्क्रमः पादयोः: the crossing of the feet, sitting cross-legged (the Hindi's पालथी लगाकर, Shastri); ours has "the reverse arrangement of the two".
+- 1.22.6 पावनं: "pure" (marked 2); ours has "purifying".
+- 2.4.19.24–25 आसने: "on the seat", one seat (2.4.19.25 अस्थातामासने is a singular, as the Hindi has it); ours has "two seats".
+- 2.4.6.16 क्वापि: ours has "devotion done anywhere, however little"; the Hindi reads "I have never done even a little devotion". The mark follows ours.
+- 2.5.40.37 सर्वं निर्विघ्नमाप कम्: ours has "happy" (कम्, happiness, marked so: both halves have आप with an object); the Hindi has जल, water, which would need आप to mean "became".
+- 5.16.4 प्रायो: in a list of hells; ours has "Prāya (a hell)", as the word list does. The parallel lists (Viṣṇu Purāṇa 2.6.4, the Skanda Purāṇa, vedapath.app) read पापो, Pāpa; Gita Press's Sanskrit (wisdomlib) prints प्रायो and its Hindi passes over it. A point for the printed page.
+- 7.2.36.13 सूत्रं: ours has "a line" (on the liṅga); Shastri reads "threads", vedapath.app "the guiding cord". The entry keeps "a line" with ours.
+
+## Found while the one dictionary was written
+
+The dictionary's entries follow the verse; each line below is a meaning (or a printed reading) to read again, settled by this work's own sessions (`docs/HOW-TO.md`, "Write the one Sanskrit dictionary", step 4).
+
+- 2.5.52.58 वेत्रजर्जरपाणिभिः: our English "cane staffs in hand" leaves out जर्जर: "with canes in their aged hands" (the aged guards of the inner apartments).
+- 6.6.51: the hand-claps drive away the obstacles in general, those in mid-air are driven off by a look (अन्तरिक्षगतान् दृष्ट्वा), those in heaven by a gaze (विलोक्य दिवि संस्थितान्); our English gives the claps to those in mid-air and adds "on the ground".
+- 7.1.31.77 अङ्गुष्ठमात्रपर्यन्तैः: our English ("down to the one of thumb-size") and our Hindi (all are thumb-sized) read it differently; they should agree.

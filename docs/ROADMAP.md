@@ -8,9 +8,9 @@ The works on the shelf are brought to one standard before new works join them: a
 | | Work | Size | Needs first |
 |---|---|---|---|
 | 1 | **What only a printed page can settle** in the Mahābhārata and the Śiva Purāṇa (`docs/reviews/mahabharata-lines.md`, `shiva-purana-lines.md`): scans named in each `reconciliation.md` | a few verses each | |
-| 2 | **Words marked with the meaning they have:** the Śrīmad Bhāgavata | `docs/PENDING.md` | |
-| 3 | **The rules by task** (`docs/playbook/`): each rule a check can hold is held by one, and the written rule shrinks to a line | `docs/reviews/rules-to-hold.md` | |
-| 4 | **Word meanings where they are partial:** the Śrīmad Bhāgavata (none of its own yet), the Mahābhārata, and the Śiva Purāṇa's Hindi, root and grammar | `docs/PENDING.md` | |
+| 2 | **The one Sanskrit dictionary** (`docs/HOW-TO.md`, "Write the one Sanskrit dictionary"): every word of every Sanskrit verse with one entry of our own, complete, in depth; every work's own list folded in; the Vālmīki Rāmāyaṇa's copied glosses written anew. Then **the hard words of our meanings** in the one Hindi and English dictionaries, marked like a verse's words, so no work keeps a list of its own in any language | `dictionary.py status`: about 425,000 words, most of them the Mahābhārata's | the scheduled sessions, slot by slot (`docs/START-HERE.md`) |
+| 3 | **Every word marked with the meaning it has** in every work, the words the pass numbered anew first; then a fresh accuracy reading of the dictionary and the marks | `docs/PENDING.md`, `word_marks.py count` | 2 |
+| 4 | **The rules by task** (`docs/playbook/`): each rule a check can hold is held by one, and the written rule shrinks to a line | `docs/reviews/rules-to-hold.md` | |
 
 **New works, once these are done** (the owner chooses which and when):
 - **Gurbani shelf.** The text of all of it is in the Shabad OS database held in `scriptures-data`. The Nitnem first: Jaap Sahib, Tav-Prasad Savaiye, Benti Chaupai Sahib, Rehras Sahib (two thirds of its lines are the Granth's, taken from it); then Ardas, Akal Ustat, Chandi di Vaar, Shabad Hazare Patshahi 10, Zafarnama, the Vaaran of Bhai Gurdas Ji, Bhai Nand Lal Ji. The whole Dasam Granth waits for the owner's decision and a scholar's advice: its authorship is disputed.

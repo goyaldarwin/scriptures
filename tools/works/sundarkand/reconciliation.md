@@ -92,5 +92,5 @@ Pt. Ashwin Kumar Pathak's recording (YouTube `QjSpUgnEPLU`) sings these before K
 
   **जगद्धिताय**: जगत् + हिताय joins as जगद्धिताय (त् + ह → द्ध); G's जगद्हिताय is the same word without the joining, H's जगतजिताय is a mistake (it would mean "conqueror of the world", and the recording sings "जगद हिताय"). **नमो नमस्ते** apart, as H and the video. **श्रुतियज्ञविभूषिताय** joined, as G and the video (one compound). The four lines are four quarters of one verse (metre vasantatilakā, 14 syllables each); the number ॥२॥ is ours, after वक्रतुण्ड as ॥१॥.
   The source work of this verse is not known: it is not among sanskritdocuments.org's Gaṇeśa stutis, nor in the Gaṇanātha-stuti of the Mudgala Purāṇa. It is a well-known verse of Gaṇeśa worship; no author is shown.
-- **Meanings** of these four lines and the word meanings of their 17 new Sanskrit words (`library/glossary/sa.json`) are our own. सकलाय is given as "complete, whole in every part (सब कलाओंसे युक्त)".
+- **Meanings** of these four lines and the word meanings of their 17 new Sanskrit words (`tools/glossary/sa.json`) are our own. सकलाय is given as "complete, whole in every part (सब कलाओंसे युक्त)".
 

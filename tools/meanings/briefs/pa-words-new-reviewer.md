@@ -18,8 +18,8 @@ if either fails, stop and report it.
 - **Nothing extra:** no sentence, commentary or line-specific remark ("here", "in this shabad"); names say who; a short
   round-bracket gloss only where needed.
 - **Languages:** plain English (Sikh terms in plain Roman), today's standard Punjabi (§13); `en` and `pa` list the same
-  senses in the same order; the same word rendered alike across the batch and as `library/glossary/pa.json` already
-  renders its other forms (`grep '"ਸਤਿਗੁਰ' library/glossary/pa.json`).
+  senses in the same order; the same word rendered alike across the batch and as `tools/glossary/pa.json` already
+  renders its other forms (`grep '"ਸਤਿਗੁਰ' tools/glossary/pa.json`).
 - **Examples:** every example phrase is in one line of `text.txt` word for word ("…" only between two parts of the
   same line), in the form "(ਗੁਰਮੁਖੀ: English)" / "(ਗੁਰਮੁਖੀ — ਪੰਜਾਬੀ)", with no other Gurmukhi in `en` (the writer's
   brief, "An example phrase"); `pa_words_new_apply.py` refuses any other, so a made-up phrase is a change.

@@ -22,7 +22,7 @@ Readers' bookmarks, notes and progress are stored per work id, so those made in 
   - Chālīsā (language `awa`, Tulasīdāsa's Awadhi): the two opening dohās (`chalisa.do1`, `do2`), the 40 caupāīs (`chalisa.cau1`–`cau40`, one item per numbered line, following the usual numbering 1–40 in which each line of two half-lines is one caupāī), and the closing dohā (`chalisa.do3`). Types `do` and `cau` are the Mānas's own. Sections: `chalisa-do`, `chalisa-cau`, `chalisa-ant`.
   - Āratī (language `hi`): the refrain (`aarti.tek`, type `tek` = टेक) and six stanzas of two lines each (`aarti.pad1`–`pad6`, type `pad`). Both types are declared in `work.json` → `types`. In singing, the refrain is repeated after every stanza; the text shows it once.
 - `meanings/hi/scriptures.json`, `meanings/en/scriptures.json`: one meaning per verse of the Chālīsā, the āratī and the opening prayers' own lines, written for this library, because the owner gave no source for these texts. These are the work's default sources (`order: 1`; Gita Press `order: 2`, the reverse of the Mānas). A reader who has Gita Press selected sees ours for these verses, tagged with the source's name, because Gita Press does not cover them.
-- The word meanings of the Chālīsā (Awadhi), the āratī (Hindi) and the opening ślokas (Sanskrit) are in `library/glossary/<lang>.json`; the build stops if any word of any verse has no meaning in its language or its fallback (Sanskrit).
+- The word meanings of the Chālīsā (Awadhi), the āratī (Hindi) and the opening ślokas (Sanskrit) are in `tools/glossary/<lang>.json`; the build stops if any word of any verse has no meaning in its language or its fallback (Sanskrit).
 
 ## Audio
 

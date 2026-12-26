@@ -583,26 +583,26 @@ def prepare(lib):
         bad = [f for f in L.get('fallback', []) if f not in LANGS or f == code]; _need(not bad, f"languages.json: {code} has bad fallback {bad}")
         M = L.get('meaning')
         if M: _need(isinstance(M.get('short'), str) and M['short'] and _bi(M.get('name')), f"languages.json: {code}.meaning needs short and name {{hi, en}}")
-    for f in glob.glob(os.path.join(lib, 'glossary', '*.json')):
+    MASTER = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'glossary')   # the one dictionary of each language (docs/LIBRARY.md §5)
+    for f in glob.glob(os.path.join(MASTER, '*.json')):
         code = os.path.basename(f)[:-5]
-        if code == 'languages': continue
-        _need(code in LANGS, f"glossary/{code}.json: {code!r} is not in languages.json")
+        _need(code in LANGS, f"tools/glossary/{code}.json: {code!r} is not in languages.json")
         for k, v in json.load(open(f)).items():
-            _need(_says(v) and jsonio.numbered(v) == v, f"glossary/{code}.json: {k!r} needs hi/en, its several meanings numbered (tools/jsonio.py dump_glossary)")
+            _need(_says(v) and jsonio.numbered(v) == v, f"tools/glossary/{code}.json: {k!r} needs hi/en, its several meanings numbered (tools/jsonio.py dump_glossary)")
             # a hard word of our meanings (tappable in the Hindi or English meaning): both senses, simply put
-            _need(v.get('hard', True) is True and (not v.get('hard') or all(s.get('hi') and s.get('en') for s in jsonio.senses(v))), f"glossary/{code}.json: {k!r}: \"hard\" is true, with hi and en")
+            _need(v.get('hard', True) is True and (not v.get('hard') or all(s.get('hi') and s.get('en') for s in jsonio.senses(v))), f"tools/glossary/{code}.json: {k!r}: \"hard\" is true, with hi and en")
             # English is written in IAST: the anusvāra is ṃ, so the key is the word as our English meaning spells it
-            if code == 'en': _need('ṁ' not in k + ''.join(s.get('en', '') for s in jsonio.senses(v)), f"glossary/en.json: {k!r} writes ṁ; IAST's anusvāra is ṃ")
+            if code == 'en': _need('ṁ' not in k + ''.join(s.get('en', '') for s in jsonio.senses(v)), f"tools/glossary/en.json: {k!r} writes ṁ; IAST's anusvāra is ṃ")
             # a shared entry opens in every work: it gives the word's general senses and names the work a sense belongs
             # to, never "here" or "this āratī" (docs/PLAYBOOK.md §5); a word that itself says "this" (एतत्, इदम्) may
-            _need(not any(DOUBT.search(x) for x in _texts(v)), f"glossary/{code}.json: {k!r} keeps a doubt in its sense: settle it")
+            _need(not any(DOUBT.search(x) for x in _texts(v)), f"tools/glossary/{code}.json: {k!r} keeps a doubt in its sense: settle it")
             bad = [s for s in _texts(v) if CONTEXT.search(s)] if not THIS.search(k) else []
-            _need(not bad, f"glossary/{code}.json: {k!r} speaks of one context ({(bad or [''])[0][:80]!r}): name the work, or move the sense to that work's glossary/")
+            _need(not bad, f"tools/glossary/{code}.json: {k!r} speaks of one context ({(bad or [''])[0][:80]!r}): name the work, or move the sense to that work's glossary/")
             # the Gurbani dictionary: pa and en always, the same senses in the same order; hi too once written (the owner:
             # the Granth's words Punjabi and English first, Hindi, grammar and root in a later pass, docs/PLAYBOOK.md §5)
-            if code == 'pa': _need(all(s.get('pa') and s.get('en') and len(jsonio.several(s['pa'])) == len(jsonio.several(s['en'])) == 1 for s in jsonio.senses(v)) and len({'hi' in s for s in jsonio.senses(v)}) == 1, f"glossary/pa.json: {k!r} needs pa and en (and hi, where it has one) for each of its meanings")
+            if code == 'pa': _need(all(s.get('pa') and s.get('en') and len(jsonio.several(s['pa'])) == len(jsonio.several(s['en'])) == 1 for s in jsonio.senses(v)) and len({'hi' in s for s in jsonio.senses(v)}) == 1, f"tools/glossary/pa.json: {k!r} needs pa and en (and hi, where it has one) for each of its meanings")
     G = {os.path.basename(f)[:-5]: json.load(open(f, encoding='utf-8')) for f in glob.glob(os.path.join(lib, 'glossary', '*.json')) if not f.endswith('languages.json')}
-    bad = examples.problems(G['pa']); _need(not bad, '; '.join(bad))
+    bad = examples.problems(json.load(open(os.path.join(MASTER, 'pa.json'), encoding='utf-8'))); _need(not bad, '; '.join(bad))
     clean = word_rule()
     shelf = json.load(open(os.path.join(lib, 'index.json')))
     # the app shows no tradition; a genre's "shelf" shows it inside another tradition's genre of that id

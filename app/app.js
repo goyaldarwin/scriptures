@@ -375,7 +375,7 @@ document.addEventListener('visibilitychange', () => { if (document.visibilitySta
    (languages.json). A work may refine a sense in <work>/glossary.json; a reader's own meaning wins.
    A word with several meanings has them numbered ("senses"); the work's marks (<work>/senses.json: verse → word → number) say
    which the word has in that verse, and only that one is shown (the owner). A word not marked yet shows them all. */
-const PUNCT = /[\s।॥|,.;:!?\-—‘’“”'"()\[\]०-९੦-੯0-9]/g;   // Devanagari and Gurmukhi digits are verse numbers, not words
+const PUNCT = /[\s।॥|,.;:!?\-—‘’“”'"()\[\]०-९੦-੯0-9½¼¾]/g;   // Devanagari and Gurmukhi digits (and a half, ½, as in ॥१६½॥) are verse numbers, not words
 const SVARA = /[\u0951-\u0954\u1CD0-\u1CFF\uA8E0-\uA8F1]/g;   // Vedic accent marks: shown in the text, ignored when looking a word up
 function cleanWord(w){ return w.replace(PUNCT, '').replace(SVARA, '').normalize('NFC'); }   // PUNCT takes spaces too: ॥ is kept with its word by a no-break space
 function langOf(i){ return (i != null && IT[i] && IT[i].l) || W.lang; }
@@ -3058,8 +3058,8 @@ $('#fileIn').onchange = async e => {
   if (X && X.kind === 'scriptures-source'){ persAdd(X); return; }
   if (!X || !Array.isArray(X.profiles) || !X.profiles.length){ toast(ST('settings_my_file_foreign')); return; }
   const tmp = S; try { S = X; migrate(); X = S; } catch (err) { toast(ST('settings_my_file_open_failed')); return; } finally { S = tmp; }
-  const nn = Object.values(X.profiles[0].notes).reduce((a, b) => a + b.length, 0);
-  openSheet('<h2>' + ST('settings_my_file_open_title') + '</h2><p>' + ST('settings_my_file_content') + '<b>' + DEV(Object.values(X.profiles[0].bm).length) + ST('settings_my_file_bookmark_suffix') + DEV(nn) + (nn === 1 ? ST('settings_my_file_note_suffix_one') : ST('settings_my_file_note_suffix')) + '</b></p><div class="menu"><button id="imAdd">' + ST('settings_my_file_add') + '<br><small class="muted">' + ST('settings_my_file_add_hint') + '</small></button><button id="imRep">' + ST('settings_my_file_replace') + '<br><small class="muted">' + ST('settings_my_file_replace_hint') + '</small></button></div>');
+  const nn = Object.values(X.profiles[0].notes || {}).reduce((a, b) => a + b.length, 0);
+  openSheet('<h2>' + ST('settings_my_file_open_title') + '</h2><p>' + ST('settings_my_file_content') + '<b>' + DEV(Object.values(X.profiles[0].bm || {}).length) + ST('settings_my_file_bookmark_suffix') + DEV(nn) + (nn === 1 ? ST('settings_my_file_note_suffix_one') : ST('settings_my_file_note_suffix')) + '</b></p><div class="menu"><button id="imAdd">' + ST('settings_my_file_add') + '<br><small class="muted">' + ST('settings_my_file_add_hint') + '</small></button><button id="imRep">' + ST('settings_my_file_replace') + '<br><small class="muted">' + ST('settings_my_file_replace_hint') + '</small></button></div>');
   $('#imAdd').onclick = () => { X.profiles.forEach(p => mergeInto(ME(), p)); save(); closeSheet(); toast(ST('settings_my_file_added')); onView(CURVIEW); };
   $('#imRep').onclick = () => askYes(ST('settings_my_file_replace_question'), ST('settings_my_file_replace_yes'), () => { const on = !!S.timing.on, adm = S.admin; S = Object.assign(defaults(), X); migrate(); delete S.kind; delete S.exported; S.timing.on = on; S.admin = adm; save(); closeSheet(); applyState(); toast(ST('settings_my_file_opened')); });
 };

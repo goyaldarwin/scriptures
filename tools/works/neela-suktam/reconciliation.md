@@ -36,7 +36,7 @@ Four are spaces missing between words that make no sandhi with each other, so th
 - **No witness** has the invocation (नीळां देवीं…) or the Gāyatrī: they are not the Saṃhitā's, and stay as the page gives them.
 
 ## Word meanings
-Every word has an entry in the shared dictionary (`library/glossary/sa.json`), checked in Monier-Williams and Apte. Sāyaṇa's commentary is not at hand here, so where a reading is open the dictionaries and the grammar decide, and no sense is put to any commentator. A word the recitation joins with a hyphen (the Taittirīya way) is one key, its words in `p`.
+Every word has an entry in the shared dictionary (`tools/glossary/sa.json`), checked in Monier-Williams and Apte. Sāyaṇa's commentary is not at hand here, so where a reading is open the dictionaries and the grammar decide, and no sense is put to any commentator. A word the recitation joins with a hyphen (the Taittirīya way) is one key, its words in `p`.
 - **सुतरसि**, **तरसे**: as in the Durgā Sūkta (its `reconciliation.md`).
 - **मनोता** (1): Monier-Williams' मनोतृ, "disposer", feminine in the Taittirīya Saṃhitā.
 - **सन्धुवानाः** (2): the ātmanepada participle of सम्-√धू, "shaking, blowing together"; Monier-Williams' "distribute liberally" is the parasmaipada's.

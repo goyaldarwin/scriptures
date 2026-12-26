@@ -2,7 +2,8 @@
 
 python3 tools/site/build.py
   1. registers each work's meaning/audio sources and checks the library (library.py), writes docs/WORKS.md (catalogue.py),
-     re-writes the shared glossary and shelf files one entry per line (tools/jsonio.py) and checks that app.js parses;
+     re-writes the dictionaries (tools/glossary/) and the shelf one entry per line (tools/jsonio.py), cuts what the app is
+     given of the dictionaries (tools/meanings/dictionary.py deliver) and checks that app.js parses;
      stops on any problem
   2. writes the website at the repository root: index.html, app/ (app.js, style.css, fonts.css, fonts, icons), manifest.json, sw.js,
      privacy.html, get/ (the shared link), CNAME, _config.yml (what GitHub Pages publishes) and .well-known/assetlinks.json
@@ -45,8 +46,9 @@ import sys; sys.path.insert(0, HERE)
 from library import prepare, LibraryError
 # a word's several meanings are numbered and one entry stands on a line (tools/jsonio.py), so parallel branches merge cleanly
 sys.path.insert(0, os.path.dirname(HERE)); import jsonio
-for f in glob.glob(os.path.join(ROOT, 'library', 'glossary', '*.json')):
-    if os.path.basename(f) != 'languages.json': jsonio.dump_glossary(f, json.load(open(f)))
+for f in glob.glob(os.path.join(ROOT, 'tools', 'glossary', '*.json')): jsonio.dump_glossary(f, json.load(open(f)))
+# what the app is given of the dictionaries: the shared files and each work's (tools/meanings/dictionary.py)
+sys.path.insert(0, os.path.join(os.path.dirname(HERE), 'meanings')); import dictionary; dictionary.deliver()
 try: WORKS = prepare(os.path.join(ROOT, 'library'))
 except LibraryError as e: sys.exit('LIBRARY PROBLEM: ' + str(e))
 print('works', WORKS)
@@ -259,7 +261,7 @@ os.makedirs(os.path.join(SITE, 'get'), exist_ok=True)
 import html as _html
 open(os.path.join(SITE, 'get', 'index.html'), 'w').write('<!doctype html>\n<html lang="hi" translate="no"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
     '<meta name="google" content="notranslate"><title>शास्त्र · Scriptures</title>' + OG.replace('content="https://' + HOST + '/"', 'content="https://' + HOST + '/get"') +
-    '<script>const S=' + json.dumps(_stores).replace('</', '<\\/') + ',I=' + json.dumps(_istores).replace('</', '<\\/') + ',a=new URLSearchParams(location.search).get("app"),s=(a&&Object.hasOwn(S,a)?S[a]:Object.values(S)[0]),i=(a&&Object.hasOwn(I,a)?I[a]:Object.values(I)[0]),u=navigator.userAgent;'
+    '<script>const S=' + json.dumps(_stores).replace('</', '<\\/') + ',I=' + json.dumps(_istores).replace('</', '<\\/') + ',a=new URLSearchParams(location.search).get("app"),h=(o,k)=>k&&Object.prototype.hasOwnProperty.call(o,k),s=h(S,a)?S[a]:Object.values(S)[0],i=h(I,a)?I[a]:Object.values(I)[0],u=navigator.userAgent;'
     # opened inside the app (it holds the library's links, /get too): the library itself, never the store (the owner: a friend
     # who tapped /get after installing saw the app open, go to the Play Store and back, flickering, until it settled)
     'let p=false;try{p=/^android-app:\\/\\//.test(document.referrer)||matchMedia("(display-mode: standalone)").matches||matchMedia("(display-mode: fullscreen)").matches}catch(e){}'

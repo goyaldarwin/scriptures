@@ -21,3 +21,21 @@ Places where the Sanskrit looked like a misprint while our English was written, 
 - 11.25.17 अनिर्वृत्तिश्च (proposed अनिर्वृतिश्च, want of content, from the Hindi असन्तुष्ट): the printed word can be construed (nothing brought to completion), and sanskritdocuments.org and vedabase.io print a third form, अनिवृत्तिश्च (no ceasing): no one certain form.
 - 11.27.11 सम्यक् संकल्पः (proposed सम्यक्संकल्पः, one compound): each word is right and is looked up rightly as it stands, the text writes सम्यक् apart in six other verses, and sanskritdocuments.org also prints the two apart.
 - 12.2.28 ये त्वदीये (proposed ते त्वदीये, as in the Hindi वे; sanskritdocuments.org prints ते): the printed ये can be construed as a clause on the sages just named ("who in your time, and now, rest in Maghā"), so it stays as another reading.
+
+## Our English and the Hindi to read again, found while the word meanings were written
+
+The word entries follow the verse; where a line below says otherwise, it is to be read again (`meanings/en/scriptures.json`; the word list's sessions write only the words).
+
+- 4.4.26 जिहासति: GRETIL (wisdomlib) and the BBT edition (vedabase) print जिहासती, the feminine participle the entry gives (the next verse has चिन्तयती); a point for the printed page.
+- 4.12.30: ours has "wonderful house" where the Hindi has विमान, Dhruva's celestial car.
+- 6.19.21: the text and ours close the vow on the last day of Kārttika; the Hindi has the new moon of Mārgaśīrṣa.
+- 7.10.27 मत्तो: "from me" (ours); the Hindi's "इससे यह मतवाला हो गया था" reads मत्त, "intoxicated", which the line's grammar does not bear.
+- 10.27.23: ours has "the lord of the Dāśārhas" where the verse has दाशार्ह, "the Dāśārha" (Kṛṣṇa).
+- 10.34.28 त्वरितं: ours reads it with the departing one ("as he hurried away"); the Hindi and Tagare read the adverb "quickly". The entry has both.
+- 10.82.4: ours has "the Lord Rāma" where 10.82.3 and the Hindi make him Paraśurāma.
+
+## Found while the one dictionary was written
+
+The dictionary's entries follow the verse; each line below is a meaning (or a printed reading) to read again, settled by this work's own sessions (`docs/HOW-TO.md`, "Write the one Sanskrit dictionary", step 4).
+
+- 7.9.18 अञ्चस्तितर्म्यनुगृणन्: the text prints अञ्च-, where the reading our meaning follows ("easily") is अञ्जस्; a point for the printed page.

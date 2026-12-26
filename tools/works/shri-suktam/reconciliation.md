@@ -45,7 +45,7 @@
 - **Wikisource's second text:** its सदा (22), (विष्णु) beside विश्व (24), साधके for साधिके (31), its datives (34).
 
 ## Word meanings
-Every word has an entry in the shared dictionary (`library/glossary/sa.json`), checked in Monier-Williams and Apte. Sāyaṇa's commentary is not at hand here, so where a reading is open the dictionaries and the grammar decide, and no sense is put to any commentator. A word the recitation joins with a hyphen (the Taittirīya way) is one key, its words in `p`.
+Every word has an entry in the shared dictionary (`tools/glossary/sa.json`), checked in Monier-Williams and Apte. Sāyaṇa's commentary is not at hand here, so where a reading is open the dictionaries and the grammar decide, and no sense is put to any commentator. A word the recitation joins with a hyphen (the Taittirīya way) is one key, its words in `p`.
 - **कां** (4): both readings, the interrogative "whom (indescribable)" first, then क "Brahman" (Monier-Williams). **सोस्मितां**: the sense from स्मित, "smiling"; the form is not split into parts.
 - **मायान्तरायाश्च बाह्या अलक्ष्मीः** (6): मायाः अन्तराः याः च बाह्याः, "the illusions, the misfortunes within and without".
 - **चिक्लीत** (12): not in Monier-Williams; the vocative of a name, its sense from Apte's चिक्लिद, "moisture" (√क्लिद्). **कर्दम** (11): the name, and "mud, clay".

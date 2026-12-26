@@ -1,6 +1,6 @@
 """How shared library files are written, so that sessions working in parallel merge cleanly.
 
-A file that many works add to (library/glossary/<lang>.json, library/index.json) must not be one long line:
+A file that many works add to (tools/glossary/<lang>.json, library/index.json) must not be one long line:
 two branches that each add a word would always conflict. These helpers write one entry per line, sorted,
 so additions from different branches land on different lines. tools/site/build.py re-writes those files
 with these helpers on every build, so the format never drifts. Per-work files stay compact.
