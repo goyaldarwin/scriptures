@@ -188,3 +188,6 @@ Lines a dictionary reader found doubtful while reading a word in its verse: the 
 
 - 7.2.20.29 (मन्त्रमूलं): ours joins it to the Śākta saṃskāra, Gita Press to the Śāmbhava ("मन्त्रमूलक शाम्भव-संस्कारको"); both adjectives stand in the accusative beside मत्वा: read again against the Vāyavīya's account of the initiations. The word meaning ("rooted in mantra") holds either way.
 - 2.5.15.31 (मद् द्विषः): a compound printed as two words (मद्द्विषः); check against the source.
+- 7.1.18.61 वारुणीं बिभ्रतस्तनुम्: our English takes बिभ्रतः as plural (Bhṛgu and the others); the parallel Mahābhārata 13.85.88 has the god (Brahmā) bearing Varuṇa's body, a genitive singular. Read again.
+- 2.1.12.85 (…शिवतृप्तिर्नो विज्ञेया…): our English takes नो as "not"; it is नः, "our": Śiva's satisfaction is in every way ours, the gods' (the next half: when Śiva is worshipped, all the gods are).
+- 3.10.11 "विधात्रा व प्रार्थितो": likely वै; check against the source.
