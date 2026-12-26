@@ -135,6 +135,16 @@ scriptures and of the particular work). A word is read inside its tradition and 
   affix named bare (ण्यत्, यत्, तव्यत्). The prefix दुस् is written दुस् in `r` and `p`, its sandhi (दुर्, दुश्, दुष्)
   stated in `g`. No note for a vowel joining (अ + अ = आ) or a म् written as anusvāra; a visarga, an avagraha and a
   consonant that changes are stated: "(…ः; विसर्गका लोप)", "(…ः; विसर्गका ओ)", "(…ः; विसर्गका स्)".
+  A consonant that changes is written spaced: "त् का द्"; two letters that change together "त् + श का च्छ".
+- The negation अ / अन्: in `p` "नहीं" ("रहित" where the whole word is a बहुव्रीहि; "नहीं (अनुचित)" for the improper
+  sense), and `r` names the same members as `p` ("अ + दृश्", "अन् + अर्थ"), never "न + …" or the whole stem. A
+  negated gerund: `g` "क्त्वा (पूर्वकालिक; नञ् सहित), अव्यय" or "ल्यप् (…)", any further note (आर्ष, णिजन्त) after
+  नञ् सहित; a negated participle "नञ् तत्पुरुष समास, शतृ". The reason: the readers of one round found these worded
+  five ways, and a learner reads one particle one way.
+- A compound "like X" (…प्रतीकाश, …सङ्काश, …उपम, …निभ) is a बहुव्रीहि समास; a "tiger among men" (नरशार्दूल,
+  पुरुषव्याघ्र) is an उपमित कर्मधारय (Pāṇini 2.1.56).
+- अथ joined to a word: its "then" is "तब", its "now" "अब", as अथ's numbered senses word them (1 now, then; 2 and;
+  3 but, if; 4 or).
 - अन्तर् (अन्तः) with a noun: "within X" of an अ-stem in the singular is an अव्ययीभाव (अन्तःशरीरे, अन्तर्जलात्; Pāṇini 2.4.83–84 lets it keep the ablative, and the locative optionally); a noun "inner X" is a प्रादि तत्पुरुष (अन्तःपुर, अन्तरात्मन्, अन्तर्गृह); with a noun not of the अ-stem, or plural (अन्तः सरसि, अन्तः ग्रामेषु), they are two words. `r` and `p` write the stem अन्तर्.
 - The kind of compound: "षष्ठी तत्पुरुष समास, प्रथमा, एकवचन"; an inner compound named after the outer one wherever it is
   not a plain षष्ठी: "षष्ठी तत्पुरुष समास (भीतर कर्मधारय: भैरवावतार), प्रथमा, एकवचन". A postposition after a bracket is

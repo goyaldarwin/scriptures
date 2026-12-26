@@ -24,3 +24,15 @@ Lines a reader found doubtful while reading a word in its verse: the verse, what
 - uttara.81.12 सोऽऽश्रमावसथो: the text prints two avagrahas (सः + आश्रम…), as at uttara.36.36, with no note in reconciliation.md; to be checked against the book and noted.
 - uttara.78.23 तारणार्थं: our English says "accept this ornament for wearing"; it should say "for my deliverance" (Gita Press's Hindi "मेरा उद्धार करनेके लिये"; तारणे, तारणाय in 78.25–26).
 - yuddha.4.54 तारकामये: our English says the battle "which brought destruction to the demon Tāraka (at the hands of Kārtikeya)"; it should be the war of the gods and the asuras over Tārā, Bṛhaspati's wife (Monier-Williams tārakā-maya; Harivaṃśa; Bhāgavata 9.14; Gita Press's Hindi "तारकामय संग्राम" is neutral).
+- ayodhya.109.5 अनार्यस्त्वार्य संस्थानः: आर्यसंस्थानः ("of a noble one's form") is one compound, so the print should be अनार्यस्त्वार्यसंस्थानः.
+- sundara.29.3 अनुत्तमेनाघ्युषितः: no word अघ्युषित exists; अनुत्तमेन + अध्युषितः (अधि-वस्, क्त) gives अनुत्तमेनाध्युषितः, घ for ध a misprint.
+- yuddha.4.118 अन्योन्यैरहताः: the sense ("struck against one another") needs अन्योन्यैः + आहताः, अन्योन्यैराहताः.
+- yuddha.10.16 अग्निष्टेषु: Monier-Williams gives agniṣṭha "a fire-pan", citing the Rāmāyaṇa: अग्निष्ठेषु.
+- yuddha.21.9 अधिशिष्ये: no form of अधि-शी; the लिट् "he lay down (by the ocean)" is अधिशिश्ये.
+- yuddha.55.2 निर्यान्तुदुर्धर्षा: two words, the imperative निर्यान्तु and दुर्धर्षाः (its visarga lost): निर्यान्तु दुर्धर्षा.
+- yuddha.76.37 अथोत्कृष्टं: with the instrumental agents (महावीर्यैः … प्लवङ्गमैः) and the Gita Press Hindi ("जोर-जोरसे गर्जना करने लगे") the word is उत्क्रुष्टं, "a shout was raised" (उद्-क्रुश्, क्त, भाववाच्य): अथोत्क्रुष्टं.
+- yuddha.102.37 अदृश्यतः: the verb is अदृश्यत ("was seen"); the visarga is a misprint.
+- bala.37.16 (अथाब्रवीदिदं गङ्गां सर्वदेवहुताशनः): Agni (nominative) speaks to Gaṅgā (गङ्गाम्), and verse 17 is his reply; the English has Gaṅgā speaking to Agni.
+- sundara.10.13 (अथारोहणमासाद्य): the English has Hanumān go "down the stairway", the Hindi "सीढ़ियोंपर चढ़कर"; आरोहण is "ascent, a stair" (Monier-Williams), so the Hindi is nearer.
+- kishkindha.42.57 (अतोऽन्यदपि यत्कार्यं): with अन्यत्, अतः is "other than this", as the English has it; the Hindi takes it as "therefore".
+- yuddha.30.20 (अथर्क्षरजसः पुत्रो … जाम्बवानिति विश्रुतः): the English makes the son of Ṛkṣarajas Sugrīva, the Hindi Jāmbavān.

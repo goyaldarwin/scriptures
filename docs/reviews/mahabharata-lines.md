@@ -46,3 +46,6 @@ Lines a dictionary reader found doubtful while reading a word in its verse: the 
 - 6.14.68 शान्तनवं तातं: our English says "Śāntanu's son, my father"; it should say "Śāntanu's son, my revered elder" (Bhīṣma is Dhṛtarāṣṭra's father's brother; तात the elder addressed as a father; Gita Press "मेरे ताऊ").
 - 6.42.32 तमसावृता: the Gītā's 18.32, the same English "enveloped in darkness" beside the Hindi "तमोगुणसे"; it should say "enveloped in tamas".
 - 8.82.12 ज्यया समाहत्य तले: our English says Arjuna "struck his palm hard with the bowstring" (तले a locative); it should say he struck his two palm-guards with the bowstring (समाहत्य wants an object; तले dual accusative, as at 4.45.25; Monier-Williams tala = talatra).
+- 12.300.31 अप्रमत्तो तथा धन्वी: अप्रमत्तः before त joins as अप्रमत्तस्तथा; to read in the printed book (the entry reads अप्रमत्तः).
+- 7.36.21: our English "they fell in great numbers" can be read as "they were killed"; the verse before (तेषामापततां) and the simile of moths give "they fell headlong (on him) like moths into a fire", as the Gita Press's Hindi has it.
+- Aṃśumān: our English spells the king both Aṃśumat (12 times) and Aṃśumān (11 times); one name has one spelling (`tools/meanings/style.md` §5): Aṃśumān, as the dictionary has it.
