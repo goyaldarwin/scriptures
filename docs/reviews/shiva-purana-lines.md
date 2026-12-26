@@ -188,3 +188,5 @@ Lines a dictionary reader found doubtful while reading a word in its verse: the 
 
 - 7.2.20.29 (मन्त्रमूलं): ours joins it to the Śākta saṃskāra, Gita Press to the Śāmbhava ("मन्त्रमूलक शाम्भव-संस्कारको"); both adjectives stand in the accusative beside मत्वा: read again against the Vāyavīya's account of the initiations. The word meaning ("rooted in mantra") holds either way.
 - 2.5.15.31 (मद् द्विषः): a compound printed as two words (मद्द्विषः); check against the source.
+- 7.2.24.57 पद्मकैः … शोभितैः: our English "in a vessel … adorned with lotus designs, flowers, seeds …"; शोभितैः is instrumental with the list: "in a vessel …, with lotus figures, beautiful flowers, seeds, curd, unbroken rice and the like".
+- 2.5.27.28 महाबल पराक्रमम्: the text prints two words where our English reads one bahuvrīhi (महाबलपराक्रमम्); to check against the book.
