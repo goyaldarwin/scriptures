@@ -24,3 +24,10 @@ Lines a reader found doubtful while reading a word in its verse: the verse, what
 - uttara.81.12 सोऽऽश्रमावसथो: the text prints two avagrahas (सः + आश्रम…), as at uttara.36.36, with no note in reconciliation.md; to be checked against the book and noted.
 - uttara.78.23 तारणार्थं: our English says "accept this ornament for wearing"; it should say "for my deliverance" (Gita Press's Hindi "मेरा उद्धार करनेके लिये"; तारणे, तारणाय in 78.25–26).
 - yuddha.4.54 तारकामये: our English says the battle "which brought destruction to the demon Tāraka (at the hands of Kārtikeya)"; it should be the war of the gods and the asuras over Tārā, Bṛhaspati's wife (Monier-Williams tārakā-maya; Harivaṃśa; Bhāgavata 9.14; Gita Press's Hindi "तारकामय संग्राम" is neutral).
+- yuddha.96.13 पतसु: a misprint of पतत्सु.
+- yuddha.4.91 कमलकेदारैः: both Gita Press translations read कलम (rice), कलमकेदारैः.
+- sundara.9.27 परर्घ्यास्तरणोपेतां: for परार्घ्य… ("costly").
+- bala.14.36 पतत्त्रिणस्तस्य वपामुद्धृत्य: Gita Press reads पतत्त्रिन् as the aśvakanda tuber; the word and bala.14.33–34 give the horse of the aśvamedha (Monier-Williams cites this verse).
+- kishkindha.48.10: the English shown under it renders the following verses.
+- yuddha.58.12 परमायुधैः: Gita Press "with discuses"; the word is "with the finest weapons".
+- uttara.59.2 जरा परमिका and uttara.104.7 ("two divine lotus"): Gita Press's English to read again.

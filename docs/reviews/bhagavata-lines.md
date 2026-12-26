@@ -46,3 +46,5 @@ Lines a dictionary reader found doubtful while reading a word in its verse: the 
 
 - 4.21.24 (प्रजानां शमलं भुङ्क्ते): ours "feeds on his people's sin"; it should say "takes on, has to bear his people's sin" (भुङ्क्ते 1; Gita Press "पापका ही भागी होता है").
 - 6.5.16 (मत्तस्य): ours "if one is swept away and does not know her" leaves मत्तस्य half rendered; it should say "of one maddened (drunk) with her".
+- 9.6.39: our English "Saubhari, a great ascetic, was practising austerity"; परं तपः is "supreme austerity": "Saubhari was practising supreme austerity, submerged in the waters of the Yamunā".
+- 4.28.43, 9.1.6, 10.38.40 परमधर्मवित्, परमधर्मज्ञं: our English reads परमधर्म + ज्ञ ("who knew the highest dharma"); the dictionary and Gita Press read परम + धर्मज्ञ, "supremely versed in dharma".

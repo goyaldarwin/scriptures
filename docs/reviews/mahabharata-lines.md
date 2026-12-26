@@ -46,3 +46,9 @@ Lines a dictionary reader found doubtful while reading a word in its verse: the 
 - 6.14.68 शान्तनवं तातं: our English says "Śāntanu's son, my father"; it should say "Śāntanu's son, my revered elder" (Bhīṣma is Dhṛtarāṣṭra's father's brother; तात the elder addressed as a father; Gita Press "मेरे ताऊ").
 - 6.42.32 तमसावृता: the Gītā's 18.32, the same English "enveloped in darkness" beside the Hindi "तमोगुणसे"; it should say "enveloped in tamas".
 - 8.82.12 ज्यया समाहत्य तले: our English says Arjuna "struck his palm hard with the bowstring" (तले a locative); it should say he struck his two palm-guards with the bowstring (समाहत्य wants an object; तले dual accusative, as at 4.45.25; Monier-Williams tala = talatra).
+- 12.129.8 न्यमन्त्रयत: our English "gave him leave to speak, saying …"; the verb is "invited": "invited him, according to dharma, saying: …".
+- 12.337.13 देवानां तु पशुः पक्षो मतः: our English "the side of the gods is held to be an animal"; पक्ष is "the view": "the view of the gods is that (the offering) is an animal".
+- 1.199.7d12 पतगा इव: our English "like locusts"; पतग is a bird: "like birds (swooping)".
+- 2.38.29d19 परमात्मवान्: our English "the supreme self"; it is परम + आत्मवत्, "supremely self-possessed".
+- 12.49.37, 12.332.25 परमधर्मवित्, परमधर्मज्ञं; 7.73.15, 12.30.42 परमधर्मात्मा: our English reads परमधर्म + ज्ञ ("who knew the highest dharma"); the dictionary and Gita Press read परम + धर्मज्ञ, "supremely versed in dharma", "supremely righteous of soul". Both divisions are grammatical; the meaning should take one, and the dictionary's.
+- 7.177.31: the Gita Press Hindi is missing.
