@@ -16,10 +16,14 @@ forms. Read first `docs/playbook/5-word-meanings.md`, `docs/MEANINGS.md` ("Word 
   word's key, and the others go. Each entry has its map label (`[map label "valmiki-ramayana"]`). A tag says what an entry lacks, that its English is a copied gloss (the Vālmīki
   Rāmāyaṇa's, from IIT Kanpur's or valmikiramayan.net's word-by-word glosses: guidance only, written anew in our own
   words), and which of its numbers are marked in which work's verses (`marked: valmiki-ramayana 1×12, 2×3`).
-- **Its places:** up to six verses, from as many works as print it, each with our English and our Hindi of the verse (a
-  copied translation where ours is not written, named so: a guide to how the line is read, never an authority over the
-  verse), and the other places by id. A place not shown: the work's `text.txt` and `meanings/`, or
-  `library/<path>/work.json`.
+- **The works:** at the top of the batch, each work its places come from and what it is about: its tradition, its
+  narrator and hearers, its theme.
+- **Its places:** up to six, one of each meaning the works have marked first, then from as many works as print it. Each
+  place names its work, part and section, the section's topic and who is speaking; it gives the verse with the verse
+  before and the verse after it in its section, and our English and Hindi of the verse (Gita Press's where ours is not
+  written, named so). Where a translation renders several verses together, under the last of them, the whole paragraph
+  is given, named so: find in it what renders this verse. The other places are listed by id: open them in the work's
+  `text.txt` and `meanings/`, or `library/<path>/work.json`.
 The words alone: `batch-NNN.keys.json`.
 
 **One entry for all of them.** The entries a word has now were written for one work each. You write the one that serves
@@ -60,7 +64,11 @@ scriptures and of the particular work). A word is read inside its tradition and 
   epic), that sense is a meaning of its own, worded as the tradition understands it, never flattened to a general sense.
 
 **For each word, in this order:**
-1. **Read its verses** (every one shown, and enough of the others to know its range), never the word alone. The closing
+1. **Read each place as its author meant it,** never the word alone: the verse in its passage (the verses before and
+   after, and more of the section wherever a pronoun, a reply, a list or a simile reaches further), in its section and
+   what the section tells, in the voice of its speaker to his hearer, in the work and what the work teaches. The same
+   word means one thing in Kṛṣṇa's teaching to Arjuna and another in a battle narrated by Sañjaya; one thing in Śiva's
+   worship and another in a king's court. Read enough of the other places to know the word's whole range. The closing
    words of an adhyāya are read as one sentence, and the adhyāya itself opened where its title is not plain.
 2. **Divide it:** the sandhi between words, then the compound inside a word. A final visarga lost before a vowel, or turned
    to ो, is grammar to state (मुनयः, the visarga lost), not another word. Never take a nominative that has lost its visarga
