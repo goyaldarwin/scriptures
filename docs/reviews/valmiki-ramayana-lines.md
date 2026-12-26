@@ -24,3 +24,8 @@ Lines a reader found doubtful while reading a word in its verse: the verse, what
 - uttara.81.12 सोऽऽश्रमावसथो: the text prints two avagrahas (सः + आश्रम…), as at uttara.36.36, with no note in reconciliation.md; to be checked against the book and noted.
 - uttara.78.23 तारणार्थं: our English says "accept this ornament for wearing"; it should say "for my deliverance" (Gita Press's Hindi "मेरा उद्धार करनेके लिये"; तारणे, तारणाय in 78.25–26).
 - yuddha.4.54 तारकामये: our English says the battle "which brought destruction to the demon Tāraka (at the hands of Kārtikeya)"; it should be the war of the gods and the asuras over Tārā, Bṛhaspati's wife (Monier-Williams tārakā-maya; Harivaṃśa; Bhāgavata 9.14; Gita Press's Hindi "तारकामय संग्राम" is neutral).
+- kishkindha.1.14 विविधाः शाखां: a plural adjective with a singular noun; valmikiramayan.net prints शाखाः (शाखा नगानाम्), IIT Kanpur शाखा, and the book's English has "the various branches".
+- yuddha.56.29 शिरस्याभिजघानाशु: अभिजघान with a lengthened अ is no form; IIT Kanpur and valmikiramayan.net print शिरस्यभिजघानाशु (शिरसि + अभिजघान + आशु), which the book's English renders ("struck … on the head").
+- aranya.68.18 शिरौ: no form of शिरस्; both witnesses print शिरो (शिरः), "his head", as the book's English and Hindi have it.
+- ayodhya.118.13 शिरसाऽऽघ्राय: the instrumental where the smelling of the head wants the locative; IIT Kanpur prints शिरस्याघ्राय, the form of ayodhya.70.16 and ayodhya.119.1.
+- kishkindha.25.17 शीघ्रमादायागच्छसम्भ्रमात्: आगच्छ and सम्भ्रमात् meet with no sandhi yet are printed as one word; IIT Kanpur and valmikiramayan.net print a space (आगच्छ सम्भ्रमात्).
