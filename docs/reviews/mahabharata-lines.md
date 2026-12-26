@@ -46,3 +46,9 @@ Lines a dictionary reader found doubtful while reading a word in its verse: the 
 - 6.14.68 शान्तनवं तातं: our English says "Śāntanu's son, my father"; it should say "Śāntanu's son, my revered elder" (Bhīṣma is Dhṛtarāṣṭra's father's brother; तात the elder addressed as a father; Gita Press "मेरे ताऊ").
 - 6.42.32 तमसावृता: the Gītā's 18.32, the same English "enveloped in darkness" beside the Hindi "तमोगुणसे"; it should say "enveloped in tamas".
 - 8.82.12 ज्यया समाहत्य तले: our English says Arjuna "struck his palm hard with the bowstring" (तले a locative); it should say he struck his two palm-guards with the bowstring (समाहत्य wants an object; तले dual accusative, as at 4.45.25; Monier-Williams tala = talatra).
+- 12.321.27 क्रोशन्तः: our English "always reviling others" follows the Gita Press's Hindi; Monier-Williams and Apte give "revile" only for आ-क्रुश्, and the verse runs on क्लिश्यन्तः परिगतवेदनाशरीराः, so "always crying out (in their pain)" may be better.
+- 7.123.12 क्रूरकर्मणः: our English calls Yuyudhāna one "whose deeds were cruel"; Sañjaya is praising his valour, so "of fierce deeds".
+- 3.157.11 विक्रम्य कौशिकं खड्गं: our English "his sword, drawn from its sheath"; Monier-Williams and Apte read कौशिक here as "sheathed", citing this passage: "his sheathed sword".
+- 12.338.stotra, name 125 कौशिक: our English gives the bare name; it stands among Indra's names (123 आखण्डल … 127 पुरुहूत), so "Kauśika (Indra)" (the Gita Press's Hindi has the sage, कौशिकमुनि).
+- 14.92.53d680 क्रिया: our English "Action"; it names one of the goddesses who wait on the cow, so "Kriyā" (personified, Dharma's wife).
+- 1.105.2: the Gita Press's Hindi prints "कौसल्पे!", a misprint for "कौसल्ये!".

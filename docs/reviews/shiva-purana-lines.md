@@ -188,3 +188,6 @@ Lines a dictionary reader found doubtful while reading a word in its verse: the 
 
 - 7.2.20.29 (मन्त्रमूलं): ours joins it to the Śākta saṃskāra, Gita Press to the Śāmbhava ("मन्त्रमूलक शाम्भव-संस्कारको"); both adjectives stand in the accusative beside मत्वा: read again against the Vāyavīya's account of the initiations. The word meaning ("rooted in mantra") holds either way.
 - 2.5.15.31 (मद् द्विषः): a compound printed as two words (मद्द्विषः); check against the source.
+- 2.3.40.9 कोटिकोटिभिः: our English "crores upon crores"; the verse names two or three subjects and the Gita Press's Hindi has "एक-एक करोड़" (a crore each), as the Vālmīki Rāmāyaṇa's कोटिकोटिसहस्रेण (kishkindha.39.25): read again with 2.1.20.19 and 2.2.33.26.
+- 2.1.20.19 कोटिकोट्या: our English "crores of crores"; the verse names two or three subjects and the Gita Press's Hindi has "एक-एक करोड़" (a crore each).
+- 2.2.33.26 कोटिकोट्या: our English "crores of crores"; the verse names two or three subjects and the Gita Press's Hindi has "एक-एक करोड़" (a crore each).

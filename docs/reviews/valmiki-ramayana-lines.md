@@ -24,3 +24,17 @@ Lines a reader found doubtful while reading a word in its verse: the verse, what
 - uttara.81.12 सोऽऽश्रमावसथो: the text prints two avagrahas (सः + आश्रम…), as at uttara.36.36, with no note in reconciliation.md; to be checked against the book and noted.
 - uttara.78.23 तारणार्थं: our English says "accept this ornament for wearing"; it should say "for my deliverance" (Gita Press's Hindi "मेरा उद्धार करनेके लिये"; तारणे, तारणाय in 78.25–26).
 - yuddha.4.54 तारकामये: our English says the battle "which brought destruction to the demon Tāraka (at the hands of Kārtikeya)"; it should be the war of the gods and the asuras over Tārā, Bṛhaspati's wife (Monier-Williams tārakā-maya; Harivaṃśa; Bhāgavata 9.14; Gita Press's Hindi "तारकामय संग्राम" is neutral).
+- bala.14.33 कृपाणैर्विससारैनं: विससार (वि-सृ) is neither "touched" nor "cut" in Monier-Williams or Apte; Gita Press's meaning has "touched", and the other recensions read विशशास, "cut, slew": check the book.
+- ayodhya.7.12 कुब्जा क्षिप्रममर्षितः: अमर्षितः is masculine for the feminine कुब्जा, where अमर्षिता is expected: check the book (the entry calls it an ārṣa form).
+- ayodhya.39.22 क्षणमात्रविरागिणः: said of women (असत्यः, पापसंकल्पाः), where the feminine would be क्षणमात्रविरागिण्यः: check the book (the entry calls it an ārṣa form).
+- ayodhya.74.13 कौसल्यायात्मसम्भवम्: कौसल्यायाः + आत्मसम्भवम्, the visarga lost and the two vowels printed joined: check the book.
+- ayodhya.75.49 यस्यार्योनुमते: the verses of the same refrain before and after (75.48, 75.50) print यस्यार्योऽनुमते; the avagraha looks lost.
+- sundara.3.40, yuddha.43.34 क्रोधर्मूच्छितः: should be क्रोधमूर्च्छितः (the र् misplaced), the sense the verses need.
+- sundara.42.30 क्षितावाविद्ध्य: the form is आविध्य (ल्यप् of आ-व्यध्), as yuddha.76.34 prints it; the double द्ध looks a misprint.
+- yuddha.60.92 क्षिप्रमेवोपहारयन्: an imperfect without its augment (उपाहारयन्), the subject being राक्षसाः: check the book (the entry calls it an ārṣa form).
+- yuddha.69.86 प्रासं क्षिप्र ममोरसि: the sense and Gita Press's "throw your spear" need the imperative क्षिप, which vedapath.app prints (क्षिप मम उरसि): check the book.
+- uttara.75.4 गुप्तः सन् क्लिष्टकर्मणः: both of Gita Press's translations read अक्लिष्टकर्मणः ("the innocent one", "शुभ कर्म करनेवाले"); the text is likely सन्नक्लिष्टकर्मणः: check the book.
+- ayodhya.56.26, ayodhya.56.28 कृष्णमृगं, कृष्णमृगो: the English has a bulb (gajakanda) with a black peel; the verse has the black antelope (हत्वा; 56.25 ऐणेयं; 56.27 छिन्नशोणितम्), as Monier-Williams and the Digital Corpus.
+- sundara.17.30 तां क्षमां: the English and the Hindi have "emaciated", as if the text were क्षामां; the text prints क्षमां, "forbearing": check which the book prints.
+- sundara.62.13: the English "insulted one another" and the Hindi "threw honey at one another" disagree; the verse has the monkeys pushing or throwing one another about.
+- yuddha.82.14: the English "began to rail Indrajit"; the Hindi (फेंकने लगे) and the verse have them hurling trees and rocks at him.
