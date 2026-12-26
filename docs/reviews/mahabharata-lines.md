@@ -30,3 +30,11 @@ The dictionary's entries follow the verse; each line below is a meaning (or a pr
 - 11.16.22 हस्तकेयूरैः: one ornament, "keyūras on their arms" (one षष्ठी तत्पुरुष), as our Hindi (अंगदों, केयूरों) has it; our English has three.
 - 6.90.43 अन्तरं: our English "found no opening against him" and our Hindi "कोई विशेषता न ला सके" take the word differently; the Hindi should follow the English.
 - 15.37.43: the Hindi shown is the paragraph of verses 33½–37½ and does not reach this verse; it may be placed under the wrong verse.
+
+## Met while writing the dictionary
+
+- 15.24.14 बाष्पमुत्सृज्य: ours says "wiping away their tears"; उत्सृज्य is "having let go", so "ceasing their tears".
+- 12.39.11: ours says "killed by the rod of Brahman"; the ब्रह्मदण्ड of 12.38.35–36 is the Brahmins' rod, their curse.
+- 7.157.29, 7.192.33, 2.27.22: ours spells "Bāhlikas"; the verse prints बाह्लीक, so "Bāhlīkas".
+- 2.51.6 ब्रह्मणा: the sense needs ब्राह्मणाः; to check against the book.
+- 6.119.66 "माघमां सेगवा इव": does not divide (मांसे गवा?); to check against the book.
