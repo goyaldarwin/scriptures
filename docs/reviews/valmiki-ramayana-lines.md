@@ -13,3 +13,9 @@ Lines a reader found doubtful while reading a word in its verse: the verse, what
 - yuddha.69.16 (Gita Press English): glosses मत्त as "Mahodara", but Nīla kills Mahodara at 70.31–32 and the Matta Ṛṣabha kills (70.51–66) is another; it should say only "Matta, Rāvaṇa's brother".
 - uttara.95.3 (मद् वचो): a compound printed as two words (मद्वचः); check against the source.
 - uttara.5.8 (त्रयो मन्त्रा इवात्युग्राः): mapped to मन्त्रा 1 (the mantras); Gita Press reads the three Vedas or the three powers of a king; sense 1 holds for the three Vedas: the marker confirms it.
+- yuddha.60.97 दशश्च: likely a misprint for दिशश्च.
+- ayodhya.67.13 ब्राह्मणः संशितव्रताः: the plural adjective wants ब्राह्मणाः.
+- ayodhya.118.52 त्वहं दत्तां: after अहं the participle wants दत्ता.
+- sundara.2.28 त्वविषमां: printed तु + अविषमाम् ("rugged beyond all"), read so with the translation; the entry follows the print, to check against another edition.
+- uttara.58.20 न मां त्वमवजानीषे: the verse says "do not disregard me"; the translation has "you do not know".
+- ayodhya.103.21 त्वमेनामभितो व्रज: the verse says "and you walk close by her".
