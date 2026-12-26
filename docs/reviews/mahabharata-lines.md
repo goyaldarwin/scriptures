@@ -42,6 +42,10 @@ Lines a dictionary reader found doubtful while reading a word in its verse: the 
 - 12.221.2 (व्रतलुब्धा) against 13.93.2 (व्रतलुप्ता), the same line: check the edition's reading.
 - 5.94.53: the Hindi shown is the whole paragraph from 44½ on; check its alignment.
 - 5.124.56 (मद् द्वितीयं): a compound printed as two words (मद्द्वितीयं); check against the source.
+- 1.192.28 तत्पातनम्: our English says "Nor can any man on earth now undo the bringing down of that target"; it should say that the target could not have been brought down otherwise by any man on earth (after 1.192.27; Gita Press "उस वीरके सिवा … कोई मनुष्य नहीं है, जो उस लक्ष्यको वेध सके").
+- 6.14.68 शान्तनवं तातं: our English says "Śāntanu's son, my father"; it should say "Śāntanu's son, my revered elder" (Bhīṣma is Dhṛtarāṣṭra's father's brother; तात the elder addressed as a father; Gita Press "मेरे ताऊ").
+- 6.42.32 तमसावृता: the Gītā's 18.32, the same English "enveloped in darkness" beside the Hindi "तमोगुणसे"; it should say "enveloped in tamas".
+- 8.82.12 ज्यया समाहत्य तले: our English says Arjuna "struck his palm hard with the bowstring" (तले a locative); it should say he struck his two palm-guards with the bowstring (समाहत्य wants an object; तले dual accusative, as at 4.45.25; Monier-Williams tala = talatra).
 - 9.12.27: our English has a stray "and he" ("Bhīmasena, mace in hand, and he challenged the lord of the Madras"); it should be "Bhīmasena, mace in hand, challenged the lord of the Madras."
 - 15.32.14 समुपेता: our English "with those the kings were seen as they came" reads the word as "come"; it is "furnished with" (each king seen with the dress, banner and mount he had), as its mark (2) now has it: "the kings were seen furnished with those".
 - 12.250.19 सर्वभूतेभ्यो विशिष्टं: our English "hold this dharma to be distinguished for all beings" does not render the ablative of comparison; it should be "hold this one to be superior to all beings".
