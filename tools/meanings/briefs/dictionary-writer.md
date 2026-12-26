@@ -63,6 +63,12 @@ scriptures and of the particular work). A word is read inside its tradition and 
 - Where a word is used in a sense the tradition gives it (a ritual term, a cosmological one, a technical term of the
   epic), that sense is a meaning of its own, worded as the tradition understands it, never flattened to a general sense.
 
+**From first principles** (the owner: "go by first principles, thought process and generate our own"): work each word
+out yourself, from the verse, its grammar and its place in the passage, the section and the work, with the dictionaries
+for the senses a word can bear and the witnesses for how it divides. Never seek or use a commentary (a bhāṣya, a ṭīkā, a
+teacher's gloss). A translation shown with a place is a check on your reading, not its source: where it differs from the
+verse, the verse decides, and the report says why.
+
 **For each word, in this order:**
 1. **Read each place as its author meant it,** never the word alone: the verse in its passage (the verses before and
    after, and more of the section wherever a pronoun, a reply, a list or a simile reaches further), in its section and
@@ -110,8 +116,9 @@ scriptures and of the particular work). A word is read inside its tradition and 
 9. **Numbers only where a reader would be misled:** two places where the word means two things. Two wordings of one sense
    stay one meaning.
 10. **No** "here it means", "in this verse", "uncertain", "probably", "(?)". Where the verses, the grammar, both
-   dictionaries, the witnesses and the meanings do not settle a word, look in two reliable sources online (never copying
-   their wording, never passing round a site that refuses); if it is still open, write the sense our meaning of the verse
+   dictionaries, the witnesses and the meanings do not settle a word, look for the plain facts it turns on (a name, a place,
+   a plant, a rite) in two reliable sources online, never a commentary on the verse, never copying their wording, never
+   passing round a site that refuses; if it is still open, write the sense our meaning of the verse
    takes and put the word in the report under "Open", with both readings.
 
 **Formulas have one wording everywhere.** Follow these, and settle a new one by the same pattern:
