@@ -2615,13 +2615,15 @@ async def split_work(b, shots):
           any(f.startswith('meanings/en-scriptures/1') for f in got) and 'glossary/1.json' in got, (early, r1, sorted(set(got))))
     slow['on'] = False
     # a word of the second part: the work's own sense, which only glossary/1.json has
-    wid = next(x['id'] for x in json.load(open(os.path.join(lib, path, 'work.json'), encoding='utf-8'))['items'] if 'विश्वे' in ' '.join(x['v']))
+    # (any word of a second-part verse that only that part's file holds: the entries move into the one dictionary, so none is named)
+    wid, word = next((x['id'], w) for x in json.load(open(os.path.join(lib, path, 'work.json'), encoding='utf-8'))['items'] if x.get('p') == 1
+                     for w in re.findall(r'[\u0900-\u097F\u200c\u200d]+', ' '.join(x['v'])) if w in G1['sa'])
     await ev(f"(() => {{ const i = ID[{json.dumps(wid)}]; jumpTo(i); }})()"); await pg.wait_for_timeout(600)
-    loc = pg.locator(f'#v{await ev(f"ID[{json.dumps(wid)}]")} .w', has_text='विश्वे').first
+    loc = pg.locator(f'#v{await ev(f"ID[{json.dumps(wid)}]")} .w', has_text=word).first
     await loc.click(); await pg.wait_for_timeout(500)
     sheet = await ev("$('#sheet').classList.contains('on') ? $('#sheetBody').innerText : ''")
     await shot('word'); await ev("closeSheet()")
-    check('split work: a word of the second part opens the work’s own sense from that part', G1['sa']['विश्वे']['en'][:30] in sheet or G1['sa']['विश्वे']['hi'][:30] in sheet, sheet[:160])
+    check('split work: a word of the second part opens the work’s own sense from that part', (lambda e: e['en'][:30] in sheet or e['hi'][:30] in sheet)(G1['sa'][word].get('senses', [G1['sa'][word]])[0]), sheet[:160])
     hard = await ev("(() => { const v = document.getElementById('v' + ID['2.1.15']); return v ? [...v.querySelectorAll('.layer .mw')].map(x => x.dataset.mw) : null; })()")
     if hard is None: await ev("jumpTo(ID['2.1.15'])"); await pg.wait_for_timeout(600); hard = await ev("[...document.getElementById('v' + ID['2.1.15']).querySelectorAll('.layer .mw')].map(x => x.dataset.mw)")
     check('split work: a hard word of a second-part meaning is underlined from that part’s senses', 'गौतम' in hard, hard)

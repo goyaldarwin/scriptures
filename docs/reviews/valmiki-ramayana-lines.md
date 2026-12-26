@@ -24,3 +24,8 @@ Lines a reader found doubtful while reading a word in its verse: the verse, what
 - uttara.81.12 सोऽऽश्रमावसथो: the text prints two avagrahas (सः + आश्रम…), as at uttara.36.36, with no note in reconciliation.md; to be checked against the book and noted.
 - uttara.78.23 तारणार्थं: our English says "accept this ornament for wearing"; it should say "for my deliverance" (Gita Press's Hindi "मेरा उद्धार करनेके लिये"; तारणे, तारणाय in 78.25–26).
 - yuddha.4.54 तारकामये: our English says the battle "which brought destruction to the demon Tāraka (at the hands of Kārtikeya)"; it should be the war of the gods and the asuras over Tārā, Bṛhaspati's wife (Monier-Williams tārakā-maya; Harivaṃśa; Bhāgavata 9.14; Gita Press's Hindi "तारकामय संग्राम" is neutral).
+- kishkindha.2.3 वीक्षमाणौ महाबलौ: the dual agrees with the two princes ("seeing the two mighty ones"); the translation shown takes it otherwise.
+- yuddha.4.90 नदन्तो मधु दर्पिताः: likely the compound मधुदर्पिताः ("proud with the honey"); check against the source.
+- yuddha.74.61 तं वै वृषं काञ्चनशैलमग्र्यम्: Śiva's bull (the translation; the entry's sense 1) or the golden mountain Vṛṣa (Ṛṣabha, named beside Kailāsa in yuddha.74.30; valmikiramayan.net prints तथर्षभं). The mark waits on this verse.
+- kishkindha.30.83 यदेवं विहिते कार्ये: the print has विहिते, "the matter so arranged"; the Gita Press English's "impeded" would need विहते.
+- yuddha.128.52 वेगदर्शी: the monkey chief Vegadarśin (as in yuddha.4.20, 24.17, 30.23, 76.61) or an epithet of Gavaya (the Gita Press, from 128.55).
