@@ -188,3 +188,24 @@ Lines a dictionary reader found doubtful while reading a word in its verse: the 
 
 - 7.2.20.29 (मन्त्रमूलं): ours joins it to the Śākta saṃskāra, Gita Press to the Śāmbhava ("मन्त्रमूलक शाम्भव-संस्कारको"); both adjectives stand in the accusative beside मत्वा: read again against the Vāyavīya's account of the initiations. The word meaning ("rooted in mantra") holds either way.
 - 2.5.15.31 (मद् द्विषः): a compound printed as two words (मद्द्विषः); check against the source.
+- 2.2.24.4 (स्वपतः शङ्करस्य): the sense is "from her own husband Śaṅkara", but स्वपतः is not the regular form (स्वपतेः, स्वपत्युः). Check the owner's source for स्वपतेः.
+- 2.3.40.21 (स्वयम्प्रभुः, marked 1): open: our English has an epithet of Lakulīśa, Gita Press's Hindi a gaṇa named Svayamprabhu. If our meaning changes, the entry needs a third sense.
+- 2.1.1.2, 6.17.5: our English writes "Māyā" with a capital, where the Bhāgavata and the dictionary write "māyā". It should be one spelling.
+- 2.1.20.55, 1.18.77 (स्वमात्मानं): 2, the Self.
+- 2.5.54.45, 7.1.31.56, 7.2.7.14 (स्वभावो): 2. 7.1.30.9, 3.40.7, 4.4.49: 1.
+- 2.5.6.24, 2.2.15.39 (स्वयम्भुवम्, स्वयम्भुवे): 2. 5.29.7, 2.2.40.4: 1.
+- 2.5.5.34, 2.5.12.32, 5.2.37 (स्वमतं): 2, doctrine.
+- 2.2.9.63, 2.2.36.69, 7.1.35.5, 2.3.52.13 (स्वमाश्रमम्): 2, abode. 2.5.12.33: 1.
+- 2.3.40.1 (स्वेन): mark 3, "oneself".
+- 4.35.109 (हंसो हंसगतिर्वयः): marked 1, swan. In the list of Śiva's names it is Haṃsa, the Supreme Self, so the mark should be 2.
+- 2.2.16.41 (हतास्तु): open: 2, "struck down" (our English), or "ill-fated, wretched" (Gita Press Hindi).
+- 6.22.31 (स्पृशेत्): 2, touching water.
+- 1.4.3, 4.21.21, 6.19.3 (स्फुटम्, स्फुटं): 2. 2.2.39.50: 1.
+- 7.2.34.17, 7.2.34.36 (स्यातां): 4, the Purāṇic optative for the past.
+- 4.33.29 (स्यादिति): 1. 6.16.41: 3.
+- 7.1.30.24 (स्रवन्त्यो): 2, pouring forth.
+- 5.23.8 (स्रोतांसि): 2.
+- 2.2.35.29 (स्वकर्म): 2.
+- 2.2.36.14 (स्वकान्): 2.
+- 2.3.35.54, 4.32.27, 4.32.29 (स्वामिना): "husband".
+- 2.5.13.15, 3.30.15 (हन्मि): 3. 2.2.19.45, 4.21.6, 4.40.43: 1.

@@ -46,3 +46,30 @@ Lines a dictionary reader found doubtful while reading a word in its verse: the 
 - 6.14.68 शान्तनवं तातं: our English says "Śāntanu's son, my father"; it should say "Śāntanu's son, my revered elder" (Bhīṣma is Dhṛtarāṣṭra's father's brother; तात the elder addressed as a father; Gita Press "मेरे ताऊ").
 - 6.42.32 तमसावृता: the Gītā's 18.32, the same English "enveloped in darkness" beside the Hindi "तमोगुणसे"; it should say "enveloped in tamas".
 - 8.82.12 ज्यया समाहत्य तले: our English says Arjuna "struck his palm hard with the bowstring" (तले a locative); it should say he struck his two palm-guards with the bowstring (समाहत्य wants an object; तले dual accusative, as at 4.45.25; Monier-Williams tala = talatra).
+- 12.285.10 (स्नेहश्च), 12.184.18, 12.219.8, 12.239.7, 12.247.10 (स्नेहो): mark 2, moistness. 12.174.16 and 13.43.25: mark 1.
+- 12.259.8, 12.97.27, 12.180.11 (स्पृहयते, स्पृहये): 2, to envy.
+- 7.12.16d2: Gita Press's Hindi under 7.12.17 does not render this verse. Ours is the only translation.
+- 8.73.100, 8.74.14, 9.19.18 (स्मरतां): 2, लोट् Ātmanepada.
+- 5.36.36 (स्यन्दनो … न तथान्ये महीजाः): our English has "a chariot". It should read "The syandana tree, O king, though slender, can bear a load, as other trees cannot", mark स्यन्दनो 2.
+- 12.155.16, 3.64.3 (स्यन्दन-): 2, the tree.
+- 1.25.9 (पयः स्रष्टुं): 2, to send forth water.
+- 3.213.13, 12.289.30, 14.36.3 (स्रोतांसि): 2, the openings of the body.
+- 13.91.33 (स्रजो): 2, Sraja, one of the Viśvedevas.
+- 12.106.15, 3.207.26 (स्वकर्म-): 2.
+- 13.62.53 (केन दानेन स्वर्गतः सुखमेधते): Gita Press's Hindi has "than heaven". Our English has "one who has gone to heaven". The mark follows ours, 1.
+- 3.220.14 (मुष्णन्त्यत्र स्थिता ह्येते स्वर्गतो यज्ञयाजिनः): our English has "rob … of what should reach heaven". It should read "they rob the sacrificers even from heaven (of their offerings)", mark स्वर्गतो 2.
+- 6.8.10 (स्वयम्प्रभा): our English takes it as a word describing Śāṇḍilī. Gita Press's Hindi takes it as her name. The mark follows ours, 3.
+- 12.237.6 (स्वभावो) and 12.237.3 (स्वभावेन): 2. 12.219.7 (स्वभावेन): open; the marker reads the adhyāya.
+- 13.14.416, 12.302.16 (स्वयम्भुवः): epic nominatives among Śiva's names, mark 2. 12.347.39: a genitive, 2. 12.237.25: 3.
+- 9.30.8 (स्वमायया): 2.
+- 13.149.109 (स्वस्तिदः स्वस्तिकृत् स्वस्ति): स्वस्ति 5, a name of Viṣṇu.
+- 13.70.18 (स्वस्य): own property. 1.74.2d4 (स्वार्थं): own wealth.
+- 12.299.17 (हन्तु): the first piece of हन्तुस्तस्य, हन्तृ in the genitive, 2.
+- 9.3.8 (हतप्रवीरा, हतशेषा): masculine plurals with the visarga lost.
+- 12.36.23, 7.137.7, 9.9.12 (हंसाः, हंसा): our English has "geese" and "wild geese". They should say "swans", as everywhere else and in the dictionary.
+- 5.95.49 (हतास्तत्र सभासदः): our English has "are themselves killed". It should read "are themselves destroyed (as good as dead)".
+- 10.4.26 (द्रोणो हतेति): Droṇa "slain", हतः, meaning 1.
+- 7.23.55, 3.192.51, 5.56.16 (हरयः): men's horses, sense 1 as now worded.
+- 5.169.12 (जवे लक्ष्यस्य हरणे): हरणे 3, hitting the mark.
+- 1.2.126 (हरणं): our English "bringing the wedding gifts" is right. Mark it 3.
+- 16.3.5 (हया हरन्): the augmentless epic imperfect, "carried away", meaning 4.
