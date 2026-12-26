@@ -24,3 +24,8 @@ Lines a reader found doubtful while reading a word in its verse: the verse, what
 - uttara.81.12 सोऽऽश्रमावसथो: the text prints two avagrahas (सः + आश्रम…), as at uttara.36.36, with no note in reconciliation.md; to be checked against the book and noted.
 - uttara.78.23 तारणार्थं: our English says "accept this ornament for wearing"; it should say "for my deliverance" (Gita Press's Hindi "मेरा उद्धार करनेके लिये"; तारणे, तारणाय in 78.25–26).
 - yuddha.4.54 तारकामये: our English says the battle "which brought destruction to the demon Tāraka (at the hands of Kārtikeya)"; it should be the war of the gods and the asuras over Tārā, Bṛhaspati's wife (Monier-Williams tārakā-maya; Harivaṃśa; Bhāgavata 9.14; Gita Press's Hindi "तारकामय संग्राम" is neutral).
+- ayodhya.30.35 यज्ञो वाप्याप्तदक्षिणाः: a singular यज्ञो beside the plural आप्तदक्षिणाः; check the printed source.
+- aranya.51.2 वातोद्धुतयोः (short उ): a misprint for उद्धूत or an epic spelling; check the printed source.
+- aranya.4.8 "स विद्धौ": the singular विद्धो is wanted (Virādha alone); check the printed source.
+- yuddha.82.10 "विधेयाश्वसमायुक्तः विदूरमपवाहितः": sandhi gives …समायुक्तो; check the printed source.
+- uttara.20.32: the copied Gita Press English renders other verses (uttara.20.31 has none); sundara.1.17: its copied English is garbled.

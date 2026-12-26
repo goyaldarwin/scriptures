@@ -46,3 +46,7 @@ Lines a dictionary reader found doubtful while reading a word in its verse: the 
 - 6.14.68 शान्तनवं तातं: our English says "Śāntanu's son, my father"; it should say "Śāntanu's son, my revered elder" (Bhīṣma is Dhṛtarāṣṭra's father's brother; तात the elder addressed as a father; Gita Press "मेरे ताऊ").
 - 6.42.32 तमसावृता: the Gītā's 18.32, the same English "enveloped in darkness" beside the Hindi "तमोगुणसे"; it should say "enveloped in tamas".
 - 8.82.12 ज्यया समाहत्य तले: our English says Arjuna "struck his palm hard with the bowstring" (तले a locative); it should say he struck his two palm-guards with the bowstring (समाहत्य wants an object; तले dual accusative, as at 4.45.25; Monier-Williams tala = talatra).
+- 2.9.14 (Varuṇa's hall, a list of daityas and dānavas): our English reads "Daśagrīva (Rāvaṇa)"; Monier-Williams gives Daśagrīva there as a demon of this very list, as it gives Vālin as a daitya; the line should name them as daityas, without "(Rāvaṇa)".
+- 13.158.23 (मासि मास्यध्वरकृद् विधत्ते): our "he ordains the sacrifice month after month" would read better "he, the sacrificer, performs the sacrifice month after month" (अध्वरकृत्; Gita Press "यज्ञ करते हैं"), its mark then विधत्ते 1.
+- 8.91.42: विनाशनम् agrees with the arrow (शरम्, taken up by जग्राह in 8.91.43): "fearful, a destroyer of living beings", marked विनाशनम् 2.
+- 13.102.46 (विपाशां स्थूलवालुकाम्): 6.9.15 lists Sthūlavālukā as a river; the line could name it rather than "with its coarse sand".
