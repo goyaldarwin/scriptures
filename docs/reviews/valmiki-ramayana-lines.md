@@ -24,3 +24,6 @@ Lines a reader found doubtful while reading a word in its verse: the verse, what
 - uttara.81.12 सोऽऽश्रमावसथो: the text prints two avagrahas (सः + आश्रम…), as at uttara.36.36, with no note in reconciliation.md; to be checked against the book and noted.
 - uttara.78.23 तारणार्थं: our English says "accept this ornament for wearing"; it should say "for my deliverance" (Gita Press's Hindi "मेरा उद्धार करनेके लिये"; तारणे, तारणाय in 78.25–26).
 - yuddha.4.54 तारकामये: our English says the battle "which brought destruction to the demon Tāraka (at the hands of Kārtikeya)"; it should be the war of the gods and the asuras over Tārā, Bṛhaspati's wife (Monier-Williams tārakā-maya; Harivaṃśa; Bhāgavata 9.14; Gita Press's Hindi "तारकामय संग्राम" is neutral).
+- aranya.70.12 काकुस्त्थं: a misprint for काकुत्स्थं (the epithet everywhere else); the dictionary's key काकुस्त्थं copies it and goes once the text is corrected.
+- kishkindha.18.60, yuddha.12.22: the Gita Press paragraph given under these verses covers several verses, and the dictionary's batches did not name it so; the batch builder's alignment of the paragraph to its last verse is to be looked at.
+- sundara.22.22 कस्माच्चिद्: the Gita Press English reads "wherefore"; the word is "by some means".

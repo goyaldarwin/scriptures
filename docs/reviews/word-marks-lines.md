@@ -278,3 +278,7 @@ The copied translations, words that look misprinted and whose right form is not 
 - Hindi: उधित (aranya.9.15), धूम्रप (aranya.35.33), होश-हवाश (ayodhya.103.43, uttara.22.11), चवँर (ayodhya.16.10 and others), झारियों (kishkindha.1.26), कोरसहित (sundara.1.51), जोर-जोरको (kishkindha.46.13), तखने (yuddha.48.10), मसनँद (yuddha.11.17), संशुद्धाते (note of ayodhya.1.26), वधाईके (uttara.1.36).
 - English: "Anuhṛada" (sundara.36.33), "The feminine bea She" and "chesters" (uttara.88.6), "(Campā Campaka)" (uttara.42.3), "foresetting" (uttara.100.18), "langering" (uttara.46.23), "langouring" (uttara.48.24), "LXLV" (note of bala.32.4), "minā" (sundara.13.15), "the streams of Rāvaṇa’s" (yuddha.99.16), "Rājas" (sundara.55.16), "unwarying" (uttara.36.40), "Vidiśa" (uttara.108.10), "Vāṇa" (uttara.22.28); ayodhya.56.25, where the words "that he never altered his statement" have run into "Look sharp!".
 - Their sense against the verse, which is the translators' own: bala.16.32 (Indra for Viṣṇu), bala.18.13, aranya.2.3, aranya.3.12, ayodhya.118.9.
+
+## shiva-purana
+
+- 7.1.33.36 कल्याणं च समाचरेत्: our English "he should also perform the auspicious festive rite" (marked कल्याणं 3); the Gita Press Hindi has "अपना कल्याण करे" (कल्याणं 1 or 2).

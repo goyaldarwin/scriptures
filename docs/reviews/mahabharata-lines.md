@@ -46,3 +46,7 @@ Lines a dictionary reader found doubtful while reading a word in its verse: the 
 - 6.14.68 शान्तनवं तातं: our English says "Śāntanu's son, my father"; it should say "Śāntanu's son, my revered elder" (Bhīṣma is Dhṛtarāṣṭra's father's brother; तात the elder addressed as a father; Gita Press "मेरे ताऊ").
 - 6.42.32 तमसावृता: the Gītā's 18.32, the same English "enveloped in darkness" beside the Hindi "तमोगुणसे"; it should say "enveloped in tamas".
 - 8.82.12 ज्यया समाहत्य तले: our English says Arjuna "struck his palm hard with the bowstring" (तले a locative); it should say he struck his two palm-guards with the bowstring (समाहत्य wants an object; तले dual accusative, as at 4.45.25; Monier-Williams tala = talatra).
+- 12.166.88 कल्पो (इत्येष प्रथमः कल्पो व्याख्यातः): our English "the first of weapons" follows a gloss; कल्प is "the rule, the ordinance" (marked so): "this first ordinance (of the sword) has been told".
+- 3.182.7 काननान्तेषु: our English "at the edges of the woods"; कानन + अन्त is a forest region: "in the forest tracts".
+- 1.208.25: our English "I grant you this desire" takes कामम् as a noun, but the neuter एतत् cannot agree with it: "this, as you have asked, I grant you by all means".
+- 1.207.9d21: our English "what is indicated by the rule of time", in a passage on grammar; कालधर्म there is the rule of tense: "what is set down by the rules of tense".
