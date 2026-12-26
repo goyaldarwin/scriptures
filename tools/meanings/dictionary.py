@@ -183,12 +183,12 @@ SLOTS = os.path.join(ROOT, 'tools', 'meanings', 'dictionary-slots.json')   # the
 SRC = os.path.join(ROOT, 'tools', 'works', 'valmiki-ramayana', 'source', 'words', 'src.json')   # whose words a Rāmāyaṇa gloss is
 SAY = ('hi', 'en', 'r', 'g')
 
-def lacks(e):
+def lacks(e, key=None):
     """What an entry lacks of the standard (docs/playbook/5-word-meanings.md): a field of a meaning, or a joined word's note."""
     S = jsonio.senses(e); out = [f for f in SAY if not all(isinstance(x.get(f), str) and x[f].strip() for x in S)]
     if any(x.get('g', '').strip() == 'संधि' for x in S): out.append('g: संधि alone')
     L = _library(); T = L._texts(e)
-    if any(L.DOUBT.search(x) for x in T) or any(L.CONTEXT.search(x) for x in T): out.append('a doubt, or one context, in its sense')
+    if any(L.DOUBT.search(x) for x in T) or L.one_context(key, e): out.append('a doubt, or one context, in its sense')
     return out
 
 _L = None
@@ -272,7 +272,7 @@ def reasons(key, E, src):
     if len({E['keys'][l] for l in V}) > 1: out.append('spellings that fold alike')
     if len(V) > 1: out.append(f'{len(V)} entries')
     for l, e in V.items():
-        for f in lacks(e): out.append(f'{l}: lacks {f}')
+        for f in lacks(e, E['keys'][l]): out.append(f'{l}: lacks {f}')
     if copied(E, src): out.append('copied gloss')
     return list(dict.fromkeys(out))
 
@@ -282,7 +282,7 @@ def movable(key, E, src):
     V = E['v']
     if len(V) != 1 or E['missing']: return False
     (l, e), = V.items()
-    return l in OWN_LABELS(E) and ':' not in l and not lacks(e) and not copied(E, src) and all(a[0] == l for a in E['at'])
+    return l in OWN_LABELS(E) and ':' not in l and not lacks(e, E['keys'][l]) and not copied(E, src) and all(a[0] == l for a in E['at'])
 
 def OWN_LABELS(E): return [l for l in E['v'] if not l.startswith('dictionary')]
 
@@ -435,7 +435,7 @@ def batches(out, slot, size=80, most=None):
             for lab, e in E['v'].items():
                 tag = []; w0, _, sp = lab.partition(':')
                 if w0 == 'valmiki-ramayana' and any(t in src.get(E['keys'][lab], '') for t in ('iitk', 'vr')): tag.append(f'its English is copied ({src[E["keys"][lab]]}): write it anew in our words')
-                if lacks(e): tag.append('lacks ' + ', '.join(lacks(e)))
+                if lacks(e, E['keys'][lab]): tag.append('lacks ' + ', '.join(lacks(e, E['keys'][lab])))
                 mk = [f'{w} {", ".join(f"{i}×{c}" for i, c in sorted(C_.items()))}' for w, C_ in E['marks'].get(lab, {}).items()]
                 if mk: tag.append('marked: ' + '; '.join(mk))
                 name = ('the dictionary' if w0 == 'dictionary' else 'own list of ' + w0) + (f', spelt {sp}' if sp else '')

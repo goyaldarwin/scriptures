@@ -70,6 +70,12 @@ DOUBT = re.compile(r'\b(?:text|reading|sense) (?:is )?(?:uncertain|unclear|doubt
 CONTEXT = re.compile(r'\(here\b[^)]*\)|(?<!के )\((?:यहाँ|यहीं)[ )]|\bhere (?:held|as an?|the poet|for)\b|\bthis (?:āratī|aarti|pada|poem|chālīsā|chalisa|stotra|hymn|work|verse|line)\b'
                      r'|इस (?:आरती|पद|पदके|स्तोत्र|ग्रन्थ|चालीसा|पंक्ति)|[—;]\s*यहाँ (?!समाप्त)|जो यहाँ |यहाँ (?:सम्बोधन|संबोधन)', re.I)
 THIS = re.compile(r'[एे]त[तदम]|इदं|इदम|इमं|इमम|अयं|अयम')   # a word that says "this" itself (स्तोत्रमेतत्पठेद्भक्त्या: "this hymn")
+def one_context(k, v):
+    """The senses of entry v (key k) that speak of one place ("here", "this āratī"), which a shared entry may not; a word
+    that says "this" or "here" itself may: one with एतत् or इदम् in its key, or joined with इह (त्वामिहस्थां, "you; staying here")."""
+    if THIS.search(k or '') or any(isinstance(x, list) and x and str(x[0]).startswith('इह') for x in v.get('p', [])): return []
+    return [s for s in _texts(v) if CONTEXT.search(s)]
+
 def _texts(v):
     """Every sense of a dictionary entry: its meanings, grammar and its parts' meanings."""
     out = [s[f] for s in [v] + v.get('senses', []) for f in ('hi', 'en', 'pa', 'g') if isinstance(s.get(f), str)]
@@ -596,7 +602,7 @@ def prepare(lib):
             # a shared entry opens in every work: it gives the word's general senses and names the work a sense belongs
             # to, never "here" or "this āratī" (docs/PLAYBOOK.md §5); a word that itself says "this" (एतत्, इदम्) may
             _need(not any(DOUBT.search(x) for x in _texts(v)), f"tools/glossary/{code}.json: {k!r} keeps a doubt in its sense: settle it")
-            bad = [s for s in _texts(v) if CONTEXT.search(s)] if not THIS.search(k) else []
+            bad = one_context(k, v)
             _need(not bad, f"tools/glossary/{code}.json: {k!r} speaks of one context ({(bad or [''])[0][:80]!r}): name the work, or move the sense to that work's glossary/")
             # the Gurbani dictionary: pa and en always, the same senses in the same order; hi too once written (the owner:
             # the Granth's words Punjabi and English first, Hindi, grammar and root in a later pass, docs/PLAYBOOK.md §5)
