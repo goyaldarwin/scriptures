@@ -24,3 +24,8 @@ Lines a reader found doubtful while reading a word in its verse: the verse, what
 - uttara.81.12 सोऽऽश्रमावसथो: the text prints two avagrahas (सः + आश्रम…), as at uttara.36.36, with no note in reconciliation.md; to be checked against the book and noted.
 - uttara.78.23 तारणार्थं: our English says "accept this ornament for wearing"; it should say "for my deliverance" (Gita Press's Hindi "मेरा उद्धार करनेके लिये"; तारणे, तारणाय in 78.25–26).
 - yuddha.4.54 तारकामये: our English says the battle "which brought destruction to the demon Tāraka (at the hands of Kārtikeya)"; it should be the war of the gods and the asuras over Tārā, Bṛhaspati's wife (Monier-Williams tārakā-maya; Harivaṃśa; Bhāgavata 9.14; Gita Press's Hindi "तारकामय संग्राम" is neutral).
+- ayodhya.119.22: the Hindi given as Gita Press's is the Mānas caupāī "करि पूजा कहि बचन सुहाए…", not the Hindi of इतीरितः प्राञ्जलिभिस्तपस्विभिः …; the right paragraph is to be put under the verse from the book.
+- yuddha.22.54 उत्पेततुः: a dual verb with a plural subject; the printed page is to be read.
+- yuddha.55.19 उद्धृतं: उद्धूतं ("whirled up") is possible; the sense is the same; the printed page is to be read.
+- sundara.1.46 उद्वहन्नुरुवेगेन: printed उरु "great"; the next verse's ऊरुवेगोत्थिता suggests ऊरु "thigh"; the entry follows the print until the page is read.
+- ayodhya.92.32 आमन्त्र्य: the mark should be 1 ("having taken leave").
