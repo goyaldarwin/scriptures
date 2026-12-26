@@ -24,3 +24,13 @@ Lines a reader found doubtful while reading a word in its verse: the verse, what
 - uttara.81.12 सोऽऽश्रमावसथो: the text prints two avagrahas (सः + आश्रम…), as at uttara.36.36, with no note in reconciliation.md; to be checked against the book and noted.
 - uttara.78.23 तारणार्थं: our English says "accept this ornament for wearing"; it should say "for my deliverance" (Gita Press's Hindi "मेरा उद्धार करनेके लिये"; तारणे, तारणाय in 78.25–26).
 - yuddha.4.54 तारकामये: our English says the battle "which brought destruction to the demon Tāraka (at the hands of Kārtikeya)"; it should be the war of the gods and the asuras over Tārā, Bṛhaspati's wife (Monier-Williams tārakā-maya; Harivaṃśa; Bhāgavata 9.14; Gita Press's Hindi "तारकामय संग्राम" is neutral).
+- bala.36.14 यदिदं: the Hindi has "यदि"; the verse has यत् + इदम्, answered by तत् ("that seed of mine which is shaken … who will hold it"), as the English has it. The Hindi should follow the verse.
+- ayodhya.22.4 यदैतन्मे: the line means "what has been prepared for me" (यत् + एतत् + मे), which is यदेतन्मे; the printed ऐ would be यदा + एतत्. A point for the printed page.
+- ayodhya.75.49 यस्यार्योनुमते: printed without the avagraha that its sister verses print (यस्यार्योऽनुमते). A point for the printed page.
+- aranya.39.20 युद्धस्व: no form of युध्; the line needs युध्यस्व, "fight" (लोट्). A point for the printed page.
+- sundara.54.15 (the Hindi of 54.12–15): "रणोन्मत्त मत्त" reads युद्धोन्मत्त (54.13) as an adjective of Matta; the English, and the parallel list at sundara.6.25 in both languages, name Yuddhonmatta.
+- yuddha.60.12 ऋ षिभाषितम्: a space inside the word; it is ऋषिभाषितम्.
+- yuddha.69.16 and yuddha.71.3: the translation, in both languages, makes Yuddhonmatta Mahāpārśva and Matta Mahodara at 69.16, and the reverse at 71.3; only one can be right.
+- yuddha.83.25 यदीदृशं: the English has "since", the Hindi "यदि"; the verse's तस्मात् wants "since". The Hindi should follow the English.
+- yuddha.128.62 योधैश्चैवाभ्यषिञ्चस्ते: अभ्यषिञ्चन् + ते gives अभ्यषिञ्चंस्ते; the anusvāra is missing. A point for the printed page.
+- uttara.6.36 (the English of 6.34–36): "Yamala, Arjuna" makes two names; यमलार्जुनौ (6.35) is one pair, the twin Arjunas, as the Hindi's यमलार्जुन has it.
