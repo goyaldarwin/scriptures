@@ -10,9 +10,10 @@ The pass that makes the Sanskrit dictionary one and whole (docs/HOW-TO.md, "Writ
     python3 tools/meanings/dictionary.py move
         a work's own entry that is complete, ours, the only one of its word and met only in that work's verses goes into
         the dictionary as it is, with its numbers
-    python3 tools/meanings/dictionary.py batches OUT --slot K [--size 130] [--max N]
-        the next words of slot K to write: OUT/batch-NN.md (each word with every entry it has now, where each is marked,
-        and its places in every work), OUT/batch-NN.keys.json
+    python3 tools/meanings/dictionary.py batches OUT --slot K [--size 80] [--max N]
+        the next words of slot K to write: OUT/batch-NNN.md (the works and what each is about; each word with every entry it
+        has now and where each is marked, and its places in every work, each with its part, section, topic, speaker, the
+        verses around it and our meaning of it, a meaning of several verses together given whole), OUT/batch-NNN.keys.json
     python3 tools/meanings/dictionary.py merged OUT
         OUT/merged.json: the round's entries as they stand, for the one-voice reader
     python3 tools/meanings/dictionary.py check OUT NN [NN …]
@@ -240,7 +241,9 @@ def catalogue(lib=os.path.join(ROOT, 'library')):
                     if src_ is None: continue
                     g['use'][(wid, q)] = src_
                     v = m.get(f'{q}@{count[q]}', m.get(q))
-                    if v is not None: g['marks'].setdefault(src_, {}).setdefault(wid, collections.Counter()).update(v if isinstance(v, list) else [v])
+                    if v is not None:
+                        g['marks'].setdefault(src_, {}).setdefault(wid, collections.Counter()).update(v if isinstance(v, list) else [v])
+                        g.setdefault('pm', {})[(wid, x['id'])] = v   # the place's own mark, to show the writer one place of each meaning
     for w, O in OWN.items():   # an own entry no verse looks up: still one to fold in
         for k in O: G.setdefault(standard.fold(k), {'at': [], 'use': {}, 'marks': {}, 'printed': collections.Counter()})
     words = {}
@@ -250,7 +253,7 @@ def catalogue(lib=os.path.join(ROOT, 'library')):
         dk = [k for s_, k in have if s_ == 'dictionary']
         key = max(dk, key=lambda k: n[('dictionary', k)]) if dk else max([k for _, k in have], key=lambda k: sum(c for (s_, kk), c in n.items() if kk == k)) if have else g['printed'].most_common(1)[0][0]
         lab = lambda s_, k: s_ if k == key else f'{s_}:{k}'
-        E = {'v': {}, 'keys': {}, 'at': g['at'], 'use': {}, 'marks': {}, 'missing': not have}
+        E = {'v': {}, 'keys': {}, 'at': g['at'], 'use': {}, 'marks': {}, 'pm': g.get('pm', {}), 'missing': not have}
         for s_, k in have: E['v'][lab(s_, k)] = (D if s_ == 'dictionary' else OWN[s_])[k]; E['keys'][lab(s_, k)] = k
         for wt, (s_, k) in g['use'].items(): E['use'][wt] = lab(s_, k)
         for (s_, k), C in g['marks'].items(): E['marks'][lab(s_, k)] = C
@@ -330,39 +333,86 @@ def write_back(D, OWN, src):
         if src: jsonio.dump_glossary(SRC, dict(sorted(src.items())))
         else: os.remove(SRC)
 
-def _texts(lib, wid, path, ids):
-    """Our English and Hindi of each verse id (a copied translation where ours is not written), shortened."""
-    out = {}
-    for lg in ('en', 'hi'):
-        fs = sorted(glob.glob(os.path.join(lib, path, 'meanings', f'{lg}-*.json')), key=lambda f: ('scriptures' not in f, f))
-        for f in fs:
-            m = jsonio.read_meanings(f).get('m') or {}; who = 'ours' if 'scriptures' in f else os.path.basename(f)[:-5] + ', copied: a guide only'
-            for i in ids:
-                if (i, lg) not in out and m.get(i):
-                    flat = lambda v: ' '.join(flat(y) for y in v) if isinstance(v, list) else str(v)
-                    t = flat(m[i]); out[(i, lg)] = f'{lg} ({who}): ' + (t[:700] + ' …' if len(t) > 700 else t)
-    return out
+SPEAKER = re.compile(r'(\S*(?:उवाच|ऊचुः|ऊचतुः|ऊचे|प्रोवाच|अब्रवीत्))\s*$')
 
-def batches(out, slot, size=130, most=None):
+class Context:
+    """What a writer needs to read one place of a work as its author meant it: the work and what it is about, its part,
+    its section and the section's topic, who is speaking, the verses before and after, and our English and Hindi of the
+    verse (a translation of several verses together, given whole, under the last of them)."""
+    def __init__(self, lib, wid, path, w, intro):
+        self.w, self.intro = w, intro; self.items = w['items']; self.at = {x['id']: n for n, x in enumerate(self.items)}
+        parts = w['partitions'][0]['list']; self.part = lambda x: (parts[x['p']].get('en') if x['p'] < len(parts) else '')
+        tid = {t['id']: t for t in w.get('topics', [])}; cur = None; spk = None; self.topic, self.speaker = [], []
+        for x in self.items:
+            if x['id'] in tid: cur = tid[x['id']]; spk = None
+            if self.speaker and self.items[len(self.speaker) - 1].get('s') != x.get('s'): spk = None
+            m = SPEAKER.search(x['v'][0].strip(' ।॥')) if x['v'] else None
+            if m and len(x['v'][0].split()) <= 4: spk = (x['v'][0].strip(' ।॥'), x['id'])
+            self.topic.append(cur); self.speaker.append(spk)
+        self.M = {}
+        for lg in ('en', 'hi'):
+            ours = lambda f: os.path.basename(f) == f'{lg}-scriptures.json'
+            for f in sorted(glob.glob(os.path.join(lib, path, 'meanings', f'{lg}-*.json')), key=lambda f: (not ours(f), f)):
+                m = jsonio.read_meanings(f).get('m') or {}
+                if m: self.M[lg] = (m, 'ours' if ours(f) else 'Gita Press' if 'gitapress' in f else os.path.basename(f)[:-5]); break
+    def meaning(self, n, lg):
+        """The meaning of the n-th verse, or of the group of verses it belongs to (said under a later verse of its section)."""
+        if lg not in self.M: return None
+        m, who = self.M[lg]; x = self.items[n]
+        flat = lambda v: ' '.join(flat(y) for y in v) if isinstance(v, list) else str(v)
+        for k in range(n, min(n + 16, len(self.items))):
+            y = self.items[k]
+            if y.get('s') != x.get('s'): break
+            if m.get(y['id']):
+                t = flat(m[y['id']]); t = t[:1600] + ' …' if len(t) > 1600 else t
+                return f'{lg} ({who}' + (f'; given under {y["id"]}, the last verse of a paragraph that holds this one' if k > n else '') + f'): {t}'
+        return None
+    def show(self, vid, q, key, mark):
+        n = self.at[vid]; x = self.items[n]; L = []
+        tp = self.topic[n]; sp = self.speaker[n]
+        L.append(f'- {self.w["title"]["en"]} › {self.part(x)} › {x.get("s", "")}' + (f' — "{tp["en"]}"' if tp else '') + (f' — speaking: {sp[0]} ({sp[1]})' if sp and sp[1] != vid else '')
+                 + (f' — marked {mark}' if mark is not None else ''))
+        if n > 0 and self.items[n - 1].get('s') == x.get('s'): L.append('    before ' + self.items[n - 1]['id'] + ': ' + ' / '.join(self.items[n - 1]['v']))
+        L.append(f'    {vid}: ' + ' / '.join(x['v']) + (f'   (printed {q})' if q != key else ''))
+        if n + 1 < len(self.items) and self.items[n + 1].get('s') == x.get('s'): L.append('    after ' + self.items[n + 1]['id'] + ': ' + ' / '.join(self.items[n + 1]['v']))
+        for lg in ('en', 'hi'):
+            t = self.meaning(n, lg)
+            if t: L.append('    ' + t)
+        return L
+
+def pick_places(E, most=6):
+    """Up to `most` places: first one of each meaning the works have marked, then one of each work in turn, each work's
+    spread over its book."""
+    A = E['at']; seen = []; by_mark = {}
+    for a in A:
+        v = E['pm'].get((a[0], a[1]))
+        if v is not None: by_mark.setdefault(json.dumps(v), a)
+    for a in by_mark.values():
+        if len(seen) < most: seen.append(a)
+    byw = collections.OrderedDict()
+    for a in A:
+        if a not in seen: byw.setdefault(a[0], []).append(a)
+    while len(seen) < most and any(byw.values()):
+        for w in list(byw):
+            L = byw[w]
+            if L and len(seen) < most: seen.append(L.pop(len(L) // 2 if len(seen) >= len(byw) else 0))
+    return seen
+
+def batches(out, slot, size=80, most=None):
     lib = os.path.join(ROOT, 'library'); D, OWN, W = catalogue(lib); src = J(SRC) if os.path.exists(SRC) else {}
     B = J(SLOTS); todo = sorted((k for k, E in W.items() if reasons(k, E, src) and not movable(k, E, src) and slot_of(k, B) == slot), key=order)
     if most: todo = todo[:most]
     os.makedirs(out, exist_ok=True); P = {w: (p, x) for w, p, x in works(lib)}
-    pick = {}
-    for k in todo:
-        A = W[k]['at']; seen = []; byw = collections.OrderedDict()
-        for a in A: byw.setdefault(a[0], []).append(a)
-        while len(seen) < 6 and any(byw.values()):   # spread: one place of each work in turn, each work's spread over its book
-            for w in list(byw):
-                L = byw[w]
-                if L and len(seen) < 6: seen.append(L.pop(len(L) // 2 if len(seen) >= len(byw) else 0))
-        pick[k] = seen
-    need = collections.defaultdict(set)
-    for k, S in pick.items():
-        for w, i, _ in S: need[w].add(i)
-    T = {}; V = {}
-    for w, I in need.items():
-        path, x = P[w]; T[w] = _texts(lib, w, path, I); byid = {y['id']: y for y in x['items'] if y['id'] in I}; V[w] = byid
+    intro = {}
+    def walk(nd):
+        if isinstance(nd, dict):
+            if nd.get('work') and isinstance(nd.get('intro'), dict): intro[nd['work']] = nd['intro'].get('en') or []
+            for v in nd.values(): walk(v)
+        elif isinstance(nd, list):
+            for v in nd: walk(v)
+    walk(J(os.path.join(lib, 'index.json')))
+    pick = {k: pick_places(W[k]) for k in todo}
+    C = {w: Context(lib, w, P[w][0], P[w][1], intro.get(w)) for w in {a[0] for S in pick.values() for a in S}}
     groups, cur = [], []
     for k in todo:
         if len(cur) >= size and standard.fold(k) != standard.fold(cur[-1]): groups.append(cur); cur = []
@@ -370,7 +420,12 @@ def batches(out, slot, size=130, most=None):
     if cur: groups.append(cur)
     start = 1 + len(glob.glob(os.path.join(out, 'batch-*.keys.json')))
     for n, G in enumerate(groups, start):
-        L = []
+        ws = sorted({a[0] for k in G for a in pick[k]})
+        L = ['# The works of this batch', '']
+        for w in ws:
+            t = C[w].w['title']['en']; i = ' '.join(C[w].intro or [])
+            L.append(f'- **{t}** ({w}): ' + (i[:900] + ' …' if len(i) > 900 else i or 'see tools/works/' + w + '/README.md'))
+        L += ['', 'Each place below names its work, part and section with the section\'s topic and who is speaking, and gives the verse with the verse before and after it in its section and our meaning of it (a translation of several verses together is given whole). Read the passage, the section and the work as the author meant them; open more of the work (`library/<path>/work.json`, `tools/works/<work>/text.txt`, `meanings/`) wherever the sense depends on more.', '']
         for k in G:
             E = W[k]; r = reasons(k, E, src)
             L.append(f'## {k}  ({len(E["at"])} places in {len({a[0] for a in E["at"]})} works; {"; ".join(r)})')
@@ -378,16 +433,12 @@ def batches(out, slot, size=130, most=None):
                 tag = []; w0, _, sp = lab.partition(':')
                 if w0 == 'valmiki-ramayana' and any(t in src.get(E['keys'][lab], '') for t in ('iitk', 'vr')): tag.append(f'its English is copied ({src[E["keys"][lab]]}): write it anew in our words')
                 if lacks(e): tag.append('lacks ' + ', '.join(lacks(e)))
-                mk = [f'{w} {", ".join(f"{i}×{c}" for i, c in sorted(C.items()))}' for w, C in E['marks'].get(lab, {}).items()]
+                mk = [f'{w} {", ".join(f"{i}×{c}" for i, c in sorted(C_.items()))}' for w, C_ in E['marks'].get(lab, {}).items()]
                 if mk: tag.append('marked: ' + '; '.join(mk))
                 name = ('the dictionary' if w0 == 'dictionary' else 'own list of ' + w0) + (f', spelt {sp}' if sp else '')
                 L.append(f'- {name} [map label "{lab}"]: {json.dumps(e, ensure_ascii=False)}' + (f'  [{"; ".join(tag)}]' if tag else ''))
             for w, i, q in pick[k]:
-                x = V[w].get(i)
-                if not x: continue
-                L.append(f'- {w} {i}: ' + ' / '.join(x['v']) + (f'   (printed {q})' if q != k else ''))
-                for lg in ('en', 'hi'):
-                    if (i, lg) in T[w]: L.append('    ' + T[w][(i, lg)])
+                if i in C[w].at: L += C[w].show(i, q, k, E['pm'].get((w, i)))
             more = [f'{a[0]} {a[1]}' for a in E['at'] if a not in pick[k]]
             if more: L.append('- also: ' + ', '.join(more[:40]) + (f' … ({len(more)} in all)' if len(more) > 40 else ''))
             L.append('')
@@ -570,7 +621,7 @@ if __name__ == '__main__':
     elif a[:1] == ['status']: status('--slots' in a)
     elif a[:1] == ['slots']: make_slots(int(a[1]))
     elif a[:1] == ['move']: move()
-    elif a[:1] == ['batches'] and len(a) > 1: batches(a[1], int(g('--slot')), int(g('--size', 130)), int(g('--max')) if g('--max') else None)
+    elif a[:1] == ['batches'] and len(a) > 1: batches(a[1], int(g('--slot')), int(g('--size', 80)), int(g('--max')) if g('--max') else None)
     elif a[:1] == ['check'] and len(a) > 2:
         D, OWN, W = catalogue(); src = J(SRC) if os.path.exists(SRC) else {}
         b = [x for n in a[2:] for x in faults(a[1], n, W, src)]; print('\n'.join(b[:80])); print(len(b), 'failures'); sys.exit(bool(b))

@@ -6,7 +6,8 @@ that brief first, and what it names. You are the second reader, and every word i
 reader taps it, in any of the works that print the word. `python3 tools/meanings/sanskrit_dict.py check` and
 `python3 tools/meanings/witness.py check` must pass.
 
-**Blind first.** For every word, before you open the writer's entry: read its verses in `batch-NNN.md`, divide the word,
+**Blind first.** For every word, before you open the writer's entry: read its places in `batch-NNN.md` as their author meant them (the
+passage around each verse, its section and topic, its speaker, the work: the writer's brief, step 1), divide the word,
 and write down for yourself its meanings, case, stem and parts (a scratch file of your own, `batch-NNN.blind.md`). Only
 then open the entry and compare. Where the two differ, the verses, the grammar, both dictionaries and the witnesses
 decide, not the order you read in.
