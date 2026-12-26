@@ -188,3 +188,5 @@ Lines a dictionary reader found doubtful while reading a word in its verse: the 
 
 - 7.2.20.29 (मन्त्रमूलं): ours joins it to the Śākta saṃskāra, Gita Press to the Śāmbhava ("मन्त्रमूलक शाम्भव-संस्कारको"); both adjectives stand in the accusative beside मत्वा: read again against the Vāyavīya's account of the initiations. The word meaning ("rooted in mantra") holds either way.
 - 2.5.15.31 (मद् द्विषः): a compound printed as two words (मद्द्विषः); check against the source.
+- 5.32.31 मरीचिर्जनयामास: our English "Marīci('s son) begot" should say plainly "Kaśyapa, son of Marīci, begot", as the verse before (the wives of मारीचि) and Gita Press's Hindi (कश्यपने) make him.
+- 5.24.28 चलस्वभाव दुश्चेष्टा दुर्गाह्या: the same verse in Mahābhārata 13.38.24 reads चलस्वभावा दुःसेव्या दुर्ग्राह्या; दुर्गाह्या and चलस्वभाव (which should agree with the women) look like misprints. A point for the printed page.

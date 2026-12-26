@@ -46,3 +46,11 @@ Lines a dictionary reader found doubtful while reading a word in its verse: the 
 - 6.14.68 शान्तनवं तातं: our English says "Śāntanu's son, my father"; it should say "Śāntanu's son, my revered elder" (Bhīṣma is Dhṛtarāṣṭra's father's brother; तात the elder addressed as a father; Gita Press "मेरे ताऊ").
 - 6.42.32 तमसावृता: the Gītā's 18.32, the same English "enveloped in darkness" beside the Hindi "तमोगुणसे"; it should say "enveloped in tamas".
 - 8.82.12 ज्यया समाहत्य तले: our English says Arjuna "struck his palm hard with the bowstring" (तले a locative); it should say he struck his two palm-guards with the bowstring (समाहत्य wants an object; तले dual accusative, as at 4.45.25; Monier-Williams tala = talatra).
+- 12.210.14 केशवं पुरुषर्षभम्: our English "Keśava, the bull among men", in a passage on the imperishable Brahman; it should be "Keśava, the highest Person" (पुरुषर्षभम् 2).
+- 8.71.33 परिष्वज्य च पीडितम्: our English "embraced him in his distress"; the same formula at 5.143.50 and Vālmīki kishkindha.5.13 is "embraced him closely" (पीडितं 3).
+- 6.50.50: our English "the piśācas" should be "the Piśācas", a people placed in the array beside the Daradas, Puṇḍras and Kuṇḍīviṣas (Gita Press: इन जनपदोंके लोग; पिशाचा 2).
+- 13.92.7 पितामहमुपागमन् and 2.38.29d118 पितामहवचः: our English "the grandfather" is Brahmā (on Meru; speaking to the gods); "the Grandfather", as at 1.39.4 and 1.210.6.
+- 1.60.20, 1.49.19 and 2.50.1: our English "my/our grandfathers" are the Pāṇḍavas, Janamejaya's great-grandfathers (Gita Press: प्रपितामह); "forefathers" (पितामह plural 2).
+- 3.281.23 न च पालयसे धर्मं: our English "guard dharma"; Sītā's reproach to Rāvaṇa reads "keep, observe dharma" (Gita Press: धर्मका पालन; पालयसे 2).
+- 6.6.48 पावनी च सरस्वती: our English "the purifying Sarasvatī"; Vālmīki bala.43.12 names Pāvanī among the seven streams of the Gaṅgā, and the verse names eight rivers. Read it again with पावनी 1 (purifying) or 2 (Pāvanī) when it is marked.
+- 13.45.2 या पुत्रकस्य ऋद्धस्य: the word is या + अपुत्रकस्य, which the print hides (याऽपुत्रकस्य would show it); our English and Gita Press read it rightly. A point for the printed page.

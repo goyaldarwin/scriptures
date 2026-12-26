@@ -41,6 +41,7 @@ GENERATORS = [('manas', ['make_appdata.py', 'make.py']), ('ramayan-aarti', ['mak
               ('katha-upanishad', ['settle.py']), ('shri-rudram', ['settle.py']), ('purusha-suktam', ['settle.py']), ('narayana-suktam', ['settle.py']), ('shri-suktam', ['settle.py']), ('bhu-suktam', ['settle.py']), ('neela-suktam', ['settle.py']), ('durga-suktam', ['settle.py']), ('taittiriya-upanishad', ['settle.py']), ('prashna-upanishad', ['settle.py']), ('chandogya-upanishad', ['settle.py']), ('aitareya-upanishad', ['settle.py']), ('kena-upanishad', ['settle.py']), ('mundaka-upanishad', ['settle.py']), ('brihadaranyaka-upanishad', ['settle.py']),
               ('japji-sahib', ['make.py']), ('medha-suktam', ['settle.py']), ('narayana-upanishad', ['settle.py']), ('nasadiya-suktam', ['settle.py']), ('samana-suktam', ['settle.py']), ('sannyasa-suktam', ['settle.py']),
               ('guru-granth-sahib', ['make.py'])]
+READS_OTHERS = {'guru-granth-sahib'}   # generators that read other works' text.txt: run after the rest (generators())
 BY_HAND = ['index.json', 'removed.json', 'apps.json', 'books.json', 'glossary/languages.json', 'links.json']   # library/ files no generator makes (links.json: build.py's copy of tools/works/links-global.json)
 GENERATED_KEYS = ('sources', 'glossary', 'senses')   # work.json keys build.py writes
 # files under tools/ that no export, generator or timing reads: a change to them never changes library/
@@ -114,8 +115,12 @@ def generators(only):
                 if not os.path.exists(orig): out.append(f'{wid}/{k}: written by its generator, not in the repository')
                 elif not same(v, orig): out.append(f'{wid}/{k}: differs from what {wid}/source/{"+".join(scripts)} makes')
             return out
-        with ThreadPoolExecutor(min(len(todo), os.cpu_count() or 2)) as ex:
-            for r in ex.map(one, todo): bad += r
+        # a generator that reads other works' text.txt (the Granth's checks each bani against the work made of its verses)
+        # runs after the others, which may be writing theirs in this same copy: read while written, a file is cut short
+        first = [j for j in todo if j[0] not in READS_OTHERS]; last = [j for j in todo if j[0] in READS_OTHERS]
+        with ThreadPoolExecutor(max(1, min(len(first), os.cpu_count() or 2))) as ex:
+            for r in ex.map(one, first): bad += r
+        for j in last: bad += one(j)
     return bad
 
 def merges(only):
