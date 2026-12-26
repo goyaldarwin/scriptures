@@ -30,6 +30,12 @@ The dictionary's entries follow the verse; each line below is a meaning (or a pr
 - 11.16.22 हस्तकेयूरैः: one ornament, "keyūras on their arms" (one षष्ठी तत्पुरुष), as our Hindi (अंगदों, केयूरों) has it; our English has three.
 - 6.90.43 अन्तरं: our English "found no opening against him" and our Hindi "कोई विशेषता न ला सके" take the word differently; the Hindi should follow the English.
 - 15.37.43: the Hindi shown is the paragraph of verses 33½–37½ and does not reach this verse; it may be placed under the wrong verse.
+- 13.141.115 विस्मितः (न स्तम्भी न च मानी स्यान्नाप्रसन्नो न विस्मितः): our English "nor astonished"; the verse lists the faults of pride, so it should be "nor elated (puffed up)" (विस्मित 2).
+- 1.135.9 विस्मयं (माऽऽत्मना विस्मयं गमः, Karṇa to Arjuna): our English "do not be amazed at yourself"; it should be "do not be proud of yourself" (विस्मय 2), as the Gita Press's Hindi (गर्व न करो) has it.
+- 7.114.96 विषण्णं (तं विषण्णं रणे दृष्ट्वा): our English "sunk down in the battle"; "sunk down in dejection" carries both the swoon and the sense of the word.
+- 3.188.9: our English leaves out त्वया विष्णोश्च.
+- 3.65.5 वेलामासाद्य पश्चिमाम्: our English "when the evening hour had come"; the lake of 3.65.2–4, where the caravan camps, makes the Gita Press's "on the western shore of the lake" likelier (वेला 1). The mark waits on this verse.
+- 12.220.0d30 वृणोति: in a list of the senses the reading is likely शृणोति, "hears"; if the text is corrected, वृणोति 2 loses its only place.
 
 ## Met while writing the dictionary
 

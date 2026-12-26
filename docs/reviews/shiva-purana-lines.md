@@ -181,6 +181,7 @@ The dictionary's entries follow the verse; each line below is a meaning (or a pr
 - 2.5.52.58 वेत्रजर्जरपाणिभिः: our English "cane staffs in hand" leaves out जर्जर: "with canes in their aged hands" (the aged guards of the inner apartments).
 - 6.6.51: the hand-claps drive away the obstacles in general, those in mid-air are driven off by a look (अन्तरिक्षगतान् दृष्ट्वा), those in heaven by a gaze (विलोक्य दिवि संस्थितान्); our English gives the claps to those in mid-air and adds "on the ground".
 - 7.1.31.77 अङ्गुष्ठमात्रपर्यन्तैः: our English ("down to the one of thumb-size") and our Hindi (all are thumb-sized) read it differently; they should agree.
+- 5.24.35 विहितो (यतश्च लोको विहितो विधात्रा): our English "ordained by the Creator"; beside निर्मिताः it should be "made by the Creator" (विहित 2), as the Gita Press's Hindi (निर्माण किया) has it.
 
 ## Met while writing the dictionary
 
