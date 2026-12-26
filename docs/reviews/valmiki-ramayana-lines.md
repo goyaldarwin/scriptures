@@ -24,3 +24,7 @@ Lines a reader found doubtful while reading a word in its verse: the verse, what
 - uttara.81.12 सोऽऽश्रमावसथो: the text prints two avagrahas (सः + आश्रम…), as at uttara.36.36, with no note in reconciliation.md; to be checked against the book and noted.
 - uttara.78.23 तारणार्थं: our English says "accept this ornament for wearing"; it should say "for my deliverance" (Gita Press's Hindi "मेरा उद्धार करनेके लिये"; तारणे, तारणाय in 78.25–26).
 - yuddha.4.54 तारकामये: our English says the battle "which brought destruction to the demon Tāraka (at the hands of Kārtikeya)"; it should be the war of the gods and the asuras over Tārā, Bṛhaspati's wife (Monier-Williams tārakā-maya; Harivaṃśa; Bhāgavata 9.14; Gita Press's Hindi "तारकामय संग्राम" is neutral).
+- ayodhya.31.16 धर्मज्ञगुरुपूजायां: printed as one compound; the dictionary reads it so. If the book prints the vocative धर्मज्ञ apart, the entry changes.
+- yuddha.90.68 धनुश्रेष्ठे: printed with one श्; the regular sandhi is धनुःश्रेष्ठे.
+- bala.28.7 दैत्यप्रमथनौ: the dictionary reads two named missiles, Daitya and Pramathana (a द्वन्द्व; Gita Press's English so); Gita Press's Hindi takes it as an epithet of the two before it.
+- yuddha.65.41: Gita Press's Hindi swaps the two measures the verse names.
