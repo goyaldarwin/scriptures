@@ -333,6 +333,7 @@ def write_back(D, OWN, src):
         if src: jsonio.dump_glossary(SRC, dict(sorted(src.items())))
         else: os.remove(SRC)
 
+FIRST = 'valmiki-ramayana'   # the work whose words and places come first (the owner: the most important work)
 SPEAKER = re.compile(r'(\S*(?:उवाच|ऊचुः|ऊचतुः|ऊचे|प्रोवाच|अब्रवीत्))\s*$')
 
 class Context:
@@ -383,12 +384,12 @@ class Context:
 def pick_places(E, most=6):
     """Up to `most` places: first one of each meaning the works have marked, then one of each work in turn, each work's
     spread over its book."""
-    A = E['at']; seen = []; by_mark = {}
+    A = E['at']; seen = [a for a in A if a[0] == FIRST][:2]; by_mark = {}   # the Rāmāyaṇa's places first, two of them
     for a in A:
         v = E['pm'].get((a[0], a[1]))
         if v is not None: by_mark.setdefault(json.dumps(v), a)
     for a in by_mark.values():
-        if len(seen) < most: seen.append(a)
+        if len(seen) < most and a not in seen: seen.append(a)
     byw = collections.OrderedDict()
     for a in A:
         if a not in seen: byw.setdefault(a[0], []).append(a)
@@ -400,7 +401,9 @@ def pick_places(E, most=6):
 
 def batches(out, slot, size=80, most=None):
     lib = os.path.join(ROOT, 'library'); D, OWN, W = catalogue(lib); src = J(SRC) if os.path.exists(SRC) else {}
-    B = J(SLOTS); todo = sorted((k for k, E in W.items() if reasons(k, E, src) and not movable(k, E, src) and slot_of(k, B) == slot), key=order)
+    # the Vālmīki Rāmāyaṇa's words first (the owner: the most important work), then the rest, each in the dictionary's order
+    first = lambda k: (not any(a[0] == FIRST for a in W[k]['at']), *order(k))
+    B = J(SLOTS); todo = sorted((k for k, E in W.items() if reasons(k, E, src) and not movable(k, E, src) and slot_of(k, B) == slot), key=first)
     if most: todo = todo[:most]
     os.makedirs(out, exist_ok=True); P = {w: (p, x) for w, p, x in works(lib)}
     intro = {}
