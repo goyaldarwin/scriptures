@@ -42,3 +42,8 @@ Lines a dictionary reader found doubtful while reading a word in its verse: the 
 - 12.221.2 (व्रतलुब्धा) against 13.93.2 (व्रतलुप्ता), the same line: check the edition's reading.
 - 5.94.53: the Hindi shown is the whole paragraph from 44½ on; check its alignment.
 - 5.124.56 (मद् द्वितीयं): a compound printed as two words (मद्द्वितीयं); check against the source.
+- 15.24.14 बाष्पमुत्सृज्य: ours says "wiping away their tears"; उत्सृज्य is "having let go", so "ceasing their tears".
+- 12.39.11: ours says "killed by the rod of Brahman"; the ब्रह्मदण्ड of 12.38.35–36 is the Brahmins' rod, their curse.
+- 7.157.29, 7.192.33, 2.27.22: ours spells "Bāhlikas"; the verse prints बाह्लीक, so "Bāhlīkas".
+- 2.51.6 ब्रह्मणा: the sense needs ब्राह्मणाः; to check against the book.
+- 6.119.66 "माघमां सेगवा इव": does not divide (मांसे गवा?); to check against the book.

@@ -13,3 +13,13 @@ Lines a reader found doubtful while reading a word in its verse: the verse, what
 - yuddha.69.16 (Gita Press English): glosses मत्त as "Mahodara", but Nīla kills Mahodara at 70.31–32 and the Matta Ṛṣabha kills (70.51–66) is another; it should say only "Matta, Rāvaṇa's brother".
 - uttara.95.3 (मद् वचो): a compound printed as two words (मद्वचः); check against the source.
 - uttara.5.8 (त्रयो मन्त्रा इवात्युग्राः): mapped to मन्त्रा 1 (the mantras); Gita Press reads the three Vedas or the three powers of a king; sense 1 holds for the three Vedas: the marker confirms it.
+- bala.4.11 रूपलक्षणसम्पन्नौमधुरस्वरभाषिणौ: a space is missing (…सम्पन्नौ मधुर…).
+- bala.9.10 ब्राह्मणाञ्छ्रतसंवृद्धान्: श्रुत, "learning", so …ञ्छ्रुत…: check the source.
+- bala.40.23 पुत्रसहस्राणिं: पुत्रसहस्राणि.
+- bala.56.20 ब्रह्मस्तेजो: the regular sandhi is ब्रह्मंस्तेजो: check the source.
+- bala.73.15 बह्नेरिव: वह्नेरिव, "like fire": check the source.
+- ayodhya.60.10 सीताबालचन्द्रनिभानना: सीता + अबालचन्द्र… ("like the full moon"); the avagraha would keep a reader from taking बाल as "young".
+- ayodhya.67.37 बेलां: वेलां: check the source.
+- kishkindha.50.28 बिभ्राजमानान्: विभ्राजमानान्: check the source.
+- aranya.2.22 (Gita Press English): it gives the tears to Śrī Rāma, but बाष्पशोकपरिप्लुतः goes with लक्ष्मणः.
+- ayodhya.114.2 (Gita Press English): "with the house doors closed" for आलीननरवारणाम्; it is men and elephants crouched, shut away (आलीन).
