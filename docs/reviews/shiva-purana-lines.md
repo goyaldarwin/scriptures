@@ -188,3 +188,5 @@ Lines a dictionary reader found doubtful while reading a word in its verse: the 
 
 - 7.2.20.29 (मन्त्रमूलं): ours joins it to the Śākta saṃskāra, Gita Press to the Śāmbhava ("मन्त्रमूलक शाम्भव-संस्कारको"); both adjectives stand in the accusative beside मत्वा: read again against the Vāyavīya's account of the initiations. The word meaning ("rooted in mantra") holds either way.
 - 2.5.15.31 (मद् द्विषः): a compound printed as two words (मद्द्विषः); check against the source.
+- 2.5.28.35 गुणवान्: it qualifies सङ्गमः, "is surely fitting (full of merit)"; our English has "virtuous".
+- 2.5.45.13: our English "having gone to an excellent and more dreadful place": no word means place; वरं is the boon (Gita Press).

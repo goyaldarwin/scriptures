@@ -46,3 +46,4 @@ Lines a dictionary reader found doubtful while reading a word in its verse: the 
 
 - 4.21.24 (प्रजानां शमलं भुङ्क्ते): ours "feeds on his people's sin"; it should say "takes on, has to bear his people's sin" (भुङ्क्ते 1; Gita Press "पापका ही भागी होता है").
 - 6.5.16 (मत्तस्य): ours "if one is swept away and does not know her" leaves मत्तस्य half rendered; it should say "of one maddened (drunk) with her".
+- 9.22.24: our English renders another verse.
