@@ -46,3 +46,7 @@ Lines a dictionary reader found doubtful while reading a word in its verse: the 
 - 2.38.29d701 इन्द्रद्वीप: our English "the tree whose refuge was Indra" should be the island Indradvīpa, guarded by great Indra.
 - 2.10.15: our English prints "Guhyaka" as a name; it is "Śvetabhadra, the guhyaka".
 - 4.29.14d16: the Gita Press Hindi shown renders another verse.
+- 1.192.28 तत्पातनम्: our English says "Nor can any man on earth now undo the bringing down of that target"; it should say that the target could not have been brought down otherwise by any man on earth (after 1.192.27; Gita Press "उस वीरके सिवा … कोई मनुष्य नहीं है, जो उस लक्ष्यको वेध सके").
+- 6.14.68 शान्तनवं तातं: our English says "Śāntanu's son, my father"; it should say "Śāntanu's son, my revered elder" (Bhīṣma is Dhṛtarāṣṭra's father's brother; तात the elder addressed as a father; Gita Press "मेरे ताऊ").
+- 6.42.32 तमसावृता: the Gītā's 18.32, the same English "enveloped in darkness" beside the Hindi "तमोगुणसे"; it should say "enveloped in tamas".
+- 8.82.12 ज्यया समाहत्य तले: our English says Arjuna "struck his palm hard with the bowstring" (तले a locative); it should say he struck his two palm-guards with the bowstring (समाहत्य wants an object; तले dual accusative, as at 4.45.25; Monier-Williams tala = talatra).
