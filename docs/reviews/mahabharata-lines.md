@@ -30,3 +30,8 @@ The dictionary's entries follow the verse; each line below is a meaning (or a pr
 - 11.16.22 हस्तकेयूरैः: one ornament, "keyūras on their arms" (one षष्ठी तत्पुरुष), as our Hindi (अंगदों, केयूरों) has it; our English has three.
 - 6.90.43 अन्तरं: our English "found no opening against him" and our Hindi "कोई विशेषता न ला सके" take the word differently; the Hindi should follow the English.
 - 15.37.43: the Hindi shown is the paragraph of verses 33½–37½ and does not reach this verse; it may be placed under the wrong verse.
+- 9.12.27: our English has a stray "and he" ("Bhīmasena, mace in hand, and he challenged the lord of the Madras"); it should be "Bhīmasena, mace in hand, challenged the lord of the Madras."
+- 15.32.14 समुपेता: our English "with those the kings were seen as they came" reads the word as "come"; it is "furnished with" (each king seen with the dress, banner and mount he had), as its mark (2) now has it: "the kings were seen furnished with those".
+- 12.250.19 सर्वभूतेभ्यो विशिष्टं: our English "hold this dharma to be distinguished for all beings" does not render the ablative of comparison; it should be "hold this one to be superior to all beings".
+- 5.49.8 समास्थितौ: our English "who have come from world to world" (Gita Press: भूलोकसे ब्रह्मलोकमें आये हैं) gives the word a sense of arriving; the word is "abiding, having taken their place" (in world after world). Our English and the word's sense should agree.
+- 13.22.40d1 सर्व देवाः: सर्व stands before a consonant, where सर्वे cannot shorten; likely a misprint for सर्वे देवाः (the metre is the same), which our English ("all the gods") follows.

@@ -181,3 +181,5 @@ The dictionary's entries follow the verse; each line below is a meaning (or a pr
 - 2.5.52.58 वेत्रजर्जरपाणिभिः: our English "cane staffs in hand" leaves out जर्जर: "with canes in their aged hands" (the aged guards of the inner apartments).
 - 6.6.51: the hand-claps drive away the obstacles in general, those in mid-air are driven off by a look (अन्तरिक्षगतान् दृष्ट्वा), those in heaven by a gaze (विलोक्य दिवि संस्थितान्); our English gives the claps to those in mid-air and adds "on the ground".
 - 7.1.31.77 अङ्गुष्ठमात्रपर्यन्तैः: our English ("down to the one of thumb-size") and our Hindi (all are thumb-sized) read it differently; they should agree.
+- 5.12.45 सर्वतश्च विमुञ्चति: our English "is freed on every side"; सर्वतः is the ablative वि-मुच् takes: "is freed from everything". The Hindi should be read the same way.
+- 6.12.91 सम्मितं: our English "then sammitam" leaves the word alone; it closes the opening words of Piṅgala's Chandaḥśāstra begun in 6.12.90 (मयरसतजभनलगसम्मितम्, "measured by ma ya ra sa ta ja bha na la ga"), so the line should show the Chandas by its opening, as it shows the Jyotiṣa and the Nirukta.
