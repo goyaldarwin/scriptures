@@ -42,3 +42,7 @@ Lines a dictionary reader found doubtful while reading a word in its verse: the 
 - 12.221.2 (व्रतलुब्धा) against 13.93.2 (व्रतलुप्ता), the same line: check the edition's reading.
 - 5.94.53: the Hindi shown is the whole paragraph from 44½ on; check its alignment.
 - 5.124.56 (मद् द्वितीयं): a compound printed as two words (मद्द्वितीयं); check against the source.
+- 12.70.2: our English "thirty-six virtues, joined with thirty-six more" misreads the line; it is "a king endowed with these thirty-six virtues…".
+- 2.38.29d701 इन्द्रद्वीप: our English "the tree whose refuge was Indra" should be the island Indradvīpa, guarded by great Indra.
+- 2.10.15: our English prints "Guhyaka" as a name; it is "Śvetabhadra, the guhyaka".
+- 4.29.14d16: the Gita Press Hindi shown renders another verse.

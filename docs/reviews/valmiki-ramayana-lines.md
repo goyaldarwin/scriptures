@@ -13,3 +13,13 @@ Lines a reader found doubtful while reading a word in its verse: the verse, what
 - yuddha.69.16 (Gita Press English): glosses मत्त as "Mahodara", but Nīla kills Mahodara at 70.31–32 and the Matta Ṛṣabha kills (70.51–66) is another; it should say only "Matta, Rāvaṇa's brother".
 - uttara.95.3 (मद् वचो): a compound printed as two words (मद्वचः); check against the source.
 - uttara.5.8 (त्रयो मन्त्रा इवात्युग्राः): mapped to मन्त्रा 1 (the mantras); Gita Press reads the three Vedas or the three powers of a king; sense 1 holds for the three Vedas: the marker confirms it.
+- yuddha.75.14: prints गृहगृध्नुनाम्; the regular form is गृहगृध्नूनाम्: check the source.
+- aranya.67.26: prints मत्तोऽस्मिन् स चराचरे; the sense wants सचराचरे: check the source.
+- uttara.65.4 गुरोः कृत्यात्: the English has "a mighty purpose", the Hindi "my elder brother's business"; both readings are numbered under गुरोः (3, 4).
+- ayodhya.99.23: "gloves of iguana skin"; the word is arm-guards and finger-guards.
+- ayodhya.91.25: clouds raining flowers; the line is thick showers of flowers falling.
+- sundara.9.48: "the rays of the moon and the sun"; the moon alone.
+- ayodhya.92.37: "the midday sun"; तरुण is the newly risen sun.
+- kishkindha.31.40: "near Sugrīva"; near Lakṣmaṇa.
+- ayodhya.76.20 प्रसव्य: "clockwise"; the reverse round.
+- sundara.53.20 चत्वरान्: "चबूतरे"; squares, crossroads.
