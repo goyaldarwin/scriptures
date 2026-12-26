@@ -46,3 +46,10 @@ Lines a dictionary reader found doubtful while reading a word in its verse: the 
 - 6.14.68 शान्तनवं तातं: our English says "Śāntanu's son, my father"; it should say "Śāntanu's son, my revered elder" (Bhīṣma is Dhṛtarāṣṭra's father's brother; तात the elder addressed as a father; Gita Press "मेरे ताऊ").
 - 6.42.32 तमसावृता: the Gītā's 18.32, the same English "enveloped in darkness" beside the Hindi "तमोगुणसे"; it should say "enveloped in tamas".
 - 8.82.12 ज्यया समाहत्य तले: our English says Arjuna "struck his palm hard with the bowstring" (तले a locative); it should say he struck his two palm-guards with the bowstring (समाहत्य wants an object; तले dual accusative, as at 4.45.25; Monier-Williams tala = talatra).
+- 12.224.27 प्रभवश्च प्रभावश्च: our English takes प्रभवः as "the source"; Gita Press reads "lordship" (प्रभव 3 of the dictionary). The mark follows ours; read the verse again.
+- 12.247.25 तन्द्रा प्रबोधिता: our English and Gita Press read अप्रबोधिता; the printed text to be checked against the editions.
+- 12.257.14 प्रवृत्तिं च निवृत्तिं च: our English takes प्रवृत्ति in the dictionary's sense 4; the place is to be marked 4.
+- 13.145.64d1209 (अव्यक्तं प्रकृतिर्मूलं प्रधानं योनिरव्ययम्, names of the unmanifest): our English "the chief" for प्रधानं; in this list it is pradhāna, primal nature (sense 1).
+- 7.159.49 प्रत्यपद्यत् किमुत्तरम्: the final halant looks like a misprint for प्रत्यपद्यत (लङ्, आत्मनेपद).
+- 3.192.53 मद्वाक्यनुन्नाःशितशूलासिहस्ताः: a space is missing after the visarga (मद्वाक्यनुन्नाः शितशूलासिहस्ताः).
+- 7.150.12 कृत्वा प्रमुखतः … भीष्मम्: our English "beginning with my grandfather, the hero Bhīṣma" is closer as "with my grandfather, the hero Bhīṣma, at their head".

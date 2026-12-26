@@ -24,3 +24,6 @@ Lines a reader found doubtful while reading a word in its verse: the verse, what
 - uttara.81.12 सोऽऽश्रमावसथो: the text prints two avagrahas (सः + आश्रम…), as at uttara.36.36, with no note in reconciliation.md; to be checked against the book and noted.
 - uttara.78.23 तारणार्थं: our English says "accept this ornament for wearing"; it should say "for my deliverance" (Gita Press's Hindi "मेरा उद्धार करनेके लिये"; तारणे, तारणाय in 78.25–26).
 - yuddha.4.54 तारकामये: our English says the battle "which brought destruction to the demon Tāraka (at the hands of Kārtikeya)"; it should be the war of the gods and the asuras over Tārā, Bṛhaspati's wife (Monier-Williams tārakā-maya; Harivaṃśa; Bhāgavata 9.14; Gita Press's Hindi "तारकामय संग्राम" is neutral).
+- uttara.54.19 एवं प्रविश्येव नृपः: इव makes no sense, and Gita Press translates "having entered"; likely a misprint for प्रविश्यैव.
+- ayodhya.110.29 प्रवृद्धः: the Hindi reads "बड़े होनेपर", the English the name Pravṛddha, as both languages do in the same line at bala.70.39; the word is marked as the name.
+- kishkindha.18.34 प्रमत्तैः: the English takes it apart from वसुधाधिपैः ("sins of blundering men were punished by other rulers"); the words say that other kings too, being heedless, did the sin.
