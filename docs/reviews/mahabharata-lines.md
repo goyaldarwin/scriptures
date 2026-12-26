@@ -30,3 +30,6 @@ The dictionary's entries follow the verse; each line below is a meaning (or a pr
 - 11.16.22 हस्तकेयूरैः: one ornament, "keyūras on their arms" (one षष्ठी तत्पुरुष), as our Hindi (अंगदों, केयूरों) has it; our English has three.
 - 6.90.43 अन्तरं: our English "found no opening against him" and our Hindi "कोई विशेषता न ला सके" take the word differently; the Hindi should follow the English.
 - 15.37.43: the Hindi shown is the paragraph of verses 33½–37½ and does not reach this verse; it may be placed under the wrong verse.
+- 1.56.12 जुहाव: our English "called into the fire the serpent Takṣaka" reads ह्वे; the verse reads हु, as Gita Press's Hindi and the next verse's हूयमाने show: "offered into the fire the serpent Takṣaka".
+- 3.192.56 जीवमानः: our English "the best among the living" takes it as a genitive plural; it is nominative: "by that he becomes the best while he lives".
+- 3.274.2, 3.282.50, 3.282.53, 1.66.70, 7.59.5d1: our English writes "Jaṭāyus"; the dictionary and the Rāmāyaṇa's meanings write "Jaṭāyu": one name, one spelling.
