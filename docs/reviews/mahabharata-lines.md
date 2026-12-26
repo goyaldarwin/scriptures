@@ -46,3 +46,7 @@ Lines a dictionary reader found doubtful while reading a word in its verse: the 
 - 6.14.68 शान्तनवं तातं: our English says "Śāntanu's son, my father"; it should say "Śāntanu's son, my revered elder" (Bhīṣma is Dhṛtarāṣṭra's father's brother; तात the elder addressed as a father; Gita Press "मेरे ताऊ").
 - 6.42.32 तमसावृता: the Gītā's 18.32, the same English "enveloped in darkness" beside the Hindi "तमोगुणसे"; it should say "enveloped in tamas".
 - 8.82.12 ज्यया समाहत्य तले: our English says Arjuna "struck his palm hard with the bowstring" (तले a locative); it should say he struck his two palm-guards with the bowstring (समाहत्य wants an object; तले dual accusative, as at 4.45.25; Monier-Williams tala = talatra).
+- 5.51.50 दत्तमिष्टं च: our English "whatever has been given to them and held dear"; it should be "whatever they have given and offered in sacrifice under our shelter" (इष्ट from यज्).
+- 3.138.19 मूर्तिमांस्तं ददर्श: the one who appears in bodily form is the Sun, of whom the verse before speaks; our English "showed himself" should follow the verse's "saw" ("the Sun, imperishable, in bodily form, saw him").
+- 2.9.14 दशग्रीवश्च: in the list of daityas and dānavas in Varuṇa's hall Daśagrīva and Vālin are dānavas (Monier-Williams names a daitya Vālin); our English "Daśagrīva (Rāvaṇa) and Vāli" should say so, and the mark be दशग्रीवश्च 2.
+- 5.34.10 कोशे जनपदे दण्डे: among the limbs of the state दण्ड is the army; our English "the power to punish" should say "the army", and the mark be दण्डे 3.

@@ -24,3 +24,9 @@ Lines a reader found doubtful while reading a word in its verse: the verse, what
 - uttara.81.12 सोऽऽश्रमावसथो: the text prints two avagrahas (सः + आश्रम…), as at uttara.36.36, with no note in reconciliation.md; to be checked against the book and noted.
 - uttara.78.23 तारणार्थं: our English says "accept this ornament for wearing"; it should say "for my deliverance" (Gita Press's Hindi "मेरा उद्धार करनेके लिये"; तारणे, तारणाय in 78.25–26).
 - yuddha.4.54 तारकामये: our English says the battle "which brought destruction to the demon Tāraka (at the hands of Kārtikeya)"; it should be the war of the gods and the asuras over Tārā, Bṛhaspati's wife (Monier-Williams tārakā-maya; Harivaṃśa; Bhāgavata 9.14; Gita Press's Hindi "तारकामय संग्राम" is neutral).
+- yuddha.60.97 दशश्च: likely a misprint for दिशश्च.
+- ayodhya.67.13 ब्राह्मणः संशितव्रताः: the plural adjective wants ब्राह्मणाः.
+- ayodhya.118.52 त्वहं दत्तां: after अहं the participle wants दत्ता.
+- sundara.2.28 त्वविषमां: printed तु + अविषमाम् ("rugged beyond all"), read so with the translation; the entry follows the print, to check against another edition.
+- uttara.58.20 न मां त्वमवजानीषे: the verse says "do not disregard me"; the translation has "you do not know".
+- ayodhya.103.21 त्वमेनामभितो व्रज: the verse says "and you walk close by her".
