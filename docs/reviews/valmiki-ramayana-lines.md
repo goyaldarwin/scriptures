@@ -24,3 +24,7 @@ Lines a reader found doubtful while reading a word in its verse: the verse, what
 - uttara.81.12 सोऽऽश्रमावसथो: the text prints two avagrahas (सः + आश्रम…), as at uttara.36.36, with no note in reconciliation.md; to be checked against the book and noted.
 - uttara.78.23 तारणार्थं: our English says "accept this ornament for wearing"; it should say "for my deliverance" (Gita Press's Hindi "मेरा उद्धार करनेके लिये"; तारणे, तारणाय in 78.25–26).
 - yuddha.4.54 तारकामये: our English says the battle "which brought destruction to the demon Tāraka (at the hands of Kārtikeya)"; it should be the war of the gods and the asuras over Tārā, Bṛhaspati's wife (Monier-Williams tārakā-maya; Harivaṃśa; Bhāgavata 9.14; Gita Press's Hindi "तारकामय संग्राम" is neutral).
+- yuddha.82.25 (निकुम्भिलामधिष्ठाय पावकं जुहवेन्द्रजित्): the Gita Press English shown ("Those monkeys too killed his followers…") belongs to another verse; this one is Indrajit going to Nikumbhilā and offering oblations into the fire.
+- yuddha.67.102 पीड्यमानस्तदस्त्रं तु विशेषं तत् स राक्षसः: the line has no finite verb (Gita Press: "put an end to these missiles"); the IITK text prints the same. A point for the printed page.
+- kishkindha.60.4 पुरानघ: the Gita Press English has "O sinless ones", but अनघ is singular, and its Hindi has "निष्पाप अङ्गद".
+- bala.38.22 पुत्रोंऽशुमान्: the anusvāra of अंशुमान् is printed over the ओ, where the regular spelling is पुत्रोऽंशुमान्; the IITK text and Bhāgavata 9.8.15 print it the same way, and the entry states the printing in g. A point for the printed page.
