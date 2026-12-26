@@ -40,3 +40,10 @@ The dictionary's entries follow the verse; each line below is a meaning (or a pr
 
 - 7.9.18 अञ्चस्तितर्म्यनुगृणन्: the text prints अञ्च-, where the reading our meaning follows ("easily") is अञ्जस्; a point for the printed page.
 - 8.10.57: our English has "Mālin and Sumālin"; it should be "Mālī and Sumālī", as every other place and entry names them.
+
+## Met while writing the dictionary
+
+Lines a dictionary reader found doubtful while reading a word in its verse: the verse, what it says, what it should say. The work's own sessions settle each.
+
+- 4.21.24 (प्रजानां शमलं भुङ्क्ते): ours "feeds on his people's sin"; it should say "takes on, has to bear his people's sin" (भुङ्क्ते 1; Gita Press "पापका ही भागी होता है").
+- 6.5.16 (मत्तस्य): ours "if one is swept away and does not know her" leaves मत्तस्य half rendered; it should say "of one maddened (drunk) with her".

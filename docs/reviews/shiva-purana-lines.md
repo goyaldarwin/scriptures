@@ -187,3 +187,9 @@ The dictionary's entries follow the verse; each line below is a meaning (or a pr
 - 2.5.41.3 मातुश्च जगतां हरेः: our English makes मातुः an epithet of Hari, the Gita Press reads Pārvatī, the Mother of the worlds; the word means "of the mother" either way.
 - 7.1.31.68 शान्ते माहेश्वरे ततः: likely माहेश्वराः, as every class of 7.1.31.68–69 is a nominative plural and our English reads "the Māheśvaras".
 - 7.1.35.57 मुक्त्वा प्रसन्नात्मा: six syllables; the same verse at 3.32.67 reads एवमुक्त्वा प्रसन्नात्मा. The place of मुक्त्वा stays unmarked until it is settled.
+## Met while writing the dictionary
+
+Lines a dictionary reader found doubtful while reading a word in its verse: the verse, what it says, what it should say. The work's own sessions settle each.
+
+- 7.2.20.29 (मन्त्रमूलं): ours joins it to the Śākta saṃskāra, Gita Press to the Śāmbhava ("मन्त्रमूलक शाम्भव-संस्कारको"); both adjectives stand in the accusative beside मत्वा: read again against the Vāyavīya's account of the initiations. The word meaning ("rooted in mantra") holds either way.
+- 2.5.15.31 (मद् द्विषः): a compound printed as two words (मद्द्विषः); check against the source.
