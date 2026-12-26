@@ -56,7 +56,9 @@ final class WebViewController: UIViewController, WKNavigationDelegate, WKUIDeleg
     }
 
     func open(path: String) {
-        guard let url = URL(string: "https://\(Config.host)\(path)") else { return }
+        guard path.hasPrefix("/"), !path.hasPrefix("//"),
+              let url = URL(string: "https://\(Config.host)\(path)"),
+              url.scheme == "https", url.host == Config.host else { return }
         lastURL = url
         offline.isHidden = true
         web.load(URLRequest(url: url))
@@ -66,7 +68,10 @@ final class WebViewController: UIViewController, WKNavigationDelegate, WKUIDeleg
 
     // MARK: the website's messages (tools/site/app.js nativeSend)
     func userContentController(_ uc: WKUserContentController, didReceive message: WKScriptMessage) {
-        guard let m = message.body as? [String: Any], let type = m["type"] as? String else { return }
+        guard message.frameInfo.isMainFrame,
+              message.frameInfo.securityOrigin.protocol == "https",
+              message.frameInfo.securityOrigin.host == Config.host,
+              let m = message.body as? [String: Any], let type = m["type"] as? String else { return }
         switch type {
         case "reminder": Reminder.schedule(m) { [weak self] allowed in
             if !allowed { self?.web.evaluateJavaScript("window.__native && window.__native({type: 'reminder-denied'})") }
@@ -90,7 +95,7 @@ final class WebViewController: UIViewController, WKNavigationDelegate, WKUIDeleg
         let inFrame = action.targetFrame?.isMainFrame == false
         if url.scheme == "mailto" || url.scheme == "tel" { await UIApplication.shared.open(url); return .cancel }
         if url.scheme == "about" || url.scheme == "blob" || url.scheme == "data" || inFrame { return .allow }
-        if url.host == Config.host { return .allow }
+        if url.scheme == "https" && url.host == Config.host { return .allow }
         if ["http", "https"].contains(url.scheme ?? "") { await UIApplication.shared.open(url); return .cancel }
         return .cancel
     }
@@ -98,7 +103,8 @@ final class WebViewController: UIViewController, WKNavigationDelegate, WKUIDeleg
     // target="_blank" (the privacy policy): in the app when it is the library's, else Safari
     func webView(_ webView: WKWebView, createWebViewWith configuration: WKWebViewConfiguration, for action: WKNavigationAction, windowFeatures: WKWindowFeatures) -> WKWebView? {
         if let url = action.request.url {
-            if url.host == Config.host { webView.load(action.request) } else { UIApplication.shared.open(url) }
+            if url.scheme == "https" && url.host == Config.host { webView.load(action.request) }
+            else if ["http", "https", "mailto", "tel"].contains(url.scheme ?? "") { UIApplication.shared.open(url) }
         }
         return nil
     }

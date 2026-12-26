@@ -258,15 +258,16 @@ shutil.copy(os.path.join(ROOT, 'tools', 'site', 'privacy.html'), os.path.join(SI
 _stores = {k: v['store'] for k, v in json.load(open(os.path.join(SITE, 'library', 'apps.json'))).items() if isinstance(v, dict) and v.get('store')}
 _istores = {k: v['appstore'] for k, v in json.load(open(os.path.join(SITE, 'library', 'apps.json'))).items() if isinstance(v, dict) and v.get('appstore')}
 os.makedirs(os.path.join(SITE, 'get'), exist_ok=True)
+import html as _html
 open(os.path.join(SITE, 'get', 'index.html'), 'w').write('<!doctype html>\n<html lang="hi" translate="no"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
     '<meta name="google" content="notranslate"><title>शास्त्र · Scriptures</title>' + OG.replace('content="https://' + HOST + '/"', 'content="https://' + HOST + '/get"') +
-    '<script>const S=' + json.dumps(_stores) + ',I=' + json.dumps(_istores) + ',a=new URLSearchParams(location.search).get("app"),s=S[a]||Object.values(S)[0],i=I[a]||Object.values(I)[0],u=navigator.userAgent;'
+    '<script>const S=' + json.dumps(_stores).replace('</', '<\\/') + ',I=' + json.dumps(_istores).replace('</', '<\\/') + ',a=new URLSearchParams(location.search).get("app"),h=(o,k)=>k&&Object.prototype.hasOwnProperty.call(o,k),s=h(S,a)?S[a]:Object.values(S)[0],i=h(I,a)?I[a]:Object.values(I)[0],u=navigator.userAgent;'
     # opened inside the app (it holds the library's links, /get too): the library itself, never the store (the owner: a friend
     # who tapped /get after installing saw the app open, go to the Play Store and back, flickering, until it settled)
     'let p=false;try{p=/^android-app:\\/\\//.test(document.referrer)||matchMedia("(display-mode: standalone)").matches||matchMedia("(display-mode: fullscreen)").matches}catch(e){}'
     'location.replace(p?"/":/Android/i.test(u)&&s?s:/iPhone|iPad|iPod/i.test(u)&&i?i:"/");</script></head>'
     '<body style="font-family:serif;text-align:center;padding:40px 16px"><p><a href="/">शास्त्र · Scriptures</a></p>' +
-    ''.join('<p><a href="' + u + '">Android</a></p>' for u in list(_stores.values())[:1]) + ''.join('<p><a href="' + u + '">iPhone</a></p>' for u in list(_istores.values())[:1]) + '</body></html>\n')
+    ''.join('<p><a href="' + _html.escape(u, quote=True) + '">Android</a></p>' for u in list(_stores.values())[:1]) + ''.join('<p><a href="' + _html.escape(u, quote=True) + '">iPhone</a></p>' for u in list(_istores.values())[:1]) + '</body></html>\n')
 # the site's own address (GitHub Pages custom domain): apps/app.json host; DNS CNAME <host> → goyaldarwin.github.io (Cloudflare, DNS only)
 open(os.path.join(SITE, 'CNAME'), 'w').write(json.load(open(os.path.join(ROOT, 'apps', 'app.json')))['host'] + '\n')
 # Android: the apps that may open this site full screen (Digital Asset Links), from apps/app.json

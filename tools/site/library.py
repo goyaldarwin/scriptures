@@ -658,7 +658,8 @@ def prepare(lib):
         for aid, a in json.load(open(ap)).items():
             if aid.startswith('_'): continue
             _need(a.get('shelves') and all(x in paths for x in a['shelves']), f"apps.json: {aid}: every shelf must be a path on the shelf ({a.get('shelves')})")
-            _need(not a.get('store') or re.fullmatch(r'https://\S+', a['store']), f"apps.json: {aid}: store must be an https link ({a.get('store')})")
+            _need(not a.get('store') or re.fullmatch(r'https://[^\s"<>\']+', a['store']), f"apps.json: {aid}: store must be an https link ({a.get('store')})")
+            _need(not a.get('appstore') or re.fullmatch(r'https://[^\s"<>\']+', a['appstore']), f"apps.json: {aid}: appstore must be an https link ({a.get('appstore')})")
             # an app that carries every work of a shelf that is not its own tradition's (apps.json → every_work_of; the owner,
             # docs/PLAYBOOK.md §9: the Hindu app and the Gurbani shelf) lists each of them, and no other work of that tradition
             for sh in a.get('every_work_of', []):

@@ -268,7 +268,7 @@ const IN_APP = (() => { let a = false; try { a = new URLSearchParams(location.se
 const mb = b => ST('downloads_size', {n: b < 1e6 ? Math.max(0.1, Math.round(b / 1e5) / 10) : Math.round(b / 1e6)});
 // today's verse (app/verses-<app>.json, made by build.py): day d, local days since 2000-01-01, shows verse d mod the list's length;
 // the widget (apps/ios/Widget) counts the same way, so the widget, the reminder and the app agree
-const APPID = () => new URLSearchParams(location.search).get('app') || 'hinduism';
+const APPID = () => { const a = new URLSearchParams(location.search).get('app') || ''; return /^[a-z0-9-]+$/.test(a) ? a : 'hinduism'; };
 const dayNo = (d = new Date()) => Math.floor((Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) - Date.UTC(2000, 0, 1)) / 864e5);
 async function todayVerse(){ try { const L = await (await fetch('app/verses-' + APPID() + '.json', {cache: 'no-cache'})).json(); return L.length ? L[dayNo() % L.length] : null; } catch (e) { return null; } }
 function findWork(id){ let f = null; (function walk(ns){ (ns || []).forEach(n => { if (n.work === id) f = n; else if (!f) walk(n.children); }); })(LIB); return f; }
@@ -1635,14 +1635,14 @@ function nextAu(a, b, org){ const g = GROUP[org]; if (!g) return firstAu(a, b);
   for (let n = g.list.findIndex(i => i >= a); n >= 0 && n < g.list.length && g.list[n] <= b; n++) if (hasAu(g.list[n])) return g.list[n]; return null; }
 /* YouTube embed driven by postMessage (no external script needed) */
 function ytFrame(){ return $('#ytf'); }
-function ytPost(func, args){ const f = ytFrame(); if (f && f.contentWindow) f.contentWindow.postMessage(JSON.stringify({event: 'command', func, args: args || []}), '*'); }
+function ytPost(func, args){ const f = ytFrame(); if (f && f.contentWindow) f.contentWindow.postMessage(JSON.stringify({event: 'command', func, args: args || []}), 'https://www.youtube.com'); }
 function ytLoad(vid, start){
   ytVid = vid; ytOK = false; ytInfo = {t: start, st: -1, d: 0};
   // the page's address goes with the request (YouTube refuses an embed that comes without one: its error 153)
   $('#ytBox').innerHTML = '<iframe id="ytf" width="200" height="200" src="https://www.youtube.com/embed/' + vid + '?enablejsapi=1&autoplay=1&playsinline=1&rel=0&modestbranding=1&start=' + Math.floor(start) + (location.origin && location.origin !== 'null' ? '&origin=' + encodeURIComponent(location.origin) : '') + '" title="YouTube" frameborder="0" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';
   const f = ytFrame(); let n = 0;
   // knock until the player answers: every 0.5 s, then every second, for up to two minutes (a slow phone network)
-  const hello = () => { if (ytOK || f !== ytFrame() || n++ > 130) return; try { f.contentWindow.postMessage(JSON.stringify({event: 'listening', id: 'manas', channel: 'widget'}), '*'); } catch (e) {} setTimeout(hello, n < 20 ? 500 : 1000); };
+  const hello = () => { if (ytOK || f !== ytFrame() || n++ > 130) return; try { f.contentWindow.postMessage(JSON.stringify({event: 'listening', id: 'manas', channel: 'widget'}), 'https://www.youtube.com'); } catch (e) {} setTimeout(hello, n < 20 ? 500 : 1000); };
   f.addEventListener('load', hello);
   ytWatch(10000);
 }
@@ -1709,7 +1709,7 @@ function ytBlocked(why){
   ytNote('<p>' + msg + '</p>' + (why === 'gone' ? '' : '<a class="btn" target="_blank" rel="noopener" href="' + ytWatchURL() + '">' + ST('player_youtube_open') + '</a>'));
 }
 window.addEventListener('message', e => {
-  if (!/youtube(-nocookie)?\.com$/.test((e.origin || '').replace(/^https?:\/\/(www\.)?/, ''))) return;
+  if (!/^https:\/\/(www\.)?youtube(-nocookie)?\.com$/.test(e.origin || '')) return;
   // only the player now on the page: a message the last recording's player sent just before it was replaced (another
   // recording loaded) carried that recording's time (80 min into the Bhāgavata's 11th skandha), which lit and scrolled to the
   // new recording's last verse, and marked the new player answered, so it was never asked to report: ▶ stayed ▶ while it played
@@ -3056,10 +3056,10 @@ $('#fileIn').onchange = async e => {
   let X; try { X = JSON.parse(await f.text()); } catch (err) { toast(ST('settings_my_file_open_failed')); return; }
   if (X && X.kind === 'scriptures-timing'){ importTiming(X); return; }
   if (X && X.kind === 'scriptures-source'){ persAdd(X); return; }
-  if (!X || !X.profiles){ toast(ST('settings_my_file_foreign')); return; }
-  const tmp = S; S = X; migrate(); X = S; S = tmp;
-  const nn = Object.values(X.profiles[0].notes).reduce((a, b) => a + b.length, 0);
-  openSheet('<h2>' + ST('settings_my_file_open_title') + '</h2><p>' + ST('settings_my_file_content') + '<b>' + DEV(Object.values(X.profiles[0].bm).length) + ST('settings_my_file_bookmark_suffix') + DEV(nn) + (nn === 1 ? ST('settings_my_file_note_suffix_one') : ST('settings_my_file_note_suffix')) + '</b></p><div class="menu"><button id="imAdd">' + ST('settings_my_file_add') + '<br><small class="muted">' + ST('settings_my_file_add_hint') + '</small></button><button id="imRep">' + ST('settings_my_file_replace') + '<br><small class="muted">' + ST('settings_my_file_replace_hint') + '</small></button></div>');
+  if (!X || !Array.isArray(X.profiles) || !X.profiles.length){ toast(ST('settings_my_file_foreign')); return; }
+  const tmp = S; try { S = X; migrate(); X = S; } catch (err) { toast(ST('settings_my_file_open_failed')); return; } finally { S = tmp; }
+  const nn = Object.values(X.profiles[0].notes || {}).reduce((a, b) => a + b.length, 0);
+  openSheet('<h2>' + ST('settings_my_file_open_title') + '</h2><p>' + ST('settings_my_file_content') + '<b>' + DEV(Object.values(X.profiles[0].bm || {}).length) + ST('settings_my_file_bookmark_suffix') + DEV(nn) + (nn === 1 ? ST('settings_my_file_note_suffix_one') : ST('settings_my_file_note_suffix')) + '</b></p><div class="menu"><button id="imAdd">' + ST('settings_my_file_add') + '<br><small class="muted">' + ST('settings_my_file_add_hint') + '</small></button><button id="imRep">' + ST('settings_my_file_replace') + '<br><small class="muted">' + ST('settings_my_file_replace_hint') + '</small></button></div>');
   $('#imAdd').onclick = () => { X.profiles.forEach(p => mergeInto(ME(), p)); save(); closeSheet(); toast(ST('settings_my_file_added')); onView(CURVIEW); };
   $('#imRep').onclick = () => askYes(ST('settings_my_file_replace_question'), ST('settings_my_file_replace_yes'), () => { const on = !!S.timing.on, adm = S.admin; S = Object.assign(defaults(), X); migrate(); delete S.kind; delete S.exported; S.timing.on = on; S.admin = adm; save(); closeSheet(); applyState(); toast(ST('settings_my_file_opened')); });
 };

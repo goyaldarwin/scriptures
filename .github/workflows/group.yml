@@ -6,6 +6,8 @@ on:
   push:
     branches: [main]
     paths: ['tools/group/worker.js', 'tools/group/wrangler.toml', '.github/workflows/group.yml']
+permissions:
+  contents: read
 jobs:
   deploy:
     runs-on: ubuntu-latest

@@ -20,7 +20,11 @@ jobs:
         env:
           BRANCHES: ${{ inputs.branches }}
         run: |
+          set -f
           for b in $BRANCHES; do
-            if [ "$b" = main ]; then echo "keeping main"; continue; fi
-            git push origin --delete "$b" && echo "deleted $b" || echo "not deleted: $b"
+            case "$b" in
+              main|heads/main|refs/heads/main) echo "keeping main"; continue ;;
+              -*) echo "skipping invalid branch name: $b"; continue ;;
+            esac
+            git push origin --delete -- "$b" && echo "deleted $b" || echo "not deleted: $b"
           done

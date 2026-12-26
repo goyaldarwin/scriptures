@@ -10,6 +10,8 @@ on:
     inputs:
       app: {description: 'Which app (apps/app.json)', type: string, default: hinduism}
       release: {description: 'Also build the signed Play Store bundle (.aab)', type: boolean, default: false}
+permissions:
+  contents: read
 jobs:
   build:
     runs-on: ubuntu-24.04   # has the Android SDK ($ANDROID_HOME)
@@ -20,7 +22,9 @@ jobs:
       - uses: actions/setup-java@v5
         with: {distribution: temurin, java-version: 17}
       - name: Generate the Android project
-        run: echo "ANDROID_HOME=$ANDROID_HOME" && cd apps/android && npm install --no-audit --no-fund && node generate.mjs --app=${{ inputs.app }}
+        env:
+          APP_ID: ${{ inputs.app }}
+        run: echo "ANDROID_HOME=$ANDROID_HOME" && cd apps/android && npm install --no-audit --no-fund && node generate.mjs --app="$APP_ID"
       - name: Test APK (debug-signed)
         run: |
           cd apps/android/project && chmod +x gradlew
@@ -35,9 +39,11 @@ jobs:
           KEY_PASS: ${{ secrets.ANDROID_KEY_PASSWORD }}
         run: |
           [ -n "$KS" ] || { echo "The ANDROID_KEYSTORE_* secrets are missing (docs/APPS.md)"; exit 1; }
-          echo "$KS" | base64 -d > apps/android/upload.keystore
+          KS_FILE="$RUNNER_TEMP/upload.keystore"
+          trap 'rm -f "$KS_FILE"' EXIT
+          (umask 077 && echo "$KS" | base64 -d > "$KS_FILE")
           cd apps/android/project && ./gradlew --no-daemon bundleRelease
-          jarsigner -keystore ../upload.keystore -storepass "$KS_PASS" -keypass "$KEY_PASS" app/build/outputs/bundle/release/app-release.aab upload
+          jarsigner -keystore "$KS_FILE" -storepass:env KS_PASS -keypass:env KEY_PASS app/build/outputs/bundle/release/app-release.aab upload
       - uses: actions/upload-artifact@v4
         if: ${{ inputs.release }}
         with: {name: scriptures-play-bundle, path: apps/android/project/app/build/outputs/bundle/release/*.aab}

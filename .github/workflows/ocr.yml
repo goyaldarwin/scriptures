@@ -29,7 +29,7 @@ on:
         description: "branch that holds the script; the OCR text is committed to it"
         default: main
 permissions:
-  contents: write
+  contents: read
 jobs:
   plan:
     runs-on: ubuntu-latest
@@ -42,6 +42,8 @@ jobs:
           R: ${{ inputs.ranges }}
   ocr:
     needs: plan
+    permissions:
+      contents: write
     runs-on: ubuntu-latest
     timeout-minutes: 120
     strategy:
@@ -71,15 +73,23 @@ jobs:
         run: for i in 1 2 3; do sudo timeout 300 apt-get update -qq && sudo timeout 300 apt-get install -y -qq --no-install-recommends tesseract-ocr tesseract-ocr-hin tesseract-ocr-script-deva poppler-utils && exit 0; sleep 5; done; exit 1
       - run: pip install -q numpy pillow
       - name: OCR pages ${{ matrix.range }}
-        run: |
-          A="${RANGE%-*}"; B="${RANGE#*-}"
-          python3 "src/${{ inputs.script }}" "data/${{ inputs.data }}" "${{ inputs.layout }}" "$A" "$B" "src/${{ inputs.out }}"
         env:
           RANGE: ${{ matrix.range }}
+          SCRIPT: ${{ inputs.script }}
+          DATA: ${{ inputs.data }}
+          LAYOUT: ${{ inputs.layout }}
+          OUT: ${{ inputs.out }}
+        run: |
+          A="${RANGE%-*}"; B="${RANGE#*-}"
+          python3 "src/$SCRIPT" "data/$DATA" "$LAYOUT" "$A" "$B" "src/$OUT"
       - name: commit the OCR text to ${{ inputs.ref }}
         if: always()
+        env:
+          RANGE: ${{ matrix.range }}
+          OUT: ${{ inputs.out }}
+          REF: ${{ inputs.ref }}
         run: |
           rm -rf data
           cd src && git config user.name "ocr workflow" && git config user.email "actions@users.noreply.github.com"
-          git add -A "${{ inputs.out }}" && git commit -q -m "OCR pages ${{ matrix.range }} (${{ inputs.out }})" || exit 0
-          for i in $(seq 1 15); do git pull -q --rebase origin "${{ inputs.ref }}" && git push -q origin "HEAD:${{ inputs.ref }}" && exit 0; sleep $((RANDOM % 40 + 5)); done; exit 1
+          git add -A -- "$OUT" && git commit -q -m "OCR pages $RANGE ($OUT)" || exit 0
+          for i in $(seq 1 15); do git pull -q --rebase origin "$REF" && git push -q origin "HEAD:$REF" && exit 0; git rebase --abort 2>/dev/null || true; sleep $((RANDOM % 40 + 5)); done; exit 1
